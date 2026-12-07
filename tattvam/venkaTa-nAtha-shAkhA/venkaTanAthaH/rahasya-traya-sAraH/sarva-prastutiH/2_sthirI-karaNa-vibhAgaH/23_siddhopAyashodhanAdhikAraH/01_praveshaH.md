@@ -449,7 +449,7 @@ para que él **pueda actuar** como el Siddhopāya).
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 *y हव । क्रियॆ. नमः _
 

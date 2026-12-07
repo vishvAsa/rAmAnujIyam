@@ -169,7 +169,7 @@ thus causing dread to the Vedas[^es41] * and trepidation to all devotees.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 स्वशेषा शेषार्थो निरवधिकनिर्बधमहिमा फलानान्दातायः फलमपिच शारीरक मितः ॥ श्रीयन्तत्सद्धिचि० तद पसदनास शमनीम् अभिष्तिस्तु त्यामवितथ वतिर्यामुन मुनिः ॥
 
@@ -447,7 +447,7 @@ perish utterly along with the story of their lives.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भवान्नारायणोदेवः लक्ष्मि रङ्गं पराभवत् । भवद्भावात्मकं ब्रह्म लक्ष्मीनारायणात्मकम् ॥
 
@@ -609,7 +609,7 @@ perish utterly along with the story of their lives.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ई परदे ता पारमार्थ ज्ञानवु कोटियल्लि ऒब्बनिगॆ बन्दरू साकु.
 

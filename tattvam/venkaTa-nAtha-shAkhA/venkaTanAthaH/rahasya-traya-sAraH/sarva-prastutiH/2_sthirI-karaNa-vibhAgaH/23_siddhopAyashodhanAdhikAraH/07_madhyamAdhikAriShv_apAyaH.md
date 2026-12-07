@@ -109,7 +109,7 @@ que **son** perfectos en posesión de cualidades espirituales.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 3) “नक्रोथो नचमातृर्यं नलोभो ना- REE नगळ नरं गुण परिसूणा सा विशेष विषयत्निले या हक्कडन आन हिस्फु, आरुरुत्तुकृळुक्कु
 

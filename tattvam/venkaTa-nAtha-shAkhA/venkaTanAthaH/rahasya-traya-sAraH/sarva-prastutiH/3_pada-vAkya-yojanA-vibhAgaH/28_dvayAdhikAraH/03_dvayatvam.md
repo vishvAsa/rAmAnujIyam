@@ -235,7 +235,7 @@ porque **trata** de dos puntos, el upāya y el upeya (el medio y la meta de **lo
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 नानुकूल्यं न नक्षत्रं नतीर्थादि निषेवणम् । नपुरश्चरणं वापि मन्त्र मात्रोऽक्तिरिष्यते ॥ ऎंबुदु पाद्म वचन. श्री प्रश्न संहितॆय प्रकार लक्ष्मी नारायणनु ऋषि. गायत्रियु छंदस्सु. लक्ष्मी नारायणनु मंत्र प्रतिपाद्य देवतॆ.
 
@@ -604,7 +604,7 @@ con respecto a otros mantras como "Śrīman Nārāyaṇa Svamin".
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आर्म्
 

@@ -108,7 +108,7 @@ y en el carama Śloka en las palabras
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 द्वयल्
 

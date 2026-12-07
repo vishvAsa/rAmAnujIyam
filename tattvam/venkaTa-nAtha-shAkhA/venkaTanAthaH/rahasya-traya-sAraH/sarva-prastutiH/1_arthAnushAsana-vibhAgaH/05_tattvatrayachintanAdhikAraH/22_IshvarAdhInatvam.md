@@ -56,7 +56,7 @@ because they have no existence etc, apart from His existence and without His wil
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 दीप ज्वालॆयु प्रतिक्षणवू उत्पन्नवागि नष्टवागुत्तदॆ ऒडनॆये तत्सजातीयवाद बेरॆ होगुवुदरिन्द बेरॆ दीप ज्वालॆयु उण्टागुत्तदॆ. कारण ऎण्णॆ मत्तु बत्तिगळु मुगिदु
 

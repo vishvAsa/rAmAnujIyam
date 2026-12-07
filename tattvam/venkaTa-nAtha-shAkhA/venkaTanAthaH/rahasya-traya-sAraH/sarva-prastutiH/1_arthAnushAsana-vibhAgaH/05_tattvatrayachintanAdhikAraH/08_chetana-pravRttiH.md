@@ -143,7 +143,7 @@ Son para sus propósitos y no suyos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि यिरुक्किर चेतनरुडैय प्रवृत्ति यावदु
 

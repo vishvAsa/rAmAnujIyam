@@ -174,7 +174,7 @@ y al finalizar el proceso de expiación.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आनुतापादुपरमात्मायश्चित्तोन्मुखतः ।
 
@@ -479,7 +479,7 @@ el **rendimiento** de un solo Prapatti **hecho** a la vez
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 पूरैस्मिन्सा परत्वा कल्पि निण्ण चेतसाम् । 10 अडि धन निवर, तारतम्यपि प्रपत्तिर विशिष्यते ॥ १८ । in 35 pe एवमेव लघनां वाङ्गुरूणा मपिवा रसाव ।
 

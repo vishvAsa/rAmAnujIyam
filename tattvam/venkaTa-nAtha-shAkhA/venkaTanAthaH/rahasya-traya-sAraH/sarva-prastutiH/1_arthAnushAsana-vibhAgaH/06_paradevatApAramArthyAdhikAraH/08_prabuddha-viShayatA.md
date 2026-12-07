@@ -122,7 +122,7 @@ for has it not been said,
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 प्रतिबुद्धरिगू इतररिगू फलदल्लि तारतम्य,
 

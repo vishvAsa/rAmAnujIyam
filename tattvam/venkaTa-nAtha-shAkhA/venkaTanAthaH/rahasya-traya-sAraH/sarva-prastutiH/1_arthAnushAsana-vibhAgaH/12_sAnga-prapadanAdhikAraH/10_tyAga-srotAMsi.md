@@ -108,7 +108,7 @@ Este trabajador ha sido atendido a uno por el Señor mismo.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अहम्मद्रक्षण भरोमद्रक्षण फलन्तथा । नमम श्रीपतेरेनेत्यात्मानं निक्षॆपेत् बुधः ॥
 
@@ -632,7 +632,7 @@ He alone is the upāya for the fruit.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 - श्रीमद्रहस्य त्रयसारे
 
@@ -793,7 +793,7 @@ y esta autoridad no puede ser cuestionada por la razón.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 स सतस्याहमेवेति चरम श्लोक सङ्ग्रहः ॥
 

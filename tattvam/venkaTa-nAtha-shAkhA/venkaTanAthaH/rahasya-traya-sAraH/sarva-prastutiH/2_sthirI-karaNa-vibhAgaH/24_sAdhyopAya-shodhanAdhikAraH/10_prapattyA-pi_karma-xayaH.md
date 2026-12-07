@@ -228,7 +228,7 @@ Solo para aquellos otros que **son competentes** para ellos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 Ty “प्लेशानां च "ह्थयकरं योगादन्यन्न विद्यते? 2) «नॆ कर हां श्षयोभूप जन्मना मुयत्कॆ रफि ।
 

@@ -125,7 +125,7 @@ La **rendición** de la responsabilidad de la protección (Bharanyása) es un A�
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 हीगॆ स्वरूप भर फल समर्पगळु अनुष्ठियगळॆन्दु हेळि अवुगळल्लि स्वरूप फलांशगळ समर्पणक्कॆ मुमकुत्ववु निबन्धन-कारणवॆन्दु भरसमर्पणांशक्कॆ आकिञ्चनत्ववु कारणवॆन्दूसा०गप्रपदनाधिकार
 
@@ -265,7 +265,7 @@ La **rendición** de uno mismo o svarūpa y también de la fruta que **surge** d
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कॊ मोक्षकाङ्क्षिणाम् ॥ ६ ॥
 

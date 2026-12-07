@@ -218,7 +218,7 @@ It has been said,
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एकपति विश्वात्मा सतु नारायणः प्रभुः ॥
 
@@ -310,7 +310,7 @@ Again it is said,
 तुल्यता परमार्थः त्रयाणामैक्यं परमार्थः।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ३)...परो नारायणो देवस्तस्माज्ञातश्चतुर्मुखः ।
 
@@ -830,7 +830,7 @@ are against the pramāṇas.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎम्बुदु.
 
@@ -894,7 +894,7 @@ That Brahma, Rudra, and the like are created beings subject to karma may be seen
 अन्यत्रैश्वर्यं।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ब्रह्मरुद्रादिगळ् सर्वेश्वर कार्यभूतत्वकथनं
 ब्रह्मरुद्रादिगळ् सर्वेश्वरनुक्कु कार्यभूतरॆन्नु मिडम्, २ “तद्विसृष्टस्सपुरुषो लोके ब्रह्मेति कीर्त्यते ।” इत्यादिगळालुम्,
@@ -1526,7 +1526,7 @@ worship the divine Nārāyaṇa  or Hari, the greatest of Gods ",
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अर्चयन्ति सुरश्रेष्ठं देवं नारायणं हरिम् ॥ 3) चिन्तयन्तोहि यं नित्यं ब्रह्मशानादयः प्रभुम् ।
 
@@ -1960,7 +1960,7 @@ reaches all the worlds with his knowledge and shines with his fame".
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 (3) रामा. 7-104-7, 8
 
@@ -2317,7 +2317,7 @@ arising from the whirlwind of Viṣṇu 's Maya (Prakṛti),"
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 विष्णु माया महावर मोहा न तमसावृताः ॥
 
@@ -2428,7 +2428,7 @@ and the deities presiding over karma, mahat and avyaktam"
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 गुरुपातक वृत्तान्त (मातृपुराणदल्लिदॆ)-अदागि
 
@@ -2530,7 +2530,7 @@ THE OTHER GODS ARE THE SERVANTS OF BHAGAVĀN.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कपालं शतधाभित्वा कथञ्चिदहवागतः ॥
 
@@ -2768,7 +2768,7 @@ and they perform the duties of creation and destruction in accordance with the l
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इवरळ तज्ञळुक्कु अरात्मावान अवन्नॊडुत्त ज्ञानादिहळ्ळि कॊण्णु अवऩुक्कु एवल् तेवै शॆयहिरारन्नु मिडम्
 
@@ -3292,7 +3292,7 @@ for I am the refuge of all."
 मदाश्रितत्वाकश्चिदपि ममाश्रयो भवितुं नार्हतीतिभावः।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्र त्रय सारे
 
@@ -3816,7 +3816,7 @@ the earth is Nārāyaṇa  and so on.)
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 चतुम्मुख - ब्रह्मदेवनू, दक्षप्रजापतिगळु-ऒम्भत्तु जनरु, कालवु, हागॆये समस्त प्राणिगळू सह भगवन्तन
 
@@ -4056,7 +4056,7 @@ He sees all but cannot be apprehended by any one, anywhere."
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ब्रह्मरुद्रयोः श्रीमन्नारायण शेषत्वं
 
@@ -4237,7 +4237,7 @@ Therefore I am also Thy servant and, with this knowledge, I bow to Thee."
 प्राप्ते प्रलीने प्रकृतौ महान् ।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 पु. ति. नो.
 

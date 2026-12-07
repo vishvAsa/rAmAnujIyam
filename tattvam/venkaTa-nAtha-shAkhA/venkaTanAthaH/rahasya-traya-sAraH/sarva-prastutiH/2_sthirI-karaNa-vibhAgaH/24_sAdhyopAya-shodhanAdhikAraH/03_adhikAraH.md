@@ -640,7 +640,7 @@ a pesar de que **es** un patricidio o un matricidio ".
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 शूद्रादीनाम् उपासनेननधिकारः न तु प्रपत्ता.
 
@@ -1375,7 +1375,7 @@ Definitivamente **se declara** que todos **son aptos** para adoptar Prapatti.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अमन्त्रमधिकारस्तु चतुर्व्मूह क्रियाक्रमेो ॥ शि टॆ त संहितॆ (2.9)
 

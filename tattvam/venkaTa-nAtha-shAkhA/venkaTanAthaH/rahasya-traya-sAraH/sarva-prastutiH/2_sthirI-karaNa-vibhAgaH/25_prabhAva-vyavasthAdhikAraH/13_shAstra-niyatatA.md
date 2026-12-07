@@ -142,7 +142,7 @@ Por lo tanto, **declarar** tales puntos de vista **es** simplemente de la natura
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्प डि विषय व्यवस्थॆ K पणा दपोदु, परिगृहीततमज्ग ळान बहुशास्त्रज ळोडुवु् शिष्टानुष्ठा नत्तॊ (डुम् निरोधिक्सॆ बयले अतिवादमाय् निडुम्”
 

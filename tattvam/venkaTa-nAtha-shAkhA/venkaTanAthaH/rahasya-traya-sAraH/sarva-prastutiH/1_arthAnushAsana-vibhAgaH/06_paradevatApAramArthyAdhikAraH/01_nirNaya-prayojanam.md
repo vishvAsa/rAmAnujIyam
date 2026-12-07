@@ -576,7 +576,7 @@ So it is necessary to decide who is the Supreme Deity.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 आत्मक्यं देवं त्रिकसमस्यॆ गता (कशा) तुल्यतैक्यं त्रयाणाम् ।
 

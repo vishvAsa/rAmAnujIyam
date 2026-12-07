@@ -135,7 +135,7 @@ Al igual que la **comprensión** de otras oraciones que tienen varias partes.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि इवॆ आरुव इम्मल् विमा दशॆयिल् तनित्तनिये अनुसत्तालु, वाक्यार्थ प्रतिपत्ति दशैयिल् अल्लाद वाक्यारट् पोले सामान प्रधानम् एक बुद्धा रूढनाम्, आहैयाले यथा शास्त्रं साज्य प्रधानानुष्ठानम् सकृत्कर्तव्य मायित्तु
 
@@ -654,7 +654,7 @@ Que esta **rendición** de la **responsabilidad** de la **protección** (bharasa
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भरन्य सनमेव प्रपत्तिमन्त्रेषु प्रधानमित्यनुसन्धेयम्
 
@@ -880,7 +880,7 @@ quien **asume** la responsabilidad
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 1) सात्यकि तन्त्र
 

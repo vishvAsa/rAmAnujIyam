@@ -214,7 +214,7 @@ There is no[^f201] god superior to Viṣṇu , O best of kings;"
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 परंहि पुण्डरीकाक्षात् न भूतं न भविष्यति ।
 

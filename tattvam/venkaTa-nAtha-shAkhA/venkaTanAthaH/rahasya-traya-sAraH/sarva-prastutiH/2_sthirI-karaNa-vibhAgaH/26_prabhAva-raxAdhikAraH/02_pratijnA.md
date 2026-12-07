@@ -244,7 +244,7 @@ En adelante, **eliminaremos** los conceptos erróneos de aquellos que **minimiza
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उपाय प्रभाव व्यवस्थॆ शॊन्नोम््. इनिमेल् उपाय प्रभावत्तै सज्जुचित माहप्पार्रु वरुम् तप्पुहळ् परिहरिक्किरोम्,
 

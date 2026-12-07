@@ -202,7 +202,7 @@ Y está aquí **implícito**, en Namas of the Tirumantra.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनन्तर नमस्सु शरणनरणनन्नू सूचिसुवुदागि इप्पडि स्वतन्त्रनान, ऎन्दारम्भिसि उस
 
@@ -869,7 +869,7 @@ Por lo tanto, su **pretensión** también **puede ser** la **rendición** de la 
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तन्नोडु (तन्) तुवक्करुत्तु क्कॊणु a नमसः आत्मसमर्पण परत्वेपि प्रमाणमाह
 

@@ -81,7 +81,7 @@ que **han sido declarados** como existentes en Tirumantra.
 इह विष्णुवासुदेव पदयोरपि व्याख्यातप्रायत्वमाह
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इतर व्यापक मन्त्रयोरयनेवार्थः
 

@@ -224,7 +224,7 @@ Sobre la falta de discriminación (aviveka) que les **da lugar** a ellos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 उळदान वल् विनैन्नुळ्ळ वळर् तावरॆ यि वन
 
@@ -577,7 +577,7 @@ y el Señor (entonces) **se llevará** la Prapanna a sí mismo.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 - थी पूत्तोत्तर पात्मना मजनना ज्ञातेपि तन्निष्टतेः ॥ ३० कौटिल्यसति शिक्षयानघर्य क्रोडीकरोति प्रभुः ॥ ४१ ॥
 

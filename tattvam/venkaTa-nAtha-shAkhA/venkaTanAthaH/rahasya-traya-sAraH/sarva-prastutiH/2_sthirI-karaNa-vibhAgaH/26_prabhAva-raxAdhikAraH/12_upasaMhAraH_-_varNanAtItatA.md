@@ -762,7 +762,7 @@ Aquí **termina** la segunda parte titulada la **discusión** y **aclaración** 
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इति श्रीमद्रहस्कत्रयसारद इप्पत्तारनॆय प्रभान रक्षाधिकारक्कॆ “सारचन्द्रिका”
 </details>

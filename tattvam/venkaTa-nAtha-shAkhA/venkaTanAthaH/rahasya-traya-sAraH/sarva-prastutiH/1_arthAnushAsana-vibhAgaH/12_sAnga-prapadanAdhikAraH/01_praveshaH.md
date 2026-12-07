@@ -427,7 +427,7 @@ con una **solicitud o súplica**.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अथ साङ्गप्रपदनाधिकारः
 

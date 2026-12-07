@@ -89,7 +89,7 @@ y el fruto **se indica** a partir de entonces
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनुष्कानकाले अनुसन्धानक्रनुं शिक्षयति.
 

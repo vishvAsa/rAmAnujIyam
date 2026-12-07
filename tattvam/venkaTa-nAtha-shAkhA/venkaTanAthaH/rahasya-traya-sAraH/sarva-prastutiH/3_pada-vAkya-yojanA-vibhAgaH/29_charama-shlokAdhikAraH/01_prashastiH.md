@@ -537,7 +537,7 @@ y libre de (todas) dudas y miedos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अस्मद्धुरु परॆंसराय्कॆ नमः क्षे! शि क । चरमश्लोकाथकारः
 
@@ -909,7 +909,7 @@ sin ningún obstáculo.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इरानि? ९ र्बहुभिरॆयन्सै श्कॊ ज् न स्सु सन्मा § ।
 

@@ -129,7 +129,7 @@ since sentient and non-sentient things are known by the pramāṇas to be entire
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 त्रय्य रेकक सदनुगुण मनुव्यास मुख्यक्तिभिश्च । श्रीमा नार यणो नः पति रखिल नुरुकिदो मुक्तभोग्यः ॥१६॥
 

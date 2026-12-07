@@ -77,7 +77,7 @@ Nammalvar, (en los siguientes pasajes y en otros lugares,
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इद्वयत्ति लर्थत्तै- इत्यादि. ई द्वय मन्त्रद अर्थवन्नु नम्माळ्वारवरु. (1)तिरु
 

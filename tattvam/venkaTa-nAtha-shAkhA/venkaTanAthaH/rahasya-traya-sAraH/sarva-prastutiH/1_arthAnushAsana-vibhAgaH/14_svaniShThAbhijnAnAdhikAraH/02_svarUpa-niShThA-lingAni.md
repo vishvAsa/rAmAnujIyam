@@ -103,7 +103,7 @@ La respuesta es la siguiente:
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि तनक्कु निष्ठॆ युण्णॆन्नु तानरियुम्पडि यॆनेयॆन्सिल् ?
 
@@ -511,7 +511,7 @@ y quién **es**, por lo tanto, como leña **destinada** a las llamas del infiern
 आदिशब्देन तत्कार्याणि गृह्यन्ते
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सुतरा मनुकम्पेत नरकार्चिदिन्धनम् ॥
 
@@ -759,7 +759,7 @@ Hasta que por fin **me di cuenta** de que la salvación
 नम्मळविल्।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 (पॆरियतिरुमॊ 1-1-1
 

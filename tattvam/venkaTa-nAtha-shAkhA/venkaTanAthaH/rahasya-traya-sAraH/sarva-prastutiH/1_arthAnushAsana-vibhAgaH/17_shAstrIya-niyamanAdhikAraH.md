@@ -208,7 +208,7 @@ title = "१७ शास्त्रीय-नियमनाधिकारः
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 17. शास्त्रियनियमनाधिकारः
 
@@ -1931,7 +1931,7 @@ al **comportarse** cuidadosamente en tres asuntos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि वर्तिक्कुम् अधिकारिक्कु मुन्नडि पात्तु वर्तिक्कनेणुवन मनु विषयमुण्डु. अवैयावन ? -अनुकूलरॆनुम्, प्रतिकूलरॆनु, अनुभय
 
@@ -2645,7 +2645,7 @@ De lo contrario, **debe lástima** su triste destino.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 प्रतिष्ठिता । सर्वकि पैकि ॥
 
@@ -3194,7 +3194,7 @@ En relación con este Código de Conducta **prescrito** por Śrī Rāmānuja par
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्पडि श्री भाष्यकाररुळिच्छॆय उत्तरकृत्यत्तिल्,
 
@@ -3712,7 +3712,7 @@ Que aquellos que son adecuados **no deben ser tratados** sin tener en cuenta **s
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तथा नरित सद्भक्तं भगवान्नाभिनन्दति”
 
@@ -5354,7 +5354,7 @@ Se muestra que la naturaleza de estos karmas
 शास्त्रीयत्यादिना ।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 शास्त्रीयनियवनाधिकार-
 
@@ -5705,7 +5705,7 @@ Se muestra que la naturaleza de estos karmas
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 शास्त्र क्रमवन्ननुसरिस बेकाददु अवश्यवॆम्बुदक्कॆ प्रमाणगळु,
 
@@ -5855,7 +5855,7 @@ Se muestra que la naturaleza de estos karmas
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 मनीषि वैदिकाचारं मनसापि न लङ्घयेत्" ऎन्नु प्रपत्यध्यायले प्रसिद्ध म्.
 
@@ -6520,7 +6520,7 @@ tengo que **ser dudado**.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रूपमाह एदेनु मॊरु अनिष्ट विळ्ळॆ(वि)प्पिक्कुम्, अदु निर, सत्व प्रकृतियान इवऩुक्कु भगवद प्रीतिक्कु मेल् पट्ट नरकमिल्फ्. अन्न भगवदप्रीति शमिप्पदुम् पिन्नु क्षमैकॊळ्ळिल्, “सुहृदंसर्वभूतानां” ऎन्नु पडि निसर्ग सुहृत्तान ईश्वरनुडैय अप्रीति शमिप्पिक्कु मळवु निवऩुक्कु अरुस्तुद मायिरुक्कु. इ निरादवऩुक्कु स्वामि विषयल् प्रावण्यमुम् कैर रूपमान मोक्षल् अभिरुचियुम् शङ्किक्क अडुक्कुम्.
 
@@ -6683,7 +6683,7 @@ donde **se menciona** la eliminación de obstáculos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 शास्त्रीय नियमगळन्नु रहस्यदल्लि अनुसन्धान माडुव स्थळ
 
@@ -7061,7 +7061,7 @@ y este último para **obtener** los beneficios respectivos.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 निग्रहानुदयायाद्या परा तत्तलाये ॥
 
@@ -7797,7 +7797,7 @@ Tal es la opinión de los académicos competentes.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अनुजा
 
@@ -8355,7 +8355,7 @@ y también de **presagios**, signos, sueños y similares.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सुसङ्कर्ध कुलचरण देशादि समः ॥ 24to नियोगै ग्यानां नियमयितुरादेरभिमतम् ।
 
@@ -8531,7 +8531,7 @@ y también de **presagios**, signos, sueños y similares.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इति श्रीमद्र हस्यत्रयसारदल्लि शास्त्रियनियमनाधिकारक्कॆ सारचन्द्रिका व्याख्यॆयु समाप्त. श्रीमते निगमान्त महादेशिकाय नमः
 

@@ -99,7 +99,7 @@ que **espera** una oportunidad (para **ayudarlo**),
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 रक्षकस्सॆर्व सिद्धान्ते मेदान्तकेषुच गीयते ॥
 

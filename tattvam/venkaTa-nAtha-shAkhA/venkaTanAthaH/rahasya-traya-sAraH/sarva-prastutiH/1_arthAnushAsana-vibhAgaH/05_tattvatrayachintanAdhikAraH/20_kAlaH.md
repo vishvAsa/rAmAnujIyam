@@ -211,7 +211,7 @@ by such divisions as kalā (1/30 of muhūrta ), kāṣṭha (1/30 of kāla) and 
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 तक्रयाधिकारः
 

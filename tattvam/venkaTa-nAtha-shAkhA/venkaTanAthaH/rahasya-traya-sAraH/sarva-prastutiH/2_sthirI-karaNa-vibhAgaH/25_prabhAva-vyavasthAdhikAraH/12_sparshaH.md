@@ -622,7 +622,7 @@ Bhagavān alguna vez **está** muy lejos del hombre que siempre los **come**. "
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 एषासा सर्व मन्त्राणां दीक्षॆक्याह मुनिस्टृ यन ॥
 
@@ -869,7 +869,7 @@ el señor del mundo,
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सुराकल्पं हि तत् ज्ञेयं तसा द्यत्तेन वर्जयेत्, ॥ 6) प्रॆ माजकसि कीलालं यस सैशेद्वै ष वो नरः ।
 

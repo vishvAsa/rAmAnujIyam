@@ -173,7 +173,7 @@ and being self-luminous (i.e.) being luminous without requiring anything else to
 स्वयम्प्रकाशत्वयोस्साधारण्ये धर्मधर्मिभावव्यवस्था कथं सिध्यतीत्यत्राह।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 धर्मधर्मि ज्ञानगळ असाधारणाकार
 

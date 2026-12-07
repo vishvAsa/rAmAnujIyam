@@ -287,7 +287,7 @@ como **establecido** en la tradición de los sabios.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ऎनु श्री विष्णु तत्वादिहळिक्टॊन्न आचार्यानुज्ञॆ 3 यॆम्मायित्तु.
 

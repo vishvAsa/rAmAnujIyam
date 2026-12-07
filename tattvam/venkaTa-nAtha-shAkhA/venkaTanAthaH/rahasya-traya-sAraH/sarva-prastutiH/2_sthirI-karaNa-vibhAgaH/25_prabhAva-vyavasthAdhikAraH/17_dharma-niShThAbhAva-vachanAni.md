@@ -517,7 +517,7 @@ Hasta que los cuerpos caracterizados por cosas como Brahmanidad **sean expulsado
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 अहैयाल् प्रपन्ननुक्सुवर् ब्राह्मण्यादि विशिष्ट शरीरनं् विडुमळवुम् अव्टो जात्यादिहळुक्ळीडान भगवदाज्ञ्ञानुषालनम् कर्रन्यम्
 

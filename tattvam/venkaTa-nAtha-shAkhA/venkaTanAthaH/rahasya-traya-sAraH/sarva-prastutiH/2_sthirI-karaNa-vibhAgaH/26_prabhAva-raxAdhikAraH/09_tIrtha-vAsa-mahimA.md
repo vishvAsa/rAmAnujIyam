@@ -538,7 +538,7 @@ This much superiority they have.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 भगवत्प रिवादादीनां पातकत्के प्रमाणानि
 
@@ -626,7 +626,7 @@ Esto **se muestra** también en el caso de Prapannas de quien **se dice**:
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 कथक सा द मह जु!
 
@@ -726,7 +726,7 @@ a saber, **apariencia**, **llevando** el nombre de Bhagavān, **residencia** en 
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 4) स्म ृतिमात्राघनाशेन पवित्रेण च शांर्गिणा ।
 

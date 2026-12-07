@@ -468,7 +468,7 @@ p.ej. Ananta (es decir) Adiśeṣa, Garuḍa y Viṣvaksena.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्रहस्यत्रय सारे
 

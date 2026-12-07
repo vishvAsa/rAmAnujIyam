@@ -707,7 +707,7 @@ described in all the Vedas ;
 (सा।सं) वर्णं प्रीतिपूर्वमाश्रयन्तिचेत्।
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 ओरुरुवं पून्नुरुवम् ऒन्नु कॆन्दी ऒनु माकडलुरुव मॊत्तु निन्न
 
@@ -880,7 +880,7 @@ by uttering the origin of all Veda, namely, the syllable aum with three mātras 
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 सर्ववेद सारभूत प्रणव प्रति पाद्यतॆ.
 

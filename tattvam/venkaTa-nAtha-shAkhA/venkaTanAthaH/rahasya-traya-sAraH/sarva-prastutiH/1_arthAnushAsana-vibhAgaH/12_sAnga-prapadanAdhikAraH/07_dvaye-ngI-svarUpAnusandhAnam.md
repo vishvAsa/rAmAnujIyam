@@ -231,7 +231,7 @@ y que **contiene** dentro de él, en una forma implícita, la súplica de protec
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 (आळ-स्तोत्र 60)
 

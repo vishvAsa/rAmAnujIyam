@@ -304,7 +304,7 @@ con argumentos engañosos inconsistentes con los Vedas;
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 काणाद शाक्कपापण्डैः त्रयीधर्मो विलोपितः । श्रिदण्ड धारणा प्र १र्वं विष्णुना रक्षितात्रयी ॥
 

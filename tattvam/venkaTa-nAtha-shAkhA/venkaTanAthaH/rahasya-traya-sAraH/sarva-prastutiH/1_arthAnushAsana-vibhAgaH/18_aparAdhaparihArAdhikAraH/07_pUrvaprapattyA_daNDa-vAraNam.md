@@ -213,7 +213,7 @@ Esto es (fácilmente) **respondido** por una contra-cheque:-
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 बुद्धिपूर्वोत्तराघवन्नू आरम्भदल्ले मोक्षार्थ प्रपत्तियल्लि सेरिसि माडिदरेनु ऎम्ब पक्ष निरास
 
@@ -352,7 +352,7 @@ opuesto a lo que se indica en Śrī Bhāṣya y en otros lugares.
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 इप्पडियाहट्टु मॆभाष्यादिविरुद्ध माहैयाले सिद्धानम्, 1) उषस्ति प्रकृतिहळान ब्रह्मनिष्ठरळुडैय अनुष्ठानत्तु कुव विरुद्ध म्.
 
@@ -713,7 +713,7 @@ y **No se contradice** en el caso de los delitos **cometidos** deliberadamente d
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 श्रीमद्रहस्यप्रियसारे
 
@@ -1073,7 +1073,7 @@ Porque **no se ha dicho**
 
 </details>
 
-<details><summary>माडभूषणं कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
+<details><summary>माडभूषण-कृष्णमाचार्यः (क) (यान्त्रिक-पाठः)</summary>
 
 स्वहेतुत्वधियं रुन्दे कॆम्पुनः सहकारिणाम् ॥
 
