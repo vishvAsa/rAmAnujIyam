@@ -571,6 +571,5 @@ perish utterly along with the story of their lives.
 परदेवदाबारमार्त्यादिगारम् मुऱ्ऱुम्
 ---
 तत्त्वबेडिगै मुऱ्ऱिऱ्ऱु
-श्रीमते निगमान्द महादेशिगाय नमः
 </details>
 </details>
