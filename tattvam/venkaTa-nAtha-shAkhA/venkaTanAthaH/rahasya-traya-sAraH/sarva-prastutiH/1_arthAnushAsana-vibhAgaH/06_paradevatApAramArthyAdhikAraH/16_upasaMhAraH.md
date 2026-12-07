@@ -569,7 +569,7 @@ perish utterly along with the story of their lives.
 <details><summary>उत्तमूर्-वीरराघवः (यान्त्रिक-पाठः)</summary>
 
 परदेवदाबारमार्त्यादिगारम् मुऱ्ऱुम्
-—o—o—
+---
 तत्त्वबेडिगै मुऱ्ऱिऱ्ऱु
 श्रीमते निगमान्द महादेशिगाय नमः
 </details>
