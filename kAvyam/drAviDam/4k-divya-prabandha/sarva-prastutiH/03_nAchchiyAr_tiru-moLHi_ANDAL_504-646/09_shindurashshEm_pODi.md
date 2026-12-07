@@ -2,7 +2,272 @@
 title = "०९ शिन्दुरच्चॆम् पॊडिप्पोल्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+sIthAp pirAtti had expressed doubt about her existence, when hanuman was about to return to kishkindhA \[from lankA\], as said in SrI rAmAyaNam sundhara kANdam 39-22 “*gathE hi hariSArdhUla punar AgamanAya thu* l *prANAnAmapi sandhEhO mama syAn nAthra samSaya*: ll” (Oh, hanuman, the head of monkeys! Even though you are now going in order to return to this place, it is doubtful if I would exist \[when you return\]. There is no doubt in this). Just as sIthAp pirAtti had mentioned here about her being alive, ANdAL too had experienced that state of whether she would be able to sustain herself or not. sIthAp pirAtti had a messenger who could go there \[where her beloved was located\] and convey her message. ANdAL did not have any messenger who could go \[to her beloved\] and convey her message. In the previous thirumozhi (8^(th) decad), the clouds, which she had ordained to go to thiruvEngadamudaiyAn and convey her message, did not move from that place and showered the rains which they had held. Due to those rains, flowers etc which appear during that season, started budding. Among them, some just started blossoming, some had already blossomed. These entities, with their beauty, started reminding ANdAL about the divine form of emperumAn as well as specific limbs such as eyes etc. Whichever material she saw, started torturing her. This 9^(th) *thirumozhi* (divine words of ninth decad) mentions these. This stage developed further and the next \[10^(th)\] decad speaks about how it became extremely difficult for her to sustain her life. Thus, these two divine decads, together, reveal the condition of ANdAL, much similar to the condition that befell nammAzhwAr in his thiruvAimozhi 9-5 “*innuyuirchchEval*”.
+
+- pAsuram 1 – sindhurach chembodi
+- pAsuram 2 – pOrk kaLiRu
+- pAsuram 3 – karuviLai oN
+- pAsuram 4 – paimbozhil vAzh
+- pAsuram 5 – thunga malar
+- pAsuram 6 – nARu naRum
+- pAsuram 7 – inRu vandhu
+- pAsuram 8 – kAlai ezhundhirundhu
+- pAsuram 9 – kOngalarum pozhil
+- pAsuram 10 – sandhodu kAragilum
+
+Next, we will consider the 1^(st) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+nAchchiyAr thirumozhi
+
+In the eighth padhigam, ANdAL was in a sorrowful state, viz. her sustenance itself was in doubt. Clouds were there in order to go to emperumAn and inform him of her state.  However, without going anywhere, they rained off their contents and disappeared totally. Due to the rainfall, lot of flowers blossomed there. Those flowers reminded her of emperumAn’s divine limbs and divine form, and started torturing her. We see in the world that objects such as moon, breeze, flower etc which give happiness when united with beloved, give suffering when separated. With emperumAn’s separation troubling her deeply, she reveals how they \[the above-mentioned objects\] make her difficult to sustain herself, both in this and in the next (10^(th)) padhigams. She undergoes the same experience in these two padhigams which nammAzhwAr underwent in the padhigam “innuyirch chEval” (thiruvAimozhi 9-5 padhigam). This padhigam relates to her experience with thirumAlirunjOlai emperumAn.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः श्री वानाचल महामुनये नमः
+
+नाच्चियार् तिरुमोऴि
+
+\<\< आठवां तिरुमोऴि
+
+आठवें दशक में आण्डाळ् (गोदाम्बा) दुःखी थी अर्थात उसके अस्तित्व पर प्रश्नचिन्ह लगा था। वहाँ कुछ मेघ थे भगवान के पास जाकर इसकी दशा के बारे में बताने। परंतु वे कहीं नहीं ग‌ए, और पूरा जल बरसकर पूर्णतः अदृश्य हो गए। भरपूर वर्षा के कारण उस स्थान पर बहुत-से पुष्प खिले। वे सारे पुष्प इसे भगवान के दिव्य अंग और दिव्य‌ रूप की स्मरण‌ दिलाकार सताने लगे। हम देख सकते हैं कि जो चंद्रमा, मंद पवन, पुष्प आदि प्रियतम के मिलन में प्रसन्नता देनेवाली वस्तुएं हैं, वही विरह में कष्ट देती हैं। भगवान के विरह में पीड़ाग्रस्त होकर आण्डाळ्, इस दशक‌ और अगले में, यह व्यक्त करती है कि ये \[ऊपर दी गई\] वस्तुएं कैसे इसके अस्तित्व को कठिन कर रही हैं। इन‌ दो दशकों में आण्डाळ् का अनुभव श्री शठकोप स्वामी (नम्माऴ्वार्) के “इन्नुयिर्च् चेवल्” (तिरुवाय्मोऴि ९.५) दशक के अनुभव जैसा है। यह दशक उसके तिरुमालिरुञ्जोलै सुंदर-बाहु भगवान के अनुभव के संदर्भ में है।
+
+पहला पासुरम्। वह कहती है कि किरिमदाना‌ कीडों ने तिरुमालिरुञ्जोलै (मदुरै में वृषभाद्रि) को पूरी तरह से ढँक दिया है। वह अचंभित होकर सोचती है कि भगवान संदरबाहु (अऴगर/सुंदरत्तोळुडैयान्/कल्लऴगर ये तिरुमालिरुञ्जोलै के भगवान श्रीमन्नारायण के दिव्य नाम हैं) द्वारा बिछाए गए जाल से हमारा छुटना क्या संभव है?
+
+*सिंदूरच् चॆम्बॊडि पोल् तिरुमालिरुञ्जोलै ऎङ्गुम्  
+इन्दिरगोपङ्गळे ऎऴुन्दुम् परन्दिट्टनवाल्  
+मन्दरम् नाट्टि अन्ऱु मधुरक् कॊऴुञ्जाऱु कोण्ड  
+सुन्दरत्तोळ् उडैयान् सुऴलैयिल् निन्ऱु उय्दुङ्गॊलो?*
+
+तिरुमालिरुञ्जोलै पर, लाल रंग के किरिमदाने कीड़े ऊपर उठे हैं और सभी दिशाओं में फैल रहे हैं। हाय! भगवान सुंदरबाहु (सुंदरत्तोळुडैयान्, तिरुमालिरुञ्जोलै के भगवान) जिसने, देवताओं की शरणागति पर उनके लिए अमृत निकालने में सहायता करने के हेतु, मन्थर पर्वत से क्षीरसागर को मथकर, उसमें से अमृत रस के समान बाहर निकलने वाली पिराट्टि (माँ श्रीमहालक्ष्मी) को ले लिया, क्या हम उस भगवान के बिछाए जाल से बच पाएँगे?
+
+दूसरा पासुरम्। मैंने भगवान अऴगर् के कंधों पर सजी माला को चाहा। उसके कारण जो मुझे सहना पड़ा, उन कष्टों को मैं किसे व्यक्त करूँ?
+
+*पोऱ् कळिऱु पॊरुम् मालिरुञ्जोलै अम्पूम्बुऱविल्  
+-क् कॊडि मुल्लैगळुम् तवळ नगै काट्टुगिन्ऱ  
+काऱ्-क्कॊळ् पडाक्कळ् निन्ऱु कऴऱिच् चिरिक्कत् तरियेन्  
+आर्क्किडुगो? तोऴि! अवन् तार् सॆय्द पूसलैये*
+
+तिरुमालिरुञ्जोलै एक ऐसा क्षेत्र है, जहाँ युद्ध के हाथी, एक दूसरे के साथ लड़ाई और क्रीड़ा करते हैं। तिरुमालिरुञ्जोलै पहाड़ के ढलानों पर आए मोगरे की कलियाँ मुझे भगवान अऴगर् के शुभ्र स्मिता का स्मरण कराती हैं।‌ पडा (तमिऴ् भाषा में एक औषधीय सुखा मेवा) के पुष्प मानो मेरे सामने दृढ़ खड़े होकर मंद मुस्कुरा रहे हैं, जैसे कह रहे हों, “तुम मुझसे नहीं बच सकती”। इसलिए मैं स्वयं को नहीं टिका पा रही। हे सखी! किससे व्यक्त करूँ कि‌ उसके दिव्य स्कंधों पर विद्यमान माला‌ मुझे मोहित कर रही है?
+
+तीसरा पासुरम्। भगवान के दिव्य वर्ण से मिलते हुए सुमनों को देखकर वह पूछती है, “क्या उसने जो किया वह उचित है?”
+
+*करुविळै ऒण्मलर्गाळ्! काया मलर्गाळ्! तिरुमाल्  
+उरुवॊळि काट्टुगिन्ऱीर ऎनक्कु उय्वऴक्कु ऒन्ऱु उरैयीर्  
+तिरुविळैयाडु तिण् तोळ् तिरुमालिरुञ्जोलै नम्बि  
+वरि वळैयिल् पुगुन्दु वन्दि पट्रुम् वऴक्कुळदे*
+
+हे सुंदर नील पुष्प! हे अंजन पुष्प (नील‌लोहित रंग का पुष्प)! तुम सब मुझे भगवान के दिव्य रूप का स्मरण कराते हो। कृपया मुझे बचने का कोई मार्ग बताओ। तिरुमालिरुञ्जोलै अऴगर्, जिसके दृढ़ कंधे हैं जहाँ पिराट्टी खेलती हैं, और जो सारे कल्याण गुणों से संपन्न हैं, क्या उसे इस प्रकार मेरे घर प्रवेश कर, बलपूर्वक मेरी चूड़ियाँ चुराना शोभा देती है?
+
+चौथा पासुरम्। उसे सताने वाले पाँच क्रूर अपराधियों की वह निन्दा करती है।
+
+*पैंबॊऴिल् वाऴ् कुयिल्गाळ्! मयिल्गाळ्! ऒण् करुविलैगाळ्!  
+वम्बक् कळङ्गनिगाळ्! वण्णप्पूवै नऱुमलर्गाळ्!  
+ऐम्बॆरुम् पादगर्गाळ! अणि‌ मालिरुञ्जोलै‌ निन्ऱ  
+ऎम्बॆरुमानुडैय निऱम् उङ्गळुक्कु ऎन् सॆय्वदे?*
+
+हे विशाल उपवनों में रहनेवाले कोयलों! हे मयूरों! हे सुंदर नील पुष्प! हे ताजे दारुहरिद्रा के फलों! हे सुंदर रंग के सुगंधित अंजन पुष्पों (नील‌लोहित रंग का पुष्प)! हे तुम पाँच अपराधियों! क्यों तुम सभी तिरुमालिरुञ्जोलै अऴगर् के सुंदर वर्ण के हो? (क्या ये मुझे सताने के लिए है?)
+
+पाँचवा पासुरम्। वहाँ के भौंरे, धाराएँ और कमल पुष्पों से वह पूछती है कि उसके लिए एक शरण बताए।
+
+*तुङ्ग मलर्प्पोऴिल् सूऴ् तिरुमालिरुञ्जोलै निन्ऱ  
+सॆङ्गण् करुमुगिलिन् तिरु उरुप् पोल् मलर् मेल्  
+तॊङ्गिय वण्डु इनङ्गाळ्! तॊगु पूञ्जुनैगाळ्! सुनैयिल्  
+तङ्गु सॆन्दामरैगाळ्! ऎनक्कु ओर् सरण् साट्रुमिने*
+
+हे भँवरों के झुंड जो फूलों पर ऐसे बसे हैं कि भगवान संदरबाहु/अऴगर् के दिव्य रूप के जैसे प्रतीत होते हैं, जिनका रूप श्याम रंग के मेघ के समान हैं और जिनके लाल नेत्र सुंदर कमल पुष्प के समान हैं, और जो कृपापूर्वक तिरुमालिरुञ्जोलै में खड़े हैं, जो उभरते पुष्पों से भरे उपवनों से घिरा हुआ है! हे एक साथ बहनेवाली सुंदर धाराएँ! हे लाल कमल पुष्प जो उन धाराओं में प्रफुल्लित हैं! कृपया मेरे लिए एक शरण बताईए।
+
+छठवां पासुरम्। वह भगवान अऴगर् के लिए एक सौ भाण्डों में मक्खन और एक सौ भाण्डों में खीर समर्पित करने की इच्छा रखती है। स्वामी रामानुजाचार्य ने क‌ई वर्षों बाद उसकी इच्छा को पूर्ण किया और गोदा देवी ने तब उन्हें “नम् कोयिल् अण्णर्” (मेरे श्रीरङ्गम् से आए हुए बड़े भाई) कहकर सम्मानित किया।
+
+*नारु नऱुम्पॊऴिल् मालिरुञ्जोलै नम्बिक्कु नान्  
+नूऱु तडाविल् वॆण्णॆय् वाय् नेर्न्दु परावि वैत्तेन्  
+नूऱु तडा निऱैन्द अक्कारवडिसिल् सॊन्नेन्  
+एऱु तिरुवुडैयान् इन्ऱु वन्दु इवै कॊळ्ळुङ्गॊलो?*
+
+भगवान सर्व कल्याण गुण संपन्न हैं और नित्य रूप से तिरुमालिरुञ्जोलै में स्थित हैं, जो सुगंधित धाराओं से भरपूर है। मैंने उस भगवान को सौ भाण्डों में मक्खन समर्पित किया, अपने वचन द्वारा। इसके अतिरिक्त, मैंने सौ भाण्डों में मीठी चावल की खीर (अक्कारवडिसिल्) समर्पित किया, अपने इन वचनों से। क्या भगवान अऴगर्, जिनकी संपत्ति प्रति दिन बढ़ती जा रही है, कृपापूर्वक आज इन प्रसादों को स्वीकार करेंगे?
+
+सातवां पासुरम्। वह कहती हैं कि यदी अऴगर् भगवान इन प्रसादों को स्वीकार करेंगे तो वह उनकी और भी अनेक कैंङ्कर्य करेगी।
+
+*इन्ऱु वन्दु इत्तनैयुम् अमुदु सॆय्दिडप् पेऱिल् नान्  
+ऒन्ऱु नूऱु आयिरमागक् कॊडुत्तुप् पिन्नुम् आळुम् सॆय्वन्  
+तॆन्ऱल् मणम् कमऴुम् तिरुमालिरुञ्जोलै तन्नुळ्  
+निन्ऱ पिरान् अडियेन् मनत्ते वन्दु नेर् पडिले*
+
+मेरे स्वामी अऴगर् तिरुमालिरुञ्जोलै पर्वत में नित्य वास करते हैं, जहाँ सुगंध देते हुए दक्षिण दिशा से शीतल पवन मंद गति से चल रहा है। यदी वे अऴगर् कृपापूर्वक इन सौ भाण्डों के मक्खन और सौ भाण्डों की चावल की खीर स्वीकारते हैं, और उतना ही नहीं, मेरे हृदय में भी नित्यवास करते हैं, तब मैं और शत सहस्त्र भाण्डे भरकर मक्खन और खीर समर्पित करूँगी और आगे क‌ई सेवाएँ भी करूँगी।
+
+आठवां पासुरम्। वह पूछती है कि क्या अऴगर् भगवान के आगमन का गौरैया द्वारा दी गई घोषणा सत्य है।
+
+*कालै ऎऴुन्दिरुन्दु करियर कुरुविक् कणङ्गळ्  
+मालिन् वरवु सॊल्लि मरुळ् पाडुदल् मॆय्म्मै कॊलो?  
+सोलै मलैप् पॆरुमान् तुवरापति ऎम्पेरुमान्  
+आलिन् इलैप् पॆरुमान् अवन् वार्त्तै उरैक्किन्ऱदे*
+
+काली गौरैया झुंड में, भोर सवेरे जागकर, उस परमात्मा के शब्द बोल रही हैं, जो तिरुमालिरुञ्जोलै के स्वामी हैं, द्वारका के राजा हैं और नरम वटपत्र पर लेटे हैं। ये चिड़िया आगमन की घोषणा मधुर स्वर – पण से कर रही हैं। क्या यह घटना सत्य होगा?
+
+नौंवा पासुरम्। कब मैं, जो अमलतास की भाँति स्वयं को नष्ट कर रही हूँ, भगवान के शंखनाद और धनुष की प्रत्यंचा के खींचने की ध्वनि सुन पाऊँगी?
+
+*कोन्गलरुम् पॊऴिल् मालिरुञ्जोलैयिल् कॊन्ऱैगळ् मेल्  
+तूङ्गु पॊन् मालैगळोडु उडनाय् निन्ऱु तूङ्गुगिन्ऱेन्  
+पूँगॊळ् तिरुमुगत्तु मडत्तु ऊदिय सङ्गॊलियुम्  
+सार्ङ्ग विल् नाणॊलियुम् तलैप्पॆय्वदु ऎङ्ग्यान्ऱु कॊलो*
+
+तिरुमालिरुञ्जोलै के कुंज में मलाबार नीम वृक्ष में फूल खिल रहे हैं। मैं बिना किसी उपयोग के उसी प्रकार हूँ जैसे कि सुवर्ण रंग की मालाएँ जो अमलतास के ऊपरी भाग से लटक रहे हैं, जो तिरुमालिरुञ्जोलै के पर्वतों के ढलानों पर दिखते हैं। कब श्री पाञ्चजन्य शंख का नाद, जो भगवान के सुंदर ओंठ पर रखा जाता है, और उनके धनुष शार्ङ्गम् की प्रत्यंचा चढ़ाने की ध्वनि मुझ तक पहुँचेंगी?
+
+दसवां पासुरम्। वह इस दशक को गानेवालों को प्राप्त लाभ को व्यक्त करते हुए इस दशक को विराम देती है।
+
+*सन्दॊडु कारगिलुम् सुमन्दु तडङ्गळ् पॊरुदु  
+वन्दिऴियुम् सिलम्बाऱुडै मालिरुञ्जोलै निन्ऱ  
+सुन्दरनै सुरुम्बार् कुऴल् कोदै तॊगुत्तुरैत्त  
+सॆन्दमिऴ् पत्तुम् वल्लार् तिरुमाल् अडि सेर्वर्गळे*
+
+तिरुमालिरुञ्जोलै में नूपुर गंगा नाम की धारा दोनों तटों को तोड़कर, चन्दन और अगरु वृक्षों को लेकर बहती है। भगवान अऴगर् तिरुमालिरुञ्जोलै में नित्य वास कर रहे हैं। गोदा (आण्डाळ्) ने,‌ जो भृंग गूंजने वाले सुंदर केशों वाली है, कृपापूर्वक दस पाशुरम् की रचना की उस तिरुमालिरुञ्जोलै के भगवान पर। जिनमें इन दस पाशुरों को पाठ करने का सामर्थ्य है, वे श्रीमन्नारायण के दिव्य श्रीचरणों को प्राप्त करेंगे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+[]()[]()[]()[]()[]()[]()नाच्चियार् तिरुमॊळि
+
+ऎंटनॆय पधिगंनल्लि, आंडाळ् दुःखद स्थितियल्लिद्दरु, अंदरॆ, आकॆय उळियुविकॆये अनुमानवागित्तु. ऎम्पॆरुमान् बळिगॆ होगि अवळ स्थितियन्नु तिळिसलु मोडगळु अल्लिद्दवु. आदाग्यू, अवरु ऎल्लियू होगदॆ, अवरु तम्म विषयगळ मळॆयन्नु सुरिदु संपूर्णवागि कण्मरॆयादवु. मळॆयिंदागि साकष्टु हूवुगळु अरळिद्दवु. आ हूवुगळु अवळिगॆ ऎंपॆरुमान्‌न दिव्य अंगगळु मत्तु दैवीक रूपवन्नु नॆनपिसि अवळन्नु हिंसिसलु प्रारंभिसिदवु. चंद्र, तंगाळि, हूवु मुंताद वस्तुगळु प्रियरॊडनॆ बॆरॆताग आनंदवन्नु नीडुत्तवॆ मत्तु बेर्पट्टाग दुःखवन्नु नीडुत्तवॆ ऎंबुदन्नु नावु जगत्तिनल्लि नोडुत्तेवॆ. ऎंपॆरुमान्‌न अगलिकॆयु अवळन्नु आळवागि तॊंदरॆगॊळिसुवुदरॊंदिगॆ, इदु मत्तु मुंदिन (10 ने) पधिगम्‌गळल्लि अवळु (मेलॆ तिळिसिद वस्तुगळु) तन्नन्नु तानु उळिसिकॊळ्ळवुदु हेगॆ कष्टकरवागिसुत्तदॆ ऎंबुदन्नु बहिरंगपडिसुत्ताळॆ. नम्माळ्वार् अवरु “इन्नुयिर् चेवल्” (तिरुवाय् मॊळि 9-5 पधिगं) नल्लि अनुभविसिद अदे अनुभववन्नु ई ऎरडु पधिगम्‌गळल्लि अवळु अनुभविसुत्ताळॆ. ई पधिगं तिरुमालिरुंशोलै ऎंपॆरुमान् अवरॊंदिगिन अवळ अनुभवक्कॆ संबंधिसिदॆ.
+
+**मॊदलने पासुरं.** मिणुकु हुळु (पतंग जातिय) कीटगळु तिरुमालिरुंशोलै अन्नु नावु नोडद हागॆ मरॆमाडिवॆ ऎंदु अवरु हेळुत्तारॆ. अळगरु \[अळगर् अथवा कल्लळगर् अथवा सुंदरत्तोळ्  उडैयान् ऎंबुदु तिरुमालिरुंशोलैनल्लि नॆलॆसिरुव ऎंपॆरुमान् अवर दैवीक हॆसरु\] हरडिद जालदिंद नावु पारागुत्तेवॆये ऎंदु अवळु आश्चर्य पडुत्ताळॆ.
+
+शिंधुरं शॆम् पॊडि पोल् तिरुमालिरुंशोलै ऎंगुम्
+
+इंदिरगोपन्गळे ऎऴुंदुं परंदिट्टनवाल्
+
+मन्दरम् नाट्टि अन्रु मदुरक्कॊळुंशारु कॊंड
+
+सुंदरत्तोळ् उडैयान् शुळलैयिल् निन्रु उय्दुन्गॊलो
+
+तिरुमालिरुंशोलैनल्लि, मनुकु हुळु कीटगळु (विविध पतंगगळु), कॆंपु बण्णदल्लि, ऎल्लॆडॆ बॆळॆदु, हरडिकॊंडिवॆ. अय्यो! देवतॆगळु अवनिगॆ शरणादाग अवर सहायक्कॆंदु क्षीरसागरवन्नु मंथर पर्वतदिंद मथिसिदाग अमृत रसदंतिरुव देवियन्नु तॆगॆदुकॊंड ऎंपॆरुमान् सुंदरत्तोळुडैयान् (तिरुमालिरुंशोलैनल्लि ऎंपॆरुमान्) ऎसॆद बलॆयिंद नावु तप्पिसिकॊळ्ळुत्तेवॆये?
+
+**ऎरडने पासुरं.** ऎंपॆरुमान् अळगरु तम्म भुजद मेलॆ धरिसिरुव मालॆयन्नु नानु बयसिद्दॆ. आ कारणदिंद नानु सहिसिद नन्न संकटगळन्नु यारिगॆ तिळिसलि?
+
+पोर् कळिरु पॊरुम् मालिरुंशोलै अंपूम्बुरविल्
+
+तार् कॊडि मुल्लैगळुम् दवळनगै काट्टुगिन्र
+
+कार् कोळ् पडाक्कळ् निन्रु कळरि शिरिक्क तरियेन्
+
+आर्किडुगो? तोळी? अवन् तार् शॆय्द पूशलैये
+
+तिरुमालिरुंशोलै ऎंबुदु युद्धदल्लि तॊडगिरुव आनॆगळु परस्पर कादाडुव मत्तु आडुव स्थळवागिदॆ. तिरुमालिरुंशोलै पर्वतद इळिजारिन बळ्ळिगळ मल्लिगॆ हूविन मॊग्गुगळु ननगॆ अळगर बिळिय नगुवन्नु नॆनपिसुत्तवॆ. पादद (औषधीय अडिकॆ) सस्यद हूवुगळु दृढवागि निंतिरुवंतॆ मत्तु “नीवु नन्निंद तप्पिसिकॊळ्ळलु साध्यविल्ल” ऎंबंतॆ नन्नन्नु नोडि नगुत्तिरुवंतॆ कंडुबरुत्तवॆ. अदरिंदागि नन्नन्नु नानु उळिसिकॊळ्ळलु साध्यवागुत्तिल्ल. ओ गॆळॆति! अवन दिव्य भुजगळ मेलिन मालॆयिंद ननगॆ उंटाद दिग्भ्रमॆयन्नु नानु यारल्लि बहिरंगपडिसलि?
+
+**मूरने पासुरं.** अवन दिव्य मैकांतिगॆ हॊंदिकॆयागुव हूवुगळन्नु नोडुत्ता, “अवनु माडिद्दु सरियागिदॆये?” ऎंदु केळुत्ताळॆ.
+
+करुविळै ऒण् मलर्गाळ्! काया मलर्गाळ्! तिरुमाल्
+
+उरु ऒळि काट्टुगिन्रीर् ऎनक्कु उय्वळक्कु ऒन्रु उरैयीर् 
+
+तिरुविळैयाडु तिण् तोळ् तिरुमालिरुंशोलै नंबि
+
+वरि वळैयिल् पुगुंदु वंदि पत्तुम् वळक्कु उळदे
+
+ओह् सुंदरवाद करुविळै हूवुगळे! (कडु नीलि हूवुगळन्नु हॊंदिरुव बळ्ळि)! ओ कायांबु हूवुगळे! (कडु नेरळॆ हूवुगळु)! नीवु ननगॆ तिरुमाल्‌न दैवीक रूपवन्नु नॆनपिसुत्तीरि. दयविट्टु तप्पिसिकॊळ्ळलु ऒंदु मार्गवन्नु हेळि. देवियॊडनॆ आडुव बलिष्ठ भुजगळन्नु हॊंदिरुव मत्तु तन्न गुणगळल्लि संपूर्णतॆयन्नु हॊंदिरुव तिरुमालिरुंशोलै अळगरु नन्न मनॆगॆ नुग्गि नन्न बळॆगळन्नु बलवंतवागि दोचुवुदु सरिये?
+
+**नाल्कनॆय पासुरं**. अवळन्नु हिंसिसुत्तिरुव ऐदु क्रूर अपराधिगळन्नु अवळु खंडिसुत्ताळॆ.
+
+पैम्बॊळिल्वाळ् कुयिल्गाळ्! मयिल्गाळ् ऒण् करुविळैगाळ्!
+
+वंबकळंकनिगाळ्! वण्णपूवै नरुमलर्गाळ्!!
+
+ऐंबॆरुम् पातकर्गाळ् अणि मालिरुंशोलै निन्र
+
+ऎम्पॆरुमानुडैय निरं उंगळुक्कु ऎन् शॆय्वदे?
+
+विशालवाद उद्यानगळल्लि वासिसुव ओ कोगिलॆगळे! ओ नविलुगळे! ओह् सुंदरवाद करुविळै हूवुगळे! (कडु नीलि हूवुगळन्नु हॊंदिरुव काडु बळ्ळि)! ओह् ताजा नेरळॆ हण्णुगळे! ओह् कया (कडु नेरळॆ) हूवुगळु सुंदरवाद बण्ण मत्तु परिमळदॊंदिगॆ! ऒट्टिनल्लि ऐवरु अपराधिगळु! निम्मॆल्लरिगू तिरुमालिरुंशोलैअळगर सुंदर मैबण्ण एकॆ इदॆ? (इदु नन्नन्नु हिंसिसुवुदक्के?)
+
+**ऐदने पासुरं.**  अवळु तनगॆ आश्रयवन्नु हेळलु अल्लिरुव दुंबिगळु, तॊरॆगळु मत्तु कमलद हूवुगळन्नु केळुत्ताळॆ.
+
+तुंग मलर्पॊलिळ् शूळ् तिरुमालिरुंशोलै निन्र
+
+शॆंगण्  करुमुगिलिन् तिरु उरु पोल् मलर् मेल्
+
+तॊंगिय  वंडिनंगाळ्! तॊगु पूंजुनैगाळ्!  शुनैयिल्
+
+तंगु शॆंतामरैगाळ् ऎनक्कु ओर् शरण् शाट्रुमिने
+
+कडुमोडदंतह सुंदर रूपवन्नू सुंदर कमलद हूविनंतह कॆंबण्णद कण्णुगळन्नू हॊंदिरुव, उदयोन्मुख हूतोटगळिंद सुत्तुवरिद तिरुमालिरुंशोलैनल्लि करुणामयियागि निंत अजगर ऎंपॆरुमान्‌न सुंदर रूपदंतॆ तोरुव पुष्पगळ मेलॆ नॆलॆसिरुव दुंबिगळ समूहवे! ओह्! जॊतॆगिरुव सुंदरवाद हॊळॆगळे! आ हॊळॆगळल्लिरुव कॆंपु कमलद हूवुगळे! दयविट्टु ननगॆ आश्रयवन्नु तिळिसि.
+
+**आरने पासुरं.** अवळु नूरु मडकॆ बॆण्णॆ मत्तु नूरु मडकॆ सक्करॆ पॊंगल् अन्नवन्नु अळगर् ऎंपॆरुमान्‌गॆ सल्लिसलु बयसुत्ताळॆ. ऎंपॆरुमानरु अनेक वर्षगळ नंतर आकॆय आसॆयन्नु पूरैसिदरु मत्तु इदु आंडाळ् अवरिंद “नम् कोयिल् अण्णार् (श्रीरंगदिंद नन्न हिरिय सहोदर)” ऎंदु आचरिसलायितु.
+
+नारु नरुम्पॊळिल् मालिरुंशोलै नंबिक्कु नान्
+
+नूरु तडाविल् वॆण्णै वाय्  नेर्न्दु परावि वैत्तेन्
+
+नूरु तडा निरैन्द अक्कारवडिशिल्  शॊन्नेन्
+
+एरु तिरुवुडैयान् इन्रु वंदु इवै कॊळ्ळुन्गॊलो?
+
+ऎंपॆरुमान् तन्न गुणगळल्लि संपूर्णतॆयन्नु हॊंदिद्दानॆ मत्तु सुगंधदिंद तुंबिद तॊरॆगळन्नु हॊंदिरुव  तिरुमालिरुंशोलैनल्लि शाश्वतवागि नॆलॆसिद्दानॆ. नानु नूरु पात्रॆगळल्लि बॆण्णॆयन्नु नन्न मातिन मूलक आ ऎंपॆरुमान्‌गॆ सल्लिसिदॆ. इदल्लदॆ, नानु ई पदगळ मूलक नूरु मडकॆगळल्लि सिहियाद सक्करॆ पॊंगल् अन्नवन्नु सल्लिसिदॆ. दिनदिंद दिनक्कॆ संपत्तु हॆच्चुत्तिरुव अळगर् ऎंपॆरुमान् ई ऎरडु कॊडुगॆगळन्नु करुणॆयिंद इंदु स्वीकरिसुत्तारॆये?
+
+**एळने पासुरं**. अळगर् ऎंपॆरुमान् तन्न अर्पणॆगळन्नु स्वीकरिसिदरॆ, अवळु अवनिगॆ हॆच्चु हॆच्चु कैंकर्यगळन्नु नडॆसुत्तेनॆंदु हेळुत्ताळॆ.
+
+इन्रु वंदु इत्तनैयुम् अमुदु शॆय्दिड पॆरिल् नान्
+
+ऒन्रु  नूरायिरमाग कॊडुत्तु पिन्नुम् आळुम् शॆय्वन्
+
+तॆन्रल् मणं कमळुम् तिरुमालैशोलै तन्रुळ्
+
+निन्र  पिरान् अडियेन् मनत्ते वंदु नेर् पडिले
+
+दक्षिणद तंगाळियु सुगंधदिंद बीसुत्तिरुव तिरुमालिरुंशोलै पर्वतदल्लि नन्न ऒडॆय अळगर् शाश्वतवागि नॆलॆसिद्दानॆ. आ अळगनु करुणॆयिंद नूरु मडिकॆ बॆण्णॆ मत्तु नूरु मडिकॆ सक्करॆ अन्नवन्नु सेविसिदरॆ, अष्टक्के निल्लदॆ अवनु नन्न मनस्सिनल्लि नॆलॆसिद्दरॆ, नानु नूरारु साविर बॆण्णॆ मत्तु सक्करॆ पॊंगल् अन्नवन्नु सल्लिसुत्तेनॆ मत्तु अवनिगॆ मत्तष्टु कैंकर्यगळन्नु नडॆसुत्तेनॆ.
+
+**ऎंटनॆय पासुरं**. गुब्बच्चिगळु माडिद अळगर आगमनद घोषणॆ निजवे ऎंदु अवळु केळुत्ताळॆ.
+
+कालै ऎळुन्दिरुंदु करिय कुरुवि गणंगळ्
+
+मालिन् वरवु शॊल्लि मरुळ् पाडुदल् मॆय्मॆय् कॊलो?
+
+शोलै मलै पॆरुमान् तुवरापति ऎंपॆरुमान्
+
+आलिन् इलै पॆरुमान् अवन् वार्तै  उरैकिन्रदे 
+
+कप्पु बण्णद गुब्बच्चिगळ गुंपुगळु, बॆळिग्गॆ बेगनॆ ऎद्दु, श्री द्वारकद राज मत्तु कोमलवाद आलद ऎलॆय मेलॆ मलगिरुव तिरुमालिरुंशोलै अधिपतियाद परमात्मन मातुगळन्नु हेळुत्तिवॆ. अवु  तम्म मधुर गायनदिंद अळगर आगमनवन्नु प्रकटिसुत्तिवॆ. इदु संभविसुत्तदॆये?
+
+**ऒंभत्तने पासुरं**. कक्कॆ मरदंतॆ (भारतीय आराग्वध मर) व्यर्थवागुत्तिरुव नानु ऎंपॆरुमान्‌न शंखद ध्वनि मत्तु अवन बिल्लिन हुरि माडुव शब्दवन्नु यावाग केळुत्तेनॆ?
+
+कॊंगलरुम् पॊळिल् मालिरुंशोलैयिल् कॊन्रैगळ् मेल्
+
+तूंगु पॊन् मालैगळोडु उडनाय् निन्रु तूंगुगिन्रेन्
+
+पूंगॊळ् तिरुमुगत्तु मडुत्तु ऊदिय शंगॊलियुम्
+
+शार्न्ग विल् नाणॊलियुम् तलै पॆय्वदु ऎन्नान्रु कॊलो
+
+तिरुमालिरुंशोलै हॊन्नॆ मरगळु हूबिडुव तोपुगळन्नु हॊंदिदॆ. तिरुमालिरुंशोलै बॆट्टद इळिजारिनल्लि काणुव कक्कॆ मरगळ मेलॆ नेताडुव चिन्नद बण्णद मालॆगळंतॆ, नानु यावुदे बळकॆयिल्लदॆ उळिदिद्देनॆ. ऎंपॆरुमान्‌न सुंदरवाद तुटिगळ मेलॆ इरिसिद श्री पांचजन्यंन ध्वनि मत्तु अवन बिल्लिन नाणिन  ध्वनियु नन्न बळिगॆ बरुवुदु यावाग?
+
+**हत्तने पासुरं**. इदन्नु हाडुववरिगॆ उंटागुव फलवन्नु तिळिसुव मूलक अवळु ई पधिगवन्नु पूर्णगॊळिसुत्ताळॆ.
+
+शंदॊडु कार् अगिलुम् शुमन्दु तडंगळ् पॊरुदु
+
+वंदु इळियुम् शिलंबु आरु उडै मालिरुंशोलै निन्र
+
+सुंदरनै शुरुम्बार्  कुळल् कोदै तॊगुत्तु उरैत्त
+
+शॆंदमिळ् पत्तुम् वल्लार् तिरुमाल् अडि शेर्वर्गळे नूपुर गंगै ऎंबुदु तिरुमालिरुंशोलैनल्लि ऎरडू बदिगळल्लि श्रीगंधद मर मत्तु गरुड मरगळिंद कूडि हरियुव ऒंदु तॊरॆयागिदॆ. अळगर् ऎंपॆरुमान् तिरुमालिरुंशोलैनल्लि शाश्वतवागि नॆलॆसिद्दारॆ. जीरुंडॆगळ तरहद गुंगुरु कूदलु हॊंदिरुव आंडाळ्, तिरुमालिरुंशोलैनल्लि करुणामयियागि आ ऎंपॆरुमान् न मेलॆ हत्तु पासुरंगळन्नु रचिसिदळु. ई हत्तु पासुरंगळन्नु पठिसुव सामर्थ्यवुळ्ळवरु श्रीमान् नारायणन दिव्य पादगळन्नु पडॆयुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाच्चियार् तिरुमॊऴि
+
+कीऴ्प् पदिगत्तिल् आण्डाळ् नाच्चियार् मिगवुम् तुऩ्बमाऩ निलैयिल् इरुन्दाळ् – अदावदु इऩियुम् उयिर् तरिक्क मुडियुमा ऎऩ्ऱ सन्देहत्तुडऩ् इरुन्दाळ्। ऎम्बॆरुमाऩिडम् पोय्त् तऩ् निलैयै अऱिविक्क अङ्गे मेगङ्गळावदु इरुन्दऩ – अवैयुम् ऎङ्गुम् पोगामल्, मऴैयैप् पॊऴिन्दु मऱैन्दे पोयिऩ। अङ्गे पॆय्द मऴैयाल् ऎल्ला मलर्गळुम् मलर्न्दऩ। अव्वाऱु मलर्न्द मलर्गळ् ऎम्बॆरुमाऩुडैय तिरुमेऩिक्कुम् अऴगिय अवयवङ्गळुक्कुम् स्मारगमाग (ञाबगप्पडुत्तुम् विदत्तिल्) इरुन्दु कॊण्डु, इवळै नलियत् तॊडङ्गिऩ। अदावदु, तऩ् मणाळऩुडऩ् कूडियिरुक्कुम् कालत्तिल् इऩ्बत्तैक् कॊडुक्कुम् निला, तॆऩ्ऱल्, पुष्पम् पोऩ्ऱ पॊरुळ्गळ्, पिरिविले तुऩ्बत्तैक् कॊडुप्पदै उलगिल् काण्गिऱोमे। अप्पडि ऎम्बॆरुमाऩिऩ् पिरिवु इवळै मिगवुम् वाट्टि इवळै जीविक्क विडामल् सॆय्युम् निलैयै इन्द तिरुमॊऴियिलुम् इदऱ्कु अडुत्त तिरुमॊऴियिलुम् वॆळियिडुगिऱाळ्। इन्द इरण्डु पदिगङ्गळिलुम् नम्माऴ्वार् तिरुवाय्मॊऴियिल् “इऩ्ऩुयिर्च् चेवल्” पदिगत्तिल् अऩुबवित्त अदे निलैयै इवळ् अऩुबविक्किऱाळ्। इत्तिरुमॊऴि तिरुमालिरुञ्जोलै अऴगर् ऎम्बॆरुमाऩ् विषयमाऩ अऩुबवम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+नाच्चियार् तिरुमॊळि
+
+ऎनिमिदव पदिगमुलो, आंडाळ् अति शिथिलमैन स्थितिलो कॊन ऊपिरिलो गोचरिंचिंदि. भगवानुनि वद्दकु वॆळ्लि आमॆ स्थितिनि तॆलपडानिकि मेघालुन्नप्पटिकी, ऎक्कडिकी वॆळ्लकुंडा अक्कडे वर्षिंचि मॊत्तानिके मायमय्यायि. आ वर्षं कुरिसिन चोट्ल अनेक पुष्पालु विकसिंचायि. आ पुष्पालु भगवानुनि दिव्य अवयव सौंदर्यमुतो कूडिन आतडि दिव्य स्वरूपमु गुर्तु चेसि आमॆनु मरिंत बाध पॆट्ट सागायि. साधारणंगा ई प्रपंचमुलो निंडु चंद्रुडु, चल्लनि गालि, पुव्वुलु मॊदलैनवि तम प्रियुनितो उन्नप्पुडु संतोषान्नि कलिगिस्तायि, अदे प्रियुडु तनतो लेनप्पुडु बाधनु कलिगिस्तायि. तीव्र विहर वेदनतो बाधपडुतुंडडंतो, पैन पेर्कॊन्नवि आमॆनु ऎला कष्थ पॆडुतुन्नायो ई पदि पाशुरमुललो मरियु तरुवाति पदि पाशुरमुललो (10व पदिगमु) आमॆ तॆलिपिंदि. नम्माळ्वार्लु “इन्नुयिर् च्चेवल्”(तिरुवाय्मॊळि 9-5 पदिगं) लो अनुभविंचिन अनुभवान्नि आमॆ ई रॆंडु पदिगमुललो अनुभविस्तोंदि. ई पदिगमु तिरुमालिरुंजोलै ऎंबॆरुमानुनितो आमॆ अनुभवानिकि संबंधिंचिनदि.
+</details>
 
 ## ०१ शिन्दुरच्चॆम् पॊडिप्पोल्
 
@@ -162,6 +427,102 @@ Suzhalai - A reference to His cunning and deceptive nature. Instead of coming in
 सिन्दूरम्, इन्दिरगोबम्, मन्दरम्, मदुरम्, सुन्दरम्= वडसॊल् विगारङ्गळ्। उय्दु= उय् ऎऩ्ऩुम् विऩैप्पगुदियडियाप् पिऱन्द तऩ्मैप्पऩ्मै विऩैमुऱ्‌ऱु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*sindhurach chembodippOl thirumAlirum sOlai engum*  
+*indhirakObangaLE ezhundhum parandhittanavAl*  
+*mandharam nAtti anRu madhurak kozhum sARu koNda*  
+*sundharath thOLudaiyAn suzhalaiyil ninRu uydhungolO*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thirumAlirum sOlai engum* – in all the places seen in thirumAlirum sOlai  
+*indhirakObangaL* – cochineal insects  
+*sem* – reddish  
+*sindhurap podi pOl* – like vermillion powder  
+*ezhundhu* – rising up  
+*parandhittana* – have spread out  
+*Al* – alas!  
+*anRu* – during that time (when celestial entities had taken refuge, praying for nectar to be given to them, after churning the ocean)  
+*mandhara malai* – the mountain *manthara*  
+*nAtti* – anchoring it (as churning staff, in milky ocean)  
+(churning the ocean)  
+*kozhu madhuram* – sweetest  
+*sARu* – pirAtti, who is like the essence of nectar  
+*koNda* – one who accepted  
+*sundharath thOLudaiyAn* – lord who has the most beautiful shoulders  
+*suzhalaiyil ninRu* – from his web of intricate net  
+*uydhum kol* – will we escape?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Reddish cochineal insects, like vermillion powder, have risen up and spread out, covering all the places, which one could see on the hills at thirumAlirum sOlai. Alas! During the time when celestial entities took refuge under emperumAn, praying for nectar to be given to them after churning the ocean, emperumAn had anchored the *manthara* mountain in the middle of milky ocean, as the churning staff, and churned the ocean. He accepted pirAtti, who came out as essence of the sweetest nectar. Will we escape from the web of intricate net cast by the lord who has the most beautiful shoulders?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sindhurach chembodi ……. parandhittanavAl** – AndAL says “When we have separated from him, we thought that we could sustain ourselves by seeing his divine abode of thirumAlirum sOlai. However, even that did not fructify since the cochineal insects have covered the entire hilly region of thirumAlirum sOlai. How unfortunate are we!” In thamizh literature, poets have sung “*avan nAttil kunRum kodiyavO onRum thOnRA*”. The meaning for this is: even if one had not been able to see the beloved, one could sustain oneself by looking at mountains in his abode. Should even mountains be not visible here? Similar to that, ANdAL says ”We thought that we could see the divine hill which reminds of his divine form. Even that has become a rarity”.
+
+**sindhurach chembOdippOl** – the divine hill appears like an elephant in rut. The appearance of cochineal insects is like applying vermillion paste on its forehead. It is customary to apply vermillion paste on the forehead of elephants which are in tut. This is termed as *thuvarUttudhal*. Now, that has been done to the mountain too, which looks like an elephant. The term *sindhuram* refers to the reddish colour of that powder and the word *sem* refers to its beauty. Did not periyAzhwAr too say in periyAzhwAr thirumozhi 3-4-6 “*sindhuramilangath than thiruneRRimEl*” (with vermillion shining on his divine forehead)!
+
+**thirumAlirum sOlai engum parandhittanavAl** – this could be construed as ANdAL ruing that the cochineal insects, which have spread throughout the divine hill and which remind her of the reddish colour of emperumAn’s divine lips, are tormenting her. During monsoon time, when these insects spread throughout the world, is it appropriate to say that the insects have spread throughout thirumAlirunjOlai? Since it is only the divine hill which is visible to her eyes, it is acceptable to say that they have spread throughout the hill. Here, her saying “throughout thirumAlirunjOlai” is equivalent to saying “throughout the world”.
+
+**indhirakObangaLE** – just as it has been said in SrI rAmAyaNam yudhdha kANdam 41-99 “*dhadhruSU rAkshasA dhInA*: *prAkAram vAnarIkrutham* l *hAhAkAram prakurvanthi rAkshasA bhayamOhithA*: ll” (the demons who felt saddened, saw monkeys all over the fortified walls. The demons who became bewildered due to fear, said “hA hA”), similar to demons seeing monkeys who are devoted followers of emperumAn everywhere, the cochineal insects, which torment us \[ANdAL\] are spreading everywhere.
+
+**ezhundhum parandhittanavAl** – SrI rAmAyaNam yudhdha kANdam 26-20 and 26-22 say “*yE thu vishtabhya gAthrANi kshvELayanthi nadhanthi cha* l *uththAya cha vijrumbhanthE krOdhE na haripungavA*: ll *ya Enamanugachchanthi vIrA*: *chandhana vAsina*: l *EshaivASamsathE lankAm svEnAnIkEna mardhithum* ll” (These excellent monkeys, residing in sandalwood groves, yelling with a lion’s roar and having stiffened their limbs, are knitting their eyebrows in anger; these valorous monkeys, who are terrific and fierce, having a ferocious zeal, are following naLa, their leader. naLa himself, with his aforesaid army, aspires to smash lankA, forthwith). Just as the army of monkeys rose uproariously in lankA and spread out, the cochineal insects too, appear to be on the earth sometimes, appear to be rising up the sky at other times while some appear to rise up and settle above. Just as periyAzhwAr had mercifully said in periyAzhwAr thirumozhi 4-2-9 “*indhirakObangaL emperumAn kanivAyoppAn sindhum puRavil*”, these cochineal insects remind me of emperumAn’s divine fruit-like mouth and torment me.
+
+**mandharam nAtti anRu madhurak kozhum sARu koNda** – anchoring the *manthara* mountain in the central part of milky ocean, churning the ocean such that the ocean brought out everything which it had. The meaning hinted is that he \[emperumAn\] is capable of churning even great entities such as milky ocean which cannot be churned by anyone and accepting everything which it offers. While accepting, he will take the essence for himself, and give virtually nothing to them \[celestial entities\]. What is the reason for mentioning this here? ANdAL is hinting that he is destroying her femineity when she was thinking “Could he aggressively seize me and destroy me?”, taking away her bangles and everything else.
+
+**madharak kozhum sARu koNda** – churning the ocean like this, he obtained the nectar for celestial entities, which was nothing but salty essence, and periya pirAtti, who was full of sweetness and beauty and who was the essence of sweetest nectar and beauty, for himself. When compared to the benefit which emperumAn obtained, the nectar which the celestial entities got was nothing but the brackish water in the ocean. thirumangai AzhwAr too, very clearly and mercifully mentioned this in his periya thirumozhi 6-1-2 “*viNNavar amudhuNa amudhil varum peNNamudhuNda emperumAnE*” (Oh, emperumAn, who mercifully accepted periya pirAtti who appeared in the ocean when the celestial entities wanted nectar from that ocean!)
+
+**sundharath thOLudaiyAn** – even if he torments, the beauty of his divine shoulders is such that he could not be given up
+
+**suzhalaiyil ninRu uydhungolO** – in the net of this *mEghasrushti* (appearance of the cochineal insects on the mountains, appearing as if they had been created by the clouds) from which we could not escape. Just as it has been said in the *pramANam* (authentic proof) “*mEghOdhayas sAgarasannivruththir vidhyudh vibhanga*: *spurithAni vAyO*: l * indhOr vibhAgO gathamushNaraSmEr vishNOr vichithrA*: *prabhavanthi mAyA*: ll” (all the activities such as appearance of cloud, waves from ocean coming ashore and returning, appearance of lightning, wafting of breeze, the divisions of moon’s rays as they grow and disappear, journey of sun etc are all strange and amazing illusions of emperumAn vishNu), the appearance of clouds is due to emperumAn’s *sankalpam* (oath or divine thought). Is it possible for us to sustain ourselves in the net cast by one with the most beautiful shoulders? Isn’t our destruction a certainty?
+
+Next, we will consider the 2^(nd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. She says that cochineal (a species of moth) insects have hidden thirumAlinjOlai such that we cannot see it. She is wondering whether we will escape from the net spread by azhagar \[azhagar or kaLLazhagar or sundharaththOL udaiyAn is the divine name of emperumAn residing at thirumAlinjOlai\].
+
+*sindhurach chembodip pOl thirumAlirunjOlai engum  
+indhiragOpangaLE ezhundhum parandhittanavAl  
+mandharam nAtti anRu madhurak kozhunjARu koNda  
+sundharaththOL udaiyAn suzhalaiyil ninRu uydhungolO?*
+
+At thirumAlirunjOlai, cochineal insects (a variety of moth), in red colour, have risen everywhere, spreading themselves. Alas! Will we escape from the net cast by emperumAn sundharaththOLudaiyAn (emperumAn at thirumAlirunjOlai) who took pirAtti, who is like nectarean juice, when he churned the milky ocean with *manthara* mountain, in order to help the celestial entities when they surrendered to him to get nectar?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। तिरुमलालिरुञ्जोलै मलैयै नाम् काण मुडियादबडि पट्टुप्पूच्चिगळ् मऱैत्तुक् कॊण्डुविट्टऩ।अऴगर् विरित्त वलैयिल् इरुन्दु नाम् तप्पुवोमो? ऎऩ्गिऱाळ्।
+
+*सिन्दुरच् चॆम्बॊडिप् पोल् तिरुमालिरुञ्जोलै ऎङ्गुम्  
+इन्दिरगोबङ्गळे ऎऴुन्दुम् परन्दिट्टऩवाल्  
+मन्दरम् नाट्टि अऩ्ऱु मदुरक् कॊऴुञ्जाऱु कॊण्ड  
+सुन्दरत् तोळ् उडैयाऩ् सुऴलैयिल् निऩ्ऱु उय्दुङ्गॊलो?*
+
+तिरुमालिरुञ्जोलैयिल् ऎल्ला इडङ्गळिलुम् पट्टुप्पूच्चिगळ् सिवन्द सिन्दुरप्पॊडिबोले (सिन्दूर्) मेलॆऴुन्दु परविगिडक्किऩ्ऱऩ। ऐयो! अमुदत्तै प्रार्त्तित्तु तेवर्गळ् सरणमडैन्द कालत्तिले मन्दरमलैयैप् पाऱ्कडलिल् मत्ताग नट्टु, कडलैक् कडैन्दु, मिगवुम् इऩिमैयाऩ अमिर्द रसम् पोऩ्ऱ पिराट्टियै ऎडुत्तुक्कॊण्ड सुन्दरत्तोळुडैय ऎम्बॆरुमाऩिऩ् सूऴ्वलैयिलिरुन्दु पिऴैप्पोमो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु- ** सीताकोक चिलुकलु अटु इटू ऎगुरुतू तिरुमालिरुंजोलैनि कनिपिंचकुंडा कप्पिवेशायि.  अळगर् \[अळगर्/ कळ्ळळगर् सुंदरत्तोळ् उडैयान् अनि तिरुमालिरुंजोलैलो कॊलुवै उन्न भगवानुडि दिव्य नामालु\] वेसिन वललो नुंडि तप्पिंचु कोवडं मनकि साध्यमा अनि आमॆ आश्चर्यपोतोंदि.
+
+शिंदुरच्चॆंबॊडि प्पोल् तिरुमालिरुंजोलै ऎंगुं  
+इंदिरगोपंगळे ऎळुंदुं परंदिट्टनवाल्  
+मंदरं नाट्टि अन्ऱु मदुरक्कॊळुं शाऱु कॊंड  
+शुंदरत्तोळ् उडैयान् शुळलैयिल् निन्ऱु उय् दुंगॊलो?
+
+तिरुमालिरुंजोलैलो ऎर्रटि सीताकोक चिलुकलु तम रॆक्कलु विप्पुकॊनि अटु इटू ऎगुरुतुन्नायि. सीताकोक चिलुकलु पुष्पाल नुंडि तेनॆनु (पुष्पामृतं) तीसि त्रागुतायि. मंतर पर्वतमुतो क्षीर सागरान्नि चिलिकि देवतलकि अमृतान्नि प्रसादिंचिन सुंदरत्तोळुडैयान् (तिरुमालिरुंजोलैलो कॊलुवै उन्न भगवानुडु) अमृत रसं लांटि पिराट्टिनि पॊंदारु. अय्यो! अटुवंटि भगवानुडि प्रेम वललो नुंडि बयटपडुट मनकु साध्यमा?
+</details>
+</details>
 </details>
 ## ०२ पोर् कळिऱुपॊरुम्
 
@@ -301,6 +662,97 @@ tavaLa nagai kATTuginRa – ‘dhavaLa’ in samskRt means ‘white’. The gent
 
 याऩैगळ् करैबॊरुदु विळैयाडा निऱ्‌कप्पॆऱ्‌ऱ तिरुमालिरुञ्जोलै मलैच्चारल्गळिल् अरुम्बुगॊण्डु विळङ्गुगिऩ्ऱ कॊडि मुल्लैगळाऩवै, अव्वॆम्बॆरुमाऩ् सम्बोग आरम्ब समयत्तिऱ्‌ पण्णुम् पुऩ्मुऱुवलै निऩैप्पूट्टिक्कॊण्डु ऎऩ्ऩैत् तुऩ्बप्पडुत्तानिऩ्ऱऩ। अदऱ्‌कुमेले, पडाक्कळाऩवै पुष्पित्तु, सम्च्लेषम् नडन्देऱिऩ पिऩ्बु ऒरु तलैयिल् वॆऱ्‌ऱिक्कु ईडागप्पण्णुम् पॆरुञ्जिरिप्पै निऩैप्पूट्टा निऩ्ऱुगॊण्डु ऎऩ्ऩै उरुवऴिक्किऩ्ऱऩ। तोऴी! अव्वॆम्बॆरुमाऩ् तिरुत्तोळिल् सात्तिक् कॊण्डिरानिऩ्ऱ मालैयै आसैप्पट्टमैयालऩ्ऱो नाऩ् इप्पडिप्परिबवप्पड नेर्न्ददु! इन्दबरिबवत्तै नाऩ् यारिडत्तिऱ्‌सॆऩ्ऱु मुऱैयिट्टु आऱुवेऩ् ऎऩ्गिऱाळ्।  
 पुऱवु - सोलैगळ् निरम्बिय आरामम्। तवळम् - यवऩा ऎऩ्ऱवडसॊल् विगारम्। काट्टुगिऩ्ऱ - विऩैमुऱ्‌ऱु। पडाक्कळ् - पॆरुङ्गॊडिगळ् कार्क्कॊळ्ळुगै - अऴगुगॊण्डिरुक्कैयुमाम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*pOrkkaLiRu porum mAlirunjOlai am pUmpuRavil*  
+*thArkkodi mullaigaLum thavaLa nagai kAttuginRa*  
+*kArkkoL padAkkaL ninRU kazhaRIch chirikkath thariyEn*  
+*ArkkidugO*? *thOzhi*! *avan thAr seydha pUsalaiyE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pOr kaLiRu* – elephants, for whom fighting in battles is regular work  
+*porum* – arena where they fight with each other  
+*mAlirunjOlai* – thirumAlirum sOlai’s  
+*am pU puRavil* – in the most beautiful slopes  
+*thAr kodi mullaigaLum* – creepers with budding jasmine flowers  
+*thavaLam nagai* – the whitish smile (of Azhagar, divine name of the presiding uthsavar idol)  
+*kAttuginRa* – remind me, of  
+(apart from that)  
+*kArkkoL* – pollinated  
+*padAkkaL* – creeper, by the name of *padA*  
+*ninRu* – blossoming  
+*kazhaRich chirikka* – flowering, as if they are smiling and saying “You cannot escape from me”  
+*thariyEn* – (seeing that) I am unable to sustain myself  
+*thOzhI* – Oh, friend!  
+*avan thAr* – garland from his divine shoulder (which we desired)  
+*seydha* – what it did  
+*pUsalai* – the despise  
+*Arkku idugO* – to whom shall we complain?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Jasmine flowers, which appear to be smiling and are blossoming on the slopes of thirumAlirunjOlai, remind me of the whitish smile of Azhagar; in thirumAlirunjOlai, elephants which have fighting in battles as full-time occupation, are fighting with each other playfully. Further, the creepers of the plant *padA*, which have got pollinated, are flowering and smiling, as if saying “You cannot escape from us”. Oh, dear friend! To whom could we complain about the contempt which the garland on the divine shoulders of Azhagar, which we desired, showed us?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pOrkkaLiRu porum mAlirunjOlai** – thirumAlirunjOlai, the place where elephants, which have fighting in battles as full-time work, keep fighting with each other playfully. Male elephants were roaming joyfully, like emperumAn, while female elephants were in distress, like me, being in separation.
+
+**pOrkkaLiRu porum** – this would refer to the action of elephants which dig out soil from mounds in thirumalai \[here, thirumalai, which means ‘divine mountain’ would refer to thirumAlirunjOlai malai\] with their tusks.
+
+**am pUm puRavil** – on the slopes of thirumalai, where plants have blossomed
+
+**thArkkodi mullaigaLum thavaLanagai kAttuginRa** – jasmine creeper, which has blossomed with beautiful flowers, reminds me of the time when emperumAn smiled at us prior to his uniting with us, and is tormenting me. The jasmine creeper is tormenting me, who is also like a creeper \[looking for a supporting pole for sustaining myself\]. An entity could torment another entity which is from a different species. But how could an entity torment an entity from the same species \[both being creepers\]?
+
+**kArkkoL padA ninRu kazhaRich chirikkath thariyEn** – creepers, called as *padA*, which have got pollinated, had blossomed to such an extent that the flowers had completely covered the creepers. They reminded me, through their smile, the laughter of emperumAn at the peak stage, due to his total independent nature, when he had united with me.
+
+**ArkkidugO thOzhI avan thAr seydha pUsalaiyE** – we had desired the garland which he \[emperumAn\] had donned on his divine shoulders. To whom shall we narrate the “*mahAbhAratha battle*” \[severe war between the garland and me\] which ensued as a result and get consoled? Could it not be narrated to the one who she had called as *thOzhI*? That friend had already swooned, after seeing ANdAL’s travails. Hasn’t nammAzhwAr too mercifully said in thiruvAimozhi 9-9-5 “e*mmilmun avanukku mAyvarAlO*” (ahead of me, they became hurt, for his sake)? Since loss and gain are common between the two of us, you had already swooned ahead of me. Hence, I am unable to sustain myself by narrating my travails to you. Should I share my grief with others who are already roaming around, carrying many other worries which?
+
+Next, we will consider the 3^(rd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. I desired the garland which emperumAn azhagar has donned on his shoulder. Who will I reveal my sufferings to, which I had to endure due to that?
+
+*pOrk kaLiRu porum mAlirunjOlai ampUmbuRavil  
+thArk kodi mullaigaLum thavaLa nagai kAttuginRa  
+kArkkoL padAkkaL ninRu kazhaRich chirikkath thariyEn  
+Arkkidugo? thOzhi! avan thAr seydha pUsalaiyE*
+
+thirumAlirunjOlai is the place where elephants, which are engaged in war, will fight and play with each other. Buds of jasmine flower from the creepers of mountain slopes in thirumAlirunjOlai remind me of the the whitish smile of azhagar. Flowers from the plant *padA* (a medicinal nut) appear to be standing firmly and smiling at me as if saying “You cannot escape from me”. I am unable to sustain myself due to that. Oh friend! Who will I reveal my bewilderment caused by the garland on his divine shoulders?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। अऴगर् ऎम्बॆरुमाऩिऩ् तोळिले साऱ्ऱिय मालैयै नाऩ् आसैप्पट्टु, अदऩाल् पडुम् पाट्टै यारिडम् मुऱैयिडुवदु ऎऩ्गिऱाळ्।
+
+*पोर्क् कळिऱु पॊरुम् मालिरुञ्जोलैयम् पूम्बुऱविल्  
+तार्क्कॊडि मुल्लैगळुम् तवळ नगै काट्टुगिऩ्ऱ  
+कार्क्कॊळ् पडाक्कळ्निऩ्ऱु कऴऱिच् चिरिक्कत् तरियेऩ्  
+आर्क्किडुगो?* *तोऴी! अवऩ् तार् सॆय्द पूसलैये*
+
+पोर् सॆय्वदैये तॊऴिलागवुडैय याऩैगळ् ऒऩ्ऱुक्कॊऩ्ऱु सण्डै पोट्टु विळैयाडुमिडमाऩ तिरुमालिरुञ्जोलैयिऩ् मिगवुम् अऴगिय ताऴ्वरैगळिल्  अरुम्बुगळैयुडैय कॊडि मुल्लैगळ् अऴगरुडैय वॆळुत्त पुऩ्ऩगैयै निऩैप्पूट्टुगिऩ्ऱऩ। नऩ्ऱागप् पूत्तिरुक्कुम् पडा ऎऩ्ऩुम् कॊडिगळ् निलैयाग निऩ्ऱु  “ऎमक्कु नी तप्पिप् पिऴैक्क मुडियादु” ऎऩ्ऱु सिरिप्पदु पोले मलर, अदैक् कण्डु नाऩ् ऎऩ्ऩैत् तरित्तुक् कॊळ्ळ मुडियामल् इरुक्किऱेऩ्। तोऴी! अवऩुडैय तोळ्मालै उण्डु पण्णिऩ मऩक्लेसत्तै नाऩ् यारिडत्तिल् सॊल्लुवदु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- **अळगर् ऎंबॆरुमानुडु तन भुजालपै धरिंचिन मालनि नेनु आशिस्तुन्नानु. ना ई बाधनु नेनु ऎवरिकि चॆप्पुकोवालि?
+
+पोर् क्कळिऱु पॊरुं मालिरुंजोलै अं पूंबुऱविल्  
+तार् क्कॊडि मुल्लैगळुं तवळ नगै काट्टुगिन्ऱ  
+कार् क्कॊळ् पडाक्कळ् निन्ऱु कळऱि च्चिरिक्कत्तरियेन्  
+आर् क्किडुगो? तोळि! अवन् तार् शॆय्द पूशलैये
+
+युद्ध एनुगुलु आडुकुंटू पोट्लाडुकुंटू उंडे प्रदेशं तिरुमालिरुंजोलै. अटुवंटि तिरुमालिरुंजोलै कॊंड लोयललो मल्लॆ तीगलपै उन्न मल्लॆ मॊग्गलु नाकु अळगर्ल तॆल्लटि चिरुनव्वुनि गुर्तु चेस्तुन्नायि. पडा (ऒक औषध गिंजलु) मॊक्कल पुव्वुलु दृढंगा निलबडि “नीवु ना नुंडि तप्पिंचुकोलेवु” अनि नन्नु चूसि नव्वुतू अन्नट्लुगा कनिपिस्तुन्नायि. ई कारणंगा नन्नु नेनु आपुकोलेकपोतुन्नानु. ओ मित्रमा! आतडि दिव्य तोमालनु (भुजालपैन वालि उन्न माल) गुर्तुचेसुकॊनि नेनु अनुभविंचिन क्षोभनि ऎवरिकि तॆलुपुकोवालि?
 </details>
 </details>
 </details>
@@ -448,6 +900,106 @@ The color and beauty of the flowers reminds ANDAL of emperumAn, and is destroyin
 तिरुमालिरुञ्जोलै नम्बि इल्बुगुन्दु वरिवळैगळै वन्दिबऱ्‌ऱिऩदागच् चॊल्लुगिऱविदऱ्‌कुक् करुत्तु यादॆऩिल्; ऎम्बॆरुमाऩ् ताऩागवे वन्दु संसिलेषित्तुत् ताऩागवे पिरिन्दुबोऩाऩ् ऎऩ्गै। वन्दिबऱ्‌ऱुगै-पिऱर् इसैयादिरुक्क निर्प्पन्दप्पडुत्तिप् पिडुङ्गिक्कॊळ्ळुदल्
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*karuviLai oNmalargAL*! *kAyAmalargAL*! *thirumAl*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*oN* – beautiful  
+*karuviLai malargAL* – oh, the dark blue flowers from wild creeper!  
+*kAyAmalargAL* – oh, the purple-coloured flowers!  
+(You)  
+*thirumAl* – emperumAn, who is together with pirAtti (SrI mahAlakshmi), his  
+*uru oLi* – complexion of his divine form  
+*kAttuginRir* – remind  
+*enakku* – to me (who is felling sad, thinking about it)  
+*uyvazhakku onRu* – the way to sustain  
+*uraiyIr* – tell me  
+*thiru viLaiyAdu* – the arena where periya pirAttiyAr plays  
+*thiN thOL* – having strong, divine shoulders  
+*thirumAlirunjOlai nambi* – azhagar  
+*il pugundhu* – entering (my) house  
+*vari vaLai* – (my) beautiful bangles  
+*vandhi paRRum vazhakku uLadhE* – is it proper to forcefully steal?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the dark blue flowers from wild creeper! Oh, the purple-coloured flowers! You remind me of the complexion of the divine form of emperumAn who is together with pirAtti. You should tell me the way for me to sustain myself. Is it proper on the part of azhagar, who has strong, beautiful shoulders which are the playing arena for periya pirAtti, to enter my house and forcefully steal my beautiful bangles?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**karuviLai oNmalargAL** – oh radiant dark blue flowers which have blossomed from creepers!
+
+**kAyA malargAL** – oh dark purple flowers!
+
+**thirumAl oLi kAttuginRIr** – you remind me of the divine complexion of emperumAn’s divine form when periya pirAttiyAr (SrI mahAlakshmi) and perumAL are together.
+
+**enakku uyvazhakku onRu uraiyIr** – even though you have been created by him to torment me, instead of carrying out only his interest always, tell me also a proper way. Between him and me, while I am really distraught, should you not take pity on me? What is the reason for their tormenting her? They thought “We should follow the divine mind of emperumAn who is swAmy \[lord\] for all of us. Hence, let us torment her, in line with his divine mind”. periyavAchchAn piLLai, the vyAkyAthA \[commentator\] for this prabandham, has narrated here, the following, while establishing that emperumAn gets his divine complexion due to connection with pirAtti and that everyone should follow emperumAn’s divine mind.
+
+During the time of our preceptor nanjIyar, sundharapANdiya dhEvar was the king of that place. The king used to get several doubts on SrI rAmAyaNam, whenever he met nanjIyar. One day, there was a discussion on SrI rAmAyaNam ayOdhyA kANdam 1-9 SlOkam “*sa hi vIryOpapannaScha rUpavAn anasUyaka*: l *bhUmAvanupamas sUnur guNair dhaSathOpama*: ll” (That SrI rAma was valorous; he had great beauty of his form; he was without jealousy; he was the most peerless son. Through his qualities, he was on a par with his father, dhaSaratha). nanjIyar explained this, saying “While emperumAn incarnated as SrI rAmapirAn with his divine qualities and had qualities such as *parathvam* \[supremacy\] etc which were natural to him, it was enough if he had half the qualities of emperor dhaSaratha, as *chakravarthi thirumagan* \[son of the emperor\]”. He said this based on the divine mind of SrI rAma as expressed in SrI rAmAyaNa yudhdha kANdam SlOkam 120-11 when SrI rAma said “*AthmAnam mAnusham manyE rAmam dhaSarathAjmajam*” (I think of myself as a human being and as rAma, the son of dhaSaratha) as well as based on the comparative word *dhaSathOpama* in the SlOkam quoted earlier, following the accepted logic that the subject of comparison will be inferior to the article with which it is compared. Hearing this, sundharapANdiyan, the king, said “Should the *paramapurushan* (supreme entity) get a distinction because he was born to someone? Is it not the clan in which he was born, that gets a distinction?” nanjIyar thought that the meanings which he had understood from the SlOkams were not known to the king and even if he explains them, he may not comprehend those. Instead of replying to the king’s query, he said “Let it be; what a beautiful word have you used when you said *paramapurushan*!” bringing the conversation to an end. The meaning hinted here is that the logic that emperumAn got his divine complexion due to his connection with pirAtti is similar to saying that SrI rAma got his divine qualities because he was born as the son of dhaSaratha. On another occasion, while discussing about SrI rAmAyaNam with sundharapANdiyan, the subject of vibhIshaNa came up. sundharapANdiyan said “What sort of activity did vibhIshaNAzhwAn indulge in! Is he not the one who gave up his brother during a perilous time?” blaming vibhIshaNa. Since it was possible to explain this to the king such that he would understand, nanjIyar said “When there is a conflict between father and elder brother, the younger brother should take the side of father, rather than that of the elder brother. Here, SrI rAma is the father of all the worlds; hence, there is nothing faulty in leaving rAvaNa, the elder brother and joining with perumAL \[SrI rAma\] who is the father”. Haven’t authentic texts too said resoundingly, as in mahAbhAratham AraNya parvam 192-56 “*sarvEshAmEva lOkAnAm pithA mAthA cha mAdhava*: l *gachchathvamEnam SaraNam SaraNyam purusharshaba*: ll” (Oh the best among people! It is the consort of SrI mahAlakshmi who is the father and mother for all the worlds. Take refuge under him, who is apt to be taken refuge under). Isn’t rAvaNa too included in the term *sarvEshAm lOkAnAm*? The implied meaning here is that dark blue flowers as well as the purple flowers were thinking “Is it not our duty to follow the divine mind of emperumAn who is the father of all the worlds”.
+
+**uyvazhakku onRu uraiyIr** – ANdAL tells them “Is it only the convention of destruction that you have learnt? Could you not say the convention of uplifting someone?” Couldn’t you say “We will hide ourselves, without tormenting you, such that you do not feel distressed”? She hints that they are appearing like flowers but behaving like tigers.
+
+**onRu uraiyIr** – She is beseeching them to tell her one word. Isn’t her condition such that if they become knowledgeable and tell a word, she could sustain her life?
+
+**thiruviLaiyAdu thiNdOL thirumAlirunjOlai nambi** – he is not one who does not have affection towards his consort; he is not one who has not been born in a \[divine\] place. Would those who were born in a place where eminent people were born, fight in a way which will harm others?
+
+**thiruviLaiyAdu thiNdOL** – divine shoulders which were like tall hills so that periya pirAtti could play there. 
+
+**thirumAlirunjOlai nambi** – in ancient times, when the southern parts of the country \[bhArath\] were like a forest, the eminent people in the northern parts of the country used to term it in a despicable way, as a *mlEchcha bhUmi* (inferior place) inhabited by demons and monsters. In such a southern part of the country, emperumAn had manifested himself to the lowly people with simplicity and with the quality of an eminent entity moving with the lower ones, just as it has been mercifully said in periyAzhwAr thirumozhi 5-3-3 “*inakkuRavar pudhiyadhuNNum ezhil mAlirunjOlai endhAy*” (Oh emperumAn who is mercifully residing in the beautiful thirumAlirunjOlai malai where hilly tribal people offer you fresh food with millets and eat).
+
+**nambi** – complete with all the auspicious qualities
+
+**varivaLai il pugundhu vandhi paRRum vazhakkuLadhE** – if we go to his place, tormenting us could be appropriate. However, when we are in our residences, how is it apt to take away our bangles \[which are like our lives\]?
+
+**vandhi paRRum vazhakkuLadhE** – is it appropriate to steal our bangles without our consent? While we wear the bangles, thinking “These are bangles which he desired”, how is it correct to steal them? It is only in a place of dispute that one would take a bribe \[bangles\]. If he were to take away our lives \[bangles\] you tell us as to how we could sustain ourselves.
+
+Next, we will consider the 4^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. Looking at the flowers which match his divine complexion, she asks “Is what he did proper?”
+
+*karuviLai oNmalargAL! kAyA malargAL! thirumAl  
+uruvoLi kAttuginRIr enakku uyvazhakku onRu uraiyIr  
+thiruviLaiyAdu thiN thOL thirumAlirunjOlai nambi  
+vari vaLaiyil pugundhu vandhi paRRum vazhakkuLadhE*
+
+Oh beautiful *karuviLai* flowers (creeper with dark blue flowers)! Oh *kAyAmbU* flowers (dark purple flowers)! You remind me of the divine form of thirumAl. Please tell me a way to escape. Is it proper on the part of thirumAlirunjOlai azhagar, who has stout shoulders which is the place where pirAtti plays, and who has completeness in his qualities, to enter my house and forcefully rob my bangles?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। ऎम्बॆरुमाऩिऩ् तिरुनिऱत्तै उडैय मलर्गळैप् पार्त्तु अवऩ् सॆय्द सॆयल् न्यायमा कूऱुङ्गळ् ऎऩ्गिऱाळ्।
+
+*करुविळै ऒण् मलर्गाळ्! काया मलर्गाळ्! तिरुमाल्  
+उरुवॊळि काट्टुगिऩ्ऱीर् ऎऩक्कु उय्वऴक्कॊऩ्ऱु उरैयीर्  
+तिरुविळैयाडु तिण् तोळ् तिरुमालिरुञ्जोलै नम्बि  
+वरि वळैयिल् पुगुन्दु वन्दि पऱ्ऱुम् वऴक्कुळदे*
+
+अऴगिय करुविळै मलर्गळे! कायाम्बूक्कळे! नीङ्गळ् श्रीमन् नारायणऩुडैय तिरुमेऩियिऩ् निऱत्तै निऩैवुट्टुगिऱीर्गळ्। ऎऩक्कुप् पिऴैक्कुम् वऴियैच् चॊल्लुङ्गळ्। पिराट्टि विळैयाडुम् इडमाऩ तिण्णिय तिरुत्तोळ्गळै उडैयवराऩ, कुणबूर्त्तियै उडैय तिरुमालिरुञ्जोलै अऴगर् ऎऩदु वीट्टिऩुळ् पुगुन्दु ऎऩदु अऴगिय वळैगळै पलात्कारमागक् कॊळ्ळै कॊण्डु पोवदु न्यायमो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- **आतनि दिव्य छायकि पोलिन पुष्पालनु चूस्तू, “अतडु चेसिनदि न्यायमेना?” अनि आमॆ अडुगुतुंदि.
+
+करुविळै ऒण्मलर्गाळ्! काया मलर्काल्! तिरुमाल्  
+उरुवॊळि काट्टुगिन्ऱीर् ऎनक्कु उय्वळक्कु ऒन्ऱु उरैयीर्  
+तिरुविळैयाडु तिण् तोळ् तिरुमालिरुंजोलै नंबि  
+वरि वळैयिल् पुगुंदु वंदि पऱ्ऱुं वळक्कुळदे
+
+ओ अंदमैन अपराजित (मुदुरु नीलं रंगु पुव्वुलु) पुष्पालारा! ओ अल्लि पुष्पालारा! मीरु आ दिव्य तिरुमाल् यॊक्क दिव्य स्वरूपान्नि नाकु गुर्तु चेस्तुन्नारु. दयचेसि नेनु तप्पिंचुकुने मार्गान्नि चॆप्पंडि. पिराट्टि विलयाडे धृढमैन भुजालु वक्ष स्थलमुन्न वाडु, गुणसंपूर्णुडैन तिरुमालिरुंजोलै अळगर् ना इंट्लोकि प्रवेशिंचि बलवंतंगा ना चेयि पट्टुकॊनि ना गाजुलु दोचुकॊनि वॆळ्लिपोयाडु. इदि सरैनदेना?
+</details>
+</details>
 </details>
 ## ०४ पैम् पॊऴिल्
 
@@ -586,6 +1138,98 @@ ANDAL initially thought emperumAn gave their beauty and colors to the cuckoos, p
 परमसोदऩै ऎम्बॆरुमाऩोडु, अऱ्‌पसेदनङ्गळाऩ कुयिल्मयिल्गळोडु, असेदनङ्गळाऩ करुविळै मुदलियवऱ्‌ऱोडु वासियऱ ऎल्ला वस्तुक्कळुम् ऎऩक्कुत् तीङ्गुविळैक्क ऒरुप्पट्टाल् नाऩ् ऎङ्ङऩे पिऴैक्कुम्बडि?; अवऩ् पिरिन्दुबोऩ समयत्तिल् मुगङ्गाट्टि ऎऩ्ऩैत् तेऱ्‌ऱ वेण्डियवैगळुम् पादगङ्गळाऩाल् नाऩ् ऎङ्ङऩम् पिऴैक्कवल्लेऩ्?; पिरिन्दवऩ् ऒरुवऩाय्, पादगङ्गळ् पलवाऩाल् पिऴैक्कमुडियुमो? ऎऩ्गिऱाळ् पोलुम्।  
 ऎम्बॆरुमाऩुडैय निऱम् उङ्गळुक्कु ऎऩ्सॆय्वदे? ऎऩ्ऩै उयिर्क् कॊलैसॆय्गिऩ्ऱ अवऩुडैय निऱत्तै नीङ्गळ् ऎदुक्काग एऱिट्टुक् कॊण्डीर्गळ्? ऎऩ्ऩै हिंसिक्कवेणुमॆऩ्ऱे नीङ्गळ् अवऩदु निऱत्तै एऱिट्टुक् कॊण्डीर्गळ् पोलुम् ऎऩ्गै।  
 “पूवैयुम् कायावुम् नीलमुम् पूक्किऩ्ऱ, काविमलरॆऩ्ऱुङ् गाण्डोऱुम् - पावियेऩ्, मॆल्लावि मॆय्मिगवे पूरिक्कुम् अव्ववै, यॆल्लाम् पिराऩुरुवेयॆऩ्ऱु“  “कॊण्डल्दाऩ् माल्वरैदाऩ मागडल्दाऩ् कूरिरुळ्दाऩ्, वण्डऱाप् पूवैदाऩ् मऱ्‌ऱुत्ताऩ् - कण्डनाळ्, कारुरुवङ् गाण्डोऱुम् नॆञ्जोडुङ् गण्णऩार्, पेरुरु वॆऩ्ऱॆम्मैप् पिरिन्दु“ ऎऩ्ऱ पॆरिय तिरुवन्दादिप् पासुरङ्गळ् इङ्गे अनुसन्दिक्कत् तक्कऩ। कळङ्गळियै ऎम्बॆरुमाऩदु तिरुनिऱत्तोडॊत्तदागक् कूऱुदल् “ऊऴिगळायुलगेऴु मुण्डाऩॆऩ्ऱिलम्“ ऎऩ्ऱ तिरुविरुत्तप् पासुरत्तिलुङ् गाणत्तक्कदु। “कळङ्गऩ्ऩि वण्णागण्णऩे!“ ऎऩ्ऱार् कलियऩुम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*paimbozhil vAzh kuyilgAL*! *mayilgAL*! *oN karuviLaigAL*!  
+*vambak kaLanganigAL*! *vaNNap pUvai naRumalargAL*!  
+*aimberum pAdhagargAL*! *aNi mAlirunjOlai ninRa*  
+*emperumAnudaiya niRam ungaLukku enseyvadhE*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*paimbozhil vAzh* – inhabiting the expansive gardens  
+*kuyilgAL* – oh, cuckoos!  
+*mayilgAL* – oh, peacocks!  
+*oN karuviLaigAL* – oh, beautiful dark blue flowers!  
+*vambak kaLanganigAL* – oh, new carissa fruits!  
+*vaNNam naRu pUvaimalargAL* – oh, purple lily flowers with beautiful colour and fragrance!  
+*ai peru pAdhagargAL* – (together) the five heinous sinners!  
+*ungaLukku* – to you  
+*aNi mAlirunjOlai ninRa emperumAnudaiya niRam en seyvadhu* – for what \[do you need\] the complexion of the divine form of azhagar in thirumAlirunjOlai?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, the cuckoos inhabiting expansive gardens! Oh, peacocks! Oh, beautiful dark blue flowers! Oh, new carissa fruits! Oh, purple lily flowers with beautiful colour and fragrance! Oh, the five heinous sinners \[collectively\]! Why do you need the complexion of the divine form of azhagar in thirumAlirunjOlai?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+Through the first part of the pAsuram, she is referring to the five heinous sinners.
+
+**paimbozhil vAzh kuyilgAL** – Oh, cuckoos, who are living in the expansive gardens! You are living in the garden which I am nurturing and you are tormenting me. Alternatively, if I am destroyed, due to your torment, there will be none to look after this garden. Without realising that, you are inviting trouble for yourselves.
+
+**mayilgAL** – Oh, peacocks, living in the expansive gardens! Since I am living in the same garden where you are inhabiting, you are tormenting me.
+
+**oN karuviLaigAL** – Could you, having a splendour, torment me, who is also like you?
+
+**vambak kaLanganigAL** – apart from cuckoos and peacocks which live permanently and which torment forever, even the fruits of carissa, which are seasonal, are tormenting me.
+
+**vaNNappUvai naRumalargAL** – purple lily flowers, which have a beautiful colour and eminent fragrance, remind me of emperumAn who has a dark purple complexion and torment me.
+
+**aimberum pAdhagargAL** – killing, drinking intoxicating liquor, stealing gold, lying and abusing one’s guru \[teacher\] are classified as give heinous sins in SAsthrams \[sacred texts\]. Similar to those, since these entities indulge in tormenting others and count up to five, ANdAL refers to these too as five heinous sinners.
+
+**aNilmAlrinjOlai …. enseyvadhE** – while having a form which is similar to the one who is tormenting me, why are you tormenting me when you are expected to protect me? He is our *swAmy* (lord). We are his servitors. Should we all not be together on one side and protect ourselves from him? He had manifested his stance of standing in the beautiful hill at thirumAlirunjOlai and enticed me. Why have you taken after his complexion?
+
+In order to give out another context, the vyAkyAnam has been written as given below:
+
+**paimbozhil vAzh kuyilgAL … vaNNappUvai naRumalargAL** – emperumAn is *sarvachEthanan* (omniscient). Cuckoos and peacocks are chEthanam (entities with knowledge). Dark blue coloured flower, carissa fruit etc are *achEthanam* (entities without knowledge). If all three join together and torment me, how could I sustain myself? One who separated was he. I had got separated and am in sorrow. How can I sustain myself alone, if all of you join together and torment me? There is no surprise in his tormenting since he has got separated after uniting with me. When he had gone away after separating himself form me, you are supposed to console me. But if you too torment me, how could I live? He, who had got separated, is without any match. You, the five heinous sinners, have joined together to torment me. How could I escape?
+
+**aNimAlirunjOlai ninRa ……. enseyvadhE** – While you have to protect me, why did you take on his divine complexion? If you say that you had taken it since he had offered that to you, when he made the offer, should you have not said “We do not need this complexion”?
+
+Next, we will consider the 5^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. She chides five cruel criminals who torture her.
+
+*paimbozhil vAzh kuyilgAL! mayilgAL! oN karuviLaigAL!  
+vambak kaLanganigAL! vaNNappUvai naRumalargAL!!  
+aimberum pAdhagargAL! aNi mAlirunjOlai ninRa  
+emperumAnudaiya niRam ungaLukku en seyvadhE?*
+
+Oh cuckoo birds which live in the expansive gardens! Oh peacocks! Oh beautiful *karuviLai* flowers (wild creeper with dark blue flowers)! Oh fresh berberries! Oh *kayA* (dark purple) flowers with beautiful colour and fragrance! Oh five criminals in all! Why do you all have the beautiful complexion of thirumAlirunjOlai azhagar? (Is it to torture me?)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। तऩ्ऩैत् तुऩ्बुऱुत्तुम् ऐन्दु पॆरुम् पादगर्गळैक् कण्डिक्किऱाळ्।
+
+पैम्बॊऴिल् वाऴ् कुयिल्गाळ्! मयिल्गाळ्! ऒण् करुविळैगाळ्!  
+वम्बक् कळङ्गऩिगाळ्! वण्णप् पूवै नऱुमलर्गाळ्!  
+ऐम्बॆरुम् पादगर्गाळ्! अणि मालिरुञ्जोलै निऩ्ऱ  
+ऎम्बॆरुमाऩुडैय निऱम् उङ्गळुक्कु ऎऩ् सॆय्वदे?
+
+परन्द सोलैयिल् वाऴ्गिऩ्ऱ कुयिल्गळे! मयिल्गळे! अऴगिय करुविळैप् पूक्कळे! पुदिय कळाप्पऴङ्गळे! अऴगिय निऱत्तैयुम् परिमळत्तैयुमुडैय कायाम्बूक्कळे! आग, ऐन्दु पॆरुम् पादगर्गळे! उङ्गळुक्कु अऴगिय तिरुमालिरुञ्जोलैयिल् इरुक्कुम् अऴगरुडैय तिरुमेऩि निऱम् ऎदऱ्कु? \[ऎऩ्ऩै नलिवदऱ्कागवा?\]
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- **आमॆनु हिंसिस्तुन्न ऐदु क्रूरमैन द्रोहुलनु आमॆ दूषिस्तुंदि.
+
+पैंबॊळिल् वाळ् कुयिल्गाळ्! मयिल्गाळ्! ऒण् करुविळैगाळ्!  
+वंब क्कळंगनिगाळ्! वण्णप्पूवै नऱुमलर्गाळ्!  
+ऐंबॆरुं पादगर्गाळ्! अणि मालिरुंजोलै निन्ऱ  
+ऎंबॆरुमानुडैय निऱं उंगळुक्कु ऎन् शॆय्वदे?
+
+विशाल तोटललो निवसिंचे कोकिलारा! ओ नॆमळ्लारा! ओ अंदमैन पुत्रंजीविक (मुदुरु नीलं) पुष्पमा! ओ ताजा कस्तूरी पुष्पमा! मंचि रंगु सुवासनतो उन्न ओ काय पुष्पमा! द्रोहुललैन मी ऐदुगुरिकि अंदमैन तिरुमालिरुंजोलै अळगर्नि पोलिन अंदमैन रंगु ऎंदुकु उंदि? (नन्नु बाधपॆट्टडानिकेना?)
 </details>
 </details>
 </details>
@@ -732,6 +1376,95 @@ Or SaraN SARRuminE - “Tell me where to seek surrender from this torture”. It
 
 तिरुमालिरुञ्जोलैमलैप् पॊऴिल्गळिल् मलर्न्दुळ्ळ पूक्कळिल् तङ्गुगिऩ्ऱ वण्डुगळुम् सुऩैगळुम् अऴगरुडैय तिरुवुरुवै निऩैप्पूट्टि नलिवदऩालुम्, सुऩैगळिल् अलर्न्द सॆन्दामरै मलर्गळ् अवरुडैय तिव्यावयवङ्गळुक्कु स्मारगङ्गळाय्क्कॊण्डु हिंसिप्पदऩालुम् अन्द हिंसैयैप् पॊऱुक्कमाट्टाद आण्डाळ् अवऱ्‌ऱै नोक्कि ‘अन्दो! नाऩ् उङ्गळुक्कुत् तप्पिप् पिऴैप्पदॊरु उबायंसॊल्ल वल्लीर्गळो?‘ ऎऩ्गिऱाळ्।  
 तुङ्गम् - वडसॊल्। करुमुगिल् - मुऱ्‌ऱुवमै, “ताविवैयङ्गॊण्ड तडन्दामरैगट्के“ ऎऩ्ऱाऱ्‌पोल। सुऩै - नीर्निलै। सरण् - सरणम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*thunga malarppozhil sUzh thirumAlirunjOlai ninRa*  
+*sengaN karumugilin thiru uruvam pOl malar mEl*  
+*thongiya vaNdinangAL*! *thogu pUnjunaigAL*! *sunaiyil*  
+*thangu sendhAmaraigAL*! *enakkOr saraN sARRuminE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thungam malar pozhil sUzh* – surrounded by gardens which have rising flowers  
+*thirumAlirunjOlai* – in thirumAlirum sOlai  
+*ninRa* – mercifully remaining in standing posture  
+*sem kaN karumugilin* – emperumAn who has divine eyes which are like lotus and divine form which is like rain bearing clouds, his  
+*thiru uru pOl* – resembling his divine form  
+*malar mEl thongiya vaNdinangAL* – oh, swarms of beetles which have settled atop flowers!  
+*thogu* – being close  
+*pU sunaigAL* – oh, beautiful ponds!  
+*sunaiyil thangu* – present in those ponds  
+*sem thAmaraigAL*– oh, reddish lotus flowers!  
+*enakku* – for me  
+*Or saraN sARRumin* – tell me a refuge
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, with divine eyes which are like lotus and divine form which is like monsoon clouds, is mercifully remaining in standing posture in thirumAlirum sOlai, which is surrounded by gardens which have rising flowers. Oh, swarms of beetles, which have a form similar to that emperumAn’s divine form and which have settled on the flowers! Oh, beautiful ponds, which are present there! Oh, reddish lotus flowers which are present in those ponds! You tell me a refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thunga malarppozhil sUzh thirumAlirunjOlai ninRa** – In SrI rAmAyaNam sundhara kANdam 28-17, ”*ithIva dhEvi bahudhA vilapya sarvAthmanA rAmam anusmaranthI* l *pravEpamAnA pariSushkavakthrA nagOththamam pushpithamAsasAdha* ll” (\[sIthAp\] pirAtti, crying like this, thinking of only SrI rAma, trembling, with mouth dry, reached an eminent mountain full of blossomed flowers), it has been said that for those who are inconsolable, and who reach places which are full of blossomed flowers, it is similar to entering fire. Just as it has been said in SrI rAmAyaNam sundhara kANdam 16-25 “*naishA paSyathi rAkshasya*: *nEmAn pushpa paladhrumAn* l *Ekastha hrudhayA nUnam rAmamEvAnupaSyathi* ll” (this pirAtti did not see the rAkshasis (female demons); she did not see these fruits and trees. It appears that with a single focus, she is seeing only SrI rAma), for sIthAp pirAtti, looking at trees which are with flowers and fruits is reason for being reminded of SrI rAma and being tormented due to that. Hence, it was impossible to look at the blossomed trees, being similar to looking at demon-like women. For ANdAL too it was impossible to look at thirumAlirunjOlai, which was surrounded by gardens with rising flowers.
+
+**sengaN karumugilin** – entire mercy within the divine mind of emperumAn is manifested in his divine eyes. However, in order to enjoy that, one has to cross the fire of gardens with rising flowers.
+
+**thiru uruppOl malarmEl thongiya vaNdinangAL** – Oh swarms of beetles, which have emperumAn’s divine form and which are settling on the flowers! To her, seeing them is similar to stepping on fire.
+
+**vaNdinangAL** – You are together in swarms without any shortcoming; should you not overcome my deficiency of living alone?
+
+**thogu pUnjunaigAL** – Oh ponds, which are closely together! Water in the ponds is reminding her of emperumAn’s divine form and is tormenting her.
+
+**sunaiyil thangu sendhAmaraigAL** – red lotus flowers, which have blossomed in those ponds, remind her of emperumAn’s divine limbs such as eyes, hands, legs etc and are tormenting her.
+
+**enakku Or saraN sARRuminE** – you should reveal the way by which I could escape from you all. In mahAbhAratha war, yudhishtra approached great warriors such as bhIshma, dhrONa et al, on the opposite side, and requested them “Teach me as to how I could kill you”. Similar to that, she is asking them, who are tormenting her, to tell her a way by which she could escape from them, due to excess anguish in her. She is telling them “bhIshma had told yudhishtra that he would drop his weapons if they keep SikaNdi, who is a lady, in the form of a male, in the forefront; dhrONa said that if he comes to know that his son aSvaththAma has been killed, he would stop fighting. In the same way, you too tell me the way by which I could escape from you”. She expects them to say “We are not present in such and such place; you could go there and sustain yourself”
+
+**enakkOr saraN sARRuminE** – she is without any refuge such that she has to ask them to tell her a refuge.
+
+Next, we will consider the 6^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. She asks the beetles, streams and lotus flowers which are there to tell her a refuge.
+
+*thunga malarppozhil sUzh thirumAlirunjOlai ninRa  
+sengaN karumugilin thiru urup pOl malar mEl  
+thongiya vaNdu inangAL! thogu pUnjunaigAL! sunaiyil  
+thangu sendhAmaraigAL! enakku Or saraN sARRuminE*
+
+Oh swarm of beetles which are settled on flowers which appear like the beautiful form of azhagar emperumAn, who has a beautiful form like a dark cloud and reddish eyes like the beautiful lotus flower and who is standing mercifully in thirumAlirunjOlai which is surrounded by orchards with rising flowers! Oh beautiful streams which are close together! Oh reddish lotus flowers which are in those streams! Please tell me a refuge.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। अङ्गे इरुक्कुम् वण्डुगळैयुम्, सुऩैगळैयुम्, तामरैगळैयुम् तऩक्कु ऒरु पुगल् सॊल्लुम्बडिक् केट्किऱाळ्।
+
+*तुङ्ग मलर्प् पॊऴिल् सूऴ् तिरुमालिरुञ्जोलै निऩ्ऱ  
+सॆङ्गट् करुमुगिलिऩ् तिरु उरुप् पोल् मलर् मेल्  
+तॊङ्गिय वण्डिऩङ्गाळ्! तॊगु पूञ्जुऩैगाळ्! सुऩैयिल्  
+तङ्गु सॆन्दामरैगाळ्! ऎऩक्कु ओर् सरण् साऱ्ऱुमिऩे*
+
+ओङ्गिऩ मलर्गळुडैय सोलैगळ् सूऴ्न्द तिरुमालिरुञ्जोलैयिल् निऩ्ऱ तिरुक्कोलत्तिल् इरुक्कुम् तामरै पोऩ्ऱ सिवन्द कण्गळैयुम् काळमेगम् पोऩ्ऱ वडिवऴगैयुमुडैय अऴगर् ऎम्बॆरुमाऩिऩ् अऴगिय वडिवम् पोले इरुक्कुम् मलर्मेल् तङ्गियिरुक्कुम् वण्डुक् कूट्टङ्गळे! नॆरुङ्गि इरुक्किऩ्ऱ अऴगिय सुऩैगळे! अन्दच् चुऩैगळिल् उळ्ळ सॆन्दामरै मलर्गळे! ऎऩक्कु ओर् पुगलिडम् सॊल्लुङ्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **तानु ऎवरिनि आश्रयिंचालो चॆप्पमनि अक्कड उन्न तुम्मॆदलनु, सॆलयेरुलनु, तामर पुव्वुलनु आमॆ अडुगुतुंदि.
+
+तुंग मलर् प्पॊळिल् शूळ् तिरुमालिरुंजोलै निन्ऱ  
+शॆंगण् करुमुगिलिन् तिरु उरुप्पोल् मलर् मेल्  
+तॊंगिय वंडिनंगाळ्! तॊगु पूंजुनैगाळ्! शुनैयिल्  
+तंगु शॆंदामरैगाळ्! ऎनक्कु ओर् शरण् शाऱ्ऱुमिने
+
+नील मेघ वर्णुडु, अंदमैन कमलमुल वंटि ऎर्रनि नेत्रमुलुन्न वाडु, आह्लादकरमैन नंदन वनालतो निंडि उन्न तिरुमालिरुंजोलैलो कॊलुवै उन्न अळगर् ऎंबॆरुमानुडि यॊक्क सुंदर रूपंला कनिपिंचे अंदमैन पुष्पमुपै स्थिरपडिन भ्रमर समूहमा! ऒकरि नॊकरु ताकुतू प्रवहिंचे अंदमैन ओ सॆलयेरुलारा! आ सॆलयेरुललो उन्न ऎर्रटि तामर पुव्वुलारा! नेनु ऎवरिनि आश्रयिंचालो दयचेसि नाकु चॆप्पंडि.
 </details>
 </details>
 </details>
@@ -892,6 +1625,90 @@ nARum …. nambikku - If nARum is taken as an adjective to ‘nambi’, then it 
 इऩ्ऱुवन्दु इवै कॊळ्ळुङ् गॊलो? - “इदु ऒरु वाङ्मात्रमेयाय्प् पोगामे इत्तै अनुष्टाऩ पर्यन्दमाक्कि स्वीगरिक्कवल्लाऩो?; अत्रिबगवाऩाच्रमत्तिले सायंसमयत्तिले सॆऩ्ऱु ‘नाऩ् रामऩ्, इवळ् मैदिलि इवऩ् लक्ष्मणऩ्।‘ ऎऩ्ऱु निऩ्ऱाप्पोले वन्दु निऩ्ऱु इवऱ्‌ऱै स्वीगरिक्कवल्लऩो?“ ऎऩ्ऱ वियाक्कियाऩ श्रीसूक्ति अनुसन्दिक्कत्तक्कदु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*naRu pozhil nARum* – having sweet fragrance due to having fragrant gardens  
+*mAlirunjOlai* – in thirumAlirunjOlai (where he has mercifully taken residence  
+*nambikku* – for emperumAn  
+*nAn* – this servitor \[I\]  
+*nURu thadAvil* – filled in hundred pots  
+*veNNey* – butter  
+*vAy nErndhu* – saying it through words  
+*parAvi vaiththEn* – proffered  
+*nURu thadA niRaindha* – filled in hundred pots  
+*akkAra adisil* – sweet disjh, called as akkAravadisil  
+*sonnEn* – I proffered through my words  
+*ivai* – these \[pots of\] butter and *akkAravadisil*  
+*ERu thiru udaiyAn* – azhagar, who has wealth, which keeps increasing (as time passes)  
+*inRu vandhu* – mercifully coming today  
+*koLLUngol* – will he accept in his divine mind?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thirumAlirunjOlai is fragrant due to the presence of fragrant gardens. To the emperumAn who has mercifully taken residence there, I proffered hundred pots of butter, through words, as well as hundred pots of sweet dish, *akkAravadisil*, again through my words. Will emperumAn, who has wealth which keeps increasing day by day, come here today and accept these, in his divine mind?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nAru naRum pozhil mAlirunjOlai nambikku nAn** – the natural fragrance, present in thirumAlirunjOlai, became complete after uniting with the fragrance of ANdAL, who is the incarnation of *bhUmi dhEvi*, who is the epitome of fragrance.
+
+**nambikku nURu thadAvinil veNNey** – to attract one who is without any deficiency, it appears that butter has to be used!
+
+**nAn nURu thadAvinil veNNey** – since ANdAL is in the pathos of a cow-herd girl, she is initially proffering butter, which is the material desired by cowherd girls to proffer to emperumAn. Looking at both his nature and her nature, isn’t proffering butter, the most apt!
+
+**vAy nErndhu parAvi vaiththEn** – it is not sufficient if only merely thinks of proffering. I had proffered by saying through my words. Just as iLaiyaperumAL \[lakshmaNa\] had requested SrI rAma to say through words, as mentioned in SrI rAmAyaNam AraNya kANdam 15-7 “*paravAnasmi kAkuthstha thvayi varshaSatham sthithE* l *svayam thu ruchirE dhESE kriyathAm ithi mAm vadha*” (Oh one born in the clan of kakuthstha! I am always your servitor. You should yourself order me “Let a hermitage be brought up in a beautiful place”), she too, ap0art from thinking to proffer the material, says it too through her words.
+
+**nURu thadA niRaindha akkAra adisil sonnEn** – is it not famous that emperumAnAr had proffered a hundred pots of butter and a hundred parts of *akkAravadisil* thinking “The little girl had prayed for; there is no evidence that she had done it. Isn’t it our duty to fulfil her wish, having been born in her clan \[of servitors\]?”mahAbhAratham udhdhAna parvam 87-13 says “*anyath pUrNAdhapAm kumbhAth anyath pAdhAvanEjanAth* l *anyath kuSalasampraSnAth na chEchchathi janArdhana*: ll” (krishNan does not desire anything other than a *pUrNakumbham* \[a pot of water containing water which is offered to a guest at the time of receiving the guest\], he does not desire anything other than washing his divine feet and does not desire anything other than a kind word, enquiring about his well-being). nampiLLai, one of our preceptors, asking of his AchArya, nanjIyar “When emperumAn is satiated with small things, why did she commit excessively to a hundred pots of butter and a hundred pots of *akkAravadisil* to emperumAn?” nanjIyar mercifully responded, saying “When compared to the wealth in thiruvAyppAdi \[SrI gOkulam\], these are very trivial, like a *pUrNakumbham*”. When one recalls the first part of dhvayam \[an esoteric manthram which establishes the means to achieve emperumAn and the benefit which accrues\], it would be clear that emperumAn is the means, without expecting anything. Hence, one should not take even a couple of steps with the thought that one is aiding the means. Thus, those who are firmly engaged with the first part of dhvayam will be without any self-fulfilling effort. If one were to recall the second part of dhvayam, it would say that one should carry out all *kainkaryams* (services) to emperumAn. SrI rAmAyaNam ayOdhyA kANdam 31-25 says “*bhAvAmsthu saha vaidhEhyA girisAnushu ramsyathE* l *aham sarvam karishyAmi jAgrathas svapathaScha thE* ll” (you would be engaging with vaidhEhi \[sIthAp pirAtti\] on the slopes of the mountains; when you are awake as well as asleep, I would carry out all tasks of servitude to you\]. As said in this, one should be zealously carrying out services to emperumAn, without any break. Those who are firmly engaged with the second part of dhvayam will be engaged with activities of servitude, like iLaiyaperumAL. Thus, those who are meditating on the first part of dhvayam will be like sIthAp pirAtti, just as it has been said in SrI rAmAyaNam sundhara kANdam 39-30 “*Saraisthu sankulAm kruthvA lankAm parabalArthdhana*: l *mAm nayEdh yadhi kAkuthsthas thath thasya sadhruSam bhavEth* ll” (If SrI rAmapirAn, who annihilates the strength of his enemies, bewilders lankA with his arrows and takes me with him, it will be apt for him), waiting for emperumAn to accept us while those who are meditating on the second part of dhvayam will be like iLaiyaperumAL, carrying out all kainkaryams, without sleeping. Since ANdAL is now meditating on the second part of dhvayam, she desires to proffer hundreds of pots.
+
+**ERu thiruvudaiyAn** – one who has wealth which keeps increasing with passing of each day. Since he is complete with wealth, and does not have the necessity to obtain something from anyone, he does not become enthusiastic if someone does a lot; neither does he despise if someone does a little.
+
+**inRu vandhu ivai koLLungolO** – instead of making it something which will disappear with my mere words, will be make me capable of proffering these and will be accept them? Just as he had gone to the hermitage of the great sage athri, saying “I am rAma, she is mythili and he is lakshmaNa” accepting the hospitality of athri and anasUyA, will be accept my proffering too?
+
+**ERu thiruvudaiyAn** – kUraththAzhwAn, while composing sundharabAhusthavam, translated this term as “*ArUdaSrI*” (one who has SrIdhEvi on his divine chest). That this meaning too has been accepted in our sampradhAyam has been brought out through a narration in the vyAkyAnam by periyavAchchAn piLLai. vangipuraththu nambi was one of SrI rAmAnuja’s disciples. He had a disciple called as siRIyAththAn or siRiyAchchAn. Once, when siRIyAchchAn had come from hoysAla rAjya (kingdom) to thamizh nAdu, he went to a place called as rAjakEsari, to speak to nambi, his AchAryan. During their conversation, nambi told AchchAn “Those who are in Saivam and other philosophies accept Sivan as their supreme entity and praise him as omniscient. The distinction for us, who are followers of the philosophy stated in vEdhas, over them is that we consider lakshmInAthan (the consort of SrI mahAlakshmi) as our refuge, thus holding on to them both”. Since our philosophy is like this, through the first part of dhvayam, when we attain emperumAn, we do so with the purushakAram (recommendatory role) of pirAtti. In the second part of dhvayam, when we attain emperumAn as the ultimate benefit, we do so in her presence. Just as atharvaSikhA upanishath says “*kAraNam thu dhyEya*:” (only the causative entity \[emperumAn\] is apt to be meditated upon), while being the cause for the worlds is an identity for supreme being, since several others such as brahmA et al are also engaged in creating some entities, there could be doubt whether they are also causative entities. If the *SrIya*:*pathithvam* (being consort of SrI mahAlakshmi) as established in purusha sUktham is taken as the identity for being the supreme entity, there will be no doubt at all since that identity is not available with any entity other than emperumAn. Hence, it will be the most apt to consider that by using the term *ERu thiruvudaiyAn*, ANdAL was referring only to emperumAn’s connection with SrI mahAlakshmi.
+
+Next, we will consider the 7^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. She desires to submit one hundred pots of butter and one hundred pots of sugar rice to azhagar emperumAn. emperumAnAr fulfilled her desire many years later and was celebrated as “*nam kOyil aNNar* (my elder brother from SrIrangam)” by ANdAL.
+
+*nAru naRumpozhil mAlirunjOlai nambikku nAn  
+nURu thadAvinil veNNey vAy nErndhu parAvi vaiththEn  
+nURu thadA niRaindha akkAravadisil sonnEn  
+ERu thiruvudaiyAn inRu vandhu ivai koLLungolO?*
+
+emperumAn has completeness in his qualities and resides permanently in thirumAlirunjOlai which has streams full of fragrance. I submitted butter in hundred pots to that emperumAn, through my words. Further, I submitted sweet sugar rice in hundred pots, through these words. Will azhagar emperumAn, whose wealth is increasing by the day, mercifully accept these two offerings today?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। अऴगर् ऎम्बॆरुमाऩुक्कु नूऱु तडा वॆण्णॆयुम्, नूऱु तडा अक्कार अडिसिलुम् समर्प्पिक्क आसैप् पडुगिऱाळ्। ऎम्बॆरुमाऩार् इवळिऩ् आसैयैप् पिऱ्कालत्तिल् निऱैवेऱ्ऱि, इवळाल् “नम् कोयिल् अण्णर्” ऎऩ्ऱु कॊण्डाडप्पट्टार्।
+
+नाऱु नऱुम् पॊऴिल् मालिरुञ्जोलै नम्बिक्कु नाऩ्  
+नूऱु तडाविल् वॆण्णॆय् वाय् नेर्न्दु परावि वैत्तेऩ्  
+नूऱु तडा निऱैन्द अक्कार अडिसिल् सॊऩ्ऩेऩ्  
+एऱु तिरु उडैयाऩ् इऩ्ऱु वन्दु इवै कॊळ्ळुङ्गॊलो?
+
+परिमळम् मिगुन्द पॊऴिल्गळ् मणम् कऴुम् तिरुमालिरुञ्जोलैयिल् नित्यवासम् सॆय्युम् कुणबूर्त्तियै उडैय अऴगर् ऎम्बॆरुमाऩुक्कु नाऩ् नूऱु तडाक्कळिल् वॆण्णॆयै वायाले सॊल्लि समर्प्पित्तेऩ्। मेलुम्, नूऱु तडाक्कळिल् निऱैन्द अक्कार अडिसिलुम् वायाले सॊल्लि समर्प्पित्तेऩ्। इवै इरण्डैयुम् नाळ् सॆल्लच्चॆल्ल अदिगमागिवरुम् सॆल्वत्तै उडैय अऴगर् इऩ्ऱु ऎऴुन्दरुळित् तिरुवुळ्ळम् पऱ्ऱुवारो (एऱ्ऱुक्कॊळ्वारो)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **आमॆ नूरु कुंडल वॆन्न मरियु नूरु कुंडल चक्कॆर पॊंगलिनि समर्पिंचुकुंटाननि आशिंचिंदि. ऎन्नो संवत्सराल तरुवात ऎंबॆरुमानार्लु आमॆ कोरिकनु नॆरवेर्चारु, आंडाळ् चेत “नं कोयिल् अण्णर् (श्रीरंगं नुंडि वच्चिन ना अन्न)” अनि  कॊनियाडबड्डारु.
+
+नाऱु नऱुंपॊळिल् मालिरुंजोलै नंबिक्कु नान्  
+नूऱु तडाविल् वॆण्णॆय् वाय् नेर्ंदु परावि वैत्तेन्  
+नूऱु तडा निऱैंद अक्कारवडिशिल् शॊन्नेन्  
+एऱु तिरुवुडैयान् इन्ऱु वंदु इवै कॊळ्ळुंगॊलो?
+
+सुवासनतो निंडिन सॆलयेरुलुन्न तिरुमालिरुंजोलैलो गुण संपूर्णुडैन ऎंबॆरुमानुडु नित्य निवासुडै उन्नाडु.  आ ऎंबॆरुमानुडिकि नूरु कुंडल वॆन्ननि ना वाक्कु द्वारा समर्पिंचानु. आपै,  ई पलुकुल द्वारा नूरु कुंडल चक्कॆर पॊंगलिनि समर्पिंचुकुन्नानु.  दिनदिनमु तन संपद ऎदिगिपोतुन्न अळगर् ऎंबॆरुमानुडु, ई रोजु ई ना रॆंडु समर्पणलनु दयतो स्वीकरिस्ताडा?
+</details>
+</details>
 </details>
 ## ०७ इन्ऱुवन्दित्तनैयुम् अमुदुशॆय्दिडप्पॆऱिल्,
 
@@ -1032,6 +1849,98 @@ aDiyEn: This is the sole purpose of existence for ANDAL. She is not asking for a
 “तॆऩ्ऱल् मणङ्गमऴुम् तिरुमालिरुञ्जोलै तऩ्ऩुळ् निऩ्ऱबिराऩ् इऩ्ऱु वन्दु इत्तऩैयुम् अमुदु सॆय्दिडप्पॆऱिल् नाऩ् ऒऩ्ऱु नूऱायिरमाग कॊडुप्पेऩ्, अडियेऩ् मऩत्ते वन्दु नेर्बडिल् पिऩ्ऩुमाळुञ् जॆय्वेऩ्“ ऎऩ्ऱु योजिप्पदु।  
 ऒऩ्ऱुनूऱायिरमागक् कॊडुत्तलावदु - ताऩ् समर्प्पित्त तडाक्कळिल् ऒरु तडावै अमुदु सॆय्दाल् अदऱ्‌कुक् कैम्मऱाऱागप् पिऩ्ऩुम् नूऱायिरम् (लक्षम्) तडा समर्प्पित्तल्। इप्पडिये पार्त्तुक्कॊळ्ग। इदऩाल्, आण्डाळ् तऩदु पारिप्पिऩ् मिगुदियै वॆळियिट्टबडि।  
 “इऩ्ऱु उवन्दु“ ऎऩ्ऱुम् पिरिक्कलामॆऩ्बर्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thenRal maNam kamazhum* – southerly breeze wafting in, with fragrance  
+*thirumAlirunjOlai thannuL* – in thirumAlirunjOlai  
+*ninRa* – mercifully residing  
+*pirAn* – azhagar, who is the lord  
+*inRu* – today  
+*vandhu* – mercifully coming here  
+*iththanaiyum* – hundred pots of butter and hundred pots of *akkAravadisil*  
+*amudhu seydhidap peril* – if he were to mercifully consume  
+(not stopping with that)  
+*adiyEn manaththE vandhu nErpadil* – if he were to reside permanently in my mind  
+*nAn* – I, the servitor  
+*onRu* – for each pot  
+*nURu Ayiram A koduththu* – proffering one hundred thousand pots  
+*pinnum* – beyond that too  
+*ALum seyvan* – I will carry out all types of servitude
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Southerly breeze is wafting in, carrying fragrance, to thirumAlirunjOlai, where azhagar, the lord of thirumAlirunjOlai, is mercifully residing. If he were to mercifully come here today and consume the hundred pots of butter and hundred pots of *akkAravadisil* \[which I had proffered to him earlier\] and if he were to reside permanently in my mind, I, his servitor, will proffer him a hundred thousand pots for each pot consumed and will also carry out all types of servitude to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**inRu vandhu iththanaiyum amudhu seydhidappeRil** – The term *indRu vandhu* could be split either as “*inRu vandhu*” \[coming today\] or as “*inRu uvandhu*” \[being happy, today\]. In the word-by-word meanings above, the meaning for the first case \[*inRu vandhu*\] has already been shown.
+
+**inRu uvandhu amudhu seydhidap peril** – it is not enough if he were to come and consume the food, as I had beseeched him to, without refusing it. He should consume it with happiness making it clear that he would not be able to sustain himself, without consuming it.
+
+**iththanaiyum** – the hundred pots of butter and the hundred pots of *akkAravadisil*. Just as periyAzhwAr had said in periyAzhwAr thirumozhi 3-5-1 “*attukkuvi sORRup paruppadhamum thayir vAviyum neyyaLaRum adangap ottaththuRRu*”, for one who had eaten completely a mountain of cooked rice, a stream of curd and a mound of ghee, and who had swallowed all the worlds \[at the time of deluge\], this is not a great quantity of food.
+
+**amudhu seydhidappeRil** – this alone is her benefit. She was not born in a clan which will make this as a means to attain some other benefit. Isn’t she the daughter of periyAzhwAr who had said in periyAzhwAr thirumozhi 5-1-4 “*kURai SORu ivai vENduvadhillai*” \[we will not pray to you for clothes, food etc\]! Moreover, isn’t she mercifully saying that she will proffer a hundred thousand pots of food to him? What is the benefit which he will derive then? There is a saying in the world “*prayOjanam anudhdhiSya na mandhOpi pravarthadhE*” (even a fool will not undertake an activity without expecting any benefit).
+
+**nAN onRu nURayiramAk koduththup pinnum Alum seyvan** – I have come only to proffer and not to accept; if he consumes hundred pots of food, I will give a hundred thousand pots. Along with that, I will carry out further servitude. The hundred thousand pots of butter, hundred thousand pots of *akkAravadisil* and my servitude are the benefits which he will derive. The happiness which he gets out of consuming all these is the benefit for me.
+
+**nAn** – Am I not one who had beseeched him such that he is happy? For him, the benefit is consuming the hundred thousand pots of food proffered to him. For me, who is trembling with the urge to attain the benefit, carrying out kainkaryam is the benefit.
+
+**pinnum ALum seyvan** – When I am going to give him hundred thousand pots of what he was happy to consume, will I let go of the kainkaryam which I desire?
+
+**thenRal maNam kamazhum thirumAlirunjOlai thannuL ninRa pirAn adiyEm manaththE vandhu nErpadil …. pinnum ALum seyvan** – more than the hundred pots of butter and *akkAravadisil*, isn’t her servitude which he is desiring? Instead of attaining something novel, isn’t getting servitude, which is ancient, ready always but which he had missed for a longtime, the one which he will be happy with? Did he not incarnate as kaNNan and steal butter etc, only to enslave *chEthanas* (entities with knowledge)?
+
+**ALum seyvan** – she is desiring the same which nammAzhwAr, in whose clan she was born and who is like her father, had desired, as he had said in his thiruvAimozhi 3-3-1 “*vazhuvilA adimai seyyavENdum nAm*” (we should carry out faultless servitude).
+
+**thenRal maNam kamazhum … pirAn adiyEn manaththE vandhu nEr padil** – since he is emperumAn who has as his nature showering benefits to others, not entering my mind is not due to any deficiency on his part. When he set out to enter my mind, the gentle breeze which wafted in thirumAlirunjOlai, carrying fragrance, should have tied him down to that place. Despite that hurdle of residing in that abode, if he were to mercifully reside in my mind ….
+
+**adiyEn manaththE vandhu nErpadil ….. pinnum ALum seyvan** – just as I had desired “*vazhuvilA adimai seyya vENdum nAm*”, if he were to mercifully reside in my mind, I will carry out servitude.
+
+**adiyEn** – isn’t carrying out servitude the natural benefit since time immemorial? Am I, the servitor, praying for something new?
+
+Next, we will consider the 8^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. She says that if azhagar emperumAn accepts her offerings, she will carry out more and more kainkaryams to him.
+
+*inRu vandhu iththanaiyum amudhu seydhidap peRil nAn  
+onRu nURu AyiramAgak koduththup pinnum ALum seyvan  
+thenRal maNam kamazhum thirumAlirunjOlai thannuL  
+ninRa pirAn adiyEn manaththE vandhu nEr padilE*
+
+My lord azhagar resides permanently at thirumAlirunjOlai mountain where southerly breeze is gently blowing with fragrance. If that azhagar mercifully partakes of the hundred pots of butter and hundred pots of sugar rice, and without stopping at that, if he resides in my mind, I will submit hundreds of thousands of pots of butter and sugar rice and carry out further kainkaryams to him.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। अऴगर् ऎम्बॆरुमाऩुक्कु नाऩ् समर्प्पित्तवऱ्ऱै अवऩ् एऱ्ऱुक्कॊण्डाऩागिल्, मेलुम् अवऩुक्कुप् पऩ्मडङ्गु कैङ्गर्यङ्गळ् सॆय्वेऩ् ऎऩ्गिऱाळ्।
+
+*इऩ्ऱु वन्दु इत्तऩैयुम् अमुदु सॆय्दिडप् पॆऱिल् नाऩ्  
+ऒऩ्ऱु नूऱायिरमाक् कॊडुत्तुप् पिऩ्ऩुम् आळुम् सॆय्वऩ्  
+तॆऩ्ऱल् मणम् कमऴुम् तिरुमालिरुञ्जोलै तऩ्ऩुळ्  
+निऩ्ऱ पिराऩ् अडियेऩ् मऩत्ते वन्दु नेर् पडिले*
+
+तॆऩ्ऱल् काऱ्ऱाऩदु मणत्तैक् कॊण्डु वीसुगिऩ्ऱ तिरुमालिरुञ्जोलै मलैयिले नित्यवासम् सॆय्गिऱ स्वामियाऩ अऴगर् इऩ्ऱु इङ्गे वन्दु नाऩ् समर्प्पित्त नूऱु तडा वॆण्णॆयैयुम्, अक्कार अडिसिलैयुम् अमुदु सॆय्दरुळप्पॆऱ्ऱाल् अत्तुडऩ् निऱुत्तामल् अडियेऩुडैय ह्रुदयत्तिलेये नित्यवासम् सॆय्दाऩ् ऎऩ्ऱाल्, अडियेऩ् ऒरु तडावुक्कु पदिल् नूऱायिरम् तडाक्कळिल् समर्प्पित्तु अदऱ्कु मेलुम् ऎल्लाविद कैङ्गर्यङ्गळुम् सॆय्वेऩ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु-** अळगर् ऎंबॆरुमानुडु तन समर्पणलनु स्वीकरिस्ते, आतनिकि मरिन्नि कैंकर्यालु निर्वहिस्ताननि आमॆ तॆलुपुतुंदि.
+
+इन्ऱु वंदु इत्तनैयुं अमुदु शॆय्दिड प्पॆऱिल् नान्  
+ऒन्ऱु नूऱु आयिरमाग क्कॊडुत्तु प्पिन्नुं आळुं शॆय्वन्  
+तॆन्ऱल् मणं कमळुं तिरुमालिरुंजोलै तन्नुळ्  
+निन्ऱ पिरान् अडयेन् मनत्ते वंदु नेर् पडिले
+
+दक्षिण दिश नुंडि सुवासनतो निंडिन  चल्लनि गालुलु वीसे तिरुमालिरुंजोलै कॊंडपै ना स्वामि अळगर् नित्य वासुडै उन्नाडु. आ अळगर् दयतो नूरु कुंडल वॆन्न मरियु नूरु कुंडल चक्कॆर पॊंगलिनि स्वीकरिस्ते, अंतटितो आगकुंडा, आतडु ना मनस्सुलो निवासुडै उंटे, नेनु वंदल वेल कुंडल वॆन्न मरियु चक्कॆर पॊंगलिनि समर्पिंचुकॊनि आतडिकि कैंकर्यालु चेस्तानु.
 </details>
 </details>
 </details>
@@ -1177,6 +2086,93 @@ meimmai kolO - Two interpretations can be given for this phrase. The first is: I
 तुवरावदि - ‘तवारवदी‘ ऎऩ्ऱ वडसॊल् विगारम्। वार्त्तै - समासारम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*kAlai ezhundhirundhu kariya kuruvikkaNangaL*  
+*mAlin varavu solli maruL pAdudhal meymmai kol*O?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kariya kuruvi kaNangaL* – flocks of dark sparrows  
+*kAlai* – at the time of dawn  
+*ezhundhirundhu* – waking up  
+*sOlaimalai perumAn* – being the lord of thirumAlirunjOlai  
+*thuvarApadhi emperumAn* – as well as being the lord of dhwArakApuri  
+*Alin ilaip perumAn avan* – and the lord who reclined on a banyan leaf, that sarvESvaran’s  
+*vArththai* – words  
+*uraikkinRa* – they are speaking  
+(like this)  
+*mAlin* – emperumAn’s  
+*varavu* – arrival  
+*solli* – speaking  
+*maruL pAdudhal* – singing of the tune *maruL*  
+*meymmai kol* – will it happen in reality?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Flocks of dark sparrows, getting up at the time of dawn, are speaking the words of the lord of thirumAlirunjOlai, who is also the lord of dhwArakApuri and is the lord who reclined on a tender banyan leaf. Will their singing in the tune *maruL*, foretelling the arrival of emperumAn, fructify?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kAlai ezhundhirundhu** – getting up early in the morning. A query was raised whether sparrows, which are low on intelligence, could get up early in the morning and foretell the arrival of emperumAn. siRiyAchchAn \[who was mentioned in the 6^(th) pAsuram of this decad, referred to as the disciple of vangipuraththu nambi) responded to that query, saying “In the place where ANdAL was born, is there any other pastime for birds? Do they have sleep? Hence, getting up at dawn and foretelling emperumAn’s arrival are possible”. This was quoted mercifully by nanjIyar. Just as nammAzhwAr had mercifully said in thiruvAimozhi 6-7-2 “*Urum nAdum ulagamum thannaippOl avanudaiya pErum thArgaLumE pidhaRRa*” (making the people in the place where she was born, in the country and in the world, to babble the divine name and the divine icons \[conch, disc et al\]), all the entities born in the place where ANdAL was born, would also talk only about emperumAn. vangipuraththu nambi, in his dhivya grantham, had said “*brAhmE muhUrthE chOththAya chinthayEdh AthmanO hitham* l *harir harir haririthi vyAharEth vaishNava*: *pumAn*” (One who is a vaishNava should get up early in the morning and think of good things for himself / herself; (s)he should recite the divine name of hari, three times). That which has been ordained for chEthanas (entities with knowledge) is being followed by birds too, which do not have \[the same\] knowledge.
+
+**kariya kuruvikkaNangaL mAlin varavu solli** – Since they are dark sparrows, resembling the dark form of emperumAn, they showered benefit through their form. Since they foretold the arrival of emperumAn, they showered benefit through their words too.
+
+**mAlin varavu solli maruL pAdudhal meymmai kolO** – they were singing in the tune of *maruL* *indhaLam,* the way emperumAn was anxiously coming to see ANdAL, and how he was bewildered, without getting in proximity to her place. ANdAL is wondering whether this is true or her bewilderment. Just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 34-23 when sIthAp pirAtti wondered when she saw hanuman in front of her, speaking to her “*kinnu syAchiththamOhO’ýam bhavEth vAthagathis thviyam* l *unmAdhajO vikArO vA syAdhiyam mrugathrushNikA* ll’ (Is it due to my heart’s bewilderment? Is it the ploy of deity for wind? Have I lost my senses? Has my nature got changed? Is it a mirage?), ANdAL suffered in the same manner in which sIthAp pirAtti had suffered.
+
+**sOlai malaip perumAn** – one who has mercifully taken residence in thirumAliriunjOlai in order to protect all the chEthanas.
+
+**thuvarAvapadhi emperumAn** – the term thuvarApadhi refers to \[krishNa’s\] sixteen thousand consorts through illustration. By referring to him as *perumAn*, it is hinted that just as horse will always win in a race with elephant despite the large form of elephant, in matters related to love, even if all the sixteen thousand consorts join together, he will be superior to all of them, being a connoisseur.
+
+**Alin ilaip perumAn** – one who has the cleverness of *aghatithaghatanA* \[ability to bond entities which can never be bonded\] by swallowing all the worlds and reclining on a tender banyan leaf which had just then sprouted.
+
+**avan vArththai urakkinRadhE** – by speaking words about  him, will their hint of emperumAn’s arrival turn out to be true?
+
+Next, we will consider the 9^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. She asks whether the announcement made by sparrows of azhagar’s arrival is true.
+
+*kAlai ezhundhirundhu kariya kuruvik kaNangaL  
+mAlin varavu solli maruL pAdudhal meymmai kolo?  
+sOlai malaip perumAn thuvarAbadhi emperumAn  
+Alin ilaip perumAn avan vArththai uraikkinRadhE*
+
+Flocks of black coloured sparrows, getting up early in the morning, are speaking the words of the supreme being who is the lord of thirumAlirunjOlai, the king of SrI dhwAraka and who is lying on a tender banyan leaf. They are announcing the arrival through the musical tone of *paN*. Will this happen?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। कुरुविक् कणङ्गळ् ऎम्बॆरुमाऩ् वरुवदै अऱिविक्कुमदु उण्मैयागुमा ऎऩ्गिऱाळ्।
+
+*कालै ऎऴुन्दिरुन्दु करिय कुरुविक् कणङ्गळ्  
+मालिऩ् वरवु सॊल्लि मरुळ् पाडुदल् मॆय्म्मै कॊलो?  
+सोलै मलैप् पॆरुमाऩ् तुवराबदि ऎम्बॆरुमाऩ्  
+आलिऩिलैप् पॆरुमाऩ् अवऩ् वार्त्तै उरैक्किऩ्ऱदे*
+
+करिय कुरुविक् कूट्टङ्गळ् अदिगालैयिले ऎऴुन्दु तिरुमालिरुञ्जोलैक्कुत् तलैवऩायुम् श्रीत्वारगैक्कु राजावुम् आलिलैयिल् वळर्न्द ऎम्बॆरुमाऩुमाऩ अन्द सर्वेच्वरऩुडैय वार्त्तैगळै सॊल्लुगिऩ्ऱऩ। इप्पडि ऎम्बॆरुमाऩिऩ् वरवैच् चॊल्लिक्कॊण्डु मरुळ् ऎऩ्गिऱ पण्णैप् पाडुवदु उण्मैयिल् नडक्कुमा?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु- **अळगर् राक गुरिंचि पिच्चुकलु चॆप्पिन माटलु प्रकटन निजमेना अनि आमॆ अडुगुतुंदि.
+
+कालै ऎळुंदिरुंदु करिय कुरुवि क्कणंगळ्  
+मालिन् वरवु शॊल्लि मरुळ् पाडुदल् मॆय् म्मैकॊलो?  
+शोलै मलै प्पॆरुमान् तुवराबदि ऎंबॆरुमान्  
+आलिन् इलैप्पॆरुमान् अवन् वार् त्तै उरैक्किन्ऱदे
+
+नल्लटि पिच्चुकल मंदलु उदयान्ने लेचि, सर्वाधिपति अयिन तिरुमालिरुंजोलै प्रभुवु गुरिंचि, लेत मर्रि आकुपै पवलिंचि उन्न श्री द्वारकाधिपति गुरिंचि माट्लाडुकुंटुन्नायि. वाळ्ळु ‘पण’ संगीत रागालतो पाडुकुंटू आतडि राकनु प्रकटिस्तुन्नायि. इदि निजंगा जरुगुतुंदा?
+</details>
+</details>
 </details>
 ## ०९ कोङ्गलरुम् पॊऴिल्
 
@@ -1304,6 +2300,86 @@ pU`nkoL tirumugattu maDuttu Udiya Sa’ngoliyum SAr’nga vil nAN oliyum .... e�
 “कऩ्ऩविलुङ् गाट्टगत्तोर् वल्लिक्कडिमलरिऩ्, नऩ्ऩऱुवासम् मऱ्‌ऱाराऩु मॆय्दामे, मऩ्ऩुम् वऱुनिलत्तु वाळाङ्गु उगुत्तलुबोल्, ऎऩ्ऩुडैय पॆण्मैयु मॆऩ्ऩलऩु मॆऩ्मुलैयुम्, मऩ्ऩुमलर् मङ्गैमैन्दऩ् कणबुरत्तुप् पॊऩ्मलैबोल् निऩ्ऱवऩ्ऱऩ् पॊऩ्ऩगलम् तोयावेल् ऎऩ्ऩिवैदाऩ् वाळा ऎऩक्के पॊऱैयागि, मुऩ्ऩिरुन्दु मूक्किऩ्ऱु मूवामैक् काप्पदोर्, मऩ्ऩमरुन्दऱिवीरिल्लैये!“ ऎऩ्ऱ पॆरिय तिरुमडऱ्‌ पासुरङ्गळ् इङ्गु निऩैक्कत्तक्कऩ।  
 (पूङ्गॊळ् तिरुमुगत्तु इत्यादि) कण्णबिराऩै यऩ्ऱि मऱ्‌ऱु ऎवऩैयुम् कऩविलुङ् गरुदादिरुक्क रुक्मिणिप् पिराट्टिक्कु सिसुबालऩोडु विवाहम् नडप्पदागक् कोडित्तु सित्तमायिरुन्द समयत्तिल् कण्णबिराऩदु वरवै ऎदिर्बार्त्तिरुन्द अप्पिराट्टियिऩ् नॆञ्जु मुऱिन्दुबोय् इऩि नाम् उयिर् तुऱप्पदे नल्लुबायम् ऎऩ्ऱु तीर्माऩित्तिरुन्द क्षणत्तिल् कण्णबिराऩ् पदऱि ओडिवन्दु पुऱच्चोलैयिले निऩ्ऱु तऩदु श्रीबाञ्जजन्यत्तै ऊद, अव्वोसैयाऩदु अन्द रुक्मणिप्पिराट्टियिऩ् सॆविबुगुन्दु ऎप्पडिप्पट्ट आनन्दत्तै उण्डाक्किऱ्‌ऱो अप्पडिप्पट्ट आनन्दम् ऎऩक्कु ऎऩ्ऱैक्कु उण्डागुम्!; इरावणऩाऩवऩ् सीदैयिडम् वन्दु इरामबिराऩ् इऱन्दाऩाग ऒरु पॊय्क्कूऱ्‌ऱुक् कूऱि मायसिरस्सैक् काट्टिऩबोदु अप्पिराट्टि वरुन्दिक् किडक्कुम् क्षणत्तिल् इरामबिराऩ् कडऱ्‌करैयिले निऩ्ऱु तऩदु सार्ङ्गविल्लै ऒलिप्पिक्क, अव्वॊलियाऩदु सीदैयिऩ् सॆवियिऱ्‌पुगुन्दु ऎप्पडिप्पट्ट आनन्दत्तै उण्डाक्किऱ्‌ऱो अप्पडिप्पट्ट आनन्दम् ऎऩक्कु ऎऩ्ऱैक्कु उण्डागुम्! ऎऩ्गिऱाळ्।  
 “इरण्डावदारत्तिल् इरण्डु पिराट्टिक्कु उदविऩदु तऩक्कॊरुत्तिक्कुमे वेण्डुम्बडियायाय्त्तु इवळ् तसै। सिसुबालऩ् सवयम् वरार्त्तमाग ऒरुप्पट्ट मैयत्तिले, पुऱच्चोलैयिले श्रीबाञ्ज जन्यगोषमाऩदु वन्दु सॆविप्पट्टु तरिप्पित्तदु रुक्मिणिबिराट्टियै। रावणऩ् मायासिरस्सैक् काट्टिऩबोदु श्री सार्ङ्गत्तिऩ् ज्यागोषमाऩदु वन्दु सॆविप्पट्टु तरिप्पित्तु श्रीजनगराजऩ् तिरुमगळै। इरण्डावदारत्तिलुळ्ळवैयुम् मडुत्तॊलिक्क वेण्डुम्बडियायाय्त्तु इवळ्विडाय्, अवर्गळळवल्ल वाय्त्तु इवळाऱ्‌ऱामै“ ऎऩ्ऱ वियाक्कियाऩ श्री सूक्तियै अनुसन्दिप्पदु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*kOngalarum pozhil mAlirunjOlaiyil konRaigaL mEl*  
+*thUngu pon mAlaigaLOdu udanAy ninRu thUnguginREn*  
+*pUngoL thirumugaththu maduththUdhiya sangoliyum*  
+*sArngavil nAN oliyum thalaipeyvadhu enjgyAnRugolO*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kOngu alarum pozhil* – having gardens with *kOngu* trees (a kind of cotton tree, silk-cotton), which have blossomed  
+*mAlirunjOlaiyil* – in thirumAlirunjOlai  
+*konRaigaL mEl* – on top of *konRai* trees (Indian laburnum)  
+*thUngu* – hanging  
+*pon mAlaigaLOdu udanAy ninRu* – matching those golden hued garlands  
+*thUnguginREn* – I am remaining in a futile way  
+*pU koL* – having beauty  
+*thirumugaththu* – on his divine lips  
+*maduththu* – kept there  
+*Udhiya* – blown  
+*sangu* – *SrI pAnchajanyam*’s(divine conch)  
+*oliyum* – its triumphant sound  
+*sArngam vil nAN oliyum* – the sound of SArngam bow (emperumAn’s divine bow)  
+*thalaippeyvadhu* – going in proximity  
+*enjgyANRu kol* – when will it be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+In thirumAlirunjOlai, where its gardens are blossoming with *kOngu* trees, on top of *konRai* trees, golden hued garlands are hanging, in a futile way. I am also much similar to those garlands, lying in a futile way. When will I get to hear SrI pAnchajanyam’s triumphant noise made from the divine lips of emperumAn and the sound of his SArngam bow?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kOngalarum pozhil …. thUnguginREn** – I am lying in a futile way, just like the golden hued garlands which are hanging from the top of *konRai* trees which are in thirumAlirunjOlai, where silk-cotton trees are blossoming in gardens. Will the bunches of flowers of *konRai* trees be of no use? Since this is the mountain of emperumAn’s, devotees of Siva, who are filled with *thamO* guNa (qualities of laziness, ignorance etc) will not come there. SrI vaishNavas (devotees of lord vishNu), who are filled with *sathva*guNa (noble qualities) will not use these flowers, which are meant for Siva. Hence, these *konRai* flowers, which are blossoming in bunches, are lying in futile, with no one to use them. Being born as periyAzhwAr’s divine daughter, having mercifully said as in nAchchiyAr thirumozhi 12-4 “*gOvindhanakku allAl vAyil pOgA*” (they will not enter anyone’s mouth other than emperumAn’s) and in nAchchiyAr thirumozhi 1-5 “*mAnidavarkkenRu pEchdchuppadil vAzhagillEn*” (I will not be alive if anyone spoke about marrying me to any human entity), ANdAL considers herself as apt only for emperumAn. periyavAchchAn piLLai, one of our preceptors and the commentator for this prabandham, would feel terrible that such ANdAL, who belongs only to emperumAn, was suffering like this.
+
+**pUngoL …. enjgyAnRu kolO** – there are deep meanings to the reference of the sounds of divine conch and divine bow. In SrI rAmAvathAram (incarnation of SrI rAma), sIthAp pirAtti was in aSOka vanam, waiting to hear the sound of SrI rAma’s divine bow. In krishNAvathAram (incarnation of krishNa), rukmiNip pirAtti was waiting to hear the sound of krishNa’s pAnchajanyam, after her marriage with SiSupAlan had been fixed. ANdAL feels that her situation was much worse than their respective situation and that she could sustain herself only if she hears the sounds of both the divine weapons which they were eagerly waiting to hear. When her marriage with SiSupALan was about to take place, rukmiNip pirAtti sustained herself only after hearing the triumphant call of SrI pAnchajanyam, from the outer gardens. In aSOka vanam, after hearing the divine sound of SrI SArngam, made by SrI rAma when he entered lankA, sIthAp pirAtti sustained herself even when rAvaNa showed her the illusory severed head of SrI rAma. Since ANdAL’s anguish is much more than those two pirAttis’ anguish, she says that she could sustain herself only if she hears the sounds of the divine conch and the divine bow, together.
+
+Next, we will consider the last pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. When will I, who am wasting myself like a *konRai* tree (Indian laburnum tree) get to hear the sound of emperumAn’s conch and the drawing of the chord of his bow?
+
+*kOngalarum pozhil mAlirunjOlayil konRaigaL mEl  
+thUngu pon mAlaigaLOdu udanAy ninRu thUnguginREn  
+pUngoL thirumugaththu maduththu Udhiya sangoliyum  
+sArnga vil nANoliyum thalaippeyvadhu engyAnRu kolO*
+
+thirumAlinjOlai has groves where the Indian malabar trees are flowering. I am remaining without any use similar to the golden coloured garlands which are hanging atop the Indian laburnum trees which are seen on the slopes of thirumAlirunjOlai hill. When will the sound of SrI pAnchajanyam which is kept on the beautiful lips of emperumAn and the sound of the drawing of chord on SArngam, his bow, come near me?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। इङ्गे कॊऩ्ऱै मरङ्गळैप्पोले वीणागिक् किडक्किऩ्ऱ नाऩ् ऎप्पॊऴुदु ऎम्बॆरुमाऩिऩ् सङ्गॊलियैयुम् विल्लिऩ् नाणॊलियुम् केट्टु उयिर् तरिक्कप् पोगिऱेऩ्।
+
+*कोङ्गलरुम् पॊऴिल् मालिरुञ्जोलैयिल् कॊऩ्ऱैगळ् मेल्  
+तूङ्गु पॊऩ् मालैगळोडु उडऩाय् निऩ्ऱु तूङ्गुगिऩ्ऱेऩ्  
+पूङ्गॊळ् तिरुमुगत्तु मडुत्तूदिय सङ्गॊलियुम्  
+सार्ङ्गविल् नाण् ऒलियुम् तलैप्पॆय्वदु ऎञ्ञाऩ्ऱु कॊलो*
+
+कोङ्गु मरङ्गळ् मलर्न्दिरुक्कुम् सोलैगळैयुडैय तिरुमालिरुञ्जोलै मलैयिल् कॊऩ्ऱै मरङ्गळिऩ् मेले तॊङ्गुगिऩ्ऱ पॊऩ् निऱमाऩ पूमालैगळोडु सममाग उबयोगम् इल्लामल् किडक्किऱेऩ्। अऴगु पॊरुन्दिय तिरुप्पवळत्तिले (उदट्टिले) वैत्तु ऊदप्पडुम् श्रीबाञ्जजन्यत्तुडैय ऒलियुम्, सार्ङ्गम् ऎऩ्ऩुम् विल्लिऩ् नाणोसैयुम् ऎऩ् अरुगिल् वरुवदु ऎप्पोदो?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु- **कॊन्नपूवु चॆट्टु वलॆ नन्नु नेनु वृधा चेसुकुंटुन्नानु, नेनु ऎप्पुडु आ भगवानुडि शंख नादमु विंटानो, आतडि विल्लु यॊक्क नारि शब्दमु ऎप्पुडु विंटानो?
+
+कोंगलरुं पॊळिल् मालिरुंजोलयिल् कॊन्ऱैगळ् मेल्  
+तूंगु पॊन् मालैगळोडु उडनाय् निन्ऱु तूंगुगिन्ऱेन्  
+पूंगॊळ् तिरुमुगत्तु मडुत्तु ऊदिय शंगॊलियुं  
+शार्ंग विल् नाणॊलियुं तलैप्पॆय्वदु ऎंज्ञान्ऱु कॊलो
+
+तिरुमालिरुंजोलैलो वृक्षाल तोटलु ऎन्नो उन्नायि, आ कॊंड लोयललो बंगारु पुष्प मालल क्रिंदकि वेलाडुतुन्न कॊन्न पुष्पाल मादिरिगाने  नेनु कूडा ऎटुवंटि उपयोगं लेकुंडा मिगिलिपोतुन्नानु. ऎंबॆरुमानुडि सुंदर दिव्य अदरमुलपै उंच बडिन श्री पंचजन्य शब्दं, आतडि शारंग विल्लु यॊक्क नारि (तीग) शब्दं ऎप्पुडु ना चॆविन पडुतुंदो? (ई पुष्पालनु तिरुमालिरुंजोलै अळगर् स्वामिकि समर्पिंचरु)
 </details>
 </details>
 </details>
@@ -1507,6 +2583,90 @@ vibhIshaNo vA sugrIva! yadi vA rAvaNa svayam ॥ (rAmA. yuddha. 18.34)
 इऩि इदऱ्‌कु रसोक्तियाग ऒरु पॊरुळ् कूऱलाम्; अदावदु - आऴ्वाऩ्, सुन्दरबाहुस्तवत्तिल्, “वगुळ तरसरस्वदी विषक्तस्वररसबावयुदासु किन्नरीषु-त्रवदि त्रुषदबि प्रसक्तगानास्विह वनसैदऴुषु सुन्दरस्य“ ऎऩ्ऱरुळिच्चॆय्दबडि * मरङ्गळामिरङ्गुम् वगै मणिवण्णवो वॆऩ्ऱुगूविऩ आऴ्वार् पासुरङ्गळैक् किऩ्ऩरिगळ् पाड, अप्पाडलैक् केट्ट कुऩ्ऱुगळ् उरुगिप् पॆरुगा निऩ्ऱमैयाल् सिलम्बाऱॆऩ्ऱु पॆयरायिऱ्‌ऱु, सिलम्बु - कुऩ्ऱुक्कुम् पॆयर्; “सिलम्बॊलिञॆगिऴि कुऩ्ऱाम्“ ऎऩ्बदु सूळामणि निगण्डु इप्पॊरुळै रसोक्तियागवे कॊळ्ग।  
 सुरुम्बार्गुऴऱ्‌कोदै - तेऩ् निऱैन्द मलर्गळैयणिन्द कुऴल्मुडियैयुडैय आण्डाळ् ऎऩ्ऱबडि। ऒरुगुऴऱ्‌कऱ्‌ऱैयाले ऎम्बॆरुमाऩै मयक्कवल्ल वीऱुडैयळाऩ इवळ् ताऩ् इप्पडि मयङ्गिवरुन्दिऩळे! ऎऩ्ऱु नाम् ईडुबडुवदऱ्‌कागच् “सुरुम्बार्गुऴल्“ ऎऩ्ऱ अडैमॊऴि इट्टुक्कॊण्डाळॆऩ्ग। कोदै - “कोदा“ श्रीसूक्तिगळैत् तन्दवळ्।  
 तॊगुत्तु उरैत्त - तॊगुत्तल् - ऒऴुङ्गुबडुत्तुदल्, तिरट्टुदलुमाम्। अप्पॊरुळिल् ऎम्बॆरुमाऩुडैय कल्याण कुणङ्गळैत् तिरट्टिप् पासुरमाक्कि अरुळिच्चॆय्द ऎऩ्गै। इत्तिरुमॊऴियिल् ऎम्बॆरुमाऩुडैय कल्याणगुणम् विळङ्गुंवगै ऎऩ्? अवऩ् इवळै इप्पडित् तुडिक्कविट्टाऩ् ऎऩ्गिऱ पऴिप्पु इत्तिरुमॊऴियिल् विळङ्गुमेयऩ्ऱि अवऩदु कल्याणगुणम् विळङ्गुमोवॆऩिल्, संसारत् तॊल्लैगळिल् ईडुबडुत्ति वरुन्दच्चॆय्यामल् तऩ्दिऱत्तिल् ईडुबडुत्ति वरुन्दच्चॆय्वदैक् कल्याणगुणङ्गळिऱ्‌ सिऱन्ददागक् कॊळ्ळ वेण्डावो? “वेदाक्षराणि यावन्दि - पडिदानि त्विजादिबि:-तावन्दि हरि नामानि कीर्त्तिदादि नसंसय:“ ऎऩ्ऱबडि वेदत्तिल् ऒव्वोरॆऴुत्तुम् पगवन्नाममावदुबोल, अरुळिच्चॆयलिल् ऒव्वोरॆऴुत्तुम् पगवत्कुणगर्प्पिदम् ऎऩक् कॊळ्ग।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sandhodu* – along with sandal wood logs  
+*kAragilum* – logs from a kind of eagle wood, which are used as incense  
+*sumandhu* – pushing them  
+*thadangaL porudhu vandhu* – running fast, overflowing the banks  
+*izhiyum* – flowing abundantly  
+*silambARudai* – having nUpura gangai \[a stream\]  
+*mAlirunjOlai ninRa sundharanai* – regarding azhagar who has mercifully taken residence in thirumAlirunjOlai malai  
+*surumbu Ar kuzhal kOdhai* – ANdAL, who has locks where beetles are flocking  
+*thoguththu uraiththa* – mercifully and beautifully mentioned  
+*sem thamizh paththum vallAr* – those who are capable of reciting these ten pAsurams which  
+have been composed in pure thamizh  
+*thirumAl adi* – the divine feet of SrIman nArAyaNan  
+*sErvargaL* – will attain
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+nUpura gangai, in thirumAlirunjOlai, is flowing abundantly, pushing logs of sandalwood and a type of eagle wood, going past the banks. Those who are capable of reciting these ten pAsurams, mercifully and beautifully composed by ANdAL, who has beetles swarming her locks, regarding azhagar who has mercifully taken residence in thirumAlirunjOlai, will get to attain the divine feet of SrIman nArAyaNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sandhodu … silambARu** – just as women take wealth from their place of birth to the place of husband, silambARu, which was born in the mountain, is pushing logs of sandalwood and a type of eaglewood \[used for making incense\] to thirumAlirunjOlai, the divine abode of emperumAn, overflowing the banks on either side, and increasing in its volume.
+
+**thadangaL porudhu** – this river is coming like a rutting elephant which is piercing the banks with its tusks.
+
+**silambARudai** – just like virajai river for paramapadham, this river is for thirumAlirunjOlai.
+
+**mALirunjOlai ninRa sundharanai** – she sang about the most beautiful azhagar, who has taken residence in the most beautiful thirumAlirunjOlai. Who sang these pAaurams?
+
+**surumbAr kuzhaR kOdhai** – AndAL, who has beetles swarming her locks. ANdAL, who is capable of winning over the beauty of thirumAlirunjOlai and that of azhagar, with her one limb \[of her locks\], had to strive like this.
+
+**thoguththuraiththa** – just like stringing a garland with many types of gemstones, stringing a *pAmAlai* (an encomium in poetical form) of azhagar’s auspicious qualities
+
+**paththum vallAr** – those who are capable of reciting these ten pAsurams with their meanings
+
+**thirumAladi sErvargaLE** – she suffered since she could not carry out servitude to the union of perumAL and pirAtti, which she had desired. However, those who are capable of reciting these pAsurams will not suffer like she did, but will attain the benefit which she desired.
+
+**adi sErvar** – they will attain the *parama purushArtham* \[ultimate benefit\] of *kainkaryam* \[servitude\]. Did she desire servitude? varAha purANam says “*aham SishyA cha dhAsI cha bhakthA cha purushOththama* l” (Oh, the best among all entities! I am your disciple, servant and devotee). Just as it has been mentioned in this, when she was bhUmip pirAtti, did not varAha purANam say that she had desired to carry out servitude, by being emperumAn’s servant? *aham SishyA cha* – I had learnt all the matter which I had to learn, from you directly. *dhAsI cha* – when you and periya pirAttiyAr are together, and tell me “Take such and such material; keep such and such material etc”, I am duty bound to carry out those orders. *bhakthA cha* – I am going to compose poems by being born in the clan of AzhwArs who are your devotees. Could the same entity exhibit different forms, separately? *purushOththama* – You are the most supreme among all entities. Wouldn’t your devotees engage to the extent to which you make them to get engaged? Even when a river flows through various channels and sub-canals, the quantum of water which reaches the ocean will be without any shortcoming. In the same way, despite enjoying emperumAn as his disciple, servant and devotee, for bhUmip pirAtti, love will not only not diminish, but it will grow to be bigger than ocean.
+
+Next, we will consider the pravESam of the tenth decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram. She completes the decad by revealing the benefit to those who sing this decad.
+
+*sandhodu kAr agilum sumandhu thadangaL porudhu  
+vandhu izhiyum silambu ARu udai mAlirunjOlai ninRa  
+sundharanai surumbAr kuzhal kOdhai thoguththu uraiththa  
+sendhamizh paththum vallAr thirumAL adi sErvargaLE*
+
+nUpura gangai is a stream which is flowing past the banks on either side, with sandalwood and eaglewood trees, in thirumAlirunjOlai. azhagar emperumAn is residing permanently in thirumAlirunjOlai. ANdAL, who has tresses which are full of beetles, mercifully composed ten pAsurams on that emperumAn in thirumAlirunjOlai. Those who are capable of reciting these ten pAsurams will attain the divine feet of SrIman nArAyaNan.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। इप्पत्तुप् पासुरङ्गळैच् चॊल्लवल्लवर्गळ् तिरुमालडि सेर्वर्गळ् ऎऩ्ऱु पलम् सॊल्लि मुडिक्किऱाळ्।
+
+*सन्दॊडु कारगिलुम् सुमन्दु तडङ्गळ् पॊरुदु  
+वन्दिऴियुम् सिलम्बाऱुडै मालिरुञ्जोलै निऩ्ऱ  
+सुन्दरऩै सुरुम्बार् कुऴल् कोदै तॊगुत्तुरैत्त  
+सॆन्दमिऴ् पत्तुम् वल्लार् तिरुमाल् अडि सेर्वर्गळे*
+
+सन्दऩक् कट्टैगळैयुम् करिय अगिल् कट्टैगळैयुम् अडित्तुक्कॊण्डु करैगळै अऴित्तुक्कॊण्डु ओडिवन्दु पॆरुगुगिऩ्ऱ नूबुर कङ्गैयै उडैत्ताऩ तिरुमालिरुञ्जोलै मलैयिल्  नित्यवासम् सॆय्गिऱ अऴगर् ऎम्बॆरुमाऩैक् कुऱित्तु वण्डुगळ् पडिन्द कून्दलै उडैय आण्डाळ् अऴगाग अरुळिच्चॆय्द सॆन्दमिऴिऩाल् सॆय्यप्पट्ट इप्पत्तुप् पासुरङ्गळैयुम् ओद वल्लवर्गळ्, श्रीमन् नारायणऩुडैय तिरुवडिगळै अडैयप् पॆऱुवर्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- **ई पदि पाशुरमुलनि पाडिन वारिकि लभिंचे फलितान्नि तॆलियजेस्तू आमॆ दशाब्दान्नि पूर्ति चेस्तुंदि.
+
+शंदॊडु कार् अगिलुं शुमंदु तडंगळ् पॊरुदु  
+वंदु इळियुं शिलंबु आऱु उडै मालिरुंजोलै निन्ऱ  
+शुंदरनै शुरुंबार् कुळल् कोदै तॊगुत्तु उरैत्त  
+शॆंदमिळ् पत्तुं वल्लार् तिरुमाळ् अडि सेर्वर्गळे
+
+रॆंडुवैपुला चंदनपु वृक्षालतो सुवासनलु वॆदजल्लुतू नूपुर गंग प्रवहिस्तुन्न तिरुमालिरुंजोलैलो अळगर् नित्य निवासुडै उंटाडु.  अंदमैन पुष्पालतो अलंकरिंचिन तन शिरोजालपै भ्रमरालु झंकारालु चेस्तुन्न आंडाळ्, तिरुमलिरुंजोलैलो भगवानुडिपै दयतो ई पदि पासुरालनु कूर्चिंदि. ई पदि पाशुरालनु पठिंचगल सामर्थ्यं उन्नवारु श्रीमन्नारायणुनि दिव्य चरणालनु पॊंदुतारु.
 </details>
 </details>
 </details>

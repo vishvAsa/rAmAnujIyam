@@ -2,7 +2,314 @@
 title = "११ तामुहक्कूम् तङ्गैयिल्"
 
 +++
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
 
+nAchchiyAr thirumozhi
+
+emperumAn will not change his word; he will protect us. ANdAL was very firm that even if this fails, he will give us refuge because we are periyAzhwAr’s divine daughter. Since he didn’t come despite this, she was suffering being reminded of emperumAn by various objects, just as bhIshma was suffering on the bed of arrows after being being felled by arjuna’s arrows. After seeing this, all the mothers, friends and everyone else gathered there. She told them sorrowfully “I was sure that he will come; my position has come to this state; even in this state he hasn’t come; look at his nature”. Then she consoles herself saying “He has helped a few persons (pirAttimArs) like me, earlier. He will accept me also” and sustains herself.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+श्रीः श्रीमते शठकोपाय नमः श्रीमते रामानुजाय नमः श्रीमद् वरवरमुनये नमः श्री वानाचल महामुनये नमः
+
+नाच्चियार् तिरुमोऴि
+
+\<\< दसवां तिरुमोऴि
+
+भगवान कभी अपना वचन नहीं त्यागेंगे; वे सदा हमारी रक्षा करेंगे। गोदा देवी (आण्डाळ्) दृढ़ थी कि यदि यह भी असफल होने पर भी वे हमें इसलिए शरण देंगे क्योंकि हम श्रीविष्णुचित्त (पेरियाऴ्वार्) की दिव्य पुत्री हैं। इसके बाद भी वे न आने पर, वह भगवान का स्मरण दिलाने वाले भिन्न पदार्थों से पीड़ित हो रही थी, जैसे भीष्म पितामह अर्जुन के बाणों से मारे जाकर सरशैय्या पर लेटे पीड़ित हो रहे थे। इस स्थिति में देख सारी माताएँ, बन्धु और‌अन्य सब वहाँ आ ग‌ए। वह उनसे दुःखी होकर बोली, “मैं उसके आने की आशा में अटल थी; मेरी स्थिति इस दशा हो गई है; इस अवस्था में भी वह नहीं आया; उसका स्वभाव तो देखिए।” इसके बाद स्वयं को सांत्वना देते हुए वह कहती है, “पहले भी उसने मेरे जैसी कई देवियों (पिराट्टियों) की सहायता की है। वह मुझे भी स्वीकारेगा”, और स्वयं को टिकाए रखती है। 
+
+पहला पासुरम्। आण्डाळ् उन माताओं को भगवान से यह पूछने को कहती है कि इसके प्रश्न, “इस दुखद परिस्थिति में भी तुम आकर‌ सहायता क्यों नहीं कर रहे हो?” का उसके पास कोई उत्तर है। न उसमें कोई कमी है; न मुझमें कोई कमी है; तब भी वह क्यों नहीं आ रहा है? 
+
+*ताम् उगक्कुम् तम् कैयिल् सङ्गमे पोलवो  
+याम् उगक्कुम् ऎम् कैयिल् सङ्गमुम् एन्दिऴैयीर्!  
+ती मुगत्तु नागणै मेल् सेरुम् तिरुवरङ्गर्   
+आ! मुगत्तै नोक्कारेल् अम्मने! अम्मने! *
+
+स्वयं को आभूषणों से सुसज्जित, हे लड़कियाँ! मेरे हाथों में मैंने प्रफुल्लित होकर पहने हुई चूड़ियाँ क्या उसके दिव्य हाथ में उसने आनंद से पकड़े पाञ्चजन्य शंख के साथ नहीं जचेंगी? 
+
+दूसरा पासुरम्। वह अपनी माताओं को अपनी परिस्थिति से अवगत कराती है जबकि उनसे उसे इस बात को छिपाना चाहिए था।
+
+*ऎऴिल् उडैय अम्मनैमीर! ऎन्नरङ्गत्तु इन्नमुदर्   
+कुऴलऴगर् वायऴगर् कण्णऴगर् कॊप्पूऴि‌ल्   
+ऎऴुक्कमलप् पूवऴगर् ऎम्मानार् ऎन्नुडैय   
+कऴल् वळैयैत् तामुम् कऴल् वळैये आक्किनरे *
+
+हे सुंदर माताएँ! उसने कृपापूर्वक श्रीरङ्गम् में निवास स्थान लिया है मेरे मधुर रस के रूप में, जिनके सुंदर दिव्य केश है, सुंदर दिव्य ओष्ठ हैं, सुंदर दिव्य नयन हैं, जिनके दिव्य नाभि से दिव्य कमल आने के कारण दिव्य सौंदर्य प्राप्त कर लिया। वह जो मेरा स्वामी है, सुंदरजामातृ (अऴगिय मणवाळन्/श्रीरङ्गनाथ जी के उत्सव विग्रह) ने मेरी न निकलने वाली चूड़ियों को निकलने वाली चूड़ियों में बदल दिया। 
+
+तीसरा पासुरम्। उन्होंने उससे कहा, “वह केवल तुम पर स्नेह के भाव से तुम्हारी चूड़ियाँ ले गया। उसकी संपत्ति में चूड़ियों का अभाव के कारण ही उसने तुम्हारी चूड़ियाँ ली और पूर्ण बन गया।” इस पर आण्डाळ् उत्तर देते हुए कहती है, “यह असत्य है। क्या उन चूड़ियों के बिना पहले वह पीड़ित था और क्या उन्हें पाने के पश्चात वह आनंदित हो उठा? ऐसी कोई बात नहीं है।” उसे घृणा आती है यह कहने पर कि उसने ये सब कार्य केवल इसे सताने के लिए किया है। 
+
+*पॊङ्गोदम् सूऴ्न्द भुवनियुम् विण्णुलगुम्   
+अङ्गादुम् सोऱामे आळ्गिन्ऱ ऎम्पॆरुमान्   
+सॆङ्गोल् उडैय तिरुवरङ्गच् चॆल्वनार्   
+ऎङ्गोल् वळैयाल् इडर् तीर्वर् आगादे?*
+
+लहरों से चंचल समुद्र से घिरे हुए इस लीला विभुति और त्रिपाद विभुति परमपद दोनों पर बिना त्रुटी के, इनके स्वामी होने के कारण राज कर‌ रहा है। वह तो श्रीरङ्गम्, जिसे “कोयिल्” नाम से भी जाना जाता है, वहाँ लेटे हुए, अपनी राज-दंड से राज्यभार उठाने योग्य है। क्या वह श्रीमान मेरी चूड़ियों से अपनी हीनता पूरी करेंगे?
+
+चौथा पासुरम्। जब पूछा गया, “भगवान तुम पर स्नेह करने के कारण। क्या तुम्हें इस‌ पर प्रसन्न नहीं होना चाहिए?” तो वह कहती है, “यदि उसने मेरी चूड़ियाँ अपने आप‌ को संभालने के लिए लीं, तो क्या वह एक बार इस सड़क से नहीं हो सकता था, जहाँ मेरा भवन है?” 
+
+*मच्चणि माड मदिळ् अरङ्ग वामननार्   
+पच्चै पसुम् देवर् तान् पण्डु नीरेट्र  
+पिच्चैक् कुरैयागि ऎन्नुडैय पॆय्वळै मेल्   
+इच्चै उडैयरेल् इत् तॆरुवे पोदारे?*
+
+भगवान श्रीरंगनाथ पेरिय पेरुमाळ् ने प्रथम वामनावतार लेकर कृपापूर्वक  सुसज्जित भवनों और परकोटों वाले श्रीरंगम दिव्यदेश में विराजमान हुए।जब उन्होंने महाबली से भिक्षा ली तो उसमें कुछ कमी रह गई होगी तो उस कमी को पूर्ण करने के लिए मेरी चूड़ी को प्राप्त करने हेतु किसी वीथी से क्यों नहीं निकलते हो?
+
+पांचवां पासुर-वह कहती हैं कि वे केवल चूड़ियां ही नहीं उनका रंग-रूप भी चुराना चाहते हैं।
+
+*पॊल्लाक् कुऱळ् उरुवाय् पोऱ्-कैयिल् नीरेट्रु  
+ऎल्ला उलगुम् अळन्द कोण्ड एम्पेरुमान्   
+नल्लार्गळ् वाऴुम् नळिर् अरङ्ग नागणैयान्  
+इल्लादोम् कैप्पोरुळुम् एय्दुवान् ओत्तुळाने*
+
+वामनावतार में आने वाले वे अति विलक्षण स्वामी (एम्पेरुमान्) हैं जिन्होंने अपने हस्त में जल लेकर (भिक्षा स्वीकृति के प्रतीकात्मक)और पूर्ण संसार को अपने अधीन करने हेतु नाप लिया।वे पेरिय पेरुमाळ् हैं जो शीतल श्रीरंगम में तिरुवन्दाऴ्वान् शीतल शेषशैय्या पर विराजमान भगवान मुझे तुच्छ का सर्वस्व अपहरण करने के इच्छुक प्रतीत होते हैं।
+
+छठा पासुर-वह कहती हैं कि जैसी एम्पेरुमान् ( भगवान)की इच्छा थी वैसे ही उन्होंने उसका सर्वस्व चुरा लिया।
+
+*कैप्पोरुळ्गळ् मुन्ने कैक्कोण्डार् काविरि नीर्  
+सॆय्प्पुरळ ओडुम् तिरुवरङ्गच् चॆल्वनार्   
+ऎप्पोरुट्कुम् निन्ऱाक्कुम् ऎय्दादु नान्मऱैयिन्  
+सोऱपोरुळाय् निन्ऱार् ऎन् मेय्प्पोरुळुम् कोण्डारे*
+
+एम्पेरुमान् (भगवान) ने कृपापूर्वक तिरुवरंगम्(श्रीरंगम दिव्यदेश) में श्रीमान्(श्रिय:पति श्रीमहालक्ष्मी को अपनी सम्पत्ति रुरूप में धारण करने वाले) विराजमान हैं जो काविरी से परिवृत श्रीरंगम क्षेत्र है।वे सर्वांतर्यामी,सर्व दुर्लभ हैं ,वे पेरिय पेरुमाळ् जोचारों वेदों के परमतात्पर्य हैं उन्होंने सर्वस्व चुराने के पश्चात् अब आप मेरे इस शरीर को भी प्राप्त कर लिया है।
+
+सातवां पासुर-वह कहतीं हैं कि उन्होंने उनके प्रति वैसा प्रेम नहीं दिखाया जैसे सीता पिराट्टि के प्रति दिखाया था।
+
+*उण्णादु उऱंगादु ओलि कडलै ऊडऱुत्तु  
+पेण्णाक्कै आप्पुण्डु ताम्र उट्र पोदेल्लाम्  
+तिण्णार् मदिळ् सूऴ् तिरुवरङ्गच् चॆल्वनार्  
+ऎण्णदे तम्मुडैय नम्मैगळे एण्णुवरे*
+
+ श्रिय:पति एम्पेरुमान् (भगवान) सुदृढ़ प्राकार से परिवेष्टित  श्रीरंगम दिव्यदेश में विराजमान श्रीरामावतार समय में सीता नामक स्त्रीरत्न के दिव्य शरीर को प्राप्त करने हेतु आहार व निद्रा त्यागकर समुद्र में पुल बांधने के अतिमानस कृत्य को सम्पन्न किया।अपने पूर्व वृत्तान्त को भूलकर केवल पर्व को महानता देते हुए गर्व से मेरी उपेक्षा कर रहे हैं।
+
+आठवां पासुर-वह भगवान के कल्याण गुणों को स्मरण करके अपना जीवन यापन कर सकती है ऐसा कहने पर वह कहती हैं कि,” मैं भगवान को विस्मृत करने के प्रयास मात्र में भी असमर्थ हूं”।
+
+*पासी तुर्त्तुक् किडन्द पार्मगट्कु पण्डोरु नाळ्  
+मासुडम्बिल् नीर् वारा मानमिलाप् पन्ऱियाम्  
+तेसुडैय तेवर् तिरुवरङ्गच् चॆल्वनार्  
+पेसि इरुप्पङ्गळ् पेर्क्कवुम् पेरावे*
+
+अति विलक्षण श्रीरंगनाथ स्वामी ने आदिकाल में प्रलयार्णव में बहुत समय तक भूदेवी के डूबे रहने विकृति को प्राप्त होने से, उद्धार हेतु पंक व जल बहने से अतिमलिन शरीर को धारण कर लज्जा त्यागकर वराह रूप में अनुगृहीत किया,वे अभय वचन किसी भी प्रकार भूला नहीं जा सकता।
+
+नौवां पासुर-वह भगवान के शुभ वचनों का ध्यान कर अपना जीवन यापन करने लगी कि रुक्मिणी पिराट्टि की सहायता  हेतु जो वचन कहे थे वे सभी स्त्रियों के लिए हैं भगवान ने अर्जुन जो शुभवचन कहे(मा शुच: अर्थात् शोक मत करो)वे सभी के लिए हैं जो शरणागत हैं।
+
+*कण्णालम् कोडित्तुक् कन्नि तन्नैक् कैप्पिडिप्पान्  
+तिण्णार्न्दिरुन्दु सिसुपालन् तेसऴिन्दु  
+अण्णान्दिरुक्कवे आङ्गवळैक् कैप्पडित्तु  
+पेण्णाळन् पेणुम् ऊर् पेरुम् अरङ्गमे*
+
+रुक्मिणीप्पिराट्टि से विवाह करने के सुदृढ़ विश्वास रखने वाला शिशुपाल निस्तेज होने पर असहाय हो आकाश की ओर देख रहा था तब भगवान ने कृपावश रुक्मिणीप्पिराट्टि का हस्त पकड़कर विवाह किया और सभी स्त्रियों के शरणागत वत्सल भगवान का निजधाम सादर परिगृहीत दिव्य देश श्रीरंगम है।
+
+दसवां पासुर-उनके पेरियाऴ्वार की पुत्री होने पर भी भगवान ने स्वीकार नहीं किया यह सोचते हुए योजना बनाती है कि वह ओर क्या करें कि भगवान की प्राप्ति हो।
+
+*सेम्मै उडैय तिरुवरङ्गर् ताम् पित्त  
+मेय्म्मैप् पेरुवार्त्तै विट्टुचित्तर् केट्टु इरुप्पर्  
+तम्मै उगप्पारैत् ताम् उगक्कुम् ऎन्नुम् सोल्  
+तम्मिडैये पोय्यानाल् सादिप्पार् आरिनिये*
+
+तिरुवरंगनाथन् (श्रीरंगनाथ स्वामी)जो आर्जवगुणनिधि हैं ने श्रीकृष्णावतार के समय अर्जुन को कृपापूर्वक सत्यार्थ ,अमूल्य परम वचन चरम श्लोक जिन पर पेरियाऴ्वार् आत्मसात कर मुक्ति को प्राप्त किए होंगे,आपसे अनुगृहीत आश्वासन रूपी ,”जो मुझसे प्रेम करेगा उसे मैं भी प्रेम करुंगा”।यदि यह मिथ्या हो जाता है तो कौन आपके अधीन होगा?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+[]()[]()[]()[]()[]()[]()[]()नाच्चियार् तिरुमॊळि
+
+ऎंपॆरुमान् तन्न वचन तप्पुवुदिल्ल; आतनु नम्मन्नु कापाडुवनु. इदु विफलवादरू, तानु पॆरियाळ्वार् अवर दैवीक मगळागिरुवुदरिंद अवरु नमगॆ आश्रय नीडुत्तारॆ ऎंदु आंडाळ् तुंबा दृढवागि तिळिदिद्दरु. इष्टॆल्ला आदरू अवनु बरद कारण,  अर्जुनन बाणगळिंद हॊडॆदुरुळिसलाद भीष्मनुबाणगळ हासिगॆय मेलॆ नरळुत्तिरुवंतॆ अवळु विविध वस्तुगळिंद ऎंपॆरुमान्‌नन्नु स्मरणॆ माडल्पट्टु बळलुत्तिद्दळु. इदन्नु नोडिद तायंदिरु, स्नेहितरु मत्तु इतररॆल्लरू अल्लि नॆरॆदरु. अवळु दुःखदिंद अवरिगॆ हेळिदळु “अवनु बरुत्तानॆ ऎंदु ननगॆ खचितवागित्तु; ईग नन्न स्थानवु ई स्थितिगॆ बंदिदॆ; ई स्थितियल्लियू अवनु बंदिल्ल; अवन स्वभाववन्नु नोडि.” नंतर अवळु तन्नन्नु तानु समाधानपडिसिकॊळ्ळुत्ता  “अवनु नन्नंतह कॆलवु व्यक्तिगळिगॆ (पिराट्टिमार्‌गळिगॆ) ई हिंदॆ सहाय माडिद्दानॆ. अवनु नन्नन्नु सह स्वीकरिसुवनु” ऎन्नुत्ता, तन्नन्नु ताने सुधारिसिकॊळ्ळुत्ताळॆ.
+
+**मॊदलने पासुरं**. “ई दुःखद स्थितियल्लियू नीनेकॆ बंदु सहाय माडुत्तिल्ल?” ऎंब अवळ प्रश्नॆगॆ अवनल्लि उत्तरविदॆये ऎंदु केळलु अवळु अवरिगॆ हेळुत्ताळॆ. नन्नल्लि याव कॊरतॆयू इल्ल; अवनल्लियू कॊरतॆयिल्ल; आदरू अवनु याकॆ बरुत्तिल्ल?
+
+ताम् उगक्कुम् तं कैयिल् शंगमे पोलावो
+
+याम् उगक्कुम् ऎन् कैयिल् शंगमुं एन्दिळैयीर्
+
+ती मुगत्तु नागणै मेल् शेरुम् तिरुवरंगर्
+
+आ मुगत्तै नोक्कार् आल् अम्मने अम्मने
+
+ओह्, आभरणगळिंद अलंकरिसिद हुडुगियरे! नानु संतोषदिंद नन्न कैगळल्लि धरिसिरुव बळॆगळु, अवनु तन्न दिव्य हस्तदल्लि संतोषदिंद हिडिदिरुव शंखक्कॆ हॊंदिकॆयागुवुदिल्लवे? क्रूर मुखगळिरुव (अवरु ननगॆ सहाय माडद कारण) तिरुवन्दाळ्वान् हासिगॆय मेलॆ मलगिरुव तिरुवरंगनाथरु (श्रीरंगद अधिपति) नन्न मुखवन्नु नोडिल्ल. अय्यो!
+
+**ऎरडने पासुरं**. तन्न स्थितियन्नु मरॆमाचबेकिद्द तायंदिर बळि तन्न स्थितियन्नु हेळिकॊळ्ळुत्तिद्दाळॆ
+
+ऎळिल् उडैय अम्मनैमीर् ऎन् अरंगत्तिन् अमुदर्
+
+कुळल्अळगर् वाय्अळगर् कण्अळगर् कूप्पॊळिल्
+
+ऎळुकमल पूअळगर् ऎम्मानार् ऎन्नुडैय
+
+कळल् वळैयै तामुम् कळल् वळैये आक्किनरे
+
+ओ सुंदर तायंदिरे! सुंदरवाद दिव्य वस्त्रगळन्नु हॊंदिरुव, सुंदरवाद दिव्यवाद अधरगळन्नु हॊंदिरुव, सुंदरवाद दिव्य चक्षुगळन्नु हॊंदिरुव, दिव्य नाभिय मेलॆ दिव्य कमलवन्नु हॊंदि सौंदर्यवन्नु पडॆदिरुव अवरु नन्न मकरंदवागि, श्रीरंगदल्लि करुणामयियागि नॆलॆसिद्दारॆ. नन्न ऒडॆयनाद, अळगिय मणवाळर् आद अवनु, जारिकॊळ्ळद नन्न बळॆगळन्नु जारिबीळुव बळॆगळन्नागि माडिदनु.
+
+**मूरने पासुरं.** अवरु अवळिगॆ हेळिदरु “अवनु निन्न बळॆगळन्नु तॆगॆदुकॊंडद्दु निन्न मेलिन प्रीतियिंद मात्र. अवनल्लि बळॆगळ कॊरतॆ इद्दुदरिंद अवनु निन्नदन्नु तॆगॆदुकॊंडु पूर्णनादनु”. आंडाळ् प्रतिक्रियिसुत्ताळॆ  “इदु निजवल्ल, तन्न बळि मॊदले इरलिल्लवॆंदु व्यथॆपट्टनो अथवा, सिक्किद मेलॆ संतोषगॊंडनो? हागंत एनू अल्ल”. तनगॆ हिंसॆ नीडलॆंदे हीगॆ माडिदनॆंदु तिरस्कार माडुत्ताळॆ.
+
+पॊंगोदम् शूळ्न्द भुवनियुम् विण्णुलगुम्
+
+आंगादुम् शोरामे आळ्गिन्र ऎंपॆरुमान्
+
+शेंगाल् उडैय तिरुवरंग शॆल्वनार्
+
+ऎंगोल् वळैयाल् इडर् तीर्वर् आगादे
+
+अलॆगळिंद क्षोभॆगॊळ्ळुव सागरदिंद सुत्तुवरॆदिरुव ई भूमि मत्तु परमपद ऎरडक्कू अवनु यजमाननागि यावुदे कॊरतॆयिल्लदॆ आळुत्तानॆ. अवनु तन्न राजदंडदिंद आळुव सामर्थ्यवन्नु हॊंदिद्दानॆ मत्तु “कोयिल्” (देवालय) ऎंदु करॆयल्पडुव श्रीरंगदल्लि मलगिद्दानॆ. आ श्रीमान् तन्न कॊरतॆयन्नु नीगिसलु नन्न बळॆगळन्नु तॆगॆदुकॊळ्ळुत्तानॆये ?
+
+**नाल्कनॆय पासुरं.**  “ऎंपॆरुमान् निम्म मेलिन प्रीतियिंद बळॆगळन्नु तॆगॆदुकॊंडरु. अदक्कागि नीवु संतोषपडबेकल्लवे? ” ऎंदु केळिदाग अवळु हेळुत्ताळॆ “अवनु स्वयिच्छॆयिंद नन्न बळॆगळन्नु तॆगॆदुकॊंडरॆ, अवनु ऒम्मॆयादरू नानु वासिसुव बीदियल्लि होगबारदे?”
+
+मच्चणिमाड मदिळरंगर् वामननार्
+
+पच्चै पशुन् देवर् ताम् पंडु नीरेट्र
+
+पिच्चै  कुरैयागि ऎन्नुडैय पॆय्वळै मेल्
+
+इच्चै उडैयरेल् इत्तॆरुवे पोदारे
+
+ऎंपॆरुमान् करुणॆयिंद श्रीरंगंनल्लि नॆलॆसिद्दारॆ, इदु मेल्छावणियिंद अलंकृतवाद माळिगॆ, प्राकारगळु मत्तु  सुत्तुवरॆद गोडॆगळॊंदिगॆ महलुगळन्नु हॊंदिदॆ. अवर मेलॆ हसी भक्तियन्नु हॊंदिरुव पॆरिय पॆरुमाळ् अवरु हिंदॆ वामन अवतारवन्नु तॆगॆदुकॊंडिद्दरु. अवनु (महाबलियिंद) भिक्षॆयन्नु तॆगॆदुकॊंडाग, अदरल्लि एनादरू कॊरतॆयिद्दरॆ, नन्न बळॆगळ मेलिन आसॆयन्नु होगलाडिसलु, अवनु ई बीदिगॆ करुणॆयिंद बरुत्तिरलिल्लवे?
+
+**ऐदने पासुरं**. अदु अवळ बळॆगळु मात्रवल्ल, अवळ स्वरूपवन्नू कदियलु अवनु बयसिद्दनु ऎंदु अवळु हेळुत्ताळॆ.
+
+पॊल्ला क्कुरळुरुवाय् पोर्कैयिल् नीरेट्रु
+
+ऎल्ला उलगं अळंदु कॊंड ऎंपॆरुमान्
+
+नल्लार्गळ् वाळुम् नळिर् अरंग नागणॆयान्
+
+इल्लादोम् कैपॊरुळुं ऎय्दुवान् ऒत्तुळने
+
+अवनु वामननागि विशिष्ट रूपवन्नु पडॆद स्वामि (भगवंत) तन्न कैयल्लि पवित्र जालवन्नु  तॆगॆदुकॊंडु (भिक्षॆ स्वीकरिसुव संकेतवागि) लोकगळन्नु तन्न नियंत्रणदल्लि इरिसिकॊळ्ळलु अळॆदनु. अवरु पॆरिय पॆरुमाळ् आगिद्दु, अवरु महान् व्यक्तिगळु नॆलॆसिरुव तंपाद श्रीरंगदल्लि तिरुवंदाळ्वान् अवरन्नु  शेषशायि हासिगॆयागि हॊंदिद्दारॆ. नन्न आस्तियागि एनू इल्लदिरुवाग अवनु नन्न स्वरूपवन्नू कदियलु काणिसिकॊळ्ळुत्तानॆ.
+
+**आरने पासुरं**. अवनु बयसिदंतॆये अवनु तन्न स्वरूपवन्नु कद्दनु ऎंदु अवळु हेळुत्ताळॆ.
+
+कै पॊरुळ्गळ् मुन्नमे कैकॊंडार् काविरि नीर्
+
+शॆय्पुरळ ओडुम् तिरुवरंग शॆल्वनार्
+
+ऎप्पॊरुट्कुम् निन्रार्कुम्  ऎय्दादु नान्मरैयिन्
+
+शॊल् पॊरुळाय् निन्रार् ऎन् मॆय्पॊरुळुं कॊंडारे
+
+कावेरिय नीरिनिंद फलवत्ताद हॊलगळन्नु हॊंदिरुव तिरुवरंगंनल्लि ऎंपॆरुमान् श्रीमान् (श्रीमहालक्ष्मियन्नु तन्न संपत्तागि हॊंदिरुववनु) करुणॆयिंद नॆलॆसिद्दानॆ. अवनु कॆलवरिगॆ अवरु ऎष्टे कीळरिमॆ हॊंदिद्दरू तुंबा सरळवागिद्दानॆ,  मत्तु कॆलवरिगॆ अवरु ऎष्टे उन्नतरागिद्दरू अवरु अवनन्नु साधिसलागुवुदिल्ल. नाल्कु वेदगळल्लिरुव पदगळ अर्थवाद आ पॆरिय पॆरुमाळ्, नन्न कैयल्लिद्द ऎल्लवन्नू तॆगॆदुकॊंडु ईग नन्न देहवन्नू  तॆगॆदुकॊंडनु.
+
+**एळने पासुरं**. अवनु सीता देविगॆ तोरिसिद प्रीतियन्नु अवनु तन्न कडॆगॆ तोरिसलिल्ल ऎंदु अवळु हेळुत्ताळॆ.
+
+उण्णादुरंगादु ऒलि कडलै ऊडरुत्तु
+
+पॆण्णाक्कै याप्पुंडु ताम् उत्त पेदॆल्लाम्
+
+तिण्णार् मदिळ् शूळ् तिरुवरंग शॆल्वनार्
+
+ऎण्णादे तम्मुडैय नन्मैगळे ऎण्णुवरे
+
+भद्रवाद प्राकारदिंद सुत्तुवरॆदिरुव तिरुवरंगदल्लि मलगिरुव श्री महालक्ष्मिय पत्नि ऎंपॆरुमान नु श्रीरामनागि अवतरिसिदाग सीता ऎंब महिळॆयन्नु बयसिद्दनु. तन्न निद्रॆ मत्तु आहारवन्नु त्यजिसि, अवनु क्षोभित सागरक्कॆ अड्डलागि अणॆकट्टन्नु निर्मिसिदनु. तन्नॆल्ल सरळतॆयन्नु मरॆतु ईग अवनु तन्न हिरिमॆय बग्गॆ योचिसुत्तिद्दानॆ.
+
+**ऎंटनॆय पासुरं.** ऎंपॆरुमानन मंगळकर गुणगळन्नु ध्यानिसुव मूलक तन्नन्नु तानु सुधारिसिकॊळ्ळबहुदु ऎंदु हेळिदाग, अवळु “नानु ऎंपॆरुमान्‌नन्नु मरॆयलु प्रयत्निसुत्तिद्देनॆ. आदरॆ ननगॆ हागॆ माडलु साध्यवागुत्तिल्ल” ऎन्नुत्ताळॆ.
+
+पाशि तूर्तु किडंद पार्मगळ्कु पंडॊरुनाळ्
+
+माशुडंबिल् नीर् वारा मानमिला पन्रियां
+
+तेशुडैय तेवर् तिरुवरंग शॆल्वनार्
+
+पेशि इरुप्पनगळ् पेर्कवुम् पेरावे
+
+हिंदॊम्मॆ, मेलॆल्ल पाचियन्नु हॊंदिद्द भूमि देविय सलुवागि, तेजस्वियाद तिरुवरंगनाथनु (श्रीरंगद अधिपति) वराह (काडुहंदि) रूपवन्नु नाचिकॆयिल्लदॆ तॆगॆदुकॊंडाग, अवन दैवीक रूपद मेलॆल्ल मण्णु मत्तु नीरु तॊट्टिक्कितु (अवनु भूमि देवियन्नु ऎत्तलु सागरवन्नु प्रवेशिसिदाग). अवरु वराहनागि हेळिद मातुगळन्नु नानु नाशमाडलु बयसिदरू नन्न हृदयदिंद हॊरतॆगॆयलागुत्तिल्ल.
+
+**ऒंभत्तने पासुरं.** रुक्मिणि देविगॆ ऎंपॆरुमाननु माडिद सहायवु तन्नन्नू ऒळगॊंडंतॆ ऎल्ला महिळॆयरिगॆ माडिद सहाय ऎंदु भाविसि अवळु तन्नन्नु तानु सुधारिसिकॊळ्ळुत्ताळॆ. इदन्नु ऎंपॆरुमान् अर्जुननिगॆ हेळिद मातिनंतॆये नोडबेकु (दुःखपडबेड); इदु सामान्यवागि शरणाद ऎल्लरिगू अन्वयिसुत्तदॆ.
+
+कण्णालम् कोडित्तु कन्नि तन्नै कै पिडिप्पान्
+
+तिण्णार्दिरुंद शिशुपालन् तेजळिन्दु
+
+अण्णान्दिरुक्कवे आंगवळै कै पिडित्त
+
+पॆण्णाळन् पेणुम् ऊर् पेरुम् अरंगमे
+
+मदुवॆय ऎल्ला पूर्वभावि कार्यक्रमगळु मुगिद नंतर, रुक्मिणि देवियन्नु (श्री महालक्ष्मि) मदुवॆयागलिद्देनॆ ऎंदु शिशुपालनु तुंबा विश्वास हॊंदिद्दनु. तन्न कांतियन्नॆल्ल कळॆदुकॊंडु असहायकळागि आकाशदत्त नोडुत्तिरुवाग, ऎंपॆरुमाननु करुणॆयिंद आ रुक्मिणि देवियन्नु मदुवॆयागि ऎल्ला स्त्रीयरिगू आसरॆयागि प्रसिद्धनादनु. आ ऎंपॆरुमान् मलगिरुव दिव्य निवासद दैवीक हॆसरु तिरुवरंगं.
+
+**हत्तने पासुरं.** पॆरियाळ्वार् अवर दैवीक मगळागिद्दरू ऎंपॆरुमान् तन्नन्नु स्वीकरिसलिल्ल ऎंदु अवळु दुःखितळागुत्ताळॆ मत्तु अवळु इन्नेनु माडबहुदॆंदु चिंतिसुत्ताळॆ.
+
+शॆम्मै  उडैयतिरुवरंगर् ताम् पणित्त
+
+मॆय्मै पॆरुवार्तै विट्टुशित्तर्  केट्टिरुप्पर्
+
+तम्मै उगप्पारै ताम् उगप्पर् ऎन्नुम् शॊल्
+
+तम्मिडैये पॊय्यानाल् शादिप्पार् आर् इनिये
+
+प्रामाणिकतॆय दैवीक गुणवन्नु हॊंदिरुव तिरुवरंगनाथनु मॊदलु करुणॆयिंद, सत्यवाद मत्तु अत्यंत अमूल्यवाद वचनगळन्नु मातनाडिद्दनु, अवुगळु चरम श्लोक (परम अंतिम स्तोत्र) ऎंदु प्रसिद्धवागिवॆ. नन्न दिव्य पितामहरु आ मातुगळन्नु केळि यावुदे चिंतॆयिंद मुक्तरागुत्तिद्दरु. “तन्नन्नु इष्टपडुववरन्नु अवनु इष्टपडुत्तानॆ” ऎंब गादॆ सुळ्ळादरॆ, इन्यारु अवनिगॆ एनन्नु माडलु आदेशिसबहुदु?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाच्चियार् तिरुमॊऴि
+
+ऎम्बॆरुमाऩ् वाक्कु माऱमाट्टाऩ्, नम्मै रक्षिप्पाऩ्। अदु तप्पिऩालुम् नाम् पॆरियाऴ्वार् तिरुमगळ्, अदऱ्कागवावदु नम्मैक् कैक्कॊळ्वाऩ् ऎऩ्ऱु उऱुदियाग इरुन्दाळ्। अप्पडियिरुन्दुम् अवऩ् वारामल् पोगवे, श्री पीष्मर् ऎप्पडि अर्जुऩऩुडैय अम्बगळाले वीऴ्त्तप्पट्टु अम्बुप् पडुक्कैयिल् इरुन्दारो, अदैप् पोले, ऎम्बॆरुमाऩै निऩैवूट्टुम् पॊरुळ्गळाले तुऩ्बप्पट्टु मिगवुम् नलिन्द निलैयै अडैन्दाळ्। अदैक्कण्ड ताय्मार्, तोऴिमार् मऱ्ऱुम् अऩैवरुम् अङ्गे वन्दु कूडि निऩ्ऱऩर्। अवर्गळिडत्तिल् इवळ् “नाऩ् अवऩ् वरुवाऩ् ऎऩ्ऱु उऱुदियाग इरुन्देऩ्। ऎऩ्ऩुडैय निलै इप्पडि आगिविट्टदे। इन्द निलैयिलुम् अवऩ् वरविल्लैये। अवऩ् तऩ्मैयैप् पार्त्तीर्गळे” ऎऩ्ऱु मिगवुम् वरुन्दिऩाळ्। पिऱगु “ऎऩ्ऩैप् पोऩ्ऱ सिल पॆण्गळुक्कु (पिराट्टिमार्गळुक्कु) अवऩ् मुऩ्बु उदवियुळ्ळाऩ्। ऎऩ्ऩैयुम् वन्दु कैक्कॊळ्वाऩ्” ऎऩ्ऱु सॊल्लि वरुत्तत्तुडऩ् तऩ्ऩै तरित्तुक् कॊळ्गिऱाळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+नाच्चियार् तिरुमॊळि
+
+अन्न माट भगवानुडु तप्पडु; मम्मल्नि तप्पकुंडा रक्षिस्ताडु. ऒकवेळ इदि विफलमैना, तानु पॆरियाळ्वार्ल दिव्य पुत्रिक अयिनंदुन तप्पकुंडा आश्रयं इस्ताडनि आंडाळ् दृढ विष्वासमुतो उंदि.  अयिननू आतडु रानंदुन, तन चुट्टु उन्न अनेक वस्तुवुललो ऎंबॆरुमानुडि रूपान्नि गुर्तु चेसुकॊनि, अर्जुनुडि बाणालतो गायपडि बाणाल शय्यपैन पडुकॊनि बाधपडुतुन्न भीष्मुडिला तानू क्षोभिस्तुंदि. इदि चूसिन तरुवात तल्लुलंदरू, तन स्नेहितुलु, मिगता अंदरू अक्कड गुमिगूडारु. “आतडु वस्ताडनि खच्चितंगा नम्मानु; ना दश स्थितिकि ई वच्चिंदि; ई स्थितिलो कूडा आतडु रालेदु; आतडि स्वभावमु चूडंडि.” अनि आमॆ वारितो तन आर्तिनि चॆप्पुकुंदि.  आपै आमॆ तननु तानु ओदार्चुकुंटू, “अतडु इंतकु मुंदु नालांटि कॊंतमंदि महिळलकु सहायं चेशाडु. नाकु कूडा चेस्ताडु, नन्नु कूडा स्वीकरिस्ताडु” अनि तननु तानु मंदलिंचुकुंदि.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+**avathArikai (Introduction)** – looking at the mothers and friends, she tells them to ask emperumAn ”Is your action proper?” She tells them to ask him “When you ask him ‘She is suffering so much; what is the reason for your not coming to help her?’ Is he thinking that there is a reason for his inaction? Ask him”. Analysing “Is there any shortcoming in my desiring him?” she says “It is not correct since I am happy with him. If he were to analyse whether there was any deficiency in his desiring me, then that is also not correct. Is there any deficiency in his ability to protect? The answer to that is also that there is no deficiency. Is there any deficiency in my quality of whether I am appropriate to be protected, then this is also not the reason. Thus, what reason is he going to give, for not helping me?”
+
+*thAmugakkum tham kaiyil sangamE pOlAvO*?  
+*yAmugakkum em kaiyil sangamum EndhizhaiyIr*!  
+*thImugaththu nAgaNaimEl sErum thiruvarangar*  
+*A*! *mugaththai nOkkArAl ammanE*! *ammanE*!
+
+**Word-by-Word Meanings**
+
+*Endhu izhaiyIr*! – oh, ladies who have worn ornaments!  
+*yAm ugakkum em kaiyil sangam* – the bangles which I have worn on my hand, desirously  
+*thAm ugakkum tham kaiyil sangam pOlAvO* – will \[my bangles\] not match with the divine conch which he is wearing on his divine hand?  
+*thI mugaththu* – having cruel faces  
+*nAga aNai mEl* – on top of the mattress, thiruvananthAzhwAn \[AdhiSEshan\]  
+*sErum* – one who is mercifully reclining  
+*thiru arangar* – SrIranganAthar  
+*mugaththai* – (my) face  
+*nOkkAr Al* – he is not looking at  
+*A*! – alas!  
+*ammanE*! *ammanE*! – My misfortune!
+
+**Simple Translation**
+
+Oh, ladies who have worn ornaments! Will not the bangles which I have worn desirously on my hand match the divine conch which he \[emperumAn\] is wearing on his divine hand? SrIranganAthar, who is mercifully reclining on top of the mattress, thiruvananthAzhwAn, who has cruel faces, is not looking at me. Alas! It is my misfortune.
+
+**vyAkyAnam (Commentary)
+
+thAmugakkum tham kaiyil sangamE pOlAvO yAmugakkum em kaiyil sangamum** – isn’t my desiring the bangles which I wear on my hand similar to his desiring his divine conch which he is wearing on his divine hand? If he desires to take my bangle, should he not give me the divine conch that he is wearing? If he responds saying “I am *svathanthran* (totally independent); I will do whatever I wish” then it would not fit well with his quality of a *paramapraNayi* (one who is deeply in love with his beloved). If he desires to respond, saying “You, who are a *parathanthrai* (totally dependent on emperumAn) should only see what I am doing, and not compel me”, that will not be apt since it would have been said without knowing my distress. If he says “We will not give anything from our hands; we will seize things from others’ hands” that will not be apt since it would not be in line with righteous behaviour. If he says “Women, who are tender, should just see what men, who are strong, do and not speak anything”, I too have means such as *madal Urdhal* \[a custom by which a woman would tell the people of her town as to how she had loved her beloved and how she had been deceived by her beloved, seeking their help in uniting her with him\] etc in my hand. When I ask him “Why do you refuse to give me the conch in your hand”, if he says “I desire it” then I would say “In the same way, I too desire my bangles. Return the bangles to me”. Has she not always desired to see the beauty of SrI pAnchajanyam (divine conch) and the hand \[holding it\]? If he says “We too desire our pAnchajanyam. How can we give that to you?”, then I would say “Is it not ours?” just as it has been mentioned in jithanthE SlOkam 1.5 “*na thE rUpam na cha AkArO na AyudhAni na chAspatham* l *thathA’pi purushAkArO bhakthAnAm thvam prakASasE* ll” ((your) divine basic nature is not for you; the divine auspicious form is also not for you; the divine weapons also are not for you; the abode of SrI vaikuNtam is also not for you. All these are for the sake of your followers only. You belong to your followers. Though you have *svarUpam, rUpam, guNam* and *vibhUthi* (basic nature, divine form, auspicious qualities and wealth) which are for your followers, you shine as the supreme entity).
+
+**thAmugakkum tham kaiyil sangamE pOlAvO yAmugakkum em kaiyil sangamum** – is it apt for you to say “The bangle which we desire should be on our hands; the conch which others desire should also be only on our hands; we will not give the bangles which we desire; we will not give the conch which others desire”? If those who desire were to get what they desire, then just as my bangles are on your hands, your conch should come to my hand. If the owned were to get what they own, then my bangles should be only with me. These two events could happen only when there is a union.
+
+When the mothers and friends ask her “He seized your bangles only because you desired his conch. Why do you now hate that conch?” she responds saying “Just because I had desired one conch which was on his hand, as in nAchchiyAr thirumozhi 5-2 ‘*veLLai viLisangu idangaiyil koNda vimalan*’ he has made me lose all my bangles, as mentioned in nAchchiyAr thirumozhi 8.5 “*thAn koNda sarivaLaigaL*”. Since I desired to wear one conch which he desired, he did not leave behind even one bangle on my hand”. When asked “You too could have desired all the conches on his hand”, she says “Just as he is the only *ISvaran*, there is only one conch in his hand, which is unique. I cannot desire many conches”.
+
+**tham kaiyil sangamE pOlAvO yAm ugakkum em kaiyil sangamum** – when asked “Isn’t the divine conch on his divine hand, a weapon? Why did you desire it?” she says “Just as bangles on my hand, the conch on his hand looks like an ornament only to me. Hence there is nothing wrong in my desiring it”. She thinks that just as she is *nArINAm uththama vadhu* (the best among women), wearing the bangles as an ornament, as a sign of that, he is also *purushOththaman* (the best among men), wearing the conch as an ornament.
+
+**EndhizhaiyIr** – oh, those who have donned ornaments! When I am suffering like this, how did you escape from this danger, similar to escaping from the danger of deluge? She is surprised that while she has lost her bangles, they are still wearing their bangles and other ornaments. SrI rAma was surprised that while he had lost sIthAp pirAtti, the peacock has not lost his female, as brought out in the SlOkam in SrI rAmAyaNam kishkindhA kANdam 1-49 “*mAyUrasya vanE nUnam rakshasa na hruthA priyA* l *thasmAn nruthyathi ramyEshu vanEshu saha kAnthayA* ll” (the female of the peacock has not been abducted in the forest; he is dancing with her in the beautiful forest). Thus, she is thinking that all the women have lost their bangles and is asking them “How did you escape from this situation?” It appeared to her that since everyone unites with the lord of all the worlds, none could have escaped from losing her bangles. Those who have lost their jewels can express their deficiency only to those who have donned jewels; those who have shortcomings could express their deficiency only to those who do not have any shortcoming. Would youth express their complaints to renunciates? They will only express to those who are youthful, like themselves. What is the benefit in telling someone “He has stolen my bangles” when they respond saying “You keep his conch for some days”? Since they do not understand her suffering, these people are only like men.
+
+**thImugaththu nAgaNaimEl sErum thiruvarangar** – while these people are like this, what should I say about AdhiSEshan who is giving his physical form to emperumAn, despite knowing my situation? Even if he does not know the pangs of separation, he knows the flavour of togetherness. Though he is together, he has a misplaced doubt whether “separation would occur” and is experiencing the distress felt by those in separation. Thus, since he is the mattress with cruel face, he knows the pangs of separation. Could such AdhiSEshan give his physical form to emperumAn to enjoy when emperumAn has separated from me? Could ananthAzhwAn be termed as *thImugaththu* (cruel face), despicably? Since she is thinking of him, like she is thinking of periyAzhwAr, who would unite her with emperumAn and since he is not uniting her with emperumAn but feeling happy with emperumAn’s reclining on him, she is saying *thImugaththu*. When a lady is separated from her husband, if her relatives from her side enjoy their time with her relatives from her husband’s side, just as she would speak despicably about her relatives from her side, she is despising AdhiSEshan. Did she not mercifully say in the last pAsuram of the previous decad, “*thangaL dhEvarai*” while referring to periyAzhwAr? Didn’t sIthAp pirAtti too talk despicably as in SrI rAmAyaNam sundhara kANdam 28-14, when separated from SrI rAma? “*pithurnidhESam niyamEna kruthvA vanAn nivruththaScharitha vrathaScha* l *sthrIbhisthu manyE vipulEshaNAbis thvam ramsyasE vIthabhaya kruthArtha*:” (Having fulfilled your father’s command as per the order of his words and observed your vow, you return from the forest fearlessly and having accomplished your purpose, I think you will enjoy with large-eyed women).
+
+**thImugaththu** – instead of showing compassion towards people who are in distress like me, saying “Alas”, this AdhiSEshan, is spitting fire such that no one could come near him.
+
+**sErum thiruvarangar** – in the matter of cruelty, it appears that emperumAn could go together with this thiruvananthAzhwAn to a *gurukulam* (school under a sage) and learn about it. Alternatively, we could construe this verse to mean that when this thiruvarangar goes to recline on AdhiSEshan, he need not carry weapons to annihilate enemies. This thiruvananthAzhwAn with his face spitting fire, is enough to destroy the enemies. The meaning hinted is that if anyone like her, who is not favourable to emperumAn, attempts to approach emperumAn, he is there to destroy the person, just as it has been said in mUnRAm thiruvandhAdhi 66 “*Eyndha paNakkadhirmEl vevvuyirppa – vAyndha madhu kaidabarum vayiRurugi mANdAr*” (the radiance emitted by the rays coming from the gems in the spread hoods of thiruvananthAzhwAn, even as he sighed ….the demons madhu and kaidabar who came there at that time, got killed even as their bowels started rotting).
+
+**sErum** – the conduct of emperumAn is just the opposite of the norm of the world. On the bed which is common for both me and him, he is capable of reclining alone!
+
+**thiruvarangar** – one who came to thiruvarangam in order to protect those who are in sorrow, forgetting that, he is reclining on the mattress of thiruvananthAzhwAn, desiring the softness, coolness and fragrance of that mattress! Even if he had not taken me under his refuge while he was in paramapadham, I could have consoled myself. But, even after coming here, he is indifferent to me.
+
+**A!** – Alas!
+
+**mugaththu nOkArAl** – one could tolerate if the beloved, in separation, is not displaying affection. But should he give up *kaNNOkkam* too (looking with eyes; compassion)?
+
+**ammanE! ammanE!** – this is an expression which is used to indicate fear. During the time of separation, one who was sweet such that one would salivate upon thinking about him, is now causing fear as if hearing the words such as “Tiger! Cobra!” How was he before and how is he, now! He has lost his sweetness and is causing fear! mahAbhAratham SAnthi parvam 46-139 says “*yam yOgina*: *prANaviyOga kAlE yathnEna chiththE vinivESayanthi* l *sa tham purasthAth harimIkshamANa*: *prANAn jahau prApthapalO hi bhIshma*: ll” (that bhIshma, seeing hari, who saints attempt to establish in their hearts at the time of giving up the life, right in front of his eyes, gave up his life. Isn’t he the one who attained benefit!) Just as it has been mentioned in this, it appears that it is only for men that emperumAn will manifest himself, at the last moment. It is not for girls, like me.
+
+Next, we will consider the 2^(nd) pAsuram of this decad.
+</details>
 
 ## ०१ तामुहक्कूम् तङ्गैयिल्
 
@@ -152,6 +459,68 @@ If it can be said that He is attached to AdiSeshan because he is protecting Him,
 मुगत्तै नोक्कार् - उडम्बोडे अणैय वराविडिऩुम् कण्वट्टत्तिले सेवैसादिप्पदुम् तविरवेणुमो? ऎऩ्मुगत्तै नोक्कुवदऱ्‌कुम्। अवर् कूसुम्बडि। नाऩ् ऎऩ्ऩ पावम् सॆय्देऩो अऱियेऩ्। आ, आल्- ऐयो! ऐयो!! ऎऩ्ऱवाऱु। अम्मऩे! अम्मऩे!! - इप्पडिप्पट्ट अवरै इप्पोदु निऩैप्पदुम् - पुलि, सिङ्गम् मुदलियवऱ्‌ऱै निऩैप्पदुबोल् पयङ्गरमायिऱ्‌ऱे ऎऩ्गिऱाळ् पोलुम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*thAmugakkum tham kaiyil sangamE pOlAvO*?  
+*yAmugakkum em kaiyil sangamum EndhizhaiyIr*!  
+*thImugaththu nAgaNaimEl sErum thiruvarangar*  
+*A*! *mugaththai nOkkArAl ammanE*! *ammanE*!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*Endhu izhaiyIr*! – oh, ladies who have worn ornaments!  
+*yAm ugakkum em kaiyil sangam* – the bangles which I have worn on my hand, desirously  
+*thAm ugakkum tham kaiyil sangam pOlAvO* – will \[my bangles\] not match with the divine conch which he is wearing on his divine hand?  
+*thI mugaththu* – having cruel faces  
+*nAga aNai mEl* – on top of the mattress, thiruvananthAzhwAn \[AdhiSEshan\]  
+*sErum* – one who is mercifully reclining  
+*thiru arangar* – SrIranganAthar  
+*mugaththai* – (my) face  
+*nOkkAr Al* – he is not looking at  
+*A*! – alas!  
+*ammanE*! *ammanE*! – My misfortune!
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, ladies who have worn ornaments! Will not the bangles which I have worn desirously on my hand match the divine conch which he \[emperumAn\] is wearing on his divine hand? SrIranganAthar, who is mercifully reclining on top of the mattress, thiruvananthAzhwAn, who has cruel faces, is not looking at me. Alas! It is my misfortune.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thAmugakkum tham kaiyil sangamE pOlAvO yAmugakkum em kaiyil sangamum** – isn’t my desiring the bangles which I wear on my hand similar to his desiring his divine conch which he is wearing on his divine hand? If he desires to take my bangle, should he not give me the divine conch that he is wearing? If he responds saying “I am *svathanthran* (totally independent); I will do whatever I wish” then it would not fit well with his quality of a *paramapraNayi* (one who is deeply in love with his beloved). If he desires to respond, saying “You, who are a *parathanthrai* (totally dependent on emperumAn) should only see what I am doing, and not compel me”, that will not be apt since it would have been said without knowing my distress. If he says “We will not give anything from our hands; we will seize things from others’ hands” that will not be apt since it would not be in line with righteous behaviour. If he says “Women, who are tender, should just see what men, who are strong, do and not speak anything”, I too have means such as *madal Urdhal* \[a custom by which a woman would tell the people of her town as to how she had loved her beloved and how she had been deceived by her beloved, seeking their help in uniting her with him\] etc in my hand. When I ask him “Why do you refuse to give me the conch in your hand”, if he says “I desire it” then I would say “In the same way, I too desire my bangles. Return the bangles to me”. Has she not always desired to see the beauty of SrI pAnchajanyam (divine conch) and the hand \[holding it\]? If he says “We too desire our pAnchajanyam. How can we give that to you?”, then I would say “Is it not ours?” just as it has been mentioned in jithanthE SlOkam 1.5 “*na thE rUpam na cha AkArO na AyudhAni na chAspatham* l *thathA’pi purushAkArO bhakthAnAm thvam prakASasE* ll” ((your) divine basic nature is not for you; the divine auspicious form is also not for you; the divine weapons also are not for you; the abode of SrI vaikuNtam is also not for you. All these are for the sake of your followers only. You belong to your followers. Though you have *svarUpam, rUpam, guNam* and *vibhUthi* (basic nature, divine form, auspicious qualities and wealth) which are for your followers, you shine as the supreme entity).
+
+**thAmugakkum tham kaiyil sangamE pOlAvO yAmugakkum em kaiyil sangamum** – is it apt for you to say “The bangle which we desire should be on our hands; the conch which others desire should also be only on our hands; we will not give the bangles which we desire; we will not give the conch which others desire”? If those who desire were to get what they desire, then just as my bangles are on your hands, your conch should come to my hand. If the owned were to get what they own, then my bangles should be only with me. These two events could happen only when there is a union.
+
+When the mothers and friends ask her “He seized your bangles only because you desired his conch. Why do you now hate that conch?” she responds saying “Just because I had desired one conch which was on his hand, as in nAchchiyAr thirumozhi 5-2 ‘*veLLai viLisangu idangaiyil koNda vimalan*’ he has made me lose all my bangles, as mentioned in nAchchiyAr thirumozhi 8.5 “*thAn koNda sarivaLaigaL*”. Since I desired to wear one conch which he desired, he did not leave behind even one bangle on my hand”. When asked “You too could have desired all the conches on his hand”, she says “Just as he is the only *ISvaran*, there is only one conch in his hand, which is unique. I cannot desire many conches”.
+
+**tham kaiyil sangamE pOlAvO yAm ugakkum em kaiyil sangamum** – when asked “Isn’t the divine conch on his divine hand, a weapon? Why did you desire it?” she says “Just as bangles on my hand, the conch on his hand looks like an ornament only to me. Hence there is nothing wrong in my desiring it”. She thinks that just as she is *nArINAm uththama vadhu* (the best among women), wearing the bangles as an ornament, as a sign of that, he is also *purushOththaman* (the best among men), wearing the conch as an ornament.
+
+**EndhizhaiyIr** – oh, those who have donned ornaments! When I am suffering like this, how did you escape from this danger, similar to escaping from the danger of deluge? She is surprised that while she has lost her bangles, they are still wearing their bangles and other ornaments. SrI rAma was surprised that while he had lost sIthAp pirAtti, the peacock has not lost his female, as brought out in the SlOkam in SrI rAmAyaNam kishkindhA kANdam 1-49 “*mAyUrasya vanE nUnam rakshasa na hruthA priyA* l *thasmAn nruthyathi ramyEshu vanEshu saha kAnthayA* ll” (the female of the peacock has not been abducted in the forest; he is dancing with her in the beautiful forest). Thus, she is thinking that all the women have lost their bangles and is asking them “How did you escape from this situation?” It appeared to her that since everyone unites with the lord of all the worlds, none could have escaped from losing her bangles. Those who have lost their jewels can express their deficiency only to those who have donned jewels; those who have shortcomings could express their deficiency only to those who do not have any shortcoming. Would youth express their complaints to renunciates? They will only express to those who are youthful, like themselves. What is the benefit in telling someone “He has stolen my bangles” when they respond saying “You keep his conch for some days”? Since they do not understand her suffering, these people are only like men.
+
+**thImugaththu nAgaNaimEl sErum thiruvarangar** – while these people are like this, what should I say about AdhiSEshan who is giving his physical form to emperumAn, despite knowing my situation? Even if he does not know the pangs of separation, he knows the flavour of togetherness. Though he is together, he has a misplaced doubt whether “separation would occur” and is experiencing the distress felt by those in separation. Thus, since he is the mattress with cruel face, he knows the pangs of separation. Could such AdhiSEshan give his physical form to emperumAn to enjoy when emperumAn has separated from me? Could ananthAzhwAn be termed as *thImugaththu* (cruel face), despicably? Since she is thinking of him, like she is thinking of periyAzhwAr, who would unite her with emperumAn and since he is not uniting her with emperumAn but feeling happy with emperumAn’s reclining on him, she is saying *thImugaththu*. When a lady is separated from her husband, if her relatives from her side enjoy their time with her relatives from her husband’s side, just as she would speak despicably about her relatives from her side, she is despising AdhiSEshan. Did she not mercifully say in the last pAsuram of the previous decad, “*thangaL dhEvarai*” while referring to periyAzhwAr? Didn’t sIthAp pirAtti too talk despicably as in SrI rAmAyaNam sundhara kANdam 28-14, when separated from SrI rAma? “*pithurnidhESam niyamEna kruthvA vanAn nivruththaScharitha vrathaScha* l *sthrIbhisthu manyE vipulEshaNAbis thvam ramsyasE vIthabhaya kruthArtha*:” (Having fulfilled your father’s command as per the order of his words and observed your vow, you return from the forest fearlessly and having accomplished your purpose, I think you will enjoy with large-eyed women).
+
+**thImugaththu** – instead of showing compassion towards people who are in distress like me, saying “Alas”, this AdhiSEshan, is spitting fire such that no one could come near him.
+
+**sErum thiruvarangar** – in the matter of cruelty, it appears that emperumAn could go together with this thiruvananthAzhwAn to a *gurukulam* (school under a sage) and learn about it. Alternatively, we could construe this verse to mean that when this thiruvarangar goes to recline on AdhiSEshan, he need not carry weapons to annihilate enemies. This thiruvananthAzhwAn with his face spitting fire, is enough to destroy the enemies. The meaning hinted is that if anyone like her, who is not favourable to emperumAn, attempts to approach emperumAn, he is there to destroy the person, just as it has been said in mUnRAm thiruvandhAdhi 66 “*Eyndha paNakkadhirmEl vevvuyirppa – vAyndha madhu kaidabarum vayiRurugi mANdAr*” (the radiance emitted by the rays coming from the gems in the spread hoods of thiruvananthAzhwAn, even as he sighed ….the demons madhu and kaidabar who came there at that time, got killed even as their bowels started rotting).
+
+**sErum** – the conduct of emperumAn is just the opposite of the norm of the world. On the bed which is common for both me and him, he is capable of reclining alone!
+
+**thiruvarangar** – one who came to thiruvarangam in order to protect those who are in sorrow, forgetting that, he is reclining on the mattress of thiruvananthAzhwAn, desiring the softness, coolness and fragrance of that mattress! Even if he had not taken me under his refuge while he was in paramapadham, I could have consoled myself. But, even after coming here, he is indifferent to me.
+
+**A!** – Alas!
+
+**mugaththu nOkArAl** – one could tolerate if the beloved, in separation, is not displaying affection. But should he give up *kaNNOkkam* too (looking with eyes; compassion)?
+
+**ammanE! ammanE!** – this is an expression which is used to indicate fear. During the time of separation, one who was sweet such that one would salivate upon thinking about him, is now causing fear as if hearing the words such as “Tiger! Cobra!” How was he before and how is he, now! He has lost his sweetness and is causing fear! mahAbhAratham SAnthi parvam 46-139 says “*yam yOgina*: *prANaviyOga kAlE yathnEna chiththE vinivESayanthi* l *sa tham purasthAth harimIkshamANa*: *prANAn jahau prApthapalO hi bhIshma*: ll” (that bhIshma, seeing hari, who saints attempt to establish in their hearts at the time of giving up the life, right in front of his eyes, gave up his life. Isn’t he the one who attained benefit!) Just as it has been mentioned in this, it appears that it is only for men that emperumAn will manifest himself, at the last moment. It is not for girls, like me.
+
+Next, we will consider the 2^(nd) pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०२ ऎऴिलुडैयवम्मानैमीर् ऎन्नरङ्गत्तिनमुदर्
 
@@ -283,6 +652,55 @@ Note that kOdai used the word Sa’nkham in the previous pASuram with two differ
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 “सङ्गञ्जरिन्दऩ सायिऴन्देऩ् तडमुलै पॊऩ्ऩिऱमाय्त् तळर्न्देऩ्' ऎऩ्ऩुम्बडि नाऩ् अऴगऴिन्दु किडक्कच्चॆय्दे नीङ्गळ् अऴगु - पॊलिन्दु निऱ्‌पदुम् उङ्गळ् पाक्कियमे - ऎऩ्बाळ् पोल ऎऴिलुडैयवम्मऩै''मीर् ऎऩ विळिक्किऩ्ऱाऩॆऩ्ग। तिरुवरङ्गत्तिले ऎऩक्कु पोक्यमाऩ अमुदम् पोऩ्ऱु ऎऴुन्दरुळियिरुप्पवराय्, तिरुक्कुऴलऴगुम् तिरुवदरत्तिऩऴगुम् तिरुक्कण्णऴगुम् तिरुनाबिक्कमलत्तऴगुम् पॊलिय निऩ्ऱु इव्वऴगैयॆल्लाङ् गाट्टि ऎऩ्ऩै आट्पडुत्तिक्कॊण्डवराऩ पॆरियबॆरुमाळ् तप्पाग ऒऩ्ऱुञ्जॆय्यविल्लै; युक्तमागवे सॆय्दार्। नाऩ् कऴलादवळैयै इट्टुक्कॊण्डिरुन्देऩागिल् अवरुम् अदऩैक् कऴलाद वळैयागवे अमैत्तुवैप्पर् ; नाऩ् कऴल् वळैयैयिट्टुक् कॊण्डेऩागैयाले अवर् अदै अन्वर्त्तमाक्किऩर्; ऎऩ् मेल् कुऱ्‌ऱमेयऩ्ऱि अवर्मेल् ऎऩ्ऩ कुऱ्‌ऱमिरुक्किऱदु? उळ्ळदै उळ्ळबडि सॆय्बवरऩ्ऱो अवर्। नाऩ् कऴलादवळैयै इट्टुक्कॊण्डिरुन्दु अवर् अदैक् कऴल्वळैयाग आक्किऩारागिल् अप्पोदु ऒरुवाऱु अवर् मेल् कुऱ्‌ऱञ् जाट्टलाम्। नाऩे कऴल्वळैयिट्टुक् कॊण्डेऩाऩ पिऩ्बु अदै अवर् अन्यदागरिक्क ऎप्पडि कडवर् ? ऎऩ्ऱु रसोक्तियाग अरुळिच् चॆय्गिऱाळ्। इदु नर्मोक्ति ऎऩवुम्बडुम्। कैवळैक्कुक् कऴल्वळै यॆऩ्ऱु इडुगुऱिप्पॆयर्। अदऩैक् कारणप्पॆयर्बोलक् कॊण्डु ‘तामुङ्गऴल्वळैयेयाक्किऩरे' ऎऩ्ऱाळ्। कऴऩ्ऱॊऴियुम् वळैयादलाल् कऴल्वळै ऎऩप्पॆयर्वन्ददॆऩ्गिऱाळाय्त्तु। (युक्तो वारणलाबोयम् स्याल! तेवारणार्त्तिन:) ऎऩ्ऱ वडमॊऴि च्लोगत्तै इदऩोडु ऒरुबिडै ऒप्पिडलाम्। वडमॊऴियिल् वारणम् ऎऩ्ऱाल् याऩैक्कुम् पॆयर्, कऴुत्तैप्पिडित्तुत् तळ्ळुदलुक्कुम् पॆयर्: ऒरुवऩ्, तऩक्कु ऒरुयाऩै कॊडुक्कवेणुमॆऩ्ऱु नाडोऱुम् ऒरु अरसऩिडत्तुच् चॆऩ्ऱु कॊण्डिरुन्दाऩ्; इप्पडि नी याऩै केट्पदु तगुदियल्लवॆऩ्ऱु सेवगर् नॆडुनाळ् अवऩुक्कु हिदमागच् चॊल्लियुम् अवऩ् कोळादॊऴियवे, ऒरुनाळ् सेवगर् अवऩैक् कऴुत्तैप्पिडित्तु नॆट्टित्तळ्ळिविट्टऩर्; अदैक्कण्ड ऒरुवऩ् अवऩै नोक्किक् कूऱुगिऩ्ऱाऩ् वारणम् विरुम्बिय नी वारणम् पॆऱ्‌ऱदु तगुदिये ऎऩ्गिऱाऩ्। अदुबोल् आण्डाळुम् ऎऩ्ऩुडैय कऴल्वळैयैत् तामुङ् गऴल्वळैयेयाक्किऩरे'' ऎऩ्गिऱाळ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*ezhiludaiya ammanaimIr*! *ennarangaththu innamudhar*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*ezhil udaiya* – having beauty  
+*ammanaimIr* – Oh, mothers!  
+*arangaththu* – mercifully residing in SrIrangam  
+*en in amudhar* – being my sweet-like-nectar  
+*kuzhal azhagar* – having beautiful divine locks of hair  
+*kaNNazhagar* – having beautiful, divine eyes  
+*koppUzhil ezhukamalap pU azhagar* – having beauty due to the lotus from the divine navel  
+*emmAnAr* – azhagiya maNavALar, who is my swAmy (lord)  
+*ennudaiya* – my  
+*kazhal vaLaiyai* – bangle, which is called as *kazhal vaLai*, by convention  
+*kazhal vaLaiyE Akkinar* – made it as *kazhanRu ozhiginRa* (that which slips out and disappears) bangle, by its derivative name \[a name derived from its purpose; here it refers to bangle which is slipping out and disappearing\].
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, mothers, who are beautiful! My lord, who is mercifully residing in SrIrangam, is sweet to me, like nectar. He has beautiful locks of hair, beautiful eyes and has beauty due to the lotus rising from his divine navel. That azhagiya maNavALar, made my bangle which is merely called as *kazhal vaLai*, into a bangle which slips out and disappears.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**ezhiludaiya ammanimIr** – In the previous pAsuram, she mentioned her state of being without ornaments to those who were donning ornaments. In this pAsuram, she mentions about her state of being without beauty to those who have beauty.
+
+**ammanaimIr** – her status has changed so much that she has to talk about her being without beauty to those to whom she was to hide her real state and put up an act of having beauty. Did not SrI rAma reveal his distress \[caused by separation from sIthAp pirAtti\] to iLaiyaperumAL (lakshmaNa) from whom he had to hide, as mentioned in SrI rAmAyaNam kishkindhA kANdam 1-3 “*saumithrE SObathE pampA vaidhUrya vimalOdhakA* l *pulla padhmOthpalavathI SobhithA vividhair dhrumai*: ll” (Oh, lakshmaNa! pampA river is shining like the gem lapis lazuli, having purest water, with blossomed lotus, blue water lily etc, made radiant by many trees)?
+
+**ennamudhar** – he is sweet like nectar, for me, unlike the brackish nectar desired by the celestial entities.
+
+**arangaththu amudhar** – this nectar is not in heaven; it is in thiruvarangam.
+
+**innamudhar** – he is not like the other nectar which gives firmness to the body; he is the ecstatic nectar which gives firmness to life.
+
+**kuzhalazhagar vAyazhagar kaNNazhagar koppUzhil ezhukamalap pUvazhagar** – he is the nectar imbibed through the eyes, more distinguished than the nectar which is consumed with mouth. Considering the distinction in the meanings, the verse should be altered as “*kaNNazhagar kuzhalazhagar vAyazhagar koppUzhil ezhukamalap pUvazhagar*”. Losing out to the beauty of his eyes, just like losing out to an arrow, she tried to shift her gaze to his divine locks. The wave from the divine locks pushed her to the shore of his divine mouth. Losing out to the divine mouth, she tried to fall at his feet. In between, his divine navel caught hold of her, viz. the beauty of lotus from his divine navel caught her attention, stealing her eyes. Since she is consumed by love towards him, she engages with his divine form, rather than his divine qualities.
+
+**emmAnAr** – one who made me subservient to him, manifesting his beauty. Just as the AthmA lost out to the beauty of emperumAn’s divine eyes, as said in *jithanthE* SlOkam 1 “*jithanthE puNdarIkAksha namasthE viSvabhAvana*: l *namasthE’sthu hrishIkESa mahApurusha pUrvaja* ll” (Oh one with reddish lotus-like eyes! (this AthmA) has been won over by you; (this is) not mine; this is yours. Oh, one who created all the worlds! Oh, one who controls the senses! Oh, one who is the most distinguished in giving! (this AthmA) should be only for you, avoiding being for me), her words too reflect her losing out to his divine form, instead of to the natural *SEshithvam* (quality of being the lord).
+
+**ennudaiya kazhal vaLaiyaith thamum kazhal vaLaiyE AkkinarE** – Earlier, reflecting that he had stolen my beauty, I had addressed my mothers as “*ezhiludaiya ammanimIr*”. In reality, it does not appear that there was any fault on his part. We could blame him only if there is any shortcoming in his affection. What blame could we place on him when he is of the same mind as we are? Even if he has separated, we had put on firm bangles which will not separate. However, he made that *kazhalvaLai*, which came as an arbitrary name, to be *kazhanRozhigiRa vaLai* (bangle which will slip out and disappear), thus making it as a causative name. How can we blame him for this? By including *um* \[also\] to *thAm* \[as in *thAmum*, meaning he too\]\] she conveys the meaning that he is of the same mind as she is. This is a nice way of hiding one’s hatred and saying it in the exact opposite manner. By using the term *ennudaiya kazhal vaLai*, her displeasure at his bangle \[conch\] not slipping out is shown. If his bangle had slipped out, since she would have known his anguish, her bangle would have stayed put. If she knew that he also has distress, her bangle would stay put and not slip out. Assuming that some people ask her “Why do you say that you alone have lost your bangle. Has not everyone who has separated from him not lost her bangles?” she says “Only I lost my bangles. Is there anyone who has lost her bangles?”
+
+Next, we will consider the 3^(rd) pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -420,6 +838,50 @@ ANDAL feels: Even though He is “avApta samasta kAman - He Who already has what
 
 कडल्सूऴ्न्दमण्णुलगुम् विण्णुलगुमागिय उबयविबूदियैयुम् अबायलेसमुमिऩ्ऱि रक्षित्तरुळुमवऩाय्, ऎऩ्ऩै ऒरु मूऩ्ऱाम् विबूदियाग आळुवऩाय्, तिरुवरङ्गत्तिले पळ्ळि कॊण्डरुळिऩबडिये सॆङ्गोल् सॆलुत्तुमवऩाऩ ऎम्बॆरुमाऩ् इप्पडि अवाप्त समस्तगामऩायिरुन्दु वैत्तुम् कुऱैवाळऩ्बोऩ्ऱु ऎऩ्ऩुडैय कैवळैयैक् कॊळ्ळै कॊण्डुबोऩाऩ्, पोयिडुग। इव्वळैयिऩाल् अवऩुडैय तारित्रिय मॆल्लाम् हदमागट्टुम् ऎऩ्गिऱाळ्।  
 इरण्डामडियिऩ् मुदलिलुळ्ळ अङ्गु ऎऩ्बदु ओर् असैच्चॊल्, अदऱ्‌कु इव्विडत्तिल् पॊरुळ् इल्लै। ऎम्बॆरुमाऩ् ऎऩ्ऱविडत्तु वियाक्कियाऩ श्रीसूक्ति, ‘सप्तादिगळाले कळिक्कुम्बडि पण्णिवैत्ताऩ् अव्विबूदियै, इङ्गुळ्ळार्क्कुम् कूट्टऩ्ऱिक्के अङ्गुळ्ळार्क्कुङ् गूट्टऩ्ऱिक्के नडुवे नोवुबडुम्बडि पण्णिवैत्ताऩ् ऎऩ्ऩै यॊरुत्तियैयुम्।“
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pongu* – having waves agitating  
+*Odham* – with ocean  
+*sUzhndha* – surrounded by  
+*buvaniyum* – this earth  
+*viN ulagum* – and parama padham  
+*angu Adhum sOrAmE* – without any shortcoming occurring there  
+*ALginRa* – one who is the controller  
+*em perumAn* – as my swAmy (lord)  
+*sengOl udaiya* – capable of ruling with his sceptre  
+*thiru arangam selvanAr* – SrImAn (one who has wealth) who is reclining in the temple  
+*en* – my  
+* kOl vaLaiyAl* – with bangle on my hand  
+*idar thIrvar AgAdhE* – will he not overcome his shortcomings?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is SrImAn, is capable of ruling with his sceptre, both this world, which is surrounded by ocean with agitating waves and parama padham, without any shortcoming. Will he not overcome his shortcomings with the bangle on my hand?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pongOdham sUzhndha buvaniyum** – earth which is surrounded on all sides by ocean which has agitating waves. Though ocean is throwing out waves against earth, it will not cross the shore. It is hinted that though he is residing on earth \[in SrIrangam\] which does not cross limits \[by not going beyond the shore\], emperumAn is carrying out activities crossing limits.
+
+**viNNUlagum** – parama padham too, but which does not have a limit like earth. It is hinted here that even though it is a place without any limit, he does not carry out any action which crosses the limit, there, unlike the way that he does with me.
+
+**angu Adhum sOrAmE ALginRa** – ruling, without any shortcoming in either of the two vibhUthis (leelA vibhUthi and nithya vibhUthi). When leelA vibhUthi is about to be destroyed, he keeps it within his stomach and protects it. During the time of creation, he establishes it with gross form. By giving nithyas and mukthas the opportunity to enjoy him constantly, he gives them sustenance and protects nithya vibhUthi.
+
+**emperumAn** – keeping me as the third vibhUthi, outside his ambit of protection, he rules by constantly tormenting me. He made leelA vibhUthi such that people will be happy, constantly engaging with pursuits such as *Sabdham* \[sound\] etc. He made nithya vibhUthi such that they will be happy, constantly enjoying him. He made me such that I will be in the middle, always suffering, without joining with either of the other two.
+
+**sengOludaiya thiruvarangach chelvanAr** – not content with making everyone follow his orders which he issued through his *sankalpam* (vow) from parama padham, he came to kOyil (SrIrangam) and reclined. Is periya perumAL ruling over both vibhUthis?
+
+**sengOludaiya** – the meaning hinted here is that it is periya perumAL who is ruling, but through a servitor, sceptre.
+
+**en kOl vaLaiyAl idar thIrvar AgAdhE** – Is his shortcoming such that he would not be able to sustain himself without this bangle and that he would be able to overcome that shortcoming only by taking that bangle?  Has this act not been carried out to torment me? In the previous pAsuram, he took away my strong bangle. In this, he has taken my bangle on the hand, too.
+
+Next, we will consider the 4^(th) pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -564,6 +1026,59 @@ If He feels that He did not get what He wanted from mahAbali and wants to remedy
 मऱ्‌ऱबेरुडैय कैगळिल् वळै इरुक्क उऩ्गैवळैगळै मात्तिरम् ऎम्बॆरुमाऩ् कॊळ्ळै कॊण्डदु उऩ्ऩिडत्तुळ्ळ अऩ्बु मिगुदियालऩ्ऱो आगवे, अदऱ्‌कु नी मगिऴवेण्डियिरुक्क सोगिक्कलामो? ऎऩ्ऱु सिलबॆण्गळ् आण्डाळै नोक्किक् कूऱ, अवर्गळै नोक्किक् कूऱुगिऩ्ऱाळ्।  
 मच्चुक्कळाले अलङ्गरिक्कप्पट्ट माडङ्गळैयुम् मदिळ्गळैयुमुडैत्ताऩ तिरुवरङ्गम् पॆरियगोयिलिले वन्दु नम् उडैमैयैप् पॆऱुगैक्कुत्ताम् अर्त्तियाय्क् कण्वळर्न्दरुळ्बवराय्प् पसुगुबसुगॆऩ्ऱु आगर्षगमाऩ तिव्यमङ्गळ विक्रहत्तैयुडैयराऩ पॆरियबॆरुमाळ् मुऩ्बु ताम् महाबलियिडत्तिले यासगराग ऎऴुन्दरुळि अवऩिडत्तिल् उदगदाराबूर्वगमाग पिक्षैवाङ्गिक् कॊण्ड पिच्चैयिल् कुऱैयुण्डागि अक्कुऱैयै ऎऩ्गैयाले तीर्त्तुक्कॊळ्ळवेणुमॆऩ्ऱ आवलुडैयवराय् ऎऩ् कैवळैयिले आसैयुडैयवरागिल् असुरऩुडैय यज्ञबूमियिले नडन्द नडैयै इत्तॆरुवे ऎऩ्गण्वट्टत्तिले नडन्दुगाट्टलागादो? ऎऩ्गिऱाळ्।  
 पच्चैप्पसुन्देवर् - “मेगच्यामम्“ ऎऩ्ऱबडि पसुमै निऱम्मिक्क पॆरुमाळ् ऎऩ्ऱवाऱु। अऩ्ऱिये, “पच्चैप्पसुम्बॊय्“ ऎऩ्ऱाल् मॆय्गलसादबॆय् ऎऩ्ऱु पॊरुळागिऱप्पोले ‘कीऴ्मैगलसाद मेऩ्मैयुडैयवर्‘ ऎऩ्ऱुम् पॊरुळाम्। कलप्पऱ्‌ऱ परदेवदै।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*machchu* – with upper storeys  
+*aNi* – decorated  
+*mAdam* – mansions  
+*madhiL* – and having compound walls  
+*arangar* – mercifully residing in thiruvarangam  
+*vAmananAr* – (earlier) incarnated mercifully as vAmanan \[divine, dwarf form\]  
+*pachchaip pasundhEvar* – periya perumAL, who is a very beautiful lord  
+*thAm* – he  
+*paNdu* – earlier (with mahAbali)  
+*nIr ERRa pichchai kuRai Agi* – with some shortcoming in the alms which he had taken through water  
+(to overcome that shortcoming)  
+*ennudaiya* – my  
+*pey vaLai mEl* – on the bangle laid (on the hand)  
+*ichchai udaiyarEl* – if he had a desire  
+*iththeruvE* – through this street  
+*pOdhArE* – will he not mercifully come?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+periya perumAL, who is very beautiful, has mercifully taken residence in thiruvarangam which has mansions which have been decorated with upper storeys and compound walls. He had earlier incarnated as vAmanan and taken water on his hand, as a symbol of taking alms from mahAbali. If he had some shortcoming due to that, to overcome which he desired to take the bangle which had been laid on my hand, would he not mercifully go through this street?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**machchaNi mAda madhiL arangar vAmananAr** – SrIrangam has mansions which are decorated with upper storeys and fortified with compound walls such that enemies could not enter. emperumAn is mercifully reclining inside the big temple, in such SrIrangam, with the vow that he would not leave the place until he attained his followers, who are his possession, just like he had got during his incarnation as vAmanan.
+
+**machchaNi mAda madhiL arangar vAmananAr** – he had only learnt about how to build mansions and compound walls but had not learnt about how to move with me, his loving consort.
+
+**vAmananAr** – since it was a wealth attained by a small person, he did not know as to what to do.
+
+**vAmananAr** – since she would have learnt from her father periyAzhwAr as said in periyAzhwAr thirumozhi 1-9-6 “*chaththiramEndhith thaniyoru mANiyAy uththaravEdhiyil ninRa oruvanai, kaththiriyar kANak kANi muRRum koNda paththirAkAran*” (mahAbali was unmatched in his magnanimity. Even as kings under him were watching, emperumAn, with a distinguished form as a unique bachelor, with an umbrella, took the entire world as his own), would she not have desired the bachelor vAmanan?
+
+**pachchaip pasundhEvar** – referring to a beautiful, greenish complexion, the term *pachchaip pasundhEvar* refers to ‘a very beautiful lord’. His beautiful form is such that even though he has not called me and enjoyed, his form cannot be wished away. Just as bharatha talks of SrI rAma’s form, as said in Sri rAmAyaNam ayOdhyA kANdam 83-8 “*mEghaSyAmam mahAbAhum sthirasathvam dhrudavrutham* l *kadhA dhrakshyAmahE rAmam jagatha*: *SOkanASanam* ll” (When will we see SrI rAmapirAn who is dark like cloud, who has long hands, who has stable strength, who has firm vow and who removes the sorrows in the world?) did he not say “The anger which came about due to having been born to kaikEyi will get removed only if I wake up to the beautiful form of SrI rAma”? Instead of considering this meaning, just as we consider *pachchaip pasum pon* as pure gold without any adulteration, *pachchaip pasundhEvar* could be taken as referring to having the quality of bhagavAn without any shortcoing. Did not nammAzhwAr say that emperumAn, even during the time of incarnation, incarnates with auspicious qualities such as *parathvam* (superiority) etc, without any deficiency, as mentioned in thiruvAimozhi 3-5-5 “*AdhiyanjOdhi uruvai angu vaiththu ingup piRandha*” (one who was born here with the same divine, primordial, spiritual form having divine splendour)?
+
+**dhEvar** – one who has auspicious qualities such as radiance etc, typical of emperumAn
+
+**thAm paNdu nIrERRa** – just as it has been mentioned in thiruvAimozhi 3-8-9 “*koLvan nAn mAvali mUvadi thA*” (Oh, mahAbali! I will accept three steps of land; give) unable to sustain himself unless he retrieved the world which belonged to him, getting the land through taking water from mahAbali earlier, as mentioned by poygai AzhwAr in mudhal thiruvandhAdhi 79 “*oNdArai nIrangai thOya nimirththilaiyE*” (did you not grow immediately after the radiant stream of water fell on your beautiful hands and washed your divine feet?)
+
+**pichchaik kuRaiyAgi …. udaiyarEl** – he had taken earth as alms from mahAbali and felt deficient, thinking “I had to take earth as alms from someone who thought proudly that it was his”. If he desires to take as alms from my hand, when I do not have such pride …
+
+**pichchaik kuRaiyAgi ennudaiya peyvaLaimEl icchai udaiyarEl** – even though he had lot of eminence, he did not have the eminence that he had taken as alms *for the sake of* his followers. To overcome that shortcoming, he had taken three steps of land as alms from mahAbali. In a similar vein, if he had the deficiency that he had not taken alms *from* his followers, he could overcome that deficiency by taking my bangle as alms. This is the meaning hinted through this verse.
+
+**iththeruvE pOdhArE** – just as it has been mentioned in nAchchiyAr thirumozhi 4-5 “*nAdi nandheruvin naduvE vandhittu*” (searching \[for our house\] and coming to the centre of the street where we reside), should he not mercifully walk in our street, in order to take alms from me? Should he not manifest the gait, which he had shown in the arena of the monster \[mahAbali\] where the ritual was conducted, on my street? She thinks that she could sustain herself, if she sees the beauty of his divine form, if he walks in her street.
+
+Next, we will consider the 5^(th) pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -716,6 +1231,78 @@ nallAr: Those who are best trained in j~nAna, anushThAna, vairAgya, etc.; they d
 इल्लादोम् - ‘इल्लादार्‘ ऎऩ्बदऩ् तऩ्मैप्पऩ्मै। अन्द नागणैयिल् एऱ पाक्यमिल्लाद ऎऩ्ऩुडैय-महाबलियैप् पोले तम् अबेक्षिदम् पूर्णमागक् कॊडुक्कसक्तियिल्लाद वॆऩ्ऩुडैय, - अवरैत् तविर वेऱॊरु तुणैयिल्लाद वॆऩ्ऩुडैय - ऎऩ्ऱिप्पडि मूऩ्ऱुविदमागप् पॊरुळ् अरुळिच्चॆय्वर्। अगिञ्जनैयायिरुक्किऱ ऎऩ्ऩुडैय ऎऩ्ऱबडि। कैप्पॊरुळावदु इङ्गे सरीरम् मिगुन्दिरुप्पदु सरीरमेयिऱे।  
 नळिररङ्गम् ऎऩ्ऱविडत्तिल्, तिव्यदेसत्तिऩ्, पोक्यदैयिले ईडुबट्टु इरण्डु ऐदिह्यङ्गळरुळिच् चॆय्वर् - “पट्टर् मुदुगिल् पुण्णाले नॊन्दिरुक्कच्चॆय्दे पॆरुमाळ् अरुळ्बाडिट्टु “वाराय्! अञ्जिऩायो? ऎऩ्ऱु केट्टरुळ 'नायऩ्ऱे! ऎऩक्कुच् चॆय्दु तन्दरुळात् तरमिल्लै इङ्गेयिरुक्कच् चॆय्देयुम् परमबदम् ऎऩ्सिऱुमुऱिप्पडि सॆल्लुम्बडि पण्णियरुळिऱ्‌ऱु, अदिलॊरु कुऱैयुमिल्लै। इङ्गे कुळिर्न्द मुगत्तैयुम् तिरुनामत् तऴुम्बैयुम् मुऱुवलैयुम् इऴक्कवॆऩ्ऱाल् अडियेऩ् अञ्जमाट्टेऩो“ ऎऩ्ऱाराम्।  
 आळवन्दार् मगऩार् सॊट्टैनम्बि ओरळविले तिरुक्कोट्टियूर् नम्बियै नॆगिऴ ऒरुवार्त्तै सॊऩ्ऩाय् ‘नी कडक्क वर्त्ति‘ (ऎऩ्गण्वट्टत्तिल् निल्लाद तूरस्त्तऩाय् ऒऴिन्दुबो) ऎऩ्ऱु आळवन्दार् अरुळिच्चॆय्य, अवरुडम् पडैवीट्टिले राजसेवै पण्णित् तिरिन्दाराय्, पिऩ्बु इवरुडैय सरमसमयत्तिले इवरुडैय अत्यवसायमऱिय वेणुमॆऩ्ऱु नी निऩैत्तुक्किडक्किऱदॆऩ्?’ ऎऩ्ऱु केट्टार्गळाय्, ‘आळवन्दार् श्रीबादत्तिऩ् सम्बन्दम् परमबद प्राप्ति पण्णित् तन्दल्लदु विडादु, अङ्गेबोऩाल् श्रीवैगुण्डनादऩ् मुगम् नम्बॆरुमाळ् तिरुमुगमण्डलम् पोले कुळिर्न्दिरुन्द्तिल्लैबागिल् मुऱिच्चुक्कॊण्डु वरुवदाग निऩैत्तिरुन्देऩ्‘ ऎऩ्ऱाराम्। इव्विरण्डु ऐदिह्यङ्गळुम् नळिर् ऎऩ्ऱ विसेषणत्तिऩाल् एऱ्‌पडुगिऱ पोक्यदाप्रगर्षत्तै विळक्कुवऩ।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*pollA kuRaL uru Ay* – as distinguished form of vAmana  
+*pon kaiyil* – with beautiful hand  
+*nIr ERRu* – taking alms  
+*ellA ulagum* – all the worlds  
+*aLandhu koNda* – making it as his own  
+*emperumAn* – as *swAmy* (lord)  
+*nallArgaL vAzhum* – eminent people, who are residing  
+*nAga aNaiyAn* – periya perumAL who has thiruvananthAzhwAn as his mattress  
+*illAdhOm* – one without any means, my  
+*kaipporuLum* – entity which is the means (my physical form)  
+*eydhuvAn oththu uLan* – appeared as if he were going to steal
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+My swAmy, with a distinguished form as vAmana, took alms in his beautiful hand, by which he made all the worlds as his own. He is reclining on the mattress of thiruvananthAzhwAn, at SrIrangam, where eminent people are residing. While we are without any means with us, it appeared that emperumAn was going to steal our physical form.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pollAk kuRaL uruvAy** – We could construe this as – AndAL saying *pollA* as an adjective for his form of vAmana, in order to ward off evil spirits. Alternatively, we could consider this as *pollAkkuRaLuru* – a form which is not at all seen in the world. Since *azhagiya kuRaL uru* could make one think of other beautiful entities in the world, she is saying *pollAk kuRaL uru*.
+
+**kuRaL uruvAy** – Just as a huge quantity of milk is kept on heating in order to get a sweet concentrate which is very low in volume, the huge form of *thrivikrama* is condensed to a short, but very sweet, form of *vAmana* such that it would be enjoyable to those who experience him.
+
+**poRkaiyil nIrERRu** – taking water on his beautiful hand \[symbolic of accepting the alms\]. While in the world, people give alms to those who hold pots made of clay, mahAbali had the fortune of giving alms to one who had golden pot!
+
+**ellA ulagum aLandhu koNda** – The reason for accepting water on his golden hand, while he had the divine form of vAmana, is to take \[three\] steps to steal his land. Isn’t he the type who, when he accepts something from someone, will push the person to a deep place in the nether world! Did not periyAzhwAr too say, as in periyAzhwAr thirumozhi 4-9-7 “*iRaippozhudhil pAdhALam kalavirukkai koduththugandha emmAn*” (in a moment, placing \[mahAbali\] in the nether world and feeling happy \[that he had fulfilled the request of indhra\])? Is he not one who feels happy in pushing those who give him alms, into deep crevices?
+
+**emperumAn** – through that act, he made me exist only for him and for none else. This is the divine act of his, in which all the AzhwArs engage deeply, as mentioned in periya thirumozhi 9-4-2 “*mUvadi maN koNdu aLandha mannan saridhaikkE mAlAgip pon payandhEn*” (I lost my complexion, due to my bewilderment, after hearing the narrative about the lord of all who measured three steps of land). The meaning hinted is that instead of being cautious with someone who pushes those who give him alms into deep crevices, I reached the stage of losing whatever little I had on my hand, after engaging with that act.
+
+**nallArgaL vAzhum naLir arangam** – this is the divine abode inhabited by those who do not expect any benefit other than himself. Did not periyAzhwAr too say in periyAzhwAr thirumozhi 4-8-2 “*maRaip perundhI vaLarththiruppAr varuvirundhai aLiththiruppAr siRappudaiya maRaiyavar vAzh thiruvarangam enbadhuvE*” (thiruvarangam is the divine abode where those who nurture rituals as ordained in the vEdhams and who provide distinguished hospitality to SrIvaishNavas reside)?
+
+**vAzhum** – merely living in that divine abode is getting uplifted. Did not nAchchiyAr too say in nAchchiyAr thirumozhi 8-9 “*vEngadaththaip padhiyAga vAzhvIrgAL*” (those who live considering thiruvEngadam as your dwelling place)?
+
+**naLir arangam** – cool thiruvarangam. The term *naLir* would refer to coolness. It removes the ennui of those who reside in that place. It is the divine abode where three thApams (distress or anguish) of *AdhyAthmikam* (distress brought on by oneself), *Adhibhaudhikam* (distress brought on by the five elements) and *Adhidhaivikam* (distress brought on due to action of god) do not affect one.
+
+**nAgaNaiyAn** – one who is reclining on thiruvananthAzhwAn. How he is fitting on the mattress, leaving me aside, his consort!
+
+**illAdhOm kaipporuLum** – the material with me, who does not have the fortune to step on to that mattress. Or, the material with me who does not have the material which he desires. Or, one who does not have any one to assist other than oneself.
+
+**kaipporuLum** – the trivial materials such as clay lid which those who seek alms have. She thinks of her physical form and entities which are together with it.
+
+**eydhuvAn oththuLanE** – he appeared to steal those materials.
+
+A few words from another explanation given by the commentator, periyavAchchAn piLLai:
+
+**naLir arangam** – Isn’t the one who is residing in this cool, divine abode, carrying out the deed which is done by those who kill women?
+
+**nallArgaL vAzhum arangam** – it is the place where all the fortunate people, who are living in various places come and remain forever. Isn’t it the abode where all the AzhwArs gather, as mentioned in thiruchchandha viruththam 52 “*aRRapaRRar suRRi vAzhum andhaNIr arangam*” (thiruvarangam is the huge temple, having beautiful, cool waterbodies, where ascetics, who have renounced everything, think of living forever)?
+
+**nallArgaL** – instead of carrying out attempts on one’s own to attain emperumAn, this is the divine abode inhabited by people who enjoy the ultimate benefit. Since the supreme entity, who has to be attained after reaching paramapadham, resides in that place forever, easily accessible to all, for those who reside in that abode, *bhagavath anubhavam* (enjoying emperumAn) will be a regular pastime. For those who desire to reside in that divine place, is there anything other than *bhagavath anubhavam*? It is said that those who live there will be trembling “What will we do if have to lose this experience and are asked to go to parama padham?” Did not thoNdaradippodi AzhwAr, who knew none other than periya perumAL, mercifully say in thirumAlai 2 “*ichchuvai thavira yAn pOy indhira lOgam ALum ahchuvai peRinum vENdEn arangamA nagaruLAnE*” (Oh, emperumAn, who is permanently residing in SrIrangam! Even if I were given the opportunity to rule over SrIvaikuNtam, leaving the experience which I get here, I would not do that)?
+
+When \[parASara\] bhattar was suffering due to discomfort in his back, periya perumAL, after honouring him with temple respects, asked him “Did you fear?” bhattar responded saying “Oh emperumAn! There is no eminence which you have not mercifully done for me. Even when I am here, you have assured me that you will grant me parama padham. There is no shortcoming for me in that. If I have to lose the fortune of seeing your cool, divine face and the scar of your divine *thirumaN kAppu* (divine mark on the forehead), will I not fear?”
+
+Among the sons of ALavandhAr was sottai nambi. Since he used harsh words against thirukkOshtiyUr nambi, one of ALavandhAr’s main disciples, ALavandhAr told him “Do not come near me. Go far away”. He went to the capital of the chOzha king and was engaged in regal work, in *laukikam* \[leading life in samsAram, carrying out deeds typical of samsAris\]. In his final days, some people, desiring to check “Does he have firm belief in SrI vaishNavam, though he has gone into *laukikam*?” asked him “What are you thinking of?” He said “Since I have connection with ALavandhAr’s divine feet, I will certainly get paramapadham. When I go there, if the divine face of SrIvaikuNtanAthan \[the lord of SrIvaikuNtam\] is not as cool as the divine face of *namperumAL* (uthsavar at SrIrangam temple), I will break the wall of universe and return to SrIrangam itself”. He also said “The only deficiency in that is that I will be going against the saying of vEdham” referring to chAndhOgya upanishath 1-15-1 “*sa ghalvEvam varthayan yAvadhAyusham brahmalOkamabhi sampadhyathE* l *na cha punarAvarthathE*! n*a cha punarAvarthathE*! ll” (that mumukshu \[one who is desirous of attaining mOksham\], lives like this until his lifetime is completed; once his lifetime is over, he attains the abode of brahmam. He does not return here ever).
+
+**naLir arangam** – cool arangam. To get rid of the distress of *AdhyAthmikam, Adhibhaudhikam* and *Adhidhaivikam*, one need not go to paramapadham. This thiruvarangam alone is sufficient for that      .
+
+**nAgaNaiyAn** – when enjoying the supreme entity who is attained, instead of enjoying him in the sitting posture, like paramapadhanAthan’s, just as it has been said in thirumAlai 23 “*kidandhadhOr kidakkai*” (after seeing and enjoying the unparalleled lying posture), one can enjoy the reclining posture which is more beautiful than the sitting posture. Such a lying posture.
+
+**illAdhOm kaipporuLum** – the material which is with us, who do not have anything with us. Since we and our materials are his, there is nothing that we have. Hence, whatever he takes, will be his possession only. When such is the case, why does he engage in an activity as if he is usurping our materials? When we have nothing with us, could we say *kaipporuL* (material in our hand)? ANdAL says that since emperumAn desires me and my possessions thinking that they are his, in his \[emperumAn’s\] thinking it is “*kaipporuL*”. Alternatively, for the term *illAdhOm*, the meaning could be construed as “Not having any refuge other than himself”. The term *illAdhOm kaipporuL* would refer to the physical form, which is tacking along with us. That is all, which remains.
+
+**eydhuvAn oththuLanE** – Thinking that the physical body is the ultimate benefit, there are people who strive hard to affirm it. emperumAn thinks that my \[ANdAL’s\] physical form is his ultimate benefit and strives to attain that, thinking that he has got something which he does not have.
+
+Next, we will consider the 6^(th) pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -888,6 +1475,71 @@ epporTkum ninRArkkum eidAdu: Instead of looking at this collection of words as e
 मॆय्बॊरुळुम् कॊण्डार् - मॆय् ऎऩ्ऱु आत्मावैयुम् सॊल्ल कडवदागैयाले, आत्मीयङ्गळै एऱ्‌कऩवे कॊळ्ळैगॊण्डवर् इप्पोदु आत्मावैयुम् कॊळ्ळैगॊण्डार् ऎऩ्बदागवुम् उरैक्कलाम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kAviri nIr* – water from the river kAviri  
+*sey puraLa Odum* – having plenty of water resources such that water flows through all the agricultural fields, in abundance  
+*thiru arangam* – one who has mercifully taken residence in thiruvarangam  
+*selvanAr* – as SrImAn (having lot of wealth)  
+*epporutkum ninRu* – remaining as simplicity personified for even the lowliest entities  
+*Arkkum eydhAdhu* – not accessible even for the most eminent  
+*nAl maRaiyin sol poruL Ay ninRar* – periya perumAL who is the meaning for all the words mentioned in the four vEdhas \[sacred texts\]  
+*munnamE* – already  
+*kaipporuLgaL* – all the materials in the hand  
+*kaikkoNdAr* – having stolen (now)  
+*en meypporuLum* – the entity of my physical form too  
+*koNdAr* – he stole
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+thiruvarangam has abundance of water resources such that the river kAviri flows through all the agricultural fields. periya perumAL, who is the meaning for all the words mentioned in the four vEdhas, and who is a SrImAn, resides mercifully in SrIrangam. He is simplicity personified, for the lowliest of entities, while he is inaccessible for even the most eminent. He has already stolen all the materials on my hand; now he has stolen my physical form too.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kaipporuLgaL munnamE kaikkoNdAr** – he has already stolen my belongings such as bangle, complexion etc. Who is the one who had stolen like that?
+
+**kAviri nIr seyppuraLa Odum thiruvarangach chelvanAr** – the wealthy person who is residing in thiruvarangam, which has plenty of water resources such that river kAviri flows through all the fields, abundantly. The abode is so eminent that even water, an *achEthanam* (entity without knowledge) is protecting everything which is to be protected. The abode is like that; he is *parama chEthanar* (one who is omniscient). What is the harmony that exists between his living in that abode and stealing all my belongings?
+
+**epporutkum ninRu** – remaining as a simplistic entity for Sabari, a hunter tribal lady, for sugrIva, a monkey and for yaSOdhA, a herd-woman.
+
+**Arkkum eydhAdhu** – difficult to access for those who, even if they are highly knowledgeable, try to attain him with their efforts. Through these two terms \[*epporutkum ninRu* and *Arkkum eydhAdhu*\] ANdAL mercifully conveys the same meaning which nammAzhwAr mercifully said in thiruvAimozhi 1-3-4 “*ArumOr nilaimaiyan ena aRivariya emperumAn ArumOr nilaimaiyan ena aRiveLiya emperumAn*” (emperumAn is difficult to be estimated by the most knowledgeable people if they are not favourable to him and is easy to be estimated by those who, even if they are ignorant, are his followers).
+
+**nAnmaRaiyin sol poruLAy ninRAr** – he remained as the meaning for all the words mentioned in the four vEdhas. Did not emperumAn himself mercifully say in bhagavath gIthA 15-15 “*vEdhaiScha sarvairahamEva vEdhya*:” (only I am known through all the vEdhas)? Did not her father, periyAzhwAr, too mercifully say in periyAzhwAr thirumozhi 4-3-11 “*vEdhAntha vizhuppouLin mElirundha viLakku*” (emperumAn is the most distinguished meanings mentioned in vEdhAnthams and is self-evident)?
+
+**en meypporuLum koNdArE** – he seized both my AthmA (soul) and my physical form.
+
+There is another vyAkyAnam \[for the verses seen so far\]
+
+**kaipporuLgaL munnamE koNdAr** – *munnamE* – refers to the stage of infancy. Even when her \[ANdAL’s\] mother suckled her, wasn’t affection towards emperumAn fed to her by periyAzhwAr too! SrI rAmAyaNam ayOdhyA kANdam 40-5 says “*srushtasthvam vanavAsAya svanurakthas suhrujjanE* l *rAmE pramAdham mA karshI*: *puthra*! *bhrAthari gachchathi* ll” (Oh, child! You have been created only to live in forest. You are affectionate towards SrI rAma who has a kind heart towards you. When your elder brother walks in the forest, (engaging with his gait) do not be inattentive (in protecting him)). Just as sumithrA fed lakshmaNa rAmabhakthi \[devotion towards SrI rAma\] too along with her milk even when he was an infant, it appears that ANdAL, even as she was born, due to separation from emperumAn, came without her bangles. Saying this is fully apt for her, and is not a hyperbole. As mentioned in SrI rAmAyaNam bAla kANdam 18-28 “*bAlyAth prabhruthi susnigdhO lakshmaNO lakshmivardhana*: l *rAmasya lOkarAmasya bhrAthur jyEshtasya nithyaSa*: ll” (lakshmaNa, who was filled with the wealth of devotion, and who makes all the worlds happy, had deep affection towards his elder brother SrI rAma, right from his days of infancy), similar to iLaiyaperumAL \[lakshmaNa\], sustaining herself \[reference here is to ANdAL\] if she is united with emperumAn and inability to do so in separation from him had started for her right from her birth!
+
+**kAviri nIr seyppuraLa Odum thiruvarangach chelvanAr** – emperumAn resides in thiruvarangam where kAviri river, which is the means to nurture crops, flows continuously into fields which are the readily attainable entities. This does not happen once in a while, but forever. For upAsaka (one who attempts to attain emperumAn with his own efforts through *bhakthi yOgam* \[path of devotion\]), the end benefit may not be attained, even after carrying out his efforts fully. It may be due to the strong *karmas* \[results of past deeds\]. Unlike this, for those in thiruvarangam, emperumAn is readily available at hand. The verse *kAviri nIr seyppuraLa Odum* denotes the richness of water resource. The svApadhESam \[distinguished meaning\] for this has been indicated here – When one holds on to emperumAn as the *upAyam*, though his action of holding on is there, he considers that only emperumAn could grant himself as the means. The *lakshaNa* \[indication\] for *upAyam* (means) is one who will not stop until he gives the benefit. This is the reason for one to hold on to emperumAn as the means. When one thinks of emperumAn as the means, one cannot attain emperumAn through that thought alone. The ability to grant means rests solely with emperumAn; neither the person who wishes to attain emperumAn nor his thought that emperumAn is the means, could grant him the result. The flowing of river kAviri indicates all these.
+
+**thiruvarangach chelvanAr** – one who has realised eminence through his relationship with that abode.
+
+**epporutkum ninRu** – easily accessible to sugrIva, a monkey, Sabari, a tribal hunter lady and yaSOdhA, a herd-woman. SrI rAmAyaNam kishkindhA kANdam 4-19 says “*pithA yasya purA hyAsIth SaraNyO dharmavathsala*: l *thasya puthra*: *SaraNyaScha sugrIvam SaraNam gatha*: ll” (SrI rAma, who was the son of dhaSaratha, who was deeply attached to righteousness, and who was apt to be taken refuge under, now took refuge under sugrIva). The previous SlOkam in the same kANdam, 4-18 says “*Esha dhathvA cha vitthAni prApya cha anuththamam yaSa*: l *lOkanAtha*: *purA bhUthvA sugrIvam nAtham ichchathi* ll” (This rAmapirAn, who has given all the materials to all the people, who has attained eminent fame, who was the lord of the entire word earlier, desires sugrIva (today) as the lord). Apart from saying that he is a simplistic person, he also makes those who are nearby to say that he is so. In the latter SlOkam, the purpose of being the lord of the world, was to be obedient to sugrIva, by learning from the world. If one were to ask – aren’t *pArathanthryam* (being dependent on someone) and *svAthanthryam* (being totally independent) contradictory to each other, it could be said that emperumAn has sufficient *svAthanthryam* to get for himself the quality of *pArathanthryam*.  A person, who has no leadership qualities, even by lowering himself, cannot be said to have displayed an eminent quality. Hence, the qualities of *pArathanthryam* and *svAthanthryam*, manifested within limits, could not be termed as contradictory. In the last *pramANam*, it is seen that emperumAn desired to have sugrIva as his lord. Anyone will desire a feature that (s)he does not have. Since emperumAn does not have a lord for himself, he desired sugrIva as his lord. The verse *epporutkum ninRu* indicates his ability to remain obedient to yaSOdhAp pirAtti such that she could tie him and beat him, and his granting permission to Sabhari to carry out confidential kainkaryam to him, just like lakshmaNa carried out.
+
+One day, emperumAnAr \[rAmAnujar\] was explaining the qualities of emperumAn, starting from *parathvam* (eminence) down to *saulabhyam* (simplicity). Hearing this, embAr, his disciple, was in tears. Looking at him with compassion, emperumAnAr said “When his simplicity was mentioned, people of the world withdrew, saying ’Is he that simple?’ since they did not have the fortune to go near him. Only you have the fortune to approach him thinking ’Such an eminent person could be this simple’!” It is pertinent to recall the pramANam as said in SrI rAmAyaNam kishkindhA kANdam 4-21 “*yasya prasAdhE sathatham prasIdhEyu*: *imA: prajA*:l *sa rAma*: *vAnarEndhrasya prasAdham abhikAnkshathE*” (That rAmapirAn, who is such that when he is happy, the people of the entire world are always happy, seeks benefaction from sugrIva, who is the leader of monkeys). In SrI rAmAyaNam yudhdha kANdam 18-3 rAma tells the assembly of his advisors “*mithra bhAvEna samprAptham na thyajEyam kathanchana* l *dhOshO yadhyapi thasya syAth sathAmEthath agarhitham* ll” (I will not let down this vibhIshaNa who has come as a friend. Even if he has any faults, let them be; for good people, accepting him is not to be reproached). In SrI rAmAyaNam yudhdha kANdam 18-33, SrI rAma tells sugrIva “*sakrudhEva prapannAya thavAsmIthi cha yAchathE* l *abhayam sarvabhUthEbhyO dhadhAmi Ethath vratham mama* ll” (To the person who surrenders to me once and to the person who tells me ‘I am your servitor’ I offer protection from all entities alive. This is my solemn pledge). It would appear that SrI rAmapirAn is in dissonance with sugrIva with regard to taking in vibhIshaNa. \[parASara\] bhattar would offer his explanation saying “Each person is engaged in protecting the one who has surrendered to him”. Hence there is no contradiction here. As just seen in SrI rAmAyaNam yudhdha kANdam SlOkam 4-19, SrI rAma has surrendered to sugrIva. Hence, sugrIva is taking pains to protect him from vibhIshaNa. vibhIshaNa had surrendered to SrI rAma, as mentioned in SrI rAmAyaNam yudhdha kANdam SlOkam 17-16 “*sO’ham parushithasthEna dhAsavachchAvamAnitha*: l *thyakthvA puthrAmScha dhArAmScha rAghavam SaraNam gatha*: ll” (I, who am like that, have been rudely treated by rAvaNa, being treated like a servant; I have left behind my wife and children, and am taking refuge under rAghava). Hene, SrI rAma is taking pains to protect vibhIshaNa. sugrIva will not let down SrI rAma who has surrendered to him; SrI rAma will not let down vibhIshaNa who has surrendered to him. sugrIva thinks that allowing vibhIshaNa to surrender to SrI rAma will result in handing over SrI rAma to vibhIshaNa. SrI rAma thinks that it is appropriate for him to accept vibhIshaNa after making sugrIva to accept him. Hence, he is beseeching sugrIva “Protecting those who surrendered to us has been a long-standing vow for us. Due to affection towards us, please do not prevent us from carrying out that act. You should also accept this and fulfil our desire”.
+
+\[we now return to the main pAsuram, after seeing the second explanation in the vyAkyAnam for the first part\]
+
+Isn’t there any eminence for him \[emperumAn\] who has made himself as very easily approachable for even the lowly entities?
+
+**Arkkum eydhAdhu** – he has the eminence of being unapproachable for even people like brahmA et al, who have high levels of knowledge. Did not thoNdaradippodi AzhwAr too mercifully say in thirumAlai 44 “*peNNulAm sadaiyinAnum piramanum unnaik kANbAn eNNilA Uzhi Uzhi thavam seydhAr*” (even Sivan, who carries gangA on his matted hair and brahmA, carry out penance for long periods of time, in order to see you)?
+
+**epporutkum ninRu Arkkum eydhAdhu** – this could also be construed as – pervading every entity as *antharyAmi* (in-dwelling soul) and due to that reason alone, not comprehensible to anyone
+
+**nAnmaRaiyin poruLAy ninRAr** – he remained as the meaning of vEdhams. He remained as the meaning for every word mentioned in the four vEdhams.
+
+**en meypporuLum koNdArE** – supreme being, who is known only by hearing through vEdham, came in front of our eyes and seized our physical form, which has an inseparable relationship with us and which we use for carrying out our tasks. Just as those, who enjoy him, leave aside his *svarUpam* (basic nature), *guNam* (auspicious qualities) etc and enjoy his divine form, he too, in the case of his followers, leaves aside their *svarUpam*, *guNam* etc and desires their physical form alone. Just as ANdAL desires his physical form, he too desires her physical form. It is pertinent to recall here the words of thirumAlaiyANdAn ” Though we have heard that mUlaprakruthi (primordial matter) and other *achEthanam* (entities without knowledge) which derive from it are to be given up, there is no need to give up this physical form, which is derived from mUlaprakruthi. Due to the thought that it helps in attaining the divine feet of ALavandhAr, I desire this physical form”
+
+Next, we will consider the 7^(th) pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०७ उण्णादुऱङ्गादु ऒलिकडलैयूडऱुत्तु,
 
@@ -1038,6 +1690,74 @@ It is interesting to note the different meanings given for the same word “pEdu
 
 तमक्कु मेऱ्‌पट्टारॊरुवरुमिल्लादबडि परमबुरुषरायिरुक्कुंवरै ऒरुमाऩिडप् पॆण्णागिय नी इप्पडियॆल्लाञ् जॊल्लुवदु तगुदियो? अवरुडैय मेऩ्मै ऎङ्गे? उऩ्ऩुडैय कीऴ्मै ऎङ्गे? इदै आरायामल् नी अप्पॆरियवरैप् पऴिप्पदु सिऱिदुम् पॊरुन्दादु ऎऩ्ऱु सिलमादर्गळ् आण्डाळै नोक्किक् कूऱ, अदऱ्‌कु मऱुमाऱ्‌ऱा मुरैक्किऩ्ऱाळ्। अप्पॆरियवर् रामावदारत्तिल् पट्टबाडुगळ् तॆरियादा? ऒरु पॆण्बॆण्डाट्टियिऩ् उडम्बिले आसैगॊण्डु अन्द आसाबास पारवस्यत्ताले ऊणुमिऩ्ऱि उऱक्कमुमिऩ्ऱि अवळुडैय पिरिवुक्कु आऱ्‌ऱामल् नोवुबट्टु वाऩरप्पडैगळैत् तुणैगॊण्डु कडलिले अणैगट्टुगैयागिऱ अरुन्दॊऴिलैच् चॆय्दु इप्पडिगळाले ताम् वॆळिप्पडुत्तिय पैत्तियत्तै श्रीरामायणम् नडैयाडुन् देसत्तिले अऱियादारुण्डो? (अनित्रस्सददम्राम:) ऎऩ्ऱुम् (न मांसम् रागवोबुङ्ग्ते नसाबि मदु सेवदे) ऎऩ्ऱुम् श्री रामायणत्तिल् सॊल्लप्पट्टिरुक्कविल्लैया? परमबुरुषरायिरुप्पवर् ऒरु पॆण्णुक्काग अप्पाडुबडलामो? अदु अवरुडैय मेऩ्मैक्कुत् तगुमो? अदु तगुमागिल्, ऎऩक्कागवुम् अवर् अप्पाडुबट्टिरुक्क वेण्डावो? ऎऩ्ऩिडत्तिल् मात्तिरमेयो अवर् मेऩ्मै पाराट्टि यिरुक्कवेणुम्? ऎऩ्गिऱाळ्।  
 तामुऱ्‌ऱ पेदॆल्लाम् ऎऩ्ऱविडत्तिल्, सुक्रीवऩैच् चरणमडैन्ददु समुत्रराजऩैच् चरणमडैन्ददु मुदलिय मऱ्‌ऱुळ्ळ इऴिवाऩ सॆयल्गळुम् अनुसन्दिक्कत् तक्कवै। पॆण्णाक्कैयाप्पुण्डु ऎऩ्ऱविडत्तु, “ऒरुबॆण् कॊडियाले कण्डुण्डु“ ऎऩ्ऱ वियाक्कियाऩ सूक्ति नोक्कत्तक्कदु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*uNNAdhu uRangA(dhu)* *oli kadalai UdaRuththup*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thiN Ar madhiL sUzh* – being surrounded by walls which are strong (such that they cannot be destroyed even during deluge)  
+*thiru arangam* – mercifully residing in the kOyil \[temple\] at SrIrangam  
+*selvanAr* – perumAL who is the consort of SrI mahAlakshmi  
+(when he incarnated as SrI rAma)  
+*peN Akkai AppuNdu* – desiring the physical form of a lady (sIthAp pirAtti)  
+*uNNAdhu* – without eating  
+*uRangAdhu* – without sleeping (feeling distressed)  
+*oli kadalai* – ocean which is resounding (with the agitation of waves)  
+*Udu aRuththu* – interrupting it (by building a bridge)  
+*thAm uRRa* – (like this) what he had endured  
+*pEdhu ellAm* – all his affliction  
+*eNNadhu* – forgetting  
+(now)  
+*thammudaiya* – his  
+*nanmaigaLE* – only \[his\] greatness  
+*eNNuvar* – he is thinking of
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+perumAL, the divine consort of SrI mahAlakshmi, is mercifully residing in SrI rangam, which is surrounded by strong walls. During his incarnation as SrI rAma, desiring the physical form of a lady, without eating or sleeping, he interrupted an uproarious ocean by building a bridge across it. Without thinking of all the affliction which he had undergone earlier, he is now thinking of his greatness alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**uNNAdhu** – just as it had been mentioned in SrI rAmAyaNam, sundhara kANdam 36-41 & 42 “*na mAmsam rAghavO bhunkthE na chApi madhu sEvathE* l *naivadhamSAn na maSakAn na kItAn na sarIsrupAn* l *rAghavO’panayEth gAthrAth thvadh gathEna antharAthmanA* ll (Oh dhEvi (divine consort of emperumAn)! SrI rAma, who has a divine mind which is fully engaged with you, does not eat meat; does not take intoxicating materials; does not push away insects such as flies, mosquitoes, worms etc as well as snakes (which crawl over his divine form)), since sithAp pirAtti, who used to feed him, knowing his taste, has separated from him, who will now feed him with such affection? Does he not have his younger brother? Since her glance was his food, as mentioned in periya thirumozhi 8-10-1 “*mAmalar mangai maNanOkkam uNdAn*” (one who has the joyful glance of periya pirAttiyAr, who was born in a distinguished flower, as his sustenance), after separating from her, there was no food for him.
+
+**uRangAdhu** – just as it has been mentioned in SrI rAmAyaNam sundhara kANdam 36-44 “*anidhras sathatham rAma*: *supthO’pi cha narOththama*: l *sIthEthi madhurAm vANIm vyAharan prathibhudhyathE* ll” (SrI rAma (who has got separated from sIthAp pirAtti) is always without sleep. Even if he, who is the best among men, sleeps for a moment, he wakes up, always reciting the beautiful word *‘sIthE’*) he couldn’t sleep either.
+
+**uNNAdhu uRangAdhu** – without eating and sleeping, and just as it has been said in SrI rAmAyaNam kishkindhA kANdam 4-19 “*pithA yasya purA hyAsIth SaraNyO dharmavathsala*: *thasya puthra*: *SaraNyaScha sugrIvam SaraNam gatha*: ll” (SrI rAma, son of dhaSaratha, who was deeply attached to righteousness, and being apt to be taken refuge under, now took refuge under sugrIva) falling at the feet of a monkey
+
+**oli kadalai UdaRUththu** – building a bridge through an ocean which was uproarious due to agitating waves. In other words, slicing it into two. Just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 19-30 “*Evamukthasthu dharmagya*: *prathyuvAcha vibhIshaNa*: l *samudhram rAghavO rAjA SaraNam ganthumarhathi* ll” (vibhIshaNa, who knows righteousness, said ‘rAghava, the king, should surrender to the ocean’), becoming a disciple of vibhIshaNa, who was born in the clan of demons, surrendered to the ocean, as mentioned by him. Thinking of all these afflictions…
+
+**peNNAkkai AppuNdu** – being enslaved by the divine physical form of pirAtti, who was like a creeper. The term *Akkai* would refer both to physical form and to creeper. Thus, perumAL, who was like a *kaRpaga* (wish-fulfilling) tree, was bound by a lady, who was also like a *kaRpaga* creeper.
+
+**thAm uRRa pEdhellAm eNNAdhE** – without thinking of all the afflictions which he had suffered from.
+
+**thiNNAr madhiL sUzh thiruvarangach chelvanAr** – one who has the wealth of residing in thiruvarangam, which is surrounded by strong and tall walls.
+
+**pEdhellAm eNNAdhE** – SrI rAmAyaNam bAla kANdam 1-17 says “*sa cha sarvaguNOpEtha*: *kausalyA nandha vardhana*: l *samudhra iva gAmbhIryE dhairyENa himavAniva* ll” (that rAma, who nurtured bliss for kausalyA, was complete with all the auspicious qualities. He was like an ocean in his quality of *gAmbhIryam* (unfathomable). He was like himavAn (mount himAlaya) in courage). One who had immovable strength like himAlaya, lost his courage; without thinking about that…
+
+**thammudaiya nanmaigaLE eNNUvarE** – looking at my state, thinking “Those who have separated from us are indulging in activities such as observing rituals, falling at the feet of a deity, *kAman* \[1^(st) thirumozhi in this prabandham\], engaging with *kUdal* \[4^(th) thirumozhi\], sending messengers \[8^(th) thirumozhi\] etc, and are suffering”, he is only focussed on his greatness. She says that forgetting how he had suffered due to his engagement with sIthAp pirAtti, because of his arrogance of reclining in SrIrangam, as the leader of both nithya vibhUthi and leelA vibhUthi, he is looking at my suffering due to separation from him, as his eminence.
+
+A few words from another *vyAkyAnam*:
+
+**uNNAdhu** – manifesting to me his state of being without food and sleep, having separated from a lady, he bewildered me. Making me to go without food and sleep due to separation from him, is his fault and not mine.
+
+**AkkaiyAppuNdu** – thinking of pirAtti’s divine physical form and getting tied down to it, not engaging with the basic nature of the AthmA, inside that physical form, or its qualities.
+
+**thAmuRRa** – when he, the disciple of sage vasishta, was overcome by lust and suffered due to that, how much would I, born as an ignorant girl, have suffered? Did he not confide in his younger brother, as said in SrI rAmAyaNam kishkindhA kANdam 1-115 “*dhanyA lakshmaNa sEvanthE pampOvana mArutham*” (only the fortunate could enjoy the breeze which is coming from the gardens of river pampA), how he suffered due to separation from his beloved?
+
+**eNNAdhE** – Could he forget his earlier separation due to his present arrogance in reclining in SrIrangam, with its mansions and compound walls? …… Does he have arrogance?
+
+**thiruvarangach chelvanAr** – his arrogance has changed him, says ANdAL.
+
+Next, we will consider the 8^(th) pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -1204,6 +1924,49 @@ Out of her intense praNaya rosham, ANDAL chides emperumAn as mAnam illap panRi; 
 (सॆल्वऩार्बेसियिरुप्पऩगळ्।) ‘सॆल्वर् सॊल्लुक्कञ्जारे‘ विबूदि विषयमागवुम् आच्रिदर् विषयमागवुम् सॊल्लियिरुक्कुमवै यॆऩ्ऩुदल्, अऩ्ऱिक्के, निऩ्ऩैप्पिरियेऩ्, पिरियिलुमाऱ्‌ऱेऩ्‘ ऎऩ्ऱाऱ्‌पोले कूडियिरुन्दबोदु सॊऩ्ऩवैयॆऩ्ऩुदल् (पेर्क्कवुम् पेरावे) इवऱ्‌ऱै मऱन्दु पिऴैक्क वॆऩ्ऱुबार्त्ताल् ऎण्णादे तम्मुडैय नऩ्मैगळेयॆण्णि अवर् नम्मै मऱन्दालुम् ‘कॊडियवॆऩ्ऩॆञ्जमवऩॆऩ्ऱे) किडक्कुम्, ऎऩ्ऩुम्बडिये नम्माल् मऱन्दुबिऴैक्कप्पोगिऱदिल्लै यॆऩ्गिऱाळ्।“ ऎऩ्बदु वियाक्कियाऩसूक्ति। तेसु - तेजस् ऎऩ्ऱवडसॊऱ्‌सिदैवु।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*paNdu oru nAL* – at an earlier time  
+*pAsi thUrththuk kidandha* – with algae spread  
+*pAr magatku* – for SrI bhUmip pirAtti  
+*mAsu udambil nIr vArA mAnam ilAp panRi Am* – having a form of boar, without any shame, with water dripping from the form which has gathered dirt  
+*thEsu udaiya dhEvar* – emperumAn, who has splendour  
+*thiruvarangach chelvanAr* – SrIranganAthan  
+*pEsi iruppanagaL* – the words which he had spoken (earlier)  
+*pErkkavum pErA* – even if one tries to remove them (from one’s heart) they cannot be removed
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+At an earlier point in time, emperumAn, for the sake of SrI bhUmip pirAtti, who had algae all over her physical form, had taken the form of a boar, without any shame, with water dripping from his physical form which had gathered dirt. The words which he had spoken then, could not be removed from one’s heart, even if one tries to remove them.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**pAsi thUrththuk kidandha pArmagatku** – earth was under deluge for a very long time, due to which it had algae spread all over it. Was it not on *pAr* (world) that algae had spread? Could we say that it was on *pArmagatku* (lady of the world)? Since bhUmip pirAtti is the *abhimAni dhEvathai* (the representative deity) for the world, and since she considers earth to be her physical form, the algae which had spread on the world could be extended to SrI bhUmip pirAtti. Moreover, since it is her attribute, she is called as bhUmip pirAtti. Those who are connoisseurs would not like to have a clean physical form, removing all the dirt from it, when their beloved wives have dirt on their physical forms. In the same way, emperumAn took the form of a wild boar which will not detest water and mud, after seeing algae formed on bhUmip pirAtti’s physical form.
+
+**paNdoru nAL** – That was a day when I \[ANdAL} had embraced him. Is today too a day, when I have separated from him?
+
+**mAsudambil nIr vArA mAnamilAp panRiyAm** – he took a form which was inferior to the *azhukkudambu* (deficient body) referred to by *mumukshus* (those who are desirous of attaining mOksham), inferior to the body of samsAris who consider the body as AthmA and nurture the body by keeping it clean, considering dirt to be sweet, with dirty water dripping from the physical form and not feeling ashamed that the physical form is dirty.
+
+**mAnamilA** – krishNa tells the cowherd boys when they ask him as to who he was, when he lifted the gOvardhana mountain, as mentioned in SrI vishNu purANam 5-13-12 “*nAham dhEvO na gandharvO na yakshO na cha dhAnava*: l *aham vO bAndhavO jAthO naithachchinthyamithO’nyathA* ll” (I am not a *dhEvan* or *gandharvan* or *yakshan* \[these are all different forms of celestial entities\] or *asuran* \[monster\]. I have been born as your relative; my birth is not to be thought of (by you) as anything different from this). In SrI rAmAyaNam, SrI rAma identified himself as a human being and as the son of emperor dhaSaratha, just as it has been said in SrI rAmAyaNam yudhdha kANdam 120-11 “*abravIth thridhaSaSrEshtAn rAmO dharmabhruthAm vara*: l *AthmAnam mAnusham manyE rAmam dhaSarathAthmajam* ll” (SrI rAma, the most supreme among noble people, addressing the distinguished celestial entities said “I consider myself as rAma, a human entity, the son of dhaSaratha”). emperumAn went below the level of human entities, with change in type of food required to sustain the physical form. He had to consume *kOraikkizhangu* (sedge tuber, a type of tuber which is the food for boar) and took over the qualities of a wild boar. He synchronised himself with all these qualities of a wild boar. He lowered himself such that he had to eat *kOraikkizhangu* which is offered as *muththakkAsu* for varAhap perumAn \[emperumAn in the form of wild boar\].
+
+When *mArIcha* \[demon rAvaNa’s uncle\] took the form of an illusory deer \[to help rAvaNa in abducting sIthAp pirAtti\], other deer \[in the forest\] came near that illusory deer and ran in fear, after knowing that it was not one of their species. Unlike that, when emperumAn incarnated as wild boar, other wild boars came near it, and affirmed that it was one of their species. Thus, *mAmamilA* is to be construed as one without any shame.
+
+**panRiyAm thEsudaiya dhEvar** – the splendour which he manifested, having lowered himself for the sake of his followers. Just as it has been mentioned in thiruvAimozhi 6-4-7 “*thanakku vENdurukkoNdu”* (accepting the dear forms which he desires), he takes the divine forms as per his desire to protect his possession, instead of taking a form as per *karma* (past deeds).
+
+**thiruvarangach chelvanAr** – in order to eliminate our sorrow that we had not been able to carry out servitude during his incarnation as *varAha* (wild boar), he has mercifully come to the temple and reclined so that he could accept faultless servitude from us.
+
+**selvanAr pEsiyiruppanagaL** – one who is wealthy will not fear to speak up his mind. Without thinking about how his words would affect others, those who are wealthy are wont to speak up their minds. In the same manner, when emperumAn had lifted SrI bhUmip pirAtti from deluge, he had spoken to her many words, manifesting his affection towards her. He has mercifully given the varAha charama SlOkam, SrI rAma charama SlOkam and krishNa charama SlOkam, regarding protection of his followers. The opinion here is that ANdAL is suffering, engaging with him after believing his charama SlOkam. Alternatively, we could construe this to mean that he had spoken to her when they were united, saying “I will not separate from you; if I separate from you, I will not be able to sustain myself”.
+
+**pErkkavum pErAvE** – even if I try to somehow carry on, forgetting these words, I am unable to remove them from my heart. I am feeling distressed, by thinking about these words, repeatedly. Even if he forgets us without thinking about the suffering that he had to endure in separation from sIthAp pirAtti, and remembering only his greatness, just as it has been said in thiruvAimozhi 5-3-5 “*kodiya en nenjam avan enRE kidakkum*” (my heart will remain, considering he is the only refuge), I am unable to sustain myself, forgetting him.
+
+Next, we will consider the 9^(th) pAsuram of this decad.
+</details>
+</details>
 </details>
 ## ०९ कण्णालङ्कोडित्तुक्कन्नितन्नैक्कैप्पिडिप्पान् तिण्णार्न्दिरुन्द
 
@@ -1347,6 +2110,54 @@ The “um” suffix in “Urum ara’ngamE” emphasizes that not only He is peN
 रुक्मिणिप् पिराट्टियिऩ् प्रदिबन्दगङ्गळैप्पोक्कि अवळुक्कु उदविऩबडियै अनुसन्दित्तु, ‘अवळॊरुत्तिक्कु उदविऩदाऩदु पॆण्बिऱन्दारॆल्लार्क्कुम् उदविऩबडियऩ्ऱो‘ ऎऩ्ऱु अव्वऴियाले तरिक्किऱाळ्। अर्जुनऩॊरुवऩैनोक्किक् कण्णबिराऩरुळिच्चॆय्द वार्त्तैयै नामॆल्लारुम् विस्वसित्तिरुक्किऱोमिऱे, अदुबोल्।  
 रुक्मिणियैक् कैप्पिडित्त वरलाऱु-विदर्प्पदेसत्तिल् कुण्डिऩमॆऩ्गिऱबट्टणत्तिल् पीष्मगऩॆऩ्गिऱ अरसऩुक्कु रुक्मि ऎऩ्गिऱ पिळ्ळैयुम्, रुक्मिणि ऎऩ्गिऱ पॆण्णुमिरुन्दऩर्। अन्द रुक्मिणियाऩवळ् साक्षात् श्रीमहालक्ष्मियिऩ् अवदारम्। अवळुक्कु युक्त वयदु वन्दवुडऩ् क्रुष्णऩ् सॆऩ्ऱु इप्पॆण्णै ऎऩक्कु विवाहञ् जॆय्दुगॊडुक्कवेणुमॆऩ्ऱु केट्क, रुक्मियॆऩ्बवऩ् अवऩैच् चेदिदेसत्तरसऩाऩ सिसुबालऩुक्कुक् कॊडुक्क विरुम्बियवऩादलाल् किरुष्णऩुडैय विरुप्पत्तिऱ्‌कु उडऩ्बडादॊऴिन्दाऩ्। सिलनाळ् कऴिन्दबिऩ् अन्द रुक्मिणियिऩ् कल्याणत्तुक्काग स्वयंवरम् कोडित्तु सगलदेसत्तु अरसर्गळैयुम् रुक्मि वरवऴैत्ताऩ्। अवर्गळ् वन्दु सेर्न्दवुडऩे क्रुष्णऩुम् पलरामादिगळैक्कूट्टिक्कॊण्डु अप्पट्टणत्तुक्कुप्पोय्क् कल्याणत्तुक्कु मुदल् नाळ् अन्द रुक्मिणियै मायमाय् अबहरित्तुक्कॊण्डु वन्दुविट्टाऩ्। पिऩ्बु अङ्गुळ्ळ ‘तन्दवक्त्रऩ्‘ मुदलिय पल अरसर्गळ् पोर् सॆय्य ऎदिर्त्तुवर, अवर्गळैप् पलरामऩुम् कण्णबिराऩुम् मुदुगुगाट्टियोडुम्बडि सॆय्दुविट्टऩर्। पिऱगु रुक्मिणिप् पिराट्टियिऩ् तमैयऩाऩ रुक्मियाऩवऩ् “इह्दु ऎऩ्ऩ अनियायमाऩ कारियमायिरुक्किऱदे“ ऎऩ्ऱु ऎदिर्बॊरुदु मीट्पदाग निऩैत्तुवन्दु कण्णऩैत्तगैय, अप्पोदु श्रीक्रुष्णऩ्, इवऩैक्कॊऩ्ऱाल् रुक्मिणि मऩम् वरुन्दुवाळ् ऎऩ्ऱु अवऩैप् पिडित्तुत् तऩदु तेर्क्कालिले कट्टि अम्बाले अवऩदु तलैयैच् चिरैत्तिट्टु माऩबङ्गञ् जॆय्दुविट्टुप् पिऩ्बु रुक्मिणियै विदिबूर्वगमागक् कल्याणञ् जॆय्दु कॊण्डाऩ् - ऎऩ्बदाम्। इव्वरलाऱ्‌ऱि इऩ्ऩुञ्जिल विस्तारङ्गळुमुण्डु। रुक्मिणिप्पिराट्टियॊरुत्तिक्कु उदविऩदैप् पॆण्बिऱन्दार्क्कॆलामुदविऩदुबोल् निऩैत्तुप् पॆण्णाळऩ् ऎऩ्गिऱाळॆऩ्ब।  
 पेरुम्अरङ्गमे - पेरुम् ऎऩ्गिऱ उम्मैक्कुक् करुत्तॆऩ् ऎऩिल्, अवऩुम् पॆण्णाळऩ्, अवऩुडैय ऊरिऩ् पेरुम् अरङ्गम् -, अदावदु-अरङ्गमॆऩ्ऱाल् कूत्ताडुमिडत्तुक्कुप् पॆयर्। श्रीरङ्गमॆऩ्ऱुम् तिरुवरङ्गमॆऩ्ऱुमुळ्ळ प्रसित्तियाल्, पिराट्टि कूत्ताडुमिडम् अरङ्गम् ऎऩ्ऱु कूऱप्पडुदलाल्, अवऩुम् पॆण्गळै वाऴविप्पवऩ्, अवऩिरुक्कुमूरुम् पॆण्गळ् कळित्तु वाऴुमिडमाय्त्तु, इऩि नमक्कु ऎऩ्ऩ कुऱैयॆऩ्गै।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kaNNAlam kOdiththu* – carrying out nicely, all the arrangements for marriage  
+*kanni thannai* – rukmiNip pirAtti, the bride  
+*kaippidippAn* – in order to marry her  
+*thiN Arndhu irundha* – thinking firmly, without an iota of doubt  
+*sisupALan* – SiSupAlan, his  
+*thEsu azhindhu* – losing his radiance  
+*aNNAndhirukkavE Angu* – during the time when he \[SiSupAlan\] was looking at the sky  
+*avaLai* – that rukmiNip pirAtti  
+*kai pidiththa* – one who mercifully held her hand  
+*peNNALan* – emperumAn who is famous as one who helps all the women  
+*pENum* – mercifully taken residence, with desire  
+*Ur* – divine abode  
+*arangamE* – it is only thiruvarangam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SiSupAlan had carried out all the arrangements for marrying rukmiNip pirAtti and was very firm on this, without any trace of doubt. During the time that SiSupAlan was looking at the sky, emperumAn mercifully held that rukmiNip pirAtti’s divine hand. thiruvarangam is the divine abode where that emperumAn, who is famously known to help all women, has mercifully taken residence, with desire.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kaNNAlam kOdiththu** – SiSupAlan had spent all the wealth which he had accumulated over a long time, on the dinner prior to his marriage, for his friends. This was his arrangement for the marriage.
+
+**kanni thannaik kaippidippAn** – just as one takes efforts to smell a flower which no one else had smelt before, SiSupAlan had taken lot of efforts in order to marry rukmiNip pirAtti.
+
+**thiNNArndhirundha sisupALan** – just as we have been stealing AthmA, which belongs to emperumAn, thinking that the AthmA is ours, SiSupAlan was of the firm mind that rukmiNip pirAtti, who is emperumAn’s wealth, was his belonging. *thiNNArndhu iruththal* – being firm.
+
+**thEsazhindhu aNNAndhirukkavE** – he lost the radiance which comes out of being modest; taking pride that he was the bridegroom, unlike matured crops which will look down, he was looking up at the sky. If we have to describe the state of SiSupAlan, before kaNNan held the hand of rukmiNip pirAtti, we have to consider the meaning this way; when this term is combined with the next term *Angu avaLaik kaippidiththa*, with kaNNan having taken hold of rukmiNip pirAtti’s hand, the meaning will change.
+
+**aNNAndhirukkavE** – kaNNan held rukmiNip pirAtti’s hand such that SiSupAlan, losing out all his radiance, having been insulted by kaNNan, feeling ashamed to look at anyone’s eyes, had to look at the sky.
+
+**AngavaLaik kaippidiththa** – kaNNan performed only *pANigrahaNam* (holding the hand of the bride), since SiSupAlan had completed all the earlier rituals, prior to *pANigrahaNam* and kaNNan did not want to repeat the same rituals.
+
+**peNNALan** – was this act carried out only for the sake of rukmiNip pirAtti? The meaning hinted is that this was carried out for all who were born as women and who had lost out to emperumAn for this act.
+
+**pENum Ur** – the divine abode, where he desirously dwells.
+
+**pErum arangamE** – just as he remains as the supporting pillar for all women, the abode where he desirously lives is also SrI rangam (the place where periya pirAttiyAr (SrI mahAlakshmi) blissfully dances).
+
+Next, we will consider the last pAsuram of this decad.
 </details>
 </details>
 </details>
@@ -1533,6 +2344,57 @@ kOdai tells her people: “You are not in a position to understand my condition;
 (तम्मैयुगप्पारै इत्यादि) नाट्टिल् ऒरुवऩ् ऒरुवऩैनोक्कि “नी आर्क्कु नल्लवऩ्?“ ऎऩ्ऱाल्, अदऱ्‌कु अवऩ् “नाऩ् नल्लार्क्कु नल्लऩ्“ ऎऩ्ऱु मऱुमॊऴि कूऱुवदु सार्वलौगिगम्। “नल्लार्क्कुत् नीयारुण्डो?“ ऎऩ्ऱुम् ऒरु उलगनीदियुण्डु। इन्द उलगवऴक्कुच्चॊल् अव्वॆम्बॆरुमाऩिडत्तुप् पॊय्यागप् पोय्विट्टाल् “एऩ् नीर् इप्पडि अनियायम् पण्णुगिऱीर्?“ ऎऩ्ऱु अवरैक् केट्पदऱ्‌कुम् “इऩि नीर् इऩ्ऩबडि वर्त्तिक्कवेणुम्“ ऎऩ्ऱु नियमित्तुच् चॊल्वदऱ्‌कुम् वल्लारुण्डो? वेलिये पयिरै मेय्क्किऱाप्पोले, नॆऱियॆल्लाम् ऎडुत्तुरैत्तवऩे नऩ्ऩॆऱिक्कु माऱुबाडाग नडक्कुमागिल् नामो अवऩुक्कु नॆऱियुरैप्पदु।? “मामेगम् सरणम् व्रज“ ऎऩ्ऱु अवर् नमक्कु विदित्त कारियत्तै नाम् कुऱैयऱच्चॆय्दु तलैक्कट्टिऩोम्। “मोक्षयिष्यामि“ ऎऩ्ऱुम् “मासुस:“ ऎऩ्ऱुम् स्वक्रुत्यमाग अवर् सॊल्लिऱ्‌ऱै अवर् निऱैवेऱ्‌ऱादॊऴियिल् नाम् ऎऩ्सॆय्वदु? ऎऩ्गिऱाळ् पोलुम्।  
 “सासिप्पार्“ ऎऩ्बदु तमिऴ्नॆऱिक्किणङ्गच् “सादिप्पार्“ ऎऩ्ऱु किडक्किऱदु। “सासित्तल्- नियमित्तल्। इङ्गे वियाक्कियाऩ श्रीसूक्ति- “उम्मैयुगन्दवऩै नीरुम् उगक्कवेणुम् ऎऩ्ऱु कसैयॆडुत्तुक् कऱ्‌पिक्कवो।“ (इव्विडत्तिल् अच्चुप्पिरदिगळिल् “कसैयॆडुत्तु उगप्पिक्कवो“ ऎऩ्ऱिरुप्पदु पिऴैयेयाम्। “कसैयडित्तुक् कऱ्‌पिक्कवो?“ ऎऩ्ऱुम् पाडमुण्डु। कसैयावदु - माडु कुदिरै मुदलियवऱ्‌ऱैत् तुरत्तुङ् गरुवियाऩ साट्टै। ताडन्दर्जनादिगळ् पण्णि माणाक्कर्गळुक्कुक् कऱ्‌पिक्कुमाबोले ऎम्बॆरुमाऩुक्कुक् कऱ्‌पिक्क याराल् मुडियुम् ऎऩ्ऱवाऱु।  
 कण्णबिराऩ् ऎन्दत्तेरिल् इरुन्दु कॊण्डु कीदै अरुळिच्चॆय्दऩऩो अन्दत्तेर् पॆरियदिरुवडियिऩ् अबरावदारमॆऩ्बदु सम्ब्रदायम्, विट्टुसित्तरुम् पॆरियदिरुवडियिऩ् अबरावदारबूदर्। आगवे विट्टुसित्तर् अप्पोदु तेराग इरुन्दुगॊण्डु कीदैयैक् केट्टिरुप्पर् ऎऩ्गिऱ करुत्तुप्पड इप्पासुरत्तिल् इरण्डामडि अमैन्दिरुक्किऱ अऴगु काण्मिऩ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*semmai udaiya thiruvarangar thAm paNiththa*  
+*meymmaip peruvArththai vittuchiththar kEttiruppar*  
+*thammai ugappAraith thAm ugappar ennum sol*  
+*thammidaiyE poyyAnAl sAdhippAr Ar iniyE*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*semmai udaiya* – having honesty (of synchronising the faculties of mind, speech and action)  
+*thiru arangar* – SrIranganAthar  
+*thAm paNiththa* – mercifully spoken through his mouth (earlier)  
+*meymmai* – being truthful  
+*peru* – having eminence  
+*vArththai* – the words of charama SlOkam  
+*vittuchiththar* – (my divine father) periyAzhwAr  
+*kEttu* – hearing from his guru (AchAryar, teacher)  
+*iruppar* – (as mentioned in that SlOkam) would have been without any worry \[on his mind\]  
+*thammai upgappArai thAm ugappar ennum sol* – the proverb “One would desire a person who desires him \[the first\] person”  
+thammidaiyE – with him  
+*poy AnAl* – if it becomes false  
+*ini* – beyond that  
+*sAdhippAr Ar* – who could control (him) (there is none)
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrIranganAthar has the quality of honesty by which he synchronises the faculties of mind, speech and action. periyAzhwAr, through his teacher, would have heard the truthful and most eminent charama SlOkam, mercifully revealed by emperumAn himself, through his mouth, and would have conducted himself as per that \[charama SlOkam\], being free from any worry. If the proverb “One would desire a person who desires himself” becomes false, who could compel that emperumAn?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**semmai udaiya thiruvarangar** – emperumAn has the quality of honesty of having his mind, speech and action synchronised such that he could reform and take under his refuge *chEthanas* (entities with knowledge) who go by the saying “*manasyanyath vachasanyath karmaNyanyath dhurAthmanAm*” (for the wicked people, mind, speech and action would be different). s*emmai* – honesty. He has a mind which desires good bodings for everyone, as mentioned in bhagavath gIthA 5-29 “*bhOkthAram yagya thapasAm sarvalOka mahESvaram* l *suhrudham sarvabhUthAnAm gyAthvA mAm SAnthim ruchchathi*” (I consume rituals and penance. I am the controller of all the worlds. I am the friend for all the creations. One who knows me this way, attains peace). In SrI rAmAyaNam yudhdha kANdam 18-3 rAma tells the assembly of his advisors “*mithra bhAvEna samprAptham na thyajEyam kathanchana* l *dhOshO yadhyapi thasya syAth sathAmEthath agarhitham* ll” (I will not let down this vibhIshaNa who has come as a friend. Even if he has any faults, let them be; for good people, accepting him is not to be reproached). Thus, one who says that he will not give up on those who had committed offences, putting those words into practice, mercifully reclined in the big temple in SrIrangam.
+
+**semmaiyudaiya thiruvarangar thAm paNiththa** – mercifully said by one who had synchronised his faculties of mind, speech and act.
+
+**meymmaip peruvArththai** – it was a word which was truthful, distinguished and easy to be followed for all. That is the krishNa charama SlOkam mercifully given on the divine chariot – ‘I am here to carry out your work. Do not worry about anything. Keep all your burden on me and remain without any worry’. If asked “This SlOkam was given exclusively for arjuna. What is the benefit for him \[periyAzhwAr\]?” the response is – since emperumAn is common for everyone, this is the charama SlOkam given earlier itself for everyone who thinks that (s)he is unable to carry out his task. Hence there is no issue in periyAzhwAr hearing it and living as per the SlOkam.
+
+**kEttiruppar** – he would have heard that from his AchAryan and remained aligning with that. After hearing that word, he would not have moved even a small bit of scrap as *upAyam* \[an enabling act for the means\]. He would carry out everything as the *prApyam* \[the act itself is the benefit\].
+
+**thammai ugappAraith thAm ugappar ennum sol** – there is a saying in the world: when asked “For whom are you a good person”, the response would be “I am good person for a good person”. This could be transformed with a negative connotation by asking “Is there a wicked person for a good person?” These colloquial usages are the meaning for the term *sol* here.
+
+**thammidaiyE poyyAnAl sAdhippAr Ar iniyE?** – emperumAn sets up the boundary for the world. If he himself starts discriminating, is there anyone who could order him “You should not do like that”? Even if there were someone who could order him, what could be done? Could he be tied down and asked to desire someone who desires him?
+
+Next, we will consider the pravESam of the twelfth decad.
 </details>
 </details>
 </details>

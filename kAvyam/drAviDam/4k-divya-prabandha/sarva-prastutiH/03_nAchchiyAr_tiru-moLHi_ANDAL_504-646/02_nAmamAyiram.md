@@ -2,7 +2,184 @@
 title = "०२ नाममायिरमेत्तनिन्ऱ नारायणा"
 
 +++
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
 
+Seeing the way ANdAL took refuge under *kAman* \[in order to take his help to unite with emperumAn\], kaNNan (emperumAn) felt very sad. “These people have the eminence that we make efforts to attain them; now the situation has come to such a pass that they are taking efforts to attain us! Even here, instead of falling at our feet to make their attempts, we have delayed the process so much that they had to fall at the feet of another deity! The way we are carrying out our deeds is indeed distinguished!” \[it is in a mood of self-criticism that he is saying this and not that he is happy with his methods\]. He felt sad in his heart, just as he had delayed protecting *gajEndhrAzhwAn* (the elephant who was caught by the crocodile when it entered a pond to pluck flowers for offering to emperumAn\]. When he had incarnated in *thiruvAyppAdi* (SrI gOkulam), he had seen the herd-people offering food to indhran, the chief of celestial entities, so that he would accept their offerings and grant them rain, in return. Unable to tolerate that deed of theirs, thinking “In the place where we were born and brought up, how could some people make an offering to some other deity?” he told them “Take all these food stuffs and offer them to the mountain *gOvardhana*”. As the indwelling soul of that mountain, he ate up all the food which they offered to *gOvardhana*.  Would he, who could not tolerate a few morsels of food being offered to another deity, tolerate if his followers take refuge under the feet of *kAman*? He is such that he could not tolerate if his followers adopt the path of *karma yOgam, gyAna yOgam* or *bhakthi yOgam* (the paths of deed, knowledge and devotion, respectively) or take refuge under another deity, thinking that he is that deity’s antharyAmi \[indwelling soul\]. How could he tolerate when someone falls directly at the feet of *kAman*? Hence, just as he came to the rescue of *gajEndhrAzhwAn*, after his divine mind became sad, he came very fast and showed them \[the girls who were observing the rituals in *thiruvAyppAdi*\] his divine face. They, angry that he had tortured them, did not pay heed to him and were intent on building their *siRRil* \[toy house, made of sand\], as a part of their *kAma samASrayaNam* (taking refuge under *kAman*). He started destroying their toy houses. They beseeched him in many ways saying “Do not destroy these”. However much they pleaded, he said “I will destroy them”. A mahAbhAratha type of war erupted between him and them. Then, saying, as in nAchchiyAr thirumozhi 2-9 “*emmaippaRRi meyppiNakkittakkAl*” (holding us, if you embrace us …) he united with them, embracing them. This thirumozhi talks about this, and ends with separation which follows union.
+
+- pAsuram 1 – nAmam Ayiram
+- pAsuram 2 – inRu muRRum
+- pAsuram 3 – guNdu nIruRai
+- pAsuram 4 – peyyu mAmugil
+- pAsuram 5 – veLLai nuNmaNal
+- pAsuram 6 – muRRilAdha
+- pAsuram 7 – bhEdha nangaRivAr
+- pAsuram 8 – vatta vAy
+- pAsuram 9 – muRRaththUdu
+- pAsuram 10 – sIthai vAyamudham
+
+Next, we will consider the 1^(st) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+nAchchiyAr thirumozhi
+
+emperumAn felt sad that he had let them \[ANdAL and other cowherd girls\] down since they had fallen at the feet of another deity, manmadha, like this. During the time when he was in *thiruvAyppAdi* (SrI gOkulam), as SrI krishNa, the herdspeople offered a feast to indhra. Seeing that they were offering a feast to some other deity when he was there, he made them offer the feast to gOvardhana hill and ate the feast himself. In the same way, ANdAL and her friends, who trusted only him, had gone to another deity when he was there. Sensing that it was because of him that they went to another deity, he decided that he should not make them wait any longer and went to their place. But they, being angry with him, disregarded him and were building sand castles. Seeing this, he wanted to destroy their sand castles and they wanted to prevent him. This led to love quarrel and union and then again, separation.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+श्रीः श्रीमतेशठकोपाय नमः श्रीमतेरामानुजाय नमः श्रीमद्वरवरमुनये नमः
+
+नाच्चियार् तिरुमोऴि
+
+एम्पेरुमान् दुखी थे कि उन्होंने हमें दूसरे देवता कामदेव के चरणों में प्रार्थना करने के लिए छोड़ दिया था। जब वे तिरुवायर्पाडि (श्री गोकुलम) में श्रीकृष्ण के रूप में थे वहाँ के चरवाहों ने इन्द्र को भोग दिया। यह देखकर कि उनके होते हुए वे किसी अन्य देवता को भोग दे रहे थे, उन्होंने उनसे गोवर्धन पर्वत को भोग कराया और स्वयं उस भोग खा ग‌ए। उसी तरह, आण्डाळ् और उसकी सहेलियाँ, जो केवल एम्पेरुमान् पर भरोसा करती थीं, एम्पेरुमान् के वहाँ होते हुए दूसरे देवता के पास ग‌ईं। एम्पेरुमान् यह अनुभूत कर कि वे उनके कारण ही किसी अन्य देवता के पास गईं, उन्होंने फैसला किया कि उन्हें अब और प्रतीक्षा नहीं करानी चाहिए और उनके और निकट चले गए। परंतु वे एम्पेरुमान् से क्रोधित होकर उनकी उपेक्षा करके रेत की महल बना रहे थे। यह देखकर, एम्पेरुमान् उनकी बनाई हुई रेत की महलों को नष्ट करना चाहता थे और वे उसे रोकना चाहते थे। इससे प्रणयकोप होकर उसके पश्चात मिलन हुआ और फिर अलगाव हो गया।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (क)</summary>
+
+नाच्चियार् तिरुमॊळि
+
+\<\< मॊदलने तिरुमॊळि – तैयॊरु तिंगळ्
+
+ई रीति अन्य देवतॆयाद मन्मथन पादगळिगॆ अवरु (आंडाळ् मत्तु इतर गोपालक हुडुगियरु) बीळुवंतॆ बिट्टिद्दक्कागि ऎंपॆरुमान् दुःखितनादनु. अवनु  श्री कृष्णनागि तिरुवाय्प्पाडि  (श्री गोकुलं) दल्लिद्दाग, हिंडु जनरु (गोपालरु) इंद्रनिगॆ औतणवन्नु अर्पिसिदरु. तानु  अल्लिद्दाग अन्य  देवरिगॆ औतणवन्नु अर्पिसुत्तिरुवुदन्नु कंडु अवनु अवरन्नु  गोवर्धन बॆट्टक्कॆ औतणवन्नु अर्पिसुवंतॆ माडिदनु मत्तु औतणवन्नु स्वतः ताने सेविसिदनु. अदे रीतियल्लि, अवनन्नु मात्र नंबिद्द आंडाळ् मत्तु अवळ स्नेहितरु, अवनु इरुवाग अन्य देवतॆगॆ मॊरॆ होगिद्दरु. अवनिंदागिये अवरु बेरॆ देवतॆय मॊरॆ होदरु ऎंदु ग्रहिसिद अवनु इन्नु मुंदॆ अवरन्नु कायुवंतॆ माडबारदु ऎंदु निर्धरिसि अवर स्थळक्कॆ होदनु. आदरॆ अवन मेलॆ कोपगॊंडिद्द अवरु अवनन्नु निर्लक्षिसि मरळिन कोटॆगळन्नु कट्टुवुदरल्लि तॊडगिद्दरु. इदन्नु नोडिद अवनु अवर मरळिन कोटॆगळन्नु नाशमाडलु बयसिदनु  मत्तु अवरु अवनन्नु तडॆयलु बयसिदरु. इदु प्रीतिय जगळ मत्तु ऒक्कूटक्कॆ मत्तॆ बेर्पडलु कारणवायितु.
+
+**मॊदलने पासुरं**. इदु पंगुनि (तमिळ्) मासवाद्दरिंद, मन्मथनु भेटि नीडुव समय, नावु मरळिन मनॆगळन्नु निर्मिसुत्तिद्देवॆ. इवुगळन्नु नाशमाडुवुदु निन्न कडॆयिंद सरियल्ल.
+
+नामं आयिरं एत्त निन्र नारायणा! नरने! उन्नै
+
+मामि तन् मगनाग पॆट्राल् ऎमक्कु वादै तविरुमे
+
+कामन् पोदरु कालम् ऎन्रु पंगुनि नाळ् कडै पारित्तोम्
+
+तीमै शॆय्युम् शिरीदरा! ऎंगळ् शिट्रिल् वंदु शिदैयेले
+
+श्लोकद मॊदल सालिगॆ ऎरडु व्याख्यानगळिवॆ – 1) श्रीमन् नारायणन साविर नामगळन्नु अवनु ऋषिगळागि अवतरिसलागि, नारायण (परम अस्तित्व) मत्तु नर (मानव) रूपगळागि अवतरिसिदागिनिंद, आकाशद देवतॆगळु स्तुतिसुत्तिवॆ; 2) नित्यसूरिगळु श्रीमन् नारायणन साविर नामगळन्नु स्तुतिसुत्तिद्दारॆ, एकॆंदरॆ अवनु  श्रीवैकुंठदल्लि नारायणनागि, श्रीरामनागि, नरनागि (मानव जीवि) अवतरिसिद्दानॆ. ओ अंतह ऎंपॆरुमान्! यशोदा देवियु निन्नन्नु तन्न मगनॆंदु परिगणिसिद मात्रक्कॆ, नावु नम्म कष्टगळिंद मुक्तरागुत्तेवॆये? इदु पंगुनि मासवाद्दरिंद मन्मथन दर्शनवादाग अवनु बरुव दारियन्नु अलंकरिसिदॆवु. ओह्, किडिगेडितन माडुववने! मत्तु श्री महालक्ष्मिय पतिये! नम्म पुट्ट मरळिन मनॆगळन्नु हाळुमाडलु नम्म स्थळक्कॆ बरबेड.
+
+**ऎरडने पासुरं**. दनगाहि युवतियरु  (आंडाळ् मत्तु अवळ स्नेहितरु) ऎंपॆरुमान्‌गॆ “नावु बहळ श्रमदिंद निर्मिसिद मरळिन मनॆगळन्नु हाळु माडबेड” ऎंदु हेळुत्तारॆ.
+
+इन्रु मुट्रुम् मुदुगु नोव इरंदु इळैत्त इच्चिट्रिलै
+
+नन्रुम् कण्उर नोक्कि नांगॊळुं आर्वं तन्नै त्तणि किडाय्
+
+अन्रु बालकनागि आल् इलै मेल् तुयिन्र ऎम् आदियाय्
+
+ऎन्रुम्  उन् तनक्कु ऎंगळ् मेल् इरक्कम् ऎळाददु ऎम् पावमे
+
+नावु ऒंदे जागदल्लि, कदलदॆ, बॆन्नु नोयिसुवष्टु श्रमदिंद, कट्टिकॊंड पुट्ट मनॆयन्नु सवियुव नम्म आसॆयन्नु ईडेरिसु. प्रळयद समयदल्लि कोमलवाद आलद ऎलॆय मेलॆ शिशुवागि मलगिदवने मत्तु नम्म कारणकर्तनादवने! निन्नल्लि सदा नम्म बग्गॆ वात्सल्य इल्लदिरुवुदक्कॆ नम्म पापगळे कारण.
+
+**मूरने पासुरं**. अवरु तम्म पुट्ट मनॆगळन्नु नाशमाडुवुदन्नु निल्लिसलु मत्तु अवन नोटद मूलक अवरन्नु हिंसिसुवुदन्नु निल्लिसलु हेळुत्तारॆ.
+
+कुंडु नीरुरै कोळरी! मद यानै कोळ् विडुत्ताय् उन्नै
+
+कंडु माल् उरुवोंगळै कडै कण्गळालिट्टु वादियेल्
+
+वंडल् नुण् मणल्  तॆळ्ळि याम् वळै कैगळाल् शिरमपट्टोम्
+
+तॆण्तिरै कडल् पळ्ळियाय् ऎंगळ् शिट्रिल् वंदु शिदैयेले
+
+प्रळयद आळवाद सागरदल्लि प्रबल सिंहदंतॆ मलगिरुववने! ओह्, गजेंद्राळ्वान् (आनॆ) गॆ  उंटाद दुःखवन्नु निवारिसिदवने! निन्नन्नु नोडिद मेलॆ निन्नन्नु बयसिद नम्मन्नु निन्न नोटदिंद हिंसिसबेड. नावु बळॆगळन्नु धरिसि नम्म कैगळिंद जरडि हिडिद मॆक्कलु मण्णिनिंद साकष्टु श्रमदिंद ई पुट्ट मनॆगळन्नु निर्मिसिद्देवॆ. ओह्, क्षीरसागरवन्नु अदर स्पष्ट अलॆगळॊंदिगॆ दैवीक हासिगॆयंतॆ हॊंदिरुववने! इल्लिगॆ बंदु नम्म पुट्ट मरळिन मनॆगळन्नु हाळु माडबेड.
+
+**नाल्कनॆय पासुरं**. मांत्रिक स्तोत्रदंतॆ वर्तिसुव अवन मुखदिंद अवरन्नु दिग्भ्रमॆगॊळिसुव मूलक तम्म मरळिन मनॆगळन्नु नाशपडिसबेडि ऎंदु अवरु अवनिगॆ हेळुत्तारॆ.
+
+पैय्यु मा मुगिल् पोल् वण्णा! उन् तन्  पेच्चुम् शॆय्गैयुम् ऎंगळै
+
+मैयल् एट्रि मयक्क उन् मुगम् मायम् मंतिरम् तान् कॊलो?
+
+नॊय्यर् पिळ्ळैगळ् ऎन्बदर्कु उन्नै नोव नांगळ् उरैक्किलोम्
+
+शॆय्य तामरै कण्णिनाय् ऎंगळ् शिट्रिल् वंदु शिदैयेले
+
+मळॆयन्नु सुरिसुत्तिरुव कार्मोडद दिव्य मैबण्णवुळ्ळवने!  निन्न दैवीक मुखवु निन्न कीळु मातुगळु मत्तु चटुवटिकॆगळ मूलक नम्मन्नु दिग्भ्रमॆगॊळिसुव मत्तु कंगॆडिसुव मांत्रिक पुडियंतिदॆये? ओह्, कॆंपु कमलदंतह दिव्य कण्णुगळन्नु उळ्ळवने! “इवरु कीळु चिक्क हुडुगियरु” ऎंदु नीवु हेळुत्तीरि ऎन्नुव भयदिंद नावु निन्न बग्गॆ एनन्नू हेळुत्तिल्ल मत्तु निन्नन्नु दुःखिसुवंतॆ माडुत्तिल्ल. बंदु नम्म पुट्ट मरळिन मनॆगळन्नु हाळु माडबेडि.
+
+**ऐदने पासुरं**. अवनु एनु माडिदरू तावु कोपगॊळ्ळुवुदिल्ल ऎंदु अवनु नोडुत्तिल्लवे ऎंदु अवरु अवनन्नु केळुत्तारॆ.
+
+वॆळ्ळै नुण् मणल्  कॊंडु शिट्रिल् विचित्तिरपड वीदि वाय्
+
+तॆळ्ळि नान्गळ्  इळैत्त कोलम् अळित्ति आगिलुम् उन् तन् मेल्
+
+उळ्ळं ओडि उरुगळ् इल्लाल् उरोडम् ऒन्रुमिलोम्  कंडाय्
+
+कळ्ळ माधवा! केशवा!  उन्मुगत्तन कण्गळ् अल्लवे
+
+मोसगॊळिसुव चटुवटिकॆगळन्नु हॊंदिरुव माधव! ओ केशव! नावु बीदियल्लि उत्तमवाद, बिळि मरळिनिंद जरडि हिडिदु , सुंदरवाद, ऎल्लरू आश्चर्यचकितरागुवंतह सण्ण मनॆगळन्नु निर्मिसिद्देवॆ. नीनु अवन्नु नाशपडिसिदरॆ, नम्म हृदयगळु ऒडॆदु करगुत्तवॆ, आदरॆ नावु निन्न  मेलॆ स्वल्पवू कोपगॊळ्ळुवुदिल्ल. निन्न दिव्य मुखद मेलॆ कण्णिल्लवे? आ कण्णुगळिंद नीने नोडबहुदु.
+
+**आरने पासुरं**. पुट्ट मरळिन मनॆगळन्नु हाळु माडुत्तेनॆ ऎंदाग मत्तेनो योचिसुत्तिद्दीय . नमगॆ इदु अर्थवागुत्तिल्ल ऎंदु अवरु हेळुत्तारॆ.
+
+मुट्रिल्लाद पिळ्ळैगळोम् मुलै पोन्दिलादोमे नाळ्दोरुम्
+
+शिट्रिल् मेलिट्टुकॊंडु नी शिरिदु उंडु तिण्णॆन नाम् अदु
+
+कट्रिलोम् कडलै अडैत्तु अरक्कर् कुलंगळै मुट्रवुम्
+
+शॆट्रु इळंगैयै पूशलाक्किय शेवगा ऎम्मै वादियेल्
+
+सागरक्कॆ अड्डलागि अणॆकट्टन्नु कट्टि, इडी राक्षस कुलवन्ने नाशमाडि लंकॆयन्नु युद्धभूमियन्नागि परिवर्तिसिद ओ योधने! नावु इन्नू प्रौढरागद ऎदॆयन्नु हॊंदिरुव सण्ण हुडुगियरु. नावु कट्टिद पुट्ट मरळिन मनॆगळन्नु हाळु माडुव निम्म कृत्यगळिगॆ ऒळार्थविदॆ. आ अर्थवन्नु नावु कलितिल्ल. नमगॆ तॊंदरॆ कॊडबेडि.
+
+**एळने पासुरं.** निम्म दैविक संगातिगळ हॆसरिनल्लि नावु निमगॆ आदेश नीडुत्तिद्देवॆ. नम्म पुट्ट मरळिन मनॆगळन्नु हाळु माडबेड.
+
+भेदं नन्गु अरिवार्गळोडु इवै पेशिनाल् पॆरिदुइन् शुवै
+
+यादुं ऒन्रुम् अरियाद पिळ्ळैगळोमे नी नलिंदु ऎन् पयन्?
+
+ओदं मा कडल् वण्णा उन् मणवाट्टिमारॊडु शूळरुम्
+
+शेतु बंधं तिरुत्तिनाय् ऎंगळ् शिट्रिल् वंदु शिदॆयेले
+
+विविध रीतियल्लि नीनु मातनाडुव विधानगळन्नु तिळिदुकॊंड  परिणितर जॊतॆ ई मातुगळन्नु हेळिदरॆ अदु निमगॆ सिहियागिरुत्तदॆ. नम्मंथ अज्ञानि हॆण्णुमक्कळिगॆ तॊंदरॆ कॊडुवुदरिंद निनगेनु प्रयोजन? ओ अलॆगळिंद कूडिद सागरद मैबण्णवन्नु हॊंदिरुववने!  ओ सागरक्कॆ अड्डलागि अणॆकट्टु कट्टिदवने!  निन्न दैवीक संगातिगळ हॆसरिनल्लि नावु निमगॆ आदेश नीडुत्तिद्देवॆ. इल्लिगॆ बंदु नम्म पुट्ट मरळिन मनॆगळन्नु हाळु माडबेडि.
+
+**ऎंटनॆय पासुरं**. ऒंदु अस्तित्ववु ऎष्टे सिहियागिद्दरू, ऒब्बर हृदयदल्लि कहि इद्दरॆ, अदु रुचिसुवुदिल्ल ऎंदु अवरु अर्थमाडिकॊळ्ळलु हेळुत्तारॆ.
+
+वट्टं वाय् शिरु तूदैयोडु शिरुशुळकं मणलुम् कॊंडु
+
+इत्त मा विळैयाडुवोन्गळै  शिट्रिल् ईडळित्तु ऎन् पयन्?
+
+तॊट्टु उडैत्तु नलियेल् कंडाय् शुडर् शक्करं कैय्यिल् एन्दिनाय्!
+
+कट्टियुम् कैत्ताल् इन्नामै अरिदिये कडल् वण्णने!
+
+तन्न दिव्य हस्तदल्लि तेजस्वि दिव्य चक्रवन्नु हिडिदिरुव ओ  ऎंपॆरुमान्! ओ सागरद रूपवुळ्ळवने! दुंडगिन बायि, तूरु, मरळु इरुव सण्ण मण्णिन मडकॆगळिंद नावु कट्टुव पुट्ट मनॆगळन्नु पदे पदे हाळु माडुवुदरिंद निनगेनु प्रयोजन? निम्म कैयिंद स्पर्शिसुव मूलक मत्तु निम्म कालिनिंद ऒदॆयुव मूलक तॊंदरॆ कॊडबेडि. हृदय पीडितवागिरुवाग, कल्लुसक्करॆ कूड कहियंतॆ रुचिसुत्तदॆ ऎंदु निनगॆ तिळिदिल्लवे?
+
+**ऒंभत्तने पासुरं**. अवरु कण्णनॊंदिगॆ हेगॆ ऒंदागिद्दारॆंदु परस्पर मातनाडिकॊळ्ळुत्तारॆ  मत्तु आ अनुभववन्नु आनंदिसुत्तारॆ.
+
+मुट्रत्तूडु  पुगुंदु निन् मुगम् काट्ट पुन्मुरवल् शॆय्दु
+
+शिट्रिलोडु ऎंगळ् शिंदॆयुम् शिदैक्क कडवैयो गोविंदा!
+
+मुट्र मण् इडम् तावि विण्उर नीन्डु अळंदु कॊंडाय्! ऎम्मै
+
+पट्रि मॆय् पिणक्कु इट्टक्काल् इंद पक्कम् निन्रवर् ऎन् शॊल्लार्?
+
+ओ गोविंदा! ओह्, ऒंदु पाददिंद इडी भूमियन्नु अळॆयुववनु मत्तु इन्नॊंदु पादवन्नु आकाशद कडॆगॆ चाचि मेलिन प्रदेशगळल्लि ऎल्ला लोकगळन्नु अळॆयुववनु! नीनु नम्म अंगळक्कॆ बंदु, निन्न दिव्य मुखवन्नु नगुविनॊंदिगॆ तोरिसि मत्तु नम्म हृदयगळन्नु मत्तु सण्ण मनॆगळन्नु नाशमाडुत्तीरा? अदक्कू मीरि हत्तिर बंदु अप्पिकॊंडरॆ इल्लिन जन एनु हेळुत्तारॆ?
+
+**हत्तने पासुरं**. ई हत्तु पासुरंगळन्नु अवुगळ अर्थवन्नु तिळिदुकॊंडु पठिसुववरिगॆ सेरिकॊळ्ळुव फलवन्नु तिळिसि,  पधिगवन्नु पूर्णगॊळिसुत्ताळॆ.
+
+शीदै वाय् अमुदम् उंडाय् ऎंगळ् शिट्रिल् नी शिदॆयेल् ऎन्रु
+
+वीदिवाय् विळैयाडुम् आयर् शिरुमियर् मळलै शॊल्लै
+
+वेदवाय् तॊळिलार्गळ् वाळ् विल्लिपुत्तूर् मन् विट्टुशित्तन् तन्
+
+कोदैवाय् तमिळ् वल्लवर् कुरैवु इन्रि वैकुंदं शेर्वरे
+
+ओ सीता देविय अधरामृतवन्नु सेविसिदवने! चिक्क दन कायुव हुडुगियरु बीदियल्लि आटवाडुत्ता ऎंपॆरुमाननिगॆ “नम्म पुट्ट मनॆगळन्नु हाळु माडबेडि” ऎंदु हेळिदरु. ई मातुगळन्नु मैगूडिसिकॊंडवरु, वेदाध्ययनवन्नु नडॆसुव महनीयरु वासिसुव श्रीविल्लिपुत्तूरिन नायकराद पॆरियाळ्वार् अवर पुत्रि आंडाळ् अवरु रचिसिद हत्तु पासुरंगळन्नु पठिसुववरु यावुदे कॊरतॆयिल्लदॆ श्रीवैकुंठवन्नु तलुपुत्तारॆ.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाच्चियार् तिरुमॊऴि
+
+ऎम्बॆरुमाऩ् इप्पडि इवर्गळ् वेऱु तेवदैयाऩ मऩ्मदऩिऩ् कालिल् विऴुन्दु प्रार्त्तिक्कुम्बडि इवर्गळै नाम् कैविट्टोमे ऎऩ्ऱु मऩम् नॊन्दाऩ्। तिरुवाय्प्पाडियिल् ताऩ् इरुन्द कालत्तिल् अङ्गिरुन्द इडैयर्गळ् इन्द्रऩुक्कुप् पडैयल् वैक्क, परदॆय्वमाऩ नाम् इङ्गे इरुक्कुम्बोदु ताऴ्न्द तेवदैयाऩ इन्द्रऩै इवर्गळ् वणङ्गुगिऱार्गळे ऎऩ्ऱु वरुन्दि अवर्गळै कोवर्दऩ मलैक्के अन्दप् पडैयलै वैक्कुम्बडिच् चॆय्दु ताऩे अदै उण्डाऩे। अदे पोल तऩ्ऩैये नम्बि इरुक्कुम् आण्डाळुम् अवळ् तोऴिगळुम् मऱ्ऱ तेवदैयिडत्तिले सॆल्लुम्बडित् ताऩ् वैत्तदै निऩैत्तुप् पार्त्तु, इऩि इवर्गळै नाम् काक्कवैक्कक् कूडादु ऎऩ्ऱॆण्णि इवर्गळ् इरुक्कुम् इडत्तुक्कु वर, इवर्गळो अवऩिडत्तिल् कोबम् कॊण्डु सिऱ्ऱिल् (सिऱु मणल् वीडु) कट्टि विळैयाडुवदाग अवऩै मदिक्कामल् इरुन्दऩर्। अदैक्कण्डु अवऩ् इवर्गळुडैय सिऱ्ऱिल्गळै अऴिक्कप् पार्क्क, इवर्गळ् अदैत् तडुक्क, इव्वाऱु पॆरुम् ऊडलुक्कुप् पिऩ् कूडलुम् अदऱ्कुप् पिऩ् मीण्डुम् पिरिवाग मुडिन्ददु।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+श्रीः  श्रीमते शठकोपाय नमः  श्रीमते रामानुजाय नमः  श्रीमत् वरवरमुनये नमः
+
+नाच्चियार् तिरुमॊळि
+
+गॊल्ल भामलनु निराश परचिनंदुकु वाळ्ळु अन्य देवत अयिन मन्मधुडि पादाल यंदु चेराल्सि वच्चिनदनि ऎंबॆरुमानुडु बाधपडुतुन्नाडु. व्रेपल्लॆलो श्रीकृष्णुडिगा उंडे रोजुल्लो, गोकुलवासुलु इंद्रुडिकि प्रसादान्नि समर्पिंचारु. तानु अक्कड उंडगा वाळ्ळु अन्य देवुडिकि भोगमु समर्पिंचडं चूसि, आतडु वाटिनि गोवर्धन गिरिकि अर्पिंचेला चेसि, तने आ प्रसादान्नि तिन्नाडु. अदे विधंगा, आंडाळ् मरियु आमॆ स्नेहितुराळ्ळु तननि मात्रमे विश्वसिंचारु, कानी मरॊक देवुडि वद्दकु वॆळ्लारु. वाळ्ळु मरॊक देवुडि वद्दकु वॆळ्लडं अनेदि तन वल्लने जरिगिंदनि ग्रहिंचि, इक ऎक्कुव सेपु वारिनि वेचि उंडकूडदनि निर्णयिंचुकॊनि वाळ्ळ दग्गरकि वॆळ्लाडु. कानी वारु अतनिपै कोपंतो, आतडिनि पट्टिंचुकोकुंड इसुक गूळ्ळनु कट्टुकुंटुन्नारु. इदि चूसि, वारि इसुक गूळ्ळनु पडगॊडदामनि प्रयत्निंचगा वाळ्ळु अतन्नि अड्दुकुंटारु. इदि प्रेम तगादागा मरि आपै ऐक्य्मैयारु मळ्ली विडिपोयारु.
+</details>
 
 ## ०१ नाममायिरमेत्तनिन्ऱ नारायणा
 
@@ -608,6 +785,111 @@ kOdai tells her people: “You are not in a position to understand my condition;
 इदुगेट्ट कण्णबिराऩ्, ‘पॆण्गाळ्! नाऩो तीम्बु सॆय्बवऩ्? उङ्गळै नाऩ् नॆञ्जिलुम् निऩैयादिरुक्क, ऎऩ्वरवै ऎदिर्बार्त्तुच् चिऱ्‌ऱिऴैक्किऱीर्गळ् नीङ्गळऩ्ऱो?’ ऎऩ्ऩ’ अदुगेट्ट आय्च्चिगळ्, ‘अप्पऩे! नी अङ्ङऩम् निऩैक्कवेण्डा, नाङ्गळ् उऩक्कागच् चिऱ्‌ऱिलिऴैक्किऩ्ऱोमल्लोम्’ निगऴ्वदु पङ्गुऩिमाद मादलाल् कामदेवऩ् वीदिवलम् वरक्कूडुमॆऩ्ऱु अवऩ् वरुम् वीदियिऱ्‌ सिऱ्‌ऱिलिऴैत्तु अलङ्गरिक्किऱोम् इत्तऩैयॊऴिय उऩ्ऩैक् कुऱित्तु ऒऩ्ऱुञ् जॆय्गिऩ्ऱिलोम्’ ऎऩ्ऩ’ अदु केट्ट कण्णबिराऩ् ‘नीङ्गळ् सिऱ्‌ऱिलिऴैप्पदु अन्यार्त्तमागिल्, अदऩै नाऩ् अऴिप्पदुम् अन्यार्त्तन्दाऩ्’ ऎऩ्ऱु सॊल्लिच् चिऱ्‌ऱिलै अऴिक्कप्पुग, आय्च्चिगळ् ‘अऴिक्कवेण्डा’ ऎऩ्ऱु विलक्कुगिऩ्ऱऩर्। सिरिदरऩ् - श्रीया:। सिऱु+इल्, सिऱ्‌ऱिल्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*nAmam Ayiram* – reciting the thousand divine names (by nithyasUris)  
+*Eththa* – to be praised  
+*ninRa* – one who is mercifully sitting (in *nithya vibhUthi*, the spiritualistic realm, ruling  
+everywhere with the sceptre)  
+*nArAyaNA* – Oh nArAyaNa!  
+*naranE* – Oh one who incarnated as the divine son of *chakravarthi* (emperor dhaSaratha)!  
+*mAmi* – yaSOdhAp pirAtti, our mother-in-law  
+*unnai* – you (who were already a mischievous person)  
+*than* – her  
+*maganAgap peRRAl* – if she were to sire you as her son too  
+*emakku* – for us  
+*vAdhai* – from suffering  
+*thavirumE* – will we escape?  
+*kAman* – manmathan  
+*pOdharu kAlam enRu* – the time that he would arrive  
+* panguni nAL* – in the month of *panguni*  
+*kadai* – the path in which he would come  
+*pAriththOm* – we were preparing  
+*thImai seyyum* – one who indulges in mischiefs  
+*sirIdharA* – Oh, one who has periya pirAttiyAr (SrI mahAlakshmi) on your divine chest!  
+*vandhu* – coming to the places where we are playing  
+*engaL* – our  
+*siRRil* – toy houses \[made of sand\]  
+*sidhaiyEl* – do not destroy
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, nArAyaNa, who is sitting in paramapadham, being praised by nithyasUris who recite your thousand divine names, and whose rule is established in all the worlds! Oh, one who incarnated as the divine son of emperor dhaSaratha! If you were born as the son of our mother-in-law yaSOdhAp pirAtti, will we escape from our suffering? \[No, we will not\] Anticipating the arrival of manmathan, we are decorating the path in which he is expected to come, in this month of panguni. You, indulging in mischievous activities, having periya pirAttiyAr on your divine chest, do not come to the places where we are playing and do not destroy our toy-houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**nAmam Ayiram Eththa ninRa nArAyaNa naranE** – this could be looked at in two ways – 1. When an infant falls sick, just as a mother takes the medicine \[so that it will reach the infant’s body through her milk\], in order to show, to the chEthanan (one with knowledge) on earth, the way a teacher and pupil should behave, emperumAn had taken incarnation as both nArAyaNan (emperumAn) and naran (chEthanan), and carried out penance in badharikASramam. Looking at this, nithyasUris asked him “For what purpose are you carrying out this penance?” and recited *sahasranAmam* (reciting thousand names of emperumAn) and praised him. 2. Just as it has been mentioned in rig vEdham ashtakam 1-2-7 and in sAmavEdham 3-18-2-4 “*thadh vishNO*: *paramam padham sadhA paSyanthi sUraya*: l *dhivIva chakshurAthatham* ll *thadh viprAsO vipanyavO jAgruvAmsas samindhathE* l *vishnOr yath paramam padham* ll” (nithyasUris constantly keep looking at the exalted abode of vishNu. That paramapadham is effulgent, just like sUryan \[sun\] who illuminates everything, who is in the sky and who is like an eye for the entire world. In that paramapadham of vishNu’s, nithyasUris, the wise ones, those who have praising emperumAn as their nature and who are always awake, shine splendorously), nithyasUris, who do not have any connection with samsAram (materialistic realm) praise paramapadha nAthan, who is ruling over both leelA vibhUthi (samsAram) and nithyavibhUthi (spiritualistic realm) \[as *nArAyaNa*\]. They address as *naranE* the same paramapadha nAthan who incarnated as the divine son of emperor dhaSaratha, just as it has been mentioned in SrI rAmAyaNam bAla kANdam 1-5 “*EthadhichchAmyaham SrOthum param kauthUhalam hi mE* l  
+*maharshE*! *thvam samarthO’si gyAthum Evam vidham naram* ll” (Oh, great sage! I am desirous of hearing about this matter; I am having high degree of eagerness. You are capable of knowing about this person). Thus, through the verse *nAmam Eththa ninRa nArAyaNa*, emperumAn’s presence in paramapadham, manifesting his opulence such that nithyasUris, who are omniscient, would praise his *svarUpam, rUpam, guNam* and *vibhUthi* (his divine basic nature, divine form, divine qualities and divine wealth, respectively) was mentioned. Through the verse *naranE*, the same emperumAn, leaving paramapadham and incarnating in ayOdhyA such that everyone, without any distinction between the wise and ignorant, would praise him, after engaging with his auspicious qualities such as simplicity etc, just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 131-102 “*rAmO rAmO rAma ithi prajAnAmabhavan kathA*: l  
+*rAmabhUtham jagadhabhUth rAmE rAjyam praSAsathi* ll” (The conversation among the citizens was only about rAma, repeatedly. When SrI rAma ruled, the entire world was full of SrI rAma only) and in SrI rAmAyaNam ayOdhyA kANdam 6-16 “*bAlA api krIdamAnA*: *gruhadhvArEshu sanghaSa*: l *rAmAbhIshtavasamyukthA*: *chakrurEvamitha*: *kathA*: ll ” (even children, who were playing together in the front yards of their houses were only speaking about matters praising SrI rAma), was mentioned.
+
+Now, through the next verse, unlike his dwelling in paramapadham or as SrI rAma, she talks about emperumAn’s incarnation as krishNa, in which, through his qualities of simplicity etc, he made girls suffer, incapable of escaping despite whatever mischief he did and asking them to put up with his activities, through the bonding that he had created…..
+
+**unnai …… thavirumE** – you are already a mischievous person. On top of that, when you start hurting us as the son of our mother-in-law, could we remain without suffering? It appears that we have to go on suffering like this, till the end.
+
+**emakku** – Just as it has been said in SrI rAmAyaNam ayOdhyA kANdam 3-29 “*rUpa audhAryaguNai*: *pumsAm dhrushtichiththApahAriNam*” (SrI rAma steals the eyes and hearts of men through his divine form, magnanimity, auspicious qualities etc), will not your qualities, which are such that they will subjugate even men who have strong hearts, melt us, who are weak and helpless women? As soon as they said that they are not able to tolerate his mischiefs, kaNNan responded saying “Did I indulge in mischief? Didn’t you people initially indulge in it? When I was not even thinking of you, did you not await my arrival and build the toy-houses?” They respond to that, through the third line
+
+**kAman …… pAriththOm** – “Did we build the toy-houses for you? Since this is the time for the arrival of *kAman*, we decorated the front yards of our houses in this month of *panguni* and not because of you” On hearing this, kaNNan started destroying their toy-houses, saying “In that case, the activity that I am indulging in is also for someone else”.  Upon seeing that, they said …
+
+**sirIdharA engal siRRil vandhu sidhaiyElE** – “Who do you think, we are? Are we not the friends of periya pirAtti? Could you destroy our sand houses?” giving the reason \[they have the *purushakAram*, recommendatory role, of periya pirAtti\]. kaNNan says “Did you people not call me as sirIdharan? Is there anyone who can prevent the act of mine, the consort of that periya pirAtti?” and goes about destroying their sand houses. Upon seeing that, they say …
+
+**thImai seyyum sirIdharA engal siRRil sidhaiyElE** – “We thought that our relationship with periya pirAtti will yield benefits to us. If she has, instead, taught you such that we lose our benefits, do not destroy our houses. You go to the place where she is building toy-houses and destroy them”
+
+Next, we will consider the 2^(nd) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+First pAsuram. Since this is the (thamizh) month of panguni, a time when manmadha visits, we are building houses of sand. It is not proper on your part to destroy these.
+
+*nAmam Ayiram Eththa ninRa nArAyaNA! naranE! unnai  
+mAmi than maganAgap peRRAl emakku vAdhai thavirumE  
+kAman pOdharu kAlam enRu panguni nAL kadai pAriththOm  
+thImai seyyum sirIdharA! engaL siRRil vandhu sidhaiyElE*
+
+There are two interpretations to the first line of the verse – 1) Celestial entities are praising the thousand names of SrIman nArAyaNa since he incarnated as rishis (sages) *nArAyaNa* (supreme entity) and as *nara* (human being) forms; 2) nithyasUris are praising the thousand names of SrIman nArAyaNa since he, who is in SrIvaikuNtam as nArAyaNa, incarnated as SrI rAma, a *nara* (human being). Oh such emperumAn! Just because yaSOdhAp pirAtti sired you as her son, will we get liberated from our troubles? This being the month of panguni, when *manmadha* visits, we decorated the path in which he would come. Oh who indulges in mischievous acts and who is the consort of SrI mahAlakshmi! Do not come to our place to destroy our little sand houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पहला पासुरम। कयोंकि यह पङ्गुनी का महीना है, हम कामदेव की राह में रेत के घर बना रहे हैं। इन्हें नष्ट करना आपकी ओर से उचित नहीं है।
+
+***नामम् आयिरम् एत्त निन्ऱ नारायणा! नरने! उन्नै  
+मामितन् मगनागप् पेट्राल् एमक्कु वादै तविरुमे  
+कामन् पोदरु कालम् एन्ऱु पङ्गुनि नाळ् कडै पारित्तोम्  
+तीमै सेय्युम् चरीदरा! एङ्गळ् चिट्रिल् वन्दु चिदैयेले***
+
+पासुरम् की पहली पंक्ति की दो व्याख्याएँ हैं। १) देवताएँ भगवान श्रीमन्नारायण के सहस्त्र (हजार) नामों की स्तुति कर रहे हैं क्योंकि उन्होंने ऋषियों, नारायण  और नर के रूप में अवतार लिया था; २) नित्यसूरी श्रीमन्नारायण के सहस्त्र नामों की स्तुति कर रहे हैं क्योंकि वे जो श्रीवैकुंठ में नारायण के रूप में हैं उन्होंने ही श्रीराम, एक नर (मनुष्य), के रूप में अवतार लिया। हे ऐसे एम्पेरुमान! सिर्फ इसलिए कि माँ यशोदा ने आपको अपने बेटे के रूप में जन्म दिया, क्या हम अपनी परेशानियों से मुक्त हो जाएँगे? यह पंगुनी का महीना होने के कारण, मनमथ यात्रा करते हुए जिस मार्ग से आएगा, हमने उस रास्ते को सजाया है। हे नटखट और श्री महालक्ष्मी के कांत! हमारे छोटे से रेत के घरों को नष्ट करने के लिए हमारे स्थान पर न आएँ।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मुदल् पासुरम्। इदु पङ्गुऩि मादम् आगैयाले मऩ्मदऩ् वरुम् वऴियिल् नाङ्गळ् सिऱ्ऱिल् इऴैक्किऱोम्। इदै नी कलैप्पदु सरियऩ्ऱु ऎऩ्गिऱार्गळ्।
+
+*नामम् आयिरम् एत्त निऩ्ऱ नारायणा! नरऩे! उऩ्ऩै  
+मामि तऩ् मगऩागप् पॆऱ्ऱाल् ऎमक्कु वादै तविरुमे  
+कामऩ्बोदरु कालम् ऎऩ्ऱु पङ्गुऩि नाळ् कडै पारित्तोम्  
+तीमै सॆय्युम् सिरीदरा! ऎङ्गळ् सिऱ्ऱिल् वन्दु सिदैयेले*
+
+ऎम्बॆरुमाऩ् नर नारायण रिषिगळाग अवदारम् सॆय्य, तेवर्गळ् ऎम्बॆरुमाऩुडैय आयिरम् तिरुनामङ्गळैच् चॊल्लि स्तोत्रम् सॆय्वदागवुम्, परमबदत्तिल् इरुक्कुम् नारायणा ऎऩ्ऱुम् श्री रामऩाग नर रूबत्तिल् अवदरित्तवऩे ऎऩ्ऱुम् नित्यसूरिगळ् ऎम्बॆरुमाऩुडैय आयिरम् तिरुनामङ्गळैच् चॊल्लि स्तोत्रम् सॆय्वदागवुम् इरण्डु अर्त्तम्। अप्पडिप्पट्ट ऎम्बॆरुमाऩे! ऎङ्गळ् मामियाऩ यसोदैप् पिराट्टि उऩ्ऩैत् तऩ्ऩुडैय मगऩागप् पॆऱ्ऱाल्, ऎङ्गळुक्कुत् तुऩ्बप्पडुवदिल् इरुन्दु विडुदलै किडैक्कुमा? मऩ्मदऩ् वरुम् कालम् ऎऩ्ऱु पङ्गुऩि मादत्तिल् अवऩ् वरुम् वऴियै अलङ्गरित्तोम्। तीम्बुगळै सॆय्युमवऩाय्, श्री महालक्ष्मियिऩ् केळ्वऩे! नाङ्गळ् इरुक्कुम् इडत्तुक्कु वन्दु ऎङ्गळुडैय सिऱ्ऱिल्गळैच् चिदैक्कादे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मॊदटि पाशुरमु-  **इदि पंगुनि मासं कनुक, मन्मधुडु वच्चे समयमिदि, मेमु इसुक गूळ्ळु कडुतुन्नामु. वाटिनि नीवु कूलगॊट्टडं सरिकादु.
+
+नामम् आयिरम् एत्त निन्ऱ नारायणा! नरने! उन्नै  
+मामि तन् मगनाग प्पॆऱ्ऱाल् ऎमक्कु वादै तविरुमे  
+कामन् पोदरु कालं ऎन्ऱु पंगुनि नाळ् कडै पारित्तों  
+तीमै शॆय्युं शिरीदरा! ऎंगळ् शिऱ्ऱिल् वंदु शिदैयेरे
+
+ई पाशुरमुलोनि मॊदटि वरुसकि रॆंडु विवरणलु उन्नायि – 1) नर (मानवुडु) मरियु नारायण (भगवानुडु) रूपमुलो अवतरिंचिन श्रीमन्नारायणुनि देवलोक वासुलु सहस्र नामालतो कीर्तिंचारु.  2) श्रीवैकुंठंलो उन्न नारायणुडु श्री रामुडिगा नर अवतारमु दाल्चिनंदुकु नित्यसूरुलु सहस्र नामालतो अतडिनि कीर्तिंचारु. अलांटि ओ भगवानुडा! यशोद पिराट्टि निन्नु तन कुमारुडिगा भाविंचिंदि, कानी मा बाधल नुंडि माकु विमुक्ति लभिस्तुंदा? इदि पन्गुनि मासं कनुक, मन्मधुडु वच्चे ई दारिनि मेमु अलंकरिंचामु. कॊंटॆ चेतलतो अल्लरिपॆट्टे ओ श्री महालक्ष्मीपती! मा ई चिन्नि चिन्नि इसुक इळ्लनु कूलगॊट्टडानिकि इटुवैपु रावद्दु.
+</details>
+</details>
 </details>
 ## ०२ इन्ऱुमुऱ्ऱुमुदुहुनोव इरुन्दिऴैत्तविच्चिऱ्ऱिलै
 
@@ -1190,6 +1472,129 @@ In the previous tirumozhi, ANDAL pleaded with her elders to take her to all the 
 (नाम् कोळुम् आर्वन्दऩ्ऩैत् तणि) विषयम् सित्तित्ताल् आसै निवर्त्तिक्कुम् आदालाल्, ‘नाम् इऴैक्कुञ् जिऱ्‌ऱिलैक् कण्णबिराऩ् कडाक्षिक्क वेणुम्’ ऎऩ्ऱु आसैप्पट्टु इवर्गळिऴैक्कुञ् जिऱ्‌ऱलिल् अवऩुडैय कडाक्षम् विऴुन्दाल् इवर्गळुडैय आसै तीरुमॆऩ्ग। कॊळुम् - ‘कॊळ्ळुम्’ ऎऩ्बदऩ् विगारम्।  
 “नाङ्गळ् मार्वन्दऩ्ऩै” ऎऩ्ऱ पाडमुम् वियाक्कियाऩत्तिऱ्‌कु ऒक्कुम्। अप्पाडत्तिल्, नाङ्गळुम् ऎऩ्बदु, नोक्कि ऎऩ्ऱ विऩैयॆच्चत्तिल् इयैयुम्। अदऩ् करुत्तु; 'नाङ्गळ् इच्चिऱ्‌ऱिलै इऴैक्कुम्बोदु इदऩैत् तऩित्तऩि अवयवमागक् कण्डोमत्तऩै यॊऴिय: ऒरु अवयवियागक् काणप् पॆऱ्‌ऱिलोम्’ आदलाल् ऎङ्गळुडैय आसै तीरविल्लै’ अप्पडियिरुक्क इदऩै नी अऴित्तायागिल् ऎङ्गळुक्कुप् पॆरुत्त कुऱैयाम्’ इदु ऒरु अवयवियाऩ पिऩ्ऩर् इत्तै नाङ्गळ् नऩ्ऱागक् कण्डु मगिऴ्न्दु आसै तीरुम्बडि। नी सॆय्य वेणुमॆऩ्बदाम्। इप्पाडत्तिऱ्‌ काट्टिलुम् ‘:नाङ् गॊळुम्” ऎऩ्ऱ पाडमे पलवगैगळिऩुञ् जिऱक्कुमॆऩ्बदु कऱ्‌ऱुणर्न्द पॆरियोर्गळिऩ् कॊळ्गै। किडाय्-मुऩ्ऩिलै असैच्चॊल्। पालगऩ्। अऩ्ऱि, वाऩागऩॆऩ्ऱाय्, अऩैवरैयुङ् गात्तरुळ्बवऩ् ऎऩ्ऱु मुरैक्कलाम्।  
 ऎम्बावमे -“मत्पाबमेवात्र निमित्तमासीत्“ ऎऩ्ऱु परदाऴ्वाऩ् कदऱिऩाप्पोले कदऱुगिऱार्गळ्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*inRumuRRum mudhugunOva irundhu izhaiththa ichchiRRilai*  
+*nanRum kaNNuRa nOkki nAngaLum Arvam thannaith thaNi kidAy*  
+*anRu bAlaganAgi Alilai mEl thuyinRa em AdhiyAy*!  
+*enRum unRanakku engaL mEl irakkam ezhAdhadhu em pAvamE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*inRu muRRum* – throughout the day  
+*mudhugu nOva* – with the back hurting  
+*irundhu* – remaining like a stationary statue  
+*izhaiththa* – carried out painstakingly  
+*i* – this  
+*siRRilai* – toy-house \[made of sand\]  
+*nAngaLum* – we  
+*nanRu* – well  
+*kaN* – eyes  
+*uRa nOkki* – seeing such that they \[eyes\] reach the target  
+*Arvam thanai* – our eagerness  
+*thaNi kidAy* – you should fulfil \[our desire\]  
+*anRu* – during the time of great deluge  
+*bAlaganAgi* – as an infant  
+*Alilai mEl* – on a tender banyan leaf  
+*thuyinRa* – one who mercifully reclined  
+*em* – for us  
+*AdhiyAy* – Oh, the causative factor!  
+*unRanakku* – for you  
+*engal mEl* – in our matters  
+*enRum* – at any time  
+*irakkam ezhAdhadhu* – reason for not having sympathy  
+*em* – our  
+*pAvamE* – only ill-deeds
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Throughout the day, with our backs hurting, we had remained like a statue and painstakingly created these toy-houses. You should fulfil our desire of seeing these well, with our eyes. Oh, our causative factor who lay down on a tender banyan leaf, as an infant, at the time of the great deluge! The reason for your not having any sympathy towards us is only our ill-deeds.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**inRu muRRum** – Just as nammAzhwAr had said in thiruvAimozhi 10-3-1 “*oru pagal Ayiram UzhiyAlo*” (it appeared to the cowherd girls that the noon-time when kaNNan had gone out for grazing the cows was a great length of time), while they were building the toy houses only for a day, it appeared to extend to a thousand kalpams \[one kalpam is the equivalent of brahmA’s one day, which in terms of our earth-years will be 4.32 billion years\].
+
+**mudhugu nOva** – chAndhOgya upanishath 6-2-3 says “*thadhaikshatha bahusyAm prajAyEyEthi thaththEjo’Srutha*” (that supreme entity took a *sankalpam* (vow) ‘Let me multiply manifold’; it created radiance). The underlying meaning is: if we had created the toy houses just as you created the universe through your vow, we would have consoled ourselves saying “What effort did we take to create these? Let them get destroyed; it is alright”. However, since we laboured through the day with our physical forms, we cannot keep quiet when you destroy our toy houses.
+
+**mudhugu nOva** – if they tell him about the pain which they endured in their backs when building the toy houses, they thought that he will stop destroying their houses and instead, he will massage their backs. Instead of standing at a distance and kicking their sand houses, they thought that he will come close to them and stroke their backs gently, to relieve them of their pain. Initially, they were born as *abalai* (weak) girls. Further, on getting separated from emperumAn, they became wizened. Along with that, just as it has been mentioned in nAchchiyAr thirumozhi 13-3 “*nenjUduruva EvuNdu nilaiyum thaLarndhu*” (with the heart burnt fully and reaching a state of ruin), they have reached the stage of despair. Moreover, since they have been eating butter etc, due to their soft nature, they could not tolerate the hard work. Hence, they say *mudhugu nOva*.
+
+**irundhu** – these people are wandering aimlessly, due to separation from kaNNan. Keeping them in one place is similar to holding wind and keeping it in one place.
+
+**izhaiththa** – when their hearts have gone out to kaNNan, is it not a stupendous job that they could build toy houses!
+
+**ichchiRRilai** – did you see the beauty of these toy houses? Should you destroy them after seeing them? The wise people will not destroy such toy houses, once they see them. Hence, you, having great knowledge, will not destroy them.
+
+Considering that kaNNan is asking them “If I destroy these houses, how will you be affected?”, they say
+
+**nanRum kaNNuRa nOkki** – Are these houses not built painstakingly with our backs aching? They say that if you destroy them, we could not see them properly, with our eyes. When kaNNan asks them “How is it that when you were building them, you did not see them?” they respond, saying “When we were building them, we saw them only part by part. After building them fully, we have not seen them in full. You should shower your mercy such that we could see them”; kannan says “I have seen them fully and am happy. Is that not enough?” They reply, saying …
+
+**nAngaLum Arvam thannaith thaNikidAy** – Will you not fulfil our desire of looking at them once and satisfying our eagerness? kaNNan says “I am a small child. I do not have the knowledge which will tell me that helping others is the greatest benefit”. To this, they respond saying …
+
+**anRu bAlanAgi Alilai mEl thuyinRa em AdhiyAy** – They say that even when you were a child, it was your wont to indulge in activities which will increase our fear. When there was deluge, you reclined on a tender leaf, after swallowing all the worlds and carried out all the activities which you would do, lying in the cradle made by yaSOdhAp pirAtti. While there was a mother to protect you when you were in the cradle, there was none when you reclined on the banyan leaf. You created fear in us by that posture, when, if you had moved a bit, you would have got drowned in the deluge.
+
+**AdhiyAy** – You tried to destroy yourself, when you are the reason for our existence. *Adhi* – reason for existence. The opinion here is that when he was an infant, he had created fear in them; now, when he is a child, it is no surprise that he was trying to destroy their houses.
+
+**enRum ….. em pAvamE** – on that day, when you were reclining on the banyan leaf, you tried to destroy us by creating fear in us. Now, you are destroying our toy houses, like this. Thus, in our matters, you have always been without any compassion.
+
+**irakkam ezhAdhadhu em pAvamE** – it cannot be said that you lack in compassion when you have taken a vow to protect the entire world. It is because of our bad deeds that it \[your compassion\] is not active in our matter. This is similar to sIthAp pirAtti blaming herself in SrI rAmAyaNam sundhara kANdam SlOkam 38-48 “*mamaiva dhushkrutham kinchinmahadhasthi na samSaya*: \| *samarthAvapi thau yanmAm nAvEkshEth*E *paranthapau* ll” (From the way SrI rAma and lakshmaNa, who are intelligent and who are capable of hurting their enemies, are not bothered about me, there is no doubt that I have committed a huge sin)
+
+Next, we will consider the 3^(rd)  pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Second pAsuram. The cowherd girls \[ANdAL and her friends\] tell emperumAn “Do not destroy the sand houses which we have built with lot of effort”.
+
+*inRu muRRum mudhugu nOva irundhizhaiththa ichchiRRilai  
+nanRum kaNNuRa nOkki nAngoLum Arvam thannaith thaNigidAy  
+anRu pAlaganAgi Alilai mEl thuyinRa em AdhiyAy!  
+enRum un thanakku engaL mEl irakkam ezhAdhadhu em pAvamE*
+
+Fulfil our desire of enjoying the little house which we have built staying in the same place, without moving, with such lot of effort that our backs are aching. Oh one who lay down as an infant on a tender banyan leaf during deluge, and who became our causative factor! The reason for the absence of affection in you towards us all the time is our sins alone.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दूसरा पासुरम्। ग्वाल कन्याएँ \[आण्डाळ और उसकी सहेलियां\] भगवान से कहती हैं, “रेत के घरों को नष्ट मत करो जो हमने बहुत मेहनत से बनाए हैं”।
+
+***इन्ऱु मुटृम् मुदुगु नोव इरुन्दिऴैत्त इच्चिट्रिलै  
+नन्ऱुम् कण्णुऱ नोक्कि नाङ्गोळुम् आर्वम् तन्नैत् तणिगिडाय्  
+अन्ऱु बालनागि आलिलै मेल् तुयिन्ऱ एम् आदियाय्!  
+एन्ऱुम् उन्तनक्कु एङ्गळ् मेल् इरक्कम् एऴाददु एम् पावमे***
+
+हमने बिना हिले-डुले, एक ही जगह पर रहकर इतने परिश्रम से छोटा-सा घर बनाया है, उसके कारण हमारे कमर में दर्द हो रहा है। उसका आनंद लेने की इच्छा पूरी करें। वह जो प्रलय काल में एक कोमल बरगद के पत्ते पर शिशु का रूप धारण कर लेटा, वही हमारा कारण भूत है। हमारे पापों के कारण ही आप हमेशा हमारे प्रति निर्दयी हैं।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+इरण्डाम् पासुरम्। नाङ्गळ् मिगवुम् मुयऩ्ऱु कट्टियिरुक्कुम् सिऱ्ऱिल्गळैच् चिदैक्कादे ऎऩ्गिऱार्गळ्।
+
+*इऩ्ऱु मुऱ्ऱुम् मुदुगु नोव इरुन्दिऴैत्त इच्चिऱ्ऱिलै  
+नऩ्ऱुम् कण्णुऱ नोक्कि नाङ्गॊळुम् आर्वम् तऩ्ऩैत् तणिगिडाय्  
+अऩ्ऱु पालगऩागि आलिलै मेल् तुयिऩ्ऱ ऎम् आदियाय्!  
+ऎऩ्ऱुम् उऩ्दऩक्कु ऎङ्गळ् मेल् इरक्कम् ऎऴाददु ऎम् पावमे*
+
+इऩ्ऱु मुऴुवदुम् मुदुगु नोगुम्बडि ऒरे इडत्तिल् असैयामल् इरुन्दु मुयऩ्ऱु सॆय्द इन्दच् चिऱ्ऱिलै नाङ्गळ् नऩ्ऱागप् पार्त्तु अऩुबविक्कुम्बडि ऎङ्गळ् आसैयै निऱैवेऱ्ऱु। महा प्रळयम् वन्द कालत्तिले ऒरु सिऱु कुऴन्दैयागि ओर् आलन्दळिरिले सयऩित्तिरुन्दवऩाय् ऎङ्गळुक्कुक् कारणबूदऩाऩवऩे! उऩक्कु ऎङ्गळ् विषयत्तिल् ऎप्पॊऴुदुम् इरक्कम् इल्लामल् इरुप्पदऱ्कु ऎङ्गळ् पाबमे कारणमागुम्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**रॆंडव पाशुरमु- ** “मेमु ऎंतो श्रमिंचि कट्टिन ई इसुक गूळ्ळनि कॊल्लगॊट्टवद्दु” अनि गॊल्लपिल्ललु ऎंबॆरुमानुडि वद्द मॊर पॆट्टुकुंटुन्नारु.
+
+इन्ऱु मुऱ्ऱुं मुदुगु नोव इरुंदिळैत्त इच्चिऱ्ऱिलै  
+नन्ऱुं कण्णुऱ नोक्कि नांगॊळुम् आर्वं तन्नै त्तणिगिडाय्  
+अन्ऱु पालगनागि आलिलै मेल् तुयिन्ऱ ऎं आदियाय्!  
+ऎन्ऱुं उन् तनक्कु ऎंगळ् मेल् इरक्कं ऎळाददु ऎं पावमे
+
+मेमु मा नडुमुलु नॆप्पॆट्टेला श्रमिंचि निर्मिंचुकुन्न ई गूळ्ळनि कदिलिंचकुंडा, ऒके चोटने उंडि आस्वादिंचि मा कोरिकनु नॆरवेर्चुमु. प्रळय समयंलो पसिकंदु रूपमु दाल्चि लेत मर्रि आकुपै पडुन्डॆ ओ भगवानुडा! मा कारणभूतुडवु अयिन ओ भगवानुडा! सर्व वेळला नी पट्ल माकु भक्ति उंडक पोवडानिकि कारणं मा पापमुलु.
 </details>
 </details>
 </details>
@@ -1900,6 +2305,120 @@ Second interpretation: In the first two lines of each pASuram, seeing kaNNan and
 याऩै कोळ्विडुत्त वरलाऱु:- इन्दिरत्युम्नऩॆऩ्ऩुम् अरसऩ् मिक्क विष्णुबक्तियुडैयवऩाय् ऒरुनाळ् विष्णुबूजै सॆय्गैयिल् अगस्तिय महामुऩिवऩ् अवऩिडम् ऎऴुन्दरुळ, अप्पॊऴुदु अव्वरसऩ् तऩ् करुत्तु मुऴुवदैयुम् तिरुमालैप् पूसिप्पदिऱ्‌ सॆलुत्तियिरुन्ददऩाल् अव्विरुडियिऩ् वरवै अऱिन्दिडाऩाय् अवऩुक्कु उबसारमॊऩ्ऱुञ् जॆय्यादिरुक्क, अम्मुऩिवऩ्, तऩ्ऩै अरसऩ् अलट्चियञ् जॆय्दाऩॆऩ्ऱु माऱागक् करुदिक् कोबित्तु ‘नी याऩै पोलच् चॆरुक्कुऱ्‌ऱिरुन्ददऩाल् याऩैयागत् तोऩ्ऱिऩऩायिऩुम्, मुऩ् सॆय्द विष्णुबक्तियिऩ् महिमैयाल् अप्पॊऴुदुम् विडामल् नाळ् तोऱुम् आयिरन् दामरैत् तडागत्तिल् अर्च्चऩैक्कागप् पूबऱित्तऱ्‌कुप् पोय् इऱङ्गियबॊऴुदु, अङ्गे मुऩ्बु नीर् निलैयिल् निऩ्ऱुत् तवञ्जॆय्दु कॊण्डिरुन्द तेवलऩॆऩ्ऩुम् मुऩिवऩदु कालैप् पऱ्‌ऱियिऴुत्तु अदऩाऱ्‌ कोबङ्गॊण्ड अवऩदु साबत्ताऱ्‌ पॆरिय मुदलैयाय्क् किडन्द हूहू ऎऩ्ऩुङ् गन्दरुवऩ् अव्याऩैयिऩ् कालैक् कौविक्कॊळ्ळ अदऩैक् विडुवित्तुक्कॊळ्ळ मुडियामल् कजेन्दिरऩ् ‘आदिमूलमे!’ ऎऩ्ऱु कूवियऴैक्क, उडऩे तिरुमाल् करुडऩ् मीदेऱि अङ्गु ऎऴुन्दरुळित् तऩदु सक्करायुदत्तैप् पिरयोगित्तु मुदलैयैत् तुणित्तु याऩैयै अदऩ् वायिऩिऩ्ऱु विडुवित्तु इऱुदियिल् अदऱ्‌कु मुत्तियै अरुळिऩऩ् ऎऩ्बदाम्। मदयाऩै=याऩैक्कु मदमुडैमै सादि पियल्बु। कोळ् --मुदऩिलै तिरिन्द तॊऴिऱ्‌पॆयर्। सिरमम् - च्रमम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*guNdu nIr uRai kOLaree*! *madhayAnai kOL viduththAy*! *unnaik*  
+*kaNdu mAluRuvOngaLaik kadaikkaNgaLAl ittu vAdhiyEl*  
+*vaNdal nuNmaNal theLLiyAm vaLaikkaigaLAl siramappattOm*  
+*theNdiraik kadal paLLiyAy*! *engaL siRRil vandhu sidhaiyELE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*guNdu* – being very deep  
+*nIr* – in the ocean of deluge  
+*uRai* – one who is reclining  
+*kOL* – having strength  
+*ari* – like a lion!  
+*madham* – being in exultation  
+*yAnai* – for gajEndhrAzhwAn  
+*kOL* – distress  
+*viduththAy* – Oh, one who removed!  
+*unnai* – you (who removed the sufferings of your followers)  
+*kaNdu* – seeing  
+*mAl uRuvOngaLai* – we, who desire  
+*kadaikkaNgaLAl ittu* – looking at us from the corners of your eye  
+*vAdhiyEl* – you should mercifully not hurt us  
+*yAm* – we  
+*vaNdal* – present in the alluvial soil \[at the mouth of a river\]  
+*nuN* – fine  
+*maNal* – sand  
+*theLLi* – sieving  
+*vaLai* – wearing bangles  
+*kaigaLAl* – with hands  
+*siramappattOm* – we faced hardship  
+*theN* – clear  
+*thirai* – having waves  
+*kadal* – the milky ocean  
+*paLLiyAy* – Oh, one who has as your mattress!  
+*engaL siRRil vandhu sidhaiyElE* – do not destroy our toy-houses
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is like a powerful lion and who is reclining in the ocean of deluge! Oh, one who removed the distress which the exulting gajEndhrAzhwAn had! You should stop glancing at us, who are desirous of you, and remove our distress. We have filtered fine sand from the river sediments with our hands, facing hardship \[in order to build these houses\]. You should not destroy our houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**guNdu nIruRai kOLaree** – Oh, one who is like a mighty, unconquerable lion, reclining on the unfathomable ocean of deluge in order to create this world and to protect the created subjects so that no harm comes their way from enemies! As an example for protecting all the followers who had been created, the narrative of gajEndhrAzhwAn is cited further…
+
+**madha yAnai kOL viduththAy** – Oh, one who removed his distress, looking at only the fact that gajEndhrAzhwAn took refuge under you, and not considering other matters such as his being an animal or being in exult! They further tell him that just as he removed the distress which came gajEndhrAzhwAn’s way from a crocodile, he should remove the distress which came their way from him.
+
+**unnaikkaNdu mAL uRuvOngaLai** – while you are removing the distress of everyone, should you not remove our distress, when we are infatuated, after seeing you? You remove the distress of your creations which do not even have the desire to see you and protect them. However, you are giving us distress when we are infatuated with you, after seeing you. How is this apt? After they said “*unnaikkaNdu mAluRuvOngaLai*” revealing their affection which they have for him, he too glanced at them, manifesting his affection for them. They say further “Instead of glancing at us this way and torturing us, you look at us fully and destroy us”
+
+**kadaikkaNgaLAl ittu vAdhiyEl** – the opinion here is that instead of looking at mischievously through the corner of your eyes, it is better to look at us fully, and drown us in the flood of your eyes, destroying us. When kaNNan asks them “What ill befell you that you are speaking like this?”
+
+**vaNdal …. siramappattOm** – look at the hardships that we went through. We went to places having alluvial soil, selected the finest of sand there, sieved them with our hands, and suffered a lot, in the process.
+
+**vaLaikkaigaLAl** – we were already *abalais* (girls without any strength). After separating from you, we became weaker still and did not have even the strength to wear bangles in our hands. Still, since these bangles were touched by you \[at an earlier point of time\], not having the mind to remove them, we went through all the distress, with the bangles. Even after they said all this, he was focussed on destroying their toy houses. Looking at that, they say further ….
+
+**theNdirai ….. sidhaiyElE** – Wasn’t the purpose of your reclining in milky ocean to protect the toy house which you created \[entire leelA vibhUthi, the materialistic realm\]? When such is the case, is it proper to destroy our toy houses? Just as it has been said in thaiththirIya upanishath Anandhavalli 1-2 “*vAyOr agni: agnEr Apa*:” (from wind came fire and from fire, water…), your toy house has wind, fire etc. However, our toy houses do not have them, but have been created with fine, alluvial soil. Aren’t they fit to be accepted and not destroyed? Instead of destroying our toy houses, it would be better for you to go to milky ocean and protect your toy-house, this world. They say that instead of ensuring that that shore is not destroyed or that it is shored up should it get damaged, do not engage in destroying our toy houses.
+
+Next, we will consider the 4^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Third pAsuram. They tell him to stop destroying their little houses and torturing them through his glance.
+
+*guNdunIr uRai kOLarI! madha yAnai kOL viduththAy unnaik  
+kaNdu mAl uRuvOngaLaik kadaik kaNgaLittu vAdhiyEl  
+vandal nuNmaNal theLLi yAm vaLaik kaigaLAl siramappattOm  
+theNdhiraik kadal paLLiyAy!  engaL siRRil vandhu sidhaiyElE*
+
+Oh one who is lying in the deep ocean of deluge like a powerful lion! Oh one who removed the sorrow which befell gajEndhrAzhwAn (the elephant)! Don’t torture us, who are desirous of you after seeing you, with your glance. We have built these little houses with lot of effort from sieved alluvial soil with our hands, wearing bangles. Oh one who is having the milky ocean with its clear waves as the divine mattress! Do not come here and destroy our little sand houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+तीसरा पासुरम्। वे उससे कहती हैं कि वह उनके छोटे-छोटे घरों को नष्ट करना और उन्हें उचटती दृष्टि से देखना बन्द करें।
+
+***कुण्डुनीर् उऱैकोळरी! मदयानै कोळ् विडुत्तय् उन्नैक्  
+कण्डु मालुऱुवोङ्गळैक् कडैक् कण्गळलिट्टु वादियेल्  
+वण्डल् नुण्मणल् तेळ्ळियाम् वळैक् कैगळाल् सिरमप्पट्टोम्  
+तेण्दिरैक् कडल् पळ्ळियाय्! एङ्गळ् चिट्रिल् वन्दु चिदैयेले***
+
+महाप्रलय के गहरे सागर में शक्तिशाली सिंह के समान लेटे हुए, हे प्रभु! आप ही हैं जिसने गजेन्द्राऴ्वान के दुःख को दूर किया! अपनी नज़रों से हमें मत सताओ, हम जो आपको देखने के पश्चात आपको ही चाहने लगी हैं। चूड़ियोंवाली हाथों से हमने छनी हुई जलोढ़ मिट्टी से इन छोटे-छोटे घरों को बड़ी मेहनत से बनाए हैं। स्पष्ट लेहरों के क्षीरसागर को अपनी दिव्य गद्दे के रूप में धारण करनेवाले, हमारे यह रेत की घरों को नष्ट न करें।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+मूऩ्ऱाम् पासुरम्। सिऱ्ऱिल् सिदैप्पदैयुम् कडैक्कण्गळाल् ऎङ्गळै नलिवदैयुम् निऱुत्तवेण्डुम् ऎऩ्गिऱार्गळ्।
+
+*कुण्डुनीर् उऱै कोळरी! मद याऩै कोळ् विडुत्ताय् उऩ्ऩैक्  
+कण्डु मालुऱुवोङ्गळैक् कडैक् कण्गळालिट्टु वादियेल्  
+वण्डल् नुण्मणल् तॆळ्ळि याम् वळैक् कैगळाल् सिरमप्पट्टोम्  
+तॆण्दिरैक् कडल् पळ्ळियाय्! ऎङ्गळ् सिऱ्ऱिल् * *वन्दु सिदैयेले*
+
+आऴमाऩ प्रळय नीर्क् कडलिले सयऩित्तिरुक्कुम् पलम् मिगुन्द सिङ्गत्तैप् पोऩ्ऱवऩे! मदम्गॊण्ड कजेन्द्राऴ्वाऩुक्कु वन्द तुऩ्बत्तैप् पोक्कियवऩे! उऩ्ऩैक् कण्डु आसैप्पडुम् ऎङ्गळै उऩ्ऩुडैय कडैक्कण्गळाल् पार्त्तुत् तुऩ्बुऱुत्तादे। नाङ्गळ् वण्डलिल् उळ्ळ सिऱिय मणलैत् तॆळित्तु वळैयल्गळणिन्द कैगळाल् कष्टप्पट्टु इन्द सिऱ्ऱिल्गळैक् कट्टियुळ्ळोम्। तॆळिन्द अलैगळैयुडैय तिरुप्पाऱ्कडलैप् पडुक्कैयागक् कॊण्डवऩे! ऎङ्गळ् सिऱ्ऱिल्गळै वन्दु अऴिक्कादे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**मूडव पाशुरमु- ** अतडि चूपुलतो वारिनि, वाळ्ळ चिन्नि चिन्नि इळ्लनु कॊल्लगॊट्टि हिंसिंचडं आपमनि वाळ्ळु चॆबुतुन्नारु.
+
+गुण्डुनीर् उऱै कोळरी! मद यानै कोळ् विडुत्ताय् उन्नै  
+क्कंडु माल् उऱुवोंगळै क्कडै क्कण्गळिट्टु वादियेल्!  
+वंडल् नुण्मणल् तॆळ्ळि याम् वळै क्कैगळाल् शिरमप्पट्टों  
+तॆण्दिरै क्कडल् पळ्ळियाय्! ऎंगळ् शिऱ्ऱिल् वंदु शिदैयेले
+
+महा शक्तिवंतमैन सिंहं वलॆ लोतैन महा प्रळय सागरमुलो शयनिंचि उन्नवाडा! गजेंद्रुडि (एनुगु) दुःख निवारण चेसिन वाडा! निन्नु चूसिन तर्वात निन्नु कोरुतुन्न मम्मल्नि बाधिंचवद्दु. मेमु ई चिन्नि इळ्लनु गाजुलु धरिंचिन चेतुलतो ऎंतो श्रमिंचि ऒंड्रु मट्टितो निर्मिंचामु. क्षीरसागर तरंगालु नी दिव्य शय्यगा उन्न ओ भगवानुडा! इटुवैपु वच्चि मा ई चिन्न इसुक इळ्लनु नाशनं चेयवद्दु.
+</details>
+</details>
 </details>
 ## ०४ पॆय्युमामुहिल् पोल्
 
@@ -2582,6 +3101,110 @@ SrImate SrI ra’ngarAmAnuja mahAdesikAya nama:
 पिराऩे! नी ऎङ्गळ् तिऱत्तिल् ‘अडियेऩ्, कुडियेऩ्’ ऎऩ्ऱाऱ्‌पोले सॊल्लुम् अदिविनय वार्त्तैगळुम् कळ्ळक्कुऴैच्चल्गळुम् ऎङ्गळै मिगवुम् मयक्कुगिऩ्ऱऩवे; इदऱ्‌कॆल्लाम् अडि उऩ् तिरुमुगमण्डलमिऱे; इप्पडिप्पट्ट मयक्कत्तै उण्डुबण्णुगैक्कु उऩ्मुगम् अम्माऩ् पॊडियो? ऎऩ्गिऱार्गळ् मुऩ्ऩडिगळाल्। मायमन्दिरम्- मन्द्र मुऱै उणर्न्दवर्गळ् ऒरु पॊडियै मन्दिरित्तु ऒरुवऩ् मेल् तूविऩाल् अप्पॊडि अवऩै मयक्किविडुदल् पोल, कण्णबिराऩदु तिरुमुगम् इवर्गळै मयक्किविट्टदॆऩ्ग।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*peyyu mAmugil pOl vaNNA*! *unRan pEchchum seygaiyum engaLai*  
+*maiyalERRi mayakkavum un mugam mAyamandhirandhAn kolO*  
+*noyyar piLLaigaL enbadhaRku unnai nOva nAngaL uraikkilOm*  
+*seyya thAmaraik kaNNinAy*! *engaL siRRil vandhu sidhaiyElE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*peyyum* – raining  
+*mA* – dark  
+*mugil pOl* – like clouds  
+*vaNNA* – Oh, one who has a divine complexion!  
+*unRan* – your  
+*pEchchum* – lowly words  
+*seygaiyum* – lowly deeds  
+*engaLai* – us, girls who are weak  
+*maiyalERRi* – making us infatuated \[with you\]  
+*mayakka* – to blunt our knowledge  
+*un mugam* – your face  
+*mAya mandhiram thAn kolO* – is it a magical powder?  
+*seyya thAmarai* – like a reddish lotus flower  
+*kaNNinAy* – Oh, one who has divine eyes!  
+*noyyar* – they are lowly people  
+*piLLaigal*– they are like children  
+*enbadhaRku* – fearing that others will say of us  
+*nAngaL* – we  
+*unnai nOva* – to make you feel sad  
+*uraikkilOm* – we are not saying  
+*engaL siRRil vandhu sidhaiyElE **–*** do not come here and destroy our toy-houses
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who has the complexion of dark clouds which are pouring rain! Through your lowly speech and actions, you are making us, who are weak, to become infatuated with you. Is your face similar to a magic powder \[which when applied on people, will make them become stupefied\]? We are not saying anything to you, out of fear that others will call us as lowly people. Oh, one who has divine eyes like a reddish lotus flower! Do not come here and destroy our toy-houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**peyyu mA mugil pOl vaNNa** – the way you have donned divine ornaments on your dark divine form, which is invigorating, and wandering in front of young girls, is like a dark cloud, which is pouring rain, which is also accompanied with lightning and carrying the bow of indhran \[the lord of celestial entities\]. kaNNan, after hearing from then that they have lost out to his divine form, started saying words like “*adiyEn, kudiyEn*” \[these words imply that he is lowering himself in their presence to the level of a servitor to them\], and biting his fingers \[indicating that he is feeling shy\]. Getting involved with those words and actions, becoming infatuated with him, they further tell him ….
+
+**unRan pEchchum …… mAyamandhiram thAn kolO** – your words and deeds, which indicate lowliness, blunt our intelligence. Is your face, the reason for this, an *ammAn podi* (in those days, those who kidnap children, would smear a powder on the child, who they are intending to kidnap. The child will follow the kidnapper, saying *mAmA, mAmA* (Oh uncle!) This powder is termed as *ammAn podi*)? kaNNan says “Let it be any powder. What will you people, caught in that, do?” Through the third line of the pAsuram they say “Why are we unable to say anything? We could say something by which we would be able to erase all the bad deeds done by you to us and make you such that you cannot show yourself in public after that. For a reason, we are not saying anything”. What is that reason?
+
+**noyyar piLLaigaL enbadhaRku** – people of the town, who are not aware of the mischiefs that kaNNan is making towards them, will say “kaNNan is a child. Since he is unable to sustain himself without playing with them, he has entered amidst them. What damage will come their way if they say ‘Let him come’. They are telling him ‘Do not enter’. They are indeed mean; they are like children”, shifting the blame on these girls.
+
+**nOva uraikkilOm** – If we say a word, it will be enough. You cannot come out freely, at all. Due to the reason stated earlier, we are not saying it. While their affection towards him is the real reason for their not revealing anything, they say this merely to frighten him. Since kaNNan knows the real reason, he looks at them lovingly and starts to destroy their toy-houses. Looking at that, they say further …
+
+**seyya thAmaraik kaNNinAy engaL siRRil vandhu sidhaiyElE** – through your divine eyes, do not negate the firmness with which we are building the toy-houses for the sake of *kAman*. Do not destroy our houses, with your feet.
+
+Next, we will consider the 5^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fourth pAsuram. They tell him not to destroy their sand houses by bewildering them with his face which acts as a magical hymn.
+
+*peyyumA mugil pOl vaNNA! undhan pEchchum seygaiyum engaLai  
+maiyal ERRi mayakka un mugam mAya mandhiram thAn kolO?  
+noyyar piLLaigaL enbadhaRku unnai nOva nAngaL uraikkilOm  
+seyya thAmaraik kaNNinAy! engaL siRRil vandhu sidhaiyElE*
+
+Oh one who has the divine complexion of a dark cloud which is pouring rain! Is your divine face like a magical powder which bewilders and perplexes us through your lowly words and activities? Oh one who has reddish lotus like divine eyes! Fearing that you will say “These are lowly, little girls” we are not saying anything about you and making you to feel sad. Do not come and destroy our little sand houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+चौथा पासुरम। वे कहती हैं कि अपने चेहरे के जादू से हमें मोहित करके हमारी रेत के घरों को नष्ट न करें।
+
+***पेय्युमा मुगिल् पोल् वण्णा! उन्तन् पेच्चुम् चेय्गयुम् एङ्गळै  
+मैयल् एट्रि मयक्क उन् मुगम् माय मन्दिरम् तान् कोलो?  
+नोय्यर् पिळ्ळैगळ् एन्बदऱ्कु उन्नै नोव नाङ्गळ् उरैक्किलोम्  
+सेय्य तामरैक् कण्णिनाय्! एङ्गळ् चिट्रिल् वन्दु चिदैयेले***
+
+हे वर्षाव करने वाले काले बादल के समान रंग वाले! क्या आपका दिव्य चेहरा एक जादुई पूड़ी की तरह है, जो आपके नीच शब्दों और गतिविधियों के माध्यम से हमें भ्रमित कर दे? हे लाल कमल के समान दिव्य नेत्र वाले! इस डर से कि आप कहेंगे, “ये नीच, छोटी लड़कियाँ हैं”, हम आपके बारे में कुछ नहीं कह रही हैं और आपको दुःखी भी नहीं करना चाहती हैं। आकर हमारे छोटे रेत के घरों को नष्ट न करो।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+नाऩ्गाम् पासुरम्। उऩ् मुगम् ऎऩ्ऩुम् माय मन्द्रत्तै वैत्तु ऎङ्गळै मयक्कि ऎङ्गळ् सिऱ्ऱिलै अऴिक्कादे ऎऩ्गिऱार्गळ्।
+
+*पॆय्युमा मुगिल् पोल् वण्णा! उऩ्दऩ् पेच्चुम् सॆय्गैयुम् ऎङ्गळै  
+मैयल् एऱ्ऱि * *मयक्क उऩ् मुगम् माय मन्दिरम् ताऩ् कॊलो?  
+नॊय्यर् पिळ्ळैगळ् ऎऩ्बदऱ्कु उऩ्ऩै नोव नाङ्गळ् उरैक्किलोम्  
+सॆय्य तामरैक् कण्णिऩाय्! ऎङ्गळ् सिऱ्ऱिल् वन्दु सिदैयेले*
+
+मऴैयागप् पॆय्दु कॊण्डिरुक्कुम् करिय मेगम् पोऩ्ऱ तिरुनिऱत्तै उडैयवऩे! उऩ् ताऴ्न्द पेच्चुक्कळुम् सॆयल्गळुम् ऎङ्गळै पिच्चेऱ्ऱिक् कलङ्गच्चॆय्वदऱ्कु उऩ्ऩुडैय तिरुमुगम् सॊक्कुप्पॊडियो? सॆन्दामरै मलर् पोऩ्ऱ तिरुक्कण्गळै उडैयवऩे! “इवर्गळ् ताऴ्न्दवर्गळ्, इळम् पिळ्ळैगळ्” ऎऩ्ऱु पिऱर् सॊल्लुवदऱ्कु पयन्दु, नी वरुन्दुम्बडि नाङ्गळ् वार्त्तै सॊल्लामल् इरुक्किऱोम्। ऎङ्गळ् सिऱ्ऱिल्गळै वन्दु अऴिक्कादे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**नालुगव पाशुरमु- **मंत्र जालमु वलॆ मंत्र मुग्दुलनु चेसे अतडि मुखंतो वाळ्ळनु येमार्चि वारि इसुक इळ्लनु नाशनं चेयवद्दनि वारु अतडिनि वेडुकुंटुन्नारु.
+
+पॆय्युमा मुगिल् पोल् वण्णा! उंदन् पेच्चुं शॆय्गैयुं ऎंगळै  
+मैयल् एऱ्ऱि मयक्क उन् मुगं माय मंदिरं तान् कॊलो?  
+नॊय्यर् पिळ्ळैगळ् ऎन्बदऱ्कु उन्नै नोव नांगळ् उरैक्किलों  
+शॆय्य तामरै क्कण्णिनाय्! ऎंगळ् शिऱ्ऱिल् वंदु शिदैयेले
+
+वर्षान्नि कुरिपिंचे मेघ वर्णमुतो उन्न ओ भगवानुडा! नी लीललतो मम्मुलनु मैमरपिंचि मुग्दुलनु चेसे नी दिव्य मुखमु ऎदैना माय मंदु लांटिदा? ऎर्रटि तामर कलुवललांटि दिव्य नेत्रमुलु कलवाडा! “वीळ्ळु तक्कुवैन वाळ्ळु” अनि नीवु अंटावेमोननि भयंतो निन्नु बाध पॆट्टकूडदनि मेमु निन्नु एमी अनडं लेदु. मा ई चिन्नि गूळ्ळनु पडगॊट्टि चॆल्लाचॆदरु चेयवद्दु.
+</details>
+</details>
 </details>
 ## ०५ वॆळ्ळैनुण् मणऱ्
 
@@ -2728,6 +3351,110 @@ On the other hand, You who are mAdhavan and keSavan - the Lord of rudra and brah
 “वीदिवाय्”=वाय्-एऴऩुरुबु। अऴित्ति-मुऩ्ऩिलै यॊरुमै विऩैमुऱ्‌ऱु। “उरुगिल्लाल्” ऎऩ्ऱुम् ओदुवर्। उरोडम्-रॊषम्। (रु)
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*veLLai nuNmaNaR koNdu siRRil vichiththirappada vIdhivAyth*  
+*theLLi nAngaL izhaiththa kOlamazhiththiyAgilum unRanmEl*  
+*uLLam Odi urugalallAl urOdam onRum ilOm kaNdAy*  
+*kaLLa mAdhavA*! *kEsavA! nin mugaththana kaNgaL allavE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kaLLam* – having mischievous deeds  
+*mAdhavA* – Oh, kaNNapirAnE (krishNa)  
+*kEsavA* – Oh kEsavanE!  
+(We)  
+*veLLai nuN maNal koNdu* – with whitish, fine sand  
+*vIdhi vAy* – in the street  
+*vichiththirappada* – (for all to see and) get amazed  
+*theLLi izhaiththa* – constructed, by strewing \[the sand particles\]  
+*siRRil* – toy houses  
+*kOlam* – pattern  
+*azhiththi Agilum* – even if you destroy  
+(because of that)  
+*uLLam* – (our) hearts  
+*Odi* – breaking out  
+*urugal allAl* – apart from melting  
+*un than mEl* – on you  
+*urOdam onRum illai* – we do not have even an iota of anger  
+*un mugaththana* – present in your face  
+*kaNgaL allavE* – aren’t they eyes?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh kaNNA, oh mAdhavA, one who indulges in mischievous deeds! We have constructed toy-houses with the help of white, fine sand, (making everyone who looks at it) to be amazed. Even if you destroy these houses, our hearts will only break and melt; we will not become angry with you. Aren’t they eyes which are present in your face?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**veLLai nuNmaNaR koNdu theLLi** – Being as white as a well spread-out moon light, using fine sand and strewing them. If there are small pebbles \[in the sand\], they may hurt his feet and *kAman* will get angry and leave since he has lowly qualities only. Hence, they are selecting find sand and constructing toy-houses.
+
+**vIdhivAy nAngaL izhaiththa kOlam azhiththiyAgilum** – even if you destroy the beautiful patterns of toy-houses which we have created, in the street.
+
+**vichiththirappada kOlam** – They are telling him – did you see its beauty? If anyone sees it, he / she cannot destroy it. You destroy it, after seeing it.
+
+**azhiththiyAgilum** – the opinion is that if he sees it, even he, who is hard-hearted, will not destroy it. When kaNNan asks them “If I destroy, what will you do?”, they respond …..
+
+**unRanmEl ….. kaNdAy** – even if you destroy our houses, we will think “How beautiful is the way in which he is destroying the houses! we will lose our heart to you and melt. We will not get angry with you”. Is it that they really do not have any anger? Though they say these words for the sake of saying them, they are angry inside, looking at the way that he is torturing them. Similarly, even though kaNNan knows that they are indeed hurt inside and that they are saying these words outwardly, he is intent on destroying their houses. However, ensuring that his intent is not seen by them, he, with the pride of being the consort of SrI mahAlakshmi, keeps wandering here and there, as if he is looking for something else, adjusting his locks etc. Knowing all these, they say further …
+
+**kaLLa mAdhavA …. kaNgaL allavE** – Oh, the wicked person! Aren’t you destroying our houses after seeing them? Aren’t they eyes, which you have on your face? While you are together with SrI mahAlakshmi, who is a *purushakAra bhUthai* (one who recommends jIvAthmAs to emperumAn) we thought that it would help us in attaining our benefit; but it appears that you have become too proud because of that. We thought that your being with beautiful hair etc is for our enjoyment; but that itself has become the cause for your looking after them only, and proving that you are engaged with other things \[instead of caring for your followers\]. We thought that the divine eyes on your face are an aid for you to demonstrate your compassion towards us. However, they appear to be defective \[like night-blindness\] or like dots on the feathers of a peacock \[serving no purpose to your followers\]. They go with the name of eyes, entrapping people the moment they see those eyes. Thus, they say that everything is deceptive. Isn’t she herself going to say in nAchchiyAr thirumozhi 14-4 “*kaN ennum nedum kayiRu*” (eye which is actually a lasso to imprison others)?
+
+Next, we will consider the 6^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Fifth pAsuram. They ask him whether he is not seeing that they are not getting angry with whatever he was doing.
+
+*veLLai nuNmaNal koNdu siRRil vichiththirappada vIdhi vAyth  
+theLLi nAngaL izhaiththa kOlam azhiththiyAgilum undhan mEl  
+ullAm Odi urugal allAl urOdam onRumilOm kaNdAy  
+kaLLa mAdhavA! kEsavA! un mugaththana kangaL allavE*
+
+Oh mAdhava who has deceptive activites! Oh kESava! We have built these sieved, beautiful, small houses with fine, white sand in the street, such that everyone is amazed. Even if you destroy them only our hearts will break and melt, but we will not get even a little bit angry with you. Don’t you have eyes on your divine face? You can see for yourself, with those eyes.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+पाँचवां पासुरम। वे उससे पूछती हैं कि क्या वह नहीं देख सकता कि वह जो कुछ भी कर रहा है उससे वे क्रोधित नहीं हो रही हैं।
+
+***वेळ्ळै नुण्मणल् कोण्डु चिट्रिल् विचित्तिरप्पड वीदि वाय्त्  
+तेळ्ळि नाङ्गळ् इऴैत्त कोलम् अऴित्तियागिलुम् उन्तन् मेल्  
+उळ्ळम् ओडि उरुगल् अल्लाल् उरोडम् ओन्ऱुमिलोम् कण्डाय्  
+कळ्ळ माधवा! केसवा! उन् मुगत्तन कण्गळ् अल्लवे***
+
+हे कपटपूर्ण कर्तृत्व करने वालेमाधव! हे केशव! हमने मार्ग पर ये सुंदर, छोटे-छोटे घर सफेद बालू से ऐसे बनाए हैं कि सभी आश्चर्यचकित हो ग‌ए। भले ही आप उन्हें नष्ट कर दें, केवल हमारे दिल टूटेंगे और पिघलेंगे, लेकिन हम आपसे रत्ती भर भी क्रोधित नहीं होंगी। क्या आपके दिव्य मुख पर आँखें नहीं हैं? आप स्वयं देख सकते हैं, उन आँखों से।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऐन्दाम् पासुरम्। नी ऎऩ्ऩ सॆय्दालुम् नाङ्गळ् कोबप्पडामल् इरुप्पदु उऩ् कण्गळुक्कुत् तॆरियविल्लैया ऎऩ्गिऱार्गळ्।
+
+*वॆळ्ळै नुण्मणल् कॊण्डु सिऱ्ऱिल् विसित्तिरप्पड वीदि वाय्त्  
+तॆळ्ळि नाङ्गळ् इऴैत्त कोलम् अऴित्तियागिलुम् उऩ्दऩ् मेल्  
+उळ्ळम् ओडि उरुगल् अल्लाल् उरोडम् ऒऩ्ऱुमिलोम् कण्डाय्  
+कळ्ळ मादवा! केसवा! उऩ् मुगत्तऩ कण्गळ् अल्लवे*
+
+कबडच् चॆयल्गळैयुडैय मादवा! केसवा! वॆळुत्तुच् चिऱुत्तिरुक्कुम् मणल्गळैक् कॊण्डु नाङ्गळ् तॆरुविले ऎल्लोरुम् आच्चर्यप्पडुम्बडि तॆळित्तु इऴैत्त अऴगिय सिऱ्ऱिल्गळै नी अऴित्तायागिलुम्, ऎङ्गळ् नॆञ्जु उडैन्दु उरुगुमे तविर, उऩ् मेल् सिऱिदुम् कोबप्पडमाट्टोम्। उऩ् तिरुमुगत्तिल् इरुप्पदु कण्गळ्दाऩे? अवऱ्ऱैक् कॊण्डु नीये पार्क्कलामे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऐदव पाशुरमु- **अतडु चेसे कॊंटॆ वेशालनु चूसि तमकि कोपं वस्तुंदनि गमनिंचडं लेदा, अनि वारु अतडिनि प्रश्निस्तुन्नारु.
+
+वॆळ्ळै नुण्मणल् कॊंडु शिऱ्ऱिल् विचित्तिरप्पड वीदि वाय्  
+तॆळ्ळि नांगळ् इळैत्त कोलं अळित्तियागिलुं उंदन् मेल्  
+उल्लां ओडि उरुगल् अल्लाल् उरोडं ऒन्ऱुमिलों कंडाय्  
+कळ्ळ मादवा! केशवा! उन् मुगत्तन कण्गळ् अल्लवे
+
+माय लीललु चेसे ओ माधवा! ओ केशवा! वीधिलो अंदरू आश्चर्यपोयेला जल्लिंचिन चक्कटि तॆल्ल इसुकतो अंदमैन ई चिन्नि गूळ्ळनि कट्टामु. नीवु वीटिनि कूल्चेसिना मा मनसुलु मात्रमे विरिगि करिगिपोतायि, कानी मीपै माकु कॊंचॆं कूडा कोपं रादु. नी आ दिव्य मुखंलो कळ्ळु लेवा? आ कळ्ळतो नीवे चूडु.
+</details>
+</details>
 </details>
 ## ०६ मुऱ्ऱिलाद पिळ्ळैहळोम्
 
@@ -2857,6 +3584,106 @@ ciRRil mEliTTik koNDu - Using the ciRRil (or destroying it) as a vyAjam or excus
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 ‘कण्णबिराऩ् इऩ्ऩदु सॆय्दाऩ्’ ऎऩ्ऱु पिऱर्क्कुच् चॊल्लमुडियादबडि अवऩ् सिल कुऱुम्बुगळैच् चॆय्य, अदु कण्ड आय्च्चिगळ्, ‘अप्पा! नॆञ्जिल् निऩैत्तबडि सिल सॆय्युम् अव्वळवेयो वेण्डुवदु? ऎङ्गळ् परुवत्तैच् चिऱिदु आरायवेण्डावो? (“मुल्लैयेब मुऴुमुऱ्‌ऱुम् पोन्दिल” ऎऩ्ऱबडि) कॊङ्गै इऩ्ऩुङ् गुविन्दॆऴुन्दिलाद ऎङ्गळ् तिऱत्तु नी सॆय्युम् कुऱुम्बुगळुक्कु नाङ्गळ् करुत्तु अऱियुम्बडि कुरुगुलवासम् पण्णि ऒऩ्ऱुङ्गऱ्‌ऱिलोम्’ नीयो ऒरु पॆण्बॆण्डाट्टिक्काग वाऩरप्पडै तिरट्टिक् कडलिल् अणैगट्टि अरक्कर् कुलङ्गळै वेरऱ वॊऴित्त महावीरऩायिरानिऩ्ऱाय्’ अबलैगळाऩ नाङ्गळ् उऩ्ऩुडैय पलत्तिऱ्‌कु ईडुगॊडुक्कवल्लोमल्लोम्’ आगैयाल्, पिराऩे! ऎम्मै नी नलियादे कडक्कप्पोगवेणु मॆऩ्गिऱार्गळ्। वादियेल्-पादियेल्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*muRRilAdha piLLaigaLOm mulai pOndhilAdhOmai nAdoRum*  
+*siRRil mElittukkoNdu nI siRidhu uNdu thiNNena nAm adhu*  
+*kaRRilOm kadalai adaiththu arakkar kulangaLai muRRavum*  
+*seRRu ilangaiyaip pUsal Akkiya sEvagA*! *emmai vAdhiyEl*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kadalai adaiththu* – building a bridge  
+*arakkar kulangaLai muRRavum* – the entire clans of demons  
+*seRRu* – destroying  
+*ilangayai* – lankA  
+*pUsal Akkiya* – making into a battlefield  
+*sEvagA* – Oh, one who is valorous!  
+*muRRilAdha piLLaigaLOm* – we are immature children  
+*mulai pOndhilAdhOmai* – our bosoms have not risen yet  
+*nAl thoRum* – every day  
+*siRRil mEl ittuk koNdu* – keeping the act of destroying our toy-houses as a reason  
+*nI siRidhu uNdu* – there is a meaning for the activities which you are indulging in  
+*adhu thiNNena nAm kaRRilOm* – we have not learnt that well  
+*emmai vAdhiyEl* – do not torment us
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who is valorous, building a bridge across the ocean to destroy the clans of demons in lankA, making that country into a battlefield! We are immature children; our bosoms have not yet risen. Every day, you are indulging in the act of destroying our houses; however, there is a meaning to your activities, which we have not learnt that well. Do not torment us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**muRRilAdha piLLaigaLOm** – kaNNan started indulging in certain activities, which they \[the girls in thiruvAyppAdi\] cannot reveal to others. When you indulge in certain activities should you not think “Are they apt for these activities?” We are not of that age when we could comprehend your thoughts. We are at an immature stage, now.
+
+**mulai pOndhilAdhOmai**­ – even though we do not have knowledge and the apt age, if our bosoms had risen, you could have indulged in these activities in order to enjoy them. We are not appropriate for that too.
+
+**nAdoRum** – it is not that you are indulging in these deeds on one occasion, by mistake. Aren’t you doing this every day?
+
+**siRRil ….. siRidhuNdu** – there is an inner meaning for the activity that you are indulging in, in the name of destroying our houses.
+
+**thiNNena nAm adhu kaRRilOm** – we have not learnt that activity well. We have not learnt the art of love that you have learnt. We have not learnt this in *gurukulavAsam* \[staying with a teacher at his/her residence and learning\]. “Even though you haven’t learnt it, I have” saying thus, he started indulging in certain activities \[such as embracing them etc\], tormenting them. Looking at that, they say
+
+**kadalai …. sEvagA** – Oh, one who has the valour with which you built a bridge on the ocean which none had built before, destroying the clans of demons in lankA and converting that land into a battle field, which none had ever succeeded in, before!
+
+**emmai vAdhiyEl** – Do not engage in a war, with us. Do not carry out activities, which you indulge in with your enemies, when you are amidst your favourable ones. You had earlier removed the enemies for the sake of a lady \[sIthAp pirAtti\]. Your indulging in a similar activity now appears to convey the meaning that you are joining us and waging a war against her.
+
+Next, we will consider the 7^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Sixth pAsuram. You are thinking of something else when you say that you wil destroy the little sand houses. We do not understand it, they say.
+
+*muRRilAdha piLLaigaLOm mulai pOndhilAdhOmai nAL thoRum  
+siRRil mElittukkoNdu nI siRidhu uNdu thiNNena nAm adhu  
+kaRRilOm kadalai adaiththu arakkar kulangaLai muRRavum  
+seRRu ilangaiyaip pUsal Akkiya sEvagA! Emmai vAdhiyEl*
+
+Oh warrior who built a dam across the ocean, destroyed the entire clan of demons and converted lankA into a battleground! We are small girls with bosoms yet to rise. There is an inner meaning to your acts of destroying the little sand houses that we built. We have not learnt that meaning. Do not trouble us.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+छठा पासुरम। आण्डाळ् और उसकी सहेलियाँ एम्पेरुमान से कह रहीं हैं कि आपका हमारे इन छोटे-छोटे रेत घरों को नष्ट करने के पीछे केशका काराण हम नहीं समझती।
+
+***मुट्रिल्लाद पिळ्ळैगळोम् मुलै पोन्दिलादोमै नाळ्तोऱुम्  
+चिट्रिल् मेलिट्टुक् कोण्डु नी सिऱिदुण्डु तिण्णेन नाम् अदु  
+कट्रिलोम् कडलै अडैत्तु अरक्कर कुलङ्गळै मुट्रवुम्  
+चेट्र इलङ्गैयैप् पूसलाक्किय केसवा! एम्मै वादियेल्***
+
+हे योद्धा! जिसने समुद्र में सेतु बनाकर राक्षसों के सारे कुलों का नाश कर लंका को रणभूमि बना दिया! हम छोटी बच्चियाँ हैं जिनका स्तन भी अभी उठा नहीं। हमारे द्वारा बनाए गए रेत के छोटे-छोटे घरों को नष्ट करने के आपके कृत्यों में एक आन्तरिक अर्थ है, जो हम समझ नहीं पा रही हैं। हमें परेशान मत करो।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+आऱाम् पासुरम्। सिऱ्ऱिल् अऴिप्पदु ऎऩ्ऱु नी वेऱॊऩ्ऱै निऩैक्किऱाय्। अदु ऎङ्गळुक्कुप् पुरियविल्लै ऎऩ्गिऱार्गळ्।
+
+*मुऱ्ऱिलाद * *पिळ्ळैगळोम् मुलै पोन्दिलादोमै नाळ् तॊऱुम्  
+सिऱ्ऱिल् मेलिट्टुक् कॊण्डु नी सिऱिदुण्डु तिण्णॆऩ नाम् अदु  
+कऱ्ऱिलोम् कडलै अडैत्तु अरक्कर् कुलङ्गळै मुऱ्ऱवुम्  
+सॆऱ्ऱु इलङ्गैयैप् पूसलाक्किय सेवगा! ऎम्मै वादियेल्*
+
+कडलिल् अणैगट्टि राक्षसरुडैय कुलङ्गळै मुऴुवदुम् अऴित्तु इलङ्गैयै युत्तबूमियाक्किय वीरऩे! सिऱु पिळ्ळैगळाय्, मुलैगळुम् किळरप्पॆऱाद ऎङ्गळै तिऩमुम् सिऱ्ऱिल् अऴिप्पदै ऒरु कारणमागक् कॊण्डु नी सॆय्युम् सॆयल्गळुक्कु उट्करुत्तु ऒऩ्ऱु उण्डु। अन्दक् करुत्तै नाङ्गळ् कऱ्ऱु अऱियविल्लै। ऎङ्गळै नी तुऩ्बुऱुत्तादे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**आरव पाशुरमु- **नीवु ई इसुक इळ्लनु कॊल्लगॊडताननि चॆप्पिनप्पुडु दीनिलो नी अंतरार्थमु इंकेदो वेरे उंदि, माकु  अर्थं कानि विषयमदि अनि वारु अंटुन्नारु.
+
+मुऱ्ऱिलाद पिळ्ळैगळों मुलै पोंदिलादोमै नाळ् तॊऱुं  
+शिऱ्ऱिल् मेलिट्टुक्कॊंडु नी शिऱिदु उंडु तिण्णॆन नां अदु  
+कऱ्ऱिलों कडलै अडैत्तु अरक्कर् कुलंगळै मुऱ्ऱवुं  
+शॆऱ्ऱु इलंगैयै प्पूशल् आक्किय शेवगा! एम्मै वादिये!
+
+महा समुद्रंपै आनकट्ट कट्टिन ओ धीरुडा! लंका नगरान्नि युद्दरंगंगा मार्चि राक्षस वंशान्नि मॊत्तं नाशनं चेसिन ओ योधुडा! इंका स्थनालु ऎदगनि चिन्नारुलमु मेमु. मेमु कट्टिन ई चिन्नि गूळ्ळनि नीवु कूल्चिवेयडंलो अंतरार्थमु एदो उंदि. मेमु आ अर्थान्नि इंका अर्थमु चेसुकोलेदु. मम्मल्नि इब्बंदि पॆट्टॊद्दु.
 </details>
 </details>
 </details>
@@ -2999,6 +3826,107 @@ SUzh aRum - One interpretation could be that the gopi-s are threatening Him sayi
 कण्णबिराऩ् आय्च्चिगळै नोक्किक् कुऱुम्बागच् चिल वार्त्तैगळैच् चॊल्लिच् चिऱ्‌ऱिलऴित्तु नलिय, अदुगण्ड अवर्गळ्, ‘अप्पऩे! वार्त्तैगळिऩ् वासियै अऱिय वल्लवर्गळिडत्तिल् इक्कुऱुम्बु वार्त्तैगळैच् चॊऩ्ऩाल्, नी ऒऩ्ऱु सॊल्ल, अवर्गळ् ऒऩ्बदु सॊल्ल, मेऩ्मेल् वार्त्तैगळ् पॆरुगिप् परमरसमाय्च् चॆल्लुम्’ कबडमऱ्‌ऱ वार्त्तैगळिऩ् करुत्तैयुमऱिय माट्टाद ऎङ्गळ् तिऱत्तिल् अप्पेच्चुक्कळैप् पेसि नलिवदऩाल् उऩक्कु ऎऩ्ऩ पयऩुण्डु?’ ऎऩ्ऱु सॊल्लच् चॆय्देयुम् अवऩ् तविरामल् मेऩ्मेलुञ् जिऱ्‌ऱिलै सिदैक्कप् पुसु, ‘उऩ् पॆण्डाट्टिगळिऩ् मेलाणै, ऎम्मै नी नलियलागादु’ ऎऩ्गिऱार्गळ्।  
 (“यादुमॊऩ्ऱऱियाद” इत्यादि।) ‘तण्णीर्’ ऎऩ्ऱाल् तण्णीरे कॊण्डुवरुम्बडि पालैगळायिरुक्किऱ ऎङ्गळै नॆरुक्किऩाल् उऩक्कु ऎऩ्ऩ पलमुण्डु?” ऎऩ्ऱ पॆरियवाच्चाऩ्बिळ्ळै वियाक्कियाऩत्तिऩ् वीऱु काण्ग। ‘तण्णीर् कॊण्डुवा’ ऎऩ्ऱाल्, ‘कलवि सॆय्य वा’ ऎऩ्ऱु विळिक्किऱाऩ् ऎऩ्ऱु उणरुगैये अऱिविऩ् पयऩ्बोलुम्।  
 ‘उऩ् मणवाट्टियोडु” ऎऩ्ऱु ऒरुमैयागच् चॊल्लामल्, “मणवाट्टिमारॊडु” ऎऩ्ऱु पऩ्मैयागक् कूऱियदु-मऱुमत्तिऱ्‌पडप् पेसुम् पेच्चाम्’ एगदारव्रत्ऩा यिरुक्किऱवऩै नोक्कि, ‘ऎङ्गळै यॊऴिय उऩक्कु ऎत्तऩै पेरुण्डु’ ऎऩ्गै मर्मस्पर्सियिऱे। सेदुबन्दम् - “सेदुबन्द:“
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*bhEdha nangaRivArgaLOdu ivai pEsinAl peridhin suvai*  
+*yAdhum onRariyAdha piLLaigaLOmai nI nalindhen payan*?  
+*OdhamAkadal vaNNA*! *un maNavAttimArOdu sUzhaRum*  
+*sEthu bandham thiruththinAy*! *engaL siRRil vandhu sidhaiyElE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*bhEdham* – difference (in your words)  
+*nangu aRivArgaLOdu* – with those who know well  
+*ivai* – these words  
+*pEsinAl­* – if you speak  
+*peridhu in suvai* – it will be most enjoyable  
+*yAdhu onRum aRiyAdha* – not knowing any of the meanings \[of these words\]  
+*piLLaigaLOmai* – us, small girls  
+*nI nalindhu en payan* – what is the benefit in your harassing us?  
+*Odham* – having agitating waves  
+*mA kadal* – similar to a huge ocean  
+*vaNNA* – Oh, kaNNapirAn \[krishNa\] who has complexion!  
+*sEthu bandham thiruththinAy* – Oh, one who built the divine bridge!  
+*un maNavAttimArodu sUzhaRum* – we are ordering in the names of your consorts  
+*engaL siRRil vandhu sidhaiyEl* – do not destroy our little houses, here
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+If you speak the words to those who know well these, it will be most enjoyable for you. What is the benefit that you would get by speaking these words to us, who are small girls and who do not know the meanings of these? Oh, kaNNanpirAn who has the complexion of a huge ocean which has agitating waves! Oh, one who built the bridge \[across the ocean to reach lankA\]! We order you in the names of your consorts. Do not come here and destroy our little houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**bhEdham nangu aRivArgaLOdu … insuvai** – kaNNan started speaking a few words, to the girls in thiruvAyppAdi, with double entendre. They are words which suggested a meaning outwardly, but had an inner meaning which only a few, who would know the nuances, could make out. The girls tell him “If you speak these words to people who know their meanings, it will be useful to you. What is the purpose in speaking these words to us?”
+
+**peridhu insuvai** – if you tell these words to those who know their inner meanings, they will converse with you with many such words, for each word which you use. That would create sweet taste for you. They tell him further “What do you gain by telling us these and harassing us?”
+
+**yAdhum onRaRiyAdha …en payan** – if a man asks his beloved “Water”, she will understand that he is not asking for water to drink but likes to be together with her. But if you ask us, ignorant girls, “Water”, we will give you only drinking water. What purpose will it serve you if you use such words to us and harass us? As soon as they told him about the harassment which they faced with him, kaNNan became doubly radiant, just like gold which had been kept in the furnace for some time and removed subsequently. They describe that, further….
+
+**Odha mA kadal vaNNA** – Oh, one who has the complexion of a huge ocean which has agitating waves! By saying this, they engage with his beautiful divine form. kaNNan understood that and thought that they will not prevent him if he destroys their toy houses. When he attempted to do it, they order him, in the names of his consorts….
+
+**un maNavAttimArodu sUzhaRum** – we are telling you in the names of your divine consorts! Do not destroy these houses. If you have to destroy something, there are many materials outside, which you can destroy. Since they are going to say “*sEthu bandham thiruththinAy*” \[one who built bridge across the ocean\], it is clear that they are considering him to be SrI rAma. However, SrI rAma observed the vow of having only one consort; in that case, their talking of *maNavAttimAr* (consorts, in plural) seems to hint that they too are using a coded language. Despite their telling him not to destroy, in the name of his consorts, he proceeded to destroy their houses. They tell him further …
+
+**sEthu bandham thiruththinAy** – having been born in the clan of royalty, who had strength right from the time of birth, and later, taking the help of monkeys and bears in building bridge across the ocean, just as it has been said in periya thirumozhi 6-10-6 “*kAna eNgum kurangum musuvum padaiyA*” (taking bears and monkeys in his army), since he had undergone lot of hardship in building the bridge, he would know the efforts required in building something. Is our effort at building these toy houses, inferior to his efforts in any way?
+
+**engaL siRRil vandhu sidhaiyElE** – do not come with the intention to destroy our toy houses. If it appears to you that you have to destroy something, go to your toy-house of sEthu and destroy it.
+
+Next, we will consider the 8^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Seventh pAsuram. We are ordering you in the name of your divine consorts. Do not destroy our little sand houses.
+
+*bEdham nangu aRivArgaLOdu ivai pEsinAl peridhu insuvai  
+yAdhum onRu aRiyAdha piLLagaiLOmai nI nalindhu en payan?  
+OdhamA kadal vaNNA! un maNavAttimArodu sUzhaRum  
+sEdhu bandham thiruththinAy! engaL siRRil vandhu sidhaiyElE*
+
+If you speak these words with those who are experts in knowing the different ways of your speaking, it will be sweet for you. What is the benefit for you in troubling ignorant girls like us? Oh one who has the complexion of ocean with waves! Oh one who built a dam across the ocean! We are ordering you in the name of your divine consorts. Do not come here and destroy our little sand houses.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+सातवां पासुरम। हम आपको आपकी दिव्य पत्नियों के नाम से आदेश दे रही हैं। हमारे छोटे रेत के घरों को नष्ट मत करो।
+
+***बेदम् नन्गऱिवार्गळोडु इवै पेसिनाल् पेरिदु इन्सुवै  
+यादुम् ओन्ऱु अऱियाद पिळ्ळैगळोमै नी नलिन्दु एन् पयन्?  
+ओदमा कडल वण्णा! उन् मणवाट्टिमारोडु चुऴऱुम्  
+सेतु बन्दम् तिरुत्तिनाय्! एङ्गळ् चिट्रिल् वन्दु चिदैयेले***
+
+यह आपके लिए बहुत सुखद होगा यदि आप ऐसे लोगों के साथ ये वार्तालाप करें जो आपकी वाणी को अच्छी तरह से जानते हैं। हम जैसी नासमझ लड़कियों को परेशान करने से आपको क्या लाभ होगा? लहरों से भरे समुद्र के समान रंग वाल, जिसने समुद्र में सेतु बनाया! हम आपको आपकी दिव्य पत्नियों के नाम से आदेश दे रही हैं। यहाँ मत आओ और हमारे छोटे-छोटे रेत के घरों को नष्ट मत करो।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+एऴाम् पासुरम्। उऩ्ऩुडैय तर्मबत्तिऩिगळिऩ् मेल् आणै, ऎङ्गळ् सिऱ्ऱिल्गळै अऴिक्कादे ऎऩ्गिऱार्गळ्।
+
+पेदम् नऩ्गऱिवार्गळोडु इवै पेसिऩाल् पॆरिदु इऩ्सुवै  
+यादुम् ऒऩ्ऱऱियाद पिळ्ळैगळोमै नी नलिन्दु ऎऩ् पयऩ्?  
+ओदमा कडल् वण्णा! उऩ् मणवाट्टिमारॊडु सूऴऱुम्  
+सेदु पन्दम् तिरुत्तिऩाय्! ऎङ्गळ् सिऱ्ऱिल्वन्दु सिदैयेले
+
+उऩ् पेच्चिऩ् विदङ्गळै नऩ्ऱाग अऱिय वल्लवर्गळोडु इप्पेच्चुक्कळै नी पेसिऩाल् उऩक्कु मिगवुम् इऩिमैयाग इरुक्कुम्। ऒऩ्ऱुम् अऱियाद सिऱु पॆण्गळाऩ ऎङ्गळै नी तुऩ्बुऱुत्तुवदाल् ऎऩ्ऩ पयऩ् उण्डु? अलैगळ् पॊरुन्दिय कडल्बोऩ्ऱ तिरुनिऱत्तै उडैय कण्णऩे! कडलिल् अणै कट्टियवऩे! उऩ्ऩुडैय तर्मबत्तिऩिगळिऩ् मेल् आणै। ऎङ्गळ् सिऱ्ऱिल्गळै वन्दु अऴिक्कादे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**एडव पाशुरमु- **नी दिव्य पत्नुल पेरिट मेमु निन्नु आदेशिस्तुन्नामु. मा ई इसुक इळ्लनु नाशनं चेयवद्दु.
+
+पेदं नन्गु अऱिवागळोडु इवै पेशिनाल् पॆरिदिन् शुवै  
+यादुं ऒन्ऱु अऱियाद पिळ्ळगैळोमै नी नलिंदु ऎन् पयन्?  
+ओदमा कडल् वण्णा! उन् मणवाट्टिमारॊडु शूळऱुं  
+शेदु बंदं तिरुत्तिनाय्! ऎंगळ् शिऱ्ऱिल् वंदु शिदैयेले
+
+नीवु माट्लाडे रक रकाल माटलनु अर्थमु चेसुकोगलिगे वारितो ई माटलु माट्लाडिते, अदि नीकु बागुंटुंदि. मा लांटि अमायकुलैन अम्मायिलनु इब्बंदि पॆडिते नीकु वच्चे लाभमेमिटि?  सागर वर्णं कलिगि उन्नवाडा! महासमुद्रंपै आनकट्ट निर्मिंचिन ओ धीरुडा! मी दिव्य पत्नुलपै आन चेस्तुन्नामु, इक्कडिकि वच्चि मा ई चिन्नि गूळ्लनु कूल्चवद्दु.
 </details>
 </details>
 </details>
@@ -3146,6 +4074,106 @@ vaTTam vAi Siru tUdaiyODu – “With the kalaSam or vessel with a round opening
 सिऱ्‌ऱिऴैप्पदऱ्‌कुच् चिऱुबाऩैयुम् मुच्चिलुम् मणलुम् उबगरणङ्गळॆऩ्ग। इवऱ्‌ऱैक् कॊण्डु विळैयाडुगिऱ वॆङ्गळुडैय सिऱ्‌ऱिलैच् चिदैप्पदऩाल् उऩक्कु ऎऩ्ऩ पयऩ्? ऎऩ्ऱदैक् केट्ट कण्णबिराऩ्, ‘आय्च्चिगाळ्! इच्चिऱ्‌ऱिलै नाऩ् कालालुम् कैयालुम् उदैत्तुच् चिदैप्पदिऩाल् ऎऩक्कु ऒरु पयऩुमिल्लै यॆऩ्बदु मॆय्ये उङ्गळैत् तीण्डुवदऩ्ऱो ऎऩक्कुप् पिरयोजऩम्’ ऎऩ्ऱु अवर्गळैत् तीण्ड अदु कण्डु आय्च्चिगळ्, ‘हरि, हरि! नी ऎत्तऩै तूरस्त्रिगळोडु कलन्दुवन्दायो तॆरियादु, ऎङ्गळ् मेल् तीण्डादे कडक्क निल्’ ऎऩ्ऩ’ अदुगेट्ट कण्णऩ् ‘नाऩ् सर्वेच्वरऩल्लेऩो? ऎऩ्ऩुडैय स्पर्सम् उङ्गळुक्कु नलिवाय् विट्टदो? नाऩ् ईच्वरऩॆऩ्बदिल् उङ्गळुक्कु संवयमुण्डागिल् ऎऩ् तिव्यायुदत्तैप् पारुङ्गळ्” ऎऩ्ऱु तिरुक्कैयिऱ्‌ सक्करन् दोऱ्‌ऱ निऩ्ऱाऩ्’ अदुगण्ड आय्च्चिगळ् ‘नी मॆय्ये ईच्वरऩाङ्गिडाय्’ इप्पोदु ऎङ्गळ् नॆञ्जु उऩ्मेल् वॆऱुप्पुण्डिरुप्पदाल् उऩ्मीदु ऎमक्कु पोक्यदै तोऱ्‌ऱविल्लै’ नाक्कु कसत्तुप् पोऩाल् करुप्पञ्जाऱुम् इऩिदागादॆऩ्ऩुमिडम् उऩक्कुत् तॆरियुमऩ्ऱो? ऎऩ्गिऱार्गळ्।  
 “कडल् वण्णऩे” ऎऩ विळित्तऱ्‌कुक् करुत्तु:- कण्डुविडु मदुक्कु मेऱ्‌पडच् चॆय्यलावदिल्लै, ऒरुगै यळ्ळि मुगत्तैक् कऴुवुदल् कुडित्तल् सॆय्यवॊण्णादे कडलिल् नीर्’ अप्पडिये यऩ्ऱो नीयुम् ऎऩ्गै।  
 (वट्टवाय्) वट्टम्“व्रुत्तम्“ ऎऩ्ऱ वडसॊल् विगारम्, इट्टम् “इष्टम्“। कट्टि-इक्षुगण्डम्। अऱिदि-मुऩ्ऩिलै यॊरुमै विऩैमुऱ्‌ऱु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*vattavAych chiRu thUdhaiyOdu siRu suLagum maNalum koNdE*  
+*ittamA viLaiyAduvOngaLaich chiRRil Idazhiththu en payan*?  
+*thottu udaiththu naliyEl kaNdAy sudarch chakkaram kaiyinAl EndhinAy*!  
+*kattiyum kaiththAl innAmai aRidhiyEl kadal vaNNanE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sudar chakkaram* – radiant sudharSana AzhwAn (divine disc)  
+*kaiyil EndhinAy* – Oh, kaNNapirAn who has donned it on your divine hand!  
+*kadal vaNNanE* – Oh, one who has the complexion of an ocean!  
+*vatta vAy* – having a circular mouth  
+*siRu thUdhaiyOdu* – with a small pot  
+*siRu suLagum* – a toy winnow \[*muRam*, in thamizh\]  
+*maNalum koNdu* – carrying sand too  
+*ittamAga* – as desired  
+*viLaiyAduvOngaLai* – we, who are playing, our  
+*siRRilai* – toy houses  
+*Idazhiththu* – destroying such that it cannot be of any use again  
+*enna payan* – what is the purpose?  
+*thottu* – touching with the hand and  
+*udhaiththu* – kicking with the leg  
+*naliyEl kaNdAy* – do not oppress  
+*kaiththAl* – if the heart becomes bitter  
+*kattiyum* – even a piece of sugar candy  
+*innAmai* – will not be tasty  
+*aRidhiyE* – don’t you know?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, kaNNapirAn who is donning the radiant sudharSanAzhwAn \[divine disc\] on your divine hand! Oh, one who has the complexion of the ocean! Along with a pot, which has a round mouth, and a small winnow, we are bringing sand and playing. What benefit do you get by destroying the sand houses built by us such that it cannot be used again? Do not harass us by touching us with your hands and kicking us. Don’t you know that when the heart is bitter, even candy will not taste sweet?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vatta vAy …. enna payan** – Have you seen the peculiarity of these materials? The small pot which has a round mouth, to fill up the sand, the small winnow to separate fine sand from the pot, and the fine sand. See how beautiful they look. We would use these and play happily, with no one to bar us from playing. What benefit would you or anyone else get by destroying the toy houses built by us, completely, such that they cannot be used? Are we at such an age that we could take help from anyone else so that we could prevent you from destroying them? He came close to them asking “Could there be a benefit for a benefit?”, and touched them. They became red-faced in anger and asked him “Oh come, dear! We do not know the number of persons whom you touched before coming to us. Could such a person like you, touch us?” He kicked them saying “Even if you scold me, that will not trouble me”. Feeling hurt by that they say
+
+**thottu udaiththu naliyEl kaNdAy** – do not indulge in mischiefs such as touching us and kicking us. Saying “If I touch you, does that become sorrowful for you? Am I not ISwaran \[controller of everyone\]?” just as he showed his cosmic form to arjuna, he manifested his divine form with *Sankha* (divine conch) and *chakra* (divine disc) to them. He tells them “nammAzhwAr had beseeched me saying in thiruvAimozhi 6.9.1 ‘*kUrArAzhi veNsangEndhi vArAy*‘ (Oh, you should come, donning the sharp, divine disc and the white, divine conch). Is such a form of mine, bitter to you?” They respond saying “This argument is specious; don’t you know that if the heart is bitter, even candy will be bitter?”
+
+**kattiyum ….. aRidhiyE** – don’t you know that even a piece of sugar candy, if the heart is bitter, will not have sweet taste? With the meaning that he has become like that for them, they say *kadal vaNNA*
+
+**kadal vaNNanE** – Isn’t the water of ocean such that it could only be seen, but is unfit to be used for washing one’s face or for drinking? The opinion is that he too has become like that, for them.
+
+Next, we will consider the 9^(th) pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Eighth pAsuram. They tell him to understand that however sweet an entity may be, if one has bitterness in the heart, it will not taste well.
+
+*vatta vAych chiRu thUdhaiyOdu siRu suLagum maNalum koNdu  
+ittamA viLaiyAduvOngaLaich chiRRil Idazhiththu en payan?  
+thottu udahiththu naliyEl kaNdAy sudar chakkaram kaiyil EndhinAy!  
+kattiyum kaiththAl innAmai aRidhiyE kadal vaNNanE!*
+
+Oh emperumAn who is holding the radiant divine disc on your divine hand! Oh one who has the form of the ocean! What is the benefit for you in destroying repeatedly the little houses which we build with small earthern pots  with round mouth, winnow and sand? Do not trouble by touching with your hand and kicking with your foot. When the heart is bitter, don’t you know that even a block of sugar will taste bitter?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+आठवां पासुरम। कहती हैं कि खाना कितना भी मीठा हो, अगर दिल में कड़वाहट हो तो स्वाद अच्छा नहीं आता।
+
+***वट्टवाय्च् चिऱु तूदैयोडु चिऱु चुळगुम् मणलुम् कोण्डु  
+इट्टमा विळैयाडुवोङ्गळैच् चिट्रिल ईड​ऴित्तु एन् पयन्?  
+तोट्टु उदैत्तु नलियेल् कण्डाय् चुडर्च् चक्करम् कैयिल् एन्दिनाय्!  
+कट्टियुम् कैत्ताल् इन्नामै अऱिदिये कडल् वण्णने!​***
+
+हे दिव्य अंग में दिव्य तेजोमय चक्र धारण करने वाले! हे महासागर के रूप वाले! हम गोल मुँह वाले मिट्टी के छोटे बर्तनों से‌ फटक और बालू से छोटे-छोटे घर बनाकर खेलती हैं, उन्हें बार-बार उजाड़ने से तुम्हें क्या लाभ? अपने हाथ से छूकर और पैर से लात मारकर परेशान न करो। क्या तुम नहीं जानते कि जब मन कड़वा होता है, तो एक चीनी का टुकड़ा भी कड़वा होगा?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऎट्टाम् पासुरम्। ऎव्वळवु इऩिमैयाऩ पदार्त्तमाऩालुम्, नॆञ्जिल् कसप्पु इरुन्दाल्, अदु सुवैयाग इरुक्कादु ऎऩ्ऱु तॆरिन्दुगॊळ् ऎऩ्गिऱार्गळ्।
+
+*वट्टवाय्च् चिऱु तूदैयोडु सिऱु सुळगुम् मणलुम् कॊण्डु  
+इट्टमा विळैयाडुवोङ्गळैच् चिऱ्ऱिल् ईडऴित्तु ऎऩ् पयऩ्?  
+तॊट्टुदैत्तु नलियेल् कण्डाय् सुडर्च् चक्करम् कैयिल् एन्दिऩाय्!  
+कट्टियुम् कैत्ताल् इऩ्ऩामै अऱिदिये कडल् वण्णऩे!*
+
+ऒळिबॊरुन्दिय तिरुवाऴियैत् तिरुक्कैयिल् एन्दि निऱ्कुम् ऎम्बॆरुमाऩे! कडल्बोऩ्ऱ वडिवै उडैयवऩे! वट्टमाऩ वायैक् कॊण्ड सिऱिय पाऩैयोडु, सिऱिय कुच्चियैयुम् मणलैयुम् कॊण्डुवन्दु इष्टप्पडि विळैयाडुम् ऎङ्गळुडैय सिऱ्ऱिलै मीण्डुम् अऴिप्पदऩाल् ऎऩ्ऩ पयऩ्? कैयाल् तॊट्टुम् कालाल् उदैत्तुम् तुऩ्बुऱुत्तादे। नॆञ्जम् कसन्दु पोऩाल्, सर्क्करैक् कट्टियुम् रुसिक्कादु ऎऩ्बदै अऱिवाय्दाऩे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**ऎनिमिदव पाशुरमु-** विषयमु ऎंत तीपिगा उन्ना तम हृदयंलो चेदु निंडि उंटे, आ रुचि सहिंचदनि अर्थं चेसुकोवालनि वाळ्ळु अतडिकि विवरिस्तुन्नारु.
+
+वट्टवाय् च्चिऱु तूदैयोडु शिऱु शुळगुं मणलुं कॊंडु  
+इट्टमा विळैयाडुवोंगळै च्चिऱ्ऱिल् ईडळित्तु ऎन् पयन्?  
+तॊट्टु उदैत्तु नलियेल् कंडाय् शुडर् चक्करं कैयिल् एंदिनाय्!  
+कट्टियुं कैत्ताल् इन्नामै अऱिदिये कडल् वण्णने!
+
+नी दिव्य हस्तमुलो दिव्य तेजोमयमैन चक्रान्नि धरिंचिन ओ भगवानुडा! महा सागर स्वरूपुडा! गुंड्रपु मट्टि कुंडलु, वरि पॊट्टु, इसुकतो कट्टिन ई चिन्नि चिन्नि इळ्लनु पदेपदे नाशनं चेयडं वल्ल नीकु एमिटि लाभं? नी चेतितो ताकि, नी पादालतो तन्नि इब्बंदि पॆट्टकु. मनस्सु चेदुगा उन्नप्पुडु, चक्कॆर कूडा चेदुगा अनिपिस्तुंदनि नीकु तॆलियदा?
 </details>
 </details>
 </details>
@@ -3304,6 +4332,108 @@ nampiLLai was extremely impressed with the choice of soft words that ANDAL uses 
 ‘इऩिक् केट्कवेण्डिय पऴियॊऩ्ऱुमिल्लै; ऎल्लाङ् गेट्टायिऱ्‌ऱु; आवदु आयिडुग’ ऎऩ्ऱु पॆण्गळिऩ् पारियट्टङ्गळैक् किऴित्तु, अवर्गळ् उडम्बुगॊण्डु ताय्मार् मुऩ्बु निऱ्‌कवॊण्णादबडि पण्णिऩाऩ्; “ऎम्मैप् पऱ्‌ऱि मॆय्प्पिणक्किट्टक्काल् इन्दप्पक्कम् निऩ्ऱवर् ऎऩ् सॊल्लार्” ऎऩ्गिऱार्गळ्।  
 ‘ऎऩ्ऩोड अणैगै उङ्गळुक्कु असहयमायिरुन्ददो? योगिगळुम् नम् उडम्बुडऩे अणैयवऩ्ऱो आसैप्पडुवदु’ ऎऩ्ऱु कण्णबिराऩ्गूऱ, ‘उऩ्ऩोडु सम्च्लेषिक्कै ऎङ्गळुक्कु मिगवुम् अऴगिदे’ आऩालुम् अरुगिलुळ्ळार्क्कु अञ्जवेण्डुमे’ ऎऩ्गिऱार्गळ्। “इत्ताल् सम्च्लेषम् प्रव्रुत्तमाऩबडि सॊल्लुगिऱदु” ऎऩ्बर् पॊरियवाच्चाऩ्बिळ्ळै।  
 आऴ्वार्गळ् आण्गळायिरुन्दु वैत्तुप् पॆण्णुडै उडुत्तु “मिऩ्ऩिडैमडवार्” मुदलिय तिरुवाय्मॊऴिगळिल्, ऎऩ्ऩुडैय पन्दुङ्गऴलुम् तन्दुबोगुनम्बी!” “ऒरुनाऩ्ऱु तडिबिणक्के” ऎऩ्ऱाऱ्‌पोलच् चॊल्लुम् पासुरङ्गळ् पोलऩ्ऱिये, पॆण्बिळ्ळै तऩक्के अदुक्कुमेले ऒरुमॆऩ्मै पिऱन्दु वार्त्तैसॊल्लुम् वीऱुबाडु ऎऩ्ऩे’ ऎऩ्ऱु नम्बिळ्ळै ईडुबट्टु उरुगुवाराम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*muRRaththUdu pugundhu ninmugam kAttip punmuRuval seydhu*  
+*siRRilOdu engaL sindhaiyum sidhaikkak kadavaiyO gOvindhA*  
+*muRRa maNNidam thAvi viNNuRa nINdu aLandhu koNdAy emmaip*  
+*paRRi meyppiNakkittakkAl indhap pakkam ninRavar en sollAr*?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*gOvindhA* – Oh, kaNNapirAnE!  
+*muRRa maN idam thAvi* – (with one divine foot) measuring the entire leelA vibhUthi (materialistic realm), by leaping  
+*viN uRa nINdu* – stretching until paramapadham \[SrI vaikuNtam\]  
+*aLandhu koNdAy* – (with the other divine foot, all the worlds above) oh, one who measured!  
+*muRRaththUdu* – in the courtyard (where we play in seclusion)  
+*pugundhu* – entering  
+*nin mugam kAtti* – showed your divine face (to us)  
+*pun muRuval seydhu* – smiled  
+*siRRilOdu engaL sindhaiyum* – our toy-houses and our hearts too  
+*sidhaikkak kadavaiyO* – will you destroy?  
+(Not stopping with that)  
+*emmaip paRRi* – grasping us  
+*meyp piNakku ittAl* – if you embrace  
+*indhap pakkam ninRavar*– those who are in proximity  
+*en sollAr* – what \[all\] will they not say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, kaNNapirAnE! Oh, one who measured the entire materialistic realm with your one divine foot, by leaping and all the other upper worlds with the other divine foot! You entered our courtyard, where we were playing in seclusion, and showed your divine face to us, with a smile. Will you destroy our toy-houses and our hearts too? If you embrace us, by grasping us, what will the people, who are in proximity, not say (about us)?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**muRRaththUdu pugundhu** – “He is expecting something unacceptable, union, from us, girls. If we remain here, within his vision, he will certainly carry out mischievous deeds. Hence, it will be better to remain out of his sight” – they got together and discussed the options, just as the people of ayOdhyA got together, as mentioned in SrI rAmAyaNam ayOdhyA kANdam 2-20 “*samEthya manthrayithvA thu sarvE sangathabhudhdhaya*: l *UsuScha manasA gyAthvA vrudhdham dhaSaratham nrupam* ll” (citizens \[of ayOdhyA\] consulted together, came to a conclusion, considered that dhaSarathan has become aged and told him accordingly). Affirming their action, they decided that if they went together, kaNNan will follow them. Hence, they went singly, to a courtyard which could accommodate all five lakh girls in thiruvAyppAdi, bolted both the front and back doors. However, since he is antharyAmi (one who dwells inside everyone), he does not need a path to enter any premises. Isn’t he capable of stealing butter, without disturbing the markings made on the pots! Thus, even as they did not expect him to come there, he entered amidst them. “We thought that we came here, without his knowing anything about our whereabouts; he has come ahead of us here. What a manner in which we have reached here, thinking that we have deceived him! Alas! How horrible? How do we escape from him?” Not finding a way to escape, they hung their heads down, in shame. This verse “*muRRaththUdu pugundhu*” explains their situation…
+
+**nin mugam kAtti** – he lifted the head of each girl, individually, and told them “See! We have come here. We did not have the fortune to come together, we have come after you. By which route did you come? Your legs would have got hurt, having had to walk such a long distance”. Thinking of their defeat, they felt ashamed, thinking “Whatever we had expected, did not happen”.
+
+**punmuRuval seydhu** – He smiled, manifesting clearly his victory over them. Thinking that “He should not know that we feel ashamed at losing out to him. Let us pretend that we are engaged in some other act”, they started building their toy houses. Getting angry, he thought “When we are here, they are pretending as if they are engaging with some other work”, he started engaging with some activities which made their hearts not to cooperate with them and their hands, not to engage in the work which they intended to do. Seeing that, they say further…..
+
+**siRRilOdu …. gOvindhA** – Isn’t your work looking after cows, in line with your name *gOvindha* \[one who tends to cows\]? Has torturing girls too become part of your work? Apart from destroying our toy houses, is it proper on your part to destroy our hearts too, when we wish to build our houses?
+
+**muRRa ….. aLandhu koNdAy** – Aren’t you one who had pushed \[king\] mahAbali, who had given you three steps of land, into *pAthAlam* (nether world) just like those who push people who help them, into an abyss? They say “Aren’t you the type who did just as periyAzhwAr had said in periyAzhwAr thirumozhi 4-9-7 ‘*iRaippozhudhil pAdhALam kalavirukkai koduththugandha emmAn*’ (our emperumAn who felt happy \[that he had fulfilled indhra’s prayers\] after pushing \[the monster mahAbali\] into the nether world in a moment)?” Thinking “What other slander could we listen to? We have reached the limit of calumny. There is no other defamation left to be hurled on us”, he started tugging at their clothes and hugging them, such that they could not stand in the presence of their mothers. The pAsuram mentions this, further …….
+
+**emmaip paRRi meyppiNakkittAl** – If you come close enough to grasp us and hug us…..He asks them “Was this intolerable for you all? Does it embitter you if we hug you? Even great sages are waiting for us to hug them. Don’t you like it?” They respond to his queries, further ….
+
+**indhap pakkam ninRavar en sollar** – They say “We too desire it; however, will not those who are in proximity to us, reproach us?”, thus hinting that they had united with kaNNan. It is said that nampiLLai, one of our preceptors, would say in amazement “Unlike other AzhwArs who had to assume the pathos of a beloved and use harsh words towards emperumAn just as it has been said in thiruvAimozhi 6-2-7 “*oru nAnRu thadi piNakkE*” (it may happen that one day, you would get beaten up with a stick), in thiruvAimozhi 6-2-1 “*pandhum kazhalum thandhu pOgu*” (do not steal my anklet and ball; return them to me) and in perumAL thirumozhi 6-8 “*en sinam thIrvan nAnE*” (I will get rid of my anger suitably), since ANdAL is, by nature, a tender girl, and since she developed further tenderness after uniting with him, you could see that she has used words with tenderness”
+
+Next, we will consider the last pAsuram of this decad.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Ninth pAsuram. They talk to one another about how they had united with kaNNa and enjoy the experience.
+
+*muRRaththUdu pugundhu nin mugam kAttip punmuRuval seydhu  
+siRRilOdu engaL sindhaiyum sidhaikkak kadavaiyO? gOvindhA!  
+muRRa maNNidam thAvi viNNuRa nINdaLandhu koNdAy! emmaip  
+paRRi meyppiNakkittakkAl indhap pakkam ninRavar en sollAr?*
+
+Oh gOvindha! Oh one who measured the entire earth with one foot and stretched the other foot towards the sky to measure all the worlds in the upper regions! Will you come into our courtyard, show your divine face with a smile and destroy our hearts and the little houses? Beyond that, if you come closer and embrace us, what will the people of this place say?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+नौवां पासुरम। वे एक दूसरे से बात करती हैं कि कैसे वे कृष्ण के साथ एकजुट हुए और अनुभव का आनंद लिया।
+
+***मुट्रत्तूडु पुगुन्दु निन् मुगम् काट्टिप् पुन्मुऱुवल् सेइदु  
+चिट्रिलोडु एङ्गळ् चिन्दैयुम् चिदैक्कक् कडवैयो? गोविन्दा!  
+मुट्र मण्णिडम् तावि विण्णुऱ नीण्डळन्दु कोण्डाय्! एम्मैप्  
+पट्रि मेय्प्पिणक्किट्टक्काल् इन्द पक्कम् निन्ऱवर् एन् चोल्लार्?***
+
+हे गोविन्द! हे जिसने एक पग से सारी पृथ्वी को नाप लिया और दूसरे पांव को आकाश की ओर बढ़ाकर ऊपर के सारे लोकों को नाप लिया! क्या आप हमारे आँगन में आएँगे, मुस्कान भरा अपना दिव्य चेहरा दिखाएँगे और हमारा हृदय और छोटे घरों को नष्ट कर देंगे? इसके अलावा आप हमारे समीप आकर हमें गले से लगा लें तो यहाँ के लोग क्या कहेंगे?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+ऒऩ्बदाम् पासुरम्। कण्णऩोडु कूडियदैच् चॊल्लि अऩुबविक्किऱार्गळ्।
+
+*मुऱ्ऱत्तूडु पुगुन्दु निऩ् मुगम् काट्टिप् पुऩ्मुऱुवल् सॆय्दु  
+सिऱ्ऱिलोडु ऎङ्गळ् सिन्दैयुम् सिदैक्कक् कडवैयो?* *कोविन्दा!  
+मुऱ्ऱ मण्णिडम् तावि विण्णुऱ नीण्डळन्दु कॊण्डाय्! ऎम्मैप्  
+पऱ्ऱि मॆय्प्पिणक्किट्टक्काल् इन्दप् पक्कम् निऩ्ऱवर् ऎऩ् सॊल्लार्?*
+
+कोविन्दा! ऒरु तिरुवडियिऩाल् पूलोगम् मुऴुदुम् तावि अळन्दु, मऱ्ऱॊरु तिरुवडियै आगासत्तळवुम् नीट्टि मेलुलगङ्गळैयुम् अळन्दु कॊण्डवऩे!  नाङ्गळ् विळैयाडुगिऱ मुऱ्ऱत्तिले वन्दु पुगुन्दु, उऩदु तिरुमुगत्तैक् काट्टि, पुऩ्मुऱुवल् सॆय्दु, ऎङ्गळ् सिऱ्ऱिलैयुम् नॆञ्जैयुम् अऴिप्पायो? अदऱ्कु मेले ऎङ्गळैप् पऱ्ऱि अणैत्तुक् कॊण्डाय् ऎऩ्ऱाल् अरुगिल् इरुप्पवर्गळ् ऎऩ्ऩ वार्त्तै सॊल्लुवार्गळ्?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**तॊम्मिदव पाशुरमु-  **वाळ्ळु कृष्णुडितो ऎला एकमै आनंदिंचि आस्वादिंचारो आ अनुभवान्नि वाळ्ळु ऒकरितो ऒकरु माट्लाडुकुंटारु.
+
+मुऱ्ऱत्तूडु पुगुंदु निन् मुगं काट्टि प्पुन्मुऱुवल् शॆय्दु  
+शिऱ्ऱिलोडु ऎंगळ् शिंदैयुं शिदैक्क क्कडवैयो? गोविंदा!  
+मुऱ्ऱ मण्णिडं तावि विण्णुऱ नींडळंदु कॊंडाय्! ऎम्मै  
+प्पऱ्ऱि मॆय् प्पिणक्किट्टक्काल् इंद पक्कं निन्ऱवर् ऎन् शॊल्लार्?
+
+ओ गोविंदा! नी ऒक्क पादमुतो मॊत्तं भूमिनि कॊलिचि, रॆंडव पादान्नि आकाशान्नि, आ पै लोकालन्निंटिनी कॊलिचिनवाडा! नीवु  मा पॆरट्लोकि वच्चि, चिरुनव्वुतो उन्न  नी दिव्य मुखारविंदान्नि माकु चूपिंचि, मा हृदयालनु कॊल्लकॊट्टि दानितो पाटु मा ई चिन्नि चिन्नि इळ्लनु पडवेस्तावा? आपै दग्गरकु वच्चि मम्मल्नि आलिंगनं चेसुकुंटे, जनालु एमि अंटारु?
 </details>
 </details>
 </details>
@@ -3485,6 +4615,107 @@ Lord kRshNa declares that He will punish those who do not abide by dharma SAstra
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इत्तिरुमॊऴियै ओदवल्लवर् पॆऱुम् पेऱ्‌ऱैक् कूऱुम् पासुरम् इदु’ “सीदैवायमुदमुण्डाय्” ऎऩ्ऱ विळियुम्, “आयर् सिऱुमियर् मऴलैच् चॊल्लै” ऎऩ्बदुम् नोक्कप्पडवेणुम्। परुवम् निरम्बिऩवळोडे रसानुबवम् पण्णुवमऩ्, ऎल्लारुम् तिरळुमिडत्तिले मऱैक्क वेण्डुमवऱ्‌ऱै मऱैक्कवऱियामल् तोऱ्‌ऱिऩबडि विळैयाडुगिऱ परुवम् निरम्बाद पॆण्गळुडऩ् पोराडुगै विरूबमॆऩ्ऱु उणर्त्तियवाऱु पोदरुमॆऩ्ग। सीदै-सीदा। अमुदम्-अम्रुदम्। मऴलैच् चॊल् - पिळ्ळैत्तऩम् सॊट्टुम्बडियाऩ पेच्चु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+*sIthai vAyamudham uNdAy*! *engaL siRRil nI sidhaiyEl enRu*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*sIthai* – sIthAp pirAtti’s  
+*vAy amudham* – nectar from her lips  
+*uNdAy* – oh, one who drank!  
+*engaL siRRil nI sidhaiyEL enRu* – telling you ‘Do not destroy our toy-houses’  
+*vIdhi vAy* – on the street  
+*viLaiyAdum* – playing  
+*Ayar siRumiyar* – cow-herd girls’  
+*mazhalaich chollai* – soft words typical of young age (taking them in)  
+*vEdham vAy* – having mouths which keep reciting vEdham (sacred texts)  
+*thozhilArgaL* – who carry out *vaidhika* (related to vEdham) activities and who are totally  
+dedicated to emperumAn  
+*vAzh* – dwelling in  
+*villipuththUr* – SrIvillipuththUr  
+*man* – head  
+*vittuchiththan than* – periyAzhwAr’s (divine daughter)  
+*kOdhai* – AndAL’s  
+*vAy* – born out of divine words  
+*thamizh* – pAsurams in thamizh  
+*vallavar* – those who are capable of reciting  
+*kuRaivu inRi* – without any deficiency  
+*vaigundham sErvar* – will attain SrI vaikuNtam
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Oh, one who drank nectar from the divine lips of sIthAp pirAtti! Imbibing the sweet words of cow-herd girls who were playing on the streets, requesting emperumAn not to destroy their toy-houses, those who recite the thamizh pAsurams which came out of the divine words of ANdAL, who is the divine daughter of periyAzhwAr, the head of SrIvillupuththUr inhabited by those who recite vEdhams and who are totally devoted to emperumAn, will attain SrI vaikuNtam, without any deficiency.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**sIthai vAy amudham uNdAy** – Just as it has been mentioned in SrI rAmAyaNam yudhdha kANdam 5-13 “*kadhAnu chArubimbOshtam thasyA*: *padhmamivAnanam* l *Ishadhunnamya pAsyAmi rasAyanamivOththamam* ll” (Slightly lifting the divine face of that dhEvi \[sIthAp pirAtti\], which is like a lotus, when will I drink that beautiful divine lip, which is like a reddish fruit, like an eminent juice?), it will be of benefit to you if you indulge in such an activity with an apt lady such as sIthAp pirAtti. What is the purpose in carrying out such an activity with little girls such as we are?
+
+**engaL siRRil nI sidhaiyEl enRu** – saying “Do not come uninvited and destroy the toy-houses built by us, who do not have the age or the knowledge to carry out tasks pleasing to you”
+
+**vIdhi vAy ….. mazhalaich chollai** – the words of little girls in cowherd clan, who play in a careless way, in the middle of the street, dressed in a haphazard manner, without covering the limbs which are to be covered properly
+
+**vEdha vAy …… vallavar** – periyAzhwAr is the head of SrIvillipuththUr, which is inhabited by those whose words, coming out of their mouths, are those which are written in vEdhams and whose activities are all related to vEdham. ANdAL is the divine daughter of that periyAzhwAr. Those who are capable of reciting, knowing their meanings, these ten pAsurams, which gradually came out of the divine mouth of that ANdAL, and which are full of divine experience
+
+**kuRaivinRi vaigundham sErvarE** – without the deficiency faced by ANdAL who, once she was embraced by emperumAn, had to look in all the sides, with fear, to check as to what anyone would say upon seeing that, and without the deficiency of having to fall at the feet of *kAman*, would attain SrI vaikuNtam, once embraced by emperumAn, and be together with nithyasUris, who have been mentioned by nammAzhwAr in thiruvAimozhi 8-3-6 as “*paNiyA amarar*” (not having the need to worship anyone other than emperumAn), and enjoy there \[carrying out *kainkaryam* to emperumAn\].
+
+Next, we will consider the third decad of this prabandham.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (en)</summary>
+
+Tenth pAsuram.  She completes the decad by stating the benefit which will accrue to those who recite these ten pAsurams, knowing their meanings.
+
+*sIdhai vAy amudham uNdAy! engaL siRRil nI sidhaiyEL enRu  
+vIdhi vAy viLaiyAdum Ayar siRumiyar mazhalaich chollai  
+vEdha vAyth thozhilArgaL vAzh villipuththUr man vittuchiththan than  
+kOdhai vAyth thamizh vallavar kuRaivinRi vaigundham sErvarE*
+
+Oh one who drank the nectar of sIthAppirAtti’s lips! The little cowherd girls, playing on the street, told emperumAn “Do not destroy our little houses”. Those who imbibe these words and recite the ten pAsurams composed by ANdAL who is the daughter of periyAzhwAr, who in turn is the leader of SrivillipuththUr where people who are great and carry out activities aligned with vEdhas live, will reach SrIvaikuNtam without any shortcoming.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (हि)</summary>
+
+दसवां पासुरम। वह उन लाभों को बताते हुए दशक को पूरा करती हैं, जो इन दस पाशुरों का अर्थ जानने वालों को प्राप्त होंगे।
+
+***चीदै वाय्यमुदम् उण्डाय्! एङ्गळ् चिट्रिल् नी चिदैयेल् एन्ऱु  
+वीदि वाय् विळैयाडुम् आयर् चिऱुमियर् म​ऴलैच् चोल्लै  
+वेद वाय्त् तोऴिलार्गळ् वाऴ् विल्लिपुत्तूर् मन् विट्टुचित्तन् तन्  
+कोदै वाय्त तमिऴ् वल्लवर् कुऱैविन्ऱि वैकुन्दम् चेर्वरे***
+
+ओह, सीता देवी की अधरामृत पीने वाले! गली में खेल रही छोटी ग्वालबालिकाओं ने भगवान से कहा, “हमारे छोटे घरों को नष्ट मत करो।” शास्त्र बोलने वाले और शास्त्रों में वर्णित कर्म करने वाले सज्जनों का निवासस्थान श्रीविल्लिपुतूर के शासक श्रीपेरियाऴ्वार् की सुपुत्री आण्डाळ् के तमिऴ् पासुरों को जो पाठ करते हैं और उपर्युक्त शब्दों को मन‌ में धारण करते हैं, वे बिना किसी दोष के परमपदम प्राप्त करेंगे।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ता)</summary>
+
+पत्ताम् पासुरम्। इन्दप् पत्तुप् पासुरङ्गळै अर्त्तत्तुडऩ् अऩुबविक्क वल्लवर्गळुक्कुप् पलम् सॊल्लि मुडिक्किऱाळ्।
+
+*सीदै वाय् अमुदम् उण्डाय्! ऎङ्गळ् सिऱ्ऱिल् नी सिदैयेल् ऎऩ्ऱु  
+वीदि वाय् विळैयाडुम् आयर् सिऱुमियर् मऴलैच् चॊल्लै  
+वेद वाय्त् तॊऴिलार्गळ् वाऴ् विल्लिबुत्तूर् मऩ् विट्टुसित्तऩ् तऩ्  
+कोदै वाय्त् तमिऴ् वल्लवर् कुऱैविऩ्ऱि वैगुन्दम् सेर्वरे*
+
+सीदाप् पिराट्टियिऩ् अदराम्रुदत्तैप् परुगिऩवऩे! “नाङ्गळ् कट्टुम् सिऱ्ऱिल्गळै नी सिदैक्कादे” ऎऩ्ऱु सॊल्लुम्, वीदियिल् विळैयाडुम् इडैप् पॆण्गळुडैय मऴलैच् चॊऱ्कळै उट्कॊण्डु, वेदम् सॊल्लुम् वायै उडैयवर्गळुम्, वेदत्तिल् सॊल्लप्पडुम् कर्मङ्गळैच् चॆय्बवर्गळुमाऩ मेऩ्मक्कळ् वाऴुमिडमाऩ श्रीविल्लिबुत्तूरुक्कुत् तलैवराऩ पॆरियाऴ्वारिऩ् तिरुमगळाऩ आण्डाळुडैय (ऎऩ्ऩुडैय) तमिऴ्प् पासुरङ्गळै ओदवल्लवर्गळ् ऎन्दक् कुऱैयुम् इल्लामल् परमबदत्तै अडैवार्गळ्।
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलम् (ते)</summary>
+
+**पदव पाशुरमु- **आमॆ ई पदि पाशुरालनु वाटि अर्थालनु तॆलुसुकॊनि अनुसंदानमु चेसिन वारिकि कलिगे फलितान्नि विवरिस्तू ई पदिगान्नि पूर्ति चेस्तुंदि.
+
+शीतै वाय् अमुदं उंडाय्! ऎंगळ् शिऱ्ऱिल् नी शिदैयेळ् ऎन्ऱु  
+वीदि वाय् विळैयाडुं आयर् शिऱुमियर् मळलै च्चॊल्लै  
+वेद वाय् त्तॊळिलार्गळ् वाळ् विल्लिपुत्तूर् मन् विट्टुच्चित्तन् तन्  
+कोदै वाय् त्तमिळ् वल्लवर् कुऱैविन्ऱि वैगुंदं शेरुवरे
+
+वीधिलो आडुकुंटुन्न आ चिन्न गोपिकलु ऎंपॆरुमानुडितो “सीता पिराट्टि अधरामृतान्नि तागिनवाडा! मा ई चिन्न इळ्लनु पडगॊट्टवद्दु” अनि प्रार्थिंचारु. वेदालकु अनुगुणंगा नडुचुकुने श्री विल्लिपुत्तूर्कि नायाकुडैन पॆरियाळ्वार्ल कुमार्तॆ आंडाळ् रचिंचिन ई पदि पाशुरालनु पठिंचि आ पदालनु ग्रहिंचिनवारु ऎटुवंटि लोटु लेकुंडा श्रीवैकुंठं चेरुकुंटारु.
 </details>
 </details>
 </details>

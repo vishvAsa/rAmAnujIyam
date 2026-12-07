@@ -9,8 +9,6 @@ unicode_script = "devanagari"
 
 <details><summary>तोताद्रि-सारथिः - भूमिका (en)</summary>
 
-iraNdAm Ayiram
-
 thirumangai AzhwAr with kumudhavalli nAchchiyAr
 
 In upadhEsa raththina mAlai 9th pAsuram, maNavALa mAmunigaL highlights the purpose of the incarnation of thirumangai AzhwAr and his prabandhams.

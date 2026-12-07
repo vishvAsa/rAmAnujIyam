@@ -2,7 +2,6 @@
 title = "+२० तिरुवॆऴुकुऱ्ऱिरुक्कै तिरुमङ्गै-आऴ्वार् २६७२"
 
 +++
-
 <details><summary>V. Sadagopan (en)</summary>
 
 *By V.Sadagopan (`sadagopan.org`, SS105, English).*
@@ -354,6 +353,111 @@ THIRUVEZHUKURRIRUKKAI
 पटङ्कॊण्ट पाम्पणैप् पळ्ळिकॊण् टाऩ्तिरुप्  
 पातङ्कळे  
 तिरुमङ्कैयाऴ्वार् तिरुवटिकळे चरणम्
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+srImath varavaramunayE nama:
+
+thiruvezhukURRirukkai (pronounced as thiruvezhukUtrirukkai) is one of the prabandhams sung by thirumangai AzhwAr.
+
+e-book of the whole series: <https://onedrive.live.com/redir?resid=32ECDEC5E2737323!175&authkey=!APcshOyxxKLp-5A&ithint=file%2cpdf>
+
+thirumangai AzhwAr sang periya thirumozhi first; he ended with the prayer to emperumAn to help get rid of the dhEha sambandham (relationship of AthmA with the body). In his second prabandham thirukkuRunthANdakam, since emperumAn did not show himself to AzhwAr as He wanted AzhwAr to have more hunger for His visit, AzhwAr was not able to bear the delay, and like how an extremely thirsty person would drink and immerse himself into the water, and pour water on himself, AzhwAr sang about emperumAn by talking, and prostrating, and thinking about Him, and tried to sustain himself.
+
+When one drinks some bit of water, he would feel like drinking more and more. AzhwAr also felt much more thirst for emperumAn, and so in his third prabandham of **thiruvezhukURRirukkai**, he surrendered to [thirukkudandhai](http://www.aravamudan.in/) ArAvamudhan with great longing for Him. So this is a saraNAgathi prabandham. (nammAzhwAr also performed saraNagathi to [thirukkudandhai](http://www.aravamudan.in/) ArAvamudhan – thiruvAimozhi 5-8)
+
+**About the name of the prabandham**: ezhu – 7, kURu – parts, irukkai – being/having. Or, it is in 7’s – that may be based on poetry based on time, place, counts, is referred to as ‘*chiththirak kavithai*’ – we can draw thiruvezhukURRirukkai, in the form of a chariot. The chariot starts with a small width and becomes wider and wider. In the same way, thiruvezhukURRirukkai uses numbers 123 in one line of the pAsuram, then uses 12321 in the next line, then 123454321,  12345654321, 1234567654321, and again 1234567654321.
+
+This form of poem is called ratha bandham.
+
+Following diagram of the prabandham provides a visual treat – [thiruvezhukURRirukkai_English_drawing](https://1drv.ms/b/s!AiNzc-LF3uwygUVOzrchR3x1VyJr)
+
+thiruvezhukURRirukkai is recited at the start of thEr (chariot) uthsavam in many dhivya dhEsams.
+
+This translation is not meant to be done word by word; it is attempted to provide salient points of the vyAkyAnams. Please contact us if there are any corrections required. As always, your reading and providing valuable comments are welcome.
+
+vyAkyAnam is provided by the vyAkyAna chakravarthy (emperor of commentaries), that is, periyavAchchAn piLLai.
+
+Detailed description provided by puthUr swami has helped understand more meanings of the vyAkyAnam and it was necessary for doing any level of translation here.
+
+- [thaniyans (invocation)]( "thiruvezhukURRirukkai – thaniyans (Invocation)")
+- [avathArikai (introduction)]( "thiruvezhukURRirukkai – Introduction (avathArikai)")
+- Section 1
+- Section 2
+- Section 3
+- Section 4
+- Section 5
+- Section 6
+- Section 7
+- Section 8
+- Section 9
+- Section 10
+- Section 11
+- Section 12
+- Section 13 (conclusion)
+
+Translation by Raghuram Srinivasa Dasan.
+
+---
+
+srImath varavaramunayE nama:
+
+[thaniyans]( "thiruvezhukURRirukkai – thaniyans (Invocation)")
+
+As thirumangai AzhwAr thought of the nature of the samsAram (this world), he became very sad. When was he involved in samsAram and went through its difficulties? During his periya thirumozhi anubhavam, AzhwAr was deeply involved in the experience of dhivya dhEsams. perumAn wondered whether AzhwAr has forgotten about srIvaikuNtam, and so showed him the nature of this samsAram. AzhwAr felt the true nature of this samsAram and in the last padhigam of periya thirumozhi – *mARRamuLa* – and sang how he is suffering in this samsAram like an ant surrounded by burning firewood, and so on.
+
+To reduce that angst, AzhwAr sang thirukkuRunthANdagam, where he involved emperumAn through his words, thoughts, actions, falling on His feet, etc., (*vAkkinAl karumam thannAl* (4))*.* Doing that is the medicine out of this samsAram. He got determination (vairAgyam) and felt that he spent all these days doing other things.
+
+emperumAn asks him, “What do you need from me for your suffering due to being in this samsAram?”; AzhwAr replies, “Please completely rid me of the samsAram, without any scent/trace of it, as it prevents us from enjoying You”.   When replied – “Is it something that I could do?”, AzhwAr says, “Everything other than You is created and protected by You; You are responsible for them, everything surrenders and depends on you to protect them, so only You can remove us from this samsAram and we cannot remove it ourselves.”.
+
+There is nothing of the sort where we protect ourselves and you mind your business. If I had the ability to protect myself I would have easily gone to srIvaikuNtam. You are our swAmi – all the AzhwArs have said this and accepted this; they have accepted that they are your property. *unnAlallAl yAvarAlum onRum kuRai vENdEn* (thiruvAimozhi 5-8-3) *–* nobody else need to do the good for me, and they can’t do it either. Do not show me to myself for protection.
+
+Saying so, thirumangai AzhwAr falls on the divine feet of thirukkudandhai ArAvamudhan and announces to him his predicament and status.
+
+The whole prabandham is sung to thirukkudandhai ArAvamudhan.
+
+nammAzhvAr too sang a thiruvAimozhi (decad) to this emperumAn in (5-8) – *ArAvamudhE adiyEn udalam,* and performed saraNAgadhi to this emperumAn.
+
+kOmaLavalli thAyar samEtha ArAvamuthan, thirukkudanthai
+
+kumudhavalli nAchchiyAr and thirumangai AzhwAr
+
+~ ~ ~ ~ end of avathArikai of first vyAkyAnam.
+
+**avathArikai of second vyAkyAnam**
+
+There is something unique about this prabandham related to its vyAkyAnam by periyavAchAn piLLai. After he completed kAlakshEpam (lecture series) of the prabandham, a group of srIvaishNavas joined later and prayed the AchAryan to do kAlakshEpam for them again. Swami with his nirhEthuka krupai (causelss mercy), provided them the vyAkyAnam again, only this time it is with more samskritham (sanskrit) words, and with additional content!
+
+This is similar to his own AchAryan, nampiLLai: for thiruvAimozhi, eedu 36000, the introduction is multi-fold and are referred to as ‘[first srIya:pathi padi]( "thiruvAimozhi – avathArikai (Introduction) – 2"), [second srIya:pathi padi]( "thiruvAimozhi – avathArikai (Introduction) – 2"), and [third srIya:pathi padi]( "thiruvAimozhi – avathArikai (Introduction) – 2")’, for the same reason of more srIvaishnavas joining the kAlakshEpam in the next days.
+
+The second vyAkyAnam of thiruvezhukUtRirukkai by periyavAchchAn piLLai is referred to as **“parama kAruNikarAna periyavAchchAn piLLai, menakkitta srivaishNavarukkAga sAththi aruLina vyAkyAnam”** (~ vyAkyAnam provided by the most kind periyavAchchAn piLLai, for (more) srIvaishNavas who requested him for it).
+
+The 2nd vyAkyAnam of the introduction (avathArikai) is as follows.
+
+In the first vyAkyAnam where it says ‘ you are the one who created us’, in here there is more explanation of that too.
+
+We were without any faculties, and surrounded by thamas (matter during praLayam?), without any knowledge (gyAnam), and were similar to achith (non-sentient), and were sticking in Your lotus feet similar to achith. You saw these, and without our requesting You, provided us the faculties, due to your kindness towards us, and due to Your ever-existing relationship with us.
+
+Like said by ALavandhAr in sthOthra rathnam (10), ‘*amUni bHuvanAni bHavithum nAlam’ – ‘*these worlds would not be created’, without Your blessing us. Starting from our being itself is under your control, so does it not go without saying, that without You there is nothing that we can attempt for betterment or otherwise. (nammAzhwAr saying *ninRananar irundhanar …* *ninRilar irundhilar* (thiruvAimozhi *1.1.6),* to mean the same). When there is nothing in my control, You who made me has to figure out a way, and there is nothing to discuss about me protecting myself.
+
+Same is said by poigai AzhwAr in his mudhal thiruvandhAdhi (60): *charaNAmaRai payandha.* All, including the highly knowledgeable chathurmukan (brahma), and all sentient and non-sentient would look for you to protect them, You who is holding the divine conch in your hands for the protection of your devotees. They would not know about protecting themselves from this samsAram.
+
+Similarly nammAzhvAr pleads: *uNdittAi ini uNdozhiyAy –* (thiruvAimozhi 10-10-6) *–* you created us, and why have you stopped/are delaying from taking us to you?
+
+emperumAn: when there are so many knowledgeable ones like vasishtar, viswAmithrar, how can you say there is no one who knows how to protect themselves?
+
+AzhwAr: Like it is said: *naiva kinchit **parOksham** thE prathyakshOsi na kasyachith \| naiva kinchidhasidhdHam thE na cha sidhdHOsi kasyachit* (jithanthE 1-6), \[ there is nothing you do not know; you are not known fully to anyone (with their own efforts); You are not attainable to anyone (with their own efforts) \], You who knows everything, there is nothing that you do not know or cannot attain; how much ever knowledge and ability (gyAnam and sakthi) some of us may possess, You are not fully knowable or attainable by us (by our own efforts). Consider this example: there is one person who is blind, and cannot walk either; another is having very good sight and is able to walk well. Unless the second one helps and shows the way for the first one, the first one cannot do anything by own self isn’t it?
+
+I am without knowledge and ability, you are the one who knows everything and possesses all the abilities; given that, You are the one to take action and achieve this, and is there anything like my doing something and achieving it?
+
+Even if I try to understand with the knowledge given by you, do I have the strength/ability to achieve the goal (of reaching srIvaikuNtam). I cannot reach you with my gyAnam; the knowledge I got is the knowing that You are the means to reach You.
+
+(It is not like emperumAn is denying to AzhwAr; AzhwAr is saying this for us; is there anything we can do? Yes, like how a child would cry when the mother goes out of sight, we can only cry for His mercy to get us out of this samsAram).
+
+End of avathArikai from second vyAkyAnam.
+
+– – – – – – – – – – –
 </details>
 
 ## ०१ ऒरु पेरुन्दियिरुमलर्

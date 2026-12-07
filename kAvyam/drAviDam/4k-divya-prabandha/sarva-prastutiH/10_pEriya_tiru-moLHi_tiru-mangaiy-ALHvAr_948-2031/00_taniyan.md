@@ -37,8 +37,6 @@ title = "०० तनियन्"
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-Full Series
-
 **thaniyan mercifully composed by thirukkOLUr/thirukkOshtiyUr nambi**
 
 *kalayAmi kali dhvamsam kavim lOka dhivAkaram*  
@@ -128,8 +126,6 @@ Worshipping the divine feet of thirumangai AzhwAr for favouring us with dhivyapr
 </details>
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
-
-Full Series
 
 **thaniyan mercifully composed by emperumAnAr**
 
@@ -223,8 +219,6 @@ In this thaniyan, various divine names of AzhwAr who mercifully composed six pra
 </details>
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
-
-Full Series
 
 **thaniyan mercifully composed by kUraththAzhwAn**
 
@@ -321,8 +315,6 @@ What is it that is spoken about so far?
 
 <details><summary>तोताद्रि-सारथिः (en)</summary>
 
-Full Series
-
 **thaniyan mercifully composed by embAr**
 
 *engaL gadhiyE irAmAnusa muniyE*  
@@ -374,8 +366,6 @@ Now, just as this AzhwAr, udaiyavar too won over the bAhya (those who reject vEd
 </details>
 
 <details><summary>तोताद्रि-सारथिः - तनियन् ५ (en)</summary>
-
-Full Series
 
 **thaniyan mercifully composed by sOmAsIyANdAn/maNavALa mAmunigaL**
 

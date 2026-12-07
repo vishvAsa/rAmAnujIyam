@@ -2,7 +2,6 @@
 title = "०१ इरुळिरियच्चुडर् मणिहळिमैक्कूम्"
 
 +++
-
 <details><summary>सर्वा अवतारिकाः</summary>
 
 <details><summary>माधवक्कण्णन् (En) - अवतारिका</summary>
@@ -138,6 +137,23 @@ What a great line! Such a magnanimous AzhwAr! Obviously it is befitting to addre
 कुलचेकरप्पॆरुमाळ् तिरुवटिकळे चरणम्  
 [[P15]] Ist Decad - मुतल् पत्तु
 </details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+emperumAn is the consort of *thiru* (SrI mahAlakshmi); he is the epitome of knowledge and joy; he is the repository of all the auspicious qualities; he is the owner of both *nithyavibhUthi* (spiritual realm, SrI vaikuNtam) and *leelA vibhUthi* (materialistic realm, samsAram). Such emperumAn manifested to kulaSEkhara AzhwAr, his basic nature, his divine form, his qualities and his possessions. AzhwAr, upon being shown these by emperumAn himself, received gyAnam (knowledge) which was the end result of matured *bhakthi* (devotion). Had he been like other *upAsakars* (those who attain emperumAn through the path of *upAsanam* or bhakthi), he would have made attempts on his own to reach emperumAn, waiting patiently for that devotion to transcend the states of *parabhakthi, paragyAnam* and *paramabhakthi* (knowledge about emperumAn, reaching a stage where one would sustain oneself while being together with emperumAn and not sustain in separation from him and finally attaining emperumAn, respectively). However, since AzhwAr received knowledge and devotion through the manifestations of emperumAn himself, he did not have the patience of an *upAsakar* and wanted to see and attain emperumAn immediately. Even if he had gone to *paramapadham* (SrI vaikuNtam) he would have enjoyed the auspicious qualities of emperumAn, related to his eminence, there. However, in SrI vaikuNtam, he would not have experienced emperumAn’s auspicious qualities of *saulabhyam* (easy to approach), *sauSeelyam* (a great person being affable with a lowly person), *vAthsalyam* (motherly forbearance; treating even the faults in followers as noble qualities) etc \[these qualities are displayed only in samsAram, to samsAris (those who dwell in samsAram) who are lowly people\]. AzhwAr longs to go to SrI rangam and enjoy these auspicious qualities, which are amply present in SrI ranganAthan, in this first decad. This begs the question – why should he long to go to SrI rangam, when it does not take a great effort? The reason is that from the time when he was born, he was destined to be a ruler, with total independence. His ministers and others would connive at creating hurdles in his journey to SrI rangam. Hence, he was unable to proceed to SrI rangam. This is the reason for the verse *ghushyathE yasya nagarE rangayAthrA dhinE dhinE* (from whose capital city, resounding words of SrI ranga yAthrA (journey to SrI rangam) were heard everyday) to become a part of his thaniyan. Thus, since he could not go directly to SrI rangam and enjoy the auspicious qualities of emperumAn, he desires to enjoy the auspicious qualities which were prayed for by nammAzhwAr in his thiruvAimozhi 2-3-10 “*adiyAr kuzhAngaLai udan kUduvadhu enRukolO*” and thiruvAimozhi 10-9-11 “*andhamil pErinbaththu adiyarOdu irundhamai*” in this decad.
+
+- pAsuram 1
+- pAsuram 2
+- pAsuram 3
+- pAsuram 4
+- pAsuram 5
+- pAsuram 6
+- pAsuram 7
+- pAsuram 8
+- pAsuram 9
+- pAsuram 10
+- pAsuram 11
 </details>
 
 ## ०१ इरुळिरियच्चुडर् मणिहळिमैक्कूम्
@@ -289,6 +305,90 @@ Sri Ranganathan is Our Kula nAThan; Our Kula dhanam. Our Kula Deivam.
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इरुळिरिय-श्री कुलसेगरप् पॆरुमाळ्, पगवत्कडाक्षत्तालुम् पागवदानुक्रहत्तालुम् तिरुमगळ् कॊऴुनऩाऩ ऎम्बॆरुमाऩुडैय स्वरूबम् रूबम् कुणम् विबूदि मुदलियवऱ्‌ऱै उळ्ळबडि उणरप्पॆऱ्‌ऱवरागैयाले सरीरावसनत्तिले पोय् क्रममाग ऎम्बॆरुमाऩै अनुबविक्किऱोमॆऩ्ऱु आऱियिरुक्क माट्टामल्, अप्पोदे अनुबविक्कप् पॆऱवेणुमॆऩ्ऱ विडाय् वळरप्पॆऱ्‌ऱु, ऎम्बॆरुमाऩुडैय सीलादिगुणङ्गळ् परमबदत्तिऱ्‌काट्टिल् तिरुवरङ्गम् पॆरियगोयिलिल् इरुट्टऱैयिल् विळक्कुप्पोले नऩ्गु विळङ्गुगैयाले अक्कोयिलिले अनुबविक्कवेणुमॆऩ्ऱु पारित्तु, अव्वनुबवमुम् निऩैत्त उडऩे सित्तिक्क मुडियादबडि राजा वागैयाले पल तॊल्लैगळै युडैयाा यिरुप्पदऩालुम् ‘पॆऱाप् पेऱागिय इव्वरसाट्चिच् चॆल्वत्तैत् तुऱन्दु सॆल्वदु कूडादु' ऎऩ्ऱु मऱुप्पवर्गळ् पलर् उण्डागैयालुम् इव्वगै इडैयूऱुगळ् तॊलैन्दु अऴगिय मणवाळऩुडैय नित्या नुबवमुम् अव्विडत्तुक् कैङ्गर्यबार्गळोडु नित्य सहवासमुम् तमक्कु विरैविल् किडैक्कुमाऱु ऎम्बॆरुमाऩ् अरुळ् पुरिय वॆणुमॆऩ्ऱु प्रार्त्तिप्पदाय्च् चॆल्लुगिऱदु इत्तिरुमॊऴि। तिरुवरङ्गम् पॆरिय कोयिलिल् उबयगावेरी मत्यत्तिल् तिरुवऩन्दाऴ्वाऩ्मीदु तिरुक्कण्वळर्न्दरुळानिऩ्ऱ अऴगिय मणवाळऩै अडियेऩ् कण्णारक्कण्डु कळिक्कुम्बाक्कियम् ऎऩ्ऱैक्कु वाय्क्कुमो? ऎऩ्गिऱार्। पट्टर् अरुळिच्चॆय्द श्रीरङ्गादस्तोत्रत्तिल्, " कदाहम् कावेरी तडबरिसरे रङ्ग नगरे सयाऩम् पोगीन्द्रे सदमगमणि च्यामलरुसिम्'' इत्यादि च्लोगमाऩदु पॆरुम्बालुम् इप्पासुरत्तिऩ् मॊऴिबॆयर्प्पागुम्। इप्पाट्टिल् मुदलडि - तिरुवऩन्दाऴ्वाऩुक्कु इट्ट अडैमॊऴि। नॆऱ्‌ऱि ऎऩ्बदु तलैक्कुम् पॆयर् (तलैयिऩ् पॆयर्गळ् नॆऱ्‌ऱिक्कुमाम्।) आयिरम् पैन्दलैय अऩन्दऩागैयाल् ऒव्वॊरु तलैयिलुम् ऒव्वॊरुमाणिक्कमणि उण्डागैयाल् मणिगळ् ऎऩप्पट्टदु। ऒरुमणियिऩ् सुडरे इरुळऩैत्तैयुम् ऒऴिक्कवऱ्‌ऱुयिरुक्क, आयिरम् मणिगळिऩ् सुडराल् इरुळिरियच्चॊल्ल वेण्डावे। इमैत्तल् - विऴित्तल् ; अदावदु इङ्गु, विळङ्गुदल्। तुत्ति पडत्तिऩ् मेलुळ्ळ पॊऱि। "इरण्डाय्च् चेर्न्द तिरुवडि निलैयॆऩ्ऱु सॊल्लुगिऱ वऱ्‌ऱैयुडैक्काऩ ऎऩ्बदु वियाक्कियाऩम्। पणम् - वणमॆऩ्ऱ वडसॊल् विगारम्। अरसऩ् + पॆरुञ्जोदि, अरसप्पॆरुञ्जोदि। मेवि ऎऩ्ऱ विऩैयॆच्चम् उळ्ळिगॊळ्ळुम् विऩैयैक्कॊण्डु मुडियुम्। नगर् - नगरमॆऩ्ऱ वडसॊऱ्‌सिदैवु। (तॆळ् नीर्प् पॊऩ्ऩि) तॊण्डरडिप्पॊडियाऴ्वार् “तॆळिविलाक् कलङ्गल् नीर् सूऴ् तिरुवरङ्गम्" ऎऩ्गिऱार्; इवर् "तॆळ् नीर्प्पॊऩ्ऩि" ऎऩ्गिऱार्; इरण्डुक्कुम् करुत्तु यादॆऩिल्; “तॆळिविलाक्कलङ्गळ् नीर् सूऴ्” ऎऩ्ऱदऩ् करुत्तु “तुक्ता॥।कुला'' ऎऩ्ऱ श्रीरङ्ग राजस्तव स्लोगत्तिले विसदम्। (नदिगळुक्कॆल्लाम् पर्त्ता कडलागैयाले कावेरियाऩदु कडलुक्कुप्पत्तिऩियाय्। पिराट्टियाऩवळ् तिरुप्पाऱ्‌कडलिऩिऩ्ऱु पिऱन्द वळागैयाले) तन्दैयो तिरुप्पाऱ्‌कडल्, तायो नाऩ्, मगळो साक्षात् लक्ष्मि, मणवाळऩो श्रीरङ्गनादऩ्; आऩबिऩ्बु इदुक्कॆल्लाम् तगुदियाग नाऩ् ऎऩ्ऩ वरिसै सॆय्यप्पोगिऱेऩ् ऎऩ्ऱु विसारमुऱ्‌ऱु, सामरैक्कऱ्‌ऱै, सन्दऩम्, पल पल मणिगळ्, मुत्तुक्कळ् इवऱ्‌ऱै यॆल्लाम् कॊऴित्तुक्कॊण्डु पॆरुवॆळ्ळमाग ओडि वरुगैयाले तॆळिविलाक्कलङ्गल् नीराम्। इऩि, “तॆण्णीर्प्पॊऩ्ऩि" ऎऩ्ऱदऩ् करुत्तु-"सन्दस्सम्॥॥।जनार्दने'' [श्रीविष्णुबुराणम् ५-३-४।) ऎऩ्ऱविडत्तिऱ्‌ पोलक् कॊळ्ळत्तगुम्। अदावदु कण्णबिराऩ् तिरुववदरित्त आनन्दादिसयत्ताले यमुऩैयाऱु तॆळिवु पॆऱ्‌ऱाऱ्‌पोल, परमबदनादऩ् श्रीवैगुण्डत्तै विट्टुक् काविरिक्करैयिले कुडिलमैत्तुक्कॊण्ड सन्दोषत्ताले काविरियाऱु तॆळिवुऱ्‌ऱ तॆऩ्ऱबडि। पॊऩ्ऩि-पॊऩ्गळैक् कॊऴिक्कैयाले काविरिक्कुप् पॊऩ्ऩि यॆऩ्ऱु पॆयरायिऱ्‌ऱु। ‘कनगनदी’ ऎऩ्ऱुम् ‘हेमाबगा’ ऎऩ्ऱुम् वडनूलिल् वऴङ्गप् पडुवदुम् इदुवे। "पॊऩ्ऩि तिरैक्कैयालडि वरुड” ऎऩ्ऱदु--काविरियिऩ् अलैगळ् इऩिदाग मोदिक् कुळिर्च्चि पॆऱ्‌ऱुळ्ळ करैयिले परमसुगमागक् कण् वळर्न्दरुळ्गिऩ्ऱमैयैक् कूऱियवाऱु। कोमळम्-वडसॊल्। “कण्णाल् तुगैक्क वॊण्णाद सौगुमार्यमुडैयवऩै" ऎऩ्बदु वियाक्कि याऩम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In kaushIdhakI upanishath, in the paryanka vidhyai chapter, when emperumAn is about to awaken from his sleep atop the mattress of ananthAzhwAn, also called as AdhiSEshan, how a *mumukshu* (a samsAri, desirous of attaining *mOksham* (liberation)), is longing to experience him has been described. In the same way, AzhwAr is longing to experience periya perumAL in SrI rangam and describes this in the first pAsuram. When a jIvAthmA (one born in samsAram) gets liberated and goes to mOksham, kaushIdhakI upanishath says in SlOkam 1-51
+
+*SrIrUpabarhaNam thasmin brahmAsthE* I  
+*thamiththamvith pAdhE naivAdhyArOhathi* II
+
+On that mattress of AdhiSEshan, pirAttiyAr (SrI mahAlakshmi) sits like an embankment for emperumAn’s divine feet. On that mattress, SrIman nArAyaNan, parabrahmam, is reclining. The liberated jIvAthmA, knowing this, climbs onto brahmam, through the divine feet. The mukthAthmA (liberated AthmA) steps on that mattress of AdhiSEshan; emperumAn asks him “Who are you?” The mukthAthmA responds saying, just like he is a prince, “*aham brahmAsmi*” (I am an attribute for brahmam).
+
+*iruLiriyach chudarmaNigaL imaikkum neRRi  
+    inaththuththi aNipaNam AyirangaL Arndha  
+aravarasap perunjOdhi ananthan ennum  
+    aNi viLangum uyar veLLai aNaiyai mEvit  
+thiruvarangap perunagaruL theNNIrp ponni  
+    thiraikkaiyAl adi varudap paLLi koLLum  
+karumaNiyaik kOmaLaththaik kaNdu koNdu en  
+    kaNNiNaigaL enRu kolO kaLikkum nALE*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thiruvarangap perunagaruL* – in the big town known as SrI rangam  
+*iruL iriya* – for darkness to get scattered  
+*sudar maNigaL* – effulgent carbuncles  
+*imaikkum* – shining brightly  
+*neRRi* – forehead  
+*inaththuththi aNi* – appearing such that two divine feet have joined together  
+*paNangaL Ayiram Arndha* – having a thousand hoods in full  
+*aravu arasan* – being the king of snakes  
+*perum jOdhi* – being splendorous  
+*ananthan ennum* – thiruvananthAzhwAn (AdhiSEshan)  
+*aNi viLangum* – with a high degree of beauty  
+*uyar veLLai aNaiyai* – distinguished, white coloured divine mattress  
+*mEvi* – fitting well  
+*theL nIr ponni* – kAviri, which has clear water  
+*thirai kaiyAl adi varuda* – to massage the divine feet with waves, which are like hands  
+*paLLi koLLum* – having divine sleep  
+*karumaNiyai* – like a bluish gemstone  
+*kOmaLaththai* – periya perumAL who has unmatched tenderness  
+*en kaN iNaigaL* – my eyes  
+*kaNdu koNdu* – worshipping without a break  
+*kaLikkum nAL* – that happy day  
+*enRu kolO* – when is that day?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+periya perumAL, who has unmatched tenderness and is like a bluish gemstone, is fitting well with, and having a divine sleep, on the great, white coloured mattress of ananthAzhwAn, in the huge city of SrI rangam. The splendorous ananthAzhwAn is the king of all snakes, with a thousand hoods spread out fully, with forehead shining brightly and with each of his heads appearing like a pair of divine feet having joined together. periya perumAL’s divine feet are gently massaged by the river kAviri, with her waves which are like her hands. When will my pair of eyes worship such perumAL, without a break?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**iruL iriyach chudar maNigal imaikkum neRRi** – Through the first part of the pAsuram, AzhwAr describes how emperumAn is mercifully reclining on thiruvananthAzhwAn, who is having forehead emitting a brightness which scatters darkness.
+
+**inaththuththi aNi paNam AyirangaLArndha** – the term *inaththuththi* refers to the divine feet which are joined together. Each head of AdhiSEshan appears like a pair of divine feet which are joined together with *thirumaNkAppu* (the divine mark carried on the forehead of SrIvaishNavas). Who has such hoods which are a thousand?
+
+**aravarasap perunjOdhi** – nAgarAjan – one who has an effulgence affirming that he is the king of all snakes.
+
+**ananthan ennum** – In line with his name of *ananthan* (one who is without an end), he has such a divine form and auspicious qualities that he contains within himself even emperumAn, who pervades all entities.
+
+**ennum** – there are other great snakes such as sumukhan, dhakshan, vAsuki et al. ananthAzhwAn is closer to emperumAn than all these other snakes.
+
+**aNi viLangum uyar veLLai aNaiyai mEvi** – fitting well atop AdhiSEshan, who is having eminent beauty, and who has a distinguished whiteness without any trace of other colours.
+
+**thiruvarangap perunagaruL** – It has been said in SAsthras (sacred texts) that emperumAn is enjoyed by nithyas (permanent dwellers of SrI vaikuNtam) and mukthas (those who reached SrI vaikuNtam after being liberated from samsAram). Saiva purANam SlOkam brings this out clearly as in *vaikuNtEthu parElOke SriyA Sardham jagathpathi:* I  
+*Asthe vishNur achinthyAthmA bhakthair bhAgavathais saha* II (SrI mahAvishNu, who is the *swAmy* (one who owns) and whose basic form is beyond anyone’s comprehension, mercifully resides in the distinguished SrI vaikuNtam along with SrIdhEvi, bhakthas (those who are totally engaged with emperumAn’s auspicious qualities) and bhAgavathas (those who are totally involved in carrying out kainkaryam (service) to emperumAn)). AzhwAr longs for that experience in this thiruvarangam itself. This verse refers to SrI rangam which is a magnificent town. Further, AzhwAr describes as to how emperumAn mercifully resides in this place.
+
+**theNNIrp ponni thiraikkaiyAl adivaruda** – river kAviri, who flows with clear water, gently massages the divine feet of emperumAn with her waves, which are like her hands.
+
+**paLLi koLLum karumaNiyai** – one who is reclining on thiruvananthAzhwAn like a blue gemstone
+
+**kOmaLaththai** – he is such tender that his divine form will not tolerate if one were to even look at him constantly.
+
+**kaNdu koNdu** – for his followers, just looking at him is the ultimate benefit, just like a famished person would look at food.
+
+**en kaNNiNaigaL** – my eyes, which are famished.
+
+**enRu kolO kaLikkum nALE** – thaiththirIya upanishath, bhruguvalli 10-6 says “*aham annam aham annam aham annam* I  
+*aham annAdhO’hamannAdhO’ham annAdha*: II” (I am an enjoyable entity (for emperumAn), like food. I am the enjoyer of food (enjoying the happiness of emperumAn)). AzhwAr is wondering as to when he will attain the happiness of having dharSan of perumAL in SrI rangam, just like the mukthAthmA enjoys after attaining mOksham.
 </details>
 </details>
 </details>
@@ -456,6 +556,80 @@ Because: We simply go into the sannidhi, look at the Lord steeped in our own wor
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 आयिरम् वाय्गळालुम् आयिर नामङ्गळैच् चॊल्लि ऎम्बॆरुमाऩैत् तुदिप्पवऩुम्, ' सुत्त सत्वगुणमुडैयवऩ्' ऎऩ्बदु नऩ्गु विळङ्गुमाऱु पाल्बोल् वॆळुत्त उडलैयुडैयवऩुमाऩ आदिसेषऩ्, ऎम्बॆरुमाऩिडत्तुळ्ळ परिविऩ् मिगुदियाले अस्ताऩत्तिलुम् पयत्तै सङ्गिप्पवऩादलाल् कॊडिय अरक्करसुरर्गळ् विबवावदारङ्गळिऱ्‌पोल अर्च्चैयिलुम् वन्दु नलिवर्गळो ऎऩ्ऩुम् अदिसङ्गैयिऩाल् अवर्गळ् अणुगमुडियादबडि ऎप्पोदुम् अऴलै वायिल् निऩ्ऱु कक्किक्कॊण्डिरुप्पदऩाल् सॆन्निऱमाऩ अन्द अक्निज्वालैयाऩदु अवऩुडैय तलैगळिऩ् मेऱ्‌ किळम्बि विसेषमागप् परवि, - सण्बगम् मुदलिय सॆम्मलर्गळाले ऒरु मेऱ्‌कट्टि अमैक्कप्पट्टुळदो ' ऎऩ्ऱु उत्प्रेक्षिक्कत् तक्कदाय् विळङ्ग, अत्तगैय मेऱ्‌कट्टियिऩ् कीऴे अरवणैयिऩ् मीदु पळ्ळिगॊण् डरुळानिऩ्ऱ अऴगिय मणवाळऩै सेवित्त मात्तिरत्तिलेये “कालाऴुम् नॆञ्जऴियुम् कण्सुऴलुम्" ऎऩ्ऱबडि सैदिल्यम् पिऱन्दु तरित्तु निऱ्‌क मुडियाद अवस्तै विळैयुङ्गाल् अव्वऴगिय मणवाळऩुडैय तिरुक्कण्णोक्कत्तिले निलावुगिऩ्ऱ इरण्डु तिरुमणत् तूण्गळै अवलम्बमागप् पऱ्‌ऱिक्कॊण्डु तरित्तु निऩ्ऱु, वॆगुनाळाग इऴन्द इऴवु तीर स्तोत्रम् पण्णुम्बडियाऩ पाक्कियम् ऎऩ्ऱैक्कु वाय्क्कुमो? ऎऩ्गिऱार्। (इरण्डामडिक्कु इङ्गु अडियेऩ् पॊरुळुरैत्तवाऱु पॆरियवाच्चाऩ् पिळ्ळै वियाक्कियाऩत्तुक्कुच् चिऱिदु माऱुबडुमायिऩुम् अन्वयत्तिऩ् ऎळिमैयैक्करुगि अव्विरोदम् सह्यमागक् कडवदु।) तुदम्-पावेक्सप्रत्ययान्दमाय् स्तोत्रमॆऩ्ऩुम् पॊरुळदाऩ स्तुदसप्तम् तुदमॆऩ विगारप्पट्टदु। ‘तुदम्' ऎऩ्बदुम् कीऴ्प्पाट्टिल् वन्द तुत्तिये ऎऩ्बारुमुळर्। विदाऩम्-वडसॊल्। ऎम्बॆरुमाऩुक्कु ऒव्वॊरुसमयत्तिल् ऒव्वॊऩ्ऱै मेऱ्‌कट्टियाग उत्प्रेक्षिप्पर्; “ विऩदै सिऱुवऩ् सिऱगॆऩ्ऩुम् मेलाप्पिऩ् कीऴ्वरुवाऩै ”- (नाय्च्चियार् तिरुमॊऴि) ऎऩ्ऱु पॆरिय तिरुवडियिऩ् सिऱगै मेऱ्‌कट्टियागक् कूऱिऩाळ् आण्डाळ्; " तुऩ्ऩिय तारगैयिऩ् पेरॊळि सेरागासमॆऩ्ऩुम् विदाऩत्तिऩ् कीऴाल्” (पॆरिय तिरुमडल्) ऎऩ्ऱार् तिरुमङ्गैयाऴ्वार्। नागमुमिऴ्न्द सॆन्दीयै विदाऩ मागक् कूऱुगिऩ्ऱार् इव्वाऴ्वार्, सॆन् दीविदाऩत्तिऩ् कीऴ् करिय तिरुमेऩिप्पॆरुमाळ् पळ्ळि कॊण्डिरुप्पदऩ् पाjक सोबैयै अनुबविप्पवर् पोलक् “ कायाम्बू मलर्प्पिऱङ्गलऩ्ऩ ' ऎऩ्गिऱार्। - अऴगिय कायाम्बूक्कळाले तॊडुक्कप्पट्ट तॊरुमालैगॊल् साय्न्दु किडक्किऱदु !' ऎऩ्ऱु निऩैक्कुम्बडियिऱे यिरुप्पदु। कडि-कावल् मदिळ्, वासऩै। अरणागप् पोरुम्बडियाऩ सप्तप्रागारङ्गळैयुडैय तिरुवरङ्गमॆऩ्ऱुमाम्। (मायोऩ्) मायऩ् मायोऩ् ऎऩच् चिऱुबाऩ्मैऩगर वीऱ्‌ऱयलगरम् ओगारमायिऱ्‌ऱु। (मणत्तूणे पऱ्‌ऱिनिऩ्ऱु) अऴगिय मणवाळऩ् सन्निदियिल् कर्बक्रुहत् तण्डैयिलिरुक्कुम् इरण्डु तूण्गळुक्कुत् “तिरुमणत्तूण्” ऎऩ्बदु सम्ब्रादायत् तिरुनामम्। मणम्। “मणत्तूणरुगिल् निऩ्ऱुगॊण्डु” ऎऩ्ऩामल् “पऱ्‌ऱि निऩ्ऱु” ऎऩ्ऱदऩ् उट्करुत्तै श्रीरङ्गराजस्तवत्तिल् पट्टर् वॆळियिट्टरुळिऩार्। “सेष॥॥याम:” अऴगिय मणवाळऩुडैय तिरुक्कण्णोक्कमागिऱ अमुदवाऱ्‌ऱिऩ् पॆरु वॆळ्ळमाऩदु अनुबविक्क इऴिन्दवर्गळै ऒरुमित्तु निलैनिऩ्ऱु अनुबविक्क वॊणणादबडि तूक्कित्तळ्ळि असैक्कुमळविल्, अवर्गळ् अवलम्बमागप् पऱ्‌ऱिक्कॊण्डु निऱ्‌पदऱ्‌काग नाट्टप्पट्टुळ्ळवैबोऩ्ऱ तिरुमणत्तूण्गळैप् पऱ्‌ऱुवोम् ऎऩ्बदु इन्द च्लोगत्तिऩ् करुत्तु। अऴगिय मणवाळऩदु तिरुमेऩियिऩ् परिमळम् इरण्डु तूणागप् परिणमित्तु उरुवॆडुत्तु निऱ्‌पदाल् “तिरुमणत्तूण्”  ऎऩ्ऱु तिरुनाममायिऱ्‌ऱु ऎऩ्बर्। ऐञ्ञूऱु-ऐन्नूऱु - ञगर नगरप्पोलि,
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In the first pAsuram, AzhwAr was longing to have dharSan of emperumAn, with his eyes. In this pAsuram, he longs to praise emperumAn with his tongue.
+
+*vAyOr IraingyURu thudhangaL Arndha  
+   vaLai udambil azhal nAgam umizhndha sendhI  
+vIyAdha malarchchenni vidhAnamE pOl  
+    mEnmElum miga engum parandhu adhankIzh  
+kAyAm pU malarp piRangal anna mAlai  
+    kadi arangaththu aravaNaiyil paLLi koLLum  
+mAyOnai maNaththUNE paRRi ninRu  
+    vAyAra enRu kolO vAzhththu(m) nALE*
+
+**Word-by- meanings**
+
+*thudhangaL Arndha* – full of praises \[for emperumAn\]  
+*vAy Or IraingyURu* – with the thousand mouths, which have no match  
+*vaLai udambil* – having a divine form with white complexion  
+*azhal* – spitting fire (such that enemies cannot approach)  
+*nAgam* – ananthAzhwAn (AdhiSEshan)  
+*umizhndha* – spitting without any break  
+*sem thI* – reddish fire  
+*vIyAdha malar senni* – for emperumAn’s divine crown which is always fresh  
+*vidhAnamE pOl* – like a canopy  
+*engum* – everywhere  
+*mEnmElum* – over and above that  
+*parandhu miga* – well spread-out  
+*adhan kIzh* – below that fire  
+*kAyA pU piRangalanna* – one who is a like a garland strung with purple flowers  
+*mAlai* – being the supreme entity  
+*kadi arangaththu* – inside the temple fortified with protective walls  
+*aravaNaiyil* – on the mattress of thiruvananthAzhwAn  
+*paLLi koLLum* – one who has reclined  
+*mAyOnai* – one who has wondrous activities  
+*maNaththUNE paRRi ninRu* – holding on to the two huge \[fragrant\] pillars in front of periya perumAL  
+*en vAyAra vAzhththum nAL* – that time when I can praise to the satiation of my tongue  
+*enRu kolO* – when will it occur?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is lying on the white mattress of AdhiSEshan, like a garland strung with purple flowers. AdhiSEshan has a thousand tongues with which he is praising emperumAn. He is also spitting fire so that enemies will not dare approach anywhere near emperumAn. When will I get to worship and praise that emperumAn who is inside SrI rangam, fortified with protective walls?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**vAyOr IraingyURu thudhangaL Arndha** – when yaSOdhaip pirAtti kept infant krishNa on her lap, as an outlet for her extreme happiness, she praised him with her sweet words. In a similar manner, thiruvananthAzhwAn (AdhiSEshan) gave his lap to emperumAn to recline. As an outlet for the extreme happiness, he took a thousand heads in order to praise emperumAn. The thamizh word *thudham* is a modification of the samaskrutham word *sthutham*, which refers to praising with one’s mouth.
+
+**vaLai udambil azhal nAgam** – AzhwAr says that thiruvananthAzhwAn has a white complexion and emits poison in order to prevent enemies from approaching emperumAn.
+
+**umizhndha sendhI vIyAdha malarchchenni vidhanamE pOl mEnmElum miga engum parandhu adhan kIzh** – under the canopy of engulfing fire, emitted continuously by AdhiSEshan through his thousand mouths.
+
+**vIyAdha malarchchenni** – this refers to emperumAn decorating his crown with flower garlands which will never wither.
+
+**vidhAnamE pOl** – the fire emitted by AdhiSEshan is like a canopy for emperumAn.
+
+**kAyAm pU malarppiRangal anna mAlai** – emperumAn appears like a garland strung with beautiful, purple-coloured flowers. *mAl* – a great person
+
+**kadi arangaththu aravaNaiyuil paLLi koLLum** – inside the huge temple in SrI rangam, which has been fortified with walls which lend protection to the town, emperumAn is reclining on AdhiSEshan who has deep affection towards emperumAn. The term *kadi* refers to blocks; here it refers to the huge compound walls which protect the town.
+
+**mAyOnai** – one who has amazing activities. Just as it has been said in SrI rAmAyaNam sundhara kANdam SlOkam 88-25  
+*vAyasEna thathas thEna balavathkliSayamAnayA* I *sa mayA bhOdhitha: SrImAn sukhaSuptha: paranthapa*:  
+(Subsequently, SrI rAma, who was sleeping comfortably and who looked handsome because of that, and who burns enemies, was awakened by me who was troubled by that demon crow). emperumAn has an amazing quality about himself due to his reclining posture.
+
+**maNaththUNE paRRi ninRu** – Here, the term *maNam* refers to *naRumaNam* which means fragrance. Holding on to the two pillars which are fragrant, and which are present just before the sanctum sanctorum of periya perumAL. Based on this, parASara Bhattar too, in his SrI rangarAjasthavam pUravaSathakam 59^(th) SlOkam mercifully says *AmOdha sthambhadhvayam* – the two fragrant pillars. The opinion here is that one has to hold on to the two pillars in order to prevent from being carried away by the flood which emanates from emperumAn’s beauty of excessive happiness.
+
+**vAyAra enRukoLo vAzhththum nALE** – upon having dharSan (vision) of emperumAn, the immediate kainkaryam (service) that one indulges in, is to praise him. Carrying out *mangaLASAsanam* (praising emperumAn) is the only *purushArtham* (benefit) of seeing him; there is no other benefit.
+
+Next, we will take up the third pAsuram in this decad.
 </details>
 </details>
 </details>
@@ -631,6 +805,73 @@ It is the duty of sEshan [servants] to praise the Master [SEshi] to seek His day
 पिरमऩ् वायारवाऴ्त्तिक् कण्णारक्कण्डु कळिक्कुम्बडियावुम्, सगललोगङ्गळिऩुडैयवुम् आविर्प्पावत्तुक्कुक् कारणमागिय तिरुनाबिक्कमलम् नऩ्गु विळङ्गुम्बडियागवुम् तिरुवऩन्दाऴ्वाऩ् मीदु साय्न्दरुळानिऩ्ऱ पॆरियबॆरुमाळै आरादिक्किऩ्ऱ अडियार्गळोडुगूड अडियेऩुम् आरादिक्कुम्बडि अन्द तिव्यसन्निदाऩत्तिऱ्‌कुप्पोय्च् चेरुम् पाक्कियम् ऎऩ्ऱैक्कु वाय्क्कुमो? ऎऩ्गिऱार्। ऎम्माण्बिऩ्-तुदिप्पदऱ्‌कु उऱुप्पाऩ वाक्तेवियै ऎप्पोदुम् तऩ्वसमागक् कैक्कॊण्डिरुक्कुम् अदिसयत्तैयुडैयवऩ् ऎऩ्बदु उट्करुत्तु। पट्टर् इप्पासुरत्तैप् पॆरुम्बालुम् तिरुवुळ्ळम्बऱ्‌ऱिये श्रीबङ्गराजस्तव उत्तर सदगत्तिल् “सर्गा॥।वर्ज्तै:” ऎऩ्ऱ च्लोगमरुळिच्चॆय्दारॆऩ्ग। “नाऩ्गु नाविऩालुम्” ऎऩ्ऱाल् पोदुमे; मीण्डुम् “ईरिरण्डु मुगमुङ्गॊण्डु” ऎऩ्बाऩेऩ्? नाविऩाऱ्‌ सॊल्वदु वेऱुम् मुगत्तिऩाऱ्‌ सॊल्वदु वेऱुमायिरुक्कुमो? इदु पुनरुक्ति [कूऱियदु कूऱल्] ताऩे? ऎऩ्ऱु सङ्गै पुऱक्कक्कूडुम्। ‘नाऩ्मुगऩुडैय पाक्कियमे पाक्कियम्’ ऎऩ्गिऱ मगिऴ्च्चियालुम् अवऩ् पॆऱ्‌ऱ पेऱु नमक्कुक् किडैप्पदु अरुमैयागिऱदे ऎऩ्गिऱ वयिऱ्‌ऱॆरिच्चलालुम् मदिमयङ्गि इङ्ङऩमरुळिच् चॆय्गिऩ्ऱार् ऎऩ्ऩलाम्। सन्दोषत्तिऩालुम् वयिऱ्‌ऱॆरिच्चलालुम् सॊल्लुम्बोदु इङ्ङऩम् निगऴ्वदै उलगवऴक्किलुम् काणलाम्। अयऩ्-‘अज:’ अ-विष्णुविडमिरुन्दु, ज:-पिऱप्पवऩ् ऎऩ्ऱु पॊरुळ्। इप्पॆयर्दाऩे विष्णुवुक्कुम् निगऴ्वदुण्डु-अप्पोदु पिऱप्पिलि ऎऩ्ऱु पॊरुळ्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr expresses his longing to be with the followers of emperumAn and proffer flowers at emperumAn’s divine feet.
+
+*em mANbil ayan nAngu nAvinAlum*  
+*    eduththEththi IriraNdu mugamum koNdu*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*em mANbil ayan* – brahmA, who has greatness in all ways  
+*nAngu nAvinAlum* – with his four tongues (which were created to praise emperumAn)  
+*eduththu Eththi* – worshipping, appropriate to his eagerness  
+*IriraNdu mugamum koNdu* – with the four faces (created to recite the four vEdhams)  
+*emmAdum* – on all sides  
+*ezhil kaNgaL ettinOdum* – with eight beautiful eyes  
+*thozhudhu* – with folded hands  
+*Eththi* – praising  
+*inidhu irainja ninRa* – one who stood to prostrate (at the divine feet of emperumAn, to worship him)  
+*sem pon ammAn than* – golden hued emperumAn who is most desirable, his  
+*kamala malar* – lotus flower’s  
+*koppUzh thOnRa* – divine navel to appear  
+*aNi arangaththu* – in the temple which is like an ornament for samsAram (materialistic realm)  
+*aravu aNaiyil paLLi koLLum* – reclining atop thiruvananthAzhwAn (AdhiSEshan)  
+*ammAn than* – the supreme being’s  
+*adi iNaikkIzh* – under the divine feet  
+*alargaL ittu* – proffering flowers  
+*angu adiyavarOdu* – with \[emperumAn’s\] followers, there  
+*aNugum nAL*– the day that I approach  
+*enRu kolO* – when is it?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+Golden-hued emperumAn is reclining on the mattress of thiruvananthAzhwAn, with his divine navel, which is like a lotus flower, appearing, inside the temple at SrI rangam which is like an ornament for samsAram. brahmA, who has four tongues with which to praise emperumAn, four faces with which to recite the four vEdhams, eight eyes which appear on all sides and with folded hands, is waiting to prostrate (at the divine feet of such emperumAn). When will I approach that emperumAn to proffer flowers at his divine feet and be together with his followers?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**em mANbil ayan** – brahmA, who has greatness in all ways, viz. he is without any shortcoming in praising and worshipping emperumAn. AzhwAr describes this further…
+
+**nAngu nAvinAlum** – with four tongues which are the implements for praising emperumAn.
+
+**eduththEththi** – to praise emperumAn appropriate to his level of eagerness and desire.
+
+**IriraNdu mugamum koNdu** – with four faces which have been formed to recite the four vEdhams.
+
+**emmAdum** – in the front, back as well as on all the sides
+
+**ezhil kaNgaL ettinOdum** – he realised the benefit of having many eyes to enjoy \[emperumAn’s\] beauty.
+
+**thozhudhEththi inidhu irainja ninRa** – (brahmA) stood to worship, praise and prostrate to emperumAn, urged by his love towards emperumAn
+
+**sem pon ammAn than malark koppUzh thOnRa** – being desired just like reddish gold, emperumAn is splendorous with his lotus like navel, which is responsible for the creation of all entities in samsAram
+
+**aNi arangaththu aravaNaiyil paLLi koLLum ammAn than** – SrI rangam is like a jewel for samsAram. emperumAn is lying atop thiruvananthAzhwAn inside that SrI rangam. His ….
+
+**adi iNaik kIzh alargaL ittu** – offering flowers at his divine feet. Offering flowers is representative of carrying out other kainkaryams (services) such as offering fragrance sticks, lamp etc.
+
+**angu adiyarOdu enRu kolO aNugu nALE** – When will I stand together with other devotees of emperumAn who carry out kainkaryams? While nammAzhwAr desired to be with followers in SrI vaikuNtam, just as he had said in thiruvAimozhi 2-3-10 “*adiyArgaL kuzhAngaLai udan kUduvadhu enRu koLo*” (when will I be together with groups of followers?), this AzhwAr expresses his desire to be with followers in *bhUlOka vaikuNtam* (SrI rangam is referred to as SrI vaikuNtam on earth).
+
+We will next take up the fourth pAsuram in this decad.
+</details>
+</details>
 </details>
 ## ०४ माविऩै वाय् पिळन्दु उगन्द मालै वेलै
 
@@ -747,6 +988,71 @@ shriyai samastacidacidvidhAnavyasanaM hareH a~NgIkAribhiraalokaiH saarthayantyai
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 कुदिरै वडिवङ्गॊण्डु तऩ्ऩैक् कवळङ्गॊळ्ळवन्द केसियॆऩ्ऩु मसुरऩैक् कॊऩ्ऱु तऩ्ऩै नित्यानुबाव्यऩाग उबगरित्तरुळिऩवऩुम्, कडलैक् कण्डाऱ्‌ पोले वडिवैक्कण्डबोदे ताबत्रयमुम् तीरुम्बडियिरुप्पवऩुम्, अरियऩ सॆय्दु आच्रिदरैक् काप्पाऱ्‌ऱिऩवऩुम् परम योक्यऩुमाऩ श्रीरङ्गनादऩै नात्तऴुम् पॆऴत् तुदित्तु नऩ्मलर्गळैक् कॊणर्न्दु समर्प्पित्तु  ‘अडियेऩै आट्कॊळ्ळ वेणुम्’ ऎऩ्गिऱ प्रार्त्तऩै तोऱ्‌ऱक् कैगूप्पि निऱ्‌कुम्बडियाऩ पाक्कियम् ऎऩ्ऱैक्कु  वाय्क्कुमो ऎऩ्गिऱार्। ऎम्बॆरुमाऩुडैय ऒप्पुयर्वऱ्‌ऱ पोक्यदैक्कु अवऩुडैय तिव्य कुणङ्गळै प्रदिबादिक्किऩ्ऱ तिरुवाय्मॊऴि मुदलिय तिव्य प्रबन्दङ्गळुम् श्रीरामायणम् मुदलिय इदिहास पुराणङ्गळुन् दविर वेऱॊऩ्ऱुम् ऒप्पुच्चॊल्लत् तगामैयाल् “अन्दमिऴिऩिऩ्बप्पाविऩै अव्वडमॊऴियै” ऎऩ्ऱार्। ‘ताविवैयङ्गॊण्ड तडन् दामरैगट्के' ऎऩ्ऱ विडत्तिऱ्‌पोल् मुऱ्‌ऱुवमै। इन्द सामानादिगरण्यम् प्रदिबात्य प्रदिबादग पावत्तैप् पऱ्‌ऱि यागवुमाम्, "अन्दमिऴिऩ्बप्पाविऩै" ऎऩ्ऱु ओदुवदु ऒव्वादॆऩ्ग। (पऱ्‌ऱऱ्‌ऱार्गळ् पयिलरङ्गम्) “सिऱ्‌ऱॆयिऱ्‌ऱु मुऱ्‌ऱल् मूङ्गिल् मूऩ्ऱु तण्डरॊऩ्ऱिऩर्,अऱ्‌ऱ पऱ्‌ऱर् सुऱ्‌ऱिवाऴु मन्दणीररङ्गमे” ऎऩ्ऱार् तिरुमऴिसैप्पिराऩुम्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr longs to praise emperumAn, proffer flowers and perform anjali.
+
+*mAvinai vAy piLandhu ugandha mAlai vElai*  
+*    vaNNanai en kaNNanai van kunRam Endhi*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*mAvinai vAy piLandhu* – tearing the mouth of the demon kESi (who came in the form of a horse)  
+*ugandha* – feeling happy (that an enemy of his followers has been destroyed)  
+*mAlai* – having affection towards his followers  
+*vElai vaNNanai* – having the complexion of ocean  
+*en kaNNanai* – being krishNa, who is easy to approach for me  
+*anRu* – on that day (when indhra created a hailstorm)  
+*val kunRam Endhi* – lifting the mighty gOvardhana hill  
+*Avinai uyak koNda* – one who protected cows  
+*Ayar ERRai* – head of herds-people  
+*amarargaL tham thalaivanai* – lord of nithyasUris (permanent dwellers of SrI vaikuNtam)  
+*am thamizhin* – with beautiful thamizh  
+*inbap pAvinai* – most enjoyable, similar to aruLichcheyal (dhivya prabandham)  
+*av vada mozhiyai* – being sweet like SrI rAmAyaNam in samskrutha language  
+*paRRu aRRArgaL payil* – the place where those who have given up attachment towards worldly pursuits, live permanently  
+*arangaththu aravaNaiyil paLLi koLLum* – one who is reclining atop thiruvananthAzhwAn, inside SrI rangam  
+*kOvinai* – SrI ranganAtha, the lord  
+*nAvuRa vazhuththi* – praising him till scars form on the tongue  
+*en than kaigaL koy malar thUy* – proffering the flowers plucked with my hands  
+*kUppum nAL* – the day when I can perform *anjali* (cup the palms together to worship)  
+*enRu kolO* – when will it be?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI ranganAthan, the lord, is reclining atop thiruvananthAzhwAn, inside the temple in SrI rangam. He is the one who had torn apart the demon kEsi and felt happy that he had destroyed the enemy of his followers; he protected cows and cowherds, as their leader, by lifting a strong mountain, gOvardhanam. He has the complexion of an ocean; he is the lord of nithyasUris. He is most enjoyable through the divine hymns in thamizh as well as in samskrutham. SrI rangam is the place where his followers, who have given up attachment with worldly materials, reside permanently. When will I go there, sing his praises until scars form on my tongue and proffer flowers, which were plucked by my hands, at his divine feet?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**mAvinai vAy piLandhu ugandha mAlai** – emperumAn showed that he is one with deep affection towards his followers by killing a demon who came in the form of a horse by tearing his mouth effortlessly and feeling happy that he was able to destroy the enemy of his followers.
+
+**vElai vaNNanai** – even if he nurtures the enemies of his followers instead of destroying them, he makes his followers to be deeply engaged with him through his cool, ocean-like complexion.
+
+**en kaNNanai** – not only does he have mere beauty of form, he is also submissive towards me.
+
+**van kunRam Endhi Avinai anRu uyakkoNda Ayar ERRai** – *van kunRam Endhi* – this could be construed either as a strong hill which would not move when indhran caused hail storm or as a strong hill which will remove the ennui of his followers. *Avinai anRu uyak koNda*– he is the one who protected cows which do not even know how to express gratitude. *Ayar ERRai* – he is highly distinguished when compared with other herds-people who are of his age.
+
+**amarargaL tham thalaivan** – he is greater than nithyasUris who have eminence similar to his eminence. He is their lord.
+
+**andhamizhin inbappAvinai** – he is sweet like the aruLichcheyal pAsurams (divine hymns) as brought out by AzhwAr’s first pAsuram *iruL iriyach chudar maNigaL imaikkum neRRi*.
+
+**avvadamozhiyai** – he is sweet like SrI rAmAyaNam which has been written in samskrutham language and which is praised by everyone. Through these two terms, AzhwAr clearly brings out the fact that emperumAn is more beautiful and brings more happiness than aruLichcheyal pAsurams and great granthams (samskrutha compositions) such as SrI rAmAyaNam
+
+**paRRaRRArgaL payilarangaththu aravaNaiyil paLLikoLLum kOvinai** – he is reclining on thiruvananthAzhwAn, as the *swAmy* (lord) of his followers who have held on only to him, after rejecting all the worldly pursuits as useless, and who have taken residence in SrIrangam.
+
+**nAvuRa vazhuththi** – praising him until the tongue gets scarred.
+
+**endhan kaigaL koy malar thUy enRu kolO kUppu nALE** – when will it be that I can proffer flowers and other materials for his divine worship until my hands get scarred and I am able to cup my palms together in *anjali* posture?
+
+We will take up the 5th pAsuram in this decad, in the next article.
 </details>
 </details>
 </details>
@@ -903,6 +1209,60 @@ In the middle of the island formed by the two CauvEri rivers (koLLidam and Cauve
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 तुम्बुरु नारदर् मुदलिय मुऩिवर्गळ् पगवत्कुणङ्गळै इऩिय इसैयुडऩ् वीणैयिलेयिट्टुप् पाडिक्कॊण्डुम्, नाऩ्मुगऩ् मुगङ्गळालुम् नाऩ्गु वेदङ्गळै ओदिक्कॊण्डुम् वणङ्गप् पळ्ळिगॊण्डरुळानिऩ्ऱ पॆरियबॆरुमाळै नाऩ् सेविक्कप् पॆऱुवदुम्, अरसाट्चिक्कु एऱ्‌पप् पूमुडि सूडिक्किडक्किऩ्ऱ ऎऩ्दलै अवऩुडैय तिरुवडियै मुडिसूडप् पॆऱुदलुम् ऎऩ्ऱैक्कु वाय्क्कुमो? ऎऩ्गिऱार्। इऩ् इसै याऴ् कॆऴुमि-इऩिय इसैयैयुडैत्ताऩ वीणैयै अप्यसित्तु ऎऩ्ऱुमाम्। तॊऩ्मऱैनूल् तोत्तिरत्ताल्-“वेदाक्षराणि॥।नसंसय:’ ऎऩ्ऱदु काण्ग। स्तोत्रमॆऩ्ऱ वडसोल् तोत्तिरमॆऩत्तिरिन्ददु। मलर्गगण्-कण्-ऎऴऩुरुबु।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr is longing to worship emperumAn with his head, in this pAsuram.
+
+*iNaiyillA innisai yAzh kezhumi inbath*  
+*    thumburuvum nAradhanum iRainji Eththa*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*inbath thumburuvum nAradhanum* – thumburu and nAradha maharishi (celestial entities) who have attained happiness (through their music)  
+*iNaiyillA innisai* – having music which is unmatched and sweet  
+*yAzh kezhumi* – stringing their vINAs (stringed musical instruments)  
+*iRainji Eththa* – to praise (after falling at the divine feet of emperumAn)  
+*thuNai illA* – without any match  
+*thol maRai nUl thOththiraththAl* – with hymns from the sacred vEdhas (religious texts) which are timeless  
+*thol malar kaN ayan* – brahmA, who is residing on the divine navel which is always permanent  
+*vaNangi OvAdhu Eththa* – to keep praying continuously (at the divine feet)  
+*maNi mAda mALigaigaL* – mansions which are studded with gemstones  
+*malgu selvam* – having opulence in abundance  
+*madhiL arangaththu aravaNaiyuil paLLI koLLum* – reclining on thiruvananthAzhwAn inside SrI rangam temple, fortified with protective walls  
+*maNivaNNan ammAnai* – sarvESvaran (lord of all) who is having a beautiful form  
+*kaNdu koNdu* – prostrating before him, without break  
+*en malar senni* – my head, which is decked with flowers  
+*vaNangum nAL enRu kolO* – when will I worship him at his divine feet?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+SrI ranganAthan is worshipped and praised by celestial entities such as thumburu and nAradhar, with their stringed instruments, which are without any match. brahmA, who resides on the divine navel of that emperumAn, is worshipping him through hymns from the most sacred texts, vEdhas, without any break. That emperumAn is reclining on thiruvananthAzhwAn, inside the temple at SrI rangam. SrI rangam is a town, where mansions are studded with gemstones, and has abundant opulence. When will I worship the divine feet of that emperumAn, who has a beautiful form, with my head?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**iNaiyillA innisai yAzh kezhumi** – playing on the music instrument *yAzh* (a stringed instrument, similar to vINA), which has no match, and which produces sweet music
+
+**inbath thumburuvum nAradhanum iRainji Eththa** – thumburu and nAradha maharishi (celestial entities) who are in a blissful state because of the music, fall at the divine feet of emperumAn and praise him.
+
+**thuNaiyillA thonmaRai nUl thOththiraththAl** – with hymns from SAsthrams (sacred texts) such as the ancient vEdhams which have no match, and ithihAsas and purANas which explain vEdhams. The opinion is that all these sacred texts were created to praise emperumAn.
+
+**thonmalarkkaN ayan vaNangi OvAdhu Eththa** – as brahmA, who was created first from (emperumAn’s) divine navel, prostrated at the divine feet of emperumAn and praised him without a break.
+
+**maNi mAda mALigaigaL malgu selvam** – having mansions and palaces which are embedded with invaluable ruby stones, and which possess opulence
+
+**madhiL arangaththu aravaNaiyil paLLi koLLum** – one who is reclining on thiruvananthAzhwAn, inside the huge temple in SrI rangam, which is protected with huge walls.
+
+**maNivaNNan ammAnaik kaNdu koNdu** – after having dharSan (seeing) emperumAn who has a beautiful divine form, like a bluish gemstone.
+
+**en malarchchenni enRu kolO vaNangu nALE** – AzhwAr is longing to know as to when his head, which is decorated with flowers, will bow down to the divine feet of such emperumAn.
 </details>
 </details>
 </details>
@@ -1073,6 +1433,67 @@ This slOkam is a direct echo of the passages from eigth paasuram of ThoNdaradipp
 "सप्रह्ना ससिवस्सेन्द्र:” ऎऩ्गिऱ च्रुदिच् चायैयिले "अयऩरऩिन्दिरऩ्" ऎऩ्गिऱार्। ‘हर:’ ऎऩ्ऱ वडसॊल् अरऩॆऩत् तिरिन्ददु। अऴित्तऱ्‌कडवुळ्। रजस् तमो कुणङ्गळ् विञ्जियवाऱे तेवदान्दरङ्गळैप् पऱ्‌ऱि योडुवदे मुऩिवर्गळिऩ् इयल्बादलाल्, तॆळिमदिसेर् ऎऩ्ऱ अडैमॊऴि कॊडुक्कप्पट्टदु: सत्वगुण प्रसुरराऩ महर्षिगळ् ऎऩ्ऱबडि; अऩ्ऱि, कर्मबावऩैयै विट्टु प्रहम्बावऩैयिले ऊऩ्ऱियवर्गळॆऩ्ऱुमाम्। “ सेरुमरङ्गत्तु” ऎऩ्ऱु अन्वयम्। उरगम्-वडसॊल्: उरसै कच्चदीदि उरग: मार्विऩाल् ऊर्न्दु सॆल्वदु ऎऩ्ऱु पॊरुळ्। तेवर्गळुम् तेवमादर्गळुम् मुऩिवर्गळुम् आरादनोबगरणङ्गळैक् कोण्डुवन्दु, तिरळ् मिगुदियाले ऒरुवरैयॊरुवर् नॆरुक्किदळ्ळिप् पुगुम्बडियाऩ कोयिलिले कण्वळर्न्दरुळागिऩ्ऱ पॆरियबॆरुमाळैयुडैय सॆन्दामरैक् कण्णैयुम् मुगसन्द्र मण्डलत्तैयुम् सेविक्कप्पॆऱ्‌ऱु, ‘पावियेऩुक्कुम् इप्पेऱु वाय्त्त अदिसयम् ऎऩ् कॊल्! ऎऩ्ऱु नॆञ्जुरुगुम्बडियाऩ नाळुम् वरप्पोगिऱदो! ऎऩ्गिऱार्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr longs to worship emperumAn such that his mind will melt.
+
+*aLimalar mEl ayan aran indhiranO(du) Enai*  
+*    amarargaL tham kuzhuvum arambaiyarum maRRum*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*aLi malar mEl ayan* – brahmA who is sitting atop a lotus flower which is teeming with beetles  
+*aran* – Sivan  
+*indhiranOdu Enai amarargaL tham kuzhuvum* – other groups of celestial entities along with indhran  
+*arambaiyarum*– celestial women such as rambA et al  
+*maRRum* – further  
+*theLi madhir sEr munivargaL tham kuzhuvum* – groups of wise sages such as sanaka et al, with clear knowledge (that SrIman nArAyaNa is the supreme lord for us all)  
+*undhi* – crowding each other  
+*thisai thisaiyil* – in all the directions that one could see  
+*malar thUvi senRu sErum* – strewing flowers and approaching  
+*kaLir malar sEr pozhil arangaththu* – in SrI rangam surrounded by gardens which have flowers which overflow with honey  
+*uragam ERi*– climbing atop thiruvananthAzhwAn  
+*kaN vaLarum*– closing his eyes (in semi-sleep)  
+*kadal vaNNar* – having the form of an ocean  
+*kamalak kaNNum* – having lotus-like eyes  
+*oLi madhi sEr thirumugamum* – having a divine face which resembles moon with cool rays  
+*kaNdu koNdu* – worshipping \[such emperumAn\]  
+*en uLLan* – my mind  
+*miga urugum nAL enRu kolO* – when will it melt fully?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is reclining on top of AdhiSEshan in SrI rangam, which is surrounded by gardens where flowers are overflowing with honey. Such emperumAn has the form of an ocean, lotus-like eyes and a divine face which resembles moon with cool rays. He is worshipped by barhmA, Sivan, various celestial entities including indhran, celestial women such as rambA, wise sages such as sanaka et al, who come from all the sides, strewing flower all along the way, as they approach SrI rangam. When will I worship such emperumAn such that my mind will melt fully?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**aLi malarmEl ayan aran indhiranOdu** – brahmA who is sitting on top of a lotus flower which is swamped by beetles, together with his son Siva and indhra who is mentioned along with these two in thaiththirIya upanishath nArAyaNavalli 11 “*sa brahmA sa Siva sEndhra*:” (brahmA, Siva and indhra are possessions of SrIman rArAyaNan)
+
+**Enai amarargaL tham kuzhuvum** – the groups of other celestial entities, apart from brahmA, Sivan and indhran
+
+**arambaiyarum** – celestial women such as rambA et al
+
+**maRRum theLi madhi sEr munivargaL tham kuzhuvum** – jIvAthmAs are classified as *brahmabhAvanA nishtar* (those who are deeply engaged with the supreme being), *karmabhAvanA nishtar* (those who are deeply engaged with carrying out their *karma* (activities appropriate to their past virtues and sins) and *ubhayabhAvanA nishtar* (those who are engaged with both supreme being and their *karma*). Until now, AzhwAr had spoken about *karmabhAvanA nishtar* and *ubhaya bhAvanA nishtar*. Now he is speaking about those who are deeply engrossed with the supreme being alone – sages such as sanaka, sanandhana, sanAthana, sanathkumAra et al, who have clear knowledge (about supreme being).
+
+**undhi** – all these entities are fighting with each other to take precedence over the rest (in approaching emperumAn).
+
+**thisai thisaiyin malar thUvich chenRu sErum** – they keep strewing flowers on all the sides and are approaching SrI rangam
+
+**kaLi malar sEr pozhil arangathtu uragam ERi** – getting on top of thiruvananthAzhwAn inside the temple at SrI rangam, which is surrounded by gardens where beetles are swarming on flowers
+
+**kaN vaLarum kadal vaNNar kamalakkaNNum** – one who is reclining in a divine posture, having the complexion of ocean and having lotus-like eyes
+
+**oLi madhi sEr thirumugamum kaNdu koNdu** – having dharSan of the divine face which has the splendour and coolness of moon
+
+**en uLLam miga enRu kolO urugu nALE** – when will my mind melt (after seeing such emperumAn)?
+</details>
+</details>
 </details>
 ## ०७ मऱन्दिहऴुम् मनमॊऴित्तु
 
@@ -1207,6 +1628,69 @@ Sri Hanuman also is said to be present with folded hands and tears of joy rollin
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 ऒऴित्तु, माऱ्‌ऱि, अडक्कि, तुऱन्दु, ऎत्ति ऎऩ्ऱ ऐन्दु विऩै यॆच्चङ्गळुम् निलैनिऱ्‌कुम् विऩैयैक् कॊण्डु मुडियुम् मुऩ्ऩडिगळिरण्डुम् श्रीवैष्णव लक्षणङ्गूऱुवऩ। “तिगऴुम् मऩम् मऱम् ऒऴित्तु” ऎऩ्ऱु अन्वयित्तु, विळाङ्गानिऩ्ऱ मऩत्तिल् निऩ्ऱुम् कॊडुमैयै नीक्कि ऎऩ्ऱुरैत्तलुमाम्। मऱम् -कॊलै, कोबम् कॊडुमै। वञ्जम् -वञ्जना ऎऩ्ऱ वडसॊऱ्‌ सिदैवु। । ऐम्बुलऩ्गळडक्कि" ऎऩ्बदु अत्याबगबाडम्; "वऩ् पुलऩ्गळ् ऎऩ्ऱ पाडमे मोऩैयिऩ्बत्तिऱ्‌कुच् चिऱक्कुम्; वियाक्कियाऩत् तुक्कुम् सेरुम्; प्रासीऩबाडमुमागुम्। इडर्प्पारत् तुऩ्बम् तुऱन्दु-“पारमाय पऴविऩै पऱ्‌ऱऱुत्तु” ऎऩ्गै। महत्ताऩ तुक्कत्तै विळैविक्कक्कूडियदुम्, मऩिदऩैक् कीऴे अमुक्कुवदिल् तलैच्चुमै पोऩ्ऱदुमाऩ पऴैयविऩैयै वेरोडु कळैन्दु ऎऩ्ऱबडि। (इरुमुप् पॊऴुदेत्ति।) इरण्डुम् मूऩ्ऱुम् ऐन्दु; पञ्ज कालबरायणर्गळाय् ऎऩ्ऱबडि। इदऩैच् चिऱिदु विवरिप्पोम्; - ऒरु तिऩत्तिऩ् पगऱ्‌पॊऴुदै प्राद:कालम्, सङ्गवगालम्, मत्याह्नगालम्, अबराह्कालम्, सायङ्गालम् ऎऩ्ऱु ऐन्दागप् पगुत्तु, सूर्योदयम् मुदल् अव्वाऱु नाऴिगै इवऱ्‌ऱिऱ्‌कु मुऱैये उरियवै ऎऩ्ऱु वरैयऱुत्तु, अबिगमनम्, उबादानम्, इज्या, स्वात्यायम्, योगम् ऎऩ्ऱ ऐन्दु ऒऴुक्कङ्गळैयुम् मुऱैये अन्द (प्राद:कालम् मुदलिय) ऐन्दु सिऱुबॊऴुदिलुम् अनुष्टिक्कुम्बडि पाञ्जरात्रम् मुदलिय आगमङ्गळ् कूऱुम्। इरविल् आसरिक्कवेण्डुवदुम् योगानुष्टानमे इवऱ्‌ऱिऩ् विवरम् वरुमाऱु:- मुदलाऱु नाऴिगैयागिय प्राद:कालत्तिले, स्नानम् सन्द्यावन्दऩम् जबम मुदलिय कालैक्कडऩ्गळैच् चॆय्दुमुडित्तुत् ताम् आरादिक्कवेण्डिय ऎम् पॆरुमाऩुडैय सन्निदियिऱ्‌सॆऩ्ऱु प्रदक्षिण नमस्कार स्तोत्रम् मुदलियवऱ्‌ऱाल् ऎम् पॆरुमाऩै उगप्पिक्कवेण्डुम्; इह्दु अबिगमनगाल नियमम्। अदऱ्‌कु अडुत्त सङ्गवगालत्तिले, पगवदारादनत्तुक्कु वेण्डिय सुत्तदीर्त्तम् सन्दऩम् पुष्पम् तूबदीबत्रव्यङ्गळ् मुदलियवऱ्‌ऱैयुम्, ऎम्बॆरुमाऩुक्कु अमुदु सॆय्विप्पदऱ्‌कु वेण्डिय पाल् तयिर् नॆय् तेऩ् मुदलिय वऱ्‌ऱैयुम् ऎम्बॆरुमाऩुक्कु अमुदु सॆय्विप्पदऱ्‌कु वेण्डिय अरिसि परुप्पु कऱियमुदु सर्क्करै नॆय् तयिर् पऴम् मुदलिय पोजनोबगरणङ्गळैयुम् सम्बादित्तुत् तॊगुत्तु सित्तञ् जॆय्यवेण्डुम्। इह्दु उबादानगाल नियमम्।  मूऩ्ऱावदाऩ मत्याह्न कालत्तिले, मात्याह्निगसनानमुम् मात्याह्निगच् चडङ्गुंसॆय्दु विदिमुऱै वऴुवादु पगवाऩुक्कुत् तिरुवारादनम् पण्णिप् पक्कुवमाऩ उणवुगळै अमुदु सॆय्वित्तु अङ्ङऩम् निवेदित्त उणवुगळै अदिदिगळोडु पुजिक्क वेण्डुम्। इह्दु इज्यागालनियमम्। अदऱ्‌कु अडुत्तदाऩ अबराह्न कालत्तिले, मोक्षमार्क्कत्तुक्कु उरिय वेद वेदान्द वेदान्दङ्गळैयुम् इदिहास पुराणङ्गळैयुम् मऱ्‌ऱुम् उरिय नुर्ल्गळैयुम् ताम् कऱ्‌ऱलुम् कऱ्‌पित्तलुम् वेण्डुम्। इदु स्वात्यायगालनियमम्। ईऱ्‌ऱदाऩ सायङ्गालत्तिले, मालैक्कडऩागिय सन्द्यावन्दऩत्तैच् चॆय्यत् तॊडङ्गि सूर्यास्तमऩमाऩ पिऩ्बु जबत्तैप् पूर्त्तिसॆय्दु इरवु पोजनानन्दरम् एगान्दमाग इरुन्दु ऐम्बॊऱिगळै यडक्कि प्राणामञ्जॆय्दु मऩत्तैप् परमात्माविऩिडत्ते निलैनिऱुत्ति पगवत्कुणानु सन्दाऩत्तोडु पळ्ळिगॊळ्ळवेण्डुम्। इदु योगागालनियमम्। इव्वाऱु अनुष्टिक्कुम् पागवदर् पञ्जगालबरायणर् ऎऩप्पडुवर्। ऎल्लैयिल्लात् तॊऩ्ऩॆऱिगळावऩ-वेदम् मुदलियवऱ्‌ऱुळ् विदिक्कप्पट्टुळ्ळ "सत्यम् वद तर्मम् सर" इत्यादि पल्लायिरम् नल्लॊऴुक्कङ्गळ्। निऩ्ऱवानिल्ला नॆञ्जिऩैयुडैयराय् ऒरुनाळ्, पऩ्ऩिरण्डु तिरुमण् काप्पुम् तिरुमणित्तावडमुम् तिगऴनिऱ्‌ऱलुम्, मऱ्‌ऱॊरुनाळ् अडैयवळैन्दाऩुडुत्तु वेसित्तॆरुवेऱ उलावुदलुमायिरामल् नऩ्ऩॆऱियिलेये ऎप्पोदुम् निलैत् तिरुक्कवेणुमॆऩ्गिऱदु। अऱम् - आन्रुसंस्मयम्; अदावदु ऎव्वुयिर्क्कुम् ऎव्विदमाऩ तीङ्गु सॆय्दलैयुम् नॆञ्जालुम् निऩैयादिरुक्कै।' '' अन्दण सॆऩ् पोर् अऱवोर् मऱ्‌ऱॆव्वुयिर्क्कुम् सॆन्दण्मै पूण्डॊऴुगलाऩ्।”) पाट्टडियिल् " मऱन्दिगऴु मऩमॊऴित्तु” ऎऩ्ऱदऩालुम् इन्द आन्रुसंस्मयमे कूऱप्पट्टदाम्। श्री वैष्णव लक्षणत्तिल् इदुवे मुक्किय मॆऩ्बदु तोऩ्ऱ इरट्टित्तुक् कूऱिऩरॆऩक् कॊळ्ग। इप्पाट्टिऱ्‌ कूऱियबडि, श्रीवैष्णव लक्षणम् नऩ्गु अमैयप् पॆऱ्‌ऱवर् नम् तर्सनत्तिले कूरत्ताऴ्वा ऩॊरुवरे ऎऩ्ऱु नम् मुदलिगळ् पलगालुम् ईडुबडुवर्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr longs to look at emperumAn, with tears in his eyes.
+
+*maRam thigazhum manam ozhiththu vanja mARRi*  
+*    aim pulangaL adakki idar bArath thunbam*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*maRam thigazhum* – full of qualities such as murder, anger, cruelty  
+*manam ozhiththu* – removing from the mind, with their traces  
+*vanjam mARRi* – getting rid of falsehood  
+*aim pulangaL adakki* – controlling the five senses such that they do not enter worldly pursuits  
+*idar bAram thunbam thuRandhu* – getting rid of the burden of *karma* (results of virtues and vices from previous births) which engender sorrow  
+*irumuppzhodhu Eththi* – worshipping five times in a day  
+*ellai illAth thol neRIkkaN nilai ninRa* – not slipping from the ancient limits which are countless* *  
+*thoNdarAna* – being followers (of emperumAn)  
+*aRam thigazhum manaththavar tham* – for SrIvaishNavas (followers of emperumAn) who have compassionate minds  
+*gadhiyai* – the distinguished goal  
+*ponni aNi arangaththu* – in beautiful SrI rangam which is surrounded by the river kAvEri  
+*aravaNaiyil paLLi koLLum* – one who is reclining on AdhiSEshan  
+*niRam thigazhum* – one who is beautiful  
+*mAyOnaik kaNdu* – to get to worship the amazing entity  
+*en kangaL nIr malga* – with my eyes shedding tears of joy  
+*niRkum nAL enRu kolO* – when will I stand?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is lying atop AdhiSEshan, inside the beautiful SrI rangam which is surrounded by the river kAvEri. He has a beautiful form and is an amazing entity. He grants superior refuge to his followers who have removed from their minds evil qualities such as murder, anger, cruelty, falsehood etc, along with their traces, who have controlled their senses such that they do not graze on worldly pursuits, who have got rid of karma which is a huge burden resulting in sorrow, who have not slipped from the good paths of yore, who have compassion towards others and who worship emperumAn five times in a day. When will I stand in front of that emperumAn and worship him, with tears of joy in my eyes?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**maRam thigazhum manam ozhiththu** – the term *maRam* refers to qualities such as murder, anger, cruelty etc towards someone. Getting rid of these qualities, with their traces, from the mind.
+
+**vanjam mArri** – getting rid of falsehood. Through these two verses, AzhwAr has spoken about getting rid of bad qualities from the mind. Next, he speaks about controlling the shortcomings in the five senses.
+
+**aim pulangaL adakki** – periyAzhwAr thirumozhi 5-2-3 says “*vanpulach chEvai adhakki*” – controlling five senses which are like strong bulls which stray into all lands for grazing.
+
+**idarp pArath thunbam thuRandhu** – amalanAdhipirAn 5 says “*bAramAya pazhavinai paRRaRuththu*” (severing connection with the dreadful load of old sins). Old deeds (both virtuous and sinful) always create sorrow. The opinion expressed here is that we should get rid of our connection with all the old deeds and overcome all the bad qualities mentioned above with the mercy of emperumAn.
+
+**iru muppozhudhu Eththi** – A day is divided into five parts – *upAdhAnam, abhigamanam, ijjyA, svAdhyAyam and yOgam* – starting from around 4 in the morning, each portion is of roughly of 2 ½ hours duration. During these times, keep praying to emperumAn appropriately, as *panchakAla pArAyaNar* (worshipping emperumAn on five occasions). Alternatively, a day is considered as morning, afternoon and evening. This will be *muppozhudhu* (three occasions). *irumuppozhudhu* will mean ‘the great three occasions’ and the meaning for this verse will be – praying to emperumAn during the great three times – in other words, worshipping him constantly.
+
+**ellaiyillAth thonnerikkaN nilai ninRa thoNdarAna** – SrI vaishNavas, who cannot be afflicted by anyone when they are engaged with the customary, ancient method of carrying out *thiruvaradhanam* (divine worship of emperumAn).
+
+**aRam thigazhum manaththavar tham gadhiyai** *–* one who is considered as the supreme refuge by these (SrI vaishNavas) who show mercy towards others as their basic nature.
+
+**ponni aNi arangaththu aravaNaiyil paLLi koLLum** – one who is reclining on top of the mattress of thiruvananthAzhwAn inside SrI rangam which is surrounded on all sides by the river kAvEri, just as it has been mentioned in thiruchchandha viruththam 55 “*ponni sUzh arangam*” (SrI rangam which is surrounded by kAvEri)
+
+**aNi arangam** – for this samsAra maNdalam, also called as leelA vibhUthi (materialistic realm), SrI rangam is like a decorative jewel.
+
+**niRam thigazhum mAyOnaik kaNdu** – looking at the amazing entity who is beauty personified. By the term *niRam thigazhum*, we can say that the quality ‘beauty’ too becomes great because it is holding on to him. The term *mAyOn* refers to one who has amazing activities.
+
+**en kaNgaL nIr malga enRu kolO niRku nALE** – when will I see his beautiful and divine form, feel ecstatic and shed tears of joy?
+
+We will take up the 8th pAsuram of this padhigam, next.
 </details>
 </details>
 </details>
@@ -1354,6 +1838,69 @@ Oh SarvesvarA! I AS THE BEARER OF LIMITLESS LOAD OF ANCIENT SINS am standing bef
 पञ्जायुदङ्गळुम्, तिरुवडि विष्वगसेनऩ् मुदलिय नित्यसूरिवर्क्कङ्गळुम् ‘अऴगिय मणवाळऩुक्कु ऎन्द समयत्तिल् ऎऩ्ऩदीङ्गु नेरिडुमो? अऩ्ऱु अदिनङ्गै पण्णि ऎप्पोदुम् नाऱ्‌पुऱमुम् सूऴ्न्दु कावलायिरुक्कत् तिरुवऩन्दाऴ्वाऩ् मीदु तिरुक्कण् वळर्न्दरुळानिऩ्ऱ पॆरिय पॆरुमाळै, सांसारिग सूगाबासङ्गळिलेये रुसि कण्डिरुक्कुमबडि महाबाबत्तैप् पण्णि नित्य कैङ्गरियत्तै इऴन्दु किडक्किऱ अडियेऩ् ऎऩ्ऱैक्कु सेवित्तु वाऴप्पोगिऱेऩ् ऎऩ्गिऱार्। इप्पासुरत्तै अडियॊऱ्‌ऱिये आऴ्वाऩ् श्रीवैगुण्ड स्तवत्तिल्: "त्वांसेविदम्॥॥पक्ष्मा" ऎऩ्ऱ स्लोगमरुळिच् चॆय्दारॆऩ्ग। पञ्जायुदङ्गळ् पुऱञ्जूऴ्गाक्कुक् तिऱत्तै, पट्टरुम् श्रीरङ्गराजस्तवत्तिल् - “ नाद॥।पञ्जायुदीम्" ऎऩ्ऱु अनुसन्दित्तरुळिऩर्। अगिलहेय प्रत्यनीग कल्याणैगदाऩऩाऩ सर्वेस्वरऩुक्कु ऒरु तीङ्गुम् नेरिडुवदऱ्‌कु प्रसक्कियुमिल्लामऱ्‌पोऩालुम् अस्ताने पयसङ्गिगळाऩ परिवर्गळ् प्रेमत्तिऩ् मिगुदियाले अऱिवुगलङ्गि ऎप्पोदुम् अवऩुक्कुक् काप्पिडुवदैये तॊऴिलागक् कॊण्डिरुप्पर्गळ् : "उऱगलुऱगलुऱगल् ऒण्सुडराऴिये सङ्गे! अऱ वॆऱि नान्दगवाळे अऴगिय सार्ङ्गमे तण्डे ! इऱवु पडाम लिरुन्द ऎण्मर् उलोगबालीर्गाळ्! पऱवैयरैया! उऱगल् पळ्ळियऱै कुऱिक् कॊण्मिऩ् " ऎऩ्ऱु - नित्यसूरिगळै यॆल्लाम् विळित्तु, नीङ्गळ् तूङ्गवेण्डा ; ऎप्पोदुम् पॆरुमाळुक्कुत् तिरुमेऩिक् कावलाग इरुङ्गळ्" ऎऩ्ऱारिऱे पॆरियाऴ्वारुम्। इऩ्बक्कलवि ऎऩ्ऱदऩाल्, तुऩ्बक्कलवियुम् ऒऩ्ऱु उण्डुबोले। अदावदु - " सम्च्लेषत्तुक्कु अडुत्तबडि विच्लेषम् नेरुम्' ऎऩ्गिऱ प्रसित्तियाले कलवि नेर्न्दवुडऩे मीण्डुम् पिरिवु नेरिडुगै। अङ्ङऩमऩ्ऱि सदाबच्यन्दि यनुबवत्तै विरुम्बुगिऱबडि। " कालार्न्द काल् - काऱ्‌ऱु; आर्न्द - उवमवुरुबु। सदि - मदि: ऎऩ्ऱवड सॊल् विगारम्। "सिऱैप्पऱवै पुऱङ्गाप्पच् चेऩैयर् कोऩ् पणिगेट्प॥॥॥॥। आयिरवाय् नासत्तिऩऱि तुयिलिऩिऩि तमर्न्दोय् " ऎऩ्ऱार् ऐयङ्गारुम्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr longs to see emperumAn, attain great happiness and sustain himself.
+
+*kOlArndha nedum sArngam kUnaRchangam*  
+*    kolaiyAzhi kodundhaNdu koRRa oL vAL*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*kOl Arndha* – being together with arrows  
+*nedum sArngam* – \[emperumAn’s\] bow, SrI *SArngam*, which appears huge  
+*kUn nal sangam* – SrI *pAnchajanyam*, the divine conch, which is bent because of the pride attained due to its experience with emperumAn  
+*kolai Azhi* – thiruvAzhi AzhwAn (divine disc, called as *sudharSan*) which annihilates enemies  
+*kodum thaNdu* – the mace *kaumOdhakI*, which creates fear among enemies  
+*koRRam oL vAL* – the sword, *nandhakam,* which is splendorous in its victories over enemies  
+*kAl Arndha kadum gathi* – having fierce speed just like the speed of wind  
+*garudan ennum* – called as *garudan*  
+*venRi paRavai* – *pakshirAjan* (the king among birds) who is ever victorious  
+*ivai anaiththum* – all these  
+*puRam sUzh kAppa* – while they protect, surrounding on all sides  
+*sEl Arndha nedum kazhani* – with fields filled with fish  
+*sOlai sUzhndha* – surrounded by gardens  
+*thiruvarangaththu aravaNaiyil paLLi koLLum*– one who is reclining on thiruvananthAzhwAn, inside SrI rangam  
+*mAlOnai* – emperumAn who is supreme  
+*valvinaiyEn* – I, who had committed great sins,  
+*kaNdu inbam kalavi eydhi* – worshipping him and attaining unmatched bliss  
+*vAzhum nAL enRu kolO* – when will I uplift myself?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn, who is lying atop AdhiSEshan inside the huge temple in SrI rangam is protected on all sides by his divine weapons: the bow, SrI SArngam, which is huge and is together with arrows, the divine conch, SrI pAnchajanyam, which is curved due to pride of being associated with emperumAn constantly, the divine disc, sudharSan, which annihilates enemies, the mace, kaumOdhakI, which creates fear among enemies and the sword, nandhakam, which glitters in its victorious deeds. He is also protected by garudan, the king among birds, who has the speed of wind and is always victorious. SrI rangam, is surrounded by fields which are full of fish, and is also surrounded by gardens. When will I, who had committed great sins, worship that emperumAn, who is supreme, and attain unmatched bliss, uplifting myself?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**kOlArndha nedum sArngam** – The term *kOl* refers to arrows. SArngam is the long bow, together with its arrows. Since the bow is always together with arrows, the opinion expressed here is that emperumAn holds the bow in a ready status, in order to destroy enemies. Just as it has been mentioned by nammAzhwAr in periya thiruvandhAdhi pAsuram 87, “*eppOdhum kai kazhalA nEmiyAn*” (being ever ready to use, he holds the disc in his hand, always).
+
+**kUn nal sangam** – due to the pride of tasting the nectar-like saliva of emperumAn always, SrI pAnchajanyam, the divine conch, appears to be bent in obedience. The term *nal sangam* shows that it has lot of *bhagavadh anubhavam* (being always involved with emperumAn)
+
+**kolai Azhi** – beginning with this weapon, four weapons are described here. Since they do not involve with emperumAn like pAnchajanyam but are engaged for killing enemies, they do not carry the adjective *nal* (good).
+
+**kolai Azhi** – the opinion here is that sudharSan, the divine disc, spends all the time available, by splitting the enemies into two parts.
+
+**kodum thaNdu** – the way emperumAn is holding his mace, kaumOdhakI, will create fear among his enemies and they will tremble and fall down.
+
+**koRRa oL vAL** – the divine sword, nAndhakam, manifests the opulence of emperumAn viz, he is the emperor for all the worlds. *koRRa* refers to being constantly victorious.
+
+**kAlArndha gadhi garudan ennum venRIk kadum paRavai** – having the power to fly at the speed of a cyclone, having the divine name of garudan (periya thiruvadi, the senior divine feet) \[when only the term *thiruvadi* is used, it refers to hanuman; the adjective periya is added to differentiate between the two\], he exhibits harshness towards enemies. Didn’t nammAzhwAr too mention mercifully in his thiruvAImozhi 2-6-8 “*pARippARi asurartham pal kuzhAngaL nIRezha pAy paRavai onRu …*” (various groups of demons were blown away to ashes by garudan who was attacking)!
+
+**ivai anaiththum puRam sUzh kAppa** – SrI rAmAyaNa yudhdha kANdam 25-33 SlOkam says “*rAma lakshmaNa gupthA sa sugrIvENa cha vAhinI* I *babhUva dhUrdharshatharA sEndhrairapi surAsurai*: II” (The army of monkeys was protected by SrI rAma, lakshmaNa as well as by sugrIva. Even armies of celestial entities led by indhra and armies of demons cannot oppose this army of monkeys). Just as SrI rAma was protecting, along with lakshmaNa, the army of monkeys on the shores of lankA, periya perumAL, who was worshipped by that SrI rAma, was protected by periya thiruvadi (garuda) and the five divine weapons, since periya perumAL was reclining on the mattress of AdhiSEshan.
+
+**sEl aRndha nedum kazhani sOlai sUzhndha thiruvarangaththu aravaNaiyil paLLi koLLum** – the huge temple in SrI rangam is surrounded by fields which are filled with fish; gardens also surround the temple. emperumAn is reclining on thiruvananthAzhwAn and is greater than everyone else; *mAl* – great. iLangOvadigaL, who composed the thamizh epic silappadhigAram, says “*periyavanai mAyavanaip pErulagamellAm viri kamal undhi udai viNNavanai*” (emperumAn, who is great, who is an amazing entity, who has a divine navel which is like a fully blossomed lotus and who is the lord of nithyasUris).
+
+**kaNdu inbak kalavi eydhi** – being together with periya perumAL and attaining unmatched bliss
+
+**val vinaiyEn enRu kolO vAzhu nALE** – one has to leave this samsAram (materialistic realm), attain nithya vibhUthi (spiritualistic realm) which is totally different from samsAram, in order to have dharSan of emperumAn. However, that supreme entity is reclining here itself, in nearby SrI rangam. AzhwAr says “I have done so many sins. When will I get to see that emperumAn and uplift myself?” His ministers were preventing him from proceeding to SrI rangam since he was the king.  Could he refer to carrying out his regal duties as sins? The opinion here is that any activity which prevents one from experiencing emperumAn is a sinful activity only.
+</details>
+</details>
 </details>
 ## ०९ तूराद मनक्कादल्
 
@@ -1495,6 +2042,62 @@ kidandhum irundhum ezhundhum geetham palapala paadi, nadandhum paRandhum kunitht
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 “इऩ्गऩिदऩियरुन्दाऩ्” (नल्ल पॊरुळ्गळैत् तऩिये अनुबविक्कलागादु) ऎऩ्ऱाऱ्‌पोल, पगवत्कुणङ्गळैत् तऩिये अनुबविक्कक् कूडादागैयाल्, अक्कुणङ्गळै वाय्विट्टुक् कदऱिऩालऩ्ऱि त्रुप्तिबॆऱ  मुडियादबडि करैबुरण्ड कादलैयुडैय पागवदर्गळिऩ् कोष्टियिले कलन्दु अवर्गळुडऩ् ऎम्बॆरुमाऩदु कीर्त्तिगळै वायारप्पाडि अदऩाल् आनन्दक्कण्णीर् पॆरुगप्पॆऱ्‌ऱु  ‘नमक्कुमऩ्ऱो इव्वनुबवम् किडैत्तदु!’ ऎऩ्गिऱ उळ्ळडङ्गाद पेरिऩ्बप् पॆरुमैयाले “मॊय्म्माम् पूम्बॊऴिऱ्‌ पॊय्गै” ऎऩ्गिऱ तिरुवाय् मॊऴियिऱ्‌पडि तलैगाल् तॆरियामल् तुळ्ळिक्कूत्ताडि, इप्पोदु सिम्हासनत्तिले मार्बु नॆऱित्तिरुक्कु मिरुप्पुत् तविर्न्दु आनन्द मिगुदियाले निलत्तिल् वीऴ्न्दु पुरळुम्बडियाऩ पाक्कियम् वाय्प्पदु ऎऩ्ऱैक्को? ऎऩ्गिऱार्। तूरादमऩक्कादल् सप्तादि विषयङ्गळै ऎव्वळवु अनुबवित्तालुम् ऎत्तऩैनाळ् अनुबवित्तालुम् सिऱिदुम् त्रुबदिडैयाद इन्दिरियङ्गळैयुडैयवर्गळिऩ् कोष्टियिल् निऩ्ऱुम् विलगि, ऎम्बॆरुमाऩै ऎव्वळवु अनुबवित्तालुम् पर्याप्ति पॆऱाद मॆय्यडियार्गळ् तिरळिले पुग विरुम्बुगिऱबडि। परवै काट्टुम् ऎऩ्ऱदु-कडलिऩ् अलैगळिऩ् कोषत्तुक्कु ओय्वु इल्लादाप्पोले कोयिलिल् वात्यङ्गळिऩ् मुऴक्कत्तुक्कु ओय्वु इल्लामैयाल् कडलै ऒत्तिरुक्किऩ्ऱ ऎऩ्ऱवाऱु। परवै-कडल् परवियदु: ऐ-करुत्ताय्प् पॊरुळ् विगुदि। पूदलत्तिल् इत्यादि-कण्णबिराऩ् तिरुववदरित्त आदन्दप् पॆरुमैयाले आय्प्पाडि आयर्गळ् ओडुवार् विऴुवाराऩाप्पोले निलत्तिल् उडम्बु तॆरियामल् वीऴ्न्दु पुरळ्वदुम् आनन्द परीवाहमेयाम्। तिरुमलैयिल् अङ्गप्रदक्षणम् मुदलियवै काण्ग। पूदलम् - वडसॊल्।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr longs to see emperumAn in SrI rangam, dance joyfully and roll on the ground in ecstasy.
+
+*thUrAdha manak kAdhal thoNdar thangaL*  
+*    kuzhAm kuzhumith thiruppugazhgaL palavum pAdi*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thUrAdha kAdhal manam* – having a mind which desires, without any shortcoming (in matters relating to emperumAn)  
+*thoNdar thangaL kuzhAm* – in the assembly of SrI vaishNavas  
+*kuzhumi*– mingling (with them)  
+*thiruppugazhgaL palavum pAdi* – reciting the divine names (of emperumAn) appropriate to his auspicious qualities  
+*ArAdha manakkaLippOdu* – with the insatiable happiness (due to that) in the mind  
+*azhudha kaN nIr* – with tears of joy shed from the eyes  
+*mazhai sOra* – growing like a rainfall  
+*ninaindhu urugi Eththi* – thinking (of emperumAn) (and due to that), praising him with a melting heart  
+*nALum* – every day  
+*sIr Arndha muzhavu Osai* – sound from musical instruments (an indication of opulence)  
+*paravai kAttum* – will point out to the sound from ocean  
+*thiruvarangaththu paLLi koLLum* – one who is reclining on thiruvananthAzhwAn inside SrI rangam  
+*pOr Azhi ammAnai* – sarvESvaran (lord of all) who holds the divine disc which is ever ready for battles  
+*kaNdu* – worshipping him  
+*thuLLi* – (due to that joy) dancing, head over heels  
+*bhUdhalaththil puraLum nAL* – the day that I roll over, on the earth  
+*enRu kolO* – when is it?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+AzhwAr says that he wishes to be in the assembly of SrI vaishNavas, reciting the divine names of emperumAn, appropriate to each of his auspicious qualities, with an insatiable happiness in his mind. He wishes to go to SrI rangam, listen to the music from various instruments, with the sound being similar to the sound from an ocean, with tears of joy flowing from his eyes, which will increase to a rainfall. He wishes to dance in joy, and roll on the floor in that happiness. He is wondering as to when all these would happen.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thUrAdha manakkAdhal thoNdar thangaL kuzhAm kuzhumi** – nammAzhwAr in his thiruvAimozhi pAsuram 5-8-6 had said “*thUrakkuzhi thUrththu enai nAL aganRiruppan*” lamenting that he was like samsAris (dwellers in materialistic realm), not satiated by his senses, despite experiencing through the five senses of *Sabdha* (hearing), *sparSa* (touching), *rUpa* (seeing) *rasa* (tasting) and *gandha* (smelling) continuously, for a long time. kulaSEkhara AzhwAr says in this pAsuram that he wishes to be in the assembly of SrI vaishNavas, who are not satiated despite repeatedly experiencing emperumAn.
+
+**thiruppugazhgaL palavum pAdi** – reciting the many divine names of that emperumAn which denote each of his auspicious qualities.
+
+**ArAdha manakkkaLippOdu azhudha kaNNIr mazhai sOra** – reciting his divine names brought insatiable happiness to the mind, leading to tears of joy which turned into a flood.
+
+**ninaindhurugi Eththi** – the act of reciting the divine names of emperumAn in the assembly of SrI vaishNavas made the heart to melt, thinking of emperumAn. Hence, those who saw this would say “words which came out, due to melting of the heart”. Worshipping this say…
+
+**nALum sIrArndha muzhavOsai paravai kAttum thiruvarangaththaravaNaiyil paLLi koLLum pOrAzhi ammAnaik kaNdu** – The sound of musical instruments played in the temple, which would appear to say “He is the possessor of the wealth of both leelA vibhUthi and nithya vibhUthi”, would remind one of the sound of an ocean. Worshipping such emperumAn who is reclining on the mattress of AdhiSEshan and holding the divine disc, which is ever ready to wage a battle….
+
+**thuLLi** – just as nammAzhwAr had said in thiruvAImozhi 3-5-4 “*kumbidu nattamittAdi*” (bowing down and dancing), dancing  head over heels.
+
+**bhUdhalaththil enRu koLo puraLum nALE** – AzhwAr says “When will I forget sitting on the throne with pride and roll down on earth in great joy?”
+
+We will take up next, the 10th pAsuram in this padhigam.
 </details>
 </details>
 </details>
@@ -1650,6 +2253,77 @@ AndAL also mentions in Thiruppaavai (27th verse): Koodi irundhu kuLirndhElOr emp
 तेवर्गळुम् मनुषयर्गळुम् विलक्षण श्रीवैष्णवर्गळुम् वाऴवुम् पावङ्गळ् नीङ्गिप् पुण्णियङ्गळ् सॆऴिक्कवुमागक् कुडदिसैमुडियैवैत्तुक् कुणदिसैबादम् नीट्टि वडदिसै पिऩ्बुगाट्टित् तॆऩ्दिसै इलङ्गै पागवदर्गळैयुडैय कोष्टियिले सेर्न्दु अडियेऩुम् अवर्गळैप् पोले तिळैत्तु वाऴ्वदु ऎऩ्ऱो! ऎऩ्गिऱार्। इदिल् मुऩ्ऩिरण्डडिगळुक्कुत् तगुदियाग, " पूवो॥॥जगाम” ऎऩ्ऱ पुराणच्लोगत्तै उदाहरित्तरुळ्वर्। तिरुप्पळ्ळियॆऴुच्चियिल् अरुळिच्चॆय्दुळ्ळबडि तेवर्गळऩैवरुम् कोयिलेऱ वन्दु पडुगाडु किडप्परादलाल् अवर्गळ् उय्यक् कुऱैयिल्लै। अङ्गऩम् उय्वु पॆऱ्‌ऱ वाऩवर्गट्कु इडमादलाल् वाऩगमुम् उय्न्ददाम्। ''मण्णुलगिल् मऩिसरुय्य" ऎऩ्ऱविडत्तु उय्दालावदु जीवनमाय्, “तॊण्डर्वाऴ" ऎऩ्ऱविडत्तु वाऴ्च्चियावदु उज्जीवगमागक्कडवदु। विसेष ञाऩमिल्लाद सामान्य मऩिदर्गळ् उज्जीविक्क वेणुमॆऩ्ऱ करुत्तिऩ्ऱि, सोऱुविऱ्‌पऩै मुदलिय उदरबोषणत् तॊऴिल्गळुक्कागक् कोयिलै इरुप्पिडमाग उडैयायिरुप्पदाल् अवर्गळ् अव्वाऱु जीवित्तुप्पोम्बडि नम्बॆरुमाळ् सन्निदिबण्णि यिरुक्किऱारॆऩ्ब: अन्द जीवऩमुम् कालक्रमत्तिलॆ उज्जीवऩत्तिल् मूट्टि विडुमॆऩ्बदुम् उणात्तक्कदु। (तॆऩ्दिसै नोक्कि।) तऩदु अन्दरङ्ग पक्तऩाऩ श्रीविबीषणाऴ्वाऩुक्कागत् तॆऩ्दिसै नोक्किऩबडि। विबीषणाऴ्वाऩ् सिरञ्जीवियाय् ऎऩ्ऱुम् इलङ्गैयिल् वाऴ्न्दु वरुगिऩ्ऱा ऩॆऩ्बदु नूऱ्‌कॊळ्गै: “ विबीडण नम्बिक्कु, ऎऩ्ऩिलङ्गु नामत्तळवुम् अरसॆऩ्ऱ” ऎऩ्ऱार् पॆरियाऴ्वारुम्। कुऴुवु=उ - सारियै, 'कुऴवु' ऎऩ्बदु पिऴैये। सक्रवर्त्तियाय्प् पट् टङ्गट्टियिरानिऩ्ऱ तमक्कु श्रीवैष्णवर्गळ् तिरळिल् पुगुवदॆऩ्ऱाल् पाऴुम् मऩमाऩदु विरैविल् सम्मदिक्कमाट्टादे! ऎऩ्ऱ वरुत्तक्करुत्तुत् तोऩ्ऱ “याऩुम् इसैन्दु" ऎऩ्गिऱार्।
 </details>
 </details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+AzhwAr is longing to be in the assembly of SrI vaishNavas in the divine courtyard of the SrI rangam temple.
+
+*van peru vAnagam uyya amarar uyya*  
+*    maNNuyya maNNulagil manisar uyyAth*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*val* – not destroyed (even during *naimiththika* (that which happens for a cause) deluge)  
+*peru vAnagam uyya* – for the ethereal worlds such as *sathyalOkam* (where brahmA resides) to get uplifted  
+*amarar uyya* – for celestial entities (such as brahmA et al) to get uplifted  
+*maN uyya* – for earth to get uplifted  
+*maNNulagil manisar uyya* – for the chEthanas (jIvAthmAs) who were born on earth, to get uplifted  
+*migu thunbam thuyar agala* – for sins, which create deep sorrow, to disappear  
+*ayarvu onRu illA sugam vaLara* – for joy, which does not have any trace of sorrow, to grow  
+*agam magizhum* – having the joy (resulting from engagement with bhagavath anubhavam (matters relating to emperumAn))  
+*thoNdar vAzha* – for SrI vaishNavas to prosper  
+*anbodu* – with affection (towards vibhIshaNAzhwAn)  
+*then dhisai nOkki* – looking towards the southern side  
+*paLLi koLLum* – one who is reclining  
+*aNi arangan thiru muRRaththu* – in the divine courtyard inside SrI rangam temple  
+*migu inbam* – blissful  
+*adiyAr thangaL* – SrI vaishNavas’  
+*perum kuzhuvu kaNdu* – looking at the huge assembly  
+*yAnum isaindhu* – I too, being together with them  
+*udanE irukkum nAL* – worshipping with them  
+*enRu kolO* – when is that day
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is reclining inside the temple in SrI rangam, in order to uplift (a) ethereal worlds such as sathyalOkam etc, (b) all the celestial entities (such as brahmA et al) who are living in those words, (c) earth, (d) all the chEthanas who are living on earth; he is lying, looking in the southern direction, in order to make sins which create huge sorrow, to disappear, to nurture joy, without any trace of sorrow, so that his followers, the SrI vaishNavas, can prosper, having the joy which results from their attachment towards emperumAn. When will I be together with such SrI vaishNavas, inside the divine courtyard of that SrI rangam temple and worship emperumAn?
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**van peru vAnagam uyya amarar uyya** – worlds such as *brahmalOkam* (the place where brahmA resides) are such strong that even during *naimiththika praLayam* (deluge which happens during every *chathur yugam* (four epochs which together account for 43,20,000 years in our measurement)) they remain unaffected. For uplifting these worlds and the celestial entities who live in such worlds. In SrIranga mahAthmyam (great narration about SrI rangam), it has been written that brahmA and other celestial entities in those worlds had worshipped SrI ranganAthan, the presiding deity in SrI rangam under praNavAkAra vimAnam (the canopy over the garbhagraham), in that world \[before he was brought to earth by king ikshvAku\].
+
+**maNNuyya maNNulagil manisaruyya** – from there, he came down to the earth, being worshipped by kings of ikshvAku clan, until the time of SrI rAma. Later, SrI rAma, as a token of his gratitude, gave periya perumAL to vibhIshaNAzhwAn. perumAL decided to stay in SrI rangam, as brought out by periyAzhwAr in his periyAzhwAr thirumozhi pAsuram 4-9-2 “*mannudaiya vibidaNaRkA madhiLilangai thisainOkki malarkkaN vaiththa en thiruvarangar*” (periya perumAL turned his face towards the southern side, looking, with his lotus-like eyes, at the fortified lankA for the sake of vibhIshaNa, who was opulent). Thus, showering his grace on vibhIshaNAzhwAn, emperumAn came from ayOdhyA to SrI rangam so that this world and all those who live here, would get uplifted.
+
+**thunbamigu thuyar agala** – in order to eliminate the sins which the jIvAthmAs (those who live in samsAram) endure, and which are the reason for their sorrow.
+
+**ayarvonRillAch chugam vaLara** – in order for the jIvAthmAs to lead a life in joy, which does not have even a trace of any sorrow
+
+**agamagizhum thoNdar vAzha** – for SrI vaishNavas, who attain great bliss only by experiencing emperumAn, to get uplifted
+
+**anbodu then dhisai nOkkip paLLi koLLum aNiyarangan thirumuRRaththu** – in the divine courtyard of the temple in SrI rangam inside which periya perumAL is reclining, looking in the direction of lankA where vibhIshaNAzhwAn is residing , after being crowned as the king there.
+
+**aNiyarangan** – the beautiful SrI rangam which periya perumAL has taken as his dwelling place.
+
+**adiyAr thangaL inbamigu perunguzhuvu kaNdu yAnum isaindhu** – \[kulaSEkhara AzhwAr says\] ‘Not considering myself as a king who has been crowned but considering myself as one among them’
+
+**udanE enRu kolO irukkum nALE** – getting rid of the status where I am the king and my subjects come to worship me, when will I get into the assembly of SrI vaishNavas when I can worship them and periya perumAL?
+
+It is pertinent here to recall the following SlOkam from SrI ranga mahAthmyam which says that periya perumAL reclined in SrI rangam to uplift all the people:
+
+*bhuvO bhUthyai bhUbhujAm bhUsurANAm*  
+*    dhivO gupthyai SrEyasE dhEvathAnAm* l  
+*Sriyai rAjyAm chOLavamSOdhbhavAnAm*  
+*    SrImadhrangam sahyajAmajagAma*  II
+
+(In order to uplift earth, kings who rule the earth and brAhmaNas, in order to protect the world of celestial entities, for the benefit of dhEvathAs (heads of celestial entities) and in order to bestow inseparable opulence to the kings in the clan of chOzhas, the SrI ranga vimAnam (turret of the sanctum sanctorum having periya perumAL) reached the banks of the divine river kAvEri)
+
+We will take up the last pAsuram of this padhigam, in the next article.
+</details>
+</details>
 </details>
 ## ११ तिडर् विळङ्गु
 
@@ -1795,6 +2469,60 @@ Lowly gifts and worldly pleasures are unfit to be sought from the Omnipotent and
 <details><summary>अण्णङ्गराचार्यः - विळक्कवुरै</summary>
 
 इन्दप् पासुरम् इत्तिरुमॊऴियिऩ् पयऩुरैत्तदु। इदु पलच्रुदि यॆऩ्ऱुम् तिरुनामप्पाट्टु ऎऩ्ऱुम् वऴङ्गप्पडुम्। इत्तिरुमॊऴि कऱ्‌पवर्गळ्, तम्मैप्पोले ' ऎऩ्ऱु कॊलो, ऎऩ्ऱु कोलो' ऎऩ्ऱु कदऱ वेण्डामल् ऎम्बॆरुमाऩ तिरुवडिगळै ऎळिदिल् सेरप्पॆऱुवर् ऎऩ्गिऱार्। तिडर् - मेडु, मणऱ्‌कुऩ्ऱु। नडुवु=उ - सारियै। पाडु - ऎऴऩुरुबु। उगक्कुम् कादल् - उगप्पदऱ्‌कुक् कारणमाऩ कादल् : कारियप्पॊरुळिल् वन्द पॆयरॆच्चम्। (कुडै विळङ्गु इत्यादि) कुलसेगरर् पराक्किरमत्ताल् पगैवरै वॆल्लक् करुदि नाल्वगैच् चेऩै योडु पुऱप्पट्टुच् चॆऩ्ऱु सोऴबाण्डियर् मुदलिय अरसर्गळऩैवरैयुम् पुऱङ्गॊडुत्तोडुमाऱु वॆऩ्ऱु अवर्गळैक् कीऴ्प् पडुत्तु अवर्गळ् नाडुगळैत् तम् वसप्पडुत्ति, इङ्गऩम् सेर सोऴ पाण्डिय मॆऩ्ऩुम् तमिऴ्नाडु मूऩ्ऱुक्कुम् तलैमै पूण्डदऩाल्, कॊल्लिगावलऩ् कूडल् नायगऩ् कोऴिक्कोऩ् कुलसेगरऩ्" ऎऩ्ऩुम्बडि पल पिरुदुगळैप् पॆऱ्‌ऱु मीण्डु वन्दार् ऎऩ्ऱवरलाऱु इङ्गु अऱियत्तक्कदु। “मऩ्ऩवर् तम् कोऩागि विऱ्‌ऱिरुन्दु कॊण्डाडुम् सॆल्वऱियेऩ्” “मण्णरसुम् याऩ् वेण्डेऩ्" ऎऩ्ऱु अरसाट्चिच् चॆल्वत्तै मिग इगऴ्न्दु, अणियरङ्गऩ् तिरुमुऱ्‌ऱत् तडियार् तङ्गळ् इऩ्ब मिगु पॆरुङ्गुऴुविले अन्वयिक्क आसैगॊण्ड इव्वाऴ्वार् "कुडैविळङ्गु" इत्यादि क्षत्रमाऩ पॆरुमैयैप् पाराट्टिप् पेसुवाऩेऩ्? ऎऩ्ऱु सङ्गै पिऱक्कक्कूडुम्; अङ्ङऩम् राजाादिराजरायिरुन्दु पुवऩिमुऴुदुम् सॆङ्गोल् सॆलुत्तियवर् इङ्ङऩम् उलगवाऴ्क्कैयिल् विरक्तियडैन्दु परमबागवदरायिऩर् ऎऩ्बदैप् पिऩ्बुळ्ळारु मऱिन्दु तिरुनारणऩ् ताळ् कालम् पॆऱच् चिन्दित्तु उय्दऱ्‌कु उऱुप्पागु मॆऩ्ऱ तिरुवुळ्ळत्तिऩाल् इङ्गऩ मरुळिच्चॆय्गिऩ्ऱारॆऩ्ऱुणर्ग। नडै - सॊल्नोक्कुम् पॊरुळ्गोक्कुम् तॊडैनोक्कुमागिय ऎल्लाक् कुणङ्गळुम् नऩ्गु अमैयप्पॆऱ्‌ऱ सैलि। तमिऴ्मालै ऎम्बॆरुमाऩुम् पिऱरुम् मेऱ्‌कॊण्डु आदरिक्कत्तक्क इऩिय पूमालै पोऩ्ऱ पामालै। सॊऱ्‌सॆय्द - सॊऩ्ऩ; इदिल्, सॆय् - तुणै विऩै।
+</details>
+</details>
+
+<details><summary>तोताद्रि-सारथिः</summary>
+
+<details><summary>तोताद्रि-सारथिः - अवतारिका (en)</summary>
+
+In this pAsuram, AzhwAr recounts the benefits which will accrue to one who is able to recite this padhigam and brings it to an end.
+
+*thidar viLangu karaipponni naduvu pAttuth*  
+*    thiruvarangaththu aravaNaiyil paLLi koLLum*
+</details>
+
+<details><summary>तोताद्रि-सारथिः - शब्दार्थः (en)</summary>
+
+*thidar viLangu karai* – having bank with mounds \[of sand\] visible  
+*ponni naduvu pAttu*– amidst kAvEri  
+*thiruvarangaththu aravaNaiyil paLLi koLLum* – reclining atop AdhiSEshan, in SrI rangam  
+*kadal viLangu karumEni ammAn thannai* – sarvESvaran (lord of all) who resembles an ocean, removing the ennui of the beholder  
+*kaN Ara kaNdu ugakkum kAdhal thannAl* – with the desire “should see with the eyes and enjoy”  
+*kudai viLangu* – displaying the white canopy of royalty (signifying that he is the king)  
+*viral thAnai* – having a victorious army  
+*koRRam oL vAL* – having a sword which is effulgent and is always victorious  
+*kUdalar kOn* – being the chief of madhurai (having won over pANdiya king)  
+*kodai kulasEkaran* – kulaSEkharap perumAL who has magnanimity without any shortcoming  
+*soRcheydha* – mercifully composed  
+*nadai viLangu* – shining due to its style  
+*thamizh mAlai paththum vallAr* – those who can recite these ten pAsurams written in thamizh  
+*nalam thigazh nAraNan* – periya perumAL who has all the overflowing auspicious qualities  
+*adikkIzh naNNuvArE* – will attain the divine feet
+</details>
+
+<details><summary>तोताद्रि-सारथिः - सरलानुवादः (en)</summary>
+
+emperumAn is reclining on top of AdhiSEshan inside the SrI rangam temple, which is amidst the river kAvEri, having mounds on its bank. He has a divine form which resembles an ocean, removing the ennui of those who behold it. kulaSEkhara AzhwAr composed ten pAsurams on this emperumAn with the desire to see him and enjoy him with his eyes. AzhwAr has a victorious army, a white canopy, a shining sword which is always victorious and is magnanimous, without any shortcoming. Those who can recite these ten pAsurams, composed in thamizh, which shine due to their style, will attain the divine feet of emperumAn who has overflowing auspicious qualities.
+</details>
+
+<details><summary>तोताद्रि-सारथिः - व्याख्यानम् (en)</summary>
+
+**thidar viLangu karaipponni naduvu pAttu** – shining in the midst of river kAvEri, which has mounds of sand visible on its bank
+
+**thiruvarangaththu aravaNaiyil paLLi koLLum kadal viLangu karumEni ammAn thannai** – one who is reclining on top of AdhiSEshan inside periya kOyil (the big temple) in SrI rangam, one who has a bluish divine form, similar to that of an ocean, removing the ennui of those who look at it, his
+
+**kaNNArak kaNdugakkum kAdhal thannAl** – with the desire to see and enjoy his divine form
+
+**kudai viLangu viral thAnaik koRRa oL vAL kUdalar kOn** – one who has the white canopy \[umbrella\] signifying royalty, one who has victorious army, one who has a sword displaying wealth, one who is the chief of madhurai which is the capital city of pANdiya nAdu (region of pANdiya kings)
+
+**kodaikkulasEkaran soRseydha** – mercifully composed by kulaSEkharap perumAL who gives everything, magnanimously
+
+**nadai viLangu thamizh mAlai paththum vallAr** – those who recite these ten pAsurams which are like a garland and have been composed such that one need not analyse the underlying meanings of words, one need not look at the beauty of how the words have been strung together, where the pAsurams themselves attract hearts towards them
+
+**nalam thigazh nAraNan adikkIzh naNNuvArE** – \[the people mentioned in the previous verse\] will get to approach, as they desired, the divine feet of periya perumAL, who has the auspicious qualities of *sauSeelyam* (quality of a superior person being affable with an inferior person), *saulabhyam* (being easy to approach) etc, as well as the qualities such as *sarvaswAmithvam* (lord of all) etc, who has *vAthsalyam* (motherly forbearance which treats faults too as desirable quality) towards his followers, and will get to carry out *kainkaryam* (service) to his divine feet. *nAraNan* – one who manifests the quality of *vAthsalyam* towards his followers.
+
+Inthe next article, we will take up the *pravESam* (introduction) for the second decad.
 </details>
 </details>
 </details>
