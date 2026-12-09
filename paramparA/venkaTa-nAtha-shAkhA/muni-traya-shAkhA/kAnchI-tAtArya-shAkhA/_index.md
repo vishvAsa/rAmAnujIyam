@@ -19,3 +19,9 @@ A small section of tataryas (mostly belonging to the addanki branch and some bel
 
 
 कुम्भकोणे नायकानाम् अपि गुरुः कश्चन तातार्य आसीत्।
+
+## मुनि-त्रय-सम्बन्धः
+> TKD gets this respect not because of his philosophy. More because he got entire kumbhakonam Tanjore area for TTs. converted too many of the local tks. His initial tk converts showed themselves off as TKS and gave witnesses against tks. - रविलोचनः
+
+> But this extended to his philosophy too. Whereas AVS had a more visible connection with the Vijayanagara and the first few ASs were very much in tandem with the Rajaguru TTs. - bhadraH
+
