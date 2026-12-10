@@ -18,7 +18,7 @@ title = "विगाहे यामुनं तीर्थम्"
 यत्र कृष्णः कृतादरः॥
 </details>
 
-<details><summary>Sadagopan</summary>
+<details><summary>V. Sadagopan (en)</summary>
 
 He was born to Eeshwarabhattazhwan, the son of Sriman Nathamuni, at Viranarayanapuram in the lineage of chottai-kulam in the year 917 ACE, Dhaatru samvatsaram, month of Aadi in the constellation of Uttarashada, as the divine incarnation of Harivakthar. He obtained initiation into the sacred mantras and performed Vedanta kalakshepam at the feet of his acharya Sri Manakkal nambi. He authored nine works, which include Stotraratnam, Atmasiddhi, Ishvarasiddhi, Samvitsiddhi, Aagamapraamaanyam, Purushanirnayam, Geethartha sangraham, Maayaavaada khandanam and Chatushloki. He had fifteen disciples. Though he was named as Yamunaiththuraivar by his father, he was also known as Aalavandar. Yamunaiththuraivar learnt samanya shastras from Mahabhashya bhattar.
 

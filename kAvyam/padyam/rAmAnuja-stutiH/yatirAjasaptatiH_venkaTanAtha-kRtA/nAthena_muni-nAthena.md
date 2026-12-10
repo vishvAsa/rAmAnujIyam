@@ -16,7 +16,7 @@ title = "N Athena muni n Athena"
 यस्य नैगमिकं तत्त्वं हस्तामलकतां गतम् ॥
 </details>
 
-<details><summary>Sadagopan</summary>
+<details><summary>V. Sadagopan (en)</summary>
 
 He was born to Sri Ishwaramuni, who was famous as ‘Shatamarshana kulathilaka’ and ‘Chottaikkulaththarasar’, in the year 593 – 993 ACE, Shobhakruth, month of Aani, in the constellation of Anusha at Viranarayanapuram as the divine incarnation of Gajananar (one of the celestial votaries at Sri Vaikuntham – Nityasuri). He was named as Sriranganathan and had great inclination towards Yoga right from his childhood days.
 

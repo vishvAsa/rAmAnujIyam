@@ -16,7 +16,7 @@ title = "Anujjhita r Ama mishra H"
 अस्पृष्टमदरागं तं रामं तुर्यमुपास्महे ॥
 </details>
 
-<details><summary>Sadagopan</summary>
+<details><summary>V. Sadagopan (en)</summary>
 
 He was born in the year 832 ACE in the month of Masi in Manakkal agraharam near the village Lalgudi in Tiruchi district as the divine incarnation (amsham) of Kumuda. He was named as Sri Ramamishra and came to be known as Manakkal nambi. He served his acharya Uyyakkondar for twelve years and obtained initiation into the esoterics of Vedanta from him. After Uyyakkondar’s wife attained paramapadam, he also served his master by performing the culinary duties (managing the kitchen). He had nine disciples.
 

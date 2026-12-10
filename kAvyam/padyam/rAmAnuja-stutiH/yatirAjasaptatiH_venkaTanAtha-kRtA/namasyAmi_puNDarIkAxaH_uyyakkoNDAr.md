@@ -16,7 +16,7 @@ title = "उय्यक्कॊण्डर्-पुण्डरीकाक�
 शुद्धसत्त्वमयं शौरेरवतारमिवापरम् ॥
 </details>
 
-<details><summary>Sadagopan</summary>
+<details><summary>V. Sadagopan (en)</summary>
 
 He was born at Thiruvellarai in the year 827 ACE, parabhava, month of chittirai in the constellation of karthikai on the day of shukla prathamai, a Wednesday, as the divine incarnation of Jayatsenar, in the family of मुऩ् कुटुमि अन्तणर् (those who had kudumi – a tuft of hair, on the crown of the head). He was named as Pundarikaksha. He studied all the manthras, manthrarthas, and the holy collect of 4000 divya-prabandhas along with their esoterics from Sriman Nathamuni. He had five disciples.
 

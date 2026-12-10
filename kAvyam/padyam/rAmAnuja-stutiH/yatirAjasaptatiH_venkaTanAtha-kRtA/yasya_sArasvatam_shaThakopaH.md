@@ -16,7 +16,7 @@ title = "Yasya s Arasvatam sha Thakopa H"
 श्रुतीनां विश्रमायालं शठारिं तमुपास्महे ॥
 </details>
 
-<details><summary>Sadagopan</summary>
+<details><summary>V. Sadagopan (en)</summary>
 
 Nammazhwar was born to a devout couple by name Kaariyar and Udaya Nangai with the divine anugraham of the Lord of Thirukkurungudi, on the forty-sixth day of Kali yugam, which is around 9th century ACE, in the year of Pramadi, month of Vaikaasi, Pournami, Friday in the constellation of Vishakha, as the divine incarnation (amsham) of Sriman Narayanan and Sri Vishwaksena Azhwan, the chieftain of the Lord’s army, at a place called Thirukkurugur situated in the land of Pandyas, on the banks of Tamraparani river. Even after twelve days, the baby didn’t have milk, didn’t cry, didn’t move and did not open its eyes. It was then taken to the temple of Polindu Ninra Piraan at Thirukkurugur and named as Maaran. At the temple the baby crawled towards the tamarind tree (Puliyamaram), which was considered as the amsham of Adi Sheshan, and sat under the tree in a yogic posture and started meditating which, lasted for 16 continuous years without any food, water or sleep.
 
