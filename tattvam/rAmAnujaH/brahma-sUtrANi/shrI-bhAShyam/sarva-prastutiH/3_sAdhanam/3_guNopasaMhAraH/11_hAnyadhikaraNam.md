@@ -17,9 +17,26 @@ title = "११ हान्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. But in the case of the getting rid of (it has to be combined with the obtaining), as it is supplementary to statements of obtaining; as in the case of the kuśas, the metres, the praise, and the singing. This has been explained.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA XI: HĀNYADHIKARAṆA**
+
+**Sūtra 26. Hānau tūpāyanaśabdaśeshatvāt kuśāchchhandasstutyupagānavattaduktam (380)**
+
+In relation to giving up (and acquisition of karmas), however, the passage relating to acquisition is complementary; (hence thinking about both is enjoined) as is the case with the kuśa, chhandas, stuti and upagāna. It has been already stated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**११. हान्याधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,20 +53,6 @@ title = "११ हान्यधिकरणम्"
 
 ॥ हानौ तूपायन-शब्द-शेषत्वात् कुशाच् छन्द-स्तुत्य्-उपगानवत् तद् उक्तम् ॥ 26 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA XI: HĀNYADHIKARAṆA**
-
-**Sūtra 26. Hānau tūpāyanaśabdaśeshatvāt kuśāchchhandasstutyupagānavattaduktam (380)**
-
-In relation to giving up (and acquisition of karmas), however, the passage relating to acquisition is complementary; (hence thinking about both is enjoined) as is the case with the kuśa, chhandas, stuti and upagāna. It has been already stated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**११. हान्याधिकरणम्**
-</details>
 </details>
 
 ## विचारणीयविषयोपस्थापनम्
@@ -63,9 +66,22 @@ In relation to giving up (and acquisition of karmas), however, the passage relat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Cḥandogas read in their text 'Shaking off all evil as a horse shakes his hair, and shaking off the body as the moon frees herself from the mouth of Rāhu, I obtain the world of Brahman ' (Cḥ. Up. VIII, 13).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Chhāndogas declare in their scriptures as follows: "Shaking off sin, just as a horse shakes off (dead) hair, and being freed, like the moon from the mouth of Rāhu (i.e., from an eclipse),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छांदोग्य में पाठ है कि—"घोड़े के रोयें की तरह पापों को झाड़कर, राहु से छूटे हुए चन्द्र की तरह
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -90,16 +106,6 @@ The Cḥandogas read in their text 'Shaking off all evil as a horse shakes his h
 सन्निधि-समाम्नातानां "शुक्रं प्रविध्य" इत्यादीनाम् अतद्-अङ्गत्वम् उक्तम्,  
 तथा सन्निधि-समाम्नात-हानोपायन-चिन्ताऽनन्तरं प्राप्तेति सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Chhāndogas declare in their scriptures as follows: "Shaking off sin, just as a horse shakes off (dead) hair, and being freed, like the moon from the mouth of Rāhu (i.e., from an eclipse),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छांदोग्य में पाठ है कि—"घोड़े के रोयें की तरह पापों को झाड़कर, राहु से छूटे हुए चन्द्र की तरह
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -111,12 +117,9 @@ The Chhāndogas declare in their scriptures as follows: "Shaking off sin, just a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसम्भवानि** (छा.८.१३.१) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 I shake off the body, and then, I, the well-blessed individual self, attain the eternal world of the Brahman" (Chhānd. Up. VIII. 13. 1).
 </details>
@@ -124,6 +127,12 @@ I shake off the body, and then, I, the well-blessed individual self, attain the 
 <details><summary>ललित-कृष्णः</summary>
 
 निष्पाप निष्कर्म कृतार्थ आत्मा मैं निर्मल शरीर प्राप्त कर ब्रह्मलोक को प्राप्त करूँगा।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसम्भवानि** (छा.८.१३.१) इति;
 </details>
 </details>
 
@@ -136,18 +145,14 @@ I shake off the body, and then, I, the well-blessed individual self, attain the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Ātharvaṇikas have 'He who knows, shaking off good and evil, free from passion, reaches the highest oneness.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-आथर्वणिकाश्च
-**तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति** (मु.३.१.३) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, the Ātharvaṇikas declare in their scriptures as follows: "Then the wise man, shaking off merit and demerit, and being untainted, attains the highest degree of equality (with the Brahman)" (Muṇḍ. Up. III. 1. 3).
 </details>
@@ -155,6 +160,13 @@ Similarly, the Ātharvaṇikas declare in their scriptures as follows: "Then the
 <details><summary>ललित-कृष्णः</summary>
 
 इसी प्रकार आथर्वणिक में भी—"वह विद्वान पाप-पुण्य को धोकर निरतिशय ब्रह्म की समता प्राप्त करता है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आथर्वणिकाश्च
+**तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपैति** (मु.३.१.३) इति;
 </details>
 </details>
 
@@ -167,17 +179,14 @@ Similarly, the Ātharvaṇikas declare in their scriptures as follows: "Then the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Śāṭyāyanins have ' His sons obtain his inheritance, his friends the good, his enemies the evil he has done.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-शाट्यायिनस्तु तस्य पुत्रा दायमुपयन्ति सुहृदस्साधुकृत्यां द्विषन्तः पापकृत्याम् इत्यादि;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Śāṭyāyanins also declare in their scriptures as follows: "His sons take their shares (of property), his friends take his good karmas: his enemies take his sinful karmas" (?).
 </details>
@@ -185,6 +194,12 @@ The Śāṭyāyanins also declare in their scriptures as follows: "His sons take
 <details><summary>ललित-कृष्णः</summary>
 
 तथा शाट्यायन में भी ऐसे ही—"उसके पुत्र सम्पत्ति पाते हैं, मित्र उसका पुण्य पाते हैं और शत्रु उसका पाप प्राप्त करते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+शाट्यायिनस्तु तस्य पुत्रा दायमुपयन्ति सुहृदस्साधुकृत्यां द्विषन्तः पापकृत्याम् इत्यादि;
 </details>
 </details>
 
@@ -197,17 +212,14 @@ The Śāṭyāyanins also declare in their scriptures as follows: "His sons take
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Kaushītakins 'He shakes off his good and his evil deeds. His beloved relatives obtain the good, his unbeloved relatives the evil he has done.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-कौषीतकिनस्तु **तत्सुकृतदुष्कृते धूनुते तस्य प्रिया ज्ञातयस्सुकृतमुपयन्ति अप्रिया दुष्कृतम्** (कौषी.१.अ.४) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Kaushītakins, however, have a declaration in their scripture as follows: "He shakes off his good and bad karmas; his dear relations take hold of his good karmas, his enemies take hold of his bad karmas" (Kaush. I. 4).
 </details>
@@ -215,6 +227,12 @@ The Kaushītakins, however, have a declaration in their scripture as follows: "H
 <details><summary>ललित-कृष्णः</summary>
 
 कौषीतकि में भी जैसे—"तब ज्ञानी पुण्य-पाप का परित्याग करते हैं, उसके प्रिय को मित्रगण तथा अप्रिय को शत्रुगण प्राप्त करते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कौषीतकिनस्तु **तत्सुकृतदुष्कृते धूनुते तस्य प्रिया ज्ञातयस्सुकृतमुपयन्ति अप्रिया दुष्कृतम्** (कौषी.१.अ.४) इति।
 </details>
 </details>
 
@@ -227,17 +245,14 @@ The Kaushītakins, however, have a declaration in their scripture as follows: "H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Two of these texts mention only the shaking off, on the part of him who knows, of his good and evil works; one mentions only the obtainment of these works, on the part of friends and enemies; and one mentions both these occurrences.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं क्वचित्पुण्यपापयोर्हानिः, क्वचित्प्रियाप्रियेषु तत्प्राप्तिः, क्वचिदुभयं च श्रुतम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this manner the giving up of sin and merit is declared in some places, their reaching friends and enemies in some other places, and both (giving them up and their reaching friends and enemies) in some places.
 </details>
@@ -245,6 +260,12 @@ In this manner the giving up of sin and merit is declared in some places, their 
 <details><summary>ललित-कृष्णः</summary>
 
 इस प्रकार कहीं पुण्य-पाप की हानि, कहीं प्रिय-अप्रिय में उनकी प्राप्ति, कहीं दोनों बतलाए गए हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं क्वचित्पुण्यपापयोर्हानिः, क्वचित्प्रियाप्रियेषु तत्प्राप्तिः, क्वचिदुभयं च श्रुतम्।
 </details>
 </details>
 
@@ -256,9 +277,22 @@ In this manner the giving up of sin and merit is declared in some places, their 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now both the occurrences, although mentioned in several meditations, must be considered elements of all meditations: for whoever, on the basis of a knowledge of Brahman, reaches Brahman, necessarily leaves behind all his good and evil works, and those works unless thus left behind cannot be obtained by others.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although both these are declared severally in separate passages, they have to be accepted as an element in all the vidyās. This is so, because in the case of one who is devoted to any vidyā, indeed, relating to the Brahman, the giving up of sin and merit has necessarily to take place when he attains the Brahman, and because their reaching another place is related necessarily to their being given up.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या विशेष में ही त्याग और ग्रहण का उल्लेख होते हुए भी सभी विद्याओं में उन्हें अंग रूप से स्वीकारना चाहिए, क्योंकि सभी विद्याओं में निष्ठाप्राप्त पुरुष की ही ब्रह्म प्राप्ति बतलाई गई है, उसका पुण्य-पाप से हीन होना अवश्यम्भावी है, और उपायन प्रहीण पुण्य-पाप विषयक ही होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -276,16 +310,6 @@ Now both the occurrences, although mentioned in several meditations, must be con
 प्रहीण-सम्बन्धित्वाद् उपायनस्य,  
 प्रहीणस्य कर्मणः क्वचित् प्रवेशो ह्य् अवश्यम्-भावीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although both these are declared severally in separate passages, they have to be accepted as an element in all the vidyās. This is so, because in the case of one who is devoted to any vidyā, indeed, relating to the Brahman, the giving up of sin and merit has necessarily to take place when he attains the Brahman, and because their reaching another place is related necessarily to their being given up.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या विशेष में ही त्याग और ग्रहण का उल्लेख होते हुए भी सभी विद्याओं में उन्हें अंग रूप से स्वीकारना चाहिए, क्योंकि सभी विद्याओं में निष्ठाप्राप्त पुरुष की ही ब्रह्म प्राप्ति बतलाई गई है, उसका पुण्य-पाप से हीन होना अवश्यम्भावी है, और उपायन प्रहीण पुण्य-पाप विषयक ही होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -295,9 +319,22 @@ Although both these are declared severally in separate passages, they have to be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Meditation on those two matters therefore enters as an element into all meditations.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, their consideration, which is enjoined in the above passages, deserves to be part of all the vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त वाक्यों में जो चिन्तन विहित है, उससे ये सब विद्यांग ही हो सकते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -313,16 +350,6 @@ Meditation on those two matters therefore enters as an element into all meditati
 **सर्व-विद्याङ्गम्** – हानोपायन-चिन्तनस्य तत्-सिद्ध्य्-अर्थत्वात् तच्-चिन्तनं सर्व-विद्याङ्गम् इत्य् अर्थः,  
 एवं विषयः शोधितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, their consideration, which is enjoined in the above passages, deserves to be part of all the vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त वाक्यों में जो चिन्तन विहित है, उससे ये सब विद्यांग ही हो सकते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -334,9 +361,22 @@ Therefore, their consideration, which is enjoined in the above passages, deserve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubtful point, however, is whether there is option between the meditation on the abandonment of works, and that on the obtainment of works by others, and that on both these events; or whether in each case all these meditations are to be combined.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here what is enquired into is this: whether the consideration of giving them up, the consideration of their reaching another place and the consideration of both (giving them up and their reaching another place) together are alternative, or whether they are to be included together.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विचार होता है कि हानि के चिन्तन, उपायन के चिन्तन और दोनों के चिन्तन, इनमें से एक का ही विकल्प होगा अथवा सबका उपसंहार होगा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -356,16 +396,6 @@ The doubtful point, however, is whether there is option between the meditation o
 विरोधित्वे उपासन-वाक्यस्य स्वातन्त्र्याद् उपायनं स्वातन्त्र्येण विद्याङ्गम् इति तच्-चिन्तनानां विकल्पः,  
 उभयाम्नानं शेषत्वाविरोधि चेद् उपायन-वाक्यस्य हानि-वाक्य-शेषत्वेनोपायनस्य हानि-शेषतया विद्याङ्गत्वम् इति चिन्तनानां समुच्चयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here what is enquired into is this: whether the consideration of giving them up, the consideration of their reaching another place and the consideration of both (giving them up and their reaching another place) together are alternative, or whether they are to be included together.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विचार होता है कि हानि के चिन्तन, उपायन के चिन्तन और दोनों के चिन्तन, इनमें से एक का ही विकल्प होगा अथवा सबका उपसंहार होगा?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -375,14 +405,17 @@ Here what is enquired into is this: whether the consideration of giving them up,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -393,17 +426,14 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is option, the Pūrvapakshin holds;
 </details>
 
-<details><summary>मूलम्</summary>
-
-विकल्प्येरन्निति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That they are given as alternatives.
 </details>
@@ -414,6 +444,12 @@ That they are given as alternatives.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विकल्प्येरन्निति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -421,12 +457,9 @@ That they are given as alternatives.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why?
 </details>
@@ -437,6 +470,12 @@ Why?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुतः?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृथग्-आम्नान-सामर्थ्यात् ।
@@ -444,17 +483,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the reason that the texts make different declarations on this point.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पृथगाम्नानसामर्थ्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because there is the support of the significance of distinctive scriptural declarations.
 </details>
@@ -462,6 +498,12 @@ Because there is the support of the significance of distinctive scriptural decla
 <details><summary>ललित-कृष्णः</summary>
 
 अलग-अलग इनका उल्लेख है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पृथगाम्नानसामर्थ्यात् ।
 </details>
 </details>
 
@@ -473,18 +515,14 @@ Because there is the support of the significance of distinctive scriptural decla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, if the meditations had to be combined, there would be in each case meditation on both the matters mentioned; and as such double meditation is established by the Kaushitakin text, it would follow that the statements of the other texts are without meaning.
 </details>
 
-<details><summary>मूलम्</summary>
-
-समुच्चये हि सर्वत्रोभयानुसन्धानं स्यात्, तच्च कौषीतकीवाक्यैनैव
-सिद्धमित्यन्यत्राम्नानमनर्थकमेव स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, if they are cumulative, then there will be the consideration of both everywhere in all the vidyās, and such consideration is established by the passage of the Kaushītaki Upanishad itself, and its declaration in other scriptures will undoubtedly become meaningless.
 </details>
@@ -495,6 +533,13 @@ Indeed, if they are cumulative, then there will be the consideration of both eve
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+समुच्चये हि सर्वत्रोभयानुसन्धानं स्यात्, तच्च कौषीतकीवाक्यैनैव
+सिद्धमित्यन्यत्राम्नानमनर्थकमेव स्यात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽनेकत्राम्नानस्य विकल्प एव प्रयोजनम्।
@@ -502,17 +547,14 @@ Indeed, if they are cumulative, then there will be the consideration of both eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus the only motive for the declarations made in different places can be to allow option.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽनेकत्राम्नानस्य विकल्प एव प्रयोजनम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the purpose of their declaration in more than one scripture is solely alternative.
 </details>
@@ -520,6 +562,12 @@ Therefore, the purpose of their declaration in more than one scripture is solely
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए भिन्न-भिन्न पाठों के अनुसार विकल्प ही प्रयोजन प्रतीत होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽनेकत्राम्नानस्य विकल्प एव प्रयोजनम्।
 </details>
 </details>
 
@@ -532,18 +580,14 @@ Therefore, the purpose of their declaration in more than one scripture is solely
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must this conclusion be controverted on the ground that declarations of the same matter, made in different places, are made with reference to the difference of students severally reading the several texts; for this holds good in those cases only where identical statements are made in different texts; while in the case under discussion two śākhās mention the abandonment of works, and one their passing over to other persons.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न चाध्येतृभेदेन परिहर्तुं शक्यमनेकत्राम्नानम्,
-अविशेषपुनश्श्रवणं ह्यध्येतृभेदपरिहार्यम्, अत्र तु हानिरेव द्वयोः शाखयोः, उपायनमेव चैकस्याम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The declarations in more places than one cannot possibly be explained on the basis of the distinction of those who study them. Indeed, repetition without distinction can be explained through the distinction of those who study. But here, in the present case, the giving up itself (of karmas) is given in two branches (of the Veda), and (their) reaching another place is given in one branch.
 </details>
@@ -551,6 +595,13 @@ The declarations in more places than one cannot possibly be explained on the bas
 <details><summary>ललित-कृष्णः</summary>
 
 अध्येता के भेद से भी अनेकत्र उल्लेख का परिहार नहीं किया जा सकता; अविशेष एक ही प्रकार की पुनरुक्ति में, अध्येता भेद की बात संगत हो सकती है। यहाँ तो दो शाखाओं में हानि तथा एक शाखा में उपायन का वर्णन है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चाध्येतृभेदेन परिहर्तुं शक्यमनेकत्राम्नानम्,
+अविशेषपुनश्श्रवणं ह्यध्येतृभेदपरिहार्यम्, अत्र तु हानिरेव द्वयोः शाखयोः, उपायनमेव चैकस्याम् ।
 </details>
 </details>
 
@@ -562,17 +613,14 @@ The declarations in more places than one cannot possibly be explained on the bas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can you account for the difference of statement on the ground of difference of vidyās; for you yourself maintain that the meditations in question form part of all meditations.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च विद्याभेदेन व्यवस्थापयितुं शक्यम्, सर्वशेषभूतमिदमनुसन्धानमित्युक्तत्वात्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is also not possible to fix them (in particular vidyās) through the distinction of the vidyās, because this consideration is stated to be an element in all (of them).
 </details>
@@ -580,6 +628,12 @@ It is also not possible to fix them (in particular vidyās) through the distinct
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त चिन्तन को समस्त विद्याओं का अंग कहा गया है इसलिए इनमें विद्या भेद की कल्पना भी नहीं की जा सकती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च विद्याभेदेन व्यवस्थापयितुं शक्यम्, सर्वशेषभूतमिदमनुसन्धानमित्युक्तत्वात्॥
 </details>
 </details>
 
@@ -592,9 +646,22 @@ It is also not possible to fix them (in particular vidyās) through the distinct
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra impugns, 'but where the getting rid of is mentioned,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is said here in reply as follows: "In relation to giving up (and acquisition of karmas), however, the passage relating to acquisition is complementary; (hence thinking about both is enjoined)."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "हानौ तूपायनशब्दशेषत्वात्" इत्यादि सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -605,16 +672,6 @@ This view the Sūtra impugns, 'but where the getting rid of is mentioned,' &c.
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 राद्धान्ते – **उपायन-शब्दम् इति** अन्यस्य शेषत्व-व्युदासायाह – **उपायन-शब्दस्य इति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is said here in reply as follows: "In relation to giving up (and acquisition of karmas), however, the passage relating to acquisition is complementary; (hence thinking about both is enjoined)."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "हानौ तूपायनशब्दशेषत्वात्" इत्यादि सूत्र प्रस्तुत करते हैं।
 </details>
 </details>
 
@@ -627,9 +684,22 @@ It is said here in reply as follows: "In relation to giving up (and acquisition 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where a text mentions either the abandonment only of works or only their being obtained by others, both these matters must necessarily be combined,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'however', sets aside the above view. The expression, 'in relation to giving up (karmas),' is intended to serve as an illustration (and it refers also to those karmas reaching other places). Where the mere giving up, or where the mere reaching of another place is declared in the scriptures, there the combination of each with the other of both of them becomes necessary.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तु शब्द उक्त पक्ष का निवारक है। हानौ पद तो केवल उदाहरण की प्रस्तुति का बोधक है। केवल हानि या केवल उपायन के उल्लेख से ही दोनों का परस्पर समुच्चय अवश्यम्भावी हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -642,16 +712,6 @@ Where a text mentions either the abandonment only of works or only their being o
 **अत्रेदम् इत्यादि** – **हानाव् इति** प्रदर्शनार्थम् ।  
 उपायनस्यापि प्रदर्शनार्थम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'however', sets aside the above view. The expression, 'in relation to giving up (karmas),' is intended to serve as an illustration (and it refers also to those karmas reaching other places). Where the mere giving up, or where the mere reaching of another place is declared in the scriptures, there the combination of each with the other of both of them becomes necessary.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तु शब्द उक्त पक्ष का निवारक है। हानौ पद तो केवल उदाहरण की प्रस्तुति का बोधक है। केवल हानि या केवल उपायन के उल्लेख से ही दोनों का परस्पर समुच्चय अवश्यम्भावी हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -661,14 +721,17 @@ The word, 'however', sets aside the above view. The expression, 'in relation to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -679,9 +742,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since the statement as to the works being obtained forms a supplement to the statement of their being abandoned.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because the passage relating to acquisition is complementary"; that is to say, because the passage relating to their reaching another place is complementary to the passage relating to their being given up.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हानिवाक्य के शेष होने पर, उपायन शब्द की स्वतः ही उपस्थिति हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -699,16 +775,6 @@ since the statement as to the works being obtained forms a supplement to the sta
 **उपायन-शब्द-शेषत्वाद्** इत्य् उक्ते उपायन-शब्दस्य अन्यच्-छेष-भूतम् इति प्रतिभातीति तद् व्यावृत्त्य्-अर्थं व्याचष्टे ।  
 **उपायन-शब्दस्य हानि-वाक्य-शेषत्वाद् इति** – हानि-वाक्यस्य उपायन-शब्दः शेष इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because the passage relating to acquisition is complementary"; that is to say, because the passage relating to their reaching another place is complementary to the passage relating to their being given up.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हानिवाक्य के शेष होने पर, उपायन शब्द की स्वतः ही उपस्थिति हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -719,9 +785,22 @@ since the statement as to the works being obtained forms a supplement to the sta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the former statement declares the place to which the good and evil works, got rid of by him who knows Brahman, are transferred.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is quite appropriate for the passage relating to acquisition to be complementary to the passage relating to giving up, because the passage relating to acquisition speaks of entry for the sin and merit which have been given up by the wise man.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपायन वाक्य की हानिवाक्य शेषता स्वाभाविक ही है, पुण्य-पापहीन विद्वान् द्वारा त्यक्त पुण्य-पाप के प्रवेश स्थान के वाची उपायन वाक्य की स्वत: प्रतीति हो जाती है (अर्थात् जब पाप-पुण्य से छुटकारा मिल गया तब अन्यत्र उनका प्रवेश अवश्यम्भावी है)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -747,16 +826,6 @@ For the former statement declares the place to which the good and evil works, go
 प्रहाणोपयोगी ह्य् अन्यत्र प्रवेशः,  
 तस्माद् धानि-वाक्यं प्रत्य् उपायन-वाक्यं शेष-भूतम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is quite appropriate for the passage relating to acquisition to be complementary to the passage relating to giving up, because the passage relating to acquisition speaks of entry for the sin and merit which have been given up by the wise man.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपायन वाक्य की हानिवाक्य शेषता स्वाभाविक ही है, पुण्य-पापहीन विद्वान् द्वारा त्यक्त पुण्य-पाप के प्रवेश स्थान के वाची उपायन वाक्य की स्वत: प्रतीति हो जाती है (अर्थात् जब पाप-पुण्य से छुटकारा मिल गया तब अन्यत्र उनका प्रवेश अवश्यम्भावी है)।
-</details>
 </details>
 
 ## सूत्रोत्तरखण्डोक्तदृष्टान्तविवरणम्
@@ -769,9 +838,24 @@ Indeed, it is quite appropriate for the passage relating to acquisition to be co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This supplementary relation of two statements the Sūtra illustrates by some parallel cases.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to passages declared in the scripture in one place being complementary to passages declared in another place in the scripture, illustrative examples are pointed out: "as is the case with the kuśa, chhandas, stuti and upagāna." (Note 1135)
+
+> **Note 1135:** The four illustrations given are connected with Vedic mantras and ritual. Kuśas are small twigs or rods used by the udgātṛis in sacrifices for counting the stotras sung by them. Chhandas is Vedic metre. The shorter metres are said to belong to the gods, and the longer to the demons. See, for instance, Taitt. Saṁ. (VI. 6. 11), where the metres with fewer syllables are said to remain with the gods, and those with more syllables with the demons. The Shoḍaśin is a modification of the Agniṣṭoma sacrifice. The stotra is a hymn which is sung. Gold is offered to the priests to encourage them to begin the ritual. The adhvaryu is a priest at a sacrifice among whose duties is the recitation of relevant texts of the Yajurveda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक स्थान में पठित वाक्य, अन्य स्थानीय वाक्य का शेष (अंगभूत) हो सकता है, इसे उपन्यस्त (विस्तृत रूप से) करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -789,18 +873,6 @@ This supplementary relation of two statements the Sūtra illustrates by some par
 
 हानि-प्रवेश-वाक्ययोः प्रधान-शेष-भावे दृष्टान्तो मा भूद् इति तद् व्यावृत्त्य्-अर्थम् आह – **प्रदेशान्तरेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to passages declared in the scripture in one place being complementary to passages declared in another place in the scripture, illustrative examples are pointed out: "as is the case with the kuśa, chhandas, stuti and upagāna." (Note 1135)
-
-> **Note 1135:** The four illustrations given are connected with Vedic mantras and ritual. Kuśas are small twigs or rods used by the udgātṛis in sacrifices for counting the stotras sung by them. Chhandas is Vedic metre. The shorter metres are said to belong to the gods, and the longer to the demons. See, for instance, Taitt. Saṁ. (VI. 6. 11), where the metres with fewer syllables are said to remain with the gods, and those with more syllables with the demons. The Shoḍaśin is a modification of the Agniṣṭoma sacrifice. The stotra is a hymn which is sung. Gold is offered to the priests to encourage them to begin the ritual. The adhvaryu is a priest at a sacrifice among whose duties is the recitation of relevant texts of the Yajurveda.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक स्थान में पठित वाक्य, अन्य स्थानीय वाक्य का शेष (अंगभूत) हो सकता है, इसे उपन्यस्त (विस्तृत रूप से) करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -809,6 +881,19 @@ In regard to passages declared in the scripture in one place being complementary
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Kālāpins have the following passage in their scripture:—"The kuśas (or pieces of wood) are from flowerless trees" (?).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कलाप शाखा में प्रसंग है कि—"कुश वनस्पत्य हैं",
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -821,16 +906,6 @@ In regard to passages declared in the scripture in one place being complementary
 शाखान्तराम्नातं वाक्यं वनस्-पति-सामान्य-वाचि,  
 तस्य विशेषाकाङ्क्षायां तत्-समर्थकत्वेन शेष-भूतम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Kālāpins have the following passage in their scripture:—"The kuśas (or pieces of wood) are from flowerless trees" (?).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कलाप शाखा में प्रसंग है कि—"कुश वनस्पत्य हैं",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -841,18 +916,14 @@ The Kālāpins have the following passage in their scripture:—"The kuśas (or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A clause in the text of the Śāṭyāyanins, 'the kuśas are the children of the udumbara tree,' forms a defining supplement to a more general statement in the text of the Kaushītakins, 'the kuśas are the children of the tree.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-शाट्यायनिनां तु औदुम्बर्यः कुशाः
-इति वाक्यं सामान्येन वानस्पत्यत्वेनावगताः कुशाः औदुम्बर्य इति विशिंषत्तद्वाक्यशेषतामापद्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 But the passage of the Śāṭyāyanins is this: "The pieces of wood are of the fig tree" (?). This passage, particularising that the pieces of wood which have been made out to be of flowerless trees in general are of the fig tree, attains the character of a passage which is complementary to that (previous) passage.
 </details>
@@ -860,6 +931,13 @@ But the passage of the Śāṭyāyanins is this: "The pieces of wood are of the 
 <details><summary>ललित-कृष्णः</summary>
 
 शाट्यायन का प्रसंग है—"कुश औदुम्बर्य हैं"। कलाप वाक्य से कुश की वानस्पत्यता मात्र ज्ञात होती है। शाट्यायन से कुश की औदुम्बर्यता विशेष रूप से प्रतीत होती है, इस प्रकार शाट्यायन वाक्य, कलाप वाक्य का विशेषक होकर वाक्यशेषता को प्राप्त होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+शाट्यायनिनां तु औदुम्बर्यः कुशाः
+इति वाक्यं सामान्येन वानस्पत्यत्वेनावगताः कुशाः औदुम्बर्य इति विशिंषत्तद्वाक्यशेषतामापद्यते;
 </details>
 </details>
 
@@ -871,9 +949,22 @@ But the passage of the Śāṭyāyanins is this: "The pieces of wood are of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The clause, 'the metres of the gods are prior,' defines the order of the metres which in other texts mentioning 'the metres of the gods and Asuras' had been left undefined, and therefore forms a supplement to those texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, by means of the following among other such passages, "Through the metres of the gods and demons" (?), the subject that is given is the metres which without distinction belong to the gods and demons; in relation to this, there is the passage: "The metres of the gods come earlier" (?); this passage which establishes the particular order of succession attains the character of what is complementary to that (previous) passage.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "देवता और असुरों के छंदों से" इत्यादि वाक्य सामान्यतः देव-असुरों के छंदों के प्रसंग का उल्लेख करता है, जबकि—"देवताओं के छंद सर्वप्रथम" वाक्य क्रमविशेष का प्रतिपादन करता है, जिससे वाक्यशेषता प्रतीत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -894,16 +985,6 @@ The clause, 'the metres of the gods are prior,' defines the order of the metres 
 तत्रानिर्द्धारित-क्रम-विशेषस्य वाक्यस्य क्रम-विशेष-निर्द्धारण-मुखेन शेष-भूतम् इत्य् अर्थः ।  
 देवासुराणाम् इति देवासुरा-शब्द-क्रमाद् एव च्छन्दः-क्रमो ज्ञायत इति न वाक्यान्तरापेक्षेति चेत् – न, क्रमाविवक्षायाम् अप्य् अल्पाच्तरत्वाद् देव-शब्दस्य पूर्व-निपात-सम्भवेन वाक्यान्तरापेक्षणात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, by means of the following among other such passages, "Through the metres of the gods and demons" (?), the subject that is given is the metres which without distinction belong to the gods and demons; in relation to this, there is the passage: "The metres of the gods come earlier" (?); this passage which establishes the particular order of succession attains the character of what is complementary to that (previous) passage.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "देवता और असुरों के छंदों से" इत्यादि वाक्य सामान्यतः देव-असुरों के छंदों के प्रसंग का उल्लेख करता है, जबकि—"देवताओं के छंद सर्वप्रथम" वाक्य क्रमविशेष का प्रतिपादन करता है, जिससे वाक्यशेषता प्रतीत होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -915,9 +996,22 @@ Similarly, by means of the following among other such passages, "Through the met
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogous is the relation of the clause, 'he assists the stotra of the shoḍaśin when the sun has half risen,' to the less definite statement 'he assists with gold the stotra of the shoḍaśin;'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, when a statement without any particularity is arrived at from the passage, "He helps (i.e., begins) the stotra of the Shoḍaśin with gold" (?), the passage, "When the sun has half-set, he begins the stotra of the Shoḍaśin" (Taitt. Saṁ. VI. 6. 1. 6), which has for its subject a particularity (i.e., the time of performance), attains the character of what is complementary to that (previous) passage.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "वह हिरण्य द्वारा षोडशी स्तोत्र का आरम्भ करता है" इस सामान्य वर्णन से "सूर्यास्त के मध्य होने पर षोडशी स्तोत्र का आरम्भ करेगा" इत्यादि विशेष समय बोधक वाक्य पूरक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -940,16 +1034,6 @@ Analogous is the relation of the clause, 'he assists the stotra of the shoḍaś
 **समयाविषिते** – ईषद्-उदित इत्य् अर्थः ।  
 अनिर्द्धारित-काल-विशेषस्य वाक्यस्य काल-विशेषं प्रतिपादयद् वाक्यं शेष-भूतम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, when a statement without any particularity is arrived at from the passage, "He helps (i.e., begins) the stotra of the Shoḍaśin with gold" (?), the passage, "When the sun has half-set, he begins the stotra of the Shoḍaśin" (Taitt. Saṁ. VI. 6. 1. 6), which has for its subject a particularity (i.e., the time of performance), attains the character of what is complementary to that (previous) passage.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "वह हिरण्य द्वारा षोडशी स्तोत्र का आरम्भ करता है" इस सामान्य वर्णन से "सूर्यास्त के मध्य होने पर षोडशी स्तोत्र का आरम्भ करेगा" इत्यादि विशेष समय बोधक वाक्य पूरक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -963,9 +1047,22 @@ Similarly, when a statement without any particularity is arrived at from the pas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the relation of the clause, 'the adhvaryu is not to sing,' to the general injunction 'all the priests join in the singing.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, in relation to the passage, "The ṛitviks sing near by" (?), which is given in general terms without any particularity, the passage, "The adhvaryu priest should not sing close by" (Taitt. Saṁ. VI. 3. 1. 5), which gives rise to the knowledge that it (i.e., the former passage) relates to those who are not adhvaryu priests, attains the character of what is complementary to that (previous) passage.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "ऋत्विज उपगान करते हैं" इस सामान्य वर्णन से "अध्वर्यु उपगान न करे" इत्यादि से अनध्वर्यु विषयता ज्ञात होती है जिससे इसकी वाक्यशेषता स्वतः सिद्ध हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -978,16 +1075,6 @@ and the relation of the clause, 'the adhvaryu is not to sing,' to the general in
 **तथेति** – सामान्य-प्राप्तम् उपगानम् ऋत्विग्विशेषे व्यवस्थापयद् वाक्यं सामान्येनोपगान-वाचि-वाक्यस्य शेष-भूतम् इत्य् अर्थः ।  
 **अविशेष-प्राप्तस्य** – उपगानस्येत्य् अध्याहारः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, in relation to the passage, "The ṛitviks sing near by" (?), which is given in general terms without any particularity, the passage, "The adhvaryu priest should not sing close by" (Taitt. Saṁ. VI. 3. 1. 5), which gives rise to the knowledge that it (i.e., the former passage) relates to those who are not adhvaryu priests, attains the character of what is complementary to that (previous) passage.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "ऋत्विज उपगान करते हैं" इस सामान्य वर्णन से "अध्वर्यु उपगान न करे" इत्यादि से अनध्वर्यु विषयता ज्ञात होती है जिससे इसकी वाक्यशेषता स्वतः सिद्ध हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -998,9 +1085,22 @@ Similarly, in relation to the passage, "The ṛitviks sing near by" (?), which i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Unless we admit that one statement, which defines some other more general statement, may stand to the latter in a supplementary relation, we are driven to assume an optional proceeding,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, there are passages which are capable of particularising those things which are known in general terms; and by those who do not admit that they (i.e., the former) are complementary to them (i.e., the latter), an alternative as between those two things has to be accepted;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो इस प्रकार, सामान्यतः अवगत विषय को विशेषार्थ निरूपण करने में समर्थ वाक्य को, सामान्य का शेषभूत (पूरक) नहीं मानते उनकी दृष्टि में तो दोनों वाक्यार्थों में विकल्प हो सकता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1017,16 +1117,6 @@ Unless we admit that one statement, which defines some other more general statem
 
 इमान्य् उदाहरणानि कर्म-विचारोक्तानि, अमीषां वाक्यानां शाखान्तराम्नात-वाक्यं प्रति शेषत्वानभ्युपगमे किं स्याद् इत्य् अत्राह – **एवं सामान्येनेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, there are passages which are capable of particularising those things which are known in general terms; and by those who do not admit that they (i.e., the former) are complementary to them (i.e., the latter), an alternative as between those two things has to be accepted;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो इस प्रकार, सामान्यतः अवगत विषय को विशेषार्थ निरूपण करने में समर्थ वाक्य को, सामान्य का शेषभूत (पूरक) नहीं मानते उनकी दृष्टि में तो दोनों वाक्यार्थों में विकल्प हो सकता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1036,9 +1126,22 @@ In this manner, there are passages which are capable of particularising those th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this is objectionable as long as there is any other way open;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and this (acceptance of an alternative) cannot be proper when there is a way out.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किंतु संभव उपाय के होते हुए, ऐसा मानना उचित नहीं प्रतीत होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1055,16 +1158,6 @@ and this is objectionable as long as there is any other way open;
 
 **स चेति** – पाक्षिक-बाध-गर्भ-विकल्पं विना समुच्चयेन गतौ सम्भवन्त्याम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and this (acceptance of an alternative) cannot be proper when there is a way out.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किंतु संभव उपाय के होते हुए, ऐसा मानना उचित नहीं प्रतीत होता।
-</details>
 </details>
 
 ## तदुक्तमिति सूत्रखण्डविवरणम्
@@ -1078,9 +1171,24 @@ and this (acceptance of an alternative) cannot be proper when there is a way out
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 according to a principle laid down in the Pūrva Mīmāṁsā (X, 8, 15).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"It has been already stated" that is, in the earlier kāṇḍa relating to religious works, under the aphorism, "On the other hand, it is complementary to another passage, because to take them as alternatives is contrary to reason; it is part of injunctions in general" (Pūr. Mīm. X. 8. 4). (Note 1136)
+
+> **Note 1136:** Pūr. Mīm. (X. 8. 4) is not quoted for showing that a Vedic passage in one context can be complementary to a passage in a different context. The purpose is to seek authority for the principle of interpretation that injunctions should not be deemed to be alternative when there is some other way available to reconcile them. (Śaṅkara cites X. 8. 15, but Vāchaspati in his Bhāmatī refers to X. 8. 4 as relevant here.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्व मीमांसा में वैसा भी कहा गया है—"वैध (विधि संबंधी) कर्म का विकल्प करना जहाँ उचित नहीं है, वहाँ (विभिन्न स्थानवर्ती) सामान्य-विशेषात्मक वाक्यों में, एक वाक्य अन्य का पूरक माना जायगा, अन्यथा विधि की सम्पूर्णता न हो सकेगी।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1097,18 +1205,6 @@ according to a principle laid down in the Pūrva Mīmāṁsā (X, 8, 15).
 
 **तद् उक्तम् इति** सूत्र-खण्डः । तं पूरयति – **पूर्वस्मिन् काण्डे इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"It has been already stated" that is, in the earlier kāṇḍa relating to religious works, under the aphorism, "On the other hand, it is complementary to another passage, because to take them as alternatives is contrary to reason; it is part of injunctions in general" (Pūr. Mīm. X. 8. 4). (Note 1136)
-
-> **Note 1136:** Pūr. Mīm. (X. 8. 4) is not quoted for showing that a Vedic passage in one context can be complementary to a passage in a different context. The purpose is to seek authority for the principle of interpretation that injunctions should not be deemed to be alternative when there is some other way available to reconcile them. (Śaṅkara cites X. 8. 15, but Vāchaspati in his Bhāmatī refers to X. 8. 4 as relevant here.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पूर्व मीमांसा में वैसा भी कहा गया है—"वैध (विधि संबंधी) कर्म का विकल्प करना जहाँ उचित नहीं है, वहाँ (विभिन्न स्थानवर्ती) सामान्य-विशेषात्मक वाक्यों में, एक वाक्य अन्य का पूरक माना जायगा, अन्यथा विधि की सम्पूर्णता न हो सकेगी।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1119,9 +1215,22 @@ according to a principle laid down in the Pūrva Mīmāṁsā (X, 8, 15).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the clauses referring to the abandonment of the works, and those referring to their being taken up by others, thus form one connected whole, there is no such thing as mere abandonment and mere taking up, and hence there can be no option between the two.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because in this very same manner, both the passage dealing with the wise man giving up sin and merit and the passage dealing with their reaching another place form one and the same context; and because also mere giving up and mere reaching of another place (on the part of sin and merit) do not exist; no alternatives can appropriately be adopted. (All passages dealing either with mere giving up of sin and merit or mere acquisition of them alone are thus seen to deal with both the themes).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए केवल हानि और उपायन वाक्यों में एकवाक्यता होने से केवल हानि या केवल उपायन के अभाव होने से विकल्प नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1141,16 +1250,6 @@ As the clauses referring to the abandonment of the works, and those referring to
 **केवलस्य हानस्य केवलस्य चोपायनस्याभावात्** – अप्रामाणिकत्वात् ।  
 **विकल्पो नोपपद्यते** – सर्वोपनिषत्सु उभयम् उक्तं भवतीति विकल्पो नोपपद्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because in this very same manner, both the passage dealing with the wise man giving up sin and merit and the passage dealing with their reaching another place form one and the same context; and because also mere giving up and mere reaching of another place (on the part of sin and merit) do not exist; no alternatives can appropriately be adopted. (All passages dealing either with mere giving up of sin and merit or mere acquisition of them alone are thus seen to deal with both the themes).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए केवल हानि और उपायन वाक्यों में एकवाक्यता होने से केवल हानि या केवल उपायन के अभाव होने से विकल्प नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1160,9 +1259,22 @@ Because in this very same manner, both the passage dealing with the wise man giv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the text of the Kaushītakins mentions both thus explains itself, on the ground that the several declarations of what is really only one and the same matter are directed to different hearers.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The declaration of both in the scriptures of the Kaushītakins is (however) proper, because there is repetition without any distinction, and those that read and understand them are different (from those who read the other passages).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कौषीतकी में दोनों के पाठ का सामान्य रूप से पुनः उल्लेख होने से श्रोताओं के भेद की प्रतीति होती है, जिससे विरुद्धता समाप्त हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1226,16 +1338,6 @@ That the text of the Kaushītakins mentions both thus explains itself, on the gr
 ननूपायनस्य सर्व-विद्या-शेषत्वे तच्-चिन्तनस्य सार्वत्रिकत्वं स्वयम् एव सिध्यतीति नारम्भणीयता स्याद् इति चेत् –  
 न, पृथग्-आम्नान-सामर्थ्यस्य पूर्व-पक्ष-हेतोः स्थितत्वाद् आरम्भोपपत्तेः ॥ 26 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The declaration of both in the scriptures of the Kaushītakins is (however) proper, because there is repetition without any distinction, and those that read and understand them are different (from those who read the other passages).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कौषीतकी में दोनों के पाठ का सामान्य रूप से पुनः उल्लेख होने से श्रोताओं के भेद की प्रतीति होती है, जिससे विरुद्धता समाप्त हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1245,9 +1347,12 @@ The declaration of both in the scriptures of the Kaushītakins is (however) prop
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'getting rid of.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

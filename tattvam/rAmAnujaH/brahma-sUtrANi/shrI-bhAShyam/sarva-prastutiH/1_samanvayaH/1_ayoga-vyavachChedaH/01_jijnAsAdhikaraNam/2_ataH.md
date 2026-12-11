@@ -10,9 +10,24 @@ title = "२ अतः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the word 'therefore' intimates that what has taken place (viz. the study of the karmakāṇḍa of the Veda) constitutes the reason (of the enquiry into Brahman). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the word 'therefore' is used in the sense that that (enquiry) which has been concluded (viz., the enquiry into the Karma-kāṇḍa) is the reason (for undertaking the present enquiry). (Note 6)
+
+> **Note 6:** The Karma-kāṇḍa is that section of Vedic scriptures which includes the Mantras, the Brāhmaṇas and such portions of the Āraṇyakas as deal with rituals and their performance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "अतः" शब्द पूर्वावगत विषय का सूचक है, अर्थात् पूर्ववर्ती कर्मकाण्ड से अवगत कर्मफल की अस्थिरता, अनित्यता आदि का अवबोध ही ब्रह्मजिज्ञासा की उपस्थिति का मुख्य हेतु है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -180,18 +195,6 @@ the word 'therefore' intimates that what has taken place (viz. the study of the 
 </details>
 
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the word 'therefore' is used in the sense that that (enquiry) which has been concluded (viz., the enquiry into the Karma-kāṇḍa) is the reason (for undertaking the present enquiry). (Note 6)
-
-> **Note 6:** The Karma-kāṇḍa is that section of Vedic scriptures which includes the Mantras, the Brāhmaṇas and such portions of the Āraṇyakas as deal with rituals and their performance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "अतः" शब्द पूर्वावगत विषय का सूचक है, अर्थात् पूर्ववर्ती कर्मकाण्ड से अवगत कर्मफल की अस्थिरता, अनित्यता आदि का अवबोध ही ब्रह्मजिज्ञासा की उपस्थिति का मुख्य हेतु है।
-</details>
 </details>
 
 
@@ -207,9 +210,24 @@ the word 'therefore' is used in the sense that that (enquiry) which has been con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the fact is that the enquiry into (lit.'the desire to know') Brahman – the fruit of which enquiry is infinite in nature and permanent – follows immediately in the case of him who, having read the Veda together with its auxiliary disciplines, has reached the knowledge that the fruit of mere works is limited and non-permanent, and hence has conceived the desire of final release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+With him who has (first) studied and learnt the Vedas with all their limbs and head, and who, through realizing that the mere knowledge of (ritualistic) works gives small and transitory results, has the desire for final release born in him—(with him), the desire for that knowledge of the Brahman, which is productive of infinite and eternal results, is, indeed, of subsequent origin. (Note 7)
+
+> **Note 7:** In the same way in which the Upaniṣads are looked upon as the head of the Vedas, the science of Śikṣā or phonetics, which deals with the proper pronunciation and euphony of words, grammar, metrics, Nirukta which deals with the etymology and proper meaning of Vedic words, astronomy, and Kalpa or the code of liturgy, form the six limbs of the Vedas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिस व्यक्ति ने वेद, वेदाङ्ग, उपनिषद् शास्त्र के अध्ययन से यह बात समझ ली है कि केवल कर्म का फल अल्प, अस्थिर और नाशवान् है तथा ब्रह्मज्ञान का फल अनन्त और अक्षर है, तो निश्चित ही उसके मन में मोक्षलाभ की अभिलाषा जाग्रत होती है, और फिर उसके अनन्तर उसके मन में ब्रह्मसम्बन्धिनी जिज्ञासा होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -384,18 +402,6 @@ For the fact is that the enquiry into (lit.'the desire to know') Brahman – the
 
 एवम् **अथातः**शब्दार्थो निरूपितः । 
 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-With him who has (first) studied and learnt the Vedas with all their limbs and head, and who, through realizing that the mere knowledge of (ritualistic) works gives small and transitory results, has the desire for final release born in him—(with him), the desire for that knowledge of the Brahman, which is productive of infinite and eternal results, is, indeed, of subsequent origin. (Note 7)
-
-> **Note 7:** In the same way in which the Upaniṣads are looked upon as the head of the Vedas, the science of Śikṣā or phonetics, which deals with the proper pronunciation and euphony of words, grammar, metrics, Nirukta which deals with the etymology and proper meaning of Vedic words, astronomy, and Kalpa or the code of liturgy, form the six limbs of the Vedas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिस व्यक्ति ने वेद, वेदाङ्ग, उपनिषद् शास्त्र के अध्ययन से यह बात समझ ली है कि केवल कर्म का फल अल्प, अस्थिर और नाशवान् है तथा ब्रह्मज्ञान का फल अनन्त और अक्षर है, तो निश्चित ही उसके मन में मोक्षलाभ की अभिलाषा जाग्रत होती है, और फिर उसके अनन्तर उसके मन में ब्रह्मसम्बन्धिनी जिज्ञासा होती है।
 </details>
 </details>
 

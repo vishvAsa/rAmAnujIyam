@@ -14,9 +14,17 @@ title = "०९ भगवद्-गीतायां बहुत्वाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The passage in the Bhagavad Gītā, 'Know me to be the kshetrajña' (XIII, 2), teaches the oneness of all in so far as the highest Self is the inward ruler of all; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage "And know also the kṣhetrajña (or the individual self) to be the same as Myself."-[B. G. XIII. 2.], and in others, the declaration of oneness (between the individual self and the Supreme Self) is based on the (Brahman) constituting the Self of all in the form of their internal ruler.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -27,11 +35,6 @@ The passage in the Bhagavad Gītā, 'Know me to be the kshetrajña' (XIII, 2), t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथाद्वैत-परत्वेन परोक्तं भगवद्-गीतावचनं व्याचष्टे क्षेत्रज्ञं चापीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage "And know also the kṣhetrajña (or the individual self) to be the same as Myself."-[B. G. XIII. 2.], and in others, the declaration of oneness (between the individual self and the Supreme Self) is based on the (Brahman) constituting the Self of all in the form of their internal ruler.
 </details>
 </details>
 
@@ -48,9 +51,22 @@ In the passage "And know also the kṣhetrajña (or the individual self) to be t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 taken in any other sense it would be in conflict with other texts, such as 'All creatures are the Perishable, the unchanging soul is the Imperishable; but another is the highest Person' (Bha. Gī. XV, 16).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, there would arise the contradiction of the following and other passages :-"The destructible is (made up of) all created beings, and it is stated that the indestructible is the eternally unchangeable. Different from these is the Highest Person." [B. G. XV. 16 & 17.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" क्षेत्रज्ञ भी मुझे ही जानो" इस भगवद् वाक्य में अन्तर्यामी रूप से परमात्मा के सर्वात्म भाव ऐक्य को बतलाया गया है; यदि ऐसा नहीं मानेगे तो, "सभी भूतों को क्षर, कूटस्थ आत्मा को अक्षर तथा इनसे भिन्न श्रेष्ठ उत्तम पुरुषोत्तम है " इत्यादि वाक्य से विरुद्ध होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -61,16 +77,6 @@ taken in any other sense it would be in conflict with other texts, such as 'All 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पराभिमतार्थस्य पूर्वापर-विरोधं दर्शयति **अन्यथे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, there would arise the contradiction of the following and other passages :-"The destructible is (made up of) all created beings, and it is stated that the indestructible is the eternally unchangeable. Different from these is the Highest Person." [B. G. XV. 16 & 17.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" क्षेत्रज्ञ भी मुझे ही जानो" इस भगवद् वाक्य में अन्तर्यामी रूप से परमात्मा के सर्वात्म भाव ऐक्य को बतलाया गया है; यदि ऐसा नहीं मानेगे तो, "सभी भूतों को क्षर, कूटस्थ आत्मा को अक्षर तथा इनसे भिन्न श्रेष्ठ उत्तम पुरुषोत्तम है " इत्यादि वाक्य से विरुद्ध होगा।
 </details>
 </details>
 
@@ -93,9 +99,22 @@ Otherwise, there would arise the contradiction of the following and other passag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In other places the Divine one declares that as inward Ruler he is the Self of all: 'The Lord dwells in the heart of all creatures' (XVIII, 61), and 'I dwell within the heart of all' (XV, 15). and 'I am the Self which has its abode within all creatures' (X, 20). The term 'creature' in these passages denotes the entire aggregate of body, &c., up to the Self.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this very work (viz. the Bhagavad-Gītā), it is explicitly stated by the Lord Himself that He is the Self of all in the form of their internal ruler, as for instance, in the passage "O Arjuna, the Lord exists in the region of the heart of all beings." [B. G. XVIII. 61.], and also in the passage-" And I am also seated in the heart of all." [B. G. XV. 15.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्तर्यामी रूप से सभी की आत्मता को गीता में स्वयं भगवान् ने स्वीकारा है- "अर्जुन! समस्त प्राणियों के अन्तःकरण में ईश्वर विराजमान हैं", "सभी के अन्तःकरणों में मैं प्रविष्ट हूँ" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -107,16 +126,6 @@ In other places the Divine one declares that as inward Ruler he is the Self of a
 
 न केवलम्, "उत्तमः पुरुषस्त्व् अन्यः" इति भेद-प्रतिपादनात् तद् विरोधेन स्वरूपैक्यपरत्वाभावः,  
 सामानाधिकरण्योपपादकम् अन्तर्यामित्वं कण्ठोक्तमपीत्याह **अन्तर्यामी**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this very work (viz. the Bhagavad-Gītā), it is explicitly stated by the Lord Himself that He is the Self of all in the form of their internal ruler, as for instance, in the passage "O Arjuna, the Lord exists in the region of the heart of all beings." [B. G. XVIII. 61.], and also in the passage-" And I am also seated in the heart of all." [B. G. XV. 15.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्तर्यामी रूप से सभी की आत्मता को गीता में स्वयं भगवान् ने स्वीकारा है- "अर्जुन! समस्त प्राणियों के अन्तःकरण में ईश्वर विराजमान हैं", "सभी के अन्तःकरणों में मैं प्रविष्ट हूँ" इत्यादि।
 </details>
 </details>
 
@@ -132,6 +141,21 @@ In this very work (viz. the Bhagavad-Gītā), it is explicitly stated by the Lor
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The same thing is also declared in the passage-"O Guḍākeśa, I am that Self who is established in the interior of all beings." [B. G. X. 20.]. (Note 139) In fact, (here), the word bhuta denotes the body which includes the self also.
+
+> **Note 139:** This passage is as follows in the original:-Ahamātmā guḍākeśa sarvabhūtāśayasthitaḥ.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"गुडाकेश! समस्त प्राणियों के अन्तःकरण में स्थित मैं आत्मा हूँ" इत्यादि में भी वही बात कही गई है। भूत शब्द आत्मा के देह तक सभी का द्योतक है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -161,18 +185,6 @@ In this very work (viz. the Bhagavad-Gītā), it is explicitly stated by the Lor
 
 पूर्व-दर्शित-सर्व-शब्दैकार्थ्याच् चेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The same thing is also declared in the passage-"O Guḍākeśa, I am that Self who is established in the interior of all beings." [B. G. X. 20.]. (Note 139) In fact, (here), the word bhuta denotes the body which includes the self also.
-
-> **Note 139:** This passage is as follows in the original:-Ahamātmā guḍākeśa sarvabhūtāśayasthitaḥ.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"गुडाकेश! समस्त प्राणियों के अन्तःकरण में स्थित मैं आत्मा हूँ" इत्यादि में भी वही बात कही गई है। भूत शब्द आत्मा के देह तक सभी का द्योतक है।
-</details>
 </details>
 
 ### न तद् अस्ति विना यत् स्यात् 
@@ -190,9 +202,22 @@ The same thing is also declared in the passage-"O Guḍākeśa, I am that Self w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because he is the Self of all, the text expressly denies that among all the things constituting his body there is any one separate from him,'There is not anything which is without me' (X, 39). The place where this text occurs is the winding up of a glorification of the Divine one, and the text has to be understood accordingly. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because He is the Self of all, for that very reason, all things constitute His body; and hence their separate existence is negatived in the passage "That exists not which is without (Me)." [B. G. X. 39.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे परमात्मा सभी के अन्तर्यामी आत्मा है, उसी प्रकार सारा ही भूतवर्ग उनका शरीर स्थानीय है इसलिए समस्त भूतों से उनकी पृथक्ता का निषेध किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -215,16 +240,6 @@ Because he is the Self of all, the text expressly denies that among all the thin
 
 न हि विभूतित्वं विधाय तद् एव निषेद्धुं शक्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because He is the Self of all, for that very reason, all things constitute His body; and hence their separate existence is negatived in the passage "That exists not which is without (Me)." [B. G. X. 39.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे परमात्मा सभी के अन्तर्यामी आत्मा है, उसी प्रकार सारा ही भूतवर्ग उनका शरीर स्थानीय है इसलिए समस्त भूतों से उनकी पृथक्ता का निषेध किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -246,9 +261,22 @@ Because He is the Self of all, for that very reason, all things constitute His b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The passage immediately following is 'Whatever being there is, powerful, beautiful, or glorious, even that know thou to have sprung from a portion of my glory; pervading this entire Universe by a portion of mine I do abide' (X, 41; 42).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This passage contains the summary of the Lord's sovereign glories, and has therefore to be understood to possess such a significance (as has been given above). Next to this, it is stated "Whatever thing is full of glory, or of wealth, or of power, know thou that particular thing to proceed from a part of My splendour."-- [B. G. X. 41.], and "I stand supporting the whole world by a small part (of My power)." [B. G. X. 42.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जगत में ऐसी कोई वस्तु नहीं है, जिसे परमात्मा से भिन्न कहा जा सके" यह भगवद् विभूति के उपसंहार का वाक्य है, अतः इसे ही प्रकरण का तात्पर्य मानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -268,16 +296,6 @@ The passage immediately following is 'Whatever being there is, powerful, beautif
 
 तेजोंशसंभवम्- नियमन-शक्तिमद्-आज्ञाल-वाधीनमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This passage contains the summary of the Lord's sovereign glories, and has therefore to be understood to possess such a significance (as has been given above). Next to this, it is stated "Whatever thing is full of glory, or of wealth, or of power, know thou that particular thing to proceed from a part of My splendour."-- [B. G. X. 41.], and "I stand supporting the whole world by a small part (of My power)." [B. G. X. 42.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जगत में ऐसी कोई वस्तु नहीं है, जिसे परमात्मा से भिन्न कहा जा सके" यह भगवद् विभूति के उपसंहार का वाक्य है, अतः इसे ही प्रकरण का तात्पर्य मानना चाहिए।
-</details>
 </details>
 
 ## निगमनम्
@@ -291,9 +309,24 @@ This passage contains the summary of the Lord's sovereign glories, and has there
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this clearly proves that the authoritative books do _not_ teach the doctrine of one non-differenced substance; that they do _not_ teach that the universe of things is false; and that they do _not_ deny the essential distinction of intelligent beings, non-intelligent things, and the Lord.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in all the śāstraic works, (Note 140) there is no establishment of that thing which is devoid of attributes, nor is there the establishment of illusoriness in regard to the totality of perceivable objects, nor also is there the negation of the natural difference between the individual self, non-intelligent matter, and the Lord.
+
+> **Note 140:** The śāstras are works of religious authority and include four different kinds of them, known by the names of Śruti, Smṛiti, Itihāsa and Purāṇa in the order of their importance. Śruti is revelation and is made up of the Vedas and the Upaniṣhads, &c. Smṛiti embodies tradition and the sacred laws. Itihāsa deals with ancient history, and the Purāṇas are semi-historical works containing also myths and legends which are intended to illustrate important principles of religion and conduct.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर ही कहा गया कि - "जो जो विभूतिमान तथा अलौकिक प्रभा संपन्न हैं उन्हें मेरे तेजांश से ही प्रकट समझो", "एक अंश से मैं ही सारे जगत में व्याप्त हूँ।" इत्यादि से ज्ञात होता है कि शास्त्रों में निर्विशेष वस्तु का प्रतिपादन नहीं है और न समस्त जागतिक विषयों के मिथ्यात्व का प्रतिपादन है, और न जड़ चेतन ईश्वरीय विभूतियों के स्वरूप भेद का भी निषेध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -320,17 +353,5 @@ All this clearly proves that the authoritative books do _not_ teach the doctrine
 
 अथाविद्यां दूषयितुं तद् विषये परोक्तम् अर्थम् अनुवदति ।  
 यद् अपीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in all the śāstraic works, (Note 140) there is no establishment of that thing which is devoid of attributes, nor is there the establishment of illusoriness in regard to the totality of perceivable objects, nor also is there the negation of the natural difference between the individual self, non-intelligent matter, and the Lord.
-
-> **Note 140:** The śāstras are works of religious authority and include four different kinds of them, known by the names of Śruti, Smṛiti, Itihāsa and Purāṇa in the order of their importance. Śruti is revelation and is made up of the Vedas and the Upaniṣhads, &c. Smṛiti embodies tradition and the sacred laws. Itihāsa deals with ancient history, and the Purāṇas are semi-historical works containing also myths and legends which are intended to illustrate important principles of religion and conduct.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर ही कहा गया कि - "जो जो विभूतिमान तथा अलौकिक प्रभा संपन्न हैं उन्हें मेरे तेजांश से ही प्रकट समझो", "एक अंश से मैं ही सारे जगत में व्याप्त हूँ।" इत्यादि से ज्ञात होता है कि शास्त्रों में निर्विशेष वस्तु का प्रतिपादन नहीं है और न समस्त जागतिक विषयों के मिथ्यात्व का प्रतिपादन है, और न जड़ चेतन ईश्वरीय विभूतियों के स्वरूप भेद का भी निषेध नहीं है।
 </details>
 </details>

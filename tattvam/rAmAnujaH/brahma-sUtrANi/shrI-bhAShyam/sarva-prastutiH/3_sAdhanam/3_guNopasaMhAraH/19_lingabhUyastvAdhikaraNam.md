@@ -17,22 +17,14 @@ title = "१९ लिङ्गभूयस्त्वाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 43\. On account of the plurality of indicatory marks; for that (proof) is stronger. This also is declared (in the Pūrva Mīmāmsā).
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३९७. लिङ्गभूयस्त्वात्तद्धि बलीयस्तदपि ॥ ३–३–४३ ॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**लिङ्ग-भूयस्त्वात् तद् धि बलीयस् तद् अपि** ॥ ३-३-४३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA XIX: LIṅGABHŪYASTVĀDHIKARAṆA**
 
@@ -47,6 +39,17 @@ Because there is an abundance of indicatory marks (the Nārāyaṇa-anuvāka dea
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**३९७. लिङ्गभूयस्त्वात्तद्धि बलीयस्तदपि ॥ ३–३–४३ ॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**लिङ्ग-भूयस्त्वात् तद् धि बलीयस् तद् अपि** ॥ ३-३-४३ ॥
+</details>
+</details>
+
 ## विचारणीयविषयनिर्देशः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -57,9 +60,22 @@ Because there is an abundance of indicatory marks (the Nārāyaṇa-anuvāka dea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Taittirīyaka contains another daharavidyā, 'The thousand-headed god, the all-eyed one,' &c. (Mahānār. Up. XI).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Taittirīya texts, immediately after the dahara-vidyā, set out a context, opening with the following passage: "He who has a thousand heads, who is divine, whose eyes see everything, who brings about good to the universe,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तैत्तिरीयोपनिषद् में दहरविद्या के बाद कहा गया है—"सहस्रशिरवाले, विश्वदर्शी, विश्वकारण,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -70,16 +86,6 @@ The Taittirīyaka contains another daharavidyā, 'The thousand-headed god, the a
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **तैत्तिरीया दहर-विद्यानन्तरम् अधीयते** ... ... **इति निर्णीयमानत्वाच् च प्रथमार्थे द्वितीयेति निश्चीयते** ॥ ४३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Taittirīya texts, immediately after the dahara-vidyā, set out a context, opening with the following passage: "He who has a thousand heads, who is divine, whose eyes see everything, who brings about good to the universe,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तैत्तिरीयोपनिषद् में दहरविद्या के बाद कहा गया है—"सहस्रशिरवाले, विश्वदर्शी, विश्वकारण,
 </details>
 </details>
 
@@ -96,12 +102,9 @@ The Taittirīya texts, immediately after the dahara-vidyā, set out a context, o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-विश्वं नारायणं देवमक्षरं परमं प्रभुम् इत्यारभ्य सोऽक्षरः परमस्स्वराट् (तै.ना.१) इत्यन्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 who is the universe, who is Nārāyaṇa, who is the Lord, who is unchanging, who is the Supreme Master" (M. Nār. XI. 1); and (it) ends with: "He is the released self, the Supreme Being, the absolutely independent one" (Ibid. XI. 13).
 </details>
@@ -109,6 +112,12 @@ who is the universe, who is Nārāyaṇa, who is the Lord, who is unchanging, wh
 <details><summary>ललित-कृष्णः</summary>
 
 विश्वात्मक, परंप्रभु, निर्विकार देव नारायण को" इत्यादि से प्रारंभ करके "वही निरतिशय प्रकाशमान अक्षर है" यहाँ तक।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विश्वं नारायणं देवमक्षरं परमं प्रभुम् इत्यारभ्य सोऽक्षरः परमस्स्वराट् (तै.ना.१) इत्यन्तम्।
 </details>
 </details>
 
@@ -123,9 +132,22 @@ who is the universe, who is Nārāyaṇa, who is the Lord, who is unchanging, wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the doubt arises whether this vidyā, as being one with the previously introduced vidyā, states qualities to be included in the meditation enjoined in that vidyā, or qualities to be included in the meditations on the highest Self as enjoined in all the Vedānta-texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether, by means of this passage, through oneness of vidyā with the vidyā introduced earlier in the context, the particular determination of the object of worship therein (i.e., in the previous vidyā) is accomplished, or whether the particular determination relates to the object of worship associated with (all) the meditations that are prescribed by all the Vedānta texts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि पूर्व प्रस्तावित दहरविद्या के साथ एकविद्यात्व से उसी का उपास्य विशेष निर्धारित होता है, अथवा सभी वेदांतों में कही गई परविद्या के उपास्य विशेष का निर्धारण है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -159,16 +181,6 @@ Here the doubt arises whether this vidyā, as being one with the previously intr
 
 इत्य् आत्म-शब्द-श्रवणाद् दहर-विद्या-मात्रान्वयीत्य् अर्थ-सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether, by means of this passage, through oneness of vidyā with the vidyā introduced earlier in the context, the particular determination of the object of worship therein (i.e., in the previous vidyā) is accomplished, or whether the particular determination relates to the object of worship associated with (all) the meditations that are prescribed by all the Vedānta texts.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि पूर्व प्रस्तावित दहरविद्या के साथ एकविद्यात्व से उसी का उपास्य विशेष निर्धारित होता है, अथवा सभी वेदांतों में कही गई परविद्या के उपास्य विशेष का निर्धारण है?
-</details>
 </details>
 
 ## सहेतुकः पूर्वःपक्षः
@@ -193,17 +205,14 @@ Here the doubt is raised whether, by means of this passage, through oneness of v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The former is the case, the Pūrvapakshin holds, on account of the leading subject-matter.
 </details>
 
-<details><summary>मूलम्</summary>
-
-दहरविद्योपास्यविशेषनिर्धारणमिति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What is it that is arrived at by reasoning? That it is the particular determination of the object of meditation of the dahara-vidyā.
 </details>
@@ -211,6 +220,12 @@ What is it that is arrived at by reasoning? That it is the particular determinat
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि दहरविद्योपास्य का निर्धारण है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दहरविद्योपास्यविशेषनिर्धारणमिति।
 </details>
 </details>
 
@@ -234,12 +249,9 @@ What is it that is arrived at by reasoning? That it is the particular determinat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-प्रकरणात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 How? Because of the context.
 </details>
@@ -247,6 +259,12 @@ How? Because of the context.
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा उसी प्रकरण में वर्णन होने से।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकरणात्।
 </details>
 </details>
 
@@ -258,17 +276,14 @@ How? Because of the context.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For in the preceding section (X) the meditation on the small ether is introduced as the subject-matter. 'There is the small lotus placed in the middle of the town (of the body), free from all evil, the abode
 </details>
 
-<details><summary>मूलम्</summary>
-
-पूर्वस्मिन्ननुवाके दहरविद्या हि प्रकृता **दह्रं विपाप्मं परवेश्मभूतं यत्पुण्डरीकं पुरमध्यसंस्थम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, in the previous anuvāka, the dahara-vidyā is introduced as the subject-matter in the following passage: "That small lotus (i.e., the heart) which is free from impurity, which is the home of the Supreme Being, which exists in the centre of the city (i.e., the body),
 </details>
@@ -276,6 +291,12 @@ Indeed, in the previous anuvāka, the dahara-vidyā is introduced as the subject
 <details><summary>ललित-कृष्णः</summary>
 
 इसके पूर्व के अनुवाक में दहरविद्या का ही वर्णन है—"निष्पाप दहर अर्थात् सूक्ष्म हृदय ही परमेश्वर का वासस्थान है जो कि देह में पुण्डरीक नाम से प्रसिद्ध है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पूर्वस्मिन्ननुवाके दहरविद्या हि प्रकृता **दह्रं विपाप्मं परवेश्मभूतं यत्पुण्डरीकं पुरमध्यसंस्थम्।
 </details>
 </details>
 
@@ -288,17 +309,14 @@ Indeed, in the previous anuvāka, the dahara-vidyā is introduced as the subject
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 of the Highest; within that there is a small space, free from sorrow – what is within that should be meditated upon' (Mahānār. Up. X, 23).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रापि दह्रं गगनं विशोकस्तस्मिन्यदन्तस्तदुपासितव्यम्** (तै.ना.१०) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 even in it is, the subtle Brahman which is (infinite) like space, free from sorrow (sin, etc.); that and what is in that have (both) to be meditated upon" (Ibid. X. 7).
 </details>
@@ -306,6 +324,12 @@ even in it is, the subtle Brahman which is (infinite) like space, free from sorr
 <details><summary>ललित-कृष्णः</summary>
 
 उसके मध्य में भी सूक्ष्म आकाश है उसमें जो स्थित है, उसी की उपासना करनी चाहिए" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रापि दह्रं गगनं विशोकस्तस्मिन्यदन्तस्तदुपासितव्यम्** (तै.ना.१०) इति।
 </details>
 </details>
 
@@ -319,17 +343,14 @@ even in it is, the subtle Brahman which is (infinite) like space, free from sorr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now, as the lotus of the heart is mentioned only in section X, the 'Nārāyaṇa-section' ('the heart resembling the bud of a lotus, with its point turned downwards,' XI, 6), we conclude that that section also is concerned with the object of meditation to which the daharavidyā refers.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्मिंश्चानुवाके पद्मकोशप्रतीकाशं हृदयं चाप्यधोमुखम् (तै.ना.११) इत्यादिना हृदयपुण्डरीकाभिधानमस्य नारायणानुवाकस्य दहरविद्योपास्यनिर्धारणार्थत्वमुपोद्बलयतीति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this anuvāka also, in the passage beginning with "The end pointing downwards, the heart is in the form of the calyx of a lotus" (Ibid. XI. 7), the lotuslike heart is mentioned; and this confirms the view that this Nārāyaṇānuvāka is determinative of the object of worship as taught by the dahara-vidyā.
 </details>
@@ -337,6 +358,12 @@ In this anuvāka also, in the passage beginning with "The end pointing downwards
 <details><summary>ललित-कृष्णः</summary>
 
 इसी अनुवाक में "पद्मकोश की आकृतिवाला अधोमुख हृदय है" इत्यादि से हृदयपुण्डरीक का अभिधान, नारायण अनुवाक के दहरविद्योपास्य-निर्धारणार्थत्व को पुष्ट करता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्मिंश्चानुवाके पद्मकोशप्रतीकाशं हृदयं चाप्यधोमुखम् (तै.ना.११) इत्यादिना हृदयपुण्डरीकाभिधानमस्य नारायणानुवाकस्य दहरविद्योपास्यनिर्धारणार्थत्वमुपोद्बलयतीति॥
 </details>
 </details>
 
@@ -349,9 +376,22 @@ In this anuvāka also, in the passage beginning with "The end pointing downwards
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this view the Sūtra declares itself, 'on account of the majority of indicatory marks';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we reply: "Because there is an abundance of indicatory marks" (Ved. Sūt. III. 3. 43).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस मत पर—"लिङ्गभूयस्त्वात्" सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -363,16 +403,6 @@ Against this view the Sūtra declares itself, 'on account of the majority of ind
 
 **एवं प्राप्त** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we reply: "Because there is an abundance of indicatory marks" (Ved. Sūt. III. 3. 43).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस मत पर—"लिङ्गभूयस्त्वात्" सूत्र प्रस्तुत करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,17 +412,14 @@ If it be so arrived at, we reply: "Because there is an abundance of indicatory m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. there are in the text several marks proving that that section is meant to declare characteristics of that which constitutes the object of meditation in all meditations on the highest being.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्य निखिलपरविद्योपास्यविशेष निर्धारणार्थत्वे भूयांसि लिङ्गानि दृश्यन्ते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For the purpose of showing that this (Nārāyaṇānuvāka) is specifically determinative of the object of worship in all the meditations on the Supreme Being, numerous indicatory marks are seen.
 </details>
@@ -400,6 +427,12 @@ For the purpose of showing that this (Nārāyaṇānuvāka) is specifically dete
 <details><summary>ललित-कृष्णः</summary>
 
 समस्त परविद्याओं के उपास्य विशेष के निर्धारणार्थता के द्योतक अनेक लिंग दिखाई देते हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्य निखिलपरविद्योपास्यविशेष निर्धारणार्थत्वे भूयांसि लिङ्गानि दृश्यन्ते;
 </details>
 </details>
 
@@ -411,17 +444,14 @@ For the purpose of showing that this (Nārāyaṇānuvāka) is specifically dete
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For that being which in those meditations is denoted as the Imperishable, Śiva, Śambhu. the highest Brahman, the highest light, the highest entity, the highest Self, and so on, is here referred to by the same names, and then declared to be Nārāyaṇa.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हि परविद्यास्वक्षरशिवशम्भुपरब्रह्मपरज्योतिः परतत्त्वपरमात्मादिशब्दनिर्दिष्टमुपास्यं वस्त्विह तैरेव शब्दैरनूद्य तस्य नारायणत्वं विधीयते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It comes out in the following manner. In the meditations relating to the Supreme Being, the object of worship is denoted by the words, 'Akshara' (or the Indestructible), 'Śiva', 'Śambhu' (or He who does good), 'Parabrahman', 'the Supreme Light', 'the Supreme Entity', 'the Supreme Self' etc.; here (in the Nārāyaṇānuvāka) that object of worship is referred to by those very words, and is then authoritatively declared to be Nārāyaṇa.
 </details>
@@ -429,6 +459,12 @@ It comes out in the following manner. In the meditations relating to the Supreme
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि परविद्याओं में, अक्षर, शिव, शम्भु, परब्रह्म, परज्योति, परतत्त्व, परमात्मा आदि शब्दों से निर्दिष्ट उपास्य, यहाँ उन्हीं शब्दों से अनूदित होकर नारायण रूप से उपास्य कहे गए हैं;
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि परविद्यास्वक्षरशिवशम्भुपरब्रह्मपरज्योतिः परतत्त्वपरमात्मादिशब्दनिर्दिष्टमुपास्यं वस्त्विह तैरेव शब्दैरनूद्य तस्य नारायणत्वं विधीयते;
 </details>
 </details>
 
@@ -440,17 +476,14 @@ It comes out in the following manner. In the meditations relating to the Supreme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There are thus several indications to prove that Nārāyaṇa is none other than that which is the object of meditation in all meditations on the Highest, viz. Brahman, which has bliss and the rest for its qualities.
 </details>
 
-<details><summary>मूलम्</summary>
-
-भूयसीषु विद्यासु श्रुताननूद्य नारायणत्वविधानभूयस्त्वं नारायण एव सर्वविद्यासूपास्यमस्थूलत्वादिविशेषितानन्दादिगुणकं परं ब्रह्मेति विशेषनिर्णये भूयः बहुतरं लिङ्गं भवति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 After repeating the things (i.e., the names) given in a very large number of vidyās, there is an abundance of the authoritative declarations about (these being) Nārāyaṇa. This abundance furnishes an abundance of marks, that is, very many marks, for the particular determination, that Nārāyaṇa alone is the object of worship in all the vidyās, and is the Supreme Brahman who is possessed of the qualities of bliss etc. that are associated with the qualities of not being gross etc.
 </details>
@@ -458,6 +491,12 @@ After repeating the things (i.e., the names) given in a very large number of vid
 <details><summary>ललित-कृष्णः</summary>
 
 अनेक विद्याओं में श्रुत गुणों का अनुवाद करके नारायणत्व के विधान की बहुलता से ज्ञात होता है कि सभी विद्याओं के उपास्य नारायण ही अस्थूलता आदि विशेषित आनन्द गुण वाले परब्रह्म हैं, इसके निर्णय में बहुत-से लिंग हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूयसीषु विद्यासु श्रुताननूद्य नारायणत्वविधानभूयस्त्वं नारायण एव सर्वविद्यासूपास्यमस्थूलत्वादिविशेषितानन्दादिगुणकं परं ब्रह्मेति विशेषनिर्णये भूयः बहुतरं लिङ्गं भवति।
 </details>
 </details>
 
@@ -469,9 +508,22 @@ After repeating the things (i.e., the names) given in a very large number of vid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By 'linga' (inferential mark) we here understand clauses (vākya) which contain a specific indication;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the word, 'liṅga', is synonymous with symbol or sign. The meaning is that there are many passages which serve as signs.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ लिंग शब्द चिह्न का पर्यायवाची है, अर्थात् उस चिह्न के अनेक वाक्य मिलते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -491,16 +543,6 @@ By 'linga' (inferential mark) we here understand clauses (vākya) which contain 
 **चिह्न-पर्याय** इति ।  
 न तु श्रुति-लिङ्गादिषु लिङ्गम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the word, 'liṅga', is synonymous with symbol or sign. The meaning is that there are many passages which serve as signs.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ लिंग शब्द चिह्न का पर्यायवाची है, अर्थात् उस चिह्न के अनेक वाक्य मिलते हैं।
-</details>
 </details>
 
 ## लिङ्गस्य बलीयस्त्वोपपत्तिः
@@ -512,17 +554,14 @@ Here the word, 'liṅga', is synonymous with symbol or sign. The meaning is that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for such clauses have, according to the Pūrva Mīmāṁsā, greater proving power than leading subject-matter (prakaraṇa).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तद्धि प्रकरणाद्बलीयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Such passages are, indeed, superior to the context for purposes of interpretation.
 </details>
@@ -530,6 +569,12 @@ Such passages are, indeed, superior to the context for purposes of interpretatio
 <details><summary>ललित-कृष्णः</summary>
 
 वह प्रकरण से प्रबल हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्धि प्रकरणाद्बलीयः।
 </details>
 </details>
 
@@ -543,12 +588,9 @@ Such passages are, indeed, superior to the context for purposes of interpretatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदप्युक्तं प्रथमकाण्डे – श्रुतिलिङ्गवाक्यप्रकरणस्थानसमाख्यानां **समवाये पारदौर्बल्यमर्थविप्रकर्षात्** (जै.मी.सू.३.३.१४) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This also has been explained in the first Kāṇḍa under the aphorism, "Independent scriptural texts, indicatory marks, sentences (or short passages), contexts (or long passages), positional strength, names (or derivative words)—where these are all applicable (but tending to different results), one is superior to the other in order, because the significance of each succeeding thing is more remote" (Pūr. Mīm. III. 3. 14). (Note 1158)
 
@@ -558,6 +600,12 @@ This also has been explained in the first Kāṇḍa under the aphorism, "Indepe
 <details><summary>ललित-कृष्णः</summary>
 
 पूर्वमीमांसा के प्रथम काण्ड में इसका नियम इस प्रकार बतलाया गया है—"श्रुति, लिंग, वाक्य, प्रकरण, स्थान और समाख्या इन सभी कारणों के समवाय होने पर उत्तरोत्तर से अर्थ में विप्रकर्ष होने के कारण वे पूर्व की अपेक्षा निर्बल हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदप्युक्तं प्रथमकाण्डे – श्रुतिलिङ्गवाक्यप्रकरणस्थानसमाख्यानां **समवाये पारदौर्बल्यमर्थविप्रकर्षात्** (जै.मी.सू.३.३.१४) इति।
 </details>
 </details>
 
@@ -573,9 +621,24 @@ This also has been explained in the first Kāṇḍa under the aphorism, "Indepe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The argumentation that the clause ' the heart resembling the bud of a lotus flower,' &c., proves that section to stand in a dependent relation to the daharavidyā, is without force; for it being proved by a stronger argument that the section refers to that which is the object of meditation in all meditations, the clause mentioned may also be taken as declaring that in the daharavidyā also the object of meditation is Nārāyaṇa. Nor must it be thought that the accusatives with which the section begins (sahasraśirsham, &c.) are to be connected with the 'meditating' enjoined in the previous section; for the 'meditating' is there enjoined by a gerundive form ('tasmin yad antas tad upāsitavyam'), and with this the subsequent accusatives cannot be construed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that the statement, "It (i.e., the heart) is in the form of the calyx of the lotus" (Ibid. XI. 7), confirms the view that it (i.e., the Nārāyaṇānuvāka) is complementary to the passage relating to the dahara-vidyā—that is not correct, because, where through a more powerful means of knowledge it is ascertained that it (i.e., the Nārāyaṇānuvāka) is determinative of the object of worship in all meditations, in regard to the dahara-vidyā also, that same Nārāyaṇa is the object of worship; thus that statement (above-quoted) becomes appropriate.
+
+It should not, however, be supposed, that by the denotation of Nārāyaṇa by the accusative in "Him who has a thousand heads" etc., there is connection with the worshipper who is mentioned in the earlier anuvāka in the context. Because in the statement, "What is within [that] has to be meditated upon" (Ibid. X. 7), by means of the kṛit affix ('tavya' in 'upāsitavya'), which is associated with the person who performs the worship, it is the work connected with the object of worship that is expressed, and hence it is not appropriate for the object that is worshipped by him to have the accusative case.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि—"पद्मकोश प्रतीकाश" इत्यादि वचन दहरोपासना के शेष प्रकरण में आया है अतः उसी का बोधक है, सो बात भी नहीं है; बलवान लिंग प्रमाण द्वारा सर्वविद्योपास्यता के निर्णीत हो जाने पर यह समझना चाहिए कि दहरविद्या में वही नारायण पद्मकोश में उपास्य कहे गए हैं। सहस्रशीर्षम् में किये गए द्वितीया विभक्ति के निर्देश के आधार पर पूर्वानुवाक वर्णित उपासना के संबंध की शंका भी नहीं की जा सकती; "तस्मिन् यदन्तस्तदुपासितव्यम्" इत्यादि वाक्य में जो उपासना में कृत् प्रत्यय का प्रयोग किया गया है वह कर्मभूत उपास्य का बोधक है, अतः उसमें द्वितीया विभक्ति उपपन्न नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -609,18 +672,6 @@ The argumentation that the clause ' the heart resembling the bud of a lotus flow
 
 इतिवद् द्रष्टव्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that the statement, "It (i.e., the heart) is in the form of the calyx of the lotus" (Ibid. XI. 7), confirms the view that it (i.e., the Nārāyaṇānuvāka) is complementary to the passage relating to the dahara-vidyā—that is not correct, because, where through a more powerful means of knowledge it is ascertained that it (i.e., the Nārāyaṇānuvāka) is determinative of the object of worship in all meditations, in regard to the dahara-vidyā also, that same Nārāyaṇa is the object of worship; thus that statement (above-quoted) becomes appropriate.
-
-It should not, however, be supposed, that by the denotation of Nārāyaṇa by the accusative in "Him who has a thousand heads" etc., there is connection with the worshipper who is mentioned in the earlier anuvāka in the context. Because in the statement, "What is within [that] has to be meditated upon" (Ibid. X. 7), by means of the kṛit affix ('tavya' in 'upāsitavya'), which is associated with the person who performs the worship, it is the work connected with the object of worship that is expressed, and hence it is not appropriate for the object that is worshipped by him to have the accusative case.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि—"पद्मकोश प्रतीकाश" इत्यादि वचन दहरोपासना के शेष प्रकरण में आया है अतः उसी का बोधक है, सो बात भी नहीं है; बलवान लिंग प्रमाण द्वारा सर्वविद्योपास्यता के निर्णीत हो जाने पर यह समझना चाहिए कि दहरविद्या में वही नारायण पद्मकोश में उपास्य कहे गए हैं। सहस्रशीर्षम् में किये गए द्वितीया विभक्ति के निर्देश के आधार पर पूर्वानुवाक वर्णित उपासना के संबंध की शंका भी नहीं की जा सकती; "तस्मिन् यदन्तस्तदुपासितव्यम्" इत्यादि वाक्य में जो उपासना में कृत् प्रत्यय का प्रयोग किया गया है वह कर्मभूत उपास्य का बोधक है, अतः उसमें द्वितीया विभक्ति उपपन्न नहीं हो सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -630,9 +681,22 @@ It should not, however, be supposed, that by the denotation of Nārāyaṇa by t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the subsequent clause ('all this is Nārāyaṇa,' &c., where the nominative case is used) shows that those accusatives are to be taken in the sense of nominatives.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"This Purusha is the universe", "Nārāyaṇa is the Supreme Entity" (Ibid. XI. 3, 4)—in these there is denotation by the nominative and, therefore, it has to be known that the accusatives have all the sense of the nominative.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि—"विश्वमेवेदं पुरुषः", "तत्त्वं नारायणः परः" इत्यादि में प्रथमा निर्देश से प्रथमा के अर्थ में ही द्वितीया जाननी चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -643,16 +707,6 @@ Moreover, the subsequent clause ('all this is Nārāyaṇa,' &c., where the nomi
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **“विश्वम् एवेदम्”** इत्यादिना प्रथमान्तानि वाक्यानि किं न नेयानीति शङ्कायाम् उपरितन-वाक्यैश् च प्रथमार्थत्वम् उपपादयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"This Purusha is the universe", "Nārāyaṇa is the Supreme Entity" (Ibid. XI. 3, 4)—in these there is denotation by the nominative and, therefore, it has to be known that the accusatives have all the sense of the nominative.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि—"विश्वमेवेदं पुरुषः", "तत्त्वं नारायणः परः" इत्यादि में प्रथमा निर्देश से प्रथमा के अर्थ में ही द्वितीया जाननी चाहिए।
 </details>
 </details>
 
@@ -665,6 +719,19 @@ Moreover, the subsequent clause ('all this is Nārāyaṇa,' &c., where the nomi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are also the following statements, "(Whatever thing there is in this world, either seen or heard) Nārāyaṇa pervades all that within and without and so remains...... In the middle of that flame the Supreme Self is seated. He is (the four-faced creator) Brahmā, He is Śiva, He is Indra, He is the akshara (or the released soul), the Supreme, the absolutely independent Being" (Ibid. XI. 5, 13); through the denotations of these words, it is determined that Nārāyaṇa alone, who is superior to all, is the object of worship in all the vidyās. For this reason also, it is definitely determined that the accusative is used in the sense of the nominative.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"नारायण ही सब वस्तुओं में बाहर-भीतर व्याप्त हैं", "उसकी शिखा के मध्य में परमात्मा स्थित हैं, वही ब्रह्मा, शिव व इन्द्र, अक्षर, परम और स्वराट् हैं" इत्यादि से सब जगह नारायण ही परम उपास्य के रूप में निश्चित होने से प्रथमा के अर्थ में ही द्वितीया विभक्ति है, यह निश्चित होता है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -710,16 +777,6 @@ Moreover, the subsequent clause ('all this is Nārāyaṇa,' &c., where the nomi
 
 इत्य् आत्म-शब्दस्य बहूपनिषत्सूद्घोषात् तेष्व् अपि नारायणस्यैवोपास्यत्व-साधकः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are also the following statements, "(Whatever thing there is in this world, either seen or heard) Nārāyaṇa pervades all that within and without and so remains...... In the middle of that flame the Supreme Self is seated. He is (the four-faced creator) Brahmā, He is Śiva, He is Indra, He is the akshara (or the released soul), the Supreme, the absolutely independent Being" (Ibid. XI. 5, 13); through the denotations of these words, it is determined that Nārāyaṇa alone, who is superior to all, is the object of worship in all the vidyās. For this reason also, it is definitely determined that the accusative is used in the sense of the nominative.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"नारायण ही सब वस्तुओं में बाहर-भीतर व्याप्त हैं", "उसकी शिखा के मध्य में परमात्मा स्थित हैं, वही ब्रह्मा, शिव व इन्द्र, अक्षर, परम और स्वराट् हैं" इत्यादि से सब जगह नारायण ही परम उपास्य के रूप में निश्चित होने से प्रथमा के अर्थ में ही द्वितीया विभक्ति है, यह निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -729,9 +786,12 @@ There are also the following statements, "(Whatever thing there is in this world
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the plurality of indicatory marks.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

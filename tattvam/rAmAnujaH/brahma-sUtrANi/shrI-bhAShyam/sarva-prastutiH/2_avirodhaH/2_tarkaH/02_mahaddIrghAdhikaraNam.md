@@ -17,22 +17,14 @@ title = "०२ महद्दीर्घाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. Or in the same way as the big and long from the short and the atomic.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**१८४. महद्दीर्घवद्वाह्रस्वपिरमण्डलाभ्याम् ॥ २–२–१० ॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-महद्-दीर्घवद् वा ह्रस्व-परिमण्डलाभ्याम् ॥ 2-2-10 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA II: MAHADDĪRGHĀDHIKARAṆA**
 
@@ -47,6 +39,17 @@ title = "०२ महद्दीर्घाधिकरणम्"
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**१८४. महद्दीर्घवद्वाह्रस्वपिरमण्डलाभ्याम् ॥ २–२–१० ॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+महद्-दीर्घवद् वा ह्रस्व-परिमण्डलाभ्याम् ॥ 2-2-10 ॥
+</details>
+</details>
+
 ## सङ्गतिप्रदर्शनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -56,9 +59,22 @@ title = "०२ महद्दीर्घाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have shown that the theory of the Pradhāna being the universal cause is untenable, since it rests on fallacious arguments, and suffers from inner contradictions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the view according to which the pradhāna is the cause (of the world) is beset with inconsistency, for the reason that it is supported by conflicting arguments contradicting one another, in consequence of its being based upon what has the semblance of logical reasonings.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+असद् युक्तिमूलक, परस्पर विरुद्ध मतवाले, प्रधान कारणवाद की असंगति बतला दी गई।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -83,16 +99,6 @@ We have shown that the theory of the Pradhāna being the universal cause is unte
 आनुमानिक-प्रधान-कारणत्वे निरस्ते आनुमानिक-परमाणु-कारणत्वं स्याद् इति प्रस्तावात् सङ्गतिर् इत्य् अर्थः ।  
 प्रधान-कारण-वाद-साम्ये ऽपि शैव-मतस्य पश्चान्-निरासस् तु बाह्यत्वाधिक्याद् वेद-बाह्य-मतानन्तर्यस्य युक्तत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the view according to which the pradhāna is the cause (of the world) is beset with inconsistency, for the reason that it is supported by conflicting arguments contradicting one another, in consequence of its being based upon what has the semblance of logical reasonings.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-असद् युक्तिमूलक, परस्पर विरुद्ध मतवाले, प्रधान कारणवाद की असंगति बतला दी गई।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -103,17 +109,14 @@ It has been stated above that the view according to which the pradhāna is the c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We shall now prove that the view of atoms constituting the universal cause is untenable likewise. 'Or in the same way as the big and long from the short and the atomic'
 </details>
 
-<details><summary>मूलम्</summary>
-
-सम्प्रति परमाणुकारणवादस्याप्यसामञ्जस्यं प्रतिपाद्यते महद्दीर्घवद्वा ह्रस्वपरिमण्डलाभ्याम् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now what is sought to be established is that there is inconsistency also in the view which holds that the infinitesimal atom is the cause (of the world). To this effect is the aphorism: "(The whole of the Nyāya-Vaiśeṣika theory) also (is inconsistent) like the production of the tertiary particle (and the secondary particle) from the secondary particle and the infinitesimal atom (respectively)." (Ved. Sūt. II. 2. 10).
 </details>
@@ -121,6 +124,12 @@ Now what is sought to be established is that there is inconsistency also in the 
 <details><summary>ललित-कृष्णः</summary>
 
 अब "महद्दीर्घवत्" इत्यादि सूत्र से परमाणु कारणवाद की असंगति का प्रतिपादन करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सम्प्रति परमाणुकारणवादस्याप्यसामञ्जस्यं प्रतिपाद्यते महद्दीर्घवद्वा ह्रस्वपरिमण्डलाभ्याम् – इति।
 </details>
 </details>
 
@@ -133,17 +142,14 @@ Now what is sought to be established is that there is inconsistency also in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Is untenable' must be supplied from the preceding Sūtra;
 </details>
 
-<details><summary>मूलम्</summary>
-
-असमञ्जसमिति वर्तते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Inconsistent' is to be understood (from the previous aphorism).
 </details>
@@ -154,6 +160,12 @@ Now what is sought to be established is that there is inconsistency also in the 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+असमञ्जसमिति वर्तते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वा-शब्दश् चार्थे।
@@ -161,17 +173,14 @@ Now what is sought to be established is that there is inconsistency also in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'or' has to be taken in the sense of 'and.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-वाशब्दश्चार्थे।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Vā' is used in the sense of cumulation (so as to mean 'also').
 </details>
@@ -179,6 +188,12 @@ Now what is sought to be established is that there is inconsistency also in the 
 <details><summary>ललित-कृष्णः</summary>
 
 सूत्र में वा शब्द च के अर्थ में प्रयुक्त है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वाशब्दश्चार्थे।
 </details>
 </details>
 
@@ -191,9 +206,22 @@ Now what is sought to be established is that there is inconsistency also in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The sense of the Sūtra is – in the same way as the big and long, i.e. as the theory of ternary compounds originating from the short and the atomic, i.e. from binary compounds and simple atoms is untenable, so everything else which they (the Vaiśeshikas) maintain is untenable;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"From the hrasva (lit. the short one) and the parimaṇḍala (lit. the round one)" means "from the secondary particle and the infinitesimal atom." "Like the mahaddīrgha (lit. what is big and long)" means "like the production of the tertiary particle". Likewise, all else also that is accepted by them (the Vaiśeṣikas) is inconsistent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ह्रस्व और परिमंडल अर्थात् द्व्यणुक और परमाणु से महद्दीर्घवत् अर्थात् त्र्यणुक की उत्पत्ति होती है इत्यादि मत के साथ ही कणाद के अन्य मत भी असामंजस्यपूर्ण हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -211,16 +239,6 @@ The sense of the Sūtra is – in the same way as the big and long, i.e. as the 
 ह्रस्वं द्व्यणुकं, परिमण्डलं परमाणुः, महद्-दीर्घं त्र्यणुकं तच् च द्व्य्-अणुक-त्रयारब्धं;  
 त्र्यणुकस्य द्व्य्-अणुक-त्रयारब्धत्वे ऽपि सूत्रे द्व्य्-अणुकेन परमाणुना चारब्धत्वं प्रतीयत इवेति तद्-व्यावृत्त्य्-अर्थम् **अन्यच् च तद्-अभ्युपगतम्** इत्य् उक्तस्य घटादि-कार्यान्तर-व्यावृत्त्य्-अर्थं चाह—**परमाणुभ्य** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"From the hrasva (lit. the short one) and the parimaṇḍala (lit. the round one)" means "from the secondary particle and the infinitesimal atom." "Like the mahaddīrgha (lit. what is big and long)" means "like the production of the tertiary particle". Likewise, all else also that is accepted by them (the Vaiśeṣikas) is inconsistent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ह्रस्व और परिमंडल अर्थात् द्व्यणुक और परमाणु से महद्दीर्घवत् अर्थात् त्र्यणुक की उत्पत्ति होती है इत्यादि मत के साथ ही कणाद के अन्य मत भी असामंजस्यपूर्ण हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,9 +248,24 @@ The sense of the Sūtra is – in the same way as the big and long, i.e. as the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or, in other words – as the theory of the woild originating from atoms through binary compounds is untenable, so everything else is likewise untenable.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that, similarly to the theory which relates to the production of the world from the infinitesimal atom through the secondary particles etc., all else (in their reasonings) are also inconsistent.
+
+> **Note 898:** The theory regards the smallest unit of matter as the paramāṇu or the parimaṇḍala, rendered as the infinitesimal atom. It has no dimensions and no extension in space, and is almost like a mathematical point. It is eternal. The dvyaṇuka is a secondary particle formed by two atoms. Three of these form the tertiary particle, the trasareṇu or the tryaṇuka, the smallest visible thing. It has magnitude. This analysis of matter is supported by two syllogisms: (i) The mote in the sunbeam (which is a trasareṇu) has parts, as it is visible like a pot. (ii) Each of its parts has also parts of its own, as it helps, like the potsherd, to form a thing with magnitude. Thus the dvyaṇuka and the paramāṇu are established.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् परमाणुओं से द्व्यणुकादि क्रम से जगत् की उत्पत्ति का वर्णन जैसे असंगत है, वैसे ही अन्य विषय भी असंगत हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -253,18 +286,6 @@ or, in other words – as the theory of the woild originating from atoms through
 सूत्रे ह्रस्व-परिमण्डल-शब्दाभ्यां कारण-द्वयम् उक्तं, महद्-दीर्घ-शब्दाभ्यां तद्-गुणकं त्र्यणुकं लक्ष्यते ।  
 परमाणुभ्यो द्व्यणुकाद्युत्पत्त्य्-अनुपपत्तिः कथम् इत्य् अत्राह—**तथा ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that, similarly to the theory which relates to the production of the world from the infinitesimal atom through the secondary particles etc., all else (in their reasonings) are also inconsistent.
-
-> **Note 898:** The theory regards the smallest unit of matter as the paramāṇu or the parimaṇḍala, rendered as the infinitesimal atom. It has no dimensions and no extension in space, and is almost like a mathematical point. It is eternal. The dvyaṇuka is a secondary particle formed by two atoms. Three of these form the tertiary particle, the trasareṇu or the tryaṇuka, the smallest visible thing. It has magnitude. This analysis of matter is supported by two syllogisms: (i) The mote in the sunbeam (which is a trasareṇu) has parts, as it is visible like a pot. (ii) Each of its parts has also parts of its own, as it helps, like the potsherd, to form a thing with magnitude. Thus the dvyaṇuka and the paramāṇu are established.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् परमाणुओं से द्व्यणुकादि क्रम से जगत् की उत्पत्ति का वर्णन जैसे असंगत है, वैसे ही अन्य विषय भी असंगत हैं।
-</details>
 </details>
 
 ## उक्तस्य असामञ्जस्यस्य विवरणम्
@@ -279,22 +300,14 @@ The meaning is that, similarly to the theory which relates to the production of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Things consisting of parts, as e.g. a piece of cloth, are produced by their parts, e.g. threads, being joined by means of the six sides which are parts of those parts. Analogously the atoms also must be held to originate binary compounds in the way of combining by means of their six sides; for if the atoms possessed no distinction of parts (and hence filled no space), a group of even a thousand atoms would not differ in extension from a single atom, and the different kinds of extension – minuteness, shortness, bigness, length, &c.--would never emerge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हि – तन्तुप्रभृतयो ह्यवयवाः स्वांशैष्षड्भिः पार्श्वैस्संयुज्यमाना अवयविनमुत्पादयन्ति, परमाणवोऽपि स्वकीयैः षड्भिः पार्श्वैस्संयुज्यमाना एव द्व्यणुकादीनामुत्पादका भवेयुः, अन्यथा परमाणूनां प्रदेशभेदाभावे सति सहस्रपरमाणुसंयोगेऽप्येकस्मात्परमाणोरनतिरक्तपरिमाणतया अणुत्वह्रस्वत्वमहत्त्वदीर्घत्वादि असिद्धिस्स्यात् ॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-अणुत्व-ह्रस्वत्वे द्व्यणुकस्य धर्मौ, महत्त्व-दीर्घत्वे त्र्यणुकस्य ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, threads and other divisible parts produce the whole (cloth), when they are conjoined on six sides forming their own parts. The infinitesimal atoms can become the producers of secondary and other particles only when they are conjoined together on all their six sides. Otherwise, as infinitesimal atoms have no distinct and particular locations in space, although thousands of infinitesimal atoms are conjoined together, the (resultant) dimension will not exceed that of one infinitesimal atom: and consequently atomicity and minuteness (which are the qualities of the secondary particle), and magnitude and length (which belong to the tertiary particle), and other qualities will not result (to the infinitesimal atom).
 
@@ -307,6 +320,17 @@ Accordingly, threads and other divisible parts produce the whole (cloth), when t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा हि – तन्तुप्रभृतयो ह्यवयवाः स्वांशैष्षड्भिः पार्श्वैस्संयुज्यमाना अवयविनमुत्पादयन्ति, परमाणवोऽपि स्वकीयैः षड्भिः पार्श्वैस्संयुज्यमाना एव द्व्यणुकादीनामुत्पादका भवेयुः, अन्यथा परमाणूनां प्रदेशभेदाभावे सति सहस्रपरमाणुसंयोगेऽप्येकस्मात्परमाणोरनतिरक्तपरिमाणतया अणुत्वह्रस्वत्वमहत्त्वदीर्घत्वादि असिद्धिस्स्यात् ॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+अणुत्व-ह्रस्वत्वे द्व्यणुकस्य धर्मौ, महत्त्व-दीर्घत्वे त्र्यणुकस्य ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रदेश-भेदाभ्युपगमे परमाणवो ऽपि सांशाः स्वकीयैर् अंशैः, ते च स्वकीयैर् अंशैर् इत्य् अनवस्था।
@@ -314,17 +338,14 @@ Accordingly, threads and other divisible parts produce the whole (cloth), when t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, on the other hand, it is admitted that the atoms also have distinct sides, they have parts and are made up of those parts, and those parts again are made up of their parts, and so on in infiuitum.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रदेशभेदाभ्युपगमे परमाणवोऽपि सांशाः स्वकीयैरंशैः, ते च स्वकीयैरंशैरित्यनवस्था।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If distinct locations in space be admitted, the infinitesimal atoms become divisible into parts and made up of their own parts, and they (the parts of the atom) are made up of their own parts, and so on, thus resulting in a regressus in infinitum.
 </details>
@@ -332,6 +353,12 @@ If distinct locations in space be admitted, the infinitesimal atoms become divis
 <details><summary>ललित-कृष्णः</summary>
 
 परमाणुओं के अंशभेद स्वीकारने से, वे परमाणु अपने-अपने अंशों से सावयव होंगे, इस प्रकार अनवस्था होगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रदेशभेदाभ्युपगमे परमाणवोऽपि सांशाः स्वकीयैरंशैः, ते च स्वकीयैरंशैरित्यनवस्था।
 </details>
 </details>
 
@@ -344,9 +371,22 @@ If distinct locations in space be admitted, the infinitesimal atoms become divis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, the Vaiśeshika may object, the difference between a mustard seed and a mountain is due to the paucity of the constituent parts on the one hand, and their multitude on the other. If, now, it be held that the atom itself contains an infinity of parts, the mustard seed and the mountain alike will contain an infinity of parts, and thus their inequality cannot be accounted for. We must therefore assume that there is a limit of subdivision (i.e. that there are real atoms which do not themselves consist of parts).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It should not be urged that the inequality between a mustard seed and a mountain arises solely out of the smallness or largeness in the number of the constituent parts; that if the infinitesimal atom is held to possess an infinite number of constituent parts, equality in respect of the infinity of constituent parts arises between the mustard and the mountain, and there is thus no inequality between them; and that, therefore, it has necessarily to be accepted that the ultimate constituent part has a limit.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह नहीं कह सकते कि अवयवों की अल्पता और दीर्घता द्वारा ही सरसों और पर्वत रूप विषमता होती है। परमाणुओं के अनंत अवयवों को मानने पर, अवयवों के अनंतत्व साम्य होने से सरसों और पर्वत के मध्य में कभी विभिन्न परिमाण प्रमाणसिद्ध नहीं हो सकता, इसलिए अवयव की चरम सूक्ष्मता अवश्य स्वीकारनी पड़ेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -360,16 +400,6 @@ But, the Vaiśeshika may object, the difference between a mustard seed and a mou
 सर्षप-महीधर-वैषम्य-सिद्ध्य्-अर्थं परमाणूनां निरवयवत्वम् आस्थेयम्, अन्यथा अवयवानन्त्य-साम्यात् तयोर् वैषम्यासिद्धेर् इत्य् अर्थः ।  
 परिहरति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It should not be urged that the inequality between a mustard seed and a mountain arises solely out of the smallness or largeness in the number of the constituent parts; that if the infinitesimal atom is held to possess an infinite number of constituent parts, equality in respect of the infinity of constituent parts arises between the mustard and the mountain, and there is thus no inequality between them; and that, therefore, it has necessarily to be accepted that the ultimate constituent part has a limit.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह नहीं कह सकते कि अवयवों की अल्पता और दीर्घता द्वारा ही सरसों और पर्वत रूप विषमता होती है। परमाणुओं के अनंत अवयवों को मानने पर, अवयवों के अनंतत्व साम्य होने से सरसों और पर्वत के मध्य में कभी विभिन्न परिमाण प्रमाणसिद्ध नहीं हो सकता, इसलिए अवयव की चरम सूक्ष्मता अवश्य स्वीकारनी पड़ेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,9 +409,22 @@ It should not be urged that the inequality between a mustard seed and a mountain
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply. If the atoms did not possess distinct parts, there could originate no extension greater than the extension of one atom (as already shown), and thus neither mustard seed nor mountain would ever be brought about.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because, if the infinitesimal atoms have no locations in space, then any size exceeding the magnitude of a single infinitesimal atom cannot come into existence, and therefore the mustard and the mountain will themselves not be established.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमाणु के अवयव भेद को न स्वीकारने से, एक परमाणु का जो परिमाण है, उसके द्वारा उससे अधिक परिमाण स्थूलता कभी हो नहीं सकती, इसलिए सरसों और पर्वत का अस्तित्व भी सिद्ध नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -402,16 +445,6 @@ Not so, we reply. If the atoms did not possess distinct parts, there could origi
 निरवयवत्वे सहस्र-परमाणु-संयोगे ऽप्य् एक-परमाण्व्-अनतिरिक्त-परिमाणतया सर्षप-महीधराख्य-धर्म्य्-असिद्धेः परमाणूनां सांशत्वम् आस्थेयम् इत्य् अर्थः ।  
 एवं वैषम्याख्य-धर्म-सिद्ध्य्-अर्थं निरवयवत्वम् उक्तं, सर्षप-महीधराख्य-धर्मि-सिद्ध्य्-अर्थं सावयवत्वम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because, if the infinitesimal atoms have no locations in space, then any size exceeding the magnitude of a single infinitesimal atom cannot come into existence, and therefore the mustard and the mountain will themselves not be established.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमाणु के अवयव भेद को न स्वीकारने से, एक परमाणु का जो परिमाण है, उसके द्वारा उससे अधिक परिमाण स्थूलता कभी हो नहीं सकती, इसलिए सरसों और पर्वत का अस्तित्व भी सिद्ध नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,9 +454,22 @@ Because, if the infinitesimal atoms have no locations in space, then any size ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But what, then, are we to do to get out of this dilemma?--You have only to accept the Vedic doctrine of the origination of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be asked what then we are to do, it is replied that the view based upon the Veda may be accepted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि फिर क्या करें? वैदिक पक्ष स्वीकारो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -445,16 +491,6 @@ But what, then, are we to do to get out of this dilemma?--You have only to accep
 तत्र हि न अल्पतो विपुलस्योत्पत्तिः, देश-गुण-बृहतो ब्रह्मणः कारणाद् अल्पस्य कार्यत्वं हि प्रतिपाद्यते, तत् तु न युक्ति-बाध-गोचर इत्य् अर्थः ।  
 अस्य सूत्रस्य परोक्त-निर्वाहम् अनूद्य दूषयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be asked what then we are to do, it is replied that the view based upon the Veda may be accepted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि फिर क्या करें? वैदिक पक्ष स्वीकारो।
-</details>
 </details>
 
 ## एतत्सूत्रविषये परोक्तनिर्वाहानुवादपूर्वकं दूषणम्
@@ -466,9 +502,22 @@ If it be asked what then we are to do, it is replied that the view based upon th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Others explain the above Sūtra as meant to refute an objection against the doctrine of Brahman being the general cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This aphorism is, however, being explained by others (i.e., the Advaitins) as intended to relate to the refutation of the objection raised against the theory which maintains that the Brahman is the cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो लोग ब्रह्म कारणवाद दूषण परिहार परक इस सूत्र की व्याख्या करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -480,16 +529,6 @@ Others explain the above Sūtra as meant to refute an objection against the doct
 
 **यत्त्व्** इत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This aphorism is, however, being explained by others (i.e., the Advaitins) as intended to relate to the refutation of the objection raised against the theory which maintains that the Brahman is the cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो लोग ब्रह्म कारणवाद दूषण परिहार परक इस सूत्र की व्याख्या करते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,9 +538,22 @@ This aphorism is, however, being explained by others (i.e., the Advaitins) as in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this does not suit the arrangement of the Sūtras, and would imply a meaningless iteration.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This (explanation) is inconsistent (with the subject dealt with in this second quarter of the second Chapter) and tautological.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह असंगत और पुनरुक्ति मात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -520,16 +572,6 @@ But this does not suit the arrangement of the Sūtras, and would imply a meaning
 **पुनर्-उक्तं** च अनपेक्षितं चेत्य् अर्थः ।  
 तत्रासङ्गतिम् उपपादयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This (explanation) is inconsistent (with the subject dealt with in this second quarter of the second Chapter) and tautological.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह असंगत और पुनरुक्ति मात्र है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -539,9 +581,22 @@ This (explanation) is inconsistent (with the subject dealt with in this second q
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The objections raised by some against the doctrine of Brahman have been disposed of in the preceding pāda, and the present pāda is devoted to the refutation of other theories.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The objection raised by others against the theory which holds that the Brahman is the cause having been set at naught in the previous quarter (of this second Chapter of the Ved. Sūt.), what has been undertaken in this (second) quarter (of the second Chapter) is, indeed, the disproof of the views of other schools (than the Vedānta).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्वपाद में ही ब्रह्मकारणवाद पर किए गए परपक्ष के प्रहारों का परिहार करके इस द्वितीयपाद में परपक्ष का प्रत्याख्यान करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -558,16 +613,6 @@ The objections raised by some against the doctrine of Brahman have been disposed
 
 **ब्रह्म-कारणे**ति—पुनर्-उक्तिम् उपपादयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The objection raised by others against the theory which holds that the Brahman is the cause having been set at naught in the previous quarter (of this second Chapter of the Ved. Sūt.), what has been undertaken in this (second) quarter (of the second Chapter) is, indeed, the disproof of the views of other schools (than the Vedānta).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पूर्वपाद में ही ब्रह्मकारणवाद पर किए गए परपक्ष के प्रहारों का परिहार करके इस द्वितीयपाद में परपक्ष का प्रत्याख्यान करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -577,9 +622,22 @@ The objection raised by others against the theory which holds that the Brahman i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that the world admits of being viewed as springing from an intelligent principle such as Brahman was shown at length under II, 1, 4.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The possibility of the origination of the world out of the intelligent Brahman has also been already well explained under the aphorism which runs thus: "(The causality of the Brahman in relation to the world) cannot be predicated because of (this world) having an entirely distinct character (from Him)......" (Ved. Sūt. II. 1. 4).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+चेतन ब्रह्म से ही जगत् की उत्पत्ति संभव हो सकती है, ऐसा "न विलक्षणत्वात्" सूत्र में विस्तृत रूप से बतला दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -593,16 +651,6 @@ And that the world admits of being viewed as springing from an intelligent princ
 एवं हि परैर् व्याख्यातम्—यथा विलक्षणाभ्यां परमाणु-द्व्यणुकाभ्यां विलक्षणं द्व्यणुकादि-कार्यम् उत्पद्यते, तथा विलक्षणाद् ब्रह्मणो विलक्षणं जगद् उत्पद्यत इति;  
 तद् इदम् असङ्गति-पुनरुक्तिभ्याम् अनुपपन्नम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The possibility of the origination of the world out of the intelligent Brahman has also been already well explained under the aphorism which runs thus: "(The causality of the Brahman in relation to the world) cannot be predicated because of (this world) having an entirely distinct character (from Him)......" (Ved. Sūt. II. 1. 4).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-चेतन ब्रह्म से ही जगत् की उत्पत्ति संभव हो सकती है, ऐसा "न विलक्षणत्वात्" सूत्र में विस्तृत रूप से बतला दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -612,9 +660,22 @@ The possibility of the origination of the world out of the intelligent Brahman h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The sense of the Sūtra, therefore, is none other than what we stated above.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the meaning of the Sūtra undoubtedly is that, like the production of the tertiary particle and the secondary particle out of the secondary particle and the infinitesimal atom (respectively), all else also that is accepted by them (i.e., the Naiyāyikas and the Vaiśeṣikas) is inconsistent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ह्रस्व और परिमंडल से जैसे— महत्, दीर्घ, अणु और ह्रस्व परिमाण युक्त पदार्थों की उत्पत्ति जैसे असंगत है, वैसे ही कणाद के अन्य मत भी असंगत हैं, यही सूत्र का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -627,16 +688,6 @@ The sense of the Sūtra, therefore, is none other than what we stated above.--
 **अत** इति ।  
 अत्र कारण-द्वयोपादानं कार्य-द्वयोपादानं च स्पष्टम् उक्तम्, ह्रस्व-परिमण्डलाभ्यां महद्-दीर्घाणु-ह्रस्वोत्पत्तिवद् इत्य् उक्ते द्व्यणुकात् त्र्यणुकोत्पत्तिः, परमाणोर् द्व्य्-अणुकोत्पत्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the meaning of the Sūtra undoubtedly is that, like the production of the tertiary particle and the secondary particle out of the secondary particle and the infinitesimal atom (respectively), all else also that is accepted by them (i.e., the Naiyāyikas and the Vaiśeṣikas) is inconsistent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ह्रस्व और परिमंडल से जैसे— महत्, दीर्घ, अणु और ह्रस्व परिमाण युक्त पदार्थों की उत्पत्ति जैसे असंगत है, वैसे ही कणाद के अन्य मत भी असंगत हैं, यही सूत्र का तात्पर्य है।
-</details>
 </details>
 
 ## पूर्वसूत्रे वा शब्दसमुच्चितस्य असमञ्जसस्य प्रदर्शनम्
@@ -648,9 +699,22 @@ Therefore, the meaning of the Sūtra undoubtedly is that, like the production of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But what are those other untenable views to which the Sūtra refers?--To this question the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the question what else it is that is here inconsistent, he (i.e., the Sūtrakāra) gives the answer thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और असंगति क्या है? इसका उत्तर देते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -667,16 +731,6 @@ But what are those other untenable views to which the Sūtra refers?--To this qu
 
 उत्तर-सूत्र-शङ्काम् आह—**किम् अत्रे**ति ॥ 10 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the question what else it is that is here inconsistent, he (i.e., the Sūtrakāra) gives the answer thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और असंगति क्या है? इसका उत्तर देते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,9 +740,19 @@ To the question what else it is that is here inconsistent, he (i.e., the Sūtrak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. On both assumptions also there is no motion, and thence non-being (of the origination of the world).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Ubhayathāpi na karmātas tadabhāvaḥ (185)**
+
+In either view also there is no motion. Therefore, it (i.e., the production of the world on the basis of previous motion in the atoms) is non-existent.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -699,13 +763,6 @@ To the question what else it is that is here inconsistent, he (i.e., the Sūtrak
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 किम् अत्रान्यद् असमञ्जसम् इत्य् अत्राह—उभयधाऽपि न कर्मातस् तद्-अभावः ॥ 2-2-11 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Ubhayathāpi na karmātas tadabhāvaḥ (185)**
-
-In either view also there is no motion. Therefore, it (i.e., the production of the world on the basis of previous motion in the atoms) is non-existent.
 </details>
 </details>
 
@@ -720,22 +777,14 @@ In either view also there is no motion. Therefore, it (i.e., the production of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The atomic theory teaches that the world is produced by the successive formation of compounds, binary, ternary, and so on, due to the aggregation of atoms – such aggregation resulting from the motion of the atoms. The primary motion of the atoms – which are the cause of the origination of the entire world – is assumed to be brought about by the unseen principle (adr̥shṭa), 'The upward flickering of fire,the sideway motion of air, the primary motion on the part of atoms and of the manas are caused by the unseen principle.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमाणुकारणवादे हि परमाणुगतकर्मजनिततत्संयोगपूर्वकद्वयणुकादिक्रमेण जगदुत्पत्तिः इष्यते, तत्र निखिलजगदुत्पत्तिकारणभूतपरमाणुगतमाद्यं कर्मादृष्टकारितम् इत्यभ्युपगम्यते **अग्नेरूर्ध्वज्वलनं वायोस्तिर्यग्गमनमणुमनसोश्चाद्यं कर्मेत्यदृष्टकारितानि** (वैशे.सू.५.१३) इति।
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-परमाणु-कारण-वादे हि ... ... अतो जगद्-उत्पत्तेर् अणुगत-कर्म-पूर्वकत्वाभावः ॥ 11 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, according to the view which says that the infinitesimal atom is the cause, the origin of the world is thought to take place in the order which begins with (the production of) the secondary particle, which is based on the conjunction of the infinitesimal atoms, which results out of the motion resident in them. It being so, the earliest motion which is found in the infinitesimal atom and forms the cause of the origin of the whole world, is held to be produced by the adṛṣṭa (or the unseen result of works), as in the following passage: "The upward flaming forth of fire, the horizontal motion of air, and the earliest movement of the atoms and the mind—these are the results of the adṛṣṭa." (Vaiś. Sūt. V. 2. 13).
 
@@ -748,6 +797,17 @@ Indeed, according to the view which says that the infinitesimal atom is the caus
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+परमाणुकारणवादे हि परमाणुगतकर्मजनिततत्संयोगपूर्वकद्वयणुकादिक्रमेण जगदुत्पत्तिः इष्यते, तत्र निखिलजगदुत्पत्तिकारणभूतपरमाणुगतमाद्यं कर्मादृष्टकारितम् इत्यभ्युपगम्यते **अग्नेरूर्ध्वज्वलनं वायोस्तिर्यग्गमनमणुमनसोश्चाद्यं कर्मेत्यदृष्टकारितानि** (वैशे.सू.५.१३) इति।
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+परमाणु-कारण-वादे हि ... ... अतो जगद्-उत्पत्तेर् अणुगत-कर्म-पूर्वकत्वाभावः ॥ 11 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् इदं परमाणु-गतं कर्म स्व-गतादृष्ट-कारितम्, आत्म-गतादृष्ट-कारितं वा।
@@ -755,17 +815,14 @@ Indeed, according to the view which says that the infinitesimal atom is the caus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Is then, we ask, this primary motion of the atoms caused by an adr̥shṭa residing in them, or by an adr̥shṭa residing in the souls?
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदिदं परमाणुगतं कर्म स्वगतादृष्टकारितम्, आत्मगतादृष्टकारितं वा।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This above-mentioned motion found in the infinitesimal atom is either produced by its (i.e., the atom's) own adṛṣṭa, or it is produced by the adṛṣṭa found in association with the individual self.
 </details>
@@ -773,6 +830,12 @@ This above-mentioned motion found in the infinitesimal atom is either produced b
 <details><summary>ललित-कृष्णः</summary>
 
 प्रश्न यह है कि परमाणु की जो आद्यक्रिया है, वह परमाणुगत अदृष्ट द्वारा संपादित है अथवा आत्मगत अदृष्ट द्वारा संपादित है?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदिदं परमाणुगतं कर्म स्वगतादृष्टकारितम्, आत्मगतादृष्टकारितं वा।
 </details>
 </details>
 
@@ -784,17 +847,14 @@ This above-mentioned motion found in the infinitesimal atom is either produced b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Neither alternative is possible. For the unseen principle which is originated by the good and evil deeds of the individual souls cannot possibly reside in the atoms;
 </details>
 
-<details><summary>मूलम्</summary>
-
-उभयधाऽपि न सम्भवति, क्षेत्रज्ञपुण्यपापानुष्ठानजनितस्यादृष्टस्य परमाणुगतत्वासम्भवात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In both the cases, also, it cannot possibly be found to exist, because it is not possible for the adṛṣṭa which is produced by the working out of the merit and demerit of individual souls, to be found resident in the infinitesimal atom.
 </details>
@@ -805,6 +865,12 @@ In both the cases, also, it cannot possibly be found to exist, because it is not
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+उभयधाऽपि न सम्भवति, क्षेत्रज्ञपुण्यपापानुष्ठानजनितस्यादृष्टस्य परमाणुगतत्वासम्भवात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्भवे च सदोत्पादकत्व-प्रसङ्गः।
@@ -812,17 +878,14 @@ In both the cases, also, it cannot possibly be found to exist, because it is not
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and if it could, the consequence would be that the atoms would constantly produce the world.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सम्भवे च सदोत्पादकत्वप्रसङ्गः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so found, it follows that it will be capable of production always.
 </details>
@@ -833,6 +896,12 @@ If it be so found, it follows that it will be capable of production always.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सम्भवे च सदोत्पादकत्वप्रसङ्गः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आत्म-गतस्य चादृष्टस्य परमाणु-गत-कर्मोत्पत्ति-हेतुत्वं न सम्भवति।
@@ -840,9 +909,22 @@ If it be so found, it follows that it will be capable of production always.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor again can the adr̥shṭa residing in the souls be the cause of motion originating in the atoms.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, it is not possible for the adṛṣṭa found resident in the individual self to be the cause of the production of the motion resident in the infinitesimal atom.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मगत अदृष्ट कभी परमाणुओं में कर्मोत्पादन कर नहीं सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -861,16 +943,6 @@ Nor again can the adr̥shṭa residing in the souls be the cause of motion origi
 ॥ उभयथा ऽपि न कर्मातस् तद्-अभावः ॥  
 **आत्म-गतस्य चे**ति—व्यधिकरणत्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, it is not possible for the adṛṣṭa found resident in the individual self to be the cause of the production of the motion resident in the infinitesimal atom.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मगत अदृष्ट कभी परमाणुओं में कर्मोत्पादन कर नहीं सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -881,17 +953,14 @@ Moreover, it is not possible for the adṛṣṭa found resident in the individu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let it then be assumed that motion originates in the atoms, owing to their being in contact with the souls in which the adr̥shṭa abides!--If this were so, we reply, it would follow that the world would be permanently created, for the adr̥shṭa, of the souls forms an eternal stream.-
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथादृष्टवदात्मसंयोगादणुषु कर्मोत्पत्तिः, तदा तस्यादृष्टप्रवाहस्य नित्यत्वेन नित्यसर्गप्रसङ्गः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, it may be said that motion is originated in atoms through the association of the individual self possessing the adṛṣṭa. Under such a circumstance, the unceasing flow of the adṛṣṭa being eternal, it follows that creation is eternal.
 </details>
@@ -899,6 +968,12 @@ Again, it may be said that motion is originated in atoms through the association
 <details><summary>ललित-कृष्णः</summary>
 
 यदि कहो कि अदृष्ट विशिष्ट आत्मा के साथ संयोग होने से परमाणुगत क्रिया उत्पन्न होती है, ऐसा होने से तो जीव के अदृष्ट प्रवाह (पापपुण्य धारा) की नित्यता सिद्ध होती है साथ ही सृष्टि की नित्यता भी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथादृष्टवदात्मसंयोगादणुषु कर्मोत्पत्तिः, तदा तस्यादृष्टप्रवाहस्य नित्यत्वेन नित्यसर्गप्रसङ्गः।
 </details>
 </details>
 
@@ -911,9 +986,22 @@ Again, it may be said that motion is originated in atoms through the association
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But the adr̥shṭa requires to be matured in order to produce results.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be again said that the adṛṣṭa is capable of giving fruits, provided it is ripe (therefor);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परिपक्वावस्था को प्राप्त अदृष्ट ही फल प्रदान करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -930,16 +1018,6 @@ But the adr̥shṭa requires to be matured in order to produce results.
 
 **विपाकः**—फलार्ह-दशा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be again said that the adṛṣṭa is capable of giving fruits, provided it is ripe (therefor);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परिपक्वावस्था को प्राप्त अदृष्ट ही फल प्रदान करता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -951,17 +1029,14 @@ It may, however, be again said that the adṛṣṭa is capable of giving fruits
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The adr̥shṭas of some souls come to maturity in the same state of existence in which the deeds were performed; others become mature in a subsequent state of existence only; and others again do not become mature before a new Kalpa has begun.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कानिचिददृष्टानि तदानीमेव विपच्यन्ते, कानिचिज्जन्मान्तरे, कानिचित्कल्पान्तरे।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 that some adṛṣṭas then and there assume the condition of yielding fruits, while others do so in other future births, and others again in other future periods of time known as the kalpas;
 </details>
@@ -972,6 +1047,12 @@ that some adṛṣṭas then and there assume the condition of yielding fruits, 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कानिचिददृष्टानि तदानीमेव विपच्यन्ते, कानिचिज्जन्मान्तरे, कानिचित्कल्पान्तरे।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो विपाकापेक्षत्वान् न सर्वदोत्पादकत्व-प्रसङ्ग इति ।
@@ -979,17 +1060,14 @@ that some adṛṣṭas then and there assume the condition of yielding fruits, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is owing to this dependence on the maturation of the adr̥shṭas that the origination of the world does not take place at all times.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो विपाकापेक्षत्वान्न सर्वदोत्पादकत्वप्रसङ्ग इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and that, therefore, because of dependence on the ripening (of the adṛṣṭa), (its) capability to produce always does not follow.
 </details>
@@ -997,6 +1075,12 @@ and that, therefore, because of dependence on the ripening (of the adṛṣṭa)
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए अदृष्ट भी जब विपाक सापेक्ष है तब उससे सदा उत्पादन की ही आशा रखना व्यर्थ है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विपाकापेक्षत्वान्न सर्वदोत्पादकत्वप्रसङ्ग इति ।
 </details>
 </details>
 
@@ -1008,17 +1092,14 @@ and that, therefore, because of dependence on the ripening (of the adṛṣṭa)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this reasoning also we cannot admit. For there is nothing whatever to establish the conclusion that all the different adr̥shṭas which spring from the manifold actions performed at different times, without any previous agreement, by the infinite multitude of individual Selfs should reach a state of uniform maturation at one and the same moment of time (so as to give rise to a new creation).
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैतत्, अनन्तैरात्मभिस्सङ्केतपूर्वकमयुगपदनुष्ठितानेकविधकर्मजनितानामदृष्टानामेकस्मिन् काले एकरूपविपाकस्याप्रामाणिकत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (But) it is not so; because it is not established by any authoritative means of knowledge that the adṛṣṭas which are produced by many kinds of karmas, performed not simultaneously and without previous understanding (among one another) by the infinite individual selves, can all at one time attain one and the same kind of ripening (that yields fruits).
 </details>
@@ -1029,6 +1110,12 @@ But this reasoning also we cannot admit. For there is nothing whatever to establ
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नैतत्, अनन्तैरात्मभिस्सङ्केतपूर्वकमयुगपदनुष्ठितानेकविधकर्मजनितानामदृष्टानामेकस्मिन् काले एकरूपविपाकस्याप्रामाणिकत्वात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत एव युगपत् सर्व-संहारो द्विपरार्ध-कालम् अविपाकेन अवस्थानं च न सङ्गच्छते ।
@@ -1036,17 +1123,14 @@ But this reasoning also we cannot admit. For there is nothing whatever to establ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor does this view of yours account for the fact of the entire world being destroyed at the same time, and remaining in a state of non-maturation for the period of a dviparārdha.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत एव युगपत्सर्वसंहारो द्विपरार्धकालमविपाकेन अवस्थानं च न सङ्गच्छते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this very reason, the simultaneous absorption of all things and their existence in a condition unripe for yielding fruits (i.e., pralaya) do not come to pass during two parārdhas (or periods of time each equal to half the life of Brahmā).
 
@@ -1059,6 +1143,12 @@ For this very reason, the simultaneous absorption of all things and their existe
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत एव युगपत्सर्वसंहारो द्विपरार्धकालमविपाकेन अवस्थानं च न सङ्गच्छते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चेश्वरेच्छाहित-विशेषादृष्ट-संयोगाद् अणुषु कर्म,  
@@ -1067,9 +1157,22 @@ For this very reason, the simultaneous absorption of all things and their existe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can you say that the motion of the atoms is due to their conjunction with (souls whose) adr̥shṭa possesses certain specific qualities imparted to them by the will of the Lord; for by mere inference the existence of a Lord cannot be proved, as we have shown under I, 1.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, motion does not exist in the atoms in consequence of the association (with them) of (the individual souls, possessing) the particular adṛṣṭa assigned to them at the will of the Lord, because under the aphorism, "(That the Brahman is the cause of the creation etc. of the universe follows altogether from the scriptures) because scriptures form the source (of the knowledge) relating to Him" (Ved. Sūt. I. 1. 3.), it has been already explained how such a Lord as is arrived at by the logical process of inference is disproved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ईश्वर की इच्छानुरूप अदृष्ट में कोई विशेष गुण हो जावे या उस अदृष्ट के संयोग से परमाणु में प्रथम स्पंदन हो जावे—ऐसा भी नहीं कह सकते, "शास्त्रयोनित्वात्" सूत्र में आनुमानिक ईश्वर को असिद्ध कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1083,16 +1186,6 @@ Nor can you say that the motion of the atoms is due to their conjunction with (s
 दूषयति ।  
 **आनुमानिके**ति—सिद्धे ऽपीश्वरे तस्य नित्येच्छायाः पराभ्युपगमान् नित्य-सर्ग-प्रसङ्गस्य पूर्वोक्तया दिशा स्फुटत्वात् तद्-अनुक्तिः ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, motion does not exist in the atoms in consequence of the association (with them) of (the individual souls, possessing) the particular adṛṣṭa assigned to them at the will of the Lord, because under the aphorism, "(That the Brahman is the cause of the creation etc. of the universe follows altogether from the scriptures) because scriptures form the source (of the knowledge) relating to Him" (Ved. Sūt. I. 1. 3.), it has been already explained how such a Lord as is arrived at by the logical process of inference is disproved.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ईश्वर की इच्छानुरूप अदृष्ट में कोई विशेष गुण हो जावे या उस अदृष्ट के संयोग से परमाणु में प्रथम स्पंदन हो जावे—ऐसा भी नहीं कह सकते, "शास्त्रयोनित्वात्" सूत्र में आनुमानिक ईश्वर को असिद्ध कर चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1102,17 +1195,14 @@ Again, motion does not exist in the atoms in consequence of the association (wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The origin of the world cannot, therefore, be due to any action on the part of the atoms.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो जगदुत्पत्तेरणुगतकर्मपूर्वकत्वाभावः ॥ ११ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the origination of the world has not for its basis the motion associated with atoms.
 </details>
@@ -1120,6 +1210,12 @@ Therefore, the origination of the world has not for its basis the motion associa
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए जगत् की उत्पत्ति में अणुगत कर्म पूर्वकता नहीं हो सकती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो जगदुत्पत्तेरणुगतकर्मपूर्वकत्वाभावः ॥ ११ ॥
 </details>
 </details>
 
@@ -1132,9 +1228,19 @@ Therefore, the origination of the world has not for its basis the motion associa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. And because owing to the acknowledgment of samavāya, there results a _regressus in infinitum_ from equality.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Samavāyābhyupagamāch cha sāmyād anavasthiteḥ (186)**
+
+Because of the acceptance of the relation of coinherence also (there is inconsistency), as, by parity of reasoning, there results the fallacy of regressus in infinitum.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1152,13 +1258,6 @@ Therefore, the origination of the world has not for its basis the motion associa
 समवायाभ्युपगमाच् च साम्याद् अनवस्थितेः ॥  
 प्रथम-पञ्चम्यन्त-पदस्य परम-साध्येनान्वयं दर्शयन् व्याचष्टे—**समवाये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Samavāyābhyupagamāch cha sāmyād anavasthiteḥ (186)**
-
-Because of the acceptance of the relation of coinherence also (there is inconsistency), as, by parity of reasoning, there results the fallacy of regressus in infinitum.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,9 +1267,22 @@ Because of the acceptance of the relation of coinherence also (there is inconsis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vaiśeshika doctrine is further untenable on account of the acknowledgment of samavāya.--Why so?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because of the acceptance of the relation of coinherence also", there arises inconsistency. Why?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समवाय संबंध मानने से भी यह मत असंगत है। ऐसा मानने से साम्य होता है, जिससे कि अनवस्था हो सकती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1182,16 +1294,6 @@ The Vaiśeshika doctrine is further untenable on account of the acknowledgment o
 
 समवायाभ्युपगमस्यासामञ्जस्य-हेतुत्वौपपादिकाऽनवस्थितिर् इत्य् अभिप्रायेणाह—**कुत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because of the acceptance of the relation of coinherence also", there arises inconsistency. Why?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समवाय संबंध मानने से भी यह मत असंगत है। ऐसा मानने से साम्य होता है, जिससे कि अनवस्था हो सकती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1202,9 +1304,24 @@ The Vaiśeshika doctrine is further untenable on account of the acknowledgment o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because the samavāya also, like part, quality, and generic characteristics, requires something else to establish it, and that something else again requires some further thing to establish it – from which there arises an infinite regress.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As by parity of reasoning there results the fallacy of regressus in infinitum." Because coinherence also requires by parity of reasoning some other thing to explain it, like an organic whole, a genus and a quality (which require the parts, the species and the substratum of the quality respectively to explain them); that other thing which explains (coinherence) also similarly requires some other thing (to explain it), and so on; thus there results the fallacy of regressus in infinitum; and inconsistency arises undoubtedly in consequence.
+
+> **Note 902:** The point here is that samavāya is an unnecessary assumption.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अवयवी की जाति और गुण के उपपादन के लिए, जैसे समवाय संबंध मानते हो, वैसे ही समवाय की सिद्धि के लिए भी किसी अन्य हेतु का अन्वेषण करना पड़ेगा, फिर उस कल्पित हेतु के हेतु की कल्पना करनी पड़ेगी, इस प्रकार कल्पना की समाप्ति न होने से असामंजस्य होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1227,18 +1344,6 @@ Because the samavāya also, like part, quality, and generic characteristics, req
 इह-प्रत्यय-साम्याद् इत्य् अन्ये । तच् चायुक्तम् । कुण्ड-बदरयोः समवायाभावात्,  
 तस्माद् इह-प्रत्यय-विशेषस्य निर्वाहकान्तर-सापेक्षत्वं साम्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As by parity of reasoning there results the fallacy of regressus in infinitum." Because coinherence also requires by parity of reasoning some other thing to explain it, like an organic whole, a genus and a quality (which require the parts, the species and the substratum of the quality respectively to explain them); that other thing which explains (coinherence) also similarly requires some other thing (to explain it), and so on; thus there results the fallacy of regressus in infinitum; and inconsistency arises undoubtedly in consequence.
-
-> **Note 902:** The point here is that samavāya is an unnecessary assumption.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अवयवी की जाति और गुण के उपपादन के लिए, जैसे समवाय संबंध मानते हो, वैसे ही समवाय की सिद्धि के लिए भी किसी अन्य हेतु का अन्वेषण करना पड़ेगा, फिर उस कल्पित हेतु के हेतु की कल्पना करनी पड़ेगी, इस प्रकार कल्पना की समाप्ति न होने से असामंजस्य होगा।
-</details>
 </details>
 
 ## सूत्राभिप्रायनिष्कर्षणम्
@@ -1251,9 +1356,24 @@ Because the samavāya also, like part, quality, and generic characteristics, req
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To explain. The Vaiśeshikas assume the so-called samavāya relation, defining it as 'that connexion which is the cause of the idea "this is here," in the case of things permanently and inseparably connected, and standing to each other in the relation of abode and thing abiding in the abode.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. "Whatever forms the cause of the perception here of things which are inseparably associated with each other and which stand to each other in the relation of the container and the contained, that is samavāya." Coinherence is thus understood.
+
+> **Note 903:** This is quoted from the Praśastapāda-bhāṣya on the Vaiśeṣika-Sūtras. The Sūtra commented on is VII. 2. 26: "That is inherence from which arises the idea, 'This is in this', in regard to two things related as cause and effect." (Contrast this with inferential knowledge explained in terms of 'This is of this' in IX. 2. 1.) The relation of samavāya is said to subsist between parts and wholes, qualities and substances, motion and moving bodies, classes and members thereof, and particularities and eternal substances. Praśastapāda gives the examples of the cloth and threads, the mat and the reeds, existence in substances, qualities and motion, substance-ness in substances etc. The essential requisites are inseparable coexistence and the relation of the container and the contained. Those related by samavāya need not necessarily be causes and effects.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि— जिसकी कोई पृथक् स्थिति नहीं, आधार-आधेयभाव से ही जिसकी स्थिति होती है, उसकी आश्रयता बतलाने वाला संबंध ही समवाय है, ऐसी एक समवाय संबंध की कल्पना की गई।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1268,18 +1388,6 @@ To explain. The Vaiśeshikas assume the so-called samavāya relation, defining i
 अयुत-सिद्धिर् अपृथक्-सिद्धिः;  
 पृथक्-सिद्धानाम् आधाराधेय-भावोपपादकः संयोगः, अपृथक्-सिद्धानां तु तद्-उपपादकः समवाय इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. "Whatever forms the cause of the perception here of things which are inseparably associated with each other and which stand to each other in the relation of the container and the contained, that is samavāya." Coinherence is thus understood.
-
-> **Note 903:** This is quoted from the Praśastapāda-bhāṣya on the Vaiśeṣika-Sūtras. The Sūtra commented on is VII. 2. 26: "That is inherence from which arises the idea, 'This is in this', in regard to two things related as cause and effect." (Contrast this with inferential knowledge explained in terms of 'This is of this' in IX. 2. 1.) The relation of samavāya is said to subsist between parts and wholes, qualities and substances, motion and moving bodies, classes and members thereof, and particularities and eternal substances. Praśastapāda gives the examples of the cloth and threads, the mat and the reeds, existence in substances, qualities and motion, substance-ness in substances etc. The essential requisites are inseparable coexistence and the relation of the container and the contained. Those related by samavāya need not necessarily be causes and effects.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि— जिसकी कोई पृथक् स्थिति नहीं, आधार-आधेयभाव से ही जिसकी स्थिति होती है, उसकी आश्रयता बतलाने वाला संबंध ही समवाय है, ऐसी एक समवाय संबंध की कल्पना की गई।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1290,22 +1398,14 @@ What is said is this. "Whatever forms the cause of the perception here of things
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now, if such a samavāya relation is assumed in order to account for the fact that things observed to be inseparably connected – as, e.g., class characteristics are inseparably connected with the individuals to which they belong – are such, i.e. inseparably connected, a reason has also to be searched for why the samavāya, which is of the same nature as those things (in so far, namely, as it is also inseparably connected with the things connected by it), is such; and for that reason, again, a further reason has to be postulated, and so on, _in infinitum_.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपृथक्स्थित्युपलब्धीनां जात्यादीनां तथाभावस्य निर्वाहकत्वेन चेत्समवायोऽभ्युपगम्यते, समवायस्यापि तत्साम्यात्तथाभावहेतुरन्वेषणीयः तस्यापि तथेन्यनवस्थितिः।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**तथाभावस्य**—अपृथक्-स्थित्य्-उपलब्धित्वस्य इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If in regard to genus, species etc., which are (mere) perceptions of an inseparable existence, coinherence is admitted to be capable of bringing about that condition of being the perception of inseparable existence, then, in regard to samavāya also, owing to its similarity to it (i.e., the genus and the members of the genus etc., in being part of an inseparable existence with those related by it and requiring something else to account for it), the cause which gives it that character (of being samavāya) has to be sought after; of this (cause) also, similarly (the cause has to be sought after), and so on; thus there results the fallacy of regressus in infinitum.
 
@@ -1318,6 +1418,17 @@ If in regard to genus, species etc., which are (mere) perceptions of an insepara
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपृथक्स्थित्युपलब्धीनां जात्यादीनां तथाभावस्य निर्वाहकत्वेन चेत्समवायोऽभ्युपगम्यते, समवायस्यापि तत्साम्यात्तथाभावहेतुरन्वेषणीयः तस्यापि तथेन्यनवस्थितिः।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**तथाभावस्य**—अपृथक्-स्थित्य्-उपलब्धित्वस्य इत्य् अर्थः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 समवायस्य तद्-अपृथक्-सिद्धत्वं स्वभाव इति परिकल्प्यते चेत्—  
@@ -1327,9 +1438,24 @@ If in regard to genus, species etc., which are (mere) perceptions of an insepara
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that inseparable connexion must be assumed to constitute the essential nature of samavāya (so that no further reason need be demanded for its inseparable connexion); for on this reasoning you would have to assume the same essential nature for class characteristics, qualities, and so on (which would render the assumption of a samavāya needless for them also). Nor is it a legitimate proceeding to postulate an unseen entity such as the samavāya is, and then to assume for it such and such an essential nature.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said that this capability of having an inseparable existence may be assumed to be the nature of samavāya, then that same nature ought to be assumed in respect of the genus, the qualities etc. On the contrary, it is not proper to accept the coinherence which is not seen and then to postulate this characteristic (of inseparable existence) in reference to it.
+
+> **Note 905:** The Vaiśeṣika argument is that inherence does not reside in substances etc. by conjunction or inherence, but by innate nature. This is replied to here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि उससे अपृथक् सिद्धता ही समवाय का स्वभाव है तो, जाति गुण आदि का भी ऐसा ही स्वभाव मानने में क्या हानि है। परंतु अदृष्ट समवाय की कल्पना करके उसके ऐसे स्वभाव की कल्पना करना युक्तियुक्त नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1348,18 +1474,6 @@ Nor can it be said that inseparable connexion must be assumed to constitute the 
 अनुपलब्धं समवायं कल्पयित्वा तस्योपपादकान्तर-नैरपेक्ष्य-कल्पनाद् अपि प्रत्यक्ष-सिद्धस्यापृथक्-सिद्ध-वस्त्वाधाराधेय-भावस्यैव सम्बन्धस्योपपादकान्तर-नैरपेक्ष्य-कल्पनं युक्तं "धर्मि-कल्पनातो वरं धर्म-कल्पने"ति न्यायाद् इत्य् अर्थः ।  
 उत्तर-सूत्रम् अवतारयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said that this capability of having an inseparable existence may be assumed to be the nature of samavāya, then that same nature ought to be assumed in respect of the genus, the qualities etc. On the contrary, it is not proper to accept the coinherence which is not seen and then to postulate this characteristic (of inseparable existence) in reference to it.
-
-> **Note 905:** The Vaiśeṣika argument is that inherence does not reside in substances etc. by conjunction or inherence, but by innate nature. This is replied to here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि उससे अपृथक् सिद्धता ही समवाय का स्वभाव है तो, जाति गुण आदि का भी ऐसा ही स्वभाव मानने में क्या हानि है। परंतु अदृष्ट समवाय की कल्पना करके उसके ऐसे स्वभाव की कल्पना करना युक्तियुक्त नहीं है।
-</details>
 </details>
 
 ## वैशेषिकसम्मते समवाये विशिष्टो दोषः
@@ -1371,9 +1485,22 @@ If it be said that this capability of having an inseparable existence may be ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 These objections apply to the samavāya whether it be viewed as eternal or non-eternal. The next Sūtra urges a further objection against it if viewed as eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Whether samavāya is accepted to be eternal (as by Kaṇāda) or not eternal (as by Prabhākara), this error mentioned above (as affecting it) is the same in either case. He (the Sūtrakāra) gives an additional reason in case it is accepted to be eternal thus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समवाय की नित्यता-अनित्यता दोनों ही स्थिति में उक्त दोष समान रूप से होगा। नित्यता की स्थिति के दोषों को बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1391,16 +1518,6 @@ These objections apply to the samavāya whether it be viewed as eternal or non-e
 **समवायस्ये**ति—  
 समवायस्यानित्यत्वं बहुत्वं च प्रभाकराभ्युपेतं, वैशेषिकैर् एकत्वं नित्यत्वं चाभ्युपेतम् इति तत्-पक्षे सूत्रम् इदम् उच्यते ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Whether samavāya is accepted to be eternal (as by Kaṇāda) or not eternal (as by Prabhākara), this error mentioned above (as affecting it) is the same in either case. He (the Sūtrakāra) gives an additional reason in case it is accepted to be eternal thus.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समवाय की नित्यता-अनित्यता दोनों ही स्थिति में उक्त दोष समान रूप से होगा। नित्यता की स्थिति के दोषों को बतलाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1410,9 +1527,19 @@ Whether samavāya is accepted to be eternal (as by Kaṇāda) or not eternal (as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. And because (the world also) would thus be eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 13. Nityam eva cha bhāvāt (187)**
+
+Because also of the existence necessarily eternally (of the world which is related by samavāya to other things, the Nyāya-Vaiśeṣika theory is inconsistent).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1424,13 +1551,6 @@ Whether samavāya is accepted to be eternal (as by Kaṇāda) or not eternal (as
 
 नित्यम् एव च भावात् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 13. Nityam eva cha bhāvāt (187)**
-
-Because also of the existence necessarily eternally (of the world which is related by samavāya to other things, the Nyāya-Vaiśeṣika theory is inconsistent).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1440,9 +1560,24 @@ Because also of the existence necessarily eternally (of the world which is relat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The samavāya is a relation, and if that relation is eternal that to which the relation belongs must also be eternal, so that we would arrive at the unacceptable conclusion that the world is eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Samavāya possesses the character of a relation: therefore, if (this) relation is accepted to be eternal, the world also which possesses this relation will undoubtedly acquire permanent existence; thus there arises inconsistency.
+
+> **Note 906:** Samavāya is inferred to be eternal because the cause of its origination is not known from perception, inference or any other source of valid knowledge. One consequence following from this is set out in the Sūtra. Rāmānuja's argument implies that, if samavāya is eternal, the postulation by the Vaiśeṣikas of eternal atoms and God is unnecessary. Other attacks on the eternal samavāya are given in the Ś.P. The Prābhākara view, which accepts a different kind of inherence, is thus set out by Dr. Gaṅgānāth Jhā: "Subsistence or inherence (paratantratā) is not nitya or eternal (like the samavāya of the logician): because it exists in perishable things also, being a relation whereof, it cannot be eternal; it is both produced and non-produced, perceptible and imperceptible in accordance with the nature of the things to which it belongs. Nor is it one (like the logician's samavāya); it is as many as there are things." (The Prābhākara School of Pūrva-Mīmāṁsā).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समवाय एक संबंध विशेष है, उस संबंध की नित्यता स्वीकारने से, उससे संबंधी जगत् की भी नित्यता हो जावेगी, जो कि असंगत बात है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1480,18 +1615,6 @@ The samavāya is a relation, and if that relation is eternal that to which the r
 तत्र घटादि-नित्यत्वे प्रत्यक्ष-विरोधः परमाण्व्-ईश्वर-कॢप्त्य्-अनुपपत्तिश् च स्यात्,  
 समवायानेकत्वे तु पूर्व-सूत्रोक्त-प्रकारेण समवायस्यैवाकल्पनीयत्वात् तद्-एकत्वं दूरोत्सारितम् ॥ 13 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Samavāya possesses the character of a relation: therefore, if (this) relation is accepted to be eternal, the world also which possesses this relation will undoubtedly acquire permanent existence; thus there arises inconsistency.
-
-> **Note 906:** Samavāya is inferred to be eternal because the cause of its origination is not known from perception, inference or any other source of valid knowledge. One consequence following from this is set out in the Sūtra. Rāmānuja's argument implies that, if samavāya is eternal, the postulation by the Vaiśeṣikas of eternal atoms and God is unnecessary. Other attacks on the eternal samavāya are given in the Ś.P. The Prābhākara view, which accepts a different kind of inherence, is thus set out by Dr. Gaṅgānāth Jhā: "Subsistence or inherence (paratantratā) is not nitya or eternal (like the samavāya of the logician): because it exists in perishable things also, being a relation whereof, it cannot be eternal; it is both produced and non-produced, perceptible and imperceptible in accordance with the nature of the things to which it belongs. Nor is it one (like the logician's samavāya); it is as many as there are things." (The Prābhākara School of Pūrva-Mīmāṁsā).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समवाय एक संबंध विशेष है, उस संबंध की नित्यता स्वीकारने से, उससे संबंधी जगत् की भी नित्यता हो जावेगी, जो कि असंगत बात है।
-</details>
 </details>
 
 ## कार्यसरूपाणामेव कार्यानुमेयत्वेन, परमाणूनाम् अनित्यत्वाद्यापत्तिः
@@ -1503,9 +1626,19 @@ Samavāya possesses the character of a relation: therefore, if (this) relation i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. And on account of (the atoms) having colour and so on, the reverse (takes place); as it is observed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 14. Rūpādimattvāch cha viparyayo darśanāt (188)**
+
+Because also there arises contradiction (of your view) owing to the possession (by atoms) of colour etc., for it is so seen.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1524,13 +1657,6 @@ Samavāya possesses the character of a relation: therefore, if (this) relation i
 प्रसञ्जकाकारस्य पराभ्युपगमम् आह—**परमाणूनाम्** इति ।  
 विपर्यय-शब्दस्य पराभ्युपगतार्थ-विपर्यय-परत्वात् तद्-वैशद्याय पराभ्युपगम-प्रकारं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 14. Rūpādimattvāch cha viparyayo darśanāt (188)**
-
-Because also there arises contradiction (of your view) owing to the possession (by atoms) of colour etc., for it is so seen.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1542,9 +1668,24 @@ Because also there arises contradiction (of your view) owing to the possession (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From the view that the atoms of four kinds – viz. of earth or water or fire or air – possess colour, taste, smell, and touch, it would follow that the atoms are non-eternal, gross, and made up of parts – and this is the reverse of what the Vaiśeshikas actually teach as to their atoms, viz. that they are eternal, subtle, and not made up of parts. For things possessing colour, e.g. jars, are non-eternal, because it is observed that they are produced from other causes of the same, i.e. non-eternal nature, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The four kinds of infinitesimal atoms (of the elements) of earth, water, fire and air, are admitted (by you) to possess the qualities of colour, taste, smell and touch; and therefore in contradiction of the conditions of subtlety, indivisibility etc., which are all accepted (by you as characterising infinitesimal atoms) there result (to the atoms) non-eternity, grossness, divisibility etc.; for pots which possess colour etc., are seen to be non-eternal and to be produced out of other causes of a similar kind (having colour etc.).
+
+> **Note 907:** The earthly atoms possess all the four qualities, those of water lack smell. The fiery ones have colour and touch. The airy atoms have touch only.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पार्थिव, जलीय, तैजस और वायवीय इन चार प्रकार के परमाणुओं को रूप-रस-गंध और स्पर्श विशिष्ट स्वीकारने पर भी तुम्हारी अभिमत नित्यता और निराकारता के विपरीत, अनित्यता, स्थूलता और सावयवता संभावित हो जाती है। रूपादि विशिष्ट घट आदि को अनित्य और स्वानुरूप कारणों से उत्पन्न होते देखा जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1563,18 +1704,6 @@ From the view that the atoms of four kinds – viz. of earth or water or fire or
 **अभिमत-नित्यत्वे**ति—**दर्शनाद्** इति सौत्रं पदं विवृणोति ।  
 **रूपादिमताम्** इति—परमाणूनाम् अयं विशेषः यत् घटादि-वैधर्म्येण नित्यत्वम्, तद् धि धर्मिग्राहक-प्रमाण-सिद्धम् इत्य् अपेक्षायां **दर्शनाद्** इति पदाभिप्रेतं विवृणोति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The four kinds of infinitesimal atoms (of the elements) of earth, water, fire and air, are admitted (by you) to possess the qualities of colour, taste, smell and touch; and therefore in contradiction of the conditions of subtlety, indivisibility etc., which are all accepted (by you as characterising infinitesimal atoms) there result (to the atoms) non-eternity, grossness, divisibility etc.; for pots which possess colour etc., are seen to be non-eternal and to be produced out of other causes of a similar kind (having colour etc.).
-
-> **Note 907:** The earthly atoms possess all the four qualities, those of water lack smell. The fiery ones have colour and touch. The airy atoms have touch only.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पार्थिव, जलीय, तैजस और वायवीय इन चार प्रकार के परमाणुओं को रूप-रस-गंध और स्पर्श विशिष्ट स्वीकारने पर भी तुम्हारी अभिमत नित्यता और निराकारता के विपरीत, अनित्यता, स्थूलता और सावयवता संभावित हो जाती है। रूपादि विशिष्ट घट आदि को अनित्य और स्वानुरूप कारणों से उत्पन्न होते देखा जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1584,9 +1713,22 @@ The four kinds of infinitesimal atoms (of the elements) of earth, water, fire an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To a non-perceived thing which is assumed in accordance with what is actually perceived, we may not ascribe any attributes that would be convenient to us;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, an unseen thing assumed in accordance with what is seen, is not capable of definitely establishing one's own accepted particular conclusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+लोक प्रतीति के अनुसार अदृष्ट पदार्थ की कल्पना करते हुए, अपने अभिप्रेत विशेषार्थ का प्रतिपादन नहीं कर सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1604,16 +1746,6 @@ To a non-perceived thing which is assumed in accordance with what is actually pe
 
 **न ही**ति ॥ 14 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, an unseen thing assumed in accordance with what is seen, is not capable of definitely establishing one's own accepted particular conclusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-लोक प्रतीति के अनुसार अदृष्ट पदार्थ की कल्पना करते हुए, अपने अभिप्रेत विशेषार्थ का प्रतिपादन नहीं कर सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1623,17 +1755,14 @@ Indeed, an unseen thing assumed in accordance with what is seen, is not capable 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it is in accordance with actual experience that you Vaiśeshikas assume the atoms to possess colour and other qualities.
 </details>
 
-<details><summary>मूलम्</summary>
-
-दर्शनानुगुण्येन हि परमाणूनां रूपादिमत्त्वं त्वया कल्प्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is assumed by you only in accordance with what is seen that infinitesimal atoms possess colour etc.
 </details>
@@ -1644,6 +1773,12 @@ It is assumed by you only in accordance with what is seen that infinitesimal ato
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+दर्शनानुगुण्येन हि परमाणूनां रूपादिमत्त्वं त्वया कल्प्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽप्यसमञ्जसम् ॥ १४ ॥
@@ -1651,17 +1786,14 @@ It is assumed by you only in accordance with what is seen that infinitesimal ato
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence your theory is untenable.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽप्यसमञ्जसम्॥ १४॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, also, it (i.e., the atomic theory) is inconsistent.
 </details>
@@ -1669,6 +1801,12 @@ Therefore, also, it (i.e., the atomic theory) is inconsistent.
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए तुम्हारा मत असंगत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽप्यसमञ्जसम्॥ १४॥
 </details>
 </details>
 
@@ -1681,9 +1819,22 @@ Therefore, also, it (i.e., the atomic theory) is inconsistent.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let it then, in order to avoid this difficulty, be assumed that the atoms do not possess colour and other sensible qualities. To this alternative the next Sūtra refers.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, with the object of avoiding this error, infinitesimal atoms may not be admitted to possess colour etc. To this, he (i.e., the Sūtrakāra) gives the answer thus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि उक्त दोष के परिहार के लिए परमाणुओं के रूपादि को नहीं स्वीकारते तो उस पर कथन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1695,16 +1846,6 @@ Let it then, in order to avoid this difficulty, be assumed that the atoms do not
 
 अथैतद्-दोष-परिजिहीर्षया परमाणूनां ...... उभयधा च दोषात् ॥ 2-2-15 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, with the object of avoiding this error, infinitesimal atoms may not be admitted to possess colour etc. To this, he (i.e., the Sūtrakāra) gives the answer thus.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि उक्त दोष के परिहार के लिए परमाणुओं के रूपादि को नहीं स्वीकारते तो उस पर कथन है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1714,9 +1855,19 @@ Again, with the object of avoiding this error, infinitesimal atoms may not be ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15\. And as there are objections in both cases.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 15. Ubhayathā cha doṣāt (189)**
+
+Because also there is error in either case.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1728,13 +1879,6 @@ Again, with the object of avoiding this error, infinitesimal atoms may not be ad
 
 उभयथा च दोषात् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 15. Ubhayathā cha doṣāt (189)**
-
-Because also there is error in either case.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1745,9 +1889,22 @@ Because also there is error in either case.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A difficulty arises not only on the view of the atoms having colour and other sensible qualities, but also on the view of their being destitute of those qualities. For as the qualities of effected things depend on the qualities of their causes, earth, water, and so on, would in that case be destitute of qualities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not merely the admission alone that the infinitesimal atoms possess colour etc., that is erroneous; even though they are admitted to be devoid of colour etc., inasmuch as the qualities of the effect are based upon the qualities of the cause, the earth and other things (which are effects) will have to be devoid of colour etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल परमाणुओं को रूपादिमान मानने से ही दोष उपस्थित होता हो, सो बात नहीं है, अपितु रूपादि के बिना भी, कारण का गुण कार्य में आ जाता है, इस नियम के अनुसार, परमाणु जन्य पृथ्वी आदि कार्य रूप आदि से शून्य हो जावेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1767,16 +1924,6 @@ A difficulty arises not only on the view of the atoms having colour and other se
 
 **न केवलम्** इति—अन्यथा चेति नोक्तम् अपि तूभयथेत्य् उक्तम्, अत्र शिरो ऽन्तरं नास्तीत्य् अभिप्रायः ॥ 15 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not merely the admission alone that the infinitesimal atoms possess colour etc., that is erroneous; even though they are admitted to be devoid of colour etc., inasmuch as the qualities of the effect are based upon the qualities of the cause, the earth and other things (which are effects) will have to be devoid of colour etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल परमाणुओं को रूपादिमान मानने से ही दोष उपस्थित होता हो, सो बात नहीं है, अपितु रूपादि के बिना भी, कारण का गुण कार्य में आ जाता है, इस नियम के अनुसार, परमाणु जन्य पृथ्वी आदि कार्य रूप आदि से शून्य हो जावेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1786,17 +1933,14 @@ It is not merely the admission alone that the infinitesimal atoms possess colour
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if to avoid this difficulty, it be held that the atoms do possess qualities, we are again met by the difficulty stated in the preceding Sūtra. Objections thus arising in both cases, the theory of the atoms is untenable.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्परिजिहीर्षया रूपादिमत्त्वाभ्युपगमे पूर्वोक्तदोष इत्युभयधा च दोषादसमञ्जसम्॥ १५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If with the object of avoiding this (difficulty), they (i.e., the atoms) are admitted to possess colour etc., then the error mentioned above comes into existence; thus, error arising in either case, there is inconsistency.
 </details>
@@ -1804,6 +1948,12 @@ If with the object of avoiding this (difficulty), they (i.e., the atoms) are adm
 <details><summary>ललित-कृष्णः</summary>
 
 इस दोष के परिहार के लिए यदि, परमाणुओं का रूपादि संबंध स्वीकारते हो तो वही अनित्यता आदि दोष उपस्थित होते हैं। इस प्रकार दोनों ही स्थितियों में दोष होने से, असामंजस्य निश्चित है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्परिजिहीर्षया रूपादिमत्त्वाभ्युपगमे पूर्वोक्तदोष इत्युभयधा च दोषादसमञ्जसम्॥ १५॥
 </details>
 </details>
 
@@ -1816,9 +1966,19 @@ If with the object of avoiding this (difficulty), they (i.e., the atoms) are adm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. And as it is not accepted, it is altogether disregarded.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 16. Aparigrahāch chātyantam anapekṣā (190)**
+
+Because it (i.e., the atomic theory of Kaṇāda) is not accepted in the least (by the followers of the Vedas), entire dislike (should be cherished towards it).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1835,13 +1995,6 @@ If with the object of avoiding this (difficulty), they (i.e., the atoms) are adm
 
 ॥ अपरिग्रहाच् चात्यन्तम् अनपेक्षा ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 16. Aparigrahāch chātyantam anapekṣā (190)**
-
-Because it (i.e., the atomic theory of Kaṇāda) is not accepted in the least (by the followers of the Vedas), entire dislike (should be cherished towards it).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1852,9 +2005,22 @@ Because it (i.e., the atomic theory of Kaṇāda) is not accepted in the least (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Kapila's doctrine, although to be rejected on account of it's being in conflict with Scripture and sound reasoning, yet recommends itself to the adherents of the Veda on some accounts – as e.g. its view of the existence of the effect in the cause. Kaṇāda's theory, on the other hand, of which no part can be accepted and which is totally destitute of proof, cannot but be absolutely disregarded by all those who aim at the highest end of man.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although the theory advocated by Kapila is given up, owing to its contradiction with the scriptures and with logical reasoning, yet, in consequence of its upholding the view that the effect is (already) existent (in the cause) and such other views, it is acceptable in certain parts (of it) to the believers in the Vedas. On the other hand, in regard to the view advocated by Kaṇāda, inasmuch as it is inappropriate, owing to its not being accepted in any respect whatsoever, those who are desirous of final release should cherish an entire dislike towards it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति और युक्ति विरुद्ध होने से कपिल का मत परित्यक्त है पर उनके सत्कार्यवाद आदि किन्हीं अंशों को वैदिकों ने स्वीकारा है। इस कणादमत का कोई भी अंश वैदिकों द्वारा नहीं स्वीकारा गया, तथा यह युक्ति विरुद्ध भी है। इसलिए मुमुक्षुओं को इसकी एकदम उपेक्षा करनी चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1913,16 +2079,6 @@ Kapila's doctrine, although to be rejected on account of it's being in conflict 
 तस्य च सूत्रस्य पराभिमतार्थ-परत्वानुपपत्तिश् च दर्शिता;  
 अत इदं सूत्रं परमाणूनां रूपादिमत्त्व इव तद्-विरहे दोष-प्रतिपादकम् इति युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although the theory advocated by Kapila is given up, owing to its contradiction with the scriptures and with logical reasoning, yet, in consequence of its upholding the view that the effect is (already) existent (in the cause) and such other views, it is acceptable in certain parts (of it) to the believers in the Vedas. On the other hand, in regard to the view advocated by Kaṇāda, inasmuch as it is inappropriate, owing to its not being accepted in any respect whatsoever, those who are desirous of final release should cherish an entire dislike towards it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति और युक्ति विरुद्ध होने से कपिल का मत परित्यक्त है पर उनके सत्कार्यवाद आदि किन्हीं अंशों को वैदिकों ने स्वीकारा है। इस कणादमत का कोई भी अंश वैदिकों द्वारा नहीं स्वीकारा गया, तथा यह युक्ति विरुद्ध भी है। इसलिए मुमुक्षुओं को इसकी एकदम उपेक्षा करनी चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1932,9 +2088,12 @@ Although the theory advocated by Kapila is given up, owing to its contradiction 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the big and long'.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

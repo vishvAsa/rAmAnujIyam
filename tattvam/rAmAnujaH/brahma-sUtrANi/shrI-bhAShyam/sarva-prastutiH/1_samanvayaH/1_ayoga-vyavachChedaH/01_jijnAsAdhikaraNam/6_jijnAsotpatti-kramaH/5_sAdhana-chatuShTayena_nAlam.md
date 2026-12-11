@@ -17,9 +17,22 @@ title = "५ साधन-चतुष्टयेन नालम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this argumentation we make the following reply. We admit that release consists only in the cessation of Nescience, and that this cessation results entirely from the knowledge of Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Regarding this (view) it is said (in reply) as follows:—The statement that the cessation of ignorance in itself constitutes final release, and that it results solely from the knowledge of the Brahman is admitted (by us).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(लघु सिद्धान्त — प्रतिवाद) आपने जो यह कहा कि "अविद्या निवृत्ति ही मोक्ष है और वह ब्रह्मज्ञान से ही होती है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -52,16 +65,6 @@ To this argumentation we make the following reply. We admit that release consist
 
 यद् वा, भावान्तरस्यैवाभावत्वाद् अविद्या-निवृत्तिर् एव ब्रह्म-प्राप्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Regarding this (view) it is said (in reply) as follows:—The statement that the cessation of ignorance in itself constitutes final release, and that it results solely from the knowledge of the Brahman is admitted (by us).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(लघु सिद्धान्त — प्रतिवाद) आपने जो यह कहा कि "अविद्या निवृत्ति ही मोक्ष है और वह ब्रह्मज्ञान से ही होती है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -74,9 +77,22 @@ Regarding this (view) it is said (in reply) as follows:—The statement that the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But a distinction has here to be made regarding the nature of this knowledge which the Vedānta-texts aim at enjoining for the purpose of putting an end to Nescience. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has (however) to be discriminated, of what form that knowledge is which it is desired to enjoin, by means of Vedāntic passages, for the purpose of removing ignorance—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो मैं पूछता हूँ कि अविद्या निवृत्ति के लिए वेदान्त वाक्यों के विधित्सित ज्ञान का रूप क्या है, यह विवेचन का विषय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -107,16 +123,6 @@ But a distinction has here to be made regarding the nature of this knowledge whi
 
 किं-रूपमित्यभिप्रेतं विवृणोति - किमिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has (however) to be discriminated, of what form that knowledge is which it is desired to enjoin, by means of Vedāntic passages, for the purpose of removing ignorance—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो मैं पूछता हूँ कि अविद्या निवृत्ति के लिए वेदान्त वाक्यों के विधित्सित ज्ञान का रूप क्या है, यह विवेचन का विषय है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -129,10 +135,23 @@ It has (however) to be discriminated, of what form that knowledge is which it is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Is it merely the knowledge of the sense of sentences which originates from the sentences?  
 or is it knowledge in the form of meditation (upāsana) which has the knowledge just referred to as its antecedent? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+whether what is to be learnt from a scriptural sentence is merely the knowledge of the syntactical meaning of that sentence, or whether it is knowledge which is based thereon and is the same as worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह ज्ञान वाक्य जन्य वाक्यार्थ ज्ञान मात्र है अथवा वाक्यार्थ ज्ञान मूलक उपासना का बोधक है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -157,16 +176,6 @@ or is it knowledge in the form of meditation (upāsana) which has the knowledge 
 
 न तु दूष्य-शिरसोर् अन्यतर-दूषणं क्रियते, कुत इत्यत्राह - **तस्येति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-whether what is to be learnt from a scriptural sentence is merely the knowledge of the syntactical meaning of that sentence, or whether it is knowledge which is based thereon and is the same as worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह ज्ञान वाक्य जन्य वाक्यार्थ ज्ञान मात्र है अथवा वाक्यार्थ ज्ञान मूलक उपासना का बोधक है?
-</details>
 </details>
 
 ### न वाक्यार्थ-मात्रम्
@@ -180,10 +189,23 @@ whether what is to be learnt from a scriptural sentence is merely the knowledge 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It cannot be knowledge of the former kind: for such knowledge springs from the mere apprehension of the sentence, apart from any special injunction,  
 and moreover we do not observe that the cessation of Nescience is effected by such knowledge merely. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is surely not the knowledge arising out of (the syntax of) sentences, because such (knowledge) results logically from the sentence itself, even without an injunction (enjoining that knowledge), and because also the removal of ignorance does not result from just so much alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाक्य जन्य ज्ञान तो अविद्या निवृत्ति का कारण हो नहीं सकता, ज्ञान के विधान के अतिरिक्त केवल वाक्य से तो उसकी सिद्धि हो नहीं सकती, केवल उतने होने मात्र से अविद्या निवृत्ति देखी भी नहीं जाती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -246,16 +268,6 @@ and moreover we do not observe that the cessation of Nescience is effected by su
 
 इदानीं ज्ञानोत्पत्तिर्दृश्यत इति चेत् तत्-परिहारायाह - **अविद्यानिवर्त्तकम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is surely not the knowledge arising out of (the syntax of) sentences, because such (knowledge) results logically from the sentence itself, even without an injunction (enjoining that knowledge), and because also the removal of ignorance does not result from just so much alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाक्य जन्य ज्ञान तो अविद्या निवृत्ति का कारण हो नहीं सकता, ज्ञान के विधान के अतिरिक्त केवल वाक्य से तो उसकी सिद्धि हो नहीं सकती, केवल उतने होने मात्र से अविद्या निवृत्ति देखी भी नहीं जाती।
-</details>
 </details>
 
 #### वासना
@@ -270,11 +282,24 @@ It is surely not the knowledge arising out of (the syntax of) sentences, because
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Our adversary will perhaps attempt to explain things in the following way. 
 
 > The Vedānta-texts do not, he will say, produce that knowledge which makes an end of Nescience, so long as the imagination of plurality is not dispelled. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, it should not be urged—that, when the innate impression (vāsanā) of distinctions remains unremoved, the Vedāntic sentence does not give rise to that knowledge which is destructive of ignorance;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा भी नहीं कह सकते कि भेदवासना के निवारण के बिना "तत्त्वमसि" आदि वाक्य अविद्या निवारक ज्ञानोत्पादक नहीं होते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,16 +323,6 @@ Our adversary will perhaps attempt to explain things in the following way.
 पश्चाद् अपि वाक्यादेवाविद्यानिवर्त्तक-विशदज्ञानोत्पत्तिश् चेद् इदानीम् एव जनयत्वित्य-त्राह - **भेद-वासनायाम्** इति प्रतिबन्धकाभावश् च सामग्रयन्तर्भूतः,  
 अतः सामग्री-वैकल्यात् ज्ञानम् अनुत्पन्नम्, ध्यानादिविधय प्रतिबन्धक-निरासौपयिका इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, it should not be urged—that, when the innate impression (vāsanā) of distinctions remains unremoved, the Vedāntic sentence does not give rise to that knowledge which is destructive of ignorance;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा भी नहीं कह सकते कि भेदवासना के निवारण के बिना "तत्त्वमसि" आदि वाक्य अविद्या निवारक ज्ञानोत्पादक नहीं होते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,9 +334,22 @@ Moreover, it should not be urged—that, when the innate impression (vāsanā) o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And the fact that such knowledge, even when produced, does not at once and for every one put a stop to the view of plurality by no means subverts my opinion; for, to mention an analogous instance, the double appearance of the moon – presenting itself to a person affected with a certain weakness of vision – does not come to an end as soon as the oneness of the moon has been apprehended by reason. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+that even if it (viz., such knowledge) come into existence (thus), it is nothing wrong if, all at once, the perception of distinctions does not cease for all, as in the analogous case of the persistence of the perception of two moons even when the (real) oneness of the moon is known;—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि चन्द्र एक है ऐसी जानकारी होते हुए भी दृष्टि दोष से दो चन्द्रों की जो भ्रान्ति होती है, वह निराधार ही तो है, उसका निराकरण तो होता नहीं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -342,16 +370,6 @@ Moreover, it should not be urged—that, when the innate impression (vāsanā) o
 प्रपञ्च-प्रतिभासस्यैकस्य ब्रह्मणः स्वप्न-रूपत्वाच् च - सर्वस्येत्युक्तम् ।  
 न दोषाय अनिवर्त्तकत्वं दोषाय न भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that even if it (viz., such knowledge) come into existence (thus), it is nothing wrong if, all at once, the perception of distinctions does not cease for all, as in the analogous case of the persistence of the perception of two moons even when the (real) oneness of the moon is known;—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि चन्द्र एक है ऐसी जानकारी होते हुए भी दृष्टि दोष से दो चन्द्रों की जो भ्रान्ति होती है, वह निराधार ही तो है, उसका निराकरण तो होता नहीं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,9 +382,22 @@ that even if it (viz., such knowledge) come into existence (thus), it is nothing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Moreover, even without having come to an end, the view of plurality is powerless to effect further bondage, as soon as the root, i.e. Nescience, has once been cut.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and that even though it (i.e., the innate impression of distinctions) has not ceased to be, since its roots have (already) been cut, it is powerless to bind (the self):
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निराकृत न होने पर भी निर्मूल होने से उसका कोई महत्त्व भी नहीं है। उसी प्रकार भेद ज्ञान भी भ्रान्ति मूलक ही तो है, उसका कोई सत्य आधार तो है नहीं, फिर वह भेदज्ञान बन्धन का कारण भी नहीं हो सकता, उसका निराकरण सहसा न भी हो तो उसमें हानि ही क्या है? वाक्य-जन्य ज्ञान का कुछ असर तो होना ही चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -398,16 +429,6 @@ that even if it (viz., such knowledge) come into existence (thus), it is nothing
 यथा च वनं न दग्धम् इति श्रुत्वा चिरं भ्रान्तस्य पश्चात् तत्र गत्वाङ्गारादि-लिङ्ग-दर्शनेन दग्धम् इति ज्ञानं जायते,  
 यथा चिरं सर्पत्वेन वासिते वस्तुनि समीपगमनानन्तरम् इन्द्रिय-व्यापारेण रज्जु-ज्ञानं सहसैव जायते तद्वद् इत्य् अभिप्रायेणाप्तोपदेश-लिङ्गादिभिर् बाधक-ज्ञानोत्पत्ति-दर्शनाद् इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and that even though it (i.e., the innate impression of distinctions) has not ceased to be, since its roots have (already) been cut, it is powerless to bind (the self):
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निराकृत न होने पर भी निर्मूल होने से उसका कोई महत्त्व भी नहीं है। उसी प्रकार भेद ज्ञान भी भ्रान्ति मूलक ही तो है, उसका कोई सत्य आधार तो है नहीं, फिर वह भेदज्ञान बन्धन का कारण भी नहीं हो सकता, उसका निराकरण सहसा न भी हो तो उसमें हानि ही क्या है? वाक्य-जन्य ज्ञान का कुछ असर तो होना ही चाहिए।
-</details>
 </details>
 
 #### उत्पत्ति-बलम्
@@ -419,10 +440,23 @@ and that even though it (i.e., the innate impression of distinctions) has not ce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (But this defence we are unable to admit.)  
 It is impossible that knowledge should not arise when its means, i.e. the texts conveying knowledge, are once present. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because it is impossible for knowledge not to come into existence when the necessary materials for it are available;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रायः ज्ञानोत्पादक साधनों के रहते हुए भी ज्ञानोत्पत्ति नहीं होती
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -444,16 +478,6 @@ It is impossible that knowledge should not arise when its means, i.e. the texts 
 
 भवता ब्रह्म-व्यतिरिक्त-कृत्स्न-मिथ्यात्व-वादिनेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because it is impossible for knowledge not to come into existence when the necessary materials for it are available;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रायः ज्ञानोत्पादक साधनों के रहते हुए भी ज्ञानोत्पत्ति नहीं होती
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -464,9 +488,22 @@ because it is impossible for knowledge not to come into existence when the neces
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And we observe that even when there exists an antagonistic imagination (interfering with the rise of knowledge), information given by competent persons, the presence of characteristic marks (on which a correct inference may be based), and the like give rise to knowledge which sublates the erroneous imagination. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and because even where there is the wrong innate impression, it is seen that the knowledge which stultifies (such impressions) results from the teaching of trustworthy preceptors, and from the bases of logical inference, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा विरुद्ध संस्कारों के होते हुए भी महात्माओं के उपदेश और आकस्मिक घटनाओं से सहसा ज्ञानोत्पत्ति होती देखी जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -479,16 +516,6 @@ And we observe that even when there exists an antagonistic imagination (interfer
 प्रतिबन्धक-स्थित्या तद् वैकल्यम् आशंक्याह - **सत्याम् अपि** इति ।
 
 बाधकोत्पत्तौ बाध्या वासना न प्रतिबन्धिकेत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because even where there is the wrong innate impression, it is seen that the knowledge which stultifies (such impressions) results from the teaching of trustworthy preceptors, and from the bases of logical inference, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा विरुद्ध संस्कारों के होते हुए भी महात्माओं के उपदेश और आकस्मिक घटनाओं से सहसा ज्ञानोत्पत्ति होती देखी जाती है।
 </details>
 </details>
 
@@ -505,11 +532,24 @@ and because even where there is the wrong innate impression, it is seen that the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we admit that even after the sense of texts has been apprehended, the view of plurality may continue owing to some small remainder of beginningless imagination. 
 
 For as this imagination which constitutes the means for the view of plurality is itself false, it is necessarily put an end to by the rise of true knowledge. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible for you to say that even when there is the knowledge of the meaning of Vedāntic passages, the perception of distinctions continues to be, owing to the existence of a small vestige of the beginningless innate impression (of distinctions); because this innate impression, itself forming the means for the production of the perception of distinctions, is of the nature of an unreality, and is (therefore) removed at once by the genesis of true knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाक्यार्थ ज्ञान के होने पर भी अनादि वासना के कारण थोड़ी बहुत भेद दृष्टि बनी ही रहती है, ऐसा तो आप कह नहीं सकते, क्योंकि आपके मत से भेदवासना मिथ्या है अतः भेदोत्पादक साधनों के रहते हुए भी ज्ञानोत्पत्ति से ही उस मिथ्यावासना की निवृत्ति हो जानी चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -539,16 +579,6 @@ For as this imagination which constitutes the means for the view of plurality is
 स्वयम् एवेति बाधक-ज्ञान-नैरपेक्ष्यस्य विवक्षितत्वे वासनाया नश्वन्त्या अपि सत्यत्व-प्रसङ्गात् स्वयम् एव नश्यतीति स्वेनैव स्व-विनाश-करणं विवक्षितं चेद् वधापातः ।  
 फलोपान्त्य-कारण-नाशादि-नाश्यत्वेपि सत्यत्व-प्रसङ्गो ऽवर्ननीय एव कर्म-शब्दादिषु तथैव वैशेषिकैर्वर्णितत्वात् तेषां च पारमार्थ्य-दर्शनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible for you to say that even when there is the knowledge of the meaning of Vedāntic passages, the perception of distinctions continues to be, owing to the existence of a small vestige of the beginningless innate impression (of distinctions); because this innate impression, itself forming the means for the production of the perception of distinctions, is of the nature of an unreality, and is (therefore) removed at once by the genesis of true knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाक्यार्थ ज्ञान के होने पर भी अनादि वासना के कारण थोड़ी बहुत भेद दृष्टि बनी ही रहती है, ऐसा तो आप कह नहीं सकते, क्योंकि आपके मत से भेदवासना मिथ्या है अतः भेदोत्पादक साधनों के रहते हुए भी ज्ञानोत्पत्ति से ही उस मिथ्यावासना की निवृत्ति हो जानी चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -561,9 +591,22 @@ It is not possible for you to say that even when there is the knowledge of the m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If this did not take place, that imagination would never come to an end, since there is no other means but knowledge to effect its cessation. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, even after the origination of knowledge, there be no removal of that (innate impression) which is unreal, then there can be nothing else to remove it; and therefore there will never be the removal of this innate impression (vāsanā).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ज्ञानोत्पत्ति होने पर भी मिथ्यारूप उस वासना की निवृत्ति नहीं होती, तो उसकी निवृत्ति का ज्ञान के अतिरिक्त कोई दूसरा उपाय तो है नहीं, फिर वासना की निवृत्ति कभी भी सम्भव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -586,16 +629,6 @@ If this did not take place, that imagination would never come to an end, since t
 किंच स्वप्नार्थोत्पत्त्यादिवद् वासनाया मिथ्यात्वे तद् उत्पत्तिस्थिती अपि मिथ्याभूते इति तद् विनाशोपि मिथ्याभूतः,  
 अतो विनाश-विषय-भ्रमः पुनस् तिष्ठतीति निश्शेष-भ्रम-निवृत्तिर् न स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, even after the origination of knowledge, there be no removal of that (innate impression) which is unreal, then there can be nothing else to remove it; and therefore there will never be the removal of this innate impression (vāsanā).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ज्ञानोत्पत्ति होने पर भी मिथ्यारूप उस वासना की निवृत्ति नहीं होती, तो उसकी निवृत्ति का ज्ञान के अतिरिक्त कोई दूसरा उपाय तो है नहीं, फिर वासना की निवृत्ति कभी भी सम्भव नहीं है।
-</details>
 </details>
 
 #### न छिन्न-मूलस्यानुवृत्तिः
@@ -608,9 +641,22 @@ If, even after the origination of knowledge, there be no removal of that (innate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To say that the view of plurality, which is the effect of that imagination, continues even after its root has been cut, is mere nonsense. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To say, that the perception of distinctions which results from such innate impressions has its roots cut and still continues to exist, is childish talk.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भेद दृष्टि की मूल कारण वासना नष्ट हो जाय और उसका कार्य भेदज्ञान फिर भी बना रहे, ऐसा तो मूर्ख ही कह सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -636,16 +682,6 @@ To say that the view of plurality, which is the effect of that imagination, cont
 यद्यकारणं भेद-दर्शनं भवति तर्हि मुक्तिर् अपि ज्ञान-निरपेक्षा स्यात्, श्रवणादिभिर् विना वाक्यार्थ-ज्ञानं स्यात् अविद्यया विना जगद्-भ्रमश् च स्यात्,  
 अधिष्ठानेन विना अविद्यापि कार्यकरी स्याद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To say, that the perception of distinctions which results from such innate impressions has its roots cut and still continues to exist, is childish talk.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भेद दृष्टि की मूल कारण वासना नष्ट हो जाय और उसका कार्य भेदज्ञान फिर भी बना रहे, ऐसा तो मूर्ख ही कह सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -658,9 +694,22 @@ To say, that the perception of distinctions which results from such innate impre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The instance of some one seeing the moon double is not analogous. For in his case the non-cessation of wrong knowledge explains itself from the circumstance that the cause of wrong knowledge, viz. the real defect of the eye which does not admit of being sublated by knowledge, is not removed, although that which would sublate wrong knowledge is near. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of the perception of two moons (when there is only one in reality) and in the case of other such things, even though the stultifier (of such a perception) is near at hand, the persistence of the false perception is not contradictory to reason; because the really existing darkness and such other misguiding things, forming the cause of (such) false perception, are not (thereby) destroyed, owing to the fact that they are not injuriously affected by (true) knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"चन्द्र दो हैं" ऐसा जो ज्ञान होता है उसमें भ्रम के निवारक यथार्थ ज्ञान के होते हुए भी, भ्रम के यथार्थ कारण तिमिर आदि दोष (नेत्र रोग विशेष) की स्थिति रहती है, जिसे यथार्थ स्वानुभूत ज्ञान से दूर नहीं किया जा सकता, इस स्थिति में दो चन्द्र सम्बन्धी मिथ्या भ्रान्ति होती भी है तो कोई विरुद्ध बात नहीं है;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -685,16 +734,6 @@ The instance of some one seeing the moon double is not analogous. For in his cas
 तत्-पारमार्थ्यं व्यावहारिकतयापि परेणाभ्युपगन्तव्यम्, अन्यथा आप्तोपदेशानन्तरं रज्जु-सर्प-व्यवहारोच्छेदवद्दोषो मिथ्येति वचनानन्तरं दोष-निवृत्त्या चन्द्र-द्वित्वादि-व्यवहारोच्छेद-प्रसङ्गात् अतो दोषस्य विद्यमानत्वात् भेद-भ्रमस्य समूलत्वम्;  
 अनेन बाधक-सन्निधौ बाध्य-सद्-भावः कारणकार्योत्पत्तिश् चेति दूषण-द्वयं दृष्टान्ते परिहृतं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of the perception of two moons (when there is only one in reality) and in the case of other such things, even though the stultifier (of such a perception) is near at hand, the persistence of the false perception is not contradictory to reason; because the really existing darkness and such other misguiding things, forming the cause of (such) false perception, are not (thereby) destroyed, owing to the fact that they are not injuriously affected by (true) knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"चन्द्र दो हैं" ऐसा जो ज्ञान होता है उसमें भ्रम के निवारक यथार्थ ज्ञान के होते हुए भी, भ्रम के यथार्थ कारण तिमिर आदि दोष (नेत्र रोग विशेष) की स्थिति रहती है, जिसे यथार्थ स्वानुभूत ज्ञान से दूर नहीं किया जा सकता, इस स्थिति में दो चन्द्र सम्बन्धी मिथ्या भ्रान्ति होती भी है तो कोई विरुद्ध बात नहीं है;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -705,9 +744,22 @@ In the case of the perception of two moons (when there is only one in reality) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the other hand, effects, such as fear and the like, may come to an end because they can be sublated by means of knowledge of superior force. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But the effects in the form of fear, etc., (due to such a false perception of a serpent in a real rope, etc.,) disappear, when they are put an end to by powerful means of true knowledge (such as the verbal testimony of a trustworthy person, and so on).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किसी प्रामाणिक व्यक्ति के द्वारा दो चन्द्र देखने वाले व्यक्ति की भ्रान्ति निवारण की जाती है तो उसके भ्रम जन्य भय आदि की निवृत्ति हो जाती है। उसी प्रकार वाक्यार्थ जन्य ज्ञान से भेदवासना की निवृत्ति हो जाने पर भेददृष्टि की भी निवृत्ति हो जानी चाहिए, यदि भेददृष्टि बनी रहती है तो निश्चित ही भेदवासना भी है, वह वाक्यार्थ जन्यज्ञान से कदापि निवृत्त नहीं होती ऐसा मानना पड़ेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -736,16 +788,6 @@ On the other hand, effects, such as fear and the like, may come to an end becaus
 यद् वा, यथावद्-अर्थ-स्वरूपापरोक्ष्य-प्रवृत्ति-द्वारा भयादि-निवृत्ति-हेतुर् इत्यर्थः ।  
 तुशब्दः शङ्का-व्यावर्त्तकः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But the effects in the form of fear, etc., (due to such a false perception of a serpent in a real rope, etc.,) disappear, when they are put an end to by powerful means of true knowledge (such as the verbal testimony of a trustworthy person, and so on).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किसी प्रामाणिक व्यक्ति के द्वारा दो चन्द्र देखने वाले व्यक्ति की भ्रान्ति निवारण की जाती है तो उसके भ्रम जन्य भय आदि की निवृत्ति हो जाती है। उसी प्रकार वाक्यार्थ जन्य ज्ञान से भेदवासना की निवृत्ति हो जाने पर भेददृष्टि की भी निवृत्ति हो जानी चाहिए, यदि भेददृष्टि बनी रहती है तो निश्चित ही भेदवासना भी है, वह वाक्यार्थ जन्यज्ञान से कदापि निवृत्त नहीं होती ऐसा मानना पड़ेगा।
-</details>
 </details>
 
 #### भेद-वासनाऽपाकृतिर् असम्भवा
@@ -759,9 +801,22 @@ But the effects in the form of fear, etc., (due to such a false perception of a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, if it were true that knowledge arises through the dispelling of the imagination of plurality, the rise of knowledge would really never be brought about. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the genesis of knowledge can never take place in those who hold that that genesis of knowledge results from the removal of the innate impression of distinctions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भेदवासना के निराकरण से ही ज्ञानोत्पत्ति को चाहने वालों की भी ज्ञानोत्पत्ति कभी हो नहीं सकती,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -795,16 +850,6 @@ Moreover, if it were true that knowledge arises through the dispelling of the im
 नैवम्;  
 ध्यान-निवर्त्य-सर्पस्यानित्यत्वम् एव, न कदाचिद् अपि बाध्यत्वं सिद्धम् इति, तद्वद् एवादृष्ट-निवर्त्य-वासनाया अपि वास्तव-सत्यत्व-प्रसङ्गात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the genesis of knowledge can never take place in those who hold that that genesis of knowledge results from the removal of the innate impression of distinctions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भेदवासना के निराकरण से ही ज्ञानोत्पत्ति को चाहने वालों की भी ज्ञानोत्पत्ति कभी हो नहीं सकती,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,17 +859,14 @@ Moreover, the genesis of knowledge can never take place in those who hold that t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the imagination of plurality has through gradual growth in the course of beginningless time acquired an infinite strength, 
 </details>
 
-<details><summary>मूलम्</summary>
-
-भेदवासनाया अनादिकालोपचितत्वेनापरिमितत्वात्,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The innate impression of distinctions is beyond measure (in strength), by reason of its accumulation from beginningless time;
 </details>
@@ -832,6 +874,12 @@ The innate impression of distinctions is beyond measure (in strength), by reason
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि भेदवासना अनन्त काल-संचित होने से अपरिमित है
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+भेदवासनाया अनादिकालोपचितत्वेनापरिमितत्वात्,
 </details>
 </details>
 
@@ -843,17 +891,14 @@ The innate impression of distinctions is beyond measure (in strength), by reason
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and does not therefore admit of being dispelled by the comparatively weak conception of non-duality. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-तद्विरोधिभावनायाश्चाल्पत्वादनया तन्निरसनानुपपत्तेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but the mental conception which is hostile to it (i.e., to the innate impression of distinctions) is weak; therefore the removal of that (innate impression of distinctions or vāsanā) is not possible by means of this (hostile mental conception or bhāvanā).
 </details>
@@ -861,6 +906,12 @@ but the mental conception which is hostile to it (i.e., to the innate impression
 <details><summary>ललित-कृष्णः</summary>
 
 तथा उसके विपरीत भावना (ज्ञानवासना) बहुत ही अल्प है, उसके द्वारा प्रबल भेदवासना का निराकरण सम्भव नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्विरोधिभावनायाश्चाल्पत्वादनया तन्निरसनानुपपत्तेः।
 </details>
 </details>
 
@@ -875,9 +926,22 @@ but the mental conception which is hostile to it (i.e., to the innate impression
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence we conclude that the knowledge which the Vedānta-texts aim at inculcating is a knowledge other than the mere knowledge of the sense of sentences, and denoted by 'dhyāna,' 'upāsanā' (i. e. meditation), and similar terms.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence that 'knowledge' alone which is different from the knowledge of the syntactical meaning of sentences, and is imported by words such as dhyāna (meditation), upāsanā (worship), etc., is what it is desired to enjoin by means of Vedāntic passages.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे यह निश्चित होता है कि वाक्यार्थ ज्ञान से भिन्न ध्यान, उपासना आदि शब्दगम्य ज्ञान ही वेदान्त वाक्यों का अभीप्सित तात्पर्य है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -896,16 +960,6 @@ Hence we conclude that the knowledge which the Vedānta-texts aim at inculcating
 
 तद् अनुग्राह्याः श्रुतयश् च सन्तीत्याह ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence that 'knowledge' alone which is different from the knowledge of the syntactical meaning of sentences, and is imported by words such as dhyāna (meditation), upāsanā (worship), etc., is what it is desired to enjoin by means of Vedāntic passages.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे यह निश्चित होता है कि वाक्यार्थ ज्ञान से भिन्न ध्यान, उपासना आदि शब्दगम्य ज्ञान ही वेदान्त वाक्यों का अभीप्सित तात्पर्य है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,11 +971,24 @@ Hence that 'knowledge' alone which is different from the knowledge of the syntac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With this agree scriptural texts such as 
 
 > 'Having known it, let him practise meditation' (Br̥. Up. IV, 4, 21); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To that same effect are the (following) scriptural texts:—"Having discovered (Him), let him practise knowledge." [Vijñāya prajñāṁ kurvīta.—Bṛh. Up. IV. 4. 21].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा ही "अच्छी तरह जानकर प्रज्ञा (ध्यान) करनी चाहिए",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -946,16 +1013,6 @@ With this agree scriptural texts such as
 
 विज्ञायेत्यादि-वाक्य-द्वये ज्ञान-सामान्य-शब्दः वाक्य-द्वयोपादानं च उपसर्गभेदेपि विधि-प्रत्ययान्तत्व तद् राहित्ययोश्चार्थभेदो नास्तीति ज्ञापनार्थम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To that same effect are the (following) scriptural texts:—"Having discovered (Him), let him practise knowledge." [Vijñāya prajñāṁ kurvīta.—Bṛh. Up. IV. 4. 21].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा ही "अच्छी तरह जानकर प्रज्ञा (ध्यान) करनी चाहिए",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -965,17 +1022,14 @@ To that same effect are the (following) scriptural texts:—"Having discovered (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He who, having searched out the Self, knows it' (Cḥ. Up. VIII, 7, 1); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनुविद्य विजानाति (छां.८.१२.६) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Having discovered (Him), let him know." [Anuvidya vijānāti.—Chhānd. Up. VIII. 12. 6].
 </details>
@@ -986,6 +1040,12 @@ To that same effect are the (following) scriptural texts:—"Having discovered (
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अनुविद्य विजानाति (छां.८.१२.६) 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ओम् इत्य् एवात्मानं ध्यायथ (मु.२.२.६) 
@@ -993,9 +1053,22 @@ To that same effect are the (following) scriptural texts:—"Having discovered (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Meditate on the Self as Om' (Mu. Up. II, 2, 6); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Meditate on the Self as the Om." [Om ity evātmānaṁ dhyāyatha.—Muṇḍ. Up. II. 2. 6].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आत्मा का प्रणव रूप से चिन्तन करो",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1007,16 +1080,6 @@ To that same effect are the (following) scriptural texts:—"Having discovered (
 
 ध्यायथेति - विशेष-शब्दः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Meditate on the Self as the Om." [Om ity evātmānaṁ dhyāyatha.—Muṇḍ. Up. II. 2. 6].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आत्मा का प्रणव रूप से चिन्तन करो",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1026,10 +1089,23 @@ To that same effect are the (following) scriptural texts:—"Having discovered (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Having known that,  
 he is freed from the jaws of death' (Ka. Up. I, 3, 15); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Having perceived That, one is freed from the jaws of death." [Nicāyya taṁ mṛtyumukhāt pramucyate.—Kaṭh. Up. III. 15].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उपासक उस परमात्मा को देखकर मृत्यु मुख से मुक्त होते हैं",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1048,16 +1124,6 @@ he is freed from the jaws of death' (Ka. Up. I, 3, 15);
 **निदिध्यासितव्यः** - **विजिज्ञासितव्य** इत्य् उपादानेन सनन्तत्वेपीष्यमाण-ज्ञान-परं वाक्यम् इति दर्शितम् ।  
 सनन्त-पद-द्वयस्योपादानं सामान्य-विशेष-शब्दत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Having perceived That, one is freed from the jaws of death." [Nicāyya taṁ mṛtyumukhāt pramucyate.—Kaṭh. Up. III. 15].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उपासक उस परमात्मा को देखकर मृत्यु मुख से मुक्त होते हैं",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1067,17 +1133,14 @@ he is freed from the jaws of death' (Ka. Up. I, 3, 15);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Let a man meditate on the Self only as his world' (Br̥. Up. I, 4, 15); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आत्मानमेव लोकमुपासीत (बृ.३.४.१४) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Let him worship the self alone as the object to be attained." [Ātmānam eva lokam upāsīta.—Bṛh. Up. I. 4. 15].
 </details>
@@ -1088,6 +1151,12 @@ he is freed from the jaws of death' (Ka. Up. I, 3, 15);
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आत्मानमेव लोकमुपासीत (बृ.३.४.१४) 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > आत्मा वा अरे द्रष्टव्यश् श्रोतव्यो मन्तव्यो निदिध्यासितव्यः (बृ.६.४.६) 
@@ -1095,17 +1164,14 @@ he is freed from the jaws of death' (Ka. Up. I, 3, 15);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The Self is to be seen, to be heard, to her reflected on, to be meditated on' (Br̥. Up. IV, 5, 6); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आत्मा वा अरे द्रष्टव्यश्श्रोतव्यो मन्तव्यो निदिध्यासितव्यः (बृ.६.४.६) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Verily, my dear one, the Self has to be seen, has to be heard, has to be reflected upon, has to be steadily meditated upon." [Ātmā vā are draṣṭavyaḥ śrotavyo mantavyo nididhyāsitavyaḥ.—Bṛh. Up. II. 4. 5].
 </details>
@@ -1113,6 +1179,12 @@ he is freed from the jaws of death' (Ka. Up. I, 3, 15);
 <details><summary>ललित-कृष्णः</summary>
 
 "आत्मा ही श्रोतव्य, द्रष्टव्य, मन्तव्य और निदिध्यासितव्य है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मा वा अरे द्रष्टव्यश्श्रोतव्यो मन्तव्यो निदिध्यासितव्यः (बृ.६.४.६) 
 </details>
 </details>
 
@@ -1125,10 +1197,23 @@ he is freed from the jaws of death' (Ka. Up. I, 3, 15);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'That we must search out,  
 that we must try to understand' (Cḥ. Up. VIII, 7, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He has to be sought after, He has to be specially desired and known." [So 'nveṣṭavyaḥ sa vijijñāsitavyaḥ.—Chhānd. Up. VIII. 7. 1]. To this same effect there are also other similar scriptural passages.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वही अन्वेष्टव्य और जिज्ञास्य है"— इत्यादि श्रुतिवाक्यों का भी तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1152,16 +1237,6 @@ that we must try to understand' (Cḥ. Up. VIII, 7, 1).
 
 अनुवादः किम्-अर्थः? इत्यत्राह - **ध्यानोपकारकत्वाद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He has to be sought after, He has to be specially desired and known." [So 'nveṣṭavyaḥ sa vijijñāsitavyaḥ.—Chhānd. Up. VIII. 7. 1]. To this same effect there are also other similar scriptural passages.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वही अन्वेष्टव्य और जिज्ञास्य है"— इत्यादि श्रुतिवाक्यों का भी तात्पर्य है।
-</details>
 </details>
 
 ### अर्थज्ञानानुवादः, ध्यान-विधिः
@@ -1183,9 +1258,24 @@ that we must try to understand' (Cḥ. Up. VIII, 7, 1).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (According to the principle of the oneness of purport of the different śākhās) all these texts must be viewed as agreeing in meaning with the injunction of meditation contained in the passage quoted from the Br̥. Up.; and what they enjoin is therefore meditation. In the first and second passages quoted, the words 'having known' and 'having searched out' (vijñāya; anuvidya) contain a mere reference to (not injunction of) the apprehension of the meaning of texts, such apprehension subserving meditation; while the injunction of meditation (which is the true purport of the passages) is conveyed by the clauses 'let him practise meditation' (prajñāṁ kurvīta) and 'he knows it.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+These (passages) have to import the same meaning as nididhyāsitavyaḥ, etc. (Note 18); accordingly, on account of the knowledge of the syntactical meaning of (scriptural) sentences being helpful to dhyāna (or meditation), the passages Vijñāya prajñāṁ kurvīta, Anuvidya vijānāti and others, (first) re-affirm (the need for) that (knowledge) by means of (the words) anuvidya and vijñāya, and then they enjoin dhyāna by means of prajñāṁ kurvīta and vijānāti.
+
+> **Note 18:** The meanings of the Sanskrit words used in the context here are as follows:—nididhyāsitavyaḥ = has to be steadily meditated upon; anuvidya = having discovered (Him); vijñāya = having understood (Him); vijānāti = let him know; prajñāṁ kurvīta = let him practise knowledge; śrotavyaḥ = has to be 'heard'; mantavyaḥ = has to be reflected upon.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपर्युक्त श्रुति वाक्यों में निदिध्यासन आदि सभी उपाय एक ही अर्थ के द्योतक हैं। "अनुविद्य विजानाति", "विज्ञाय प्रज्ञां कुर्वीत" इत्यादि वाक्यों से वाक्यार्थ ज्ञान की ध्यानोपकारकता ही बतलाई गई है, "प्रज्ञां कुर्वीत", "विजानाति" आदि शब्दों में ध्यान का ही विधान बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1218,18 +1308,6 @@ that we must try to understand' (Cḥ. Up. VIII, 7, 1).
 छत्राकं विड्वराहं च लशुनं ग्रामकुक्कुटम् ।  
 पलाण्डुं गृञ्जनं चैव मत्या जग्ध्वा पतेद् द्विजः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-These (passages) have to import the same meaning as nididhyāsitavyaḥ, etc. (Note 18); accordingly, on account of the knowledge of the syntactical meaning of (scriptural) sentences being helpful to dhyāna (or meditation), the passages Vijñāya prajñāṁ kurvīta, Anuvidya vijānāti and others, (first) re-affirm (the need for) that (knowledge) by means of (the words) anuvidya and vijñāya, and then they enjoin dhyāna by means of prajñāṁ kurvīta and vijānāti.
-
-> **Note 18:** The meanings of the Sanskrit words used in the context here are as follows:—nididhyāsitavyaḥ = has to be steadily meditated upon; anuvidya = having discovered (Him); vijñāya = having understood (Him); vijānāti = let him know; prajñāṁ kurvīta = let him practise knowledge; śrotavyaḥ = has to be 'heard'; mantavyaḥ = has to be reflected upon.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपर्युक्त श्रुति वाक्यों में निदिध्यासन आदि सभी उपाय एक ही अर्थ के द्योतक हैं। "अनुविद्य विजानाति", "विज्ञाय प्रज्ञां कुर्वीत" इत्यादि वाक्यों से वाक्यार्थ ज्ञान की ध्यानोपकारकता ही बतलाई गई है, "प्रज्ञां कुर्वीत", "विजानाति" आदि शब्दों में ध्यान का ही विधान बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1244,10 +1322,23 @@ These (passages) have to import the same meaning as nididhyāsitavyaḥ, etc. (N
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the clause 'the Self is to be heard' is a mere anuvāda,  
 i.e. a mere reference to what is already established by other means; for a person who has read the Veda observes that it contains instruction about matters connected with certain definite purposes, and then on his own account applies himself to methodical 'hearing,' in order definitely to ascertain these matters; 'hearing' thus is established already. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Śrotavyaḥ also gives a restatement (of the need for knowing the syntactical meaning of sentences)—because the need for śravaṇa (or 'hearing') arises of itself from the fact that a person, who has learnt the Vedas with a view to attain desirable objects, sees that the Vedas are capable of affording instruction in regard to such desirable objects, and then betakes himself, of his own accord, to the 'hearing' of the Vedas for definitely ascertaining what those objects are.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"श्रोतव्य" शब्द भी ध्यान का अनुवाद है, अधीत अक्षर राशि का अर्थावबोध ही स्वाध्याय का सही तात्पर्य है, वेदों को पढ़ा हुआ व्यक्ति शब्द के प्रयोजनीय अर्थ को जानकर उसके निर्णय के लिए स्वयं ही श्रवण के लिए प्रस्तुत होता है। इस प्रकार श्रवण भी ध्यान का ही एक प्रकार सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1269,16 +1360,6 @@ i.e. a mere reference to what is already established by other means; for a perso
 अत्र पूर्व-ग्रन्थश्चरमग्रन्थार्थे पर्यवस्यति ।  
 भवतु सामान्य-शब्दो विशेष-पर्यवसायी, अत्र तु ज्ञान-सामान्य-वाचि-शब्दः श्रोतव्य इति श्रवण-रूप-ज्ञान-विशेषे पर्यवस्यत्वित्यत्राह ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Śrotavyaḥ also gives a restatement (of the need for knowing the syntactical meaning of sentences)—because the need for śravaṇa (or 'hearing') arises of itself from the fact that a person, who has learnt the Vedas with a view to attain desirable objects, sees that the Vedas are capable of affording instruction in regard to such desirable objects, and then betakes himself, of his own accord, to the 'hearing' of the Vedas for definitely ascertaining what those objects are.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"श्रोतव्य" शब्द भी ध्यान का अनुवाद है, अधीत अक्षर राशि का अर्थावबोध ही स्वाध्याय का सही तात्पर्य है, वेदों को पढ़ा हुआ व्यक्ति शब्द के प्रयोजनीय अर्थ को जानकर उसके निर्णय के लिए स्वयं ही श्रवण के लिए प्रस्तुत होता है। इस प्रकार श्रवण भी ध्यान का ही एक प्रकार सिद्ध होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1289,9 +1370,22 @@ i.e. a mere reference to what is already established by other means; for a perso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the clause 'the Self is to be reflected upon' is a mere anuvāda of reflection which is known as a means of confirming what one has 'heard.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Mantavyaḥ also means (such) a restatement, because manana (or reflection) serves the purpose of fixing in the mind what has (already) been 'heard.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रवण को स्थिर करना ही मनन का प्रयोजन है, "मनन" श्रवण अपेक्षित उपाय है, इसलिए "मन्तव्य" को भी ध्यान का ही अनुवाद मानना चाहिए,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1339,16 +1433,6 @@ In the same way the clause 'the Self is to be reflected upon' is a mere anuvāda
 
 यद् वा, प्रज्ञां कुर्वीतेत्यादि-सामान्य-शब्दोक्तं वेदनम् असकृद् आवृत्ति-रूपम् उपासनम् इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Mantavyaḥ also means (such) a restatement, because manana (or reflection) serves the purpose of fixing in the mind what has (already) been 'heard.'
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रवण को स्थिर करना ही मनन का प्रयोजन है, "मनन" श्रवण अपेक्षित उपाय है, इसलिए "मन्तव्य" को भी ध्यान का ही अनुवाद मानना चाहिए,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1358,17 +1442,14 @@ Mantavyaḥ also means (such) a restatement, because manana (or reflection) serv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is therefore meditation only which all those texts enjoin. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्माद्ध्यानमेव विधीयते । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, it is dhyāna (or meditation) alone that is enjoined (here).
 </details>
@@ -1376,6 +1457,12 @@ Therefore, it is dhyāna (or meditation) alone that is enjoined (here).
 <details><summary>ललित-कृष्णः</summary>
 
 इससे भी ध्यान का ही विधान किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद्ध्यानमेव विधीयते । 
 </details>
 </details>
 
@@ -1390,11 +1477,24 @@ Therefore, it is dhyāna (or meditation) alone that is enjoined (here).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In agreement with this a later Sūtra also says, 
 
 > 'Repetition more than once, on account of instruction' (Ve. Sū. IV, I, I). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Says (the Sūtra-kāra) also—"Frequent repetition (is to be practised), as it is so taught." [Ved. Sūt. IV. 1. 1].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आवृत्तिरसकृदुपदेशात्" सूत्र में सूत्रकार भी उक्त तथ्य का प्रतिपादन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1405,16 +1505,6 @@ In agreement with this a later Sūtra also says,
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 उक्तार्थस्य सौत्रताम् आह - **वक्ष्यति** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Says (the Sūtra-kāra) also—"Frequent repetition (is to be practised), as it is so taught." [Ved. Sūt. IV. 1. 1].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आवृत्तिरसकृदुपदेशात्" सूत्र में सूत्रकार भी उक्त तथ्य का प्रतिपादन करते हैं।
 </details>
 </details>
 
@@ -1430,10 +1520,23 @@ Says (the Sūtra-kāra) also—"Frequent repetition (is to be practised), as it 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the knowledge intended to be enjoined as the means of final release is of the nature of meditation,  
 we conclude from the circumstance that the terms 'knowing' and'meditating' are seen to be used in place of each other in the earlier and later parts of Vedic texts. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, this vedana (or knowledge), which it is desired to enjoin as a means of obtaining final release, has to be understood in the sense of upāsanā (or worship). For knowledge (vidi) and worship (upāsti) are seen to be used, the one for the other, in the beginning and the conclusion of Vedāntic passages such as the following:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मोक्ष के उपाय के रूप में वेदन और उपासना शब्द का श्रुति वाक्यों में आगे पीछे उलट पलट कर विधान वर्णन किया गया है। जैसे—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1464,16 +1567,6 @@ we conclude from the circumstance that the terms 'knowing' and'meditating' are s
 
 स्थल-त्रयमुदाहरति - **मन** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, this vedana (or knowledge), which it is desired to enjoin as a means of obtaining final release, has to be understood in the sense of upāsanā (or worship). For knowledge (vidi) and worship (upāsti) are seen to be used, the one for the other, in the beginning and the conclusion of Vedāntic passages such as the following:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मोक्ष के उपाय के रूप में वेदन और उपासना शब्द का श्रुति वाक्यों में आगे पीछे उलट पलट कर विधान वर्णन किया गया है। जैसे—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1485,11 +1578,24 @@ Therefore, this vedana (or knowledge), which it is desired to enjoin as a means 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Compare the following passages: 
 
 > 'Let a man meditate on mind as Brahman,' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Let him worship (upāsīta) the mind as the Brahman." [Chhānd. Up. III. 18. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मन की ब्रह्म रूप से उपासना करनी चाहिए",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1510,16 +1616,6 @@ Compare the following passages:
 अनुपूर्वः शासिर् विविच्य ज्ञापनार्थः, विविच्य ज्ञापयेत्यर्थः ।  
 "व्यवहिताश्चे"ति सूत्रेण छन्दस्य्-उपसर्गाणां व्यवहितप्रयोगः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Let him worship (upāsīta) the mind as the Brahman." [Chhānd. Up. III. 18. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मन की ब्रह्म रूप से उपासना करनी चाहिए",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1530,12 +1626,25 @@ Compare the following passages:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 
 
 > 'he who knows this shines and warms through his celebrity, fame, and glory of countenance'  
 (Cḥ. Up. III, 18, 1; 6). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+".......He, who knows (veda) thus, shines and warms up through fame, greatness and spiritual glory." [Chhānd. Up. III. 18. 6].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो उसे इस प्रकार जानता है वह कीर्ति (पराक्रम जन्य प्रतिष्ठा), यश (दान जन्य प्रतिष्ठा) और ब्रह्मतेज से उद्दीप्त होकर सबको अभिभूत करता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1587,16 +1696,6 @@ and
 इतरथा शृङ्खलितोक्ति-प्रकरणानौचित्यात्;  
 पश्चाद् अपि ध्यानं च तैल-धारावदविच्छिन्न-स्मृति-सन्तान-रूपम् इति पूर्व-प्रकृत-ध्यान-शब्देन निर्देशात् पूर्व-ग्रन्थे ध्यानस्योपासन-रूपत्वं विवक्षितं चेत् पश्चाद् उपासनम् अविच्छिन्न-स्मृति-सन्तान-रूपमित्य् उपासन-शब्देनोच्येत ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-".......He, who knows (veda) thus, shines and warms up through fame, greatness and spiritual glory." [Chhānd. Up. III. 18. 6].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो उसे इस प्रकार जानता है वह कीर्ति (पराक्रम जन्य प्रतिष्ठा), यश (दान जन्य प्रतिष्ठा) और ब्रह्मतेज से उद्दीप्त होकर सबको अभिभूत करता है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1608,18 +1707,15 @@ and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And 'He does not know him, for he is not complete,'  
 and 'Let men meditate on him as the Self (Br̥. Up. I, 4, 7). 
 </details>
 
-<details><summary>मूलम्</summary>
-
-न स वेद अकृत्स्नो ह्येषः आत्मेत्येवोपासीत, (बृ.३.४.७) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "As, indeed, he is not all this, he does not know (veda).......Let him worship (upāsīta) Him as the self itself." [Bṛh. Up. I. 4. 7].
 </details>
@@ -1627,6 +1723,12 @@ and 'Let men meditate on him as the Self (Br̥. Up. I, 4, 7).
 <details><summary>ललित-कृष्णः</summary>
 
 "वे पूर्ण आत्मा को नहीं जानते, ये सब तो उसके अंशमात्र हैं", "आत्मा इन अंशों में व्याप्त है, ऐसा मानकर ही उपासना करनी चाहिए",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न स वेद अकृत्स्नो ह्येषः आत्मेत्येवोपासीत, (बृ.३.४.७) 
 </details>
 </details>
 
@@ -1641,6 +1743,8 @@ and 'Let men meditate on him as the Self (Br̥. Up. I, 4, 7).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And 
@@ -1648,12 +1752,7 @@ And
 > 'He who knows what he knows,' 
 </details>
 
-<details><summary>मूलम्</summary>
-
-यस्तद्वेद यत्स वेद स मयैतदुक्तः (छा.४.१.४) इत्यत्र 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And—"He who is the knower of that Brahman (yastad veda), and that (Brahman) whom he knows (yat sa veda)—both these have been explained to you by me." [Chhānd. Up. IV. 1. 4];
 </details>
@@ -1661,6 +1760,12 @@ And—"He who is the knower of that Brahman (yastad veda), and that (Brahman) wh
 <details><summary>ललित-कृष्णः</summary>
 
 "जो उसे जानता है वही वास्तविक ज्ञाता है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यस्तद्वेद यत्स वेद स मयैतदुक्तः (छा.४.१.४) इत्यत्र 
 </details>
 </details>
 
@@ -1674,6 +1779,8 @@ And—"He who is the knower of that Brahman (yastad veda), and that (Brahman) wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 
@@ -1681,12 +1788,7 @@ and
 > 'Teach me the deity on which you meditate' (Cḥ. Up. IV, 1,6; 2, 2).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनुम एतां भगवो देवतां शाधि यां देवतामुपास्से (छां.४.२.२) इति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 ".......Reverend sir, that deity which you worship (upāsse), commend that deity unto me." [Chhānd. Up. IV. 2. 2].
 </details>
@@ -1694,6 +1796,12 @@ and
 <details><summary>ललित-कृष्णः</summary>
 
 "भगवन्! आप जिस देवता की उपासना करते हैं मुझे उन्हीं का उपदेश दें।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनुम एतां भगवो देवतां शाधि यां देवतामुपास्से (छां.४.२.२) इति॥
 </details>
 </details>
 
@@ -1710,9 +1818,22 @@ and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Meditation' means steady remembrance, i.e. a continuity of steady remembrance, uninterrupted like the flow of oil; in agreement with the scriptural passage which declares steady remembrance to be the means of release, 'on the attainment of remembrance all the ties are loosened' (Cḥ. Up. VII, 26, 2). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, dhyāna (or meditation) is of the form of a succession of memories (or remembrances), which is unbroken like a stream of oil. For, firm memory is declared to be a means of final release in this passage, viz., "The memory becomes firm; when such memory is obtained, there is the loosening of all knots." [Chhānd. Up. VII. 26. 2].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तैल धारा की तरह अखण्ड प्रवाहमयी स्मृति परम्परा ही ध्यान है। "स्मृति के आश्रय से हृदयस्थ समस्त ग्रन्थियाँ भंग हो जाती हैं।" इस वाक्य में ध्रुवा स्मृति को मोक्ष का उपाय बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1752,16 +1873,6 @@ and
 
 अत्रापि तद् उपायत्व-प्रत्यभिज्ञानात्तस्यैवाविच्छिन्न-सन्तति-रूपत्वं विवक्षितम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, dhyāna (or meditation) is of the form of a succession of memories (or remembrances), which is unbroken like a stream of oil. For, firm memory is declared to be a means of final release in this passage, viz., "The memory becomes firm; when such memory is obtained, there is the loosening of all knots." [Chhānd. Up. VII. 26. 2].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तैल धारा की तरह अखण्ड प्रवाहमयी स्मृति परम्परा ही ध्यान है। "स्मृति के आश्रय से हृदयस्थ समस्त ग्रन्थियाँ भंग हो जाती हैं।" इस वाक्य में ध्रुवा स्मृति को मोक्ष का उपाय बतलाया गया है।
-</details>
 </details>
 
 #### दर्शन-रूपता
@@ -1780,9 +1891,22 @@ Further, dhyāna (or meditation) is of the form of a succession of memories (or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such remembrance is of the same character (form) as seeing (intuition); for the passage quoted has the same purport as the following one, 'The fetter of the heart is broken, all doubts are solved, and all the works of that man perish when he has been seen who is high and low' (Mu. Up. II, 2, 8). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And such memory is of the same form as direct perception, because it (viz., the above passage) has to agree in meaning with—"When He who is the highest and lowest is seen, the knot of the heart is broken, doubts are all shattered, and his actions (or karma) perish." [Muṇḍ. Up. II. 2. 8].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह स्मृति आत्मदर्शन के समान रूप वाली है, "उस परावर सर्वोत्तम पुरुष का दर्शन करके हृदयस्थ ग्रन्थियों का मोचन, संशयों का उच्छेद तथा कर्मों का क्षय हो जाता है" इस वाक्य से स्मृति और दर्शन की एकार्थता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1814,16 +1938,6 @@ Such remembrance is of the same character (form) as seeing (intuition); for the 
 
 अविद्या-सञ्चित-कर्म-कृत-प्रकृति-सम्बन्ध-निवृत्ति-दर्शन-समानाकारोपासनेनेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And such memory is of the same form as direct perception, because it (viz., the above passage) has to agree in meaning with—"When He who is the highest and lowest is seen, the knot of the heart is broken, doubts are all shattered, and his actions (or karma) perish." [Muṇḍ. Up. II. 2. 8].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह स्मृति आत्मदर्शन के समान रूप वाली है, "उस परावर सर्वोत्तम पुरुष का दर्शन करके हृदयस्थ ग्रन्थियों का मोचन, संशयों का उच्छेद तथा कर्मों का क्षय हो जाता है" इस वाक्य से स्मृति और दर्शन की एकार्थता सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1837,9 +1951,22 @@ And such memory is of the same form as direct perception, because it (viz., the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this being so, we conclude that the passage 'the Self is to be seen' teaches that 'Meditation' has the character of 'seeing' or 'intuition.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This being the case, it is decided by means of this passage—viz., "The Self, my dear one, has to be seen, etc.," [Bṛh. Up. II. 4. 5]—that steady meditation (nididhyāsana) has the same character as direct perception.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "आत्मा वा अरे" इत्यादि वाक्य से निदिध्यासन की दर्शन रूपता दिखलायी गयी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1935,16 +2062,6 @@ And this being so, we conclude that the passage 'the Self is to be seen' teaches
 किञ्च नाना-विद्यानां विकल्पस्य वक्ष्यमाणत्वात्, गुरु-पक्ष-विषय-शास्त्र-वैयर्थ्य-प्रसङ्गेन गुरु-लघु-यत्न-विकल्पायोगाद् वस्तु-सामर्थ्यस्य प्रकरणाद् बलीयस्तया च ध्रुवानुस्मृति-रूपत्वं,  
 दर्शन-रूपत्वं, वक्ष्यमाण-भक्ति-रूपत्वं, च सर्व-विद्या-साधारणाकारा भवितुम् अर्हन्ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This being the case, it is decided by means of this passage—viz., "The Self, my dear one, has to be seen, etc.," [Bṛh. Up. II. 4. 5]—that steady meditation (nididhyāsana) has the same character as direct perception.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "आत्मा वा अरे" इत्यादि वाक्य से निदिध्यासन की दर्शन रूपता दिखलायी गयी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1954,9 +2071,22 @@ This being the case, it is decided by means of this passage—viz., "The Self, m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that remembrance has the character of 'seeing' is due to the element of imagination (representation) which prevails in it. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, memory has the character of direct perception, because it is (simply) an intensification (of the process) of mental conception.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्मृति भावना के प्रकर्ष से इसकी दर्शन रूपता होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1987,16 +2117,6 @@ And that remembrance has the character of 'seeing' is due to the element of imag
 
 तत्राज्य-साक्षात्कार-हेतु-भूत-व्यापार-विषयो विधिर् इति चेन्न - इहापि विशदतरत्वावहस्मृति-संतति-विषयमनो-व्यापार-विधिर् इत्य् उपपन्नम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, memory has the character of direct perception, because it is (simply) an intensification (of the process) of mental conception.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्मृति भावना के प्रकर्ष से इसकी दर्शन रूपता होती है।
-</details>
 </details>
 
 #### वाक्यकारोक्तिः
@@ -2012,9 +2132,24 @@ Moreover, memory has the character of direct perception, because it is (simply) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this has been set forth at length by the Vākyakāra. 'Knowledge (vedana) means meditation (upāsana), scripture using the word in that sense';  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+All this has been well explained by the Vākyakāra. (Note 19) He says:—"Vedana (or knowledge) is upāsanā (or worship), since it is so mentioned in the scriptures as to refer to that."
+
+> **Note 19:** The Vākyakāra who is frequently quoted by Rāmānuja in his Śrī-Bhāṣya & Vedārtha-saṅgraha is known as Taṅka.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाक्यकार ने इस सबका विस्तृत विवेचन इस प्रकार किया है— "वेदन ही उपासना है ऐसा श्रुति से ही ज्ञात होता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2043,18 +2178,6 @@ All this has been set forth at length by the Vākyakāra. 'Knowledge (vedana) me
 
 प्रपञ्चं न वेदनम् उपासनं स्याद् इत्यादि-वाक्य-चतुष्टयेन वाक्यम् एकैकं व्याचष्टे - सर्वासूपनिषत्स्विति - न कैवलं छान्दोग्यं इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All this has been well explained by the Vākyakāra. (Note 19) He says:—"Vedana (or knowledge) is upāsanā (or worship), since it is so mentioned in the scriptures as to refer to that."
-
-> **Note 19:** The Vākyakāra who is frequently quoted by Rāmānuja in his Śrī-Bhāṣya & Vedārtha-saṅgraha is known as Taṅka.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाक्यकार ने इस सबका विस्तृत विवेचन इस प्रकार किया है— "वेदन ही उपासना है ऐसा श्रुति से ही ज्ञात होता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2065,9 +2188,22 @@ All this has been well explained by the Vākyakāra. (Note 19) He says:—"Vedan
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. in all Upanishads that knowledge which is enjoined as the means of final release is Meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has thereby been explained that the vedana (or knowledge) which is enjoined in all the Upaniṣads, as the means of attaining final release, is (the same as) upāsanā (or worship).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी उपनिषदों में मोक्ष के उपाय रूप से विहित "वेदन" को ही "उपासना" रूप बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2087,16 +2223,6 @@ i.e. in all Upanishads that knowledge which is enjoined as the means of final re
 
 अस्यार्थस्य पूर्व-पक्ष-सिद्धान्त-रूपेण स्फुटी-करणार्थं सकृत् प्रत्ययं कुर्याद् इति वाक्य-श्रवणेन वेदनम् उपासनं स्याद् इति वाक्यस्य पूर्वपक्ष-परत्वशङ्का-व्यावृत्त्य्-अर्थं च सकृद् इत्यादिकं व्याचष्टे - **सकृद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has thereby been explained that the vedana (or knowledge) which is enjoined in all the Upaniṣads, as the means of attaining final release, is (the same as) upāsanā (or worship).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी उपनिषदों में मोक्ष के उपाय रूप से विहित "वेदन" को ही "उपासना" रूप बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2109,11 +2235,26 @@ It has thereby been explained that the vedana (or knowledge) which is enjoined i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vākyakāra then propounds a pūrvapaksha (primā facie view), 
 
 > 'Once he is to make the meditation, the matter enjoined by scripture being accomplished thereby, as in the case of the prayājas and the like'; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After stating the position of an opponent to the effect that religious contemplation has to be gone through only once, for, by so doing, the intention of the scripture is fully carried out, as in the case of prayāja (Note 20) and other such sacrificial offerings,
+
+> **Note 20:** Prayājas are the fore-offerings, as opposed to Anuyājas or the after-offerings. These prayāja offerings and others like them cannot be offered more than once in any one particular sacrifice. Vide Pūr. Mīm. XI. 1. 29 to 37.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्रयाजादि याग की तरह ज्ञानानुशीलन भी एक बार करना चाहिए" इस वाक्य को पूर्वपक्ष के रूप में उद्धृत करके
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2127,18 +2268,6 @@ The Vākyakāra then propounds a pūrvapaksha (primā facie view),
 सिद्धम् - सिद्धान्तः ।  
 द्वित्रावृत्ति-मात्र-व्युदासाय असकृत् - शब्दः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After stating the position of an opponent to the effect that religious contemplation has to be gone through only once, for, by so doing, the intention of the scripture is fully carried out, as in the case of prayāja (Note 20) and other such sacrificial offerings,
-
-> **Note 20:** Prayājas are the fore-offerings, as opposed to Anuyājas or the after-offerings. These prayāja offerings and others like them cannot be offered more than once in any one particular sacrifice. Vide Pūr. Mīm. XI. 1. 29 to 37.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्रयाजादि याग की तरह ज्ञानानुशीलन भी एक बार करना चाहिए" इस वाक्य को पूर्वपक्ष के रूप में उद्धृत करके
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2151,9 +2280,22 @@ After stating the position of an opponent to the effect that religious contempla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and then sums up against this in the words 'but (meditation) is established on account of the term meditation'; that means – knowledge repeated more than once (i.e. meditation) is determined to be the means of Release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+it is finally determined by him (i.e., the Vākyakāra), in the passage "From the word upāsanā, it is conclusively established (that vedana or knowledge means upāsanā or worship)"—that vedana frequently repeated is the means of final release.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सिद्धं तूपसनशब्दात्" इस सूत्र से "वेदन" की प्रवाहमयी आवृत्ति का मोक्ष साधन के रूप में निर्णय किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2173,16 +2315,6 @@ and then sums up against this in the words 'but (meditation) is established on a
 
 **उपासन-शब्दादित्येतद्व्याचष्टे** - **वेदनम् असकृद्-आवृत्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-it is finally determined by him (i.e., the Vākyakāra), in the passage "From the word upāsanā, it is conclusively established (that vedana or knowledge means upāsanā or worship)"—that vedana frequently repeated is the means of final release.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सिद्धं तूपसनशब्दात्" इस सूत्र से "वेदन" की प्रवाहमयी आवृत्ति का मोक्ष साधन के रूप में निर्णय किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2195,11 +2327,24 @@ it is finally determined by him (i.e., the Vākyakāra), in the passage "From th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vākyakāra then goes on 'Meditation is steady remembrance, on the ground of observation and statement.' 
 
 That means – this knowledge, of the form of meditation, and repeated more than once, is of the nature of steady remembrance.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage "Upāsanā (or worship) is the same as firm memory, as it is seen so to be, and as it is so declared in the scriptures"—it is explained by him that that very same vedana (or knowledge), which is of the form of upāsanā (or worship), has the character of firm memory.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "उपासनं स्याद्ध्रुवानुस्मृतिर्दर्शनान्निर्वचनाच्च" इस सूत्र से उस उपासना रूप वेदन की प्रवाहमयी आवृत्ति को ध्रुवा स्मृति बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2236,16 +2381,6 @@ That means – this knowledge, of the form of meditation, and repeated more than
 
 **सेयम्** - असकृदावृत्ति-रूपा, ध्रुवानुस्मृति-रूपा चेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage "Upāsanā (or worship) is the same as firm memory, as it is seen so to be, and as it is so declared in the scriptures"—it is explained by him that that very same vedana (or knowledge), which is of the form of upāsanā (or worship), has the character of firm memory.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "उपासनं स्याद्ध्रुवानुस्मृतिर्दर्शनान्निर्वचनाच्च" इस सूत्र से उस उपासना रूप वेदन की प्रवाहमयी आवृत्ति को ध्रुवा स्मृति बतलाया गया है।
-</details>
 </details>
 
 #### प्रत्यक्षापत्तिः
@@ -2257,9 +2392,22 @@ In the passage "Upāsanā (or worship) is the same as firm memory, as it is seen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such remembrance has been declared to be of the character of 'seeing,' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Such memory is declared to be the same as seeing;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त स्मृति की दर्शन रूपता का प्रतिपादन किया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2274,16 +2422,6 @@ Such remembrance has been declared to be of the character of 'seeing,'
 वाक्यकारेणैव तुल्य-न्यायतया ऽर्थादुक्तम् इति वार्थः ।  
 सेयम् - असकृदावृत्ता ध्रुवा च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Such memory is declared to be the same as seeing;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त स्मृति की दर्शन रूपता का प्रतिपादन किया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2293,9 +2431,22 @@ Such memory is declared to be the same as seeing;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this character of seeing consists in its possessing the character of immediate presentation (pratyakshatā). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and (for it) to possess the nature of seeing is the same as to have the character of direct perception.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दर्शन रूपता को ही साक्षात्कार कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2328,16 +2479,6 @@ and this character of seeing consists in its possessing the character of immedia
 
 अनेन श्रवणादीनां मुक्त्य्-उपायत्व-निषेधान्नोपासनस्य मोक्षोपायत्वम् इति शङ्काव्युदासश् च भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and (for it) to possess the nature of seeing is the same as to have the character of direct perception.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दर्शन रूपता को ही साक्षात्कार कहते हैं।
-</details>
 </details>
 
 ### श्रवणादि-साधनत्व-निराकृतिः
@@ -2349,9 +2490,22 @@ and (for it) to possess the nature of seeing is the same as to have the characte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With reference to remembrance, which thus acquires the character of immediate presentation and is the means of final release, scripture makes a further determination, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Scripture thus specifies the memory which has been proved to possess the character of direct perception, and to be the means of final release:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी साक्षात्कार रूपता को प्राप्त मोक्ष की साधन रूपा स्मृति का विश्लेषण श्रुति में इस प्रकार करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2374,16 +2528,6 @@ With reference to remembrance, which thus acquires the character of immediate pr
 
 अपवर्ग-साधन-भूताम् इति - प्रतीकोपासन-व्यवच्छेदः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Scripture thus specifies the memory which has been proved to possess the character of direct perception, and to be the means of final release:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी साक्षात्कार रूपता को प्राप्त मोक्ष की साधन रूपा स्मृति का विश्लेषण श्रुति में इस प्रकार करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2399,9 +2543,22 @@ Scripture thus specifies the memory which has been proved to possess the charact
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 viz. in the passage Ka. Up. I, 2, 23, 'That Self cannot be gained by the study of the Veda ("reflection"), nor by thought ("meditation"), nor by much hearing. Whom the Self chooses, by him it may be gained; to him the Self reveals its being.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"This Self is not reached either by reflection (pravacana which means manana), or by steady meditation (medhā or nididhyāsana), or by largely 'hearing' the scriptures. Whomsoever He chooses, by him alone is He reached. To him, this Self reveals His own form." [Muṇḍ. Up. III. 2. 3].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इस आत्मा को प्रवचन, मेधा या अधिक शास्त्र ज्ञान से नहीं प्राप्त कर सकते, यह आत्मा ही जिसको वरण करता है, उसे ही वह प्राप्त होता है, उसके समक्ष अपना रूप प्रकट कर देता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2425,16 +2582,6 @@ viz. in the passage Ka. Up. I, 2, 23, 'That Self cannot be gained by the study o
 यथा "न पृथिव्यामग्निश् चेतव्य" इत्य् अत्र हिरण्योपधान-रहित-पृथिव्यां चयनं निषिध्यते,  
 न तु पृथिवी-मात्रे तद्वद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"This Self is not reached either by reflection (pravacana which means manana), or by steady meditation (medhā or nididhyāsana), or by largely 'hearing' the scriptures. Whomsoever He chooses, by him alone is He reached. To him, this Self reveals His own form." [Muṇḍ. Up. III. 2. 3].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इस आत्मा को प्रवचन, मेधा या अधिक शास्त्र ज्ञान से नहीं प्राप्त कर सकते, यह आत्मा ही जिसको वरण करता है, उसे ही वह प्राप्त होता है, उसके समक्ष अपना रूप प्रकट कर देता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2450,9 +2597,22 @@ viz. in the passage Ka. Up. I, 2, 23, 'That Self cannot be gained by the study o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This text says at first that mere hearing, reflection, and meditation do not suffice to gain the Self, and then declares, 'Whom the Self chooses, by him it may be gained.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of this passage it is (first) stated that mere 'hearing', reflection and steady meditation form no means for the attainment of the Self, and then it is declared that whomsoever this Self chooses, by him alone is He reached.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस वाक्य से केवल श्रवण मनन निदिध्यासन को आत्मप्राप्ति में असमर्थ बतला कर "वही जिसे वरण करता है उसके समक्ष प्रकट होता है" ऐसी साक्षात्कार रूपा स्मृति का वर्णन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2472,16 +2632,6 @@ This text says at first that mere hearing, reflection, and meditation do not suf
 
 विवक्षितं विशेषं वाक्य-तात्पर्य-निरूपणेन दर्शयिष्यन्वाक्यस्यार्थान्वयं दर्शयति, यम् एवैष आत्मा वृणते तेनैव लभ्य इत्य् उक्तम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of this passage it is (first) stated that mere 'hearing', reflection and steady meditation form no means for the attainment of the Self, and then it is declared that whomsoever this Self chooses, by him alone is He reached.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस वाक्य से केवल श्रवण मनन निदिध्यासन को आत्मप्राप्ति में असमर्थ बतला कर "वही जिसे वरण करता है उसके समक्ष प्रकट होता है" ऐसी साक्षात्कार रूपा स्मृति का वर्णन किया गया है।
-</details>
 </details>
 
 ### युक्तानां वरणीयता
@@ -2493,9 +2643,22 @@ By means of this passage it is (first) stated that mere 'hearing', reflection an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now a 'chosen' one means a most beloved person; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For, it is indeed the dearest one that becomes worthy to be chosen.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रियतम व्यक्ति ही वरणीय होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2514,16 +2677,6 @@ Now a 'chosen' one means a most beloved person;
 
 प्रीति-विषय-मात्रस्य न वरणीयत्वं, किन्तु स्वयम् उपस्थितस्य स्वीकार एव, अतस् तद् व्यावृत्त्य्-अर्थं प्रियमत इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For, it is indeed the dearest one that becomes worthy to be chosen.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रियतम व्यक्ति ही वरणीय होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2534,9 +2687,22 @@ For, it is indeed the dearest one that becomes worthy to be chosen.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the relation being that he by whom that Self is held most dear is most dear to the Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To whomsoever He is surpassingly dear, he alone is the dearest to Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिस व्यक्ति के ये प्रभु अत्यन्त प्रिय होते हैं वही उनका प्रियतम होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2560,16 +2726,6 @@ the relation being that he by whom that Self is held most dear is most dear to t
 यद् वा स्वतः प्रियत्वं वरणीयत्वं च स्वस्मिन् प्रीतिमत एव, पुण्यक्षेत्रादिषु भगवतः प्रीतिः स्वस्मिन् प्रीतिमत् पुरुष-वरणार्था,  
 पत्र-पुष्प-फलादिषु तत्-सम्बन्ध-निबन्धना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To whomsoever He is surpassingly dear, he alone is the dearest to Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिस व्यक्ति के ये प्रभु अत्यन्त प्रिय होते हैं वही उनका प्रियतम होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2582,9 +2738,22 @@ To whomsoever He is surpassingly dear, he alone is the dearest to Him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the Lord (bhagavān) himself endeavours that this most beloved person should gain the Self, he himself declares in the following words, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is stated by the Lord Himself, in the following manner, that the Lord Himself, of His own accord, so acts as to cause His dearest one to attain Himself:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिस प्रकार यह प्रियतम उन्हें प्राप्त होता है वैसा प्रयास भगवान् स्वयं ही करते हैं। ऐसा भगवान् का ही कथन है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2617,16 +2786,6 @@ That the Lord (bhagavān) himself endeavours that this most beloved person shoul
 सतत-युक्तानांसतत-योगं काङ्क्षमाणानाम "आशंसायां भूतवच्चे"ति कर्तरिक्तः, प्रीति-पूर्वकं ददामीत्यन्वयः ।  
 अनेन परस्पर-विषय-प्रीतिर् उपास्योपासकयोर् दर्शिता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is stated by the Lord Himself, in the following manner, that the Lord Himself, of His own accord, so acts as to cause His dearest one to attain Himself:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिस प्रकार यह प्रियतम उन्हें प्राप्त होता है वैसा प्रयास भगवान् स्वयं ही करते हैं। ऐसा भगवान् का ही कथन है—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2642,9 +2801,22 @@ It is stated by the Lord Himself, in the following manner, that the Lord Himself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'To those who are constantly devoted and worship with love I give that knowledge by which they reach me' (Bha. Gī. X, 10), 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"To those who are desirous of an eternal union with Me, and, accordingly, worship Me, I give with love that faculty of understanding by which they come unto Me." [B.G. X. 10];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्रीतिपूर्वक निरन्तर भजन करने वालों को मैं ऐसी बुद्धि प्रदान करता हूँ जिससे वे मुझे प्राप्त कर सकें।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2656,16 +2828,6 @@ It is stated by the Lord Himself, in the following manner, that the Lord Himself
 > (भ.गी.१०.१०) 
 
 इति,  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"To those who are desirous of an eternal union with Me, and, accordingly, worship Me, I give with love that faculty of understanding by which they come unto Me." [B.G. X. 10];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्रीतिपूर्वक निरन्तर भजन करने वालों को मैं ऐसी बुद्धि प्रदान करता हूँ जिससे वे मुझे प्राप्त कर सकें।"
 </details>
 </details>
 
@@ -2680,9 +2842,22 @@ It is stated by the Lord Himself, in the following manner, that the Lord Himself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'To him who has knowledge I am dear above all things, and he is dear to me' (VII, 17). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He has also said: "Indeed, I am inexpressibly dear to him who has knowledge of Me, and he is dear to Me." [B.G. VII. 17].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ज्ञानी भक्तों का मैं अत्यन्त प्रिय हूँ और वे मेरे प्रियतम हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2723,16 +2898,6 @@ and 'To him who has knowledge I am dear above all things, and he is dear to me' 
 
 साक्षात्कार-रूपा स्मृति रित्य्-अनेन पूर्वोक्ताकार-विशिष्टाया एव विशेषान्तरम् इति दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He has also said: "Indeed, I am inexpressibly dear to him who has knowledge of Me, and he is dear to Me." [B.G. VII. 17].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ज्ञानी भक्तों का मैं अत्यन्त प्रिय हूँ और वे मेरे प्रियतम हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2750,9 +2915,22 @@ He has also said: "Indeed, I am inexpressibly dear to him who has knowledge of M
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence, he who possesses remembrance, marked by the character of immediate presentation (sākshātkāra), and which itself is dear above all things since the object remembered is such; he, we say, is chosen by the highest Self, and by him the highest Self is gained. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence what is said is this:—He alone, to whom this memory of the form of direct perception is of itself inexpressibly dear, by reason of the inexpressible dearness of the object of that memory—(he alone) is fit to be chosen by the Highest Self; and so, by him alone is the Highest Self attainable.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अत्यन्त प्रिय प्रभु ही स्वयं स्मृतिमार्ग में प्रकट होकर साक्षात्कार के अनुरूप अपनी प्रिय स्मृति प्रदान करते हैं, जिससे उपासक परमात्मा का वरणीय होता है, उसी से वह परमात्मा को प्राप्त होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2781,16 +2959,6 @@ Hence, he who possesses remembrance, marked by the character of immediate presen
 
 एवं-रूपासाक्षात्कारत्व-प्रीति-रूपत्व-पर्यन्ता ध्रुवानुस्मृतिर् एव भक्ति-शब्द-वाच्येत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence what is said is this:—He alone, to whom this memory of the form of direct perception is of itself inexpressibly dear, by reason of the inexpressible dearness of the object of that memory—(he alone) is fit to be chosen by the Highest Self; and so, by him alone is the Highest Self attainable.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अत्यन्त प्रिय प्रभु ही स्वयं स्मृतिमार्ग में प्रकट होकर साक्षात्कार के अनुरूप अपनी प्रिय स्मृति प्रदान करते हैं, जिससे उपासक परमात्मा का वरणीय होता है, उसी से वह परमात्मा को प्राप्त होता है।
-</details>
 </details>
 
 ### ध्यानम् भक्तिः
@@ -2804,9 +2972,22 @@ Hence what is said is this:—He alone, to whom this memory of the form of direc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Steady remembrance of this kind is designated by the word 'devotion' (bhakti); for this term has the same meaning as upāsanā (meditation). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Firm memory of this same character is denoted by the word bhakti (devotion)—because the word bhakti is synonymous with upāsanā (worship).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार की ध्रुवानुस्मृति ही भक्ति शब्द से कही गयी है, उपासना शब्द भक्ति शब्द का पर्यायवाची है, इससे भी उक्त बात की पुष्टि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2839,16 +3020,6 @@ Steady remembrance of this kind is designated by the word 'devotion' (bhakti); f
 न हि वचन-विरोधे न्यायः प्रभवति, वचन-विरोधाभावाद् उपासनेषु तस्य प्रवृत्तिः, वेदान्तेषूपासन-पराणां वाक्यानाम् ऐकार्थ्यसिध्द्य्-अर्थं भक्ति-दशापन्नस्योपासनस्यैवापवर्गोपाय-वेदनत्वम् उक्तम्,  
 स्मृति-वचन-प्रदर्शनं च श्रुत्य्-अर्थ-वैशद्याय कृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Firm memory of this same character is denoted by the word bhakti (devotion)—because the word bhakti is synonymous with upāsanā (worship).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार की ध्रुवानुस्मृति ही भक्ति शब्द से कही गयी है, उपासना शब्द भक्ति शब्द का पर्यायवाची है, इससे भी उक्त बात की पुष्टि होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2858,9 +3029,24 @@ Firm memory of this same character is denoted by the word bhakti (devotion)—be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason scripture and smr̥ti agree in making the following declarations, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) as follows:
+
+> **Note 21:** The Śrutis and the Smṛtis together form the scripture of the Hindus. Śruti means Vedic revelation; and Smṛti ordinarily means the metrical law-books. But here, in this work, Smṛti is so used as to signify all except the Vedic portion of Hindu Scripture, and the Bhagavad Gītā also is referred to under the name of a Smṛti.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति-स्मृतियों से भी ऐसा ही ज्ञात होता है, जैसे—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2880,18 +3066,6 @@ For this reason scripture and smr̥ti agree in making the following declarations
 
 अतएव अपवर्गोपाय-वेदनस्य भक्ति-रूपोपासनत्वाद् एवेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) as follows:
-
-> **Note 21:** The Śrutis and the Smṛtis together form the scripture of the Hindus. Śruti means Vedic revelation; and Smṛti ordinarily means the metrical law-books. But here, in this work, Smṛti is so used as to signify all except the Vedic portion of Hindu Scripture, and the Bhagavad Gītā also is referred to under the name of a Smṛti.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति-स्मृतियों से भी ऐसा ही ज्ञात होता है, जैसे—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2901,9 +3075,22 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'A man knowing him passes over death' (Śvet. Up. III, 8); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Knowing Him alone, one transcends death." [Śvet. Up. III. 8].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसको इस प्रकार जानकर मृत्यु का अतिक्रमण करता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2921,16 +3108,6 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 तम् एवं विद्वान् इति वाक्येन नान्यःपन्था इति परम-पुरुष-वेदन-व्यतिरिक्तोपाय-निषेधः कृतः,  
 नाहं वेदैर् इत्यादिना तद् भक्ति-व्यतिरिक्तोपाय-निषेध उक्तः, उभयोर् अप्य् उपबृंहणोपबृंहणीय-वचनयोः प्रमाणतमत्वेन सर्वाविगीतयोर् ऐकार्थ्यं वेदनादि-शब्दानां भक्ति-पर्यन्तत्वे सिध्द्यतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Knowing Him alone, one transcends death." [Śvet. Up. III. 8].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसको इस प्रकार जानकर मृत्यु का अतिक्रमण करता है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2941,9 +3118,24 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Knowing him thus he here becomes immortal' (Taitt. Ār. III, 12,7); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who thus knows Him becomes immortal here. There is no other path for the attainment of final release." [Taitt. Ār. III. 12. 7]. (Note 22)
+
+> **Note 22:** Vide also Vāj. Saṁh. XXXI. 18 and Taitt. Ār. III. 13. 1.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसको जानकर मुक्त हो जाता है" "इसको जानने का कोई दूसरा मार्ग नहीं है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2961,18 +3153,6 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 
 एवं-रूपायाः ध्रुवानुस्मृतेः साधनानि यज्ञादीनि कर्माणि इति यज्ञादि-श्रुतेर् अश्ववत् ... ... ... ... एवं-नियम-युक्तस्याऽऽश्रम-विहित-कर्मानुष्ठानेनैव विद्या-निष्पत्तिर् इत्य् उक्तं भवति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who thus knows Him becomes immortal here. There is no other path for the attainment of final release." [Taitt. Ār. III. 12. 7]. (Note 22)
-
-> **Note 22:** Vide also Vāj. Saṁh. XXXI. 18 and Taitt. Ār. III. 13. 1.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसको जानकर मुक्त हो जाता है" "इसको जानने का कोई दूसरा मार्ग नहीं है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2985,9 +3165,22 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Neither by the Vedas, nor by austerities, nor by gifts, nor by sacrifice can I be so seen as thou hast seen me. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"It is not possible to see Me, with the help of the Vedas, through the practice of religious austerity, through the giving of gifts, or through sacrifices, in the same manner in which you have seen Me (now).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जैसा तुमने मुझे देखा है, मेरे इस रूप को वेदाध्ययन, तप, दान, किसी भी साधन से नहीं देखा जा सकता",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3005,16 +3198,6 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 
 मिति भक्ति-जन्य-ज्ञानस्यैवाव्य-वहितोपायत्वमवगम्यते, न तु भक्तेर् इति शङ्का च नाहं वेदैर् इत्य् अनेन परिहृता भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"It is not possible to see Me, with the help of the Vedas, through the practice of religious austerity, through the giving of gifts, or through sacrifices, in the same manner in which you have seen Me (now).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जैसा तुमने मुझे देखा है, मेरे इस रूप को वेदाध्ययन, तप, दान, किसी भी साधन से नहीं देखा जा सकता",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3028,9 +3211,22 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But by devotion exclusive I may in this form be known and seen in truth, O Arjuna, and also be entered into' (Bha. Gī. XI, 53, 54); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+O Arjuna, destroyer of foes, it is possible really to know, to see, and to enter into Me, such as I am now, exclusively by means of bhakti." [B.G. XI. 53 & 54].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मेरी अनन्य भक्ति द्वारा ही मेरे इस रूप को देखा और समझा जा सकता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3041,16 +3237,6 @@ For this very reason, it is declared by the Śrutis and the Smṛtis (Note 21) a
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अत्र ज्ञान-दर्शनयोर् इव प्राप्तेर् अपि भक्ति-साध्यत्वावगमात् भक्त्या प्रवेष्टुं च शक्य इति ह्यन्वयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-O Arjuna, destroyer of foes, it is possible really to know, to see, and to enter into Me, such as I am now, exclusively by means of bhakti." [B.G. XI. 53 & 54].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मेरी अनन्य भक्ति द्वारा ही मेरे इस रूप को देखा और समझा जा सकता है",
 </details>
 </details>
 
@@ -3064,9 +3250,22 @@ O Arjuna, destroyer of foes, it is possible really to know, to see, and to enter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'That highest Person, O Pārtha, may be obtained by exclusive devotion' (VIII, 22).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That Highest Person, O son of Pṛthā, is attainable exclusively by bhakti." [B.G. VIII. 22], etc., etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"केवल भक्ति द्वारा ही पर पुरुष को प्राप्त किया जा सकता है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3086,16 +3285,6 @@ O Arjuna, destroyer of foes, it is possible really to know, to see, and to enter
 
 वाक्य-कार-सूत्र-काराभ्यामभिप्रेताः कण्ठोक्ताश् च मोक्षोपाय-ज्ञानावस्था-विशेषाः कर्म-साध्या इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That Highest Person, O son of Pṛthā, is attainable exclusively by bhakti." [B.G. VIII. 22], etc., etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"केवल भक्ति द्वारा ही पर पुरुष को प्राप्त किया जा सकता है।" इत्यादि।
-</details>
 </details>
 
 ### कर्माङ्गकत्वम्
@@ -3112,9 +3301,22 @@ O Arjuna, destroyer of foes, it is possible really to know, to see, and to enter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That of such steady remembrance sacrifices and so on are means will be declared later on (Ve. Sū. III, 4, 26). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It will be demonstrated later on in connection with (the sūtra which says)—"There is need of all (works), because there are scriptural statements enjoining sacrifices, etc.; just as (there is the need of the harness) in the case of the horse"—[Ved. Sūt. III. 4. 26]—that works such as sacrifices, etc., form the means of attaining the firm memory of the aforesaid character.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार ध्रुवा स्मृति के साधनरूप यज्ञादि कर्म हैं, ऐसा "यज्ञादिश्रुतेरश्ववत्" सूत्र में बतलावेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3155,16 +3357,6 @@ That of such steady remembrance sacrifices and so on are means will be declared 
 प्रयोजनानुद्देशेन प्रेक्षावतः प्रवृत्त्य-योगात् प्रकृष्ट-प्रयोजन-तदुपायेच्छाविरहे क्षुद्र-प्रयोजन-परित्यागा-योगाच् च,  
 अतो ऽवान्तर-साध्येच्छासिध्द्य्-अर्थम् अनुष्ठानं परम-साध्य-वेदनेच्छया विना नोपपद्यत इति स्वसिध्द्य्-अर्थ-कर्मानुष्ठानस्य स्व-सिद्धि-सापेक्षत्वाद् आत्माश्रयादि-दोषः स्याद् एव अभिधास्यत इति - तत्रोपपादयिष्याम इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It will be demonstrated later on in connection with (the sūtra which says)—"There is need of all (works), because there are scriptural statements enjoining sacrifices, etc.; just as (there is the need of the harness) in the case of the horse"—[Ved. Sūt. III. 4. 26]—that works such as sacrifices, etc., form the means of attaining the firm memory of the aforesaid character.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार ध्रुवा स्मृति के साधनरूप यज्ञादि कर्म हैं, ऐसा "यज्ञादिश्रुतेरश्ववत्" सूत्र में बतलावेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3174,9 +3366,22 @@ It will be demonstrated later on in connection with (the sūtra which says)—"T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although sacrifices and the like are enjoined with a view to the origination of knowledge (in accordance with the passage 'They desire to know,' Br̥. Up. IV, 4, 22), 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt, the sacrifices, etc., referred to in the scriptural passage—"(Brāhmaṇas) desire to know, etc."—[Bṛh. Up. IV. 4. 22]—are of use in originating (in us) the desire to know (the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि "विविदिषन्ति" इस श्रुति में यज्ञादि कर्मों को विविदिषोत्पत्ति में साधन बतलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3196,16 +3401,6 @@ Although sacrifices and the like are enjoined with a view to the origination of 
 विविदिषा साधनत्वे यज्ञादेर् आत्माश्रयादि-दोषाभावमभ्युपगम्याह - **यद्य् अपीति** ।  
 तस्यैव इच्छा-विषय-भूतस्य ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt, the sacrifices, etc., referred to in the scriptural passage—"(Brāhmaṇas) desire to know, etc."—[Bṛh. Up. IV. 4. 22]—are of use in originating (in us) the desire to know (the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि "विविदिषन्ति" इस श्रुति में यज्ञादि कर्मों को विविदिषोत्पत्ति में साधन बतलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3221,9 +3416,22 @@ No doubt, the sacrifices, etc., referred to in the scriptural passage—"(Brāhm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it is only knowledge in the form of meditation which – being daily practised, constantly improved by repetition, and continued up to death – is the means of reaching Brahman, and hence all the works connected with the different conditions of life are to be performed throughout life only for the purpose of originating such knowledge. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But yet, since such vedana (knowledge)—as is of the form of meditation, and is practised every day, and acquires increased excellence through repeated practice, and is continued up to the time of departure from this life—is of itself the means of attaining the Brahman; for the production of that (vedana), all the works appertaining to the āśramas (or the various stages of life) have to be gone through as long as life lasts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथापि नित्य निरन्तर मरणपर्यन्त अनुष्ठीयमान, अभ्यास द्वारा उत्कृष्टता को प्राप्त ध्यानरूप वेदन ही ब्रह्मप्राप्ति का साधन है, उसी की उत्पत्ति के लिए आश्रम विहित समस्त कर्मों का जीवन पर्यन्त अनुष्ठान करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3239,16 +3447,6 @@ it is only knowledge in the form of meditation which – being daily practised, 
 
 अहर्-अहर्-अनुष्ठान-फलम् आह - **अभ्यासेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But yet, since such vedana (knowledge)—as is of the form of meditation, and is practised every day, and acquires increased excellence through repeated practice, and is continued up to the time of departure from this life—is of itself the means of attaining the Brahman; for the production of that (vedana), all the works appertaining to the āśramas (or the various stages of life) have to be gone through as long as life lasts.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथापि नित्य निरन्तर मरणपर्यन्त अनुष्ठीयमान, अभ्यास द्वारा उत्कृष्टता को प्राप्त ध्यानरूप वेदन ही ब्रह्मप्राप्ति का साधन है, उसी की उत्पत्ति के लिए आश्रम विहित समस्त कर्मों का जीवन पर्यन्त अनुष्ठान करना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3260,9 +3458,22 @@ But yet, since such vedana (knowledge)—as is of the form of meditation, and is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the Sūtrakāra declares in Ve. Sū. IV, 1, 12; 16; III, 4, 33, and other places. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (the Sūtra-kāra) also says (the same thing) in the following and other aphorisms:—"(Meditation has all along in the meanwhile to be gone through) up to the time of death, for it is so declared in the scripture"—[Ved. Sūt. IV. 1. 12];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रकार भी इसी बात का समर्थन "आ प्रयाणात्तत्रापि हि दृष्टम्",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3293,16 +3504,6 @@ This the Sūtrakāra declares in Ve. Sū. IV, 1, 12; 16; III, 4, 33, and other p
 
 मिति श्रुतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (the Sūtra-kāra) also says (the same thing) in the following and other aphorisms:—"(Meditation has all along in the meanwhile to be gone through) up to the time of death, for it is so declared in the scripture"—[Ved. Sūt. IV. 1. 12];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रकार भी इसी बात का समर्थन "आ प्रयाणात्तत्रापि हि दृष्टम्",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3311,6 +3512,19 @@ He (the Sūtra-kāra) also says (the same thing) in the following and other apho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"But the Agnihotra, etc., (have to be performed) solely for producing that (viz., vidyā or knowledge), because it is so stated in the scripture"—[Ved. Sūt. IV. 1. 16];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात्",
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3322,16 +3536,6 @@ He (the Sūtra-kāra) also says (the same thing) in the following and other apho
 यावच्छब्दस्य साकल्यार्थत्वात् अहर्-अहर्-अनुष्ठान-सिद्धिः, तावत् कर्मापेक्षायाम् आह - **अग्निहोत्रेति** ।  
 आश्रम-धर्माणाम् आश्रमशेषत्वेपि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"But the Agnihotra, etc., (have to be performed) solely for producing that (viz., vidyā or knowledge), because it is so stated in the scripture"—[Ved. Sūt. IV. 1. 16];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अग्निहोत्रादि तु तत्कार्यायैव तद्दर्शनात्",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3342,6 +3546,19 @@ He (the Sūtra-kāra) also says (the same thing) in the following and other apho
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and "(Works have also to be performed) because of their helpfulness (in the production of knowledge)." [Ved. Sūt. III. 4. 33].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सहकारित्वेन च" इत्यादि सूत्रों में करते हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3355,16 +3572,6 @@ He (the Sūtra-kāra) also says (the same thing) in the following and other apho
 विद्याङ्गत्वमप्यस्तीत्याह - **सह-कारित्वेन चेति** ।
 
 इत्यादिषु सूत्रेषु इममर्थं वक्ष्यतीत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and "(Works have also to be performed) because of their helpfulness (in the production of knowledge)." [Ved. Sūt. III. 4. 33].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सहकारित्वेन च" इत्यादि सूत्रों में करते हैं।
 </details>
 </details>
 
@@ -3381,11 +3588,24 @@ and "(Works have also to be performed) because of their helpfulness (in the prod
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vākyakāra also declares that steady remembrance results only from abstention, and so on; his words being 
 
 > 'This (viz. steady remembrance= meditation) is obtained through abstention (viveka), freeness of mind (vimoka), repetition (abhyāsa), works (kriyā), virtuous conduct (kalyāṇa), freedom from dejection (anavasāda), absence of exultation (anuddharsha); according to feasibility and scriptural statement.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Vākyakāra also says in the following manner that firm memory is the outcome of discrimination and other such qualities:—"That (viz., firm memory) results wholly from (viveka) discrimination, (vimoka) freedom, (abhyāsa) practice, (kriyā) work, (kalyāṇa) auspiciousness, (anavasāda) absence of weakness, and (anuddharṣa) absence of excessive merriment; because it is only so possible, and because also there is scriptural authority to that effect."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाक्यकार विवेक आदि से ध्रुवानुस्मृति की निष्पत्ति कहते हैं— "विवेक, विमोक, अभ्यास, क्रिया, कल्याण, अनवसाद और अनुद्धर्ष से ध्रुवानुस्मृति होती है, शास्त्र भी इसका समर्थन करते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3435,16 +3655,6 @@ The Vākyakāra also declares that steady remembrance results only from abstenti
 
 निर्वचनाच् च श्रुति-वचनाच् च, प्रमाणोपपत्तिभ्यामित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Vākyakāra also says in the following manner that firm memory is the outcome of discrimination and other such qualities:—"That (viz., firm memory) results wholly from (viveka) discrimination, (vimoka) freedom, (abhyāsa) practice, (kriyā) work, (kalyāṇa) auspiciousness, (anavasāda) absence of weakness, and (anuddharṣa) absence of excessive merriment; because it is only so possible, and because also there is scriptural authority to that effect."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाक्यकार विवेक आदि से ध्रुवानुस्मृति की निष्पत्ति कहते हैं— "विवेक, विमोक, अभ्यास, क्रिया, कल्याण, अनवसाद और अनुद्धर्ष से ध्रुवानुस्मृति होती है, शास्त्र भी इसका समर्थन करते हैं।"
-</details>
 </details>
 
 #### विवेकः
@@ -3460,11 +3670,24 @@ The Vākyakāra also says in the following manner that firm memory is the outcom
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vākyakāra also gives definitions of all these terms.  
 
 > Abstention (viveka) means keeping the body clean from all food, impure either owing to species (such as the flesh of certain animals), or abode (such as food belonging to a Cāṇḍāla or the like), or accidental cause (such as food into which a hair or the like has fallen). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He also explains the true nature of discrimination, etc., thus: "Discrimination means (here) the purification of the body by means of the food which is not impure, either because of its own nature, or because of its source, or because of any (other) special cause."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विवेक आदि का स्वरूप भी बतलाते हैं— जाति आश्रय निमित्त दोषों से रहित अन्न से शरीर की रक्षा करना विवेक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3493,16 +3716,6 @@ The Vākyakāra also gives definitions of all these terms.
 यद् वा विविक्ताहार-सेवया राजस-तामसाहाराप्यायितदेहात् स्व-देहस्य विवेचनं विवेकः ।  
 अशुद्धेभ्यो विवेचनं हि शुद्धिः, इति-शब्दो भाष्य-कारीयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He also explains the true nature of discrimination, etc., thus: "Discrimination means (here) the purification of the body by means of the food which is not impure, either because of its own nature, or because of its source, or because of any (other) special cause."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विवेक आदि का स्वरूप भी बतलाते हैं— जाति आश्रय निमित्त दोषों से रहित अन्न से शरीर की रक्षा करना विवेक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3518,9 +3731,22 @@ He also explains the true nature of discrimination, etc., thus: "Discrimination 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The scriptural passage authorising this point is _Kh._ Up. VII, 26, 'The food being pure, the mind becomes pure; the mind being pure, there results steady remembrance.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural authority for this is—"When the food is pure, the mind (i.e., the internal organ) becomes pure; when the mind is pure, there is firm memory." [Chhānd. Up. VII. 26. 2].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर शास्त्र प्रमाण जैसे— "आहार शुद्धि से अन्तःकरण शुद्ध होता है, अन्तःकरण की शुद्धि से ही ध्रुवा स्मृति होती है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3551,16 +3777,6 @@ The scriptural passage authorising this point is _Kh._ Up. VII, 26, 'The food be
 आहारशुद्धावित्यादि निर्वचनं, विमोकः कामानभिष्वङ्गः विषयम् अभुक्त्वा स्थातुं न शक्नोति येन स विकारो ऽभिष्वङ्गः "कामात् क्रोधो ऽभिजायते" इत्यादि-वचनात् क्रोधाद्य्-अभावश् चात्र फलितः ।  
 "शान्त उपासीते"ति निर्वचने शान्त-शब्देन रागद्वेषाद्यभावो विवक्षितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural authority for this is—"When the food is pure, the mind (i.e., the internal organ) becomes pure; when the mind is pure, there is firm memory." [Chhānd. Up. VII. 26. 2].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर शास्त्र प्रमाण जैसे— "आहार शुद्धि से अन्तःकरण शुद्ध होता है, अन्तःकरण की शुद्धि से ही ध्रुवा स्मृति होती है।"
-</details>
 </details>
 
 #### विमोकः
@@ -3572,17 +3788,14 @@ The scriptural authority for this is—"When the food is pure, the mind (i.e., t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Freeness of mind (vimoka) means absence of attachment to desires. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-विमोकः कामानभिष्वङ्गः (ब्र.न.वा) इति। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Freedom is the absence of clinging to desires."
 </details>
@@ -3590,6 +3803,12 @@ Freeness of mind (vimoka) means absence of attachment to desires.
 <details><summary>ललित-कृष्णः</summary>
 
 काम्य विषयों में आसक्ति न होना विमोक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विमोकः कामानभिष्वङ्गः (ब्र.न.वा) इति। 
 </details>
 </details>
 
@@ -3602,17 +3821,14 @@ Freeness of mind (vimoka) means absence of attachment to desires.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The authoritative passage here is 'Let him meditate with a calm mind' (_Kh._ Up. III, 14, 1). 
 </details>
 
-<details><summary>मूलम्</summary>
-
-शान्त उपासीत (छा.३.१४.१) इति निर्वचनम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The scriptural authority for this is—"Tranquilled in mind, let him worship (the Brahman)." [Chhānd. Up. III. 14. 1].
 </details>
@@ -3620,6 +3836,12 @@ The scriptural authority for this is—"Tranquilled in mind, let him worship (th
 <details><summary>ललित-कृष्णः</summary>
 
 इस पर शास्त्र प्रमाण जैसे— "शान्त चित्त से उपासना करनी चाहिए।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+शान्त उपासीत (छा.३.१४.१) इति निर्वचनम्। 
 </details>
 </details>
 
@@ -3634,17 +3856,14 @@ The scriptural authority for this is—"Tranquilled in mind, let him worship (th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Repetition means continued practice. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आरम्भणसंशीलनं पुनःपुनरभ्यासः (ब्र.न.वा) इति । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Practice means the worshipping of (God) the Home of Goodness again and again."
 </details>
@@ -3652,6 +3871,12 @@ Repetition means continued practice.
 <details><summary>ललित-कृष्णः</summary>
 
 अवलम्बनपूर्वक शुभ विषय के पुनः पुनः अनुशीलन को अभ्यास कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आरम्भणसंशीलनं पुनःपुनरभ्यासः (ब्र.न.वा) इति । 
 </details>
 </details>
 
@@ -3666,9 +3891,22 @@ Repetition means continued practice.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this point the Bhāshya-kāra quotes an authoritative text from Smr̥ti, viz.: 'Having constantly been absorbed in the thought of that being' (sadā tadbhāvabhāvitaḥ; Bha. Gī.VIII, 6).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural authority quoted by the Bhāṣyakāra (i.e., the commentator Dramiḍācārya) in support of this is here taken from the Smṛti—"Always with the mind fixed on His form, etc." [B.G. VIII. 6].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्र प्रमाण में भाष्यकार इसमें स्मृतिवाक्य प्रस्तुत करते हैं— "सदा उस परमात्मभाव में निमग्न रहता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3697,16 +3935,6 @@ For this point the Bhāshya-kāra quotes an authoritative text from Smr̥ti, viz
 
 त्येवम्-अन्तं वचन-जातम् इहाभिप्रेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural authority quoted by the Bhāṣyakāra (i.e., the commentator Dramiḍācārya) in support of this is here taken from the Smṛti—"Always with the mind fixed on His form, etc." [B.G. VIII. 6].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शास्त्र प्रमाण में भाष्यकार इसमें स्मृतिवाक्य प्रस्तुत करते हैं— "सदा उस परमात्मभाव में निमग्न रहता है।"
-</details>
 </details>
 
 #### क्रिया
@@ -3718,9 +3946,22 @@ The scriptural authority quoted by the Bhāṣyakāra (i.e., the commentator Dra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --By 'works' (kriyā) is understood the performance, according to one's ability, of the five great sacrifices. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Work means the performance of the five great sacrifices, etc., according to one's abilities."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यथाशक्ति पंचयज्ञों के अनुष्ठान को क्रिया कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3733,16 +3974,6 @@ The scriptural authority quoted by the Bhāṣyakāra (i.e., the commentator Dra
 पञ्च-महा-यज्ञेति ।  
 शक्तितः - न हि शास्त्रम् अशक्यं विदधाति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Work means the performance of the five great sacrifices, etc., according to one's abilities."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यथाशक्ति पंचयज्ञों के अनुष्ठान को क्रिया कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3754,9 +3985,17 @@ The scriptural authority quoted by the Bhāṣyakāra (i.e., the commentator Dra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The authoritative passages here are 'This person who performs works is the best of those who know Brahman' (Mu. Up. III, 1, 4); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural authority for this is—"He who performs works in the right manner is the best of those who know the Brahman." [Muṇḍ. Up. III. 1. 4];
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3767,11 +4006,6 @@ The authoritative passages here are 'This person who performs works is the best 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 क्रियावान् एष इति - सन्रहित-वाक्यम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural authority for this is—"He who performs works in the right manner is the best of those who know the Brahman." [Muṇḍ. Up. III. 1. 4];
 </details>
 </details>
 
@@ -3785,11 +4019,24 @@ The scriptural authority for this is—"He who performs works in the right manne
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 
 
 > 'Him Brāhmaṇas seek to know by recitation of the Veda, by sacrifice, by gifts, by penance, by fasting' (Br̥. Up. IV, 4, 22).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+also—"Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by giving gifts, by religious austerities associated with fasting." [Bṛh. Up. IV. 4. 22].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्र प्रमाण जैसे— "ब्राह्मण वेदाध्ययन, यज्ञ, दान, तप द्वारा भोगतृष्णारहित होकर परमात्मा को जानने की इच्छा करते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3828,16 +4075,6 @@ and
 आदि-शब्देन भय-निमित्तम् आगामि विवक्षितम् ।  
 अतीत-विषयो हि शोकः, आगामिविषयं च भयम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-also—"Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by giving gifts, by religious austerities associated with fasting." [Bṛh. Up. IV. 4. 22].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शास्त्र प्रमाण जैसे— "ब्राह्मण वेदाध्ययन, यज्ञ, दान, तप द्वारा भोगतृष्णारहित होकर परमात्मा को जानने की इच्छा करते हैं।"
-</details>
 </details>
 
 #### कल्याणानि
@@ -3849,17 +4086,14 @@ also—"Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --By virtuous conduct (kalyāṇāni) are meant truthfulness, honesty, kindness, liberality, gentleness, absence of covetousness. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत्यार्जवदयादानाहिंसानभिध्याः कल्याणानि (ब्र.न.वा) इति । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Auspiciousness consists in truth, uprightness, mercy, liberality, harmlessness, and in not coveting another's property."
 </details>
@@ -3867,6 +4101,12 @@ also—"Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by
 <details><summary>ललित-कृष्णः</summary>
 
 सत्य, सरलता, दया, दान, अहिंसा और अनभिध्या (सफल चिन्ता) को कल्याण कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सत्यार्जवदयादानाहिंसानभिध्याः कल्याणानि (ब्र.न.वा) इति । 
 </details>
 </details>
 
@@ -3879,19 +4119,22 @@ also—"Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Confirmatory texts are 'By truth he is to be obtained' (Mu. Up. III, 1, 5) 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural authority for this is—"He is to be reached through truth." [Muṇḍ. Up. III. 1. 5],
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 निर्वचनं सत्येन लभ्यः (मु.३.१.५) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural authority for this is—"He is to be reached through truth." [Muṇḍ. Up. III. 1. 5],
 </details>
 </details>
 
@@ -3904,17 +4147,14 @@ The scriptural authority for this is—"He is to be reached through truth." [Mu�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'to them belongs that pure Brahman-world' (Pr. Up. I, 16).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेषामेवैष विरजो ब्रह्मलोकः (प्र.१.१५.१६) इत्यादि । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and "To them alone comes this fruition of the Brahman which is devoid of evil." [Pr. Up. I. 16].
 </details>
@@ -3922,6 +4162,12 @@ and "To them alone comes this fruition of the Brahman which is devoid of evil." 
 <details><summary>ललित-कृष्णः</summary>
 
 शास्त्र प्रमाण— "इस विरज (निर्दोष) ब्रह्मलोक को सत्य से प्राप्त करते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषामेवैष विरजो ब्रह्मलोकः (प्र.१.१५.१६) इत्यादि । 
 </details>
 </details>
 
@@ -3939,9 +4185,22 @@ and "To them alone comes this fruition of the Brahman which is devoid of evil." 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --That lowness of spirit or want of cheerfulness which results from unfavourable conditions of place or time and the remembrance of causes of sorrow, is denoted by the term 'dejection'; the contrary of this is 'freedom from dejection.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Weakness is the lustrelessness of the mind, due to the melancholy which is born out of the untowardness of time and place, and the recollection of sorrowful things, etc. Its opposite is the absence of weakness."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देश काल आदि की विपरीतता तथा शोक के कारणों की स्मृति से होने वाली मन की दुर्बलता और अप्रसन्नता को अवसाद कहते हैं, इनका न होना अनवसाद है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3983,16 +4242,6 @@ and "To them alone comes this fruition of the Brahman which is devoid of evil." 
 बल-हीनेन मनो-बल-हीनेन ।  
 तद् विपर्यय-जा - देश-काल-साद्गुण्य-प्रियवस्त्वाद्य्-अनुस्मृति-जा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Weakness is the lustrelessness of the mind, due to the melancholy which is born out of the untowardness of time and place, and the recollection of sorrowful things, etc. Its opposite is the absence of weakness."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देश काल आदि की विपरीतता तथा शोक के कारणों की स्मृति से होने वाली मन की दुर्बलता और अप्रसन्नता को अवसाद कहते हैं, इनका न होना अनवसाद है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4006,17 +4255,14 @@ and "To them alone comes this fruition of the Brahman which is devoid of evil." 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The relevant scriptural passage is 'This Self cannot be obtained by one lacking in strength' (Mu. Up. III, 2, 4).
 </details>
 
-<details><summary>मूलम्</summary>
-
-निर्वचनं नायमात्मा बलहीनेन लभ्यः (मु.उ.३.४) इति । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The scriptural authority for this is—"This Self is not to be attained by one who is devoid of strength." [Muṇḍ. Up. III. 2. 4].
 </details>
@@ -4024,6 +4270,12 @@ The scriptural authority for this is—"This Self is not to be attained by one w
 <details><summary>ललित-कृष्णः</summary>
 
 शास्त्र प्रमाण— "यह आत्मा बलहीन (दुर्बल मन वाले) व्यक्ति से लभ्य नहीं है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+निर्वचनं नायमात्मा बलहीनेन लभ्यः (मु.उ.३.४) इति । 
 </details>
 </details>
 
@@ -4040,9 +4292,22 @@ The scriptural authority for this is—"This Self is not to be attained by one w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Exultation' is that satisfaction of mind which springs from circumstances opposite to those just mentioned; the contrary is 'absence of exultation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Excessive merriment is the gladness derived from the opposites of those (qualities which give rise to avasāda, i.e., weakness); and the opposite of that (gladness) is the absence of excessive merriment."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त अवसाद से होने वाले अतिसन्तोष को उद्धर्ष कहते हैं, उसकी विपरीत स्थिति अनुद्धर्ष है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4062,16 +4327,6 @@ The scriptural authority for this is—"This Self is not to be attained by one w
 
 तुष्टिर् उद्धर्ष इत्य्-एतावद् एव वाक्यं, तद् विपर्ययोऽनुद्धर्ष इत्य् अर्थ-सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Excessive merriment is the gladness derived from the opposites of those (qualities which give rise to avasāda, i.e., weakness); and the opposite of that (gladness) is the absence of excessive merriment."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त अवसाद से होने वाले अतिसन्तोष को उद्धर्ष कहते हैं, उसकी विपरीत स्थिति अनुद्धर्ष है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4081,9 +4336,17 @@ The scriptural authority for this is—"This Self is not to be attained by one w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Overgreat satisfaction also stands in the way (of meditation). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That is to say, excessive joy also is obstructive (to the production of the knowledge of the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4111,11 +4374,6 @@ Overgreat satisfaction also stands in the way (of meditation).
 
 शमादि कर्म च समुच्चित्याङ्गमित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That is to say, excessive joy also is obstructive (to the production of the knowledge of the Brahman).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4125,17 +4383,14 @@ That is to say, excessive joy also is obstructive (to the production of the know
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The scriptural passage for this is 'Calm, subdued,' &c. (Br̥. Up. IV, 4, 23).
 </details>
 
-<details><summary>मूलम्</summary>
-
-निर्वर्चनमपि – शान्तो दान्तः(बृ.६.४.२३) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The scriptural authority for this is—"Tranquilled in mind, with the senses restrained, etc." [Bṛh. Up. IV. 4. 23].
 </details>
@@ -4143,6 +4398,12 @@ The scriptural authority for this is—"Tranquilled in mind, with the senses res
 <details><summary>ललित-कृष्णः</summary>
 
 "शान्तो दान्तः" आदि वाक्य इसका उदाहरण है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+निर्वर्चनमपि – शान्तो दान्तः(बृ.६.४.२३) इति।
 </details>
 </details>
 
@@ -4157,9 +4418,22 @@ The scriptural authority for this is—"Tranquilled in mind, with the senses res
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --What the Vākyakāra means to say is therefore that knowledge is realised only through the performance of the duly prescribed works, on the part of a person fulfilling all the enumerated conditions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this—that to him, who is thus given to observe scriptural regulations, the genesis of knowledge comes altogether through the performance of works enjoined in connection with the (various) āśramas (or stages of life).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन नियमों से युक्त आश्रम विहित कर्मानुष्ठान से ही विद्या की निष्पत्ति हो सकती है; यही वक्तव्य का सारांश है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4191,16 +4465,6 @@ The scriptural authority for this is—"Tranquilled in mind, with the senses res
 तथा च श्रुत्य्-अन्तरं यद् अन्यथा भवद्भिर् व्याख्यातम्, तच्चास्मदुक्तार्थानुगुणम् इति तथा-शब्दम् अन्तर-शब्दं च प्रयुञ्जानस्य भावः ।  
 सन्निहिततया यज्ञादि-वाक्यवैलक्षण्यं चान्तर-शब्दाभिप्रेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this—that to him, who is thus given to observe scriptural regulations, the genesis of knowledge comes altogether through the performance of works enjoined in connection with the (various) āśramas (or stages of life).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन नियमों से युक्त आश्रम विहित कर्मानुष्ठान से ही विद्या की निष्पत्ति हो सकती है; यही वक्तव्य का सारांश है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4216,9 +4480,22 @@ What is said is this—that to him, who is thus given to observe scriptural regu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogously another scriptural passage says 'He who knows both knowledge and non-knowledge together, overcoming death by non-knowledge reaches the Immortal through knowledge' (Īs. Up. II). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the same effect is another scriptural passage: "Vidyāṁ cāvidyāṁ ca yas tad vedobhayaṁ saha | avidyayā mṛtyuṁ tīrtvā vidyayāmṛtam aśnute." [Īś. Up. 11].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक दूसरी श्रुति भी उक्त तथ्य की पुष्टि करती है— "जो प्रसिद्ध विद्या और अविद्या दोनों को जानते हैं, वे अविद्या से मृत्यु का अतिक्रमण करके विद्या से अमृतत्व प्राप्त करते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4238,16 +4515,6 @@ Analogously another scriptural passage says 'He who knows both knowledge and non
 
 परैः स्वाभिमत-प्रमाणतयोक्तमपि मदुक्तार्थ-परमित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the same effect is another scriptural passage: "Vidyāṁ cāvidyāṁ ca yas tad vedobhayaṁ saha | avidyayā mṛtyuṁ tīrtvā vidyayāmṛtam aśnute." [Īś. Up. 11].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक दूसरी श्रुति भी उक्त तथ्य की पुष्टि करती है— "जो प्रसिद्ध विद्या और अविद्या दोनों को जानते हैं, वे अविद्या से मृत्यु का अतिक्रमण करके विद्या से अमृतत्व प्राप्त करते हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4257,9 +4524,22 @@ To the same effect is another scriptural passage: "Vidyāṁ cāvidyāṁ ca yas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the term 'non-knowledge' denotes the works enjoined on the different castes and āśramas; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here what is denoted by the word avidyā is the work which is enjoined in connection with the castes and the āśramas;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ अविद्या शब्द का अर्थ वर्णाश्रम विहित कर्म है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4279,16 +4559,6 @@ Here the term 'non-knowledge' denotes the works enjoined on the different castes
 
 अस्मिन् वाक्ये न कर्म-वाचि-शब्दः श्रूयत इत्यत्राह - **अत्रेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here what is denoted by the word avidyā is the work which is enjoined in connection with the castes and the āśramas;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ अविद्या शब्द का अर्थ वर्णाश्रम विहित कर्म है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4298,9 +4568,22 @@ Here what is denoted by the word avidyā is the work which is enjoined in connec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the meaning of the text is that, having discarded by such works death, i.e. the previous works antagonistic to the origination of knowledge, a man reaches the Immortal, i.e. Brahman, through knowledge. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+avidyayā means, by means of work; mṛtyum denotes the effects of the past work which is obstructive to the genesis of knowledge; tīrtvā means, having destroyed; vidyayā means, by means of the knowledge (of the Brahman); amṛtam denotes the Brahman; and (aśnute) means, he attains. [=He who knows both vidyā (knowledge) and avidyā (work) together, first destroys by means of (present) avidyā (or work), the effects of the past work (or karma) which is obstructive to the genesis of knowledge, and then attains the Brahman].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् अविद्या— वर्णाश्रम कर्म द्वारा ज्ञानोत्पत्ति विरोधी प्रारब्ध कर्म से छुटकारा पाकर, विद्या— ज्ञान से, अमृत— ब्रह्म को प्राप्त करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4386,16 +4669,6 @@ and the meaning of the text is that, having discarded by such works death, i.e. 
 तन्-मते अविद्यायाः ज्ञातव्यत्वं च हेयत्वेन, अविद्या-शब्दो विविदिषा-विरोधिनिवर्त-कर्म-वाचीति वा शङ्कराभिमत-योजना स्यात् अविद्याशब्द उपेय-विरोधिनिवर्त्तक-कर्म-वाचीति यादवप्रकाशाभिमत-योजना,  
 ज्ञानोत्पत्ति-विरोधीति मृत्यु-शब्द-व्याख्यानेन तद् उभय-व्युदासः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-avidyayā means, by means of work; mṛtyum denotes the effects of the past work which is obstructive to the genesis of knowledge; tīrtvā means, having destroyed; vidyayā means, by means of the knowledge (of the Brahman); amṛtam denotes the Brahman; and (aśnute) means, he attains. [=He who knows both vidyā (knowledge) and avidyā (work) together, first destroys by means of (present) avidyā (or work), the effects of the past work (or karma) which is obstructive to the genesis of knowledge, and then attains the Brahman].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् अविद्या— वर्णाश्रम कर्म द्वारा ज्ञानोत्पत्ति विरोधी प्रारब्ध कर्म से छुटकारा पाकर, विद्या— ज्ञान से, अमृत— ब्रह्म को प्राप्त करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4405,9 +4678,22 @@ avidyayā means, by means of work; mṛtyum denotes the effects of the past work
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The non-knowledge of which this passage speaks as being the means of overcoming death can only mean that which is other than knowledge, viz. prescribed works. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The avidyā which is said to be the means of destroying the effects of past karma is other than vidyā, and is the same as the work (karma) which is enjoined by the scriptures.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मृत्युतरण के उपायरूप से प्रतीत अविद्या का तात्पर्य विद्याभिन्न वर्णाश्रम विहित कर्म ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4448,16 +4734,6 @@ The non-knowledge of which this passage speaks as being the means of overcoming 
 
 **अविद्या** - विद्याङ्गं कर्म, तद्विरोधिसंसरण हेतु-भूतं फलाभिसन्ध्यादि-सहितं कर्म पापं च तद् उभयं हानार्थं ज्ञातव्यम् इति च शब्दयोर् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The avidyā which is said to be the means of destroying the effects of past karma is other than vidyā, and is the same as the work (karma) which is enjoined by the scriptures.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मृत्युतरण के उपायरूप से प्रतीत अविद्या का तात्पर्य विद्याभिन्न वर्णाश्रम विहित कर्म ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4475,9 +4751,22 @@ The avidyā which is said to be the means of destroying the effects of past karm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word has the same sense in the following passage: 'Firm in traditional knowledge he offered many sacrifices, leaning on the knowledge of Brahman, so as to pass beyond death by non-knowledge' (Vi. Pu. VI, 6, l2).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To that effect is this passage:—"Having the knowledge of the Brahman as the object in view, he also relied upon (the scriptural) knowledge (of works) and performed numerous sacrifices, in order that he might destroy the effects of past karma by means of (present) avidyā (or work)." [V.P. VI. 6. 12].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि कहा गया— "ज्ञान सम्पन्न उन्होंने भी ब्रह्मबुद्धि अवलम्बनपूर्वक, अविद्या द्वारा ज्ञानविरोधी प्राक्तन कर्मों के निवारणार्थ बहुत से यज्ञों का अनुष्ठान किया।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4515,16 +4804,6 @@ The word has the same sense in the following passage: 'Firm in traditional knowl
 तर्त्तुं मृत्युमित्य्-अनेन तरतेः प्राप्ति-वाचित्वशङ्का व्युदस्ता, न हि संसारं प्राप्तुं ब्रह्म-विदा केशिध्वजेन नृपेण यज्ञादि-कर्मानुष्ठीयते,  
 मृत्यु-शब्दस्य विविदिषाविरोधिकर्म-परत्वम् अपि न शङ्कनीयम् ज्ञान-व्यपाश्रय इत्य् अनेन शास्त्र-जन्य-ज्ञानवत्ताया अभिहितत्वात् ब्रह्म-विद्याम् अधिष्ठायेत्युक्तत्वाच् च न हि ब्रह्म-विद्येच्छामधिष्ठायेत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To that effect is this passage:—"Having the knowledge of the Brahman as the object in view, he also relied upon (the scriptural) knowledge (of works) and performed numerous sacrifices, in order that he might destroy the effects of past karma by means of (present) avidyā (or work)." [V.P. VI. 6. 12].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि कहा गया— "ज्ञान सम्पन्न उन्होंने भी ब्रह्मबुद्धि अवलम्बनपूर्वक, अविद्या द्वारा ज्ञानविरोधी प्राक्तन कर्मों के निवारणार्थ बहुत से यज्ञों का अनुष्ठान किया।"
-</details>
 </details>
 
 #### पाप-कर्म
@@ -4536,9 +4815,22 @@ To that effect is this passage:—"Having the knowledge of the Brahman as the ob
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Antagonistic to knowledge (as said above) are all good and evil actions, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Work which is obstructive to knowledge is of the form of merit and demerit.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुण्य-पाप रूप कर्म ही ज्ञान विरोधी हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4556,16 +4848,6 @@ To that effect is this passage:—"Having the knowledge of the Brahman as the ob
 कथं ज्ञानोत्पत्तिविरोधि प्राचीनं कर्मेति पुण्य-पाप-साधारण-कर्म-शब्देन कर्म-मात्रं निरसनीयमुक्तं,  
 श्रुतिर् हि "धर्मेण पापम् अपनुदती "ति पाप-रूप-कर्म-विशेषस्य निरसनीयत्वमाहेति शङ्कायां तत्रापि पाप-शब्दस्य पुण्य-पाप-परत्वं दर्शयितुं पुण्य-पापयोर् उभयोर् अपि पाप-शब्द-वाच्यत्वोपपादनाय तयोर् ज्ञानोत्पत्ति-विरोधित्वम् आह - **ज्ञानविरोधिचेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Work which is obstructive to knowledge is of the form of merit and demerit.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुण्य-पाप रूप कर्म ही ज्ञान विरोधी हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4576,9 +4858,22 @@ Work which is obstructive to knowledge is of the form of merit and demerit.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence – as equally giving rise to an undesirable result – they may both be designated as evil. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Both these are denoted by the word pāpa (sin), as they produce undesirable results, in consequence of their obstructiveness to the origination of the knowledge of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञानोत्पत्ति के विरोधी होने से दोनों ही अनिष्ट फलदायी हैं, इसलिए दोनों का ही पाप शब्द से कथन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4623,16 +4918,6 @@ and hence – as equally giving rise to an undesirable result – they may both 
 न ह्यनुक्त-कतिपय-पाप-निवृत्त्य्-उक्तौ उक्त-सर्व-हेय-निवृत्ति-संवाद-सिद्धिः, शोकादिषु पाप्मशब्दस्यामुख्यत्वेपि सुकृत-दुष्कृतयोः प्रवृत्ति-निवृत्ति-सम्भवान्न मुख्यत्वं त्याज्यम्,  
 क्वचिदमुख्यस्य सर्वत्रामुख्यत्व-नियमाभावात्, अतः सर्वे पाप्मन इत्यत्रागहल्-लक्षणाच् छत्रिन्यायात् "धर्मेण पाप"मित्य्-अत्र तु मुख्यत्वम् एव ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Both these are denoted by the word pāpa (sin), as they produce undesirable results, in consequence of their obstructiveness to the origination of the knowledge of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञानोत्पत्ति के विरोधी होने से दोनों ही अनिष्ट फलदायी हैं, इसलिए दोनों का ही पाप शब्द से कथन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4643,9 +4928,22 @@ Both these are denoted by the word pāpa (sin), as they produce undesirable resu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They stand in the way of the origination of knowledge in so far as they strengthen the elements of passion and darkness which are antagonistic to the element of goodness which is the cause of the rise of knowledge. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Its (viz., sin's) obstructiveness to (such) knowledge is by way of the increase of rajas and tamas (passion and darkness), which act as obstructions to pure unmixed sattva (goodness) that forms the means of producing (that same) knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+चित्तशुद्धि से ज्ञानोत्पत्ति होती है, रज और तम गुणों की वृद्धि करने वाला पाप उसके प्रतिकूल है, इसलिए वह ज्ञानविरोधी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4661,16 +4959,6 @@ They stand in the way of the origination of knowledge in so far as they strength
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कथं पापस्य ज्ञान-विरोधित्वम्? रजस्-तमसोर् हि तद् अवगम्यत इति शङ्कायां द्वार-द्वारिभावाद् अविरोधम् आह - **अस्येति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Its (viz., sin's) obstructiveness to (such) knowledge is by way of the increase of rajas and tamas (passion and darkness), which act as obstructions to pure unmixed sattva (goodness) that forms the means of producing (that same) knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-चित्तशुद्धि से ज्ञानोत्पत्ति होती है, रज और तम गुणों की वृद्धि करने वाला पाप उसके प्रतिकूल है, इसलिए वह ज्ञानविरोधी है।
 </details>
 </details>
 
@@ -4688,9 +4976,22 @@ Its (viz., sin's) obstructiveness to (such) knowledge is by way of the increase 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That evil works stand in the way of such origination, the following scriptural text declares: 'He makes him whom he wishes to lead down from these worlds do an evil deed' (Ka. Up. III, 8). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That pāpa (or sin) is obstructive to the origination of knowledge, is understood from the scriptural passage—"He of Himself induces him, whom He wishes to lead downwards, to do work which is not good." [Kauṣ. Up. III. 9].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पाप की ज्ञानोदय-विरोधिता "जिसको अधोगति देना चाहते हैं उससे भगवान् ही पाप कराते हैं।" इस श्रुति से ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4756,16 +5057,6 @@ That evil works stand in the way of such origination, the following scriptural t
 
 अथ रजस्-तमसोर् ज्ञान-विरोधित्वे, सत्त्वस्य ज्ञान-हेतुत्वे च प्रमाणं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That pāpa (or sin) is obstructive to the origination of knowledge, is understood from the scriptural passage—"He of Himself induces him, whom He wishes to lead downwards, to do work which is not good." [Kauṣ. Up. III. 9].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पाप की ज्ञानोदय-विरोधिता "जिसको अधोगति देना चाहते हैं उससे भगवान् ही पाप कराते हैं।" इस श्रुति से ज्ञात होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4780,9 +5071,22 @@ That pāpa (or sin) is obstructive to the origination of knowledge, is understoo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That passion and darkness veil the knowledge of truth while goodness on the other hand gives rise to it, the Divine one has declared himself, in the passage 'From goodness springs knowledge' (Bha. Gī. XIV, 17). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is declared by the Lord Himself in the following and other passages that rajas and tamas veil true knowledge and that sattva is the means of (acquiring) true knowledge:—"Knowledge results from sattva." [B.G. XIV. 17].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+रज और तम की ज्ञानावरणता तथा सत्त्व की यथार्थ ज्ञानहेतुता का प्रतिपादन स्वयं भगवान् ने ही "सत्त्वात्संजायते ज्ञानम्" इत्यादि से किया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4795,16 +5099,6 @@ That passion and darkness veil the knowledge of truth while goodness on the othe
 रजस्-तमसोस् तथात्वं दर्शयति रज इति ।  
 एव इत्याप्ततमत्व-सूचनम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is declared by the Lord Himself in the following and other passages that rajas and tamas veil true knowledge and that sattva is the means of (acquiring) true knowledge:—"Knowledge results from sattva." [B.G. XIV. 17].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-रज और तम की ज्ञानावरणता तथा सत्त्व की यथार्थ ज्ञानहेतुता का प्रतिपादन स्वयं भगवान् ने ही "सत्त्वात्संजायते ज्ञानम्" इत्यादि से किया है,
-</details>
 </details>
 
 #### निगमनम्
@@ -4816,9 +5110,22 @@ It is declared by the Lord Himself in the following and other passages that raja
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence, in order that knowledge may arise, evil works have to be got rid of, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And therefore, to give rise to the genesis of knowledge, sinful work (karma) has to be destroyed.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए ज्ञानोदय के लिए पाप कर्म का निरसन आवश्यक है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4841,16 +5148,6 @@ Hence, in order that knowledge may arise, evil works have to be got rid of,
 रजस्-तमसोर् इति - ततः किं प्रस्तुतस्य कर्मापेक्षितत्वस्येत्यत्राह - **अतश् चेति** ।  
 अतः - पापस्य ज्ञान-विरोधित्व-वचनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And therefore, to give rise to the genesis of knowledge, sinful work (karma) has to be destroyed.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए ज्ञानोदय के लिए पाप कर्म का निरसन आवश्यक है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4860,9 +5157,22 @@ And therefore, to give rise to the genesis of knowledge, sinful work (karma) has
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this is effected by the performance of acts of religious duty not aiming at some immediate result (such as the heavenly world and the like); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Its destruction results from duty (dharma) performed without attachment to results.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसका निराकरण अनासक्त फल वाले कर्मानुष्ठान से ही हो सकता है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4879,16 +5189,6 @@ and this is effected by the performance of acts of religious duty not aiming at 
 
 अनुष्ठितेन न तु ज्ञानमात्रेणेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Its destruction results from duty (dharma) performed without attachment to results.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसका निराकरण अनासक्त फल वाले कर्मानुष्ठान से ही हो सकता है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4902,9 +5202,24 @@ Its destruction results from duty (dharma) performed without attachment to resul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 according to the text 'by works of religious duty he discards all evil.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To that effect is this scriptural statement (Note 23):—"By means of duty (dharma) he gets rid of pāpa (or sin)." [M. Nār. 22. 1].
+
+> **Note 23:** The reference given above is according to Jacob's Concordance to the Upaniṣads.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि श्रुति वाक्य भी है— "धर्म से पापों का निरसन होता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4947,18 +5262,6 @@ according to the text 'by works of religious duty he discards all evil.'
 प्रवृत्ति-निमित्त-साधारण्यात् न हि काम्य-फलदत्वं धर्म-शब्दार्थः, अलौकिकेष्टासाधारण-साधनेनालौकिकानिष्टासाधारण-कारणम् अपनुदेद् इति ह्यर्थः स्यात्,  
 ततश् च मुमुक्षुं प्रति काम्यकर्मणो ऽनिष्ट-फलत्वेन धर्म-शब्द-वाच्यत्वायोगात् पाप-शब्द-वाच्यान्तर्भावाच् च पक्ष-धर्मता-बलाद् अनभिसंहित-फलेन धर्मेण पुण्य-पापयोर् उभयोर् अपनोद्यत्वमुक्तं स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To that effect is this scriptural statement (Note 23):—"By means of duty (dharma) he gets rid of pāpa (or sin)." [M. Nār. 22. 1].
-
-> **Note 23:** The reference given above is according to Jacob's Concordance to the Upaniṣads.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि श्रुति वाक्य भी है— "धर्म से पापों का निरसन होता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4969,9 +5272,22 @@ To that effect is this scriptural statement (Note 23):—"By means of duty (dhar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Knowledge which is the means of reaching Brahman, thus requires the works prescribed for the different āśramas; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus that knowledge which is the means of attaining the Brahman desiderates all the works enjoined in connection with the various āśramas (or stages of life).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार ब्रह्म प्राप्ति का साधन ज्ञान आश्रमकर्म अपेक्षित सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5001,16 +5317,6 @@ Knowledge which is the means of reaching Brahman, thus requires the works prescr
 
 एवम् - उपाय-प्रतिबन्ध-निरासार्थं सर्वाश्रमिणां तत् तद् आश्रम् अधर्माङ्गकोपासनाधिकारस्य वक्ष्यमाणत्वं हृदि निधाय सर्वाश्रमकर्मापेक्षमित्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus that knowledge which is the means of attaining the Brahman desiderates all the works enjoined in connection with the various āśramas (or stages of life).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार ब्रह्म प्राप्ति का साधन ज्ञान आश्रमकर्म अपेक्षित सिद्ध होता है।
-</details>
 </details>
 
 ### कर्म-मीमांसापेक्षा
@@ -5025,9 +5331,22 @@ Thus that knowledge which is the means of attaining the Brahman desiderates all 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence the systematic enquiry into works (i. e. the Pūrva Mīmāṁsā)--from which we ascertain the nature of the works required and also the transitoriness and limitation of the fruits of mere works – forms a necessary antecedent to the systematic enquiry into Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, as the knowledge of the true nature of the works so desiderated, and also the knowledge of the small and impermanent character of the results of mere works, are (both) conclusively dealt with in the Karma-mīmāṁsā, that (Mīmāṁsā) alone has to be mentioned as the necessary antecedent of the enquiry into the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपेक्षित कर्म का स्वरूप तथा उपासना रहित कर्मों की अल्प अस्थिर फलता का स्वरूपज्ञान कर्ममीमांसा से ही होता है, इसीलिए कर्ममीमांसा को ब्रह्ममीमांसा का पूर्वापेक्षित कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5050,16 +5369,6 @@ and hence the systematic enquiry into works (i. e. the Pūrva Mīmāṁsā)--fro
 
 नित्यानित्य-वस्तु-विवेकादयश् चेति - **चस्त्व्-अर्थः प्रत्युतेति** यावत् मीमांसा-श्रवणम् अन्तरेण - कर्म-ब्रह्म-मीमांसा-श्रवणमन्तरेणेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, as the knowledge of the true nature of the works so desiderated, and also the knowledge of the small and impermanent character of the results of mere works, are (both) conclusively dealt with in the Karma-mīmāṁsā, that (Mīmāṁsā) alone has to be mentioned as the necessary antecedent of the enquiry into the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपेक्षित कर्म का स्वरूप तथा उपासना रहित कर्मों की अल्प अस्थिर फलता का स्वरूपज्ञान कर्ममीमांसा से ही होता है, इसीलिए कर्ममीमांसा को ब्रह्ममीमांसा का पूर्वापेक्षित कहा गया है।
-</details>
 </details>
 
 ## ४-साधनेषु कर्म-मीमांसापेक्षा
@@ -5073,9 +5382,22 @@ Hence, as the knowledge of the true nature of the works so desiderated, and also
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover the discrimination of permanent and non-permanent things, &c. (i.e. the tetrad of 'means' mentioned above, p. 11) cannot be accomplished without the study of the Mīmāṁsā; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the discrimination of the eternal and the non-eternal things, etc., do not come into existence without the 'hearing' of the (whole of the) Mīmāṁsā;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नित्य अनित्य वस्तु का विवेक आदि कर्ममीमांसा के सुने बिना हो नहीं सकता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5136,16 +5458,6 @@ Moreover the discrimination of permanent and non-permanent things, &c. (i.e. the
 एवं तत्तधिकरण-न्यायानुगृहीत-श्रुति-वाक्य-समुदाय-जन्या या प्रमितिर् उपायोपेय-विषया सा साध्या,  
 तत् तद् अवान्तर-वाक्यार्थ-निश्चयैस् तत्-समुदाय-रूपमहावाक्यार्थ-निश्चयः साध्य इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the discrimination of the eternal and the non-eternal things, etc., do not come into existence without the 'hearing' of the (whole of the) Mīmāṁsā;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नित्य अनित्य वस्तु का विवेक आदि कर्ममीमांसा के सुने बिना हो नहीं सकता,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5156,9 +5468,22 @@ Moreover, the discrimination of the eternal and the non-eternal things, etc., do
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for unless we ascertain all the distinctions of fruits of works, means, modes of procedure and qualification (on the part of the agent) we can hardly understand the true nature of works, their fruits, the transitoriness or non-transitoriness of the latter, the permanence of the Self, and similar matters. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because, without coming to a decision regarding the particulars bearing on the fruits (of works), on the means (of performing them), on the modus operandi, and on the persons qualified (to perform them), it is difficult to understand the true nature of works, their results, the permanence or impermanence thereof, and the eternity of the self, and such other things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्थिरतर फल साधन विषयक कर्तव्यता के लिए विशेष निश्चय आवश्यक है, उसके बिना कर्म का स्वरूप तथा उसके फल की स्थिरता और अस्थिरता रूपी नित्यता और अनित्यता जानना कठिन होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5267,16 +5592,6 @@ for unless we ascertain all the distinctions of fruits of works, means, modes of
 साधनत्वम्, चः समुच्चये - विनियोगावसेयम् ।  
 विनियोगः - अङ्गत्व-ज्ञापनम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because, without coming to a decision regarding the particulars bearing on the fruits (of works), on the means (of performing them), on the modus operandi, and on the persons qualified (to perform them), it is difficult to understand the true nature of works, their results, the permanence or impermanence thereof, and the eternity of the self, and such other things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्थिरतर फल साधन विषयक कर्तव्यता के लिए विशेष निश्चय आवश्यक है, उसके बिना कर्म का स्वरूप तथा उसके फल की स्थिरता और अस्थिरता रूपी नित्यता और अनित्यता जानना कठिन होगा।
-</details>
 </details>
 
 ### विनियोगे
@@ -5288,9 +5603,22 @@ because, without coming to a decision regarding the particulars bearing on the f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That those conditions (viz. nityānityavastuviveka, śama, dama, &c.) are 'means' must be determined on the basis of viniyoga ('application' which determines the relation of principal and subordinate matters – angin and anga); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That these also (viz., the discrimination of the eternal and the non-eternal things, etc.) form the means (for acquiring the knowledge of the Brahman), is understood from their prescribed auxiliary use;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शम आदि ब्रह्मज्ञान के साधनों के विनियोग का ज्ञान भी इसी कर्ममीमांसा से हो सकता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5313,16 +5641,6 @@ That those conditions (viz. nityānityavastuviveka, śama, dama, &c.) are 'means
 अथाभ्युच्चय-हेतुम् आह - **उद्गीथादि** इति ।  
 समृद्धिः - अप्रतिबद्ध-फलत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That these also (viz., the discrimination of the eternal and the non-eternal things, etc.) form the means (for acquiring the knowledge of the Brahman), is understood from their prescribed auxiliary use;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शम आदि ब्रह्मज्ञान के साधनों के विनियोग का ज्ञान भी इसी कर्ममीमांसा से हो सकता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5332,9 +5650,22 @@ That these also (viz., the discrimination of the eternal and the non-eternal thi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this viniyoga which depends on direct scriptural statement (śruti), inferential signs (linga), and so on, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and their prescribed auxiliary use is learnt from scriptural passages, from the bases of logical inference, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्ममीमांसा शास्त्र के तृतीय अध्याय में वर्णित श्रुतिलिङ्ग आदि के आधार पर ही विनियोग का ज्ञान होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5346,16 +5677,6 @@ and this viniyoga which depends on direct scriptural statement (śruti), inferen
 
 ततः किमित्यत्राह - **विनियोगश् चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and their prescribed auxiliary use is learnt from scriptural passages, from the bases of logical inference, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्ममीमांसा शास्त्र के तृतीय अध्याय में वर्णित श्रुतिलिङ्ग आदि के आधार पर ही विनियोग का ज्ञान होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5365,9 +5686,17 @@ and their prescribed auxiliary use is learnt from scriptural passages, from the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 is treated of in the third book of the Pūrva Mīmāṁsā-sūtras. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This (use of works) has to be made out from the third chapter (of the Pūrvamīmāṁsā).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5398,11 +5727,6 @@ is treated of in the third book of the Pūrva Mīmāṁsā-sūtras.
 एतन्-न्याय-सापेक्षत्वं सङ्कर्ष-सापेक्षत्वं च ब्रह्म-विचारे तत्र तत्र द्रष्टव्यम्;  
 तस्मात् स च तार्तीय इति प्रदर्शनार्थम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This (use of works) has to be made out from the third chapter (of the Pūrvamīmāṁsā).
-</details>
 </details>
 
 ## उपासना-कर्म-चिन्तनीयता
@@ -5416,9 +5740,22 @@ This (use of works) has to be made out from the third chapter (of the Pūrvamīm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And further we must, in this connexion, consider also the meditations on the Udgītha and similar things – which, although aiming at the success of works, are of the nature of reflections on Brahman (which is viewed in them under various forms)--and as such have reference to knowledge of Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The worship of the Udgītha, etc., although it (merely) serves the purpose of adding to works, really stands in need of the knowledge of the Brahman, because it (viz., that worship) has to assume the form of the contemplation of the Brahman, and so has to be discussed here (i.e., in the Brahma-mīmāṁsā) alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उद्गीथ आदि उपासनाएँ कर्म समृद्धि की द्योतिका होते हुए भी ब्रह्मदृष्ट रूप होने से ब्रह्मज्ञान में अपेक्षित हैं, इसका विचार भी कर्ममीमांसा में ही किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5442,16 +5779,6 @@ And further we must, in this connexion, consider also the meditations on the Udg
 अब्रह्मणि ब्रह्मत्वेन दृष्टिर् ब्रह्म-दृष्टिः, ब्रह्म-दृष्टि-रूपत्वात् ब्रह्म-ज्ञानसापेक्षाणीत्यर्थः ।  
 इतिर् हेतौ - इहैव चिन्तनीयानि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The worship of the Udgītha, etc., although it (merely) serves the purpose of adding to works, really stands in need of the knowledge of the Brahman, because it (viz., that worship) has to assume the form of the contemplation of the Brahman, and so has to be discussed here (i.e., in the Brahma-mīmāṁsā) alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उद्गीथ आदि उपासनाएँ कर्म समृद्धि की द्योतिका होते हुए भी ब्रह्मदृष्ट रूप होने से ब्रह्मज्ञान में अपेक्षित हैं, इसका विचार भी कर्ममीमांसा में ही किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5462,9 +5789,22 @@ The worship of the Udgītha, etc., although it (merely) serves the purpose of ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those works also (with which these meditations are connected) aim at no special results of their own, and produce and help to perfect the knowledge of Brahman: they are therefore particularly connected with the enquiry into Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And those works also (viz., the worship and meditation of the Udgītha, etc.), performed without attachment to results, produce the knowledge of the Brahman; and because they thus come to resemble that (knowledge) in character, they are very appropriately dealt with here alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे कर्म भी निष्काम भाव से अनुष्ठित होने पर ब्रह्मविद्योत्पादक होते हैं, उद्गीथ आदि उपासनाएँ उन निष्काम कर्मों में उत्कर्ष प्रदान करती हैं, इसलिए उन सबकी इस ब्रह्म मीमांसा में संगति है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5511,16 +5851,6 @@ Those works also (with which these meditations are connected) aim at no special 
 अत एव शक्यत्वाद् उद्गीथाद्य्-उपासनान्य् उपनिषद्-भागे विहितानि, अत एव ब्रह्म-मीमांसायां निरूपितानि च,  
 एवं वेदान्त-भाग-विहितत्व-ब्रह्म-मीमांसा-विचारितत्व-शक्यत्व-रूप-वैषम्य-त्रय-विशेषिताया उभयापेक्षाया उत्तर-भाग एव विद्यमानत्वात् तन्-निबन्धना सुतरां सङ्गतिस्तत्रैवेत्य् अभिप्रायेण "सुतराम् इहैव सङ्गतानि"त्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And those works also (viz., the worship and meditation of the Udgītha, etc.), performed without attachment to results, produce the knowledge of the Brahman; and because they thus come to resemble that (knowledge) in character, they are very appropriately dealt with here alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे कर्म भी निष्काम भाव से अनुष्ठित होने पर ब्रह्मविद्योत्पादक होते हैं, उद्गीथ आदि उपासनाएँ उन निष्काम कर्मों में उत्कर्ष प्रदान करती हैं, इसलिए उन सबकी इस ब्रह्म मीमांसा में संगति है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5530,9 +5860,22 @@ And those works also (viz., the worship and meditation of the Udgītha, etc.), p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that these meditations presuppose an understanding of the nature of works is admitted by every one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it is agreed on all hands that they (viz., the meditation of the Udgītha and other such meditations) depend upon the knowledge of the true nature of (ritualistic) works.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा उन उद्गीथ आदि की कर्मसापेक्षता भी सर्वसम्मत सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5582,15 +5925,5 @@ And that these meditations presuppose an understanding of the nature of works is
 वाक्यार्थ-ज्ञानस्यैव मोक्षोपायत्वं प्रत्यक्ष-विरोध-शास्त्र-विरोधाभ्यां निरस्तम् ।  
 तत्र निवर्त्य-वासनाया निवर्त्तकोत्पत्ति-प्रतिबन्धकत्वाभावेन श्रवणादेर् भेद-वासना-निरासार्थम् अनपेक्षितत्वात् तद्-वैयर्थ्य-परिहारस्यानुपपन्नत्वाच् छ्रवणादि-क्रमोन्निद्रवाक्यजा धीर्विमोचिकेत्येतद् अपि परास्तम् ।  
 साधन-चतुष्टयस्य पूर्व-वृत्तत्वे वस्तु-सामर्थ्यं नाम हेतुर् उक्तः, तद् उभयं पूर्वं न कृतम् ॥ इति लघु-सिद्धान्तः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it is agreed on all hands that they (viz., the meditation of the Udgītha and other such meditations) depend upon the knowledge of the true nature of (ritualistic) works.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा उन उद्गीथ आदि की कर्मसापेक्षता भी सर्वसम्मत सिद्ध होती है।
 </details>
 </details>

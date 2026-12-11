@@ -12,12 +12,9 @@ title = "३२ जगद्वाचित्वाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अधिकरणार्थः – जगत् परब्रह्मकारणकमेव, न पुरुषपदवाच्यजीवकारणकम्
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa V — Jagadvāchitvādhikaraṇa**
 </details>
@@ -25,6 +22,12 @@ title = "३२ जगद्वाचित्वाधिकरणम्"
 <details><summary>ललित-कृष्णः</summary>
 
 **५. जगद्वाचित्वाधिकरण**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अधिकरणार्थः – जगत् परब्रह्मकारणकमेव, न पुरुषपदवाच्यजीवकारणकम्
 </details>
 </details>
 
@@ -37,9 +40,19 @@ title = "३२ जगद्वाचित्वाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16. Because it denotes the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 16. Jagadvāchitvāt (125)**
+
+(The Brahman is the only cause of the world) because (the word 'karman' in the context) denotes the world as an effect (produced by Him).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -50,13 +63,6 @@ title = "३२ जगद्वाचित्वाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 जगद्वाचित्वात् ॥ १-४-१६ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 16. Jagadvāchitvāt (125)**
-
-(The Brahman is the only cause of the world) because (the word 'karman' in the context) denotes the world as an effect (produced by Him).
 </details>
 </details>
 
@@ -74,9 +80,22 @@ title = "३२ जगद्वाचित्वाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sānkhya comes forward with a further objection. Although the Vedānta-texts teach an intelligent principle to be the cause of the world, they do not present to us as objects of knowledge anything that could be the cause of the world, apart from the Pradhāna and the soul as established by the Sānkhya-system.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Sāṅkhya again raises the following objection (here). No doubt the Vedānta passages declare an intelligent being to be the cause of the world; nevertheless, other than the pradhāna and the puruṣa, which are postulated in the system (of Kapila), nothing which is the cause of the world comes out from those passages to be the object of knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सांख्यवादी पुनः प्रतिपक्षी होकर उठते हैं — यद्यपि वेदान्त वाक्यों में चेतन को ही जगत् कारण रूप से प्रतिपादित किया गया है, तथापि उनमें सांख्य तंत्र सिद्ध प्रधान पुरुष के अतिरिक्त, कोई अन्य वस्तु जगत् कारणरूप से नहीं प्रतीत होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -107,16 +126,6 @@ The Sānkhya comes forward with a further objection. Although the Vedānta-texts
 "तौ ह सुप्तं पुरुषम्" इत्याद्य्-अवगते जीव-मुख्य-प्राण-लिङ्गे पुण्यापुण्य-वाचिताम् उपोद्बलयतो नेति ।  
 किम् एते लिङ्गे जीव-बोधनार्थे ? उत "क्व वा" इत्यादि-प्रश्न-प्रतिवचनाभ्यां जीवातिरिक्त-ब्रह्म-बोधन-परे ?
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Sāṅkhya again raises the following objection (here). No doubt the Vedānta passages declare an intelligent being to be the cause of the world; nevertheless, other than the pradhāna and the puruṣa, which are postulated in the system (of Kapila), nothing which is the cause of the world comes out from those passages to be the object of knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांख्यवादी पुनः प्रतिपक्षी होकर उठते हैं — यद्यपि वेदान्त वाक्यों में चेतन को ही जगत् कारण रूप से प्रतिपादित किया गया है, तथापि उनमें सांख्य तंत्र सिद्ध प्रधान पुरुष के अतिरिक्त, कोई अन्य वस्तु जगत् कारणरूप से नहीं प्रतीत होती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -134,9 +143,22 @@ The Sāṅkhya again raises the following objection (here). No doubt the Vedānt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the Kaushītakins declare in their text, in the dialogue of Bālāki and Ajātaśatru, that none but the enjoying (individual) soul is to be known as the cause of the world, 'Shall I tell you Brahman? He who is the maker of those persons and of whom this is the work (or "to whom this work belongs") he indeed is to be known' (Kau. Up. IV, 19).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, in the dialogue between Bālāki and Ajātaśatru, the Kauṣītakins read in their scriptures that the puruṣa (or the individual self), who is the enjoyer himself and the cause (of the world), is the object of knowledge in the context beginning with, "I shall teach you the Brahman," and ending with, "He, indeed, O Bālāki, who is the creator of these puruṣas, and whose karma indeed this is—he has surely to be known" (Kauṣ. Up. IV. 18).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कौषीतकि शाखा के बालाकि और अजातशत्रु के कथोपकथन में, भोक्ता को ही, कारण रूप से, ज्ञातव्य बतलाया गया है। "तुझे ब्रह्मोपदेश करता हूँ" इत्यादि से प्रारंभ करके "हे बालाकि ! जो इस पुरुष समुदाय का कर्त्ता है, एवं जगत् जिसका कार्य है, वही ज्ञातव्य तत्त्व है"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -149,16 +171,6 @@ For the Kaushītakins declare in their text, in the dialogue of Bālāki and Aj�
 यदा जीव-बोधनार्थे, तदा तयोः पुण्यापुण्य-वाचित्वोत्तम्भकत्वेन पृथङ्निर्देशावैयर्थ्याय कर्म-शब्दस्य पुण्यापुण्य-वाचित्वोपपत्तेस् तत्-सम्बन्धी कर्ता पुरुष इति बालाक्यजातशत्रु-संवादस्य जीव-परत्वात् सर्व-वेदान्त-वेद्यो भोक्ता पुरुष इति फलितं स्यात् ।  
 
 यदा ब्रह्म-प्रतिबोधन-परे, तदा तयोर् लिङ्गयोः पुण्यापुण्य-वाचित्वोत्तम्भकत्वाभावाद् एतच्छब्द-सामानाधिकरण्येन इह कर्म-शब्दस्य जगद्-वाचित्वात् तत्-कर्ता जीव-विलक्षण इति बालाक्यजातशत्रु-संवादस्य परमात्म-विषयतया सर्व-वेदान्त-वेद्यः परमात्मेति सिद्ध्यति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, in the dialogue between Bālāki and Ajātaśatru, the Kauṣītakins read in their scriptures that the puruṣa (or the individual self), who is the enjoyer himself and the cause (of the world), is the object of knowledge in the context beginning with, "I shall teach you the Brahman," and ending with, "He, indeed, O Bālāki, who is the creator of these puruṣas, and whose karma indeed this is—he has surely to be known" (Kauṣ. Up. IV. 18).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कौषीतकि शाखा के बालाकि और अजातशत्रु के कथोपकथन में, भोक्ता को ही, कारण रूप से, ज्ञातव्य बतलाया गया है। "तुझे ब्रह्मोपदेश करता हूँ" इत्यादि से प्रारंभ करके "हे बालाकि ! जो इस पुरुष समुदाय का कर्त्ता है, एवं जगत् जिसका कार्य है, वही ज्ञातव्य तत्त्व है"।
 </details>
 </details>
 
@@ -174,9 +186,17 @@ Accordingly, in the dialogue between Bālāki and Ajātaśatru, the Kauṣītaki
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Bālāki at the outset proposes Brahman as the object of instruction, and when he is found himself not to know Brahman, Ajātaśatru instructs him about it, 'he indeed is to be known.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बालाकि ने उपक्रम में जिस ब्रह्म को जानने की अभिलाषा प्रकट की, बालाकि उस ब्रह्म को नहीं जानता ऐसा समझकर अजातशत्रु ने स्वतः ही उसे ब्रह्म संबंधी उपदेश उक्त वाक्य में दिया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -189,11 +209,6 @@ Bālāki at the outset proposes Brahman as the object of instruction, and when h
 विषये ऽर्थसिद्धे सति पूर्व-पक्षम् आह - **उपक्रमे** इति ।  
 प्रतिवचनस्य उपक्रमस्थ-ब्रह्म-विषयत्वेन ब्रह्मणो ऽन्यस्य जीवस्य कर्म-सम्बन्ध-परत्व-शङ्का निरस्ता ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बालाकि ने उपक्रम में जिस ब्रह्म को जानने की अभिलाषा प्रकट की, बालाकि उस ब्रह्म को नहीं जानता ऐसा समझकर अजातशत्रु ने स्वतः ही उसे ब्रह्म संबंधी उपदेश उक्त वाक्य में दिया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -205,9 +220,22 @@ Bālāki at the outset proposes Brahman as the object of instruction, and when h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But from the relative clause 'to whom this work belongs,' which connects the being to be known with work, we infer that by Brahman we have here to understand the enjoying soul which is the ruler of Prakr̥ti, not any other being. For no other being is connected with work;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is determined that the Brahman who is taught to be the object to be known, is the enjoying (or experiencing) puruṣa who presides over prakṛti by reason of his association with karma, as described in the statement, "whose karma indeed this is." It (viz., the object of knowledge here) is none other, because that (other, namely, the Brahman) is not admitted to be associated with karma (or the innate impression of works).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यही जिसका कर्म है" इत्यादि वाक्य में, कर्म के साथ संबंधित होने से यह निश्चित होता है कि — ज्ञातव्यरूप से उपदिष्ट ब्रह्म तत्त्व, सांख्य सम्मत प्रकृति प्रेरक, भोक्ता पुरुष से भिन्न, कोई दूसरा नहीं है ऐसा प्रतीत होता है। उक्त प्रसंग में जिस ब्रह्म का उल्लेख किया गया है, वह परब्रह्म नहीं हो सकता, क्योंकि — परब्रह्म का कहीं भी कर्म के साथ संबंध नहीं बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -226,16 +254,6 @@ But from the relative clause 'to whom this work belongs,' which connects the bei
 ततः किम् इत्य् अत्राह - **यस्ये**ति ।  
 **नार्थान्तरम्** - प्रकृतिवन् नेश्वरो ऽपीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is determined that the Brahman who is taught to be the object to be known, is the enjoying (or experiencing) puruṣa who presides over prakṛti by reason of his association with karma, as described in the statement, "whose karma indeed this is." It (viz., the object of knowledge here) is none other, because that (other, namely, the Brahman) is not admitted to be associated with karma (or the innate impression of works).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यही जिसका कर्म है" इत्यादि वाक्य में, कर्म के साथ संबंधित होने से यह निश्चित होता है कि — ज्ञातव्यरूप से उपदिष्ट ब्रह्म तत्त्व, सांख्य सम्मत प्रकृति प्रेरक, भोक्ता पुरुष से भिन्न, कोई दूसरा नहीं है ऐसा प्रतीत होता है। उक्त प्रसंग में जिस ब्रह्म का उल्लेख किया गया है, वह परब्रह्म नहीं हो सकता, क्योंकि — परब्रह्म का कहीं भी कर्म के साथ संबंध नहीं बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,9 +263,22 @@ It is determined that the Brahman who is taught to be the object to be known, is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 work, whether meritorious or the contrary, belongs to the individual soul only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this karma, which is characterised as merit (puṇya) and demerit (apuṇya), accrues only to the individual soul.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुण्य पाप लक्षण वाले कर्म का संबंध तो क्षेत्रज्ञ (जीव) से ही हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -262,16 +293,6 @@ work, whether meritorious or the contrary, belongs to the individual soul only.
 अत्रानन्दमयाधिकरणाक्षेपः फलितः ।  
 पाद-सङ्गतिः पूर्ववद् भोक्तृ-पुरुष-प्रतिपादन-च्छायानुसारि-वाक्य-विषयत्वात् कर्तृत्वस्य जीवे सम्भव-रूप-पूर्व-पक्ष-हेतु-वशाद् अयोग-व्यवच्छेदाक्षेपः फलितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this karma, which is characterised as merit (puṇya) and demerit (apuṇya), accrues only to the individual soul.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुण्य पाप लक्षण वाले कर्म का संबंध तो क्षेत्रज्ञ (जीव) से ही हो सकता है।
-</details>
 </details>
 
 ## क्षेत्रज्ञेतरस्य वेदितव्यत्वोक्तिशङका
@@ -284,9 +305,22 @@ And this karma, which is characterised as merit (puṇya) and demerit (apuṇya)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must you contest this conclusion on the ground that 'work' is here to be explained as meaning the object of activity, so that the sense of the clause would be 'he of whom this entire world, as presented by perception and the other means of knowledge, is the work.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It should not be urged that by etymologically interpreting the word 'karma' here to mean 'that which is produced', the expression 'etat karma' (or 'this karma') denotes the (phenomenal) world, which is presented to consciousness by perception and all the other means of true knowledge, and that, since it is he, whose work the whole world is, who has to be known, an entity different from the individual soul is itself to be understood here:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा नहीं कह सकते कि — जो किया जाय उसे कर्म कहते हैं, इस व्याख्या के अनुसार, प्रत्यक्ष आदि प्रमाणों से सिद्ध जगत् ही, इस ब्रह्म के कर्म के रूप में बतलाया गया है। "जिसका यह सारा जगत् कर्म है, वही ज्ञातव्य है" इत्यादि में क्षेत्रज्ञ से विलक्षण, परब्रह्म ही प्रतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -297,16 +331,6 @@ Nor must you contest this conclusion on the ground that 'work' is here to be exp
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सिद्धान्तम् आशङ्क्याह - **न चे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It should not be urged that by etymologically interpreting the word 'karma' here to mean 'that which is produced', the expression 'etat karma' (or 'this karma') denotes the (phenomenal) world, which is presented to consciousness by perception and all the other means of true knowledge, and that, since it is he, whose work the whole world is, who has to be known, an entity different from the individual soul is itself to be understood here:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा नहीं कह सकते कि — जो किया जाय उसे कर्म कहते हैं, इस व्याख्या के अनुसार, प्रत्यक्ष आदि प्रमाणों से सिद्ध जगत् ही, इस ब्रह्म के कर्म के रूप में बतलाया गया है। "जिसका यह सारा जगत् कर्म है, वही ज्ञातव्य है" इत्यादि में क्षेत्रज्ञ से विलक्षण, परब्रह्म ही प्रतीत होता है।
 </details>
 </details>
 
@@ -322,9 +346,22 @@ It should not be urged that by etymologically interpreting the word 'karma' here
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For in that case the separate statements made in the two clauses, 'who is the maker of those persons' and 'of whom this is the work,' would be devoid of purport (the latter implying the former). Moreover, the generally accepted meaning of the word 'karman,' both in Vedic and worldly speech, is work in the sense of good and evil actions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+for then the two separate descriptions, "He, indeed, O Bālāki, who is the creator of these puruṣas" and "whose karma, indeed, this is", would become purposeless. And further there is the reason that both in ordinary usage and in the Vedas the word 'karma' is well known to denote only that karma which is of the nature of merit (puṇya) and demerit (pāpa).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा मानने पर तो "हे बालाकि ! जो इन पुरुषों का कर्त्ता है, एवं यह जगत् जिसका कर्म है" इत्यादि में किया गया कर्ता और कर्म का पृथक् निर्देश ही व्यर्थ हो जायेगा। कर्म शब्द की, लोक और वेद में पाप और पुण्य रूप कर्म से ही प्रसिद्धि है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -343,16 +380,6 @@ For in that case the separate statements made in the two clauses, 'who is the ma
 हेत्वन्तरम् आह - **कर्म-शब्दस्य चे**ति ।  
 रूढिर् हि योगाद् बलीयसीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-for then the two separate descriptions, "He, indeed, O Bālāki, who is the creator of these puruṣas" and "whose karma, indeed, this is", would become purposeless. And further there is the reason that both in ordinary usage and in the Vedas the word 'karma' is well known to denote only that karma which is of the nature of merit (puṇya) and demerit (pāpa).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा मानने पर तो "हे बालाकि ! जो इन पुरुषों का कर्त्ता है, एवं यह जगत् जिसका कर्म है" इत्यादि में किया गया कर्ता और कर्म का पृथक् निर्देश ही व्यर्थ हो जायेगा। कर्म शब्द की, लोक और वेद में पाप और पुण्य रूप कर्म से ही प्रसिद्धि है।
-</details>
 </details>
 
 ## जीवे सर्वकर्तृत्वोपपत्तिः
@@ -365,9 +392,22 @@ for then the two separate descriptions, "He, indeed, O Bālāki, who is the crea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as the origination of the world is caused by actions of the various individual souls, the designation of 'maker of those persons' also suits only the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, since the world is created on the basis of the various kinds of karma of the various 'enjoyers' thereof, the expression, "(He) who is the creator of these puruṣas," is appropriately applicable only to the enjoying individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विभिन्न भोक्ताओं के कर्मानुसार ही जगत् की उत्पत्ति होती है, इस नियम के अनुसार "इन सब पुरुषों का कर्त्ता" इत्यादि वक्तव्य से, भोक्ता संबंधी कर्म ही, सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -384,16 +424,6 @@ And as the origination of the world is caused by actions of the various individu
 
 सर्व-कर्तृत्वं कथम् इत्य् अत्राह - **तत्-तद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, since the world is created on the basis of the various kinds of karma of the various 'enjoyers' thereof, the expression, "(He) who is the creator of these puruṣas," is appropriately applicable only to the enjoying individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विभिन्न भोक्ताओं के कर्मानुसार ही जगत् की उत्पत्ति होती है, इस नियम के अनुसार "इन सब पुरुषों का कर्त्ता" इत्यादि वक्तव्य से, भोक्ता संबंधी कर्म ही, सिद्ध होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,9 +436,24 @@ Moreover, since the world is created on the basis of the various kinds of karma 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning of the whole passage therefore is 'He who is the cause of the different persons that have their abode in the disc of the sun, and so on, and are instrumental towards the retributive experiences of the individual souls; and to whom there belongs karman, good and evil, to which there is due his becoming such a cause; he indeed is to be known, _his_ essential nature is to be cognised in distinction from Prakr̥ti.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the meaning is this. He (i.e., the individual self) who is the cause of these puruṣas, that is, of those who dwell in the orb of the sun and elsewhere, who constitute the objects of enjoyment and the auxiliary implements of enjoyment in relation to the individual selves, and to whom (conceived as the cause of the world) belongs the karma which is characterised as merit and demerit, and which forms the means of his being such a cause—"he has surely to be known": that is, his essential nature (in his pure state) has to be known as being distinct from prakṛti. (Note 661)
+
+> **Note 661:** The Sāṅkhya view is that the individual selves become the objects of enjoyment to one another through their karma, and that creation takes place for the working out of this karma. Knowledge of the real nature of the self as distinct from prakṛti is required for liberation. They rely on the customary or conventional meaning of the word, 'karma'. The individual self alone is associated with karma in this sense. It is the self in its pure state who has to be known. But this self is pointed out by reference to its whilom association with karma.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रसंग से यह तात्पर्य निकलता है कि, जो आदित्य मंडल आदि में स्थित हैं, एवं जीव के भोग्य और भोगोपकरण रूप इन पुरुषों के कारण हैं तथा कारण भाव के हेतुभूत, पाप और पुण्य कर्म वाले हैं, उन्हें ही जानना चाहिए, अर्थात् उनके स्वरूप को, प्रकृति से भिन्न रूप से जानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -429,18 +474,6 @@ The meaning of the whole passage therefore is 'He who is the cause of the differ
 इह निर्दिष्टानां भोक्तॄणाम् अनिर्दिष्टानां च तत्-सजातीयानां ज्ञाततया नोपदेष्टव्यत्वं न च वेदितव्यत्वम् इत्य् अत्राह - **तद् अयम् अर्थ** इति ।  
 कर्तृत्वे हेतुः क इत्य् अपेक्षायां "यस्य वैतत् कर्मे"ति कर्मित्वोपपादनं शुद्ध-स्वरूपं चाविदितं कर्म-सम्बन्धस् तूपलक्षणम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the meaning is this. He (i.e., the individual self) who is the cause of these puruṣas, that is, of those who dwell in the orb of the sun and elsewhere, who constitute the objects of enjoyment and the auxiliary implements of enjoyment in relation to the individual selves, and to whom (conceived as the cause of the world) belongs the karma which is characterised as merit and demerit, and which forms the means of his being such a cause—"he has surely to be known": that is, his essential nature (in his pure state) has to be known as being distinct from prakṛti. (Note 661)
-
-> **Note 661:** The Sāṅkhya view is that the individual selves become the objects of enjoyment to one another through their karma, and that creation takes place for the working out of this karma. Knowledge of the real nature of the self as distinct from prakṛti is required for liberation. They rely on the customary or conventional meaning of the word, 'karma'. The individual self alone is associated with karma in this sense. It is the self in its pure state who has to be known. But this self is pointed out by reference to its whilom association with karma.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रसंग से यह तात्पर्य निकलता है कि, जो आदित्य मंडल आदि में स्थित हैं, एवं जीव के भोग्य और भोगोपकरण रूप इन पुरुषों के कारण हैं तथा कारण भाव के हेतुभूत, पाप और पुण्य कर्म वाले हैं, उन्हें ही जानना चाहिए, अर्थात् उनके स्वरूप को, प्रकृति से भिन्न रूप से जानना चाहिए।
-</details>
 </details>
 
 ## जीवत्वस्य प्रकारान्तरेणोपपत्तिः
@@ -456,9 +489,22 @@ Therefore, the meaning is this. He (i.e., the individual self) who is the cause 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And also in what follows, 'The two came to a person who was asleep. He pushed him with a stick,' &c., what is said about the sleeping man being pushed, roused, &c., all points only to the individual soul being the topic of instruction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, later on in the context, it is said: "Both of them (viz., Bālāki and Ajātaśatru) went near a puruṣa (or person) who was fast asleep... then he (Ajātaśatru) struck him with a stick". (Kauṣ. Up. IV. 18). The act of going near a person who was fast asleep, the act of striking him with a stick and such other acts (which are here mentioned) are all such characteristics as indicate altogether the enjoying individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकरण के उत्तर भाग में कहा गया है कि — "वे दोनों सोए हुए पुरुष के निकट आए, और छड़ी से प्रहार किया" इत्यादि में सुप्त के पास आना और छड़ी के प्रहार से उठाना आदि, भोक्तृप्रतिपादन के ही चिह्न हैं [प्रकृत आत्मा देह इन्द्रिय आदि से भिन्न तत्त्व है, यह समझाने के लिए, अजातशत्रु बालाकि के साथ एक सोते पुरुष के पास जाकर छड़ी से मारने लगे, उसकी निद्रा भंग हो गई। इससे स्पष्ट हो गया कि यह आत्मा यदि भोक्ता न होता तो, छड़ी के स्पर्श से उसमें संज्ञा का संचार न होता, छड़ी का स्पर्श भी एक प्रकार का भोग ही है, तभी तो उसे संज्ञा प्राप्त हुई]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -469,16 +515,6 @@ And also in what follows, 'The two came to a person who was asleep. He pushed hi
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एवं कर्म-निमित्त-भोक्तृत्वाज् जीवत्वम् उक्तम् , तद् एव यष्टि-घातोत्थापनाच् छ्रेष्ठि-दृष्टान्तात् सुषुप्ति-प्रबोधादि-योगाच् चोपपादयति - **तथोत्तरत्रे**त्यादिना ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, later on in the context, it is said: "Both of them (viz., Bālāki and Ajātaśatru) went near a puruṣa (or person) who was fast asleep... then he (Ajātaśatru) struck him with a stick". (Kauṣ. Up. IV. 18). The act of going near a person who was fast asleep, the act of striking him with a stick and such other acts (which are here mentioned) are all such characteristics as indicate altogether the enjoying individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकरण के उत्तर भाग में कहा गया है कि — "वे दोनों सोए हुए पुरुष के निकट आए, और छड़ी से प्रहार किया" इत्यादि में सुप्त के पास आना और छड़ी के प्रहार से उठाना आदि, भोक्तृप्रतिपादन के ही चिह्न हैं [प्रकृत आत्मा देह इन्द्रिय आदि से भिन्न तत्त्व है, यह समझाने के लिए, अजातशत्रु बालाकि के साथ एक सोते पुरुष के पास जाकर छड़ी से मारने लगे, उसकी निद्रा भंग हो गई। इससे स्पष्ट हो गया कि यह आत्मा यदि भोक्ता न होता तो, छड़ी के स्पर्श से उसमें संज्ञा का संचार न होता, छड़ी का स्पर्श भी एक प्रकार का भोग ही है, तभी तो उसे संज्ञा प्राप्त हुई]।
 </details>
 </details>
 
@@ -493,17 +529,14 @@ Similarly, later on in the context, it is said: "Both of them (viz., Bālāki an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Further on also the text treats of the individual soul only, 'As the master feeds with his people, nay as his people feed on the master, thus does this conscious Self feed with the other Selfs.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथोपरिष्टादपि भोक्तैव प्रतिपाद्यते तद्यथा श्रेष्ठी स्वैर्भुङ्क्ते यथा वा स्वाश्श्रेष्ठिनं भुञ्जन्त्येवमेवैष प्रज्ञात्मैतैरात्मभिर्भुङ्क्ते एवमेवैत आत्मान एनं भुञ्जन्ति (कौषी.४.२०) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, further on also in the context, the enjoying individual self himself is dealt with as in the passage:—"Just as a rich merchant enjoys (life) in the company of his own people, or just as his own people enjoy the rich merchant—in this very same manner this intelligent self enjoys (its enjoyments) in the company of these selves; in this same manner (also) these selves enjoy that (self)". (Kauṣ. Up. IV. 20).
 </details>
@@ -511,6 +544,12 @@ Similarly, further on also in the context, the enjoying individual self himself 
 <details><summary>ललित-कृष्णः</summary>
 
 इसी प्रकार प्रकरण के पूर्व भाग में भी भोक्ता का प्रतिपादन किया गया है, जैसे — "सेठ जिस प्रकार धन का भोग करता है, ठीक उसी प्रकार यह प्रज्ञात्मा भी, इन देह इन्द्रिय आदि से भोग करता है, ये देहेन्द्रिय आदि भी उसका भोग करते हैं"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथोपरिष्टादपि भोक्तैव प्रतिपाद्यते तद्यथा श्रेष्ठी स्वैर्भुङ्क्ते यथा वा स्वाश्श्रेष्ठिनं भुञ्जन्त्येवमेवैष प्रज्ञात्मैतैरात्मभिर्भुङ्क्ते एवमेवैत आत्मान एनं भुञ्जन्ति (कौषी.४.२०) इति।
 </details>
 </details>
 
@@ -531,9 +570,24 @@ Similarly, further on also in the context, the enjoying individual self himself 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We must consider also the following passage – which contains the explanation given by Ajataśatru to Bālāki, who had been unable to say where the soul goes at the time of deep sleep – 'There are the arteries called Hitas. In these the person is; when sleeping he sees no dream, then he (or that, i.e. the aggregate of the sense-organs) becomes one with this prāṇa alone. Then speech goes to him with all names, &c., the mind with all thoughts. And when he awakes, then, as from a burning fire sparks proceed in all directions, thus from that Self the prāṇas proceed each towards its place, from the prāṇas the gods, from the gods the worlds.' The individual soul which passes through the states of dream, deep sleep and waking, and is that into which there are merged and from which there proceed speech and all the other organs, is here declared to be the abode of deep sleep 'then it (viz. the aggregate of the organs) becomes one in that prāṇa.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the things asked in the question, "Where, indeed, O Bālāki, was it that this person slept? Where was he then? and whence did he come?" (Kauṣ. Up. IV. 18), were unknown to him (i.e., Bālāki). Therefore, Ajātaśatru himself spoke to him thus:—"There are the veins called hitās: when a man is in deep sleep, then he resides in them; then he sees no dream-image; then it has attained union with this prāṇa itself (asmin prāṇa eva); then speech enters and becomes absorbed therein along with all names, the mind (or manas) enters and becomes absorbed therein along with all thoughts; when he wakes up, then, just as from a flaming fire sparks proceed in all directions, in the same manner, the prāṇas proceed towards their respective quarters from this self, from the prāṇas proceed the devas (or senses), and from the devas proceed the lokas (i.e., knowledge or objects of knowledge)" (Kauṣ. Up. IV. 19). That is, he (Ajātaśatru) says that this very individual self who exists in the conditions of dreamless sleep, dreaming and wakefulness, and who forms the abode into which speech and the other senses enter and out of which they emerge (this self) is the thing which forms the basis of dreamless sleep, (Note 662) in accordance with the statement "Athāsmin prāṇa eva ekadhā bhavati". (Kauṣ. Up. IV. 19).
+
+> **Note 662:** According to the Sāṅkhyas, Ajātaśatru's query in Kauṣ. Up. (IV. 18) is about the position of the individual self during deep, dreamless sleep. In IV. 19, he himself explains that all the activities of the senses etc. then come to rest in the soul and cease. (What is translated as "it has attained union" refers collectively to these activities.) The word 'prāṇa' first mentioned in singular number is the self. When mentioned for the second time in plural number, it denotes the five vital airs. Rāmānuja's interpretation of the passage is quite different; and it is stated later on.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "हे बालाकि ! यह जो पुरुष है, जब सोया था, तब कहाँ था, अब यह कहाँ से आया?" इस प्रश्न द्वारा बालाकि को अज्ञानी जानकर अजातशत्रु ने स्वयं ही उससे कहा — "हिता नाम की जो हृदय से संबद्ध शरीर में व्याप्त नाडियाँ हैं, उनके द्वारा, बुद्धि सहित हृदय में जाकर शयन करता है, सुषुप्ति में वह स्वप्न नहीं देखता, उस समय सारे प्राण एकत्र होकर स्थित रहते हैं, वागेन्द्रिय समस्त शब्दों के साथ उसके निकट पहुँच जाती है। मन भी समस्त चिन्तनों के साथ उसके पास उपस्थित रहता है। जब यह जागता है तब, अग्नि से प्रस्फुटित चिनगारियों की तरह, इन्द्रियाँ इससे अलग होकर यथा स्थान पहुँच जाती हैं, उन इन्द्रियों से उनके अधिष्ठातृ देवता तथा उन देवताओं से समस्त लोक अर्थात् शब्दादि विषय अलग हो जाते हैं" इत्यादि में स्वप्न, सुषुप्ति और जागृति अवस्थाओं में वर्त्तमान, वाग् आदि इन्द्रियों का विलय और उद्भवस्थान जीवात्मा ही बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -556,18 +610,6 @@ We must consider also the following passage – which contains the explanation g
 लोकाः - ज्ञानं विषयो वा ।  
 सुषुप्त्याधारता - सुषुप्तिमत्त्वम् , सुषुप्त्याधारतयोक्तवान् इत्य् अन्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the things asked in the question, "Where, indeed, O Bālāki, was it that this person slept? Where was he then? and whence did he come?" (Kauṣ. Up. IV. 18), were unknown to him (i.e., Bālāki). Therefore, Ajātaśatru himself spoke to him thus:—"There are the veins called hitās: when a man is in deep sleep, then he resides in them; then he sees no dream-image; then it has attained union with this prāṇa itself (asmin prāṇa eva); then speech enters and becomes absorbed therein along with all names, the mind (or manas) enters and becomes absorbed therein along with all thoughts; when he wakes up, then, just as from a flaming fire sparks proceed in all directions, in the same manner, the prāṇas proceed towards their respective quarters from this self, from the prāṇas proceed the devas (or senses), and from the devas proceed the lokas (i.e., knowledge or objects of knowledge)" (Kauṣ. Up. IV. 19). That is, he (Ajātaśatru) says that this very individual self who exists in the conditions of dreamless sleep, dreaming and wakefulness, and who forms the abode into which speech and the other senses enter and out of which they emerge (this self) is the thing which forms the basis of dreamless sleep, (Note 662) in accordance with the statement "Athāsmin prāṇa eva ekadhā bhavati". (Kauṣ. Up. IV. 19).
-
-> **Note 662:** According to the Sāṅkhyas, Ajātaśatru's query in Kauṣ. Up. (IV. 18) is about the position of the individual self during deep, dreamless sleep. In IV. 19, he himself explains that all the activities of the senses etc. then come to rest in the soul and cease. (What is translated as "it has attained union" refers collectively to these activities.) The word 'prāṇa' first mentioned in singular number is the self. When mentioned for the second time in plural number, it denotes the five vital airs. Rāmānuja's interpretation of the passage is quite different; and it is stated later on.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "हे बालाकि ! यह जो पुरुष है, जब सोया था, तब कहाँ था, अब यह कहाँ से आया?" इस प्रश्न द्वारा बालाकि को अज्ञानी जानकर अजातशत्रु ने स्वयं ही उससे कहा — "हिता नाम की जो हृदय से संबद्ध शरीर में व्याप्त नाडियाँ हैं, उनके द्वारा, बुद्धि सहित हृदय में जाकर शयन करता है, सुषुप्ति में वह स्वप्न नहीं देखता, उस समय सारे प्राण एकत्र होकर स्थित रहते हैं, वागेन्द्रिय समस्त शब्दों के साथ उसके निकट पहुँच जाती है। मन भी समस्त चिन्तनों के साथ उसके पास उपस्थित रहता है। जब यह जागता है तब, अग्नि से प्रस्फुटित चिनगारियों की तरह, इन्द्रियाँ इससे अलग होकर यथा स्थान पहुँच जाती हैं, उन इन्द्रियों से उनके अधिष्ठातृ देवता तथा उन देवताओं से समस्त लोक अर्थात् शब्दादि विषय अलग हो जाते हैं" इत्यादि में स्वप्न, सुषुप्ति और जागृति अवस्थाओं में वर्त्तमान, वाग् आदि इन्द्रियों का विलय और उद्भवस्थान जीवात्मा ही बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -579,9 +621,22 @@ Similarly, the things asked in the question, "Where, indeed, O Bālāki, was it 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Prāṇa here means the individual soul in so far as supporting life; for the text continues 'when _that_ one awakes' and neither the vital breath nor the Lord (both of whom might be proposed as explanations of prāṇa) can be said to be asleep and to wake.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'asmin' (lit. 'in this') means in the individual self. The word 'prāṇa' here is necessarily denotative of the state of one who is the support of the prāṇa; because in the expression 'when he wakes up', that which is pointed out by the word, 'prāṇa', is said to become wakeful; and because also the principal vital air as well as the Supreme Lord cannot possibly have the dreamless and waking states.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह जीवात्मा प्राणभृत् अर्थात् प्राण विधारक है, इसी लिए उसमें प्राण शब्द का प्रयोग किया गया है। "वह जिस समय उठता है" इस स्थल में, प्राणशब्दनिर्दिष्ट पदार्थ का ही प्रबोध या जागरण प्रतीत होता है। मुख्य प्राण अर्थात् प्राणों के ईश्वर का प्रबोध या जागरण कभी संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -601,16 +656,6 @@ Prāṇa here means the individual soul in so far as supporting life; for the te
 न च वाच्यं प्राण एवानुपरत-व्यापार एक-रूप-स्थित इत्य् अर्थ इति ।  
 प्रत्यक्ष-सिद्धार्थस्य प्रतिपादन-वैयर्थ्यात् प्राणस्य स्वाधीनेन्द्रिय-स्थिति-प्रवृत्तित्व-रूपं प्राधान्यं विवक्षितम् इति चेत्, तत् तु सर्वथा भवतीति स्वाप-दशायां तत्-प्रतिपादनम् असङ्गतं स्यात् ; अतः सप्तम्यन्तत्वम् अङ्गीकृत्य जीव-परत्वम् उपपादितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'asmin' (lit. 'in this') means in the individual self. The word 'prāṇa' here is necessarily denotative of the state of one who is the support of the prāṇa; because in the expression 'when he wakes up', that which is pointed out by the word, 'prāṇa', is said to become wakeful; and because also the principal vital air as well as the Supreme Lord cannot possibly have the dreamless and waking states.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह जीवात्मा प्राणभृत् अर्थात् प्राण विधारक है, इसी लिए उसमें प्राण शब्द का प्रयोग किया गया है। "वह जिस समय उठता है" इस स्थल में, प्राणशब्दनिर्दिष्ट पदार्थ का ही प्रबोध या जागरण प्रतीत होता है। मुख्य प्राण अर्थात् प्राणों के ईश्वर का प्रबोध या जागरण कभी संभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -621,9 +666,22 @@ The word 'asmin' (lit. 'in this') means in the individual self. The word 'prā�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Or else 'asmin prāṇe' might be explained as 'in the vital breath (which abides) in the individual soul,' the meaning of the clause being 'all the organs, speech and so on, become one in the vital breath which itself abides in this soul.' The word 'prāṇa' would thus be taken in its primary literal sense;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or the locatives, 'asmin' and 'prāṇa', may denote the different locations (so as to mean, 'in the prāṇa which is in this'). The totality of speech and the other instruments of the mind have become one with the prāṇa itself, which is in this (asmin) self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा "अस्मिन् प्राणे" इस स्थल में जो दो सप्तमी विभक्ति का प्रयोग किया गया है, वह व्यधिकरण (अर्थात् दोनों में विशेष्य विशेषण भाव नहीं है) का प्रतिपादन करता है, जिससे निश्चित होता है कि — इस वर्तमान प्राण में ही वागादि इन्द्रियाँ एकत्र हो जाती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -642,16 +700,6 @@ Or else 'asmin prāṇe' might be explained as 'in the vital breath (which abide
 अस्यां योजनायां सप्तम्य्-अन्त-पदयोः सामानाधिकरण्य-स्वारस्ये ऽपि प्राण-शब्दस्य लाक्षणिकत्वम् , तद्-व्यावृत्त्य्-अर्थं योजनान्तरम् आह - **अथवे**ति ।  
 क एकधा भवतीत्य् अत्राह - **वागादि-करण-ग्राम** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or the locatives, 'asmin' and 'prāṇa', may denote the different locations (so as to mean, 'in the prāṇa which is in this'). The totality of speech and the other instruments of the mind have become one with the prāṇa itself, which is in this (asmin) self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथवा "अस्मिन् प्राणे" इस स्थल में जो दो सप्तमी विभक्ति का प्रयोग किया गया है, वह व्यधिकरण (अर्थात् दोनों में विशेष्य विशेषण भाव नहीं है) का प्रतिपादन करता है, जिससे निश्चित होता है कि — इस वर्तमान प्राण में ही वागादि इन्द्रियाँ एकत्र हो जाती हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -662,9 +710,24 @@ Or the locatives, 'asmin' and 'prāṇa', may denote the different locations (so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 yet all the same the soul constitutes the topic of the section, the vital breath being a mere instrument of the soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, although the word 'prāṇa' denotes the principal vital air, the individual self alone is dealt with in this context; because the vital air is of itself an instrument of the individual self. (Note 663)
+
+> **Note 663:** Śaṅkara takes the subject of this Adhikaraṇa to be whether it is the individual self, the principal vital air, or the Brahman who is described as the object to be known in Kauṣ. Up. (IV). Rāmānuja thinks that the choice is confined to the individual self and the Brahman. The reference to the prāṇa is really a reference to the self, whose instrument it is.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राण शब्द के मुख्य प्राण परक होते हुए भी, उक्त प्रकरण में, जीव अर्थ में ही उसका प्रयोग किया गया है, प्राण तो स्वतः ही जीव का उपकरण (भोग का साधन) है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -682,18 +745,6 @@ yet all the same the soul constitutes the topic of the section, the vital breath
 प्राणाधिकरण-वाचितया व्यधिकरणस्यास्मिन्न् इति पदस्य परमात्म-परत्वम् आशङ्क्याह - **प्राण-शब्दस्ये**ति ।  
 कुत इत्य् अत्राह - **स्वत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, although the word 'prāṇa' denotes the principal vital air, the individual self alone is dealt with in this context; because the vital air is of itself an instrument of the individual self. (Note 663)
-
-> **Note 663:** Śaṅkara takes the subject of this Adhikaraṇa to be whether it is the individual self, the principal vital air, or the Brahman who is described as the object to be known in Kauṣ. Up. (IV). Rāmānuja thinks that the choice is confined to the individual self and the Brahman. The reference to the prāṇa is really a reference to the self, whose instrument it is.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राण शब्द के मुख्य प्राण परक होते हुए भी, उक्त प्रकरण में, जीव अर्थ में ही उसका प्रयोग किया गया है, प्राण तो स्वतः ही जीव का उपकरण (भोग का साधन) है।
-</details>
 </details>
 
 ## पूर्वपक्षोपसंहारः
@@ -706,9 +757,22 @@ Therefore, although the word 'prāṇa' denotes the principal vital air, the ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Brahman mentioned at the outset therefore is none other than the individual soul, and there is nothing to prove a lord different from it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus the Brahman, which has been introduced as the subject-matter to be dealt with in the very beginning of the context here, is the puruṣa (or individual self); consequently, the Lord who is other than him, is not shown (to be the subject of discussion here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकरण के प्रारंभ में वक्तव्य रूप से जिस ब्रह्म का उपक्रम किया गया है, वह निश्चित पुरुष ही है, इसके अतिरिक्त उक्त प्रकरण में ईश्वर का अस्तित्व सिद्ध नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -734,16 +798,6 @@ The Brahman mentioned at the outset therefore is none other than the individual 
 ननु "जीव-मुख्य-प्राण-लिङ्गान् नेति चेद्" इति सूत्रेण पूर्व-पक्ष-द्वय-द्योतनाद् युक्तं विचार-त्रयम् इति चेन् न ; जीव-साधकत्वेन मुख्य-प्राण-लिङ्गस्य शङ्कितत्वात् ।  
 जीवोपकरणावगमो हि जीव-साधकः ; अतो मुख्य-प्राण-वैलक्षण्यस्य स्फुटत्वात् प्राण-शब्दस्य हिरण्य-गर्भ-वाचित्वे स्वारस्याभावाच् च जीव-विषयः पूर्व-पक्षः उपन्यस्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus the Brahman, which has been introduced as the subject-matter to be dealt with in the very beginning of the context here, is the puruṣa (or individual self); consequently, the Lord who is other than him, is not shown (to be the subject of discussion here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकरण के प्रारंभ में वक्तव्य रूप से जिस ब्रह्म का उपक्रम किया गया है, वह निश्चित पुरुष ही है, इसके अतिरिक्त उक्त प्रकरण में ईश्वर का अस्तित्व सिद्ध नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -754,17 +808,14 @@ Thus the Brahman, which has been introduced as the subject-matter to be dealt wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as the attributes which the texts ascribe to the general cause, viz. thought and so on, are attributes of intelligent beings only, we arrive at the conclusion that what constitutes the cause of the world is the non-intelligent Pradhāna guided by the intelligent soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कारणगताश्चेक्षणादयश्चेतनधर्मा अस्मिन्नेवोपपद्यन्त इत्येतदधिष्ठितं प्रधानमेव जगत्कारणम्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The activities of 'seeing' etc. also, which are the characteristic qualities of intelligent beings and which are associated with what forms the cause of the world, are appropriate predicates only in relation to this (viz., individual self). Therefore, the pradhāna, which is presided over by this (puruṣa or individual self), is itself the cause of the world.
 </details>
@@ -772,6 +823,12 @@ The activities of 'seeing' etc. also, which are the characteristic qualities of 
 <details><summary>ललित-कृष्णः</summary>
 
 कारणगत ईक्षण आदि चेतन धर्म भी इस पुरुष (जीव) में ही घटते हैं। इस चेतन पुरुष द्वारा परिचालित प्रकृति ही जगत् का कारण है, यह भी निश्चित होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कारणगताश्चेक्षणादयश्चेतनधर्मा अस्मिन्नेवोपपद्यन्त इत्येतदधिष्ठितं प्रधानमेव जगत्कारणम्॥
 </details>
 </details>
 
@@ -788,9 +845,24 @@ The activities of 'seeing' etc. also, which are the characteristic qualities of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view the Sūtra disposes of, by saying 'because (the work) denotes the world.' It is not the insignificant individual soul – which is under the influence of its good and evil works, and by erroneously imputing to itself the attributes of Prakr̥ti becomes the cause of the effects of the latter – that is the topic of our text;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we state in reply thus: "(The Brahman is the only cause of the world), because it (i.e., the word 'karma' in the context) denotes the world as an effect (produced by Him)." (Ved. Sūt. I. 4. 16). He who is mentioned in the context here is not the puruṣa (or individual self), who is subject to the influence of merit and demerit, who is a very insignificant creature, who is the 'knower' of the body, and who, by reason of the superimposition on himself of the qualities of the prakṛti, forms the source of its modifications; (Note 664)
+
+> **Note 664:** The Sāṅkhya view is that the self is inactive, but that its presence stimulates the activities of the prakṛti. The superimposition is of the prakṛti's agency on the self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "जगद्वाचित्वात्" सूत्र प्रस्तुत किया जाता है। इस प्रकरण में, पुण्यपाप परवश क्षुद्र क्षेत्रज्ञ (जीवात्मा) जो कि स्वतः कर्तृत्व आदि प्राकृतिक धर्मों को कार्यरूप में परिणत करने में असमर्थ है, वह पुरुष अभिधेय नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -812,18 +884,6 @@ This primā facie view the Sūtra disposes of, by saying 'because (the work) den
 **प्रकृति-धर्माध्यासेन** - स्वस्मिन् प्रकृति-गत-कर्तृत्वाध्यासेनेत्य् अर्थः ।  
 **न** इति । पदानुषङ्ग-सिद्धार्थ उक्तो नाभिधीयते इत्य् अन्तेन ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we state in reply thus: "(The Brahman is the only cause of the world), because it (i.e., the word 'karma' in the context) denotes the world as an effect (produced by Him)." (Ved. Sūt. I. 4. 16). He who is mentioned in the context here is not the puruṣa (or individual self), who is subject to the influence of merit and demerit, who is a very insignificant creature, who is the 'knower' of the body, and who, by reason of the superimposition on himself of the qualities of the prakṛti, forms the source of its modifications; (Note 664)
-
-> **Note 664:** The Sāṅkhya view is that the self is inactive, but that its presence stimulates the activities of the prakṛti. The superimposition is of the prakṛti's agency on the self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "जगद्वाचित्वात्" सूत्र प्रस्तुत किया जाता है। इस प्रकरण में, पुण्यपाप परवश क्षुद्र क्षेत्रज्ञ (जीवात्मा) जो कि स्वतः कर्तृत्व आदि प्राकृतिक धर्मों को कार्यरूप में परिणत करने में असमर्थ है, वह पुरुष अभिधेय नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -835,9 +895,22 @@ If it be so arrived at, we state in reply thus: "(The Brahman is the only cause 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but rather the Supreme Person who is free from all shadow of imperfection such as Nescience and the like, who is a treasure of all possible auspicious qualities in their highest degree of perfection, who is the sole cause of this entire world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+on the other hand, He who is mentioned here is the Supreme Person, who is free from even the least taint of all that is evil such as avidyā (or ignorance), who is the inexhaustible mine of crowds of innumerable auspicious qualities, and who is the only cause of the whole world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु अविद्या आदि दोषों से रहित, अगणित अपार असंख्य कल्याणगुण सागर, समस्त जगत् का एकमात्र कारणभूत पुरुषोत्तम ही अभिधेय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -848,16 +921,6 @@ but rather the Supreme Person who is free from all shadow of imperfection such a
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सौत्र-हेतु-बल-सिद्धं प्रतिज्ञांशम् आह - **अपि त्व्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-on the other hand, He who is mentioned here is the Supreme Person, who is free from even the least taint of all that is evil such as avidyā (or ignorance), who is the inexhaustible mine of crowds of innumerable auspicious qualities, and who is the only cause of the whole world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु अविद्या आदि दोषों से रहित, अगणित अपार असंख्य कल्याणगुण सागर, समस्त जगत् का एकमात्र कारणभूत पुरुषोत्तम ही अभिधेय है।
 </details>
 </details>
 
@@ -873,9 +936,24 @@ on the other hand, He who is mentioned here is the Supreme Person, who is free f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is proved by the circumstance that the term 'work' connected with 'this' (in 'of whom this (is) the work') denotes the Universe which is an effect of the Supreme Person. For the word 'this' must, on account of its sense, the general topic of the section and so on, be taken in a non-limited meaning, and hence denotes the entire world, as presented by Perception and the other means of knowledge, with all its sentient and non-sentient beings.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because in the expression, 'yasya vaitat karma' the word 'karma' ('work'), which is associated with the word 'etat' ('this'), denotes the world which is an effect produced by the Supreme Person. Indeed, the word 'etat' ('this'), which has its significance uncontracted by the subject-matter, context or other aids to interpretation, denotes in a general way the whole world which is directly presented to consciousness by perception and the other means of true knowledge, and which consists of intelligent and non-intelligent things. And the meaning of the word 'karman' here is not the karma which is characterised as merit and demerit. (Note 665)
+
+> **Note 665:** If the pūrvapakṣa relies on the conventional and customary meaning of 'karma' in "whose karma indeed this is", Rāmānuja relies on the word, 'this' (etat). Taken in its unrestricted sense 'this' indicates the visible universe. It is a strained interpretation to suppose that it merely draws attention to the role of the innate impression of good and bad deeds in making the self the cause of creation. Hence 'karma' has to be understood here in its etymological sense of 'what is produced' and not in its conventional sense of 'the innate impression of good and evil deeds'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह जगत् जिसका कर्म है" इत्यादि वाक्य में "एतत्" शब्द से प्रयुक्त "कर्म" शब्द, परम पुरुष परमेश्वर के कार्यरूप जगत् का ही वाचक है। "एतत्" शब्द का अर्थ, प्रकरण आदि से बहुत ही स्पष्ट और सामान्य ढंग से, प्रत्यक्ष आदि प्रमाणों से ग्रहीत, चेतन अचेतन युक्त समस्त जगत् का वाची प्रतीत होता है। इस प्रसंग में प्रयुक्त कर्म शब्द, पुण्यपाप रूप ही कर्म नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -900,18 +978,6 @@ This is proved by the circumstance that the term 'work' connected with 'this' (i
 तत्र प्रकरणादिना सङ्कोचानुपपत्तेः परिशेषात् प्रसिद्धार्थ-परामर्शित्वे सति तत्रापि सङ्कोचकाभावात् निखिल-चिदचिन्-मिश्र-जगद्-विषय इत्य् अर्थः ।  
 चिदचिन्-मिश्रेति - जगद्-एक-देश-भूतस्यादित्यादेः प्रकृतत्वाद् एकदेशि च जगत् तद्-द्वारा बुद्धिस्थम् , अतश् च जगत्-परामर्शो युक्त इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because in the expression, 'yasya vaitat karma' the word 'karma' ('work'), which is associated with the word 'etat' ('this'), denotes the world which is an effect produced by the Supreme Person. Indeed, the word 'etat' ('this'), which has its significance uncontracted by the subject-matter, context or other aids to interpretation, denotes in a general way the whole world which is directly presented to consciousness by perception and the other means of true knowledge, and which consists of intelligent and non-intelligent things. And the meaning of the word 'karman' here is not the karma which is characterised as merit and demerit. (Note 665)
-
-> **Note 665:** If the pūrvapakṣa relies on the conventional and customary meaning of 'karma' in "whose karma indeed this is", Rāmānuja relies on the word, 'this' (etat). Taken in its unrestricted sense 'this' indicates the visible universe. It is a strained interpretation to suppose that it merely draws attention to the role of the innate impression of good and bad deeds in making the self the cause of creation. Hence 'karma' has to be understood here in its etymological sense of 'what is produced' and not in its conventional sense of 'the innate impression of good and evil deeds'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह जगत् जिसका कर्म है" इत्यादि वाक्य में "एतत्" शब्द से प्रयुक्त "कर्म" शब्द, परम पुरुष परमेश्वर के कार्यरूप जगत् का ही वाचक है। "एतत्" शब्द का अर्थ, प्रकरण आदि से बहुत ही स्पष्ट और सामान्य ढंग से, प्रत्यक्ष आदि प्रमाणों से ग्रहीत, चेतन अचेतन युक्त समस्त जगत् का वाची प्रतीत होता है। इस प्रसंग में प्रयुक्त कर्म शब्द, पुण्यपाप रूप ही कर्म नहीं है।
-</details>
 </details>
 
 ## पुण्यापुण्ययोः क्रियासामान्यस्य वा कर्मपदावाच्यत्वम्
@@ -927,9 +993,22 @@ Why? Because in the expression, 'yasya vaitat karma' the word 'karma' ('work'), 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the term 'work' does not here denote good and evil actions, appears from the following consideration of the context. Bālāki at first offers to teach Brahman ('Shall I tell you Brahman?') and thereupon holds forth on various persons abiding in the sun, and so on, as being Brahman. Ajataśatru however refuses to accept this instruction as not setting forth Brahman, and finally, in order to enlighten Bālāki, addresses him 'He, O Bālāki, who is the maker of those persons,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, the puruṣas (or individual selves) who are resident in the orb of the sun and other places and who are pointed out by Bālāki to be the Brahman in the very beginning of the context here, which opens with the statement, "I shall teach you the Brahman" (Kauṣ. Up. IV. 1)—(those puruṣas) are not the Brahman intended to be taught; and hence in the statement, "That is surely wrong; do not argue" (Kauṣ. Up. IV. 1 to 17), he (Ajātaśatru) takes exception to him (i.e., to Bālāki), who speaks about things which are other than the real Brahman; in order to teach him (Bālāki) the Brahman who was not known to him before, he (i.e., Ajātaśatru) introduces into the context the following statement, which begins with: "He, indeed, O Bālāki, etc." (Kauṣ. Up. IV. 18).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तुम्हें ब्रह्म तत्त्व बतलाता हूँ" इत्यादि से बालाकि को आदित्यमण्डल से अधिष्ठित जिस पूर्ण पुरुष ब्रह्म का निर्देश किया गया, उसी को "मुझे झूठी बातों से मत ठगो" ऐसी अब्रह्मवादी बालाकि द्वारा निन्दा करने पर उसके अज्ञान निवारण के लिए अजातशत्रु ने "यो वै बालाके" इत्यादि वाक्य से अविज्ञात ब्रह्म तत्त्व का निरूपण किया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -949,16 +1028,6 @@ That the term 'work' does not here denote good and evil actions, appears from th
 
 इत्यादि-प्रापक-वाक्येषु आदित्यादि-पुरुषाणां द्युपृथिव्यादि-जगतश् च पृथक् सृष्टि-प्रतिपादनाद् इहापि पुरोवादानुरोधेनादित्यादिभिः सह जगन्-निर्देशाश्रयणं युक्तम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, the puruṣas (or individual selves) who are resident in the orb of the sun and other places and who are pointed out by Bālāki to be the Brahman in the very beginning of the context here, which opens with the statement, "I shall teach you the Brahman" (Kauṣ. Up. IV. 1)—(those puruṣas) are not the Brahman intended to be taught; and hence in the statement, "That is surely wrong; do not argue" (Kauṣ. Up. IV. 1 to 17), he (Ajātaśatru) takes exception to him (i.e., to Bālāki), who speaks about things which are other than the real Brahman; in order to teach him (Bālāki) the Brahman who was not known to him before, he (i.e., Ajātaśatru) introduces into the context the following statement, which begins with: "He, indeed, O Bālāki, etc." (Kauṣ. Up. IV. 18).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तुम्हें ब्रह्म तत्त्व बतलाता हूँ" इत्यादि से बालाकि को आदित्यमण्डल से अधिष्ठित जिस पूर्ण पुरुष ब्रह्म का निर्देश किया गया, उसी को "मुझे झूठी बातों से मत ठगो" ऐसी अब्रह्मवादी बालाकि द्वारा निन्दा करने पर उसके अज्ञान निवारण के लिए अजातशत्रु ने "यो वै बालाके" इत्यादि वाक्य से अविज्ञात ब्रह्म तत्त्व का निरूपण किया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,9 +1039,22 @@ Thus, the puruṣas (or individual selves) who are resident in the orb of the su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now as the different personal souls abiding in the sun, &c., and connected with karman in the form of good and evil actions, are known already by Bālāki, the term 'karman'--met with in the next clause--is clearly meant to throw light on some Person so far not known to Bālāki, and therefore must be taken to mean not good and evil deeds
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The persons who are resident in the orb of the sun and in other places and who are associated with karma which is characterised as merit and demerit, and those other persons also who are similar in kind to these (former)—(they) were all known to that (Bālāki) himself; hence the word 'karma' here is intended to bring into mind a particular person who was not known to him before; it does not denote merely merit and demerit, just as it does not denote mere activity (on the part of the principal vital air);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुण्यपाप संबद्ध आदित्य आदि के आश्रयभूत एवं उसके समानजातीय पुरुष को तो बालाकि स्वयं ही जानता था, उसको वैसा ही उपदेश देने का कोई मतलब ही नहीं था, इससे निश्चित होता है कि — "कर्म" शब्द एकमात्र पुण्यापुण्य का ही वाचक नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -984,16 +1066,6 @@ Now as the different personal souls abiding in the sun, &c., and connected with 
 
 ततः किम् इत्य् अत्राह - **पुण्यापुण्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The persons who are resident in the orb of the sun and in other places and who are associated with karma which is characterised as merit and demerit, and those other persons also who are similar in kind to these (former)—(they) were all known to that (Bālāki) himself; hence the word 'karma' here is intended to bring into mind a particular person who was not known to him before; it does not denote merely merit and demerit, just as it does not denote mere activity (on the part of the principal vital air);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुण्यपाप संबद्ध आदित्य आदि के आश्रयभूत एवं उसके समानजातीय पुरुष को तो बालाकि स्वयं ही जानता था, उसको वैसा ही उपदेश देने का कोई मतलब ही नहीं था, इससे निश्चित होता है कि — "कर्म" शब्द एकमात्र पुण्यापुण्य का ही वाचक नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1003,9 +1075,12 @@ The persons who are resident in the orb of the sun and in other places and who a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or action in general,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1028,9 +1103,24 @@ or action in general,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but rather the entire Universe in so far as being the outcome of activity. On this interpretation only the passage gives instruction about something not known before.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+on the other hand, it denotes the whole world as a produced effect. In this manner, indeed, is the thing which was not known before taught (to Bālāki). (Note 666)
+
+> **Note 666:** Kauṣ. Up. (IV) relates how the sage, Bālāki, comes to King Ajātaśatru of Kāśī and offers to teach him the Brahman. He proceeds to suggest the worship of the puruṣa in the sun, in the moon, in lightning, in thunder, in ether, in air etc., one after another. The king considers none of them to be the Brahman. When Bālāki is unable to say anything more, the king points out that the supreme object of knowledge is the creator of the puruṣas mentioned by the sage. The entire universe is His handiwork. He is the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु संपूर्ण जगत् की कार्यता का भी बोधक है। ऐसा मानने से ही, सही अर्थों में अविज्ञाततत्त्व का उपदेश घटित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1044,18 +1134,6 @@ but rather the entire Universe in so far as being the outcome of activity. On th
 क्रियत इत्य् अवयवार्थस्य प्रवृत्ति-निमित्तत्व-ज्ञापनाय जगतः **कार्यत्व-वाची**त्य् उक्तम् , कार्य-भूत-जगद्-वाचीत्य् अर्थः ।  
 जगद्-वाचित्वे सति अविदितार्थोपदेश-परत्वोपपत्तिम् आह - **एवम् एवे**ति ।  
 अनेक-हेत्व्-अपेक्षया एको हेतुर् दुर्बलः ; अतः सङ्कोच-रहितैतच्छब्द-स्वारस्याद् अविदित-पुरुष-विशेषोपदेशोपक्रमाच् च पुरोवादानुरोधाच् च कर्म-शब्दस्य जगद्-वाचित्वं युक्तम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-on the other hand, it denotes the whole world as a produced effect. In this manner, indeed, is the thing which was not known before taught (to Bālāki). (Note 666)
-
-> **Note 666:** Kauṣ. Up. (IV) relates how the sage, Bālāki, comes to King Ajātaśatru of Kāśī and offers to teach him the Brahman. He proceeds to suggest the worship of the puruṣa in the sun, in the moon, in lightning, in thunder, in ether, in air etc., one after another. The king considers none of them to be the Brahman. When Bālāki is unable to say anything more, the king points out that the supreme object of knowledge is the creator of the puruṣas mentioned by the sage. The entire universe is His handiwork. He is the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु संपूर्ण जगत् की कार्यता का भी बोधक है। ऐसा मानने से ही, सही अर्थों में अविज्ञाततत्त्व का उपदेश घटित होता है।
 </details>
 </details>
 
@@ -1071,9 +1149,26 @@ on the other hand, it denotes the whole world as a produced effect. In this mann
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Should it be said that this would be the case also if the subject to which the instruction refers were the true essential nature of the soul, indicated here by its connexion with karman, we reply that this would involve the (objectionable) assumption of so-called implication (lakshaṇā), in so far namely as what the clause would directly intimate is (not the essential nature of the soul as free from karman but rather) the connexion of the soul with karman. Moreover if the intention of the passage were this, viz. to give instruction as to the soul, the latter being pointed at by means of the reference to karman, the intention would be fully accomplished by saying 'to whom karman belongs, he is to be known;' while in the text as it actually stands 'of whom this is the karman' the 'this' would be unmeaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, if the teaching here is that the unknown puruṣa (or individual self) whose inherent nature is only accidentally associated with karma (or the innate impression of works), has to be known, then a secondary (or indirect) significance (Note 667) will have to be adopted (in relation to the word 'karma'); further, mere association with karma (or the innate impression of works) being the sole characteristic of the essential nature of the thing to be known (as given here), that (thing to be known) may well be learnt merely through (saying) this much, that 'he whose is the karma, has to be known'; and in consequence the word, 'etat' ('this'), in the expression, "he whose karma indeed this is", becomes useless. (Note 668)
+
+> **Note 667:** In Kauṣ. Up. (IV. 18), the self which has to be known is described as "he who is the creator of these puruṣas and whose karma indeed this is". The Sāṅkhya view is that this teaches the quest after the self in his pure state, though the reference is to his being in association with karma. The oblique way of referring to the pure self by his past association with karma is criticised here.
+
+> **Note 668:** 'This' in 'this karma' becomes superfluous, if the intention is merely to refer to the past association between karma and the self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो स्वतः सिद्ध स्वरूप है, समय विशेष में ही कर्म से संबद्ध होता है, उस अविज्ञात पुरुष की यदि ज्ञातव्योपदेश रूप से कल्पना की जाय तो वह लक्षणा द्वारा ही संभव है, क्योंकि कर्म के साथ जो संबंध है, एकमात्र उससे ही जिसके स्वरूप का ज्ञान होता है, वहाँ ज्ञातव्य तत्त्व है। "यह जगत् जिसका कर्म है, उसे जानो" इतना कहने मात्र से ही उद्देश्य की सिद्धि हो जाती है। यदि जगत् रूप कर्म का संबंध ज्ञेय से तोड़ दिया जाय तो वाक्यगत "एतत्" शब्द की उपयोगिता ही समाप्त हो जायगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1094,20 +1189,6 @@ Should it be said that this would be the case also if the subject to which the i
 कर्म-सम्बन्धि-वाचि-पदस्य कर्म-रहितोपस्थापकत्वम् अमुख्यम् , न चावस्था-द्वय-साधारणात्म-शब्दो ऽपि प्रयुक्तः, "यस्य कर्म स वेदितव्य" इति हि निर्देशः, अतो लक्षणेत्य् अर्थः ।  
 एतच्छब्दस्य तद्-उक्तार्थ-परत्वे ऽनिष्टम् आह - **यस्य कर्मे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, if the teaching here is that the unknown puruṣa (or individual self) whose inherent nature is only accidentally associated with karma (or the innate impression of works), has to be known, then a secondary (or indirect) significance (Note 667) will have to be adopted (in relation to the word 'karma'); further, mere association with karma (or the innate impression of works) being the sole characteristic of the essential nature of the thing to be known (as given here), that (thing to be known) may well be learnt merely through (saying) this much, that 'he whose is the karma, has to be known'; and in consequence the word, 'etat' ('this'), in the expression, "he whose karma indeed this is", becomes useless. (Note 668)
-
-> **Note 667:** In Kauṣ. Up. (IV. 18), the self which has to be known is described as "he who is the creator of these puruṣas and whose karma indeed this is". The Sāṅkhya view is that this teaches the quest after the self in his pure state, though the reference is to his being in association with karma. The oblique way of referring to the pure self by his past association with karma is criticised here.
-
-> **Note 668:** 'This' in 'this karma' becomes superfluous, if the intention is merely to refer to the past association between karma and the self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो स्वतः सिद्ध स्वरूप है, समय विशेष में ही कर्म से संबद्ध होता है, उस अविज्ञात पुरुष की यदि ज्ञातव्योपदेश रूप से कल्पना की जाय तो वह लक्षणा द्वारा ही संभव है, क्योंकि कर्म के साथ जो संबंध है, एकमात्र उससे ही जिसके स्वरूप का ज्ञान होता है, वहाँ ज्ञातव्य तत्त्व है। "यह जगत् जिसका कर्म है, उसे जानो" इतना कहने मात्र से ही उद्देश्य की सिद्धि हो जाती है। यदि जगत् रूप कर्म का संबंध ज्ञेय से तोड़ दिया जाय तो वाक्यगत "एतत्" शब्द की उपयोगिता ही समाप्त हो जायगी।
-</details>
 </details>
 
 ## मिथः कर्तृत्व-कर्मत्वयोः पृथङ्निर्देशाशयः
@@ -1122,9 +1203,22 @@ Moreover, if the teaching here is that the unknown puruṣa (or individual self)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning of the two separate clauses 'who is the maker of those persons' and 'of whom this is the work' is as follows. He who is the creator of those persons whom you called Brahman, and of whom those persons are the creatures; he of whom this entire world is the effect, and before whom all things sentient and non-sentient are equal in so far as being produced by him; he, the highest and universal cause, the Supreme Person, is the object to be known.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the object with which the descriptive expressions—"He who is the creator of these" and "He whose karma indeed this is"—are separately given, is this. He who is the creator of those persons (puruṣas), who have been mentioned by you (Bālāki) as being the Brahman, and He whose produced effects they are—why is He (further) particularised here? (It is to show that) He whose produced effect the whole world is, and in being whose produced effects all things, namely, the superior and inferior intelligent things, as well as non-intelligent things, are equal,—He is the Supreme Cause and the Highest Person that has to be known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो इसका कर्त्ता है, एवं यह जिसका कर्म है" इत्यादि में किये गए कर्त्ता कर्म के पृथक् निर्देश का अभिप्राय है कि तुम्हारे द्वारा जो ब्रह्मत्वरूप से निर्दिष्ट पुरुष हैं तथा जो कर्त्ता हैं, जिसके वे सब कार्यरूप हैं, अधिक क्या, सारा जगत् ही जिसका कार्य है, भला बुरा, जड चेतन सभी पदार्थ उसके कार्य के समान हैं, वह परमकारण रूप पुरुषोत्तम ही ज्ञातव्य हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1143,16 +1237,6 @@ The meaning of the two separate clauses 'who is the maker of those persons' and 
 "य एतेषां पुरुषाणां कर्ते"ति निर्देशो बालाकिनोक्तानां कार्यत्वेनाब्रह्मत्व-ज्ञापनार्थम् ; तेषां कर्तेति प्रतिपादन-मात्रेण तद्-उक्तादित्यादिभ्यो ऽपि अधिक-हिरण्य-गर्भादि-देवता-विशेष-समन्वित-कृत्स्न-जगत्-कारणत्वं न सिध्यतीति "यस्य वैतत् कर्मे"त्य् उक्तम् ।  
 जगत्-कर्तृत्वस्य सन्निहित-विषयतया ऽवच्छिन्नत्व-व्यावृत्त्य्-अर्थम् "एतेषां कर्ते"त्य् उक्तम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the object with which the descriptive expressions—"He who is the creator of these" and "He whose karma indeed this is"—are separately given, is this. He who is the creator of those persons (puruṣas), who have been mentioned by you (Bālāki) as being the Brahman, and He whose produced effects they are—why is He (further) particularised here? (It is to show that) He whose produced effect the whole world is, and in being whose produced effects all things, namely, the superior and inferior intelligent things, as well as non-intelligent things, are equal,—He is the Supreme Cause and the Highest Person that has to be known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो इसका कर्त्ता है, एवं यह जिसका कर्म है" इत्यादि में किये गए कर्त्ता कर्म के पृथक् निर्देश का अभिप्राय है कि तुम्हारे द्वारा जो ब्रह्मत्वरूप से निर्दिष्ट पुरुष हैं तथा जो कर्त्ता हैं, जिसके वे सब कार्यरूप हैं, अधिक क्या, सारा जगत् ही जिसका कार्य है, भला बुरा, जड चेतन सभी पदार्थ उसके कार्य के समान हैं, वह परमकारण रूप पुरुषोत्तम ही ज्ञातव्य हैं।
-</details>
 </details>
 
 ## जीवीयकर्मणां जगत्स्रष्टौ हेतुत्वेऽपि न वेदितव्यता जीवस्य
@@ -1166,9 +1250,22 @@ Moreover, the object with which the descriptive expressions—"He who is the cre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning implied here is--although the origination of the world has for its condition the deeds of individual souls, yet those souls do not independently originate the means for their own retributive experience, but experience only what the Lord has created to that end in agreement with their works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although the production of the world is based upon the karma (or the innate impression of works) belonging to the individual selves, yet the individual self is itself incapable of creating its own objects of enjoyment and auxiliary implements of enjoyment etc.; on the other hand, it only enjoys all such things created by the Lord as are in accordance with its karma (or innate impression of works);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव का पापपुण्यमय कर्म ही यदि जगत् की उत्पत्ति का कारण है तो प्रश्न उठता है कि — जीव अपने भोग्य और भोगोपकरणों का उत्पादक कैसे होगा? वह तो अपने कर्मों के अनुसार, ईश्वर सृष्ट पदार्थों का भोग मात्र कर सकता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1190,16 +1287,6 @@ The meaning implied here is--although the origination of the world has for its c
 मुक्त-परत्वे कर्म-वाचि-पद-लक्षणा एतच्छब्द-वैयर्थ्यं कर्तृ-शब्दास्वारस्यं चोक्तम् ।  
 चरमं हेतु-द्वयं बद्ध-परत्वे ऽपि तुल्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although the production of the world is based upon the karma (or the innate impression of works) belonging to the individual selves, yet the individual self is itself incapable of creating its own objects of enjoyment and auxiliary implements of enjoyment etc.; on the other hand, it only enjoys all such things created by the Lord as are in accordance with its karma (or innate impression of works);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव का पापपुण्यमय कर्म ही यदि जगत् की उत्पत्ति का कारण है तो प्रश्न उठता है कि — जीव अपने भोग्य और भोगोपकरणों का उत्पादक कैसे होगा? वह तो अपने कर्मों के अनुसार, ईश्वर सृष्ट पदार्थों का भोग मात्र कर सकता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1209,17 +1296,14 @@ Although the production of the world is based upon the karma (or the innate impr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The individual soul, hence, cannot stand in creative relation to those persons.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो न तस्य पुरुषान्प्रति कृर्तृत्वमुपपद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 therefore, it cannot appropriately possess the power of being the creator of puruṣas (or individual selves).
 </details>
@@ -1230,6 +1314,12 @@ therefore, it cannot appropriately possess the power of being the creator of pur
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो न तस्य पुरुषान्प्रति कृर्तृत्वमुपपद्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् सर्व-वेदान्तेषु परम-कारणतया प्रसिद्धं परं ब्रह्मैवात्र वेदितव्यतयोपदिश्यते ॥ १६ ॥
@@ -1237,9 +1327,22 @@ therefore, it cannot appropriately possess the power of being the creator of pur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --What the text under discussion inculcates as the object of knowledge therefore is the highest Brahman which is known from all Vedānta-texts as the universal cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently the Supreme Brahman who is well known in the whole Vedānta to be the supreme cause, is Himself taught in the context here to be the object that has to be known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी वेदांत वाक्यों में परम कारण रूप से प्रसिद्ध परब्रह्म ही उक्त प्रकरण के ज्ञातव्य विषय हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1258,16 +1361,6 @@ therefore, it cannot appropriately possess the power of being the creator of pur
 **अतः सर्व-वेदान्तेषु परम-कारणतया प्रसिद्धम्** इति - "एतेषां यः कर्ता यस्य वैतत् कर्मे"ति यच्छब्देनानुवाद-रूपत्व-प्रतिपत्तेः "यतो वा इमानी"त्यादिष्व् इव सर्व-वेदान्त-प्रसिद्धः परम-पुरुष एवात्र कारणम् अनूद्यत इति भावः ।  
 एवं प्रथम-वाक्य-गत-हेतुः परिहृतः ; अथोपरितन-वाक्य-गत-हेतुम् अनूद्य परिहरति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently the Supreme Brahman who is well known in the whole Vedānta to be the supreme cause, is Himself taught in the context here to be the object that has to be known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी वेदांत वाक्यों में परम कारण रूप से प्रसिद्ध परब्रह्म ही उक्त प्रकरण के ज्ञातव्य विषय हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1277,9 +1370,19 @@ Consequently the Supreme Brahman who is well known in the whole Vedānta to be t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17. Should it be said that this is not so on account of the inferential marks of the individual soul and the chief vital air; we reply that this has been explained before.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 17. Jīvamukhyaprāṇaliṅgānneti chettad vyākhyātam (126)**
+
+If it be said that the characteristics of the individual self and those (indicated by the mention) of the principal vital air are mentioned (here in the context)—that has been already dealt with.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1299,13 +1402,6 @@ Consequently the Supreme Brahman who is well known in the whole Vedānta to be t
 यद् वा लिङ्गं ज्ञापकम् ।  
 उभयोरपि विज्ञाप्यतया ज्ञापकेन सम्बन्ध इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 17. Jīvamukhyaprāṇaliṅgānneti chettad vyākhyātam (126)**
-
-If it be said that the characteristics of the individual self and those (indicated by the mention) of the principal vital air are mentioned (here in the context)—that has been already dealt with.
-</details>
 </details>
 
 ## उपरितनवाक्यगतहेतोः जीवादिसाधकत्वशङ्कापरिहारौ
@@ -1318,9 +1414,26 @@ If it be said that the characteristics of the individual self and those (indicat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With reference to the plea urged by the Pūrvapakshin that, owing to inferential marks pointing to the individual soul, and the circumstance of mention being made of the chief vital air, we must decide that the section treats of the enjoying individual soul and not of the highest Self, the Sūtra remarks that this argumentation has already been disposed of, viz. in connexion with the Pratardana vidyā.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now what has been stated above to the effect that, through the characteristics of the individual self and also through the characteristics which distinctly mention the principal vital air, (Note 669) the enjoying individual self itself is dealt with in the context here, and not the Supreme Self—that has been already dealt with. The method of disposal adopted in regard to this objection has been given already in connection with the worship taught to Pratardana. (Note 670)
+
+> **Note 669:** Rāmānuja takes care to point out that the Sūtra refers not to the characteristics of the principal vital air, but only to a characteristic of the self, indicated by the mention of the vital air as its instrument.
+
+> **Note 670:** See Ved. Sūt. (I. 1. 29–32) (where Kauṣ. Up. III is the subject of discussion) and Rāmānuja's commentary thereon.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहते हो कि इस प्रसंग में जीव शब्द और मुख्य प्राण बोधक शब्द के प्रयोग से ज्ञात होता है कि भोक्ता पुरुष का ही इस प्रकरण में प्रतिपादन किया गया है, परमात्मा का नहीं। इस विषय की व्याख्या हम कर चुके हैं, इसका समाधान भी प्रतर्दन विद्या के प्रसंग में कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1342,20 +1455,6 @@ With reference to the plea urged by the Pūrvapakshin that, owing to inferential
 उपकरण-भूत-मुख्य-प्राण-ज्ञापकं तत्-कीर्तनम् अपि तद्-उपकरणिनो जीवस्य प्रतिपाद्यत्वे हेतुर् इत्य् अभिप्रायेण सूत्रे मुख्य-प्राण-लिङ्गम् उपात्तम् , न तु प्राधान्येन मुख्य-प्राणस्य प्रतिपाद्यत्व-साधकतयोक्तम् , तत्-प्रतिपादक-शङ्कानुत्थानस्य दर्शितत्वात् ।  
 निर्वाहः - परिहारः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now what has been stated above to the effect that, through the characteristics of the individual self and also through the characteristics which distinctly mention the principal vital air, (Note 669) the enjoying individual self itself is dealt with in the context here, and not the Supreme Self—that has been already dealt with. The method of disposal adopted in regard to this objection has been given already in connection with the worship taught to Pratardana. (Note 670)
-
-> **Note 669:** Rāmānuja takes care to point out that the Sūtra refers not to the characteristics of the principal vital air, but only to a characteristic of the self, indicated by the mention of the vital air as its instrument.
-
-> **Note 670:** See Ved. Sūt. (I. 1. 29–32) (where Kauṣ. Up. III is the subject of discussion) and Rāmānuja's commentary thereon.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहते हो कि इस प्रसंग में जीव शब्द और मुख्य प्राण बोधक शब्द के प्रयोग से ज्ञात होता है कि भोक्ता पुरुष का ही इस प्रकरण में प्रतिपादन किया गया है, परमात्मा का नहीं। इस विषय की व्याख्या हम कर चुके हैं, इसका समाधान भी प्रतर्दन विद्या के प्रसंग में कर चुके हैं।
-</details>
 </details>
 
 ## प्रतर्दनविद्यास्थपरिहारस्य अतिदेष्टव्यांशस्य च विवरणम्
@@ -1368,9 +1467,22 @@ Now what has been stated above to the effect that, through the characteristics o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For there it was shown that when a text is ascertained, on the ground of a comprehensive survey of initial and concluding clauses, to refer to Brahman, all inferential marks which point to other topics must be interpreted so as to fall in with the principal topic.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. It has been stated there (i.e., in connection with that worship) that, where after a careful consideration of the beginning as well as the conclusion of a context, a certain sentence is definitely determined to relate to the Brahman, there the other indications, mentioned in the same context, have to be explained in accordance with that determination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब तो कथन यह है कि — जब प्रकरण के उपक्रम और उपसंहार की पर्यालोचना से यह निश्चित हो चुका कि सारा प्रसंग परब्रह्म परक ही है, इसलिए प्रयुक्त जितने भी शब्द हैं, उनका तदनुसार ही अर्थ करना चाहिए यही बात वहीं प्रतिपादित भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1391,16 +1503,6 @@ For there it was shown that when a text is ascertained, on the ground of a compr
 प्रतर्दन-विद्यायां कथं परिहृतम् ? तत्रातिदेष्टव्यांशः कः ? स चात्र कथं घटत इत्य् अत्राह - **एतद् उक्तं भवती**ति ।  
 "तद्-अनुरोधेन वर्णनीयानी"त्य् अन्तेनातिदेष्टव्यांश उक्तः ; न तूपासनार्थत्वम् अप्य् अतिदेष्टव्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. It has been stated there (i.e., in connection with that worship) that, where after a careful consideration of the beginning as well as the conclusion of a context, a certain sentence is definitely determined to relate to the Brahman, there the other indications, mentioned in the same context, have to be explained in accordance with that determination.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब तो कथन यह है कि — जब प्रकरण के उपक्रम और उपसंहार की पर्यालोचना से यह निश्चित हो चुका कि सारा प्रसंग परब्रह्म परक ही है, इसलिए प्रयुक्त जितने भी शब्द हैं, उनका तदनुसार ही अर्थ करना चाहिए यही बात वहीं प्रतिपादित भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1411,9 +1513,22 @@ What is said is this. It has been stated there (i.e., in connection with that wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now in our text Brahman is introduced at the outset 'Shall I tell you Brahman?' it is further mentioned in the middle of the section, for the clause 'of whom this is the work' does not refer to the soul in general but to the highest Person who is the cause of the whole world;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the very beginning of the context here, also, the Brahman has been introduced as the subject-matter of discussion in the sentence, "I shall teach you the Brahman." (Kauṣ. Up. IV. 1). In the middle also (of the same context), it has been declared that, in the expression beginning with "(He) whose karma (work) indeed this is" (Kauṣ. Up. IV. 18), what is pointed out is not the mere puruṣa (or individual self), but the Brahman Himself who is the only cause of the whole world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रसंग के उपक्रम में भी जैसे — "तुझे ब्रह्मोपदेश देता हूँ" ब्रह्म का उल्लेख किया गया है। प्रसंग के मध्य के — "यह जिसका कर्म है" इस निर्देश में केवल पुरुष मात्र ही नहीं अपितु संपूर्ण जगत् के कारण रूप से ब्रह्म का ही निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1426,16 +1541,6 @@ Now in our text Brahman is introduced at the outset 'Shall I tell you Brahman?' 
 तस्यात्र सङ्घटितत्वं दर्शयति - **अत्राप्य् उपक्रम** इति ।  
 **ब्रह्मोपक्षिप्तम्** इति - ब्रह्म-शब्दस्य परस्मिन्न् एव मुख्यत्वात् तत्-परत्वं स्वतः-प्राप्तम् उपक्रमावगतत्वात् प्रबलं चेति भावः ।  
 **ब्रह्मैवेत्य् उक्तम्** इति - मध्य-गत-वाक्यस्य परमात्म-परत्वस्योपपादितत्वान् मध्ये ऽपि परमात्म-परत्वं प्रतिपन्नम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the very beginning of the context here, also, the Brahman has been introduced as the subject-matter of discussion in the sentence, "I shall teach you the Brahman." (Kauṣ. Up. IV. 1). In the middle also (of the same context), it has been declared that, in the expression beginning with "(He) whose karma (work) indeed this is" (Kauṣ. Up. IV. 18), what is pointed out is not the mere puruṣa (or individual self), but the Brahman Himself who is the only cause of the whole world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रसंग के उपक्रम में भी जैसे — "तुझे ब्रह्मोपदेश देता हूँ" ब्रह्म का उल्लेख किया गया है। प्रसंग के मध्य के — "यह जिसका कर्म है" इस निर्देश में केवल पुरुष मात्र ही नहीं अपितु संपूर्ण जगत् के कारण रूप से ब्रह्म का ही निर्देश किया गया है।
 </details>
 </details>
 
@@ -1450,9 +1555,24 @@ In the very beginning of the context here, also, the Brahman has been introduced
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and at the end again we hear of a reward which connects itself only with meditations on Brahman, viz. supreme sovereignty preceded by the conquest of all evil. 'Having overcome all evil he obtains pre-eminence among all beings, sovereignty and supremacy--yea, he who knows this.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, in the conclusion (of this very context), namely, "He who knows this gets rid of all his sins and then attains that complete self-lordship, (Note 671) which consists in superiority and overlordship in relation to all things" (Kauṣ. Up. IV. 20), there has been declared that result which is invariably associated with the worship of the Brahman, which consists in self-lordship and which comes after the destruction of all sins.
+
+> **Note 671:** It is the salvation of soul—emancipation and God-attainment—which is described here. Getting rid of sins, and evils like old age, death etc., which are their consequence, the emancipated soul becomes superior to those entangled in the world. It becomes like unto the Brahman who is the overlord of the universe. Its complete self-lordship means that it is free of bondage and dependence, and capable of willing the truth. Compare Chhānd. Up. (VIII. 1. 5 & VIII. 7. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपसंहार में भी — "जो इस प्रकार जानता है वह समस्त पापों को भस्म करके, संपूर्ण भूतों के श्रेष्ठतम रूप स्वर्ग राज्य का आधिपत्य
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1477,18 +1597,6 @@ and at the end again we hear of a reward which connects itself only with meditat
 सगुण-प्राप्ति-विषयं वाक्यम् इति चेत् सत्यम् ; निर्गुण-प्राप्तेर् अप्रामाणिकत्वाद् विशेषण-वैयर्थ्यम् एव ।  
 न हि ततः परं प्राप्यान्तरम् उक्तम् , उपनिषदः समाप्तत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, in the conclusion (of this very context), namely, "He who knows this gets rid of all his sins and then attains that complete self-lordship, (Note 671) which consists in superiority and overlordship in relation to all things" (Kauṣ. Up. IV. 20), there has been declared that result which is invariably associated with the worship of the Brahman, which consists in self-lordship and which comes after the destruction of all sins.
-
-> **Note 671:** It is the salvation of soul—emancipation and God-attainment—which is described here. Getting rid of sins, and evils like old age, death etc., which are their consequence, the emancipated soul becomes superior to those entangled in the world. It becomes like unto the Brahman who is the overlord of the universe. Its complete self-lordship means that it is free of bondage and dependence, and capable of willing the truth. Compare Chhānd. Up. (VIII. 1. 5 & VIII. 7. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपसंहार में भी — "जो इस प्रकार जानता है वह समस्त पापों को भस्म करके, संपूर्ण भूतों के श्रेष्ठतम रूप स्वर्ग राज्य का आधिपत्य
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1499,9 +1607,19 @@ Again, in the conclusion (of this very context), namely, "He who knows this gets
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The section thus being concerned with Brahman, the references to the individual soul and to the chief vital air must also be interpreted so as to fall in with Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the passage under reference here having been thus definitely determined to deal with the Brahman, the characteristics mentioned therein as indicative of the individual self and of the principal vital air have also to be interpreted as relating to Him (i.e., to the Brahman). (Note 672)
+
+> **Note 672:** The rule of interpretation used in regard to the worship taught to Pratardana (Vol. I, p. 387) says that when an individual self or non-intelligent thing is mentioned in association with the distinctive attributes of the Brahman, or is grammatically equated to Him, then His worship is intended to be taught as having that self or non-intelligent thing for His body. Here the soul is said to become one with the prāṇa during deep sleep. As the Brahman alone can be such a resting place, His worship as having the prāṇa for His body is here taught.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1512,13 +1630,6 @@ The section thus being concerned with Brahman, the references to the individual 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 स्वाराज्यं फलं श्रूयते, ततः किम् इत्य् अत्राह - **अतो ऽस्ये**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the passage under reference here having been thus definitely determined to deal with the Brahman, the characteristics mentioned therein as indicative of the individual self and of the principal vital air have also to be interpreted as relating to Him (i.e., to the Brahman). (Note 672)
-
-> **Note 672:** The rule of interpretation used in regard to the worship taught to Pratardana (Vol. I, p. 387) says that when an individual self or non-intelligent thing is mentioned in association with the distinctive attributes of the Brahman, or is grammatically equated to Him, then His worship is intended to be taught as having that self or non-intelligent thing for His body. Here the soul is said to become one with the prāṇa during deep sleep. As the Brahman alone can be such a resting place, His worship as having the prāṇa for His body is here taught.
 </details>
 </details>
 
@@ -1531,9 +1642,19 @@ Therefore, the passage under reference here having been thus definitely determin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way it was shown above that the references to the individual soul and the chief vital air which are met with in the Pratardana vidyā really explain themselves in connexion with a threefold meditation on Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in connection with the worship taught to Pratardana, the characteristics mentioned there as indicative of the individual self and of the principal vital air have been declared to relate to the Brahman, in order that the threefold worship (of Him) as taught therein may be carried out well. (Note 673)
+
+> **Note 673:** The threefold worship of the Brahman consists of meditation on His essential nature, meditation on Him as having the individual selves for His body and meditation on Him as having the prakṛti for His body. See Vol. I., p. 386.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1547,13 +1668,6 @@ In the same way it was shown above that the references to the individual soul an
 त्रैविध्येनेति हेतौ तृतीया ।  
 प्रयोजनता च हेतुत्वम् , उपासा-त्रैविध्य-सिद्ध्य्-अर्थम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in connection with the worship taught to Pratardana, the characteristics mentioned there as indicative of the individual self and of the principal vital air have been declared to relate to the Brahman, in order that the threefold worship (of Him) as taught therein may be carried out well. (Note 673)
-
-> **Note 673:** The threefold worship of the Brahman consists of meditation on His essential nature, meditation on Him as having the individual selves for His body and meditation on Him as having the prakṛti for His body. See Vol. I., p. 386.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1564,9 +1678,17 @@ Indeed, in connection with the worship taught to Pratardana, the characteristics
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As in the passage 'Then with this prāṇa alone he becomes one' the two words 'this' and 'prāṇa' may be taken as co-ordinated and it hence would be inappropriate to separate them (and to explain 'in the prāṇa which abides in this soul'), and as the word 'prāṇa' is ascertained to mean Brahman also, we must understand the mention of prāṇa to be made with a view to meditation on Brahman in so far as having the prāṇa for its body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the context here also, in the statement, "Then he attains union with this prāṇa (athāsmin prāṇa evaikadhā bhavati)", there is a grammatical equation possible between asmin and prāṇa; and it is improper to assume different locations as their denotation. Moreover, the word 'prāṇa' has already been definitely determined to denote the Brahman Himself; consequently, the characteristic which indicates the prāṇa and which is intended to be helpful in the worship of the Brahman as having the prāṇa or principal vital air for His body, is appropriately mentioned here.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1578,11 +1700,6 @@ As in the passage 'Then with this prāṇa alone he becomes one' the two words '
 
 तस्मिन् निर्वाहे ऽत्र सम्भवदंशम् आह - **अत्रापी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the context here also, in the statement, "Then he attains union with this prāṇa (athāsmin prāṇa evaikadhā bhavati)", there is a grammatical equation possible between asmin and prāṇa; and it is improper to assume different locations as their denotation. Moreover, the word 'prāṇa' has already been definitely determined to denote the Brahman Himself; consequently, the characteristic which indicates the prāṇa and which is intended to be helpful in the worship of the Brahman as having the prāṇa or principal vital air for His body, is appropriately mentioned here.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1592,9 +1709,17 @@ In the context here also, in the statement, "Then he attains union with this pr�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how can the references to the individual soul be put in connexion with Brahman?--This point is taken up by the next Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the question, how such characteristics as belong to the individual self may relate to the Brahman, he (i.e., the Sūtrakāra) gives the following answer:—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1612,11 +1737,6 @@ But how can the references to the individual soul be put in connexion with Brahm
 प्रातर्दनोपन्यास-न्यायेन प्राण-लिङ्गस्य ब्रह्म-परत्वम् उक्तम् इत्य् अर्थः ।  
 जीव-लिङ्गस्य तु प्रकारान्तरेण निर्वाह-प्रतिपादकम् अनन्तर-सूत्रम् अवतारयितुं जीव-लिङ्ग-निर्वहणाकाङ्क्षां दर्शयति - **जीव-लिङ्गानाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the question, how such characteristics as belong to the individual self may relate to the Brahman, he (i.e., the Sūtrakāra) gives the following answer:—
-</details>
 </details>
 
 ## जैमिनिमतेन उक्तानुपपत्तिपरिहारः
@@ -1628,9 +1748,19 @@ To the question, how such characteristics as belong to the individual self may r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18. But Jaimini thinks that it has another purport, on account of the question and answer; and thus some also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 18. Anyārthantu Jaiminiḥ praśnavyākhyānābhyāmapi chaivameke (127)**
+
+Jaimini, however, thinks that they (i.e., the characteristics of the jīva) relate to the other (viz., the Brahman), because of the question and the answer (in the context relating to Him); and thus (i.e., of this opinion) are some others also.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1643,13 +1773,6 @@ To the question, how such characteristics as belong to the individual self may r
 अन्यार्थं तु जैमिनिः प्रश्न-व्याख्यानाभ्याम् अपि चैवम् एके ॥ १-४-१८ ॥  
 तु-शब्दो जीव-सङ्कीर्तनेन वाक्यस्य ... ... कारणत्वं क्वचिद् अपि वेदान्ते प्रतीयत इति स्थितम् ॥ १८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 18. Anyārthantu Jaiminiḥ praśnavyākhyānābhyāmapi chaivameke (127)**
-
-Jaimini, however, thinks that they (i.e., the characteristics of the jīva) relate to the other (viz., the Brahman), because of the question and the answer (in the context relating to Him); and thus (i.e., of this opinion) are some others also.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1659,9 +1782,17 @@ Jaimini, however, thinks that they (i.e., the characteristics of the jīva) rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' is meant to preclude the idea that the mention made of the individual soul enables us to understand the whole section as concerned with that soul.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'tu' ('however') is intended to show that, by mentioning the individual self, the possibility of the passage (under reference here) relating to him, is excluded.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1682,11 +1813,6 @@ The 'but' is meant to preclude the idea that the mention made of the individual 
 तु-शब्दो न पूर्वोक्त-निर्वाह-व्यावृत्त्य्-अर्थः ।  
 अपि तु पूर्व-पक्ष-व्यावृत्त्य्-अर्थ इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'tu' ('however') is intended to show that, by mentioning the individual self, the possibility of the passage (under reference here) relating to him, is excluded.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1696,9 +1822,17 @@ The word 'tu' ('however') is intended to show that, by mentioning the individual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Jaimini is of opinion that the mention made of the individual soul has another meaning, i.e. aims at conveying the idea of what is different from the individual soul, i.e. the nature of the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"They relate to the other". The teacher, Jaimini, thinks that the mention of the individual self is made (here) with the object of teaching the essential nature of the Brahman who is other than the individual self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1710,11 +1844,6 @@ The teacher Jaimini is of opinion that the mention made of the individual soul h
 
 व्याख्येयं पदं सविशेष्यम् आह - **अन्यार्थम्** इति ।  
 अन्यः कः ? तद्-अर्थत्वं कथम् इत्य् अत्राह - **जीवातिरिक्ते**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"They relate to the other". The teacher, Jaimini, thinks that the mention of the individual self is made (here) with the object of teaching the essential nature of the Brahman who is other than the individual self.
 </details>
 </details>
 
@@ -1740,19 +1869,22 @@ The teacher Jaimini is of opinion that the mention made of the individual soul h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'On account of question and answer.'
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because of the question and the answer (in the context, relating to Him)".
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रश्नव्याख्यानाभ्याम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because of the question and the answer (in the context, relating to Him)".
 </details>
 </details>
 
@@ -1765,11 +1897,19 @@ Why? "Because of the question and the answer (in the context, relating to Him)".
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 According to the story told in the Upanishad, Ajātaśatru leads Bālāki to where a sleeping man is resting, and convinces him that the soul is different from breath, by addressing the sleeping person, in whom breath only is awake, with names belonging to prāṇa [^fn_34] without the sleeper being awaked thereby, and after that rousing him by a push of his staff.
 
 [^fn_34]: 383:1 The names with which the king addresses the sleeper are _Great one, clad in white raiment, Soma, king._ The Śru. Pra. comments as follows: _Great one_; because according to Śruti Prāṇa is the oldest and best. _Clad in white raiment_; because Śruti says that water is the raiment of Prāṇa; and elsewhere, that what is white belongs to water. _Soma_; because scripture says 'of this prāṇa water is the body, light the form, viz. yonder moon.' _King_; for Śruti says 'Prāṇa indeed is the ruler.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+First of all, as mentioned in the statement beginning with "Both of them (viz., Bālāki and Ajātaśatru) went near (Note 674) a puruṣa (or person) who was fast asleep" (Kauṣ. Up. IV. 18), he who was fast asleep and whose prāṇa was wide awake, did not respond when he was addressed by the names of the prāṇa, (Note 675) and he was awakened by means of a stroke with a stick; by means of these two acts, the individual self, who is other than the prāṇa etc., was roused from sleep; and then it is that the question which is given thus—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1800,11 +1940,6 @@ According to the story told in the Upanishad, Ajātaśatru leads Bālāki to whe
 "क्वैष" इति स्वप्न-स्थान-प्रश्नः ।  
 प्राणादि-व्यतिरिक्तस्य जीवस्य यष्टि-घातोत्थापनादिना ऽवगतत्वात् प्रश्नस्य जीवातिरिक्त-विषयत्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-First of all, as mentioned in the statement beginning with "Both of them (viz., Bālāki and Ajātaśatru) went near (Note 674) a puruṣa (or person) who was fast asleep" (Kauṣ. Up. IV. 18), he who was fast asleep and whose prāṇa was wide awake, did not respond when he was addressed by the names of the prāṇa, (Note 675) and he was awakened by means of a stroke with a stick; by means of these two acts, the individual self, who is other than the prāṇa etc., was roused from sleep; and then it is that the question which is given thus—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1816,9 +1951,21 @@ First of all, as mentioned in the statement beginning with "Both of them (viz., 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Then, with a view to teaching Bālāki the difference of Brahman from the individual soul, he asks him the following questions: 'Where, O Bālāki, did this person here sleep? Where was he? Whence did he thus come back?'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Where, indeed, O Bālāki, did this person (puruṣa or the individual self) lie down for (dreaming) this? Where was he (during deep dreamless sleep)? And whence did he come?" (Kauṣ. Up. IV. 18)—is seen to relate to the teaching of the Brahman who is other than the individual self.
+
+> **Note 674:** The Sanskrit word which has been translated as 'went near' is ajagmatuḥ in the Śrībhāṣya here as well as under I. 4. 16. Kauṣ. Up. (IV. 18), which is being quoted, reads īyatuḥ. Both the words have more or less the same meaning. In Bṛih. Up. where the same story of Bālāki is given, the corresponding description of awakening the sleeping man uses ajagmatuḥ.
+
+> **Note 675:** The Upaniṣad states (IV. 18) that Ajātaśatru addressed the sleeping man as bṛhat (the great one), pāṇḍaravāsas (the white-robed one), Soma (the moon) and rājan (the king). The Śrutaprakāśikā explains, on the strength of other Vedic passages, that these names refer to the prāṇa.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1829,15 +1976,6 @@ Then, with a view to teaching Bālāki the difference of Brahman from the indivi
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **क्वैषः क्व वा** इति प्रश्न-द्वयं स्वप्न-सुषुप्ति-स्थान-विषयम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Where, indeed, O Bālāki, did this person (puruṣa or the individual self) lie down for (dreaming) this? Where was he (during deep dreamless sleep)? And whence did he come?" (Kauṣ. Up. IV. 18)—is seen to relate to the teaching of the Brahman who is other than the individual self.
-
-> **Note 674:** The Sanskrit word which has been translated as 'went near' is ajagmatuḥ in the Śrībhāṣya here as well as under I. 4. 16. Kauṣ. Up. (IV. 18), which is being quoted, reads īyatuḥ. Both the words have more or less the same meaning. In Bṛih. Up. where the same story of Bālāki is given, the corresponding description of awakening the sleeping man uses ajagmatuḥ.
-
-> **Note 675:** The Upaniṣad states (IV. 18) that Ajātaśatru addressed the sleeping man as bṛhat (the great one), pāṇḍaravāsas (the white-robed one), Soma (the moon) and rājan (the king). The Śrutaprakāśikā explains, on the strength of other Vedic passages, that these names refer to the prāṇa.
 </details>
 </details>
 
@@ -1852,9 +1990,19 @@ Then, with a view to teaching Bālāki the difference of Brahman from the indivi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To these questions he thereupon himself replies, 'When sleeping he sees no dream, then he becomes one in that prāṇa alone.--From that Self the organs proceed each towards its place, from the organs the gods, from the gods the worlds.' Now this reply, no less than the questions, clearly refers to the highest Self as something different from the individual Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The answer also which runs thus—"When a man is in deep sleep, he sees no dream image; presently he attains union with this prāṇa (i.e., the Brahman) itself... the prāṇas (i.e., the individual selves) proceed towards their respective quarters from this self; from the prāṇas proceed the devas (or senses); and from the devas (or senses) proceed the lokas (i.e., knowledge of the objects of knowledge)." (Kauṣ. Up. IV. 19),—certainly relates to the Supreme Self who is a different entity from the individual self. (Note 676)
+
+> **Note 676:** Rāmānuja gives here his own interpretation of the dialogue between Ajātaśatru and Bālāki, setting aside the Sāṅkhya view reported under Sūtra 16. Bālāki's notions about the Brahman are inadequate and imperfect. Ajātaśatru defines and describes the Brahman in Kauṣ. Up. (IV. 18). He then proceeds to distinguish Him from the individual self and the latter from the principal vital air. He goes with Bālāki to a sleeping man and tries in vain to rouse him by calling him with the names of the vital air. This shows the self to be different, not merely from the senses now in repose, but also from the ceaselessly active vital air. Then questions about the positions of the self during dreaming and deep sleep are raised and answered in IV. 18–19. (Etat aśayiṣṭa = lay down for this. But etat in etadabhūt and etadāgāt means 'he (the individual self)', despite difference in gender. Alternatively, etat in all the three places may be roughly taken as 'when' and denoting three different periods of time.)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1875,13 +2023,6 @@ To these questions he thereupon himself replies, 'When sleeping he sees no dream
 देवाः - इन्द्रियाणि ।  
 लोकाः - लोकनानि ज्ञानानि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The answer also which runs thus—"When a man is in deep sleep, he sees no dream image; presently he attains union with this prāṇa (i.e., the Brahman) itself... the prāṇas (i.e., the individual selves) proceed towards their respective quarters from this self; from the prāṇas proceed the devas (or senses); and from the devas (or senses) proceed the lokas (i.e., knowledge of the objects of knowledge)." (Kauṣ. Up. IV. 19),—certainly relates to the Supreme Self who is a different entity from the individual self. (Note 676)
-
-> **Note 676:** Rāmānuja gives here his own interpretation of the dialogue between Ajātaśatru and Bālāki, setting aside the Sāṅkhya view reported under Sūtra 16. Bālāki's notions about the Brahman are inadequate and imperfect. Ajātaśatru defines and describes the Brahman in Kauṣ. Up. (IV. 18). He then proceeds to distinguish Him from the individual self and the latter from the principal vital air. He goes with Bālāki to a sleeping man and tries in vain to rouse him by calling him with the names of the vital air. This shows the self to be different, not merely from the senses now in repose, but also from the ceaselessly active vital air. Then questions about the positions of the self during dreaming and deep sleep are raised and answered in IV. 18–19. (Etat aśayiṣṭa = lay down for this. But etat in etadabhūt and etadāgāt means 'he (the individual self)', despite difference in gender. Alternatively, etat in all the three places may be roughly taken as 'when' and denoting three different periods of time.)
-</details>
 </details>
 
 ## उक्तस्य परमात्मपरत्वस्योपपादनम्
@@ -1894,19 +2035,22 @@ The answer also which runs thus—"When a man is in deep sleep, he sees no dream
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For that entering into which the soul, in the state of deep sleep, attains its true nature and enjoys complete serenity, being free from the disturbing experiences of pleasure and pain that accompany the states of waking and of dream; and that from which it again returns to the fruition of pleasure and pain; that is nothing else but the highest Self.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For He in whom the individual self dwells in dreamless sleep, and is quite serene owing to the absence of stain due to the varied experience of pleasure and pain that is associated with the states of wakefulness and dreams, and attains the condition of being at home with himself; and from whom, he (i.e., the individual self) emerges for the purpose of enjoying enjoyments; such an One is the Supreme Self.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुषुप्तस्य हि जीवस्य यत्रोषितस्य जागरितस्वप्नदशासम्बन्धि विचित्रसुखदुःखानुभव-कालुष्यविरहेण सम्प्रसन्नस्य स्वस्थतापत्तिः, पुनरप्यस्य यस्माद्भोगाय निष्क्रमणम्, सोऽयं परमात्मा।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For He in whom the individual self dwells in dreamless sleep, and is quite serene owing to the absence of stain due to the varied experience of pleasure and pain that is associated with the states of wakefulness and dreams, and attains the condition of being at home with himself; and from whom, he (i.e., the individual self) emerges for the purpose of enjoying enjoyments; such an One is the Supreme Self.
 </details>
 </details>
 
@@ -1940,9 +2084,17 @@ For He in whom the individual self dwells in dreamless sleep, and is quite seren
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, as other scriptural texts testify ('Then he becomes united with the True,' Cḥ. Up. VI, 8, 1; 'Embraced by the intelligent Self he knows nothing that is without, nothing that is within,' Br̥, Up. IV, 3, 21), the abode of deep sleep is the intelligent Self which is different from the individual Self, i.e. the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, as stated in the passages, "My dear child, He is then (i.e., during deep sleep) in union with the Sat" (Chhānd. Up. VI. 8. 1); and "When he is embraced by the prājña ātmā (Omniscient Self), he does not know anything that is external nor anything that is internal." (Bṛih. Up. IV. 3. 21)—He who is well known to be at the basis of deep sleep, is the Omniscient (prājña) and Supreme Self, who is a different entity from the individual self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1954,11 +2106,6 @@ For, as other scriptural texts testify ('Then he becomes united with the True,' 
 
 सद्-विद्या-वाक्यस्य परमात्म-परत्व-वैशद्याय सुषुप्ति-विषयं श्रुत्य्-अन्तरम् उपादत्ते - **प्राज्ञेने**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, as stated in the passages, "My dear child, He is then (i.e., during deep sleep) in union with the Sat" (Chhānd. Up. VI. 8. 1); and "When he is embraced by the prājña ātmā (Omniscient Self), he does not know anything that is external nor anything that is internal." (Bṛih. Up. IV. 3. 21)—He who is well known to be at the basis of deep sleep, is the Omniscient (prājña) and Supreme Self, who is a different entity from the individual self.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1968,9 +2115,22 @@ Accordingly, as stated in the passages, "My dear child, He is then (i.e., during
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We thus conclude that the reference, in question and answer, to the individual soul subserves the end of instruction being given about what is different from that soul, i.e. the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, by means of the question and answer (in the context here), it is definitely determined that the mention of the individual self is made therein with the object of teaching that Supreme Self, who is a different entity from the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निश्चित होता है कि — जीव का वर्णन, जीव से भिन्न परमात्मा के प्रतिपादन के लिए ही किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1991,16 +2151,6 @@ We thus conclude that the reference, in question and answer, to the individual s
 इह तूपक्रमोपसंहार-मध्येषु जीव-लिङ्गावगमात्, अत एव परमात्मनश् चिद्-विशिष्टता-परत्वाभावेन उपासा-त्रैविध्याप्रतिपत्तेः प्रातर्दन-न्यायानवकाश इत्य् अधिका शङ्का ।  
 त्रि-विधोपासनाभावे ऽपि जीवातिरिक्त-ब्रह्म-बोधन-रूप-प्रयोजनान्तर-सम्भवाद् अस्त्य् अवकाश इत्य् अनन्तर-सूत्रे विवक्षितो ऽधिकः परिहार इति ह्य् अवगम्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, by means of the question and answer (in the context here), it is definitely determined that the mention of the individual self is made therein with the object of teaching that Supreme Self, who is a different entity from the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निश्चित होता है कि — जीव का वर्णन, जीव से भिन्न परमात्मा के प्रतिपादन के लिए ही किया गया है।
-</details>
 </details>
 
 ## उक्तार्थस्थापकशास्त्रान्तरपाठप्रदर्शनम्
@@ -2013,9 +2163,22 @@ Therefore, by means of the question and answer (in the context here), it is defi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We hence also reject the Pūrvapakshin's contention that question and answer refer to the individual soul, that the veins called hita are the abode of deep sleep, and that the well-known clause as to the prāṇa must be taken to mean that the aggregate of the organs becomes one in the individual soul called prāṇa.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that both the question and answer (referred to) relate to the individual self, that further the seat of (the soul during) deep sleep is the veins themselves, and that the whole range of the instruments (of the mind) has become one within the individual self itself, which is pointed out by the word, 'prāṇa'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रश्न और उत्तर दोनों ही जीव परक हैं, परमात्मा परक नहीं, नाड़ियाँ ही जीव का शयन स्थल हैं परमात्मा नहीं तथा इन्द्रियाँ ही प्राण बोधक हैं जो कि जीव में एकत्र हो जाती हैं, इत्यादि कथन भी असंगत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2027,16 +2190,6 @@ We hence also reject the Pūrvapakshin's contention that question and answer ref
 
 अथ प्रतिवचन-वाक्यस्य पूर्व-पक्षितम् अर्थं **यद् उक्तम्** इत्यादिना ऽनूद्य दूषयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that both the question and answer (referred to) relate to the individual self, that further the seat of (the soul during) deep sleep is the veins themselves, and that the whole range of the instruments (of the mind) has become one within the individual self itself, which is pointed out by the word, 'prāṇa'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रश्न और उत्तर दोनों ही जीव परक हैं, परमात्मा परक नहीं, नाड़ियाँ ही जीव का शयन स्थल हैं परमात्मा नहीं तथा इन्द्रियाँ ही प्राण बोधक हैं जो कि जीव में एकत्र हो जाती हैं, इत्यादि कथन भी असंगत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2047,9 +2200,24 @@ It has been stated above that both the question and answer (referred to) relate 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the veins are the abode, not of deep sleep, but of dream, and, as we have shown above, Brahman only is the abode of deep sleep;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+All this is not right, because the veins form the seat of (the soul during) dreams, (Note 677) and because also, as already stated above, the Brahman Himself constitutes the basis of deep sleep,
+
+> **Note 677:** The relevant passage in Kauṣ. Up. (IV. 19) runs: "(He, the individual self) is then (tadā) in them (i.e., the veins called hitās), when (yadā) he is in deep sleep, he sees no dream-image, subsequently (atha) attains union with this prāṇa itself." The Sāṅkhyas connect the tadā with the subsequent yadā: thus the self is taken to be in the veins during dreamless sleep. But this view has to explain away the force of atha. Rāmānuja's point is that atha implies a state different from and subsequent to that marked by the self's presence in the veins. Since this later state is said to be dreamless, the earlier one is shown to be marked by dreaming.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नाड़ियों को शयन स्थल मानकर तुम उक्त मत स्थिर करते हो, उसी तरह हम, परमात्मा को शयन स्थल मानकर यह निर्णय करते हैं कि —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2084,18 +2252,6 @@ For the veins are the abode, not of deep sleep, but of dream, and, as we have sh
 सुषुप्त्याधारस्य प्राण-शब्दोक्तस्य परमात्मत्वे हेतुम् आह - **उक्त-रीत्ये**ति ।  
 उदाहृत-श्रुत्य्-अन्तरैकार्थ्य-लक्षणयेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All this is not right, because the veins form the seat of (the soul during) dreams, (Note 677) and because also, as already stated above, the Brahman Himself constitutes the basis of deep sleep,
-
-> **Note 677:** The relevant passage in Kauṣ. Up. (IV. 19) runs: "(He, the individual self) is then (tadā) in them (i.e., the veins called hitās), when (yadā) he is in deep sleep, he sees no dream-image, subsequently (atha) attains union with this prāṇa itself." The Sāṅkhyas connect the tadā with the subsequent yadā: thus the self is taken to be in the veins during dreamless sleep. But this view has to explain away the force of atha. Rāmānuja's point is that atha implies a state different from and subsequent to that marked by the self's presence in the veins. Since this later state is said to be dreamless, the earlier one is shown to be marked by dreaming.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नाड़ियों को शयन स्थल मानकर तुम उक्त मत स्थिर करते हो, उसी तरह हम, परमात्मा को शयन स्थल मानकर यह निर्णय करते हैं कि —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2106,9 +2262,22 @@ All this is not right, because the veins form the seat of (the soul during) drea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the text declares that the individual soul, together with all its ministering organs, becomes one with, and again proceeds from, Brahman only--which the text designates as Prāṇa.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and because, again, both the individual self and the totality of speech and the other senses, which form his auxiliary instruments, are separately mentioned in the context as having become one with the Brahman Himself who is pointed out by the word, 'prāṇa'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राण शब्द निर्दिष्ट, जीव की साधन रूप वागादि इन्द्रियाँ, ब्रह्म में ही एकत्र होती और भिन्न होती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2132,16 +2301,6 @@ and the text declares that the individual soul, together with all its ministerin
 
 वैयधिकरण्ये स्वतः-प्राप्त-सामानाधिकरण्य-स्वारस्य-भङ्गात् एकधा-भवन-कर्तृत्वेन करण-ग्राम इत्य् अध्याहार-प्रसङ्गात् "स यदा प्रतिबुध्यते" इत्य् उक्त-प्रबोधस्यैकधा-भवनस्य च समान-कर्तृकत्व-प्रतिपादक-तच्छब्द-स्वारस्य-भङ्गाभावात् सामानाधिकरण्ये प्राण-शब्दस्य लक्षणा पूर्वोक्ता ; अतः प्राण-शरीरकतया तच्छब्द-वाच्ये ब्रह्मणि सुषुप्तौ जीवावस्थिति-परम् "अथास्मिन् प्राण एवैकधा भवती"ति वाक्यम् इत्य् अभिप्रेयणाह - **प्राण-शब्द-निर्दिष्टे ब्रह्मण्य् एवे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because, again, both the individual self and the totality of speech and the other senses, which form his auxiliary instruments, are separately mentioned in the context as having become one with the Brahman Himself who is pointed out by the word, 'prāṇa'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राण शब्द निर्दिष्ट, जीव की साधन रूप वागादि इन्द्रियाँ, ब्रह्म में ही एकत्र होती और भिन्न होती हैं।
-</details>
 </details>
 
 ## उक्तार्थस्थापकशास्त्रान्तरपाठप्रदर्शनम्
@@ -2159,9 +2318,22 @@ and because, again, both the individual self and the totality of speech and the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover some, viz. the Vājasaneyins in this same colloquy of Bālāki and Ajātaśatru as recorded in their text, clearly distinguish from the vijñāna-maya, i.e. the individual soul in the state of deep sleep, the highest Self which then is the abode of the individual soul. 'Where was then the person, consisting of intelligence, and from whence did he thus come back?--When he was thus asleep, then the intelligent person, having through the intelligence of the senses absorbed within himself all intelligence, lies in the ether that is within the heart.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"And thus (i.e., of this opinion) are some others also". In this very dialogue between Bālāki and Ajātaśatru (as described in the Bṛih. Up.), the Vājasaneyins distinguish from him (i.e., the individual self), who goes to deep sleep and consists of wakeful consciousness, the Supreme Self who forms the abode of that individual self in the following scriptural passage: "Where was this puruṣa (or individual self) who consists of wakeful consciousness, then, and whence did he come?" (Bṛih. Up. II. 1. 16); "When he, this puruṣa, who consists of wakeful consciousness, was sleeping this (deep sleep), then (he), taking (with him) the knowledge derived from the senses along with the mind, sleeps within the ākāśa which is within the heart." (Bṛih. Up. II. 1. 17).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा ही इसी वाजसनेयी की एक शाखा में बालाकि अजातशत्रु के संवाद में, सुप्त पुरुष से भिन्न, उसके आश्रयभूत परमात्मा का ऐसा वर्णन मिलता है कि — "यह जो विज्ञानमय पुरुष है, वह उस समय (सुप्तावस्था में) कहाँ था? और बाद में (जागरितावस्था में) कहाँ से आ गया? यह जब सुप्त था तब यह विज्ञानमय पुरुष, प्राण समूह विज्ञान के साथ, स्वीय विज्ञान को ग्रहण करके, इस हृदयस्थ आकाश में शयन कर रहा था"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2182,16 +2354,6 @@ Moreover some, viz. the Vājasaneyins in this same colloquy of Bālāki and Ajā
 उपरत-व्यापारं मन इत्य् अर्थः ।  
 अनेनेन्द्रियाणाम् अपि व्यापारोपरतिः फलिता ; तेषां मनः-सापेक्षत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"And thus (i.e., of this opinion) are some others also". In this very dialogue between Bālāki and Ajātaśatru (as described in the Bṛih. Up.), the Vājasaneyins distinguish from him (i.e., the individual self), who goes to deep sleep and consists of wakeful consciousness, the Supreme Self who forms the abode of that individual self in the following scriptural passage: "Where was this puruṣa (or individual self) who consists of wakeful consciousness, then, and whence did he come?" (Bṛih. Up. II. 1. 16); "When he, this puruṣa, who consists of wakeful consciousness, was sleeping this (deep sleep), then (he), taking (with him) the knowledge derived from the senses along with the mind, sleeps within the ākāśa which is within the heart." (Bṛih. Up. II. 1. 17).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा ही इसी वाजसनेयी की एक शाखा में बालाकि अजातशत्रु के संवाद में, सुप्त पुरुष से भिन्न, उसके आश्रयभूत परमात्मा का ऐसा वर्णन मिलता है कि — "यह जो विज्ञानमय पुरुष है, वह उस समय (सुप्तावस्था में) कहाँ था? और बाद में (जागरितावस्था में) कहाँ से आ गया? यह जब सुप्त था तब यह विज्ञानमय पुरुष, प्राण समूह विज्ञान के साथ, स्वीय विज्ञान को ग्रहण करके, इस हृदयस्थ आकाश में शयन कर रहा था"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2202,22 +2364,14 @@ Moreover some, viz. the Vājasaneyins in this same colloquy of Bālāki and Ajā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the word 'ether' is known to denote the highest Self; cf. the text 'there is within that the small ether' (Cḥ. Up. VIII, 1, 1).
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशशब्दश्च परमात्मनि प्रसिद्धः दहरोऽस्मिन्नन्तर आकाशः (छा.८–१–१) इति।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-"य एषो ऽन्तर्हृदय आकाश" इत्य् अत्राकाश-शब्दस्य भूताकाश-व्यावृत्तिः समान-प्रकरण-स्थ-प्राण-शब्द-श्रवण-सिद्धा, प्राण-शब्दस्य च मुख्य-प्राण-व्यावृत्तिर् आकाश-शब्देन न साध्येति नान्योन्याश्रयणम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'ākāśa', is well known to indicate the Supreme Self: (as, for example, in) "There is within that small ākāśa etc." (Chhānd. Up. VIII. 1. 1.) (Note 678)
 
@@ -2230,6 +2384,17 @@ The word, 'ākāśa', is well known to indicate the Supreme Self: (as, for examp
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आकाशशब्दश्च परमात्मनि प्रसिद्धः दहरोऽस्मिन्नन्तर आकाशः (छा.८–१–१) इति।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+"य एषो ऽन्तर्हृदय आकाश" इत्य् अत्राकाश-शब्दस्य भूताकाश-व्यावृत्तिः समान-प्रकरण-स्थ-प्राण-शब्द-श्रवण-सिद्धा, प्राण-शब्दस्य च मुख्य-प्राण-व्यावृत्तिर् आकाश-शब्देन न साध्येति नान्योन्याश्रयणम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽत्र जीव-सङ्कीर्तनं तस्माद् अर्थान्तर-भूतस्य प्राज्ञस्य परस्य ब्रह्मणः प्रतिबोधनार्थम् इत्य् अवगम्यते ।
@@ -2237,9 +2402,22 @@ The word, 'ākāśa', is well known to indicate the Supreme Self: (as, for examp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This shows us that the individual soul is mentioned in the Vājasaneyin passage to the end of setting forth what is different from it, viz. the prājña Self, i.e. the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus it is seen that the mention of the individual self here is for the purpose of teaching the Supreme Brahman, who is different from it and who is omniscient.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस विवेचन से निश्चित होता है कि उक्त प्रसंग में जो जीव का उल्लेख किया गया है, वह ब्रह्म परक ही है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2257,16 +2435,6 @@ This shows us that the individual soul is mentioned in the Vājasaneyin passage 
 जीव-लिङ्ग-निर्वाहम् उपसंहरति - **अत** इति ।  
 परमात्म-गुणान्वयस्य परमात्म-शब्द-सामानाधिकरण्यस्य वा श्रवणे सति तत्-तद्-विशिष्टोपासनार्थत्व-निर्णयः ; अतो ऽत्र परमात्म-धर्मान्वय-श्रवणाभावाद् वैयधिकरण्य-निर्देशाच् च अन्यथा-सिद्धत्वान् नोपासनार्थत्वं जीव-लिङ्गस्य, अपि तु भेद-ज्ञापनार्थत्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus it is seen that the mention of the individual self here is for the purpose of teaching the Supreme Brahman, who is different from it and who is omniscient.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस विवेचन से निश्चित होता है कि उक्त प्रसंग में जो जीव का उल्लेख किया गया है, वह ब्रह्म परक ही है
-</details>
 </details>
 
 ## अधिकरणार्थोपसंहारः
@@ -2280,9 +2448,22 @@ Thus it is seen that the mention of the individual self here is for the purpose 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The general conclusion therefore is that the Kaushītaki-text under discussion proposes as the object of knowledge something that is different from the individual soul, viz. the highest Brahman which is the cause of the whole world, and that hence the Vedānta-texts nowhere intimate that general causality belongs either to the individual soul or to the Pradhāna under the soul's guidance. Here terminates the adhikaraṇa of 'denotation of the world.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is therefore definitely established that nowhere in the Vedānta is the causality (of the universe) attributed to the individual self who is established in the system (of Kapila), or to the pradhāna presided over by him, as from this sentence, the Supreme Brahman alone, who is different from the individual self and who is the cause of the entire universe, is to be known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा पुरुष से भिन्न संपूर्ण जगत् का कारण परब्रह्म ही ज्ञातव्य है। सांख्यतंत्रसिद्ध पुरुष और उससे अधिष्ठित प्रधान का कारणरूप से वेदांत वाक्यों में कहीं भी उल्लेख नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2302,16 +2483,6 @@ The general conclusion therefore is that the Kaushītaki-text under discussion p
 इह प्रधानोपादानं जीवस्य तेन विना कारणत्वानुपपत्त्य्-अभिप्राय-कृतम् ।  
 यद् वा, अनेनाधिकरण-द्वयेन ईक्षत्यानन्दमयाधिकरणाक्षेप-द्वयस्य परिहृतत्व-ज्ञापनार्थम् ।  
 जगद्-वाचित्वाधिकरणं समाप्तम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is therefore definitely established that nowhere in the Vedānta is the causality (of the universe) attributed to the individual self who is established in the system (of Kapila), or to the pradhāna presided over by him, as from this sentence, the Supreme Brahman alone, who is different from the individual self and who is the cause of the entire universe, is to be known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा पुरुष से भिन्न संपूर्ण जगत् का कारण परब्रह्म ही ज्ञातव्य है। सांख्यतंत्रसिद्ध पुरुष और उससे अधिष्ठित प्रधान का कारणरूप से वेदांत वाक्यों में कहीं भी उल्लेख नहीं है।
 </details>
 </details>
 

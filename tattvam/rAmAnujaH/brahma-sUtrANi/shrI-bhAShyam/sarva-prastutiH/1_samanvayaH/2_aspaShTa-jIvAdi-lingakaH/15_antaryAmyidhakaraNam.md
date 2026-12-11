@@ -26,20 +26,9 @@ title = "१५ अन्तर्याम्यिधकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-स्थानादिव्यपदेशाच्च (ब्र.सू.१.२.१४) इत्यत्र यश्चक्षुषि तिष्ठन् (बृ.५.७.१८) इत्यादिना प्रतिपाद्यमानं चक्षुषि स्थितिनियमनादिकं परमात्मन एवेति सिद्धं कृत्वाऽक्षिपुरुषस्य परमात्मत्वं साधितम्?
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**स्थानादि-व्यपदेशाच् च** इत्य् अत्र ... ... परमात्मत्वं साधितम् ।  
-इदानीं तद् एव समर्थयते ॥
-
-अवान्तर-सङ्गतिम् आह - **स्थान** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA IV: ANTARYĀMYADHIKARAṆA**
 
@@ -54,6 +43,20 @@ Under the aphorism—"Because also existence, etc., (within the eye) are taught 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स्थानादिव्यपदेशाच्च (ब्र.सू.१.२.१४) इत्यत्र यश्चक्षुषि तिष्ठन् (बृ.५.७.१८) इत्यादिना प्रतिपाद्यमानं चक्षुषि स्थितिनियमनादिकं परमात्मन एवेति सिद्धं कृत्वाऽक्षिपुरुषस्य परमात्मत्वं साधितम्?
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**स्थानादि-व्यपदेशाच् च** इत्य् अत्र ... ... परमात्मत्वं साधितम् ।  
+इदानीं तद् एव समर्थयते ॥
+
+अवान्तर-सङ्गतिम् आह - **स्थान** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदानीं तद् एव समर्थयते-
@@ -61,12 +64,9 @@ Under the aphorism—"Because also existence, etc., (within the eye) are taught 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-इदानीं तदेव समर्थयते-
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now he (the Sūtrakāra) proves that same (assumption to be true).
 </details>
@@ -77,6 +77,12 @@ Now he (the Sūtrakāra) proves that same (assumption to be true).
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इदानीं तदेव समर्थयते-
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ५१. अन्तर्याम्य् अधिदैवाधिलोकादिषु तद्-धर्म-व्यपदेशात् ॥ १-२-१९ ॥
@@ -84,9 +90,21 @@ Now he (the Sūtrakāra) proves that same (assumption to be true).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19\. The internal Ruler (referred to) in the clauses with respect to the gods, with respect to the worlds, &c. (is the highest Self), because the attributes of that are designated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 19. Antaryāmyadhidaivādhilokādiṣu taddharmavyapadeśāt (51)**
+
+The Internal Ruler (spoken of) in the passages (severally) named adhidaiva, adhiloka, etc., (Note 447) (is the Brahman), because His attributes are declared (therein).
+
+> **Note 447:** The context is Bṛih. Up. III. 7, known as the Antaryāmi-brāhmaṇa, where in answer to Uddālaka's questions Yājñavalkya explains that the Brahman is the Internal Controller of everything in the universe including the individual soul. The Upaniṣad has two versions, that of the Kāṇvas and that of the Mādhyandinas. In Kāṇ. Bṛih. Up. III. 7. 14, the listing of the deities in whom the Internal Controller is present is concluded after mentioning those presiding over the earth, the waters, fire, mid-air, air, the sun, space, the quarters, the moon, stars, sky, darkness and light. The conclusion of the topic is announced thus: Ityadhidaivatam (Thus far the subject relating to the deities). The Mādh. Bṛih. Up. III. 7 has additionally sentences about the presence of the Internal Controller in all the worlds and concluding with the statement, Ityadhilokam (Thus far the subject relating to the worlds). Śaṅkara's reading of the Sūtra, which omits adhiloka, does not clearly introduce the Mādhyandina version into the context.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -99,15 +117,6 @@ Now he (the Sūtrakāra) proves that same (assumption to be true).
 **अन्तर्याम्य् अधिदैवाधिलोकादिषु तद्-धर्म-व्यपदेशात्** ॥ १-२-१९ ॥
 
 काण्वा माध्यन्दिनाश् च वाजसनेयिनः ... ... नान्योऽतोऽस्ति द्रष्टा इति द्रष्ट्रन्तरनिषेधाच्च इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 19. Antaryāmyadhidaivādhilokādiṣu taddharmavyapadeśāt (51)**
-
-The Internal Ruler (spoken of) in the passages (severally) named adhidaiva, adhiloka, etc., (Note 447) (is the Brahman), because His attributes are declared (therein).
-
-> **Note 447:** The context is Bṛih. Up. III. 7, known as the Antaryāmi-brāhmaṇa, where in answer to Uddālaka's questions Yājñavalkya explains that the Brahman is the Internal Controller of everything in the universe including the individual soul. The Upaniṣad has two versions, that of the Kāṇvas and that of the Mādhyandinas. In Kāṇ. Bṛih. Up. III. 7. 14, the listing of the deities in whom the Internal Controller is present is concluded after mentioning those presiding over the earth, the waters, fire, mid-air, air, the sun, space, the quarters, the moon, stars, sky, darkness and light. The conclusion of the topic is announced thus: Ityadhidaivatam (Thus far the subject relating to the deities). The Mādh. Bṛih. Up. III. 7 has additionally sentences about the presence of the Internal Controller in all the worlds and concluding with the statement, Ityadhilokam (Thus far the subject relating to the worlds). Śaṅkara's reading of the Sūtra, which omits adhiloka, does not clearly introduce the Mādhyandina version into the context.
 </details>
 </details>
 
@@ -133,9 +142,22 @@ The Internal Ruler (spoken of) in the passages (severally) named adhidaiva, adhi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vājasaneyins, of the Kāṇwa as well as the Mādhyandina branch, have the following text: 'He who dwelling in the earth is within the earth, whom the earth does not know, whose body the earth is, who rules the earth within, he is thy Self, the ruler within, the Immortal.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Both) the divisions of the Vājasaneyins, (namely), the Kāṇvas and the Mādhyandinas, declare in their scripture thus:—"He who, dwelling in the earth, is within the earth, whom the earth does not know, whose body is the earth, who controls the earth from within—He is your Internal Ruler and Immortal Self." (Bṛih. Up. III. 7. 3.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यजुर्वेदीय काण्वशाखा और माध्यन्दिन वाजसनेयी शाखा में ऐसा वर्णन मिलता है कि—"जो पृथिवी में होते हुए भी पृथ्वी से भिन्न हैं, पृथ्वी उन्हें नहीं जानती पर पृथ्वी उनका शरीर है, वह पृथ्वी में अन्तर्यामी रूप से उसका संयमन करते हैं, वे अन्तर्यामी अमृत परमात्मा ही तुम्हारे आत्मा हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -161,16 +183,6 @@ The Vājasaneyins, of the Kāṇwa as well as the Mādhyandina branch, have the 
 अनन्यथा-सिद्धस्यैव प्रयोगस्य कल्पकत्वाद्  
 अभिमानि-देवता-परत्वेनापि द्रव्य-परत्वम् एवोचितम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Both) the divisions of the Vājasaneyins, (namely), the Kāṇvas and the Mādhyandinas, declare in their scripture thus:—"He who, dwelling in the earth, is within the earth, whom the earth does not know, whose body is the earth, who controls the earth from within—He is your Internal Ruler and Immortal Self." (Bṛih. Up. III. 7. 3.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यजुर्वेदीय काण्वशाखा और माध्यन्दिन वाजसनेयी शाखा में ऐसा वर्णन मिलता है कि—"जो पृथिवी में होते हुए भी पृथ्वी से भिन्न हैं, पृथ्वी उन्हें नहीं जानती पर पृथ्वी उनका शरीर है, वह पृथ्वी में अन्तर्यामी रूप से उसका संयमन करते हैं, वे अन्तर्यामी अमृत परमात्मा ही तुम्हारे आत्मा हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,17 +198,14 @@ The Vājasaneyins, of the Kāṇwa as well as the Mādhyandina branch, have the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text thereupon extends this teaching as to a being that dwells in things, is within them, is not known by them, has them for its body and rules them; in the first place to all divine beings, viz. water, fire, sky, air, sun, the regions, moon, stars, ether, darkness, light; and next to all material beings, viz. breath, speech, eye, ear, mind, skin, knowledge, seed – closing each section with the words, 'He is thy Self, the ruler within, the Immortal.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवमम्ब्वग्न्यन्तरिक्षवाय्वादित्य-द्विचन्द्रतारकाकाश-तमस्तेजस्सु दैवेषु च सर्वेषु भूतेषु प्राणवाक्चक्षुश्श्रोत्रमनस्त्वग्विज्ञान-रेतस्स्वात्मात्मीयेषु च तिष्ठन्तं तत्तदनन्तरभूतं तत्तदवेद्यं तत्तच्छरीरकं तत्तद्यमयन्तं कञ्चिन्निर्दिश्य एष त आत्माऽन्तर्याम्यमृतः (बृह.५.७) इत्युपदिश्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly—in all the deities such as (those of) water, fire, mid-air, air, sun, space, moon, stars, sky, darkness and light; and in all beings; and also in the individual self, and in the things relating to the individual self, such as life, speech, eye, ear, mind, skin, knowledge, seed—a particular Being is pointed out as dwelling in each of them, as existing within each of them, as incapable of being known by each of them, as having each of them for His body, and as controlling each of them. And then it is declared—"He (i.e., that Being) is your Internal Ruler and Immortal Self."
 </details>
@@ -204,6 +213,12 @@ Similarly—in all the deities such as (those of) water, fire, mid-air, air, sun
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि—इसी प्रकार जल, अग्नि, अन्तरिक्ष, वायु, आदित्य, दिक्, चन्द्र, तारा, आकाश, तम और तेज रूप देवताओं में, समस्त भूतों में, प्राण, वाक्, चक्षु, श्रोत्र, मन, त्वक्, बुद्धि और शुक्र आदि आत्मा और आत्मियों में अवस्थित उनके अन्तर्यामी, उनसे अज्ञेय, उनके ही शरीर वाले, उनके नियन्ता आदि रूप से उन्हें बतलाकर "वे ही अमृत स्वरूप अन्तर्यामी तुम्हारे आत्मा हैं।" ऐसा उपदेश दिया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवमम्ब्वग्न्यन्तरिक्षवाय्वादित्य-द्विचन्द्रतारकाकाश-तमस्तेजस्सु दैवेषु च सर्वेषु भूतेषु प्राणवाक्चक्षुश्श्रोत्रमनस्त्वग्विज्ञान-रेतस्स्वात्मात्मीयेषु च तिष्ठन्तं तत्तदनन्तरभूतं तत्तदवेद्यं तत्तच्छरीरकं तत्तद्यमयन्तं कञ्चिन्निर्दिश्य एष त आत्माऽन्तर्याम्यमृतः (बृह.५.७) इत्युपदिश्यते।
 </details>
 </details>
 
@@ -220,17 +235,14 @@ Similarly—in all the deities such as (those of) water, fire, mid-air, air, sun
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Mādhyandinas, however, have three additional sections, viz. 'He who dwells in all worlds,' &c.; 'he who dwells in all Vedas,' &c.; 'He who dwells in all sacrifices';
 </details>
 
-<details><summary>मूलम्</summary>
-
-माध्यिन्दनपाठे तु यस्सर्वेषु लोकेषु तिष्ठन् (बृ.५.७) यस्सर्वेषु वेदेषु (बृ.५.६.२३) यस्सर्वेषु यज्ञेषु (बृ.५.७.२३) इति च पर्यायाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 However, in the recension of the Mādhyandinas, there are the following (additional) readings—"He who dwelling in all the worlds, etc.," "He who (dwelling) in all the Vedas, etc.," "He who (dwelling) in all the sacrifices, etc."
 </details>
@@ -238,6 +250,12 @@ However, in the recension of the Mādhyandinas, there are the following (additio
 <details><summary>ललित-कृष्णः</summary>
 
 माध्यन्दिन के पाठ में—"जो समस्त लोकों में स्थित हैं, जो समस्त वेदों में स्थित हैं, जो समस्त यज्ञों में स्थित हैं" इत्यादि पर्याय विशेष हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+माध्यिन्दनपाठे तु यस्सर्वेषु लोकेषु तिष्ठन् (बृ.५.७) यस्सर्वेषु वेदेषु (बृ.५.६.२३) यस्सर्वेषु यज्ञेषु (बृ.५.७.२३) इति च पर्यायाः।
 </details>
 </details>
 
@@ -258,17 +276,14 @@ However, in the recension of the Mādhyandinas, there are the following (additio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and, moreover, in place of 'He who dwells in knowledge' (vijñàna) they read 'He who dwells in the Self.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-यो विज्ञाने तिष्ठन् (बृ.५.७) इत्यस्य पर्यायस्य स्थाने य आत्मनि तिष्ठन् (बृ.५.७.२३) इति पर्यायः। स त आत्माऽन्तर्याम्यमृतः (बृ.५.७.२३) इति च विशेषः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, in place of the reading—"He, who dwelling within the vijñāna, etc.," (Kāṇ. Bṛih. Up. III. 7. 22), there is the alternative reading—"He, who dwelling within the self, etc.," (Mādh. Bṛih. Up. III. 7. 22). And there is this peculiarity also, that (in place of the reading eṣa te'ntaryāmyamṛtaḥ) there is (the reading) sa te'ntaryāmyamṛtaḥ.
 </details>
@@ -276,6 +291,12 @@ Moreover, in place of the reading—"He, who dwelling within the vijñāna, etc.
 <details><summary>ललित-कृष्णः</summary>
 
 "जो विज्ञान में स्थित हैं" के स्थान पर "जो आत्मा में स्थित हैं" ऐसा पर्यायवाची वाक्य प्रयोग किया गया है। "वह अमृत स्वरूप अन्तर्यामी तुम्हारे आत्मा हैं" यह विशेष वाक्य दोनों में ही मिलता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यो विज्ञाने तिष्ठन् (बृ.५.७) इत्यस्य पर्यायस्य स्थाने य आत्मनि तिष्ठन् (बृ.५.७.२३) इति पर्यायः। स त आत्माऽन्तर्याम्यमृतः (बृ.५.७.२३) इति च विशेषः।
 </details>
 </details>
 
@@ -289,9 +310,22 @@ Moreover, in place of the reading—"He, who dwelling within the vijñāna, etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt here arises whether the inward Ruler of these texts be the individual Self or the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether that 'internal ruler' is the individual self or the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि यह अन्तर्यामी, जीव है या परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -323,16 +357,6 @@ A doubt here arises whether the inward Ruler of these texts be the individual Se
 यदा निषेध उपपन्नः, तदा रूपादि-साक्षात्-कार-रूप-द्रष्टृत्वादेः परमात्मनि सम्भवेन  
 आत्मनि स्थित्यादीनां मुख्यतया नेयत्वाद् अन्तर्यामी परमात्मेति फलितं स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether that 'internal ruler' is the individual self or the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि यह अन्तर्यामी, जीव है या परमात्मा?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -355,17 +379,14 @@ Here the doubt arises whether that 'internal ruler' is the individual self or th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The individual Self, the Pūrvapakshin maintains.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रत्यगात्मेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is perhaps thought right to hold that it is the individual self. Why?
 </details>
@@ -373,6 +394,12 @@ It is perhaps thought right to hold that it is the individual self. Why?
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि—जीवात्मा है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यगात्मेति।
 </details>
 </details>
 
@@ -405,9 +432,22 @@ It is perhaps thought right to hold that it is the individual self. Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For in the supplementary passage(which follows upon the text considered so far) the internal Ruler is called the 'seer' and 'hearer,' i.e. his knowledge is said to depend on the sense-organs,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because in the remaining part of the (context wherein this) passage (occurs), namely, in "He is the seer, the hearer, etc.," (Bṛih. Up. III. 7. 23), it is mentioned that that being's knowledge is dependent upon the senses,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि उक्त वाक्य के अन्त में अन्तर्यामी का ज्ञान इन्द्रियाधीन है, ऐसा "द्रष्टा श्रोता" इत्यादि विशेषणों से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -425,16 +465,6 @@ For in the supplementary passage(which follows upon the text considered so far) 
 
 तत्र जीवत्वे हेतुम् आह - **वाक्यशेषे** इत्य्-आदिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because in the remaining part of the (context wherein this) passage (occurs), namely, in "He is the seer, the hearer, etc.," (Bṛih. Up. III. 7. 23), it is mentioned that that being's knowledge is dependent upon the senses,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि उक्त वाक्य के अन्त में अन्तर्यामी का ज्ञान इन्द्रियाधीन है, ऐसा "द्रष्टा श्रोता" इत्यादि विशेषणों से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -448,9 +478,22 @@ Because in the remaining part of the (context wherein this) passage (occurs), na
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this implies the view that the 'seer' only (i.e. the individual soul only) is the inward Ruler; and further the clause 'There is no other seer but he' negatives any other seer.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and because also he who 'sees' thus (i.e., through the senses) is himself taught to be the internal ruler, and again because other seers (than such an individual self) are declared to be non-existent in the statement—"There is no seer other than he." (Bṛih. Up. III. 7. 23).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्रष्टा को ही अन्तर्यामी कहा गया है तथा "उसके अतिरिक्त कोई दूसरा द्रष्टा नहीं है" ऐसा निषेध किया गया है इत्यादि से जीवात्मा ही सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -497,16 +540,6 @@ and this implies the view that the 'seer' only (i.e. the individual soul only) i
 उपक्रमे च "य इमं च लोकं परं च लोकम्" इत्य् अत्र  
 यच्-छब्दो जात्य्-अभिप्राय इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because also he who 'sees' thus (i.e., through the senses) is himself taught to be the internal ruler, and again because other seers (than such an individual self) are declared to be non-existent in the statement—"There is no seer other than he." (Bṛih. Up. III. 7. 23).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्रष्टा को ही अन्तर्यामी कहा गया है तथा "उसके अतिरिक्त कोई दूसरा द्रष्टा नहीं है" ऐसा निषेध किया गया है इत्यादि से जीवात्मा ही सिद्ध होता है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः सयुक्तिकः
@@ -520,9 +553,22 @@ and because also he who 'sees' thus (i.e., through the senses) is himself taught
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is set aside by the Sūtra. The Ruler within, who is spoken of in the clauses marked in the text by the terms 'with respect of the gods,' 'with respect of the worlds,' &c., is the highest Self free from all evil, Nārāyaṇa.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply:—"The Internal Ruler (spoken of) in the passages (severally) named adhidaiva, adhiloka, etc., (is the Brahman), because His attributes are declared (therein)" (Ved. Sūt. I. 2. 19). He who is declared to be the Internal Ruler in the scriptural passages named adhidaiva, adhiloka, etc., is that Nārāyaṇa who is free from all sins and is the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस संशय पर कहते हैं कि अधिदेव और अधिलोक आदि वाक्यों में कहे गए अन्तर्यामी, निष्पाप परमात्मा नारायण ही हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -544,16 +590,6 @@ This view is set aside by the Sūtra. The Ruler within, who is spoken of in the 
 **एवं प्राप्त** इति - सूत्रे **अधिदैवाधिलोकादि-पद-चिह्नितेषु वाक्येष्व्** इत्य् अनेन  
 सर्व-सूत्रेषु तत्-तत्-पद-चिह्नित-वाक्य-प्रतिपाद्यत्वं विवक्षितम् इति गम्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply:—"The Internal Ruler (spoken of) in the passages (severally) named adhidaiva, adhiloka, etc., (is the Brahman), because His attributes are declared (therein)" (Ved. Sūt. I. 2. 19). He who is declared to be the Internal Ruler in the scriptural passages named adhidaiva, adhiloka, etc., is that Nārāyaṇa who is free from all sins and is the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस संशय पर कहते हैं कि अधिदेव और अधिलोक आदि वाक्यों में कहे गए अन्तर्यामी, निष्पाप परमात्मा नारायण ही हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -564,9 +600,22 @@ If it be so arrived at, it is stated in reply:—"The Internal Ruler (spoken of)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtra purposely joins the two terms 'with respect to the gods' and 'with respect to the worlds' in order to intimate that, in addition to the clauses referring to the gods and beings(bhūta) exhibited by the Cānva-text, the Mādhyandina-text contains additional clauses referring to the worlds, Vedas, &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Both the expressions, adhidaiva and adhiloka, are mentioned (in this sūtra), with the object of drawing attention to the fact that, in the recension of Mādhyandinas, the passages named adhiloka etc., are to be found in addition to the passages named adhidaiva, etc., which (latter alone) are found in the recension of the Kāṇvas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+काण्वशाखा के पाठ के अनुसार अधिदैवादि-युक्त वाक्य की अपेक्षा माध्यन्दिन पाठ में अधिलोकादि-युक्त पाठ अधिक है, इसके ज्ञापन के लिए ही सूत्र में अधिदेव के बाद अधिलोक शब्द का उल्लेख किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -583,16 +632,6 @@ The Sūtra purposely joins the two terms 'with respect to the gods' and 'with re
 
 अधिदैवाधिलोक-पद-द्वयोपादानस्य प्रयोजनम् आह - **काण्वे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Both the expressions, adhidaiva and adhiloka, are mentioned (in this sūtra), with the object of drawing attention to the fact that, in the recension of Mādhyandinas, the passages named adhiloka etc., are to be found in addition to the passages named adhidaiva, etc., which (latter alone) are found in the recension of the Kāṇvas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-काण्वशाखा के पाठ के अनुसार अधिदैवादि-युक्त वाक्य की अपेक्षा माध्यन्दिन पाठ में अधिलोकादि-युक्त पाठ अधिक है, इसके ज्ञापन के लिए ही सूत्र में अधिदेव के बाद अधिलोक शब्द का उल्लेख किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -602,9 +641,22 @@ Both the expressions, adhidaiva and adhiloka, are mentioned (in this sūtra), wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The inward Ruler spoken of in both these sets of passages is the highest Self;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the meaning is this, that the Internal Ruler mentioned in both the sets of passages is the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन दोनों स्थानों के अन्तर्यामी परमात्मा ही हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -620,16 +672,6 @@ The inward Ruler spoken of in both these sets of passages is the highest Self;
 उभय-साधारण-बहु-पर्याय-प्रदर्शनार्थेनाधिदैव-शब्देनोभयत्रैक-विषयत्व-प्रत्यभिज्ञानार्थं  
 न्यून-पर्याये ऽपि पाठे "अनुक्तम् अन्यतो ग्राह्यम्" इति न्यायेन अधिक-पर्याय-पाठार्थ-विवक्षा-ज्ञापनार्थं चोभय-पदोपादानम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the meaning is this, that the Internal Ruler mentioned in both the sets of passages is the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन दोनों स्थानों के अन्तर्यामी परमात्मा ही हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -639,14 +681,17 @@ Accordingly, the meaning is this, that the Internal Ruler mentioned in both the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -657,17 +702,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for attributes of that Self are declared in the text.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तद्धर्मव्यपदेशात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because His attributes are declared (therein)."
 </details>
@@ -675,6 +717,12 @@ for attributes of that Self are declared in the text.
 <details><summary>ललित-कृष्णः</summary>
 
 उनके ही धर्मों का, दोनों स्थानों पर उल्लेख किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्धर्मव्यपदेशात्;
 </details>
 </details>
 
@@ -686,17 +734,14 @@ for attributes of that Self are declared in the text.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For it is a clear attribute of the highest Self that being one only it rules all worlds, all Vedas, all divine beings, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमात्मधर्मो ह्ययम्, यदेक एव सन् सर्वलोकसर्वभूतसर्वदेवादीन्नियमयतीति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, this is the attribute of the Supreme Self, that, being one only, He controls all worlds, all beings, all gods, etc.
 </details>
@@ -704,6 +749,12 @@ Indeed, this is the attribute of the Supreme Self, that, being one only, He cont
 <details><summary>ललित-कृष्णः</summary>
 
 जो स्वयं एक होकर भी, समस्त लोक, समस्त भूत और समस्त देवताओं का नियमन करते हैं इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमात्मधर्मो ह्ययम्, यदेक एव सन् सर्वलोकसर्वभूतसर्वदेवादीन्नियमयतीति।
 </details>
 </details>
 
@@ -727,9 +778,22 @@ Indeed, this is the attribute of the Supreme Self, that, being one only, He cont
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Uddālaka asks, 'Dost thou know that Ruler within who within rules this world and the other world and all beings? &c. --tell now that Ruler within'; and Yājñavalkya replies with the long passus, 'He who dwells in the earth,' &c., describing the Ruler within as him who, abiding within all worlds, all beings, all divinities, all Vedas, and all sacrifices, rules them from within and constitutes their Self, they in turn constituting his body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, the question of Uddālaka begins with the passage—"He who controls this world and the next world and all these beings from within"—and ends with the passage—"Tell me about that Internal Ruler" (Bṛih. Up. III. 7. 1 and 2). And the answer thereunto is given (in the context) beginning with the passage—"He, who dwelling within the earth, etc." (Bṛih. Up. III. 7. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार उद्दालक प्रश्न के प्रकरण में जैसे—"जो अन्तर्यामी होकर इहलोक, परलोक और समस्त भूतों का संयमन करते हैं" ऐसा उपक्रम करके "उन अन्तर्यामी के विषय में बतलावें" ऐसा प्रश्न करने पर "जो पृथिवी में है" इत्यादि उत्तर दिया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -740,16 +804,6 @@ Uddālaka asks, 'Dost thou know that Ruler within who within rules this world an
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एकस्यैव सतः सर्व-नियमनं कथम् अवगतम् इत्य् अत्राह - **तथा ही**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, the question of Uddālaka begins with the passage—"He who controls this world and the next world and all these beings from within"—and ends with the passage—"Tell me about that Internal Ruler" (Bṛih. Up. III. 7. 1 and 2). And the answer thereunto is given (in the context) beginning with the passage—"He, who dwelling within the earth, etc." (Bṛih. Up. III. 7. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार उद्दालक प्रश्न के प्रकरण में जैसे—"जो अन्तर्यामी होकर इहलोक, परलोक और समस्त भूतों का संयमन करते हैं" ऐसा उपक्रम करके "उन अन्तर्यामी के विषय में बतलावें" ऐसा प्रश्न करने पर "जो पृथिवी में है" इत्यादि उत्तर दिया गया।
 </details>
 </details>
 
@@ -778,9 +832,22 @@ Thus, the question of Uddālaka begins with the passage—"He who controls this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now this is a position which can belong to none else but the highest Person, who is all-knowing, and all whose purposes immediately realise themselves.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, to enter into all worlds, all beings, all gods, all Vedas and all sacrifices, and then to control them in all the various ways, and to form the Self of all, through having all things for His body—all this is not possible to any one other than the Highest Person who is omniscient and wills the truth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे ज्ञात होता है कि समस्त लोक, समस्त भूत समुदाय, समस्त देवता, समस्त वेद, समस्त यज्ञ के अन्तर्यामी, हर प्रकार से सबका नियमन करने वाले, सर्व-शरीर, सर्वात्मा, सर्वज्ञ, सत्यसंकल्प, एकमात्र पुरुषोत्तम ही हो सकते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -799,16 +866,6 @@ Now this is a position which can belong to none else but the highest Person, who
 
 नियाम्यापरिज्ञाने मोघ-सङ्कल्पत्वे च सर्व-नियमनायोगात् **"सर्व-ज्ञात् सत्य-सङ्कल्पाद्"** इत्य् उक्तम् ।  
 सुबालोपनिषदि समान-प्रकरणे "पुरुष एवेदं सर्वम्" इत्य् उक्तत्वाद् आह - **पुरुषोत्तमाद्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, to enter into all worlds, all beings, all gods, all Vedas and all sacrifices, and then to control them in all the various ways, and to form the Self of all, through having all things for His body—all this is not possible to any one other than the Highest Person who is omniscient and wills the truth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे ज्ञात होता है कि समस्त लोक, समस्त भूत समुदाय, समस्त देवता, समस्त वेद, समस्त यज्ञ के अन्तर्यामी, हर प्रकार से सबका नियमन करने वाले, सर्व-शरीर, सर्वात्मा, सर्वज्ञ, सत्यसंकल्प, एकमात्र पुरुषोत्तम ही हो सकते हैं।
 </details>
 </details>
 
@@ -842,9 +899,30 @@ Consequently, to enter into all worlds, all beings, all gods, all Vedas and all 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That it is the highest Self only which rules over all and is the Self of all, other Upanishad-texts also declare; cp. e.g. 'Entered within, the ruler of creatures, the Self of all'; 'Having sent forth this he entered into it. Having entered it he became sat and tyat,' &c. (Taitt. Up. II, 6). Similarly the text from the Subāla-Up., which begins, 'there was not anything here in the beginning,' and extends up to 'the one God, Nārāyaṇa,' shows that it is the highest Brahman only which rules all, is the Self of all, and has all beings for its body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the following Upaniṣadic passages—"He, who has entered within, is the ruler of all things that are born, and is the Self of all" (Taitt. Ār. III. 21); "Having created it, He entered into that world; having entered into that (world), He became the sat and tyat" (Note 448) (Taitt. Up. II. 6. 1)—and others like them declare that the character of being the Ruler of all and of being the Self of all, etc., belongs only to the Supreme Self.
+
+Similarly, in the Subāla Upaniṣad there is (the section beginning with) the passage—"In the beginning (i.e., before creation) nothing (i.e., no created thing) was existent; all these created beings were born from no (previously created) source and from no (previously created) basis. (Note 449) Only the Divine Lord Nārāyaṇa (was). The sense of sight and the object of sight are Nārāyaṇa, the sense of hearing and the object of hearing are Nārāyaṇa" (Sub. Up. VI). There is that which (i.e., another section following it which) begins with the passage—"The one eternal Being who is unborn is placed in the 'cave' within the body", and therein it is said—"(He) whose body is mṛtyu, (Note 450) who is moving within mṛtyu, whom mṛtyu does not know, He is the Internal Self of all beings, He is free from all sins, He is the Divine Lord, the only Nārāyaṇa" (Sub. Up. VII). Here the characteristic qualities of being the Self of all, of having all things for His body, and of being the controller of all, are attributed only to the Highest Brahman.
+
+> **Note 448:** Vide Vol. I, Note 183.
+
+> **Note 449:** This sentence can also be rendered thus: "In the beginning (i.e., before creation), nothing (i.e., no created thing) was existent—nothing which lacked a source or which was without a basis; (then) all these created beings were born."
+
+> **Note 450:** This word means prakṛti or matter here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार—"सर्वात्मभूत परमेश्वर अभ्यन्तर में प्रवेश कर समस्त जनों का शासन करते हैं"—"वे सृष्टि करके उसी में प्रविष्ट हो गए, प्रविष्ट होकर वे प्रत्यक्ष और परोक्ष रूप वाले हुए" इत्यादि औपनिषद वाक्य, परमात्मा की ही सर्वशासकता और सर्वान्तर्यामिता इत्यादि बतलाते हैं। तथा सुबालोपनिषद् में भी जैसे—"सृष्टि के पूर्व कुछ नहीं था, ये सारी प्रजा अर्थात् जायमान वस्तुएँ, निर्मूल और निराधार रूप से जन्मती हैं, उस समय अलौकिक प्रकाश वाले एकमात्र नारायण ही थे, नारायण ही चक्षु और द्रष्टव्य तथा नारायण ही श्रोत्र और श्रोतव्य थे।" इत्यादि उपक्रम वाक्य से लेकर "जन्मरहित एक नित्यवस्तु शरीर के अन्दर बुद्धि की गुहा में निहित है, पृथ्वी जिनका शरीर है, जो पृथ्वी में संचरण करते हैं, पृथ्वी जिनको नहीं जानती, जल जिनका शरीर है" इत्यादि तथा "मृत्यु जिनका शरीर है, जो मृत्यु में संचरित हैं, मृत्यु जिन्हें नहीं जानता, ऐसे समस्त भूतों के अन्तरात्मा, निष्पाप, दिव्य देव एकमात्र नारायण ही हैं।" यहाँ तक परब्रह्म को सर्वात्मक, सर्व-शरीरी, सर्व-नियन्ता बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -866,24 +944,6 @@ That it is the highest Self only which rules over all and is the Self of all, ot
 
 एतद्-वैशद्याय समान-प्रकरणोक्तिं दर्शयति - **तथा सुबालोपनिषदी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the following Upaniṣadic passages—"He, who has entered within, is the ruler of all things that are born, and is the Self of all" (Taitt. Ār. III. 21); "Having created it, He entered into that world; having entered into that (world), He became the sat and tyat" (Note 448) (Taitt. Up. II. 6. 1)—and others like them declare that the character of being the Ruler of all and of being the Self of all, etc., belongs only to the Supreme Self.
-
-Similarly, in the Subāla Upaniṣad there is (the section beginning with) the passage—"In the beginning (i.e., before creation) nothing (i.e., no created thing) was existent; all these created beings were born from no (previously created) source and from no (previously created) basis. (Note 449) Only the Divine Lord Nārāyaṇa (was). The sense of sight and the object of sight are Nārāyaṇa, the sense of hearing and the object of hearing are Nārāyaṇa" (Sub. Up. VI). There is that which (i.e., another section following it which) begins with the passage—"The one eternal Being who is unborn is placed in the 'cave' within the body", and therein it is said—"(He) whose body is mṛtyu, (Note 450) who is moving within mṛtyu, whom mṛtyu does not know, He is the Internal Self of all beings, He is free from all sins, He is the Divine Lord, the only Nārāyaṇa" (Sub. Up. VII). Here the characteristic qualities of being the Self of all, of having all things for His body, and of being the controller of all, are attributed only to the Highest Brahman.
-
-> **Note 448:** Vide Vol. I, Note 183.
-
-> **Note 449:** This sentence can also be rendered thus: "In the beginning (i.e., before creation), nothing (i.e., no created thing) was existent—nothing which lacked a source or which was without a basis; (then) all these created beings were born."
-
-> **Note 450:** This word means prakṛti or matter here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार—"सर्वात्मभूत परमेश्वर अभ्यन्तर में प्रवेश कर समस्त जनों का शासन करते हैं"—"वे सृष्टि करके उसी में प्रविष्ट हो गए, प्रविष्ट होकर वे प्रत्यक्ष और परोक्ष रूप वाले हुए" इत्यादि औपनिषद वाक्य, परमात्मा की ही सर्वशासकता और सर्वान्तर्यामिता इत्यादि बतलाते हैं। तथा सुबालोपनिषद् में भी जैसे—"सृष्टि के पूर्व कुछ नहीं था, ये सारी प्रजा अर्थात् जायमान वस्तुएँ, निर्मूल और निराधार रूप से जन्मती हैं, उस समय अलौकिक प्रकाश वाले एकमात्र नारायण ही थे, नारायण ही चक्षु और द्रष्टव्य तथा नारायण ही श्रोत्र और श्रोतव्य थे।" इत्यादि उपक्रम वाक्य से लेकर "जन्मरहित एक नित्यवस्तु शरीर के अन्दर बुद्धि की गुहा में निहित है, पृथ्वी जिनका शरीर है, जो पृथ्वी में संचरण करते हैं, पृथ्वी जिनको नहीं जानती, जल जिनका शरीर है" इत्यादि तथा "मृत्यु जिनका शरीर है, जो मृत्यु में संचरित हैं, मृत्यु जिन्हें नहीं जानता, ऐसे समस्त भूतों के अन्तरात्मा, निष्पाप, दिव्य देव एकमात्र नारायण ही हैं।" यहाँ तक परब्रह्म को सर्वात्मक, सर्व-शरीरी, सर्व-नियन्ता बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -893,9 +953,22 @@ Similarly, in the Subāla Upaniṣad there is (the section beginning with) the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, essential immortality (which the text ascribes to the Ruler within) is an attribute of the highest Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, such immortality as is independently due to one's own intrinsic nature forms the characteristic attribute of the Supreme Self alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वाभाविक अमरता, परमात्मा की ही विशेषता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -906,16 +979,6 @@ Moreover, essential immortality (which the text ascribes to the Ruler within) is
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सूत्र-विवक्षितं हेत्व्-अन्तरम् आह - **स्वाभाविकं चे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, such immortality as is independently due to one's own intrinsic nature forms the characteristic attribute of the Supreme Self alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वाभाविक अमरता, परमात्मा की ही विशेषता है।
 </details>
 </details>
 
@@ -928,9 +991,22 @@ Moreover, such immortality as is independently due to one's own intrinsic nature
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must it be thought that the power of seeing and so on that belongs to the highest Self is dependent on sense-organs;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, the quality of being the seer and other such (qualities) possessed by the Brahman are not dependent upon the senses,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा में, देखना सुनना इत्यादि क्षमतायें इन्द्रियाधीन नहीं हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -972,16 +1048,6 @@ Nor must it be thought that the power of seeing and so on that belongs to the hi
 द्रष्टृत्वादिकं न करणायत्तम् इति  
 रूपादिभिर् अपरोक्ष-व्यवहारानुगुणस् सम्बन्धो न चक्षुराद्य्-अपेक्ष इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, the quality of being the seer and other such (qualities) possessed by the Brahman are not dependent upon the senses,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा में, देखना सुनना इत्यादि क्षमतायें इन्द्रियाधीन नहीं हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -991,9 +1057,22 @@ Again, the quality of being the seer and other such (qualities) possessed by the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it rather results immediately from its essential nature, since its omniscience and power to realise its purposes are due to its own being only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but are on the contrary independently due to His own intrinsic nature itself: they are due to the fact that He, in Himself, possesses the power of being omniscient and of willing the truth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु सर्वज्ञ और सत्यसंकल्प होने से ये सारी क्षमतायें उनमें स्वाभाविक रूप से रहती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1029,16 +1108,6 @@ it rather results immediately from its essential nature, since its omniscience a
 
 गृहीतृत्व-गन्तृत्वादिषु कर्मेन्द्रिय-नैरपेक्ष्य-सिद्ध्य्-अर्थम् आह - **सत्य-सङ्कल्पत्वाच् च स्वत एवे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but are on the contrary independently due to His own intrinsic nature itself: they are due to the fact that He, in Himself, possesses the power of being omniscient and of willing the truth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु सर्वज्ञ और सत्यसंकल्प होने से ये सारी क्षमतायें उनमें स्वाभाविक रूप से रहती हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1052,9 +1121,22 @@ but are on the contrary independently due to His own intrinsic nature itself: th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In agreement herewith scripture says, 'He sees without eyes, he hears without ears, without hands and feet he grasps and hastes' (Śvet. Up. III, 19).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the scripture declares the same thus: "He sees without eyes, hears without ears, without hands and feet He grasps things and moves quickly." (Śvet. Up. III. 19).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि "बिना नेत्र के ही देखते हैं, बिना कान के ही सुनते हैं, बिना हाथ और पैर के ही पकड़ते और चलते हैं" इस श्रुति वाक्य से भी सिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1082,16 +1164,6 @@ In agreement herewith scripture says, 'He sees without eyes, he hears without ea
 जवनः झटिति दूरस्थ-सम्बन्ध-क्षमः, अतो विभुत्वाविरोधः,  
 एवं दर्शन-श्रवणादेर् अर्थ-वशात् करणाधीनत्व-कल्पनं श्रुति-विरुद्धम् इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the scripture declares the same thus: "He sees without eyes, hears without ears, without hands and feet He grasps things and moves quickly." (Śvet. Up. III. 19).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि "बिना नेत्र के ही देखते हैं, बिना कान के ही सुनते हैं, बिना हाथ और पैर के ही पकड़ते और चलते हैं" इस श्रुति वाक्य से भी सिद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1101,9 +1173,22 @@ Moreover, the scripture declares the same thus: "He sees without eyes, hears wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What terms such as 'seeing' and 'hearing' really denote is not knowledge in so far as produced by the eye and ear,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, the expressions 'seeing', 'hearing', and such others do not denote the knowledge born out of the senses like the sense of sight,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देखना सुनना इत्यादि शब्द एकमात्र आँख-कान इत्यादि इन्द्रियजन्य ज्ञान के ही बोधक हों, ऐसा नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1120,16 +1205,6 @@ What terms such as 'seeing' and 'hearing' really denote is not knowledge in so f
 
 अथाचक्षुः पश्यतीति व्याहतम् इति दर्शन-श्रवणादि-शब्दानां करणायत्त-ज्ञान-वाचितां निषेधति - **न च दर्शने**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, the expressions 'seeing', 'hearing', and such others do not denote the knowledge born out of the senses like the sense of sight,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देखना सुनना इत्यादि शब्द एकमात्र आँख-कान इत्यादि इन्द्रियजन्य ज्ञान के ही बोधक हों, ऐसा नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1139,9 +1214,22 @@ Further, the expressions 'seeing', 'hearing', and such others do not denote the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but the intuitive presentation of colour and sound.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but on the contrary (denote) the direct perception of colour (or form) and such other things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु रूपादि-विषयक साक्षात्कार के बोधक भी हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1178,16 +1266,6 @@ but the intuitive presentation of colour and sound.
 
 कर्म-वश्यस्यैव करणापेक्षा, न त्व् अकर्म-वश्यस्येत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but on the contrary (denote) the direct perception of colour (or form) and such other things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु रूपादि-विषयक साक्षात्कार के बोधक भी हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1197,9 +1275,22 @@ but on the contrary (denote) the direct perception of colour (or form) and such 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of the individual soul, whose essentially intelligising nature is obscured by karman, such intuitive knowledge arises only through the mediation of the sense-organs;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this direct perception of colour (or form) and such other things is—in the case of the individual self, the intelligence constituting whose intrinsic nature is enveloped by karma—born out of the senses like the sense of sight.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव की स्वाभाविक ज्ञानशक्ति, स्वीय कर्म-संस्कारों से आवृत रहती है इसीलिए उसे इन्द्रियों की अपेक्षा होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1217,16 +1308,6 @@ In the case of the individual soul, whose essentially intelligising nature is ob
 
 उपाधेः सापेक्षानुगतत्वं दर्शितं **कर्म-तिरोहिते**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this direct perception of colour (or form) and such other things is—in the case of the individual self, the intelligence constituting whose intrinsic nature is enveloped by karma—born out of the senses like the sense of sight.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव की स्वाभाविक ज्ञानशक्ति, स्वीय कर्म-संस्कारों से आवृत रहती है इसीलिए उसे इन्द्रियों की अपेक्षा होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1236,9 +1317,22 @@ And this direct perception of colour (or form) and such other things is—in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in the case of the highest Self, on the other hand, it springs from its own nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But in the case of the Supreme Self, that (perceptive realisation) is entirely and independently due to His own intrinsic nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किन्तु परमात्मा स्वभाव से ही कर्मादिजन्य दोषों से रहित हैं, इसलिए उन्हें सदा स्वाभाविक ज्ञान रहता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1251,16 +1345,6 @@ in the case of the highest Self, on the other hand, it springs from its own natu
 
 **परस्य त्व्** इति - तु-शब्दो ऽकर्म-वश्यत्व-रूप-वैलक्षण्य-परः ।  
 तेनापक्ष-वृत्तित्वं दर्शितं भवति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But in the case of the Supreme Self, that (perceptive realisation) is entirely and independently due to His own intrinsic nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किन्तु परमात्मा स्वभाव से ही कर्मादिजन्य दोषों से रहित हैं, इसलिए उन्हें सदा स्वाभाविक ज्ञान रहता है।
 </details>
 </details>
 
@@ -1275,9 +1359,22 @@ But in the case of the Supreme Self, that (perceptive realisation) is entirely a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Again, the clause 'there is no other seer but he' means that there is no seer other than the seer and ruler described in the preceding clauses.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the passage—"There is no other seer than Him" (Bṛih. Up. III. 7. 23)—says that there is no seer other than (i.e., equal or superior to) that seer, who is the Controller mentioned in the previous passages.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इनसे भिन्न कोई और द्रष्टा नहीं है" इत्यादि श्रुति भी पूर्व वाक्योक्त नियन्ता द्रष्टा का कोई दूसरा द्रष्टा नहीं है इसी का समर्थन करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1293,16 +1390,6 @@ Again, the clause 'there is no other seer but he' means that there is no seer ot
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तर्हि द्रष्ट्र्-अन्तर-निषेधः कथम् उपपद्यत इत्य् अत्राह - **नान्योऽत** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the passage—"There is no other seer than Him" (Bṛih. Up. III. 7. 23)—says that there is no seer other than (i.e., equal or superior to) that seer, who is the Controller mentioned in the previous passages.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इनसे भिन्न कोई और द्रष्टा नहीं है" इत्यादि श्रुति भी पूर्व वाक्योक्त नियन्ता द्रष्टा का कोई दूसरा द्रष्टा नहीं है इसी का समर्थन करती है।
 </details>
 </details>
 
@@ -1324,9 +1411,22 @@ Moreover, the passage—"There is no other seer than Him" (Bṛih. Up. III. 7. 2
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To explain. The clauses 'whom the earth does not know,' &c., up to 'whom the Self does not know' mean to say that the Ruler within rules without being perceived by the earth, Self, and the other beings which he rules. This is confirmed by the subsequent clauses, 'unseen but a seer', 'unheard but a hearer,' &c. And the next clauses, 'there is no other seer but he,' &c., then mean to negative that there is any other being which could be viewed as the ruler of that Ruler.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In a previous part (of the context) by means of the passages "whom the earth does not know" (Bṛih. Up. III. 7. 3), "whom the self does not know" (Mādh. Bṛih. Up. III. 7. 22), and by means of other similar passages, it has been declared that He (i.e., the Controller referred to already) controls the earth, the self and such other controlled objects, (Himself being) altogether unperceived by them. That same idea is summed up in the statement—"He sees without being seen, and hears without being heard" (Bṛih. Up. III. 7. 23); and then by means of the statement, beginning with—"There is no seer other than Him" (Bṛih. Up. III. 7. 23), it is declared that there is no other controller to control Him who is the (only) Controller.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पृथ्वी जिन्हें नहीं जानती, आत्मा जिन्हें नहीं जानता" इत्यादि वाक्यों में पृथ्वी, आत्मा आदि का नियामक कहा गया है, उन्हें ही आगे "स्वयं अदृश्य होकर देखते हैं तथा अश्रुत होकर सुनते हैं" इत्यादि में अलौकिक बतलाकर "उनके अतिरिक्त कोई अन्य द्रष्टा नहीं है" इत्यादि से उनकी अनन्य नियन्तृता सिद्ध की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1355,16 +1455,6 @@ To explain. The clauses 'whom the earth does not know,' &c., up to 'whom the Sel
 अतः "नान्योऽतो ऽस्ति द्रष्टे"त्य् अत्र अतः-शब्द-स्वारस्य-वशात् प्रकृत-यथोक्त-लक्षणं द्रष्ट्र्-अन्तरं निषिध्यते;  
 ततश् च परमात्मनाप्य् अवेद्यस् तद्-अन्तरस् तन्-नियामकः को ऽपि द्रष्टा नास्तीत्य् अर्थः स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In a previous part (of the context) by means of the passages "whom the earth does not know" (Bṛih. Up. III. 7. 3), "whom the self does not know" (Mādh. Bṛih. Up. III. 7. 22), and by means of other similar passages, it has been declared that He (i.e., the Controller referred to already) controls the earth, the self and such other controlled objects, (Himself being) altogether unperceived by them. That same idea is summed up in the statement—"He sees without being seen, and hears without being heard" (Bṛih. Up. III. 7. 23); and then by means of the statement, beginning with—"There is no seer other than Him" (Bṛih. Up. III. 7. 23), it is declared that there is no other controller to control Him who is the (only) Controller.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पृथ्वी जिन्हें नहीं जानती, आत्मा जिन्हें नहीं जानता" इत्यादि वाक्यों में पृथ्वी, आत्मा आदि का नियामक कहा गया है, उन्हें ही आगे "स्वयं अदृश्य होकर देखते हैं तथा अश्रुत होकर सुनते हैं" इत्यादि में अलौकिक बतलाकर "उनके अतिरिक्त कोई अन्य द्रष्टा नहीं है" इत्यादि से उनकी अनन्य नियन्तृता सिद्ध की गई है।
-</details>
 </details>
 
 ## व्यतिरेकनिर्देशात् अन्तर्यामिणः पृथक्त्वम्
@@ -1379,9 +1469,22 @@ In a previous part (of the context) by means of the passages "whom the earth doe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the clauses 'that is the Self of thee,' 'He is the Self of thee' exhibit the individual Self in the genitive form ('of thee'), and thus distinguish it from the Ruler within, who is declared to be their Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the sentences eṣa te ātmā ('This is your Self') and sa te ātmā ('He is your Self'), the individual self is pointed out by the word te ('your') which stands in a different grammatical case (from that of the words eṣaḥ and saḥ which denote the Brahman), and (hence) the Internal Ruler who is taught to be the Self (of the individual self) cannot possibly be (such) an individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह तुम्हारा आत्मा है—वह तुम्हारा आत्मा है" इत्यादि में आत्मा से भिन्न विभक्ति का प्रयोग करके जीवात्मा की भिन्नता स्पष्ट कर दी गई है इसलिए प्रत्यगात्मा जीवात्मा कदापि अन्तर्यामी नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1403,16 +1506,6 @@ Moreover, the clauses 'that is the Self of thee,' 'He is the Self of thee' exhib
 "एष ते" इति सर्व-पर्यायानुवृत्त-षष्ठी-निर्देशो ऽत्र विवक्षितः,  
 पर्याय-विशेष-स्थ-सप्तमी-निर्देशस् तु "उभये ऽपी"ति सूत्र-विवक्षित इति विशेषः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the sentences eṣa te ātmā ('This is your Self') and sa te ātmā ('He is your Self'), the individual self is pointed out by the word te ('your') which stands in a different grammatical case (from that of the words eṣaḥ and saḥ which denote the Brahman), and (hence) the Internal Ruler who is taught to be the Self (of the individual self) cannot possibly be (such) an individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह तुम्हारा आत्मा है—वह तुम्हारा आत्मा है" इत्यादि में आत्मा से भिन्न विभक्ति का प्रयोग करके जीवात्मा की भिन्नता स्पष्ट कर दी गई है इसलिए प्रत्यगात्मा जीवात्मा कदापि अन्तर्यामी नहीं हो सकता।
-</details>
 </details>
 
 ## अधिकरणद्वयार्थनिगमनम्
@@ -1424,9 +1517,21 @@ In the sentences eṣa te ātmā ('This is your Self') and sa te ātmā ('He is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 20\. And not that which Smr̥ti assumes, on account of the declaration of qualities not belonging to that; nor the embodied one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 20. Na cha smārtam ataddharmābhilāpāchchhārīraścha (52)** (Note 451)
+
+That which is dealt with in the Smṛti (of Kapila) and also that which is the embodied being do not form (the Internal Ruler); because attributes other than those which belong to them are mentioned (in the context).
+
+> **Note 451:** Śaṅkara reads this Sūtra without the last two words, śārīraścha, which are transferred to the beginning of the next Sūtra. Rāmānuja's version has the advantage of clearly showing that the pradhāna is brought in only by way of illustration to indicate that the attributes in question can apply as little to the individual self as to insentient matter. Moreover, the tautology arising from the presence of both śārīraḥ and enam in Sūtra 21 is avoided.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1444,15 +1549,6 @@ In the sentences eṣa te ātmā ('This is your Self') and sa te ātmā ('He is 
 ॥ **न च स्मार्त्तम् अतद्-धर्माभिलापाच् छारीरश् च** ॥  
 अक्षरार्थम् आह - **स्मार्त्तम्** इत्य्-आदिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 20. Na cha smārtam ataddharmābhilāpāchchhārīraścha (52)** (Note 451)
-
-That which is dealt with in the Smṛti (of Kapila) and also that which is the embodied being do not form (the Internal Ruler); because attributes other than those which belong to them are mentioned (in the context).
-
-> **Note 451:** Śaṅkara reads this Sūtra without the last two words, śārīraścha, which are transferred to the beginning of the next Sūtra. Rāmānuja's version has the advantage of clearly showing that the pradhāna is brought in only by way of illustration to indicate that the attributes in question can apply as little to the individual self as to insentient matter. Moreover, the tautology arising from the presence of both śārīraḥ and enam in Sūtra 21 is avoided.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1462,9 +1558,17 @@ That which is dealt with in the Smṛti (of Kapila) and also that which is the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'That which Smr̥ti assumes' is the Pradhāna;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That which is dealt with in the Smṛti (of Kapila)" is the pradhāna (or material Nature).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1476,11 +1580,6 @@ That which is dealt with in the Smṛti (of Kapila) and also that which is the e
 
 **स्मार्तं** - प्रधानम् ... ... प्रत्यगात्मनि व्यतिरेकश् च सूत्र-द्वयेन दर्शितः ॥ २० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That which is dealt with in the Smṛti (of Kapila)" is the pradhāna (or material Nature).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1490,19 +1589,22 @@ That which is dealt with in the Smṛti (of Kapila) and also that which is the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the 'embodied one' is the individual soul.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That which is the embodied being" is the individual self.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 शारीरः जीवः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That which is the embodied being" is the individual self.
 </details>
 </details>
 
@@ -1514,17 +1616,14 @@ the 'embodied one' is the individual soul.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Neither of these can be the Ruler within, since the text states attributes which cannot possibly belong to either.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्मार्तं च शारीरश्च नान्तर्यामी, अतद्धर्माभिलापात्- तयोरसम्भावितधर्माभिलापात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That which is dealt with in the Smṛti (of Kapila, viz., the pradhāna) and that which is the embodied being (viz., the individual self) do not form the Internal Ruler; "because attributes other than those which belong to them are mentioned (in the context)"; that is, because attributes which cannot appropriately belong to them are mentioned (in the context).
 </details>
@@ -1532,6 +1631,12 @@ That which is dealt with in the Smṛti (of Kapila, viz., the pradhāna) and tha
 <details><summary>ललित-कृष्णः</summary>
 
 सांख्य स्मृति प्रतिपाद्य प्रधान (माया) और शारीर जीवात्मा अन्तर्यामी नहीं हैं, क्योंकि उन दोनों में वे विशेषतायें नहीं हैं जो कि अन्तर्यामी के लिए वेदान्त वाक्यों में कही गई हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मार्तं च शारीरश्च नान्तर्यामी, अतद्धर्माभिलापात्- तयोरसम्भावितधर्माभिलापात्।
 </details>
 </details>
 
@@ -1545,9 +1650,22 @@ That which is dealt with in the Smṛti (of Kapila, viz., the pradhāna) and tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For there is not even the shadow of a possibility that essential capability of seeing and ruling all things, and being the Self of all, and immortality should belong either to the non-sentient Pradhāna or to the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To possess, independently and by one's own intrinsic nature, the character of being the seer of all, of being the controller of all, of being the Self of all and also to possess an altogether independent immortality, cannot in the least be the characteristic attributes of those two things (viz., the pradhāna and the puruṣa).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वाभाविक ही सर्व-दर्शन-शक्ति, सर्व-नियन्त्रण-शक्ति, सर्वात्मकता, और स्वाभाविक अमरता का इन दोनों में नितान्त अभाव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1559,16 +1677,6 @@ For there is not even the shadow of a possibility that essential capability of s
 
 के पुनस् तद्-असम्भाविता धर्मा इत्य् अत्राह - **स्वभावत एवे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To possess, independently and by one's own intrinsic nature, the character of being the seer of all, of being the controller of all, of being the Self of all and also to possess an altogether independent immortality, cannot in the least be the characteristic attributes of those two things (viz., the pradhāna and the puruṣa).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वाभाविक ही सर्व-दर्शन-शक्ति, सर्व-नियन्त्रण-शक्ति, सर्वात्मकता, और स्वाभाविक अमरता का इन दोनों में नितान्त अभाव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1579,6 +1687,19 @@ To possess, independently and by one's own intrinsic nature, the character of be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. Just as the non-intelligent thing, pradhāna, that is, that which is dealt with in the Smṛti (of Kapila), does not deserve to be omniscient, to be the controller of all, to be the Self of all, and to have other such attributes—so also the individual self (does not deserve to possess these attributes), because its characteristic attributes are other (than these).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि जैसे कि प्रधान अचेतन प्रकृति में सर्वज्ञत्व, नियन्तृत्व, सर्वात्मत्व आदि की अर्हता नहीं है वैसे ही चैतन्य जीव में भी नहीं है, ये विशेषतायें उसमें भी नहीं हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1595,16 +1716,6 @@ To possess, independently and by one's own intrinsic nature, the character of be
 
 प्रधानस्यान्तर्यामित्व-प्रसङ्गाभावे ऽपि किम् अर्थं सूत्रेण तन्-निरसनम् इत्य् अत्राह - **एतद् उक्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. Just as the non-intelligent thing, pradhāna, that is, that which is dealt with in the Smṛti (of Kapila), does not deserve to be omniscient, to be the controller of all, to be the Self of all, and to have other such attributes—so also the individual self (does not deserve to possess these attributes), because its characteristic attributes are other (than these).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि जैसे कि प्रधान अचेतन प्रकृति में सर्वज्ञत्व, नियन्तृत्व, सर्वात्मत्व आदि की अर्हता नहीं है वैसे ही चैतन्य जीव में भी नहीं है, ये विशेषतायें उसमें भी नहीं हैं।
-</details>
 </details>
 
 ## उत्तरसूत्रावतरणम्
@@ -1617,9 +1728,22 @@ What is said is this. Just as the non-intelligent thing, pradhāna, that is, tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The last two Sūtras have declared that the mentioned qualities belong to the highest Self, while they do not belong to the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The appropriateness of the attribution of these attributes to the Supreme Self as well as the appropriateness of the non-attribution (of them) to the individual self was demonstrated by means of the two (preceding) aphorisms.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त विशेषताओं का परमात्मा में अन्वय तथा जीवात्मा में अभाव दो सूत्रों में दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1636,16 +1760,6 @@ The last two Sūtras have declared that the mentioned qualities belong to the hi
 
 पूर्व-सूत्रे तद्-धर्मा उक्ताः, अस्मिन् सूत्रे ऽपि प्रकृति-पुरुषयोर् असम्भाविता धर्मा उक्ताः सति सूत्रस्य पौनरुक्त्यम् आशङ्क्य परिहरति - **अमीषाम्** इति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The appropriateness of the attribution of these attributes to the Supreme Self as well as the appropriateness of the non-attribution (of them) to the individual self was demonstrated by means of the two (preceding) aphorisms.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त विशेषताओं का परमात्मा में अन्वय तथा जीवात्मा में अभाव दो सूत्रों में दिखलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1655,9 +1769,17 @@ The appropriateness of the attribution of these attributes to the Supreme Self a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra supplies a new, independent argument.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here he (the Sūtrakāra) gives another independent reason (to prove that the Internal Ruler is different from the individual self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1674,11 +1796,6 @@ The next Sūtra supplies a new, independent argument.
 
 **निरपेक्षं चे**ति - पूर्वं व्यतिरेक-निर्देश-सापेक्ष-हेतुर् उक्तः, अयं तु वक्ष्यमाणो निरपेक्ष इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here he (the Sūtrakāra) gives another independent reason (to prove that the Internal Ruler is different from the individual self).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1688,9 +1805,19 @@ Here he (the Sūtrakāra) gives another independent reason (to prove that the In
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 21\. For both also speak of it as something different.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 21. Ubhaye'pi hi bhedenainamadhīyate (53)**
+
+Indeed both (the Kāṇvas and the Mādhyandinas) declare in their scriptures that this (i.e., the individual self) is different (from the Internal Ruler).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1707,13 +1834,6 @@ Here he (the Sūtrakāra) gives another independent reason (to prove that the In
 "यो विज्ञाने तिष्ठन्" इति काण्व-पाठैकार्थ्याद् आत्म-शब्दस्य स्व-वाचित्वम् अयुक्तम्, प्रश्न-वाक्यस्य चास्वारस्यम् इति भिदा ।
 
 यच्-छब्दावृत्तिर् एकत्वे ऽपि सम्भवतीति भावो ऽनुसन्धेयः, हिर् हेतौ ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 21. Ubhaye'pi hi bhedenainamadhīyate (53)**
-
-Indeed both (the Kāṇvas and the Mādhyandinas) declare in their scriptures that this (i.e., the individual self) is different (from the Internal Ruler).
 </details>
 </details>
 
@@ -1736,9 +1856,22 @@ Indeed both (the Kāṇvas and the Mādhyandinas) declare in their scriptures th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Both, i.e. the Mādhyandinas as well as the Kāṇvas, distinguish in their texts the embodied soul, together with speech and other non-intelligent things, from the Ruler within, representing it as an object of his rule. The Mādhyandinas read, 'He who dwells in the Self, whom the Self does not know,' &c.; the Kāṇvas, 'He who dwells within understanding', &c. The declaration of the individual Self being ruled by the Ruler within implies of course the declaration of the former being different from the latter.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Both, that is, the Mādhyandinas and the Kāṇvas, differentiate and classify this, that is, the individual self, along with such non-intelligent things as speech, etc., for the reason that it is (like them) subject to the control of the Internal Ruler; and (they) declare it accordingly in their scriptures. The Mādhyandinas say "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, who controls the self within—He is your Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 22). And the Kāṇvas say "He who dwelling in the vijñāna, etc." (Kāṇva Bṛih. Up. III. 7. 22). The meaning is that they declare in their scriptures this (the individual self) to be quite distinct from Him, for the reason that it is controlled by (Him) the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+माध्यन्दिन और काण्व दोनों शाखाओं में, अचेतन वागादि इन्द्रियों के साथ संलग्न होने से जीवात्मा को अन्तर्यामी परमात्मा से भिन्न बतलाया गया है, जैसे कि—"जो आत्मा में अन्तर्यामी रूप से हैं, आत्मा उन्हें नहीं जानता, आत्मा ही उनका शरीर है, वह आत्मा में रह कर उसका नियमन करते हैं, वे अन्तर्यामी ही तुम्हारा अमर आत्मा हैं" ऐसा माध्यन्दिन तथा—"जो विज्ञान में स्थित" इत्यादि काण्व, इस जीवात्मा को परमात्मा से नियम्य होने से भिन्न बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1753,16 +1886,6 @@ Both, i.e. the Mādhyandinas as well as the Kāṇvas, distinguish in their text
 
 न केवलं व्यतिरेक-निर्देशादीनाम् अपवादाभावः, किन्तु तद्-अस्वारस्यापवादश् चास्तीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Both, that is, the Mādhyandinas and the Kāṇvas, differentiate and classify this, that is, the individual self, along with such non-intelligent things as speech, etc., for the reason that it is (like them) subject to the control of the Internal Ruler; and (they) declare it accordingly in their scriptures. The Mādhyandinas say "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, who controls the self within—He is your Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 22). And the Kāṇvas say "He who dwelling in the vijñāna, etc." (Kāṇva Bṛih. Up. III. 7. 22). The meaning is that they declare in their scriptures this (the individual self) to be quite distinct from Him, for the reason that it is controlled by (Him) the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-माध्यन्दिन और काण्व दोनों शाखाओं में, अचेतन वागादि इन्द्रियों के साथ संलग्न होने से जीवात्मा को अन्तर्यामी परमात्मा से भिन्न बतलाया गया है, जैसे कि—"जो आत्मा में अन्तर्यामी रूप से हैं, आत्मा उन्हें नहीं जानता, आत्मा ही उनका शरीर है, वह आत्मा में रह कर उसका नियमन करते हैं, वे अन्तर्यामी ही तुम्हारा अमर आत्मा हैं" ऐसा माध्यन्दिन तथा—"जो विज्ञान में स्थित" इत्यादि काण्व, इस जीवात्मा को परमात्मा से नियम्य होने से भिन्न बतलाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1772,9 +1895,22 @@ Both, that is, the Mādhyandinas and the Kāṇvas, differentiate and classify t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The conclusion from all this is that the Ruler within is a being different from the individual soul, viz. the highest Self free from all evil, Nārāyaṇa. --Here terminates the adhikaraṇa of 'the internal Ruler'.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is conclusively proved that the Internal Ruler (dealt with here) is the Supreme Self, Nārāyaṇa, who is quite distinct from the individual self and is free from all sins.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि जीवात्मा से विलक्षण, निष्पाप परमात्मा नारायण ही अन्तर्यामी हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1883,16 +2019,6 @@ The conclusion from all this is that the Ruler within is a being different from 
 चेतन-धर्मादि-रहित-केवलादृश्यत्व-प्रतिपादकं वाक्यं प्रधान-परम् एव भवितुम् अर्हति,  
 रूपादिमत्-पृथिव्यादि-गत-दृश्यत्व-निषेधस्य धर्म्य्-अन्तर-प्रतिपत्तौ गौरवेण पृथिव्यादि-कारणावस्थ-प्रधानोपस्थापकत्वाद् इति शङ्कयोत्थानात् सङ्गतिः,  
 इयम् उत्तरत्र पूर्व-पक्षोपन्यासे व्यक्तीभविष्यति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is conclusively proved that the Internal Ruler (dealt with here) is the Supreme Self, Nārāyaṇa, who is quite distinct from the individual self and is free from all sins.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि जीवात्मा से विलक्षण, निष्पाप परमात्मा नारायण ही अन्तर्यामी हैं।
 </details>
 </details>
 

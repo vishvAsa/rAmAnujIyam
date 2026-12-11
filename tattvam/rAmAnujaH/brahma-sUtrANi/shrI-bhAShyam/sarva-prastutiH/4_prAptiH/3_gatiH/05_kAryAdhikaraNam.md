@@ -17,9 +17,19 @@ title = "०५ कार्याधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 6\. (Him who meditates on) the effected Brahman, (thus opines) Bādari; because for him going is possible.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 6. Kāryaṁ Bādarir asya gatyupapatteḥ (514)**
+
+Bādari is of opinion that (he who is led by the escorting gods is he who worships) the effect (i.e., Hiraṇyagarbha who is produced by the Brahman), because movement on the part of him (i.e., such a worshipper) is appropriate.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,13 +46,6 @@ title = "०५ कार्याधिकरणम्"
 
 ॥ **कार्यं बादरिर् अस्य गत्य्-उपपत्तेः** ॥ ६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 6. Kāryaṁ Bādarir asya gatyupapatteḥ (514)**
-
-Bādari is of opinion that (he who is led by the escorting gods is he who worships) the effect (i.e., Hiraṇyagarbha who is produced by the Brahman), because movement on the part of him (i.e., such a worshipper) is appropriate.
-</details>
 </details>
 
 ## अवान्तरसङ्गतिप्रदर्शनम्
@@ -54,6 +57,19 @@ Bādari is of opinion that (he who is led by the escorting gods is he who worshi
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the man of vidyā goes to the Brahman only through that (i.e., the path) beginning with light, and that the group of escorters beginning with (the god presiding over) light and ending with the superhuman person conduct the man of vidyā to the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासक अर्चिरादि द्वारा जाता है, अमानव अर्चिरादि आतिवाहिक गण, उपासक को ब्रह्म तक पहुँचाते हैं यह बतलाया गया।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -70,16 +86,6 @@ Bādari is of opinion that (he who is led by the escorting gods is he who worshi
 
 अवान्तर-सङ्गतिम् आह - **अर्चिर्-आदिनैवे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the man of vidyā goes to the Brahman only through that (i.e., the path) beginning with light, and that the group of escorters beginning with (the god presiding over) light and ending with the superhuman person conduct the man of vidyā to the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासक अर्चिरादि द्वारा जाता है, अमानव अर्चिरादि आतिवाहिक गण, उपासक को ब्रह्म तक पहुँचाते हैं यह बतलाया गया।
-</details>
 </details>
 
 ## प्रकृताधिकरणार्था चिन्ता
@@ -94,9 +100,22 @@ It has been stated above that the man of vidyā goes to the Brahman only through
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The following question now presents itself for consideration. Does the troop of conducting divinities, Agni and the rest, lead on those who meditate on the effected Brahman, i.e. Hiraṇyagarbha; or those only who meditate on the highest Brahman; or those who meditate on the highest Brahman and those who meditate on the individual Self as having Brahman for its Self?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now that which is taken up for consideration is this: whether this group (of gods) beginning with (the god presiding over) light leads those who worship the effected (or created) Hiraṇyagarbha, or those who worship only the Supreme Brahman, or both those who worship the Supreme Brahman and those who worship the individual self as having the Supreme Brahman as its self. Thus the doubt is raised here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब विचार यह होता है कि अर्चिरादिगण, कार्यब्रह्म हिरण्यगर्भ के उपासकों को पहुँचाते हैं अथवा परब्रह्म के उपासकों को अथवा उपासकों में उनको ही पहुँचाते हैं जो ब्रह्मात्मक भाव से उपासना करते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -123,16 +142,6 @@ The following question now presents itself for consideration. Does the troop of 
 यदा सामञ्जस्यं नास्ति, तदा परं ब्रह्मोपासीनान् प्रत्यग्-आत्मानं ब्रह्मात्मकतयोपासीनांश् च नयेत्,  
 उपास्ति-नयत्योर् द्वयोर् अपि कर्म हिरण्य-गर्भः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now that which is taken up for consideration is this: whether this group (of gods) beginning with (the god presiding over) light leads those who worship the effected (or created) Hiraṇyagarbha, or those who worship only the Supreme Brahman, or both those who worship the Supreme Brahman and those who worship the individual self as having the Supreme Brahman as its self. Thus the doubt is raised here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब विचार यह होता है कि अर्चिरादिगण, कार्यब्रह्म हिरण्यगर्भ के उपासकों को पहुँचाते हैं अथवा परब्रह्म के उपासकों को अथवा उपासकों में उनको ही पहुँचाते हैं जो ब्रह्मात्मक भाव से उपासना करते हैं?
-</details>
 </details>
 
 ## सूत्रार्थतः बादरिमतप्रदर्शनम्
@@ -147,9 +156,22 @@ Now that which is taken up for consideration is this: whether this group (of god
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Bādari is of opinion that the divinities lead on those only who meditate on the effected Brahman. For he only who meditates on Hiraṇyagarbha can move; while a person meditating on the highest Brahman which is absolutely complete, all-knowing, present everywhere, the Self of all, cannot possibly be conceived as moving to some other place in order to reach Brahman; for him Brahman rather is something already reached.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this connection, the teacher, Bādari, is of opinion that it conveys only those who worship the effect (i.e., Hiraṇyagarbha). Why? "Because on the part of him", that is, on the part of him alone who worships Hiraṇyagarbha, "movement is appropriate." Indeed, in regard to him who worships the Supreme Brahman, who is fully perfect, omniscient, all-pervading and the self of all beings, no movement to another place for the purpose of attaining Him is appropriate, because surely He has already been attained.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस संशय पर बादरि आचार्य का मत है कि कार्यब्रह्म के उपासकों को ही पहुँचाते हैं। हिरण्यगर्भ के उपासक के गमन की बात हो सकती है, परिपूर्ण सर्वज्ञ सर्वगत, सर्वात्मभूत परब्रह्म के उपासकों को उसे प्राप्त करने के लिए अन्यत्र जाने की आवश्यकता ही क्या है, वह तो उन्हें प्राप्त ही है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -170,16 +192,6 @@ The teacher Bādari is of opinion that the divinities lead on those only who med
 क्वचित् कल्याण-गुण-पूर्तिः क्वचिद् अपूर्तिर् इति न तद्-अर्थं गन्तव्यं सर्वतः परिपूर्णत्वात्,  
 सम्बन्ध-विशेष-सम्पादनाय नान्यत्र गन्तव्यम्, सर्वात्मत्वाद् इति विशेषणानां तात्पर्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this connection, the teacher, Bādari, is of opinion that it conveys only those who worship the effect (i.e., Hiraṇyagarbha). Why? "Because on the part of him", that is, on the part of him alone who worships Hiraṇyagarbha, "movement is appropriate." Indeed, in regard to him who worships the Supreme Brahman, who is fully perfect, omniscient, all-pervading and the self of all beings, no movement to another place for the purpose of attaining Him is appropriate, because surely He has already been attained.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस संशय पर बादरि आचार्य का मत है कि कार्यब्रह्म के उपासकों को ही पहुँचाते हैं। हिरण्यगर्भ के उपासक के गमन की बात हो सकती है, परिपूर्ण सर्वज्ञ सर्वगत, सर्वात्मभूत परब्रह्म के उपासकों को उसे प्राप्त करने के लिए अन्यत्र जाने की आवश्यकता ही क्या है, वह तो उन्हें प्राप्त ही है,
-</details>
 </details>
 
 ## उपासनवैयर्थ्यपरिहारः
@@ -193,9 +205,22 @@ In this connection, the teacher, Bādari, is of opinion that it conveys only tho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For him the effect of true knowledge is only to put an end to that Nescience which has for its object Brahman, which, in reality, is eternally reached. He, on the other hand, who meditates on Hiraṇyagarbha may be conceived as moving in order to reach his object, which is something abiding within a special limited place. It is he therefore who is conducted on by Agni and the other escorting deities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the effect to be produced by vidyā relating to the Supreme Being is merely the cessation of the ignorance about the Supreme Brahman who is eternally attained. But in the case of one who worships the effect, the Brahman in the form of Hiraṇyagarbha, movement is appropriate for the purpose of attaining that which has to be attained and which exists in a limited (or particular) place. Therefore, the group of conducting gods which begins with (the god presiding over) light conveys only him (i.e., the worshipper of Hiraṇyagarbha).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नित्य प्राप्त परब्रह्म के विषय में जो अविद्या है उसकी निवृत्ति करना ही तो परविद्या का कार्य है, उसकी निवृत्ति होते ही सर्वत्र ब्रह्मानुभूति होने लगती है। हिरण्यगर्भ रूप कार्यब्रह्म के उपासक को ही, देश-विशेष ब्रह्मलोक में जाने की बात हो सकती है। अतः अर्चिरादि आतिवाहिक गण उन्हीं को ले जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -212,16 +237,6 @@ For him the effect of true knowledge is only to put an end to that Nescience whi
 
 नित्य-प्राप्तिश् चेद् उपासना-वैयर्थ्यम् इत्य् अत्राह - **नित्य-प्राप्ते**ति ॥ ६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the effect to be produced by vidyā relating to the Supreme Being is merely the cessation of the ignorance about the Supreme Brahman who is eternally attained. But in the case of one who worships the effect, the Brahman in the form of Hiraṇyagarbha, movement is appropriate for the purpose of attaining that which has to be attained and which exists in a limited (or particular) place. Therefore, the group of conducting gods which begins with (the god presiding over) light conveys only him (i.e., the worshipper of Hiraṇyagarbha).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नित्य प्राप्त परब्रह्म के विषय में जो अविद्या है उसकी निवृत्ति करना ही तो परविद्या का कार्य है, उसकी निवृत्ति होते ही सर्वत्र ब्रह्मानुभूति होने लगती है। हिरण्यगर्भ रूप कार्यब्रह्म के उपासक को ही, देश-विशेष ब्रह्मलोक में जाने की बात हो सकती है। अतः अर्चिरादि आतिवाहिक गण उन्हीं को ले जाते हैं।
-</details>
 </details>
 
 ## उक्तबातरिमताभ्युच्चायकश्रुतिः
@@ -233,9 +248,19 @@ Indeed, the effect to be produced by vidyā relating to the Supreme Being is mer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 7\. And on account of (Brahman) being specified.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 7. Viśeṣitatvāccha (515)**
+
+Because also it (i.e., the place of attainment) is particularised.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -252,13 +277,6 @@ Indeed, the effect to be produced by vidyā relating to the Supreme Being is mer
 
 ॥ **विशेषितत्वाच् च** ॥ ७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 7. Viśeṣitatvāccha (515)**
-
-Because also it (i.e., the place of attainment) is particularised.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -270,9 +288,22 @@ Because also it (i.e., the place of attainment) is particularised.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text 'a person not human leads them to the worlds of Brahman' (Br̥. Up. VI. 2, 15) by using the word 'world,' and moreover in the plural, determines the specification that the not-human person leads those only who meditate on Hiraṇyagarbha, who dwells within some particular world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the passage: "The (superhuman) person mentally created (by the Brahman), he comes and leads them to the worlds of the Brahman" (Bṛih. Up. VI. 2. 15); here by the word 'worlds', and by its being used in the plural, it is particularised that the superhuman person leads only him who worships the Hiraṇyagarbha dwelling in particular worlds.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+“अमानव पुरुष लेकर ब्रह्मलोक जाता है” इत्यादि वाक्य में जो लोक शब्द में बहुवचन का प्रयोग किया गया है, वह लोक विशेष वर्ती हिरण्यगर्भ के उपासक को ही ले जाता है, इस भाव का द्योतक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -293,16 +324,6 @@ The text 'a person not human leads them to the worlds of Brahman' (Br̥. Up. VI.
 तद्-व्यावृत्त्य्-अर्थं **बहु-वचनेन चे**त्य् उक्तम्,  
 बहु-वचनान्त-लोक-शब्दे तात्पर्यम् ॥ ७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the passage: "The (superhuman) person mentally created (by the Brahman), he comes and leads them to the worlds of the Brahman" (Bṛih. Up. VI. 2. 15); here by the word 'worlds', and by its being used in the plural, it is particularised that the superhuman person leads only him who worships the Hiraṇyagarbha dwelling in particular worlds.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-“अमानव पुरुष लेकर ब्रह्मलोक जाता है” इत्यादि वाक्य में जो लोक शब्द में बहुवचन का प्रयोग किया गया है, वह लोक विशेष वर्ती हिरण्यगर्भ के उपासक को ही ले जाता है, इस भाव का द्योतक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,17 +337,14 @@ There is the passage: "The (superhuman) person mentally created (by the Brahman)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the text 'I enter the hall of Prajāpati, the house' (Cḥ. Up.VIII, 14) shows that he who goes on the path beginning with light aims at approaching Hiraṇyagarbha.
 </details>
 
-<details><summary>मूलम्</summary>
-
-किञ्च **प्रजापतेस्सभां वेश्म प्रपद्ये** (छां.८.१४.१) इति कार्यस्य हिरण्यगर्भस्य समीपगमनमर्चिरादिना गतः प्रत्यभिसन्धत्ते ॥७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, according to the passage, "I attain the mansion which is the court of Prajāpati" (Chhānd. Up. VIII. 14. 1), one who moves along that (path) beginning with light, has for his purpose going near Hiraṇyagarbha, who is a produced effect.
 </details>
@@ -334,6 +352,12 @@ Moreover, according to the passage, "I attain the mansion which is the court of 
 <details><summary>ललित-कृष्णः</summary>
 
 "प्रजापति के सभामंडल में उपस्थित होते हैं" इत्यादि में, स्पष्ट रूप से अर्चिरादि द्वारा, कार्यब्रह्म हिरण्यगर्भ के निकट ले जाने की बात कही गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च **प्रजापतेस्सभां वेश्म प्रपद्ये** (छां.८.१४.१) इति कार्यस्य हिरण्यगर्भस्य समीपगमनमर्चिरादिना गतः प्रत्यभिसन्धत्ते ॥७॥
 </details>
 </details>
 
@@ -352,9 +376,24 @@ Moreover, according to the passage, "I attain the mansion which is the court of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if this is so, there is a want of appropriate denotation in the clause, 'There is a person not human, he leads them to Brahman'; if Hiraṇyagarbha is meant, the text should say 'He leads them to Brahmā (Brahmāṇam).'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that, if this were so, the declaration, "Its person who is superhuman, he leads them to the Brahman" (Chhānd. Up. V. 10. 2), does not appropriately fit in. Indeed, in the case of conveyance to Hiraṇyagarbha, it has to be declared, "He leads them to Brahmā." (Note 1261) To this objection, he (i.e., the Sūtrakāra) gives the answer thus:
+
+> **Note 1261:** Bādari presents the standpoint of the school of Advaita. Śaṅkara takes his view to be the siddhānta and that of Jaimini to be the pūrvapakṣa, though given later. Bādarāyaṇa is regarded as dealing with a different topic under Sūtra 14. By the term 'kārya' (or 'effect'), Bādari refers to the so-called 'lower Brahman' or the 'Brahman with attributes', who is also sometimes known as Hiraṇyagarbha. The latter term stands also for Brahmā, the four-faced creator, whose name is the word 'Brahman' in masculine gender. The same word in neuter, signifying the Absolute, having been used in the scriptural passages under reference, this objection is raised.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह अमानव पुरुष इन्हें ब्रह्म के पास ले जाता है" ऐसा निर्देश नहीं हो सकता, हिरण्यगर्भ के पास ले जाने के प्रसंग में तो उक्त वाक्य के स्थान पर "वह इन्हें ब्रह्मा के पास ले जाते हैं" ऐसा पाठ होना चाहिए। इसका उत्तर देते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -371,18 +410,6 @@ But if this is so, there is a want of appropriate denotation in the clause, 'The
 
 उत्तर-सूत्र-शङ्काम् आह - **नन्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that, if this were so, the declaration, "Its person who is superhuman, he leads them to the Brahman" (Chhānd. Up. V. 10. 2), does not appropriately fit in. Indeed, in the case of conveyance to Hiraṇyagarbha, it has to be declared, "He leads them to Brahmā." (Note 1261) To this objection, he (i.e., the Sūtrakāra) gives the answer thus:
-
-> **Note 1261:** Bādari presents the standpoint of the school of Advaita. Śaṅkara takes his view to be the siddhānta and that of Jaimini to be the pūrvapakṣa, though given later. Bādarāyaṇa is regarded as dealing with a different topic under Sūtra 14. By the term 'kārya' (or 'effect'), Bādari refers to the so-called 'lower Brahman' or the 'Brahman with attributes', who is also sometimes known as Hiraṇyagarbha. The latter term stands also for Brahmā, the four-faced creator, whose name is the word 'Brahman' in masculine gender. The same word in neuter, signifying the Absolute, having been used in the scriptural passages under reference, this objection is raised.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह अमानव पुरुष इन्हें ब्रह्म के पास ले जाता है" ऐसा निर्देश नहीं हो सकता, हिरण्यगर्भ के पास ले जाने के प्रसंग में तो उक्त वाक्य के स्थान पर "वह इन्हें ब्रह्मा के पास ले जाते हैं" ऐसा पाठ होना चाहिए। इसका उत्तर देते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,9 +419,19 @@ It may, however, be said that, if this were so, the declaration, "Its person who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 8\. But on account of nearness there is that designation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 8. Sāmīpyāt tu tadvyapadeśaḥ (516)**
+
+Because of nearness, however, that description is given.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -411,13 +448,6 @@ It may, however, be said that, if this were so, the declaration, "Its person who
 
 ॥ **सामीप्यात् तु तद्-व्यपदेशः** ॥ ८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 8. Sāmīpyāt tu tadvyapadeśaḥ (516)**
-
-Because of nearness, however, that description is given.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,9 +459,22 @@ Because of nearness, however, that description is given.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hiraṇyagarbha is the first created being (as declared by the text 'he who creates Brahma'); he thus stands near to Brahman, and therefore may be designated by the same term (viz. Brahman). This explanation is necessitated by the reasons set forth in the preceding Sūtras (which show that the real highest Brahman cannot be meant).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who creates (the four-faced) Brahmā first" (Śvet. Up. VI. 18); in this passage Hiraṇyagarbha is the first-born; hence he is near the Brahman and therefore he is denoted by the word 'Brahman': this is definitely determined through the above-given reasons, consisting of the inappropriateness of movement, particularisation (of location) etc. Such is the meaning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यो ब्रह्माणं विदधाति" इत्यादि में हिरण्यगर्भ का सर्वप्रथम अज-रूप से वर्णन किया गया है, तथा ब्रह्म के समीपवर्ती होने से उन्हें भी ब्रह्म ही कहा गया है इसलिए उनके निकट ले जाने की बात को भी "ब्रह्म के पास ले जाते हैं" ऐसा कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -449,16 +492,6 @@ Hiraṇyagarbha is the first created being (as declared by the text 'he who crea
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **गत्य्-अनुपपत्ति-विशेषणादिभिर्** इति - आदि-शब्देन **ब्रह्मे**ति निर्देशोपपत्तिर् गमनोपपत्तिश् च विवक्षिता, कार्ये कारणोपचार इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who creates (the four-faced) Brahmā first" (Śvet. Up. VI. 18); in this passage Hiraṇyagarbha is the first-born; hence he is near the Brahman and therefore he is denoted by the word 'Brahman': this is definitely determined through the above-given reasons, consisting of the inappropriateness of movement, particularisation (of location) etc. Such is the meaning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यो ब्रह्माणं विदधाति" इत्यादि में हिरण्यगर्भ का सर्वप्रथम अज-रूप से वर्णन किया गया है, तथा ब्रह्म के समीपवर्ती होने से उन्हें भी ब्रह्म ही कहा गया है इसलिए उनके निकट ले जाने की बात को भी "ब्रह्म के पास ले जाते हैं" ऐसा कहा गया है।
 </details>
 </details>
 
@@ -482,9 +515,22 @@ Hiraṇyagarbha is the first created being (as declared by the text 'he who crea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, if the soul advancing on the path of the Gods reaches Hiraṇyagarbha only, texts such as 'This is the path of the Gods, the path of Brahman; those who proceed on that path do not return to the life of man' (Cḥ. Up. IV, 15, 6), and 'moving upwards by that a man reaches immortality' (VIII, 6, 6), are wrong in asserting that that soul attains to immortality and does not return; for the holy books teach that Hiraṇyagarbha, as a created being, passes away at the end of a dviparārdha-period; and the text 'Up to the world of Brahman the worlds return again' (Bha. Gī. VIII, 16) shows that those who have gone to Hiraṇyagarbha necessarily return also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be urged as follows. If through the path beginning with light Hiraṇyagarbha is attained, then, the teaching relating to the attainment of immortality and non-return to the world, as stated in the following passage, "This is the path of the gods, the path to the Brahman; those who proceed on this (path) do not return to this human cycle (of saṁsāra)" (Chhānd. Up. IV. 15. 6), and "Going up through that (blood-vessel), one attains immortality" (Ibid. VIII. 6. 6), will become inappropriate: because of Hiraṇyagarbha, who is a produced effect, the śāstra declares destruction at the end of the period of time known as dviparārdha; and because also from the passage, "O Arjuna, all the worlds, beginning from the world of (the four-faced creator) Brahmā, are such as give rise to re-birth" (B. G. VIII. 16), return again (to this world of men) is not capable of being avoided by one who has attained Hiraṇyagarbha. To this objection, he (i.e., the Sūtrakāra) gives the answer thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि अर्चिरादि द्वारा हिरण्यगर्भ की प्राप्ति मानेंगे तो "इस देवमार्ग ब्रह्मपथ को प्राप्त मानव इस संसार में लौटकर नहीं आता" "उससे ऊपर जाकर अमृतत्व प्राप्त करता है" इत्यादि फलश्रुति की संगति नहीं होगी। कार्यभूत हिरण्यगर्भ का तो द्विपरार्ध के अवसान में, शास्त्र से ही विनाश निश्चित है — "हे अर्जुन! ये ब्रह्मसहित सारे लोक पुनरावर्त होते हैं" इत्यादि से, हिरण्यगर्भ को प्राप्त व्यक्ति की पुनरावृत्ति निश्चित हो जाती है। इसका उत्तर देते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -502,16 +548,6 @@ But, if the soul advancing on the path of the Gods reaches Hiraṇyagarbha only,
 
 उत्तर-सूत्र-शङ्काम् आह - **अथ स्याद्** इति ॥ ८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be urged as follows. If through the path beginning with light Hiraṇyagarbha is attained, then, the teaching relating to the attainment of immortality and non-return to the world, as stated in the following passage, "This is the path of the gods, the path to the Brahman; those who proceed on this (path) do not return to this human cycle (of saṁsāra)" (Chhānd. Up. IV. 15. 6), and "Going up through that (blood-vessel), one attains immortality" (Ibid. VIII. 6. 6), will become inappropriate: because of Hiraṇyagarbha, who is a produced effect, the śāstra declares destruction at the end of the period of time known as dviparārdha; and because also from the passage, "O Arjuna, all the worlds, beginning from the world of (the four-faced creator) Brahmā, are such as give rise to re-birth" (B. G. VIII. 16), return again (to this world of men) is not capable of being avoided by one who has attained Hiraṇyagarbha. To this objection, he (i.e., the Sūtrakāra) gives the answer thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि अर्चिरादि द्वारा हिरण्यगर्भ की प्राप्ति मानेंगे तो "इस देवमार्ग ब्रह्मपथ को प्राप्त मानव इस संसार में लौटकर नहीं आता" "उससे ऊपर जाकर अमृतत्व प्राप्त करता है" इत्यादि फलश्रुति की संगति नहीं होगी। कार्यभूत हिरण्यगर्भ का तो द्विपरार्ध के अवसान में, शास्त्र से ही विनाश निश्चित है — "हे अर्जुन! ये ब्रह्मसहित सारे लोक पुनरावर्त होते हैं" इत्यादि से, हिरण्यगर्भ को प्राप्त व्यक्ति की पुनरावृत्ति निश्चित हो जाती है। इसका उत्तर देते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -521,9 +557,19 @@ Again, it may be urged as follows. If through the path beginning with light Hira
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9\. On the passing away of the effected (world of Brahma), together with its ruler, (the souls go) to what is higher than that; on account of scriptural declaration.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Kāryātyaye tadadhyakṣeṇa sahātaḥ param abhidhānāt (517)**
+
+After the destruction of the effect (i.e., the world of Brahmā), along with its ruler it is stated he goes beyond.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -540,13 +586,6 @@ Again, it may be urged as follows. If through the path beginning with light Hira
 
 ॥ **कार्यात्यये तद्-अध्यक्षेण सहातः परम् अभिधानात्** ॥ ९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Kāryātyaye tadadhyakṣeṇa sahātaḥ param abhidhānāt (517)**
-
-After the destruction of the effect (i.e., the world of Brahmā), along with its ruler it is stated he goes beyond.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,9 +601,24 @@ After the destruction of the effect (i.e., the world of Brahmā), along with its
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the passing away of the effected world of Brahma, together with its ruler Hiraṇyagarbha, who then recognises his qualification for higher knowledge, the soul also which had gone to Hiraṇyagarbha attains to true knowledge and thus reaches Brahman, which is higher than that, i.e. higher than the effected world of Brahmā. This is known from the texts declaring that he who proceeds on the path of light reaches immortality and does not return; and is further confirmed by the text, 'They all, reaching the highest immortality, become free in the world of Brahman (Brahmā) at the time of the great end ' (Mu. Up. III, 2, 6).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After the destruction of the effect, that is, of the world of Brahmā, "along with its ruler," Hiraṇyagarbha, who holds this office, whose office has come to an end, and who has learnt vidyā, he (i.e., the man of vidyā) himself learns vidyā there; from that place (i.e., the effected world of Brahmā), he attains the Brahman. And thus it is made out from the statement that he who goes by the path beginning with light attains immortality and does not return, and from the (scriptural) passage: "They, at the end of the period of time known as para (which measures the life of Brahmā), in the world of Brahmā, are all liberated by the Supreme Immortal Being" (Muṇḍ. Up. III. 2. 6). (Note 1262)
+
+> **Note 1262:** The quoted scriptural text occurs both in the Muṇḍ. Up. and M. Nār., and is here rendered according to Jaimini. For para, see Note 901 above. Rāmānuja understands the text thus: "They (i.e., the ascetics with whom the earlier half of the verse is concerned), dwelling in the world which is the Brahman (i.e., being devoted to Him), at the end of the ultimate (body), are released through (the grace of) the Supreme (Brahman) who is immortality" (V. D. IV. 3. 15).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कार्य ब्रह्मलोक के अवसान होने पर उसके अध्यक्ष के सहित उपासक भी कृतार्थ होकर अर्चिरादि द्वारा पुनरावृत्ति रहित अमृतत्व प्राप्त करता है ऐसा — "वे ब्रह्मलोक से परार्ध काल में मुक्त होकर अमृतत्व प्राप्त करते हैं" इत्यादि से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -585,18 +639,6 @@ On the passing away of the effected world of Brahma, together with its ruler Hir
 अयम् अर्थः कथम् अवगत इत्य् अत्राह - **ते ब्रह्म-लोक** इति ।  
 **परामृतात्** - परामृतं प्राप्य, ल्यब्-लोपे पञ्चमीति पूर्व-पक्षिणो ऽभिप्रायः ॥ ९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After the destruction of the effect, that is, of the world of Brahmā, "along with its ruler," Hiraṇyagarbha, who holds this office, whose office has come to an end, and who has learnt vidyā, he (i.e., the man of vidyā) himself learns vidyā there; from that place (i.e., the effected world of Brahmā), he attains the Brahman. And thus it is made out from the statement that he who goes by the path beginning with light attains immortality and does not return, and from the (scriptural) passage: "They, at the end of the period of time known as para (which measures the life of Brahmā), in the world of Brahmā, are all liberated by the Supreme Immortal Being" (Muṇḍ. Up. III. 2. 6). (Note 1262)
-
-> **Note 1262:** The quoted scriptural text occurs both in the Muṇḍ. Up. and M. Nār., and is here rendered according to Jaimini. For para, see Note 901 above. Rāmānuja understands the text thus: "They (i.e., the ascetics with whom the earlier half of the verse is concerned), dwelling in the world which is the Brahman (i.e., being devoted to Him), at the end of the ultimate (body), are released through (the grace of) the Supreme (Brahman) who is immortality" (V. D. IV. 3. 15).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कार्य ब्रह्मलोक के अवसान होने पर उसके अध्यक्ष के सहित उपासक भी कृतार्थ होकर अर्चिरादि द्वारा पुनरावृत्ति रहित अमृतत्व प्राप्त करता है ऐसा — "वे ब्रह्मलोक से परार्ध काल में मुक्त होकर अमृतत्व प्राप्त करते हैं" इत्यादि से ज्ञात होता है।
-</details>
 </details>
 
 ## उक्तार्थस्य स्मृतितोऽपि सिद्धिः
@@ -608,9 +650,19 @@ After the destruction of the effect, that is, of the world of Brahmā, "along wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. And on account of Smr̥ti.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Smṛteścha (518)**
+
+Because also the Smṛiti says so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -627,13 +679,6 @@ After the destruction of the effect, that is, of the world of Brahmā, "along wi
 
 ॥ **स्मृतेश् च** ॥ १० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Smṛteścha (518)**
-
-Because also the Smṛiti says so.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -649,9 +694,22 @@ Because also the Smṛiti says so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This follows from Smr̥ti also, which declares 'when the pralaya has come and the end of the Highest, they all together with Brahman enter the highest place.'--For all these reasons Bādari holds that the troop of the conducting deities, beginning with Light, leads the souls of those only who meditate on the effected Brahman, i e. Hiraṇyagarbha.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This meaning is made out from the Smṛiti also as in the following passage: "When dissolution is at hand, all of them, along with Brahmā, at the end of the period of time called para, having fulfilled themselves, then enter the highest seat" (Kūrma-purāṇa, I. 12. 269). Therefore, the opinion of Bādari is that the group (of gods) beginning with (the god presiding over) light conveys only him who worships the effect (i.e., Hiraṇyagarbha).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्मृति से भी उक्त कथन की पुष्टि होती है — "प्रत्येक प्रलय में वे सब ब्रह्मा के साथ कृतार्थ होकर परंपद प्राप्त करते हैं" इसलिए कार्यब्रह्म के उपासकों को ही अर्चिरादि गण ले जाते हैं, ऐसा बादरि का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -669,16 +727,6 @@ This follows from Smr̥ti also, which declares 'when the pralaya has come and th
 
 **परस्य** - ब्रह्मायुषः ॥ १० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This meaning is made out from the Smṛiti also as in the following passage: "When dissolution is at hand, all of them, along with Brahmā, at the end of the period of time called para, having fulfilled themselves, then enter the highest seat" (Kūrma-purāṇa, I. 12. 269). Therefore, the opinion of Bādari is that the group (of gods) beginning with (the god presiding over) light conveys only him who worships the effect (i.e., Hiraṇyagarbha).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्मृति से भी उक्त कथन की पुष्टि होती है — "प्रत्येक प्रलय में वे सब ब्रह्मा के साथ कृतार्थ होकर परंपद प्राप्त करते हैं" इसलिए कार्यब्रह्म के उपासकों को ही अर्चिरादि गण ले जाते हैं, ऐसा बादरि का मत है।
-</details>
 </details>
 
 ## ब्रह्मशब्दमुख्यत्वानुगुणं जैमिनिमतम्
@@ -689,6 +737,19 @@ This meaning is made out from the Smṛiti also as in the following passage: "Wh
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, Jaimini, through his acceptance of another view, raises the following objection:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर उत्तर पक्ष को लेकर जैमिनि उपस्थित होते हैं —
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -705,16 +766,6 @@ This meaning is made out from the Smṛiti also as in the following passage: "Wh
 
 **अत्रे**ति - पक्षान्तर-परिग्रहेण पूर्व-पक्षात् पक्षान्तरेण, न तु कृत्स्न-सिद्धान्तेनेत्य् अर्थः ॥ १० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, Jaimini, through his acceptance of another view, raises the following objection:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर उत्तर पक्ष को लेकर जैमिनि उपस्थित होते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,9 +775,19 @@ Here, Jaimini, through his acceptance of another view, raises the following obje
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. The Highest, Jaimini thinks; on account of primariness of meaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Paraṁ Jaiminir mukhyatvāt (519)**
+
+(Only those who worship) the Supreme (Brahman) (are led by the group of gods), (according to) Jaimini, because it (i.e., the word 'Brahman', signifying the goal to which the released self is led) is used in its primary significance.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -742,13 +803,6 @@ Here, Jaimini, through his acceptance of another view, raises the following obje
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ॥ **परं जैमिनिर् मुख्यत्वात्** ॥ ११ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Paraṁ Jaiminir mukhyatvāt (519)**
-
-(Only those who worship) the Supreme (Brahman) (are led by the group of gods), (according to) Jaimini, because it (i.e., the word 'Brahman', signifying the goal to which the released self is led) is used in its primary significance.
 </details>
 </details>
 
@@ -766,9 +820,22 @@ Here, Jaimini, through his acceptance of another view, raises the following obje
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Jaimini is of opinion that those deities lead on the souls of those only who meditate on the highest Brahman. For in the text 'a person not human leads them to Brahman' the word Brahman is naturally taken in its primary sense (i.e. the highest Brahman); the secondary sense (i.e. the effected Brahman) can be admitted only if there are other valid reasons to refer the passage to the effected Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The teacher, Jaimini, is of opinion that the group (of gods) beginning with (the god ruling over) light conveys only those who worship the Supreme Brahman. Why? "Because of its primary significance." Because, in the passage, "Its person who is superhuman, he leads these to the Brahman" (Chhānd. Up. V. 10. 2), the word 'Brahman' has its primary sense in the Supreme Brahman only. Indeed, it is only when through some other means of knowledge it is determined that it (i.e., the word) denotes the effect (or Hiraṇyagarbha) that it is proper to take it (i.e., the word) in a secondary sense.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म के उपासकों को ही अर्चिरादिगण ले जाते हैं ऐसा जैमिनि आचार्य का मत है, "तत्पुरुषो ऽमानवः" इत्यादि में ब्रह्म शब्द का परब्रह्म में ही मुख्यार्थ है। प्रमाणान्तरों से कार्य ब्रह्म का जो निर्णय होता है वह लाक्षणिक अर्थ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -779,16 +846,6 @@ The teacher Jaimini is of opinion that those deities lead on the souls of those 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 परं ब्रह्मोपासीनान् अर्चिर्-आदिर् नयति ... ... अप्राकृताश् च लोका नात्यन्ताय न सन्ति, श्रुति-स्मृतीतिहास-पुराण-प्रामाण्यात् ॥ ११ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The teacher, Jaimini, is of opinion that the group (of gods) beginning with (the god ruling over) light conveys only those who worship the Supreme Brahman. Why? "Because of its primary significance." Because, in the passage, "Its person who is superhuman, he leads these to the Brahman" (Chhānd. Up. V. 10. 2), the word 'Brahman' has its primary sense in the Supreme Brahman only. Indeed, it is only when through some other means of knowledge it is determined that it (i.e., the word) denotes the effect (or Hiraṇyagarbha) that it is proper to take it (i.e., the word) in a secondary sense.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म के उपासकों को ही अर्चिरादिगण ले जाते हैं ऐसा जैमिनि आचार्य का मत है, "तत्पुरुषो ऽमानवः" इत्यादि में ब्रह्म शब्द का परब्रह्म में ही मुख्यार्थ है। प्रमाणान्तरों से कार्य ब्रह्म का जो निर्णय होता है वह लाक्षणिक अर्थ है।
 </details>
 </details>
 
@@ -804,9 +861,22 @@ The teacher, Jaimini, is of opinion that the group (of gods) beginning with (the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the alleged impossibility of the soul's going is no such valid reason; for although Brahman no doubt is present everywhere, Scripture declares that the soul of the wise frees itself from Nescience only on having gone to some particular place. That the origination of true knowledge depends on certain conditions of caste, āśrama, religious duty, purity of conduct, time, place, and so on, follows from certain scriptural texts, as e.g. 'Brāhmaṇas desire to know him through the study of the Veda' (Br̥. Up. IV, 4, 22); in the same way it follows from the text declaring the soul's going to Brahman that the final realisation of that highest knowledge which implies the cessation of all Nescience depends on the soul's going to some particular place. The arguments founded on texts alleged to declare that the soul of the wise does not pass out of the body at all we have refuted above.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Inappropriateness of the movement towards the all-pervading Brahman is no such means of knowledge, because, although the Supreme Brahman is all-pervading, the scriptural statement dealing with the cessation of ignorance applies only to the man of vidyā who has gone to a particular place. For instance, the production of vidyā is dependent upon the duties of castes and stages of life, purity, good conduct, place and time, and this is learnt from the scriptural text beginning with, "Him who is above-mentioned, through reciting the Veda (the Brāhmaṇas desire to know)" (Bṛih. Up. IV. 4. 22). Similarly, from the scriptural statements regarding the path (of the released self), it is made out that the fulfilment of vidyā, which is in the form of the cessation of all ignorance, is dependent upon movement towards a particular place. The negation of the departure of (the self of) the man of vidyā from the body at the time of death has, however, been already set aside (under Ved. Sūt. IV. 2. 12).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि सर्वगत परब्रह्म को प्राप्त करने का प्रश्न ही नहीं उठता, वह असंगत बात है, शास्त्र तो विशिष्ट देश की प्राप्ति होने पर ही उपासक की अविद्या निवृत्ति बतलाते हैं। जैसे कि — विद्योत्पत्ति में, वर्णाश्रम धर्म, शौच, आचार, देश, काल आदि अपेक्षित हैं "तमेतं वेदानुवचनेन" से स्पष्ट है, वैसे ही सम्पूर्ण अविद्या की निवृत्ति के लिए विशिष्ट देश की गति अपेक्षित है जो कि गति वर्णन करने वाले शास्त्र से ज्ञात होता है। उपासक की उत्क्रान्ति के प्रतिषेध आदि का तो पहिले ही परिहार हो चुका है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -830,16 +900,6 @@ And the alleged impossibility of the soul's going is no such valid reason; for a
 नित्य-मुक्ततया काल-विशेषापेक्षा न चेत्, शास्त्र-वैयर्थ्यं प्रत्यक्ष-विरोधश् च,  
 उत्क्रान्त्य्-अनुपपत्त्या न गतिर् इति चेत् तत्राह - **विदुष** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Inappropriateness of the movement towards the all-pervading Brahman is no such means of knowledge, because, although the Supreme Brahman is all-pervading, the scriptural statement dealing with the cessation of ignorance applies only to the man of vidyā who has gone to a particular place. For instance, the production of vidyā is dependent upon the duties of castes and stages of life, purity, good conduct, place and time, and this is learnt from the scriptural text beginning with, "Him who is above-mentioned, through reciting the Veda (the Brāhmaṇas desire to know)" (Bṛih. Up. IV. 4. 22). Similarly, from the scriptural statements regarding the path (of the released self), it is made out that the fulfilment of vidyā, which is in the form of the cessation of all ignorance, is dependent upon movement towards a particular place. The negation of the departure of (the self of) the man of vidyā from the body at the time of death has, however, been already set aside (under Ved. Sūt. IV. 2. 12).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि सर्वगत परब्रह्म को प्राप्त करने का प्रश्न ही नहीं उठता, वह असंगत बात है, शास्त्र तो विशिष्ट देश की प्राप्ति होने पर ही उपासक की अविद्या निवृत्ति बतलाते हैं। जैसे कि — विद्योत्पत्ति में, वर्णाश्रम धर्म, शौच, आचार, देश, काल आदि अपेक्षित हैं "तमेतं वेदानुवचनेन" से स्पष्ट है, वैसे ही सम्पूर्ण अविद्या की निवृत्ति के लिए विशिष्ट देश की गति अपेक्षित है जो कि गति वर्णन करने वाले शास्त्र से ज्ञात होता है। उपासक की उत्क्रान्ति के प्रतिषेध आदि का तो पहिले ही परिहार हो चुका है।
-</details>
 </details>
 
 ## विशेषितत्वाच्चेति सूत्रोक्तयुक्तिनिरासः
@@ -855,9 +915,24 @@ Inappropriateness of the movement towards the all-pervading Brahman is no such m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The argument that the specification implied in the text which mentions _Brahman-worlds_ clearly points to the effected Brahman, i.e. Hiraṇyagarbha, is equally invalid. For the compound 'the Brahman-world' is to be explained as 'the world which is Brahman'; just as according to the Pūrva Mīmāṁsā the compound 'Nishāda-sthapati' denotes a sthapati who is a Nishāda (not a sthapati of the Nishādas). A thing even which is known as one only may be designated by a plural form, as in a mantra one girdle is spoken of as 'the fetters of Aditi.' And as to the case under discussion, we know on the authority of Scripture, Smr̥ti, Itihāsa, and Purāṇa, that the wonderful worlds springing from the mere will of a perfect and omnipresent being cannot be but infinite.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect in the passage, "(He leads them) to the worlds of the Brahman" (Bṛih. Up. VI. 2. 15), that by means of the particularisation through the word 'world', and its plural number, the effect, namely, Hiraṇyagarbha, comes to be known—it is not proper (to say so), because, according to the maxim relating to the Nishāda chief, it is proper to take the term 'brahmaloka' only as an appositional compound which has to be dissolved into "The Brahman Himself is the world"; because also, where the meaning (of a word) is determined to be singular, its plural number is appropriately taken (to denote only one), as in the sentence, "(May) Aditi (break) the bonds" (Maitrāyaṇī-Saṁhitā, IV. 14. 4). (Note 1263) It is not that supernatural worlds which are peculiar to Him and which are created out of His own will by the Supreme Brahman who is fully perfect, who is all-pervading and who wills the truth, do not exist in great numbers, because it (i.e., their existence) is founded upon the authority of the Śrutis, smṛitis, itihāsas and purāṇas.
+
+> **Note 1263:** For the maxim of the Nishāda chief, see P. M. (VI. 1. 51–2) and Note 540 in Vol. II. The justification for understanding the plural number in some scriptural texts as denoting the singular is discussed in P. M. (IX. 3). One such case is that of Aditi's bonds. The rope tied round a sacrificial victim is thus described. In Taitt. Saṁ. (III. 1. 4. 4), Aditi is entreated to break the bond (in singular), while in the Maitrāyaṇī-Saṁhitā the bonds are in plural. When the rope is loosened, the concerned mantra is recited.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि — लोक शब्द और बहुवचन के प्रयोग से कार्यभूत हिरण्यगर्भ की ही प्रतीति होती है, यह कथन भी असंगत है, निषादस्थपति न्याय की तरह कर्मधारय करना ही सुसंगत है, एकार्थता के निश्चित हो जाने पर "अदितिः पाशान्" की तरह बहुवचन की उपपत्ति हो जायेगी। श्रुतिस्मृति इतिहास पुराण के प्रमाणों से ज्ञात होता है कि — यह विशिष्ट लोक सर्वगत सत्यसंकल्प, परिपूर्ण परब्रह्म की स्वेच्छित परिकल्पना ही है, इस ब्रह्मलोक से भिन्न कोई भी असाधारण अप्राकृत लोक आत्यंतिक मुक्ति नहीं दे सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -884,18 +959,6 @@ The argument that the specification implied in the text which mentions _Brahman-
 
 **"तद् अक्षरे परमे व्योमन्"** इत्य्-आदिभिर् दुर्-अपह्नवत्वाद् इति प्रमाण-दार्ढ्यं विवक्षितम् ॥ ११ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect in the passage, "(He leads them) to the worlds of the Brahman" (Bṛih. Up. VI. 2. 15), that by means of the particularisation through the word 'world', and its plural number, the effect, namely, Hiraṇyagarbha, comes to be known—it is not proper (to say so), because, according to the maxim relating to the Nishāda chief, it is proper to take the term 'brahmaloka' only as an appositional compound which has to be dissolved into "The Brahman Himself is the world"; because also, where the meaning (of a word) is determined to be singular, its plural number is appropriately taken (to denote only one), as in the sentence, "(May) Aditi (break) the bonds" (Maitrāyaṇī-Saṁhitā, IV. 14. 4). (Note 1263) It is not that supernatural worlds which are peculiar to Him and which are created out of His own will by the Supreme Brahman who is fully perfect, who is all-pervading and who wills the truth, do not exist in great numbers, because it (i.e., their existence) is founded upon the authority of the Śrutis, smṛitis, itihāsas and purāṇas.
-
-> **Note 1263:** For the maxim of the Nishāda chief, see P. M. (VI. 1. 51–2) and Note 540 in Vol. II. The justification for understanding the plural number in some scriptural texts as denoting the singular is discussed in P. M. (IX. 3). One such case is that of Aditi's bonds. The rope tied round a sacrificial victim is thus described. In Taitt. Saṁ. (III. 1. 4. 4), Aditi is entreated to break the bond (in singular), while in the Maitrāyaṇī-Saṁhitā the bonds are in plural. When the rope is loosened, the concerned mantra is recited.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि — लोक शब्द और बहुवचन के प्रयोग से कार्यभूत हिरण्यगर्भ की ही प्रतीति होती है, यह कथन भी असंगत है, निषादस्थपति न्याय की तरह कर्मधारय करना ही सुसंगत है, एकार्थता के निश्चित हो जाने पर "अदितिः पाशान्" की तरह बहुवचन की उपपत्ति हो जायेगी। श्रुतिस्मृति इतिहास पुराण के प्रमाणों से ज्ञात होता है कि — यह विशिष्ट लोक सर्वगत सत्यसंकल्प, परिपूर्ण परब्रह्म की स्वेच्छित परिकल्पना ही है, इस ब्रह्मलोक से भिन्न कोई भी असाधारण अप्राकृत लोक आत्यंतिक मुक्ति नहीं दे सकते।
-</details>
 </details>
 
 ## देहान्निष्क्रममाणस्य श्रौतत्वज्ञापनम्
@@ -907,9 +970,19 @@ What has been stated above to the effect in the passage, "(He leads them) to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. And because Scripture declares it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Darśanāccha (520)**
+
+The scripture also shows it.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -926,13 +999,6 @@ What has been stated above to the effect in the passage, "(He leads them) to the
 
 ॥ **दर्शनाच् च** ॥ १२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Darśanāccha (520)**
-
-The scripture also shows it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -946,9 +1012,22 @@ The scripture also shows it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And Scripture moreover directly declares that the soul which has departed by way of the artery in the upper part of the head and passed along the path of the Gods reaches the highest Brahman: 'This serene being having risen from the body, having reached the highest light manifests itself in its own shape ' (Cḥ. Up. VIII, 12, 3).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scripture also shows that the attainment of the Brahman results to him who, going out of the body at death through the blood-vessel in the head, proceeds through the path of the gods, as in the passage: "This individual self, rising up from this body, attains the Supreme Light and becomes manifest in his true form" (Chhānd. Up. VIII. 3. 4; 12. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मूर्धन्य नाडी से निकलकर देवयान मार्ग से जाने वाले उपासक की ब्रह्मप्राप्ति का श्रुति इस प्रकार वर्णन करती है — "यह जीव इस शरीर से उठकर परब्रह्म की सी ज्योति प्राप्त कर अपने स्वरूप में आ जाता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -966,16 +1045,6 @@ And Scripture moreover directly declares that the soul which has departed by way
 
 उत्थायोपसंपत्ति-वचनेन देव-यानेन प्राप्ति-सिद्धिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scripture also shows that the attainment of the Brahman results to him who, going out of the body at death through the blood-vessel in the head, proceeds through the path of the gods, as in the passage: "This individual self, rising up from this body, attains the Supreme Light and becomes manifest in his true form" (Chhānd. Up. VIII. 3. 4; 12. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मूर्धन्य नाडी से निकलकर देवयान मार्ग से जाने वाले उपासक की ब्रह्मप्राप्ति का श्रुति इस प्रकार वर्णन करती है — "यह जीव इस शरीर से उठकर परब्रह्म की सी ज्योति प्राप्त कर अपने स्वरूप में आ जाता है।"
-</details>
 </details>
 
 ## कार्यब्रह्मप्रत्यभिज्ञापकनिरासः
@@ -987,9 +1056,22 @@ The scripture also shows that the attainment of the Brahman results to him who, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against the contention that the text 'I enter the hall of Prajāpati, the house' shows that he who proceeds on the path beginning with light aims at the effected Brahman, the next Sūtra argues.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above (under Sūtra 7) that in the case of one who has travelled through the path beginning with light there is the intention to attain the effected Hiraṇyagarbha, as shown by the scriptural passage, "I attain the mansion which is the court of Prajāpati" (Chhānd. Up. VIII. 14. 1). To this objection the reply is as follows:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि — "प्रजापति के सभामंडप को प्राप्त होते हैं" इत्यादि वर्णन से यह निश्चित होता है कि अर्चिरादि कार्यब्रह्म की ओर ही ले जाते हैं। इसका उत्तर देते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1006,16 +1088,6 @@ Against the contention that the text 'I enter the hall of Prajāpati, the house'
 
 उत्तर-सूत्र-शङ्काम् आह - **यद् उक्तम्** इति ॥ १२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above (under Sūtra 7) that in the case of one who has travelled through the path beginning with light there is the intention to attain the effected Hiraṇyagarbha, as shown by the scriptural passage, "I attain the mansion which is the court of Prajāpati" (Chhānd. Up. VIII. 14. 1). To this objection the reply is as follows:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि — "प्रजापति के सभामंडप को प्राप्त होते हैं" इत्यादि वर्णन से यह निश्चित होता है कि अर्चिरादि कार्यब्रह्म की ओर ही ले जाते हैं। इसका उत्तर देते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1025,9 +1097,19 @@ It has been stated above (under Sūtra 7) that in the case of one who has travel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. And there is no aiming at the effected (Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 13. Na cha kārye pratyabhisandhiḥ (521)**
+
+There is also no intention to attain the effect.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1043,13 +1125,6 @@ It has been stated above (under Sūtra 7) that in the case of one who has travel
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ॥ **न च कार्ये प्रत्यभिसन्धिः** ॥ १३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 13. Na cha kārye pratyabhisandhiḥ (521)**
-
-There is also no intention to attain the effect.
 </details>
 </details>
 
@@ -1069,9 +1144,24 @@ There is also no intention to attain the effect.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The aim of the soul is not at Hiraṇyagarbha, but at the highest Brahman itself. For the complementary sentence 'I am the glorious among Brāhmaṇas' shows that what the soul aims at is the condition of the universal Self, which has for its antecedent the putting off of all Nescience. For this appears from the preceding text, 'As a horse shakes his hairs and as the moon frees herself from the mouth of Rāhu; having shaken off the body may I obtain – the uncreated Brahman-world' declares that the Brahman-world, which is the thing to be reached, is something non-created, and explicitly states that reaching that world implies freedom from all bondage whatsoever.--It is for these reasons that Jaimini holds that the deities speeding the soul on its way lead on him only who has the highest Brahman for the object of his meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This intention to attain is not in regard to the effect, Hiraṇyagarbha, but it is in regard only to the Supreme Brahman; because in the supplementary passage, "(I who am one with the Antaryāmin or the Internal Ruler) become the self (lit. the fame or excellence) of the Brāhmins" (Chhānd. Up. VIII. 14. 1) (Note 1264), there is for that worshipper the meditation of his being the self of all preceded by the release from all ignorance; because also, according to the passage, "Shaking off sin, just as a horse shakes off (dead) hair, and being freed, like the moon, from the mouth of Rāhu, I shake off the body, and then I, the well-blessed individual self, attain the eternal (lit. uncreated) world of the Brahman" (Ibid. VIII. 13. 1), the world of the Brahman which is to be attained is declared to be uncreated (and indestructible); and because there is the direct declaration of release from all bondage. Therefore, the opinion of Jaimini is that the group of escorters beginning with (the god ruling over) light leads only those who worship the Supreme Brahman.
+
+> **Note 1264:** Prajāpati, according to Bādari, is Hiraṇyagarbha, but Jaimini holds him to be the Brahman. 'Fame' (or yaśas) is taken to mean the Self in the supplementary passage. Śaṅkara compares Śvet. Up. (IV. 19).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त अभिसंधि कार्य हिरण्यगर्भ संबंधी नहीं है अपितु परब्रह्म संबंधी ही है, उक्त वाक्य के अंत में जो यह कहा गया कि — "मैं ब्राह्मणों का यश होता हूँ" इत्यादि का तात्पर्य परमात्मा से अभिसंधान करने वाले की सारी अविद्या नष्ट हो जाती है और वह सर्वात्मभाव की भूमि पर पहुँच जाता है। "घोड़े की तरह पाप रूपी रोयों को झाड़कर राहु के मुख से मुक्त चन्द्र की तरह शरीर के पापों को धोकर कृतार्थ उपासक को ब्रह्मलोक ले जाता हूँ" इत्यादि में ब्रह्मलोक में जाने वाले के निष्पापता के वर्णन से तथा अविद्या के बंधनों की मुक्ति के वर्णन से यह निश्चित होता है कि परब्रह्म के उपासक को ही, अर्चिरादि आतिवाहिक गण ले जाते हैं, ऐसा जैमिनि का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1089,18 +1179,6 @@ The aim of the soul is not at Hiraṇyagarbha, but at the highest Brahman itself
 
 उपपादक-वाक्य-वशात् परस्मिन्न् एवेत्य् उक्तम् ॥ १३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This intention to attain is not in regard to the effect, Hiraṇyagarbha, but it is in regard only to the Supreme Brahman; because in the supplementary passage, "(I who am one with the Antaryāmin or the Internal Ruler) become the self (lit. the fame or excellence) of the Brāhmins" (Chhānd. Up. VIII. 14. 1) (Note 1264), there is for that worshipper the meditation of his being the self of all preceded by the release from all ignorance; because also, according to the passage, "Shaking off sin, just as a horse shakes off (dead) hair, and being freed, like the moon, from the mouth of Rāhu, I shake off the body, and then I, the well-blessed individual self, attain the eternal (lit. uncreated) world of the Brahman" (Ibid. VIII. 13. 1), the world of the Brahman which is to be attained is declared to be uncreated (and indestructible); and because there is the direct declaration of release from all bondage. Therefore, the opinion of Jaimini is that the group of escorters beginning with (the god ruling over) light leads only those who worship the Supreme Brahman.
-
-> **Note 1264:** Prajāpati, according to Bādari, is Hiraṇyagarbha, but Jaimini holds him to be the Brahman. 'Fame' (or yaśas) is taken to mean the Self in the supplementary passage. Śaṅkara compares Śvet. Up. (IV. 19).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त अभिसंधि कार्य हिरण्यगर्भ संबंधी नहीं है अपितु परब्रह्म संबंधी ही है, उक्त वाक्य के अंत में जो यह कहा गया कि — "मैं ब्राह्मणों का यश होता हूँ" इत्यादि का तात्पर्य परमात्मा से अभिसंधान करने वाले की सारी अविद्या नष्ट हो जाती है और वह सर्वात्मभाव की भूमि पर पहुँच जाता है। "घोड़े की तरह पाप रूपी रोयों को झाड़कर राहु के मुख से मुक्त चन्द्र की तरह शरीर के पापों को धोकर कृतार्थ उपासक को ब्रह्मलोक ले जाता हूँ" इत्यादि में ब्रह्मलोक में जाने वाले के निष्पापता के वर्णन से तथा अविद्या के बंधनों की मुक्ति के वर्णन से यह निश्चित होता है कि परब्रह्म के उपासक को ही, अर्चिरादि आतिवाहिक गण ले जाते हैं, ऐसा जैमिनि का मत है।
-</details>
 </details>
 
 ## बादरायणमतेन सिद्धान्तार्थप्रदर्शनम्
@@ -1112,9 +1190,22 @@ This intention to attain is not in regard to the effect, Hiraṇyagarbha, but it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the Reverend Bādarāyaṇa declares his own view, which constitutes the final conclusion in this matter.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, the revered Bādarāyaṇa gives the correct conclusion according to his opinion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब भगवान बादरायण अपने मतानुसार सिद्धान्त कहते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1125,16 +1216,6 @@ Now the Reverend Bādarāyaṇa declares his own view, which constitutes the fin
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 इदानीं बादरायणस् तु भगवान् स्व-मतेन सिद्धान्तम् आह -
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, the revered Bādarāyaṇa gives the correct conclusion according to his opinion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब भगवान बादरायण अपने मतानुसार सिद्धान्त कहते हैं —
 </details>
 </details>
 
@@ -1148,9 +1229,19 @@ Now, the revered Bādarāyaṇa gives the correct conclusion according to his op
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. Those not depending on symbols he leads, thus Bādarāyaṇa thinks; there being a defect in both cases; and he whose thought is that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 14. Apratīkālambanān nayatīti Bādarāyaṇa ubhayadhā cha doṣāt tatkratuścha (522)**
+
+It (i.e., the group of escorting gods) conveys those who are not dependent on symbols, so says Bādarāyaṇa, because there is error in both the cases; and there is also the maxim of accordant worship.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1193,13 +1284,6 @@ Tat-kratu **is** the principle which states the truth -
 
 So if he **meditates** on the self alone, he will **become** the self (and **not attain** Brahman).
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 14. Apratīkālambanān nayatīti Bādarāyaṇa ubhayadhā cha doṣāt tatkratuścha (522)**
-
-It (i.e., the group of escorting gods) conveys those who are not dependent on symbols, so says Bādarāyaṇa, because there is error in both the cases; and there is also the maxim of accordant worship.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,9 +1294,22 @@ It (i.e., the group of escorting gods) conveys those who are not dependent on sy
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Bādarāyaṇa is of opinion that the deities lead those not depending on symbols, i.e. all meditating devotees other than those depending on symbols.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Those who are not dependent on symbols are those who are other than those who are dependent on symbols—these, that group of escorters beginning with (the god ruling over) light convey to the Brahman; thus the revered Bādarāyaṇa is of opinion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो प्रतीकालम्बन नहीं करते, अर्चिरादि आतिवाहिक गण उन्हें ही ले जाते हैं, ऐसी भगवान बादरायण की मान्यता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1232,16 +1329,6 @@ Bādarāyaṇa is of opinion that the deities lead those not depending on symbol
 
 प्रतीकालम्बन-व्यतिरिक्त एव हि पर-ब्रह्मोपासीनः, तं नयतीति दर्शनात् जैमिनि-मतात् सिद्धान्ति-मतस्य को विशेष इत्य् अत्राह - **एतद् उक्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those who are not dependent on symbols are those who are other than those who are dependent on symbols—these, that group of escorters beginning with (the god ruling over) light convey to the Brahman; thus the revered Bādarāyaṇa is of opinion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो प्रतीकालम्बन नहीं करते, अर्चिरादि आतिवाहिक गण उन्हें ही ले जाते हैं, ऐसी भगवान बादरायण की मान्यता है।
-</details>
 </details>
 
 ## आतिवाहिकनीयमानचेतनस्वरूपनिगमनम्
@@ -1259,9 +1346,22 @@ Those who are not dependent on symbols are those who are other than those who ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That is to say. the view that those are led who meditate on the effected Brahman cannot be upheld; nor is there an exclusive rule that those only should be led on who meditate on the highest Brahman. The truth is that those are led who meditate on the highest Brahman, and also those who meditate on the Self (soul) as different from matter (Prakr̥ti) and having Brahman for its true Self. Souls of both these kinds are led on to Brahman. Those on the other hand whose object of meditation is such things as name and so on, which fall within what is a mere effect of Brahman – such things being viewed either under the aspect of Brahman, just as some valiant man may be viewed under the aspect of a lion (which view expresses itself in the judgment 'Devadatta is a lion '); or by themselves (without reference to Brahman)--all those are not led on to Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. The view that they convey those who worship the effect cannot be held; there is no invariable rule that they convey those who worship only the Supreme Brahman; and they do not convey also those who worship the symbols. But they convey both these classes, namely, those who worship the Supreme Brahman and also those who meditate on the individual self as freed from the prakṛiti and as having the Brahman for its Self; but those who worship such things as name etc., which fall within the range of the effects produced by the Brahman, looking upon them as the Brahman, just as Devadatta and others may be regarded as the lion etc., and those who worship those things themselves absolutely—such persons they do not convey. Therefore, they convey those who worship the Supreme Brahman and also those who worship the individual self as freed from the prakṛiti and as having the Brahman for its Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कहने का तात्पर्य यह है कि — कार्य ब्रह्म के उपासकों को ले जाते हैं यह तो कदापि संभव नहीं है, परब्रह्म के उपासकों को ही ले जाते हैं ऐसा कोई नियम नहीं है और न प्रतीकालम्बन वालों को ही ले जाते हैं, अपितु जो पर ब्रह्म के उपासक हैं या प्रकृति वियुक्त अपने आत्मा की ब्रह्मात्मभाव से उपासना करते हैं, इन दोनों को ले जाते हैं। जो लोग, देवदत्त में सिंह आदि दृष्टि की तरह ब्रह्म दृष्टि रखकर, व्यक्ति पूजा करते हैं, उनको नहीं ले जाते [अर्थात् जैसे कि देवदत्त सिंह है इत्यादि भाव की तरह अमुक व्यक्ति भगवान है ऐसे भाव से जो लोग व्यक्ति पूजा करते हैं]। इसका निष्कर्ष यह है कि परब्रह्म के उपासक को तथा प्रकृति वियुक्त ब्रह्मात्मभाव के उपासक को ही ले जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1281,16 +1381,6 @@ That is to say. the view that those are led who meditate on the effected Brahman
 
 **कार्यम् उपासीनो** ऽपि प्रतीकालम्बनः, नामादिषु ब्रह्म-दृष्ट्योपासीनश् च प्रतीकालम्बनः - **न च प्रतीकालम्बनान्** इति ।  
 अत्र प्रतीकालम्बन-शब्दो दृष्ट्य्-उपासन-परम् आह, गो-बलीवर्द-न्यायात् प्रतीकालम्बन-व्यतिरिक्तेषु केषांचिद् अर्चिर्-आदि-गतिर् जैमिनिनोक्ता, प्रतीकालम्बन-व्यतिरिक्तत्वोपाधिर् येषु तान् सर्वान् नयतीति सिद्धान्ति-मतम् इति विशेषः - **कार्यम् उपासीनान् नयतीति नायं पक्ष** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. The view that they convey those who worship the effect cannot be held; there is no invariable rule that they convey those who worship only the Supreme Brahman; and they do not convey also those who worship the symbols. But they convey both these classes, namely, those who worship the Supreme Brahman and also those who meditate on the individual self as freed from the prakṛiti and as having the Brahman for its Self; but those who worship such things as name etc., which fall within the range of the effects produced by the Brahman, looking upon them as the Brahman, just as Devadatta and others may be regarded as the lion etc., and those who worship those things themselves absolutely—such persons they do not convey. Therefore, they convey those who worship the Supreme Brahman and also those who worship the individual self as freed from the prakṛiti and as having the Brahman for its Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कहने का तात्पर्य यह है कि — कार्य ब्रह्म के उपासकों को ले जाते हैं यह तो कदापि संभव नहीं है, परब्रह्म के उपासकों को ही ले जाते हैं ऐसा कोई नियम नहीं है और न प्रतीकालम्बन वालों को ही ले जाते हैं, अपितु जो पर ब्रह्म के उपासक हैं या प्रकृति वियुक्त अपने आत्मा की ब्रह्मात्मभाव से उपासना करते हैं, इन दोनों को ले जाते हैं। जो लोग, देवदत्त में सिंह आदि दृष्टि की तरह ब्रह्म दृष्टि रखकर, व्यक्ति पूजा करते हैं, उनको नहीं ले जाते [अर्थात् जैसे कि देवदत्त सिंह है इत्यादि भाव की तरह अमुक व्यक्ति भगवान है ऐसे भाव से जो लोग व्यक्ति पूजा करते हैं]। इसका निष्कर्ष यह है कि परब्रह्म के उपासक को तथा प्रकृति वियुक्त ब्रह्मात्मभाव के उपासक को ही ले जाते हैं।
 </details>
 </details>
 
@@ -1314,9 +1404,22 @@ What is said is this. The view that they convey those who worship the effect can
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Why so?' Because there is a defect in both cases,' i.e. in both the views rejected by Bādarāyaṇa. The view that those are led who meditate on the effected Brahman is in conflict with texts such as ' having risen from this body and reached the highest light' (Cḥ. Up. VIII, 12, 3)--for the nature of the fruit depends on the nature of the meditation; and the view that those only are led to the highest Brahman who meditate on the highest Brahman, would stultify texts such as the one which expressly declares Agni and the rest of the deities to lead on those who possess the knowledge of the five fires ('Those who know this, viz. the Vidyā of the five fires, and those who in the forest meditate on faith and austerity go to light – there is a person not human, he leads them to Brahman,' Cḥ. Up. V, 10). Both these views thus being defective, we adhere to the conclusion that the deities lead on to Brahman the two classes of souls mentioned above.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because there is error in both the cases." In the case of the view (of Bādari) that they convey those who worship the effect, scriptural passages such as, "Rising up from this body, he attains the Supreme Light" (Chhānd. Up. VIII. 3. 4), will be contradicted. If there be an invariable rule that they convey those who worship only the Supreme Self, scriptural passages such as, "Those who know it (i.e., the essential nature of the individual self) thus (i.e., as set out in the Pañchāgni-vidyā) and those who in the forest worship Tapas (or the Brahman) with faith, they go to light" (Ibid. V. 10. 1), which say that the group beginning with (the god of) light conveys those who know the five fires will be contradicted. Therefore, as regards both the views, there will be error.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त दोनों मतों में ही दोष है। कार्यब्रह्म के उपासकों को ले जाने वाले पक्ष को मानने से "इस शरीर से उठकर परंज्योति से संपन्न होकर" इत्यादि श्रुतियों से विरुद्धता होती है। तथा परब्रह्म के उपासकों को ही ले जाते हैं इसको मानने पर — "तद्य इत्थं विदुर्ये चेमे ऽरण्ये" इत्यादि, पंचाग्नि विद्या के ज्ञाताओं को अर्चिरादि गणों द्वारा पहुँचाने वाली श्रुति से विरुद्धता होती है। इस प्रकार दोनों ही पक्षों में दोष हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1338,16 +1441,6 @@ Why so?' Because there is a defect in both cases,' i.e. in both the views reject
 न हि हिरण्य-गर्भोपासकस्य पर-ब्रह्म-प्राप्तिः, यथोपासनं हि फलम्,  
 तस्माद् अर्चिर्-आदिना पर-ब्रह्मोपासक एव गच्छति न कार्योपासक इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because there is error in both the cases." In the case of the view (of Bādari) that they convey those who worship the effect, scriptural passages such as, "Rising up from this body, he attains the Supreme Light" (Chhānd. Up. VIII. 3. 4), will be contradicted. If there be an invariable rule that they convey those who worship only the Supreme Self, scriptural passages such as, "Those who know it (i.e., the essential nature of the individual self) thus (i.e., as set out in the Pañchāgni-vidyā) and those who in the forest worship Tapas (or the Brahman) with faith, they go to light" (Ibid. V. 10. 1), which say that the group beginning with (the god of) light conveys those who know the five fires will be contradicted. Therefore, as regards both the views, there will be error.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त दोनों मतों में ही दोष है। कार्यब्रह्म के उपासकों को ले जाने वाले पक्ष को मानने से "इस शरीर से उठकर परंज्योति से संपन्न होकर" इत्यादि श्रुतियों से विरुद्धता होती है। तथा परब्रह्म के उपासकों को ही ले जाते हैं इसको मानने पर — "तद्य इत्थं विदुर्ये चेमे ऽरण्ये" इत्यादि, पंचाग्नि विद्या के ज्ञाताओं को अर्चिरादि गणों द्वारा पहुँचाने वाली श्रुति से विरुद्धता होती है। इस प्रकार दोनों ही पक्षों में दोष हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1364,18 +1457,14 @@ Why? "Because there is error in both the cases." In the case of the view (of Bā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the Sūtra further declares in the words 'he whose thought is that' (tatkratuḥ), the sense of which is that he whose thought is that reaches that, i.e. that the nature of what is reached depends on the nature of the meditation. This argument is founded on the text, 'According to what his thought is (yathā-kratuḥ) in this world, so will he be when he has departed this life' (Cḥ. Up. III, 14), which implies the principle that what a soul after death attains is according to its thought and meditation in this life;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्माद् उभयविधान् नयतीति । तदेतदाह – तत्क्रतुश्च – इति। तत्क्रतुः – तथोपासीनस्तथैव प्राप्नोतीत्यर्थः, **यथाक्रतुरस्मिन् लोके पुरुषो भवति तथेतः प्रेत्य भवति** (छा.३.१४.१)
-**तं यथायथोपासते** (मुद्ग.उ.३) इति न्यायात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore it is said that they convey both those classes. This same thing he (i.e., the Sūtrakāra) states thus: "And there is also the maxim of accordant worship." The meaning is, just as one worships, so will one attain. Because there is the rule (or maxim) given in the passages, "Of whatever worship a man is here in this world, so will he be after he dies and departs from here" (Ibid. III. 14. 1) and "In whatsoever manner he meditates upon Him" (Mudgala Upanishad, 3).
 </details>
@@ -1383,6 +1472,13 @@ Therefore it is said that they convey both those classes. This same thing he (i.
 <details><summary>ललित-कृष्णः</summary>
 
 इससे यह सिद्ध होता है कि दोनों ही प्रकार के उपासकों को ले जाते हैं। उसकी जिस प्रकार उपासना की जाती है, उसकी वैसी ही गति होती है जैसा कि — "इस लोक में जैसी उपासना करते हैं, मरने पर वैसी ही गति पाते हैं" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद् उभयविधान् नयतीति । तदेतदाह – तत्क्रतुश्च – इति। तत्क्रतुः – तथोपासीनस्तथैव प्राप्नोतीत्यर्थः, **यथाक्रतुरस्मिन् लोके पुरुषो भवति तथेतः प्रेत्य भवति** (छा.३.१४.१)
+**तं यथायथोपासते** (मुद्ग.उ.३) इति न्यायात् ।
 </details>
 </details>
 
@@ -1394,9 +1490,22 @@ Therefore it is said that they convey both those classes. This same thing he (i.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and moreover we have direct scriptural statements to the effect that those who possess the knowledge of the five fires proceed on the path of the Gods, and that those who proceed on that path reach Brahman and do not return. Analogous reasoning proves that meditation on the soul as free from matter and having Brahman for its true Self also leads to the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because those who know the five fires also are declared to have movement on that (i.e., the path) beginning with light; and because also in regard to one who has travelled by the path beginning with light it is declared in the scripture that he attains the Brahman and does not return (to this world of mortals)—for this very reason, from the maxim of accordant worship, meditation on the individual self as freed from the prakṛiti and as having the Brahman for its Self is established.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पंचाग्नि विद्या के ज्ञाताओं की भी अर्चिरादि गति का उल्लेख है तथा अर्चिरादिकों द्वारा पहुँचाये जाने पर ब्रह्म प्राप्ति होने पर पुनरावृत्ति नहीं होती इसका भी उल्लेख मिलता है। इसलिए उपासनानुसार गति होती है इस नियम से, प्रकृतिविनिर्मुक्त ब्रह्मात्मभाव वाले उपासक की मुक्ति भी सिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1420,16 +1529,6 @@ and moreover we have direct scriptural statements to the effect that those who p
 **"तद् य इत्थं विदुर् ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते"** इत्य् अत्र पञ्चाग्नि-विद्या-निष्ठस्यार्चिर्-आदि-गति-श्रवणात् फलस्य च यथोपासन-भावित्वात् अर्चिर्-आदिना ब्रह्म-प्राप्ति-फलोपासन-निष्ठः पञ्चाग्नि-विद्या-निष्ठो ब्रह्मोपासक एव,  
 तत्र **"तद् य इत्थं विदुर् ये चेमे ऽरण्ये श्रद्धा तप इत्य् उपासते"** इति विभागान्यथानुपपत्त्या स्वात्म-विशिष्ट-ब्रह्मोपासनं ब्रह्मात्मक-स्वात्मोपासनं चेति कल्प्यं ब्रह्म-प्राप्त्यानुगुण्यात् पृथङ्-निर्देशावैयर्थ्याच् चेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because those who know the five fires also are declared to have movement on that (i.e., the path) beginning with light; and because also in regard to one who has travelled by the path beginning with light it is declared in the scripture that he attains the Brahman and does not return (to this world of mortals)—for this very reason, from the maxim of accordant worship, meditation on the individual self as freed from the prakṛiti and as having the Brahman for its Self is established.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पंचाग्नि विद्या के ज्ञाताओं की भी अर्चिरादि गति का उल्लेख है तथा अर्चिरादिकों द्वारा पहुँचाये जाने पर ब्रह्म प्राप्ति होने पर पुनरावृत्ति नहीं होती इसका भी उल्लेख मिलता है। इसलिए उपासनानुसार गति होती है इस नियम से, प्रकृतिविनिर्मुक्त ब्रह्मात्मभाव वाले उपासक की मुक्ति भी सिद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1440,9 +1539,24 @@ Because those who know the five fires also are declared to have movement on that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of those, on the other hand, who rely on the symbols (in which they meditatively contemplate Brahman), beginning with name and terminating with prāna. ('He who meditates on name as Brahman,' Cḥ. Up. VII, 1 ff.), the meditation is not proved by texts of the two kinds previously mentioned to lead to Brahman; it rather is contaminated by an element not of the nature of intelligence, and hence – according to the principle that the result of a meditation is the same in nature as the meditation itself – the soul of the inferior devotee practising such meditation does not proceed by the path of light and does not reach Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+With regard, however, to those who are dependent upon the symbols beginning with name and ending with the prāṇa (as set out in Chhānd. Up. VII), there is no worship such as is established by both the sets of scriptural texts; and because in regard to the worship of that (individual self) which is associated with the non-intelligent (matter), the maxim of accordant worship has scope, both the movement through the path beginning with light and the attainment of the Brahman cannot be. (Note 1265)
+
+> **Note 1265:** The two types of souls on the path of the gods are (i) those who have meditated on the Brahman having their own selves as His attributes and (ii) those who have meditated on their selves as having the Brahman for their Self. In his commentary on the B. G., Rāmānuja explains that the latter attain a state from which there is no re-birth. This is something like an inferior mukti, called kaivalya (lit. aloneness) where there is bliss from self-realisation, but no experience of the Brahman in His fullness. A controversy has developed among the Southern and Northern schools into which Rāmānuja's followers are divided as to whether or not the state of kaivalya is permanent, where the selves experiencing it are located and so on. The Southern School holds kaivalya to be permanent, while the Northern argues that it is a half-way house to the higher mukti. The tatkratu-nyāya (or the principle of results according to worship) is taken as pointing out to the two different kinds of mukti.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नाम से लेकर प्राण तक प्रतीक का आश्रय लेकर उपासना करने वालों की अर्चिरादि गति नहीं होती, क्योंकि जो दो प्रकार की अर्चिरादि गति बतलाई गई है उससे कहीं भी प्रतीकोपासकों की गति का उल्लेख नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1459,18 +1573,6 @@ In the case of those, on the other hand, who rely on the symbols (in which they 
 
 के पुनर् अत्र प्रतीकालम्बना इत्य् अत्राह - **नामादी**ति ॥ १४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-With regard, however, to those who are dependent upon the symbols beginning with name and ending with the prāṇa (as set out in Chhānd. Up. VII), there is no worship such as is established by both the sets of scriptural texts; and because in regard to the worship of that (individual self) which is associated with the non-intelligent (matter), the maxim of accordant worship has scope, both the movement through the path beginning with light and the attainment of the Brahman cannot be. (Note 1265)
-
-> **Note 1265:** The two types of souls on the path of the gods are (i) those who have meditated on the Brahman having their own selves as His attributes and (ii) those who have meditated on their selves as having the Brahman for their Self. In his commentary on the B. G., Rāmānuja explains that the latter attain a state from which there is no re-birth. This is something like an inferior mukti, called kaivalya (lit. aloneness) where there is bliss from self-realisation, but no experience of the Brahman in His fullness. A controversy has developed among the Southern and Northern schools into which Rāmānuja's followers are divided as to whether or not the state of kaivalya is permanent, where the selves experiencing it are located and so on. The Southern School holds kaivalya to be permanent, while the Northern argues that it is a half-way house to the higher mukti. The tatkratu-nyāya (or the principle of results according to worship) is taken as pointing out to the two different kinds of mukti.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नाम से लेकर प्राण तक प्रतीक का आश्रय लेकर उपासना करने वालों की अर्चिरादि गति नहीं होती, क्योंकि जो दो प्रकार की अर्चिरादि गति बतलाई गई है उससे कहीं भी प्रतीकोपासकों की गति का उल्लेख नहीं है।
-</details>
 </details>
 
 ## उक्तस्य विशेषस्य श्रौतत्वप्रदर्शनम्
@@ -1482,9 +1584,22 @@ With regard, however, to those who are dependent upon the symbols beginning with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That this distinction is declared by Scripture itself, the next Sūtra shows.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (i.e., the Sūtrakāra) shows this same distinction thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसके विषय में विशेष श्रुति का प्रदर्शन करते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1496,16 +1611,6 @@ That this distinction is declared by Scripture itself, the next Sūtra shows.
 
 तम् इमं विशेषं श्रुतिर् एव दर्शयतीत्याह -
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (i.e., the Sūtrakāra) shows this same distinction thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसके विषय में विशेष श्रुति का प्रदर्शन करते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1515,9 +1620,19 @@ He (i.e., the Sūtrakāra) shows this same distinction thus:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15\. And Scripture declares the difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 15. Viśeṣaṁ cha darśayati (523)**
+
+And it (i.e., the scripture) shows the distinction.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1534,13 +1649,6 @@ He (i.e., the Sūtrakāra) shows this same distinction thus:
 
 ॥ **विशेषं च दर्शयति** ॥ १५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 15. Viśeṣaṁ cha darśayati (523)**
-
-And it (i.e., the scripture) shows the distinction.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1552,9 +1660,22 @@ And it (i.e., the scripture) shows the distinction.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text, 'He who meditates on name as Brahman, for him there is movement as he wishes as far as name extends,' &c. (Cḥ. Up. VII, 1 ff.), declares that those who meditate on the series of symbols beginning with name and ending with prāṇa attain to a result of limited nature and not depending on any particular path.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural passage which begins thus, "So far as it falls within the range of Name, there he has free movement" (Chhānd. Up. VII. 1. 5), shows that for those who worship the symbols which begin with name and end with the prāṇa there are certain particular fruits of a limited duration, which do not need (for their attainment) any (particular) path.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो नामोपासना करते हैं, वे मरने के बाद यथेच्छ विचरण करते हैं" इत्यादि श्रुति नाम से लेकर प्राण तक प्रतीकोपासना करने वालों की गति न होने पर परिमित फलविशेष का उल्लेख करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1579,16 +1700,6 @@ The text, 'He who meditates on name as Brahman, for him there is movement as he 
 अन्त-काल-शब्दस्य चरम-देहावसान-परत्वं स्मृति-प्रसिद्धम् ।  
 अतो ऽस्मिन्न् एव पक्षे स्वारस्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural passage which begins thus, "So far as it falls within the range of Name, there he has free movement" (Chhānd. Up. VII. 1. 5), shows that for those who worship the symbols which begin with name and end with the prāṇa there are certain particular fruits of a limited duration, which do not need (for their attainment) any (particular) path.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो नामोपासना करते हैं, वे मरने के बाद यथेच्छ विचरण करते हैं" इत्यादि श्रुति नाम से लेकर प्राण तक प्रतीकोपासना करने वालों की गति न होने पर परिमित फलविशेष का उल्लेख करती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1599,9 +1710,22 @@ The scriptural passage which begins thus, "So far as it falls within the range o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those therefore who meditate on the Intelligent either as mixed with the Non-intelligent or by itself, viewing it either under the aspect of Brahman or as separated from Brahman, are not led on by the conducting deities. On the other hand, it remains a settled conclusion that the deities speed on their way those who meditate on the highest Brahman and on the soul as separated from Prakr̥ti and having Brahman for its true Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+They (i.e., the escorting gods) do not convey those who worship intelligent things (or selves) as associated with the non-intelligent things or by themselves, either with the view that they are the Brahman or without that (view). But the group of escorters leads them who worship the Supreme Brahman and those who worship the individual self as released from the prakṛiti and as having the Brahman for its Self: this is the established conclusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे यह निश्चित होता है कि जो लोग अचिद् वस्तु या अचिन्मिश्रित वस्तु में ब्रह्म दृष्टि से उपासना करते हैं उनको अर्चिरादिगण नहीं ले जाते, अपितु ब्रह्मोपासकों और प्रकृतिवियुक्त में ब्रह्मात्मकभाव के उपासकों को ही ले जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1755,16 +1879,6 @@ Those therefore who meditate on the Intelligent either as mixed with the Non-int
 ततो ऽपि **"परं ज्योतिर् उपसम्पद्य"** इति वाक्योदाहरणं सफलम्,  
 अस्य वाक्यस्य साक्षान् मोक्ष-परत्व-सम्प्रतिपत्त्या क्रम-मुक्ति-विषयत्वेन निर्वाहस्यानुपपन्नत्वाद् अत्र च शरीराद् उत्थान-श्रवणेनार्चिर्-आदि-गत-विषयत्वस्य दुरपह्नवत्वाच् च ॥ १५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-They (i.e., the escorting gods) do not convey those who worship intelligent things (or selves) as associated with the non-intelligent things or by themselves, either with the view that they are the Brahman or without that (view). But the group of escorters leads them who worship the Supreme Brahman and those who worship the individual self as released from the prakṛiti and as having the Brahman for its Self: this is the established conclusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे यह निश्चित होता है कि जो लोग अचिद् वस्तु या अचिन्मिश्रित वस्तु में ब्रह्म दृष्टि से उपासना करते हैं उनको अर्चिरादिगण नहीं ले जाते, अपितु ब्रह्मोपासकों और प्रकृतिवियुक्त में ब्रह्मात्मकभाव के उपासकों को ही ले जाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1774,9 +1888,12 @@ They (i.e., the escorting gods) do not convey those who worship intelligent thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the effected.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1802,6 +1919,14 @@ Here terminates the adhikaraṇa of 'the effected.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तृतीय पाद समाप्त
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **इति भगवद्रामानुजिवरिचते शारीरकमीमांसाभाष्ये चतुर्थस्याध्यायस्यतृतीयःपादः॥३॥**
@@ -1822,10 +1947,5 @@ Here terminates the adhikaraṇa of 'the effected.'
 ॥ इति श्री-हरित-कुल-तिलक-वाग्विजयि-सूनुना श्री-रङ्गराज-दिव्याज्ञा-लब्ध-वेद-व्यासापर-नामधेयेन  
 श्रीमद्-वरदाचार्य-पाद-सेवा-समधिगत-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन  
 श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रकाशिकायां चतुर्थस्याध्यायस्य तृतीयः पादः ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तृतीय पाद समाप्त
 </details>
 </details>

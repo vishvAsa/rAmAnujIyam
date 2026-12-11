@@ -38,9 +38,19 @@ title = "२७ अर्थान्तरत्वादिव्यपदे�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 42\. The ether, on account of the designation of something different, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 42. Ākāśo'rthāntaratvādivyapadeśāt (107)**
+
+What is denoted by the word Ākāśa (is the Brahman), because it is taught (in the context) that it is, among other things, a different thing (from the individual self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -60,13 +70,6 @@ title = "२७ अर्थान्तरत्वादिव्यपदे�
 तद्-अनन्तर-भूतस्य,  
 "आकाशो वै नाम" इत्यादि-प्रकरणस्य जीव-परत्वम् आशङ्क्य परिह्रियत इति सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 42. Ākāśo'rthāntaratvādivyapadeśāt (107)**
-
-What is denoted by the word Ākāśa (is the Brahman), because it is taught (in the context) that it is, among other things, a different thing (from the individual self).
-</details>
 </details>
 
 ## विषयवाक्यप्रदर्शनम्
@@ -83,17 +86,14 @@ What is denoted by the word Ākāśa (is the Brahman), because it is taught (in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Cḥāndogya. 'The ether is the evolver of forms and names. That within which these forms and names are (or "that which is within – or without – these forms and names") is Brahman, the Immortal, the Self' (VIII, 14).
 </details>
 
-<details><summary>मूलम्</summary>
-
-छान्दोग्ये श्रूयते आकाशो ह वै नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा (छां.८.१४.१) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the Chhāndogya Upaniṣad, it is declared to the following effect: "Indeed, the Ākāśa is a differentiator (or creator) of name and form, and what is between these (viz., name and form). That is the Brahman, That is immortality, That is the Self." (Chhānd. Up. VIII. 14. 1).
 </details>
@@ -101,6 +101,12 @@ In the Chhāndogya Upaniṣad, it is declared to the following effect: "Indeed, 
 <details><summary>ललित-कृष्णः</summary>
 
 छान्दोग्योपनिषद् का वाक्य है — "आकाश ही नाम और रूप का निर्वाहक है, ये नामरूप जिसके अन्तर्यामी हैं, वही ब्रह्म, वही अमृत, वही आत्मा है" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+छान्दोग्ये श्रूयते आकाशो ह वै नामरूपयोर्निर्वहिता ते यदन्तरा तद्ब्रह्म तदमृतं स आत्मा (छां.८.१४.१) इति ।
 </details>
 </details>
 
@@ -114,9 +120,24 @@ In the Chhāndogya Upaniṣad, it is declared to the following effect: "Indeed, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt here arises whether the being here called ether be the released individual soul, or the highest Self.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether he who is pointed out by the word, ākāśa, is the released individual self, or whether He is the Supreme Self. (Note 602)
+
+> **Note 602:** According to Śaṅkara, the doubt here is whether the ākāśa referred to in the context refers to the Brahman or to elemental ether. Rāmānuja seems to feel that such a doubt has been settled once for all in the Ākāśādhikaraṇa (I. 1. 23). Now the pūrvapakṣa is that the released self can be held to be the differentiator of name and form, because in the state of bondage he was the instrument of the Brahman in this differentiation. Or nirvahitrī may merely mean one who bears, i.e., is the vehicle of name and form. His omniscience links him with undiminished light.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि आकाश शब्द निर्दिष्ट मुक्तात्मा है या परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -186,18 +207,6 @@ A doubt here arises whether the being here called ether be the released individu
 मुक्तात्मनः पूर्व-प्रकृतत्वे ऽप्य् अस्मिन् वाक्ये मुक्तात्मनो ऽवगत्य्-अनुपपत्तेर्  
 आकाश-शब्द-निर्दिष्टः परमात्मेति राद्धान्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether he who is pointed out by the word, ākāśa, is the released individual self, or whether He is the Supreme Self. (Note 602)
-
-> **Note 602:** According to Śaṅkara, the doubt here is whether the ākāśa referred to in the context refers to the Brahman or to elemental ether. Rāmānuja seems to feel that such a doubt has been settled once for all in the Ākāśādhikaraṇa (I. 1. 23). Now the pūrvapakṣa is that the released self can be held to be the differentiator of name and form, because in the state of bondage he was the instrument of the Brahman in this differentiation. Or nirvahitrī may merely mean one who bears, i.e., is the vehicle of name and form. His omniscience links him with undiminished light.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि आकाश शब्द निर्दिष्ट मुक्तात्मा है या परमात्मा?
-</details>
 </details>
 
 ## पूर्वपक्षः
@@ -222,17 +231,14 @@ Here the doubt arises whether he who is pointed out by the word, ākāśa, is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin adopts the former view.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मुक्तात्मेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What then is the conclusion? That it is a released individual self.
 </details>
@@ -240,6 +246,12 @@ What then is the conclusion? That it is a released individual self.
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि मुक्तात्मा
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुक्तात्मेति।
 </details>
 </details>
 
@@ -255,18 +267,14 @@ What then is the conclusion? That it is a released individual self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, the released soul is introduced as subject-matter in an immediately preceding clause,'Shaking off all as a horse shakes his hair, and as the moon frees himself from the mouth of Rāhu; having shaken off the body I obtain, satisfied, the uncreated world of Brahman'
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुत**😕** अश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य।  
-धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसम्भवामि ॥ (छां.८.१३.१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Because it is a released individual self that is dealt with in the immediately connected context in the passage: "Shaking off sin, just as a horse shakes off (dead) hair, and being freed like the moon from the mouth of Rāhu (i.e., from an eclipse), I shake off the body, and then I, the well-blessed individual self, attain the eternal world of the Brahman" (Chhānd. Up. VIII. 13. 1); (Note 603)
 
@@ -279,6 +287,13 @@ Why? Because it is a released individual self that is dealt with in the immediat
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुत**😕** अश्व इव रोमाणि विधूय पापं चन्द्र इव राहोर्मुखात्प्रमुच्य।  
+धूत्वा शरीरमकृतं कृतात्मा ब्रह्मलोकमभिसम्भवामि ॥ (छां.८.१३.१)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति मुक्तस्यानन्तर-प्रकृतत्वात्,  
@@ -288,9 +303,22 @@ Why? Because it is a released individual self that is dealt with in the immediat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the clause 'That which is without forms and names' clearly designates the released soul freed from name and form. And 'the evolver of names and forms' is again that same soul characterised with a view to its previous condition;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and because also the expression, "what is between these (viz., name and form)," refers to that individual self who is freed from name and form; in the statement, "The ākāśa is the differentiator of name and form"—it is that same (released individual self) that is intended to be denoted in its former condition (of bondage).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह नाम और रूप से मुक्त उसके अन्तर्गत हैं" इस वाक्य में नाम रूप से मुक्त उसका वर्णन प्रतीत होता है, "वह नाम रूप का निर्वाहक है" इस वाक्य में भी, इसी की सृष्टि की पूर्व स्थिति का वर्णन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -308,16 +336,6 @@ Moreover, the clause 'That which is without forms and names' clearly designates 
 मुक्तस्य नाम-रूप-निर्वोढृत्वं कथम् इत्य् अत्राह – **नाम-रूपे**ति ।  
 "नाम-रूपयोर् निर्वहिता" इति श्रुत्य्-अनुवादः; न त्व् अर्थानुवादः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because also the expression, "what is between these (viz., name and form)," refers to that individual self who is freed from name and form; in the statement, "The ākāśa is the differentiator of name and form"—it is that same (released individual self) that is intended to be denoted in its former condition (of bondage).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह नाम और रूप से मुक्त उसके अन्तर्गत हैं" इस वाक्य में नाम रूप से मुक्त उसका वर्णन प्रतीत होता है, "वह नाम रूप का निर्वाहक है" इस वाक्य में भी, इसी की सृष्टि की पूर्व स्थिति का वर्णन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -327,9 +345,22 @@ and because also the expression, "what is between these (viz., name and form)," 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the individual soul in its non-released state supported the shapes of gods, and so on, and their names.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is he that formerly had the forms of gods, etc., as well as their names.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसने ही पहिले देवादि रूपों में बहुत से नाम धारण किये,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -346,16 +377,6 @@ for the individual soul in its non-released state supported the shapes of gods, 
 उपसर्गाणां नानार्थत्व-सम्भवात्  
 नितरां वोढृत्वं निर्वोढृ-शब्दार्थः स्याद् इति पूर्व-पक्षिणो ऽभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is he that formerly had the forms of gods, etc., as well as their names.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसने ही पहिले देवादि रूपों में बहुत से नाम धारण किये,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -366,9 +387,22 @@ Indeed, it is he that formerly had the forms of gods, etc., as well as their nam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With a view, finally, to its present state in which it is free from name and form, the last clause declares 'that is Brahman, the Immortal'.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The present (free) condition of that same (individual self), as freed from name and form, is itself mentioned in the statement—"That is the Brahman, that is immortality".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वही ब्रह्म, वही अमृत है" इस वाक्य में भी उसी की नाम रूप रहित अवस्था का वर्णन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -381,16 +415,6 @@ With a view, finally, to its present state in which it is free from name and for
 तर्हि कथम् अमृतत्वादिकम् इत्य् अत्राह – **तस्यैवे**ति ।  
 **साम्प्रतिकी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The present (free) condition of that same (individual self), as freed from name and form, is itself mentioned in the statement—"That is the Brahman, that is immortality".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वही ब्रह्म, वही अमृत है" इस वाक्य में भी उसी की नाम रूप रहित अवस्था का वर्णन है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -400,17 +424,14 @@ The present (free) condition of that same (individual self), as freed from name 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'ether' may very well be applied to the released soul which is characterised by the possession of non-limited splendour.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशशब्दश्च तस्मिन्नप्यसङ्कुचितप्रकाशयोगात् उपपद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the word ākāśa may be appropriately applied even to that (released individual self), inasmuch as he is associated with undiminished light.
 </details>
@@ -418,6 +439,12 @@ And the word ākāśa may be appropriately applied even to that (released indivi
 <details><summary>ललित-कृष्णः</summary>
 
 अव्याहत प्रकाश से संबद्ध होने से, उसे ही आकाश कहा गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकाशशब्दश्च तस्मिन्नप्यसङ्कुचितप्रकाशयोगात् उपपद्यते।
 </details>
 </details>
 
@@ -431,17 +458,14 @@ And the word ākāśa may be appropriately applied even to that (released indivi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, as the text under discussion is supplementary to the section dealing with the small ether within the heart (VIII, 1, 1 ff.), we understand that that small ether is referred to here also;
 </details>
 
-<details><summary>मूलम्</summary>
-
-ननु दहरवाक्यशेषत्वादस्य स एव दहराकाशोऽयमिति प्रतीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may, however, be said that this (passage), being complementary to the passage relating to the daharākāśa (Chhānd. Up. VIII. 1 to 6), that same daharākāśa is made out to be this (Ākāśa here),
 </details>
@@ -452,6 +476,12 @@ It may, however, be said that this (passage), being complementary to the passage
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ननु दहरवाक्यशेषत्वादस्य स एव दहराकाशोऽयमिति प्रतीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्य च परमात्मत्वं निर्णीतम् ।
@@ -459,17 +489,14 @@ It may, however, be said that this (passage), being complementary to the passage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it has been proved above that that small ether is Brahman!--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्य च परमात्मत्वं निर्णीतम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and that it (viz., the daharākāśa) has been already determined to be the Supreme Self.
 </details>
@@ -480,6 +507,12 @@ and that it (viz., the daharākāśa) has been already determined to be the Supr
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तस्य च परमात्मत्वं निर्णीतम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मैवं, प्रजापति-वाक्य-व्यवधानात्।
@@ -487,17 +520,14 @@ and that it (viz., the daharākāśa) has been already determined to be the Supr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply. The text under discussion is separated from the section treating of the small ether within the heart, by the teaching of Prajāpati.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मैवं, प्रजापतिवाक्यव्यवधानात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is replied that it is not right to say so, because the passage attributed to Prajāpati (Chhānd. Up. VIII. 6 to 12) intervenes (between the passage under discussion and that relating to the daharākāśa).
 </details>
@@ -505,6 +535,12 @@ It is replied that it is not right to say so, because the passage attributed to 
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि शंका नहीं की जा सकती, क्योंकि दहर प्रकरण और इस प्रकरण के मध्य में प्रजापति वाक्य का व्यवधान है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मैवं, प्रजापतिवाक्यव्यवधानात्।
 </details>
 </details>
 
@@ -516,17 +552,14 @@ It is replied that it is not right to say so, because the passage attributed to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that teaching is concerned with the characteristics of the individual soul in its different conditions up to Release;
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रजापतिवाक्ये च प्रत्यगात्मनो मुक्त्यवस्थान्तं रूपमभिहितम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And in the passage attributed to Prajāpati what is declared is the individual self's condition ending in his state of final release,
 </details>
@@ -537,6 +570,12 @@ And in the passage attributed to Prajāpati what is declared is the individual s
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्रजापतिवाक्ये च प्रत्यगात्मनो मुक्त्यवस्थान्तं रूपमभिहितम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनन्तरं च "विधूय पापम्" (छां.८.१३.१) इति स एव मुक्तावस्थः प्रस्तुतः।
@@ -544,17 +583,14 @@ And in the passage attributed to Prajāpati what is declared is the individual s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and moreover the earlier part of the section under discussion speaks of the being which shakes off evil, and this undoubtedly is the released individual soul introduced in the teaching of Prajāpati.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनन्तरं च विधूय पापम् (छां.८.१३.१) इति स एव मुक्तावस्थः प्रस्तुतः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and immediately thereafter, that very individual self in his state of final release is dealt with in the passage—"Shaking off sin, etc." (Chhānd. Up. VIII. 13. 1).
 </details>
@@ -565,6 +601,12 @@ and immediately thereafter, that very individual self in his state of final rele
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अनन्तरं च विधूय पापम् (छां.८.१३.१) इति स एव मुक्तावस्थः प्रस्तुतः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽत्राकाशो मुक्तात्मा॥
@@ -572,17 +614,14 @@ and immediately thereafter, that very individual self in his state of final rele
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this shows that the ether in our passage denotes the released individual soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽत्राकाशो मुक्तात्मा॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the ākāśa here denotes the released individual self.
 </details>
@@ -590,6 +629,12 @@ Therefore, the ākāśa here denotes the released individual self.
 <details><summary>ललित-कृष्णः</summary>
 
 इससे सिद्ध होता है कि मुक्तात्मा ही आकाश है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽत्राकाशो मुक्तात्मा॥
 </details>
 </details>
 
@@ -603,17 +648,14 @@ Therefore, the ākāśa here denotes the released individual self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is set aside by the Sūtra.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्ते उच्यते – आकाशोऽर्थान्तरत्वादिव्यपदेशात् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it is so arrived at, it is stated in reply—"What is denoted by the word, Ākāśa (is the Brahman), because it is taught (in the context) that it is, among other things, a different thing (from the individual self)". (Ved. Sūt. I. 3. 42).
 </details>
@@ -624,6 +666,12 @@ If it is so arrived at, it is stated in reply—"What is denoted by the word, Ā
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्ते उच्यते – आकाशोऽर्थान्तरत्वादिव्यपदेशात् – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकाशः परं ब्रह्म;
@@ -631,17 +679,14 @@ If it is so arrived at, it is stated in reply—"What is denoted by the word, Ā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The ether in our passage is the highest Brahman,
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशः परं ब्रह्म;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What is denoted by the word, Ākāśa, is the Supreme Brahman.
 </details>
@@ -652,6 +697,12 @@ What is denoted by the word, Ākāśa, is the Supreme Brahman.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आकाशः परं ब्रह्म;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः? अर्थान्तरत्वादि-व्यपदेशात्।
@@ -659,12 +710,9 @@ What is denoted by the word, Ākāśa, is the Supreme Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कुतः अर्थान्तरत्वादिव्यपदेशात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? "Because it is taught (in the context) that it is, among other things, a different thing from the individual self".
 </details>
@@ -672,6 +720,12 @@ Why? "Because it is taught (in the context) that it is, among other things, a di
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि उपनिषदों में इसी अर्थ में आकाश शब्द का प्रयोग किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः अर्थान्तरत्वादिव्यपदेशात्।
 </details>
 </details>
 
@@ -684,9 +738,22 @@ Why? "Because it is taught (in the context) that it is, among other things, a di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because the clause 'Ether is the evolver of forms and names' designates something other than the individual soul. The ether which evolves names and forms cannot be the individual soul either in the state of bondage or that of release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely, it is taught in the passage—"Indeed, the Ākāśa is the differentiator of name and form" (Chhānd. Up. VIII. 14. 1)—that it (viz., the Ākāśa) is a different thing (from the individual self). To possess the capability to differentiate names and forms shows that the Ākāśa is a different thing from the individual self, which exists in both the conditions of bondage and final release.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — "आकाश नाम रूप का निर्वाहक है" इत्यादि में जिस निर्वाहिका शक्ति की चर्चा की गई है, वही बद्धमुक्त उभय अवस्था वाले जीवात्मा से पार्थक्य बतलाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -708,16 +775,6 @@ because the clause 'Ether is the evolver of forms and names' designates somethin
 अवयव-शक्त्या निर्वोढृ-शब्दस्य वहन-मात्र-परत्वाद् अपि  
 "रूढिर् योगम् अपहरति" इति न्यायात् कर्तृ-परत्वं युक्तम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely, it is taught in the passage—"Indeed, the Ākāśa is the differentiator of name and form" (Chhānd. Up. VIII. 14. 1)—that it (viz., the Ākāśa) is a different thing (from the individual self). To possess the capability to differentiate names and forms shows that the Ākāśa is a different thing from the individual self, which exists in both the conditions of bondage and final release.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — "आकाश नाम रूप का निर्वाहक है" इत्यादि में जिस निर्वाहिका शक्ति की चर्चा की गई है, वही बद्धमुक्त उभय अवस्था वाले जीवात्मा से पार्थक्य बतलाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -728,17 +785,14 @@ Surely, it is taught in the passage—"Indeed, the Ākāśa is the differentiato
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the state of bondage the soul is under the influence of karman, itself participates in name and form, and hence cannot bring about names and forms.
 </details>
 
-<details><summary>मूलम्</summary>
-
-बद्धावस्थः स्वयं कर्मवशान्नामरूपे भजमानो न नामरूपे निर्वोढुं शक्नुयात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the condition of bondage, he (viz., the individual self) is himself subject to the influence of karma, and hence assumes names and forms. He cannot, therefore, differentiate names and forms.
 </details>
@@ -746,6 +800,12 @@ In the condition of bondage, he (viz., the individual self) is himself subject t
 <details><summary>ललित-कृष्णः</summary>
 
 बद्ध अवस्था वाला जीव, कर्मों के वश होकर स्वयं ही नाम और रूप का अनुसरण करता है इसलिए वह तो निर्वाहक हो नहीं सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+बद्धावस्थः स्वयं कर्मवशान्नामरूपे भजमानो न नामरूपे निर्वोढुं शक्नुयात्;
 </details>
 </details>
 
@@ -757,17 +817,14 @@ In the condition of bondage, he (viz., the individual self) is himself subject t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in its released state it is expressly said not to take part in the world-business (Ve. Sū. IV, 4, 17), and therefore is all the less qualified to evolve names and forms.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मुक्तावस्थस्य जगद्व्यापारासम्भवात् न नितरां नामरूपनिर्वोढृत्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the condition of final release, he (i.e., the individual self) cannot at all possess the capability to differentiate names and forms, inasmuch as it is impossible for him to have any activity relating to the (creation etc. of the) world. (Note 604)
 
@@ -777,6 +834,12 @@ In the condition of final release, he (i.e., the individual self) cannot at all 
 <details><summary>ललित-कृष्णः</summary>
 
 मुक्त अवस्था वाले जीव में जागतिक व्यवहार होता नहीं, इसलिए वह भी नाम रूप का निर्वाहक नहीं हो सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुक्तावस्थस्य जगद्व्यापारासम्भवात् न नितरां नामरूपनिर्वोढृत्वम्;
 </details>
 </details>
 
@@ -791,17 +854,14 @@ In the condition of final release, he (i.e., the individual self) cannot at all 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Lord, on the other hand, who is the ruling principle in the construction of the Universe is expressly declared by scripture to be the evolver of names and forms; cp. 'Entering into them with this living Self, let me evolve names and forms' (Cḥ. Up. VI, 3, 2);
 </details>
 
-<details><summary>मूलम्</summary>
-
-ईश्वरस्य तु सकलजगन्निर्माणधुरन्धरस्य नामरूपयोर्निर्वोढृत्वं श्रुत्यैव प्रतिपन्नम् अनेन जीवेनाऽत्मना अनुप्रविश्य नामरूपे व्याकरवाणि (छा.६.३.२), यस्सर्वज्ञस्सर्वविद्यस्य ज्ञानमयं तपः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 On the contrary, it is learnt from the scripture itself that the characteristic of differentiating names and forms belongs to the Lord, who is the mighty agent in the creation of all the worlds, as from the following, among other passages: "Entering in along with this individual self, which (also) is the same as Myself, I evolve the differentiations of name and form" (Chhānd. Up. VI. 3. 2);
 </details>
@@ -809,6 +869,12 @@ On the contrary, it is learnt from the scripture itself that the characteristic 
 <details><summary>ललित-कृष्णः</summary>
 
 सारे विश्व के निर्माण में पटु ईश्वर की नामरूप निर्वाहकता शास्त्र प्रसिद्ध है — जैसे कि — "इस जीव में प्रवेश कर नामरूप का व्यवहार करूँगा",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरस्य तु सकलजगन्निर्माणधुरन्धरस्य नामरूपयोर्निर्वोढृत्वं श्रुत्यैव प्रतिपन्नम् अनेन जीवेनाऽत्मना अनुप्रविश्य नामरूपे व्याकरवाणि (छा.६.३.२), यस्सर्वज्ञस्सर्वविद्यस्य ज्ञानमयं तपः।
 </details>
 </details>
 
@@ -822,17 +888,14 @@ On the contrary, it is learnt from the scripture itself that the characteristic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Who is all-knowing, whose brooding consists of knowledge, from him is born this Brahman, name, form, and matter' (Mu. Up. I, 1, 9), &c.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्मादेतद्ब्रह्म नामरूपमन्नं च जायते (मु.१.१.९), सर्वाणि रूपाणि विचित्य धीरो नामानि कृत्वाऽभिवदन्यदास्ते इत्यादिषु।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He who understands all and who knows all and whose tapas consists of knowledge—from Him proceeds the undifferentiated creation as also the world of matter and soul characterised by the differentiations of name and form" (Muṇḍ. Up. I. 1. 9): "The omniscient Lord, who creates all beings, gives them names, and calling them (by these names) ever continues to be." (Taitt. Ār. III. 12. 7).
 </details>
@@ -840,6 +903,12 @@ On the contrary, it is learnt from the scripture itself that the characteristic 
 <details><summary>ललित-कृष्णः</summary>
 
 "सर्वज्ञ, सर्वविद्, ज्ञानमय तप वाले उस परमेश्वर से ही यह विराट् जगत् और नाम रूप तथा अन्न की उत्पत्ति हुई" — "धीर परमेश्वर, समस्त रूप का विस्तार कर उनका नामकरण करके, उन्हीं नामों को व्यवहृत करते हुए स्थित हैं"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मादेतद्ब्रह्म नामरूपमन्नं च जायते (मु.१.१.९), सर्वाणि रूपाणि विचित्य धीरो नामानि कृत्वाऽभिवदन्यदास्ते इत्यादिषु।
 </details>
 </details>
 
@@ -851,17 +920,14 @@ On the contrary, it is learnt from the scripture itself that the characteristic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the ether which brings about names and forms is something different from the soul for which name and form are brought about; it is in fact the highest Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो निर्वाह्यनामरूपात्प्रत्यगात्मनो नामरूपयोः निर्वोढाऽयमाकाशोऽर्थान्तरभूतः परमेव ब्रह्म।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, this differentiator of names and forms is none other than the Highest Brahman, who is a different entity from the individual self whose names and forms have to be differentiated.
 </details>
@@ -869,6 +935,12 @@ Therefore, this differentiator of names and forms is none other than the Highest
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि से सिद्ध होता है कि — नाम रूप का निर्वाहक आकाश, अपने कार्यभूत नामरूप संपन्न जीवात्मा से भिन्न, परब्रह्म ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो निर्वाह्यनामरूपात्प्रत्यगात्मनो नामरूपयोः निर्वोढाऽयमाकाशोऽर्थान्तरभूतः परमेव ब्रह्म।
 </details>
 </details>
 
@@ -883,9 +955,24 @@ Therefore, this differentiator of names and forms is none other than the Highest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the next clause of the text confirms, 'That which is within those forms and names'; the purport of which is: because that ether is within names and forms, not being touched by them but being something apart, therefore it is the evolver of them; this also following from his being free from evil and endowed with the power of realising his purposes. The 'and so on' in the Sūtra refers to the Brahma-hood, Self-hood, and immortality mentioned in the text ('That is the Brahman, the Immortal, the Self'). For Brahma-hood, i.e. greatness, and so on, in their unconditioned sense, belong to the highest Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The expression—"what is between these (names and forms)" (Chhānd. Up. VIII. 14. 1) (Note 605)—explains this same thing. For whatever reason this ākāśa is between names and forms, that is, is untouched by them and constitutes a distinct entity, for that same reason, it (viz., the Ākāśa or the Brahman) is the differentiator, that is to say, He differentiates (them) through His possession of the qualities of being free from sin, and of willing the truth. Here the expression, other things, includes in its import the character of being the Brahman, the character of being the Self, and the character of being immortal. Unconditioned greatness and other such (qualities) appropriately belong only to the Supreme Self.
+
+> **Note 605:** Here te yadantara of the Upaniṣad has been construed as yat te antarā in the translation. Yat of course refers to Ākāśa and yasmāt kāraṇāt is implied. This is also Raṅgarāmānuja's rendering. The Śrībhāṣya text suggests an alternative interpretation, yasmāt (kāraṇāt) (saḥ ākāśaḥ) te antarā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी का प्रतिपादन "ते यदन्तरा" इत्यादि वाक्य में किया गया है, उनमें बतलाया गया है कि यह आकाश, नामरूप से अस्पृष्ट पृथक् पदार्थ है, इसीलिए वह नामरूप का निर्वाहक है, अर्थात् वह निष्पापता और सत्यसंकल्पता को चरितार्थ करने के लिए, नामरूप का निर्वाह करता है। सूत्र में प्रयुक्त आदि शब्द का तात्पर्य है — ब्रह्मत्व, आत्मत्व और अमृतत्त्व। अहैतुक महानता आदि गुण परमात्मा में ही संभव हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -914,18 +1001,6 @@ This the next clause of the text confirms, 'That which is within those forms and
 **बृहत्त्वादय** इति ।  
 धर्मा इति शेषः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The expression—"what is between these (names and forms)" (Chhānd. Up. VIII. 14. 1) (Note 605)—explains this same thing. For whatever reason this ākāśa is between names and forms, that is, is untouched by them and constitutes a distinct entity, for that same reason, it (viz., the Ākāśa or the Brahman) is the differentiator, that is to say, He differentiates (them) through His possession of the qualities of being free from sin, and of willing the truth. Here the expression, other things, includes in its import the character of being the Brahman, the character of being the Self, and the character of being immortal. Unconditioned greatness and other such (qualities) appropriately belong only to the Supreme Self.
-
-> **Note 605:** Here te yadantara of the Upaniṣad has been construed as yat te antarā in the translation. Yat of course refers to Ākāśa and yasmāt kāraṇāt is implied. This is also Raṅgarāmānuja's rendering. The Śrībhāṣya text suggests an alternative interpretation, yasmāt (kāraṇāt) (saḥ ākāśaḥ) te antarā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी का प्रतिपादन "ते यदन्तरा" इत्यादि वाक्य में किया गया है, उनमें बतलाया गया है कि यह आकाश, नामरूप से अस्पृष्ट पृथक् पदार्थ है, इसीलिए वह नामरूप का निर्वाहक है, अर्थात् वह निष्पापता और सत्यसंकल्पता को चरितार्थ करने के लिए, नामरूप का निर्वाह करता है। सूत्र में प्रयुक्त आदि शब्द का तात्पर्य है — ब्रह्मत्व, आत्मत्व और अमृतत्त्व। अहैतुक महानता आदि गुण परमात्मा में ही संभव हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -935,17 +1010,14 @@ The expression—"what is between these (names and forms)" (Chhānd. Up. VIII. 1
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is thus clear that the ether is the highest Brahman.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेनात्राकाशः परमेव ब्रह्म ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore the Ākāśa here is undoubtedly the Supreme Self.
 </details>
@@ -953,6 +1025,12 @@ Therefore the Ākāśa here is undoubtedly the Supreme Self.
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए इस प्रकरण का उपदिष्ट आकाश तत्त्व, परब्रह्म का ही रूप है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेनात्राकाशः परमेव ब्रह्म ।
 </details>
 </details>
 
@@ -969,9 +1047,22 @@ Therefore the Ākāśa here is undoubtedly the Supreme Self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is the Pūrvapakshin right in maintaining that a clause immediately preceding ('shaking off all evil') introduces the individual soul as the general topic of the section. For what the part of the text immediately preceding the passage under discussion does introduce as general topic, is the highest Brahman, as shown by the clause 'I obtain the Brahma-world.' Brahman is, it is true, represented there as the object to be obtained by the released soul; but as the released soul cannot be the cvolver of names and forms, &c., we must conclude that it is Brahman (and not the released soul), which constitutes the topic of the whole section.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that in the passage "Shaking off this body, etc."—(Chhānd. Up. VIII. 13. 1) the released individual self is dealt with in the immediately connected context—that is not right; because in the statement—"I attain the world of the Brahman" (Chhānd. Up. VIII. 13. 1)—the Highest Brahman Himself is dealt with in the immediately connected context. Although the Highest Brahman is pointed out here to be the object of attainment to the released individual self, who is the attainer (thereof), nevertheless, as the attainer, who is the released individual self, cannot possess the quality of being the differentiator of name and form, the Highest Brahman Himself who is the object of attainment (to him) has here to be understood (to constitute the subject of discussion).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"धूत्वा शरीरम्" यह परवर्ती वाक्य, मुक्त अवस्था वाले जीवात्मा के लिए कहा गया है, यह कथन भी असंगत है, "ब्रह्मलोक को प्राप्त होऊँगा" यह वाक्य, उपर्युक्त वाक्य के ठीक बाद का है जो कि परमात्मा के लिए कहा गया है। यद्यपि ब्रह्मभाव लब्ध मुक्तपुरुष का प्राप्य रूप परब्रह्म ही कहा गया है, तथापि उस ब्रह्मभाव लब्ध मुक्त पुरुष में जब नाम रूप निर्वाहकत्व है नहीं, तो अभिसंभाव्य परमात्मा को ही निर्वाहक मानना पड़ेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -987,16 +1078,6 @@ Nor is the Pūrvapakshin right in maintaining that a clause immediately precedin
 प्रथमा-निर्दिष्टस्याभिसम्भवितुः प्राधान्येन प्राकरणिकत्व-स्वारस्ये ऽपि  
 लिङ्ग-बलात् प्राकरणिकत्व-स्वारस्य-भङ्गो युक्त इत्य् अभिप्रायेणाह – **यद्य् अपी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that in the passage "Shaking off this body, etc."—(Chhānd. Up. VIII. 13. 1) the released individual self is dealt with in the immediately connected context—that is not right; because in the statement—"I attain the world of the Brahman" (Chhānd. Up. VIII. 13. 1)—the Highest Brahman Himself is dealt with in the immediately connected context. Although the Highest Brahman is pointed out here to be the object of attainment to the released individual self, who is the attainer (thereof), nevertheless, as the attainer, who is the released individual self, cannot possess the quality of being the differentiator of name and form, the Highest Brahman Himself who is the object of attainment (to him) has here to be understood (to constitute the subject of discussion).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"धूत्वा शरीरम्" यह परवर्ती वाक्य, मुक्त अवस्था वाले जीवात्मा के लिए कहा गया है, यह कथन भी असंगत है, "ब्रह्मलोक को प्राप्त होऊँगा" यह वाक्य, उपर्युक्त वाक्य के ठीक बाद का है जो कि परमात्मा के लिए कहा गया है। यद्यपि ब्रह्मभाव लब्ध मुक्तपुरुष का प्राप्य रूप परब्रह्म ही कहा गया है, तथापि उस ब्रह्मभाव लब्ध मुक्त पुरुष में जब नाम रूप निर्वाहकत्व है नहीं, तो अभिसंभाव्य परमात्मा को ही निर्वाहक मानना पड़ेगा।
-</details>
 </details>
 
 ## प्रजापतिवाक्यस्य अव्यवधायकत्वम्
@@ -1010,9 +1091,22 @@ What has been stated above to the effect that in the passage "Shaking off this b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover (to take a wider view of the context of our passage) the term 'ether' prompts us to recognise here the small ether (mentioned in the first section of the eighth book) as the general topic of the book; and as the teaching of Prajāpati is meant to set forth (not the individual soul by itself but) the nature of the soul of the meditating devotee, it is proper to conclude that the text under discussion is meant finally to represent, as the object to be obtained, the small ether previously inculcated as object of meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the daharākāśa, which constitutes the subject under discussion, is here referred to in recognition under the designation of ākāśa: and also the passage attributed to Prajāpati relates to the description of the essential nature of the worshipper (of that daharākāśa): therefore, the daharākāśa itself which forms the object of worship is summed up as the object of attainment. To hold so is thus appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकरण में, आकाश शब्द से प्रस्तावित दहराकाश ही निर्दिष्ट है, मध्यवर्ती प्रजापति वाक्य का तात्पर्य उपासक के स्वरूप का कथन मात्र है, इस जगह उपास्य रूप से दहराकाश को ही प्राप्य बतलाकर उपसंहार किया गया है, यही मानना युक्ति संगत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1028,16 +1122,6 @@ Moreover (to take a wider view of the context of our passage) the term 'ether' p
 
 प्रजापति-वाक्यस्य व्यवधायकत्व-शङ्का-व्यावृत्त्य्-अर्थम् आह – **प्रजापति-वाक्यस्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the daharākāśa, which constitutes the subject under discussion, is here referred to in recognition under the designation of ākāśa: and also the passage attributed to Prajāpati relates to the description of the essential nature of the worshipper (of that daharākāśa): therefore, the daharākāśa itself which forms the object of worship is summed up as the object of attainment. To hold so is thus appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकरण में, आकाश शब्द से प्रस्तावित दहराकाश ही निर्दिष्ट है, मध्यवर्ती प्रजापति वाक्य का तात्पर्य उपासक के स्वरूप का कथन मात्र है, इस जगह उपास्य रूप से दहराकाश को ही प्राप्य बतलाकर उपसंहार किया गया है, यही मानना युक्ति संगत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1047,9 +1131,22 @@ Moreover, the daharākāśa, which constitutes the subject under discussion, is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In conclusion we remark that the term 'ether' is nowhere seen to denote the individual Self.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, the word ākāśa is hardly seen used anywhere to denote the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आकाश शब्द का, जीवात्मा के लिए कहीं भी प्रयोग दिखलाई नहीं देता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1061,16 +1158,6 @@ In conclusion we remark that the term 'ether' is nowhere seen to denote the indi
 
 हेत्व्-अन्तरम् अप्य् आह – **आकाश-शब्दश् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, the word ākāśa is hardly seen used anywhere to denote the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आकाश शब्द का, जीवात्मा के लिए कहीं भी प्रयोग दिखलाई नहीं देता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1080,17 +1167,14 @@ Again, the word ākāśa is hardly seen used anywhere to denote the individual s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The ether that evolves names and forms, therefore, is the highest Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽत्राकाशः परं ब्रह्म॥ ४२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the ākāśa here (in the passage under discussion) is the Supreme Brahman.
 </details>
@@ -1098,6 +1182,12 @@ Therefore, the ākāśa here (in the passage under discussion) is the Supreme Br
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए निश्चित होता है कि उक्त प्रकरण में आकाश शब्द परब्रह्म का ही वाचक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽत्राकाशः परं ब्रह्म॥ ४२॥
 </details>
 </details>
 
@@ -1110,9 +1200,24 @@ Therefore, the ākāśa here (in the passage under discussion) is the Supreme Br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, there is no other Self different from the individual Self; for scripture teaches the unity of all Sclfs and denies duality.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said as follows:—(Note 606) There is no other self (or ātman) which constitutes a different entity from the individual self; because oneness is taught (in the Vedānta) between the Supreme Self and the individual self, and because also duality is denied (in respect of them).
+
+> **Note 606:** Śaṅkara begins a new adhikaraṇa here for Sūtras 43 and 44, the question at issue there being whether certain passages in Bṛih. Up. deal with the Self in the state of saṁsāra or with the Self beyond saṁsāra. Rāmānuja continues the same adhikaraṇa because, among other things, the word vyapadeśāt has to be taken over into Sūtra 43 from the previous one. The pūrvapakṣa for Rāmānuja here is Advaita, based on (i) Śruti texts declaring oneness between the Brahman and the individual self like "That thou art" (Chhānd. Up. VI. 8. 7), and (ii) texts denying duality like "There is nothing here that is many and varied" (Bṛih. Up. IV. 4. 19). Rāmānuja has argued at length against Advaita under I. 1. 1. Here the Sūtras themselves are regarded as refuting Advaita.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति वाक्यों के अद्वैत वर्णन और द्वैत के प्रतिषेध से ज्ञात होता है कि — जीवात्मा से पृथक् किसी अन्य का अस्तित्व नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1141,18 +1246,6 @@ But, an objection is raised, there is no other Self different from the individua
 
 **ऐक्योपदेशाद् द्वैत-प्रतिषेधाच् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said as follows:—(Note 606) There is no other self (or ātman) which constitutes a different entity from the individual self; because oneness is taught (in the Vedānta) between the Supreme Self and the individual self, and because also duality is denied (in respect of them).
-
-> **Note 606:** Śaṅkara begins a new adhikaraṇa here for Sūtras 43 and 44, the question at issue there being whether certain passages in Bṛih. Up. deal with the Self in the state of saṁsāra or with the Self beyond saṁsāra. Rāmānuja continues the same adhikaraṇa because, among other things, the word vyapadeśāt has to be taken over into Sūtra 43 from the previous one. The pūrvapakṣa for Rāmānuja here is Advaita, based on (i) Śruti texts declaring oneness between the Brahman and the individual self like "That thou art" (Chhānd. Up. VI. 8. 7), and (ii) texts denying duality like "There is nothing here that is many and varied" (Bṛih. Up. IV. 4. 19). Rāmānuja has argued at length against Advaita under I. 1. 1. Here the Sūtras themselves are regarded as refuting Advaita.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति वाक्यों के अद्वैत वर्णन और द्वैत के प्रतिषेध से ज्ञात होता है कि — जीवात्मा से पृथक् किसी अन्य का अस्तित्व नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1163,17 +1256,14 @@ Again, it may be said as follows:—(Note 606) There is no other self (or ātman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Terms such as 'the highest Self, 'the highest Brahman,' 'the highest Lord,' are merely designations of the individual soul in the state of Release.
 </details>
 
-<details><summary>मूलम्</summary>
-
-शुद्धावस्थ एव हि प्रत्यगात्मा परमात्मा परं ब्रह्म परमेश्वर इति च व्यपदिश्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The individual self himself in his pure condition (of final freedom) is known under the names of the Supreme Self, the Supreme Brahman and the Supreme Lord.
 </details>
@@ -1181,6 +1271,12 @@ The individual self himself in his pure condition (of final freedom) is known un
 <details><summary>ललित-कृष्णः</summary>
 
 शुद्ध अवस्था वाला जीवात्मा ही परमात्मा, परब्रह्म, परमेश्वर आदि नामों से उल्लेख्य है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+शुद्धावस्थ एव हि प्रत्यगात्मा परमात्मा परं ब्रह्म परमेश्वर इति च व्यपदिश्यते;
 </details>
 </details>
 
@@ -1192,9 +1288,22 @@ The individual self himself in his pure condition (of final freedom) is known un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Brahma-world to be attained, therefore, is nothing different from the attaining individual soul;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence what is (here) mentioned as the world who is the Brahman (or the brahmaloka), that is to be attained, is not a distinct thing from the attainer (thereof), who is the released individual self and forms the subject under discussion here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अभिसंभविता (ब्रह्मभाव प्राप्त) मुक्तात्मा से अभिसंभाव्य (प्राप्य) ब्रह्मलोक कोई भिन्न वस्तु नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1224,16 +1333,6 @@ The Brahma-world to be attained, therefore, is nothing different from the attain
 अत एव हि "नाम-रूपयोर् निर्वोढृत्वम्" इति स्व-ग्रन्थे निर्दिष्टम् ।  
 आपाततो ऽर्थान्तरत्वे प्रतीते ऽपि न तत् सिद्धान्ती-कर्तव्यम् इति शङ्का-ग्रन्थस्यार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence what is (here) mentioned as the world who is the Brahman (or the brahmaloka), that is to be attained, is not a distinct thing from the attainer (thereof), who is the released individual self and forms the subject under discussion here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अभिसंभविता (ब्रह्मभाव प्राप्त) मुक्तात्मा से अभिसंभाव्य (प्राप्य) ब्रह्मलोक कोई भिन्न वस्तु नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1243,17 +1342,14 @@ Hence what is (here) mentioned as the world who is the Brahman (or the brahmalok
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence the ether also that evolves names and forms can be that soul only.--To this objection the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो नामरूपयोर्निर्वहिता आकाशोऽपि स एव भवितुमर्हातीति अत उत्तरं पठति –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, that same (individual self) deserves to be the ākāśa as the differentiator of name and form. To this (objection), he (i.e., the Sūtrakāra) says in answer:
 </details>
@@ -1264,6 +1360,12 @@ Therefore, that same (individual self) deserves to be the ākāśa as the differ
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो नामरूपयोर्निर्वहिता आकाशोऽपि स एव भवितुमर्हातीति अत उत्तरं पठति –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १०८. सुषुप्त्य्-उत्क्रान्त्योर् भेदेन ॥ १–३–४३ ॥
@@ -1271,9 +1373,19 @@ Therefore, that same (individual self) deserves to be the ākāśa as the differ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 43\. On account of difference in deep sleep and departing.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 43. Suṣuptyutkrāntyorbhedena (108)**
+
+Because of the teaching of difference (between the individual self and the Supreme Self) in the states of deep sleep and death (the individual self is different from the Supreme Self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1290,13 +1402,6 @@ Therefore, that same (individual self) deserves to be the ākāśa as the differ
 
 सूत्रे **सुषुप्त्य्-उत्क्रान्त्योर्** इति सप्तमी ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 43. Suṣuptyutkrāntyorbhedena (108)**
-
-Because of the teaching of difference (between the individual self and the Supreme Self) in the states of deep sleep and death (the individual self is different from the Supreme Self).
-</details>
 </details>
 
 ## सूत्रार्थविवरणम्
@@ -1310,9 +1415,22 @@ Because of the teaching of difference (between the individual self and the Supre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have to supply 'on account of designation' from the preceding Sūtra. Because the text designates the highest Self as something different from the individual Self in the state of deep sleep as well as at the time of departure, the highest Self is thus different.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The phrase 'because of the teaching' (vyapadeśāt) has (here) to be supplied (from the previous Sūtra). Because the Supreme Self is taught to be a distinct entity from the individual self in the conditions of deep sleep and death, the Supreme Self certainly exists as a distinct entity from the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीवात्मा के लिए सुषुप्ति और उत्क्रान्ति इन दो अवस्थाओं का वर्णन मिलता है, जिससे जीवात्मा-परमात्मा का भेद स्पष्ट हो जाता है, इसलिए जीव से भिन्न परमात्मा नामक कोई तत्त्व है यह मानना होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1329,16 +1447,6 @@ We have to supply 'on account of designation' from the preceding Sūtra. Because
 अवान्तरार्थ-प्रतिज्ञात्वात् सूत्रे कण्ठोक्त्य्-अभावः ।  
 प्रधानार्थ-प्रतिज्ञानस्य हि प्रायेण कण्ठोक्तिर् उपलभ्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The phrase 'because of the teaching' (vyapadeśāt) has (here) to be supplied (from the previous Sūtra). Because the Supreme Self is taught to be a distinct entity from the individual self in the conditions of deep sleep and death, the Supreme Self certainly exists as a distinct entity from the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीवात्मा के लिए सुषुप्ति और उत्क्रान्ति इन दो अवस्थाओं का वर्णन मिलता है, जिससे जीवात्मा-परमात्मा का भेद स्पष्ट हो जाता है, इसलिए जीव से भिन्न परमात्मा नामक कोई तत्त्व है यह मानना होगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1351,9 +1459,22 @@ The phrase 'because of the teaching' (vyapadeśāt) has (here) to be supplied (f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the Vājasaneyaka, after having introduced the individual Self in the passage 'Who is that Self?--He who consisting of knowledge is among the prāṇas,' &c. (B_ri._ Up. IV, 3, 7), describes how, in the state of deep sleep, being not conscious of anything it is held embraced by the all-knowing highest Self, embraced by the intelligent Self it knows nothing that is without, nothing that is within' (IV, 3, 21).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, there is the teaching in the Bṛihadāraṇyaka Upaniṣad of the Vājasaneyins about the individual self, who forms the subject-matter of the context in the passage beginning with: "What is the self? He is that person who is (luminous) in the proximity of the prāṇas... and wholly consists of knowledge" (Bṛih. Up. IV. 3. 7). He is (taught to be) not aware of anything in the condition of deep sleep, and to be embraced by the omniscient Supreme Self, as stated in the passage: "When he is embraced by the omniscient Self, he does not know anything that is external, nor anything that is internal." (Bṛih. Up. IV. 3. 21)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि — वाजसनेय उपनिषद् में — "आत्मा कौन है? जो कि प्राणों के मध्य में विज्ञानमय नामवाला है" इत्यादि उपक्रम के बाद, सामान्य अज्ञ जीवात्मा का सुषुप्ति अवस्था में प्राज्ञ परमात्मा से मिलन बतलाया गया है जैसे कि — "प्राज्ञ परमात्मा से मिलकर बाह्याभ्यंतर ज्ञान से शून्य हो जाता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1366,16 +1487,6 @@ For the Vājasaneyaka, after having introduced the individual Self in the passag
 देहस्य प्राज्ञ-परिष्वक्तत्व-शङ्का-व्यावृत्त्य्-अर्थम् –  
 "विज्ञानमयः प्राणेष्व्" इति प्रकृतस्येत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, there is the teaching in the Bṛihadāraṇyaka Upaniṣad of the Vājasaneyins about the individual self, who forms the subject-matter of the context in the passage beginning with: "What is the self? He is that person who is (luminous) in the proximity of the prāṇas... and wholly consists of knowledge" (Bṛih. Up. IV. 3. 7). He is (taught to be) not aware of anything in the condition of deep sleep, and to be embraced by the omniscient Supreme Self, as stated in the passage: "When he is embraced by the omniscient Self, he does not know anything that is external, nor anything that is internal." (Bṛih. Up. IV. 3. 21)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि — वाजसनेय उपनिषद् में — "आत्मा कौन है? जो कि प्राणों के मध्य में विज्ञानमय नामवाला है" इत्यादि उपक्रम के बाद, सामान्य अज्ञ जीवात्मा का सुषुप्ति अवस्था में प्राज्ञ परमात्मा से मिलन बतलाया गया है जैसे कि — "प्राज्ञ परमात्मा से मिलकर बाह्याभ्यंतर ज्ञान से शून्य हो जाता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1385,9 +1496,22 @@ Accordingly, there is the teaching in the Bṛihadāraṇyaka Upaniṣad of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So also with reference to the time of departure, i.e. dying 'Mounted by the intelligent Self it moves along groaning' (IV, 3, 35).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, in relation to the condition of death also, it is declared thus: "He is ridden upon by the omniscient Self, and goes away, giving up his body." (Bṛih. Up. IV. 3. 35).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा उत्क्रान्ति में भी जैसे — "प्राज्ञ परमात्मा से अधिष्ठित होकर (जीव) शरीर त्याग कर जाता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1398,16 +1522,6 @@ So also with reference to the time of departure, i.e. dying 'Mounted by the inte
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उत्सृजन् । शरीरम् इति शेषः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, in relation to the condition of death also, it is declared thus: "He is ridden upon by the omniscient Self, and goes away, giving up his body." (Bṛih. Up. IV. 3. 35).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा उत्क्रान्ति में भी जैसे — "प्राज्ञ परमात्मा से अधिष्ठित होकर (जीव) शरीर त्याग कर जाता है।"
 </details>
 </details>
 
@@ -1420,9 +1534,22 @@ Similarly, in relation to the condition of death also, it is declared thus: "He 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now it is impossible that the unconscious individual Self, either lying in deep sleep or departing from the body, should at the same time be embraced or mounted by itself, being all-knowing. Nor can the embracing and mounting Self be some other individual Self; for no such Self can be all-knowing.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that (individual self) who does not know anything, while he is in the condition of deep sleep or death, he cannot at that same time be possibly embraced or ridden upon by himself when he is omniscient. Neither (can he be embraced or ridden upon) by another individual self; because it is not possible for this (other self) also to possess the quality of omniscience.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन दोनों वर्णनों से स्पष्ट हो जाता है कि जीवात्मा और परमात्मा भिन्न हैं, एक नहीं हैं, एक ही वस्तु में अज्ञता और प्राज्ञता, एकीभाव और प्रतिष्ठान आदि विलक्षणताएँ संभव नहीं हैं और न क्षेत्रज्ञ जीवात्मा का साहचर्य ही संभव है क्योंकि उसमें सर्वज्ञता का अभाव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1433,16 +1560,6 @@ Now it is impossible that the unconscious individual Self, either lying in deep 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 क्षेत्रज्ञान्तरेण परिष्वङ्गान्वारोहौ आशङ्क्याह – **न चे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that (individual self) who does not know anything, while he is in the condition of deep sleep or death, he cannot at that same time be possibly embraced or ridden upon by himself when he is omniscient. Neither (can he be embraced or ridden upon) by another individual self; because it is not possible for this (other self) also to possess the quality of omniscience.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन दोनों वर्णनों से स्पष्ट हो जाता है कि जीवात्मा और परमात्मा भिन्न हैं, एक नहीं हैं, एक ही वस्तु में अज्ञता और प्राज्ञता, एकीभाव और प्रतिष्ठान आदि विलक्षणताएँ संभव नहीं हैं और न क्षेत्रज्ञ जीवात्मा का साहचर्य ही संभव है क्योंकि उसमें सर्वज्ञता का अभाव है।
 </details>
 </details>
 
@@ -1455,9 +1572,22 @@ And that (individual self) who does not know anything, while he is in the condit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra supplies a further reason.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the following reason also, he (i.e., Sūtrakāra) says that the Supreme Self is an entity distinct from the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी जीवात्मा को परमात्मा से भिन्न बतलाया जाता है कि —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1469,16 +1599,6 @@ The next Sūtra supplies a further reason.
 
 मुक्तावस्थेनाऽऽत्मनाऽन्वारोह इत्य् अत्राह – **इतश् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the following reason also, he (i.e., Sūtrakāra) says that the Supreme Self is an entity distinct from the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी जीवात्मा को परमात्मा से भिन्न बतलाया जाता है कि —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1488,9 +1608,19 @@ For the following reason also, he (i.e., Sūtrakāra) says that the Supreme Self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 44\. And on account of such words as Lord.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 44. Patyādiśabdebhyaḥ (109)**
+
+On account of the words, 'Lord' etc. (being found in the context, the Supreme Self is distinct from the individual self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1504,13 +1634,6 @@ For the following reason also, he (i.e., Sūtrakāra) says that the Supreme Self
 सूत्रे "पत्यादि-शब्देभ्यः" इति निर्दिष्टत्वात् तद्-अनुरोधाय  
 श्रौत-पाठ-क्रमानादरेण "सर्वस्याधिपतिर्" इति वाक्यं प्रथमम् उदाहृतम् ।  
 सूत्रे च तथा निर्देशः किम्-अर्थ इति चेत् – उच्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 44. Patyādiśabdebhyaḥ (109)**
-
-On account of the words, 'Lord' etc. (being found in the context, the Supreme Self is distinct from the individual self).
 </details>
 </details>
 
@@ -1526,9 +1649,24 @@ On account of the words, 'Lord' etc. (being found in the context, the Supreme Se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That embracing highest Self is further on designated by terms such as Lord, and so on. 'He is the Lord of all, the master of all, the ruler of all. He does not become greater by good works, nor smaller by evil works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This Supreme Self, who embraces (the individual self), is mentioned under the designation of the Lord etc., as in the following passages occurring later on in the context: "He is the Lord of all, (Note 607) the controller of all, the ruler of all: He does not become greater by means of a good act, neither indeed does He become lesser by means of a bad one:
+
+> **Note 607:** The Upaniṣad text has "He is the lord of all" (sarvasya adhipatiḥ) after two other phrases. Rāmānuja places it first in his quotation because the Sūtra refers to it by the word 'pati'. The compound word patyādi can be construed both as a bahuvrīhi and a tatpuruṣa. In the former case, it includes all that comes after the word 'pati'. In the latter, all that goes before. So the whole passage is relevant. Moreover, the Sūtra uses pati instead of adhipati to call attention to patiṁ viśvasya (M. Nār. XI. 3) where the identity between the Brahman and Nārāyaṇa is declared. This is indicated by Rāmānuja starting his commentary here by referring to the Supreme Self as Paramātman, a term which is associated with the passage in M. Nār.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकरण के उत्तर भाग में, जीवात्मा से परिष्वक्त होने वाले परमात्मा को पति आदि शब्दों से बतलाया गया है — "वह सभी के अधिपति, वश करने वाले, सभी के ईश्वर हैं, वह उत्तम कर्मों से महान् या मंद कर्मों से हीन नहीं होते,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1542,18 +1680,6 @@ That embracing highest Self is further on designated by terms such as Lord, and 
 "स न साधुना कर्मणा भूयान्" इत्यादि-वाक्यस्य  
 पूर्वं "सर्वस्याधिपतिर्" इत्यादि वाक्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This Supreme Self, who embraces (the individual self), is mentioned under the designation of the Lord etc., as in the following passages occurring later on in the context: "He is the Lord of all, (Note 607) the controller of all, the ruler of all: He does not become greater by means of a good act, neither indeed does He become lesser by means of a bad one:
-
-> **Note 607:** The Upaniṣad text has "He is the lord of all" (sarvasya adhipatiḥ) after two other phrases. Rāmānuja places it first in his quotation because the Sūtra refers to it by the word 'pati'. The compound word patyādi can be construed both as a bahuvrīhi and a tatpuruṣa. In the former case, it includes all that comes after the word 'pati'. In the latter, all that goes before. So the whole passage is relevant. Moreover, the Sūtra uses pati instead of adhipati to call attention to patiṁ viśvasya (M. Nār. XI. 3) where the identity between the Brahman and Nārāyaṇa is declared. This is indicated by Rāmānuja starting his commentary here by referring to the Supreme Self as Paramātman, a term which is associated with the passage in M. Nār.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकरण के उत्तर भाग में, जीवात्मा से परिष्वक्त होने वाले परमात्मा को पति आदि शब्दों से बतलाया गया है — "वह सभी के अधिपति, वश करने वाले, सभी के ईश्वर हैं, वह उत्तम कर्मों से महान् या मंद कर्मों से हीन नहीं होते,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1564,9 +1690,22 @@ This Supreme Self, who embraces (the individual self), is mentioned under the de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He is the lord of all, the king of beings, the protector of beings. He is a bank and a boundary so that these worlds may not be confounded.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He is the Lord of all, He is the master of all beings, He is the protector of all beings. He is the bridge and the support of all the worlds, so that they may not get into confusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे सबके ईश्वर, भूतपाल, भूताधिपति हैं, वे ही समस्त जगत के विभाग संरक्षण करने वाले सेतु हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1589,16 +1728,6 @@ He is the lord of all, the king of beings, the protector of beings. He is a bank
 "तस्याः शिखाया मध्ये परमात्मा व्यवस्थितः"  
 इति परमात्म-शब्दं स्फोरयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He is the Lord of all, He is the master of all beings, He is the protector of all beings. He is the bridge and the support of all the worlds, so that they may not get into confusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे सबके ईश्वर, भूतपाल, भूताधिपति हैं, वे ही समस्त जगत के विभाग संरक्षण करने वाले सेतु हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1609,9 +1738,22 @@ He is the Lord of all, He is the master of all beings, He is the protector of al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brāhmaṇas seek to know him by the study of the Veda. He who knows him becomes a Muni.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Brāhmaṇas desire to know Him by reciting the Vedas... Knowing Him alone, one becomes a muni (or meditating sage);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मनिष्ठ ब्राह्मण उन्हें वेदार्थ परिशीलन से जानने की इच्छा रखते हैं, उन्हें जानकर मुनि हो जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1623,16 +1765,6 @@ Brāhmaṇas seek to know him by the study of the Veda. He who knows him becomes
 
 मुमुक्षूपास्यत्व-रूप-महा-गुण-वाचि-शब्दत्वात्  
 पत्यादि-शब्दैस् सह "तम् एतम्" इत्यादि-वाक्यम् उपात्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Brāhmaṇas desire to know Him by reciting the Vedas... Knowing Him alone, one becomes a muni (or meditating sage);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मनिष्ठ ब्राह्मण उन्हें वेदार्थ परिशीलन से जानने की इच्छा रखते हैं, उन्हें जानकर मुनि हो जाते हैं।
 </details>
 </details>
 
@@ -1647,9 +1779,22 @@ Brāhmaṇas desire to know Him by reciting the Vedas... Knowing Him alone, one 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Wishing for that world only, mendicants leave their homes' (IV, 4, 22). 'This indeed is the great unborn Self, the strong, the giver of wealth,--undecaying, undying, immortal, fearless is Brahman' (IV, 4, 24; 25).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+wishing to attain Him alone as the object of all attainment (the sannyāsins or) those who practise renunciation give up their worldly life" (Bṛih. Up. IV. 4. 22); "He is indeed the great unborn Self, the giver of food, the giver of wealth—He who is free from old age, free from death, free from fear, and is the Brahman." (Bṛih. Up. IV. 4. 24 & 25).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संन्यासी भी इन्हीं को जानने की इच्छा से संन्यास लेते हैं। यह महान् अज आत्मा ही अन्नभोक्ता और धनदाता हैं। ब्रह्म अजर-अमर और अभय स्वरूप है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1660,16 +1805,6 @@ Wishing for that world only, mendicants leave their homes' (IV, 4, 22). 'This in
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अन्नादः** – अन्नदः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-wishing to attain Him alone as the object of all attainment (the sannyāsins or) those who practise renunciation give up their worldly life" (Bṛih. Up. IV. 4. 22); "He is indeed the great unborn Self, the giver of food, the giver of wealth—He who is free from old age, free from death, free from fear, and is the Brahman." (Bṛih. Up. IV. 4. 24 & 25).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संन्यासी भी इन्हीं को जानने की इच्छा से संन्यास लेते हैं। यह महान् अज आत्मा ही अन्नभोक्ता और धनदाता हैं। ब्रह्म अजर-अमर और अभय स्वरूप है।"
 </details>
 </details>
 
@@ -1683,9 +1818,22 @@ wishing to attain Him alone as the object of all attainment (the sannyāsins or)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now all the qualities here declared, viz. being the lord of all, and so on, cannot possibly belong to the individual Self even in the state of Release;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And these characteristics of being the Lord, the support of the world and the ruler of all, and other such ones, cannot in any manner whatsoever belong to the individual self, even in his condition of final freedom.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि वाक्यों में जो पतित्व, जगद्विधारणत्व और सर्वेश्वरत्व आदि गुण बतलाए गए हैं, वे मुक्त अवस्था वाले जीवात्मा में कदापि संभव नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1716,16 +1864,6 @@ Now all the qualities here declared, viz. being the lord of all, and so on, cann
 ऐक्योपदेश-भेद-निषेधौ तद्-अनुरोधेन वर्णनीयाव् इति शङ्का-बीजं परिहृतं भवति ।  
 एतावद् एवैतद्-अधिकरण-कृत्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And these characteristics of being the Lord, the support of the world and the ruler of all, and other such ones, cannot in any manner whatsoever belong to the individual self, even in his condition of final freedom.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि वाक्यों में जो पतित्व, जगद्विधारणत्व और सर्वेश्वरत्व आदि गुण बतलाए गए हैं, वे मुक्त अवस्था वाले जीवात्मा में कदापि संभव नहीं हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1735,17 +1873,14 @@ And these characteristics of being the Lord, the support of the world and the ru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and we thus again arrive at the conclusion that the ether evolving forms and names is something different from the released individual soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो मुक्तात्मनोऽर्थान्तरभूतो नामरूपयोर्निर्वहिताऽऽकाशः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the Ākāśa, which is the differentiator of name and form, constitutes a distinct entity from the finally released individual self.
 </details>
@@ -1753,6 +1888,12 @@ Therefore, the Ākāśa, which is the differentiator of name and form, constitut
 <details><summary>ललित-कृष्णः</summary>
 
 इससे ज्ञात होता है कि मुक्तात्मा से भिन्न नामरूप निर्वाहक आकाश है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो मुक्तात्मनोऽर्थान्तरभूतो नामरूपयोर्निर्वहिताऽऽकाशः।
 </details>
 </details>
 
@@ -1765,9 +1906,22 @@ Therefore, the Ākāśa, which is the differentiator of name and form, constitut
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The declarations of general Unity which we meet with in the texts rest thereon, that all sentient and non-sentient beings are effects of Brahman, and hence have Brahman for their inner Self. That this is the meaning of texts such as 'All this is Brahman,' &c., we have explained before.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The teaching of oneness (between the Supreme Self and the individual self), on the other hand, is based upon His being the Self of all; because all things which are made up of the intelligent and non-intelligent objects, are all produced effects, of which the cause is the Brahman. And it has already been established (under Ved. Sūt. I. 2. 1 etc.) that this (subject) is dealt with in the following among other passages: "All this indeed is the Brahman: all this is born in It, absorbed into It, and lives in It." (Chhānd. Up. III. 14. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह सब कुछ ब्रह्म है" इत्यादि वाक्य में जो अद्वैत का प्रतिपादन है, उसका तात्पर्य है कि — जड़ चेतन सारा जगत ब्रह्म का ही कार्य है, तदात्मक और उनके अधीन है; इसका विवेचन पहिले भी कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1795,16 +1949,6 @@ The declarations of general Unity which we meet with in the texts rest thereon, 
 चिद्-विषयम् अचिद्-विषयञ् च "अंशो नाना-व्यपदेशात्", "उभय-व्यपदेशात्" इत्य् अधिकरण-द्वयेन कृतम् ।  
 एवं वक्ष्यमाणो मुख्य-निर्वाह इह स्मारितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The teaching of oneness (between the Supreme Self and the individual self), on the other hand, is based upon His being the Self of all; because all things which are made up of the intelligent and non-intelligent objects, are all produced effects, of which the cause is the Brahman. And it has already been established (under Ved. Sūt. I. 2. 1 etc.) that this (subject) is dealt with in the following among other passages: "All this indeed is the Brahman: all this is born in It, absorbed into It, and lives in It." (Chhānd. Up. III. 14. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह सब कुछ ब्रह्म है" इत्यादि वाक्य में जो अद्वैत का प्रतिपादन है, उसका तात्पर्य है कि — जड़ चेतन सारा जगत ब्रह्म का ही कार्य है, तदात्मक और उनके अधीन है; इसका विवेचन पहिले भी कर चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1814,9 +1958,24 @@ The teaching of oneness (between the Supreme Self and the individual self), on t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the texts denying plurality are to be understood in the same way.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The negation of duality also follows from that same (relation of oneness between the Brahman as cause and the universe as effect). (Note 608) Thus it (viz., our argument here in I. ii and I. iii) is flawless.
+
+> **Note 608:** According to the Advaitin, however, the relation of oneness subsists between the Brahman and the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मात्मक भाव से द्वैत का प्रतिषेध भी किया गया है। ऐसा मानना ही निर्दोष सुसंगत मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1940,18 +2099,6 @@ And the texts denying plurality are to be understood in the same way.--
 अतो ऽधिकरणान्तर-कल्पनं तन्-निर्वहणञ् चानुपपन्नम् ।  
 अतः सूत्र-त्रयम् एकाधिकरणम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The negation of duality also follows from that same (relation of oneness between the Brahman as cause and the universe as effect). (Note 608) Thus it (viz., our argument here in I. ii and I. iii) is flawless.
-
-> **Note 608:** According to the Advaitin, however, the relation of oneness subsists between the Brahman and the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मात्मक भाव से द्वैत का प्रतिषेध भी किया गया है। ऐसा मानना ही निर्दोष सुसंगत मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1961,9 +2108,12 @@ The negation of duality also follows from that same (relation of oneness between
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the designation of something different, and so on.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1992,6 +2142,14 @@ Here terminates the adhikaraṇa of 'the designation of something different, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रथम अध्याय तृतीय पाद समाप्त
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **तृतीयः पादः ॥ ३ ॥**
@@ -2005,10 +2163,5 @@ Here terminates the adhikaraṇa of 'the designation of something different, and
 श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रकाशिकायां प्रथमस्याध्यायस्य तृतीयः पादः ॥
 
 श्रीमते रामानुजाय नमः
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रथम अध्याय तृतीय पाद समाप्त
 </details>
 </details>

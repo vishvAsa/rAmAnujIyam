@@ -21,9 +21,21 @@ title = "१० प्रयोजनवत्त्वाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 32\. (Brahman is) not (the cause); on account of (the world) having the nature of what depends on a motive.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA X — PRAYOJANAVATTVĀDHIKARAṆA**
+
+**Sūtra 32. Na prayojanavattvāt (170)**
+
+(He is) not (the cause of the world), because it (i.e. creation) has a purpose.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -34,15 +46,6 @@ title = "१० प्रयोजनवत्त्वाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 न प्रयोजनवत्त्वात् ॥ 2-1-32 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA X — PRAYOJANAVATTVĀDHIKARAṆA**
-
-**Sūtra 32. Na prayojanavattvāt (170)**
-
-(He is) not (the cause of the world), because it (i.e. creation) has a purpose.
 </details>
 </details>
 
@@ -57,9 +60,22 @@ title = "१० प्रयोजनवत्त्वाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although the Lord, who before creation is alone, is endowed with all kinds of powers since he differs in nature from all other beings, and hence is by himself capable of creating the world; we all the same cannot ascribe to him actual causality with regard to the world; for this manifold world displays the nature of a thing depending on a motive, and the Lord has no motive to urge him to creation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although the Lord, who is one only before creation, and who, by reason of His being distinct from all other things, is associated with the powers of all things, is Himself capable of creating the variegated world, nevertheless it does not come about that the Lord is the cause, because the wonderful creation (of the world) has a purpose, and because also the Lord has no purpose whatsoever (in such creation).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि सृष्टि के पूर्व एकमात्र ईश्वर ही थे, सबसे विलक्षण होने से, सर्वशक्तियुक्त, वह स्वयम् ही जगत की सृष्टि करने में समर्थ भी हैं, फिर भी उनकी कारणता संभव नहीं है, क्यों कि-विशिष्ट सृष्टि, प्रयोजनाधीन होती है, ईश्वर में उस प्रयोजन का अभाव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -82,16 +98,6 @@ Although the Lord, who before creation is alone, is endowed with all kinds of po
 प्रयोजनवत्त्वं कस्येत्य् अपेक्षां पूरयति - **विचित्र-सृष्टेर्** इति ।  
 तस्य **न** इति पदेनान्वयस्य विरुद्धत्वाद् अभिप्रेतम् आह - **ईश्वरस्य च** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although the Lord, who is one only before creation, and who, by reason of His being distinct from all other things, is associated with the powers of all things, is Himself capable of creating the variegated world, nevertheless it does not come about that the Lord is the cause, because the wonderful creation (of the world) has a purpose, and because also the Lord has no purpose whatsoever (in such creation).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि सृष्टि के पूर्व एकमात्र ईश्वर ही थे, सबसे विलक्षण होने से, सर्वशक्तियुक्त, वह स्वयम् ही जगत की सृष्टि करने में समर्थ भी हैं, फिर भी उनकी कारणता संभव नहीं है, क्यों कि-विशिष्ट सृष्टि, प्रयोजनाधीन होती है, ईश्वर में उस प्रयोजन का अभाव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,9 +107,22 @@ Although the Lord, who is one only before creation, and who, by reason of His be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of all those who enter on some activity after having formed an idea of the effect to be accomplished, there exists a motive in the form of something beneficial either to themselves or to others.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in the acts of those who do all things after thinking out beforehand, the purpose may be of two kinds, either relating to one self or to another.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो विवेचनापूर्वक कार्य करता है, कार्यारम्भ में उसके दो प्रकार के प्रयोजन होते हैं एक स्वार्थ, दूसरा परार्थ।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -115,16 +134,6 @@ In the case of all those who enter on some activity after having formed an idea 
 
 तद् एव विवृणोति - **बुद्धि-पूर्वेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in the acts of those who do all things after thinking out beforehand, the purpose may be of two kinds, either relating to one self or to another.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो विवेचनापूर्वक कार्य करता है, कार्यारम्भ में उसके दो प्रकार के प्रयोजन होते हैं एक स्वार्थ, दूसरा परार्थ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,17 +144,14 @@ Indeed, in the acts of those who do all things after thinking out beforehand, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now Brahman, to whose essential nature it belongs that all his wishes are eternally fulfilled, does not attain through the creation of the world any object not attained before.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न हि परस्य ब्रह्मणस्स्वभावत एवावाप्तसमस्तकामस्य जगत्सर्गेण किञ्चन प्रयोजनमनवाप्तमवाप्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Surely, the Supreme Brahman who has by His own nature fulfilled all desires has no purpose to achieve from the creation of the world. Nor is that (creation) for the sake of another. Indeed, one who has attained all desires becomes useful to another by granting favours to that other.
 </details>
@@ -156,6 +162,12 @@ Surely, the Supreme Brahman who has by His own nature fulfilled all desires has 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न हि परस्य ब्रह्मणस्स्वभावत एवावाप्तसमस्तकामस्य जगत्सर्गेण किञ्चन प्रयोजनमनवाप्तमवाप्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नापि परार्थः, अवाप्त-कामस्य परार्थता हि परानुग्रहेण भवति;
@@ -163,19 +175,22 @@ Surely, the Supreme Brahman who has by His own nature fulfilled all desires has 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor again is the second alternative possible. For a being, all whose wishes are fulfilled, could concern itself about others only with a view to benefitting them.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नापि परार्थः, अवाप्तकामस्य परार्थता हि परानुग्रहेण भवति;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 उनका प्रयोजन परार्थ भी नहीं हो सकता, क्यों कि वे प्राप्त काम हैं, उनके अनुग्रह मात्र से दूसरे की कार्य सिद्धि हो सकती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि परार्थः, अवाप्तकामस्य परार्थता हि परानुग्रहेण भवति;
 </details>
 </details>
 
@@ -186,17 +201,14 @@ Nor again is the second alternative possible. For a being, all whose wishes are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 No merciful divinity would create a world so full, as ours is, of evils of all kind – birth, old age, death, hell, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च ईदृशगर्भजन्मजरामरणनरकादि-नानाविधानन्तदुःखमूलं जगत्करुणावान् सृजति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 No merciful person853 creates a world so full of varied and infinite miseries beginning with birth out of the womb, old age, death, hells etc. On the contrary, if he created the world. out of mercy, he would create it as the sole abode of bliss.
 
@@ -209,6 +221,12 @@ No merciful person853 creates a world so full of varied and infinite miseries be
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च ईदृशगर्भजन्मजरामरणनरकादि-नानाविधानन्तदुःखमूलं जगत्करुणावान् सृजति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रत्युत सुखैकतानम् एव जनयेज् जगत् करुणया सृजन्।  
@@ -217,9 +235,22 @@ No merciful person853 creates a world so full of varied and infinite miseries be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If it created at all, pity would move it to create a world altogether happy. Brahman thus having no possible motive cannot be the cause of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, there being no purpose (served by Him in creating the world), it is inappropriate for the Brahman to be the cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि वे जगत को रचते भी तो अपनी करुणा से एकमात्र सुख पूर्ण रचना करते। इसलिए प्रयोजन के अभाव से ब्रह्म की कारणता सिद्ध नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -235,16 +266,6 @@ If it created at all, pity would move it to create a world altogether happy. Bra
 **न प्रयोजनवत्त्वात् ।**  
 सङ्गत्यादि स्फुटम् ॥ 32 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, there being no purpose (served by Him in creating the world), it is inappropriate for the Brahman to be the cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि वे जगत को रचते भी तो अपनी करुणा से एकमात्र सुख पूर्ण रचना करते। इसलिए प्रयोजन के अभाव से ब्रह्म की कारणता सिद्ध नहीं होती।
-</details>
 </details>
 
 ## लीलारूपं प्रयोजनं निमित्तीकृत्य ब्रह्मणो जगत्कारणत्वसिद्धान्तः
@@ -256,9 +277,17 @@ Therefore, there being no purpose (served by Him in creating the world), it is i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view is disposed of in the next Sūtra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एवं प्राप्ते प्रचक्ष्महे - इस पर उत्तर देते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -271,11 +300,6 @@ This primā facie view is disposed of in the next Sūtra.
 **एवं प्राप्ते प्रचक्ष्महे** - लोक-वत् तु लीला-कैवल्यम् ॥ 2-1-33 ॥  
 अवाप्त-समस्त-कामस्य परिपूर्णस्य ... .. लीलैव प्रयोजनम् इति निरवद्यम् ॥ 33 ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एवं प्राप्ते प्रचक्ष्महे - इस पर उत्तर देते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,21 +309,24 @@ This primā facie view is disposed of in the next Sūtra.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 33\. But (it is) mere sport, as in ordinary life.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**१७१. लोकवत्तु लीलाकैवल्यम् ॥ २–१–३३ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 33. Lokavattu līlākaivalyam (171)**
 
 Mere play is all (His purpose in the creation of the world etc.), as indeed is the case (in regard to a king etc.) in the world.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**१७१. लोकवत्तु लीलाकैवल्यम् ॥ २–१–३३ ॥**
 </details>
 </details>
 
@@ -315,9 +342,24 @@ Mere play is all (His purpose in the creation of the world etc.), as indeed is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The motive which prompts Brahman – all whose wishes are fulfilled and who is perfect in himself – to the creation of a world comprising all kinds of sentient and non-sentient beings dependent on his volition, is nothing else but sport, play. We see in ordinary life how some great king, ruling this earth with its seven dvīpas, and possessing perfect strength, valour, and so on, has a game at balls, or the like, from no other motive than to amuse himself;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To one whose desires are all fulfilled and who is perfect throughout, there can be no purpose served other than mere play in the creation of the world,854 which is capable of being modified by his will and is made up of varied and wonderful intelligent and non-intelligent things. "As indeed is the case in the world". For instance, in the world, a great king who presides (and rules) over the whole earth consisting of the seven dvipas, notwithstanding his being completely full of courage, heroism and strength, is seen to play with balls and do such other acts solely for the purpose of attending to what is mere play.
+
+> **Note 854:** A reading 'kevalam' for 'kevala' is also seen. It would then qualify 'prayojanam' and not 'lila'. The Śrutaprakāśikā seeks to explain the force of the two words, 'kevala' and 'eva' by saying that 'keval' implies that there is no wager in this sport of creation and that 'eva' shows that there are no other incidental and unsought for gains from the sport either.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो समस्त काम्य वस्तुओं से तृप्त और परिपूर्ण हैं, उनके लिए जडचेतन युक्त विविध विचित्र जगत् सृष्टि, केवल लीलामात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -340,18 +382,6 @@ The motive which prompts Brahman – all whose wishes are fulfilled and who is p
 
 ननु कन्तुकाद्य्-आरम्भस्य लीलात्वं युक्तम्, यत्न-गौरवाभावात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To one whose desires are all fulfilled and who is perfect throughout, there can be no purpose served other than mere play in the creation of the world,854 which is capable of being modified by his will and is made up of varied and wonderful intelligent and non-intelligent things. "As indeed is the case in the world". For instance, in the world, a great king who presides (and rules) over the whole earth consisting of the seven dvipas, notwithstanding his being completely full of courage, heroism and strength, is seen to play with balls and do such other acts solely for the purpose of attending to what is mere play.
-
-> **Note 854:** A reading 'kevalam' for 'kevala' is also seen. It would then qualify 'prayojanam' and not 'lila'. The Śrutaprakāśikā seeks to explain the force of the two words, 'kevala' and 'eva' by saying that 'keval' implies that there is no wager in this sport of creation and that 'eva' shows that there are no other incidental and unsought for gains from the sport either.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो समस्त काम्य वस्तुओं से तृप्त और परिपूर्ण हैं, उनके लिए जडचेतन युक्त विविध विचित्र जगत् सृष्टि, केवल लीलामात्र है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -362,9 +392,24 @@ To one whose desires are all fulfilled and who is perfect throughout, there can 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 hence there is no objection to the view that sport only is the motive prompting Brahman to the creation, sustentation, and destruction of this world which is easily fashioned by his mere will.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is mere play that results to the Brahman also from the creation, preservation, destruction etc. of the world, which are all done according to His own will.855 Thus it (i.e. our argument) is faultless.
+
+> **Note 855:** In the prayer with which the Sribhashya opens, the Brahman is described as one ".o whom the creation, preservation, destruction etc. of all the worlds is (mere) play". Here it is stated that the creation, preservation, destruction etc. of the world result in sport to the Brahman. Thus the question arises whether creation etc. are sport by themselves, or whether they result in sport. The Śrutaprakāśikā upholds the former view, and the Bhāvaprakāśikā argues at length in support. Both here and in the opening prayer, some other things besides creation, preservation and destruction are implied by 'etc.' These include the penetration into the world by the Brahman and His control thereof from within.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि लोक में, सप्तद्वीपों वाली पृथ्वी के अधिष्ठाता महाराज, संपूर्ण शौर्य वीर्य पराक्रमवाले होकर भी, केवल मनोविनोद के प्रयोजन से, कंदुक क्रीड़ा इत्यादि करते हैं, वैसे ही परब्रह्म भी, अपने संकल्प मात्र से जगत की सृष्टि-स्थिति-संहार आदि कार्य, लीला के प्रयोजन से ही करते हैं, जो कि निर्दोष है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -421,18 +466,6 @@ hence there is no objection to the view that sport only is the motive prompting 
 जन्म-जरा-मरणादि-निर्वर्तन-नरक-पातनादि-व्यापारो न लीला भवितुम् अर्हति;  
 अत इदम् अधिकरणं ब्रह्माज्ञान-वादिनां विरुद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is mere play that results to the Brahman also from the creation, preservation, destruction etc. of the world, which are all done according to His own will.855 Thus it (i.e. our argument) is faultless.
-
-> **Note 855:** In the prayer with which the Sribhashya opens, the Brahman is described as one ".o whom the creation, preservation, destruction etc. of all the worlds is (mere) play". Here it is stated that the creation, preservation, destruction etc. of the world result in sport to the Brahman. Thus the question arises whether creation etc. are sport by themselves, or whether they result in sport. The Śrutaprakāśikā upholds the former view, and the Bhāvaprakāśikā argues at length in support. Both here and in the opening prayer, some other things besides creation, preservation and destruction are implied by 'etc.' These include the penetration into the world by the Brahman and His control thereof from within.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि लोक में, सप्तद्वीपों वाली पृथ्वी के अधिष्ठाता महाराज, संपूर्ण शौर्य वीर्य पराक्रमवाले होकर भी, केवल मनोविनोद के प्रयोजन से, कंदुक क्रीड़ा इत्यादि करते हैं, वैसे ही परब्रह्म भी, अपने संकल्प मात्र से जगत की सृष्टि-स्थिति-संहार आदि कार्य, लीला के प्रयोजन से ही करते हैं, जो कि निर्दोष है।
-</details>
 </details>
 
 ## परमात्मनः सृष्टि वैविध्यनिबन्धनपक्षपातित्व-निर्दयत्वयोः शङ्का-परिहारौ
@@ -444,9 +477,19 @@ It is mere play that results to the Brahman also from the creation, preservation
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 34\. Not inequality and cruelty, on account of there being regard; for so (Scripture) declares.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 34. Vaiṣhamyanairghṛiṇye na sāpekṣhatvāttathā hi darśayati (172)**
+
+There is no partiality or mercilessness (in Him) because it (i.e. creation) is dependent (on karma). The scripture says accordingly.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -457,13 +500,6 @@ It is mere play that results to the Brahman also from the creation, preservation
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 वैषम्य-नैर्घृण्ये न सापेक्षत्वात् तथा हि दर्शयति ॥ 2-1-34 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 34. Vaiṣhamyanairghṛiṇye na sāpekṣhatvāttathā hi darśayati (172)**
-
-There is no partiality or mercilessness (in Him) because it (i.e. creation) is dependent (on karma). The scripture says accordingly.
 </details>
 </details>
 
@@ -491,9 +527,26 @@ There is no partiality or mercilessness (in Him) because it (i.e. creation) is d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It must indeed be admitted that the Lord, who differs in nature from all other beings, intelligent and non-intelligent, and hence possesses powers unfathomable by thought, is capable of creating this manifold world, although before creation he is one only and without parts. But the assumption of his having actually created the world would lay him open to the charge of partiality, in so far as the world contains beings of high, middle, and low station – gods, men, animals, immovable beings; and to that of cruelty, in so far as he would be instrumental in making his creatures experience pain of the most dreadful kind.--The reply to this is 'not so, on account of there being regard'; i.e. 'on account of the inequality of creation depending on the deeds of the intelligent beings, gods, and so on, about to be created.'--Śruti and Smr̥ti alike declare that the connexion of the individual souls with bodies of different kinds – divine, human, animal, and so on – depends on the karman of those souls; compare 'He who performs good works becomes good, he who performs bad works becomes bad. He becomes pure by pure deeds, bad by bad deeds' (Br̥. Up. IV, 4, 5). In the same way the reverend Parāśara declares that what causes the difference in nature and status between gods, men, and so on, is the power of the former deeds of the souls about to enter into a new creation--'He (the Lord) is the operative cause only in the creation of new beings;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt the Supreme Person, who is distinct from the intelligent and non-intelligent things, although He is one and indivisible before creation, may be possibly supposed to create the wonderful world made up of intelligent and non-intelligent things in consequence of His being associated with unthinkable powers. Nevertheless, the evil of partiality will befall Him, owing to His creation being superior, middling and inferior in consisting respectively of gods, animals and men, and immovable things; and mercilessness also is not avoidable in relation to Him, owing to His causing the infliction of fearful miseries (on those beings).
+
+To this, the reply is given thus: "(There is) no (partiality or mercilessness in Him), because it (i.e. creation) is dependent." Partiality and mercilessness do not befall Him. Why? Because unequal creations stand in need of the karmas of the souls of the gods and other beings who are to be created. Indeed, the Śrutis and the Smṛitis show that the association with the bodies of the gods etc. of the souls of the gods etc. is dependent on the karma of each soul thus: "He who does good becomes good, he who commits sin becomes evil. He becomes auspicious by virtuous action and evil by sinful action." (Bṛih. Up. IV. 4. 5.) Similarly, it has been stated by the venerable Parāśara that the power of the past karmas of the individual selves to be created is the reason for the differences among the gods etc.: "He (i.e. the Brahman) is only the instrumental (or unimportant) cause of those to be created in the act of creation, in respect of which the principal causes are the various powers (i.e. the karmas) belonging to those to be created.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि सृष्टि के पूर्व अद्वितीय निरवयव जडचेतन आदि समस्त पदार्थों से विलक्षण परमपुरुष परमेश्वर से, अपनी अव्यक्त शक्ति द्वारा जडचेतन युक्त विचित्र जगत की सृष्टि संभव हो सकती है, तथापि, उत्तम, मध्यम और अधम रूप देव, मनुष्य और पशु आदि की सृष्टि करना उनके लिए दोषावह है तथा घोर दुःख संयोगमयी सृष्टि से उनको निर्दयता निश्चित होती है।
+
+उक्त संशय का उत्तर देते हैं कि-वैषम्य और नैर्ऋण्य दोषों की संभावना नहीं होगी, क्योंकि सृज्यमान देवता आदि जीवों के कर्मो के तारतम्यानुसार ही सृष्टिगत वैषम्य है, देव आदि जीवों का, देवादि शरीरों से जो संयोग होता है, वह अपने अपने कर्मों से सापेक्ष होता है ऐसा ही श्रुति स्मृतियों का मत है - " उत्तम कार्य करने वाला, उत्तम होता है, पाप कर्म करने वाला पापी होता है, पुण्य से पुण्य तथा पाप से पाप की प्राप्ति होती है। " सृज्यमान जीवों के प्राक्तन कर्म ही देवादि विचित्र सृष्टि के कारण होते हैं, ऐसा भगवान पराशर भी कहते हैं- " उत्पाद्य जीवों की सृष्टि में, भगवान केवल निमित्त मात्र है, सृष्ट्य जीवों की कर्मशक्ति ही प्रधान कारण है, जीवों को निमित्त की अपेक्षा होती है, पर स्वकीय शक्तिबल से वे वस्तुत्त्व प्राप्त करते हैं, अर्थात् वस्तु रूप में प्रकाशित होते हैं। " अपनी शक्ति अर्थात् अपने कर्म से ही, देव आदि योनियाँ होती हैं, इसलिए परमात्मा दोषी नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -509,20 +562,6 @@ It must indeed be admitted that the Lord, who differs in nature from all other b
 ईश्वरश् चेन् न सृष्टौ कर्म-सापेक्षः, किन्तु वैषम्यांश एव तद्-अपेक्षा;  
 अतो **विषम-सृष्टेर्** इत्य् अध्याहृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt the Supreme Person, who is distinct from the intelligent and non-intelligent things, although He is one and indivisible before creation, may be possibly supposed to create the wonderful world made up of intelligent and non-intelligent things in consequence of His being associated with unthinkable powers. Nevertheless, the evil of partiality will befall Him, owing to His creation being superior, middling and inferior in consisting respectively of gods, animals and men, and immovable things; and mercilessness also is not avoidable in relation to Him, owing to His causing the infliction of fearful miseries (on those beings).
-
-To this, the reply is given thus: "(There is) no (partiality or mercilessness in Him), because it (i.e. creation) is dependent." Partiality and mercilessness do not befall Him. Why? Because unequal creations stand in need of the karmas of the souls of the gods and other beings who are to be created. Indeed, the Śrutis and the Smṛitis show that the association with the bodies of the gods etc. of the souls of the gods etc. is dependent on the karma of each soul thus: "He who does good becomes good, he who commits sin becomes evil. He becomes auspicious by virtuous action and evil by sinful action." (Bṛih. Up. IV. 4. 5.) Similarly, it has been stated by the venerable Parāśara that the power of the past karmas of the individual selves to be created is the reason for the differences among the gods etc.: "He (i.e. the Brahman) is only the instrumental (or unimportant) cause of those to be created in the act of creation, in respect of which the principal causes are the various powers (i.e. the karmas) belonging to those to be created.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि सृष्टि के पूर्व अद्वितीय निरवयव जडचेतन आदि समस्त पदार्थों से विलक्षण परमपुरुष परमेश्वर से, अपनी अव्यक्त शक्ति द्वारा जडचेतन युक्त विचित्र जगत की सृष्टि संभव हो सकती है, तथापि, उत्तम, मध्यम और अधम रूप देव, मनुष्य और पशु आदि की सृष्टि करना उनके लिए दोषावह है तथा घोर दुःख संयोगमयी सृष्टि से उनको निर्दयता निश्चित होती है।
-
-उक्त संशय का उत्तर देते हैं कि-वैषम्य और नैर्ऋण्य दोषों की संभावना नहीं होगी, क्योंकि सृज्यमान देवता आदि जीवों के कर्मो के तारतम्यानुसार ही सृष्टिगत वैषम्य है, देव आदि जीवों का, देवादि शरीरों से जो संयोग होता है, वह अपने अपने कर्मों से सापेक्ष होता है ऐसा ही श्रुति स्मृतियों का मत है - " उत्तम कार्य करने वाला, उत्तम होता है, पाप कर्म करने वाला पापी होता है, पुण्य से पुण्य तथा पाप से पाप की प्राप्ति होती है। " सृज्यमान जीवों के प्राक्तन कर्म ही देवादि विचित्र सृष्टि के कारण होते हैं, ऐसा भगवान पराशर भी कहते हैं- " उत्पाद्य जीवों की सृष्टि में, भगवान केवल निमित्त मात्र है, सृष्ट्य जीवों की कर्मशक्ति ही प्रधान कारण है, जीवों को निमित्त की अपेक्षा होती है, पर स्वकीय शक्तिबल से वे वस्तुत्त्व प्राप्त करते हैं, अर्थात् वस्तु रूप में प्रकाशित होते हैं। " अपनी शक्ति अर्थात् अपने कर्म से ही, देव आदि योनियाँ होती हैं, इसलिए परमात्मा दोषी नहीं हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -532,9 +571,17 @@ To this, the reply is given thus: "(There is) no (partiality or mercilessness in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the material cause is constituted by the potentialities of the beings to be created.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Leaving out the instrumental cause, it (i.e. the thing to be created) does not need anything else.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -555,11 +602,6 @@ the material cause is constituted by the potentialities of the beings to be crea
 तथेश्वरस्य साधारण-कारणत्वान् निमित्त-मात्रत्वम्,  
 कर्मणां विषम-सृष्ट्य्-असाधारण-कारणत्वात् प्राधान्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Leaving out the instrumental cause, it (i.e. the thing to be created) does not need anything else.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -572,9 +614,19 @@ Leaving out the instrumental cause, it (i.e. the thing to be created) does not n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The being to be embodied requires nothing but an operative cause; it is its own potentiality which leads its being into that condition of being (which it is to occupy in the new creation).' Potentiality here means karman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+O best among those performing austerities, a (created) thing attains its proper state by means of its own potentiality (as determined by its past karma)." (V.P. I. 4. 51-52). 'By its own potentiality' means that the attainment of the position of a god etc. is due to one's own karma. 856
+
+> **Note 856:** The Brahman is 'the unimportant cause', explains the Šrutaprakašika, in the sense that He is the general cause. The particular causes for inequalities in creation are the karmas of individual selves. The analogy is suggested of water helping different seeds to sprout and grow into different plants. Here the seeds are the particular causes, while the water is the general cause,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -611,13 +663,6 @@ The being to be embodied requires nothing but an operative cause; it is its own 
 यस्मिन्न् अंशे वैषम्य-नैर्घृण्य-प्रसङ्गस् तत्रैव हि कर्मणोऽपेक्षा;  
 अतः प्राप्ताप्राप्त-विवेकेन वैषम्यांशस्य कर्म-सापेक्षत्वाद् **विषम-सृष्टेर्** इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-O best among those performing austerities, a (created) thing attains its proper state by means of its own potentiality (as determined by its past karma)." (V.P. I. 4. 51-52). 'By its own potentiality' means that the attainment of the position of a god etc. is due to one's own karma. 856
-
-> **Note 856:** The Brahman is 'the unimportant cause', explains the Šrutaprakašika, in the sense that He is the general cause. The particular causes for inequalities in creation are the karmas of individual selves. The analogy is suggested of water helping different seeds to sprout and grow into different plants. Here the seeds are the particular causes, while the water is the general cause,
-</details>
 </details>
 
 ## सृष्टेः पूर्वं जीवानामेवाभावात् सृष्टिवैषम्यप्रयोजककर्माभावशङ्का-परिहारौ
@@ -629,9 +674,21 @@ O best among those performing austerities, a (created) thing attains its proper 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 35\. If it be said 'not so, on account of non-distinction of deeds'; we say, 'not so, on account of beginninglessness'; this is reasonable, and it is also observed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 35. Na karmāvibhāgāditi chennānāditvādupapadyate chāpyupalabhyate cha (173)**
+
+If it be said that there is no karma (or results of works before creation) because (of the declaration in the scriptures) of the non-distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so; because they (i.e. both the selves and karma) are beginningless. It (i.e. the non-distinction) is appropriate, and it (i.e. the beginninglessness of souls) is also declared in the scriptures. 857
+
+> **Note 857:** Śaṅkara splits this into two Sūtras, starting the second with the word, ‘utpadyate'.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -653,15 +710,6 @@ O best among those performing austerities, a (created) thing attains its proper 
 स्वरूपानादित्वे सत्य् अपि सृष्टि-प्रवाहानादित्वे सति हि कर्म-प्रवाहानादित्व-सिद्धिः,  
 अतः सृष्टि-प्रवाहानादित्वं दर्शयति - **सूर्याचन्द्रमसाव्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 35. Na karmāvibhāgāditi chennānāditvādupapadyate chāpyupalabhyate cha (173)**
-
-If it be said that there is no karma (or results of works before creation) because (of the declaration in the scriptures) of the non-distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so; because they (i.e. both the selves and karma) are beginningless. It (i.e. the non-distinction) is appropriate, and it (i.e. the beginninglessness of souls) is also declared in the scriptures. 857
-
-> **Note 857:** Śaṅkara splits this into two Sūtras, starting the second with the word, ‘utpadyate'.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -671,9 +719,17 @@ If it be said that there is no karma (or results of works before creation) becau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But before creation the individual souls do not exist;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be said as follows: Indeed the individual selves did not exist prior to creation. Why?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -687,11 +743,6 @@ But before creation the individual souls do not exist;
 ... ... विचित्र-सृष्टि-योगाद् ब्रह्मैव जगत्-कारणम् ॥ 35 ॥
 
 न कर्माविभागाद् इति चेन् नानादित्वाद् उपपद्यते चाप्य् उपलभ्यते च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be said as follows: Indeed the individual selves did not exist prior to creation. Why?
 </details>
 </details>
 
@@ -715,19 +766,22 @@ It may be said as follows: Indeed the individual selves did not exist prior to c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since Scripture teaches non-distinction 'Being only this was in the beginning.'
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because there is mention in the scripture of the non-distinction (between the Brahman and the selves) as in the passage: "Existence alone, my dear child, this was in the beginning" (Chhānd. Up. VI. 2. 1).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अविभागश्रवणात्, **सदेव सोम्येदमग्र आसीत्** (छा.६.२.१) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because there is mention in the scripture of the non-distinction (between the Brahman and the selves) as in the passage: "Existence alone, my dear child, this was in the beginning" (Chhānd. Up. VI. 2. 1).
 </details>
 </details>
 
@@ -738,19 +792,22 @@ Because there is mention in the scripture of the non-distinction (between the Br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as then the souls do not exist, no karman can exist, and it cannot therefore be said that the inequality of creation depends on karman.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, on account of their non-existence, their karmas did not exist at that time. How then can it be said that inequality in creation is dependent upon it (i.e. karma)?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतस्तदानीं तदभावात्तत्कर्म न विद्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, on account of their non-existence, their karmas did not exist at that time. How then can it be said that inequality in creation is dependent upon it (i.e. karma)?
 </details>
 </details>
 
@@ -761,19 +818,22 @@ Therefore, on account of their non-existence, their karmas did not exist at that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this objection the Sūtra disposes by saying 'on account of beginninglessness,' i.e. although the individual souls and their deeds form an eternal stream, without a beginning,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is not right, on account of the beginninglessness of the selves and the streams of their karmas.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं तदपेक्षं सृष्टिवैषम्यमित्युच्यत इति चेत् – न, अनादित्वात् क्षेत्रज्ञानां तत्कर्मप्रवाहाणां च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is not right, on account of the beginninglessness of the selves and the streams of their karmas.
 </details>
 </details>
 
@@ -784,9 +844,22 @@ This is not right, on account of the beginninglessness of the selves and the str
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 yet non-distinction of them 'is reasonable' (i.e. may reasonably be asserted),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even in spite of their beginninglessness, non-distinction is reasonably asserted, because that thing known as the individual soul (prior to creation) remains in a very subtle state, deprived of name and form and incapable of being separately spoken about, even though it remains as the body of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सृष्टि से पूर्व जीव नहीं थे, ऐसा अविभाग बोधक " हे सौम्य ! सृष्टि से पूर्व सत् ही था" इस वाक्य से ज्ञात होता है। उस समय उनके न रहने से, उनके कर्म भी नहीं थे, तब यह कैसे कह सकते हैं - कि सृष्टिविषमता जीवकर्म सापेक्ष है ? ऐसा कथन असंगत है, जीव और जीवों के कर्म का प्रवाह अनंत है, उनके अनादि होते हुये भी, उनका अविभाग संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -807,16 +880,6 @@ yet non-distinction of them 'is reasonable' (i.e. may reasonably be asserted),
 
 एवम् **उपपद्यते** इति द्वयं यथा-क्रमम् अविभागानादित्वयोः समर्थन-परम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even in spite of their beginninglessness, non-distinction is reasonably asserted, because that thing known as the individual soul (prior to creation) remains in a very subtle state, deprived of name and form and incapable of being separately spoken about, even though it remains as the body of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सृष्टि से पूर्व जीव नहीं थे, ऐसा अविभाग बोधक " हे सौम्य ! सृष्टि से पूर्व सत् ही था" इस वाक्य से ज्ञात होता है। उस समय उनके न रहने से, उनके कर्म भी नहीं थे, तब यह कैसे कह सकते हैं - कि सृष्टिविषमता जीवकर्म सापेक्ष है ? ऐसा कथन असंगत है, जीव और जीवों के कर्म का प्रवाह अनंत है, उनके अनादि होते हुये भी, उनका अविभाग संभव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -826,19 +889,22 @@ Even in spite of their beginninglessness, non-distinction is reasonably asserted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in so far as, previous to creation, the substance of the souls abides in a very subtle condition, destitute of names and forms, and thus incapable of being designated as something apart from Brahman, although in reality then also they constitute Brahman's body only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यतस्तत् क्षेत्रज्ञवस्तु परित्यक्तनामरूपं ब्रह्मशरीरतयापि पृथग्व्यपदेशानर्हामतिसूक्ष्मम् ।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 वे क्षेत्रज्ञ, ब्रह्म के शरीर मैं नाम रूप विहीन होकर, ब्रह्म से अलग न रह सकने योग्य, अति सूक्ष्म रूप से स्थित रहते हैं। यदि ऐसा नहीं मानेगे तो अकृताभ्यागम और कृतबिनाश दोष उपस्थित होंगे (अर्थात् प्रकृति का प्रवाह यदि अनादि नहीं है तो, जीवों का फलभोग आकस्मिक होने से अकृताभ्यागम दोष होगा। तथा पूर्व कल्प में किये हुये कर्मों का फल यदि बिना भोगे ही नाश होगा तो कृतनाश दोष होगा। सृष्टि प्रवाह को अनादि मानना ही उपयुक्त है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यतस्तत् क्षेत्रज्ञवस्तु परित्यक्तनामरूपं ब्रह्मशरीरतयापि पृथग्व्यपदेशानर्हामतिसूक्ष्मम् ।
 </details>
 </details>
 
@@ -850,9 +916,19 @@ in so far as, previous to creation, the substance of the souls abides in a very 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If it were not admitted (that the distinctions in the new creation are due to karman), it would moreover follow that souls are requited for what they have not done, and not requited for what they have done. The fact of the souls being without a beginning is observed, viz., to be stated in Scripture,'The intelligent one is not born and dies not' (Ka. Up. I, 2, 18);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If this is not accepted, it will give rise to rewards for what is not done and no rewards for what is done.
+
+Their beginninglessness is perceived (from scriptural passages like the following): "The knowing soul is neither born, nor does it die." (Kaṭh. Up. II. 18).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -872,13 +948,6 @@ If it were not admitted (that the distinctions in the new creation are due to ka
 अकृताभ्यागमादि-प्रसङ्ग-रूपस् तर्को ऽपि सूत्राभिप्रेतो भवतीत्य् अभिप्रायेणाह - **तथाऽनभ्युपगम** इति ।  
 अकृताभ्यागम-शब्देन मुक्तानाम् अप्य् उत्पत्ति-प्रसङ्गो ऽभिप्रेतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If this is not accepted, it will give rise to rewards for what is not done and no rewards for what is done.
-
-Their beginninglessness is perceived (from scriptural passages like the following): "The knowing soul is neither born, nor does it die." (Kaṭh. Up. II. 18).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -889,9 +958,22 @@ Their beginninglessness is perceived (from scriptural passages like the followin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so also the fact of the flow of creation going on from all eternity, 'As the creator formed sun and moon formerly.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the beginninglessness of the stream of creation is (made out from the following and other scriptural passages): "The creator (i.e. Brahma) created the sun and the moon as before (i.e. on the occasion of a prior creation)" (M. Nār. V. 7); "Indeed, this was then undifferentiated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उनकी अनादिता का वर्णन मिलता भी है-जीव का जन्म और मृत्यु नहीं होती" सृष्टि प्रवाह की अनादिता भी जैसे- “ विधाता ने पूर्व कल्प के अनुसार सूर्य और चंद्र की सृष्टि की।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -902,16 +984,6 @@ so also the fact of the flow of creation going on from all eternity, 'As the cre
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 प्रतिकल्पम् अधीतस्यास्य वाक्यस्यार्थवत्त्वात् सृष्टेर् अनादित्व-सिद्धिः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the beginninglessness of the stream of creation is (made out from the following and other scriptural passages): "The creator (i.e. Brahma) created the sun and the moon as before (i.e. on the occasion of a prior creation)" (M. Nār. V. 7); "Indeed, this was then undifferentiated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उनकी अनादिता का वर्णन मिलता भी है-जीव का जन्म और मृत्यु नहीं होती" सृष्टि प्रवाह की अनादिता भी जैसे- “ विधाता ने पूर्व कल्प के अनुसार सूर्य और चंद्र की सृष्टि की।"
 </details>
 </details>
 
@@ -924,17 +996,14 @@ And the beginninglessness of the stream of creation is (made out from the follow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the text, 'Now all this was then undeveloped. It became developed by form and name' (Br̥. Up. I, 4, 7), states merely that the names and forms of the souls were developed, and this shows that the souls themselves existed from the beginning.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**तद्धेदं तर्ह्यव्याकृतमासीत्तन्नामरूपाभ्यां व्याक्रियत** (बृ.३-४-७) इति नामरूपव्याकरणमात्रश्रवणात् क्षेत्रज्ञानां स्वरूपानादित्वं सिद्धम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It has now been differentiated by means of names and forms." (Bṛih. Up. I. 4. 7). Thus the beginninglessness of the essential nature of the selves is established merely by the declaration in the scriptures of the differentiation by means of names and forms.
 </details>
@@ -945,6 +1014,12 @@ It has now been differentiated by means of names and forms." (Bṛih. Up. I. 4. 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**तद्धेदं तर्ह्यव्याकृतमासीत्तन्नामरूपाभ्यां व्याक्रियत** (बृ.३-४-७) इति नामरूपव्याकरणमात्रश्रवणात् क्षेत्रज्ञानां स्वरूपानादित्वं सिद्धम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्मृताव् अपि **प्रकृतिं पुरुषं चैव विद्ध्य् अनादी उभाव् अपि** (भ.गी. १३.१९) इति।
@@ -952,19 +1027,22 @@ It has now been differentiated by means of names and forms." (Bṛih. Up. I. 4. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti also says, 'Dost thou know both Prakr̥ti and the soul to be without beginning?' (Bha. Gī. XIII, 19.)
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Smṛiti also, it is declared: "And know that the prakṛiti and the puruṣha are both beginningless". (B. G. XIII. 19).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्मृतावपि **प्रकृतिं पुरुषं चैव विद्ध्यनादी उभावपि** (भ.गी.१३.१९) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Smṛiti also, it is declared: "And know that the prakṛiti and the puruṣha are both beginningless". (B. G. XIII. 19).
 </details>
 </details>
 
@@ -976,9 +1054,22 @@ In the Smṛiti also, it is declared: "And know that the prakṛiti and the puru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As Brahman thus differs in nature from everything else, possesses all powers, has no other motive than sport, and arranges the diversity of the creation in accordance with the different karman of the individual souls, Brahman alone can be the universal cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the Brahman alone is the cause of the world, on account of His being different from all things, on account of His being all-powerful, on account of His having sport as the only purpose (in the creation etc. of the world), and on account of His association with a variegated creation in accordance with the karmas of the individual selves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सब से विलक्षण और सर्व शक्ति संपन्न ब्रह्म एक मात्र लीला के प्रयोजन से, जीवों के कर्मानुसार विचित्र सृष्टि करते हैं, वे ही जगत के कारण हैं, यही मानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -989,16 +1080,6 @@ As Brahman thus differs in nature from everything else, possesses all powers, ha
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तत्-तत्-सूत्रोक्तान् अर्थान् यथा-क्रमं वदन्न् अधिकरणार्थम् उपसंहरति - **अत** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the Brahman alone is the cause of the world, on account of His being different from all things, on account of His being all-powerful, on account of His having sport as the only purpose (in the creation etc. of the world), and on account of His association with a variegated creation in accordance with the karmas of the individual selves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सब से विलक्षण और सर्व शक्ति संपन्न ब्रह्म एक मात्र लीला के प्रयोजन से, जीवों के कर्मानुसार विचित्र सृष्टि करते हैं, वे ही जगत के कारण हैं, यही मानना चाहिए।
 </details>
 </details>
 
@@ -1011,9 +1092,19 @@ Therefore, the Brahman alone is the cause of the world, on account of His being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 36\. And because all the attributes are proved (to be present in Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 36. Sarvadharmopapattescha (174)**
+
+(The Brahman is the cause of the world) because of (His) having all the qualities (required for being such a cause).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1031,13 +1122,6 @@ Therefore, the Brahman alone is the cause of the world, on account of His being 
 **॥ सर्वधर्मोपपत्तेश् च ॥**  
 इदं सूत्रं सर्वाधिकरण-शेषम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 36. Sarvadharmopapattescha (174)**
-
-(The Brahman is the cause of the world) because of (His) having all the qualities (required for being such a cause).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1049,9 +1133,24 @@ Therefore, the Brahman alone is the cause of the world, on account of His being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As all those attributes required to constitute causality which have been or will be shown to be absent in the Pradhāna, the atoms, and so on, can be shown to be present in Brahman, it remains a settled conclusion that Brahman only is the cause of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The deficiency of whatever qualities constituting the cause (of the world) was mentioned and will be mentioned in respect of the pradhāna, the atom etc.-the collection of all those qualities which bring about causality are present in the Brahman.858 Therefore it is established that the Brahman is the cause of the world.
+
+> **Note 858:** Here the conclusion is arrived at as a result of all the adhikaraṇas so far dealt with.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रधान और परमाणु को कारण बनाने में जो कारण धर्मों में असंगति होती है, उसे आगे बतलाया गया है। कारणता के उपपादक समस्त धर्म, ब्रह्म में ही उपपन्न होते हैं, इसलिए ब्रह्म ही जगत के कारण है यही निश्चित मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1146,18 +1245,6 @@ As all those attributes required to constitute causality which have been or will
 अन्यत्र तद्-विरहश् चेति ।  
 किञ्च स्वाप-शब्द ... [#missing 9 lines]
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The deficiency of whatever qualities constituting the cause (of the world) was mentioned and will be mentioned in respect of the pradhāna, the atom etc.-the collection of all those qualities which bring about causality are present in the Brahman.858 Therefore it is established that the Brahman is the cause of the world.
-
-> **Note 858:** Here the conclusion is arrived at as a result of all the adhikaraṇas so far dealt with.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रधान और परमाणु को कारण बनाने में जो कारण धर्मों में असंगति होती है, उसे आगे बतलाया गया है। कारणता के उपपादक समस्त धर्म, ब्रह्म में ही उपपन्न होते हैं, इसलिए ब्रह्म ही जगत के कारण है यही निश्चित मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1167,9 +1254,12 @@ The deficiency of whatever qualities constituting the cause (of the world) was m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'that which has the nature of depending on a motive.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

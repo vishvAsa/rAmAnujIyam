@@ -15,6 +15,8 @@ title = "३ स्व-रूपानुपपत्तिः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consider the following point also. Your theory is that 
@@ -22,6 +24,12 @@ Consider the following point also. Your theory is that
 > self-luminous consciousness, which is without object and without substrate,  
 > becomes, through the influence of an imperfection residing within itself,  
 > conscious of itself as connected with innumerous substrata and innumerous objects.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then again it is said that, on account of a misguiding thing resident in itself, this objectless and self-luminous experience which is not dependent upon anything else, realises itself as having an infinite number of abodes, and as having an infinite number of objects to experience; and here it has to be determined whether this misguiding thing, which is resident in that (experience) itself, is of the nature of a reality, or is of the nature of an unreality.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -38,11 +46,6 @@ Consider the following point also. Your theory is that
 निर्विषयेत्य्-आदि-परिपाटी-प्रकटनं कृतम् ।  
 यद् वा विषयाश्रय-भेदानाम् असत्त्व-प्रतिभासयोर् उक्तिर् दोष-कल्पना-कारणत्वेन कृता ।  
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then again it is said that, on account of a misguiding thing resident in itself, this objectless and self-luminous experience which is not dependent upon anything else, realises itself as having an infinite number of abodes, and as having an infinite number of objects to experience; and here it has to be determined whether this misguiding thing, which is resident in that (experience) itself, is of the nature of a reality, or is of the nature of an unreality.
-</details>
 </details>
 
 
@@ -54,9 +57,12 @@ Then again it is said that, on account of a misguiding thing resident in itself,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Is then, we ask, that imperfection residing within consciousness something real or something unreal?--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -73,10 +79,18 @@ Is then, we ask, that imperfection residing within consciousness something real 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The former alternative is excluded,  
 as not being admitted by yourself. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely, it is not a reality, inasmuch as it is not admitted. (by you) to be so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -88,11 +102,6 @@ as not being admitted by yourself.
 
 अनभ्युपगमाद् इति ।  
 परमार्थत्वे ह्य् अद्वैत-हानि-प्रसङ्ग इति भावः ।  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely, it is not a reality, inasmuch as it is not admitted. (by you) to be so.
 </details>
 </details>
 
@@ -107,10 +116,18 @@ Surely, it is not a reality, inasmuch as it is not admitted. (by you) to be so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we accept the latter alternative;  
 for if we did we should have to view that imperfection as being either a knowing subject, or an object of knowledge, or Knowing itself. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor is it an unreality.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -123,11 +140,6 @@ for if we did we should have to view that imperfection as being either a knowing
 अपरमार्थ-पक्षं दूषयितुं कोटि-त्रयम् एव संभावितम् इत्य् आह - तथा सतीति ।   
 अपरमार्थत्वात् मूल-दोषान्तरापेक्षा-ऽनवस्थेति दूषणं कोटि-त्रयस्यापि साधारणम् ।  
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor is it an unreality.
-</details>
 </details>
 
 
@@ -139,10 +151,22 @@ Nor is it an unreality.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now it cannot be 'Knowing,'  
 as you deny that there is any distinction in the nature of knowing;  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For if it were an unreality,145 it (viz. this misguiding thing) must be acknowledged to be either the knower, or the known object, or the knowledge. Surely, it is not knowledge, because distinctions in relation to the essential nature of knowledge (or consciousness) are not admitted (by you); and because also unreality is not admitted (by you) in relation to consciousness itself which forms the basis of illusion, lest such (an admission) should give room to the hypothesis of the Madhyamikas.146 The knower, the known object, and the knowledge (or consciousness) conditioned by them, (both), may themselves be characterised as constituting the misguiding error (for the reason that they are conditioned); but then they require another error at their root (to make them conditioned and erroneous); and thus arises a regressus in infinitum.
+
+> **Note 145:** The distinctions in the universe in the forms of the knower, the known object and the knowledge are held by the Advaitins to be due to maya. Consequently any unreal thing which is the result of such māyā or ignorance has to be made out either as the knower or as the known object or as the knowledge, which together make up the visible universe.
+
+> **Note 146:** The Madhyamikas are Nihilistic Buddhists. Vide Ved. Sūt. II. 2. 30. for a fuller discussion and criticism of their theory.
+</details>
 </details>
 
 <details><summary>Thibaut - Note</summary>
@@ -167,15 +191,6 @@ as you deny that there is any distinction in the nature of knowing;
 दृशि-स्वरूप-भेदानभ्युपगमाद् इति ।  
 अनवच्छिन्न-दृशि-द्वयानभ्युपगमाद् इत्य् अर्थः ।  
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For if it were an unreality,145 it (viz. this misguiding thing) must be acknowledged to be either the knower, or the known object, or the knowledge. Surely, it is not knowledge, because distinctions in relation to the essential nature of knowledge (or consciousness) are not admitted (by you); and because also unreality is not admitted (by you) in relation to consciousness itself which forms the basis of illusion, lest such (an admission) should give room to the hypothesis of the Madhyamikas.146 The knower, the known object, and the knowledge (or consciousness) conditioned by them, (both), may themselves be characterised as constituting the misguiding error (for the reason that they are conditioned); but then they require another error at their root (to make them conditioned and erroneous); and thus arises a regressus in infinitum.
-
-> **Note 145:** The distinctions in the universe in the forms of the knower, the known object and the knowledge are held by the Advaitins to be due to maya. Consequently any unreal thing which is the result of such māyā or ignorance has to be made out either as the knower or as the known object or as the knowledge, which together make up the visible universe.
-
-> **Note 146:** The Madhyamikas are Nihilistic Buddhists. Vide Ved. Sūt. II. 2. 30. for a fuller discussion and criticism of their theory.
-</details>
 </details>
 
 
@@ -188,11 +203,19 @@ For if it were an unreality,145 it (viz. this misguiding thing) must be acknowle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that 'Knowing,' which is the substrate of the imperfection,  
 cannot be held to be unreal,  
 because that would involve the acceptance of the Mādhyamika doctrine, viz. of a general void [fn_18].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निर्विषय और निराश्रय स्वप्रकाश अनुभूति, अपने आश्रय दोष से, अनंत आश्रय, अनंत विषयों का स्वयं अनुभव करती है इस कथन में जो आश्रय दोष की बात है, वह आश्रय दोष परमार्थिक है, या अपारमार्थिक यह विवेचनीय विषय है। पारमार्थिक तो हो नहीं सकता क्योंकि दोष की सत्यता संभव नहीं है।
+</details>
 </details>
 
 <details><summary>Thibaut - Note</summary>
@@ -209,11 +232,6 @@ And if, on the other hand, we should say that the Consciousness in which the imp
 
 अनवच्छिन्न-पक्षे स्वरूप-दृशि-पक्षं दूषयति - भ्रमेति ।  
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निर्विषय और निराश्रय स्वप्रकाश अनुभूति, अपने आश्रय दोष से, अनंत आश्रय, अनंत विषयों का स्वयं अनुभव करती है इस कथन में जो आश्रय दोष की बात है, वह आश्रय दोष परमार्थिक है, या अपारमार्थिक यह विवेचनीय विषय है। पारमार्थिक तो हो नहीं सकता क्योंकि दोष की सत्यता संभव नहीं है।
-</details>
 </details>
 
 
@@ -227,10 +245,18 @@ And if, on the other hand, we should say that the Consciousness in which the imp
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if knowers, objects of knowledge and knowing as determined by those two are fictitious, i.e. unreal,  
 we have to assume another fundamental imperfection, and are thus driven into a _regressuss in infinitum_.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपारमार्थिक भी नहीं है, क्योंकि ऐसा मानने में प्रश्न होता है कि, वह दोष द्रष्टा है, दृश्य हैं, या दृशि (ज्ञान) है? दृशि तो हो नहीं सकता क्योंकि उसमें भेद की सम्भावना नहीं है। यदि भ्रांति के आश्रय भूत दृशि (ज्ञान) के भेद स्वीकार लिए जाये तो, वह बौद्धमत की बात हो जायगी, जिससे उसकी अयथार्थता नहीं मानी जा सकती। द्रष्टा, दृश्य और दृशि जब काल्पनिक हैं, तो उसका मूलभूत कोई दोष अवश्य होना चाहिए, तथा उस मूल दोष का भी कोई मूल दोष होना चाहिए, ऐसी अनवस्था होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -251,11 +277,6 @@ we have to assume another fundamental imperfection, and are thus driven into a _
 अतो ऽवच्छिन्न-पक्षे न विकल्पितम्;  
 स्वरूपातिरिक्त-पक्षे ऽनवस्थोक्ता ।  
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपारमार्थिक भी नहीं है, क्योंकि ऐसा मानने में प्रश्न होता है कि, वह दोष द्रष्टा है, दृश्य हैं, या दृशि (ज्ञान) है? दृशि तो हो नहीं सकता क्योंकि उसमें भेद की सम्भावना नहीं है। यदि भ्रांति के आश्रय भूत दृशि (ज्ञान) के भेद स्वीकार लिए जाये तो, वह बौद्धमत की बात हो जायगी, जिससे उसकी अयथार्थता नहीं मानी जा सकती। द्रष्टा, दृश्य और दृशि जब काल्पनिक हैं, तो उसका मूलभूत कोई दोष अवश्य होना चाहिए, तथा उस मूल दोष का भी कोई मूल दोष होना चाहिए, ऐसी अनवस्था होती है।
-</details>
 </details>
 
 ## न स्वतः
@@ -270,12 +291,20 @@ we have to assume another fundamental imperfection, and are thus driven into a _
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To avoid this difficulty,  
 it might now be said that 
 
 > real consciousness itself, which constitutes Brahman's nature, is that imperfection.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And then, wishing to avoid this (difficulty), you may say that the really existent experience itself, which is the same as the Brahman, forms this misguiding error.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -293,11 +322,6 @@ it might now be said that
 इत्य् एतद्-दोष-परिजिहीर्षयेत्य् अर्थः ।  
 अनुभूतेर् एव दोषत्वान् नाद्वैत-हानिः, तस्याः पारमार्थ्यात् नानवस्थेति च भावः ।  
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And then, wishing to avoid this (difficulty), you may say that the really existent experience itself, which is the same as the Brahman, forms this misguiding error.
-</details>
 </details>
 
 
@@ -309,10 +333,18 @@ And then, wishing to avoid this (difficulty), you may say that the really existe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if Brahman itself constitutes the imperfection,  
 then Brahman is the basis of the appearance of a world, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if the Brahman Himself form the misguiding error, then, the appearance of the phenomenal universe would itself be dependent upon that (Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -324,11 +356,6 @@ then Brahman is the basis of the appearance of a world,
 
 एतद् दूषयति - ब्रह्मैवेति ।  
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if the Brahman Himself form the misguiding error, then, the appearance of the phenomenal universe would itself be dependent upon that (Brahman).
-</details>
 </details>
 
 
@@ -339,9 +366,22 @@ And if the Brahman Himself form the misguiding error, then, the appearance of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it is gratuitous to assume an additional avidyā to account for the world. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is the use of assuming (in such a case) another avidya (or ignorance) which is similar in nature to the phenomenal universe?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस अनवस्था के निवारण के लिए यदि ब्रह्मरूप सत्य अनुभूति को ही दोष माना जाय तो वह ब्रह्म ही दोष हुआ, फिर प्रपंचमय सारे जगत के लिए, जो कि ब्रह्ममूलक ही है, किसी अन्य अविद्या नाम दोष की कल्पना की आवश्यकता ही क्या है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -352,16 +392,6 @@ and it is gratuitous to assume an additional avidyā to account for the world.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अपारमार्थ्याद् दोषान्तर-सापेक्षत्व-साम्यम् अभिप्रेत्य प्रपञ्च-तुल्य-शब्द उक्तः ।  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is the use of assuming (in such a case) another avidya (or ignorance) which is similar in nature to the phenomenal universe?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस अनवस्था के निवारण के लिए यदि ब्रह्मरूप सत्य अनुभूति को ही दोष माना जाय तो वह ब्रह्म ही दोष हुआ, फिर प्रपंचमय सारे जगत के लिए, जो कि ब्रह्ममूलक ही है, किसी अन्य अविद्या नाम दोष की कल्पना की आवश्यकता ही क्या है?
 </details>
 </details>
 
@@ -375,19 +405,15 @@ What is the use of assuming (in such a case) another avidya (or ignorance) which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, as Brahman is eternal,  
 it would follow from this hypothesis that no release could ever take place. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्मणो दोषत्वे सति  
-तस्य नित्यत्वेनानिर्मोक्षश् च स्यात्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If the Brahman Himself have the character of the misguiding error, (then), owing to His eternity, there would be no final release (to the individual self).
 </details>
@@ -395,6 +421,13 @@ If the Brahman Himself have the character of the misguiding error, (then), owing
 <details><summary>ललित-कृष्णः</summary>
 
 ब्रह्म की दोषता सिद्ध हो जाने से, उसकी स्वाभाविक नित्यता के कारण दोष से कभी मोक्ष तो हो न सकेगा। इसलिए जब तक ब्रह्म से भिन्न किसी दोष नामक वस्तु को नहीं माना जाया, तब तक जगत को मिथ्या या भ्रांत नहीं कहा जा सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्मणो दोषत्वे सति  
+तस्य नित्यत्वेनानिर्मोक्षश् च स्यात्। 
 </details>
 </details>
 
@@ -407,9 +440,17 @@ If the Brahman Himself have the character of the misguiding error, (then), owing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Unless, therefore, you admit a real imperfection apart from Brahman, you are unable to account for the great world-error.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, as long as a real misguiding error, different from the Brahman Himself, is not admitted, so long it is not possible to explain (the theory of) illusion.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -477,10 +518,5 @@ Unless, therefore, you admit a real imperfection apart from Brahman, you are una
 
 "स्वरूपानादित्व-स्व-पर-घटेन दुर्घटनता प्रवाहानादित्वं पुनर् इति चतस्रो हि गतयः ।  
 असत्य् अविद्याया गदितुम् अनवस्था-परिहृतौ मतास् त्व् एतास् तुल्याः स्फुटम् असद्-अधिष्ठान-सरणौ ॥" इति ॥  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, as long as a real misguiding error, different from the Brahman Himself, is not admitted, so long it is not possible to explain (the theory of) illusion.
 </details>
 </details>

@@ -17,9 +17,21 @@ title = "०६ शमदमद्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 27\. But all the same he must be possessed of calmness, subjection of the senses, &c., since those are enjoined as auxiliaries to that,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA VI — ŚAMADAMĀDYADHIKARAṆA**
+
+**Sūtra 27. Śamadamādyupetassyāttathāpi tu tadvidhestadaṅgatayā teshāmapyavaśyānushṭheyatvāt (445)**
+
+Even so (i.e., even when one is engaged in sacrifices etc. as a householder), one should be associated with tranquillity and self-restraint, owing to their being enjoined in the scripture as accessory to that (vidyā) and having necessarily to be practised.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -31,15 +43,6 @@ title = "०६ शमदमद्यधिकरणम्"
 
 **शम-दमाद्य्-उपेतः स्यात् तथापि तु तद्-विधेस्** तद्-अङ्गतया तेषाम् अप्य् अवश्यानुष्ठेयत्वात् ॥ 3-4-27 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA VI — ŚAMADAMĀDYADHIKARAṆA**
-
-**Sūtra 27. Śamadamādyupetassyāttathāpi tu tadvidhestadaṅgatayā teshāmapyavaśyānushṭheyatvāt (445)**
-
-Even so (i.e., even when one is engaged in sacrifices etc. as a householder), one should be associated with tranquillity and self-restraint, owing to their being enjoined in the scripture as accessory to that (vidyā) and having necessarily to be practised.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -49,9 +52,12 @@ Even so (i.e., even when one is engaged in sacrifices etc. as a householder), on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > and must necessarily be accomplished.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -71,9 +77,22 @@ Even so (i.e., even when one is engaged in sacrifices etc. as a householder), on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question is whether the householder also must practise calmness and so on, or not. The Pūrvapakshin says he must not, since the performance of works implies the activity of the outer and inner organs of action, and since calmness and so on are of an exactly opposite nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to the consideration whether or not tranquillity and self-restraint etc. have to be practised by householders, (it is urged that) these need not be practised, because the performance of works has the nature of the activities of the external and internal sense-organs and because also tranquillity and self-restraint etc. have a nature which is contrary to those activities.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गृहस्थ के लिए शमदम आदि साधन भी अनुष्ठेय हैं या नहीं? इस संशय पर विचारने पर समझ में आता है कि कर्मानुष्ठान तो बाह्य और आभ्यंतर साधनों द्वारा साध्य हैं तथा शमदम आदि इसके विपरीत हैं, इसलिए गृहस्थों द्वारा वे साध्य नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -98,16 +117,6 @@ The question is whether the householder also must practise calmness and so on, o
 सर्व-शान्तिश् चेद् विरोधाद् अनुपादेयानि,  
 न चेद् अविरोधात् गृहस्थस्याप्य् उपादेयानि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to the consideration whether or not tranquillity and self-restraint etc. have to be practised by householders, (it is urged that) these need not be practised, because the performance of works has the nature of the activities of the external and internal sense-organs and because also tranquillity and self-restraint etc. have a nature which is contrary to those activities.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-गृहस्थ के लिए शमदम आदि साधन भी अनुष्ठेय हैं या नहीं? इस संशय पर विचारने पर समझ में आता है कि कर्मानुष्ठान तो बाह्य और आभ्यंतर साधनों द्वारा साध्य हैं तथा शमदम आदि इसके विपरीत हैं, इसलिए गृहस्थों द्वारा वे साध्य नहीं हैं।
-</details>
 </details>
 
 ## सिद्धान्तार्थः
@@ -119,17 +128,14 @@ In regard to the consideration whether or not tranquillity and self-restraint et
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This view the Sūtra sets aside.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्त उच्यते ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, the reply is given as follows.
 </details>
@@ -137,6 +143,12 @@ If it be so arrived at, the reply is given as follows.
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त मत पर सिद्धान्त कहते हैं—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति प्राप्त उच्यते ॥
 </details>
 </details>
 
@@ -154,9 +166,22 @@ If it be so arrived at, the reply is given as follows.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The householder also, although engaged in outward activity, must, in so far as he possesses knowledge, practise calmness of mind and the rest also; for these qualities or states are by Scripture enjoined as auxiliaries to knowledge, 'Therefore he who knows this, having become calm, subdued, satisfied, patient, and collected, should see the Self in Self (Br̥. Up. IV, 4, 23).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt, the householder is engaged in the performance of works, which are the activities of the sense-organs; nevertheless, he, the possessor of vidyā, "should be associated with tranquillity, self-restraint etc." Why? "Because of their being enjoined in the scripture as accessories to that"; that is, because they are enjoined as the accessories to vidyā, as in the following passage: "Therefore (i.e., because the knower of the Brahman has this glory), one who knows thus, being tranquilled in mind, with the senses restrained, having given up desires, resigned and patient, and absorbed in abstract meditation, should see the Self in (his own) self, indeed" (Bṛih. Up. IV. 4. 23).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि गृहस्थ करणव्यापार रूप कर्मों में ही प्रवृत्त होते हैं फिर भी वे गृहस्थ साधक शमदम आदि साधन कर सकते हैं, विद्या के अंगरूप से उनकी विधि कही गई है—"ऐसे ज्ञानी पुरुष शांत, दांत, उपरति, तितिक्षु और समाहित होकर स्वतः ही आत्मस्वरूप का दर्शन करते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -168,16 +193,6 @@ The householder also, although engaged in outward activity, must, in so far as h
 
 **यद्य् अपीत्यादि** – विहितत्वाद् दृष्ट-मुखेनोपकारकत्वाच् च शमाद्य् अनुष्ठेयम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt, the householder is engaged in the performance of works, which are the activities of the sense-organs; nevertheless, he, the possessor of vidyā, "should be associated with tranquillity, self-restraint etc." Why? "Because of their being enjoined in the scripture as accessories to that"; that is, because they are enjoined as the accessories to vidyā, as in the following passage: "Therefore (i.e., because the knower of the Brahman has this glory), one who knows thus, being tranquilled in mind, with the senses restrained, having given up desires, resigned and patient, and absorbed in abstract meditation, should see the Self in (his own) self, indeed" (Bṛih. Up. IV. 4. 23).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि गृहस्थ करणव्यापार रूप कर्मों में ही प्रवृत्त होते हैं फिर भी वे गृहस्थ साधक शमदम आदि साधन कर सकते हैं, विद्या के अंगरूप से उनकी विधि कही गई है—"ऐसे ज्ञानी पुरुष शांत, दांत, उपरति, तितिक्षु और समाहित होकर स्वतः ही आत्मस्वरूप का दर्शन करते हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -188,17 +203,14 @@ No doubt, the householder is engaged in the performance of works, which are the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As calmness of mind and the rest are seen, in so far as implying composure and concentration of mind, to promote the origination of knowledge, they also must necessarily be aimed at and practised.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्योत्पत्तेश्चित्तसमाधानरूपत्वेन दृष्टपरिकरत्वाच्छमादीनां, विद्यानिर्वृत्तये तेषां – शमादीनामप्यवश्यानुष्ठेयत्वाच्च तान्यप्यनुष्ठेयानि ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because, for producing vidyā, tranquillity etc., by reason of their being of the nature of concentration of the mind, are seen to be the subordinate materials therefor: because also to accomplish vidyā, they, that is, tranquillity etc., have necessarily to be practised, they also have to be necessarily practised.
 </details>
@@ -206,6 +218,12 @@ Because, for producing vidyā, tranquillity etc., by reason of their being of th
 <details><summary>ललित-कृष्णः</summary>
 
 ज्ञानोत्पत्ति अर्थात् चित्त समाधानात्मक ज्ञान साधन में, शमदम आदि की प्रत्यक्ष उपयोगिता देखी जाती है। विद्या की उत्पत्ति के लिए शमदम आदि के अनुष्ठान की आवश्यकता है, इसलिए भी उनका अनुष्ठान आवश्यक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विद्योत्पत्तेश्चित्तसमाधानरूपत्वेन दृष्टपरिकरत्वाच्छमादीनां, विद्यानिर्वृत्तये तेषां – शमादीनामप्यवश्यानुष्ठेयत्वाच्च तान्यप्यनुष्ठेयानि ।
 </details>
 </details>
 
@@ -219,17 +237,14 @@ Because, for producing vidyā, tranquillity etc., by reason of their being of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that between works on the one side and calmness and so on on the other, there is an absolute antagonism; for the two have different spheres of application. Activity of the organs of action is the proper thing in the case of works enjoined;
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च करणव्यापारतद्विपर्ययरूपत्वेन कर्मणां शमदमादीनां च परस्परविरोधः भिन्नविषयत्वात् विहितेषु करणव्यापारः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 There is no mutual opposition between works and tranquillity, self-restraint etc. by reason of (the former) being the activities of sense-organs and (the latter) being what is opposite thereto, because they relate to different things. The activities of the sense-organs take place in relation to works enjoined,
 </details>
@@ -240,6 +255,12 @@ There is no mutual opposition between works and tranquillity, self-restraint etc
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च करणव्यापारतद्विपर्ययरूपत्वेन कर्मणां शमदमादीनां च परस्परविरोधः भिन्नविषयत्वात् विहितेषु करणव्यापारः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविहितेषु प्रयोजन-शून्येषु च तद्-उपशम इति ।
@@ -247,9 +268,22 @@ There is no mutual opposition between works and tranquillity, self-restraint etc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 quiescence in the case of works not enjoined and such as have no definite purpose.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+while in relation to those which are not enjoined and those which are devoid of any use, there is cessation of those (activities).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा निष्प्रयोजन इंद्रियों के व्यापार की निवृत्ति को उपशम कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -272,16 +306,6 @@ quiescence in the case of works not enjoined and such as have no definite purpos
 यद् वा **अविहितेषु** – अविहिताप्रतिषिद्धेषु,  
 **प्रयोजन-शून्येषु** – मुमुक्षोः प्रयोजन-शून्यानि काम्य-कर्माणि तेष्व् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-while in relation to those which are not enjoined and those which are devoid of any use, there is cessation of those (activities).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा निष्प्रयोजन इंद्रियों के व्यापार की निवृत्ति को उपशम कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -291,17 +315,14 @@ while in relation to those which are not enjoined and those which are devoid of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor also can it be objected that in the case of works implying the activity of organs, calmness of mind and so on are impossible, the mind then being necessarily engrossed by the impressions of the present work and its surroundings;
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च करणव्यापाररूपकर्मसु वर्तमानस्य वासनावशाच्छमादीनामुपादेयत्वासम्भवः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It should not be said that for him who is engaged in works which have the nature of the activities of sense-organs there is no chance of the taking up of tranquillity etc., because of the force of the innate impressions of (his) karma;
 </details>
@@ -309,6 +330,12 @@ It should not be said that for him who is engaged in works which have the nature
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा नहीं है कि करण-व्यापार रूप कर्मों में लगे रहने के कारण वासनावश शमदम आदि ही का पालन किया जा सके,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च करणव्यापाररूपकर्मसु वर्तमानस्य वासनावशाच्छमादीनामुपादेयत्वासम्भवः;
 </details>
 </details>
 
@@ -320,17 +347,14 @@ It should not be said that for him who is engaged in works which have the nature
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for works enjoined by Scripture have the power of pleasing the Supreme Person, and hence, through his grace, to cause the destruction of all mental impressions obstructive of calmness and concentration of mind.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विहितानां कर्मणां परमपुरुषाराधनतया तत्प्रसादद्वारेण निखिलविपरीतवासनोच्छेदहेतुत्वात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 for works that are enjoined are of the nature of being the worship of the Supreme Brahman, and hence, through pleasing Him, they are the means of destroying all hostile innate impressions.
 </details>
@@ -341,6 +365,12 @@ for works that are enjoined are of the nature of being the worship of the Suprem
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विहितानां कर्मणां परमपुरुषाराधनतया तत्प्रसादद्वारेण निखिलविपरीतवासनोच्छेदहेतुत्वात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो गृहस्थस्य शम-दमादयो ऽप्य् अनुष्ठेयाः ॥ २७ ॥
@@ -348,9 +378,24 @@ for works that are enjoined are of the nature of being the worship of the Suprem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence calmness of mind and the rest are to be aimed at and practised by householders also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, so far as the householder is concerned, tranquillity, self-restraint etc. have also to be practised. (Note 1206)
+
+> **Note 1206:** The tranquillity and self-restraint mentioned here are of a higher order than those of Muṇḍ. Up. (I. 2. 13). The former are among the auxiliaries of vidyā, while the latter refer to one who seeks vidyā. See Vol. I, p. 9. Works and meditation, being performed at different times, are not opposed to each other.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए गृहस्थ से भी शमदम आदि अनुष्ठेय हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -377,18 +422,6 @@ Hence calmness of mind and the rest are to be aimed at and practised by househol
 तद्-अभ्युपगमे ऽप्य् यज्ञादीनां शमादीनां चोपादेयता-समर्थनस्य मिथस् तादर्थ्याभावात्  
 सूत्र-द्वयस्यैकाधिकरण्यम् अयुक्तम् ॥ 27 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, so far as the householder is concerned, tranquillity, self-restraint etc. have also to be practised. (Note 1206)
-
-> **Note 1206:** The tranquillity and self-restraint mentioned here are of a higher order than those of Muṇḍ. Up. (I. 2. 13). The former are among the auxiliaries of vidyā, while the latter refer to one who seeks vidyā. See Vol. I, p. 9. Works and meditation, being performed at different times, are not opposed to each other.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए गृहस्थ से भी शमदम आदि अनुष्ठेय हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -398,9 +431,12 @@ Therefore, so far as the householder is concerned, tranquillity, self-restraint 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'calmness' and so on.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

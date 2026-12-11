@@ -19,23 +19,14 @@ title = "१६ अदृश्यत्वादिगुणकाधिकर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 22\. That which possesses the qualities of invisibility, &c., on account of the declaration of attributes.
 </details>
 
-<details><summary>मूलम्</summary>
-
-५४. अदृश्यत्वादिगुणको धर्मोक्तेः ॥ १-२-२२ ॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-अदृश्यत्वादि-गुणको धर्मोक्तेः ॥ १-२-२२ ॥  
-आथर्वणिका अधीयते ... ... अतो ऽत्राक्षर-शब्दो भूत-सूक्ष्मम् अचेतनं ब्रूते ॥ २२ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA V: ADṚŚYATVĀDIGUṆAKĀDHIKARAṆA**
 
@@ -52,6 +43,18 @@ That Being who is characterised by invisibility and other such attributes (is th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+५४. अदृश्यत्वादिगुणको धर्मोक्तेः ॥ १-२-२२ ॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+अदृश्यत्वादि-गुणको धर्मोक्तेः ॥ १-२-२२ ॥  
+आथर्वणिका अधीयते ... ... अतो ऽत्राक्षर-शब्दो भूत-सूक्ष्मम् अचेतनं ब्रूते ॥ २२ ॥
+</details>
+</details>
+
 ## विषयवाक्यप्रदर्शनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -65,9 +68,22 @@ That Being who is characterised by invisibility and other such attributes (is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Ātharvaṇikas read in their text, 'The higher knowledge is that by which that Indestructible is apprehended. That which is invisible, unseizable, without origin and qualities, &c.,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Ātharvaṇikas read in their scriptures thus:—"And that is the higher knowledge (vidyā) by which that Akṣara (or Indestructible Being) is known—that (Being) which is invisible, which cannot be seized, which has no family (or which has no name), which has no colour, no eyes, no ears: That which has no hands and no feet,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आथर्वणिक शाखा में कहा गया कि—"अब पराविद्या का व्याख्यान किया जावेगा, जिससे अक्षर पुरुष का ज्ञान होता है, जो अदृश्य, अग्राह्य, गोत्र-वर्ण रहित, नेत्र-कर्ण रहित, हस्त-पाद रहित,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -87,16 +103,6 @@ The Ātharvaṇikas read in their text, 'The higher knowledge is that by which t
 यद् वा **अद्रेश्यम्** - ज्ञानेन्द्रियाविषयः ।  
 **अग्राह्यम्** - पाण्यादि-कार्य-हानोपादानाद्य्-अविषयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Ātharvaṇikas read in their scriptures thus:—"And that is the higher knowledge (vidyā) by which that Akṣara (or Indestructible Being) is known—that (Being) which is invisible, which cannot be seized, which has no family (or which has no name), which has no colour, no eyes, no ears: That which has no hands and no feet,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आथर्वणिक शाखा में कहा गया कि—"अब पराविद्या का व्याख्यान किया जावेगा, जिससे अक्षर पुरुष का ज्ञान होता है, जो अदृश्य, अग्राह्य, गोत्र-वर्ण रहित, नेत्र-कर्ण रहित, हस्त-पाद रहित,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -109,17 +115,14 @@ The Ātharvaṇikas read in their scriptures thus:—"And that is the higher kno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that it is which the wise regard as the source of all beings';
 </details>
 
-<details><summary>मूलम्</summary>
-
-नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं यद्भूतयोनिं परिपश्यन्ति धीराः (मु.१.१.५,६) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and That which the wise see as the source of all beings, is the eternal, the omnipresent, the all-pervading, the extremely subtle, and the imperishable One." (Muṇḍ. Up. I. 1. 6).
 </details>
@@ -127,6 +130,12 @@ and That which the wise see as the source of all beings, is the eternal, the omn
 <details><summary>ललित-कृष्णः</summary>
 
 नित्य, विभु, सर्वगत, अतिसूक्ष्म और अव्यय है, उस भूतयोनि का धीर लोग दर्शन करते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नित्यं विभुं सर्वगतं सुसूक्ष्मं तदव्ययं यद्भूतयोनिं परिपश्यन्ति धीराः (मु.१.१.५,६) इति;
 </details>
 </details>
 
@@ -140,17 +149,14 @@ and That which the wise see as the source of all beings, is the eternal, the omn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and further on, 'That which is higher than the high Imperishable' (Mu. Up. I, 1, 5, 6; II, 1, 2).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथोत्तरत्र अक्षरात्परतः परः (मु.२.१.२) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, (they read) further on:—"He is higher than what is beyond the akṣara (akṣarāt parataḥ paraḥ)." (Muṇḍ. Up. II. 1. 2).
 </details>
@@ -158,6 +164,12 @@ Similarly, (they read) further on:—"He is higher than what is beyond the akṣ
 <details><summary>ललित-कृष्णः</summary>
 
 इसके बाद कहा गया कि—"वह अक्षर से भी पर है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथोत्तरत्र अक्षरात्परतः परः (मु.२.१.२) इति।
 </details>
 </details>
 
@@ -172,9 +184,22 @@ Similarly, (they read) further on:—"He is higher than what is beyond the akṣ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether the Indestructible, possessing the qualities of imperceptibility, &c., and that which is higher than the Indestructible, should be taken to denote the Pradhāna and the soul of the Sānkhyas, or whether both denote the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether the akṣara, possessing invisibility and other such attributes, and the Being, which is higher than what is beyond the akṣara, are (respectively) the prakṛti (i.e., material Nature) and the puruṣa (i.e., the individual self), or whether it is the Supreme Self Himself (who is so mentioned) in both (the contexts).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि अदृश्यत्व आदि गुण वाला अक्षर तथा अक्षर से परतत्त्व कौन है—प्रकृति-पुरुष अथवा परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -202,16 +227,6 @@ The doubt here arises whether the Indestructible, possessing the qualities of im
 निषिध्यमानं दृश्यत्वादिकम् अपि नाचेतनोपस्थापकम् इत्य् अदृश्यत्वादि-गुणकः परमात्मा;  
 परमात्मनश् च परान्तरासम्भवात् अक्षरात् परतः परश् च परमात्मेति फलितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether the akṣara, possessing invisibility and other such attributes, and the Being, which is higher than what is beyond the akṣara, are (respectively) the prakṛti (i.e., material Nature) and the puruṣa (i.e., the individual self), or whether it is the Supreme Self Himself (who is so mentioned) in both (the contexts).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि अदृश्यत्व आदि गुण वाला अक्षर तथा अक्षर से परतत्त्व कौन है—प्रकृति-पुरुष अथवा परमात्मा?
-</details>
 </details>
 
 ## सयुक्तिकः पूर्वपक्षः
@@ -236,17 +251,14 @@ Here the doubt is raised whether the akṣara, possessing invisibility and other
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The Pūrvapakshin maintains the former alternative.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रकृतिपुरुषाविति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is perhaps held to be right that they are the prakṛti and the puruṣa. Why?
 </details>
@@ -254,6 +266,12 @@ It is perhaps held to be right that they are the prakṛti and the puruṣa. Why
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि प्रकृति-पुरुष हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृतिपुरुषाविति।
 </details>
 </details>
 
@@ -280,9 +298,22 @@ It is perhaps held to be right that they are the prakṛti and the puruṣa. Why
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, while in the text last discussed there is mentioned a special attribute of an intelligent being, viz. in the clause 'unseen but a seer', no similar attribute is stated in the former of the two texts under discussion, and the latter text clearly describes the collective individual soul, which is higher than the imperishable Pradhāna, which itself is higher than all its effects.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because in regard to this akṣara here, there is no predication of any of those special attributes of an intelligent being, such as the character of being the seer, etc., as there is in passages like "He sees without being seen" (Bṛih. Up. III. 7. 23). And in the statement—"He is higher than the superior akṣara (akṣarāt parataḥ paraḥ)" (Muṇḍ. Up. II. 1. 2), the individual soul, who is higher than the undifferentiated prakṛti (or material Nature) which is above all modifications, is referred to as the samaṣṭi-puruṣa (or the aggregate of individual selves).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि—"वह दीखते नहीं पर द्रष्टा हैं" इत्यादि में चेतन धर्म सापेक्ष है, पर यहाँ तो चेतन धर्म सापेक्ष नहीं है अपितु—"पर अक्षर से भी पर है" इत्यादि में समस्त विकारों से परभूत अक्षर से श्रेष्ठ देहाधिपति पुरुष का ही प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -316,16 +347,6 @@ For, he says, while in the text last discussed there is mentioned a special attr
 **सर्वस्माद् विकारात् पर-भूताद् अक्षराद् इति** - समान-विभक्ति-निर्देश-स्वारस्यात्,  
 परतो ऽक्षराद् इति सामानाधिकरण्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because in regard to this akṣara here, there is no predication of any of those special attributes of an intelligent being, such as the character of being the seer, etc., as there is in passages like "He sees without being seen" (Bṛih. Up. III. 7. 23). And in the statement—"He is higher than the superior akṣara (akṣarāt parataḥ paraḥ)" (Muṇḍ. Up. II. 1. 2), the individual soul, who is higher than the undifferentiated prakṛti (or material Nature) which is above all modifications, is referred to as the samaṣṭi-puruṣa (or the aggregate of individual selves).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि—"वह दीखते नहीं पर द्रष्टा हैं" इत्यादि में चेतन धर्म सापेक्ष है, पर यहाँ तो चेतन धर्म सापेक्ष नहीं है अपितु—"पर अक्षर से भी पर है" इत्यादि में समस्त विकारों से परभूत अक्षर से श्रेष्ठ देहाधिपति पुरुष का ही प्रतिपादन किया गया है।
-</details>
 </details>
 
 ## दृष्टान्तस्य चेतनकारणत्वानुगुण्यम्
@@ -337,9 +358,22 @@ Because in regard to this akṣara here, there is no predication of any of those
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The reasons for this decision are as follows: --
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -363,16 +397,6 @@ The reasons for this decision are as follows: --
 तस्यैव सूक्ष्मावस्थस्यादृश्यत्वादौ च सम्भवति,  
 विजातीय-धर्म्य्-अन्तर-कल्पने गौरव-प्रसङ्गात् तत्-परत्वाश्रयणम् अयुक्तम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -384,23 +408,14 @@ What is said is this.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Colour and so on reside in the gross forms of non-intelligent matter, viz. the elements, earth, and so on. When, therefore, visibility and so on are expressly negatived, such negation suggests a non-sentient thing cognate to earth, &c., but of a subtle kind, and such a thing is no other than the Pradhāna.
 </details>
 
-<details><summary>मूलम्</summary>
-
-रूपादिमत्स्थूलरूपाचेतनपृथिव्यादिभूताश्रयं दृश्यत्वादिकं प्रतिषिध्यमानं पृथिव्यादिसजातीय-सूक्ष्मरूपाचेतनमेव उपस्थापयति, तच्च प्रधानमेव।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-दृश्यत्वादि-निषेधाद् रूपादिवद् अचेतनत्वम् अपि निवर्तत इत्य् अत्राह - **तच् चेति** ।  
-न दृश्यत्वादि-व्याप्यम् अचेतनत्वम्, मन आदौ व्यभिचाराद् इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The negation of visibility and the other qualities inherent in the non-intelligent earth and the other elements, which possess form (or colour) etc., in their gross condition, posits certainly that (other) non-intelligent thing which is in the subtle condition and is of the same kind as the earth and the other elements. (Note 453) And that (non-intelligent thing) is nothing other than the pradhāna (or material Nature).
 
@@ -413,6 +428,18 @@ The negation of visibility and the other qualities inherent in the non-intellige
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+रूपादिमत्स्थूलरूपाचेतनपृथिव्यादिभूताश्रयं दृश्यत्वादिकं प्रतिषिध्यमानं पृथिव्यादिसजातीय-सूक्ष्मरूपाचेतनमेव उपस्थापयति, तच्च प्रधानमेव।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+दृश्यत्वादि-निषेधाद् रूपादिवद् अचेतनत्वम् अपि निवर्तत इत्य् अत्राह - **तच् चेति** ।  
+न दृश्यत्वादि-व्याप्यम् अचेतनत्वम्, मन आदौ व्यभिचाराद् इति भावः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात् परत्वं च समष्टि-पुरुषस्यैव प्रसिद्धम्।
@@ -420,9 +447,22 @@ The negation of visibility and the other qualities inherent in the non-intellige
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as something higher than this Pradhāna there are known the collective souls only,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, it is very well known that the quality of being higher than that (pradhāna) belongs only to the samaṣṭi-puruṣa (or the aggregate of individual selves).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस प्रधान से पर समष्टि पुरुष ही प्रसिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -433,16 +473,6 @@ And as something higher than this Pradhāna there are known the collective souls
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अदृश्यत्वादि-गुणकस्य प्रधानत्व-समर्थनम् उपजीव्य अक्षरात् परतः परस्य जीवत्वम् आह - **तस्माद् इति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, it is very well known that the quality of being higher than that (pradhāna) belongs only to the samaṣṭi-puruṣa (or the aggregate of individual selves).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस प्रधान से पर समष्टि पुरुष ही प्रसिद्ध है।
 </details>
 </details>
 
@@ -456,9 +486,24 @@ Moreover, it is very well known that the quality of being higher than that (prad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 under whose guidance the Pradhāna gives birth to all its effects, from the so-called Mahat downwards to individual things. This interpretation is confirmed by the comparisons set forth in the next śloka, 'As the spider sends forth and draws in its threads, as plants spring from the earth,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the pradhāna, abided in (or governed) by that (puruṣa), evolves all the modifications beginning with the 'great principle' and ending with the 'particular principles'. (Note 454) Accordingly, here in this context, the following illustrative examples are given—"Just as the spider sends out and draws in its thread, just as medicinal herbs grow out of the earth,
+
+> **Note 454:** Vide Vol. I, Notes 91, 169 and 170.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रधान, उस पुरुष से अधिष्ठित होकर महत्तत्त्व से लेकर विशेष (स्थूल) तक समस्त विकारों का प्रसव करती है। इस विषय में दृष्टान्त भी दिया गया है—"जैसे ऊर्णनाभि (मकड़ी) स्वतः ही जाल की सृष्टि और संहार करती है, वैसे ही पृथ्वी में वृक्षादिकों की स्वाभाविक सृष्टि होती है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -476,18 +521,6 @@ under whose guidance the Pradhāna gives birth to all its effects, from the so-c
 **यथोर्णनाभिर् इति** चेतन-दृष्टान्तः कथम् इत्य् अत्राह - **तद्-अधिष्ठितं चेति** ।  
 अनधिष्ठितत्वे ऽपि दृष्टान्तो ऽस्ति, **यथा पृथिव्याम् इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the pradhāna, abided in (or governed) by that (puruṣa), evolves all the modifications beginning with the 'great principle' and ending with the 'particular principles'. (Note 454) Accordingly, here in this context, the following illustrative examples are given—"Just as the spider sends out and draws in its thread, just as medicinal herbs grow out of the earth,
-
-> **Note 454:** Vide Vol. I, Notes 91, 169 and 170.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रधान, उस पुरुष से अधिष्ठित होकर महत्तत्त्व से लेकर विशेष (स्थूल) तक समस्त विकारों का प्रसव करती है। इस विषय में दृष्टान्त भी दिया गया है—"जैसे ऊर्णनाभि (मकड़ी) स्वतः ही जाल की सृष्टि और संहार करती है, वैसे ही पृथ्वी में वृक्षादिकों की स्वाभाविक सृष्टि होती है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -500,22 +533,14 @@ And the pradhāna, abided in (or governed) by that (puruṣa), evolves all the m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as hair grows on the head and body of the living man, thus does everything arise here from the Indestructible.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा सतः पुरुषात्केशलोमानि तथाऽक्षरात्सम्भवतीह विश्वम् (मुण्ड.१.१.७) इति।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-चेतन-सन्निधि-मात्रापेक्षत्वे दृष्टान्तः **यथा सत इति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 just as hairs on the head and on the body spring forth from a living person, similarly this whole universe is born out of the akṣara." (Note 455) (Muṇḍ. Up. I. 1. 7).
 
@@ -528,6 +553,17 @@ just as hairs on the head and on the body spring forth from a living person, sim
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथा सतः पुरुषात्केशलोमानि तथाऽक्षरात्सम्भवतीह विश्वम् (मुण्ड.१.१.७) इति।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+चेतन-सन्निधि-मात्रापेक्षत्वे दृष्टान्तः **यथा सत इति** ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽस्मिन् प्रकरणे प्रधान-पुरुषाव् एव प्रतिपाद्येते इति॥
@@ -535,9 +571,22 @@ just as hairs on the head and on the body spring forth from a living person, sim
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The section therefore is concerned only with the Pradhāna and the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in this context, it is only the pradhāna (or material Nature) and the puruṣa (or the individual self) that are taught about.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस दृष्टान्त से ज्ञात है कि इस प्रकरण में प्रकृति-पुरुष का ही प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -548,16 +597,6 @@ The section therefore is concerned only with the Pradhāna and the individual so
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पूर्वपक्षम् उपसंहरति - **अत इति** ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in this context, it is only the pradhāna (or material Nature) and the puruṣa (or the individual self) that are taught about.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस दृष्टान्त से ज्ञात है कि इस प्रकरण में प्रकृति-पुरुष का ही प्रतिपादन किया गया है।
 </details>
 </details>
 
@@ -572,9 +611,22 @@ Therefore, in this context, it is only the pradhāna (or material Nature) and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view is set aside by the Sūtra. That which possesses invisibility and the other qualities stated in the text, and that which is higher than the high Indestructible, is no other than the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, we state in reply:—"That Being who is characterised by invisibility and other such attributes (is the Supreme Self), because His attributes are mentioned (in the context)" (Ved. Sūt. I. 2. 22). He who possesses invisibility and other such attributes, as well as He who is higher than what is beyond the akṣara (akṣarāt parataḥ paraḥ), is the Highest Person Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर वक्तव्य यह है कि—अदृश्यत्वादि गुण, तथा अक्षर से परतत्त्व, परमात्मा के ही धर्म कहे गये हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -586,16 +638,6 @@ This primā facie view is set aside by the Sūtra. That which possesses invisibi
 
 राद्धान्ते - **अदृश्यत्वेति** `"परात्परं पुरुषम्"` इति वाक्यं स्मारयति - **परम-पुरुष इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, we state in reply:—"That Being who is characterised by invisibility and other such attributes (is the Supreme Self), because His attributes are mentioned (in the context)" (Ved. Sūt. I. 2. 22). He who possesses invisibility and other such attributes, as well as He who is higher than what is beyond the akṣara (akṣarāt parataḥ paraḥ), is the Highest Person Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर वक्तव्य यह है कि—अदृश्यत्वादि गुण, तथा अक्षर से परतत्त्व, परमात्मा के ही धर्म कहे गये हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -605,14 +647,17 @@ If it be so held, we state in reply:—"That Being who is characterised by invis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -625,9 +670,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the text declares attributes which belong to the highest Self only, viz. in I, 1, 9, 'He who knows all, cognises all,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because His attributes are mentioned (in the context)." In the passage beginning with—"He who understands all and who knows all, etc.," (Muṇḍ. Up. I. 1. 9), omniscience and other attributes, which belong only to Him, are mentioned.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "जो सर्वज्ञ सर्वविद्" इत्यादि से सर्वज्ञता आदि धर्म भी उन्हीं के बतलाए गए हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -638,16 +696,6 @@ For the text declares attributes which belong to the highest Self only, viz. in 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कस्य धर्मोक्तेर् इत्य् अपेक्षां पूरयति - **तद्धर्मोक्तेर् इति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because His attributes are mentioned (in the context)." In the passage beginning with—"He who understands all and who knows all, etc.," (Muṇḍ. Up. I. 1. 9), omniscience and other attributes, which belong only to Him, are mentioned.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "जो सर्वज्ञ सर्वविद्" इत्यादि से सर्वज्ञता आदि धर्म भी उन्हीं के बतलाए गए हैं।
 </details>
 </details>
 
@@ -664,9 +712,22 @@ For the text declares attributes which belong to the highest Self only, viz. in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let us shortly consider the connexion of the text. The passage beginning'the higher knowledge is that by which the Indestructible is apprehended' declares an indestructible being possessing the attributes of invisibility and so on. The clause 'everything arises here from the Indestructible' next declares that from that being all things originate. Next the śloka, 'He who knows all and cognises all,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus in the passage, beginning with—"By which (vidyā or knowledge) that Akṣara is known" (Muṇḍ. Up. I. 1. 6), the Akṣara possessing invisibility and other such attributes is mentioned; then in the statement—"The whole universe is born out of the Akṣara" (Muṇḍ. Up. I. 1. 7)—it is further mentioned that the universe is evolved out of that (Akṣara);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वैसे ही—"जिससे अक्षर अधिगत होता है" इत्यादि से अदृश्यत्व गुण वाले अक्षर का वर्णन करके "अक्षर से सारा विश्व होता है" इत्यादि से उस अक्षर से विश्व की उत्पत्ति बतलाकर
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -683,16 +744,6 @@ Let us shortly consider the connexion of the text. The passage beginning'the hig
 
 नन्व् अक्षरं प्रकृतिः, सर्वज्ञस्तु स्व-सन्निधानात् प्रकृत्य्-उपकारकः प्रकृष्ट-पुण्यो जीवस् तद्-अवस्थोपलक्षितो मुक्तो वेति शङ्कायाम् आह - **तथा हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus in the passage, beginning with—"By which (vidyā or knowledge) that Akṣara is known" (Muṇḍ. Up. I. 1. 6), the Akṣara possessing invisibility and other such attributes is mentioned; then in the statement—"The whole universe is born out of the Akṣara" (Muṇḍ. Up. I. 1. 7)—it is further mentioned that the universe is evolved out of that (Akṣara);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वैसे ही—"जिससे अक्षर अधिगत होता है" इत्यादि से अदृश्यत्व गुण वाले अक्षर का वर्णन करके "अक्षर से सारा विश्व होता है" इत्यादि से उस अक्षर से विश्व की उत्पत्ति बतलाकर
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -704,9 +755,24 @@ Thus in the passage, beginning with—"By which (vidyā or knowledge) that Akṣ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 predicates of that Indestructible which is the source of all beings, omniscience, and similar qualities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and then, in the passage—"He who understands all, and who knows all and whose tapas (Note 456) consists of knowledge, from Him proceeds the undifferentiated creation, as also the world of matter and soul characterised by the differentiations of name and form" (Muṇḍ. Up. I. 1. 9)—the quality of omniscience and other similar attributes are attributed to that Akṣara which is (thus) the source of all beings;
+
+> **Note 456:** Vide Vol. I, Note 345.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो सर्वज्ञ और सर्वविद् है, ज्ञानमयता ही जिसका तप है उससे ही ब्रह्म, नाम, रूप और अन्न (पृथ्वी) उत्पन्न होते हैं" इत्यादि में भूतयोनि अक्षर की सर्वज्ञता आदि का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -741,18 +807,6 @@ predicates of that Indestructible which is the source of all beings, omniscience
 तथा च सति `"अक्षरात् सम्भवति"` `"तस्माद् एतद् ब्रह्म"` इति पञ्चम्योर् वैरूप्यं न स्यात्,  
 निमित्तोपादानाभेदे सत्य् एव ह्य् एक-विज्ञानेन सर्व-विज्ञान-प्रतिज्ञानम् उपपद्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and then, in the passage—"He who understands all, and who knows all and whose tapas (Note 456) consists of knowledge, from Him proceeds the undifferentiated creation, as also the world of matter and soul characterised by the differentiations of name and form" (Muṇḍ. Up. I. 1. 9)—the quality of omniscience and other similar attributes are attributed to that Akṣara which is (thus) the source of all beings;
-
-> **Note 456:** Vide Vol. I, Note 345.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो सर्वज्ञ और सर्वविद् है, ज्ञानमयता ही जिसका तप है उससे ही ब्रह्म, नाम, रूप और अन्न (पृथ्वी) उत्पन्न होते हैं" इत्यादि में भूतयोनि अक्षर की सर्वज्ञता आदि का प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -764,9 +818,22 @@ and then, in the passage—"He who understands all, and who knows all and whose 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And finally the text, 'That which is higher than the high Indestructible,' characterises that same being – which previously had been called invisible, the source of beings, indestructible, all-knowing, &c. --as the highest of all.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+afterwards, by means of the passage "He is higher (paraḥ) than what is beyond the akṣara" (Muṇḍ. Up. II. 1. 2), that same Akṣara, which is the source of all beings and is omniscient and which is dealt with in the context here as possessing the attribute of invisibility, that alone is called the Highest (paraḥ).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह पर अक्षर से भी पर है" इस वाक्य में भूतयोनि अदृश्यता आदि गुण वाले सर्वज्ञ अक्षर को ही, पर रूप से प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -792,16 +859,6 @@ And finally the text, 'That which is higher than the high Indestructible,' chara
 
 सर्वज्ञस्य भूत-योन्य् अक्षरात् परत्व-शङ्का-व्युदासाय भूत-योन्य् अक्षरस्यैव सार्वज्ञ्यादि-गुणकत्वोपपादनं स्मारयति - **सर्वज्ञम् एवेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-afterwards, by means of the passage "He is higher (paraḥ) than what is beyond the akṣara" (Muṇḍ. Up. II. 1. 2), that same Akṣara, which is the source of all beings and is omniscient and which is dealt with in the context here as possessing the attribute of invisibility, that alone is called the Highest (paraḥ).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह पर अक्षर से भी पर है" इस वाक्य में भूतयोनि अदृश्यता आदि गुण वाले सर्वज्ञ अक्षर को ही, पर रूप से प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -814,9 +871,22 @@ afterwards, by means of the passage "He is higher (paraḥ) than what is beyond 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence it is evident that in the text 'higher than the high Indestructible' the term 'Indestructible' does not denote the invisible, &c. Indestructible, which is the chief topic of the entire section; for there can of course be nothing higher than that which, as being all-knowing, the source of all, &c., is itself higher than anything else.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence in the statement, akṣarāt parataḥ paraḥ, the word akṣara in the ablative case does not denote that (other) Akṣara (or Supreme Self) which is mentioned in the context as being possessed of invisibility and other such attributes; because, owing to that Omniscient Being being the cause of the universe, and being (also) the Highest of all, none other than Him can possess the quality of being the Highest (paratva).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अक्षरात् परतः" में अक्षर शब्द पंचम्यन्त कहा गया है जिससे ज्ञात होता है कि यह वाक्य अदृश्यत्व आदि गुण वाले अक्षर का बोधक नहीं है। पर शब्द उस सर्वज्ञ विश्वयोनि की ओर इंगित कर रहा है जो कि सब से श्रेष्ठ है उससे अधिक कोई और श्रेष्ठ नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -844,16 +914,6 @@ Hence it is evident that in the text 'higher than the high Indestructible' the t
 **सर्वस्मात् परत्वेन तस्माद् अन्यस्य परत्वासम्भवाद् इति** - भूत-योन्य् अक्षरम् अभिधायानन्तरम् एव `"यस्मात् परं नापरम् अस्ति किञ्चित्"` इति समाभ्यधिक-निषेधस्योपक्रमावगतत्वाद् इत्य् अर्थः ।  
 भूत-योन्य् अक्षराद् अनन्यत्वेन सर्वज्ञस्य ततः परत्वासम्भवः, उपक्रमाविरोधेनाक्षराद् अर्थान्तरस्य परत्वासम्भव इत्य् उक्तं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence in the statement, akṣarāt parataḥ paraḥ, the word akṣara in the ablative case does not denote that (other) Akṣara (or Supreme Self) which is mentioned in the context as being possessed of invisibility and other such attributes; because, owing to that Omniscient Being being the cause of the universe, and being (also) the Highest of all, none other than Him can possess the quality of being the Highest (paratva).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अक्षरात् परतः" में अक्षर शब्द पंचम्यन्त कहा गया है जिससे ज्ञात होता है कि यह वाक्य अदृश्यत्व आदि गुण वाले अक्षर का बोधक नहीं है। पर शब्द उस सर्वज्ञ विश्वयोनि की ओर इंगित कर रहा है जो कि सब से श्रेष्ठ है उससे अधिक कोई और श्रेष्ठ नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,9 +923,22 @@ Hence in the statement, akṣarāt parataḥ paraḥ, the word akṣara in the a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'Indestructible' in that text therefore denotes the elements in their subtle condition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the word akṣara here denotes the non-intelligent thing (matter) in its subtle elementary condition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पंचम्यन्त अक्षर शब्द सूक्ष्म भूत अचेतन का ही वाचक है। (अर्थात् अक्षर, परमात्मा की वह सूक्ष्म भूत अचेतन अवस्था है जिससे, स्थूल अचेतन जगत् रूप क्षर की उत्पत्ति होती है। परमात्मा इस अक्षर से भी परे है।)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -884,16 +957,6 @@ The 'Indestructible' in that text therefore denotes the elements in their subtle
 किञ्च परतो ऽक्षराद् इति न निर्दिष्टम्,  
 `"अक्षरात् परतः परः"` इति हि क्रमः, तत्-स्वारस्याच् च न सामानाधिकरण्यम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the word akṣara here denotes the non-intelligent thing (matter) in its subtle elementary condition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पंचम्यन्त अक्षर शब्द सूक्ष्म भूत अचेतन का ही वाचक है। (अर्थात् अक्षर, परमात्मा की वह सूक्ष्म भूत अचेतन अवस्था है जिससे, स्थूल अचेतन जगत् रूप क्षर की उत्पत्ति होती है। परमात्मा इस अक्षर से भी परे है।)
-</details>
 </details>
 
 ## ब्रह्मणः एवाक्षरत्वे हेतुद्वयम्
@@ -905,6 +968,14 @@ Therefore, the word akṣara here denotes the non-intelligent thing (matter) in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रधान और पुरुष इसलिए भी अदृश्यता आदि गुण वाले नहीं हो सकते कि—
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च न प्रधानपुरुषौ
@@ -915,11 +986,6 @@ Therefore, the word akṣara here denotes the non-intelligent thing (matter) in 
 इतश् च न प्रधान-पुरुषौ - विशेषण-भेद-व्यपदेशाभ्याञ्च नेतरौ ॥ १-२-२३ ॥  
 विशिनष्टि ... ... महद्-आदिवन् नामान्तराभिलाप-योग्य-क्षरणाभावाद् वा अक्षरत्वं कथञ्चिद् उपपद्यते ॥ २३ ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रधान और पुरुष इसलिए भी अदृश्यता आदि गुण वाले नहीं हो सकते कि—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -929,21 +995,24 @@ Therefore, the word akṣara here denotes the non-intelligent thing (matter) in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 23\. Not the two others, on account of distinction and statement of difference.
 </details>
 
-<details><summary>मूलम्</summary>
-
-५५. विशेषणभेदव्यपदेशाभ्याञ्च नेतरौ ॥ १-२-२३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 23. Viśeṣaṇabhedavyapadeśābhyāñcha netarau (55)**
 
 Because also the context mentions the characteristic attributes of, and the distinction (between, the pradhāna or matter and the puruṣa or the individual soul on one hand and the Supreme Self on the other), that (Akṣara who is the source of all things) is not those other two things (viz., matter and soul).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+५५. विशेषणभेदव्यपदेशाभ्याञ्च नेतरौ ॥ १-२-२३ ॥
 </details>
 </details>
 
@@ -955,9 +1024,22 @@ Because also the context mentions the characteristic attributes of, and the dist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The section distinguishes the indestructible being, which is the source of all, &c., from the Pradhāna as well as the individual soul,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this reason also, that (Akṣara which is the source of all beings) is not the pradhāna (material Nature) and the puruṣa (the individual self). Indeed, the context distinctively qualifies (that Akṣara by means of special characterising attributes).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रारब्ध यह प्रकरण भी विशेष रूप से प्रधान और पुरुष से, भूतयोनि अक्षर की पृथकता बतलाता है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -977,16 +1059,6 @@ The section distinguishes the indestructible being, which is the source of all, 
 विशेषण-शब्दं व्याचष्टे - **विशिनष्टि हीति** ।  
 कस्मात् किम् इत्य् अत्राह - **प्रधानाद् इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this reason also, that (Akṣara which is the source of all beings) is not the pradhāna (material Nature) and the puruṣa (the individual self). Indeed, the context distinctively qualifies (that Akṣara by means of special characterising attributes).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रारब्ध यह प्रकरण भी विशेष रूप से प्रधान और पुरुष से, भूतयोनि अक्षर की पृथकता बतलाता है—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -996,9 +1068,22 @@ For this reason also, that (Akṣara which is the source of all beings) is not t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in so far, namely, as it undertakes to prove that by the cognition of one thing everything is known;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that it distinguishes that Akṣara, which is the source of all beings, from the pradhāna and also from the puruṣa, by enunciating and proving the proposition that, by knowing a certain One Thing (viz., this Akṣara), all things become known, and (also) by other similar means.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"एक विज्ञान से सर्वविज्ञान" इत्यादि नियम के प्रतिपादन के लिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1010,16 +1095,6 @@ in so far, namely, as it undertakes to prove that by the cognition of one thing 
 
 कैर् धर्मैर् इत्य् अत्राह - **एकेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that it distinguishes that Akṣara, which is the source of all beings, from the pradhāna and also from the puruṣa, by enunciating and proving the proposition that, by knowing a certain One Thing (viz., this Akṣara), all things become known, and (also) by other similar means.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"एक विज्ञान से सर्वविज्ञान" इत्यादि नियम के प्रतिपादन के लिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1030,9 +1105,22 @@ The meaning is that it distinguishes that Akṣara, which is the source of all b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it moreover, in passages such as 'higher than the high Indestructible,' explicitly states the difference of the indestructible being from those other two.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the distinction of the Akṣara from both of them (i.e., from the pradhāna and the puruṣa) is mentioned in the passage "He is higher than what is beyond the akṣara", and in others following it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "अक्षरात् परतः परः" वाक्य भी, प्रधान और पुरुष से अक्षर की पृथकता बतलाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1050,16 +1138,6 @@ and it moreover, in passages such as 'higher than the high Indestructible,' expl
 
 भेद-व्यपदेश-शब्दं व्याचष्टे - **तथेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the distinction of the Akṣara from both of them (i.e., from the pradhāna and the puruṣa) is mentioned in the passage "He is higher than what is beyond the akṣara", and in others following it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "अक्षरात् परतः परः" वाक्य भी, प्रधान और पुरुष से अक्षर की पृथकता बतलाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1074,9 +1152,24 @@ Similarly, the distinction of the Akṣara from both of them (i.e., from the pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The text first relates that Brahmā told the knowledge of Brahman, which is the foundation of the knowledge of all, to his eldest son Atharvan: this introduces the knowledge of Brahman as the topic of the section.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, in the passage—"He taught his eldest son, Atharva, that science of the Brahman which is the foundation of all other sciences" (Muṇḍ. Up. I. 1. 1)—the science of the Brahman, which forms the foundation of all other sciences, (Note 457) is dealt with in the context;
+
+> **Note 457:** The implied argument here is that, as all things are included in the Brahman, all sciences are included in the science of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकरण में जैसे—"उन्होंने बड़े पुत्र अथर्व को समस्त विद्याओं की आश्रयभूत ब्रह्मविद्या का उपदेश दिया" इसमें समस्त विद्याओं की आधार रूप ब्रह्मविद्या बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1093,18 +1186,6 @@ Similarly, the distinction of the Akṣara from both of them (i.e., from the pra
 
 हेतु-द्वयं विवरितुम् आह - **तथा हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, in the passage—"He taught his eldest son, Atharva, that science of the Brahman which is the foundation of all other sciences" (Muṇḍ. Up. I. 1. 1)—the science of the Brahman, which forms the foundation of all other sciences, (Note 457) is dealt with in the context;
-
-> **Note 457:** The implied argument here is that, as all things are included in the Brahman, all sciences are included in the science of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकरण में जैसे—"उन्होंने बड़े पुत्र अथर्व को समस्त विद्याओं की आश्रयभूत ब्रह्मविद्या का उपदेश दिया" इसमें समस्त विद्याओं की आधार रूप ब्रह्मविद्या बतलाई गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1113,6 +1194,19 @@ Accordingly, in the passage—"He taught his eldest son, Atharva, that science o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+undoubtedly the higher science of the Highest Brahman (referred to in the context) forms the foundation of all other sciences.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्म-विषयक विद्या ही समस्त विद्याओं की आधारशिला है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1132,16 +1226,6 @@ Accordingly, in the passage—"He taught his eldest son, Atharva, that science o
 **सर्व-विद्या-प्रतिष्ठात्वम्** - सर्व-विद्याश्रयत्वम् ।  
 ज्ञातव्ये ब्रह्मणि कृत्स्न-ज्ञातव्यान्तर्भावात् ब्रह्म-ज्ञाने कृत्स्न-विषय-ज्ञानान्य् अन्तर्भूतानीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-undoubtedly the higher science of the Highest Brahman (referred to in the context) forms the foundation of all other sciences.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्म-विषयक विद्या ही समस्त विद्याओं की आधारशिला है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1158,9 +1242,22 @@ undoubtedly the higher science of the Highest Brahman (referred to in the contex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Then, the text proceeds, in order to obtain this knowledge of Brahman, which had been handed down through a succession of teachers to Angiras, Śaunaka approached Angiras respectfully and asked him: 'What is that through which, if known, all this is known?' i.e. since all knowledge is founded on the knowledge of Brahman, he enquires after the nature of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+With the desire of knowing this above-mentioned science, which forms the foundation of all (other kinds of) sciences, and which had been learnt by Aṅgiras in due order of succession from the line of teachers consisting of the four-faced Brahmā (the creator), Atharva etc., the famous Śaunaka, known as Mahāśāla (i.e., the owner of a great mansion), approached Aṅgiras in accordance with the rules of discipline laid down therefor, and questioned him thus—"Reverend sir, by knowing which indeed does all this (universe) become known?" (Muṇḍ. Up. I. 1. 3). Bearing in mind that the science of the Brahman forms the foundation of all (other kinds of) science, and that in consequence, by knowing the Brahman all things become known, he (i.e., Śaunaka) made his question relate to the essential nature of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मा, अथर्व आदि गुरु-परम्परा से प्राप्त इस समस्त विद्याओं की आधारभूत विद्या को अंगिरस से जिज्ञासु—"शौनक ने विधानपूर्वक जाकर जिज्ञासा की कि हे भगवन्! कौन ऐसा एक पदार्थ है जिसके ज्ञान से इस समस्त जगत् का ज्ञान हो जाता है?" ब्रह्मविद्या ही समस्त विद्याओं की आधारशिला है, इसलिए ब्रह्मविज्ञान से ही समस्त का ज्ञान हो सकता है, ऐसा विचार कर ही शौनक ने ब्रह्मस्वरूप की जिज्ञासा की थी,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1177,16 +1274,6 @@ Then, the text proceeds, in order to obtain this knowledge of Brahman, which had
 
 ब्रह्म-जिज्ञासमानेन ब्रह्म हि प्रष्टव्यम् `"कस्मिन् नु भगवः"` इति प्रश्नस्य कथं ब्रह्म-विषयत्वम् इत्य् अत्राह - **ब्रह्म-विद्याया इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-With the desire of knowing this above-mentioned science, which forms the foundation of all (other kinds of) sciences, and which had been learnt by Aṅgiras in due order of succession from the line of teachers consisting of the four-faced Brahmā (the creator), Atharva etc., the famous Śaunaka, known as Mahāśāla (i.e., the owner of a great mansion), approached Aṅgiras in accordance with the rules of discipline laid down therefor, and questioned him thus—"Reverend sir, by knowing which indeed does all this (universe) become known?" (Muṇḍ. Up. I. 1. 3). Bearing in mind that the science of the Brahman forms the foundation of all (other kinds of) science, and that in consequence, by knowing the Brahman all things become known, he (i.e., Śaunaka) made his question relate to the essential nature of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मा, अथर्व आदि गुरु-परम्परा से प्राप्त इस समस्त विद्याओं की आधारभूत विद्या को अंगिरस से जिज्ञासु—"शौनक ने विधानपूर्वक जाकर जिज्ञासा की कि हे भगवन्! कौन ऐसा एक पदार्थ है जिसके ज्ञान से इस समस्त जगत् का ज्ञान हो जाता है?" ब्रह्मविद्या ही समस्त विद्याओं की आधारशिला है, इसलिए ब्रह्मविज्ञान से ही समस्त का ज्ञान हो सकता है, ऐसा विचार कर ही शौनक ने ब्रह्मस्वरूप की जिज्ञासा की थी,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1200,9 +1287,22 @@ With the desire of knowing this above-mentioned science, which forms the foundat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Angiras replies that he who wishes to attain Brahman must acquire two kinds of knowledge,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He (i.e., the preceptor) said to him (i.e., Śaunaka): (It is) that (for attaining) which those who know the Brahman say that there are, in fact, two sciences to be known, namely, the undeniably higher one, and similarly, the lower (one)." (Muṇḍ. Up. I. 1. 4).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस पर—"उन्होंने, उनसे कहा कि—दो विद्यायें ज्ञातव्य हैं, जिन्हें कि ब्रह्मवेत्ता परा-अपरा नाम से स्मरण करते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1214,16 +1314,6 @@ Angiras replies that he who wishes to attain Brahman must acquire two kinds of k
 
 **तस्येत्यादिः** - `"स तपो ऽतप्यत"` `"ओदन-पाकं पचती"`तिवत् **द्वे विद्ये वेदितव्ये** इत्य् उक्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He (i.e., the preceptor) said to him (i.e., Śaunaka): (It is) that (for attaining) which those who know the Brahman say that there are, in fact, two sciences to be known, namely, the undeniably higher one, and similarly, the lower (one)." (Muṇḍ. Up. I. 1. 4).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस पर—"उन्होंने, उनसे कहा कि—दो विद्यायें ज्ञातव्य हैं, जिन्हें कि ब्रह्मवेत्ता परा-अपरा नाम से स्मरण करते हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1234,9 +1324,22 @@ Angiras replies that he who wishes to attain Brahman must acquire two kinds of k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 both of them having Brahman for their object:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Two sciences have to be known" by him who is desirous of attaining the Brahman. The meaning is that there are two accepted kinds of knowledge which relate to the Brahman, and may respectively be characterised as direct and indirect.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे ज्ञात होता है कि ब्रह्म-प्राप्ति की इच्छा वालों को दो विद्याओं को जानना चाहिए। अर्थात् ब्रह्म विषय में परोक्ष और अपरोक्ष, दो विज्ञान उपादेय हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1261,16 +1364,6 @@ both of them having Brahman for their object:
 ब्रह्मैव विषयश् चेत् द्वयोर् अपि को भेद इत्य् अत्राह - **परोक्षापरोक्ष-रूपे इति** ।  
 तत्र फलितम् आह - **उपादेये इत्य् अर्थ इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Two sciences have to be known" by him who is desirous of attaining the Brahman. The meaning is that there are two accepted kinds of knowledge which relate to the Brahman, and may respectively be characterised as direct and indirect.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे ज्ञात होता है कि ब्रह्म-प्राप्ति की इच्छा वालों को दो विद्याओं को जानना चाहिए। अर्थात् ब्रह्म विषय में परोक्ष और अपरोक्ष, दो विज्ञान उपादेय हैं।
-</details>
 </details>
 
 ## विद्याविभाग-तत्फलयोः प्रदर्शनम्
@@ -1283,9 +1376,22 @@ both of them having Brahman for their object:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 an indirect one which springs from the study of the śāstras, viz. the Veda, Śikshā, Kalpa, and so on, and a direct one which springs from concentrated meditation (yoga). The latter kind of knowledge is the means of obtaining Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Of these, the indirect form (of knowledge) is obtained by means of the scriptures; the direct form (of knowledge) is obtained by means of (the process of mental concentration known as) yoga. Of these two (forms of knowledge), that which constitutes the means of (directly) attaining the Brahman is the direct form of knowledge;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उनमें परोक्ष तो शास्त्र-जन्य ज्ञान है तथा अपरोक्ष ज्ञान योगाभ्यास-जन्य है। इन दोनों में अपरोक्ष ज्ञान ही ब्रह्म-प्राप्ति का श्रेष्ठ उपाय है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1305,16 +1411,6 @@ an indirect one which springs from the study of the śāstras, viz. the Veda, Ś
 ब्रह्मैव विषयश् चेत् प्रथमेनैवालम् इत्य् अत्राह - **तयोर् इति** ।  
 **उपाय-भूतम्** - अव्यवहितोपाय-भूतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Of these, the indirect form (of knowledge) is obtained by means of the scriptures; the direct form (of knowledge) is obtained by means of (the process of mental concentration known as) yoga. Of these two (forms of knowledge), that which constitutes the means of (directly) attaining the Brahman is the direct form of knowledge;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उनमें परोक्ष तो शास्त्र-जन्य ज्ञान है तथा अपरोक्ष ज्ञान योगाभ्यास-जन्य है। इन दोनों में अपरोक्ष ज्ञान ही ब्रह्म-प्राप्ति का श्रेष्ठ उपाय है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1330,9 +1426,26 @@ Of these, the indirect form (of knowledge) is obtained by means of the scripture
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it is of the nature of devout meditation (bhakti), as characterised in the text 'He whom the Self chooses, by him the Self can be gained' (III, 2, 3). The means again towards this kind of knowledge is such knowledge as is gained from sacred tradition, assisted by abstention and the other six auxiliary means (sec above, p. 17); in agreement with the text, 'Him the Brahmattas seek to know by the study of the Veda, by sacrifice, by gifts, by penance, by fasting' (Br̥. Up. IV, 4, 22).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and this must assume the character of loving devotion, because it is particularly stated so in this same (context) in the passage—"Whomsoever He chooses, by him alone is He reached." (Muṇḍ. Up. III. 2. 3). (Note 458) And what is required for the acquisition of that (loving devotion) is knowledge born of the scriptures and functioning along with the seven means known as discrimination, etc., (Note 459) for it is declared (elsewhere) in the scripture to the effect that "Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by giving gifts, by religious austerities associated with fasting." (Bṛih. Up. IV. 4. 22).
+
+> **Note 458:** This point is made clear in Vol. I, p. 18: "For it is indeed the dearest one that becomes worthy to be chosen. To whomsoever He is unsurpassingly dear, he alone is the dearest to Him."
+
+> **Note 459:** These seven means are given in a quotation from the Vākyakāra and explained in Vol. I, pp. 20–21. "Functioning along with" is the rendering for anugṛhītam, which literally means 'helped on by'. As the Śrutaprakāśikā points out and the quotation immediately following from the Viṣṇu Purāṇa makes clear, the seven means are an [aid, not] the independent cause for producing loving devotion to God.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि भक्तिरूप से प्राप्त होता है। "यह जिसे वरण कर लेते हैं उसे ही प्राप्त होते हैं" इत्यादि में उक्त तथ्य का ही विवेचन किया गया है। इस भक्ति का उपाय रूप आगम-जन्य ज्ञान, विवेक आदि सात साधनों से प्राप्त ज्ञान है। जैसा कि—"ब्राह्मण लोग वेदपाठ, यज्ञ, दान, तप और विषयासक्ति-त्याग द्वारा उस परमात्मा को जानते हैं" इत्यादि श्रुति से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1353,20 +1466,6 @@ and it is of the nature of devout meditation (bhakti), as characterised in the t
 तर्हि किं प्रथमेनेत्य् अत्राह - **तद्-उपायश् चेति** ।  
 साधन-सप्तकं शास्त्र-जन्य-ज्ञानं चोभयम् अप्य् उपासनात्मक-ज्ञानस्य हेतुर् इति यावत् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and this must assume the character of loving devotion, because it is particularly stated so in this same (context) in the passage—"Whomsoever He chooses, by him alone is He reached." (Muṇḍ. Up. III. 2. 3). (Note 458) And what is required for the acquisition of that (loving devotion) is knowledge born of the scriptures and functioning along with the seven means known as discrimination, etc., (Note 459) for it is declared (elsewhere) in the scripture to the effect that "Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by giving gifts, by religious austerities associated with fasting." (Bṛih. Up. IV. 4. 22).
-
-> **Note 458:** This point is made clear in Vol. I, p. 18: "For it is indeed the dearest one that becomes worthy to be chosen. To whomsoever He is unsurpassingly dear, he alone is the dearest to Him."
-
-> **Note 459:** These seven means are given in a quotation from the Vākyakāra and explained in Vol. I, pp. 20–21. "Functioning along with" is the rendering for anugṛhītam, which literally means 'helped on by'. As the Śrutaprakāśikā points out and the quotation immediately following from the Viṣṇu Purāṇa makes clear, the seven means are an [aid, not] the independent cause for producing loving devotion to God.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि भक्तिरूप से प्राप्त होता है। "यह जिसे वरण कर लेते हैं उसे ही प्राप्त होते हैं" इत्यादि में उक्त तथ्य का ही विवेचन किया गया है। इस भक्ति का उपाय रूप आगम-जन्य ज्ञान, विवेक आदि सात साधनों से प्राप्त ज्ञान है। जैसा कि—"ब्राह्मण लोग वेदपाठ, यज्ञ, दान, तप और विषयासक्ति-त्याग द्वारा उस परमात्मा को जानते हैं" इत्यादि श्रुति से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1381,9 +1480,22 @@ and this must assume the character of loving devotion, because it is particularl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Thus the Reverend Parāśara also says, 'The cause of attaining him is knowledge and work, and knowledge is twofold, according as it is based on sacred tradition or springs from discrimination.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the venerable Parāśara says (the same thing) thus:—"The means of acquiring it (viz., loving devotion), O great sage, are knowledge and religious works. And this knowledge is said to be of two kinds, namely, that which is born out of the scriptures and that which is produced by discrimination also." (V. P. VI. 5. 60–61).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और भगवान् पाराशर भी ऐसा ही कहते हैं—"ज्ञान और कर्म दोनों ही उनकी प्राप्ति के हेतु हैं; शास्त्रोक्त और विवेक-जन्य दो प्रकार के ज्ञान कहे गए हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1402,16 +1514,6 @@ and this must assume the character of loving devotion, because it is particularl
 अनेन विद्या-द्वयस्य भिन्न-विषयत्वोक्तिर् उपबृंहण-विरुद्धेति दर्शितं भवति ।  
 **विवेकाच् च** उत्थितम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the venerable Parāśara says (the same thing) thus:—"The means of acquiring it (viz., loving devotion), O great sage, are knowledge and religious works. And this knowledge is said to be of two kinds, namely, that which is born out of the scriptures and that which is produced by discrimination also." (V. P. VI. 5. 60–61).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और भगवान् पाराशर भी ऐसा ही कहते हैं—"ज्ञान और कर्म दोनों ही उनकी प्राप्ति के हेतु हैं; शास्त्रोक्त और विवेक-जन्य दो प्रकार के ज्ञान कहे गए हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1422,9 +1524,24 @@ Moreover, the venerable Parāśara says (the same thing) thus:—"The means of a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Muṇḍaka-tcxt refers to the inferior kind of knowledge in the passage 'the lower knowledge is the R̥g-veda,' &c., up to 'and the dharma- śāstras'; this knowledge is the means towards the intuition of Brahman;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage, beginning with—"Of these, the lower (knowledge) is the Ṛig-veda, the Yajurveda", and ending with—"the Dharma-śāstras" (Note 460) (Muṇḍ. Up. I. 1. 5)—that indirect form of knowledge is mentioned which is produced by means of the śāstras and forms the means of realising the Brahman;
+
+> **Note 460:** Muṇḍ. Up. (I. 1. 5) in Śaṅkara's version describes the lower science or knowledge as consisting of the four Vedas and the six Vedāṅgas. It refers also additionally to the Itihāsas, the Purāṇas and the Dharma-śāstras in Rāmānuja's version.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तत्रापरा ऋग्वेदो यजुर्वेदः" से प्रारम्भ करके "धर्मशास्त्राणि" तक ब्रह्म-साक्षात्कार के हेतुभूत शास्त्रोत्थ परोक्ष ज्ञान का विवेचन किया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1441,18 +1558,6 @@ The Muṇḍaka-tcxt refers to the inferior kind of knowledge in the passage 'th
 
 यथोक्त-लक्षणे ज्ञान-द्वये ऽपि किं वाक्यं किं विषयम् इत्य् अपेक्षायाम् आगमोत्थ-ज्ञानं तत्रेत्यादि-वाक्येनोक्तम् इत्याह - **तत्रेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage, beginning with—"Of these, the lower (knowledge) is the Ṛig-veda, the Yajurveda", and ending with—"the Dharma-śāstras" (Note 460) (Muṇḍ. Up. I. 1. 5)—that indirect form of knowledge is mentioned which is produced by means of the śāstras and forms the means of realising the Brahman;
-
-> **Note 460:** Muṇḍ. Up. (I. 1. 5) in Śaṅkara's version describes the lower science or knowledge as consisting of the four Vedas and the six Vedāṅgas. It refers also additionally to the Itihāsas, the Purāṇas and the Dharma-śāstras in Rāmānuja's version.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तत्रापरा ऋग्वेदो यजुर्वेदः" से प्रारम्भ करके "धर्मशास्त्राणि" तक ब्रह्म-साक्षात्कार के हेतुभूत शास्त्रोत्थ परोक्ष ज्ञान का विवेचन किया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1464,9 +1569,24 @@ In the passage, beginning with—"Of these, the lower (knowledge) is the Ṛig-v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while the higher kind of knowledge, which is called 'upāsanā,' has the character of devout meditation (bhakti), and consists in direct intuition of Brahman, is referred to in the clause 'the higher knowledge is that by which the Indestructible is apprehended.' The text next following, 'That which is invisible, &c., then sets forth the nature of the highest Brahman, which is the object of the two kinds of knowledge previously described.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because the Vedas together with their auxiliary sciences, (Note 461) with the Itihāsas and the Purāṇas, with the Dharma-śāstras, and also with the Mīmāṁsās, are the means of producing the knowledge relating to the Brahman. (What is taught) in the passage—"And that is the higher (vidyā or knowledge) by which that Akṣara is known" (Muṇḍ. Up. I. 1. 5)—is the 'knowledge' which is called worship, and has acquired the character of loving devotion and is peculiarly capable of giving rise to the realisation of the Brahman. In the passage, beginning with—"That which is invisible, which cannot be seized" (Muṇḍ. Up. I. 1. 6), what is declared is the essential nature of the Highest Brahman, who is the object of both these kinds of knowledge, named indirect and direct.
+
+> **Note 461:** The auxiliary sciences are the Vedāṅgas, about which please see Vol. I, Note 7.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इतिहास, पुराण, मीमांसा और व्याकरण, छन्द, ज्योतिष आदि अंगों सहित वेद ही ब्रह्मज्ञानोत्पत्ति का मूल कारण हैं यही बतलाया गया। "अब परा विद्या बतलाते हैं जिससे अक्षर ब्रह्म का ज्ञान होता है" इत्यादि में ब्रह्मानुभूति-रूप भक्तिभावापन्न "उपासना" नामक ज्ञान का विवेचन किया। "जो अदृश्य और अग्राह्य है" इत्यादि में परोक्ष-अपरोक्ष इन दोनों ज्ञानों के विषयभूत परब्रह्म के स्वरूप का निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1492,18 +1612,6 @@ while the higher kind of knowledge, which is called 'upāsanā,' has the charact
 
 **यत् तद् इत्यादि-वाक्यस्य** विषयम् आह - **यत् तद् इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because the Vedas together with their auxiliary sciences, (Note 461) with the Itihāsas and the Purāṇas, with the Dharma-śāstras, and also with the Mīmāṁsās, are the means of producing the knowledge relating to the Brahman. (What is taught) in the passage—"And that is the higher (vidyā or knowledge) by which that Akṣara is known" (Muṇḍ. Up. I. 1. 5)—is the 'knowledge' which is called worship, and has acquired the character of loving devotion and is peculiarly capable of giving rise to the realisation of the Brahman. In the passage, beginning with—"That which is invisible, which cannot be seized" (Muṇḍ. Up. I. 1. 6), what is declared is the essential nature of the Highest Brahman, who is the object of both these kinds of knowledge, named indirect and direct.
-
-> **Note 461:** The auxiliary sciences are the Vedāṅgas, about which please see Vol. I, Note 7.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इतिहास, पुराण, मीमांसा और व्याकरण, छन्द, ज्योतिष आदि अंगों सहित वेद ही ब्रह्मज्ञानोत्पत्ति का मूल कारण हैं यही बतलाया गया। "अब परा विद्या बतलाते हैं जिससे अक्षर ब्रह्म का ज्ञान होता है" इत्यादि में ब्रह्मानुभूति-रूप भक्तिभावापन्न "उपासना" नामक ज्ञान का विवेचन किया। "जो अदृश्य और अग्राह्य है" इत्यादि में परोक्ष-अपरोक्ष इन दोनों ज्ञानों के विषयभूत परब्रह्म के स्वरूप का निर्देश किया गया है।
-</details>
 </details>
 
 ## ब्रह्मणो जगदुत्पत्तिः
@@ -1516,9 +1624,22 @@ because the Vedas together with their auxiliary sciences, (Note 461) with the It
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 After this the passage 'As the spider sends forth and draws in its thread' declares that from that indestructible highest Brahman, as characterised before, there originates the whole universe of things, sentient and non-sentient.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the passage, beginning with—"Just as the spider sends forth and draws in its thread" (Muṇḍ. Up. I. 1. 7), what is stated is the evolution of the whole universe, made up of intelligent and non-intelligent things, out of that Akṣara, which is the Highest Brahman having the above-mentioned nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ऊर्णनाभि जैसे सृष्टि और संहार करती है" इत्यादि में, उपर्युक्त स्वरूप वाले परब्रह्म अक्षर ब्रह्म से, समस्त जड़-चेतनात्मक प्रपंच की उत्पत्ति बतलाई गई है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1529,16 +1650,6 @@ After this the passage 'As the spider sends forth and draws in its thread' decla
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **यथोर्ण-नाभिर् इति** - भूत-योनित्व-विवरणम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the passage, beginning with—"Just as the spider sends forth and draws in its thread" (Muṇḍ. Up. I. 1. 7), what is stated is the evolution of the whole universe, made up of intelligent and non-intelligent things, out of that Akṣara, which is the Highest Brahman having the above-mentioned nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ऊर्णनाभि जैसे सृष्टि और संहार करती है" इत्यादि में, उपर्युक्त स्वरूप वाले परब्रह्म अक्षर ब्रह्म से, समस्त जड़-चेतनात्मक प्रपंच की उत्पत्ति बतलाई गई है,
 </details>
 </details>
 
@@ -1551,13 +1662,9 @@ By means of the passage, beginning with—"Just as the spider sends forth and dr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-विश्वमिति वचनान्नाचेतनमात्रस्य ।  
-तपसा चीयते ब्रह्म ततोऽन्नमभिजायते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 From the mention of the whole universe (viśva) (Note 462) (here in the context), it is not merely (the world of) non-intelligent things (that is said to have been evolved out of It).
 
@@ -1570,6 +1677,13 @@ From the mention of the whole universe (viśva) (Note 462) (here in the context)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विश्वमिति वचनान्नाचेतनमात्रस्य ।  
+तपसा चीयते ब्रह्म ततोऽन्नमभिजायते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अन्नात् प्राणो मनस् सत्यं लोकाः कर्मसु चामृतम् (मु.१.१.८) 
@@ -1579,9 +1693,22 @@ From the mention of the whole universe (viśva) (Note 462) (here in the context)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next śoka (tapasā cīyate, &c.) states particulars about this origination of the universe from Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage "The Brahman grows by means of tapas; anna is born out of Him; from anna are born life (or the principal vital air), mind, satya (i.e., the collection of all embodied souls), the various kinds of worlds, and immortality as a result of (ritualistic) works" (Muṇḍ. Up. I. 1. 8)—the manner in which the whole universe is born out of the Brahman (as cause) is described.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म तपस्या द्वारा ही सृष्टि करते हैं, उनसे अन्न की सृष्टि होती है, अन्न से प्राण, मन, सत्य, समस्त लोक, कर्मफल और अमृत (स्वर्ग) आदि उत्पन्न हुए" ऐसा ब्रह्म का विश्वोत्पत्ति का प्रकार बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1598,16 +1725,6 @@ The next śoka (tapasā cīyate, &c.) states particulars about this origination 
 
 `तपसा चीयत` इत्यादिकं व्याचष्टे - **ब्रह्मण इत्य् आदिना** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage "The Brahman grows by means of tapas; anna is born out of Him; from anna are born life (or the principal vital air), mind, satya (i.e., the collection of all embodied souls), the various kinds of worlds, and immortality as a result of (ritualistic) works" (Muṇḍ. Up. I. 1. 8)—the manner in which the whole universe is born out of the Brahman (as cause) is described.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म तपस्या द्वारा ही सृष्टि करते हैं, उनसे अन्न की सृष्टि होती है, अन्न से प्राण, मन, सत्य, समस्त लोक, कर्मफल और अमृत (स्वर्ग) आदि उत्पन्न हुए" ऐसा ब्रह्म का विश्वोत्पत्ति का प्रकार बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1617,17 +1734,14 @@ In the passage "The Brahman grows by means of tapas; anna is born out of Him; fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Brahman swells through brooding'; through brooding, i.e. thought – in agreement with a later text, 'brooding consists of thought' --
 </details>
 
-<details><summary>मूलम्</summary>
-
-तपसा – ज्ञानेन, यस्य ज्ञानमयं तपः (मु..१.१.९) इति वक्ष्यमाणत्वात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'By means of tapas' means 'by means of knowledge'; because it is stated further on thus—"His tapas consists of knowledge." (Muṇḍ. Up. I. 1. 9).
 </details>
@@ -1638,6 +1752,12 @@ In the passage "The Brahman grows by means of tapas; anna is born out of Him; fr
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तपसा – ज्ञानेन, यस्य ज्ञानमयं तपः (मु..१.१.९) इति वक्ष्यमाणत्वात्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 `चीयते` उपचीयते;
@@ -1645,12 +1765,9 @@ In the passage "The Brahman grows by means of tapas; anna is born out of Him; fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-चीयते उपचीयते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Grows' means 'increases'.
 </details>
@@ -1661,6 +1778,12 @@ In the passage "The Brahman grows by means of tapas; anna is born out of Him; fr
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+चीयते उपचीयते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 `बहु स्याम्` (छा.६.२.३, तै.आन.६) इति सङ्कल्प-रूपेण ज्ञानेन ब्रह्म सृष्ट्य्-उन्मुखं भवतीत्य् अर्थः।
@@ -1668,17 +1791,14 @@ In the passage "The Brahman grows by means of tapas; anna is born out of Him; fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman swells, i.e. through thought in the form of an intention, viz. 'may I become many,' Brahman becomes ready for creation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-बहु स्याम् (छा.६.२.३, तै.आन.६) इति सङ्कल्परूपेण ज्ञानेन ब्रह्म सृष्ट्युन्मुखं भवतीत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The meaning is that the Brahman becomes desirous of creating (the world), in consequence of possessing the mental state which is of the nature of a resolution to the effect—"May I become manifold." (Chhānd. Up. VI. 2. 3).
 </details>
@@ -1686,6 +1806,12 @@ The meaning is that the Brahman becomes desirous of creating (the world), in con
 <details><summary>ललित-कृष्णः</summary>
 
 अर्थात् "बहु स्याम्" ऐसे संकल्प रूप ज्ञान से ब्रह्म सृष्टि के उन्मुख होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+बहु स्याम् (छा.६.२.३, तै.आन.६) इति सङ्कल्परूपेण ज्ञानेन ब्रह्म सृष्ट्युन्मुखं भवतीत्यर्थः।
 </details>
 </details>
 
@@ -1697,9 +1823,22 @@ The meaning is that the Brahman becomes desirous of creating (the world), in con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From it there springs first 'anna,' i.e. that which is the object of fruition on the part of all enjoying agents, viz. the non-evolved subtle principles of all elements.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Anna is born out of Him." Anna (here) is that which is eaten (or enjoyed). The meaning is that the undifferentiated subtle elements, forming the objects of enjoyment to the whole world of enjoyers (i.e., souls) are born out of the Highest Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिसे खाया जाय उसे अन्न कहते हैं; अतः "अन्नमभिजायते" का तात्पर्य हुआ कि—भोक्ता विश्व का भोग्यभूत अन्न, अतिसूक्ष्म अव्याकृत परब्रह्म से उत्पन्न हुआ।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1717,16 +1856,6 @@ From it there springs first 'anna,' i.e. that which is the object of fruition on
 **विश्वस्य भोक्तृ-वर्गस्येत्य्** अनेनैतद्-वाक्यस्थ-सत्य-शब्दो व्याख्यातो भवति ।  
 सत्य-शब्द-वाच्यस्य भोक्तृ-वर्गस्येत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Anna is born out of Him." Anna (here) is that which is eaten (or enjoyed). The meaning is that the undifferentiated subtle elements, forming the objects of enjoyment to the whole world of enjoyers (i.e., souls) are born out of the Highest Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिसे खाया जाय उसे अन्न कहते हैं; अतः "अन्नमभिजायते" का तात्पर्य हुआ कि—भोक्ता विश्व का भोग्यभूत अन्न, अतिसूक्ष्म अव्याकृत परब्रह्म से उत्पन्न हुआ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1738,9 +1867,26 @@ From it there springs first 'anna,' i.e. that which is the object of fruition on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this 'anna' there spring successively breath, mind, and all other effected things up to work, which is the means of producing reward in the form of the heavenly world, and Release. The last śloka of the first chapter thereupon first states the qualities, such as omniscience and so on, which capacitate the highest Brahman for creation, and then declares that from the indestructible highest Brahman there springs the effected (kārya) Brahman, distinguished by name and form, and comprising all enjoying subjects and objects of enjoyment.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the whole totality of modified products like life (or the principal vital air), manas (or the internal organ of attention), etc., up to and inclusive of the ritualistic works, that form the means of attaining results in the form of svarga and of final release, is produced out of that same (anna).
+
+In the passage, (Note 463) beginning with—"He who knows all and understands all" (Muṇḍ. Up. I. 1. 9), the quality of omniscience, the quality of willing the truth, and other such qualities, which together form the auxiliary helps in the work of creation, are all mentioned. Out of the Brahman (in the condition of a cause), who is omniscient, wills the truth and is the Akṣara, this (etat) is born, namely, the Brahman, who is in the condition of effect, and is differentiated by name and form and consists of the enjoyers and things to be enjoyed.
+
+> **Note 463:** This mantra, which has been translated on p. 51, may be thus paraphrased: "He who knows all things and understands all things thoroughly in all their modes and their full connotation, and whose inner mental effort of thinking and willing is of the form of knowledge—from Him who is the Brahman in the condition of cause and who is characterised by the will to create, proceeds this undifferentiated creation which is the Brahman in the condition of effect, as also, evolving therefrom, the anna or the world of matter and soul characterised by differentiations of name and form."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राण, मन, स्वर्ग और मोक्ष रूप फल के साधनीभूत कर्म आदि सभी विकार उन्हीं से उत्पन्न होते हैं। "जो सर्वज्ञ सर्वविद्" इत्यादि वाक्य में उनके सृष्टि-कार्योपयोगी, सर्वज्ञ, सत्यसंकल्प आदि गुण कहे गए हैं। कार्याकार ब्रह्म (हिरण्यगर्भ), नाम और रूप से भिन्न भोक्ता (जीव) तथा भोग्य (जड़ जगत्) आदि सब, सर्वज्ञ सत्यसंकल्प अक्षर ब्रह्म से ही उत्पन्न होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1769,20 +1915,6 @@ From this 'anna' there spring successively breath, mind, and all other effected 
 
 **भोक्तृ-भोग्य-रूपं च जायत** इत्य् अनेनान्न-शब्दो व्याख्यातो भवति - `"अद्यते ऽत्ति च भूतानि"` इति अन्न-शब्द-निर्वचनम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the whole totality of modified products like life (or the principal vital air), manas (or the internal organ of attention), etc., up to and inclusive of the ritualistic works, that form the means of attaining results in the form of svarga and of final release, is produced out of that same (anna).
-
-In the passage, (Note 463) beginning with—"He who knows all and understands all" (Muṇḍ. Up. I. 1. 9), the quality of omniscience, the quality of willing the truth, and other such qualities, which together form the auxiliary helps in the work of creation, are all mentioned. Out of the Brahman (in the condition of a cause), who is omniscient, wills the truth and is the Akṣara, this (etat) is born, namely, the Brahman, who is in the condition of effect, and is differentiated by name and form and consists of the enjoyers and things to be enjoyed.
-
-> **Note 463:** This mantra, which has been translated on p. 51, may be thus paraphrased: "He who knows all things and understands all things thoroughly in all their modes and their full connotation, and whose inner mental effort of thinking and willing is of the form of knowledge—from Him who is the Brahman in the condition of cause and who is characterised by the will to create, proceeds this undifferentiated creation which is the Brahman in the condition of effect, as also, evolving therefrom, the anna or the world of matter and soul characterised by differentiations of name and form."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राण, मन, स्वर्ग और मोक्ष रूप फल के साधनीभूत कर्म आदि सभी विकार उन्हीं से उत्पन्न होते हैं। "जो सर्वज्ञ सर्वविद्" इत्यादि वाक्य में उनके सृष्टि-कार्योपयोगी, सर्वज्ञ, सत्यसंकल्प आदि गुण कहे गए हैं। कार्याकार ब्रह्म (हिरण्यगर्भ), नाम और रूप से भिन्न भोक्ता (जीव) तथा भोग्य (जड़ जगत्) आदि सब, सर्वज्ञ सत्यसंकल्प अक्षर ब्रह्म से ही उत्पन्न होते हैं।
-</details>
 </details>
 
 ## मुण्डकगतद्वितीयखण्डार्थोपपादनम्
@@ -1797,9 +1929,22 @@ In the passage, (Note 463) beginning with—"He who knows all and understands al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The first śloka of the second chapter declares first that the highest Brahman is absolutely real ('That is true'),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The statement—"This Being mentioned above is eternally existent" (Muṇḍ. Up. I. 2. 1)—declares the unconditioned reality of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तदेतत् सत्यम्" इत्यादि में, परब्रह्म की निरुपाधिक सत्यता बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1820,16 +1965,6 @@ In the passage, (Note 463) beginning with—"He who knows all and understands al
 **बहुधेति** - अधिकार-मन्त्र-फल-भेदेन ।  
 **त्रेता** - अग्नित्रयम् । `"अग्नित्रयम् इदं त्रेता"` इति नैघण्टुकाः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The statement—"This Being mentioned above is eternally existent" (Muṇḍ. Up. I. 2. 1)—declares the unconditioned reality of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तदेतत् सत्यम्" इत्यादि में, परब्रह्म की निरुपाधिक सत्यता बतलाई गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1848,9 +1983,26 @@ The statement—"This Being mentioned above is eternally existent" (Muṇḍ. Up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and then admonishes those who desire to reach the indestructible highest Self, which possesses all the blessed qualities stated before and exists through itself, to turn away from other rewards and to perform all those sacrificial works depending on the three sacred fires which were seen and revealed by poets in the four Vedas and are incumbent on men according to caste and āśrama. The section 'this is your path' (I, 2, 1) up to 'this is the holy Brahma-world gained by your good works' (I, 2, 6) next states the particular mode of performing those works, and declares that an omission of one of the successive works enjoined in Ḍruti and Smr̥ti involves fruitlessness of the works actually performed, and that something not performed in the proper way is as good as not performed at all.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the passage—"Whatever ritualistic works the seers saw in the mantras, those (works) became manifold in the tretā (or the three Fires). Desiring the Truth (or the Real), do you adopt those (works)." (Muṇḍ. Up. I. 2. 1). (Note 464) The meaning is—you, who desire the indestructible (akṣara) Person, who is the home of auspicious qualities, such as omniscience and the quality of willing the truth, and who is Himself the Truth, do (you), for the purpose of attaining Him, desist from (works yielding) other fruits, and perform all those (ritualistic) works which have been taught by seers in the Ṛig, the Yajus, the Sāman and the Atharvan, and which are appropriate to the various conditions and stages of life, and have (further) become manifold in relation to the tretā fires.
+
+In the passage, beginning with—"This is your path", and ending with—"This is your world of Brahmā, (the world) due to your merit and good works" (Muṇḍ. Up. I. 2. 1 to 6), the manner in which ritualistic works are to be performed is mentioned; (it is also mentioned therein) that, by omitting to perform any one of the ritualistic works enjoined either by the śrutis or the smṛtis, other similar works (connected therewith), though well performed, fail to produce their results, and that the wrong performance (of ritualistic works) is equal to no performance at all.
+
+> **Note 464:** Hereafter Muṇḍ. Up. I. 2 is taken up. The first mantra, except for the last sentence, is understood as describing the performance of rituals by one who is desirous of attaining the Brahman: "This Being mentioned above is eternally existent. Whatever ritualistic works the seers saw in the mantras, those (works) became manifold in the tretā (i.e., the three sacrificial fires). Desiring the Truth, do you adopt those (works)." The last sentence refers to those who desire other things than mokṣa: "This is your world of Brahmā, (the world) due to your merit and good works." This theme is continued in I. 2. 2–10. Of these, the conclusion of I. 2. 6 is quoted, and then I. 2. 7 is quoted in full. Then the teaching reverts to those who aspire after salvation: "Those wise men indeed who live in the forest, following the way of the (religious) mendicant, who are tranquil and who are devoted to the Brahman and to faith in Him—they, passing through the doorway of the sun and free of all taint, reach the place where is the immortal Puruṣa whose nature (or divine body) is changeless (11). Having examined the worlds obtained by works, let a Brāhmaṇa acquire freedom from all desires. The changeless is not gained by the changeable; to know that, let him approach, with fuel in hand, a preceptor who is learned in the Vedas and has a sure footing in the Brahman. To him (i.e., to such a pupil), who, with restrained senses and fully tranquilled mind, has thus approached him (i.e., the preceptor), that wise man (the guru) should speak of (i.e., teach) that knowledge of the Brahman by which the ever existent and indestructible Person is known (12–13)."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"कवियों अर्थात् मनीषियों ने, मन्त्रों से जिन समस्त कर्मों का ज्ञान प्राप्त किया, उनका त्रेता में विस्तार हुआ, हे सत्याभिलाषियों! आप निरन्तर उनका आचरण करिए" इत्यादि वाक्य में, सर्वज्ञ, सत्यसंकल्प, कल्याण-गुणाकर स्वतः सत्य, अक्षर पुरुष की प्राप्ति के इच्छुक, तथा उनकी प्राप्ति के उद्देश्य से अन्यान्य फलासक्ति से विरक्त तुम लोग, ऋक्, यजु, साम, अथर्व वेदों में ऋषियों द्वारा देखे गए त्रेताग्नियों में निहित वर्णाश्रमोचित कर्मों का आचरण करो; ऐसा आदेश दिया गया। "यही तुम्हारा मार्ग है" इत्यादि से प्रारम्भ करके "यही तुम लोगों का पुण्यलब्ध ब्रह्मलोक है" इस अन्तिम वाक्य तक, कर्मानुष्ठान का प्रकार तथा श्रुति-स्मृति उपदिष्ट कर्मों में किसी एक की भी हानि से सम्पूर्ण अनुष्ठान की हानि, तथा विधिलंघन पूर्वक किए गए अनुष्ठान की निरनुष्ठानता बतलाकर
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1886,20 +2038,6 @@ and then admonishes those who desire to reach the indestructible highest Self, w
 **एतच् छ्रेयो ये ऽभिनन्दन्ति**,  
 ते पुरुषा जरामृत्यू अपि यन्तीत्य् अन्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the passage—"Whatever ritualistic works the seers saw in the mantras, those (works) became manifold in the tretā (or the three Fires). Desiring the Truth (or the Real), do you adopt those (works)." (Muṇḍ. Up. I. 2. 1). (Note 464) The meaning is—you, who desire the indestructible (akṣara) Person, who is the home of auspicious qualities, such as omniscience and the quality of willing the truth, and who is Himself the Truth, do (you), for the purpose of attaining Him, desist from (works yielding) other fruits, and perform all those (ritualistic) works which have been taught by seers in the Ṛig, the Yajus, the Sāman and the Atharvan, and which are appropriate to the various conditions and stages of life, and have (further) become manifold in relation to the tretā fires.
-
-In the passage, beginning with—"This is your path", and ending with—"This is your world of Brahmā, (the world) due to your merit and good works" (Muṇḍ. Up. I. 2. 1 to 6), the manner in which ritualistic works are to be performed is mentioned; (it is also mentioned therein) that, by omitting to perform any one of the ritualistic works enjoined either by the śrutis or the smṛtis, other similar works (connected therewith), though well performed, fail to produce their results, and that the wrong performance (of ritualistic works) is equal to no performance at all.
-
-> **Note 464:** Hereafter Muṇḍ. Up. I. 2 is taken up. The first mantra, except for the last sentence, is understood as describing the performance of rituals by one who is desirous of attaining the Brahman: "This Being mentioned above is eternally existent. Whatever ritualistic works the seers saw in the mantras, those (works) became manifold in the tretā (i.e., the three sacrificial fires). Desiring the Truth, do you adopt those (works)." The last sentence refers to those who desire other things than mokṣa: "This is your world of Brahmā, (the world) due to your merit and good works." This theme is continued in I. 2. 2–10. Of these, the conclusion of I. 2. 6 is quoted, and then I. 2. 7 is quoted in full. Then the teaching reverts to those who aspire after salvation: "Those wise men indeed who live in the forest, following the way of the (religious) mendicant, who are tranquil and who are devoted to the Brahman and to faith in Him—they, passing through the doorway of the sun and free of all taint, reach the place where is the immortal Puruṣa whose nature (or divine body) is changeless (11). Having examined the worlds obtained by works, let a Brāhmaṇa acquire freedom from all desires. The changeless is not gained by the changeable; to know that, let him approach, with fuel in hand, a preceptor who is learned in the Vedas and has a sure footing in the Brahman. To him (i.e., to such a pupil), who, with restrained senses and fully tranquilled mind, has thus approached him (i.e., the preceptor), that wise man (the guru) should speak of (i.e., teach) that knowledge of the Brahman by which the ever existent and indestructible Person is known (12–13)."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"कवियों अर्थात् मनीषियों ने, मन्त्रों से जिन समस्त कर्मों का ज्ञान प्राप्त किया, उनका त्रेता में विस्तार हुआ, हे सत्याभिलाषियों! आप निरन्तर उनका आचरण करिए" इत्यादि वाक्य में, सर्वज्ञ, सत्यसंकल्प, कल्याण-गुणाकर स्वतः सत्य, अक्षर पुरुष की प्राप्ति के इच्छुक, तथा उनकी प्राप्ति के उद्देश्य से अन्यान्य फलासक्ति से विरक्त तुम लोग, ऋक्, यजु, साम, अथर्व वेदों में ऋषियों द्वारा देखे गए त्रेताग्नियों में निहित वर्णाश्रमोचित कर्मों का आचरण करो; ऐसा आदेश दिया गया। "यही तुम्हारा मार्ग है" इत्यादि से प्रारम्भ करके "यही तुम लोगों का पुण्यलब्ध ब्रह्मलोक है" इस अन्तिम वाक्य तक, कर्मानुष्ठान का प्रकार तथा श्रुति-स्मृति उपदिष्ट कर्मों में किसी एक की भी हानि से सम्पूर्ण अनुष्ठान की हानि, तथा विधिलंघन पूर्वक किए गए अनुष्ठान की निरनुष्ठानता बतलाकर
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1914,23 +2052,14 @@ In the passage, beginning with—"This is your path", and ending with—"This is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Stanzas 7 and ff. ('But frail in truth are those boats') declare that those who perform this lower class of works have to return again and again into the Saṁsāra, because they aim at worldly results and are deficient in true knowledge. Stanza 8 ('but those who practise penance and faith') then proclaims that works performed by a man possessing true knowledge, and hence not aiming at worldly rewards, result in the attainment of Brahman; and stanzas 12 a, 13 ('having examined all these worlds') enjoin knowledge, strengthened by due works, on the part of a man who has turned away from _mere_ works, as the means of reaching Brahman; and due recourse to a teacher on the part of him who is desirous of such knowledge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्यू ते पुनरेवापि यन्ति (मु.१.२.७) इत्यादिना फलाभिसन्धिपूर्वकत्वेन ज्ञानविधुरतया चावरं कर्माचरतां पुनरावृत्तिमुक्त्वा तपश्श्रद्धे ये ह्युपवसन्ति (मुण्ड.१.२.११) इत्यादिना पुनरपि फलाभिसन्धिरहितं ज्ञानिनानुष्ठितं कर्म ब्रह्म प्राप्तये भवतीति प्रशस्य परीक्ष्य लोकान् (मुण्ड.१.२.१२) इत्यादिना केवलकर्मफलेषु विरक्तस्य यथोदित कर्मानुगृहीतं ब्रह्मप्राप्त्युपायभूतं ज्ञानं जिज्ञासमानस्य च आचार्योपसदनं विधाय,
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**ब्रह्म-प्राप्तये भवतीत्य्** अनेन `"सूर्य-द्वारेण ते विरजाः प्रयान्ति यत्रामृतः स पुरुषो ऽव्ययात्मा"` इत्य् अस्यार्थ उक्तः ।  
-`"परीक्ष्य लोकान्"` इत्यादि-वाक्ये गुरूपसत्ति-विषय-नियम-विधिः, अन्यन् न्याय-सिद्धार्थानुवाद-रूपम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Then, by means of the passage, beginning with—"Frail indeed are these floats in the form of sacrifices. To those who perform them, this knowledge of works, which is associated with the eighteen, (Note 465) is (really) inferior (in value). Those fools, who rejoice in the belief that this sacrificial work is itself the final good, again and again do they pass through old age and death" (Muṇḍ. Up. I. 2. 7), it is declared that those, who, being previously attached in mind to the results (of ritualistic works), and being also destitute of knowledge, perform ritualistic works which are lower (in their nature), have frequently to return to this world.
 
@@ -1942,6 +2071,18 @@ Then (again) by means of the passage, beginning with—"Those indeed who adopt t
 <details><summary>ललित-कृष्णः</summary>
 
 "अठारह सकाम ऋत्विग् द्वारा अनुष्ठित यज्ञ रूपी अदृढ़ जहाज की यदि कोई मूढ़ प्रशंसा करता है तो वह बार-बार जरा-मृत्यु को प्राप्त करता है" इत्यादि वाक्य में, फलासक्ति पूर्वक अनुष्ठित तत्त्वज्ञान-विहीन कर्म को अवर कहा गया तथा उस कर्मानुष्ठान से पुनः जन्म-मरण का चक्र बतलाकर—"जो तपस्या और श्रद्धा से उपासना करते हैं" इत्यादि में, ज्ञानियों द्वारा फलानुसन्धान-रहित अनुष्ठित कर्म को ही ब्रह्म-प्राप्ति का सहायक बतलाते हुए निष्काम कर्म की प्रशंसा की गई है। इसके बाद—"कर्म-लब्ध फल की परीक्षा करके अर्थात् फल की नित्यता-अनित्यता का विचार करके" इत्यादि में, एकमात्र निष्काम कर्म करने वाले, ब्रह्म-प्राप्ति के उपायभूत ज्ञान के जिज्ञासुओं को आचार्य के निकट जाने का नियम बतलाकर
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतच्छ्रेयो येऽभिनन्दन्ति मूढा जरामृत्यू ते पुनरेवापि यन्ति (मु.१.२.७) इत्यादिना फलाभिसन्धिपूर्वकत्वेन ज्ञानविधुरतया चावरं कर्माचरतां पुनरावृत्तिमुक्त्वा तपश्श्रद्धे ये ह्युपवसन्ति (मुण्ड.१.२.११) इत्यादिना पुनरपि फलाभिसन्धिरहितं ज्ञानिनानुष्ठितं कर्म ब्रह्म प्राप्तये भवतीति प्रशस्य परीक्ष्य लोकान् (मुण्ड.१.२.१२) इत्यादिना केवलकर्मफलेषु विरक्तस्य यथोदित कर्मानुगृहीतं ब्रह्मप्राप्त्युपायभूतं ज्ञानं जिज्ञासमानस्य च आचार्योपसदनं विधाय,
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**ब्रह्म-प्राप्तये भवतीत्य्** अनेन `"सूर्य-द्वारेण ते विरजाः प्रयान्ति यत्रामृतः स पुरुषो ऽव्ययात्मा"` इत्य् अस्यार्थ उक्तः ।  
+`"परीक्ष्य लोकान्"` इत्यादि-वाक्ये गुरूपसत्ति-विषय-नियम-विधिः, अन्यन् न्याय-सिद्धार्थानुवाद-रूपम् ।
 </details>
 </details>
 
@@ -1957,9 +2098,26 @@ Then (again) by means of the passage, beginning with—"Those indeed who adopt t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The first chapter of the second section of the Upanishad (II, 1)then clearly teaches how the imperishable highest Brahman, i.e. the highest Self – as constituting the Self of all things and having all things for its body – has all things for its outward form and emits all things from itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then (Note 466) by means of the passage, beginning with—"Now this is the Eternal Reality. Just as from a well-lighted fire, etc.," and ending with—"My dear friend, he loosens here the knot of ignorance (or avidyā)" (Muṇḍ. Up. II. 1. 1 to 10), it is clearly declared that the Akṣara mentioned above, who (as mentioned above) is the source of all beings, the Highest Brahman and the Highest Person, forms, along with all the unexpressed (but implied) (Note 467) attributes appertaining to His own nature, the Internal Self of all beings, and is thus in the form of the universe, inasmuch as He has the universe for His body: (and it is also clearly declared therein) that the creation of the universe proceeds from Him.
+
+> **Note 466:** Here Muṇḍ. Up. II. 1 is taken up. "Now this is the Eternal Reality. Just as from a well-lighted fire sparks similar to it come out in thousands, even so, dear friend, from the Akṣara proceed various kinds of beings, and they get dissolved in Him alone. (1). That Person is certainly divine, is unembodied, exists within and without, and is indeed unborn. He does not breathe, has no mind, is pure and is undoubtedly higher than what is beyond the akṣara. (2). The celestial world of fire is His head, His two eyes are the sun and the moon, His two ears the quarters, the Vedas are His uttered speech, His breath is all the moving air, His heart is the whole universe, His two feet are the earth. Indeed He is the Internal Self of all beings. (4)... (He as) the Self is indeed all the universe. (His) work (of creation) is thought. He is the nectar to the (freed) soul transcending matter (brahman). My dear friend, he who realises Him as located in the cavity of the heart—he loosens here the knot of ignorance. (10)"
+
+> **Note 467:** The attributes described as 'unexpressed' really seem to be expressed here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यही वह सत्य है" इत्यादि से प्रारम्भ करके "हे सौम्य! वह पुरुष ही अविद्या-ग्रन्थि को छिन्न करते हैं" इत्यादि तक, पूर्वोक्त अक्षर भूतयोनि परब्रह्म की अब तक कहे गए गुणों के साथ सर्वान्तर्यामिता, विश्व-शरीर होने से विश्वरूपता तथा उन्हीं से विश्व-सृष्टि का सुस्पष्ट प्रतिपादन करके
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1991,20 +2149,6 @@ Then (again) by means of the passage, beginning with—"Those indeed who adopt t
 **तस्माद् विश्व-सृष्टिं चेत्य्** अनेन `"तस्माद् अग्निस् समिधश् च सूर्यः सोमः पर्जन्य ओषधयः"` इत्याद्य्-अर्थ उक्तः ।  
 **विस्पष्टम्** इत्य् अनेन प्रथम-तृतीय-खण्डयोः पौनरुक्त्त्य-परिहारः - पूर्वोक्त-सृष्टि-प्रपञ्चन-परत्वान् न पुनर् उक्तिर् इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then (Note 466) by means of the passage, beginning with—"Now this is the Eternal Reality. Just as from a well-lighted fire, etc.," and ending with—"My dear friend, he loosens here the knot of ignorance (or avidyā)" (Muṇḍ. Up. II. 1. 1 to 10), it is clearly declared that the Akṣara mentioned above, who (as mentioned above) is the source of all beings, the Highest Brahman and the Highest Person, forms, along with all the unexpressed (but implied) (Note 467) attributes appertaining to His own nature, the Internal Self of all beings, and is thus in the form of the universe, inasmuch as He has the universe for His body: (and it is also clearly declared therein) that the creation of the universe proceeds from Him.
-
-> **Note 466:** Here Muṇḍ. Up. II. 1 is taken up. "Now this is the Eternal Reality. Just as from a well-lighted fire sparks similar to it come out in thousands, even so, dear friend, from the Akṣara proceed various kinds of beings, and they get dissolved in Him alone. (1). That Person is certainly divine, is unembodied, exists within and without, and is indeed unborn. He does not breathe, has no mind, is pure and is undoubtedly higher than what is beyond the akṣara. (2). The celestial world of fire is His head, His two eyes are the sun and the moon, His two ears the quarters, the Vedas are His uttered speech, His breath is all the moving air, His heart is the whole universe, His two feet are the earth. Indeed He is the Internal Self of all beings. (4)... (He as) the Self is indeed all the universe. (His) work (of creation) is thought. He is the nectar to the (freed) soul transcending matter (brahman). My dear friend, he who realises Him as located in the cavity of the heart—he loosens here the knot of ignorance. (10)"
-
-> **Note 467:** The attributes described as 'unexpressed' really seem to be expressed here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यही वह सत्य है" इत्यादि से प्रारम्भ करके "हे सौम्य! वह पुरुष ही अविद्या-ग्रन्थि को छिन्न करते हैं" इत्यादि तक, पूर्वोक्त अक्षर भूतयोनि परब्रह्म की अब तक कहे गए गुणों के साथ सर्वान्तर्यामिता, विश्व-शरीर होने से विश्वरूपता तथा उन्हीं से विश्व-सृष्टि का सुस्पष्ट प्रतिपादन करके
-</details>
 </details>
 
 ## चतुर्थखण्डार्थविवरणम्
@@ -2021,9 +2165,24 @@ Then (Note 466) by means of the passage, beginning with—"Now this is the Etern
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The remainder of the Upanishad ('Manifest, near,' &c.) teaches how this highest Brahman, which is imperishable and higher than the soul, which itself is higher than the Unevolved; which dwells in the highest Heaven; and which is of the nature of supreme bliss, is to be meditated upon as within the hollow of the heart; how this meditation has the character of devout faith (bhakti); and how the devotee, freeing himself from Nescience, obtains for his reward intuition of Brahman, which renders him like Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then, by means of the passage, (Note 468) beginning with—"(The Akṣara that is perceived by the yogins as) the near (at heart)" (Muṇḍ. Up. II. 2. 1), it is taught that that same Highest Brahman, who is the Akṣara, is higher than even the puruṣa (i.e., the individual self) that is beyond the undifferentiated prakṛti (or material Nature), who is seated in the highest heaven, whose essential nature is bliss unsurpassed in excellence, is to be worshipped in the cavity of the heart in a particular way; (it is also taught here) that worship is, in nature, the same as the highest kind of loving devotion, and that (in consequence) the worshipper obtains, after the removal of ignorance (or avidyā), as the fruit (of his worship), the 'experience of the Brahman' which (experience) is the same as becoming like unto the Brahman. Thus it (viz., the context here) is concluded.
+
+> **Note 468:** Rāmānuja now sums up the rest of the Upaniṣad, starting with II. 2. The following mantras may help to illustrate the several points in his outline: (That Akṣara) is near (being realised by the yogins as present) in the cavity (of the heart) and is indeed the great object of attainment (for all). This (is to be known), that whatever vibrates (in wakefulness), whatever breathes and whatever sleeps rest on Him. Know this. He is the support of whatever is gross and whatever is subtle. He is more to be honoured than the individual self. He is the most sought after by the people (II. 2. 1). The praṇava (or the syllable Om) is said to be the bow, the individual self the arrow and the Supreme Brahman the target. With unswerving concentration should it be shot. Let him (i.e., the individual self) become one with Him like the arrow (with the target) (II. 2. 4). He who knows all (things) and understands all (things thoroughly in their full connotation), and to whom belongs this sovereign glory on earth—this Ātman is established in the city of the Brahman in the Highest Heaven (II. 2. 7). He is to be apprehended (only) by the (pure) mind, He is the Lord of life (which is His body), He is established in the anna (i.e., the body). Placing (on Him) the heart (i.e., the mind), the wise see by concentrated meditation (which is the highest kind of devotion) that Immortal (Brahman) who shines as (pure) bliss (II. 2. 8). When He who is (the soul of) the highest and the lowest is seen, the knot of the heart is broken, doubts are all shattered, and his karmas perish (II. 2. 9). When the wise seer sees that Person, who is bright like gold and is the creating Lord, and who is the source of the material universe, then that wise man, shaking off merit and demerit and being untainted, attains the highest degree of equality (with the Brahman) (III. 1. 3). Just as flowing rivers disappear in the sea losing their name and form, so also the wise man, freed from name and form, reaches that Divine Person who is higher than the highest (III. 2. 8). He who knows the Brahman becomes (like unto) the Brahman. In his family there will be none without knowledge of the Brahman. He crosses beyond sorrow, beyond sin. Freed from the knots of the cave (of the heart), he becomes immortal (III. 2. 9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आविः सन्निहितम्" इत्यादि में—अव्याकृत प्रकृति से श्रेष्ठ पुरुष से भी, श्रेष्ठतर—परमव्योम में स्थित, निरवधि-निरतिशय आनन्द-स्वरूप अक्षर पदवाच्य परमपुरुष परब्रह्म की हृदय पुण्डरीक में उपासना प्रणाली, उपासना की पराभक्ति-रूपता तथा उपासक की अविद्या-निवृत्ति पूर्वक ब्रह्म-तुल्यता और ब्रह्मानुभव फल का उपदेश करके उपसंहार किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2078,18 +2237,6 @@ The remainder of the Upanishad ('Manifest, near,' &c.) teaches how this highest 
 `"ब्रह्मैव भवति"` इति पूर्वोक्त-साम्यापत्ति-निगमन-परं, ब्रह्म-पर्यन्त-स्वात्माविर्भाव-परं वा; अतो यथोक्त एवार्थः ।  
 एवं सौत्र-हेतु-द्वये विशेषणं प्रपञ्चितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then, by means of the passage, (Note 468) beginning with—"(The Akṣara that is perceived by the yogins as) the near (at heart)" (Muṇḍ. Up. II. 2. 1), it is taught that that same Highest Brahman, who is the Akṣara, is higher than even the puruṣa (i.e., the individual self) that is beyond the undifferentiated prakṛti (or material Nature), who is seated in the highest heaven, whose essential nature is bliss unsurpassed in excellence, is to be worshipped in the cavity of the heart in a particular way; (it is also taught here) that worship is, in nature, the same as the highest kind of loving devotion, and that (in consequence) the worshipper obtains, after the removal of ignorance (or avidyā), as the fruit (of his worship), the 'experience of the Brahman' which (experience) is the same as becoming like unto the Brahman. Thus it (viz., the context here) is concluded.
-
-> **Note 468:** Rāmānuja now sums up the rest of the Upaniṣad, starting with II. 2. The following mantras may help to illustrate the several points in his outline: (That Akṣara) is near (being realised by the yogins as present) in the cavity (of the heart) and is indeed the great object of attainment (for all). This (is to be known), that whatever vibrates (in wakefulness), whatever breathes and whatever sleeps rest on Him. Know this. He is the support of whatever is gross and whatever is subtle. He is more to be honoured than the individual self. He is the most sought after by the people (II. 2. 1). The praṇava (or the syllable Om) is said to be the bow, the individual self the arrow and the Supreme Brahman the target. With unswerving concentration should it be shot. Let him (i.e., the individual self) become one with Him like the arrow (with the target) (II. 2. 4). He who knows all (things) and understands all (things thoroughly in their full connotation), and to whom belongs this sovereign glory on earth—this Ātman is established in the city of the Brahman in the Highest Heaven (II. 2. 7). He is to be apprehended (only) by the (pure) mind, He is the Lord of life (which is His body), He is established in the anna (i.e., the body). Placing (on Him) the heart (i.e., the mind), the wise see by concentrated meditation (which is the highest kind of devotion) that Immortal (Brahman) who shines as (pure) bliss (II. 2. 8). When He who is (the soul of) the highest and the lowest is seen, the knot of the heart is broken, doubts are all shattered, and his karmas perish (II. 2. 9). When the wise seer sees that Person, who is bright like gold and is the creating Lord, and who is the source of the material universe, then that wise man, shaking off merit and demerit and being untainted, attains the highest degree of equality (with the Brahman) (III. 1. 3). Just as flowing rivers disappear in the sea losing their name and form, so also the wise man, freed from name and form, reaches that Divine Person who is higher than the highest (III. 2. 8). He who knows the Brahman becomes (like unto) the Brahman. In his family there will be none without knowledge of the Brahman. He crosses beyond sorrow, beyond sin. Freed from the knots of the cave (of the heart), he becomes immortal (III. 2. 9).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आविः सन्निहितम्" इत्यादि में—अव्याकृत प्रकृति से श्रेष्ठ पुरुष से भी, श्रेष्ठतर—परमव्योम में स्थित, निरवधि-निरतिशय आनन्द-स्वरूप अक्षर पदवाच्य परमपुरुष परब्रह्म की हृदय पुण्डरीक में उपासना प्रणाली, उपासना की पराभक्ति-रूपता तथा उपासक की अविद्या-निवृत्ति पूर्वक ब्रह्म-तुल्यता और ब्रह्मानुभव फल का उपदेश करके उपसंहार किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2099,9 +2246,22 @@ Then, by means of the passage, (Note 468) beginning with—"(The Akṣara that i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus clearly appears that 'on account of distinction and statement of difference' the Upanishad does not treat of the Pradhāna and the soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, there being the above-mentioned characterisation, and there being also the declaration of the difference (between matter, soul and God), the pradhāna (material Nature) and the puruṣa (individual self) are not taught in this context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार पूरे प्रकरण में विशेष निर्देश और भेद निर्देश को देखने से, ज्ञात होता है कि इसमें प्रधान और पुरुष का प्रतिपादन नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2113,16 +2273,6 @@ It thus clearly appears that 'on account of distinction and statement of differe
 
 उपपादितं हेतुं हेत्वन्तरेण सहानुवदन् साध्यार्थेन घटयति - **अत एवम् इति** ।  
 भेद-व्यपदेशस्योपादानं तस्य प्रपञ्चनाकाङ्क्षा-जननार्थम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, there being the above-mentioned characterisation, and there being also the declaration of the difference (between matter, soul and God), the pradhāna (material Nature) and the puruṣa (individual self) are not taught in this context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार पूरे प्रकरण में विशेष निर्देश और भेद निर्देश को देखने से, ज्ञात होता है कि इसमें प्रधान और पुरुष का प्रतिपादन नहीं है।
 </details>
 </details>
 
@@ -2137,9 +2287,22 @@ Accordingly, there being the above-mentioned characterisation, and there being a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For that the highest Brahman is different from those two is declared in passages such as 'That heavenly Person is without body; he is both without and within, not produced, without breath and without mind, pure,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the declaration also of the distinction of the Highest Brahman from them (i.e., from the pradhāna and the puruṣa), is found here in the following and other passages:—"That Person is certainly divine, unembodied, exists within and without, and is indeed unborn.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में प्रकृति और पुरुष का, परब्रह्म से स्पष्ट भेद दिखलाया गया है। "वह दिव्य, निराकार पुरुष, बाहर और भीतर स्थित,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2157,16 +2320,6 @@ For that the highest Brahman is different from those two is declared in passages
 
 अथ भेद-व्यपदेशं प्रपञ्चयति - **भेद-व्यपदेशो ऽपि हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the declaration also of the distinction of the Highest Brahman from them (i.e., from the pradhāna and the puruṣa), is found here in the following and other passages:—"That Person is certainly divine, unembodied, exists within and without, and is indeed unborn.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में प्रकृति और पुरुष का, परब्रह्म से स्पष्ट भेद दिखलाया गया है। "वह दिव्य, निराकार पुरुष, बाहर और भीतर स्थित,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2179,17 +2332,14 @@ Indeed, the declaration also of the distinction of the Highest Brahman from them
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 higher than what is higher than the Imperishable' (II, 1, 2); for the last words mean 'that imperishable highest Self possessing invisibility and similar qualities, which is higher than the aggregate of individual souls, which itself is higher than the non-evolved subtle elements.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अप्राणो ह्यमनाश्शुभ्रो ह्यक्षरात्परतः परः (मु.२.१.२) इत्यादिभिः अक्षरादव्याकृतात्परो यस्समष्टिपुरुषः तस्मादपि परभूतोऽदृश्यत्वादिगुणकोऽक्षरशब्दाभिहितः परमात्मेत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 He does not breathe, has no mind, is pure, and is undoubtedly higher than what is beyond the akṣara." (Muṇḍ. Up. II. 1. 2). The meaning is, that he, who is beyond the akṣara, that is, beyond undifferentiated matter, is the collectively named puruṣa (or individual self), and He who is higher than even that (collective puruṣa), and possesses invisibility and other such attributes, and is (also) denoted by the word Akṣara, is the Supreme Self.
 </details>
@@ -2200,6 +2350,12 @@ He does not breathe, has no mind, is pure, and is undoubtedly higher than what i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अप्राणो ह्यमनाश्शुभ्रो ह्यक्षरात्परतः परः (मु.२.१.२) इत्यादिभिः अक्षरादव्याकृतात्परो यस्समष्टिपुरुषः तस्मादपि परभूतोऽदृश्यत्वादिगुणकोऽक्षरशब्दाभिहितः परमात्मेत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अश्नुत इति वा, न क्षरतीति वा ऽक्षरम्।
@@ -2207,9 +2363,22 @@ He does not breathe, has no mind, is pure, and is undoubtedly higher than what i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'akshara' (imperishable) is to be etymologically explained either as that which pervades (aśnute) or that which does not pass away (a-ksharati),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word Akṣara may be derived from the root aś—to pervade—(and may be understood) as that which pervades; or (derived) from the root kṣar—to flow out or to come out from—(and may be understood) as that which has not come out of anything else as its modification.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अक्षर का तात्पर्य है कि जो व्यापक रूप से सर्वत्र विद्यमान रहे अथवा जो स्वरूप से कभी विच्युत न हो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2226,16 +2395,6 @@ The term 'akshara' (imperishable) is to be etymologically explained either as th
 
 अक्षर-शब्दस्याव्याकृत-वाचित्वं कथम् इत्य् अपेक्षायां `"प्रोक्षणीष्व् अर्थ-संयोगात्"` इति न्यायम् अभिप्रेत्यावयव-शक्तिं दर्शयति - **अश्नुत इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word Akṣara may be derived from the root aś—to pervade—(and may be understood) as that which pervades; or (derived) from the root kṣar—to flow out or to come out from—(and may be understood) as that which has not come out of anything else as its modification.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अक्षर का तात्पर्य है कि जो व्यापक रूप से सर्वत्र विद्यमान रहे अथवा जो स्वरूप से कभी विच्युत न हो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2247,9 +2406,24 @@ The word Akṣara may be derived from the root aś—to pervade—(and may be un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and is on either of these explanations applicable to the highest Self, either because that Self pervades all its effects or because it is like the so-called Mahat (which is also called akshara), free from all passing away or decaying.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore it is somehow or other possible (Note 469) even for undifferentiated matter to be denoted by the word akṣara, either because it is pervasively present (in a subtle state) in all its own modifications, or because, unlike mahat etc., it does not flow out of any other things, so as to deserve to be called by a separate name (from that of that other thing).
+
+> **Note 469:** Since akṣara cannot here mean the Brahman, it is shown etymologically to be capable of referring to prakṛti in two ways. In one case, the reference is to the pervasion of the gross, evolved matter that we see around us everywhere by the still unevolved portion of subtle, primordial, undifferentiated matter. Alternatively, the reference is to the fact that primordial matter is not evolved from anything else like each of its evolutes, beginning with mahat. For these evolutes, please see Vol. I, Note 169.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अव्याकृत प्रकृति न कभी व्यापक होकर स्थित रहती है और न महत्तत्त्व आदि की तरह नामान्तर-ग्रहण रूप क्षरण ही प्राप्त करती है; इसलिए उसकी अक्षरता कभी उपपादित नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2324,18 +2498,6 @@ and is on either of these explanations applicable to the highest Self, either be
 यद् वा सर्वं विन्दतीति सर्व-वित् - सर्व-स्वामीत्य् अर्थः, लब्ध-धनो हि धन-स्वामी भवति;  
 अतस् सर्वज्ञत्वादि-गुणको निमित्तोपादान-भूतः सर्वस्मात् परः परम-पुरुष एव ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore it is somehow or other possible (Note 469) even for undifferentiated matter to be denoted by the word akṣara, either because it is pervasively present (in a subtle state) in all its own modifications, or because, unlike mahat etc., it does not flow out of any other things, so as to deserve to be called by a separate name (from that of that other thing).
-
-> **Note 469:** Since akṣara cannot here mean the Brahman, it is shown etymologically to be capable of referring to prakṛti in two ways. In one case, the reference is to the pervasion of the gross, evolved matter that we see around us everywhere by the still unevolved portion of subtle, primordial, undifferentiated matter. Alternatively, the reference is to the fact that primordial matter is not evolved from anything else like each of its evolutes, beginning with mahat. For these evolutes, please see Vol. I, Note 169.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अव्याकृत प्रकृति न कभी व्यापक होकर स्थित रहती है और न महत्तत्त्व आदि की तरह नामान्तर-ग्रहण रूप क्षरण ही प्राप्त करती है; इसलिए उसकी अक्षरता कभी उपपादित नहीं हो सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2345,9 +2507,19 @@ Therefore it is somehow or other possible (Note 469) even for undifferentiated m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 24\. And on account of the description of its form.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 24. Rūpopanyāsāchcha (56)**
+
+Because also (His universal) form is described (in the context under reference, that Being who is characterised by invisibility and other such attributes is the Supreme Self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2360,13 +2532,6 @@ Therefore it is somehow or other possible (Note 469) even for undifferentiated m
 रूपोपन्यासाच् च ॥ १-२-२४ ॥  
 **रूपोपन्यासाच् च** । स्फुटार्थम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 24. Rūpopanyāsāchcha (56)**
-
-Because also (His universal) form is described (in the context under reference, that Being who is characterised by invisibility and other such attributes is the Supreme Self).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2377,9 +2542,22 @@ Because also (His universal) form is described (in the context under reference, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Fire is his head, his eyes the sun and the moon, the regions his ears, his speech the Vedas disclosed,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is this passage (in the context under reference)—"The celestial world of fire (agni) is His head, His two eyes are the sun and the moon, His two ears are the quarters, the Vedas are His uttered speech,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अग्नि जिसका शिर, चन्द्र और सूर्य जिसकी आँखें, दिशायें जिसके कान, विवृत वेद जिसकी वाणी,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2390,16 +2568,6 @@ Because also (His universal) form is described (in the context under reference, 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अग्निर् मूर्धा चक्षुषी ... ... सर्व-भूतान्तरात्मनः परमात्मन एव सम्भवति । अतश् च परमात्मा ॥ २४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is this passage (in the context under reference)—"The celestial world of fire (agni) is His head, His two eyes are the sun and the moon, His two ears are the quarters, the Vedas are His uttered speech,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अग्नि जिसका शिर, चन्द्र और सूर्य जिसकी आँखें, दिशायें जिसके कान, विवृत वेद जिसकी वाणी,
 </details>
 </details>
 
@@ -2413,9 +2581,22 @@ There is this passage (in the context under reference)—"The celestial world of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the wind his breath, his heart the universe; from his feet came the earth; he is indeed the inner Self of all things' (II, 1, 4) --the outward form here described can belong to none but the highest Self; that is, the inner Self of all beings.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+His breath is all the moving air, His heart is the whole universe, His two feet are the earth. Indeed, He is the Internal Self of all beings" (Muṇḍ. Up. II. 1. 4). Such a (universal) form as this belongs only to the Supreme Self who is the Internal Self of all beings.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वायु जिसके प्राण, विश्व जिसका हृदय और पृथ्वी जिसके चरण हैं, वही समस्त भूत समुदाय का अन्तर्यामी है।" ऐसा रूप तो सर्वान्तर्यामी परमात्मा का ही हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2454,16 +2635,6 @@ the wind his breath, his heart the universe; from his feet came the earth; he is
 इति चतुर्मुखस्य भगवद्-अनुप्रवेश-तद्-अन्तरात्मकत्वावगमात्;  
 अतः परमात्मन एव त्रैलोक्य-शरीरत्वम् `"अग्निर् मूर्धे"`त्यादिनाऽभिधीयते, अतः सूत्राणां यथोक्त एवार्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-His breath is all the moving air, His heart is the whole universe, His two feet are the earth. Indeed, He is the Internal Self of all beings" (Muṇḍ. Up. II. 1. 4). Such a (universal) form as this belongs only to the Supreme Self who is the Internal Self of all beings.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वायु जिसके प्राण, विश्व जिसका हृदय और पृथ्वी जिसके चरण हैं, वही समस्त भूत समुदाय का अन्तर्यामी है।" ऐसा रूप तो सर्वान्तर्यामी परमात्मा का ही हो सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2473,9 +2644,22 @@ His breath is all the moving air, His heart is the whole universe, His two feet 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The section therefore treats of the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, that (Being who is characterised by invisibility and other such attributes) is the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए परमात्मा ही अदृश्यत्वादि गुण वाला अक्षर है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2487,16 +2671,6 @@ The section therefore treats of the highest Self.
 
 अधिकरणार्थं निगमयति - **अतः इति** ॥ २४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, that (Being who is characterised by invisibility and other such attributes) is the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए परमात्मा ही अदृश्यत्वादि गुण वाला अक्षर है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2506,9 +2680,12 @@ Therefore, that (Being who is characterised by invisibility and other such attri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'invisibility and so on.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

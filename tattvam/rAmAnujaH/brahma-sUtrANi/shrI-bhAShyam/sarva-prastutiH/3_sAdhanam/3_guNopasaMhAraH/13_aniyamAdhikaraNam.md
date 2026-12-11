@@ -17,22 +17,14 @@ title = "१३ अनियमाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 32\. There is no restriction (since) all (have to go on that path). (Thus) there is non-contradiction of sacred text and Smr̥ti.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३८६. अनियमस्सर्वेषामविरोधश्शब्दानुमानाभ्याम् ॥ ३–३–३२ ॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**अनियमः सर्वेषाम् अविरोधः शब्दानुमानाभ्याम्** ॥ ३-३-३२ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA XIII: ANIYAMĀDHIKARAṆA**
 
@@ -47,6 +39,17 @@ In regard to all (worshippers), there is no restriction (about reaching the Brah
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**३८६. अनियमस्सर्वेषामविरोधश्शब्दानुमानाभ्याम् ॥ ३–३–३२ ॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**अनियमः सर्वेषाम् अविरोधः शब्दानुमानाभ्याम्** ॥ ३-३-३२ ॥
+</details>
+</details>
+
 ## विचारणौपयिकः संशयः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -55,6 +58,19 @@ In regard to all (worshippers), there is no restriction (about reaching the Brah
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The path which begins with light is declared in the scriptures in relation to the Upakosala and other such meditations.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपकोसल आदि उपासनाओं में जो अर्चिरादि गति सुनी जाती है
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -70,16 +86,6 @@ In regard to all (worshippers), there is no restriction (about reaching the Brah
 गतिः प्रस्तुता ।  
 अथ तन्-नियमानियम-चिन्तेति सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The path which begins with light is declared in the scriptures in relation to the Upakosala and other such meditations.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपकोसल आदि उपासनाओं में जो अर्चिरादि गति सुनी जाती है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -90,17 +96,14 @@ The path which begins with light is declared in the scriptures in relation to th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question here is whether Brahman is to be reached on the path of the gods by those only who take their stand on those meditations which, like the Upakośala-vidyā, describe that path, or by all who practise any of the meditations on Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-किं तन्निष्ठानामेव तया ब्रह्मप्राप्तिः, उत सर्वेषां ब्रह्मोपासननिष्ठानामिति संशये,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here the doubt is raised whether it is only for those who are devoted to those meditations that the attainment of the Brahman results through that path, or whether it is for all who are devoted to (any kind of) meditation on the Brahman.
 </details>
@@ -108,6 +111,12 @@ Here the doubt is raised whether it is only for those who are devoted to those m
 <details><summary>ललित-कृष्णः</summary>
 
 वह उपकोसल आदि के उपासकों की ही होती है अथवा ब्रह्मोपासक मात्र की होती है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किं तन्निष्ठानामेव तया ब्रह्मप्राप्तिः, उत सर्वेषां ब्रह्मोपासननिष्ठानामिति संशये,
 </details>
 </details>
 
@@ -122,9 +131,22 @@ Here the doubt is raised whether it is only for those who are devoted to those m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin holds the former view, since there is no proof to show that in other vidyās the going on that path is not mentioned, and since those other vidyās-such as the texts 'and those who in the forest meditate on faith and austerities,'and' those who in the forest worship faith, the True' (Cḥ. Up. V, 10, 1; Br̥. Up. VI, 2, 15)--suggest to the mind the idea of the knowledge of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because for others, it (i.e., the attainment of the Brahman through that path) is not declared in the scriptures; because also there is no authority for showing that the passages, "And those who in the forest worship Tapas (or the Brahman) with faith" (Chhānd. Up. V. 10. 1), and "(Those who) worship Satya (or the Brahman) with faith" (Bṛih. Up. VI. 2. 15), serve to bring to the mind all the other vidyās relating to the Brahman; it is only for those who are devoted to those (Upakosala and other such vidyās that the attainment of the Brahman results through that path).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विचारने से ज्ञात होता है कि अन्य उपासकों का वर्णन नहीं मिलता, अपितु "जो अरण्य में श्रद्धारूप तप से इनकी उपासना करते हैं", "जो श्रद्धा से सत्य रूप की उपासना करते हैं" इत्यादि वाक्यों में उपकोसल आदि विद्योपासकों की ही विशेषता बतलाई गई है, इसलिए उन उपासनाओं में निष्ठ व्यक्तियों की ही अर्चिरादि गति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -155,16 +177,6 @@ The Pūrvapakshin holds the former view, since there is no proof to show that in
 
 **प्रमाणाभावाद्** इति – सत्य-तपः-शब्दयोर् ब्रह्म-वाचकत्वे कारणाभावो ऽभिप्रेतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because for others, it (i.e., the attainment of the Brahman through that path) is not declared in the scriptures; because also there is no authority for showing that the passages, "And those who in the forest worship Tapas (or the Brahman) with faith" (Chhānd. Up. V. 10. 1), and "(Those who) worship Satya (or the Brahman) with faith" (Bṛih. Up. VI. 2. 15), serve to bring to the mind all the other vidyās relating to the Brahman; it is only for those who are devoted to those (Upakosala and other such vidyās that the attainment of the Brahman results through that path).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विचारने से ज्ञात होता है कि अन्य उपासकों का वर्णन नहीं मिलता, अपितु "जो अरण्य में श्रद्धारूप तप से इनकी उपासना करते हैं", "जो श्रद्धा से सत्य रूप की उपासना करते हैं" इत्यादि वाक्यों में उपकोसल आदि विद्योपासकों की ही विशेषता बतलाई गई है, इसलिए उन उपासनाओं में निष्ठ व्यक्तियों की ही अर्चिरादि गति होती है।
-</details>
 </details>
 
 ## सूत्रतः सिद्धान्तवर्णनम्
@@ -176,17 +188,14 @@ Because for others, it (i.e., the attainment of the Brahman through that path) i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the Sūtra negatives.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्तेऽभिधीयते – अनियमः – इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated in reply as follows:—"There is no restriction......" (Ved. Sūt. III. 3. 32).
 </details>
@@ -197,6 +206,12 @@ If it be so arrived at, it is stated in reply as follows:—"There is no restric
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्तेऽभिधीयते – अनियमः – इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **सर्वेषां** – सर्वोपासन-निष्ठानां तयैव गन्तव्यत्वात् तन्-निष्ठानाम् एवेति नियमो नास्ति ।
@@ -204,17 +219,14 @@ If it be so arrived at, it is stated in reply as follows:—"There is no restric
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is no restriction to that limited class of devotees, since all who carry on meditations have to go on that path.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्वेषां – सर्वोपासननिष्ठानां तयैव गन्तव्यत्वात् तन्निष्ठानामेवेति नियमो नास्ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "In regard to all," that is, in regard to those who are devoted to all forms of worship, as it is necessary to go through that path itself, there is no restriction to the effect that it (i.e., that path) is only for those who are devoted to those (particular vidyās).
 </details>
@@ -225,6 +237,12 @@ There is no restriction to that limited class of devotees, since all who carry o
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सर्वेषां – सर्वोपासननिष्ठानां तयैव गन्तव्यत्वात् तन्निष्ठानामेवेति नियमो नास्ति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सर्वेषां तयैव गमने हि सति **शब्दानुमानाभ्यां** – श्रुति-स्मृतिभ्याम् अविरोधः, अन्यथा विरोध एवेत्य् अर्थः।
@@ -232,9 +250,22 @@ There is no restriction to that limited class of devotees, since all who carry o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For on this latter assumption only text and inference, i.e. scripture and authoritative tradition, are not contradicted.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is when all (worshippers) have to go through that very thing (i.e., path) that there is no conflict with the Śabda and Anumāna, that is, between the Śruti and the Smṛiti. The meaning is that otherwise there will be conflict with them.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी की अर्चिरादि गति होती है, यह शास्त्र और अनुमान से निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -248,16 +279,6 @@ For on this latter assumption only text and inference, i.e. scripture and author
 **गमने हि सती**ति – हि-शब्दः सूत्र-योजना-शेषः ।  
 **अविरोध** इति – श्रुति-स्मृतिभ्याम् अस्यार्थस्याविरोध इत्य् अर्थः ।  
 उदाहृत-वाक्यैः सर्व-ब्रह्म-विद्या-निष्ठानाम् अर्चिरादि-गतिमत्त्व-प्रतिपादनं दर्शयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is when all (worshippers) have to go through that very thing (i.e., path) that there is no conflict with the Śabda and Anumāna, that is, between the Śruti and the Smṛiti. The meaning is that otherwise there will be conflict with them.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी की अर्चिरादि गति होती है, यह शास्त्र और अनुमान से निश्चित होता है।
 </details>
 </details>
 
@@ -275,17 +296,14 @@ Indeed, it is when all (worshippers) have to go through that very thing (i.e., p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As to scripture, the Cḥāndogya and the Vājasaneyaka alike, in the Pañcāgni-vidyā, declare that all those who practise meditation go on that path.
 </details>
 
-<details><summary>मूलम्</summary>
-
-श्रुतिस्तावत् छान्दोग्यवाजसनेयकयोः पञ्चाग्निविद्यायामर्चिरादिमार्गेण सर्वब्रह्मोपासननिष्ठानां गमनमाह – **य एवमेतद्विदुर्ये चामी अरण्ये श्रद्धां सत्यमुपासते तेऽर्चिषमभिसम्भवन्ति** (बृ.८.२.१५) इति वाजसनेयके;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the scripture says that all those who are devoted to any of the meditations on the Brahman proceed through the path beginning with light, in connection with the Pañchāgni-vidyā given in the Chhāndogya and the Vājasaneyaka. It runs as follows in the Vājasaneyaka: "Those who meditate on this (individual self) in this manner (as taught in the Pañchāgni-vidyā) and those who in the forest worship with faith Satya (or the Brahman)—they go towards (the deity presiding over) light" (Bṛih. Up. VI. 2. 15);
 </details>
@@ -293,6 +311,12 @@ Indeed, the scripture says that all those who are devoted to any of the meditati
 <details><summary>ललित-कृष्णः</summary>
 
 शास्त्र जैसे—छांदोग्य और बृहदारण्यक की पंचाग्नि विद्या में अर्चिरादि मार्ग से उपासक मात्र के गमन का उल्लेख है—"जो इस प्रकार इसे जानते हैं और जो अरण्य में श्रद्धारूप सत्य की उपासना करते हैं, वे अर्चिरादि मार्ग से गमन करते हैं" इत्यादि बृहदारण्यक में
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रुतिस्तावत् छान्दोग्यवाजसनेयकयोः पञ्चाग्निविद्यायामर्चिरादिमार्गेण सर्वब्रह्मोपासननिष्ठानां गमनमाह – **य एवमेतद्विदुर्ये चामी अरण्ये श्रद्धां सत्यमुपासते तेऽर्चिषमभिसम्भवन्ति** (बृ.८.२.१५) इति वाजसनेयके;
 </details>
 </details>
 
@@ -306,12 +330,9 @@ Indeed, the scripture says that all those who are devoted to any of the meditati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**तद्य इत्थं विदुर्ये चेमेऽरण्ये श्रद्धा तप इत्युपासते तेऽर्चिषमभिसम्भवन्ति** (छा.५.१०.१) इति छान्दोग्ये;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 in the Chhāndogya it runs thus:—"Those who know it (i.e., the essential nature of the individual self) thus (i.e., as set out in the Pañchāgni-vidyā) and those who in the forest worship Tapas (or the Brahman) with faith—they go to (the deity presiding over) light" (Chhānd. Up. V. 10. 1).
 </details>
@@ -322,6 +343,12 @@ in the Chhāndogya it runs thus:—"Those who know it (i.e., the essential natur
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**तद्य इत्थं विदुर्ये चेमेऽरण्ये श्रद्धा तप इत्युपासते तेऽर्चिषमभिसम्भवन्ति** (छा.५.१०.१) इति छान्दोग्ये;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **य इत्थं विदुः** इति पञ्चाग्नि-विद्या-निष्ठान्, **ये चेमे** इत्य्-आदिना श्रद्धा-पूर्वकं ब्रह्मोपासीनांश् चोद्दिश्यार्चिरादिका गतिर् उपदिश्यते ।
@@ -329,9 +356,22 @@ in the Chhāndogya it runs thus:—"Those who know it (i.e., the essential natur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the Vājasaneyaka the words 'who know this' refer to those who practise the meditation on the five fires, while the following words 'those who in the forest meditate on faith and the True' refer to those who meditate on Brahman; and the text then goes on to say that all those devotees go to Brahman, on the path of the gods.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, in these passages, the path beginning with light is taught in relation to those who are devoted to the Pañchāgni-vidyā by means of the expression, "Those who meditate on this in this manner", and by means of the expression beginning with "and those who", (it is taught) in relation to those who meditate on the Brahman with faith beforehand.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"य इत्थं विदुः" से पंचाग्निविद्यानिष्ठों और "ये चेमे" से श्रद्धालु ब्रह्मोपासकों की अर्चिरादि गति बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -349,16 +389,6 @@ In the Vājasaneyaka the words 'who know this' refer to those who practise the m
 छान्दोग्ये – **इत्थं विदुर्** इति ।  
 सत्य-शब्दस्य ब्रह्म-वाचकत्वं दर्शयँस् तन्-मुखेन तपः-शब्दस्यापि तद्-वाचित्वं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, in these passages, the path beginning with light is taught in relation to those who are devoted to the Pañchāgni-vidyā by means of the expression, "Those who meditate on this in this manner", and by means of the expression beginning with "and those who", (it is taught) in relation to those who meditate on the Brahman with faith beforehand.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"य इत्थं विदुः" से पंचाग्निविद्यानिष्ठों और "ये चेमे" से श्रद्धालु ब्रह्मोपासकों की अर्चिरादि गति बतलाई गई है।
-</details>
 </details>
 
 ## सत्यतपश्शब्दयोः ब्रह्मपरता
@@ -370,9 +400,22 @@ Here, in these passages, the path beginning with light is taught in relation to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts such as 'the True, knowledge, infinite is Brahman,' and 'the True must be enquired into,' prove that the term 'the True' denotes Brahman;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because, in the following passages, "The Brahman is existence (or Satya), knowledge, infinity" (Taitt. Up. II. 1. 1) and "Satya itself has to be known" (Chhānd. Up. VII. 16. 1), the word, 'Satya', is well known to denote the Brahman,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सत्यं ज्ञानमनन्तं ब्रह्म", "सत्यं त्वेव विजिज्ञासितव्यम्" इत्यादि वाक्यों में "सत्य" शब्द ब्रह्म के लिए ही प्रसिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -384,16 +427,6 @@ Texts such as 'the True, knowledge, infinite is Brahman,' and 'the True must be 
 
 **सत्यं ज्ञानम्** इति – तपः-शब्दस्यापि "परमं यो महत् तपः" इत्यादिषु द्रष्टव्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because, in the following passages, "The Brahman is existence (or Satya), knowledge, infinity" (Taitt. Up. II. 1. 1) and "Satya itself has to be known" (Chhānd. Up. VII. 16. 1), the word, 'Satya', is well known to denote the Brahman,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सत्यं ज्ञानमनन्तं ब्रह्म", "सत्यं त्वेव विजिज्ञासितव्यम्" इत्यादि वाक्यों में "सत्य" शब्द ब्रह्म के लिए ही प्रसिद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -403,9 +436,22 @@ Because, in the following passages, "The Brahman is existence (or Satya), knowle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as in the Cḥāndogya the term 'tapas ' occurs in the corresponding place, we conclude that both these terms, viz. _the True_ and tapas, denote nothing else but Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and because the word, 'Tapas', also has to have oneness of meaning with that (word, 'Satya') itself, it is the Brahman Himself who is denoted by the words, 'Satya' and 'Tapas'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तप और सत्य शब्द एकार्थक हैं। सत्य-तप शब्दों से ब्रह्म ही अभिधेय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -431,16 +477,6 @@ and as in the Cḥāndogya the term 'tapas ' occurs in the corresponding place, 
 
 इत्यादि-श्रुति-सिद्धत्वाच् छ्रद्धा-तपः-परायणानां विद्या-निष्ठत्वम् आर्थम् इत्य् उक्तम्; तद् अविरुद्धम्, आर्थत्वाद् अपि शाब्दत्वं सम्भवद् युक्ततमम्, "स एनान् ब्रह्म गमयति" इति ब्रह्म-प्राप्ति-फलत्वात्, फलस्य च यथोपासन-भावित्वात्, तत्रोपास्यतया प्रतीतं सत्य-तपः-शब्द-वाच्यं ब्रह्मैवेति च सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because the word, 'Tapas', also has to have oneness of meaning with that (word, 'Satya') itself, it is the Brahman Himself who is denoted by the words, 'Satya' and 'Tapas'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तप और सत्य शब्द एकार्थक हैं। सत्य-तप शब्दों से ब्रह्म ही अभिधेय है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -450,9 +486,24 @@ and because the word, 'Tapas', also has to have oneness of meaning with that (wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Meditation on Brahman, preceded by faith, is mentioned elsewhere also; in the text which begins 'The True must be enquired into' we read further on 'Faith must be enquired into' (_Kh._ Up. VII, 18, 16; 19).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Elsewhere also, it is declared that the meditation on the Brahman is attended with faith beforehand, as in the passage which begins with "Satya itself has to be known" (Ibid. VII. 16. 1) and ends with "Faith itself has to be known" (Ibid. VII. 19. 1). (Note 1140)
+
+> **Note 1140:** Both the Chhānd. Up. and the Bṛihad. Up. speak of two types of worshippers reaching the path beginning with light—those who are devoted to the Pañchāgni-vidyā and those who worship the Brahman through any vidyā. In the Bṛih. Up., the latter are described as worshipping Satya with faith; and 'Satya' is a term well known as denoting the Brahman. The corresponding passage in the Chhānd. Up. refers to those who worship Tapas with faith; and because of the force of the parallel passage in the Bṛih. Up., 'Tapas' here means the same thing as 'Satya' there, that is, the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रद्धापूर्वक ब्रह्मोपासना का "सत्यं त्वेव विजिज्ञासितव्यम्", "श्रद्धा त्वेव विजिज्ञासितव्या" इत्यादि में भी उल्लेख है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -464,18 +515,6 @@ Meditation on Brahman, preceded by faith, is mentioned elsewhere also; in the te
 
 श्रद्धा-पूर्वकं ब्रह्मोपासनस्य श्रुत्य्-अन्तर-सिद्धतां दर्शयति ।  
 **श्रद्धा-पूर्वकम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Elsewhere also, it is declared that the meditation on the Brahman is attended with faith beforehand, as in the passage which begins with "Satya itself has to be known" (Ibid. VII. 16. 1) and ends with "Faith itself has to be known" (Ibid. VII. 19. 1). (Note 1140)
-
-> **Note 1140:** Both the Chhānd. Up. and the Bṛihad. Up. speak of two types of worshippers reaching the path beginning with light—those who are devoted to the Pañchāgni-vidyā and those who worship the Brahman through any vidyā. In the Bṛih. Up., the latter are described as worshipping Satya with faith; and 'Satya' is a term well known as denoting the Brahman. The corresponding passage in the Chhānd. Up. refers to those who worship Tapas with faith; and because of the force of the parallel passage in the Bṛih. Up., 'Tapas' here means the same thing as 'Satya' there, that is, the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रद्धापूर्वक ब्रह्मोपासना का "सत्यं त्वेव विजिज्ञासितव्यम्", "श्रद्धा त्वेव विजिज्ञासितव्या" इत्यादि में भी उल्लेख है।
 </details>
 </details>
 
@@ -490,9 +529,22 @@ Elsewhere also, it is declared that the meditation on the Brahman is attended wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti also declares that all those who know Brahman proceed on the path of the gods, 'Fire, the light, the day, the bright fortnight, the six months of the sun's northern progress –
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Smṛiti also says that all those who know the Brahman go only through this path, as in the following passage: "Fire, light, day, the bright (fortnight), the six months of the northern course of the sun—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्मृति में भी इसी प्रकार—"अग्नि, ज्योति, अहः, शुक्लपक्ष और उत्तरायण षण्मास
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -504,16 +556,6 @@ Smr̥ti also declares that all those who know Brahman proceed on the path of the
 
 **स्मृतिर् अपि** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Smṛiti also says that all those who know the Brahman go only through this path, as in the following passage: "Fire, light, day, the bright (fortnight), the six months of the northern course of the sun—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्मृति में भी इसी प्रकार—"अग्नि, ज्योति, अहः, शुक्लपक्ष और उत्तरायण षण्मास
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,9 +565,22 @@ The Smṛiti also says that all those who know the Brahman go only through this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 proceeding by that road those who know Brahman go to Brahman' (Bha. Gī. VIII, 24).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+through these (i.e., helped by the deities presiding over these) those persons who know the Brahman go to the Brahman" (B. G. VIII. 24).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+के देवयान में गमन करने वाले सभी ब्रह्मवित् ब्रह्म को प्राप्त करते हैं"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -544,16 +599,6 @@ proceeding by that road those who know Brahman go to Brahman' (Bha. Gī. VIII, 2
 
 स्मृति-वचने **"ब्रह्म ब्रह्म-विदो जनाः"** इत्य् अत्र तात्पर्यम्, न विद्या-विशेष उक्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-through these (i.e., helped by the deities presiding over these) those persons who know the Brahman go to the Brahman" (B. G. VIII. 24).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-के देवयान में गमन करने वाले सभी ब्रह्मवित् ब्रह्म को प्राप्त करते हैं"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -564,9 +609,22 @@ through these (i.e., helped by the deities presiding over these) those persons w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And there are many other Śruti and Smr̥ti passages of this kind.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Many passages of a similar kind are given in the Śruti and the Smṛiti.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि में सभी ब्रह्मोपासकों का उक्त मार्ग से गमन कहा गया है। ऐसी अनेक श्रुति-स्मृतियाँ हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -590,16 +648,6 @@ And there are many other Śruti and Smr̥ti passages of this kind.
 
 इत्यादि-स्मृतयश् च विवक्षिताः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Many passages of a similar kind are given in the Śruti and the Smṛiti.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि में सभी ब्रह्मोपासकों का उक्त मार्ग से गमन कहा गया है। ऐसी अनेक श्रुति-स्मृतियाँ हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -609,9 +657,24 @@ Many passages of a similar kind are given in the Śruti and the Smṛiti.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The conclusion therefore is that the Upakośalavidyā and similar texts merely refer to that going of the soul which is common to all vidyās.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, this path which is common to all the vidyās and which has been already arrived at through other means of knowledge, is reiterated (or referred to) in the Upakosala and other such vidyās. (Note 1141)
+
+> **Note 1141:** The path beginning with light is explained in the Ved. Sūt. (IV. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार सभी विद्याओं के उपासकों के लिए साधारण इस अर्चिरादि गति का उपकोसल आदि विद्याओं में अनुवाद मात्र मिलता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -643,18 +706,6 @@ The conclusion therefore is that the Upakośalavidyā and similar texts merely r
 नैवम्, अर्चिरादि-गतेर् देहानन्तर-भावित्व-चिन्तन-परत्वाभावाद् अनियम-सूत्रस्य, सर्व-विद्या-निष्ठ-साधारणत्वं हि तेन सूत्रेण निरूपितम् ।  
 अतो विद्या-फल-विशेषस्य देह-पातानन्तर-भावित्व-चिन्तन-परस्य "यावद्-अधिकारम्" इति सूत्रस्य साम्परायाधिकरण-शेषतया पूर्वम् एव पठनं युक्तम् ॥ ३२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, this path which is common to all the vidyās and which has been already arrived at through other means of knowledge, is reiterated (or referred to) in the Upakosala and other such vidyās. (Note 1141)
-
-> **Note 1141:** The path beginning with light is explained in the Ved. Sūt. (IV. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार सभी विद्याओं के उपासकों के लिए साधारण इस अर्चिरादि गति का उपकोसल आदि विद्याओं में अनुवाद मात्र मिलता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -664,9 +715,12 @@ In this manner, this path which is common to all the vidyās and which has been 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'non-restriction.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

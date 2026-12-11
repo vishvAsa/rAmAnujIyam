@@ -17,9 +17,19 @@ title = "०५ अभावाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. The absence, Bādari holds; for thus Scripture says.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Abhāvaṁ Bādarir āha hy evam (533)**
+
+There is non-existence (of the body and the senses in regard to the released soul) (according to) Bādari; indeed, the scripture declares so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,13 +46,6 @@ title = "०५ अभावाधिकरणम्"
 
 ॥ अभावं बादरिर् आह ह्य् एवम् ॥ 10 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Abhāvaṁ Bādarir āha hy evam (533)**
-
-There is non-existence (of the body and the senses in regard to the released soul) (according to) Bādari; indeed, the scripture declares so.
-</details>
 </details>
 
 ## विचारार्थः संशयः
@@ -55,9 +58,22 @@ There is non-existence (of the body and the senses in regard to the released sou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt arises whether the Released has a body and sense-organs, or not; or whether he has them or not just as he pleases.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether the released (self) has no body and senses, or whether he has them, or whether he has them or has them not according to his will.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्त जीव के शरीर इन्द्रियादि होते हैं या नहीं अथवा संकल्प से होते भी हैं नहीं भी होते? इत्यादि संशय होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -91,16 +107,6 @@ A doubt arises whether the Released has a body and sense-organs, or not; or whet
 यदा ऽनेक-शरीर-परिग्रहोपपत्तिः, अनेकधा-भवनञ्च शरीर-सापेक्षं, ब्रह्मानुभवैक-भोगस्य देह-सर्गादाव् इच्छा च सम्भवति,  
 तदानीम् ऐच्छ-शरीर-प्रतिपादन-क्षमेण **"स एकधा भवती"** त्यादि-वाक्येनाशरीरत्व-श्रुतेः सङ्कोचे सति मुक्तो यथेच्छं सशरीरो ऽशरीरश् च स्याद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether the released (self) has no body and senses, or whether he has them, or whether he has them or has them not according to his will.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुक्त जीव के शरीर इन्द्रियादि होते हैं या नहीं अथवा संकल्प से होते भी हैं नहीं भी होते? इत्यादि संशय होता है।
-</details>
 </details>
 
 ## तत्र बादरेर्मतम्, सप्रमाणम्
@@ -112,9 +118,22 @@ Here the doubt is raised whether the released (self) has no body and senses, or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Bādari holds that body and sense-organs are absent;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this connection, the teacher, Bādari, is of opinion that no body and senses exist (for the released self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आचार्य बादरि के अनुसार तो शरीर इन्द्रियादि नहीं होते,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -126,16 +145,6 @@ The teacher Bādari holds that body and sense-organs are absent;
 
 **शरीरेन्द्रियाणाम् अभावम्** इति – अभाव-प्रतिसम्बन्धि किम् इत्य् अपेक्षायां **"तन्व्-अभाव"** इति सूत्रस्थ-तनु-शब्देन प्रतियोगि-विशेषावगम इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this connection, the teacher, Bādari, is of opinion that no body and senses exist (for the released self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आचार्य बादरि के अनुसार तो शरीर इन्द्रियादि नहीं होते,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -145,14 +154,17 @@ In this connection, the teacher, Bādari, is of opinion that no body and senses 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -171,9 +183,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since the text declares this. The text--'as long as he is embodied there is no freedom from pleasure and pain; but when he is free from the body then neither pleasure nor pain touches him' (Cḥ. Up. VIII, 12, 1)--declares that pleasure and pain are necessarily connected with embodiedness; and the text--'having risen from this body and reached the highest light he manifests himself in his own shape' (VIII, 12, 3)--declares that the Released one is without a body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Indeed, it (i.e., the scripture) declares so." In the following passage, "To him who remains with a body, there is, indeed, no destruction of the pleasing and the unpleasing; the pleasing and the unpleasing touch not him who remains without a body" (Chhānd. Up. VIII. 12. 1), the scripture states that where there is connection with the body, there pain is unavoidable; then, indeed, (it) declares that the released soul is devoid of any body in the passage: "Rising up from this body, he (i.e., the self) attains the Supreme Light and becomes manifest in his own true nature" (Ibid. VIII. 12. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस पर वे श्रुति प्रस्तुत करते हैं—"सशरीर व्यक्ति के पाप-पुण्यों का नाश नहीं होता, अशरीरी को पाप-पुण्य स्पर्श नहीं कर सकते" इत्यादि में शरीर संबंध में दुःख की अनिवार्यता बतलाकर "इस शरीर से उठकर" इत्यादि में मुक्त जीव का अशरीरत्व दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -187,16 +212,6 @@ since the text declares this. The text--'as long as he is embodied there is no f
 **शरीर-सम्बन्ध** इति – शरीरत्व-प्रयुक्तं दुःख-हेतुत्वम् इति भावः ।  
 एवम् अशरीर एवेत्य् एकः पक्षः ॥ 10 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Indeed, it (i.e., the scripture) declares so." In the following passage, "To him who remains with a body, there is, indeed, no destruction of the pleasing and the unpleasing; the pleasing and the unpleasing touch not him who remains without a body" (Chhānd. Up. VIII. 12. 1), the scripture states that where there is connection with the body, there pain is unavoidable; then, indeed, (it) declares that the released soul is devoid of any body in the passage: "Rising up from this body, he (i.e., the self) attains the Supreme Light and becomes manifest in his own true nature" (Ibid. VIII. 12. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस पर वे श्रुति प्रस्तुत करते हैं—"सशरीर व्यक्ति के पाप-पुण्यों का नाश नहीं होता, अशरीरी को पाप-पुण्य स्पर्श नहीं कर सकते" इत्यादि में शरीर संबंध में दुःख की अनिवार्यता बतलाकर "इस शरीर से उठकर" इत्यादि में मुक्त जीव का अशरीरत्व दिखलाया गया है।
-</details>
 </details>
 
 ## मुक्तात्मविषये जैमिनिमतम्
@@ -208,9 +223,19 @@ since the text declares this. The text--'as long as he is embodied there is no f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. The presence, Jaimini holds; because the text declares manifoldness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Bhāvaṁ Jaiminir vikalpāmananāt (534)**
+
+There is existence (of the body and the senses in regard to the released soul) (according to) Jaimini; because of the declaration by the scripture of manifoldness (in regard to him).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -227,13 +252,6 @@ since the text declares this. The text--'as long as he is embodied there is no f
 
 ॥ भावं जैमिनिर् विकल्पामननात् ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Bhāvaṁ Jaiminir vikalpāmananāt (534)**
-
-There is existence (of the body and the senses in regard to the released soul) (according to) Jaimini; because of the declaration by the scripture of manifoldness (in regard to him).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -243,9 +261,22 @@ There is existence (of the body and the senses in regard to the released soul) (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Jaimini holds that the Released one has a body and senses;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The teacher, Jaimini, is of opinion that, in regard to the released self, the body and senses do exist. Why?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैमिनि आचार्य, मुक्त जीव के शरीर इन्द्रिय आदि मानते हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -260,16 +291,6 @@ The teacher Jaimini holds that the Released one has a body and senses;
 **भावं जैमिनिर् विकल्पामननात् ।**  
 अशरीरत्वे ऽपि प्रियाप्रिययोः कर्म-मूलत्वात् कर्मारब्ध-देह-निषेध इत्य् अर्थः ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The teacher, Jaimini, is of opinion that, in regard to the released self, the body and senses do exist. Why?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैमिनि आचार्य, मुक्त जीव के शरीर इन्द्रिय आदि मानते हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,19 +300,22 @@ The teacher, Jaimini, is of opinion that, in regard to the released self, the bo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because the text declares manifoldness--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because of the declaration by the scripture of manifoldness (in regard to him)." Manifoldness is having many kinds of forms;
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 विकल्पामननात् – विविधः कल्पो विकल्पः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because of the declaration by the scripture of manifoldness (in regard to him)." Manifoldness is having many kinds of forms;
 </details>
 </details>
 
@@ -305,17 +329,14 @@ because the text declares manifoldness--
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He is onefold, he is threefold, he is fivefold, he is sevenfold' (Cḥ. Up. VII, 26, 2).
 </details>
 
-<details><summary>मूलम्</summary>
-
-वैविध्यमित्यर्थः, **स एकधा भवति त्रिधा भवति, पञ्चधा, सप्तधा** (छा.७.२६.२) इत्यादिश्रुतेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the meaning is that there is differentiation into many forms; because there is the following scriptural passage: "He is one, is threefold, fivefold, sevenfold" (Chhānd. Up. VII. 26. 2).
 </details>
@@ -323,6 +344,12 @@ the meaning is that there is differentiation into many forms; because there is t
 <details><summary>ललित-कृष्णः</summary>
 
 और अपने मत की पुष्टि में श्रुति प्रस्तुत करते हैं—"वह एक होता है, तीन होता है, पांच, सात होता है" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वैविध्यमित्यर्थः, **स एकधा भवति त्रिधा भवति, पञ्चधा, सप्तधा** (छा.७.२६.२) इत्यादिश्रुतेः।
 </details>
 </details>
 
@@ -334,9 +361,22 @@ the meaning is that there is differentiation into many forms; because there is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self which is one and indivisible cannot be manifold, and the various forms of manifoldness of which the text speaks therefore must depend on the body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As a self which is incapable of being cut (or divided), cannot possibly have many forms, it is made out that his becoming threefold etc. is due to (his connection with) the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे कहते हैं कि इस श्रुति से, जीव के अनेक होने की बात कही गई है जिससे शरीर का अस्तित्व ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -352,16 +392,6 @@ The Self which is one and indivisible cannot be manifold, and the various forms 
 "द्विधा त्रिधा सहस्रधा ऽभूद्" इति प्रयोगाभावाच् च;  
 तथाप्य् आत्मनि स्व-रूप-भेदासम्भवात् शरीर-द्वारकम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As a self which is incapable of being cut (or divided), cannot possibly have many forms, it is made out that his becoming threefold etc. is due to (his connection with) the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे कहते हैं कि इस श्रुति से, जीव के अनेक होने की बात कही गई है जिससे शरीर का अस्तित्व ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -371,9 +401,22 @@ As a self which is incapable of being cut (or divided), cannot possibly have man
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text which speaks of the absence of a body refers to the absence of that body only which is due to Karman;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The statement that he has no body, however, relates to the absence of bodies due to karma;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो अशरीरत्व की बात है वह तो कर्मनिमित्तक शरीर के लिए है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -385,16 +428,6 @@ The text which speaks of the absence of a body refers to the absence of that bod
 
 तर्ह्य् अशरीरत्व-श्रुतिः कथम् इत्य् अत्राह – **अशरीरत्व-वचनं त्व् इति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The statement that he has no body, however, relates to the absence of bodies due to karma;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो अशरीरत्व की बात है वह तो कर्मनिमित्तक शरीर के लिए है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,9 +437,22 @@ The statement that he has no body, however, relates to the absence of bodies due
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for this latter body only is the cause of pleasure and pain.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+for such a body, indeed, is the cause of the pleasing and the unpleasing (experiences of the self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वही शरीर पाप-पुण्य का कारण होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -421,16 +467,6 @@ for this latter body only is the cause of pleasure and pain.
 कर्म-कृत-शरीर-विषयो निषेध इत्य् अर्थः ।  
 अतः सशरीरत्व-श्रुतेर् निवारकाभावात् कादाचित्क-हेत्व्-अन्तरानुक्तेश् च सर्वदा सशरीरत्वं फलितम् इति सूत्राभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-for such a body, indeed, is the cause of the pleasing and the unpleasing (experiences of the self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वही शरीर पाप-पुण्य का कारण होता है।
-</details>
 </details>
 
 ## बादरायणाशयः सिद्धान्तरूपः
@@ -442,9 +478,22 @@ for such a body, indeed, is the cause of the pleasing and the unpleasing (experi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Next the Reverend Bādarāyaṇa decides this point by the declaration of his own view.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But the revered Bādarāyaṇa states the settled conclusion, as under, according to his opinion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भगवान बादरायण अपने मत से सिद्धान्त कहते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -461,16 +510,6 @@ Next the Reverend Bādarāyaṇa decides this point by the declaration of his ow
 
 सिद्धान्त-सूत्रम् अवतारयति – **भगवांस् त्व् इति** ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But the revered Bādarāyaṇa states the settled conclusion, as under, according to his opinion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भगवान बादरायण अपने मत से सिद्धान्त कहते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,9 +519,19 @@ But the revered Bādarāyaṇa states the settled conclusion, as under, accordin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. For this reason Bādarāyaṇa (holds him to be) of both kinds; as in the case of the twelve days' sacrifice.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Dvādaśāhavad ubhayavidhaṁ Bādarāyaṇo 'taḥ (535)**
+
+Bādarāyaṇa (is of opinion that) through that, he (i.e., the released self) is of both kinds, as is the case with the dvādaśāha sacrifice.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -499,13 +548,6 @@ But the revered Bādarāyaṇa states the settled conclusion, as under, accordin
 
 ॥ द्वादशाहवद् उभय-विधं बादरायणो ऽतः ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Dvādaśāhavad ubhayavidhaṁ Bādarāyaṇo 'taḥ (535)**
-
-Bādarāyaṇa (is of opinion that) through that, he (i.e., the released self) is of both kinds, as is the case with the dvādaśāha sacrifice.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -515,9 +557,22 @@ Bādarāyaṇa (is of opinion that) through that, he (i.e., the released self) i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'For this reason,' i.e. for the reason that the text refers to the wish of the Released,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By the expression, 'through that', the expression, 'through willing (the truth) itself', is referred to;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ अतः शब्द "संकल्पादेव" अर्थ का द्योतन करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -535,16 +590,6 @@ Bādarāyaṇa (is of opinion that) through that, he (i.e., the released self) i
 अतः-पदं व्याचष्टे – **सङ्कल्पाद् एवेति** ।  
 त्रिधा-भवनादेर् हेत्व्-आकाङ्क्षायां सत्य-सङ्कल्पत्व-श्रुतिर् एव पूरयति, व्यापारान्तरेष्व् अपि तस्यैव हेतुत्व-श्रवणेनौचित्याद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By the expression, 'through that', the expression, 'through willing (the truth) itself', is referred to;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ अतः शब्द "संकल्पादेव" अर्थ का द्योतन करता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -554,9 +599,22 @@ By the expression, 'through that', the expression, 'through willing (the truth) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the Reverend Bādarāyaṇa is of opinion that the Released may, at his liking, be with or without a body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'through that', that is, through willing (the truth), Bādarāyaṇa is of opinion that the released self is of both kinds, with a body and without a body;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भगवान बादरायण का मत है कि मुक्तात्मा संकल्प से ही सशरीर और अशरीर होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -568,16 +626,6 @@ the Reverend Bādarāyaṇa is of opinion that the Released may, at his liking, 
 
 सूत्रस्य वाक्यार्थम् आह – **अत एवेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'through that', that is, through willing (the truth), Bādarāyaṇa is of opinion that the released self is of both kinds, with a body and without a body;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भगवान बादरायण का मत है कि मुक्तात्मा संकल्प से ही सशरीर और अशरीर होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -587,9 +635,22 @@ the Reverend Bādarāyaṇa is of opinion that the Released may, at his liking, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This satisfies both kinds of texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and in this manner both the kinds of scriptural texts appropriately fit in.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दोनों को प्रमाणित करने वाली श्रुतियाँ मिलती हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -604,16 +665,6 @@ This satisfies both kinds of texts.
 नैवं, प्रमाणतया विवक्षितत्वाभावात्;  
 सत्य-सङ्कल्पादि-वाक्यानुगृहीतया सशरीरत्व-श्रुत्या यथेच्छ-शरीरत्वे चाभ्युपगते सति अशरीरत्व-श्रुतिर् अप्य् अर्थवती, सशरीरत्व-श्रुतिर् अप्य् अबाधिता स्याद् इति भाष्यार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and in this manner both the kinds of scriptural texts appropriately fit in.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दोनों को प्रमाणित करने वाली श्रुतियाँ मिलती हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -627,9 +678,24 @@ and in this manner both the kinds of scriptural texts appropriately fit in.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The case is analogous to that of the twelve days' sacrifice which, on the basis of twofold texts--'Those desirous of prosperity are to celebrate the dvādaśāha,' and 'The priest is to offer the dvādaśāha for him who desires offspring'--belongs, according to difference of wish, either to the sattra or the ahīna class of sacrifices.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As is the case with the dvādaśāha sacrifice." For instance, in the following and other such passages, "Those who wish for wealth resort to the dvādaśāha" (?) and "By means of the dvādaśāha one who desires children may be made to sacrifice" (?), through the commandments given by the words, "he resorts to" (or 'upaiti') and 'he sacrifices' (or 'yajati'), there arises a difference in mental resolution, and owing to this, it (i.e., the sacrificial rite) is a satra in the one case and an ahīna in the other. (Note 1273)
+
+> **Note 1273:** Looking on the body as an instrument for the experience of pleasure and pain, Bādari denies it to the released self. Jaimini affirms a different kind of body for him: in fact, according to the scripture, he can have many kinds of bodies. Bādarāyaṇa says that the released self can be associated with a body of his own creation, or can remain without it. (In the latter case, it is later pointed out that he is associated with a body created by the Lord.) That the released self can be in either of these states, according to his will, is compared to a sacrifice of twelve days being either a satra or ahīna, according to the resolves of the sacrificers. See P. M. (X. 6. 59–60) on the distinction between satra and ahīna. The former is enjoined by verbs having the meaning of resorting to or having recourse to: between 17 to 24 must join in it. In the latter, the injunction uses the verb 'to sacrifice'; the number of sacrificers is not limited.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि—"द्वादशाह अनुष्ठान समृद्धि कामना से कर्त्तव्य है", "सन्तान कामना से द्वादशाह यजन करना चाहिए" इत्यादि में एक ही नियम से, द्विविध प्रकारों का विधान संकल्प भेद से बतलाया गया है, वैसे ही सशरीर-अशरीर दोनों संकल्प से ही संभव हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -648,18 +714,6 @@ The case is analogous to that of the twelve days' sacrifice which, on the basis 
 सङ्कल्प-भेदेन सत्रत्वे ऽहीनत्वे च प्रामाणिके सति तत्तत्-प्रयोग-विशेषेषु सङ्कल्प-भेदो नियामक इत्य् अर्थः ।  
 बहु-यजमान-सङ्कल्पात् सत्रम्, एकस्य सङ्कल्पाद् अहीनम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As is the case with the dvādaśāha sacrifice." For instance, in the following and other such passages, "Those who wish for wealth resort to the dvādaśāha" (?) and "By means of the dvādaśāha one who desires children may be made to sacrifice" (?), through the commandments given by the words, "he resorts to" (or 'upaiti') and 'he sacrifices' (or 'yajati'), there arises a difference in mental resolution, and owing to this, it (i.e., the sacrificial rite) is a satra in the one case and an ahīna in the other. (Note 1273)
-
-> **Note 1273:** Looking on the body as an instrument for the experience of pleasure and pain, Bādari denies it to the released self. Jaimini affirms a different kind of body for him: in fact, according to the scripture, he can have many kinds of bodies. Bādarāyaṇa says that the released self can be associated with a body of his own creation, or can remain without it. (In the latter case, it is later pointed out that he is associated with a body created by the Lord.) That the released self can be in either of these states, according to his will, is compared to a sacrifice of twelve days being either a satra or ahīna, according to the resolves of the sacrificers. See P. M. (X. 6. 59–60) on the distinction between satra and ahīna. The former is enjoined by verbs having the meaning of resorting to or having recourse to: between 17 to 24 must join in it. In the latter, the injunction uses the verb 'to sacrifice'; the number of sacrificers is not limited.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि—"द्वादशाह अनुष्ठान समृद्धि कामना से कर्त्तव्य है", "सन्तान कामना से द्वादशाह यजन करना चाहिए" इत्यादि में एक ही नियम से, द्विविध प्रकारों का विधान संकल्प भेद से बतलाया गया है, वैसे ही सशरीर-अशरीर दोनों संकल्प से ही संभव हैं।
-</details>
 </details>
 
 ## मुक्तौ जीवस्य भगवत्सृष्टोपकरणैपरि भोगसिद्धिः
@@ -672,9 +726,22 @@ The case is analogous to that of the twelve days' sacrifice which, on the basis 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra declares that the body and the sense-organs of the Released are not necessarily created by the Released himself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When it (i.e., the individual self) is possessed of the body and other auxiliary instruments, there is then no invariable rule that those, the body and other auxiliary instruments, should only be created by himself; thus he (i.e., the Sūtrakāra) says as under.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जब मुक्तात्मा शरीरादि उपकरणों से सम्पन्न होता है, तब वे शरीरादि उपकरण स्वतः ही सृष्ट होते हैं ऐसा नियम नहीं है, यही बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -692,16 +759,6 @@ The next Sūtra declares that the body and the sense-organs of the Released are 
 
 पूर्व-सूत्र-सङ्गतम् उत्तर-सूत्रार्थं संक्षिपन् सूत्रम् अवतारयति – **यदेति** ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When it (i.e., the individual self) is possessed of the body and other auxiliary instruments, there is then no invariable rule that those, the body and other auxiliary instruments, should only be created by himself; thus he (i.e., the Sūtrakāra) says as under.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जब मुक्तात्मा शरीरादि उपकरणों से सम्पन्न होता है, तब वे शरीरादि उपकरण स्वतः ही सृष्ट होते हैं ऐसा नियम नहीं है, यही बतलाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,9 +768,19 @@ When it (i.e., the individual self) is possessed of the body and other auxiliary
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. In the absence of a body, as in the state of dream; that being possible.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 13. Tanvabhāve sandhyavad upapatteḥ (536)**
+
+In the absence of the body (created by himself) it (i.e., enjoyment for the released self) appropriately results, as is the case in the condition of dreams.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -730,13 +797,6 @@ When it (i.e., the individual self) is possessed of the body and other auxiliary
 
 ॥ तन्व्-अभावे सन्ध्यवद् उपपत्तेः ॥ 13 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 13. Tanvabhāve sandhyavad upapatteḥ (536)**
-
-In the absence of the body (created by himself) it (i.e., enjoyment for the released self) appropriately results, as is the case in the condition of dreams.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -747,9 +807,22 @@ In the absence of the body (created by himself) it (i.e., enjoyment for the rele
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As in the absence of a body and other instruments of enjoyment created by himself, the Released may undergo experiences of pleasure by means of instruments created by the highest Person, the Released, although capable of realising all his wishes, may not himself be creative.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the absence of the body and other auxiliary instruments created by (that self) himself, through the auxiliary instruments created by the Supreme Person, there is appropriateness of enjoyment for him; and therefore, although he (i.e., the individual self) can will the truth, he does not then create them.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं अपने ही सृष्ट शरीर आदि उपकरणों के अभाव में, परमात्मा द्वारा सृष्ट उपकरणों के भोगों की सृष्टि करना सत्यसंकल्प होते हुए भी, इस मुक्तात्मा में संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -771,16 +844,6 @@ As in the absence of a body and other instruments of enjoyment created by himsel
 **भोगोपपत्तेर्** इति – देहादि-सृष्टेर् ब्रह्मानुभवानन्तर्गतत्वे तत एव तद्-इच्छाद्य्-असम्भवे ऽभ्युपगम्यमाने ऽपि  
 एकधा-भवनादि-श्रवण-बलात् तद्-अनुगुण-प्रकार-परिकल्पनेन निर्वाहो न्याय्य इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the absence of the body and other auxiliary instruments created by (that self) himself, through the auxiliary instruments created by the Supreme Person, there is appropriateness of enjoyment for him; and therefore, although he (i.e., the individual self) can will the truth, he does not then create them.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं अपने ही सृष्ट शरीर आदि उपकरणों के अभाव में, परमात्मा द्वारा सृष्ट उपकरणों के भोगों की सृष्टि करना सत्यसंकल्प होते हुए भी, इस मुक्तात्मा में संभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -798,9 +861,22 @@ In the absence of the body and other auxiliary instruments created by (that self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As in the state of dream the individual soul has experiences depending on chariots and other implements created by the Lord ('He creates chariots, horses,' &c., Br̥. Up. IV, 3, 10);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For instance, there is the (scriptural) passage which begins with, "So then He creates chariots, horses, roads", and ends with "So then He creates ponds, wells, rivers; indeed, He is the Creator (of all of them)" (Bṛih. Up. IV. 3. 10): there is also the passage, "He who is awake when these (individual selves) are asleep, this Person creates (all desired things) after resolving and resolving; He alone is the giver of light, He is the Brahman; He is alone called (naturally and unconditionally) immortal; in Him all the worlds are contained; none indeed can surpass Him" (Kaṭh. Up. V. 8): according to these, in the condition of dreaming the individual self enjoys with the help of chariots and such other auxiliary instruments created by the Lord.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि स्वप्नावस्था में "रथ, रथ के योग्य मार्ग, बाग-बावड़ी, झरने आदि का वही कर्त्ता है" इत्यादि से ज्ञात होता है कि ईश्वर सृष्ट रथ आदि का जीव भोग करता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -812,16 +888,6 @@ As in the state of dream the individual soul has experiences depending on chario
 
 **यथेति** – अस्य निर्वाहस्यौचित्य-प्रदर्शनार्थं सूत्रे सन्ध्य-दृष्टान्तोपादानम् इत्य् अभिप्रयन् सार्थत्वम् आह ॥ 13 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For instance, there is the (scriptural) passage which begins with, "So then He creates chariots, horses, roads", and ends with "So then He creates ponds, wells, rivers; indeed, He is the Creator (of all of them)" (Bṛih. Up. IV. 3. 10): there is also the passage, "He who is awake when these (individual selves) are asleep, this Person creates (all desired things) after resolving and resolving; He alone is the giver of light, He is the Brahman; He is alone called (naturally and unconditionally) immortal; in Him all the worlds are contained; none indeed can surpass Him" (Kaṭh. Up. V. 8): according to these, in the condition of dreaming the individual self enjoys with the help of chariots and such other auxiliary instruments created by the Lord.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि स्वप्नावस्था में "रथ, रथ के योग्य मार्ग, बाग-बावड़ी, झरने आदि का वही कर्त्ता है" इत्यादि से ज्ञात होता है कि ईश्वर सृष्ट रथ आदि का जीव भोग करता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -831,17 +897,14 @@ For instance, there is the (scriptural) passage which begins with, "So then He c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 thus the released soul also may have experience of different worlds created by the Lord engaged in playful sport.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा मुक्तोऽपि लीलाप्रवृत्तेनेश्वरेण सृष्टैः पितृलोकादिभिर्लीलारसं भुङ्क्ते॥१३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, even the released (self), through the world of fathers etc., which are created by the Lord who is engaged in play, experiences the joy of sporting.
 </details>
@@ -849,6 +912,12 @@ Similarly, even the released (self), through the world of fathers etc., which ar
 <details><summary>ललित-कृष्णः</summary>
 
 वैसे ही मुक्तात्मा भी लीला प्रवृत्त ईश्वर द्वारा सृष्ट पितृलोक आदि लीला रस को भोगता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा मुक्तोऽपि लीलाप्रवृत्तेनेश्वरेण सृष्टैः पितृलोकादिभिर्लीलारसं भुङ्क्ते॥१३॥
 </details>
 </details>
 
@@ -861,9 +930,19 @@ Similarly, even the released (self), through the world of fathers etc., which ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. When there is a body, as in the waking state.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 14. Bhāve jāgradvat (537)**
+
+When there is (creation of the body etc., by him), it (i.e., enjoyment for the released self) resembles the waking state.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -880,13 +959,6 @@ Similarly, even the released (self), through the world of fathers etc., which ar
 
 ॥ भावे जाग्रद्वत् ॥ 14 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 14. Bhāve jāgradvat (537)**
-
-When there is (creation of the body etc., by him), it (i.e., enjoyment for the released self) resembles the waking state.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -897,9 +969,22 @@ When there is (creation of the body etc., by him), it (i.e., enjoyment for the r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, on the other hand, the released soul possesses a body created by its own will, then it enjoys its various delights in the same way as a waking man does.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Where there are auxiliary instruments like the body and the world of fathers etc., which are created solely through his own will, the released (soul) enjoys the joy of sport, even like a person in the waking state.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्तात्मा, अपने संकल्प से ही सृष्ट शरीर से पितृलोक आदि उपकरणों का जाग्रत पुरुषों की तरह लीला रस का भोग करता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -911,16 +996,6 @@ When, on the other hand, the released soul possesses a body created by its own w
 
 सूत्रं योजयति – **स्व-सङ्कल्पादेवेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Where there are auxiliary instruments like the body and the world of fathers etc., which are created solely through his own will, the released (soul) enjoys the joy of sport, even like a person in the waking state.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुक्तात्मा, अपने संकल्प से ही सृष्ट शरीर से पितृलोक आदि उपकरणों का जाग्रत पुरुषों की तरह लीला रस का भोग करता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -931,9 +1006,22 @@ Where there are auxiliary instruments like the body and the world of fathers etc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way as the highest Person creates out of himself, for his own delight, the world of the Fathers and so on;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as the Supreme Person also, for the purpose of His sport, creates for Himself (during incarnations) the world (or group) of fathers like Daśaratha and Vasudeva, and enjoys through them the joy of sport suited to the qualities of human beings;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि परंपुरुष लीला के लिए दशरथ वसुदेव आदि पितरों की स्वयं सृष्टि करके मनुष्यों की तरह लीला रस का भोग करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -949,16 +1037,6 @@ In the same way as the highest Person creates out of himself, for his own deligh
 ब्रह्म-सम्बन्धि-लीला-विशेषस्यानुकूलत्वं ब्रह्मणः प्रियतमत्वातिशय-निबन्धनम्,  
 अत एव न ब्रह्मणः प्राप्यत्व-वैगुण्यं, मुक्तात्मनां पित्रादीच्छाया अकर्म-कृतत्वं भगवतो वसुदेवादि-कल्पनेच्छाया इवोपपन्नम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as the Supreme Person also, for the purpose of His sport, creates for Himself (during incarnations) the world (or group) of fathers like Daśaratha and Vasudeva, and enjoys through them the joy of sport suited to the qualities of human beings;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि परंपुरुष लीला के लिए दशरथ वसुदेव आदि पितरों की स्वयं सृष्टि करके मनुष्यों की तरह लीला रस का भोग करते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -968,17 +1046,14 @@ Just as the Supreme Person also, for the purpose of His sport, creates for Himse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so he sometimes creates such worlds for the enjoyment of the released souls.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा मुक्तानामपि स्वलीलायै पितृलोकादिकं स्वयमेव सृजति कदाचित्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 similarly, in regard to the released selves also, for the sake of their own sport, He (i.e., the Lord) Himself creates sometimes the world of their fathers etc.;
 </details>
@@ -989,6 +1064,12 @@ similarly, in regard to the released selves also, for the sake of their own spor
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा मुक्तानामपि स्वलीलायै पितृलोकादिकं स्वयमेव सृजति कदाचित्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कदाचिच् च मुक्ताः सत्य-सङ्कल्पत्वात् परम-पुरुष-लीलान्तर्गत-स्व-पितृ-लोकादिकं स्वयम् एव सृजन्तीति सर्वम् उपपन्नम् ॥१४॥
@@ -996,9 +1077,22 @@ similarly, in regard to the released selves also, for the sake of their own spor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But sometimes, again, the souls using their own creative will-power themselves create their own worlds, which however are included within the sphere of sport of the highest Person (so that the souls in enjoying them do not pass beyond the intuition of Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+sometimes the released selves themselves, owing to their power of willing the truth, create the world of their own fathers etc., which lies within the scope of the play of the Supreme Person: thus everything is proved appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और कभी सत्य संकल्प होने के कारण वह मुक्तात्मा परमात्मा की लीला में अपने पितर आदि का स्वयं ही सृजन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1013,16 +1107,6 @@ But sometimes, again, the souls using their own creative will-power themselves c
 **भावे जाग्रद्वत् ।**  
 मुक्तस्य पित्रादि-सर्गेण ब्रह्मणि भोग्यता-वैकल्यम्, अस्यान्य-परत्वं, पित्रादीच्छायाः कर्म-हेतुकत्वं च परिहरन् सद्वारकाद्वारक-पित्रादि-सृष्टेस् तल्-लीलान्तर्गतत्वम् आह – **परम-पुरुषो ऽपि इति** ॥ 14 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-sometimes the released selves themselves, owing to their power of willing the truth, create the world of their own fathers etc., which lies within the scope of the play of the Supreme Person: thus everything is proved appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और कभी सत्य संकल्प होने के कारण वह मुक्तात्मा परमात्मा की लीला में अपने पितर आदि का स्वयं ही सृजन करते हैं।
-</details>
 </details>
 
 ## अणोरप्यात्मनः अनेकशरीराभिमानोपपादनम्
@@ -1034,9 +1118,22 @@ sometimes the released selves themselves, owing to their power of willing the tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But it has been taught that the soul is of atomic size;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said thus. It has been stated above that the individual self is of the size of an atom,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मा को अणुपरिमाण का बतलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1054,16 +1151,6 @@ But it has been taught that the soul is of atomic size;
 
 उत्तर-सूत्र-शङ्काम् आह – **नन्व् इति** ॥ 14 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said thus. It has been stated above that the individual self is of the size of an atom,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मा को अणुपरिमाण का बतलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1073,17 +1160,14 @@ It may, however, be said thus. It has been stated above that the individual self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 how then can it connect itself with many bodies?--To this question the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कथमनेकशरीरेष्वेकस्याणोरात्माभिमानसम्भव इत्यत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and it is asked how, as regards many bodies, there can be the idea of being one's own, on the part of a single thing (i.e., a self) which is an atom. To this objection, he (i.e., the Sūtrakāra) replies thus:—
 </details>
@@ -1094,6 +1178,12 @@ and it is asked how, as regards many bodies, there can be the idea of being one'
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कथमनेकशरीरेष्वेकस्याणोरात्माभिमानसम्भव इत्यत्राह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **५३८. प्रदीपवद् आवेशस् तथा हि दर्शयति ॥ ४–४–१५ ॥**
@@ -1101,9 +1191,19 @@ and it is asked how, as regards many bodies, there can be the idea of being one'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15\. The entering is as in the case of a lamp; for thus Scripture declares.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 15. Pradīpavad āveśas tathā hi darśayati (538)**
+
+The pervasion (of many bodies by the released self) is like that of a lamp; indeed, it (i.e., the scripture) shows it to be so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1120,13 +1220,6 @@ and it is asked how, as regards many bodies, there can be the idea of being one'
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ॥ प्रदीपवद् आवेशस् तथा हि दर्शयति ॥ 15 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 15. Pradīpavad āveśas tathā hi darśayati (538)**
-
-The pervasion (of many bodies by the released self) is like that of a lamp; indeed, it (i.e., the scripture) shows it to be so.
 </details>
 </details>
 
@@ -1159,9 +1252,22 @@ The pervasion (of many bodies by the released self) is like that of a lamp; inde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Just as a lamp, although abiding in one place only, enters through the light proceeding from it into connexion with many places; so the soul also, although limited to one place, may through its light-like consciousness enter into several bodies. It may do this as well as in this life the soul, although abiding in one spot of the body only, viz. the heart, pervades the whole body by means of its consciousness and thus makes it its own. There is however the following difference between the two cases. The non-released soul has its intellectual power contracted by the influence of Karman, and hence is incapable of that expansive pervasion without which it cannot identify itself with other bodies. The released soul, on the other hand, whose intellectual power is non-contracted is capable of extending as far as it likes, and thus to make many bodies its own. For Scripture declares, 'That living soul is to be known as part of the hundredth part of the point of a hair divided a hundred times, and yet it is capable of infinity' (Śvet. Up. V, 9).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as there is pervasion of other places by a single lamp existing in one place, through its own light, similarly, in the case of the individual self also, which is seated only in one body, through its own light (of attributive intelligence) the pervasion of all bodies appropriately results. Just as also, although in any one body it (i.e., the self) exists in a part of it such as the heart, through the pervasion of consciousness there is the sense of one's own in regard to the whole of the body; similar to it is the case here. There is this much of difference. As regards one who is not free (from the bondage of karma) and whose intelligence has suffered contraction through karmas, there can be no pervasion (by him) of other bodies as is suited to the sense of they being his own; but as regards the released self, whose intelligence is not contracted, pervasion (of other bodies) appropriately takes place just as he wills it, both in accordance with the sense of they being his own and in accordance also with the apprehension (or power of illumination) which says, 'It is this'. "Indeed, it (i.e., the scripture) shows it to be so," as in the following passage: "A hundredth part of the point of a hair is divided into a hundred parts, and one part (of the latter) is understood to be (the size of) the individual self: and he (after final release) becomes infinite (through his attributive intelligence)" (Śvet. Up. V. 9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे एक स्थान पर रक्खा हुआ दीपक, अपने प्रकाश से अन्य स्थानों को प्रकाशित करता है, वैसे ही एक देह स्थित आत्मा अपने चैतन्य प्रकाश से सभी शरीरों में आविष्ट नहीं हो सकता। एक ही शरीर में हृदय आदि एक स्थान पर स्थित जीवात्मा, अपनी चैतन्य व्याप्ति से संपूर्ण देह में आत्माभिमान कर सकता है, अन्य देहों में वैसा करना संभव नहीं है। कर्म से संकुचित ज्ञान वाले बद्ध जीव की अन्य देशों में जाने पर आत्माभिमान के अनुरूप व्याप्ति होती है इसलिये उसे "इदम्" ऐसा कहना कठिन है—जैसा कि श्रुति कहती भी है—"बाल के सौवें हिस्से के भी सौवें हिस्से की कल्पना की जाये तो उसे जीव कहा जा सकता है, वह जीव अनन्त है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1192,16 +1298,6 @@ Just as a lamp, although abiding in one place only, enters through the light pro
 **इदम् इति ग्रहणानुगुणेति** प्रकाशकत्वोक्तिर् उक्ता ।  
 **तथा हि दर्शयति** – स्वरूपाणुत्वे ज्ञानेनानेक-शरीरित्वोपपत्तौ च श्रुतिर् अस्तीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as there is pervasion of other places by a single lamp existing in one place, through its own light, similarly, in the case of the individual self also, which is seated only in one body, through its own light (of attributive intelligence) the pervasion of all bodies appropriately results. Just as also, although in any one body it (i.e., the self) exists in a part of it such as the heart, through the pervasion of consciousness there is the sense of one's own in regard to the whole of the body; similar to it is the case here. There is this much of difference. As regards one who is not free (from the bondage of karma) and whose intelligence has suffered contraction through karmas, there can be no pervasion (by him) of other bodies as is suited to the sense of they being his own; but as regards the released self, whose intelligence is not contracted, pervasion (of other bodies) appropriately takes place just as he wills it, both in accordance with the sense of they being his own and in accordance also with the apprehension (or power of illumination) which says, 'It is this'. "Indeed, it (i.e., the scripture) shows it to be so," as in the following passage: "A hundredth part of the point of a hair is divided into a hundred parts, and one part (of the latter) is understood to be (the size of) the individual self: and he (after final release) becomes infinite (through his attributive intelligence)" (Śvet. Up. V. 9).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे एक स्थान पर रक्खा हुआ दीपक, अपने प्रकाश से अन्य स्थानों को प्रकाशित करता है, वैसे ही एक देह स्थित आत्मा अपने चैतन्य प्रकाश से सभी शरीरों में आविष्ट नहीं हो सकता। एक ही शरीर में हृदय आदि एक स्थान पर स्थित जीवात्मा, अपनी चैतन्य व्याप्ति से संपूर्ण देह में आत्माभिमान कर सकता है, अन्य देहों में वैसा करना संभव नहीं है। कर्म से संकुचित ज्ञान वाले बद्ध जीव की अन्य देशों में जाने पर आत्माभिमान के अनुरूप व्याप्ति होती है इसलिये उसे "इदम्" ऐसा कहना कठिन है—जैसा कि श्रुति कहती भी है—"बाल के सौवें हिस्से के भी सौवें हिस्से की कल्पना की जाये तो उसे जीव कहा जा सकता है, वह जीव अनन्त है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1211,9 +1307,22 @@ Just as there is pervasion of other places by a single lamp existing in one plac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The non-released soul is ruled by Karman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is this distinction that in the case of one who is not finally released, karmas exercise control,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बद्ध जीव कर्म से आबद्ध है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1231,16 +1340,6 @@ The non-released soul is ruled by Karman,
 अमुक्तेष्व् अपि सौभर्यादिष्व् अनेक-शरीर-परिग्रहो दृश्यते, मुक्तस्य को भेदः,  
 मुक्तो ऽनेक-शरीर-परिग्रह-क्षमश् चेत् पूर्वावस्थायाम् अपि करोत्व् इत्य् अत्राह – **अमुक्तस्य कर्मेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is this distinction that in the case of one who is not finally released, karmas exercise control,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बद्ध जीव कर्म से आबद्ध है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1250,9 +1349,22 @@ There is this distinction that in the case of one who is not finally released, k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the released one only by its will – this is the difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but in the case of a finally released soul it is his own will (that does so).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जबकि मुक्त स्वेच्छाचारी होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1264,16 +1376,6 @@ the released one only by its will – this is the difference.
 
 यथा प्रदीपस्यैकस्यैकस्मिन् देशे .... .... अमुक्तस्य कर्म नियामकम् ।  
 मुक्तस्य तु स्वेच्छेति विशेषः ॥ 15 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but in the case of a finally released soul it is his own will (that does so).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जबकि मुक्त स्वेच्छाचारी होता है।
 </details>
 </details>
 
@@ -1289,9 +1391,22 @@ but in the case of a finally released soul it is his own will (that does so).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, a new difficulty is raised, Scripture declares that when the soul reaches Brahman all its inner and outer knowledge is stopped: 'Embraced by the highest Self the soul knows nothing that is without, nothing that is within' (Br̥. Up. IV, 3, 21).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that the scripture shows that in regard to one who has attained the Supreme Brahman there is the absence of both external and internal knowledge, as in the passage: "When he is embraced by the Omniscient Self, he does not know anything that is external nor anything that is internal" (Bṛih. Up. IV. 3. 21),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म परमात्मा को प्राप्त जीवात्मा को तो बाह्यान्तर का कुछ भी ज्ञान नहीं होता ऐसा श्रुति का मत है—"परमात्मा से संसक्त आत्मा को न कुछ बाह्य ज्ञान रहता है न आन्तरिक" इत्यादि,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1310,16 +1425,6 @@ But, a new difficulty is raised, Scripture declares that when the soul reaches B
 
 उत्तर-सूत्र-शङ्काम् आह – **नन्व् इति** ॥ 15 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that the scripture shows that in regard to one who has attained the Supreme Brahman there is the absence of both external and internal knowledge, as in the passage: "When he is embraced by the Omniscient Self, he does not know anything that is external nor anything that is internal" (Bṛih. Up. IV. 3. 21),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म परमात्मा को प्राप्त जीवात्मा को तो बाह्यान्तर का कुछ भी ज्ञान नहीं होता ऐसा श्रुति का मत है—"परमात्मा से संसक्त आत्मा को न कुछ बाह्य ज्ञान रहता है न आन्तरिक" इत्यादि,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1329,17 +1434,14 @@ It may, however, be said that the scripture shows that in regard to one who has 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How then can it be said to know all things?
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्कथं मुक्तस्य सार्वज्ञ्यमुच्यते?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and it may be asked how the released soul can possess omniscience.
 </details>
@@ -1350,6 +1452,12 @@ and it may be asked how the released soul can possess omniscience.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्कथं मुक्तस्य सार्वज्ञ्यमुच्यते?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रोत्तरं –
@@ -1357,17 +1465,14 @@ and it may be asked how the released soul can possess omniscience.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रोत्तरं –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this (objection), the answer is as follows:—
 </details>
@@ -1378,6 +1483,12 @@ To this (objection), the answer is as follows:—
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्रोत्तरं –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **५३९. स्वाप्यय-सम्पत्त्योर् अन्यतरापेक्षम् आविष्कृतं हि ॥ ४–४–१६ ॥**
@@ -1385,9 +1496,19 @@ To this (objection), the answer is as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. It refers either to dreamless sleep or to union (sampatti); for this is manifested.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 16. Svāpyayasampattyor anyatarāpeksham āvishkṛitam hi (539)**
+
+It (i.e., the Bṛih. Up. text about the ignorance of the self when embraced by the Omniscient Lord) has in view either of the two, namely, dreamless sleep and death; indeed, it is so revealed in the scripture.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1404,13 +1525,6 @@ To this (objection), the answer is as follows:—
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ॥ स्वाप्यय-सम्पत्त्योर् अन्यतरापेक्षम् आविष्कृतं हि ॥ 16 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 16. Svāpyayasampattyor anyatarāpeksham āvishkṛitam hi (539)**
-
-It (i.e., the Bṛih. Up. text about the ignorance of the self when embraced by the Omniscient Lord) has in view either of the two, namely, dreamless sleep and death; indeed, it is so revealed in the scripture.
 </details>
 </details>
 
@@ -1434,9 +1548,22 @@ It (i.e., the Bṛih. Up. text about the ignorance of the self when embraced by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts as the one last quoted do not refer to the released soul,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That (scriptural passage from the Bṛih. Up.) does not relate to the released self;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्राज्ञेनात्मना" इत्यादि वचन मुक्तात्मा विषयक नहीं है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1448,16 +1575,6 @@ Texts as the one last quoted do not refer to the released soul,
 
 नेदं वचनं मुक्ति-विषयम् .... .... वचनं स्वाप्यय-संपत्त्योर् अन्यतरापेक्षम् ॥ 16 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That (scriptural passage from the Bṛih. Up.) does not relate to the released self;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्राज्ञेनात्मना" इत्यादि वचन मुक्तात्मा विषयक नहीं है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1467,17 +1584,14 @@ That (scriptural passage from the Bṛih. Up.) does not relate to the released s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but either to deep sleep or to 'union' (sampatti),
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपि तु स्वाप्ययसम्पत्त्योरन्यतरापेक्षम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but it has in view either of the two, svāpyaya or sampatti.
 </details>
@@ -1488,6 +1602,12 @@ but it has in view either of the two, svāpyaya or sampatti.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपि तु स्वाप्ययसम्पत्त्योरन्यतरापेक्षम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वाप्ययः – सुषुप्तिः;
@@ -1495,14 +1615,17 @@ but it has in view either of the two, svāpyaya or sampatti.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Svāpyaya' is dreamless sleep.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वाप्ययः – सुषुप्तिः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Svāpyaya' is dreamless sleep.
 </details>
 </details>
 
@@ -1513,9 +1636,22 @@ but it has in view either of the two, svāpyaya or sampatti.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. the time of dying; the latter in accordance with the text 'then his speech is united (sampadyate) with his mind,--heat with the highest divinity' (Cḥ. Up. VI, 15, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Sampatti' is death, as seen from the passage beginning with, "Speech rests in the mind" and ending with, "The tejas (rests) in the Supreme Deity" (Chhānd. Up. VI. 8. 6).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वाङ्मनसि संपद्यते" से लेकर "तेजः परस्यां देवतायाम्" तक मरण का उल्लेख किया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1533,16 +1669,6 @@ i.e. the time of dying; the latter in accordance with the text 'then his speech 
 
 **"सता सोम्य तदा सम्पन्नो भवति"** इत्य्-आदिभिः स्वापे ब्रह्म-सम्पत्तिः प्रसिद्धेति मृतौ ब्रह्म-सम्पत्ति-विषयं प्रमाणम् आह – **तेजः परस्याम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Sampatti' is death, as seen from the passage beginning with, "Speech rests in the mind" and ending with, "The tejas (rests) in the Supreme Deity" (Chhānd. Up. VI. 8. 6).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वाङ्मनसि संपद्यते" से लेकर "तेजः परस्यां देवतायाम्" तक मरण का उल्लेख किया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1553,9 +1679,22 @@ i.e. the time of dying; the latter in accordance with the text 'then his speech 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In both those states the soul attains to the highest Self and is unconscious.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is made out that those two conditions consist of the attainment of the Omniscient (Lord) and the absence of consciousness. Therefore, the (Bṛih. Up.) passage has in view either of those two conditions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उन दो अवस्थाओं को प्राप्त जीव में ही अज्ञान रहता है। उन्हीं से संबद्ध यह वचन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1573,16 +1712,6 @@ In both those states the soul attains to the highest Self and is unconscious.
 
 अस्य वाक्यस्य मरण-विषयत्व-द्योतनाय **"वाङ् मनसी"** त्यादिकम् उक्तं, ब्रह्म-सम्पत्ति-निर्बोधत्वयोस् तदा सम्भवे सति ह्य् अस्य वाक्यस्य तयोर् अन्यतर-परत्वम् इति शङ्का-व्यावृत्त्य्-अर्थम् आह – **तयोश् चावस्थयोर्** इति ।  
 **"इति वचनाद् विद्येते"** इत्य् अन्वयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is made out that those two conditions consist of the attainment of the Omniscient (Lord) and the absence of consciousness. Therefore, the (Bṛih. Up.) passage has in view either of those two conditions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उन दो अवस्थाओं को प्राप्त जीव में ही अज्ञान रहता है। उन्हीं से संबद्ध यह वचन है।
 </details>
 </details>
 
@@ -1603,9 +1732,22 @@ It is made out that those two conditions consist of the attainment of the Omnisc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That in the states of deep sleep and dying the soul is unconscious and that the released soul is all-knowing, Scripture reveals. The text 'In truth he thus does not know himself that he is I, nor does he know anything that exists. He is gone to utter annihilation. I see no good in this' (Cḥ. Up. VIII, 11, 1) declares that the soul is unconscious in the state of deep sleep; and a subsequent text in the same section declares the released soul to be all-knowing, 'He seeing these pleasures with the divine eye, i.e. the mind, rejoices' (VIII, 12, 5).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The absence of consciousness in the conditions of dreamless sleep and death, and omniscience as regards the released self are, indeed, revealed by the scripture. In the following passage, "Indeed, he himself, the aforesaid person (in dreamless sleep) denoted in this manner, does not now know the self thus, 'I am that same person'; nor (does he know) these beings; he is, as it were, absorbed in destruction; I do not see here any object of enjoyment" (Chhānd. Up. VIII. 11. 1), it is stated that at the time of dreamless sleep there is no consciousness; in that very same context, omniscience is affirmed with reference to the released soul: "Indeed, this above-mentioned person, perceiving with his mind, namely, the divine eye (or attributive intelligence), enjoys all the qualities which are in the world which is the Brahman" (Ibid. VIII. 12. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सुषुप्ति और मरण की अज्ञानता तथा मुक्त की सर्वज्ञता श्रुति में दिखलाई गई है। जैसे "इस अवस्था में तो निश्चय ही इसे यह भी ज्ञान नहीं होता कि 'यह मैं हूँ' और न यह इन अन्य भूतों को ही जानता है, यह मानो विनाश को प्राप्त हो जाता है, इसमें मुझे इष्ट फल नहीं दीखता" इत्यादि में सुषुप्तावस्था की अज्ञानता दिखलाकर उसी वाक्य में मुक्त के लिए—"वह आत्मा इस दिव्य चक्षु के द्वारा भोगों को देखता हुआ रमण करता है जो कि इस ब्रह्म लोक में है" इत्यादि से सर्वज्ञता दिखलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1659,16 +1801,6 @@ That in the states of deep sleep and dying the soul is unconscious and that the 
 भृत्यादि-भावस्यानिष्टत्वात् स्वयम् एवाहङ्कार-करणाभावश् चेत्, शरीर-सम्बन्धस्यैव दुःख-हेतुत्व-दर्शनात् शरीर-सृष्टिर् अपि न स्यात्;  
 स्वेच्छायत्ततया शरीरस्य दुःख-हेतुत्वं चेत् भृत्यादि-भावेनाधिष्ठेयत्वे ऽपि तुल्यम् ॥ 16 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The absence of consciousness in the conditions of dreamless sleep and death, and omniscience as regards the released self are, indeed, revealed by the scripture. In the following passage, "Indeed, he himself, the aforesaid person (in dreamless sleep) denoted in this manner, does not now know the self thus, 'I am that same person'; nor (does he know) these beings; he is, as it were, absorbed in destruction; I do not see here any object of enjoyment" (Chhānd. Up. VIII. 11. 1), it is stated that at the time of dreamless sleep there is no consciousness; in that very same context, omniscience is affirmed with reference to the released soul: "Indeed, this above-mentioned person, perceiving with his mind, namely, the divine eye (or attributive intelligence), enjoys all the qualities which are in the world which is the Brahman" (Ibid. VIII. 12. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सुषुप्ति और मरण की अज्ञानता तथा मुक्त की सर्वज्ञता श्रुति में दिखलाई गई है। जैसे "इस अवस्था में तो निश्चय ही इसे यह भी ज्ञान नहीं होता कि 'यह मैं हूँ' और न यह इन अन्य भूतों को ही जानता है, यह मानो विनाश को प्राप्त हो जाता है, इसमें मुझे इष्ट फल नहीं दीखता" इत्यादि में सुषुप्तावस्था की अज्ञानता दिखलाकर उसी वाक्य में मुक्त के लिए—"वह आत्मा इस दिव्य चक्षु के द्वारा भोगों को देखता हुआ रमण करता है जो कि इस ब्रह्म लोक में है" इत्यादि से सर्वज्ञता दिखलाई गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1681,19 +1813,22 @@ The absence of consciousness in the conditions of dreamless sleep and death, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same is clearly stated in the text, 'He who sees this sees everything, and obtains everything everywhere' (VII, 2, 6, 2).
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, omniscience is clearly declared in the passage, "Indeed, the seer (i.e., the released self) sees all and attains all in all places" (Ibid. VII. 26. 2).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा **सर्वं ह पश्यः पश्यति सर्वमाप्नोति सर्वशः** (छा.७.२६.२) इति च स्पष्टमेव सर्वज्ञत्वमुच्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, omniscience is clearly declared in the passage, "Indeed, the seer (i.e., the released self) sees all and attains all in all places" (Ibid. VII. 26. 2).
 </details>
 </details>
 
@@ -1707,17 +1842,14 @@ Indeed, omniscience is clearly declared in the passage, "Indeed, the seer (i.e.,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That at death there is unconsciousness appears from the text, 'having risen from these elements he vanishes again in them.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा मरणे च **निस्सम्बोधत्वम् एतेभ्यो भूतेभ्यस्समुत्थाय तान्येवानुविनश्यति** (बृ.४.४.१२) इत्युक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In regard to the condition of death, the absence of consciousness has been stated thus: "Rising up from these (external) elements, he perishes after them, indeed" (Bṛih. Up. II. 4. 12).
 </details>
@@ -1728,6 +1860,12 @@ In regard to the condition of death, the absence of consciousness has been state
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा मरणे च **निस्सम्बोधत्वम् एतेभ्यो भूतेभ्यस्समुत्थाय तान्येवानुविनश्यति** (बृ.४.४.१२) इत्युक्तम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विनश्यति – न पश्यतीत्य् अर्थः ।
@@ -1735,19 +1873,22 @@ In regard to the condition of death, the absence of consciousness has been state
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When he has departed there is no more knowledge' (Br̥. Up. IV, 5, 13).
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning of 'perishes' is 'does not see (or perceive)'.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 विनश्यति न पश्यतीत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning of 'perishes' is 'does not see (or perceive)'.
 </details>
 </details>
 
@@ -1758,17 +1899,14 @@ The meaning of 'perishes' is 'does not see (or perceive)'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From all this it follows that the text as to the soul being held in embrace by the prājña Self refers either to deep sleep or death.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतः **प्राज्ञेनाऽत्मना** (बृ.६.३.२१) इति वचनं स्वाप्ययसम्पत्त्योरन्यतरापेक्षम् ॥१६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the statement, "He (is embraced) by the Omniscient Self" (Ibid. IV. 3. 21), has in view either of the two conditions of dreamless sleep and death. (Note 1274)
 
@@ -1781,6 +1919,12 @@ Therefore, the statement, "He (is embraced) by the Omniscient Self" (Ibid. IV. 3
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतः **प्राज्ञेनाऽत्मना** (बृ.६.३.२१) इति वचनं स्वाप्ययसम्पत्त्योरन्यतरापेक्षम् ॥१६॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरकमीमांसाभाष्ये अभावाधिकरणम् ॥५॥**
@@ -1788,9 +1932,12 @@ Therefore, the statement, "He (is embraced) by the Omniscient Self" (Ibid. IV. 3
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'non-being.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

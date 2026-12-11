@@ -16,17 +16,14 @@ title = "०९ प्राणाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 24\. For the same reason breath (is Brahman).
 </details>
 
-<details><summary>मूलम्</summary>
-
-२४. अत एव प्राणः ॥ १-१-२४॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA IX.**
 
@@ -37,6 +34,12 @@ Prāṇādhikaraṇa.
 For that same reason (which has been given in the case of Ākāśa), He who is denoted by the word Prāṇa (also in the context 407 is the Brahman).
 
 > **Note 407:** The context here referred to is Chhānd. Up. I. 10 & 11.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+२४. अत एव प्राणः ॥ १-१-२४॥
 </details>
 </details>
 
@@ -65,9 +68,24 @@ For that same reason (which has been given in the case of Ākāśa), He who is d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Cḥāndogya (I, 10; ii), 'Prastotr̥, that deity which belongs to the Prastāva,' &c.; and further on, 'which then is that deity? He said – Breath. For all these beings merge into breath alone, and from breath they arise. This is the deity belonging to the Prastāva. If without knowing that deity you had sung forth, your head would have fallen off.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After commencing the context by means of the statement "O thou prastotri, that deity which invariably attends the prastava, &c.",-408 it is revealed in the Chhāndogya to this effect:-"Which is that deity? He said-Indeed it is the Prana. All these beings certainly enter into the Prana (to be absorbed into it); they are evolved out of the Prana. This is that deity which invariably attends the prastava. And if, without knowing that deity, you had sung (your) psalms of praise, your head would have fallen off"."—[Chhānd. Up. I. 10. 9. & I. 11. 4 & 5.].
+
+> **Note 408:** Prastava is the prelude or the introductory words of a Saman sung by the Prastotri who is the assistant of the Udgātṛi or the chanter of the Sāmaveda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा छांदोग्योपनिषद् में वर्णन आता है कि - " हे स्तोत्र पाठक ! जो देवता प्रस्ताव में अनुगत हैं" इस भूमिका के बाद जिज्ञासा की गई कि "वे देवता कौन हैं [ इसके उत्तर में उषस्ति ॠषि ने प्रस्तोता से कहा-]" प्राण " ही वे देवता है, ये सारे भूत समुदाय प्राण में ही प्रवेश करते हैं, प्राण से ही उत्पन्न होते हैं, वे प्राण देवता ही प्रस्ताव के लिए अनुगत हैं। उनको न जानकर (अर्थहीन ) स्तोत्र पाठ करोगे तो तुम्हारा मस्तक कट कर गिर जावेगा। "
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -94,18 +112,6 @@ We read in the Cḥāndogya (I, 10; ii), 'Prastotr̥, that deity which belongs t
 तदा ऽवयव-शक्त्या विषय-वाक्यस्थ-प्राण-शब्दः  
 परमात्म-पर इति सर्व-वेदान्त-वेद्यः परमात्मेति फल-फलिभावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After commencing the context by means of the statement "O thou prastotri, that deity which invariably attends the prastava, &c.",-408 it is revealed in the Chhāndogya to this effect:-"Which is that deity? He said-Indeed it is the Prana. All these beings certainly enter into the Prana (to be absorbed into it); they are evolved out of the Prana. This is that deity which invariably attends the prastava. And if, without knowing that deity, you had sung (your) psalms of praise, your head would have fallen off"."—[Chhānd. Up. I. 10. 9. & I. 11. 4 & 5.].
-
-> **Note 408:** Prastava is the prelude or the introductory words of a Saman sung by the Prastotri who is the assistant of the Udgātṛi or the chanter of the Sāmaveda.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा छांदोग्योपनिषद् में वर्णन आता है कि - " हे स्तोत्र पाठक ! जो देवता प्रस्ताव में अनुगत हैं" इस भूमिका के बाद जिज्ञासा की गई कि "वे देवता कौन हैं [ इसके उत्तर में उषस्ति ॠषि ने प्रस्तोता से कहा-]" प्राण " ही वे देवता है, ये सारे भूत समुदाय प्राण में ही प्रवेश करते हैं, प्राण से ही उत्पन्न होते हैं, वे प्राण देवता ही प्रस्ताव के लिए अनुगत हैं। उनको न जानकर (अर्थहीन ) स्तोत्र पाठ करोगे तो तुम्हारा मस्तक कट कर गिर जावेगा। "
-</details>
 </details>
 
 ## परं ब्रह्म
@@ -119,9 +125,22 @@ After commencing the context by means of the statement "O thou prastotri, that d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the word 'breath,' analogously to the word 'ether' denotes the highest Brahman, which is different from what is commonly called breath;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the word Prana also denotes, like the word Akasa, the Highest Self Himself who is other than the ordinarily well known prana (or vital air); because this (prana) is described (in the context), as if it were a well known thing, by means of the characteristics of the whole world entering into it and coming out of it, &c., which are not (at all) common to it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त श्रुति बतलाती है कि आकाश शब्द की तरह प्राण शब्द भी, प्रसिद्ध प्राण से भिन्न परमात्मा का ही वाचक है। समस्त जगत् के असाधारण प्रवेश निष्क्रमण आदि के उल्लेख तथा प्रसिद्ध की तरह निर्देश से उक्त बात की ही पुष्टि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -159,16 +178,6 @@ Here the word 'breath,' analogously to the word 'ether' denotes the highest Brah
 प्रसिद्ध एव ग्राह्य इतीदं भाष्ये ऽनादृतम्; प्रकरणोक्तानाम् अन्नमयादीनामब्रह्मत्वे ऽपि कारणस्य पर-ब्रह्मत्वम्  
 आनन्द-वल्ल्यां समर्थितम् इति प्रकरण-मात्रस्य पूर्व-पक्षावलम्बनत्वेन बुद्धाव् अनारोहात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the word Prana also denotes, like the word Akasa, the Highest Self Himself who is other than the ordinarily well known prana (or vital air); because this (prana) is described (in the context), as if it were a well known thing, by means of the characteristics of the whole world entering into it and coming out of it, &c., which are not (at all) common to it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त श्रुति बतलाती है कि आकाश शब्द की तरह प्राण शब्द भी, प्रसिद्ध प्राण से भिन्न परमात्मा का ही वाचक है। समस्त जगत् के असाधारण प्रवेश निष्क्रमण आदि के उल्लेख तथा प्रसिद्ध की तरह निर्देश से उक्त बात की ही पुष्टि होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -179,17 +188,20 @@ Here the word Prana also denotes, like the word Akasa, the Highest Self Himself 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+we infer this from the fact that special characteristics of Brahman, viz. the whole world's entering into and rising from it, are in that text referred to as well-known things.
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > सर्वाणि ह वा इमानि भूतानि  
 प्राणम् एवाभिसंविशन्ति  
 प्राणम् अभ्युज्जिहते  
 (छा.१.११.५) 
-</details>
-
-<details><summary>Thibaut</summary>
-
-we infer this from the fact that special characteristics of Brahman, viz. the whole world's entering into and rising from it, are in that text referred to as well-known things.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -213,9 +225,22 @@ we infer this from the fact that special characteristics of Brahman, viz. the wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There indeed here arises a further doubt; for as it is a matter of observation that the existence, activity, &c., of the whole aggregate of creatures depend on breath, breath – in its ordinary acceptation – may be called the cause of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+However, there may also be an additional objection (here) to the effect that, since the whole of the totality of beings is seen to have its existence and activity dependent upon the prana, the ordinarily well known prana (or vital air) itself deserves to be pointed out as the cause of the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर एक विशेष शंका की जाती है कि- संपूर्ण भूत समुदाय से उद्भूत पदार्थों की स्थिति, प्रवृति आदि प्राणाधीन ही देखी जाती है। इसलिए जगत्कर्त्ता के रूप में प्रसिद्ध प्राण का ही निर्देश प्रतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -228,16 +253,6 @@ There indeed here arises a further doubt; for as it is a matter of observation t
 **जगत्-कारणतयेति** ।
 
 संसृष्टं प्रति कारणत्वं संभवतीति भावः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-However, there may also be an additional objection (here) to the effect that, since the whole of the totality of beings is seen to have its existence and activity dependent upon the prana, the ordinarily well known prana (or vital air) itself deserves to be pointed out as the cause of the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर एक विशेष शंका की जाती है कि- संपूर्ण भूत समुदाय से उद्भूत पदार्थों की स्थिति, प्रवृति आदि प्राणाधीन ही देखी जाती है। इसलिए जगत्कर्त्ता के रूप में प्रसिद्ध प्राण का ही निर्देश प्रतीत होता है।
 </details>
 </details>
 
@@ -258,9 +273,17 @@ However, there may also be an additional objection (here) to the effect that, si
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This doubt is, however, disposed of by the consideration that breath is not present in things such as stones and wood, nor in intelligence itself, and that hence of breath in the ordinary sense it cannot be said that 'all beings enter into it,' &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परिहार - शिलाकाष्ठ आदि के चेतन स्वरूप में उस प्राण का अभाव है, "सारे भूत प्राण में ही स्थित हैं तथा प्राण से ही उद्गत होते हैं" इस प्रमाण से भूत समुदाय की स्थिति प्राण में बतलाई गई है, यदि इसे प्रसिद्ध प्राण का वर्णन मान लें तो निष्प्राण शिलाकाष्ठादि की संगति कैसे बैठेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -275,11 +298,6 @@ This doubt is, however, disposed of by the consideration that breath is not pres
 
 "प्राणं तर्हि वागप्येति" इत्यादि श्रुतिर् इन्द्रियाव्यापार-विषया ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परिहार - शिलाकाष्ठ आदि के चेतन स्वरूप में उस प्राण का अभाव है, "सारे भूत प्राण में ही स्थित हैं तथा प्राण से ही उद्गत होते हैं" इस प्रमाण से भूत समुदाय की स्थिति प्राण में बतलाई गई है, यदि इसे प्रसिद्ध प्राण का वर्णन मान लें तो निष्प्राण शिलाकाष्ठादि की संगति कैसे बैठेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -290,9 +308,22 @@ This doubt is, however, disposed of by the consideration that breath is not pres
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude that Brahman is here called 'breath' in so far as he bestows the breath of life on all beings.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the invalidation (of this objection) is to the effect that the statement-"All these beings certainly enter into the Prana (to be absorbed into it), they are evolved out of the Prana."—[Chhānd. Up. I. 11. 5.]-can not be appropriate in relation to stones and sticks, as also in relation to the essential nature of the intelligent thing (viz. the individual self); because it (viz. that prana) does not exist (in them). Therefore the word Prana (here) denotes the Highest Brahman Himself for the reason that it is to be understood as that which gives life to all beings.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी भूतों को प्राणित करता है, इस व्युत्पत्ति के अनुसार परब्रह्म ही प्राणवाची सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -304,16 +335,6 @@ We therefore conclude that Brahman is here called 'breath' in so far as he besto
 
 प्राण-शब्दस्य पर-ब्रह्म-वाचित्वं  
 कथम् इति शङ्कां परिहरन् अधिकरणार्थमुपसंहरति अत इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the invalidation (of this objection) is to the effect that the statement-"All these beings certainly enter into the Prana (to be absorbed into it), they are evolved out of the Prana."—[Chhānd. Up. I. 11. 5.]-can not be appropriate in relation to stones and sticks, as also in relation to the essential nature of the intelligent thing (viz. the individual self); because it (viz. that prana) does not exist (in them). Therefore the word Prana (here) denotes the Highest Brahman Himself for the reason that it is to be understood as that which gives life to all beings.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी भूतों को प्राणित करता है, इस व्युत्पत्ति के अनुसार परब्रह्म ही प्राणवाची सिद्ध होता है।
 </details>
 </details>
 
@@ -328,9 +349,22 @@ And the invalidation (of this objection) is to the effect that the statement-"Al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the general result of the discussion carried on in connexion with the last two Sūtras thus is that the words 'ether' and 'breath' denote something other than what is ordinarily denoted by those terms, viz. the highest Brahman, the sole cause of this entire world, free from all evil, &c. &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, it is a demonstrated conclusion that the Highest Brahman Himself-who is altogether different from the ordinarily well known ākāśa (or ether), prāna (or vital air), and other such things, who is the only cause of all the worlds, who possesses infinite myriads of auspicious qualities, such as the quality of being free from sin, the quality of omniscience, the quality of willing the truth, &c., is denoted (here) by such words as Akasa, Prana, &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रसिद्ध आकाश और प्राण से भिन्न संपूर्ण जगत का कारण निष्पाप, सर्वज्ञ, सत्यसंकल्प, अनंत कल्याण गुणों वाला परमात्मा ही आकाश प्राण आदि शब्दवाची है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -360,16 +394,6 @@ And the general result of the discussion carried on in connexion with the last t
 
 उभयोः पेटिकयोर् अनुयायिनमाकारं दर्शयति - **अर्थान्तर-प्रसिद्धैर् अपीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, it is a demonstrated conclusion that the Highest Brahman Himself-who is altogether different from the ordinarily well known ākāśa (or ether), prāna (or vital air), and other such things, who is the only cause of all the worlds, who possesses infinite myriads of auspicious qualities, such as the quality of being free from sin, the quality of omniscience, the quality of willing the truth, &c., is denoted (here) by such words as Akasa, Prana, &c.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रसिद्ध आकाश और प्राण से भिन्न संपूर्ण जगत का कारण निष्पाप, सर्वज्ञ, सत्यसंकल्प, अनंत कल्याण गुणों वाला परमात्मा ही आकाश प्राण आदि शब्दवाची है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,9 +403,12 @@ Consequently, it is a demonstrated conclusion that the Highest Brahman Himself-w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'breath.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

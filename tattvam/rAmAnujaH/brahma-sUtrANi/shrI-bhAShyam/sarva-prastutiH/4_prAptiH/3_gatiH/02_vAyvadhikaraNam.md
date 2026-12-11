@@ -14,9 +14,19 @@ title = "०२ वाय्वधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. From the year to Vāyu; on account of non-specification and specification.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Vāyum abdād aviśeṣaviśeṣābhyām (510)**
+
+Vāyu (has to come) after the year, because of general and particular terms (to show it).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -28,13 +38,6 @@ title = "०२ वाय्वधिकरणम्"
 
 **वायुम् अब्दाद् अविशेष-विशेषाभ्याम् ॥ 4-3-2 ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Vāyum abdād aviśeṣaviśeṣābhyām (510)**
-
-Vāyu (has to come) after the year, because of general and particular terms (to show it).
-</details>
 </details>
 
 ## विचारणीयविषयोपस्थापनं तदर्थं विषयशोधनं च
@@ -45,6 +48,19 @@ Vāyu (has to come) after the year, because of general and particular terms (to 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the men of vidyā go (to the Brahman) only through that (path) which begins with light.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासक अर्चिरादि पथ से जाते हैं यह बतलाया गया।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -70,16 +86,6 @@ Vāyu (has to come) after the year, because of general and particular terms (to 
 
 **अर्चिरादिनैवे**त्यादि – संशयं वक्तुं विषयं शोधयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the men of vidyā go (to the Brahman) only through that (path) which begins with light.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासक अर्चिरादि पथ से जाते हैं यह बतलाया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -93,17 +99,14 @@ It has been stated above that the men of vidyā go (to the Brahman) only through
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In their description of the path beginning with light the Cḥandogas mention the year between the months and the sun, 'from the months to the year, from the year to the sun' (Cḥ. Up. V, 10, 1);
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रार्चिरादिके मार्गे छन्दोगाः मासादित्ययोरन्तराले संवत्सरमधीयते, **मासेभ्यः संवत्सरं संवत्सरादादित्यम्** (छा.४.१५.५) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here, in connection with the path which begins with light, the Chhāndogas in their scriptures place the year between the months and the sun, as in the following passage: "From the months (they go to) the year, from the year the sun" (Chhānd. Up. V. 10. 2).
 </details>
@@ -111,6 +114,12 @@ Here, in connection with the path which begins with light, the Chhāndogas in th
 <details><summary>ललित-कृष्णः</summary>
 
 अर्चिरादि मार्ग के वर्णनों में कुछ भेद है उस पर विचार करते हैं जैसे कि — छांदोग्य में मास और आदित्य के बीच संवत्सर का वर्णन है — "मास से संवत्सर, संवत्सर से आदित्य।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रार्चिरादिके मार्गे छन्दोगाः मासादित्ययोरन्तराले संवत्सरमधीयते, **मासेभ्यः संवत्सरं संवत्सरादादित्यम्** (छा.४.१५.५) इति।
 </details>
 </details>
 
@@ -125,17 +134,14 @@ Here, in connection with the path which begins with light, the Chhāndogas in th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while the Vājasaneyins mention, in that very place, the world of the Gods,'from the months to the world of the Gods, from the world of the Gods to the sun' (Br̥. Up. VI, 2. 15).
 </details>
 
-<details><summary>मूलम्</summary>
-
-वाजसनेयिनस्तु तयोरेवान्तराले देवलोकं **मासेभ्यो देवलोकं देवलोकादादित्यम्** (बृ.८.२.१५) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 But the Vājasaneyins in their scriptures (place) the world of the gods between those very two (i.e., the months and the sun), as in the following passage: "From the months (they go to) the world of the gods, from the world of the gods the sun" (Bṛih. Up. VI. 2. 15).
 </details>
@@ -146,6 +152,12 @@ But the Vājasaneyins in their scriptures (place) the world of the gods between 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+वाजसनेयिनस्तु तयोरेवान्तराले देवलोकं **मासेभ्यो देवलोकं देवलोकादादित्यम्** (बृ.८.२.१५) इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उभयत्रापि मार्गस्यैकत्वाद् उभाव् उभयत्रोपसंहार्यौ ।
@@ -153,19 +165,22 @@ But the Vājasaneyins in their scriptures (place) the world of the gods between 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now, as the two paths are identical, we have to supplement each by the additional item given in the other
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As the path given in both (passages) is only one, both have to be drawn together as one in both the places.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 उभयत्रापि मार्गस्यैकत्वादुभावुभयत्रोपसंहार्यौ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As the path given in both (passages) is only one, both have to be drawn together as one in both the places.
 </details>
 </details>
 
@@ -181,9 +196,22 @@ As the path given in both (passages) is only one, both have to be drawn together
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (and the question then arises whether the order of the stages be 1. months, 2. year, 3. world of the Gods, 4. sun; or 1. months, 2. world of the Gods, 3. year, 4. sun). The year and the world of the Gods are equally entitled – to the place after the months in so far as textual declaration goes; for both texts say '_from_ the months.' But we observe that the advance is throughout from the shorter periods of time to the longer ones ('from the day to the bright fortnight, from the bright fortnight to the six months of the northern progress'), and as therefore the year naturally presents itself to the mind immediately after the six months, we decide that the order is – months, year, world of the Gods, sun.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being so, in the case of both the year and the world of the gods, which are mentioned after the months, the order of succession as given in the scripture by means of the ablative is the same; nevertheless, according to the passage, "From the light (they attain) the day, from the day the bright fortnight, from the bright fortnight the six months which belong to the northern progress of (the sun)" (Chhānd. Up. V. 10. 1), longer periods of time are seen placed later than times of shorter duration; and therefore the year itself revolves in the mind after the months; and hence the year itself has to be placed after the months; therefore it is definitely determined that the world of the gods has to be placed after that (i.e., the year).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मास से ऊपर जिन संवत्सर और देवलोक का पंचमी विभक्ति से उल्लेख किया गया है वह श्रौतक्रम के अनुसार ही है। "अर्चि अभिमानी से दिवसाभिमानी को, दिवसाभिमानी से शुक्लपक्षाभिमानी को, (शुक्लपक्षाभिमानी से) उत्तरायण के महीनों को, उत्तरायण के महीनों से संवत्सर को, संवत्सर से" इत्यादि में जो समय के न्यूनाधिक क्रम का उत्तरोत्तर वर्णन किया गया है उससे, मास से बाद संवत्सर की स्थिति ही समीचीन प्रतीत होती है, मास से संवत्सर में प्रवेश करने की बात ही बुद्धिगम्य होती है, उसके ऊपर देवलोक की स्थिति निश्चित होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -196,16 +224,6 @@ As the path given in both (passages) is only one, both have to be drawn together
 **तत्रे**त्यादिना – श्रुत्य्-अर्थ-पाठ-प्रवृत्ति-मुख्य-काण्डाः क्रम-प्रमाणानि, तत्र प्रातिपदिकाभिहितो विभक्त्यभिहितश् च श्रौत एवेत्य् अत्र पञ्चम्यभिहितं संवत्सर-देव-लोकयोर् मासाद् ऊर्ध्वत्वम् अविशिष्टं,  
 तत्र संवत्सरस्य मासाद् ऊर्ध्व-भावित्वे अधिक-कालानां न्यून-कालोत्तर-निवेश-रूपार्थ-स्वभावो ऽधिक-हेतुर् अस्ति,  
 अतो मासाद् अनन्तरं संवत्सर-प्राप्तिः, तत ऊर्ध्वम् आदित्यात् पूर्वं देव-लोक इति स्थितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being so, in the case of both the year and the world of the gods, which are mentioned after the months, the order of succession as given in the scripture by means of the ablative is the same; nevertheless, according to the passage, "From the light (they attain) the day, from the day the bright fortnight, from the bright fortnight the six months which belong to the northern progress of (the sun)" (Chhānd. Up. V. 10. 1), longer periods of time are seen placed later than times of shorter duration; and therefore the year itself revolves in the mind after the months; and hence the year itself has to be placed after the months; therefore it is definitely determined that the world of the gods has to be placed after that (i.e., the year).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मास से ऊपर जिन संवत्सर और देवलोक का पंचमी विभक्ति से उल्लेख किया गया है वह श्रौतक्रम के अनुसार ही है। "अर्चि अभिमानी से दिवसाभिमानी को, दिवसाभिमानी से शुक्लपक्षाभिमानी को, (शुक्लपक्षाभिमानी से) उत्तरायण के महीनों को, उत्तरायण के महीनों से संवत्सर को, संवत्सर से" इत्यादि में जो समय के न्यूनाधिक क्रम का उत्तरोत्तर वर्णन किया गया है उससे, मास से बाद संवत्सर की स्थिति ही समीचीन प्रतीत होती है, मास से संवत्सर में प्रवेश करने की बात ही बुद्धिगम्य होती है, उसके ऊपर देवलोक की स्थिति निश्चित होती है।
 </details>
 </details>
 
@@ -221,17 +239,14 @@ It being so, in the case of both the year and the world of the gods, which are m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In another place (Br̥. Up. V, 10) the Vājasaneyins mention the wind as the stage preceding the sun ('the wind makes room for him – he mounts upwards; he comes to the sun').
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्यत्र वाजसनेयिनः **यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति तस्मै स तत्र विजिहीते यथा रथचक्रस्य खं तेन स ऊर्ध्वमाक्रमते स आदित्यमागच्छति** (बृ.७.१०.१) इत्यादित्यात्पूर्वं वायुमधीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Elsewhere, the Vājasaneyins read in their scriptures Vāyu before the sun, as in the following passage: "Indeed, when a man (of vidyā) dies and departs from this world, he goes to Vāyu; he (i.e., Vāyu) there gives him room such as is the hole of the wheel of a chariot; through it he goes up; he comes to the sun" (Bṛih. Up. V. 10. 1).
 </details>
@@ -239,6 +254,12 @@ Elsewhere, the Vājasaneyins read in their scriptures Vāyu before the sun, as i
 <details><summary>ललित-कृष्णः</summary>
 
 दूसरी जगह वाजसनेयी में "यदा वै पुरुषो" इत्यादि में आदित्य के पूर्व वायुलोक प्राप्ति की बात कही गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यत्र वाजसनेयिनः **यदा वै पुरुषोऽस्माल्लोकात्प्रैति स वायुमागच्छति तस्मै स तत्र विजिहीते यथा रथचक्रस्य खं तेन स ऊर्ध्वमाक्रमते स आदित्यमागच्छति** (बृ.७.१०.१) इत्यादित्यात्पूर्वं वायुमधीयते।
 </details>
 </details>
 
@@ -253,19 +274,22 @@ Elsewhere, the Vājasaneyins read in their scriptures Vāyu before the sun, as i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Kaushītakins, on the other hand, place the world of the wind subsequent to light, referred to by them as the world of Agni ('Having entered on the path of the Gods he comes to the world of Agni, to the world of the wind,' &c., Kau. Up. I, 3).
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Kaushītakins, however, read in their scriptures Vāyu after the light which is denoted by the term, "the world of Agni," as in the following passage: "He (i.e., the man of vidyā), after attaining this path of the gods, comes to the world of Agni, he (then) comes to the world of Vāyu" (Kaush. Up. I. 3).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कौषीतकिनस्तु **स एतं देवयानं पन्थानमापद्याग्निलोकमागच्छति स वायुलोकम्** (कौ.१.३) इत्यग्निलोकशब्दनिर्दिष्टादर्चिषः परं वायुमधीयते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Kaushītakins, however, read in their scriptures Vāyu after the light which is denoted by the term, "the world of Agni," as in the following passage: "He (i.e., the man of vidyā), after attaining this path of the gods, comes to the world of Agni, he (then) comes to the world of Vāyu" (Kaush. Up. I. 3).
 </details>
 </details>
 
@@ -280,17 +304,14 @@ The Kaushītakins, however, read in their scriptures Vāyu after the light which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now in this latter text the fact of the world of the wind following upon light is to be inferred only from the succession of the clauses ('to the world of Agni'--'to the world of the wind '), while the 'upwards' in the text of the Vājasaneyins is a direct statement of succession given by the text itself; and as this latter order of succession has greater force than the former, we have to place, in the series of stages, the world of Vāyu directly before the world of the sun.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र कौषीतकिनां पाठक्रमेणार्चिषः परत्वेन प्राप्तस्य वायोर्वाजसनेयिनां **तेन स ऊर्ध्वमाक्रमते स आदित्यमागच्छति** (बृ.७.१०.१) इत्यूर्ध्वशब्दनिर्दिष्टश्रौतक्रमेण पाठक्रमाद्बलीयसा आदित्यात्पूर्वं प्रवेशो निश्चीयते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here, Vāyu is arrived at after the light, in the order of succession according to the text of the Kaushītakins; as against this, according to the Vājasaneyins, the order of succession expressed by the śruti, by means of the word 'up' in the passage, "Through that he goes up, he comes to the sun" (Bṛih. Up. V. 10. 1), is more powerful than the order of succession of the text; through this, the place (of Vāyu) is definitely determined to be before the sun.
 </details>
@@ -301,6 +322,12 @@ Here, Vāyu is arrived at after the light, in the order of succession according 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्र कौषीतकिनां पाठक्रमेणार्चिषः परत्वेन प्राप्तस्य वायोर्वाजसनेयिनां **तेन स ऊर्ध्वमाक्रमते स आदित्यमागच्छति** (बृ.७.१०.१) इत्यूर्ध्वशब्दनिर्दिष्टश्रौतक्रमेण पाठक्रमाद्बलीयसा आदित्यात्पूर्वं प्रवेशो निश्चीयते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत आदित्यात् पूर्वं संवत्सराद् ऊर्ध्वं देव-लोको वायुश् च प्राप्तौ ।
@@ -308,9 +335,22 @@ Here, Vāyu is arrived at after the light, in the order of succession according 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But above we have determined that the same place (after the year and before the sun) has to be assigned to the world of the Gods also;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, before the sun and after the year, both the world of the gods and Vāyu have been arrived at.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार भिन्न प्रकरणों में संवत्सर के ऊपर आदित्य से प्रथम देवलोक और वायु का उल्लेख मिलता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -322,16 +362,6 @@ But above we have determined that the same place (after the year and before the 
 
 बृहद्-आरण्यके ऽन्यत्रादित्यात् पूर्वं वायुः श्रुतः, कौषीतकी-वाक्ये ऽग्नेः परत्वेन वरुणात् पूर्वत्वेन वायुः पाठ-क्रम-सिद्धः,  
 तत्र पाठ-क्रमाद् बलीयसा वाजसनेयकोक्त-श्रौत-क्रमेण पाठ-क्रम-प्राप्तस्याग्न्यनन्तरत्वस्य बाधितत्वाद् आदित्यात् पूर्व एव वायुः प्राप्तः, देव-लोकश् च प्राप्तः – तत्र संशय इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, before the sun and after the year, both the world of the gods and Vāyu have been arrived at.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार भिन्न प्रकरणों में संवत्सर के ऊपर आदित्य से प्रथम देवलोक और वायु का उल्लेख मिलता है।
 </details>
 </details>
 
@@ -345,9 +375,22 @@ Thus, before the sun and after the year, both the world of the gods and Vāyu ha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence a doubt arises whether the world of the Gods and Vāyu are two different things – the soul of the wise man passing by them in optional succession – or one and the same thing – the soul coming, after the year, to Vāyu who is the world of the Gods.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here this is taken up for consideration, namely, whether the world of the gods and Vāyu are distinct things which the man of vidyā may attain in any order which he likes, or whether, they not being distinct from each other, he attains the world of the gods that is Vāyu, after the year.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विचार होता है कि — देवलोक और वायु दोनों एक ही हैं जिनसे होकर उपासक जाता है अथवा संवत्सर से ऊपर देवलोक को पार कर वायु को जाता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -360,16 +403,6 @@ and hence a doubt arises whether the world of the Gods and Vāyu are two differe
 संशयं वक्तुं स्थलं शोधयति – **तत्र** इत्य् आदिना ।  
 मासानन्तरं संवत्सर-देव-लोकयोः क्रमं निश्चित्य देव-लोक-वाय्वोः संशयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here this is taken up for consideration, namely, whether the world of the gods and Vāyu are distinct things which the man of vidyā may attain in any order which he likes, or whether, they not being distinct from each other, he attains the world of the gods that is Vāyu, after the year.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विचार होता है कि — देवलोक और वायु दोनों एक ही हैं जिनसे होकर उपासक जाता है अथवा संवत्सर से ऊपर देवलोक को पार कर वायु को जाता है?
-</details>
 </details>
 
 ## युक्त्या पूर्वः पक्षः
@@ -381,14 +414,17 @@ Here this is taken up for consideration, namely, whether the world of the gods a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -399,19 +435,22 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They are different things, the Pūrvapakshin says; for they are generally known to be so.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That they are distinct entities, because they are well known as such.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 भिन्नार्थत्वम्, प्रसिद्धेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That they are distinct entities, because they are well known as such.
 </details>
 </details>
 
@@ -422,9 +461,24 @@ That they are distinct entities, because they are well known as such.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And there are definite indications in the text that the world of the Gods as well as Vāyu is to be placed immediately before the sun – this being indicated for Vāyu by the 'upwards' referred to above, and for the world of the Gods by the ablative case (devalokāt) in the Cḥānd. text, 'from the world of the Gods he goes to the sun'--and as thus there is no difference between the two, we conclude that the soul passes by them in either order it may choose.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And when they are distinct entities, through the word 'up', and through the ablative, both of them have been arrived at as existing between the year and the sun through the order of succession directly expressed by the śruti; because of this, and because also there is no distinction (between them), as he likes (the man of vidyā attains them in any order). (Note 1259)
+
+> **Note 1259:** P. M. (V. 1) refers to six indications for determining order or sequence. Krama or order can be based on (i) śruti, a direct statement by a scriptural sentence or word, (ii) meaning, (iii) a scriptural passage text (pāṭha) containing many sentences, (iv) position, (v) the relative importance of what is principal (and what is subordinate), and (vi) practical considerations or convention. The first of these prevails against any of the others. Order can be directly indicated by words like 'then', 'now', by the ablative case etc. We have such an instance in Bṛih. Up. (V. 10. 1), where the word 'ūrdhvam', and the ablative determine the order directly. This prevails over the order given in a series of textual statements (or pāṭha) Kaush. Up. (I. 3). (For an elementary account of the six ways of determining sequence, see A. B. Keith, Karma-Mīmāṁsā, p. 91.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वैसे दोनों की भिन्न अर्थों में ही प्रसिद्धि है, दोनों के लिए ही पंचमी का प्रयोग किया गया है, तथा दोनों की संवत्सर के ऊपर आदित्य के पहिले स्थिति बताई गई है इसलिए दोनों में किसी को भी माना जा सकता है, दोनों को भी माना जा सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -448,18 +502,6 @@ And there are definite indications in the text that the world of the Gods as wel
 इति वायोर् आदित्यात् पूर्वत्वं प्रातिपदिकाभिहितम् ।  
 **विशेषाभावाच् चे**ति – यथा पूर्वं संवत्सरस्य मासानन्तरत्वे पञ्चमी-मात्राद् अधिको ऽधिक-कालानां न्यून-कालोत्तर-निवेशो हेतुर् उक्तः, तथा ऽत्र श्रुति-प्रमाणाद् अधिकं प्रमाणं नास्तीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And when they are distinct entities, through the word 'up', and through the ablative, both of them have been arrived at as existing between the year and the sun through the order of succession directly expressed by the śruti; because of this, and because also there is no distinction (between them), as he likes (the man of vidyā attains them in any order). (Note 1259)
-
-> **Note 1259:** P. M. (V. 1) refers to six indications for determining order or sequence. Krama or order can be based on (i) śruti, a direct statement by a scriptural sentence or word, (ii) meaning, (iii) a scriptural passage text (pāṭha) containing many sentences, (iv) position, (v) the relative importance of what is principal (and what is subordinate), and (vi) practical considerations or convention. The first of these prevails against any of the others. Order can be directly indicated by words like 'then', 'now', by the ablative case etc. We have such an instance in Bṛih. Up. (V. 10. 1), where the word 'ūrdhvam', and the ablative determine the order directly. This prevails over the order given in a series of textual statements (or pāṭha) Kaush. Up. (I. 3). (For an elementary account of the six ways of determining sequence, see A. B. Keith, Karma-Mīmāṁsā, p. 91.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वैसे दोनों की भिन्न अर्थों में ही प्रसिद्धि है, दोनों के लिए ही पंचमी का प्रयोग किया गया है, तथा दोनों की संवत्सर के ऊपर आदित्य के पहिले स्थिति बताई गई है इसलिए दोनों में किसी को भी माना जा सकता है, दोनों को भी माना जा सकता है।
-</details>
 </details>
 
 ## सिद्धान्तः
@@ -471,9 +513,17 @@ And when they are distinct entities, through the word 'up', and through the abla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra negatives: 'From the year to Vāyu.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, the reply to it is given thus: "Vāyu (has to come) after the year" (Ved. Sūt. IV. 3. 2).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -485,11 +535,6 @@ This view the Sūtra negatives: 'From the year to Vāyu.'
 
 सिद्धान्तम् आह – **वायुम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, the reply to it is given thus: "Vāyu (has to come) after the year" (Ved. Sūt. IV. 3. 2).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,17 +544,14 @@ If it be so arrived at, the reply to it is given thus: "Vāyu (has to come) afte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The soul, having departed from the year, comes to Vāyu.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वायुं संवत्सरादूर्ध्वमभिगच्छेत्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 He has to attain Vāyu after the year.
 </details>
@@ -520,6 +562,12 @@ He has to attain Vāyu after the year.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+वायुं संवत्सरादूर्ध्वमभिगच्छेत्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -527,14 +575,17 @@ He has to attain Vāyu after the year.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -545,9 +596,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is proved 'by non-specification and specification.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because of general and particular (terms)", through which Vāyu alone is pointed out (as their denotation).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देवलोक और वायु का अविशेष और विशेष रूप से वर्णन किया गया है, विशेषता वायु का ही निर्देश है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -559,16 +623,6 @@ This is proved 'by non-specification and specification.'
 
 **अविशेष-विशेषाभ्यां** – सामान्य-विशेषाभ्यां, देव-लोक-शब्दः सामान्य-शब्दः, वायु-शब्दो विशेषः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because of general and particular (terms)", through which Vāyu alone is pointed out (as their denotation).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देवलोक और वायु का अविशेष और विशेष रूप से वर्णन किया गया है, विशेषता वायु का ही निर्देश है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,17 +632,14 @@ This is proved 'by non-specification and specification.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the term 'the world of the Gods' is a term of general meaning, and hence can denote Vāyu in so far as being the world of the Gods;
 </details>
 
-<details><summary>मूलम्</summary>
-
-देवलोकशब्दो हि अविशेषेण – सामान्येन देवानां लोक इत्यनेन रूपेण वायुमभिधत्ते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the term 'devaloka' (or 'god-world'), is non-specific, that is, a general term in use; and it assumes, when dissolved, the form of 'devānāṁ lokaḥ' (or 'the world of the gods'); by this, it denotes only Vāyu.
 </details>
@@ -599,6 +650,12 @@ Indeed, the term 'devaloka' (or 'god-world'), is non-specific, that is, a genera
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+देवलोकशब्दो हि अविशेषेण – सामान्येन देवानां लोक इत्यनेन रूपेण वायुमभिधत्ते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **स वायुम् आगच्छति तस्मै स तत्र** (बृ. ७.१०.१) इति वायु-शब्दो विशेषेण वायुम् अभिधत्ते ।
@@ -606,17 +663,14 @@ Indeed, the term 'devaloka' (or 'god-world'), is non-specific, that is, a genera
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while on the other hand the term Vāyu specifically denotes that divine being only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**स वायुमागच्छति तस्मै स तत्र** (बृ.७.१०.१) इति वायुशब्दो विशेषेण वायुमभिधत्ते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the passage, "He goes to Vāyu; he (i.e., Vāyu) there to him..." (Bṛih. Up. V. 10. 1), the word 'Vāyu' denotes Vāyu by particularisation.
 </details>
@@ -624,6 +678,12 @@ In the passage, "He goes to Vāyu; he (i.e., Vāyu) there to him..." (Bṛih. Up
 <details><summary>ललित-कृष्णः</summary>
 
 “स वायुमागच्छति” इत्यादि में वायु शब्द का विशेषोल्लेख है, इसलिए वायु की बात ही ठीक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**स वायुमागच्छति तस्मै स तत्र** (बृ.७.१०.१) इति वायुशब्दो विशेषेण वायुमभिधत्ते ।
 </details>
 </details>
 
@@ -635,12 +695,9 @@ In the passage, "He goes to Vāyu; he (i.e., Vāyu) there to him..." (Bṛih. Up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतो देवलोकवायुशब्दाभ्याम् अविशेषविशेषाभ्यां वायुरेवाभिधीयत इति संवत्सरादूर्ध्वं वायुमेवाभिगच्छेत् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus, by means of the terms, 'the world of the gods' and 'Vāyu', which are general and particular respectively, Vāyu alone is denoted: hence, after the year, he (i.e., the man of vidyā) should attain Vāyu alone.
 </details>
@@ -648,6 +705,12 @@ Thus, by means of the terms, 'the world of the gods' and 'Vāyu', which are gene
 <details><summary>ललित-कृष्णः</summary>
 
 देवलोक और वायु शब्दों के अविशेष और विशेषरूप से उल्लेख होने से संवत्सर से ऊपर वायु की स्थिति ही निश्चित होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो देवलोकवायुशब्दाभ्याम् अविशेषविशेषाभ्यां वायुरेवाभिधीयत इति संवत्सरादूर्ध्वं वायुमेवाभिगच्छेत् ।
 </details>
 </details>
 
@@ -659,9 +722,22 @@ Thus, by means of the terms, 'the world of the gods' and 'Vāyu', which are gene
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Kaushītakins speak of 'the world of Vāyu'; but this only means 'Vāyu who at the same time is a world.' That Vāyu may be viewed as the world of the Gods is confirmed by another scriptural passage, viz. 'he who blows (Vāyu) is the houses of the Gods.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As regards the Kaushītakins, the expression, 'Vāyu-world' (or 'Vāyu-loka'), resembles the expression, 'Agni-world' (or 'Agni-loka'), and being interpreted as 'Vāyu who is the loka (or a world)', it denotes Vāyu alone. Elsewhere in the scriptures Vāyu is described as being the abode of the gods, as in the following passage: "He who has been mentioned above and who blows, he is the mansions of the gods" (Jaimini Upanishad Brāhmaṇa, III. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कौषीतकि में जिस वायु का उल्लेख है, वह अग्नि लोक की तरह वायु लोक का ही है। वायु को देवताओं का आवास स्थान कहा भी गया है — "जो यह वायु है वह देवताओं का आवास स्थान है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -704,16 +780,6 @@ The Kaushītakins speak of 'the world of Vāyu'; but this only means 'Vāyu who 
 अतः पृथक्त्वैकत्वे संशयितव्ये, एकत्वे नियमेन वायु-प्राप्तिः, पृथक्त्वे विकल्पेन प्राप्तिश् च फलम्,  
 अतः सहेतुकः सफलः संशयो भाष्योक्त एव ज्यायान् ॥ २ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As regards the Kaushītakins, the expression, 'Vāyu-world' (or 'Vāyu-loka'), resembles the expression, 'Agni-world' (or 'Agni-loka'), and being interpreted as 'Vāyu who is the loka (or a world)', it denotes Vāyu alone. Elsewhere in the scriptures Vāyu is described as being the abode of the gods, as in the following passage: "He who has been mentioned above and who blows, he is the mansions of the gods" (Jaimini Upanishad Brāhmaṇa, III. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कौषीतकि में जिस वायु का उल्लेख है, वह अग्नि लोक की तरह वायु लोक का ही है। वायु को देवताओं का आवास स्थान कहा भी गया है — "जो यह वायु है वह देवताओं का आवास स्थान है" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,9 +789,12 @@ As regards the Kaushītakins, the expression, 'Vāyu-world' (or 'Vāyu-loka'), r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'Vāyu.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
