@@ -10,12 +10,9 @@ title = "०६ एकस्मिन्नसम्भवाधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**श्री शारीरकमीमांसाभाष्ये एकस्मिन्नसम्भवाधिकरणम् ॥ ६ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA VI: EKASMINNASAMBHAVĀDHIKARAṆA**
 </details>
@@ -23,6 +20,12 @@ title = "०६ एकस्मिन्नसम्भवाधिकरणम�
 <details><summary>ललित-कृष्णः</summary>
 
 **६. एकस्मिन्नसम्भवाधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**श्री शारीरकमीमांसाभाष्ये एकस्मिन्नसम्भवाधिकरणम् ॥ ६ ॥**
 </details>
 </details>
 
@@ -38,9 +41,19 @@ title = "०६ एकस्मिन्नसम्भवाधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 31\. Not so, on account of the impossibility in one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 31. Naikasminn asambhavāt (205)**
+
+(The Jaina theory) cannot be true because of the impossibility of the presence (of contradictory attributes) in one thing.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -51,13 +64,6 @@ title = "०६ एकस्मिन्नसम्भवाधिकरणम�
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **नैकस्मिन्न् असम्भवात्** ॥ 2-2-31 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 31. Naikasminn asambhavāt (205)**
-
-(The Jaina theory) cannot be true because of the impossibility of the presence (of contradictory attributes) in one thing.
 </details>
 </details>
 
@@ -70,9 +76,22 @@ title = "०६ एकस्मिन्नसम्भवाधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Bauddhas have been refuted.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Buddhists have been refuted so far.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सौगत बौद्धों का निराकरण कर दिया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -102,16 +121,6 @@ The Bauddhas have been refuted.
 यदा शक्यते तदैकस्य वस्तुनो ऽनेक-स्वभावत्व-सम्भवाज् जैन-मतस्य समीचीन-युक्ति-मूलतया ब्रह्म-कारण-वादस्याश्रद्धेयता स्यात् ।  
 यदा तु न शक्यते तदा वस्तुनो ऽनेक-स्वभावत्वासम्भवेन जैन-मतस्य कुतर्क-मूलतया ब्रह्म-कारण-वादस्य श्रद्धेयतमत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Buddhists have been refuted so far.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सौगत बौद्धों का निराकरण कर दिया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,17 +130,14 @@ The Buddhists have been refuted so far.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As now the Jainas also hold the view of the world originating from atoms and similar views, their theory is reviewed next.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-जैना अपि परमाणुकारणत्वादिकं जगतो वदन्तीत्यनन्तरं जैनपक्षः प्रतिक्षिप्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Jainas also hold, in regard to the world, that it has, among other things, the infinitesimal atoms as its cause; therefore, the view of the Jainas is sought to be discredited immediately afterwards.
 </details>
@@ -139,6 +145,12 @@ The Jainas also hold, in regard to the world, that it has, among other things, t
 <details><summary>ललित-कृष्णः</summary>
 
 जैन भी परमाणुओं को जगत् का कारण मानते हैं, इसलिए उनके मत का भी निराकरण करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+जैना अपि परमाणुकारणत्वादिकं जगतो वदन्तीत्यनन्तरं जैनपक्षः प्रतिक्षिप्यते।
 </details>
 </details>
 
@@ -151,17 +163,14 @@ The Jainas also hold, in regard to the world, that it has, among other things, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Jainas hold that the world comprises souls (jīva), and non-souls (ajīva), and that there is no Lord.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ते किल मन्यन्ते – जीवाजीवात्मकं जगदेतन्निरीश्वरम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 They (i.e., the Jainas) are surely of the following opinion. This world, which consists of selves and non-selves, is without a Lord;
 </details>
@@ -172,6 +181,12 @@ They (i.e., the Jainas) are surely of the following opinion. This world, which c
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ते किल मन्यन्ते – जीवाजीवात्मकं जगदेतन्निरीश्वरम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच् च षड्-द्रव्यात्मकम्।
@@ -179,17 +194,14 @@ They (i.e., the Jainas) are surely of the following opinion. This world, which c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The world further comprises six substances (dravya),
 </details>
 
-<details><summary>मूलम्</summary>
-
-तच्च षड्द्रव्यात्मकम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and it is made up of six substances;
 </details>
@@ -200,6 +212,12 @@ and it is made up of six substances;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तच्च षड्द्रव्यात्मकम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तानि च द्रव्याणि जीव-धर्माधर्म-पुद्गल-कालाकाशाख्यानि।
@@ -207,17 +225,14 @@ and it is made up of six substances;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 viz. souls (jīva), merit (dharma), demerit (adharma), bodies (pudgala), time (kāla), and space (ākāśa).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तानि च द्रव्याणि जीवधर्माधर्मपुद्गलकालाकाशाख्यानि।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and these are known as the jīvas (selves), dharma (the cause of motion), adharma (the cause of inertia), pudgala (matter), kāla (time) and ākāśa (space).
 </details>
@@ -225,6 +240,12 @@ and these are known as the jīvas (selves), dharma (the cause of motion), adharm
 <details><summary>ललित-कृष्णः</summary>
 
 जीव, धर्म, अधर्म, पुद्गल, काल और आकाश।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तानि च द्रव्याणि जीवधर्माधर्मपुद्गलकालाकाशाख्यानि।
 </details>
 </details>
 
@@ -236,18 +257,14 @@ and these are known as the jīvas (selves), dharma (the cause of motion), adharm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The souls are of three different kinds-bound (in the state of bondage), perfected by Yoga (Yogasiddha), and released (mukta). 'Merit' is that particular world-pervading substance which is the cause of the motion of all things moving;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र जीवाः – बद्धाः, योगसिद्धाः, मुक्ताश्चेति त्रिविधाः।  
-धर्मो नाम गतिमतां गतिहेतुभूतो द्रव्यविशेषो जगद्व्यापी।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Of those, the jīvas are of three kinds—namely, the bound, those who have obtained perfection through yoga and those who have attained final release. Dharma is known to be that particular substance which, in regard to things possessing motion, forms the cause of motion, and which pervades the whole world.
 </details>
@@ -255,6 +272,13 @@ Of those, the jīvas are of three kinds—namely, the bound, those who have obta
 <details><summary>ललित-कृष्णः</summary>
 
 जीव बद्ध, योगसिद्ध और मुक्त तीन प्रकार के हैं। गतिशील पदार्थों की गति के हेतुभूत जगद्व्यापी द्रव्य विशेष का नाम धर्म है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र जीवाः – बद्धाः, योगसिद्धाः, मुक्ताश्चेति त्रिविधाः।  
+धर्मो नाम गतिमतां गतिहेतुभूतो द्रव्यविशेषो जगद्व्यापी।
 </details>
 </details>
 
@@ -266,9 +290,22 @@ Of those, the jīvas are of three kinds—namely, the bound, those who have obta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'demerit' is that all-pervading substance which is the cause of stationariness, 'Body' is that substance which possesses colour, smell, taste, and touch.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And adharma forms the cause of inertia and is all-pervasive. The pudgala, indeed, is that substance which possesses colour, smell, taste and touch;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा स्थिति का हेतुभूत जगद्व्यापी द्रव्य विशेष का नाम अधर्म है। रूप-रस-गंध-स्पर्श विशिष्ट द्रव्य को पुद्गल कहते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -286,16 +323,6 @@ Of those, the jīvas are of three kinds—namely, the bound, those who have obta
 
 **ते किले**त्यादि - **स्थिति-हेतु-भूतः** स्थावरत्वादि-हेतुः अप्रवृत्ति-हेतुर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And adharma forms the cause of inertia and is all-pervasive. The pudgala, indeed, is that substance which possesses colour, smell, taste and touch;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा स्थिति का हेतुभूत जगद्व्यापी द्रव्य विशेष का नाम अधर्म है। रूप-रस-गंध-स्पर्श विशिष्ट द्रव्य को पुद्गल कहते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -305,9 +332,22 @@ And adharma forms the cause of inertia and is all-pervasive. The pudgala, indeed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is of two kinds, atomic or compounded of atoms; to the latter kind belong wind, fire, water, earth, the bodies of living creatures, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and it is also of two kinds, namely, that which consists of atoms and that which has the nature of their aggregates: and it consists of air, fire, water, earth, the body, the world etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि दो प्रकार के हैं, परमाणु और अणुसंघात रूप। वायु-तेज-जल-पृथ्वी-शरीर-भुवन आदि सभी पुद्गल हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -319,16 +359,6 @@ It is of two kinds, atomic or compounded of atoms; to the latter kind belong win
 
 सङ्घात-रूपम् एव विवृणोति - **पवने**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and it is also of two kinds, namely, that which consists of atoms and that which has the nature of their aggregates: and it consists of air, fire, water, earth, the body, the world etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि दो प्रकार के हैं, परमाणु और अणुसंघात रूप। वायु-तेज-जल-पृथ्वी-शरीर-भुवन आदि सभी पुद्गल हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -338,17 +368,14 @@ and it is also of two kinds, namely, that which consists of atoms and that which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Time' is a particular atomic substance which is the cause of the current distinction of past, present, and future.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कालस्तु अभूदस्तिभविष्यतीति व्यवहारहेतुरणुरूपो द्रव्यविशेषः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Time is a particular atomic substance which forms the cause of the practical realisations of the present, the past and the future.
 </details>
@@ -359,6 +386,12 @@ Time is a particular atomic substance which forms the cause of the practical rea
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कालस्तु अभूदस्तिभविष्यतीति व्यवहारहेतुरणुरूपो द्रव्यविशेषः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकाशो ऽप्य् एको ऽनन्त-प्रदेशश् च।
@@ -366,17 +399,14 @@ Time is a particular atomic substance which forms the cause of the practical rea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Space' is one, and of infinite extent.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशोऽप्येकोऽनन्त-प्रदेशश्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The ākāśa also is one and consists of infinite spatial divisions.
 </details>
@@ -384,6 +414,12 @@ The ākāśa also is one and consists of infinite spatial divisions.
 <details><summary>ललित-कृष्णः</summary>
 
 आकाश एक और अनंत प्रदेश वाला है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकाशोऽप्येकोऽनन्त-प्रदेशश्च।
 </details>
 </details>
 
@@ -395,17 +431,14 @@ The ākāśa also is one and consists of infinite spatial divisions.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From among these substances those which are not atomic are comprehended under the term 'the five astikāyas (existing bodies)'--the astikāya of souls, the astikāya of merit, the astikāya of demerit, the astikāya of matter, the astikāya of space.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेषु चाणुव्यतिरिक्तद्रव्याणि पञ्चास्तिकाया इति च सङ्गृह्यते – जीवास्तिकायः, धर्मास्तिकायः, अधर्मास्तिकायः, पुद्गलास्तिकायः, आकाशास्तिकायः इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Out of these again are also abstracted five substances which are other than atoms and are known as astikāyas (i.e., groups), namely, the jīva-astikāya, the dharma-astikāya, the adharma-astikāya, the pudgala-astikāya and the ākāśa-astikāya.
 </details>
@@ -416,6 +449,12 @@ Out of these again are also abstracted five substances which are other than atom
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तेषु चाणुव्यतिरिक्तद्रव्याणि पञ्चास्तिकाया इति च सङ्गृह्यते – जीवास्तिकायः, धर्मास्तिकायः, अधर्मास्तिकायः, पुद्गलास्तिकायः, आकाशास्तिकायः इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनेक-देश-वर्तिनि द्रव्ये ऽस्तिकाय-शब्दः प्रयुज्यते ।
@@ -423,17 +462,14 @@ Out of these again are also abstracted five substances which are other than atom
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This term 'astikāya' is applied to substances occupying several parts of space.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनेकदेशवर्तिनि द्रव्येऽस्तिकाय शब्दः प्रयुज्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The term 'astikāya' is used to denote a substance which exists in more places than one.
 
@@ -446,6 +482,12 @@ The term 'astikāya' is used to denote a substance which exists in more places t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अनेकदेशवर्तिनि द्रव्येऽस्तिकाय शब्दः प्रयुज्यते ।
+</details>
+</details>
+
 ## तत्रैव जीवमोक्षौपयिकार्थसङ्ग्रहः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,17 +497,14 @@ The term 'astikāya' is used to denote a substance which exists in more places t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They also use another division of categories which subserves the purpose of Release; distinguishing souls, non-souls, influx (āsrava), bondage, nijara, saṁvara, and Release.
 </details>
 
-<details><summary>मूलम्</summary>
-
-जीवानां मोक्षोपयोगिनमपरमपि सङ्ग्रहं कुर्वन्ति – जीवाजीवास्रवबन्धनिर्जरसंवरमोक्षाः – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 They (i.e., Jainas) also make another list of things which is helpful to the jīvas in the attainment of final release, and which comprises in it the jīvas, the non-self, the āsrava (the influx of sense-impressions), bandha (bondage), nirjara (austerities), saṁvara (meditation) and mokṣa (final release).
 </details>
@@ -476,6 +515,12 @@ They (i.e., Jainas) also make another list of things which is helpful to the jī
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+जीवानां मोक्षोपयोगिनमपरमपि सङ्ग्रहं कुर्वन्ति – जीवाजीवास्रवबन्धनिर्जरसंवरमोक्षाः – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मोक्ष-सङ्ग्रहेण मोक्षोपायश् च गृहीतः ।
@@ -483,17 +528,14 @@ They (i.e., Jainas) also make another list of things which is helpful to the jī
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 _Release_ comprises the means of Release also,
 </details>
 
-<details><summary>मूलम्</summary>
-
-मोक्षसङ्ग्रहेण मोक्षोपायश्च गृहीतः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 From the brief mention made of final release, the means for attaining final release are also to be understood;
 </details>
@@ -504,6 +546,12 @@ From the brief mention made of final release, the means for attaining final rele
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+मोक्षसङ्ग्रहेण मोक्षोपायश्च गृहीतः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स च सम्यग्-ज्ञान-दर्शन-चारित्र-रूपः ।
@@ -511,17 +559,14 @@ From the brief mention made of final release, the means for attaining final rele
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 viz. perfect knowledge, good conduct, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स च सम्यग्ज्ञानदर्शनचारित्ररूपः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and such means consist of perfect knowledge, sight and conduct.
 </details>
@@ -532,6 +577,12 @@ and such means consist of perfect knowledge, sight and conduct.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स च सम्यग्ज्ञानदर्शनचारित्ररूपः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र जीवस् तु ज्ञान-दर्शन-सुख-वीर्य-गुणः।
@@ -539,17 +590,14 @@ and such means consist of perfect knowledge, sight and conduct.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The soul is that which has knowledge, seeing, pleasure, strength (vīrya) for its qualities.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र जीवस्तु -ज्ञानदर्शनसुखवीर्यगुणः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Of those things, the jīva, however, is that which possesses the qualities of knowledge, sight, pleasure and power.
 </details>
@@ -560,6 +608,12 @@ Of those things, the jīva, however, is that which possesses the qualities of kn
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्र जीवस्तु -ज्ञानदर्शनसुखवीर्यगुणः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अजीवश् च जीव-भोग्य-वस्तु-जातम्।
@@ -567,17 +621,14 @@ Of those things, the jīva, however, is that which possesses the qualities of kn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Non-soul is the aggregate of the things enjoyed by the souls.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अजीवश्च जीवभोग्यवस्तुजातम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The non-self consists of all those things which are fit for the enjoyment of the jīva;
 </details>
@@ -585,6 +636,12 @@ The non-self consists of all those things which are fit for the enjoyment of the
 <details><summary>ललित-कृष्णः</summary>
 
 जीव भोग्य समस्त वस्तुओं को अजीव कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अजीवश्च जीवभोग्यवस्तुजातम्।
 </details>
 </details>
 
@@ -596,18 +653,14 @@ The non-self consists of all those things which are fit for the enjoyment of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Influx' is whatever is instrumental towards the souls having the fruition of objects, viz. the sense-organs, and so on.--Bondage is of eight different kinds, comprising the four ghātikarman, and the four aghātikarman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आस्रवः तद्भोगोपकरणभूतम् इन्द्रियादिकम्।  
-बन्धश्चाष्टविधः – घातिकर्मचतुष्टयमघातिकर्मचतुष्टयं चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the āsrava is the sensory organs etc., which form the instruments of enjoyment of those (jīvas). Bondage also is of eight kinds, namely, the fourfold ghātikarmas and the fourfold aghātikarmas.
 </details>
@@ -618,6 +671,13 @@ the āsrava is the sensory organs etc., which form the instruments of enjoyment 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आस्रवः तद्भोगोपकरणभूतम् इन्द्रियादिकम्।  
+बन्धश्चाष्टविधः – घातिकर्मचतुष्टयमघातिकर्मचतुष्टयं चेति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्राद्यं जीव-गुणानां स्वाभाविकानां ज्ञान-दर्शन-वीर्य-सुखानां प्रतिघातकरम् ।
@@ -625,17 +685,14 @@ the āsrava is the sensory organs etc., which form the instruments of enjoyment 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The former term denotes whatever obstructs the essential qualities of the soul, viz. knowledge, intuition, strength, pleasure;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राद्यं जीवगुणानां स्वाभाविकानां ज्ञानदर्शनवीर्यसुखानां प्रतिघातकरम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The first set of these is that which injuriously affects the knowledge, sight, power and pleasure which are all the natural qualities of the jīvas;
 </details>
@@ -646,6 +703,12 @@ The first set of these is that which injuriously affects the knowledge, sight, p
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राद्यं जीवगुणानां स्वाभाविकानां ज्ञानदर्शनवीर्यसुखानां प्रतिघातकरम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपरं शरीर-संस्थान-तद्-अभिमान-तत्-स्थिति-तत्-प्रयुक्त-सुख-दुःखोपेक्षा-हेतु-भूतम्।
@@ -653,9 +716,22 @@ The first set of these is that which injuriously affects the knowledge, sight, p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the latter whatever causes pleasure, pain, and indifference, which are due to the persistence of the wrong imagination that makes the soul identify itself with its body.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the other set forms the cause of the bodily configuration, its personality, its preservation and its consequences of pleasure, pain and indifference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिन कर्मों से शरीर, शरीराभिमान, शरीरस्थिति और शरीर संबंधी सुख दुःख तथा उपेक्षा की उत्पत्ति होती है उन्हें अघातिकर्म कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -672,16 +748,6 @@ the latter whatever causes pleasure, pain, and indifference, which are due to th
 
 अपरिमित-शरीर-संस्थानं, तद्-अभिमानः, तत्-स्थितिः, तत्-प्रयुक्त-सुख-दुःखोपेक्षा इत्य् एषां हेतुर् इत्य् अर्थः, अन्यथा चतुष्टयायोगात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the other set forms the cause of the bodily configuration, its personality, its preservation and its consequences of pleasure, pain and indifference.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिन कर्मों से शरीर, शरीराभिमान, शरीरस्थिति और शरीर संबंधी सुख दुःख तथा उपेक्षा की उत्पत्ति होती है उन्हें अघातिकर्म कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,17 +757,14 @@ the other set forms the cause of the bodily configuration, its personality, its 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Decay' means the austerities (tapas), known from the teaching of the Arhat, which are the means of Release.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-निर्जरं मोक्षसाधनम् – अर्हादुपदेशावगतं तपः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Nirjara is the tapas which is the means of attaining final release and which is learnt from the teachings of an Arhat.
 </details>
@@ -709,6 +772,12 @@ Nirjara is the tapas which is the means of attaining final release and which is 
 <details><summary>ललित-कृष्णः</summary>
 
 मोक्ष के साधन रूप अर्हत द्वारा उपदिष्ट तप को निर्जर कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+निर्जरं मोक्षसाधनम् – अर्हादुपदेशावगतं तपः ।
 </details>
 </details>
 
@@ -720,18 +789,14 @@ Nirjara is the tapas which is the means of attaining final release and which is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Saṁvara is such deep meditation (Samādhi) as stops the action of the sense-organs.--Release, finally, is the manifestation of the Self in its essential nature, free from all afflictions such as passion, and so on.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-संवरो नामेन्द्रियनिरोधः समाधिरूपः ।  
-मोक्षस्तु निवृत्तरागादिक्लेशस्य स्वाभाविकात्मस्वरूपाविर्भावः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Saṁvara is known to be that restraint of the sensory organs which has the nature of mental concentration. Mokṣa, on the other hand, is the manifestation, in its natural and true form, of the self of him whose sins, beginning with attachment, have all been removed.
 
@@ -744,6 +809,13 @@ Saṁvara is known to be that restraint of the sensory organs which has the natu
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+संवरो नामेन्द्रियनिरोधः समाधिरूपः ।  
+मोक्षस्तु निवृत्तरागादिक्लेशस्य स्वाभाविकात्मस्वरूपाविर्भावः।
+</details>
+</details>
+
 ## असाधारणभूतो जैनप्रक्रियाविशेषः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -753,17 +825,14 @@ Saṁvara is known to be that restraint of the sensory organs which has the natu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The atoms which are the causes of earth and the other compounds, are not, as the Vaiśeshikas and others hold, of four different kinds,
 </details>
 
-<details><summary>मूलम्</summary>
-
-पृथिव्यादिहेतुभूताश्चाणवो वैशेषिकादीनामिव न चतुर्विधाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The atoms also which form the cause of the earth etc., are not of four kinds, as in the theory of the Vaiśeṣikas and others (i.e., the Buddhists),
 </details>
@@ -774,6 +843,12 @@ The atoms also which form the cause of the earth etc., are not of four kinds, as
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+पृथिव्यादिहेतुभूताश्चाणवो वैशेषिकादीनामिव न चतुर्विधाः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि त्व् एक-स्वभावाः।
@@ -781,17 +856,14 @@ The atoms also which form the cause of the earth etc., are not of four kinds, as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but have all the same nature;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपित्वेकस्वभावाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but are all of one nature.
 </details>
@@ -802,6 +874,12 @@ but are all of one nature.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपित्वेकस्वभावाः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पृथिव्य्-आदि-भेदस् तु परिणाम-कृतः ।
@@ -809,17 +887,14 @@ but are all of one nature.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the distinctive qualities of earth, and so on, are due to a modification (pariṇāma) of the atoms.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पृथिव्यादिभेदस्तु परिणामकृतः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The distinctions (among them) such as the earth etc. are the results of (their) transformations.
 </details>
@@ -827,6 +902,12 @@ The distinctions (among them) such as the earth etc. are the results of (their) 
 <details><summary>ललित-कृष्णः</summary>
 
 केवल परिणाम से ही उनमें पृथ्वी, जल, तेज, वायु आदि भेद मानते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पृथिव्यादिभेदस्तु परिणामकृतः ।
 </details>
 </details>
 
@@ -842,17 +923,14 @@ The distinctions (among them) such as the earth etc. are the results of (their) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Jainas further hold that the whole complex of things is of an ambiguous nature in so far as being existent and non-existent, permanent and non-permanent, separate and non-separate. To prove this they apply their so-called sapta-bhangī-nyāya ('the system of the seven paralogisms')--'May be, it is'; 'May be, it is not'; 'May be, it is and is not'; 'May be, it is not predicable'; 'May be, it is and is not predicable'; 'May be, it is not, and is not predicable'; 'May be, it is and is not, and is not predicable.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्वं च वस्तुजातं सत्त्वासत्त्वनित्यत्वानित्यत्वभिन्नत्व-अभिन्नत्वादिभिः अनैकान्तिकमिच्छन्ति – स्यादस्ति, स्यान्नास्ति, स्यादस्ति च नास्ति च, स्यादवक्तव्यम्, स्यादस्ति चावक्तव्यं च, स्यान्नास्ति चावक्तव्यं च, स्यादस्ति च नास्तिचावक्तव्यं चेति सर्वत्र सप्तभङ्गीनयावतारात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 They also say that the whole of the totality of things has a varied character, in that it is differentiated into existence and non-existence, the eternal and the non-eternal, the identical and the different etc. (This is) because universally the sevenfold doctrine comes into operation thus: A thing is; a thing is not; a thing is and is not; a thing is indefinable; a thing is and is indefinable; a thing is not and is indefinable; and a thing is, is not and is indefinable.
 </details>
@@ -860,6 +938,12 @@ They also say that the whole of the totality of things has a varied character, i
 <details><summary>ललित-कृष्णः</summary>
 
 उनके मत से, सारी ही वस्तुएं सत्-असत्, नित्य-अनित्य, भिन्न-अभिन्न तथा अनैकान्तिक (अनियत) हैं। अर्थात् स्यात् हैं, स्यात् नहीं हैं, स्यात् हैं भी और नहीं भी, स्यात् अवक्तव्य हैं, स्यात् हैं और अवक्तव्य हैं, स्यात् नहीं हैं और अवक्तव्य हैं, स्यात् हैं और नहीं हैं और अवक्तव्य हैं, इत्यादि सप्तभंगी न्याय से प्रस्तुत करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वं च वस्तुजातं सत्त्वासत्त्वनित्यत्वानित्यत्वभिन्नत्व-अभिन्नत्वादिभिः अनैकान्तिकमिच्छन्ति – स्यादस्ति, स्यान्नास्ति, स्यादस्ति च नास्ति च, स्यादवक्तव्यम्, स्यादस्ति चावक्तव्यं च, स्यान्नास्ति चावक्तव्यं च, स्यादस्ति च नास्तिचावक्तव्यं चेति सर्वत्र सप्तभङ्गीनयावतारात्।
 </details>
 </details>
 
@@ -871,17 +955,14 @@ They also say that the whole of the totality of things has a varied character, i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With the help of this they prove that all things – which they declare to consist of substance (dravya), and paryāya – to be existing, one and permanent in so far as they are substances,
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्वं वस्तुजातं द्रव्यपर्यायात्मकमिति द्रव्यात्मना सत्त्वैकत्वनित्यत्वाद्युपपादयन्ति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because the whole of the totality of things is made up of the modified states of substances, they hold that existence, oneness, eternity etc. are appropriate
 </details>
@@ -892,6 +973,12 @@ Because the whole of the totality of things is made up of the modified states of
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सर्वं वस्तुजातं द्रव्यपर्यायात्मकमिति द्रव्यात्मना सत्त्वैकत्वनित्यत्वाद्युपपादयन्ति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पर्यायात्मना च तद् विपरीतम्।
@@ -899,17 +986,14 @@ Because the whole of the totality of things is made up of the modified states of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the opposite in so far as they are paryāyas.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पर्यायात्मना च तद्विपरीतम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and as consisting of modified states, (it is made up of) the opposites of these.
 </details>
@@ -920,6 +1004,12 @@ and as consisting of modified states, (it is made up of) the opposites of these.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+पर्यायात्मना च तद्विपरीतम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पर्यायाश् च द्रव्यस्यावस्था-विशेषाः।
@@ -927,9 +1017,22 @@ and as consisting of modified states, (it is made up of) the opposites of these.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By paryāya they understand the particular states of substances,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Modified states also are particular conditions of substances,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्रव्यों की अवस्था विशेष ही पर्याय है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -941,16 +1044,6 @@ By paryāya they understand the particular states of substances,
 
 **पर्यायो** ऽवस्था ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Modified states also are particular conditions of substances,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्रव्यों की अवस्था विशेष ही पर्याय है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -960,9 +1053,22 @@ Modified states also are particular conditions of substances,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as those are of the nature of Being as well as Non-being, they manage to prove existence, non-existence, and so on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and these (conditions) also have a positive as well as a negative form, and hence existence and non-existence and all else will be appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि भावाभाव रूप हैं, इसीलिए सत्त्व असत्त्व आदि परस्पर विरुद्ध धर्म समस्त वस्तुओं में उपपन्न होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -973,16 +1079,6 @@ and as those are of the nature of Being as well as Non-being, they manage to pro
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अवस्था-विशेषाणां भावाभाव-रूपत्वाद् द्रव्यस्य सत्त्वादिकम् उपपन्नम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and these (conditions) also have a positive as well as a negative form, and hence existence and non-existence and all else will be appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि भावाभाव रूप हैं, इसीलिए सत्त्व असत्त्व आदि परस्पर विरुद्ध धर्म समस्त वस्तुओं में उपपन्न होते हैं।
 </details>
 </details>
 
@@ -995,17 +1091,14 @@ and these (conditions) also have a positive as well as a negative form, and henc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With regard to this the Sūtra remarks that no such proof is possible,'Not so, on account of the impossibility in one';
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्राभिधीयते – नैकिस्मन्नसम्भवात् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is stated here: "(The theory of the Jainas) is not true, because of the impossibility of the existence (of contradictory qualities) in one thing".
 </details>
@@ -1016,6 +1109,12 @@ It is stated here: "(The theory of the Jainas) is not true, because of the impos
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत्राभिधीयते – नैकिस्मन्नसम्भवात् – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैतद् उपपद्यते;
@@ -1023,12 +1122,9 @@ It is stated here: "(The theory of the Jainas) is not true, because of the impos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-नैतदुपपद्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This is not appropriate.
 </details>
@@ -1039,6 +1135,12 @@ This is not appropriate.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नैतदुपपद्यते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः ?
@@ -1046,12 +1148,9 @@ This is not appropriate.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why?
 </details>
@@ -1059,6 +1158,12 @@ Why?
 <details><summary>ललित-कृष्णः</summary>
 
 क्यों?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः?
 </details>
 </details>
 
@@ -1071,17 +1176,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. because contradictory attributes such as existence and non-existence cannot at the same time belong to one thing, not any more than light and darkness.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एकस्मिन्नसम्भवात् – एकस्मिन्वस्तुनि अस्तित्वनास्तित्वादेर्विरुद्धस्य छायातपवद् युगपदसम्भवात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because of the impossibility of the existence (of contradictory qualities) in one thing. Because in one and the same thing, it is impossible for contradictories such as existence and non-existence to be found together, as is the case with shadow and light.
 </details>
@@ -1092,6 +1194,12 @@ Because of the impossibility of the existence (of contradictory qualities) in on
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एकस्मिन्नसम्भवात् – एकस्मिन्वस्तुनि अस्तित्वनास्तित्वादेर्विरुद्धस्य छायातपवद् युगपदसम्भवात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतद् उक्तं भवति – द्रव्यस्य तद्-विशेषण-भूत-पर्याय-शब्दाभिधेयावस्था-विशेषस्य च पृथक्-पदार्थत्वान् नैकस्मिन् विरुद्ध-धर्म-समावेशस् सम्भवति – इति।
@@ -1099,9 +1207,22 @@ Because of the impossibility of the existence (of contradictory qualities) in on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As a substance and particular states qualifying it – and (by the Jainas), called paryāya – are different things (padārtha), one substance cannot be connected with opposite attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. Because a substance and its characteristic, which is a particular condition denoted by the word 'modification' (or paryāya), form distinct categories, it is not possible for contradictory attributes to meet in one and the same thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि— द्रव्य की और उसके विशेषण रूप, पर्याय शब्दाभिधेय अवस्था विशेष की पृथक् पदार्थता होने से एक में ही विरुद्ध धर्मों का समावेश होना असंभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1122,16 +1243,6 @@ As a substance and particular states qualifying it – and (by the Jainas), call
 दूषयति । **अत्राभिधीयत** इत्यादिना - आकार-भेदाद् अविरोध इत्य् अत्राह - **एतद् उक्तं भवती**ति ।  
 किं द्रव्यावस्थे भिन्ने ? उताभिन्ने ? उत भिन्नाभिन्ने ? इति विकल्पम् अभिप्रेत्य भेद-पक्षे दूषणम् आह - **द्रव्यस्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. Because a substance and its characteristic, which is a particular condition denoted by the word 'modification' (or paryāya), form distinct categories, it is not possible for contradictory attributes to meet in one and the same thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि— द्रव्य की और उसके विशेषण रूप, पर्याय शब्दाभिधेय अवस्था विशेष की पृथक् पदार्थता होने से एक में ही विरुद्ध धर्मों का समावेश होना असंभव है।
-</details>
 </details>
 
 ## असम्भवोपपादनम्
@@ -1144,9 +1255,22 @@ What is said is this. Because a substance and its characteristic, which is a par
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is thus not possible that a substance qualified by one particular state, such as existence, should at the same time be qualified by the opposite state, i.e. non-existence.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, a thing which is qualified by one particular modification such as existence cannot possibly be, at that very same time, associated with non-existence, which is the opposite of that (existence).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अस्तित्व आदि किसी एक विशेषण से विशिष्ट वस्तु, तत्काल उसके विपरीत नास्तित्व आदि विशेषण से विशेषित हो जाय, ऐसा संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1171,16 +1295,6 @@ It is thus not possible that a substance qualified by one particular state, such
 अनभ्युपगमे तु द्रव्यम् एवोभय-धर्मीति विरोधः,  
 सत्त्वासत्त्व-नित्यत्वानित्यत्व-भिन्नत्वाभिन्नत्व-विरोधः क्रमेणोपपादितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, a thing which is qualified by one particular modification such as existence cannot possibly be, at that very same time, associated with non-existence, which is the opposite of that (existence).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अस्तित्व आदि किसी एक विशेषण से विशिष्ट वस्तु, तत्काल उसके विपरीत नास्तित्व आदि विशेषण से विशेषित हो जाय, ऐसा संभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1193,17 +1307,14 @@ Thus, a thing which is qualified by one particular modification such as existenc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The non-permanency, further, of a substance consists in its being the abode of those particular states which are called origination and destruction; how then should permanency, which is of an opposite nature, reside in the substance at the same time? Difference (bhinnatva) again consists in things being the abodes of contradictory attributes; non-difference, which is the opposite of this, cannot hence possibly reside in the same things which are the abode of difference;
 </details>
 
-<details><summary>मूलम्</summary>
-
-उत्पत्तिविनाशाख्यपरिणामविशेषास्पदत्वं च द्रव्यस्यानित्यत्वम्, तद्विपरीतं च नित्यत्वं तस्मिन् कथं समवैति, विरोधिधर्माश्रयत्वं च भिन्नत्वं, तद्विपरीतं चाभिन्नत्वं कथं वा तस्मिन् समवैति?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The impermanence of a substance is its being the abode of the particular modifications known as birth and destruction; the opposite of this is also permanence, and how can this co-exist in that (substance)? To be different (from a thing) is also to be the seat of a contradictory attribute (in relation to that thing): its opposite also is to be identical, and how indeed can this co-exist in that (substance)?
 </details>
@@ -1214,6 +1325,12 @@ The impermanence of a substance is its being the abode of the particular modific
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+उत्पत्तिविनाशाख्यपरिणामविशेषास्पदत्वं च द्रव्यस्यानित्यत्वम्, तद्विपरीतं च नित्यत्वं तस्मिन् कथं समवैति, विरोधिधर्माश्रयत्वं च भिन्नत्वं, तद्विपरीतं चाभिन्नत्वं कथं वा तस्मिन् समवैति?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा ऽश्वत्व-महिषत्वयोर् युगपद् एकस्मिन्न् असम्भवः।
@@ -1221,17 +1338,14 @@ The impermanence of a substance is its being the abode of the particular modific
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not any more than the generic character of a horse and that of a buffalo can belong to one animal.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथाऽश्वत्वमहिषत्वयोर्युगपत् एकस्मिन्नसम्भवः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For instance, it is not possible for the generic properties of the horse and the buffalo to co-exist in one and the same thing at one and the same time.
 </details>
@@ -1239,6 +1353,12 @@ For instance, it is not possible for the generic properties of the horse and the
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि एक ही जीव में अश्वत्व और महिषत्व दोनों एक साथ संभव नहीं हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथाऽश्वत्वमहिषत्वयोर्युगपत् एकस्मिन्नसम्भवः।
 </details>
 </details>
 
@@ -1250,17 +1370,14 @@ For instance, it is not possible for the generic properties of the horse and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have explained this matter at length, when – under Sūtra I, 1--refuting the bhedābheda-theory.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अयमर्थः पूर्वमेव भेदाभेदवादिनिरसनसमये तत्तु समन्वयात् (शा.मी.सू.१.१.४) इत्यत्र प्रपञ्चितः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This thing has already been fully explained at the time that the upholders of Bhedābheda were refuted under the aphorism, "That (viz., the fact that the scripture forms altogether the source of the knowledge relating to the Brahman) results, however, from (His constituting) the true purport (of the scripture)". (Ved. Sūt. I. 1. 4).
 
@@ -1273,6 +1390,12 @@ This thing has already been fully explained at the time that the upholders of Bh
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अयमर्थः पूर्वमेव भेदाभेदवादिनिरसनसमये तत्तु समन्वयात् (शा.मी.सू.१.१.४) इत्यत्र प्रपञ्चितः।
+</details>
+</details>
+
 ## कालाणुत्वनिराकरणे तात्पर्यम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1282,9 +1405,22 @@ This thing has already been fully explained at the time that the upholders of Bh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Time we are conscious of only as an attribute of substances (not as an independent substance), and the question as to its being and non-being, and so on, does not therefore call for a separate discussion.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Inasmuch as time is perceived to be merely an attribute of things, it cannot be predicated of it that it has separate existence or non-existence,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+काल की जब पदार्थ विशेषण रूप से ही प्रतीति होती है, तब उसके पृथक् अस्तित्व और नास्तित्व को कहने
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1307,16 +1443,6 @@ Time we are conscious of only as an attribute of substances (not as an independe
 अनेक-काल-कल्पनम् अयुक्तम्, एकस्मिन् काले ऽनेक-पदार्थाः सन्तीत्य् एव प्रतीतेः,  
 कालस्य द्रव्य-विशेषणतया ऽस्तित्वं प्रतिपन्नं ततस् तस्य नास्तित्व-शङ्का निरवकाशेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Inasmuch as time is perceived to be merely an attribute of things, it cannot be predicated of it that it has separate existence or non-existence,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-काल की जब पदार्थ विशेषण रूप से ही प्रतीति होती है, तब उसके पृथक् अस्तित्व और नास्तित्व को कहने
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1326,12 +1452,9 @@ Inasmuch as time is perceived to be merely an attribute of things, it cannot be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-न च परिहर्तव्याः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 nor are these required to be disproved (here).
 </details>
@@ -1342,6 +1465,12 @@ nor are these required to be disproved (here).
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च परिहर्तव्याः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कालो ऽस्ति नास्तीति व्यवहारो व्यवहर्तॄणां जात्याद्य्-अस्तित्व-नास्तित्व-व्यवहार-तुल्यः।
@@ -1349,17 +1478,14 @@ nor are these required to be disproved (here).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To speak of time as being and non-being in no way differs from generic characteristics (jāti), and so on, being spoken of in the same way;
 </details>
 
-<details><summary>मूलम्</summary>
-
-कालोऽस्ति नास्तीति व्यवहारो व्यवहर्तॄणां जात्याद्यस्तित्वनास्तित्वव्यवहारतुल्यः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To those who practically realise things, the practical realisation that time is or is not resembles the practical realisation relating to the existence or non-existence of the genus etc.
 </details>
@@ -1370,6 +1496,12 @@ To those who practically realise things, the practical realisation that time is 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कालोऽस्ति नास्तीति व्यवहारो व्यवहर्तॄणां जात्याद्यस्तित्वनास्तित्वव्यवहारतुल्यः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 जात्यादयो हि द्रव्य-विशेषणतयैव प्रतीयन्त इति पूर्वम् एवोक्तम्।
@@ -1377,17 +1509,14 @@ To those who practically realise things, the practical realisation that time is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for – as we have explained before – of jāti and the like we are conscious only as attributes of substances.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-जात्यादयो हि द्रव्यविशेषणतयैव प्रतीयन्त इति पूर्वमेवोक्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, it has already been stated that genus etc. are perceived merely as adjuncts of substances.
 </details>
@@ -1395,6 +1524,12 @@ Indeed, it has already been stated that genus etc. are perceived merely as adjun
 <details><summary>ललित-कृष्णः</summary>
 
 जाति आदि धर्मों की प्रतीति भी द्रव्य के विशेषण रूप से ही होती है, ऐसा पहले ही बता चुके हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+जात्यादयो हि द्रव्यविशेषणतयैव प्रतीयन्त इति पूर्वमेवोक्तम्।
 </details>
 </details>
 
@@ -1407,9 +1542,22 @@ Indeed, it has already been stated that genus etc. are perceived merely as adjun
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But (the Jaina may here be supposed to ask the Vedāntin), how can you maintain that Brahman, although one only, yet at the same time is the Self of all?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be asked how it is declared by those who are learned in the Veda that one and the same Brahman constitutes all things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि वेदज्ञ लोग एक ही ब्रह्म में सर्वात्मकता कैसे बतलाते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1421,16 +1569,6 @@ But (the Jaina may here be supposed to ask the Vedāntin), how can you maintain 
 
 **कथम्** इत्य् आदिना परिचोद्य परिहरति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be asked how it is declared by those who are learned in the Veda that one and the same Brahman constitutes all things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि वेदज्ञ लोग एक ही ब्रह्म में सर्वात्मकता कैसे बतलाते हैं?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1441,9 +1579,22 @@ It may however be asked how it is declared by those who are learned in the Veda 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because, we reply, the whole aggregate of sentient and non-sentient beings constitutes the body of the Supreme Person, omniscient, omnipotent, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The reply has been given that it is because the Highest Person, who is omniscient and omnipotent, and who wills the truth, has all intelligent as well as non-intelligent things for His body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो वह उसे समस्त जड़चेतन शरीर वाला, सर्वज्ञ, सर्वशक्ति संपन्न, सत्यसंकल्प पुरुषोत्तम कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1456,16 +1607,6 @@ Because, we reply, the whole aggregate of sentient and non-sentient beings const
 **सर्वे**ति - शरीराणाम् अन्योन्यं ब्रह्मणश् च भेदः, शरीरिणो ब्रह्मण एकत्वम् इत्य् अर्थः ।  
 **सर्वज्ञस्ये**त्यादि-विशेषणम् एकस्य सर्व-चिद्-अचिन्-नियन्तृत्वाद्य्-असम्भावितत्व-शङ्का-व्यावृत्त्य्-अर्थम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The reply has been given that it is because the Highest Person, who is omniscient and omnipotent, and who wills the truth, has all intelligent as well as non-intelligent things for His body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो वह उसे समस्त जड़चेतन शरीर वाला, सर्वज्ञ, सर्वशक्ति संपन्न, सत्यसंकल्प पुरुषोत्तम कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1475,22 +1616,14 @@ The reply has been given that it is because the Highest Person, who is omniscien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that the body and the person embodied and their respective attributes are of totally different nature (so that Brahman is not touched by the defects of his body), we have explained likewise.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-शरीरशरीरिणोस्तद्धर्माणाञ्चात्यन्त-वैलक्षण्यमप्युक्तम्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-शरीर-दोषाणां शरीरिण्य् अस्पर्शम् उपपादयति - **शरीर-शरीरिणोर्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It has also been already stated that the difference is complete between the body and the embodied being (on the one hand) and their several attributes (on the other).
 
@@ -1503,6 +1636,17 @@ It has also been already stated that the difference is complete between the body
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+शरीरशरीरिणोस्तद्धर्माणाञ्चात्यन्त-वैलक्षण्यमप्युक्तम्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+शरीर-दोषाणां शरीरिण्य् अस्पर्शम् उपपादयति - **शरीर-शरीरिणोर्** इति ।
+</details>
+</details>
+
 ## उक्तानैकान्त्यस्य व्यभिचरितत्वम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1512,9 +1656,22 @@ It has also been already stated that the difference is complete between the body
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, as your six substances, soul, and so on, are not one substance and one paryāya, their being one substance, and so on, cannot be used to prove their being one and also not one, and so on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the six substances beginning with the jīvas do not possess the character of being the modifications of one substance, and therefore in relation to them it can hardly be predicated, among others, that they are one or many, either because they consist of one substance or because they consist of modifications.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव आदि छहों द्रव्यों का एक द्रव्य पर्यायत्व न होने से, उसमें एक द्रव्य पर्यायता मानकर, एकता-अनेकता का प्रतिपादन करना कठिन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1531,16 +1688,6 @@ Moreover, as your six substances, soul, and so on, are not one substance and one
 
 अनेकान्तत्वस्य व्यभिचारम् आह - **किञ्चे**ति ॥ 31 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the six substances beginning with the jīvas do not possess the character of being the modifications of one substance, and therefore in relation to them it can hardly be predicated, among others, that they are one or many, either because they consist of one substance or because they consist of modifications.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव आदि छहों द्रव्यों का एक द्रव्य पर्यायत्व न होने से, उसमें एक द्रव्य पर्यायता मानकर, एकता-अनेकता का प्रतिपादन करना कठिन है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1550,17 +1697,14 @@ Moreover, the six substances beginning with the jīvas do not possess the charac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if it should be said that those six substances are such (viz. one and several, and so on), each owing to its own paryāya and its own nature,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथोच्येत – षडेतानि द्रव्याणि स्वकीयैः पर्यायैः स्वेन स्वेनचात्मना तथा भवन्ति – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, it may be said that these six substances are so (i.e., many or one), either through their own modifications or through their selves individually.
 </details>
@@ -1571,6 +1715,12 @@ Again, it may be said that these six substances are so (i.e., many or one), eith
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अथोच्येत – षडेतानि द्रव्याणि स्वकीयैः पर्यायैः स्वेन स्वेनचात्मना तथा भवन्ति – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवम् अपि सर्वम् अनैकान्तिकम् इत्य् अभ्युपगम-विरोधः, अन्योन्य-तादात्म्याभावात्।
@@ -1578,17 +1728,14 @@ Again, it may be said that these six substances are so (i.e., many or one), eith
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we remark that then you cannot avoid contradicting your own theory of everything being of an ambiguous nature. Things which stand to each other in the relation of mutual non-existence cannot after all be identical.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवमपि सर्वमनैकान्तिकमित्यभ्युपगमविरोधः, अन्योन्यतादात्म्याभावात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this case also, there results contradiction of the admitted theory that all things vary in character from one another, because there is no mutual identity (between them).
 </details>
@@ -1599,6 +1746,12 @@ In this case also, there results contradiction of the admitted theory that all t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवमपि सर्वमनैकान्तिकमित्यभ्युपगमविरोधः, अन्योन्यतादात्म्याभावात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो न युक्तम् इदं जैन-मतम्।
@@ -1606,17 +1759,14 @@ In this case also, there results contradiction of the admitted theory that all t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the theory of the Jainas is not reasonable.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो न युक्तमिदं जैनमतम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, this view held by the Jainas is improper (here) also.
 </details>
@@ -1627,6 +1777,12 @@ Therefore, this view held by the Jainas is improper (here) also.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो न युक्तमिदं जैनमतम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ईश्वरानधिष्ठित-परमाणु-कारण-वादे पूर्वोक्त-दोषास् तथैवावतिष्ठन्ते ॥ ३१ ॥
@@ -1634,17 +1790,14 @@ Therefore, this view held by the Jainas is improper (here) also.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover it is liable to the same objections which we have above set forth as applying to all theories of atoms constituting the universal cause, without the guidance of a Lord.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ईश्वरानधिष्ठितपरमाणुकारणवादे पूर्वोक्तदोषास्तथैव अवतिष्ठन्ते॥ ३१॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The errors already pointed out in regard to the view which holds that infinitesimal atoms not presided over by the Lord are the cause, continue to remain in force as before (in regard to the view of the Jainas also).
 
@@ -1657,6 +1810,12 @@ The errors already pointed out in regard to the view which holds that infinitesi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ईश्वरानधिष्ठितपरमाणुकारणवादे पूर्वोक्तदोषास्तथैव अवतिष्ठन्ते॥ ३१॥
+</details>
+</details>
+
 ## जैनमते आत्मनो देहसमपरिमाणत्वाभ्युपगमतो दोषः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1666,9 +1825,19 @@ The errors already pointed out in regard to the view which holds that infinitesi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 33\. And likewise non-entireness of the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 32. Evaṁ chātmākārtsnyam (206)**
+
+Thus also, the character of not being a whole (results to) the self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1680,13 +1849,6 @@ The errors already pointed out in regard to the view which holds that infinitesi
 
 **एवं चात्माकार्त्स्न्यम्** ॥ 2-2-32 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 32. Evaṁ chātmākārtsnyam (206)**
-
-Thus also, the character of not being a whole (results to) the self.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1697,9 +1859,24 @@ Thus also, the character of not being a whole (results to) the self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On your view there would likewise follow non-entireness of the Self. For your opinion is that souls abide in numberless places, each soul having the same size as the body which it animates.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, that is, if your admitted theory continues to be, there will also result to the self the character of not being a whole. Your position is indeed this, that the jīva which has no definite dimensions in space, has also the dimensions of the body (it occupies).
+
+> **Note 954:** Śaṅkara understands 'evam' (or 'thus') in the Sūtra as in the manner of the objection raised in the previous Sūtra. Rāmānuja differs; he interprets the word to mean: "if the Jaina system, as set out above, is accepted." This, in his view, avoids tautology.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि आपके अभिमत, शरीर परिमित सिद्धान्त को स्वीकारते हैं तो आत्मा की अपूर्णता निश्चित होती है; जीव असंख्य प्रदेशों वाला देह परिमाण है, यह आपका मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1725,18 +1902,6 @@ On your view there would likewise follow non-entireness of the Self. For your op
 तत्र हि दूष्यं जीवस्य देह-परिमाणत्वम् अन्तर्गतम् उपस्थापितं स्यात् -  
 **असङ्ख्यात-प्रदेशः** - एक-रूप-सङ्ख्या-हीन-प्रदेशः, अनियत-प्रदेश इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, that is, if your admitted theory continues to be, there will also result to the self the character of not being a whole. Your position is indeed this, that the jīva which has no definite dimensions in space, has also the dimensions of the body (it occupies).
-
-> **Note 954:** Śaṅkara understands 'evam' (or 'thus') in the Sūtra as in the manner of the objection raised in the previous Sūtra. Rāmānuja differs; he interprets the word to mean: "if the Jaina system, as set out above, is accepted." This, in his view, avoids tautology.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि आपके अभिमत, शरीर परिमित सिद्धान्त को स्वीकारते हैं तो आत्मा की अपूर्णता निश्चित होती है; जीव असंख्य प्रदेशों वाला देह परिमाण है, यह आपका मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1748,17 +1913,14 @@ Thus, that is, if your admitted theory continues to be, there will also result t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, therefore, the soul previously abiding in the body of an elephant or the like has to enter into a body of smaller size, e. g. that of an ant, it would follow that as the soul then occupies less space, it would not remain entire, but would become incomplete.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र हस्त्यादिशरीरेऽवस्थितस्यात्मनस्ततो न्यूनपरिमाणे पिपीलिकादिशरीरे प्रविशतोऽल्पदेशव्यापित्वेनाकार्त्स्न्यम् प्रसज्यते – अपरिपूर्णता प्रसज्यत इत्यर्थः॥३२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It being so, inasmuch as the self which occupies the bodies of elephants and the like, has to occupy a smaller space when it enters the bodies of ants etc., which occupy a smaller space than those (bodies of elephants etc.), the character of being a whole does not result to it. The meaning is that incompleteness results (to it).
 </details>
@@ -1766,6 +1928,12 @@ It being so, inasmuch as the self which occupies the bodies of elephants and the
 <details><summary>ललित-कृष्णः</summary>
 
 हाथी के शरीर में वर्त्तमान आत्मा का यदि चींटी के शरीर में प्रवेश होगा तो अल्पदेशव्यापी होने से उसमें अपरिपूर्णता होगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र हस्त्यादिशरीरेऽवस्थितस्यात्मनस्ततो न्यूनपरिमाणे पिपीलिकादिशरीरे प्रविशतोऽल्पदेशव्यापित्वेनाकार्त्स्न्यम् प्रसज्यते – अपरिपूर्णता प्रसज्यत इत्यर्थः॥३२॥
 </details>
 </details>
 
@@ -1779,9 +1947,22 @@ It being so, inasmuch as the self which occupies the bodies of elephants and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let us then avoid this difficulty by assuming that the soul passes over into a different state – which process is called paryāya,--which it may manage because it is capable of contraction and dilatation.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said that the self, owing to its possessing the properties of contraction and expansion, attains the different states denoted by the term, "modifications" (or paryāyas) and that thereby the above contradiction is negatived.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि संकोच और विकास को आत्मा का धर्म मानकर पर्याय शब्दवाच्य अवस्थान्तर प्राप्ति से उक्त अपूर्णता का परिहार करते हो,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1800,16 +1981,6 @@ Let us then avoid this difficulty by assuming that the soul passes over into a d
 
 उत्तर-सूत्र-शङ्काम् आह - **अथे**ति ॥ 32 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said that the self, owing to its possessing the properties of contraction and expansion, attains the different states denoted by the term, "modifications" (or paryāyas) and that thereby the above contradiction is negatived.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि संकोच और विकास को आत्मा का धर्म मानकर पर्याय शब्दवाच्य अवस्थान्तर प्राप्ति से उक्त अपूर्णता का परिहार करते हो,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1819,17 +1990,14 @@ Again, it may be said that the self, owing to its possessing the properties of c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this, he (the Sūtrakāra) gives the following reply.
 </details>
@@ -1840,6 +2008,12 @@ To this, he (the Sūtrakāra) gives the following reply.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **२०७. न च पर्यायाद् अप्य् अविरोधो विकारादिभ्यः ॥ २–२–३३ ॥**
@@ -1847,9 +2021,19 @@ To this, he (the Sūtrakāra) gives the following reply.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 34\. Nor also is there non-contradiction from paryāya; on account of change, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 33. Na cha paryāyād apy avirodho vikārādibhyaḥ (207)**
+
+Also, there is no non-contradiction owing to (the self acquiring) modifications, because of other modifications.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1861,13 +2045,6 @@ To this, he (the Sūtrakāra) gives the following reply.
 
 **न च पर्यायाद् अप्य् अविरोधो विकारादिभ्यः** ॥ 2-2-33 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 33. Na cha paryāyād apy avirodho vikārādibhyaḥ (207)**
-
-Also, there is no non-contradiction owing to (the self acquiring) modifications, because of other modifications.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1878,9 +2055,24 @@ Also, there is no non-contradiction owing to (the self acquiring) modifications,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is the difficulty to be evaded by the assumption of the soul assuming a different condition through contraction or dilatation. For this would imply that the soul is subject to change, and all the imperfections springing from it, viz. non-permanence, and so on, and hence would not be superior to non-sentient things such as jars and the like.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible to set aside the above contradiction by reason of (the self) acquiring different conditions consisting of contraction and expansion, because the resulting evil, such as (other) modifications and impermanence etc. due to those (modifications), will lead to the assumption (by the self) of a character exactly equivalent to that of a pot.
+
+> **Note 955:** The Jainas think of the jīva as a substance, and as such it undergoes modifications. It also has magnitude, the number of pradeśas varying from body to body and also in the same body from time to time. The pradeśas of the jīva are also sometimes called its avayavas and sometimes paryāyas. These views are criticised. Two difficulties arising therefrom are expressly mentioned—the attribution of modifications (such as birth) and of impermanence (or death) to the self. Others are implied—such as an outward direction to its functioning and its incapacity to become the object of knowledge. These can mean only the destruction of the essential nature of the self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संकोच विकास रूप अवस्थान्तर प्राप्ति को मानकर भी विरोध का परिहार नहीं कर सकते, ऐसा मानने से विकार और विकाराधीन अनित्यता आदि दोष संभावित होंगे, जिसके फलस्वरूप आत्मा घट आदि की तरह विकृत पदार्थ हो जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1913,18 +2105,6 @@ Nor is the difficulty to be evaded by the assumption of the soul assuming a diff
 धर्म-भूत-ज्ञानस्य पराक्त्वं चैतन्यानाश्रयत्वं चेष्टम्,  
 तव तु जीव-स्वरूपम् एव सङ्कोच-विकास-भाग् इति तस्यालोकस्येवानित्यत्व-पराक्त्व-चैतन्यानाश्रयत्व-प्रसङ्गो दुर्वारः ॥ 33 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible to set aside the above contradiction by reason of (the self) acquiring different conditions consisting of contraction and expansion, because the resulting evil, such as (other) modifications and impermanence etc. due to those (modifications), will lead to the assumption (by the self) of a character exactly equivalent to that of a pot.
-
-> **Note 955:** The Jainas think of the jīva as a substance, and as such it undergoes modifications. It also has magnitude, the number of pradeśas varying from body to body and also in the same body from time to time. The pradeśas of the jīva are also sometimes called its avayavas and sometimes paryāyas. These views are criticised. Two difficulties arising therefrom are expressly mentioned—the attribution of modifications (such as birth) and of impermanence (or death) to the self. Others are implied—such as an outward direction to its functioning and its incapacity to become the object of knowledge. These can mean only the destruction of the essential nature of the self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संकोच विकास रूप अवस्थान्तर प्राप्ति को मानकर भी विरोध का परिहार नहीं कर सकते, ऐसा मानने से विकार और विकाराधीन अनित्यता आदि दोष संभावित होंगे, जिसके फलस्वरूप आत्मा घट आदि की तरह विकृत पदार्थ हो जायगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1934,9 +2114,19 @@ It is not possible to set aside the above contradiction by reason of (the self) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 35\. And on account of the endurance of the final (size), and the (resulting) permanency of both; there is no difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 34. Antyāvasthiteś chobhayanityatvād aviśeṣaḥ (208)**
+
+Also, because of the persistence of the final condition (of the self in salvation) there is the permanence of both (the self and its dimensions in that state), and hence there is no difference (with the previous states).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1953,13 +2143,6 @@ It is not possible to set aside the above contradiction by reason of (the self) 
 
 ॥ **अन्त्यावस्थितेश् चोभय-नित्यत्वाद् अविशेषः** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 34. Antyāvasthiteś chobhayanityatvād aviśeṣaḥ (208)**
-
-Also, because of the persistence of the final condition (of the self in salvation) there is the permanence of both (the self and its dimensions in that state), and hence there is no difference (with the previous states).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1972,9 +2155,22 @@ Also, because of the persistence of the final condition (of the self in salvatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The final size of the soul, i.e. the size it has in the state of Release, is enduring since the soul does not subsequently pass into another body; and both, i.e. the soul in the state of Release and the size of that soul, are permanent (nitya). From this it follows that that ultimate size is the true essential size of the soul and also belongs to it previously to Release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The final dimension of the self is found in association with the condition of final release. This remains established owing to (the self) not taking up any other body thereafter; hence the self and its dimensions in association with the condition of final release are both eternal; and therefore that (final dimension) is the natural dimension of the self; and so there can be no difference with the prior (state).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव का जो मोक्षकालीन अंतिम परिमाण होगा, वह निश्चित ही संकोच विकास रहित स्थिर परिमाण होगा, क्योंकि उसके बाद तो देहान्तराप्ति का प्रश्न ही नहीं उठता। आत्मा और आत्मा का मोक्षकालीन परिमाण दोनों ही नित्य हैं, इससे निश्चित होता है कि वही आत्मा का स्वाभाविक परिमाण होगा, अतः उसके पूर्व भी उससे कोई भेद नहीं होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1999,16 +2195,6 @@ The final size of the soul, i.e. the size it has in the state of Release, is end
 प्राग् अपि तद् अस्तीति तद्-विरुद्ध-परिमाणावरोधायोगाद् आद्यं मध्यमं च परिमाणं तद् एवेत्याद्य-मध्यम-परिमाणयोर् अपि नित्यत्वाद् अविशेषः  
 एक-परिमाण-शरीरता-रूपः स्याद् इति परे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The final dimension of the self is found in association with the condition of final release. This remains established owing to (the self) not taking up any other body thereafter; hence the self and its dimensions in association with the condition of final release are both eternal; and therefore that (final dimension) is the natural dimension of the self; and so there can be no difference with the prior (state).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव का जो मोक्षकालीन अंतिम परिमाण होगा, वह निश्चित ही संकोच विकास रहित स्थिर परिमाण होगा, क्योंकि उसके बाद तो देहान्तराप्ति का प्रश्न ही नहीं उठता। आत्मा और आत्मा का मोक्षकालीन परिमाण दोनों ही नित्य हैं, इससे निश्चित होता है कि वही आत्मा का स्वाभाविक परिमाण होगा, अतः उसके पूर्व भी उससे कोई भेद नहीं होगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2018,9 +2204,24 @@ The final dimension of the self is found in association with the condition of fi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence there is no difference of sizes, and the soul cannot therefore have the size of its temporary bodies. The Ārhata theory is therefore untenable.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, the self cannot possess the dimension of the body. Accordingly, this view of the Jainas is indeed full of inconsistencies.
+
+> **Note 956:** If the self realises its true nature on liberation, and if the self has dimensions, the dimensions in the freed state must be its natural ones. The Jainas agree that the self has a pratiniyata-svarūpa (definite form of its own), but not that it has any definite magnitude.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध हो गया कि आत्मा का परिमाण कभी देहानुसार नहीं होता। यह अर्हत मत नितांत असंगत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2112,18 +2313,6 @@ Hence there is no difference of sizes, and the soul cannot therefore have the si
 अविशेष-शब्देन यः पूर्वावस्थायाम् अप्य् आत्मनो देहानुरूप-परिमाण-तारतम्याभावः प्रसञ्जितः तदा ततः किम् इत्याकाङ्क्षानुदयाद् दूषणं पर्यवस्यति,  
 अतो हेतु-हेतुमतोर् अवैशिष्ट्य-कक्ष्यान्तर-कल्पनोपेताद् अपि निर्वाहाद् वरं तद्-उभय-निर्मुक्तो निर्वाहः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, the self cannot possess the dimension of the body. Accordingly, this view of the Jainas is indeed full of inconsistencies.
-
-> **Note 956:** If the self realises its true nature on liberation, and if the self has dimensions, the dimensions in the freed state must be its natural ones. The Jainas agree that the self has a pratiniyata-svarūpa (definite form of its own), but not that it has any definite magnitude.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध हो गया कि आत्मा का परिमाण कभी देहानुसार नहीं होता। यह अर्हत मत नितांत असंगत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2133,9 +2322,12 @@ Consequently, the self cannot possess the dimension of the body. Accordingly, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the impossibility in one.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

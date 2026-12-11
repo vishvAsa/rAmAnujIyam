@@ -41,9 +41,22 @@ title = "१ ऐकशास्त्र्यम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same meaning is expressed by the Vr̥ttikāra when saying 'after the comprehension of works has taken place there follows the enquiry into Brahman.' And that the enquiry into works and that into Brahman constitute one body of doctrine, he (the Vr̥ttikāra) will declare later on 'this Sārīraka-doctrine is connected with Jaimini's doctrine as contained in sixteen adhyāyas; this proves the two to constitute one body of doctrine.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Says the Vṛttikāra (Bodhāyana) therefore: "The desire to know the Brahman comes immediately after the acquisition of the knowledge of (ritualistic) works is completed." Moreover, he says, in the following manner, that between the Karma-mīmāṁsā and the Brahma-mīmāṁsā there is a śāstraic (i.e., scientific) unity (whereby the antecedence of the Karma-mīmāṁsā is implied):—"This Mīmāṁsā of the Embodied (i.e., of the Brahman) is composed so as to be one with that of Jaimini (i.e., the Karma-mīmāṁsā) which consists of sixteen specific chapters; and so there is the establishment of śāstraic unity between them."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा ही वृत्तिकार ने कहा भी है— "कर्मतत्त्व को भली भाँति जानने के बाद ब्रह्म ज्ञान की इच्छा होती है।" वृत्तिकार कर्ममीमांसा और ब्रह्ममीमांसा दोनों को एक ही शास्त्र बतलाते हैं— "यह शारीरक मीमांसा, जैमिनि कृत धर्म मीमांसा के सोलह अध्यायों से मिलकर ही सम्पूर्ण एक शास्त्र के रूप में पूरी होती है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -316,16 +329,6 @@ The same meaning is expressed by the Vr̥ttikāra when saying 'after the compreh
 शास्त्रैक्य-सम्भवस्योपरि विस्तरेणोपपादनाद्  
 अत्र विवक्षितत्व-सम्भव इति पाठ एव श्रेयान् । 
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Says the Vṛttikāra (Bodhāyana) therefore: "The desire to know the Brahman comes immediately after the acquisition of the knowledge of (ritualistic) works is completed." Moreover, he says, in the following manner, that between the Karma-mīmāṁsā and the Brahma-mīmāṁsā there is a śāstraic (i.e., scientific) unity (whereby the antecedence of the Karma-mīmāṁsā is implied):—"This Mīmāṁsā of the Embodied (i.e., of the Brahman) is composed so as to be one with that of Jaimini (i.e., the Karma-mīmāṁsā) which consists of sixteen specific chapters; and so there is the establishment of śāstraic unity between them."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा ही वृत्तिकार ने कहा भी है— "कर्मतत्त्व को भली भाँति जानने के बाद ब्रह्म ज्ञान की इच्छा होती है।" वृत्तिकार कर्ममीमांसा और ब्रह्ममीमांसा दोनों को एक ही शास्त्र बतलाते हैं— "यह शारीरक मीमांसा, जैमिनि कृत धर्म मीमांसा के सोलह अध्यायों से मिलकर ही सम्पूर्ण एक शास्त्र के रूप में पूरी होती है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-टिप्पनी - कारणान्तराणि</summary>
@@ -352,12 +355,25 @@ Says the Vṛttikāra (Bodhāyana) therefore: "The desire to know the Brahman co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the earlier and the later Mīmāṁsā are separate only in so far as there is a difference of matter to be taught by each; in the same way as the two halves of the Pūrva Mīmāṁsā-sūtras, consisting of six adhyāyas each, are separate [^fn_1]; and as each adhyāya is separate.  
 
 [^fn_1]: 5:1 The first six books of the Pūrva Mīmāṁsā-sūtras give rules for the fundamental forms of the sacrifice; while the last six books teach how these rules are to be applied to the so-called modified forms.
 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence the difference between the Pūrva-mīmāṁsā and the Uttara-mīmāṁsā is due to the difference in the subject-matter taken up to be propounded, like the difference between the first six and the second six chapters (of the Pūrva-mīmāṁsā), as also like the difference between one chapter and another (of either of the Mīmāṁsās).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रतिपाद्य विषय को जैसे पाद और अध्यायों में बाँटकर अलग-अलग वर्णन किया गया है, वैसे ही मीमांसा के पूर्व और उत्तर दो भेद हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -423,16 +439,6 @@ Hence the earlier and the later Mīmāṁsā are separate only in so far as ther
 पाद-नाम-निर्देशाच् चान्यादृश एवार्थ-भेदो भाव्य इत्य् अलम् ।  
 विस्तरः परमार्थभूषणे । 
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence the difference between the Pūrva-mīmāṁsā and the Uttara-mīmāṁsā is due to the difference in the subject-matter taken up to be propounded, like the difference between the first six and the second six chapters (of the Pūrva-mīmāṁsā), as also like the difference between one chapter and another (of either of the Mīmāṁsās).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रतिपाद्य विषय को जैसे पाद और अध्यायों में बाँटकर अलग-अलग वर्णन किया गया है, वैसे ही मीमांसा के पूर्व और उत्तर दो भेद हैं।
-</details>
 </details>
 
 
@@ -446,9 +452,24 @@ Hence the difference between the Pūrva-mīmāṁsā and the Uttara-mīmāṁsā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The entire Mīmāṁsā-sātra – which begins with the Sūtra 'Now therefore the enquiry into religious duty' and concludes with the Sūtra '(From there is) no return on account of scriptural statement'--has, owing to the special character of the contents, a definite order of internal succession. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Mīmāṁsā-śāstra (as a whole), beginning with "Then therefore the enquiry into dharma (i.e., duty)"—[Pūr. Mīm. I. 1. 1]; and ending with "There is non-return, according to scripture; there is non-return, according to scripture"—[Ved. Sūt. IV. 4. 22], has a certain order of sequence (in the treatment of its subject) in accordance with the peculiarity of the topics dealt with (therein). (Note 13)
+
+> **Note 13:** Dharma or duty is defined in the Pūrva-mīmāṁsā to be "that thing which has the characteristics of a commandment." Chodanālakṣaṇo 'rtho dharmaḥ. [Jaimini's Pūrva-mīmāṁsā I. 1. 2].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मीमांसा शास्त्र पूर्व मीमांसा के आदिम सूत्र "अथातो धर्मजिज्ञासा" से लेकर उत्तर मीमांसा के अन्तिम सूत्र "अनावृत्तिश्शब्दात्" में जाकर संगति विशेष के विशिष्ट क्रम से पूरा हुआ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -459,17 +480,5 @@ The entire Mīmāṁsā-sātra – which begins with the Sūtra 'Now therefore t
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अस्त्वैकशास्त्र्यम् ; ब्रह्म-चिन्ता पूर्वं किं न स्यादित्यत्राह - मीमांसेति । सङ्गतिविशेषाः वक्ष्यमाणाः - पाठक्रमः, चेतनानां त्रिवर्गे प्रथमं प्रावण्यरूपोऽर्थक्रमः, पदार्थवाक्यार्थभावः, दृष्टान्तदार्ष्टान्तिकभावः, उपजीव्योपजीवकभावश्च । एवं पौर्वापर्यनियामकसङ्गतिविशेषेण विशिष्टक्रमं क्रमविशेषवदित्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Mīmāṁsā-śāstra (as a whole), beginning with "Then therefore the enquiry into dharma (i.e., duty)"—[Pūr. Mīm. I. 1. 1]; and ending with "There is non-return, according to scripture; there is non-return, according to scripture"—[Ved. Sūt. IV. 4. 22], has a certain order of sequence (in the treatment of its subject) in accordance with the peculiarity of the topics dealt with (therein). (Note 13)
-
-> **Note 13:** Dharma or duty is defined in the Pūrva-mīmāṁsā to be "that thing which has the characteristics of a commandment." Chodanālakṣaṇo 'rtho dharmaḥ. [Jaimini's Pūrva-mīmāṁsā I. 1. 2].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मीमांसा शास्त्र पूर्व मीमांसा के आदिम सूत्र "अथातो धर्मजिज्ञासा" से लेकर उत्तर मीमांसा के अन्तिम सूत्र "अनावृत्तिश्शब्दात्" में जाकर संगति विशेष के विशिष्ट क्रम से पूरा हुआ है।
 </details>
 </details>

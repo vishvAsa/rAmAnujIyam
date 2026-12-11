@@ -5,9 +5,12 @@ title = "०३ संवित्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Being and consciousness are not one.
+</details>
 </details>
 </details>
 
@@ -21,9 +24,22 @@ Being and consciousness are not one.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as the distinction between consciousness and its objects – which rests just on this relation of object and that for which the object is – is proved by perception, the assertion that only consciousness has real existence is also disposed of.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the relation of subject and object between experience and any particular entity (which is experienced); thus the difference (between them) is established by perception, and is incapable of being stultified; therefore this (contention) also has been set at naught, namely, that experience itself is existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति और सत् में विषय और विषयी का भाव होने से उन दोनों का भेद प्रत्यक्ष सिद्ध है, जो किसी भी प्रकार बाधित नहीं हो सकता। इसलिए, अनुभूति ही सत् है, यह बात भी कट जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -42,16 +58,6 @@ And as the distinction between consciousness and its objects – which rests jus
 घटः सन् पटः सन्नित्य् अनुवृत्त-व्यवहारो व्यावृत्त-शब्दवत् उपपन्न इति प्रमाण-सम्बन्धार्हाः  
 पदार्थाः परस्पर-व्यावृत्ताः सच्छब्दवाच्याः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the relation of subject and object between experience and any particular entity (which is experienced); thus the difference (between them) is established by perception, and is incapable of being stultified; therefore this (contention) also has been set at naught, namely, that experience itself is existence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति और सत् में विषय और विषयी का भाव होने से उन दोनों का भेद प्रत्यक्ष सिद्ध है, जो किसी भी प्रकार बाधित नहीं हो सकता। इसलिए, अनुभूति ही सत् है, यह बात भी कट जाती है।
-</details>
 </details>
 
 
@@ -60,9 +66,12 @@ There is the relation of subject and object between experience and any particula
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The true meaning of Svayaṁprakāsatva.
+</details>
 </details>
 </details>
 
@@ -74,9 +83,24 @@ The true meaning of Svayaṁprakāsatva.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We next take up the point as to the self-luminousness of consciousness (above, p. 33). The contention that consciousness is not an object holds good for the knowing Self at the time when it illumines (i.e. constitutes as its objects) other things;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been further (Note 44) stated that experience possesses the quality of self-luminousness. This is true in the case of the self, which is the knower, only at the time it brings external objects to the light of consciousness.
+
+> **Note 44:** Vide supra p. 46.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो अनुभूति की स्वयं प्रकाशता बतलाई सो विषय प्रकाशन के समय ज्ञाता की स्वतः जैसी स्थिति होती है; सभी की सदा वैसी ही स्थिति हो ऐसा कोई नियम नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -97,18 +121,6 @@ We next take up the point as to the self-luminousness of consciousness (above, p
 विषय-प्रकाशन-वेलायाम् इत्य् उक्तम् ।  
 वर्तमान-दशा-शब्देन विषय-सम्बन्ध-प्रसरस्य वर्तमानता विवक्षितेत्यवगम्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been further (Note 44) stated that experience possesses the quality of self-luminousness. This is true in the case of the self, which is the knower, only at the time it brings external objects to the light of consciousness.
-
-> **Note 44:** Vide supra p. 46.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो अनुभूति की स्वयं प्रकाशता बतलाई सो विषय प्रकाशन के समय ज्ञाता की स्वतः जैसी स्थिति होती है; सभी की सदा वैसी ही स्थिति हो ऐसा कोई नियम नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -121,9 +133,17 @@ It has been further (Note 44) stated that experience possesses the quality of se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but there is no absolute rule as to all consciousness never being anything but self-luminous. For common observation shows that the consciousness of one person may become the object of the cognition of another, viz. of an inference founded on the person's friendly or unfriendly appearance and the like, and again that a person's own past states of consciousness become the object of his own cognition – as appears from judgments such as 'At one time I knew.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि, परकीय अनभव तो प्रवृत्ति निवृत्ति लिंगक होने से केवल अनुमान प्रमाण का विषय होता है तथा स्वानुभव भी ( अनुभव के ) द्वितीय क्षण में " मैंने जान लिया" ऐसे ज्ञान का विषय होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -137,11 +157,6 @@ but there is no absolute rule as to all consciousness never being anything but s
 
 (न?)सर्वदेत्येतद् उपपादयति स्वानुभवस्यापीति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि, परकीय अनभव तो प्रवृत्ति निवृत्ति लिंगक होने से केवल अनुमान प्रमाण का विषय होता है तथा स्वानुभव भी ( अनुभव के ) द्वितीय क्षण में " मैंने जान लिया" ऐसे ज्ञान का विषय होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,9 +166,17 @@ but there is no absolute rule as to all consciousness never being anything but s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It cannot therefore be said 'If it is consciousness it is self-proved' (above p. 33),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए अनुभूति स्वतः सिद्ध वस्तु है, ऐसा नहीं कह सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,11 +188,6 @@ It cannot therefore be said 'If it is consciousness it is self-proved' (above p.
 
 अनुभूतिश् चेद् इत्य् अनेन स्वाश्रयं प्रति विषय-प्रकाशन-वेलायाम्  
 इत्य् उक्त-वैषम्य-विरहो गर्भितः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए अनुभूति स्वतः सिद्ध वस्तु है, ऐसा नहीं कह सकते।
 </details>
 </details>
 
@@ -185,9 +203,17 @@ It cannot therefore be said 'If it is consciousness it is self-proved' (above p.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 nor that consciousness if becoming an object of consciousness would no longer be consciousness;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But there is no rule to the effect that it is so at all times in the case of all (persons); because the experience of others forms (to us) the object of such inferential knowledge as is based upon the acceptance and rejection (of things in accordance with their own likes and dislikes); and also because it is seen that one's own past experience becomes even an object of knowledge, as when (one says) 'I had known'. If, in this way, it is not possible to say that experience is self-evident, it is also wrong to declare that, if experienced, it loses the character of an experience; because the character of being no experience at all would thereby result to one's own past experiences and the experiences of others, on the score that they are themselves experienced.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -200,11 +226,6 @@ nor that consciousness if becoming an object of consciousness would no longer be
 एवम् अनुभूतेर् अनुभाव्यत्व-सम्भवम् उपपाद्य  
 तदसंभवे परोक्तम् अनुमानं दूषयति अनुभूतेर् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But there is no rule to the effect that it is so at all times in the case of all (persons); because the experience of others forms (to us) the object of such inferential knowledge as is based upon the acceptance and rejection (of things in accordance with their own likes and dislikes); and also because it is seen that one's own past experience becomes even an object of knowledge, as when (one says) 'I had known'. If, in this way, it is not possible to say that experience is self-evident, it is also wrong to declare that, if experienced, it loses the character of an experience; because the character of being no experience at all would thereby result to one's own past experiences and the experiences of others, on the score that they are themselves experienced.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -215,9 +236,17 @@ But there is no rule to the effect that it is so at all times in the case of all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for from this it would follow that one's own past states, and the conscious states of others – because being objects of consciousness – are not themselves consciousness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति, अनुभाव्य है; इसलिए अनुभूति कोई वस्तु नहीं है, ऐसा कहना भी कठिन है। अपने अतीत तथा दूसरों के अनुभवों के अनुभाव्य होने से अननुभूति की बात उठती है (अर्थात जो अपने अतीत अनुभव है, तथा दूसरों के अनुभवों को हम अननुभूति कहते हैं) परंतु अपने बीते हुए अनुभवों के अनुमान तथा दूसरों के अनुभवों को अस्वीकार करने से (जो कि शाब्दिक ही होते हैं) शब्दार्थ संबंध के ग्रहण का अभाव हो जायेगा जिसके फलस्वरूप, स्वानुभव और परानुभव पर आधारित जितना भी वाङमय है उसकी महत्ता ही समाप्त हो जायेगी तथा आचार्य के वैदुष्य का, अनुमान कर जो छात्र समुदाय, आचार्य के निकट विद्याभ्यास के लिए जाया करता है, वह भी समाप्त हो जाएगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -228,11 +257,6 @@ for from this it would follow that one's own past states, and the conscious stat
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कुत इत्य् अत्राह स्वगतेति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति, अनुभाव्य है; इसलिए अनुभूति कोई वस्तु नहीं है, ऐसा कहना भी कठिन है। अपने अतीत तथा दूसरों के अनुभवों के अनुभाव्य होने से अननुभूति की बात उठती है (अर्थात जो अपने अतीत अनुभव है, तथा दूसरों के अनुभवों को हम अननुभूति कहते हैं) परंतु अपने बीते हुए अनुभवों के अनुमान तथा दूसरों के अनुभवों को अस्वीकार करने से (जो कि शाब्दिक ही होते हैं) शब्दार्थ संबंध के ग्रहण का अभाव हो जायेगा जिसके फलस्वरूप, स्वानुभव और परानुभव पर आधारित जितना भी वाङमय है उसकी महत्ता ही समाप्त हो जायेगी तथा आचार्य के वैदुष्य का, अनुमान कर जो छात्र समुदाय, आचार्य के निकट विद्याभ्यास के लिए जाया करता है, वह भी समाप्त हो जाएगा।
 </details>
 </details>
 
@@ -245,9 +269,17 @@ for from this it would follow that one's own past states, and the conscious stat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, unless it were admitted that there is inferential knowledge of the thoughts of others, there would be no apprehension of the connexion of words and meaning, and this would imply the absolute termination of all human intercourse depending on speech.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if it be not granted that the experiences of others can be made out (by us) by means of the process of inference, there would then result the non-apprehension of the relation between words and their meanings, in consequence of which there would arise the cessation of the use of all words.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -258,11 +290,6 @@ Moreover, unless it were admitted that there is inferential knowledge of the tho
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परानुभवानुमेयत्वानभ्युपगमे लौकिक-व्यवहार-विरोधमनिष्टम् आह परेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if it be not granted that the experiences of others can be made out (by us) by means of the process of inference, there would then result the non-apprehension of the relation between words and their meanings, in consequence of which there would arise the cessation of the use of all words.
 </details>
 </details>
 
@@ -275,10 +302,18 @@ And if it be not granted that the experiences of others can be made out (by us) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor also would it be possible for pupils to attach themselves to a teacher of sacred lore, for the reason that they had become aware of his wisdom and learning.
 And that approach is not possible otherwise.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, it is only after making out by means of inference that the teacher is possessed of knowledge, that an approach to him is made (by the pupil); and this too would thereby become impossible.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -294,11 +329,6 @@ And that approach is not possible otherwise.
 परानुभवानुमानानभ्युपगम इत्य् आदिना चार्वाक-निरासश् च फलितः; अनुमानानभ्युपगमे  
 शब्दार्थ-संबन्ध-ग्रहणायोगात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, it is only after making out by means of inference that the teacher is possessed of knowledge, that an approach to him is made (by the pupil); and this too would thereby become impossible.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,9 +338,12 @@ Further, it is only after making out by means of inference that the teacher is p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The general proposition that consciousness does not admit of being an object is in fact quite untenable.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -335,9 +368,17 @@ The general proposition that consciousness does not admit of being an object is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The essential 'nature of consciousness or knowledge – consists therein that it shines forth, or manifests itself, through its own being to its own substrate at the present moment; or (to give another definition) that it is instrumental in proving its own object by its own being [^fn_10]
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य विषयता होने से भी अननुभूति की बात नहीं उठाई जा सकती क्योंकि - वर्तमान दशा में अपनी सत्ता से ही जो अपनी आश्रय वस्तु को प्रकाशित करे अथवा अपनी सत्ता से अपने विषय को सिद्ध करे उसे अनुभूति कहते है।
+</details>
 </details>
 
 <details><summary>Thibaut - Notes</summary>
@@ -394,11 +435,6 @@ The essential 'nature of consciousness or knowledge – consists therein that it
 
 ततः किमित्यत्राह ते चेति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य विषयता होने से भी अननुभूति की बात नहीं उठाई जा सकती क्योंकि - वर्तमान दशा में अपनी सत्ता से ही जो अपनी आश्रय वस्तु को प्रकाशित करे अथवा अपनी सत्ता से अपने विषय को सिद्ध करे उसे अनुभूति कहते है।
-</details>
 </details>
 
 ### लक्षण-समन्वयः
@@ -411,17 +447,14 @@ The essential 'nature of consciousness or knowledge – consists therein that it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now these two characteristics are established by a person's own state of consciousness and do not vanish when that consciousness becomes the object of another state of consciousness; consciousness remains also in the latter case what it is.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ते चानुभवान्तरानुभाव्यत्वेऽपि स्वानुभवसिद्धे नापगच्छत इति नानुभूतित्वमपगच्छेत्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It can not be that (experience) ceases to possess the character of an experience, merely because it becomes the object of another experience.
 </details>
@@ -429,6 +462,12 @@ It can not be that (experience) ceases to possess the character of an experience
 <details><summary>ललित-कृष्णः</summary>
 
 अन्यान्य अनेक अनुभूतियों के होते हुए भी, जो अनुभूति पहले हो चुकी हैं, उन स्वानुभूतियों का अभाव कभी नहीं होता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ते चानुभवान्तरानुभाव्यत्वेऽपि स्वानुभवसिद्धे नापगच्छत इति नानुभूतित्वमपगच्छेत्।
 </details>
 </details>
 
@@ -440,9 +479,17 @@ It can not be that (experience) ceases to possess the character of an experience
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Jars and similar things, on the other hand, do not possess consciousness, not because they are objects of consciousness but because they lack the two characteristics stated above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट आदि पदार्थ स्वयं अनुभूति नहीं कर पाते, वे सब जीव रहित जड़ हैं, पर वे अनुभाव्य तो हैं ही।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -462,11 +509,6 @@ Jars and similar things, on the other hand, do not possess consciousness, not be
 
 तत्रान्यतर-लक्षणा-राहित्य-रूपम् अननुभूतित्वम् अन्यतराकार-विरह-प्रयुक्तम् इति सोपाधिक(त्व)मित्य् अर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घट आदि पदार्थ स्वयं अनुभूति नहीं कर पाते, वे सब जीव रहित जड़ हैं, पर वे अनुभाव्य तो हैं ही।
-</details>
 </details>
 
 ### अननुभूतित्वम् अज्ञानाविरोधित्व-हेतुः
@@ -479,10 +521,23 @@ Jars and similar things, on the other hand, do not possess consciousness, not be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If we made the presence of consciousness dependent on the absence of its being an object of consciousness, we should arrive at the conclusion that consciousness is not consciousness;
 for there are things – e.g. sky-flowers – which are not objects of consciousness and at the same time are not consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The character of an experience, indeed, consists in the fact that, while it lasts, it is luminous (i.e. intelligible) solely by means of its own existence, to that which constitutes its basis, (i.e. to the self); or, it consists in the fact of its being the means of proving (the existence of) its objects solely by means of its own existence. Although these two (characterisations of experience) are capable of being realised in an experience other than one's own, they do not (thereby) fall away, seeing that they are (at the same time) established by means of one's own experience; and so this character of an experience does not disappear (in relation to any experience, even though it becomes the object of another experience). And jars, &c., certainly do not possess the character of an experience, (simply) because they are devoid of this (above-mentioned) nature (of an experience), but not because they are capable of being experienced. Similarly, when an experience is incapable of being experienced, then it is difficult to avoid the result that it is not at all an experience; because the flowers imagined to grow in the sky and other such imaginary objects, which are not capable of being experienced, constitute no experience (at all). If it be said that the sky-flower and other (such purely imaginary) things are not experience, because they are non-existent, but not because they cannot be experienced, then let it be held that, in the case of jars and other similar things also, it is the fact of their not being opposed to 'non-intelligence' which binds them to the condition of their being no experience, but not the fact of their incapability to be experienced. Should it be said that, when an experience is capable of being experienced, then, like jars and other objects, it would acquire the character of not being opposed to 'nonintelligence,' then, surely, as in the case of the sky-flower and other (imaginary) objects, there would certainly result to it (i.e. to experience), even when it is not capable of being experienced, the quality of not being opposed to 'non-intelligence'. Hence it is ridiculous to say that, if it (viz. experience) is capable of being experienced, then it has not the character of an experience.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति स्वयं अनुभाव्य नहीं हैं, फिर भी उसकी अनुभूति नहीं होती, ये नहीं कहा जा सकता। आकाश पुष्प आदि असंभव वस्तुएँ तो अनुभाव्य ही नहीं है, इसलिए उनका अनुभव नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -497,16 +552,6 @@ for there are things – e.g. sky-flowers – which are not objects of conscious
 
 यद् वा आभास-समान-योग-क्षेमत्वम् आह (तथानुभूतेर् इति)।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The character of an experience, indeed, consists in the fact that, while it lasts, it is luminous (i.e. intelligible) solely by means of its own existence, to that which constitutes its basis, (i.e. to the self); or, it consists in the fact of its being the means of proving (the existence of) its objects solely by means of its own existence. Although these two (characterisations of experience) are capable of being realised in an experience other than one's own, they do not (thereby) fall away, seeing that they are (at the same time) established by means of one's own experience; and so this character of an experience does not disappear (in relation to any experience, even though it becomes the object of another experience). And jars, &c., certainly do not possess the character of an experience, (simply) because they are devoid of this (above-mentioned) nature (of an experience), but not because they are capable of being experienced. Similarly, when an experience is incapable of being experienced, then it is difficult to avoid the result that it is not at all an experience; because the flowers imagined to grow in the sky and other such imaginary objects, which are not capable of being experienced, constitute no experience (at all). If it be said that the sky-flower and other (such purely imaginary) things are not experience, because they are non-existent, but not because they cannot be experienced, then let it be held that, in the case of jars and other similar things also, it is the fact of their not being opposed to 'non-intelligence' which binds them to the condition of their being no experience, but not the fact of their incapability to be experienced. Should it be said that, when an experience is capable of being experienced, then, like jars and other objects, it would acquire the character of not being opposed to 'nonintelligence,' then, surely, as in the case of the sky-flower and other (imaginary) objects, there would certainly result to it (i.e. to experience), even when it is not capable of being experienced, the quality of not being opposed to 'non-intelligence'. Hence it is ridiculous to say that, if it (viz. experience) is capable of being experienced, then it has not the character of an experience.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति स्वयं अनुभाव्य नहीं हैं, फिर भी उसकी अनुभूति नहीं होती, ये नहीं कहा जा सकता। आकाश पुष्प आदि असंभव वस्तुएँ तो अनुभाव्य ही नहीं है, इसलिए उनका अनुभव नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -519,9 +564,17 @@ The character of an experience, indeed, consists in the fact that, while it last
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You will perhaps reply to this that a sky-flower's not being consciousness is due not to its not being an object of consciousness, but to its non-existence!--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गगन कुसुम आदि में जो अनुभूति राहित्य है, वो तो असत् प्रयुक्त है, अनुभाव्य प्रयुक्त नहीं है, यदि ऐसा मानते हो तो घट आदि की जो अननुभूतिता है, वह अज्ञान के कारण है, अनुभाव्यता से नहीं है, ऐसा भी मानना पड़ेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -532,11 +585,6 @@ You will perhaps reply to this that a sky-flower's not being consciousness is du
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 गगन-कुसुमादेर् अननुभूतित्वस्य उपाध्य् अन्तर-सत्त्वं शङ्कते गगनेति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-गगन कुसुम आदि में जो अनुभूति राहित्य है, वो तो असत् प्रयुक्त है, अनुभाव्य प्रयुक्त नहीं है, यदि ऐसा मानते हो तो घट आदि की जो अननुभूतिता है, वह अज्ञान के कारण है, अनुभाव्यता से नहीं है, ऐसा भी मानना पड़ेगा।
 </details>
 </details>
 
@@ -551,9 +599,12 @@ You will perhaps reply to this that a sky-flower's not being consciousness is du
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Well then, we rejoin, let us say analogously that the reason of jars and the like not being contradictory to Nescience (i.e. of their being jaḍa), is their not being of the nature of consciousness, and let us not have recourse to their being objects of consciousness!--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -581,9 +632,12 @@ Well then, we rejoin, let us say analogously that the reason of jars and the lik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if consciousness is an object of consciousness, we conclude that it also is non-contradictory of Nescience, like a jar!--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -606,9 +660,12 @@ But if consciousness is an object of consciousness, we conclude that it also is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 At this conclusion, we rejoin, you may arrive even on the opposite assumption, reasoning as follows: 'Consciousness is non-contradictory of Nescience, because it is not an object of consciousness, like a sky-flower!
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -669,14 +726,11 @@ At this conclusion, we rejoin, you may arrive even on the opposite assumption, r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All which shows that to maintain as a general principle that something which is an object of consciousness cannot itself be consciousness is simply ridiculous.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अतोऽनुभाव्यत्वे अननुभूतित्वम् इत्युपहास्यम्॥
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
@@ -685,13 +739,22 @@ All which shows that to maintain as a general principle that something which is 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतोऽनुभाव्यत्वे अननुभूतित्वम् इत्युपहास्यम्॥
+</details>
+</details>
+
 ## अनित्या
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness is not eternal.
+</details>
 </details>
 </details>
 
@@ -706,9 +769,24 @@ Consciousness is not eternal.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It was further maintained by the pūrvapakshin that as consciousness is self-established it has no antecedent non-existence and so on, and that this disproves its having an origin. But this is an attempt to prove something not proved by something else that is equally unproved; comparable to a man blind from birth undertaking to guide another blind man!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, the view in which origination is denied to con-68 sciousness which is self-evident, on the score of the absence of its antecedent non-existence (Note 45) and other non-existences, -this view is very much like the presentation of a stick (for purposes of guidance) to one who is blind by another who is born blind.
+
+> **Note 45:** Vide supra p. 49.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो, प्रागभाव आदि के न होने से, स्वयं सिद्धा अनुभूति, की उत्पत्ति का खंडन किया, वह भी ऐसी ही बात है जैसे कोई जन्मान्ध, दूसरे अन्धे को लाठी का सहारा दे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -722,18 +800,6 @@ It was further maintained by the pūrvapakshin that as consciousness is self-est
 
 असिद्धम् अत्यन्तासिद्धेन हेतुना साध्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, the view in which origination is denied to con-68 sciousness which is self-evident, on the score of the absence of its antecedent non-existence (Note 45) and other non-existences, -this view is very much like the presentation of a stick (for purposes of guidance) to one who is blind by another who is born blind.
-
-> **Note 45:** Vide supra p. 49.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो, प्रागभाव आदि के न होने से, स्वयं सिद्धा अनुभूति, की उत्पत्ति का खंडन किया, वह भी ऐसी ही बात है जैसे कोई जन्मान्ध, दूसरे अन्धे को लाठी का सहारा दे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -745,9 +811,22 @@ Again, the view in which origination is denied to con-68 sciousness which is sel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You have no right to maintain the non-existence of the antecedent non-existence of consciousness on the ground that there is nothing to make us apprehend that non-existence; for there is something to make us apprehend it, viz. consciousness itself!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible to speak of the absence of (such) antecedent non-existence, on the ground that there is nothing which can apprehend it; because it (viz. that antecedent non-existence) is apprehended by experience itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रागभाव इसलिए अभाव है, कि उसमें ग्राहकता का अभाव है, ऐसा नहीं कह सकते, क्योंकि अनुभूति का ग्रहण उसमें होता है (अर्थात् अनुभूति अतीत भी होती है) अनुभूति स्वयं स्थित रहकर उसी समय अपने अभाव को कैसे बतला सकती है, यह विरुद्ध भाव है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -759,16 +838,6 @@ You have no right to maintain the non-existence of the antecedent non-existence 
 
 तत्र हि ग्राहकाभावात् ग्राह्याभावाच् च प्राग् अभावाभाव उक्तः;  
 तमाशङ्कय ग्राहकोऽस्तीत्याह प्राग् अभावस्येति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible to speak of the absence of (such) antecedent non-existence, on the ground that there is nothing which can apprehend it; because it (viz. that antecedent non-existence) is apprehended by experience itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रागभाव इसलिए अभाव है, कि उसमें ग्राहकता का अभाव है, ऐसा नहीं कह सकते, क्योंकि अनुभूति का ग्रहण उसमें होता है (अर्थात् अनुभूति अतीत भी होती है) अनुभूति स्वयं स्थित रहकर उसी समय अपने अभाव को कैसे बतला सकती है, यह विरुद्ध भाव है ?
 </details>
 </details>
 
@@ -782,9 +851,12 @@ It is not possible to speak of the absence of (such) antecedent non-existence, o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But how can consciousness at the time when it is, make us apprehend its own previous non-existence which is contradictorily opposed to it?--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -808,9 +880,22 @@ It is not possible to speak of the absence of (such) antecedent non-existence, o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness, we rejoin, does not necessarily constitute as its objects only what occupies the same time with itself; were it so it would follow that neither the past nor the future can be the object of consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be asked, how experience, at the same time that it exists, can give us the contradictory knowledge of its non-existence, it is replied that there is no rule which binds experience to deal only with such objects as are existent at the same time with itself; for then there would result, to past and future occurrences, the quality of being no objects (of experience at all).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी शंका भी नहीं कर सकते क्योंकि -- अनुभूति समकालीन विषयक ही हो ऐसा कोई नियम नहीं है। यदि ऐसा मान लेगें तो अतीत और अनागत विषयक अनुभूति की बात तो एक दम ही समाप्त हो जाएगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -832,16 +917,6 @@ Consciousness, we rejoin, does not necessarily constitute as its objects only wh
 हि शब्दो हेतौ ।  
 नेति प्रतिज्ञा अध्याहर्त्तव्या ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be asked, how experience, at the same time that it exists, can give us the contradictory knowledge of its non-existence, it is replied that there is no rule which binds experience to deal only with such objects as are existent at the same time with itself; for then there would result, to past and future occurrences, the quality of being no objects (of experience at all).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी शंका भी नहीं कर सकते क्योंकि -- अनुभूति समकालीन विषयक ही हो ऐसा कोई नियम नहीं है। यदि ऐसा मान लेगें तो अतीत और अनागत विषयक अनुभूति की बात तो एक दम ही समाप्त हो जाएगी।
-</details>
 </details>
 
 #### समकाल-नियमासाधुता
@@ -856,9 +931,22 @@ If it be asked, how experience, at the same time that it exists, can give us the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Or do you mean that there is an absolute rule that the antecedent non-existence of consciousness, if proved, must be contemporaneous with consciousness?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But if you say that the antecedent non-existence and other non-existences (in relation to an experience), while they are being made out, are, as a rule, found to exist simultaneously with that (experience), it is asked in return "Did you perceive this state of things in any case?" Then (i.e. if it be possible so to perceive them), surely on account of that very perception, antecedent non-existence and other non-existences are proved to exist (in relation to experience). Thus there can be no denial of such antecedent nonexistence (in relation to experience).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि अपने बचाव के लिए यह मानों कि - उपलब्धि के बिना किसी वस्तु की प्रतीति नहीं होती, इसलिए अनुभूति प्रागभाव आदि सभी में रहती है ऐसा नियम है; तो क्या तुमने कहीं ऐसा देखा है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -870,16 +958,6 @@ Or do you mean that there is an absolute rule that the antecedent non-existence 
 
 ग्राह्य-विशेष-पक्षं दूषयितुं शङ्कते अथ मन्यस इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But if you say that the antecedent non-existence and other non-existences (in relation to an experience), while they are being made out, are, as a rule, found to exist simultaneously with that (experience), it is asked in return "Did you perceive this state of things in any case?" Then (i.e. if it be possible so to perceive them), surely on account of that very perception, antecedent non-existence and other non-existences are proved to exist (in relation to experience). Thus there can be no denial of such antecedent nonexistence (in relation to experience).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि अपने बचाव के लिए यह मानों कि - उपलब्धि के बिना किसी वस्तु की प्रतीति नहीं होती, इसलिए अनुभूति प्रागभाव आदि सभी में रहती है ऐसा नियम है; तो क्या तुमने कहीं ऐसा देखा है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -890,9 +968,17 @@ But if you say that the antecedent non-existence and other non-existences (in re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Have you then, we ask, ever observed this so as to be able to assert an absolute rule?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो नियम बतला रहे हो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -905,11 +991,6 @@ Have you then, we ask, ever observed this so as to be able to assert an absolute
 ग्राह्य-विशेषस्य समकाल-वर्त्तित्व-नियमोक्तिर्दर्शन-पूर्विकैव स्याद् इत्य् अभिप्रायेणाह किं त्वयेति ।  
 **क्वचित्** - अनुभूतौ ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो नियम बतला रहे हो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -921,9 +1002,17 @@ Have you then, we ask, ever observed this so as to be able to assert an absolute
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if it were observed, that would prove the existence of previous non-existence, not its negation!
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि देखा है, तो बड़ी प्रसन्नता की बात है, तुम्हारे उस दर्शन से ही अनुभूति के प्रागभाव आदि सिद्ध हो जाते हैं, जिन्हें तुम छिपा नहीं सकते। अभाव और उसके साथ उस अनुभूति का भाव, दोनों एक साथ रहते है, ऐसा पागल के अतिरिक्त दूसरा और कौन कह सकता है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -940,11 +1029,6 @@ And if it were observed, that would prove the existence of previous non-existenc
 आदि-शब्दः प्रध्वंस-परः ।  
 समकाल-वर्त्तित्वनियममभ्युपगम्य दूषणम् उक्तम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि देखा है, तो बड़ी प्रसन्नता की बात है, तुम्हारे उस दर्शन से ही अनुभूति के प्रागभाव आदि सिद्ध हो जाते हैं, जिन्हें तुम छिपा नहीं सकते। अभाव और उसके साथ उस अनुभूति का भाव, दोनों एक साथ रहते है, ऐसा पागल के अतिरिक्त दूसरा और कौन कह सकता है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -955,9 +1039,17 @@ And if it were observed, that would prove the existence of previous non-existenc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The fact, however, is that no person in his senses will maintain the contemporaneous existence of consciousness and its own antecedent non-existence.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+However, who is there but is insane that will say that a thing's antecedent non-existence is existent simultaneously with that (thing) itself?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -968,11 +1060,6 @@ The fact, however, is that no person in his senses will maintain the contemporan
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 समकाल-वर्त्तित्वं चानुपपन्नमित्याह तत्-प्राग् अभावञ्चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-However, who is there but is insane that will say that a thing's antecedent non-existence is existent simultaneously with that (thing) itself?
 </details>
 </details>
 
@@ -988,9 +1075,24 @@ However, who is there but is insane that will say that a thing's antecedent non-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of perceptive knowledge originating from sensation, there is indeed this limitation, that it causes the apprehension of such things only as are actually present at the same time. But this limitation does not extend to cognitions of all kinds, nor to all instruments of knowledge; for we observe that remembrance, inference, and the magical perception of Yogis apprehend such things also as are not present at the time of apprehension.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, this is the natural condition of the perception which is born of the senses-that it has the power of apprehending the thing which is existent simultaneously with itself, but such is not also (the condition) of all kinds of knowledge and of all means of true knowledge; because in the case of memory, inference, revelation, yogic (Note 46) perception, and the like, it is observed that there is the apprehension of the thing, the existence of which belongs to a time different (from that of their own existence).
+
+> **Note 46:** This is the perception which peculiarly belongs to the Yogin, who, by withdrawing the mind into itself and concentrating it on its own conceptions, has succeeded in actualising those conceptions in the form of direct perceptions. The realisation that results in Yoga is said to correspond to the conception in the mind of him who practises it. Yadrisi bhāvanā yatra siddhirbhavati tadrisi. There is, however, an opinion which maintains that Yogic perception is a separate means of knowledge, and gives rise to realisations which are not possible otherwise.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन्द्रियजन्य प्रत्यक्ष का ही यह स्वाभाविक नियम है कि, उसमें समकालीन पदार्थ की प्रतीति होती है, सभी ज्ञानों और प्रमाणोंं का ऐसा नियम नहीं है; स्मरण, अनुमान, आगम, योगिप्रत्यक्ष आदि में कालान्तरवर्त्ती वस्तु का साक्षात्कार भी होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1028,18 +1130,6 @@ In the case of perceptive knowledge originating from sensation, there is indeed 
 अन्यथा वर्तमान-विषयालाभाद् अ-समकाल-वर्ति-ग्राहिणा  
 तत् तत्-प्रमाणानां प्रमेयाविनाभावो न सिध्येद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, this is the natural condition of the perception which is born of the senses-that it has the power of apprehending the thing which is existent simultaneously with itself, but such is not also (the condition) of all kinds of knowledge and of all means of true knowledge; because in the case of memory, inference, revelation, yogic (Note 46) perception, and the like, it is observed that there is the apprehension of the thing, the existence of which belongs to a time different (from that of their own existence).
-
-> **Note 46:** This is the perception which peculiarly belongs to the Yogin, who, by withdrawing the mind into itself and concentrating it on its own conceptions, has succeeded in actualising those conceptions in the form of direct perceptions. The realisation that results in Yoga is said to correspond to the conception in the mind of him who practises it. Yadrisi bhāvanā yatra siddhirbhavati tadrisi. There is, however, an opinion which maintains that Yogic perception is a separate means of knowledge, and gives rise to realisations which are not possible otherwise.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन्द्रियजन्य प्रत्यक्ष का ही यह स्वाभाविक नियम है कि, उसमें समकालीन पदार्थ की प्रतीति होती है, सभी ज्ञानों और प्रमाणोंं का ऐसा नियम नहीं है; स्मरण, अनुमान, आगम, योगिप्रत्यक्ष आदि में कालान्तरवर्त्ती वस्तु का साक्षात्कार भी होता है।
-</details>
 </details>
 
 #### मान-मेयाविनाभावे देश-कालौ
@@ -1054,9 +1144,22 @@ Indeed, this is the natural condition of the perception which is born of the sen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On this very point there rests the relation connecting the means of knowledge with their objects, viz. that the former are not without the latter. This does not mean that the instrument of knowledge is connected with its object in that way that it is not without something that is present at the time of cognition; but rather that the instrument of knowledge is opposed to the falsehood of that special form in which the object presents itself as connected with some place and time.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence also, no instrument of knowledge is ever dissociated from what is to be discerned by it. The relation of an instrument of knowledge, to the thing that is to be discerned by it, does not consist in the absence of the dissociation of that (instrument of knowledge) from the thing which exists at the same time with itself; but, on the other hand, (such relation) consists in the negation of the unreality of that particular form of any particular thing which is discerned in association with any particular time, place, and other such (determining) conditions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी से प्रमाण का प्रमेय के साथ अविनाभाव ( नियत संबंध ) सिद्ध होता है। अपनी समकालीन वस्तु के साथ ही प्रमाण का अविनाभाव संबंध होता हो ऐसा कोई नियम नहीं है, अपितु जिस किसी भी देश काल आदि से संबंधी जो भी पदार्थ प्रतिभासित होता है, उसकी उसी प्रकार के मिथ्यात्व की निवृत्ति करना प्रमाण का कार्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1083,16 +1186,6 @@ On this very point there rests the relation connecting the means of knowledge wi
 
 कथं तत्राविनाभावः-प्रकारः इत्य् अत्राह न हीत्यादि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence also, no instrument of knowledge is ever dissociated from what is to be discerned by it. The relation of an instrument of knowledge, to the thing that is to be discerned by it, does not consist in the absence of the dissociation of that (instrument of knowledge) from the thing which exists at the same time with itself; but, on the other hand, (such relation) consists in the negation of the unreality of that particular form of any particular thing which is discerned in association with any particular time, place, and other such (determining) conditions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी से प्रमाण का प्रमेय के साथ अविनाभाव ( नियत संबंध ) सिद्ध होता है। अपनी समकालीन वस्तु के साथ ही प्रमाण का अविनाभाव संबंध होता हो ऐसा कोई नियम नहीं है, अपितु जिस किसी भी देश काल आदि से संबंधी जो भी पदार्थ प्रतिभासित होता है, उसकी उसी प्रकार के मिथ्यात्व की निवृत्ति करना प्रमाण का कार्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1105,9 +1198,22 @@ Hence also, no instrument of knowledge is ever dissociated from what is to be di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This disposes also of the contention that remembrance has no external object; for it is observed that remembrance is related to such things also as have perished.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus the position that memory does not deal with external objects, because even when the external object (to which it refers) has disappeared, memory is seen to continue,-this is also set at naught.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे बौद्धों का यह मत भी निरस्त हो जाता है कि - " स्मृति वाह्य पदार्थ विषयक नहीं होती" नष्ट पदार्थ की भी स्मृति हुआ करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1120,16 +1226,6 @@ This disposes also of the contention that remembrance has no external object; fo
 अनेनैव प्रमाण-प्रमेयाविनाभाव-रूप-विषय-विषयिभाव-रूप-शिक्षणेन  
 बौद्धैक-देशिभिर् उक्तं स्मृतेर् निर्विषयत्वं निरस्यत इत्यश्याभ्युपेतव्यम्  
 इदम् इत्य् अभिप्रायेणाह अत इदम् अपीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus the position that memory does not deal with external objects, because even when the external object (to which it refers) has disappeared, memory is seen to continue,-this is also set at naught.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे बौद्धों का यह मत भी निरस्त हो जाता है कि - " स्मृति वाह्य पदार्थ विषयक नहीं होती" नष्ट पदार्थ की भी स्मृति हुआ करती है।
 </details>
 </details>
 
@@ -1144,9 +1240,17 @@ Thus the position that memory does not deal with external objects, because even 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Possibly you will now argue as follows. The antecedent non-existence of consciousness cannot be ascertained by perception, for it is not something present at the time of perception.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said :-The antecedent non-existence of consciousness is not at all made out by perception, because such (non-existence) does not exist.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1160,11 +1264,6 @@ Possibly you will now argue as follows. The antecedent non-existence of consciou
 अथ तद् ग्राहिणाऽनुभवेन प्रत्यक्षाद्य् अन्यतमेन भवितव्यम् इति,  
 तद् असम्भवेन प्रमाणाभावात् प्राग् अभावाभावं (व इति)शङ्कते अथोच्येतेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said :-The antecedent non-existence of consciousness is not at all made out by perception, because such (non-existence) does not exist.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1174,9 +1273,17 @@ It may, however, be said :-The antecedent non-existence of consciousness is not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It further cannot be ascertained by the other means of knowledge, since there is no characteristic mark (linga) on which an inference could be based:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor is such (non-existence) made out by the other means of proof, because (in relation to it) the basis of logical inference and the other limbs of syllogistic reasoning are absent.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1190,11 +1297,6 @@ It further cannot be ascertained by the other means of knowledge, since there is
 
 तद् विवृणोति न हीत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor is such (non-existence) made out by the other means of proof, because (in relation to it) the basis of logical inference and the other limbs of syllogistic reasoning are absent.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1204,17 +1306,14 @@ Nor is such (non-existence) made out by the other means of proof, because (in re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for we do not observe any characteristic mark invariably accompanied by the antecedent non-existence of consciousness.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न हि संवित्प्रागभावव्याप्तमिह लिङ्गमुपलभ्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed,there is to be found here no such basis of inference as is invariably associated with the antecedent non-existence of consciousness.
 </details>
@@ -1225,6 +1324,12 @@ Indeed,there is to be found here no such basis of inference as is invariably ass
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न हि संवित्प्रागभावव्याप्तमिह लिङ्गमुपलभ्यते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > न चाऽगमस् तावत् तद्-विषयो दृष्ट-चरः।
@@ -1232,19 +1337,22 @@ Indeed,there is to be found here no such basis of inference as is invariably ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor do we meet with any scriptural text referring to this antecedent non-existence.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Revelation also is not at all seen to deal with it (i.e. with such antecedent non-existence).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न चाऽगमस्तावत्तद्विषयो दृष्टचरः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Revelation also is not at all seen to deal with it (i.e. with such antecedent non-existence).
 </details>
 </details>
 
@@ -1258,9 +1366,22 @@ Revelation also is not at all seen to deal with it (i.e. with such antecedent no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence, in the absence of any valid instrument of knowledge, the antecedent non-existence of consciousness cannot be established at all.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, the antecedent non-existence (of consciousness) cannot be proved, because there is really no means of proving it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए संवित् का प्रागभाव, प्रमाणोंं के अभाव से सिद्ध नहीं होता [उत्तर] यदि ऐसा ही है कि आप अनुभूति की स्वतः सिद्धता को छोड़कर प्रमाणोंं के अभाव पर ही अड़ गये हैं तो प्रमाणोंं की अनुपलब्धि ही ऐसा प्रमाण है, जिससे अभाव का समर्थन हो जाता है, अतः आपका चुप रहना ही हितकर है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1273,16 +1394,6 @@ Hence, in the absence of any valid instrument of knowledge, the antecedent non-e
 निगमयति अत इति ।  
 उपमानस्य प्रतिपन्नवस्तु सादृश्य-संज्ञा-संज्ञिसम्बन्धयोर् अन्यतर-मात्र-गोचरत्वेन  
 अप्रतिपन्न-पदार्थ-प्रतिपादना-सामर्थ्याद् अनुपन्यासः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, the antecedent non-existence (of consciousness) cannot be proved, because there is really no means of proving it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए संवित् का प्रागभाव, प्रमाणोंं के अभाव से सिद्ध नहीं होता [उत्तर] यदि ऐसा ही है कि आप अनुभूति की स्वतः सिद्धता को छोड़कर प्रमाणोंं के अभाव पर ही अड़ गये हैं तो प्रमाणोंं की अनुपलब्धि ही ऐसा प्रमाण है, जिससे अभाव का समर्थन हो जाता है, अतः आपका चुप रहना ही हितकर है।
 </details>
 </details>
 
@@ -1297,9 +1408,17 @@ Hence, the antecedent non-existence (of consciousness) cannot be proved, because
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, we reply, you thus, altogether setting aside the force of self-provedness (on which you had relied hitherto), take your stand on the absence of valid means of knowledge, we again must request you to give in; for there is a valid means of knowledge whereby to prove the antecedent non-existence of consciousness, viz. valid non-perception (anupalabdhi).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this, it is replied thus :-If, abandoning the peculiar support of the self-evident nature (of consciousness), you rely upon the absence of the means to prove that (nonexistence), then it would be well for you to stop the discussion, bearing in mind that that (same non-existence) is established by the negative proof of non-cognition relating to a necessarily associated thing.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1340,11 +1459,6 @@ If, we reply, you thus, altogether setting aside the force of self-provedness (o
 
 उत्तरत्र नित्यञ्चेद् इति ग्रन्थे ह्ययमर्थोऽप्यभिप्रेतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this, it is replied thus :-If, abandoning the peculiar support of the self-evident nature (of consciousness), you rely upon the absence of the means to prove that (nonexistence), then it would be well for you to stop the discussion, bearing in mind that that (same non-existence) is established by the negative proof of non-cognition relating to a necessarily associated thing.
-</details>
 </details>
 
 #### प्रत्यक्ष-ज्ञानं न कालान्तर-बोधकम्
@@ -1358,9 +1472,22 @@ To this, it is replied thus :-If, abandoning the peculiar support of the self-ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, we observe that perceptional knowledge proves its object, be it a jar or something else, to exist only as long as it exists itself, not at all times; we do not, through it, apprehend the antecedent or subsequent existence of the jar.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, perceptual knowledge, which during the time that it exists, proves (the existence of) its objects, such as jars &c., is not seen to give rise to the knowledge of their existence at all times. Therefore, the existence of jars and such other objects during periods antecedent and subsequent (to their perception), is not made out (by means of perception).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देखा जाता है, किप्रत्यक्ष ज्ञान के विषय घट आदि जब तक रहते है तभी तक उनका अस्तित्व रहता है, प्रत्यक्ष ज्ञान ही उस अस्तित्व का ज्ञापक होता है, फिर भी वह, उनकी सत्ता को सर्वकालीन नहीं बतलाता, इसी से घट आदि की अतीत और आगत सत्ता की प्रतीति नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1381,16 +1508,6 @@ Moreover, we observe that perceptional knowledge proves its object, be it a jar 
 
 सर्वदा घट-सत्ता-काले सर्वस्मिन्(घटो?)न प्रतीयत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, perceptual knowledge, which during the time that it exists, proves (the existence of) its objects, such as jars &c., is not seen to give rise to the knowledge of their existence at all times. Therefore, the existence of jars and such other objects during periods antecedent and subsequent (to their perception), is not made out (by means of perception).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देखा जाता है, किप्रत्यक्ष ज्ञान के विषय घट आदि जब तक रहते है तभी तक उनका अस्तित्व रहता है, प्रत्यक्ष ज्ञान ही उस अस्तित्व का ज्ञापक होता है, फिर भी वह, उनकी सत्ता को सर्वकालीन नहीं बतलाता, इसी से घट आदि की अतीत और आगत सत्ता की प्रतीति नहीं होती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1401,9 +1518,17 @@ Moreover, perceptual knowledge, which during the time that it exists, proves (th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now this absence of apprehension is due to the fact that consciousness itself is limited in time.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Such non-cognition is seen to be due to perceptual consciousness being conditioned by time.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1422,11 +1547,6 @@ Now this absence of apprehension is due to the fact that consciousness itself is
 तद् अप्रकाशकत्वं तदानीं स्वाभावाद् एवेत्यर्थः ।  
 एवं विषय-व्यवहारानुगुण्य-कादाचित्कत्वान्यथानुपपत्त्या ज्ञानानित्यत्वम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Such non-cognition is seen to be due to perceptual consciousness being conditioned by time.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1439,9 +1559,22 @@ Such non-cognition is seen to be due to perceptual consciousness being condition
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If that consciousness which has a jar for its object were itself apprehended as non-limited in time, the object also – the jar – would be apprehended under the same form, i.e. it would be eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If perceptual consciousness, which has jars, &c., for its objects, is itself made out to be unconditioned by time, then, the objects of (that) consciousness, such as jars, &c., would also appear to be unconditioned by time, and so would be eternal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सवेदन ( अनुभव ) की कालपरिच्छिन्नता से ही उस प्रतीति का भान होता है [ अर्थात् संवेदन कालान्तर में बदलता रहता है इसी से पदार्थों की अप्रतीति होती है अर्थात् घट बनने के पूर्व का अनुभव और घटध्वंस के बाद का अनुभव, घटस्थिति के अनुभव से भिन्न होता है, जिससे अभाव की प्रतीति होती है, अतः मनुष्य की प्रतीति घटनाओं के आधार पर समय-समय पर बदलती रहती है ] घट आदि निषयक संवेदन यदि स्वयं ही, काल से अनवच्छिन्न हों, तो संवेदन के विषय घट आदि भी काल से अनवच्छिन्न प्रतीत हों, इस प्रकार नित्य हो जाएं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1456,16 +1589,6 @@ If that consciousness which has a jar for its object were itself apprehended as 
 विषय-समकाल-वर्त्तिनः प्रत्यक्ष-संवेदनस्य नित्यत्वे  
 घटादिर् अपि नित्यः स्यात्; अतो घटाद्य् अनित्यत्वा ऽन्यथानुपपत्त्या ज्ञानानित्यत्वमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If perceptual consciousness, which has jars, &c., for its objects, is itself made out to be unconditioned by time, then, the objects of (that) consciousness, such as jars, &c., would also appear to be unconditioned by time, and so would be eternal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सवेदन ( अनुभव ) की कालपरिच्छिन्नता से ही उस प्रतीति का भान होता है [ अर्थात् संवेदन कालान्तर में बदलता रहता है इसी से पदार्थों की अप्रतीति होती है अर्थात् घट बनने के पूर्व का अनुभव और घटध्वंस के बाद का अनुभव, घटस्थिति के अनुभव से भिन्न होता है, जिससे अभाव की प्रतीति होती है, अतः मनुष्य की प्रतीति घटनाओं के आधार पर समय-समय पर बदलती रहती है ] घट आदि निषयक संवेदन यदि स्वयं ही, काल से अनवच्छिन्न हों, तो संवेदन के विषय घट आदि भी काल से अनवच्छिन्न प्रतीत हों, इस प्रकार नित्य हो जाएं।
-</details>
 </details>
 
 #### नित्यता-प्रतीत्य्-अभावः
@@ -1478,9 +1601,22 @@ If perceptual consciousness, which has jars, &c., for its objects, is itself mad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if self-established consciousness were eternal, it would be immediately cognised as eternal;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If (this) consciousness which is self-evident be eternal, it should of itself appear to be so eternal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वतः सिद्ध संवेदन यदि नित्य होता तो, उसकी प्रतीति भी नित्य होती, पर वैसा होता नहीं [ इससे सिद्ध होता है कि संवित् नित्य वस्तु नहीं है ]
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1507,16 +1643,6 @@ And if self-established consciousness were eternal, it would be immediately cogn
 
 एवम्- प्रत्यक्ष-ज्ञान-नित्यत्वे विषय-नित्यत्व-प्रसक्तौ सत्यामित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If (this) consciousness which is self-evident be eternal, it should of itself appear to be so eternal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वतः सिद्ध संवेदन यदि नित्य होता तो, उसकी प्रतीति भी नित्य होती, पर वैसा होता नहीं [ इससे सिद्ध होता है कि संवित् नित्य वस्तु नहीं है ]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1526,19 +1652,22 @@ If (this) consciousness which is self-evident be eternal, it should of itself ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but this is not the case.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it is not so made out.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च तथा प्रतीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it is not so made out.
 </details>
 </details>
 
@@ -1553,9 +1682,22 @@ But it is not so made out.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogously, if inferential consciousness and other forms of consciousness were apprehended as non-limited in time, they would all of them reveal their objects also as non-limited, and these objects would thus be eternal; for the objects are conform in nature to their respective forms of consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, if the inferential and the other cognising states of consciousness are made out to be unconditioned by time, then they would make their objects also appear unconditioned by time; and so all such objects would become eternal; for every object has a nature which corresponds to the state of consciousness (that represents it). Again, there is no objectless consciousness, in as much as such a thing is unknown.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार अनुमान आदि जन्य संविद् भी यदि काल से अनवच्छिन्न प्रतीत होती तो अपने विषयों को भी काल से अनवच्छिन्न ही प्रकाशित करती, जिससे वे सारे ही विषय काल से अनवच्छिन्न ( अवाध्य ) नित्य होते, क्योंकि विषयों का स्वरूप संविद के अनुरूप ही होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1594,25 +1736,18 @@ Analogously, if inferential consciousness and other forms of consciousness were 
 एवं पूर्वोक्त-विकल्पे सविषयानुभवस्य नित्यत्वं  
 निराकृतम् ; अथ निविर्षयानुभवस्य नित्यत्व-पक्षं निराकरोति न चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, if the inferential and the other cognising states of consciousness are made out to be unconditioned by time, then they would make their objects also appear unconditioned by time; and so all such objects would become eternal; for every object has a nature which corresponds to the state of consciousness (that represents it). Again, there is no objectless consciousness, in as much as such a thing is unknown.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार अनुमान आदि जन्य संविद् भी यदि काल से अनवच्छिन्न प्रतीत होती तो अपने विषयों को भी काल से अनवच्छिन्न ही प्रकाशित करती, जिससे वे सारे ही विषय काल से अनवच्छिन्न ( अवाध्य ) नित्य होते, क्योंकि विषयों का स्वरूप संविद के अनुरूप ही होता है।
-</details>
 </details>
 
 ### सविषयता
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is no consciousness without object.
+</details>
 </details>
 </details>
 
@@ -1624,9 +1759,17 @@ There is no consciousness without object.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any consciousness devoid of objects; for nothing of this kind is ever known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कोई भी संवित् निर्विषयक नहीं होती; ऐसा प्रमाण भी नहीं मिलता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1637,11 +1780,6 @@ Nor is there any consciousness devoid of objects; for nothing of this kind is ev
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कुत इत्यत्राह अनुपलब्धेर् इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कोई भी संवित् निर्विषयक नहीं होती; ऐसा प्रमाण भी नहीं मिलता।
 </details>
 </details>
 
@@ -1657,9 +1795,22 @@ Nor is there any consciousness devoid of objects; for nothing of this kind is ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the self-luminousness of consciousness has, by our opponent himself, been proved on the ground that its essential nature consists in illumining (revealing) objects; the self-luminousness of consciousness not admitting of proof apart from its essential nature which consists in the lighting up of objects. And as moreover, according to our opponent, consciousness cannot be the object of another consciousness, it would follow that (having neither an object nor itself being an object) it is something altogether unreal, imaginary.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed,the self-luminous nature of consciousness has been demonstrated solely by means of the fact that perception brings external objects to the light of consciousness. If consciousness have not the power of bringing external objects to light, there would result to it the absence of self-luminousness; in consequence of this (absence of self-luminousness), and also in consequence of the fact that experience is incapable of being experienced by any other experience, consciousness itself would become a mere nothing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विषय प्रकाशन से ही उपलब्धि होती है तथा संविद् की स्वयंप्रकाशिता सिद्ध होती है। संविद का विषय प्रकाशनता का स्वभाव यदि समाप्त हो जाय तो उसकी स्वयं प्रकाशता ही असिद्ध हो जाएगी। तथा अनुभूति के लिए एक दूसरी अनुभूति की कल्पना करनी पड़ेगी, जिससे संवित् एक तुच्छ वस्तु हो जाएगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1692,16 +1843,6 @@ Moreover, the self-luminousness of consciousness has, by our opponent himself, b
 न तुच्छता-प्रसक्तिर् इत्य् अत्राह न चेति ।  
 केवल-शब्देन निराश्रयत्वमुच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed,the self-luminous nature of consciousness has been demonstrated solely by means of the fact that perception brings external objects to the light of consciousness. If consciousness have not the power of bringing external objects to light, there would result to it the absence of self-luminousness; in consequence of this (absence of self-luminousness), and also in consequence of the fact that experience is incapable of being experienced by any other experience, consciousness itself would become a mere nothing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विषय प्रकाशन से ही उपलब्धि होती है तथा संविद् की स्वयंप्रकाशिता सिद्ध होती है। संविद का विषय प्रकाशनता का स्वभाव यदि समाप्त हो जाय तो उसकी स्वयं प्रकाशता ही असिद्ध हो जाएगी। तथा अनुभूति के लिए एक दूसरी अनुभूति की कल्पना करनी पड़ेगी, जिससे संवित् एक तुच्छ वस्तु हो जाएगी।
-</details>
 </details>
 
 #### स्वापादिषु
@@ -1715,9 +1856,17 @@ Indeed,the self-luminous nature of consciousness has been demonstrated solely by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor are you justified in maintaining that in deep sleep, swoon, senselessness and similar states, pure consciousness, devoid of any object, manifests itself. This view is negatived by 'valid non-perception'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निद्रा, मद, मूर्च्छा आदि में सब विषयों की शून्यता रहती है, एक मात्र संवित ही परिस्फुरित रहती है, ऐसा नहीं कह सकते, यह कथन तो योगानुपलब्धि से ही कट जाता है। उन दशाओं में यदि अनुभूति, होती तो, निद्राभंग होने पर उसका स्मरण रहता, पर ऐसा नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1732,11 +1881,6 @@ Nor are you justified in maintaining that in deep sleep, swoon, senselessness an
 तदेवोपपादयति तास्वपीति ।  
 विपर्यये पर्यवसानं दर्शयति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निद्रा, मद, मूर्च्छा आदि में सब विषयों की शून्यता रहती है, एक मात्र संवित ही परिस्फुरित रहती है, ऐसा नहीं कह सकते, यह कथन तो योगानुपलब्धि से ही कट जाता है। उन दशाओं में यदि अनुभूति, होती तो, निद्राभंग होने पर उसका स्मरण रहता, पर ऐसा नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1748,9 +1892,12 @@ Nor are you justified in maintaining that in deep sleep, swoon, senselessness an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If consciousness were present in those states also, there would be remembrance of it at the time of waking from sleep or recovery from swoon; but as a matter of fact there is no such remembrance.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1776,9 +1923,17 @@ If consciousness were present in those states also, there would be remembrance o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But it is not an absolute rule that something of which we were conscious must be remembered;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( शका ) अनुभूत पदार्थों का स्मरण सदा रहे ही ऐसा तो कोई नियम है नहीं, और जिस वस्तु की स्मृति ही नहीं रहेगी, तो अनुभव हुआ ही नहीं, ऐसा निर्णय कैसे किया जा सकता है !
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1799,11 +1954,6 @@ But it is not an absolute rule that something of which we were conscious must be
 
 अस्मरण-नियम इत्य् उक्तेः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-( शका ) अनुभूत पदार्थों का स्मरण सदा रहे ही ऐसा तो कोई नियम है नहीं, और जिस वस्तु की स्मृति ही नहीं रहेगी, तो अनुभव हुआ ही नहीं, ऐसा निर्णय कैसे किया जा सकता है !
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1813,19 +1963,22 @@ But it is not an absolute rule that something of which we were conscious must be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 how then can the absence of remembrance prove the absence of previous consciousness?
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतस्स्मरणाभावः कथमनुभवाभावं साधयेत्?
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 ( उत्तर ) निद्रा आदि अवस्थाओं में देह आदि से असबद्ध होने के कारण सारे संस्कार तिरोहित हो जाते हैं, उससे भी विस्मृति होती है इससे भी अनुभव का अभाव सिद्ध होता है। केवल स्मरणाभाव के नियम से ही अनुभव का अभाव ज्ञात होता हो, ऐसी बात नहीं है अपितु "मुझे इतनी देर कुछ भी ज्ञात नहीं रहा" ऐसे सोकर उठे हुए व्यक्ति के कथन से भी अनुभव का अभाव सिद्ध होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतस्स्मरणाभावः कथमनुभवाभावं साधयेत्?
 </details>
 </details>
 
@@ -1838,9 +1991,17 @@ how then can the absence of remembrance prove the absence of previous consciousn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Unless, we reply, there be some cause of overpowering strength which quite obliterates all impressions – as e.g. the dissolution of the body – the absence of remembrance does necessarily prove the absence of previous consciousness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह भी नहीं कह सकते कि - निद्रा आदि अवस्थाओं में अनुभव तो होता है, पर विषय निर्धारण के अभाव और अहंकार के विगम ( प्रतीति न होने ) से विस्मृति हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1866,11 +2027,6 @@ Unless, we reply, there be some cause of overpowering strength which quite oblit
 
 अतस् तद् अभावो ऽनुभवाभाव-साधक एवेत्यर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह भी नहीं कह सकते कि - निद्रा आदि अवस्थाओं में अनुभव तो होता है, पर विषय निर्धारण के अभाव और अहंकार के विगम ( प्रतीति न होने ) से विस्मृति हो जाती है।
-</details>
 </details>
 
 ##### अनुभवाभाव-ज्ञानम्
@@ -1886,9 +2042,12 @@ Unless, we reply, there be some cause of overpowering strength which quite oblit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, moreover, in the present case the absence of consciousness does not only follow from absence of remembrance; it is also proved by the thought presenting itself to the person risen from sleep, 'For so long a time I was not conscious of anything.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1922,9 +2081,24 @@ And, moreover, in the present case the absence of consciousness does not only fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor may it be said that even if there was consciousness, absence of remembrance would necessarily follow from the absence (during deep sleep) of the distinction of objects, and from the extinction of the consciousness of the 'I'; for the non-consciousness of some one thing, and the absence of some one thing cannot be the cause of the non-remembrance of some other thing, of which there had been consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, it should not be stated that during sleep, (Note 47) conditions of intoxication, swoons, &c., totally objectless, absolute consciousness alone shines forth; because such a statement would be invalidated by the negative proof of non-cognition relating to a necessarily associated thing. If during these states also, experience is experienced, then, at the time of waking, there will have to be its recollection. But there is no such thing. It may, however, be said that it is not commonly seen that an object which has been experienced, is, as a rule, remembered; and therefore, how can the absence of recollection prove the non-existence of the (corresponding) experience? It is stated (in reply to this) that, provided there are no such powerful causes as the dissolution of the body, &c., which remove all innate mental impressions, then uniform non-remembrance establishes only the non-existence of experience. Surely, the nonexistence of experience is not proved solely through the uniform absence of any remembrance thereof; because it is possible for one who has just risen from sleep to realise by means of introspective observation alone that all the while he did not know anything. Moreover, it is not possible to say that, even when experience exists, the uniform non-remembrance thereof is due either to want of association with objects or to the destruction of the principle of egoity; because, the non-experience of some one thing (such as a jar) and the non-existence of another thing (such as a cloth) do not constitute the causes of the non-remembrance of some other experienced object (such as a wall).
+
+> **Note 47:** Vide supra pp. 52 & 53.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य वस्तु की अनुभूति का अभाव और अन्य वस्तु का विनाश कभी अन्य अनुभूत पदार्थ के विस्मरण का हेतु नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1947,18 +2121,6 @@ Nor may it be said that even if there was consciousness, absence of remembrance 
 
 अतस् तद् अभावान्न स्मरणाभाव इति एतद् दूषणम् अहम् अर्थाभावमभ्युपगम्योक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, it should not be stated that during sleep, (Note 47) conditions of intoxication, swoons, &c., totally objectless, absolute consciousness alone shines forth; because such a statement would be invalidated by the negative proof of non-cognition relating to a necessarily associated thing. If during these states also, experience is experienced, then, at the time of waking, there will have to be its recollection. But there is no such thing. It may, however, be said that it is not commonly seen that an object which has been experienced, is, as a rule, remembered; and therefore, how can the absence of recollection prove the non-existence of the (corresponding) experience? It is stated (in reply to this) that, provided there are no such powerful causes as the dissolution of the body, &c., which remove all innate mental impressions, then uniform non-remembrance establishes only the non-existence of experience. Surely, the nonexistence of experience is not proved solely through the uniform absence of any remembrance thereof; because it is possible for one who has just risen from sleep to realise by means of introspective observation alone that all the while he did not know anything. Moreover, it is not possible to say that, even when experience exists, the uniform non-remembrance thereof is due either to want of association with objects or to the destruction of the principle of egoity; because, the non-experience of some one thing (such as a jar) and the non-existence of another thing (such as a cloth) do not constitute the causes of the non-remembrance of some other experienced object (such as a wall).
-
-> **Note 47:** Vide supra pp. 52 & 53.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य वस्तु की अनुभूति का अभाव और अन्य वस्तु का विनाश कभी अन्य अनुभूत पदार्थ के विस्मरण का हेतु नहीं हो सकता।
-</details>
 </details>
 
 ##### सविशेषानुभवः
@@ -1971,9 +2133,22 @@ Further, it should not be stated that during sleep, (Note 47) conditions of into
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that in the states in question the consciousness of the 'I' does persist, will moreover be shown further on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It will be explained presently that, in those states also (namely, sleep, intoxication, swoon, &c), the idea of the ego continues to persist.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निद्रा आदि दशाओं में भी अहंकार रहता है, ऐसा आगे बतलावेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1988,16 +2163,6 @@ And that in the states in question the consciousness of the 'I' does persist, wi
 
 ततो हेतुर् असिद्धश् चेत्यर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It will be explained presently that, in those states also (namely, sleep, intoxication, swoon, &c), the idea of the ego continues to persist.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निद्रा आदि दशाओं में भी अहंकार रहता है, ऐसा आगे बतलावेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2008,9 +2173,22 @@ It will be explained presently that, in those states also (namely, sleep, intoxi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, our opponent urges, have you not said yourself that even in deep sleep and similar states there is consciousness marked by difference?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has, indeed, been stated already that, during sleep and other similar states, it is possible to have such experience as is definite and relates to particular objects.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि - पहले तो कहा था कि निद्रा आदि दशाओं में सविशेष अनुभव रहता है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2023,16 +2201,6 @@ But, our opponent urges, have you not said yourself that even in deep sleep and 
 पूर्वं सविशेषो ऽनुभवः स्वापादि-दशा-स्वस्तीत्युक्तम् इति तद् आलम्ब्य  
 व्याघाताभिप्रायेण चोदयति नन्व् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has, indeed, been stated already that, during sleep and other similar states, it is possible to have such experience as is definite and relates to particular objects.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि - पहले तो कहा था कि निद्रा आदि दशाओं में सविशेष अनुभव रहता है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2042,9 +2210,22 @@ It has, indeed, been stated already that, during sleep and other similar states,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 True, we have said so. But that consciousness is consciousness of the Self,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been so stated is really true. Indeed, that (experience) is self-experience. And it will be established further on that that (self-experience) is definite and relates to particular objects. But, here, only such consciousness as is altogether objectless, and is without a basis, is denied. If mere consciousness alone is said to be selfexperience, (we say) it is not so, because it will be explained hereafter that it (viz. consciousness) is dependent upon (some thing else as) its basis.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( उत्तर ) ठीक है, कहा था, वह तो आत्मानुभव का प्रसंग था।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2063,16 +2244,6 @@ True, we have said so. But that consciousness is consciousness of the Self,
 
 प्रत्यक्त्वानुकूळत्व-विशिष्ट इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been so stated is really true. Indeed, that (experience) is self-experience. And it will be established further on that that (self-experience) is definite and relates to particular objects. But, here, only such consciousness as is altogether objectless, and is without a basis, is denied. If mere consciousness alone is said to be selfexperience, (we say) it is not so, because it will be explained hereafter that it (viz. consciousness) is dependent upon (some thing else as) its basis.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-( उत्तर ) ठीक है, कहा था, वह तो आत्मानुभव का प्रसंग था।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2082,19 +2253,22 @@ What has been so stated is really true. Indeed, that (experience) is self-experi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that this is affected by difference will be proved further on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स च सविशेष एवेति स्थापयिष्यते।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 उसमें तो सविशेष अनुभव होता ही है इस बात को तो आगे भी कहूँगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स च सविशेष एवेति स्थापयिष्यते।
 </details>
 </details>
 
@@ -2105,9 +2279,17 @@ and that this is affected by difference will be proved further on.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 At present we are only interested in denying the existence of your pure consciousness, devoid of all objects and without a substrate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ तो समस्त विषयों से रहित निराश्रित संवित् के निषेध का प्रसंग है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2128,11 +2310,6 @@ At present we are only interested in denying the existence of your pure consciou
 परिहरति सा चेति ।  
 सा च धर्म-भूता संवित् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ तो समस्त विषयों से रहित निराश्रित संवित् के निषेध का प्रसंग है।
-</details>
 </details>
 
 ##### साश्रयता
@@ -2144,9 +2321,17 @@ At present we are only interested in denying the existence of your pure consciou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we admit that your pure consciousness could constitute what we call the consciousness of the Self; for we shall prove that the latter has a substrate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल संवित् ही आत्मानुभव है, ऐसा नहीं है; आत्मानुभवरूप संवित् तो साश्रया है, इसका आगे उपपादन करूँगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2177,11 +2362,6 @@ Nor can we admit that your pure consciousness could constitute what we call the 
 स्वापादौ तु तस्य सर्व-विषय-सम्बन्धार्हता प्रतिबद्धा, वह्नेर् दाहकत्व-शक्तिवत् ।  
 अतो न तदा स्फुरणम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल संवित् ही आत्मानुभव है, ऐसा नहीं है; आत्मानुभवरूप संवित् तो साश्रया है, इसका आगे उपपादन करूँगा।
-</details>
 </details>
 
 ### निगमनम्
@@ -2195,9 +2375,22 @@ Nor can we admit that your pure consciousness could constitute what we call the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus cannot be maintained that the antecedent non-existence of consciousness does not admit of being proved, because consciousness itself does not prove it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence it cannot be said that, because experience, while it exists, does not establish its antecedent non-existence, (such) antecedent non-existence is disproved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति स्वयं स्थित रहते हुए अपने प्रागभाव को सिद्ध नहीं कर सकती अतः अनुभूति का प्रागभाव सिद्ध नहीं होता ऐसा नहीं कह सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2217,16 +2410,6 @@ It thus cannot be maintained that the antecedent non-existence of consciousness 
 न किञ्चिद् अहम् अज्ञासिषम् इति सुषुप्त्य् अवस्था-परामर्शेन  
 ज्ञान-सामान्याभाव-गोचरेण तद् अन्तर्गत-स्वाभावो ऽपि स्वेनैव विषयी-कृत इति स्वतः पक्षे प्राग् अभाव-सिद्धि-रुक्ता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence it cannot be said that, because experience, while it exists, does not establish its antecedent non-existence, (such) antecedent non-existence is disproved.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति स्वयं स्थित रहते हुए अपने प्रागभाव को सिद्ध नहीं कर सकती अतः अनुभूति का प्रागभाव सिद्ध नहीं होता ऐसा नहीं कह सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2237,9 +2420,22 @@ Hence it cannot be said that, because experience, while it exists, does not esta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as we have shown that consciousness itself may be an object of consciousness, we have thereby disproved the alleged impossibility of antecedent non-existence being proved by other means.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In explaining the possibility of experience being experienced, its incapability to be proved otherwise (than by itself) has also been negatived.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति की अनुभाव्यता के उपपादन से भी तथा अन्य युक्तियों से भी अनुभूति की नित्यता की सिद्धि की बात निरस्त हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2251,16 +2447,6 @@ And as we have shown that consciousness itself may be an object of consciousness
 
 परतःपक्षेपि सिध्द्य् अतीत्याह अनुभूतेर् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In explaining the possibility of experience being experienced, its incapability to be proved otherwise (than by itself) has also been negatived.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति की अनुभाव्यता के उपपादन से भी तथा अन्य युक्तियों से भी अनुभूति की नित्यता की सिद्धि की बात निरस्त हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2271,9 +2457,17 @@ In explaining the possibility of experience being experienced, its incapability 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Herewith falls the assertion that the non-origination of consciousness can be proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रागभाव आदि की असिद्धि से संवित् की अनुत्पत्ति का समर्थन नहीं किया जा सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2285,20 +2479,18 @@ Herewith falls the assertion that the non-origination of consciousness can be pr
 
 अथ प्राग् अभावाभाव-हेतुकाननुत्पत्ति-दूषणमुपसंहरति तस्माद् इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रागभाव आदि की असिद्धि से संवित् की अनुत्पत्ति का समर्थन नहीं किया जा सकता।
-</details>
 </details>
 
 ## विकारिता
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness is capable of change.
+</details>
 </details>
 </details>
 
@@ -2312,9 +2504,24 @@ Consciousness is capable of change.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against the assertion that the alleged non-origination of consciousness at the same time proves that consciousness is not capable of any other changes [[P36]], we remark that the general proposition on which this conclusion rests is too wide: it would extend to antecedent non-existence itself,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the non-origination of consciousness merely on the ground that there is no proof of antecedent non-existence and other nonexistences in relation to it-that is not supported by logic. What has been stated (Note 48) already to the effect that, on account of there being no origination of consciousness, other modifications are also negatived in relation to it, that also is unreasonable; because such reasoning is too wide and inconclusive, holding good in the case of antecedent nonexistence also.
+
+> **Note 48:** Vide supra p. 30.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि संविद् की अनुत्पत्ति की स्वीकृति से, संविद् में संभावित अन्यान्य विकारों का भय समाप्त हो जाता है, फिर भी अनुत्पत्ति की बात सिद्ध नहीं हो पाती, क्योंकि संविद् का प्रागभाव सिद्ध हो चुका है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2331,18 +2538,6 @@ Against the assertion that the alleged non-origination of consciousness at the s
 
 तद् विवृणोति तस्य हीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the non-origination of consciousness merely on the ground that there is no proof of antecedent non-existence and other nonexistences in relation to it-that is not supported by logic. What has been stated (Note 48) already to the effect that, on account of there being no origination of consciousness, other modifications are also negatived in relation to it, that also is unreasonable; because such reasoning is too wide and inconclusive, holding good in the case of antecedent nonexistence also.
-
-> **Note 48:** Vide supra p. 30.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि संविद् की अनुत्पत्ति की स्वीकृति से, संविद् में संभावित अन्यान्य विकारों का भय समाप्त हो जाता है, फिर भी अनुत्पत्ति की बात सिद्ध नहीं हो पाती, क्योंकि संविद् का प्रागभाव सिद्ध हो चुका है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2352,17 +2547,14 @@ Therefore, the non-origination of consciousness merely on the ground that there 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for, of this (antecedent non-existence), it is seen that it comes to an end, although it has no origination.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्य हि जन्माभावेऽपि विनाशो दृश्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In fact, although it has no origination, it is seen to be capable of destruction.
 </details>
@@ -2370,6 +2562,12 @@ In fact, although it has no origination, it is seen to be capable of destruction
 <details><summary>ललित-कृष्णः</summary>
 
 इसके जन्म के अभाव को मान लेने पर भी प्रत्यक्ष ज्ञात होने वाला इसका जो विनाश है, उसको अस्वीकार नहीं कर सकते।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य हि जन्माभावेऽपि विनाशो दृश्यते।
 </details>
 </details>
 
@@ -2382,9 +2580,22 @@ In fact, although it has no origination, it is seen to be capable of destruction
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In qualifying the changes as changes of 'Being,' you manifest great logical acumen indeed!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, (for the purpose of meeting this difficulty), this (proposition) is qualified by saying (that it holds true only) in the case of entities, then, indeed, (your) skilfulness in logical reasoning becomes quite manifest.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+[ जो वस्तु विनाशशील है, वह उत्पत्तिशील भी निश्चित है। ] यदि कहो कि, उक्त बात तो संविद् की नित्यता के विषय में भी कही जा सकती है; मेरी समझ में तो ऐसा नहीं आता, हाँ तर्क कुशलता अवश्य लक्षित होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2399,16 +2610,6 @@ In qualifying the changes as changes of 'Being,' you manifest great logical acum
 नात्र (न तु)प्रतिज्ञान्तरं दूषणमुच्यतें ।  
 तद् धि उक्ति-दूषणम्: न त्वर्थदूषणम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, (for the purpose of meeting this difficulty), this (proposition) is qualified by saying (that it holds true only) in the case of entities, then, indeed, (your) skilfulness in logical reasoning becomes quite manifest.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-[ जो वस्तु विनाशशील है, वह उत्पत्तिशील भी निश्चित है। ] यदि कहो कि, उक्त बात तो संविद् की नित्यता के विषय में भी कही जा सकती है; मेरी समझ में तो ऐसा नहीं आता, हाँ तर्क कुशलता अवश्य लक्षित होती है।
-</details>
 </details>
 
 ### अविद्यायाम् अनैकान्त्यम्
@@ -2421,9 +2622,22 @@ If, (for the purpose of meeting this difficulty), this (proposition) is qualifie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For according to your own view Nescience also (which is not 'Being') does not originate, is the substrate of manifold changes, and comes to an end through the rise of knowledge; thus there is inconstancy (anaikāntya) in your argument with regard to it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, for instance, the avidyā (or ignorance), which is accepted by you, is un-originated; and it is, nevertheless, the seat of a variety of modifications, and is also put an end to after the origination of true knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दूसरी बात ये है कि, आपकी अभिमत अविद्या जन्म रहित होते हुए भी अनेक विकारों वाली और तत्त्वज्ञान से नष्ट हो जाने वाली है, संविद् की नित्यता भी इसी से मिलती जुलती है क्या ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2435,16 +2649,6 @@ For according to your own view Nescience also (which is not 'Being') does not or
 
 भाव-रूपत्वे व्यभिचारं दर्शयति तथा चेति ।  
 तथाशब्देन भाव-रूपत्वं विवक्षितम्; तैर्भाव-रूपाज्ञानस्य समर्थितत्वात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, for instance, the avidyā (or ignorance), which is accepted by you, is un-originated; and it is, nevertheless, the seat of a variety of modifications, and is also put an end to after the origination of true knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दूसरी बात ये है कि, आपकी अभिमत अविद्या जन्म रहित होते हुए भी अनेक विकारों वाली और तत्त्वज्ञान से नष्ट हो जाने वाली है, संविद् की नित्यता भी इसी से मिलती जुलती है क्या ?
 </details>
 </details>
 
@@ -2459,9 +2663,22 @@ Thus, for instance, the avidyā (or ignorance), which is accepted by you, is un-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Perhaps you will say that the changes of Nescience are all unreal. But, do you then, we ask in reply, admit that any change is real? - whereby this qualification (of being) becomes meaningful.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If you say that all its modifications are unreal, then, is there, according to you, any modification which has the nature of reality, so that this qualification (thus limiting the scope of the proposition mentioned above) may become significant? But this (kind of modification that has the nature of reality) is surely not acknowledged by you.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि अविद्या के सारे विकार तो मिथ्या होते हैं; तो आपकी दृष्टि मेंं कोई विकार सत्य भी हैं क्या ? जिससे आपका उक्त विशेषण सार्थक हो सके, सो इसे आप स्वीकार नहीं करेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2486,16 +2703,6 @@ Perhaps you will say that the changes of Nescience are all unreal. But, do you t
 घटस्य परमार्थ-विकारानभ्युपगमाद् दृष्टान्तः साध्याव्यावृत्त  
 इति हेतोर् व्याप्यत्वासिद्धिर् भवेद् इति भावः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If you say that all its modifications are unreal, then, is there, according to you, any modification which has the nature of reality, so that this qualification (thus limiting the scope of the proposition mentioned above) may become significant? But this (kind of modification that has the nature of reality) is surely not acknowledged by you.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि अविद्या के सारे विकार तो मिथ्या होते हैं; तो आपकी दृष्टि मेंं कोई विकार सत्य भी हैं क्या ? जिससे आपका उक्त विशेषण सार्थक हो सके, सो इसे आप स्वीकार नहीं करेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2505,11 +2712,14 @@ If you say that all its modifications are unreal, then, is there, according to y
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You do not; and yet it is only this admission which would give a sense to the distinction expressed by the word 'Being' [^fn_11].
 
 [^fn_11]: 54:1 The Śānkara is not entitled to refer to a distinction of real and unreal division, because according to his theory all distinction is unreal.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2528,9 +2738,12 @@ You do not; and yet it is only this admission which would give a sense to the di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it true that consciousness does not admit of any division within itself, because it has no beginning [[P36]].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2556,9 +2769,24 @@ Nor is it true that consciousness does not admit of any division within itself, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the non-originated Self is divided from the body, the senses, &c., and Nescience also, which is avowedly without a beginning, must needs be admitted to be divided from the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, what has been already (Note 49) stated to the effect that experience does not admit of any differentiation in regard to itself, on account of its being unborn,-that also is unfounded: because the self which is undoubtedly unborn is seen to be differentiated from the body, the organs of sense, and other such things; and also because it has necessarily to be accepted that the self is different from the admittedly beginningless avidyā (or ignorance).
+
+> **Note 49:** Vide supra p. 50.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अनुभूति अजन्मा होने के कारण अपने में भेद को सहन नहीं करती" आपका यह कथन भी सही नहीं है, क्योंकि - जन्मरहित परमात्मा भी देह इन्द्रियादि भागों में विभक्त होता है, अविद्या को अनादि मानकर उसकी परमात्मा से भिन्नता माननी ही पड़ेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2578,18 +2806,6 @@ For the non-originated Self is divided from the body, the senses, &c., and Nesci
 
 इति हि तद् ग्रन्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, what has been already (Note 49) stated to the effect that experience does not admit of any differentiation in regard to itself, on account of its being unborn,-that also is unfounded: because the self which is undoubtedly unborn is seen to be differentiated from the body, the organs of sense, and other such things; and also because it has necessarily to be accepted that the self is different from the admittedly beginningless avidyā (or ignorance).
-
-> **Note 49:** Vide supra p. 50.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अनुभूति अजन्मा होने के कारण अपने में भेद को सहन नहीं करती" आपका यह कथन भी सही नहीं है, क्योंकि - जन्मरहित परमात्मा भी देह इन्द्रियादि भागों में विभक्त होता है, अविद्या को अनादि मानकर उसकी परमात्मा से भिन्नता माननी ही पड़ेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2600,9 +2816,22 @@ Again, what has been already (Note 49) stated to the effect that experience does
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if you say that the latter division is unreal, we ask whether you have ever observed a real division invariably connected with origination!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If you say that this differentiation is itself of the nature of unreality, (we ask), did you anywhere observe any differentiation which has the nature of reality and is the necessary concomitant of origination?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि - वह भेद तो काल्पनिक मिथ्या है तो जन्म से प्रतिबद्ध वास्तविक भेद की कहीं आपने देखा है क्या ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2625,16 +2854,6 @@ And if you say that the latter division is unreal, we ask whether you have ever 
 यथा घट इति हि व्यतिरेक-दृष्टान्तः ।  
 घटस्य परमार्थ-विभागवत्त्वानभ्युपगमात् साध्याव्यावृत्तत्वं हि स्पष्टम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If you say that this differentiation is itself of the nature of unreality, (we ask), did you anywhere observe any differentiation which has the nature of reality and is the necessary concomitant of origination?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि - वह भेद तो काल्पनिक मिथ्या है तो जन्म से प्रतिबद्ध वास्तविक भेद की कहीं आपने देखा है क्या ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2645,9 +2864,22 @@ If you say that this differentiation is itself of the nature of unreality, (we a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, if the distinction of Nescience from the Self is not real, it follows that Nescience and the Self are essentially one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if ignorance be not in reality distinct from the self, then, as a matter of fact, ignorance itself may become the self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अविद्या से आत्मा का वास्तविक भेद न मानने से, वह अविद्या वस्तु ही आत्मा हो जाएगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2658,16 +2890,6 @@ Moreover, if the distinction of Nescience from the Self is not real, it follows 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 विभागस्य मिथ्यात्वे दूषणान्तरम् आह अविद्याया इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if ignorance be not in reality distinct from the self, then, as a matter of fact, ignorance itself may become the self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अविद्या से आत्मा का वास्तविक भेद न मानने से, वह अविद्या वस्तु ही आत्मा हो जाएगी।
 </details>
 </details>
 
@@ -2681,9 +2903,22 @@ Indeed, if ignorance be not in reality distinct from the self, then, as a matter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You further have yourself proved the difference of views by means of the difference of the objects of knowledge as established by non-refuted knowledge; an analogous case being furnished by the difference of acts of cleaving, which results from the difference of objects to be cleft.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In maintaining the distinctions between such perceivable objects as are realised in unstultified perceptions, the distinction between the perceptions themselves is established; in the same way in which the distinction between the various kinds of the process of cutting (is established) by means of the distinction between the things cut (accordingly).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रत्यक्ष सिद्ध दृश्य घट पट आदि भेदों के समर्थन से दर्शन भेद भी समर्थित ही है, जैसे कि - छेद्य वृक्ष आदि के भेदानुसार छेदन की क्रियायें भिन्न-भिन्न प्रकार की होती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2730,16 +2965,6 @@ You further have yourself proved the difference of views by means of the differe
 
 एतद् अभिप्रेत्य छेद्यभेदादित्युक्तम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In maintaining the distinctions between such perceivable objects as are realised in unstultified perceptions, the distinction between the perceptions themselves is established; in the same way in which the distinction between the various kinds of the process of cutting (is established) by means of the distinction between the things cut (accordingly).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रत्यक्ष सिद्ध दृश्य घट पट आदि भेदों के समर्थन से दर्शन भेद भी समर्थित ही है, जैसे कि - छेद्य वृक्ष आदि के भेदानुसार छेदन की क्रियायें भिन्न-भिन्न प्रकार की होती हैं।
-</details>
 </details>
 
 
@@ -2759,6 +2984,8 @@ In maintaining the distinctions between such perceivable objects as are realised
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if you assert that of this knowing – which is essentially knowing only –  
@@ -2766,6 +2993,7 @@ nothing that is an object of knowledge can be an attribute,
 and that these objects –  
 just because they are objects of knowledge –  
 cannot be attributes of knowing;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2789,9 +3017,24 @@ cannot be attributes of knowing;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we point out that both these remarks would apply also to eternity, self-luminousness, and the other attributes of 'knowing', which are acknowledged by yourself, and established by valid means of proof.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the statements (Note 50) already made to the effect that consciousness, which is altogether of the nature of consciousness, can have no qualifying attribute that is itself capable of being objectively perceived by consciousness,and that such (attributes) cannot qualify consciousness merely because they are objectively perceivable,-both these also are not absolutely conclusive, because, in relation to it (viz. consciousness), there are the attributes of eternity, self-luminousness, &c., which are well established by the authoritative criteria of knowledge, and are also admitted by yourselves (our opponents).
+
+> **Note 50:** Vide supra p. 50.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि - "अनुभूति स्वयं दृष्टि स्वरूप ( ज्ञान स्वरूप ) है इसके लिए कोई भी दृश्य धर्म नहीं है, तथा इसकी जो नित्यता स्वयं प्रकाशता आदि विशेषतायें हैं यदि उन्हें ही दृश्य कहा जाय तो वे भी उक्त मतानुसार दृष्टि स्वरूप अनुभूति से दृश्य नहीं हो सकती" आपकी यह उक्ति भी अनुभूति की स्वीकृत प्रमाण सिद्ध नित्यता और स्वयं प्रकाशता आदि धर्मों से अनिश्चित हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2812,18 +3055,6 @@ we point out that both these remarks would apply also to eternity, self-luminous
 
 अत्र दृश्यधर्मवत्त्वस्य अदृशित्व-व्याप्तिर् अनुभूतौ भग्ना, तस्याः दृशित्व-नित्यत्वादि-धर्मवत्त्वाद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the statements (Note 50) already made to the effect that consciousness, which is altogether of the nature of consciousness, can have no qualifying attribute that is itself capable of being objectively perceived by consciousness,and that such (attributes) cannot qualify consciousness merely because they are objectively perceivable,-both these also are not absolutely conclusive, because, in relation to it (viz. consciousness), there are the attributes of eternity, self-luminousness, &c., which are well established by the authoritative criteria of knowledge, and are also admitted by yourselves (our opponents).
-
-> **Note 50:** Vide supra p. 50.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि - "अनुभूति स्वयं दृष्टि स्वरूप ( ज्ञान स्वरूप ) है इसके लिए कोई भी दृश्य धर्म नहीं है, तथा इसकी जो नित्यता स्वयं प्रकाशता आदि विशेषतायें हैं यदि उन्हें ही दृश्य कहा जाय तो वे भी उक्त मतानुसार दृष्टि स्वरूप अनुभूति से दृश्य नहीं हो सकती" आपकी यह उक्ति भी अनुभूति की स्वीकृत प्रमाण सिद्ध नित्यता और स्वयं प्रकाशता आदि धर्मों से अनिश्चित हो जाती है।
-</details>
 </details>
 
 #### न संवेदन-मात्रम्
@@ -2834,9 +3065,22 @@ Moreover, the statements (Note 50) already made to the effect that consciousness
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor may you urge against this that all these alleged attributes are in reality mere 'consciousness' or 'knowing'; for they are essentially distinct.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Neither do these (attributes) constitute pure consciousness, because they are in their essential nature distinct (from consciousness).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नित्यता, स्वयं प्रकाशता आदि संवेदन ही हैं ऐसा भी नहीं कह सकते क्योंकि इनसे संवेदन का स्वरूप भेद है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2857,16 +3101,6 @@ Nor may you urge against this that all these alleged attributes are in reality m
 
 अनेन पूर्वं विधा-भेद-विवाद-दर्शनाद् इत्युक्तं विवृतं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Neither do these (attributes) constitute pure consciousness, because they are in their essential nature distinct (from consciousness).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नित्यता, स्वयं प्रकाशता आदि संवेदन ही हैं ऐसा भी नहीं कह सकते क्योंकि इनसे संवेदन का स्वरूप भेद है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2876,9 +3110,17 @@ Neither do these (attributes) constitute pure consciousness, because they are in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By 'being conscious' or 'knowing', we understand the illumining or manifesting of some object to its own substrate (i.e. the substrate of knowledge), by its own existence (i.e. the existence of knowledge) merely;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, consciousness is that which, solely by means of its own existence, makes intelligible to that which constitutes its own foundation, any external object whatsoever.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2893,11 +3135,6 @@ By 'being conscious' or 'knowing', we understand the illumining or manifesting o
 
 प्रकाश्यते ऽनेनेति प्रकाशनम्; व्यवहारानुगुण्यापादकमित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, consciousness is that which, solely by means of its own existence, makes intelligible to that which constitutes its own foundation, any external object whatsoever.
-</details>
 </details>
 
 #### स्वयम्-प्रकाशतादयः
@@ -2908,17 +3145,14 @@ Indeed, consciousness is that which, solely by means of its own existence, makes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 by self-luminousness (or 'self-illuminatedness') we understand the shining forth or being manifest by its own existence merely to its own substrate;
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वयम्प्रकाशता तु स्वसत्तयैव स्वाश्रयाय प्रकाशमानता।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Self-luminousness consists in being luminous, in consequence of a thing's own existence, to that which constitutes that thing's own foundation; luminosity (or intelligibility) is that (quality) which is common to all intelligent and non-intelligent things alike, and makes them fit to be practically realised; eternity is, indeed, existence through all time; unity is limitation by the number one ; &c., &c.
 </details>
@@ -2926,6 +3160,12 @@ Self-luminousness consists in being luminous, in consequence of a thing's own ex
 <details><summary>ललित-कृष्णः</summary>
 
 अपनी सत्ता से अपने आश्रित पदार्थ में किसी विषय को प्रकाशित करना संवेदन है तथा अपनी सत्ता से ही अपने आश्रित पदार्थ को प्रकाशित करना स्वयं प्रकाशता है तथा प्रकाश जड़ चेतन सभी सामान्य पदार्थों के व्यवहार के अनुरूप होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वयम्प्रकाशता तु स्वसत्तयैव स्वाश्रयाय प्रकाशमानता।
 </details>
 </details>
 
@@ -2937,9 +3177,12 @@ Self-luminousness consists in being luminous, in consequence of a thing's own ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the terms 'shining forth', 'illumining', 'being manifest' in both these definitions meaning the capability of becoming an object of thought and speech which is common to all things, whether intelligent or non-intelligent.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2993,9 +3236,12 @@ the terms 'shining forth', 'illumining', 'being manifest' in both these definiti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Eternity again means 'being present in all time';
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3020,9 +3266,12 @@ Eternity again means 'being present in all time';
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 oneness means 'being defined by the number one'.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3040,9 +3289,22 @@ oneness means 'being defined by the number one'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Even if you say that these attributes are only negative ones, i.e. equal to the absence of non-intelligence and so on, you still cannot avoid the admission that they are attributes of consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even when these (qualifying attributes) constitute the negation of non-intelligence and other such things (as have to be excluded from consciousness), then, even as such, they form the qualifying attributes of consciousness; therefore, it is inevitable that this reasoning becomes too wide (and inconclusive) in as much as they, nevertheless, continue to be the attributes of consciousness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्वकाल वर्त्तमानता ही नित्यता है एक संख्या से परिमित होना ही एकस्व है। इन सबका जड़ता आदि भाव रूप होते हुए भी ये चैतन्य के धर्म है; इस प्रकार चैतन्य धर्मता को प्राप्त इन सबकी एकता अनिवार्य हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3053,16 +3315,6 @@ Even if you say that these attributes are only negative ones, i.e. equal to the 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 धर्माणाम् अभाव-रूपत्वेऽप्यनैकान्त्यम् आह तेषामिति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even when these (qualifying attributes) constitute the negation of non-intelligence and other such things (as have to be excluded from consciousness), then, even as such, they form the qualifying attributes of consciousness; therefore, it is inevitable that this reasoning becomes too wide (and inconclusive) in as much as they, nevertheless, continue to be the attributes of consciousness.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सर्वकाल वर्त्तमानता ही नित्यता है एक संख्या से परिमित होना ही एकस्व है। इन सबका जड़ता आदि भाव रूप होते हुए भी ये चैतन्य के धर्म है; इस प्रकार चैतन्य धर्मता को प्राप्त इन सबकी एकता अनिवार्य हो जाती है।
 </details>
 </details>
 
@@ -3076,9 +3328,22 @@ Even when these (qualifying attributes) constitute the negation of non-intellige
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, on the other hand, being of a nature opposite to non-intelligence and so on, be not admitted as attributes of consciousness – whether of a positive or a negative kind – in addition to its essential nature; it is an altogether unmeaning proceeding to deny to it such qualities, as non-intelligence and the like.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, for the reason that consciousness is opposed to non-intelligence, and other such qualities, (merely) on account of their being different from its own essential nature, neither a negative nor a positive qualification can be admitted in relation to it, then, the (various) statements severally negating those (qualities) will have to import nothing at all. Then, is consciousness provable (as existent) or not? If provable, it must be characterised as being possessed of attributes.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संवित् में तो, स्वरूप से भिन्न जड़ता आदि उक्त समस्त धर्म भाव रूप हों या अभाव रूप, यदि उनका संवित के साथ संबंध नहीं मानेंगे तो, उन सबको अनुभूति धर्मता का प्रत्याख्यान करना कठिन होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3117,16 +3382,6 @@ If, on the other hand, being of a nature opposite to non-intelligence and so on,
 अत्र निर्भेदत्व-निराकरणमुखेन संविद् आत्मत्वं  
 निराकर्तुमारभते अपि चेत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, for the reason that consciousness is opposed to non-intelligence, and other such qualities, (merely) on account of their being different from its own essential nature, neither a negative nor a positive qualification can be admitted in relation to it, then, the (various) statements severally negating those (qualities) will have to import nothing at all. Then, is consciousness provable (as existent) or not? If provable, it must be characterised as being possessed of attributes.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संवित् में तो, स्वरूप से भिन्न जड़ता आदि उक्त समस्त धर्म भाव रूप हों या अभाव रूप, यदि उनका संवित के साथ संबंध नहीं मानेंगे तो, उन सबको अनुभूति धर्मता का प्रत्याख्यान करना कठिन होगा।
-</details>
 </details>
 
 ### सिद्धेः सधर्मता
@@ -3139,9 +3394,22 @@ If, for the reason that consciousness is opposed to non-intelligence, and other 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We moreover must admit the following alternative: consciousness is either proved (established) or not. If it is proved it follows that it possesses attributes; if it is not, it is something absolutely nugatory, like a sky-flower, and similar purely imaginary things.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If not, it becomes a mere nothing like the 'skyflower' and other (imaginary) objects.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह संवित् प्रमाण द्वारा सिद्ध होती है या नहीं ? यदि होती है, तो वह सधर्मा है। यदि नहीं तो वह गगन कुसुम आदि की तरह तुच्छ काल्पनिक वस्तु है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3160,15 +3428,5 @@ We moreover must admit the following alternative: consciousness is either proved
 पूर्वम् उपपादितत्वाद् इति भावः ।
 
 यद् वा सिध्यद्वस्तु सिद्धेर् आश्रयतया सविशेषं स्यात् सिद्धिः प्रकाशः; व्यवहारानुगुण्य-धर्म-योगी स्याद् इत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If not, it becomes a mere nothing like the 'skyflower' and other (imaginary) objects.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह संवित् प्रमाण द्वारा सिद्ध होती है या नहीं ? यदि होती है, तो वह सधर्मा है। यदि नहीं तो वह गगन कुसुम आदि की तरह तुच्छ काल्पनिक वस्तु है।
 </details>
 </details>

@@ -29,18 +29,15 @@ title = "०१ स्मृत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 \1. If it be said that there would result the fault of there being no room for (certain) Smr̥tis:   
 (we reply) 'no,' because there would result the fault of want of room for other Smr̥tis.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**१३९. स्मृत्यनवकाशदोषप्रसङ्ग इति चेन्नान्यस्मृत्यनवकाशदोषप्रसङ्गात् ॥ २–१–१ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA I — SMṚITYADHIKARAṆA**
 
@@ -52,6 +49,12 @@ If it be said that (in case the Vedanta is accepted as teaching the Brahman to b
 <details><summary>ललित-कृष्णः</summary>
 
 **द्वितीय अध्याय — प्रथम पाद — १. स्मृत्यधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**१३९. स्मृत्यनवकाशदोषप्रसङ्ग इति चेन्नान्यस्मृत्यनवकाशदोषप्रसङ्गात् ॥ २–१–१ ॥**
 </details>
 </details>
 
@@ -74,6 +77,19 @@ If it be said that (in case the Vedanta is accepted as teaching the Brahman to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the first chapter, it has been stated that the Supreme Brahman is an entity distinct from non-intelligent matter, which falls within the range of direct perception and other means of proof (i.e. logical inference); and (distinct) also from both the intelligent individual self that is associated (in saṁsāra) with that (non-intelligent matter) and the intelligent individual soul which is dissociated from it (in mokṣha); that He is devoid of even the slightest trace of all that is ignorance and of all other wrong aims of life; that He is the infinite and sole abode of the quality of being knowledge and the quality of being bliss; that He is possessed of an ocean of noble qualities which is infinite; that He is the sole cause of the whole universe; that He is the internal Self of all beings; and that He is capable of being known by means of the Vedanta.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रथम अध्याय में कहा गया कि प्रत्यक्ष आदि प्रमाणों से सुस्पष्ट, अचेतन से संयुक्त और वियुक्त, चेतन जीव से भिन्न, अविद्या आदि सभी अपुरुषार्थों से रहित, असीम ज्ञान और आनंद से पूर्ण, अपरिमित उदार गुणों के सागर, समस्त जगत के एक मात्र कारण, सर्वान्तर्यामी परब्रह्म ही वेदांत वाक्यों के वेद्य तत्व हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -105,16 +121,6 @@ If it be said that (in case the Vedanta is accepted as teaching the Brahman to b
 
 जगत्-कारणत्वे पूर्वोक्त--हेय-प्रत्यनीकत्वानुपपत्तिम् आशङ्क्याह - **सर्वान्तरात्म-भूतम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the first chapter, it has been stated that the Supreme Brahman is an entity distinct from non-intelligent matter, which falls within the range of direct perception and other means of proof (i.e. logical inference); and (distinct) also from both the intelligent individual self that is associated (in saṁsāra) with that (non-intelligent matter) and the intelligent individual soul which is dissociated from it (in mokṣha); that He is devoid of even the slightest trace of all that is ignorance and of all other wrong aims of life; that He is the infinite and sole abode of the quality of being knowledge and the quality of being bliss; that He is possessed of an ocean of noble qualities which is infinite; that He is the sole cause of the whole universe; that He is the internal Self of all beings; and that He is capable of being known by means of the Vedanta.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रथम अध्याय में कहा गया कि प्रत्यक्ष आदि प्रमाणों से सुस्पष्ट, अचेतन से संयुक्त और वियुक्त, चेतन जीव से भिन्न, अविद्या आदि सभी अपुरुषार्थों से रहित, असीम ज्ञान और आनंद से पूर्ण, अपरिमित उदार गुणों के सागर, समस्त जगत के एक मात्र कारण, सर्वान्तर्यामी परब्रह्म ही वेदांत वाक्यों के वेद्य तत्व हैं।
-</details>
 </details>
 
 ## द्वितीयाध्यायार्थसारः
@@ -127,6 +133,19 @@ In the first chapter, it has been stated that the Supreme Brahman is an entity d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Immediately afterwards the second chapter is introduced with the object of showing that this teaching (of the first chapter) is unassailable from any and every (possible or imaginable) point of view.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसके बाद अब उक्त संबंध में संभावनीय सभी प्रकार की शंकाओं के निवारण के लिए और तत्व के प्रतिपादन के लिए द्वितीय अध्याय का प्रारंभ करते हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -143,16 +162,6 @@ In the first chapter, it has been stated that the Supreme Brahman is an entity d
 वेदान्त-वाक्यानां ब्रह्मैक-कारणता-परत्वं वाक्य-तात्पर्य-पर्यालोचनया समर्थितम् ।  
 अथ द्वितीये ऽध्याये बाह्य-तर्क-विरोध-परिहार उच्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Immediately afterwards the second chapter is introduced with the object of showing that this teaching (of the first chapter) is unassailable from any and every (possible or imaginable) point of view.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसके बाद अब उक्त संबंध में संभावनीय सभी प्रकार की शंकाओं के निवारण के लिए और तत्व के प्रतिपादन के लिए द्वितीय अध्याय का प्रारंभ करते हैं।
-</details>
 </details>
 
 ## आद्याधिकरणकृत्यम्, अधिकरणारम्भाक्षेपतत्परिहारौ
@@ -166,11 +175,24 @@ Immediately afterwards the second chapter is introduced with the object of showi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtrakāra at first turns against those who maintain that  
 the Vedanta-texts do not establish the view indicated above,  
 on the ground of that view being contradicted by the Smr̥ti of Kapila, i. e. the Sānkhya-system.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+First of all, then, he (i.e. the Sūtrakāra) raises the doubt that in consequence of their opposition to the Smṛiti of Kapila, the Vedanta texts do not deal with that (Brahman taught earlier). And he dispels that (doubt).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्व प्रथम, सांख्य स्मृति के साथ विरोध होने से, वेदांत वाक्यों का, अन्यपरत्व है, ऐसी आशंका करते हुए, उसका निवारण करेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -208,16 +230,6 @@ on the ground of that view being contradicted by the Smr̥ti of Kapila, i. e. th
 तद्-विरोधे तेषाम् अन्य-परत्वाभावाद्  
 ब्रह्म-कारणत्वम् अ-विचाल्यम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-First of all, then, he (i.e. the Sūtrakāra) raises the doubt that in consequence of their opposition to the Smṛiti of Kapila, the Vedanta texts do not deal with that (Brahman taught earlier). And he dispels that (doubt).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सर्व प्रथम, सांख्य स्मृति के साथ विरोध होने से, वेदांत वाक्यों का, अन्यपरत्व है, ऐसी आशंका करते हुए, उसका निवारण करेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -228,12 +240,27 @@ First of all, then, he (i.e. the Sūtrakāra) raises the doubt that in consequen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But how can it be maintained at all that  
 Scripture does not set forth a certain view  
 because thereby it would enter into conflict with Smr̥ti?  
 For that Smr̥ti if contradicted by Scripture is to be held of no account, is already settled in the Pūrva Mīmāṁsā ('But where there is contradiction Smr̥ti is not to be regarded,' I, 3, 3).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How can it be said that the scripture deals with other things (than the said Brahman), because it contradicts the Smṛiti (in general)? For it is declared in the following aphorism that the Smṛiti, which is opposed to the scripture, has to be disregarded: "Where, however, there is contradiction (of the Smṛiti with the Śruti), it (i.e. the Smṛiti) is to be disregarded; (where, however, there is no such contradiction, then there arises the presumption that a scriptural text forms the basis of the Smṛiti.)" (Pūr. Mīm. I. 3. 3).717 True (that it is so declared).
+
+> **Note 717:** The usual illustration given of the contradiction between Śruti and Smṛiti texts is indicated in part by Rāmānuja, The Śruti injunction is that there should be singing of Saman hymns after touching a post made of the wood of a kind of fig tree (udumbara). This is contradicted by a Smṛiti text which requires: "The whole of the udumbara should be covered over (with cloth)". In view of the clear injunction of the Śruti, the Smṛiti has to be disregarded.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सांख्य स्मृति, विरुद्ध होने से श्रुति वाक्यों का अन्य परत्व कैसे संभव है ? कहते हैं कि " श्रुति के साथ, विरोध अर्थ वाली स्मृति अनपेक्षणीय है" इत्यादि में, श्रुति विरुद्ध स्मृति को अनादरणीयता बतलाई गई है वह ठीक ही है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -260,18 +287,6 @@ For that Smr̥ti if contradicted by Scripture is to be held of no account, is al
 असति प्रत्यक्ष-श्रुति-विरोधे हि स्मृति-मूल-श्रुत्य्-अनुमानम् इत्य् अर्थः ।  
 तद् एतद् अभिप्रेत्याह - **उक्तं ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How can it be said that the scripture deals with other things (than the said Brahman), because it contradicts the Smṛiti (in general)? For it is declared in the following aphorism that the Smṛiti, which is opposed to the scripture, has to be disregarded: "Where, however, there is contradiction (of the Smṛiti with the Śruti), it (i.e. the Smṛiti) is to be disregarded; (where, however, there is no such contradiction, then there arises the presumption that a scriptural text forms the basis of the Smṛiti.)" (Pūr. Mīm. I. 3. 3).717 True (that it is so declared).
-
-> **Note 717:** The usual illustration given of the contradiction between Śruti and Smṛiti texts is indicated in part by Rāmānuja, The Śruti injunction is that there should be singing of Saman hymns after touching a post made of the wood of a kind of fig tree (udumbara). This is contradicted by a Smṛiti text which requires: "The whole of the udumbara should be covered over (with cloth)". In view of the clear injunction of the Śruti, the Smṛiti has to be disregarded.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांख्य स्मृति, विरुद्ध होने से श्रुति वाक्यों का अन्य परत्व कैसे संभव है ? कहते हैं कि " श्रुति के साथ, विरोध अर्थ वाली स्मृति अनपेक्षणीय है" इत्यादि में, श्रुति विरुद्ध स्मृति को अनादरणीयता बतलाई गई है वह ठीक ही है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -284,9 +299,22 @@ How can it be said that the scripture deals with other things (than the said Bra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Where, we reply, a matter can be definitely settled on the basis of Scripture--as e.g. in the case of the Vedic injunction, 'he is to sing, after having touched the Uḍumbara branch' (which clearly contradicts the Smr̥ti injunction that the whole branch is to be covered up)--Smr̥ti indeed need not be regarded.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to scriptural sentences like, "After touching the udumbara stick, one should begin to sing" (?), it is possible to determine definitely the meaning solely by means of these sentences themselves, and therefore the Smṛiti, which is opposed to such (sentences) has to be disregarded altogether.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उदुम्बरी का स्पर्श करके गान करो।" इत्यादि स्थलों में तो बिना विचारे ही, श्रुति का अर्थ निश्चय किया जा सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -315,16 +343,6 @@ How can it be said that the scripture deals with other things (than the said Bra
 अतः तत्र प्रत्यक्ष-श्रुतेर् अ-व्याकुलत्वेन स्मृति-न्याय-निरपेक्षं स्वत एवार्थो निश्चेतुं शक्यते,  
 तत्र विरुद्धार्था स्मृतिर् उपेक्ष्या ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to scriptural sentences like, "After touching the udumbara stick, one should begin to sing" (?), it is possible to determine definitely the meaning solely by means of these sentences themselves, and therefore the Smṛiti, which is opposed to such (sentences) has to be disregarded altogether.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उदुम्बरी का स्पर्श करके गान करो।" इत्यादि स्थलों में तो बिना विचारे ही, श्रुति का अर्थ निश्चय किया जा सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -337,6 +355,8 @@ In regard to scriptural sentences like, "After touching the udumbara stick, one 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But the topic with which the Vedānta-texts are concerned is hard to understand,  
@@ -344,6 +364,12 @@ and hence, when a conflict arises between those texts and a Smr̥ti propounded b
 the matter does not admit of immediate decisive settlement:  
 it is not therefore unreasonable to undertake to prove by Smr̥ti  
 that Scripture does not set forth a certain doctrine.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए यह स्मृति, श्रुति विरुद्ध और अनादरणीय मानी जाएगी किन्तु वेदांत तत्त्व दुर्बोध हैं, इसलिए कापिल स्मृति के विरुद्ध होते हुए भी उनका यही अर्थ होगा ऐसा निश्चित करना कठिन है, अतः स्मृति से श्रुति का अन्यपरत्व मानना ठीक ही हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -371,11 +397,6 @@ that Scripture does not set forth a certain doctrine.
 अतः स्मृत्यैवार्थे निश्चिते तद्-विरुद्धस् तर्क आभासः स्यात्,  
 अतः स्मृति-वचन-विरुद्ध-न्यायेन श्रुत्य्-अर्थो न निर्णेतव्यः, स्मृति-वचनेनैव तु निर्णेतव्य इतीमम् अर्थम् अभिप्रेत्याह -  
 **स्वत एवार्थ-निश्चय-सम्भवाद् वेदान्त-वेद्य-तत्त्वस्य दुर्-अवबोधत्वेने**ति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए यह स्मृति, श्रुति विरुद्ध और अनादरणीय मानी जाएगी किन्तु वेदांत तत्त्व दुर्बोध हैं, इसलिए कापिल स्मृति के विरुद्ध होते हुए भी उनका यही अर्थ होगा ऐसा निश्चित करना कठिन है, अतः स्मृति से श्रुति का अन्यपरत्व मानना ठीक ही हैं।
 </details>
 </details>
 
@@ -406,6 +427,8 @@ that Scripture does not set forth a certain doctrine.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That is to say--  
@@ -426,6 +449,20 @@ although composed by an able and trustworthy person,
 really is useless;  
 we see ourselves driven to acknowledge that the doctrine of the Vedānta-texts  
 cannot differ from the one established by the Sānkhyas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But here (in the case under reference), owing to the real entity taught in the Vedanta being difficult to comprehend, there will be no definite determination that such and such is the meaning, if there is contradiction (of the scripture) with the Smṛiti composed by the great sage (Kapila). And thus it is nothing wrong to propound with the help of the Smṛiti that the scripture does not deal with that (i.e. the Brahman).
+
+What is said is this. The great sage and seer, Kapila, accepts as they are in reality all the religious rites such as the agnihotra, the new moon and full moon sacrifices and the jyotiṣhṭoma, which are dealt with in the earlier part (of the Vedanta) as forming the means for attaining all prosperity. He is spoken of in the scriptures, Smṛitis, Itihasas and Purāņas, as being faithful (and authoritative) in such passages as "Kapila was born as a sage." (Śvet. Up. V. 2.) Without the help of the supplementary exposition composed by him in the form of a Smṛiti (for elucidating the Vedanta) as a result of his being the knower of the highest good and all the means of attaining it, it is not possible for persons of little knowledge and dull intellects to determine definitely the meaning of the Vedanta. And if what is made out (from the Vedanta) is merely the popular verbal meaning (thereof), the whole of the Smṛiti of the Sāṅkhyas will have no scope (in leading to the real meaning thereof). For these reasons, it has necessarily to be accepted that the very meaning, well known to be taught by the Smṛiti (of Kapila), is itself the teaching of the Vedanta.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कहने का तात्पर्य यह है कि महर्षि कपिल कर्मकाण्ड में उपदिष्ट अभ्युदय के साधन अग्निहोत्र, दर्शपूर्ण मास ज्योतिष्टोम आदि कर्मों की महिमा यथारूप में स्वीकारते हैं, तथा श्रुति स्मृति इतिहास पुराणादि 6 में "ऋषि प्रसूतं कापिलम्" इत्यादि में उन्हे आप्त ऋषि भी कहा गया है। इसलिए कपिल प्रणीत, परमनिःश्रेयस (मोक्ष) और उसके साधनों के
+प्रतिपादक, स्मृति शास्त्र की सहायता के बिना, अल्पज्ञ और मंदबुद्धि व्यक्तियों को वेदांत के वास्तविक अर्थ का ज्ञान असंभव है, ऐसा मानना चाहिए। यथाश्रुत (अविचारित) अर्थ का मान लेने से तो आप्त प्रणीत सांख्य स्मृति की निर्विषयता हो जायेगी जो कि दोष है, इसलिए सांख्य स्मृति प्रसिद्ध ( प्रतिपादित) विषय ही वेदांत शास्त्र का प्रतिपाद्य है, ऐसा तुम्हें, अनिच्छा होते भी स्वीकारना पड़ेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -467,19 +504,6 @@ cannot differ from the one established by the Sānkhyas.
 अनन्त-शाखानुगतस्य वाक्यार्थस्य एक-देश-ज्ञैर् दुर्-अवबोधत्वाद् इति भावः ।  
 अन्यथानिष्टम् आह - **यथा-श्रुते**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But here (in the case under reference), owing to the real entity taught in the Vedanta being difficult to comprehend, there will be no definite determination that such and such is the meaning, if there is contradiction (of the scripture) with the Smṛiti composed by the great sage (Kapila). And thus it is nothing wrong to propound with the help of the Smṛiti that the scripture does not deal with that (i.e. the Brahman).
-
-What is said is this. The great sage and seer, Kapila, accepts as they are in reality all the religious rites such as the agnihotra, the new moon and full moon sacrifices and the jyotiṣhṭoma, which are dealt with in the earlier part (of the Vedanta) as forming the means for attaining all prosperity. He is spoken of in the scriptures, Smṛitis, Itihasas and Purāņas, as being faithful (and authoritative) in such passages as "Kapila was born as a sage." (Śvet. Up. V. 2.) Without the help of the supplementary exposition composed by him in the form of a Smṛiti (for elucidating the Vedanta) as a result of his being the knower of the highest good and all the means of attaining it, it is not possible for persons of little knowledge and dull intellects to determine definitely the meaning of the Vedanta. And if what is made out (from the Vedanta) is merely the popular verbal meaning (thereof), the whole of the Smṛiti of the Sāṅkhyas will have no scope (in leading to the real meaning thereof). For these reasons, it has necessarily to be accepted that the very meaning, well known to be taught by the Smṛiti (of Kapila), is itself the teaching of the Vedanta.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कहने का तात्पर्य यह है कि महर्षि कपिल कर्मकाण्ड में उपदिष्ट अभ्युदय के साधन अग्निहोत्र, दर्शपूर्ण मास ज्योतिष्टोम आदि कर्मों की महिमा यथारूप में स्वीकारते हैं, तथा श्रुति स्मृति इतिहास पुराणादि 6 में "ऋषि प्रसूतं कापिलम्" इत्यादि में उन्हे आप्त ऋषि भी कहा गया है। इसलिए कपिल प्रणीत, परमनिःश्रेयस (मोक्ष) और उसके साधनों के
-प्रतिपादक, स्मृति शास्त्र की सहायता के बिना, अल्पज्ञ और मंदबुद्धि व्यक्तियों को वेदांत के वास्तविक अर्थ का ज्ञान असंभव है, ऐसा मानना चाहिए। यथाश्रुत (अविचारित) अर्थ का मान लेने से तो आप्त प्रणीत सांख्य स्मृति की निर्विषयता हो जायेगी जो कि दोष है, इसलिए सांख्य स्मृति प्रसिद्ध ( प्रतिपादित) विषय ही वेदांत शास्त्र का प्रतिपाद्य है, ऐसा तुम्हें, अनिच्छा होते भी स्वीकारना पड़ेगा।
-</details>
 </details>
 
 ## मन्वादिस्मृतीनां सावकाशत्वशङ्का-तन्निराकरणे
@@ -499,6 +523,8 @@ What is said is this. The great sage and seer, Kapila, accepts as they are in re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must you object that to do so would force on us another unacceptable conclusion, viz. that those Smr̥tis, that of Manu e.g.,  
@@ -507,6 +533,19 @@ for Manu and similar works inculcate practical religious duty
 and thus have at any rate the uncontested function of supporting the teaching of the karmakāṇda of the Veda.
 
 The Sānkhya Smr̥ti, on the other hand, is entirely devoted to the setting forth of theoretical truth (not of practical duty), and if it is not accepted in that quality, it is of no use whatsoever.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It should not, however, be urged that under such circumstances, room will be given for the evil of excluding the Smṛiti of Manu and other Smṛitis which deal with the Brahman as the sole cause (of the universe). For those (Smṛitis) which support and supplement the earlier part which deals with religious duties, have their scope undoubtedly (in helping one to understand the Veda). The whole of this (Smṛiti), however, aims at establishing the truth (of the Pradhana as the cause of the universe).
+
+And hence if it is not accepted to be so, it will surely have no scope (in helping one to understand the Veda). Therefore, he (i.e. the Sūtrakāra) raises this doubt, namely, "If it be said that (in case the Vedanta is accepted as teaching the Brahman to be the cause of the world), the Smṛiti (of Kapila) will have no scope (as supporting and supplementing the Vedanta)....
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा मानने से तो, एकमात्र ब्रह्म को ही कारण मानने वाली मनु आदि स्मृतियाँ भी निर्विषय हो जाएंगी, ऐसा नहीं कह सकते, क्योंकि मनु आदि स्मृतियों की तो, पूर्वकाण्डोक्त धर्म के प्रतिपादन से ही, चरितार्थता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -521,18 +560,6 @@ The Sānkhya Smr̥ti, on the other hand, is entirely devoted to the setting fort
 साङ्ख्य-स्मृतेर् निरवकाशत्वं न सह्यम्,  
 आप्ततमत्वेन श्रुति-गतत्वाद् अनन्त-शाखानुगत-वाक्यार्थस्य दुर्-बोधत्वेनापेक्षितत्वाच् चेति ग्रन्थाभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It should not, however, be urged that under such circumstances, room will be given for the evil of excluding the Smṛiti of Manu and other Smṛitis which deal with the Brahman as the sole cause (of the universe). For those (Smṛitis) which support and supplement the earlier part which deals with religious duties, have their scope undoubtedly (in helping one to understand the Veda). The whole of this (Smṛiti), however, aims at establishing the truth (of the Pradhana as the cause of the universe).
-
-And hence if it is not accepted to be so, it will surely have no scope (in helping one to understand the Veda). Therefore, he (i.e. the Sūtrakāra) raises this doubt, namely, "If it be said that (in case the Vedanta is accepted as teaching the Brahman to be the cause of the world), the Smṛiti (of Kapila) will have no scope (as supporting and supplementing the Vedanta)....
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा मानने से तो, एकमात्र ब्रह्म को ही कारण मानने वाली मनु आदि स्मृतियाँ भी निर्विषय हो जाएंगी, ऐसा नहीं कह सकते, क्योंकि मनु आदि स्मृतियों की तो, पूर्वकाण्डोक्त धर्म के प्रतिपादन से ही, चरितार्थता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,11 +573,29 @@ And hence if it is not accepted to be so, it will surely have no scope (in helpi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On this ground the Sūtra sets forth the primā facie view,
 
  'If it be said that there results the fault of there being no room for certain Smr̥tis.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Ved. Sūt. II. 1. 1.).718
+
+To this it is replied that it is not right to say so, because such a view will lead to the evil of excluding Smṛitis other than that of Kapila from being accepted as guides to the Vedanta.
+
+> **Note 718:** The argument is based on a general principle of interpretation that an injunction which has no other scope than the matter under consideration, is to be deemed applicable there, in preference to other injunctions which may press their claims here, while having scope elsewhere (Sāvakāśa-niravakāśayoḥ niravakāśo balīyān). The work of Kapila has scope only in metaphysics, while those of Manu etc. are claimed to deal primarily with duties and rituals and incidentally with metaphysics. The reply is that the works of Manu and others cannot be said to be primarily interested only in duties etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह सांख्य स्मृति तो सारी की सारी
+तत्त्व प्रतिपादन में ही तत्पर है, यदि उसके एक अंश को भी अस्वीकार करेंगे तो वह, पूरी ही निर्विषय हो जाएगी यही बात सूत्र में “स्मृत्यनवकाश दोष प्रसंग इतिचेत्" में निहित है, जो कि शंका रूप से प्रस्तुत की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -566,21 +611,6 @@ On this ground the Sūtra sets forth the primā facie view,
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पूर्व-पक्षस्यानुत्सूत्रत्वम् आह - **तद् इदम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Ved. Sūt. II. 1. 1.).718
-
-To this it is replied that it is not right to say so, because such a view will lead to the evil of excluding Smṛitis other than that of Kapila from being accepted as guides to the Vedanta.
-
-> **Note 718:** The argument is based on a general principle of interpretation that an injunction which has no other scope than the matter under consideration, is to be deemed applicable there, in preference to other injunctions which may press their claims here, while having scope elsewhere (Sāvakāśa-niravakāśayoḥ niravakāśo balīyān). The work of Kapila has scope only in metaphysics, while those of Manu etc. are claimed to deal primarily with duties and rituals and incidentally with metaphysics. The reply is that the works of Manu and others cannot be said to be primarily interested only in duties etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह सांख्य स्मृति तो सारी की सारी
-तत्त्व प्रतिपादन में ही तत्पर है, यदि उसके एक अंश को भी अस्वीकार करेंगे तो वह, पूरी ही निर्विषय हो जाएगी यही बात सूत्र में “स्मृत्यनवकाश दोष प्रसंग इतिचेत्" में निहित है, जो कि शंका रूप से प्रस्तुत की गई है।
 </details>
 </details>
 
@@ -599,11 +629,19 @@ To this it is replied that it is not right to say so, because such a view will l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same Sūtra replies  
 
 > 'no; because there would result the fault of want of room for other Smr̥tis.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रकार सिद्धान्त रूप से उक्त शंका के उत्तर में - " नान्यस्मृत्यनवकाश दोषप्रसंगात् " ऐसा वाक्य सूत्रार्थ में प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -619,11 +657,6 @@ The same Sūtra replies
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परिहार-खण्डम् अवतारयति - **तत्रोत्तरम्** इति -
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रकार सिद्धान्त रूप से उक्त शंका के उत्तर में - " नान्यस्मृत्यनवकाश दोषप्रसंगात् " ऐसा वाक्य सूत्रार्थ में प्रस्तुत करते हैं।
 </details>
 </details>
 
@@ -643,6 +676,8 @@ The same Sūtra replies
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For other Smr̥tis, that of Manu e.g., teach that Brahman is the universal cause. Thus Manu says, 
@@ -651,6 +686,17 @@ For other Smr̥tis, that of Manu e.g., teach that Brahman is the universal cause
 > Then the divine Self existent, indiscernible but making discernible all this, the great elements and the rest, appeared with irresistible power, dispelling the darkness.  
 > 
 > He, desiring to produce beings of many kinds from his own body, first with a thought created the waters, and placed his seed in them' (Manu I, 5-8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, other Smṛitis like that of Manu declare the Brahman to be the sole cause (in relation to the world). Manu says thus: "This was in the condition of tamas....... Then the self-existent divine Lord, being possessed of that splendour which consists of the knowledge of His will operating on the great external elements, being unmanifest became manifest as the dispeller of darkness. After thinking and willing to the effect that He would become manifest, He, with the desire of creating various kinds of creatures out of His body, created the waters alone at first and therein put His seed."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य मनु आदि स्मृतियाँ, ब्रह्म ककारणता का ही प्रतिपादन करती हैंजैसे कि मनु में- "यह सब तमोभूत था से प्रारंभ करके- "इसके बाद अव्यक्त ( प्राकृत बुद्धि से अगोचर ) भगवान स्वयम्भू, महाभूत आदि चौबीस तत्वों में स्वशक्ति संचार करके जगत को क्रमशः अभिव्यक्त करके तमोनुद (प्रलय कालीन अंधकार शक्ति) को विध्वस्त कर प्रकट हो गए उन्होने विविध प्रजा को सृष्टि की और उसमें वीर्य का संचार किया" इत्यादि। भगवद् गीता में भी इसी प्रकार - " मैं ही समस्त जगत की उत्पत्ति और प्रलय का कारण हूँ " मैं ही समस्त जगत का कारण हूँ, मुझसे ही सारा जगत प्रादुर्भूत होता है इत्यादि। महाभारत में भी " हे पितामह! स्थावर जंगममय यह सारा जगत कहाँ से उत्पन्न हुआ है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -897,16 +943,6 @@ For other Smr̥tis, that of Manu e.g., teach that Brahman is the universal cause
 भगवतः समाराधन-रूपाणि कर्माणि विवक्षता भगवत्-स्व-रूपम् उपदिष्टम्,  
 एवं स्मृत्य्-अन्तरेषु च द्रष्टव्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, other Smṛitis like that of Manu declare the Brahman to be the sole cause (in relation to the world). Manu says thus: "This was in the condition of tamas....... Then the self-existent divine Lord, being possessed of that splendour which consists of the knowledge of His will operating on the great external elements, being unmanifest became manifest as the dispeller of darkness. After thinking and willing to the effect that He would become manifest, He, with the desire of creating various kinds of creatures out of His body, created the waters alone at first and therein put His seed."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य मनु आदि स्मृतियाँ, ब्रह्म ककारणता का ही प्रतिपादन करती हैंजैसे कि मनु में- "यह सब तमोभूत था से प्रारंभ करके- "इसके बाद अव्यक्त ( प्राकृत बुद्धि से अगोचर ) भगवान स्वयम्भू, महाभूत आदि चौबीस तत्वों में स्वशक्ति संचार करके जगत को क्रमशः अभिव्यक्त करके तमोनुद (प्रलय कालीन अंधकार शक्ति) को विध्वस्त कर प्रकट हो गए उन्होने विविध प्रजा को सृष्टि की और उसमें वीर्य का संचार किया" इत्यादि। भगवद् गीता में भी इसी प्रकार - " मैं ही समस्त जगत की उत्पत्ति और प्रलय का कारण हूँ " मैं ही समस्त जगत का कारण हूँ, मुझसे ही सारा जगत प्रादुर्भूत होता है इत्यादि। महाभारत में भी " हे पितामह! स्थावर जंगममय यह सारा जगत कहाँ से उत्पन्न हुआ है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -921,6 +957,8 @@ Indeed, other Smṛitis like that of Manu declare the Brahman to be the sole cau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the Bhagavad-gitā, 
@@ -928,6 +966,19 @@ And the Bhagavad-gitā,
 > 'I am the origin and the dissolution of the whole Universe' (VII, 6). 
 
 > 'I am the origin of all; everything proceeds from me' (X, 8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Manu I. 5-8.)719 In the Bhagavadgitā, also, there is the following passage to the same effect: "I am the source as well as the destruction of the whole world" (B. G. VII. 6.); and "I am the source of all beings and everything proceeds from Me." (B. G. X. 8.)
+
+> **Note 719:** The passage from Manu is cited to indicate that the duties later laid down are intended to be of the nature of the worship of the Lord, who is the cause of the universe. Manu starts with a discourse on the Lord as a necessary preliminary to an account of the duties and rituals which constitute His worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एवं प्रलय काल में कहाँ रहता है ?"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -943,18 +994,6 @@ And the Bhagavad-gitā,
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कार्त्स्न्येन तत्त्व-पराणाम् अपि स्मृतीनाम् अनवकाशत्वं स्याद् इत्य् अभिप्रायेणाह - **भगवद्-गीतासु चे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Manu I. 5-8.)719 In the Bhagavadgitā, also, there is the following passage to the same effect: "I am the source as well as the destruction of the whole world" (B. G. VII. 6.); and "I am the source of all beings and everything proceeds from Me." (B. G. X. 8.)
-
-> **Note 719:** The passage from Manu is cited to indicate that the duties later laid down are intended to be of the nature of the worship of the Lord, who is the cause of the universe. Manu starts with a discourse on the Lord as a necessary preliminary to an account of the duties and rituals which constitute His worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एवं प्रलय काल में कहाँ रहता है ?"
 </details>
 </details>
 
@@ -983,6 +1022,8 @@ And the Bhagavad-gitā,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1013,12 +1054,7 @@ And Parāśara says,
 > he is the world.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-महाभारते **कुतस्सृष्टमिदं सर्वं जगत् स्थावरजङ्गमम्॥ प्रलये च कमभ्येति तन्मे ब्रूहि पितामह** (म.भा.शा.८.९.१०) इति पृष्ट आह – **नारायणो जगन्मूर्तिरनन्तात्मा सनातनः** (म.भा.शान्तिपर्व २.२.३) इति। तथा **तस्मादव्यक्तमुत्पन्नं विगुणं द्विजसत्तम** इति। (म.भा.शा.मोक्ष.) **अव्यक्तं पुरुषे ब्रह्मन्निष्क्रिये सम्प्रलीयते इति च। आह च भगवान्पराशरः विष्णोस्सकाशादुद्भूतं जगत्तत्रैव च स्थितम्। स्थितिसंयमकर्ताऽसौ जगतोऽस्य जगच्च सः** इति (वि.पु.१.१.३१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, in the Mahabharata, there are the following passages to the same effect: "Whence was all this world, immovable and movable, created? and to whom does it go at dissolution? Tell me all about this, grandfather.' (M. B. XII. 180. 1.) Having been thus questioned (by Yudhiṣhṭhira), he (Bhīṣhma) said: "Nārāyaṇa has the world for His body. He consists of countless selves and He is ancient." (M. B. XII. 180. 11). Similarly, there is the passage: "O thou best among the twice-born (i.e. Nārada), the avyakta characterised by the three qualities (of sattva, rajas and tamas) was born out of that (Puruṣha) (M.B. XII. 342. 32)-and also the passage: "O Brahmin (Narada), the avyakta is fully absorbed into the Puruṣha, who is destitute of actions" (M.B. XII. 347. 31). The venerable Parāśara also says the same thing in the passage: "The world was born out of Vishnu and is existent in Him alone. He is the preserver and controller of the world. And He is Himself the world."
 </details>
@@ -1026,6 +1062,12 @@ Again, in the Mahabharata, there are the following passages to the same effect: 
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा पूछने पर उत्तर "अनंतमूर्ति सनातन नारायण ही जगत रूपी मूत्ति हैं " तथा "हे द्विजसत्तम, उससे त्रिगुणात्मक अव्यक्त ( प्रकृति का उद्भव हुआ, वह अव्यक्त, निष्क्रिय और निरवयव नारायण में विलीन हो जाता है। ऐसा ही भगवान पराशर विष्णु पुराण में कहते हैं- "यह जगत विष्णु से उत्पन्न है एवं उन्ही में अवस्थित है, वे ही इस जगत के संयामक है, यह जगत उन्ही का रूप है” इत्यादि, आपस्तम्ब स्मृति में भी जैसे - " ये सारे प्राणी, सर्वान्तरयामी, अविनश्वर निष्पाप (विष्णु) के शरीर हैं “सारे शरीर उन्हीं से प्रकट हुए हैं, वह परमात्मा ही मूल और निर्विकार हैं एवं वही नित्य हैं" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+महाभारते **कुतस्सृष्टमिदं सर्वं जगत् स्थावरजङ्गमम्॥ प्रलये च कमभ्येति तन्मे ब्रूहि पितामह** (म.भा.शा.८.९.१०) इति पृष्ट आह – **नारायणो जगन्मूर्तिरनन्तात्मा सनातनः** (म.भा.शान्तिपर्व २.२.३) इति। तथा **तस्मादव्यक्तमुत्पन्नं विगुणं द्विजसत्तम** इति। (म.भा.शा.मोक्ष.) **अव्यक्तं पुरुषे ब्रह्मन्निष्क्रिये सम्प्रलीयते इति च। आह च भगवान्पराशरः विष्णोस्सकाशादुद्भूतं जगत्तत्रैव च स्थितम्। स्थितिसंयमकर्ताऽसौ जगतोऽस्य जगच्च सः** इति (वि.पु.१.१.३१)
 </details>
 </details>
 
@@ -1044,6 +1086,8 @@ Again, in the Mahabharata, there are the following passages to the same effect: 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus also Āpastamba, 
@@ -1060,6 +1104,21 @@ and
 > (Dharmasū. I, 8, 22, 4; 23, 2).--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(V.P. I. 1. 35)720
+
+Āpastamba also says the same thing in the passage beginning with "All the living beings are themselves the body of Him who is in the interior of all beings, who is incapable of being killed and who is free from sin" (Ap. Dh. I. 22. 4), and ending with "Therefore all beings spring from Him as (His) bodies; He is the source; He is everlasting; He is eternal."
+
+> **Note 720:** See Note 704 for the quotations from the Mahabharata, and Note, 107, Vol. I, for the passage from the Vishnu purana.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कपिल स्मृति के अनुसार वेदांत वाक्यों का निर्णय किया जाएगा तो, उक्त सभी स्मृतियां निर्विषय हो जाएंगी, तब तो महान् दोष होगा।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **आह चापस्तम्बः पूः प्राणिनस्सर्व एव गुहाशयस्य अहन्यमानस्य विकल्मषस्य** (आप.धर्म.२२.१.२) इत्यारभ्य **तस्मात्कायाः प्रभवन्ति सर्वे स मूलं शाश्वतिकस्स नित्यः** (आप.धर्म.२३.१.२) इति ॥
@@ -1074,20 +1133,6 @@ and
 काय-शब्दस्य भगवच्-छरीर-परत्व-दर्शनार्थं च "**पूः प्राणिन**" इति वाक्यम् उपात्तम् ।  
 पूः - पुरम्, शरीरम् इत्य् अर्थः ।  
 यथा भट्ट-हलायुधः - "अङ्गं वपुर् वर्ष्म पुरं प्रतीकम्" इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(V.P. I. 1. 35)720
-
-Āpastamba also says the same thing in the passage beginning with "All the living beings are themselves the body of Him who is in the interior of all beings, who is incapable of being killed and who is free from sin" (Ap. Dh. I. 22. 4), and ending with "Therefore all beings spring from Him as (His) bodies; He is the source; He is everlasting; He is eternal."
-
-> **Note 720:** See Note 704 for the quotations from the Mahabharata, and Note, 107, Vol. I, for the passage from the Vishnu purana.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कपिल स्मृति के अनुसार वेदांत वाक्यों का निर्णय किया जाएगा तो, उक्त सभी स्मृतियां निर्विषय हो जाएंगी, तब तो महान् दोष होगा।
 </details>
 </details>
 
@@ -1113,6 +1158,8 @@ and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the question as to the meaning of the Vedānta-texts were to be settled by means of Kapila's Smr̥ti, we should have to accept the extremely undesirable conclusion that all the Smr̥tis quoted are of no authority.
@@ -1129,6 +1176,21 @@ are composed by the most competent and trustworthy persons
 and aim at supporting that doctrine, are irrelevant; 
 
 and it is for this reason that Kapila's Smr̥ti which contains a doctrine opposed to Scripture must be disregarded.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Ap. Dh. I. 23. 2) 721
+
+If the definite determination of the teachings of the Vedanta is arrived at with the help of the Smṛiti of Kapila, then the great evil of lack of scope of all these The meaning is this. No doubt, inasmuch as the Vedanta passages aim at establishing the entity which is beyond the range of the competency of direct perception and all other means of knowledge, therefore, for the purpose of elucidating that entity, there is need of supporting and supplementing again the meaning (of the Vedanta) for the beginners whose knowledge is very little. Nevertheless, lack of scope should not accrue to many Smṛitis, which, following the teaching of that (Vedanta), have been composed by those who are most faithful and authoritative, and which have been promulgated for supporting and supplementing that meaning.
+
+> **Note 721:** The passage from Āpastamba not merely describes creation from the Brahman; it also teaches the relationship of body and soul between Him and the world, other Smṛitis (as aids and supplements) to the Vedanta will accrue.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कहने का तात्पर्य यह है कि यद्यपि समस्त वेदांत, प्रत्यक्षादि प्रमाणों से अतीत परमात्मा के प्रतिपादन में तत्पर हैं, तथापि अल्पज्ञों के लिए इसका विशदीकरण आवश्यक है। वेदांत अर्थं का अनुसरण करने वाली आप्ततम ( कपिल से भी अधिक मान्य) वेदांत तत्त्व के उपबृंहण में संलग्न स्मृतियाँ निर्विषय न हो जायें, इसलिए भी, वेदांतविरुद्ध कपिल स्मृति उपेक्षणीय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1186,20 +1248,6 @@ and it is for this reason that Kapila's Smr̥ti which contains a doctrine oppose
 आप्ततम-प्रणीत--न्यायानुगृहीतानेक-स्मृत्य्-अनुगृहीत-श्रुतिर्  
 आप्त-मात्रोक्त--न्याय-विरुद्धैक-स्मृत्य्-अनुगृहीत-श्रुतेर् अपि प्रबलेति सङ्ग्रहोक्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Ap. Dh. I. 23. 2) 721
-
-If the definite determination of the teachings of the Vedanta is arrived at with the help of the Smṛiti of Kapila, then the great evil of lack of scope of all these The meaning is this. No doubt, inasmuch as the Vedanta passages aim at establishing the entity which is beyond the range of the competency of direct perception and all other means of knowledge, therefore, for the purpose of elucidating that entity, there is need of supporting and supplementing again the meaning (of the Vedanta) for the beginners whose knowledge is very little. Nevertheless, lack of scope should not accrue to many Smṛitis, which, following the teaching of that (Vedanta), have been composed by those who are most faithful and authoritative, and which have been promulgated for supporting and supplementing that meaning.
-
-> **Note 721:** The passage from Āpastamba not merely describes creation from the Brahman; it also teaches the relationship of body and soul between Him and the world, other Smṛitis (as aids and supplements) to the Vedanta will accrue.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कहने का तात्पर्य यह है कि यद्यपि समस्त वेदांत, प्रत्यक्षादि प्रमाणों से अतीत परमात्मा के प्रतिपादन में तत्पर हैं, तथापि अल्पज्ञों के लिए इसका विशदीकरण आवश्यक है। वेदांत अर्थं का अनुसरण करने वाली आप्ततम ( कपिल से भी अधिक मान्य) वेदांत तत्त्व के उपबृंहण में संलग्न स्मृतियाँ निर्विषय न हो जायें, इसलिए भी, वेदांतविरुद्ध कपिल स्मृति उपेक्षणीय है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,9 +1258,24 @@ If the definite determination of the teachings of the Vedanta is arrived at with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The support required is elucidation of the sense conveyed by Scripture, and this clearly cannot be effected by means of a Smr̥ti contradicting Scripture.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the Smṛiti of Kapila, whose teaching is opposed to the scripture, has to be disregarded. To support and supplement (the Vedanta) means to elucidate the meaning taught in the Śruti. And that is not possible to bring about by means of a Smṛiti, whose teaching is opposed to the scripture.722
+
+> **Note 722:** The main pūrvapakṣha arguments are: (i) that the obscure and contradictory Vedanta texts have to be understood only in the light of the Smṛiti of Kapila, which has no scope any. where else, and of the stray texts which support them; (ii) that Kapila is a sage whose teachings are authoritative; (iii) and that Manu and others who teach differently are authoritative only in respect of the duties and rituals enjoined by them. The answer is (i) that while Kapila is a sage with some authority, Manu and others are most authoritative; (ii) that, as against the single Smṛiti of Kapila, there are many Smṛitis by Manu and others; (ii) that the teachings of these are authoritative not merely in respect of duties and rituals but also in respect of philosophy and metaphysics. (iv) that the stray texts on which the Sāṅkhya relies are those which are apparently at variance with the numerous other texts so far interpreted in accordance with various principles of interpretation by the Vedanta-Sūtras; and (v) that even these stray texts have to be understood in harmony with the rest.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति प्रतिपादित अर्थ के विशदीकरण को ही उपबृंहण कहते हैं। वह उपबृंहण, विरुद्धार्थं प्रतिपादिका स्मृति से होना संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1231,18 +1294,6 @@ The support required is elucidation of the sense conveyed by Scripture, and this
 **विरुद्धार्थया** - न्यायानुगुण-स्मृत्य्-अनुगृहीत-श्रुति-विरुद्धार्थया ।  
 उपबृंहणानुपपत्तिर् दूषणम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the Smṛiti of Kapila, whose teaching is opposed to the scripture, has to be disregarded. To support and supplement (the Vedanta) means to elucidate the meaning taught in the Śruti. And that is not possible to bring about by means of a Smṛiti, whose teaching is opposed to the scripture.722
-
-> **Note 722:** The main pūrvapakṣha arguments are: (i) that the obscure and contradictory Vedanta texts have to be understood only in the light of the Smṛiti of Kapila, which has no scope any. where else, and of the stray texts which support them; (ii) that Kapila is a sage whose teachings are authoritative; (iii) and that Manu and others who teach differently are authoritative only in respect of the duties and rituals enjoined by them. The answer is (i) that while Kapila is a sage with some authority, Manu and others are most authoritative; (ii) that, as against the single Smṛiti of Kapila, there are many Smṛitis by Manu and others; (ii) that the teachings of these are authoritative not merely in respect of duties and rituals but also in respect of philosophy and metaphysics. (iv) that the stray texts on which the Sāṅkhya relies are those which are apparently at variance with the numerous other texts so far interpreted in accordance with various principles of interpretation by the Vedanta-Sūtras; and (v) that even these stray texts have to be understood in harmony with the rest.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति प्रतिपादित अर्थ के विशदीकरण को ही उपबृंहण कहते हैं। वह उपबृंहण, विरुद्धार्थं प्रतिपादिका स्मृति से होना संभव नहीं है।
-</details>
 </details>
 
 ## मन्वादिस्मतीनां परमपुरुषाराधनरूपधर्मप्रतिपादकता
@@ -1257,12 +1308,26 @@ Therefore, the Smṛiti of Kapila, whose teaching is opposed to the scripture, h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it of any avail to plead, as the Pūrvapakshin does, that Manu and other Smr̥tis of the same kind fulfil in any case the function of elucidating the acts of religious duty enjoined in the karmakāṇda.  
 For if they enjoin acts of religious duty as means to win the favour of the Supreme Person  
 but do not impress upon us the idea of that Supreme Person himself who is to be pleased by those acts,  
 they are also not capable of impressing upon us the idea of those acts themselves.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the scope for these other Smṛitis does not arise from their elucidating the section in the earlier part (of the Vedanta) relating to the religious duties, because these (Smṛitis) lay down the religious duties as constituting the worship of the Supreme Person who is (also) the Supreme Brahman. If they do not propound the Supreme Person, who forms the object of worship, it is not possible for them to propound the religious duties which constitute His worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक मात्र कर्म काण्ड के धर्माशा के प्रतिपादन से ही, मनुआदि स्मृतियों की सार्थकता हो, ऐसा कहना असंगत है, परब्रह्म परमात्मा की उपासना के उद्देश्य से ही धर्म का प्रतिपादन करने वाली ये स्मृतियाँ हैं, यदि इन स्मृतियों में आराध्य परमपुरुष का प्रतिपादन किया न गया होता तो
+आराधनारूपी धर्म के प्रतिपादन का क्या अर्थ होता ? अर्थात् बिना परब्रह्म के प्रतिपादन के आराधनारूपी धर्म का प्रतिपादन हो नहीं सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1288,17 +1353,6 @@ they are also not capable of impressing upon us the idea of those acts themselve
 श्रुत-हानाश्रुत-कल्पनानुपपत्त्या  
 पर-ब्रह्मणि तासां तात्पर्यम् अस्तीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the scope for these other Smṛitis does not arise from their elucidating the section in the earlier part (of the Vedanta) relating to the religious duties, because these (Smṛitis) lay down the religious duties as constituting the worship of the Supreme Person who is (also) the Supreme Brahman. If they do not propound the Supreme Person, who forms the object of worship, it is not possible for them to propound the religious duties which constitute His worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक मात्र कर्म काण्ड के धर्माशा के प्रतिपादन से ही, मनुआदि स्मृतियों की सार्थकता हो, ऐसा कहना असंगत है, परब्रह्म परमात्मा की उपासना के उद्देश्य से ही धर्म का प्रतिपादन करने वाली ये स्मृतियाँ हैं, यदि इन स्मृतियों में आराध्य परमपुरुष का प्रतिपादन किया न गया होता तो
-आराधनारूपी धर्म के प्रतिपादन का क्या अर्थ होता ? अर्थात् बिना परब्रह्म के प्रतिपादन के आराधनारूपी धर्म का प्रतिपादन हो नहीं सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1319,6 +1373,8 @@ Moreover, the scope for these other Smṛitis does not arise from their elucidat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That it is the character of all religious acts to win the favour of the Supreme Spirit, Smr̥ti distinctly declares,
@@ -1328,6 +1384,19 @@ That it is the character of all religious acts to win the favour of the Supreme 
 'Let a man meditate on Nārāyaṇa, the divine one, at all works, such as bathing and the like; he will then reach the world of Brahman and not return hither' (Daksha-smr̥ti);
 
 and 'Those men with whom, intent on their duties, thou art pleased, O Lord, they pass beyond all this Māya and find Release for their souls' (Vi. Pu.).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, it is taught in the following passages of (these) Smṛitis that all works possess the characteristic of constituting the worship of the Supreme Person: "He, out of whom proceeds the activity of beings and by whom all these is pervaded, by worshipping Him by means of his own religious works, man obtains perfection (B. G. XVIII. 46); "Even in the case of bathing and other actions, one should contemplate upon the Lord Nārāyaṇa. One thus obtains the world of the Brahman and does not return to the world again" (Daksha-smṛiti); and "O Lord, there are these people who are devoted to their own religious duties; and when You are worshipped by such people, they transcend all this māyā, so as to obtain their own final freedom." (V.P. V. 30. 16).
+
+Moreover, the scope for these (Smṛitis) does not arise, from their propounding the religious rites which form the means of obtaining the fruits of saṁsāra in this and the other world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी कर्मों को, परमपुरुष की आराधना के साधन रूप से स्मृतियों में स्पष्ट वर्णन किया गया है - " जिनसे समस्तभूतों की उत्पत्ति है, एवं जो समस्त जगत में व्याप्त है, मनुष्य अपने अधिकारानुसार कर्मों से उनकी आराधना करके, सिद्धि (मोक्ष) प्राप्त करते हैं " स्नानादि कर्मों में नारायण काध्यान करना चाहिए, ऐसा करने वाले ब्रह्मलोक की प्राप्ति करते हैं, फिर कभी इसलोक में नहीं लौटते "हे प्रभु जो अपने अधिकारानुसार कर्मों में आरूढ रहकर आपकी आराधना करते हैं, वे माया से मुक्त होने के लिए ही ऐसा करते हैं। " इत्यादि, ऐहिक व पारलौकिक, सांसारिक फलों के साधन रूप कर्मों का प्रतिपादन करने के कारण ही, स्मृतियों की सार्थकता हो ऐसा नहीं कहा जा सकता, वस्तुतः परमपुरुष आराधना ही इन समस्त कर्मों का स्वरूप है जैसा कि " जो भक्ति और श्रद्धा से अन्य देवताओं की आराधना करते हैं, वे भी मेरी ही, विधिरहित पूजा करते हैं " मैं ही समस्त यज्ञों का भोक्ता और स्वामी हूँ किन्तु साधक मुझे भली भाँति नहीं जानते इसलिए पतित होते हैं, "हे सर्वदेवमय अच्युत! आप सदा समस्त यज्ञों द्वारा अर्चित होते हैं, एकमात्र आपही देवरूप धारण करके यज्ञीय और श्राद्धीय द्रव्य को ग्रहण करते हैं " इत्यादि से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1348,18 +1417,6 @@ and 'Those men with whom, intent on their duties, thou art pleased, O Lord, they
 इतिहास-पुराणयोः कर्म-कीर्तनं भगवद्-उपासनाङ्गत्वेन,  
 धर्म-शास्त्रेषु ब्रह्म-कीर्तनं कर्माराध्यत्वेनेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, it is taught in the following passages of (these) Smṛitis that all works possess the characteristic of constituting the worship of the Supreme Person: "He, out of whom proceeds the activity of beings and by whom all these is pervaded, by worshipping Him by means of his own religious works, man obtains perfection (B. G. XVIII. 46); "Even in the case of bathing and other actions, one should contemplate upon the Lord Nārāyaṇa. One thus obtains the world of the Brahman and does not return to the world again" (Daksha-smṛiti); and "O Lord, there are these people who are devoted to their own religious duties; and when You are worshipped by such people, they transcend all this māyā, so as to obtain their own final freedom." (V.P. V. 30. 16).
-
-Moreover, the scope for these (Smṛitis) does not arise, from their propounding the religious rites which form the means of obtaining the fruits of saṁsāra in this and the other world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी कर्मों को, परमपुरुष की आराधना के साधन रूप से स्मृतियों में स्पष्ट वर्णन किया गया है - " जिनसे समस्तभूतों की उत्पत्ति है, एवं जो समस्त जगत में व्याप्त है, मनुष्य अपने अधिकारानुसार कर्मों से उनकी आराधना करके, सिद्धि (मोक्ष) प्राप्त करते हैं " स्नानादि कर्मों में नारायण काध्यान करना चाहिए, ऐसा करने वाले ब्रह्मलोक की प्राप्ति करते हैं, फिर कभी इसलोक में नहीं लौटते "हे प्रभु जो अपने अधिकारानुसार कर्मों में आरूढ रहकर आपकी आराधना करते हैं, वे माया से मुक्त होने के लिए ही ऐसा करते हैं। " इत्यादि, ऐहिक व पारलौकिक, सांसारिक फलों के साधन रूप कर्मों का प्रतिपादन करने के कारण ही, स्मृतियों की सार्थकता हो ऐसा नहीं कहा जा सकता, वस्तुतः परमपुरुष आराधना ही इन समस्त कर्मों का स्वरूप है जैसा कि " जो भक्ति और श्रद्धा से अन्य देवताओं की आराधना करते हैं, वे भी मेरी ही, विधिरहित पूजा करते हैं " मैं ही समस्त यज्ञों का भोक्ता और स्वामी हूँ किन्तु साधक मुझे भली भाँति नहीं जानते इसलिए पतित होते हैं, "हे सर्वदेवमय अच्युत! आप सदा समस्त यज्ञों द्वारा अर्चित होते हैं, एकमात्र आपही देवरूप धारण करके यज्ञीय और श्राद्धीय द्रव्य को ग्रहण करते हैं " इत्यादि से ज्ञात होता है।
-</details>
 </details>
 
 ## उक्त-स्मृतीनां साधकत्व-शङ्का-तत्परिहारौ
@@ -1373,9 +1430,12 @@ Moreover, the scope for these (Smṛitis) does not arise, from their propounding
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that Manu and similar Smr̥tis have a function in so far as setting forth works (not aiming at final Release but) bringing about certain results included in transmigratory existence, whether here on earth or in a heavenly world;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1408,19 +1468,22 @@ Nor can it be said that Manu and similar Smr̥tis have a function in so far as s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the essential character of those works also is to please the highest Person.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the essential nature of those works also is to constitute the worship of the Supreme Person.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यतस्तेषामपि कर्मणां परमपुरुषाराधनत्वमेव स्वरूपम्; 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the essential nature of those works also is to constitute the worship of the Supreme Person.
 </details>
 </details>
 
@@ -1436,9 +1499,17 @@ For the essential nature of those works also is to constitute the worship of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As is said in the Bhagavad-gītā (IX, 23, 24); 'Even they who devoted to other gods worship them with faith, worship me, against ordinance.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this effect, it has been said: "And they, too, who are devoted to the worship of other deities and who are endowed with faith, even they, O son of Kunti, worship Me alone, though not in conformity with the scripture.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1447,11 +1518,6 @@ As is said in the Bhagavad-gītā (IX, 23, 24); 'Even they who devoted to other 
 
 > येऽप्यन्यदेवताभक्ता यजन्ते श्रद्धयाऽन्विताः।  
 तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this effect, it has been said: "And they, too, who are devoted to the worship of other deities and who are endowed with faith, even they, O son of Kunti, worship Me alone, though not in conformity with the scripture.
 </details>
 </details>
 
@@ -1468,9 +1534,17 @@ To this effect, it has been said: "And they, too, who are devoted to the worship
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For I am the enjoyer and the Lord of all sacrifices; but they know me not in truth and hence they fall,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+I am also indeed the enjoyer as well as the Lord of all sacrifices. They do not however know Me in reality. Therefore, they fall." (B. G. IX. 23. 24).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1480,11 +1554,6 @@ For I am the enjoyer and the Lord of all sacrifices; but they know me not in tru
 (भ.गी.९.२३,२४) 
 
 इति; 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-I am also indeed the enjoyer as well as the Lord of all sacrifices. They do not however know Me in reality. Therefore, they fall." (B. G. IX. 23. 24).
 </details>
 </details>
 
@@ -1503,9 +1572,17 @@ I am also indeed the enjoyer as well as the Lord of all sacrifices. They do not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'Thou art ever worshipped by me with sacrifices; thou alone, bearing the form of pitr̥s and of gods, enjoyest all the offerings made to either.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To a similar effect is the passage: "Oh! You, the Undecaying One, consist of all the gods; daily You are worshipped by means of sacrifices. You are the only eater of the offerings to the gods and of the offerings to the manes. You bear the forms of both the gods and the manes."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1516,11 +1593,6 @@ and 'Thou art ever worshipped by me with sacrifices; thou alone, bearing the for
 (वि.पु.५.२०.९७) 
 
 इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To a similar effect is the passage: "Oh! You, the Undecaying One, consist of all the gods; daily You are worshipped by means of sacrifices. You are the only eater of the offerings to the gods and of the offerings to the manes. You bear the forms of both the gods and the manes."
 </details>
 </details>
 
@@ -1538,9 +1610,24 @@ To a similar effect is the passage: "Oh! You, the Undecaying One, consist of all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor finally can we admit the contention that it is rational to interpret the Vedánta-texts in accordance with Kapila's Smr̥ti because Kapila, in the Śvetāśvatara text, is referred to as a competent person. For from this it would follow that, as Br̥haspati is, in Śruti and Smr̥ti, mentioned as a pattern of consummate wisdom, Scripture should be interpreted in agreement with the openly materialistic and atheistic Smr̥ti composed by that authority.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(V.P. V. 20. 97).
+
+What has been already stated above to the effect that because "Kapila was born as a sage" (Śvet. Up. V. 2), he has been spoken of as being faithful and authoritative, and that therefore it is right to determine the meaning of the Vedanta in accordance with that (Smṛiti)-this is not right. For Bṛihaspati has been spoken of in all the scriptures and Smṛitis as the finest example of those who are unsurpassed in the knowledge; therefore, can room be given for the determination of the meaning of the scripture with the help of the system of materialism promulgated by him?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि शास्त्रों में "ऋषि प्रसूतं कपिलम्, इत्यादि कह कर कपिल की आप्त रूप से प्रशंसा की गई है, इसलिए उनकी स्मृति के वो अनुसार वेदांतार्थ का व्यवस्थापन करना उचित है, यह कथन भी असंगत है, ऐसा मानोगे तो, सर्वश्रेष्ठ ज्ञानियों के अग्रगण्य परं बुद्धिमान वृहस्पति का श्रुतिस्मृतियों में बड़ी प्रतिष्ठा के साथ उल्लेख किया गया है, उनके लोकायत (नास्तिक) सिद्धान्त के अनुसार भी वेदांतों का सामंजस्य करना पड़ेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1566,18 +1653,6 @@ Nor finally can we admit the contention that it is rational to interpret the Ved
 तद्-वद् एव कपिल-स्मृतिर् अपि विरुद्धांशे त्याज्या,  
 तथा "औदुम्बरी सर्वा वेष्टयितव्ये"त्य् अत्र च निर्णीतं तद्-वद् इति परिहारः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(V.P. V. 20. 97).
-
-What has been already stated above to the effect that because "Kapila was born as a sage" (Śvet. Up. V. 2), he has been spoken of as being faithful and authoritative, and that therefore it is right to determine the meaning of the Vedanta in accordance with that (Smṛiti)-this is not right. For Bṛihaspati has been spoken of in all the scriptures and Smṛitis as the finest example of those who are unsurpassed in the knowledge; therefore, can room be given for the determination of the meaning of the scripture with the help of the system of materialism promulgated by him?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि शास्त्रों में "ऋषि प्रसूतं कपिलम्, इत्यादि कह कर कपिल की आप्त रूप से प्रशंसा की गई है, इसलिए उनकी स्मृति के वो अनुसार वेदांतार्थ का व्यवस्थापन करना उचित है, यह कथन भी असंगत है, ऐसा मानोगे तो, सर्वश्रेष्ठ ज्ञानियों के अग्रगण्य परं बुद्धिमान वृहस्पति का श्रुतिस्मृतियों में बड़ी प्रतिष्ठा के साथ उल्लेख किया गया है, उनके लोकायत (नास्तिक) सिद्धान्त के अनुसार भी वेदांतों का सामंजस्य करना पड़ेगा।
-</details>
 </details>
 
 ## कपिलस्मृतेः भ्रान्तिमूलत्वोपपादनम्
@@ -1594,9 +1669,22 @@ What has been already stated above to the effect that because "Kapila was born a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, it may here be said, the Vedānta-texts should after all be interpreted in agreement with Kapila's Smr̥ti, for the reason that Kapila had through the power of his concentrated meditation (yoga) arrived at an insight into truth.--To this objection the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may again be objected that, inasmuch as Kapila possessed through the power of his yoga the knowledge of the truth of things, therefore, the meaning of the Vedanta has to be determined according to his Smṛiti. Therefore, he (the Sutrākāra) makes the following reply thereto :
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका उत्तर देते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1617,16 +1705,6 @@ But, it may here be said, the Vedānta-texts should after all be interpreted in 
 मन्व्-आदीनां धर्म-प्रवर्तनादिष्व् अन्य-परत्वान् न योगावसरः,  
 कपिलस् तु योग-साक्षात्-कृतार्थ-तत्त्व इति तत्-स्मृतिर् आदरणीयेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may again be objected that, inasmuch as Kapila possessed through the power of his yoga the knowledge of the truth of things, therefore, the meaning of the Vedanta has to be determined according to his Smṛiti. Therefore, he (the Sutrākāra) makes the following reply thereto :
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसका उत्तर देते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1636,21 +1714,24 @@ It may again be objected that, inasmuch as Kapila possessed through the power of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2. And on account of the non-perception (of truth on the part) of others.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**१४०. इतरेषां चानुपलब्धेः ॥ २–१–२ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 2. Itareṣhāṁ chānupalabdheḥ (140)**
 
 Because, however, of there having been no percepts (of the pradhāna as the cause) on the part of others (like Manu etc.)
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**१४०. इतरेषां चानुपलब्धेः ॥ २–१–२ ॥**
 </details>
 </details>
 
@@ -1670,11 +1751,27 @@ Because, however, of there having been no percepts (of the pradhāna as the caus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'and' in the Sūtra has the force of 'but,' being meant to dispel the doubt raised.
 
 There are many other authors of Smr̥tis, such as Manu, who through the power of their meditation had attained insight into the highest truth, and of whom it is known from Scripture that the purport of their teaching was a salutary medicine to the whole world ('whatever Manu said that was medicine'). Now, as these R̥shis did not see truth in the way of Kapila, we conclude that Kapila's view, which contradicts Scripture, is founded on error, and cannot therefore be used to modify the sense of the Vedānta-texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'cha' (which usually means "and") has here the sense of the adversative particle, 'tu' (which means but', 'however', or 'on the contrary') and is intended to dispel the doubt raised above. The 'others' 723 are Manu and many others who, through the greatness of yoga, had direct perception of the truth of the higher and lower realities, and are celebrated in the scriptural text, "Whatsoever Manu said, that is medicinal " (Taitt. Samh. II. 2. 10. 2), as having given utterance to words which form the medicine to the world (for the disease of saṁsāra). They have no perception of true knowledge as seen by Kapila. Therefore, the perception of Kapila, which is opposed to scripture, is based on error. Consequently, it is an established conclusion that the meaning of the Vedanta as aforesaid is incapable of being disturbed by means of that (perception of Kapila).
+
+> **Note 723:** According to Śaṅkara this Sūtra refers to 'other' principles than the pradhāna of the Sāṅkhya, namely, mahat etc. which are not known from the world or from the Vedas. These 'effects' being imaginary, their cause, the pradhāna, also is imaginary.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ "च" शब्द "तु " शब्द का समानार्थक है, जो कि की गई शंका की निवृत्ति के उद्देश्य से प्रयोग किया गया है। अन्यान्य मनु आदि अनेक महात्माओं ने अपने अर्जित यौगिक बल से परतत्त्व (ईश्वर) और
+अपरतत्त्व (जगत) का यथार्थ रूप से साक्षात् करके, अपने अर्जित ज्ञान को जगत के लिए औषधिरूप से प्रस्तुत किया "जो कुछ भी मनु कहता है वह औषध रूप है " इत्यादि। उन्हीं मनु आदि के ग्रन्थों में कहा गया है कि कपिल के उपदेश से अनुरूप तत्त्व की उपलब्धि नहीं होती इसलिए कपिल की उपलब्धि (तत्त्व चिन्तन प्रणाली) श्रुति विरुद्ध और भ्रांति मूलक है। इसलिए वेदांतार्थ के यथार्थ स्वरूप को, उसके आधार पर, अन्यथा नहीं किया जा सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1702,19 +1799,6 @@ There are many other authors of Smr̥tis, such as Manu, who through the power of
 तद्-रहितस्य योगो न समीचीनः, स-रजस्-तमस्कत्वात् ।  
 इति स्मृत्य्-अधिकरणम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'cha' (which usually means "and") has here the sense of the adversative particle, 'tu' (which means but', 'however', or 'on the contrary') and is intended to dispel the doubt raised above. The 'others' 723 are Manu and many others who, through the greatness of yoga, had direct perception of the truth of the higher and lower realities, and are celebrated in the scriptural text, "Whatsoever Manu said, that is medicinal " (Taitt. Samh. II. 2. 10. 2), as having given utterance to words which form the medicine to the world (for the disease of saṁsāra). They have no perception of true knowledge as seen by Kapila. Therefore, the perception of Kapila, which is opposed to scripture, is based on error. Consequently, it is an established conclusion that the meaning of the Vedanta as aforesaid is incapable of being disturbed by means of that (perception of Kapila).
-
-> **Note 723:** According to Śaṅkara this Sūtra refers to 'other' principles than the pradhāna of the Sāṅkhya, namely, mahat etc. which are not known from the world or from the Vedas. These 'effects' being imaginary, their cause, the pradhāna, also is imaginary.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ "च" शब्द "तु " शब्द का समानार्थक है, जो कि की गई शंका की निवृत्ति के उद्देश्य से प्रयोग किया गया है। अन्यान्य मनु आदि अनेक महात्माओं ने अपने अर्जित यौगिक बल से परतत्त्व (ईश्वर) और
-अपरतत्त्व (जगत) का यथार्थ रूप से साक्षात् करके, अपने अर्जित ज्ञान को जगत के लिए औषधिरूप से प्रस्तुत किया "जो कुछ भी मनु कहता है वह औषध रूप है " इत्यादि। उन्हीं मनु आदि के ग्रन्थों में कहा गया है कि कपिल के उपदेश से अनुरूप तत्त्व की उपलब्धि नहीं होती इसलिए कपिल की उपलब्धि (तत्त्व चिन्तन प्रणाली) श्रुति विरुद्ध और भ्रांति मूलक है। इसलिए वेदांतार्थ के यथार्थ स्वरूप को, उसके आधार पर, अन्यथा नहीं किया जा सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1724,9 +1808,12 @@ The word 'cha' (which usually means "and") has here the sense of the adversative
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here finishes the adhikaraṇa treating of 'Smr̥ti.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

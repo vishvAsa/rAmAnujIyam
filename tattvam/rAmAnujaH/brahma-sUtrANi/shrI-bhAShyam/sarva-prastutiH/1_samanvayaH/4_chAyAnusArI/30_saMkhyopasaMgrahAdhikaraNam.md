@@ -12,12 +12,9 @@ title = "३० संख्योपसंग्रहाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अधिकरणार्थः – कापिलमतानङ्गीकारेऽपि पञ्चजनशब्दार्थसिद्धिः
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa III — Sāṅkhyopasaṅgrahādhikaraṇa**
 </details>
@@ -25,6 +22,12 @@ title = "३० संख्योपसंग्रहाधिकरणम्"
 <details><summary>ललित-कृष्णः</summary>
 
 **३. संख्योपसंग्रहाधिकरण**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अधिकरणार्थः – कापिलमतानङ्गीकारेऽपि पञ्चजनशब्दार्थसिद्धिः
 </details>
 </details>
 
@@ -37,9 +40,19 @@ title = "३० संख्योपसंग्रहाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. Not from the mention of the number even, on account of the diversity and of the excess.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Na saṅkhyopasaṅgrahādapi nānābhāvādatirekāchcha (120)**
+
+Even accepting the number (to be the same as that known to the Sāṅkhyas) still, they (i.e., the principles of the universe according to the Sāṅkhyas) are not (taught here); because they are different (from those that are given in the context here), and because also these (latter) exceed (the former in number).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -50,13 +63,6 @@ title = "३० संख्योपसंग्रहाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **न संख्योपसङ्ग्रहाद् अपि नाना-भावाद् अतिरेकाच् च** ॥ १-४-११ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Na saṅkhyopasaṅgrahādapi nānābhāvādatirekāchcha (120)**
-
-Even accepting the number (to be the same as that known to the Sāṅkhyas) still, they (i.e., the principles of the universe according to the Sāṅkhyas) are not (taught here); because they are different (from those that are given in the context here), and because also these (latter) exceed (the former in number).
 </details>
 </details>
 
@@ -71,9 +77,24 @@ Even accepting the number (to be the same as that known to the Sāṅkhyas) stil
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vājasaneyins read in their text 'He in whom the five "five-people" and the ether rest, him alone I believe to be the Self; I, who know, believe him to be Brahman' (Br̥. Up. IV, 4, 17).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Vājasaneyins declare in their scriptures thus:—"He in whom the five pañchajanas (Note 645) (are established) and the element of ether is established, (is the Self);
+
+> **Note 645:** The term pañchajanas is regarded by the Sāṅkhyas as meaning "groups, each of which consists of five". The five groups of five are: (i) the senses, (ii) the organs of action, (iii) the five elements, (iv) the five rudimentary elements, and (v) the remaining five principles of the Sāṅkhyas. According to Rāmānuja, the term stands for "sense organs"—tvak or skin, eye, ear, anna (or nose and tongue), and mind.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाजसनेयी बृहदारण्यकोपनिषद् में कहा गया कि "पाँच, पांचजन और आकाश जिसपर प्रतिष्ठित हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -99,18 +120,6 @@ The Vājasaneyins read in their text 'He in whom the five "five-people" and the 
 
 विषयादिकम् आह - **वाजेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Vājasaneyins declare in their scriptures thus:—"He in whom the five pañchajanas (Note 645) (are established) and the element of ether is established, (is the Self);
-
-> **Note 645:** The term pañchajanas is regarded by the Sāṅkhyas as meaning "groups, each of which consists of five". The five groups of five are: (i) the senses, (ii) the organs of action, (iii) the five elements, (iv) the five rudimentary elements, and (v) the remaining five principles of the Sāṅkhyas. According to Rāmānuja, the term stands for "sense organs"—tvak or skin, eye, ear, anna (or nose and tongue), and mind.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाजसनेयी बृहदारण्यकोपनिषद् में कहा गया कि "पाँच, पांचजन और आकाश जिसपर प्रतिष्ठित हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -122,12 +131,9 @@ The Vājasaneyins declare in their scriptures thus:—"He in whom the five pañc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तमेवम्मन्य आत्मानं विद्वान्ब्रह्मामृतोऽमृतम् (बृ.३.४.१७) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 he who is other (than the gods), (viz., a man), who knows such Self to be the immortal Brahman, becomes immortal." (Bṛih. Up. IV. 4. 17).
 </details>
@@ -135,6 +141,12 @@ he who is other (than the gods), (viz., a man), who knows such Self to be the im
 <details><summary>ललित-कृष्णः</summary>
 
 उसी को आत्मा मानकर अमृत-स्वरूप ब्रह्मवेत्ता पुरुष अमर होते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तमेवम्मन्य आत्मानं विद्वान्ब्रह्मामृतोऽमृतम् (बृ.३.४.१७) इति।
 </details>
 </details>
 
@@ -147,9 +159,22 @@ he who is other (than the gods), (viz., a man), who knows such Self to be the im
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether this text be meant to set forth the categories as established in Kapila's doctrine, or not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether this mantra aims at teaching the principles postulated in the system of Kapila or not.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संदेह होता है कि — यह कापिल तंत्रोक्त तत्त्व का प्रतिपादक है या नहीं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -169,16 +194,6 @@ The doubt here arises whether this text be meant to set forth the categories as 
 
 यदा न विरोधी, यदा च निश्चयो न शक्यः, तदा ऽवान्तर-सङ्ख्यान्वय-निमित्त-सम्भवेन समासस्य समाहार-विषयतया पञ्च-पञ्चजन-शब्देन पञ्च-पञ्चकान्य् उच्यन्त इति पञ्चविंशति-तत्त्व-प्रतीतेर् अयं मन्त्रस् तन्त्र-सिद्ध-तत्त्व-प्रतिपादन-पर इति पूर्वः पक्षः ।  
 यदा आकाशस्य पृथङ्-निर्देशो ऽवान्तर-सङ्ख्यान्वय-निमित्त-विरोधी, वाक्य-शेषेण च प्राणादि-विषयत्व-निश्चयः शक्यः, तदा ऽवान्तर-सङ्ख्यान्वय-निमित्ताभावेन समासस्य सञ्ज्ञा-विषयतया पञ्च-पञ्चजन-शब्देन पञ्च पदार्था उच्यन्त इति पञ्चविंशति-तत्त्वाप्रतीतेर् अयं मन्त्रो न तन्त्र-सिद्ध-तत्त्व-प्रतिपादन-पर इति राद्धान्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether this mantra aims at teaching the principles postulated in the system of Kapila or not.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संदेह होता है कि — यह कापिल तंत्रोक्त तत्त्व का प्रतिपादक है या नहीं?
 </details>
 </details>
 
@@ -205,9 +220,22 @@ Here the doubt is raised whether this mantra aims at teaching the principles pos
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former view, on the ground that the word 'five-people,' qualified by the word 'five,' intimates the twenty-five categories of the Sānkhyas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps thought right to hold that it aims at teaching the principles postulated in the system (of Kapila). Why? Because from the word, 'pañcha-janas', as qualified by the word 'five', the twenty-five principles (which are known to the Sāṅkhyas) are made out.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कह सकते हैं कि सांख्य तत्त्व का ही प्रतिपादक है, क्योंकि इसमें पांच-पांच जनों का वर्णन विशेष रूप से किया गया है, जो कि सांख्योक्त पच्चीस तत्त्वों की ही प्रतीति कराता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -227,16 +255,6 @@ The Pūrvapakshin maintains the former view, on the ground that the word 'five-p
 सप्तर्षीणाम् एकैकस्य सप्तस्व् अन्यतमाभाववन् मनुष्याणां दानव-विशेषस्य च पञ्चस्व् अन्यतमत्वाभावेन सङ्ख्यान्वय-प्रतीत्य्-अनुपपत्तेः समास-सामर्थ्याभावः —  
 तथाप्य् अस्य तु पञ्चजन-शब्दस्य सङ्ख्या-प्रतीति-स्वारस्यानुरोधे सम्भवति तत्-परित्यागायोगात् सङ्ख्या-पूर्व-समासत्वं युक्तम् इत्य् अभिप्रेत्याह - **पञ्च-शब्द-विशेषिताद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps thought right to hold that it aims at teaching the principles postulated in the system (of Kapila). Why? Because from the word, 'pañcha-janas', as qualified by the word 'five', the twenty-five principles (which are known to the Sāṅkhyas) are made out.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कह सकते हैं कि सांख्य तत्त्व का ही प्रतिपादक है, क्योंकि इसमें पांच-पांच जनों का वर्णन विशेष रूप से किया गया है, जो कि सांख्योक्त पच्चीस तत्त्वों की ही प्रतीति कराता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -247,9 +265,22 @@ It is perhaps thought right to hold that it aims at teaching the principles post
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The compound 'five-people' (pañcajanāḥ) denotes groups of five beings, just as the term pañca-pūlyaḥ denotes aggregates of five bundles of grass.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. The compound word 'pañcha-janāḥ' denotes an aggregate;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पंचजनाः" पद समाहार समास विषयक है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -273,16 +304,6 @@ The compound 'five-people' (pañcajanāḥ) denotes groups of five beings, just 
 
 **समासः समाहार-विषय** इति — "पञ्चानां त्वा पञ्च-जनानाम्" इत्य् अत्र पञ्चजन-शब्दस्य समस्ततया एक-पद्य-दर्शनाद् इहाप्य् औचित्यतस् तत्-प्रतिपत्तेः, द्वितीय-पञ्च-शब्द-समभिव्याहार-बलेन इतर-पञ्च-शब्दस्य सङ्ख्या-परत्व-प्रतीतेः समाहार-समासत्वं स्वीक्रियत इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. The compound word 'pañcha-janāḥ' denotes an aggregate;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पंचजनाः" पद समाहार समास विषयक है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -292,17 +313,9 @@ What is said is this. The compound word 'pañcha-janāḥ' denotes an aggregate;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-पञ्चानां जनानां समूहाः पञ्चजनाः;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-तत्-फलम् आह - **पञ्चानाम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 that is, a number of collections consisting of five principles each are the pañchajanāḥ: like the word 'pañchapūlyaḥ' (which denotes a number of collections, each consisting of five small bundles of straw).
 </details>
@@ -313,6 +326,17 @@ that is, a number of collections consisting of five principles each are the pañ
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+पञ्चानां जनानां समूहाः पञ्चजनाः;
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+तत्-फलम् आह - **पञ्चानाम्** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पञ्चपूल्य इतिवत् ।  
@@ -320,6 +344,21 @@ that is, a number of collections consisting of five principles each are the pañ
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The difference in the gender of the word 'pañchajanāḥ' is due to Vedic usage. (Note 646)
+
+> **Note 646:** The correct form of the word as a Samāhāra-dvigu ought to be pañchajanī in the feminine gender whereas it is masculine as given above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पद में वैदिक व्याकरण के अनुसार लिंग विपर्यय है (पुल्लिंग प्रयोग किया गया है अन्यथा स्त्रीलिंग "पंचजनी" प्रयोग होना चाहिए था)।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -334,18 +373,6 @@ that is, a number of collections consisting of five principles each are the pañ
 भूतत्व-ज्ञानेन्द्रियत्वादिकम् अवान्तर-सङ्ख्या-निवेश-निमित्तम् अस्तीत्य् अभिप्रेतं, तद् धि स्फुटी-भविष्यति ।  
 एवं समूह-सिद्धौ पञ्चतया विशेषणोपपत्तिम् आह - **ते चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The difference in the gender of the word 'pañchajanāḥ' is due to Vedic usage. (Note 646)
-
-> **Note 646:** The correct form of the word as a Samāhāra-dvigu ought to be pañchajanī in the feminine gender whereas it is masculine as given above.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पद में वैदिक व्याकरण के अनुसार लिंग विपर्यय है (पुल्लिंग प्रयोग किया गया है अन्यथा स्त्रीलिंग "पंचजनी" प्रयोग होना चाहिए था)।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -357,22 +384,14 @@ The difference in the gender of the word 'pañchajanāḥ' is due to Vedic usage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as we want to know how many such groups there are, the additional qualification 'five' intimates that there are five such groups; just as if it were said 'five five-bundles, i. e. five aggregates consisting of five bundles each.' We thus understand that the 'five five-people' are twenty-five things, and as the mantra in which the term is met with refers to final release, we recognise the twenty-five categories known from the Sānkhya-smr̥ti which are here referred to as objects to be known by persons desirous of release.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ते च समूहाः कतीत्यपेक्षायां पञ्चजनशब्दविशेषणेन प्रथमेन पञ्चशब्देन समूहाः पञ्चेति प्रतीयन्ते; यथा पञ्च पञ्चपूल्य इति। अतः पञ्च पञ्चजनाः (बृ.६४.१७) इति पञ्चविंशतिपदार्थावगतौ ते कतम इत्यपेक्षायां मोक्षाधिकारान्मुमुक्षुभिः ज्ञातव्यतया स्मृतिप्रसिद्धाः प्रकृत्यादय एव ज्ञायन्ते।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-एवं पञ्चविंशति-सङ्ख्या-सिद्धाव् अस्य मन्त्रस्य मोक्षाधिकारात् साङ्ख्य-तत्त्व-परत्व-सिद्धिम् आह - **ते कतम** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And if it is asked how many such collections there are (here mentioned), then those collections are made out to be five, from the first word 'five' which qualifies the word 'pañchajanāḥ', in the same way as in the expression, 'pañcha pañchapūlyaḥ' or 'five collections of straw each of which is made up of five small bundles' (where we have the qualifying numeral 'five' attached to a term meaning 'a collection of five bundles'). Thus the expression, 'five pañchajanāḥ' is to be understood as denotative of twenty-five principles, and when it is asked what they are, they are made out, in consequence of the context relating to final release, to be only the prakṛti and the other principles which are all proved in the Smṛti (of Kapila), as being objects worthy to be known by all those who are desirous of attaining final freedom. (Note 647)
 
@@ -385,6 +404,17 @@ And if it is asked how many such collections there are (here mentioned), then th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ते च समूहाः कतीत्यपेक्षायां पञ्चजनशब्दविशेषणेन प्रथमेन पञ्चशब्देन समूहाः पञ्चेति प्रतीयन्ते; यथा पञ्च पञ्चपूल्य इति। अतः पञ्च पञ्चजनाः (बृ.६४.१७) इति पञ्चविंशतिपदार्थावगतौ ते कतम इत्यपेक्षायां मोक्षाधिकारान्मुमुक्षुभिः ज्ञातव्यतया स्मृतिप्रसिद्धाः प्रकृत्यादय एव ज्ञायन्ते।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+एवं पञ्चविंशति-सङ्ख्या-सिद्धाव् अस्य मन्त्रस्य मोक्षाधिकारात् साङ्ख्य-तत्त्व-परत्व-सिद्धिम् आह - **ते कतम** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > मूल-प्रकृतिर् अविकृतिर् महद्-आद्याः प्रकृति-विकृतयस् सप्त ।
@@ -392,17 +422,14 @@ And if it is asked how many such collections there are (here mentioned), then th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the followers of Kapila teach that 'there is the fundamental causal substance which is not an effect. There are seven things, viz. the Mahat, and so on, which are causal substances as well as effects.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयस्सप्त।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The well-known theory of the followers of Kapila is indeed thus given:—"The primordial prakṛti (or material Nature), which is the root of all things, is unevolved; the principles beginning with the 'great' principle are seven, and they are both evolvers and the evolved;
 </details>
@@ -410,6 +437,12 @@ The well-known theory of the followers of Kapila is indeed thus given:—"The pr
 <details><summary>ललित-कृष्णः</summary>
 
 "मूल प्रकृति अविकृत है, महत् आदि सात (रूप-रस-गंध-स्पर्श-शब्द-महत्-अहंकार) प्रकृति विकृति दोनों हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मूलप्रकृतिरविकृतिर्महदाद्याः प्रकृतिविकृतयस्सप्त।
 </details>
 </details>
 
@@ -423,9 +456,24 @@ The well-known theory of the followers of Kapila is indeed thus given:—"The pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There are sixteen effects. The soul is neither a causal substance nor an effect' (Sān. Kā. 3). The mantra therefore is meant to intimate the categories known from the Sānkhya.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the purely evolved things are sixteen; the puruṣa (or the individual soul) is neither the evolver nor the evolved." (Note 648) (Sāṅkhya-Kārikā. III). Therefore it (viz., the mantra under reference here) aims at teaching the principles enunciated in the system (of Kapila).
+
+> **Note 648:** What is said here is this. The primordial prakṛti is the unproduced basis of the world. Out of this are evolved seven other principles, which, while they are themselves produced, are also the producers of other principles. These seven are mahat, ahaṅkāra and the five tanmātras or subtle bases of the five elements. Out of these are evolved sixteen other principles—the five elements, the five organs of action, the five senses and the internal organ of sense or manas. These do not, through any further modification, give rise to other produced principles. Then there is the puruṣa or the soul, which is neither a produced thing nor a producer, neither modified nor modifiable.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सोलह (जिह्वा, चक्षु, कर्ण, त्वग्, घ्राण, हस्त, पाद, पायु, उपस्थ, वाक्, मन, पृथ्वी, जल, वायु, तेज, आकाश) विकार हैं, पुरुष न प्रकृति है न विकृति।" ये कापिल तंत्रसिद्ध पच्चीस तत्त्व हैं। इससे यही ज्ञात होता है कि उक्त श्रुति वाक्य इन तत्त्वों का ही प्रतिपादक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -445,18 +493,6 @@ There are sixteen effects. The soul is neither a causal substance nor an effect'
 
 यद् वा आत्मनः स्वस्मिन्न् अवस्थितत्वाद् आकाशस्यादरेण भूयः कीर्त्तनाद् अविरोध इति — पञ्चविंशति-पदार्थास् तद्-अन्तर्भूताः आत्मनि प्रतिष्ठिताः, किम् अपरस् तद्-अन्तर्गत आकाशो ऽपि तस्मिन् प्रतिष्ठित इत्यादरातिशयाद् उक्तिर् हि सम्भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the purely evolved things are sixteen; the puruṣa (or the individual soul) is neither the evolver nor the evolved." (Note 648) (Sāṅkhya-Kārikā. III). Therefore it (viz., the mantra under reference here) aims at teaching the principles enunciated in the system (of Kapila).
-
-> **Note 648:** What is said here is this. The primordial prakṛti is the unproduced basis of the world. Out of this are evolved seven other principles, which, while they are themselves produced, are also the producers of other principles. These seven are mahat, ahaṅkāra and the five tanmātras or subtle bases of the five elements. Out of these are evolved sixteen other principles—the five elements, the five organs of action, the five senses and the internal organ of sense or manas. These do not, through any further modification, give rise to other produced principles. Then there is the puruṣa or the soul, which is neither a produced thing nor a producer, neither modified nor modifiable.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सोलह (जिह्वा, चक्षु, कर्ण, त्वग्, घ्राण, हस्त, पाद, पायु, उपस्थ, वाक्, मन, पृथ्वी, जल, वायु, तेज, आकाश) विकार हैं, पुरुष न प्रकृति है न विकृति।" ये कापिल तंत्रसिद्ध पच्चीस तत्त्व हैं। इससे यही ज्ञात होता है कि उक्त श्रुति वाक्य इन तत्त्वों का ही प्रतिपादक है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -472,9 +508,22 @@ the purely evolved things are sixteen; the puruṣa (or the individual soul) is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Sūtra replies that from the mention of the number twenty-five supposed to be implied in the expression 'the five five-people,' it does not follow that the categories of the Sānkhyas are meant.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we state in reply thus:—"Even accepting the number (to be the same as that of the principles known to the Sāṅkhyas)..." (Ved. Sūt. I. 4. 11). Even assuming that the expression 'pañcha pañchajanāḥ' denotes the number twenty-five, the principles mentioned in the system (of Kapila) do not thereby suggest themselves to the mind.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सूत्रकार सिद्धान्त रूप से "न संख्योपसंग्रहादपि" इत्यादि सूत्र प्रस्तुत करते हैं। अर्थात् उक्त वाक्य का पच्चीस संख्या अर्थ मान लेने पर भी सांख्योक्त तत्त्वों की प्रतीति नहीं होती,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -485,16 +534,6 @@ To this the Sūtra replies that from the mention of the number twenty-five suppo
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 राद्धान्तं प्रारभते - **न सङ्ख्येति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we state in reply thus:—"Even accepting the number (to be the same as that of the principles known to the Sāṅkhyas)..." (Ved. Sūt. I. 4. 11). Even assuming that the expression 'pañcha pañchajanāḥ' denotes the number twenty-five, the principles mentioned in the system (of Kapila) do not thereby suggest themselves to the mind.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सूत्रकार सिद्धान्त रूप से "न संख्योपसंग्रहादपि" इत्यादि सूत्र प्रस्तुत करते हैं। अर्थात् उक्त वाक्य का पच्चीस संख्या अर्थ मान लेने पर भी सांख्योक्त तत्त्वों की प्रतीति नहीं होती,
 </details>
 </details>
 
@@ -514,9 +553,22 @@ If it be so arrived at, we state in reply thus:—"Even accepting the number (to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'On account of the diversity,' i.e. on account of the five-people further qualified by the number five being different from the categories of the Sānkhyas. For in the text 'in whom the five five-people and the ether rest,' the 'in whom' shows the five-people to have their abode, and hence their Self, in Brahman; and in the continuation of the text, 'him I believe the Self,' the 'him' connecting itself with the preceding 'in whom' is recognised to be Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because they are (nānā) different (from those given in the context here)." That is, because these pañchajanāḥ, as qualified by the number pañchan ('five'), are distinct from the principles which are proved in the system (of Kapila). From the scriptural expression here—"He in whom the pañcha pañchajanāḥ (are established) and the element of ether is established"—it is borne in upon the mind that these principles, owing to their having for their support the Brahman who is pointed out by the word 'He', have indeed the Brahman for their Self. In the scriptural statement—"he who is other (than the gods, viz., a man) who knows such Self to be the immortal Brahman, becomes immortal." (Bṛih. Up. IV. 4. 17.)—from the reference indicated by the word 'such', what is pointed out by the word 'He' (in the earlier part of this passage) is made out to be the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सांख्योक्त तत्त्वों से पृथक्ता है। इन पंच संख्याविशेषित पांच जनों की सांख्योक्त तत्त्वों से पृथकता दिखलाई गई है। यत् शब्द निर्दिष्ट ब्रह्म के आश्रित होने से, इन तत्त्वों की ब्रह्मात्मकता प्रतीत होती है। "उसको ही आत्मा मानकर जो अमृत स्वरूप ब्रह्म को जानते हैं, वे अमर हो जाते हैं" इस वाक्य में प्रयुक्त तत् शब्द से यत् शब्द निर्दिष्ट ब्रह्म का ही निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -539,16 +591,6 @@ If it be so arrived at, we state in reply thus:—"Even accepting the number (to
 यच्-छब्द-निर्दिष्टस्य ब्रह्मत्वम् उपपादयति - **तम् एवम्** इति ।  
 नाना-भावो व्याख्यातः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because they are (nānā) different (from those given in the context here)." That is, because these pañchajanāḥ, as qualified by the number pañchan ('five'), are distinct from the principles which are proved in the system (of Kapila). From the scriptural expression here—"He in whom the pañcha pañchajanāḥ (are established) and the element of ether is established"—it is borne in upon the mind that these principles, owing to their having for their support the Brahman who is pointed out by the word 'He', have indeed the Brahman for their Self. In the scriptural statement—"he who is other (than the gods, viz., a man) who knows such Self to be the immortal Brahman, becomes immortal." (Bṛih. Up. IV. 4. 17.)—from the reference indicated by the word 'such', what is pointed out by the word 'He' (in the earlier part of this passage) is made out to be the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांख्योक्त तत्त्वों से पृथक्ता है। इन पंच संख्याविशेषित पांच जनों की सांख्योक्त तत्त्वों से पृथकता दिखलाई गई है। यत् शब्द निर्दिष्ट ब्रह्म के आश्रित होने से, इन तत्त्वों की ब्रह्मात्मकता प्रतीत होती है। "उसको ही आत्मा मानकर जो अमृत स्वरूप ब्रह्म को जानते हैं, वे अमर हो जाते हैं" इस वाक्य में प्रयुक्त तत् शब्द से यत् शब्द निर्दिष्ट ब्रह्म का ही निर्देश किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -558,17 +600,14 @@ Why? "Because they are (nānā) different (from those given in the context here)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The five five-people must therefore be different from the categories of the Sānkhya-system.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतस्तेभ्यः पृथग्भूताः पञ्चजना इति न तन्त्रसिद्धा एते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the pañchajanāḥ (here mentioned) are different from those (of the Sāṅkhyas), and so they are not the ones proved in the system (of Kapila).
 </details>
@@ -576,6 +615,12 @@ Therefore, the pañchajanāḥ (here mentioned) are different from those (of the
 <details><summary>ललित-कृष्णः</summary>
 
 इससे स्पष्ट है कि पंचजन सांख्योक्त तत्त्व से पृथक् हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतस्तेभ्यः पृथग्भूताः पञ्चजना इति न तन्त्रसिद्धा एते।
 </details>
 </details>
 
@@ -588,9 +633,22 @@ Therefore, the pañchajanāḥ (here mentioned) are different from those (of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'And on account of the excess.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"And because also these (latter) exceed (the former in number)". The principles mentioned here in the context are further in excess of the principles postulated in the system of Kapila.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसमें जो तत्त्व बतलाये गए हैं वे सांख्य तत्त्वों से संख्या में अधिक भी हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -603,16 +661,6 @@ Therefore, the pañchajanāḥ (here mentioned) are different from those (of the
 अथातिरेकं व्याचष्टे - **तन्त्रेति** ।  
 अतिरेकः सङ्ख्याधिक्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"And because also these (latter) exceed (the former in number)". The principles mentioned here in the context are further in excess of the principles postulated in the system of Kapila.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसमें जो तत्त्व बतलाये गए हैं वे सांख्य तत्त्वों से संख्या में अधिक भी हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -622,17 +670,14 @@ Therefore, the pañchajanāḥ (here mentioned) are different from those (of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover there is, in the text under discussion, an excess over and above the Sānkhya categories, consisting in the Self denoted by the relative pronoun 'in whom,' and in the specially mentioned Ether.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यच्छब्दनिर्दिष्ट आत्मा आकाशश्चात्रातिरिच्येते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Supreme Self indicated by the word 'He' and the element of ether are the two in excess here.
 </details>
@@ -640,6 +685,12 @@ The Supreme Self indicated by the word 'He' and the element of ether are the two
 <details><summary>ललित-कृष्णः</summary>
 
 यत् शब्द निर्दिष्ट आत्मा और आकाश ये दो सांख्य तत्त्व से अधिक हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यच्छब्दनिर्दिष्ट आत्मा आकाशश्चात्रातिरिच्येते।
 </details>
 </details>
 
@@ -654,9 +705,22 @@ The Supreme Self indicated by the word 'He' and the element of ether are the two
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What the text designates therefore is the Supreme Person who is the Universal Lord in whom all things abide – such as he is described in the text quoted above, 'Therefore some call him the twenty-sixth, and others the twenty-seventh.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in accordance with the passage—"Some say that He is the twenty-sixth principle; others say that He is the twenty-seventh principle" (Chūlikā Up. 14)—it is the Highest Person, who is the Lord of all things and who is the support of all the principles well known in the scriptures, that is taught here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उन्हें कुछ लोग छब्बीस तथा कुछ सत्ताइस तत्त्वों वाला कहते हैं" ऐसे श्रुति प्रसिद्ध, समस्त तत्त्वों के आश्रय सर्वेश्वर परब्रह्म पुरुषोत्तम ही उक्त श्रुति के प्रतिपाद्य हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -675,16 +739,6 @@ What the text designates therefore is the Supreme Person who is the Universal Lo
 
 साङ्ख्य-प्रसिद्धाद् अपि श्रुति-प्रसिद्धं ग्राह्यम् अन्तरङ्गत्वाद् इति भावनाम् आह - **श्रुति-प्रसिद्धेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in accordance with the passage—"Some say that He is the twenty-sixth principle; others say that He is the twenty-seventh principle" (Chūlikā Up. 14)—it is the Highest Person, who is the Lord of all things and who is the support of all the principles well known in the scriptures, that is taught here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उन्हें कुछ लोग छब्बीस तथा कुछ सत्ताइस तत्त्वों वाला कहते हैं" ऐसे श्रुति प्रसिद्ध, समस्त तत्त्वों के आश्रय सर्वेश्वर परब्रह्म पुरुषोत्तम ही उक्त श्रुति के प्रतिपाद्य हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -694,9 +748,22 @@ Therefore, in accordance with the passage—"Some say that He is the twenty-sixt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'even' in the Sūtra is meant to intimate that the 'five five-people' can in no way mean the twenty-five categories, since there is no pentad of groups consisting of five each.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'even' in the expression, "Even accepting the number..." (Ved. Sūt. I. 4. 11), is intended to show that even the suggestion of twenty-five principles cannot possibly be made by the expression 'pañcha pañchajanāḥ'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ अपि शब्द यह निर्देश कर रहा है कि — "पंच-पंचजनाः" पद से पच्चीस तत्त्वों की प्रतीति कदापि संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -707,16 +774,6 @@ The 'even' in the Sūtra is meant to intimate that the 'five five-people' can in
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अपि-शब्दाभिप्रेतम् अर्थम् आह - **न सङ्ख्येत्यादिना** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'even' in the expression, "Even accepting the number..." (Ved. Sūt. I. 4. 11), is intended to show that even the suggestion of twenty-five principles cannot possibly be made by the expression 'pañcha pañchajanāḥ'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ अपि शब्द यह निर्देश कर रहा है कि — "पंच-पंचजनाः" पद से पच्चीस तत्त्वों की प्रतीति कदापि संभव नहीं है।
 </details>
 </details>
 
@@ -740,17 +797,9 @@ The word 'even' in the expression, "Even accepting the number..." (Ved. Sūt. I.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-पञ्चभिरारब्धसमूहपञ्चकासम्भवात्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**पञ्चभिर् आरब्ध-समूह-पञ्चकाभावाद्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 How? Because there are no five collections, each of which is made up of five (principles). (Note 649)
 
@@ -763,6 +812,17 @@ How? Because there are no five collections, each of which is made up of five (pr
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+पञ्चभिरारब्धसमूहपञ्चकासम्भवात्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**पञ्चभिर् आरब्ध-समूह-पञ्चकाभावाद्** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि तन्त्र-सिद्ध-तत्त्वेषु पञ्चसु पञ्चस्व् अनुगतं यत्-सङ्ख्या-निवेश-निमित्तं जात्याद्य् अस्ति;
@@ -770,9 +830,22 @@ How? Because there are no five collections, each of which is made up of five (pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For in the case of the categories of the Sānkhyas there are no generic characteristics or the like which could determine the arrangement of those categories in fives.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in relation to the principles postulated in the system (of Kapila), there are no generic attributes and other such things which are connected with five things at a time and cause the addition of that number ('five' to a sub-divided group of those principles).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सांख्योक्त तत्त्वों की पांच-पांच संख्यावाली कोई सुनियोजित पद्धति नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -786,16 +859,6 @@ For in the case of the categories of the Sānkhyas there are no generic characte
 एकोपाधि-गृहीतत्वं हि समूहत्वम् ।  
 तन् नेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in relation to the principles postulated in the system (of Kapila), there are no generic attributes and other such things which are connected with five things at a time and cause the addition of that number ('five' to a sub-divided group of those principles).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांख्योक्त तत्त्वों की पांच-पांच संख्यावाली कोई सुनियोजित पद्धति नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -805,9 +868,22 @@ Indeed, in relation to the principles postulated in the system (of Kapila), ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must it be urged against this that there is a determining reason for such an arrangement in so far as the tattvas of the Sānkhyas form natural groups comprising firstly, the five organs of action; secondly, the five sense-organs; thirdly, the five gross elements; fourthly, the subtle parts of those elements; and fifthly, the five remaining tattvas;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It should not be urged that from the groupings,—namely, the five organs of activity, the five senses of knowledge, the five great external elements, the five rudimentary elements of matter and the five that remain over, there is reason surely for prefixing the number 'five' before each of these sub-divisions:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा नहीं कह सकते कि पंच कर्मेन्द्रिय, पंच महाभूत, पंच तन्मात्रा और पंच अवशिष्ट (महत्, अहंकार, प्रकृति, मन, पुरुष) ऐसी क्रमबद्ध श्रृंखला है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -833,16 +909,6 @@ Nor must it be urged against this that there is a determining reason for such an
 अतस् सत्त्व-रजस्-तमसां द्रव्यतया बहुत्वेन निर्वाहो ऽनुपपन्नः, **यस्मिन्न्** इति निर्देशस्य "स्वे महिम्नि" इतिवन् निर्वाहो ऽनुपपन्नः, सप्तम्यन्त-स्व-वाचि-पदाश्रवणेन स्व-प्रतिष्ठितत्व-कल्पनायोगात् ।  
 आकाशस्यादरातिशयात् पृथग्-उक्तिर् इत्य् अप्य् अयुक्तम्, ततो ऽपि तत्-कारण-तत्त्वानां वैपुल्ये सति तद्-अनादरेणाकाशस्य पृथग्-उक्त्य्-अनुपपत्तेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It should not be urged that from the groupings,—namely, the five organs of activity, the five senses of knowledge, the five great external elements, the five rudimentary elements of matter and the five that remain over, there is reason surely for prefixing the number 'five' before each of these sub-divisions:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा नहीं कह सकते कि पंच कर्मेन्द्रिय, पंच महाभूत, पंच तन्मात्रा और पंच अवशिष्ट (महत्, अहंकार, प्रकृति, मन, पुरुष) ऐसी क्रमबद्ध श्रृंखला है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -852,17 +918,14 @@ It should not be urged that from the groupings,—namely, the five organs of act
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for as the text under discussion mentions the ether by itself, the possibility of a group consisting of the five gross elements is precluded.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशस्य पृथङ्निर्देशेन पञ्चभिरारब्धमहाभूत-समूहासिद्धेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 for the reason that, owing to the separate mention of the element of ether (in the mantra under reference here), there can be no grouping of the great elements so as to constitute a group of five.
 </details>
@@ -870,6 +933,12 @@ for the reason that, owing to the separate mention of the element of ether (in t
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि — वाक्य में जो आकाश का पृथक् निर्देश किया गया है, उससे पंचमहाभूत समूह असिद्ध हो जाता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकाशस्य पृथङ्निर्देशेन पञ्चभिरारब्धमहाभूत-समूहासिद्धेः।
 </details>
 </details>
 
@@ -882,9 +951,12 @@ for the reason that, owing to the separate mention of the element of ether (in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We cannot therefore take the compound 'five people' as denoting a group consisting of five constituent members, but, in agreement with Pāṇ. II, 1, 50, as merely being a special name.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -900,17 +972,9 @@ We cannot therefore take the compound 'five people' as denoting a group consisti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अयं तु दिक्सङ्ख्ये सञ्ज्ञायाम् (अष्टा.२.१.५०) इति सञ्ज्ञाविषयः;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-साक्षान् निर्वाहम् आह - **अयं त्व्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the compound word, 'pañchajanāḥ', refers to no kind of collections; on the other hand, it means a specific name in accordance with the grammatical rule: "A word denoting direction in space or a word denoting number is compounded with other words when the compound word so formed signifies a name." (Pāṇini, II. 1. 50).
 </details>
@@ -921,12 +985,36 @@ Therefore, the compound word, 'pañchajanāḥ', refers to no kind of collection
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अयं तु दिक्सङ्ख्ये सञ्ज्ञायाम् (अष्टा.२.१.५०) इति सञ्ज्ञाविषयः;
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+साक्षान् निर्वाहम् आह - **अयं त्व्** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अन्यथा पञ्चजनाः इति लिङ्ग-व्यत्ययश् च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, the word, 'pañchajanāḥ', will have to undergo a change of gender (and become pañchajanī).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ऐसा न होता तो इस पद में लिंगविपर्यय अवश्य हो जाता (अर्थात् पंचजनी होता),
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -944,16 +1032,6 @@ Therefore, the compound word, 'pañchajanāḥ', refers to no kind of collection
 सञ्ज्ञा-विषयत्वोपपादनाय समाहार-विषयत्वे शाब्द-दूषणम् आह - **अन्यथेति** ।  
 लिङ्ग-व्यत्ययश् च क्लिष्ट इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, the word, 'pañchajanāḥ', will have to undergo a change of gender (and become pañchajanī).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ऐसा न होता तो इस पद में लिंगविपर्यय अवश्य हो जाता (अर्थात् पंचजनी होता),
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -963,9 +1041,17 @@ Otherwise, the word, 'pañchajanāḥ', will have to undergo a change of gender 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There are certain beings the special name of which is 'five-people,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are some things that are called pañchajanāḥ,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -977,11 +1063,6 @@ There are certain beings the special name of which is 'five-people,'
 
 अर्थ-दूषणं हि समूहासिद्धि-लक्षणम् उक्तं पञ्चजन-शब्दस्य तन्त्र-सिद्धार्थ-विषयत्वे व्युदस्ते, अर्थान्तर-सद्-भावम् आह - **पञ्चजना नाम** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are some things that are called pañchajanāḥ,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -991,9 +1072,24 @@ There are some things that are called pañchajanāḥ,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and of these beings the additional word 'pañca' predicates that they are five in number. The expression is thus analogous to the term 'the seven seven-r̥shis'(where the term 'seven-r̥shis' is to be understood as the name of a certain class of r̥shis only).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and they are qualified by the numeral 'five' in the expression, 'pañcha pañchajanāḥ', which resembles the expression 'sapta saptarṣayaḥ' ('seven seven-ṛṣis'). (Note 650)
+
+> **Note 650:** The expression, "seven seven-ṛṣis" is from V.P. 'Seven-ṛṣi' is taken to refer to a member of the group of seven ṛṣis. So we can have reference to one or more of such members.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पंच पंचजनाः" वाक्य "सप्त सप्तर्षयः" की तरह संख्यावाची ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1017,18 +1113,6 @@ and of these beings the additional word 'pañca' predicates that they are five i
 अन्यैस् तु **नाना-भावाद्** इति पदम् एकाकारोपाध्य्-अभावात् समूहासिद्धि-परं व्याख्यातं, तदानीं शब्द-स्वारस्याभावः स्फुटतरः, अपि-शब्द-वैयर्थ्यं च स्यात् — अपि-शब्दो हि पञ्चविंशति-तत्त्व-प्रतिपत्त्य्-अभ्युपगमेन दूषणोक्तिं द्योतयति ।  
 अतः **पञ्चभिर् आरब्ध-समूह-पञ्चकासम्भवाद्** इति पञ्चविंशति-तत्त्वाप्रतिपत्ति-हेतुम् अभिप्रेत्य पुनस् तद्-अभ्युपगमे ऽपि तन्त्र-प्रसिद्ध-तत्त्व-परत्वं यदा व्युदस्तं भवति, तथा भाष्ये दर्शितैव योजना युक्ता शब्दानुरोधिनी च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and they are qualified by the numeral 'five' in the expression, 'pañcha pañchajanāḥ', which resembles the expression 'sapta saptarṣayaḥ' ('seven seven-ṛṣis'). (Note 650)
-
-> **Note 650:** The expression, "seven seven-ṛṣis" is from V.P. 'Seven-ṛṣi' is taken to refer to a member of the group of seven ṛṣis. So we can have reference to one or more of such members.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पंच पंचजनाः" वाक्य "सप्त सप्तर्षयः" की तरह संख्यावाची ही है।
-</details>
 </details>
 
 ## सञ्ज्ञायाः पञ्चेन्द्रियपरत्वम्
@@ -1040,9 +1124,22 @@ and they are qualified by the numeral 'five' in the expression, 'pañcha pañcha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Who then are the beings called 'five-people?'—To this question the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the question what indeed are those that are called pañchajanāḥ, he (i.e., the Sūtrakāra) gives the following answer:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो फिर वे पांच कौन हैं? इसका उत्तर देते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1060,16 +1157,6 @@ Who then are the beings called 'five-people?'—To this question the next Sūtra
 उत्तर-सूत्रस्याकाङ्क्षां दर्शयति - **के पुनर्** इति ।  
 सङ्ख्या-पूर्व-समासत्वम् अयुक्तम् अस्मिन् वाक्ये, सङ्ख्येय-विशेषाप्रतिपत्तेर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the question what indeed are those that are called pañchajanāḥ, he (i.e., the Sūtrakāra) gives the following answer:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो फिर वे पांच कौन हैं? इसका उत्तर देते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1079,9 +1166,19 @@ To the question what indeed are those that are called pañchajanāḥ, he (i.e.,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. The breath, and so on, on the ground of the complementary passage.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Prāṇādayo vākyaśeṣāt (121)**
+
+They (i.e., the pañchajanāḥ) are the prāṇa and the rest, as appears from the complementary passage (in the context).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1097,13 +1194,6 @@ To the question what indeed are those that are called pañchajanāḥ, he (i.e.,
 प्राणादिषु पञ्च-सङ्ख्या-निवेश-निमित्तैकोपाध्य्-अभावात् प्राणादीनाम् एव पञ्चजन-शब्द-वाच्यत्वानुपपत्तेः, इन्द्रियत्व-रूपैकोपाधि-सिद्ध्य्-उपपादनेन वाक्य-शेषार्थ-निर्णयाय सूत्र-प्रणयनं प्रयोजनवत् ।  
 सन्देह-व्युदासकश् चात्राग्र्य-प्राय-न्यायो ऽभिप्रेतः — प्राणान्न-शब्दौ द्वौ, चक्षुः-श्रोत्र-मनः-शब्दास् त्रयः, अतस् तद्-अनुगुणतया प्राणान्न-शब्दयोर् अपीन्द्रिय-परत्वात् प्राणादयः पदार्था इन्द्रियाणीति त एव पञ्चजना इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Prāṇādayo vākyaśeṣāt (121)**
-
-They (i.e., the pañchajanāḥ) are the prāṇa and the rest, as appears from the complementary passage (in the context).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1115,9 +1205,24 @@ They (i.e., the pañchajanāḥ) are the prāṇa and the rest, as appears from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We see from a complementary passage, viz. 'They who know the breath of breath, the eye of the eye, the ear of the ear, the food of food, the mind of mind,' that the 'five-people' are the breath, and eye, and so on, all of which have their abode in Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+From the complementary passage—namely, "They understand Him (i.e., the Brahman) to be the prāṇa of the prāṇa, (Note 651) the eye of the eye, the ear of the ear and the food of the food, the mind of the mind...". (Mādh. Bṛih. Up. IV. 4. 18)—the prāṇa and the other things which are dependent upon the Brahman are themselves made out to be the five pañchajanāḥ.
+
+> **Note 651:** The prāṇa here means the sense of touch.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वे प्राणों के प्राण, नेत्रों के नेत्र, श्रोत्रों के श्रोत्र, अन्नों के अन्न और मनों के मन कहे जाते हैं" इस वाक्यांश में कहे गए, ब्रह्माश्रित प्राण आदि ही उक्त वाक्य में पांच संख्यावाले तत्त्व ज्ञात होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1132,18 +1237,6 @@ We see from a complementary passage, viz. 'They who know the breath of breath, t
 उत्तर-सूत्र-शङ्काम् आह - **के पुनः** इति ।  
 **प्राणादयो वाक्य-शेषात्** । स्पष्टम् ॥ १२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-From the complementary passage—namely, "They understand Him (i.e., the Brahman) to be the prāṇa of the prāṇa, (Note 651) the eye of the eye, the ear of the ear and the food of the food, the mind of the mind...". (Mādh. Bṛih. Up. IV. 4. 18)—the prāṇa and the other things which are dependent upon the Brahman are themselves made out to be the five pañchajanāḥ.
-
-> **Note 651:** The prāṇa here means the sense of touch.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वे प्राणों के प्राण, नेत्रों के नेत्र, श्रोत्रों के श्रोत्र, अन्नों के अन्न और मनों के मन कहे जाते हैं" इस वाक्यांश में कहे गए, ब्रह्माश्रित प्राण आदि ही उक्त वाक्य में पांच संख्यावाले तत्त्व ज्ञात होते हैं।
-</details>
 </details>
 
 ## काण्वपाठानुरोधे इन्द्रियपरत्वानुपपत्तिशङ्का – समाधाने
@@ -1157,9 +1250,22 @@ From the complementary passage—namely, "They understand Him (i.e., the Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, while the mantra 'in whom the five five-people,' &c., is common to the Kāṇvas and the Mādhyandinas, the complementary passage 'they who know the breath of breath,' &c., in the text of the former makes no mention of food,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be objected thus. The mantra, beginning with "He in whom the pañcha pañchajanāḥ", (Bṛih. Up. IV. 4. 17), is common to both the Kāṇvas and Mādhyandinas; but in the complementary passage beginning with "They understand Him to be the prāṇa of the prāṇa" (Bṛih. Up. IV. 4. 18), the expression, 'the food of the food', is not found in the reading of the Kāṇvas;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आपकी बात ही ठीक हो सकती है, पर काण्व और माध्यंदिन दोनों शाखाओं में "पंच पंचजनाः" इत्यादि मंत्र समान रूप से मिलता है, किंतु "प्राणस्य प्राणः" इत्यादि काण्व शाखीय वाक्यशेष में अन्न पाठ नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1192,16 +1298,6 @@ But, an objection is raised, while the mantra 'in whom the five five-people,' &c
 
 नन्व् इन्द्रियत्वानिश्चय-हेतवः शङ्का-ग्रन्थे ऽनुक्ताः ? सत्यम्, उत्तरत्र परिहाराद् इहाभिप्रेतत्वम् अवगम्यते — यथा ऽन्तरादित्याधिकरणे सिद्धान्ते परिहार-दर्शनात् पूर्व-पक्षे ऽप्य् अभिप्रेतत्वावगमः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be objected thus. The mantra, beginning with "He in whom the pañcha pañchajanāḥ", (Bṛih. Up. IV. 4. 17), is common to both the Kāṇvas and Mādhyandinas; but in the complementary passage beginning with "They understand Him to be the prāṇa of the prāṇa" (Bṛih. Up. IV. 4. 18), the expression, 'the food of the food', is not found in the reading of the Kāṇvas;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आपकी बात ही ठीक हो सकती है, पर काण्व और माध्यंदिन दोनों शाखाओं में "पंच पंचजनाः" इत्यादि मंत्र समान रूप से मिलता है, किंतु "प्राणस्य प्राणः" इत्यादि काण्व शाखीय वाक्यशेष में अन्न पाठ नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1211,9 +1307,22 @@ Again, it may be objected thus. The mantra, beginning with "He in whom the pañc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence we have no reason to say that the 'five-people' in their text are the breath, eye, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+it is not therefore possible to say in their case that the expression 'pañcha pañchajanāḥ' denotes the prāṇa and the other things here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उसमें तो प्राणादि को पांच तत्त्व कह नहीं सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1225,16 +1334,6 @@ and hence we have no reason to say that the 'five-people' in their text are the 
 
 कथं वाक्य-शेषे चतुष्टयोक्तिः इत्य् अत्राह - **तेषाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-it is not therefore possible to say in their case that the expression 'pañcha pañchajanāḥ' denotes the prāṇa and the other things here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उसमें तो प्राणादि को पांच तत्त्व कह नहीं सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1244,17 +1343,14 @@ it is not therefore possible to say in their case that the expression 'pañcha p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this objection the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्रोत्तरम्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To such an objection, he (i.e., the Sūtrakāra) gives the following reply:
 </details>
@@ -1265,6 +1361,12 @@ To such an objection, he (i.e., the Sūtrakāra) gives the following reply:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत्रोत्तरम्॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १२२. ज्योतिषैकेषाम् असत्य् अन्ने ॥ १–४–१३ ॥
@@ -1272,9 +1374,19 @@ To such an objection, he (i.e., the Sūtrakāra) gives the following reply:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. By light, food not being (mentioned in the text) of some.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 13. Jyotiṣaikeṣāmasatyanne (122)**
+
+According to some (the meaning of the word pañchajanāḥ is determined) by means of the word, 'light', although 'food' is not (mentioned in the passage referred to here).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1294,13 +1406,6 @@ To such an objection, he (i.e., the Sūtrakāra) gives the following reply:
 "स्वे महिम्नि प्रतिष्ठितः" इतिवन् निर्वाह इति चेन् न, सप्तमी-प्रतिष्ठित-शब्दयोर् मुख्यार्थे सम्भवत्य् अ-मुख्यार्थ-स्वीकारायोगात् ।  
 अतः पञ्चजन-शब्द-सप्तमी-विभक्ति-प्रतिष्ठित-शब्दानाम् अर्थ-वैरूप्यास्वारस्य-प्रसङ्गात् ज्योतिः-पञ्चमत्व-परत्वम् अनुपपन्नम् इति मन्वानेन भगवता भाष्य-कारेण षष्ठ्यन्त-ज्योतिः-शब्द-स्वरूप-परतया ज्योतिः-पदं व्याख्यातम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 13. Jyotiṣaikeṣāmasatyanne (122)**
-
-According to some (the meaning of the word pañchajanāḥ is determined) by means of the word, 'light', although 'food' is not (mentioned in the passage referred to here).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1310,22 +1415,14 @@ According to some (the meaning of the word pañchajanāḥ is determined) by mea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the text of some, viz. the Kāṇvas, where food is not mentioned, the five-people are recognised to be the five senses, owing to the phrase 'of lights' which is met with in another complementary passage.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एकेषां काण्वानां पाठे असत्यन्ने ज्योतिषा पञ्चजनाः इन्द्रियाणीति ज्ञायन्ते;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-इन्द्रियाणीति ज्ञायन्ते चेत् कथं वाक्य-शेषे चतुष्टय-कीर्त्तनम् इत्य् अत्राह - **तेषाम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the reading according to some, that is, according to the Kāṇvas, 'food' (anna) is not made mention of; yet, by means of the word, 'light' (occurring in the context), (Note 652) the things called 'pañchajanāḥ' are made out to be (so many) senses (of knowledge).
 
@@ -1338,6 +1435,17 @@ In the reading according to some, that is, according to the Kāṇvas, 'food' (a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एकेषां काण्वानां पाठे असत्यन्ने ज्योतिषा पञ्चजनाः इन्द्रियाणीति ज्ञायन्ते;
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+इन्द्रियाणीति ज्ञायन्ते चेत् कथं वाक्य-शेषे चतुष्टय-कीर्त्तनम् इत्य् अत्राह - **तेषाम्** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तेषां वाक्य-शेषः प्रदर्शनार्थः ।
@@ -1345,12 +1453,9 @@ In the reading according to some, that is, according to the Kāṇvas, 'food' (a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तेषां वाक्यशेषः प्रदर्शनार्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The complementary passage (under reference) is intended to point them out.
 </details>
@@ -1358,6 +1463,12 @@ The complementary passage (under reference) is intended to point them out.
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त अर्थ के प्रकाशन के लिए ही वाक्य के शेष में "पंचजन" शब्द का प्रयोग किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषां वाक्यशेषः प्रदर्शनार्थः।
 </details>
 </details>
 
@@ -1373,9 +1484,22 @@ The complementary passage (under reference) is intended to point them out.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the mantra, 'him the gods worship as the light of lights,' which precedes the mantra about the 'five-people,' Brahman is spoken of as the light of lights, and this suggests the idea of certain lights the activity of which depends on Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. In the mantra, namely, "Indeed the gods worship Him who is the Light of lights and who is immortal life as well" (Bṛih. Up. IV. 4. 16), which occurs just before the one beginning with "He in whom the five pañchajanāḥ (are established)" (Bṛih. Up. IV. 4. 17), the Brahman is mentioned to be the Light of lights; it being so, some 'lights' are made out to exist which have their functions dependent upon the Brahman;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि — "पंच पंचजनाः" वाक्य के पूर्ववर्ती "तं देवा ज्योतिषां ज्योतिः" इत्यादि वाक्य में, ज्योतियों के प्रकाशक के रूप में ब्रह्म का निरूपण किया गया है। उन ज्योतियों का अपना-अपना प्रकाशन कार्य ब्रह्म के ही अधीन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1403,16 +1527,6 @@ In the mantra, 'him the gods worship as the light of lights,' which precedes the
 **ज्योतींषीत्य्** अनेन प्रकाशकत्वम् अभिप्रेतं, ततश् च कर्मेन्द्रियादि-व्यावृत्ति-सिद्धिः तेषां प्रकाशकत्वाभावात् ।  
 **कानिचिद्** इति — आदित्यादि-ज्योतींषि न वेति संशय-विशेष-निर्धारणाकाङ्क्षा तिष्ठतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. In the mantra, namely, "Indeed the gods worship Him who is the Light of lights and who is immortal life as well" (Bṛih. Up. IV. 4. 16), which occurs just before the one beginning with "He in whom the five pañchajanāḥ (are established)" (Bṛih. Up. IV. 4. 17), the Brahman is mentioned to be the Light of lights; it being so, some 'lights' are made out to exist which have their functions dependent upon the Brahman;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि — "पंच पंचजनाः" वाक्य के पूर्ववर्ती "तं देवा ज्योतिषां ज्योतिः" इत्यादि वाक्य में, ज्योतियों के प्रकाशक के रूप में ब्रह्म का निरूपण किया गया है। उन ज्योतियों का अपना-अपना प्रकाशन कार्य ब्रह्म के ही अधीन है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1422,9 +1536,22 @@ What is said is this. In the mantra, namely, "Indeed the gods worship Him who is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The mantra leaves it undetermined what these lights are; but from what follows about the 'five-people,' &c., we learn that what is meant are the senses which light up as it were their respective objects.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and these are made out to be the senses of knowledge (indriyas), which bring external objects to the light of consciousness, because there is in the statement beginning with "He in whom the five pañchajanāḥ (are established)" the mention of a specific (numeral) attribute in relation to what is (otherwise) undetermined.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यस्मिन् पंच" इत्यादि में जो विशेष निर्देश किया गया है उससे, विषयों की प्रकाशक पांच इन्द्रियों का ही बोध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1439,16 +1566,6 @@ The mantra leaves it undetermined what these lights are; but from what follows a
 ततश् च तत्र श्रुत-पञ्च-सङ्ख्या-विशेषितत्वात् पञ्च-सङ्ख्या-ज्योतिर्-अन्तर-प्रसिद्ध्य्-अभावाच् च परिशेषेणेन्द्रियत्वावगमः ।  
 एवं वाक्य-शेषस्याप्य् उपक्रम-भूतेन परस्पर-साकाङ्क्षेण मन्त्र-द्वयेनेन्द्रियाणां प्रतिपादितत्वात् षष्ठ्यन्त-ज्योतिश्-शब्दोक्तानां तेषां **चक्षुषः श्रोत्रस्य मनस** इति षष्ठ्यन्तैः पदैः प्रत्यभिज्ञायमानत्वाच् च वाक्य-शेषस्येन्द्रिय-परत्वम् अभिप्रेत्य प्राण-शब्दं व्याचष्टे - **प्राणस्येति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and these are made out to be the senses of knowledge (indriyas), which bring external objects to the light of consciousness, because there is in the statement beginning with "He in whom the five pañchajanāḥ (are established)" the mention of a specific (numeral) attribute in relation to what is (otherwise) undetermined.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यस्मिन् पंच" इत्यादि में जो विशेष निर्देश किया गया है उससे, विषयों की प्रकाशक पांच इन्द्रियों का ही बोध होता है।
-</details>
 </details>
 
 ## उक्तार्थस्य विशदीकरणम्
@@ -1461,9 +1578,22 @@ and these are made out to be the senses of knowledge (indriyas), which bring ext
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In 'the breath of breath' the second 'breath' (in the genitive case) denotes the sense-organ of touch, as that organ is connected with air, and as the vital breath (which would otherwise suggest itself as the most obvious explanation of prāṇa) does not harmonise with the metaphorical term 'light.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with—"(They understand Him to be the prāṇa) of the prāṇa" (Bṛih. Up. IV. 4. 18), it is the sense of touch that is meant by the word prāṇa in the expression, "of the prāṇa", because the sense of touch is associated with the element of air, and because also the principal vital air is incapable of being pointed out by the word, 'jyotis' (or 'light').
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्राणस्य" पद में कहे गए प्राण शब्द से स्पर्शनेन्द्रिय का ग्रहण होता है, इस इन्द्रिय का वायु के साथ संबंध है। ज्योति शब्द का मुख्य प्राण से तो ग्रहण किया जा नहीं सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1478,16 +1608,6 @@ In 'the breath of breath' the second 'breath' (in the genitive case) denotes the
 **ज्योतिश्-शब्देन** — "ज्योतिषां ज्योतिर्" इत्य् अत्र षष्ठ्यन्त-ज्योतिश्-शब्देनेत्य् अर्थः ।  
 अनेन मुख्यान्नस्य च ज्योतिश्-शब्देन प्रदर्शनायोगो विवक्षितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage beginning with—"(They understand Him to be the prāṇa) of the prāṇa" (Bṛih. Up. IV. 4. 18), it is the sense of touch that is meant by the word prāṇa in the expression, "of the prāṇa", because the sense of touch is associated with the element of air, and because also the principal vital air is incapable of being pointed out by the word, 'jyotis' (or 'light').
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्राणस्य" पद में कहे गए प्राण शब्द से स्पर्शनेन्द्रिय का ग्रहण होता है, इस इन्द्रिय का वायु के साथ संबंध है। ज्योति शब्द का मुख्य प्राण से तो ग्रहण किया जा नहीं सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1499,9 +1619,24 @@ In the passage beginning with—"(They understand Him to be the prāṇa) of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Of the eye' refers to the organ of sight; 'of the ear' to the organ of hearing. 'Of food' comprises the senses of smell and taste together: it denotes the sense of smell on the ground that that sense is connected with earth, which may be 'food,' and the sense of taste in so far as 'anna' may be also explained as that by means of which eating goes on (adyate).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'eye', in the expression, 'of the eye', (occurring therein) refers to the sense of sight; the word, 'ear', in the expression, 'of the ear', refers to the sense of hearing. The word 'anna' (food) in the expression 'of the food (annasya)', by reason of its being used in more than one significance so as to avoid repetition, (Note 653) comprises in its meaning both the sense of smell and the sense of taste; the sense of smell is understood by this word (anna) because it (i.e., the sense of smell) is associated with the element of earth, which also is denoted by the word 'anna'; and by it the sense of taste also is understood inasmuch as it (viz., the word 'anna') signifies that through which food is eaten.
+
+> **Note 653:** The word anna is here made to denote two things as if it were used twice. Such use of a word is called tantra in the text. Tantra means the doing of an act only once but in such a way that it may simultaneously be of use in more than one case. An example is the placing of a lamp in the midst of an assembly so that it may be of use to every one of its members at the same time. See Pūr. Mīm. Sūt. XI.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"चक्षुषः" से चक्षुरिन्द्रिय, "श्रोत्रस्य" से श्रोत्रेन्द्रिय का निर्देश किया गया है। "अन्नस्य" से घ्राण और रसन दोनों इन्द्रियों का निर्देश किया गया है। अन्न का अर्थ है पृथ्वी, घ्राणेंद्रिय का पृथ्वी से संबंध है, क्योंकि यह इन्द्रिय गंधगुणवाली पृथ्वी से ही प्रकट हुई है। "अद्यते अनेन इति अन्नम्" इस व्याख्या के अनुसार, रसनेन्द्रिय भी अन्न शब्दवाची हो सकती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1531,18 +1666,6 @@ In the passage beginning with—"(They understand Him to be the prāṇa) of the
 अद्यते ऽनेनेत्य् एवं-रूप-सम्बन्धाद् अन्नम् इति रसनेन्द्रियं गृह्यते — अन्न-शब्देन रसनेन्द्रियं लक्ष्यत इत्य् अर्थः ।  
 अनेन घ्राणस्याप्याय्यतया सम्बन्धः, तद्-विनियोग-करणतया रसनायाः — अतो ऽन्न-सम्बन्धि-वस्तु-लक्षयता ऽन्न-शब्देन घ्राण-रसनयोर् एक-व्यापारेण लक्षणा भवतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'eye', in the expression, 'of the eye', (occurring therein) refers to the sense of sight; the word, 'ear', in the expression, 'of the ear', refers to the sense of hearing. The word 'anna' (food) in the expression 'of the food (annasya)', by reason of its being used in more than one significance so as to avoid repetition, (Note 653) comprises in its meaning both the sense of smell and the sense of taste; the sense of smell is understood by this word (anna) because it (i.e., the sense of smell) is associated with the element of earth, which also is denoted by the word 'anna'; and by it the sense of taste also is understood inasmuch as it (viz., the word 'anna') signifies that through which food is eaten.
-
-> **Note 653:** The word anna is here made to denote two things as if it were used twice. Such use of a word is called tantra in the text. Tantra means the doing of an act only once but in such a way that it may simultaneously be of use in more than one case. An example is the placing of a lamp in the midst of an assembly so that it may be of use to every one of its members at the same time. See Pūr. Mīm. Sūt. XI.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"चक्षुषः" से चक्षुरिन्द्रिय, "श्रोत्रस्य" से श्रोत्रेन्द्रिय का निर्देश किया गया है। "अन्नस्य" से घ्राण और रसन दोनों इन्द्रियों का निर्देश किया गया है। अन्न का अर्थ है पृथ्वी, घ्राणेंद्रिय का पृथ्वी से संबंध है, क्योंकि यह इन्द्रिय गंधगुणवाली पृथ्वी से ही प्रकट हुई है। "अद्यते अनेन इति अन्नम्" इस व्याख्या के अनुसार, रसनेन्द्रिय भी अन्न शब्दवाची हो सकती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1552,17 +1675,14 @@ The word, 'eye', in the expression, 'of the eye', (occurring therein) refers to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Of mind' denotes mind, i. e. the so-called internal organ.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मनस इति मनः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word 'mind' in the expression, "of the mind', refers to the mind.
 </details>
@@ -1573,6 +1693,12 @@ The word 'mind' in the expression, "of the mind', refers to the mind.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+मनस इति मनः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 घ्राण-रसनयोस् तन्त्रेणोपादानम् इति पञ्चत्वम् अप्य् अविरुद्धम् ।
@@ -1580,9 +1706,22 @@ The word 'mind' in the expression, "of the mind', refers to the mind.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Taste and smell thus being taken in combination, we have the required number of five,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Since both the sense of smell and the sense of taste are here denoted together and at the same time (by the use of the word 'anna' in more than one significance so as to avoid repetition), the statement that they (viz., the instruments of knowledge referred to herein), are five in number is also not to be contradicted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घ्राण और रसन के एक साथ निर्देश होने पर भी, पांच संख्या में कोई अन्तर नहीं आता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1594,16 +1733,6 @@ Taste and smell thus being taken in combination, we have the required number of 
 
 न तर्हि पञ्चत्व-सिद्धिः मनसः षष्ठत्वाद् इत्य् अत्राह - **घ्राण-रसनयोर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Since both the sense of smell and the sense of taste are here denoted together and at the same time (by the use of the word 'anna' in more than one significance so as to avoid repetition), the statement that they (viz., the instruments of knowledge referred to herein), are five in number is also not to be contradicted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घ्राण और रसन के एक साथ निर्देश होने पर भी, पांच संख्या में कोई अन्तर नहीं आता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1614,9 +1743,22 @@ Since both the sense of smell and the sense of taste are here denoted together a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and we thus explain the 'five-people' as the sense-organs which throw light on their objects, together with the internal organ, i.e. mind.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+These illuminating instruments of knowledge up to and inclusive of the mind are what is pointed out by the word, 'pañchajanāḥ'. In order that this may hold true, both the sense of smell and the sense of taste are understood here at the same time by the use of a word ('anna') in more than one significance so as to avoid repetition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकाश स्वभाव वाली मनपर्यन्त इन्द्रियाँ ही "पंचजन" शब्द से निर्दिष्ट हैं, संख्या विषयक विरोध के परिहार के लिए ही घ्राण और रसन दोनों का एक साथ निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1634,16 +1776,6 @@ and we thus explain the 'five-people' as the sense-organs which throw light on t
 
 एवम् अस्मिन् वाक्ये फलितम् अर्थम् आह - **तद् एवम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-These illuminating instruments of knowledge up to and inclusive of the mind are what is pointed out by the word, 'pañchajanāḥ'. In order that this may hold true, both the sense of smell and the sense of taste are understood here at the same time by the use of a word ('anna') in more than one significance so as to avoid repetition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकाश स्वभाव वाली मनपर्यन्त इन्द्रियाँ ही "पंचजन" शब्द से निर्दिष्ट हैं, संख्या विषयक विरोध के परिहार के लिए ही घ्राण और रसन दोनों का एक साथ निर्देश किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1653,9 +1785,22 @@ These illuminating instruments of knowledge up to and inclusive of the mind are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning of the clause about the 'five-people' therefore is that the senses – called 'five-people'--and the elements, represented by the Ether, have their basis in Brahman; and as thus all beings are declared to abide in Brahman, the five 'five-people' can in no way be the twenty-five categories assumed by the Sānkhyas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, in the passage beginning with "He in whom the five pañchajanas (are established) and the element of ether (ākāśa) is established" (Bṛih. Up. IV. 4. 17), it is declared that the instruments of knowledge, which are pointed out by the word 'pañchajana', and the great elements which are suggested by the word ākāśa (or ether) are all established in the Brahman; and hence it is taught that all the principles are dependent upon the Brahman: therefore, the twenty-five principles postulated in the system (of Kapila) are not dealt with (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पंच पंचजनाः" इत्यादि का तात्पर्य है कि — पंचशब्द निर्दिष्ट पांच इन्द्रियाँ और आकाश शब्द निर्दिष्ट आकाशादि पंच महाभूत, ब्रह्म में अधिष्ठित हैं। इस प्रकार समस्त तत्त्वों के ब्रह्माश्रयत्व प्रतिपादन से ही यह निश्चित हो जाता है कि सांख्य तंत्र सिद्ध तत्त्वों की उक्त मंत्र में चर्चा नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1677,16 +1822,6 @@ The meaning of the clause about the 'five-people' therefore is that the senses �
 एवं सङ्ख्याभ्युपगमात् तद्-अनभ्युपगमाच् च द्विधा परिहृतम् ।  
 एवं परिहार-द्वय-कथनस्यापि प्रयोजनं वदन्न् उपसंहरति - **अत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, in the passage beginning with "He in whom the five pañchajanas (are established) and the element of ether (ākāśa) is established" (Bṛih. Up. IV. 4. 17), it is declared that the instruments of knowledge, which are pointed out by the word 'pañchajana', and the great elements which are suggested by the word ākāśa (or ether) are all established in the Brahman; and hence it is taught that all the principles are dependent upon the Brahman: therefore, the twenty-five principles postulated in the system (of Kapila) are not dealt with (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पंच पंचजनाः" इत्यादि का तात्पर्य है कि — पंचशब्द निर्दिष्ट पांच इन्द्रियाँ और आकाश शब्द निर्दिष्ट आकाशादि पंच महाभूत, ब्रह्म में अधिष्ठित हैं। इस प्रकार समस्त तत्त्वों के ब्रह्माश्रयत्व प्रतिपादन से ही यह निश्चित हो जाता है कि सांख्य तंत्र सिद्ध तत्त्वों की उक्त मंत्र में चर्चा नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1696,9 +1831,24 @@ Accordingly, in the passage beginning with "He in whom the five pañchajanas (ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The general Conclusion is that the Vedānta-texts, whether referring to numbers or not, nowhere set forth the categories established in Kapila's system.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, whether the number here is accepted (to be a measure of the principles of the Sāṅkhyas) or not, it is a well-established conclusion that nowhere in the Vedānta is there any acceptance of the principles postulated in the system of Kapila. (Note 654)
+
+> **Note 654:** If the twenty-five principles of the Sāṅkhya are to be taken as being referred to here, they are referred to only as dependent on the Brahman. Alternatively, the twenty-five are not referred to at all. Rāmānuja also appears to be dismissing here the view of Yādavaprakāśa, who takes the next aphorism to refer to M. Nār. (XXIII. 1) where another reference to five groups of five is supposed to be found. No such cases can help the Sāṅkhyas in the light of the reasoning here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संख्या का ग्रहण हो या न हो, वेदांत वाक्यों में कहीं भी, कापिल तंत्र सिद्ध तत्त्वों की प्रतीति ही नहीं होती, यह निश्चित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1725,18 +1875,6 @@ The general Conclusion is that the Vedānta-texts, whether referring to numbers 
 वस्तुत एकैकशः शिरः-पक्षादि-रूपेण पञ्च-विधान्नमय-प्राणमयादि-रूपतया स-द्वारकम् अ-द्वारकञ् च पञ्च-प्रकारत्वम् उच्यत इति पूर्वाधिकरण-समर्थिताद् अर्थान् न कश्चिद् विशेषः, तस्माद् अधिकरणान्तर-वैयर्थ्यम् इति ।
 
 एवम् अन्यत्रापि सङ्ख्या-सम्भवे तथा वर्णनीयम्, असम्भवे च सङ्ख्यानादरेण निर्वाह्यम् इति ज्ञापनं प्रयोजनम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, whether the number here is accepted (to be a measure of the principles of the Sāṅkhyas) or not, it is a well-established conclusion that nowhere in the Vedānta is there any acceptance of the principles postulated in the system of Kapila. (Note 654)
-
-> **Note 654:** If the twenty-five principles of the Sāṅkhya are to be taken as being referred to here, they are referred to only as dependent on the Brahman. Alternatively, the twenty-five are not referred to at all. Rāmānuja also appears to be dismissing here the view of Yādavaprakāśa, who takes the next aphorism to refer to M. Nār. (XXIII. 1) where another reference to five groups of five is supposed to be found. No such cases can help the Sāṅkhyas in the light of the reasoning here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संख्या का ग्रहण हो या न हो, वेदांत वाक्यों में कहीं भी, कापिल तंत्र सिद्ध तत्त्वों की प्रतीति ही नहीं होती, यह निश्चित है।
 </details>
 </details>
 

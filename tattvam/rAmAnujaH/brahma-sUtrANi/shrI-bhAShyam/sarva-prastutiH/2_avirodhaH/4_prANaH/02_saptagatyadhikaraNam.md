@@ -17,17 +17,14 @@ title = "०२ सप्तगत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4\. (They are seven) on account of the going of the seven and of specification.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२७२. सप्त गतेर्विशेषितत्वाच्च ॥ २–४–४ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa II: Saptagatyadhikaraṇa**
 
@@ -42,6 +39,12 @@ They (i.e., the senses), are seven, because of the movement (along with the indi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**२७२. सप्त गतेर्विशेषितत्वाच्च ॥ २–४–४ ॥**
+</details>
+</details>
+
 ## विचारणोपयोगी संशयः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -51,9 +54,22 @@ They (i.e., the senses), are seven, because of the movement (along with the indi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question here arises whether those organs are seven only, or eleven –
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The question that is taken up for consideration here is whether those senses (already shown to be created effects) are only seven, or whether they are eleven.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन्द्रियाँ सात हैं या ग्यारह? इस पर विचार करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -73,16 +89,6 @@ The question here arises whether those organs are seven only, or eleven –
 यदा सा श्रुतिर् एकादशत्वे प्रमाणं, यदा हस्तादीनाम् इन्द्रियत्वोपपत्तिः,  
 तदा गति-श्रवणस्य सप्त-सङ्ख्या-व्यवस्थापकत्वाभावाद् एकादशेति सिध्यति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The question that is taken up for consideration here is whether those senses (already shown to be created effects) are only seven, or whether they are eleven.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन्द्रियाँ सात हैं या ग्यारह? इस पर विचार करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -92,9 +98,22 @@ The question that is taken up for consideration here is whether those senses (al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the doubt on this point being due to the conflicting nature of scriptural texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The doubt as to the number here is due to contradictory scriptural passages.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुतियों में दोनों मतों का उल्लेख है इसलिए संशय होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -105,16 +124,6 @@ the doubt on this point being due to the conflicting nature of scriptural texts.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **श्रुति-विप्रतिपत्तेर्** इति – न वादि-विप्रतिपत्तेर् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The doubt as to the number here is due to contradictory scriptural passages.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुतियों में दोनों मतों का उल्लेख है इसलिए संशय होता है।
 </details>
 </details>
 
@@ -127,14 +136,17 @@ The doubt as to the number here is due to contradictory scriptural passages.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं प्राप्तम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -145,19 +157,22 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The Pūrvapakshin maintains the former alternative.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That "they are only seven".
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सप्तेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That "they are only seven".
 </details>
 </details>
 
@@ -168,19 +183,22 @@ That "they are only seven".
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --On what grounds?--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -191,17 +209,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'On account of going, and of specification.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-गतेर्विशेषितत्वाच्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because of the movement (along with the individual self being attributed to seven only), and because also they are so specified."
 </details>
@@ -209,6 +224,12 @@ Why?
 <details><summary>ललित-कृष्णः</summary>
 
 गति और विशेषोक्ति से तो सात ही प्रतीत होती हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+गतेर्विशेषितत्वाच्च।
 </details>
 </details>
 
@@ -223,17 +244,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the text refers to the 'going,' i.e. to the moving about in the different worlds, together with the soul when being born or dying, of seven prāṇas only, 'seven are these worlds in which the prāṇas move which rest in the cave, being placed there as seven and seven' (Mu. Up. II, 1, 8)--
 </details>
 
-<details><summary>मूलम्</summary>
-
-गतिस्तावज्जायमानेन म्रियमाणेन च जीवेन सह लोकेषु सञ्चरणरूपा सप्तानामेव श्रूयते **सप्त इमे लोका येषु चरन्ति प्राणा गुहाशया निहितास्सप्तसप्त** (मु.२.१.८) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Surely, movement, which consists of moving through the worlds along with the individual self, both when it is born and when it is dead, is declared in the scripture to belong only to the seven senses as in the following passages: "These worlds are seven; in them (during wakefulness) move the prāṇas placed (in their various positions); (during deep sleep) they rest in the cave of the heart; they are seven, seven only" (Muṇḍ. Up. II. 1. 8).
 </details>
@@ -244,6 +262,12 @@ Surely, movement, which consists of moving through the worlds along with the ind
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+गतिस्तावज्जायमानेन म्रियमाणेन च जीवेन सह लोकेषु सञ्चरणरूपा सप्तानामेव श्रूयते **सप्त इमे लोका येषु चरन्ति प्राणा गुहाशया निहितास्सप्तसप्त** (मु.२.१.८) इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वीप्सा पुरुष-भेदाभिप्राया ।
@@ -251,9 +275,22 @@ Surely, movement, which consists of moving through the worlds along with the ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 where the repetition 'seven and seven' intimates the plurality of souls to which the prāṇas are attached.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The repetition (of the word 'seven') is intended to denote the differences among the individual selves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भिन्न-भिन्न अर्थ के द्योतन के लिए, सप्त पद की वीप्सा की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -264,16 +301,6 @@ where the repetition 'seven and seven' intimates the plurality of souls to which
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **वीप्सा पुरुष-भेदाभिप्राये**ति – "सप्त प्राणाः प्रभवन्ती"ति पूर्वं सप्तानाम् उत्पत्ति-श्रवणाद् इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The repetition (of the word 'seven') is intended to denote the differences among the individual selves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भिन्न-भिन्न अर्थ के द्योतन के लिए, सप्त पद की वीप्सा की गई है।
 </details>
 </details>
 
@@ -286,9 +313,22 @@ The repetition (of the word 'seven') is intended to denote the differences among
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover those moving prāṇas are distinctly specified in the following text, 'when the five instruments of knowledge stand still, together with the mind (manas),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And these prāṇas, which are endowed with motion, have been specified through their essential nature in the following passage: "When the five instruments of knowledge stand still along with the mind,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जब, ज्ञानेन्द्रियाँ मन के साथ स्थिर होकर
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -299,16 +339,6 @@ Moreover those moving prāṇas are distinctly specified in the following text, 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 स्वरूपतो विशेषिताः, न तु कार्यादिभिर् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And these prāṇas, which are endowed with motion, have been specified through their essential nature in the following passage: "When the five instruments of knowledge stand still along with the mind,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जब, ज्ञानेन्द्रियाँ मन के साथ स्थिर होकर
 </details>
 </details>
 
@@ -322,9 +352,22 @@ And these prāṇas, which are endowed with motion, have been specified through 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and when the buddhi does not move, that they call the highest "going"' (gati – Ka. Up. II, 6, 10). The 'highest going' here means the moving towards Release, all movement within the body having come to an end.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and the intellect has ceased to do its function, that condition, they say, is the greatest movement" (Kaṭh. Up. VI. 10). The greatest movement is their movement for the purpose of attaining salvation, after giving up their movement within the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बुद्धि को भी स्थिर करती हैं, उसे ही योगी लोग, परमगति कहते हैं। इस प्रकार गतिशील प्राणों का स्वरूप, विशेष रूप से बतलाया गया है। परम गति का अर्थ है, शरीर के अंदर संचरण का परित्याग करते हुए, मोक्ष की ओर अभिमुख होना।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -337,16 +380,6 @@ and when the buddhi does not move, that they call the highest "going"' (gati –
 
 **परमा गतिः** – मोक्षार्थ-गमन-रूपत्वात् परमा गतिर् योग इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and the intellect has ceased to do its function, that condition, they say, is the greatest movement" (Kaṭh. Up. VI. 10). The greatest movement is their movement for the purpose of attaining salvation, after giving up their movement within the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बुद्धि को भी स्थिर करती हैं, उसे ही योगी लोग, परमगति कहते हैं। इस प्रकार गतिशील प्राणों का स्वरूप, विशेष रूप से बतलाया गया है। परम गति का अर्थ है, शरीर के अंदर संचरण का परित्याग करते हुए, मोक्ष की ओर अभिमुख होना।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -358,9 +391,22 @@ and the intellect has ceased to do its function, that condition, they say, is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus the text declares that at the time of birth and death seven prāṇas only accompany the soul, and as, with regard to the condition of final concentration, those prāṇas are distinctly specified as forms of knowledge (jñānāni), we conclude that the prāṇas are the seven following instruments of the soul – the organs of hearing, feeling, seeing, tasting and smelling, the buddhi and the manas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, only seven (senses) are declared to have movement along with the individual self during its conditions of birth and death; and in the condition of yoga they are specified as instruments of knowledge; hence the instruments of the individual self are made out to be only these seven, namely, the senses of hearing, touch, sight, taste, smell, intellection (buddhi) and attention (manas).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे मुमुक्षु जीव के साथ सातों की गति सुनी जाती है। "ज्ञानानि" विशेषण होने से कर्ण, त्वक्, चक्षु, जिह्वा, घ्राण, बुद्धि, मन आदि सात की ही, योग दशा में स्थिति रहती है ऐसा प्रतीत होता है, अर्थात् ये सात ही जीव की क्रिया साधिका हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -371,16 +417,6 @@ As thus the text declares that at the time of birth and death seven prāṇas on
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **ज्ञानानीति विशेषितत्वाच् चे**ति – ज्ञायते अनेनेति व्युत्पत्त्या ज्ञानानीत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, only seven (senses) are declared to have movement along with the individual self during its conditions of birth and death; and in the condition of yoga they are specified as instruments of knowledge; hence the instruments of the individual self are made out to be only these seven, namely, the senses of hearing, touch, sight, taste, smell, intellection (buddhi) and attention (manas).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे मुमुक्षु जीव के साथ सातों की गति सुनी जाती है। "ज्ञानानि" विशेषण होने से कर्ण, त्वक्, चक्षु, जिह्वा, घ्राण, बुद्धि, मन आदि सात की ही, योग दशा में स्थिति रहती है ऐसा प्रतीत होता है, अर्थात् ये सात ही जीव की क्रिया साधिका हैं।
 </details>
 </details>
 
@@ -397,23 +433,14 @@ In this manner, only seven (senses) are declared to have movement along with the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In various other passages indeed, which refer to the prāṇas, higher numbers are mentioned, viz. up to fourteen, speech, the hands, the feet, the anus, the organ of generation, the ahankāra and the citta being added to those mentioned above; cp. e.g. 'there are eight grahas' (Br̥. Up. III, 2, i); 'Seven are the prāṇas of the head, two the lower ones '(Taitt. Saṁh. V, 3, 2, 5). But as the text says nothing about those additional organs accompanying the soul, we assume that they are called prāṇas in a metaphorical sense only, since they all, more or less, assist the soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यानि त्वितराणि विषयाणां ग्राहकत्वेन **अष्टौ ग्रहाः** (बृ.५.२.९) **सप्त वै शीर्षण्याः प्राणाः द्वाववाञ्चौ** (यजु.७.३.१०) इत्यादिषु चतुर्दशपर्यन्तानि प्राणप्रतिपादकवाक्येषु वाक्पाणिपादपायूपस्थ-अहङ्कारचित्ताख्यानीन्द्रियाणि प्रतीयन्ते, तेषां जीवेन सह गतिश्रवणाभावात् जीवस्याल्पाल्पोपकारकत्वमात्रेण औपचारिकः प्राणव्यपदेशः ॥४॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-अधिक-सङ्ख्या-श्रवणस्य निर्वाहम् आह – **यानि त्व्** इति ।  
-**चतुर्-दश-पर्यन्तानि** – पूर्वैः सप्तभिः सह चतुर्-दश-पर्यन्तानि वाक्-पाणि-पाद-पायूपस्थाहङ्कार-चित्ताख्यानि यानि त्व् इतराणि प्रतीयन्त इत्य् अर्थः ॥ ४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the following and other similar passages: "There are the eight (senses) which seize (the self)" (Bṛih. Up. III. 2. 1) and "Seven, indeed, are the prāṇas connected with the head, two are placed downwards" (Taitt. Saṁ. V. 3. 2. 5), which deal with the prāṇas, those other senses, however, as apprehending objects, are made out (along with the previously mentioned seven) to extend up to fourteen—these being the sense of speech, the (two) hands, the (two) legs, the organ of excretion and the organ of generation; they are not declared to move along with the individual self, and therefore their denotation by the word 'prāṇa' is figurative, owing to their being merely helpful, in ever so little a degree, to the individual self.
 
@@ -426,6 +453,18 @@ In the following and other similar passages: "There are the eight (senses) which
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यानि त्वितराणि विषयाणां ग्राहकत्वेन **अष्टौ ग्रहाः** (बृ.५.२.९) **सप्त वै शीर्षण्याः प्राणाः द्वाववाञ्चौ** (यजु.७.३.१०) इत्यादिषु चतुर्दशपर्यन्तानि प्राणप्रतिपादकवाक्येषु वाक्पाणिपादपायूपस्थ-अहङ्कारचित्ताख्यानीन्द्रियाणि प्रतीयन्ते, तेषां जीवेन सह गतिश्रवणाभावात् जीवस्याल्पाल्पोपकारकत्वमात्रेण औपचारिकः प्राणव्यपदेशः ॥४॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+अधिक-सङ्ख्या-श्रवणस्य निर्वाहम् आह – **यानि त्व्** इति ।  
+**चतुर्-दश-पर्यन्तानि** – पूर्वैः सप्तभिः सह चतुर्-दश-पर्यन्तानि वाक्-पाणि-पाद-पायूपस्थाहङ्कार-चित्ताख्यानि यानि त्व् इतराणि प्रतीयन्त इत्य् अर्थः ॥ ४ ॥
+</details>
+</details>
+
 ## इन्द्रियाणामेकादशत्वनिर्णायकं सिद्धान्तसूत्रम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,17 +474,14 @@ In the following and other similar passages: "There are the eight (senses) which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This view the next Sūtra sets aside.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्ते प्रचक्ष्महे –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, we give the reply as follows:—
 </details>
@@ -456,6 +492,12 @@ If it be so arrived at, we give the reply as follows:—
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्ते प्रचक्ष्महे –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **२७३. हस्तादयस् तु स्थिते ऽतो नैवम् ॥ २–४–५ ॥**
@@ -463,21 +505,24 @@ If it be so arrived at, we give the reply as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 5\. But the hands and so on also; (since they assist the soul) abiding (in the body). Hence (it is) not so.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२७३. हस्तादयस्तु स्थितेऽतो नैवम् ॥ २–४–५ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 5. Hastādayastu sthite'to naivam (273)**
 
 But the hand (i.e., the sense of grasping) and the other senses exist therefore during the existence of the individual soul in the body; therefore it (i.e., that the senses are only seven) is not so.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२७३. हस्तादयस्तु स्थितेऽतो नैवम् ॥ २–४–५ ॥**
 </details>
 </details>
 
@@ -489,9 +534,22 @@ But the hand (i.e., the sense of grasping) and the other senses exist therefore 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The organs are not seven only, but eleven, since the hands and the rest also contribute towards the experience and fruition of that which abides in the body, i.e. the soul,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The senses are not at all seven, but eleven, because hands and other senses also, when the individual is in the body, form the auxiliary instruments of its (i.e., the self's) enjoyment, and because also they have distinct functions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सात ही इन्द्रियाँ नहीं हैं, अपितु ग्यारह हैं। हस्त आदि इन्द्रियाँ भी शरीर में स्थित जीव के भोग का कार्य संपादन करती हैं, ज्ञानेन्द्रियों से इनके कार्य में भी भेद रहता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -506,16 +564,6 @@ The organs are not seven only, but eleven, since the hands and the rest also con
 उपकणान्तरापेक्षा नास्ति, चक्षुर्-आदिभिर् एव भोग-सिद्धेर् इति शङ्का-व्यावृत्त्य्-अर्थम् आह – **कार्य-भेदाच् चे**ति ।  
 अतश्-शब्दार्थम् आह – **भोगोपकरणत्वाद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The senses are not at all seven, but eleven, because hands and other senses also, when the individual is in the body, form the auxiliary instruments of its (i.e., the self's) enjoyment, and because also they have distinct functions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सात ही इन्द्रियाँ नहीं हैं, अपितु ग्यारह हैं। हस्त आदि इन्द्रियाँ भी शरीर में स्थित जीव के भोग का कार्य संपादन करती हैं, ज्ञानेन्द्रियों से इनके कार्य में भी भेद रहता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -525,17 +573,14 @@ The senses are not at all seven, but eleven, because hands and other senses also
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and have their separate offices, such as seizing, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-दृश्यते हि श्रोत्रादीनामिव हस्तादीनामपि कार्यभेद आदानादिः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, as is the case with the senses of hearing etc., so also in the case of the hands etc., distinct functions such as that of grasping are seen to exist;
 </details>
@@ -546,12 +591,26 @@ Indeed, as is the case with the senses of hearing etc., so also in the case of t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+दृश्यते हि श्रोत्रादीनामिव हस्तादीनामपि कार्यभेद आदानादिः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् ते ऽपि सन्त्य् एव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+therefore they also certainly exist.
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -564,11 +623,6 @@ Indeed, as is the case with the senses of hearing etc., so also in the case of t
 प्रमाण-दार्ढ्य-सूचनार्थम् इत्य् अभिप्रायेणाह – **अत** इति ।  
 अत इन्द्रिय-सङ्ख्या व्यवस्थितेत्य् उत्तरत्रान्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-therefore they also certainly exist.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,9 +632,22 @@ therefore they also certainly exist.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence it is not so, i.e. it must not be thought that the hands and the rest are not organs.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Therefore, it (i.e., that the senses are only seven) is not so". "Therefore" means that it should not be thought thus, that hands etc. do not exist.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हाथ आदि नहीं हैं, ऐसा कहना ठीक नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -634,16 +701,6 @@ Hence it is not so, i.e. it must not be thought that the hands and the rest are 
 हस्तादीनां तत्त्वानां समष्टि-सृष्टि-दशायाम् अभावे कथं षोडश-विकार-सिद्धिश् चतुर्-विंशति-तत्त्व-सिद्धिश् च?  
 यदि प्रति-मरणम् उत्पद्यमानैर् विनश्यद्भिश् च तत्त्वैः षोडश-विकारादि-सिद्धिः, तर्हि घट-पटादिभिर् अधिक-सङ्ख्या-व्यवहारः कुतो न स्यात्?
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Therefore, it (i.e., that the senses are only seven) is not so". "Therefore" means that it should not be thought thus, that hands etc. do not exist.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हाथ आदि नहीं हैं, ऐसा कहना ठीक नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -653,9 +710,22 @@ Hence it is not so, i.e. it must not be thought that the hands and the rest are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Buddhi, ahankāra and citta, on the other hand, are (not independent organs but) mere designations of the manas, according as the latter is engaged in the functions of deciding (adhyavasāya), or misconception (abhimāna), or thinking (cintā). The organs therefore are eleven.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Through the differentiation of its functions into determination, self-conceit and reflection, the mind itself is denoted by the words 'buddhi' (or will), 'ahaṅkāra' (or egoism) and 'chitta' (or the thinking principle) respectively; thus the senses are eleven in number.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अध्यवसाय (निश्चय), अभिमान और चिन्तन आदि वृत्तियों के भेद से, मन ही—बुद्धि, अहंकार और चित्त नाम से व्यवहृत होता है। इसलिए इन्द्रियाँ ग्यारह ही हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -669,16 +739,6 @@ Buddhi, ahankāra and citta, on the other hand, are (not independent organs but)
 महद्-अनुगृहीतं मनो ऽध्यवसायम्, अहङ्कारानुगृहीतं मनो ऽभिमानं, पूर्व-संस्कार-विशेषानुगृहीतं मनश् चिन्तां करोति,  
 तत्-तदानीं बुद्ध्य्-आदि-शब्दैर् व्यपदिश्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Through the differentiation of its functions into determination, self-conceit and reflection, the mind itself is denoted by the words 'buddhi' (or will), 'ahaṅkāra' (or egoism) and 'chitta' (or the thinking principle) respectively; thus the senses are eleven in number.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अध्यवसाय (निश्चय), अभिमान और चिन्तन आदि वृत्तियों के भेद से, मन ही—बुद्धि, अहंकार और चित्त नाम से व्यवहृत होता है। इसलिए इन्द्रियाँ ग्यारह ही हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -688,9 +748,22 @@ Through the differentiation of its functions into determination, self-conceit an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this it follows that in the passage 'Ten are these prāṇas in man, and Ātman is the eleventh' (Br̥. Up. II, 4, ii), the word Ātman denotes the manas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence in the passage, "These ten prāṇas are in the puruṣa, the ātman is the eleventh" (Bṛih. Up. V. 9. 4), by the word, 'ātman', the mind is denoted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जीव में दश प्राण और ग्यारहवाँ आत्मा है" इस वाक्य में आत्मा शब्द मन के लिये प्रयोग किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -711,16 +784,6 @@ From this it follows that in the passage 'Ten are these prāṇas in man, and Ā
 "द्वादश प्राणा" इति चायुक्तम् —  
 "दशेमे पुरुषे प्राणा आत्मैकादश, इन्द्रियाणि दशैकं च" इत्यादि-श्रुति-स्मृतिभिः प्राणानाम् एकादश-सङ्ख्या-श्रवणात् ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence in the passage, "These ten prāṇas are in the puruṣa, the ātman is the eleventh" (Bṛih. Up. V. 9. 4), by the word, 'ātman', the mind is denoted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जीव में दश प्राण और ग्यारहवाँ आत्मा है" इस वाक्य में आत्मा शब्द मन के लिये प्रयोग किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -731,17 +794,14 @@ Hence in the passage, "These ten prāṇas are in the puruṣa, the ātman is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The number _eleven_ is confirmed by scriptural and Smr̥ti passages, cp. 'the ten organs and the one' (Bha. Gī. XIII, 5);
 </details>
 
-<details><summary>मूलम्</summary>
-
-इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः** (भ.गी.१३-५) **तैजसानीन्द्रियाण्याहुर्देवा वैकारिका दश।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the number of the senses is fixed as established by the (above) scriptural and following Smṛti passages: "The senses are eleven and five are the objects of the senses" (B. G. XIII. 5); and "The senses are (all) taijasa, the ten senses are called vaikārika,
 </details>
@@ -749,6 +809,12 @@ Therefore, the number of the senses is fixed as established by the (above) scrip
 <details><summary>ललित-कृष्णः</summary>
 
 "इन्द्रियाँ दस और एक ग्यारह हैं, और इन्द्रियों के पाँच विषय हैं", "इन्द्रियों को तैजस (राजस) कहा गया है, उनके अधिष्ठाता दस देवताओं को वैकारिक (सात्विक) कहा गया है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इन्द्रियाणि दशैकं च पञ्च चेन्द्रियगोचराः** (भ.गी.१३-५) **तैजसानीन्द्रियाण्याहुर्देवा वैकारिका दश।
 </details>
 </details>
 
@@ -761,17 +827,14 @@ Therefore, the number of the senses is fixed as established by the (above) scrip
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'ten are the vaikārika beings, the manas is the eleventh,' and others.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एकादशं मनश्चात्र** (वि.पु.१.२.४७) इत्यादिश्रुतिस्मृतिसिद्धेन्द्रियसङ्ख्या स्थिता।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the eleventh is the mind here" (V. P. I. 2. 47).
 </details>
@@ -782,6 +845,12 @@ and the eleventh is the mind here" (V. P. I. 2. 47).
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एकादशं मनश्चात्र** (वि.पु.१.२.४७) इत्यादिश्रुतिस्मृतिसिद्धेन्द्रियसङ्ख्या स्थिता।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अधिक-सङ्ख्या-वादाः मनो-वृत्ति-भेदाभिप्रायाः;
@@ -789,17 +858,14 @@ and the eleventh is the mind here" (V. P. I. 2. 47).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where more organs are mentioned, the different functions of the manas are meant;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अधिकसङ्ख्यावादाः मनोवृत्तिभेदाभिप्रायाः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The statements regarding a greater number (than eleven) are intended to denote the distinctions in regard to the functions of the mind;
 </details>
@@ -810,6 +876,12 @@ The statements regarding a greater number (than eleven) are intended to denote t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अधिकसङ्ख्यावादाः मनोवृत्तिभेदाभिप्रायाः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न्यून-व्यपदेशास् तु तत्र तत्र विवक्षित-गमनादि-कार्य-विशेष-प्रयुक्ताः ॥ ५ ॥
@@ -817,17 +889,14 @@ The statements regarding a greater number (than eleven) are intended to denote t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and references to smaller numbers are connected with special effects of the organs, such as accompanying the soul, and the like.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न्यूनव्यपदेशास्तु तत्र तत्र विवक्षितगमनादिकार्यविशेषप्रयुक्ताः॥५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the statements relating to their number being smaller (than eleven) are due to the particular actions of moving etc., which are intended to be spoken of in relation to several particular contexts.
 
@@ -840,6 +909,12 @@ and the statements relating to their number being smaller (than eleven) are due 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न्यूनव्यपदेशास्तु तत्र तत्र विवक्षितगमनादिकार्यविशेषप्रयुक्ताः॥५॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये सप्तगत्य्-अधिकरणम् ॥ २ ॥**
@@ -847,9 +922,12 @@ and the statements relating to their number being smaller (than eleven) are due 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'the going of the seven.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

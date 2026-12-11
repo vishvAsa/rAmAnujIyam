@@ -17,22 +17,14 @@ title = "०८ तदोको-धिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. A lighting up of the point of the abode of that; having the door illuminated by that (the soul), owing to the power of its knowledge and the application of remembrance of the way which is an element of that (viz. of knowledge), being assisted by him who abides within the heart, (passes out) by way of the hundred and first artery.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**५०४. तदोकोऽग्रज्वलनं तत्प्रकाशितद्वारो विद्यासामर्थ्यात्तच्छेषगत्यनुस्मृतियोगाच्च हार्दानुगृहीतश्शताधिकया ॥ ४–२–१६ ॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**तदोको ऽग्र-ज्वलनं तत्-प्रकाशित-द्वारो विद्या-सामर्थ्यात् तच्-छेष-गत्य्-अनुस्मृति-योगाच् च हार्दानुगृहीतः शताधिकया ॥ ४-२-१६ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa VIII — Tadoko'dhikaraṇam**
 
@@ -47,6 +39,17 @@ Through the power of vidyā and through the meditation on the path (of the depar
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**५०४. तदोकोऽग्रज्वलनं तत्प्रकाशितद्वारो विद्यासामर्थ्यात्तच्छेषगत्यनुस्मृतियोगाच्च हार्दानुगृहीतश्शताधिकया ॥ ४–२–१६ ॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**तदोको ऽग्र-ज्वलनं तत्-प्रकाशित-द्वारो विद्या-सामर्थ्यात् तच्-छेष-गत्य्-अनुस्मृति-योगाच् च हार्दानुगृहीतः शताधिकया ॥ ४-२-१६ ॥**
+</details>
+</details>
+
 ## अवान्तरसङ्गतिः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -56,9 +59,22 @@ Through the power of vidyā and through the meditation on the path (of the depar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far it has been shown that, up to the beginning of the journey, the souls of them as well who possess true knowledge as of those who do not, pass out of the body in the same way.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner it has been stated that, up to the commencement of the path, the mode of departure from the body is of the same character in the case of both the man with vidyā and the man without vidyā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नाडी विशेष में प्रवेश करने के प्रथम तक उपासक और अनुपासक की समान उत्क्रान्ति दिखलाई गई,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -72,16 +88,6 @@ So far it has been shown that, up to the beginning of the journey, the souls of 
 अवान्तर-सङ्गतिम् आह — **एवम्** इति ।  
 उत्क्रान्तौ ब्रह्मणि सम्पत्तेर् विद्वद्-अविदुषोस् तुल्यत्वात् **"समाना चे"**त्यादि-सूत्रम् अत्र वक्तव्यम्, तथा न कृतं, तत्र हेतुर् विदुषो ब्रह्म-सम्पत्ताव् अविवादः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner it has been stated that, up to the commencement of the path, the mode of departure from the body is of the same character in the case of both the man with vidyā and the man without vidyā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नाडी विशेष में प्रवेश करने के प्रथम तक उपासक और अनुपासक की समान उत्क्रान्ति दिखलाई गई,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,17 +97,14 @@ In this manner it has been stated that, up to the commencement of the path, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now a difference is stated in the case of those who have true knowledge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदानीं विदुषो विशेष उच्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now, the distinctive feature of the man with vidyā is explained.
 </details>
@@ -109,6 +112,12 @@ Now, the distinctive feature of the man with vidyā is explained.
 <details><summary>ललित-कृष्णः</summary>
 
 अब नाडी में प्रवेश करने के बाद उपासक की विशेष प्रकार की उत्क्रान्ति का वर्णन करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदानीं विदुषो विशेष उच्यते।
 </details>
 </details>
 
@@ -123,9 +132,22 @@ Now, the distinctive feature of the man with vidyā is explained.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have on this point the following text: 'There are a hundred and one arteries of the heart; one of them penetrates the crown of the head;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to this, it is declared in the scriptures: "There are a hundred and one (important) blood-vessels of the heart; of these, one has come out to the head;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि कठोपनिषद् में कहा गया कि—"हृदय की एक सौ एक नाडियाँ हैं, उनमें से एक कपाल की ओर निकली है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -146,16 +168,6 @@ We have on this point the following text: 'There are a hundred and one arteries 
 
 इतीदं वाक्यम् अत्रापेक्षितं पूर्वत्रोपात्तत्वान् नात्रोदाहृतम् ॥ १६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to this, it is declared in the scriptures: "There are a hundred and one (important) blood-vessels of the heart; of these, one has come out to the head;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि कठोपनिषद् में कहा गया कि—"हृदय की एक सौ एक नाडियाँ हैं, उनमें से एक कपाल की ओर निकली है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -167,18 +179,14 @@ In regard to this, it is declared in the scriptures: "There are a hundred and on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 moving upwards by that a man reaches immortality; the others serve for departing in different directions' (Cḥ. Up. VIII, 6, 5).
 </details>
 
-<details><summary>मूलम्</summary>
-
-**तयोर्ध्वमायन्नमृतत्वमेति विष्वण्डन्या उत्क्रमणे**
-**भवन्ति** (कठ.२.६.१६) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 going up through that, one attains immortality; others spreading in all directions are for departure from the body" (Chhānd. Up. VIII. 6. 6).
 </details>
@@ -186,6 +194,13 @@ going up through that, one attains immortality; others spreading in all directio
 <details><summary>ललित-कृष्णः</summary>
 
 उसके सहारे ऊपर के लोकों में जाकर अमृतत्व को प्राप्त हो जाता है, दूसरी एक सौ नाडियाँ मरण काल में अनेक प्रकार की योनियों में जाने की हेतु होती हैं" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**तयोर्ध्वमायन्नमृतत्वमेति विष्वण्डन्या उत्क्रमणे**
+**भवन्ति** (कठ.२.६.१६) इति ।
 </details>
 </details>
 
@@ -197,17 +212,14 @@ going up through that, one attains immortality; others spreading in all directio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether he who knows departs by this hundred and first artery in the top of the head, while those who do not know depart by way of the other arteries; or whether there is no definite rule on this point.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनया नाडीनां शताधिकया मूर्धन्य नाड्यैव विदुषो गमनम्, अन्याभिरेव चाविदुषो गमनमित्ययं नियम उपपद्यते, नेति संशयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here the doubt arises whether it is appropriate to have this rule to the effect that the movement of the man of vidyā takes place only through this blood-vessel of the head which is above the hundredth and that the movement of the man without vidyā takes place only through other blood-vessels.
 </details>
@@ -215,6 +227,12 @@ Here the doubt arises whether it is appropriate to have this rule to the effect 
 <details><summary>ललित-कृष्णः</summary>
 
 सौ नाडियों से विशिष्ट मूर्धन्य सुषुम्ना नाडी से उपासक की उत्क्रान्ति तथा अन्य सौ नाडियों से अनुपासक की उत्क्रान्ति का नियम बतलाया गया है या नहीं? इस संशय पर
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनया नाडीनां शताधिकया मूर्धन्य नाड्यैव विदुषो गमनम्, अन्याभिरेव चाविदुषो गमनमित्ययं नियम उपपद्यते, नेति संशयः।
 </details>
 </details>
 
@@ -227,14 +245,17 @@ Here the doubt arises whether it is appropriate to have this rule to the effect 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at through reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at through reasoning?
 </details>
 </details>
 
@@ -245,17 +266,14 @@ What is it that is properly arrived at through reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is no definite rule, the Pūrvapakshin holds.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नियमो नोपपद्यत इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 No (such) rule can appropriately exist.
 </details>
@@ -266,6 +284,12 @@ No (such) rule can appropriately exist.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नियमो नोपपद्यत इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -273,14 +297,17 @@ No (such) rule can appropriately exist.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -291,17 +318,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For as the arteries are many and exceedingly minute, they are difficult to distinguish, and the soul therefore is not able to follow any particular one.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नाडीनां भूयस्त्वादतिसूक्ष्मत्वाच्च दुर्विवेचतया पुरुषेणोपादातुमशक्यत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because, the blood-vessels being numerous and being very subtle, they are difficult to discriminate, it (i.e., the hundred and first blood-vessel) is incapable of acceptance and use by the (departing) person.
 </details>
@@ -309,6 +333,12 @@ Because, the blood-vessels being numerous and being very subtle, they are diffic
 <details><summary>ललित-कृष्णः</summary>
 
 नाडियाँ अनेक और अति सूक्ष्म हैं, उनकी जानकारी बहुत कठिन है, जीव के द्वारा उनको ग्रहण करना अति कठिन है;
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाडीनां भूयस्त्वादतिसूक्ष्मत्वाच्च दुर्विवेचतया पुरुषेणोपादातुमशक्यत्वात्।
 </details>
 </details>
 
@@ -321,17 +351,14 @@ Because, the blood-vessels being numerous and being very subtle, they are diffic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text therefore (is not meant to make an original authoritative statement as to different arteries being followed by different souls, but) merely refers in an informal way to what is already settled (viz. by the reason of the thing), i.e. the casual departure of any soul by any artery.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**तयोर्ध्वमायन्नमृतत्वमेति विष्वण्डन्या उत्क्रमणे भवन्ति** (कठ.२.६.१६) इति यादृच्छिकीमुत्क्रान्तिमनुवदतीति युक्तमिति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The passage, "Going up through that, one attains immortality; others spreading in all directions are for departure from the body" (Ibid.), refers (merely) to the otherwise established chance departure (of the soul from the body through any blood-vessel at the time of death); this is properly arrived at by reasoning.
 </details>
@@ -339,6 +366,12 @@ The passage, "Going up through that, one attains immortality; others spreading i
 <details><summary>ललित-कृष्णः</summary>
 
 "तयोर्ध्वमायन्नमृतत्वमेति" इत्यादि में सामान्य उत्क्रान्ति का ही वर्णन है, यही मानना युक्ति युक्त है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**तयोर्ध्वमायन्नमृतत्वमेति विष्वण्डन्या उत्क्रमणे भवन्ति** (कठ.२.६.१६) इति यादृच्छिकीमुत्क्रान्तिमनुवदतीति युक्तमिति ॥
 </details>
 </details>
 
@@ -352,18 +385,14 @@ The passage, "Going up through that, one attains immortality; others spreading i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra rejects 'By way of the hundred and first.' The soul of him who possesses true knowledge departs only by way of the hundred and first artery in the crown of the head.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं प्राप्ते प्रचक्ष्महे शताधिकया – इति।  
-विद्वान् शताधिकया मूर्धन्ययैव नाड्योत्क्रामति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, we reply thus: "Through the blood-vessel above the hundredth". The man of vidyā departs from the body solely through the blood-vessel which is above the hundredth and which leads to the head;
 </details>
@@ -374,6 +403,13 @@ If it be so arrived at, we reply thus: "Through the blood-vessel above the hundr
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं प्राप्ते प्रचक्ष्महे शताधिकया – इति।  
+विद्वान् शताधिकया मूर्धन्ययैव नाड्योत्क्रामति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चास्या विदुषो दुर्विवेचत्वम्;
@@ -381,17 +417,14 @@ If it be so arrived at, we reply thus: "Through the blood-vessel above the hundr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is that soul unable to distinguish that particular artery.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न चास्याः विदुषो दुर्विवेचत्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and this (blood-vessel) is not difficult for the man of vidyā to distinguish.
 </details>
@@ -399,6 +432,12 @@ and this (blood-vessel) is not difficult for the man of vidyā to distinguish.
 <details><summary>ललित-कृष्णः</summary>
 
 उपासक के लिए नाडियों की जानकारी कठिन नहीं होती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चास्याः विदुषो दुर्विवेचत्वम्;
 </details>
 </details>
 
@@ -411,17 +450,14 @@ and this (blood-vessel) is not difficult for the man of vidyā to distinguish.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, through the power of his supremely clear knowledge which has the effect of pleasing the Supreme Person, and through the application of remembrance of the way – which remembrance is a part of that knowledge – the soul of him who knows wins the favour of the Supreme Person who abides within the heart, and is assisted by him.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्वान् हि, परमपुरुषाराधनभूतात्यर्थप्रियविद्यासामर्थ्यात् विद्याशेषभूततयाऽऽत्मनोऽत्यर्थप्रियगत्यनुस्मरणयोगाच्च प्रसन्नेन हार्देन परमपुरुषेणानुगृहीतो भवति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, through the power of the vidyā, which is excessively dear as forming the worship of the Supreme Person and through having repeated recollections of the path which is excessively dear to the individual self as being a requisite of the vidyā, the Supreme Person, who is seated in the heart, is pleased; and by Him, indeed, the man of vidyā is favoured;
 </details>
@@ -429,6 +465,12 @@ Indeed, through the power of the vidyā, which is excessively dear as forming th
 <details><summary>ललित-कृष्णः</summary>
 
 उपासक, परंपुरुष की आराधना रूप प्रिय ब्रह्मविद्या के सामर्थ्य से विद्या के फलस्वरूप होने वाली प्रिय इष्ट प्राप्ति को स्मरण कर अत्यंत प्रसन्न होता है, उसे परमात्मा का अनुग्रह प्राप्त हो जाता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विद्वान् हि, परमपुरुषाराधनभूतात्यर्थप्रियविद्यासामर्थ्यात् विद्याशेषभूततयाऽऽत्मनोऽत्यर्थप्रियगत्यनुस्मरणयोगाच्च प्रसन्नेन हार्देन परमपुरुषेणानुगृहीतो भवति;
 </details>
 </details>
 
@@ -440,17 +482,14 @@ Indeed, through the power of the vidyā, which is excessively dear as forming th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Owing to this the abode of that, i.e. the heart which is the abode of the soul, is illuminated, lit up at its tip,
 </details>
 
-<details><summary>मूलम्</summary>
-
-ततश्च तदोकः – तस्य जीवस्य स्थानं हृदयम्, अग्रज्वलनं भवति अग्रे ज्वलनं प्रकाशनं यस्य, तदिदमग्रज्वलनम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and then his abode, that is, that residence of the individual self which is the heart, has its edges made radiant; that at whose edge there is radiance, it is this thing which has its edges made radiant;
 </details>
@@ -461,6 +500,12 @@ and then his abode, that is, that residence of the individual self which is the 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ततश्च तदोकः – तस्य जीवस्य स्थानं हृदयम्, अग्रज्वलनं भवति अग्रे ज्वलनं प्रकाशनं यस्य, तदिदमग्रज्वलनम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परम-पुरुष-प्रसादात् प्रकाशित-द्वारो विद्वान् तां नाडीं विजानातीति तया विदुषो गतिर् उपपद्यते ॥१६॥
@@ -468,9 +513,24 @@ and then his abode, that is, that residence of the individual self which is the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thus, through the grace of the Supreme Soul, the individual soul has the door (of egress from the body) lit up and is able to recognise that artery. There is thus no objection to the view that the soul of him who knows passes out by way of that particular artery only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+having the doors (of his abode) lighted up by the Supreme Person, the man of vidyā distinguishes that blood-vessel; therefore through that blood-vessel the movement of the man of vidyā appropriately takes place. (Note 1253)
+
+> **Note 1253:** The scriptural text on which the conclusion is based here is Bṛih. Up. (IV. 4. 2) quoted under Ved. Sūt. (IV. 2. 12).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रभु की कृपा से वह उपासक प्रकाशित मार्ग से नाडी के मार्ग की जानकारी कर लेता है, उसी मार्ग से उपासक की गति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -485,18 +545,6 @@ and thus, through the grace of the Supreme Soul, the individual soul has the doo
 सङ्गतिम् आह — **एवम्** इति । स्पष्टम् ॥ १६ ॥  
 इति तदोकोऽधिकरणम् — ८
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-having the doors (of his abode) lighted up by the Supreme Person, the man of vidyā distinguishes that blood-vessel; therefore through that blood-vessel the movement of the man of vidyā appropriately takes place. (Note 1253)
-
-> **Note 1253:** The scriptural text on which the conclusion is based here is Bṛih. Up. (IV. 4. 2) quoted under Ved. Sūt. (IV. 2. 12).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रभु की कृपा से वह उपासक प्रकाशित मार्ग से नाडी के मार्ग की जानकारी कर लेता है, उसी मार्ग से उपासक की गति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,9 +554,12 @@ having the doors (of his abode) lighted up by the Supreme Person, the man of vid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the abode of that.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

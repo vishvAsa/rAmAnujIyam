@@ -16,22 +16,14 @@ title = "३५ सर्वव्याख्यानाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 29\. Herewith all (texts) are explained, explained.
 </details>
 
-<details><summary>मूलम्</summary>
-
-१३८. एतेन सर्वे व्याख्याताव्याख्याताः ॥ १–४–२९ ॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-एतेन सर्वे व्याख्याता व्याख्याताः ॥ 1-4-29 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa VIII — Sarva-Vyākhyānādhikaraṇa**
 
@@ -46,6 +38,17 @@ By means of the foregoing (reasoning), all other (similar passages) have been ex
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+१३८. एतेन सर्वे व्याख्याताव्याख्याताः ॥ १–४–२९ ॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+एतेन सर्वे व्याख्याता व्याख्याताः ॥ 1-4-29 ॥
+</details>
+</details>
+
 ## उक्तेनार्थेन सर्ववेदान्ततात्पर्यनिर्णयः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -57,9 +60,24 @@ By means of the foregoing (reasoning), all other (similar passages) have been ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hereby, i.e. by the whole array of arguments set forth in the four pādas of the first adhyāya; all those particular passages of the Vedānta-texts which give instruction as to the cause of the world, are explained as meaning to set forth a Brahman all-wise, all-powerful, different in nature from all beings intelligent and non-intelligent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'By means of the foregoing' means 'through the whole body of the group of arguments stated in all the four parts (of the first chapter)'. 'All' means the particular passages which in all the Vedānta scriptures aim at dealing with the cause of the world. They have been explained as dealing with the Brahman, who is entirely distinct from all intelligent and non-intelligent things, who is omniscient and who is omnipotent. (Note 716)
+
+> **Note 716:** A new Sūtra or Adhikaraṇa, which relies on previous reasoning or conclusions, has to justify itself by dealing with some additional doubt. Here such a doubt is raised and solved. The theme of the first chapter is to establish that the Brahman is the cause of the world. This is sought to be proved by a critical examination of all the passages in the scriptures concerned with the subject. They fall more or less into eight types. (i) Some indicate the cause of the world by words like 'Sat', 'Brahman' and 'Akṣara' which may denote matter, the individual self, or the Brahman. (ii) & (iii) There are sentences using words like 'kṣetrajña' and 'gau', which respectively denote the individual self and matter exclusively. (iv) In some cases we have words like 'ātman' which can denote either the individual self or the Supreme Self. (v) In a few other cases there are found ambiguous words which may denote particular individual selves or particular modifications of matter, as for instance in the Vaiśvānara passages. (vi) & (vii) Then again there are passages with words denoting particular individual selves (like Indra) and those with words denoting particular modifications of matter (like ākāśa). (viii) Finally, words exclusively indicative of the Brahman are also found used, as in the Antaryāmi-Brāhmaṇa. In all these cases, the prima facie view sought to prove something other than the Brahman to be the cause of the world on the ground that characteristics of this other thing are indicated or implied. The unmistakable characteristics of the Brahman to be found therein dispelled these objections. Now the problem is: what about passages where the cause of the world is mentioned barely, without being associated with the characteristics of the chit, the achit or the Brahman? The answer to this doubt is that the Brahman is to be regarded as being indicated in every such case, as the Brahman alone has been established to be the cause of the world. The Śrutaprakāśikā explains at very great length where and how the principles of interpretation and steps of reasoning already set out are to be applied.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस अध्याय के चारों पादों का जिस प्रणाली से विवेचन किया गया है, उससे निश्चित होता है कि — समस्त वेदांतशास्त्र के जगत् प्रतिपादक विशेष वाक्यों में, जडचेतन से विलक्षण सर्वज्ञ सर्वशक्ति संपन्न ब्रह्म का प्रतिपादन ही, एकमात्र तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -675,18 +693,6 @@ Hereby, i.e. by the whole array of arguments set forth in the four pādas of the
 आलोड्येत्य् अनेन प्रमाण-पर्यालोचनम् उक्तम्, विचार्य इत्यनेन शास्त्रतः परीक्षणम् उक्तम्, सुनिष्पन्नम् बाह्य-कुदृष्ट्यविचाल्यं निश्चितम् इत्यर्थः ।  
 तस्माद् अयोगान्य-योग-व्यवच्छेदेन नारायणस्य कारणत्वं पाद-चतुष्टयेन प्रतिपादितम् इति सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'By means of the foregoing' means 'through the whole body of the group of arguments stated in all the four parts (of the first chapter)'. 'All' means the particular passages which in all the Vedānta scriptures aim at dealing with the cause of the world. They have been explained as dealing with the Brahman, who is entirely distinct from all intelligent and non-intelligent things, who is omniscient and who is omnipotent. (Note 716)
-
-> **Note 716:** A new Sūtra or Adhikaraṇa, which relies on previous reasoning or conclusions, has to justify itself by dealing with some additional doubt. Here such a doubt is raised and solved. The theme of the first chapter is to establish that the Brahman is the cause of the world. This is sought to be proved by a critical examination of all the passages in the scriptures concerned with the subject. They fall more or less into eight types. (i) Some indicate the cause of the world by words like 'Sat', 'Brahman' and 'Akṣara' which may denote matter, the individual self, or the Brahman. (ii) & (iii) There are sentences using words like 'kṣetrajña' and 'gau', which respectively denote the individual self and matter exclusively. (iv) In some cases we have words like 'ātman' which can denote either the individual self or the Supreme Self. (v) In a few other cases there are found ambiguous words which may denote particular individual selves or particular modifications of matter, as for instance in the Vaiśvānara passages. (vi) & (vii) Then again there are passages with words denoting particular individual selves (like Indra) and those with words denoting particular modifications of matter (like ākāśa). (viii) Finally, words exclusively indicative of the Brahman are also found used, as in the Antaryāmi-Brāhmaṇa. In all these cases, the prima facie view sought to prove something other than the Brahman to be the cause of the world on the ground that characteristics of this other thing are indicated or implied. The unmistakable characteristics of the Brahman to be found therein dispelled these objections. Now the problem is: what about passages where the cause of the world is mentioned barely, without being associated with the characteristics of the chit, the achit or the Brahman? The answer to this doubt is that the Brahman is to be regarded as being indicated in every such case, as the Brahman alone has been established to be the cause of the world. The Śrutaprakāśikā explains at very great length where and how the principles of interpretation and steps of reasoning already set out are to be applied.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस अध्याय के चारों पादों का जिस प्रणाली से विवेचन किया गया है, उससे निश्चित होता है कि — समस्त वेदांतशास्त्र के जगत् प्रतिपादक विशेष वाक्यों में, जडचेतन से विलक्षण सर्वज्ञ सर्वशक्ति संपन्न ब्रह्म का प्रतिपादन ही, एकमात्र तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -696,9 +702,22 @@ Hereby, i.e. by the whole array of arguments set forth in the four pādas of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The repetition of the word 'explained' is meant to indicate the termination of the adhyāya.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The repetition of the expression, "have been explained," is intended to mark the close of the chapter.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"व्याख्याताः" पद की द्विरुक्ति अध्याय समाप्ति की सूचिका है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -757,16 +776,6 @@ The repetition of the word 'explained' is meant to indicate the termination of t
 तदानीमयमर्थः अनुदाहृत-वाक्येष्व् अपि प्रधान-परमाणु-कारणवादादयो निरस्ता इति ।  
 तदानीम् एतेनेति पदस्य प्रधान-कारण-वाद-निराकरणेनेति व्याख्यानम् अयुक्तम्, पर-ब्रह्म-परत्व-समर्थनेनेति वक्तव्यम्;  
 तस्माद् भाष्योक्त-योजनैव सामञ्जस्यवती ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The repetition of the expression, "have been explained," is intended to mark the close of the chapter.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"व्याख्याताः" पद की द्विरुक्ति अध्याय समाप्ति की सूचिका है।
 </details>
 </details>
 
@@ -861,6 +870,14 @@ The repetition of the expression, "have been explained," is intended to mark the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रथम अध्याय समाप्त।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **॥ समाप्तश्च प्रथमोऽध्यायः ॥**
@@ -882,10 +899,5 @@ The repetition of the expression, "have been explained," is intended to mark the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ॥ समाप्तश् चाध्यायः ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रथम अध्याय समाप्त।
 </details>
 </details>

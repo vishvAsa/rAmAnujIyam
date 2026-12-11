@@ -17,9 +17,26 @@ title = "१० निशाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18\. Should it be said, not in the night; we say, no; because the connexion persists as long as the body does. Scripture also declares this.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Adhikaraṇa X — Niśādhikaraṇa**
+
+**Sūtra 18. Niśi neti chenna sambandhasya yāvaddehabhāvitvād darśayati cha (506)**
+
+If it be said that it (i.e., the attainment of the Brahman) cannot be (for one who dies) at night, it is not so; because contact (with karmas) lasts (only) up to the end of the body; the scripture also declares it so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**१०. निशाधिकरणः**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,20 +53,6 @@ title = "१० निशाधिकरणम्"
 
 **॥ निशि नेति चेन् न सम्बन्धस्य यावद्-देह-भावित्वाद् दर्शयति च ॥ १८ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Adhikaraṇa X — Niśādhikaraṇa**
-
-**Sūtra 18. Niśi neti chenna sambandhasya yāvaddehabhāvitvād darśayati cha (506)**
-
-If it be said that it (i.e., the attainment of the Brahman) cannot be (for one who dies) at night, it is not so; because contact (with karmas) lasts (only) up to the end of the body; the scripture also declares it so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**१०. निशाधिकरणः**
-</details>
 </details>
 
 ## प्रकृतचिन्तोपयोगिसंशयप्रदर्शनम्
@@ -61,9 +64,22 @@ If it be said that it (i.e., the attainment of the Brahman) cannot be (for one w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is now enquired into whether the soul of him who, while having true knowledge, dies at night reaches Brahman or not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, that which is taken up for consideration is this, whether or not in the case of the man of vidyā who has died at night, there is the attainment of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब यह विचारते हैं कि—रात्रि में मृत उपासक की ब्रह्म प्राप्ति होती है या नहीं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -85,16 +101,6 @@ It is now enquired into whether the soul of him who, while having true knowledge
 साधारणत्वे निशि मरणस्याधो-गति-हेतुत्वेन ब्रह्म-प्राप्त्य्-अभावावगमान् निशि मृतस्य न ब्रह्म-प्राप्तिः,  
 अविद्वद्-विषयत्वे निशा-मरणस्याधो-गति-हेतुतया ब्रह्म-प्राप्त्य्-अभावानवगमान् निशि मृतस्यापि ब्रह्म-प्राप्तिः स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, that which is taken up for consideration is this, whether or not in the case of the man of vidyā who has died at night, there is the attainment of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब यह विचारते हैं कि—रात्रि में मृत उपासक की ब्रह्म प्राप्ति होती है या नहीं?
-</details>
 </details>
 
 ## सिद्धान्तिच्छायया शङ्कापूर्वकं पूर्वपक्षस्वीकारः
@@ -115,17 +121,14 @@ Now, that which is taken up for consideration is this, whether or not in the cas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although, as solar rays exist at night, the soul may move on at night also following those rays; yet, since dying at night is spoken of in the Sūtras as highly objectionable, we conclude that he who dies at night cannot accomplish the highest end of man, viz. attainment to Brahman. The Sūtras eulogize death occurring in daytime and object to death at night-time: 'Day-time, the bright half of the month and the northern progress of the sun are excellent for those about to die; the contrary times are unfavourable.' According to this, their different nature, dying in day-time may be assumed to lead to a superior state of existence, and dying at night to an inferior state. He who dies at night cannot therefore ascend to Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यद्यपि निशायां सूर्यरश्मिसम्भवाद्रश्म्यनुसारेण गतिर्निशायामपि सम्भवति; तथापि निशामरणस्य शास्त्रेषु गर्हितत्वात्परमपुरुषार्थलक्षणब्रह्मप्राप्तिर्निशामृतस्य न सम्भवति । शास्त्रेषु दिवामरणं प्रशस्तम्, विपरीतं निशामरणं, **दिवा च शुक्लपक्षश्च उत्तरायणमेव च। मुमूर्षतां प्रशस्तानि विपरीतं तु गर्हितम्** (म.भा.अनु.२२-३१) इति। दिवामरणनिशामरणयोः प्रशस्तत्वविपरीतत्वे चोत्तमाधमगतिहेतुत्वेन स्याताम्। अतो निशामरणमधोगतिहेतुत्वान्न ब्रह्मप्राप्तिहेतुरिति चेत् –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 No doubt, owing to the existence of the sun's rays at night, his moving up, following the rays of the sun, can take place even at night. Nevertheless, inasmuch as death at night is considered undesirable in the śāstras, that attainment of the Brahman which has the characteristics of the highest object of human pursuit does not accrue to one who dies at night. In the śāstras death during the day-time is praised (and) death during the night is contrariwise, as in the passage: "Day-time, the bright fortnight and the northern course of the sun itself, these are praiseworthy for those who are to die; all the times contrary to those are undesirable" (?). Let it be that death during day-time and death at night are praiseworthy and contrariwise respectively because they lead to the highest and the lowest destiny respectively; hence it may be said that death at night leads to the lowest destiny and does not therefore lead to the attainment of the Brahman.
 </details>
@@ -133,6 +136,12 @@ No doubt, owing to the existence of the sun's rays at night, his moving up, foll
 <details><summary>ललित-कृष्णः</summary>
 
 यद्यपि रात्रि में भी सूर्य रश्मियों के रहने से, रश्मियों के सहारे रात्रि में भी ऊर्ध्व गमन होता है, फिर भी रात्रि मरण की शास्त्र में गर्हणा की गई है, इसलिए रात्रि में मृत व्यक्ति की ब्रह्म प्राप्ति रूप मुक्ति नहीं हो सकती। शास्त्र में स्पष्ट रूप से दिवामरण को प्रशस्त तथा निशामरण को गर्हित कहा गया है—"दिन, शुक्ल पक्ष और उत्तरायण, मुमुक्षुओं के लिए प्रशस्त हैं, इससे विपरीत रात्रि, कृष्णपक्ष और दक्षिणायन, गर्हित है" इत्यादि। दिवामरण और निशामरण के प्रशस्त और गर्हित होने की बात उत्तम और अधोगति के आधार पर ही कही गई है इसलिए रात्रि मरण में अधोगति होती है, इस आधार पर ब्रह्म प्राप्ति नहीं होती, ऐसा समझ में आता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि निशायां सूर्यरश्मिसम्भवाद्रश्म्यनुसारेण गतिर्निशायामपि सम्भवति; तथापि निशामरणस्य शास्त्रेषु गर्हितत्वात्परमपुरुषार्थलक्षणब्रह्मप्राप्तिर्निशामृतस्य न सम्भवति । शास्त्रेषु दिवामरणं प्रशस्तम्, विपरीतं निशामरणं, **दिवा च शुक्लपक्षश्च उत्तरायणमेव च। मुमूर्षतां प्रशस्तानि विपरीतं तु गर्हितम्** (म.भा.अनु.२२-३१) इति। दिवामरणनिशामरणयोः प्रशस्तत्वविपरीतत्वे चोत्तमाधमगतिहेतुत्वेन स्याताम्। अतो निशामरणमधोगतिहेतुत्वान्न ब्रह्मप्राप्तिहेतुरिति चेत् –
 </details>
 </details>
 
@@ -145,9 +154,22 @@ No doubt, owing to the existence of the sun's rays at night, his moving up, foll
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra refutes: 'Because, in the case of him who knows, the connexion with works exists as long as the body does.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, it is replied that it is not right to say so, because the contact of the man of vidyā with karmas lasts up to the end of the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त बात ठीक नहीं है, उपासक का कर्म संबंध तो शरीर के रहने तक ही रहता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,16 +187,6 @@ This view the Sūtra refutes: 'Because, in the case of him who knows, the connex
 
 पूर्व-पक्षम् उक्त्वा राद्धान्तम् आह — **तन् ने**ति । प्रारब्ध-कर्मणा ऽनेक-देह-हेतुत्व-सम्भवात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, it is replied that it is not right to say so, because the contact of the man of vidyā with karmas lasts up to the end of the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त बात ठीक नहीं है, उपासक का कर्म संबंध तो शरीर के रहने तक ही रहता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -186,9 +198,22 @@ If so, it is replied that it is not right to say so, because the contact of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is to say – since those works which have not yet begun to produce their results and which are the cause of future inferior states of existence are destroyed by the contact with knowledge, while at the same time later works do not 'cling' (also owing to the presence of true knowledge), and those works which have begun to act come to an end with the existence of the last body; there is no reason why he who knows should remain in bondage, and hence he reaches Brahman even if dying at night-time.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. In regard to the man of vidyā, even though he may die at night, the attainment of the Brahman is undoubtedly established, because there is destruction through mere contact with vidyā of all the karmas which lead to the lowest place and have not yet begun to yield their fruits; because there is non-attachment of the later karmas; and because the karma which has begun to yield its fruits lasts up to the end of the ultimate body; and thus there is no cause for bondage subsisting.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि अधोगति को देने वाले अनेकानेक जन्मों के संचित कर्मों का तथा भविष्य में फलित होने वाले कर्मों का तो विद्या के संबंध से ही विनाश और अश्लेष हो जाता है, प्रारब्ध कर्मों के फल का संबंध भी देह की समाप्ति तक ही रहता है, बंधन में डालने वाले कोई कर्म शेष तो रहते नहीं, इसलिए उपासक की रात्रि में मृत्यु होने पर भी, ब्रह्मप्राप्ति तो निश्चित ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -226,16 +251,6 @@ This is to say – since those works which have not yet begun to produce their r
 नाडी-रवि-रश्मि-सम्बन्ध-नियमाभिधानम् अपेक्षितम् इति चेत् — सत्यं, तस्य तु प्रतिज्ञायाम् अपेक्षितत्वाद् आभिप्रायिकत्व-वर्णनम् उचितम्, अन्यथा ऽपेक्षितार्थान्तर-प्रतिज्ञाया उपपत्तेश् चानभिहितत्व-प्रसङ्गात्;  
 प्रतिज्ञा-हेत्वोर् उभयोर् अप्य् आभिप्रायिकत्व-कल्पनाद् अपि पूर्व-प्रतिज्ञोपपत्ति-मात्रस्याभिप्रायिकत्व-कल्पनं न्याय्यम् इति ॥ १८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. In regard to the man of vidyā, even though he may die at night, the attainment of the Brahman is undoubtedly established, because there is destruction through mere contact with vidyā of all the karmas which lead to the lowest place and have not yet begun to yield their fruits; because there is non-attachment of the later karmas; and because the karma which has begun to yield its fruits lasts up to the end of the ultimate body; and thus there is no cause for bondage subsisting.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि अधोगति को देने वाले अनेकानेक जन्मों के संचित कर्मों का तथा भविष्य में फलित होने वाले कर्मों का तो विद्या के संबंध से ही विनाश और अश्लेष हो जाता है, प्रारब्ध कर्मों के फल का संबंध भी देह की समाप्ति तक ही रहता है, बंधन में डालने वाले कोई कर्म शेष तो रहते नहीं, इसलिए उपासक की रात्रि में मृत्यु होने पर भी, ब्रह्मप्राप्ति तो निश्चित ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -250,17 +265,14 @@ What is said is this. In regard to the man of vidyā, even though he may die at 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture also declares this, 'for him there is delay only as long as he is not freed from the body, then he will be united.' The text which praises the advantages of night-time, the light half of the month, &c., therefore must be understood as referring to those who do not possess true knowledge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-दर्शयति च श्रुतिः **तस्य तावदेव चिरं यावन्न विमोक्ष्ये अथ सम्पत्स्ये** (छां.६.१४.२) इति दिवा च शुक्लपक्षश्च इत्यादिवचनमविद्वद्विषयम् ॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the scripture declares it so: "So long as he is not freed (from the body), so long there is delay: then he will be blessed" (Chhānd. Up. VI. 14. 2). The passage beginning with "Day-time, the bright fortnight..." (?) relates to the man without vidyā. (Note 1255)
 
@@ -273,6 +285,12 @@ And the scripture declares it so: "So long as he is not freed (from the body), s
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+दर्शयति च श्रुतिः **तस्य तावदेव चिरं यावन्न विमोक्ष्ये अथ सम्पत्स्ये** (छां.६.१४.२) इति दिवा च शुक्लपक्षश्च इत्यादिवचनमविद्वद्विषयम् ॥१८॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये निशाधिकरणम् ॥१०॥**
@@ -280,9 +298,12 @@ And the scripture declares it so: "So long as he is not freed (from the body), s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'night.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

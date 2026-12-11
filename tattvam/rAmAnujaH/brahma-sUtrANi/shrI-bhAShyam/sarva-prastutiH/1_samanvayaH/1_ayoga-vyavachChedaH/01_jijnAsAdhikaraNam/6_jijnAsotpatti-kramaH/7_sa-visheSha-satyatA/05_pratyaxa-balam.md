@@ -4,9 +4,12 @@ title = "०५ प्रत्यक्ष-बलम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In cases of Scripture conflicting with Perception, Scripture is not stronger. The True cannot be known through the Untrue.
+</details>
 </details>
 </details>
 
@@ -23,9 +26,22 @@ In cases of Scripture conflicting with Perception, Scripture is not stronger. Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With reference to the assertion (p. 24 ff.) that Perception, which depends on the view of plurality, is based on some defect and hence admits of being otherwise accounted for – whence it follows that it is sublated by Scripture;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated that sense-perception, which embraces all distinctions, is grounded upon error and is, in consequence, liable to give rise to false knowledge; and that therefore it is apt to be stultified by scripture.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि - "दोषमूलक, भ्रम, आशंकापूर्ण, भेदावलंबी समस्त प्रत्यक्ष, शास्त्रबाध्य हैं" तो बतलाइये कि वे दोष कौन से है जिनसे प्रत्यक्ष की भ्रातता संभावित होती है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,16 +59,6 @@ With reference to the assertion (p. 24 ff.) that Perception, which depends on th
 किञ्च आयुर् वेदे दोषाणां स्वरूपं तन्-निवृत्त्य् उपायादिकं च निरूपितम् ।  
 सर्व-प्रत्यक्षस्य दोष-मूलत्वानुमानं तद् विरुद्धं च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated that sense-perception, which embraces all distinctions, is grounded upon error and is, in consequence, liable to give rise to false knowledge; and that therefore it is apt to be stultified by scripture.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि - "दोषमूलक, भ्रम, आशंकापूर्ण, भेदावलंबी समस्त प्रत्यक्ष, शास्त्रबाध्य हैं" तो बतलाइये कि वे दोष कौन से है जिनसे प्रत्यक्ष की भ्रातता संभावित होती है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -63,9 +69,17 @@ It has been stated that sense-perception, which embraces all distinctions, is gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we ask you to point out what defect it is on which Perception is based and may hence be accounted for otherwise.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, it has to be questioned what this error is, grounded whereon, perception becomes capable of giving rise to false knowledge.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -78,11 +92,6 @@ we ask you to point out what defect it is on which Perception is based and may h
 किञ्च सर्व-प्रत्यक्षस्य दोष-मूलत्वे  
 सन्मात्र-ग्राहिणः प्रत्यक्षस्य च दोष-मूलत्वात् सन्मात्रम् अपि मिथ्या स्याद् इति दूषयति कोऽयमित्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, it has to be questioned what this error is, grounded whereon, perception becomes capable of giving rise to false knowledge.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,9 +103,17 @@ Here, it has to be questioned what this error is, grounded whereon, perception b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --' The beginningless imagination of difference' we expect you to reply.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि अनादिभेदवासना ही वह दोष है; ऐसा मानने से तो नेत्रों के तिमिर आदि दोनों की तरह, भदवासना भी, प्रकृति वस्तु से विपरीत भान कराने वाली हो जाएगी। आपने ऐसी वासना कही देखी भी है क्या ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -123,11 +140,6 @@ Here, it has to be questioned what this error is, grounded whereon, perception b
 स्व-मते दोषत्व-सम्प्रतिपत्त्य् अभिमानाद् वा हि शब्दः ।  
 दोषत्वं हि विपरीत-ज्ञान-हेतुत्वम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि अनादिभेदवासना ही वह दोष है; ऐसा मानने से तो नेत्रों के तिमिर आदि दोनों की तरह, भदवासना भी, प्रकृति वस्तु से विपरीत भान कराने वाली हो जाएगी। आपने ऐसी वासना कही देखी भी है क्या ?
-</details>
 </details>
 
 ### न शास्त्र-सिद्धा
@@ -140,9 +152,19 @@ Here, it has to be questioned what this error is, grounded whereon, perception b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, we ask in return, have you then come to know by some other means that this beginningless imagination of difference, acting in a manner analogous to that of certain defects of vision, is really the cause of an altogether perverse view of things?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be replied that the beginninglessly old innate impression of distinctions itself is, indeed, the cause of error, then it is asked whether it has been already ascertained elsewhere that this innate impression of distinctions possesses, like 'darkness' (Note 67), &c., the character of being the cause of (our) apprehending things as being other than what they really are.
+
+> **Note 67:** Vide infra p. 104, n. 69, where this darkness is explained to be the name also of an eye-disease.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -158,13 +180,6 @@ But, we ask in return, have you then come to know by some other means that this 
 तिमिरादिवदिति आदि-शब्देन सादृश्यादि विवक्षितम् ।  
 तद् धि ज्वालायाम् ऐक्य-भ्रम-हेतुः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be replied that the beginninglessly old innate impression of distinctions itself is, indeed, the cause of error, then it is asked whether it has been already ascertained elsewhere that this innate impression of distinctions possesses, like 'darkness' (Note 67), &c., the character of being the cause of (our) apprehending things as being other than what they really are.
-
-> **Note 67:** Vide infra p. 104, n. 69, where this darkness is explained to be the name also of an eye-disease.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -176,9 +191,22 @@ If it be replied that the beginninglessly old innate impression of distinctions 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --If you reply that this is known just from the fact that Perception is in conflict with Scripture,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said again that this is made out by that same (aforesaid) scriptural stultification (of perception), it is replied that it cannot be so, for the reason that the logical fallacy of reciprocal dependence would thereby result (in the following manner).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि - शास्त्र विरोध से ही ऐसी वासना का ज्ञान होता है; सो बात नहीं है, क्योंकि शास्त्र का उससे अन्योन्याश्रय संबंध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -193,16 +221,6 @@ If it be replied that the beginninglessly old innate impression of distinctions 
 दूषयति नेति ।  
 एवं प्रमाणान्तरेण दोषत्वानिश्चयेनान्योन्याश्रयणापत्ति-रूप-वैषम्यम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said again that this is made out by that same (aforesaid) scriptural stultification (of perception), it is replied that it cannot be so, for the reason that the logical fallacy of reciprocal dependence would thereby result (in the following manner).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि - शास्त्र विरोध से ही ऐसी वासना का ज्ञान होता है; सो बात नहीं है, क्योंकि शास्त्र का उससे अन्योन्याश्रय संबंध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -216,19 +234,22 @@ If it be said again that this is made out by that same (aforesaid) scriptural st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we point out that you are reasoning in a circle: you prove the defectiveness of the imagination of plurality through the fact that Scripture tells us about a substance devoid of all difference; and at the same time you prove the latter point through the former.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न, अन्योन्याश्रयणात्, शास्त्रस्य निरस्तनिखिलविशेषवस्तुबोधित्वनिश्चये सति भेदवासानाया दोषत्वनिश्चयः, भेदवासनाया दोषत्वनिश्चये सति शास्त्रस्य निरस्तनिखिलविशेषवस्तु- बोधित्वनिश्चय इति।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 शास्त्र, समस्त विशेषताओंं से रहित वस्तु के प्रतिपादक हैं, ऐसा निश्चित होने से भेदवासना दोषपूर्ण निश्चित हो जाती है, तथा भेदवासना की दोषपूर्णता निश्चित होने से, शास्त्र की समस्त विशेषताओंं से रहित, वस्तु प्रतिपादकता निश्चित हो जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न, अन्योन्याश्रयणात्, शास्त्रस्य निरस्तनिखिलविशेषवस्तुबोधित्वनिश्चये सति भेदवासानाया दोषत्वनिश्चयः, भेदवासनाया दोषत्वनिश्चये सति शास्त्रस्य निरस्तनिखिलविशेषवस्तु- बोधित्वनिश्चय इति।
 </details>
 </details>
 
@@ -242,9 +263,22 @@ we point out that you are reasoning in a circle: you prove the defectiveness of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, if Perception gives rise to perverse cognition because it is based on the imagination of plurality, Scripture also is in no better case – for it is based on the very same view.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When it is settled that scripture gives rise to the knowledge of that thing which is devoid of all attributes, then (alone) is it demonstrable that the innate impression of distinctions forms the misguiding cause of error (in relation to perception); and again, when the innate impression of distinctions is proved to be of the nature of a misguiding cause of erroneous perception, then (alone) is it demonstrable that scripture gives rise to the knowledge of that thing which is devoid of all attributes. Moreover, if, by being based upon the innate impression of distinctions, perception gives rise to such knowledge as is other than the reality, then scripture also, being similarly based thereon, would acquire the same character (of giving rise to false knowledge).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि भदवासनामूलक होने से ही प्रत्यक्ष की विपरीतार्थता होती है तब तो शास्त्र भी, तन्मूलक होने से वैसे ही सिद्ध हो जाएंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -265,16 +299,6 @@ Moreover, if Perception gives rise to perverse cognition because it is based on 
 प्रत्यक्षादि-मूलतया तत्-पूर्वकस्य तस्य प्रत्यक्षापेक्षया  
 परत्वात् तत्-प्रतिपाद्य-निर्विशेषवस्तु-सत्यत्वम् अपि तुल्य-न्यायतया सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When it is settled that scripture gives rise to the knowledge of that thing which is devoid of all attributes, then (alone) is it demonstrable that the innate impression of distinctions forms the misguiding cause of error (in relation to perception); and again, when the innate impression of distinctions is proved to be of the nature of a misguiding cause of erroneous perception, then (alone) is it demonstrable that scripture gives rise to the knowledge of that thing which is devoid of all attributes. Moreover, if, by being based upon the innate impression of distinctions, perception gives rise to such knowledge as is other than the reality, then scripture also, being similarly based thereon, would acquire the same character (of giving rise to false knowledge).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि भदवासनामूलक होने से ही प्रत्यक्ष की विपरीतार्थता होती है तब तो शास्त्र भी, तन्मूलक होने से वैसे ही सिद्ध हो जाएंगे।
-</details>
 </details>
 
 ### दोषेण दोषापकृतिः?
@@ -291,17 +315,14 @@ When it is settled that scripture gives rise to the knowledge of that thing whic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If against this you urge that Scripture, although based on a defect, yet sublates Perception in so far as it is the cause of a cognition which dispels all plurality apprehended through Perception, and thus is later in order than Perception;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथोच्येत – दोषमूलत्वेऽपि शास्त्रस्य प्रत्यक्षावगतसकलभेदनिरसनज्ञानहेतुत्वेन परत्वात्तत्प्रत्यक्षस्य बाधकम् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may be urged again that, although based upon error, the scripture forms the stultifier of perception, in as much as it is the means of that knowledge which is destructive of all the distinctions apprehended in perception, and is therefore of stronger authority as a criterion of truth; if so, it is replied that it can not be so, because, when it is known that it (viz. зcripture) is based upon error, the idea that it is stronger as a criterion of truth can serve no purpose.
 </details>
@@ -309,6 +330,12 @@ It may be urged again that, although based upon error, the scripture forms the s
 <details><summary>ललित-कृष्णः</summary>
 
 जो यह कहो कि - शास्त्र दोषमूलक होते हुए भी, प्रत्यक्ष दृष्ट समस्त भेदो का निवारक ज्ञान उत्पन्न करते हैं; सो तो हो नहीं सकता, क्योंकि दोषमूलकता के निश्चित हो जाने पर उसका परत्व बल अकिंचित्कर हो जाता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथोच्येत – दोषमूलत्वेऽपि शास्त्रस्य प्रत्यक्षावगतसकलभेदनिरसनज्ञानहेतुत्वेन परत्वात्तत्प्रत्यक्षस्य बाधकम् – इति।
 </details>
 </details>
 
@@ -321,9 +348,12 @@ It may be urged again that, although based upon error, the scripture forms the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we rejoin that the defectiveness of the foundation of Scripture having once been recognised, the circumstance of its being later is of no avail.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -347,9 +377,22 @@ we rejoin that the defectiveness of the foundation of Scripture having once been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For if a man is afraid of a rope which he mistakes for a snake his fear does not come to an end because another man, whom he considers to be in error himself, tells him 'This is no snake, do not be afraid.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For, when the fear caused by the false perception of the snake in a real rope is found to exist in a man, that fear is not seen to cease even after he is told-This is no snake, do not be afraid'-by another who knows that he is labouring under an illusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि - रज्जु में सर्प की भ्रांति होने पर किसी के द्वारा कहा जाय कि "यह सर्प नहीं है मत डरो " इतना कहने पर भी भय दूर नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -365,16 +408,6 @@ For if a man is afraid of a rope which he mistakes for a snake his fear does not
 ननु भ्रान्तत्वे ज्ञाते परत्वमकिञ्चित् करम् अस्तु;  
 अत्र तु भ्रान्तत्व-ज्ञानं नास्तीत्य् अत्राह शास्त्रस्य चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For, when the fear caused by the false perception of the snake in a real rope is found to exist in a man, that fear is not seen to cease even after he is told-This is no snake, do not be afraid'-by another who knows that he is labouring under an illusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि - रज्जु में सर्प की भ्रांति होने पर किसी के द्वारा कहा जाय कि "यह सर्प नहीं है मत डरो " इतना कहने पर भी भय दूर नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,11 +419,26 @@ For, when the fear caused by the false perception of the snake in a real rope is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that Scripture is founded on something defective is known at the very time of hearing Scripture,
 
 for the reflection (which follows on hearing) consists in repeated attempts to cognise the oneness of Brahman – a cognition which is destructive of all the plurality apprehended through the first hearing of the Veda.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That scripture is based upon error can, however, be thought of only at the time of hearing' it; because reflection, etc. (Note 68), consist in practically realising that knowledge of the oneness of the Brahman and the self, which is destructive of all the distinctions apprehended at the time of 'hearing.'
+
+> **Note 68:** "Reflection &c." means reflection and steady meditation,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्र की दोषमूलकता तो श्रवण के समय ही ज्ञात होती है। शास्त्र श्रवण के बाद संपूर्ण भेदों के उन्मूलक ब्रह्मात्मैकत्व ज्ञान के पुनः पुनः अनुशीलन रूप मनन आदि की व्यवस्था ही उक्त बात की पुष्टि करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -410,18 +458,6 @@ for the reflection (which follows on hearing) consists in repeated attempts to c
 अत ईदृशनिवर्त्तक-ज्ञानाभ्यास-रूपम् अननं कुर्वता  
 शास्त्रस्य दोष-मूलत्वमवगतमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That scripture is based upon error can, however, be thought of only at the time of hearing' it; because reflection, etc. (Note 68), consist in practically realising that knowledge of the oneness of the Brahman and the self, which is destructive of all the distinctions apprehended at the time of 'hearing.'
-
-> **Note 68:** "Reflection &c." means reflection and steady meditation,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शास्त्र की दोषमूलकता तो श्रवण के समय ही ज्ञात होती है। शास्त्र श्रवण के बाद संपूर्ण भेदों के उन्मूलक ब्रह्मात्मैकत्व ज्ञान के पुनः पुनः अनुशीलन रूप मनन आदि की व्यवस्था ही उक्त बात की पुष्टि करती है।
-</details>
 </details>
 
 ### प्रमाणाभावः
@@ -435,9 +471,22 @@ That scripture is based upon error can, however, be thought of only at the time 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We further ask, 'By what means do you arrive at the conclusion that Scripture cannot possibly be assumed to be defective in any way, while defects may be ascribed to Perception'?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, by what means have you come to know what the scripture is and how it is incapable of being erroneous, while perception is capable of being erroneous?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ये शास्त्र, दोषों की संभावना से रहित हैं तथा प्रत्यक्ष प्रमाण में दोष संभाव्य है; यह बात तुम्हें कहाँ से ज्ञात हुई ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -465,16 +514,6 @@ We further ask, 'By what means do you arrive at the conclusion that Scripture ca
 निर्विषयत्वादित्यर्थः ।  
 न हि विज्ञानम् असंबध्य विषयं प्रकाशयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, by what means have you come to know what the scripture is and how it is incapable of being erroneous, while perception is capable of being erroneous?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ये शास्त्र, दोषों की संभावना से रहित हैं तथा प्रत्यक्ष प्रमाण में दोष संभाव्य है; यह बात तुम्हें कहाँ से ज्ञात हुई ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,9 +526,22 @@ Again, by what means have you come to know what the scripture is and how it is i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is certainly not Consciousness – self-proved and absolutely devoid of all difference – which enlightens you on this point; for such Consciousness is unrelated to any objects whatever, and incapable of partiality to Scripture.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That selfevident experience (of yours) which is devoid of all attributes cannot, indeed, give rise to this knowledge, because it is wholly objectless and because also it can lend no special support to the scripture.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं सिद्ध निर्विशेष अनुभूति तो उक्त अर्थ बतला नहीं सकती, क्योंकि वह समस्तविषयों से विरक्त है, तथा उसे शास्त्र का कोई पक्षपात भी नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -503,16 +555,6 @@ It is certainly not Consciousness – self-proved and absolutely devoid of all d
 
 असम्बन्धाविद्यमानत्वाविशेषात् सौगतादि-शास्त्रान्तर-प्रामाण्यम् अप्य् अवगमयेद् इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That selfevident experience (of yours) which is devoid of all attributes cannot, indeed, give rise to this knowledge, because it is wholly objectless and because also it can lend no special support to the scripture.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं सिद्ध निर्विशेष अनुभूति तो उक्त अर्थ बतला नहीं सकती, क्योंकि वह समस्तविषयों से विरक्त है, तथा उसे शास्त्र का कोई पक्षपात भी नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,9 +565,17 @@ That selfevident experience (of yours) which is devoid of all attributes cannot,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can sense-perception be the source of your conviction; for as it is founded on what is defective it gives perverse information.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किसी इन्द्रिय से उक्त बात जानी हो ऐसा भी संभव नहीं है, क्योंकि जब प्रत्यक्ष ज्ञान दोषमूलक ही है, उसकी तो विपरीत ही प्रतीति होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -537,11 +587,6 @@ Nor can sense-perception be the source of your conviction; for as it is founded 
 
 प्रत्यक्षादिकं नावगमयतीत्याह नापीति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किसी इन्द्रिय से उक्त बात जानी हो ऐसा भी संभव नहीं है, क्योंकि जब प्रत्यक्ष ज्ञान दोषमूलक ही है, उसकी तो विपरीत ही प्रतीति होगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -552,17 +597,14 @@ Nor can sense-perception be the source of your conviction; for as it is founded 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor again the other sources of knowledge; for they are all based on sense-perception.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तन्मूलत्वादेव नान्यान्यपि प्रमाणानि।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Nor does sense-perception (give rise to this knowledge), because, being based upon error, it relates to what is other than the reality. The other means of proof (such as inference, &c.,) being themselves based upon that (perception), cannot also (give rise to that knowledge).
 </details>
@@ -570,6 +612,12 @@ Nor does sense-perception (give rise to this knowledge), because, being based up
 <details><summary>ललित-कृष्णः</summary>
 
 अनुमान आदि अन्यान्य प्रमाण सब प्रत्यक्ष सापेक्ष ही होते हैं, अतः उनसे भी जानना कठिन है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तन्मूलत्वादेव नान्यान्यपि प्रमाणानि।
 </details>
 </details>
 
@@ -581,9 +629,22 @@ Nor does sense-perception (give rise to this knowledge), because, being based up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus there are no acknowledged means of knowledge to prove your view, you must give it up.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, on account of the unavailability of any means of proof to establish your own position, there can be no proof of the position accepted by you.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तुम्हें अपने उक्त मत के साधन में कोई प्रमाण उपलब्ध नहीं है, इसलिए तुम्हारे अभिमत की सिद्धि नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -599,16 +660,6 @@ As thus there are no acknowledged means of knowledge to prove your view, you mus
 न स्वाभिमतार्थ-सिद्धिः ।  
 स्वाभिमतम्, प्रत्यक्ष-दौर्बल्य-शास्त्र-प्राबल्यादिकम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, on account of the unavailability of any means of proof to establish your own position, there can be no proof of the position accepted by you.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तुम्हें अपने उक्त मत के साधन में कोई प्रमाण उपलब्ध नहीं है, इसलिए तुम्हारे अभिमत की सिद्धि नहीं हो सकती।
-</details>
 </details>
 
 ### व्यावहारिक-स्तरे हि
@@ -619,9 +670,22 @@ Hence, on account of the unavailability of any means of proof to establish your 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, you will perhaps say, we proceed by means of the ordinary empirical means and objects of knowledge!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that we also have to make use of (such) means of proof and (such) objects of knowledge as appertain to the phenomenal world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आपके मत में व्यावहारिक प्रमाण प्रमेयभाव तो स्वीकृत ही है, आप का वह व्यावहारिक स्वरूप क्या है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -651,16 +715,6 @@ But, you will perhaps say, we proceed by means of the ordinary empirical means a
 
 व्यावहारिक-स्वरूपं दर्शयति आपातेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that we also have to make use of (such) means of proof and (such) objects of knowledge as appertain to the phenomenal world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आपके मत में व्यावहारिक प्रमाण प्रमेयभाव तो स्वीकृत ही है, आप का वह व्यावहारिक स्वरूप क्या है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -670,19 +724,22 @@ It may, however, be said that we also have to make use of (such) means of proof 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What, we ask in reply, do you understand by 'empirical'?
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But what is this which you call phenomenal?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कोऽयं व्यावहारिको नाम?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But what is this which you call phenomenal?
 </details>
 </details>
 
@@ -697,9 +754,17 @@ But what is this which you call phenomenal?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What rests on immediate unreflective knowledge, but is found not to hold good when tested by logical reasoning!--But what is the use, we ask, of knowledge of this kind?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि हर प्रकार से प्रतीतिसिद्ध, युक्तियों से जो भलीभाँति निरूपित न हो सके। वाह ! ऐसी वस्तु का प्रयोजन ही क्या है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -713,11 +778,6 @@ What rests on immediate unreflective knowledge, but is found not to hold good wh
 
 साध्य-निश्चय-रूप-प्रयोजनं नेत्य् अर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि हर प्रकार से प्रतीतिसिद्ध, युक्तियों से जो भलीभाँति निरूपित न हो सके। वाह ! ऐसी वस्तु का प्रयोजन ही क्या है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -729,9 +789,22 @@ What rests on immediate unreflective knowledge, but is found not to hold good wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If logical reasoning refutes something known through some means of knowledge, that means of knowledge is no longer authoritative!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said that it is that which results from first impressions, and is then made out to be (really) otherwise when examined by means of appropriate reasoning, it is asked in reply, of what use that can be. Even though it be accepted as a means of proof, it cannot effect what a means of proof has to accomplish, because it is capable of being itself stultified by appropriate reasoning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो वस्तु प्रमाण से सिद्ध हो जाय, फिर भी युक्तियों से सिद्ध न हो सके, वस्तुत: वो प्रमाणित नहीं मानी जाएगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -745,16 +818,6 @@ If logical reasoning refutes something known through some means of knowledge, th
 
 युक्त्या बाधो यौक्तिक-बाधः; धूम-बुद्धया गृहीत-बाष्पादेः साध्य-निश्चयाहेतुत्व-दर्शनादित्यर्थः ।  
 एवं मूलोच्छेदित्वं वैषम्यम् उपपादितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said that it is that which results from first impressions, and is then made out to be (really) otherwise when examined by means of appropriate reasoning, it is asked in reply, of what use that can be. Even though it be accepted as a means of proof, it cannot effect what a means of proof has to accomplish, because it is capable of being itself stultified by appropriate reasoning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो वस्तु प्रमाण से सिद्ध हो जाय, फिर भी युक्तियों से सिद्ध न हो सके, वस्तुत: वो प्रमाणित नहीं मानी जाएगी।
 </details>
 </details>
 
@@ -773,12 +836,25 @@ If it be said that it is that which results from first impressions, and is then 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now you will possibly argue as follows: 
 
 > 'Scripture as well as Perception is founded on Nescience; but all the same Perception is sublated by Scripture.  
 For as the object of Scripture, i.e. Brahman, which is one and without a second, is not seen to be sublated by any ulterior cognition, Brahman, i.e. pure non-differenced Consciousness, remains as the sole Reality.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again it may be said that, although both scripture and perception are based upon ignorance, the objects of perception are found to be stultified by the scripture,' while the object of the scripture, namely, the Brahman, which is the only existence without a second, is not seen to be so stultified subsequently; and that, in consequence, the Brahman alone, which is pure experience and devoid of all attributes, is the highest reality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि - " शास्त्र और प्रत्यक्ष दोनों के अविद्यामूलक होते हुए भी, प्रत्यक्ष विषय का शास्त्र से बाध दिखलाई देता है। शास्त्र विषय के प्रतिपाद्य सत् स्वरूप अद्वितीय ब्रह्म के विषय में कोई बाधा नहीं दीखती, इसलिए निर्विशेष अनुभूतिमान ब्रह्म ही परमार्थ है ऐसा निश्चित होता है। " आपका यह कथन भी असंगत है--जो दोषप्रसूत वस्तु है, वह निर्वाध होते हुए भी अपरमार्थ ही मानी जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -798,16 +874,6 @@ For as the object of Scripture, i.e. Brahman, which is one and without a second,
 
 पाश्चात्य-बाधादर्शनाभ्युपगमेन दूषयति तद् अयुक्तम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again it may be said that, although both scripture and perception are based upon ignorance, the objects of perception are found to be stultified by the scripture,' while the object of the scripture, namely, the Brahman, which is the only existence without a second, is not seen to be so stultified subsequently; and that, in consequence, the Brahman alone, which is pure experience and devoid of all attributes, is the highest reality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि - " शास्त्र और प्रत्यक्ष दोनों के अविद्यामूलक होते हुए भी, प्रत्यक्ष विषय का शास्त्र से बाध दिखलाई देता है। शास्त्र विषय के प्रतिपाद्य सत् स्वरूप अद्वितीय ब्रह्म के विषय में कोई बाधा नहीं दीखती, इसलिए निर्विशेष अनुभूतिमान ब्रह्म ही परमार्थ है ऐसा निश्चित होता है। " आपका यह कथन भी असंगत है--जो दोषप्रसूत वस्तु है, वह निर्वाध होते हुए भी अपरमार्थ ही मानी जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -818,9 +884,17 @@ Again it may be said that, although both scripture and perception are based upon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But here too you are wrong, since we must decide that something which rests on a defect is unreal, although it may remain unrefuted.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To say so is wrong, because whatever is based upon error, even though it continues unstultified, can be demonstrated to possess the character of unreality.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -842,11 +916,6 @@ But here too you are wrong, since we must decide that something which rests on a
 
 अपरमार्थत्वेन निश्चितत्वं हि बाधितत्वमित्यत्राह एतद् उक्तम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To say so is wrong, because whatever is based upon error, even though it continues unstultified, can be demonstrated to possess the character of unreality.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -860,9 +929,24 @@ To say so is wrong, because whatever is based upon error, even though it continu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We will illustrate this point by an analogous instance. Let us imagine a race of men afflicted with a certain special defect of vision, without being aware of this their defect, dwelling in some remote mountain caves inaccessible to all other men provided with sound eyes. As we assume all of these cave dwellers to be afflicted with the same defect of vision, they, all of them, will equally see and judge bright things, e.g. the moon, to be double.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this: All those men, for instance, who are affected by timira (Note 69), who do not know that they are themselves so affected by timira, who dwell in such mountain caves as are inaccessible to other men, and who are free from all other causes of error in vision, such as the eye-disease kācha, &c., have without distinction, the perception of two moons (when there is only one in reality), as they are all equally subject to that misguiding cause (of false perception) which is known as timira; here, there is no apprehension of any stultifier (of such a perception), and (yet) it cannot for that reason be other than false; accordingly, the moon's duality, which forms the object of that (perception), is also undoubtedly false.
+
+> **Note 69:** Timira commonly means darkness, and is here used to denote obviously a disease of the eye. In the Śabdakalpadruma of Raja Radhakanta Deva, it is said that this disease itself is called 'darkness,' because it darkens vision. According to Vāgbhaṭa who is quoted here, this disease affects the fourth coat of the eye, obstructs vision in all directions, and finally causes blindness. In this disease, it is said, that single objects appear double or multiple, and that short objects appear long and vice versa, &c., &c. If the disease grows and invades the third coat of the eye, it comes to be known as kācha. In this disease the eye is always directed upwards, and the vision is hazy and often coloured; faces appear noseless, single objects appear multiplied, and straight objects appear crooked, &c., &c. When kācha grows, it leads to blindness. On pages 16 & 102,we have translated timira as darkness, so that it may mean either the ordinary darkness resulting from want of light, or the eye-disease known as darkness, because both these act as misguiding causes of false perception.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि -- जैसे, समस्त नेत्र रोग विहीन, पर्वत गुहावासी कोई व्यक्ति, गुहा के घोर अंधकार में निरन्तर रहने के कारण तिमिर रोग ( रतौंधी) से ग्रस्त हो जाता है; पर अपने उस रोग को नहीं जान पाता उसके लिए वह सामान्य सी बात है; उस व्यक्ति को दो चन्द्र दिखलाई देते हैं, उसके लिए उस जानकारी में वहाँ कोई बाधक ज्ञान भी नहीं है ( क्योंकि उसे गुहा के अतिरिक्त बाहर का कुछ भी ज्ञान नहीं होता ) इसलिए वह अपने द्विचन्द्र ज्ञान को मिथ्या नहीं मानता; पर उसका वह ज्ञान है तो मिथ्या हो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -893,18 +977,6 @@ We will illustrate this point by an analogous instance. Let us imagine a race of
 दोष-मूलत्व-निश्चयान् मिथ्यात्व-निश्चयः ।  
 एवं तैमिरिक-जनस्य तिमिरान्वये आप्त-वाक्यादिकमन्वेष्टव्यम्; ततो मिथ्यात्व-निश्चयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this: All those men, for instance, who are affected by timira (Note 69), who do not know that they are themselves so affected by timira, who dwell in such mountain caves as are inaccessible to other men, and who are free from all other causes of error in vision, such as the eye-disease kācha, &c., have without distinction, the perception of two moons (when there is only one in reality), as they are all equally subject to that misguiding cause (of false perception) which is known as timira; here, there is no apprehension of any stultifier (of such a perception), and (yet) it cannot for that reason be other than false; accordingly, the moon's duality, which forms the object of that (perception), is also undoubtedly false.
-
-> **Note 69:** Timira commonly means darkness, and is here used to denote obviously a disease of the eye. In the Śabdakalpadruma of Raja Radhakanta Deva, it is said that this disease itself is called 'darkness,' because it darkens vision. According to Vāgbhaṭa who is quoted here, this disease affects the fourth coat of the eye, obstructs vision in all directions, and finally causes blindness. In this disease, it is said, that single objects appear double or multiple, and that short objects appear long and vice versa, &c., &c. If the disease grows and invades the third coat of the eye, it comes to be known as kācha. In this disease the eye is always directed upwards, and the vision is hazy and often coloured; faces appear noseless, single objects appear multiplied, and straight objects appear crooked, &c., &c. When kācha grows, it leads to blindness. On pages 16 & 102,we have translated timira as darkness, so that it may mean either the ordinary darkness resulting from want of light, or the eye-disease known as darkness, because both these act as misguiding causes of false perception.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि -- जैसे, समस्त नेत्र रोग विहीन, पर्वत गुहावासी कोई व्यक्ति, गुहा के घोर अंधकार में निरन्तर रहने के कारण तिमिर रोग ( रतौंधी) से ग्रस्त हो जाता है; पर अपने उस रोग को नहीं जान पाता उसके लिए वह सामान्य सी बात है; उस व्यक्ति को दो चन्द्र दिखलाई देते हैं, उसके लिए उस जानकारी में वहाँ कोई बाधक ज्ञान भी नहीं है ( क्योंकि उसे गुहा के अतिरिक्त बाहर का कुछ भी ज्ञान नहीं होता ) इसलिए वह अपने द्विचन्द्र ज्ञान को मिथ्या नहीं मानता; पर उसका वह ज्ञान है तो मिथ्या हो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -916,9 +988,12 @@ What is said is this: All those men, for instance, who are affected by timira (N
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now in the case of these people there never arises a subsequent cognition sublating their primitive cognition; but the latter is false all the same, and its object, viz., the doubleness of the moon, is false likewise;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -934,19 +1009,22 @@ Now in the case of these people there never arises a subsequent cognition sublat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the defect of vision being the cause of a cognition not corresponding to reality.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-दोषो ह्ययथार्थज्ञानहेतुः।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 दोष तो तभी हो, जब कि वह अयथार्थ ज्ञान हेतुक हो।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दोषो ह्ययथार्थज्ञानहेतुः।
 </details>
 </details>
 
@@ -959,9 +1037,17 @@ the defect of vision being the cause of a cognition not corresponding to reality
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And so it is with the cognition of Brahman also. This cognition is based on Nescience, and therefore is false, together with its object, viz. Brahman, although no sublating cognition presents itself.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार ब्रह्मज्ञान अविद्या मूलक होने से बाधक के न रहते हुए भी ब्रह्म ज्ञान सहित मिथ्या ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -974,11 +1060,6 @@ And so it is with the cognition of Brahman also. This cognition is based on Nesc
 एवं सपक्षे शिक्षितम् अर्थं दार्ष्टान्तिके निगमयति तथेति ।  
 ज्ञानमिथ्यात्वं परमताभ्युपगमाद् उक्तम् ।  
 पाश्चात्य-बाधादर्शनम् उत्तरत्र निरसिष्यते ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार ब्रह्मज्ञान अविद्या मूलक होने से बाधक के न रहते हुए भी ब्रह्म ज्ञान सहित मिथ्या ही है।
 </details>
 </details>
 
@@ -994,9 +1075,12 @@ And so it is with the cognition of Brahman also. This cognition is based on Nesc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This conclusion admits of various expressions in logical form. 'The Brahman under dispute is false because it is the object of knowledge which has sprung from what is affected with Nescience; as the phenomenal world is.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1027,17 +1111,14 @@ This conclusion admits of various expressions in logical form. 'The Brahman unde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Brahman is false because it is the object of knowledge; as the world is.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्म मिथ्या, ज्ञानविषयत्वात्, प्रपञ्चवत्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, an error-producer is that which is the cause of false knowledge. In this same manner, the knowledge of the Brahman, although free from the notion of any thing that may stultify it, has to be undoubtedly false; and with it, its object, which is the Brahman, (has also to be false); because that (knowledge) is (held to be) based upon ignorance. And the forms of the syllogistic statement in this connection would be as follow: (i). The Brahman which is (now) the subject of discussion (between us) is unreal, because it is the object of the knowledge which is produced in one who is possessed of ignorance; as, for example, the phenomenal world. (ii). The Brahman is false, because it is the object of knowledge (or experience); as, for example, the phenomenal world. (iii). The Brahman is unreal, because it is the object of that knowledge which is produced by false causes; as, for example, that same phenomenal world.
 </details>
@@ -1045,6 +1126,12 @@ Indeed, an error-producer is that which is the cause of false knowledge. In this
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसे प्रयोग भी किये जाते हैं- "ब्रह्म, मिथ्या ज्ञान का विषय होने के कारण, प्रपंचमय जगत की तरह मिथ्या है-- "जो विवा दास्पद है वह ब्रह्म मिथ्या है"--"असत्य के हेतु शास्त्र ज्ञान का विषय होने के कारण, प्रपंचमय जगत की तरह, ब्रह्म मिथ्या है।" ( इत्यादि चार्याक, जैन, बौद्ध आदि कहते हैं)।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्म मिथ्या, ज्ञानविषयत्वात्, प्रपञ्चवत्।
 </details>
 </details>
 
@@ -1057,9 +1144,12 @@ Indeed, an error-producer is that which is the cause of false knowledge. In this
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Brahman is false because it is the object of knowledge, the rise of which has the Untrue for its cause; as the world is.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1093,9 +1183,22 @@ Indeed, an error-producer is that which is the cause of false knowledge. In this
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You will now perhaps set forth the following analogy. States of dreaming consciousness – such as the perception of elephants and the like in one's dreams – are unreal, and yet they are the cause of the knowledge of real things, viz. good or ill fortune (portended by those dreams). Hence there is no reason why Scripture – although unreal in so far as based on Nescience – should not likewise be the cause of the cognition of what is real, viz. Brahman.--The two cases are not parallel, we reply. The conscious states experienced in dreams are not unreal;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, it should not be urged that the unreal perception of elephants and other objects arising in dreams do form the cause of the attainment of real good and evil (in life); and that it is not opposed to reason to hold that, similarly, the scripture, which, being based upon ignorance, is unreal, forms the means for the attainment of the object which is known as Brahman and constitutes the highest reality: because the cognition arising in dreams is not at all of an unreal nature. Indeed, here (in dreams), there is unreality only in relation to the objects (perceived therein), because stultification is seen only in relation to them, but not in relation to the perception itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह नहीं कह सकते कि - "स्वप्न में द्रष्ट, हस्ति आदि ज्ञान, असत्य होते हुए भी, शुभाशुभ वास्तविक फलदायी होते हैं, उसी प्रकार अविद्या मूलक असत्य होते हुए भी, शास्त्र का ब्रह्मविषयक फल वास्तविक ही होता है। " स्वाप्न ज्ञान असत्य नहीं होता, अपितु स्वप्न में देखे गए पदार्थ ही मिथ्या होते हैं क्योंकि जागने पर वे दीखते नहीं ऐसा तो कोई नहीं कह सकता कि, स्वप्न में मुझे प्रतीति नहीं हुई।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1116,16 +1219,6 @@ You will now perhaps set forth the following analogy. States of dreaming conscio
 
 ज्ञानस्य सत्यत्वमुपपादयति तत्र हीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, it should not be urged that the unreal perception of elephants and other objects arising in dreams do form the cause of the attainment of real good and evil (in life); and that it is not opposed to reason to hold that, similarly, the scripture, which, being based upon ignorance, is unreal, forms the means for the attainment of the object which is known as Brahman and constitutes the highest reality: because the cognition arising in dreams is not at all of an unreal nature. Indeed, here (in dreams), there is unreality only in relation to the objects (perceived therein), because stultification is seen only in relation to them, but not in relation to the perception itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह नहीं कह सकते कि - "स्वप्न में द्रष्ट, हस्ति आदि ज्ञान, असत्य होते हुए भी, शुभाशुभ वास्तविक फलदायी होते हैं, उसी प्रकार अविद्या मूलक असत्य होते हुए भी, शास्त्र का ब्रह्मविषयक फल वास्तविक ही होता है। " स्वाप्न ज्ञान असत्य नहीं होता, अपितु स्वप्न में देखे गए पदार्थ ही मिथ्या होते हैं क्योंकि जागने पर वे दीखते नहीं ऐसा तो कोई नहीं कह सकता कि, स्वप्न में मुझे प्रतीति नहीं हुई।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1137,9 +1230,17 @@ Moreover, it should not be urged that the unreal perception of elephants and oth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it is only their objects that are false; these objects only, not the conscious states, are sublated by the waking consciousness. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely there is not born in any one the belief that will make him feel "That conscious state itself which was experienced by me during dreams is non-existent." As a matter of fact, the idea of stultification here is in the form-"The conscious state is existent, but the objects (thereof) are non-existent."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1150,11 +1251,6 @@ it is only their objects that are false; these objects only, not the conscious s
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अवधारणं कथम् इत्यत्राह तेषामेवेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely there is not born in any one the belief that will make him feel "That conscious state itself which was experienced by me during dreams is non-existent." As a matter of fact, the idea of stultification here is in the form-"The conscious state is existent, but the objects (thereof) are non-existent."
 </details>
 </details>
 
@@ -1170,9 +1266,17 @@ Surely there is not born in any one the belief that will make him feel "That con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nobody thinks 'the cognitions of which I was conscious in my dream are unreal';
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वप्न में दीखता तो निश्चय ही है, पर स्वप्नदृष्ट विषय नहीं होते यही बाधकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1183,11 +1287,6 @@ Nobody thinks 'the cognitions of which I was conscious in my dream are unreal';
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ज्ञानस्याबाधं दर्शयति न हीति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वप्न में दीखता तो निश्चय ही है, पर स्वप्नदृष्ट विषय नहीं होते यही बाधकता है।
 </details>
 </details>
 
@@ -1200,9 +1299,12 @@ Nobody thinks 'the cognitions of which I was conscious in my dream are unreal';
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 what men actually think is 'the cognitions are real, but the things are not real.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1231,9 +1333,22 @@ what men actually think is 'the cognitions are real, but the things are not real
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the illusive state of consciousness which the magician produces in the minds of other men by means of mantras, drugs, &c., is true, and hence the cause of love and fear; for such states of consciousness also are not sublated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That knowledge which consists of illusions, and is caused by the incantations (mantras) and medicinal herbs, &c., of the enchanter, is quite real and forms also the cause of love and fear; because, in this case also, the knowledge (or the conscious state so produced) remains unstultified.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मायावी ( जादूगर ) मंत्र और औषधि के प्रभाव से जो चमत्कार दिखलाता है, वह प्रीति और भयोत्पादक होता है, वह ज्ञान भी सत्य है क्योंकि वह ज्ञान भी अबाधित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1249,16 +1364,6 @@ In the same way the illusive state of consciousness which the magician produces 
 
 **मायामयं** - मिथ्याविषयमित्य् अर्थः; विचित्र-विषयं वा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That knowledge which consists of illusions, and is caused by the incantations (mantras) and medicinal herbs, &c., of the enchanter, is quite real and forms also the cause of love and fear; because, in this case also, the knowledge (or the conscious state so produced) remains unstultified.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मायावी ( जादूगर ) मंत्र और औषधि के प्रभाव से जो चमत्कार दिखलाता है, वह प्रीति और भयोत्पादक होता है, वह ज्ञान भी सत्य है क्योंकि वह ज्ञान भी अबाधित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1269,9 +1374,22 @@ That knowledge which consists of illusions, and is caused by the incantations (m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The cognition which, owing to some defect in the object, the sense organ, &c., apprehends a rope as a snake is real, and hence the cause of fear and other emotions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That perception of the snake, &c., which is imposed upon the rope, &c., and is produced by means of the misguiding causes relating to the objects of perception and the perceiving senses, &c.,-that is also truly existent and forms the cause of fear and other emotions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विषय और इन्द्रियादि जन्य रस्सी में होने वाली सर्प प्रतीति भी भयोत्पादक होने के कारण सत्य ही है, उस रस्सी रूपी सर्प से दंशित न होते हुए भी, दंशन का भय तो होता ही है, क्योंकिउसमें मरण के हेतु विष की शंका रहती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1286,16 +1404,6 @@ The cognition which, owing to some defect in the object, the sense organ, &c., a
 आदि-शब्देन देश-गत-दूरत्वादिदोष उच्यते ।  
 दोषश् च सत्यः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That perception of the snake, &c., which is imposed upon the rope, &c., and is produced by means of the misguiding causes relating to the objects of perception and the perceiving senses, &c.,-that is also truly existent and forms the cause of fear and other emotions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विषय और इन्द्रियादि जन्य रस्सी में होने वाली सर्प प्रतीति भी भयोत्पादक होने के कारण सत्य ही है, उस रस्सी रूपी सर्प से दंशित न होते हुए भी, दंशन का भय तो होता ही है, क्योंकिउसमें मरण के हेतु विष की शंका रहती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1307,9 +1415,17 @@ That perception of the snake, &c., which is imposed upon the rope, &c., and is p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 True also is the imagination which, owing to the nearness of a snake, arises in the mind of a man though not actually bitten, viz. that he has been bitten; true also is the representation of the imagined poison, for it may be the cause of actual death.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The impression resulting from the proximity of the snake to one's self, to the effect that one has been bitten (by it), even when not so bitten,- this also is undoubtedly real.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1322,11 +1438,6 @@ True also is the imagination which, owing to the nearness of a snake, arises in 
 सत्यैवेति ।  
 सर्प्पसन्निधानं कारणं सत्यम्; दष्ट-बुद्धिश् च सत्या; शङ्काविष-बुद्धाव् अपि सामग्री सत्या; निर्विषोरगद् अंशनं वा अन्धकारे अश्मलोष्ठादिनिपीडनं वा सत्यं हि भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The impression resulting from the proximity of the snake to one's self, to the effect that one has been bitten (by it), even when not so bitten,- this also is undoubtedly real.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1337,9 +1448,22 @@ The impression resulting from the proximity of the snake to one's self, to the e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the reflection of the face in the water is real, and hence enables us to ascertain details belonging to the real face.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The idea giving rise to a (false) suspicion of poisoning is also certainly real, and forms the cause of death. The reflected appearance of the face, &c., in water, &c., is a really existing thing, and forms the means of ascertaining the particular characteristics found in the face which is a really existing thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जल दर्पण आदि में मुख आदि का जो प्रतिबिम्ब दीखता है, वह मुखगत वास्तविकता का निर्णायक होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1357,16 +1481,6 @@ In the same way the reflection of the face in the water is real, and hence enabl
 उत्पत्तिमत्त्वम् अर्थ-क्रिया-कारित्वं च द्वयम् अपि प्रत्येकं सत्यत्वे साधकम् ।  
 न हि शुक्तौ रजतम् उत्पत्तिमत्; न च कार्य-करम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The idea giving rise to a (false) suspicion of poisoning is also certainly real, and forms the cause of death. The reflected appearance of the face, &c., in water, &c., is a really existing thing, and forms the means of ascertaining the particular characteristics found in the face which is a really existing thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जल दर्पण आदि में मुख आदि का जो प्रतिबिम्ब दीखता है, वह मुखगत वास्तविकता का निर्णायक होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1378,17 +1492,14 @@ The idea giving rise to a (false) suspicion of poisoning is also certainly real,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All these states of consciousness are real, as we conclude from their having a beginning and actual effects.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-एषां संवेदनानामुत्पत्तिमत्त्वादर्थक्रियाकारित्वाच्च सत्यत्वमवसीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The reality of these various states of consciousness is conclusively established, in as much as they have an origin, and also form the causes of actions which are determined by motives.
 </details>
@@ -1396,6 +1507,12 @@ The reality of these various states of consciousness is conclusively established
 <details><summary>ललित-कृष्णः</summary>
 
 इस प्रकार की प्रतीतियोंं में उत्पत्तिशीलता और कार्य संपादन शक्ति होने से सत्यता निश्चित होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एषां संवेदनानामुत्पत्तिमत्त्वादर्थक्रियाकारित्वाच्च सत्यत्वमवसीयते।
 </details>
 </details>
 
@@ -1411,9 +1528,22 @@ The reality of these various states of consciousness is conclusively established
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor would it avail you to object that in the absence of real elephants, and so on, the ideas of them cannot be real. For ideas require only _some_ substrate in general;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be asked, how, even in the absence of the elephant and other objects (perceived in dreams), the forms of cognition relating to them can be real, we reply that that (question itself) is not right; because these forms of cognition merely require, as a rule, some object (whether it be real or unreal) to depend upon, and to relate to.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि -- "स्वप्न दृष्ट हस्ति आदि जब रहते नहीं तो तद्विषयक बुद्धि ही कैसे सत्य हो सकती है ? " बुद्धि को तो एक अवलम्बन चाहिए, वह तो वस्तु के प्रतिभासित होने मात्र से उस पर आधारित हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1430,16 +1560,6 @@ Nor would it avail you to object that in the absence of real elephants, and so o
 ज्ञान-सत्यत्वं सालम्बनत्व-मात्र-व्याप्तम् ; अबाधितत्वाद् इति परिहरति नैतदिति ।  
 सालम्बनत्व-मात्र-शब्देन सत्यालम्बनत्व-व्यावृत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be asked, how, even in the absence of the elephant and other objects (perceived in dreams), the forms of cognition relating to them can be real, we reply that that (question itself) is not right; because these forms of cognition merely require, as a rule, some object (whether it be real or unreal) to depend upon, and to relate to.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि -- "स्वप्न दृष्ट हस्ति आदि जब रहते नहीं तो तद्विषयक बुद्धि ही कैसे सत्य हो सकती है ? " बुद्धि को तो एक अवलम्बन चाहिए, वह तो वस्तु के प्रतिभासित होने मात्र से उस पर आधारित हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1451,9 +1571,17 @@ If it be asked, how, even in the absence of the elephant and other objects (perc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the mere appearance of a thing is a sufficient substrate, and such an appearance is present in the case in question, owing to a certain defect.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हस्ति आदि विषय की प्रतीति होती तो है ही, क्योंकि वह आलम्बन सापेक्ष होती है, इसलिए उसकी प्रतिभासमानता होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1484,11 +1612,6 @@ the mere appearance of a thing is a sufficient substrate, and such an appearance
 तस्मादविद्यमानस्य हेतुत्वायोगात् दोष एव हेतुर् इति  
 नासत्यात् सत्योत्पत्तिर् इत्यर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हस्ति आदि विषय की प्रतीति होती तो है ही, क्योंकि वह आलम्बन सापेक्ष होती है, इसलिए उसकी प्रतिभासमानता होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1499,9 +1622,17 @@ the mere appearance of a thing is a sufficient substrate, and such an appearance
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The thing we determine to be unreal because it is sublated;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For, what is required to make a thing the basis and the object of any cognition, is merely the manifestation of that thing (to consciousness); and there certainly does exist such a manifestation under the influence of the misguiding cause (which is productive of such manifestation). However, that (thing which is so made manifest to consciousness), is, when stultified, conclusively proved to be unreal.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1513,11 +1644,6 @@ The thing we determine to be unreal because it is sublated;
 
 प्रतिभासमानत्वे द्वयोर् अप्यविशिष्टे कथम् अन्यतरस्यासत्यत्व-निश्चय इत्य् अत्राह स त्विति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For, what is required to make a thing the basis and the object of any cognition, is merely the manifestation of that thing (to consciousness); and there certainly does exist such a manifestation under the influence of the misguiding cause (which is productive of such manifestation). However, that (thing which is so made manifest to consciousness), is, when stultified, conclusively proved to be unreal.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1528,9 +1654,17 @@ For, what is required to make a thing the basis and the object of any cognition,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the idea is non-sublated, and therefore real.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it has been already declared that that cognition which continues unstultified relates certainly to the reality.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1582,11 +1716,6 @@ the idea is non-sublated, and therefore real.
 एषां स्वाप्न-हस्त्यादि-ज्ञानादीनां शुभाशुभ-प्रतिपत्त्य् आदि-हेतु-भूतानां षण्णामुदाहरण-ज्ञानानां संस्कारादि-सत्य-सामग्रीकत्वं स्पष्टम्; ज्ञानानां सत्यत्वमुपपादितम् ।  
 अत उत्पत्तौ ज्ञप्तौ च हेतु-सत्यत्वं सिद्धम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it has been already declared that that cognition which continues unstultified relates certainly to the reality.
-</details>
 </details>
 
 ### वर्ण-रेखावच् चेद् अपि
@@ -1600,9 +1729,17 @@ And it has been already declared that that cognition which continues unstultifie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can you quote in favour of your view – of the real being known through the unreal – the instance of the stroke and the letter. The letter being apprehended through the stroke (i.e. the written character) does not furnish a case of the real being apprehended through the unreal; for the stroke itself is real.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जागने पर उस प्रतीतिगत वस्तु की असत्यता ज्ञात हो जाती है, पर उस प्रतीति बुद्धि का तो बाध होता नहीं, इसलिए उसे तो सत्य ही कहना होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1613,11 +1750,6 @@ Nor can you quote in favour of your view – of the real being known through the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथ ज्ञान-व्यतिरिक्तासत्य-हेतुना सत्य-प्रतिपत्तौ हेतु-सत्यत्वमुपपाद्यते रेखयेत्यादिना ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जागने पर उस प्रतीतिगत वस्तु की असत्यता ज्ञात हो जाती है, पर उस प्रतीति बुद्धि का तो बाध होता नहीं, इसलिए उसे तो सत्य ही कहना होगा।
 </details>
 </details>
 
@@ -1631,10 +1763,18 @@ Nor can you quote in favour of your view – of the real being known through the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But the stroke causes the idea of the letter only in so far as it is apprehended as being a letter,
 and this 'being a letter' is untrue!--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+रेखाओं से जो वर्ण बनते हैं उनमें भी सत्यता की ही प्रतीति होती है असत्यता से सत्य बुद्धि नहीं होती, क्योंकि रेखायें तो सत्य हैं हीं। रेखा वर्ण का स्वरूप मानकर ही रेखा में वर्णबुद्धि होती है, वस्तुतः रेखा तो वर्ण है नहीं ऐसा संशय भी नहीं करना चाहिए, क्योंकि--यदि रेखा की वर्णात्मकता को असत्य मान लेगें तो, वह वर्ण बोध की उपाय नहीं रह जाएगी असत् वस्तु की निरूपण शक्ति और उपायता कहीं भी देखी नहीं जाती और न होती ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1649,11 +1789,6 @@ and this 'being a letter' is untrue!--
 
 परिहरति नैवम् इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-रेखाओं से जो वर्ण बनते हैं उनमें भी सत्यता की ही प्रतीति होती है असत्यता से सत्य बुद्धि नहीं होती, क्योंकि रेखायें तो सत्य हैं हीं। रेखा वर्ण का स्वरूप मानकर ही रेखा में वर्णबुद्धि होती है, वस्तुतः रेखा तो वर्ण है नहीं ऐसा संशय भी नहीं करना चाहिए, क्योंकि--यदि रेखा की वर्णात्मकता को असत्य मान लेगें तो, वह वर्ण बोध की उपाय नहीं रह जाएगी असत् वस्तु की निरूपण शक्ति और उपायता कहीं भी देखी नहीं जाती और न होती ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1663,9 +1798,17 @@ and this 'being a letter' is untrue!--
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we rejoin. If this 'being a letter' were unreal it could not be a means of the apprehension of the letter;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, in the case also of the apprehension of the sounds of letters by means of (the corresponding) written signs, there is no cognition of the real by means of the unreal, because the written sign itself is really existent. To this, it may be objected that the sign is taken to be of the same nature as the sound, and is thus the cause of the cognition of the sound here, but that its identity in nature with the sound is unreal.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1690,11 +1833,6 @@ Not so, we rejoin. If this 'being a letter' were unreal it could not be a means 
 
 व्याप्त्य् अनुगुणं हि कल्पनं प्रवर्त्तत इत्य् अभिप्रायेणाह अनुपपन्नं चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, in the case also of the apprehension of the sounds of letters by means of (the corresponding) written signs, there is no cognition of the real by means of the unreal, because the written sign itself is really existent. To this, it may be objected that the sign is taken to be of the same nature as the sound, and is thus the cause of the cognition of the sound here, but that its identity in nature with the sound is unreal.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1705,19 +1843,22 @@ Further, in the case also of the apprehension of the sounds of letters by means 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for we neither observe nor can prove that what is non-existent and indefinable constitutes a means.--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is not so; because the unreal (or non-existent) nature of the identity (of the sign) with the sound cannot form the means (of producing such a cognition). Indeed, it is not seen, nor is it possible, that what does not exist, and is not cognisable, can form the means (of proving any thing).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 असतो निरुपाख्यस्य ह्युपायत्वं न दृष्टमनुपपन्नं च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is not so; because the unreal (or non-existent) nature of the identity (of the sign) with the sound cannot form the means (of producing such a cognition). Indeed, it is not seen, nor is it possible, that what does not exist, and is not cognisable, can form the means (of proving any thing).
 </details>
 </details>
 
@@ -1730,9 +1871,22 @@ This is not so; because the unreal (or non-existent) nature of the identity (of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let then the idea of the letter constitute the means!--In that case, we rejoin, the apprehension of the real does not spring from the unreal; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said that the imposition of the idea of the alphabetic sound on that (written sign) is the cause (of the apprehension of the sound with the help of the sign). If it be so held, then, there would not be here, (as you contend), the cognition of the real by means of the unreal, simply because that (superimposed) idea is (itself) real.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि रेखा में होने वाली वर्णबुद्धि को ही वर्ण बोध का उपाय मान लें तो, बुद्धि तो सत्य ही है, फिर असत्य से सत्य बुद्धि हो रही है, ऐसा नहीं कह सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1749,16 +1903,6 @@ Let then the idea of the letter constitute the means!--In that case, we rejoin, 
 
 कुत इत्य् अत्राह बुद्धेर् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said that the imposition of the idea of the alphabetic sound on that (written sign) is the cause (of the apprehension of the sound with the help of the sign). If it be so held, then, there would not be here, (as you contend), the cognition of the real by means of the unreal, simply because that (superimposed) idea is (itself) real.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि रेखा में होने वाली वर्णबुद्धि को ही वर्ण बोध का उपाय मान लें तो, बुद्धि तो सत्य ही है, फिर असत्य से सत्य बुद्धि हो रही है, ऐसा नहीं कह सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1769,9 +1913,22 @@ Again, it may be said that the imposition of the idea of the alphabetic sound on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and besides, it would follow therefrom that the means and what is to be effected thereby would be one, i.e. both would be, without any distinction, the idea of the letter only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, there would then result also the oneness of the means of proof with the object to be proved, because both of them possess the same character of being the cognition of alphabetic sound.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+साथ ही रेखा और वर्ण दोनों में ही वर्णबुद्धिता मानने से, उपाय और उपेय दोनों एक हो जाएंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1786,16 +1943,6 @@ and besides, it would follow therefrom that the means and what is to be effected
 तद् उपपादयति उभयोर् इति ।  
 बुध्द्यंशस्य हेतुत्वे दूषणम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, there would then result also the oneness of the means of proof with the object to be proved, because both of them possess the same character of being the cognition of alphabetic sound.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-साथ ही रेखा और वर्ण दोनों में ही वर्णबुद्धिता मानने से, उपाय और उपेय दोनों एक हो जाएंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1807,9 +1954,22 @@ Moreover, there would then result also the oneness of the means of proof with th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, if the means were constituted by the stroke in so far as it is _not_ the letter, the apprehension of all letters would result from the sight of one stroke; for one stroke may easily be conceived as _not_ being _any_ letter.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And again, if a written sign forms the means (for the cognition of an alphabetic sound), by reason of its supposititious and unreal identity in nature with that sound, then it is easy enough for any one sign to be so supposititiously and unreally identical in nature with all the alphabetic sounds; and thus there will have to result the cognition of all the alphabetic sounds by looking at any one written sign of a letter.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+रेखा यदि वस्तुतः वर्णात्मक न होकर केवल उपाय मात्र ही हैं तो, प्रत्येक रेखा से, सारी वर्णमाला का सरलता से ज्ञान हो जाना चाहिए, तथा एक ही रेखा को देखने से वर्णमाला की प्रतीति हो जाती चाहिए। सो तो होती नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1822,16 +1982,6 @@ Moreover, if the means were constituted by the stroke in so far as it is _not_ t
 वर्णात्मतांशस्य हेतुत्वे सिंहावलोकितकेन दूषणम् आह रेखाया इति ।
 
 अविद्यमान-वर्णात्मना अविद्यमान-वर्णात्मत्वेनेत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And again, if a written sign forms the means (for the cognition of an alphabetic sound), by reason of its supposititious and unreal identity in nature with that sound, then it is easy enough for any one sign to be so supposititiously and unreally identical in nature with all the alphabetic sounds; and thus there will have to result the cognition of all the alphabetic sounds by looking at any one written sign of a letter.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-रेखा यदि वस्तुतः वर्णात्मक न होकर केवल उपाय मात्र ही हैं तो, प्रत्येक रेखा से, सारी वर्णमाला का सरलता से ज्ञान हो जाना चाहिए, तथा एक ही रेखा को देखने से वर्णमाला की प्रतीति हो जाती चाहिए। सो तो होती नहीं।
 </details>
 </details>
 
@@ -1848,9 +1998,22 @@ And again, if a written sign forms the means (for the cognition of an alphabetic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, in the same way as the word 'Devadatta' conventionally denotes some particular man, so some particular stroke apprehended by the eye may conventionally symbolise some particular letter to be apprehended by the ear, and thus a particular stroke may be the cause of the idea of a particular letter!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then again, it may be said that, just as there is the convention of using 'Devadatta' and other nominal words in relation to particular masses of matter, so also, there is the convention of associating a particular sound, which is perceivable by the ear, with a particular written. sign, which is perceivable by the eye; and that, consequently, a particular written sign is the cause of the cognition of a particular alphabetic sound.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि--पिडविशेष में जैसे देवदत्त आदि शब्द का संकेत किया जाता है वैसे ही चक्ष ग्रह्य रेखा विशेष में श्रोत्र ग्राह्यवर्णं विशेष के संकेत से, रेखा विशेष में वर्ण विशेष की बुद्धि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1866,16 +2029,6 @@ But, in the same way as the word 'Devadatta' conventionally denotes some particu
 
 तद् उपपादयति रेखाया इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then again, it may be said that, just as there is the convention of using 'Devadatta' and other nominal words in relation to particular masses of matter, so also, there is the convention of associating a particular sound, which is perceivable by the ear, with a particular written. sign, which is perceivable by the eye; and that, consequently, a particular written sign is the cause of the cognition of a particular alphabetic sound.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि--पिडविशेष में जैसे देवदत्त आदि शब्द का संकेत किया जाता है वैसे ही चक्ष ग्रह्य रेखा विशेष में श्रोत्र ग्राह्यवर्णं विशेष के संकेत से, रेखा विशेष में वर्ण विशेष की बुद्धि होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1888,9 +2041,22 @@ Then again, it may be said that, just as there is the convention of using 'Devad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Quite so, we reply, but on this explanation the real is known through the real; for both stroke and conventional power of symbolisation are real. The case is analogous to that of the idea of a buffalo being caused by the picture of a buffalo; that idea rests on the similarity of picture and thing depicted, and that similarity is something real.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Well then, there is, in that case, the cognition of the real by means of the real, because both the written sign and the (phonetic) convention are of a real nature. The cognition of the real wild ox by means of the written outline of the wild ox is founded upon similarity, and this similarity is itself real.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ठीक है, यह तो सत्य से ही सत्य की प्रतीति हुई, क्योंकि रेखा और सकेत दोंनो ही सत्य है। रेखा (चित्रित) गाय में भी, सत्य गाय की बुद्धि, सादृश्य के कारण होती है, सादृश्य तो सत्य है ही।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1901,16 +2067,6 @@ Quite so, we reply, but on this explanation the real is known through the real; 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उदाहरणान्तरं परिहरति रेखागवयाद् अपीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Well then, there is, in that case, the cognition of the real by means of the real, because both the written sign and the (phonetic) convention are of a real nature. The cognition of the real wild ox by means of the written outline of the wild ox is founded upon similarity, and this similarity is itself real.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ठीक है, यह तो सत्य से ही सत्य की प्रतीति हुई, क्योंकि रेखा और सकेत दोंनो ही सत्य है। रेखा (चित्रित) गाय में भी, सत्य गाय की बुद्धि, सादृश्य के कारण होती है, सादृश्य तो सत्य है ही।
 </details>
 </details>
 
@@ -1930,6 +2086,8 @@ Well then, there is, in that case, the cognition of the real by means of the rea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said (with a view to proving the pūrvapaksha by another analogous instance) that  
@@ -1939,6 +2097,19 @@ but causes the apprehension of different things by means of difference of tone (
 For sound is the cause of the apprehension of different things  
 in so far only as we apprehend the connexion of sound manifesting itself in various tones,  
 with the different things indicated by those various tones [fn_13].
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, there is no cognition of the real by means of the unreal, even in the case where, by means of particular phonetic differentiations, the one undifferentiated sound (known as sphoṭa) (Note 70) is seen to become the means of apprehending a variety of meanings; because this one undifferentiated sound is revealed by numerous phonetic differentiations (or nādas), and forms the cause of the origin of the knowledge of a variety of meanings, owing to the apprehension of its relation with various meanings, according as they are severally revealed by the various phonetic differentiations (thereof).
+
+> **Note 70:** This is what is known as the Sphota of the grammarians, according to whom, this Sphota which is eternal is 'the cause of the manifestation of all sounds,' and so they hold that all the things in the world which are expressed by sounds are traceable to that one eternal sound. The Purvamimamsa also ascribes eternity to all Vedic sounds. Vide Pur. Mim. I. 1. 5 to 23. Vide also Manu. I. 21. & Taitt. Br. II. 2. 4. 2.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक आकार के शब्द की, उच्चारण के भेद से विभिन्न अर्थगत भेद बुद्धि होती है, इसलिए असत्य से सत्य बुद्धि होती हो सो भी नहीं है, क्योंकि -- एक ही शब्द अनेकों ध्वनियों के अनुसार अभिव्यक्त होकर उन ध्वनियों में अभिव्यंजित होकर भिन्न-भिन्न अर्थों से संबंध, भिन्न-भिन्न विषयों की प्रतीति कराता है।
+</details>
 </details>
 
 <details><summary>Thibaut - Notes</summary>
@@ -1968,18 +2139,6 @@ with the different things indicated by those various tones [fn_13].
 कत्वाद्यालम्बनाभिव्यक्ति-विशिष्ट-रूपेण स्फोटस्यार्थ-प्रतिपत्ति-हेतुत्व-सम्भवात् कत्वादि-वैशिष्ट्यस्यासत्यस्यार्थस्य नार्थप्रतिपत्त्य् उपयोगः ।  
 एवं शब्दस्यैक-रूपत्वमभ्युगम्य परिहृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, there is no cognition of the real by means of the unreal, even in the case where, by means of particular phonetic differentiations, the one undifferentiated sound (known as sphoṭa) (Note 70) is seen to become the means of apprehending a variety of meanings; because this one undifferentiated sound is revealed by numerous phonetic differentiations (or nādas), and forms the cause of the origin of the knowledge of a variety of meanings, owing to the apprehension of its relation with various meanings, according as they are severally revealed by the various phonetic differentiations (thereof).
-
-> **Note 70:** This is what is known as the Sphota of the grammarians, according to whom, this Sphota which is eternal is 'the cause of the manifestation of all sounds,' and so they hold that all the things in the world which are expressed by sounds are traceable to that one eternal sound. The Purvamimamsa also ascribes eternity to all Vedic sounds. Vide Pur. Mim. I. 1. 5 to 23. Vide also Manu. I. 21. & Taitt. Br. II. 2. 4. 2.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक आकार के शब्द की, उच्चारण के भेद से विभिन्न अर्थगत भेद बुद्धि होती है, इसलिए असत्य से सत्य बुद्धि होती हो सो भी नहीं है, क्योंकि -- एक ही शब्द अनेकों ध्वनियों के अनुसार अभिव्यक्त होकर उन ध्वनियों में अभिव्यंजित होकर भिन्न-भिन्न अर्थों से संबंध, भिन्न-भिन्न विषयों की प्रतीति कराता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1991,9 +2150,22 @@ Again, there is no cognition of the real by means of the unreal, even in the cas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, moreover, it is not correct to argue on the ground of the uniformity of sound; for only particular significant sounds such as 'ga,' which can be apprehended by the ear, are really 'sound.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not also proper to hold that sound possesses (at all) the undifferentiated character of unity; because ga and the other phonetic elements of language, which undoubtedly import meanings, do themselves constitute sound, in as much as they (alone) are perceived by the ear.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थ बोधक ग आदि वर्ण जब श्रवणेन्द्रिय ग्राह्य होते हैं, तभी शब्द कहलाते हैं, इसलिए विभिन्न वर्णमय शब्दों की एक रूपता भी युक्ति संगत नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2106,16 +2278,6 @@ And, moreover, it is not correct to argue on the ground of the uniformity of sou
 
 अतो वर्ण-समुदाय एव पदं पद-समुदाय एव वाक्यम् इति स्थितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not also proper to hold that sound possesses (at all) the undifferentiated character of unity; because ga and the other phonetic elements of language, which undoubtedly import meanings, do themselves constitute sound, in as much as they (alone) are perceived by the ear.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थ बोधक ग आदि वर्ण जब श्रवणेन्द्रिय ग्राह्य होते हैं, तभी शब्द कहलाते हैं, इसलिए विभिन्न वर्णमय शब्दों की एक रूपता भी युक्ति संगत नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2126,9 +2288,22 @@ It is not also proper to hold that sound possesses (at all) the undifferentiated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this proves that it is difficult indeed to show that the knowledge of a true thing, viz. Brahman, can be derived from Scripture, if Scripture – as based on Nescience – is itself untrue.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, by means of the scripture, which is false, it is difficult to arrive at that knowledge the object of which is the real Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त द्रष्टान्तों से सिद्ध होता है कि--असत्य शास्त्र से सत्य स्वरूप ब्रह्म की सिद्धि करना कठिन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2143,16 +2318,6 @@ All this proves that it is difficult indeed to show that the knowledge of a true
 सत्य-प्रतिपत्तिहेतुषु सत्यतया अभिमतेषु  
 यादृशं सत्यत्वम्, तादृशं सत्यत्वं शास्त्रस्याप्यस्तीत्यभिप्रायेण चोदयति नन्व् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, by means of the scripture, which is false, it is difficult to arrive at that knowledge the object of which is the real Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त द्रष्टान्तों से सिद्ध होता है कि--असत्य शास्त्र से सत्य स्वरूप ब्रह्म की सिद्धि करना कठिन है।
-</details>
 </details>
 
 ### ईषत्-सत्यता?
@@ -2165,9 +2330,22 @@ Therefore, by means of the scripture, which is false, it is difficult to arrive 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Our opponent may finally argue as follows:--Scripture is not unreal in the same sense as a sky-flower is unreal; for antecedently to the cognition of universal non-duality Scripture is viewed as something that is,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+An objection may, however, be raised against this conclusion to the following effect:-The scripture is not false, in the same way in which the flowers imagined to grow in the sky (are false); because it is made out to be a real entity (or sat) before the knowledge of non-duality (is born).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अद्वैत ज्ञान के पूर्व शास्त्र यदि सद्बुद्धि बोधक हैं; तो उन शास्त्रों को गगनकुसुम की तरह मिथ्या तो कह नहीं सकते ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2187,16 +2365,6 @@ Our opponent may finally argue as follows:--Scripture is not unreal in the same 
 
 सद् इति बोध्यत्वम् एव कार्यकत्वानुगुणम्; न सत्यत्वमित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-An objection may, however, be raised against this conclusion to the following effect:-The scripture is not false, in the same way in which the flowers imagined to grow in the sky (are false); because it is made out to be a real entity (or sat) before the knowledge of non-duality (is born).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अद्वैत ज्ञान के पूर्व शास्त्र यदि सद्बुद्धि बोधक हैं; तो उन शास्त्रों को गगनकुसुम की तरह मिथ्या तो कह नहीं सकते ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2206,9 +2374,22 @@ An objection may, however, be raised against this conclusion to the following ef
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and only on the rise of that knowledge it is seen to be unreal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is only after the knowledge of the truth is born, that the scripture acquires the character of being untrue.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तत्व ज्ञान के उत्पन्न हो जाने पर ही शास्त्र की असत्यता होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2220,16 +2401,6 @@ and only on the rise of that knowledge it is seen to be unreal.
 
 तर्हि सदद्वैत-भङ्गः स्याद् इत्यत्राह उत्पन्न इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is only after the knowledge of the truth is born, that the scripture acquires the character of being untrue.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तत्व ज्ञान के उत्पन्न हो जाने पर ही शास्त्र की असत्यता होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2240,9 +2411,22 @@ Indeed, it is only after the knowledge of the truth is born, that the scripture 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 At this latter time Scripture no longer is a means of cognising Brahman, devoid of all difference, consisting of pure Intelligence;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And then it is that the scripture can not form the means of knowing the Brahman, which is pure intelligence and is devoid of all distinctions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस स्थिति में शास्त्र, चिन्मय अद्वैत ब्रह्म, विषयक ज्ञानोत्पादन में सहायक भी नहीं होते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2259,16 +2443,6 @@ At this latter time Scripture no longer is a means of cognising Brahman, devoid 
 नैवम्- उपाय-काले ऽपि सत्यत्वं नास्तीत्य् अर्थः ।  
 ज्ञानस्य मिथ्यात्वं मिथ्यार्थ-विषयत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And then it is that the scripture can not form the means of knowing the Brahman, which is pure intelligence and is devoid of all distinctions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस स्थिति में शास्त्र, चिन्मय अद्वैत ब्रह्म, विषयक ज्ञानोत्पादन में सहायक भी नहीं होते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2279,19 +2453,22 @@ And then it is that the scripture can not form the means of knowing the Brahman,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as long on the other hand as it is such a means, Scripture is; for then we judge 'Scripture is.'--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When it, however, does form such a means, then the scripture is really existent, for the reason that it is then made out to be so existent.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदोपायस्तदा अस्त्येव शास्त्रम्, अस्तीति बुद्धेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When it, however, does form such a means, then the scripture is really existent, for the reason that it is then made out to be so existent.
 </details>
 </details>
 
@@ -2303,17 +2480,14 @@ When it, however, does form such a means, then the scripture is really existent,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But to this we reply that if Scripture is not (true), the judgment 'Scripture is' is false,
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैवम्; असति शास्त्रे, अस्ति शास्त्रमिति बुद्धेर्मिथ्यात्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, it is replied that it cannot be so; because, when the scripture does not really exist, to make out that it does exist is false.
 </details>
@@ -2324,6 +2498,12 @@ To this objection, it is replied that it cannot be so; because, when the scriptu
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नैवम्; असति शास्त्रे, अस्ति शास्त्रमिति बुद्धेर्मिथ्यात्वात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ततः किम्?
@@ -2331,19 +2511,22 @@ To this objection, it is replied that it cannot be so; because, when the scriptu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And what of that?
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What (follows) then?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततः किम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What (follows) then?
 </details>
 </details>
 
@@ -2356,17 +2539,14 @@ What (follows) then?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is why: the knowledge resting on false Scripture being false likewise, the object of that knowledge, i.e. Brahman itself, is false.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदं ततः; मिथ्याभूतशास्त्रजन्यज्ञानस्य मिथ्यात्वेन तद्विषयस्यापि ब्रह्मणो मिथ्यात्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Then (follows) this: In consequence of the unreality of the knowledge produced by the unreal scripture, there will result unreality to the Brahman also which forms the object of that (knowledge); in the same way in which, owing to the falsity of the knowledge of fire inferred by means of aqueous vapour wrongly perceived to be smoke, the fire also which forms the object of that (inferential knowledge) is unreal. Moreover, the absence of any subsequent stultification (of the scriptural knowledge of the Brahman after it is actually produced) is not also proved; because such stultification of that (scriptural knowledge) is really to be found in the statement (of some Buddhists) (Note 71) that nothingness alone is the reality.
 
@@ -2379,6 +2559,12 @@ Then (follows) this: In consequence of the unreality of the knowledge produced b
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इदं ततः; मिथ्याभूतशास्त्रजन्यज्ञानस्य मिथ्यात्वेन तद्विषयस्यापि ब्रह्मणो मिथ्यात्वम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा धूम-बुद्ध्या गृहीत-+++(धूम-निभ)+++बाष्प+++(=नीहर)+++- जन्याग्नि-ज्ञानस्य  
@@ -2387,9 +2573,12 @@ Then (follows) this: In consequence of the unreality of the knowledge produced b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the cognition of fire which rests on mist being mistaken for smoke is false, it follows that the object of that cognition, viz. fire itself, is likewise unreal.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2417,9 +2606,17 @@ If the cognition of fire which rests on mist being mistaken for smoke is false, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be shown that (in the case of Brahman) there is no possibility of ulterior sublative cognition; for there may be such sublative cognition, viz. the one expressed in the judgment 'the Reality is a Void.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा परवर्ती किसी ज्ञान के द्वारा बाधित न होने से शास्त्र प्रतिपादित ब्रह्म सत्य है; यह कथन भी प्रमाण सिद्ध नहीं है, क्योंकि "शून्य ही एक मात्र सत्य है" यह वाक्य ही उसका बाधक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2433,11 +2630,6 @@ Nor can it be shown that (in the case of Brahman) there is no possibility of ult
 
 तद् वाक्यं तत्प्रामाण्यमपि भ्रान्ति-सिद्धम् इति शङ्कते तत्त्विति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा परवर्ती किसी ज्ञान के द्वारा बाधित न होने से शास्त्र प्रतिपादित ब्रह्म सत्य है; यह कथन भी प्रमाण सिद्ध नहीं है, क्योंकि "शून्य ही एक मात्र सत्य है" यह वाक्य ही उसका बाधक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2448,9 +2640,22 @@ Nor can it be shown that (in the case of Brahman) there is no possibility of ult
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if you say that this latter judgment rests on error, we point out that according to yourself the knowledge of Brahman is also based on error.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said that that (statement) is based upon illusion, it is replied that it has been already declared by you that this (scriptural knowledge) also is based upon illusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि यह वाक्य भ्रांति मूलक है, तो शास्त्र को भो तो भ्रांतिमूलक तुम्हीं ने कहा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2537,16 +2742,6 @@ And if you say that this latter judgment rests on error, we point out that accor
 
 तत् दूषयति तदयुक्तम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said that that (statement) is based upon illusion, it is replied that it has been already declared by you that this (scriptural knowledge) also is based upon illusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि यह वाक्य भ्रांति मूलक है, तो शास्त्र को भो तो भ्रांतिमूलक तुम्हीं ने कहा है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2557,17 +2752,14 @@ If it be said that that (statement) is based upon illusion, it is replied that i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And of our judgment (viz. 'the Reality is a Void') it may truly be said that all further negation is impossible.--But there is no need to continue this demolition of an altogether baseless theory.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पाश्चत्त्यबाधादर्शनं तु तस्यैवेत्यलमप्रतिष्ठितकुतर्कपरिहसनेन॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed the absence of any such stultification is to be found only in relation to that (statement that nothingness is alone the reality)! We have now done with the ridiculing of such ill-founded and fallacious reasoning.
 </details>
@@ -2575,5 +2767,11 @@ Indeed the absence of any such stultification is to be found only in relation to
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त शून्यवादी वाक्य का परवतीं कोई बाधक प्रमाण नहीं है। अस्तु अब अधिक, अव्यवस्थित कुतर्क रूपी परिहास से क्या होगा ? सही मार्ग पर आना चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पाश्चत्त्यबाधादर्शनं तु तस्यैवेत्यलमप्रतिष्ठितकुतर्कपरिहसनेन॥
 </details>
 </details>

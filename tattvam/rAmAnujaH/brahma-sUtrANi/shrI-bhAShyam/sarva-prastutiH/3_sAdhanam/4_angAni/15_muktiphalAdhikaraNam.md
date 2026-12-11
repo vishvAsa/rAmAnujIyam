@@ -17,9 +17,21 @@ title = "१५ मुक्तिफलाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 51\. In the same way there is non-determination with regard to what has Release for its result; that condition being ascertained, that condition being ascertained.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA XV — MUKTIPHALĀDHIKARAṆA**
+
+**Sūtra 51. Evaṁ muktiphalāniyamastadavasthāvadhṛitestadavasthāvadhṛiteḥ (469)**
+
+In this manner, there is no definite determination as to the fruit of salvation, because it (i.e., the upāsanā) bears that condition (of giving fruit in the absence of obstruction), bears that condition.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -46,15 +58,6 @@ title = "१५ मुक्तिफलाधिकरणम्"
 मुक्ति-फल-शब्दो बहुव्रीहिः।  
 उद्गीथाद्य्-उपासन-रहित-यज्ञादि-निष्पाद्य-पर-विद्या-निष्पत्ति-विषयो ऽयं विचारः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA XV — MUKTIPHALĀDHIKARAṆA**
-
-**Sūtra 51. Evaṁ muktiphalāniyamastadavasthāvadhṛitestadavasthāvadhṛiteḥ (469)**
-
-In this manner, there is no definite determination as to the fruit of salvation, because it (i.e., the upāsanā) bears that condition (of giving fruit in the absence of obstruction), bears that condition.
-</details>
 </details>
 
 ## सूत्रविवृतिः, अधिकाशङ्का-परिहारौ च
@@ -68,9 +71,22 @@ In this manner, there is no definite determination as to the fruit of salvation,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So likewise in the case of the origination, through works of very great merit, of such knowledge as has for its result final Release, the time is not definitely fixed; for here also there is ascertained the same condition, viz. the termination of the obstruction presented by other works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to the origination, through surpassingly high karmas which are the means of producing it, of that upāsanā also whose fruit is salvation, the absence of definite determination (in regard to time) is of the very same character, because that upāsanā also bears the condition of the absence of obstruction and the ending of the obstruction as before. Because here also the cause is similar; this is the meaning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या के साधन रूपी सर्वोत्कृष्ट कर्मों से मुक्तिफल वाली उपासना की उत्पत्ति हो जाने पर भी उक्त प्रकार की ही अनियमित फल व्यवस्था है, इस स्थिति में भी प्रतिबन्धाभाव और प्रतिबन्ध की समाप्ति होने पर ही विद्योत्पत्ति हो सकती है; यहाँ भी कारण की समानता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,16 +105,6 @@ So likewise in the case of the origination, through works of very great merit, o
 
 **तस्य हेतोः** — पूर्वत्रोक्त-हेतोः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to the origination, through surpassingly high karmas which are the means of producing it, of that upāsanā also whose fruit is salvation, the absence of definite determination (in regard to time) is of the very same character, because that upāsanā also bears the condition of the absence of obstruction and the ending of the obstruction as before. Because here also the cause is similar; this is the meaning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या के साधन रूपी सर्वोत्कृष्ट कर्मों से मुक्तिफल वाली उपासना की उत्पत्ति हो जाने पर भी उक्त प्रकार की ही अनियमित फल व्यवस्था है, इस स्थिति में भी प्रतिबन्धाभाव और प्रतिबन्ध की समाप्ति होने पर ही विद्योत्पत्ति हो सकती है; यहाँ भी कारण की समानता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,9 +114,22 @@ In regard to the origination, through surpassingly high karmas which are the mea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A further doubt might in this case be raised on the ground that such works as give rise to knowledge leading to final Release are stronger than all other works, and therefore not liable to obstruction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The extra doubt is that, of all karmas, that karma which is the means of producing the vidyā whose fruit is salvation is very powerful, and that, therefore, there is no obstruction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विशेष शंका यह होती है कि मुक्ति फल की साधक विद्या जिस कर्म से प्रकट होती है, वह कर्म अन्यान्य कर्मों से तो निश्चित ही प्रबलतम होता है, इसलिए अन्य कर्म उसके प्रतिबंधक कैसे हो सकते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -164,16 +183,6 @@ A further doubt might in this case be raised on the ground that such works as gi
 यज्ञादीनां विद्याङ्गत्वाद् अपेक्षितम् इति चेत् — तत् पूर्व-सूत्रेण कृतम् इत्य् अनपेक्षितत्वम्;  
 अत उपासन-भेद-विषयतयैव अधिकरण-द्वय-वर्णनं युक्तम् इति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The extra doubt is that, of all karmas, that karma which is the means of producing the vidyā whose fruit is salvation is very powerful, and that, therefore, there is no obstruction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विशेष शंका यह होती है कि मुक्ति फल की साधक विद्या जिस कर्म से प्रकट होती है, वह कर्म अन्यान्य कर्मों से तो निश्चित ही प्रबलतम होता है, इसलिए अन्य कर्म उसके प्रतिबंधक कैसे हो सकते हैं?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,18 +192,14 @@ The extra doubt is that, of all karmas, that karma which is the means of produci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this doubt is disposed of by the reflection that even in the case of a man knowing Brahman there may exist previous evil deeds of overpowering strength.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रापि ब्रह्मविदपचाराणां पूर्वकृतानां प्रबलानां सम्भवात्प्रतिबन्धसम्भवः
-इति परिहारः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In that case, also, offences formerly committed against the knowers of the Brahman can possibly exist, and there is chance of obstruction; thus is the doubt solved.
 </details>
@@ -205,6 +210,13 @@ In that case, also, offences formerly committed against the knowers of the Brahm
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्रापि ब्रह्मविदपचाराणां पूर्वकृतानां प्रबलानां सम्भवात्प्रतिबन्धसम्भवः
+इति परिहारः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्विरुक्तिर् अध्याय-परिसमाप्तिं द्योतयति ॥
@@ -212,17 +224,14 @@ In that case, also, offences formerly committed against the knowers of the Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The repetition of the last words of the Sūtra indicates the completion of the adhyāya.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-द्विरुक्तिरध्यायपरिसमाप्तिं द्योतयति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The use of a phrase twice (in the Sūtra) shows the close of the chapter. (Note 1220)
 
@@ -235,6 +244,12 @@ The use of a phrase twice (in the Sūtra) shows the close of the chapter. (Note 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+द्विरुक्तिरध्यायपरिसमाप्तिं द्योतयति ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरक-मीमांसा-भाष्ये मुक्ति-फलाधिकरणम्॥१५॥**
@@ -242,9 +257,12 @@ The use of a phrase twice (in the Sūtra) shows the close of the chapter. (Note 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'what has Release for its result.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -275,6 +293,14 @@ Here terminates the adhikaraṇa of 'what has Release for its result.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तृतीय अध्याय चतुर्थ पाद समाप्त।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **इति श्रीभगवद्रामानुजविरचिते शारीरकमीमांसाभाष्ये तृतीयस्याध्यायस्य चतुर्थःपादः॥४॥**
@@ -285,11 +311,6 @@ Here terminates the adhikaraṇa of 'what has Release for its result.'
 इति श्री-भगवद्-रामानुज-विरचिते शारीरक-मीमांसा-भाष्ये तृतीयस्याध्यायस्य चतुर्थः पादः ॥
 
 इति श्री-हारीत-कुल-तिलक-वाग्विजयि-सूनुना श्री-रङ्गराज-दिव्याज्ञालब्ध-वेद-व्यासापर-नामधेयेन श्रीमद्-वरदाचार्य-पाद-सेवा-समधिगत-श्री-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन श्री-सुदर्शन-सूरिणा विरचितायां श्रुत-प्रदीपिकायां तृतीयस्याध्यायस्य चतुर्थः पादः ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तृतीय अध्याय चतुर्थ पाद समाप्त।
 </details>
 </details>
 

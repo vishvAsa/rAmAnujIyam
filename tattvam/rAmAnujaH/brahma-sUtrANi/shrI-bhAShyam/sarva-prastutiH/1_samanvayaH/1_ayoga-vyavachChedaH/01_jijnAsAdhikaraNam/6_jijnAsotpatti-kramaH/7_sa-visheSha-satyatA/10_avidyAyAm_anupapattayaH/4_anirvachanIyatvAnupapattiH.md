@@ -9,9 +9,22 @@ title = "४ अनिर्वचनीयत्वानुपपत्ति�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What, to come to the next point, do you understand by the inexplicability (anirvacaniyatā) of Nescience? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, what is the meaning of the (alleged) impossibility of definition (in relation to avidya)?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनिर्वचनीयता से तुम्हारा क्या तात्पर्य है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -22,16 +35,6 @@ What, to come to the next point, do you understand by the inexplicability (anirv
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथानिर्वचनीयत्वानुपपत्तिम् आह अनिर्वचनीयत्वञ् चेति । अनिर्वचनीयता - विद्वत्सन्निधौ दुरुपपादत्वम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, what is the meaning of the (alleged) impossibility of definition (in relation to avidya)?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनिर्वचनीयता से तुम्हारा क्या तात्पर्य है?
 </details>
 </details>
 
@@ -44,6 +47,8 @@ Again, what is the meaning of the (alleged) impossibility of definition (in rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Its difference in nature from that which is, as well as that which _is not_!  
@@ -51,13 +56,7 @@ A thing of such kind would be inexplicable indeed;
 for none of the means of knowledge apply to it. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-सद्-असद्-विलक्षणत्वम् इति चेत्,  
-तथा-विधस्य वस्तुनः प्रमाण-शून्यत्वेन अनिर्वचनीयतैव स्यात्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may be said that this consists in its (i.e. avidya's) having the characteristics neither of an entity nor of a non-entity; if so, such a thing is sure to be incapable of definition, because there is no means of knowing a thing of that kind.
 </details>
@@ -65,6 +64,13 @@ It may be said that this consists in its (i.e. avidya's) having the characterist
 <details><summary>ललित-कृष्णः</summary>
 
 सदसद् विलक्षणता को मानते हो तो, ऐसी वस्तु का कोई प्रमाण नहीं मिलता इसलिए वह अनिर्वचनीय तो है ही।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सद्-असद्-विलक्षणत्वम् इति चेत्,  
+तथा-विधस्य वस्तुनः प्रमाण-शून्यत्वेन अनिर्वचनीयतैव स्यात्। 
 </details>
 </details>
 
@@ -77,9 +83,17 @@ It may be said that this consists in its (i.e. avidya's) having the characterist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That is to say – the whole world of objects must be ordered according to our states of consciousness, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:-The whole of the totality of things has to be established as existent (only)by means of (mental) cognitions, and all cognition relates to entities or non-entities.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -92,11 +106,6 @@ That is to say – the whole world of objects must be ordered according to our s
 कथं प्रमाणशून्यत्वम् इत्य् अत्राह - एतद् उक्तम् इति ।  
 प्रतीत्य्-अनुगुणं हि नीलपीतादि व्यवस्थाप्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:-The whole of the totality of things has to be established as existent (only)by means of (mental) cognitions, and all cognition relates to entities or non-entities.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,9 +115,12 @@ What is said is this:-The whole of the totality of things has to be established 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and every state of consciousness presents itself in the form, either of something existing or of something non-existing. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -133,9 +145,22 @@ and every state of consciousness presents itself in the form, either of somethin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, therefore, we should assume that of states of consciousness which are limited to this double form, the object can be something which is neither existing nor non-existing, then anything whatever might be the object of any state of consciousness whatever.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if it be held that the object of a cognition, which has (thus) to relate to entities or non-entities, has neither the characteristics of an entity nor those of a non-entity, then all things might become the objects of all cognitions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि सारी वस्तुएं प्रतीति के आधार पर निर्धारित होती हैं, सारी वस्तुएं सद्या असद् रूप में ही होती हैं। सद् असद् आकार वाली यदि सद् असद् विलक्षण वस्तु को ही प्रमाणित करने लगेगी तो कोई भी वस्तु प्रतीति का विषय ही न रह जायगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -234,15 +259,5 @@ If, therefore, we should assume that of states of consciousness which are limite
 दोषस्य अन्यत्र ख्यातिहेतुत्वं न दृष्टम् इति चेत्- दोषस्य अनिर्वचनीया(यतया)वभासहेतुत्वं च न क्वचिद् विमति-पदाद् अन्यत्र दृष्टम् इति तुल्यम् । मिथो विरुद्ध-प्रतिपन्नाकार-द्वय-वैलक्षण्यम् एकस्याविरुद्धम् इत्य् एतत् तवाधिकम् । अख्याति-पक्षे सत्त्वे सति भेदाग्रहणे ख्याति-बाधोपपत्तिः । सत एवागृहीत-भेदतया ख्यातिः । भेद-ग्रहश् च बाधः । बाध्यत्वं च प्रवृत्तेः । यथार्थ-ख्याति-पक्षे तु शुक्ति-रजत-स्वप्नार्थादौ सत्त्वात् प्राचुर्याभावात् स्थिरत्वाद्य्-एकानुभाव्यत्वाग्रहाच् च ख्याति-बाधोपपत्तिः । पुरोवर्तिनि सत एव रजतस्य ख्यातिः । शुक्ति-प्राचुर्य-ग्रहो बाधः । तेन प्रवृत्तिर् बाध्या । तद्-बाधश् च प्रवृत्त्य्-अनुपपत्तिः । अलात-चक्रादौ तु अख्याति-पक्ष इव तद्-उपपत्तिः । अतो ऽन्यथैवोपपत्तिः सिद्धेत्य् अनिर्वचनीयत्व-कल्पनम् अयुक्तम् ।
 
 एवम् आश्रय-तिरोधान-स्वरूपानिर्वचनीयत्वानुपपत्तयः उक्ताः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if it be held that the object of a cognition, which has (thus) to relate to entities or non-entities, has neither the characteristics of an entity nor those of a non-entity, then all things might become the objects of all cognitions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि सारी वस्तुएं प्रतीति के आधार पर निर्धारित होती हैं, सारी वस्तुएं सद्या असद् रूप में ही होती हैं। सद् असद् आकार वाली यदि सद् असद् विलक्षण वस्तु को ही प्रमाणित करने लगेगी तो कोई भी वस्तु प्रतीति का विषय ही न रह जायगी।
 </details>
 </details>
