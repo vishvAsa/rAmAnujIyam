@@ -27,9 +27,21 @@ title = "२० अक्षराधिकरम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9\. The Imperishable (is Brahman), on account of its supporting that which is the end of ether.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Akṣaramambarāntadhṛiteḥ (74)**
+
+Akṣara (means here the Supreme Brahman) because it is (declared in the context (Note 512) to be) the support of what is beyond the ambara (or ākāśa, i.e., the prakṛiti).
+
+> **Note 512:** The context here is Bṛih. Up. III. 8, where Gārgī Vāchaknavī challenges Yājñavalkya with questions about the support of the heaven, the earth and all things in the past, the present and the future.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -40,15 +52,6 @@ title = "२० अक्षराधिकरम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अक्षरम् अम्बरान्त-धृतेः ॥ 1-3-9 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Akṣaramambarāntadhṛiteḥ (74)**
-
-Akṣara (means here the Supreme Brahman) because it is (declared in the context (Note 512) to be) the support of what is beyond the ambara (or ākāśa, i.e., the prakṛiti).
-
-> **Note 512:** The context here is Bṛih. Up. III. 8, where Gārgī Vāchaknavī challenges Yājñavalkya with questions about the support of the heaven, the earth and all things in the past, the present and the future.
 </details>
 </details>
 
@@ -65,9 +68,22 @@ Akṣara (means here the Supreme Brahman) because it is (declared in the context
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vājasaneyins, in the chapter recording the questions asked by Gārgī, read as follows: 'He said, O Gārgī, the Brāhmaṇas call that the Imperishable. It is neither coarse nor fine, neither short nor long, it is not red, not fluid, it is without a shadow,' &c. (Br̥. Up. III, 8, 8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the context dealing with the questions put by Gārgī, the Vājasaneyins declare to the following effect in their scriptures: "And he spoke in reply thus: This, verily, O Gārgī, is that Akṣara which Brāhmaṇas say is neither gross nor atomic, neither short nor long, nor red, nor viscid, nor lustrous," and so on. (Bṛih. Up. III. 8. 8.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाजसनेय के गार्गी के प्रश्न के प्रसंग में "उन्होंने कहा — हे गार्गि! ब्राह्मण इस अक्षर को न स्थूल न अणु, न ह्रस्व न दीर्घ, अलोहित, अस्नेह और छाया रहित बतलाते हैं।" इत्यादि जो कहा गया
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -99,16 +115,6 @@ The Vājasaneyins, in the chapter recording the questions asked by Gārgī, read
 निषेधस्य प्रसक्त-विषयताया एव स्वतः प्राप्तत्वात्,  
 गत्य्-अन्तराभावे ह्य् अप्रसक्त-विषयत्वाश्रयणम्, नान्यदा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the context dealing with the questions put by Gārgī, the Vājasaneyins declare to the following effect in their scriptures: "And he spoke in reply thus: This, verily, O Gārgī, is that Akṣara which Brāhmaṇas say is neither gross nor atomic, neither short nor long, nor red, nor viscid, nor lustrous," and so on. (Bṛih. Up. III. 8. 8.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाजसनेय के गार्गी के प्रश्न के प्रसंग में "उन्होंने कहा — हे गार्गि! ब्राह्मण इस अक्षर को न स्थूल न अणु, न ह्रस्व न दीर्घ, अलोहित, अस्नेह और छाया रहित बतलाते हैं।" इत्यादि जो कहा गया
-</details>
 </details>
 
 ## संशयप्रकारः
@@ -120,9 +126,24 @@ In the context dealing with the questions put by Gārgī, the Vājasaneyins decl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt here arises whether that Imperishable be the Pradhāna, or the individual soul, or the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether this Akṣara is the pradhāna (i.e., material Nature) or the individual self, or whether it is the Supreme Self (Himself). (Note 513)
+
+> **Note 513:** According to Śaṅkara, the question at issue here is whether the Akṣara is the Supreme Lord or the varṇa (i.e., the oṁkāra). In Rāmānuja's view it is difficult to maintain a pūrvapakṣa in view of Bṛih. Up. III. 8. 8, which he quotes at the beginning of this adhikaraṇa. He therefore proceeds to deal with some other views about the Akṣara to the effect that it is the pradhāna or the jīva. These pūrvapakṣas take the ākāśa in III. 8. 4, wherein the heaven, the earth etc. are described as being woven like warp and woof, to be the ether of space. The akṣara, which is later said in III. 8. 8 to have ākāśa woven into it, is pradhāna or primordial matter. Alternatively, ākāśa may mean primordial matter, which may be regarded as being supported by itself or by the individual self. Both these latter can be called akṣara.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस पर संशय होता है कि — उक्त गुणों वाला अक्षर कौन है? प्रधान, जीव, या परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -155,18 +176,6 @@ A doubt here arises whether that Imperishable be the Pradhāna, or the individua
 तदा परस्मिन्न् इत्य् उपलक्षणं जीवे ऽपीति द्रष्टव्यम्,  
 "कूटस्थो ऽक्षर उच्यते" इत्यादि-दर्शनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether this Akṣara is the pradhāna (i.e., material Nature) or the individual self, or whether it is the Supreme Self (Himself). (Note 513)
-
-> **Note 513:** According to Śaṅkara, the question at issue here is whether the Akṣara is the Supreme Lord or the varṇa (i.e., the oṁkāra). In Rāmānuja's view it is difficult to maintain a pūrvapakṣa in view of Bṛih. Up. III. 8. 8, which he quotes at the beginning of this adhikaraṇa. He therefore proceeds to deal with some other views about the Akṣara to the effect that it is the pradhāna or the jīva. These pūrvapakṣas take the ākāśa in III. 8. 4, wherein the heaven, the earth etc. are described as being woven like warp and woof, to be the ether of space. The akṣara, which is later said in III. 8. 8 to have ākāśa woven into it, is pradhāna or primordial matter. Alternatively, ākāśa may mean primordial matter, which may be regarded as being supported by itself or by the individual self. Both these latter can be called akṣara.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस पर संशय होता है कि — उक्त गुणों वाला अक्षर कौन है? प्रधान, जीव, या परमात्मा?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,17 +198,14 @@ Here the doubt arises whether this Akṣara is the pradhāna (i.e., material Nat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pradhāna, it may be maintained in the first place.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रधानमिति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is perhaps thought right to hold that it is the pradhāna.
 </details>
@@ -207,6 +213,12 @@ It is perhaps thought right to hold that it is the pradhāna.
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि प्रधान है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रधानमिति।
 </details>
 </details>
 
@@ -220,17 +232,14 @@ It is perhaps thought right to hold that it is the pradhāna.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For we see that in passages such as 'higher than that which is higher than the Imperishable' the term 'Imperishable' actually denotes the Pradhāna; and moreover the qualities enumerated, viz. not being either coarse or fine, &c., are characteristic of the Pradhāna.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुत**😕** अक्षरात्परतः परः (मु.२.१.२) इत्यादिष्वक्षरशब्दस्य प्रधाने प्रयोगदर्शनादस्थूलत्वादीनां च तत्र समन्वयात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Because, in the passage, "It is higher than what is beyond the akṣara", (Muṇḍ. Up. II. 1. 2), and in other such passages, the word, akṣara, is seen used so as to denote the pradhāna, and because also the attributes of not being gross, etc. may all be appropriately predicated in relation to that pradhāna.
 </details>
@@ -238,6 +247,12 @@ Why? Because, in the passage, "It is higher than what is beyond the akṣara", (
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि — "अक्षरात् परतः परः" इत्यादि स्थलों में अक्षर शब्द का प्रधान के अर्थ में प्रयोग देखा जाता है तथा स्थूल सूक्ष्म आदि विषम गुणों का समन्वय भी उसी में हो सकता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुत**😕** अक्षरात्परतः परः (मु.२.१.२) इत्यादिष्वक्षरशब्दस्य प्रधाने प्रयोगदर्शनादस्थूलत्वादीनां च तत्र समन्वयात्।
 </details>
 </details>
 
@@ -262,11 +277,30 @@ Why? Because, in the passage, "It is higher than what is beyond the akṣara", (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, in texts such as 'That knowledge by which the Imperishable is apprehended' (Mu. Up. I, 1, 5), the word 'Imperishable' is seen to denote the highest Brahman!--In cases, we reply, where the meaning of a word may be determined on the basis either of some other means of proof or of Scripture, the former meaning presents itself to the mind first, and hence there is no reason why such meaning should not be accepted.
 
 Moreover Yājñavalkya had said previously that the ether is the cause and abode of all things past, present and future, and when Gārgī thereupon asks him in what that ether 'is woven,' i.e. what is the causal substance and abode of ether, he replies 'the Imperishable.' Now this also proves that by the 'Imperishable' we have to understand the Pradhāna which from other sources is known to be the causal substance, and hence the abode, of all effected things whatsoever.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be contended (Note 514) that in the passage—"(That is the higher knowledge) by which that Akṣara is known" (Muṇḍ. Up. I. 1. 5)—and in others like it, the word, Akṣara, is seen to denote the Supreme Self also. But that is not the case here; because, between two things, one of which (viz., the pradhāna) is arrived at by another means of knowledge (than the scripture), and the other (viz., the Brahman) arrived at by the scripture (itself), that which is arrived at by that other (non-scriptural) means of knowledge is first apprehended; and there is therefore nothing wrong in (our) accepting what is so apprehended (to be the thing denoted by the word akṣara).
+
+Moreover, (in the context here) in the passage, which begins with—"That which is above the heavens, O Gārgī, and that which is below the earth" (Bṛih. Up. III. 8. 6)—it is first of all declared that, in regard to all the things existing in the three (viz., the present, past and future) times, the ākāśa, which forms their cause, is their support; then in the passage—"In what, indeed, O Gārgī, is the ākāśa woven, like warp and woof"? (Bṛih. Up. III. 8. 7)—the question is asked as to what it is which, while forming the cause of (that) ākāśa, constitutes its support. And the Akṣara which is then declared in the answer (thereto) as being the cause of all modified existences and as forming their support, and which is also arrived at by a means of knowledge other (than the scripture)—that is made out to be the pradhāna. Therefore (this) akṣara denotes the pradhāna.
+
+> **Note 514:** Here an objector comes forward to the objector. He may be the Vedāntin or someone else who does not necessarily accept fully the Vedāntin's position here. The point here is that the word akṣara is known to signify other things besides pradhāna. It may stand for the Supreme Self and also the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यया तदक्षरमधिगम्यते" इत्यादि में, परमात्मा के लिए भी अक्षर शब्द का प्रयोग देखा जाता है, यह भी नहीं कह सकते, क्योंकि — प्रमाणान्तर प्रसिद्ध और श्रुति प्रसिद्ध में प्रमाणान्तर प्रसिद्ध की प्रथम प्रतीति होती है; प्रथम प्रतीत अर्थ के ग्रहण में किसी प्रकार के विरोध की संभावना नहीं रहती।
+
+तथा "गार्गि! जो द्युलोक से ऊपर और पृथ्वी से भी नीचे है" इत्यादि से लेकर कालत्रयवर्ती समस्त पदार्थों के आश्रयरूप कारण आकाश के प्रतिपादन के बाद "आकाश किसमें ओत प्रोत है?" ऐसे आकाश के भी आधारभूत कारण के विषय में प्रश्न किये जाने पर समस्त वैकारिक पदार्थों का आधारभूत कारण, अक्षर ही बतलाया गया है। उद्देश्य प्रमाणान्तर प्रसिद्ध प्रधान ही प्रतीत होता है, इसलिए अक्षर प्रधान ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -302,22 +336,6 @@ Moreover Yājñavalkya had said previously that the ether is the cause and abode
 प्रमाणान्तर-प्रसिद्ध्या प्रथम-प्रतीतस्य परिग्रहे विरोधाभावाद्  
 आकाश-कारण-प्रश्नस्योत्तरत्वेनोच्यमानत्वाच् च प्रधान-परत्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be contended (Note 514) that in the passage—"(That is the higher knowledge) by which that Akṣara is known" (Muṇḍ. Up. I. 1. 5)—and in others like it, the word, Akṣara, is seen to denote the Supreme Self also. But that is not the case here; because, between two things, one of which (viz., the pradhāna) is arrived at by another means of knowledge (than the scripture), and the other (viz., the Brahman) arrived at by the scripture (itself), that which is arrived at by that other (non-scriptural) means of knowledge is first apprehended; and there is therefore nothing wrong in (our) accepting what is so apprehended (to be the thing denoted by the word akṣara).
-
-Moreover, (in the context here) in the passage, which begins with—"That which is above the heavens, O Gārgī, and that which is below the earth" (Bṛih. Up. III. 8. 6)—it is first of all declared that, in regard to all the things existing in the three (viz., the present, past and future) times, the ākāśa, which forms their cause, is their support; then in the passage—"In what, indeed, O Gārgī, is the ākāśa woven, like warp and woof"? (Bṛih. Up. III. 8. 7)—the question is asked as to what it is which, while forming the cause of (that) ākāśa, constitutes its support. And the Akṣara which is then declared in the answer (thereto) as being the cause of all modified existences and as forming their support, and which is also arrived at by a means of knowledge other (than the scripture)—that is made out to be the pradhāna. Therefore (this) akṣara denotes the pradhāna.
-
-> **Note 514:** Here an objector comes forward to the objector. He may be the Vedāntin or someone else who does not necessarily accept fully the Vedāntin's position here. The point here is that the word akṣara is known to signify other things besides pradhāna. It may stand for the Supreme Self and also the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यया तदक्षरमधिगम्यते" इत्यादि में, परमात्मा के लिए भी अक्षर शब्द का प्रयोग देखा जाता है, यह भी नहीं कह सकते, क्योंकि — प्रमाणान्तर प्रसिद्ध और श्रुति प्रसिद्ध में प्रमाणान्तर प्रसिद्ध की प्रथम प्रतीति होती है; प्रथम प्रतीत अर्थ के ग्रहण में किसी प्रकार के विरोध की संभावना नहीं रहती।
-
-तथा "गार्गि! जो द्युलोक से ऊपर और पृथ्वी से भी नीचे है" इत्यादि से लेकर कालत्रयवर्ती समस्त पदार्थों के आश्रयरूप कारण आकाश के प्रतिपादन के बाद "आकाश किसमें ओत प्रोत है?" ऐसे आकाश के भी आधारभूत कारण के विषय में प्रश्न किये जाने पर समस्त वैकारिक पदार्थों का आधारभूत कारण, अक्षर ही बतलाया गया है। उद्देश्य प्रमाणान्तर प्रसिद्ध प्रधान ही प्रतीत होता है, इसलिए अक्षर प्रधान ही है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -329,9 +347,22 @@ Moreover, (in the context here) in the passage, which begins with—"That which 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view is set aside by the Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so inferred, it is stated in reply thus:—"Akṣara (means here the Supreme Brahman); because it is (declared in the context to be) the support of what is beyond the ambara (or ākāśa, i.e., the prakṛiti)." (Ved. Sūt. I. 3. 9). Akṣara means the Supreme Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सूत्रकार "अक्षरमम्बरान्तधृतेः" सूत्र सिद्धान्तरूप से प्रस्तुत करते हैं। अर्थात् अक्षर परब्रह्म है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -345,16 +376,6 @@ This primā facie view is set aside by the Sūtra.
 अम्बरान्त-शब्दं केचिद् बहुव्रीहितया व्याचक्षते –  
 अम्बरम् – आकाशः, अन्तः – अवसानम् एषां तेषां पृथिव्यादीनां धृतेर् इति हेत्वर्थ इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so inferred, it is stated in reply thus:—"Akṣara (means here the Supreme Brahman); because it is (declared in the context to be) the support of what is beyond the ambara (or ākāśa, i.e., the prakṛiti)." (Ved. Sūt. I. 3. 9). Akṣara means the Supreme Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सूत्रकार "अक्षरमम्बरान्तधृतेः" सूत्र सिद्धान्तरूप से प्रस्तुत करते हैं। अर्थात् अक्षर परब्रह्म है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -364,19 +385,22 @@ If it be so inferred, it is stated in reply thus:—"Akṣara (means here the Su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'Imperishable' is the highest Brahman, because the text declares it to support that which is the end, i. e. that which lies beyond ether, viz. unevolved matter (avyākr̥tam).
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because it is (declared in the context to be) the support of what is beyond the ambara."
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुत**😕** अम्बरान्तधृतेः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because it is (declared in the context to be) the support of what is beyond the ambara."
 </details>
 </details>
 
@@ -386,6 +410,19 @@ Why? "Because it is (declared in the context to be) the support of what is beyon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, ambara, means ākāśa, and what is beyond it is what constitutes its other shore (or source); it is the undifferentiated prakṛiti which is beyond the ākāśa,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि — अम्बर अर्थात् आकाश के अन्त में स्थित अव्याकृत रूप को,
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -400,16 +437,6 @@ Why? "Because it is (declared in the context to be) the support of what is beyon
 नियत-पूर्व-भाविनः कारणत्वात् कार्यं प्रति कारण-तत्त्वानाम् आवरणतया बहिर् विद्यमानत्वाच् च;  
 अतो ऽम्बरान्त-शब्दो ऽव्याकृत-वाचीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, ambara, means ākāśa, and what is beyond it is what constitutes its other shore (or source); it is the undifferentiated prakṛiti which is beyond the ākāśa,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि — अम्बर अर्थात् आकाश के अन्त में स्थित अव्याकृत रूप को,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -419,12 +446,9 @@ The word, ambara, means ākāśa, and what is beyond it is what constitutes its 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तस्य धृतेः तदाधारतयास्याक्षरस्योपदेशादिति यावत्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 because that is the (thing) supported; it is as much as to teach that this Akṣara is the basis of that (undifferentiated pradhāna which is the source of the ākāśa).
 </details>
@@ -432,6 +456,12 @@ because that is the (thing) supported; it is as much as to teach that this Akṣ
 <details><summary>ललित-कृष्णः</summary>
 
 अक्षर के आश्रित बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य धृतेः तदाधारतयास्याक्षरस्योपदेशादिति यावत्।
 </details>
 </details>
 
@@ -449,9 +479,24 @@ because that is the (thing) supported; it is as much as to teach that this Akṣ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The ether referred to in Gārgī's question is not ether in the ordinary sense, but what lies beyond ether, viz. unevolved matter, and hence the 'Imperishable' which is said to be the support of that 'unevolved' cannot itself be the 'unevolved,' i.e. cannot be the Pradhāna.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is this, that in this passage, namely,—"In what, indeed, is this ākāśa woven like warp and woof"—what is denoted by ākāśa is not the air-filled ākāśa (or the sky); on the other hand, it means the undifferentiated prakṛiti, which lies beyond it (and forms its source); therefore that Akṣara, which is mentioned here as being the support of even the undifferentiated prakṛiti, cannot rightly be the undifferentiated prakṛiti itself. (Note 515)
+
+> **Note 515:** This is precisely the view of the pūrvapakṣin—that the primordial matter called the akṣara is its own support.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आकाश किसमें ओत प्रोत है?" इत्यादि में, जिस आकाश का उल्लेख किया गया है, वह वायुपूरित आकाश नहीं है, अपितु उससे भी पार जो अव्याकृत आकाश है, उसी का उल्लेख है। उसी अव्याकृत आकाश के आधार के रूप में अक्षर बतलाया गया है। ऐसे अव्याकृत आकाश का आधार अव्याकृत प्रधान हो, ऐसा संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -468,18 +513,6 @@ The ether referred to in Gārgī's question is not ether in the ordinary sense, 
 अर्थ-विरोधान् न वायुमद्-अम्बर-ग्रहणम् इत्य् अर्थः ।  
 न हि स्वयं विकारान्तर्भूतः कृत्स्न-विकार-जातस्याधारो भवितुम् अर्हति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is this, that in this passage, namely,—"In what, indeed, is this ākāśa woven like warp and woof"—what is denoted by ākāśa is not the air-filled ākāśa (or the sky); on the other hand, it means the undifferentiated prakṛiti, which lies beyond it (and forms its source); therefore that Akṣara, which is mentioned here as being the support of even the undifferentiated prakṛiti, cannot rightly be the undifferentiated prakṛiti itself. (Note 515)
-
-> **Note 515:** This is precisely the view of the pūrvapakṣin—that the primordial matter called the akṣara is its own support.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आकाश किसमें ओत प्रोत है?" इत्यादि में, जिस आकाश का उल्लेख किया गया है, वह वायुपूरित आकाश नहीं है, अपितु उससे भी पार जो अव्याकृत आकाश है, उसी का उल्लेख है। उसी अव्याकृत आकाश के आधार के रूप में अक्षर बतलाया गया है। ऐसे अव्याकृत आकाश का आधार अव्याकृत प्रधान हो, ऐसा संभव नहीं है।
-</details>
 </details>
 
 ## आशङ्कापूर्वकम् उक्तार्थे गमकप्रदर्शनम्
@@ -491,17 +524,14 @@ The meaning is this, that in this passage, namely,—"In what, indeed, is this �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how do you know that the ether of the text is not ether in the ordinary sense?
 </details>
 
-<details><summary>मूलम्</summary>
-
-नन्वाकाशशब्दनिर्दिष्टो न वायुमानिति कथमवगम्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may, however, be asked how it is made out that what is denoted by the word ākāśa is not the air-filled (sky).
 </details>
@@ -509,6 +539,12 @@ It may, however, be asked how it is made out that what is denoted by the word ā
 <details><summary>ललित-कृष्णः</summary>
 
 यदि कहो कि उक्त प्रकरण में आकाश शब्द से अभिहित, वायुपूरित भूताकाश नहीं है, यह कैसे जाना?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नन्वाकाशशब्दनिर्दिष्टो न वायुमानिति कथमवगम्यते;
 </details>
 </details>
 
@@ -530,9 +566,24 @@ It may, however, be asked how it is made out that what is denoted by the word ā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From the description, we reply, given of it in the text, 'That above the heavens,' &c. There it is said that all created things past, present and future rest on ether as their basis; ether cannot therefore be taken as that elementary substance which itself is comprised in the sphere of things created. We therefore must understand by 'ether' matter in its subtle state, i.e. the Pradhāna; and the Imperishable which thereupon is declared to be the support of that Pradhāna, hence cannot itself be the Pradhāna.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is answered thus. In the following statement, namely,—"That which is above the heavens, O Gārgī, and that which is below the earth, and that which is between heaven and earth, and all these things which they call past, present, and future" (Bṛih. Up. III. 8. 3, 4, 6, 7)—that ākāśa, which is pointed out to be the basis of all modifications existing in the three (viz., past, present and future) times cannot rightly be the air-filled ākāśa (or the sky); (Note 516) because that also has to be included among the modifications (referred to here). Therefore, it is made out that what is here denoted by the word, ākāśa, is the subtle element (the pradhāna in its causal condition). Then in the question—"In what, indeed, is the ākāśa woven like warp and woof?"—it is asked what it is that forms the basis of even such a subtle element. Consequently, the Akṣara, which is pointed out to be the support of that (subtle element), cannot appropriately be the pradhāna.
+
+> **Note 516:** The air-filled sky is moreover destroyed in the pralaya and cannot therefore be between all things, present, past and future, as stated in the context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो सुनो — "गार्गि! जो द्युलोक से ऊपर तथा पृथ्वी से नीचे है तथा द्युलोक और पृथ्वी जिसके अभ्यन्तर में हैं, जिसे भूत, वर्तमान और भविष्य कहा जाता है, वह आकाश ही ओत प्रोत है" इत्यादि में कहा गया, त्रैकालिक वैकारिक पदार्थों का आधार आकाश, वायुमान् आकाश नहीं हो सकता, क्योंकि वायुमान् आकाश तो विकृत है। इसलिए यहाँ, आकाश शब्द से निर्दिष्ट, भूतसूक्ष्म ही प्रतीत होता है। "आकाश किससे ओत प्रोत है?" यह प्रश्न भूतसूक्ष्म आकाश के लिए ही पूछा गया है। इन सबसे ज्ञात होता है कि — आधाररूप से निर्दिष्ट अक्षर तत्त्व विकृत प्रधान नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -577,18 +628,6 @@ From the description, we reply, given of it in the text, 'That above the heavens
 
 प्रथम-प्रश्नस्य देवता-विषयत्वे प्रमाणाभावाद् आकाश-शब्दस्याव्याकृत-परत्वेनानुपपत्तिर् इति द्रष्टव्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is answered thus. In the following statement, namely,—"That which is above the heavens, O Gārgī, and that which is below the earth, and that which is between heaven and earth, and all these things which they call past, present, and future" (Bṛih. Up. III. 8. 3, 4, 6, 7)—that ākāśa, which is pointed out to be the basis of all modifications existing in the three (viz., past, present and future) times cannot rightly be the air-filled ākāśa (or the sky); (Note 516) because that also has to be included among the modifications (referred to here). Therefore, it is made out that what is here denoted by the word, ākāśa, is the subtle element (the pradhāna in its causal condition). Then in the question—"In what, indeed, is the ākāśa woven like warp and woof?"—it is asked what it is that forms the basis of even such a subtle element. Consequently, the Akṣara, which is pointed out to be the support of that (subtle element), cannot appropriately be the pradhāna.
-
-> **Note 516:** The air-filled sky is moreover destroyed in the pralaya and cannot therefore be between all things, present, past and future, as stated in the context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो सुनो — "गार्गि! जो द्युलोक से ऊपर तथा पृथ्वी से नीचे है तथा द्युलोक और पृथ्वी जिसके अभ्यन्तर में हैं, जिसे भूत, वर्तमान और भविष्य कहा जाता है, वह आकाश ही ओत प्रोत है" इत्यादि में कहा गया, त्रैकालिक वैकारिक पदार्थों का आधार आकाश, वायुमान् आकाश नहीं हो सकता, क्योंकि वायुमान् आकाश तो विकृत है। इसलिए यहाँ, आकाश शब्द से निर्दिष्ट, भूतसूक्ष्म ही प्रतीत होता है। "आकाश किससे ओत प्रोत है?" यह प्रश्न भूतसूक्ष्म आकाश के लिए ही पूछा गया है। इन सबसे ज्ञात होता है कि — आधाररूप से निर्दिष्ट अक्षर तत्त्व विकृत प्रधान नहीं हो सकता।
-</details>
 </details>
 
 ## आशङ्कितार्थस्य अनुवादपूर्वकं निरासः
@@ -603,9 +642,24 @@ This is answered thus. In the following statement, namely,—"That which is abov
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any force in the argument that a sense established by some other means of proof presents itself to the mind more immediately than a sense established by Scripture; for as the word 'akshara' (i.e. the non-perishable) intimates its sense directly through the meaning of its constituent elements other means of proof need not be regarded at all.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, what has been stated above to the effect that the thing which is arrived at by another means of knowledge (than the scripture) is apprehended earlier than the other thing, which is arrived at by the scripture (itself)—that is not right; because the word Akṣara imports its meaning through the power of its own etymology, and does not therefore stand in need of any other authority (in support thereof). While endeavouring to apprehend the relation (between a word and its meaning), by whatever criterion the essential nature of that meaning is made out, that same (criterion) is not (felt to be) needed at the time of the use thereof (in current speech). (Note 517)
+
+> **Note 517:** The argument here is that the word, Akṣara, of itself denotes through its etymology, the Supreme Brahman, inasmuch as it means etymologically that which is indestructible. In a case like this, no special criterion of any kind is needed to determine the meaning, as there is no question here of the word meaning anything apart from its etymology, or being used in any unusual sense. Moreover, every time a word is used, its etymology need not be enquired into. When we refer to a man with a stick, he need not be actually present before us. Only that meaning of a word is first apprehended which is best known, whether from etymology, usage, inference or perception. A word like dharma or īśvara first suggests to us the scriptural sense only. The pradhāna again is imperceptible, and inference about its existence dubious. No inference further can stand which conflicts with scripture. Finally, there is the absurdity that the pradhāna has to be regarded as supporting itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि — श्रुति प्रसिद्ध से प्रमाणान्तर प्रसिद्ध अर्थ की प्रतीति प्रथम होती है, सो यह बात नहीं है, क्योंकि अक्षर शब्द से सीधा सीधा जो अर्थ प्रतीत होता है, उसके प्रतिपादन के लिए अन्य प्रमाणों की आवश्यकता ही नहीं है; शब्द और अर्थ के संबंध में अर्थ के स्वरूप बतलाने में जिन प्रमाणों की अपेक्षा होती है, वस्तु प्रतिपादन की स्थिति में उन प्रमाणों की अपेक्षा नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -670,18 +724,6 @@ Nor is there any force in the argument that a sense established by some other me
 तथा च श्रुति-प्रसिद्धात् परमात्मनः प्रमाणान्तर-प्रसिद्धस्य प्रधानस्य प्रथम-प्रतिपत्तिर् इत्य् असिद्धम् ।  
 किञ्च प्रथम-प्रतीतस्यापि प्रधानस्य विरोधेन त्यक्तव्यतैव, विरोधश् चात्र स्पष्टः, एकस्यैवाधाराधेय-भावानुपपत्तेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, what has been stated above to the effect that the thing which is arrived at by another means of knowledge (than the scripture) is apprehended earlier than the other thing, which is arrived at by the scripture (itself)—that is not right; because the word Akṣara imports its meaning through the power of its own etymology, and does not therefore stand in need of any other authority (in support thereof). While endeavouring to apprehend the relation (between a word and its meaning), by whatever criterion the essential nature of that meaning is made out, that same (criterion) is not (felt to be) needed at the time of the use thereof (in current speech). (Note 517)
-
-> **Note 517:** The argument here is that the word, Akṣara, of itself denotes through its etymology, the Supreme Brahman, inasmuch as it means etymologically that which is indestructible. In a case like this, no special criterion of any kind is needed to determine the meaning, as there is no question here of the word meaning anything apart from its etymology, or being used in any unusual sense. Moreover, every time a word is used, its etymology need not be enquired into. When we refer to a man with a stick, he need not be actually present before us. Only that meaning of a word is first apprehended which is best known, whether from etymology, usage, inference or perception. A word like dharma or īśvara first suggests to us the scriptural sense only. The pradhāna again is imperceptible, and inference about its existence dubious. No inference further can stand which conflicts with scripture. Finally, there is the absurdity that the pradhāna has to be regarded as supporting itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि — श्रुति प्रसिद्ध से प्रमाणान्तर प्रसिद्ध अर्थ की प्रतीति प्रथम होती है, सो यह बात नहीं है, क्योंकि अक्षर शब्द से सीधा सीधा जो अर्थ प्रतीत होता है, उसके प्रतिपादन के लिए अन्य प्रमाणों की आवश्यकता ही नहीं है; शब्द और अर्थ के संबंध में अर्थ के स्वरूप बतलाने में जिन प्रमाणों की अपेक्षा होती है, वस्तु प्रतिपादन की स्थिति में उन प्रमाणों की अपेक्षा नहीं होती।
-</details>
 </details>
 
 ## उत्तरसूत्रावतारिका शङ्का
@@ -694,9 +736,22 @@ Again, what has been stated above to the effect that the thing which is arrived 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let us, then, the Pūrvapakshin resumes, understand by the 'Imperishable,' the individual soul; for this may be viewed as the support of the entire aggregate of non-sentient matter, inclusive of the elements in their subtle condition;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If that be so, it may perhaps be said that what is denoted by the word, akṣara, may be taken to be the individual self; because it is appropriate for it to be the basis of all the non-intelligent things, including the subtle element (pradhāna in its undifferentiated causal condition);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि प्रधान को अक्षर नहीं मानते तो जीव तो अक्षर शब्द से अभिधेय है ही, उसे ही भूतसूक्ष्म पर्यन्त समस्त जड़ वस्तुओं का आधार
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -716,16 +771,6 @@ Let us, then, the Pūrvapakshin resumes, understand by the 'Imperishable,' the i
 उत्तर-सूत्र-शङ्काम् आह – **एवं तर्हीति** ।  
 "अव्यक्तम् अक्षर" इत्य् अव्यक्तस्य पृथग्-उपादानाद् अक्षर-शब्दो जीव-परः, न प्रधान-पर इति ज्ञापनायाव्यक्तम् उपात्तम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If that be so, it may perhaps be said that what is denoted by the word, akṣara, may be taken to be the individual self; because it is appropriate for it to be the basis of all the non-intelligent things, including the subtle element (pradhāna in its undifferentiated causal condition);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि प्रधान को अक्षर नहीं मानते तो जीव तो अक्षर शब्द से अभिधेय है ही, उसे ही भूतसूक्ष्म पर्यन्त समस्त जड़ वस्तुओं का आधार
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,17 +785,14 @@ If that be so, it may perhaps be said that what is denoted by the word, akṣara
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the qualities of non-coarseness, &c., are characteristic of that soul also. Moreover there are several texts in which the term 'Imperishable' is actually seen to denote the individual soul; so e.g. 'the non-evolved' is merged in the 'Imperishable'; 'That of which the non-evolved is the body; that of which the Imperishable is the body'; 'All the creatures are the Perishable, the non-changing Self is called the Imperishable' (Bha. GĪ. XV, 16). To this alternative primā facie view the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्थूलत्वाद्युच्यमानविशेषणोपपत्तेश्च अव्यक्तमक्षरे लीयते (सुबा.२) यस्याव्यक्तं शरीरं**…**यस्याक्षरं शरीरं (सुबा.७) क्षरस्सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते (गी.१५–१६) इत्यादिषु प्रत्यगात्मन्यप्यक्षरशब्दप्रयोगदर्शनादित्यत्रोत्तरम्
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and because also the given attributes of not being gross, etc., (Note 518) are applicable to it; and because, again, the word, akṣara, is seen used to denote the individual self also in the following and other passages—(Note 519) "The undifferentiated thing (avyakta) is absorbed into the akṣara" (Sub. Up. II.); "He whose body is the avyakta, whose body is the akṣara" (Sub. Up. VII.); "The destructible are all the beings; the unchangeable is called the akṣara" (B. G. XV. 16).
 
@@ -767,6 +809,12 @@ To this (objection), the reply is:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अस्थूलत्वाद्युच्यमानविशेषणोपपत्तेश्च अव्यक्तमक्षरे लीयते (सुबा.२) यस्याव्यक्तं शरीरं**…**यस्याक्षरं शरीरं (सुबा.७) क्षरस्सर्वाणि भूतानि कूटस्थोऽक्षर उच्यते (गी.१५–१६) इत्यादिषु प्रत्यगात्मन्यप्यक्षरशब्दप्रयोगदर्शनादित्यत्रोत्तरम्
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ७५. सा च प्रशासनात् ॥ १–३–१० ॥
@@ -774,9 +822,19 @@ To this (objection), the reply is:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. And this (supporting) (springs) from command.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Sā cha praśāsanāt (75)**
+
+And that (power of supporting what is beyond the ākāśa) is due to (His) supreme power.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -787,13 +845,6 @@ To this (objection), the reply is:
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **सा च प्रशासनात् ।**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Sā cha praśāsanāt (75)**
-
-And that (power of supporting what is beyond the ākāśa) is due to (His) supreme power.
 </details>
 </details>
 
@@ -806,9 +857,22 @@ And that (power of supporting what is beyond the ākāśa) is due to (His) supre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text declares that this supporting of ether and all other things proceeds from command. 'In the command of that Imperishable sun and moon stand, held apart; in the command of that Imperishable heaven and earth stand, held apart,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with—"Indeed, under the supreme command of this Akṣara, the sun and the moon, O Gārgī, stand well supported; indeed, under the supreme command of this Akṣara, heaven and earth, O Gārgī, stand well supported;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह अम्बर पर्यन्त समस्त वस्तुओं का आधार अक्षर के प्रशासन से ही होता है, ऐसा उपदेश दिया गया है। जैसा कि — "हे गार्गि! इस अक्षर के प्रशासन में ही सूर्य और चन्द्र स्थित हैं, गार्गि! इसी अक्षर के प्रशासन में द्यु और भूलोक स्थित हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -819,16 +883,6 @@ The text declares that this supporting of ether and all other things proceeds fr
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 > सा चाम्बरान्त-धृतिर् अस्याक्षरस्य ... ... अतः पुरुषोत्तम एव प्रशासित्रक्षरम् ॥ 10 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage beginning with—"Indeed, under the supreme command of this Akṣara, the sun and the moon, O Gārgī, stand well supported; indeed, under the supreme command of this Akṣara, heaven and earth, O Gārgī, stand well supported;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह अम्बर पर्यन्त समस्त वस्तुओं का आधार अक्षर के प्रशासन से ही होता है, ऐसा उपदेश दिया गया है। जैसा कि — "हे गार्गि! इस अक्षर के प्रशासन में ही सूर्य और चन्द्र स्थित हैं, गार्गि! इसी अक्षर के प्रशासन में द्यु और भूलोक स्थित हैं,
 </details>
 </details>
 
@@ -841,12 +895,9 @@ In the passage beginning with—"Indeed, under the supreme command of this Akṣ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-एतस्य वा अक्षरस्य प्रशासने गार्गि निमेषा मुहूर्ता अहोरात्राण्यर्धमासा मासा ऋतवस्संवत्सरा इति विधृतास्तिष्ठन्ति (बृ.५.८.९) इत्यादिना।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 under the supreme command, indeed, of this Akṣara, O Gārgī, the twinkling of the eye, the muhūrta, (Note 520) the day and the night, the fortnight, the month, the season, the year, all these stand well supported" (Bṛih. Up. III. 8. 9)—it is taught that that power of supporting even what is beyond the ākāśa results solely from the supreme power of that Akṣara.
 
@@ -859,12 +910,31 @@ under the supreme command, indeed, of this Akṣara, O Gārgī, the twinkling of
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एतस्य वा अक्षरस्य प्रशासने गार्गि निमेषा मुहूर्ता अहोरात्राण्यर्धमासा मासा ऋतवस्संवत्सरा इति विधृतास्तिष्ठन्ति (बृ.५.८.९) इत्यादिना।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रशासनम् – प्रकृष्टं शासनम्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Supreme power' means pre-eminent exercise of authority.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रशासन का अर्थ है प्रकृष्ट रूप से शासन करना अर्थात् नियमित रखना।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -885,16 +955,6 @@ under the supreme command, indeed, of this Akṣara, O Gārgī, the twinkling of
 क्वचिद् अप्य् अप्रतिहतत्वेन विषय-प्रकर्षाच् छासनस्य प्रकर्षः,  
 प्रकर्षस्य निवारकाभावाच् छासनस्याम्बरान्त-विषयत्वम् अपि सिध्यतीति हृदयम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Supreme power' means pre-eminent exercise of authority.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रशासन का अर्थ है प्रकृष्ट रूप से शासन करना अर्थात् नियमित रखना।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -905,9 +965,22 @@ under the supreme command, indeed, of this Akṣara, O Gārgī, the twinkling of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now such supreme command, through which all things in the universe are held apart, cannot possibly belong to the individual soul in the state either of bondage or of release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that above-mentioned power of supporting all things as subject to one's command, cannot belong to the individual self in both of its conditions of bondage and release.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बद्ध या मुक्त जीव, इस प्रकार के प्रशासन से, समस्त पदार्थों को नियमित कर सकें, ऐसा संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -942,16 +1015,6 @@ Now such supreme command, through which all things in the universe are held apar
 "एतस्मिन् नु खल्व् अक्षरे गार्ग्याकाश ओतश् च प्रोतश् चे"त्य् अक्षरेणाव्याकृतस्य धारणं श्रूयते,  
 अतः शासनस्य प्रकर्षाच् छ्रुत्य्-अन्तरानुग्रहाच् चाम्बरान्त-धृतिर् अपि प्रशासनाधीनेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that above-mentioned power of supporting all things as subject to one's command, cannot belong to the individual self in both of its conditions of bondage and release.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बद्ध या मुक्त जीव, इस प्रकार के प्रशासन से, समस्त पदार्थों को नियमित कर सकें, ऐसा संभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -961,9 +1024,24 @@ And that above-mentioned power of supporting all things as subject to one's comm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The commanding 'Imperishable' therefore is none other than the supreme Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, (Note 521) it is the Highest Person Himself who is the Akṣara that forms the Supreme Self.
+
+> **Note 521:** Though in Bṛih. Up. (III. 8. 9), which is the subject-matter of this Sūtra, there is no reference to ambarānta or what is beyond the ākāśa, the unimpeded sovereign power of the Akṣara is described and illustrated. This means that the Akṣara rules over everything including the ambarānta. The ākāśa mentioned earlier, the sun, the moon, the divisions of time, etc. are illustrative of the totality of things. Other texts in the Upaniṣad like IV. 4. 22 and V. 6. 1 may also be alluded to here by implication. This sovereign authority over all is located in the Highest Person in B. G. (XV. 18) and other well-known texts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि प्रशासक रूप से पुरुषोत्तम ही अक्षर है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -979,18 +1057,6 @@ The commanding 'Imperishable' therefore is none other than the supreme Person.
 
 एवं प्रधान-पुरुष-व्यतिरेकौ सूत्र-द्वयेन पृथग्-उपपादितौ ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, (Note 521) it is the Highest Person Himself who is the Akṣara that forms the Supreme Self.
-
-> **Note 521:** Though in Bṛih. Up. (III. 8. 9), which is the subject-matter of this Sūtra, there is no reference to ambarānta or what is beyond the ākāśa, the unimpeded sovereign power of the Akṣara is described and illustrated. This means that the Akṣara rules over everything including the ambarānta. The ākāśa mentioned earlier, the sun, the moon, the divisions of time, etc. are illustrative of the totality of things. Other texts in the Upaniṣad like IV. 4. 22 and V. 6. 1 may also be alluded to here by implication. This sovereign authority over all is located in the Highest Person in B. G. (XV. 18) and other well-known texts.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि प्रशासक रूप से पुरुषोत्तम ही अक्षर है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1000,9 +1066,19 @@ Therefore, (Note 521) it is the Highest Person Himself who is the Akṣara that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. And on account of the exclusion of (what is of) another nature (than Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Anyabhāvavyāvṛitteścha (76)**
+
+Because also otherness is negated (in relation to the Akṣara).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1023,13 +1099,6 @@ Therefore, (Note 521) it is the Highest Person Himself who is the Akṣara that 
 **॥ अन्य-भाव-व्यावृत्तेश् च ॥**  
 व्यावर्त्यते निवर्त्यते, निवर्तक-धर्मः प्रतिपाद्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Anyabhāvavyāvṛitteścha (76)**
-
-Because also otherness is negated (in relation to the Akṣara).
-</details>
 </details>
 
 ## प्रशासितुरक्षरस्य प्रकृतिपुरुषाधिकता
@@ -1041,17 +1110,14 @@ Because also otherness is negated (in relation to the Akṣara).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Another nature, i. e. the nature of the Pradhāna, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्यभावः – अन्यत्वम्, प्रधानादिभावः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Otherness' means the character of being other (than the Brahman); it is the character of being the pradhāna, etc.
 </details>
@@ -1059,6 +1125,12 @@ Another nature, i. e. the nature of the Pradhāna, and so on.
 <details><summary>ललित-कृष्णः</summary>
 
 इस सूत्र के अन्यभाव का तात्पर्य है, अन्यत्व प्रधानादि भाव।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यभावः – अन्यत्वम्, प्रधानादिभावः।
 </details>
 </details>
 
@@ -1074,9 +1146,22 @@ Another nature, i. e. the nature of the Pradhāna, and so on.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A supplementary passage excludes difference on the part of the Imperishable from the supreme Person. 'That Imperishable, O Gārgī, is unseen but seeing; unheard but hearing; unthought but thinking; unknown but knowing. There is nothing that sees but it, nothing that hears but it, nothing that thinks but it, nothing that knows but it. In that Imperishable, O Gārgī, the ether is woven, warp and woof.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That this Akṣara is other than the Highest Person is negated in the remaining (i.e., the concluding) portion of the passage (under reference) thus—"That above-mentioned Akṣara, O Gārgī, being Itself unseen sees, being Itself unheard hears, being Itself unthought thinks, being Itself unknown knows; there is no other seer than He, there is no knower other than He; in this Akṣara indeed, O Gārgī, is the ākāśa woven like warp and woof." (Bṛih. Up. III. 8. 11).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रस्तुत प्रकरण के अन्तिम वाक्य में, परमपुरुष और अक्षर पुरुष की भिन्नता का प्रतिषेध किया गया है, जैसे — "गार्गि! यह अक्षर अदृष्ट होते हुए भी द्रष्टा, अश्रुत होते हुए भी श्रोता, मनन का विषय नहीं अपितु मन्ता, ज्ञेय नहीं अपितु ज्ञाता, इस अक्षर में ही आकाश ओत प्रोत है" इत्यादि में
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1101,16 +1186,6 @@ A supplementary passage excludes difference on the part of the Imperishable from
 तत्र ह्य् अन्य-निवर्तक-धर्मो द्रष्टृत्वादिर् अवगम्यते ।  
 द्वितीय-योजनाया अपेक्षितत्वात् **नान्यद् अतो ऽस्ती**त्यादिकम् उदाहृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That this Akṣara is other than the Highest Person is negated in the remaining (i.e., the concluding) portion of the passage (under reference) thus—"That above-mentioned Akṣara, O Gārgī, being Itself unseen sees, being Itself unheard hears, being Itself unthought thinks, being Itself unknown knows; there is no other seer than He, there is no knower other than He; in this Akṣara indeed, O Gārgī, is the ākāśa woven like warp and woof." (Bṛih. Up. III. 8. 11).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रस्तुत प्रकरण के अन्तिम वाक्य में, परमपुरुष और अक्षर पुरुष की भिन्नता का प्रतिषेध किया गया है, जैसे — "गार्गि! यह अक्षर अदृष्ट होते हुए भी द्रष्टा, अश्रुत होते हुए भी श्रोता, मनन का विषय नहीं अपितु मन्ता, ज्ञेय नहीं अपितु ज्ञाता, इस अक्षर में ही आकाश ओत प्रोत है" इत्यादि में
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,9 +1195,22 @@ That this Akṣara is other than the Highest Person is negated in the remaining 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the declaration as to the Imperishable being what sees, hears, &c. excludes the non-intelligent Pradhāna;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, since the quality of being the seer, the quality of being the hearer, etc., are taught (as belonging to the Akṣara), the character of being the non-intelligent thing pradhāna is negatived in relation to that (same) Akṣara.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अक्षर को श्रोता द्रष्टा कहा गया है, जिससे यह भ्रम समाप्त हो जाता है कि प्रधान अक्षर है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1139,16 +1227,6 @@ Here the declaration as to the Imperishable being what sees, hears, &c. excludes
 "न दृष्टेर् द्रष्टारम्" "न श्रुतेः श्रोतारम्" "न मतेर् मन्तारम्" इत्य्-आदिना परस्य श्रवण-मननादि-कर्तृत्व-निषेधेन तेषाम् अयोग्यत्वात्,  
 "पश्यत्य् अचक्षुः स शृणोत्य् अकर्णः" इति रूपादि-साक्षात्-कर्तृत्व-श्रवणाच् च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, since the quality of being the seer, the quality of being the hearer, etc., are taught (as belonging to the Akṣara), the character of being the non-intelligent thing pradhāna is negatived in relation to that (same) Akṣara.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अक्षर को श्रोता द्रष्टा कहा गया है, जिससे यह भ्रम समाप्त हो जाता है कि प्रधान अक्षर है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1158,9 +1236,22 @@ Here, since the quality of being the seer, the quality of being the hearer, etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the declaration as to its being all-seeing, &c. while not seen by any one excludes the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, from the teaching that He possesses the character of being the seer of all things, being Himself unseen by all, the character of being the individual self is negatived (in relation to the Akṣara).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा अक्षर सबसे अदृष्ट होते हुए भी स्वयं द्रष्टा है, इससे जीवात्मा को अक्षर समझने का भ्रम भी निवृत्त हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1188,16 +1279,6 @@ and the declaration as to its being all-seeing, &c. while not seen by any one ex
 
 यद् वा रूप-शब्दाद्य्-अर्थ-वेदिभिस् सर्वैर् अवेद्यत्वेन विशेषितं तत्-तद्-अर्थ-द्रष्टृत्वं समुच्चित्य चिद्-अचिद्-व्यावर्तकम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, from the teaching that He possesses the character of being the seer of all things, being Himself unseen by all, the character of being the individual self is negatived (in relation to the Akṣara).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा अक्षर सबसे अदृष्ट होते हुए भी स्वयं द्रष्टा है, इससे जीवात्मा को अक्षर समझने का भ्रम भी निवृत्त हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1207,9 +1288,24 @@ Moreover, from the teaching that He possesses the character of being the seer of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This exclusion of what has a nature other than that of the highest Self thus confirms the view of that Self being meant.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, this negation of 'otherness' (in relation to the Akṣara) confirms the conclusion that this Akṣara is the Highest Person. (Note 522)
+
+> **Note 522:** The Brahman, called Akṣara here, is differentiated from the pradhāna because It is the seer, and from the individual self because It sees, while remaining unseen. This explanation generally agrees with that of Śaṅkara here. But Bṛih. Up. III. 8. 11, which denies the existence of any other seer etc. than the Akṣara, need not be taken to deny the existence of individual selves. Rāmānuja develops another view also about the negation of 'otherness'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रधान, जीवात्मा संबंधी संशय के निवृत्त हो जाने पर, अक्षर की परम पुरुषता दृढ़ हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1223,18 +1319,6 @@ This exclusion of what has a nature other than that of the highest Self thus con
 इयं व्यावर्तक-धर्मान्वय-रूपा व्यावृत्तिः परम-पुरुषत्वं साधयति, अतः साध्याविशिष्टत्व-व्युदासः ।  
 अस्यां योजनायां प्रधान-पुरुष-व्यावर्तक-सकल-धर्म-वाचि-वाक्यानि विषयी-भूतानीति चिद्-अचिद्-व्यावृत्तिः कण्ठोक्ता स्यात् ।  
 च-शब्द उक्त-हेतु-समुच्चये ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, this negation of 'otherness' (in relation to the Akṣara) confirms the conclusion that this Akṣara is the Highest Person. (Note 522)
-
-> **Note 522:** The Brahman, called Akṣara here, is differentiated from the pradhāna because It is the seer, and from the individual self because It sees, while remaining unseen. This explanation generally agrees with that of Śaṅkara here. But Bṛih. Up. III. 8. 11, which denies the existence of any other seer etc. than the Akṣara, need not be taken to deny the existence of individual selves. Rāmānuja develops another view also about the negation of 'otherness'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रधान, जीवात्मा संबंधी संशय के निवृत्त हो जाने पर, अक्षर की परम पुरुषता दृढ़ हो जाती है।
 </details>
 </details>
 
@@ -1250,9 +1334,24 @@ Consequently, this negation of 'otherness' (in relation to the Akṣara) confirm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Or else the Sūtra may be explained in a different way, viz. 'On account of the exclusion of the existence of another.' On this alternative the text 'There is nothing that sees but it,' &c., is to be understood as follows: 'while this Imperishable, not seen by others but seeing all others, forms the basis of all things different from itself; there is no other principle which, unseen by the Imperishable but seeing it, could form _its_ basis,' i.e. the text would exclude the existence of any other thing but the Imperishable, and thus implicitly deny that the Imperishable is either the Pradhāna or the individual Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'The negation of otherness' may also be explained thus:—The 'negation of otherness' means the negation of the (independent) existence of other things. Just as this Akṣara, being unseen by other things and being (Himself) the seer of other things, forms the support of all things other than Himself—similarly, there is nothing else (here) which, while being unseen by this (Akṣara) and being also the seer thereof, forms the support thereof. (Note 523) So says this remaining portion of the passage (in the context) beginning with "There is no seer other than He"; and it thus negates the (independent) existence of other things (in relation to the Akṣara) and negatives in relation to that (same) Akṣara the character of being the pradhāna and also the character of being the individual self.
+
+> **Note 523:** The first thereof evidently refers to the Akṣara; the second may refer to the same, or to 'all things' mentioned earlier.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य की सद्भावना की व्यावृत्ति भी इस सूत्र का तात्पर्य हो सकता है। "इसके अतिरिक्त कोई अन्य द्रष्टा नहीं है" इस वाक्यांश में, अक्षर को अन्य से अदृष्ट तथा सभी का द्रष्टा बतलाकर, सभी का आश्रय सिद्ध किया गया है, इससे निश्चित होता है कि इसके दर्शन और आश्रय की किसी भी अन्य से संभावना नहीं है। इस प्रकार, अन्यों की संभावना के प्रतिषिद्ध हो जाने पर अक्षर के प्रधान या जीवात्मभाव का स्वतः प्रतिषेध हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1328,18 +1427,6 @@ Or else the Sūtra may be explained in a different way, viz. 'On account of the 
 अस्यां योजनायां सूत्राक्षरानुरूप्यं दर्शितम् ।  
 नियन्तृ-रूप-धारकान्तर-राहित्यम् एव कण्ठोक्तं भवति, चिद्-अचिद्-व्यावृत्तिर् अर्थ-सिद्धा स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'The negation of otherness' may also be explained thus:—The 'negation of otherness' means the negation of the (independent) existence of other things. Just as this Akṣara, being unseen by other things and being (Himself) the seer of other things, forms the support of all things other than Himself—similarly, there is nothing else (here) which, while being unseen by this (Akṣara) and being also the seer thereof, forms the support thereof. (Note 523) So says this remaining portion of the passage (in the context) beginning with "There is no seer other than He"; and it thus negates the (independent) existence of other things (in relation to the Akṣara) and negatives in relation to that (same) Akṣara the character of being the pradhāna and also the character of being the individual self.
-
-> **Note 523:** The first thereof evidently refers to the Akṣara; the second may refer to the same, or to 'all things' mentioned earlier.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य की सद्भावना की व्यावृत्ति भी इस सूत्र का तात्पर्य हो सकता है। "इसके अतिरिक्त कोई अन्य द्रष्टा नहीं है" इस वाक्यांश में, अक्षर को अन्य से अदृष्ट तथा सभी का द्रष्टा बतलाकर, सभी का आश्रय सिद्ध किया गया है, इससे निश्चित होता है कि इसके दर्शन और आश्रय की किसी भी अन्य से संभावना नहीं है। इस प्रकार, अन्यों की संभावना के प्रतिषिद्ध हो जाने पर अक्षर के प्रधान या जीवात्मभाव का स्वतः प्रतिषेध हो जाता है।
-</details>
 </details>
 
 ## सूत्रस्थ च शब्दस्य आशयः
@@ -1354,9 +1441,26 @@ Or else the Sūtra may be explained in a different way, viz. 'On account of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover the text 'By the command of that Imperishable men praise those who give, the gods follow the Sacrficer, the fathers the Darvī-offering,' declares the Imperishable to be that on the command of which there proceed all works enjoined by Scripture and Smr̥ti. such as sacrificing, giving, &c.,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, (Note 524) from the following passage—"Under the supreme command of this Akṣara, O Gārgī, men, obeying, praise the givers of gifts; the gods, obeying, praise the sacrificer, and the pitṛis (i.e., the manes of the dead), obeying, praise the darvī (Note 525) offering" (Bṛih. Up. III. 8. 9)—
+
+> **Note 524:** Cha (also) in the Sūtra may imply either a reason connected with supporting the ambarānta, or something new. The latter view is set out in this paragraph.
+
+> **Note 525:** This refers to an oblation made with a wooden spoon or ladle.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा — "गार्गि! इस अक्षर के प्रशासन में ही, मनुष्य दाता की, देवता यजमान की तथा पितर दर्वी (चरुपात्र) की प्रशंसा करते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1378,20 +1482,6 @@ Moreover the text 'By the command of that Imperishable men praise those who give
 
 वाक्य-प्रतिपन्नार्थस्य परमात्म-लिङ्गतां दर्शयति – **श्रौतं स्मार्तं चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, (Note 524) from the following passage—"Under the supreme command of this Akṣara, O Gārgī, men, obeying, praise the givers of gifts; the gods, obeying, praise the sacrificer, and the pitṛis (i.e., the manes of the dead), obeying, praise the darvī (Note 525) offering" (Bṛih. Up. III. 8. 9)—
-
-> **Note 524:** Cha (also) in the Sūtra may imply either a reason connected with supporting the ambarānta, or something new. The latter view is set out in this paragraph.
-
-> **Note 525:** This refers to an oblation made with a wooden spoon or ladle.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा — "गार्गि! इस अक्षर के प्रशासन में ही, मनुष्य दाता की, देवता यजमान की तथा पितर दर्वी (चरुपात्र) की प्रशंसा करते हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1401,17 +1491,14 @@ Again, (Note 524) from the following passage—"Under the supreme command of thi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this again shows that the Imperishable must be Brahman, the supreme Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदक्षरं परब्रह्मभूतः पुरुषोत्तम एवेति विज्ञायते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 it is made out that that Akṣara, in accordance with whose commands proceed all the religious acts consisting of sacrifices, gifts, offerings of oblations, etc., which are prescribed in the Vedas and in the Smṛitis, is the Highest Brahman who is the Highest Person Himself.
 </details>
@@ -1419,6 +1506,12 @@ it is made out that that Akṣara, in accordance with whose commands proceed all
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि से भी ज्ञात होता है कि श्रौत स्मार्त, याग-दान-होमादि सब कर्म जिनके प्रशासन में संपन्न होते हैं, वे अक्षर परब्रह्म पुरुषोत्तम ही हो सकते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदक्षरं परब्रह्मभूतः पुरुषोत्तम एवेति विज्ञायते।
 </details>
 </details>
 
@@ -1435,9 +1528,24 @@ it is made out that that Akṣara, in accordance with whose commands proceed all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Again, the subsequent _passus_, 'Whosoever without knowing that Imperishable,' &c., declares that ignorance of the Imperishable leads to the Saṁsāra, while knowledge of it helps to reach Immortality: this also proves that the Imperishable is the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And again, it is declared thus:—"He, indeed, O Gārgī, who, not knowing this Akṣara, offers oblations in this world, performs sacrifices, and practises tapas (or penance, religious austerities, etc.) for many thousands of years—to him all that has an end; he, indeed, O Gārgī, who, not knowing this Akṣara, departs this life—he comes to misery; but he, O Gārgī, who, knowing this Akṣara, departs this life—he, indeed, becomes a Brāhmaṇa (i.e., attains the Brahman)." (Bṛih. Up. III. 8. 10).
+
+From this, it is conclusively established that that Akṣara, the ignorance relating to which leads to saṁsāra and the knowledge relating to which leads to the attainment of immortality, is the Highest Brahman Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा — "गार्गि! जो लोग इस लोक में इस अक्षर को न जानकर होम यज्ञ करते हैं तथा हजारों वर्ष तपस्या करते हैं, उनका समस्त कर्म (पुण्यभोग के बाद) समाप्त हो जाता है, वे बेचारे दया के पात्र हैं। और जो अक्षर तत्त्व के ज्ञाता (निष्काम भाव से उसका चिंतन करते हैं) वे ही ब्रह्मवेत्ता ब्राह्मण हैं।" इत्यादि में, अक्षर को न जानने से संसार प्राप्ति और अक्षर ज्ञान से मोक्ष प्राप्ति बतलाई गई है, जिससे सिद्ध होता है कि अक्षर परब्रह्म ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1471,18 +1579,6 @@ Again, the subsequent _passus_, 'Whosoever without knowing that Imperishable,' &
 शिंशुपात्व-सम्भवे ऽपि वृक्षत्वासम्भवात् प्रशासितृत्व-सम्भवे ऽपि द्रष्टृत्वासम्भवः कथम् उच्यते ?  
 प्रधानस्येश्वरत्व-सम्भवे ऽपि क्षेत्रज्ञत्वं न सम्भवतीत्य् अनुन्मतः को ब्रवीति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And again, it is declared thus:—"He, indeed, O Gārgī, who, not knowing this Akṣara, offers oblations in this world, performs sacrifices, and practises tapas (or penance, religious austerities, etc.) for many thousands of years—to him all that has an end; he, indeed, O Gārgī, who, not knowing this Akṣara, departs this life—he comes to misery; but he, O Gārgī, who, knowing this Akṣara, departs this life—he, indeed, becomes a Brāhmaṇa (i.e., attains the Brahman)." (Bṛih. Up. III. 8. 10).
-
-From this, it is conclusively established that that Akṣara, the ignorance relating to which leads to saṁsāra and the knowledge relating to which leads to the attainment of immortality, is the Highest Brahman Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा — "गार्गि! जो लोग इस लोक में इस अक्षर को न जानकर होम यज्ञ करते हैं तथा हजारों वर्ष तपस्या करते हैं, उनका समस्त कर्म (पुण्यभोग के बाद) समाप्त हो जाता है, वे बेचारे दया के पात्र हैं। और जो अक्षर तत्त्व के ज्ञाता (निष्काम भाव से उसका चिंतन करते हैं) वे ही ब्रह्मवेत्ता ब्राह्मण हैं।" इत्यादि में, अक्षर को न जानने से संसार प्राप्ति और अक्षर ज्ञान से मोक्ष प्राप्ति बतलाई गई है, जिससे सिद्ध होता है कि अक्षर परब्रह्म ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1492,9 +1588,12 @@ From this, it is conclusively established that that Akṣara, the ignorance rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the Imperishable.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

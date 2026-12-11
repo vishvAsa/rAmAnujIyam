@@ -17,9 +17,19 @@ title = "०६ अहिकुण्डलाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. But on account of twofold designation, as the snake and its coils.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 26. Ubhayavyapadeśāttvahikuṇḍalavat (340)**
+
+Because both (i.e., oneness and manifoldness) are undoubtedly taught (in relation to the Brahman, He is the non-intelligent world also), just as in the case of the serpent which assumes the form of coils.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०६ अहिकुण्डलाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 उभय-व्यपदेशात् त्व् अहि-कुण्डलवत् ॥ ३-२-२६ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 26. Ubhayavyapadeśāttvahikuṇḍalavat (340)**
-
-Because both (i.e., oneness and manifoldness) are undoubtedly taught (in relation to the Brahman, He is the non-intelligent world also), just as in the case of the serpent which assumes the form of coils.
 </details>
 </details>
 
@@ -63,9 +66,24 @@ Because both (i.e., oneness and manifoldness) are undoubtedly taught (in relatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been shown in the preceding adhikaraṇa that the entire non-sentient universe is the outward form of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with, "Indeed, there are two forms of the Brahman" (Bṛih. Up. II. 3. 1), it is taught that the world of non-intelligent things which consists of corporeal and incorporeal things (Note 1088) is a form of the Brahman.
+
+> **Note 1088:** Of the two characteristics of the Brahman described in the previous section, that which consists in His being free from all evil is further elaborated now by showing that He is not tainted by the imperfections of non-intelligent matter. In view of this context, the world of non-intelligent matter alone is referred to here as consisting of corporeal and incorporeal things and as being a form of the Brahman. The Upanishad lists the corporeal things as the earth, water and tejas, and the incorporeal as the air and the ether of space. In the body, the principal vital air and the ether within the heart are incorporeal, all other things being corporeal. The enumeration of the corporeal and incorporeal forms of the Brahman has to be taken to include the intelligent selves also. Here the world of non-intelligent matter is referred to as being a form of the Brahman even as the intelligent selves. The other scriptural quotations here show that to be a form of the Brahman is equivalent to being ruled by Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मूर्त्त अमूर्त्त जगत् प्रपंच को, ब्रह्म का रूप "द्वे वाव ब्रह्मणो" में बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,18 +107,6 @@ It has been shown in the preceding adhikaraṇa that the entire non-sentient uni
 
 **अचित्-प्रपञ्चस्ये**ति — चिद्-अचिद्-आत्मक-प्रपञ्च-कथने अचित्-प्रपञ्चो ऽपि कथितः स्याद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage beginning with, "Indeed, there are two forms of the Brahman" (Bṛih. Up. II. 3. 1), it is taught that the world of non-intelligent things which consists of corporeal and incorporeal things (Note 1088) is a form of the Brahman.
-
-> **Note 1088:** Of the two characteristics of the Brahman described in the previous section, that which consists in His being free from all evil is further elaborated now by showing that He is not tainted by the imperfections of non-intelligent matter. In view of this context, the world of non-intelligent matter alone is referred to here as consisting of corporeal and incorporeal things and as being a form of the Brahman. The Upanishad lists the corporeal things as the earth, water and tejas, and the incorporeal as the air and the ether of space. In the body, the principal vital air and the ether within the heart are incorporeal, all other things being corporeal. The enumeration of the corporeal and incorporeal forms of the Brahman has to be taken to include the intelligent selves also. Here the world of non-intelligent matter is referred to as being a form of the Brahman even as the intelligent selves. The other scriptural quotations here show that to be a form of the Brahman is equivalent to being ruled by Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मूर्त्त अमूर्त्त जगत् प्रपंच को, ब्रह्म का रूप "द्वे वाव ब्रह्मणो" में बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +118,19 @@ In the passage beginning with, "Indeed, there are two forms of the Brahman" (B�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage, "Now the teaching is therefore given, 'Not so, not so'" (Bṛih. Up. II. 3. 6), that particular measure of the Brahman, which comprises His having the form of corporeal and incorporeal non-intelligent things, is denied.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अथात आदेशो नेति नेति" श्रुति से मूर्त अमूर्त्त जड़वस्तुरूप ब्रह्म की इयत्ता का निषेध किया गया है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **अथात आदेशो नेति नेति** (बृ.४.१.६) इति मूर्तामूर्ताचिद्वस्तुरूपतया ब्रह्मण इयत्ता प्रतिषिध्यते।
@@ -121,16 +140,6 @@ In the passage beginning with, "Indeed, there are two forms of the Brahman" (B�
 
 न त्व् अन्य-योग-व्यवच्छेदः, सङ्गत्य्-उपयोगित्वेन अचित्-प्रपञ्चोपादानं कृतम्,  
 न हि रूप-विधिः, किन्तु निषेधार्थम् अनुवाद इत्य् अत्राह — **अथात** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage, "Now the teaching is therefore given, 'Not so, not so'" (Bṛih. Up. II. 3. 6), that particular measure of the Brahman, which comprises His having the form of corporeal and incorporeal non-intelligent things, is denied.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अथात आदेशो नेति नेति" श्रुति से मूर्त अमूर्त्त जड़वस्तुरूप ब्रह्म की इयत्ता का निषेध किया गया है।
 </details>
 </details>
 
@@ -143,12 +152,9 @@ In the passage, "Now the teaching is therefore given, 'Not so, not so'" (Bṛih.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**नह्येतस्मादिति नेत्यन्यत्परमस्ति** (बृ.४.३.६) इति ब्रह्मणोऽन्यदुत्कृष्टं नह्यस्तीति प्रतिपादितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the passage, "What has indeed been described as 'Not so', greater than It there is nothing" (Bṛih. Up. II. 3. 6), it has been declared that there is indeed nothing else which is superior to the Brahman.
 </details>
@@ -156,6 +162,12 @@ In the passage, "What has indeed been described as 'Not so', greater than It the
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "नहि एतस्मात्" श्रुति से कहा गया कि उस ब्रह्म से उत्कृष्ट कुछ भी नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**नह्येतस्मादिति नेत्यन्यत्परमस्ति** (बृ.४.३.६) इति ब्रह्मणोऽन्यदुत्कृष्टं नह्यस्तीति प्रतिपादितम्।
 </details>
 </details>
 
@@ -170,12 +182,9 @@ In the passage, "What has indeed been described as 'Not so', greater than It the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदुपपादनाय **अथ नामधेयं सत्यस्य सत्यमिति प्राणा वै सत्यं तेषामेष सत्यम्** (बृ.४.३.६) इति प्राणशब्दनिर्दिष्टेभ्यश्चेतनेभ्योऽप्येष सत्यमिति कदाचिदपि ज्ञानादिसङ्कोचाभावादुक्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In demonstration of this, the passage has been given, "Now (Its) name is the Unchanging among the unchanging, as the prāṇas (or the individual selves) are unchanging and It is the Unchanging among them" (Bṛih. Up. II. 3. 6); it is stated here that more than all the intelligent things which are denoted by the word, 'prāṇa', He is unchanging, because there is no contraction of His knowledge at any time.
 </details>
@@ -183,6 +192,12 @@ In demonstration of this, the passage has been given, "Now (Its) name is the Unc
 <details><summary>ललित-कृष्णः</summary>
 
 उसके समर्थन के लिए "अथनामधेयं सत्यस्य सत्यमिति" इत्यादि श्रुति से प्राण शब्द वाच्य चेतन जीवों की अपेक्षा, परमात्मा की सत्यता का प्रतिपादन किया गया है। परमात्मा को परम सत्य इसलिए बतलाया गया है कि उसकी ज्ञान शक्ति का कभी संकोच नहीं होता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदुपपादनाय **अथ नामधेयं सत्यस्य सत्यमिति प्राणा वै सत्यं तेषामेष सत्यम्** (बृ.४.३.६) इति प्राणशब्दनिर्दिष्टेभ्यश्चेतनेभ्योऽप्येष सत्यमिति कदाचिदपि ज्ञानादिसङ्कोचाभावादुक्तम्।
 </details>
 </details>
 
@@ -196,6 +211,19 @@ In demonstration of this, the passage has been given, "Now (Its) name is the Unc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This truth is also made out from the following scriptural passages: "He is the Lord of the prakṛiti (or material Nature) and of the individual self and is the regulator of the qualities" (Śvet. Up. VI. 16); "He is the Lord of the universe and the Lord of the individual selves" (M. Nār. XI. 3); "The Eternal among the eternals, the Intelligent among the intelligent" (Kaṭh. Up. V. 13 & Śvet. Up. VI. 13).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्रकृति पुरुष का भी वह ईश्वर और गुणाधिपति है", "उस जगत के पति और आत्मा के स्वामी को", "उस नित्यों के नित्य चेतनों के चेतन को" इत्यादि श्रुतियाँ भी उक्त तात्पर्य की बोधिका हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -213,16 +241,6 @@ In demonstration of this, the passage has been given, "Now (Its) name is the Unc
 तथा **प्रधान-क्षेत्रज्ञे**त्यादिना रूपत्वं विवृतं भवति,  
 ईश्वरत्वादि-कथनान् नियाम्यत्व-लक्षण-विभूतित्वम् एव रूपत्वम् इति रूपत्व-विशदीकारात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This truth is also made out from the following scriptural passages: "He is the Lord of the prakṛiti (or material Nature) and of the individual self and is the regulator of the qualities" (Śvet. Up. VI. 16); "He is the Lord of the universe and the Lord of the individual selves" (M. Nār. XI. 3); "The Eternal among the eternals, the Intelligent among the intelligent" (Kaṭh. Up. V. 13 & Śvet. Up. VI. 13).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्रकृति पुरुष का भी वह ईश्वर और गुणाधिपति है", "उस जगत के पति और आत्मा के स्वामी को", "उस नित्यों के नित्य चेतनों के चेतन को" इत्यादि श्रुतियाँ भी उक्त तात्पर्य की बोधिका हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -233,17 +251,14 @@ This truth is also made out from the following scriptural passages: "He is the L
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the purpose of proving Brahman's freedom from all imperfection, an enquiry is now begun into the particular mode in which the world may be conceived to constitute the form of Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्याचिद्वस्तुनो ब्रह्मरूपत्वप्रकार इदानीं चिन्त्यते, ब्रह्मणो निर्दोषत्वसिद्ध्यर्थम् –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 With the object of establishing that the Brahman is free from all that is evil, now the question that is taken up for consideration is the manner in which the non-intelligent thing is the form of the Brahman.
 </details>
@@ -251,6 +266,12 @@ With the object of establishing that the Brahman is free from all that is evil, 
 <details><summary>ललित-कृष्णः</summary>
 
 ब्रह्म की निर्दोषता सिद्ध करने के लिए यहाँ, उसी अचित् वस्तु की ब्रह्मरूपता का विचार करते हैं
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्याचिद्वस्तुनो ब्रह्मरूपत्वप्रकार इदानीं चिन्त्यते, ब्रह्मणो निर्दोषत्वसिद्ध्यर्थम् –
 </details>
 </details>
 
@@ -265,9 +286,22 @@ With the object of establishing that the Brahman is free from all that is evil, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Is the relation of the two like that of the snake and its coils; or like that of light and the luminous body, both of which fall under the same genus; or like that of the individual soul and Brahman, the soul being a distinguishing attribute and for that reason a part (aṁśa) of Brahman?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is asked whether this non-intelligent thing being the form of the Brahman is based upon the argument derived from the maxim of the serpent and its coils; whether it is due to their being associated with each other under the same genus, as it is in the case of the rays of light and the possessor of light; or whether it is due to the relation of aṁśa (or part) and aṁśin (or whole), which is due to their having the relation of the attribute and the possessor of the attribute as it is in the case of the individual self (being the form of the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कि इसकी ब्रह्मरूपता अहिकुंडल की तरह है, या प्रभा और प्रभावान की तरह एक जातीय है? अथवा जीव की तरह विशेषण विशेष्यभूत अंशांशी भाववाली है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -292,16 +326,6 @@ Is the relation of the two like that of the snake and its coils; or like that of
 एक-जाति-योगस्य खण्डादि-दृष्टान्ते सत्य् अपि प्रभा-प्रभावद्-दृष्टान्तोपादानं गुण-प्रधान-भावाभिप्रायेण ।  
 "**अंशो नाना-व्यपदेशा**"द् इत्य् अत्र जीव-ब्रह्मणोर् अंशांशि-भाव उक्तः, अत्र त्व् अचिद्-ब्रह्मणोर् इति भिदेत्य् अभिप्रायेण **जीवस्येवे**त्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is asked whether this non-intelligent thing being the form of the Brahman is based upon the argument derived from the maxim of the serpent and its coils; whether it is due to their being associated with each other under the same genus, as it is in the case of the rays of light and the possessor of light; or whether it is due to the relation of aṁśa (or part) and aṁśin (or whole), which is due to their having the relation of the attribute and the possessor of the attribute as it is in the case of the individual self (being the form of the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कि इसकी ब्रह्मरूपता अहिकुंडल की तरह है, या प्रभा और प्रभावान की तरह एक जातीय है? अथवा जीव की तरह विशेषण विशेष्यभूत अंशांशी भाववाली है?
-</details>
 </details>
 
 ## पौनरुक्त्यशङ्कानिरासः
@@ -316,9 +340,22 @@ It is asked whether this non-intelligent thing being the form of the Brahman is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the assumption of this last alternative, which is about to be established here, it has been already shown under two preceding Sūtras (I, 4, 23; II, 1, 14), that from Brahman, as distinguished by sentient and non-sentient beings in their subtle form, there originates Brahman as distinguished by all those beings in their gross form.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accepting the relation of the attribute and the possessor of the attribute, which will be established here under this aphorism, it was stated under the aphorisms—"(The Brahman) is also the material cause, because (in the context) there can be no stultification of the proposition and the examples illustrative of it" (Ved. Sūt. I. 4. 23) and "The identity (of the world) with Him is made out from the passages beginning with the words 'ārambhaṇa' etc." (Ibid. II. 1. 15)—that the Brahman who is associated with the intelligent and non-intelligent things in their gross condition originates from and is identical with that Brahman who is associated with the intelligent and non-intelligent things in their subtle condition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विशेषण विशेष्य भाव ही यहाँ स्थापित करना होगा, इस पक्ष को स्वीकार करके— "प्रकृतिश्च प्रतिज्ञादृष्टांतानुपरोधात्" और "तदनन्यत्वमारम्भणशब्दादिभ्यः" इन दो सूत्रों में, सूक्ष्म चेतन-अचेतन विशिष्ट ब्रह्म से, स्थूल चेतन-अचेतन वस्तु विशेष की उत्पत्ति और अनन्यता का प्रतिपादन कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -342,16 +379,6 @@ On the assumption of this last alternative, which is about to be established her
 न चेत् पूर्वोक्त-पक्ष-द्वय-सिद्धिः, अवगमयति चेत् तृतीय-पक्ष-सिद्धिः ।  
 अस्य पृथग् अधिकरणत्वे निदानं श्रोतव्यम्, प्रकृतैतावत्त्वम् इत्यादेः पूर्वाधिकरणानुप्रविष्टत्वे हेतुश् च श्रोतव्यः, ततो भूय इति पदयोर् अर्थश् च श्रोतव्यः ॥ २६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accepting the relation of the attribute and the possessor of the attribute, which will be established here under this aphorism, it was stated under the aphorisms—"(The Brahman) is also the material cause, because (in the context) there can be no stultification of the proposition and the examples illustrative of it" (Ved. Sūt. I. 4. 23) and "The identity (of the world) with Him is made out from the passages beginning with the words 'ārambhaṇa' etc." (Ibid. II. 1. 15)—that the Brahman who is associated with the intelligent and non-intelligent things in their gross condition originates from and is identical with that Brahman who is associated with the intelligent and non-intelligent things in their subtle condition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विशेषण विशेष्य भाव ही यहाँ स्थापित करना होगा, इस पक्ष को स्वीकार करके— "प्रकृतिश्च प्रतिज्ञादृष्टांतानुपरोधात्" और "तदनन्यत्वमारम्भणशब्दादिभ्यः" इन दो सूत्रों में, सूक्ष्म चेतन-अचेतन विशिष्ट ब्रह्म से, स्थूल चेतन-अचेतन वस्तु विशेष की उत्पत्ति और अनन्यता का प्रतिपादन कर चुके हैं।
-</details>
 </details>
 
 ## सदृष्टान्तः पूर्वः पक्षः
@@ -363,17 +390,14 @@ Accepting the relation of the attribute and the possessor of the attribute, whic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Which then of the alternatives stated above is the true one?
 </details>
 
-<details><summary>मूलम्</summary>
-
-किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What is appropriate here?
 </details>
@@ -384,6 +408,12 @@ What is appropriate here?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+किं युक्तम्?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अहि-कुण्डलवद् इति;
@@ -391,12 +421,9 @@ What is appropriate here?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अहिकुण्डलवदिति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "As in the case of the serpent which assumes the form of coils."
 </details>
@@ -407,6 +434,12 @@ What is appropriate here?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अहिकुण्डलवदिति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -414,14 +447,17 @@ What is appropriate here?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -432,19 +468,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The material world is related to Brahman as the coils to the snake, 'on account of twofold designation.'
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because both (viz., oneness and manifoldness) are undoubtedly taught (in relation to the Brahman)":
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 उभयव्यपदेशात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because both (viz., oneness and manifoldness) are undoubtedly taught (in relation to the Brahman)":
 </details>
 </details>
 
@@ -455,17 +494,14 @@ The material world is related to Brahman as the coils to the snake, 'on account 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For some texts declare the identity of the two: 'Brahman only is all this'; 'The Self only is all this.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ब्रह्मैवेदं सर्वम्** (बृ.४.५.१) **आत्मैवेदं सर्वम्** (छा.७.२५.२) इति तादात्म्यव्यपदेशात्,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 that is, because oneness is taught in the following passages, "The Brahman alone is all this" (Bṛih. Up. II. 5. 1) and "The Self alone is all this" (Chhānd. Up. VII. 25. 2);
 </details>
@@ -473,6 +509,12 @@ that is, because oneness is taught in the following passages, "The Brahman alone
 <details><summary>ललित-कृष्णः</summary>
 
 "यह सब कुछ ब्रह्म ही है" ऐसे तादात्म्यपरक अभेद के उल्लेख से
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**ब्रह्मैवेदं सर्वम्** (बृ.४.५.१) **आत्मैवेदं सर्वम्** (छा.७.२५.२) इति तादात्म्यव्यपदेशात्,
 </details>
 </details>
 
@@ -485,17 +527,14 @@ that is, because oneness is taught in the following passages, "The Brahman alone
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Other texts again refer to the difference of the two: 'Having entered into these three deities with this jīva-self, let me differentiate names and forms.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-**हन्ताहमिमास्तिस्रो देवताः अनेन जीवेनाऽत्मनाऽनुप्रविश्य**(छा.६.३.२) इत्यादिभेदव्यपदेशाच्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 because also distinction (or manifoldness) is taught in passages such as the following: "Indeed, entering these three deities (i.e., the elements of tejas, water and earth) as the individual self which is Myself (qualified by it as body) (I evolve the differentiation of names and forms)" (Chhānd. Up. VI. 3. 2).
 </details>
@@ -503,6 +542,12 @@ because also distinction (or manifoldness) is taught in passages such as the fol
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "इन तीनों देवताओं में आत्मा रूप से प्रवेश करके" इत्यादि भेद के उल्लेख से,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**हन्ताहमिमास्तिस्रो देवताः अनेन जीवेनाऽत्मनाऽनुप्रविश्य**(छा.६.३.२) इत्यादिभेदव्यपदेशाच्च।
 </details>
 </details>
 
@@ -514,17 +559,14 @@ because also distinction (or manifoldness) is taught in passages such as the fol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore consider all non-sentient things to be special forms or arrangements of Brahman, as the coils are of a coiled-up snake or a coiled-up rope.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अहेः कुण्डलभाव-ऋजुभाववत्, तस्यैव ब्रह्मणस्संस्थानविशेषा एवाचिद्वस्तूनि ॥६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as the serpent has the form of coils and also the form of being straight (while remaining unchanged in its essential nature), the non-intelligent things are the particular configurations themselves of that same Brahman. (Note 1089)
 
@@ -537,6 +579,12 @@ Just as the serpent has the form of coils and also the form of being straight (w
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अहेः कुण्डलभाव-ऋजुभाववत्, तस्यैव ब्रह्मणस्संस्थानविशेषा एवाचिद्वस्तूनि ॥६॥
+</details>
+</details>
+
 ## पूर्वपक्षान्तरसूत्रम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -546,9 +594,19 @@ Just as the serpent has the form of coils and also the form of being straight (w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 27\. Or else like light and its abode, both being fire.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 27. Prakāśāśrayavadvā tejastvāt (341)**
+
+Or it may be like the relation between (the rays of) light and the source (of the rays of light), because of (both of them belonging to) the (same) genus of tejas.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -565,13 +623,6 @@ Just as the serpent has the form of coils and also the form of being straight (w
 
 ॥ प्रकाशाश्रयवद् वा तेजस्त्वात् ॥ २७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 27. Prakāśāśrayavadvā tejastvāt (341)**
-
-Or it may be like the relation between (the rays of) light and the source (of the rays of light), because of (both of them belonging to) the (same) genus of tejas.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -581,17 +632,14 @@ Or it may be like the relation between (the rays of) light and the source (of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The or sets aside the other two alternatives.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वाशब्दः पक्षव्यावृत्त्यर्थः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'or', is intended to set aside the above views (based on the analogy of the serpent and its coils or of part and whole).
 </details>
@@ -599,6 +647,12 @@ The word, 'or', is intended to set aside the above views (based on the analogy o
 <details><summary>ललित-कृष्णः</summary>
 
 पूर्व पक्ष के सिद्धान्त का निवारक सूत्रस्थ वा शब्द है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वाशब्दः पक्षव्यावृत्त्यर्थः;
 </details>
 </details>
 
@@ -612,9 +666,24 @@ The word, 'or', is intended to set aside the above views (based on the analogy o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If Brahman itself only appeared in the form of non-sentient things – as the snake itself only constitutes the coils – both sets of texts, those which declare difference as well as those which declare the unchangeableness of Brahman, would be contrary to sense. We therefore, adopting the second alternative, hold that the case under discussion is analogous to that of light and that in which it abides, i.e. the luminous body. The two are different, but at the same time they are identical in so far as they both are fire (tejas). In the same way the non-sentient world constitutes the form of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the essential nature of the Brahman Himself exists in the form of non-intelligent things, the scriptural passages which speak of distinction (between the Brahman and the world) and those which say that the Brahman does not undergo modifications will suffer contradiction. Therefore, just as there is oneness between light and its source, although they are distinct from each other, because they belong to the same genus of tejas, in the same manner the non-intelligent world is the form of the Brahman: this is the meaning. (Note 1090)
+
+> **Note 1090:** The example of the rays of light and the source of light is now claimed to be in conformity with the teaching of the Vedas. It shows the difference between the Brahman and the world. It also indicates that, while the Brahman is unchangeable like the source, the world, which is like the rays, can undergo modifications.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वरूपतः ब्रह्म ही यदि अचेतन पदार्थों के रूप में स्थित माने जावेंगे तो भेद और अपरिणामता की प्रतिपादिका श्रुतियाँ निरर्थक हो जावेंगी, इसलिए तेजस्वितारूप से, प्रभा और उसके आश्रय का जैसा तादात्म्य होता है, वैसी ही अचेतन प्रपंच की भी, ब्रह्मरूपता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -633,18 +702,6 @@ If Brahman itself only appeared in the form of non-sentient things – as the sn
 **प्रकाशाश्रयवत्** इति ।  
 व्यक्त्य्-आत्मना जात्य्-आत्मना च भेदाभेदोक्तिर् इति भावः ॥ २७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the essential nature of the Brahman Himself exists in the form of non-intelligent things, the scriptural passages which speak of distinction (between the Brahman and the world) and those which say that the Brahman does not undergo modifications will suffer contradiction. Therefore, just as there is oneness between light and its source, although they are distinct from each other, because they belong to the same genus of tejas, in the same manner the non-intelligent world is the form of the Brahman: this is the meaning. (Note 1090)
-
-> **Note 1090:** The example of the rays of light and the source of light is now claimed to be in conformity with the teaching of the Vedas. It shows the difference between the Brahman and the world. It also indicates that, while the Brahman is unchangeable like the source, the world, which is like the rays, can undergo modifications.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वरूपतः ब्रह्म ही यदि अचेतन पदार्थों के रूप में स्थित माने जावेंगे तो भेद और अपरिणामता की प्रतिपादिका श्रुतियाँ निरर्थक हो जावेंगी, इसलिए तेजस्वितारूप से, प्रभा और उसके आश्रय का जैसा तादात्म्य होता है, वैसी ही अचेतन प्रपंच की भी, ब्रह्मरूपता है।
-</details>
 </details>
 
 ## सिद्धान्तसूत्रम्
@@ -656,9 +713,19 @@ If the essential nature of the Brahman Himself exists in the form of non-intelli
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 28\. Or else in the manner stated above.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 28. Pūrvavadvā (342)**
+
+Or it may be as stated before (in the case of the individual self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -675,13 +742,6 @@ If the essential nature of the Brahman Himself exists in the form of non-intelli
 
 ॥ पूर्ववद् वा ॥ २८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 28. Pūrvavadvā (342)**
-
-Or it may be as stated before (in the case of the individual self).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,9 +751,22 @@ Or it may be as stated before (in the case of the individual self).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The _but_ sets aside the two preceding alternatives.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'or', is intended to set aside both the above views.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ वा शब्द उक्त दोनों पक्षों का निवारक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -713,16 +786,6 @@ The _but_ sets aside the two preceding alternatives.
 
 पूर्ववद् इत्य् उक्ते प्रथम-पक्ष-परिग्रह-शङ्का स्याद् इति तद्-व्यावृत्त्यर्थं **पक्ष-द्वय-व्यावृत्त्यर्थ** इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'or', is intended to set aside both the above views.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ वा शब्द उक्त दोनों पक्षों का निवारक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -733,9 +796,22 @@ The word, 'or', is intended to set aside both the above views.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 One substance may indeed connect itself with several states, but the former of the two alternatives implies that Brahman itself constitutes the essential nature of non-sentient matter, and thus there is no escape from the objections already stated under Sūtra 27.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although one and the same substance can be associated with particular changes of state, yet if (it is held that) the essential nature of the Brahman Himself assumes the form of the non-intelligent thing, there will be no freedom from the difficulties already stated (under the previous aphorism).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि एक ही द्रव्य की अवस्था विशेष योगिता मानी जाय तो ब्रह्म स्वरूप की ही अचिद् वस्तु रूपता सिद्ध हो जावेगी, जिससे कि पूर्वोक्त दोष से छुटकारा नहीं मिल सकेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -752,16 +828,6 @@ One substance may indeed connect itself with several states, but the former of t
 
 **उक्त-दोषात्** — अपरिणामित्व-भेद-श्रुति-बाधाद् इत्य् अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although one and the same substance can be associated with particular changes of state, yet if (it is held that) the essential nature of the Brahman Himself assumes the form of the non-intelligent thing, there will be no freedom from the difficulties already stated (under the previous aphorism).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि एक ही द्रव्य की अवस्था विशेष योगिता मानी जाय तो ब्रह्म स्वरूप की ही अचिद् वस्तु रूपता सिद्ध हो जावेगी, जिससे कि पूर्वोक्त दोष से छुटकारा नहीं मिल सकेगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -771,9 +837,22 @@ Although one and the same substance can be associated with particular changes of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let then the second alternative be adopted according to which Brahma-hood (brahmatva) constitutes a genus inhering in Brahman as well as in non-sentient matter, just as fire constitutes the common genus for light and luminous bodies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said that, as is the case with light and its source, there is between the non-intelligent thing and the Brahman mere association under the genus, 'Brahman-ness'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि प्रभा और उसके आश्रय की तरह, अचेतन और ब्रह्म में केवल ब्रह्मत्व जातिमात्र का ही संबंध मानते हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -787,16 +866,6 @@ Let then the second alternative be adopted according to which Brahma-hood (brahm
 प्रथमे पक्षे ईश्वर-वाचि-पदैर् जगत्-सामानाधिकरण्यं न स्यात्, जाति-वाचि-पदैर् हि सामानाधिकरण्यं न व्यक्ति-वाचिभिः, न हि खण्डो गौर् इतिवत् खण्डो मुण्ड इति सामानाधिकरण्यम् ।  
 द्वितीये जगत्-कारणत्व-तद्-आधारत्व-सर्वज्ञत्वादि-गुणाश्रयत्वादि नोपपद्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said that, as is the case with light and its source, there is between the non-intelligent thing and the Brahman mere association under the genus, 'Brahman-ness'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि प्रभा और उसके आश्रय की तरह, अचेतन और ब्रह्म में केवल ब्रह्मत्व जातिमात्र का ही संबंध मानते हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -807,9 +876,24 @@ Again, it may be said that, as is the case with light and its source, there is b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But on this view Brahman becomes a mere abstract generic character inhering in the Lord (isvara), sentient souls and non-sentient matter, just as the generic character of horses (aśvatva) inheres in concrete individual horses; and this contradicts all the teaching of Śruti and Smr̥ti (according to which Brahman is the highest concrete entity).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, then, as is the case with horseness and oxness, so also Brahman-ness will be a common generic property, which continues in the Lord and the intelligent and non-intelligent things, and there will be contradiction of all Vedic and Smṛiti declarations. (Note 1091)
+
+> **Note 1091:** The expression, 'Brahmatvajāti' in the text has been rendered as the genus, 'Brahman-ness'. The S.P. refers to a variant reading, 'Brahmajāti'. Thus there arise two views about the genus under reference here. (i) Brahman-ness may be present as a generic character in matter, the individual selves, the Lord and the Brahman. In this view, the Lord cannot be spoken of as being one with the world. (ii) The individual selves, matter and the Lord constitute the genus, Brahman. Here the Lord cannot be the cause of the world etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो अश्वत्व और गोत्व आदि जातियों की तरह, ईश्वर एवं चेतन अचेतन वस्तु से अनुगत ब्रह्म भी एक सामान्य जाति मात्र रह जायगा, जो कि सभी श्रुति स्मृति शास्त्रीय मत के विरुद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -832,18 +916,6 @@ But on this view Brahman becomes a mere abstract generic character inhering in t
 **ब्रह्मत्व-जाति-योग-मात्रम्** इति पाठे शिरो ऽन्तरम् अभिप्रेतं स्यात् ।  
 **ब्रह्मापी**त्य् अत्र भाव-प्रधानो निर्देशः स्यात्, पाठो निरीक्ष्यः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, then, as is the case with horseness and oxness, so also Brahman-ness will be a common generic property, which continues in the Lord and the intelligent and non-intelligent things, and there will be contradiction of all Vedic and Smṛiti declarations. (Note 1091)
-
-> **Note 1091:** The expression, 'Brahmatvajāti' in the text has been rendered as the genus, 'Brahman-ness'. The S.P. refers to a variant reading, 'Brahmajāti'. Thus there arise two views about the genus under reference here. (i) Brahman-ness may be present as a generic character in matter, the individual selves, the Lord and the Brahman. In this view, the Lord cannot be spoken of as being one with the world. (ii) The individual selves, matter and the Lord constitute the genus, Brahman. Here the Lord cannot be the cause of the world etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो अश्वत्व और गोत्व आदि जातियों की तरह, ईश्वर एवं चेतन अचेतन वस्तु से अनुगत ब्रह्म भी एक सामान्य जाति मात्र रह जायगा, जो कि सभी श्रुति स्मृति शास्त्रीय मत के विरुद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -856,17 +928,14 @@ If so, then, as is the case with horseness and oxness, so also Brahman-ness will
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore hold that non-sentient matter stands to Brahman in the same relation as the one previously proved for the individual soul in Sūtra II, 3, 43; 46; viz. that it is an attribute incapable of being realised apart from Brahman and hence is a part (aṁśa) of the latter.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पूर्ववदेव **अंशो नानाव्यपदेशात्** (ब्र.सू.२.३.४२) **प्रकाशादिवत्तु नैवं परः** (ब्र.सू.२.३.४५) इति जीववत्पृथक्सिद्ध्यनर्हाविशेषणत्वेनाचिद्वस्तुनो ब्रह्मांशत्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is, indeed, as stated earlier (in regard to the individual self). The non-intelligent thing is an aṁśa (or part) of the Brahman owing to its being an attribute of the Brahman that is incapable of existing apart from Him, like the individual self, as shown under the aphorisms, "It (viz., the individual self) is a part (of the Brahman), because distinction (of it from the Brahman) is taught..." (Ved. Sūt. II. 3. 42) and "(It, i.e., the individual self, is, however, a part of the Brahman) like light (being a part of the source of light) and so on; (as is the individual self) the Supreme Being is not so" (Ibid. II. 3. 45).
 </details>
@@ -874,6 +943,12 @@ It is, indeed, as stated earlier (in regard to the individual self). The non-int
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए पूर्व मत के अनुसार "अंशो नानाव्यपदेशात्" "प्रकाशादिवत्तु नैवं परः" इन दो सूत्रों में जीव की जैसी ब्रह्मांशता बतलाई गई है वैसी ही यहाँ भी, ब्रह्म से भिन्न न कहलाने योग्य अचित् वस्तु की भी ब्रह्मांशता सिद्ध होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पूर्ववदेव **अंशो नानाव्यपदेशात्** (ब्र.सू.२.३.४२) **प्रकाशादिवत्तु नैवं परः** (ब्र.सू.२.३.४५) इति जीववत्पृथक्सिद्ध्यनर्हाविशेषणत्वेनाचिद्वस्तुनो ब्रह्मांशत्वम्;
 </details>
 </details>
 
@@ -888,17 +963,14 @@ It is, indeed, as stated earlier (in regard to the individual self). The non-int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The texts referring to the two as non-different may thus be taken in their primary sense; for the part is only a limited place of that of which it is a part. And the texts referring to the two as different may also be taken in their primary sense; for the distinguishing attribute and that to which the attribute belongs are essentially different. Thus Brahman's freedom from all imperfection is preserved.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विशिष्टवस्त्वेकदेशत्वेनाभेदव्यवहारो मुख्यः, विशेषणविशेष्ययोः स्वरूपस्वभावभेदेन भेदव्यवहारो मुख्यः, ब्रह्मणो निर्दोषत्वं च रक्षितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Owing to it (i.e., non-intelligent matter) being a part of a thing characterised by attributes (i.e., the Brahman), the declaration of non-distinction has a primary significance; the practical realisation of distinction between the attribute and the possessor of the attribute has a primary significance, on account of the distinction relating to their essential natures and characteristics; and that the Brahman is free from all that is evil has been well defended (and established).
 </details>
@@ -906,6 +978,12 @@ Owing to it (i.e., non-intelligent matter) being a part of a thing characterised
 <details><summary>ललित-कृष्णः</summary>
 
 विशिष्ट वस्तु के एकदेशीय होने से, मुख्य रूप से अभेद व्यवहार होता है, तथा विशेषण विशेष्य में स्वरूप का भेद होने से, मुख्यरूप से भेद का व्यवहार होता है, इस प्रकार ब्रह्म की निर्दोषता सुरक्षित हो जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशिष्टवस्त्वेकदेशत्वेनाभेदव्यवहारो मुख्यः, विशेषणविशेष्ययोः स्वरूपस्वभावभेदेन भेदव्यवहारो मुख्यः, ब्रह्मणो निर्दोषत्वं च रक्षितम्।
 </details>
 </details>
 
@@ -917,9 +995,22 @@ Owing to it (i.e., non-intelligent matter) being a part of a thing characterised
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Lustre is an attribute not to be realised apart from the gem, and therefore is a part of the gem; the same relation also holds good between generic character and individuals having that character, between qualities and things having qualities, between bodies and souls.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the same manner, just as light, genus, quality and body are aṁśas through their being attributes that have the character of being incapable of separate existence from gems, individuals, the possessor of qualities and the individual self respectively,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि जैसे— प्रकाश, जाति, गुण और शरीर जैसे मणि, व्यक्ति और गुणी आत्मा को छोड़ कर अलग टिक नहीं सकते, यही उनकी अपृथक् सिद्ध विशेषता है, इसी से वे मणि आदि के अंश हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -936,16 +1027,6 @@ Lustre is an attribute not to be realised apart from the gem, and therefore is a
 
 **पूर्ववद् एवे**त्यादि — अपृथक्-सिद्ध-विशेषणतयांशत्वं किं दृष्टम् इत्य् अत्राह — **तद् एवम्** इति ॥ २८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the same manner, just as light, genus, quality and body are aṁśas through their being attributes that have the character of being incapable of separate existence from gems, individuals, the possessor of qualities and the individual self respectively,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि जैसे— प्रकाश, जाति, गुण और शरीर जैसे मणि, व्यक्ति और गुणी आत्मा को छोड़ कर अलग टिक नहीं सकते, यही उनकी अपृथक् सिद्ध विशेषता है, इसी से वे मणि आदि के अंश हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -955,17 +1036,14 @@ In the same manner, just as light, genus, quality and body are aṁśas through 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way souls as well as non-sentient matter stand to Brahman in the relation of parts.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथेह जीवस्याचिद्वस्तुनश्च ब्रह्म प्रत्यंशत्वम् ॥२८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 similarly, here also, the individual self and the non-intelligent thing are the aṁśas of the Brahman.
 </details>
@@ -973,6 +1051,12 @@ similarly, here also, the individual self and the non-intelligent thing are the 
 <details><summary>ललित-कृष्णः</summary>
 
 वैसे ही, जीव और जड़ वस्तु की, ब्रह्मांशता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथेह जीवस्याचिद्वस्तुनश्च ब्रह्म प्रत्यंशत्वम् ॥२८॥
 </details>
 </details>
 
@@ -985,9 +1069,19 @@ similarly, here also, the individual self and the non-intelligent thing are the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 29\. And on account of denial.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 29. Pratishedhāchcha (343)**
+
+(It is so) because also those (i.e., the properties of the non-intelligent thing) are negatived (in relation to Him).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1004,13 +1098,6 @@ similarly, here also, the individual self and the non-intelligent thing are the 
 
 ॥ प्रतिषेधाच् च ॥ २९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 29. Pratishedhāchcha (343)**
-
-(It is so) because also those (i.e., the properties of the non-intelligent thing) are negatived (in relation to Him).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1024,9 +1111,22 @@ similarly, here also, the individual self and the non-intelligent thing are the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts such as 'This is that great unborn Self, undecaying, undying' (Br̥. Up. IV, 4, 25), 'By the old age of the body that does not age' (Cḥ. Up. VIII, 1, 5), deny of Brahman the properties of non-sentient matter. From this it follows that the relation of the two can only be that of distinguishing attribute and thing distinguished, and hence of part and whole.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following and similar passages, "This aforesaid Person is, indeed, the Great Self, who is free from birth, free from old age, and free from death" (Bṛih. Up. IV. 4. 25) and "He does not become old through its (i.e., of the body) old age" (Chhānd. Up. VIII. 1. 5), the properties of the non-intelligent thing are negatived in relation to Him; and therefore the relation of part and whole (between the non-intelligent thing and Brahman) exists only through their being the attribute and the possessor of the attribute; this is the meaning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह आत्मा महान् अज और जरा मरण रहित है", "इसका शरीर जरा से जीर्ण नहीं होता" इत्यादि वाक्यों से, ब्रह्म के अचित् धर्मों का प्रतिषेध किया गया है, जिससे अचित् और ब्रह्म का विशेषण विशेष्य भावरूप अंशांशिभाव निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1037,16 +1137,6 @@ Texts such as 'This is that great unborn Self, undecaying, undying' (Br̥. Up. I
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **स वा एष महान् अज आत्मा** ... ... ब्रह्मणो निर्दोषत्वेन कल्याण-गुणाकरत्वेन चोभय-लिङ्गत्वम् अपि सिद्धम् ॥ २९ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following and similar passages, "This aforesaid Person is, indeed, the Great Self, who is free from birth, free from old age, and free from death" (Bṛih. Up. IV. 4. 25) and "He does not become old through its (i.e., of the body) old age" (Chhānd. Up. VIII. 1. 5), the properties of the non-intelligent thing are negatived in relation to Him; and therefore the relation of part and whole (between the non-intelligent thing and Brahman) exists only through their being the attribute and the possessor of the attribute; this is the meaning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह आत्मा महान् अज और जरा मरण रहित है", "इसका शरीर जरा से जीर्ण नहीं होता" इत्यादि वाक्यों से, ब्रह्म के अचित् धर्मों का प्रतिषेध किया गया है, जिससे अचित् और ब्रह्म का विशेषण विशेष्य भावरूप अंशांशिभाव निश्चित होता है।
 </details>
 </details>
 
@@ -1062,9 +1152,22 @@ In the following and similar passages, "This aforesaid Person is, indeed, the Gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman distinguished by sentient and non-sentient beings in their subtle state is the cause; distinguished by the same beings in their gross state is the effect: the effect thus is non-different from the cause, and by the knowledge of the causal Brahman the effect is likewise known. All these tenets are in full mutual agreement.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, the Brahman, which in association with the intelligent and non-intelligent things in their subtle condition is the cause, is the Brahman, which in association with the intelligent and non-intelligent things in their gross condition is the effect; thus there is identity of the effect with the cause; from the knowledge of the Brahman who is the cause, the effect is capable of being known; all this and similar things become rightly demonstrated;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूक्ष्म चेतन-अचेतन विशिष्ट ब्रह्म कारण स्वरूप है तथा स्थूल चेतन अचेतन विशिष्ट ब्रह्म कार्य [स्वरूप है, इसलिए कारण से कार्य की] अनन्यता है। कारण ब्रह्म के जान लेने से कार्य की जानकारी आदि सभी बातों का समाधान हो जाता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1086,16 +1189,6 @@ Brahman distinguished by sentient and non-sentient beings in their subtle state 
 
 **ज्ञाततेत्यादी**ति — आदि-शब्देन समानाधिकरण-शब्दादिर् विवक्षितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, the Brahman, which in association with the intelligent and non-intelligent things in their subtle condition is the cause, is the Brahman, which in association with the intelligent and non-intelligent things in their gross condition is the effect; thus there is identity of the effect with the cause; from the knowledge of the Brahman who is the cause, the effect is capable of being known; all this and similar things become rightly demonstrated;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूक्ष्म चेतन-अचेतन विशिष्ट ब्रह्म कारण स्वरूप है तथा स्थूल चेतन अचेतन विशिष्ट ब्रह्म कार्य [स्वरूप है, इसलिए कारण से कार्य की] अनन्यता है। कारण ब्रह्म के जान लेने से कार्य की जानकारी आदि सभी बातों का समाधान हो जाता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1105,17 +1198,14 @@ Hence, the Brahman, which in association with the intelligent and non-intelligen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman's freedom from defects also is preserved;
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्मणो निर्दोषत्वं च रक्षितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the Brahman's freedom from all that is evil is also safeguarded.
 </details>
@@ -1126,6 +1216,12 @@ and the Brahman's freedom from all that is evil is also safeguarded.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ब्रह्मणो निर्दोषत्वं च रक्षितम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मणो निर्दोषत्वेन कल्याण-गुणाकरत्वेन चोभय-लिङ्गत्वम् अपि सिद्धम् ॥२९॥
@@ -1133,9 +1229,22 @@ and the Brahman's freedom from all that is evil is also safeguarded.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this and Brahman's being the abode of all blessed qualities prove that Brahman possesses the 'twofold characteristics.'--Here terminates the adhikaraṇa of 'the coils of the snake.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Through His being free from all that is evil and being an inexhaustible mine of all auspicious qualities, His possession of the double characteristic is also established.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और कल्याण गुणाकरता ये दोनों सिद्ध हो जाती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1304,16 +1413,6 @@ and this and Brahman's being the abode of all blessed qualities prove that Brahm
 तद् इदम् असम्बद्धं — ब्रह्मण ईश्वरातिरिक्तत्वे प्रमाणाभावात्, सकल-प्रमाण-न्याय-विरोधाच् च, बह्व्-अध्याहारापेक्षत्वाच् च मध्यम-सूत्रस्य सूत्र-काराविवक्षितो ऽयम् अर्थ इत्य् अवगम्यते ।
 
 ॥ अहि-कुण्डलाधिकरणं समाप्तम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Through His being free from all that is evil and being an inexhaustible mine of all auspicious qualities, His possession of the double characteristic is also established.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और कल्याण गुणाकरता ये दोनों सिद्ध हो जाती हैं।
 </details>
 </details>
 

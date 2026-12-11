@@ -17,9 +17,21 @@ title = "०३ आत्माधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18\. Not the Self, on account of scriptural statement, and on account of the eternity (which results) from them.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 18. Nātmā śruternityatvāchcha tābhyaḥ (234)
+
+The individual self has no (origination), because there are scriptural statements (to that effect), and because also that it is eternal is made out from them (i.e., the scriptures).990That all things beginning, with the spatial ether have their origination out of the Supreme Brahman has been explained above. Now, the doubt, is raised whether or not the individual self also has origination. What is it that is properly arrived at by reasoning? That it has origination. Why? Because in that case the proposition that, by knowing a certain one thing, all. (other) things become known, is appropriately demonstrated, and because also before the creation of the world only one entity is emphatically declared to exist. And just as it is the case with the spatial ether, so in the case of the individual self also, there are scriptural passages which declare origination thus" (He) from whom the mother of the world (i.e. the prakṛiti) was born, (He) created on the earth all the individual selves, along with water. (and the other elements)" (M. Nār. I. 4); Prajāpati created the (embodied) creatures" (Taitt. Br, I. 1. 10) All these things which are born, my dear one, have their origin in, the Sat (i.e., the Existent One), have their abode in the Sat, are established (during pralaya) in the Sat" (Chhānd. Up. VI. 8. 4 & 6); and "From whom indeed all these beings are born" (Taitt. Up. III. 1. 1). In this manner, as there are declarations of origination in regard to the world along with its intelligent beings (i.e., the individual selves), it is made out that even the individual self has origination.
+
+> **Note 990:** Rāmānuja splits 'Natma śruteḥ' into 'Na atma sruteḥ'. Śaṅkara and others analyse thus: Na ātmā aśruteḥ'.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,15 +42,6 @@ title = "०३ आत्माधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **नात्मा श्रुतेर् नित्यत्वाच् च ताभ्यः** ॥ २–३–१८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 18. Nātmā śruternityatvāchcha tābhyaḥ (234)
-
-The individual self has no (origination), because there are scriptural statements (to that effect), and because also that it is eternal is made out from them (i.e., the scriptures).990That all things beginning, with the spatial ether have their origination out of the Supreme Brahman has been explained above. Now, the doubt, is raised whether or not the individual self also has origination. What is it that is properly arrived at by reasoning? That it has origination. Why? Because in that case the proposition that, by knowing a certain one thing, all. (other) things become known, is appropriately demonstrated, and because also before the creation of the world only one entity is emphatically declared to exist. And just as it is the case with the spatial ether, so in the case of the individual self also, there are scriptural passages which declare origination thus" (He) from whom the mother of the world (i.e. the prakṛiti) was born, (He) created on the earth all the individual selves, along with water. (and the other elements)" (M. Nār. I. 4); Prajāpati created the (embodied) creatures" (Taitt. Br, I. 1. 10) All these things which are born, my dear one, have their origin in, the Sat (i.e., the Existent One), have their abode in the Sat, are established (during pralaya) in the Sat" (Chhānd. Up. VI. 8. 4 & 6); and "From whom indeed all these beings are born" (Taitt. Up. III. 1. 1). In this manner, as there are declarations of origination in regard to the world along with its intelligent beings (i.e., the individual selves), it is made out that even the individual self has origination.
-
-> **Note 990:** Rāmānuja splits 'Natma śruteḥ' into 'Na atma sruteḥ'. Śaṅkara and others analyse thus: Na ātmā aśruteḥ'.
 </details>
 </details>
 
@@ -52,9 +55,12 @@ The individual self has no (origination), because there are scriptural statement
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras so far have stated that this entire world, from Ether downwards, originates from the highest Brahman. It now becomes a matter for discussion whether the individual soul also originates in the same way or not.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -110,9 +116,12 @@ The Sūtras so far have stated that this entire world, from Ether downwards, ori
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It does so originate, the Pūrvapakshin maintains. For on this assumption only the scriptural statement as to the cognition of all things through the cognition of one thing holds good, and moreover Scripture declares that before creation everything was one.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -140,11 +149,14 @@ It does so originate, the Pūrvapakshin maintains. For on this assumption only t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, there are texts directly stating that the soul also was produced in the same way as Ether and other created things.
 
 'Prajāpati sent forth all creatures'; 'All these creatures have their root in the True, they abide in the True, they rest on the True' (Cḥ. Up. VI, 8, 6); 'From whence these beings are produced' (Taitt. Up. III, 1, 1).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,19 +177,22 @@ Moreover, there are texts directly stating that the soul also was produced in th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As these passages declare the origination of the world inclusive of sentient beings, we conclude that the souls also originate.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं सचेतनस्य जगत उत्पत्तिवचनात् जीवस्याप्युत्पत्तिः प्रतीयते।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 आकाशादि समस्त की उत्पत्ति ब्रह्म से बतलाई गई। अब, जीव की उत्पत्ति होती है या नहीं? ऐसा संशय करते हैं। कह सकते हैं किहोती है, क्योंकि एक के ज्ञान से सब का ज्ञान होता है, इस नियम से सृष्टि के पूर्व सब कुछ अद्वैत था, इस कथन से सिद्ध होता है कि जीव की भी उत्पत्ति हुई। आकाश आदि की तरह जीव की उत्पत्ति बतलाने वाली श्रुतियाँ भी हैं। जैसे कि - " जिनसे जगत् की प्रसूति हुई एवं जो पृथ्वी में जीवों की सृष्टि करते हैं "प्रजापति ने प्रजा की सृष्टि की" "हे सौम्य ! यह सारी प्रजा सत् से ही उत्पन्न, सत् में ही स्थित, सत् आयतन वाली है" ये सारे भूत उन्हीं से उत्पन्न होते हैं। इत्यादि सचेतन जगत् की उत्पत्ति के वर्णन से, जीव की उत्पत्ति भी प्रतीत होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं सचेतनस्य जगत उत्पत्तिवचनात् जीवस्याप्युत्पत्तिः प्रतीयते।
 </details>
 </details>
 
@@ -195,17 +210,14 @@ As these passages declare the origination of the world inclusive of sentient bei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must this be objected to on the ground than from the fact that Brahman is eternal, and the other fact that texts such as 'That art them' teach the soul to be of the nature of Brahman, it follows that the soul also is eternal. For if we reasoned in this style we should have to admit also that the Ether and the other elements are eternal, since texts such as 'in that all this has its Self' and 'all this indeed is Brahman 'intimate them also to be of the nature of Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च वाच्यं – ब्रह्मणो नित्यत्वात् तत्त्वमस्यादिभिश्च जीवस्य ब्रह्मत्वावगमाज्जीवस्य नित्यत्वम् – इति ऐतदात्म्यिमदं सर्वम् (छा.६.८.७) **सर्वं खल्विदं ब्रह्म** (छा.३.१४.१) इत्येवमादिभिर्वियदादेरपि ब्रह्मत्वावगमात्तस्यापि नित्यत्वप्रसक्तेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It should not, however, be urged that, inasmuch as the Brahman is eternal and inasmuch as the individual self also is known to be the Brahman in such passages as "That thou art" (Chhānd. Up. VI. 8. 7), the individual self is eternal. For from such passages as the following- "All this has that (Brahman) for its Self" (Chhānd. Up. VI. 8. 7); and "All this, indeed, is the Brahman (Chhānd. Up. III. 14. 1)-it would follow that as the spatial ether and such other things are known to be the Brahman, they also would be eternal.
 </details>
@@ -216,6 +228,12 @@ It should not, however, be urged that, inasmuch as the Brahman is eternal and in
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च वाच्यं – ब्रह्मणो नित्यत्वात् तत्त्वमस्यादिभिश्च जीवस्य ब्रह्मत्वावगमाज्जीवस्य नित्यत्वम् – इति ऐतदात्म्यिमदं सर्वम् (छा.६.८.७) **सर्वं खल्विदं ब्रह्म** (छा.३.१४.१) इत्येवमादिभिर्वियदादेरपि ब्रह्मत्वावगमात्तस्यापि नित्यत्वप्रसक्तेः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो जीवो ऽपि वियदादिवद् उत्पद्यत इति ॥
@@ -223,9 +241,22 @@ It should not, however, be urged that, inasmuch as the Brahman is eternal and in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the individual soul also originates no less than Ether and the rest.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, like the spatial ether etc., the individual self also is created.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए यही मानना चाहिये कि आकाश आदि की तरह जीव की भी उत्पत्ति होती है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -239,16 +270,6 @@ Hence the individual soul also originates no less than Ether and the rest.
 श्रुत्य्-अर्थापत्ति-श्रुतिभिः पूर्व-पक्षः ।  
 प्रजा-शब्दश् च संसृष्ट-जीव-परः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, like the spatial ether etc., the individual self also is created.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए यही मानना चाहिये कि आकाश आदि की तरह जीव की भी उत्पत्ति होती है
-</details>
 </details>
 
 ## अधिकरणीयः सिद्धान्तः
@@ -260,9 +281,17 @@ Therefore, like the spatial ether etc., the individual self also is created.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Sūtra replies, 'Not the Self, on account of scriptural statement.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सिद्धान्त कहते हैं "नात्माश्रुतेः अर्थात् आत्मा की उत्पत्ति नहीं होती. श्रुति से ऐसा ही निश्चित होता है- “विद्वान का जन्म और मरण नहीं होता "अल्पज्ञ और सर्वज्ञ - दो अजन्मा हैं" इत्यादि से जीव की उत्पत्ति का निषेध ज्ञात होता है ! आत्मा की नित्यता भी उन्हीं श्रुतियों से ज्ञात होती है - " जो नित्यों के नित्य, चेतनों के चेतन, तथा एक होकर भी, अनेक कामनाओं की पूर्ति करते हैं " यह आत्मा, अज, नित्य, शाश्वत और पुराण ( चिरन्तनर ) है जो कि शरीर के मरने पर भी नहीं मरता" इत्यादि। इससे निश्चित हुआ कि आत्मा अजन्मा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -274,11 +303,6 @@ To this the Sūtra replies, 'Not the Self, on account of scriptural statement.'
 
 राद्धान्तम् आह – **एवं प्राप्त** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सिद्धान्त कहते हैं "नात्माश्रुतेः अर्थात् आत्मा की उत्पत्ति नहीं होती. श्रुति से ऐसा ही निश्चित होता है- “विद्वान का जन्म और मरण नहीं होता "अल्पज्ञ और सर्वज्ञ - दो अजन्मा हैं" इत्यादि से जीव की उत्पत्ति का निषेध ज्ञात होता है ! आत्मा की नित्यता भी उन्हीं श्रुतियों से ज्ञात होती है - " जो नित्यों के नित्य, चेतनों के चेतन, तथा एक होकर भी, अनेक कामनाओं की पूर्ति करते हैं " यह आत्मा, अज, नित्य, शाश्वत और पुराण ( चिरन्तनर ) है जो कि शरीर के मरने पर भी नहीं मरता" इत्यादि। इससे निश्चित हुआ कि आत्मा अजन्मा है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -288,19 +312,22 @@ To this the Sūtra replies, 'Not the Self, on account of scriptural statement.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self is not produced,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply as follows: "The self is not created, because there are scriptural statements (to that effect)......" (Ved. Sūt. II. 3. 18). The individual self is not created. Why? Because there are scriptural statements (to that effect). There are the following and other similar passages: "The (potentially) omniscient one (i.e., the individual self) is neither born, nor does it die" (Kaṭh. Up. II. 18); and "The two unborn, the Intelligent (Brahman) and the ignorant (individual self)..." (Śvet. Up. I. 9). Indeed, in these passages the negation of origination in relation to the individual self is declared.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 नात्मोत्पद्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply as follows: "The self is not created, because there are scriptural statements (to that effect)......" (Ved. Sūt. II. 3. 18). The individual self is not created. Why? Because there are scriptural statements (to that effect). There are the following and other similar passages: "The (potentially) omniscient one (i.e., the individual self) is neither born, nor does it die" (Kaṭh. Up. II. 18); and "The two unborn, the Intelligent (Brahman) and the ignorant (individual self)..." (Śvet. Up. I. 9). Indeed, in these passages the negation of origination in relation to the individual self is declared.
 </details>
 </details>
 
@@ -329,9 +356,12 @@ If it be so arrived at, it is stated in reply as follows: "The self is not creat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since certain texts directly deny its origination; cp. 'the intelligent one is not born nor does he die' (Ka. Up. I, 2, 18); 'There are two unborn ones, one intelligent and strong, the other non-intelligent and weak' (Śvet. Up. I, 9).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -357,9 +387,17 @@ since certain texts directly deny its origination; cp. 'the intelligent one is n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the eternity of the soul is learned from the same texts, cp. 'There is one eternal thinker,' &c. (Ka. Up. II,5, 13); 'Unborn, eternal, everlasting is that ancient one; he is not killed though the body is killed' (Ka. Up. I, 2, 18).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That the individual self is eternal is made out from them, that is, from those scriptural statements themselves; thus there are here the following among other similar passages: "The Eternal among the eternals, the Intelligent among the intelligent, who, though One, fulfills the desires of the many" (Śvet. Up. VI. 13); and "It is unborn, immortal, everlasting and ancient; it is not killed when the body is killed" (Kaṭh. Up. II. 18).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -378,11 +416,6 @@ And the eternity of the soul is learned from the same texts, cp. 'There is one e
 श्रुत्यर्थापत्तिम् आह – **आत्मनो नित्यत्वं चेति** ।  
 **ताभ्यः** श्रुतिभ्यो ऽवगम्यमानान् **नित्यत्वाच् चेति** सूत्रार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That the individual self is eternal is made out from them, that is, from those scriptural statements themselves; thus there are here the following among other similar passages: "The Eternal among the eternals, the Intelligent among the intelligent, who, though One, fulfills the desires of the many" (Śvet. Up. VI. 13); and "It is unborn, immortal, everlasting and ancient; it is not killed when the body is killed" (Kaṭh. Up. II. 18).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -392,19 +425,22 @@ That the individual self is eternal is made out from them, that is, from those s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For these reasons the soul is not produced.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And therefore it is that the individual self is not created.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतश्च नात्मोत्पद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And therefore it is that the individual self is not created.
 </details>
 </details>
 
@@ -417,9 +453,22 @@ And therefore it is that the individual self is not created.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how then about the declaration that through the cognition of one thing everything is known?-
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, it may then be asked how the proposition, that by knowing a certain one thing all things are known, can be appropriately demonstrated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+फिर, एक विज्ञान से सर्वविज्ञान की प्रतिज्ञा कैसे उपपन्न होगी?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -430,16 +479,6 @@ But how then about the declaration that through the cognition of one thing every
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 चोदयति – **कथमिति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, it may then be asked how the proposition, that by knowing a certain one thing all things are known, can be appropriately demonstrated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-फिर, एक विज्ञान से सर्वविज्ञान की प्रतिज्ञा कैसे उपपन्न होगी?
 </details>
 </details>
 
@@ -452,9 +491,22 @@ If so, it may then be asked how the proposition, that by knowing a certain one t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is no difficulty here, since the soul also is an effect, and since effect and cause are non-different.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It can be appropriately demonstrated thus: Because the individual self also is a produced effect (of the Brahman) and because also there is thus identity between cause and effect.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव को भी ब्रह्म का कार्य तथा कार्य कारण की एकता मानने से हो जावेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -471,16 +523,6 @@ There is no difficulty here, since the soul also is an effect, and since effect 
 
 परिहरति – **इत्थम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It can be appropriately demonstrated thus: Because the individual self also is a produced effect (of the Brahman) and because also there is thus identity between cause and effect.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव को भी ब्रह्म का कार्य तथा कार्य कारण की एकता मानने से हो जावेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -490,9 +532,22 @@ It can be appropriately demonstrated thus: Because the individual self also is a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this implies that the soul is an originated thing just like Ether and so on!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, it may be said that, as in the case of the spatial ether, the condition of having origination will have to be accepted (in the case of the individual self also). It is replied that it is not so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका मतलब तो यह हुआ कि आपने आकाश आदि की तरह जीव की उत्पत्ति स्वीकार ली?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -504,16 +559,6 @@ But this implies that the soul is an originated thing just like Ether and so on!
 
 पुनश् चोदयति – **एवं तर्हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, it may be said that, as in the case of the spatial ether, the condition of having origination will have to be accepted (in the case of the individual self also). It is replied that it is not so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसका मतलब तो यह हुआ कि आपने आकाश आदि की तरह जीव की उत्पत्ति स्वीकार ली?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,9 +568,22 @@ If so, it may be said that, as in the case of the spatial ether, the condition o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply. By a thing being an effect we mean its being due to a substance passing over into some other state; and from this point of view the soul also is an effect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To be a produced effect, indeed, it is well known, is for a substance to attain a different state (from its previous state), and this (character of being a produced effect) certainly exists in the case of the individual self also. There is, however, this much of distinction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा नहीं कह सकते - एक ही द्रव्य की अवस्थान्तर प्राप्ति ही कार्य कहलाती है, वही स्थिति जीव की भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -543,16 +601,6 @@ Not so, we reply. By a thing being an effect we mean its being due to a substanc
 परिहरति – **नेत्य् उच्यत** इति ।  
 जीवस्य कार्यत्वं वियदादिवद् उत्पत्त्यनङ्गीकारश् च व्याहताविति शङ्कायां चिद्-अचितोर् अनुयायि-कार्य-लक्षणम् आह – **कार्यत्वं हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To be a produced effect, indeed, it is well known, is for a substance to attain a different state (from its previous state), and this (character of being a produced effect) certainly exists in the case of the individual self also. There is, however, this much of distinction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा नहीं कह सकते - एक ही द्रव्य की अवस्थान्तर प्राप्ति ही कार्य कहलाती है, वही स्थिति जीव की भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,9 +610,17 @@ To be a produced effect, indeed, it is well known, is for a substance to attain 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is,however, the difference,that the 'other condition' which is represented by the soul is of a different kind from that which constitutes non-sentient things, such as Ether and so on.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आकाश आदि अचेतन द्रव्य भी, अवस्थान्तर प्राप्त कार्य हैं, पर जीव की अवस्थान्तर प्राप्ति, उनसे भिन्न कुछ विशिष्ट है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -581,11 +637,6 @@ There is,however, the difference,that the 'other condition' which is represented
 
 तर्हि को विशेषः? इत्य् अत्राह – **इयांस्त्व्** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आकाश आदि अचेतन द्रव्य भी, अवस्थान्तर प्राप्त कार्य हैं, पर जीव की अवस्थान्तर प्राप्ति, उनसे भिन्न कुछ विशिष्ट है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -595,19 +646,22 @@ There is,however, the difference,that the 'other condition' which is represented
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'otherness' on which the soul depends consists in the contraction and expansion of intelligence;
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्ञानसङ्कोचविकासलक्षणो जीवस्यान्यथाभावः;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 जीव का जो अन्यथा भाव है वह ज्ञान संकोचविकास लक्षण वाला है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञानसङ्कोचविकासलक्षणो जीवस्यान्यथाभावः;
 </details>
 </details>
 
@@ -619,9 +673,24 @@ The 'otherness' on which the soul depends consists in the contraction and expans
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while the change on which the origination of Ether and so on depends is a change of essential nature. And change of the latter kind is what we deny of the soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Whatever kind of change of state belongs to the non-intelligent spatial ether etc., that kind (of change of state) does not belong to the individual self. The change of state in the case of the individual self has the characteristic of the contraction and expansion of its knowledge, but in the case of the spatial ether etc., it is characterised by the change of its essential nature. Origination characterised by such change of state in regard to essential nature is denied (by the Veda) in relation to the individual self.
+
+What is said is this.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(अर्थात् ज्ञान के संकोच विकास के कारण ही वह ब्रह्म से भिन्न है तथा आकाश आदि का अन्यथा भाव, स्वरूपान्यथा भाव है (अर्थात् आकाशादि स्वरूप से ही भिन्न हैं) उक्त स्वरूपान्तरित उत्पत्ति को ही जीव में नहीं माना गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -633,18 +702,6 @@ while the change on which the origination of Ether and so on depends is a change
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अचितः कार्यत्वं स्वरूपान्यथात्व-रूपम्, चितस् तु धी-सङ्कोच-विकास-रूपम् इति कृतो विभागः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Whatever kind of change of state belongs to the non-intelligent spatial ether etc., that kind (of change of state) does not belong to the individual self. The change of state in the case of the individual self has the characteristic of the contraction and expansion of its knowledge, but in the case of the spatial ether etc., it is characterised by the change of its essential nature. Origination characterised by such change of state in regard to essential nature is denied (by the Veda) in relation to the individual self.
-
-What is said is this.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(अर्थात् ज्ञान के संकोच विकास के कारण ही वह ब्रह्म से भिन्न है तथा आकाश आदि का अन्यथा भाव, स्वरूपान्यथा भाव है (अर्थात् आकाशादि स्वरूप से ही भिन्न हैं) उक्त स्वरूपान्तरित उत्पत्ति को ही जीव में नहीं माना गया है।
 </details>
 </details>
 
@@ -661,9 +718,22 @@ What is said is this.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have shown that there are three entities of distinct nature, viz. objects of fruition, enjoying subjects, and a Ruler; that origination and so on which are characteristic of the objects do not belong to the subjects, and that the latter are eternal; that the characteristic qualities of the objects and likewise those of the subjects – viz. liability to pain and suffering – do not belong to the Ruler; that the latter is eternal, free from all imperfections, omniscient, immediately realising all his purposes, the Lord of the lords of the organs, the highest Lord of all; and that sentient and non-sentient beings in all their states constitute the body of the Lord while he constitutes their Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the context here, the object of enjoyment, the enjoyer and the Controller of all are (first) declared to possess distinct natures; then origination etc., which belong to the object of enjoyment, are denied in relation to the enjoyer; then it is declared that he (the enjoyer)is eternal; then origination and ether conditions which belong to the object of enjoyment, and the conditions such as that of being the abode of wrong aims of life etc., which belong to the enjoyer, are denied in relation to the Controller; then it is declared that He is eternal, is free from all that is evil, and is always omniscient, and that He wills the truth, is the Lord of what is the lord of the senses (i.e., the individual self) and is the Lord of the universe; then it is declared that the intelligent and non-intelligent things in all conditions are His body and that He is (their) Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि विभिन्न स्वभाव वाले, भोग्य (जागतिक पदार्थ) भोक्ता (जीव) और नियंता (ब्रह्म) का निरूपण इस प्रकार किया गया है - भोग्यगत उत्पत्ति आदि का भोक्ता में प्रतिषेध करके उसकी नित्यता का प्रतिपादन करके-भोग्यगत उत्पत्ति आदि और भोक्तागत जागतिक आसक्ति का नियन्ता में प्रतिषेध करके उसकी नित्यतानिर्दोषता, सर्वज्ञता, सत्यसंकल्पता, करणाधिपाधिपता - विश्वाधिपत्यता का प्रतिपादन करके समस्त अवस्था वाले जडचेतन को उनका शरीर तथा उन परमात्मा को सबका अंतर्यामी बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -690,16 +760,6 @@ We have shown that there are three entities of distinct nature, viz. objects of 
 **करणाधिपाधिपादि**-शब्दैः श्रुतयः स्मारिताः, घटक-श्रुत्य्-अर्थम् आह – **सर्वावस्थयोर्** इति ।  
 आकृत्य्-अधिकरण-न्यायं स्मारयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the context here, the object of enjoyment, the enjoyer and the Controller of all are (first) declared to possess distinct natures; then origination etc., which belong to the object of enjoyment, are denied in relation to the enjoyer; then it is declared that he (the enjoyer)is eternal; then origination and ether conditions which belong to the object of enjoyment, and the conditions such as that of being the abode of wrong aims of life etc., which belong to the enjoyer, are denied in relation to the Controller; then it is declared that He is eternal, is free from all that is evil, and is always omniscient, and that He wills the truth, is the Lord of what is the lord of the senses (i.e., the individual self) and is the Lord of the universe; then it is declared that the intelligent and non-intelligent things in all conditions are His body and that He is (their) Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि विभिन्न स्वभाव वाले, भोग्य (जागतिक पदार्थ) भोक्ता (जीव) और नियंता (ब्रह्म) का निरूपण इस प्रकार किया गया है - भोग्यगत उत्पत्ति आदि का भोक्ता में प्रतिषेध करके उसकी नित्यता का प्रतिपादन करके-भोग्यगत उत्पत्ति आदि और भोक्तागत जागतिक आसक्ति का नियन्ता में प्रतिषेध करके उसकी नित्यतानिर्दोषता, सर्वज्ञता, सत्यसंकल्पता, करणाधिपाधिपता - विश्वाधिपत्यता का प्रतिपादन करके समस्त अवस्था वाले जडचेतन को उनका शरीर तथा उन परमात्मा को सबका अंतर्यामी बतलाया गया है।
-</details>
 </details>
 
 ## ब्रह्मण एव कार्यत्व-कारणत्वयोर्विवेकः
@@ -711,9 +771,17 @@ In the context here, the object of enjoyment, the enjoyer and the Controller of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 While Brahman thus has for its modes (prakāra) the sentient and non-sentient beings in which it ever is embodied,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, through the intelligent and non-intelligent things always forming His body, the Brahman has them (both) as His modes. He sometimes remains, having as His body the intelligent and non-intelligent things which have attained the subtle condition that does not deserve to be mentioned as distinct from Him.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -725,11 +793,6 @@ While Brahman thus has for its modes (prakāra) the sentient and non-sentient be
 
 **अतः सर्वदेति** – सर्वदा चिद्-अचिद्-वस्तु-शरीरं चेत् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, through the intelligent and non-intelligent things always forming His body, the Brahman has them (both) as His modes. He sometimes remains, having as His body the intelligent and non-intelligent things which have attained the subtle condition that does not deserve to be mentioned as distinct from Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,9 +802,12 @@ Therefore, through the intelligent and non-intelligent things always forming His
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 during certain periods those beings abide in so subtle a condition as to be incapable of receiving designations different from that of Brahman itself;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -768,17 +834,14 @@ during certain periods those beings abide in so subtle a condition as to be inca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman then is said to be in its causal state.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्कारणावस्थं ब्रह्म।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This is the Brahman in His causal state.
 </details>
@@ -789,6 +852,12 @@ This is the Brahman in His causal state.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्कारणावस्थं ब्रह्म।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कदाचिच् च विभक्त-नाम-रूप-स्थूल-चिद्-अचिद्-वस्तु-शरीरम्;
@@ -796,9 +865,12 @@ This is the Brahman in His causal state.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, on the other hand, its body is constituted by all those beings in their gross state, when they have separate, distinct names and forms,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -814,9 +886,12 @@ When, on the other hand, its body is constituted by all those beings in their gr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman is said to be in its effected condition.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -834,9 +909,24 @@ Brahman is said to be in its effected condition.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, now, Brahman passes over from the causal state into the effected state, the aggregate of non-sentient things which in the causal state were destitute of name and form undergoes an essential change of nature – implying the possession of distinct names and so on – so as to become fit to constitute objects of fruition for sentient beings;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And sometimes He has as His body the intelligent and the non-intelligent things that have names and forms differentiating them from Him, and this is He in the condition of the produced effect.
+
+It being so, when He who is in the causal state attains the condition of the produced effect, that part (of Him), which is non-intelligent and is in the causal condition, is devoid of the qualities of sound etc. (which are the properties of evolved prakṛiti)-(that part) undergoes, for the purpose of being an object of enjoyment (to the individual self), that modification which consists in the change of its essential nature through becoming possessed of such qualities as sound.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कारणावस्था का जड़ भाग, शब्दादि होन होने से भोग्य नहीं होता; भोग्यता संपादन के लिए ही उस जड़ भाग की, कार्यावस्था में भोगने योग्य शब्दादि रूपी, अन्यथाभाव विकृति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -854,18 +944,6 @@ When, now, Brahman passes over from the causal state into the effected state, th
 नाम-रूप-विभागानर्ह-सूक्ष्म-दशापत्ति-रूपं कारणत्वं, तद्-अर्ह-स्थूल-दशापत्ति-रूपं कार्यत्वं च तुल्यं चेत्, कथम् अत्र वक्ष्यमाण-विधि-निषेध-विषय-भूतम् अवान्तर-वैषम्यम् उच्यत इत्य् अत्राह – **तत्रेति** ।  
 अचिदः स्वरूपान्यथाभाव-रूप-परिणामित्वे हेतुम् आह – **भोग्यत्वायेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And sometimes He has as His body the intelligent and the non-intelligent things that have names and forms differentiating them from Him, and this is He in the condition of the produced effect.
-
-It being so, when He who is in the causal state attains the condition of the produced effect, that part (of Him), which is non-intelligent and is in the causal condition, is devoid of the qualities of sound etc. (which are the properties of evolved prakṛiti)-(that part) undergoes, for the purpose of being an object of enjoyment (to the individual self), that modification which consists in the change of its essential nature through becoming possessed of such qualities as sound.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कारणावस्था का जड़ भाग, शब्दादि होन होने से भोग्य नहीं होता; भोग्यता संपादन के लिए ही उस जड़ भाग की, कार्यावस्था में भोगने योग्य शब्दादि रूपी, अन्यथाभाव विकृति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -876,9 +954,22 @@ It being so, when He who is in the causal state attains the condition of the pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the change, on the other hand, which the sentient beings (the souls) undergo on that occasion is nothing more than a certain expansion of intelligence (or consciousness), capacitating them to experience the different rewards or punishments for their previous deeds.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And in the case of that part which is intelligent, for the purpose of being the enjoyer of particular results of karma, there is that modification, which consists in the contraction and expansion of knowledge, so as to be consistent with those results (of karma).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कारणावस्था के चेतन भाग की, कर्मफल विशेष मुक्ति के लिए, उसी के अनुरूप तारम्यानुसार, ज्ञान विकास रूपी, विकृति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -890,16 +981,6 @@ the change, on the other hand, which the sentient beings (the souls) undergo on 
 
 चितो ज्ञान-सङ्कोच-विकास-रूप-कार्यत्वे हेतुम् आह – **भोक्तृत्वायेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And in the case of that part which is intelligent, for the purpose of being the enjoyer of particular results of karma, there is that modification, which consists in the contraction and expansion of knowledge, so as to be consistent with those results (of karma).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कारणावस्था के चेतन भाग की, कर्मफल विशेष मुक्ति के लिए, उसी के अनुरूप तारम्यानुसार, ज्ञान विकास रूपी, विकृति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -909,9 +990,22 @@ And in the case of that part which is intelligent, for the purpose of being the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The ruling element of the world, i.e. the Lord, finally, who has the sentient and non-sentient beings for his modes, undergoes a change in so far as he is, at alternating periods, embodied in all those beings in their alternating states.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As regards that part which is that of the Controller and which is characterised by both (the intelligent and non-intelligent things as His) modes, there is that modification which consists in His being characterised by the two modes in those (two different) conditions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दोनों प्रकारों से विशिष्ट, नियंत्रंश में, दोनों (कार्य कारण) अवस्थाओं से विशिष्ट, विकार होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -922,16 +1016,6 @@ The ruling element of the world, i.e. the Lord, finally, who has the sentient an
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परमात्मनस् तत्तद्-अवस्थ-चिद्-अचिन्-नियमन-रूप-विकारास्पदत्वम् आह – **उभयेत्यादिना** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As regards that part which is that of the Controller and which is characterised by both (the intelligent and non-intelligent things as His) modes, there is that modification which consists in His being characterised by the two modes in those (two different) conditions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दोनों प्रकारों से विशिष्ट, नियंत्रंश में, दोनों (कार्य कारण) अवस्थाओं से विशिष्ट, विकार होता है।
 </details>
 </details>
 
@@ -945,9 +1029,24 @@ As regards that part which is that of the Controller and which is characterised 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The two modes, and he to whom the modes belong, thus undergo a common change in so far as in the case of all of them the causal condition passes over into a different condition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The modification of the causal condition which consists in its attaining a different condition is the same, both in the case of the two modes and in the case of the Possessor of the modes.991
+
+> **Note 991:** The organic unity consisting of the Brahman, the individual selves and non-intelligent matter, changes alternately from a subtle to a gross state and vice versa. The former is the state of pralaya, and the latter that of creation. What happens during the change of state is here explained. In regard to non-intelligent matter, there is a change in essential nature. So far as the individual self is concerned, knowledge expands or contracts. As regards the Brahman, His modes are in a subtle condition in one state and in a gross condition in another state. This view is central to Rāmānuja's thinking. It helps him to account for a changing world having the unchanging Brahman as its Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कारणावस्था में जो अवस्थान्तरापत्ति विकार होता है वह, दोनों प्रकारों और प्रकारी में, समान रूप वाला होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -964,18 +1063,6 @@ The two modes, and he to whom the modes belong, thus undergo a common change in 
 
 कार्यत्वं ब्रह्मणः कथम् इत्य् अत्राह – **कारणावस्थाया** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The modification of the causal condition which consists in its attaining a different condition is the same, both in the case of the two modes and in the case of the Possessor of the modes.991
-
-> **Note 991:** The organic unity consisting of the Brahman, the individual selves and non-intelligent matter, changes alternately from a subtle to a gross state and vice versa. The former is the state of pralaya, and the latter that of creation. What happens during the change of state is here explained. In regard to non-intelligent matter, there is a change in essential nature. So far as the individual self is concerned, knowledge expands or contracts. As regards the Brahman, His modes are in a subtle condition in one state and in a gross condition in another state. This view is central to Rāmānuja's thinking. It helps him to account for a changing world having the unchanging Brahman as its Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कारणावस्था में जो अवस्थान्तरापत्ति विकार होता है वह, दोनों प्रकारों और प्रकारी में, समान रूप वाला होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -987,9 +1074,26 @@ The modification of the causal condition which consists in its attaining a diffe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is with reference to this change undergone by one substance in passing over into a different state that the Cḥandogya says that through the knowledge of one thing everything is known, and illustrates this by the case of the lump of clay (knowing which we know all things made of clay).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this very reason, having regard to the modification which consists of one and the same thing undergoing a change of state, the passage-which begins with, "(Do you know that Controller) by (knowing) whom what is not heard becomes heard?" (Chhānd. Up. VI. 1. 3)-lays down the proposition that by knowing a certain one thing all becomes known; and then the illustrative examples of the lump of clay etc.-which are stated in the passage beginning with, "My dear child, just as by (knowing) one (lump of clay, all that is made of clay becomes known)" (Chhānd. Up. VI. 1. 4)-are given by way of demonstrating that (proposition).992
+
+> **Note 992:** The example of the lump of clay from the Upaniṣhad is intended only to be a similitude to the change of state in a substance having many attributes. That the clay lacks intelligence, or that it is solid earth is irrelevant and not to the point. Thus the example does not in any way obscure or distort the truth that the Brahman has for His attributes both non-intelligent matter and intelligent individual selves and that He is free from any change in His essential nature. This is indeed what is illustrated. (Ś.P.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक ही की अवस्थान्तरापत्ति रूप विकार स्थिति के विषय में "येनाश्रुतं श्रुतम्" इत्यादि से एक विज्ञान से समस्त विज्ञान को प्रतिज्ञा का सिद्धान्त बतलाकर, मिट्टी आदि के दृष्टान्त की " यथा सौम्यकेन' इत्यादि श्रुति से दिखालाया गया है। ज्ञान के संकोच विकास के साधक विशेष विशेष देहों के संबंध और वियोग जन्य, जीवों की उत्पत्ति और विनाश के बोधक- " प्रजापति ने प्रजाओं की सृष्टि की" इत्यादि वाक्य हैं। उत्पत्ति प्रतिषेधक और नित्यता के बोधक- " न जायते म्रियते" नित्योनित्यानाम इत्यादि वाक्यों का अभिप्राय यह है कि अचिदंश की तरह चिदंश की, स्वरूपान्यथाभाव स्थिति नहीं होती। पर-तत्त्व विषयक "स वा एष महानज" नित्याना नित्यो" इत्यादि श्रुतियों का अभिप्राय यह है कि संकोच विकास रूप चेतन विकाश उसमें (परतत्त्व में नहीं होते। सदा जड़चेतनमय होते हुए, सृष्टि के पूर्व नाम रूपों की विभक्ति से रहित होने से, ब्रह्म का एक त्वावधारण भी उपपन्न हो जाता है। "यह जगत् सृष्टि के पूर्व अव्यक्त था, सृष्टि के समय नाम रूप वाला हो गया "इत्यादि श्रुति भी, नाम रूप विभाग के सद्भाव और असद्भाव के अनुसारएकता और अनेकता बतलाती है। येत्वविद्योपाधिकं जीवत्वं वदंति, ये च पारिमार्थिकोपाधिकृत, ये च सन्मात्रस्वरूपं ब्रह्म स्वयमेव भोक्त भोग्य नियंतृरूपेण त्रिधावस्थितं वदंति सर्वेऽप्येते अविद्याशक रुपाधिशक्त ेर्भोक्त भोग्यनियंतृशक्तीनां च प्रलयकालेऽवस्थानेऽपितदानीमेकत्वावधारणं नामरूपविभागाभावादेवोपपादयंति।
+
+जो लोग (शांकर) जीव को अविद्योपाधिक कहते हैं, और जो लोग ( भास्कर आदि) पारमार्थिक उपाधिकृत मानते हैं, तथा जो लोग (श्री निवास आदि) एकमात्र सत् स्वरूप ब्रह्म को ही, स्वयं भोक्ता - भोग्य - और नियंता रूप तीन अवस्थाओं वाला मानते हैं; वे सब अविद्याशक्तिउपधिशक्ति-भोक्ता-भोग्य और नियंत्तृशक्ति संपन्न, नाम रूप विभाग रहित एकत्वावधारण (एकता) का ही, प्रकारान्तर से समर्थन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1011,20 +1115,6 @@ It is with reference to this change undergone by one substance in passing over i
 तथा चिद्-अचिद्-विशिष्टत्वं स्वरूपान्यथाभाव-लक्षण-विकाराभावं च ब्रह्मणि न बाधते मृत्-पिण्ड-लोह-मण्यादि-दृष्टान्तः;  
 अपि त्व् अनेक-विशेषण-विशिष्टैक-द्रव्यावस्थान्तर-योग-मात्रे स दृष्टान्तः, रूपादिमत्त्वान् मृत्-पिण्डादेर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this very reason, having regard to the modification which consists of one and the same thing undergoing a change of state, the passage-which begins with, "(Do you know that Controller) by (knowing) whom what is not heard becomes heard?" (Chhānd. Up. VI. 1. 3)-lays down the proposition that by knowing a certain one thing all becomes known; and then the illustrative examples of the lump of clay etc.-which are stated in the passage beginning with, "My dear child, just as by (knowing) one (lump of clay, all that is made of clay becomes known)" (Chhānd. Up. VI. 1. 4)-are given by way of demonstrating that (proposition).992
-
-> **Note 992:** The example of the lump of clay from the Upaniṣhad is intended only to be a similitude to the change of state in a substance having many attributes. That the clay lacks intelligence, or that it is solid earth is irrelevant and not to the point. Thus the example does not in any way obscure or distort the truth that the Brahman has for His attributes both non-intelligent matter and intelligent individual selves and that He is free from any change in His essential nature. This is indeed what is illustrated. (Ś.P.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक ही की अवस्थान्तरापत्ति रूप विकार स्थिति के विषय में "येनाश्रुतं श्रुतम्" इत्यादि से एक विज्ञान से समस्त विज्ञान को प्रतिज्ञा का सिद्धान्त बतलाकर, मिट्टी आदि के दृष्टान्त की " यथा सौम्यकेन' इत्यादि श्रुति से दिखालाया गया है। ज्ञान के संकोच विकास के साधक विशेष विशेष देहों के संबंध और वियोग जन्य, जीवों की उत्पत्ति और विनाश के बोधक- " प्रजापति ने प्रजाओं की सृष्टि की" इत्यादि वाक्य हैं। उत्पत्ति प्रतिषेधक और नित्यता के बोधक- " न जायते म्रियते" नित्योनित्यानाम इत्यादि वाक्यों का अभिप्राय यह है कि अचिदंश की तरह चिदंश की, स्वरूपान्यथाभाव स्थिति नहीं होती। पर-तत्त्व विषयक "स वा एष महानज" नित्याना नित्यो" इत्यादि श्रुतियों का अभिप्राय यह है कि संकोच विकास रूप चेतन विकाश उसमें (परतत्त्व में नहीं होते। सदा जड़चेतनमय होते हुए, सृष्टि के पूर्व नाम रूपों की विभक्ति से रहित होने से, ब्रह्म का एक त्वावधारण भी उपपन्न हो जाता है। "यह जगत् सृष्टि के पूर्व अव्यक्त था, सृष्टि के समय नाम रूप वाला हो गया "इत्यादि श्रुति भी, नाम रूप विभाग के सद्भाव और असद्भाव के अनुसारएकता और अनेकता बतलाती है। येत्वविद्योपाधिकं जीवत्वं वदंति, ये च पारिमार्थिकोपाधिकृत, ये च सन्मात्रस्वरूपं ब्रह्म स्वयमेव भोक्त भोग्य नियंतृरूपेण त्रिधावस्थितं वदंति सर्वेऽप्येते अविद्याशक रुपाधिशक्त ेर्भोक्त भोग्यनियंतृशक्तीनां च प्रलयकालेऽवस्थानेऽपितदानीमेकत्वावधारणं नामरूपविभागाभावादेवोपपादयंति।
-
-जो लोग (शांकर) जीव को अविद्योपाधिक कहते हैं, और जो लोग ( भास्कर आदि) पारमार्थिक उपाधिकृत मानते हैं, तथा जो लोग (श्री निवास आदि) एकमात्र सत् स्वरूप ब्रह्म को ही, स्वयं भोक्ता - भोग्य - और नियंता रूप तीन अवस्थाओं वाला मानते हैं; वे सब अविद्याशक्तिउपधिशक्ति-भोक्ता-भोग्य और नियंत्तृशक्ति संपन्न, नाम रूप विभाग रहित एकत्वावधारण (एकता) का ही, प्रकारान्तर से समर्थन करते हैं।
-</details>
 </details>
 
 ## उत्पत्त्यनुत्पत्त्यादिपरश्रुतिविषयविभागः
@@ -1037,9 +1127,17 @@ For this very reason, having regard to the modification which consists of one an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts such as 'Prajāpati sent forth the creatures,' which declare the origination of the soul, really mean only to state that the souls are by turns associated with or dissociated from bodies – the effect of which is that their intelligence is either contracted or expanded.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are the following and other similar scriptural passages:" Prajāpati created the (embodied) creatures (Taitt. Br. I. 1. 10); these which declare origination and death in relation to the individual self refer to its association with and disassociation from several particular bodies so as to cause this kind of contraction and expansion of its knowledge (which has been mentioned above).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1056,11 +1154,6 @@ Texts such as 'Prajāpati sent forth the creatures,' which declare the originati
 
 उत्पत्त्य्-अनुत्पत्त्य्-आदि-पराणां श्रुतीनां विषय-विभागम् आह – **ईदृशेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are the following and other similar scriptural passages:" Prajāpati created the (embodied) creatures (Taitt. Br. I. 1. 10); these which declare origination and death in relation to the individual self refer to its association with and disassociation from several particular bodies so as to cause this kind of contraction and expansion of its knowledge (which has been mentioned above).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1071,19 +1164,22 @@ There are the following and other similar scriptural passages:" Prajāpati creat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts again which deny the origination of the soul and affirm its permanency ('He is not born and does not die,' &c.) mean to say that the soul does not, like the non-sentient element of creation, undergo changes of essential nature.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are again the following among other similar scriptural passages:" It (i.e., the individual self) is neither born, nor does it die " (Kaṭh. Up. II. 18); and "He is the Eternal among the eternals" (Śvet. Up. VI. 13). These passages which deny origination and which also declare eternity mean (in relation to the individual self) the absence of the change of essential nature as in the case of the non-intelligent part.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अचिदंशवत्स्वरूपान्यथात्वाभावाभिप्राया उत्पत्तिप्रतिषेधवादिन्यो नित्यत्ववादिन्यश्च **न जायते म्रियते** (कठ.२.१८) इत्याद्याः, नित्यो नित्यानाम् (श्वेत.६.१३) इत्याद्याश्च श्रुतयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are again the following among other similar scriptural passages:" It (i.e., the individual self) is neither born, nor does it die " (Kaṭh. Up. II. 18); and "He is the Eternal among the eternals" (Śvet. Up. VI. 13). These passages which deny origination and which also declare eternity mean (in relation to the individual self) the absence of the change of essential nature as in the case of the non-intelligent part.
 </details>
 </details>
 
@@ -1099,9 +1195,17 @@ There are again the following among other similar scriptural passages:" It (i.e.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And finally there are texts the purport of which it is to declare the absence of change of essential nature as well as of alternate expansion and contraction of intelligence – cp. 'That is the great unborn Self, undecaying, undying, immortal, Brahman' (Br̥. Up. IV, 4, 25); 'the eternal thinker,' &c. (Ka. Up. II, 5, 13); such texts have for their subject the highest Lord.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, there are the following and other similar scriptural passages: "This aforesaid Person is indeed the Great Self who is free from birth, free from old age, free from death, and is immortal (i.e., beyond the samsāra)...... (He is) the Brahman" (Bṛih. Up. IV. 4. 25); and "He is the Eternal among the eternals" (Śvet. Up. VI. 13). These passages, which deal with the Supreme Being, mean that (with reference to Him) there is the absence of the two kinds of undesirable modifications, which consist in the change of essential nature and in the contraction and expansion of knowledge.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1118,11 +1222,6 @@ And finally there are texts the purport of which it is to declare the absence of
 
 **अनिष्ट-विकाराभावाभिप्राया** इति – अनिष्ट-शब्देन **"सो ऽकामयत बहु स्याम्"** इत्याद्य्-उक्तेष्ट-विकारा व्यावृत्ताः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, there are the following and other similar scriptural passages: "This aforesaid Person is indeed the Great Self who is free from birth, free from old age, free from death, and is immortal (i.e., beyond the samsāra)...... (He is) the Brahman" (Bṛih. Up. IV. 4. 25); and "He is the Eternal among the eternals" (Śvet. Up. VI. 13). These passages, which deal with the Supreme Being, mean that (with reference to Him) there is the absence of the two kinds of undesirable modifications, which consist in the change of essential nature and in the contraction and expansion of knowledge.
-</details>
 </details>
 
 ## सदा विशिष्टस्याऽपि ब्रह्मणः, प्राक् सृष्टेरेकत्वोपपत्तिः
@@ -1135,9 +1234,17 @@ Further, there are the following and other similar scriptural passages: "This af
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this also explains how Brahman, which is at all times differentiated by the sentient and non-sentient beings that constitute its body, can be said to be one only previous to creation; the statement is possible because at that time the differentiation of names and forms did not exist.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is in this manner that, in regard to the Brahman who is always associated with the intelligent and the non-intelligent things, clear determination of oneness before the creation of the world appropriately fits in, owing to the absence (then) of the differentiation of names and forms.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1154,11 +1261,6 @@ All this also explains how Brahman, which is at all times differentiated by the 
 
 सर्वदा चिद्-अचिद्-विशिष्टं ब्रह्म चेद् एकत्वावधारणं कथम् इत्य् अत्राह – **एवम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is in this manner that, in regard to the Brahman who is always associated with the intelligent and the non-intelligent things, clear determination of oneness before the creation of the world appropriately fits in, owing to the absence (then) of the differentiation of names and forms.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1168,9 +1270,17 @@ It is in this manner that, in regard to the Brahman who is always associated wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That that which makes the difference between plurality and unity is the presence or absence of differentiation through names and forms, is distinctly declared in the text, 'Now all this was undifferentiated. It became differentiated by form and name' (Br̥. Up. I, 4, 7).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are the scriptural passages such as the following: "Indeed, this was then undifferentiated. It has now been differentiated by names and forms" (Bṛih. Up. I. 4. 7). These declare indeed manifoldness and oneness (in regard to the Brahman), owing to the existence and non-existence respectively of the differentiation of names and forms.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1181,11 +1291,6 @@ That that which makes the difference between plurality and unity is the presence
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 श्रुत्या नाम-रूप-विभाग-तद्-अभावाभ्यां नानात्वैकत्व-वचनाद् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are the scriptural passages such as the following: "Indeed, this was then undifferentiated. It has now been differentiated by names and forms" (Bṛih. Up. I. 4. 7). These declare indeed manifoldness and oneness (in regard to the Brahman), owing to the existence and non-existence respectively of the differentiation of names and forms.
 </details>
 </details>
 
@@ -1204,9 +1309,26 @@ There are the scriptural passages such as the following: "Indeed, this was then 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those also who hold that the individual soul is due to Nescience; and those who hold it to be due to a real limiting adjunct (upādhi); and those who hold that Brahman, whose essential nature is mere Being, assumes by itself the threefold form of enjoying subjects, objects of enjoyment, and supreme Ruler; can all of them explain the unity which Scripture predicates of Brahman in the pralaya state, only on the basis of the absence of differentiation by names and forms; for according to them also (there is no absolute unity at any time, but) either the potentiality of Nescience, or the potentiality of the limiting adjunct, or the potentialities of enjoying subjects, objects of enjoyment, and supreme Ruler persist in the pralaya condition also. And, moreover, it is proved by the two Sūtras, II, 1, 33; 35, that the distinction of the several individual souls and the stream of their works are eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Those, however, who (like Śaṅkara) uphold the theory that the condition of the individual self is due to the limiting condition of ignorance; those, again, who (like Bhāskara) maintain that it (i.e., that condition) is due to real limiting adjuncts; and those again who (like Yādavaprakāśa) hold that the Brahman whose essential nature is pure existence is Himself existent in the three conditions of the enjoyer, the object of enjoyment and (their) Controller-all these state that, although the power of ignorance, the power of the limiting conditions and the powers of the enjoyer, of the object of enjoyment and of the Controller are existent even during the time of (the) dissolution (of the universe), even then the determination of the oneness(of the Brahman) is certainly due to the absence of differentiation by names and forms.
+
+There is the further reason also that both the distinction among the individual selves and the stream of their karmas are admitted to be beginningless (by the Sūtrakāra) under the aphorisms: "There is no partiality or mercilessness (in Him), because it (i.e., creation) is dependent (on karma)......" (Ved. Sūt. II. 1. 34); and "If it be said that there is no karma (or results of work before creation) because (of the declaration in the scriptures) of non-distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so; because they (i.e., both the individual selves and the stream of karma) are beginningless. It (i.e., the non-distinction) is appropriate, and it (i.e., the beginninglessness of the souls) is also declared in the scriptures" (Ved. Sūt. II. 1. 35).
+
+There is, however, this much of distinction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वैषम्यनैर्घृण्ये" न कर्माविभागादिति " इत्यादि दोनों सूत्रों से, जीव का भेद और उसका कर्म प्रवाह तथा उन दोनों की अनादिता तो, वे लोग भी स्वीकारते हैं पर उनके मानने का अपना विशेष ढंग है-एक के मत में, - अनादि अविद्या से ब्रह्म स्वयं ही मोहित होता है। दूसरे के मत में - पारमार्थिक अनादि उपाधि से ब्रह्म का स्वरूप आवद्ध होता है। तीसरे के मत में - ब्रह्म ही स्वयं विचित्र आकारों में परिणत होकर कर्म फल तथा अनिष्टों का भोग करता है, भोक्तृत्व का अभाव होते हुए भी, सर्वज्ञनियंता, भोक्ता को अपने से अभिन्न मानकर स्वयं ही भोग करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1224,20 +1346,6 @@ Those also who hold that the individual soul is due to Nescience; and those who 
 
 **ये त्व्** इति – सूत्रोक्तत्वात् परैर् अपि तद्-अभ्युपगमाद् इति हेतु-द्वयम् उक्तं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those, however, who (like Śaṅkara) uphold the theory that the condition of the individual self is due to the limiting condition of ignorance; those, again, who (like Bhāskara) maintain that it (i.e., that condition) is due to real limiting adjuncts; and those again who (like Yādavaprakāśa) hold that the Brahman whose essential nature is pure existence is Himself existent in the three conditions of the enjoyer, the object of enjoyment and (their) Controller-all these state that, although the power of ignorance, the power of the limiting conditions and the powers of the enjoyer, of the object of enjoyment and of the Controller are existent even during the time of (the) dissolution (of the universe), even then the determination of the oneness(of the Brahman) is certainly due to the absence of differentiation by names and forms.
-
-There is the further reason also that both the distinction among the individual selves and the stream of their karmas are admitted to be beginningless (by the Sūtrakāra) under the aphorisms: "There is no partiality or mercilessness (in Him), because it (i.e., creation) is dependent (on karma)......" (Ved. Sūt. II. 1. 34); and "If it be said that there is no karma (or results of work before creation) because (of the declaration in the scriptures) of non-distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so; because they (i.e., both the individual selves and the stream of karma) are beginningless. It (i.e., the non-distinction) is appropriate, and it (i.e., the beginninglessness of the souls) is also declared in the scriptures" (Ved. Sūt. II. 1. 35).
-
-There is, however, this much of distinction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वैषम्यनैर्घृण्ये" न कर्माविभागादिति " इत्यादि दोनों सूत्रों से, जीव का भेद और उसका कर्म प्रवाह तथा उन दोनों की अनादिता तो, वे लोग भी स्वीकारते हैं पर उनके मानने का अपना विशेष ढंग है-एक के मत में, - अनादि अविद्या से ब्रह्म स्वयं ही मोहित होता है। दूसरे के मत में - पारमार्थिक अनादि उपाधि से ब्रह्म का स्वरूप आवद्ध होता है। तीसरे के मत में - ब्रह्म ही स्वयं विचित्र आकारों में परिणत होकर कर्म फल तथा अनिष्टों का भोग करता है, भोक्तृत्व का अभाव होते हुए भी, सर्वज्ञनियंता, भोक्ता को अपने से अभिन्न मानकर स्वयं ही भोग करते हैं।
-</details>
 </details>
 
 ## विशिष्टाद्वैतिनां त्रिविधाद्वैतिनां च विशेषः
@@ -1251,9 +1359,17 @@ There is, however, this much of distinction.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is, however, the following difference between those several views. The first-mentioned view implies that Brahman itself is under the illusive influence of beginningless Avidyā. According to the second view, the effect of the real and beginningless limiting adjunct is that Brahman itself is in the state of bondage; for there is no other entity but Brahman and the adjunct.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of one school (i.e., that of Śaṅkara), through the influence of the beginningless ignorance the Brahman Himself (of His own accord) becomes ignorant. In the case of another school (i.e., that of Bhāskara), under the influence of the real and beginningless limiting conditions, the essential nature itself of the Brahman becomes subject to bondage, because there is no entity other than the Brahman and the limiting conditions.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1270,11 +1386,6 @@ There is, however, the following difference between those several views. The fir
 
 तर्हि परेषां पक्ष एव स्वीकार्य इत्य् अत्राह – **इयान्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of one school (i.e., that of Śaṅkara), through the influence of the beginningless ignorance the Brahman Himself (of His own accord) becomes ignorant. In the case of another school (i.e., that of Bhāskara), under the influence of the real and beginningless limiting conditions, the essential nature itself of the Brahman becomes subject to bondage, because there is no entity other than the Brahman and the limiting conditions.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1287,9 +1398,24 @@ In the case of one school (i.e., that of Śaṅkara), through the influence of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 According to the third view, Brahman itself assumes different forms, and itself experiences the various unpleasant consequences of deeds. Nor would it avail to say that that part of Brahman which is the Ruler is not an experiencing subject; for as Brahman is all-knowing it recognises the enjoying subject as non-different from itself, and thus is itself an enjoying subject.--According to our view, on the other hand, Brahman, which has for its body all sentient and non-sentient beings, whether in their subtle or their gross state, is always – in its effected as well as in its causal condition free from all shadow of imperfection, and a limitless ocean as it were of all exalted qualities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of yet another school (i.e., that of Yādavaprakāśa), the Brahman Himself undergoes changes in various forms and enjoys the undesirable fruits of karmas. It is true that that part (of the Brahman) which is the Controller, does not have the condition of the enjoyer; but being omniscient He regards the enjoyer (i.e., the individual self) as non-different from Himself, and hence He Himself enjoys (the pleasures and pains of the individual self).
+
+In our case, however, the Brahman, who has for His body both the intelligent and non-intelligent things in their gross and subtle states, exists in the states of both cause and effect. Yet, He is always free from even the smallest trace of all that is evil, and is one whose innumerable noble qualities like that of willing the truth constitute an ocean.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हमारी दृष्टि से तो, स्थूल सूक्ष्म अवस्था वाले, जड़चेतनमय शरीरी ब्रह्म, कार्य कारण दोनों अवस्थाओं में स्थित रहते हुए भी, निर्दोषता, सत्य संकल्पता आदि अपरिमित उदार विशेष गुणों सहित विराजते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1306,18 +1432,6 @@ According to the third view, Brahman itself assumes different forms, and itself 
 
 नियन्त्रंशस्य न भोक्तृत्वम् इत्य् अत्राह – **नियन्त्रंशस्येति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of yet another school (i.e., that of Yādavaprakāśa), the Brahman Himself undergoes changes in various forms and enjoys the undesirable fruits of karmas. It is true that that part (of the Brahman) which is the Controller, does not have the condition of the enjoyer; but being omniscient He regards the enjoyer (i.e., the individual self) as non-different from Himself, and hence He Himself enjoys (the pleasures and pains of the individual self).
-
-In our case, however, the Brahman, who has for His body both the intelligent and non-intelligent things in their gross and subtle states, exists in the states of both cause and effect. Yet, He is always free from even the smallest trace of all that is evil, and is one whose innumerable noble qualities like that of willing the truth constitute an ocean.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हमारी दृष्टि से तो, स्थूल सूक्ष्म अवस्था वाले, जड़चेतनमय शरीरी ब्रह्म, कार्य कारण दोनों अवस्थाओं में स्थित रहते हुए भी, निर्दोषता, सत्य संकल्पता आदि अपरिमित उदार विशेष गुणों सहित विराजते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1327,17 +1441,14 @@ In our case, however, the Brahman, who has for His body both the intelligent and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All imperfections, and suffering, and all change belong not to Brahman, but only to the sentient and non-sentient beings which are its modes. This view removes all difficulties.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रकारभूतचिदचित् वस्तुगताः अपुरुषार्थाः स्वरूपान्यथाभावाश्चेति सर्वं समञ्जसम्॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The wrong aims of life and the changes relating to essential nature belong respectively to the intelligent and the non-intelligent things which are His modes. Everything becomes harmonious and consistent in this manner.
 </details>
@@ -1348,6 +1459,12 @@ The wrong aims of life and the changes relating to essential nature belong respe
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्रकारभूतचिदचित् वस्तुगताः अपुरुषार्थाः स्वरूपान्यथाभावाश्चेति सर्वं समञ्जसम्॥१८॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये आत्माधिकरणम् ॥ ३ ॥**
@@ -1355,9 +1472,12 @@ The wrong aims of life and the changes relating to essential nature belong respe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the Self.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

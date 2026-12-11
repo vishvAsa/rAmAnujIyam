@@ -17,9 +17,19 @@ title = "१० अग्निहोत्राद्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. But the Agnihotra and the rest, (because they tend) to that effect only; this being seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 16. Agnihotrādi tu tatkāryāyaiva taddarśanāt (485)**
+
+Agnihotra etc., however, have to be performed solely for producing that effect (i.e., the origination of vidyā), because it is so seen declared in the scripture.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -33,13 +43,6 @@ title = "१० अग्निहोत्राद्यधिकरणम्"
 
 **इतरस्याप्य् एवम् असंश्लेषः** इति ... दूषितान्तःकरणस्य विद्योत्पत्तिर् एव न स्यात् ॥ १६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 16. Agnihotrādi tu tatkāryāyaiva taddarśanāt (485)**
-
-Agnihotra etc., however, have to be performed solely for producing that effect (i.e., the origination of vidyā), because it is so seen declared in the scripture.
-</details>
 </details>
 
 ## अवान्तरसङ्गतिः
@@ -51,6 +54,19 @@ Agnihotra etc., however, have to be performed solely for producing that effect (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under the aphorism, "In the same manner there is non-attachment (as also destruction) even of other (than sinful deeds)" (Ved. Sūt. IV. 1. 14), it has been stated that there is non-attachment of even good deeds by reason of the strength of vidyā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इतरस्याप्यसंश्लेषः" सूत्र से बतलाया गया कि — विद्या के प्रभाव से पुण्यों का भी असंश्लेष हो जाता है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -80,16 +96,6 @@ Agnihotra etc., however, have to be performed solely for producing that effect (
 यदा विद्यैव फलं तदा चाश्लेष-वचनस्य विद्वत्-सम्बन्ध्याश्रम-धर्म-व्यतिरिक्त-विषयत्वेन कार्याश्लेषाभावाद् अनुष्ठेयता,  
 पूर्व-पक्षम् आह — **इतरस्ये**त्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under the aphorism, "In the same manner there is non-attachment (as also destruction) even of other (than sinful deeds)" (Ved. Sūt. IV. 1. 14), it has been stated that there is non-attachment of even good deeds by reason of the strength of vidyā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इतरस्याप्यसंश्लेषः" सूत्र से बतलाया गया कि — विद्या के प्रभाव से पुण्यों का भी असंश्लेष हो जाता है।
-</details>
 </details>
 
 ## पूर्वपक्षः युक्त्या
@@ -102,17 +108,14 @@ Under the aphorism, "In the same manner there is non-attachment (as also destruc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It might here be said that special works incumbent on the several āśramas, as e. g. the Agnihotra, need not be undertaken by those who are not desirous of their results, since these works also fall under the category of good works the result of which does not 'cling.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अग्निहोत्रादीनां नित्यनैमित्तिकानां स्वाश्रमधर्माणामपि सुकृतत्वसामान्येन तत्फलस्याश्लेषादनिच्छतोऽननुष्ठाने प्राप्ते
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Agnihotra and all other daily and occasional rituals of one's own stage of life are also good deeds in general, and hence there is no attachment of their results, and therefore one who does not like (them) need not perform them.
 </details>
@@ -120,6 +123,12 @@ Agnihotra and all other daily and occasional rituals of one's own stage of life 
 <details><summary>ललित-कृष्णः</summary>
 
 यदि ऐसा ही है तो नित्य-नैमित्तिक अग्निहोत्रादि आश्रमधर्म जो कि पुण्य कर्म ही हैं उनका भी असंश्लेष होगा, तो उसके अनुष्ठान में प्रवृत्ति ही क्यों होगी?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अग्निहोत्रादीनां नित्यनैमित्तिकानां स्वाश्रमधर्माणामपि सुकृतत्वसामान्येन तत्फलस्याश्लेषादनिच्छतोऽननुष्ठाने प्राप्ते
 </details>
 </details>
 
@@ -132,9 +141,22 @@ Agnihotra and all other daily and occasional rituals of one's own stage of life 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra sets aside.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply as follows: "Agnihotra etc., however..." (Ved. Sūt. IV. 1. 16).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "अग्निहोत्रादि तु" इत्यादि सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -146,16 +168,6 @@ This view the Sūtra sets aside.
 
 राद्धान्तस् तु — **अग्निहोत्रादि त्व्** इत्यादि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply as follows: "Agnihotra etc., however..." (Ved. Sūt. IV. 1. 16).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "अग्निहोत्रादि तु" इत्यादि सूत्र प्रस्तुत करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -165,14 +177,17 @@ If it be so arrived at, it is stated in reply as follows: "Agnihotra etc., howev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'tu' (rendered as 'however') is for particularisation from other good deeds.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुशब्दस्सुकृतान्तरेभ्यो विशेषणार्थः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'tu' (rendered as 'however') is for particularisation from other good deeds.
 </details>
 </details>
 
@@ -183,17 +198,14 @@ The word 'tu' (rendered as 'however') is for particularisation from other good d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such works as the Agnihotra must be performed, since there is no possibility of their results not clinging;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अग्निहोत्रादि आश्रमधर्माः फलाश्लेषासम्भवादनुष्ठेया एव;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Agnihotra and other religious works, which are the duties of the stages of life, owing to the impossibility of the non-attachment of their fruits, have undoubtedly to be performed,
 </details>
@@ -204,6 +216,12 @@ Agnihotra and other religious works, which are the duties of the stages of life,
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अग्निहोत्रादि आश्रमधर्माः फलाश्लेषासम्भवादनुष्ठेया एव;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-असम्भवश् च तत्-कार्यार्थत्वात् तेषाम्;
@@ -211,14 +229,17 @@ Agnihotra and other religious works, which are the duties of the stages of life,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and such impossibility is due to their being intended for producing their own effects.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदसम्भवश्च तत्कार्यार्थत्वात्तेषाम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and such impossibility is due to their being intended for producing their own effects.
 </details>
 </details>
 
@@ -229,17 +250,14 @@ and such impossibility is due to their being intended for producing their own ef
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for him who knows, those works have knowledge for their exclusive effect.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्याख्यकार्यायैव हि विदुषोऽग्निहोत्राद्यनुष्ठानम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the performance of the Agnihotra etc., by the wise man, is solely intended for the effect known as vidyā.
 </details>
@@ -250,6 +268,12 @@ Indeed, the performance of the Agnihotra etc., by the wise man, is solely intend
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विद्याख्यकार्यायैव हि विदुषोऽग्निहोत्राद्यनुष्ठानम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथम् इदम् अवगम्यते?
@@ -257,14 +281,17 @@ Indeed, the performance of the Agnihotra etc., by the wise man, is solely intend
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked how this is made out.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथमिदमवगम्यते?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked how this is made out.
 </details>
 </details>
 
@@ -275,19 +302,22 @@ It may be asked how this is made out.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This we learn from Scripture itself:
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because it is so seen declared in the scripture."
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्दर्शनात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because it is so seen declared in the scripture."
 </details>
 </details>
 
@@ -302,17 +332,14 @@ This we learn from Scripture itself:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Him Brāhmaṇas seek to know by the study of the Veda, by sacrifices, gifts, austerities, and fasting.' This passage shows that works such as the Agnihotra give rise to knowledge,
 </details>
 
-<details><summary>मूलम्</summary>
-
-दृश्यते हि **तमेतं वेदानुवचनेन ब्राह्मणाः विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन** (बृ.६.५.२२) इत्यादिनाऽग्निहोत्रादीनां विद्यासाधनत्वम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, it is seen declared in the scripture by means of the following and other passages: "The Brāhmaṇas desire to know Him by reciting the Vedas, by sacrifices, by giving gifts, by religious austerities associated with fasting" (Bṛih. Up. IV. 4. 22), that Agnihotra etc. are the means for producing vidyā.
 </details>
@@ -320,6 +347,12 @@ Indeed, it is seen declared in the scripture by means of the following and other
 <details><summary>ललित-कृष्णः</summary>
 
 "यज्ञ दान तप द्वारा वे परमात्मा को जानने की इच्छा करते हैं" इत्यादि वाक्यों में अग्निहोत्रादि को विद्या का साधक बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दृश्यते हि **तमेतं वेदानुवचनेन ब्राह्मणाः विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन** (बृ.६.५.२२) इत्यादिनाऽग्निहोत्रादीनां विद्यासाधनत्वम्।
 </details>
 </details>
 
@@ -333,9 +366,22 @@ Indeed, it is seen declared in the scripture by means of the following and other
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as knowledge in order to grow and become more perfect has to be practised day after day until death, the special duties of the āśrama also, which assist the rise of knowledge, have daily to be performed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because vidyā, which receives excellence through practice every day until departure from life, is produced every day, for producing that (vidyā), even the rituals belonging to the religiously sanctioned stages of life have undoubtedly to be performed every day.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीवन पर्यन्त किये जाने वाले विद्या के अभ्यास में, अग्निहोत्रादि कर्मों से उत्कर्ष ही होता है इसलिए आश्रम कर्मों का अनुष्ठान करना चाहिए,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -352,16 +398,6 @@ and as knowledge in order to grow and become more perfect has to be practised da
 
 तर्हि सकृद् अनुष्ठेयम् इत्य् अत्राह — **विद्यायाश् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because vidyā, which receives excellence through practice every day until departure from life, is produced every day, for producing that (vidyā), even the rituals belonging to the religiously sanctioned stages of life have undoubtedly to be performed every day.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीवन पर्यन्त किये जाने वाले विद्या के अभ्यास में, अग्निहोत्रादि कर्मों से उत्कर्ष ही होता है इसलिए आश्रम कर्मों का अनुष्ठान करना चाहिए,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -371,17 +407,14 @@ Because vidyā, which receives excellence through practice every day until depar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Otherwise, those duties being omitted, the mind would lose its clearness and knowledge would not arise.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्यथाऽऽश्रमकर्मलोपे दूषितान्तः करणस्य विद्योत्पत्तिरेव न स्यात्॥१६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Otherwise, if the rituals of the stages of life are not performed, he (who thus fails to perform the rituals) will have his mind besmirched, and there will be no origination of vidyā at all. (Note 1236)
 
@@ -391,6 +424,12 @@ Otherwise, if the rituals of the stages of life are not performed, he (who thus 
 <details><summary>ललित-कृष्णः</summary>
 
 यदि आश्रम कर्मों का लोप हो जायेगा तो उससे अन्तःकरण दूषित होगा, जिससे विद्योत्पत्ति हो ही नहीं सकेगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथाऽऽश्रमकर्मलोपे दूषितान्तः करणस्य विद्योत्पत्तिरेव न स्यात्॥१६॥
 </details>
 </details>
 
@@ -409,9 +448,24 @@ Otherwise, if the rituals of the stages of life are not performed, he (who thus 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if good works such as the Agnihotra only serve the purpose of giving rise to knowledge, and if good works previous to the rise of knowledge perish, according to the texts 'Having dwelt there till their works are consumed' (Cḥ. Up. V, 10, 5) and 'having obtained the end of his deeds' (Br̥. Up. IV, 4, 6), to what then applies the text 'His sons enter upon his inheritance, his friends upon his good works'?--This point is taken up by the next Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be objected as follows. If Agnihotra and other good deeds are intended to be performed for producing vidyā, then the karma anterior to the production of vidyā is destroyed as stated in the following passages: "Residing (there in the heavenly world) as long as (ripened) karmas last" (Chhānd. Up. V. 10. 5) and "Having reached the end of (the) karmas (done)" (Bṛih. Up. IV. 4. 6); as for the fruits of the karmas that have begun to yield their fruits, (only) that remains after what has been enjoyed already; and it is therefore asked what the purport of the following passage is: "His friends take his good deeds" (?). (Note 1237) To this objection, he (i.e., the Sūtrakāra) gives the answer thus:
+
+> **Note 1237:** 'Sampāta' in Chhānd. Up. (V. 10. 5) has to be understood as the karmas which remain to be enjoyed. The reference is not to all karmas, but only to those which have begun to yield fruits. In Bṛih. Up. (IV. 4. 6), the reference is to karmas yielding worldly fruits.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शंका) यदि अग्निहोत्रादि पुण्यकर्मों को विद्योत्पत्ति का सहायक मान लेंगे और अतीत पुण्यों को विद्या से विनष्ट मान लेंगे तथा प्रारब्ध फल को शरीरपात तक भोग्य मान लेंगे तो "पुण्य कर्म मित्र को मिलते हैं" इत्यादि वाक्य किन कर्मों के लिए कहा गया है? इसका उत्तर देते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -432,18 +486,6 @@ But if good works such as the Agnihotra only serve the purpose of giving rise to
 उत्तर-सूत्रस्य शङ्काम् आह — **यद्य् अग्निहोत्रादी**ति ।  
 **सुहृदः साधु-कृत्याम्** इत्यस्य को विषय इति — उत्तर-पाप-कृत्यायाः प्राग् अभुक्त-फलत्वात् प्रारब्ध-फलत्वाभावाद् विद्यार्थत्वाभावाच् च **"द्विषन्तः पाप-कृत्याम्"** इत्यस्योत्तरार्धं विषयः स्याद् इति मत्वा **सुहृदः साधु-कृत्याम्** इत्यस्य को विषय इत्य् उक्तम् ॥ १६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be objected as follows. If Agnihotra and other good deeds are intended to be performed for producing vidyā, then the karma anterior to the production of vidyā is destroyed as stated in the following passages: "Residing (there in the heavenly world) as long as (ripened) karmas last" (Chhānd. Up. V. 10. 5) and "Having reached the end of (the) karmas (done)" (Bṛih. Up. IV. 4. 6); as for the fruits of the karmas that have begun to yield their fruits, (only) that remains after what has been enjoyed already; and it is therefore asked what the purport of the following passage is: "His friends take his good deeds" (?). (Note 1237) To this objection, he (i.e., the Sūtrakāra) gives the answer thus:
-
-> **Note 1237:** 'Sampāta' in Chhānd. Up. (V. 10. 5) has to be understood as the karmas which remain to be enjoyed. The reference is not to all karmas, but only to those which have begun to yield fruits. In Bṛih. Up. (IV. 4. 6), the reference is to karmas yielding worldly fruits.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शंका) यदि अग्निहोत्रादि पुण्यकर्मों को विद्योत्पत्ति का सहायक मान लेंगे और अतीत पुण्यों को विद्या से विनष्ट मान लेंगे तथा प्रारब्ध फल को शरीरपात तक भोग्य मान लेंगे तो "पुण्य कर्म मित्र को मिलते हैं" इत्यादि वाक्य किन कर्मों के लिए कहा गया है? इसका उत्तर देते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -453,9 +495,19 @@ It may, however, be objected as follows. If Agnihotra and other good deeds are i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17\. According to some (a class of good works) other than these, of both kinds.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 17. Ato'nyāpi hyekeṣāmubhayoḥ (486)**
+
+Other than this (i.e., Agnihotra and such rituals), (there are many good deeds) among the two (i.e., good deeds done before and after the origination of vidyā); such is the opinion of some.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -469,13 +521,6 @@ It may, however, be objected as follows. If Agnihotra and other good deeds are i
 
 **अतः — अग्निहोत्रादि-साधु-कृत्यायाः** ... विद्यया अश्लेष-विनाश-श्रुतिश् च तद्-विषया ॥ १७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 17. Ato'nyāpi hyekeṣāmubhayoḥ (486)**
-
-Other than this (i.e., Agnihotra and such rituals), (there are many good deeds) among the two (i.e., good deeds done before and after the origination of vidyā); such is the opinion of some.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -487,9 +532,22 @@ Other than this (i.e., Agnihotra and such rituals), (there are many good deeds) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text quoted above from one śākhā ('His friends enter upon his good deeds') refers to good works other than the Agnihotra and the rest, the only object of which is to give rise to knowledge, viz. to all those manifold good works, previous or subsequent to the attaining to knowledge, the results of which are obstructed by other works of greater strength.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Other than this", that is, other than Agnihotra and other good deeds, which are intended to produce vidyā, there is an infinite number of good deeds among the meritorious deeds which are done before and after the production of vidyā and whose fruits are obstructed by more powerful karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अग्निहोत्रादि विद्योत्पत्ति के सहायक पुण्यकर्मों से भिन्न, विद्या प्राप्ति के पहिले और बाद के पुण्य कर्मों के फल को भी बाध करने वाले कुछ ऐसे प्रबलतम फलदायक कर्म होते हैं जो कि विद्याभ्यास से अवरुद्ध नहीं होते,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -511,16 +569,6 @@ The text quoted above from one śākhā ('His friends enter upon his good deeds'
 तत्र पूर्व-कृतं पश्चाच् च वृष्ट्य्-अन्नादि-हेतोः कृतं प्रतिबद्ध-फलं कर्मास्ति,  
 तद्-विषया **"सुहृदः साधु-कृत्याम्"** इति श्रुतिर् अश्लेष-विनाश-श्रुतिश् चेत्य् अर्थः ॥ १७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Other than this", that is, other than Agnihotra and other good deeds, which are intended to produce vidyā, there is an infinite number of good deeds among the meritorious deeds which are done before and after the production of vidyā and whose fruits are obstructed by more powerful karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अग्निहोत्रादि विद्योत्पत्ति के सहायक पुण्यकर्मों से भिन्न, विद्या प्राप्ति के पहिले और बाद के पुण्य कर्मों के फल को भी बाध करने वाले कुछ ऐसे प्रबलतम फलदायक कर्म होते हैं जो कि विद्याभ्यास से अवरुद्ध नहीं होते,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,12 +582,9 @@ The text quoted above from one śākhā ('His friends enter upon his good deeds'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तद्विषयमिदमेकेषां शाखिनां वचनं तस्य पुत्रा दायमुपयन्ति सुहृदस्साधुकृत्याम् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 These (deeds) are the subject-matter of that passage which belongs to some schools: "His sons take their shares (of property), his friends take his good deeds" (?).
 </details>
@@ -550,6 +595,12 @@ These (deeds) are the subject-matter of that passage which belongs to some schoo
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तद्विषयमिदमेकेषां शाखिनां वचनं तस्य पुत्रा दायमुपयन्ति सुहृदस्साधुकृत्याम् इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्यया ऽश्लेष-विनाश-श्रुतिश् च तद्-विषया ॥१७॥
@@ -557,17 +608,14 @@ These (deeds) are the subject-matter of that passage which belongs to some schoo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those texts also which declare works not to cling or to be destroyed through knowledge refer to this same class of works.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्ययाऽश्लेषविनाशश्रुतिश्च तद्विषया ॥१७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the scriptural passage which speaks of the non-attachment and destruction (of earlier and later karmas) through vidyā is concerned with those (deeds).
 </details>
@@ -575,6 +623,12 @@ And the scriptural passage which speaks of the non-attachment and destruction (o
 <details><summary>ललित-कृष्णः</summary>
 
 विद्या से अश्लेष-विनाश को बतलाने वाली श्रुति तो उक्त विषयक ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विद्ययाऽश्लेषविनाशश्रुतिश्च तद्विषया ॥१७॥
 </details>
 </details>
 
@@ -587,9 +641,22 @@ And the scriptural passage which speaks of the non-attachment and destruction (o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra recalls the fact, already previously established, that the results of works actually performed may somehow be obstructed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (i.e., the Sūtrakāra) recalls to mind the possibility, already mentioned, of obstruction to the fruits even of karmas already performed.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुष्ठित कर्मों की फलावरोध की बात का पुनः उल्लेख करते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -609,16 +676,6 @@ The next Sūtra recalls the fact, already previously established, that the resul
 अनन्तर-सूत्र-सङ्गतिम् आह — **अनुष्ठितस्यापी**ति ।  
 **पूर्वोक्तं स्मारयती**ति — **"पृथग् घ्य् अप्रतिबन्धः फलम्"** इति सूत्रेण कण्ठोक्तम् अत्र स्मारयतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (i.e., the Sūtrakāra) recalls to mind the possibility, already mentioned, of obstruction to the fruits even of karmas already performed.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुष्ठित कर्मों की फलावरोध की बात का पुनः उल्लेख करते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -628,9 +685,19 @@ He (i.e., the Sūtrakāra) recalls to mind the possibility, already mentioned, o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18\. For (there is the text) 'whatever he does with knowledge.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 18. Yadeva vidyayeti hi (487)**
+
+Indeed, (that there is obstruction to the fruit of good deeds is declared in the scriptural text beginning with): "That very thing (i.e., the sacrificial act) which is done along with meditation..."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -644,13 +711,6 @@ He (i.e., the Sūtrakāra) recalls to mind the possibility, already mentioned, o
 
 **यद् एव विद्यया करोति तद् एव** ... **सुहृदः साधु-कृत्याम्** इति शाट्यायनकम् ॥ १८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 18. Yadeva vidyayeti hi (487)**
-
-Indeed, (that there is obstruction to the fruit of good deeds is declared in the scriptural text beginning with): "That very thing (i.e., the sacrificial act) which is done along with meditation..."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -662,9 +722,22 @@ Indeed, (that there is obstruction to the fruit of good deeds is declared in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The declaration made in the text 'whatever he does with knowledge that is more vigorous,' viz. that the knowledge of the Udgītha has for its result non-obstruction of the result of the sacrifice, implies that the result of works actually performed _may_ be obstructed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the passage: "That very thing (i.e., the sacrificial act) which is done along with meditation... that certainly is possessed of greater power" (Chhānd. Up. I. 1. 10). From this statement, that the udgītha-vidyā has for its fruit the non-obstruction of the fruit of rituals, it is indeed pointed out that there is obstruction even to karmas which have been performed.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो विद्या से किया जाता है वह प्रबलतम होता है" इस उद्गीथ विद्या के यज्ञफल की प्रबलता को बतलाने वाले वचन से अनुष्ठित कर्म की प्रबलता ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -698,16 +771,6 @@ The declaration made in the text 'whatever he does with knowledge that is more v
 अत्र ब्रूमः — मोक्षार्थं कर्म विद्वांसम् अनुगच्छतीत्य् एतन् मुमुक्षोश् चरम-देह-पाते? उत तद्-व्यतिरिक्त-देह-पाते, प्रथमे कल्पे नायं विभागः — ज्ञान-कर्म-समुच्चयस्य निरस्ततया विद्योत्पादन-मात्र-चरितार्थस्य कर्मणो मोक्षार्थम् अनुगत्य्-अनुपपत्तेः, द्वितीये तु — कृत्स्न-सुकृत-दुष्कृत-प्रहाणाभावात् काम्यं कर्म प्रहीयते, मोक्षार्थम् अनुगच्छतीति विभागो ऽनुपपन्नः, यतः कर्मणां विद्याङ्गत्वम् एव न मोक्षार्थत्वम्, अत एव मोक्षार्थ-कर्म-समृद्ध्य्-अर्थं विज्ञानम् अनुगच्छति, काम्य-कर्म-समृद्ध्य्-अर्थं विज्ञानं प्रहीयत इति च विभागो ऽनुपपन्नः ।  
 ननु मुमुक्षोश् चरमेतर-देह-पाते ऽपि विद्याङ्ग-कर्म-समृद्ध्य्-अर्थं विज्ञानम् अनुगच्छति इतरत् प्रहीयत इति विभाग-परं सूत्रं स्याद् इति चेत् — चरम-देह-पातात् पूर्वम् अशेष-सुकृत-दुष्कृत-प्रहाणाभावेन सुकृत-समृद्ध्य्-अर्थ-ज्ञानस्यापि प्रहाणायोगात्, उपकार्यानुगमाननुगमानुगुणौ ह्य् उपकारकानुगमाननुगमौ, अत एव हि मोक्षार्थ-कर्म-समृद्ध्य्-अर्थं विज्ञानानुगमस् त्वयोत्प्रेक्ष्यते, अतः प्रतिबद्ध-फल-साधु-कृत्योपपादनम् आकाङ्क्षितम् इति तत्-परत्वम् एव सूत्रस्य युक्तम् ॥ १८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the passage: "That very thing (i.e., the sacrificial act) which is done along with meditation... that certainly is possessed of greater power" (Chhānd. Up. I. 1. 10). From this statement, that the udgītha-vidyā has for its fruit the non-obstruction of the fruit of rituals, it is indeed pointed out that there is obstruction even to karmas which have been performed.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो विद्या से किया जाता है वह प्रबलतम होता है" इस उद्गीथ विद्या के यज्ञफल की प्रबलता को बतलाने वाले वचन से अनुष्ठित कर्म की प्रबलता ज्ञात होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -717,17 +780,14 @@ There is the passage: "That very thing (i.e., the sacrificial act) which is done
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We thus arrive at the conclusion that the text of the Sāṭyāyanins,' his friends enter upon his good works,' refers to those good works of the man possessing knowledge the results of which were somehow obstructed (and hence did not act themselves out during his lifetime, so that on his death they may be transferred to others).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो विदुषोऽनुष्ठितप्रतिबद्धफलविषयं सुहृदस्साधुकृत्याम् इति शाट्यायनकम् ॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the passage which is attributed to Śāṭyāyana, namely, "His friends take his good deeds" (?), has for its object the fruits which have been obstructed in regard to karmas performed by a man of vidyā. (Note 1238)
 
@@ -740,6 +800,12 @@ Therefore, the passage which is attributed to Śāṭyāyana, namely, "His frien
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो विदुषोऽनुष्ठितप्रतिबद्धफलविषयं सुहृदस्साधुकृत्याम् इति शाट्यायनकम् ॥१८॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये अग्निहोत्राद्य्-अधिकरणम् ॥१०॥**
@@ -747,9 +813,12 @@ Therefore, the passage which is attributed to Śāṭyāyana, namely, "His frien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the Agnihotra and the rest.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -14,9 +14,17 @@ title = "२ ब्रह्म-तिरोधानानुपपत्ति
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, in the next place, you maintain that Brahman, whose nature is homogeneous intelligence, is invested and hidden by Nescience, you thereby assert the destruction of Brahman's essential nature. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, he who declares that the Brahman, whose essential nature entirely consists of luminosity, is (nevertheless) concealed by avidya (or ignorance),-by him is declared the destruction of nothing other than the very essential nature of the Brahman Himself.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -64,11 +72,6 @@ When, in the next place, you maintain that Brahman, whose nature is homogeneous 
 अतः स्वरूपातिरेकि-प्रकाश-तिरोधानाख्यावस्था-द्वयानभ्युपगमात्  
 स्वरूप-नाश एव तिरोधानं स्याद् इत्य् अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, he who declares that the Brahman, whose essential nature entirely consists of luminosity, is (nevertheless) concealed by avidya (or ignorance),-by him is declared the destruction of nothing other than the very essential nature of the Brahman Himself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -80,17 +83,14 @@ Moreover, he who declares that the Brahman, whose essential nature entirely cons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Causing light to disappear means either obstructing the origination of light, or else destroying light that exists. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रकाशतिरोधानं नाम प्रकाशोत्पत्तिप्रतिबन्धो विद्यमानस्य विनाशो वा। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The concealment of luminosity means either the obstruction of the origination of luminosity or the destruction of existing (luminosity). Since it is admitted that this luminosity of the Brahman is incapable of being a produced thing, the concealment of luminosity (here) means only the destruction of luminosity.
 </details>
@@ -98,6 +98,12 @@ The concealment of luminosity means either the obstruction of the origination of
 <details><summary>ललित-कृष्णः</summary>
 
 प्रकाशक स्वरूप ब्रह्म को अविद्या से तिरोहित कहना, ब्रह्म का स्वरूप नाश ही मानना है। प्रकाशोत्पत्ति का प्रतिबन्ध हो प्रकाश का तिरोधान है, अथवा उसके अस्तित्व का विनाश है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकाशतिरोधानं नाम प्रकाशोत्पत्तिप्रतिबन्धो विद्यमानस्य विनाशो वा। 
 </details>
 </details>
 
@@ -109,20 +115,23 @@ The concealment of luminosity means either the obstruction of the origination of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as you teach that light (consciousness) cannot originate,  
 the 'hiding' or 'making to disappear' of light can only mean its destruction.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रकाशस्य अनुत्पाद्यत्वाभ्युपगमेन प्रकाशतिरोधानं प्रकाशनाश एव॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 प्रकाश की अनुत्पाद्यता तो हो नहीं सकती, इसलिए प्रकाश के तिरोधान का तात्पर्य, प्रकाश नाश ही कहना होगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकाशस्य अनुत्पाद्यत्वाभ्युपगमेन प्रकाशतिरोधानं प्रकाशनाश एव॥
 </details>
 
 <details><summary>विश्वास-टिप्पनी</summary>

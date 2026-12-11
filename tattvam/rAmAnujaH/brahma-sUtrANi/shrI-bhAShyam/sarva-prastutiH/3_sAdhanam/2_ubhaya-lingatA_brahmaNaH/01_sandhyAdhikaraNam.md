@@ -23,9 +23,19 @@ title = "०१ सन्ध्याधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1. In the intermediate sphere the creation (is effected by the soul); for (Scripture) says (so).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 1. Sandhye sṛiṣṭirāha hi (315)**
+
+During the twilight state of dreams, there is creation (of dream objects) (by the individual self); because it (i.e., the scripture) says so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,13 +46,6 @@ title = "०१ सन्ध्याधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **सन्ध्ये सृष्टिर् आह हि** ॥ ३–२–१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 1. Sandhye sṛiṣṭirāha hi (315)**
-
-During the twilight state of dreams, there is creation (of dream objects) (by the individual self); because it (i.e., the scripture) says so.
 </details>
 </details>
 
@@ -64,10 +67,23 @@ During the twilight state of dreams, there is creation (of dream objects) (by th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far it has been shown that the soul in the waking state suffers affliction since,  
 in accordance with its deeds, it goes, returns, is born, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been declared above that in this manner through its association with going out (of the body), returning (to the world) and birth, in accordance with karma, the individual self in the condition of waking suffers miseries.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्मानुरूप आवागमन, जन्म आदि योग से जाग्रत जीव को दुःख प्राप्ति बतला दी गई।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -84,16 +100,6 @@ in accordance with its deeds, it goes, returns, is born, and so on.
 > "स्वर्गे ऽपि पात-भीतस्य क्षयिष्णोर् नास्ति निर्वृत्तिर्"
 
 इति वचनेन दुःख-प्राचुर्यात् तत्रापि दुःखित्वम् एवेति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been declared above that in this manner through its association with going out (of the body), returning (to the world) and birth, in accordance with karma, the individual self in the condition of waking suffers miseries.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्मानुरूप आवागमन, जन्म आदि योग से जाग्रत जीव को दुःख प्राप्ति बतला दी गई।
 </details>
 </details>
 
@@ -113,17 +119,14 @@ It has been declared above that in this manner through its association with goin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Next an enquiry is instituted into its condition in the state of dream.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदानीमस्य स्वप्नावस्था परीक्ष्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now its condition of dreams is taken up for careful consideration.
 </details>
@@ -131,6 +134,12 @@ Now its condition of dreams is taken up for careful consideration.
 <details><summary>ललित-कृष्णः</summary>
 
 अब जीव की स्वप्नावस्था का विश्लेषण करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदानीमस्य स्वप्नावस्था परीक्ष्यते।
 </details>
 </details>
 
@@ -146,9 +155,22 @@ Now its condition of dreams is taken up for careful consideration.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With reference to the state of dreaming Scripture says,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Touching dreams, it is declared in the scripture as follows:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वप्न के विषय में श्रुति में कहा गया है कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -160,16 +182,6 @@ With reference to the state of dreaming Scripture says,
 
 वक्ष्यमाण-विषय-वाक्यस्थस्य **तत्र**-पदस्य व्याख्यानाय आह - **स्वप्नम् अधिकृत्य** इति ।  
 "स्वप्नं पश्यति" इति हि प्रकृतम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Touching dreams, it is declared in the scripture as follows:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वप्न के विषय में श्रुति में कहा गया है कि—
 </details>
 </details>
 
@@ -188,17 +200,14 @@ Touching dreams, it is declared in the scripture as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'There are no chariots in that state, no horses, no roads;
 </details>
 
-<details><summary>मूलम्</summary>
-
-> न तत्र रथा न रथयोगा न पन्थानो भवन्ति,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "No chariots are there (in the dream-world), nor horses, nor roads.
 </details>
@@ -206,6 +215,12 @@ Touching dreams, it is declared in the scripture as follows:—
 <details><summary>ललित-कृष्णः</summary>
 
 "न वहाँ रथ, न रथ का संसर्ग, न मार्ग होते हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> न तत्र रथा न रथयोगा न पन्थानो भवन्ति,
 </details>
 </details>
 
@@ -220,17 +235,14 @@ Touching dreams, it is declared in the scripture as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > then he creates chariots, horses and roads.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथ रथान् रथयोगान् पथस् सृजते,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 So then he creates chariots, horses, roads.
 </details>
@@ -238,6 +250,12 @@ So then he creates chariots, horses, roads.
 <details><summary>ललित-कृष्णः</summary>
 
 अपितु रथ, अश्व, मार्ग आदि की सृष्टि करता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ रथान् रथयोगान् पथस् सृजते,
 </details>
 </details>
 
@@ -251,17 +269,14 @@ So then he creates chariots, horses, roads.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > There are no blessings, no happiness, no joys;
 </details>
 
-<details><summary>मूलम्</summary>
-
-> न तत्रानन्दा मुदः प्रमुदो भवन्ति,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 No joys are there, nor possessive pleasures, nor enjoyments.
 </details>
@@ -269,6 +284,12 @@ No joys are there, nor possessive pleasures, nor enjoyments.
 <details><summary>ललित-कृष्णः</summary>
 
 न वहाँ आनंद, मोद और प्रमोद ही रहते हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> न तत्रानन्दा मुदः प्रमुदो भवन्ति,
 </details>
 </details>
 
@@ -282,9 +303,22 @@ No joys are there, nor possessive pleasures, nor enjoyments.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > then he himself creates blessings, happiness, joys,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+So then he creates joys, possessive pleasures, enjoyments.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु आनंद-मोद-प्रमोद की सृष्टि करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -297,16 +331,6 @@ No joys are there, nor possessive pleasures, nor enjoyments.
 अनुकूल-विषय-जा प्रीतिर् **आनन्दः**,  
 स्वकीयत्व-बुद्धि-जा प्रीतिर् **मुत्**,  
 तद्-विनियोग-जा प्रीतिः **प्रमुत्** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-So then he creates joys, possessive pleasures, enjoyments.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु आनंद-मोद-प्रमोद की सृष्टि करता है।
 </details>
 </details>
 
@@ -325,17 +349,14 @@ So then he creates joys, possessive pleasures, enjoyments.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न तत्र वेशान्ताः पुष्करिण्यः स्रवन्त्यो भवन्ति,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 No ponds are there, nor wells, nor rivers.
 </details>
@@ -343,6 +364,12 @@ No ponds are there, nor wells, nor rivers.
 <details><summary>ललित-कृष्णः</summary>
 
 वहाँ छोटे जलाशय, पुष्करिणी और नदियाँ भी नहीं होतीं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न तत्र वेशान्ताः पुष्करिण्यः स्रवन्त्यो भवन्ति,
 </details>
 </details>
 
@@ -358,12 +385,9 @@ No ponds are there, nor wells, nor rivers.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अथ वेशान्ताः पुष्करिण्यः स्रवन्त्यस् सृजते,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 So then he creates ponds, wells, rivers;
 </details>
@@ -371,6 +395,12 @@ So then he creates ponds, wells, rivers;
 <details><summary>ललित-कृष्णः</summary>
 
 अपितु वेशांत, पुष्करिणी और नदियों की सृष्टि करता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ वेशान्ताः पुष्करिण्यः स्रवन्त्यस् सृजते,
 </details>
 </details>
 
@@ -387,9 +417,24 @@ So then he creates ponds, wells, rivers;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For he is the creator' (Br̥. Up. IV, 3, 10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+indeed, he is the creator (of all of them)" (Bṛih. Up. IV. 3. 10). (Note 1067)
+
+> **Note 1067:** The state of dreams is called sandhya, a twilight state, one born of the junction of two other states. In Bṛih. Up. (IV. 3. 9), the dream-state is called the third place for the self, the other two being this world and the next world. It is explained there that in dreams the self can perceive both this world and the next. Of dream objects it is then said that they do not exist: that is, they do not exist so as to be experienced during wakefulness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वही उसका कर्त्ता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -408,18 +453,6 @@ For he is the creator' (Br̥. Up. IV, 3, 10).
 **जन्मादी**ति आदि-शब्देन सुखाद्य्-अनुभवोक्तिः ।
 
 **दुःखित्वं ख्यापितम्** इति - स्वर्गे ऽपि पात-भयाद् इति भावः ॥ १ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-indeed, he is the creator (of all of them)" (Bṛih. Up. IV. 3. 10). (Note 1067)
-
-> **Note 1067:** The state of dreams is called sandhya, a twilight state, one born of the junction of two other states. In Bṛih. Up. (IV. 3. 9), the dream-state is called the third place for the self, the other two being this world and the next world. It is explained there that in dreams the self can perceive both this world and the next. Of dream objects it is then said that they do not exist: that is, they do not exist so as to be experienced during wakefulness.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वही उसका कर्त्ता है।"
 </details>
 </details>
 
@@ -445,11 +478,24 @@ indeed, he is the creator (of all of them)" (Bṛih. Up. IV. 3. 10). (Note 1067)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt here arises whether  
 this creation of chariots and the rest is accomplished by the individual soul,  
 or by the Lord.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether this creation of chariots etc. is accomplished by the individual self itself, or whether it is accomplished by the Lord.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि यह सृष्टि जीवकृत है अथवा ईश्वरकृत?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -462,16 +508,6 @@ or by the Lord.
 
 **तत्र** इति - किं स्वप्नार्थ-सृष्टिर् जीव-कर्तृका, उत परमात्म-कर्तृका?  
 **स हि कर्ता** इति किं जीवः परामृश्यते, उत परमात्मा इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether this creation of chariots etc. is accomplished by the individual self itself, or whether it is accomplished by the Lord.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि यह सृष्टि जीवकृत है अथवा ईश्वरकृत?
 </details>
 </details>
 
@@ -494,14 +530,17 @@ Here the doubt arises whether this creation of chariots etc. is accomplished by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -515,17 +554,14 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > --'The creation in the intermediate state' is due to the individual soul only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सन्ध्ये सृष्टिर् जीवेनेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That the creation (of chariots etc.) in dreams is accomplished by the individual self.
 </details>
@@ -533,6 +569,12 @@ That the creation (of chariots etc.) in dreams is accomplished by the individual
 <details><summary>ललित-कृष्णः</summary>
 
 विचार करने पर सन्ध्य कृत सृष्टि जीवकृत ही ज्ञात होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सन्ध्ये सृष्टिर् जीवेनेति ।
 </details>
 </details>
 
@@ -546,17 +588,14 @@ That the creation (of chariots etc.) in dreams is accomplished by the individual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The intermediate state' means the sphere of dreams,
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुतः? सन्ध्यं – स्वप्नस्थानम् उच्यते,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Sandhya is called the state of dreams,
 </details>
@@ -564,6 +603,12 @@ Why? Sandhya is called the state of dreams,
 <details><summary>ललित-कृष्णः</summary>
 
 संधि स्वप्न स्थिति को ही कहते हैं—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः? सन्ध्यं – स्वप्नस्थानम् उच्यते,
 </details>
 </details>
 
@@ -578,17 +623,14 @@ Why? Sandhya is called the state of dreams,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > in agreement with the passage 'There is a third intermediate state, the place of dreams' (Br̥. Up. IV, 3, 1).
 </details>
 
-<details><summary>मूलम्</summary>
-
-सन्ध्यं तृतीयं स्वप्नस्थानम् इति वचनात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 according to the scriptural statement: "Sandhya is the third state" (Ibid. IV. 3. 9).
 </details>
@@ -596,6 +638,12 @@ according to the scriptural statement: "Sandhya is the third state" (Ibid. IV. 3
 <details><summary>ललित-कृष्णः</summary>
 
 "सन्ध्या तीसरा स्वप्नस्थान है" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सन्ध्यं तृतीयं स्वप्नस्थानम् इति वचनात्;
 </details>
 </details>
 
@@ -610,19 +658,22 @@ according to the scriptural statement: "Sandhya is the third state" (Ibid. IV. 3
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And that creation is effected by the soul only;
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That (creation in dreams) is effected by the individual self itself:
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सा तु जीवेनैव क्रियते
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That (creation in dreams) is effected by the individual self itself:
 </details>
 </details>
 
@@ -638,11 +689,24 @@ That (creation in dreams) is effected by the individual self itself:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for what is referred to in the passages  
 'he creates,'  
 'For he is the maker,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He creates......he is the creator" (Ibid. IV. 3. 10): because it (i.e., the scripture) says so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो रचे सो कर्त्ता"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -665,16 +729,6 @@ for what is referred to in the passages
 
 इति भावः ॥ १ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He creates......he is the creator" (Ibid. IV. 3. 10): because it (i.e., the scripture) says so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो रचे सो कर्त्ता"
-</details>
 </details>
 
 
@@ -693,17 +747,14 @@ for what is referred to in the passages
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > is none other but the dreaming soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वप्नदृग्जीव एव तत्र प्रतीयते ॥१॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here it is made out that the perceiver of dreams is the individual self itself.
 </details>
@@ -711,6 +762,12 @@ Here it is made out that the perceiver of dreams is the individual self itself.
 <details><summary>ललित-कृष्णः</summary>
 
 इस वाक्य से स्वप्न को देखने वाला जीव ही, स्वप्न सृष्टि का कर्ता प्रतीत होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वप्नदृग्जीव एव तत्र प्रतीयते ॥१॥
 </details>
 </details>
 
@@ -727,9 +784,19 @@ Here it is made out that the perceiver of dreams is the individual self itself.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > > 2. And some (state the soul to be) the shaper; and sons, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Nirmātāraṁ chaike putrādayaścha (316)**
+
+Some schools are of opinion that it (i.e., the individual self) is the creator (of desired things seen in dreams); and that sons etc. (are denoted by the word 'kāma' in the context).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -746,13 +813,6 @@ Here it is made out that the perceiver of dreams is the individual self itself.
 
 श्रुत्यन्तरे परमात्म-कर्तृत्वं श्रूयत इत्य् आशङ्कायाम् इदं सूत्रम् ।  
 अत्रोपात्त-वाक्ये जीव-लिङ्गं दर्शयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Nirmātāraṁ chaike putrādayaścha (316)**
-
-Some schools are of opinion that it (i.e., the individual self) is the creator (of desired things seen in dreams); and that sons etc. (are denoted by the word 'kāma' in the context).
 </details>
 </details>
 
@@ -777,10 +837,23 @@ Some schools are of opinion that it (i.e., the individual self) is the creator (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And the followers of one śākhā state in their text  
 that the dreaming soul is the shaper of its desires:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, some schools declare that this individual self is the creator of desired things in dreams, as in the following passage:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किसी-किसी वेद की शाखा में जीव को स्वप्नदृश्य "काम" का निर्माता भी कहा गया है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -791,16 +864,6 @@ that the dreaming soul is the shaper of its desires:
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 किञ्च एनं जीवं स्वप्ने कामानां निर्मातारम् ... ... अत उपकरणाद्य्-अभावे ऽपि सृष्टिर् उपपद्यते ॥ २ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, some schools declare that this individual self is the creator of desired things in dreams, as in the following passage:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किसी-किसी वेद की शाखा में जीव को स्वप्नदृश्य "काम" का निर्माता भी कहा गया है—
 </details>
 </details>
 
@@ -822,17 +885,14 @@ Moreover, some schools declare that this individual self is the creator of desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > > 'He, the person who is awake in those who sleep, shaping one desired thing (kāma) after the other.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-> य एषु सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः (कठ.२.५.८) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "This person who is among the sleeping creates all desired things (kāma) out of his own will" (Kaṭh. Up. V. 8).
 </details>
@@ -840,6 +900,12 @@ Moreover, some schools declare that this individual self is the creator of desir
 <details><summary>ललित-कृष्णः</summary>
 
 "नाना प्रकार के भोगों का निर्माण करने वाला पुरुष सोता हुआ भी जागता है"।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> य एषु सुप्तेषु जागर्ति कामं कामं पुरुषो निर्मिमाणः (कठ.२.५.८) इति ।
 </details>
 </details>
 
@@ -854,10 +920,23 @@ Moreover, some schools declare that this individual self is the creator of desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > The term 'kāma' there denotes not mere desires,  
 but such things as sons and the like which are objects of desire.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And sons etc. are denoted by the word, 'kāma', as they are the things desired there, and not mere desire alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुत्र आदि ही वहाँ पर काम्य वस्तुओं के रूप में निर्देश किये गये हैं, केवल इच्छा मात्र ही उसका अभिप्राय नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -870,16 +949,6 @@ but such things as sons and the like which are objects of desire.
 **निर्मातारं चैके पुत्रादयश् च** ।  
 **पुत्रादयश् च** इति लिङ्गं दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And sons etc. are denoted by the word, 'kāma', as they are the things desired there, and not mere desire alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुत्र आदि ही वहाँ पर काम्य वस्तुओं के रूप में निर्देश किये गये हैं, केवल इच्छा मात्र ही उसका अभिप्राय नहीं है।
-</details>
 </details>
 
 
@@ -899,6 +968,8 @@ And sons etc. are denoted by the word, 'kāma', as they are the things desired t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > For in previous passages:  
@@ -906,14 +977,7 @@ And sons etc. are denoted by the word, 'kāma', as they are the things desired t
 > > 'Ask for all kāmas according to thy wish';
 </details>
 
-<details><summary>मूलम्</summary>
-
-> पूर्वत्र हि
-> 
-> > सर्वान् कामान् छन्दतः प्रार्थयस्व (कठ.१.१.२५)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, earlier (in the same context) in the passages, "Pray as you please for all kāmas" (Ibid. I. 25)
 </details>
@@ -924,6 +988,14 @@ Indeed, earlier (in the same context) in the passages, "Pray as you please for a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+> पूर्वत्र हि
+> 
+> > सर्वान् कामान् छन्दतः प्रार्थयस्व (कठ.१.१.२५)
+</details>
+</details>
+
 
 
 
@@ -940,14 +1012,9 @@ Indeed, earlier (in the same context) in the passages, "Pray as you please for a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-> > शतायुषः पुत्र-पौत्रान् वृणीष्व (कठ.१.१.२३)
->
-> इति पुत्रादय एव कामाः प्रकृताः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and "Ask for the boon of having sons and grandsons that live for a hundred years" (Ibid. I. 23), only sons etc. are the kāmas that have been introduced as the subject-matter of the context.
 </details>
@@ -955,6 +1022,14 @@ and "Ask for the boon of having sons and grandsons that live for a hundred years
 <details><summary>ललित-कृष्णः</summary>
 
 "सैकड़ों वर्षों की आयु वाले पुत्र पौत्रों को मांग लो" इनमें पुत्रादि को ही काम रूप से बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> > शतायुषः पुत्र-पौत्रान् वृणीष्व (कठ.१.१.२३)
+>
+> इति पुत्रादय एव कामाः प्रकृताः ।
 </details>
 </details>
 
@@ -970,6 +1045,8 @@ and "Ask for the boon of having sons and grandsons that live for a hundred years
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > > 'Choose sons and grandsons living a hundred years' (Ka. Up. I, 1, 25; 23)
@@ -982,12 +1059,7 @@ and "Ask for the boon of having sons and grandsons that live for a hundred years
 The individual soul thus creates chariots, and so on, in its dreams.
 </details>
 
-<details><summary>मूलम्</summary>
-
-> अतो रथादीन् जीवः स्वप्ने सृजति,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, it is the individual self that creates chariots etc., in the condition of dreams.
 </details>
@@ -995,6 +1067,12 @@ Therefore, it is the individual self that creates chariots etc., in the conditio
 <details><summary>ललित-कृष्णः</summary>
 
 इससे निश्चित होता है कि रथ आदि की स्वप्न रचना जीव ही करता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अतो रथादीन् जीवः स्वप्ने सृजति,
 </details>
 </details>
 
@@ -1008,10 +1086,23 @@ Therefore, it is the individual self that creates chariots etc., in the conditio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the soul has the power of realising all its wishes  
 is known from the declaration of Prajāpati.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That the individual self can will the truth is declared in the passage attributed to Prajāpati (i.e., Chhānd. Up. VIII. 7. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव की सत्यसंकल्पता भी, श्रुति के प्रजापतिवाक्य में कही गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1030,16 +1121,6 @@ is known from the declaration of Prajāpati.
 अपरिकरस्य जीवस्य कथं सृष्टिर् इत्य् अत्राह - **जीवस्य च** इति ।  
 एतत्-सूत्र-द्वयं पूर्व-पक्ष-विषयम् ॥ २ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That the individual self can will the truth is declared in the passage attributed to Prajāpati (i.e., Chhānd. Up. VIII. 7. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव की सत्यसंकल्पता भी, श्रुति के प्रजापतिवाक्य में कही गई है।
-</details>
 </details>
 
 
@@ -1061,18 +1142,15 @@ That the individual self can will the truth is declared in the passage attribute
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > It is therefore able to create,  
 even in the absence of special instruments.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-> अत उपकरणाद्य्-अभावे ऽपि सृष्टिर् उपपद्यते ॥२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, even in the absence of auxiliary instruments it is appropriate for creation (by the individual self) to take place. (Note 1068)
 
@@ -1082,6 +1160,12 @@ Therefore, even in the absence of auxiliary instruments it is appropriate for cr
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए बिना साधन के भी जीव में सृष्टि रचना की क्षमता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अत उपकरणाद्य्-अभावे ऽपि सृष्टिर् उपपद्यते ॥२॥
 </details>
 </details>
 
@@ -1099,19 +1183,22 @@ Therefore, even in the absence of auxiliary instruments it is appropriate for cr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is set aside by the next Sūtra.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply as follows:—
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति प्राप्ते ऽभिधीयते
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply as follows:—
 </details>
 </details>
 
@@ -1126,10 +1213,20 @@ If it be so arrived at, it is stated in reply as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 3. But it is mere Māyā;  
 on account of the true nature (of the soul) not being fully manifested.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 3. Māyāmātrantu kārtsnyenānabhivyaktasvarūpatvāt (317)**
+
+That (creation in the condition of dreams) is, however, nothing but a marvel (i.e., the result of the wonderful power of the Supreme Lord), because it (viz., the individual self's power of willing the truth) is not entirely manifest in its essential form (in the condition of saṁsāra).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1148,13 +1245,6 @@ on account of the true nature (of the soul) not being fully manifested.
 **मायामात्रम्** आश्चर्य-रूपम् एव  
 अनाश्चर्य-रूपं न किञ्चिद् अपीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 3. Māyāmātrantu kārtsnyenānabhivyaktasvarūpatvāt (317)**
-
-That (creation in the condition of dreams) is, however, nothing but a marvel (i.e., the result of the wonderful power of the Supreme Lord), because it (viz., the individual self's power of willing the truth) is not entirely manifest in its essential form (in the condition of saṁsāra).
-</details>
 </details>
 
 
@@ -1174,6 +1264,19 @@ That (creation in the condition of dreams) is, however, nothing but a marvel (i.
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'however', sets aside the objection here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तु शब्द, पक्ष का निवारक है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1190,16 +1293,6 @@ That (creation in the condition of dreams) is, however, nothing but a marvel (i.
 
 **परम-पुरुष-सृष्टम्** इति **तु**-शब्द-सिद्धार्थ उक्तः,
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'however', sets aside the objection here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तु शब्द, पक्ष का निवारक है।
-</details>
 </details>
 
 
@@ -1222,9 +1315,22 @@ The word, 'however', sets aside the objection here.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The things appearing in dreams-chariots, lotus tanks, and so on – are absolute Māyā, i.e. things created by the Supreme Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The totality of things, which in the condition of dreams consists of chariots, wells etc., is nothing but a marvel. The meaning is that they are all created by the Supreme Person.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वप्नदृष्ट रथ-पुष्करिणी आदि केवल माया मात्र हैं जो कि परमपुरुष की ही सृष्टि है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1238,16 +1344,6 @@ The things appearing in dreams-chariots, lotus tanks, and so on – are absolute
 राद्धान्ते - **मायामात्रं तु कार्त्स्न्येनानभिव्यक्त-स्वरूपत्वात्** ।  
 मात्रयाप्य् अनाश्चर्यत्व-व्युदासः ।  
 **तु**-शब्द-लब्धार्थम् आह - **परम-पुरुष** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The totality of things, which in the condition of dreams consists of chariots, wells etc., is nothing but a marvel. The meaning is that they are all created by the Supreme Person.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वप्नदृष्ट रथ-पुष्करिणी आदि केवल माया मात्र हैं जो कि परमपुरुष की ही सृष्टि है।
 </details>
 </details>
 
@@ -1271,6 +1367,8 @@ The totality of things, which in the condition of dreams consists of chariots, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the term 'Māyā' denotes wonderful things,  
@@ -1278,6 +1376,17 @@ as appears from passages such as
 
 > 'She was born in the race of Janaka,  
 appearing like the wonderful power of the divine being in bodily shape' (devamāyā).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the word, 'māyā', denotes wonder, because it is so seen in such passages as the following:— "She (i.e., Sītā) who was born in the family of Janaka, is the māyā (or wonderful power) of the Lord which has assumed a body, as it were" (Rām. I. 1. 25).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+माया शब्द आश्चर्यवाची है जैसा कि— "जनक के कुल में देवमाया ने ही मानों जन्म लिया" इत्यादि वाक्यों से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1302,16 +1411,6 @@ appearing like the wonderful power of the divine being in bodily shape' (devamā
 **माया-शब्दो ही**ति - **जनकस्ये**ति ।  
 देवस्य आश्चर्य-रूपा शक्तिर् मूर्तिमतीवेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the word, 'māyā', denotes wonder, because it is so seen in such passages as the following:— "She (i.e., Sītā) who was born in the family of Janaka, is the māyā (or wonderful power) of the Lord which has assumed a body, as it were" (Rām. I. 1. 25).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-माया शब्द आश्चर्यवाची है जैसा कि— "जनक के कुल में देवमाया ने ही मानों जन्म लिया" इत्यादि वाक्यों से ज्ञात होता है।
-</details>
 </details>
 
 
@@ -1336,9 +1435,22 @@ Indeed, the word, 'māyā', denotes wonder, because it is so seen in such passag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The sense of the passage 'there are no chariots,' &c. then is--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here also the meaning of the passage, "No chariots are there (in the dream-world), nor horses, nor roads" (Bṛih. Up. IV. 3. 10),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वप्न प्रसंग में भी "न रथाः" इत्यादि में जिन वस्तुओं का वर्णन किया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1353,16 +1465,6 @@ The sense of the passage 'there are no chariots,' &c. then is--
 **न भवन्ति** इति मिथ्यात्वम् उक्तम् इत्य् अत्राह - **अत्रापी**ति ।
 
 सृजत्य्-आनुगुण्याद् इति भावः ॥ ३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here also the meaning of the passage, "No chariots are there (in the dream-world), nor horses, nor roads" (Bṛih. Up. IV. 3. 10),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वप्न प्रसंग में भी "न रथाः" इत्यादि में जिन वस्तुओं का वर्णन किया गया है,
 </details>
 </details>
 
@@ -1380,9 +1482,22 @@ Here also the meaning of the passage, "No chariots are there (in the dream-world
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 there are no chariots and horses to be perceived by any other person but the dreaming one;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+is that they are not capable of being experienced by all other persons (than the particular person who is in the condition of dreams).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वो साधारण पुरुषों के अनुभव में न आने वाली दुर्लभ वस्तुएं हैं, यही दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1407,16 +1522,6 @@ there are no chariots and horses to be perceived by any other person but the dre
 तथा सति तद्-वैजात्यम् अर्थ-वशात्  
 सकलेतराननुभाव्यत्व-तत्काल-मात्रावस्थायित्व-रूपम् इति **माया**-शब्दो व्याख्यातः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-is that they are not capable of being experienced by all other persons (than the particular person who is in the condition of dreams).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वो साधारण पुरुषों के अनुभव में न आने वाली दुर्लभ वस्तुएं हैं, यही दिखलाया गया है।
-</details>
 </details>
 
 
@@ -1439,6 +1544,8 @@ is that they are not capable of being experienced by all other persons (than the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and then 'he creates chariots,' &c. --  
@@ -1447,15 +1554,7 @@ and persisting for a certain time only.
 Those things therefore are of a wonderful nature (but not illusions).
 </details>
 
-<details><summary>मूलम्</summary>
-
-> अथ रथान् रथयोगान् पथः सृजते (बृ.६.३.१०)
-
-स्वप्नदृग्-अनुभाव्यतया तत्कालमात्रावसानान् सृजत  
-इत्य् आश्चर्य-रूपत्वम् एव आह ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The passage, "So then he creates chariots, horses, roads" (Ibid.)—means that it is undoubtedly wonderful that as the objects of experience to the perceiver of dreams He creates those things which exist only during that time. (Note 1069)
 
@@ -1465,6 +1564,15 @@ The passage, "So then he creates chariots, horses, roads" (Ibid.)—means that i
 <details><summary>ललित-कृष्णः</summary>
 
 "रथ घोड़े मार्ग आदि की सृष्टि करता है" इत्यादि स्वप्न में दृष्टगत ये वस्तुएं, उस कालमात्र में ही समाप्त हो जाती हैं, यह आश्चर्य की ही बात है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अथ रथान् रथयोगान् पथः सृजते (बृ.६.३.१०)
+
+स्वप्नदृग्-अनुभाव्यतया तत्कालमात्रावसानान् सृजत  
+इत्य् आश्चर्य-रूपत्वम् एव आह ।
 </details>
 </details>
 
@@ -1482,12 +1590,25 @@ The passage, "So then he creates chariots, horses, roads" (Ibid.)—means that i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the creation of such wonderful things is possible for the Supreme Person who can immediately realise all his wishes;  
 but not for the individual soul.  
 The latter also, indeed, fundamentally possesses that power;  
 but as in the Saṁsāra state the true nature of the soul is not fully manifested,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This kind of wonderful creation appropriately belongs only to the Supreme Person who wills the truth, but not to the individual self. Although he (i.e., the individual self) is associated with the power of willing the truth etc., he has not his essential nature entirely manifest in the condition of saṁsāra,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी आश्चर्यमयी सृष्टि सत्यसंकल्प परमात्मा द्वारा ही संभव है, जीव द्वारा नहीं। जीव सत्यसंकल्प होते हुए भी संसारदशा में उसका वह गुण पूर्ण रूप से अभिव्यक्त नहीं रह पाता
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1501,16 +1622,6 @@ but as in the Saṁsāra state the true nature of the soul is not fully manifest
 
 तेन सह प्रतिज्ञा-खण्डार्थम् आह - **एवंविधे**ति ।  
 हेतु-खण्डं व्याचष्टे - **तस्ये**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This kind of wonderful creation appropriately belongs only to the Supreme Person who wills the truth, but not to the individual self. Although he (i.e., the individual self) is associated with the power of willing the truth etc., he has not his essential nature entirely manifest in the condition of saṁsāra,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी आश्चर्यमयी सृष्टि सत्यसंकल्प परमात्मा द्वारा ही संभव है, जीव द्वारा नहीं। जीव सत्यसंकल्प होते हुए भी संसारदशा में उसका वह गुण पूर्ण रूप से अभिव्यक्त नहीं रह पाता
 </details>
 </details>
 
@@ -1529,17 +1640,14 @@ This kind of wonderful creation appropriately belongs only to the Supreme Person
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it is then incapable of accomplishing such wonderful creations.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न जीवस्य तथाविधाश्चर्य-सृष्टिर् उपपद्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and therefore such a wonderful creation does not appropriately belong to the individual self.
 </details>
@@ -1547,6 +1655,12 @@ and therefore such a wonderful creation does not appropriately belong to the ind
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए आश्चर्यमयी स्वप्न सृष्टि उससे स्वयं संभव नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न जीवस्य तथाविधाश्चर्य-सृष्टिर् उपपद्यते ।
 </details>
 </details>
 
@@ -1565,9 +1679,22 @@ and therefore such a wonderful creation does not appropriately belong to the ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text 'the person shaping one desired thing after the other' declares the Supreme Person to be the creator,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The sentence, "This Person creates (all desired things) after resolving and resolving" (Kaṭh. Up. V. 8), speaks of the Supreme Person Himself as the creator.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"कामं कामं पुरुषो निर्मिमाणः" इत्यादि वाक्य भी, परमपुरुष परमात्मा के लिए ही, कहा गया है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1583,16 +1710,6 @@ The text 'the person shaping one desired thing after the other' declares the Sup
 पूर्व-पक्ष-युक्तिं परिहरति - "**कामं कामम्**" इति ।  
 "**कामं कामम्**" इति णमुल्-अन्तं पदं, सङ्कल्प्येत्य् अर्थः ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The sentence, "This Person creates (all desired things) after resolving and resolving" (Kaṭh. Up. V. 8), speaks of the Supreme Person Himself as the creator.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"कामं कामं पुरुषो निर्मिमाणः" इत्यादि वाक्य भी, परमपुरुष परमात्मा के लिए ही, कहा गया है
-</details>
 </details>
 
 
@@ -1612,6 +1729,8 @@ The sentence, "This Person creates (all desired things) after resolving and reso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 viz. 
@@ -1619,12 +1738,7 @@ viz.
 > 'He who is awake in those who sleep';
 </details>
 
-<details><summary>मूलम्</summary>
-
-> य एषु सुप्तेषु जागर्ति (कठ.२.५.८)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because from the passages which are given at the beginning and the end of the context, namely, "He who is awake when these (individual selves) are asleep,"
 </details>
@@ -1632,6 +1746,12 @@ Because from the passages which are given at the beginning and the end of the co
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "जो यह सोने पर भी जागता है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> य एषु सुप्तेषु जागर्ति (कठ.२.५.८)
 </details>
 </details>
 
@@ -1649,6 +1769,8 @@ Because from the passages which are given at the beginning and the end of the co
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1661,16 +1783,7 @@ and no one goes beyond'
 --(Ka. Up. II, 5, 8)
 </details>
 
-<details><summary>मूलम्</summary>
-
-> तद् एव शुक्रं तद् ब्रह्म  
-तद् एवामृतम् उच्यते ।  
-तस्मिन् लोकाश् श्रितास् सर्वे  
-तद् उ नात्येति कश्चन  
-(कठ.२.५.८)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and "He alone is the giver of light, He is the Brahman; He is alone called (naturally and unconditionally) immortal; in Him all the worlds are contained; none indeed can surpass Him" (Kaṭh. Up. V. 8),
 </details>
@@ -1678,6 +1791,16 @@ and "He alone is the giver of light, He is the Brahman; He is alone called (natu
 <details><summary>ललित-कृष्णः</summary>
 
 "वही परं विशुद्ध तत्त्व, परं ब्रह्म अमृत कहलाता है, उसी में संपूर्ण लोक आश्रित रहते हैं, उसे कोई अतिक्रमण नहीं कर सकता"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> तद् एव शुक्रं तद् ब्रह्म  
+तद् एवामृतम् उच्यते ।  
+तस्मिन् लोकाश् श्रितास् सर्वे  
+तद् उ नात्येति कश्चन  
+(कठ.२.५.८)
 </details>
 </details>
 
@@ -1692,19 +1815,15 @@ and "He alone is the giver of light, He is the Brahman; He is alone called (natu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the clauses immediately preceding and following that text 
 mention attributes distinctively characteristic of the Supreme Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्य्-उपक्रमोपसंहारयोः  
-परम-पुरुषासाधारण-स्वभाव-प्रतीतेः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the uncommon character of the Supreme Person is made out.
 </details>
@@ -1712,6 +1831,13 @@ the uncommon character of the Supreme Person is made out.
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसे उपक्रमोपसंहार वाक्यों से भी, परमपुरुष परमेश्वर के असाधारण स्वभाव की प्रतीति होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्य्-उपक्रमोपसंहारयोः  
+परम-पुरुषासाधारण-स्वभाव-प्रतीतेः ।
 </details>
 </details>
 
@@ -1730,19 +1856,14 @@ the uncommon character of the Supreme Person is made out.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the Br̥. Up. text, 'For he is the maker,'
 </details>
 
-<details><summary>मूलम्</summary>
-
-> अथ वेशान्तान् पुष्करिण्यः स्रवन्त्यः सृजते स हि कर्ता (बृह.६.३.१०)
-
-इति च
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This passage also—"So then he creates ponds, wells, rivers; he is the creator (of all of them)" (Bṛih. Up. IV. 3. 10)—
 </details>
@@ -1750,6 +1871,14 @@ This passage also—"So then he creates ponds, wells, rivers; he is the creator 
 <details><summary>ललित-कृष्णः</summary>
 
 "छोटे-छोटे कुंड और सरोवर नदी आदि की जो रचना करता है, वही उसका कर्त्ता है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अथ वेशान्तान् पुष्करिण्यः स्रवन्त्यः सृजते स हि कर्ता (बृह.६.३.१०)
+
+इति च
 </details>
 </details>
 
@@ -1764,18 +1893,15 @@ This passage also—"So then he creates ponds, wells, rivers; he is the creator 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 must therefore, in agreement with the Kaṭḥa-text,  
 also be understood as declaring that it is the Supreme Person only that creates the things seen in a dream.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तया श्रुत्यैकार्थ्यात् परम-पुरुषम् एव कर्तारम् आह ॥३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 has to have oneness of meaning with that (above-quoted) passage, and it therefore denotes the Supreme Person alone as the creator (of dream-objects).
 </details>
@@ -1783,6 +1909,12 @@ has to have oneness of meaning with that (above-quoted) passage, and it therefor
 <details><summary>ललित-कृष्णः</summary>
 
 इस श्रुति की पूर्व श्रुति से एकवाक्यता होने से, स्वप्न सृष्टि, परमपुरुष की ही कृति निश्चित होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तया श्रुत्यैकार्थ्यात् परम-पुरुषम् एव कर्तारम् आह ॥३॥
 </details>
 </details>
 
@@ -1805,12 +1937,25 @@ has to have oneness of meaning with that (above-quoted) passage, and it therefor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But if it is the true nature of the soul to be free from all imperfections, and so on,  
 why then does this not manifest itself?
 
 To this the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the question how, if the qualities of being free from sin, (of willing the truth) etc., are natural to the individual self, they are not manifest, he (i.e., the Sūtrakāra) gives the answer thus:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निर्दोषता आदि धर्म यदि जीव के स्वाभाविक गुण हैं तो स्वयं प्रकाशित क्यों नहीं हो पाते? इस पर कहते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1824,16 +1969,6 @@ To this the next Sūtra replies.
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 स्वाभाविकं चेज् जीवस्यापहत-पाप्मत्वादिकं ... ... **पराभिध्यानात् तु तिरोहितं ततो ह्य् अस्य बन्ध-विपर्ययौ** ॥ ३–२–४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the question how, if the qualities of being free from sin, (of willing the truth) etc., are natural to the individual self, they are not manifest, he (i.e., the Sūtrakāra) gives the answer thus:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निर्दोषता आदि धर्म यदि जीव के स्वाभाविक गुण हैं तो स्वयं प्रकाशित क्यों नहीं हो पाते? इस पर कहते हैं—
 </details>
 </details>
 
@@ -1854,23 +1989,26 @@ To the question how, if the qualities of being free from sin, (of willing the tr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 4. But owing to the wish of the highest it is hidden; 
 for from that are its bondage and the opposite state.
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **३१८. पराभिध्यानात् तु तिरोहितं  
-ततो ह्य् अस्य बन्ध-विपर्ययौ ॥ ३–२–४ ॥ (सि)**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 4. Parābhidhyānāttu tirohitaṁ tato hyasya bandhaviparyayau (318)**
 
 It is obscured, however, through the resolve of the Supreme Being; through that (resolve) itself arise its (i.e., the individual self's) bondage and its opposite (i.e., emancipation).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> **३१८. पराभिध्यानात् तु तिरोहितं  
+ततो ह्य् अस्य बन्ध-विपर्ययौ ॥ ३–२–४ ॥ (सि)**
 </details>
 </details>
 
@@ -1886,17 +2024,14 @@ It is obscured, however, through the resolve of the Supreme Being; through that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The _but_ sets the objection aside.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तु-शब्दश् शङ्का-व्यावृत्त्यर्थः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'however,' sets aside the objection raised.
 </details>
@@ -1904,6 +2039,12 @@ The word, 'however,' sets aside the objection raised.
 <details><summary>ललित-कृष्णः</summary>
 
 तु शब्द शंका का निवारक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तु-शब्दश् शङ्का-व्यावृत्त्यर्थः;
 </details>
 </details>
 
@@ -1917,17 +2058,14 @@ The word, 'however,' sets aside the objection raised.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Owing to the wish of the highest, i.e. the Supreme Person,
 </details>
 
-<details><summary>मूलम्</summary>
-
-पराभिध्यानात् – परम-पुरुष-सङ्कल्पात्,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Parābhidhyānāt,' that is, through the resolve of the Supreme Person,
 </details>
@@ -1935,6 +2073,12 @@ Owing to the wish of the highest, i.e. the Supreme Person,
 <details><summary>ललित-कृष्णः</summary>
 
 पराभिध्यान अर्थात् परं पुरुष के संकल्प से
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पराभिध्यानात् – परम-पुरुष-सङ्कल्पात्,
 </details>
 </details>
 
@@ -1948,17 +2092,14 @@ Owing to the wish of the highest, i.e. the Supreme Person,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the essential nature of the individual soul is hidden.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्य जीवस्य स्वाभाविकं रूपं तिरोहितम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the natural form of the individual self is obscured.
 </details>
@@ -1966,6 +2107,12 @@ the natural form of the individual self is obscured.
 <details><summary>ललित-कृष्णः</summary>
 
 इस जीव का स्वाभाविक रूप तिरोहित रहता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्य जीवस्य स्वाभाविकं रूपं तिरोहितम्;
 </details>
 </details>
 
@@ -1980,11 +2127,24 @@ the natural form of the individual self is obscured.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Supreme Person hides the true, essentially blessed, nature of the soul  
 which is in a state of sin  
 owing to the endless chain of karman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the Supreme Person causes the concealment of the natural auspicious form of that (individual self), which has committed sins through an uninterrupted, beginningless series of karmas;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनादि कर्म परम्परा से अपराध करने वाले इस जीव के स्वाभाविक कल्याणमय रूप को, परमात्मा तिरोहित कर देते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1995,16 +2155,6 @@ owing to the endless chain of karman.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परस्य नैर्घृण्यादि-प्रसङ्ग-परिहारम् आह - **अनादि-कर्मे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the Supreme Person causes the concealment of the natural auspicious form of that (individual self), which has committed sins through an uninterrupted, beginningless series of karmas;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनादि कर्म परम्परा से अपराध करने वाले इस जीव के स्वाभाविक कल्याणमय रूप को, परमात्मा तिरोहित कर देते हैं,
 </details>
 </details>
 
@@ -2025,10 +2175,23 @@ Indeed, the Supreme Person causes the concealment of the natural auspicious form
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason we find it stated in Scripture that  
 the bondage and release of the soul result from the wish of the Supreme Person only
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+through that, that is, through His resolve, indeed, both the condition of bondage and its opposite (i.e., final release) are declared by the scripture to accrue to it, that is, to the individual self, as in the following and other passages:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस परमात्मा के सत्यसंकल्प से ही जीव का बंधन मोक्ष होता रहता है, ऐसा श्रुति का मत है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2041,16 +2204,6 @@ the bondage and release of the soul result from the wish of the Supreme Person o
 
 **तत** इत्यादि - **तत** इति व्याख्येयं पदम्,  
 बन्धस्य तत्-सङ्कल्पायत्तत्वे तद्-अन्तर्गतस् तिरोभावश् च तत्-सङ्कल्प-कृत इति सिद्धम् इत्य् अर्थः ॥ ४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-through that, that is, through His resolve, indeed, both the condition of bondage and its opposite (i.e., final release) are declared by the scripture to accrue to it, that is, to the individual self, as in the following and other passages:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस परमात्मा के सत्यसंकल्प से ही जीव का बंधन मोक्ष होता रहता है, ऐसा श्रुति का मत है—
 </details>
 </details>
 
@@ -2072,17 +2225,14 @@ through that, that is, through His resolve, indeed, both the condition of bondag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'when he finds freedom from fear and rest in that invisible, incorporeal, undefined, unsupported; then he has gone to fearlessness ';
 </details>
 
-<details><summary>मूलम्</summary>
-
-> यदा ह्य् एवैष एतस्मिन्न् अदृश्ये ऽनात्म्ये ऽनिरुक्ते ऽनिलयने ऽभयं प्रतिष्ठां विन्दते अथ सो ऽभयं गतो भवति
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Indeed, whenever he obtains fearless support in that which is invisible, incorporeal, indefinable and homeless, then he becomes fearless.
 </details>
@@ -2090,6 +2240,12 @@ through that, that is, through His resolve, indeed, both the condition of bondag
 <details><summary>ललित-कृष्णः</summary>
 
 "जब कभी यह जीव, अदृष्ट, निराकार, अकथ्य, स्वाश्रय, परब्रह्म परमात्मा में निर्भयता पूर्वक स्थिति प्राप्त करता है, तब वह अभयपद को प्राप्त कर लेता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> यदा ह्य् एवैष एतस्मिन्न् अदृश्ये ऽनात्म्ये ऽनिरुक्ते ऽनिलयने ऽभयं प्रतिष्ठां विन्दते अथ सो ऽभयं गतो भवति
 </details>
 </details>
 
@@ -2104,12 +2260,9 @@ through that, that is, through His resolve, indeed, both the condition of bondag
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-यदा ह्य् एवैष एतस्मिन्न् उदरम् अन्तरं कुरुते अथ तस्य भयं भवति (तै.आन.७.१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For whenever he causes the smallest interruption in the meditation that is based on Him, then indeed there is fear for him" (Taitt. Up. II. 7. 1);
 </details>
@@ -2117,6 +2270,12 @@ For whenever he causes the smallest interruption in the meditation that is based
 <details><summary>ललित-कृष्णः</summary>
 
 जब तक यह थोड़ा भी परमात्मा से वियुक्त रहता है, तब तक उसे भय होता रहता है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदा ह्य् एवैष एतस्मिन्न् उदरम् अन्तरं कुरुते अथ तस्य भयं भवति (तै.आन.७.१)
 </details>
 </details>
 
@@ -2132,17 +2291,14 @@ For whenever he causes the smallest interruption in the meditation that is based
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'for he alone causes blessedness';
 </details>
 
-<details><summary>मूलम्</summary>
-
-> एष ह्य् एवानन्दयाति (तै.आन.७.२)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "For He Himself causes bliss" (Ibid.);
 </details>
@@ -2150,6 +2306,12 @@ For whenever he causes the smallest interruption in the meditation that is based
 <details><summary>ललित-कृष्णः</summary>
 
 यह परमात्मा ही सबको आनंद प्रदान करते हैं
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> एष ह्य् एवानन्दयाति (तै.आन.७.२)
 </details>
 </details>
 
@@ -2166,9 +2328,22 @@ For whenever he causes the smallest interruption in the meditation that is based
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'from fear of it the wind blows' (Taitt. Up. II, 7, 8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and "Through fear of Him the wind blows" (Ibid. II. 8. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इन्ही के भय से पवन चलता है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2187,16 +2362,6 @@ For whenever he causes the smallest interruption in the meditation that is based
 **ततः** इति व्याख्येयम् ।  
 **तत्-सङ्कल्पात्** इति व्याख्यानम् ।  
 बन्धस्य तद्-अधीन्यात् तद्-अन्तर्गतस्य तिरोधेस् तद्-अधीन्य-सिद्धिर् इति भावः ॥ ४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and "Through fear of Him the wind blows" (Ibid. II. 8. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इन्ही के भय से पवन चलता है" इत्यादि।
 </details>
 </details>
 
@@ -2222,9 +2387,19 @@ and "Through fear of Him the wind blows" (Ibid. II. 8. 1).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 5. Or that (results) also from connexion with the body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 5. Dehayogādvā so'pi (319)**
+
+And that (i.e., the obscuration of the individual self's nature) arises either out of (his) association with the body (during the state of creation) or (in another way during the state of dissolution).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2243,13 +2418,6 @@ and "Through fear of Him the wind blows" (Ibid. II. 8. 1).
 > प्रकृतेः कर्मणां च हि तिरोधायकत्वम्
 
 इत्य् अत्राह -
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 5. Dehayogādvā so'pi (319)**
-
-And that (i.e., the obscuration of the individual self's nature) arises either out of (his) association with the body (during the state of creation) or (in another way during the state of dissolution).
 </details>
 </details>
 
@@ -2270,9 +2438,22 @@ And that (i.e., the obscuration of the individual self's nature) arises either o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The obscuration of the soul's true nature results either from the soul's connexion with the body
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that, namely, obscuration, occurs either through (the individual self's) association with the body,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव का स्वरूप तिरोभाव, देहयोग
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2292,16 +2473,6 @@ The obscuration of the soul's true nature results either from the soul's connexi
 
 भगवत्-सङ्कल्पस्य द्वार-भूतं प्रकृत्यादिकम् इत्य् अर्थः,
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that, namely, obscuration, occurs either through (the individual self's) association with the body,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव का स्वरूप तिरोभाव, देहयोग
-</details>
 </details>
 
 
@@ -2323,17 +2494,14 @@ And that, namely, obscuration, occurs either through (the individual self's) ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or from its connexion with the power of matter in a subtle state.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सूक्ष्माचिच्-छक्ति-योग-द्वारेण वा;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 or through (his) association with the non-intelligent matter in a subtle state which is an inseparable attribute (of the Brahman);
 </details>
@@ -2341,6 +2509,12 @@ or through (his) association with the non-intelligent matter in a subtle state w
 <details><summary>ललित-कृष्णः</summary>
 
 और सूक्ष्मजडशक्ति द्वारा होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूक्ष्माचिच्-छक्ति-योग-द्वारेण वा;
 </details>
 </details>
 
@@ -2355,9 +2529,22 @@ or through (his) association with the non-intelligent matter in a subtle state w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As long as the creation lasts, the soul is obscured by its connexion with matter in the form of a body;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+at the time of creation it arises out of the conjunction with the non-intelligent thing which has assumed the condition of the body,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सृष्टि के समय, देह में स्थित जड़ वस्तु के संयोग से होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2374,16 +2561,6 @@ As long as the creation lasts, the soul is obscured by its connexion with matter
 
 **वा**-शब्दो न तुल्य-विकल्प-वाची,  
 अपि तु व्यवस्थित-विकल्प-वाचीत्य् अभिप्रायेणाह - **सृष्टि-काल** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-at the time of creation it arises out of the conjunction with the non-intelligent thing which has assumed the condition of the body,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सृष्टि के समय, देह में स्थित जड़ वस्तु के संयोग से होता है,
 </details>
 </details>
 
@@ -2407,9 +2584,24 @@ at the time of creation it arises out of the conjunction with the non-intelligen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 at the time of a pralaya, on the other hand, by its connexion with matter of so exceedingly subtle a kind as not to admit of differentiation by means of name and form.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+at the time of dissolution it arises out of the conjunction with the non-intelligent thing which is in an extremely subtle state and which is incapable of differentiation through names and forms. (Note 1070)
+
+> **Note 1070:** This Sūtra answers a possible doubt that, if the powers of the individual self are obscured in the state of saṁsāra, that is due to association with the prakṛiti brought on by the force of karma. It is explained that even this takes place in accordance with the will of the Brahman. The obscuration takes place in one way during the state of creation and in another and different way during the state of dissolution.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और प्रलय काल में नामरूप से अविभक्त सूक्ष्मातिसूक्ष्म जड़ वस्तु के योग से होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2422,18 +2614,6 @@ at the time of a pralaya, on the other hand, by its connexion with matter of so 
 **सूक्ष्माचिच्-छक्ति-योगे**ति -  
 अत्र शक्ति-शब्देन भगवद्-अपृथक्-सिद्ध-विशेषणत्वं विवक्षितम्,  
 एवम् अवान्तर-साध्य-साधनयोः परम-साध्येनान्वयं दर्शयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-at the time of dissolution it arises out of the conjunction with the non-intelligent thing which is in an extremely subtle state and which is incapable of differentiation through names and forms. (Note 1070)
-
-> **Note 1070:** This Sūtra answers a possible doubt that, if the powers of the individual self are obscured in the state of saṁsāra, that is due to association with the prakṛiti brought on by the force of karma. It is explained that even this takes place in accordance with the will of the Brahman. The obscuration takes place in one way during the state of creation and in another and different way during the state of dissolution.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और प्रलय काल में नामरूप से अविभक्त सूक्ष्मातिसूक्ष्म जड़ वस्तु के योग से होता है।
 </details>
 </details>
 
@@ -2457,10 +2637,23 @@ at the time of dissolution it arises out of the conjunction with the non-intelli
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus its true nature is not manifest,  
 the soul is unable to create, in dreams, chariots, lotus tanks, and so on, by its mere wish.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, inasmuch as his nature is not manifest in the condition of dreams, the individual self is not capable of creating chariots etc., merely through (his power of) willing (the truth).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए निर्दोषता आदि अनभिव्यक्त स्वरूप वाला जीव, स्वप्न में, संकल्प मात्र से रथ आदि सृष्टि कर ले ऐसा संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2477,16 +2670,6 @@ the soul is unable to create, in dreams, chariots, lotus tanks, and so on, by it
 
 **अतो ऽनभिव्यक्ते**त्यादिना -  
 "मायामात्रम्" इति सूत्र-भाष्ये परम-पुरुषासाधारण-स्वभाव-प्रतीतेर् इति सङ्ग्रहेण उक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, inasmuch as his nature is not manifest in the condition of dreams, the individual self is not capable of creating chariots etc., merely through (his power of) willing (the truth).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए निर्दोषता आदि अनभिव्यक्त स्वरूप वाला जीव, स्वप्न में, संकल्प मात्र से रथ आदि सृष्टि कर ले ऐसा संभव नहीं है।
 </details>
 </details>
 
@@ -2512,10 +2695,23 @@ Therefore, inasmuch as his nature is not manifest in the condition of dreams, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > ('in that all the worlds abide,  
 and no one goes beyond it'--Ka. Up. II, 4, 9)
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage, "In Him all the worlds are contained, none indeed can surpass it" (Kaṭh. Up. V. 8),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसी में संपूर्ण लोक आश्रित रहते हैं, उसे कोई अतिक्रमण नहीं कर सकता"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2527,16 +2723,6 @@ and no one goes beyond it'--Ka. Up. II, 4, 9)
 
 जीववत् परस्यायोग्यत्वाकार-व्युदासाय  
 प्राक् संक्षिप्तं विस्तरेणाह - **तस्मिन् लोकाः** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage, "In Him all the worlds are contained, none indeed can surpass it" (Kaṭh. Up. V. 8),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसी में संपूर्ण लोक आश्रित रहते हैं, उसे कोई अतिक्रमण नहीं कर सकता"
 </details>
 </details>
 
@@ -2558,12 +2744,25 @@ In the passage, "In Him all the worlds are contained, none indeed can surpass it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And what the texts say about a being  
 that is awake in those who sleep  
 and is the abode of all worlds 
 can apply to the Supreme Person only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+what is stated is that the qualities of being awake when all these (individual selves) are asleep, of being the support of all the worlds, and so on, belong solely to the Supreme Person.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि में जो विशेषतायें बतलाई गई हैं, वह परमपुरुष परमात्मा में ही संभव हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2574,16 +2773,6 @@ can apply to the Supreme Person only.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अत्र **सर्वेषु सुप्तेषु जागरणम्** इत्यादिना स्वभाव-शब्दार्थो विवृतः,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-what is stated is that the qualities of being awake when all these (individual selves) are asleep, of being the support of all the worlds, and so on, belong solely to the Supreme Person.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि में जो विशेषतायें बतलाई गई हैं, वह परमपुरुष परमात्मा में ही संभव हैं।
 </details>
 </details>
 
@@ -2603,12 +2792,25 @@ what is stated is that the qualities of being awake when all these (individual s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The things seen by an individual soul in its dreams therefore are specially created by the Supreme Person,  
 and are meant by him to be a retribution – whether reward or punishment – for deeds of minor importance:  
 they therefore last for the time of the dream only,  
 and are perceived by that one soul only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, with the object that the individual selves should enjoy the fruits suited to very insignificant karmas, He (the Supreme Self) creates objects which exist only during the time of dreams and which are capable of being enjoyed only by the particular dreaming self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूक्ष्मातिसूक्ष्म कर्मों के अनुसार, फलों का भोग कराने के लिए उतने ही समय में समाप्त होने वाले, एकमात्र जीव के अनुभव में आने वाले स्वाप्निक पदार्थों की, परमात्मा सृष्टि करते हैं; ऐसा ही निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2625,16 +2827,6 @@ and are perceived by that one soul only.
 
 ईश्वरेण क्रियते चेत् किम्-अर्थम् अस्थिर-रथादि-सृष्टिर् इत्य् अत्राह - **अत** इति ।  
 अल्पाल्प-कर्म-फलानुभवार्थम् अस्थिर-तत्-तद्-वस्तु-सृष्टिर् इत्य् अर्थः ॥ ५ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, with the object that the individual selves should enjoy the fruits suited to very insignificant karmas, He (the Supreme Self) creates objects which exist only during the time of dreams and which are capable of being enjoyed only by the particular dreaming self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूक्ष्मातिसूक्ष्म कर्मों के अनुसार, फलों का भोग कराने के लिए उतने ही समय में समाप्त होने वाले, एकमात्र जीव के अनुभव में आने वाले स्वाप्निक पदार्थों की, परमात्मा सृष्टि करते हैं; ऐसा ही निश्चित होता है।
 </details>
 </details>
 
@@ -2658,10 +2850,20 @@ Therefore, with the object that the individual selves should enjoy the fruits su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 6. And it is suggestive, according to Scripture;  
 this the experts also declare.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 6. Sūchakaścha hi śruterāchakshate cha tadvidaḥ (320)**
+
+Indeed, dreams are indicative (of both good and evil), because it is so made out from the scripture, and those who know say so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2690,13 +2892,6 @@ this the experts also declare.
 अस्य बन्ध-मोक्षौ हि परमात्माधीनौ,  
 स च तिरोभावः सूक्ष्म-स्थूल-देह-योगाद् इति योजयन्ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 6. Sūchakaścha hi śruterāchakshate cha tadvidaḥ (320)**
-
-Indeed, dreams are indicative (of both good and evil), because it is so made out from the scripture, and those who know say so.
-</details>
 </details>
 
 
@@ -2717,18 +2912,14 @@ Indeed, dreams are indicative (of both good and evil), because it is so made out
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The things seen in dreams are not created by the wish of the individual soul for this reason also,
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतश् च स्वाप्ना अर्था  
-न जीव-सङ्कल्प-पूर्वकाः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this reason also (Note 1071) the objects seen in dreams are not derived from the individual self's will (to create),
 
@@ -2741,6 +2932,13 @@ For this reason also (Note 1071) the objects seen in dreams are not derived from
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इतश् च स्वाप्ना अर्था  
+न जीव-सङ्कल्प-पूर्वकाः;
+</details>
+</details>
+
 
 
 
@@ -2753,17 +2951,14 @@ For this reason also (Note 1071) the objects seen in dreams are not derived from
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that according to Scripture dreams are prophetic of future good or ill fortune.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यतः स्वप्नो ऽभ्युदयानभ्युदययोस् सूचकः श्रुतेर् अवगम्यते
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 because it is made out from the scripture that dreams are indicative of both prosperity and adversity, as in the following passage:
 </details>
@@ -2774,6 +2969,12 @@ because it is made out from the scripture that dreams are indicative of both pro
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यतः स्वप्नो ऽभ्युदयानभ्युदययोस् सूचकः श्रुतेर् अवगम्यते
+</details>
+</details>
+
 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2790,11 +2991,24 @@ because it is made out from the scripture that dreams are indicative of both pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'When a man engaged in some work undertaken for some special wish  
 sees a woman in his dream,  
 he may infer success from his dream vision.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"When during the performance of rituals undertaken for achieving desired objects one sees a woman in a dream, one should know that there is prosperity; it (i.e., the prosperity or success of the enterprise) is proved by the dream" (Chhānd. Up. V. 2. 9);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जब किसी अनुष्ठान में संलग्न व्यक्ति, स्वप्न में स्त्री का दर्शन करता है तो उससे उसकी समृद्धि समझनी चाहिए"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2805,16 +3019,6 @@ he may infer success from his dream vision.'
 तस्मिन् स्वप्न-निदर्शने॥ (छा.५-२-९)  
 
 इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"When during the performance of rituals undertaken for achieving desired objects one sees a woman in a dream, one should know that there is prosperity; it (i.e., the prosperity or success of the enterprise) is proved by the dream" (Chhānd. Up. V. 2. 9);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जब किसी अनुष्ठान में संलग्न व्यक्ति, स्वप्न में स्त्री का दर्शन करता है तो उससे उसकी समृद्धि समझनी चाहिए"
 </details>
 </details>
 
@@ -2833,14 +3037,9 @@ he may infer success from his dream vision.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-> अथ स्वप्ने पुरुषं कृष्णं कृष्ण-दन्तं पश्यति स एनं हन्ति
-
-इत्य्-आदेश् च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and also from such passages as: "Now in dreams when one sees a black man having black teeth, then he (i.e., the man seen in the dream) kills him (i.e., the dreamer)" (?).
 </details>
@@ -2848,6 +3047,14 @@ and also from such passages as: "Now in dreams when one sees a black man having 
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "स्वप्न में यदि, काले दांत वाले काले पुरुष का दर्शन होता है तो वही पुरुष स्वप्न द्रष्टा को मारता है" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> अथ स्वप्ने पुरुषं कृष्णं कृष्ण-दन्तं पश्यति स एनं हन्ति
+
+इत्य्-आदेश् च ।
 </details>
 </details>
 
@@ -2862,9 +3069,22 @@ and also from such passages as: "Now in dreams when one sees a black man having 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those also who understand the science of dreams teach that dreams foreshadow good and evil fortune.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Those who know the scriptural passages which give the teaching relating to dreams also say that dreams are indicative of both good and evil.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वप्नाध्याय के ज्ञाताओं ने, स्वप्न को शुभाशुभ सूचक कहा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2876,16 +3096,6 @@ Those also who understand the science of dreams teach that dreams foreshadow goo
 
 **स्वप्नाध्याय-विदः** - स्वप्न-वाचि-वेद-वाक्य-विदः,  
 **अत** इत्य् अधिकरणार्थोपसंहारः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those who know the scriptural passages which give the teaching relating to dreams also say that dreams are indicative of both good and evil.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वप्नाध्याय के ज्ञाताओं ने, स्वप्न को शुभाशुभ सूचक कहा है।
 </details>
 </details>
 
@@ -2904,17 +3114,14 @@ Those who know the scriptural passages which give the teaching relating to dream
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But that which depends on one's own wish can have no prophetic quality;
 </details>
 
-<details><summary>मूलम्</summary>
-
-सूचकत्वं च स्व-सङ्कल्पायत्तस्य नोपपद्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Being an indicator does not appropriately belong to what is dependent upon one's own power of willing the truth.
 </details>
@@ -2922,6 +3129,12 @@ Being an indicator does not appropriately belong to what is dependent upon one's
 <details><summary>ललित-कृष्णः</summary>
 
 यह वस्तु अपने संकल्प के अधीन नहीं होती,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूचकत्वं च स्व-सङ्कल्पायत्तस्य नोपपद्यते;
 </details>
 </details>
 
@@ -2935,17 +3148,14 @@ Being an indicator does not appropriately belong to what is dependent upon one's
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as ill fortune is not desired the dreamer would create for himself only such visions as would indicate good fortune.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा चाशुभस्यानिष्टत्वाच् छुभस्य सूचकम् एव सृष्ट्वा पश्येत् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Should this be so, inasmuch as what is evil is not desirable, one would create only what is indicative of good and see it.
 </details>
@@ -2953,6 +3163,12 @@ Should this be so, inasmuch as what is evil is not desirable, one would create o
 <details><summary>ललित-कृष्णः</summary>
 
 अशुभता तो किसी को अभीष्ट होती नहीं, इसलिए शुभ सूचक स्वप्न की ही सृष्टि करके स्वयं देखने की बात समझ में नहीं आती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा चाशुभस्यानिष्टत्वाच् छुभस्य सूचकम् एव सृष्ट्वा पश्येत् ।
 </details>
 </details>
 
@@ -2966,9 +3182,22 @@ Should this be so, inasmuch as what is evil is not desirable, one would create o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the creation which takes place in dreams can be the Lord's work only.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, creation in the condition of dreams is effected only by the Lord Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे स्वप्न सृष्टि परमात्मा की सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2988,16 +3217,6 @@ Hence the creation which takes place in dreams can be the Lord's work only.--
 इह स्वाप्न-सृष्ट्य्-उपयुक्त-सत्य-सङ्कल्पत्वाविर्भाव-कॢप्ति-व्युदासः ।  
 **स्वाप्नाध्याय-विदः** - स्वप्न-पर-वेद-वाक्य-विदः ॥ ६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, creation in the condition of dreams is effected only by the Lord Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे स्वप्न सृष्टि परमात्मा की सिद्ध होती है।
-</details>
 </details>
 
 
@@ -3015,9 +3234,12 @@ Consequently, creation in the condition of dreams is effected only by the Lord H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the intermediate state.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

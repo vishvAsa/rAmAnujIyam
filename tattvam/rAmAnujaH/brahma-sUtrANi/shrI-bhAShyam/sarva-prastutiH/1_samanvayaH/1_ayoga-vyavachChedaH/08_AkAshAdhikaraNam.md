@@ -21,9 +21,21 @@ title = "०८ आकाशाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text, 'That from which these beings are born,' teaches that Brahman is the cause of the world; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA VIII.**
+
+Ākāśādhikaraṇa.
+
+In the passage-"From whom all these beings are born"—[Taitt. Up.III. 1. 1.], it is made out that the Brahman is the cause of the world..
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -51,15 +63,6 @@ The text, 'That from which these beings are born,' teaches that Brahman is the c
 लिङ्गाच् श्रुतेर् बलीयस्त्वात् कारण-विशेषे आकाशादि-पद-श्रुत्या निश्चिते सति,  
 लिङ्गात् तद् विरुद्ध-विशेष-निश्चयो ऽनुपपन्न इति पूर्व-पक्षोत्थानाद् अधिकरणस्यारम्भणीयत्वं सिद्धम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA VIII.**
-
-Ākāśādhikaraṇa.
-
-In the passage-"From whom all these beings are born"—[Taitt. Up.III. 1. 1.], it is made out that the Brahman is the cause of the world..
-</details>
 </details>
 
 ### जगत्-कारणम्
@@ -73,9 +76,12 @@ In the passage-"From whom all these beings are born"—[Taitt. Up.III. 1. 1.], i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 to the question thence arising of what nature that cause of the world is, 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -91,9 +97,12 @@ to the question thence arising of what nature that cause of the world is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 ' Being only this was in the beginning'; 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -109,9 +118,12 @@ to the question thence arising of what nature that cause of the world is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'It sent forth fire'; 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -127,19 +139,22 @@ to the question thence arising of what nature that cause of the world is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The Self only this was in the beginning,' &c.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+With the object of satisfying the desire to know what that cause of the world is, that cause of the world has been pointed out in general terms (such as Sat, Atman, &c.,) in the following passages:- "Existence (or Sat) alone, my dear child, this was in the beginning."—[Chhānd. Up. VI. 2. 1.]; " It created tejas"—[Chhānd. Up. VI. 2. 3.]; "The Self (or Atman), indeed, this one only was in the beginning......... He created these worlds."—[Ait. Up. I. 1 & 2.]; "Indeed from that same Self (or Atman) the spatial ether came into existence." [Taitt. Up. II, 1. 1.]; and it has the nature of such a special entity as is characterised by the peculiarities indicated by the attribute of 'seeing' and the attribute of bliss: consequently that (cause) has been declared to be the Brahman who is different from the pradhana (or matter), and from the individual self, and from other such things.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 > आत्मा वा इदमेक एवाग्र आसीत् (ऐत.१.१.१) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-With the object of satisfying the desire to know what that cause of the world is, that cause of the world has been pointed out in general terms (such as Sat, Atman, &c.,) in the following passages:- "Existence (or Sat) alone, my dear child, this was in the beginning."—[Chhānd. Up. VI. 2. 1.]; " It created tejas"—[Chhānd. Up. VI. 2. 3.]; "The Self (or Atman), indeed, this one only was in the beginning......... He created these worlds."—[Ait. Up. I. 1 & 2.]; "Indeed from that same Self (or Atman) the spatial ether came into existence." [Taitt. Up. II, 1. 1.]; and it has the nature of such a special entity as is characterised by the peculiarities indicated by the attribute of 'seeing' and the attribute of bliss: consequently that (cause) has been declared to be the Brahman who is different from the pradhana (or matter), and from the individual self, and from other such things.
 </details>
 </details>
 
@@ -176,9 +191,12 @@ With the object of satisfying the desire to know what that cause of the world is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (thus) certain other texts give a reply in general terms 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -197,6 +215,8 @@ With the object of satisfying the desire to know what that cause of the world is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thereupon it is shown on the basis of the special nature of that cause  
@@ -204,14 +224,15 @@ as proved by the attributes of 'thought' and 'bliss,'
 that Brahman is different from the pradhāna and the individual souls. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-ईक्षणविशेष-आनन्दविशेषरूपविशेषार्थस्वभावात्प्रधानक्षेत्रज्ञादिव्यतिरिक्तं ब्रह्मेत्युक्तम्। 
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 जिससे ये सारे भूत उत्पन्न होते हैं" इस उदाहरण से ज्ञात होता है कि--जगत् के कारण परमात्मा ही हैं। उस जगत् के कारण का स्वरूप क्या है ? ऐसी आकांक्षा होने पर निम्न श्रुतियाँ सामने आती हैं- "हे सौम्य ! सृष्टि के पूर्व एक सत् ही था - उसने तेजकी सृष्टि की -- जगत पहिले आत्मस्वरूप ही था जिसने इन लोकों की सृष्टि की उम आत्मा से आकाश उत्पन्न हुआ" इन श्रुतियों में साधारण शब्दों से जगत्कर्त्ता का निर्देश किया गया है। बाद में ईक्षण विशेष, आनंद विशेष, और रूप विशेष बोधक शब्दों द्वारा प्रधान और क्षेत्रज्ञ से विलक्षण ब्रह्म का प्रतिपादन किया गया है। अब आकाश आदि विशेष शब्दों से निर्देश करके जगत्कारणत्त्व और जगदैश्वर्यवाद में भी, प्रसिद्ध जडचेतन विलक्षण ब्रह्म को ही आकाश शब्द से बतलाते हैं-
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईक्षणविशेष-आनन्दविशेषरूपविशेषार्थस्वभावात्प्रधानक्षेत्रज्ञादिव्यतिरिक्तं ब्रह्मेत्युक्तम्। 
 </details>
 </details>
 
@@ -226,10 +247,13 @@ that Brahman is different from the pradhāna and the individual souls.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 where such special terms as Ether and the like are used  
 in sections setting forth the creation and government of the world, 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -247,6 +271,8 @@ in sections setting forth the creation and government of the world,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 they designate not the thing- sentient or non-sentient--  
@@ -254,14 +280,15 @@ which is known from ordinary experience,
 but Brahman as proved so far.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, in the aphorism-"That which is denoted by the word Akasa (is the Brahman), because His peculiar characteristics (are mentioned in the context in relation to what is denoted by that word)."—[Ved. Sut. 1. 1. 23.]- and in other aphorisms (following it), which make up the remaining portion of this quarter (of the first chapter), it (viz. that cause of the world) is denoted by means of (certain) particular terms such as Akasa, &c.; and theneven in discussions bearing upon what constitutes the cause of the world, and upon what possesses the sovereignty of the world, and upon such other things, it is the Brahman Himself who is declared to be the entity that is different from those intelligent and non-intelligent things, which are well known to be denoted by ākāśa and other words, and (it is He Himself) who is (also declared to be) possessed of the characteristics mentioned already.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रसिद्धचिदचिद्-वस्तुनः अर्थान्तरं-उक्तलक्षणमेव ब्रह्मेति प्रतिपाद्यते – 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, in the aphorism-"That which is denoted by the word Akasa (is the Brahman), because His peculiar characteristics (are mentioned in the context in relation to what is denoted by that word)."—[Ved. Sut. 1. 1. 23.]- and in other aphorisms (following it), which make up the remaining portion of this quarter (of the first chapter), it (viz. that cause of the world) is denoted by means of (certain) particular terms such as Akasa, &c.; and theneven in discussions bearing upon what constitutes the cause of the world, and upon what possesses the sovereignty of the world, and upon such other things, it is the Brahman Himself who is declared to be the entity that is different from those intelligent and non-intelligent things, which are well known to be denoted by ākāśa and other words, and (it is He Himself) who is (also declared to be) possessed of the characteristics mentioned already.
 </details>
 </details>
 
@@ -272,9 +299,12 @@ Now, in the aphorism-"That which is denoted by the word Akasa (is the Brahman), 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The remaining part of this Pāda now is devoted to the task of proving that.  
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -302,23 +332,26 @@ The remaining part of this Pāda now is devoted to the task of proving that.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 23. Ether (is Brahman), on account of the characteristic marks.
 </details>
 
-<details><summary>मूलम्</summary>
-
-२३. आकाशस्तिल्लङ्गात् ॥ १-१-२३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 23. Ākāśastallingāt.**
 
 That which is denoted by the word Akasa (is the Brahman), because His peculiar characteristics (are mentioned in the context 403 in relation to what is denoted by that word).
 
 > **Note 403:** The context referred to here is Chhānd. Up. I. 9.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+२३. आकाशस्तिल्लङ्गात् ॥ १-१-२३॥
 </details>
 </details>
 
@@ -333,11 +366,14 @@ That which is denoted by the word Akasa (is the Brahman), because His peculiar c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Cḥāndogya (I, 9), 
 
 > 'What is the origin of this world?' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -366,9 +402,12 @@ We read in the Cḥāndogya (I, 9),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Ether,' he replied. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -385,9 +424,18 @@ We read in the Cḥāndogya (I, 9),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'For all these beings spring from the ether only, 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छांदोग्योपनिषद में पाठ है कि-" इस लोक की गति क्या है ? उसने कहा आकाश, समस्तभूत समुदाय आकाश से ही उत्पन्न हुआ है और आकाश में ही विलीन हो जाता है, आकाश सभी भूतों से श्रेष्ठ है, यह सभी का आश्रय है। "
+यहाँ सदेह होता है कि प्रसिद्ध आकाश ही यहाँ आकाश शब्द से उल्लेख्य है अथवा उक्त लक्षणों वाले ब्रह्म का निर्देश है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -420,12 +468,6 @@ We read in the Cḥāndogya (I, 9),
 तदर्थं ज्यायस्त्वादि-गुणाः किं मुख्यतया नेयाः, उत न; तदर्थम् "आत्मन आकाशः संभूतः" इत्य् आत्म-शब्दः किं कारणाकाश-परः, उत परमात्म-परः;  
 तदर्थं किम् अयम् आत्म-शब्दः स्वरूप-परः, उत देहप्रतिसंबन्धिपरः इति विचारः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छांदोग्योपनिषद में पाठ है कि-" इस लोक की गति क्या है ? उसने कहा आकाश, समस्तभूत समुदाय आकाश से ही उत्पन्न हुआ है और आकाश में ही विलीन हो जाता है, आकाश सभी भूतों से श्रेष्ठ है, यह सभी का आश्रय है। "
-यहाँ सदेह होता है कि प्रसिद्ध आकाश ही यहाँ आकाश शब्द से उल्लेख्य है अथवा उक्त लक्षणों वाले ब्रह्म का निर्देश है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -435,9 +477,12 @@ We read in the Cḥāndogya (I, 9),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > and return into the ether. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -453,19 +498,22 @@ We read in the Cḥāndogya (I, 9),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Ether is greater than these; 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is revealed in the Chhāndogya to this effect:-"What is the goal of this world? And he (Pravahana) says in reply-It is the Akasa; all these beings are, indeed, born out of the Akasa; they go unto the Akasa at the end; as the Akasa is greater than all these beings, the Akasa is the best refuge." [Chhānd. Up. I. 9. 1.].
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 आकाशो ह्येवैभ्यो ज्यायान्
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is revealed in the Chhāndogya to this effect:-"What is the goal of this world? And he (Pravahana) says in reply-It is the Akasa; all these beings are, indeed, born out of the Akasa; they go unto the Akasa at the end; as the Akasa is greater than all these beings, the Akasa is the best refuge." [Chhānd. Up. I. 9. 1.].
 </details>
 </details>
 
@@ -478,9 +526,12 @@ It is revealed in the Chhāndogya to this effect:-"What is the goal of this worl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > ether is their rest.' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -513,17 +564,14 @@ It is revealed in the Chhāndogya to this effect:-"What is the goal of this worl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here there arises the doubt whether the word 'ether' denotes the well-known element or Brahman.  
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र सन्देहः – किं प्रसिद्धाकाश एवात्राकाशशब्देनाभिधीयते उतोक्तलक्षणमेव ब्रह्म – इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here the doubt arises whether it is the well known element of akasa (or ether) itself that is denoted by the word Akasa, or whether it is the Brahman Himself as having the above-mentioned characteristics. It is perhaps held that it is the well known element of ākāśa.
 </details>
@@ -531,6 +579,12 @@ Here the doubt arises whether it is the well known element of akasa (or ether) i
 <details><summary>ललित-कृष्णः</summary>
 
 (पूर्वपक्ष) प्रसिद्ध आकाश ही हो सकता है क्योंकि एकमात्र शब्द गम्य विषय में, शब्द की व्युत्पत्ति के अनुसार शब्द से जो अर्थ प्रतीत होता है उसे ही मानना उचित होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र सन्देहः – किं प्रसिद्धाकाश एवात्राकाशशब्देनाभिधीयते उतोक्तलक्षणमेव ब्रह्म – इति ॥
 </details>
 </details>
 
@@ -543,9 +597,12 @@ Here the doubt arises whether it is the well known element of akasa (or ether) i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former alternative. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -565,11 +622,24 @@ The Pūrvapakshin maintains the former alternative.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, in the case of things to be apprehended through words  
 we must accept that sense of the word  
 which, proved by etymology, is immediately suggested by the word. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? In the case of any thing that has to be made out altogether by means of a word, that same meaning (of it), which is established in accordance with the proper process of deriving the meanings of words and which is expressed by that word,-that alone has to be accepted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उक्त प्रसंग में आकाश ही चराचर जगत् का कारण है, ब्रह्म भी वही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -592,16 +662,6 @@ which, proved by etymology, is immediately suggested by the word.
 न तथा व्युत्पत्ति-सिद्धार्थस्थ्याज्यः,  
 अनुरोद्धव्यान्राभावेन शब्द-स्वातन्त्र्यस्याकुण्ठितत्वाद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? In the case of any thing that has to be made out altogether by means of a word, that same meaning (of it), which is established in accordance with the proper process of deriving the meanings of words and which is expressed by that word,-that alone has to be accepted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उक्त प्रसंग में आकाश ही चराचर जगत् का कारण है, ब्रह्म भी वही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,9 +671,12 @@ Why? In the case of any thing that has to be made out altogether by means of a w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude from the passage that the well-known Ether is the cause of the entire aggregate of things, moving or non-moving, 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -639,20 +702,23 @@ We therefore conclude from the passage that the well-known Ether is the cause of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that  
 hence Brahman is the same as Ether.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, the well known element of akasa (or ether) is itself the cause of the whole world which is made up of the totality of (all the) movable and immovable beings. Therefore the Brahman can not be other than that (akasa).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतस्तस्मादनतिरिक्तं ब्रह्म।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, the well known element of akasa (or ether) is itself the cause of the whole world which is made up of the totality of (all the) movable and immovable beings. Therefore the Brahman can not be other than that (akasa).
 </details>
 </details>
 
@@ -666,10 +732,18 @@ Hence, the well known element of akasa (or ether) is itself the cause of the who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But has it not been shown that Brahman is something different from non-sentient things  
 because its creative activity is preceded by thought?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+However, it has been already pointed out that the Brahman is distinct from the non-intelligent thing (matter) as well as from the (intelligent) individual self, for the reason that He performs such acts of creation, &c., as are invariably caused by (His) 'seeing' (i.e. willing). True, it was (so) pointed out; but that (statement) is not right.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -680,11 +754,6 @@ because its creative activity is preceded by thought?
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अर्थ-विरोधात् व्युत्पत्ति-सिद्धार्थः त्यज्यत इति चोदयति नन्व् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-However, it has been already pointed out that the Brahman is distinct from the non-intelligent thing (matter) as well as from the (intelligent) individual self, for the reason that He performs such acts of creation, &c., as are invariably caused by (His) 'seeing' (i.e. willing). True, it was (so) pointed out; but that (statement) is not right.
 </details>
 </details>
 
@@ -697,10 +766,13 @@ However, it has been already pointed out that the Brahman is distinct from the n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This has been asserted indeed,  
 but by no means proved. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -725,12 +797,15 @@ but by no means proved.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > For the proper way to combine the different texts is as follows.  
 Having been told that 
 > 
 > > 'that from which these beings are born is Brahman', 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -748,10 +823,18 @@ Having been told that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > we desire to know more especially  
 what that source of all beings is,  
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त पक्ष पर शंका होती है कि ब्रह्म तो जड़ और चेतन जीवों से भिन्न, स्वेच्छा से सृष्टि करने वाला कहा जाता है, (तो वह आकाश कैसे हो सकता है ?) (उत्तर) हाँ कहा तो गया है पर वह कथन ठीक नहीं है। उस कथन पर यह शंका तो बनी ही रहती है कि ये भूत किससे उत्पन्न हुए ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -766,11 +849,6 @@ what that source of all beings is,
 इत्य्-आदीत्यादि-शब्देन, किं प्रयन्ति,  
 केन जीवन्ति, इत्य् अपेक्षा विवक्षिता ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त पक्ष पर शंका होती है कि ब्रह्म तो जड़ और चेतन जीवों से भिन्न, स्वेच्छा से सृष्टि करने वाला कहा जाता है, (तो वह आकाश कैसे हो सकता है ?) (उत्तर) हाँ कहा तो गया है पर वह कथन ठीक नहीं है। उस कथन पर यह शंका तो बनी ही रहती है कि ये भूत किससे उत्पन्न हुए ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -782,11 +860,14 @@ what that source of all beings is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > and this desire is satisfied by the special information given by the text, 
 > 
 > > 'All these things spring from the ether.' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -807,9 +888,19 @@ what that source of all beings is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > It thus being ascertained that the ether only is the cause of the origin, and so on, of the world, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, when it is declared that "He from whom all these beings are born-That is the Brahman."—[Taitt. Up. III. 1. 1.], then, it may be specially desired to know what that particular entity is which is the cause of the birth, &c.,404 of all those beings that are born; in such a case, that special entity is made known by means of the passage beginning with "All these beings are indeed born out of the akasa"—[Chhānd. Up. I. 9. 1.]: thus, the cause of the origin, &c., of the world is definitely determined to be nothing other than the akasa.
+
+> **Note 404:** Birth, &c., means birth, sustentation and destruction.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -820,13 +911,6 @@ what that source of all beings is,
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 जगज्-जन्मादि-कारणम् आकाश एवेति निश्चिते इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, when it is declared that "He from whom all these beings are born-That is the Brahman."—[Taitt. Up. III. 1. 1.], then, it may be specially desired to know what that particular entity is which is the cause of the birth, &c.,404 of all those beings that are born; in such a case, that special entity is made known by means of the passage beginning with "All these beings are indeed born out of the akasa"—[Chhānd. Up. I. 9. 1.]: thus, the cause of the origin, &c., of the world is definitely determined to be nothing other than the akasa.
-
-> **Note 404:** Birth, &c., means birth, sustentation and destruction.
 </details>
 </details>
 
@@ -839,9 +923,12 @@ Accordingly, when it is declared that "He from whom all these beings are born-Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 ((in) 'Being only was this in the beginning') 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -858,20 +945,23 @@ Accordingly, when it is declared that "He from whom all these beings are born-Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we conclude that also such general terms as 'Being'  
 denote the particular substance called 'ether.' 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being so, Sat and other words which possess a general significance, and which are mentioned in the following passage among other passages also, namely,-"Existence (or Sat) alone, my dear child, this was in the beginning"-—[Chhānd. Up. VI. 2. 1.],-denote that same special entity ākāśa.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सदादिशब्दास्साधारणाकारास्तमेव विशेषमाकाशमभिदधति। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being so, Sat and other words which possess a general significance, and which are mentioned in the following passage among other passages also, namely,-"Existence (or Sat) alone, my dear child, this was in the beginning"-—[Chhānd. Up. VI. 2. 1.],-denote that same special entity ākāśa.
 </details>
 </details>
 
@@ -886,6 +976,8 @@ It being so, Sat and other words which possess a general significance, and which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And we further conclude that in passages such as  
@@ -893,6 +985,12 @@ It being so, Sat and other words which possess a general significance, and which
 >>'the Self only was all this in the beginning',  
 >
 > the word 'Self' (ātman) also denotes the ether;  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage "The Self (or the Atman), indeed, this one only was in the beginning."—[Ait. Up. I. 1.]-and in others, the word Atman is also used to signify that same thing (ākāśa). Indeed that word Atman also is not restricted to mean only intelligent beings.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -923,11 +1021,6 @@ It being so, Sat and other words which possess a general significance, and which
 तत्रैव - आकाशे ।  
 आकाश-शब्दापेक्षया आत्म-शब्दो ऽपि साधारण इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage "The Self (or the Atman), indeed, this one only was in the beginning."—[Ait. Up. I. 1.]-and in others, the word Atman is also used to signify that same thing (ākāśa). Indeed that word Atman also is not restricted to mean only intelligent beings.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -938,6 +1031,8 @@ In the passage "The Self (or the Atman), indeed, this one only was in the beginn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for that word is by no means limited to non-sentient things-- cp., e.g., the phrase,  
@@ -945,14 +1040,15 @@ for that word is by no means limited to non-sentient things-- cp., e.g., the phr
 > 'Clay constitutes the Self of the jar'--, 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For example, there is the instance--"The pot is mṛidatmaka (or made up of clay)."
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्यापि हि चेतनैकान्तत्वं न सम्भवति; यथा मृदात्मको घटः इति। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For example, there is the instance--"The pot is mṛidatmaka (or made up of clay)."
 </details>
 </details>
 
@@ -964,26 +1060,15 @@ For example, there is the instance--"The pot is mṛidatmaka (or made up of clay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and its etymology also (ātman from āp, to reach) shows that  
 it may very well be applied to the ether. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आप्नोतीत्यात्मेति व्युत्पत्त्या सुतरामाकाशेऽप्यात्मशब्दो वर्तते ॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-आत्म-शब्दस्यावयव-शक्त्याऽप्याकाश-परत्वं दर्शयति - **आप्नोतीति** ।
-
-व्यवस्थित-रूढि-शक्तेर् आकाश-शब्दस्य रूढिभङ्गाद् अपि  
-नानार्थ-साधारणरूढि-शक्तेर् आत्म-शब्दस्य रूढि-भङ्ग उचित इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Since the word Atman may be derived 405 from the root ap to pervade, the word Atman also signifies the ākāśa (or the ether) quite absolutely.
 
@@ -998,6 +1083,20 @@ Since the word Atman may be derived 405 from the root ap to pervade, the word At
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आप्नोतीत्यात्मेति व्युत्पत्त्या सुतरामाकाशेऽप्यात्मशब्दो वर्तते ॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+आत्म-शब्दस्यावयव-शक्त्याऽप्याकाश-परत्वं दर्शयति - **आप्नोतीति** ।
+
+व्यवस्थित-रूढि-शक्तेर् आकाश-शब्दस्य रूढिभङ्गाद् अपि  
+नानार्थ-साधारणरूढि-शक्तेर् आत्म-शब्दस्य रूढि-भङ्ग उचित इति भावः ।
+</details>
+</details>
+
 ### ईक्षतेर् गौणता
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1008,11 +1107,19 @@ Since the word Atman may be derived 405 from the root ap to pervade, the word At
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It having thus been ascertained that the ether is the general cause or Brahman,  
 we must interpret such words as 'thinking' (which we meet with in connexion with the creative activity of the general cause)  
 in a suitable, i.e. secondary, or metaphorical sense. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, when it is thus determined that the ākāśa itself is the Brahman that forms the cause of the world, then the activity of 'seeing', &c., have to be understood in their figurative.sense so as to suit that (element of ākāśa).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1029,11 +1136,6 @@ in a suitable, i.e. secondary, or metaphorical sense.
 ईक्षणाद-मुख्यत्वानुरोधी सद्-आदि-शब्दैर् एव विशेष-निर्णय इति शङ्कायां सद्-आदि-शब्देभ्यः आकाशदिपद-श्रुतेः  
 प्राबल्यम् उपपादयति यदि हीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, when it is thus determined that the ākāśa itself is the Brahman that forms the cause of the world, then the activity of 'seeing', &c., have to be understood in their figurative.sense so as to suit that (element of ākāśa).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1046,10 +1148,23 @@ Hence, when it is thus determined that the ākāśa itself is the Brahman that f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the texts denoted the general cause by general terms only, such as 'Being',  
 we should, in agreement with the primary sense of 'thinking', and similar terms, decide that that cause is an intelligent being; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the cause of the world had been, as a matter of fact, denoted only by Sat and other such general terms, then, in accordance with the import of seeing', &c., (predicated in relation to it), that cause would have been specially made out to be nothing other than a particular intelligent being.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और फिर यदि "सद्" आदि साधारण शब्दों पर ही जगत कर्त्ता का निर्णय निर्भर है तो ईक्षण आदि अर्थों के द्वारा वेतन विशेष को ही कारण मानना चाहिए। आकाश शब्द का तो विशेष उल्लेख होने से निश्चित हो जाता है कि आकाश ही जगत कर्त्ता है, अर्थ के आधार पर निर्णय करने की बात तो उठती ही नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1063,16 +1178,6 @@ we should, in agreement with the primary sense of 'thinking', and similar terms,
 
 न तु विशेष-शब्दान्तरे सतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the cause of the world had been, as a matter of fact, denoted only by Sat and other such general terms, then, in accordance with the import of seeing', &c., (predicated in relation to it), that cause would have been specially made out to be nothing other than a particular intelligent being.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और फिर यदि "सद्" आदि साधारण शब्दों पर ही जगत कर्त्ता का निर्णय निर्भर है तो ईक्षण आदि अर्थों के द्वारा वेतन विशेष को ही कारण मानना चाहिए। आकाश शब्द का तो विशेष उल्लेख होने से निश्चित हो जाता है कि आकाश ही जगत कर्त्ता है, अर्थ के आधार पर निर्णय करने की बात तो उठती ही नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1083,11 +1188,14 @@ If the cause of the world had been, as a matter of fact, denoted only by Sat and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but since, as a matter of fact,  
 we ascertain a particular cause on the basis of the word 'ether',  
 our decision cannot be formed on general considerations of what would suit the sense.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1119,11 +1227,19 @@ our decision cannot be formed on general considerations of what would suit the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > --But what then about the passage,  
 'From the Self there sprang the ether' (Taitt. Up. II, 1, 1),  
 from which it appears that the ether itself is something created? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But by the word ākāśa itself a characteristic entity is definitely pointed out; and thus there is nothing else that has to be particularly understood (to be its import) as arising from the naturalness of its meaning (in the context). Indeed, it may be said (here) that, in the passage-" From the Self the ākāśa came into existence."—[Taitt. Up. II. 1. 1.], the akäsa itself is made out to be a produced effect.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1134,11 +1250,6 @@ from which it appears that the ether itself is something created?
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कार्यतया ऽवगतस्य परम् अकारणत्वानुपपत्ति-मुखेन चोदयति नन्व् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But by the word ākāśa itself a characteristic entity is definitely pointed out; and thus there is nothing else that has to be particularly understood (to be its import) as arising from the naturalness of its meaning (in the context). Indeed, it may be said (here) that, in the passage-" From the Self the ākāśa came into existence."—[Taitt. Up. II. 1. 1.], the akäsa itself is made out to be a produced effect.
 </details>
 </details>
 
@@ -1151,10 +1262,23 @@ But by the word ākāśa itself a characteristic entity is definitely pointed ou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All elementary substances, we reply, such as ether, air, and so on, have two different states,  
 a gross material one, and a subtle one. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+True; in fact, vayu (air) and all other such things exist in two conditions, namely, the subtle condition and the gross condition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संशय होता है कि - " आत्मा से आकाश हुआ" इस वाक्य से तो आकाश की कार्यता ज्ञात होती है ठीक है, आकाश वायु आदि सभी की स्थूल और सूक्ष्म दो अवस्थायें होती हैं। आकाश की सूक्ष्मावस्था कारण तथा स्थूलावस्था कार्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1171,16 +1295,6 @@ a gross material one, and a subtle one.
 
 "आत्मन आकाशः" इति वाक्ये आत्म-शब्दः स्ववाचीत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-True; in fact, vayu (air) and all other such things exist in two conditions, namely, the subtle condition and the gross condition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संशय होता है कि - " आत्मा से आकाश हुआ" इस वाक्य से तो आकाश की कार्यता ज्ञात होती है ठीक है, आकाश वायु आदि सभी की स्थूल और सूक्ष्म दो अवस्थायें होती हैं। आकाश की सूक्ष्मावस्था कारण तथा स्थूलावस्था कार्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1191,18 +1305,15 @@ True; in fact, vayu (air) and all other such things exist in two conditions, nam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The ether, in its subtle state, is the universal cause;  
 in its gross state it is an effect of the primal cause;  
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राकाशस्य सूक्ष्मावस्था कारणं स्थूलावस्था तु कार्यम् । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Of these the subtle condition of the element of akasa constitutes the cause; and its gross condition, the effect.
 </details>
@@ -1210,6 +1321,12 @@ Of these the subtle condition of the element of akasa constitutes the cause; and
 <details><summary>ललित-कृष्णः</summary>
 
 " आत्मा से आकाश हुआ" का तात्पर्य है किं वह अपने सूक्ष्म रूप से स्वयं स्थूल हुआ।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्राकाशस्य सूक्ष्मावस्था कारणं स्थूलावस्था तु कार्यम् । 
 </details>
 </details>
 
@@ -1227,18 +1344,14 @@ Of these the subtle condition of the element of akasa constitutes the cause; and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > in its gross state it thus springs from itself, i.e. ether in the subtle state. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-"आत्मन आकाशस्सम्भूतः" (तै.आन.१.२)  
-इति स्वस्मादेव सूक्ष्मरूपात्स्वयं स्थूलरूपस्सम्भूत इत्यर्थः। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The meaning of the passage-"From the Self the ākāśa came into existence."-—[Taitt. Up. II. 1. 1.]-is, that from its subtle form, it became changed into its own gross form.
 </details>
@@ -1246,6 +1359,13 @@ The meaning of the passage-"From the Self the ākāśa came into existence."-—
 <details><summary>ललित-कृष्णः</summary>
 
 सारे भूत समुदाय आकाश से उत्पन्न हुए "इस वाक्य से ज्ञात होता है कि आकाश से ही सब का उदय और उसी में सब लय होते हैं इसलिए आकाश ही कारण ब्रह्म निश्चित होता है। इससे यह भी निश्चित होता है कि प्रसिद्ध आकाश ही ब्रह्म है" यदि यह आनंद स्वरूप आकाश न होता " आकाश ही नामरूप को धारण करने वाला है" इत्यादि निर्देशक वाक्य भी इसी तथ्य के उपपादक हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+"आत्मन आकाशस्सम्भूतः" (तै.आन.१.२)  
+इति स्वस्मादेव सूक्ष्मरूपात्स्वयं स्थूलरूपस्सम्भूत इत्यर्थः। 
 </details>
 </details>
 
@@ -1261,11 +1381,19 @@ The meaning of the passage-"From the Self the ākāśa came into existence."-—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > The text, 'All these beings spring from ether only' (Cḥ. Up. I, 9, 1), declares that  
 the whole world originates from ether only,  
 and from this it follows that ether is none other than the general cause of the world, i.e. Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the passage beginning with "All these beings are, indeed, born out of the akasa."—[Chhānd. Up. I. 9. 1.], it is declared that the whole world derives its existence from, and has its dissolution in, the ākāśa itself; hence it is determined that that same ākāśa is indeed the Brahman that forms the cause of the world.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1283,11 +1411,6 @@ and from this it follows that ether is none other than the general cause of the 
 
 परायणम् इति ह्यत्रोक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the passage beginning with "All these beings are, indeed, born out of the akasa."—[Chhānd. Up. I. 9. 1.], it is declared that the whole world derives its existence from, and has its dissolution in, the ākāśa itself; hence it is determined that that same ākāśa is indeed the Brahman that forms the cause of the world.
-</details>
 </details>
 
 ### निगमनम्
@@ -1302,6 +1425,8 @@ By means of the passage beginning with "All these beings are, indeed, born out o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 
@@ -1311,16 +1436,17 @@ also gives a satisfactory sense to texts such as the following:
 > 'If this ether were not bliss' (Taitt. Up. II, 7, 1); 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For whatever reason the Brahman is not other than the well known element of ākāśa, for that same reason the (following scriptural) statements-"If this ākāśa be not bliss, &c."—[Taitt. Up. II. 7. 1.], "The akasa is, indeed, the evolver of name. and form." [Chhānd. Up. VIII. 14.1.]-and other such (statements) are also (seen to be) very appropriate.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत एवं प्रसिद्धाकाशादनतिरिक्तं ब्रह्म,  
 अत एव च  
 यदेष आकाश आनन्दो न स्यात् (तै.आन.७.)  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For whatever reason the Brahman is not other than the well known element of ākāśa, for that same reason the (following scriptural) statements-"If this ākāśa be not bliss, &c."—[Taitt. Up. II. 7. 1.], "The akasa is, indeed, the evolver of name. and form." [Chhānd. Up. VIII. 14.1.]-and other such (statements) are also (seen to be) very appropriate.
 </details>
 </details>
 
@@ -1333,9 +1459,12 @@ For whatever reason the Brahman is not other than the well known element of āk�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Ether, indeed, is the evolver of names and forms' (Cḥ. Up. VIII, 14, 1, and so on).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1361,9 +1490,22 @@ For whatever reason the Brahman is not other than the well known element of āk�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus appears that Brahman is none other than the well-known elemental ether.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore the Brahman is not other than the well known element of ākāśa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि प्रसिद्ध आकाश ही ब्रह्म है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1376,16 +1518,6 @@ It thus appears that Brahman is none other than the well-known elemental ether.
 पूर्वपक्षमुपसंहरति अत इति ।
 
 राद्धान्तमारभते एवम् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore the Brahman is not other than the well known element of ākāśa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि प्रसिद्ध आकाश ही ब्रह्म है।
 </details>
 </details>
 
@@ -1400,9 +1532,12 @@ Therefore the Brahman is not other than the well known element of ākāśa.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view is set aside by the Sūtra. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1421,6 +1556,8 @@ This primā facie view is set aside by the Sūtra.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > The word 'ether' in the text under discussion denotes the highest Self  
@@ -1428,12 +1565,7 @@ with its previously established characteristics--
 which is something quite different from the non-sentient elemental ether. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशशब्दाभिधेयः प्रसिद्धाकाशादचेतनात् अर्थान्तरभूतो यथोक्तलक्षणः परमात्मैव। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so held, we reply (thus):-" That which is denoted by the word Akasa (is the Brahman), because His peculiar characteristics (are mentioned in the context in relation to what is denoted by that word)." [Ved. Sut. I. 1. 23.]. That which is denoted by the word Ākāśa is that Highest Self Himself who has the characteristics already mentioned, and who is a different entity from the non-intelligent and well known element of akāśa (or ether). Why? Because His peculiar characteristics (are mentioned in the context in relation to what is denoted by that word).
 </details>
@@ -1441,6 +1573,12 @@ If it be so held, we reply (thus):-" That which is denoted by the word Akasa (is
 <details><summary>ललित-कृष्णः</summary>
 
 सिद्धान्त - उक्त मत पर कथन यह है कि- प्रसिद्ध आकाश से पृथक् पूर्वोक्त लक्षणों वाला परमात्मा ही यहाँ आकाश शब्द वाच्य है। क्योंकि सूत्र में " तल्लिंगात्" अर्थात् 'उसके बोधक" ऐसा स्पष्ट उल्लेख है। संपूर्ण जगत की एकमात्र कारणता, सर्वश्रेष्ठता और परम श्रयता इत्यादि परमात्म बोधक शब्द शास्त्रों में पाये जाते हैं। चिदचिद् जगत की कारण आकाश नामक जड तत्त्व में सभव नहीं है। उसमें चे न वस्तु के संचालन की क्षमता तो कदापि नहीं हो सकती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकाशशब्दाभिधेयः प्रसिद्धाकाशादचेतनात् अर्थान्तरभूतो यथोक्तलक्षणः परमात्मैव। 
 </details>
 </details>
 
@@ -1455,9 +1593,17 @@ If it be so held, we reply (thus):-" That which is denoted by the word Akasa (is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the qualities which the passage attributes to ether, viz. its being the one cause of the entire world, its being greater than all, and the rest of all, clearly indicate the highest Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To be the only cause of all the worlds, to be greater than all others, to be the best refuge, &c., which are all the characteristics of the Highest Self, are found mentioned (in the context under reference).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1473,11 +1619,6 @@ For the qualities which the passage attributes to ether, viz. its being the one 
 
 लिङ्गं च किम् इत्य् अत्राह निखिल-जगद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To be the only cause of all the worlds, to be greater than all others, to be the best refuge, &c., which are all the characteristics of the Highest Self, are found mentioned (in the context under reference).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1489,10 +1630,23 @@ To be the only cause of all the worlds, to be greater than all others, to be the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The non-intelligent elemental ether cannot be called the cause of all,  
 since intelligent beings clearly cannot be its effects;  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is not possible for that non-intelligent thing, which is usually denoted by the well known word ākāśa, to be the cause of the world; because it is not possible for an intelligent thing to be the produced effect of that (non-intelligent thing).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगतकर्ता के लिए जो परायण विशेषण मिलता है उसका अर्थ होता है "परम आश्रय" जो कि अचेतन पुरुषार्थं रहित वस्तु में संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1534,16 +1688,6 @@ since intelligent beings clearly cannot be its effects;
 बन्ध-हेतुतयां तस्य विरोधिन इत्य् अर्थः ।  
 यद् वा मोक्ष-विरोधितया हेयस्य, शब्दादि-निषिद्ध-विषय-प्रावण्यजननात् धर्मादि-सकल-पुरुषार्थ-विरोधिनः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is not possible for that non-intelligent thing, which is usually denoted by the well known word ākāśa, to be the cause of the world; because it is not possible for an intelligent thing to be the produced effect of that (non-intelligent thing).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगतकर्ता के लिए जो परायण विशेषण मिलता है उसका अर्थ होता है "परम आश्रय" जो कि अचेतन पुरुषार्थं रहित वस्तु में संभव नहीं है।
-</details>
 </details>
 
 ### परायणता
@@ -1568,10 +1712,18 @@ Indeed, it is not possible for that non-intelligent thing, which is usually deno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 nor can it be called the 'rest' of intelligent beings,  
 for non-sentient things are evil and antagonistic to the true aim of man;  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to be the best refuge is to be that highest object which is worthy of being attained by intelligent beings; and to be this, it is not possible for that non-intelligent thing which deserves to be discarded and which is opposed to all the desirable aims of life.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1585,11 +1737,6 @@ for non-sentient things are evil and antagonistic to the true aim of man;
 
 यद् वा कारणावस्थायाम् अत्यन्त-ज्ञान-सङ्कोच-हेतुतया चतुर्णाम् अपि पुरुषार्थानां विरोधिन इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to be the best refuge is to be that highest object which is worthy of being attained by intelligent beings; and to be this, it is not possible for that non-intelligent thing which deserves to be discarded and which is opposed to all the desirable aims of life.
-</details>
 </details>
 
 ### ज्यायस्त्वम्
@@ -1602,6 +1749,14 @@ And to be the best refuge is to be that highest object which is worthy of being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सर्वश्रेष्ठता" का अर्थ भी "निरपेक्ष अतिशय कल्याण गुणों की उत्कर्षता" है, यह भी अचेतन में संभव नहीं है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वस्माज्ज्यायस्त्वं च निरुपाधिकं सर्वैः कल्याणगुणैस्सर्वेभ्यो निरतिशयोत्कर्षः। 
@@ -1610,11 +1765,6 @@ And to be the best refuge is to be that highest object which is worthy of being 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ज्यायस्त्वानुपपत्तिम् आह सर्वस्माद् इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सर्वश्रेष्ठता" का अर्थ भी "निरपेक्ष अतिशय कल्याण गुणों की उत्कर्षता" है, यह भी अचेतन में संभव नहीं है।
 </details>
 </details>
 
@@ -1625,6 +1775,8 @@ And to be the best refuge is to be that highest object which is worthy of being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 nor can it be called 'greater' than all,  
@@ -1632,14 +1784,15 @@ for it is impossible that a non-sentient element should possess all excellent qu
 and thus be absolutely superior to everything else.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to be greater than all is to be unconditioned; it is to be so great by means of all the auspicious qualities as to remain unsurpassed by all. To be this also, it is not possible for the non-intelligent thing.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदप्यचितो नोपपद्यते॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to be greater than all is to be unconditioned; it is to be so great by means of all the auspicious qualities as to remain unsurpassed by all. To be this also, it is not possible for the non-intelligent thing.
 </details>
 </details>
 
@@ -1658,12 +1811,20 @@ And to be greater than all is to be unconditioned; it is to be so great by means
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is the Pūrvapakshin right when maintaining that, 
 
 > as the word 'ether' satisfies the demand for a special cause of the world,  
 all other texts are to be interpreted in accordance herewith. 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि विशेषरूप से जगतकर्त्ता के स्वरूप के निर्धारण के अभिप्राय से ' आकाश" शब्दविशेष का उल्लेख किया गया है, सो ऐसा कहना भी गलत है। " ये सारे भूत आकाश से ही उत्पन्न होते हैं" इस श्रुति में प्रसिद्ध का सा निर्देश है (विशेष का नहीं) प्रसिद्ध का सा वर्णन अन्य प्रमाणों से सापेक्ष होता है ( अर्थात् प्रसिद्ध के लिए अन्य प्रमाणों की आवश्यकता होती है "यह वही है जिसकी इस रूप से प्रसिद्धि है") अन्य प्रमाण जैसे - "हे सौम्य ! सृष्टि के पूर्व एकमात्र ' सत्" ही था। " ये प्रमाण प्रसिद्ध ब्रह्म के ही प्रतिपादक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1677,11 +1838,6 @@ all other texts are to be interpreted in accordance herewith.
 
 परिहरति तदयुक्तम् इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि विशेषरूप से जगतकर्त्ता के स्वरूप के निर्धारण के अभिप्राय से ' आकाश" शब्दविशेष का उल्लेख किया गया है, सो ऐसा कहना भी गलत है। " ये सारे भूत आकाश से ही उत्पन्न होते हैं" इस श्रुति में प्रसिद्ध का सा निर्देश है (विशेष का नहीं) प्रसिद्ध का सा वर्णन अन्य प्रमाणों से सापेक्ष होता है ( अर्थात् प्रसिद्ध के लिए अन्य प्रमाणों की आवश्यकता होती है "यह वही है जिसकी इस रूप से प्रसिद्धि है") अन्य प्रमाण जैसे - "हे सौम्य ! सृष्टि के पूर्व एकमात्र ' सत्" ही था। " ये प्रमाण प्रसिद्ध ब्रह्म के ही प्रतिपादक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1694,6 +1850,8 @@ all other texts are to be interpreted in accordance herewith.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The words, 
@@ -1701,6 +1859,17 @@ The words,
 > 'All these beings indeed spring from the ether only,' 
 
 merely give expression to something generally known, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated to the effect that a specially characteristic thing is mentioned by means of the word Akāśa, in response to the query to know what that particular object is which forms the cause of the world, and that, in consequence, every thing else (in the context) has to be explained so as to exactly agree with that (ākāsa) itself, that is improper; because, in the passage.-" All these beings are, indeed, born out of the Akasa."—[Chhānd. Up. I. 9. 1.], that (Akasa) is pointed out as if it were (a thing) already well known. Indeed, to mention a thing as if it were well known implies that there is some other means of knowing it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस ब्रह्म का प्रतिपादक आकाश शब्द प्रसिद्ध की तरह ही कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1714,16 +1883,6 @@ merely give expression to something generally known,
 पुरो वादि-वाक्य-विरुद्धार्थ-प्रतिपादना-योगं  
 वक्तुम् अनुवाद-लिङ्गवत्त्वम् आह - **सर्वाणीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated to the effect that a specially characteristic thing is mentioned by means of the word Akāśa, in response to the query to know what that particular object is which forms the cause of the world, and that, in consequence, every thing else (in the context) has to be explained so as to exactly agree with that (ākāsa) itself, that is improper; because, in the passage.-" All these beings are, indeed, born out of the Akasa."—[Chhānd. Up. I. 9. 1.], that (Akasa) is pointed out as if it were (a thing) already well known. Indeed, to mention a thing as if it were well known implies that there is some other means of knowing it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस ब्रह्म का प्रतिपादक आकाश शब्द प्रसिद्ध की तरह ही कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1734,9 +1893,17 @@ What has been stated to the effect that a specially characteristic thing is ment
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and statements of this nature presuppose other means of knowledge to prove them. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the other means of knowledge (here) are, indeed, the following passage and other similar ones:-"Existence alone, my dear child, this was in the beginning." [Chhānd. Up. VI. 2. 1.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1756,11 +1923,6 @@ and statements of this nature presuppose other means of knowledge to prove them.
 
 आकाशयति - अन्यं प्रकाशयति स्वात्मने इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the other means of knowledge (here) are, indeed, the following passage and other similar ones:-"Existence alone, my dear child, this was in the beginning." [Chhānd. Up. VI. 2. 1.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1774,12 +1936,15 @@ And the other means of knowledge (here) are, indeed, the following passage and o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now these other means required are, in our case,  
 supplied by such texts as  
 
 > 'Being only was this in the beginning,' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1797,6 +1962,8 @@ supplied by such texts as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and these, as we have shown, establish the existence of Brahman.  
@@ -1804,12 +1971,7 @@ To Brahman thus established, the text mentioning the ether
 merely refers as to something well known. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-तानि च यथोदितप्रकारेणैव ब्रह्म प्रतिपादयन्तीति तत्प्रतिपादितं ब्रह्माकाशशब्देन प्रसिद्धवन्निर्दिश्यते। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And they declare the Brahman to be altogether the same as has been already mentioned. Accordingly, the Brahman established by those (passages) is pointed out by the word Akasa as if it were a well known thing.
 </details>
@@ -1817,6 +1979,12 @@ And they declare the Brahman to be altogether the same as has been already menti
 <details><summary>ललित-कृष्णः</summary>
 
 प्रकाशक अर्थवाची आकाश शब्द परब्रह्म में ही घटता है। आकाशते = प्रकाशते आकाशयति = प्रकाशयति अर्थात् जो आ समंतात् चारो ओर से काशते - प्रकाशते होता है अथवा जो दूसरे को प्रकाशित करता है [ इन दो व्युत्पत्तियों से प्रकाशवाची आकाश शब्द परब्रह्म का बोधक ही सिद्ध होता है ]
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तानि च यथोदितप्रकारेणैव ब्रह्म प्रतिपादयन्तीति तत्प्रतिपादितं ब्रह्माकाशशब्देन प्रसिद्धवन्निर्दिश्यते। 
 </details>
 </details>
 
@@ -1830,11 +1998,19 @@ And they declare the Brahman to be altogether the same as has been already menti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman may suitably be called 'ether' (ākāśa),  
 because being of the nature of light it shines (ākāśate) itself,  
 and makes other things shine forth (ākāśayati). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it is also possible for the Highest Brahman to be denoted by the word Akāśa,400 in as much as He possesses the power of illuminating things, that is, in as much as He is luminous to Himself and also causes other things to shine.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1854,11 +2030,6 @@ and makes other things shine forth (ākāśayati).
 उभयथाऽपि परमात्म-परत्वस्य वक्ष्यमाणत्वात्; आकाशादि-शब्दानां तत्तच्छरीरक-परमात्म-वाचित्वस्यानन्तर-पादे ऽनुवदिष्यमाणत्वाच् च ।  
 आकाश-शब्दस्याव्याकृत-शरीरक-परमात्म-परत्वं तु यादव-प्रकाशोक्तं विलम्ब-द्वयवत्त्वाद् उपेक्षितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it is also possible for the Highest Brahman to be denoted by the word Akāśa,400 in as much as He possesses the power of illuminating things, that is, in as much as He is luminous to Himself and also causes other things to shine.
-</details>
 </details>
 
 ## वाक्यान्तर-लक्षणापत्तिः
@@ -1871,10 +2042,18 @@ And it is also possible for the Highest Brahman to be denoted by the word Akāś
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the word 'ether' is indeed capable of conveying the idea of a special being (as cause),  
 but as it denotes a special non-intelligent thing which cannot be admitted as the cause of the intelligent part of the world  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, this word Akasa, even when it is capable of importing a particular (well known) entity, denotes that particular non-intelligent thing which it is not possible to think of as forming the cause of the intelligent thing. Such excerpts from scriptural passages as the following among others, namely,-" It thought "—[Chhānd. Up. VI. 2. 3.]"He desired-May I become manifold"—[Taitt. Up. II. 6. 1.], enable us to know that peculiar Being who is characterised by the attribute of omniscience and the attribute of willing the truth, &c.; and now to cause, by means of that (akasa), the import of those scriptural passages, which are capable of proving that (Being), to be other than what that (import) really is, this is not (certainly) within the province of correct reasoning.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1893,11 +2072,6 @@ but as it denotes a special non-intelligent thing which cannot be admitted as th
 परामर्श-दशायामयोग्यतया निश्चितो ऽर्थो न प्रतिपादयितुं शक्यत इत्य् अभिप्रेत्य  
 असंभावित-कारण-भावमित्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, this word Akasa, even when it is capable of importing a particular (well known) entity, denotes that particular non-intelligent thing which it is not possible to think of as forming the cause of the intelligent thing. Such excerpts from scriptural passages as the following among others, namely,-" It thought "—[Chhānd. Up. VI. 2. 3.]"He desired-May I become manifold"—[Taitt. Up. II. 6. 1.], enable us to know that peculiar Being who is characterised by the attribute of omniscience and the attribute of willing the truth, &c.; and now to cause, by means of that (akasa), the import of those scriptural passages, which are capable of proving that (Being), to be other than what that (import) really is, this is not (certainly) within the province of correct reasoning.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1907,9 +2081,12 @@ Further, this word Akasa, even when it is capable of importing a particular (wel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'it thought, may I be many, may I grow forth,' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1930,11 +2107,14 @@ Further, this word Akasa, even when it is capable of importing a particular (wel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 
 
 > 'it desired, may I be many, may I grow forth.' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1958,6 +2138,8 @@ and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we must deny all authoritativeness to the attempt to tamper,  
@@ -1967,6 +2149,12 @@ which have the power of giving instruction as to an entirely new thing (viz. Bra
 distinguished by the possession of omniscience,  
 the power of realising its purposes and similar attributes,  
 which we ascertain from certain complementary texts-such as (the above).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थ विशेष ( भताकाश) के प्रतिपादक होते हुए भी इस (आकाश) में चेतनांश की कारणता असंभव है। अचेतन विशेष प्रति गदक आकाश में उसने सोचा में बहुत हो जाऊँ" उसने बहुत होने का संकल्प किया इत्यादि वाक्यों से ज्ञात, सर्वज्ञता, सर्वसंकल्पता आदि विशिष्ट अलौकिक प्रतिशदक अर्थों को झुठला कर अपने लिए प्रमाण रूप से इन वाक्यों को मनवा लेना संभव नहीं है। अनन्त विशेषण विशिष्ट अपूर्व अर्थ प्रतिपादनक्षम अनेक वाक्यों की जो एक सामान्य गति है ( अर्थात् जो विशेष विशेषणों से, एक चेतनविशिष्ट ब्रह्म का ही प्रतिपादन कर रहे हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1979,11 +2167,6 @@ which we ascertain from certain complementary texts-such as (the above).
 न प्रमाण-पदवीमधिरोहतीति ।
 
 अयोग्यार्थेनानुवाद-रूपेण वाक्येन योग्यापूर्वार्थ-वाक्यानाम् अन्यथा-करणमयुक्तमित्य् अर्थः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थ विशेष ( भताकाश) के प्रतिपादक होते हुए भी इस (आकाश) में चेतनांश की कारणता असंभव है। अचेतन विशेष प्रति गदक आकाश में उसने सोचा में बहुत हो जाऊँ" उसने बहुत होने का संकल्प किया इत्यादि वाक्यों से ज्ञात, सर्वज्ञता, सर्वसंकल्पता आदि विशिष्ट अलौकिक प्रतिशदक अर्थों को झुठला कर अपने लिए प्रमाण रूप से इन वाक्यों को मनवा लेना संभव नहीं है। अनन्त विशेषण विशिष्ट अपूर्व अर्थ प्रतिपादनक्षम अनेक वाक्यों की जो एक सामान्य गति है ( अर्थात् जो विशेष विशेषणों से, एक चेतनविशिष्ट ब्रह्म का ही प्रतिपादन कर रहे हैं।
 </details>
 </details>
 
@@ -1998,6 +2181,8 @@ which we ascertain from certain complementary texts-such as (the above).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We also point out that the agreement in purport of a number of texts capable of establishing the existence of a wonderful being possessing infinite wonderful attributes  
@@ -2005,6 +2190,17 @@ is not lightly to be disregarded
 in favour of one single text  
 which moreover (has not the power of intimating something not known before, but)  
 only makes a reference to what is already established by other texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, it is not also possible to make the common import of those numerous passages, which are capable of denoting that peculiar Being thus characterised by peculiar and endless attributes, become something other than what that (import) really is, through the influence of a single passage which is merely a restatement (of something that has been already taught).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसे आकाश शब्द के प्रतिपादन के लिए, केवल अनुवाद मात्र कह कर झुठलाया भी नहीं जा सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2032,16 +2228,6 @@ only makes a reference to what is already established by other texts.
 एवं योग्यार्थ-श्रुति-मूल-लिङ्गापेक्षया  
 आकाश-श्रुतिः श्रुत्य्-आभास इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, it is not also possible to make the common import of those numerous passages, which are capable of denoting that peculiar Being thus characterised by peculiar and endless attributes, become something other than what that (import) really is, through the influence of a single passage which is merely a restatement (of something that has been already taught).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसे आकाश शब्द के प्रतिपादन के लिए, केवल अनुवाद मात्र कह कर झुठलाया भी नहीं जा सकता।
-</details>
 </details>
 
 ## आत्म-शब्दः प्रायेण शारीरः
@@ -2058,6 +2244,8 @@ Similarly, it is not also possible to make the common import of those numerous p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As to the averment that 
@@ -2065,6 +2253,17 @@ As to the averment that
 > the word 'Self' is not exclusively limited to sentient beings,  
 
 we remark that  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated that the word Atman is not absolutely restricted to mean intelligent beings, because it is seen (to be used otherwise) in the instance-"The pot is mridatmaka (or made up of clay)."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि - आत्मा शब्द केवल चैतन्यता का ही बोधक नहीं है अपितु " मृदात्मको घट" इत्यादि अचेतन बोधक आत्म शब्द के प्रयोग भी होते हैं। इस पर कथन यह है कि - यद्यपि चेतन से अतिरिक्त भी कही आत्मा शब्द का प्रयोग होता है फिर भी प्रायः शरीर संबंधी प्रयोग ही अधिकतर होते हैं सृष्टि के पूर्व एक आत्मा ही था" आत्मा से आकाश हुआ" इत्यादि में शरीर संबंधी चेतन का प्रयोग ही प्रतीत होता हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2076,16 +2275,6 @@ we remark that
 
 आत्म-शब्दानैकान्त्यं यत्त्वित्यादिना ऽनूद्य परिहरति - **तत्रेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated that the word Atman is not absolutely restricted to mean intelligent beings, because it is seen (to be used otherwise) in the instance-"The pot is mridatmaka (or made up of clay)."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि - आत्मा शब्द केवल चैतन्यता का ही बोधक नहीं है अपितु " मृदात्मको घट" इत्यादि अचेतन बोधक आत्म शब्द के प्रयोग भी होते हैं। इस पर कथन यह है कि - यद्यपि चेतन से अतिरिक्त भी कही आत्मा शब्द का प्रयोग होता है फिर भी प्रायः शरीर संबंधी प्रयोग ही अधिकतर होते हैं सृष्टि के पूर्व एक आत्मा ही था" आत्मा से आकाश हुआ" इत्यादि में शरीर संबंधी चेतन का प्रयोग ही प्रतीत होता हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2095,19 +2284,22 @@ It has been stated that the word Atman is not absolutely restricted to mean inte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that word is indeed applied occasionally to non-sentient things, 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In reply to this it is said thus-No doubt, the word Atman is, in some cases, used even so as to denote things other than what is intelligent.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्यपि चेतनादन्यत्रापि क्वचिदात्मशब्दः प्रयुज्यते; 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In reply to this it is said thus-No doubt, the word Atman is, in some cases, used even so as to denote things other than what is intelligent.
 </details>
 </details>
 
@@ -2118,19 +2310,22 @@ In reply to this it is said thus-No doubt, the word Atman is, in some cases, use
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but prevailingly to that which is the correlative of a body, i.e. the soul or spirit; 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nevertheless, the word Atman is very largely used so as to denote that (intelligent entity) which forms the correlative of the body.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथापि शरीरप्रतिसम्बन्धिन्यात्मशब्दस्य प्रयोगप्राचुर्यात् 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nevertheless, the word Atman is very largely used so as to denote that (intelligent entity) which forms the correlative of the body.
 </details>
 </details>
 
@@ -2141,11 +2336,14 @@ Nevertheless, the word Atman is very largely used so as to denote that (intellig
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in texts such as 
 
 > 'the Self only was this in the beginning,' 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2163,19 +2361,22 @@ in texts such as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'from the Self there sprang the ether,' 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, that intelligent entity itself which is correlated to the body is made out to be mentioned in the following and other passages, namely,- "The Self (or Atman), indeed, this one only was in the beginning."—[Ait. Up. I. 1.]; "From the Self, the ākāśa (or the spatial ether) came into existence." [Taitt. Up. II. 1. 1.].
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मन आकाशस्सम्भूतः (तै.आन.१.२) इत्यादिषु
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, that intelligent entity itself which is correlated to the body is made out to be mentioned in the following and other passages, namely,- "The Self (or Atman), indeed, this one only was in the beginning."—[Ait. Up. I. 1.]; "From the Self, the ākāśa (or the spatial ether) came into existence." [Taitt. Up. II. 1. 1.].
 </details>
 </details>
 
@@ -2186,9 +2387,12 @@ Consequently, that intelligent entity itself which is correlated to the body is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we must therefore understand by the 'Self,' the universal spirit. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2207,14 +2411,17 @@ we must therefore understand by the 'Self,' the universal spirit.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-यथा गोशब्दस्यानेकार्थवाचित्वेऽपि प्रयोगप्राचुर्यात्सास्नादिमानेव स्वतः प्रतीयते; 
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि गोशब्द अनेकार्थवाची है, पर प्रायः गोशब्द के उच्चारण से सास्नादिलांगूल वाली गौ की ही प्रतीति होती है। विशेष अर्थ की प्रतीति तो, उस अर्थ संबंधी असाधारण निर्देश से अपेक्षित होती है, स्वतः ज्ञात अर्थं तो शरीर सबंधी चेतनाभिधायक ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा गोशब्दस्यानेकार्थवाचित्वेऽपि प्रयोगप्राचुर्यात्सास्नादिमानेव स्वतः प्रतीयते; 
 </details>
 </details>
 
@@ -2238,10 +2445,18 @@ we must therefore understand by the 'Self,' the universal spirit.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The denotative power of the term 'atman,'  
 which is thus proved by itself,  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For example, although the word go (i.e. ox) may express many things, that thing alone which has the dewlap and other such (characteristics) is naturally and of itself apprehended thereby, on account of its being largely used (to signify that thing): and to apprehend its other meanings, it is necessary to have a special mention made of each (of those meanings) in particular.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2255,11 +2470,6 @@ which is thus proved by itself,
 
 प्रकृत-ब्रह्म-वाचितच्छब्दसामानाधिकरण्याच् च न स्व-रूप-परत्वम् इति अर्थ-सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For example, although the word go (i.e. ox) may express many things, that thing alone which has the dewlap and other such (characteristics) is naturally and of itself apprehended thereby, on account of its being largely used (to signify that thing): and to apprehend its other meanings, it is necessary to have a special mention made of each (of those meanings) in particular.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2269,9 +2479,17 @@ For example, although the word go (i.e. ox) may express many things, that thing 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'it desired, may I send forth the worlds', 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, each of the following and other particular scriptural passages, namely, "He thought-May I create the worlds."—[Ait. Up. I. 1.], "He desired, May I become manifold and be born."-Taitt. Up. II. 6. 1.]-themselves confirm that it (viz. the word Atman) signifies nothing other than that intelligent entity, which is of itself arrived at (from the common use of that word) and forms (also), the correlative of the body.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2291,11 +2509,6 @@ For example, although the word go (i.e. ox) may express many things, that thing 
 
 योग्यार्थ-श्रुति-मूल-लिङ्गाद् अयोग्यार्थस्य पदस्य श्रुत्याभासत्वात् योग्यार्थः स्वीकार्य इति राद्धान्त-युक्तिः .... उक्ताधिकरण-न्यायमतिदिशति (23)
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, each of the following and other particular scriptural passages, namely, "He thought-May I create the worlds."—[Ait. Up. I. 1.], "He desired, May I become manifold and be born."-Taitt. Up. II. 6. 1.]-themselves confirm that it (viz. the word Atman) signifies nothing other than that intelligent entity, which is of itself arrived at (from the common use of that word) and forms (also), the correlative of the body.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2305,9 +2518,12 @@ Similarly, each of the following and other particular scriptural passages, namel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'it desired, may I be many, may I grow forth.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2323,9 +2539,12 @@ Similarly, each of the following and other particular scriptural passages, namel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 is moreover confirmed by the(se) complementary passages 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2343,12 +2562,15 @@ is moreover confirmed by the(se) complementary passages
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We thus arrive at the following conclusion:  
 
 Brahman, possessing all those manifold wonderful attributes  
 which are ascertained from the complementary passages, 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2368,6 +2590,8 @@ which are ascertained from the complementary passages,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which -- by the passage  
@@ -2378,14 +2602,15 @@ is established as the sole cause of the world,
 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus the Brahman-who forms the only cause of all the worlds, and who is characterised by many such wonderful attributes, as are peculiar to none other than Himself, and as are made out by means of excerpts from scriptural passages, is Himself established by means of the passage beginning with "Existence alone, my dear child, &c." —[Chhānd. Up. VI. 2. 1.].
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 निखिलजगदेककारणं सदेव सोम्य (छां.६.२.१) इत्यादिवाक्यसिद्धं ब्रह्मैव  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus the Brahman-who forms the only cause of all the worlds, and who is characterised by many such wonderful attributes, as are peculiar to none other than Himself, and as are made out by means of excerpts from scriptural passages, is Himself established by means of the passage beginning with "Existence alone, my dear child, &c." —[Chhānd. Up. VI. 2. 1.].
 </details>
 </details>
 
@@ -2401,6 +2626,8 @@ Thus the Brahman-who forms the only cause of all the worlds, and who is characte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 is, in the text under discussion,  
@@ -2408,12 +2635,7 @@ referred to as something already known,
 by means of the term 'ether.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अकाशशब्देन प्रसिद्धवत् सर्वाणि ह वा इमानि भूतानि (छां.१.९.१) इत्यादिवाक्येन निर्दिश्यत इति सिद्धम् ॥ २३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And it is thus a settled conclusion that (that Brahman) Himself is pointed out by means of the word Akasa, in the passage beginning with- "All these beings are indeed (born out of the Akāsa)"—[Chhānd. Up. I. 9. 1.], as if He were already well known.
 </details>
@@ -2424,6 +2646,12 @@ And it is thus a settled conclusion that (that Brahman) Himself is pointed out b
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अकाशशब्देन प्रसिद्धवत् सर्वाणि ह वा इमानि भूतानि (छां.१.९.१) इत्यादिवाक्येन निर्दिश्यत इति सिद्धम् ॥ २३॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरकमीमांसाभाष्ये आकाशाधिकरणम् ॥ ८ ॥**
@@ -2431,9 +2659,12 @@ And it is thus a settled conclusion that (that Brahman) Himself is pointed out b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of' ether.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

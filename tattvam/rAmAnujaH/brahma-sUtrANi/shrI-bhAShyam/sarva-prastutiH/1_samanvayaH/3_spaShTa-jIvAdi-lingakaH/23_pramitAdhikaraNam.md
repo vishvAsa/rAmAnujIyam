@@ -28,9 +28,19 @@ title = "२३ प्रमिताधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 23\. On account of the term, the one measured.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 23. Śabdādeva pramitaḥ (88)**
+
+He who is (spoken of as being) limited in size (to the size of a thumb is the Brahman) because the scripture itself declares (to that effect).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -53,13 +63,6 @@ title = "२३ प्रमिताधिकरणम्"
 अल्प-श्रुतेर् इति चेद् इत्य् अत्राल्प-परिमाणत्वं भगवत इत्य् उक्तम् ।  
 अथाल्प-परिमाणत्व-विशेषः परमात्म-व्यतिरिक्तस्य दृश्यत इति शङ्कया सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 23. Śabdādeva pramitaḥ (88)**
-
-He who is (spoken of as being) limited in size (to the size of a thumb is the Brahman) because the scripture itself declares (to that effect).
-</details>
 </details>
 
 ## विषयवाक्यप्रदर्शनम्
@@ -73,9 +76,22 @@ He who is (spoken of as being) limited in size (to the size of a thumb is the Br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Kaṭḥavallī 'The Person of the size of a thumb stands in the middle of the Self,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is declared in the Kaṭha-Upaniṣad thus: "That person who is of the size of the thumb and who is the lord of the past, as well as of the future,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कठवल्ली की श्रुति है कि — "अंगुष्ठ परिमाण वाला पुरुष
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,16 +105,6 @@ We read in the Kaṭḥavallī 'The Person of the size of a thumb stands in the 
 अङ्गुष्ठ-मात्रः पुरुषः ... ...  
 न च भूत-भव्यस्य सर्वस्येशितृत्वं कर्म-परवशस्य जीवस्योपपद्यते ॥ २३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is declared in the Kaṭha-Upaniṣad thus: "That person who is of the size of the thumb and who is the lord of the past, as well as of the future,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कठवल्ली की श्रुति है कि — "अंगुष्ठ परिमाण वाला पुरुष
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,17 +114,14 @@ It is declared in the Kaṭha-Upaniṣad thus: "That person who is of the size o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as lord of the past and the future, and henceforward fears no more';
 </details>
 
-<details><summary>मूलम्</summary>
-
-ईशानो भूतभव्यस्य न ततो विजुगुप्सते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 sits at the centre within one's own self, and hence does not feel disgusted;
 </details>
@@ -126,6 +129,12 @@ sits at the centre within one's own self, and hence does not feel disgusted;
 <details><summary>ललित-कृष्णः</summary>
 
 आत्मा में अवस्थित है, वही भूत और भविष्य का शासक है, उन्हें जान लेने पर वह किसी की निन्दा नहीं करता —
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईशानो भूतभव्यस्य न ततो विजुगुप्सते।
 </details>
 </details>
 
@@ -138,18 +147,14 @@ sits at the centre within one's own self, and hence does not feel disgusted;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'That Person of the size of a thumb is like a light without smoke,' &c. (Ka. Up. II, 4, 1; 13).
 </details>
 
-<details><summary>मूलम्</summary>
-
-एतद्वैतत् (कठ.२.४.१२) अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः।  
-ईशानो भूतभव्यस्य स एवाद्य स उ श्वः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 this (person) indeed is that (supreme object of attainment)" (Kaṭh. Up. IV. 12); "The person who, of the size of the thumb, is (i.e., shining) like smokeless fire—he is the lord of the past as well as of the future; he is really to-day and will, as surely, be tomorrow: this (person) is that (supreme object of attainment)" (Kaṭh. Up. IV. 13);
 </details>
@@ -157,6 +162,13 @@ this (person) indeed is that (supreme object of attainment)" (Kaṭh. Up. IV. 12
 <details><summary>ललित-कृष्णः</summary>
 
 यही है वह — (जिसके लिए तुमने पूछा था) अंगुष्ठ मात्र परिमाण वाला पुरुष धूमरहित ज्योति के समान है, वही भूतभविष्य का शासक है, वही आज है और कल भी रहेगा, यही है वह;
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतद्वैतत् (कठ.२.४.१२) अङ्गुष्ठमात्रः पुरुषो ज्योतिरिवाधूमकः।  
+ईशानो भूतभव्यस्य स एवाद्य स उ श्वः।
 </details>
 </details>
 
@@ -169,17 +181,14 @@ this (person) indeed is that (supreme object of attainment)" (Kaṭh. Up. IV. 12
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And 'The Person not larger than a thumb, the inner Self, is always settled in the heart of men' (Ka. Up. II, 6, 17).
 </details>
 
-<details><summary>मूलम्</summary>
-
-एतद्वैतत् (कठ.२.४.१३) अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये सन्निविष्टः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "The person who is of the size of the thumb is the internal self of all beings and is always well settled in (their) hearts;
 </details>
@@ -187,6 +196,12 @@ And 'The Person not larger than a thumb, the inner Self, is always settled in th
 <details><summary>ललित-कृष्णः</summary>
 
 सबका अंतर्यामी अंगुष्ठमात्र परिमाण वाला पुरुष, सदैव प्राणियों के हृदय में स्थित है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतद्वैतत् (कठ.२.४.१३) अङ्गुष्ठमात्रः पुरुषोऽन्तरात्मा सदा जनानां हृदये सन्निविष्टः।
 </details>
 </details>
 
@@ -199,6 +214,19 @@ And 'The Person not larger than a thumb, the inner Self, is always settled in th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+him one has with steadiness to draw out of one's own body, like the inner stalk of the muñja grass drawn out of its capsule. Let one know him as the brilliant and the immortal one." (Kaṭh. Up. VI. 17).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसे मूंज से सींक की भाँति (जैसे कि सींक मूंज से भिन्न है) अपने शरीर से धीरतापूर्वक पृथक् करके देखे, उसी को अमृत स्वरूप समझे।"
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -219,16 +247,6 @@ And 'The Person not larger than a thumb, the inner Self, is always settled in th
 
 इत्य् अनन्तर-वाक्ये स्थानोपासनावगमात् तद्-अनवगमस्य हेतुत्व-कथनायोगाद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-him one has with steadiness to draw out of one's own body, like the inner stalk of the muñja grass drawn out of its capsule. Let one know him as the brilliant and the immortal one." (Kaṭh. Up. VI. 17).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसे मूंज से सींक की भाँति (जैसे कि सींक मूंज से भिन्न है) अपने शरीर से धीरतापूर्वक पृथक् करके देखे, उसी को अमृत स्वरूप समझे।"
-</details>
 </details>
 
 ## संशयाकारः
@@ -240,9 +258,22 @@ him one has with steadiness to draw out of one's own body, like the inner stalk 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt here arises whether the being measured by the extent of a span be the individual soul or the highest Self.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether this person who is of the size of the thumb is the individual self, or whether he is the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब संशय होता है कि यह अंगुष्ठ परिमाण वाला प्रमित, जीवात्मा है या परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -263,16 +294,6 @@ A doubt here arises whether the being measured by the extent of a span be the in
 यदोभयत्र प्रमितत्वम् असमञ्जसं तदा प्रत्यग्-आत्मन्य् अपि स्वारस्यासिद्धेस्  
 तद्-अर्थम् ईशानत्व-लिङ्ग-स्वारस्यानुपरोधकत्वाद् ईशानत्वं सर्वापेक्षम् इति  
 अङ्गुष्ठ-प्रमितः परमात्मेति राद्धान्ते फल-फलि-भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether this person who is of the size of the thumb is the individual self, or whether he is the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब संशय होता है कि यह अंगुष्ठ परिमाण वाला प्रमित, जीवात्मा है या परमात्मा?
 </details>
 </details>
 
@@ -298,17 +319,14 @@ Here the doubt is raised whether this person who is of the size of the thumb is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former view;
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रत्यगात्मेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What indeed is it then proper to hold? That it is the individual self.
 </details>
@@ -316,6 +334,12 @@ What indeed is it then proper to hold? That it is the individual self.
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि जीवात्मा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यगात्मेति।
 </details>
 </details>
 
@@ -329,17 +353,14 @@ What indeed is it then proper to hold? That it is the individual self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for, he says, another scriptural text also declares the individual soul to have that measure, 'the ruler of the vital airs moves through his own works,
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुत**😕** जीवस्यान्यत्राङ्गुष्ठमात्रत्वश्रुतेः प्राणाधिपस्सञ्चरति स्वकर्मभिः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Because elsewhere in the scriptures the individual self is declared to possess the size of the thumb, as in the passage—"The lord of life (i.e., the individual self) wanders about through his karmas;
 </details>
@@ -347,6 +368,12 @@ Why? Because elsewhere in the scriptures the individual self is declared to poss
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि — अन्य श्रुतियों में जीव को अंगुष्ठ परिमाण वाला कहा गया है जैसे कि "प्राणों का अधिपति अपने कर्मों से प्रेरित होकर अनेक योनियों में विचरता हुआ,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुत**😕** जीवस्यान्यत्राङ्गुष्ठमात्रत्वश्रुतेः प्राणाधिपस्सञ्चरति स्वकर्मभिः।
 </details>
 </details>
 
@@ -361,9 +388,22 @@ Why? Because elsewhere in the scriptures the individual self is declared to poss
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 of the size of a thumb, brilliant like the sun, endowed with purposes and egoity' (Śvet. Up. V, 7; 8). Moreover, the highest Self is not anywhere else, not even for the purpose of meditation, represented as having the size of a thumb.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+he is of the size of the thumb, and has a form brilliant in appearance like that of the sun; he is associated with will and egoity." (Śvet. Up. V. 8). Moreover, it is not declared elsewhere in the scriptures that the Supreme Self possesses merely the size of the thumb even for the purpose of being worshipped (as such).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि अंगुष्ठ मात्र परिमाण वाला है, वह सूर्य के समान प्रकाशस्वरूप, संकल्प और अहंकार से युक्त है।" किसी भी श्रुति में उपासना के लिए, परमात्मा के अंगुष्ठ परिमाण का वर्णन भी नहीं मिलता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -398,16 +438,6 @@ of the size of a thumb, brilliant like the sun, endowed with purposes and egoity
 प्राणाधिपस्य कर्म-वश्यस्याङ्गुष्ठ-मात्रत्वम् अमुख्यम् अपि हि श्रुतम्, न तु परमात्मनः,  
 अतो जीवस्य बुद्धि-स्थत्वात् तस्य प्रतिपाद्यत्व-शङ्केत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-he is of the size of the thumb, and has a form brilliant in appearance like that of the sun; he is associated with will and egoity." (Śvet. Up. V. 8). Moreover, it is not declared elsewhere in the scriptures that the Supreme Self possesses merely the size of the thumb even for the purpose of being worshipped (as such).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि अंगुष्ठ मात्र परिमाण वाला है, वह सूर्य के समान प्रकाशस्वरूप, संकल्प और अहंकार से युक्त है।" किसी भी श्रुति में उपासना के लिए, परमात्मा के अंगुष्ठ परिमाण का वर्णन भी नहीं मिलता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -417,9 +447,24 @@ he is of the size of the thumb, and has a form brilliant in appearance like that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus being determined that the being of the length of a thumb is the individual Self, we understand the term 'Lord,' which is applied to it, as meaning that it is the Lord of the body, the sense-organs, the objects and the instruments of fruition.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being thus definitely settled that it (what is of the size of the thumb) is the individual self, the attribute of lordship will result to that (self), in so far at least as the body, the organs of sense, the objects of enjoyment and the means of enjoyment are concerned. (Note 558)
+
+> **Note 558:** Doubt arises over the identity of the thumb-sized person, because, (i) being small, he cannot be the Brahman, and (ii) being the lord of today and tomorrow (i.e., of all existing things and things to be), he cannot be the jīva. 'Self' in 'one's own self' in Kaṭh. Up. IV. 12 may be taken to be the body. VI. 17 lays down meditation on this person and the place with which he is associated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार प्रमित की जीवता निश्चित हो जाने पर शरीर, इन्द्रिय, भोग्य और भोगोपकरण इत्यादि में जीव की शासकता भी निश्चित हो सकती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -437,18 +482,6 @@ It thus being determined that the being of the length of a thumb is the individu
 
 **ईशानत्वं कथम्** इत्य् अत्राह - **एवं निश्चित** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being thus definitely settled that it (what is of the size of the thumb) is the individual self, the attribute of lordship will result to that (self), in so far at least as the body, the organs of sense, the objects of enjoyment and the means of enjoyment are concerned. (Note 558)
-
-> **Note 558:** Doubt arises over the identity of the thumb-sized person, because, (i) being small, he cannot be the Brahman, and (ii) being the lord of today and tomorrow (i.e., of all existing things and things to be), he cannot be the jīva. 'Self' in 'one's own self' in Kaṭh. Up. IV. 12 may be taken to be the body. VI. 17 lays down meditation on this person and the place with which he is associated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार प्रमित की जीवता निश्चित हो जाने पर शरीर, इन्द्रिय, भोग्य और भोगोपकरण इत्यादि में जीव की शासकता भी निश्चित हो सकती है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -461,9 +494,22 @@ It being thus definitely settled that it (what is of the size of the thumb) is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this view the Sūtra disposes, maintaining that the being a thumb long can be none but the highest Self,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, we state in reply: "Because the scripture itself declares (to that effect)" (Ved. Sūt. I. 3. 23). He who is of the size of the thumb is the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सिद्धान्त रूप से "शब्दादेव प्रमितः" सूत्र प्रस्तुत किया गया, जिसका तात्पर्य है कि अंगुष्ठ प्रमित परमात्मा है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -476,16 +522,6 @@ Of this view the Sūtra disposes, maintaining that the being a thumb long can be
 राद्धान्ते - **शब्दाद् एव**, न लिङ्गात् ।  
 पर्याय-शब्दाद् एवेत्य् अर्थः ॥ २३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, we state in reply: "Because the scripture itself declares (to that effect)" (Ved. Sūt. I. 3. 23). He who is of the size of the thumb is the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सिद्धान्त रूप से "शब्दादेव प्रमितः" सूत्र प्रस्तुत किया गया, जिसका तात्पर्य है कि अंगुष्ठ प्रमित परमात्मा है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -496,9 +532,22 @@ If it be so held, we state in reply: "Because the scripture itself declares (to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 just on account of that term.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because the scripture itself declares: He is the Lord of the past as well as of the future"—(Kaṭh. Up. IV. 12 & 13).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ईशानो भूतभव्यस्य" शब्द से ही उसकी परमात्मकता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -515,16 +564,6 @@ just on account of that term.
 किम् ईश्वरः, किं जीवः ? इति विचारे नेश्वर-सम्बन्धि-लिङ्गान् निर्णयः, किं त्वीशत्व-वाचि-शब्दाद् एवेत्य् एव-काराभिप्रायः ।  
 यद् वा पूर्व-पक्ष्य्-अभिप्रेताया ईशान-शब्दान्यथा-सिद्धेः प्रतिक्षेप एव-काराभिप्रेतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because the scripture itself declares: He is the Lord of the past as well as of the future"—(Kaṭh. Up. IV. 12 & 13).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ईशानो भूतभव्यस्य" शब्द से ही उसकी परमात्मकता सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,22 +573,14 @@ Why? "Because the scripture itself declares: He is the Lord of the past as well 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For lordship over all things past and future cannot possibly belong to the individual Self, which is under the power of karman.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च भूतभव्यस्य सर्वस्येशितृत्वं कर्मपरवशस्य जीवस्योपपद्यते॥२३॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-तं दर्शयति - **न च भूत-भव्यस्ये**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Further, it is not appropriate for the individual self, who is subject to the influence of karma, to be the Lord of all, of the past as well as of the future. (Note 559)
 
@@ -562,6 +593,17 @@ Further, it is not appropriate for the individual self, who is subject to the in
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च भूतभव्यस्य सर्वस्येशितृत्वं कर्मपरवशस्य जीवस्योपपद्यते॥२३॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+तं दर्शयति - **न च भूत-भव्यस्ये**ति ।
+</details>
+</details>
+
 ## उत्तरसूत्रार्थशङ्का
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -571,9 +613,22 @@ Further, it is not appropriate for the individual self, who is subject to the in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how can the highest Self be said to have the measure of a thumb?--On this point the next Sūtra satisfies us.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be asked how then it is that the Supreme Self is of the size of the thumb, he (i.e., the Sūtrakāra) says in answer as follows:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा की अंगुष्ठ मात्रता कैसे संभव है? इस पर कहते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -590,16 +645,6 @@ But how can the highest Self be said to have the measure of a thumb?--On this po
 
 उत्तर-सूत्रस्य शङ्काम् आह - **कथं तर्ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be asked how then it is that the Supreme Self is of the size of the thumb, he (i.e., the Sūtrakāra) says in answer as follows:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा की अंगुष्ठ मात्रता कैसे संभव है? इस पर कहते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -609,9 +654,19 @@ If it be asked how then it is that the Supreme Self is of the size of the thumb,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 24\. But with reference to the heart, men being qualified.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 24. Hṛidyapekṣayā tu manuṣyādhikāratvāt (89)**
+
+This (limitation in magnitude to the size of the thumb) is, however, in relation to the heart (of man), as man (alone) is qualified (to worship and meditate on Him).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -634,13 +689,6 @@ If it be asked how then it is that the Supreme Self is of the size of the thumb,
 यद्-अपेक्षया परस्याङ्गुष्ठ-प्रमितत्व-व्यवहारस् तस्य हृदयस्य तत्-परिमाणत्वम् आह - **हृदयस्ये**ति ।  
 अङ्गुष्ठ-मात्रत्वस्यास्वारस्यम् उभयत्र तुल्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 24. Hṛidyapekṣayā tu manuṣyādhikāratvāt (89)**
-
-This (limitation in magnitude to the size of the thumb) is, however, in relation to the heart (of man), as man (alone) is qualified (to worship and meditate on Him).
-</details>
 </details>
 
 ## परमात्मनः अङ्गुष्टप्रमिततानिदानम्
@@ -653,9 +701,22 @@ This (limitation in magnitude to the size of the thumb) is, however, in relation
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In so far as the highest Self abides, for the purpose of devout meditation, in the heart of the devotee – which heart is of the measure of a thumb – it may itself be viewed as having the measure of a thumb. The individual soul also can be said to have the measure of a thumb only in so far as dwelling within the heart;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Inasmuch as the Supreme Self exists in the heart of the worshipper for the purpose of being worshipped (therein), and inasmuch as also the heart of the worshipper is limited in magnitude to the size of the thumb, this limitation in magnitude (of the Supreme Self here) to the size of the thumb, in relation to that (heart), is appropriate. The character (supposed to be) possessed by the individual self, of being limited in magnitude to the size of the thumb, is, because he exists in the heart, dependent also on that same (heart),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मनुष्य का हृदय अंगुष्ठ परिमाण का है, उसमें परमात्मा की उपासना की जाय, इसलिए आयतन के अनुरूप, परमात्मा के अंगुष्ठ परिमाण का वर्णन किया गया है। जीवात्मा के लिए भी जो अंगुष्ठ परिमाण का वर्णन मिलता है, वह भी हृदय के परिमाणानुसार ही है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -677,16 +738,6 @@ In so far as the highest Self abides, for the purpose of devout meditation, in t
 अङ्गुष्ठ-प्रमितस्य जीवत्व-पक्षे अङ्गुष्ठ-प्रमितेशान-शब्दयोर् उभयोर् अप्य् अस्वारस्यम्,  
 परमात्मत्व-पक्षे ऽङ्गुष्ठ-प्रमित-शब्दस्यैकस्यैवास्वारस्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Inasmuch as the Supreme Self exists in the heart of the worshipper for the purpose of being worshipped (therein), and inasmuch as also the heart of the worshipper is limited in magnitude to the size of the thumb, this limitation in magnitude (of the Supreme Self here) to the size of the thumb, in relation to that (heart), is appropriate. The character (supposed to be) possessed by the individual self, of being limited in magnitude to the size of the thumb, is, because he exists in the heart, dependent also on that same (heart),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मनुष्य का हृदय अंगुष्ठ परिमाण का है, उसमें परमात्मा की उपासना की जाय, इसलिए आयतन के अनुरूप, परमात्मा के अंगुष्ठ परिमाण का वर्णन किया गया है। जीवात्मा के लिए भी जो अंगुष्ठ परिमाण का वर्णन मिलता है, वह भी हृदय के परिमाणानुसार ही है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -696,17 +747,14 @@ Inasmuch as the Supreme Self exists in the heart of the worshipper for the purpo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for scripture directly states that its real size is that of the point of a goad, i.e. minute.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्याराग्रमात्रत्व-श्रुतेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 inasmuch as that (self) is declared in the scriptures (i.e., in Śvet. Up. V. 8) to be only of the size of the point of a goad.
 </details>
@@ -714,6 +762,12 @@ inasmuch as that (self) is declared in the scriptures (i.e., in Śvet. Up. V. 8)
 <details><summary>ललित-कृष्णः</summary>
 
 अन्यथा श्रुतियों में तो जीव को आरा के अग्रभाग के समान अतिसूक्ष्म बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्याराग्रमात्रत्व-श्रुतेः।
 </details>
 </details>
 
@@ -726,9 +780,22 @@ inasmuch as that (self) is declared in the scriptures (i.e., in Śvet. Up. V. 8)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as men only are capable of devout meditation, and hence alone have a claim on scripture, the fact that the hearts of other living creatures also, such as donkeys, horses, snakes, &c., have the same size, cannot give rise to any objection.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Men are alone considered worthy to be worshippers; accordingly, all men are qualified to adopt and follow the śāstras; and hence owing to the reason that the (interior of the) heart of every man is of the size of his own thumb, there is nothing wrong in the position maintained here, although asses, horses, serpents, etc., do not possess (a heart which is of) the size of the thumb.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासना मनुष्यों से ही संभव हो सकती है, शास्त्र का अधिकार भी मनुष्य का ही बतलाया गया है। मनुष्य का हृदय अपने अपने अंगुष्ठ परिमाण का होता है। गर्दभ घोड़ा सर्प इत्यादि का तो अंगुष्ठ परिमाण का प्रश्न ही नहीं उठता; जीव के अंगुष्ठ परिमाण पर किसी प्रकार की शंका का अवकाश भी नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -749,16 +816,6 @@ And as men only are capable of devout meditation, and hence alone have a claim o
 जीवत्वेश्वरत्वयोर् उभयोर् अपि कल्पितत्वाभ्युपगमात् सर्प-भूतलयोर् इव काल्पनिकयोर् अर्थयोर् ऐक्योपदेशानुपपत्तेः,  
 जीवत्वेशानत्वाद्य्-अनादरेण वस्तु-मात्रैक्य-परत्वे ईशानादि-शब्दानां लाक्षणिकत्व-प्रसङ्गात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Men are alone considered worthy to be worshippers; accordingly, all men are qualified to adopt and follow the śāstras; and hence owing to the reason that the (interior of the) heart of every man is of the size of his own thumb, there is nothing wrong in the position maintained here, although asses, horses, serpents, etc., do not possess (a heart which is of) the size of the thumb.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासना मनुष्यों से ही संभव हो सकती है, शास्त्र का अधिकार भी मनुष्य का ही बतलाया गया है। मनुष्य का हृदय अपने अपने अंगुष्ठ परिमाण का होता है। गर्दभ घोड़ा सर्प इत्यादि का तो अंगुष्ठ परिमाण का प्रश्न ही नहीं उठता; जीव के अंगुष्ठ परिमाण पर किसी प्रकार की शंका का अवकाश भी नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -768,9 +825,24 @@ Men are alone considered worthy to be worshippers; accordingly, all men are qual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The discussion of this matter will be completed later on [^sbe48124.htmfn_30].
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What, however, remains undisposed of here will be concluded later on. (Note 560)
+
+> **Note 560:** Sūtras 24–40 constitute only one adhikaraṇa according to Rāmānuja: included within it are three subsidiary adhikaraṇas, consisting of Sūtras 25–29, 30–32 and 33–39, and dealing with some questions that arise by the way. Rāmānuja here says that he will take up the main thread again and complete the adhikaraṇa in Sūtras 40–41. Śaṅkara divides these 17 Sūtras into five main adhikaraṇas, consisting of Sūtras 24–25, 26–33, 34–38, 39 and 40.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस विषय को अग्रिम अधिकरण में समाप्त करेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -954,18 +1026,6 @@ The discussion of this matter will be completed later on [^sbe48124.htmfn_30].
 तद् अप्य् अत एव निरस्तम्; "उत्तराच् चेद्" इति सूत्र एवास्य वाक्यस्य पर-ब्रह्मोपसम्पत्त्याऽऽविर्भूत-स्वरूपात्म-विषयत्वस्य समर्थितत्वाद् इति ॥ ४१ ॥
 
 ॥ इति प्रमिताधिकरणशेषः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What, however, remains undisposed of here will be concluded later on. (Note 560)
-
-> **Note 560:** Sūtras 24–40 constitute only one adhikaraṇa according to Rāmānuja: included within it are three subsidiary adhikaraṇas, consisting of Sūtras 25–29, 30–32 and 33–39, and dealing with some questions that arise by the way. Rāmānuja here says that he will take up the main thread again and complete the adhikaraṇa in Sūtras 40–41. Śaṅkara divides these 17 Sūtras into five main adhikaraṇas, consisting of Sūtras 24–25, 26–33, 34–38, 39 and 40.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस विषय को अग्रिम अधिकरण में समाप्त करेंगे।
 </details>
 </details>
 

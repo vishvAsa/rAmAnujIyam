@@ -17,9 +17,26 @@ title = "०९ रश्म्यनुसाराधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17\. Following the rays.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Adhikaraṇa IX — Raśmyanusārādhikaraṇa**
+
+**Sūtra 17. Raśmyanusārī (505)**
+
+He (certainly) follows the rays of the sun.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**९. रश्म्यनुसाराधिकरणः**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -40,20 +57,6 @@ title = "०९ रश्म्यनुसाराधिकरणम्"
 किं **रश्मिभिर् ऊर्ध्वम् आक्रमत** इति वाक्यं पाक्षिक-यमनानुवादकम् [पाक्षिक-गमनानुवादकम्]? उत नियम-विधि-परं?  
 किं निशि प्रेतस्य रश्म्य्-अनुसारेण ... missing text.
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Adhikaraṇa IX — Raśmyanusārādhikaraṇa**
-
-**Sūtra 17. Raśmyanusārī (505)**
-
-He (certainly) follows the rays of the sun.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**९. रश्म्यनुसाराधिकरणः**
-</details>
 </details>
 
 ## विचारणीयविषयोपस्थापनम्
@@ -69,9 +72,22 @@ He (certainly) follows the rays of the sun.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture teaches that the soul of him who knows, after having passed forth from the heart by way of the hundred and first artery, follows the rays of the sun and thus reaches the disc of the sun: 'when he departs from this body he goes upwards by these rays only' (eva) (Cḥ. Up. VIII, 6, 5).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The man of vidyā goes out of the heart through the hundred and first blood-vessel, which leads to the head, and it is declared in the scripture in relation to him that the movement is towards the sun's orb, following the sun's rays, as in the following passage—"Now, when he goes out of this body, then through those very rays (of the sun), he goes up" (Chhānd. Up. VIII. 6. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हृदय से निसृत एक सौ एक नाडियों में सर्वश्रेष्ठ मूर्धन्य नाडी से निकलकर सूर्य की किरणों का अनुसरण कर सूर्य मण्डल में जाने की बात उपासक के विषय में सुनी जाती है—"इस शरीर से उत्क्रमण कर, इन सूर्य की रश्मियों के ही सहारे ऊपर आक्रमित होता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -82,16 +98,6 @@ Scripture teaches that the soul of him who knows, after having passed forth from
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **विदुषो हृदयाच् छताधिकया** ... **विदुषां रश्म्य्-अनुसारेणैव ब्रह्म-प्राप्तिर् अस्त्य् एव ॥ १७ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The man of vidyā goes out of the heart through the hundred and first blood-vessel, which leads to the head, and it is declared in the scripture in relation to him that the movement is towards the sun's orb, following the sun's rays, as in the following passage—"Now, when he goes out of this body, then through those very rays (of the sun), he goes up" (Chhānd. Up. VIII. 6. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हृदय से निसृत एक सौ एक नाडियों में सर्वश्रेष्ठ मूर्धन्य नाडी से निकलकर सूर्य की किरणों का अनुसरण कर सूर्य मण्डल में जाने की बात उपासक के विषय में सुनी जाती है—"इस शरीर से उत्क्रमण कर, इन सूर्य की रश्मियों के ही सहारे ऊपर आक्रमित होता है",
 </details>
 </details>
 
@@ -104,6 +110,19 @@ The man of vidyā goes out of the heart through the hundred and first blood-vess
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now the consideration here is whether or not there is a restriction of movement to the effect that it should only follow the rays:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विचार होता है कि क्या सूर्य रश्मियों के सहारे ही इस गति के होने का नियम है, अथवा कोई नियम नहीं है?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र रश्म्यनुसारेणैवेत्ययं गतिनियमस्सम्भवति, नेति चिन्तायां –
@@ -113,16 +132,6 @@ The man of vidyā goes out of the heart through the hundred and first blood-vess
 
 **रश्भ्यनुसारी [रश्म्यनुसारी] ।** स्फुटं सङ्गत्यादिकम् ॥ १७ ॥  
 इति रश्म्यनुसाराधिकरणम् — ९
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now the consideration here is whether or not there is a restriction of movement to the effect that it should only follow the rays:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विचार होता है कि क्या सूर्य रश्मियों के सहारे ही इस गति के होने का नियम है, अथवा कोई नियम नहीं है?
 </details>
 </details>
 
@@ -135,17 +144,14 @@ Now the consideration here is whether or not there is a restriction of movement 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The idea here suggests itself that the going of the soul cannot be exclusively bound to those rays, since when a man dies during the night it _cannot_ follow the rays of the sun.
 </details>
 
-<details><summary>मूलम्</summary>
-
-निशि मृतस्य विदुषो रश्म्यनुसारासम्भवादनियमः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 here it may be said that, inasmuch as in the case of the man of vidyā who dies during the night it is not possible to follow the sun's rays, there is no such restriction.
 </details>
@@ -156,6 +162,12 @@ here it may be said that, inasmuch as in the case of the man of vidyā who dies 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+निशि मृतस्य विदुषो रश्म्यनुसारासम्भवादनियमः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वचनं तु पक्ष-प्राप्त-विषयम् —
@@ -163,17 +175,14 @@ here it may be said that, inasmuch as in the case of the man of vidyā who dies 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the text quoted above can refer only to a part of the actual cases.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वचनन्तु पक्षप्राप्तविषयम् –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The (scriptural) statement, however, relates to a few cases (only).
 </details>
@@ -181,6 +190,12 @@ The (scriptural) statement, however, relates to a few cases (only).
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त वचन पक्ष विशेष के लिए प्रतीत होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वचनन्तु पक्षप्राप्तविषयम् –
 </details>
 </details>
 
@@ -193,17 +208,14 @@ The (scriptural) statement, however, relates to a few cases (only).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra rejects.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्ते उच्यते – **रश्म्यनुसारी** – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, the reply is given thus: "He (certainly) follows the rays of the sun".
 </details>
@@ -214,6 +226,12 @@ If it be so arrived at, the reply is given thus: "He (certainly) follows the ray
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्ते उच्यते – **रश्म्यनुसारी** – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 रश्म्यनुसार्य् एव विद्वान् ऊर्ध्वं गच्छति;
@@ -221,17 +239,14 @@ If it be so arrived at, the reply is given thus: "He (certainly) follows the ray
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The soul moves upwards, following the rays only;
 </details>
 
-<details><summary>मूलम्</summary>
-
-रश्म्यनुसार्येव विद्वानूर्ध्वं गच्छति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The man of vidyā goes up only by following the rays of the sun.
 </details>
@@ -242,6 +257,12 @@ The man of vidyā goes up only by following the rays of the sun.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+रश्म्यनुसार्येव विद्वानूर्ध्वं गच्छति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -249,14 +270,17 @@ The man of vidyā goes up only by following the rays of the sun.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -267,17 +291,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the text expressly asserting this by means of the 'eva'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-**अथैतैरेव रश्मिभिः** (छां.८.६.५) इत्यवधारणात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because it is emphatically affirmed to be so by the sentence, "Then (he goes up) through these very rays (of the sun)" (Chhānd. Up. VIII. 6. 5).
 </details>
@@ -288,6 +309,12 @@ Because it is emphatically affirmed to be so by the sentence, "Then (he goes up)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**अथैतैरेव रश्मिभिः** (छां.८.६.५) इत्यवधारणात्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पाक्षिकत्वे ह्य् एवकारो ऽनर्थकस् स्यात् ।
@@ -295,17 +322,14 @@ Because it is emphatically affirmed to be so by the sentence, "Then (he goes up)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which would be out of place were there any alternative.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पाक्षिकत्वे ह्येवकारोऽनर्थकस्स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it were to relate only to a few cases, the word, 'very', would become meaningless.
 </details>
@@ -313,6 +337,12 @@ If it were to relate only to a few cases, the word, 'very', would become meaning
 <details><summary>ललित-कृष्णः</summary>
 
 यदि इस वाक्य को पक्ष विशेष के लिए मानेंगे तो वाक्यगत "एव" पद की व्यर्थता सिद्ध होगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पाक्षिकत्वे ह्येवकारोऽनर्थकस्स्यात् ।
 </details>
 </details>
 
@@ -327,19 +357,14 @@ If it were to relate only to a few cases, the word, 'very', would become meaning
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any strength in the argument that the soul of him who dies at night cannot follow the rays as there are none. For in summer the experience of heat at night-time shows that there are present rays then also;
 </details>
 
-<details><summary>मूलम्</summary>
-
-यदुक्तं निशि मृतस्य रश्म्यसम्भवाद्रश्मीननुसृत्य गमनं नोपपद्यत इति;  
-तन्न, निश्यपि सूर्यरश्म्यनुसारस्सम्भवति;  
-लक्ष्यते हि निश्यपि निदाघसमये ऊष्मोपलब्ध्या रश्मिसद्भावः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What has been stated above to the effect that, in the case of one who dies during the night, there being no rays of the sun, movement following the rays of the sun cannot appropriately take place—that is not right. Even during the night the act of following the rays of the sun comes to pass. Indeed, during the summer season, even during the night, through the experience of heat, the very existence of the rays of the sun is seen.
 </details>
@@ -350,6 +375,14 @@ What has been stated above to the effect that, in the case of one who dies durin
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यदुक्तं निशि मृतस्य रश्म्यसम्भवाद्रश्मीननुसृत्य गमनं नोपपद्यत इति;  
+तन्न, निश्यपि सूर्यरश्म्यनुसारस्सम्भवति;  
+लक्ष्यते हि निश्यपि निदाघसमये ऊष्मोपलब्ध्या रश्मिसद्भावः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 हेमन्तादौ तु हिमाभिभवाद् दुर्दिन इवोष्मानुपलम्भः;
@@ -357,17 +390,14 @@ What has been stated above to the effect that, in the case of one who dies durin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while in winter, as generally in bad weather, that heat is overpowered by cold and hence is not perceived (although actually present).
 </details>
 
-<details><summary>मूलम्</summary>
-
-हेमन्तादौ तु हिमाभिभवाद्दुर्दिन इवोष्मानुपलम्भः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 But during the winter months (lit. the hemanta season etc.), owing to its being overpowered by snow, there is no experience of heat as during a cloudy day.
 </details>
@@ -375,6 +405,12 @@ But during the winter months (lit. the hemanta season etc.), owing to its being 
 <details><summary>ललित-कृष्णः</summary>
 
 हेमन्त आदि में, हिम से आच्छादित होने के कारण, मेघाच्छादित दिन की तरह ऊष्मा की अनुपलब्धि रहती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+हेमन्तादौ तु हिमाभिभवाद्दुर्दिन इवोष्मानुपलम्भः;
 </details>
 </details>
 
@@ -387,17 +423,14 @@ But during the winter months (lit. the hemanta season etc.), owing to its being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture moreover states that the arteries and rays are at all times mutually connected: 'As a very long highway goes to two villages, so the rays of the sun go to both worlds, to this one and to the other.
 </details>
 
-<details><summary>मूलम्</summary>
-
-श्रूयते च नाडीरश्मीनां सर्वदाऽन्योन्यान्वयः – तद्यथा महापथ आतत उभौ ग्रामौ गच्छतीमं चामुं च, एवमेवैत आदित्यस्य रश्मय उभौ लोकौ गच्छन्तीमं चामुं च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the scripture also it is stated that between the blood-vessels and the rays (of the sun) there is mutual relationship, as in the following passage: "Just as a great road spreads out and reaches two villages, this and that, these rays of the sun go to both the worlds, this and that;
 </details>
@@ -405,6 +438,12 @@ In the scripture also it is stated that between the blood-vessels and the rays (
 <details><summary>ललित-कृष्णः</summary>
 
 नाडी और रश्मियों का एक दूसरे से संबंध होने का उल्लेख भी मिलता है। "जिस प्रकार कोई विस्तीर्ण महापथ, इस (समीपवर्ती) और उस (दूरवर्ती) दो गाँवों को जाता है, वैसे ही सूर्य की किरणें, इस पुरुष और आदित्य मण्डल, दोनों में प्रविष्ट हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रूयते च नाडीरश्मीनां सर्वदाऽन्योन्यान्वयः – तद्यथा महापथ आतत उभौ ग्रामौ गच्छतीमं चामुं च, एवमेवैत आदित्यस्य रश्मय उभौ लोकौ गच्छन्तीमं चामुं च ।
 </details>
 </details>
 
@@ -418,18 +457,14 @@ In the scripture also it is stated that between the blood-vessels and the rays (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They stretch themselves forth from the sun and enter into these arteries'; they stretch themselves forth from these arteries and enter into yonder sun' (Cḥ. Up. VIII, 6, 2). As thus there are rays at night also, the souls of those who know reach Brahman by way of the rays only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अमुष्मादादित्यात्प्रतायन्ते ताः आसु नाडीषु सृप्ताः आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः इति ।  
-तस्मान्निश्यपि रश्मिसम्भवान्निशि मृतानामपि विदुषां रश्म्यनुसारेणैव ब्रह्मप्राप्तिरस्त्येव॥१७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 they are spread out from yonder sun, they are connected with these blood-vessels; they are spread out from these blood-vessels, they are connected with the sun yonder" (Chhānd. Up. VIII. 6. 2). Thus, even during the night there are the rays of the sun; therefore even as regards the men of vidyā who die at night, the attainment of the Brahman is undoubtedly effected only through following the rays of the sun. (Note 1254)
 
@@ -442,6 +477,13 @@ they are spread out from yonder sun, they are connected with these blood-vessels
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अमुष्मादादित्यात्प्रतायन्ते ताः आसु नाडीषु सृप्ताः आभ्यो नाडीभ्यः प्रतायन्ते तेऽमुष्मिन्नादित्ये सृप्ताः इति ।  
+तस्मान्निश्यपि रश्मिसम्भवान्निशि मृतानामपि विदुषां रश्म्यनुसारेणैव ब्रह्मप्राप्तिरस्त्येव॥१७॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये रश्म्यनुसाराधिकरणम् ॥९॥**
@@ -449,9 +491,12 @@ they are spread out from yonder sun, they are connected with these blood-vessels
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the following up the rays.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

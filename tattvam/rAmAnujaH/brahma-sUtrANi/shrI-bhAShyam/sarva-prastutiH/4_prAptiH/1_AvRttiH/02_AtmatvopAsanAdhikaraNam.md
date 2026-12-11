@@ -17,9 +17,19 @@ title = "०२ आत्मत्वोपासनाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3\. But as the Self; this (the ancient Devotees) acknowledge (since the texts) make (them) apprehend (in that way).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 3. Ātmeti tūpagacchanti grāhayanti cha (472)**
+
+Certainly, they (i.e., the Jābālas) worship (the Brahman) as the self, and they (i.e., the scriptures) make us comprehend (Him as such).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -67,13 +77,6 @@ title = "०२ आत्मत्वोपासनाधिकरणम्"
 
 इत्यादिषु जीवे ब्रह्म-दृष्टि-विधि-दर्शनात्, **"आत्मेत्य् एव"** इति वाक्ये इतिकरण-दर्शनाच् च तस्य दृष्टि-विधित्व-शङ्का-व्युदासार्थम् आरम्भणीयत्वम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 3. Ātmeti tūpagacchanti grāhayanti cha (472)**
-
-Certainly, they (i.e., the Jābālas) worship (the Brahman) as the self, and they (i.e., the scriptures) make us comprehend (Him as such).
-</details>
 </details>
 
 ## संशयप्रदर्शनतः अधिकरणचिन्त्योऽर्थः
@@ -86,9 +89,22 @@ Certainly, they (i.e., the Jābālas) worship (the Brahman) as the self, and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The following point is now taken into consideration. Is Brahman to be meditated upon as something different from the meditating Devotee, or as the Self of the latter?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now the question that is taken up for consideration is this: whether the Brahman who is the object of worship has to be worshipped as other than the worshipper, or whether He has to be worshipped as the self of the worshipper.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब विचारते हैं कि — उपास्य ब्रह्म की, उपासक से भिन्न मानकर उपासना की जानी चाहिए अथवा उपासक से अभिन्न मानकर?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -99,16 +115,6 @@ The following point is now taken into consideration. Is Brahman to be meditated 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 > **इदम् इदानीं चिन्त्यते – किम् उपास्यं ... ... अत उपासितुर् आत्मत्वेन ब्रह्मोपास्यम् इति स्थितम् ॥ 3 ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now the question that is taken up for consideration is this: whether the Brahman who is the object of worship has to be worshipped as other than the worshipper, or whether He has to be worshipped as the self of the worshipper.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब विचारते हैं कि — उपास्य ब्रह्म की, उपासक से भिन्न मानकर उपासना की जानी चाहिए अथवा उपासक से अभिन्न मानकर?
 </details>
 </details>
 
@@ -121,14 +127,17 @@ Now the question that is taken up for consideration is this: whether the Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -139,17 +148,14 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin holds the former view.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्यत्वेनेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That He is other than the worshipper.
 </details>
@@ -160,6 +166,12 @@ That He is other than the worshipper.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अन्यत्वेनेति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -167,14 +179,17 @@ That He is other than the worshipper.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -185,17 +200,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, the individual soul is something different from Brahman;
 </details>
 
-<details><summary>मूलम्</summary>
-
-उपासितुः प्रत्यगात्मनोऽर्थान्तरत्वात् ब्रह्मणः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because the Brahman is a different entity from the individual self who is the worshipper.
 </details>
@@ -203,6 +215,12 @@ Because the Brahman is a different entity from the individual self who is the wo
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि उपासक जीवात्मा की परमात्मा से स्वाभाविक भिन्नता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपासितुः प्रत्यगात्मनोऽर्थान्तरत्वात् ब्रह्मणः ।
 </details>
 </details>
 
@@ -218,17 +236,14 @@ Because the Brahman is a different entity from the individual self who is the wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as has been proved under II, 1, 22; III, 4, 8; I, 1, 15.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अर्थान्तरत्वं च **अधिकं तु भेदिनर्देशात्** (शारी.२.१.२२) **अधिकोपदेशात्** (शारी.३.४.८) **नेतरोऽनुपपत्तेः** (शारी.१.१.१७) इत्यादिषूपपादितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 His being a different entity has been explained under the following, among other aphorisms: "(The Brahman) is however other (than the individual self), on account of the difference (between them) which is taught in the scriptures" (Ved. Sūt. II. 1. 22), "(But) because there is the teaching about some one who is different (from the self who is the agent of works)..." (Ibid. III. 4. 8), and "He who is other (than the Brahman) is not (that Being who is denoted by the words of the mantra), because (in such a case) there would be inappropriateness" (Ibid. I. 1. 17).
 </details>
@@ -239,6 +254,12 @@ His being a different entity has been explained under the following, among other
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अर्थान्तरत्वं च **अधिकं तु भेदिनर्देशात्** (शारी.२.१.२२) **अधिकोपदेशात्** (शारी.३.४.८) **नेतरोऽनुपपत्तेः** (शारी.१.१.१७) इत्यादिषूपपादितम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथावस्थितं च ब्रह्मोपास्यम्;
@@ -246,17 +267,14 @@ His being a different entity has been explained under the following, among other
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And Brahman must be meditated upon as it truly is;
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथावस्थितं च ब्रह्मोपास्यम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Brahman should be worshipped as He is.
 </details>
@@ -264,6 +282,12 @@ The Brahman should be worshipped as He is.
 <details><summary>ललित-कृष्णः</summary>
 
 ब्रह्म की उपासना एक निश्चित वस्तु है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथावस्थितं च ब्रह्मोपास्यम्;
 </details>
 </details>
 
@@ -277,9 +301,22 @@ The Brahman should be worshipped as He is.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for if it is meditated upon under an unreal aspect, the attaining to Brahman also will not be real, according to the principle expressed in the text, 'According as a man's thought is in this world, so will he be when he has departed this life' (Cḥ. Up. III, 14, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if the worship relates to Him as He is not, the attainment of the Brahman also will be other than what it should be, by reason of the maxim, "As is a man's deed here, so will he be after death" (Chhānd. Up. III. 14. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि उपासना को निश्चित नहीं मानेंगे तो ब्रह्म भी अनिश्चित हो जायेगा, ऐसा ही "जैसा इस लोक में आचरण करता है वैसा ही मृत्यु के बाद होता है" इस नियम से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -296,16 +333,6 @@ for if it is meditated upon under an unreal aspect, the attaining to Brahman als
 
 **अयथाभूता स्याद्** इति — संसारित्व-प्राप्तिः स्याद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if the worship relates to Him as He is not, the attainment of the Brahman also will be other than what it should be, by reason of the maxim, "As is a man's deed here, so will he be after death" (Chhānd. Up. III. 14. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि उपासना को निश्चित नहीं मानेंगे तो ब्रह्म भी अनिश्चित हो जायेगा, ऐसा ही "जैसा इस लोक में आचरण करता है वैसा ही मृत्यु के बाद होता है" इस नियम से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,12 +342,9 @@ Indeed, if the worship relates to Him as He is not, the attainment of the Brahma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतोऽन्यत्वेनोपास्यमिति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, He is to be worshipped as a different entity.
 </details>
@@ -328,6 +352,12 @@ Therefore, He is to be worshipped as a different entity.
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए भिन्न मानकर ही उपासना करनी चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽन्यत्वेनोपास्यमिति॥
 </details>
 </details>
 
@@ -340,9 +370,22 @@ Therefore, He is to be worshipped as a different entity.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra sets aside.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, the reply to it is given thus: "Certainly, they worship (the Brahman) as the self" (Ved. Sūt. IV. 1. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सिद्धान्त — उक्त मत पर सूत्रकार कहते हैं "आत्मेति तु"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -359,16 +402,6 @@ This view the Sūtra sets aside.
 
 राद्धान्तम् आह — **एवं प्राप्त** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, the reply to it is given thus: "Certainly, they worship (the Brahman) as the self" (Ved. Sūt. IV. 1. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सिद्धान्त — उक्त मत पर सूत्रकार कहते हैं "आत्मेति तु"।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,12 +411,9 @@ If it be so arrived at, the reply to it is given thus: "Certainly, they worship 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तुशब्दोऽवधारणे;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word 'tu' (rendered as 'certainly') denotes determination.
 </details>
@@ -391,6 +421,12 @@ The word 'tu' (rendered as 'certainly') denotes determination.
 <details><summary>ललित-कृष्णः</summary>
 
 तु शब्द अवधारणार्थक है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तुशब्दोऽवधारणे;
 </details>
 </details>
 
@@ -402,9 +438,22 @@ The word 'tu' (rendered as 'certainly') denotes determination.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman is rather to be meditated upon as being the Self of the meditating Devotee. As the meditating individual soul is the Self of its own body,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He should be worshipped only as the self of the worshipper. Just as the individual self who is the worshipper is the self of his own body,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासक की आत्मा में ही उपास्य का चिन्तन करना चाहिए। उपासक जीवात्मा जैसे अपने शरीर का आत्मा है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -421,16 +470,6 @@ Brahman is rather to be meditated upon as being the Self of the meditating Devot
 
 सामानाधिकरण्य-फलितम् अर्थम् आह — **स्व-शरीरस्य स्वयम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He should be worshipped only as the self of the worshipper. Just as the individual self who is the worshipper is the self of his own body,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासक की आत्मा में ही उपास्य का चिन्तन करना चाहिए। उपासक जीवात्मा जैसे अपने शरीर का आत्मा है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -440,17 +479,14 @@ He should be worshipped only as the self of the worshipper. Just as the individu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so the highest Brahman is the Self of the individual soul – this is the proper form of meditation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा स्वात्मनोऽपि परं ब्रह्मात्मेत्येवोपासीतेत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 similarly, he should worship the Supreme Brahman as the Self of his own self: this is the meaning.
 </details>
@@ -461,6 +497,12 @@ similarly, he should worship the Supreme Brahman as the Self of his own self: th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा स्वात्मनोऽपि परं ब्रह्मात्मेत्येवोपासीतेत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -468,19 +510,22 @@ similarly, he should worship the Supreme Brahman as the Self of his own self: th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Why?
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -494,9 +539,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because the great Devotees of olden times acknowledged this to be the true nature of meditation; compare the text 'Then I am indeed thou, holy divinity, and thou art me.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the ancient worshippers thus understand Him: "Reverend deity, you are me, I am you indeed" (?).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा ही "हे भगवो देवते! तू ही मैं हूँ और मैं ही तुम हो" इत्यादि पूर्व उपासकों के भाव से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -521,16 +579,6 @@ Because the great Devotees of olden times acknowledged this to be the true natur
 अहं त्वं-त्वम् अहम् इति सामानाधिकरण्येनार्थे लब्धे किम्-अर्थम् अस्म्य्-असीति पद-प्रयोगः इति चेत्, उच्यते —  
 अस्ति-धातोः सत्ता ह्य् अर्थः, तेनेदं तादात्म्यं युक्तम् इति दर्शितं भवतीति, उपपादक-शास्त्राणि दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the ancient worshippers thus understand Him: "Reverend deity, you are me, I am you indeed" (?).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा ही "हे भगवो देवते! तू ही मैं हूँ और मैं ही तुम हो" इत्यादि पूर्व उपासकों के भाव से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -540,9 +588,22 @@ Indeed, the ancient worshippers thus understand Him: "Reverend deity, you are me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how can the Devotees claim that Brahman which is a different being is their 'Ego'?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be asked how the worshippers accept as that [i.e., their own self] the Brahman who is a different entity from the worshipper. To this objection, he (i.e., the Sūtrakāra) gives the answer thus: "They make us comprehend Him as such."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासक से भिन्न परब्रह्म को उपासक 'मैं हूँ' ऐसा कैसे कह सकता है? इस पर सूत्रकार कहते हैं "ग्राहयन्ति च",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -554,16 +615,6 @@ But how can the Devotees claim that Brahman which is a different being is their 
 
 तर्हि भेदोपासन-विधि-विरोध इत्य् अभिप्रायतोक्तम् — **कथम् अभ्युपगच्छन्ति** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be asked how the worshippers accept as that [i.e., their own self] the Brahman who is a different entity from the worshipper. To this objection, he (i.e., the Sūtrakāra) gives the answer thus: "They make us comprehend Him as such."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासक से भिन्न परब्रह्म को उपासक 'मैं हूँ' ऐसा कैसे कह सकता है? इस पर सूत्रकार कहते हैं "ग्राहयन्ति च",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,17 +624,14 @@ It may, however, be asked how the worshippers accept as that [i.e., their own se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because the texts enable them to apprehend this relation as one free from contradiction.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इममर्थमविरुद्धमुपासितॄन् ग्राहयन्ति शास्त्राणि – तान् प्रत्युपपादयन्तीत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the śāstras make the worshippers understand that this meaning is non-contradictory of the meaning that they teach to them.
 </details>
@@ -591,6 +639,12 @@ Indeed, the śāstras make the worshippers understand that this meaning is non-c
 <details><summary>ललित-कृष्णः</summary>
 
 अर्थात् उपासक का ही ऐसा भाव नहीं है अपितु इसी अर्थ का शास्त्र भी प्रतिपादन करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इममर्थमविरुद्धमुपासितॄन् ग्राहयन्ति शास्त्राणि – तान् प्रत्युपपादयन्तीत्यर्थः ।
 </details>
 </details>
 
@@ -607,9 +661,22 @@ Indeed, the śāstras make the worshippers understand that this meaning is non-c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who dwelling within the Self is different from the Self, whom the Self does not know, of whom the Self is the body, who rules the Self from within; he is thy Self, the inner ruler, the immortal one'(Br̥. Up. III, 7, 3); 'In the True all these beings have their root, they dwell in the True, they rest in the True;--in that all that exists has its Self' (Kh. Up. VI, 8); 'All this indeed is Brahman' (Kh. Up. III, 14, 1)--all these texts teach that all sentient and non-sentient beings spring from Brahman, are merged in him, breathe through him, are ruled by him, constitute his body; so that he is the Self of all of them.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus there is the passage: "He who, dwelling within the self, is within the self, whom the self does not know, whose body is the self, who controls the self from within—He is your Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 22). Similarly, there are the passages: "All these things which are born, my dear one, have their origin in the Sat, have their abode in the Sat and are established in the Sat. All this has That for its Self" (Chhānd. Up. VI. 8. 6–7), and "All this is, indeed, the Brahman; (all things) are created by Him, are absorbed into Him and are preserved by Him" (Ibid. III. 14. 1). Accordingly, inasmuch as all intelligent and non-intelligent things are created by Him, are absorbed by Him and are preserved by Him, are controlled by Him and are His body, He is the self of all; therefore He is your self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो आत्मा में स्थिर है, जिसे आत्मा नहीं जानता, आत्मा ही जिसका शरीर है, जो कि आत्मा का संयमन करता है, वही अमृत अन्तर्यामी आत्मा है" तथा "हे सोम्य! ये सारी प्रजा सन्मूला, सदायतना और सत्प्रतिष्ठा है, यह सारा जगत एतदात्म्य है", "यह सब कुछ ब्रह्म है, उसी से उत्पन्न, रक्षित और उसी में लीन है" इत्यादि वाक्यों में समस्त चिदचिद् वस्तु को उस परमात्मा से उत्पन्न, रक्षित और उसी में लीन बतलाते हुए, उसी से नियत और उसका शरीर स्थानीय दिखलाया गया है, जिससे सिद्ध होता है कि यह परमात्मा सब की आत्मा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -628,16 +695,6 @@ Indeed, the śāstras make the worshippers understand that this meaning is non-c
 
 **"सन्-मूलाः"** इत्यादि-वाक्योपेतस्य **"य आत्मनि"** इत्यादि-वाक्यस्यार्थम् आह — **सर्वस्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus there is the passage: "He who, dwelling within the self, is within the self, whom the self does not know, whose body is the self, who controls the self from within—He is your Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 22). Similarly, there are the passages: "All these things which are born, my dear one, have their origin in the Sat, have their abode in the Sat and are established in the Sat. All this has That for its Self" (Chhānd. Up. VI. 8. 6–7), and "All this is, indeed, the Brahman; (all things) are created by Him, are absorbed into Him and are preserved by Him" (Ibid. III. 14. 1). Accordingly, inasmuch as all intelligent and non-intelligent things are created by Him, are absorbed by Him and are preserved by Him, are controlled by Him and are His body, He is the self of all; therefore He is your self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो आत्मा में स्थिर है, जिसे आत्मा नहीं जानता, आत्मा ही जिसका शरीर है, जो कि आत्मा का संयमन करता है, वही अमृत अन्तर्यामी आत्मा है" तथा "हे सोम्य! ये सारी प्रजा सन्मूला, सदायतना और सत्प्रतिष्ठा है, यह सारा जगत एतदात्म्य है", "यह सब कुछ ब्रह्म है, उसी से उत्पन्न, रक्षित और उसी में लीन है" इत्यादि वाक्यों में समस्त चिदचिद् वस्तु को उस परमात्मा से उत्पन्न, रक्षित और उसी में लीन बतलाते हुए, उसी से नियत और उसका शरीर स्थानीय दिखलाया गया है, जिससे सिद्ध होता है कि यह परमात्मा सब की आत्मा है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -648,9 +705,22 @@ Thus there is the passage: "He who, dwelling within the self, is within the self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way therefore as, on the basis of the fact that the individual soul occupies with regard to the body the position of a Self, we form such judgments of co-ordination as 'I am a god – I am a man'; the fact of the individual Self being of the nature of Self justifies us in viewing our own Ego as belonging to the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, just as the individual self is the self of its own body and hence there are the notions of "I am a god", "I am a man" etc., similarly, as the Supreme Self is the Self of even the individual self, it is proper to have the very notion, "I", in relation to Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — जीवात्मा अपने शरीर का आत्मा होने के कारण "मैं देवता हूँ, मैं मनुष्य हूँ" इत्यादि अनुभव करता है वैसे ही जीवात्मा अपने आत्मा परमात्मा में भी "तुम मैं हो" ऐसी अनुभूति करता है तो क्या असंगति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -669,16 +739,6 @@ In the same way therefore as, on the basis of the fact that the individual soul 
 अत्र तु शुद्ध-स्वरूप-जीव-सामानाधिकरण्योपयोगी शरीर-शरीरि-भाव एव, नियाम्यत्वं हि शरीर-लक्षणत्वेनोक्तम्;  
 **युक्तम्** इति उपपादयन्तीत्य् अन्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, just as the individual self is the self of its own body and hence there are the notions of "I am a god", "I am a man" etc., similarly, as the Supreme Self is the Self of even the individual self, it is proper to have the very notion, "I", in relation to Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — जीवात्मा अपने शरीर का आत्मा होने के कारण "मैं देवता हूँ, मैं मनुष्य हूँ" इत्यादि अनुभव करता है वैसे ही जीवात्मा अपने आत्मा परमात्मा में भी "तुम मैं हो" ऐसी अनुभूति करता है तो क्या असंगति है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -691,17 +751,14 @@ Therefore, just as the individual self is the self of its own body and hence the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the presupposition of all ideas being finally based on Brahman and hence all words also finally denoting Brahman, the texts therefore make such statements of mutual implication as 'I am thou, O holy divinity, and thou art me.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं शास्त्रैरुपपादितं सर्वबुद्धीनां ब्रह्मैकनिष्ठत्वेन सर्वशब्दानां ब्रह्मैकनिष्ठत्वमभ्युपगच्छन्तः **त्वं वा अहमस्मि भगवो देवते अहं वै त्वमसि भगवो देवते** इति व्यतिकरेणोक्तवन्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Those who accept the teaching which is thus given by the śāstras to the effect, that, owing to all notions being devoted to Him, all words denote only the Brahman—(they) have taught in reciprocal terms thus: "O reverend deity, you are indeed I, I am indeed you" (?).
 </details>
@@ -709,6 +766,12 @@ Those who accept the teaching which is thus given by the śāstras to the effect
 <details><summary>ललित-कृष्णः</summary>
 
 "हे भगवो देवते! तुम मैं हूँ, और मैं तुम हो" इत्यादि में जो व्यतिरेक भाव से अभिन्नता दिखलाई गई है, वह सभी बुद्धियों की ब्रह्मैकनिष्ठता और सभी शब्दों की ब्रह्मैकनिष्ठता परिलक्षित करती है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं शास्त्रैरुपपादितं सर्वबुद्धीनां ब्रह्मैकनिष्ठत्वेन सर्वशब्दानां ब्रह्मैकनिष्ठत्वमभ्युपगच्छन्तः **त्वं वा अहमस्मि भगवो देवते अहं वै त्वमसि भगवो देवते** इति व्यतिकरेणोक्तवन्तः ।
 </details>
 </details>
 
@@ -748,17 +811,14 @@ Those who accept the teaching which is thus given by the śāstras to the effect
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On this view of the relation of individual soul and highest Self there is no real contradiction between two, apparently contradictory, sets of texts, viz. those on the one hand which negative the view of the soul being different from the highest Self, 'Now if a man meditates upon another divinity, thinking "the divinity is one and I another," he does not know'; 'He is incomplete, let him meditate upon Him as the Self'; 'Everything abandons him who views anything apart from the Self (Br̥. Up. I, 4, 10; 7-II, 4, 6);
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथ योऽन्यां देवतामुपास्ते अन्योऽसावन्योऽहमस्मीति न स वेद (बृ.३.४.१०) **अकृत्स्नो ह्येष आत्मेत्येवोपासीत** (बृ.३.४.१०), **सर्वं तं परादाद्योऽन्यत्राऽत्मनस्सर्वं वेद** (बृ.६.५.७) इत्यात्मत्वा-ननुसन्धाननिषेधः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 There is the prohibition relating to not meditating as the self in the following passages: "And he who worships another deity, thinking that that (deity) is one and he another, does not know" (Bṛih. Up. I. 4. 10), "He (i.e., the self) is not all this... Let him worship (Him) as the self itself" (Ibid. I. 4. 7), and "All things abandon (or scorn) Him who knows all things apart from the Self" (Ibid. II. 4. 6);
 </details>
@@ -766,6 +826,12 @@ There is the prohibition relating to not meditating as the self in the following
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "जो देवता की भिन्न भाव से उपासना करते हुए यह विचारता है कि मैं भिन्न हूँ वह नहीं जानता" इत्यादि में आत्मत्व के अनुसंधान न करने का निषेध किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ योऽन्यां देवतामुपास्ते अन्योऽसावन्योऽहमस्मीति न स वेद (बृ.३.४.१०) **अकृत्स्नो ह्येष आत्मेत्येवोपासीत** (बृ.३.४.१०), **सर्वं तं परादाद्योऽन्यत्राऽत्मनस्सर्वं वेद** (बृ.६.५.७) इत्यात्मत्वा-ननुसन्धाननिषेधः;
 </details>
 </details>
 
@@ -779,9 +845,22 @@ There is the prohibition relating to not meditating as the self in the following
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and on the other hand those texts which set forth the view of the soul and the highest Self being different entities, 'Thinking of the (individual) Self and the Mover as different'(Śvet. Up. I, 6). For our view implies a denial of difference in so far as the individual 'I' is of the nature of the Self;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+there is the positive injunction that the meditation has to be separate, as given in the passage, "Knowing the individual self and the Impeller to be different" (Śvet. Up. I. 6); both these (positive and negative injunctions) are not contradictory. Through the meditation as 'I', that is, one's own self, the prohibition of meditation as other (than one's own self) is saved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आत्मा और प्रेरिता को पृथक मानकर" इत्यादि में जो पृथकता के अनुसंधान का विधान बतलाया गया है वह अविरुद्ध है। अहं से किये गये अपने आत्मा के अनुसंधान से अन्यत्व के अनुसंधान का निषेध हो जाता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -799,16 +878,6 @@ and on the other hand those texts which set forth the view of the soul and the h
 **अहम्** इति — गुण-गुणि-रूपार्थ-द्वय-सद्-भावाभिप्राया भेद-श्रुतयः ।  
 तत्र द्वयोर् अपि स्व-निष्ठत्वं नास्तीत्य् अन्यतरस्य प्रकारि-निष्ठत्वाद् गुण-भूत-वस्तुनः स्व-निष्ठत्व-निषेध-परा अभेद-श्रुतय इति विभाग इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-there is the positive injunction that the meditation has to be separate, as given in the passage, "Knowing the individual self and the Impeller to be different" (Śvet. Up. I. 6); both these (positive and negative injunctions) are not contradictory. Through the meditation as 'I', that is, one's own self, the prohibition of meditation as other (than one's own self) is saved.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आत्मा और प्रेरिता को पृथक मानकर" इत्यादि में जो पृथकता के अनुसंधान का विधान बतलाया गया है वह अविरुद्ध है। अहं से किये गये अपने आत्मा के अनुसंधान से अन्यत्व के अनुसंधान का निषेध हो जाता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -819,17 +888,14 @@ there is the positive injunction that the meditation has to be separate, as give
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it implies an acknowledgment of difference in so far as it allows the highest Self to differ from the individual soul in the same way as the latter differs from its body.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वशरीरात्स्वात्मनः अधिकत्वानुसन्धानवत् स्वात्मनोऽपि परमात्मनोऽधिकत्वानुसन्धानात्पृथक्त्वानुसन्धानविधानं च रक्षितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 As is the case with the meditation of one's own self as different from the body, there is the meditation on the Supreme Self as different from one's own self, and therefore the injunction relating to meditation as distinct is also saved.
 </details>
@@ -837,6 +903,12 @@ As is the case with the meditation of one's own self as different from the body,
 <details><summary>ललित-कृष्णः</summary>
 
 तथा अपने शरीर से श्रेष्ठ अपने आत्मा के अनुसंधान की तरह अपने आत्मा से भी श्रेष्ठ परमात्मा के अनुसंधान के विधान से पृथकता के अनुसंधान की बात भी बन जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वशरीरात्स्वात्मनः अधिकत्वानुसन्धानवत् स्वात्मनोऽपि परमात्मनोऽधिकत्वानुसन्धानात्पृथक्त्वानुसन्धानविधानं च रक्षितम्।
 </details>
 </details>
 
@@ -848,9 +920,22 @@ As is the case with the meditation of one's own self as different from the body,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The clause 'he is incomplete' (in one of the texts quoted above) refers to the fact that Brahman which is different from the soul constitutes the Self of the soul, while the soul constitutes the body of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the Brahman who is different (from the individual self) is the self of the individual self, and because he (i.e., the individual self) is the body of the Brahman, it is stated in the passage containing the negative injunction "Indeed he (i.e., the individual self) is not all this" (Bṛih. Up. I. 4. 7).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा जीवात्मा से श्रेष्ठ है तथा जीवात्मा उसका शरीर है, यही बात "अकृत्स्नो ह्येष" इत्यादि निषेध वाक्य में बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -875,16 +960,6 @@ The clause 'he is incomplete' (in one of the texts quoted above) refers to the f
 **अकृत्स्नः** — अपूर्णः, गुण-मात्र-परत्वेन च न पूर्तिः, विशिष्ट एव पूर्णः;  
 ईदृशापूर्ति-वचनं गुण-गुणि-भेदे सत्य् एवोपपद्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the Brahman who is different (from the individual self) is the self of the individual self, and because he (i.e., the individual self) is the body of the Brahman, it is stated in the passage containing the negative injunction "Indeed he (i.e., the individual self) is not all this" (Bṛih. Up. I. 4. 7).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा जीवात्मा से श्रेष्ठ है तथा जीवात्मा उसका शरीर है, यही बात "अकृत्स्नो ह्येष" इत्यादि निषेध वाक्य में बतलाई गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -894,9 +969,24 @@ Because the Brahman who is different (from the individual self) is the self of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus remains a settled conclusion that Brahman is to be meditated upon as constituting the Self of the meditating Devotee.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is established that the Brahman should be worshipped as the self of the worshipper. (Note 1225)
+
+> **Note 1225:** When the Brahman is regarded as the self of the worshipper, what is meant is that there is a grammatical equation between the two. On the grammatical equation, see Notes 75 and 228, Vol. I. The equation between the self and the Brahman is taught authoritatively by the scripture. Objections to it are here answered.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि — उपासक के आत्मा के रूप में ही ब्रह्म की उपासना करनी चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -947,18 +1037,6 @@ It thus remains a settled conclusion that Brahman is to be meditated upon as con
 नियन्त्र्-अंशेन भोक्त्र्-अंशस्य सदाकारेणैकत्वम् अनुसन्धेयम् इति चेन् न,  
 घटात्मकत्व-तुल्यं स्यात्, जगतो ब्रह्मणैकत्वं नाम जात्य्-ऐक्यं स्यात् ॥ 3 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is established that the Brahman should be worshipped as the self of the worshipper. (Note 1225)
-
-> **Note 1225:** When the Brahman is regarded as the self of the worshipper, what is meant is that there is a grammatical equation between the two. On the grammatical equation, see Notes 75 and 228, Vol. I. The equation between the self and the Brahman is taught authoritatively by the scripture. Objections to it are here answered.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि — उपासक के आत्मा के रूप में ही ब्रह्म की उपासना करनी चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -968,9 +1046,12 @@ Therefore, it is established that the Brahman should be worshipped as the self o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'meditation under the aspect of Self.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

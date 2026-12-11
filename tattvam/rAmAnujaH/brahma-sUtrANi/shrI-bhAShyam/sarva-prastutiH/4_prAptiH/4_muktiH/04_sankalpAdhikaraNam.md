@@ -17,9 +17,19 @@ title = "०४ सङ्कल्पाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 8\. By the mere will; Scripture stating that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 8. Saṁkalpādeva tachchhruteḥ (531)**
+
+Solely through his willing (the truth) (the released self gets what he wants), because of scriptural statements to that effect.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०४ सङ्कल्पाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **सङ्कल्पाद् एव तच्छ्रुतेः** ॥ ४–४–८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 8. Saṁkalpādeva tachchhruteḥ (531)**
-
-Solely through his willing (the truth) (the released self gets what he wants), because of scriptural statements to that effect.
 </details>
 </details>
 
@@ -49,6 +52,19 @@ Solely through his willing (the truth) (the released self gets what he wants), b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the released self, after attaining the Supreme Brahman, becomes manifest as having the essential nature of knowledge and as possessing the qualities beginning with those of being devoid of sin etc. and ending with that of willing the truth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञान स्वरूप मुक्त जीवात्मा में, परब्रह्म के तेज से संपन्न होकर, निष्पापता सत्यसंकल्पता आदि गुणों का आविर्भाव होता है, यह बतला दिया गया।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -68,16 +84,6 @@ Solely through his willing (the truth) (the released self gets what he wants), b
 अवान्तर-सङ्गतिम् आह — **मुक्त** इति ।  
 **विज्ञान-घन एवे**तिवत् **सङ्कल्पाद् एवे**त्य् अवधारणस्य सङ्कोच-शङ्कया च सङ्गतिर् अभिप्रेता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the released self, after attaining the Supreme Brahman, becomes manifest as having the essential nature of knowledge and as possessing the qualities beginning with those of being devoid of sin etc. and ending with that of willing the truth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञान स्वरूप मुक्त जीवात्मा में, परब्रह्म के तेज से संपन्न होकर, निष्पापता सत्यसंकल्पता आदि गुणों का आविर्भाव होता है, यह बतला दिया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -91,17 +97,14 @@ It has been stated above that the released self, after attaining the Supreme Bra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Concerning the released soul Scripture states, 'He moves about there, laughing, playing, rejoicing, be it with women, or chariots, or relatives' (Cḥ. Up. VIII, 12, 3).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तमधिकृत्य सत्यसङ्कल्पत्वप्रयुक्ता व्यवहाराः श्रूयन्ते **स तत्र पर्येति जक्षत्क्रीडन्रममाणः स्त्रीभिर्वायानैर्वा ज्ञातिभिर्वा** (छां.८.१२.३) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Regarding him, it is declared in the scriptures that there are activities arising from the quality of willing the truth, as in the following passage: "He (i.e., the released self) moves about there (in the Highest Heaven), eating, playing and enjoying either in the company of women, or with vehicles, or in the company of relatives" (Chhānd. Up. VIII. 12. 3).
 </details>
@@ -109,6 +112,12 @@ Regarding him, it is declared in the scriptures that there are activities arisin
 <details><summary>ललित-कृष्णः</summary>
 
 उसी से संबद्ध "स तत्र पर्येति जक्षन् क्रीडन्" इत्यादि में सत्यसंकल्पता आदि के व्यवहार का भी वर्णन मिलता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तमधिकृत्य सत्यसङ्कल्पत्वप्रयुक्ता व्यवहाराः श्रूयन्ते **स तत्र पर्येति जक्षत्क्रीडन्रममाणः स्त्रीभिर्वायानैर्वा ज्ञातिभिर्वा** (छां.८.१२.३) इति ।
 </details>
 </details>
 
@@ -122,9 +131,22 @@ Regarding him, it is declared in the scriptures that there are activities arisin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether the soul's meeting with relatives and the rest presupposes an effort on its part or follows on its mere will – as things spring from the mere will of the highest Person.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether his attaining relatives etc. is dependent upon any other effort, or whether, as in the case of the Supreme Person, it happens merely through willing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि यह व्यवहार प्रयत्नान्तर सापेक्ष है, अथवा परमात्मा के संकल्प से ही होता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -149,16 +171,6 @@ The doubt here arises whether the soul's meeting with relatives and the rest pre
 बन्धकाश् चेत् तत्-सङ्कल्पस्य कर्माधीन-प्रतिघात-सम्भवेनेश्वरवत् तत्-सङ्कल्पस्यामोघत्वाभावेनावधारणस्य राजादि-तुल्यता-निवर्तनाक्षमत्वान् मुक्तस्य ज्ञात्यादि-प्राप्तिः प्रयत्नान्तर-सापेक्षा स्यात्;  
 यदा बन्धका न भवन्ति, तदा मुक्तात्मनः कर्माधीन-प्रतिघातासम्भवेनेश्वरवद् अमोघ-सङ्कल्पत्व-सम्भवेनावधारणस्य राज-तुल्यत्व-निवर्तन-क्षमत्वान् मुक्तस्य ज्ञात्यादि-प्राप्तिः सङ्कल्प-मात्र-मूला स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether his attaining relatives etc. is dependent upon any other effort, or whether, as in the case of the Supreme Person, it happens merely through willing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि यह व्यवहार प्रयत्नान्तर सापेक्ष है, अथवा परमात्मा के संकल्प से ही होता है?
-</details>
 </details>
 
 ## युक्तितः पूर्वः पक्षः
@@ -171,9 +183,22 @@ Here the doubt is raised whether his attaining relatives etc. is dependent upon 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An effort is required; for we observe in ordinary life that even such persons as kings and the like who are capable of realising all their wishes do not accomplish the effects desired without some effort.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the world, kings etc., who carry on their activities by willing the truth (i.e., whose wishes are realised without obstruction), are seen to be dependent upon other efforts, and hence he (i.e., the released self) also has need of such (efforts).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विचारने पर मत होता है, कि जैसे लोक में राजा आदि के सत्यसंकल्पता आदि व्यावहारिक कार्य प्रयत्नान्तर सापेक्ष होते हैं, वैसे ही मुक्त जीव के ये व्यवहार भी हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -192,16 +217,6 @@ An effort is required; for we observe in ordinary life that even such persons as
 **सङ्कल्पाद् एवे**त्य् एव-कारस् तु **विज्ञान-घन एवे**तिवद् अयोग-व्यवच्छेद-परः,  
 न त्व् अन्य-योग-व्यवच्छेद-पर इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the world, kings etc., who carry on their activities by willing the truth (i.e., whose wishes are realised without obstruction), are seen to be dependent upon other efforts, and hence he (i.e., the released self) also has need of such (efforts).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विचारने पर मत होता है, कि जैसे लोक में राजा आदि के सत्यसंकल्पता आदि व्यावहारिक कार्य प्रयत्नान्तर सापेक्ष होते हैं, वैसे ही मुक्त जीव के ये व्यवहार भी हैं।
-</details>
 </details>
 
 ## सूत्रतः सिद्धान्तः
@@ -213,17 +228,14 @@ In the world, kings etc., who carry on their activities by willing the truth (i.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this view the Sūtra says 'by the mere will.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्त उच्यते -सङ्कल्पादेव – इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated as follows: "Solely through (his) willing (the truth)..." (Ved. Sūt. IV. 4. 8).
 </details>
@@ -234,6 +246,12 @@ If it be so arrived at, it is stated as follows: "Solely through (his) willing (
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्त उच्यते -सङ्कल्पादेव – इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -241,14 +259,17 @@ If it be so arrived at, it is stated as follows: "Solely through (his) willing (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -263,17 +284,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, in a previous passage, Scripture expressly says, 'He who desires the world of the Fathers, by his mere will the Fathers rise to receive him,' &c. (VIII, 2, 1).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तच्छ्रुतेः – **स यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरस्समुत्तिष्ठन्ति** (छा.८.२.१) इति हि सङ्कल्पादेव पित्रादीनां समुत्थानं श्रूयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because of scriptural statements to that effect." There is the passage: "If he has the desire for the world of fathers, solely through his willing (the truth) the fathers rise up (before him)" (Chhānd. Up. VIII. 2. 1); thus, indeed, through (his) mere willing, the rising up of fathers etc. is declared in the scripture.
 </details>
@@ -284,6 +302,12 @@ For, in a previous passage, Scripture expressly says, 'He who desires the world 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तच्छ्रुतेः – **स यदि पितृलोककामो भवति सङ्कल्पादेवास्य पितरस्समुत्तिष्ठन्ति** (छा.८.२.१) इति हि सङ्कल्पादेव पित्रादीनां समुत्थानं श्रूयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च प्रयत्नान्तर-सापेक्षत्वाभिधायि श्रुत्य्-अन्तरं दृश्यते;
@@ -291,17 +315,14 @@ For, in a previous passage, Scripture expressly says, 'He who desires the world 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And there is no other text declaring the need of effort which would oblige us to define and limit the meaning of the text last quoted.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च प्रयत्नान्तरसापेक्षत्वाभिधायि श्रुत्यन्तरं दृश्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 There is not seen any other scriptural passage which states that there is need of any other effort—
 </details>
@@ -312,6 +333,12 @@ There is not seen any other scriptural passage which states that there is need o
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च प्रयत्नान्तरसापेक्षत्वाभिधायि श्रुत्यन्तरं दृश्यते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 येनास्य **सङ्कल्पाद् एव** इत्य् अवधारणस्य  
@@ -319,6 +346,19 @@ There is not seen any other scriptural passage which states that there is need o
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+by which passage, the exclusive emphasis in "Solely through (his) willing (the truth)" (Ibid.) may be restricted to a definite setting, as in "He is in the form only of a mass of intelligence" (Bṛih. Up. II. 4. 12) (which is explained under Sūtra 7 above).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिससे कि "संकल्पादेव" इस अवधारण वाक्य की "विज्ञानघन एव" की तरह व्यवस्था करनी पड़े।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -334,16 +374,6 @@ There is not seen any other scriptural passage which states that there is need o
 
 राद्धान्ते — **विज्ञान-घन एव इतिवद्** इति — अनेन सङ्गति-विशेषो ऽप्य् अभिप्रेतः ॥ ८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-by which passage, the exclusive emphasis in "Solely through (his) willing (the truth)" (Ibid.) may be restricted to a definite setting, as in "He is in the form only of a mass of intelligence" (Bṛih. Up. II. 4. 12) (which is explained under Sūtra 7 above).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिससे कि "संकल्पादेव" इस अवधारण वाक्य की "विज्ञानघन एव" की तरह व्यवस्था करनी पड़े।
-</details>
 </details>
 
 ## मुक्तस्याकर्मवश्यताया अनेनैव सिद्धिः
@@ -355,9 +385,19 @@ by which passage, the exclusive emphasis in "Solely through (his) willing (the t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9\. And for this very reason without another ruler.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Ata eva chānanyādhipatiḥ (532)**
+
+For that very reason, he has none else as (his) lord.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -369,13 +409,6 @@ by which passage, the exclusive emphasis in "Solely through (his) willing (the t
 
 **अत एव चानन्याधिपतिः** ॥ ४–४–९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Ata eva chānanyādhipatiḥ (532)**
-
-For that very reason, he has none else as (his) lord.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -385,9 +418,22 @@ For that very reason, he has none else as (his) lord.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Since the released soul realises all its wishes, it does not stand under another ruler.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the released (self) has the quality of willing the truth,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्तात्मा सत्यसंकल्प होने से ही
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -406,16 +452,6 @@ Since the released soul realises all its wishes, it does not stand under another
 सत्य-सङ्कल्पत्वोपपादकम् इदं सूत्रं जक्षणादि-व्यापाराणां पुण्य-पाप-रूपत्वेन सङ्कल्प-प्रतिघात-सम्भवान् मोघ-सङ्कल्पत्व-शङ्का-व्युदासेनावधारणस्य सङ्कोच-निरासकं हीदम् ।  
 अक्षरार्थम् आह — **यत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the released (self) has the quality of willing the truth,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुक्तात्मा सत्यसंकल्प होने से ही
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -426,9 +462,22 @@ Because the released (self) has the quality of willing the truth,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For to be under a ruler means to be subject to injunction and prohibition, and to be such is opposed to being free in the realisation of all one's wishes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+for that very reason he has also none else as (his) lord. Indeed, to have another as lord is to be capable of being subject to mandatory and prohibitory commandments.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनन्याधिपति भी है। अन्याधिपतित्व का अर्थ होता है विधि-निषेध योग्यता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -449,16 +498,6 @@ For to be under a ruler means to be subject to injunction and prohibition, and t
 **अन्याधिपतित्वं** विवृणोति — **विधि-निषेधे**ति ।  
 अनन्याधिपतित्व-सत्य-सङ्कल्पत्वयोर् उपपाद्योपपादक-भावं व्यतिरेकेण दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-for that very reason he has also none else as (his) lord. Indeed, to have another as lord is to be capable of being subject to mandatory and prohibitory commandments.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनन्याधिपति भी है। अन्याधिपतित्व का अर्थ होता है विधि-निषेध योग्यता,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -470,9 +509,24 @@ for that very reason he has also none else as (his) lord. Indeed, to have anothe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence Scripture says, 'he is a Self-ruler' (Cḥ. Up. VII, 25).--Here terminates the adhikaraṇa of 'wishes.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, indeed, there is the capability to be subject to mandatory and prohibitory commandments, there is the condition of one's will being obstructed. Hence, solely through the scriptural passage declaring the quality of willing the truth, that he has none else as (his) lord is established. For this very reason, it is stated, "He is his own ruler" (Chhānd. Up. VII. 25. 2). (Note 1272)
+
+> **Note 1272:** To be able to will the truth one must have risen above subjection to the mandates and prohibitions of the Veda; that is, one's will must no longer rely on puṇya for aid, nor be hindered by the effects of sin. In such a state the self is described as devoid of sinfulness (apahatapāpman). Activities which would otherwise give rise to merit or sin do not produce these effects then. This freedom from karma implies that the released self has none else—other than the Brahman—as his lord. (S. P.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विधि-निषेध की योग्यता में सत्य संकल्पता समाप्त हो जाती है [अर्थात् विधि-निषेध के बंधन को मानना ही पराधीनता है, जिस अवस्था में यह बंधन समाप्त हो जाता है वही अनन्याधिपतित्व अर्थात् स्वतंत्रता या मुक्ति की अवस्था होती है] इसलिए सत्यसंकल्पता को बतलाने वाली श्रुति से ही, मुक्तात्मा का अनन्याधिपतित्व भी निश्चित होता है। इसीलिए उसके लिए कहा भी गया है कि "वह स्वतंत्र होता है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -533,18 +587,6 @@ Hence Scripture says, 'he is a Self-ruler' (Cḥ. Up. VII, 25).--Here terminates
 नाप्य् अन्तःकरण-विषयः, अमुख्यत्वाद् आत्म-शब्दस्य, **"यो मनसि तिष्ठन्"** इत्य् अनेन पुनरुक्तत्वाच् च;  
 **"येन धाता गच्छति तेन तेन सह गच्छती"**ति मुक्तस्य परमात्मानुविधान-श्रुति-विरोधश् च;  
 नित्यस्य पर-सापेक्षत्वम् ईश्वर-प्रमिति-नित्य-पदार्थ-गत-परिणामादिषु सर्व-सम्प्रतिपन्नत्वात् सम्भवति ॥ ९ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, indeed, there is the capability to be subject to mandatory and prohibitory commandments, there is the condition of one's will being obstructed. Hence, solely through the scriptural passage declaring the quality of willing the truth, that he has none else as (his) lord is established. For this very reason, it is stated, "He is his own ruler" (Chhānd. Up. VII. 25. 2). (Note 1272)
-
-> **Note 1272:** To be able to will the truth one must have risen above subjection to the mandates and prohibitions of the Veda; that is, one's will must no longer rely on puṇya for aid, nor be hindered by the effects of sin. In such a state the self is described as devoid of sinfulness (apahatapāpman). Activities which would otherwise give rise to merit or sin do not produce these effects then. This freedom from karma implies that the released self has none else—other than the Brahman—as his lord. (S. P.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विधि-निषेध की योग्यता में सत्य संकल्पता समाप्त हो जाती है [अर्थात् विधि-निषेध के बंधन को मानना ही पराधीनता है, जिस अवस्था में यह बंधन समाप्त हो जाता है वही अनन्याधिपतित्व अर्थात् स्वतंत्रता या मुक्ति की अवस्था होती है] इसलिए सत्यसंकल्पता को बतलाने वाली श्रुति से ही, मुक्तात्मा का अनन्याधिपतित्व भी निश्चित होता है। इसीलिए उसके लिए कहा भी गया है कि "वह स्वतंत्र होता है" इत्यादि।
 </details>
 </details>
 

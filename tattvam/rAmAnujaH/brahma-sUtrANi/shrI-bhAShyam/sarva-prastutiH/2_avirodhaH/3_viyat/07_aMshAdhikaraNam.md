@@ -17,9 +17,19 @@ title = "०७ अंशाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 42\. (The soul is) a part, on account of the declarations of difference and otherwise; some also record (that Brahman is of) the nature of slaves, fishermen, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 42. Aṁśo nānāvyapadeśādanyathā chāpi dāśakitavāditvamadhīyata eke (258)
+
+It (viz., the individual self) is a part (of the Brahman), because distinction (of it from the Brahman) is taught and what is otherwise (i.e., because non-distinction also is taught). Moreover, some schools declare in their scriptures that He (i.e., the Brahman) is fishermen, gamblers etc.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०७ अंशाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **अंशो नाना-व्यपदेशाद् अन्यथा चापि दाश-कितवादित्वम् अधीयत एके** ॥ 2-3-42 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 42. Aṁśo nānāvyapadeśādanyathā chāpi dāśakitavāditvamadhīyata eke (258)
-
-It (viz., the individual self) is a part (of the Brahman), because distinction (of it from the Brahman) is taught and what is otherwise (i.e., because non-distinction also is taught). Moreover, some schools declare in their scriptures that He (i.e., the Brahman) is fishermen, gamblers etc.
 </details>
 </details>
 
@@ -49,9 +52,17 @@ It (viz., the individual self) is a part (of the Brahman), because distinction (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras have declared that the individual soul is an agent, and as such dependent on the highest Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the power of being the agent of actions which belongs to the individual self is dependent upon the Supreme Being.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -77,11 +88,6 @@ The Sūtras have declared that the individual soul is an agent, and as such depe
 तर्हि राज-भृत्यादिवद् अत्यन्त-भेदो जीव-परयोः स्यात्,  
 तस्माद् अभेद-श्रुतयो "नर-पतिर् एव सर्व-लोक" इति-वद् औपचारिक्य इति शङ्क्य सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the power of being the agent of actions which belongs to the individual self is dependent upon the Supreme Being.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -94,9 +100,17 @@ It has been stated above that the power of being the agent of actions which belo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The following question now arises – Is the individual soul absolutely different from Brahman? or is it nothing else than Brahman itself in so far as under the influence of error? or is it Brahman in so far as determined by a limiting adjunct (upādhi)? or is it a part (aṁsa) of Brahman?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now the doubt is raised whether this individual self is entirely distinct from the Supreme Being (as the Naiyāyikas believe), or whether it is the Brahman Himself that is subject to illusion (as Śaṅkara teaches), or whether it is the Brahman Himself that is characterised by limiting adjuncts (as Bhāskara holes), or whether it is a part (or aṁśa) of the Brahman.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -121,11 +135,6 @@ The following question now arises – Is the individual soul absolutely differen
 यदा पक्षान्तरेषु तद्-उपपत्तिस् तदा तेष्व् अन्यतमः परिग्राह्यः,  
 यदा विशेषणतयांशत्वे तद्-उपपत्तिस् तदा तद् एव परिग्राह्यम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now the doubt is raised whether this individual self is entirely distinct from the Supreme Being (as the Naiyāyikas believe), or whether it is the Brahman Himself that is subject to illusion (as Śaṅkara teaches), or whether it is the Brahman Himself that is characterised by limiting adjuncts (as Bhāskara holes), or whether it is a part (or aṁśa) of the Brahman.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -135,9 +144,22 @@ Now the doubt is raised whether this individual self is entirely distinct from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt on this point is due to the disagreement of the scriptural texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+From the contradiction among scriptural passages, this doubt arises.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव का कर्तृत्व, परमपुरुषायत्त है, यह बतलाया गया अब विचार करते हैं कि जीव परमात्मा से अत्यंत भिन्न है, अथवा अज्ञानाच्छन्न भ्रांत ब्रह्म ही है, अथवा उपाधिपरिच्छिन्न ब्रह्म है, अथवा ब्रह्म का अंश है ? ऐसा संशय परस्पर भिन्न श्रुतियों के आधार पर होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -156,16 +178,6 @@ The doubt on this point is due to the disagreement of the scriptural texts.
 कः संशय-हेतुर् इत्य् अत्राह - **श्रुती**ति ।  
 वादि-विप्रतिपत्तेर् अपि श्रुति-विप्रतिपत्ति-मूलत्वाच् छ्रुति-विप्रतिपत्तिर् एवात्र हेतुतयोक्ता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-From the contradiction among scriptural passages, this doubt arises.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव का कर्तृत्व, परमपुरुषायत्त है, यह बतलाया गया अब विचार करते हैं कि जीव परमात्मा से अत्यंत भिन्न है, अथवा अज्ञानाच्छन्न भ्रांत ब्रह्म ही है, अथवा उपाधिपरिच्छिन्न ब्रह्म है, अथवा ब्रह्म का अंश है ? ऐसा संशय परस्पर भिन्न श्रुतियों के आधार पर होता है।
-</details>
 </details>
 
 ## अधिकरणस्य पौनरुक्त्यशङ्का – परिहारौ
@@ -178,9 +190,17 @@ From the contradiction among scriptural passages, this doubt arises.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this whole matter has already been decided under Sū. II, 1, 22.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तदन्यत्वमारंभण" "अधिकं तु भेदनिर्देशात्" इत्यादि दोनों सूत्रों में ही इस विषय का निर्णय हो चुका था।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -192,11 +212,6 @@ But this whole matter has already been decided under Sū. II, 1, 22.
 
 अधिकरणस्य पौनरुक्त्यं शङ्कते - **नन्व्** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तदन्यत्वमारंभण" "अधिकं तु भेदनिर्देशात्" इत्यादि दोनों सूत्रों में ही इस विषय का निर्णय हो चुका था।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -207,9 +222,24 @@ But this whole matter has already been decided under Sū. II, 1, 22.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 True. But as a difficulty presents itself on the ground of the conflicting nature of the texts – some asserting the difference and some the unity of the individual soul and Brahman – the matter is here more specially decided by its being proved that the soul is a part of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be asked whether this subject was not conclusively dealt with under the following aphorisms: "The identity of the world with Him is made out from the passage marked by the word, 'ārambhaṇa,' and other like passages" (Ved. Sūt. II. 1. 15); and "(The Brahman) is, however, other (than the individual self), on account of the difference (between them) which is taught (in the scriptures)" (Ibid. II. 1. 22). True (i.e., it was SO determined). That very conclusion is questioned through the contradiction among scriptural passages in regard to distinction and oneness (between the individual self and the Brahman); and it is specifically settled here by declaring that the individual self is a part of the Brahman.1015 Indeed, so long as it is not decided that the individual self is a part of the Brahman, so long the propositions that the individual self is not distinct from the Brahman and that the Brahman is other than that (individual self) are not established.
+
+> **Note 1015:** Under Ved. Sūt. (II. 1. 15), non-distinction has been proved by assuming that the words denotative of the body also reach up to the denotation of the self animating the body. Under II. 1. 22, non-distinction has been proved on the basis of the same assumption. Now this assumption is being questioned. The distinction and non-distinction taught in the scriptures as existing between the Brahman and the sel: may be explained in other wa is. Here it is shown that both the teachings cannot be widerstood as primarily signi- f an except on the basis of the self being an aṁśa of the Brahman. The term, 'aṁśa', loosely rendered as 'part', is latlater on clearly defined as being a mode which cannot exist apart from the possessor of the mode.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ठीक है, अब परस्पर भिन्न श्रुति वाक्यों के अनुसार संशय उपस्थित करके, जीव की ब्रह्मांशता का समर्थन करके विशेष निर्णय करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -233,18 +263,6 @@ True. But as a difficulty presents itself on the ground of the conflicting natur
 तत्र शरीर-वाचि-शब्दस्य शरीरि-पर्यन्ताभिधानम् अयुक्तम् - आकृत्य्-अधिकरण-न्यायाविषयत्वाद् इत्याक्षिप्यांशत्वोपपादन-मुखेन शरीर-वाचि-शब्दस्य शरीरि-पर्यन्ताभिधानम् उपपाद्य  
 तत उभय-व्यपदेश-मुख्यत्वम् इह निर्णीयत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be asked whether this subject was not conclusively dealt with under the following aphorisms: "The identity of the world with Him is made out from the passage marked by the word, 'ārambhaṇa,' and other like passages" (Ved. Sūt. II. 1. 15); and "(The Brahman) is, however, other (than the individual self), on account of the difference (between them) which is taught (in the scriptures)" (Ibid. II. 1. 22). True (i.e., it was SO determined). That very conclusion is questioned through the contradiction among scriptural passages in regard to distinction and oneness (between the individual self and the Brahman); and it is specifically settled here by declaring that the individual self is a part of the Brahman.1015 Indeed, so long as it is not decided that the individual self is a part of the Brahman, so long the propositions that the individual self is not distinct from the Brahman and that the Brahman is other than that (individual self) are not established.
-
-> **Note 1015:** Under Ved. Sūt. (II. 1. 15), non-distinction has been proved by assuming that the words denotative of the body also reach up to the denotation of the self animating the body. Under II. 1. 22, non-distinction has been proved on the basis of the same assumption. Now this assumption is being questioned. The distinction and non-distinction taught in the scriptures as existing between the Brahman and the sel: may be explained in other wa is. Here it is shown that both the teachings cannot be widerstood as primarily signi- f an except on the basis of the self being an aṁśa of the Brahman. The term, 'aṁśa', loosely rendered as 'part', is latlater on clearly defined as being a mode which cannot exist apart from the possessor of the mode.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ठीक है, अब परस्पर भिन्न श्रुति वाक्यों के अनुसार संशय उपस्थित करके, जीव की ब्रह्मांशता का समर्थन करके विशेष निर्णय करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,9 +273,22 @@ It may, however, be asked whether this subject was not conclusively dealt with u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As long as this decision remains unsettled, the conclusions arrived at under the two Sūtras referred to, viz. that the soul is non-different from Brahman and that Brahman is 'additional' to the soul, are without a proper basis.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at through reasoning? That it (namely, the individual self) is entirely distinct (from the Brahman) Why?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जब तक जीव की ब्रह्मांशता का निर्णय नहीं किया जाता, तब तक उसकी ब्रह्म से अनन्यता या उससे श्रेष्ठता, सिद्ध नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -279,16 +310,6 @@ As long as this decision remains unsettled, the conclusions arrived at under the
 प्रभा-प्रभावतोर् इवापृथक्-सिद्धांशाशित्व-निर्णयेन जगद्-ब्रह्मणोर् अनन्यत्व-सिद्धिः,  
 विशेषणतयांशत्व-निर्णयेन विलक्षणत्व-सिद्धिर् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at through reasoning? That it (namely, the individual self) is entirely distinct (from the Brahman) Why?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जब तक जीव की ब्रह्मांशता का निर्णय नहीं किया जाता, तब तक उसकी ब्रह्म से अनन्यता या उससे श्रेष्ठता, सिद्ध नहीं हो सकती।
-</details>
 </details>
 
 ## हेतूपन्यासपूर्वकः पूर्वपक्षः
@@ -299,6 +320,14 @@ What is it that is properly arrived at through reasoning? That it (namely, the i
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकार में से जीव का कौन सा रूप हो सकता है?
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -313,11 +342,6 @@ What is it that is properly arrived at through reasoning? That it (namely, the i
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **किं तावद्** इत्यादि - अंश-वादिनम् अत्यन्त-भेद-वादी दूषयति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकार में से जीव का कौन सा रूप हो सकता है?
 </details>
 </details>
 
@@ -354,17 +378,14 @@ What is it that is properly arrived at through reasoning? That it (namely, the i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let it then first be said that the soul is absolutely different from Brahman, since texts such as 'There are two, the one knowing, the other not knowing, both unborn, the one strong, the other weak' (Śvet. Up. I, 9) declare their difference.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ज्ञाज्ञौ द्वावजावीशनीशौ** (श्वे.१.९) इत्यादिभेदनिर्देशात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Fecause distinction. between them is taught in the following among other such scriptural passages: "The two unborn, who are the Intelligent and the ignorant, are the Lord and non-Lord" (Śvet. Up. I. 9).
 </details>
@@ -375,6 +396,12 @@ Fecause distinction. between them is taught in the following among other such sc
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**ज्ञाज्ञौ द्वावजावीशनीशौ** (श्वे.१.९) इत्यादिभेदनिर्देशात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञाज्ञयोर् अभेद-श्रुतयस् तु "अग्निना सिञ्चेत्" इति विरुद्धार्थ-प्रतिपादनाद् औपचारिक्यः।
@@ -382,17 +409,14 @@ Fecause distinction. between them is taught in the following among other such sc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts which maintain the non-difference of a being which is knowing and another which is not knowing, if taken literally, convey a contradiction – as if one were to say, 'Water the ground with fire'!-and must therefore be understood in some secondary metaphorical sense.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्ञाज्ञयोरभेदश्रुतयस्तु अग्निना सिञ्चेत् इति विरुद्धार्थप्रतिपादनादौपचारिक्यः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The scriptural passages which speak of non-distinction between the Intelligent and ignorant beings have a figurative significar:ce, because they denote contradictory meanings like the sentence, "One should sprinkle (water) with fire ".
 </details>
@@ -400,6 +424,12 @@ The scriptural passages which speak of non-distinction between the Intelligent a
 <details><summary>ललित-कृष्णः</summary>
 
 ज्ञ और अज्ञ की अभिन्नता को बतलाने वाले वाक्य तो "अग्नि से सींचता है" के समान विरुद्धार्थं प्रतिपादक भौपचारिक मात्र हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञाज्ञयोरभेदश्रुतयस्तु अग्निना सिञ्चेत् इति विरुद्धार्थप्रतिपादनादौपचारिक्यः।
 </details>
 </details>
 
@@ -414,9 +444,24 @@ The scriptural passages which speak of non-distinction between the Intelligent a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To hold that the individual soul is a part of Brahman does not explain matters; for by a 'part' we understand that which constitutes part of the extension of something. If, then, the soul occupied part of the extension of Brahman, all its imperfections would belong to Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This proposition also, that the individual self is a part of the Brahman, does not hold good at all. Indeed, the word, 'part' (or 'aṁśa'), denotes a portion (or division) of a thing. If the individual self is a portion of the Brahman, then the evils appertaining to it will attach to the Brahman. Nor can the theory that the individual self is a bit cut off from the Brahman appropriately bring out its being a part, because the Brahman is incapable of being cut up, and because also that will lead to the errors stated above (namely, the imperfections of the individual self getting attached to the Brahman). Therefore, in the case of that (individual self) which is entirely distinct from Him, it is impossible to demonstrate that it is a part of Him.
+
+Or again it may be said (as by Śaṅkara) that the Brahman that is subject to illusion is the individual self. Why? Because the Brahman is taught to be the individual self in the following and other such scriptural passages: 'That thou art" (Chhānd. Up. VI. 8. 7); and "This self is the Brahman" (Bṛih. Up. IV. 4. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव, ब्रह्म का अंश है, यह बात भी सहज साध्य नहीं है एक वस्तु की, एक स्थानीय वस्तु को ही अंश शब्द से निर्देश किया जाता है इस प्रकार जीव की ब्रह्म कदेशता सिद्ध होती है, जिससे कि एक देशस्थानीय जीव के दोष, ब्रह्म में भी हो सकते हैं। जीव, ब्रह्म के खंड के रूप में अंश माना गया हो सो बात नहीं है, ब्रह्म का खंड तो किया ही नहीं जा सकता वह तो अखंड है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -433,18 +478,6 @@ To hold that the individual soul is a part of Brahman does not explain matters; 
 
 **ब्रह्मणो ऽंश** इति - विशेष्यैक-देश-रूपांश-पक्षे दूषणम् इदम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This proposition also, that the individual self is a part of the Brahman, does not hold good at all. Indeed, the word, 'part' (or 'aṁśa'), denotes a portion (or division) of a thing. If the individual self is a portion of the Brahman, then the evils appertaining to it will attach to the Brahman. Nor can the theory that the individual self is a bit cut off from the Brahman appropriately bring out its being a part, because the Brahman is incapable of being cut up, and because also that will lead to the errors stated above (namely, the imperfections of the individual self getting attached to the Brahman). Therefore, in the case of that (individual self) which is entirely distinct from Him, it is impossible to demonstrate that it is a part of Him.
-
-Or again it may be said (as by Śaṅkara) that the Brahman that is subject to illusion is the individual self. Why? Because the Brahman is taught to be the individual self in the following and other such scriptural passages: 'That thou art" (Chhānd. Up. VI. 8. 7); and "This self is the Brahman" (Bṛih. Up. IV. 4. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव, ब्रह्म का अंश है, यह बात भी सहज साध्य नहीं है एक वस्तु की, एक स्थानीय वस्तु को ही अंश शब्द से निर्देश किया जाता है इस प्रकार जीव की ब्रह्म कदेशता सिद्ध होती है, जिससे कि एक देशस्थानीय जीव के दोष, ब्रह्म में भी हो सकते हैं। जीव, ब्रह्म के खंड के रूप में अंश माना गया हो सो बात नहीं है, ब्रह्म का खंड तो किया ही नहीं जा सकता वह तो अखंड है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -455,19 +488,22 @@ Or again it may be said (as by Śaṅkara) that the Brahman that is subject to i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can the soul be a part of Brahman if we take 'part' to mean a _piece_ (khaṇḍa); for Brahman does not admit of being divided into pieces, and moreover, the difficulties connected with the former interpretation would present themselves here also.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च ब्रह्मखण्डो जीव इत्यंशत्वोपपत्तिः, खण्डनानर्हात्वाद्ब्रह्मणः प्रागुक्तदोषप्रसङ्गाच्च।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 खंड मानने से तो निश्चित ही उक्त दोष का प्रसंग होगा ही।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च ब्रह्मखण्डो जीव इत्यंशत्वोपपत्तिः, खण्डनानर्हात्वाद्ब्रह्मणः प्रागुक्तदोषप्रसङ्गाच्च।
 </details>
 </details>
 
@@ -478,9 +514,12 @@ Nor can the soul be a part of Brahman if we take 'part' to mean a _piece_ (kha�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That something absolutely different from something else should yet be a part of the latter cannot in fact be proved.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -500,9 +539,19 @@ That something absolutely different from something else should yet be a part of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Or else let it be said that the soul is Brahman affected by error (bhrama). For this is the teaching of texts such as 'Thou art that'; 'this Self is Brahman.' Those texts, on the other hand, which declare the difference of the two merely restate what is already established by perception and the other means of knowledge, and therefore are shown, by those texts the purport of which it is to teach non-duality not established by other means, to lie – like perception and the other means of knowledge themselves – within the sphere of Nescience.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural passages which speak of distinctions, however, restate things established by perception and the other means of knowledge; hence, it is declared that, like perception etc., they (i.e., such passages) are included in ignorance- (declared, that is) by means of scriptural passages which deal with non-dualism that cannot be established otherwise (and is self-established).1016
+
+> **Note 1016:** Under Ved. Sūt. (I. 1.1), at the commencement of the Mahāpūrvapakṣha (or 'the Great Objection '). Rāmānuja sets out how, according to the Advaitins, the cessation of distinctions, which is contrary to perception, arises out of knowledge derived from the scripture. The argument runs : "When there is contradiction between two means of knowledge, then, that one happens to be stultified the logical outcome of which it is possible to realise otherwise; while that other happens to be the stultifier (the logical result of) which cannot be otherwise established, and is, moreover singular and undoubted.' (Vol. I. p. 30) What cannot be established by other means is self-established, and at the same time it sublates what is established by other means.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -521,13 +570,6 @@ Or else let it be said that the soul is Brahman affected by error (bhrama). For 
 **यद् वे**ति ।  
 अद्वैते षड्विध-तात्पर्य-लिङ्ग-सम्भवाद् द्वैतान्यथा-सिद्धेश् च ब्रह्मैव जीव इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural passages which speak of distinctions, however, restate things established by perception and the other means of knowledge; hence, it is declared that, like perception etc., they (i.e., such passages) are included in ignorance- (declared, that is) by means of scriptural passages which deal with non-dualism that cannot be established otherwise (and is self-established).1016
-
-> **Note 1016:** Under Ved. Sūt. (I. 1.1), at the commencement of the Mahāpūrvapakṣha (or 'the Great Objection '). Rāmānuja sets out how, according to the Advaitins, the cessation of distinctions, which is contrary to perception, arises out of knowledge derived from the scripture. The argument runs : "When there is contradiction between two means of knowledge, then, that one happens to be stultified the logical outcome of which it is possible to realise otherwise; while that other happens to be the stultifier (the logical result of) which cannot be otherwise established, and is, moreover singular and undoubted.' (Vol. I. p. 30) What cannot be established by other means is self-established, and at the same time it sublates what is established by other means.
-</details>
 </details>
 
 ## उपहितब्रह्मणो जीवत्ववादेन पूर्वः पक्षः
@@ -540,23 +582,14 @@ The scriptural passages which speak of distinctions, however, restate things est
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Or let it be assumed, in the third place, that the individual soul is Brahman as determined by a beginningless limiting adjunct (upādhi). For it is on this ground that Scripture teaches the Self to be Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथवा ब्रह्मैवानाद्युपाध्यवच्छिन्नं जीवः ।  
-कुतः, तत एव ब्रह्मात्मभावोपदेशात्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**अथवे**ति - प्रमाण-प्रमेय-व्यवस्थानुपपत्तिश् च गर्भिता ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Or again it may be said (as by Bhāskara) that the Brahman Himself who is limited by beginningless limiting conditions is the individual self. Why? Because it is taught that by reason of this alone the Brahman becomes the individual self. And it is not possible to say that these limiting conditions are manufactured by illusion, because then definite fixity with regard to bondage and final release etc. will not appropriately result.
 
@@ -569,6 +602,18 @@ If it be so arrived at, it is stated in reply as follows. : that it (viz., the i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अथवा ब्रह्मैवानाद्युपाध्यवच्छिन्नं जीवः ।  
+कुतः, तत एव ब्रह्मात्मभावोपदेशात्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**अथवे**ति - प्रमाण-प्रमेय-व्यवस्थानुपपत्तिश् च गर्भिता ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चायम् उपाधिर् भ्रान्ति-परिकल्पित इति वक्तुं शक्यम्, बन्ध-मोक्षादि-व्यवस्थानुपपत्तेः – इति॥
@@ -576,9 +621,12 @@ If it be so arrived at, it is stated in reply as follows. : that it (viz., the i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that upādhi must not be said to be a mere erroneous imagination, for on that view the distinction of bondage, release, and so on, would be impossible.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -596,14 +644,17 @@ And that upādhi must not be said to be a mere erroneous imagination, for on tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-एवं प्राप्तेऽभिधीयते ब्रह्मांश इति।
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 इस पर स्वमत प्रकट करते हैं कि-जीव, ब्रह्म का अंश ही है, ऐसा उन दोनों की एकता बतलाने वाले वाक्यों से ही ज्ञात होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं प्राप्तेऽभिधीयते ब्रह्मांश इति।
 </details>
 </details>
 
@@ -627,9 +678,12 @@ And that upādhi must not be said to be a mere erroneous imagination, for on tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against all these views the Sūtra declares that the soul is a part of Brahman; since there are declarations of difference and also 'otherwise,' i.e. declarations of unity.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -659,19 +713,22 @@ Against all these views the Sūtra declares that the soul is a part of Brahman; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To the former class belong all those texts which dwell on the distinction of the creator and the creature, the ruler and the ruled, the all-knowing and the ignorant, the independent and the dependent, the pure and the impure, that which is endowed with holy qualities and that which possesses qualities of an opposite kind, the lord and the dependent.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नानात्वव्यपदेशस्तावत्स्रष्टृत्व सृज्यत्वनियन्तृत्वनियाम्यत्वसर्वज्ञत्वाज्ञत्वस्वाधीनत्वपराधीनत्वशुद्धत्वाशुद्धत्वकल्याणगुणाकरत्व तद्विपरीतत्वपतित्वशेषत्वादिभिर्दृश्यते ।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 द्वैत और अद्वैत दोनों का ही वर्णन मिलता है। भेद के वर्णन में, सृष्टि कर्तृत्व - सृज्यत्व, नियंतृत्व-नियाम्यत्व, सर्वज्ञत्व - अज्ञत्व, स्वाधीनत्वपराधीनत्व, शुद्धत्व - अशुद्धत्व, कल्याण गुणाकरत्व-पतित्व और शेषत्व आदि विपरीत भावनायें पाई जाती हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नानात्वव्यपदेशस्तावत्स्रष्टृत्व सृज्यत्वनियन्तृत्वनियाम्यत्वसर्वज्ञत्वाज्ञत्वस्वाधीनत्वपराधीनत्वशुद्धत्वाशुद्धत्वकल्याणगुणाकरत्व तद्विपरीतत्वपतित्वशेषत्वादिभिर्दृश्यते ।
 </details>
 </details>
 
@@ -682,19 +739,22 @@ To the former class belong all those texts which dwell on the distinction of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To the latter class belong such texts as 'Thou art that' and 'this Self is Brahman.'
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That is, the teaching regarding non-distinction also is seen declared in the following and other such passages:- "That thou art" (Chhānd. Up. VI. 8. 7); and "This self is the Brahman" (Bṛih. Up. IV. 4. 5).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यथा च अभेदेन व्यपदेशोऽपि **तत्त्वमसि** (छा.६.१०.३) **अयमात्मा ब्रह्म** (बृ.६.४.५) इत्यादिभिर्दृश्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That is, the teaching regarding non-distinction also is seen declared in the following and other such passages:- "That thou art" (Chhānd. Up. VI. 8. 7); and "This self is the Brahman" (Bṛih. Up. IV. 4. 5).
 </details>
 </details>
 
@@ -705,9 +765,12 @@ That is, the teaching regarding non-distinction also is seen declared in the fol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Some persons even record that Brahman is of the nature of slaves, fishermen, and so on.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -726,17 +789,14 @@ Some persons even record that Brahman is of the nature of slaves, fishermen, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Ātharvaṇikas, that is to say, have the following text,' Brahman are the slaves. Brahman are these fishers,' and so on;
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ब्रह्मदाशाब्रह्मदासा ब्रह्मेमे कितवाः** (आथ.सं.उ) इत्याथर्वणिका ब्रह्मणो दाशकितवादित्वमप्यधीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Moreover, some schools declare (in their scriptures) that He is fishermen, gamblers etc." In the following passage-"The fishermen are the Brahman, the slaves are the Brahman, the gamblers are the Brahman" (Saṁhitopaniṣhad)-the Atharvanikas declare also that the Brahman is fishermen, gamblers etc. And therefore non-distinction is taught there as extending to all individual selves; this is the meaning.
 </details>
@@ -747,6 +807,12 @@ The Ātharvaṇikas, that is to say, have the following text,' Brahman are the s
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**ब्रह्मदाशाब्रह्मदासा ब्रह्मेमे कितवाः** (आथ.सं.उ) इत्याथर्वणिका ब्रह्मणो दाशकितवादित्वमप्यधीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ततश् च सर्व-जीव-व्यापित्वेनाभेदो व्यपदिश्यत इत्य् अर्थः।
@@ -754,9 +820,12 @@ The Ātharvaṇikas, that is to say, have the following text,' Brahman are the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as Brahman there is said to comprise within itself all individual souls, the passage teaches general non-difference of the Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -778,9 +847,17 @@ and as Brahman there is said to comprise within itself all individual souls, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order, then, that texts of both these classes may be taken in their primary, literal sense, we must admit that the individual soul is a part of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, in order that both distinction and non-distinction may be established in their primary significance, it has to be admitted that this individual self is a part of the Brahman.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -796,11 +873,6 @@ In order, then, that texts of both these classes may be taken in their primary, 
 **ततश् चे**ति - उत्कृष्टैः सामानाधिकरण्ये अभेदस्यौपचारिकत्व-शङ्का स्यात्;  
 इह तु दाश-कितवादि-निकृष्ट-सामानाधिकरण्यम् अभेदस्य तात्त्विकत्वं द्योतयतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, in order that both distinction and non-distinction may be established in their primary significance, it has to be admitted that this individual self is a part of the Brahman.
-</details>
 </details>
 
 ## भेदव्यपदेशानामन्यथासिद्धत्वशङ्कापरिहारौ
@@ -814,9 +886,22 @@ In this manner, in order that both distinction and non-distinction may be establ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it a fact that the declarations of difference refer to matters settled by other means of knowledge, such as perception and so on, and on that account are mere reiterations of something established otherwise (in consequence of which they would have no original proving force of their own, and would be sublated by the texts declaring non-duality). For the fact that the soul is created by Brahman, is ruled by it, constitutes its body, is subordinate to it, abides in it, is preserved by it, is absorbed by it, stands to it in the relation of a meditating devotee, and through its grace attains the different ends of man, viz. religious duty, wealth, pleasure and final release – all this and what is effected thereby, viz. the distinction of the soul and Brahman, does not fall within the cognisance of perception and the other means of proof, and hence is not established by something else.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it should not be said that the teachings relating to distinctions deal with things which are established by perception etc., and are therefore of 'the nature of (mere restatements of) what is established otherwise (than through such declarations). (For) there are the following characteristics of the individual self: that it is created by the Brahman, is controlled by Him, forms His body, is His liege, has Him as its support, is protected by Him, is absorbed by Him, is His worshipper, attains the aims of life which are duty, wealth, desire and final release and which are all obtained through His favour the distinctions between the individual self and the Brahman are due to those (characteristics). Owing to these (i.e., the characteristics of the self and the distinctions based on them between it and the Brahman) not falling within the range of perception etc., they are not established by other means of knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह नहीं कह सकते कि प्रत्यक्ष में दीखने वाले भेद अकारण हैंक्यों कि ब्रह्म की सृज्यता, ब्रह्म की नियामकता, ब्रह्म की देहता ब्रह्मांगता, ब्रह्म की पाल्यता, ब्रह्म की संहारकता तथा ब्रह्मोपासना और ब्रह्मानुग्रह से प्राप्त धर्म-अर्थ-काम-मोक्ष रूप पुरुषार्थ और उससे होने वाला जीव ब्रह्म का भेद तो प्रत्यक्ष आदि प्रमाणों का विषय नहीं है, इसलिए अकारण नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -835,16 +920,6 @@ Nor is it a fact that the declarations of difference refer to matters settled by
 
 परोक्तान्यथा-सिद्धिम् अनूद्य दूषयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it should not be said that the teachings relating to distinctions deal with things which are established by perception etc., and are therefore of 'the nature of (mere restatements of) what is established otherwise (than through such declarations). (For) there are the following characteristics of the individual self: that it is created by the Brahman, is controlled by Him, forms His body, is His liege, has Him as its support, is protected by Him, is absorbed by Him, is His worshipper, attains the aims of life which are duty, wealth, desire and final release and which are all obtained through His favour the distinctions between the individual self and the Brahman are due to those (characteristics). Owing to these (i.e., the characteristics of the self and the distinctions based on them between it and the Brahman) not falling within the range of perception etc., they are not established by other means of knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह नहीं कह सकते कि प्रत्यक्ष में दीखने वाले भेद अकारण हैंक्यों कि ब्रह्म की सृज्यता, ब्रह्म की नियामकता, ब्रह्म की देहता ब्रह्मांगता, ब्रह्म की पाल्यता, ब्रह्म की संहारकता तथा ब्रह्मोपासना और ब्रह्मानुग्रह से प्राप्त धर्म-अर्थ-काम-मोक्ष रूप पुरुषार्थ और उससे होने वाला जीव ब्रह्म का भेद तो प्रत्यक्ष आदि प्रमाणों का विषय नहीं है, इसलिए अकारण नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -854,17 +929,14 @@ Again, it should not be said that the teachings relating to distinctions deal wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is therefore not true that the texts declaring the creation of the world, and so on, are mere reiterations of differences established by other means of authoritative knowledge, and hence have for their purport to teach things that are false.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो न जगत्सृष्ट्यादिवादिनीनां प्रमाणान्तरसिद्धभेदानुवादेन मिथ्यार्थोपदेशपरत्वम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, scriptural passages which relate to the creation of the world etc. cannot (be said to) be concerned with teaching false doctrines because of restating the distinctions established by other means of knowledge.
 </details>
@@ -872,6 +944,12 @@ Therefore, scriptural passages which relate to the creation of the world etc. ca
 <details><summary>ललित-कृष्णः</summary>
 
 जगत् की सृष्टि आदि को बतलाने वाली श्र ुतियाँ, अभेद परक श्रुतियों के समक्ष, केवल कथन मात्र हैं, यह बात उक्त वर्णन में सिद्ध नहीं होती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो न जगत्सृष्ट्यादिवादिनीनां प्रमाणान्तरसिद्धभेदानुवादेन मिथ्यार्थोपदेशपरत्वम् ।
 </details>
 </details>
 
@@ -889,9 +967,24 @@ Therefore, scriptural passages which relate to the creation of the world etc. ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 [Nor will it do to say that the texts declaring duality teach what indeed is not established by other means of knowledge but is erroneous.] 'Brahman conceives the thought of differentiating itself, forms the resolution of becoming many, and accordingly creates the ether and the other elements, enters into them as individual soul, evolves all the different forms and names, takes upon himself all the pleasures and pains which spring from experiencing the infinite multitude of objects thus constituted, abides within and inwardly rules all beings, recognises itself in its jīva-condition to be one with the universal causal Brahman, and finally accomplishes its release from the saṁsāra and the body of sacred doctrine by which this release is effected'--all this the Veda indeed declares, but its real purport is that all this is only true of a Brahman under the influence of an illusion, and therefore is unreal!--while at the same time Brahman is defined as that the essential nature of which is absolutely pure intelligence! Truly, if such were the purport of the Veda, what more would the Veda be than the idle talk of a person out of his mind!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It cannot be that delusion is taught to the Brahman, whose essential nature is pure intelligence, that is indivisible and uniform, doing the following actions: constant meditation to the effect that He is other than Himself; creation of the spatial ether etc. after willing to become manifold; entering therein as the individual self; differentiation of the wonderful and varied names and forms; attaining pains and pleasures due to the experience of endless objects of sense caused by those (differentiations); being seated in those (selves) without Himself becoming the enjoyer, becoming their internal ruler through controlling them; Himself having become the individual self, constant meditation on it as the causal Brahman; getting finally released from (the bondage of) saṁsāra; and promulgating the śāstras that teach that (final release). If it were so, then that (teaching) will come to be the confused talk of a mad man.1017
+
+> **Note 1017:** Rāmānuja's reply to the argument that non-distinction is proved because it is not established by other means is twofold, First, the distinction between the individual self and the Brahman also cannot be established by other means. Secondly, it is conceded that the Vedic teaching about the creation of the world etc. cannot be established by other means. But it is also a delusion from the point of view of the highest order of reality. So the Veda, which is supposed to remove error, must be regarded as teaching delusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और न अखंड एक रस चिन्मात्र, स्वरूप ब्रह्म के साथ, जीवात्मा की अतिसूक्ष्म भिन्नता, अनेक रूपों में आविर्भूत होने के लिए संकल्पपूर्विका आकाश आदि की सृष्टि, जीवभाव से उनमें प्रवेश, विचित्र नाम रूपों की अभिव्यक्ति, उस अभिव्यक्ति के फलस्वरूप होने वाली विषयानुभवजनित सुख दुःख आदि दुविधायें, अभोक्तारूप से जीव में स्थिति और सर्वान्तर्यामी रूप से उनकी नियामकता, जीव का अपने में कारण रूपी ब्रह्मात्मभाव का अनुसंधान संसार का मोक्ष, आदि के उपदेश देने वाले शास्त्रों के कर्ता को भ्रामक उपदेश देने वाला नहीं कह सकते, ऐसा कहना तो पागल का प्रलाप मात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -918,18 +1011,6 @@ Therefore, scriptural passages which relate to the creation of the world etc. ca
 अपच्छेद-न्यायाद् भेद-श्रुति-बाधश् चेन् न — अनियत-विरोध-पौर्वापर्य-विषयो ऽपच्छेद-न्यायो नियत-विरोध-पौर्वापर्य्येषु न हि प्रवर्तते,  
 विरोधाधिकरण-न्यायात् पूर्वम् एव प्रबलम् इति पुरस्ताद् एवोक्तम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It cannot be that delusion is taught to the Brahman, whose essential nature is pure intelligence, that is indivisible and uniform, doing the following actions: constant meditation to the effect that He is other than Himself; creation of the spatial ether etc. after willing to become manifold; entering therein as the individual self; differentiation of the wonderful and varied names and forms; attaining pains and pleasures due to the experience of endless objects of sense caused by those (differentiations); being seated in those (selves) without Himself becoming the enjoyer, becoming their internal ruler through controlling them; Himself having become the individual self, constant meditation on it as the causal Brahman; getting finally released from (the bondage of) saṁsāra; and promulgating the śāstras that teach that (final release). If it were so, then that (teaching) will come to be the confused talk of a mad man.1017
-
-> **Note 1017:** Rāmānuja's reply to the argument that non-distinction is proved because it is not established by other means is twofold, First, the distinction between the individual self and the Brahman also cannot be established by other means. Secondly, it is conceded that the Vedic teaching about the creation of the world etc. cannot be established by other means. But it is also a delusion from the point of view of the highest order of reality. So the Veda, which is supposed to remove error, must be regarded as teaching delusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और न अखंड एक रस चिन्मात्र, स्वरूप ब्रह्म के साथ, जीवात्मा की अतिसूक्ष्म भिन्नता, अनेक रूपों में आविर्भूत होने के लिए संकल्पपूर्विका आकाश आदि की सृष्टि, जीवभाव से उनमें प्रवेश, विचित्र नाम रूपों की अभिव्यक्ति, उस अभिव्यक्ति के फलस्वरूप होने वाली विषयानुभवजनित सुख दुःख आदि दुविधायें, अभोक्तारूप से जीव में स्थिति और सर्वान्तर्यामी रूप से उनकी नियामकता, जीव का अपने में कारण रूपी ब्रह्मात्मभाव का अनुसंधान संसार का मोक्ष, आदि के उपदेश देने वाले शास्त्रों के कर्ता को भ्रामक उपदेश देने वाला नहीं कह सकते, ऐसा कहना तो पागल का प्रलाप मात्र है।
-</details>
 </details>
 
 ## उपहितब्रह्मजीववादस्य निरासः
@@ -942,9 +1023,22 @@ It cannot be that delusion is taught to the Brahman, whose essential nature is p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor finally is there any good in the theory of the soul being Brahman in so far as determined by a limiting adjunct. For this view also is in conflict with the texts which distinguish Brahman as the ruling and the soul as the ruled principle, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This view also, that the Brahman characterised by limiting conditions is the individual self, does not hold good at all, because surely there will then be stultification of the relations of the controller and the controlled etc., that have been already described above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म ही अनादि उपाधियों से अवच्छिन्न जीव है, इसको सिद्ध करना भी कठिन है। जो नियंतृत्व नियाम्यत्व आदि दुविधायें बतलाई गई वह ऐसा मानने में बाधक होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -962,16 +1056,6 @@ Nor finally is there any good in the theory of the soul being Brahman in so far 
 सत्योपाध्य्-अवच्छिन्न-ब्रह्म-जीव-पक्षं दूषयति -  
 **उपाध्य्-अवच्छिन्नम्** इत्य् आदिना ॥ 42 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This view also, that the Brahman characterised by limiting conditions is the individual self, does not hold good at all, because surely there will then be stultification of the relations of the controller and the controlled etc., that have been already described above.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म ही अनादि उपाधियों से अवच्छिन्न जीव है, इसको सिद्ध करना भी कठिन है। जो नियंतृत्व नियाम्यत्व आदि दुविधायें बतलाई गई वह ऐसा मानने में बाधक होगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -981,19 +1065,22 @@ This view also, that the Brahman characterised by limiting conditions is the ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 One and the same Devadatta does not become double as it were – a ruler on the one hand and a ruled subject on the other – because he is determined by the house in which he is, or by something else.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न हि देवदत्तादेरेकस्यैव गृहाद्युपाधिभेदान्नियन्तृनियाम्यभावादिसिद्धिः ।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 एक ही देवदत्त, घर आदि नाम वाला लेकर, नियंता और नियम्य दोनों नहीं हो सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि देवदत्तादेरेकस्यैव गृहाद्युपाधिभेदान्नियन्तृनियाम्यभावादिसिद्धिः ।
 </details>
 </details>
 
@@ -1004,17 +1091,14 @@ One and the same Devadatta does not become double as it were – a ruler on the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order to be able to account for the twofold designations of the soul, we must therefore admit that the soul is a _part_ of Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत उभयव्यपदेशोपपत्तये जीवोऽयं ब्रह्मणोऽंश इत्यभ्युपेत्यम्॥४२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, in regard to persons like Devadatta, who is one only, there is no establishment (in himself) of the roles of the controller and controlled etc. through the limiting conditions of possessing houses etc. Therefore, for the sake of appropriately fitting in both the teachings, this individual self has to be accepted as a part of the Brahman.
 </details>
@@ -1022,6 +1106,12 @@ Indeed, in regard to persons like Devadatta, who is one only, there is no establ
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए भेदाभेद की व्यवहारिकता की सिद्धि के लिए, इस जीव को ब्रह्म का अंश मानना पड़ेगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत उभयव्यपदेशोपपत्तये जीवोऽयं ब्रह्मणोऽंश इत्यभ्युपेत्यम्॥४२॥
 </details>
 </details>
 
@@ -1034,9 +1124,19 @@ Indeed, in regard to persons like Devadatta, who is one only, there is no establ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 43\. And on account of the mantra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 43. Mantravarṇāt (259)
+
+(The individual self is a part of the Brahman) because a word in a Vedic text says so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1055,13 +1155,6 @@ Indeed, in regard to persons like Devadatta, who is one only, there is no establ
 उभय-व्यपदेश-मुख्यत्व-सिद्धि-रूप-श्रुत्य्-अर्थापत्त्यांशत्वं कल्पितं पूर्व-सूत्रे;  
 अंशत्वं कण्ठोक्तम् इत्य् अत्रोच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 43. Mantravarṇāt (259)
-
-(The individual self is a part of the Brahman) because a word in a Vedic text says so.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1074,9 +1167,22 @@ Sūtra 43. Mantravarṇāt (259)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'One part (quarter) of it are all beings, three feet (quarters) of it are the Immortal in heaven' (Cḥ. Up. III, 12, 6)--on account of this mantra also the soul must be held to be a part of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the Vedic passage:-"His one foot are all beings: His three immortal feet are in (the highest) heaven" (Taitt. Ar. III. 10). "Because a word in this Vedic text says so," the individual self is a part of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सारा भूत समुदाय इनके एक चरण में हैं, इनके तीन चरण अविकृत रूप से प्रकाशमय अमृत हैं" इस वैदिक मंत्र से भी, जीव, ब्रह्म का अंश सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1089,16 +1195,6 @@ Sūtra 43. Mantravarṇāt (259)
 पादो ऽस्य विश्वा भूतानि .... ... असन्ततेश् चाव्यतिकरः  
 इत्य् अनन्तरम् एव चात्म-बहुत्वं वक्ष्यति ॥ 43 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the Vedic passage:-"His one foot are all beings: His three immortal feet are in (the highest) heaven" (Taitt. Ar. III. 10). "Because a word in this Vedic text says so," the individual self is a part of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सारा भूत समुदाय इनके एक चरण में हैं, इनके तीन चरण अविकृत रूप से प्रकाशमय अमृत हैं" इस वैदिक मंत्र से भी, जीव, ब्रह्म का अंश सिद्ध होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1108,9 +1204,22 @@ There is the Vedic passage:-"His one foot are all beings: His three immortal fee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the word 'foot' denotes a part.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the word, 'foot' (or 'pāda'), here denotes a part (or aṁśa).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मंत्र में वर्णित पाद शब्द, अंशवाची ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1122,16 +1231,6 @@ For the word 'foot' denotes a part.
 
 **मन्त्र-वर्णात्** । कथम् अंशत्व-प्रतीतिर् इत्य् अत्राह - **अंश-वाची**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the word, 'foot' (or 'pāda'), here denotes a part (or aṁśa).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मंत्र में वर्णित पाद शब्द, अंशवाची ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1142,18 +1241,14 @@ Indeed, the word, 'foot' (or 'pāda'), here denotes a part (or aṁśa).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the individual souls are many the mantra uses the plural form 'all beings.' In the Sūtra (42) the word 'part' is in the singular, with a view to denote the whole class.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**विश्वाभूतानि** (पु.सू.) इति जीवानां बहुत्वाद्बहुवचनं मन्त्रे ।  
-सूत्रेऽपि अंश इत्येकवचनं जात्यभिप्रायम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this Vedic text, the plural number-'all beings is used, because the individual selves are many. In the aphorism also, the word 'aṁśa' is intended to denote the whole class (of individual selves). In (the aphorism), "The individual self has no origination because there are scriptural statements to that effect......"
 </details>
@@ -1161,6 +1256,13 @@ In this Vedic text, the plural number-'all beings is used, because the individua
 <details><summary>ललित-कृष्णः</summary>
 
 “विश्वाभूतानि” शब्द जीवों की बहुलता का बोधक बहुवचन है | सूत्र में प्रयुक्त " अंश" शब्द का एक वचन प्रयोग, जीव की जातिगत एकता का बोधक है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**विश्वाभूतानि** (पु.सू.) इति जीवानां बहुत्वाद्बहुवचनं मन्त्रे ।  
+सूत्रेऽपि अंश इत्येकवचनं जात्यभिप्रायम्।
 </details>
 </details>
 
@@ -1175,9 +1277,22 @@ In this Vedic text, the plural number-'all beings is used, because the individua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the same reason in II, 3, 18 also the word 'atman' is in the singular. For that the individual Selfs are different from the Lord, and are many and eternal, is declared by texts such as 'He who, eternal and intelligent, fulfils the desires of many who likewise are eternal and intelligent' (Ka. Up. II, 5, 13).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Ved. Sūt. II. 3. 18), the singular number (of the word 'self') is intended to denote the whole class (of the selves), because in the following among other passages, "The Eternal among the eternals, the Intelligent among the intelligent, who, though One, fulfills the desires of the many (Śvet. Up. VI. 13), what is stated is the distinction from the Lord as well as the manifoldness and eternity of the individual selves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नात्मा श्रुतेः " सूत्र में किया गया एक वचन का प्रयोग भी, जातिगत एकता के अभिप्राय से ही है। " जो नित्यों का नित्य, चेतनों का चेतन, अकेला ही अनेकों की कामनाओं को पूर्ण करता है" इत्यादि में ईश्वर जीव का भेद, अभेद और नित्यता की विज्ञप्ति से भी, जीव को अंशता सिद्ध होती है। इस प्रकार जब नित्य आत्माओं की बहुलता सिद्ध हो जाती है, तब समस्त आत्माओं की ज्ञानस्वरूप एक रूपता होते हुए भी जो परस्पर आकार भेद है, उससे आत्मगत यथार्थ वेदन क्षमता ज्ञात होती है [अर्थात् अपने अपने शुभाशुभकर्मानुसार सबकी अपनी अपनी विभिन्न अनुभूतियाँ और भोग होते हैं, ऐसा जात होता है] "अंशतः" आदि सूत्र में आत्मा बाहुल्य का वर्णन करेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1198,16 +1313,6 @@ For the same reason in II, 3, 18 also the word 'atman' is in the singular. For t
 जीवानां परस्पर-भेदस्य लोक-सिद्धत्वान् न तत्तच्-छास्त्र-प्रतिपाद्यम् इति चेत्,  
 भेदस्य स्वाभाविकत्वम् अलौकिकं तस्मान् नित्यानाम् एव बहुत्वं शास्त्रैक-समधिगम्यम् इति जीवानां स्वाभाविक-भेदः शास्त्र-प्रतिपाद्य एवेति "नित्यो नित्यानाम्" इति वाक्य-सामर्थ्यं हेतुतयाऽऽह - **ईश्वराद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Ved. Sūt. II. 3. 18), the singular number (of the word 'self') is intended to denote the whole class (of the selves), because in the following among other passages, "The Eternal among the eternals, the Intelligent among the intelligent, who, though One, fulfills the desires of the many (Śvet. Up. VI. 13), what is stated is the distinction from the Lord as well as the manifoldness and eternity of the individual selves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नात्मा श्रुतेः " सूत्र में किया गया एक वचन का प्रयोग भी, जातिगत एकता के अभिप्राय से ही है। " जो नित्यों का नित्य, चेतनों का चेतन, अकेला ही अनेकों की कामनाओं को पूर्ण करता है" इत्यादि में ईश्वर जीव का भेद, अभेद और नित्यता की विज्ञप्ति से भी, जीव को अंशता सिद्ध होती है। इस प्रकार जब नित्य आत्माओं की बहुलता सिद्ध हो जाती है, तब समस्त आत्माओं की ज्ञानस्वरूप एक रूपता होते हुए भी जो परस्पर आकार भेद है, उससे आत्मगत यथार्थ वेदन क्षमता ज्ञात होती है [अर्थात् अपने अपने शुभाशुभकर्मानुसार सबकी अपनी अपनी विभिन्न अनुभूतियाँ और भोग होते हैं, ऐसा जात होता है] "अंशतः" आदि सूत्र में आत्मा बाहुल्य का वर्णन करेंगे।
-</details>
 </details>
 
 ## आत्मसु भेदकाकारावगन्तारः
@@ -1221,9 +1326,19 @@ For the same reason in II, 3, 18 also the word 'atman' is in the singular. For t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Since thus the plurality of the eternal individual Selfs rests on good authority, those who have an insight into the true nature of Selfs will discern without difficulty different characteristics distinguishing the individual Selfs, although all Selfs are alike in so far as having intelligence for their essential nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The manifoldness of the individual selves, which are eternal, being in this manner founded upon authority, even though all the individual selves, owing to their having the essential nature of intelligence, have one and the same nature, the form which differentiates them from one another is understood by those who are capable of knowing the true nature of the individual self. He (i.e., the Sūtrakāra) speaks surely of the manifoldness of the individual selves immediately hereafter (under the aphorism), "There is also no confusion (among the individual selves in regard to their experiences), because of the absence of (infinite) extension (on the part of each one of them)" (Ved. Sūt. II. 3. 48),1018
+
+> **Note 1018:** Pāda' in the mantra is equated with 'aṁśa' in the Sūtra. The self is now shown to be an aṁśa of the Brahman by a specific Vedic text, while the previous Sūtra relied on the general purport of the Vedas. Śaṅkara cites here Chhānd. Up. (III. 12. 6), which deviates little from the Taitt. Ār. text quoted by Rāmānuja. Śaṅkara also reads 'cha' at the end of the Sūtra. The distinction among selves persists at all times-even in moksha-because the subject-object division continues.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1246,13 +1361,6 @@ Since thus the plurality of the eternal individual Selfs rests on good authority
 अनेन जीवाद्वैत-पर-वाक्यानाम् आकारैक्य-परत्वं दर्शितं,  
 प्रत्यक्त्वेन पराक्त्वेन च भेदो गृह्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The manifoldness of the individual selves, which are eternal, being in this manner founded upon authority, even though all the individual selves, owing to their having the essential nature of intelligence, have one and the same nature, the form which differentiates them from one another is understood by those who are capable of knowing the true nature of the individual self. He (i.e., the Sūtrakāra) speaks surely of the manifoldness of the individual selves immediately hereafter (under the aphorism), "There is also no confusion (among the individual selves in regard to their experiences), because of the absence of (infinite) extension (on the part of each one of them)" (Ved. Sūt. II. 3. 48),1018
-
-> **Note 1018:** Pāda' in the mantra is equated with 'aṁśa' in the Sūtra. The self is now shown to be an aṁśa of the Brahman by a specific Vedic text, while the previous Sūtra relied on the general purport of the Vedas. Śaṅkara cites here Chhānd. Up. (III. 12. 6), which deviates little from the Taitt. Ār. text quoted by Rāmānuja. Śaṅkara also reads 'cha' at the end of the Sūtra. The distinction among selves persists at all times-even in moksha-because the subject-object division continues.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1262,9 +1370,12 @@ The manifoldness of the individual selves, which are eternal, being in this mann
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover the Sūtra II, 3, 48 directly states the plurality of the individual Selfs.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1287,9 +1398,19 @@ Moreover the Sūtra II, 3, 48 directly states the plurality of the individual Se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 44\. Moreover it is so stated in Smr̥ti.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 44. Api smaryate (260)
+
+It is also declared in the Smṛiti (that the individual self is a part of the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1300,13 +1421,6 @@ Moreover the Sūtra II, 3, 48 directly states the plurality of the individual Se
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **अपि स्मर्यते** ॥ 2-3-44 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 44. Api smaryate (260)
-
-It is also declared in the Smṛiti (that the individual self is a part of the Brahman).
 </details>
 </details>
 
@@ -1320,9 +1434,22 @@ It is also declared in the Smṛiti (that the individual self is a part of the B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti moreover declares the individual soul to be a part of the highest Person, 'An eternal part of myself becomes the individual soul (jīva) in the world of life' (Bha. Gī. XV, 7).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following passage-"My own eternal part which has become the individual self in the world of living beings" (B.G. XV. 7)-it is laid down in the Smṛiti (i.e., in the Bhagavadgītā) that the individual self is a part of the Supreme Person.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जीवों में मेरा ही सनातन अंश, जीव रूप से रहता है" ऐसी जीव की पुरुषोत्तममांशता स्मरण भी की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1345,16 +1472,6 @@ Smr̥ti moreover declares the individual soul to be a part of the highest Person
 तत्रैवानन्तरोक्तं "पुरुषोत्तम"-शब्द-निर्वचनं,  
 तेन क्षराक्षर-वैलक्षण्यम् अंश-शब्दार्थस्य तद्-अनुरोधेन वक्तव्यत्वं चाभिप्रेत्य **पुरुषोत्तमांशत्वम्** इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following passage-"My own eternal part which has become the individual self in the world of living beings" (B.G. XV. 7)-it is laid down in the Smṛiti (i.e., in the Bhagavadgītā) that the individual self is a part of the Supreme Person.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जीवों में मेरा ही सनातन अंश, जीव रूप से रहता है" ऐसी जीव की पुरुषोत्तममांशता स्मरण भी की गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1364,17 +1481,14 @@ In the following passage-"My own eternal part which has become the individual se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason also the soul must be held to be a part of Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतश्चायमंशः॥ ४४॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this reason also, it (viz., the individual self) is an aṁśa (of the Brahman), 1019
 
@@ -1384,6 +1498,12 @@ For this reason also, it (viz., the individual self) is an aṁśa (of the Brahm
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए जीव अंश रूप ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतश्चायमंशः॥ ४४॥
 </details>
 </details>
 
@@ -1397,9 +1517,22 @@ For this reason also, it (viz., the individual self) is an aṁśa (of the Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if the soul is a part of Brahman, all the imperfections of the soul are Brahman's also! To this objection the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the individual self is, indeed, a part of the Brahman, the doubt is raised that, because of its being a division of the Brahman, the evils attached to the individual self belong to the Brahman Himself. To this doubt, he (i.e., the Sūtrakāra) gives the answer as follows:--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अंश होते हुए भी, ब्रह्मकदेशीय जीव के दोष, ब्रह्म के माने जावेंगे यह आशंका करते हुए उत्तर देते हैं -
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1421,16 +1554,6 @@ But if the soul is a part of Brahman, all the imperfections of the soul are Brah
 
 अनन्तर-सूत्र-शङ्काम् आह - **अंशत्वे ऽपी**ति ॥ 44 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the individual self is, indeed, a part of the Brahman, the doubt is raised that, because of its being a division of the Brahman, the evils attached to the individual self belong to the Brahman Himself. To this doubt, he (i.e., the Sūtrakāra) gives the answer as follows:--
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अंश होते हुए भी, ब्रह्मकदेशीय जीव के दोष, ब्रह्म के माने जावेंगे यह आशंका करते हुए उत्तर देते हैं -
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1440,21 +1563,24 @@ If the individual self is, indeed, a part of the Brahman, the doubt is raised th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 45\. But as in the case of light and so on. Not so is the highest.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२६१. प्रकाशादिवत्तु नैवं परः ॥ २–३–४५ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Sūtra 45. Prakāśādivattu naivaṁ Paraḥ (261)
 
 (It, i.e., the individual self, is, however, a part of the Brahman) like light (being a part of the source of light) and so on. (As is the individual self) the Supreme Being is not so.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२६१. प्रकाशादिवत्तु नैवं परः ॥ २–३–४५ ॥**
 </details>
 </details>
 
@@ -1468,9 +1594,22 @@ Sūtra 45. Prakāśādivattu naivaṁ Paraḥ (261)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' discards the objection. 'Like light and so on.' The individual soul is a part of the highest Self; as the light issuing from a luminous thing such as fire or the sun is a part of that body; or as the generic characteristics of a cow or horse, and the white or black colour of things so coloured, are attributes and hence parts of the things in which those attributes inhere; or as the body is a part of an embodied being.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, however,' sets aside the objection raised. "Like light and so on": the individual self is a part of the Supreme Self-just as light which has the nature of luminosity is a part of the shining fire, sun etc., just as in regard to the ox, the horse and white and black colours, which are qualified by oxness etc., the attributes of oxness etc., are parts, or just as the body of any god, man etc., is a part of the embodied; similarly thereto is the case here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ तु शब्द उक्त शंका का निवारक है। प्रकाशादि की तरह, जीव, परमात्मा का अंश है, जैसे कि अग्नि आदित्य आदि का उद्दीप्त प्रकाश, उनका ही अंश होता है। विशेषणीभूत गोत्व आदि जाति धर्म, विशिष्ट गो अश्व जैसे शुक्ल कृष्ण आदि वस्तु के अंश हैं, वैसे ही जीव भी ब्रह्म का अंश है, तथा देह जैसे, देहधारी मनुष्य देवता आदि का अंश है, वैसे ही, जीव भी ब्रह्म का अंश है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1493,16 +1632,6 @@ The 'but' discards the objection. 'Like light and so on.' The individual soul is
 
 प्रकाशादीनाम् अंशत्वं कथम् इति शङ्कायाम् अंश-स्वरूपं शिक्षयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, however,' sets aside the objection raised. "Like light and so on": the individual self is a part of the Supreme Self-just as light which has the nature of luminosity is a part of the shining fire, sun etc., just as in regard to the ox, the horse and white and black colours, which are qualified by oxness etc., the attributes of oxness etc., are parts, or just as the body of any god, man etc., is a part of the embodied; similarly thereto is the case here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ तु शब्द उक्त शंका का निवारक है। प्रकाशादि की तरह, जीव, परमात्मा का अंश है, जैसे कि अग्नि आदित्य आदि का उद्दीप्त प्रकाश, उनका ही अंश होता है। विशेषणीभूत गोत्व आदि जाति धर्म, विशिष्ट गो अश्व जैसे शुक्ल कृष्ण आदि वस्तु के अंश हैं, वैसे ही जीव भी ब्रह्म का अंश है, तथा देह जैसे, देहधारी मनुष्य देवता आदि का अंश है, वैसे ही, जीव भी ब्रह्म का अंश है।
-</details>
 </details>
 
 ## परिष्कृतम् अंशत्वम्, प्रकृतोपयोगश्च
@@ -1515,9 +1644,17 @@ The word, however,' sets aside the objection raised. "Like light and so on": the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For by a part we understand that which constitutes one place (deśa) of some thing, and hence a distinguishing attribute (viśeshaṇa) is a part of the thing distinguished by that attribute.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, an aṁśa' is that which is a part of any one thing. The attribute of any one thing that is qualified by attributes is undoubtedly an aṁśa thereof.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1535,11 +1672,6 @@ For by a part we understand that which constitutes one place (deśa) of some thi
 
 **एक-वस्त्व्** इति - तादृशांशत्वं विशेषण-विशेष्ययोर् अपि विशेषणस्यास्तीत्याह - **विशिष्टस्यैकस्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, an aṁśa' is that which is a part of any one thing. The attribute of any one thing that is qualified by attributes is undoubtedly an aṁśa thereof.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1549,9 +1681,22 @@ Indeed, an aṁśa' is that which is a part of any one thing. The attribute of a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence those analysing a thing of that kind discriminate between the _distinguishing_ clement or part of it, and the _distinguished_ element or part.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, those who have the power of discrimination teach in relation to a thing qualified by attributes that the part made up of attributes is such and such and that the part made up of the object qualified is such and such.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक वस्तु का एकदेशीय, अंश होता है, अतः, एक विशिष्ट वस्तु का विशेषण, उसका अंश ही कहलायेगा | विवेचक लोग भी, विशेषण युक्त पदार्थ का ऐसा ही विवेचन करते हैं कि- "यह अंश विशेषण है, यह अंश विशेष्य है"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1572,16 +1717,6 @@ Hence those analysing a thing of that kind discriminate between the _distinguish
 
 तद् एव वृद्ध-व्यवहारेण द्रढयति - **तथा चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, those who have the power of discrimination teach in relation to a thing qualified by attributes that the part made up of attributes is such and such and that the part made up of the object qualified is such and such.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक वस्तु का एकदेशीय, अंश होता है, अतः, एक विशिष्ट वस्तु का विशेषण, उसका अंश ही कहलायेगा | विवेचक लोग भी, विशेषण युक्त पदार्थ का ऐसा ही विवेचन करते हैं कि- "यह अंश विशेषण है, यह अंश विशेष्य है"।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1591,9 +1726,17 @@ Accordingly, those who have the power of discrimination teach in relation to a t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now although the distinguishing attribute and the thing distinguished thereby stand to each other in the relation of part and whole, yet we observe them to differ in essential character.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विशेषण विशेष्य का अंशांशी संबंध होते हुए भी, स्वाभाविक भेद भी होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1610,11 +1753,6 @@ Now although the distinguishing attribute and the thing distinguished thereby st
 
 **एवम्** इति - उक्तार्थ-परत्वेन सूत्र-खण्डम् अवतारयति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विशेषण विशेष्य का अंशांशी संबंध होते हुए भी, स्वाभाविक भेद भी होता है।
-</details>
 </details>
 
 ## भेदाभेदव्यपदेशयोः विषयविवेकः
@@ -1626,19 +1764,22 @@ Now although the distinguishing attribute and the thing distinguished thereby st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence there is no contradiction between the individual and the highest Self – the former of which is a viśeshaṇa of the latter – standing to each other in the relation of part and whole, and their being at the same time of essentially different nature.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although there is the relation of part and whole between the attribute and the object qualified, distinctions are seen to exist between their characteristics.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं जीवपरयोर्विशेषण-विशेष्ययोरंशांशित्वेऽपि स्वभावभेदश्चोपपद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although there is the relation of part and whole between the attribute and the object qualified, distinctions are seen to exist between their characteristics.
 </details>
 </details>
 
@@ -1651,9 +1792,26 @@ Although there is the relation of part and whole between the attribute and the o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the Sūtra declares 'not so is the highest,' i.e. the highest Self is not of the same nature as the individual soul. For as the luminous body is of a nature different from that of its light, thus the highest Self differs from the individual soul which is a part of it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, the relation of part and whole and distinction in their characteristics can be appropriately proved to exist between the individual self and the Supreme Self, which are attribute and object qualified. 1020
+
+This same thing is declared in the statement-" The Supreme Being is not so." Of whatever nature is the individual self, not of that nature is the Supreme Self. Indeed, just as the possessor of light is a distinct entity from light; similarly, the Supreme Self who is the aṁśin (or whole) is a distinct entity from the individual self which is His own aṁśa (or part) and which takes the place of light (in the simile here); this is the meaning. In this manner, depending upon that distinction of characteristics between the individual self and the Supreme Self, which is due to the relation between them of the attribute and the thing qualified by attributes, statements relating to the distinction between them are promulgated (by the scripture).
+
+> **Note 1020:** The examples given are of attributes which cannot exist apart from the objects they qualify. The body is cited as such an attribute of the self. Attributes of this kind are parts of the qualified whole: they are aṁśas. In this sense, the self is an aṁśa of the Brahman. Note that the doubt at the beginning of the Sūtra rests on the basis that the aṁśa is a part of the object qualified. It is cleared by showing that the aṁśa is a part as a qualifying attribute. (Śaṅkara reads the Sūtra without 'tu'.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए सूत्रकार ने कहा "नैवं परः" अर्थात् जैसा जीव है, वैसा हो परमात्मा नहीं हैं। जैसे कि प्रभा से प्रभावान् की भिन्नता होती है, वैसे ही अपने अंश जीव से परमात्मा भिन्न है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1672,20 +1830,6 @@ This the Sūtra declares 'not so is the highest,' i.e. the highest Self is not o
 
 तद् एव विवृण्वन् सूत्रस्य वाक्यार्थम् आह - **यथैव ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, the relation of part and whole and distinction in their characteristics can be appropriately proved to exist between the individual self and the Supreme Self, which are attribute and object qualified. 1020
-
-This same thing is declared in the statement-" The Supreme Being is not so." Of whatever nature is the individual self, not of that nature is the Supreme Self. Indeed, just as the possessor of light is a distinct entity from light; similarly, the Supreme Self who is the aṁśin (or whole) is a distinct entity from the individual self which is His own aṁśa (or part) and which takes the place of light (in the simile here); this is the meaning. In this manner, depending upon that distinction of characteristics between the individual self and the Supreme Self, which is due to the relation between them of the attribute and the thing qualified by attributes, statements relating to the distinction between them are promulgated (by the scripture).
-
-> **Note 1020:** The examples given are of attributes which cannot exist apart from the objects they qualify. The body is cited as such an attribute of the self. Attributes of this kind are parts of the qualified whole: they are aṁśas. In this sense, the self is an aṁśa of the Brahman. Note that the doubt at the beginning of the Sūtra rests on the basis that the aṁśa is a part of the object qualified. It is cleared by showing that the aṁśa is a part as a qualifying attribute. (Śaṅkara reads the Sūtra without 'tu'.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए सूत्रकार ने कहा "नैवं परः" अर्थात् जैसा जीव है, वैसा हो परमात्मा नहीं हैं। जैसे कि प्रभा से प्रभावान् की भिन्नता होती है, वैसे ही अपने अंश जीव से परमात्मा भिन्न है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1695,9 +1839,17 @@ This same thing is declared in the statement-" The Supreme Being is not so." Of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is this difference of character – due to the individual soul being the distinguishing clement and the highest Self being the substance distinguished thereby – to which all those texts refer which declare difference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार जीव की विशेषणविशेष्य कृत स्वाभाविकी भिन्नता के आधार पर, भेद का निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1716,11 +1868,6 @@ It is this difference of character – due to the individual soul being the dist
 
 तेनोभय-व्यपदेश-मुख्यत्व-सिद्धिम् आह - **एवम्** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार जीव की विशेषणविशेष्य कृत स्वाभाविकी भिन्नता के आधार पर, भेद का निर्देश किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1730,9 +1877,22 @@ It is this difference of character – due to the individual soul being the dist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those texts, on the other hand, which declare non-difference are based on the circumstance that attributes which are incapable of separate existence are ultimately bound to the substance which they distinguish, and hence are fundamentally valid.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But the statements regarding the absence of distinction between them are dependent upon the attributes which are incapable of separate existence from the objects qualified by them, and which extend up to and include in their denotation the objects so qualified, and so are appropriately proved as having been used in their primary significance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अभेद का निर्देश तो, स्वतंत्ररूप से स्थित होने में असमर्थ विशेषणों की, विशेष्य पर्यन्तता का द्योतक है, मुख्य रूप से अभेद नहीं हो सकता।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1744,16 +1904,6 @@ Those texts, on the other hand, which declare non-difference are based on the ci
 
 प्रकाशादिष्व् अपि विशेष्य-पर्यन्ताभिधानं दृश्यते यथा "भानुः - भानुमान्, ज्योतिः - ज्योतिष्मान्, तेजः - तेजस्वी" इत्यादि । तद् एव पक्षे दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But the statements regarding the absence of distinction between them are dependent upon the attributes which are incapable of separate existence from the objects qualified by them, and which extend up to and include in their denotation the objects so qualified, and so are appropriately proved as having been used in their primary significance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अभेद का निर्देश तो, स्वतंत्ररूप से स्थित होने में असमर्थ विशेषणों की, विशेष्य पर्यन्तता का द्योतक है, मुख्य रूप से अभेद नहीं हो सकता।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1764,9 +1914,24 @@ But the statements regarding the absence of distinction between them are depende
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That in declarations such as 'Thou art that' and 'this Self is Brahman,' the words _thou_ and _Self_, no less than the words _that_ and _Brahman_, denote Brahman in so far as having the individual souls for its body, and that thus the two sets of words denote fundamentally one and the same thing, has been explained previously.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In such passages as-" That thou art" (Chhānd. Up. VI. 8. 7) and "This self is the Brahm in (Bṛih. Up. IV. 4. 5)-the words, "thou" and "this self", also are used like (i.e., in the same sense as) the word that' and like the word 'Brahman'. (This is) because they denote the Brahman having the individual selves as His body and thus express oneness of meaning. This topic has been extensively dealt with already (under Ved. Sūt. I. 1. 1 etc.)1021
+
+> **Note 1021:** See Vol. I, pp. 198-199.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तत्वमसि श्रमात्मा ब्रह्म इत्यादि में तत् शब्द के पर्यायवाची ब्रह्म शब्द की तरह, त्वम-अयं आत्मा आदि शब्द भी जीव शरीरी ब्रह्मवाची एकार्थ बोधक हैं, ऐसा पहले भी विवेचन कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1787,18 +1952,6 @@ That in declarations such as 'Thou art that' and 'this Self is Brahman,' the wor
 **जीव-शरीरके**त्यादिना हेतुरुच्यते ।  
 **प्राग् एव प्रपञ्चित** इति - अत्रैव वक्तव्यं सूत्राभिप्रेतं सर्वं पूर्वम् उक्तम् इत्य् अर्थः ॥ 45 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In such passages as-" That thou art" (Chhānd. Up. VI. 8. 7) and "This self is the Brahm in (Bṛih. Up. IV. 4. 5)-the words, "thou" and "this self", also are used like (i.e., in the same sense as) the word that' and like the word 'Brahman'. (This is) because they denote the Brahman having the individual selves as His body and thus express oneness of meaning. This topic has been extensively dealt with already (under Ved. Sūt. I. 1. 1 etc.)1021
-
-> **Note 1021:** See Vol. I, pp. 198-199.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तत्वमसि श्रमात्मा ब्रह्म इत्यादि में तत् शब्द के पर्यायवाची ब्रह्म शब्द की तरह, त्वम-अयं आत्मा आदि शब्द भी जीव शरीरी ब्रह्मवाची एकार्थ बोधक हैं, ऐसा पहले भी विवेचन कर चुके हैं।
-</details>
 </details>
 
 ## उक्तस्यांशांशिभावस्य स्मृतितो लाभः
@@ -1810,9 +1963,19 @@ In such passages as-" That thou art" (Chhānd. Up. VI. 8. 7) and "This self is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 46\. And Smr̥ti texts declare this.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 46. Smaranti cha (262)
+
+It is declared by the authors of the Smṛitis also.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1831,13 +1994,6 @@ In such passages as-" That thou art" (Chhānd. Up. VI. 8. 7) and "This self is t
 "अपि स्मर्यते" इति सूत्रे ऽंशत्व-मात्रे स्मृति-वचनम् उक्तम्,  
 अस्मिन् सूत्रे विशिष्टैक-देश-विशेषण-रूपांशत्वे ऽपि स्मृति-वचनम् उच्यत इति भिदा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 46. Smaranti cha (262)
-
-It is declared by the authors of the Smṛitis also.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1850,9 +2006,22 @@ It is declared by the authors of the Smṛitis also.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the world and Brahman stand to each other in the relation of part and whole, the former being like the light and the latter like the luminous body, or the former being like the power and the latter like that in which the power inheres, or the former being like the body and the latter like the soul; this Parāśara also and other Smr̥ti writers declare, 'As the light of a fire which abides in one place only spreads all around, thus this whole world is the power (śakti) of the highest Brahman.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The relation of part and whole between the individual self and the Brahman exists in this manner on the similitude of the relation between light and the possessor of light, on the relation between power and the possessor of power, and on the relation between the body and the soul (or the possessor of the body); and Parāśara and others declare in their Smṛitis the existence of this relation, as in the following passages: "The whole of this world (of bound and freed selves) is the manifestation of the power of the Supreme Brahman (i.e., is an attribute incapable of separate existence from Hin), in the same way in which spreading light is (the manifestation) of the fire located in a particular spot" (V.P. I. 22. 56); and "Whatever thing is created by whatsoever beings, in regard to the producing cause of that created thing, all that, indeed, is the body of Hari (i.e., the Lord)' (V.P. I. 22. 38); and so on.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पराशर आदि ऋषि भीप्रभा और प्रभावान्, शक्ति और शक्तिमान शरीर और शरीरी की तरह जगत् और ब्रह्म का अंशांशी भाव मानते हैं जैसे कि" एक स्थान में स्थित अग्नि की ज्योत्स्ना जैसे चारो ओर फैलती है, पर ब्रह्म की शक्ति भी वैसे ही, निखिल जगत के रूप में विस्तृत है। "प्राणियों द्वारा जो कुछ भी निर्माण कार्य होता है, वह सब हरि का ही शरीर है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1874,16 +2043,6 @@ That the world and Brahman stand to each other in the relation of part and whole
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तद् एतद् अभिप्रेत्याह - **एवम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The relation of part and whole between the individual self and the Brahman exists in this manner on the similitude of the relation between light and the possessor of light, on the relation between power and the possessor of power, and on the relation between the body and the soul (or the possessor of the body); and Parāśara and others declare in their Smṛitis the existence of this relation, as in the following passages: "The whole of this world (of bound and freed selves) is the manifestation of the power of the Supreme Brahman (i.e., is an attribute incapable of separate existence from Hin), in the same way in which spreading light is (the manifestation) of the fire located in a particular spot" (V.P. I. 22. 56); and "Whatever thing is created by whatsoever beings, in regard to the producing cause of that created thing, all that, indeed, is the body of Hari (i.e., the Lord)' (V.P. I. 22. 38); and so on.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पराशर आदि ऋषि भीप्रभा और प्रभावान्, शक्ति और शक्तिमान शरीर और शरीरी की तरह जगत् और ब्रह्म का अंशांशी भाव मानते हैं जैसे कि" एक स्थान में स्थित अग्नि की ज्योत्स्ना जैसे चारो ओर फैलती है, पर ब्रह्म की शक्ति भी वैसे ही, निखिल जगत के रूप में विस्तृत है। "प्राणियों द्वारा जो कुछ भी निर्माण कार्य होता है, वह सब हरि का ही शरीर है।"
 </details>
 </details>
 
@@ -1913,14 +2072,17 @@ The relation of part and whole between the individual self and the Brahman exist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-तस्य सृज्यस्य सम्भूतौ तत्सर्वं वै हरेस्तनुः** (वि.पु.१.२२.३८) इत्यादिना।
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि सूत्रस्थ च शब्द, श्र ुति का भी ऐसा ही कथन है, यह द्योतन करता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्य सृज्यस्य सम्भूतौ तत्सर्वं वै हरेस्तनुः** (वि.पु.१.२२.३८) इत्यादिना।
 </details>
 </details>
 
@@ -1931,23 +2093,14 @@ The relation of part and whole between the individual self and the Brahman exist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'and' in the Sūtra implies that scriptural texts also ('of whom the Self is the body' and others) declare that the individual Self is a part of Brahman in so far as it is its body.
 </details>
 
-<details><summary>मूलम्</summary>
-
-चकराच्छ्रुतयोऽपि यस्यात्मा शरीरम् (बृ.५.७.२२) इत्यादिना आत्मशरीरभावेनांशांशित्वं वदन्तीत्युच्यते॥४६॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-चार्थम् आह - **चकाराद्** इति ।  
-श्रुति-स्मृति-वचनयोर् द्वयोर् अपि वक्तव्यत्वे सति दृष्टान्तोपादान-मुखेन विशदीकारातिशयात् स्मृति-वचनं सूत्रे कण्ठोक्तम् ॥ * ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Vedic scriptures are also meant by the word, 'also', as, for instance, the passages beginning with-"He whose body is the self (He is your internal Ruler and immortal Self)" (Madh. Bṛih. Up. III. 7. 22). What is stated is that they declare the relations of part and whole to exist through the relation of body and soul (between the world and the Brahman),1022
 
@@ -1959,6 +2112,18 @@ Here this doubt is raised. While the character of being a part of the Brahman, t
 <details><summary>ललित-कृष्णः</summary>
 
 श्रति भी - " यस्यात्मा शरीरम्" इत्यादि से, शरीर शरीरी भाव से, अंशांशी भाव, बतलाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+चकराच्छ्रुतयोऽपि यस्यात्मा शरीरम् (बृ.५.७.२२) इत्यादिना आत्मशरीरभावेनांशांशित्वं वदन्तीत्युच्यते॥४६॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+चार्थम् आह - **चकाराद्** इति ।  
+श्रुति-स्मृति-वचनयोर् द्वयोर् अपि वक्तव्यत्वे सति दृष्टान्तोपादान-मुखेन विशदीकारातिशयात् स्मृति-वचनं सूत्रे कण्ठोक्तम् ॥ * ॥
 </details>
 </details>
 
@@ -1974,9 +2139,22 @@ Here this doubt is raised. While the character of being a part of the Brahman, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if all individual souls are equal in so far as being alike parts of Brahman, alike actuated by Brahman, and alike knowing subjects, what is the reason that, as Scripture teaches, some of them are allowed to read the Veda and act according to its injunctions, while others are excluded therefrom; and again that some are to see, feel, and so on, while others are excluded from these privileges?--This question is answered by the next Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this objection, he (i.e., the Sūtrakāra) gives the answer thus:-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे ब्रह्मांशत्व, ब्रह्मनियाम्यत्व, एवं ज्ञातृत्वादिधर्मं यदि जीवमात्र के समान होंगे तो, शास्त्रों में किसीको वेदाध्ययन और वैदिक कर्मों को अनुमति दी गई हैं और किसी को नहीं दी गई किसी को मूर्ति के दर्शन स्पर्श की आज्ञा दी गई है किसी को नहीं दी गई यह बात कैसे बनेगी ? ऐसी शंका कर के उत्तर देते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1995,16 +2173,6 @@ But if all individual souls are equal in so far as being alike parts of Brahman,
 
 **अंशत्व** इत्य् एतद्-अधिकरणार्थः, **ब्रह्म-प्रवर्त्यत्व** इति पूर्वाधिकरणार्थः, **ज्ञत्व** इति तत्-पूर्वाधिकरणार्थश् चोक्तः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this objection, he (i.e., the Sūtrakāra) gives the answer thus:-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे ब्रह्मांशत्व, ब्रह्मनियाम्यत्व, एवं ज्ञातृत्वादिधर्मं यदि जीवमात्र के समान होंगे तो, शास्त्रों में किसीको वेदाध्ययन और वैदिक कर्मों को अनुमति दी गई हैं और किसी को नहीं दी गई किसी को मूर्ति के दर्शन स्पर्श की आज्ञा दी गई है किसी को नहीं दी गई यह बात कैसे बनेगी ? ऐसी शंका कर के उत्तर देते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2014,21 +2182,24 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer thus:-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 47\. Permission and exclusion (result) from connexion with a body; as in the case of light and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२६३. अनुज्ञापरिहारौ देहसम्बन्धाज्ज्योतिरादिवत् ॥ २–३–४७ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Sūtra 47. Anujñāparihārau dehasambandhājjyotirādivat (263)
 
 Permission and prohibition are due to association with the body as is the case with fire etc.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२६३. अनुज्ञापरिहारौ देहसम्बन्धाज्ज्योतिरादिवत् ॥ २–३–४७ ॥**
 </details>
 </details>
 
@@ -2040,9 +2211,22 @@ Permission and prohibition are due to association with the body as is the case w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although all souls are essentially of the same nature in so far as they are parts of Brahman, knowing subjects and so on, the permissions and exclusions referred to are possible for the reason that each individual soul is joined to some particular body, pure or impure, whether of a Brāhmaṇa or Kshattriya or Vaiśya or Śūdra, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although all the individual selves have the same nature through (each of them) being a part of the Brahman, through (each of them) being a knower etc., yet permission and prohibition (to study and to avoid the study of the Veda etc.) are based upon the relationship with pure and impure bodies which consist of (those of) the Brāhmin, the Kṣhattriya, the Vaiśya and the Śūdra, and of other bodies.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी जीव ब्रह्म के अंश और ज्ञातृत्व धर्म वाले हैं यह बात सही है, उनमें जो भेद है वह, ब्राह्मणक्षत्रिय वैश्य शूद्र आदि शरीर संबंध से शुचि अशुचि माना गया है इसी आधार पर शास्त्रों में आज्ञा और निषेध का विधान किया गया है जैसे कि अग्नि स्वरूपतः एक है पर, पवित्र याज्ञिक की अग्नि लाने की आज्ञा तथा स्मशान आदि अपवित्र स्थानों की अग्नि का निषेध किया गया है। तथा जैसे -याज्ञिक के यहाँ के अन्न लेने की आज्ञा तथा निंदित व्यक्ति के अन्न का निषेध किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2058,16 +2242,6 @@ Although all souls are essentially of the same nature in so far as they are part
 अधिकरण-त्रयार्थम् अनुवदन् अनन्तर-सूत्र-शङ्काम् आह - **एवम्** इति ।  
 **अनुज्ञा-परिहारौ देह-सम्बन्धाज् ज्योतिरादिवत्** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although all the individual selves have the same nature through (each of them) being a part of the Brahman, through (each of them) being a knower etc., yet permission and prohibition (to study and to avoid the study of the Veda etc.) are based upon the relationship with pure and impure bodies which consist of (those of) the Brāhmin, the Kṣhattriya, the Vaiśya and the Śūdra, and of other bodies.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी जीव ब्रह्म के अंश और ज्ञातृत्व धर्म वाले हैं यह बात सही है, उनमें जो भेद है वह, ब्राह्मणक्षत्रिय वैश्य शूद्र आदि शरीर संबंध से शुचि अशुचि माना गया है इसी आधार पर शास्त्रों में आज्ञा और निषेध का विधान किया गया है जैसे कि अग्नि स्वरूपतः एक है पर, पवित्र याज्ञिक की अग्नि लाने की आज्ञा तथा स्मशान आदि अपवित्र स्थानों की अग्नि का निषेध किया गया है। तथा जैसे -याज्ञिक के यहाँ के अन्न लेने की आज्ञा तथा निंदित व्यक्ति के अन्न का निषेध किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2077,19 +2251,22 @@ Although all the individual selves have the same nature through (each of them) b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'As in the case of fire and so on.' All fire is of the same kind, and yet one willingly fetches fire from the house of a Brāhmaṇa, while one shuns fire from a place where dead bodies are burnt.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As is the case with fire etc." For instance, although (all) fires have the same nature as possessing the generic properties of fire, yet fire is brought for use out of the house of a person learned in the Vedas, but the fire of a burning ground is prohibited from being brought out.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्योतिरादिवत् – यथाग्नेरग्नित्वेन एकरूपत्वेऽपि श्रोत्रियागारादग्निराह्रियते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As is the case with fire etc." For instance, although (all) fires have the same nature as possessing the generic properties of fire, yet fire is brought for use out of the house of a person learned in the Vedas, but the fire of a burning ground is prohibited from being brought out.
 </details>
 </details>
 
@@ -2113,9 +2290,17 @@ Although all the individual selves have the same nature through (each of them) b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And from a Brāhmaṇa one accepts food without any objection, while one refuses food from a low person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For instance, again, food etc. are permitted to be brought for use from a person learned in the Veda etc., while they are prohibited from being brought out from the house of a sinner.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2132,11 +2317,6 @@ And from a Brāhmaṇa one accepts food without any objection, while one refuses
 
 ॥ **अनुज्ञा-परिहारौ देह-सम्बन्धाज् ज्योतिरादिवत्** ॥ आदि-शब्दार्थम् आह - **यथा चे**ति ॥ 47 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For instance, again, food etc. are permitted to be brought for use from a person learned in the Veda etc., while they are prohibited from being brought out from the house of a sinner.
-</details>
 </details>
 
 ## जीवेषु ब्रह्मांशत्वनिबन्धनभोगसाङ्कर्यानवकाशः
@@ -2148,9 +2328,19 @@ For instance, again, food etc. are permitted to be brought for use from a person
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 48\. And on account of non-connectedness there is no confusion.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 48. Asantateśchāvyatikaraḥ (264)
+
+There is no confusion (among the individual selves in regard to their experiences) because also of the absence of infinite extension (in respect of each of them).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2169,13 +2359,6 @@ For instance, again, food etc. are permitted to be brought for use from a person
 समन्तात् ततिः सन्ततिः - विभुत्वं, तद्-अभावो ऽसन्ततिः - अणुत्वम्;  
 "अन्योन्य-भेदाद्" इति च-शब्द-समुच्चितो हेतुर् दर्शितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 48. Asantateśchāvyatikaraḥ (264)
-
-There is no confusion (among the individual selves in regard to their experiences) because also of the absence of infinite extension (in respect of each of them).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2186,9 +2369,22 @@ There is no confusion (among the individual selves in regard to their experience
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although the souls, as being parts of Brahman and so on, are of essentially the same character, they are actually separate, for each of them is of atomic size and resides in a separate body. For this reason there is no confusion or mixing up of the individual spheres of enjoyment and experience.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although, owing to their being the parts of the Brahman, they have the same nature, yet the individual selves are mutually distinct, and, owing to their having each the size of an atom, are distinct in each body; and therefore there will be no confusion of their experiences.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मांशता आदि कारणों से जीवों की एकता होते हुए भी, जीवों के पारस्परिक भेद तथा अणुरूप से प्रतिशरीर में भिन्नता होने से भोग व्यतिकर अर्थात् एक दूसरे के भोग में, मिलावट नहीं हो पाती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2201,16 +2397,6 @@ Although the souls, as being parts of Brahman and so on, are of essentially the 
 ब्रह्मांशत्वादिनैक-रूपत्वे सत्य् अपि .... ...  
 इत्य् अभिप्रायेण स्व-पक्षे भोग-व्यतिकराभाव उक्तः ॥ 48 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although, owing to their being the parts of the Brahman, they have the same nature, yet the individual selves are mutually distinct, and, owing to their having each the size of an atom, are distinct in each body; and therefore there will be no confusion of their experiences.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मांशता आदि कारणों से जीवों की एकता होते हुए भी, जीवों के पारस्परिक भेद तथा अणुरूप से प्रतिशरीर में भिन्नता होने से भोग व्यतिकर अर्थात् एक दूसरे के भोग में, मिलावट नहीं हो पाती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2221,9 +2407,26 @@ Although, owing to their being the parts of the Brahman, they have the same natu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtrakāra introduces this reference to an advantage of his own view of things, in order to intimate that the views of the soul being Brahman deluded or else Brahman affected by a limiting adjunct are on their part incapable of explaining how it is that the experiences of the individual Self and the highest Self, and of the several individual Selfs, are not mixed up.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the theory (of the Advaitins) that the individual self is the Brahman Himself who is subject to illusions, and according also to the theory (of Bhāskara) that the Brahman who is subject to (real) limiting conditions is the individual self, there are all the difficulties such as the confusion of experiences between the individual self and the Supreme Self, and also among the individual selves themselves. Having this in mind, the absence of any (such) confusion of experiences according to his view was declared (by the Sūtrakāra). 1023
+
+It may, however, be said that in the case of the theory that the Brahman who is subject to illusions is the individual self, there are such things as separation in respect of the experiences (of different selves) on account of that distinction among the limiting conditions which is brought about by ignorance. To this objection, he (i.e., the Sūtrakāra) gives the answer thus:-
+
+> **Note 1023:** 'Tati' is taken to be 'extension'; 'santati' means infinite extension, and its absence is indicated by 'asantati'. The 'cha' in the aphorism points to an additional reason not explicitly mentioned. This is taken to be the mutual distinction among the individual selves. Such distinction is based on the fact that each self feels individually, 'I am happy." "I am sorry,' and so on; the experiences of other selves are not felt by any self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भ्रांतब्रह्म जीववाद तथा उपहित ब्रह्म जीववाद में तो जीव और परमात्मा एवं जीवों में परस्परभोग व्यतिकर की संभावना है, इसीलिए अपने मतानुसार भोग व्यतिकराभाव दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2248,20 +2451,6 @@ The Sūtrakāra introduces this reference to an advantage of his own view of thi
 तन् न — प्रतिसन्धानाभाव-रूपा व्यवस्थेत्य् अभिप्रेतत्वात्;  
 तिरस्कारकाभावे सति प्रतिसन्धानम् आत्मैक्य-व्यापकम्, तिरस्कारकाभावे ऽप्य् अप्रतिसन्धानाद् आत्मैक्य-निवृत्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the theory (of the Advaitins) that the individual self is the Brahman Himself who is subject to illusions, and according also to the theory (of Bhāskara) that the Brahman who is subject to (real) limiting conditions is the individual self, there are all the difficulties such as the confusion of experiences between the individual self and the Supreme Self, and also among the individual selves themselves. Having this in mind, the absence of any (such) confusion of experiences according to his view was declared (by the Sūtrakāra). 1023
-
-It may, however, be said that in the case of the theory that the Brahman who is subject to illusions is the individual self, there are such things as separation in respect of the experiences (of different selves) on account of that distinction among the limiting conditions which is brought about by ignorance. To this objection, he (i.e., the Sūtrakāra) gives the answer thus:-
-
-> **Note 1023:** 'Tati' is taken to be 'extension'; 'santati' means infinite extension, and its absence is indicated by 'asantati'. The 'cha' in the aphorism points to an additional reason not explicitly mentioned. This is taken to be the mutual distinction among the individual selves. Such distinction is based on the fact that each self feels individually, 'I am happy." "I am sorry,' and so on; the experiences of other selves are not felt by any self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भ्रांतब्रह्म जीववाद तथा उपहित ब्रह्म जीववाद में तो जीव और परमात्मा एवं जीवों में परस्परभोग व्यतिकर की संभावना है, इसीलिए अपने मतानुसार भोग व्यतिकराभाव दिखलाया गया है।
-</details>
 </details>
 
 ## ब्रह्माज्ञानवादे भोगव्यवस्थाया अभावः
@@ -2273,9 +2462,17 @@ It may, however, be said that in the case of the theory that the Brahman who is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But may not, on the view of the soul being Brahman deluded, the distinction of the several spheres of experience be explained by means of the difference of the limiting adjuncts presented by Nescience?--This the next Sūtra negatives.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि भ्रांतब्रह्मवाद में भी, अविद्याकृत उपाधि मान कर, भेद स्वीकारने से भोग्यव्यवस्था हो सकेगी उसका उत्तर देते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2292,11 +2489,6 @@ But may not, on the view of the soul being Brahman deluded, the distinction of t
 
 अनन्तर-सूत्र-शङ्काम् आह - **नन्व्** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि भ्रांतब्रह्मवाद में भी, अविद्याकृत उपाधि मान कर, भेद स्वीकारने से भोग्यव्यवस्था हो सकेगी उसका उत्तर देते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2318,22 +2510,25 @@ But may not, on the view of the soul being Brahman deluded, the distinction of t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 49\. And it is a mere apparent argument.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२६५. आभास एव च ॥ २–३–४९ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Sūtra 49. Ābhāsā eva cha (265)
 
 It (i.e., the reasoning in support of the view that the Brahman when subject to illusion is the individual self) is undoubtedly fallacious besides.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२६५. आभास एव च ॥ २–३–४९ ॥**
 </details>
 </details>
 
@@ -2344,9 +2539,22 @@ It (i.e., the reasoning in support of the view that the Brahman when subject to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The argumentation by which it is sought to prove that that being whose nature is constituted by absolutely uniform light, i.e. intelligence, is differentiated by limiting adjuncts which presuppose an obscuration of that essential nature, is a mere apparent (fallacious) one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As regards Him whose essential nature is pure intelligence, (which is) indivisible and uniform, the reason, which proves that distinction among limiting conditions which is due to ignorance and which is preceded by the concealment of His essential nature (by ignorance), is undoubtedly fallacious. It has already been demonstrated (under Ved. Sūt. I. 1. 1.) that the concealment of intelligence as regards Him whose essential nature consists only of intelligence is undoubtedly the destruction of intelligence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अखंड एक रस, एक मात्र प्रकाश स्वरूप ब्रह्म के स्वरूप को ढकने वाले उपाधिभेद के समर्थन में जो हेतु उपस्थित किया जाता है, वह हेत्वाभास मात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2362,16 +2570,6 @@ The argumentation by which it is sought to prove that that being whose nature is
 तिरोधानादिकम् एवानुपपन्नम् ।  
 उपपन्ने ऽपि न व्यवस्थोपपत्तिर् इत्य् अर्थः ॥ 49 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As regards Him whose essential nature is pure intelligence, (which is) indivisible and uniform, the reason, which proves that distinction among limiting conditions which is due to ignorance and which is preceded by the concealment of His essential nature (by ignorance), is undoubtedly fallacious. It has already been demonstrated (under Ved. Sūt. I. 1. 1.) that the concealment of intelligence as regards Him whose essential nature consists only of intelligence is undoubtedly the destruction of intelligence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अखंड एक रस, एक मात्र प्रकाश स्वरूप ब्रह्म के स्वरूप को ढकने वाले उपाधिभेद के समर्थन में जो हेतु उपस्थित किया जाता है, वह हेत्वाभास मात्र है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2381,19 +2579,22 @@ As regards Him whose essential nature is pure intelligence, (which is) indivisib
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, as we have shown before, obscuration of the light of that which is nothing but light means destruction of that light.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रकाशैकस्वरूपस्य प्रकाशतिरोधानं प्रकाशनाश एवेति प्रागेवोपपादितम्।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 प्रकाशवान् के प्रकाश का तिरोधान होना तो प्रकाश नाश ही है, ऐसा बतला चुके हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकाशैकस्वरूपस्य प्रकाशतिरोधानं प्रकाशनाश एवेति प्रागेवोपपादितम्।
 </details>
 </details>
 
@@ -2404,17 +2605,14 @@ For, as we have shown before, obscuration of the light of that which is nothing 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If we accept as the reading of the Sūtra 'ābhāśāḥ' (in plural) the meaning is that the various reasons set forth by the adherents of that doctrine are all of them fallacious.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आभासा एव इति वा पाठः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Or the reading of the aphorism is-"They are undoubtedly fallacious." If so, it means the reasons are all fallacious.
 </details>
@@ -2422,6 +2620,12 @@ Or the reading of the aphorism is-"They are undoubtedly fallacious." If so, it m
 <details><summary>ललित-कृष्णः</summary>
 
 सूत्र में " आभासा एव" ऐसा पाठान्तर भी मिलता है, जिसके अनुसार अर्थ किया जाता है कि जितने भी हेतु उपस्थित किए जाते हैं, वे सब आभास हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आभासा एव इति वा पाठः;
 </details>
 </details>
 
@@ -2435,17 +2639,14 @@ Or the reading of the aphorism is-"They are undoubtedly fallacious." If so, it m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'and' of the Sūtra is meant to point out that that doctrine, moreover, is in conflict with texts such as 'thinking himself to be different from the Mover' (Śvet. Up. I, 6); 'there are two unborn ones, one a ruler, the other not a ruler' (I, 9); 'of those two one eats the sweet fruit' (V, 6); and others.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा सति हेतव आभासाः, चकारात् **पृथगात्मानं प्रेरितारं च मत्वा** (श्वेत.१.६) **ज्ञाज्ञौ द्वौ** (श्वे.१.६.९) **तयोरन्यः पिप्पलं स्वाद्वत्ति** (श्वे.४.६) इत्यादिश्रुतिविरोधश्च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 From the word cha (or 'besides') contradiction with the following and other such scriptural passages is made out here:-"Knowing the individual self and the Impeller to be different" (Śvet. Up. I. 6); "The two who are the intelligent and the ignorant " (Śvet. Up. I. 9); and "One of the two eats the sweet pippala fruit" (Śvet. Up. IV. 6)
 </details>
@@ -2456,6 +2657,12 @@ From the word cha (or 'besides') contradiction with the following and other such
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा सति हेतव आभासाः, चकारात् **पृथगात्मानं प्रेरितारं च मत्वा** (श्वेत.१.६) **ज्ञाज्ञौ द्वौ** (श्वे.१.६.९) **तयोरन्यः पिप्पलं स्वाद्वत्ति** (श्वे.४.६) इत्यादिश्रुतिविरोधश्च ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविद्या-परिकल्पितोपाधि-भेदे ऽपि सर्वोपाधिभिर् उपहित-स्वरूपस्यैकत्वाभ्युपगमात् भोग-व्यतिकरस् तद्-अवस्थ एव ॥ ४९ ॥
@@ -2463,9 +2670,17 @@ From the word cha (or 'besides') contradiction with the following and other such
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For even if difference is due to upādhis which are the figment of Nescience, there is no escaping the conclusion that the spheres of experience must be mixed up, since the theory admits that the thing itself with which all the limiting adjuncts connect themselves is one only.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अविद्या परिकल्पित उपाधि भेदवाद में भी, उपाधियों से ब्रह्म के स्वरूप के उपहित होने पर भी, एकत्व स्वीकारने में जो भोग का व्यतिकर होता है वह भी रहता ही है, यही चकार के प्रयोग का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2480,11 +2695,6 @@ For even if difference is due to upādhis which are the figment of Nescience, th
 
 तिरोधानाद्य् एव नोपपद्यते, उपपन्ने ऽपि व्यवस्था नोपपद्यत इत्य् अर्थः ॥ * ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अविद्या परिकल्पित उपाधि भेदवाद में भी, उपाधियों से ब्रह्म के स्वरूप के उपहित होने पर भी, एकत्व स्वीकारने में जो भोग का व्यतिकर होता है वह भी रहता ही है, यही चकार के प्रयोग का तात्पर्य है।
-</details>
 </details>
 
 ## सत्वोपाध्युपहितब्रह्मजीववादेऽप्यव्यवस्था
@@ -2496,9 +2706,26 @@ For even if difference is due to upādhis which are the figment of Nescience, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this cannot be urged against the theory of the individual soul being Brahman in so far as determined by real limiting adjuncts; for on that view we may explain the difference of spheres of experience as due to the beginningless adr̥shṭas which are the cause of the difference of the limiting adjuncts!--To this the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although there may be that distinction among the limiting conditions which is manufactured by ignorance, oneness is admitted to exist in regard to Him whose essential nature is conditioned by all the limiting adjuncts, and therefore the confusion of experiences remains in the same state itself. 1024
+
+This doubt is raised here that, even according to the theory that the individual self is the Brahman conditioned by limiting adjuncts which are really existent, through the influence of the beginningless adṛiṣhṭa which is the cause of the distinctions among limiting adjuncts, there will be separation (in regard to the experiences of individual selves). To this objection, he (i.e., the Sūtrakāra) gives the answer as follows:-
+
+> **Note 1024:** The obscuration of the essential nature of the Brahman as luminous knowledge is the destruction of His essential nature. (See Vol. I, p. 142). Even assuming that this hypothesis is admissible, the confusion among the experiences of the individual selves is unavoidable on its basis.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पारमार्थिक उपाधि उपहित ब्रह्म जीववाद में भी उपाधि भेद के कारणभूत, अनादि अदृष्ट कर्म ही व्यवस्थापक होंगे। इसका उत्तर-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2515,20 +2742,6 @@ But this cannot be urged against the theory of the individual soul being Brahman
 
 अनन्तर-सूत्र-शङ्काम् आह - **पारमार्थिके**ति । इदम् अप्याशङ्क्याहेत्य् अपि-शब्दार्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although there may be that distinction among the limiting conditions which is manufactured by ignorance, oneness is admitted to exist in regard to Him whose essential nature is conditioned by all the limiting adjuncts, and therefore the confusion of experiences remains in the same state itself. 1024
-
-This doubt is raised here that, even according to the theory that the individual self is the Brahman conditioned by limiting adjuncts which are really existent, through the influence of the beginningless adṛiṣhṭa which is the cause of the distinctions among limiting adjuncts, there will be separation (in regard to the experiences of individual selves). To this objection, he (i.e., the Sūtrakāra) gives the answer as follows:-
-
-> **Note 1024:** The obscuration of the essential nature of the Brahman as luminous knowledge is the destruction of His essential nature. (See Vol. I, p. 142). Even assuming that this hypothesis is admissible, the confusion among the experiences of the individual selves is unavoidable on its basis.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पारमार्थिक उपाधि उपहित ब्रह्म जीववाद में भी उपाधि भेद के कारणभूत, अनादि अदृष्ट कर्म ही व्यवस्थापक होंगे। इसका उत्तर-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2538,21 +2751,24 @@ This doubt is raised here that, even according to the theory that the individual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 50\. On account of the non-determination of the adr̥shṭas.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२६६. अदृष्टानियमात्॥ २–३–५० ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Sūtra 50. Adṛishṭāniyamāt (266)
 
 There is no cause regulative of the adṛiṣhṭa (of the individual selves).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२६६. अदृष्टानियमात्॥ २–३–५० ॥**
 </details>
 </details>
 
@@ -2564,9 +2780,24 @@ There is no cause regulative of the adṛiṣhṭa (of the individual selves).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the adr̥shṭas also which are the causes of the series of upādhis have for their substrate Brahman itself, there is no reason for their definite allotment (to definite individual souls), and hence again there is no definite separation of the spheres of experience. For the limiting adjuncts as well as the adr̥shṭas cannot by their connexion with Brahman split up Brahman itself which is essentially one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even the adṛiṣhṭa which is the indirect cause of limiting conditions has the essential nature of the Brahman (who is one only) as its abode, and there being no cause that is regulative of it, there is indeed confusion (in regard to the adṛiṣhṭa); because it is not possible to divide the essential nature of the Brahman by means of limiting conditions as well as by means of the adṛiṣhṭas through their own contact (with the Brahman),1025
+
+> **Note 1025:** The substratum of the limiting conditions is one only; and it cannot be divided into bits. The separation of the experiences of the individual selves cannot therefore be established on the basis of the adṛiṣhṭas brought into being by limiting conditions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपाधि उपहितब्रह्म के अंशगत भेद को मानने पर भी, ब्रह्म का जो अंश और उपाधि के साथ संबंध होने के नाते, उपाधिकृत भोग, केवल उस अंश में ही होगा, ऐसा नहीं कह सकते, क्योंकि सारी उपाधियों का अदृष्ट परमात्मा से आत्मीय संबंध है, इसलिए ब्रह्म के स्वरूप में भी उनका होना संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2589,18 +2820,6 @@ As the adr̥shṭas also which are the causes of the series of upādhis have for
 
 उपाध्याश्रयस्यैकत्वात् तस्य चाच्छेद्यत्वाद् व्यवस्थानुपपत्तिर् इत्य् अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even the adṛiṣhṭa which is the indirect cause of limiting conditions has the essential nature of the Brahman (who is one only) as its abode, and there being no cause that is regulative of it, there is indeed confusion (in regard to the adṛiṣhṭa); because it is not possible to divide the essential nature of the Brahman by means of limiting conditions as well as by means of the adṛiṣhṭas through their own contact (with the Brahman),1025
-
-> **Note 1025:** The substratum of the limiting conditions is one only; and it cannot be divided into bits. The separation of the experiences of the individual selves cannot therefore be established on the basis of the adṛiṣhṭas brought into being by limiting conditions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपाधि उपहितब्रह्म के अंशगत भेद को मानने पर भी, ब्रह्म का जो अंश और उपाधि के साथ संबंध होने के नाते, उपाधिकृत भोग, केवल उस अंश में ही होगा, ऐसा नहीं कह सकते, क्योंकि सारी उपाधियों का अदृष्ट परमात्मा से आत्मीय संबंध है, इसलिए ब्रह्म के स्वरूप में भी उनका होना संभव है।
-</details>
 </details>
 
 ## अदृष्टहेतुभूतसङ्कल्पव्यवस्थयाऽपि भोगव्यवस्थाया असिद्धिः
@@ -2612,9 +2831,19 @@ Even the adṛiṣhṭa which is the indirect cause of limiting conditions has t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 51\. And it is thus also in the case of purposes and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 51. Abhisandhyādishvapi chaivam (267)
+
+The case is undoubtedly the same with regard to mental resolves and other connected acts (of physical exertion).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2633,13 +2862,6 @@ Even the adṛiṣhṭa which is the indirect cause of limiting conditions has t
 च-शब्दो ऽवधारणे एवम् एवेत्य् अर्थः ।  
 अभिसन्धिः - सङ्कल्पः, आदि-शब्दाद् उद्योगानुष्ठानादिकं विवक्षितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 51. Abhisandhyādishvapi chaivam (267)
-
-The case is undoubtedly the same with regard to mental resolves and other connected acts (of physical exertion).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2649,9 +2871,24 @@ The case is undoubtedly the same with regard to mental resolves and other connec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the same reason there can be no definite restriction in the case of purposes and so on which are the causes of the different adr̥shṭas. (For they also cannot introduce plurality into Brahman that is fundamentally one.)
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even as regards mental resolves and the other connected acts of physical exertion which are the cause of the adṛiṣhṭa, for the very reason that has been given (namely, that the Brahman is one and cannot be divided into bits), there is undoubtedly no regulation. 1026
+
+> **Note 1026:** 'Cha' in the aphorism indicates emphasis and has been rendered as 'undoubtedly '.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार अदृष्ट हेतुभूत अभिसंधि आदि में भी अनियम ही होगा ( अर्थात् " एकोऽहं बहुस्या" इत्यादि ब्रह्माभिषंधि, जीव से संबंधित हो जायगी)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2673,18 +2910,6 @@ For the same reason there can be no definite restriction in the case of purposes
 
 **उक्ताद् एवे**ति - अच्छेद्यत्वात् सर्व-प्रदेशानां ब्रह्म-स्वरूप-भूत-प्रदेशत्वाद् एवेत्य् अर्थः ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even as regards mental resolves and the other connected acts of physical exertion which are the cause of the adṛiṣhṭa, for the very reason that has been given (namely, that the Brahman is one and cannot be divided into bits), there is undoubtedly no regulation. 1026
-
-> **Note 1026:** 'Cha' in the aphorism indicates emphasis and has been rendered as 'undoubtedly '.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार अदृष्ट हेतुभूत अभिसंधि आदि में भी अनियम ही होगा ( अर्थात् " एकोऽहं बहुस्या" इत्यादि ब्रह्माभिषंधि, जीव से संबंधित हो जायगी)
-</details>
 </details>
 
 ## उपाधिप्रदेशकृतभोगव्यवस्थानिरासः
@@ -2696,9 +2921,19 @@ Even as regards mental resolves and the other connected acts of physical exertio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 52\. Should it be said (that that is possible) owing to the difference of place; we deny this, on account of (all upādhis) being within (all places).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 52. Pradeśabhedāditi chennāntarbhāvāt (268)
+
+If it be said that because the part (of the Brahman associated with limiting conditions) is distinct (from the part not so associated) and there is separation (among the experiences of the individual selves), it is not so, because all parts are included in all the limiting conditions.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2715,13 +2950,6 @@ Even as regards mental resolves and the other connected acts of physical exertio
 
 ॥ **प्रदेश-भेदाद् इति चेन् नान्तर्भावात्** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 52. Pradeśabhedāditi chennāntarbhāvāt (268)
-
-If it be said that because the part (of the Brahman associated with limiting conditions) is distinct (from the part not so associated) and there is separation (among the experiences of the individual selves), it is not so, because all parts are included in all the limiting conditions.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2735,9 +2963,24 @@ If it be said that because the part (of the Brahman associated with limiting con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although Brahman is one only and not to be split by the several limiting adjuncts with which it is connected, yet the separation of the spheres of enjoyment is not impossible since the places of Brahman which are connected with the upādhis are distinct.--This the Sūtra negatives on the ground that, as the upādhis move here and there and hence all places enter into connexion with all upādhis, the mixing up of spheres of enjoyment cannot be avoided. And even if the upādhis were connected with different places, the pain connected with some particular place would affect the whole of Brahman which is one only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said thus (by Bhāskara): No doubt, the essential nature of the Brahman is one only; it is incapable of division and is associated with limiting conditions of many kinds. Nevertheless, through the distinction (of the unconditioned part) from that part of the Brahman which is associated with limiting conditions, the separation (with regard to the experiences of individual selves) becomes undoubtedly established. If it be so said, it is replied that it is not right to say so; because the limiting conditions move from place to place, all parts of the Brahman are included in all the limiting conditions, and hence the confusion of the experiences of the individual selves remains assuredly in that same condition (as before). Although the association of limiting conditions is separately with parts of the Brahman, all things are parts. of the Brahman, and miseries associated with each particular part accrue to the Brahman Himself.1027
+
+> **Note 1027:** Confusion among the experiences of the individual selves and between the experiences of the Brahman and those of the selves is pointed out here as arising from the theories criticised.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि ब्रह्म स्वरूपतः एक तथा उपाधि संबंध होते हुए भी अविभक्त ही है, फिर भी उपाधियों के साथ, ब्रह्म के विभिन्नांशों का संबंध होने से भोग व्यवस्था अवश्य ही होगी। ऐसा नहीं है कि जो जो उपाधियां हैं वे सब परमात्मा की अंश होने से एक ही हैं ठीक है; ब्रह्मांश के दोषों का, इसी नाते ब्रह्म में भी संश्लेष हो ही जायगा अंशों के दुःख ब्रह्म के ही दुःख माने जायेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2762,18 +3005,6 @@ Although Brahman is one only and not to be split by the several limiting adjunct
 
 एतेषां भोगादयो ब्रह्मणि स्युर् इत्य् आह - **प्रदेश-भेदेने**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said thus (by Bhāskara): No doubt, the essential nature of the Brahman is one only; it is incapable of division and is associated with limiting conditions of many kinds. Nevertheless, through the distinction (of the unconditioned part) from that part of the Brahman which is associated with limiting conditions, the separation (with regard to the experiences of individual selves) becomes undoubtedly established. If it be so said, it is replied that it is not right to say so; because the limiting conditions move from place to place, all parts of the Brahman are included in all the limiting conditions, and hence the confusion of the experiences of the individual selves remains assuredly in that same condition (as before). Although the association of limiting conditions is separately with parts of the Brahman, all things are parts. of the Brahman, and miseries associated with each particular part accrue to the Brahman Himself.1027
-
-> **Note 1027:** Confusion among the experiences of the individual selves and between the experiences of the Brahman and those of the selves is pointed out here as arising from the theories criticised.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि ब्रह्म स्वरूपतः एक तथा उपाधि संबंध होते हुए भी अविभक्त ही है, फिर भी उपाधियों के साथ, ब्रह्म के विभिन्नांशों का संबंध होने से भोग व्यवस्था अवश्य ही होगी। ऐसा नहीं है कि जो जो उपाधियां हैं वे सब परमात्मा की अंश होने से एक ही हैं ठीक है; ब्रह्मांश के दोषों का, इसी नाते ब्रह्म में भी संश्लेष हो ही जायगा अंशों के दुःख ब्रह्म के ही दुःख माने जायेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2784,9 +3015,24 @@ It may, however, be said thus (by Bhāskara): No doubt, the essential nature of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The two Sūtras II, 3, 32 and 37 have stated an objection against those who, without taking their stand on the Veda, held the view of an all-pervading soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under the two earlier aphorisms, namely, "Otherwise, it will lead to eternal perception or eternal non perception (on the part of the individual self), or it will be restricted to either of them" (Ved. Sūt. II. 3. 32), and "There would be no restriction (in regard to being the enjoyer} just as in the case of perception' (Ved. Sūt. II. 3. 36), the errors pertaining to those who, remaining outside the pale of the Veda, uphold the theory that the individual self is all-pervading, have been explained. Here, however, under the aphorisms beginning with-"It (i.e., the reasoning in support of the view that the deluded Brahman is the individual self) is also undoubtedly fallacious" (Ved. Sūt. II. 3. 49) the errors pertaining to those who, while upholding the authority of the Veda, maintain that there is only one Self, are explained. 1028
+
+> **Note 1028:** Śaṅkara has taken the aphorisms here as refuting the Sāṅkhya. Rāmānuja is of the view that the Sāṅkhya theory has been refuted in earlier aphorisms ending with II. 3. 36.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+“नित्योपलभ्युपलब्धि " "उपलब्धिवदनियमः" इत्यादि दोनों सूत्रों से वेदवाह्य सर्वगत जीव वादी कपिल आदि मतों का दोष बतला चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2900,18 +3146,6 @@ The two Sūtras II, 3, 32 and 37 have stated an objection against those who, wit
 प्रथमे व्रणस्यात्मन्य् अभावान् न शरीर-गतस्य शरीरि-गतत्वं, द्वितीये शरीरस्य व्रण-ज्ञानाभावान् न तद्-दुःखस्यात्म-गतत्वम् इत्य् उभयथापि दृष्टान्तस्य साध्य-विकलता,  
 अतो नेश्वरस्यास्मन्-मते दुःखित्वादि-प्रसङ्गः ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under the two earlier aphorisms, namely, "Otherwise, it will lead to eternal perception or eternal non perception (on the part of the individual self), or it will be restricted to either of them" (Ved. Sūt. II. 3. 32), and "There would be no restriction (in regard to being the enjoyer} just as in the case of perception' (Ved. Sūt. II. 3. 36), the errors pertaining to those who, remaining outside the pale of the Veda, uphold the theory that the individual self is all-pervading, have been explained. Here, however, under the aphorisms beginning with-"It (i.e., the reasoning in support of the view that the deluded Brahman is the individual self) is also undoubtedly fallacious" (Ved. Sūt. II. 3. 49) the errors pertaining to those who, while upholding the authority of the Veda, maintain that there is only one Self, are explained. 1028
-
-> **Note 1028:** Śaṅkara has taken the aphorisms here as refuting the Sāṅkhya. Rāmānuja is of the view that the Sāṅkhya theory has been refuted in earlier aphorisms ending with II. 3. 36.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-“नित्योपलभ्युपलब्धि " "उपलब्धिवदनियमः" इत्यादि दोनों सूत्रों से वेदवाह्य सर्वगत जीव वादी कपिल आदि मतों का दोष बतला चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2921,19 +3155,22 @@ Under the two earlier aphorisms, namely, "Otherwise, it will lead to eternal per
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras II, 3, 50 and ff., on the other hand, combat the view of those who, while basing their doctrine on the Veda, teach the absolute unity of the Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्र तु **आभास एव च** (ब्र.सू.२.३.४९) इत्यादिभिस्सूत्रैः वेदावलम्बिनामात्मैकत्ववादिनां दोष उच्यते॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 यहाँ "आभास एव च " इत्यादि सूत्रों से वेदावलंबी अद्वैत वादियों का दोष बतलाया गया।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्र तु **आभास एव च** (ब्र.सू.२.३.४९) इत्यादिभिस्सूत्रैः वेदावलम्बिनामात्मैकत्ववादिनां दोष उच्यते॥
 </details>
 </details>
 
@@ -2944,9 +3181,12 @@ The Sūtras II, 3, 50 and ff., on the other hand, combat the view of those who, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the part.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

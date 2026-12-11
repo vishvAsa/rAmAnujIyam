@@ -17,9 +17,19 @@ title = "०२ तेजोधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. Fire (is produced) thence, for thus Scripture declares.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 10. Tejo'tastathāhyāha (226)
+
+The element of tejas is produced out of it (i.e., out of the element of air); indeed it (i.e., the scripture) says so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०२ तेजोधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 तेजो ऽतस् तथा ह्याह ॥ 2-3-10 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 10. Tejo'tastathāhyāha (226)
-
-The element of tejas is produced out of it (i.e., out of the element of air); indeed it (i.e., the scripture) says so.
 </details>
 </details>
 
@@ -51,9 +54,17 @@ The element of tejas is produced out of it (i.e., out of the element of air); in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been stated that everything different from Brahman is the effect of Brahman. The doubt now arises whether the more remote effects of Brahman originate, each of them, only from that substance which is their immediately antecedent cause or from Brahman in the form of that substance.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that all that is other than the Brahman is the effect produced by the Brahman (as the cause). Now the question that is taken up for consideration is whether, among the intermediate produced effects, the origination of each such effect is due merely to that thing which is its immediate cause, or whether it is due to the Brahman Himself who has assumed the form of such cause (i.e., has such cause for His body). What is it that is properly arrived at by reasoning? That it is due merely to each such thing.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -81,11 +92,6 @@ It has been stated that everything different from Brahman is the effect of Brahm
 यदा भवति, तदानीम् अपर्यवसानेन ब्रह्माभिधानासम्भवेन लक्षणा-प्रसङ्गाद् अभिध्यान-लिङ्गस्य तेजः-प्रभृति-शब्दानां ब्रह्म-परतावगमकत्वाभावाद् आकाशादि-शब्दानाम् आकाशादि-मात्र-परत्वेन केवलाकाशादेर् एव वाय्वाद्य्-उत्पत्तिर् इति भवति;  
 यदा व्युत्पत्ति-भङ्गादि-दोषो न भवति, तदानीम् अपर्यवसानेन ब्रह्माभिधान-सम्भवेन लक्षणा-प्रसङ्गाभावाद् अभिध्यान-लिङ्गस्य तेजः-प्रभृति-शब्दानां ब्रह्म-परतावगमकत्वाद् आकाशादि-शब्दास् तद्-अवस्थ-ब्रह्म-परा इत्य् आकाशाद्य्-अवस्थाद् ब्रह्मण एव वाय्वाद्य्-उत्पत्तिर् इति सिध्यति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that all that is other than the Brahman is the effect produced by the Brahman (as the cause). Now the question that is taken up for consideration is whether, among the intermediate produced effects, the origination of each such effect is due merely to that thing which is its immediate cause, or whether it is due to the Brahman Himself who has assumed the form of such cause (i.e., has such cause for His body). What is it that is properly arrived at by reasoning? That it is due merely to each such thing.
-</details>
 </details>
 
 ## पूर्वः पक्षः सहेतुकः
@@ -110,9 +116,22 @@ It has been stated above that all that is other than the Brahman is the effect p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The decision is that they originate from those substances only;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पिछले अधिकरण में बतलाया गया कि, ब्रह्म के अतिरिक्त सब कुछ ब्रह्म का ही कार्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -127,16 +146,6 @@ It has been stated above that all that is other than the Brahman is the effect p
 नैवम्, एकस्य कार्यस्य ब्रह्म-प्रसूतत्व-कथनात् पश्चात् तत्-तत्-कारण-व्यवहित-तत्त्व-सृष्टि-क्रम-निर्देश-बलाच् च तेषां तत्त्वानां परमात्म-शरीरत्व-श्रवणं सृष्ट्य्-अनन्तरानुप्रवेश-कृतम् औपचारिकं **"तत् सृष्ट्वा तद् एवानुप्राविशद्"** इति श्रुतेः,  
 अभिध्यानं च गौणम्, सर्वस्य ब्रह्म-जत्व-श्रुतिश् च पारम्पर्याभिप्रायेति पूर्व-पक्षोत्थानात् ॥ 10 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पिछले अधिकरण में बतलाया गया कि, ब्रह्म के अतिरिक्त सब कुछ ब्रह्म का ही कार्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,14 +155,17 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-कुतः?
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 अब विचार किया जाता है कि सृष्टि के बाद में जो कार्य होते हैं वे, कार्यों से उत्पन्न होते हैं अथवा परब्रह्म ही उनके भी कारण हैं?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः?
 </details>
 </details>
 
@@ -165,18 +177,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the text 'from air fire' directly states the origination of fire from air.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेजस्तावत् अतः – मातरिश्वन एवोत्पद्यते।  
-**वायोरग्निः** (तै.उ.आन.१) इति ह्याह ॥१०॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Surely, tejas is produced out of it, that is, out of air. Indeed, the scriptural statement, "From air, fire (was produced)" (Taitt. Up. II. 1. 1), says so.985
 
@@ -189,6 +197,13 @@ Surely, tejas is produced out of it, that is, out of air. Indeed, the scriptural
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तेजस्तावत् अतः – मातरिश्वन एवोत्पद्यते।  
+**वायोरग्निः** (तै.उ.आन.१) इति ह्याह ॥१०॥
+</details>
+</details>
+
 ## अपां तेजस एव केवलात् सृष्टिशङ्का
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -198,9 +213,19 @@ Surely, tejas is produced out of it, that is, out of air. Indeed, the scriptural
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. Water (from fire).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 11. Āpaḥ (227)
+
+The element of water (is produced from that element of tejas).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -218,13 +243,6 @@ Surely, tejas is produced out of it, that is, out of air. Indeed, the scriptural
 **॥ आपः ॥**  
 **अतस् तथा ह्याहेत्य्** अनुषङ्गः ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 11. Āpaḥ (227)
-
-The element of water (is produced from that element of tejas).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -235,9 +253,24 @@ The element of water (is produced from that element of tejas).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Water also originates 'thence,' i. e from fire; for so the texts declare 'From fire water' (Taitt. Up. II, 1, 1); 'that sent forth water' (Cḥ. Up. VI, 2, 3).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The element of water also is certainly produced 'out of it', that is, out of the element of tejas. Indeed, the scriptural statements-"From fire, water (was produced)" (Taitt. Up. II. 1. 1), and "It (i.e., tejas) created water "' (Chhānd. Up. VI. 2. 3)-say so.986
+
+> **Note 986:** In Chhānd. Up. (VI. 2. 3), ""It" stands for "the Brahman" according to the Vedāntin.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जल भी - तेज से उत्पन्न होता है, "अग्नि से जल हुआ "फिर जल की सृष्टि की “इत्यादि वाक्यों से ऐसा ही ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -251,18 +284,6 @@ Water also originates 'thence,' i. e from fire; for so the texts declare 'From f
 **आपः ।**  
 **अतः** इत्याद्य्-अनुषङ्गः ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The element of water also is certainly produced 'out of it', that is, out of the element of tejas. Indeed, the scriptural statements-"From fire, water (was produced)" (Taitt. Up. II. 1. 1), and "It (i.e., tejas) created water "' (Chhānd. Up. VI. 2. 3)-say so.986
-
-> **Note 986:** In Chhānd. Up. (VI. 2. 3), ""It" stands for "the Brahman" according to the Vedāntin.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जल भी - तेज से उत्पन्न होता है, "अग्नि से जल हुआ "फिर जल की सृष्टि की “इत्यादि वाक्यों से ऐसा ही ज्ञात होता है।
-</details>
 </details>
 
 ## पृथिव्या अपि केवलायाः, अप्सृष्टिशङ्का
@@ -274,9 +295,21 @@ The element of water also is certainly produced 'out of it', that is, out of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. Earth (from water).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 12. Pṛithivī (228)
+
+The element of earth (is produced from water).987
+
+> **Note 987:** Śaṅkara reads together Sūtras 12 and 13 as one Sūtra which constitutes an Adhikaraṇa by itself.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -294,15 +327,6 @@ The element of water also is certainly produced 'out of it', that is, out of the
 **॥ पृथिवी ॥**  
 अत्राप्य् अनुषङ्गः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 12. Pṛithivī (228)
-
-The element of earth (is produced from water).987
-
-> **Note 987:** Śaṅkara reads together Sūtras 12 and 13 as one Sūtra which constitutes an Adhikaraṇa by itself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -313,9 +337,22 @@ The element of earth (is produced from water).987
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Earth originates from water; for so the texts declare 'From water earth' (Taitt Up. II. 1, 1). 'It (water) sent forth food' (Cḥ. Up. VI, 2, 3).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The (element of) earth is produced from water. (The scriptural texts), "From water, the element of earth (was produced)" (Taitt. Up. II. 1. 1) and "It (i.e., the element of water) created anna (i.e., the element of earth)" (Chhānd. Up. VI. 2. 4), say so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पृथ्वी जल से होती है, ऐसा - " जल से पृथ्वी हुई “उन जलों ने अन्न की सृष्टि की इत्यादि वाक्यों में कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -329,16 +366,6 @@ Earth originates from water; for so the texts declare 'From water earth' (Taitt 
 **पृथिवी ।**  
 तथेहाप्य् अनुषङ्गः ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The (element of) earth is produced from water. (The scriptural texts), "From water, the element of earth (was produced)" (Taitt. Up. II. 1. 1) and "It (i.e., the element of water) created anna (i.e., the element of earth)" (Chhānd. Up. VI. 2. 4), say so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पृथ्वी जल से होती है, ऐसा - " जल से पृथ्वी हुई “उन जलों ने अन्न की सृष्टि की इत्यादि वाक्यों में कहा गया है।
-</details>
 </details>
 
 ## ‘अन्न’ शब्दस्य पृथिव्यभिधायकत्वम्
@@ -350,9 +377,22 @@ The (element of) earth is produced from water. (The scriptural texts), "From wat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how can the word 'food' denote earth?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be asked how the element of earth is denoted by the word 'anna' (which ordinarily means 'food').
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्न शब्द से पृथ्वी अर्थ कैसे हो सकता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -369,16 +409,6 @@ But how can the word 'food' denote earth?
 
 उत्तर-सूत्र-शङ्काम् आह - **नन्व्** इति ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be asked how the element of earth is denoted by the word 'anna' (which ordinarily means 'food').
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्न शब्द से पृथ्वी अर्थ कैसे हो सकता है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -388,9 +418,22 @@ It may however be asked how the element of earth is denoted by the word 'anna' (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --To this the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this question, he (i.e., the Sūtrakāra) gives the answer as follows:-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर कहते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -402,16 +445,6 @@ It may however be asked how the element of earth is denoted by the word 'anna' (
 
 अत आह -
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this question, he (i.e., the Sūtrakāra) gives the answer as follows:-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर कहते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,9 +454,19 @@ To this question, he (i.e., the Sūtrakāra) gives the answer as follows:-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. Earth on account of the subject-matter, the colour, and other texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 13. Adhikārarūpaśabdāntarebhyaḥ (229)
+
+(That the word 'anna' denotes the element of earth is made out) from the connected context, from the colour (of the earth) and from other scriptural passages.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -435,13 +478,6 @@ To this question, he (i.e., the Sūtrakāra) gives the answer as follows:-
 
 अधिकार-रूप-शब्दान्तरेभ्यः ॥ 2-3-13 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 13. Adhikārarūpaśabdāntarebhyaḥ (229)
-
-(That the word 'anna' denotes the element of earth is made out) from the connected context, from the colour (of the earth) and from other scriptural passages.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,9 +488,22 @@ Sūtra 13. Adhikārarūpaśabdāntarebhyaḥ (229)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the word 'food' denotes the earth is to be inferred from the fact that the section in which the word occurs has for its subject-matter the creation of the elements; as everything eatable is a product of the earth, the term denoting the effect is there applied to denote the cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That the element of earth itself is denoted by the word anna' is made out from the context relating to (the description of) the creation of the great external elements. All that is capable of being eaten as food is a modification of the element of earth; hence the word denoting the effect (namely, anna ') is used to denote the cause (i.e., the element of earth).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+महाभूतों की सृष्टि के प्रकरण में "अन्न" शब्द से पृथ्वी का उल्लेख ही प्रतीत होता है। सारे भोज्य पदार्थ, पृथ्वी के ही विकार हैं, इसलिए कारण को ही कार्य शब्द से कह दिया गया प्रतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -477,16 +526,6 @@ That the word 'food' denotes the earth is to be inferred from the fact that the 
 अन्न-शब्दस्य पृथिवी-वाचकत्व-प्रकारम् आह - **अदनीयस्येति** ।  
 कारणे कार्योपचार इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That the element of earth itself is denoted by the word anna' is made out from the context relating to (the description of) the creation of the great external elements. All that is capable of being eaten as food is a modification of the element of earth; hence the word denoting the effect (namely, anna ') is used to denote the cause (i.e., the element of earth).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-महाभूतों की सृष्टि के प्रकरण में "अन्न" शब्द से पृथ्वी का उल्लेख ही प्रतीत होता है। सारे भोज्य पदार्थ, पृथ्वी के ही विकार हैं, इसलिए कारण को ही कार्य शब्द से कह दिया गया प्रतीत होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -499,17 +538,14 @@ That the element of earth itself is denoted by the word anna' is made out from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same chapter, where the colour of the elements is mentioned ('The red colour of a flame is the colour of fire, the white one that of water, the black one that of food '), the collocation of words clearly shows that 'food' means something of the same kind as fire and water, viz. the elements of earth.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा वाक्यशेषे भूतानां रूपसंशब्दने, **यदग्नेरोहितं रूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्य** (छा.६.४.१) इत्यप्तेजसोस्सजातीयमेवान्नशब्दवाच्यं प्रतीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, in the complementary passage here, the description of the colours of the external elements is given thus: "That which is the red colour of fire, that is the colour of the (untripartitioned) tejas; that which is the white (colour of fire), that is the colour of the (untripartitioned) element of water; that which is the black (colour of fire), that is the colour of anna" (Chhānd. Up. VI. 4. 1).
 </details>
@@ -520,6 +556,12 @@ Similarly, in the complementary passage here, the description of the colours of 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा वाक्यशेषे भूतानां रूपसंशब्दने, **यदग्नेरोहितं रूपं तेजसस्तद्रूपं यच्छुक्लं तदपां यत्कृष्णं तदन्नस्य** (छा.६.४.१) इत्यप्तेजसोस्सजातीयमेवान्नशब्दवाच्यं प्रतीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शब्दान्तरं च समान-प्रकरणे **अग्नेर् आपः अद्भ्यः पृथिवी** (तै.उ.आन.१.२) इति श्रूयते।
@@ -527,19 +569,22 @@ Similarly, in the complementary passage here, the description of the colours of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And there are other texts also which treat of the same topic and declare the origination of earth from water, cp. Taitt. Up. II, 1, 'from fire sprang water, from water earth.'
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Herein, that which is denoted by the word 'anna' is made out to be a thing of the same kind as the elements of water and tejas. there are other scriptural passages in a similar context, thus : "From fire, water (was produced); from water, the earth" (Taitt. Up. II. 1. 1).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 शब्दान्तरं च समानप्रकरणे **अग्नेरापः अद्भ्यः पृथिवी** (तै.उ.आन.१.२) इति श्रूयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Herein, that which is denoted by the word 'anna' is made out to be a thing of the same kind as the elements of water and tejas. there are other scriptural passages in a similar context, thus : "From fire, water (was produced); from water, the earth" (Taitt. Up. II. 1. 1).
 </details>
 </details>
 
@@ -550,19 +595,22 @@ Herein, that which is denoted by the word 'anna' is made out to be a thing of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this proves that the term 'food' denotes earth, and that hence earth originates from water.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the element of earth itself is denoted by the word 'anna,' and hence the element of earth is produced out of the element of water.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतः पृथिव्येवान्नशब्देनोच्यत इत्यद्भ्यः एव पृथिवी जायते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the element of earth itself is denoted by the word 'anna,' and hence the element of earth is produced out of the element of water.
 </details>
 </details>
 
@@ -575,9 +623,17 @@ Therefore, the element of earth itself is denoted by the word 'anna,' and hence 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Fire and the other substances, the origination of which has been detailed, are mentioned merely as instances,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Tejas and the other examples given are intended (merely)to be illustrative.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -589,11 +645,6 @@ Fire and the other substances, the origination of which has been detailed, are m
 
 प्रकृतं पूर्व-पक्षम् आह - **उदाहृता** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Tejas and the other examples given are intended (merely)to be illustrative.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -604,19 +655,22 @@ Tejas and the other examples given are intended (merely)to be illustrative.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it must be understood that also other entities, such as the 'Mahat,' and so on, originate only from the immediately preceding cause, in agreement with scriptural statements.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And The mahat and other such principles are produced solely out of those things, which immediately precede them in the order of creation, because there is nothing against accepting whatever is stated in the scripture.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 महदादयोऽपि स्वानन्तरवस्तुन एवोत्पद्यन्ते, यथाश्रुत्यभ्युपगमाविरोधात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And The mahat and other such principles are produced solely out of those things, which immediately precede them in the order of creation, because there is nothing against accepting whatever is stated in the scripture.
 </details>
 </details>
 
@@ -627,9 +681,12 @@ And The mahat and other such principles are produced solely out of those things,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And texts such as 'From him is born breath, mind, and all organs of sense,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -655,17 +712,14 @@ And texts such as 'From him is born breath, mind, and all organs of sense,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 ether, air, light, water, and the earth, the support of all' (Mu. Up. II, 1, 3); 'From him is born that Brahman, name, form, and food' (Mu. Up. I, 1, 9); 'From that Self there sprang ether' (Taitt. Up. II, 1, 1); 'It (i.e. that which is) sent forth fire' (Cḥ. Up. VI, 2, 3)--(which seems to teach the direct origination from Brahman of the different elements, and so on)--may be interpreted on the understanding of Brahman being their mediate cause also.--This primā facie view the next Sūtra disposes of.
 </details>
 
-<details><summary>मूलम्</summary>
-
-खं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी** (मु.२.१.३) **तस्मादेतद्ब्रह्मनामरूपमन्नं च जायते** (मु.१.१.९) **तस्माद्वा एतस्मादात्मन आकाशस्सम्भूतः** (तै.अन.१) **तत्तेजोऽसृजत** (छा.६.२.३) इत्यादयो ब्रह्मणः परम्परया कारणत्वेऽप्युपपद्यन्त इति॥१३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Such passages are in harmony even with the Brahman being the indirect (or remote) cause (of all created things): "From Him are produced the principal vital air, the internal organ of the mind and all the senses, the elements of spatial ether, air, tejas, water and earth which is the support of all" (Muṇḍ. Up. II. 1. 3); "From Him proceeds this brahman( or undifferentiated creation), as also anna (or the world of matter and soul) differentiated by name and form" (Ibid. I. 1. 9); "From that same Self itself, the spatial ether was produced" (Taitt. Up. II. 1. 1); and "It created tejas" (Chhānd. Up. VI. 2. 3), etc.
 
@@ -675,6 +729,12 @@ If it be so arrived at, we give the following reply
 <details><summary>ललित-कृष्णः</summary>
 
 इसी के समान दूसरे प्रकरण में - " अग्नि से जल, जल से पृथ्वी हुई इत्यादि में पृथ्वी शब्द का स्पष्ट उल्लेख है। इससे ज्ञात होता है कि अन्न शब्द पृथ्वी का ही बोधक है। जो जल से अन्न की उत्पत्ति बतलाई गई उसका तात्पर्य पृथ्वी की उत्पत्ति से ही है। तेज आदि की उत्पत्ति का जो प्रसंगतः वर्णन किया गया वह केवल उदाहरण मात्र है | श्रुतिसम्मत सिद्धांत के विरोध की निवृत्ति के लिए समझना चाहिए कि महत् आदि तत्त्व अपनी पूर्ववर्ती वस्तुओं से, उत्पन्न होते हैं। " इस ब्रह्म से प्राण, मन, इंद्रियाँ, आकाश, वायु, तेज, जल और विश्वाधार पृथ्वी हुई" इस ब्रह्म से नाम, रूप और अन्न हुए "इस परमात्मा से आकाश हुआ “उसने तेज की सृष्टि की "इन वाक्यों में कहे गए तत्त्वों के पारस्परिक संबंधानुसार ब्रह्म की कारणता स्वीकारने से, श्रुतियों की संगति हो जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+खं वायुर्ज्योतिरापः पृथिवी विश्वस्य धारिणी** (मु.२.१.३) **तस्मादेतद्ब्रह्मनामरूपमन्नं च जायते** (मु.१.१.९) **तस्माद्वा एतस्मादात्मन आकाशस्सम्भूतः** (तै.अन.१) **तत्तेजोऽसृजत** (छा.६.२.३) इत्यादयो ब्रह्मणः परम्परया कारणत्वेऽप्युपपद्यन्त इति॥१३॥
 </details>
 </details>
 
@@ -706,9 +766,19 @@ If it be so arrived at, we give the following reply
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. But he; from the inferential mark supplied by their reflection.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 14. Tadabhidhyānādeva tu talliṅgāt saḥ (230)
+
+But He (is the creator), because of His characteristic which consists of that willing (in the form of becoming manifold).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -720,13 +790,6 @@ If it be so arrived at, we give the following reply
 
 तद्-अभिध्यानाद् एव तु तल्-लिङ्गात् सः ॥ 2-3-14 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 14. Tadabhidhyānādeva tu talliṅgāt saḥ (230)
-
-But He (is the creator), because of His characteristic which consists of that willing (in the form of becoming manifold).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -737,9 +800,22 @@ But He (is the creator), because of His characteristic which consists of that wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' indicates the setting aside of the primā facie view raised. Of all effected things, the _Mahat_, and so on, the highest Person himself, in so far as embodied in the immediately preceding substance, is the direct cause.--How is this known?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the particle, but', the (previous) view is excluded. In regard also to the principles of mahat etc., which are all produced effects, the cause is "He" Himself, the Supreme Person, who has for His body all those things which are the immediately preceding (causes thereof).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ तु शब्द से पूर्व पक्ष की व्यावृत्ति होती है। महद् आदि के भी पूर्ववर्त्ती कार्यों के शरीरी, वह पुरुषोत्तम ही, कारण हैं, उनका सृष्टित्व ज्ञापक अभिध्यान इस बात की पुष्टि करता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -751,16 +827,6 @@ The 'but' indicates the setting aside of the primā facie view raised. Of all ef
 
 तु-शब्दात् पक्षो व्यावृत्तः..."यस्य बुद्धिः शरीरम्," "यस्याव्यक्तं शरीरम्" इत्यादि ॥ 14 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the particle, but', the (previous) view is excluded. In regard also to the principles of mahat etc., which are all produced effects, the cause is "He" Himself, the Supreme Person, who has for His body all those things which are the immediately preceding (causes thereof).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ तु शब्द से पूर्व पक्ष की व्यावृत्ति होती है। महद् आदि के भी पूर्ववर्त्ती कार्यों के शरीरी, वह पुरुषोत्तम ही, कारण हैं, उनका सृष्टित्व ज्ञापक अभिध्यान इस बात की पुष्टि करता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -770,9 +836,17 @@ By means of the particle, but', the (previous) view is excluded. In regard also 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --'From the inferential mark supplied by the reflection of them.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -793,11 +867,6 @@ By means of the particle, but', the (previous) view is excluded. In regard also 
 **तल्-लिङ्गं** - परमात्म-लिङ्गं,  
 तेजः-प्रभृतिष्व् ईक्षण-श्रवणात् सर्व-शाखा-प्रत्यय-न्यायेन महद्-आदीनाम् अपि परमात्म-शरीरतया तुल्य-न्यायतया तेष्व् अपीक्षा-पूर्विका सृष्टिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,9 +880,17 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By 'reflection' the Sūtra means the resolve expressed in the recurring phrase, 'May I be many'; 'That fire thought, may I be many'; 'That water thought, may I be many' (Cḥ. Up. VI, 2, 3; 4). As these texts declare that there was thought in the form of a resolve of self-multiplication – which thought can belong to a Self only, we conclude that also the Mahat, the ahankāra, the Ether, and so on, accomplish the sending forth of their respective effects only after similar thought
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because of His characteristic which consists of that willing (in the form of becoming manifold)." Willing" is the act of volition to the effect, "May I become many". There are the following passages:-"That tejas thought (lit. saw), 'May I become many and be born'' (Chhānd. Up. VI. 2. 3); and "Those waters thought (lit. saw), May we become manifold and be born'" (Ibid. VI. 2. 4); herein is declared the "seeing" which consists of each (of these) willing to become many; therefore, in the case of the mahat, the ahaṅkāra and other such causes also, their creation of their effects is made out to be based upon thinking (lit. seeing) of that kind (as is given above).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -824,11 +901,6 @@ By 'reflection' the Sūtra means the resolve expressed in the recurring phrase, 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 सर्व-शाखा-प्रत्यय-न्यायात् महद्-आदिष्व् अपि ईक्षा-सिद्धिम् आह - **महद्-अहङ्कार** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because of His characteristic which consists of that willing (in the form of becoming manifold)." Willing" is the act of volition to the effect, "May I become many". There are the following passages:-"That tejas thought (lit. saw), 'May I become many and be born'' (Chhānd. Up. VI. 2. 3); and "Those waters thought (lit. saw), May we become manifold and be born'" (Ibid. VI. 2. 4); herein is declared the "seeing" which consists of each (of these) willing to become many; therefore, in the case of the mahat, the ahaṅkāra and other such causes also, their creation of their effects is made out to be based upon thinking (lit. seeing) of that kind (as is given above).
 </details>
 </details>
 
@@ -841,9 +913,17 @@ Because of His characteristic which consists of that willing (in the form of bec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 , and such thought can belong only to the highest Brahman embodied in the Mahat, ahankāra, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And such a kind of 'seeing' is appropriate only in regard to the Supreme Brahman, who has each such thing as His body.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -855,11 +935,6 @@ Because of His characteristic which consists of that willing (in the form of bec
 
 ततः किम् इत्य् अत्राह - **तथा-विधं चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And such a kind of 'seeing' is appropriate only in regard to the Supreme Brahman, who has each such thing as His body.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -870,9 +945,22 @@ And such a kind of 'seeing' is appropriate only in regard to the Supreme Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the highest Brahman is embodied in all beings and constitutes their Self, is directly stated in the antaryāmin-brāhmaṇa, 'He who abiding in the earth; abiding in water; abiding in fire,' &c. &c. (Br̥. Up. III, 7, 3 ff.);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And in the Antaryāmi-Brāhmaṇa (i.e., Bṛih. Up. III. 7) it is revealed that the Supreme Brahman is the Self of all things through having all things as His body in the following and other statements: "He who dwelling in the earth," "He who dwelling in the water," "He who dwelling in the tejas," "He who dwelling in the air" and "He who dwelling in the spatial ether” (Bṛih. Up. III. 7. 3-5, 7, 12).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बहुत हो जाऊं" ऐसा संकल्प ही अभियान है। "उस तेज ने संकल्प किया कि बहुत होकर जन्म लूं" "उन जलों ने संकल्प किया कि बहुत होकर उत्पन्न हो जावे" इस आत्मबहुभाव प्राप्ति विषयक, संकल्प रूप ईक्षण बोधक श्रुति, से ज्ञात होता है कि - महद् अहंकार और आकाश आदि की जो कार्य रूपा सृष्टि है, वह भी परमात्मा के संकल्प से ही होती है, उन कारण वस्तुओं के शरीरी परमात्मा ही ऐसा संकल्प कर सकते हैं, अचेतन जड, तेज आदि में ईक्षण की शक्ति संभव नहीं है। अन्तर्यामी ब्राह्मण में - " जो पृथ्वी में स्थित होकर" जो जल में स्थित होकर "जो तेज में स्थित होकर" इत्यादि परब्रह्म का सर्व शरीरी ओर सर्वान्तर्यामी होना बतलाया गया है। तथा सुबालोपनिषद् में भी ऐसे ही 'पृथ्वी जिनका शरीर है" इत्यादि से प्रारम्भ करके "अहंकार जिनका शरीर है" इत्यादि से वही दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -890,16 +978,6 @@ That the highest Brahman is embodied in all beings and constitutes their Self, i
 न केवलम् ईक्षा-पूर्वक-सृष्ट्या परमात्मनस् तच्-छरीरकस्य कारणत्वं गम्यते,  
 अपि तु तच्-छरीरकत्वं श्रौतम् इत्याह - **श्रूयते चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And in the Antaryāmi-Brāhmaṇa (i.e., Bṛih. Up. III. 7) it is revealed that the Supreme Brahman is the Self of all things through having all things as His body in the following and other statements: "He who dwelling in the earth," "He who dwelling in the water," "He who dwelling in the tejas," "He who dwelling in the air" and "He who dwelling in the spatial ether” (Bṛih. Up. III. 7. 3-5, 7, 12).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बहुत हो जाऊं" ऐसा संकल्प ही अभियान है। "उस तेज ने संकल्प किया कि बहुत होकर जन्म लूं" "उन जलों ने संकल्प किया कि बहुत होकर उत्पन्न हो जावे" इस आत्मबहुभाव प्राप्ति विषयक, संकल्प रूप ईक्षण बोधक श्रुति, से ज्ञात होता है कि - महद् अहंकार और आकाश आदि की जो कार्य रूपा सृष्टि है, वह भी परमात्मा के संकल्प से ही होती है, उन कारण वस्तुओं के शरीरी परमात्मा ही ऐसा संकल्प कर सकते हैं, अचेतन जड, तेज आदि में ईक्षण की शक्ति संभव नहीं है। अन्तर्यामी ब्राह्मण में - " जो पृथ्वी में स्थित होकर" जो जल में स्थित होकर "जो तेज में स्थित होकर" इत्यादि परब्रह्म का सर्व शरीरी ओर सर्वान्तर्यामी होना बतलाया गया है। तथा सुबालोपनिषद् में भी ऐसे ही 'पृथ्वी जिनका शरीर है" इत्यादि से प्रारम्भ करके "अहंकार जिनका शरीर है" इत्यादि से वही दिखलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -910,9 +988,17 @@ And in the Antaryāmi-Brāhmaṇa (i.e., Bṛih. Up. III. 7) it is revealed that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and likewise in the Subāla-Up, 'Whose body is the earth,' &c. &c., up to 'Whose body is the Unevolved.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Subālopaniṣhad also, beginning with the statement, "He whose body is the earth," it is declared, "He whose body is the ahaṅkāra,' "He whose body is the buddhi," "He whose body is the avyakta" (Sub. Up. VII), etc.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -924,11 +1010,6 @@ and likewise in the Subāla-Up, 'Whose body is the earth,' &c. &c., up to 'Whose
 
 ईक्षण-श्रवणं हि तेजः-प्रभृतीनां न तु महद्-आदीनाम्,  
 अतस् तेषाम् अपीक्षण-पूर्वक-सृष्टि-सिद्धये तत्-कारणानाम् अपि परम-पुरुष-शरीरत्वम् आह - **सुबालोपनिषदीति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Subālopaniṣhad also, beginning with the statement, "He whose body is the earth," it is declared, "He whose body is the ahaṅkāra,' "He whose body is the buddhi," "He whose body is the avyakta" (Sub. Up. VII), etc.
 </details>
 </details>
 
@@ -944,9 +1025,22 @@ In the Subālopaniṣhad also, beginning with the statement, "He whose body is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin had maintained that the creation, from Brahman, of breath, and so on, which is declared in texts such as 'From him are born breath, mind,' &c., may be understood as a mediate creation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been already stated above (by the pūrvapakshin) that, as declared in the following among other passages-"From Him are produced the principal vital air, the internal organ of the mind and all the senses' (Muṇḍ. Up. II. 1. 3), the creation by the Brahman of the principal vital air and other things appropriately fits in (in His case) even when (it is taken to be) indirect.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि - "एतस्माज्जायते" इत्यादि में कही गई ब्रह्म की प्राणादि सृष्टि, परस्पर संबद्ध होकर उत्पन्न होती है उस पर कहते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -963,16 +1057,6 @@ The Pūrvapakshin had maintained that the creation, from Brahman, of breath, and
 
 उत्तर-सूत्र-शङ्काम् आह - **यच् चोक्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been already stated above (by the pūrvapakshin) that, as declared in the following among other passages-"From Him are produced the principal vital air, the internal organ of the mind and all the senses' (Muṇḍ. Up. II. 1. 3), the creation by the Brahman of the principal vital air and other things appropriately fits in (in His case) even when (it is taken to be) indirect.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि - "एतस्माज्जायते" इत्यादि में कही गई ब्रह्म की प्राणादि सृष्टि, परस्पर संबद्ध होकर उत्पन्न होती है उस पर कहते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -982,19 +1066,22 @@ It has been already stated above (by the pūrvapakshin) that, as declared in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This point is taken up by the next Sūtra.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this objection the answer is given :-
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this objection the answer is given :-
 </details>
 </details>
 
@@ -1005,9 +1092,19 @@ To this objection the answer is given :-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15\. But the order of succession (which is stated) in reverse order (of the true one) is possible, (only if the origination of all effects is) thence (i.e. from Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 15. Viparyayena tu kramo'ta upapadyate cha (231)
+
+And the order (of creation) in a contrary manner is appropriate only as proceeding (directly) from Him.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1019,13 +1116,6 @@ To this objection the answer is given :-
 
 विपर्ययेण तु क्रमो ऽत उपपद्यत च ॥ 2-3-15 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 15. Viparyayena tu kramo'ta upapadyate cha (231)
-
-And the order (of creation) in a contrary manner is appropriate only as proceeding (directly) from Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1035,9 +1125,22 @@ And the order (of creation) in a contrary manner is appropriate only as proceedi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' has an asseverative sense.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The particle 'tu' (rendered as 'indeed') is used in the sense of emphasis.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्र में तु शब्द अवधारण अर्थ का बोधक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1058,16 +1161,6 @@ The 'but' has an asseverative sense.
 
 इति हि नैघण्टुकाः, विपर्ययेण क्रमं व्याचष्टे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The particle 'tu' (rendered as 'indeed') is used in the sense of emphasis.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्र में तु शब्द अवधारण अर्थ का बोधक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1078,9 +1171,22 @@ The particle 'tu' (rendered as 'indeed') is used in the sense of emphasis.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The direct origination from Brahman of all effects – which in passages such as the one quoted by the Pūrvapakshin is stated in a form the reverse of the (true) order of origination according to which the Unevolved, the Mahat, the ahankāra, Ether, and so on, succeed each other – is possible only on the supposition of the origination of each effect being really from Brahman itself in the form of a special causal substance.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Contrary to the creation in order of the avyakta, the mahat, the ahaṅkāra, the spatial ether, etc., there is, in regard to all produced effects, an order which consists in having Him as their immediate cause, and this is made out from, "From Him is produced the principal vital air" (Muṇḍ. Up. II. 1. 3), and from other such passages. And this order appropriately fits solely with the origination of each particular effect out of the Brahman having each particular thing (i.e., cause) as His body. In the case of (His) being the indirect cause, the declaration of His immediateness (as cause) would be contradicted. Therefore, the passages such as, "From Him are produced (the principal vital air, the mind...) (Muṇḍ. Up. II. 1. 3), uphold the direct production of all things by the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अव्यक्त महत् अहंकार आकाश आदि के उत्पत्ति क्रम से विपरीत भाव से जो "उस से प्राण" इत्यादि में वर्णित ब्रह्मोत्पत्ति क्रम की, असंगति प्रतीत होती है, उससे ज्ञात होता है कि उत्पादन भूत वस्तु रूपता को प्राप्त ब्रह्म से ही, उन पदार्थों की उत्पत्ति हुई है। संपूर्ण सृष्टि ब्रह्मात्मक ही है, इसलिए उत्तरोत्तर जो कार्यं होते हैं; वे भी ब्रह्मात्मक हैं, ऐसा सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1100,16 +1206,6 @@ The direct origination from Brahman of all effects – which in passages such as
 **स चेति** - **एतस्माज् जायत** इत्य् अत्र ब्रह्मानन्तर्य-प्रतीतिः स्वारस्य-सिद्धा,  
 एवं वाक्य-स्वारस्येन ब्रह्मानन्तर्य-रूप-क्रम-प्रतिपत्तेर् ब्रह्मण एव तत्-तत्-कार्योत्पत्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Contrary to the creation in order of the avyakta, the mahat, the ahaṅkāra, the spatial ether, etc., there is, in regard to all produced effects, an order which consists in having Him as their immediate cause, and this is made out from, "From Him is produced the principal vital air" (Muṇḍ. Up. II. 1. 3), and from other such passages. And this order appropriately fits solely with the origination of each particular effect out of the Brahman having each particular thing (i.e., cause) as His body. In the case of (His) being the indirect cause, the declaration of His immediateness (as cause) would be contradicted. Therefore, the passages such as, "From Him are produced (the principal vital air, the mind...) (Muṇḍ. Up. II. 1. 3), uphold the direct production of all things by the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अव्यक्त महत् अहंकार आकाश आदि के उत्पत्ति क्रम से विपरीत भाव से जो "उस से प्राण" इत्यादि में वर्णित ब्रह्मोत्पत्ति क्रम की, असंगति प्रतीत होती है, उससे ज्ञात होता है कि उत्पादन भूत वस्तु रूपता को प्राप्त ब्रह्म से ही, उन पदार्थों की उत्पत्ति हुई है। संपूर्ण सृष्टि ब्रह्मात्मक ही है, इसलिए उत्तरोत्तर जो कार्यं होते हैं; वे भी ब्रह्मात्मक हैं, ऐसा सिद्ध होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1119,9 +1215,17 @@ Contrary to the creation in order of the avyakta, the mahat, the ahaṅkāra, th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To understand the causality of Brahman as a merely mediate one would be to contradict all those statements of immediate origination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परस्पर कारणता मानने से कारण रूप में वर्णित ब्रह्मानंतर्य (ब्रह्म ही साक्षात् कारण है ) बाधित हो जायेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1133,11 +1237,6 @@ To understand the causality of Brahman as a merely mediate one would be to contr
 
 **उपरुध्येत** इति स्वारस्य-हानिर् उक्ता ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परस्पर कारणता मानने से कारण रूप में वर्णित ब्रह्मानंतर्य (ब्रह्म ही साक्षात् कारण है ) बाधित हो जायेगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1147,9 +1246,17 @@ To understand the causality of Brahman as a merely mediate one would be to contr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts such as the one quoted thus confirm the conclusion that everything originates from Brahman directly.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए समझना चाहिए कि "एतस्माज्जायते" इत्यादि में, सब की, ब्रह्म से ही साक्षात् उत्पत्ति बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1167,11 +1274,6 @@ Texts such as the one quoted thus confirm the conclusion that everything origina
 **उत्तम्भनं** - ज्ञापकम्,  
 "एतस्मात् प्राणो जायते, एतस्मान् मनो जायते" इत्य् अन्वयाभिप्रायेणैवम् उक्तम् ॥ 15 ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए समझना चाहिए कि "एतस्माज्जायते" इत्यादि में, सब की, ब्रह्म से ही साक्षात् उत्पत्ति बतलाई गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,9 +1283,19 @@ Texts such as the one quoted thus confirm the conclusion that everything origina
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. If it be said that knowledge and mind (which are mentioned) between (breath and the elements) (are stated) in order of succession, owing to an inferential mark of this; we say, not so, on account of non-difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 16. Antarā vijñānamanasī krameṇa talliṅgāditi chennāviśeṣhāt (232)
+
+If it be held that the both the vijñāna and the manas, (mentioned) between (the prāṇa and the elements) are in the right order (of creation), because of inferential marks in this regard, it is not so, because there is no distinction in that respect (among all things mentioned).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1200,13 +1312,6 @@ Texts such as the one quoted thus confirm the conclusion that everything origina
 
 **॥ अन्तरा विज्ञान-मनसी क्रमेण तल्-लिङ्गाद् इति चेन् नाविशेषात् ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 16. Antarā vijñānamanasī krameṇa talliṅgāditi chennāviśeṣhāt (232)
-
-If it be held that the both the vijñāna and the manas, (mentioned) between (the prāṇa and the elements) are in the right order (of creation), because of inferential marks in this regard, it is not so, because there is no distinction in that respect (among all things mentioned).
-</details>
 </details>
 
 ## ‘एतस्मात्’ इत्यादेः ब्रह्मणः साक्षात्सम्भवपरत्वोत्तम्भकत्वाभावशङ्का – तत्परिहारौ
@@ -1219,9 +1324,17 @@ If it be held that the both the vijñāna and the manas, (mentioned) between (th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Knowledge' in the Sūtra denotes the means of knowledge, i.e. the sense-organs.--An objection is raised against the conclusion arrived at under the preceding Sūtra. We cannot, the opponent says, admit the conclusion that the passage from the Muṇḍka Up. 'from him is born breath, mind,' &c., declares the immediate origination from Brahman of all things,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The senses are called vijñāna (or 'knowledge'), because they are the means of knowledge. It has been stated above that in the passage beginning with, "From Him are produced (the principal vital air, the mind...)" (Muṇḍ. Up. II. 1. 3), it is declared that all things are the immediate effects of the Brahman (who is their immediate cause); and therefore by means of this passage that origination of all things directly from the Brahman which is made out by means of His characteristic of willing (to become manifold) is taught.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1241,11 +1354,6 @@ If it be held that the both the vijñāna and the manas, (mentioned) between (th
 
 व्याख्येयं पदं व्याचष्टे - **विज्ञानेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The senses are called vijñāna (or 'knowledge'), because they are the means of knowledge. It has been stated above that in the passage beginning with, "From Him are produced (the principal vital air, the mind...)" (Muṇḍ. Up. II. 1. 3), it is declared that all things are the immediate effects of the Brahman (who is their immediate cause); and therefore by means of this passage that origination of all things directly from the Brahman which is made out by means of His characteristic of willing (to become manifold) is taught.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1255,9 +1363,12 @@ The senses are called vijñāna (or 'knowledge'), because they are the means of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that hence the passage confirms the view, first suggested by the inferential mark of 'thought' (see above, Sū. 14), that everything springs from Brahman direct.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1273,19 +1384,22 @@ and that hence the passage confirms the view, first suggested by the inferential
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the purport of the text is to state a certain order of succession,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not appropriate to say so, because that passage deals with a particular order of creation, and because here also there is the perception of an order in relation to all things.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तन्नोपपद्यते – क्रमविशेषपरत्वादस्य वाक्यस्य;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not appropriate to say so, because that passage deals with a particular order of creation, and because here also there is the perception of an order in relation to all things.
 </details>
 </details>
 
@@ -1296,9 +1410,12 @@ It is not appropriate to say so, because that passage deals with a particular or
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and we hence conclude that all the beings mentioned were successively created.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1325,9 +1442,22 @@ and we hence conclude that all the beings mentioned were successively created.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the second half of the text we recognise the series of ether, air, fire, &c., which is known to us from other texts, and from the fact of their being exhibited in one and the same text we conclude that knowledge and mind – which are mentioned between breath on the one side and the elements on the other – must be viewed as created in that order.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely, in relation to the elements of spatial ether etc., that order of creation which is established in other scriptural passages is made out to exist in this passage also. Through the mark of being read together with them, it is made out that between the external elements and the principal vital air, both the vijñāna and the mind are also produced in order.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विज्ञान की साधन होने से इन्द्रियों को विज्ञान शब्द से उल्लेख किया गया है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1344,16 +1474,6 @@ In the second half of the text we recognise the series of ether, air, fire, &c.,
 
 **तैस् सह पाठ-लिङ्गाद्** अग्र्य-प्राय-न्यायाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely, in relation to the elements of spatial ether etc., that order of creation which is established in other scriptural passages is made out to exist in this passage also. Through the mark of being read together with them, it is made out that between the external elements and the principal vital air, both the vijñāna and the mind are also produced in order.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विज्ञान की साधन होने से इन्द्रियों को विज्ञान शब्द से उल्लेख किया गया है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1364,9 +1484,19 @@ Surely, in relation to the elements of spatial ether etc., that order of creatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text therefore in no way confirms the direct origination of everything from Brahman. To this the Sūtra replies, 'Not so, on account of non-difference.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, that passage cannot uphold the origination of all things directly from the Brahman Himself.988
+
+> **Note 988:** Here the Muṇḍaka text (II. 1. 3), quoted in full on p. 103, is claimed to prove indirect creation by the Brahman. It mentions in order the principal vital air, the manas, all the senses, and the five elements of spatial ether, air, tejas, water and earth as having been produced from the Brahman. Creation is hence said to start with the production of the vital air from the Brahman: the rest are then produced, each from its predecessor in the chain. Other scriptural texts agree with the order as from manas, whose production from the vital air is here taught. The reply is that the chain fails with the vital air and manas. The vital air is a modification of the element, air, and cannot come earlier than manas. Moreover, all things are said to be produced from the Brahman, and not from one another. All bear the same relation to the Brahman, being His produced effects. In V.S. and V.D., Rāmānuja suggests that this sameness of relationship arises from the grammatical relation between the words denoting them and that denoting the Brahman. Either way, the pūrvapakṣha is disproved.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1385,13 +1515,6 @@ The text therefore in no way confirms the direct origination of everything from 
 
 **तन् नेति**, **अविशेषाद्** इति पदं व्याचष्टे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, that passage cannot uphold the origination of all things directly from the Brahman Himself.988
-
-> **Note 988:** Here the Muṇḍaka text (II. 1. 3), quoted in full on p. 103, is claimed to prove indirect creation by the Brahman. It mentions in order the principal vital air, the manas, all the senses, and the five elements of spatial ether, air, tejas, water and earth as having been produced from the Brahman. Creation is hence said to start with the production of the vital air from the Brahman: the rest are then produced, each from its predecessor in the chain. Other scriptural texts agree with the order as from manas, whose production from the vital air is here taught. The reply is that the chain fails with the vital air and manas. The vital air is a modification of the element, air, and cannot come earlier than manas. Moreover, all things are said to be produced from the Brahman, and not from one another. All bear the same relation to the Brahman, being His produced effects. In V.S. and V.D., Rāmānuja suggests that this sameness of relationship arises from the grammatical relation between the words denoting them and that denoting the Brahman. Either way, the pūrvapakṣha is disproved.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1401,9 +1524,17 @@ Therefore, that passage cannot uphold the origination of all things directly fro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The first words of the text 'from him is born' connect themselves equally with breath, and knowledge, and mind, and the scries of elements beginning with ether; and the meaning of the whole therefore is to declare that all the entities spring directly from Brahman, not to teach the order of succession in which they are produced.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, it is replied that it is not right to say so; "because there is no distinction (in that respect)", because from the passage" From Him are produced the principal vital air,......" (Muṇḍ. Up. II. 1. 3)-it is found that no distinction exists between the vijñāna and the mind on the one side and the external elements of spatial ether etc., on the other (in the matter of their creation).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1417,11 +1548,6 @@ The first words of the text 'from him is born' connect themselves equally with b
 **एतस्माज् जायते** इति - एतस्माद् इत्यादि-वाक्याभिधेयस्य साक्षात्-सम्भव-रूपस्य सम्बन्धस्य प्राणादि-पृथिव्य्-अन्तानाम् अविशिष्टत्वाद् इत्य् अर्थः;  
 दीप-सारयोस् तु "एतस्मात्" इति पञ्चम्यन्त-पदान्वयाविशेषाद् इति शब्द-परं व्याख्यातम्, इदं त्व् अर्थ-परम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, it is replied that it is not right to say so; "because there is no distinction (in that respect)", because from the passage" From Him are produced the principal vital air,......" (Muṇḍ. Up. II. 1. 3)-it is found that no distinction exists between the vijñāna and the mind on the one side and the external elements of spatial ether etc., on the other (in the matter of their creation).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1432,9 +1558,22 @@ If it be so held, it is replied that it is not right to say so; "because there i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It moreover cannot have the purport of teaching a certain order of succession, because the order stated contradicts the order established by other scriptural passages; such as the one beginning 'the earth is merged in water,' and ending 'darkness becomes one.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the passage beginning with " From Him are produced (the principal vital air, the mind......"-what is denoted is the relationship of direct production (from the Brahman); and this is not different in regard to all things, beginning with the principal vital air and ending with the element of earth; therefore that very (relationship) is laid down here, but not any order of creation. And because there is contradiction of the order of creation as established in other scriptural passages, this (passage) does not deal with any order of creation; for from the passage, beginning with, "The element of earth is absorbed into the element of water," and ending with "The tamas becomes one with the Supreme Lord" (Sub. Up. II.), a different order of creation is made out to exist. Therefore, the origination of all produced effects is from the Supreme Brahman Himself, who has the avyakta etc. as His body. The words, tejas' etc., denote the Brahman Himself who is the Self of that tejas etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एतस्मात्" इत्यादि वाक्य से, सारा जगत्, ब्रह्म के साक्षात कार्य रूप से हुआ, ऐसा ज्ञात होता है, इसलिए अन्यान्य वाक्यों में समस्त वस्तुओं के साक्षात् संबंध से ही, ब्रह्म से उत्पत्ति कही गई हैं, उक्त वाक्य में उसी का समर्थन किया गया हो, सो बात नहीं है। अपितु यह वाक्य उत्पत्ति के क्रम विशेष का बोधक है, तथा अन्य वाक्यों में भी संपूर्ण सृज्य पदार्थो का उत्पत्ति क्रम ही प्रतीत होता है, अर्थात् अन्य श्र तियों में जो आकाशादि का उत्पत्ति क्रम है, उसी की पुनरुक्ति " एतस्मात्" इत्यादि में की गई है। क्रम से उत्पन्न आकाश आदि के साथ उल्लेख होने से ज्ञात होता है किइन्द्रिय और मन भी भूतवर्ग और प्राणों के मध्य में क्रमशः उत्पन्न हुए। इसलिए सब की ब्रह्म से ही साक्षात् उत्पत्ति हुई, ऐसा नहीं कह सकते अस्तु। तुम्हारा उक्त तर्क असंगत है - " इसी से प्राण हुआ" इस वाक्य में कोई विशेषता परिलक्षित नहीं होती। अर्थात् "एतस्माज्जायते" वाक्य के प्रतिपाद्य - विज्ञान, मन और आकाशादि की जो साक्षात संबंध से उत्पत्ति है, वह प्राण से लेकर पृथ्वी तक सभी के लिए समान रूप से अभिधेय है, क्रमशः ही हो, ऐसी कोई विशेष बात नहीं है। इस वाक्य का क्रम अन्य श्रुतियों के क्रम से अविरूद्ध ही हो ऐसा भी कुछ निश्चित नहीं है, "पृथ्वी जल में लीन होती है' से प्रारम्भ करके" अन्धकार में एकीभूत हो जाते हैं" इस अंतिम वाक्य तक, क्रम में अंतर प्रतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1453,16 +1592,6 @@ It moreover cannot have the purport of teaching a certain order of succession, b
 **श्रुत्य्-अन्तर-सिद्ध-क्रम-विरोधाच् चेति** - प्राणो हि वायु-कार्यः, स हि स्वस्यानन्तरम् उत्पन्नः, न भूतेभ्यः प्राग्-उत्पन्न इत्य् अर्थः ।  
 क्रम-विरोधे प्रमाणम् आह - **पृथिव्य् अप्सु प्रलीयत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the passage beginning with " From Him are produced (the principal vital air, the mind......"-what is denoted is the relationship of direct production (from the Brahman); and this is not different in regard to all things, beginning with the principal vital air and ending with the element of earth; therefore that very (relationship) is laid down here, but not any order of creation. And because there is contradiction of the order of creation as established in other scriptural passages, this (passage) does not deal with any order of creation; for from the passage, beginning with, "The element of earth is absorbed into the element of water," and ending with "The tamas becomes one with the Supreme Lord" (Sub. Up. II.), a different order of creation is made out to exist. Therefore, the origination of all produced effects is from the Supreme Brahman Himself, who has the avyakta etc. as His body. The words, tejas' etc., denote the Brahman Himself who is the Self of that tejas etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एतस्मात्" इत्यादि वाक्य से, सारा जगत्, ब्रह्म के साक्षात कार्य रूप से हुआ, ऐसा ज्ञात होता है, इसलिए अन्यान्य वाक्यों में समस्त वस्तुओं के साक्षात् संबंध से ही, ब्रह्म से उत्पत्ति कही गई हैं, उक्त वाक्य में उसी का समर्थन किया गया हो, सो बात नहीं है। अपितु यह वाक्य उत्पत्ति के क्रम विशेष का बोधक है, तथा अन्य वाक्यों में भी संपूर्ण सृज्य पदार्थो का उत्पत्ति क्रम ही प्रतीत होता है, अर्थात् अन्य श्र तियों में जो आकाशादि का उत्पत्ति क्रम है, उसी की पुनरुक्ति " एतस्मात्" इत्यादि में की गई है। क्रम से उत्पन्न आकाश आदि के साथ उल्लेख होने से ज्ञात होता है किइन्द्रिय और मन भी भूतवर्ग और प्राणों के मध्य में क्रमशः उत्पन्न हुए। इसलिए सब की ब्रह्म से ही साक्षात् उत्पत्ति हुई, ऐसा नहीं कह सकते अस्तु। तुम्हारा उक्त तर्क असंगत है - " इसी से प्राण हुआ" इस वाक्य में कोई विशेषता परिलक्षित नहीं होती। अर्थात् "एतस्माज्जायते" वाक्य के प्रतिपाद्य - विज्ञान, मन और आकाशादि की जो साक्षात संबंध से उत्पत्ति है, वह प्राण से लेकर पृथ्वी तक सभी के लिए समान रूप से अभिधेय है, क्रमशः ही हो, ऐसी कोई विशेष बात नहीं है। इस वाक्य का क्रम अन्य श्रुतियों के क्रम से अविरूद्ध ही हो ऐसा भी कुछ निश्चित नहीं है, "पृथ्वी जल में लीन होती है' से प्रारम्भ करके" अन्धकार में एकीभूत हो जाते हैं" इस अंतिम वाक्य तक, क्रम में अंतर प्रतीत होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1473,9 +1602,17 @@ By means of the passage beginning with " From Him are produced (the principal vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We hence hold to the conclusion that all effects originate from Brahman only, in so far as embodied in the Unevolved, and so on, and that the terms 'fire' and so on denote Brahman, which is the Self of all those substances.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए अव्यक्त आदि शरीरी ब्रह्म से ही समस्त कार्यों की उत्पत्ति हुई है, यह मानना पड़ेगा। तेज आदि शब्द तदात्मक होने से, ब्रह्म अर्थ में ही प्रयुक्त हुए हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1493,11 +1630,6 @@ We hence hold to the conclusion that all effects originate from Brahman only, in
 
 व्यवहित-कार्याणाम् अपि ब्रह्मण उत्पत्तिश् चेत् कथं तेजः-प्रभृति-शब्दैर् अभिधानम् इत्य् अत्राह - **तेजः-प्रभृतयश् चेति** ॥ \* ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए अव्यक्त आदि शरीरी ब्रह्म से ही समस्त कार्यों की उत्पत्ति हुई है, यह मानना पड़ेगा। तेज आदि शब्द तदात्मक होने से, ब्रह्म अर्थ में ही प्रयुक्त हुए हैं।
-</details>
 </details>
 
 ## सर्वशब्दानां ब्रह्मवाचित्वे व्युत्पत्तिविरोधशङ्कापरिहारः
@@ -1509,9 +1641,22 @@ We hence hold to the conclusion that all effects originate from Brahman only, in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But to interpret all these words as denoting Brahman is to set aside their special denotative power as established by etymology!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that, if in this manner all the words denote the Brahman, then the denotation of each particular thing by means of each particular word, as established in learning the meanings of words, will be contradicted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारे ही शब्द यदि ब्रह्मबाचक हैं, तो शब्द शास्त्रानुयामी नियम सिद्ध जो विशेष अर्थ बोधन की प्रक्रिया है, उसमें बाधा होगी ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1530,16 +1675,6 @@ But to interpret all these words as denoting Brahman is to set aside their speci
 अनन्तर-सूत्रं चोद्य-पुरः-सरम् अवतारयति ।  
 **नन्व् इति** - यत्र शब्दस्य वाचकत्व-शक्तिस् तत्र व्युत्पत्तिर् अस्ति, अतो ब्रह्म-वाचकत्वेन व्युत्पत्त्य्-अभावान् न शब्दस्य तद्-वाचकत्व-शक्तिर् इत्य् अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that, if in this manner all the words denote the Brahman, then the denotation of each particular thing by means of each particular word, as established in learning the meanings of words, will be contradicted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सारे ही शब्द यदि ब्रह्मबाचक हैं, तो शब्द शास्त्रानुयामी नियम सिद्ध जो विशेष अर्थ बोधन की प्रक्रिया है, उसमें बाधा होगी ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1549,17 +1684,14 @@ It may, however, be said that, if in this manner all the words denote the Brahma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this objection the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, he (i.e., the Sūtrakāra) gives the answer as follows:-
 </details>
@@ -1570,6 +1702,12 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer as follows:-
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **२३३. चराचर-व्यपाश्रयस् तु स्यात् तद्-व्यपदेशो भाक्तस् तद्-भाव-भावित्वात् ॥२–३–१७॥**
@@ -1577,9 +1715,19 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer as follows:-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17\. But that which abides in the things movable and immovable, i.e. the terms denoting those things, are non-secondary (i.e. of primary denotative power, viz. with regard to Brahman); since (their denotative power) is effected by the being of that (i.e. Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 17. Charācharavyapāśrayastu syāttadvyapadeśo bhāktastadbhāvabhāvitvāt (233)
+
+But the words denoting them and relating to movable and immovable things is (non-secondary or) primary in signifying (the Brahman, because it (i.e., their expressive power) rests on (the) existence (of all things) being due to the penetration of that (Brahman) (within them).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1590,13 +1738,6 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer as follows:-
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 चराचर-व्यपाश्रयस् तु स्यात् तद्-व्यपदेशो ऽभाक्तस् तद्-भाव-भावित्वात् ॥ 2-3-17 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 17. Charācharavyapāśrayastu syāttadvyapadeśo bhāktastadbhāvabhāvitvāt (233)
-
-But the words denoting them and relating to movable and immovable things is (non-secondary or) primary in signifying (the Brahman, because it (i.e., their expressive power) rests on (the) existence (of all things) being due to the penetration of that (Brahman) (within them).
 </details>
 </details>
 
@@ -1610,9 +1751,19 @@ But the words denoting them and relating to movable and immovable things is (non
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' sets aside the objection raised. (The primā facie view here is as follows.) As Brahman, which has all things for its modes, is not the object of Perception and the other means of knowledge which give rise to the apprehension of the things only which are Brahman's modes, and as hence, previously to the study of the Vedānta-texts, the idea of that to which the modes belong (i.e. of Brahman) does not arise, and as the knowledge of all words finally denoting Brahman depends on the existence of the idea of that to which the modes belong (i. e. Brahman); all the individual words are used in worldly language only separately to denote special things.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'but' is intended to remove the doubt raised by the objection. The denotation of each particular word is dependent upon all movable and immovable things and has a secondary significance; the meaning is that it is assigned to a portion of the thing denoted by it. Because the Brahman who possesses all things as His modes does not fall within the range of the other means of apprehending the things which are His modes, and therefore before learning the Vedānta the Possessor of the modes is not known, and because their final reach is dependent on the rise of the knowledge about the Possessor of the modes, each particular word in the world is broken up and again broken up into denoting merely each particular thing, which is a part of what is (truly) denoted by it.
+
+Or the doubt here may be raised thus: by means of the words 'tejas' etc., which are ordinarily learnt as denoting each of those particular things only, the denotation of the Brahman becomes figurative, that is, secondary. (This aphorism) beginning with, "But what relates to movable and immovable things......", is given in answer to that objection. The denotation of each word, that is, the word denoting each particular thing, is dependent upon all movable and immovable things; the words denoting movable and immovable things are non-figurative (or abhākta), that is, are used, in their primary significance with reference to the Brahman.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1636,13 +1787,6 @@ The 'but' sets aside the objection raised. (The primā facie view here is as fol
 **समस्तेति** - व्युत्पत्त्य्-अभावो न वाचकत्वाभाव-प्रयुक्तः, अपि तु प्रमाणान्तरागोचरत्व-प्रयुक्त इति व्युत्पत्त्य्-अभावस्यान्यथा-सिद्धिर् उक्ता भवति;  
 अस्यां योजनायां द्वितीय-योजनार्थ आर्थः सिध्यति, सर्व-शब्दानां ब्रह्मणि मुख्यत्वे प्रमाणस्यापेक्षितत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'but' is intended to remove the doubt raised by the objection. The denotation of each particular word is dependent upon all movable and immovable things and has a secondary significance; the meaning is that it is assigned to a portion of the thing denoted by it. Because the Brahman who possesses all things as His modes does not fall within the range of the other means of apprehending the things which are His modes, and therefore before learning the Vedānta the Possessor of the modes is not known, and because their final reach is dependent on the rise of the knowledge about the Possessor of the modes, each particular word in the world is broken up and again broken up into denoting merely each particular thing, which is a part of what is (truly) denoted by it.
-
-Or the doubt here may be raised thus: by means of the words 'tejas' etc., which are ordinarily learnt as denoting each of those particular things only, the denotation of the Brahman becomes figurative, that is, secondary. (This aphorism) beginning with, "But what relates to movable and immovable things......", is given in answer to that objection. The denotation of each word, that is, the word denoting each particular thing, is dependent upon all movable and immovable things; the words denoting movable and immovable things are non-figurative (or abhākta), that is, are used, in their primary significance with reference to the Brahman.
-</details>
 </details>
 
 ## सूत्रस्य योजनाभेदेन अर्थबोधनम्
@@ -1654,9 +1798,17 @@ Or the doubt here may be raised thus: by means of the words 'tejas' etc., which 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In other words, as the terms 'fire' and so on have denotative power with regard to particular things only, their denotative power with regard to Brahman is secondary, indirect only.--Of this view the Sūtra disposes by saying 'that which abides in the moving and the non-moving,' &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ तु शब्द उठाई गई शंका के समाधान के लिए प्रयुक्त है। स्थावरजंगात्मक संपूर्ण वस्तु विषयक जो विशेष विशेष व्यवहार है वह भाक्त अर्थात् वाच्यार्थ के एक अंश मात्र का ग्राहक है। अभिप्राय यह है किसमस्त पदार्थ ब्रह्म के प्रकार हैं और ब्रह्म उनके प्रकारी हैं। प्रकारी भूत ब्रह्म अपने प्रकार भूत पदार्थों में, प्रत्यक्ष आदि प्रमाणों से ज्ञेय नहीं हैं, वेदांतो वाक्यों से ही उनकी प्रकार्य प्रतीति होती है। प्रकारी की प्रतीति होने से, उसके प्रकार की प्रतीति की, परिसमाप्ति हो जाती है। लोक में तो अलग-अलग वस्तुओं के लिए, एक-एक विशेष शब्द नियत हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1670,11 +1822,6 @@ In other words, as the terms 'fire' and so on have denotative power with regard 
 साक्षाद्-अर्थम् आह - **अथवेति** ।  
 तत्र शङ्कान्तरम् आह - **तेज** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ तु शब्द उठाई गई शंका के समाधान के लिए प्रयुक्त है। स्थावरजंगात्मक संपूर्ण वस्तु विषयक जो विशेष विशेष व्यवहार है वह भाक्त अर्थात् वाच्यार्थ के एक अंश मात्र का ग्राहक है। अभिप्राय यह है किसमस्त पदार्थ ब्रह्म के प्रकार हैं और ब्रह्म उनके प्रकारी हैं। प्रकारी भूत ब्रह्म अपने प्रकार भूत पदार्थों में, प्रत्यक्ष आदि प्रमाणों से ज्ञेय नहीं हैं, वेदांतो वाक्यों से ही उनकी प्रकार्य प्रतीति होती है। प्रकारी की प्रतीति होने से, उसके प्रकार की प्रतीति की, परिसमाप्ति हो जाती है। लोक में तो अलग-अलग वस्तुओं के लिए, एक-एक विशेष शब्द नियत हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1685,9 +1832,17 @@ In other words, as the terms 'fire' and so on have denotative power with regard 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning is – the terms which abide in, i.e. are connected with, the different moving and non-moving things, and hence denote those things, possess with regard to Brahman a denotative power which is not 'bhākta,' i.e. secondary or figurative, but primary and direct.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अलग अलग नामों से निर्दिष्ट तेज आदि शब्दों का ब्रह्मनाम से निर्देश करना ही भाक्त अर्थात् गौण है, इस आशंका पर सूत्रकार कहते हैं- " चराचरव्यपाश्रयस्तु" अर्थात् ब्रह्म से जो चराचर का व्यपदेश है अभाक्त अर्थात् मुख्य है, गौण नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1699,11 +1854,6 @@ The meaning is – the terms which abide in, i.e. are connected with, the differ
 
 **चराचर-व्यपाश्रयस् तद्-व्यपदेशः** - चराचर-मात्र-विषय-पर्यवसायित्वेन व्युत्पन्नस् तद्-वाचि-शब्द इत्य् अर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अलग अलग नामों से निर्दिष्ट तेज आदि शब्दों का ब्रह्मनाम से निर्देश करना ही भाक्त अर्थात् गौण है, इस आशंका पर सूत्रकार कहते हैं- " चराचरव्यपाश्रयस्तु" अर्थात् ब्रह्म से जो चराचर का व्यपदेश है अभाक्त अर्थात् मुख्य है, गौण नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1713,9 +1863,12 @@ The meaning is – the terms which abide in, i.e. are connected with, the differ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Why so?'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1731,9 +1884,22 @@ The meaning is – the terms which abide in, i.e. are connected with, the differ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because the denotative power of all words is dependent on the being of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? The expressive power of all words rests on the existence (of all things) being due to the penetration (lit. existence) of the Brahman (within them).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्यों कि ब्रह्मभाव से भावित होने से ही, समस्त शब्दों की वाचकता है, ऐसा, भगवान की नामरूप में व्याकृत होने वाली श्रुति से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1747,16 +1913,6 @@ Because the denotative power of all words is dependent on the being of Brahman.
 अस्यां योजनायां सर्व-शब्दानां ब्रह्म-वाचित्वे प्रमाणोपन्यासः श्रौतः स्यात्, व्युत्पत्ति-विरोध-शङ्का-परिहारस् त्व् आर्थः सिध्यति;  
 एवं विशेषण-भूत-पृथिव्यादिषु क्रम-निर्देशो मुख्यः; ब्रह्मणस् तत्-तद्-वस्तु-विशिष्टत्वात् सर्वस्य ब्रह्म-प्रसूतत्व-श्रवणं मुख्यम्, सर्व-तत्त्वानां यावद्-द्रव्य-सत्ताक-विशेषणतया ब्रह्म-शरीरत्वं मुख्यम्, अभिध्यानं चात एव मुख्यम्, अतः सर्व-श्रुति-मुख्यत्वं सिद्धान्त उक्तं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? The expressive power of all words rests on the existence (of all things) being due to the penetration (lit. existence) of the Brahman (within them).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्यों कि ब्रह्मभाव से भावित होने से ही, समस्त शब्दों की वाचकता है, ऐसा, भगवान की नामरूप में व्याकृत होने वाली श्रुति से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1766,9 +1922,19 @@ Why? The expressive power of all words rests on the existence (of all things) be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this we know from the scriptural passage which tells how names and forms were evolved by Brahman.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This has indeed been made out to be so, from the scriptural passage which deals with the differentiation of names and forms (of things),989
+
+> **Note 989:** All words denote the Brahman primarily and only secondarily the things which they are usually regarded as denoting and which are all His modes. This is a well known view of Rāmānuja, which, is referred to in the Sribhashya (e.g., Vol. I, p. 199) and at somewhat greater length in the Vedārthasaṅgraha. Sūtra 17 may be taken to point out either where the denotation is second-ary or where it is primary. The latter view, preferred by Rāmānuja and adopted in V.S. and V.D., requires 'abhākta' to follow tadvyapadesa in the Sūtra. The other view takes this word to be 'bhākta'.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1890,13 +2056,6 @@ For this we know from the scriptural passage which tells how names and forms wer
 **"चराचरेति"** - **"स चायं पुरुषो जायमानः शरीरम् अभिसम्बध्यमान इति, स उत्क्रामन् म्रियमाण"** इति देह-संयोग-वियोगातिरेकेणात्मनो जन्म-मरण-श्रवणाद् उत्पत्ति-विनाशौ स्त इति पूर्व-पक्षं कृत्वा **"न जीवो म्रियत"** इत्यादि-श्रुतेः **"अभिसम्पद्यमान"** इत्य् अस्य जन्म-विवरण-रूपत्व-सम्भवात् जन्म-मरणयोः शरीर-गतयोर् आत्मन्य् उपचरितत्वाच् च नोत्पत्ति-विनाशाव् इति सिद्धान्तितम्;  
 तद् अयुक्तम् - पूर्वम् अनादित्वस्योक्तत्वात् नित्यत्व-श्रुत्यादिना जन्म-विरहस्यानन्तरम् एव वक्ष्यमाणत्वात्, सिद्धे देहात्म-भेदे तद्-धर्म-व्यपदेशस्यात्मनि माणवके ऽग्नि-भावस्येव उपचरितत्व-सिद्धेश् च ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This has indeed been made out to be so, from the scriptural passage which deals with the differentiation of names and forms (of things),989
-
-> **Note 989:** All words denote the Brahman primarily and only secondarily the things which they are usually regarded as denoting and which are all His modes. This is a well known view of Rāmānuja, which, is referred to in the Sribhashya (e.g., Vol. I, p. 199) and at somewhat greater length in the Vedārthasaṅgraha. Sūtra 17 may be taken to point out either where the denotation is second-ary or where it is primary. The latter view, preferred by Rāmānuja and adopted in V.S. and V.D., requires 'abhākta' to follow tadvyapadesa in the Sūtra. The other view takes this word to be 'bhākta'.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1906,9 +2065,12 @@ This has indeed been made out to be so, from the scriptural passage which deals 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'fire.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -17,9 +17,26 @@ title = "०५ सर्वथानुपपत्त्यधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 30\. And on account of its being unproved in every way.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA V: SARVATHĀNUPAPATTYADHIKARAṆA**
+
+**Sūtra 30. Sarvathānupapatteś cha (204)**
+
+Because also it (i.e., the theory of the Mādhyamikas) is altogether inappropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**५. सर्वथानुपपत्त्याधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,20 +53,6 @@ title = "०५ सर्वथानुपपत्त्यधिकरणम�
 
 ॥ **सर्वथाऽनुपपत्तेश् च** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA V: SARVATHĀNUPAPATTYADHIKARAṆA**
-
-**Sūtra 30. Sarvathānupapatteś cha (204)**
-
-Because also it (i.e., the theory of the Mādhyamikas) is altogether inappropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**५. सर्वथानुपपत्त्याधिकरणम्**
-</details>
 </details>
 
 ## पूर्वपक्षतया माध्यमिकपक्षसङ्क्षिप्तानुवादः
@@ -62,9 +65,22 @@ Because also it (i.e., the theory of the Mādhyamikas) is altogether inappropria
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here now come forward the Mādhyamikas who teach that there is nothing but a universal Void. This theory of a universal Nothing is the real purport of Sugata's doctrine;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the Mādhyamika who maintains that everything is a void raises the following objections. Indeed, the view which holds the nothingness of things is the highest and ultimate opinion expressed by the Buddha.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब सर्वशून्यवादी माध्यमिक सामने आते हैं। शून्यवाद ही सुगत बौद्धमत की चरम सीमा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,16 +105,6 @@ Here now come forward the Mādhyamikas who teach that there is nothing but a uni
 यदा तुच्छ-नामाऽर्थान्तरम् अभावः, तदा सर्व-कार्येष्व् अभाव एव कारणम् इति कार्यस्याप्य् अभावात्मकतया शून्य-वाद उपपन्नः स्यात्;  
 यदा भावान्तरम् अभावः, तदा सर्व-कार्येषु भाव एव कारणम् इति कार्यस्यापि भाव-रूपत्वात् सर्व-शून्य-वादो ऽनुपपन्नः स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the Mādhyamika who maintains that everything is a void raises the following objections. Indeed, the view which holds the nothingness of things is the highest and ultimate opinion expressed by the Buddha.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब सर्वशून्यवादी माध्यमिक सामने आते हैं। शून्यवाद ही सुगत बौद्धमत की चरम सीमा है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,17 +114,14 @@ Here the Mādhyamika who maintains that everything is a void raises the followin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the theories of the momentariness of all existence, &c., which imply the acknowledgment of the reality of things, were set forth by him merely as suiting the limited intellectual capacities of his pupils.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-शिष्यबुद्धियोग्यतानुगुण्येनार्थाभ्युपगमादिना क्षणिकत्वादय उक्ताः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Momentariness etc., were explained on the admission of the existence of external objects so as to be in keeping with the intellectual capacity of (particular) pupils.
 </details>
@@ -129,6 +132,12 @@ Momentariness etc., were explained on the admission of the existence of external
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+शिष्यबुद्धियोग्यतानुगुण्येनार्थाभ्युपगमादिना क्षणिकत्वादय उक्ताः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विज्ञानं बाह्यार्थाश् च सर्वे न सन्ति, शून्यम् एव तत्त्वम्;
@@ -136,17 +145,14 @@ Momentariness etc., were explained on the admission of the existence of external
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Neither cognitions nor external objects have real existence; the Void (the '_Nothing_') only constitutes Reality,
 </details>
 
-<details><summary>मूलम्</summary>
-
-विज्ञानं बाह्यार्थाश्च सर्वे न सन्ति, शून्यमेव तत्त्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Knowledge and external objects are all non-existent. Nothingness alone is the reality;
 </details>
@@ -157,6 +163,12 @@ Knowledge and external objects are all non-existent. Nothingness alone is the re
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विज्ञानं बाह्यार्थाश्च सर्वे न सन्ति, शून्यमेव तत्त्वम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अभावापत्तिर् एव च मोक्ष इत्य् एव बुद्धस्याभिप्रायः।
@@ -164,17 +176,14 @@ Knowledge and external objects are all non-existent. Nothingness alone is the re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and final Release means passing over into Non-being. This is the real view of Buddha,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अभावापत्तिरेव च मोक्ष इत्येव बुद्धस्याभिप्रायः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the acquisition of the condition of non-existence is itself final release; thus verily does the opinion of the Buddha stand.
 </details>
@@ -185,6 +194,12 @@ and the acquisition of the condition of non-existence is itself final release; t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अभावापत्तिरेव च मोक्ष इत्येव बुद्धस्याभिप्रायः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् एव हि युक्तम्;
@@ -192,17 +207,14 @@ and the acquisition of the condition of non-existence is itself final release; t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and its truth is proved by the following considerations.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदेव हि युक्तम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This itself is indeed proper;
 </details>
@@ -213,6 +225,12 @@ This itself is indeed proper;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तदेव हि युक्तम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शून्यस्याहेतु-साध्यतया स्वतस्-सिद्धेः ।
@@ -220,9 +238,22 @@ This itself is indeed proper;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the Nothing is not to be proved by any argument, it is self-proved.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because nothingness, being incapable of being proved by reason, is self-established.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि शून्य किन्हीं भी कारणों की अपेक्षा नहीं करता, अतएव स्वतः सिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -234,16 +265,6 @@ As the Nothing is not to be proved by any argument, it is self-proved.
 
 **अहेतु-साध्यतये**ति - सतो हेत्व्-अभावाद् एव शून्य-सिद्धिः, न तु साधक-हेत्व्-अन्तरापेक्षयेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because nothingness, being incapable of being proved by reason, is self-established.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि शून्य किन्हीं भी कारणों की अपेक्षा नहीं करता, अतएव स्वतः सिद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -253,17 +274,14 @@ because nothingness, being incapable of being proved by reason, is self-establis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For a cause has to be assigned for that only which is.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत एव हि हेतुरन्वेषणीयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 A reason has certainly to be sought for in regard to (the proof of) what is existent;
 </details>
@@ -274,6 +292,12 @@ A reason has certainly to be sought for in regard to (the proof of) what is exis
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सत एव हि हेतुरन्वेषणीयः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच् च सत् भावाद् अभावाच् च नोत्पद्यते;
@@ -281,9 +305,22 @@ A reason has certainly to be sought for in regard to (the proof of) what is exis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But what is does not originate either from that which is or that which is not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and that which is existent is not produced either from positive existence or from negative existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भाव या अभाव से तो उस सत् की उत्पत्ति हो नहीं सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -295,16 +332,6 @@ But what is does not originate either from that which is or that which is not.
 
 कथं सतो हेत्व्-अभाव इत्य् अत्राह - **तच् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and that which is existent is not produced either from positive existence or from negative existence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भाव या अभाव से तो उस सत् की उत्पत्ति हो नहीं सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -315,9 +342,22 @@ and that which is existent is not produced either from positive existence or fro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We never observe that which is to originate from Being; for things such as jars, and so on, do not originate as long as the lump of clay, &c., is non-destroyed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely, the origin of anything is not seen to proceed out of a positive existence. Indeed, pots etc. are not produced out of lumps (of clay) etc., when they are not pressed (i.e., destroyed).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भाव से किसी भी पदार्थ की उत्पत्ति देखी नहीं जाती, मिट्टी को बिना चूर्ण किए घट आदि कभी बनते नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -329,16 +369,6 @@ We never observe that which is to originate from Being; for things such as jars,
 
 **न ही**ति - विनाशाद् एव जायते इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely, the origin of anything is not seen to proceed out of a positive existence. Indeed, pots etc. are not produced out of lumps (of clay) etc., when they are not pressed (i.e., destroyed).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भाव से किसी भी पदार्थ की उत्पत्ति देखी नहीं जाती, मिट्टी को बिना चूर्ण किए घट आदि कभी बनते नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -349,17 +379,14 @@ Surely, the origin of anything is not seen to proceed out of a positive existenc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can Being originate from Non-being; for if the jar were supposed to originate from Non-being, i.e. that non-being which results from the destruction of the lump of clay, it would itself be of the nature of Non-being.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नाप्यभावादुत्पत्तिस्सम्भवति, नष्टे पिण्डादिके ह्यभावादुत्पद्यमानं घटादिकमभावात्मकमेव स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Nor is the origin (of anything) produced out of negative existence; because, when lumps (of clay) etc. are destroyed, pots etc., which are produced out of negative existences, will necessarily possess the character of non-existence.
 </details>
@@ -367,6 +394,12 @@ Nor is the origin (of anything) produced out of negative existence; because, whe
 <details><summary>ललित-कृष्णः</summary>
 
 अभाव से भी सत् की उत्पत्ति संभव नहीं है, मिट्टी के ढेले के टूटने पर पदार्थ की अभाव स्थिति होती है, उससे घट आदि भी अभावात्मक हो जाते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाप्यभावादुत्पत्तिस्सम्भवति, नष्टे पिण्डादिके ह्यभावादुत्पद्यमानं घटादिकमभावात्मकमेव स्यात्।
 </details>
 </details>
 
@@ -378,9 +411,22 @@ Nor is the origin (of anything) produced out of negative existence; because, whe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly it can be shown that nothing can originate either from itself or from anything else. For the former hypothesis would imply the vicious procedure of the explanation presupposing the thing to be explained; and moreover no motive can be assigned for a thing originating from itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the production (of a thing) is not possible either from out of itself or from out of another thing. If a thing is itself produced out of itself, it will lead to the error of petitio principii, and also there will be no purpose served by it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वतः या किसी अन्य से भी उत्पत्ति संभव नहीं है। अपने से अपनी उत्पत्ति होने से आत्माश्रय दोष और प्रयोजनहीनता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -403,16 +449,6 @@ Similarly it can be shown that nothing can originate either from itself or from 
 किं सतः उत्पत्तिः ? उतासतः ?  
 सच् चेन् नोत्पत्त्य्-अपेक्षा, असच् चेच् छश-विषाणवन् नोत्पत्तिर् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the production (of a thing) is not possible either from out of itself or from out of another thing. If a thing is itself produced out of itself, it will lead to the error of petitio principii, and also there will be no purpose served by it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वतः या किसी अन्य से भी उत्पत्ति संभव नहीं है। अपने से अपनी उत्पत्ति होने से आत्माश्रय दोष और प्रयोजनहीनता सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -423,18 +459,14 @@ Similarly, the production (of a thing) is not possible either from out of itself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And on the hypothesis of things originating from other things, it would follow that anything might originate from anything, for all things alike are _other_ things. And as thus there is no origination there is also no destruction.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परतः परोत्पत्तौ परत्वाविशेषात्सर्वेषां सर्वेभ्य उत्पत्तिप्रसङ्गः।  
-जन्माभावादेव विनाशस्याप्यभावः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If one thing is produced out of another, it leads to the production of everything out of every (other) thing, as there is no difference in the otherness (of other things). The absence of destruction also results from the absence of birth.
 </details>
@@ -442,6 +474,13 @@ If one thing is produced out of another, it leads to the production of everythin
 <details><summary>ललित-कृष्णः</summary>
 
 अन्य पदार्थ से उत्पत्ति मानने से हर पदार्थ से हर पदार्थ की उत्पत्ति संभव हो जावेगी। इस प्रकार जिसकी उत्पत्ति असंभव सिद्ध होती है उसका विनाश भी असंभव ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+परतः परोत्पत्तौ परत्वाविशेषात्सर्वेषां सर्वेभ्य उत्पत्तिप्रसङ्गः।  
+जन्माभावादेव विनाशस्याप्यभावः।
 </details>
 </details>
 
@@ -453,18 +492,14 @@ If one thing is produced out of another, it leads to the production of everythin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the _Nothing_ constitutes Reality: origination, destruction, Being, Non-being, and so on, are mere illusions (bhrānti).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतः शून्यमेव तत्त्वम् ।  
-अतो जन्मविनाशसदसदादयो भ्रान्तिमात्रम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, nothingness alone is the reality. Consequently, birth, destruction, existence and non-existence are all merely erroneous knowledge.
 
@@ -474,6 +509,13 @@ Therefore, nothingness alone is the reality. Consequently, birth, destruction, e
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए शून्य ही तत्त्व है। जन्म, विनाश, सत्, असत् आदि कार्य भ्रांतिमात्र हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः शून्यमेव तत्त्वम् ।  
+अतो जन्मविनाशसदसदादयो भ्रान्तिमात्रम् ।
 </details>
 </details>
 
@@ -487,9 +529,22 @@ Therefore, nothingness alone is the reality. Consequently, birth, destruction, e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must it be said that as even an illusion cannot take place without a substrate we must assume something real to serve as a substrate; for in the same way as an illusion may arise even when the defect, the abode of the defect, and the knowing subject are unreal, it also may arise even when the substrate of the illusion is unreal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, on the ground that there can be no error without a basis for it, it is not necessary (like Advaitins) to accept some real entity or other as the basis of error; because error can rise, even though the misguiding cause of that error, the quality of being the seat of error, the quality of being the knower and other such things are all unreal; similarly, error can possibly rise even though its basis is unreal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आधार रहित भ्रम हो नहीं सकता, इसलिए भ्रम के आधारभूत किसी पारमार्थिक (सत्य) तत्त्व को अवश्य स्वीकारना पड़ेगा—ऐसा नहीं कह सकते, क्योंकि दोष और दोषाश्रय तथा ज्ञाता की असत्यता रहते हुए भी जैसे भ्रम हो जाता है, वैसे ही निराधार भ्रम भी हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -501,16 +556,6 @@ Nor must it be said that as even an illusion cannot take place without a substra
 
 **न चे**त्यादि - ब्रह्माज्ञान-वादि-चोद्य-निराकरणम्, पूर्व-पक्षम् उपसंहरति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, on the ground that there can be no error without a basis for it, it is not necessary (like Advaitins) to accept some real entity or other as the basis of error; because error can rise, even though the misguiding cause of that error, the quality of being the seat of error, the quality of being the knower and other such things are all unreal; similarly, error can possibly rise even though its basis is unreal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आधार रहित भ्रम हो नहीं सकता, इसलिए भ्रम के आधारभूत किसी पारमार्थिक (सत्य) तत्त्व को अवश्य स्वीकारना पड़ेगा—ऐसा नहीं कह सकते, क्योंकि दोष और दोषाश्रय तथा ज्ञाता की असत्यता रहते हुए भी जैसे भ्रम हो जाता है, वैसे ही निराधार भ्रम भी हो सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -520,9 +565,22 @@ Moreover, on the ground that there can be no error without a basis for it, it is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the _Nothing_ is the only reality.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For all these reasons, nothingness is the reality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए शून्य ही एकमात्र तत्त्व है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -533,16 +591,6 @@ Hence the _Nothing_ is the only reality.--
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अत** इति -
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For all these reasons, nothingness is the reality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए शून्य ही एकमात्र तत्त्व है।
 </details>
 </details>
 
@@ -556,9 +604,22 @@ For all these reasons, nothingness is the reality.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Sūtra replies, 'And on account of its being in everyway unproved'--the theory of general Nothingness which you hold cannot stand.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so stated, it is stated in reply: "Because also it (i.e., the theory of the Mādhyamikas) is altogether inappropriate." (Ved. Sūt. II. 2. 30). Your view that all things are nothing is not possible, because it is altogether inappropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस उपस्थित मत पर सूत्रकार— "सर्वथानुपपत्तेश्च" सूत्र प्रस्तुत करते हैं, जिसका तात्पर्य है कि हर प्रकार की अनुपपत्ति (असामंजस्य) से तुम्हारा अभिप्रेत शून्य तत्त्व संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -577,16 +638,6 @@ To this the Sūtra replies, 'And on account of its being in everyway unproved'--
 सर्वथा-शब्देन प्रमाण-विकल्पानुपपत्तिः प्रमेय-विकल्पानुपपत्तिश् च तु विवक्षिता ।  
 तत्र प्रमेयं विकल्पयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so stated, it is stated in reply: "Because also it (i.e., the theory of the Mādhyamikas) is altogether inappropriate." (Ved. Sūt. II. 2. 30). Your view that all things are nothing is not possible, because it is altogether inappropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस उपस्थित मत पर सूत्रकार— "सर्वथानुपपत्तेश्च" सूत्र प्रस्तुत करते हैं, जिसका तात्पर्य है कि हर प्रकार की अनुपपत्ति (असामंजस्य) से तुम्हारा अभिप्रेत शून्य तत्त्व संभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -596,9 +647,22 @@ If it be so stated, it is stated in reply: "Because also it (i.e., the theory of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Do you hold that everything is being or non-being, or anything else?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is asked whether your proposition is that all is real, or unreal, or otherwise.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आप सब पदार्थों को सत्, असत् अथवा किसी अन्य प्रकार का मानकर शून्य कहते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -627,16 +691,6 @@ Do you hold that everything is being or non-being, or anything else?
 घटः स्वापेक्षया नासन्, कपालापेक्षया न सन् ।  
 अतः अनुभयात्मकत्वम् अप्य् अवस्था-विशेष इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is asked whether your proposition is that all is real, or unreal, or otherwise.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आप सब पदार्थों को सत्, असत् अथवा किसी अन्य प्रकार का मानकर शून्य कहते हैं?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -646,17 +700,14 @@ It is asked whether your proposition is that all is real, or unreal, or otherwis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On none of these views the Nothingness maintained by you can be established.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्वथा तवाभिप्रेतं तुच्छत्वं न सम्भवति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In any case, the nothingness believed in by you cannot possibly exist,
 </details>
@@ -664,6 +715,12 @@ In any case, the nothingness believed in by you cannot possibly exist,
 <details><summary>ललित-कृष्णः</summary>
 
 इनमें से किसी प्रकार से शून्य तत्त्व हो नहीं सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वथा तवाभिप्रेतं तुच्छत्वं न सम्भवति;
 </details>
 </details>
 
@@ -675,17 +732,14 @@ In any case, the nothingness believed in by you cannot possibly exist,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the terms _being_ and _non-being_ and the ideas expressed by them are generally understood to refer to particular states of actually _existing_ things only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-लोके भावाभावशब्दयोस्तत्प्रतीत्योश्च विद्यमानस्यैव वस्तुनोऽवस्थाविशेषगोचरत्वस्य प्रतिपादितत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 because it has been already established that in the world the words, "existence" and "non-existence", as well as the states of knowledge corresponding to them, relate to particular conditions of a thing which is actually existent.
 </details>
@@ -693,6 +747,12 @@ because it has been already established that in the world the words, "existence"
 <details><summary>ललित-कृष्णः</summary>
 
 जगत् में भाव या अभाव शब्द से एवं तद्विषयक प्रतीति से विद्यमान वस्तु की अवस्था विशेष की प्रतीति होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+लोके भावाभावशब्दयोस्तत्प्रतीत्योश्च विद्यमानस्यैव वस्तुनोऽवस्थाविशेषगोचरत्वस्य प्रतिपादितत्वात्।
 </details>
 </details>
 
@@ -705,9 +765,22 @@ because it has been already established that in the world the words, "existence"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If therefore you declare 'everything is nothing,' your declaration is equivalent to the declaration, 'everything is being,' for your statement also can only mean that everything that _exists_ is capable of abiding in a certain condition (which you call 'Nothing'). The absolute Nothingness you have in mind cannot thus be established in any way.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, by him who wants to prove the proposition that all is nothing as well as by him who seeks to prove the proposition that all is real existence, the proposition that is actually enunciated is that all things actually existent certainly possess the capability of being associated with particular conditions of existence; therefore, the nothingness accepted by you is nowhere proved to exist.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए तुम्हारा "सब कुछ शून्य है" यह कथन "सब कुछ सत् है" ऐसी समस्त वस्तुओं की विद्यमान अवस्था विशेष द्योतक प्रतीत होता है, इस प्रकार आपका अभिमत शून्यवाद किसी प्रकार सिद्ध नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -719,16 +792,6 @@ If therefore you declare 'everything is nothing,' your declaration is equivalent
 
 **सद् इति प्रतिजानतेवे**ति - किं सद् इति विकल्पो दृष्टार्थ इत्य् उक्तं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, by him who wants to prove the proposition that all is nothing as well as by him who seeks to prove the proposition that all is real existence, the proposition that is actually enunciated is that all things actually existent certainly possess the capability of being associated with particular conditions of existence; therefore, the nothingness accepted by you is nowhere proved to exist.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए तुम्हारा "सब कुछ शून्य है" यह कथन "सब कुछ सत् है" ऐसी समस्त वस्तुओं की विद्यमान अवस्था विशेष द्योतक प्रतीत होता है, इस प्रकार आपका अभिमत शून्यवाद किसी प्रकार सिद्ध नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -739,9 +802,22 @@ Therefore, by him who wants to prove the proposition that all is nothing as well
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, he who tries to establish the tenet of universal Nothingness can attempt this in so far only as,--through some means of knowledge, he has come to know Nothingness, and he must therefore acknowledge the truth of that means.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, after arriving at nothingness, with the help of some means of proof or other, one who desires to prove nothingness will have to accept the reality of such means of proof;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि किसी प्रमाण की सहायता से शून्यता की उपलब्धि को सिद्ध करने की चेष्टा करें तो उस प्रमाण का अस्तित्व स्वीकारना पड़ेगा,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -762,16 +838,6 @@ Moreover, he who tries to establish the tenet of universal Nothingness can attem
 किं सर्वं शून्यम् इति प्रमितिस् तत्-कारणं वा सत्यम् ? उत न सत्यम् ? ।  
 सत्यं चेन् न सर्व-शून्यत्वम्, असत्यं चेन् नितराम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, after arriving at nothingness, with the help of some means of proof or other, one who desires to prove nothingness will have to accept the reality of such means of proof;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि किसी प्रमाण की सहायता से शून्यता की उपलब्धि को सिद्ध करने की चेष्टा करें तो उस प्रमाण का अस्तित्व स्वीकारना पड़ेगा,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -781,9 +847,24 @@ Moreover, after arriving at nothingness, with the help of some means of proof or
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For if it were not true it would follow that everything is real. The view of general Nothingness is thus altogether incapable of proof.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+if such (means of proof) is taken to be non-existent, then all things are real; consequently, in any case the nothingness of all things also is inappropriate.
+
+> **Note 948:** The Sūtra is understood to mean that the Mādhyamika system is inappropriate altogether—that is, both in its principles and its proofs. Rāmānuja first criticises Nāgārjuna's well-known view that the ultimate principle or void is neither existent, nor non-existent, nor both simultaneously, nor different from both—but beyond these four alternatives. He mentions only the first two, as all possibilities other than existence fall under 'non-existence' in his view. Ś.P. explains the Mādhyamika scheme thus: A pot is existent as a pot and non-existent as a potsherd. It is also not existent as a potsherd and not non-existent as a pot. Rāmānuja finally clinches his case by pointing out that the Mādhyamika cannot prove his theory at all.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि प्रमाण को असत्य मानते हैं तो सारे पदार्थ सत्य ही सिद्ध हो जायेंगे, इसलिए हर प्रकार से सर्वशून्यता का सिद्धान्त असिद्ध हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -877,18 +958,6 @@ For if it were not true it would follow that everything is real. The view of gen
 अतो रूपादीनाम् अनुमेयत्वे प्रत्यक्षानुभव-विरोधाद्य्-अनेकानुपपत्ति-परतया व्याख्यानम् अयुक्तम्,  
 तत्र चार्थ-सङ्गति-वशात् शब्दानुरोधाच् च सर्व-शून्य-वाद-निरास-परत्वं युक्तम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-if such (means of proof) is taken to be non-existent, then all things are real; consequently, in any case the nothingness of all things also is inappropriate.
-
-> **Note 948:** The Sūtra is understood to mean that the Mādhyamika system is inappropriate altogether—that is, both in its principles and its proofs. Rāmānuja first criticises Nāgārjuna's well-known view that the ultimate principle or void is neither existent, nor non-existent, nor both simultaneously, nor different from both—but beyond these four alternatives. He mentions only the first two, as all possibilities other than existence fall under 'non-existence' in his view. Ś.P. explains the Mādhyamika scheme thus: A pot is existent as a pot and non-existent as a potsherd. It is also not existent as a potsherd and not non-existent as a pot. Rāmānuja finally clinches his case by pointing out that the Mādhyamika cannot prove his theory at all.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि प्रमाण को असत्य मानते हैं तो सारे पदार्थ सत्य ही सिद्ध हो जायेंगे, इसलिए हर प्रकार से सर्वशून्यता का सिद्धान्त असिद्ध हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -898,9 +967,12 @@ if such (means of proof) is taken to be non-existent, then all things are real; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'unprovedness in every way.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
