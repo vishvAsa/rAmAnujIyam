@@ -31,6 +31,18 @@ title = "०१ उपाय-विस्तरः"
 नष्ट हो जाती है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 91. When a person has caused the mass of evil karman, amassed during all his previous existences, to melt away by amassing unequalled good karman;
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ तदुक्तं परमगुरुभिः भगवद्यामुनाचार्यपादै :-
+"उभयपरिकर्मितस्वांतस्य ऐकान्ति कात्यन्ति कभक्ति योग- लभ्यः" इतिः ज्ञानयोगकर्मयोगसंस्कृतास्त ःकरणस्य इत्यर्थः। तथाच श्रुतिः “विद्यांचाविद्यांच यस्त - द्वेदोढयंसह, अविद्यायामृत्युं तीर्त्वा विद्यया अमृतमश्नुते " इति। अत्र अविद्याशक्तेन विद्येतरत् वर्णाश्रमाचारादि पूर्वोक्तं कर्म उच्यते। निद्याशब्देन भक्ति रूपापन्न ध्यानमुच्यते। यथोक्तं—
+</details>
+
 <details><summary>मूलम्</summary>
 
 सो ऽयं परब्रह्मभूतः पुरुषोत्तमो निरतिशयपुण्यसंचयक्षीणाशेषजन्मोपचितपापराशेः 
@@ -58,6 +70,13 @@ title = "०१ उपाय-विस्तरः"
 वह साधक श्रीभगवान् का अभिमुख हो जाता है ।  
 उसको श्रीभगवत्प्राप्ति ही  
 जीवन का ध्येय बन जाती है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इयाज, सोऒपि सुबहून् यज्ञान् ज्ञानव्यपाश्रयः॥ ब्रह्मविद्यामधिष्ठाय तर्तुं मृत्युमविद्यया॥
+वेदार्थ संग्रहमु
+> > > > > > > > > > > > 295
 </details>
 
 <details><summary>मूलम्</summary>
@@ -153,6 +172,31 @@ title = "०१ उपाय-विस्तरः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+-when he has become wholly dedicated to God as a result of his taking refuge at His lotus-like feet-when he has acquired the moral qualities sama, dama, tapas, sauca, kṣamā, arjava, bha- yabhayasthanaviveka, daya, ahimsä, etc,[^248_425] and nourishes them by . exercizing them daily and applying to them his preceding know- ledge of the true nature of the ontological orders gathered from the sastras and corroborated by the teachings of the true ācāryas, when he devotes himself to the accomplishment of periodical and occasional acts corresponding to his station and stage of life, as the forms[^248_426] in which he is to worship the Supreme Person and avoids what is forbidden;
+[^248_425]: 425. The so-called atmagunas enumerated BhG. 10, 4-5: buddhir jñānam asam- mohaḥ kṣamā satyam damaḥ samaḥ/sukham duḥkham bhavo 'bhāvo bhayam cābhayam eva ca // ahimsa samatā tustis tapo danam yaso 'yaśaḥ......; and BhG. 18, 42 samo damas tapaḥ saucam kṣantir ārjavam eva ca/jñānam vijñānam astikyam brahma- karmasvabhävajam. R. explains GBh. ad 10, 4-5: Samo 'ntaḥkaranasya tatha (ie. anartha- visayebhyo) niyamanam; damo bahyakaraṇānām anarthaviṣayebhyo niyamanam; ad 18, 42 tapo bhoganiyamanarüpaḥ sastrasiddhakayaklesah; saucam sastriyakarmayogyatā; kṣäntiḥ (=kşamā) paraiḥ pidyamānasyapi avikṛtacittata; ärjavam paresu manorūpam bahya- ceṣṭāprakāśanam; bhayabhayasthanaviveka- "well distinguishing when fear and when fearlessness is indicated", S. explains: bhagavadupacārabhirutvam bhayasthanavivekaḥ "anxious care in the service of God", and tadrakṣakatvadhyavasayadina nirbhayatvam abhayasthanavivekah "fearlessness in resolving to protect Him etc. (i.e. His image etc.)"; daya "compassion" S. paraduḥkhāsahiṣṇutvam; ahimsa "inoffensiveness" R. GBh. 10, 5 ahimsa paraduḥkhahetutvam.
+[^248_426]: 426. vesa- "disguise".
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The means of attainment of Brahman (upaya) of This Purushottama, who is the Supreme Brahman, can be attained only by means devotion (bhakti) which is of the nature of meditation (anudhyana), which seeks no other reward, which is constant and continuous, which is characterised by boundless love (to the Lord) and which, by its vividness, has become the same as sense perception. (And by whom can this be attained?).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Lord has stated these principles: ‘To those, who seek union with me always, and are devoted to me, I give with love, the power of wisdom, by which they attain unto me. And 1, dwelling in their hearts, am moved by compassion and therefore destroy their darkness of soul born of ignorance by lighting the luminous lamp of their knowledge.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+"तमेवं विद्वान् अमृत इहभवति नान्यः पंथा अय नाय विद्यते।" "य एवं विदुरमृतास्ते भवन्ति ' *ब्रह्मविदाप्नोतिपरम्" "ब्रह्म वेद ब्रह्मैवभवति इत्यादि। वेदनशब्देन ध्यानमेवाभिहितं "निधिध्यासितव्यः" इत्यादिना ऐकार्थ्यात् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 सदाचार्योपदेशोपबृंहितशास्त्राधिगततत्त्वयाथात्म्यावबोधपूर्वकाहरहरुपचीयमानशमदमतपःशौचक्षमार्जवभयाभयस्थानविवेकदयाहिंसाद्यात्मगुणोपेतस्य 
@@ -179,6 +223,11 @@ title = "०१ उपाय-विस्तरः"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- परमगुरुवुलगु श्रीमद्यामुनाचार्य श्रीचरणु लचे इदिये यिट्लु चॆप्पबडिनदि. “उभयपरिकर्मितस्वांतस्य ऐकान्ति कात्यन्ति कभ क्ति योगलभ्यः" *(*सिद्धिश्रयमुलोनि आत्मसिद्धियंदु) अनि. (उभय \= ज्ञान-कर्मयोगमुलचे, परिकर्मित - संस्करिंपबडिन, स्वांतस्य \== मनस्सुकल जीवुनकु) "ज्ञानयोगकर्मयोगमुलचे संस्करिंपबडिन अंतःकरणमु कलवानिकि” (ऐकान्ति कात्यन्तिक \= अन न्यमु निरतिशयमुनैन, भक्ति योग साध्यभक्ति चे, लभ्यः \= पर मात्म पॊंददगियुन्नाडु) अनि यर्थमु. श्रुतिगूड यिट्लु चॆप्पु चुन्न दि_“विद्यनु, अविद्यनु ई रॆंडिटिनि ऎव्वडुपासिंचुचुन्नाडो वाडु अविद्यचे मृत्युवुनतिक्रमिंचि (संसारमुनुदाटि) विद्यचे अमृतत्वमुनु (भगवत्प्रप्तिनि) पॊंदुचुन्नाडु” अनि (ईशा.11). इक्कड 'अविद्या' शब्दमुचे विद्यकंटॆ भिन्न मैन वर्णाश्रमाचारादिरूप मगु पूर्वमु चॆप्पबडिन कर्ममु बोधिंपबडुचुन्नदि. 'विद्या' शब्दमुचे भक्ति रूपमुग नेर्पडिन ‘ध्यानमु' बोधिंपबडुचुन्नदि. इदिये यिट्लु चॆप्पबडिनदि. "शास्त्रमुवलन कल्गिन ज्ञानमुकलयातडु ब्रह्मविद्यनुद्देशिंचियु (विवेकमुवलन पुट्टिन ज्ञानमु नालंबिं चियु) वर्णाश्रमाचारादि कर्मरूपमगु अविद्यचे मृत्युवुनु (संसा रमु) दाटगोरि अनेकमुलगु यज्ञमुलचेसॆनु" अनि (वि.पु 6-6-12). “आ परमात्मनीप्रकारमुगा नुपासिंचुवाडु इक्कडे अमृतत्वमुनु पॊंदुनु. (परमात्मनु पॊंदुटकु) वेरु मार्गमुलेदु. (तै.पु. 18-4). “ऎव्वरि परमात्मनुपासिंतुरो वारमृतत्वमुनु पॊंदु
+</details>
+
 <details><summary>मूलम्</summary>
 
 वर्णाश्रमोचितपरमपुरुषाराधनवेषनित्यनैमित्तिककर्मोपसंहृतिनिषिद्धपरिहारनिष्ठस्य 
@@ -202,6 +251,19 @@ title = "०१ उपाय-विस्तरः"
 वास्तव में मेरे नहीं हैं,  
 ये सब आपके हैं, मैं भी आपका हूँ,  
 रक्षा से होने वाले फल के प्रधान भोक्ता आप ही हैं, मैं नहीं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+when he throws himself altogether[^248_427] at the lotus-like feet of the Supreme Person;
+[^248_427]: 427. ie. "with all that is his" "nyastätmätmiyasya.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+296
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -252,6 +314,11 @@ title = "०१ उपाय-विस्तरः"
 रजस्तमोगुणरूपी अन्धकार  
 सदा के लिये नष्ट हो जाता है।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+दुरु" (तै .उ.ना. 1-10). "ब्रह्ममुनुपासिंचिनवाडु ब्रह्ममुनु पॊंदुनु" (तै .उ.आ. 1.1). “ब्रह्ममुनुपासिंचिनवाडु ब्रह्मात्मकु डे यगुनु" *(*मु.उ.3-2-8) मुन्नगुनवि. (इच्चट) 'वेदनमु' अनु शब्दमुचे ध्यानमे बोधिंपबडुचुन्नदि. 'निदिध्यासितव्यः' (ब्ब. उ. 6–5–6) “निदिध्यासिंपवलयुनु" अनु दानितोपाटुग ऒके यर्थ
 </details>
 
 <details><summary>मूलम्</summary>
@@ -312,6 +379,36 @@ title = "०१ उपाय-विस्तरः"
 
 उपर्युक्त साधना ही श्रीभगवत्प्राप्ति का उपाय है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+when the darkness concealing his innermost self is dispelled by the grace of the Supreme Person who, supremely compassionate as He is, is pleased with the uninterrupted acts of worship that are dictated by the devotee's bhakti in glorification,[^248_428] remem- brance,[^248_429] homage,[^248_430] salutation,[^248_431] mortification,[^248_432] exaltation,[^248_433] the listening to the description of His perfections and narrating them himself, meditation,[^248_434][[P249]] adoration and prostration, etc;
+[^248_428]: 428. stuti-; S. gunakathanam bandikṛtyam vā.
+[^248_429]: 429. smṛti- "pondering over God's perfections and representing them incessantly to oneself".
+[^248_430]: 430. namaskeṛti-.
+[^248_431]: 431. vandana-.
+[^248_432]: 432. yatana- "self-sacrifice", which S., in harmony with the temple atmosphere evoked by namaskṛti and vandana, explains as bhagavadudyānādikaranam.
+[^248_433]: 433. kirtana S. bhagavannāmoccaranam, probably alluding to Visnu's thousand names (MBh. 13, 433) a litany very popular among Vaisnavas,
+[^248_434]: 434. anudhyana- cf. SBh. 1, 1, 1, p. 11-12.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By one whose multitudinous sins heaped up during all previous births have been [[138]] ย destroyed by supremely meritorious deeds, who has won the Lord's grace by seeking refuge at thè lotus-like feet of the feet of the Supreme Person, whose knowledge of the truths and their real significance as obtained from the Scriptures has been rendered clear by the elucidation and explanation of good Acharyas and who, thereafter, comes to possess qualities of the spirit (atmaguna) in ever increasing measure from day to day-qualities such as control of the mind, control of the senses, the practice of austerities and penances, purity of body, patience, straight-forwardness or integrity, the distinctive knowledge of what is to be feared (namely, offence to the Lord and His devotees and the like) and fearlessness (due to the conviction that the Lord is his Saviour), compassion (towards those that are afflicted with suffering,) abstention from injury (to living beings) (ahimsa) and the like-(by one) who never ceases to perform the rites and duties prescribed to each varna (caste) and to each asrama, which have been prescribed as compulsory (nitya) and for special occasions (naimittika), as forms of worship of the Supreme Person and who desists from those actions that are forbidden-(by one) who has surrendered, at the lotus feet of the Supreme Being, both himself and whatever belongs to him, who, on account of his devotion, is ever engaged in the praise of the Lord, in remembrance of Him, in adoration of Him, in obeisance to Him, in efforts (to render service to Him), in reciting His holy names, in listening to His qualities, in explaining His qualities to others, in meditation of Him, in performing pooja and in prostration before Him-who by these acts has pleased the Lord and has won the favour of the Supreme Person possessed of infinite mercy and whose mental darkness has been dispelled by His grace.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+But I cast again and again into unholy births, into samsara, those who hate me, who are hard hearted, who are wicked and are the worst of men (Gita, 10:10-11 & 16:19)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुनु बोधिंचुनुकदा!
 </details>
 
 <details><summary>मूलम्</summary>

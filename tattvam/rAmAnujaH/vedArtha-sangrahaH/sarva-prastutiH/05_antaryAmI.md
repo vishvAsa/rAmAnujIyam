@@ -12,9 +12,16 @@ title = "०५ अन्तर्यामी"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-This world, of the aforesaid nature, consisting of spiritual and physical entities, has the  supreme Spirit, as the ground of its origination, maintenance, destruction and of  the liberation of the individual from transmigratory existence. 
+आगे यह जिज्ञासा उठती है कि श्रुति स्मृति इतिहास और पुराणों में अन्तर्यामिस्वरूप किस प्रकार वर्णित है । उपर्युक्त जिज्ञासा को शान्त करने के लिये श्रीरामानुज स्वामी जी अन्तर्यामिस्वरूप का वर्णन करते हैं । प्रत्यक्ष आदि प्रमाणों से प्रतीत होने वाला यह प्रपञ्च चेतन और अचेतन पदार्थों से परिपूर्ण है । इस प्रपञ्च में अनन्त चेतनपदार्थ तथा प्रकृति परिणामभूत अनन्त अचेतनपदार्थ भरे रहते हैं । अन्तर्यामी श्रीभगवान् ही उपयुक्त चेतनाचेतनमय प्रपञ्च की सृष्टि स्थिति और प्रलय करते हैं अतएव वे जगत्कारण कहलाते हैं । वे जगत्कारण हैं, इतना ही नहीं, किन्तु इन बद्ध चेतनों को संसार से छुड़ाकर आनन्दमय मोक्षपद में पहुँचाने वाले भी वे ही हैं । अतएव वे मोक्षप्रद कहलाते हैं। 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 6. The proper form of the inner Ruler is as follows: He is the sole cause of the cessation of samsara, which itself consists in the origination, subsistence and dissolution of the phenomenal worlds[^186_38] constituted by the above spiritual and non-spiritual entities.
+[^186_38]: 38. prapanca-is the completely evolved phenomenal Universe of matter ensouled by spirit in the gross (sthula-) phase of effect.
+
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -23,9 +30,49 @@ The Inner Ruler
 Immortal is Bhagavan Narayana who. as Purushottama, is different from all else. He is the sole cause of the origin, continuance and dissolution of the Universe of sentient and non-sentient things described above, as also of granting release from samsara. 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-आगे यह जिज्ञासा उठती है कि श्रुति स्मृति इतिहास और पुराणों में अन्तर्यामिस्वरूप किस प्रकार वर्णित है । उपर्युक्त जिज्ञासा को शान्त करने के लिये श्रीरामानुज स्वामी जी अन्तर्यामिस्वरूप का वर्णन करते हैं । प्रत्यक्ष आदि प्रमाणों से प्रतीत होने वाला यह प्रपञ्च चेतन और अचेतन पदार्थों से परिपूर्ण है । इस प्रपञ्च में अनन्त चेतनपदार्थ तथा प्रकृति परिणामभूत अनन्त अचेतनपदार्थ भरे रहते हैं । अन्तर्यामी श्रीभगवान् ही उपयुक्त चेतनाचेतनमय प्रपञ्च की सृष्टि स्थिति और प्रलय करते हैं अतएव वे जगत्कारण कहलाते हैं । वे जगत्कारण हैं, इतना ही नहीं, किन्तु इन बद्ध चेतनों को संसार से छुड़ाकर आनन्दमय मोक्षपद में पहुँचाने वाले भी वे ही हैं । अतएव वे मोक्षप्रद कहलाते हैं। 
+This world, of the aforesaid nature, consisting of spiritual and physical entities, has the  supreme Spirit, as the ground of its origination, maintenance, destruction and of  the liberation of the individual from transmigratory existence. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ परमात्म स्वरूपमु ॥
+||
+
+मू॥ एवं विध चिदचिदात्मक प्रपंचन्य उद्भवस्थितिप्रलय
+
+संसारनिवर्त नैक हेतुभूतः, समस्त हेयप्रत्यनीक तया अनन्त कल्याणैकतानतया च, स्वेतर समस्त वस्तुविलक्षणस्वरूपः, अनवधिकातिशयासंख्येयकल्याण गुणगणः, सर्वात्म-परंज्योतिः परतत्त्व-परमात्म - सदादिशब्दभेदैः निखिल वेदान्त वेद्यः, भगवान् नारा यणः पुरुषोत्त मः इति अंतर्यामिस्वरूपम्. तस्यच वैभवप्रतिपादनपराः श्रुतयः स्वेतर समस्त चिद चिद्वस्तुजातांतरात्मतया निखिलनियमनं तच्चक्ति- तदँश-तद्विभूति-तद्रूप-तच्छरीर-तत्त नु. प्रभृतिभिः शब्दः तत्सामानाधिकरण्येन चक्र प्रतिपादयन्ति ।
+
+अनुवादमु:- इट्टि चित् (जीवुलु) अचित् (जडमु) रूपमगु प्रपंचमुयॊक्क पुट्टुक, उनिकि, नाशनमु अनुवाटिकिनि, संसारमु यॊक्क निवृत्ति किनि (तॊलगुटकुनु) ताने कारणमैनवाडुनु, निखिलमु लैन हेयमुलगु (निंद्यमुलगु) गुणमुलु लेनिवाडगुटचेतनु,
+ति
+वेदार्थ संग्रहमु
+27
+
+अनंतमैन कल्याणमुनकु (शुभमुनकु) (अनंतमुलैन कल्याण गुणमुलकुनु) आस्पदमैनवाडगुटचेतनु, तनकंटॆ वेरुगानुन्न निखिलजीवजडप्रपंचमुकंटॆ विलक्षणमैन (भिन्नमैन) स्वरूपमु कलवाडुनु, अपारमगु वैभवमु (महत्त्वमु) कल लॆक्किंपरानि कल्याणगुण समुदायमु कलवाडुनु, सर्वात्म, परब्रह्म, परं ज्योति, परतत्त्वमु, परमात्म, सत् मॊदलगु विविधशब्दमुलचे सम स्तोपनिषत्तु लंदुनु तॆलियबडुवाडुनु, 'भगवत् ' शब्दमुचे प्रतिपादिंप दगिनवाडुनु अगु श्रीमन्नारायणुडे पुरुषोत्तमुडु अनि अंत र्यामियॊक्क स्वरूपमु.
+
+अट्टि भगवंतुनि वैभवमुनु (गॊप्पतनमुनु) प्रतिपादिंचुट यंदु प्रवर्तिंचुचुन्न श्रुतुलु (वेदमुलु) तनकंटे परमात्म कंटॆ) भिन्नमैन चेतनाचेतनात्मकमगु वस्तुसमुदायमुनु लोनुंडि नियमिंचुनंतरात्मयगुटचे - आ परमात्म समस्त प्रपंच मुनु नियमिंचुचुन्नाडनुटनु, शक्ति, अंशमु, विभूति, रूपमु, शरीरमु, तनुवु मुन्नगुननेक शब्दमुलचे 'सामानाधिकरण्यमुख मुन' (विशेषणविशेष्यभावमुखमुन) प्रतिपादिंचुचुन्नवि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई समस्त प्रपंचमु 'चित्' (ज्ञानस्वरूपुलगु जीवुलु); ‘अचित्' (जडमगु प्रपंचमु) अनि द्विविधमुगानुन्नदि. अट्टि जीवजडात्मकमगु प्रपंचमुयॊक्क पुट्टुककु, स्थितिकि, लयमु नकु (नाशनमुनकु) कारणमैनवाडु परमात्म. 'जन्माद्यस्ययतः' (1-1-2) अनु ब्रह्मसूत्र श्रीभाष्यमुन भगवद्रामानुजुलु निखिल प्रपंचसृष्टिस्थितिलयमुलकु कारणमु परब्रह्ममेननि निरूपिंचिरि.
+
+‘यतोवा इमानि भूतानि जायस्ते, येनजातानि जीवन्ति, यत् प्रयन्त्याभिसंविशंति, अदिविजिज्ञासस्वब्रह्मेति' अनु तैत्तिरीयोपनिष द्वचनमु. 'देनिनुंडि यी समस्त भूतमुलु पुट्टुचुन्नवो, देनिचे ई पुट्टिनवि ब्रतुकुचुन्नवो, तुदकु देनिलो प्रवेशिंचि लयमुनु
+28
+वेदार्थ संग्रहः
+
+पॊंदुचुन्नवो, अदिये परब्रह्ममनि यॆरुगुमु' अनि, परमात्म कु जगज्जन्मस्थितिप्रलयहेतुत्वमुनु प्रमाणिंचुचुन्नदि. श्रीविष्णु
+
+पुराणमु......
+
+'सर्गस्थिति विनाशानां जगतो यो जगन्मयः ॥
+
+मूलभूतो नमस्तस्मै विष्णवे परमात्मने॥' (वि.पु. 1-1-1)
+
+इत्यादिग जगदंतर्यामियगु परमात्मये जगत्सृष्टिस्थिति लयकारणमनि नॊडुपुचुन्नदि. इट्ल नुटचे, परमात्मकुगल जगत् स्रष्टृत्वमु (जगत्तु सृजिंचुवाडगुट), ईश्वरत्वमु (परिपालकु डगुट) मुन्नगु धर्ममुलु, अविद्याकल्पितमुलुकानि वास्तवमुलु कावनु वादमु निराकरिंपबडुचुन्नदि.
+
+अट्ले अनादिसिद्दमगु अविद्ययनु कर्ममुयॊक्क संबंध मुचे जीवुलकु प्रकृतिसंबंधमु कलिगि, दानिवलन एर्पडुचुन्न जनन-मरण--सुख-दुःख-- प्रवाहरूपमगु संसारमुनु नशिंपजेयु टकुकूड, आ परमात्मये कारणमनि चॆप्पबडुचुन्नदि. कनुकने ——
 </details>
 
 <details><summary>मूलम्</summary>
@@ -44,9 +91,15 @@ Immortal is Bhagavan Narayana who. as Purushottama, is different from all else. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-He, the supreme One, is  unique, transcending in character every other entity, because his nature is opposed to all  evil and is of the sole nature of supreme bliss. He is the abode of countless auspicious  attributes unsurpassed in their perfection. 
+साथ ही सभी वस्तुओं से विलक्षण भी हैं । श्रीभगवान् से व्यतिरिक्त जितने पदार्थ हैं उन सबसे श्रीभगवान् अत्यन्त विलक्षण हैं । जगत् में जितने जड़पदार्थ हैं, उनमें विकार इत्यादि दोष रहते हैं, इस जगत् में जितने चेतन हैं उनमें दुःख इत्यादि दोष रहते हैं । श्रीभगवान् एक ही ऐसे पदार्थ हैं जो सभी दोषों से सदा रहित रहते हैं, तथा आश्रितों के  [[१८]]  सभी दोषों को दूर करते रहते हैं । इस दृष्टि से श्रीभगवान् सर्वपदार्थों से विलक्षण सिद्ध होते हैं। किंच, श्रीभगवान् अनन्त आनन्द के भण्डार होते हुये आश्रितों को अपार आनन्द देने वाले हैं। इस दृष्टि से भी श्रीभगवान् सर्वविलक्षण सिद्ध होते हैं । अनन्त ज्ञानानन्द ही श्रीभगवान् का स्वरूप है। किंच, श्रीभगवान् में ऐसे २ कल्याणगुण विद्यमान हैं जिनसे श्रीभगवान् का उपास्यत्व एवं प्राप्यत्व सिद्ध होता है । वे सभी गुण जगत् का कल्याण करने वाले हैं । अतएव कल्याणगुण कहलाते हैं । वे गुण असंख्य हैं, तथा श्रीभगवान् में वे पराकाष्ठा में पहुँचे हुये हैं । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+His proper form is therefore dis- tinct from all entities other than Himself, since He is absolutely opposed to all evil and comprises solely infinite perfection.
+
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -54,9 +107,54 @@ He, the supreme One, is  unique, transcending in character every other entity, b
 His nature is different from that of all things other than Himself by virtue of His being at variance with all imperfections and by virtue of His being the home of infinite bliss. He possesses hosts of infinite and countless. auspicious qualities. 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-साथ ही सभी वस्तुओं से विलक्षण भी हैं । श्रीभगवान् से व्यतिरिक्त जितने पदार्थ हैं उन सबसे श्रीभगवान् अत्यन्त विलक्षण हैं । जगत् में जितने जड़पदार्थ हैं, उनमें विकार इत्यादि दोष रहते हैं, इस जगत् में जितने चेतन हैं उनमें दुःख इत्यादि दोष रहते हैं । श्रीभगवान् एक ही ऐसे पदार्थ हैं जो सभी दोषों से सदा रहित रहते हैं, तथा आश्रितों के  [[१८]]  सभी दोषों को दूर करते रहते हैं । इस दृष्टि से श्रीभगवान् सर्वपदार्थों से विलक्षण सिद्ध होते हैं। किंच, श्रीभगवान् अनन्त आनन्द के भण्डार होते हुये आश्रितों को अपार आनन्द देने वाले हैं। इस दृष्टि से भी श्रीभगवान् सर्वविलक्षण सिद्ध होते हैं । अनन्त ज्ञानानन्द ही श्रीभगवान् का स्वरूप है। किंच, श्रीभगवान् में ऐसे २ कल्याणगुण विद्यमान हैं जिनसे श्रीभगवान् का उपास्यत्व एवं प्राप्यत्व सिद्ध होता है । वे सभी गुण जगत् का कल्याण करने वाले हैं । अतएव कल्याणगुण कहलाते हैं । वे गुण असंख्य हैं, तथा श्रीभगवान् में वे पराकाष्ठा में पहुँचे हुये हैं । 
+He, the supreme One, is  unique, transcending in character every other entity, because his nature is opposed to all  evil and is of the sole nature of supreme bliss. He is the abode of countless auspicious  attributes unsurpassed in their perfection. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'नायमात्मा प्रवचनेन लभ्यः नमेधया, बहुधावा श्रुतेन|
+यमै वैष वृणुतेतेनलभ्यः, तस्यैष आत्मा विवृणुते तनूंस्वाम्
+॥ '
+
+'ई परमात्म प्रवचनमुचेतगानि (अध्यापनमुचेतगानि), बुद्धिचेतगानि, बहुविधशास्त्रज्ञानमु चेतगानि पॊंदबडडु. ऎव्वडु इतरोपायमुलविडचि परमात्मने युपायमुगा वरिंचुनो, वानिके स्वस्वरूपमु नापरमात्म आविष्करिंचुनु' अनि कठोपनिषत्तु (2-23) चॆप्पुचुन्नदि. अनगा अविद्यामूलमगु संसारमुनु नशिंपजेसि स्वविषयक दर्शनमुनु कल्गिंचुवाडु परमात्मयेननि तात्पर्यमु. श्रीगीतलो भगवानुडु ---
+वेदार्थ संग्रहमु
+
+‘तेषां सततयुक्ता नां भजतां प्रीतिपूर्वकम् । ददामि बुद्धियोगंतं येनमामुपयान्ति ते॥ तेषा मेवानु कंपार्थमहमज्ञानजं तमः| तेषामेवानु
+
+नाशयाम्यात्म भावस्थोज्ञानदीपेनभास्वता!'
+29
+
+“नन्ने अनन्यभावमुतो शरणुपॊंदि प्रीतितोनुपासिंचुवारिकि, नन्नु पॊंदुटकुवलयु बुद्धियोगमुनु नेने अनुग्रहिंतुनु. वारि ननुग्रहिंचुटकै वारियज्ञानतिमिरमुनु सुप्रकाशमगु ज्ञानप्रदीप मुचे नशिंपजेयुदु ननि चॆप्पियुन्नाडु.
+
+दीनिनिबट्टि पर्यवसिंचिनदेमनगा परमप्राप्युडगु भगवानुडु, तननु उपायमुगा वरिंचिनवारिकविद्यामूलमैन कर्मबंधमु -. तन्मूलमगु देहबंधमु-दानिवलन कलिगॆडि सुखदुःखमुलु--अनुनि संसारमुनु ताने नशिंपजेयुनु अनि. यी विषयमे मूलग्रंथ मुन-‘संसारनिवर्त नै कहेतुभूतः' 'संसारमुनु निवर्तिंपजेयु
+वर्तनै टकु तानॊक्कडे कारणमैनवाडु' अनि चॆप्पबडिनदि. ई विधमुगा ‘उद्भवस्थितिप्रलय_संसारनिवर्तनै क हेतुभूतः' अनु विशेषणमुचे- जगत्कारणमु, मुक्तिप्रदुडु भगवानुडेननि तॆलियजेयबडिनदि.
+m
+
+इट्टि भगवानुडु सर्वविधमलात्मकदोषमुलकु अशुभमुलकु) विरुद्धमैन स्वरूपमुकलवाडुनु, समस्तकल्याणमुनकु (मंगळमु नकु) आस्पदमैनवाडुनुननि, 'समस्त हेय प्रत्यनीकतया' 'अनस्त कल्याणै कतानतयाच' अनु रॆंडु पदमुलचे चॆप्पबडिनदि. दीनिवलन हेयगुणमुलु लेनिवाडुनु, कल्याणगुणमुलु कलवाडुननुटचे भग वंतुनकु सर्ववस्तुविलक्षणत्वमुनु प्रतिपादिंचु उभयलिंगमुलु (रॆंडु विशेषचिह्नमुलु) कलवनि सूचिंपबडुचुन्नदि. प्रत्यनीक शब्दमुनकु विरुद्धमु अनियर्थमु. 'एकतान' शब्दमुचे 'प्रचुरमु' अनु अर्थमु चॆप्पबडुचुन्नदि. आनंदादुले कल्याणगुणमुलु. ई माटचे 'आनंदमयो क्यासात्' अनु (ब्र. सू. 1-1-12) ब्रह्म
+30
+वेदार्थ संग्रहः
+
+'आनंदं
+सूत्रमुयॊक्क तात्पर्यमु आविष्करिंपबडुचुन्नदि. ब्रह्मणो विद्वान्' इत्यादि श्रुतिवचनसिद्धमगु आनंदादि विविधकल्याण गुणप्रचुरत्वमु व्यक्त मगुचुन्नदि. कनुक 'स्वेतरसमस्त वस्तु विलक्षणस्वरूपः' 'तनकंटॆ वेरैन समस्त वस्तुजातमुकंटॆ विलक्षण मैन स्वरूपमु कलवाडनि चॆप्पबडिनदि. 'रूप्यते इतरभिन्न तया निरूप्यते, वस्तु, अनेन इति रूपम् - स्वस्यरूपं स्वरूपम् ' अनि व्युत्पत्ति. इतरवस्तुवुलकंटॆ भिन्नमनि निरूपिंचु असाधारण लक्ष णमे रूपमु. तनयॊक्क असाधारणलक्षणमे स्वरूपमनियर्थमु. दीनिवलन समस्त जगत्सृष्टिस्थितिलयमुलकु कारणमैन भगवंतुडु चिदचिडात्मक प्रपंचमुकंटॆ भिन्नुडनि तॆलियुचुन्नदि. इट्टि भगवा नुनकु उपास्यत्वमु (उपासिंपदगियुंडुट) प्राप्यत्वमु (पॊंददगियुंडुट) अनुनवि स्वभावमु. ई स्वभावमुनकुप योगिंचुनट्टि गुणमुलु असंख्याकमुलु (लॆक्कलेनन्नि) कलवनि चॆप्पुटके...'अनवधिकातिशयासंख्येयकल्याणगुणगणः' अनि चॆप्पबडि नदि. इंतवरकुगल ग्रंथमुचे कॊंदरु चॆप्पिनट्लु निर्गुणुडुकानि, मलास्पदुडुकानि कादनि स्पष्टपरुपबडिनदि. भगवंतुनकुगल कल्याण गुणगणमॆट्टिदि? अनु प्रश्नमुनकु समाधानमुगा भगवद्रामानु
+
+जुलु,
+गीताभाष्यारंभमुननु, इतरत्र गद्यग्रंथमुललोनु पलुतावुलंदु माधुर्यादुल विशेषमुगा निरूपिंचियुन्नारु. प्रस्तुत ग्रंथमुनकूड मुंदुमुंदु निर्देशिंपगलरु. इट्टि भगवा नुनकु. प्रतिपादकमुलै वेदान्तमुलयंदु प्रसिद्धमुलैन शब्दमु लेवि? अन्न प्रश्नमुनकु समाधानमुगा - 'सर्वात्म' 'परब्रह्ममु' 'परंज्योति' ‘परतत्वमु' 'परमात्म' 'सत्' इत्यादि शब्दमुलु निर्दे शिंपबडिनवि. वीटियर्थमिदि.
+
+'सर्वात्मा' - 'सर्वम् आप्नोति इति' समस्त चिदचिदात्मक प्रपंचमुनु व्यापिंचियुन्न वाडु सर्वात्म.
+
+
+वेदार्थ संग्रहमु
+31
+
+'परंब्रह्म' - स्वरूपमुचेतनु गुणमुलचेतनु अनवधिकमैन अतिशयमुकलवस्तुवु ब्रह्ममु - बृंहति इति ब्रह्म
+इति ब्रह्म अनि ऒक व्युत्पत्ति . बृंहयति _ अतिशयिंपचेयुवाडु. तनकु शरीरभूत मगु समस्त चिदचित्प्रपंचमुनु तानंतर्यामिगा प्रवेशिंचि अति शयिंपजेयुवाडनि तात्पर्यमु.
+
+'परंज्योतिः'- सर्वोत्कृष्टमैनज्योतिस्सु, अनगा
+प्रकाश
+
+द्रव्यमु. अपरिच्छिन्नमैन (अपरिमितमैन) प्रकाशरूपमगुवस्तुवे. 'परंज्योति'. 'परंज्योतिरुपसंपद्य' इत्यादि छांदोग्यवचन मिच्चट प्रमाणमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -79,16 +177,6 @@ His nature is different from that of all things other than Himself by virtue of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-He is Bhagavan Narayana, the highest Spirit.  He is presented by the entire Vedanta, through variations of terminology as the ‘Soul of  all’, ‘Highest Brahman’, ‘Highest Light’, ‘Highest Reality’, ‘Highest Self’ and ‘Being’.  Such is the nature of the inner Controller. 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-He is referred to in all the Upanishads in varied terms like sarvatma (the Universal Soul), Parabrahman (the Supreme Brahman), Parajyotis (the Supreme Light or Splendour), Paratattva (the Supreme Truth), Paramatma (tho Supreme Spirit) and Sat (Reality). 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 अन्तर्यामी श्रीभगवान् सम्पूर्ण उपनिषदों का प्रधान प्रतिपाद्य अर्थ हैं । उपनिषदों में विभिन्न शब्दों से इनका वर्णन पाया जाता है । उनमें कई साधारण शब्द हैं, तथा कई विशेष शब्द हैं । "सर्वात्मा, परब्रह्म परज्योतिः, परतत्त्व परमात्मा, सत्" इत्यादि शब्द साधारण शब्द हैं । ये शब्द प्रकरण आदि के अनुसार श्रीभगवान् के प्रतिपादक होते हुये भी दूसरे अर्थों को बतलाने में भी क्षमता रखते हैं । अतएव ये शब्द साधारण शब्द माने जाते हैं । “भगवान् नारायण और पुरुषोत्तम” इत्यादि विशेष शब्द हैं । ये शब्द एकमात्र श्रीभगवान् के वाचक हैं । अतएव ये शब्द विशेष शब्द माने जाते हैं । उपनिषदों में उपरिनिर्दिष्ट सामान्य शब्द एवं विशेष शब्दों से श्रीभगवान् ही प्रतिपादित है ।  
@@ -101,6 +189,71 @@ He is referred to in all the Upanishads in varied terms like sarvatma (the Unive
 
 इस प्रकार सभी उपनिषदों में विविध शब्दों के द्वारा श्रीभवान् वर्णित है । ये श्रीभगवान् ही सबके अन्दर रहकर सबको नियमन करते रहते हैं । अतएव वे सर्वेश्वर एवं सर्वान्तर्यामी कहलाते हैं । इस प्रकार उपनिषदों में अन्तर्यामिस्वरूप वर्णित है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+His beautiful qualities are immeasurable, perfect and innumerable. He is known in the entire Veda under the various designations of Soul of all[^186_39] the Supreme Brah- man,[^186_40] Supreme Glory,[^186_41] Supreme Principle,[^186_42] Supreme Spirit,[^186_43] Real Being,[^186_44] etc, all of which denote the Venerable Lord[^186_45] Nārāyaṇa,[^186_46] Supreme Person.
+[^186_39]: 39. sarvātmā SvetUP. 3, 21.
+[^186_40]: 40. param brahma TaittUp. 2, 12
+[^186_41]: 41. param jyotih ChUp. 8, 3, 4.
+[^186_42]: 42. param tattvam ChUp. 6, 2, 1.
+[^186_43]: 43. paramātmā BAUp. 3, 1, 1.
+[^186_44]: 44. sat ChUp. 6, 2, 1.
+[^186_45]: 45. bhagavan, for the meaning of the term cf. the discussion JRAS 1910-12; cf. also R.'s quotation of VP. 6, 5, 73 sqq. infra.
+[^186_46]: 46. nārāyaṇa- for R. the name of the Supreme Personal being par excellence, one aspect of whom is denoted by Visnu as the all-pervading supporter of the Universe, cf. infra §§ 99 ff.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He is referred to in all the Upanishads in varied terms like sarvatma (the Universal Soul), Parabrahman (the Supreme Brahman), Parajyotis (the Supreme Light or Splendour), Paratattva (the Supreme Truth), Paramatma (tho Supreme Spirit) and Sat (Reality). 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is Bhagavan Narayana, the highest Spirit.  He is presented by the entire Vedanta, through variations of terminology as the ‘Soul of  all’, ‘Highest Brahman’, ‘Highest Light’, ‘Highest Reality’, ‘Highest Self’ and ‘Being’.  Such is the nature of the inner Controller. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+‘परतत्त्वम्’-सर्वोत्कृष्टमै परमप्राप्यमैन तत्त्वमु. तत्त्वमनगा यथार्थमैन वस्तुवनियर्थमु.
+
+'परमात्मा’-परो मा अस्य परमः, परमश्चअसौआत्माच पर मात्मा. वेरॊकटि (दीनिकंटॆ) उत्कृष्टमैनदि देनिकिलेदो अदि. देशमुचेतनु, कालमुचेतनु, स्वरूपमुचेतनु अपरिच्छिन्नमैन व्याप्तिकलदि. ऎट्लुग इतर समस्त भूतमुलकु भगवानुडे आत्मयै युन्नाडो, अट्लु भगवानुनकु वेरॊक आत्मलेदु, कनुक परमात्म. निरंतरमु पूर्वोक्तमगु त्रिविधपरिच्छेदमु लेनिवाडुकनुक 'सत्'. ई पैनिपेर्कॊन्न शब्दमुलचे उपनिषत्तुलंदु कीर्तिंपबडिन भग वानुडु श्रीमन्नारायणुडेतप्प वेरुकादु अनियु, आयनके 'पुरुषो त्त मु’डनिकूड व्यवहारमनियु, आयने 'अंतर्यामि स्वरूपुडनि 'यु 'सदा‘दिशब्दभे दैर्निखिल
+वेदान्त वेद्यः भगवान् नारायणः पुरु षोत्तम इति अंतर्यामि स्वरूपम्' अनुग्रंथमुचे चॆप्पबडिनदि.
+
+'भगवत् ' शब्दमुचे 'हेयप्रत्यनीकत्वमु (निंद्यमु लै नदोष मुलकुविरुद्धमैयुंडुट) कल्याणगुणमुलकु आस्पदुडैयुंडुट अनुनदि तॆलियजेयबडिनदि. ज्ञानमु, शक्ति, बलमु, ऐश्वर्यमु,
+32
+वेदार्थ संग्रहः
+
+वीर्यमु, तेजस्सु अनुनारुगुणमुलॆव्वनिकुंडुनो वानिके भगवानु डनिव्यवहारमु मुख्यमु. इतरुलयंदु 'भगवान्' अनुशब्दमु प्रयोगिंचुट नारायणांशकलिगियुन्नप्पुडे समुचितमु. कनुक ने पूर्वाचार्युलंदरु नारायणांशसंभूतुलैन यवतारपुरु षुलु कावुन वारिकि भगवच्छब्दविशेषणमु समुचितमे. भगवच्छब्द निर्वचन मीक्रिंदिविधमुगकलदु.
+
+'संभ र्तेतितथा भर्ता भकारो ऒर्थ्वद्वयान्वितःः नेता, गमयिता, स्रष्टा, गकारार्थस्त था मुने ऐश्वर्यस्य समग्रस्य, वीर्यस्य, यशसः, श्रियः| ज्ञान वैराग्ययो श्चैव, षण्णं भगणतीरणानि
+
+वसन्ति तत्रभूतानि भूतात्मन्यखिलात्मनि। सचभूतेष्वशेषेषु वकारार्थस्त
+तो ऒव्ययः॥ ज्ञानशक्ति बलैश्वर्य वीर्यतेजांस्यशेषतः| भगवच्छब्दवाच्यानि विना हेयैर्गणादिभिः ||
+
+'भगवच्छब्दमुलोनि 'भ' अनु अक्षरमुनकु 'संभर्ता' 'भर्ता' अनि रॆंडर्थमुलु चॆप्पबडिनवि. संभर्त यनगा ताने यधिष्ठानमै (आधारमै) समस्त जगत्तुनु धरिंचुवाडनियर्थमु. भर्तयनगा पोषिंचुवाडु. ताने आधारमै पोषकुडै नवाडनि तात्पर्यमु. 'ग' वर्णमुनकु नेता (नायकुडु - सडुपुनाडु); गमयिता - लोनुंडि अंतर्यामिगा पेरिंचुवाडु, 'स्रष्टा” – सृजिंचुवाडु; ई विधमुग सर्वजगत्तु नकाधारमै, प्रष्टयै, पोषकुडै, अवतारमुल द्वार मुन स्वयमुग नडपिंचुचु, लोनुंडि यंतर्यामिगा प्रेरिंचु चुंडुवाडुकावुन यी निर्वचनमुचे समग्रमगु ऐश्वर्यमु, वीर्यमु (बलमु), यशस्सु (कीर्ति), संपद, ज्ञानमु, वैराग्यमु अनुनारुगुणमुलु 'भग' शब्दमुनकरमनि पर्यवसिंचुचुन्नदि.
+
+वेदार्थ संग्रहमु
+33
+
+इक 'व' अनु वर्णमुनकु सर्वभूतात्मकुडुनु, अखिलात्मकुडु नै न यॆव्वनियंदु समस्तमु, इमिडियुन्नदो, ऎव्वडखिलभूतमुल यंदु निवसिंचुचुन्नाडो, आतडे अव्ययुडनियर्थमु. ई विधमुग ज्ञान-शक्ति -बल-ऐश्वर्य-वीर्य- तेजस्सुलु- संपूर्णमुग कलवाडे भगवच्छब्दमुन कर्थमनि तेलुचुन्नदि.
+
+इट्टि भगवच्छब्दमुनकु श्रीमन्नाराय णैक प्रतिपादकत्व मुन्नदि. अनगा श्रीमन्नारायणुनि मात्रमे बोधिंचुनदनि तात्पर्यमु. नारायण शब्दमुनकु विष्णुपुराणमीक्रिंदि निर्वचनमुनु प्रदर्शिंचुचुन्नदि.
+
+'आहानाराणति प्रोक्ता आपोवै नरसूनवः|
+
+अयनं तस्यताःपूर्वं तेन नारायणःस्मृतः॥
+
+'नरुडनगा परमात्म 'नरतीतिनरःप्रोक्तः परमात्मासनातनः' अनि भारतवचनमु. परमात्मनुंडि (नरुनिनुंडि) पुट्टिनविकनुक नारमुलनगा जलमुलु. 'तस्यार्बतआपो ऒजायन्त! अर्बतेवै मे ‘तस्यार्चतआपोऒजायन्त! टैमे कमभूदिति। तदेवार्क स्यार्कत्वम् | आपोवा अर्क' (बृह. 1-2) अनु बृहदारण्यकवचनमु भगवंतुनि प्रथमसृष्टि जलमुलनेननि यु, आ जलमुलनुंडि पृथिव्यादुलेर्पडिनवनियु नॊडुवुचुन्नदि. इदियी वचनार्थमु. अर्बतःतस्य \= आत्मप्रेरणमंदु (तननु
+\= तानानंदिंचुटयंदु) प्रवर्तिंचिन आ परमात्मयॊक्क सकाशमु नुंडि, आपोजायन्त - जलमुलु पुट्टिनवि, अर्चतेवै मे \= आत्म प्रेरणमॊनर्चुचुन्न नाकॊरकु, कम् \= जलमु, अभूत्*..* पुट्टिनदि, अनि भाविंचिनवाडनि तात्पर्यमु. कनुक परमात्मकु अर्कुडनि पेरु (तदेवार्कस्य अर्कत्वम्) आपोवा अर्कः \= जलमु-अर्क शब्द
+
+3
+34
+वेदार्थ संग्रहः
+
+वाच्युडगु परमात्मनु अंतर्यामिगा कलिगियुन्न विकनुक, वीटिकिनि अर्कमनिपेरु. ई श्रुतिनिबट्टि जलाधिष्टातकनुक नारायणुडनि यॊक्क व्युत्पत्ति .
 </details>
 
 <details><summary>मूलम्</summary>
@@ -121,29 +274,6 @@ He is referred to in all the Upanishads in varied terms like sarvatma (the Unive
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAghavAchAr</summary>
-
-The Vedas devoted to the exposition of his glory,  expound the fact that he controls all entities, sentient as well as non-sentient, as  their indwelling self. (They do it in two ways): — 
-(1) They describe them as his ‘power’, ‘part’, ‘splendour’, ‘form’, ‘body’  and ‘organism’ and through such other terms.  
-(2) They also affirm the oneness of these entities with him. 
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-In their attempt to explain His greatness. the Srutis (Vedantic texts) refer to the world in phrases like tacchakti (His power), tadamsa (a fragment or portion of His), talvibhuti, (His magnificence), tadrupa (His form), taccharira (His body), tattanu (His body) and so also by co-ordinating Him with the world because He controls it by being the inmost soul of all things, sentient and non-sentient. 
-
-NOTE:-Samanadhikaranya. When two things are put in grammatical apposition with each other, there is said to be Samanadhikaranya between them. In the famous Upanishadic text That Thou art, That and Thou are in apposition or coordination with each other.  
-
-When we say "Janaka is the king", Janaka and the king are put in coordination with each other. Two words having different meanings are employed to describe the same object.  
-In the text, "That Thou art” addressed to Svetaketu, That and Thou are used in co-ordination or grammatical apposition with each other.  
-According to Ramanuja, That refers to the Supreme Being who creates, sustains and destroys all things; Thou refers to the Supreme Being, the Inner Ruler who controls the soul of Svetaketu from within.+++(5)+++  
-The meaning of the text is, therefore, as follows —  
-"The Supreme Being who is the Lord of the Universe is, O Svetaketu, the Inner Ruler who is the soul of your soul".  
-Ramanuja argues thus: When we say 'Svetaketu', we refer not only to the bodily form of Svetaketu but to the soul of Svetaketu as well. The signification of the term does not stop there. It refers also to the Supreme Being who is the soul of Svetaketu's soul and of whom Svetaketu's soul is the body, Sankara, on the other hand, maintains that samanadhikaranya or appositional use or coordination of words expresses identity between the two things. "That Thou Art" means, according to him, the identity of the individual self with the Supreme Spirit. 
-
-</details>
 
 <details><summary>नीलमेघः</summary>
 
@@ -170,6 +300,90 @@ Ramanuja argues thus: When we say 'Svetaketu', we refer not only to the bodily f
 सारांश यह है कि भेदश्रुतियों से चेतन अचेतन और ईश्वर में भेद सिद्ध होता है । घटकश्रुतियों से चेतनाचेतनपदार्थ और ईश्वर में शरीरात्मभावसम्बन्ध सिद्ध होता है । जिस प्रकार शरीर और आत्मा में भेद रहने पर भी शरीरात्मभाव के कारण शरीर को विशेष एवं आत्मा को विशेष्य मानकर शरीरविशिष्ट आत्मा एक कहा जाता है, उसी प्रकार चेतनाचेतन प्रपञ्च और परमात्मा में भेद रहने पर भी इनमें शरीरात्मभाव सम्बन्ध होने के कारण चेतनाचेतनों को विशेषण एवं परमात्मा को विशेष्य मानकर चेतनाचेतनविशिष्ट परमात्मा एक माने जाते हैं । यही विशिष्टाद्वैत है । यही अर्थ अभेदश्रुतियों से सिद्ध होता है । सभी श्रुतियों का समन्वय करने पर यही मथितार्थ निकलता है कि नित्यनिर्दोष कल्याणगुणनिधि अनन्त ज्ञानानन्दस्वरूप परब्रह्म परमात्मा पुरुषोत्तम श्रीमन्नारायण भगवान् चेतनाचेतनपदार्थों का धारण एवं नियमन करते हुये तथा इनसे आनन्द लेते हुये सदा इनकी अन्तरात्मा बनकर इनसे सदा युक्त रहते हैं । सभी श्रुतियाँ मिलकर इसी महिमा का वर्णन करती हैं ।  
 इस प्रकार श्रीरामानुज स्वामी जी ने सभी श्रुतिस्मृति इतिहास और पुराणों के द्वारा प्रमाणित होने वाले अपने मत का वर्णन कर एक प्रकार से प्रथममङ्गलाचरण श्लोक की व्याख्या की है ।
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^186_47] The śrutis are meant to set forth his manifestation,[^186_48] they expound the universal dominion of the Supreme Spirit as the inner Soul of the totality of spiritual and non-spiritual entities by expressions like His power,[^186_49] His portion,[^186_50] His manifestation,[^186_51] His form,[^186_52] His body,[^186_53] His shape,[^186_54] etc, and by samānādhikaranya[^186_55] constructions. [[P187]]
+[^186_47]: 47. purusottama-, term frequently used in the Gita denotes the Supreme as a spiri- tual being transcending the puruşa or order of individuals souls constituting his higher prakṛti (the oft-cited passage Gītā 7, 4, sq.).
+[^186_48]: 48. vaibhava- "the totality of God's vibhutis, his divine manifestation in the pheno- menal world of matter and spirit."
+[^186_49]: 49. Sakti parasya saktir vividhaiva śruyate SvetUp. 6, 8.
+[^186_50]: 50. amsa- mamaivamso jivaloke G. 15, 7; cf. MaitrUp. 5, 2.
+[^186_51]: 51. vibhuti G. 10, 7 etc. PraśnUp. 5, 4.
+[^186_52]: 52. rupa-:.ekam rūpam bahudha yaḥ karoti KathUp. 5, 12.
+[^186_53]: 53. sarira Antaryamibrahmana BAUp. 3, 7, 3-22.
+[^186_54]: 54. tanu tasyaiṣa ātmā vivṛṇute tanum svām KathUp. 2, 23.
+[^186_55]: 55. sämänädhikaranya- grammatical term: community of case relation of two or more words; logical: coordination of the two (or more) terms in a judgment: the lotus is blue etc. Term defined (infra § 26) bhinnapravṛttinimittānām sabdānām ekasminn arthe vyttik "the bearing on one sense of more words with different reasons for their application". The stock-example is the 'mahāyākya' tattvamasi discussed in detail infra § 20
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In their attempt to explain His greatness. the Srutis (Vedantic texts) refer to the world in phrases like tacchakti (His power), tadamsa (a fragment or portion of His), talvibhuti, (His magnificence), tadrupa (His form), taccharira (His body), tattanu (His body) and so also by co-ordinating Him with the world because He controls it by being the inmost soul of all things, sentient and non-sentient. 
+
+NOTE:-Samanadhikaranya. When two things are put in grammatical apposition with each other, there is said to be Samanadhikaranya between them. In the famous Upanishadic text That Thou art, That and Thou are in apposition or coordination with each other.  
+
+When we say "Janaka is the king", Janaka and the king are put in coordination with each other. Two words having different meanings are employed to describe the same object.  
+In the text, "That Thou art” addressed to Svetaketu, That and Thou are used in co-ordination or grammatical apposition with each other.  
+According to Ramanuja, That refers to the Supreme Being who creates, sustains and destroys all things; Thou refers to the Supreme Being, the Inner Ruler who controls the soul of Svetaketu from within.+++(5)+++  
+The meaning of the text is, therefore, as follows —  
+"The Supreme Being who is the Lord of the Universe is, O Svetaketu, the Inner Ruler who is the soul of your soul".  
+Ramanuja argues thus: When we say 'Svetaketu', we refer not only to the bodily form of Svetaketu but to the soul of Svetaketu as well. The signification of the term does not stop there. It refers also to the Supreme Being who is the soul of Svetaketu's soul and of whom Svetaketu's soul is the body, Sankara, on the other hand, maintains that samanadhikaranya or appositional use or coordination of words expresses identity between the two things. "That Thou Art" means, according to him, the identity of the individual self with the Supreme Spirit. 
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Vedas devoted to the exposition of his glory,  expound the fact that he controls all entities, sentient as well as non-sentient, as  their indwelling self. (They do it in two ways): — 
+(1) They describe them as his ‘power’, ‘part’, ‘splendour’, ‘form’, ‘body’  and ‘organism’ and through such other terms.  
+(2) They also affirm the oneness of these entities with him. 
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नराणां समूहः नारः \= न रुल यॊक्क समुदायमुनकु नारमनि पेरु. नारस्य - अट्टि नारमुनकु (नरसमुदायमुनकु) अयनं – प्राप्यमैनवाडु नारायणुडनि मरियॊक व्युत्पत्ति. ई क्रिंदि भागवतश्लोकमुकूड नारायणशब्दव्युत्पत्तिनि बहुप्रकारमु लुगा पेर्कॊनुचुन्नदि.
+
+'नारायणस्त्वंनहि? सर्वदेहिना- मात्मासि, अधीशोखिललोकसाक्षी । नारायणो ऒंगं नरभूजलायनात् तच्चापि सत्यं, नतपै वमाया॥
+(श्रीभाग. 10-24–14)
+
+स्वामी! सर्वदेहमुलकंतरात्मवै युन्नावु कनुकनु, अधी श्वरुडवुकनुकसु, अखिललोकमुलकु साक्षिवै युन्नावु कनुकनु नीवु नारायणुडवु कावा? अवुननि तात्पर्यमु). नरुलकु, भूमिकि, जलमुलकु अधिस्थान मैनवाडवुकनुक नारायणुडनुट सत्यमे. इदि यॆंतमात्रमु मिथ्यकादनियभि प्रायमु. इच्चट 'सर्वदेहिना.. मात्मासि' सर्वदेहमुलकात्मपै युन्नावनुटचे 'नारं' (नर समूहमु) अयनं - स्थानमु, यस्य \= ऎव्वनिको, सः - अतडु, नारायणः नारायणुडु अनियु, नारं – सरसंबंधियगु सर्वमु, अयसे \= तॆलिसिकॊनुचुन्नावुकनुक नारायणः अनि 'अखिल लोकसाक्षी ' अनु शब्दमुचेतनु, “नारस्य \= नरसमूहमुनकु, अयनं प्रवृत्ति यतः' ऎव्वरिनुंडि कलुगुचुन्नदो वानिकि नारायणः अनि पेरु अनुटचे ‘अधीशः' अनु शब्दमुचेतनु, 'नर-भू-जलायनात् नारायणः' अनुटचे जलमुलकु, भूमिकि, नरुलकु आश्रयमैनवाड
+\=
+
+C
+वेदार्थ संग्रहमु
+35
+
+नियु नारायण शब्दव्युत्पत्ति अनेक विधमुलुगा तॆलियुचुन्नदि. इट्टि नारायणुनके 'भगव च्छब्दव्यवहारमनि यॆरुगवलयुनु. कनुकने -
+
+'नारायणः परोऒचिन्त्यः परेषामपिचप्रभुः | ब्रह्मस्वरूपी भगवान् अनादिः सर्वसंभवः ॥
+
+'परुडु, अचिंत्युडु *(*मनस्सुचे चिंतिंपनलविकानिवाडु) परा त्परुडु, ब्रह्मस्वरूपुडु, अनादि (आदिलेनिवाडु) समस्त प्रपंच स्रष्ट कनुकने भगवच्छब्दबोध्युडु' अनि विष्णुपुराणमु नोडुपुचुन्नदि.
+
+अट्टि श्रीमन्नारायणुनके 'पुरुषोत्तमु’डनिकूड व्यवहारमु. "उत्त मः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः" अनु गीता वचनमु पुरुषोत्त मुडन परमात्मुडेननि तॆलियजेयुचुन्नदि.
+
+समस्त चिदचिदात्मक प्रपंचमुनकु लोनुंडि नियामकुडगु टचे 'अंतर्यामि' अनि परमात्मकु पेरु. अंतः \= लोपल, यम यति - नियमिंचुचुन्नाडु कनुक अंतर्यामियनि व्युत्पत्ति.
+
+इंतवरकु भगवत्स्वरूपमु, स्वभावमु निरूपिंपबडिनवि. परमात्मकु ई प्रपंचमुनकुगल संबंधमुनु तॆलियजेयुटके वेदान्त वाक्यमुलु— ई चिदचिदात्मक प्रपंचमुनु भगवच्चक्ति भगवदंशमु, भगवद्विभूति, भगवद्रूपमु, भगवच्छरीरमु, भगवत्त नुवु मुन्नगु शब्दमुलचे व्यवहरिंचुचुन्नवि. कनुक ई चिदचिदात्मक प्रपंचमु अस्वतंत्रमनियु भगवंतुनिचे नियमिंप बडुचुंडुननियु, कनुकने 'शेष मनियु, बोधिंचुचुन्नवि. तनकु शेषमैन चिदचिदात्मक प्रपंचमुतो कूडिनवाडु कावुन भगवानुनकु 'श्लेषि' अनि पेरु. ई रॆंडिंटिकिगल संबंधमु शेषशेषभावमु. इदि मुंदुमुंदु विशेषमुग विवरिंपबडगलदु. ई शेषशेषभाव संबं धमुनु पुरस्करिंचुकॊनिये वेदान वाक्यमुलु परब्रह्ममुनु, चिद
+36
+वेदार्थ संग्रहः
+
+चिदात्मक प्रपंचमुनु, ऒकेविभक्ति गल पदमुलचे विशेषण विशेष्यभाव मुतो अभेदमु स्फुरिंचुनट्लु प्रतिपादिंचुचुन्नवि.
+दीनिने (इट्लु
+निर्देशिंचुटने सामानाधिकरण्यमनियंदुरु. भिन्नभिन्न व्यवहार कारणमुलुगल रॆंडु शब्दमुलचे ऒकेयर्थमुनु बोधिंचुट सामानाधि करण्यमु. 'एकविभक्त्यन्त निर्देशः' *(*ऒके विभक्तितोगल पदमुल निर्दे शिंचुट) 'एकार्थनिष्ठत्वम्' (ऒकेयर्थमुनु बोधिंचुट) इत्यादुलु सामान्यमुगा चॆप्पुकॊनु लक्षणमुलु. भगवद्रामानुजुलु 'तत्त्व- मस्या'दि वाक्यसमन्वयसंदर्भमुन सामानाधिकरण्यस्वरूपमुनु निर्देशिंतुरु.
+
+सामान्यरूपमुग ई क्रिंदियुदाहरणमुचे सामानाधिकर ण्यमुनु तॆलिसिकॊनवच्चुनु.
+
+'नल्लनि कलुव' (नीलम्-उत्पलम्) अनुचोट रॆंडु शब्दमुलुनु ऒके विभ क्ति तो (प्रथमाविभक्तितो) कूडिनवै विशेषणविशेष्यभावमुकलिगि ऒकेयर्थमुनु अनगा 'कलुव'नु बोधिंचुचुन्नवि. इच्चट 'कलुव' अनु शब्दमु सामान्यरूपमुगा नापुष्पमुनु बोधिंपगा, 'नल्लनि' अनु पदमु, आ पुष्पमु नल्लनिरंगुकलदि अनि बोधिंचुचुन्नदि. इक्कड ई रॆंडिंटिकिनि विशेषणविशेष्यभावमुकलदु. एदेनि ऒक विशेष मुतोकूडिन वस्तुवुनु बोधिंचु शब्दमु विशेष्यवाचकमु. दानियंदु गल विशेषमुनु बोधिंचुशब्दमु विशेषणमु. ई रॆंडुनु ऎप्पुडुनु ऒके विभ,क्ति गल शब्दमुलुगा निर्देशिंपबडवलयुनु. अप्पुडिवि ऒ यर्थमुनु निमित्त भेदमुतो बोधिंपगलवु. 'कलुव' अनुनदि जातिनि व्यवहारकारणमु (प्र्रवृत्ति निमित्तमु) ग जेसिकॊनि पुष्पमुनु बोधिं पगा ‘नल्लनि' अनुनदि नल्लतनमु अनु गुणमुनु प्रवृत्ति विमि त्त मुगा जेसिकॊनि कलुवने बोधिंचुचुन्नदि. ई विधमुगा नीरॆंडु शब्द मुलु ऒके विभक्ति गल शब्दमुलचे, ऒकेयर्धमुन, वेरुवेरु व्यवहार कारणमुलबट्टि प्रयोगिंपबडिनवि. एदेनि ऒक शब्दमु ऒक अर्थमुनु
+ऒके
+वेदार्थ संग्रहमु
+37
+
+बोधिंपवलयुनन्न चो, ऒक व्यवहार कारणमुंडवलयुनु. दानिने शास्त्रकारुलु 'प्रवृत्ति निमित्त म'नि व्यवहरिंतुरु. रॆंडु शब्दमुलु भिन्नभिन्न प्रवृत्ति निमित्त मुलनुबट्टि ऒके यर्थमुनु बोधिंचिनचो दानिनि सामानाधिकरण्यमंदुरु. दीनिने भगवद्रामानुजुलु 'सामानाधिकरण्यंहि द्वयोः पदयोः प्रकारद्वयमुखेनै कार्थ- निष्ठत्वम्' अनि ई ग्रंथमुनने चॆप्पिनारु. प्रकारमनगा वेरुचेय रानि विशेषणमु. दीनिने अपृथक्सिद्धविशेषणमंदुरु. पूर्वमु पेर्कॊन्न 'नीलम्..उत्पलम्' (नल्लनि कलुव) अनुचोट नीलगुणमु-- उत्पलत्वजाति अनु नवि 'कलुव' यनु वस्तुवुनंदुगल प्रकारमुलु अनगा अपृथक्सिद्ध (वेरुचेयरानि) विशेषणमुलु. नीलशब्दमु गुण मुनु, उत्पलशब्दमु जातिनि, प्रवृत्ति निमित्तमुलुगा (व्यवहारकार णमुगा) जेसिकॊनि ऒकेयर्धमुनु अनगा 'कलुवनु' बोधिंचुचुन्नवि• कनुक ई रॆंडुशब्दमुलकु विशेषणविशेष्यभावमु, ‘सामानाधिकरण्यमु' कलवु. इट्ले 'तत्त्वमसि' इत्यादि वेदान्त वाक्यमुललोनि तत्.. त्वम्—इत्यादिपदमुलु कूडा प्रवृत्ति निमित्त भेदमुनु (व्यवहार कारणमुलभेदमुनु) बट्टि ऒके ब्रह्ममुनु बोधिंचुचुन्न विकनुक इच्चट सामानाधिकरण्यमु कलदनियभिप्रायमु. वेदान्त वाक्यमुलंदु गल—ई सामानाधिकरण्यमुनुबट्टि परमात्मकुनु, आयन शक्ति, लेक अंशमु, लेक रूपमु, लेक विभूति, अट्ले तनुवु, शरीरमु मुन्नगु शब्दमुलचे निर्देशिंपबडु जीवजडात्मक प्रपंचमुनकुनु तादात्म्यमु (अभेदमु) कलदनि चॆप्पुचुन्न वेदान्त वाक्यमुलु ऎट्टि तादात्म्य मुनु बोधिंचुचुन्न वि? स्वरूपतादात्म्यमुना ? अनगा पर ब्रह्ममु, ई चिदचिदात्मक प्रपंचमु ऒक्कटी तत्त्वमनिया? लेक इतर संबंधमुलनुबट्टि तादात्म्यमनिया? अनु विषयमुन शांक रादि विविध वेदान्त दर्शनमुलकु समन्वयभेदमुनुबट्टि, तात्पर्यभेद मुन्नदि. भगवद्रामानुजुलिप्पुडा विभिन्न समन्वयरीतुल पूर्व पक्षमुग प्रदर्शिंचुचुन्नारु.
+*38*
+
+मूज
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>

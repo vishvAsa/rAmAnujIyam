@@ -27,6 +27,30 @@ title = "०२ भेद-श्रुति-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^228_275] When he knows the soul from the mover, then he attains with It immortality;
+[^228_275]: 275. ChUp. 6, 3, 2
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"The Jiva or individual self realises that the Supreme Self directs him (in the wheel of samsara) and that he is the object of direction different from the Supreme Self that directs. By winning the grace of the Supreme Self thereby, he attains immortality.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+14. "प्रधानक्षेत्रज्ञ पतिर्गुणेशः " "जज्ञे ते द्वावजौ ईशानीशा"——इत्यादि श्रुतिशतैः; तदुपबृंहणै
+
+15. "जगत्सर्वं शरीरंते सैर्यंतेवसुधातलम्"
+238
+वेदार्थ संग्रहः
+
+16. "यत्किंचित्सृज्यते येन सत्त्वजालेनवैद्विजः तस्यसृज्यन्यसंभूतो तत्सर्वंवैहरेस्तनुः॥ "
+</details>
+
 <details><summary>मूलम्</summary>
 
 पृथगात्मानं प्रेरितारं मत्वा जजुटस् ततस् तेनामृतत्वम् एति । 
@@ -67,6 +91,24 @@ title = "०२ भेद-श्रुति-वाक्यानि"
 यही त्रिविध ब्रह्म है ।+++(5)+++ 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^228_276] when the enjoyer knows the enjoyed and the mover- all three of them are declared to be the triple Brahman;
+[^228_276]: 276. SvetUp. 1, 6.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(Svetasvatara Upanishad-1-1-2). "Having realised the one who experiences (pleasures and pains), that which is the object of experience and Him who directs all, I have described to thee the three-fold nature of things". (Svetasvatara Upanishad -1-25).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+17. "अहमात्मागुडाकेशः सर्वभूतशयस्थितः॥"
+</details>
+
 <details><summary>मूलम्</summary>
 
 भोक्ता भोग्यं प्रेरितारं च मत्वा सर्वं प्रोक्तं त्रिविधं ब्रह्मम् एतत् । 
@@ -101,6 +143,31 @@ title = "०२ भेद-श्रुति-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^228_277][[P229]] He that eternal, spiritual and unique grants the desires of the eternal spiritual and plural;
+[^228_277]: 277. SvetUp. 1, 12.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"The Eternal of Eternals, the Soul of all souls, He who fulfils the desires of many, being Himself single".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Chan. 6:3: 2)’, ‘Comprehending the Self and the directing Supreme, as different, he gains the grace of the Supreme and attains immortality (Sve. 1;12)’, ‘Having comprehended the experiencer of pleasures and pains, the objects of his experience and the directing Supreme, the whole of this threefold Brahman is described by me (Sve. 1;25)’, ‘The one eternal Spirit who fulfils the desires of the many eternal selves (Sve 2:5:13)’, ‘He is the Master of primordial nature and of the individual selves.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ति
+18. "सर्वस्यचाहं हृदिसन्निविष्टः मत्तः स्मृतिर् ज्ञानमपोहनंच"-इत्यादि वेदविद ग्रेसर - वाल्मीकि- पराशर—. द्वैपायन-वचोभिश्च, परस्यब्रह्मणः सर्व- स्य आत्मत्वावगमात्, चिदचिदात्मकस्य वस्तुनः तच्चरी- रत्वावगमाच्च, शरीरस्यच शरीरिणं प्रति प्रकारतयैन पदार्थत्वात्, शरीरशरीरिणोश्च धर्म भेदे....पि. तयोरसं- करात्, सर्वशरीरंब्रह्मेति. ब्रह्मणो वैभवं प्रति - पॊदयद्भिः—सामानाधिकरण्यादिखिः मुख्यवृत्तैः सर्व- चेतनाचेतन प्रकारं ब्रह्मैव अभिधीयते॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 नित्यो नित्यानां चेतनश् चेतनानाम् एको बहूनां यो विदधाति कामान् । 
@@ -122,6 +189,24 @@ title = "०२ भेद-श्रुति-वाक्यानि"
 तथा षाड्गुण्यपूर्ण है ।  
 इस वचन से प्रकृति जीव और ईश्वर में भेद सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^229_278] the Lord of the gunas, Lord of matter and soul;
+[^229_278]: 278. KathUp. 2, 2 (5), 13 = SvetUp. 6, 13.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(Kata Upanishad (2-5-13). "He is the Lord of matter and souls and the possessor of qualities". "He whose knowledge has no limits and he whose knowledge is limited, the Ruler and the Ruled". Svetasvetara Upanishad 6-33 & 1-17).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 1. 'ऎव्वडु पृथिविनि अधिष्टानमुग जेसिकॊनि दानिकि लोपलनुन्ननु, ऎव्वनिनि पृथिवि यॆरुगजालदो; ऎव्वनिकि पृथिवि शरीरमो, ऎव्वडु पृथिविनि लोनुंडि नियमिंचुचुन्नाडो, आतडे नीकु अंतर्यामियु अमृतस्वरूपुडुनु अगु आत्म' इदि काण्वशाखलोनि वाक्यमु ].
 </details>
 
 <details><summary>मूलम्</summary>
@@ -148,6 +233,34 @@ title = "०२ भेद-श्रुति-वाक्यानि"
 ईश्वर सर्वज्ञ है, जीव अज्ञ है । 
 
 इस प्रकार इन वचनों से जीव प्रकृति और ईश्वर में भेद प्रमाणित होता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^229_279] There are two unborn ones, knowing and not knowing, sovereign and not sovereign,[^229_280]—all these śrutis and hundreds more, as well as the declarations of Valmiki, Parasara and Dvaipayana, foremost of Vedic scholars, corroborating the evidence of the śrutis, such as the entire world is thy body, the earth is thy fortitude;
+[^229_279]: 279. SvetUp. 6, 16.
+[^229_280]: 280. SvetUp. 1, 9.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+From hundreds of such texts in the srutis and so also, by their elucidations and explanations such as (the following):- "The whole world is Thy body; the stability of the earth is dependent on Thee".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is the Lord of qualities (Sve. 6: 33)’, ‘There are two unborn ones, one of them is ignorant and the other knows, one is the Lord and the other is the ruled (Sve. 1:17)’; such Shruti texts abound in hundreds. There are supporting supplementary texts also with the same purport: ‘The whole universe is thy body;
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+2. 'ऎव्वडु जीवात्ममु अधिष्टानमुग जेसिकॊनि दानिकि लोपल सुन्ननु, ऎव्वनिनि जीवात्म तॆलिसिकॊनलेडो, ऎव्वनिकि जीवात्म शरीरमो, ऎव्वडु जीवात्मनु लोनुंडि नियमिंचुचुन्नाडो अतडे नीकु अंतर्या मियु अमृतस्वरूपुडुनु अगु आत्म [इदि माध्यंदिनशाखलोनि वाक्यमु-चू. 18 पु]
+
+3. 'ऎव्वडु पृथिविलो संचरिंचुचुन्न वाडो, ऎन्वनिकि पृथिवि शरीरमो, ऎव्वनि पृथिवि तॆलिसिकॊनुटलेदो' [इदि सुबालोपनिषद्
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>मूलम्</summary>

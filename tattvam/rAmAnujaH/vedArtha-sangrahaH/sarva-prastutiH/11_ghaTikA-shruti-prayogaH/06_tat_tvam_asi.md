@@ -25,6 +25,35 @@ title = "०६ तत् त्वम् असि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So in the sāmānādhikaranya of tat and tvam in tat tuam asi[^229_288] the word tat refers to the perfect Brahman who is the universal cause and the possessor of all perfections;
+[^229_288]: 288. ChUp. 6, 8, 7.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Thus it is; in the co-ordination or apposition "That Thou Art", "That' refers to Brahman the (material) cause of the world, the abode of all auspicious qualities, (the one) who is free from all imperfections.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To explain: In the passage affirming identity ‘That thou art’, the term ‘that’ signifies Brahman, as the cause of the world, as the abode of all perfections.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+241
+
+स्थैर्यमु' [रामायणमु. युद्ध. 20-26] [भूमियॊक्क स्थिरस्वभा वमु नीकु अधीनमै युन्नदनि भावमु. ]
+
+16. 'ई सृष्टिलो भगवंतुनि सत्त्वगुण स्वभावमुचे नेये वस्तुवु सृजिंपबडुचुन्नदो अदियॆल्लनु सृजिंपबडुटकु कारणमैनदि श्रीहरि देहमे !' (विष्णु. पु. 1-22-38]
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि तत् त्वम् इति सामानाधिकरण्ये तद् इत्यनेन जगत्कारणं सर्वकल्याणगुणगणाकरं निरवद्यं ब्रह्मोच्यते ।  
@@ -70,6 +99,31 @@ title = "०६ तत् त्वम् असि"
 विशिष्टाद्वैत सिद्धान्त में माना जाता है ।  
 
 यह अर्थ निदुष्ट है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+whereas the word tuam, which is used predicatively of spiritual entities, refers to Brahman as being qualified by the individual soul, or as embodied by that soul, exist- ing as the inner Ruler of the soul that constitutes His body.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The word "Thou" that enters into the co-ordination refers to the Inner Ruler within the Jiva who has the Jira as His body, who is the soul of His body which is the Jiva, and who has that body as His mode or inseparable attribute. In the interpretations of other systems, there is no such (direct) apposition and Brahman becomes involved also in faults or imperfections.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By the term ‘thou’ also, denotative of the individual self, Brahman itself is signified as the inner ruler of the jiva, as possessed of it as its body, as existing within the jiva as its self and as possessing the jiva as its mode. On all other theories, two glaring errors ensue, namely, that of giving up the governing principle of co-ordination and of ascribing evil to Brahman itself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+17. 'इंद्रियनिग्रहमु कलवाडाः अर्जुना! नेनु सर्वभूत मुलयॊक्क हृदयमुलंदु निवसिंचियुंडु आत्मने!' श्री.गी. 10-207
+
+18. 'नेनु समस्त प्राणिकोटियॊक्क हृदयमंदु कॊलु वुन्नानु. नावल्लने, स्मृति, ज्ञानमु, ज्ञाननिवृत्ति [ज्ञानमु तॊलगि पोवुट] अनुनवि कलुगुचुन्नवि.' [श्रीगीत. 15-15] इत्यादिग - वेद वेत्तललो श्रेष्ठुलगु वाल्मीकि, पराशरुडु, कृष्णद्वैपायनुडु मुन्नगु महर्षुलयॊक्क वाक्कुलचे परब्रह्ममु सर्वमुनकु आत्मयनि तॆलियुचुन्नदि. अट्ले ] चिद् [जीव] अबिद् [जड] रूप मगु प्रपंचमु आ परब्रह्ममुनकु शरीरमनि तॆलियुचुन्नदि. शरीरमनुनदि शरीरमुनु धरिंचिन वानिकंटॆ वेरु चेयरानि विशेषमु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -133,6 +187,29 @@ title = "०६ तत् त्वम् असि"
 विशिष्टाद्वैतसिद्धान्त में वर्णित अर्थ निदुष्ट है,  
 अतएव संग्राह्य है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+When taken[[P230]] in the sense that the other schools adopt the samanadhikaranya proper would be violated and Brahman made imperfect.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is what it comes to mean:- (In the Srutis and the Smritis) Brahman is declared to be of a particular nature.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+When we say, ‘Brahman exists thus’, the term ‘thus’ signifies the mode in which the subject, Brahman, exists.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+गा नुंडुनु कनुकने तानु पदार्थमगुचुन्नदि. शरीरमु-दानिनि धरिंचिनवाडु अनगा 'शरीरि' अनु नी रॆंडिंटिकिनि लक्षणमुलु ("गुणा दुलु] भिन्नमुलुगानुन्ननु परस्पर सांकर्यमु लेदु कनुक, समस्त प्रपंचमु शरीरमुगा कलदे - परब्रह्ममनि, ब्रह्ममु यॊक्क वैभवमुने-मुख्यमुग प्रवर्तिंचिन लक्षण अक्करलेकये कुदिरिन 'सामानाधिकरण्यमु' मुन्नगुनवि प्रतिपादिंचुचुन्नवि. कावुन वीटिचे समस्त चेतनाचेतनात्मकमगु प्रपंचमु विडदीयरानि
 </details>
 
 <details><summary>मूलम्</summary>

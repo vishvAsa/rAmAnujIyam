@@ -67,6 +67,33 @@ title = "०८ द्रव्यस्य विशेषणत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 67. However, it is a matter of common knowledge that only class and property are modifications of a substance in the form of its generic and specific structure, so that they alone can have the attributive function denot- ed by the word such, and not the substance itself.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+At this an objection might be raised that only the genus and the qualities (of a thing) and not a substance (dravya) are usually seen as attributes. These attributes are always connected with that thing as its configuration or mode and answer to the words "of this kind”.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): ‘But only the generic character (universal) and attributes are seen to be modes of things and to constitute the meaning of the term ‘thus’. No substance ever becomes such a mode and the meaning of the term ‘thus’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुखेनै कार्थ निष्ठत्वम् | तस्यच एतस्मिन् पठेमुख्यता। तथाहि - 'ठत्-त्वम्' इति सामानाधिकरण्ये 'तत्' इत्यनेन जगत्कारणं सर्वकल्याणगुणाकरं निरवद्यं ब्रह्म उच्यते! 'त्वम् ' इतिच चेतन समानाधिकरण- वृत्तैन जीवान्त र्यामिरूपि, तच्छरीरं, तदात्मतया अवस्थितं. तत्प्रकारं ब्रह्म उच्यते। इतरेषु पक्षेषु सामानाधिकरण्यहानिः ब्रह्मणः सदोषताचस्यात् |
+
+अनुवादमु:- 'सामानाधिकरण्यमु' अनगा रॆंडु पदमुलु भिन्नमुलगु रॆंडु प्रकारमुलनु (विशेष धर्ममुलनु) पुरस्करिंचु कॊनि ऒके यर्थमुनु बोधिंचुट. ई सामानाधिकरण्यमु ई पक्षमुन (जीव-ब्रह्ममुलकु आत्म-शरीरभाव मूलमगु तादात्म्यमु नंगीक रिंचिन पक्षमुन) मुख्यमु. (सहजमु). ऎट्लनगा - 'तत्-त्वम्'
+वेदार्थ संग्रहमु
+243
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु च संस्थानरूपेण प्रकारतयैवंशब्दार्थत्वम् जातिगुणयोर् एव दृष्टं न द्रव्यस्य ।  
@@ -99,6 +126,29 @@ title = "०८ द्रव्यस्य विशेषणत्वम्"
 ईश्वरद्रव्य के प्रति विशेषण बनकर भासने में  
 किसी को भी आपत्ति नहीं करनी चाहिये ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So it is improper to contend that a padartha capable of independent function is merely, as an attributive 'such," a modification of the Lord.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+A substance (dravya) which [[106]] can stand by itself (independent of others) cannot rightly be considered as an attribute or mode of Iswara answering to the words (of this kind) so that there may be grammatical co-ordination between them.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore, substances, capable of independent existence, cannot be the meaning of the term ‘thus’ in relation to Ishvara; nor can they be his modes’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+(अदि-नीवु) अनु पदमुलकुगल सामानाधिकरण्यमुन (ऒके विभक्ति गल शब्दमुलचे निर्देशिंचिन चोटुन 'तत्' पदमुचे निखिल जगत्तुकु कारण मैनवाडुनु, समस्त कल्याणगुणमुलु कलवाडुनु, ऎट्टि दोषमुलु लेनिवाडुनु अगु परमात्म चॆप्पबडुचुन्नाडु. 'त्वम्' अनु जीवुनि बोधिंचुनदिगानुन्न शब्दमुचे, जीवुनि यंदंतर्यामियै, जीवुडु शरीरमुगा कलिगि, जीवुनिकि आत्मगा नुन्नवाडुनु, जीवुनि वेरुचेयरानि विशेषणमुग (अवयवमुग) कल्गिनवाडुनु अयिन परमात्म बोधिंप बडुचुन्नाडु. इक इतर पक्षमुललो (शांकर-भास्कर-यादवा दि पक्षमुललो) ‘सामानाधिकरण्यमु' अनुनदि कुदरकपोवुट, परब्रह्म मुनकु दोषमुलंटुट कलुगुनु. (शांकरमतमुन सामानाधिकर ण्यमु कुदरदनु विषयमुनकु पुटलु 104, 105, 132 चूडनगुनु.)
 </details>
 
 <details><summary>मूलम्</summary>

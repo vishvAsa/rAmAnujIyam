@@ -20,6 +20,32 @@ title = "०४ ब्रह्म स्थिरं सुखम्"
 ब्रह्म में रहने वाली अनुकूलता निःसीम एवं स्थिर है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 142. In other words: cognitions with a content fall either under pleasure or suffering, or the state of neither pleasure nor suffering, and they become one or the other of these three according to their content or object. If knowledge particularized by a particular object excites pleasure, it is held dear accordingly. The cognition that has that pleasurable object is pleasure itself, and we do not notice any different thing: particularly because this cogni- tion leads to the practical behaviour of being happy. The capacity of par- ticularizing such a pleasurable cognition is but relative and impermanent in any object different from Brahman, but in Brahman Itself it is absolute and permanent: it is said that "Brahman is bliss. "[^296_790] Since knowledge is pleasurable if its object is pleasurable, Brahman is pleasurable as such.
+[^296_790]: 790. TaittUp. 3, 6 anando brahma, [[P297]] This is declared in: "He is pleasure: He that obtains this pleasure becomes happy,[[781|791]] i.e, Brahman being pleasure one is happy when one has attained Brahman.
+[^297_791]: 791. TalttUp. 2, 7, raso vai saḥ/raso hy evayam labdhvänandi bhavati. The Supreme Person, being in His own right and of His own accord boundless and absolute bliss, becomes bliss to another too, because there is no differentiation in that He is beatitudinous. [^297_792] So the meaning of our text is: He that has Brahman as the object of his knowledge becomes happy.
+[^297_792]: 792. God is beatitudinous in self-contemplation: being his own object; if as such he is another's object there is no difference in his being a beatitudinous object. When it is realized that the soul stands in a relation of subservience to the Supreme Brahman because this Supreme Brahman- treasury of hosts of innumerable absolute and immeasurable beautiful qualities, irreproach- able, possessing an infinite supernal manifestation-ocean of immeasurable and absolute goodness, beauty and love-is the Principal to which the soul is accessory or subservient, then the Supreme Brahman who is thus an object of absolute love leads the soul to Himself.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+215 self (Jiva) having attained Him becomes blissful. " This means that since Brahman is sukham (delight), the soul that has attained Brahman becomes delighted or blissful. Brahman is in Himself blissful and He becomes the cause of bliss in others as well. Since Brahman is a special form of delight or sukha, the person who knows Brahman becomes delighted or blissful.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This has been so stated in the sacred text, ‘He is rasa; attaining this rasa, the cognisor becomes blissful (Tai. 2:7)’. It means that, as Brahman is joy, the person who . attains Brahman becomes joyous. The supreme Purusha is unsurpassed and infinite joy by himself and in himself. He becomes the joy of another also, as his nature as joy is absolute and universal. When Brahman becomes the object of one’s contemplation, he (the meditator) becomes blissful.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ तदेवं परस्य ब्रह्मणः अनवधिकातिशया संख्येय
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवंविधसुखस्वरूप-ज्ञानस्य विशेषकत्वं ब्रह्मव्यतिरिक्तस्य वस्तुनः सातिशयमस्थिरं (सातिशयत्वमस्थिरत्वं) च ब्रह्मणस्त्वनवधिकातिशयं स्थिरं चेति ।
@@ -38,6 +64,33 @@ title = "०४ ब्रह्म स्थिरं सुखम्"
 
 अतएव श्रुति ने कहा कि “आनन्दो ब्रह्म"  
 अर्थात् ब्रह्म आनन्द स्वरूप है । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 143. -However, this would mean in other words that the soul's absolute subservience itself is immeasurable and absolute happiness: but this is contradicted by all experience, for we see that literally all spiritual beings have one great wish: to be completely independent; compared with that, dependence means suffering. And there is the smrti: "All dependence means suffering,[^297_793] and in the same line: "Service is called a dog's way, so try to avoid it.
+[^297_793]: 793. Manusmrti 6, 160 a sarvam paravasam duḥkham (sarvam atmavasam sukham). ""[^297_794] -This attitude reveals the misconceived identification[^297_795] of body and soul by those who have not learnt that the soul is essentially different from the body.
+[^297_794]: 794. Manusmrti 6, 4.
+[^297_795]: 795. abhimana-. For the body, which, as a matter of fact, is a mass in which quali- ties, such as the generic structure of man, etc, subsist, is held to be inde- pendent and they who are bond to samsara think that the body is the 'T'.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It may be asked here by way of objection, "What has been said would mean that absolute dependence (upon the Lord) leads to boundless and unsurpassed pleasure or bliss. But this is entirely opposed to all worldly experience. For to all beings endowed with intelligence, independence is most desirable and dependence (upon others) is always painful. The smriti, too, says; - "The state of dependence on others is everywhere painful; independence of others or self-sovereignty is always happiness. Service has been described as as dog's life and hence it should be given up".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): ‘It is maintained that absolute subordination is the highest joy for the soul. This is opposed to the understanding of the whole world. All sentient beings have independence as the highest object of desire. Dependence is extremely painful. Smrti also says, ‘All dependence on others is painful. All self-dependence is happiness (Ma. 4: 160)’ and again, ‘Service is a dog’s life. Therefore one should give it up (Ma. 4: 6)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+कल्याणगुणाकरस्य निरवद्यस्य अनन महाविभूते अन वधिकातिशय सौशील्य वात्सल्य सौंदर्य जलधेः सर्वशेषि. त्वात् ! आत्मनः शेषत्वात् प्रतिसंबंन्धितया अनुसं- धीयमानम्
+अनपधिकातिशयप्रीति विषयंसत् परं ब्रह्मैव एनमात्मानं प्र्रापयति इतिः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -59,6 +112,34 @@ title = "०४ ब्रह्म स्थिरं सुखम्"
 [[३१६]]  
 ज्ञान की सुखरूपता विषयाधीन है।  
 इसलिये अनुकूल प्रतीत होने वाला ब्रह्म सुख एवं आनन्द कहा गया है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^297_796] Whatever misconception one has of one's own soul, one holds the end of life to agree with that.
+[^297_796]: 796. i.e. the self, soul or ätman is confused with empirical ego. What is pleasure is differently determined according to the body for which the soul is mistaken-lion, tiger, boar, man, yakṣa, rakṣas, piśāca, god, dānava, male, female, etc and these different pleasures are mutually incompatible. So everything is judged by whatever aim of life corresponds to the mistaken identity of the soul. The proper form of the soul has, however, knowledge for its one and only form, and is essen- tially different from the body, god, etc, and the soul's essence is that it is[[P298]] subservient to Another. When this conception of the soul as it really is has been formed the end of life is held to be that which is in accordance with that. The smrti: "The soul is pure knowledge"[^298_797] declares that the soul's only form is knowledge.
+[^298_797]: 797. VP. 6, 7, 22. From numerous śrutis of the kind of "the Master of all[^298_798] we know that the soul's sole form is to be subservient to the Supreme Spirit.
+[^298_798]: 798. MahānārUp. 9, 3. Therefore the wishful misconception of independence must be regarded as an erroneous cognition due to karman, just as the wishful misconception that the soul is identical with the body of a lion, tiger, etc Consequently it is also due to karman that objects other than the Supreme Person are pleasurable.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+And this is characterised by entire dependence on the Supreme Self. The Smriti says, "The soul is of the nature of jnana and is pure”. This shows that the soul is wholly of the form of Jnana. There are hosts of Srutis like "He (Brahman) is the Lord of the Universe", which show that the soul exists only for the fulfilment of the Lord's purposes (sesha). Therefore, we should understand that this desire for independence is, like the identification of the soul with bodies like those of the lion and the tiger, due to past karma and false knowledge.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In reality the nature of the self is that it is different from the body, that it is of the nature of consciousness and that in its essence it is subsidiary to the Supreme. When the individual forms a true conception of himself, he pursues ends that accord with that conception. That the nature of the self is consciousness is stated by the Smriti text, ‘The self is full of knowledge and is pure (Vi. Pu. 6:8:22)’. The Shruti texts like ‘He is the Lord of the universe (M.B.)’, propound that the individual self’s nature is to be subservient to the supreme Self. Therefore it is to be understood that, as the conception of oneself as lion or tiger is due to the misapprehension of the self arising from karma, even so is the conception oneself as self-dependent.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ई विधमुग अपॊरमगु अतिशयमुतो *(*गॊप्प तनमुतो कूडिन लॆक्किंपनलविकानि कल्याणगुणमुलकु स्थानमैन वाडुनु, ऎट्टि दॊसगुलु लेनिवाडुनु, अनंतमगु महाविभूति कल वाडुनु, अंतुलेनि गॊप्पतनमुकल सौशील्यमु (गॊप्पवारिकि चिन्न
+वेदार्ध संग्रृहमु
+445
 </details>
 
 <details><summary>मूलम्</summary>
@@ -85,6 +166,31 @@ title = "०४ ब्रह्म स्थिरं सुखम्"
 "रसो वै सः, रसं ह्येवायं लब्ध्वाऽऽनन्दी भवति"  
 अर्थात् ब्रह्म ही रस स्वरूप है एवं सुखस्वरूप है ।  
 अतएव ब्रह्म को प्राप्त करके साधक सुखी हो जाता है । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Therefore they are slight and impermanent, while the Supreme Person is happiness in Himself, so that this happiness is per- manent, immeasurable and absolute. -on the authority of the śruti: "Brah- man is joy, Brahman is space; [^298_799] Brahman is bliss,[^298_800] Brahman is real, know- ledge, infinite.
+[^298_799]: 799. ChUp. 4, 10, 5 (prano brahma) kam brahma kham brahma (iti).
+[^298_800]: 800. TaittUp. 3, 6.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, the notion that things other than the Supreme Being are objects of pleasure is due only to past karma. That is why they are only pleasant to a very limited extent and for a very short time. Only the Supreme Being is, by His very nature, bliss. Therefore, the bliss attained from Him is permanent and boundless. The Sruti says “Brahman is sukham(kam)”. Everything else except Brahman is, by its nature, not pleasant.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore, the value of everything, other than the supreme Person, is due only to karma. Hence they are trivial and transitory. Only the supreme Person is intrinsically of’ the nature of joy. Hence only the joy in him is infinite and abiding. The Shruti says, ‘Brahman is bliss, Brahman is akasha’ (Chan. 4:10:5)’, ‘Brahman is bliss (Tai. 3:6)’ and ‘Brahman is real, knowledge and infinite (Tai. 2:1)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वारिपट्ल गल सन्निहित प्रवृत्ति) नात्सल्यमु (पॆद्दलकु पिन्नलपट्ल गल पी99) सौंदर्यमु मुन्नगु गुणमुलकु समुद्रमुवलॆ स्थान मैनवाडुनु, अयिन आ परमात्मये समस्तमुनकु 'स्वामि' (शेषि) कनुक, जीवुडु शेषुडु (दासुडु) कनुकनु, आ परमात्मकु चॆंदिन वाडननु संबंधज्ञान पुरस्सरमुग ध्यानिंपबडिनदै, अपरिमित मगु प्रेमकु (परितुष्टिकि) आस्पदमैन परब्रह्ममे अतनि नुद्देशिंचि (जीवुनुद्देशिंचि) तनकु ताने पॊंदिंचुकॊनुनु अनि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -122,6 +228,33 @@ title = "०४ ब्रह्म स्थिरं सुखम्"
 उनके लिये अत्यन्त अनुकूल प्रतीत होता है  
 तथा उनको अत्यन्त सुखी बना देता है।  
 यह परब्रह्म की विशेषता है।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"[^298_801] No other entity other than Brahman is essentially happi- ness, and if it happens to be pleasurable, it is impermanent because it is due to karman: this has been declared by the venerable Parāśara: "sinful kar- man and auspicious karman are called hell or heaven,[^298_802] one and the same thing may lead to suffering, pleasure and jealousy and wrath: so for what reason has that thing that character?
+[^298_801]: 801. TaittUp. 2, 1.
+[^298_802]: 802. VP. 4, 6, 44 cd. [^298_803] i.e, what makes an entity that is completely or enduringly pleasure, pain, etc, just that entity?
+[^298_803]: 803. VP. 4, 6, 45. This exclusive character is due to good and evil karman. After showing the want of consis- tency when we consider a number of persons, in that the pleasure of one is the suffering of another, he says that that same inconsistency holds also in one and the same person: "That which led to joy now leads again to pain, and what led to wrath now leads to peace,[^298_804] i.e, that any thing is markedly pleasure or pain is due to the effects of karman, not to the proper form of that thing itself;
+[^298_804]: 804. VP, 4, 6, 46-47. hence it disappears when an end is put to karman.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Thus having shown that among many persons, the same object causes pleasure to one man and pain to another, he (Parasara) next proceeds to say that, even in the same person, there is no certainty of an object continuing to give pleasure or pain. cause "The same object having previously caused pleasure, now, causes pain; later it may anger and later still, peace of mind. Therefore, there is no object that is exclusively pleasant or exclusively painful. " That is, an object is pleasant or painful in accordance with past karma and not by its own nature; as soon as that karma is worked out, the pleasure or the pain ceases.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+After thus determining the variability and relativity of the nature of empirical sources ofpleasure and pain in relation to different individuals, he goes on to show that empirical objects do not behave consistently even in relation to a single person: ‘The same object, which please at one time, comes to cause pain at another time; the same causes anger at one time and at a later moment brings about tranquillity (Vi. Pu. 2:6:46). There is nothing that is pleasant in its inherent nature and nothing that is painful in itself (Vi. Pu. 2:6:47)’. It thus gets explained that all objects are pleasurable or painful through the force of karma and not through their intrinsic nature and therefore on the liquidation of the determining karma, the particular effects by way of pleasure and pain disappear.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इक्कड भगवंतुनकु नेनु शेषुडनु (दासुडनु) अनु अनुसंधानमे जीवुनकु प्रीतिकरमनि चॆप्पबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>

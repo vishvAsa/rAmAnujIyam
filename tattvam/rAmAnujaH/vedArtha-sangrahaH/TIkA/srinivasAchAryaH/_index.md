@@ -1,0 +1,9 @@
++++
+title = "+श्रीनिवासाचार्यः"
+unicode_script = "devanagari"
++++
+
+<details><summary>श्रीनिवासाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+Source: `telugu-srinivasacharya.pdf` (thooppulsribhashyam.org, Srinivasacharya swami, Hyderabad; staged copy `/tmp/opencode/vedartha-pdfs/telugu-srinivasacharya.pdf`), font-decoded legacy text layer — no OCR, no LLM proofreading. Extraction: `srinivas-extracted.md` (`indic_transliteration_font 20261212`); transliteration here: `indic_transliteration` sanscript TELUGU→DEVANAGARI. Mechanical cleanup only (folio/header/separator stripping, see `../_index.md`). One `श्रीनिवासाचार्यः - विवरणम् (यान्त्रिक-पाठः)` block per file; source-line ranges are recorded in each file's opening HTML comment. File-to-range map (source `srinivas-extracted.md` lines): `00_bhUmikA_upodghAtam.md` L9–559 (भूमिका + उपोद्धातम् intro); `01_mangalam.md` L560–611; `02_guru-vandanam.md` L612–718; `03_vedAnta-vAkyAni.md` L719–893; `04_jIvAtma-svarUpam.md` L894–943; `05_antaryAmI.md` L944–999; `06_pUrvapaxAH.md` L1000–1276; `07_shAnkarAdvaita-nirAsaH.md` L1277–5694; `08_bhAskaraupAdhika-dvaita-nirAsaH.md` L5695–5969; `09_yAdava-prakAsha-svAbhAvika-dvaitAdvaitam.md` L5970–6098; `10_sArvatrika-bhedAbheda-vAdaH.md` L6099–6215; `11_ghaTikA-shruti-prayogaH.md` L6216–6953; `12_Atma-sharIra-bhAvaH.md` L6954–7166; `13_jIva-saMsaraNa-moxau.md` L8222–8432 (textually follows group 14, mirroring the host text order); `14_shruty-abhiprAyaH.md` L7167–8221; `15_moxopAya-vistAraH.md` L8433–8845; `16_ku-dRShTiH.md` L8846–9098; `17_viShNu-pAramyam.md` L9099–10809; `18_karma-mAtra-mImAMsaka-pratyuktiH.md` L10810–12207; `19_nitya-rUpa-patnI-sUri-lokAdi.md` L12208–13268; `20_shabdaH.md` L13269–13363; `21_sangrahaH.md` L13364–13941 (source ends mid-discussion at print folio 473).
+</details>

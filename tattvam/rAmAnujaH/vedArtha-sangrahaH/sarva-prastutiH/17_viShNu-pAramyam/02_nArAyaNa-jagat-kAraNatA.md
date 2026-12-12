@@ -50,6 +50,32 @@ title = "०२ नारायण-जगत्-कारणता"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 96. But this is too little.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(4) "When there was darkness (tamas) every - where, there was no such (division) as day and as night;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Our reply is that the conflict can be eliminated by the determination of the total import of the texts, as already demonstrated.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इदि चाल चिन्न विषयमु. (इदि पूर्वपक्ष निराकरणमु) ‘वेदज्ञान संपन्नुललो परमश्रेष्ठुलैनवारि नचनमुल चेतनु, युक्तुलचेतनु परिपुष्टमुलगु सांगमुलैन वेदमुलु, निखिलजगत्तु लयॊक्क पुट्टुक, उनिकि, लयमु मुन्नगुवाटिकि कारण मगु श्रीहरिने प्रतिपादिंचिनवि.’
+
+'जन्म स्थिति लयमुलु ई जगत्तुकु देनिवलन कल्गुचुन्नवो' (ब्रह्म, सू. 1-1-2) 'देनिवलन ई समस्त भूतमुलु पुट्टु चुन्नवो, ई पुट्टिनवि देनिवलन ब्रतुकुचुन्नवो, मरणिंचि (प्रयन्ति) देनियंदु लयमुनु पॊंदुचुन्नवो (अभिसंविशन्ति) अदिये ब्रह्ममनियॆरिगि विचारिंपुमु.' (तै. भृगु. 2) अनि जगत्तु लयॊक्क पुट्टुक मुन्नगु वाटिकि कारणमु ब्रह्ममेननि तॆलियुचुन्नदि. ईविषयमु जगत्तु लयॊक्क सृष्टि- प्रलयमुल
+. तॆलियजेयु प्रकरणमुलयंदे तॆलिसिकॊनवलयुनु. 'ओ सोम्युडा ! ई कनुपिंचु प्रपंचमु सृष्टिकि पूर्वमु सदूपमे (सदात्मकमै) युंडॆनु. सद्रूपमगु ब्रह्म मॊक्कटिये कलदु. रॆंडवदिलेदु.’ (छां. 6-2-1) अनि जगत्तुनकु उपादानकारणमैयुंडुट जगत्तु नकु
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्यल्पमेतत्
@@ -84,6 +110,34 @@ title = "०२ नारायण-जगत्-कारणता"
 इससे जगज्-जन्मादि-कारणत्व  
 ब्रह्म का लक्षण सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+-The Vedas with their angas,[^254_488] corrobo- rated by the glosses of the foremost of Vedic scholars and by ratiocination;
+[^254_488]: 488. The auxiliary sciences siksa, chandas, vyakarana, nirukta, jyotisa and kalpa,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+there was no sat (existence) and no asat (non-existence). Only 'Siva existed'.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): But there appears to be a discrepancy in the purport of the following texts: ‘Establishing the prana along with the senses on the highest Self, at the end of the Nada, in the mind, let one meditate on Isana.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+21
+वेदार्थ संग्रहमु
+
+जगत्तु नकु
+311
 </details>
 
 <details><summary>मूलम्</summary>
@@ -126,6 +180,25 @@ title = "०२ नारायण-जगत्-कारणता"
 इस श्रुतिवचन से भी  
 जगज्जन्मादिकारणत्व ब्रह्म का लक्षण सिद्ध होता है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+proclaim that Brahman is the cause of the world's birth, etc: "From Him is its birth, etc;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Let the seeker reflect that all these, these gods, Brahma, Vishnu, Rudra and Indra, are all subject to birth and so they are not the cause. But the cause is to be meditated upon.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अंतर्यामियैयुंडुट
+निमित्त कारणमैयुंडुट, मुन्नगुवाटिद्वारमुन - 'सत्' अनु शब्दमुचे 'परमकारणमे’ (सर्वमूलकारणमे) चॆप्पबडिनदि. ई अर्थमे *(*अनगा परमकारण मे) ‘इदि (जगत्तु) सृष्टिकिमुंदु ब्रह्मात्मकमे अयि उंडॆनु' अनि (बृह. 3_4_10) वेरॊक वेदशाखलो ब्रह्मशब्दमुचे प्रतिपादिंप बडिनदि. दीनिचे 'सत्' अनु शब्दमुचे बोधिंपबडिनदि. ब्रह्ममनि तॆलि सॆनु. ई अर्थमे (विषयमे) ‘इदि सृष्टिकिमुंदु आत्मये अयि उंडॆनु. आत्मकँटॆ वेरुगनेमियु लेदु.' (ऐ. 1) अनि चॆप्पबडिनदि. इट्लु- 'सत्' - 'ब्रह्म'मनु रॆंडु शब्दमुलचेतनु 'आत्मये' बोधिंप बडिनदनि तॆलियुचुन्नदि. इट्ले वेरॊक वेदशाखलो (महानारायणो पनिषत् 1–1) ‘ऒक्क नारायणुडे उंडॆनु. ब्रह्म लेडु. ईशानुडु (शिवुडु) लेदु. ई अंतराळमु, भूमि अनुनवि लेवु.' मुन्नगु वाक्यमुचे सत्-ब्रह्म- आत्म-मुन्नगु 'परमकारणमुनु' (मूल कारणमुनु) बोधिंचु शब्दमुलचे 'नारायणुडे' बोधिंपबडुचुन्नाडनि निश्चयिंपबडुचुन्नदि.
+विवरणमु:- इंतवरकु चूपबडिन विभिन्न श्रुतिवचनमुललो सत्-ब्रह्म-आत्म मुन्नगु जगत्कारणमुनु बोधिंचुटकु प्रयोगिंप बडिन शब्दमुलु श्रीमन्नारायणुने परतत्त्वमुग निष्कर्षिंचुचुन्नव नि अभिप्रायमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -208,6 +281,36 @@ title = "०२ नारायण-जगत्-कारणता"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^254_489] "That, from which these creatures issue, by which they live when born, to which they return when departing, that you are to inquire into: that is Brahman,[^254_490] which tells us that Brahman is the cause of the world's birth, etc We are told the same by the very contexts that treat of the world's creation and resorption.
+[^254_489]: 489. BrS. 1, 1, 2 janmädy asya yatah.
+[^254_490]: 490. TaittUp. 3, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+That is the reality existing within the sphere of the sun which is worthy of adoration. It is from it that during creation, the jnana of beings attains expansion. Svetasvatara Upanishad. It has been already pointed out that Narayana is the Supreme Brahman. How, then, could it be said that this does not conflict with the passages cited above, where Siva is stated to be the Supreme Being? (it may be asked). This is a small matter. The Vedas with their angas (supplementary treatises like Siksha and Vyakarana), as elucidated and elaborated by the principles of interpretation enunciated in the in the words words of Vedic scholars [[143]] (Mimamsakas) declare that Hari is the cause of the world's origin and the like. The *(Sutrakara) says:- "From whom (are) the origin and the like of this (world) - (that is Brahman)” - 1, 1, 2, “That from which all these beings are born, that by which those that are born continue to live, that into which all these are merged - that is Brahman" Taittriya Bhriguvalli: 1 Note:-* Badarayana, the author of the Brahma Sutras. From these it is evident that Brahman is the cause etc., of the world. This has to be understood only from the sections dealing with the creation of the world.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Sambhu, the overlord of all, to whom belongs universal sovereignty, must be meditated upon in the centre of the akasha (Atharva.); ’ ‘He, other than whom there is none that is great, subtle or big, stands firm like a tree in the heaven and he stands alone.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ "यमन्तः समुदे कवयोपयन्ति' इत्यादि, "नैन-- 'मूर्थ्वं नतिर्यंचं, नमध्ये परिजग्रथत् , नतस्येशॆ- कश्चन तस्यनाम महद्यशः। नसंदृशे तिष्ठतिरूपमस्य, नचक्षुषा पश्यति कश्चनैनम्| हृदामनीषा मनसाभि क्लुप्तो, यएनं विदुरमृतास्तेभवनि " इति सर्वस्मात् परत्वम् अस्य प्रतिपाद्य, "नतस्येशेकर्चन" इति, तस्मात् परं किमपिन विद्यते इतिच प्रतिषिध्य, "अदभ्यः
+
+312
+वेदार्थ संग्रहः
+
+संभूतो हिरण्यगर्भइत्यष्टा" इति, तेन एकवाक्यतां गमयति; तच्च महापुरुषप्रकरणम्-"ह्रीश्च तेलक्ष्मी- श्च सत्न्या" इति नारायण एवेतिद्योतयति।
+</details>
+
 <details><summary>मूलम्</summary>
 
 तच् च जगत्सृष्टिप्रलयप्रकरणेष्व् अवगन्तव्यम् । 
@@ -268,6 +371,31 @@ title = "०२ नारायण-जगत्-कारणता"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+From: "In the beginning, my dear son, sat was alone and without second,"[^254_491] we learn that Brahman, denoted by the word sat is the supreme cause because He is the material and operative cause[^254_492] of the world and its immanent Ruler.
+[^254_491]: 491. ChUp. 6, 2, 1.
+[^254_492]: 492. cf, supra §§ 32-33,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"This * (world) existed, my dear, as Sat at the beginning, single and without a second. " From this text, it is learnt that the material cause and the instrumental cause of the world and that which is the Inner Ruler-that these form the (one) final cause and that this final cause is what is denoted by the word Sat.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By that Purusha is all this filled.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अयमर्थः--नारायणानुवाके प्र्रापंचितः—"सहस्र शीर्षं देवम्" इत्यारभ्य, "सब्रह्मसशिव सेंद्रः सो क्षरः परमः स्वराट्" इति सर्वशाखासु परतत्त्वपति - पादनपरान् अक्षर -शिव-शंभु-परब्रह्म - पर ज्योतिः- परतत्त्व-परायण.परमात्मादि. सर्वशब्दान् तत्तद्गुण योगेन नारायणेएव प्रयुज्य, तद्व्यतिरिक्तस्य सम स्तस्य तदायत्त तां तद्व्याप्यतां तदाधारतां तन्नि- याम्यतां कच्छेषतां चप्रतिपाद्य. ब्रह्म शिवयोरपि इंद्रादि समानाकारतया तद्विभूतित्वंच स्त्रतिपादि - तम्| इदंच वाक्यं केवलपरतत्त्वप्रतिपादनपरम् | अन्यत् किंचिदपि अतनविधीयते। अस्मिन् वार्ये प्रतिपा- दितस्य सर्वस्मात् परत्वेन अवस्थितस्य ब्रह्मणः वाक्यान रेषु—"ब्रह्मविदाप्नोतिपरम्" इत्यादिषु उपा
+</details>
+
 <details><summary>मूलम्</summary>
 
 सद् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम् 
@@ -315,6 +443,30 @@ title = "०२ नारायण-जगत्-कारणता"
 अर्थात् यह जगत् प्रलयकाल में एक ब्रह्म के रूप में था ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This very sense is in another śākhā conveyed with the word Brahman in lieu of sat: "Brahman verily was here alone in the beginning,"[^254_493] so that we know that the word sat denotes Brahman.
+[^254_493]: 493. BAUP. 1, 4, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In another sakha or (branch of the Veda), the same meaning is conveyed in: "This existed at the beginning as Brahman, alone. " Here, the final cause is referred to by the word 'Brahman'. So it is seen that what is referred to by the word Sat is only Brahman. In another sakha the same meaning is conveyed in:- "This + existed fn the beginning as atma alone", where (the final cause) is referred to by the word atma. In another sakha the same meaning is conveyed in:- "Only Narayana existed (then), neither Brahma nor Isana (Siva), nor the sky nor the earth nor the stars". (The final cause) is here referred to by the word 'Narayana'.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That which is superior to him (tatah) and is formless and stainless is Bhagavan Shiva, whose are all the faces, heads and necks, who abides, in all hearts and who pervades all and has gone into all.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सनादि विधीयते !
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयम् एवार्थः  
@@ -348,6 +500,26 @@ title = "०२ नारायण-जगत्-कारणता"
 वह जगत्कारणवस्तु परमाणु नहीं है  
 क्योंकि परमाणु सबसे छोटा है,  
 वह किसी से बड़ा नहीं है ।+++(5)+++  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The same sense we find again in another sākā;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Knowing him they attain immortality while others sink in sorrow. (Sve. 3: 9-11);
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 'ए परमात्मनु समुद्रमध्यमुन (उन्न वानिग) ऋषुलु ध्यानिंचुचुन्नारो? (महानारा. 1-3) 'ई परमा त्मनु' ऊर्थ्वमंदुननु, अड्डमुगनु, मध्यभागमुननु ऎव्वडु पट्टु कॊनलेदु. (अनगा परिच्छिन्न स्वरूपुनिगा ग्रहिंपलेडनि भावमु) आतनिनि ऎव्वडुनु नियमिंपजालडु. कनुकने अतनि 'यशस्सु' (मह द्यशः) गॊप्पदिकदा!' (महाना. 1-10) आ परमात्मयॊक्क रूपमु प्रत्यक्षसिद्धमुकादु. कनुकने ऎव्वडुनु कंटितो परमात्मनु चूड जालडु. एपरनूत्म हृदयमंदु स्थिरमुग निलुपबडिन बुद्धिचे (हृदा, मनीषा) कल्पिंपबडिनाडो, अट्टि (ध्यानकल्पितुडगु) पर
+
+वेदार्थ संग्रहमु
+313
 </details>
 
 <details><summary>मूलम्</summary>
@@ -398,6 +570,29 @@ title = "०२ नारायण-जगत्-कारणता"
 वह जगत्कारणजो सत् एवं ब्रह्म कहा गया है -  
 आत्मा अर्थात् चेतन है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"the Soul verily was here alone in the beginning," so that we know that the words sat and Brahman denote the Soul.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+From this it may be determined that, by the words expressive * Briharanyaka Upanishad: 3-4 -10. + Aiteraya Up. 2 – 4.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘In that darkness, which was neither day nor night, in which there was neither being nor non-being, only Shiva remained.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मात्मनुपासिंचिनवारु अमृतत्वमुनु पॊंदुदुरु. (मुक्तुलगु दुरु) ' (महा. ना. 10) अनि. अंतटिकंटॆनु आ परब्रह्ममे गॊप्पदनि प्रतिपादिंचि, 'आतनि नॆव्वडु नियमिंपजालडु' (नत स्येशि कश्चन) अनि आ परमात्मकंटॆ गॊप्पदि वेरेमियुलेदनि निषेधिंचि, 'अद्भ्यः संभूतः हिरण्यगर्भ इत्यष्टा' अनि आरंभिंचि चॆप्पबडिन ऎनिमिदि ऋक्कुलकुनु पूर्वमुचॆप्पबडिन ऋक्कुलतो एकवाक्यतनु (ऒके अर्थमुनु अनगा श्रीमन्नारायणुनि बोधिंचुटने सूचिंचु चुन्नदि. इदि महापुरुषुनि बोधिंचु प्रकरणमु- 'नीकु ह्री अनु पेरुगल भूदेवियु, श्रीदेवियु पत्नुलु' (ह्रीश्चते लक्ष्मीश्चपत्न्यौ) अनुवाक्यमु नारायणुडेननि स्फुरिंपजेयुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -502,6 +697,31 @@ title = "०२ नारायण-जगत्-कारणता"
 सामान्यवाचक "सत्" "ब्रह्म" और "आत्मा" इत्यादि शब्दों का  
 नारायण शब्दोक्त विशेष में पर्यवसान कराकर श्रीमन्नारायण को जगत्कारण मूलतत्त्व मानना चाहिये ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^254_494] Similarly in another śākhā: "Nārāyaṇa was here alone, not Brahma, not Siva, nor heaven and earth, nor the constellations,"[^254_495] which is decisive proof that Nārāyaṇa is denoted by all the words for supreme cause, like sat, Brahman, the Soul, etc
+[^254_494]: 494. AitUp. 1, 1.
+[^254_495]: 495. MahUp. 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+§ Mahopanishad, [[144]] of the final cause like Sat, Brahman and the like, only Narayana is referred to. Note: The principle of interpretation enunciated by the Mimamsa Sastra here referred to is this ; - When, in a certain context, a number of words of which the earlier are generic and the latter specific are employed to denote a thing, the generic words refer only to the thing denoted by the words which are more specific. Here Sat (existent) is an extremely comprehensive word referring to all that exists, both small and great, sentient and non-sentient, Next comes Brahman which excludes small things and applies only to the great (brihat). More specific is the word atma (soul) which excludes non-sentient things and applies only to the conscious self. The word "Narayana" is the most specific of all beings, more specific than atma (the conscious self which includes the individual self as well). Therefore, Sat, Brahman and atma refer only to Narayana. In Narayanopanishad, (6-2) the passage beginning with *"Him whom seers describe as being in the ocean" and ending with "No one has taken hold of Him (i. e.) known Him either above or across or in the middle.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is imperishable, is great beyond the sun, and from him did all the ancient wisdom flow (Sve. 4:18)’. But at the same time the Shruti says, as previously propounded, Narayana is the supreme Brahman (M.B.)’. How can these two sets of texts be free from mutual contradiction?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ई विषयमु नारायणानुवाकमुन विस्तरिंचि चॆप्पबडिनदि. 'सहस्र शीर्षं देवम्' (अनंतमुलगु शिरस्सुलुगल देवुनि) अनि आरंभिंचि, आतडे ब्रह्म, अतडे शिवुडु, अतडे इंद्रुडु, अतडे कूटस्थुडगु अंतर्यामि (अक्षरुडु) उत्कृष्टुडुनु (परमः) कर्ममु नकु वशपडक स्वयमुग प्रकाशिंचुवाडु (स्वराट्) (महा. ना. 11) अनि अन्नि शाखलयंदुनु परतत्त्वमुनु प्रतिपादिंचुनट्टि अक्षरं-शिव- शंभु, परब्रह्म - परंज्योति. परतत्त्व-परायण. परमात्म-मुन्नगु समस्त शब्दमुलनु आयायि गुणमुल संबंधमुनुबट्टि श्रीमन्नारा यणुनियंदे प्रयोगिंचि; आतनिकंटॆ वे रैन समस्तमु (अंतयु) आयनकु वशमैयुन्न दनियु, अतनिचे व्यापिंपबडिनदनियु, आयने आधारमुगा कल्गियुन्न दनियु, आयनचे नियमिंप दगियुन्न दनियु, आयनकु ‘शेष'मै युन्नदनियु, आयनने 'आत्म'गा कलिगि युन्नि दनियु प्रतिपादिंचि; चतुर्मुखब्रह्म, शिवुडु अनु नीयिरु पुरुनु इंद्रादिदेवतलतो समानमैन स्वरूपमुकलवारेकनुक आ श्रीमन्नारायणुनकु विभूतुलेननि (अंशमुलेननि) प्रतिपादिंपबडि
 </details>
 
 <details><summary>मूलम्</summary>

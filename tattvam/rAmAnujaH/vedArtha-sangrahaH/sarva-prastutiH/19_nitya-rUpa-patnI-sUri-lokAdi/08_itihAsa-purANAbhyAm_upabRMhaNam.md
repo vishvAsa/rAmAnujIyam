@@ -19,6 +19,29 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 उपर्युक्त दिव्यस्थान इत्यादि अर्थ सिद्ध होते हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 133. This same sense is stated in epics and puranas, which corro- borate the Vedas as witness this passage: "Seeing that both were intelligent and firmly established in the Vedas, the Lord made them apprehend, in order to corroborate the Vedas.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The same truth is conveyed by Itihasas and Puranus which elaborate and elucidate the Vedas:- Srimad Ramayana was composed solely to elucidate the Vedas, as may be seen from the following sloka:- "*The great sage, Valmiki, found that these two boys, Kusa and Lava, were intelligent and well-versed in the Vedas and taught them the Ramayana to illustrate and explain the Vedas,'.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Itihasas (Epics) and Puranas, works seeking to augment the Vedas, embody the same truth: Sri Ramayana undertakes to augment the Vedas as evidenced by the opening, ‘The master, seeing those two brilliant pupils, well established in the Vedas, took them up for purposes of reinforcing the Vedas (Balakanda, 4: 6)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अप्राकृताकाशमनु परमपदमुन नापरब्रह्ममुन्नदि' (महा. ना). अनि आ परमात्मयॊक्क स्थानमु अक्षरमनि विनबडिनदि कनुक, नाश (विकार) सहितमुलैन सूर्यमंडलादुलु परमव्योमशब्दमु चे बोधिंपबडननि चॆप्पबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतिहासपुराणयोर्वेदोपबृंहणयोश्चायमर्थ उच्यते –
@@ -60,6 +83,33 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 जिनका अब तक उद्धरण किया गया -  
 का अर्थ स्पष्ट बतलाये गये हैं । वे वचन ये हैं कि-  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^288_731] For example it reads in the Holy Rāmāyaṇa, thus composed to support the Veda, as follows: "That great Yogin, the ancient Supreme Spirit, is in his evolved phase without beginning, middle and end, great beyond the great,[^288_732] beyond matter: He is the creator, who bears the Conch-shell, Disc and Club: on His chest is the śrivatsa curl;
+[^288_731]: 731. Ram, 1, 4, 6 tau tu medhāvinau drstva, etc.; the two persons are Kusa and Lava.
+[^288_732]: 732. The great (mahat) here will have the sense of mahattattva,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the Ramayana, we find the following (in Mandodari's lament): "This Rama is surely the great Yogin, the eternal Supreme Self; He has no beginning, no middle, and no end; He is greater than the great; He dwells in the transcendental, non-material (aprakrita) world beyond tamas.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Sri Ramayana goes on: ‘It is clear that this is the great yogin, the supreme Self, the primordial One. He is without a beginning, middle and end. He greatly surpasses whatever is great. He is beyond tamas. He is the creator. He wears the conch, the discus and the mace.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ 'यत्रपूर्वेसाध्यास्संतिदेवा' 'यत्र ऋषयः प्रथम जा ये पुराणाः' इत्यादिषु च तएवसूरयः इतिगम्यते। 'तद्विप्र्रासो विपन्यवो जागृनांसः समिंधते विष्णोर्यत् परमं पदम्' इत्यत्य्राप्ति, विप्र्रासः \= मेधाविनः, विपन्य वः\=स्तुतिशीलाः, जागृवांसः\= अस्खलितज्ञानाः, तत् विष्णोः पर मंपदं सदा स्तुवन्तः समिद्धते इत्यर्थः |
+
+'तद्वि
 </details>
 
 <details><summary>मूलम्</summary>
@@ -116,6 +166,31 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+He has Sri for ever as His consort; He is invincible, eternal and immutable.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He is the protector of the world armed with sankha, chakra and gada (olub). He has the mole Sri Vatsa on His chest; He has, as His inseparable Spouse, the goddess Lakshmi. He is invincible, eternal, immutable".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+There is Srivatsa-mark on his chest and goddess Sri eternally belongs to him. He is unconquerable, eternal and everlasting (Yuddhakanda, 114: 14-15).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 'ऎक्कड प्राचीनुलगु साध्युलु, देवतलुकलरो” (पु−18) 'ऎक्कड मॊट्टमॊदट आविर्भविंचिन प्राचीन ऋषुलु कलरो' मुन्नगु वाक्यमुलंदुनु वारे सूरुलनि तॆलियुचुन्नदि. प्रासः....' अनुचोटुन कूड, विप्रासः - मेधासंपन्नुलु, विप न्यवः \= स्तुतिंचुस्वभावमु कलवारु, जागृवांसः \= मॊक्कवोनि ज्ञानमुकलवारु, ई अस्खलितज्ञानमुकलवारे विष्णुवुयॊक्क आ परम पदमुनु निरंतरमु स्तुतिंचुचु ऒप्पुचुन्ना रनियर्थमु.
+
+मू॥. एतेषां परिजनस्थानादीनां ‘सदेवसो म्येदमग्र आसीत्' इत्यत्र ज्ञानबलैश्वर्यादि कल्याणगुणगणवत् परब्रह्म - स्वरूपान र्भूतत्वात्, 'सदेव... एकमेवा द्वितीयम्' *इति ब्रह्मान र्भावः अवगम्यते, एषामपि कल्याणगुणै - कदेश्वत्वादेवः 'सदेवसोम्येदमग्र आसीत्' इक्यत - 'इदम्' इति शब्दस्य कर्मवश्यभोक्तृवर्गमिश्रातद्भोग्यभूत विषयत्वाच्च 'सदापश्यंति सूरयः' इति सदा दर्शित्वे नच तेषां कर्मवश्यानन र्भावात्
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्यक्तमेष महायोगी  
@@ -158,6 +233,32 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 वैष्णवधाम में प्रवेश कर गये ।  
 इन श्लोकों से श्रीभगवान के आयुध एवं दिव्यधाम सिद्ध होते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"[^288_733] "Various[[P289]] arrows and a long-drawn bow accompany the descendant of Kakutstha;
+[^288_733]: 733, Ram, 6, 1, 4, 14-15, all the individuals follow suit. [^289_734] With body and with entourage he enters the glory of Visnu.
+[^289_734]: 734. Răm. 7, 109, 7; Vulgate reads in c tathayudhani te.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+And else. where we find in The Ramayana the following:- "All his arrows of various kinds and his long bow took human forms and followed Rama". *The Ramayana: Balakanda: 4-6 + Ibid: Yuddhakanda: 144-14 ་ ་ 90 of 15Z [[203]] "He entered into the splendour that is Vishnu with his body and with all his followers".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+And again, ‘The various arrows of many kinds and the bow, assumed personal forms and followed Sri Rama, the descendent of Kakutstha (Uttarakanda, 109:2)’. ‘He, even as embodied, passed into the realm of Vishnu, with all his followers (Uttarakanda, 110:12)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+413
 </details>
 
 <details><summary>मूलम्</summary>
@@ -203,6 +304,30 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 एवं अत्यन्त महान् है ।
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+" [^289_735] In the Holy Visnupurana: "That multiplicity of forms comprising all the forms in which all these potencies have their seats constitutes another vast form of Hari.
+[^289_735]: 735. Ram. 7, 110, 13 ab; Vulgate reads in c sahānujaḥ.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the Vishnu Purana we find the following:- "Hari's form is, O king, one in which all these great powers are found established.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Sri-Vishnu-Purana says: ‘O King, that majestic form of Vishnu is different. It transcends all the forms of the universe. In that transcendent form are established all the powers (Vi. Pu. 7:70).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'अपहतपाप्मा' इत्यादि 'अपिपासः' इत्यस्तेन स्वलीलोपकरणभूत त्त्रिगुणात्मक प्रकृति प्र्राकृततत्सं- सृष्ट पुरुषगतं हेयस्वभावं सर्वं प्रतिषिध्य - ' सत्य कामः' इत्यनेन स्वभोग्यभोगोपकरणजातस्य सर्वस्य नित्यता प्रतिपादिता। सत्याः कामाः यस्यासौ सत्य कामः। काम्यंते इतिकामाः, तेन प रेणब्रह्मणा स्वभो- ग्यतदुपकरणादयः स्वाभिमताः ये काम्यंते, लेसत्याः नित्या इत्यर्थः/ अन्यस्य लीलोपकरणस्या७_पि वस्तुनः प्र्रमाणसंबंधयोग्यत्वे सत्यपि विकारास्पदत्वेन अस्थि- रत्वाद् तद्विपरीतं स्थिरत्वम् एषां 'सत्य' पदेन उच्यते!
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रीमद्वैष्णवपुराणे
@@ -230,6 +355,31 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 इन वचनों से श्रीभगवान का दिव्यविग्रह सिद्ध होता है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^289_736] Brahman is incorporate, Hari encompasses[^289_737] the entire Brahman.
+[^289_736]: 736. VP. 6, 7, 70; mahat in the sense of the tattva, and by extension "Universe".
+[^289_737]: 737. VP. 1, 22, 63 cd.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is different from all else and is beyond all measure”.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That is the Brahman in form, O great one; Hari has, as contained in himself, all individual selves that are perfect (Vi. Pu. 1:22: 63).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सत्यसंकल्पः इति एतेषु भोग्यतदुपकरणादिषु नित्येषु निरतिशयेषु अनस्तेषुसत् स्वपि, अपूर्वाणाम् अपरिमितानाम् अर्थानामपि संकल्पमात्रेण सिद्धिंवदति | एषांच भोगोपकरणानां लीलोपकरणानांच, चेतनानाम् अचेतनानां, स्थिराणामस्थिराणांच, तत्संकल्पायत्त- स्वरूपस्थितिप्रवृत्ति भेदादि सर्वं वदति 'सत्यसंकल्पः'
+</details>
+
 <details><summary>मूलम्</summary>
 
 मूर्तं ब्रह्म महाभाग सर्वब्रह्ममयो हरिः ॥ (वि.पु.१.२२.६३)
@@ -254,6 +404,29 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 यथा सर्वगतो विष्णुस्तथैवेयं द्विजोत्तम ॥  
 
 अर्थात् यह जगन्माता महालक्ष्मी जी नित्या हैं यह कभी श्रीभगवान को नहीं छोड़ती हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Sri, Visnu's faithful consort, the Mother of the world is eternal herself, and she is omnipresent even as Visnu Himself is.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"Hari is Brahman with a form; all Jivas are subservient to Him The eternal mother of the world, Lakshmi, is inseparable from Him”. "Just as Vishnu pervades everywhere, Lakshmi, too, O best of Brahmins, pervades all.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This Sri, the Mother of the universe, is eternal and knows no separation from Vishnu. Even as Vishnu is all pervading, she is all-pervading (Vi. Pu. I,8:17).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इति
 </details>
 
 <details><summary>मूलम्</summary>
@@ -290,6 +463,30 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 तथा श्रीभगवान के साथ अवतारग्रहण इत्यादि विशेषार्थं सिद्ध होते हैं ।
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^289_738] When He is god, she assumes a divine body, when He is man she assumes a human body: she makes her own body agree with that of Visnu.
+[^289_738]: 738. VP. 1, 9, 145.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+If Vishnu assumes the form of a god, she, too, assumes a like form. If He assumes the form of a human being, she, too, assumes a human form; She makes her form always be in conformity with that of Vishnu".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+When he becomes a deva, she assumes the devaform. , When he becomes a man, she too becomes a human being. She makes her form conform to the form of Vishnu (Vi. Pu. 1:9:145).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ई (परमात्मकु चॆंदिन) परिचारकुलु - निवास स्थानमु मुन्नगुनवि- 'इदि यंतयु (सृष्टिकिमुंदु) सच्छब्दबोध्य मगु ब्रह्ममे अयि उंडॆनु' अनुचोटुन ज्ञानमु, बलमु, ऐश्व र्यमु मॊदलगु कल्याणगुणमुल वलॆने परब्रह्ममुयॊक्क स्वरूप मुलोने अंतर्भविंचियुन्न विकनुक- 'सत्पदार्थमॊक्कटे रॆंडवदि लेदु' अनि परब्रह्ममुलो चेरियुंडुट अनुनदि तॆलियुचुन्नदि. इविकूड कल्याणगुणमुललो ऒक भागमेकदा! 'सवेवसोम्य.... ' (छां.) अनुचोटुन 'इदम्' (इदि) अनु शब्दमु, कर्ममुनकु वश
+</details>
+
 <details><summary>मूलम्</summary>
 
 देवत्वे देवदेहेयं मनुष्यत्वे च मानुषी ।  
@@ -319,6 +516,31 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 जिसका दर्शन नित्यसूरियों को होता रहता है।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^289_739] "The Yogins who in per- fect concentration constantly meditate upon Brahman possess that supreme place which the suris regard.
+[^289_739]: 739. VP. 1, 8, 39; Gītā Press ed. reads in b yoganiścaye, in c teṣām tu, in d yat tat.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"In His Supreme Abode, there are Yogis ever in contemplation of Brahman, exclusive of all other things, and the Suris are always gazing at it". "Divisions of time like kala (a few seconds) and muhoortha (one and a half hours) do not produce any change in that region of glory".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Those who are yogins, who meditate on Brahman always and whose devotion is undivided, attain to the supreme abode, which the enlightened seers always see (Vi. Pu. 1:6:38). Time, consisting of kala, muhurta, etc., cannot cause modification in that glorious manifestation (Vi. Pu. 4:1: 84)’
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+414
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकान्तिनः सदा ब्रह्मध्यायिनो योगिनो हि ये ।  
@@ -345,6 +567,30 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 इन वचनों से दिव्यस्थान और नित्यसूरियों का सद्भाव  
 और इनकी नित्यता सिद्ध होती है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+" " whose manifestation is not subject to the evolutions that are caused by Time consisting of kalā, muhurta etc"[^289_740] And in the Mahabharata: "Go to the divine residence, O Lord, un- decaying, unthinkable, unknowable, primordial, which is to be known from the revelations, and protect us, your votaries, by incarnating yourself in every age with your own body.
+[^289_740]: 740. VP. 4, 1, 84 ab.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the Mahabharata also it is said:- a "The Supreme Abode (Vaikuntah) is celestial region, imperishable and incomprehensibly magnificent; it cannot be seen by our senses or intelligence; it can be understood only from the Agamas; it exists from the beginning. Go there, O Lord, and in every kalpa protect us that have sought refuge in Thee by incarnating in Thy divine form”.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Mahabharata says: “O Lord, go thou to that celestial, ageless, immeasurable, incomprehensible and primordial realm, knowable through the scriptures; by taking births in epoch after epoch in thy transcendent form, protect us, thy self-surrendering devotees.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+पडिन जीववर्गमुतो कलिसियुन्न भोग्यमैनवस्तुजातमे बोधिंचुनु कावुन - ‘सूरुलॆल्ल प्पुडु दर्शिंचुचुंदुरु' अनि निरंतरमु दर्शिंचु नट्टि दिव्यसूरुलनु, कर्ममुनकु वशपडिनवारिलो चेर्चुटकुदरदु कदा!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -377,6 +623,30 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 आश्रित हम लोगों की रक्षा कीजिये ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^289_741] Time gets ripe, and there is no time, there is the Lord alone.
+[^289_741]: 741. MBh. 12, 5, 27.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"Time is itself subject to change there.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+There, time is not the master, rather it is subdued there’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+‘अपहतपाप्मा*'* (नशिंचिनपापमु कलवाडु-पापसंबंधमॆंत मात्रमु लेनिवाडु) अनि यारंभिंचि 'अपिपासः' (दप्पिकलेनिवाडु) अनुनंतवरकुगल युपनिषद्भागमुचे, तनयॊक्क लीलकु साधन मैन त्रिगुणात्मकप्रकृतियंदुनु, प्रकृतिसंबंधमुकलिगिन पदा र्थमुलयंदुनु, वाटितोकूडियुंडिन जीवुलयंदुनुकल निंद्यमैन समस्त स्वभावमुनु निषेधिंचि 'सत्यकामः' अनु पदमुचे तनकु भोग्यमुलुनु, भोगसाधनमुलुनैन वस्तुवुलन्नियु नित्यमनि प्रति पादिंपबडिनदि. 'सत्यमुलैन काममुलु ऎव्वनिकिकलवो आतडु सत्य कामुडु'. काम्यंते \= कामिंपबडुचुन्न विकनुक, 'कामाः' (काम मुलु), आपरमात्मचे तनकु भोग्यमुलुनु (अनुभविंपदगिनवियु) भोगसाधनमुलुनैनवि एवि इष्टमुलै कोरबडुचुन्नवो अवि सत्य मुलु, नित्यमुलुनु अनि यर्थमु. इतरमैन लीलासाधनमगु वस्तु वुनकु (अनगा प्रपंचादिकमुनकु) प्रमाणमुचे संबंधिंचियुंडु योग्यत उन्नप्पटिकिनि विकारमुलकु (मार्पुलकु) स्थानमगुचुन्न दै स्थिरमुकादुकनुक, दानिकंटॆ भिन्नमैन स्थिरत्वमे भगवंतुनि भोग्य भोगोपकरणादुलंदु कलदनि 'सत्य'पदमुचे चॆप्पबडुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 महाभारते च
@@ -406,6 +676,31 @@ title = "०८ इतिहास-पुराणाभ्याम् उप�
 पचा देते हैं ।  
 काल वहाँ कुछ भी नहीं कर सकता।  
 इन वचनों से दिव्यस्थान एवं उसकी नित्यता सिद्ध होती है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+""[^289_742] The Author of the Sūtras declares that the Supreme Brahman has form in the sūtra "within, on account of the instruction of His properties. ”[^289_743]
+[^289_742]: 742. MBh. 12, 191, 9 ab (Poona cr ed).
+[^289_743]: 743. BrS. 1, 1, 21 antas taddharmopadesát, referring to ChUp. 1, 1, 6, on the basis of which R. will now give a description of the Divine Person.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It has no sway in that region". The Sutrakara too says (in 1-1- - 21):- [[204]] "He who is seen within the sun and within the eye is Brahman, because (in this Upanishad) attributes peculiar to Him are taught". This Sutra indicates that the Supreme Brahman has a form.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That the supreme Brahman has a transcendent form is established by the Sutrakara in the Sutra: ‘The one proclaimed as dwelling in the sun and the eye is he, as his attributes are proclaimed (B.S. 1:1:21)’. (The Sutra contends that he, whose form is praised in the text under discussion, is the ultimate Brahman himself.)
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+—
 </details>
 
 <details><summary>मूलम्</summary>

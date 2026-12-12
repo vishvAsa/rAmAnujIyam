@@ -49,6 +49,31 @@ title = "०२ कर्मोपकर्मिता भक्तिः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+then will he be able to attain the Supreme Person by virtue of his bhakti, which takes on the form of contemplation in the highest degree of lucid perception,[^249_435] directed to none but Him, uninter- rupted, pre-eminent and held preciously dear.
+[^249_435]: 435. visadatamapratyakṣatapanna”. This has been declared by that most eminent Guru, the venerable Yamunācārya himself: ubhayapari- karmitasvantasyaikāntikātyantikabhaktiyogalabhyah,[^249_436] that means: ".... by someone whose inner faculty has been prepared by karmayoga and jñāna- yoga.
+[^249_436]: 436. Atmasiddhi (in Siddhitraya), stated as the siddhanta in an enumeration of the various views taken of the manner in which God can be attained: "Release is only to be attained by the exclusive bhakti discipline of one whose inner faculty has been trained by both"; refer to my remarks Chapt. III.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[17]] [[134]] So has it been said by Bhagavan Yamunacharya, the great spiritual teacher, "He can be attained (only) by him whose mind has been purified by the two (viz., karma yoga and jnana yoga) and whose devotion is absolute and is exclusively directed towards the Lord. Note:-Karma Yoga and jnana Yoga: Karma Yoga consiste in the performance of duties and rites prescribed for each caste and each asrama (stage of life), without caring for their fruits and with the idea that these acts are of the nature of the worship of the Lord. Jnana Yoga is realisation of one's self by the practice of Karma Yoga and of the disciplines prescribed in Yoga. These lead in their turn to Bhakti Yoga, which alone is directly capable of enabling a person to attain the Lord.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Now this supreme Brahman, the supreme Person is to be attained. The pathway through which he is to be attained is as follows: By an accumulation of the greatest merit, the sins of the past gathered through all past lives, are destroyed. A person, whose sins are thus destroyed through great merit, seeks refuge at the feet of the supreme Person. Such self-surrender begets an inclination towards Mm. Then the aspirant acquires knowledge of reality from the scriptures aided by the instruction of holy teachers. Then by a steady effort he develops in an ever increasing measure the qualities of soul, like the control of the mind, the control of senses, austerity, purity, forgiveness, straightforwardness, discrimination as to what is to be feared and not feared, mercy and non-violence. He is devoted to the performance of the nitya and naimittika duties pertaining to his varna and ashrama, and avoids actions prohibited, such a course of conduct being conceived as the worship of the supreme Person. He offers his all and his very self at the lotus-like feet of the supreme Person. Actuated by loving devotion to him, he offers perpetual praise and obeisance, engages in perpetual remembrance of him, bows down before him in adoration perpetually, exerts himself always in the god ward direction, always sings his glories, always listens to the exalted accounts of his perfections, speaks perpetually of those perfections, meditates upon him continuously, ceaselessly worships him and dedicates himself once for all to him. The supreme Person, who is overflowing with compassion, being pleased with such love, showers his grace on the aspirant, which destroys all his inner darkness. Bhakti develops in such a devotee towards the supreme Person, which is valued for its own sake, which is uninterrupted, which is an absolute delight in itself and which is meditation that has taken on the character of the most vivid and immediate vision. Through such Bhakti is the Supreme attained.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतवरकु उपनिषद्वाक्यमुललो वॆच्चटॆच्चट 'वेद' 'वित्' 'विदुः' 'विद्वान्' इत्यादिवदमुलु प्रयोगिंपबडिनवो अवियन्नियु ज्ञानमुनु बोधिंचुनवनि भगवत्पादशंकरमतमु. अनगा ब्रह्मज्ञानमुचेतने (ब्रह्ममुनु तॆलिसिकॊन्नंतने) ब्रह्म भावमुनु पॊंदुननि वारि तात्पर्यमु. कानि भगवद्रामानुजुल
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् उक्तं परमगुरुभिर् भगवद्यामुनाचार्यपादैः उभयपरिकर्मितस्वान्तस्यैकान्तिकात्यन्तिकभक्तियोगलभ्य इति । 
@@ -95,6 +120,17 @@ title = "०२ कर्मोपकर्मिता भक्तिः"
 प्राप्त हुई विद्या अर्थात् ब्रह्मोपासन से अमृत ब्रह्म को प्राप्त होता है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+The Eruti also says:- "He who knows both vidya and avidya overcomes his sins by avidya and attains immortality by vidya. " (Isavasya Upanishad11).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मतमुन पै शब्दमुलन्नियु उपासनमुनु बोधिंचुन वेतप्प केवल ज्ञानमुनुकादु. कनुक वीरि मतमुन केवलज्ञानमुवेगाक, उपास नमुचे मात्रमे ब्रह्मप्राप्तियनि स्पष्टमु. मरियु, ई युपास नमे ध्यानमु, निदिध्यासनमु, भक्ति, ध्रुवानुस्मृति, अनु ध्यानमु इत्यादि पदमुलचे अच्चटच्चट चॆप्पबडुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा च श्रुतिः -  
@@ -127,6 +163,11 @@ title = "०२ कर्मोपकर्मिता भक्तिः"
 
 [[१६४]]  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ तदेवध्यानं पुनर्विशिनष्टि।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -167,6 +208,26 @@ title = "०२ कर्मोपकर्मिता भक्तिः"
 इन वचनों से सिद्ध होता है कि  
 कर्म ब्रह्मविद्या का अंग होने से संग्राह्य है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+" Similarly the śruti: "He that has a clear insight in vidya and avidya will first conquer death by avidya and then gain immortality by vidya,"[^249_437] where avidyā[^249_438] stands for the above-mentioned moral conduct according to one's station and stage of life etc, and vidya for the meditation in the form of bhakti.
+[^249_437]: 437. IsUp. 11 vidyam cavidyam ca yas tad vedobhayam saha/avidyaya mṛtyum tirtva vidyayamṛtam asnute.
+[^249_438]: 438. ie., avidya in the sense of karman, as R. often takes the term; here karman esp. as preparatory and ancillary to the "discipline of loving comprehension" or bhakti.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Here, the word avidya means avidya means that which is other than vidya, namely, karma or the performance of rites and duties ordained for each varna (caste) and each asrama (stage of life). The word vidya means meditation which has reached the form of devotion or bhakti. (That the word avidya is used in the sense of karmas like sacrifices (Yajna) may be seen from the following sloku):- "He, too, performed many sacrifices (Yajna) in order to cross (overcome) his sins by avidya (i. e.) karma, in order to possess the knowledge which comes of wise discrimination. " (Vishnupurana: 6-6-2). "He who meditates on Him in this attains immortality. manner There is no other way of salvation (moksha)”. (Purusha Sukta).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+"नायमात्मा प्र्रवचनेनलभ्यः नमेधया बहु... धावा श्रुतेन। यमेवैषवृणुते तेनलभ्यः तस्यैष आत्मा विवृणुते तनूंस्वाम्" इति (मुं. 3-2-3) भक्ति रूपा- पन्ना नुध्यानेनैव लभ्यते, नकेवल वेदनमात्रेण, "नमे. धया" इति केवलस्य निषिद्धत्वात् | एतदुक्तं भवति —
+1
 </details>
 
 <details><summary>मूलम्</summary>

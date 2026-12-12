@@ -58,6 +58,31 @@ title = "०५ शेषत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 144. The smrti that you just quoted "all dependence means suffer- ing"[^298_805] declares as a matter of fact that, since there is no mutual relationship of principal and subservient terms with entities that are different from the Supreme Person, any subservience to something different from Him is suffer- ing.
+[^298_805]: 805. Manusmrti 6, 160.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+on The remark that dependence in any form is painful is true only in the case of others and not of the Supreme Brahman.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The statement ‘All dependence is painful’ simply means that dependence on anything or anyone other than the supreme Person is painful, because there is no relationship of the principal entity and the subsidiary between anyone other than Brahman and oneself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ ननुच अत्यन्त शेषतैन आत्मनः अनवधिकातीशयं सुख- मित्युक्तं भवति। तदेतत् सर्वलोक विरुद्दम् | तथाहि_ सर्वेषामेवचेतनानां स्वातंत्य्रमेव इष्टतमं दृश्यते। पारतंत्य्र्यं दुःखतरम् स्मृतिश्च - 'सर्वं परवशंदुःखं सर्वमात्मवशं सुखम्' तथाच 'सेवा- श्ववृत्ति राख्याता तस्मात् तां परिवर्जयेत्' इति।
+―
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदेवं परस्य ब्रह्मणोऽनवधिकातिशयासंख्येयकल्याणगुणगणाकरस्य निरवद्यस्यानन्त-महाविभूतेः अनवधिकातिशयसौशील्यसौन्दर्यवात्सल्यजलधेः सर्वशेषित्वादात्मनः शेषत्वात् शेषित्व-प्रतिसंबन्धितया ऽनुसंधीयमानम् अनवधिकातिशयप्रीतिविषयं सत्परं ब्रह्मैवैनमात्मानं प्रापयतीति।
@@ -102,6 +127,11 @@ title = "०५ शेषत्वम्"
 क्योंकि पारतन्त्र्य उनको अत्यन्त प्रतिकूल प्रतीत होता है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तदिदम् अनधिगत देहातिरिक्तात्म स्वरूपाणां शरी- रात्माभिमान विजृंभितम्| तथाहि... शरीरं हि मनुष्य - त्वादि जातिगुणाशयपिंडभूतं स्वतंत्य्रं प्रतीयते, तस्मिन्नेव ‘अहम्' इति संसारिणां प्रतीतिः, आत्मा.. मानो यादृशः तदनुगुणैन पुरुषार्थप्रतीतिः, सिंह- व्याघवराहमनुष्य - यक्षरक्षः पिशाच देवदानव (स्त्रीपुंसव्यवस्थितात्माभिमानिनां सुखानिव्यवस्थितानि तानिच परस्पर विरुद्धानि, तस्मात् आत्माभिमानानुगुणपुरुषार्थ व्यवस्थया सर्वं समाहितम्|
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु चात्यन्तशेषतैवात्मनोऽनवधिकातिशयसुखमित्युक्तं भवति । तदेतत्सर्वलोकविरुद्धम् । तथा हि सर्वेषामेव चेतनानां स्वातन्त्र्यमेव इष्टतमं दृश्यते, पारतन्त्र्यं दुःखतरम् । 
@@ -125,6 +155,13 @@ title = "०५ शेषत्वम्"
 (अर्थात्) पराधीन रहना सब दुःख हैं । स्वाधीन रहना सब सुख है ।
 
 यही सुख और दुःख का संक्षिप्त लक्षण है । इसे जान ले । 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 'मरि, 'अत्यन्तमु दासुडै युंडुटे आत्मकु
+
+446
 </details>
 
 <details><summary>मूलम्</summary>
@@ -164,6 +201,13 @@ title = "०५ शेषत्वम्"
 यह शंका है।
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+
+अपारमगु अतिशयमु (विशेषमु) गल सुखमु' अनि चॆप्पबडिनट्लै नदि. इदि समस्त लोकमुलकु विरुद्धमु. (अनुभवदूरमनि तात्प र्यमु) ऎट्लनगा_समस्त जीवुलकुनु स्वातंत्य्रमे (दास्यमु लेकुंडुटये) मिक्किलि इष्टमुगा कन्पट्टुचुन्नदि. परतंत्य्रत्वमु (इतरुलकु लॊंगियुंडुट) मिक्किलि दुःखमु. धर्मशास्त्रमिट्लु चॆप्पु चुन्नदि- 'इतरुलकु वशमैनदंतयु दुःखमु, तनकु वशमैनदंत यु सुखमु” (मनु. 4-160) 'सेवयनुनदि शुनक प्रवृत्ति वंटिदनि चॆप्पबडिनदि. कनुक दानिनि विडुववलयुनु' अनि,
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि
@@ -189,6 +233,12 @@ title = "०५ शेषत्वम्"
 जो देहव्यतिरिक्त आत्मस्वरूप को नहीं जानते हैं  
 तथा देहात्माभिमान में डूबे हुये हैं ।  
 इस शंका का कारण देहात्माभिमान ही है। 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इदियंतयु शरीरमुकंटॆ वेरैन आत्म कलदनु विवेकमुनु पॊंदनिवारिकि-शरीरमे आत्मयनु अभिमानमुवलन एर्पडिनदि. ऎट्ल नगा-शरीरमनगा मनुष्यत्वमु मुन्नगु जातिकिनि, गुणमुलकुनु नॆलवैन ऒक पदार्थमु. इदि स्वतंत्य्रमुग भासिंचुचुंडुनु. दीनि यंदे (देहमंदे) 'नेनु' *(*अहम्) अनि संसारुलगु जीवुलकु ज्ञानमु कलुगुचुन्नदि. आत्माभिमानमॆट्टिदो दानिकि तगिनट्लुगने पुरु षार्थमुलु अनुभवगोचरमु लगुचुंडुनु. सिंहमु, पुलि, वरा हमु, मनुष्युडु, यक्षुडु, राक्षसुडु, पिशाचमु, देवत, दान वुडु, स्त्री, पुरुषुडु मुन्नगु देहमुलयंदु आत्माभिमानमु
+(ई देहमे आत्म अनु ज्ञानमु) कलवारिकि (जीवुलकु) सुखमुलु (आया यि देहमुलबट्टि) वेरु वेरुगनुन्नवि. अवि ऒकदानिकंटॆ नॊकटि विरुद्धमैनवि. कनुक देहमंदु कलिगॆडि आत्म बुद्धिकि तगिनट्लुगने पुरुषार्थमुलयॊक्क व्यवस्थ एर्पडुचुन्नदि. ई विधमुग अंतयु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -222,6 +272,12 @@ title = "०५ शेषत्वम्"
 स्वतन्त्र प्रतीत होता है ।+++(5)+++  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+समाधानिंपबडिनदि.
+.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि शरीरं हि मनुष्यत्वादिजातिगुणाश्रयपिण्डभूतं स्वतन्त्रं प्रतीयते । 
@@ -240,6 +296,11 @@ title = "०५ शेषत्वम्"
 
 भ्रम से स्वतन्त्र रूप में प्रतीत होने वाले इस शरीर को  
 संसारी लोग आत्मा समझते हैं इसलिये अपने को स्वतन्त्र मानते हैं ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:– 22, 23, 24 पुटललोनि विवरणमु चूडनगुनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -264,6 +325,13 @@ title = "०५ शेषत्वम्"
 अपने आत्मा को स्वतन्त्र समझने वालों को  
 स्वातन्त्र्य अच्छा लगता है,  
 पारतन्त्र्य दुःखदायी प्रतीत होता है ।+++(5)+++ 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ आत्मस्वरूपं तु देवादिदेह विलक्षणं ज्ञानैकाकारम्|
+
+तच्च परशेषतैकस्वरूपम् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -292,6 +360,13 @@ title = "०५ शेषत्वम्"
 दूसरा पदार्थ दूसरे को सुखदायक प्रतीत होता है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+यथावस्थितात्माभिमाने
+वेदार्थ संग्रहमु
+447
+</details>
+
 <details><summary>मूलम्</summary>
 
 सिंहव्याघ्रवराहमनुष्ययक्षरक्षः पिशाचदेवदानव-स्त्रीपुंसव्यवस्थित-आत्माभिमानानां सुखानि व्यवस्थितानि । 
@@ -311,6 +386,12 @@ title = "०५ शेषत्वम्"
 एक पदार्थ  
 परस्पर विरुद्ध कार्य को  
 स्वयं कर नहीं सकता।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+30
+तदनुगुणैव पुरुषार्थप्रतीति', 'आत्माज्ञानमय्कोमलः॥' इतिस्मृतेः ज्ञानैकाकारता प्रतिपन्नाः 'पतिं विश्वस्य' इत्यादि श्रुतिगणैः परमात्म शेषतैकाकारता च प्रतिपा. दिता, अतः सिंहव्याघादि शरीरात्माभिमानवत्, स्व- तंत्य्राभिमान्कोपि कर्मकृत विपरीतात्मज्ञानरूपो वेदि -
 </details>
 
 <details><summary>मूलम्</summary>
@@ -375,6 +456,25 @@ title = "०५ शेषत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+In "service is called a dog's way"[^298_806] it is stated that obedience to one who is not worth it is a dog's way.
+[^298_806]: 806. Manusmrti 6, 4.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Service is a dog’s life’ also means that service of one who is unworthy of service is dog’s life.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुभवगोचरमगुनु.
+अनुवादमु:- इक आत्मस्वरूपमु देवतलु मुन्नगु शरीर मुलकंटे वेरैनदै ज्ञानमुमात्रमे आकारमुगाकलदि. अदि परुडगु भगवंतुनकु 'शेषमै' युंडुटे दासत्वमुनु पॊंदि युंडुटे) स्वरूपमुगा कलिगियुन्नदि. उन्नदुन्नट्लुगा आत्म यॊक्क स्वरूपमुनु कलिगियुन्नप्पुडु दानिकि तगिन पुरुषार्थमे 'ज्ञानस्वरूपुडैन आत्म-निर्मलुडु' अनु स्मृतिवचनमुनु (विष्णुपुराणवचनमुनु बट्टि आत्म-ज्ञानमुमात्रमे स्वरूपमुगा कलदनि प्रतिपादिंपबडिनदि. कनुक सिंहमु, पुलि मुन्नगु शरीरमुलंदु आत्माभिमानमुन्नट्ले 'नेनु स्वतंत्य्रुडनु' अनु अभिनूनमुकूड कर्ममुवलन कलिगिन विपरीतज्ञानमेननि तॆलिय वलसियुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मादात्माभिमानानुगुण-पुरुषार्थव्यवस्थया सर्वं समाहितम् ।
@@ -401,6 +501,11 @@ title = "०५ शेषत्वम्"
 अतएव दास्य जीवात्मा का स्वरूप हो जाता है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अतः कर्मकृतमेव परमपुरुष व्यतिरिक विषयाणां
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मस्वरूपं तु देवादिदेहविलक्षणं ज्ञानैकाकारम् । तच्च परशेषतैकस्वरूपम् ।
@@ -424,6 +529,12 @@ title = "०५ शेषत्वम्"
 वैसा सन्तों को होता भी है । 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सुखत्वम्,
+अतएव तेषाम् अल्पत्वम् अस्थिरत्वंचः परमपुरुषस्यैव स्वतएव सुखत्वम् | अतःत देव स्थिरम् असवधिकातीशयंच, 'कंब्रह्म खंब्रह्म' 'आनंदो ब्रह्म' 'सत्यंज्ञानमनन्तंब्रह्म' इतितेः॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथावस्थितात्माभिमाने तदनुगुणैव पुरुषार्थप्रतीतिः । 
@@ -441,6 +552,13 @@ title = "०५ शेषत्वम्"
 <details><summary>नीलमेघः</summary>
 
 "आत्मा ज्ञानमयोऽयमलः " यह शास्त्र कहता है कि देहातिरिक्त आत्मा ज्ञानस्वरूप एवं निर्मल है । 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- कनुक, परमपुरुषुडगु परमात्मकंटॆ वेरैन विषयमुलु सुखजनकमुलनुट कर्ममुनुबट्टि येर्पडिनदे. कनुकने अवि-अल्पमुलु, अस्थिरमुलु. परमपुरुषुडे सहजमुग सुखस्वरू
+
+448
 </details>
 
 <details><summary>मूलम्</summary>
@@ -463,6 +581,13 @@ title = "०५ शेषत्वम्"
 श्रीभगवान को विश्व का स्वामी कहती हुई यह सिद्ध करती है कि  
 इस चेतनाचेतन प्रपञ्च के अन्तर्गत सभी चेतन श्रीभगवान की वस्तु हैं,  
 श्रीभगवान के शेष हैं तथा श्रीभगवान के दास हैं ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+
+पुडु. अंदुवलन परमपुरुषनिष्टमगु सुखमे अपारमैनदि. 'सुख मु ब्रह्ममु, आकाशमु ब्रह्ममु' 'आनंदमे ब्रह्ममु' 'सत्य स्वरूपमु, ज्ञानस्वरूपमु, अपरिच्छिन्नमुनै नदि ब्रह्ममु' अनु शुतिनिबट्टि (इदिये तॆलियुचुन्नदि).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -491,6 +616,11 @@ title = "०५ शेषत्वम्"
 उसपर अभिमान करना भी विपरीतात्मज्ञान ही है ।  
 यह भी कर्म के कारण होता रहता है ।  
 इसपर ध्यान देना चाहिये। 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ ब्रह्मव्यतिरिक्तस्य कृत्स्नन्य वस्तुनः स्वरूपेण सुख त्वाभावः कर्मकृतत्वेनच अस्थिरत्वं भगवता पराशरेण उत्तम्|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -523,6 +653,32 @@ title = "०५ शेषत्वम्"
 उनमें सुखत्व भी नहीं रहता है।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+According to the text: "For He alone[[P299]] should be worshipped by all always in all stages of life,"[^299_807] only the Supreme Person is worthy of the obedience of all those who know what the true. nature of the soul is.
+[^299_807]: 807. MBh. ?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Dependance beings other than the Supreme Person is, of course, painful, because they are not seshis for whose purposes we exist as seshas. The saying that service is dog's life is true only of the service of those who are unfit to be served. It has been stated that He alone is to be worshipped by all, whatever their asrama may be;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The following text says that the only one that ought to be served by all who are enlightened about the fundamental nature of the self, is the highest Purusha: ‘He is to be served by people in all stages or life. He alone is to be served by all.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+नरकस्वर्गसंज्ञेवै पापपुण्ये द्विजोत्तम | वस्त्वेक मेवदुःखायसुभायेक्ष्यागमायच॥ कोपायच यतस्त स्मात् वस्तुवस्त्वात्मकंकुतः॥
+
+सुखदुःखाद्येकान रूपेण वस्तुनोवस्तुत्वं कुतः? तदेकास्तता पुण्यपापकृतेत्यर्थ ः॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतः कर्मकृतमेव परमपुरुषव्यतिरिक्तविषयाणां सुखत्वम्। अत एव तेषामल्पत्वमस्थिरत्वं च । 
@@ -545,6 +701,11 @@ title = "०५ शेषत्वम्"
 किन्तु स्वतः ही सुख स्वरूप हैं ।
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+एवम् अनेक पुरुषापेक्षया कस्यचित् सुखमेव कस्यचित् दुःखं भवति इति अव्यवस्थां प्रतिपाद्य, एक- स्मिन्नपि पुरुषे नव्यवस्थितमित्याह ...
+</details>
+
 <details><summary>मूलम्</summary>
 
 परमपुरुषस्यैव स्वत एव सुखत्वम् । 
@@ -563,6 +724,13 @@ title = "०५ शेषत्वम्"
 
 अतएव परमात्मा में  
 सुखस्व स्थायी एवं उत्कर्ष की चरम सीमा में पहुँचा हुआ रहता है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+त देवप्र्रतये भूत्वा पुनः दुःखायजायते| तदेव कोपाय यतः प्रसादायचजायते॥ तस्माद् दुःखात्मकंनास्ति नचकिंचित् सुखात्मकम् ।
+
+इति। सुखदुःखात्मकत्वं सर्वस्यवस्तुनः कर्मकृतं, नवस्तुस्वरूपकृतम्; अतः कर्मावसाने तदपैति इत्यर्थ॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -587,6 +755,12 @@ title = "०५ शेषत्वम्"
 अर्थात् ब्रह्म सुख स्वरूप है, आकाश की तरह अपरिच्छेद्य सुख स्वरूप है, 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- परब्रह्ममुकंटॆ वेरैन समस्त वस्तुवु स्वरू पमुनुबट्टि सुखरूपमु काकुंडुट, कर्ममुवलन कल्गिनदगुटचे अस्थि रमैयुंडुट (अनुनदि) भगवानुडगु पराशरुनिचे (विष्णुपुराणमुन) चॆप्पबडिनदि.
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 > कं ब्रह्म खं ब्रह्म (छा.उ.४.१०.३), 
@@ -604,6 +778,13 @@ title = "०५ शेषत्वम्"
 
 "आनन्दो ब्रह्म"  
 ब्रह्म आनन्दस्वरूप है, 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+449
+
+'ओ द्विजोत्तमा! पापपुण्यमुलनुनवे नरकमु स्वर्गमु अनु पेरुलनु पॊंदियुन्नवि. ऒके वस्तुवु दुःखमुनकुनु, सुखमुनकु नु, ईर्ष्यकुनु, कोपमुनकुनु कारणमगुचुन्नदि. कनुक 'वस्तुवु' वस्तुवुग नॆक्कडुन्नदि?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -625,6 +806,11 @@ title = "०५ शेषत्वम्"
 
 "सत्यं ज्ञानमनन्तं ब्रह्म"  
 ब्रह्म निर्विकार ज्ञानस्वरूप है एवं अपरिच्छेद्य है। 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+केवलमु सुखरूपमुगनो, केवल दुःखरूपमुगनो ए वस्तुवु वस्तुवुग ऎट्लुन्नदि? केवलमु पुण्य पापात्मकमगु कर्ममुनुबट्टि मात्रमे आ वस्तुवु सुखमुगनो, दुःखमुगनो उन्नदनि यर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -654,6 +840,31 @@ title = "०५ शेषत्वम्"
 किन्तु कर्मकृत औपाधिक सुखत्व ही रहता है  
 वह भी एवं अस्थिर हैं ।  
 ये श्लोक विष्णुपुराण के हैं कि-  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+As the Venerable Lord put it: "When a man serves Me through unerring devotion to bhakti, he will pass beyond the gunas and become Brahman.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(i. e.) by all who understand the true nature of the soul, the only person to be served is Purushottama, As Bhagavan Himself says:- [[218]] "He who adores me exclusively by means of bhakti yoga — he will pass beyond the gunas (of prakriti) and attain moksha.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Lord says:— ‘He who serves me, following the path of undivided Bhakti, transcends these qualities (of Prakriti) and will attain self-realization (Gita 14: 26)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ई विधमुग अनेक व्यक्तुलनु पुरस्करिंचुकॊनि (चूचिनप्पुडु) ऒकनि सुखमे, ऒकनिकि दुःखमगुचुन्नदि, अनि अव्यवस्थनु (निश्चय मु लेकपोवुटनु) प्रतिपादिंचि, ऒके व्यक्ति यंदुकूड सुखदुःखमुल व्यवस्थ लेदनि चॆप्पिनाडु- 'अदिये प्रीतिकॊरकै मरल दुःखकारणमगु चुन्नदि. अदिये कोपकारणमै, ऎंदुवलन मरल प्रसन्नतकु कार णमगुचुन्न दो—अंदुवलनने ए ऒक्क वस्तुवुनु दुःखात्मकमुगानि, सुखात्मकमुगानि कादु'. अनि, प्रति वस्तुवु, सुखदुःखात्मकमगुट कर्ममुनुबट्टियेकानि, वस्तु स्वभावमुनुबट्टिकादु, कनुक कर्ममु तॊलगिपोगने_अदियु तॊलगिपोवुचुन्नदि.
+
+मू॥ यत्तु 'सर्वं परवशं दुःखम्' इत्युक्तम्, तत् परम. पुरुषव्यतिरिक्तानां परस्पर शेष शेषभावाभावात्, तद्-- व्यतिरिक्तं प्रति शेषता, दुःखमेव इत्युक्तम् | 'सेवाश्व- वृत्ति राध्याता' इत्यत्य्रा 2 पि अनेव्य सेवा श्ववृत्ति रेव इत्युक्त म्। ‘सह्याश्रमैः सदोपास्यः नमस्ते॥ एक एवतु' इति सर्वैः आत्मयाथात्म्य विद्भिः सेव्यः पुरुषोत्तम एकएवँ यथोक्तं भगवता-
 </details>
 
 <details><summary>मूलम्</summary>
@@ -688,6 +899,11 @@ title = "०५ शेषत्वम्"
 [[३२४]]  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+29
+</details>
+
 <details><summary>मूलम्</summary>
 
 नरकस्वर्गसंज्ञे वै पापपुण्ये द्विजोत्तम ।  
@@ -712,6 +928,12 @@ title = "०५ शेषत्वम्"
 कर्म के अनुसार वस्तु सुख दुःख आदि का कारण बनती है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+450
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 सुखदुःखाद्येकान्तरूपिणो वस्तुनो वस्तुत्वं कुतः । 
@@ -724,6 +946,11 @@ title = "०५ शेषत्वम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मांचयो व्यभिचारेण भक्तियोगेन सेवते |
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -757,6 +984,11 @@ title = "०५ शेषत्वम्"
 ऐसी बात नहीं है क्योंकि देखने में आता है कि -  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+न गुणान् समतीत्यैतान् ब्रह्मभूयायकल्पते॥ इति ।
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमनेकपुरुषापेक्षया कस्यचित्सुखमेव कस्यचिद्दुःखं भवतीत्यवस्थां प्रतिपाद्य, एकस्मिन्नपि पुरुषे न व्यवस्थितमित्याह –
@@ -787,6 +1019,11 @@ title = "०५ शेषत्वम्"
 न सुखात्मक ही है।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 'परुलकु वशपडियुंडुट अंतयु दुःखमु' अनियनुट एदि कलदो - अदि परमपुरुषुनिकंटॆ वेरैनवारिलो परस्प रमु शेषशेषि भावमु (स्वामि-दासभावमु) लेदु कनुक, परमात्म कंटॆ वेरै सवारिनि उद्देशिंचि 'शेषुडु' (दासुडु) अगुट दुःखमेननि चॆप्पबडिनदि. ‘सेव-शुनकप्रवृत्ति यनि चॆप्पबडिनदि' अनुचोटुन कूड सेविंपरानिवानि सेव श्ववृत्ति ये (शुनक प्रवृत्तिये अनि चॆप्पबडि नदि. 'आ परमात्म ऒक्कडे सर्वाश्रममुलचेतनु (ह्मचर्य गार्हस्थ्यादि सर्वविधमुलगु आश्रममुल परिग्रहिंचिन वारिचेतनु) ऎल्लप्पुडु अंदरिचे सेविंपदगियुन्नाडु' अनि आत्मयॊक्क वास्तव स्थितिनॆरिगिन वारंदरिचेतनु सेविंपदगिनवाडु पुरुषोत्त मुडगु श्रीम न्नारायणुडॊक्कडे! भगवंतुनिचे (श्रीगीतलो) निट्लु चॆप्पबडिनदि - (- 14/26)
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदेव प्रीयते भूत्वा पुनर्दुःखाय जायते ।  
@@ -813,6 +1050,11 @@ title = "०५ शेषत्वम्"
 किंतु कर्म के कारण ही वस्तु सुखात्मक या दुःखात्मक बनती है।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'ऎव्वडु स्थिरमैन भक्तियोगमु नाश्रयिंचि नन्नु सेविंचु चुन्नाडो वाडे सत्त्वरजस्त मस्सुलनु प्राकृतगुणमुलदाटि ब्रह्म भावमुनु पॊंद समर्थुडगुनु' अनि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति सुखदुःखात्मकत्वं सर्वस्य वस्तुनः कर्मकृतं न वस्तुस्वरूपकृतम् । 
@@ -831,6 +1073,11 @@ title = "०५ शेषत्वम्"
 
 कर्म पूर्ण रीति से जब मिट जायगा,  
 तब वस्तु न सुखात्मक बनेगी न दुःखात्मक ही।+++(5)+++
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ इयमेव भ क्ति रूपा सेवा 'ब्रह्मविदाप्नोतिपरम्' 'तमे. पं विद्वानमृतइह भवति' 'ब्रह्मविद् ब्रह्मैव भवति' इत्यादिषु वेदनशब्देन अभिधीयते इत्युक्तम् | 'यमैवेष वृणुते तेनलभ्यः' इति विशेषणात् 'यमै‘वेषवृणुते' इति भगवता वरणीयत्वं प्रतीयते॥ वरणीयश्च प्रिय तमः, यस्य भगवति अनवधिकातिशया प्रीति जायते स एव भगवतः प्रियतमः| तदुक्तम्-भगवतैन--प्रियो- हि ज्ञानिनोऒत्यर्थमहं, सचममप्रियः' इदि तस्मात्
 </details>
 
 <details><summary>मूलम्</summary>
@@ -880,6 +1127,12 @@ title = "०५ शेषत्वम्"
 उन सेव्य पुरुषों की सेवा कुत्ते की जविका के समान है।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+451
+</details>
+
 <details><summary>मूलम्</summary>
 
 सेवा श्ववृत्तिराख्याता इत्यत्राप्यसेव्यसेवा श्ववृत्तिरेवेत्युक्तम् । 
@@ -906,6 +1159,11 @@ title = "०५ शेषत्वम्"
 इससे सिद्ध होता है कि  
 ठीक प्रकार से आत्मस्वरूप को जानने वालों को  
 श्रीभगवान की सेवा करना चाहिये ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+परथ क्ति रूपापन्न वेव वेदनं तत्त्वतो भगवत् प्राप्ति साधनम् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -943,6 +1201,11 @@ title = "०५ शेषत्वम्"
 उसे परिशुद्धात्मस्वरूपानुभव प्राप्त होता है । 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+यथोक्त ं भगवताद्वैपायनेन मोक्षधर्वे सर्वो- पनिषद्वाभ्यानरूपम्
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं भगवता-
@@ -975,6 +1238,34 @@ title = "०५ शेषत्वम्"
 अर्थात् ब्रह्म को जानने वाला परब्रह्म को प्राप्त होता है,  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^299_808] This service in the form of bhakti is denoted by the word for "knowing" in the śrutis: "He that knows Brahman attains the Most-High,[^299_809] “"He that knows this, becomes immortal,[^299_810] knowing Brahman he becomes Brahman,"[^299_811] etc From the specifying text: "He whom He chooses may attain Him, "[^299_812] we understand from the clause: "whom He chooses" that one must be elected and that the most beloved one is elected.
+[^299_808]: 808. BhG. 14, 26.
+[^299_809]: 809. TaittUp. 2, 1.
+[^299_810]: 810. TaittAr. 3, 1, 3.
+[^299_811]: 811. MundUp. 3, 2, 9 (so yo ha vai tat paramam) brahma veda brahmaiva bhavati.
+[^299_812]: 812. MundUp. 3, 2, 3.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This adoration or bhakti, which is a form of service, is expressed by the word 'know' (vedana) in such texts as:- "He who knows Brahman attains the Supreme. " "Having known Him in this way, he becomes immortal. " This has already been explained. In the sruti text: "He *whom this (Brahman) chooses-by him alone can He be attained," from the qualification it is evident that the person should be capable of being chosen (or should deserve being chosen). He who deserves to be chosen should be dearest. Dearest to Bhagavan is he who has boundless and unsurpassed love to Him.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It has already been elucidated that It is only this service of the form of Bhakti that is spoken of as knowledge in the texts, ‘One who knows Brahman attains the Highest (Tai. 2:1)’, ‘He who knows him becomes immortal here (Pu.Suk. 20)’ and ‘He who knows Brahman becomes Brahman (Mu.3:2:9)’. In the other text qualifying this knowledge, ‘This atman is attained by one, whom he chooses’, the clause, ‘whom he chooses’ conveys the idea of the seeker becoming an object of choice to the Bhagavan. He comes to be chosen, who is the object of greatest love.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'न संदृशेतिष्ठतिरूपनु व्य
+</details>
+
 <details><summary>मूलम्</summary>
 
 इयमेव भक्तिरूपा सेवा ब्रह्मविदाप्नोति परम् (तै.उ.आ.१.१), 
@@ -993,6 +1284,17 @@ title = "०५ शेषत्वम्"
 
 "तमेवं विद्वानमृत इह भवति"   
 उस परमपुरुष को इस प्रकार जानने वाला साधक मुक्त हो जाता है  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So Bhagavan says:- man "I am, indeed, dear to the jnani, the who has knowledge or wisdom and he too is dear to me".
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+न चक्षुषा पश्यति कश्चनैनम् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1018,6 +1320,17 @@ title = "०५ शेषत्वम्"
 अर्थात् ब्रह्म के अत्यन्त समान बन जाता है ।+++(4)+++  
 
 इन वचनों में ज्ञान वाचक वेदनशब्द से उपर्युक्त भक्ति ही कही गई है । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Gita: 7—7, Therefore, only that knowlege or vedana which has reached the intensity of supreme devotion (or parabhakti) is, in reality, the means of attaining Bhagavan. The same teaching is conveyed by Bhagavan Dvaipayana (Vyasa) in his Moksha Dharma, which is, as it were, a commentary on all the Upanishads: He His (Brahman's) form does not appear before our sight and no one can see Him with his eyes.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+भक्त्याचधृत्याच समाहितात्मा ज्ञानस्वरूपं परिपश्यतीह॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1056,6 +1369,29 @@ title = "०५ शेषत्वम्"
 अर्थात् उसको भगवान मिलते हैं।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The most beloved of the Lord is he in whom boundless and absolute love for the Lord has been inspired: this is stated by the Lord in: "For I am exceed- ingly beloved of the knower and he is beloved by Me.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+who has attained peace of mind by his firmness (dhriti) sees Brahman, who is of the nature of jnana by his devotion (bhakti).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He becomes the object of greatest love to the Lord in whom has arisen supreme love for the Lord.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इति। धृत्या समाहितात्मा, भक्त्या पुरुषोत्त मं पश्यति साक्षात्करोति, प्राप्नोति इत्यर्थं 'भक्त्यात्वनन्य याशक्यः' इत्यनेन ऐकार्थ्यात् : भक्तिश्च ज्ञान विशेष ए वेति सर्वमुपपन्नम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 यमेवैष वृणुते तेन लभ्यः (मु.उ.३.२.३)  
@@ -1081,6 +1417,17 @@ title = "०५ शेषत्वम्"
 वही श्रीभगवान का वरणीय है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+The meaning is that he who has attained mental peace by his firmness * Mundaka Upanishad: 3-3.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ई भक्ति रूपमगु सेवये 'ब्रह्ममुनुपासिं चिनवाडु परमुनु पॊंदुनु' 'आ परमात्मनुपासिंचिनवाडु इक्कडे अमृतत्वमुनु पॊंदुनु' 'ब्रह्ममुनुपासिंचिनवाडु ब्रह्मात्मकुडे यगुनु" मुन्नगु स्थलमुललो वेदनमनु शब्दमुचे चॆप्पबडुचुन्न दनि (पूर्वमे) चॆप्पबडिनदि. 'ऎव्वनिनी परमात्म वरिंचुनो वानि चेतने पॊंदबडुनु' अनि विशेषणमुनलो.. 'ऎव्वनिवरमात्म्यवरिंचु नो' अनि भगवंतुनिचे सरिंचदगियुंडुट तॆलियुचुन्नदि. वरिंप दगिनवाडु अत्यंत प्रेमास्पदुडु, ऎव्वनिकि भगवंतुनियंदु निर तिशयमु अपारमुनैन प्रीतिपुट्टुनो वाडे भगवंतुनकु 'अत्यंत प्रियुडु' अनि. कनुक परभक्ति रूपमुगा नेर्पडिन 'वेदनमु' (उपासनमु) वास्तवमुग भगवंतुनिपॊंदुटकु साधनमु (उपा यमु).
+</details>
+
 <details><summary>मूलम्</summary>
 
 वरणीयश्च प्रियतमः । 
@@ -1103,6 +1450,17 @@ title = "०५ शेषत्वम्"
 उत्तर यह है कि  
 जो श्रीभगवान में अपार प्रेम करता है,  
 वह श्रीभगवान का प्रिय होता है । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[219]] of discipline (dhriti) will see Purushottama by his bhakti or devotion.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+भगवानुडगु कृष्णद्वैपायनुनिचे - मोक्षधर्ममुन (भारत
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1138,6 +1496,18 @@ title = "०५ शेषत्वम्"
 श्रीभगवान उसको चाहेंगे तथा उसको मिलेंगे ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+It means the same as the sentence, "By exclusive devotion He can be attained.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+452
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदुक्तं भगवता
@@ -1166,6 +1536,23 @@ title = "०५ शेषत्वम्"
 वास्तव में भगव्याप्ति का साधन है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+As bhakti or devotion is only a form of knowledge.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Bhagavan says, ‘I am ineffably dear to the man of knowledge and he is also dear to me (Gita, 7: 17)’. Therefore in reality, only knowledge that is of the nature of supreme Bhakti is the means for attaining the Bhagavan.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+चॆप्पबडिनदि. आ पर
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मात्परभक्तिरूपापन्नमेव वेदनं तत्त्वतो भगवत्प्राप्तिसाधनम् । 
@@ -1183,6 +1570,17 @@ title = "०५ शेषत्वम्"
 
 श्रीभगवान वेदव्यास महर्षि ने मोक्षधर्म में  
 सर्व उपनिषदों के व्याख्यान के रूप में यह कहा है कि-
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+all that has been said here is appropriate. Note:-The first half of the sloka in Moksha Dharma (Mahabharata) is identical with a passage found in Kata Upanishad. The second half of the sloka might, at first sight, appear to mean, "He who has attained peace of mind by dhri'i and bhakti will see Brahman who is of the nature of knowledge".
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ऎव्वडुनु कंटिवे चूड
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1209,6 +1607,17 @@ title = "०५ शेषत्वम्"
 कोई भी मनुष्य चतु से श्रीभगवान को देख नहीं सकता । 
 किंतु धृति से मन को जीतने वाला साधक  
 भक्ति से ज्ञानस्वरूप श्री भगवान का साक्षात्कार करता है ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+But Sri Ramanuja has interpreted it differently, because bhakti alone is declared in the Sastras to be the means of attaining Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुन) निखिलोपनिषत्तुल व्याख्यानमुग निदि मात्मयॊक्क रूपमु ऎदुट अगुपिंपदु. जालडु. 'धृतिचे' (इंद्रिय निग्रहमुचे) मनस्सुनु निलुवरिंचिन वाडै, भक्तितो ज्ञानस्वरूपुनि (परमात्मनु) इक्कडे चूचुचुन्ना
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1248,6 +1657,33 @@ title = "०५ शेषत्वम्"
 हे अजुन अनन्य भक्ति के द्वारा मेरा ज्ञान, साक्षात्कार और मेरी प्राप्ति प्राप्त हो सकते हैं।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^299_813] Therefore it is knowledge which has risen to superior bhakti that is really the means of attaining the Lord, as the lord Dvaipayana declares in the Mokşadharma by way of comment upon all the Upanisads: "His form is not to be beheld and no one perceives Him with the eye, only he who has concentrated on his soul espies - by bhakti and discrimination[^299_814]- the proper form of know- ledge in this life,"[^299_815] i.e, after having realized one's own soul by discrimina- tion, one sees the Supreme Spirit by bhakti, sc one has immediate presenta- tion of Him, attains Him: this follows because the meaning is the same as in the text: "...but by exclusive bhakti can I..."[^299_816] Since bhakti is taken as a form of cognition, everything is established.
+[^299_813]: 813. BhG. 7, 17.
+[^299_814]: 814. dhrti- "discrimination" as according to R.. GBh. ad 6, 25 where he glosses buddhya dhrtigṛhitaya by vivekaviṣayaya.
+[^299_815]: 815. MBh. 12, 230, 68 cd-69 ab (Kumbhakonam ed.).
+[^299_816]: 816. BhG. 11, 54 bhaktyä tu ananyaya sakya aham evamvidho 'rjuna/jñātum drastum ca tattvena praveṣṭum ca parantapa //
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Concluding Sloka: There are some great men who can distinguish between what is essential and what is not, who are free from rancour, and are guided only by the pramanas. It is for them that this Vedartha Sangraha has been written. Appendix. (See page 144) The Anuvaka called "Uttara Narayananu vaka" and the eight riks beginning with Hiranyagarbha':- From the waters and the essence of the earth (prithivi), all creation arose as the work of the Creator of the Universe. The Creator of the world assigned to every (created) thing, its peculiar form (and so also its attributes) and pervaded all things. Therefore, I knew, at the very beginning, that the Universe was for the fulfilment of His purposes. I know this Supreme Person (Purusha) who is radiant in form like the sun and who dwells in the region beyond tamas (i. e., the world of prakriti or matter). He who knows Him to be of this nature (as described in the anuvakas) becomes immortal even here (i. e.) enjoys the bliss of Bhagavan even in this state of samsara. There is no other way or means of attaining Him (than that indicated here). Prajapati moves about in the womb (of the Universe). Though He is never born as the result of karma (and is therefore changeless), He is born in many forms (as avatars); the wise have a comprehensive understanding of the cause of His being born. The gods like Brahma and Rudra, whose bondage and release are dependent on His lila, aspire to the abode of the Marichis (i. e.) the eternal Suris). Note:-Prajapati here refers not to Brahma but to the Supreme Being Narayana. I bow to that Splendour which is revealed in the Vedas (and surrender myself and everything that is W [[221]] mine to Him) to Him who burns (the Asuras and the Rakshasas), for the sake of the devas, who ever stands before them to remove their sufferings and to reveal Himself, and who was born for the sake of the gods (as avatars). manifestation of The Devas, who rose to a their real nature resembling the light of Brahman, offered, of old, their adoration to Him (by saying namas). The student of the Vedas who comes to know of the potency of this adoration-to him, (even) the gods (like Brahma and Indra) become subject. (O Lord) The goddess of the earth and Lakshmi are Thy consorts. Day and night are Thy sides; Thy form or body is the stars and the Asvins are Thy palates (upper and lower); vouchsafe unto us whatever is desired (by us); grant us this (Thy feet); give us everything. The Eight Riks beginning with the word 'Hiranyagarbha. Before (creation), Hiranyagarbha (He who is in the womb or centre of the region beautiful and resplendent like gold) existed (in His divine abode). After creation, He became the sole Lord of all created beings.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Bhagavan Dvaipayana has enunciated this truth in the Moksa-dharma and has thereby furnished a commentary on the whole of the Upanishads. He says:— ‘His form does not fall within the range of perception. No one sees him with his eyes. He, whose mind has been brought to the state of samadhi by determined effort, sees him who is of the nature of knowledge, through Bhakti’. The meaning is that one who by determined effort fixes his whole mind on the supreme Purusha, sees him through Bhakti. Here ‘seeing’ means direct perception, and ‘direct perception’ means attainment. It is thus that the passage would be one in meaning with the Lord’s declaration, ‘I am attainable only through undivided Bhakti (Gita, 11:54)’. Bhakti, therefore is only a special form of knowledge.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+डु' अनि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 धृत्या समाहितात्मा भक्त्या पुरुषोत्तमं पश्यति साक्षात्करोति – प्राप्नोतीत्यर्थः भक्त्या त्वनन्यया शक्यः (भ.गी.११.५४) इत्यनेनैकार्थ्यात् ।
@@ -1271,6 +1707,23 @@ title = "०५ शेषत्वम्"
 अज्ञान से संसार होता है।  
 ज्ञान से मोक्ष होता है-  
 भी संगत हो जाता है । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He supported the earth and the heavens and to that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him): 2.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+thus the explanation is complete and satisfactory.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+धृतिचे मनस्सुनु निग्रहिंचिनवाडै (आत्मयनगा मनस्सु) भक्तितो भगवंतुनि पुरुषोत्तमुनि चूचुचुन्नाडु. साक्षात्करिंचु कॊनुचुन्नाडु (अनगा) पॊंदुचुन्नाडनि यर्थमु. 'अनन्यमगु भक्ति चे पॊंददगिनवाडु' अनुवाक्यमुतो एकार्थत्वमुन्नदिकदा! भ क्ति यनगा ऒकानॊक ज्ञानमे कनुक अंतयु कुदुरुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>

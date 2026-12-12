@@ -29,6 +29,32 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 तो भी सिद्ध ब्रह्म का विचार युक्त ही सिद्ध होता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^270_621] So the text "He that knows Brahman attains the Most-High"[^270_622] would teach the attainment of Brahman, viz as the reward that specifies the quali- fied subject to the thing to do in worshipping Brahman, and would be equi- valent to: "He who aspires to attain the Most-High should know Brahman: " the proper form and the properties of Brahman, which in this text are under- stood to be the end to be attained, would be established because they sub- serve the purpose of the thing to do;
+[^270_621]: 621. TaittS. 2, 6, 10, 2.
+[^270_622]: 622. TaittUp. 2, 1, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+विस्तारः (द्रष्टुं नोद्यम्). Note:-The original is too condensed and presumes too deep a knowledge of Mimamsa on the part of the reader to be easily understood. So the translation had to be made explanatory. For instance, the text, > "The man who knows (meditates upon) Brahman attains the Supreme" really enjoins that the man who wants to attain the Supreme should meditate on Brahman. So the attainment of Brahman which is an attribute (viseshana) of the person who is concerned with the meditation of Brahman is here declared to be the fruit of the meditation. In this, the essential nature of Brhman (svarupa) which appears as the object of attainment and all its attributes are established only as being related to the thing to bo done. And comprised within it, such things as Brahman's creatorship of the world, Brahman's being the cause of its destruction and Brahman's being the support and the inner soul of the world -all these (both what has been said and what has not been said) are established.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To explain: in the text, ‘One who knows Brahman attains the Highest (Tai. 1)’ the attainment of Brahman is promised as the fruition, accruing to one who fulfils the injunction to meditate on Brahman. It means that one who is desirous of the Highest, must seek to know Brahman. Brahman is presented here as that which is to be attained.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+कत्वशक्त ्यवधारणं कर्तव्यमितिकिमियं राजा सिद्ध
+- वस्तुषु शब्दस्यबोधकत्वशक्ति ग्रहणम् अत्यन्त सुकरम् | तथाहि... केनचित् हस्त चेष्टादिना --- 'अपवरकेदंडः स्थितः' इति देवदत्ताय ज्ञापयेति प्रेषितः कश्चित् तद्ज्ञापने
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च कार्यार्थ एव व्युत्पत्तिर् अस्तु । 
@@ -191,6 +217,12 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+361
+</details>
+
 <details><summary>मूलम्</summary>
 
 वेदान्तवाक्यान्यप्युपासनविषयकार्याधिकृतविशेषणभूतफलत्वेन  
@@ -228,6 +260,14 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+प्रवृत्त ः. 'अपवरके दंडः स्थितः ' इति शब्दंस्त्रयुक्ते। मूशवत् हस्त चेष्टामिमां जानन् पार्श्वस्थोसैन्यः प्र्रागव्युत्पन्नोऒपि एत्तस्यार्थस्य बोधनाय ‘अपवर `के दंडःस्थितः' इत्यस्य शब्दस्य प्रयोगदर्शनात् 'अस्य अर्थस्य अयंकद्दो बोधकः' इति जानाति इति किमत दुष्करम् |
+
+तथा_बालः 'तातो यम्' 'इयमंबा' 'अयं मातुलः' ‘अयं मनुष्यः' 'अयं मृगः' 'चंद्रो 2 यम्' 'अयं सर्प:' इति मातापितृप्रभृतिभिः शनैः शनैः अंगुल्यानिर्देशन तत्र तत बहुशः शिक्षितः. तै रेवशट्टॆः तेष्वश्लेषु स्वात्मनश्च बुद्ध्युत्पत्ति ंदृष्ट्वा, तेष्वर्थेषु तेषांशब्दानाम् अंगुल्या निर्देशपूर्वक प योगः संबंधान राभावात् संकेतयितृ पुरुषाज्ञाना च्चणोधकत्वनिबंधनः इतिकमेणनिश्चित्य, पुनरपि - ‘अस्यशब्दन्य अयमर्थः” इति पूर्ववृत्तैः शिक्षितः सर्व - शब्दाना मर्थमवगम्य
+मर्थमवगम्य स्वयमपि
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि 
@@ -258,6 +298,14 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 ब्रह्म के स्वरूप और अन्यान्य विशेषों का वर्णन करने वाले उपनिषद् वाक्य  
 कार्य के लिये अपेक्षित अर्थ का प्रतिपादक होते हैं ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+स्वयमपि सर्ववाक्यजातं. प्र्रयुक्ते | एवमेव सर्वपदानां स्वार्थाभिधायित्वं, संघात विशेषाणांच यथावस्थित संसर्गविशेषबोधकत्वं च जानाति इति 'कार्यार्थे एव व्युत्पत्ति ः' इत्यादि - निर्बंधो निर्निबंधनः॥
+-FTGI
+
+अनुवादमु:- इच्चट (समाधानमु) चॆप्पबडुचुन्नदि-पुरु षुलनु प्र्रनर्तिंपजेयु वाक्यमुलयॊक्क व्यवहारमंदे (क्रिया रूपमगु कार्यमंदे) शब्दमुलकु अर्थबोधकत्वशक्तिनि निश्चयिंपवल युननुनदि राजाज्ञ याः (क्रिय कंटॆ वेरैन) सिद्धिवस्तुवुलयंदु (कीयकंटॆ शब्दमुनकु बोधकत्वशक्तिनि (अर्थमुनु बोधिंचुटकुवलसिन शक्तिनि
 </details>
 
 <details><summary>मूलम्</summary>
@@ -310,6 +358,13 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 उसका विचार भी कर्तव्य सिद्ध होता है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+362
+
+तॆलियजेयुमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदन्तर्गतम् एव जगत्स्रष्टृत्वं संहर्तृत्वम् आधारत्वम् अन्तरात्मत्वम् इत्याद्य् उक्तम् अनुक्तं च सर्वम् इति न किंचिद् अनुपपन्नम् ।
@@ -357,6 +412,13 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 अपेक्षित होने से  
 प्रामाणिक सिद्ध होते हैं ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+H
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -409,6 +471,12 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 यह द्रविड भाष्यकार का कथन है । 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ग्रहिंचुट मिक्किलि सुलभमु. ऎट्लनगा - ऒकानॊकव्यक्ति चे चेतिनि कदुपुट मुन्नगु चेपादुलचे-'गदिलो कर्रकलदु' अनि देवदत्तुनिकि अनि पंपबडिनवाडै वेरॊकडु ई विषयमुनु तॆलियजेयुटकुद्यमिंचिनवाडै, 'गदिलो कर्रकलदु' अनु शब्दमुनु प्रयोगिंचुनु. मूगवानिवलॆ ई चेतिनि कदुपुट मुन्नगु हस्त चेष्टनु तॆलिसिकॊनि प्रक्कनुन्न मरियॊकव्यक्ति (मूडववाडु) पूर्व मीविषयमॆरुगनिवाडै नप्पटिकिनि (ई शब्दमुल यर्थमु नॆरुगनिवा डै नप्पटिकिनि)—ई विषयमुनु तॆलियजेयुटकु 'गदिलो कर्रकलदु' अनु शब्दमुयॊक्क प्रयोगमुनु चूचिनवाडगुटचे - 'ई अर्थमुनकु ई शब्दमु बोधकमु (अनगा ई यर्थमुनु ई शब्दमु बोधिंचुनु) अनि तॆलिसिकॊनुचुन्नाडु. कनुक इक्कड कष्टमेमुन्नदि?
+-
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं द्रमिडभाष्ये ऋणं हि वै जायत इति श्रुतेर् इत्य् उपक्रम्य यद्य् अप्य् अवदानस्तुतिपरं वाक्यं तथापि नासता स्तुतिर् उपपद्यत इति । 
@@ -450,6 +518,12 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अट्ले (पूर्वमु प्रदर्शिंपबडिन मूडवव्यक्ती वलॆने (ऒक) बालुडु ‘ईयन तंड्रि' 'ईमॆ अम्म' 'ईयन मेनमाम' 'वीडु मनुष्युडु' 'इदि मृगमु' 'इदि चंद्रबिंबमु' 'अदि पामु' अनि तल्लि, तंड्रि मुन्नगुवारिचे शब्दमुल प्रयोगिंचुटद्वारा मॆल्लमॆल्लगा वेलितो चूपिंचुटचे आयायि अर्थमुलंदु चाल सारुलु शिक्षिंपबडिनवाडै (नेर्पबडिनवाडै), आ शब्दमुलचेतने (तल्लि दंड्रुलचे पलुकबडिन शब्दमुलचेतने) आ यर्थमुलयंदे (तल्लि दंड्रु लचे व्रेळ्ळतो चूपबडिन अर्थमुलयंदे) तनकुनु अर्थमु तॆलियु टनु कनुगॊनि, - आयायि अर्थमुलंदु आयायि शब्दमुल व्रेळ्ळतो निर्देशिंचुटद्वारा प्रयोगिंचुट अनुनदि, वेरॊक संबंधमु लेदु कनुकनु, ई शब्दमुकिदि यर्थमनि बोधकत्वशक्तिनि निर्णयिंचिन पुरुषु डॆव्वडो तॆलियदु कनुकनु, (इदि केवलमु) आयायि शब्दमुल कायायि अर्थमुलबोधिंचु शक्तियुंडुटवलन कलिगिनदनि, क्रम मुगा निर्णयिंचि, मरल 'ई शब्दमुनकिदि यर्थमु' अनि वॆनुकटि पॆद्द लचे नेर्पबडिनवाडै, अन्नि शब्दमुल यर्थमुलनु तॆलिसिकॊनि, तनंत
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतद् उक्तं भवति सर्वो ह्य् अर्थवादभागो देवताराधनभूतयागादेः साङ्गस्याराध्यदेवतायाश् चादृष्टरूपान् गुणान् सहस्रशो वदन् सहस्रशः कर्मणि प्राशस्त्यबुद्धिम् उत्पादयति । 
@@ -477,6 +551,25 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 इस उद्देश्य की पूर्ति के लिये  
 अथवाद गुणों की सत्यता को भी सिद्ध करते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+this would include all His properties— of being creator, destroyer, substratum, immanent soul etc, of the world—, so nothing would be disproved anyway.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Its nature and characteristics are all described existentially, as supplementary to the action of meditation enjoined. Included in that body of existential knowledge, are the truths that Brahman is the creator of the world, the destroyer of it, the ground of the world, the inner soul of it and all the other truths both previously mentioned and unmentioned. Thus even as subsidiary to the imperative prescribing meditation, all the existential propositions of the Vedanta, retain validity and significance. Therefore, the contents of texts, be they hymns or explanations, get, established as subsidiary to injunctions provided they are special (apurva) to them and are free from contradiction.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+363
+
+तानुग समस्त वाक्यसमुदायमुनु प्रयोगिंचुनु. इट्ले अन्नि पदमुलु तमतमयर्थमुल बोधिंचु लक्षणमु कलवनियु, पद समुदायमुलु अक्कड वास्तवमुगनुन्न परस्परसमन्वय विशे षमुनु बोधिंचुट लक्षणमुगा कलवनियु तॆलिसिकॊनुचुन्नाडु. कनुक, 'कार्यरूपमैन क्रियारूपमैन) अर्थमंदे व्युत्पत्ति (शब्द मुलकु बोधकत्वमु) कलदनि' निर्बंधिंचुट निर्हेतुकमेयगुनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -514,11 +607,6 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनयैव दिशा सर्वे मन्त्रार्थवादावगता अर्थाः सिद्धाः ।
-</details>
-
 <details><summary>नीलमेघः - निगमनम्</summary>
 
 इस प्रकार प्रतिपादन करके  
@@ -541,5 +629,36 @@ title = "०२ शब्दस्य साध्य-परत्वेऽप�
 श्रीरामानुजस्वामी जी ने ब्रह्म की सिद्धि की व्याख्या की है । 1  
 [[२६०]]  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§118. Such being the case, all the objects included in mantras and arthavādas that are not incompatible and are unprecedented[^270_623] are establish- ed because they subserve, or are accessory to, the vidhis or injunctions.
+[^270_623]: 623. apurva-. So it is declared in Dramida's commentary, from "on the strength of the śruti *ṛṇam hi vai jāyate*” onwards: "the text has the function of praising the cutting; however, no praise is possible if the object be non-existent: "[^270_624] in other words: the entire division of exegetical texts or arthavada, which in a thousand ways describes the previously unknown qualities of yaga etc, as propitiations of deities, gives in a thousand ways rise to the knowledge[^270_625] that the object of the act is praiseworthy, whereas no such knowledge would arise if these arthavādas did not exist.
+[^270_624]: 624. cf. Appendix § 2, Fr. III.
+[^270_625]: 625. It would seem that the point which R. makes here would not be disputed by Prabhakara, as far as Jha's evidence goes: at the most he would dispute the deno- tativeness or expressiveness of those arthavadas which cannot be connected with a vidhi or injunction. Hence follows that they inform us of the real existence of qualities, so as to give rise to the knowledge that the object of the act is praiseworthy. Hence follows again that in this very manner all the objects, known through mantras and arthavādas, are proved to exist.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+There is nothing in this that is against reason. Since this is so, whatever is said in all the mantras and arthavadas becomes established as being related to the thing to be done (namely, the meditation), provided it is not opposed (aviruddha) [[173]] to other sources of valid knowledge (pramana) and provided it cannot be established (by other sources of valid knowledge) (aprapti). So has it been said in the Dramida Bhashya :- > "Beginning with the Sruti text *(on avadana), > the Bhashya proceeds to say, > "Though this text is in praise of avadana, > the praise cannot be true, > if it tells us of what does not exist". Note : (Avadana is from the root do (दो) to cut (with the preposition ava.) To explain:- > "It is well-known that all arthavada passages > inspire (one) with a knowledge of the excellence of the enjoined karma by praising, in a thousand ways, > the qualities of the sacrifice and the like, > which are of the nature of the worship of (certain) deities > with their supplementary rites (anga) > and, likewise, of the unseen qualities of the deities worshipped. > > If these qualities do not exist in reality, > there will be no knowledge of the excellence of the karma (sacrifice). +++(5)+++ > Therefore to produce this knowledge of its excellence, > the arthavada passages must afford a knowledge > of only such qualities as really exist. > On the same line of reasoning, > it would follow that what is said in the mantras, too, should be considered as true. > The Sruti referred to in the Dramida Bhashya means, man is born with three debts (Rina), that to his ancestors, that to the gods and that to the Rishis. If a sacrificer cuts a slice from the heart of the animal slain for the sacrifice and makes of it an offering in the fire, all his three debts will be cut off (i. e.) discharged;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The commentary of Dramida concurs with this standpoint: Commencing with the reference to the Shruti, ‘The debt is born’, it states, ‘Though the sentence is a praise of sacrificial offering it cannot praise, if false’. The meaning of the comment is this: All the explanatory (i.e., laudatory) portions of the Vedas praise the virtues of the sacrifices, with the full complement of their limbs, the sacrifices being acts of worship offered to gods. They also praise the virtues of the gods so worshipped. The virtues praised are such that they are not open to ordinary means of knowledge. The explanations praise the virtues of the sacrifices and gods a thousandfold. The purpose of such praise is to create the idea of the worthiness of the religious action prescribed. If the virtues extolled do not actually exist, the idea of the worthiness of the said action will not ensue. So the explanatory passages, if they have to succeed in creating the idea of the worthiness of the actions prescribed, must, of necessity, affirm and teach the reality of the virtues praised. On these lines the truth of all hymns and laudatory explanations gets proved.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पै ग्रंथमुनु बट्टि क्रियतो लेक कार्यमुतोकूडिन अर्थमुने शब्दमुलु बोधिंपवलयुननु प्राथाकर मीमांसकुल मतमु सरिकादनियु, क्रियतो संबंधमुलेनि केवलार्थमुलुकूड अनगा, अम्म, नान्न, मेनमाम, चंद्रुडु मुन्नगु विडिविडि अर्थमुलुकूड बोधिंपबडवच्चुननियु भगवद्रामानुजुलु स्पष्टपरिचि
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनयैव दिशा सर्वे मन्त्रार्थवादावगता अर्थाः सिद्धाः ।
 </details>
 </details>

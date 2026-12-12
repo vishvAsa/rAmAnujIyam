@@ -21,6 +21,14 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वाक्यमु] मुन्न गुनवियु;
+239
+
+4. 'ऎव्वडु अक्षरमंदु [नाशरहितमगु जीवतत्त्वमंदु] संचरिंचुचुन्न वाडो, ऎव्वनिकि अक्षरमु शरीरमो, ऎव्वनिनि अक्षरमु ऎरुगजालदो' सुबालोपनिषद्]
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्यादिश्रुतिशतैस् तदुपबृंहणैः 
@@ -49,6 +57,34 @@ title = "०३ स्मृति-वाक्यानि"
 
 इस वचन से जगत् और ईश्वर में शरीरात्म-भाव सम्बन्ध सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^229_281] whatsoever is created by all living creatures in the production of all that can be created, O Brahman, that all is verily Hari's body,[^229_282] I am the soul, O Guḍakesa, that is the resting-place of all beings;
+[^229_281]: 281. Rāmāyana, 6, 120, 26.
+[^229_282]: 282. VP. 1, 22, 38. [^229_283] having en- tered into and residing within the heart of all I am the source of remembrance, knowledge and surmise;
+[^229_283]: 283. BhG. 10, 20.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(The Ramayana)- 6-(20-24). [[104]] "Whatever is created by whomsoever it may be, Hari is the cause of it all and every one (of these creations) is His body". (Vishnu Puranam 1-22-35). "I am, O Arjuna, the soul of all beings and abide within their hearts.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+your stability has become the earth (Ra. 6:120:26)’, ‘In all cases of creation, whatever may be the created being and whoever may be the creator, ultimately all that is responsible for the creation is the body of Hari (Vi. Pu. 1:20:38)’, ‘I am the atman, O Arjuna, as dwelling in the hearts of all (Gita, 10:20)’, ‘1 am established in the hearts of all. From me emanate remembrance, knowledge and ratiocination (Gita, 15:15)’; such are the words of the sages, like Valmiki, Parashara and Dvaipayana, who are the best among the knowers of the Vedas.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+5. 'ऎव्वडु मृत्युवुनकु लोपल संचरिंचुवाडो, ऎव्वनिकि मृत्युवु शरीरमो, ऎव्वनिनि मृत्युवॆरुगदो' [सुबाल]
+
+'ईतडु सर्वभूतमुलकु [जीव-जडमुलकु] अंतरात्मयु, ऎट्टि दोषमुलु लेनिवाडुनु, श्री वैकुंठवासियु, नित्यप्रकाशशीलुडुनगु ऒक्क श्रीमन्नारायणुडे' सुबाल 7-19व पुट चूडुमु.]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,6 +125,24 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^229_284]_all these śrutis and smṛtis pro- pound that Brahman Himself is modified by all spiritual and non-spiritual entities;
+[^229_284]: 284. BhG. 15, 15.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+I am seated in the heart of every one.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+[इंतवरकु प्रदर्शिंपबडिन वाक्यमुलनु 'घटक शुश्रु'लनि यंदुरु. परमात्मकु- तद्भिन्नमगु चिदचिदात्मक प्रपंचमुनकु गल संबंधमुनु बोधिंचु वेदवचनमुलु ]
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत् किंचित् सृज्यते येन सत्त्वजातेन वै द्विज । तस्य सृज्यस्य संभूतौ तत्सर्वं वै हरेस् तनुः ॥ 
@@ -124,6 +178,17 @@ title = "०३ स्मृति-वाक्यानि"
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+From me arise memory, perception and their loss as well.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+6. 'नुंचि रॆक्कलु कलिगि (सुपर्णा] समानरूपादि गुणमुलु कलिगि (सयुजा], सन्निहितमुलैन रॆंडु पक्षुलु ऒके वृक्षमु नाश्रयिंचियुन्नवि. वाटिलो ऒक पक्षि परिपक्वमैन पिप्पल फलमुनु तिनुचुन्नदि. रॆंडव पक्षि फलमुनु तिनकये ऒप्पुचुन्नदि' [मुंड कोपनिषद् 3-1-1]
+</details>
+
 <details><summary>मूलम्</summary>
 
 अहम् आत्मा गुडाकेश सर्वभूताशयस्थितः ॥ </details>
@@ -152,6 +217,33 @@ title = "०३ स्मृति-वाक्यानि"
 
 इससे भी शरीरात्मभाव सम्बन्ध प्रमाणित होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+(1) since it is learnt from them that the Supreme Brahman is the soul of all and that all entities, spiritual and non-spiritual, constitute his body;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(Bhagavad Gita-1020); -from these and other such utterances of Valmiki, Parasara, and Vyasa who stand in the front rank of those who know the real meaning of the Vedas, we learn that the Supreme Brahman is the soul of all and that everything, sentient and non-sentient, (chit and achit), is His body.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+From both the Vedas and the words of the sages, emerges the following teaching: The supreme Brahman is the self of all. The sentient and non-sentient entities constitute its body.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+[इक्कड पक्षुलनगा जीवात्म-परमात्मलु. अवि 'अपहतपाप्म त्वमु' मुन्नगु गुणमुलु समानमुग कलिगियुन्नवि. अंदु जीवुडु कर्मफलमु ननुभविंचुचुन्नाडु. परमात्म कर्मफलानु भवमु लेकये असंगुडै प्रकाशिंचुचुन्नाडु. वीरिरुवुरकु आश्रय मैन वृक्षमु-देहमु].
+
+7. 'जीवुललो अंतर्यामिगा प्रवेशिंचियुंडि जनुलनु शासिंचु चुन्नाडु' [तै त्ति रीयारण्यकमु 3-21]
+240
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>

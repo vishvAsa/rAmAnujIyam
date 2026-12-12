@@ -54,6 +54,45 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 34. Since this śruti means to teach that the relation between cause and effect is one based upon substantial reality, it gives the lie to the asat- karyavāda doctrine as voiced in asad evedam agra āsīd, etc,[^208_165] by counter- ing it with the question: "How could that really be so, my son!
+[^208_165]: 165. ChUp. 6, 2, 1 tad dhaika ahuḥasad evedam agra asid, etc. R. will discuss this śruti presently. " i.e, there is no ground whatever for the origination of an entity that did not exist before. That is what he says in katham asataḥ saj jāyeta: i.e, an entity that has originated from asat remains essentially asat, in the same way as an entity-a jug, etc— that has originated from clay remains essentially clay. The origination of an existent entity is by definition its conjunction with a variety of modes or phases of being, and this conjunction is the ground that it may have a variety of practical purposes. [^208_166]
+[^208_166]: 166. vyavahara- cf. supra note 153a.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is because this (passage) aims at explaining the truth or (reality) of the causal relationship existing between Brahman and the world, that the view that the effect arises without a cause (asat karya vada) is refuted in the passage beginning with "This, at first, was non'-existent.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The passage propounds areal causal relation between Brahman and the world. Precisely for this reason it undertakes to refute the view that the effect does not pre-exist in the cause. To this effect is the section starting from, ‘Nonbeing alone this was in the beginning (Chan. 6:2:2)’. It goes on, ‘How can that be? If the effect, it is urged in criticism, does not pre-exist in its cause, its origination amounts to causeless origination. It asks, ‘How can Being originate from Non-being? ’ That which originates from Nonbeing must be of the nature of Non-being, even as a product of clay is of the nature of clay. The origination of something that is already existent means just its passage into a new state in order to make a new use possible.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ असत्कार्यवादनिराकरणमु ॥
+
+मू॥ यतो वास्तवकार्यकारणभावादिज्ञापने प्रवृत्तम्, अत एव "अस दे वेदमग्र आसीत्" इत्यारभ्य असत्कार्यवाद नि षेधश्चक्रियते; "कुतस्तुखलु सोम्यैवंस्यात्", प्राग सतः उत्पत्तिः अहेतुका इत्यर्थः॥ त देवउपपादयति, "कथमसतः सज्जायेत" इति, "असतः उत्पन्नम् असदा- त्मक मेवभवति" इत्यर्थ॥ यथाम्मद उत्पन्नं घटादि. कं मृदात्मकम् . सत उत्पत्तिर्नाम व्यवहार विशेष हेतुभूतः अवस्थावि शेषयोगःः
+
+अनुवादमु:- ए कारणमुग नी श्रुति वचनमु, यथार्थमैन कार्यकारणभावमु मुन्नगु विषयमुलनु बोधिंचुटयंदु प्रव र्तिंचुचुन्नदो, आ कारणमुगने - 'असदेव इदमग्र आसीत्' अनि यारंभिंचि 'असत्कार्यवादमु'नुकूड निषेधिंचुचुन्नदि. 'कुतः खलु सोम्येवँस्यात्' (सोम्युडा! ऎट्ली विधमुगनैनदि?) अनि, पूर्वमु लेनिदानिकि-पुट्टुक-निर्निमित्तमु कदायनि (प्रश्निंपबडि नदि); ई प्रश्न मुने 'कथमसतः सज्जायेत' (ऎट्लुग असत्तुनुंडि (लेनिदानिनुंडि) सत्तु (उनिकिगल वस्तुवु) पुट्टुनु); असत्तु नुंडि पुट्टिनदिकूड असत्ते यगुनुगानि 'सत्तु 'कादु, अनि युपदेशिंचुट जरि गिनदि. मट्टिनुंडि पुट्टिन घटमु मुन्नगु वस्तुजातमु मृदात्म कमे (मृद्विकारमे-मट्टिये कदा! (अट्ली इदियु); सत्तुनुंडि पुट्टुटयनगा, विशेष व्यवहारमुनकु कारणमैन ऒकानॊक अवस्थतो संबंधिंचियुंडुट. (जलादुलदॆच्चुट कुपयोगिंचु घटादिकमुगा नुंडुटयनि तात्पर्यमु)
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु: प्रस्तुत श्रुतिवचनमुलु (असद्वाइदमग्र सीद्
+वेदार्थ संग्रहमु
+177
+
+इत्यादि वचनमुलु) असत्कार्यवाद निरसनपुरस्सरमुग सत्कार्य वादमुनु समर्थिंचुचुन्न वनि भगवद्रामानुजग्रंथ तात्पर्यमु. ई क्रिंदिविषयमुली संदर्भमुन ग्रहिंपवलसियुन्न वि. दर्शनकारुलु कार्यकारणभाव विषयमुन नालुगुरकमुलगु वाद मुल सेयुचुन्नारु. ई वादमुलु सर्वदर्शन संग्रहमुन
+ई नीक्रिंदि विधमुग संक्षेपिंपबडिनवि. "कॊंदरु 'असत्तु ’नुंडि 'सत्तु' पुट्टुचुन्नदनि चॆप्पुचुन्नारु. वीरु शून्यवादुलैन बौद्धुलु. नैयायिकुलु मुन्नगुवारु सत्तुनुंडि असत्तु पुट्टचुन्नदनि चॆप्पु दुरु. अद्वैत वेदान्तुलु सत्पदार्थमुनुंडि 'विवर्त रूपमुग कार्यजातमेर्पडुचुन्नदनियु, वास्तवमुनकु सत्तुकॊनि, मिथ्या रूपमैन वस्तुवे पुट्टुचुन्नदनि चॆप्पुदुरु. सांख्युलु सत्पदार्थमु नुंडि सत्सदार्थमे पुट्टुचुन्नदनि चॆप्पुदुरु.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 यतो वास्तवकार्यकारणभावादिविज्ञाने प्रवृत्तम् अत एवासद् एवेदम् अग्र आसीद् इत्यारभ्यासत्कार्यवादनिषेधश् च क्रियते कुतस् तु खलु सोम्यैवं स्याद् इति । 
@@ -69,6 +108,36 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+§ 35. In other words, it is declared that one and the same entity that is a cause becomes an effect when entering upon another mode of being.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The question follows, "How could this be 'so, my dear? " The meaning is "The origin of a thing from that which did not exist before is impossible, as there would be no basis or sub-strate. " The same is explained again in "How could a thing that really exists arise from something that has no real existence?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The position concerning causation out of the previous existence of the effect can be explained as follows: The same causal substance is called effect by passing into a different state.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई नालुगुवादमुल सारमु प्रस्तुतमुन ग्रहिंचुट अत्यव सरमु कनुक इच्चट संग्रहमुग निर्देशिंपबडुचुन्नदि.
+
+1. शून्यवादुल यसत्कार्यवादमु:
+
+बौद्धुलमतमु ननुसरिंचि कारणमु नशिंचिन तरुवात मात्रमे कार्यमुत्पन्नमगुनु. बीजमु (वित्तनमु) नशिंचिन तरुवातनेकदा अंकुरमु (मॊलक) उत्पन्नमगुनदिः मृत्पिंड मु नशिंचिन तरुवातनेकदा घटाद्युत्पत्तिः वीरिमतमुन भावात्मक मुलैन वस्तुवुलु क्षणिकमुलु. कार्यमुन्न क्षणमुन कारणमु, कारण मुन्न क्षणमुन कार्यमु नुंडवु. पूर्वक्षणमुनकु चॆंदिन वस्तुवु नशिंचिन तरुवातने युत्तर क्षणमुनकु चॆंदिन वस्तुवु पुट्टुनु. कनुक विनष्टमैन दानिनुंडि अनगा 'असत्तु ' नुंडि विद्यमान वस्तुवु ‘सत्तु' उत्पन्नमगुचुन्नदि. 'सत्' अनु शब्दमुनकु सत्यमु
+
+178
+वेदार्थ संग्रहः
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -91,6 +160,21 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 " कथमसतः सज्जायेत" ।  
 इसका अर्थ यह है कि असत् से सत् कैसे उत्पन्न होगा ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+What arises from a thing that does not really exist must also be unreal, in the same way as a thing that is made of mud has the qualities of mud. This is the meaning.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नित्यमुननि यर्थमुकादु. क्षणमात्रावस्थायियनि मात्रमे अर्थमु.
+
+2. नैयायिकादुल असत्कार्यवादमु:
+
+पुट्टिनुंडि घटमु पुट्टिनदन्नप्पुडु पूर्वमुलेनि घटमे यिप्पुडु पुट्टुचुन्नदि तप्प, पूर्वमुन्नदिकादु. कनुक पूर्वमु लेनि (असत्) घटादिकमु (कार्यमु) पुट्टुचुन्नदि कावुन नी वादमु असत्कार्यवादमु. दीनिकि संबंधिंचिन ऎनिमिदि युक्तुलनु चूपि, कारणमुकंटॆ कार्यमु अत्यन्त भिन्नमनु वीरि वादमुनु प्रतिपा दिंचि भगवद्रामानुजुलु श्री भाष्यमुन खंडिंचियुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -121,6 +205,28 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The point which is sought to establish hereby is this that knowledge of all can be had through knowledge of one.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+On this basis the knowledge of ‘one’ leading to the knowledge of ‘all’ was elucidated. That account of one knowledge leading to all knowledge is objected to by the theory of causation on which the effect does not pre-exist as I lie cause.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+3. सांख्युल सत्कार्यवादमु:
+
+बौद्धुलु चॆप्पिनट्लु असत्तुनुंडि सत्तु पुट्टुचुन्न दनुट कानि, नै यायिकुलु चॆप्पिनट्लु पूर्वमुलेनि घटादुले पुट्टुचुन्न वनुटगानि कुदरदु कनुक, सत्तुनुंडि सत्पदार्थमे पुट्टुचुन्नदनि सांख्युलं दुरु. कारणरूपमुग मुंदुंडिन घटादुले, मट्टिनुंडि कार्यरूप मुग आविष्क रिंपबडुचुन्नवि. पाललो - पॆरुगु पूर्वमे उंडि तरु वात व्यक्त मगुचुन्नदि. कनुक सत्ते- कार्यमनि चॆप्पुदुरु.
+
+4. अद्वैत वेदान्ति मतमु:
+-
+</details>
+
 <details><summary>मूलम्</summary>
 
 असत उत्पन्नम् असदात्मकम् एव भवतीत्यर्थः - यथा मृद् उत्पन्नं घटादिकं मृदात्मकम् ।  
@@ -146,6 +252,25 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 उत्तर यह है कि पहले से हो विद्यमान द्रव्य जब उसी नयी अवस्था को —  
 जो नये व्यवहार का कारण बनती है— प्राप्त होता है,  
 तब उसकी उत्पत्ति कही जाती है ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The words, 'origin from sať, mean the association (of sat) with a special state or condition which renders it fit for certain specific purposes (vyavahara).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वीरुनु सत्कार्यवादमुने अंगीकरिंतुरु. कानि वीरि मतमुन कारणमुकंटे कार्यमु वेरुकादु. एलन_कारणमुकंटॆ वेरैन कार्यमु अविद्याकल्पितमुकावुन मिथ्य. ब्रह्ममुयॊक्क विवर्तमै कार्यमैन जगत्तु मिथ्य. ब्रह्ममु (कारणमु) मात्रमे सत्यमु.
+
+वीरंदरुनु 'असद्वाइदमग्र आसीत्' अनु श्रुतिवचनमुनु वारिवारि वादमुल कनुकूलमुग व्याख्यानिंतुरु. भगवद्रामानु जुलु बौद्ध नैयायिकादुल असत्कार्यवादमुनु निराकरिंचि सत्का र्यवादमुने ई ग्रंथमुचे निरूपिंचुचुन्नारु.
+
+मू॥एतदुक्तं भवति | 'एकमेव कारणभूतद्रव्यम् अवस्थां-
+वेदार्ल संग्रहमु
+179
+
+तग योगेन कार्यम्' इत्युच्यते इति. एकविज्ञानेन सर्व विज्ञानं प्रतिपिपादयिषितम् । तत् असत्कार्यवादेन सेत्स्यति। तथाहि - निमित्त - समवाय्यसमवायि-प्रभृ तिखिः कारणैः अवयव्याख्यं कार्यं द्रव्यास्तरमेव आरभ्यते इति, कारणभूताद्वस्तुनः कार्यस्य वस्त्वं- तगत्वात्, नतज् ज्ञानेन अस्य ज्ञातता कथमपि संभवति - इति; कथम् अवयवि द्रव्यान्तरं निरस्यते इतिचेत्
 </details>
 
 <details><summary>मूलम्</summary>
@@ -189,6 +314,39 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 इसे ही एक विज्ञान से होने वाले सर्वविज्ञान की प्रतिज्ञा कहते हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+But this point cannot be proved in the asatkāryavāda[^208_167] theory, for according to this theory an effect-called avayavin[^208_168] because it has several causes: nimitta, samavāyin, asamavā- yin,[^208_169] etc — originates as a completely different entity.
+[^208_167]: 167. The asatkāryavāda (the doctrine that the effect is not contained in its cause but originates as a new entity) is summed up neatly in Annambhatta's definition of an effect (TS. §39): karyam prāgabhavapratiyogi "the effect is the counter-entity of its own antecedent non-existence," ie., originates unprecedented.
+[^208_168]: 168. "Composite, having members," sc. the various causes.
+[^208_169]: 169. Cf. Annambhatta's definition (TS. §40): karanam trividham samavāyyasam- avāyinimittabhedavat / yatsamavetam karyam utpadyate tat samaväyikäraṇam/yatha tan- tavaḥ patasya patasca svagatarüpädeḥ käryena käranena vä sahaikasminn arthe samä- vetatve sati yat karanam tad asamaväyikaranam/yatha tantusamyogaḥ patasya tantu- rupam patarüpasya / tadubhayabhinnam nimittakaranam / yatha turivemädikam patasya/, I refer to Athalye's and Foucher's discussions of these passages,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+What has been said (so far) comes to thisThe same substance which, at first, was the cause, and later became associated with a different state or condition-the same substance is said to be the effect. The truth that is sought to be explained (in the context of sadvidya is that, by knowing one (thing), all (things) become known. This would be impossible on the view that the effect did not exist before (in the cause) asat karaya vada and for the following reason:- 1 Chand-Up. 6—2—1. * Chand-Up. 6-—2—2. [[71]] The asat karya vadins (the Vaiseshikas) state that there are three kinds of causes: the instrumental cause (Nimitta karana), the material cause (samavayi karana) and (asamavayi karana) the action which produces the effect or result.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That theory may be put thus: Out of the efficient, material and instrumental causes, a new substance, a new composite entity, other than all the causal factors comes into being.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+कारणगतावस्थानर योगस्यद्रव्यान्त रोत्पत्तिवादिनः संप्रतिपन्न न्यैव एकत्व-नामास्तर-व्यवहारा देरुप- पादकत्वात्, द्रव्यान्तरादर्शनाच्च इति कारणमेव अनस्थान्तरापन्नं कार्यमित्युच्यते इत्युक्त म्|
+
+अनुवादमु: इदि (यिच्चट) चॆप्पबडिनट्लगुचुन्नदि. ऒके कारणरूपमगु वस्तुवु, वेरॊक यवस्थतो कूडि कार्यमगुचुन्न दनियु (वाटिलो) ऒकटि तॆलिसिनप्पुडु-अन्नियु तॆलिसिनट्लगुननिकदा प्रति पादिंचदलचिनदि: अदि (इट्लु प्रतिपादिंचुट) असत्कार्यवादमु नं गीकरिंचिनचो साधिंपबडदु. ऎट्लनगा 'निमित्त कारणमुलु, सम वायिकारणमुलु, असमवायि कारणमुलु मुन्नगुवाटिचे अवयव मुलतोकूडिन वस्तुवु पुट्टुचुन्नदि. कनुक अदि (कारणमु कंटे) वेरॊक वस्तुवेयगुचुन्नदि. कनुक कारणमैन वस्तुवुकंटॆ, कार्य वस्तुवु (कारणमुनुंडिपुट्टिन वस्तुवु वेरुगनेयुंडुनु. कान (परस्पर भिन्नमुलैन कारण-कार्यमुललो) कारणमुनु तॆलिसिनंत मात्रमुन कार्यमु तॆलिसिनट्लगुननुट ऎंतमात्रमु कुदरदु. अव यवमुलतोकूडि कारणमुकंटॆ वेरुग कन्पट्टुचुन्न वस्तुवुनु (कार णमुकंटॆ) पेरुकादनुट ऎट्लुकुदुरुनु?' अनिकदा असत्कार्यवादमु इट्ल न्नचो— (इदि समाधानमु) कारणमुकंटॆ वेरुग कार्यमु पुट्टुचुन्न दनि वादिंचु (वैशेषिकुलुमुन्नगु) वारिकि सम्मतमैन
+180
+वेदार्थ संग्रहः
+
+कारणमुन के_अवस्थांतरसंबंधमु (कारणमु कंटॆ वे रैन अवस्थतो कूडियुंडुट अनुनदि) कलदु कनुक, यिदिये (अवस्थांतरमुतो कूडियुंडुटये) कारण कार्यमुलॊक्कटेननियु, नाममुलु वेरुग नुन्नवनियु, व्यवहारमुलुकूड वेरुगनुन्न वनियु निरूपिंचु चुन्न दिकदा! कारणद्रव्यमे (मृत्तु, दारमुलु मुन्नगुनविये) कार्यमुग (घटमु, वस्त्रमु मुन्नगुनदिग) अयिनदि कनुक वेरॊकवस्तुवु कनुपिंचुटलेदु. कनुक, कारणमे वेरॊक अवस्थतोकूडि कार्यमैनदनि चॆप्पबडुचुन्नदि.
+विवरणमु: इच्चट कारणकार्यमुलु रॆंडुनु अत्यन्त भिन्न मुलनि निरूपिंचु असत्कार्यवादुलैन नैयायिकुलमतमु निराक रिंपबडुचुन्नदि. 'तदनन्यत्वम् आरंभण शब्दादिभ्यः' अनु ब्रह्म सूत्रभाष्यमुललो भगवत्पाद शंकरुलुनु, भगवद्रामानुजुलुनु, कारणकार्यमुलॊक्कटे [अनन्यमुलु] अनि वारिवारि मतमुलननुस रिंचि व्याख्यानिंचियुन्नारु. नैयायिकुलु, वैशेषिकुलु कारणमु... कार्यमु अनु रॆंडुनु भिन्न भिन्नमुगनुन्न विकनुक अवि यॊक्क टेननि यनुट कुदरदनियंदुरु. एदेनियॊक वस्तुवु पुट्टुटकु समवायि कारणमुलु, असमवायि कारणमुलु, निमित्त कारणमुलुननि मूडुं डवलयुननि वारु चॆप्पुदुरु. ई मूडिटिवलन पुट्टिन वस्तुवु, कार णमुकंटॆ वेरुगनेयुंडुनु (मट्टिकंटॆ कुरिडमुन्नगुनवि भिन्न मुलेकदा!) कनुक, कारणमुकंटॆ कार्यमु वेरुकादनु वेदानु लवादमु सरिकादनि वारि यभिप्रायमु. ई अभिप्रायमुने मूलमुन 'तथाहि' अनियारंभिंचि 'इतिचेत्' अनुनंतवरकु पूर्वपक्षमुग चूपिंचि भगवद्रामानुजुलु 'कारणगतावस्थांतर योगस्य' इत्यादि वाक्यमुचे खंडिंचिनारु. कारणमे अवस्थांतरमुनुपॊंदि कार्य मैनदिकनुक, मट्टिकंटॆ वेरुग घटादुलुन्ननु अवियु, मट्टिये कनुक वेरुकावनियु, नैयायिकुल असत् कार्यवादमु नंगीकरिंचि
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतदुक्तं भवति   
@@ -212,6 +370,34 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 जो वैशेषिक दार्शनिकों के द्वारा वर्णित है—  
 नहीं सिद्ध होती । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Hence it is impos-[[P209]] sible anyhow that the effect is known when the cause is known, inasmuch as the effect is an entity completely different from the entity that is its cause.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+From these three, they say that a new substance dravya with the name of a composite or a whole consisting of parts (avayaram) is produced as effect. It would follow (on this view) that the effect is different from the cause. If so, by a knowledge of the cause, a knowledge of the effect could not result. (The Vaiseshikas) might ask, "How can you deny that the effect which is a composite or whole consisting of parts is a new substance? The answer is (as follows):- "That the effect is a new substance is denied on two grounds.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The entity that constitutes the effect is, in consequence, different from the entity constituting the cause. Hence the knowledge of cause can, in no way, render the effects known. How can the novel composite entity be repudiated ?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+181
+
+कारणकार्यमुलु भिन्नमुले अनियन्नचो 'एकविज्ञानेन सर्वं विज्ञातं भवति' (ऒकटि तॆलिसिन अन्नियु तॆलियुननु) उपनिषद्वचनमु कुद रकपोवलसिवच्चुननि भगवद्रामानुज तात्पर्यमु, असत्कार्य वादमु उपक्रमवचनमुलकु विरुद्धमनि सारमु.
+
+मूः ननु निरधिष्ठान भ्रमासंभवज्ञापनाय असत् कार्यवाद निरासः क्रियते। तथाहि-एकं चिद्रूपं सत्यमेव अविद्याशबलं जगदूपेण विवर्तते इति, अविद्याश्रय मूलकारणं सत्यमित्यथ्युपगन्तव्यम् इति अनका कार्य
 </details>
 
 <details><summary>मूलम्</summary>
@@ -272,6 +458,29 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 नहीं जमती है  
 अतएव उपनिषद ने उसका निराकरण किया है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+What you call a new substance is the same substance which has acquired a new state or condition.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वाद निरासः॥
+
+नैतदेवम् | एकविज्ञानेन सर्वविज्ञान प्रतिज्ञा दृष्टान मुखेन सत्कार्यवादस्यैव प्रसक्तत्वात् इत्युक्तम् | भवत् पठे निरधिष्ठानभमासंभवस्य दुरुपपादत्वाच्च। यस्यहि चेतनगतोदोषः पारमार्थिकः, दोषाश्रयत्वंच पारमार्थिकं, पारमार्थिकदोषेणयुक्तस्य, अपारमार्थिक - गंधर्वनगरादि दर्शन मुपपन्नम्| यस्यतु दोषश्च अपारमार्थिकः, दोषाश्रयत्वंच अपारमार्थिकं, तस्य अपारमार्थिकेनापि आश्रयेण तदुपपन्नमिति भवत्पडे ननिरधिष्ठान भ्रमासंभवः॥
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- “मरि, अधिष्ठानमु (आधारमु) लेकुंडग‘भ्रम’ यॆंतमात्रमु संभवमुकादनि तॆलियजेयुटके असत् कार्य वादमु निराकरिंपबडुचुन्नदि. ऎट्लनगा सत्यमैनदियु, ऒक्क
+— टियुनगु चैतन्यात्मकब्रह्ममे अविद्यचे (अज्ञानमुचे) चुट्टुवारि नदै जगत्तुगा 'विवर्तमु'नु पॊंदुचुन्नदि. ई अविद्यकु आश्रय मुनु कल्पिंचुटकै मूलकारणमैन ब्रह्ममु सत्यमेननि यंगीक रिंपवलसियुन्नदि. कावुन, 'असत्तु नुंडि सत्तु पुट्टुचुन्नदनु” (बौद्धुल) असत्कार्यवादमु निराकरिंपबडुचुन्नदि.” अनि यन्न
+182
+वेदार्थ संग्रहः
+
+चो, इदि युक्तमुकादु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -388,6 +597,41 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 वैशेषिकों द्वारा वर्णित असत्कार्यवाद का यहाँ निराकरण किया गया है।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+But, it may be put forward, what are the grounds on which you reject such a different entity that is avayavin? First the fact that, as even our adversary who maintains that the effect originates as a new entity must agree[^209_170]-the different name, practical purpose etc, which apply to the identical entity, prove that a different phase has been entered upon by the cause;
+[^209_170]: 170. For neither the Naiyayikas-Vaišeçikas hold that the effect originates ex nihilo, AS R. declares GBh. 2, 27 utpattivinäsädayaḥ sato dravyasyavasthäviseṣaḥ/tantupra- bhṛtini dravyāņi santy eva racanãvišeṣayuktani patadiny ucyante/asatkāryavādināpy etā- vad evopalabhyate/nahi tatra tantusamsthanaviseṣātirekena dravyäntaram pratiyate/ kārakavyāpāranämäntarabhajanavyavahāravišeṣāņām etāvataivopapatter na ca dravy- antarakalpana yuktā /
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The same substance, having acquired a new state or condition, is called by a new name and serves a different purpose.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In reply to this it may be said that the causal substance (or substances) undergoes a change or enters into a new state of being according to all theories including the present theory asserting the origination of a new substance. This passage of the causal substance into a new state can itself account for the three factors, the unity of the effect, its bearing a new name and its capacity to serve a new purpose and such other factors to account for which the origination of a new entity is posited.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'एकविज्ञानेन सर्वविज्ञानम्' (ऒकटि तॆलिसिनचो अन्नियु तॆलि युनु) अनि प्रतिज्ञचेयुट, मृद्दृष्टानमुनु चूपुट अनु वीटि द्वारमुन 'सत्कार्यवादमे' प्रसक्त मैनदनि (कनुक असत् कार्य वादमु निराकरिंपबडिनदनि) पूर्वमे चॆप्पबडिनदि. कावुन निरधि स्थानभ्रममुनु निवारिंचुटकॊरकु असत्कार्यवादनिराकरणमु कादनि तेलुचुन्नदि.)
+
+मी पक्षमुन (शांकरपक्षमुन) 'अधिष्ठानमुलेक भ्रममु कलुगदनि निरूपिंचुट साध्यमुकादुकदा? ऎव्वनि मतमुन, चेतनु डगु जीवुनियंदुगल दोषमु (अविद्य) वास्तवमो, आ दोषमुन कातडु आश्रयमैयुंडुटकूड वास्तवमो, अट्टि वास्तवमैन दोष मुतो (अविद्यतो) कूडिन वानिकि अवास्तवमुलैन गंधर्वनगरमु मुन्नगु (लेनिवस्तुवुलु) कनुपिंचुट कुदुरुनु. (कानि) ऎव्वनि मत मुन दोषमगु 'अविद्य' वास्त वमुकादो, आ दोषमुन काश्रयमै युंडुटकूड वा स्त वमुकादो, अट्टिवानिकि अवास्तवमैन आश्रयमुचे गूड अवास्तवमैन गंधर्वनगरादि वस्तुवुल दर्शनमु कुदुरुटलो अनुपपत्ति (इब्बंदि) एमियुलेदु. (अनगा ऎट्टि अधिष्ठानमु लेक ये ‘भ्रममु’ कलुगुटलो इब्बंदियेमियुलेदु) कनुक मीमतमु न ‘निरधिष्ठान भ्रममु' (ऎट्टि अधिस्थानमु लेकये भ्रममु) कुदरद नु माट चॆल्लदु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- 'असद्वा इदमग्र आसीत्' अनु उपनिषद्वचनमु बौद्धुल यसत्कार्यवादमुनु निराकरिंचुचुन्नदनियु, वारि मत मुन असत्तुनुंडि ख्रान्ति रूपमैन जगत्तु पुट्टिकन्पट्टुचुन्नदनि अंगी करिंपबडिनदिकनुक, ऎट्टि आश्रयमुलेक शून्यमुनु पुरस्करिंचुकॊनि भ्रान्ति कलुगुट संभवमुकादनि, पैयुपनिषद्वचनमुवलन सिद्धिंचु
+
+13
+वेदार्थ संग्रहमु
+183
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथम् अवयवि द्रव्यान्तरं निरस्यत इति चेत् - कारणगतावस्थान्तरयोगस्य द्रव्यान्तरोत्पत्तिवादिनः संप्रतिपन्नस्यैवैकत्वनामान्तरादेर् उपपादकत्वाद् द्रव्यान्तरादर्शनाच् चेति कारणम् एवावस्थान्तरापन्नं कार्यम् इत्य् उच्यत इत्य् उक्तम् ।
@@ -429,6 +673,22 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 यही माध्यमिकसंमत असत्कार्यवाद है । 
 
 श्रुति इसी असत्कार्यवाद का निराकरण करती है।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+There is no need to postulate a new substance, as we do not see a new substance.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+चुन्नदनि भगत्पादशंकरुलपक्षमु. सर्वमु माययनियु, मिथ्य यनियु वादिंचु अद्वैतुलमतमुन अविद्य, दानिकाश्रयमै युन्न वस्तुवु, इवियन्नियु मिथ्यये कनुक, वारिमतमुन 'निर धिष्ठानभ्रममु' कुदरदनुवादमु चॆल्लदनियु, इक जीवुनकु वास्तव मैन अविद्यादोषमुन्न दनियु, आदोषमुन कातडाश्रयमैयुंडुट कूड सत्यमे अनि अंगीकरिंचु भगवद्रामानुजुलमतमुन मात्रमे निरधिष्ठानभ्रममु संभवमु कादनियनुट कुदुरुननियु ई ग्रंथ तात्पर्यमु. ई संदर्भमुन मूलमुन 'विवर्त 'पदमु प्रयो
+
+गिंपबडिनदि.
+
+ऒक वस्तुवुनुंडि वास्त व (मृत्तु नुंडि घटादुल वलॆ) परिणाममनबडुनु.
+वास्तवमुग वेरॊकवस्तुवु आविर्भविंचुट
 </details>
 
 <details><summary>मूलम्</summary>
@@ -529,6 +789,21 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 इस पर श्रीरामानुज स्वामी जी ने कहा है कि उपनिषद् ने वैशेषिकसंमत असत्कार्यवाद का ही खण्डन किया है।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Therefore, it has been stated that the cause itself is called an effect, when it has acquired a new state or condition.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ऒकवस्तुवुनुंडि
+
+ऎंतमात्रमुलेनि वेरॊकवस्तुवु भासिंचुट विवर्तमु. रजुवुनंदु
+
+वास्तवमुगा लेनि सर्पमु भासिंचुट विवर्तमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा ह्य् एकं चिद्रूपं सत्यम् एवाविद्याच्छादितं जगद्रूपेण विवर्तत इत्य् अविद्याश्रयत्वाय मूलकारणं सत्यम् इत्य् अभ्युपगन्तव्यम् इत्य् असत्कार्यवादनिरासः ।  
@@ -558,6 +833,24 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 अद्वैतियों के द्वारा वर्णित  
 उपर्युक्त सिद्धान्त  
 श्रुति का विवक्षित नहीं है।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+NOTE:-The Vaiseshikas argue as follows ; - When a pot has to be produced as an effect, three kinds of causes or antecedents are necessary;
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+यस्तात्त्विकोऒन्यथाभावः परिणामउदीरितः | अतात्त्विकोऒन्यथाभावो विवर्तः स उदिरितः
+
+अनि वीटि लक्षणमु. ब्रह्ममंदु जगत्तु विवर्तमनि भगवत्पाद शंकरमतमु. ई जगत्तु परमात्मयॊक्क शक्ति परिणाममनि भगवद्रामानुजमतमु,
+
+मू॥ शोधकवाक्येष्वपि 'सत्यं ज्ञान मनन्तं ब्रह्म' 'आनंदो- ब्रह्म' इत्यादिषु सामानाधिकरण्य व्युत्पत्ति सिद्धानेक- गुणविशि षैकार्थाभिधानमविरुद्धमिति, सर्वगुण विशिष्टंब्रह्म अभिधीयत इति पूर्वमेवोक्तम् | 'अथात आदेशो नेतिनेति' इति बहुधा निषेधो दृश्यत इतिचेत्, किमत्र निषिध्यत इति वक्त व्यम् | 'द्वेवाव ब्रह्मणो रूपे मूर्तंचामूर्त मेवच' इति मूर्तिमूर्तात्मकः प्रपंचः सर्वोपि निषि.
+
+184
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -650,6 +943,26 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+- (1) the potter, his wheel, stick, etc. These are called nimitta karana or instrumental cause, (2) mud, the material cause or ( samavayi karana) and (3) the action (asamavayi karana) by which the potsherds unite to become the pot.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ध्यतइतिचेत्, ब्रह्मणोरूपतया अप्रज्ञातं सर्वं रूपतया उपदिश्य पुनस्तदेवः निषेद्दुमयुक्त म् | 'प्रजालद्धि पंकस्य दूरादस्पर्शनं वरम्' न्यायात् ।
+
+अनुवादमु:- 'सत्यंज्ञानमनस्तंब्रह्म' 'आनंदो ब्रह्म' (आनंदमे ब्रह्ममु) इत्याद्युपनिषद्वाक्यमुलंदु (ब्रह्मघु जगत्कारणमनियन्नप्पुडु शंकिंपबडुदोषमुनु निराकरिंचु 'शोधक’ वाक्यमुलंदु) आयायिपदमुलकुगल सामानाधिकरण्य प्रक्रिय वलन सिद्धिंचुचुन्न अनेकगुणविशिष्टमगु ब्रह्मात्मकमगु ऒके वस्तुवु चॆप्पबडुट यॆंतमात्रमु विरुद्धमुकादु. कनुक सर्वविधगुणमुल तोकूडिनदेयगु परब्रह्ममु बोधिंपबडुचुन्नदनि पूर्वमे चॆप्प
+
+बडिनदि.
+।
+
+“मरि, 'अथात आदेशोनेतिनेति' (इक, ईकारणमुचेतने इदि कादु इदिकादु अनि) (ब्ब. 4-3-6) ईविधमुगा अनेकविधमुल निषे धमु कन्पट्टुचुन्न दिकदा!" अन्नचो इक्कडनेमि निषेधिंपबडुचुन्नदो चॆप्पवलयुनु. "द्वेवावब्रह्मणोरूपे मूर्तंचामूर्त मेवच' (ब्रह्मणः – परमात्मकु; मूर्तं - कंटिकगुपिंचुनदियु, अमू र्त मेवच . कंटिकगुपिंपनिदियनु, द्वेवाव \= रॆंडे; रूपे \= रूप मुलुन्नवि.) . 'परब्रह्ममुनकु कंटिकगुपिंचॆडिदि, अगुपिंपनिदि यनिरॆंडे रूपमुलुन्नवि' अनुचोटुन निर्देशिंपबडिन मूर्तमु, अमूर्तमुनैन प्रपंचमंतयु निषेधिंपबडुचुन्नदि" अनि यन्नचो, ब्रह्ममुनकु रूपमुगा पूर्वमु तॆलियनि समस्त प्रपंचमुनु, रूपमुगा नुपदेशिंचि, मरल दानिने निषेधिंचुट युक्तमु कादु. 'अडुसु तॊक्कनेल कालु कडुगनेल'यनिकदा लोक न्यायमु.
+वेदार्थ संग्रहमु
+185
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकविज्ञानेन सर्वविज्ञानप्रतिज्ञादृष्टान्तमुखेन सत्कार्यवादस्यैव प्रसक्तत्वाद् इत्य् उक्तम्
@@ -675,6 +988,25 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 विना अधिष्ठान के भ्रम हो नहीं सकता,  
 यह युक्ति निःसार है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+They hold that the final result or karya is different as substance from the mud as well as the potsherds.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतकुमुंदु ए श्रुतिवाक्यमुलु इतरुलचे निर्वि शेष वस्तुबोधकमुलनि चॆप्पबडिनवो, आ वाक्यमुलु विशेषमुलु निपे धिंचुनवि कावनि निरूपिंचिन तरुवात, ई वाक्यमुलु भेदमुनु निर सिंचुनविकूड कावनि निरूपिंपवलसियुन्नदि. मृद्दृष्टानादि प्रति पादकमुलगु छांदोग्योपनिषत्तुलोनि सद्विद्या प्रकरणमंदुगल वाक्यमुलॆव्वियु ब्रह्ममंदुगल विशेषमुल *(*गुणादुल) निषेधिंचु नविकावनि विस्तारमुग निरूपिंपबडिनदि. इप्पुडु शोधकवाक्यमुललो कूड (सत्यंज्ञानमन नंब्रह्म, आनंदो ब्रह्म इत्यादि वाक्यमुललो कूड) ब्रह्ममंदुगल विशेषमुलु निषेधिंचु पदमुलेवियुलेवनि भग वद्रामानुजुलु निरूपिंचिनारु. सत्यं, ज्ञानम्, अनन्तं, आनंदः इत्यादि तैत्ति रीयोपनिषद्वाक्यमुललोनि पदमुलु ब्रह्ममंदुगल विशेषमुलनिषेधिंचुट लेदनियु, सत्यज्ञानादि धर्ममुलतोकूडिन पर ब्रह्ममे बोधिंपबडुचुन्नदनि भगवद्रामानुजुल यभिप्रायमु.
+
+मू॥ कस्तरि निषेधवाक्यार्थः? सूत्रकारः स्वयमेव नदति? ‘प्रकृतै तावत्त्वंहि प्रतिषेधति, ततो ब्रवीतिच भूयः' (ब. 3-2-22) इति उत्तरत्र - 'अथनामधेयं, सत्य स्य सत्यमिति, प्र्राणावै सत्यम्, तेषामेष सत्यम्' (बृह. 4-3-6) इत्यादिना गुणगणस्य प्रतिपादितत्वात् पूर्वप्रकृतैतावन्मात्रं न भवति ब्रह्मेति, ब्रह्मण एतावन्मात्रता प्रतिषिध्यते इतिसूत्रार्थ॥
+
+'नेहनानास्ति किंचन' इत्यादिना नानात्व प्रति षेध एवदृश्यत इतिचेत्, अत्रापि उत्तरत्र 'सर्वस्यवळी सर्व स्येशानः' इति सत्यसंकल्पत्व-सर्वेश्वरत्व प्रति- पादनात्, चेतनाचेतनवस्तु शरीरः ईश्वरइति, सर्वप्रकार संस्थितः सर्वेश्वरः सएक ए वेति, तत्प्रत्यनीका ब्रह्मात्मक
+186
+वेदार्थ संग्रहः
+
+नानात्वं प्रतिषिद्धं. नभवदभिमतम् । सर्वासु एवं प्रकारासु श्रुतिषु इयमेव स्थितिःइति, न क्वचिदपि ब्रह्मणः सविशेषत्व निषेधवाची कोऒ पिशद्दो दृश्यते।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -707,6 +1039,34 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 
 (कभी २ आकाशस्थ मेघमण्डल में दिखाई देने वाला नगर  
 गन्धर्वनगर कहलाता है ।)  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+and secondly the fact that we do not see another entity appear at all. Hence it is said that the effect is nothing but the cause in another phase, and that is what our śruti declares.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+• NOTE: The relevancy of Ramanuja's argument in the paragraph given above may not be clear at first sight.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+And also no new substance is observed in the effect, over and above, the constitutive elements in a new state of being. For these reasons, it is maintained that the cause itself passing into a new state of being constitutes the effect.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- मरि, ‘नेति नेति' (कादु, कादु) अनु निषेधमुनु बोधिंचु वाक्यमुयॊक्क अर्थमेमि? अन्नचो सूत्रकारुडगु बाद रायणुडे स्वयमुग निट्लु चॆप्पुचुन्नाडु. 'प्रकृतैतावत्त्वं हि प्रतिषेधति, ततोब्रवीतिन भूयः' (ब्र. सू. 2-2-22) मुंदुमुंदु (उपनिषत्तुन) 'अथनामधेयं, सत्यस्यसत्यमिति, प्राणापै सत्य म्, तेषामेषसत्यम्' (बृ. 4-3-6) इत्यादि ग्रंथमुचे गुणपमु दायमे प्रतिपादिंपबडिनदिकदा! 'पूर्वमु प्रकृतमुनैन यिंत मात्रमे ब्रह्ममुकाद'नि ब्रह्ममुनकु एतावन्मात्रत्वमु (इंत मात्रमे ब्रह्ममु अनु परिच्छिन्नत्वमु) निषेधिंपबडुचुन्न दनि सूत्रमुन कर्थमु, मरि, 'नेहनानास्ति किंचन' (इक्कड भेदमॆंत मात्रमुलेदु) इत्यादि वचनमुलचे अनेकत्वरूपमैन भेदमे निषे धिंपबडुचुन्नट्लु कन्पिंचुचुन्नदिकदा! अन्नचो (ई युपनिषत्तु नंदे) मुंदुमुंदु 'सर्वस्यवशी सर्वस्येशानः' (अंतटिनि तन वश मंदुंचुकॊन्न वाडै समस्तमुनकु नियामकुडु) मुन्नगु वाक्य मुलचे सत्यसंकल्पत्वमु ( मॊक्कवोनि संकल्पमु कलिगियुंडुट) सर्वेश्वरत्वमु (अंतटिकि नियामकुडै युंडुट) अनुनवे प्रति पादिंपबडुचुन्न विकदा! समस्तमैन चेतनाचेतनात्मकमैन (जीव जडात्मकमैन) पदार्थजातमु शरीरमुगा कलवाडु ईश्वरुडनियु, समस्त प्रपंचमु प्रकारमुग (वेरुचेयरानि अंगमुग) कलिगि युन्नवाडै सर्वेश्वरुडु ऒक्कडेननियु, ब्रह्ममुकंटॆ वेरुग ब्रह्मात्मकमुकानि विविधवस्तुजातमेदियु लेदनिमात्रमे निषेधिंपबडि नदेकानि, मीकु सम्मतमैन (निर्विशेष ब्रह्मवादुलकु सम्मतमैन) भेदनिषेधमेऱियु तेदु. इटुवंटि श्रुतुलन्नि टियंदुनु इडियेस्थिति.
+वेदार्थ संग्रृहमु
+187
+
+कनुक ऎच्चटनु ब्रह्ममुनकुगल सविशेषत्वमुनु (विशेषमुलतो कूडिनदि ब्रह्मतुनुटनु) निषेधिंचु शब्दमॊक्कटियु कन्पट्टुटलेदु.
+विवरणमु:- पैनि पेर्कॊनबडिन ग्रंथमुलोनु बाहरिंचिन वाक्यमुल यर्थमिदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -779,6 +1139,50 @@ title = "१० \"अ-सद् एवेदम्\" - अ-सत्-कार�
 माध्यमिकसंमत असत्कार्यवाद का निराकरण श्रुति का अभिप्रेत नहीं ।  
 
 [[८४]]  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 36. But is the asatkāryavada not rejected just to show that there can be no error without a substratum? [^209_171] For one and the same being which alone is real in the form of spirituality, evolves into the form of the pheno- menal world when it is obscured by Nescience.
+[^209_171]: 171. niradhisthänabhramasambhava-; the erroneous cognition of a snake presup- poses the existence of a real object (in casu, a rope) on which this false cognition is projected or superimposed. Similarly the false cognition of the phenomenal world presupposes the existence of a real substratum or adhiṣṭhana. The Madhyamika Bud- dhist, professing the falsity of the world of cognized phenomena, denies that this falsity is projected or superimposed on something real: so they recognize the possibility of falsity projected on a void: miradhisthana / niralambana. [^209_172] If Nescience is to have a[[P210]] substratum, we must assume that the Real itself is its ultimate cause.
+[^209_172]: 172. ekam cidrupam satyam evävidyacchäditam jagadrupena vivartate: this sen- tence sums up the ontologico-cosmogonical doctrine of advaitavada: there is one entity, pure consciousness or spirituality, which alone is real. This one real entity 'unrolls" itself, or develops, into the world when it is obscured by Nescience. Hence follows that, if this Nescience is to have a substratum, the real itself must be its ultimate cause: for, as S. remarks (borrowing his argument from R. $$ 46-47, note 218), if the substratum were not real in itself, it would stand in need of a substratum itself, and so ad infinitum. The vivartavāda is an attempt to account for the phenomenal world without sacrificing the unchangeability of the absolute. Vivarta is both the process and the product of the development of the absolute and real into the finite and non-real, in other words, the transition into an effect that has not the same degree of being as its material cause (vivarto nama upādānaviṣamasattākakäryäpattiḥ Dharmaraja's definition, Ved. P. II, § 85, in contradistinction to parināma, the transition of a cause into an effect with the same degree of being: parināmo nama upādānasamasattākakaryapattiḥ). This process of vivarta has its origin in the obscuration of the absolute by Nescience, its opposite. Strict- ly, avidya itself is the vivarta, and the phenomenal world the parinama of avidya. If the Advaitin wants to have ChUp. 6, 2, 1 confute the Madhyamika doctrine, his interpre- tation should run like this: katham asataḥ saj jäyeta "how can an 'existent' being derive from nothing?" The Advaitin and Madhyamika concur in that this 'existent' being of the phenomenal world is ultimately unreal. Where they differ is the reality of its ultimate ground, accepted by the former, rejected by the latter. Sankara (ChUpBh.) states that the above śruti attacks the Vainasikas or Nihilist Buddhists: it is against this interpre- tation that R. raises his objection; but cf. my remarks Intr. III. Which proves that the asatkāryavāda theory is untenable. This is not true. What is actually declared is this that that theory is untenable because the assertion and the illustration that all is known when one is known can only have any bearing at all on the topic if the satkarya point of view is adopted. For that matter, in your own position the theory that an error without a substratum is impossible does not admit of proof itself. [^210_173] Your doctrine leads to this conclusion: When one holds that the defect inherent in a spiritual being is real and that this defect is a real basis for errors to arise, then, being oneself afflicted with that defect, one is proved to have a vision of a phantom, say a fairy-tale castle, which in itself is unreal.
+[^210_173]: 173. The advaitin derives the illusion of plurality-unreal without doubt-from avi- dya or Nescience, about whose unreality he is less sure: he describes it as neither real nor unreal (sadasadanirvacaniya-). As R. will explain later, this leaves three possibili- ties: it is not sat, therefore asat; not asat, therefore sat; neither sat nor asat, therefore both asat and sat. Suppose we have an illusion: it must derive either from a real or from an unreal defect. If this defect is real, our illusion is proved, however unreal its content may be. If this defect is unreal, our illusion is still established (upapanna) be- cause it cannot have risen from a defect that is non-existent. So in the latter case we are left with a demonstrable illusion for which we cannot account. Consequently the advaitin, unable to define the defect properly, implicitly admits the possibility of the niradhisthanabhrama which he professes to deny But when one holds that this defect is unreal and therefore is no real basis for errors to arise, one is proved to have that illusion all the same, because of its very basis being unreal! Actually in your position an error without a substratum is not at all impossible.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He maintains that the Vedic text, "This, my dear, had, at first, no existence" states the view of the Vaiseshikas that the effect, namely, the world, had no previous existence and that, in the process of creation, Iswara created it anew. Ramanuja states that the refutation of [[72]] this view which follows in the Sruti shows that the whole context is a statement of the doctrine of asatkrya vada held by the Vaiseshikas and a refutation of it by the Sruti itself. NOTE:-Sankara, on the other hand, is of opinion that the passage in question is a statement of the doctrine of the Madhyamika school of Buddhists. They maintain that whatever exists is only momentary (kshanika) and do not accept the view of the Advaitins that sat is the Reality which is eternal and that all momentary or other illusory appearances cannot occur unless there is a permanent and real substrate. Advaitins think that, without a real and permanent substrate like rope, no illusion such as of serpent can take place. So, Sankara and his followers consider that the Sruti is here refuting not the Vaiseshikas, (as Ramanuja thinks), but the Madhyamikas, who deny the existence of any permanent or eternal reality such as Brahman, All this knowledge is presumed as known for the discussion which follows in the text of Vedarthasangraha. The Advaitin might here object and say:- The Sruti here refutes asatkaryavada or the doctrine that the effect did not exist before in the cause (or as the cause), in order to show that no illusion can take place without a substrate or basis. For, so it is. The single Reality (Brahman), which is consciousness, when shadowed by avidya (ignorance or nescience), is illusorily seen as the world. This avidya requires, for its association or shadowing, some thing that is real as the ultimate cause. This view must be accepted and (it would follow therefrom) that the passage in question refutes the view that there is no such ultimate and real cause as Brahman. This objection of the Advaitins is not valid. The proposition that, by the knowledge of one, all things become known and the illustrative example of mud show that the aim (of this context, sad vidya) is to prove satkaryavada (i. e.) that the effect existed before as the cause and does not arise as a new substance.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): Now this is not the purport of the (Upanishad) discussion. The idea of the origination of a new substance in causation is repudiated just to establish that all illusion rests upon the substratum of reality. The only reality, pure consciousness, enmeshed in nescience appears falsely as the world. The reality of the primordial cause must be presupposed as furnishing the substratum for that nescience. it is for this purpose that the origination of the previously non-existent is disproved in the passage. (Reply): This way of construing the text is not correct. The theory of the origination of an effect from its own previous existence becomes relevant to and its consideration is directly necessitated by the initial proposition about the knowledge of the one issuing in the knowledge of all and the illustrations offered in support.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+1. 'प्रकृतैतानत्त्वंहि प्रतिषेधति, ईतो ब्रवीतिच भूयः' इदि उभयलिंगादिकरणमुलो (ब्रह्म सूत्रमुललो) गल सूत्रमु. दीनिचे ब्रह्ममुनकु, मूर्तिमूर्त रूपमुलु लेवनि निषेधिंपबडु चुन्नवनि भगवत्पादशंकरुल व्याख्यानमु. 'अथनेतिनेति' इत्यादि श्रुतिवाक्यमुन रॆंडु निषेधवाचकमुलु (न, न) अनुनविकलवुकनुक वीटिचे ब्रह्ममु निषेधिंपबडुचुन्नडा? लेक ब्रह्ममुनगल मूर्ता मू र्त रूपमुला? अनि विकल्पिंचि, ब्रह्ममुनु निषेधिंचिनचो शास्त्रमु व्यर्थमगुनुकनुक, ब्रह्ममुन मूर्तामूर्त रूपमुलु लेवनिये निषेधिंपबडुचुन्न दनि सूत्रार्धमुनु वारु वर्णिंचिरि. ब्रह्ममुनकु प्रकृतमुन चॆप्पबडिन ए गुणमुलुन्नवो यिंतमात्रमे स्वरूप मनुनदि निषेधिंचि, इंकनु अधिकमुगगुणमुलुन्न वनि सूत्रमु प्रतिपादिंचुचुन्नदनियु, बृहदारण्यकमुनगल 'नेति नेति' अनुवाक्यमुतरुवातगल 'नह्येतस्मादि तिनेत्यन्यतपरमस्ति, अथनामधेयं,
+सत्यस्यसत्यमिति, प्राणावैसत्यं तेषामेव सत्यम्' अनुवाक्यमु अधिकगुणजातमुनु प्रतिपाधिंचुचुन्नदनियु भगवद्रामानुजुलु पै सूत्रमुनु व्याख्यानिंचिरि. सूत्रार्थमिदि. ब्रह्मणः \= परब्रह्ममुनकु; प्रकृतैतावत्त्वं \= प्रकृतमुलैन येविशेषमुलु चॆप्पबडिनवो वाटितोकूडि यिंतमात्रमे ब्रह्ममु अनुट; प्रतिषेधति — नेतिनेति इत्यादि श्रुतिवचनमु निषेधिंचुचुन्नदि; ततः \= अटुपिम्मट; भूयः \= अधिकमुगा; ऐवीतिन \= गुणजातमुनु नॊडुवुचुन्नदि.
+7
+
+\=
+\=
+188
+
+——
+
+\=
+वेदार्थ संग्रहः
+
+\=
+2. उपनिषद्वाक्यार्थमिदि इतिना - 'नेतिनेत्यात्मा' अनुचोटुन गल 'इति' अनु शब्दमुचे निर्देशिंपबडिन येपरब्रह्ममुकलदो, एत स्मात् \= दानिकंटे; अन्यत् \= इतरमु; परं - उत्कृष्टमु; सह्यस्ति \= लेदुकदा! ब्रह्ममुकंटॆ गुणमुलबट्टि गॊप्पदेदियु लेदनि तात्पर्यमु. इट्टि ब्रह्ममुनकु; सत्यस्य सत्यम् सत्यमुनकु कूड सत्यमैनदि (अनि); नामधेयं पेरु (निर्वचनमु); प्राणावै \== जीवुले; सत्यम् \= स्वरूपपरिणाममुलेक सत्यस्वरूपुले: तेषां \= वारंदरिलो (वारिकंटे); एषः \= ई परमात्म; सत्यम् सत्यमु.
+
+3. नेहनानास्ति किंचन - इह \= इक्कड, नाना \= ब्रह्मात्म कमुकानि, वेरैनवस्तुजातमु, किंचन \= इसुमंतयैननु, नास्ति \=
+
+लेदु.
 </details>
 
 <details><summary>मूलम्</summary>

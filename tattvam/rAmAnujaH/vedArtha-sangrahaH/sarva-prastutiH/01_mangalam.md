@@ -12,20 +12,6 @@ title = "०१ मङ्गलम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-I offer adoration to Vishnu, the all-pervading Supreme Being, who is the overlord of all  sentient and non-sentient entities, who reposes on the primordial Shesa, who is pure  and infinite and in whom abound blissful perfections. (1) 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-I offer adoration to Vishnu on whom depend all things without exception, sentient as well as nonsentient-Vishnu who reclines on the serpent Sesha and who is free from all imperfections and is, likewise, the treasure-house of auspicious qualities. 
-of all 
-
-NOTE :-In this Mangala Sloka, Sri Ramanuja offers his obeisance to his Ishtadevata and, at the same time, implicitly and explicitly states briefly, some of the doctrines of his philosophical system. By stating that all things, sentient and non-sentient, depend upon Vishnu, he refers to what is called Vishnu's Lila vibhuti, namely, this world of ours with all its variety, which exists for His play or sport. By saying that Vishnu reclines on the serpent Sesha, He hints at the region of eternal glory, which is Vishnu's Nitya vibhuti. As against Advaitins who hold that Brahman is with out attributes and differentiating features (Bheda), Ramanuja states that Vishnu, who is Brahman, has attributes which are innumerable and auspicious. By the words Aseshachitachit (all sentient and non-sentient things), the author also hints at the existence of many souls and not a single self or aiman, as Advaitins hold. The word Vastu which aseshachitachit qualifies hints at sentient and non-sentient things being real and not illusory as Sankara maintains. By offering his adoration, it may also be inferred that Ramanuja suggests to us the means of attaining Brahman. Sanskrit critics have laid down a rule that the introductory sloka or mangala sloka should give the gist of the book briefly, or at least hint at it. 
-
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 श्रीरामानुज स्वामी जी ने एक समय श्रीवेङ्कटाद्रि में श्रीवेङ्कटनाथ भगवान् की आज्ञा पाकर श्रीभगवान् की सन्निधि में वेद के तात्पर्यार्थों पर प्रकाश डालते हुये एक व्याख्यान दिया था । वही व्याख्यान उत्तरकाल में वेदार्थसंग्रह के नाम से प्रसिद्ध हुआ ।  
@@ -62,6 +48,101 @@ NOTE :-In this Mangala Sloka, Sri Ramanuja offers his obeisance to his Ishtadeva
 से  
 इस प्रकार श्रीरामानुज स्वामी जी चतुर्थ्यन्त पदों से प्राप्य वस्तु का निर्देश कर आगे " नमः” कहकर उपाय का निर्देश करते हैं। उपर्युक्तविशेषणविशिष्ट श्रीविष्णुभगवान् को नमस्कार है । यहाँ नमः शब्द भक्ति विवक्षित है । भक्ति से ही नमस्कार होता है । भक्ति ही मोक्ष का उपाय है ।  
 इस प्रकार श्रीरामानुज स्वामी जी ने प्रथम श्लोक से इष्टदेवतानमस्काररूप मङ्गलाचरण किया, तथा संक्षेप से स्वपक्ष की स्थापना भी की । इनमें मङ्गलाचरण कण्ठोक्त है, स्वपक्षस्थापन अर्थसिद्ध है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 1. Homage to the Principal to whom all spiritual[^183_1] and non-spiritual[^183_2] entities are accessory;[^183_3] Who reposes on Seșa,[^183_4] and Who is the treasury of immaculate and infinite beautiful qualities:[^183_5] Visnu.[^183_6]
+
+[^183_1]: 1. cit- "spiritual order of the Universe, sum-total of individual atmans," generally said of the evolved product of individualized souls, as against purusa- "the spiritual order" in its subtle, i.e., causal state (cf. infra $140). I prefer the rendering 'spiritual' to THIBAUT'S 'sentient' since strictly speaking sentiency is of matter, not of spirit. 
+
+[^183_2]: 2. acit- "non-spiritual order, material or physical component of the Universe," con- stituting the corporeal counterpart of cit to which it is subservient. 
+
+[^183_3]: 3. sesin "principal element to which other elements are accessory," especially the Supreme in relation to the orders of cit and acit which are sesa "accessory" to him in the sense that they are subservient to him, totally and inseparably dependent on him, serving his eminence. Cf. infra § 122 evamisvaraga tätisayädhänecchayopadeyatvam.. sarvasya vastunaḥ svarupam. This relation of principal-accessory is the counterpart of that of body-soul (sarirasariribhava) or mode-modified (prakaraprakäribh.) the first esp. under the aspect of the Supreme, the latter two under the aspect of the subject orders. 
+
+[^183_4]: 4. 'pun' (rather 'comparison/equation of the two concepts denoted by one term') on 1. the serpent Ananta-Seşa, 2. the subject orders of cit and acit. It would follow from R.'s exposition (§ 132) of the Supreme's entourage (śrī, paramavyoman etc.) as forming part of His essence (svarupa-) that strictly speaking Ananta too belongs to this essence and not to the orders of sesa. "This 'pun' is borrowed from Yamuna, Stotraratna 39-40 taya (sc. śriya) äsinam anantabhogini.. sarirabhedais tava šeşatan ("servitude") gatair yathocitam sesa ititare janaih. In the second sense sesaśayin- means "who resides (as the inner ätman) in the subservient orders of cit and acit." 
+
+[^183_5]: 5. kalyana (sc. guna-), the Supreme's six perfections (säḍguṇyam) jñāna, šakti, bala, virya (also dhairya), aiśvarya, tejas. R. does not explain himself on the relation of these gunas mutually (for traditional definitions see SCHRADER, Pañçaratra 32 sqq.; YID. vii); originally qualities somehow related to some aspect of the complex diviniy of Visnu (virya- "heroism" in his Vedic exploits and avataras, cf. GONDA, Early Visnuism, 118 sqq.-bala "id.", cf. also SvetUp. 6, 8 svabhäviki jñānabalakriya ca; saketi cf. VP. 6, 7, 60 sqq.-tejas "solar splendour") their number was apparently fixed at an early date (cf. VP. 6, 5, 79) and, reinterpreted, they played a role in the Pañcarātra doctrine of the Vyuhas, cf. SCHRADER, O.C., 34. 
+
+[^183_6]: 6. Visnu- name rarely used by R. for the Supreme (invariably named Nārāyaṇa) here employed for the double purpose of stating at the outset R.'s Vaisnava persuasion and of suggesting God's all-pervasiveness: viṣṇu- vyāpin/vyapaka-, cf. e.g. GBH. 11, 24 (rt. vis-) or/and his entering into the subject orders as their inner Ruler (antaryä- min-) (rt. vis- cf. ChUp. 6, 3, 2-3). This mangala sums up the fundamentals of R.'s doctrine.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+I offer adoration to Vishnu on whom depend all things without exception, sentient as well as nonsentient-Vishnu who reclines on the serpent Sesha and who is free from all imperfections and is, likewise, the treasure-house of auspicious qualities. 
+of all 
+
+NOTE :-In this Mangala Sloka, Sri Ramanuja offers his obeisance to his Ishtadevata and, at the same time, implicitly and explicitly states briefly, some of the doctrines of his philosophical system. By stating that all things, sentient and non-sentient, depend upon Vishnu, he refers to what is called Vishnu's Lila vibhuti, namely, this world of ours with all its variety, which exists for His play or sport. By saying that Vishnu reclines on the serpent Sesha, He hints at the region of eternal glory, which is Vishnu's Nitya vibhuti. As against Advaitins who hold that Brahman is with out attributes and differentiating features (Bheda), Ramanuja states that Vishnu, who is Brahman, has attributes which are innumerable and auspicious. By the words Aseshachitachit (all sentient and non-sentient things), the author also hints at the existence of many souls and not a single self or aiman, as Advaitins hold. The word Vastu which aseshachitachit qualifies hints at sentient and non-sentient things being real and not illusory as Sankara maintains. By offering his adoration, it may also be inferred that Ramanuja suggests to us the means of attaining Brahman. Sanskrit critics have laid down a rule that the introductory sloka or mangala sloka should give the gist of the book briefly, or at least hint at it. 
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+I offer adoration to Vishnu, the all-pervading Supreme Being, who is the overlord of all  sentient and non-sentient entities, who reposes on the primordial Shesa, who is pure  and infinite and in whom abound blissful perfections. (1) 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+|| वेदार्थ संग्रहः ॥
+
+मूलम् ||
+
+अशेषचिदचिद्वस्तुशेषिणे शेषशायिने निर्मलान न्त कळ्याणनिधये विष्णवे नमः॥
+
+अवतरणिक ...
+
+मायावाद महामोहप्रदारण परायणः! श्रीमास्यामुन योगींद्रोजीयाद्यतिपतेर्गुरुः॥ चार्वाकार त बौद्धमुख्य विविधश्रात प्रतिद्वंद्विदुर् वादव्याहत वेदधर्मभरण प्रोद्बद्धकक्षः स्वयम्| शेषो वैष्णव तत्त्ववित्त्वमहितश्रीलक्ष्मणार्यो भवद् यस्याजा निरतं प्रपन्न शिरसि प्रोद्दीप्त भूषायते॥
+
+पूर्वाचार्य सुसंप्रदायदयितामाम्नायरीतिं श्रितः पाराशर्यवचः सुधामधुरिमोद्गारानु भावोज्ज्वलः| श्रीभाष्यादि यथार्थत त्त्वकथनोदग्रार्ध भावाढ्य सद् ग्रंथाविष्कृति तोषिताखिल जगज्जियाद्यतींद्रश्चिरम्#
+
+1
+
+स्तुत्यं प्रह्वहृदाऒ प्रमेयमहिम श्रीलक्ष्मणार्याभिधं ज्योतिर्यत्प्रतिवादि घूकनिचयस्यांध्यं समापादयत्। विद्याभासमहांधकार जठराताकाश्यमानीय सद्- -विद्या वैभव भासमानमकरो दुर्वादनष्टं जगत् ॥ श्रीरामानुज देशिकेंद्र विहितो ब्रह्मप्रतिष्ठापकः
+
+श्रुत्युक्त्यन्वयत त्त्वबोधन विधोदग्रः समग्रश्चयः| श्रीमद्दाविड वेदसार महितो भाष्यादिवाक्योच्चयः बो भू याद्धरिभ क्ति भावित हृदामानंद कंदश्चिरम् ! कावालक्ष्मण देशिकेंद्र भणितिःः कावाल्प बुद्धिश्चमे? नूनं स्वीयलघुत्वमेव विशदीकर्तुं प्रवृत्तो ह्ययम् | नोचेन्मंदमते रसंश्रितगुरूपा स्तेर्ममैतत्कथं वेदान्तार्थगभीरवार्धि तरणव्यग्रत्वमद्दा! भवेत् ?
+
+चेतोमे सततं यतींद्रचरण श्रीपुंडरीकोद्गत- क्षाद्रास्वादनलोलुपभ्रमरतामातायता मन्वहम् | यद्धिप्रोद्धत दुष्टसंस्कृति महामोहाति खिन्नं चलं तत्त्वालोकन शक्ति हीन मतुलं चापल्यमागाहते!
+
+वेदार्थसंग्रह स्येदमांध्यां विवरणंकृतम् | रंगरामानुजभ्येन भूयात् श्रीहरितोषकम् ||
+
+विविधवाद कोलाहल सम्मूर्छितमै, तत्त्वप्रकाश विदूरमै अपमार्गमुन बडिन यार्षवचन समन्वयशैलिनि, संस्करिंपनॆंचि अपॊरकरुणापरवशुलैन भगवद्रामानुज मुनींद्रुलु, प्रतिपक्ष निराकरण पुरस्सरमुगा, स्वपक्ष प्रतिष्ठापनमॊनर्चुटकु_-विविधो पनिषद्वचन_-तत्त्वयाथार्थ्य निर्णायकमगु वेदार्थ संग्रह" मनु प्रकरणग्रंथमु नारंभिंचुचु स्वाभिमत देवतोपासनात्मक मगु मंगळमुनु, तन्मुखमुगा प्रतिपाद्यविषय संग्रहमुनु
+निर्देशिंचुचुन्नारु, ‘अशेष' इत्यादि.
+
+अनुवादमु:- समस्त मैन चित् (जीव) अचिद् (जडप्रपंच रूपमगु वस्तुजातमुनकु 'शेषि' (स्वामि) यैनवाडुनु, पालसंद्र मुन ‘शेष’शय्यपै पव्वळिंचिनवाडुनु, निर्मलमु, अपारमुनैन कल्याणमुनकु (मंगळमुनकु) आकरमैनवाडुनु, सर्वव्यापियु जैन श्रीमन्नारायणुनकु प्रणतिनि समर्पिंचुचुन्नानु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई श्लोकमुन उपेयमु (पॊंददगिनदि) उपा यमु (साधनमु) प्रतिपादिंपबडिनवि. निखिलोपनिषत्सिद्धमगु श्रीमन्नारायणात्मक परब्रह्ममु उपेयमु. इदि नालुगु विशेषण विशेष्यवाचकशब्दमुलचे निर्देशिंपबडिनदि. 'नमः' अनु शब्दमुचे उपा यमु निर्देशिंपबडिनदि. 'विष्णवे' अनु विशेष्यवाचकशब्दमुचे निर्देशिंप बडिन परब्रह्ममु श्रीमन्नारायणुडु. विष्णुव्याप्ता अनु धातुवुनकु अंतट व्यापिंचियुंडुटयनि अर्थमु. 'अतर्बहिश्चतत् नर्वं व्याव्य नारायणः स्थित'' इत्यादि श्रुतिसमुदायमुचे श्रीमन्नारायणुनके सर्वव्यापित्वमु (अंतट – वॆलुपल लोपल व्यापिंचियुंडुट)
+- सिद्धिंचु चुन्नदि. सर्वव्याप्ति रूपमगु ऐश्वर्यगुणमुनु ख्यापन मॊनर्चुटद्वारा ब्रह्मरुद्रादुलंदीश्वरत्वमु लेदनि चॆप्पुटके 'विष्णु' शब्दमुनु विशेष्यमुगा निर्देशिंचुट. निखिलजगत्सृष्टि स्थितिलय कारकुडै, सर्वव्यापियै, परमप्राप्युडैन भगवानुनि स्वरूप स्वभावमुल निष्कर्षिंचुटके 'अशेष चिदचिद्वस्तु शेषिणे', 'शेषशायिने' ‘निर्मलान न्त कल्याण निधये' अनु मूडु विशेषणमुलु. 'चित्' अनगा जीवुडु. 'अचित्' अनगा जडमैन प्रपंचमु. ई रॆंडिटिनि निय मिंचुवाडु कनुक श्रीमन्नारायणुडु 'शेषि'. अनगा स्वामि. चिद चिवात्मक (जीनजडात्मक) समस्त वस्तुजातमु श्रीमन्नारायणुनकु शेषमु. अनगा आयनके परतंत्रमै, आयन कतिशयमुनु कल्गिंचुट कॊरके परिग्रहिंपबडुनदि. इट्टि भगवत्पारतंत्य्रभाग्यमुनु
+
+3
+पॊंदिनवारु कनुक अन न गरुड विष्वक्सेनादुलु कूड शेषुले. श्रीमन्ना रायणुडु शेषि. अनगा चेतनाचेतनात्मक समस्त वस्तुजातमुनु सृजिंचि, अंदु तानु अंतर्यामिगा प्रवेशिंचि, लोनुंडि नियमिंचु चुंडुवाडु. 'अशेष' अनु पदमुचेत चेतनुलु अनेकुलु.—अनगा जीवनानात्वमु (जीवानेकत्वमु) सूचिंपबडुचुन्नदि 'अशेषचिद चिद्वस्तु' अनुचोट 'वस्तु' पदमुचेतचेतनाचेतनात्मकमैन समस्त प्रपंचमुवस्तुवु, अनगा वास्तवमैनदि.--अनगा मायावादुलु चॆप्पुनट्लु [असत्यमु] मिथ्य कादनि सूचिंपबडिनदि. स्वामियगु श्रीमन्नारायणुनकु... चेतनाचेतनात्मकमगु वस्तुजातमुनकुमुगल संबंधमु 'शेषशेषि भावमु' अनि सूचिंपबडिनदि. ई शेषशेषि भावमु नु गुरिंचि भगवद्रामानुजुलु वेदार्थसंग्रहमुनु प्रस्तुत ग्रंथ मुन निरूपिंचियुन्नारु. 'अशेष वस्तु शेषिणे' अन्नंतमात्रमुनने वस्तुशब्दमुचेतने, चेतनाचेतनात्मक प्रपंचग्रहणमगुचुंडगा, चित्- अचीत् शब्दमुल रॆंडिटिनि प्रयोगिंचुटचे यादव प्रकाशमतमु निराकरिंपबडुचुन्नदि. यादवमतमुन सर्वमु चेतनमे. घंटादि वस्तुवुलयंदु चैतन्यमु अभिव्यक्तमुकाक युंडुनु. अच्चट चित्_अचित्—अनु विभागमु लेदु. ई मतमुकंटे वैलक्ष ण्यमुनु तॆलुपुटके चित्- अचित् अनि निर्देशमु. 'अशेष चिंचिद्वस्तु शेषिणे' अनु ई विशेषणमु चेतने तत्वमसि' इत्यादि वेदान्त वाक्य मुलंदु, जगत्तु -ब्रह्ममु अनु नीरॆंडिटिकिनि शरीर-शरीरिभावसु निमित्तमुग जेसिकॊनि, सामानाधिकरण्यमु मुख्यमुगने कुदुरु चुन्नदनियु सूचिंपबडिनदि. ई शरीर
+ई शरीर शरीरिभावमु, सामानाधि करण्यमु मुन्नगुनवि ग्रंथमुन मुंदु मुंदु विवरिंपबड गलवु. ई विशेषणमुचेतने शांकराभिमतमगु जीवब्रह्म तादात्म्य मु मुन्नगुनवि निराकरिंपबडुचुन्नवि. इक्कडने भास्करमतमु कूड निराकरिंपबडुचुन्नदि. ई विशेषणमुचे “लीलाविभूति” विशिष्टुडु भगवानुडनि तॆलियजेयबडुचुन्नदि. ई समस्त जगत्तुनकु लीला
+कनुक ---
+
+Comm
+विभूतियनि पेरु. वैकुंठमु, अक्कडगल अनन्त गरुड विष्वक्से नादुलु नित्यविभूतियनि पिलुवबडुदुरु, नित्यविभूतितो कूडिनवाडु कूड श्रीमन्नारायणुडेननि तॆलुपुटकु 'शेषशायिने' अनि विशेषणमु. शेषुडनगा दासुडु- किंकरुडु. अनंतुनकु शेषुडनु पेरु सार्थकमु. कनुकने भगवद्यामुन मुनुलु- स्तोत्ररत्नमुन--
+
+'निवास शय्यासन पादुकांशुकोनधान वर्षातपवारणादिभिः | शरीरभेदै स्तव शेषतांगतैः निरंतरं शेषइतीरितो जनै शि"॥
+
+'निवासमु, पडक, आसनमु, पादमुंचुकॊनु पीट, वस्त्रमु, दिंडु मुन्नगु वस्तुवुलुगा नमरियु, तन पडगलचे स्वामि पै वर्षमु, ऎंड पडकुंडगा निवारिंचियु, तन देहमुयॊक्क विविध भंगिमलचे कैंकर्यमॊनर्चुचु, अनंतुडु शेषधर्म निर्वहण मुननाद्यु डै _आदिशेषुनिगा लोकुलचे कीर्तिंपबडुचुन्नाड'नि नुडि विरि. 'शेषशायिने' अनु शब्दमुनकु शेषनामधेयुडगु अनंतुनि शय्यगा जेसिकॊनि पालसंद्रमुन पव्वळिंचिनवाडनि सामान्यार्थमु कागा, नित्यविभूतियनि पिलुवबडु वैकुंठमु अंदलि समस्त पार्षद(सेवक)वर्गमु, पत्नीप्रभृति समस्तमु भगवानुनकु 'शेष’ भूतमनि चॆप्पबडिनदि.
+
+ईविधमुगा रॆंडु विशेषणमुलचेतनु लीलाविभूति, नित्य विभूतुलतोकूडिनवाडु भगवानुडनि चॆप्पबडिनदि.
+
+' निर्मलास्त कल्याण निधये' अनु विशेषणमुचे निर्मलमु, अनन्तमुनैन कल्याणमुनकु निधियैनवाडनि यॊक यर्थमु. सकल विध दोषरहितमै अपारमैन मंगळमुनकु निधि (स्थानमु) अयिन वाडनि यभिप्रायमु. ई विशेषणमुचे उपाधि संबंधमुचे विविध मलास्पदमु ब्रह्ममनि चॆप्पिन भास्कर यादवादुल मतमुलु निराकरिंपबडिनवि. मरियु निर्मलुडु, अनंतुडु, कल्याणनिधि यनि चॆप्पुकॊन्नचो 'निरवद्यं' 'निरंजनम्' 'अपहतपाप्मा' 'समस्त हेय
+रहितं विष्ण्वाख्यं परमं पदम्' इत्यादि वचनमुलचे सिद्धिंचिन निर्दोष त्वमु ‘निर्मल' पदमुचेतनु, 'अनन्त' पदमुचे देश, काल, वस्तु रूपमैन त्रिविध परिच्छेदमु लेनिवाडुनु, सत्यं ज्ञानमनस्तं ब्रह्मा' इत्यादि श्रुतुलचे प्रतिपादिंपबडिन परब्रह्मस्वरूपुडु श्रीमन्ना रायणुडेननियु सूचिंपबडुचुन्नदि. कल्याण शब्दमुनु कल्याण गुण परमुगा व्याख्यानिंचिनचो अपार कल्याणगुण गण विशिष्टुडनि स्फुरिंचुचुंडगा, निर्गुणब्रह्मवादमु निराकरिंपबडुचुन्नदि. ईविधमुग हेयप्रत्यनीकत्वमु ( हेयमुलैन दोषमुलकु विरुद्धमै युंडुट) कल्याणगुणाकरत्वमु (माधुर्य, सौशील्याद्यपार मंगळगुणमुल काकरमैयुंडुट) यनु ... द्विविधलिंगविशिष्टमु . (उभयलिंग विशिष्टमु) ब्रह्ममु अनि सूचिंपबडिनदि. विष्णुशब्द प्रयोगमुनुबट्टि, योगशक्ति (प्रकृति-प्रत्ययव्युत्पत्ति)नि पुरस्क रिंचुकॊनिमात्रमेकाक, रूढीचेकूड, प्राप्युडु पॊंददगिनवाडु) श्रीमन्नारायणुडेननि निर्णयिंपबडिनदि. इंतवरकु नालुगुशब्दमुल चेतनु (अशेष चिदचिद्वस्तु शेषिणे, शेषशायिने, निर्मलानस कल्याण निधये, विष्णवे अनु नालुगु पदमुलचेतनु) प्राप्यमु निर्णयिंप बडिनदि. इँक 'नमः' अनु शब्दमुचे पूर्वोक्त परब्रह्म स्वरूपुडैन श्रीमन्नारायणुनि पॊंदुटकु 'उपायमु' निरूपिंपबडुचुन्नदि. 'मन्मनाभवः मद्भक्तः मद्याजी, मांनमस्कुरु' अनु गीतावचनमुचेतनु, 'ध्यानार्चनप्रणामादिः अत्यर्थप्रियः तताप्तिफलः' अनु भगवद्रामानुज वचनमुचेतनु उपासनांतर्गतमुग नमस्कारमु उपायमुगा चॆप्पबडिनदि. प्राप्युडु (पॊंददगिनवाडु)नु, प्रापकमु (पॊंदिंचु नट्टि उपायमैनवाडुनु) भगवासुडेननि संप्रदायमु. कानि उपासनांगमुगा निच्चट प्रणाममुनकुकूड उपायत्वमु अर्थ सिद्धमु.
+
+ई विधमुगा नीश्लोकमुन विशिष्टाद्वैतमनि पिलुवबडु भगवद्रामा
+
+6
+11
+
+2
+नुजमतसारमु संग्रहिंपबडिनदि. अशेष श्रुतिवचन तात्पर्यसिद्ध मगु परब्रह्ममु श्रीमन्नारायणुडे. आयन ई कनुपिंचुचुन्न निखिल जीव जड प्रपंचमुनु सृजिंचि लोपल प्रवेशिंचि नियमिंचु चुन्नाडु कावुन शेषि. नित्यविभूतियनि पिलुवबडु श्री वैकुंठमु, लीलाविभूतियनि पिलुवबडु ई जीवजडात्मक प्रपंचमु--अस्वतंत्र मै भगवानुनकु शरीरमुगा वेरुचेयरानि विधमुग नमरियुंडि आ भगवानुनके अतिशयमुनु कलिगिंचुनदि कावुन शेषमनि पिलुवबडुनु. ईविधमुग _'चित्' (जीवुडु) 'अचित्' (जडमु) 'ईश्वरुडु' (निय मिंचुवाडु) अनि त त्त्वत्रयमु. श्रीमन्नारायणुडु सकल कल्याण गुणविशिष्टुडु. कनुक निर्गुणुडु काडु (गुणरहितुडु काडु). तत्त्व मस्यादि वेदान्त वाक्यमुलु आ भगवानुनकु ई जीवजडात्मक प्रपंच मुनकुगल शरीर शरीरिभाव मूलमगु तादात्म्यमुने मुख्यमुग सामानाधिकरण्य निर्देशमुखमुन प्रतिपादिंचुचुन्नवि. कनुक जीव ब्रह्ममुलकु स्वरूप तादात्म्यमु लेदु. अट्टि श्रीमन्नारायणुडे परमप्राप्युडु. आयननु पॊंदुटकु आयने प्रापकमैन युपायमु. नमस्कारादुलु कूड उपासनांगमुगा उसायमु
+
+लगुचुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>

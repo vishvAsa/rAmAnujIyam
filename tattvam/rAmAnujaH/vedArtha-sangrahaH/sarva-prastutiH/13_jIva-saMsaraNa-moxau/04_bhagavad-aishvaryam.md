@@ -127,6 +127,29 @@ title = "०४ भगवद्-ऐश्वर्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The same is established on the strength of śrutis like no other path is there for him to tread.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This comes to saying that the release of the Jiva from samsara, which is characterised by association with prakriti possessed of varied qualities resulting from karma, is impossible without self-surrender to the Lord (prapatti).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+the individual self, of the character described above, knows no emancipation from this bondage, of the nature of association with physical forms characterized by the various qualities which has been brought about by karma, except by surrender to the Supreme.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+:: सर्वजीवुलकु परमात्मये प्रेरकुडु - आयनकॆट्टि दोषमुलंटवु ::
+</details>
+
 <details><summary>मूलम्</summary>
 
 मया ततम् इदं सर्वं जगद् अव्यक्तमूर्तिना ।  
@@ -149,6 +172,23 @@ title = "०४ भगवद्-ऐश्वर्यम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>rAjagopAla</summary>
+
+The Srutis also state that there is no other way to attain Brahman.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Shruti also says, ‘There is no other way for this goal (Pu.Suk. 17)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ "ननुच सर्वस्यजन्तोः परमात्मा अंतर्यामि. तन्निया - म्यंच सर्वम्" - इत्युक्तम्; एवंचसति विधिनि षेधशास्त्रा- णाम् अधिकारी नदृश्यते; यःस्वबुद्ध्यॆव प्रवृत्ति निवृत्ति - शक्त ः स एवं कुर्यात्, सकुर्यादिति विधिनिषेधयोग्यः॥ नचैषदृश्यते। सर्वस्मिन् प्रवृत्ति जाते सर्वस्य प्रेरकः-- परमात्मा-कारयिता इति तस्यसर्व नियमनं प्रति- पादितम्। रूयतेच "एषएव साधुकर्मकारयति तं यमेभ्योलो केथ्यउन्नि नीषति: एष एवा साधुकर्मकार - यति_तं—यमधोनिनीषति" (कौषत-3-9) इति साध्व- साधुकर्मकारयितृत्वात् नैर्घृण्यं च
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -216,6 +256,34 @@ title = "०४ भगवद्-ऐश्वर्यम्"
 श्रीभगवान् ने अपने ऐश्वर्य की  
 विचित्रता का वर्णन किया है।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^239_360] In the smrti: In an unevolved form do I pervade this entire Universe: [^239_361] all creatures depend on Me but I do not depend on them.
+[^239_360]: 360. TaittĀr. 3, 13; 1 tam evam vidvan amṛta iha bhavati/nänyaḥ pantha ayanāya vidyate; note that acc. to R.. the word for knowing (vedana-), sc. in vidvän, is synonymous with upasana- or bhakti-.
+[^239_361]: 361. BhG. 9, 4; R. GBh. explains avyaktamurtina as aprakäsitasvarupena mayantaryämiņā.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Gita further says:- "This world is all pervaded by me without revealing my form; all beings rest in me (their inner self), (but) I do not depend on them; nor do they rest in me (by actual physical contact but by my will).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘By me, of the imperceptible form, is all this permeated. All beings have their being in me and I do not have my being in them. And again, they do not have their being in me. See this transcendent power of mine, the power of Ishvara (Gita, 9:4-5)’; as the Supreme has all powers, its control of the cosmos is surpassingly wondrous. The text says, ‘Controlling all this universe by a mere part of myself I abide (Gita, 10:42)’. The meaning of this is, ‘I have entered this infinitely variegated and wondrous universe as its inner self by an infinitesimal part of myself and control all by mere will. In this form I abide, possessed of infinite and immense glory, an ocean of exalted attributes and an unsurpassed wonder’. The mystery of the Divine is further praised, ‘Who can comprehend that incomprehensible form of Brahman, which being one, is many and being many, is one’. God is one as the ruler of the universe. But he enters into all spiritual and physical entities as their inner self, appropriates them as his wondrous forms and modes and causes wondrous activities. Thus he flourishes in a plurality of forms. Having thus entered into this wondrous and manifold universe by an infinitesimal part of himself as its inner soul and controlling it all, though God stands in a plurality of forms, he remains absolutely one, the repository of infinite and surpassingly perfect attributes, the Lord of lords, the highest Brahman, the supreme Person, Narayana;
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अतोच्यते!
+
+सर्वेषामेवचेतनानां चिच्चक्तियोगः, प्रवृत्ति -
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>मूलम्</summary>

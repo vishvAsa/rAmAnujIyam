@@ -14,11 +14,6 @@ title = "०३ भगवत्प्राप्त्युपायः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-हार्दं रहस्यं शरणागत्याख्यं न वक्ति 🙂। परे ऽपूर्णावगत्या परिहसन्तीति भिया?!
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 [[३१८]]  
@@ -37,6 +32,36 @@ title = "०३ भगवत्प्राप्त्युपायः"
 इस प्रकार का प्रेम मिश्रित ध्यान ही परभक्ति है,  
 यही भगवत्प्राप्ति की पूर्वास्था है ।  
 यह पराभक्ति ही भगवत्प्राप्ति का साधन है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 141. We have already declared that the means of attaining Brah- man is a superior bhakti in the form of rememorization staggered to a state of extremely lucid perception, which is immeasurably and overwhelmingly dear to the devotee.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Taittiriya Upanishad: Brahmananda - valli: 6 The means of attaining Brahman has already been stated to be only bhakti (parabhakti) which is of the nature of constant meditation so intense as to become equal to vivid perception (pratyaksha).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The means for the attainment of Brahman is paraBhakti, which is of the nature of meditation that has become an object of supreme attachment (to the meditator) and has acquired the vividness of clearest perception.
+
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+हार्दं रहस्यं शरणागत्याख्यं न वक्ति 🙂। परे ऽपूर्णावगत्या परिहसन्तीति भिया?!
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ii भगवत् स्ट्राप्युपाय निरूपणमु ॥
+
+मू॥भगवत्प्रप्त्युपॊयश्च शास्त्राधिगततत्त्वज्ञान पूर्वक - स्वकर्मानुगृहीत—भ क्ति निष्ठासाध्यानवधिकातिशय स्त्रीय
 </details>
 
 <details><summary>मूलम्</summary>
@@ -65,6 +90,29 @@ title = "०३ भगवत्प्राप्त्युपायः"
 इस भक्तिरूपी ज्ञान को लेकर ही  
 शास्त्रों में कहा गया है कि  
 ज्ञान मोक्ष का साधन है ।+++(4)+++  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+It is achieved by complete devotion of bhakti which is furthered by the performance of one's proper acts preceded by know- ledge of the orders of reality as learnt from the śastra.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This supreme bhakti (parabhakti) results from Bhaktiyoga promoted by the performance of the duties and rites prescribed for one in accordance with one's varna and asrama with a knowledge of the truths (tattva) obtained from the Sastras, The %7 [[214]] word bhakti is used in the of love (preeti) and love is or knowledge.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This paraBhakti is to be attained through the pathway of devotion, which in its turn is aided by one’s performance of his duties after a due understanding of the nature of reality through the scripture.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+442
 </details>
 
 <details><summary>मूलम्</summary>
@@ -106,6 +154,24 @@ title = "०३ भगवत्प्राप्त्युपायः"
 ### सुखस्य ज्ञानत्वम्
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+[^296_789] The word bhakti has the sense of a kind of love, and this love again that of a certain kind of knowledge.
+[^296_789]: 789. 1.e. the discriminatory knowledge of the ontological orders of prakṛti, purusa and God.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The term Bhakti signifies a particular kind of love. (priti). Love is a particular kind of cognition.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 > ननु च सुखं प्रीतिरित्यनर्थान्तरम् । सुखं च ज्ञानविशेषसाध्यं पदार्थान्तरमिति हि लौकिकाः । 
@@ -123,6 +189,11 @@ title = "०३ भगवत्प्राप्त्युपायः"
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+विशदतमप्रत्यक्षतापन्ना नुध्यानरूप-परभ क्ति रेव इत्यु क्षम् | भक्ति शब्दश्च प्रीतिविशेषेवर्तते। प्रतिश्च ज्ञानविशेष
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -155,6 +226,11 @@ title = "०३ भगवत्प्राप्त्युपायः"
 इस प्रकार ज्ञान तीन प्रकार के होते हैं ।
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+> > एव
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतदुक्तं भवति विषयज्ञानानि सुखदुःखमध्यस्थसाधारणानि । 
@@ -176,6 +252,29 @@ title = "०३ भगवत्प्राप्त्युपायः"
 प्रतिकूल विषयों का ग्रहण करने वाले ज्ञान दुःख कहे जाते हैं ।  
 मध्यस्थ विषयों का ग्रहण करने वाले ज्ञान मध्यस्थ कहलाते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+- However, according to people in the world love has no other sense than that of pleasure, and pleasure that is to be realized by a certain kind of knowledge is a different thing altogether.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+sense of a special form only a form of jnana It may be stated by way of objection: "Pleasure and love are synonymous terms and men of the world say that pleasure is something different from jnana or knowledge and that it is the effect of jnana and not jnana itself. " It is not so. The special or particular kind of knowledge from which pleasure is said to result is itself pleasure.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘But love is the same thing as joy. Joy, as understood in the world, is something that results from cognition and is other than cognition’. If this objection be raised, we answer that the truth is not so. The cognition which said to result in joy, is itself that joy.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- भगवंतुनिपॊंदुटकु उपायमु परभक्तिये ननि चॆप्पबडिनदि. ई परभक्ति शास्त्रमुलवलन तॆलियबडिन तत्त्व ज्ञानमुकलिगि, तत्पूर्वकमुग स्व (वर्णाश्रमोचित) कर्ममुल नाच रिंचुटचे पुट्टिन भ क्ति निष्ठचे (स्थिरभक्ति चे) साधिंपदगिनदियु अपार मगु नतिशयमुतोकूडि प्रेमास्पदमै, स्वच्छमगु प्रत्यक्षमुवलॆ नेर्पडि अनुध्यानमनि पिलुवबडुनदि. भक्तियनु शब्दमु प्रीतिविशेष मुनु बोधिंचुचुन्नदि. प्रीतियनगा विशिष्टमगु ज्ञानमे!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -221,6 +320,29 @@ title = "०३ भगवत्प्राप्त्युपायः"
 सुख ज्ञान से भिन्न नहीं है,  
 सुख और प्रीति एक होने से  
 प्रीति भी ज्ञान विशेष ही है।
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+-No, for whatever kind of knowledge is said to lead to pleasure is pleasure itself.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+To explain; - The knowledge of objects may be of the nature of pleasure (sukha), pain (dukkha) and that which is neither pleasure nor pain. These acquire their special character as pleasure or pain or that which is neither pleasure nor pain from the nature of the objects. That juana or knowledge which is characterised by a special object and which is said to produce pleasure is itself pleasure. There is nothing other than that knowledge to be called pleasure (sukha). From this knowledge characterised by a certain kind of object, we can explain whatever is meant by the word 'pleasure' (and there is no need to postulate an addtional entity or category called 'pleasure').
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To Explain: Cognition of objects is common to all the three types of experiences — joy, pain and emotional neutrality. Cognition, which depends upon its objective content for its specific quality, acquires the aforesaid qualities (of joy or pain or the neutral state) as determined by its objective content. The cognition of that object — the cognition qualified by which object is said to lead to joy — is itself the joy in question. Nothing other than this cognition can be discerned in the experience of joy. By this cognition itself the experience of joy is accounted for.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- भक्ति स्वरूपमु, 267, 268, 234, 298, 293 पुटल लोनि अनुवाद विवरणमुललो चूडनगुनु.
 </details>
 
 <details><summary>मूलम्</summary>

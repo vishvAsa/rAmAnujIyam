@@ -34,6 +34,32 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 उत्तर देना चाहिये ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§119. Further, those who maintain that the texts bear only on things to do should tell us how they define a 'thing to do". -It is that which comes into existence on the existence of an opera- tion and is the aim of that operation,[^270_626][[P271]] Then the question arises: what is this 'aim of operation"?
+[^270_626]: 626. karyatva: kṛtibhavabhävitä kṛtyuddeśyata ca; kerti "operation" but not yet materialized, still conative: "volition" is another approximate rendering; cf. JHA, p. 336 "the karya by its very nature is something brought about by kerti, or operation; and this operation is none other than the exertion [prayatna] of the agent." So it is rightly said that karya comes into existence on the preceding existence of an operation. It is moreover that at which the operation aims: uddeśya. Lacombe, note 974, remarks "pour Ramanuja, cette notion est identique à la précédente [ie, karya, v.B.]; on peut la désigner comme la "fin de l'action" par opposition à la "fin de l'agent", la fin de l'action n'étant que" un moyen de la fin de l'agent;" but the Prabhakara view is the exact oppo- site of this: in fact the goal of the agent is itself subordinated to the goal of the action: see below. -The aim or objective of operation is that in view of which, or to which end, the operation takes place.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+that is why avadanas are called by that name (i. e.) those that cut. #### Contra-apUrva Note:-- Sri Ramanuja first refuted the theory that the meanings of words are first understood only when they are employed to denote an action or a thing to be done. Later, he said that, even on the assumption that this theory is true, the Vedantic texts must be considered as affording valid knowlege in as much as, in Vedanta, actions or things to be done are prescribed. [[174]] Now, be proceeds to show that what the Mimamsakas mean by the thing to be done (karya) namely, apurva (a potential created in the soul by the activity connected with rites and sacrifices, which, later on, results in certain fruits) cannot be properly defined and has no foundation in fact, being only an unnecessary and dogmatic assumption. Sri Ramanuja points out that the definitions which might be given by Mimamsakas of apurva or karya would apply either to the rite or the fruit of the rite and not merely to this karya or apurva. #### Not that which is aimed by volition Further, those who hold this theory regarding the meanings of words as being related only to a thing to be done, they should define what they mean by karya or 'the thing to be done' (when they say it is identical with apurva.) If they say karya or apurva is what is produced by the volition (kriti or mental effort) and is, at the same time, aimed at by the volition, we ask, what is meant by "that which is aimed at by the volition? - (1) If the reply is "that with which the volition concerns itself is that which is aimed at by the volition", volition which is an activity of a person cannot have any concerns (adhikara) or aims (for only persons have aims and concern themselves with activities like sacrifices).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Now, those who hold. that the meaning of words lies in what ought to be done must surely offer a definition of ‘What ought to be done’. You may define that which is to be accomplished as ‘What follows an act and is aimed at by it’. In that case we ask for the meaning of ‘being aimed at’. You may add, ‘That for the sake of which the act is undertaken is the meaning of being aimed at by the action’. Then what is the meaning of ‘being that for the sake of which an act is undertaken’, the act being something a man does? You may further reply by saying, ‘That is being aimed at by an act, for the sake of the attainment of which an agent performs an act’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नारु.
+
+मू॥ अतः, परिनिष्पन्नेवस्तुनि शब्दस्य बोधकत्वशक्त्यवधारणात् सर्वाणि वेदान्त वाक्यानि सकलजगत् कारणं सर्वकल्याण - गुणाकरम्, उत्त लक्षणं ब्रह्मबोधयन्त्यावः
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च कार्यवाक्यार्थवादिभिः किम् इदं कार्यत्वं नामेति वक्तव्यम् । 
@@ -134,6 +160,32 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^271_627] Then define what is the 'object envisioned by operation', taking operation as a human activity.
+[^271_627]: 627. yad adhikṛtya krtir vartate; in SBh., 1. c., the same is expressed more con- cisely: kṛtyuddesyatvam kṛtikarmatuam "the kṛtyuddeśa is the object of the operation".
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+How can volition have 'concerns' (adhikara)? - (2) If the definition is altered or amended in this way: "That desirous of securing which a person produces the mental effort (or volition) is what is aimed at by the volition”, it would become too wide as a definition (ativayapti) for, then, that which is desired would become that which is aimed at by the volition. (It would apply to svarga or any worldly enjoyment that the sacrificer desires as well as to the apurva).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Then on that clarification, ‘to be aimed at by an act’ means precisely ‘to be desired’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- कनुक, इदिवरके सिद्धिंचियुन्न वस्तुवुनु बोधिंचुटलो शब्दमुनकु शक्ति कलदनि निश्चयिंपबडिनंदुन, समस्त मुलैन वेदान्त वाक्यमुलु (सत्यंज्ञानमनन्तंब्रह्म इत्यादि श्रुति वचनमुलु) समस्त जगत्तुलकु कारणमैनदियु, सकलकल्याणगुण मुलकु खनियैनदियुनगु पूर्वमु चॆप्पबडिन लक्षणमुलुकल पर ब्रह्ममुनु तप्पक बोधिंचुचुन्नवि.
+
+-: कार्यार्थमंदे शब्दमुलकु शक्ति नंगीकरिंचिननु ब्रह्म प्रतिपादनमु कुदुरुननि निरूपिंचुट :-
+</details>
+
 <details><summary>मूलम्</summary>
 
 कृतिभावभाविता कृत्युद्देश्यता चेति चेत् -  
@@ -195,6 +247,36 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 साधन को अपना मानकर उसमें प्रवृत्त होता है ?  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^271_628] -The aim or objective of an operation is that desirous of which man enters upon an operation.
+[^271_628]: 628. adhikara-. [^271_629] -Well, then the aim, or the thing aimed at by the operation, is iden- tical with the thing desired by man.
+[^271_629]: 629. ŚBh. 1.c. kṛtikarmatvam (= kṛtyuddesyatvam) ca kṛtyä präptum istatamatvam "the object of the operation is that which is most desired to be obtained by the opera- tion". [^271_630] Or if you think that a desired object has two aspects: that of being present as the object of desire, and that of actuating a person, and say[^271_631] that the latter aspect, that of actuating a person, alone constitutes the aim of operation is wasted effort due to bias in favour of your own view.
+[^271_630]: 630. iştatvam krtyuddeśyatvam; thus the definition is reached that a karya is the object of desire.
+[^271_631]: 631. As the Prabhakara does: the reward-e.g., heaven-is only of secondary importance in itself, as a reward: its main function is to specify the adhikarin as one who is svargakāma "desirous of heaven" and on whom the karya is incumbent. Con- sistently reasoned from this premisse it follows that the karya is ultimately its own end, or, in more moral terms (the appropriateness of which may, however, be questioned) "duty for duty's sake": I refer to HIRIYANNA's intereseing paper The doctrine of niyoga J. Or. Res., Madras Vol. XV, Part II (1946). For actually the very fact that the object, which is thus understood to be the object of desire, cannot be realized unless an effort is made, actuates a per- son, for all activity starts thence. When a person understands, after the desire has arisen, that he cannot realize his desire unless he makes an effort, the desire to be active arises and in consequence thereof he is active. This is the view that the experts take. It follows that in reality one's action has[[P272]] no other aim or objective than gaining for oneself, as a result of one's own efforts, the object of one's desire;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Mimamsaka might reply, > "There are two aspects of desire, one is existence as the object of the desire > and the other is the power of stimulating the person [[175]] to act. > It is this stimulating or inspiring aspect > that forms the definition of "that which is aimed at by the volition. " This effort (to amend the definition) which is due to an obstinate insistence on one's theory is all in vain. The power of stimulating or inspiring is nothing but the absolute dependence of what appears to be the object of desire on one's own effort for its realization (i. e.) that the object desired cannot be attained except by one's own effort; for only then (i. e.) after realising that it cannot be secured without one's effort, does one proceed to enter on the activity. When the desire for a thing (svarga and the like) has arisen, and when the person realises that the desired object cannot be secured without beginning his effort, the desire to act arises and then the person acts. This is the order of sequence as understood by those who know the truth of these things.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+You may develop your explanation this way: ‘What is desired has two forms. In the first place, it is an object of desire. In the second place, it is what prompts effort on the part of the agent. This latter is the meaning of “being aimed at by an act”. ’ Now we say, that this labour of explanation, proceeding, as it does from an undue attachment to your own theory, is Indeed futile. Our argument is this: By this property of ‘prompting effort’ can be meant only ‘the impossibility of what is conceived as an object of desire coming into existence, without the agent’s effort to bring it about’. It is this consciousness (of the unattainability of an object of desire without one’s own exertion) that starts all action. Those who know the truth on this matter describe the process as follows: After the origination of desire, if the agent understands that the object of desire cannot come into existence without his own volitional effort, he develops the desire to act. Then the man acts.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ असिच—-कार्यार्थे एवव्युत्पत्तिरस्तु.
+वेदान वाक्यानि -
+364
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 > यदधिकृत्य कृतिर्वर्तते  
@@ -253,6 +335,25 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इस प्रकार श्रीरामानुजध्वामी जी ने कार्य के साधारण धर्म कृत्युद्देश्यत्व का खण्डन किया है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+how can you fail to see this?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, there is no such thing as that which is aimed at by the volition (apurva) apart from the desired object - object being dependent for its attainment on one's volition.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मोपासन विषय कार्याधिकृत विशेषणभूतफलल्वेन, दुःखासंभिन्न देशविशेषरूप स्वर्गादिवत्. रात्रि सत्प्र-- प्रतिष्ठावत्, अपगोरणशतयातना साध्यसाधन भाववच्च, कार्योपयोगितयैव सर्वं बोधयन्ति ।
+
+इत्यत्प्र
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्प्राप्तीच्छया कृतिम् उत्पादयति पुरुषः तत् कृत्युद्देश्यत्वम् इति चेद् धन्त तर्हीष्टत्वम् एव कृत्युद्देश्यत्वम् । 
@@ -291,6 +392,32 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अन्तर्भाव नहीं होता ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Or you may say: the reason why an object is desired is that it is agree- able to a person.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Mimamasaka might now say, > "The reason for a thing being desired > is its being agreeable (anukula) to a person. (3) > So, that which is agreeable to a person > is that which is aimed at by volition". But this cannot be.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore, there is no meaning in anything being aimed at by an act, other than this one of the absolute dependence of the emergence into existence of an object of desire on the effort of the agent.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तथाहि ! ‘ब्रह्मविदाप्नोतिपरम् ' ब्रह्मोपासन विषयकार्याधिकृत विशेषणभूतफलत्वेन ब्रह्मप्राप्ति / श्रूयते। परप्राप्ति कामोब्रह्मविद्यात् इति। अतप्राप्यतया प्रतीयमानं ब्रह्मस्वरूपं दद्विशेषणं च, सर्वं कार्योपयोगितयैव सिद्दं भवति | तदन्त र्गत मेव जगतः स्रष्टृत्वं, संहर्तृत्वम्, आधा-- रत्वम् अंतरात्मत्वम् इत्याद्युक्तम्. अनुक्तं च सर्वमिति, न किंचिदनु पपन्नम् | एवंचसति मंत्रार्थ - वादगता ह्यविरुद्धाः अपूर्वाश्च अर्थाः सर्वे विधिशेष - तयैन सिद्धाभवन्ति |
+
+अनुवादमु:- मरियु, 'कार्यरूपमगु नर्थमंदे शब्दमु नकु बोधकत्वशक्ति कलदनि यंगीकरिंपवच्चुनु. (अयिननु) वेदान्त वाक्यमुलु (ब्रह्मविदाप्नो तिपरम् इत्यादुलु) ब्रह्मोपासनमुनकु विषयमैन कार्यरूपमगु ने अपूर्वमुन्नदो दानियंदु अधिकृ तुडैन (नियोगिंपबडिनवाडगु_नियोज्युडगु) पुरुषुडु ऎव्वडु कलडो वानिकि विशेषणमुगानुन्न फलमुगा अंतयु कार्यार्थमं दुपयोगिंचुनदिगने सिद्दिंचुचुन्नदि. ऎट्लनगा.—ऎट्टि दुःखमुतोनु कूडियुंडनि देशविशेषमैन स्वर्गादिकमुवलॆ, रात्रिसत्रयागमुनकु फलमैन प्रतिष्ठवलॆ, ब्राह्मणुनि चंपनुद्यमिंचुट-दानिकि फलमैन नूरु संवत्सरमुलु यमुनिचे कल्पिंपबडिन बाध ननुभविंपवलसि युंडुट अनु नी रॆंटिटिकिगल साध्यसाधनभावमुवलॆनु (अनि यॆरुग वलयुनु).
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथैवं मनुषे इष्टस्यैव रूपद्वयम् अस्ति । इच्छाविषयतया स्थितिः पुरुषप्रेरकत्वं च । तत्र प्रेरकत्वाकारः कृत्युद्देश्यत्वम् इति? 
@@ -326,6 +453,25 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 प्रेरकत्वरूप कृत्युद्देश्यत्व कृतिसाध्यत्व में अन्तर्भूत हो जाता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The objective of an operation is that which is agreeable to a person.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+That which is agreeable (anukula) to a person (is synonymous with pleasure and) means nothing other than pleasure, in the same way as that which is disagreeable to a person is synonymous with pain (dukkha). There is nothing other than pleasure which can be said to be agreeable to a person (and apurva is certainly not pleasure). The Mimamsaka might reply, > "The relief from pain which is other than pleasure (sukha) is seen to be agreeable to a a person".
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+365
+
+ऎट्ल न्नचो —— “ब्रह्मविदाप्नोतिपरम्' (ब्रह्ममुनुपासिंचि नवाडु 'परमुनु' (ब्रह्ममुनु) पॊंदुनु) अनुचोटुन-ब9ह्मोपा सनमुनकु विषयमैन ए कार्यमु (अपूर्वमु) कलदो दानिकॊरकु नियोगिंपबडिन (अधिकृतुडैन) पुरुषुनकु विशेषणमैन फलमुगा 'ब्रह्म प्राप्ति' विनबडुचुन्नदि. 'परमुनु पॊंदगोरुवाडु ब्रह्ममु नुपासिंपवलयुनु' अनि. इक्कड पॊंददगिनदिगा अवगतमगु चुन्न ब्रह्मस्वरूपमु दानिकि विशेषणमैन अंशमु इदि अंतयु 'कार्यमु’नकुपयोगिंचुनदिगने सिद्दिंचुचुन्नदि. दानिलो चेरियु न्न दे-जगत्तु नकु स्रष्टयैयुंडुट, संहारकुडै युंडुट, आधार मैयुंडुट, अंतरात्मयैयुंडुट, मुन्नगुनदि चॆप्पबडिनदि, चॆप्पबडनिदि अंतयु कलदुकनुक, इच्चट दोषमेमियु (कुदरनिदि एदियु) लेदु. ई प्रकारमुग (इट्लंगीकरिंचिनप्पुडु) मंत्रमु लयंदुनु, अर्थवादवाक्यमुलयंदुनु चॆप्पबडिन नगु विरोधमुलेनि वियु, (प्रमाणांतरमुचे तॆलियबडनिवगुटचे) अपूर्वमुलुनगु विषयमु लन्नियु विधिकि अंगमुगने सिद्धिंचुचुन्नवि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सो ऽयं स्वपक्षाभिनिवेशकारितो वृथाश्रमः । 
@@ -350,6 +496,19 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इष्टवस्तु का प्रयत्न के बिना उत्पन्न न होना ही  
 उसका प्रेरकत्व है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+I reply: No;
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ईग्रंथमुचे प्राथाकरुलंगीकरिंचिन अपूर्व मनु कार्यमे वाक्यार्थमनु वादमुनंगीकरिंचिननु, विधिंपबडु अपूर्वमनु कार्यमुन कंगमुलुगा उपयोगपडुनविगा) सिद्ध वस्तुवुलु वेदवाक्यमुलचे प्रतिपादिंपबडवलसिनदेननि भगवद्रामानु जुलु दृष्टिन्तपुरस्सरमुग निरूपिंचिनारु. ई अंशमुनु समर्थिं चुटकै मूडुदृष्टान्तमुलु चूपिनारु.
+
+1. 'यजेतस्वर्गकामः' इत्यादि वाक्यमुललो निर्देशिंपबडिन स्वर्गमनु प्रदेशमॆट्टिदो तॆलियवलसियुन्नदि. लेनिचो स्वर्गमंदु पुरुषुनकु प्रवृत्ति कलुगदुकदाः दीनिकॊरकु स्वर्गवाक्यशेषमुनु पर्यालोचिंपवलयुनु. अदियेमनगा
 </details>
 
 <details><summary>मूलम्</summary>
@@ -382,6 +541,26 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 वह प्रयत्न के द्वारा ही  
 स्वस्वरूप को प्राप्त करती है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+pleasure is synonymous with that which is agree- able to a person, and suffering with what is disagreeable;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[176]] We refute this statement as follows: "Whatever is agreeable to one's self is pleasure (sukha) and whatever is disagreeable to one's self is pain (dukkha).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+366
+वेदार्थ संग्रहः
+
+'यन्नदुःखेन संभिन्नंनचग्रस्त मन०तरम् | अभिलाषोपनीतंच तत् सुखंस्वः पदास्पदम् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -421,6 +600,31 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इस प्रकार श्रीरामानुज स्वामी जी ने  
 कार्य का असाधारणधर्म कृत्युद्देश्यत्व का खण्डन करके  
 कार्य खण्डन किया है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+so nothing that is not pleasure can be agreeable. But do we not see that cessation of suffer- ing, although it is not positive pleasure, is yet agreeable to a person? -No! For pleasure and suffering are to be discriminated as follows: pleasure is that which is agreeable to oneself-suffering is that which is disagreeable to oneself. The former of the two, pleasure or what is agreeable, is desirable, and the latter, pleasure or what is disagreeable, is undesirable. So, since we cannot bear suffering, its cessation becomes also desirable: con- sequently, because it is similarly desirable we mistake it for similarly agreeable. So a person who is naturally conjoined with prakrti, and hence im- plicated in samsara, may be in three conditions: he may be in contact with something agreeable;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is the differentiation between pleasure and pain.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To explain: Man, enmeshed in matter, experiences three states, that of conjunction with the agreeable, conjunction with the disagreeable and that of existence in his own natural condition. Therefore, the elimination of the conjunction with the agreeable and that of the conjunction with the disagreeable would be the self’s natural state. Therefore, if there is conjunction with the disagreeable, the elimination of that conjunction, even though it is merely a natural state, becomes an object of desire. Since there is similarity by virtue of being an object of desire, this elimination of the conjunction with pain is wrongly taken to be agreeable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ए सुखमु दुःखमुचे नॆंतमात्रमु कूडियुंडलेदो, तरुवातकूड दुःखमुतो कूडुनदिकादो, कोरिकचे पॊंदबडिनदो अट्टि सुखमे स्वर्ग स्थानमुन कलदनि भावमु. इट्टि स्वर्गस्वरूपमु तॆलियनिदे ऎव्व डुनु दानिकॊरकु यागादुलु निर्वहिंपयत्निंपडु कनुक स्वर्गस्वरू पमु, विधिवाक्यमुनगल (यजेत स्वर्गकामः इत्यादि चोटुलंदुगल) स्वर्गादि अर्थमुनकु विशेषणमुगा अन्वयिंचुचुन्नदि. इदि सिद्दरू प रूप मैन अर्थमे.
+
+ना
 </details>
 
 <details><summary>मूलम्</summary>
@@ -466,6 +670,24 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नहीं माना जा सकता । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+or with something disagreeable;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Between them, pleasure which is agreeable to one's self becomes an object of desire and pain which is disagreeable to one's self becomes undesirable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ट
+2. 'विश्वजिता यजेत.' (विश्वजित्तनु यागमुनु चेसि अपूर्व मुनु पॊंदवलयुनु) अनुवाक्यमुचे विश्वजित्तनु पेरुगल यागमु विधिंपबडिनदि. मरि यीयागमुनकु फलमेमि अनि पर्यालोचन मॊनर्पगा यागमुनु विधिंचिन वाक्यमुन फलमेमियु विनबड कुन्ननु "सः स्वर्गः स्यात् सर्वान् प्रत्यविशिष्टत्वात्" "अनि स्वर्गमे यगुनु अंदरकु अदि समानमेकनुक' अनु न्यायमुनुबट्टि 'स्वर्ग कामः' अनुपदमु अध्याहारमुचेसिकॊन तॆच्चि पॆट्टुकॊन्न बडिनदि. दीनिवलॆने रात्रिसत्रमनि पिलुवबडु यागमुलनु विधिंचुनट्टि 'तिस्रो रात्रीरुपयन्ति' अनु विधिवाक्यमुन रात्रिसत्रमुनकॆट्टि फलमु विन बडुटलेदुकमक...पूर्वमु निर्देशिंचिन विश्वजिन्न्यायमुँनुबट्टि इक्कडकूड स्वर्गमुने फलमुगा कल्पिंपवलयुना? अनिशंकिंचि — पूर्वमीमांसलोनि नाल्गव अध्यायमु-मूडवपादमु - ऎनिमिदव अधिकरणमुन._4_3_8_अर्थवादवाक्यमुनगल फलमे यिच्चट सन्नि हितमुकनुक अन्वयिंपवलयुननि चॆप्पबडिनदि. 'प्रतितिष्ठति हवा यएता रात्रीरुपयन्ति' ऎव्वरि रात्रिसत्रयागमुल नाचरिंतुरो वारु प्रतिष्ठनॊंदुदुरु. अनुनदि अर्थवादवाक्यमु. इक्कडगल 'प्रतिष्ठ'' अनुनदे रात्रिसत्रयागफलमनि तात्पर्यमु. इक्कड
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथोच्यते इष्टताहेतुश् च पुरुषानुकूलता । तत्पुरुषानुकूलत्वं कृत्युद्देश्यत्वम् 
@@ -493,6 +715,26 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 ये दोनों पद एक ही अर्थ के वाचक हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+or he may rest in his proper form.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Since contact with pain is unbearable, relief from it, too, becomes an object of desire.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+367
+
+कूड सिद्धार्धमैन प्रतिष्ठ अनुनदि विधिवाक्यमुनगल यागमुतो अन्व
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुरुषानुकूलं सुखम् इत्य् अनर्थान्तरम् ।  
@@ -515,6 +757,25 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 वह चेतनों का अनुकूल नहीं हो सकता ।  
 उसे चेतनों का अनुकूल मानकर  
 कृत्युद्देश्य कहना सर्वथा अयुक्त है । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The last condition, that of resting in his proper form, implies cessation of contact alike with something disagreeable and with something agreeable.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Since it becomes an object of desire in the same way as pleasure, relief from pain is confounded with pleasure (though it is not the same as pleasure).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+यिंचिनदि.
+
+·
 </details>
 
 <details><summary>मूलम्</summary>
@@ -549,6 +810,31 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अपूर्व कार्य भी  
 चेतनों का अनुकूल माना जा सकता है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Therefore when a person is suffering something disagreeable it is likewise desirable for him to rest in his proper form, and, because that is like pleasure in that it is also desirable, he mistakes it for being also agreeable.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+To a man who is still in the stream of births anddeaths (samsara) owing to contact with prakriti, there are three possible states:- contact with what is agreeable, contact with what is disagreeable and being in his own essential nature with neither pleasure nor pain.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore, as to be agreeable is to be a pleasure, honest thinkers consider the view that the obligation is agreeable in nature as ridiculous.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+3. "तस्माद्य्रह्मणायनापगुरेत' 'कनुक ब्राह्मणुनि उद्दे शिंचि हननोद्यममु चेयरादु' (चंपयत्निंपरादु) अनु निषेध वाक्यमुन...इट्लु ब्राह्मणुनि चंपुटकेल उद्यमिंपरादो चॆप्पबड लेदु. कानि 'यो ब्राह्मणाय अपगुरुते तंशतेन यातयात्’ (ऎव्वडु ब्राह्मणु नुद्देशिंचि चंपनुद्यमिंचुनो (गुरि उद्यमने अनु धातुवुनकु चंपनुद्यमिंचुट यनियर्थमु) वानिनि शतसंव त्सरमुलु यमबाधननुभविंपजेयवलयुनु) अनु अर्थवाद वाक्य मुनगल “शत यातन'यनु फलमु अन्वयिंचुचुन्नदि. यातना शब्दमुनकु यमबाधयनि अर्थमु - अध्वरमीमांसा कुतूहल वृत्ति लोनु, पौर्थसारथिमिश्रुल शास्त्रदीपिककु गल व्याख्यलोनु यीअर्थमे चॆप्पबडिनदि. चू. पुट. 'अध्वरमीमांसाकुतूहल वृत्ति' 367- 'यो ब्राह्मण मवगुरेत (हन्तु मुद्युंजीत) स शतसंवत्सरैः अनुभवितव्यां यातनां प्राप्नुयात्' (ऎव्वडु ब्राह्मणुनि चंप नुद्यमिंचुनो वाडु नूरुसंवत्सरमु लनुभविंपदगु यातननु पॊंदुनु)
+
+'तं संवत्सर शतेन निस्तार्यां यातनामनु भावयेदि त्यर्थः' (वानिनि नूरु संवत्सरमुललो ननुभविंपदगु यातननु पॊंदिंप वलयुननि भावमु) (शास्त्रदीपिक पै सोमनाथीयमयूखमालिका. पुट. 269)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -588,6 +874,19 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 यह सर्वमान्य सिद्धान्त है । 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Absence of contact with pleasure and absence of contact with pain are both the same (because that is the third state described above with neither pleasure nor pain).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+कॊंदरिट्लुकाक नूरुरूप्यमुल दंडनमनि, नूरु बंगारु कासुल दंडनमनियु अर्थमुनु व्रासिरि. दानिकि प्रमाणमेमो तॆलि
+
+यदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मानुकूलं सुखम् आत्मप्रतिकूलं दुःखम् इति हि सुखदुःखयोर् विवेकः । 
@@ -610,6 +909,19 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 चेतनों का प्रतिकूल होने से  
 दुःख अनिष्ट होता है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore when the contact with what is disagreeable exists, relief from it, which is this third state of being in a neutral condition, becomes desirable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+पैनि पेर्कॊनबडिन स्थलमुलंदॆट्लु वीधिवाक्यमुलयंदुगल
+368
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -640,6 +952,30 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 वह स्वतः इष्ट होने के कारण अनुकूल  
 नहीं मानी जा सकती ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 120. Therefore, competent criteriologists laugh at one who main- tains that the niyoga,[^272_632] or mandate, is in itself agreeable, for agreeableness has only the form of pleasure.
+[^272_632]: 632. The usual term of the Prabhakaras for karya.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Since, there is a similarity between pleasure and this relief from pain in both of them being desirable, relief from pain is illusorily mistaken (bhrama) for pleasure.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+अर्थमुनकु उपयोगिगा अर्थवादादुलंदुगल अर्धमन्वयिंपबडिनदो.. अट्ले ‘ब्रह्मविदाप्नोतिपरम्' अनु ब्रह्मोपासनविधियंदु अधिकारि यगु पुरुषुनकु प्र्राप्यमगु ब्रह्म प्राप्ति रूपमगु फलमुलो चेरिन ब्रह्ममुयॊक्कयु, ब्रह्ममुनगल गुणगणादुलयॊक्कयु बोध नमुनु वेदान्त वाक्यमुलगु 'सत्यंज्ञानमनन्त cब्रह्म' इत्यादुलु चेयुचुन्न विकनुक, कार्यार्थवादुलमतमंदुकूड ब्रह्मस्वरूपमु, तद्गुणादुलकन्वयमु तप्पदनि भगवद्रामानुजतात्पर्यमु. मू॥यथोक्तं-द्रौमिडभा ष्ये - "ऋणं हि वै जायते - इति श्रुतेः" इत्युपकम्य- " यद्यस्यवदानस्तुतिपरं वाक्यं, तथापि नासतास्तुतिरुपपद्यते" इति। एतदुर्घं भवति - सर्वोह्यर्थवादभागः देवताराधनथूतयागादेश सां- गस्य, आराध्य देवतायाश्च अदृष्टरूपान् गुणान् सहस्रशोवदन् कर्मणि प्राशस्त्य बुद्धिमुत्पादयति, तेषामसद्भावे प्र्राशस्त्य बुद्धि रेव नस्यात् इति कर्मणि प्राशस्त्य बुद्ध्यर्थं गुणनद्भावमेव बोधयति इति। अनयैवदिशा सर्वमंत्रार्थवादगताह्यर्थाः सिद्धाः॥
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- द्रमिणाचार्युनि भाष्यमुन निट्लु चॆप्पबडिनदि - ‘ऋणमेर्पडुचुन्न दिकदा?' अनि प्रारंभिंचि.. 'वास्त वमुनकु अवदान स्तुतिनि (यागमुलंदु समर्पिंपबडुदानिनि स्तुतिंचुटनु) बोधिंचुनदे यीपाक्यमु, अयिनप्पटिकिनि, लेनिदानितो स्तुतिंचुट कुदरदु' अनि. इदि चॆप्पबडिनट्ले नदि–समप्त मगु अर्थवादभागमु (अर्थवादमनगा स्तुति - निंदाबोधकमैन वेदभागमु) देवताराधनमैन अंगमुलतोकूडिन यागादुलयॊक्कयु, आराधिंपबडु देवतयॊक्कयु, कंटिकगुष्टिंपनि 'वेलादि गुणमुलनु चॆप्पुनदै यागादि कर्ममंदु प्रशस्तता बुद्धिनि (इदि प्रशस्तमैनदियनु ज्ञानमुनु) कलिगिंचुचुन्नदि. ई यर्थ वादभागमुलु लेनिचो ई यागमु प्रशस्तमैनदि (गॊप्पदि) अनु
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -700,6 +1036,19 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Therefore, those who judge matters by valid evidence laugh at the man who says that Niyoga (commandment as also that which is acquired by the commandment or vidhi namely, apurva), is agreeable because whatever is agreeable is of the nature of pleasure (sukha).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+369
+
+बुद्धिये कलुगदुकनुक, कर्ममंदु (यागादिकमंदु) प्राशस्त्य ज्ञानमुनु पुट्टिंचुटकै गुणमुलुन्नवनुटनु बोधिंचुचुन्नदि अनि. ई रीतिगने समस्त मंत्रमुलयंदुनु अर्थवादवाक्यमुलंदुनुगल विषयमुलन्नियु सिद्धिंचुचुन्न विकदा!
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि प्रकृतिसंसृष्टस्य संसारिणः पुरुषस्यानुकूलसंयोगः प्रतिकूलसंयोगः स्वरूपेणावस्थितिर् इति च तिस्रो ऽवस्थाः । 
@@ -754,6 +1103,33 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+We understand that a mandate derives its mandatory, permanent and unprecedented character only from its function of leading up to a certain objective that is desired. In the mandate: svargakāmo yajeta the radical action[^272_633] becomes dif- ferent from the optative mood as the thing to do, since this is positively intended as the means of realizing heaven inasmuch as the word svargakāma is mentioned in direct connection with it.
+[^272_633]: 633. kriya, "the verbal action as such": the kriya of YAJ- is yajana- "the act of worshipping (by sacrifices)", whereas the karya of the verb is formed by suffixes, esp. the linadi suffixes of the optative/potential mood, etc. Don't say that in yajeta the niyoga is primarily understood to be its own principal factor and that from the connected mention of svargakāma follows that the niyoga is agreeable to the realization of heaven in order to[[P273]] ensure its own realization.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[177]] It is because Niyoga (apurva) can bring about the accomplishment of the desired object that it is assumed to be the object of a commandment, an enduring thing (lasting for a long time) and also as a new and super-sensuous entity (resulting from the activity connected with sacrifices and the like). In the words "Svarga kamo yajeta" (He who is desirous of svarga shall perform the sacrifice), the contention of the Mimamsakas that the thing to be done signified by the word yajeta is something other than the activity connected with the performance of the sacrifice, namely, apurva- this contention would be possible only because of its being read in association with the words, "He who is desirous of svarga" and consequently of its being considered as the means of attaining savrga. The *Mimamsakas cannot say that the use of the word yajeta first suggests niyoga or apurva independently of the other words in the sentence and that its being read in association with the words "He who is desirous of svarga”, later brings into prominence the person (commanded to perform the sacrifice) who is necessary for the production of this apurva. They cannot say so, for the verb yajeta suggests only "what can be accomplished by man's effort". It is only by its being read in association with "He who is desirous of svarga", that the Mimamsakas could infer what is not conveyed by the verb yajeta and what is other than that denoted by the verb, namely "the thing to be done", its enduring quality, and its being a new super-sensuous entity (apurva). Its being different from the activity which alone is suggested by the verb is inferred from its appearing as the means of bringing into effect. The terminations of the potential (ling) and imperative moods affixed to verbs only indicate that the activity is the means of attaining svarga, Note:-*The Sanskrit verb yajeta means “should perform a sacrifice". But the Mimamsahas say that it means "create or acquire apurva (by performing the sacrifice)"' svarga [[178]] can which is consistent with the meaning of other words read in connection with the verb, namely, "He who is desirous of svarga", This is the usual designation accepted in ordinary intercourse and the Mimamsakas have to ignore it in their assumption of apurva. What has been said means this:- When a number of words are employed in a sentence, the meaning of a particular word be taken to be only that which would be coherent or congruous with the meanings of other words uttered along with it and this meaning of the word in question can be determined only after hearing the full sentence consisting of a number of words which express a meaning in connection with one another (and not independently) and before reading and hearing the whole sentence, as the Mimamsakas claim of the apurva in the word yajeta. That meaning in the sentence in question is only 'the means of means of attaining svarga. Therefore, in the same way as the activity in performing the sacrifice is given up by the Mimamsakas as being incongruous with the meanings of the other words, the meaning of the word yajeta as being none other than apurva will have to be given up (even though they say it is suggested by the word at first and indenpendently);
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further, the obligation is considered an obligation and as abiding and transcendent precisely on the ground that it brings into being an object of desire. In the injunction, ‘Let one, desirous of heaven, perform a sacrifice (Ya. 2:1:5)’, 6 the import transcends the mere action, because it is determined to be the means of attaining heaven on account of the syntactically juxtaposed expression ‘desirous of heaven’. It is not right to maintain, as is done by the opponent, that in the injunction ‘Let him sacrifice’, the element that gets first apprehended in an independent manner by the person to whom the injunction is addressed as the matter of intrinsic importance, is the element of obligation that he should sacrifice and that, afterwards, as a derivative thought, the idea of its being conducive to the attainment of heaven is brought in for purposes of causing the fulfilment of the obligation, as the words referring to the desire for heaven are juxtaposed. This account of the injunctive proposition is not right; as a matter of fact, when the agent hears the verb “sacrifice’ the action that is the meaning of the verb-root presents itself as one that a person can perform. On account of the juxtaposition of the phrase referring to desire for heaven, something over and above just that meaning of the verb-root, as constituting an obligation, permanent and transcendent, presents itself to the mind of the person to whom the injunction is addressed. All that apprehension of the obligatoriness of the action proposed and so on follows definitely from the idea that its observance is the means to the attainment of heaven. The common understanding that the potential form of the verb etc. enjoin an obligation whose fulfilment is a means to the attainment of heaven, and which obligation in its inherent nature is interwoven with the words ‘desirous of heaven’ in meaning is simply rejected without any basis by the opponent’s explanation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अपिच, कार्यार्णवादिभिः 'किमिदं कार्यत्वंनाम?' इति सक्तव्यम् | 'कृतिभावभाविता- कृत्युद्देश्यता च' इतिचेत्, किमिदं कृत्युद्देश्यत्वम् ? 'यदधिकृत्यकृतिः वर्तते, तत्कृत्युद्धेश्यत्वम्" इतिचेत्, पुरुषव्यापाररूपायाः कृतेः कोयमधिकारोनामः यताप्ति च्चयाकृति. मुत्पादयति पुरुषः, तत् कृत्युद्देश्यत्वम् ' इतिचेत्, हन तर्हि इष्टत्व मेवकृत्युद्देश्यत्वम् |
+.
+
+अनुवादमु:- मरियु, कार्यार्थमंदे शब्दमुलकु बोधकत्वमु कलदनि वादिंचु (प्राभाकर) मीमांसकुलचे कार्यत्वमु (कार्यमै युंडुट) अनगानेमो चॆप्पवलयुनु. 'कृतियॊक्क (प्रयत्न मुयॊक्क) उनिकिचे पुट्टुट, कृतिकि (प्रयत्नमुनकु) उद्देशिंपबडि (लक्ष्यमुगा चेयबडि) युंडुटये कार्यत्वमु' अनि यन्नचो, 'कृतिकि उद्देशिंपबडियुंडुट' (कृत्युद्देश्यत्वम्) अनगा नेमि? 'दीनिनि साध्यमुगा (लक्ष्यमुगा) आश्रयिंचि पुरुषुनि प्रयत्नमु (कृति) सागुचुन्नदो अदिये आ प्रयत्नमुनकु (कृतिकि) उद्देशिंपबडि युंडुट' अनियन्नचो, पुरुषुनिकि संबंधिंचिन क्रिययैन कृतिकि (प्रयत्नमुनकु) अधिकारमनगा नॆट्लुंडुनु? (पुरुषबुद्धिरूपमैन अधिकारमु, पुरुषव्यापारमुनकु अनगा कृतिकि संभवमुकादनि अभिप्रायमु) 'देनिनि पॊंदवलयुननु कोरिकचे पुरुषुडु (व्यक्ति) प्रयत्नमु चेयुचुन्नाडो अदिये कृतिकि उद्देश्यमैयुंडुट
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र प्रतिकूलसंबन्धनिवृत्तिश् चानुकूलसंबन्धनिवृत्तिश् च स्वरूपेणावस्थितिर् एव । 
@@ -784,6 +1160,24 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+because it is also incongruous with the meanings of the other words. ("He who is desirous of svarga should attain apurva" does not make any sense).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To explain: Each word presents its meaning as fit to be connected with the meanings of the other words of the sentence in which it is used.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+370
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्मात् प्रतिकूलसंयोगे वर्तमाने तन्निवृत्तिरूपा स्वरूपेणावस्थितिर् अपीष्टा भवति । 
@@ -806,6 +1200,24 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 वास्तव में वह अनुकूल नहीं है,  
 इष्ट होती है,  
 इतना ही है ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For example, in sentences like "On the Ganga is the village of the herdsmen," the word 'Ganga' is construed as referring to a place capable of being dwelt in, with reference to the village of the herdsmen, At first, it is true 'Ganga' suggests the flood of the river;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This gets understood immediately after hearing the sentence which is a combination of words whose meanings form one inter-related system of meanings.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+(कृत्युद्देश्यत्वमु) अनियन्नचो, अय्यो! अप्पुडु 'इष्टमैयुं डुटये' (इष्टत्वमे) ‘कृतिकि (प्रयत्नमुनकु) उद्देश्यमैयुंडुट’ (कृत्युद्देश्यत्वमु) अनि तेलिनदि.
+विवरणमु:- 'कृतिसाध्यं प्रधानंयत् तत् कार्यमभिधीयते' 'प्रयत्नमुचे साधिंपबडिनदै येदि प्रधानमैयुन्नदो अदिये कार्यमनि चॆप्पबडुचुन्नद'नु शालिकनाथुनि प्रकरणपंजिकलोनि वच नमु. ई लक्षणमु खंडिंपबडुचुन्नदि. प्राधाकरमीमांसकुलु 'कृत्युद्देश्यत्वम्' अनुदानिनि कृतिकर्मत्वमु (प्रयत्नमुचे प्रधा नमुग साधिंपबडुट) कृतिमत्पुरुषानुकूलत्वमु (प्रयत्न मॊनर्चु पुरुषुनकु अनुकूलमैयुंडुट) कृतिशेषित्वमु, कृति प्रयोजनत्वमु अनि अनेक विधमुलुगा व्यवहरिंचुचुन्नारु. ई लक्षणमुलनन्निटिनि भगवद्रामानुजुलु खंडिंचुचुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -840,6 +1252,23 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अनुकूल बन ही नहीं सकता ।  
 इस प्रकार श्रीरामानुजस्वामी जी ने मीमांसक सम्मत अपूर्व कार्य की अनुकूलता का खण्डन किया है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+on that account (that only the meaning which the word, at first and independently of others, suggests should be [[179]] accepted), it does not not become coherent and congruous with the meanings of the other words in the sentence.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Now, in the present case, this fitness of the meaning of the verb ‘sacrifice’ to enter into relationship with the meanings of other words lies in the sacrifice being instrumental to the attainment of heaven.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मूलमुन अधिकारः अनि निर्देशिंपबडिनदि. तनयॊक्क प्रयो जनमुनु साधिंचुनट्टि साधनमुकनुक, 'तनदि' (स्वकीयमु) अनु बुद्धिये अधिकारमु. इट्टि पुरुषबुद्दिरूपमगु नधिकारमु पुरुषव्या पारमैन (क्रिययैन) कृतिकि प्रयत्नमुनकु) संभविंपदनि यभिप्रायमु, कृतियनगा प्रयत्नमनि यर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -905,6 +1334,25 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Therefore, we give up the meaning "the flood of the Ganga" as there cannot be a village on the water and take the word to mean "on the bank of the Ganga.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore, just as mere action is superseded and we have ,in obligation instead, the independence and intrinsic nature of the meaning of the verb ‘sacrifice’ must also be abandoned in view of the contradiction resulting otherwise.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+-
+मू॥ अथैवं मनुषे, 'इष्टन्यैवरूपद्वयमस्ति, इच्छाविषय तयास्थितिः, पुरुष पेरकत्वंच, तत्प्रपेरकत्वाकारः कृत्युद्देश्यत्वम्' इति। स्कोयं स्वपक्षाभिनि वेशकारितः वृथाश्रमः। तथाहि-इच्चाविषयतयाप्रतीतन्य स्व - प्र्रयत्नोत्पत्ति मंतरेण असिद्धि रेव, प्रेरकत्वं, तत एवस्त्रवृत्ते ः॥ इच्छायां जातायाम् इष्टस्य स्वप्रय. ल्नोत्पत्ति मंत रेण असिद्धि: प्रतीयतेचेत्. ततः चिकीर्षा
+व जायते, ततः प्रवर्ततेपुरुषः, इतितत्त्वविदांकिया॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 इष्टस्यार्थविशेषस्य निवर्तकतयैव हि नियोगस्य नियोगत्वं स्थिरत्वम् अपूर्वत्वं च प्रतीयते । 
@@ -955,6 +1403,23 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 उचित नहीं है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Similarly here also, granting, as you say, that the word yajeta suggests, at first, only the karya viz., apurva and nothing else, its denoting nothing else cannot be maintained when the sequence of the words in the sentences is thought of for the sake of the meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This is the reason why, in the expression ‘Village on the Ganga’, the term.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+81
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वर्गकामो यजेतेत्य् अत्र कार्यस्य क्रियातिरिक्ता स्वर्गकामपदसमभिव्याहारेण स्वर्गसाधनत्वनिश्चयाद् एव भवति । 
@@ -1001,6 +1466,31 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^273_634] In yajeta it is rather understood that the radi- cal meaning can only be realized through the exertion of a person.
+[^273_634]: 634. The svarga has the principal function of qualifying the niyojya or the person prompted by the mandate; the object to be realized (sadhya) by the niyoga is not pri- marily the svarga but the niyoga itself. Cf. Prakaranapañcikā, p. 190 nanu niyogasya kāmyamānaphalasadhanatvābhyupagamat phalasyaiva prādhānyät tasyaiva väkyärthatvam ity ata aha-atmasiddhyanukülasya niyojyasya prasiddhaye/kurvat (text kurvan) svarga- dikam apt pradhanam karyam eva naḥ// etc. "To meet the objection that, since it is understood that the mandate is the means of realizing the desired result, therefore the result itself is the principal and consequently the sentence bears on that, he (Prabha- kara?) says: (The mention of svargakāma, etc., serves only) to make known the prompted person who is agreeable (to performing the niyoga) because it serves his personal ends; for us the principal is the karya itself which also brings about such results as svarga, etc.'." The con- nected mention of svargakāma compels us to assume that something else than the radical meaning is mandatory, permanent and unprecedented, etc: and this puts a definite restriction to what we are to take as the means of realizing heaven.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(So, this meaning of the word yajeta insisted on by the Mimamsakas will have to be given up). But, this assumption that the word yajeta, at first and independently of other words, suggests ‘the thing to be done' (i-e.) karya or apurva at the time when it is heard, is itself not true.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Ganga must be so understood as to mean something on which there can be a village. Just because, to start with, the term ‘Ganga’, means the river Ganga, the meaning of the term ‘Ganga’, in the expression ‘Village on the Ganga’ cannot be water, if the meaning of’ the term is to be fitted into the sense of the whole expression.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+371
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च वाच्यं यजेतेत्य् अत्र प्रथमं नियोगः स्वप्रधानतयैव प्रतीयते स्वर्गकामपदसमभिव्याहारात् स्वसिद्धये स्वर्गसिद्ध्यनुकूलता च नियोगस्येति । 
@@ -1030,6 +1520,29 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 धात्वर्थ को पुरुष प्रयत्न साध्य बतलाना  
 यही लिङलकार का काम है ।  +++(5)+++
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The optative etc forms denote as the thing to do only a means of realizing heaven which can be construed with the person denoted by the collocated word svargakāma.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+When A says 'Bring the cow' and B brings it, C who understands the meaning of the words 'bring the cow', while observing B bringing it, knows that the activity of B in bringing the cow is painful in itself and is looked upon as the thing to be done (karya) only as it is a means of attaining some specific pleasure (afterwards) and not as itself being a pleasure. pleasure.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even so, here, in the sentence ‘Let one, desirous of heaven, sacrifice’ even if the verb ‘sacrifice’ recalls mere obligation or something to be done as soon as heard as an independent non-instrumental element, when the total and integrated import of the proposition is apprehended, the obligation cannot remain an unrelated and non-instrumental element.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तस्मात् इष्टस्य कृत्यधीनात्मलाभत्वातिरेकि कृत्युद्देश्य- त्वं नाम किमपी नदृश्यते!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1067,6 +1580,25 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 इन अर्थों का विवरण पहले एक बार किया गया है।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This explication, which is the most natural one, is also violated.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, to say that niyoga or apurva (or the commandment to produce it) is agreeable to a person is opposed to all ordinary experience. It is also against the experience of the person who maintains that niyoga is of the nature of pleasure, because it is agreeable to men.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:– इक यिट्लु भाविंतुवा? (ऎट्लनगा) 'इष्टमनु दानिकि रॆंडु रूपमुलुन्नवि. कोरिककु विषयमैयुंडुट, पुरु षुनि प्रेरिंचुट. इक्कड पुरुषुनि प्रेरिंचुट अनु स्वरूपमुकल ‘इष्टमे” कृत्युद्देश्यत्वमु (प्रयत्नमुनकु साध्यमैयुंडुट)' अनि. इदि नी पक्षमंदुकला विशेषप्रीतिचे कलिगिन व्यर्थमगु श्रममे. ऎट्ल नगा-इच्छकु (कोरिककु) विषयमुगा तॆलियबडिनदानिकि, तन प्रयत्नमुलेनिचो सिद्धिलेकपोवुट अनुनदिये प्रेरकत्वमनबडुनु. दीनिवल्ल नेकदा (पुरुषुडु) प्रवर्तिंचुट. 'कोरिक पुट्टिन तरुवात तन कभिमतमैनदि (इष्टमैनदि) तन प्रयत्नमुलेनिदे सिद्धिंपदनि तोचि नप्पुडु, दानिवलन_पनिचेयवलयुननु कोरिककल्गुनु. आ कारणमु वलनने पुरुषुडु प्रवर्तिंचुनु अनि तत्त्वमुनॆरिगिन पॆद्दल प्रक्रिय (विधानमु), कनुक, 'इष्टमैनदानिकि तानु कोरिनदानिकि तन प्रयत्न मुवलनने सिद्धिंचुट' अनुदानिकंटे वेरुगा 'प्रयत्न साध्य मगुट' (कृत्युद्देश्यत्वमु) अनुनदि एमियु कन्पट्टुटलेदु.
+
+विवरणमु:- इंतवरकु 'इष्टमे' ‘कृतिसाध्यम'नि चॆप्पबडिनदि. मू॥ आथोच्येत - इष्टता हेतुश्चपुरुषानुकूलता। तत् पुरु. षानुकूलत्वं कृत्युद्धेश्यत्वमिति। नैवं, पुरुषानु- कूलं सुखमित्यनर्थांतरम् | तथा पुरुषप्रतिकूलं दुःखपर्यायम्। अतः सुखव्यतिरिक्तस्य कस्यापि पुरु- षौनुकूलत्वं न संभवति। ननुच दुःखनिवृत्ते रपि, सुखव्यतिरिक्तायाः पुरुषानुकूलतादृष्टाः
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वर्गकामपदसमभिव्याहाराद् एव धात्वर्थातिरेकिणो नियोगत्वं स्थिरत्वम् अपूर्वत्वं चेत्यादि । 
@@ -1086,6 +1618,17 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अपूर्व में स्वर्ग साधनत्व प्रतीत होने के कारण ही  
 अपूर्व में नियोगत्व स्थिरत्व एवं अपूर्वत्व सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+In other words: immediately when we hear a text consisting in words that are intimately interconnected, we understand that the meaning of one word is to be consistently connected with the thing denoted by the other directly connected word.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'आत्मा नुकूलं सुखम्, आत्मप्रतिकूलं दुःखम्' इतिहि सुखदुःखयोःविवेकः॥ ततात्मानुकूलं सुखम् इष्टं
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1120,6 +1663,12 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+372
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 समभिव्याहृतस्वर्गकामपदार्थान्वययोग्यं स्वर्गसाधनमेव। 
@@ -1148,6 +1697,13 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 लोकव्युत्पत्ति का तिरस्कार करने का दोष  
 उनके मत में आ जाता है ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+भवति. तत्प्रतिकूलं दुःखंच अनिष्टम् । अतः दुःख संयोगस्य असह्यतया तन्निवृत्ति रपि इष्टाभवति, तत एव इष्टतासाम्यात् अनुकूलताभ्रमः |
+
+7
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1180,6 +1736,18 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+तथाहि! प्रकृतिसंसृष्टस्य संसारिणः पुरुषस्य अनुकूलसंयोगः, प्रतिकूलसंयोगः स्वरूपेणाव- स्थितिः इति तिस्त्रः अवस्थाः॥ तत्य्र प्रतिकूलसंबंध निवृत्ति ः॥ अनुकूलसंबंधनिवृत्ति र्च स्वरूपेण
+अवस्थिति रेव! तस्मात् प्रतिकूलसंयोगे वर्तमाने तन्निवृत्ति रूपा स्वरूपेणावस्थितिरपि इष्टाभवति. तत्य्र इष्टतासाम्यात् अनुकूलताभ्रमः॥ अतः सुखस्वरूपत्वादनुकूलतयाः नियोगस्यअनुकूलतां वदनं प्रामाणिकाः परिहसन्ति |
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इक निट्लु चॆप्पवच्चुनु (ऎट्लन्नचो) 'इदि इष्टमु अनुकॊनुटलो, अदि पुरुषुनकनुकूलमै युंडुटे कारणमु. कनुक पुरुषुन कनुकूलमैयुंडुटे कृत्युद्देश्यत्वमु (अनगा प्रयत्न साध्यत्वमु)' अनि. इदियिट्लुकादु... पुरुषुनकु अनुकूलमैनदि. सुखमु-अनुट ऒक्कटे. (अनगा पुरुषानुकूलमन्न सु-सुखमु अन्ननु ऒक्कटेननि तात्पर्यमु). इट्ले पुरुषुनकु प्रतिकूलमैनदि (विरुद्धमैनदि) अनुट दुःखमुनकु पर्यायमु (पुरुष प्रतिकूलमु- दुःखमु रॆंडुनु ऒक्कटेननि भावमु) कावुन सुखमुकंटॆ वेरैन देनियु पुरुषानुकूलमनुट संभविंपदु. 'मरि, सुखमुकंटॆ वे रै न_दुःखमु तॊलगुट (दुःखनिवृत्ति) अनुनदि कूड पुरुषानुकूल मुगने कन्पट्टिनदिकदा ! ' इदिकादु. तनकु अनुकूलमैनदि सुखमु, तनकु प्रतिकूलमैनदि (विरुद्धमैनदि) दुःखमु अनिकदा सुखदुःखमु लनुवाटिकिगल स्वरूपभेदमु इक्कड (वीटिलो) पुरुषुनकनुकूलमैन सुखमे इष्टमगुचुन्नदि, दानिकंटे प्रतिकूलमैन दुःखमु अनिष्ट मगुचुन्नदि. कनुक, दुःखमुयॊक्क संबंधमु सहिंपरानिदगुटचे
+7
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतद् उक्तं भवति समभिव्यहृतपदान्तरवाच्यार्थान्वययोग्यम् एवेतरपदप्रतिपाद्यम् इत्यन्विताभिधायिपदसंघातरूपवाक्यश्रवणसमनन्तरम् एव प्रतीयते । 
@@ -1202,6 +1770,24 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 स्वर्ग साधन बनने वाला कार्य ही  
 स्वर्गेच्छुपुरुष का कर्तव्य हो सकता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Therefore since the realizing means is to be so construed that it bears upon the sense of the whole text-it is as contra- dictory and hence untenable for this means to have no further significant bearing as it is for the radical action itself.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is also not true what has been admitted for the sake of argument that on hearing a term that signifies something to be done, we apprehend that something as an independent and non-instrumental obligation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+373
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1234,6 +1820,13 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अदि तॊलगिपोवुट अनुनदिकूड इष्टमे यगुचुन्नदि. ई कारणमु वलनने दुःखनिवृत्ति यंदु इष्टमुयॊक्क साम्यमु (पोलिक) कलदु कनुक अनुकूलमनु भ्रांतिपुट्टुचुन्नदि.
+
+ऎट्ल न्नचो—. प्रकृतितो संबंधमुनुपॊंदिन संसारियैन जीवुनकु मूडु अवस्थलुन्नवि. अवि एवन्नचो अनुकूलसंयोगमु, प्रतिकूल संयोगमु, (अदियु, इदियु रॆंडुनु लेकपोवुटयनु) स्वरूपानस्थिति (स्वस्वरूपमुतो सुखदुःखमुलु रॆंडुनु लेकयुं डुट). इक्कड प्रतिकूल संबंधमु तॊलगिपोवुट, अनुकूल संबंधमु तॊलगिपोवुट अनुनदि स्वरूपावस्थितिये. कावुन प्रतिकूलमैनदानि संबंधमुन्नप्पुडु अदि तॊलगिपोवुटयनु स्वरूपावस्थितिये इष्ट मगुचुन्नदि. इक्कड (सुखमंदुवलॆने) इष्टत्वमु समानमुगा नुन्नदिकनुक इदियु अनुकूलमेननु भ्रांति कलुगुचुन्नदि. कनुक, अनुकूलत यनुनदि सुखस्वरूपमुकनुक दीनिकंटॆ वेरैन) नियो गमु (विधि लेक प्रेरकत्वमु) अनुदानिकि अनुकूलत्वमुनु चॆप्पु वानिनि, प्रमाणमु नाश्रयिंचिन पॆद्दलु परिहासमॊनर्चुदुरु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतः क्रियावद् अनन्यार्थतापि विरोधाद् एव परित्यक्तेति । 
@@ -1264,6 +1857,23 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 उस बस्ती का निवास करने के योग्य अर्थ को ही  
 गङ्गा पद बतलाता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Therefore, in sentences like: "There is a cottage on the Ganges," we take it that the word Ganges denotes as its meaning "a certain entity that can be dwelt on. " Primarily, of course, the word Ganges denotes the whole entity "Ganges": but the quality of being drinkable a quality proper to the entity denoted by the word Ganges as a whole is not directly in keep- ing with the sense of the sentence as a whole.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In cases like. "He who is desirous of rain shall sacrifice with bamboo shoots (kariri),” as soon as the sacrifice is over, the niyoga or apurva should have been generated, but it is not experienced as agreeable in itself as apart from the rain, though [[180]] it is the cause of the rain. The Mimamsaka might reply, "It is not experienced as agreeable in this life, for the effect, namely, rain may occur either in this life or in a later life. " From the uncertainty regarding the time when it will rain (as the result of the sacrifice), the Mimamsakas have necessarily to assume that the niyoga or apurva has already been generated in this life. But, this niyoga is not now experienced as being agreeable or, in other words, as a pleasure.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पूर्वमु कृत्युद्देश्यमनगा 'इष्टमु' अनुनर्थ मु एर्पडिनदनि भगवद्रामानुजुलु चॆप्पिरि. इप्पुडु दानिकि 'सुख' मु” अनुनदिये पर्यवसितार्थमनियु, अदिये पुरुषानुकूलमनियु भगवद्रामानुजुलु निरूपिंचिनारु. कनुक सुखमु लेक इष्टमु अनु दानिकंटॆ कृत्युद्देश्यमनुनदि वेरुगनेदियुलेदु कनुक, 'नियोगमे' (विधि लेक प्रेरकत्वमे) कृत्युद्देश्यमनुट युक्तमुकादनि खंडिंचि
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1306,6 +1916,13 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 वह वाक्यार्थ में अन्वय नहीं पाता है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नारु.
+
+कार्यवाक्यार्थवादुलु कार्यमुने अनगा अपूर्वमुने वाक्यार्थ मनिरनियु, ई अपूर्वमनु कार्यमे पुरुषुनि क्रियलो नियोगिंचु नदिकनुक, 'नियोगमु' अनि व्यवहरिंपबडुननियु, इदिये पुरु मुनि प्रवर्तिंपजेयुनदि कनुक 'प्रवर्तकमु' अनिकूड व्यवहरिंप
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रथमं गङ्गापदेन गङ्गार्थः स्मृत इति गङ्गापदार्थस्य पेयत्वं न वाक्यार्थान्वयीभवति । 
@@ -1337,6 +1954,12 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 तभी उस वाक्यार्थ में उसका अन्वय होगा,  
 स्वर्ग साधन में उपस्थित होने पर  
 उसकी अनन्यार्थता एवं प्रधानता को त्यागना होगा।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+374
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1396,6 +2019,13 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 उसे अनन्यार्थ एवं प्रधान मानना सर्वथा असंगत है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+बडुननियु पूर्वमे चॆप्पियुंटिनि. इदि सरिकादनि भगवद्रामानु जुल यभिप्रायमु.
+
+मू॥ इष्टस्य अर्थविशेषस्य निवर्तकतयैव हि नियोगस्य नियो- गत्वं, स्थिरत्वम्, अपूर्वत्वंच प्रतीयते। 'स्वर्ग - कामोयजेत' इत्यत्य्र कार्यन्य क्रियातिरिक्तता स्वर्ग - कानुपदनमखिव्याहारेण स्वर्गसाधनत्वनिश्चया देवभवति। सचवाच्यं ‘यजेत' इत्यत प्रथमं नियोगः स्वस्त्र - धानतयैव प्रतीयते। स्वर्गकामपदसमभिव्याहारात् स्वसिद्धये स्वर्गसिद्ध्यनुकूलताच नियोगस्य इति। 'यजेत' इतिहि धात्वर्थस्य पुरुषस्त्रयत्न साध्यता स्त्रतीयते। स्वर्गकामपद समभिव्याहारा देवधात्वर्थाति रेकिणो नियोग- त्वं, स्थिरत्वम्, अपूर्वत्वंच इत्यादि अवगम्यते| तच्च स्वर्गसाधनत्वप्रतीति निबन्धनम् | समभिव्याहृत स्वर्गकामपदार्थान्वययोग्यं स्वर्गसाधन मेन कार्यं लिङादयो_खिदधति इतिहिलोक व्युत्पत्ति रपि तिरस्कृता |
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्याभिधायिपदश्रवणवेलायां प्रथमं कार्यम् अनन्यार्थं प्रतीतम् इत्य् एतद् अपि न संगच्छते -
@@ -1428,6 +2058,13 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 नियोग सुख का अनुभव नहीं करते हैं।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+1
+
+अनुवादमु:- 'इष्टमैन' अर्थमुनु नॆरवेर्चुट द्वारमुनने 'नियोगमु' (कार्यमु लेक अपूर्वमु) अनुदानिकि नियोगमनु व्यवहारमनियु, अदि स्थिरमैनदनियु, आदिये अपूर्वमनियु तॆलियुचुन्नदि. 'स्वर्गकामुडु' (स्वर्गफलमुनु कोरुवाडु) याग मुनु चेयवलयुनु (स्वर्गकामोयजेत) अनुचोटुन कार्यमनुनदि क्रिय कंटॆ (यागादिकमुकंटॆ) वेरैनदनुट - 'स्वर्गकाम' अनु पदमुयॊक्क सन्निहितत्वमुचेतनु, स्वर्गमुनकिदि साधनमनि निश्चयिंचुटवलननु एर्पडुचुन्नदि. “मरि, 'यजेत' (यागमुनु चेयवलयुनु) अनुचोटुन, मॊट्टमॊदट 'नियोगमे' (प्रेर कत्वमे) तनंततानु प्रधानमुगा स्फुरिंचुचुन्नदि. 'स्वर्गकाम' पदमुयॊक्क सान्नि हित्यमुचे (अन्वयमुचे) तानु सिद्धिंचुटके,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतो नियोगस्य पुरुषानुकूलत्वं सर्वलोकविरुद्धं नियोगस्य सुखरूपपुरुषानुकूलतां वदतः स्वानुभवविरोधश् च । 
@@ -1453,6 +2090,12 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 शीघ्र वर्षा होने के लिये  
 यह याग किया जाता है ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+375
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1490,6 +2133,12 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+नियोगमु (प्रेरकत्वरूपमगु अपूर्वकार्यमु) स्वर्गसिद्धिकि अनुकू लमुकूडनगुचुन्न दिकदा!" अनि यनुट कुदरदु. 'यजेत' अनु चोटुन 'यज्' अनु धातुवु यॊक्क अर्थमैन यागक्रिय पुरुषुनि यॊक्क प्रयत्नमु चेतने साधिंपबडुननुट तॆलियुचुन्नदिकदा! 'स्वर्गकामः' (स्वर्गमुनु कोरुवाडु) अनु पदमु यॊक्क सान्निहि त्यमुवलनने धातुवुयॊक्क (यज् अनुदानियॊक्क अर्थमैन यागादि क्रिय कंटॆ वेरैन अंशमुनके नियोगत्वमु (प्रेरिंचुन दगुट) स्थिरत्वमु (कालान्त रमुनकलुगु स्वर्गादुलु साधिंचुनदगुट) अपूर्वत्वमु (इतर प्रमाणमुलचे तॆलियरानि दै लौकिक क्रियलकंटॆ स्थिरसाधन मैयुंडुट) मुन्नगुनदि तॆलियुचुन्नदि. अदि 'स्वर्ग मुनु साधिंचुटकु साधनमु' अनु ज्ञानमुने कारणमुगा चेसिकॊनि येर्पडिनदि. सन्निहितमुगा अन्वयिंचिन 'स्वर्गकामः' अनुपदमु यॊक्क अर्थमुतो अन्वयिंचुटकु योग्यमैन स्वर्गसाधनरूपमगु 'कार्यमु'ने, 'लिज्' मॊदलगु (यजेत अनुचोटुनगल 'त' मुन्नगु) विधिबोधक प्रत्ययमुलु बोधिंचुचुन्नवि. इट्टि लोकसिद्धमगु अर्थबोध कत्वमुकूड (नियोगप्राधान्यवाधिचे) तिरस्करिंपबडिनदि.
+विवरणमु:- 'आत्मसिद्ध्यनुकूलस्य नियोज्यस्य प्रसिद्धये| कुर्वत् स्वर्गादिकमपी प्रधानं कार्यमेवनः॥' अनु 'प्रकरण पंजिका' वचनमुनुबट्टि प्राभाकरुल यभिप्रायमिट्लु तॆलियुचुन्नदि. 'नियोगनुनगा अपूर्वमनि पिलुवबडु कार्यमे. आ नियोगमु ‘यजेत' इत्यादिस्थलमुललो विधिप्रत्ययमगु लिज् अनुदानिचे *(*यज् -धातुवु; त \= विधि प्रत्ययमु) प्रधानमुगा बोधिंपबडुचुन्नदि. ई नियोगमे सुखरूपमनियु अंदुवलनने स्वतः इष्टमनियु अंगीकरिंपबडुचुन्नदि. तन प्राधान्यमुनु रक्षिंचुकॊनुटकै तननु (नियोगमुनु) साधिंचुचुन्न पुरुषुनकु आ नियोगमे (अपूर्वमे) स्वर्गफलमु निच्चुचुन्नदि. ऎट्लुग तनयॊक्क प्राधान्यमुनु
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्य् अप्य् अस्मिञ् जन्मनि वृष्ट्यादिसिद्धेर् अनियमस् तथाप्य् अनियमाद् एव नियोगसिद्धिर् अवश्याश्रयणीया । 
@@ -1512,6 +2161,13 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 अपूर्वकार्य न सुखरूप है  
 न अनुकूल ही है । 
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ऎट्लुग——तनयॊक्क
+> 376
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1546,6 +2202,11 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+निर्वहिंचुकॊनुटकै प्रभुवु तन भृत्युलकु वारिकिष्टमैन वाटि निच्चुनो, अट्ले इदियु. ऎट्लनगा - राजकीयपुरुषुलु राजुनकु अतिश यमुनु कल्गिंचुटकै ऎट्लु सेवादुल नॊनर्तुरो अट्ले नियोगरूपमगु सुखमु सिद्दिंचुटकै यागादि क्रिय (पुरुषुनिद्वारा) प्रवर्तिंचु चुन्नदनि 'नियोगमे सुखरूपमगु अपूर्वम'नि वादिंचुवारि अभि प्रायमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवम् उक्तरीत्या कृतिसाध्येष्टत्वातिरेकि कृत्युद्देश्यत्वं न दृश्यते (विद्यते) ।
@@ -1578,11 +2239,6 @@ title = "०३ (अपूर्वाख्य)-कार्य-लक्षण
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAjagopAla</summary>
-
-The Mimamsaka might now attempt another definition of "that which is aimed at by the mental effort or volition" and say, (4) "that which is aimed at by volition is seshin to the volition.: (seshin is one for whose purposes the sesha exists). We ask, "What is the definition of a seshin and what of a sesha?” 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 आगे मीमांसकों ने दूसरे प्रकार से  
@@ -1595,6 +2251,18 @@ The Mimamsaka might now attempt another definition of "that which is aimed at by
 यहाँ पर यह प्रश्न उठता है कि  
 शेषी किसे कहना चाहिये,  
 शेष किसे कहना चाहिये ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Mimamsaka might now attempt another definition of "that which is aimed at by the mental effort or volition" and say, (4) "that which is aimed at by volition is seshin to the volition.: (seshin is one for whose purposes the sesha exists). We ask, "What is the definition of a seshin and what of a sesha?” 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+इदि सरिकादनि भगवद्रामानुजसिद्धान्तमु. नियोगमु सुख रूपमु कादनियु, लिजादुलचे अदि बोधिंपबडदनियु, 'यजेत स्वर्ग कामः' अनु रॆंडुपदमुल समन्वयमुनुबट्टि यागादि क्रिययंदु गल स्वर्गसाधनत्वमे लिजादुलचे बोधिंपबडुननि वारियभिप्रायमु. इदि लोकप्युत्पत्ति सिद्धमनि वारि तात्पर्यमु. 'यज् देवपूजायाम्' (यज् असगा देवतलनाराधिंचुट यनि अर्थमु) अनु पाणिनीयानु शासनमुनुबट्टि. देवता प्रीतिकरमगु देवताराधनरूपमगु क्रियके स्वर्गसाधनत्वमु (स्वर्गमुसाधिंचुटयनुनदि) कलदुकनुक, देवता प्रीतिने द्वारमुगा चेसिकॊनि यागा दि क्रियलु साधनमुलनि चॆप्पुटकव काशमुंडगा 'अपूर्वमु लेक नियोगमु अनुदानिनि कल्पिंचि अदिये स्वर्गादुलनिच्चुननुटगानि, नियोगमे लिज् मुन्नगु प्रत्ययमु लने प्रधानमुगा बोधिंपबडुननुटकानि तगदनि भगवद्रामानुज सिद्धांतमु. इदिये मुंदुमुंदु लॆस्सगा विशदपरुपबडिनदि. (विश्वे मुलकु अनंतार्यप्रणीतमैन वेदान्त वादावळिलोनि शास्त्रारंभ समर्थनमनु घट्टमु चूडनगुनु. पु 8-9. (परिशिष्टमु). मू॥ एतदुक्तं भवति - समभिव्याहृतपदान्त रवाच्यान्वय योग्यमेव इतरपदप्रतिपाद्यम् इति अन्विताभिधायि पदसंघातरूपवाक्यश्रवणसमनन्त रमेव प्रतीयते। तच्च स्वर्गसाढसरूपम्, अतः क्रियावत् अनन्यार्थ त्कापि विरोधादेव परित्यक्ताइति। अतदीन 'गंगायां
+वेदार्थ संग्रहमु
+377
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1618,21 +2286,6 @@ The Mimamsaka might now attempt another definition of "that which is aimed at by
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAjagopAla</summary>
-
-When two terms are associated with each other, they are said to be mutually associated (pratisambandhi to each other);  
-(for instance, 'father' and 'son' are mutually associated terms; they are pratisambandhi to each other).  
-Hence, the Mimamsaka might reply: 
-
-> "That which is mutually associated with karya or apurva as its pratisambandhi is sesha to it  
-> and that which is pratisambandhi to the sesha is the seshin." 
-
-Here, karya is certainly not defined,  
-for the karya is now called seshin  
-without the word seshin being defined clearly  
-and all along we have been asking for a definition of karya. 
-</details>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1659,6 +2312,27 @@ and all along we have been asking for a definition of karya.
 वह दूसरा प्रकार क्या है ?  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+When two terms are associated with each other, they are said to be mutually associated (pratisambandhi to each other);  
+(for instance, 'father' and 'son' are mutually associated terms; they are pratisambandhi to each other).  
+Hence, the Mimamsaka might reply: 
+
+> "That which is mutually associated with karya or apurva as its pratisambandhi is sesha to it  
+> and that which is pratisambandhi to the sesha is the seshin." 
+
+Here, karya is certainly not defined,  
+for the karya is now called seshin  
+without the word seshin being defined clearly  
+and all along we have been asking for a definition of karya. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+घोष' इत्यादौ घोषप्रतिवासयोग्यार्थोपस्थापन -- परत्वं गंगापदस्य आशीयते। प्रथमं गंगासदेन गंगार्थः स्मृतइति गंगापदार्थस्य पेयत्वं नवाक्यार्था- न्वयिभवतिः एवमतापि 'यजेत' इत्येतावन्मात्र श्रवणे कार्यमनन्यार्थंस्मृतमिति वाक्यार्थान्वयसमये कार्य
+न्य अनन्यार्थतानावतिष्ठते।
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्यं प्रति संबन्धी शेषः ।  
@@ -1680,18 +2354,6 @@ and all along we have been asking for a definition of karya.
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAjagopAla</summary>
-
-If now the Mimamsaka should amend the definition and say. (5) 
-
-> “The sesha is one [[181]] which exists  
-> invariably along with the volition  
-> which has started with something else for its aim", 
-
-we ask, "What is this something else for its aim?".  
-It is just this aim which was required to be defined. 
-</details>
 
 <details><summary>नीलमेघः - मीमांसकोक्तिः</summary>
 
@@ -1733,6 +2395,23 @@ It is just this aim which was required to be defined.
 वह रूप क्या है ?  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+If now the Mimamsaka should amend the definition and say. (5) 
+
+> “The sesha is one [[181]] which exists  
+> invariably along with the volition  
+> which has started with something else for its aim", 
+
+we ask, "What is this something else for its aim?".  
+It is just this aim which was required to be defined. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+कार्याभिधायिपदश्रवण वेलायां प्रथमं कार्य-
+</details>
+
 <details><summary>मूलम्</summary>
 
 "परोद्देशप्रवृत्तकृतिव्याप्त्यर्हत्वम्शेषत्वम्" इति चेत्,  
@@ -1751,13 +2430,6 @@ It is just this aim which was required to be defined.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAjagopAla</summary>
-
-The definition of a word should not contain the word itself to be defined.  
-It may be said “aiming at is the accomplishment of a desire".  
-We ask again, "What is this thing that is desired?". 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 इस प्रश्न के उत्तर में पूर्वमीमांसक कहते हैं कि  
@@ -1766,6 +2438,32 @@ We ask again, "What is this thing that is desired?".
 यहाँ पर यह प्रश्न होता है कि  
 कौनसा साध्य  
 प्राप्त करने के लिये अभिमत होता हैं ?  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So here too: when we hear only the word yajeta, we remember it simply as a thing to do, without further significant bearing: but when we have to bring it in keeping with the sense of the text as a whole, this simple self-contained significance remains no longer. But at the moment we hear a word that denotes a thing to do, we understand it primarily as a thing to do, with no other significance. [[P274]] -That does not rhyme either: for in the case of a mandate like "Fetch the cow" we understand that the action of fetching the cow- involving suffering itself is a thing to do only in so far as it serves as a means of realizing a certain desired result. Hence it is contrary to all human experience that the niyoga or mandate itself would be agreeable to man, and one who maintains that the mandate is agreeable to man is belied by his own experience. In the case of mandates like: "One desirous of rain should sacrifice with the kariri,"[^274_635] one will not, when the mandate has been realized, experience the mandate itself as agreeable, because the operative cause of realizing rain is different from rain itself. Even though the rain is not invariably realized in one's present life, yet, in the very absence of such an invariable rule, one has necessarily to assume that the mandate itself has been realized, and in that mandate no one experiences any pleasure synony- mous with agreeableness. In the manner here described there is no other objective of operation than the desired object that is to be realized by the operation ? ?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The definition of a word should not contain the word itself to be defined.  
+It may be said “aiming at is the accomplishment of a desire".  
+We ask again, "What is this thing that is desired?". 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+At the time of understanding an obligation, actions like bringing a cow, being troublesome, cannot acquire the character of obligatoriness to the consciousness of the subject, unless the, action is presented as a means to an object of desire. Thus the dictum, ‘An obligation is that which is agreeable’ violates universal understanding. The person who holds that an obligation is agreeable to the person to whom it is addressed is going against his own personal experience as well. In the case of the injunction, ‘One, desirous of rain, should sacrifice with kariri’, that obligation, instrumental to causing rain, can on no account be experienced as agreeable in itself apart from its declared relationship to rain. Even if in this life, the causation of rain is uncertain, that very uncertainty constitutes it an obligation (of a transcendent character). In that latter case, there is clearly no experience of the agreeable, the same as pleasure. Thus the meaning of ‘being aimed at’ cannot be seen to be anything different from the attainability through effort and the fact of being desired.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मनन्यार्थं प्रतीतमित्येतदपिनसंगच्छते॥ व्युत्पत्ति काले,
+गनानयनादिक्रियायाः साधनतयैव कार्यताप्रतीतेःः
+दुःखरूपायाः इष्टविशेष अतः नियोगस्य पुरु --- षानुकूलत्वं सर्वलोकविरुद्धम्, नियोगन्य सुखरूप. पुरुषानुकूलतां वदतः स्वानुभवविरोधाच्च। 'कारीर्या वृष्टिका मोयजेत' इत्यादिषु सिद्धे ऒपिनियोगे वृष्ट्यादिसिद्धि निमित्त स्य वृष्टिव्यतिरेकेण नियोगस्य अनुकूलतानानु.. भूयते! यद्यपि अस्मिन् जन्मनि वृष्ट्यादिनि द्धेरनियमः तथापि अनियमादेवनियोगसिद्धि: अवश्याश्रयणीया! तस्मिन् अनुकूलतापर्यायसुखानुभूतिः नविद्यते! एवम् उक्त रीत्या कृतिसाध्येष्टत्वातिरेकि कृत्युद्देश्यत्वम् नदृश्यते!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1787,17 +2485,6 @@ We ask again, "What is this thing that is desired?".
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAjagopAla</summary>
-
-The Minamsaka might reply,  
-
-> "The benefit to be derived from the volition  
-is the benefit which stimulates a man at the beginning to make the mental effort or volition  
-and this is the object desired (namely svarga)  
-which can be attained only by the volition.  
-This we have already stated, 
-</details>
 
 <details><summary>नीलमेघः</summary>
 
@@ -1831,6 +2518,22 @@ This we have already stated,
 मीमांसक संमत कार्यस्वरूप  
 'दुर्निरूप' (निरूपण करने में अशक्य) सिद्ध किया है। 
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Minamsaka might reply,  
+
+> "The benefit to be derived from the volition  
+is the benefit which stimulates a man at the beginning to make the mental effort or volition  
+and this is the object desired (namely svarga)  
+which can be attained only by the volition.  
+This we have already stated, 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इदि चॆप्पबडिनट्ल गुचुन्नदि. 'सन्निहितमुगा उच्चरिंचिन वेरॊकपदमुयॊक्क वाच्यार्धमुतो (मुख्यार्थमुतो) अन्वयिंचुटकु योग्यतकल अर्थमे वेरॊकपदमुचे प्रतिपादिंप बडुनु.' अनि_परस्परमु अन्वयिंचिन पदमुलयॊक्क समुदाय रूपमैन वाक्यमुनु विन्न वॆंटने स्फुरिंचुचुन्नदि. (वाक्यमुलो गल पदमुललो प्रतिपदमु तनतोकलिपि उच्चरिंपबडिन वेरॊक पद मुचे बोधिंपबडिन अर्थमुतो अन्वयिंचुटकु योग्यतगल यर्ल
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1870,15 +2573,6 @@ This we have already stated,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAjagopAla</summary>
-
-Everywhere the relationship between the sesha and the seshin is as follows:- 
-
-> That whose whole existence, by its very nature,  
-serves to promote the interests of another is sesha  
-and the other is the seshin. 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 वह लक्षण यह है कि  
@@ -1889,6 +2583,34 @@ and the other is the seshin.
 वह पदार्थ शेष कहलाता है।  
 वह दूसरा पदार्थं शेषी कहलाता है  
 जिसका अतिशय कराना है। 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 121. But[^274_636] the objective of operation is the principal to which the operation itself is accessory.
+[^274_636]: 636. This paragraph corresponds to SBh, 1, 1, 1, p. 129; on sesah in the ritualistic sense of KMS. 3, 1, 2 [[kesah|śeṣaḥ]] pararthatvat "one constituent is accessory when it is sub- servient to another". Then tell us what makes this principal and what the accessory ? The accessory is that which is correlated with the thing to do, and being the principal means being correlated with that accessory. Then you say no more than that the principal is the same as the thing to do; but what we are concerned with is, what makes a thing to do? -An accessory is that which admits of being invariably con- comitant with an operation taking place in view of the other term. Then how do you define the relation "in view of the other term"? For that is what we are concerned with. [[P275]] -The object envisioned is that which is to be realized by the thing intended. . -What is the "thing intended" ? The purpose of the operation. But I have already replied that the final purpose of the operation is the same as the purpose for which he started operating: and its content is his desire, to gain which he has to resort to operating. Actually the relation between principal and accessory is in any situation as follows: the accessory is in essence that which admits of application to, or which has its use for, another term inasmuch as it serves to support the transcending importance intrinsic to that other term that constitutes the principal. To illustrate : the yaga has its use, and so have the exertions required therefor, inasmuch as they serve to bring about the desired result; and everything else has its use, if, and in so far as, it serves to realize the yaga.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Everywhere the relationship between the sesha and the seshin is as follows:- 
+
+> That whose whole existence, by its very nature,  
+serves to promote the interests of another is sesha  
+and the other is the seshin. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+A new definition of ‘being aimed at by the act’ may be offered as that ‘to which other things are subsidiary’. If that be the definition, these two expressions ‘being that to which others are subsidiary’ and ‘that which is subsidiary to another’ need definition. If you define ‘the subsidiary’ as that which is the correlative of what is to be done and the principal element as that which is the correlative of the subsidiary, from these definitions, it is evident that you define the principal element as ‘that which is to be done’. But it is precisely this factor described as ‘what is to be done’ whose definition is sought. The subsidiary may be sought to be defined in another way: ‘That which is invariably subsumed under an effort aiming at a purpose beyond itself is the subsidiary’. But the question as to what this ‘aiming at a purpose beyond itself’ is, comes up for consideration. It is in fact this idea of being aimed at as a purpose that is necessitating all this discussion. ‘To be aimed at as a purpose is to be desired and to be possible. ’ That may be your definition. What is the meaning of being ‘desired’? ‘To be desired’, you may reply, ‘is to be the purpose of effort’. Now the purpose of effort is the purpose for realizing which an agent puts forth effort. We have already determined the nature of this purpose, as meaning an object of’ desire, depending on the effort of the agent to come into being.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+378
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1909,9 +2631,21 @@ and the other is the seshin.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+§ 122. Similarly, it is the essence of born slaves that they have their use in so far as they support the transcending importance of particular persons.
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 Sacrifices and the like and the effort to perform them subserve solely the desire to attain the fruit. Owing to the desire to complete the sacrifices and the like properly, the rest is subservient (sesha). 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The real and universal definition of Shesha and Sheshin (the subsidiary and the principal) must be enunciated as follows: That whose nature lies solely in being valued through a desire to contribute a special excellence to another entity is the Shesha.
+
 </details>
 
 <details><summary>English</summary>
@@ -1933,6 +2667,13 @@ Sacrifices and the like and the effort to perform them subserve solely the desir
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुने बोधिंचुननि तात्पर्यमु). अदि (यजेतस्वर्गकामः अनु चोटुन) स्वर्गमुनकु साधनमगुटयनुनदे. कनुक केवलक्रियनु विडिचिनट्लुगने नियोगमुनकुगल प्राधान्यमुकूड विडुवबडिनदि. कनुकने 'गंगलो गॊल्लपल्लि कलदु' इत्यादि स्थलमुलंदु गॊल्लपल्लि युंडुटकु योग्यमैन 'तीरमु' अनु अर्थमुयॊक्क प्रतिपादन मॊनर्चुट अनुनदिये, गंगापदमुनकु आश्रयिंपबडिनदि. मॊदट गंगा पदमुचे गंगाजल प्रवाहरूपमगु नर्थमु स्मरिंपबडिनंत मात्रमुन, गंगापदमु यॊक्क अर्थमैन जलमुयॊक्क पान योग्यत्वमु वाक्यार्थमुतो अन्वयिंपदुकदा? इट्ले इक्कड कूड (यजेतस्वर्गकामः अनुचोटुन कूड) 'यजेत' अनुपदमु विनबडिनँत मात्रमुन नियोगरूपमगु अर्थमु प्रधानमुग स्फुरिंचिनंत मात्रमुन वाक्यार्थमुतो अन्वयिंचु समयमुनकूड (अनगा वाक्य मुलोनि यितर पदमुलतो अन्वयिंचिनप्पुडु कूड) कार्यरूपमगु नियोगमुनकु प्रादान्यमु ऎंतमात्रमु उंडदु.
+
+'कार्यमुनु बोधिंचु (नियोगमुनु लेक प्रेरकत्वमुनु बोधिंचु) पदमुनु (यजेत इत्यादिपदमुनु) विन्न समयमुन नियोगरूपमगु कार्यमु प्रधानमुग स्फुरिंचु ननुमाटकूड कुद रदु. 'गोवुनु तॆम्मु' इत्यादि नियोगवाक्यमुनु विनि, पदमुल यॊक्क अर्थमुनु तॆलिसिकॊनु समयमुन (व्युत्पत्ति कालमुन), गोवुनु तॆच्चुट अनु क्रिय दुःखरूपमु कनुक अदि इष्टमुनकु साढन मगुटवलनने कार्यमनि व्यवहरिंपबडुचुन्नदिकदा! कनुक नियो गमु (प्रेरकत्वमु- अनगा 'इदिचेयुमु' अनि नियोगिंचुट) अनु नदि पुरुषुनिकि अनुकूलमनुट सर्वलोकविरुद्धमु. नियोगमनुनदि सुखात्मकमै पुरुषानुकूलमनुट तन यनुभवमुनकुकूड विरुद्धमे. (*इदिचेयुमु' अनि विधिंचुटवलन प्रवर्तिंचुटयनुनदि अंदरकु दुःखकारणमेकानि सुखकारणमुकादनि तात्पर्यमु.) 'कारीर्यावृष्टि
+</details>
+
 <details><summary>मूलम्</summary>
 
 फलोत्पत्तीच्छया  
@@ -1951,11 +2692,6 @@ Sacrifices and the like and the effort to perform them subserve solely the desir
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAjagopAla</summary>
-
-Those who are born slaves to others exist solely (and primarily) for promoting the highest interests of the others and are hence sesha. 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 ऐसे गर्भदास आदि के विषय में भी समझना चाहिये ।  
@@ -1967,15 +2703,39 @@ Those who are born slaves to others exist solely (and primarily) for promoting t
 और स्वामी शेषी माने जाते हैं । 
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Van Buitenen</summary>
 
-एवं गर्भदासादीनाम् अपि  
-पुरुष-विशेषातिशयाधानोपादेयत्वम् एव स्वरूपम् ।  
+[^275_637] In the same manner, all entities-comprising spiritual and non- spiritual beings, eternal and non-eternal-have essentially only their use inasmuch as they support the transcendence of the Lord.
+[^275_637]: 637. Ramanuja borrows here no doubt from Prakaranapañcika, p. 190 yathātmana eva samvidadhānaḥ svāmi garbhadāsasyopakaroti tathā miyogo 'pi niyojyasyeti na prä- dhanyapadapracyutih "just as a master benefits a born slave by making use of him for his own purposes, so the niyoga benefits the niyojya: but this does not mean that the niyoga looses its status of principal term". Noteworthy is the turn which Ramanuja gives to this metaphor by lifting the relation master-slave to a cosmic plane where it represents the relation God-universe. The same metaphor is utilized in SBh. loc. cit. but in an altogether different sense and wording: pradhanas tu bhṛtyapose 'pi svoddešena pravartata iti cen na, bhṛtyo 'pi pradhanapose svoddesenaiva pravartate "don't say that the principal serves his own purposes even by maintaining his servant, for the servant too serves his own purposes in maintaining the principal".
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Those who are born slaves to others exist solely (and primarily) for promoting the highest interests of the others and are hence sesha. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The other is the sheshin (i.e., that to which the subsidiary contributes: special excellence). Out of a desire to produce the fruit of sacrifice, both the sacrifice and the volitional exertion for the sake of sacrifice, come to be undertaken. The accessories of sacrifice come to be attended to, out of the desire to accomplish the sacrifice. Similarly, in the case of servants their nature lies only in being valued on account of the desire to contribute something special to the master. Similarly all entities, sentient and non-sentient, eternal and non eternal, have as their sole nature, the character of being valued through a desire to make some special contribution to the Supreme.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+1.
+पेदार्थ संग्रहमु
 </details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
 शेषवृत्तेः शेषतैकरसत्वस्य च परा काष्ठा काचिद् उषःपुत्र-योद्धृषु (सामुराय्-आख्येषु) दृश्यते (यद्य् अपि तत्र शेषी मानुषप्रभुः कश्चित्)। तद्-अवगत्यै हगाकुरे-ग्रन्थानुसन्धानं लाभाय स्यात्।
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं गर्भदासादीनाम् अपि  
+पुरुष-विशेषातिशयाधानोपादेयत्वम् एव स्वरूपम् ।  
 </details>
 </details>
 
@@ -1991,11 +2751,6 @@ Those who are born slaves to others exist solely (and primarily) for promoting t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAjagopAla</summary>
-
-Similarly, the essential nature (svarupa) of all things, sentient and non-sentient, eternal and non-eternal, is to subserve the highest purposes of Iswara: so, they are sesha and He is the seshin. The Śrutis therefore say. "He has all things under His sway", "He rules over all", "the Lord of the Universe" and so on. 
-</details>
 
 <details><summary>नीलमेघः</summary>
 
@@ -2022,6 +2777,24 @@ Similarly, the essential nature (svarupa) of all things, sentient and non-sentie
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Similarly, the essential nature (svarupa) of all things, sentient and non-sentient, eternal and non-eternal, is to subserve the highest purposes of Iswara: so, they are sesha and He is the seshin. The Śrutis therefore say. "He has all things under His sway", "He rules over all", "the Lord of the Universe" and so on. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Hence all entities are described as subsidiary to him.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+379
+
+कामोयजेत' (वर्षमुकावलॆननि कोरुवाडु कारीरियनु यागमुनु चेयवलयुनु), इत्यादिस्थलमुलंदु नियोगमु (प्रेरकत्वमु) सिद्धिंचिनप्पटिकिनि, वर्षमु मुन्नगुनदि सिद्धिंचुटकु कारणमैन नियोगमुनकु, वर्षमुकंटॆ वेरुग अनुकूलतयनुनदेदियु अनु भवगोचरमुकादु. वास्तवमुनकु ई जन्मलोने वर्षमु कलुगुननुट कॆट्टि नियममुलेदु, अयिनप्पटिकिनि ऎट्टि नियममु लेकये नियोग मु सिद्धिंचिनट्लु तप्पक आश्रयिंपवलसिनदे. ई नियोगमंदु सुख मनि पिलुवबडु अनुकूलतयॊक्क अनुभनमॆंतमात्रमु लेदु. ई विधमुग पूर्वमु चॆप्पिनट्लु कृतिचे प्रयत्नमुचे) साधिंपदगु इष्टत्वमु (इष्टमैयुंडुट) अनुदानिकंटॆ वेरुग 'कृत्युद्देश्यत्व मु' (प्रयत्नमुन कुद्देशिंपबडुट) अनुनदि कन्पट्टुटलेदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवमीश्वरगतातिशयाधानेच्छयोपादेयत्वमेव  
@@ -2044,16 +2817,6 @@ Similarly, the essential nature (svarupa) of all things, sentient and non-sentie
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAjagopAla</summary>
-
-Therefore, it is only the attainment of svarga that can be called seshin and not apurva or karya, for it is only the former that is the ultimate and supreme benefit derived from the volition.  
-The [[182]] Mimamsaka's definition that  
-
-> the primary and important entity which is brought into accomplishment by the volition is karya or apurva 
-
-will convince only those who have implicit and unquestioning faith in Mimamsa doctrine. 
-</details>
 
 <details><summary>नीलमेघः</summary>
 
@@ -2081,10 +2844,20 @@ will convince only those who have implicit and unquestioning faith in Mimamsa do
 वह स्वर्ग का शेष ही होगा । 
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>Van Buitenen</summary>
 
-कृतिसाध्यं प्रधानं यत्तत्कार्यमभिधीयत  
-इत्ययमर्थः श्रद्दधानेष्वेव शोभते ।
+Thus everyone and everything is accessory to the Lord and the Lord is principal to all: as has been declared in śrutis like "the Master of all, the Lord of all, the Patron of the universe, etc" Your sense, to wit that the thing to do is the principal factor that is to be realized through operation, can only appeal to the credulous.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, it is only the attainment of svarga that can be called seshin and not apurva or karya, for it is only the former that is the ultimate and supreme benefit derived from the volition.  
+The [[182]] Mimamsaka's definition that  
+
+> the primary and important entity which is brought into accomplishment by the volition is karya or apurva 
+
+will convince only those who have implicit and unquestioning faith in Mimamsa doctrine. 
 </details>
 
 <details><summary>rAjagopAla - Note</summary>
@@ -2101,5 +2874,23 @@ to a knowledge of what either of the two means.
 If one of the words, say sesha, is defined without bringing in the other word,  
 then, the second word seshin may be defined as having a certain relation to sesha;  
 then, one could understand what the two words mean. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is the principal entity, the Lord of all, the Sheshin. The Shruti say, ‘He is the controller of all, the Lord of all (Brh. Ar. 6:4:22)’, ‘The master of the universe (M.B.)’ etc. Therefore the definition, “That which is attainable through effort and is the principal is the meaning of “what is to be accomplished” ‘ is one that can charm only the credulous followers.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ट
+विवरणमु:- नियोगमु लेक प्रेरकत्वरूपमगु कार्यमे 'यजेत' इत्यादुलंदु प्रधानमुगा बोधिंपबडुचुन्नदनि प्राधाकर मतमु. कानि वाक्यमुलो इतरपदमुलतो कलिपि अन्वयिंचि अर्थ मुनु चॆप्पुकॊन्नप्पुडु नियोगमुनकु प्राधान्यमुलेदनि भगव द्रामानुजाभिप्रायमु. प्रभाकरुलनु 'अन्विताभिधानवादु'लनि यंदुरु. वारिमतमुन पदमुलु विडिविडिगा काक, ऒकदानितो ऒकटि
+</details>
+
+<details><summary>मूलम्</summary>
+
+कृतिसाध्यं प्रधानं यत्तत्कार्यमभिधीयत  
+इत्ययमर्थः श्रद्दधानेष्वेव शोभते ।
 </details>
 </details>

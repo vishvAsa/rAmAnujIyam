@@ -120,6 +120,45 @@ title = "०१ शिव-पारम्य-शङ्का"
 परब्रह्म सिद्ध होते हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 95. -But how can the words of the Veda contradict one another if they are not of human origin? [^253_481] -We have said before that they do not contradict one another when their true purport has been determined correctly.
+[^253_481]: 481. apauruşeya-; acc. to the view taken by the Mimämsakas, both purva and uttara, the Veda is not a creation of man and thus open to error, but eternally conceived by the Supreme Being and in each age 'viewed' by inspired seers, cf. Intr. IV. For instance the śrutis: "After[^253_482] the nasal sound has ceased,[^253_483] the vital air with the senses in the manas should be concentrated in the Supreme Spirit, and one should meditate on the Sovereign and so meditate further on all this.
+[^253_482]: 482. AtharvaŝikhUp. 2.
+[^253_483]: 483. nädänte, i.e. the anunäsika of the pranava OM. Brahma, Visnu, Rudra and Indra have all been begotten; .... not the cause: .... the cause alone should be meditated. [^253_484] Sambhu,[^253_485] the Supreme Sovereign enjoying universal sovereignty, should be meditated upon as abiding in the centre of space.
+[^253_484]: 484. R. abbreviates; the passage runs: brahmavisnurudrendrās te samprasuyante sarvāni cendriyani saha bhutair; na kāraṇam kāraṇānām dhyātā: karanam tu dhyeyah etc.
+[^253_485]: 485. sambhu is acc. to R. to be taken not as the well-known auspicious name of Siva but literally as the "beneficial One", as will be shown.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Here are some passages in the srutis which appear to be conflicting:- (1) "Having withdrawn all the senses with the mind (from external objects) and fixed them on the Supreme Being, one should meditate on Isana. " Atharva Sikha. (2) "Brahma, Vishnu, Rudra and Indra are all created beings. What is to be meditated on is the [[18]] [[142]] (ultimate) cause. Only Sambhu, who is possessed of all supreme powers and who is the Lord of all, is fit to be meditated upon in the midst of the sky": Atharva Sikha.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The idea of the foregoing is this: Brahma is the first individual self (in the realm of samsara).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ श्रीमन्नारायणुडे परतत्त्वमु ॥
+॥
+
+मू॥ यदपिचेदं विरुद्धमिवदृश्यते—"प्र्राणंमनसि सह करणैः नादाने परात्मनि। संप्रतिष्ठाप्यध्यायीत ईशा नं प्रध्यायीत एवं सर्वमिदं, ब्रह्मविष्णुरुदें - ड्रास्ते सर्वे संसूयनैन कारणं... कारणंतु ध्येयःः सर्वैश्वर्य संपन्नः सर्वेश्वर शंभुः आकाश - मध्ये ध्येयः॥" (अधर्व-शिखोपनिषत्तु); "यस्मात् परं नापरमस्ति किंचित् यष्ठान्नाणीयो सज्यायो ऒस्ति कश्चित् | वृक्षइवस्त भोदिवितिष्ठत्येकः तेनेदं पूर्णं पुरुषेण सर्वम् | तदोयदुत्त रतरं तद्दरूपमनामयम्। य एतद्विदुरमृतास्ते भवन्ति | अथेतरे दुःखमेवापियन्ति
+308
+वेदार्थ संग्रहः
+
+सर्वाननशिरो ग्रीवः सर्वभूतगुहाशयः॥ सर्वव्यापीच भगवान् तस्मात् सर्वगतश्शिवः (श्वे. 3-18) यदा तमस्त न्न दिवानरात्रि, नसन्नचानन् शिवएव केवलः | तदक्षरं तत्सवितुर्वरेण्यं, प्रज्ञाचतस्मात् प्रनृता पुराणी॥ (श्वे. 4-35) इत्यादि: "नारायणः परं ब्रह्म" इतिच पूर्वमेव प्रतिपादितम् , तेनास्यकथ.... मविरोधः?
+
+अनुवादमु:- “वास्तवमुनकिदि विरुद्धमुगनुन्नट्लु कन्पट्टु चुन्नदि. एमन) 'प्राणमु मनस्सुनंदुनु इंद्रियमुलतो पाटु नादान्तमुन परमात्मुनियंदु निलिपि ध्यानिंपवलयुनु. ईशानुनि (शिवुनि) लॆस्सग ध्यानिंपवलयुनु. इदियंतयु, ब्रह्म विष्णुवु, रुद्रुडु, इंद्रुडु वीरंदरुनु पुट्टिंपबडुचुन्नारु. (कावुन) कारणमु कादु.... कारणमे ध्यानिंपदगियुन्नदि. सर्वविध मुलगु नैश्वर्यमुलतो *(*अणिमादि शक्तुलतो कूडिनवाडुनु, सम स मुनु नियमिंचुवाडुनु अयिन शंभुडु आकाशमथ्यमुन (हृद याकाशमंदु) ध्यानिंपदगियुन्नाडु.' (अथर्व) 'ऎव्वनिकंटॆ वेरुग उत्कृष्टमैनदिलेदो, ऎव्वनिकंटॆ अणुवुवलॆ सूक्ष्मतरमैनदि, महत्तरमैनदिलेदो, ऎव्वडु वृक्षमुवलॆ स्थिरमुग आकाशमुन प्रका शिंचुचु असमानमुगनुंडुनो, अट्टि पुरुषुनिचे ई समस्तमु निंडि युन्नदि. वानिकंटॆ एदि उत्तममो आ तत्त्वमु रूपरहितमु, दोषरहितमु. दानिनॆरिगिनवारु अमृतत्वमुनु पॊंदुदुरु. इक इतरुलु दुःखमुने पॊंदुदुरु. कनुक, अंतट व्यापिंचिनवाडै सम समैन वदनमुलु, शिरस्सुलु, मॆडलु तनविगा कलवाडै, सर्व प्राणुल हृदयमुलंदु निवसिंचुचुन्न भगवानुडु. शिवुडु.' ( श्वेता. 2-9/10 ) 'ऎप्पुडु अज्ञानांधकारमु तॊलगिपोयिनदो अप्पुडु पगलु, रात्रि, सत्तु, असत्तु अनुनवेवियु लेवु. केवलमु
+वेदार्थ संग्रहमु
+309
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद् अपि चेद् एवं विरुद्धवद् दृश्यते 
@@ -161,6 +200,31 @@ title = "०१ शिव-पारम्य-शङ्का"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+" "Higher than Whom there is nothing;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(3) "He, to whom there is none superior nor inferior, He, than whom there is nothing smaller or greater, He who stands alone and unshaken like a tree in the heavens - by him is all this (universe) filled. Svetasvatara Upanishad (Chap III).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore even in him, some days sattva, some days rajas, and some days tamas preponderate.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+"शिवुडु" मात्रमे कलडु. अक्षर स्वरूपमगु (नाशरहित स्वरूपमु कल) आ शिवात्मकतत्त्वमे सूर्युनि कंटॆकूड श्रेष्ठमैनदि. दानिनुंडि ये प्राचीनमगु विज्ञानमाविर्भविंचिनदि.' मुन्नगुनवि.
+
+'नारायणुडु परंब्रह्ममु' अनि पूर्वमे प्रतिपादिंपबडि नदि. दानितो दीनिकि विरोधमु लेकुंडुट ऎट्लु?
+</details>
+
 <details><summary>मूलम्</summary>
 
 > यस्मात् परं नापरम् अस्ति किंचिद्  
@@ -189,6 +253,23 @@ title = "०१ शिव-पारम्य-शङ्का"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+smaller or larger than Whom there is no one;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Lord has said, ‘There is no creature either on earth or in heaven among the gods, which is free from these material properties (Gita, 18:40)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+निवरणमु:- नारायणुडे परतत्त्वमनि भगवद्रामानुज सिद्धांतमु. इप्पुडु कॊन्नि मंत्रमुलु शिवब्रह्मादुलयंदु पर त्वमुनु प्रदर्शिंचुचुन्नवि कनुक, वाटिकिनि वीटिकिनि परस्पर वैरु द्ध्यमु कलुगदा? नारायणुडो लेक शिवुडो ऒक्कडे परतत्त्वमुकानि, विरुद्धमुग इरुवुरुनु परतत्त्वमगुट ऎट्लु? अनि पूर्वपक्षमु. नारायणुडे परतत्त्वमनि मुंदु निरूपिंतुरु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ततो यदुत्तरतरं तदरूपम् अनामयम् 
@@ -214,6 +295,29 @@ title = "०१ शिव-पारम्य-शङ्का"
 दूसरे लोग दुःख को प्राप्त होते हैं ।  
 इस मन्त्र में नारायण से भी श्रेष्ठ बनने वाले एक तत्त्व का वर्णन है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+like a tree He alone stands steadfast in the sky.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"What is above Him is formless and faultless, and those who meditate on it become immortal; others are afflicted with sorrow.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Vedic text ‘He, who first creates Brahma and imparts the Vedas to him (Sve. 6:35) ‘implies that Brahma is a creature, and is subordinated to the commandments of the scriptures and therefore is an individual self in bondage.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'यदातमः' अनु मंत्रमुन कॊंदरु _यदा\= ऎप्पुडु, तमः\=चीकटिकलदो अनियु, कॊंदरुयदा\=ऎप्पुडु, अतमः चीकटि लेदो अनियु व्याख्यानिंचियुन्नारु. भगवद्रामानुजुलु वीटि तात्प र्यमुनु मुंदुग्रंथमुन विवरिंतुरु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -255,6 +359,23 @@ title = "०१ शिव-पारम्य-शङ्का"
 
 [[२०४]]  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+This Person fills the entire world.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further, it is to be understood, that in case there is a conflict between the Puranas that have been composed by Brahma on the days in which sattva preponderates and the Puranas that have been composed by him on other days, the Puranas composed on the days of sattva are true and the others in conflict with them and composed on other days are untrue.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥अत्यल्पमेतत् -
 </details>
 
 <details><summary>मूलम्</summary>
@@ -306,6 +427,36 @@ title = "०१ शिव-पारम्य-शङ्का"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Therefore that which is most supreme, that is formless and without defect. Those who know that become immortal, but the others find only misery. Having all faces, heads and necks, dwelling inside all beings, pervading all, this auspicous Venerable Lord is therefore omnipresent,[^253_486] when there was darkness, and neither day, nor night, nor being nor non-being, then the auspicious One was there, alone.
+[^253_486]: 486. SvetUp. 3, 9-11. That is the imperishable One, that is Savity's coveted gift, and from that has arisen the ancient knowledge; "[^253_487] etc, etc: if these śrutis seem contradictory, then I remind you that the Supreme Brahman is Nārāyaṇa, as has been declared before.
+[^253_487]: 487. SvetUp. 4, 18 yada tamaḥ tan na diva etc.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+That (Being) has its faces everywhere, its heads everywhere, its necks everywhere. It lives in the cave of the heart of all creatures. It pervades all things.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This principle of evaluation has been formulated by Brahma, himself, when established in and devoted to sattva. The effects of the three qualities have been enumerated and classified by the Lord himself: ‘Sattva originates knowledge, rajas originates covetousness and tamas originates inadvertence, delusion and ignorance (Gita, 14:17); “O Partha, do thou understand that buddhi is sattvika, which discerns action and non-action, what is to be done and what is not to be done, what is to be feared and what is not to be feared, and bondage and emancipation. That buddhi is rajas through which dharma and adharma, actions to be done and actions not to be done are not cognised in the correct manner. That buddhi is tamasa, which being enveloped in darkness takes adharma for dharma and in general takes everything, for its exact opposite (Gita, 18:30-32)’. The author of each of the Puranas, first of all gathered from Brahma himself all the materials that should go into the particular Purana and then transmitted that body of information through his composition. Accordingly it has been stated, ‘I will tell you, as Brahma, told, in reply to the questions put to him by the great sages like Daksa (Vi. Pu. 1:2:8)’. (This is the governing principle of evaluation in connection with the Puranas).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदवित् प्रवर प्रोक्त वाक्यन्यायोपबृंहिताः॥ वेदास्सांगा हरिंप्राहुः, जगज्जन्मादिकारणम् | 'जन्माद्यस्ययतः' 'यतोवा इमानि भूतानिजायन्तॆ, येनजातानि जीवन्ति. यत् प्रयन्त्याभिनंविशंति, तद्वि- जिज्ञासस्वतद् ब्रह्म' इति जगज्जन्मादिकारणं ब्रह्मेत्य- 'नगम्यते! तच्च जगत्सृष्टिस्त्रलय प्रकरणे ष्वेव अवग न व्यम् | 'सदेव सोम्येदमग्र आसीत्, एकमेवाद्वितीयम्' इति जगदुपादानता जगन्निमित्तता जगदन्त र्यामितादि
+
+310
+
+:
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 यदा तमस् तन् न दिवा न रात्रिर्  
@@ -337,6 +488,29 @@ title = "०१ शिव-पारम्य-शङ्का"
 
 यह पूर्वपक्षी का प्रश्न है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Then how could there be contradiction?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is Bhagavan who is called Siva." Svetasvatara Upanishad (Chap III).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It may be asked, how we ought to proceed when we are confronted with conflicting passages of the Vedas, which are not personal compositions.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुथेस परमकारणं सच्छब्देन प्रतिपादितम् । अयमे— वार्थ ः - 'ब्रह्मवाइदमेकमग्र आसीत्' इति राखान रे ब्रह्मशद्धेन प्रतिपादितः॥ अनेन सच्छद्दाभिहितं ब्रहे त्यपगतम्| अयमेवार्थ: राखांतरे 'आत्मावा इदमेक एवाग्रआसीत्' 'नान्यत् किंचनमिषत् ' इति। तथा सद् -- बहशब्दाभ्यामात्मैव अभिहित अत्यवगम्यते। तथाच शाखास्त रे- 'एकोहवै नारायणआसीत्, नब्रह्मा, नेशानो, नेवेद्यावापृथिवी, इत्यादिना नद् ब्रह्मत्वादि परमु-- कारणवाचिखिः शब्दाः नारायणएवाभिधीयते इति निश्चयते॥
 </details>
 
 <details><summary>मूलम्</summary>

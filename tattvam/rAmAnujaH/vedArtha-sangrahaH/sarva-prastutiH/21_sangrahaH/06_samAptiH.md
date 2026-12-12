@@ -120,6 +120,60 @@ title = "०६ समाप्तिः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 145. Considering that there must be people who are at once pro- found enough and without professional jealousy and who know how to dis- criminate between what is of the essence and what not, I have written for them this Summary of the Meaning of the Veda. [^299_817]
+[^299_817]: 817. Inspired by Yamuna? cf. Agamapramanya stt. 2-3 ye 'mi kecana matsarāt sarvasya durmänasārā narah/gambhiräm gunasalinim api giram nindanti nindantu te // sārāsāravicārakausaladasāpāre pare 'vasthitaḥ/santaḥ santy anasuyavo 'pi bahavaḥ samsanti ye madgiram//
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By His greatness, He became the sole King and Saviour of all beings, those that breathe (and move not), those (that crawl) and wink (their eyes) and those that move (from place to place). He ruled over the bipeds and the quadrupeds and to [[28]] [[222]] that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). He who gives Himself (to His devotees), and the strength to enjoy that bliss), whose command is obeyed with reverence by all beings and even by the gods, whom the world of immortality follows like His shadow, whose orders are executed by Death-to that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). They say that the mountains covered with snow and the ocean and the earth exist for Him by virtue of His greatness. These directions or quarters are (as it were) His arms - to that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). The earth and the heavens cry and look up to Him for succour, (when threatened by the Asuras), though they are radiant; since He is the ruler, the sun rises and sets to that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). By Him is the region of the heavens (inhabited by the Gandharvas) fiery (and resplendent;) by Him does the earth stand firm; the world of Svarga was set firm by Him, the world of Brahma, namely, Naka, was rendered by Him free from all unhappiness and suffering; He dwells in the region of the Supreme Ether or Akasa, which is beyond rajas or the world of matter and He is beyond all comprehension-to that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). The wide waters wide waters which generated Agni (Brahma) and had in them the energy required to create the world pervaded the Universe, Then did He become the very life of the devas-to that deity denoted by the word Kim meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). 8 By His greatness, He saw to it that the waters possessed of power created Agni. He is the sole God of all gods-to Him denoted by the word Kim *meaning Prajapati, let us make our offerings (let us surrender ourselves to Him). *Note:-Kasmai devaya haviska vidhema: This refrain in the eight riks is translated as follows by Prof. A Macdonnell: "To what god should we pay worship with oblation? " His comment on the word Kim from which the nominative singular form Ka is derived may be of interest to the reader: "This led to the word ka 'who? " being used in the later Vedic literature as an independent name, Ka, of the supreme god.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This work, Vedanta-sangraha, has been composed in the hope that there are persons who are gifted with discriminative insight into what is essential and non-essential, who are endowed with breadth of vision and openness of mind and who are solely guided by the pramanas.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ सारासार विवेक ज्ञाः
+गरीयां सो विमत्सरा|| प्र्रमाणतंत्राः संतीति
+
+कृतो वेदार्थ संग्रहः
+
+अनुवादमु:- एदिसारमु, एदि निस्सारमु अनि लॆस्सग विवे चिंपगलवारुनु मात्सर्यमुनु वीडि पॆद्दमनस्सु कलवारुनु (असंकु चित बुद्धुलनि तात्पर्यमु) प्रमाणमुलकु कट्टुबडिनवारुनु कलरनि ‘वेदार्थसंग्रहमु' निर्मिंपबडिनदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतवरकु भगवत् प्राप्त्युपायमु परभक्ति यनि पिलुवबडु साध्यभक्ति यनियु, भक्ति यनगा ज्ञानविशेषमेननियु, अदिये श्रुतुललो ‘वेदनमु'गा चॆप्पबडिनदनियु भगवद्रामानुजुलु पूर्वमु निरूपिंचिनदानिने संग्रहमुग पुनःप्रतिपादिंचि ग्रंथ
+
+मुनु मुगिंचिनारु.
+
+असद्वादपरामर्शात् पुंजिताशेषकिल्बिषम्| हरन्तं, मोहतिमिरं प्रहरन्तं विशेषतः॥
+L:
+वेदार्थ संग्रहमु
+453
+
+भगवद्रामानुजार्याणां वेदतत्त्वार्थदर्शकम् | “वेदार्थसंग्रहा" भिख्य ग्रंथमांध्या ऒनुवर्ति तुम् ॥
+
+विवरीतुं कृतोयत्नश्चपलत्व निबंधनः | विदुषां बालसंक्रीडारसास्वादनलालसम् मानसंप्रीणयन्, श्रीमन्नारायणपदाब्जयो ः ! आराधनात्मना ऒन्वीयात् सज्जनामोदकृद्भवेत् ॥
+
+इति प्रह्वहृदा मूर्थसंसज्जितकरांजलिः| रंगरामानुजो ह्येष विनि वेदयतेतराम् |
+
+नमो यतिवरेण्याय तत्त्वामृतवितारिणे। संसारांभोधिकल्लोलमज्जन्मादृशधारिणे॥
+
+II श्रीकृष्णार्पणमस्तु
+.
+
+454
+</details>
+
 <details><summary>मूलम्</summary>
 
 सारासारविवेकज्ञा गरीयांसो विमत्सराः ।  

@@ -39,6 +39,37 @@ title = "०६ ततो यदुत्तरम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 101. The contention in "that which is more supreme than Him,"[^256_511] that something would be known that is higher than that Person is belied by: “higher than whom there is nothing, subtler or larger than whom there is no one," ie. than whom nothing whatever is higher-no thing different from that Person is in any respect higher than Him;
+[^256_511]: 511. SvetUp. 3, 10,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In passage (3) (Page 142) it has been stated that the words "What is above "What is above Him" refer to the Supreme Reality being other than the Purusha. This, too, has been refuted by what has been said. For the meaning of the passage is as follows:- "There is nothing else superior to to Him and nothing can therefore be above Him" or, in [[147]] other words, it means, "Nothing that is that is other than the Purusha can, in any way, be superior".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore the text beginning with ‘Establishing pranas along with the senses on the highest Self (Atharva)’ etc. inculcates that all effects like prana and the senses must be drawn back to their fundamental cause, the highest Self and that the same highest Self, the Lord of all, must be meditated upon.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥कस्तर्षि अस्यवाक्यस्य अर्थः? अस्य प्रकरणस्य उपक मे
+
+“तमेव विदित्वा अतिमृत्युमेति, नान्यः पंथा विद्यते अयनाय* इति पुरुषवेदनस्य अमृतत्व हेतुतां, तद्व्यतिरिक्त स्य अपथतांच प्रतिज्ञाय, "यस्मात््नपर मस्ति किंचित् ... तेनेदं पूर्णं पुरुषेणसर्वम् " इत्ये - तदनेन पुरुषस्य सर्वस्मात् परत्वं प्रतिपादितम् ।
+320
+वेदार्थ संग्रहः
+
+यतः पुरुषतत्त्वमेव उत्त रतरं "ततो यदुत्त रतरं" पुरुष तत्त्वं, तदेव 'अरूपम्' 'अनामयम्', 'य. एतद्विदुरमृतास्ते भवन्ति | अथेतरे दुःखमेवापियन्ति इति पुरुष वेदनस्य अमृतत्व हेतुत्वं तदितरस्यच अपथत्वं प्रतिज्ञातं सहेतुकमुपसंहृतमे | अन्यथा उपक्रम गतप्रतिज्ञाभ्यां विरुद्ध्यते। पुरुषस्यैव शुद्धि- गुणयोगेन शिवशब्दाभिधेयत्वं 'शाश्वतं शिवमच्युतम्' इत्यादिनाज्ञात मेनः पुरुष एवशिवशब्दाभिहितः इति अनन्त- रमेव वदति । 'महान् प्रभुर्वै पुरुषः सत्त्वस्यैष
+| प्र्रवर्तकः ' इतिः उत्ते नैवन्यायेन "नसन्न चासच्छिवएव केपलँ" इत्यादि सर्वंनेयम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद् अपि "ततो यदुत्तरम्" इत्य्-अत्र  
@@ -72,6 +103,23 @@ title = "०६ ततो यदुत्तरम्"
 सर्वव्यापक होने के कारण पुरुष अत्यन्त सूक्ष्म है,  
 तथा सब पर शासन करने वाला होने के कारण सबसे श्रेष्ठ है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The word aniyastvam (smallness) means subtleness.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus the meditation on Narayana himself, the supreme Brahman, is prescribed in the text.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु: – मरि, ईवाक्यमुनकर्थमेमि? (चॆप्पबडुचुन्न दि) ई प्रकरणमुयॊक्क प्रारंभमुन 'आ परमात्म नीविधमुग नुपा सिंचिनवाडु मृत्युवु नतिक्रमिंचुनु' 'दीनिकंटॆ वेरुग परमात्मनु पॊंदुटकु मार्गमेमियुलेदु.' अनि पुरुषुनिगुरिंचि तॆलिसिकॊनुटये अमृतत्वमुनकु कारणमनियु, दानिकंटॆ वेरैनदि मार्गमुकादनि प्रतिनबूनि--‘ऎव्वनिकंटॆ वेरैन परतत्वमुलेदो, .... अट्टि पुरुषुनिचे निदियंतयु निंडियुन्नदि'-अनुनंतवरकु पुरुषुडे अन्निटिकंटॆ श्रेष्ठुडनि प्रतिपादिंपबडिनदि. ए कारणमुन-पुरुषतत्त्वमु श्रेष्ठ तरमैनदो आ कारणमुवलनने [ततो ] एदि श्रेष्टतममैन [यदुत्त र तरं] पुरुषतत्त्वमो अदिये रूपमुलेनिदि, दोषमुलेनिदि, 'ऎव्व रिदि यॆरुगुदुरो वारमृतत्वमु पॊंदुदुरु': इक इतरुलु दुःख मुने (दुःखभाजनमगु संसारमुने पॊंदुदुरु' अनि पुरुषुनि तॆलिसिकॊनुट [उपासिंचुट] अमृतत्वमुनु पॊंदुटकु कारणम नियु, दानिकंटॆ वेरैनदि मार्गमुकादनि प्रतिनबूनबडिनदिये युक्ति पुरस्फरमुग निरूपिंपबडि मुगिंपबडिनदि. अट्लुकानिचो,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -109,6 +157,24 @@ title = "०६ ततो यदुत्तरम्"
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+'jyayastvam' (greatness) means "Lordship over all".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That he is the sovereign of all is brought out in the passages, ‘The Master of the universe’ and ‘There is no ruler over him’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्हमु
+321
+</details>
+
 <details><summary>मूलम्</summary>
 
 यस्मान् नाणीयो न ज्यायो ऽस्ति कश्चिद् इति पुरुषाद् अन्यस्य कस्यापि ज्यायस्त्वं निषिद्धम् इति तस्माद् अन्यस्य परत्वं न युज्यत इति प्रत्युक्तम् ।
@@ -134,6 +200,30 @@ title = "०६ ततो यदुत्तरम्"
 "ततो यदुत्तरतरम्” इस मन्त्र का क्या अर्थ किया जाय ?  
 ऐसा अर्थ करना चाहिये जो पूर्व से विरोध न रक्खे । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+aniyas-means "subtle" and iyāyas "the Lord of all": for He is the Lord of all because He pervades them al1[^256_512]_i.e nothing different from Him is subtler or more sovereign: this denies that anybody different from this Person is superior to Him, and that means that it is refuted that any superiority can be attributed to anyone but Him.
+[^256_512]: 512. This is to be seen in connexion with the Nārāyaṇanuvaka: tat sarvam vyäpya narayanah sthitaḥ, and; patim visvasya.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So, the meaning is "Since He pervades all and is the Lord of all, no one other than He can have the (same) subtlenes or the (same) greatness of lordship; "than whom there is nothing more subtle nor greater" denies the superiority of any one other than the Purusha. So the supremacy of any other deity is against reason. Note:-Aniyastuam (smallness, which means here, 'subtleness'. That which is subtle can pass through things that are gross. Light, for instance, can pervade or pass through glass, being more subtle than glass. Xrays are more subtle than ordinary light, since they can pass through or pervade even things like, wood, flesh, etc., through which ordinary light cannot pass. Brahman is the subtlest of all.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore the injunction, ‘Sambhu, the overlord of all, to whom belongs universal sovereignty, must be meditated upon in the centre of the akasha (Atharva.)’ just advocates meditation on Narayana who is the ultimate cause and is designated ‘Shambhu’. The basis for this interpretation is that the text opens with the question, ‘On what should one meditate ? ’ and offers the answer, ‘The cause is to be meditated upon’ affirming thereby the unworthiness of the effects to be made the objects of meditation and the exclusive worthiness of the cause to be the object of meditation. Now, the section, Narayana-Anuvaka, wholly devoted to determining the ultimate cause, makes it clear that Narayana is the ultimate cause and that he is called Sambhu To put an interpretation on the present passage inculcating meditation on the cause, contrary to Narayana Anuvaka which specifies that cause would be wholly unreasonable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+प्रारंभमुन चेसिन प्रतिनलतो वैरुध्यमेर्पडुनु. पुरुषुडे परि शुद्धता गुणसुकलवाडु कनुक 'शिव' शब्दमुचे बोधिंपबडिनाडनि 'नित्युडु, मंगळस्वभावुडु, अच्युतुडैन श्रीमन्नारायणुडु' [शाश्वतं शिवमच्युतं] मुन्नगु वचनमुचे तॆलियबडिन दे. पुरुषुडे 'शिव' शब्दमुचे बोधिंपबडिनाडनि तरुवातने 'श्रेष्ठुडुनु प्रभुवुनैन पुरुषुडु सत्त्वगुणमुनकु प्रवर्तकुडु प्रवर्तिंप जेयुवाडु" अनि चॆप्पुचुन्नदि. ई चॆप्पबडिन न्यायमुननुसरिं चीये [युक्ति ननुसरिंचिये 'सत्तु कादु, असत्तुकादु, केवलमु शिवुडे' मुन्न गुनदिकूड समन्वयिंपदगियुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -200,6 +290,31 @@ title = "०६ ततो यदुत्तरम्"
 वह पुरुष सब तरह से  
 सबसे अत्यन्त श्रेष्ठ है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 102. So, what is the meaning of our text? In the beginning of the context under discussion it was asserted-in "when he knows Him, he passes beyond death: no other way is there for him to tread"[^256_513]-that knowledge of the Person is the cause of immortality, and that there is no way but this very way of knowledge.
+[^256_513]: 513. SvetUp. 6, 15 where the borrowal nanyaḥ pantha vidyate 'yanaya shows the connection with TaittAr. 3, 13, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+for it can pervade all other substances without exception, If it is asked what this passage means, the answer is as follows:- At the beginning of this section (Upakrama), it is said, "Only by meditating on Him does a person attain immortality. There exists no other way". Thisshows that the meditation on the Person is the cause of immortality and that the meditation of any one other than He is no way at all.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The sentence ‘That which is superior to him (tatah) (Sve. 3: 10)’ has been construed as positing an entity higher than the Purusha. That construction is ruled out by the following consideration of the text.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ किंच, 'न तस्येशे कश्चन' - इति निरस्तसमाभ्यधिक संभा वनस्य पुरुषस्य 'अणोरणीयान्' इत्यस्मिन्ननुवाके, वेदाद्यन्त रूपतया
+वेदबीजभूतप्रणवस्य प्रकृति भूताकारवाच्यतया महेश्वरत्वं प्रतिपाद्य दहर पुंडरीक मध्यस्थाकाशवर्ति तया उपास्यत्वमुक्त म्
 </details>
 
 <details><summary>मूलम्</summary>
@@ -292,6 +407,36 @@ title = "०६ ततो यदुत्तरम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Later on, in the concluding passage "than whom nothing is higher. . this Person fills the entire world,"[^256_514] it is declared that the Person is superior to all.
+[^256_514]: 514. SvetUp. 3, 9.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Then follows the sentence, "There is nothing else that is superior to Him", This declares that the Person is above every one else. Since the Real called Purusha (Purusha tattvam) alone is superior to all else, it is formless and faultless.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In the text ‘He, other than whom there is none that is great, subtle or big (Sve. 3: 9)’ the clause ‘other than whom there is none that is great’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- मरियु, 'आतनिकि नियामकुडॆव्वडुलेडु' अनि - तिरस्करिंपबडिन समानुडु अधिकुडु कलवाडगु पुरुषुडु- 'अणोर णीयान्' [अणुवुकंटॆ अणुवु] अनि ई अनुवाकमुन - वेदमुनकु आदि- अंतमुनै, वेदमुनकु बीजमैन (मूलमैन] ‘ओम्' अनु प्रणव वमुनकु मूलमैन 'अकारमुन'कु वाच्यार्थमैयुन्नाडु कनुक, महेश्वरुडु-अनि प्रतिपादिंचि, हृदयाकाशमध्यमुन [दहर पुंडरीकमध्यमुन नुन्न वानिगा उपासिंपदगियुन्नाडनि चॆप्प
+
+बडिनदि.
+
+21
+322
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 यतः पुरुषतत्त्वम् एवोत्तरतरं ततो यदुत्तरतरं पुरुषतत्त्वं तद् एवारूपम् अनामयं य एतद्विदुर् अमृतास् ते भवन्ति, अथेतरे दुःखम् एवापियन्तीति पुरुषवेदनस्यामृतत्वहेतुत्वं तदितरस्यापथत्वं प्रतिज्ञातं सहेतुकम् उपसंहृतम् ।  
@@ -333,6 +478,29 @@ title = "०६ ततो यदुत्तरम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Finally, the assertion that knowledge is the cause of immortality and that there is no other way is wound up with the reason for it, which is given in the concluding statement: "therefore-sc since that Personal Entity is most supreme-that <Personal Entity> is most supreme: that is without form and without defect: they who know this become immortal, but the others find only misery.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"Those who meditate on it become immortal. Others have only sorrow? " By these sentences the meditation on the Purusha being the cause of immortality and that of others not being the proper way, which were stated before as propo- •. [[148]] sitions, are now concluded with reasons.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+means that there is no principle other than this which has any kind of greatness.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ प्रणवमूलमगु आकारमुनकर्थमु श्रीमन्नारायणुडे ॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 पुरुषस्यैव शुद्धिगुणयोगेन शिवशब्दाभिप्रायत्वं शाश्वतं शिवम् अच्युतम् इत्यादिना ज्ञातम् एव । 
@@ -371,6 +539,33 @@ title = "०६ ततो यदुत्तरम्"
 यह मन्त्र भी मंगलकारी पुरुष का ही वर्णन करता है ।  
 इस प्रकार श्वेताश्वतर उपनिषद् भगवत्परक सिद्ध हो जाती है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"[^256_515] This must be the[[P257]] sense,[^257_516] otherwise the two assertions made in the opening text would be in conflict with the last one.
+[^256_515]: 515. SvetUp. 3, 10.
+[^257_516]: 516. The first that by knowing Him one obtains immortality; the second that there is no other way than by knowing Him. The text sasvatam sivam acyutam etc has told us already that this Person may be denoted by the word siva, viz because He possesses the quality of purity.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(If it is interpreted) otherwise, the conclusion would be in conflict with the two statements or propositions (pratijna) stated at the beginning. Since this Real called Purusha is free from all taint of impurity, He has the quality of purity and is fit to be called Siva and is known also from the words "the eternal, the pure" (Sasvatam, Sivam, Achyutam). It is only the Purusha that is referred to by the word (Siva), as may be seen from what follows:- "He is the great Purusha, the Lord (of all) (who can give us the object of all our efforts, viz., moksha, the one who inspires (us) with goodness sattvam)".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In the same passage, ‘subtlety’ means minuteness and ‘bigness’ means the supremacy over all.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अयमर्थः,
+81
+सर्वस्य वेदजातस्यप्रकृतिः प्रणवउक्त ः| प्र्रणपस्यच प्रकृतिः अकारः॥ प्रणवविकारो‘वेदः स्व- प्रकृतिभूते प्रणवेलीनः तस्यप्रणवस्त्रकृति भूतन्य अकारस्य यः वरः\= वाच्यः, सएव महेश्वर इतिः सर्व वाचकजातस्त्रकृतिभूताकारवाच्यः सर्ववाच्यणात प्रकृति भूतनारायणोयः, सः महेश्वर इत्यर्थ॥
 </details>
 
 <details><summary>मूलम्</summary>
