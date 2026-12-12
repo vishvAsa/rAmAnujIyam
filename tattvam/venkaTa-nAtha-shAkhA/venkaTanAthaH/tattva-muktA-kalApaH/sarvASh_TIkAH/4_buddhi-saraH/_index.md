@@ -1,0 +1,575 @@
++++
+title = "४"
++++
+<details><summary>LLM proofreading state</summary>
+
+- **Model / updated:** gemini-4-hydrogen#medium, 2026-12-04
+- DONE:वरदार्य-सर्वङ्-कषा:001_dhItvAdvedmIti_siddhA.md
+- DONE:वरदार्य-सर्वङ्-कषा:002_smRtyA_shabdAnumAnaprabhRtibhirapi.md
+- DONE:वरदार्य-सर्वङ्-कषा:003_buddherarthaprakAshAdanumitiriti_chettanna.md
+- DONE:वरदार्य-सर्वङ्-कषा:004_jnAturjnapteralopaM_kathayati.md
+- DONE:वरदार्य-सर्वङ्-कषा:005_utpattyAderabhAvAnna_yadi.md
+- DONE:वरदार्य-सर्वङ्-कषा:006_bhedAdirdRshyabhAvAnna_dRshi.md
+- DONE:वरदार्य-सर्वङ्-कषा:007_buddhirdravyaM_vikArAnvayata.md
+- DONE:वरदार्य-सर्वङ्-कषा:008_nityA_dhIrhetuto-syA.md
+- DONE:वरदार्य-सर्वङ्-कषा:009_sarvaM_jnAnam.md
+- DONE:वरदार्य-सर्वङ्-कषा:010_nAthairuktA_yathArthA.md
+- DONE:वरदार्य-सर्वङ्-कषा:011_bhedAjnAnAt_pravRttau.md
+- DONE:वरदार्य-सर्वङ्-कषा:012_anyasminnanyabuddhirna_yadi.md
+- DONE:वरदार्य-सर्वङ्-कषा:013_shuktitvArUpyatAderna_tu.md
+- DONE:वरदार्य-सर्वङ्-कषा:014_yo-sau_bodho-nyathAdhIjanaka.md
+- DONE:वरदार्य-सर्वङ्-कषा:015_ekAdhAre_viruddhAkRtiyugayugapatkhyAtiranyonya.md
+- DONE:वरदार्य-सर्वङ्-कषा:016_dussadhA_bAdhadhIbhyAm.md
+- DONE:वरदार्य-सर्वङ्-कषा:017_rUpyaM_jAtam.md
+- DONE:वरदार्य-सर्वङ्-कषा:018_sattvAsattvadvayAkhyadvayavirahachatuShkoTimuk.md
+- DONE:वरदार्य-सर्वङ्-कषा:019_vyAghAtAdiprasangau_pramitiparibhave.md
+- DONE:वरदार्य-सर्वङ्-कषा:020_jnAnAkArAdhikaM_hi.md
+- DONE:वरदार्य-सर्वङ्-कषा:021_hanta_trayyantapaxe.md
+- DONE:वरदार्य-सर्वङ्-कषा:022_AtmakhyAtau_matInAm.md
+- DONE:वरदार्य-सर्वङ्-कषा:023_ekAkArapratItirnijamativihatA_naiva.md
+- DONE:वरदार्य-सर्वङ्-कषा:024_dhItvAtsvAnyArthashUnyA_vimatamatiriti.md
+- DONE:वरदार्य-सर्वङ्-कषा:025_pratyaxaM_samprayukte.md
+- DONE:वरदार्य-सर्वङ्-कषा:026_neShTaH_svAnyagrahashchet.md
+- DONE:वरदार्य-सर्वङ्-कषा:027_svAkAro-rthaiH_svabuddhau.md
+- DONE:वरदार्य-सर्वङ्-कषा:028_saMsargAdbodhyabuddhyorabhidadhati_sitAdyAkRte.md
+- DONE:वरदार्य-सर्वङ्-कषा:029_bhrAntau_rUpyAdirartho.md
+- DONE:वरदार्य-सर्वङ्-कषा:030_khyAtiM_bhrAntisvarUpAm.md
+- DONE:वरदार्य-सर्वङ्-कषा:031_pratyaxAditrayaM_cha.md
+- DONE:वरदार्य-सर्वङ्-कषा:032_IdRktvAtyantashUnye_na.md
+- DONE:वरदार्य-सर्वङ्-कषा:033_lingAdyavyApRtAxAnvayavati_viShaye-xArthajanyo.md
+- DONE:वरदार्य-सर्वङ्-कषा:034_shabdAt_prAgarthasiddheH.md
+- DONE:वरदार्य-सर्वङ्-कषा:035_dhItvAchChabdAnuviddhAM_vimatamatimushantyatra.md
+- DONE:वरदार्य-सर्वङ्-कषा:036_sattvAdyairaxagamyaM_vimatamiti.md
+- DONE:वरदार्य-सर्वङ्-कषा:037_pratyekaM_hyaxavedyam.md
+- DONE:वरदार्य-सर्वङ्-कषा:038_saMyuktavyApakatvaprabhRtisahakRtairvyAptidhIs.md
+- DONE:वरदार्य-सर्वङ्-कषा:039_paxasthaM_vyApyamAdau.md
+- DONE:वरदार्य-सर्वङ्-कषा:040_nAyogyasyAxabAdhaH_svaviShayavihatim.md
+- DONE:वरदार्य-सर्वङ्-कषा:041_sAmAnyaM_prAkprasiddham.md
+- DONE:वरदार्य-सर्वङ्-कषा:042_dRShTe-tIchArashankA_na.md
+- DONE:वरदार्य-सर्वङ्-कषा:043_vyApyatvaM_yasya.md
+- DONE:वरदार्य-सर्वङ्-कषा:044_nityo_vyApI.md
+- DONE:वरदार्य-सर्वङ्-कषा:045_dRShTaM_sAdhyasya.md
+- DONE:वरदार्य-सर्वङ्-कषा:046_vyAptiH_paxAnvayashchetyubhayamavikalam.md
+- DONE:वरदार्य-सर्वङ्-कषा:047_sAdhyena_vyAptimeke.md
+- DONE:वरदार्य-सर्वङ्-कषा:048_asmin_satyetadastItyavitathaniyateranvayavyApt.md
+- DONE:वरदार्य-सर्वङ्-कषा:049_sarvasthaH_kevalAnvayyaghaTitasaraNiH.md
+- DONE:वरदार्य-सर्वङ्-कषा:050_tattaddhIvyaktibhedAtpramitiviShayatA_mAnasidd.md
+- DONE:वरदार्य-सर्वङ्-कषा:051_khyAtatvAchChabdavAchyo_vimativiShaya.md
+- DONE:वरदार्य-सर्वङ्-कषा:052_paxe-nyatrApi_sAdhyam.md
+- DONE:वरदार्य-सर्वङ्-कषा:053_sAdhyAbhAvo_vipaxe.md
+- DONE:वरदार्य-सर्वङ्-कषा:054_santyaktAvItahetorabhiduramakhilaM_laxaNAbhAva.md
+- DONE:वरदार्य-सर्वङ्-कषा:055_bhedo-bAderghaTAdau_vidita.md
+- DONE:वरदार्य-सर्वङ्-कषा:056_vidyAsthAneShu_dharmyeShviha.md
+- DONE:वरदार्य-सर्वङ्-कषा:057_anyasmai_svapratItam.md
+- DONE:वरदार्य-सर्वङ्-कषा:058_kAryairvA_kAraNairvA.md
+- DONE:वरदार्य-सर्वङ्-कषा:059_AbhAsoddhAravAkye_svayamiha.md
+- DONE:वरदार्य-सर्वङ्-कषा:060_tarko_vyApyAbhyupetAvanabhimatipadavyApakasya.md
+- DONE:वरदार्य-सर्वङ्-कषा:061_yassarvaM_nAbhyupeyAt.md
+- DONE:वरदार्य-सर्वङ्-कषा:062_nirdiShTA_vyutthitoktervitatiriha.md
+- DONE:वरदार्य-सर्वङ्-कषा:063_kartavyatvena_yattu.md
+- DONE:वरदार्य-सर्वङ्-कषा:064_saddoShoktyA_kathAyAm.md
+- DONE:वरदार्य-सर्वङ्-कषा:065_jAtiH_svavyAhatA.md
+- DONE:वरदार्य-सर्वङ्-कषा:066_yasminmAnapravRttistadidamasharaNairabhyupetya.md
+- DONE:वरदार्य-सर्वङ्-कषा:067_vAkyArtho_yastvapUrvo.md
+- DONE:वरदार्य-सर्वङ्-कषा:068_pratyekaM_svAnubhUtAttadubhayamadhikam.md
+- DONE:वरदार्य-सर्वङ्-कषा:069_pratyaxAdIva_mAnam.md
+- DONE:वरदार्य-सर्वङ्-कषा:070_vaktrI_vyutpattitaH.md
+- DONE:वरदार्य-सर्वङ्-कषा:071_shabdassanketito-rthaM_gamayati.md
+- DONE:वरदार्य-सर्वङ्-कषा:072_vyutpattiH_kArya.md
+- DONE:वरदार्य-सर्वङ्-कषा:073_ko-sau_pAnchAla.md
+- DONE:वरदार्य-सर्वङ्-कषा:074_kasmaichijjnApayaitattvamiti_parakRtAm.md
+- DONE:वरदार्य-सर्वङ्-कषा:075_kashchit_kasyApi.md
+- DONE:वरदार्य-सर्वङ्-कषा:076_shabdasyaitasya_vAchyastvayamiti.md
+- DONE:वरदार्य-सर्वङ्-कषा:077_vyutpAdyaM_nApratItam.md
+- DONE:वरदार्य-सर्वङ्-कषा:078_vyaktiH_shabdairna.md
+- DONE:वरदार्य-सर्वङ्-कषा:079_jAtiM_vyaktyA.md
+- DONE:वरदार्य-सर्वङ्-कषा:080_jAtau_shaktirlaghutvAt.md
+- DONE:वरदार्य-सर्वङ्-कषा:081_matvarthIyAnushiShTirguNavachanagaNe_vaibhavAt.md
+- DONE:वरदार्य-सर्वङ्-कषा:082_jIvaM_devAdishabdo.md
+- DONE:वरदार्य-सर्वङ्-कषा:083_saMsthAnaikyAdyabhAve_bahuShu.md
+- DONE:वरदार्य-सर्वङ्-कषा:084_shabdaistanvaMsharUpaprabhRtibhirakhilaH_sthAp.md
+- DONE:वरदार्य-सर्वङ्-कषा:085_niShkarShAkUtahAnau_vimatipadapadAnyantarAtmAn.md
+- DONE:वरदार्य-सर्वङ्-कषा:086_vyutpattirvAchakAnAM_sthiracharaviShaye.md
+- DONE:वरदार्य-सर्वङ्-कषा:087_na_hyaxaiH.md
+- DONE:वरदार्य-सर्वङ्-कषा:088_yAdRgbhiH_sphoTadhIste.md
+- DONE:वरदार्य-सर्वङ्-कषा:089_shabdo_brahmeti.md
+- DONE:वरदार्य-सर्वङ्-कषा:090_yatpratyekAdikalpe_gamakaviShayayorapratItyAdi.md
+- DONE:वरदार्य-सर्वङ्-कषा:091_AchaShTe_pratyayashcha.md
+- DONE:वरदार्य-सर्वङ्-कषा:092_svArthe_shabdassa.md
+- DONE:वरदार्य-सर्वङ्-कषा:093_saMsargaM_vAkyavedyam.md
+- DONE:वरदार्य-सर्वङ्-कषा:094_dvAre_bhinne.md
+- DONE:वरदार्य-सर्वङ्-कषा:095_aikAdhAryAdvigItaM_tadidamiti.md
+- DONE:वरदार्य-सर्वङ्-कषा:096_satyAdyuktiH_prakRShTadyutiruDupatirityAdivadv.md
+- DONE:वरदार्य-सर्वङ्-कषा:097_ekatrArthe_samAnAdhikaraNavachasAm.md
+- DONE:वरदार्य-सर्वङ्-कषा:098_nAnAdharmapraNADyA_bahubhirapi.md
+- DONE:वरदार्य-सर्वङ्-कषा:099_bodhyaM_chennirvisheSham.md
+- DONE:वरदार्य-सर्वङ्-कषा:100_bAdhArthaM_yatsamAnAdhikaraNavachanam.md
+- DONE:वरदार्य-सर्वङ्-कषा:101_mAnaM_bAdhAdyabhAvAnnigama.md
+- DONE:वरदार्य-सर्वङ्-कषा:102_mAnaM_vedo-pi.md
+- DONE:वरदार्य-सर्वङ्-कषा:103_saMvittInAM_yathAvasthitanijaviShayollekha.md
+- DONE:वरदार्य-सर्वङ्-कषा:104_sarvaM_sAxAtkaroti.md
+- DONE:वरदार्य-सर्वङ्-कषा:105_bhrAntijnAne-pi_satyam.md
+- DONE:वरदार्य-सर्वङ्-कषा:106_aprAmANyaM_svabhAvo.md
+- DONE:वरदार्य-सर्वङ्-कषा:107_mAnatvAmAnate_dve.md
+- DONE:वरदार्य-सर्वङ्-कषा:108_jnAnaM_mAnam.md
+- DONE:वरदार्य-सर्वङ्-कषा:109_sarvajnasya_pramAyA.md
+- DONE:वरदार्य-सर्वङ्-कषा:110_dRShTaM_mAnthAlabhogiprabhRtiShu.md
+- DONE:वरदार्य-सर्वङ्-कषा:111_vAkyatvAt_kartRmatyaH.md
+- DONE:वरदार्य-सर्वङ्-कषा:112_Adau_vedaikyavAdastvavibhajanavashAttAvatA.md
+- DONE:वरदार्य-सर्वङ्-कषा:113_bhedo_manvantarAdau.md
+- DONE:वरदार्य-सर्वङ्-कषा:114_prexAvanto_mahAntaH.md
+- DONE:वरदार्य-सर्वङ्-कषा:115_nityairaspRShTadoShairbhavati_cha.md
+- DONE:वरदार्य-सर्वङ्-कषा:116_saMvAde_mAnavAdeH.md
+- DONE:वरदार्य-सर्वङ्-कषा:117_yA_mUlam.md
+- DONE:वरदार्य-सर्वङ्-कषा:118_shAkhochChedastvidAnImiha_yadi.md
+- DONE:वरदार्य-सर्वङ्-कषा:119_dRShTe_vedairvirodhe.md
+- DONE:वरदार्य-सर्वङ्-कषा:120_bhAge_vedAviruddhe.md
+- DONE:वरदार्य-सर्वङ्-कषा:121_nirdoShAmnAyamaulishrutanikhilajaganmUlasarvaj.md
+- DONE:वरदार्य-सर्वङ्-कषा:122_jIvotpattyAdivAdo_nigamavadiha.md
+- DONE:वरदार्य-सर्वङ्-कषा:123_sarve_sarvajnabuddhernanu.md
+- DONE:वरदार्य-सर्वङ्-कषा:124_arthe_pUrvAnubhUte.md
+- DONE:वरदार्य-सर्वङ्-कषा:125_pUrvaM_shyAmatvamAtrAdbhavati.md
+- DONE:वरदार्य-सर्वङ्-कषा:126_jAtaH_pUrvAnubhUtyA.md
+- DONE:वरदार्य-सर्वङ्-कषा:127_tulyAttulyAntare_dhIH.md
+- DONE:वरदार्य-सर्वङ्-कषा:128_arthApattiH_paroktA.md
+- DONE:वरदार्य-सर्वङ्-कषा:129_tattadbhAvairabhAvavyavahRtiniyatau_mAnamanyat.md
+- DONE:वरदार्य-सर्वङ्-कषा:130_aitihyaM_vRddhavAkyam.md
+- DONE:वरदार्य-सर्वङ्-कषा:131_mAnatritve_tu.md
+- DONE:वरदार्य-सर्वङ्-कषा:132_pratyaxAditrikaM_yatpRthagabhidadhatA.md
+- DONE:वरदार्य-सर्वङ्-कषा:133_mAnaM_sarvopajIvyA.md
+- DONE:वरदार्य-सर्वङ्-कषा:134_sarvaM_sandigdhasattvam.md
+- DONE:वरदार्य-सर्वङ्-कषा:135_prajnAvyutpattipAkavyavaharaNaphalashreNinishr.md
+- DONE:सर्वार्थसिद्धिः:001_dhItvAdvedmIti_siddhA.md
+- DONE:सर्वार्थसिद्धिः:002_smRtyA_shabdAnumAnaprabhRtibhirapi.md
+- DONE:सर्वार्थसिद्धिः:003_buddherarthaprakAshAdanumitiriti_chettanna.md
+- DONE:सर्वार्थसिद्धिः:004_jnAturjnapteralopaM_kathayati.md
+- DONE:सर्वार्थसिद्धिः:005_utpattyAderabhAvAnna_yadi.md
+- DONE:सर्वार्थसिद्धिः:006_bhedAdirdRshyabhAvAnna_dRshi.md
+- DONE:सर्वार्थसिद्धिः:007_buddhirdravyaM_vikArAnvayata.md
+- DONE:सर्वार्थसिद्धिः:008_nityA_dhIrhetuto-syA.md
+- DONE:सर्वार्थसिद्धिः:009_sarvaM_jnAnam.md
+- DONE:सर्वार्थसिद्धिः:010_nAthairuktA_yathArthA.md
+- DONE:सर्वार्थसिद्धिः:011_bhedAjnAnAt_pravRttau.md
+- DONE:सर्वार्थसिद्धिः:012_anyasminnanyabuddhirna_yadi.md
+- DONE:सर्वार्थसिद्धिः:013_shuktitvArUpyatAderna_tu.md
+- DONE:सर्वार्थसिद्धिः:014_yo-sau_bodho-nyathAdhIjanaka.md
+- DONE:सर्वार्थसिद्धिः:015_ekAdhAre_viruddhAkRtiyugayugapatkhyAtiranyonya.md
+- DONE:सर्वार्थसिद्धिः:016_dussadhA_bAdhadhIbhyAm.md
+- DONE:सर्वार्थसिद्धिः:017_rUpyaM_jAtam.md
+- DONE:सर्वार्थसिद्धिः:018_sattvAsattvadvayAkhyadvayavirahachatuShkoTimuk.md
+- DONE:सर्वार्थसिद्धिः:019_vyAghAtAdiprasangau_pramitiparibhave.md
+- DONE:सर्वार्थसिद्धिः:020_jnAnAkArAdhikaM_hi.md
+- DONE:सर्वार्थसिद्धिः:021_hanta_trayyantapaxe.md
+- DONE:सर्वार्थसिद्धिः:022_AtmakhyAtau_matInAm.md
+- DONE:सर्वार्थसिद्धिः:023_ekAkArapratItirnijamativihatA_naiva.md
+- DONE:सर्वार्थसिद्धिः:024_dhItvAtsvAnyArthashUnyA_vimatamatiriti.md
+- DONE:सर्वार्थसिद्धिः:025_pratyaxaM_samprayukte.md
+- DONE:सर्वार्थसिद्धिः:026_neShTaH_svAnyagrahashchet.md
+- DONE:सर्वार्थसिद्धिः:027_svAkAro-rthaiH_svabuddhau.md
+- DONE:सर्वार्थसिद्धिः:028_saMsargAdbodhyabuddhyorabhidadhati_sitAdyAkRte.md
+- DONE:सर्वार्थसिद्धिः:029_bhrAntau_rUpyAdirartho.md
+- DONE:सर्वार्थसिद्धिः:030_khyAtiM_bhrAntisvarUpAm.md
+- DONE:सर्वार्थसिद्धिः:031_pratyaxAditrayaM_cha.md
+- DONE:सर्वार्थसिद्धिः:032_IdRktvAtyantashUnye_na.md
+- DONE:सर्वार्थसिद्धिः:033_lingAdyavyApRtAxAnvayavati_viShaye-xArthajanyo.md
+- DONE:सर्वार्थसिद्धिः:034_shabdAt_prAgarthasiddheH.md
+- DONE:सर्वार्थसिद्धिः:035_dhItvAchChabdAnuviddhAM_vimatamatimushantyatra.md
+- DONE:सर्वार्थसिद्धिः:036_sattvAdyairaxagamyaM_vimatamiti.md
+- DONE:सर्वार्थसिद्धिः:037_pratyekaM_hyaxavedyam.md
+- DONE:सर्वार्थसिद्धिः:038_saMyuktavyApakatvaprabhRtisahakRtairvyAptidhIs.md
+- DONE:सर्वार्थसिद्धिः:039_paxasthaM_vyApyamAdau.md
+- DONE:सर्वार्थसिद्धिः:040_nAyogyasyAxabAdhaH_svaviShayavihatim.md
+- DONE:सर्वार्थसिद्धिः:041_sAmAnyaM_prAkprasiddham.md
+- DONE:सर्वार्थसिद्धिः:042_dRShTe-tIchArashankA_na.md
+- DONE:सर्वार्थसिद्धिः:043_vyApyatvaM_yasya.md
+- DONE:सर्वार्थसिद्धिः:044_nityo_vyApI.md
+- DONE:सर्वार्थसिद्धिः:045_dRShTaM_sAdhyasya.md
+- DONE:सर्वार्थसिद्धिः:046_vyAptiH_paxAnvayashchetyubhayamavikalam.md
+- DONE:सर्वार्थसिद्धिः:047_sAdhyena_vyAptimeke.md
+- DONE:सर्वार्थसिद्धिः:048_asmin_satyetadastItyavitathaniyateranvayavyApt.md
+- DONE:सर्वार्थसिद्धिः:049_sarvasthaH_kevalAnvayyaghaTitasaraNiH.md
+- DONE:सर्वार्थसिद्धिः:050_tattaddhIvyaktibhedAtpramitiviShayatA_mAnasidd.md
+- DONE:सर्वार्थसिद्धिः:051_khyAtatvAchChabdavAchyo_vimativiShaya.md
+- DONE:सर्वार्थसिद्धिः:052_paxe-nyatrApi_sAdhyam.md
+- DONE:सर्वार्थसिद्धिः:053_sAdhyAbhAvo_vipaxe.md
+- DONE:सर्वार्थसिद्धिः:054_santyaktAvItahetorabhiduramakhilaM_laxaNAbhAva.md
+- DONE:सर्वार्थसिद्धिः:055_bhedo-bAderghaTAdau_vidita.md
+- DONE:सर्वार्थसिद्धिः:056_vidyAsthAneShu_dharmyeShviha.md
+- DONE:सर्वार्थसिद्धिः:057_anyasmai_svapratItam.md
+- DONE:सर्वार्थसिद्धिः:058_kAryairvA_kAraNairvA.md
+- DONE:सर्वार्थसिद्धिः:059_AbhAsoddhAravAkye_svayamiha.md
+- DONE:सर्वार्थसिद्धिः:060_tarko_vyApyAbhyupetAvanabhimatipadavyApakasya.md
+- DONE:सर्वार्थसिद्धिः:061_yassarvaM_nAbhyupeyAt.md
+- DONE:सर्वार्थसिद्धिः:062_nirdiShTA_vyutthitoktervitatiriha.md
+- DONE:सर्वार्थसिद्धिः:063_kartavyatvena_yattu.md
+- DONE:सर्वार्थसिद्धिः:064_saddoShoktyA_kathAyAm.md
+- DONE:सर्वार्थसिद्धिः:065_jAtiH_svavyAhatA.md
+- DONE:सर्वार्थसिद्धिः:066_yasminmAnapravRttistadidamasharaNairabhyupetya.md
+- DONE:सर्वार्थसिद्धिः:067_vAkyArtho_yastvapUrvo.md
+- DONE:सर्वार्थसिद्धिः:068_pratyekaM_svAnubhUtAttadubhayamadhikam.md
+- DONE:सर्वार्थसिद्धिः:069_pratyaxAdIva_mAnam.md
+- DONE:सर्वार्थसिद्धिः:070_vaktrI_vyutpattitaH.md
+- DONE:सर्वार्थसिद्धिः:071_shabdassanketito-rthaM_gamayati.md
+- DONE:सर्वार्थसिद्धिः:072_vyutpattiH_kArya.md
+- DONE:सर्वार्थसिद्धिः:073_ko-sau_pAnchAla.md
+- DONE:सर्वार्थसिद्धिः:074_kasmaichijjnApayaitattvamiti_parakRtAm.md
+- DONE:सर्वार्थसिद्धिः:075_kashchit_kasyApi.md
+- DONE:सर्वार्थसिद्धिः:076_shabdasyaitasya_vAchyastvayamiti.md
+- DONE:सर्वार्थसिद्धिः:077_vyutpAdyaM_nApratItam.md
+- DONE:सर्वार्थसिद्धिः:078_vyaktiH_shabdairna.md
+- DONE:सर्वार्थसिद्धिः:079_jAtiM_vyaktyA.md
+- DONE:सर्वार्थसिद्धिः:080_jAtau_shaktirlaghutvAt.md
+- DONE:सर्वार्थसिद्धिः:081_matvarthIyAnushiShTirguNavachanagaNe_vaibhavAt.md
+- DONE:सर्वार्थसिद्धिः:082_jIvaM_devAdishabdo.md
+- DONE:सर्वार्थसिद्धिः:083_saMsthAnaikyAdyabhAve_bahuShu.md
+- DONE:सर्वार्थसिद्धिः:084_shabdaistanvaMsharUpaprabhRtibhirakhilaH_sthAp.md
+- DONE:सर्वार्थसिद्धिः:085_niShkarShAkUtahAnau_vimatipadapadAnyantarAtmAn.md
+- DONE:सर्वार्थसिद्धिः:086_vyutpattirvAchakAnAM_sthiracharaviShaye.md
+- DONE:सर्वार्थसिद्धिः:087_na_hyaxaiH.md
+- DONE:सर्वार्थसिद्धिः:088_yAdRgbhiH_sphoTadhIste.md
+- DONE:सर्वार्थसिद्धिः:089_shabdo_brahmeti.md
+- DONE:सर्वार्थसिद्धिः:090_yatpratyekAdikalpe_gamakaviShayayorapratItyAdi.md
+- DONE:सर्वार्थसिद्धिः:091_AchaShTe_pratyayashcha.md
+- DONE:सर्वार्थसिद्धिः:092_svArthe_shabdassa.md
+- DONE:सर्वार्थसिद्धिः:093_saMsargaM_vAkyavedyam.md
+- DONE:सर्वार्थसिद्धिः:094_dvAre_bhinne.md
+- DONE:सर्वार्थसिद्धिः:095_aikAdhAryAdvigItaM_tadidamiti.md
+- DONE:सर्वार्थसिद्धिः:096_satyAdyuktiH_prakRShTadyutiruDupatirityAdivadv.md
+- DONE:सर्वार्थसिद्धिः:097_ekatrArthe_samAnAdhikaraNavachasAm.md
+- DONE:सर्वार्थसिद्धिः:098_nAnAdharmapraNADyA_bahubhirapi.md
+- DONE:सर्वार्थसिद्धिः:099_bodhyaM_chennirvisheSham.md
+- DONE:सर्वार्थसिद्धिः:100_bAdhArthaM_yatsamAnAdhikaraNavachanam.md
+- DONE:सर्वार्थसिद्धिः:101_mAnaM_bAdhAdyabhAvAnnigama.md
+- DONE:सर्वार्थसिद्धिः:102_mAnaM_vedo-pi.md
+- DONE:सर्वार्थसिद्धिः:103_saMvittInAM_yathAvasthitanijaviShayollekha.md
+- DONE:सर्वार्थसिद्धिः:104_sarvaM_sAxAtkaroti.md
+- DONE:सर्वार्थसिद्धिः:105_bhrAntijnAne-pi_satyam.md
+- DONE:सर्वार्थसिद्धिः:106_aprAmANyaM_svabhAvo.md
+- DONE:सर्वार्थसिद्धिः:107_mAnatvAmAnate_dve.md
+- DONE:सर्वार्थसिद्धिः:108_jnAnaM_mAnam.md
+- DONE:सर्वार्थसिद्धिः:109_sarvajnasya_pramAyA.md
+- DONE:सर्वार्थसिद्धिः:110_dRShTaM_mAnthAlabhogiprabhRtiShu.md
+- DONE:सर्वार्थसिद्धिः:111_vAkyatvAt_kartRmatyaH.md
+- DONE:सर्वार्थसिद्धिः:112_Adau_vedaikyavAdastvavibhajanavashAttAvatA.md
+- DONE:सर्वार्थसिद्धिः:113_bhedo_manvantarAdau.md
+- DONE:सर्वार्थसिद्धिः:114_prexAvanto_mahAntaH.md
+- DONE:सर्वार्थसिद्धिः:115_nityairaspRShTadoShairbhavati_cha.md
+- DONE:सर्वार्थसिद्धिः:116_saMvAde_mAnavAdeH.md
+- DONE:सर्वार्थसिद्धिः:117_yA_mUlam.md
+- DONE:सर्वार्थसिद्धिः:118_shAkhochChedastvidAnImiha_yadi.md
+- DONE:सर्वार्थसिद्धिः:119_dRShTe_vedairvirodhe.md
+- DONE:सर्वार्थसिद्धिः:120_bhAge_vedAviruddhe.md
+- DONE:सर्वार्थसिद्धिः:121_nirdoShAmnAyamaulishrutanikhilajaganmUlasarvaj.md
+- DONE:सर्वार्थसिद्धिः:122_jIvotpattyAdivAdo_nigamavadiha.md
+- DONE:सर्वार्थसिद्धिः:123_sarve_sarvajnabuddhernanu.md
+- DONE:सर्वार्थसिद्धिः:124_arthe_pUrvAnubhUte.md
+- DONE:सर्वार्थसिद्धिः:125_pUrvaM_shyAmatvamAtrAdbhavati.md
+- DONE:सर्वार्थसिद्धिः:126_jAtaH_pUrvAnubhUtyA.md
+- DONE:सर्वार्थसिद्धिः:127_tulyAttulyAntare_dhIH.md
+- DONE:सर्वार्थसिद्धिः:128_arthApattiH_paroktA.md
+- DONE:सर्वार्थसिद्धिः:129_tattadbhAvairabhAvavyavahRtiniyatau_mAnamanyat.md
+- DONE:सर्वार्थसिद्धिः:130_aitihyaM_vRddhavAkyam.md
+- DONE:सर्वार्थसिद्धिः:131_mAnatritve_tu.md
+- DONE:सर्वार्थसिद्धिः:132_pratyaxAditrikaM_yatpRthagabhidadhatA.md
+- DONE:सर्वार्थसिद्धिः:133_mAnaM_sarvopajIvyA.md
+- DONE:सर्वार्थसिद्धिः:134_sarvaM_sandigdhasattvam.md
+- DONE:सर्वार्थसिद्धिः:135_prajnAvyutpattipAkavyavaharaNaphalashreNinishr.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:001_dhItvAdvedmIti_siddhA.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:002_smRtyA_shabdAnumAnaprabhRtibhirapi.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:010_nAthairuktA_yathArthA.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:011_bhedAjnAnAt_pravRttau.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:013_shuktitvArUpyatAderna_tu.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:015_ekAdhAre_viruddhAkRtiyugayugapatkhyAtiranyonya.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:017_rUpyaM_jAtam.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:018_sattvAsattvadvayAkhyadvayavirahachatuShkoTimuk.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:021_hanta_trayyantapaxe.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:028_saMsargAdbodhyabuddhyorabhidadhati_sitAdyAkRte.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:030_khyAtiM_bhrAntisvarUpAm.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:040_nAyogyasyAxabAdhaH_svaviShayavihatim.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:062_nirdiShTA_vyutthitoktervitatiriha.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:063_kartavyatvena_yattu.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:066_yasminmAnapravRttistadidamasharaNairabhyupetya.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:071_shabdassanketito-rthaM_gamayati.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:073_ko-sau_pAnchAla.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:076_shabdasyaitasya_vAchyastvayamiti.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:084_shabdaistanvaMsharUpaprabhRtibhirakhilaH_sthAp.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:090_yatpratyekAdikalpe_gamakaviShayayorapratItyAdi.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:092_svArthe_shabdassa.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:102_mAnaM_vedo-pi.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:104_sarvaM_sAxAtkaroti.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:113_bhedo_manvantarAdau.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:122_jIvotpattyAdivAdo_nigamavadiha.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:124_arthe_pUrvAnubhUte.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:128_arthApattiH_paroktA.md
+- DONE:वाधूल-श्रीनिवासः गूढार्थ-विवृतिः:133_mAnaM_sarvopajIvyA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:001_dhItvAdvedmIti_siddhA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:002_smRtyA_shabdAnumAnaprabhRtibhirapi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:003_buddherarthaprakAshAdanumitiriti_chettanna.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:004_jnAturjnapteralopaM_kathayati.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:005_utpattyAderabhAvAnna_yadi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:006_bhedAdirdRshyabhAvAnna_dRshi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:007_buddhirdravyaM_vikArAnvayata.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:008_nityA_dhIrhetuto-syA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:009_sarvaM_jnAnam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:010_nAthairuktA_yathArthA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:011_bhedAjnAnAt_pravRttau.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:012_anyasminnanyabuddhirna_yadi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:013_shuktitvArUpyatAderna_tu.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:014_yo-sau_bodho-nyathAdhIjanaka.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:015_ekAdhAre_viruddhAkRtiyugayugapatkhyAtiranyonya.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:016_dussadhA_bAdhadhIbhyAm.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:017_rUpyaM_jAtam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:018_sattvAsattvadvayAkhyadvayavirahachatuShkoTimuk.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:019_vyAghAtAdiprasangau_pramitiparibhave.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:020_jnAnAkArAdhikaM_hi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:021_hanta_trayyantapaxe.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:022_AtmakhyAtau_matInAm.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:023_ekAkArapratItirnijamativihatA_naiva.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:024_dhItvAtsvAnyArthashUnyA_vimatamatiriti.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:025_pratyaxaM_samprayukte.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:026_neShTaH_svAnyagrahashchet.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:027_svAkAro-rthaiH_svabuddhau.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:028_saMsargAdbodhyabuddhyorabhidadhati_sitAdyAkRte.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:029_bhrAntau_rUpyAdirartho.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:031_pratyaxAditrayaM_cha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:032_IdRktvAtyantashUnye_na.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:033_lingAdyavyApRtAxAnvayavati_viShaye-xArthajanyo.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:034_shabdAt_prAgarthasiddheH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:035_dhItvAchChabdAnuviddhAM_vimatamatimushantyatra.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:036_sattvAdyairaxagamyaM_vimatamiti.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:037_pratyekaM_hyaxavedyam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:038_saMyuktavyApakatvaprabhRtisahakRtairvyAptidhIs.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:039_paxasthaM_vyApyamAdau.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:041_sAmAnyaM_prAkprasiddham.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:042_dRShTe-tIchArashankA_na.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:043_vyApyatvaM_yasya.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:044_nityo_vyApI.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:045_dRShTaM_sAdhyasya.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:046_vyAptiH_paxAnvayashchetyubhayamavikalam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:047_sAdhyena_vyAptimeke.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:048_asmin_satyetadastItyavitathaniyateranvayavyApt.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:049_sarvasthaH_kevalAnvayyaghaTitasaraNiH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:050_tattaddhIvyaktibhedAtpramitiviShayatA_mAnasidd.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:053_sAdhyAbhAvo_vipaxe.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:054_santyaktAvItahetorabhiduramakhilaM_laxaNAbhAva.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:055_bhedo-bAderghaTAdau_vidita.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:056_vidyAsthAneShu_dharmyeShviha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:057_anyasmai_svapratItam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:058_kAryairvA_kAraNairvA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:059_AbhAsoddhAravAkye_svayamiha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:060_tarko_vyApyAbhyupetAvanabhimatipadavyApakasya.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:061_yassarvaM_nAbhyupeyAt.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:062_nirdiShTA_vyutthitoktervitatiriha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:063_kartavyatvena_yattu.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:064_saddoShoktyA_kathAyAm.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:065_jAtiH_svavyAhatA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:066_yasminmAnapravRttistadidamasharaNairabhyupetya.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:067_vAkyArtho_yastvapUrvo.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:069_pratyaxAdIva_mAnam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:070_vaktrI_vyutpattitaH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:071_shabdassanketito-rthaM_gamayati.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:072_vyutpattiH_kArya.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:073_ko-sau_pAnchAla.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:074_kasmaichijjnApayaitattvamiti_parakRtAm.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:075_kashchit_kasyApi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:076_shabdasyaitasya_vAchyastvayamiti.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:077_vyutpAdyaM_nApratItam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:078_vyaktiH_shabdairna.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:079_jAtiM_vyaktyA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:080_jAtau_shaktirlaghutvAt.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:081_matvarthIyAnushiShTirguNavachanagaNe_vaibhavAt.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:082_jIvaM_devAdishabdo.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:083_saMsthAnaikyAdyabhAve_bahuShu.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:084_shabdaistanvaMsharUpaprabhRtibhirakhilaH_sthAp.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:085_niShkarShAkUtahAnau_vimatipadapadAnyantarAtmAn.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:086_vyutpattirvAchakAnAM_sthiracharaviShaye.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:087_na_hyaxaiH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:088_yAdRgbhiH_sphoTadhIste.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:089_shabdo_brahmeti.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:090_yatpratyekAdikalpe_gamakaviShayayorapratItyAdi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:091_AchaShTe_pratyayashcha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:092_svArthe_shabdassa.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:093_saMsargaM_vAkyavedyam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:094_dvAre_bhinne.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:095_aikAdhAryAdvigItaM_tadidamiti.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:096_satyAdyuktiH_prakRShTadyutiruDupatirityAdivadv.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:097_ekatrArthe_samAnAdhikaraNavachasAm.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:098_nAnAdharmapraNADyA_bahubhirapi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:099_bodhyaM_chennirvisheSham.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:100_bAdhArthaM_yatsamAnAdhikaraNavachanam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:101_mAnaM_bAdhAdyabhAvAnnigama.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:102_mAnaM_vedo-pi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:103_saMvittInAM_yathAvasthitanijaviShayollekha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:104_sarvaM_sAxAtkaroti.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:105_bhrAntijnAne-pi_satyam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:106_aprAmANyaM_svabhAvo.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:107_mAnatvAmAnate_dve.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:108_jnAnaM_mAnam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:109_sarvajnasya_pramAyA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:110_dRShTaM_mAnthAlabhogiprabhRtiShu.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:111_vAkyatvAt_kartRmatyaH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:112_Adau_vedaikyavAdastvavibhajanavashAttAvatA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:113_bhedo_manvantarAdau.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:114_prexAvanto_mahAntaH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:115_nityairaspRShTadoShairbhavati_cha.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:116_saMvAde_mAnavAdeH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:117_yA_mUlam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:118_shAkhochChedastvidAnImiha_yadi.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:119_dRShTe_vedairvirodhe.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:120_bhAge_vedAviruddhe.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:121_nirdoShAmnAyamaulishrutanikhilajaganmUlasarvaj.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:123_sarve_sarvajnabuddhernanu.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:125_pUrvaM_shyAmatvamAtrAdbhavati.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:127_tulyAttulyAntare_dhIH.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:128_arthApattiH_paroktA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:129_tattadbhAvairabhAvavyavahRtiniyatau_mAnamanyat.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:130_aitihyaM_vRddhavAkyam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:131_mAnatritve_tu.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:132_pratyaxAditrikaM_yatpRthagabhidadhatA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:133_mAnaM_sarvopajIvyA.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:134_sarvaM_sandigdhasattvam.md
+- DONE:उत्तमूरु-वीरराघवः अलभ्यलाभः:135_prajnAvyutpattipAkavyavaharaNaphalashreNinishr.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):001_dhItvAdvedmIti_siddhA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):002_smRtyA_shabdAnumAnaprabhRtibhirapi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):003_buddherarthaprakAshAdanumitiriti_chettanna.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):004_jnAturjnapteralopaM_kathayati.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):005_utpattyAderabhAvAnna_yadi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):006_bhedAdirdRshyabhAvAnna_dRshi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):007_buddhirdravyaM_vikArAnvayata.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):008_nityA_dhIrhetuto-syA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):009_sarvaM_jnAnam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):010_nAthairuktA_yathArthA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):011_bhedAjnAnAt_pravRttau.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):012_anyasminnanyabuddhirna_yadi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):013_shuktitvArUpyatAderna_tu.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):014_yo-sau_bodho-nyathAdhIjanaka.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):015_ekAdhAre_viruddhAkRtiyugayugapatkhyAtiranyonya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):016_dussadhA_bAdhadhIbhyAm.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):017_rUpyaM_jAtam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):018_sattvAsattvadvayAkhyadvayavirahachatuShkoTimuk.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):019_vyAghAtAdiprasangau_pramitiparibhave.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):020_jnAnAkArAdhikaM_hi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):021_hanta_trayyantapaxe.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):022_AtmakhyAtau_matInAm.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):023_ekAkArapratItirnijamativihatA_naiva.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):024_dhItvAtsvAnyArthashUnyA_vimatamatiriti.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):025_pratyaxaM_samprayukte.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):026_neShTaH_svAnyagrahashchet.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):027_svAkAro-rthaiH_svabuddhau.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):028_saMsargAdbodhyabuddhyorabhidadhati_sitAdyAkRte.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):029_bhrAntau_rUpyAdirartho.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):030_khyAtiM_bhrAntisvarUpAm.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):031_pratyaxAditrayaM_cha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):032_IdRktvAtyantashUnye_na.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):033_lingAdyavyApRtAxAnvayavati_viShaye-xArthajanyo.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):034_shabdAt_prAgarthasiddheH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):035_dhItvAchChabdAnuviddhAM_vimatamatimushantyatra.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):036_sattvAdyairaxagamyaM_vimatamiti.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):037_pratyekaM_hyaxavedyam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):038_saMyuktavyApakatvaprabhRtisahakRtairvyAptidhIs.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):039_paxasthaM_vyApyamAdau.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):040_nAyogyasyAxabAdhaH_svaviShayavihatim.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):041_sAmAnyaM_prAkprasiddham.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):042_dRShTe-tIchArashankA_na.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):043_vyApyatvaM_yasya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):044_nityo_vyApI.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):045_dRShTaM_sAdhyasya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):046_vyAptiH_paxAnvayashchetyubhayamavikalam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):047_sAdhyena_vyAptimeke.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):048_asmin_satyetadastItyavitathaniyateranvayavyApt.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):049_sarvasthaH_kevalAnvayyaghaTitasaraNiH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):050_tattaddhIvyaktibhedAtpramitiviShayatA_mAnasidd.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):051_khyAtatvAchChabdavAchyo_vimativiShaya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):052_paxe-nyatrApi_sAdhyam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):053_sAdhyAbhAvo_vipaxe.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):054_santyaktAvItahetorabhiduramakhilaM_laxaNAbhAva.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):055_bhedo-bAderghaTAdau_vidita.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):056_vidyAsthAneShu_dharmyeShviha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):057_anyasmai_svapratItam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):058_kAryairvA_kAraNairvA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):059_AbhAsoddhAravAkye_svayamiha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):060_tarko_vyApyAbhyupetAvanabhimatipadavyApakasya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):061_yassarvaM_nAbhyupeyAt.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):062_nirdiShTA_vyutthitoktervitatiriha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):063_kartavyatvena_yattu.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):064_saddoShoktyA_kathAyAm.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):065_jAtiH_svavyAhatA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):066_yasminmAnapravRttistadidamasharaNairabhyupetya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):067_vAkyArtho_yastvapUrvo.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):068_pratyekaM_svAnubhUtAttadubhayamadhikam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):069_pratyaxAdIva_mAnam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):070_vaktrI_vyutpattitaH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):071_shabdassanketito-rthaM_gamayati.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):072_vyutpattiH_kArya.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):073_ko-sau_pAnchAla.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):074_kasmaichijjnApayaitattvamiti_parakRtAm.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):075_kashchit_kasyApi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):076_shabdasyaitasya_vAchyastvayamiti.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):077_vyutpAdyaM_nApratItam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):078_vyaktiH_shabdairna.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):079_jAtiM_vyaktyA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):080_jAtau_shaktirlaghutvAt.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):081_matvarthIyAnushiShTirguNavachanagaNe_vaibhavAt.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):082_jIvaM_devAdishabdo.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):083_saMsthAnaikyAdyabhAve_bahuShu.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):084_shabdaistanvaMsharUpaprabhRtibhirakhilaH_sthAp.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):085_niShkarShAkUtahAnau_vimatipadapadAnyantarAtmAn.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):086_vyutpattirvAchakAnAM_sthiracharaviShaye.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):087_na_hyaxaiH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):088_yAdRgbhiH_sphoTadhIste.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):089_shabdo_brahmeti.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):090_yatpratyekAdikalpe_gamakaviShayayorapratItyAdi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):091_AchaShTe_pratyayashcha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):092_svArthe_shabdassa.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):093_saMsargaM_vAkyavedyam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):094_dvAre_bhinne.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):095_aikAdhAryAdvigItaM_tadidamiti.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):096_satyAdyuktiH_prakRShTadyutiruDupatirityAdivadv.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):097_ekatrArthe_samAnAdhikaraNavachasAm.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):098_nAnAdharmapraNADyA_bahubhirapi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):099_bodhyaM_chennirvisheSham.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):100_bAdhArthaM_yatsamAnAdhikaraNavachanam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):101_mAnaM_bAdhAdyabhAvAnnigama.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):102_mAnaM_vedo-pi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):103_saMvittInAM_yathAvasthitanijaviShayollekha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):104_sarvaM_sAxAtkaroti.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):105_bhrAntijnAne-pi_satyam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):106_aprAmANyaM_svabhAvo.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):107_mAnatvAmAnate_dve.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):108_jnAnaM_mAnam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):109_sarvajnasya_pramAyA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):110_dRShTaM_mAnthAlabhogiprabhRtiShu.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):111_vAkyatvAt_kartRmatyaH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):112_Adau_vedaikyavAdastvavibhajanavashAttAvatA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):113_bhedo_manvantarAdau.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):114_prexAvanto_mahAntaH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):115_nityairaspRShTadoShairbhavati_cha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):116_saMvAde_mAnavAdeH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):117_yA_mUlam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):118_shAkhochChedastvidAnImiha_yadi.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):119_dRShTe_vedairvirodhe.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):120_bhAge_vedAviruddhe.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):121_nirdoShAmnAyamaulishrutanikhilajaganmUlasarvaj.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):122_jIvotpattyAdivAdo_nigamavadiha.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):123_sarve_sarvajnabuddhernanu.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):124_arthe_pUrvAnubhUte.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):125_pUrvaM_shyAmatvamAtrAdbhavati.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):126_jAtaH_pUrvAnubhUtyA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):127_tulyAttulyAntare_dhIH.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):128_arthApattiH_paroktA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):129_tattadbhAvairabhAvavyavahRtiniyatau_mAnamanyat.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):130_aitihyaM_vRddhavAkyam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):131_mAnatritve_tu.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):132_pratyaxAditrikaM_yatpRthagabhidadhatA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):133_mAnaM_sarvopajIvyA.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):134_sarvaM_sandigdhasattvam.md
+- DONE:वरदार्य-सुबोधिनी (कन्नड):135_prajnAvyutpattipAkavyavaharaNaphalashreNinishr.md
+</details>
+
+<details><summary>उत्तमूरु-वीरराघवः अलभ्यलाभः - ००</summary>
+
+अलभ्य-लाभः
+
+अथ बुद्धि-सरः प्राप्तो बुद्धि-तैक्ष्ण्य-विधायकः ।  
+पूर्वोत्तर सर-प्रोकस्वो कार्य प्राहिधीपरः ॥
+</details>
