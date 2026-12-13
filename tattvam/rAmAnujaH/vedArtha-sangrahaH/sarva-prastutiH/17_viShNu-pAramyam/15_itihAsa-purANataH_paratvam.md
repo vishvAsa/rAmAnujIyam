@@ -489,7 +489,6 @@ All agree on the point that such a procedure proves that the work has as its sol
 
 समस्त वेदमुलयंदुनु, उपनिषत्तु लयंदुनु अन्नि शब्द
 
-
 वेदार्थ संग्रहमु
 341
 </details>
@@ -546,13 +545,13 @@ This text then reads: "The prakṛti, comprising the evolved and the unevolved, 
 
 <details><summary>rAjagopAla</summary>
 
-From such passages as this, it is agreed on all hands that this purana exsits solely for the purpose of pointing out the specific form of Brahman (viz., Vishnu). So also in the concluding section of this treatise it is said:- "(The nature of) Prakriti, both in its manifested state (vyakta) in creation and in its unmanifested state (avyakta) during pralaya, has been explained by me and so also, (the nature of) Puruha (the individual self). Both of them merge in the Supreme Self". (This means that the Supreme Self is the ultimate cause of the world ).
+From such passages as this, it is agreed on all hands that this purana exsits solely for the purpose of pointing out the specific form of Brahman (viz., Vishnu). So also in the concluding section of this treatise it is said:- "(The nature of) Prakriti, both in its manifested state (vyakta) in creation and in its unmanifested state (avyakta) during pralaya, has been explained by me and so also, (the nature of) Puruha (the individual self). Both of them merge in the Supreme Self". (This means that the Supreme Self is the ultimate cause of the world ). "The Supreme Self is the support of all and is the Supreme Ruler (Parameswara). In the Vedas and the Vedantas (the Upanishad), it is celebrated in song by the name of Vishnu".
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-In the same text we have the statement, ‘She, who has been named Prakriti by me, has both a manifest form and unmanifest form. Both she and the Purusha (individual self) dissolve in the Paramatman.
+In the same text we have the statement, ‘She, who has been named Prakriti by me, has both a manifest form and unmanifest form. Both she and the Purusha (individual self) dissolve in the Paramatman. Paramatman is the supporting ground of all and is the supreme godhead. He is sung in the Veda, as well as Vedanta, as Vishnu (Vi. Pu. 6:4: 39)’.
 
 </details>
 
@@ -606,25 +605,6 @@ This Supreme Spirit, who is the substratum of all and the paramount sovereign, i
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-"The Supreme Self is the support of all and is the Supreme Ruler (Parameswara).
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-Paramatman is the supporting ground of all and is the supreme godhead.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-'स्को_हमिच्छामि धर्मज्ञः श्रोतुं तत्त्वोयथाजगत् | बभूवभूयश्चयथा महाभागः भविष्यष्यति ॥
-
-यन्मयं च. जगत् ब्रह्मन्यत श्चैतच्चराचरम् | लीनमासीद्यथायत्र, लयमेष्यति यत्रच॥' इति४
-</details>
-
 <details><summary>मूलम्</summary>
 
 सर्ववेदवेदान्तेषु सर्वैः शब्दैः परमकारणतयायम् एव गीयत इत्यर्थः । 
@@ -660,23 +640,13 @@ In the same manner as, among all śrutis, the Nārāyaṇa section serves only t
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-In the Vedas and the Vedantas (the Upanishad), it is celebrated in song by the name of Vishnu".
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-He is sung in the Veda, as well as Vedanta, as Vishnu (Vi. Pu. 6:4: 39)’.
-
-</details>
-
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 परंब्रह्म किमितिप्रकम्य -
 
 'विष्णोः सकाशादुद्भूतं जगत्ततैवचस्थितम् । स्थितिसंयमकर्तासौ जगतो ऒस्यजगच्च सः॥
+
+अनि परब्रह्ममुयॊक्क विशिष्टमैन स्वरूपमुनु निर्णयिंचु टके विष्णुपुराणमु प्र्रवर्तिंचुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -815,7 +785,9 @@ In all the Vedas and Upanishads, he is sung as the ultimate cause through all mo
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-वरः पराणां परम परमात्मात्मसंस्थितः॥ रूपवर्णादिनिर्देश विशेषणविवर्जितः॥
+'स्को_हमिच्छामि धर्मज्ञः श्रोतुं तत्त्वोयथाजगत् | बभूवभूयश्चयथा महाभागः भविष्यष्यति ॥
+
+यन्मयं च. जगत् ब्रह्मन्यत श्चैतच्चराचरम् | लीनमासीद्यथायत्र, लयमेष्यति यत्रच॥' इति४
 
 अपक्षयविनाशाभ्यां परिणामर्धिजन्मभिः॥ वर्जितःशक्यतेवक्तुं यः सदास्मति केवलम्!
 </details>
@@ -1183,7 +1155,7 @@ in Him alone it stands; He maintains it and controls the world; He is the world.
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-ससर्वभूतप्रकृतिं विकारान्, गुणादिदोषांश्चमुने
+वरः पराणां परम परमात्मात्मसंस्थितः॥ रूपवर्णादिनिर्देश विशेषणविवर्जितः॥
 
 अतीतसर्वावरणो६खिलात्मा, तेनास्तृतंयद्
 व्यतीतः!
@@ -1474,7 +1446,7 @@ That Brahman is supreme, eternal, unborn, undying, imperish- able, essentially s
 
 <details><summary>rAghavAchAr</summary>
 
-He is the supreme Brahman, eternal, unborn, imperishable and undecaying.
+He is the supreme Brahman, eternal, unborn, imperishable and undecaying. He is always of the self-same form, free from evil, and thus pure.
 
 </details>
 
@@ -1543,12 +1515,6 @@ This Brahman takes on completely the form of purusa and that of Time as the prop
 <details><summary>rAjagopAla</summary>
 
 "AH this universe which is of the nature of the manifest and the unmanifest, and which also stands in the form of purusha (the individual self) and of kala (time) is only He.
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-He is always of the self-same form, free from evil, and thus pure.
 
 </details>
 
@@ -1621,8 +1587,7 @@ He is all this and has both this manifested and unmanifested as his form. And al
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-सर्वेश्वरः सर्वदृक् सर्ववेत्ता समस्त शक्तिः
-स्वरूपः।
+ससर्वभूतप्रकृतिं विकारान्, गुणादिदोषांश्चमुने
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1772,7 +1737,9 @@ He assumes by his own desire a multiplicity of bodies. Thus he accomplishes the 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-संज्ञायतेयेन तदस दोषं शुद्धपरंनिर्मलमेकरूपम् | संदृश्यतेवाप्यधिगम्यते वातद् ज्ञानमज्ञानमतोzन्य
+आ
+नवाडुनु, स्वसंकल्पमुचेतने परिग्रहिंपबडिन अप्राकृत दिव्य विग्रहमुकलवाडुनु, समस्त जगत्तुनकुनु हितमुनु साधिंचिन वाडुनु, तेजस्सु, बलमु, ऐश्वर्यमु, महाज्ञानमु, वीर्यमु, शक्ति अनु षड्गुणमुल केकराशियैनवाडु. श्रेष्ठुलगु वारंदरिलोनु परमश्रेष्ठुडगु आ परात्परुनियंदु समस्तमुलैन क्लेशमुलॆव्वियु लेवु. (क्लेशमुलनगा योगशास्त्र प्रसिद्धमुलगु अविद्यास्मितकर्मविपा काशयादुलु) अट्टि या परमात्म वासुदेव, संकर्षण, प्रद्युम्न, अनिरुद्धुलनु नाल्गुव्यूहरूपमुलचेतनु, रामकृष्णाद्यवतारमुल चेतनु सृष्टिसमष्टि स्वरूपुडु. परवासुदेवरूपमुचे अव्यक्त स्वरूपुडु, व्यूहरूपमुलचे व्यक्तुडु. स्पष्टमगुस्वरूपमु कल वाडु. आयन अंतटिकि नियामकुडु. समस्तमुनु दर्शिंचुवाडु. समस्त मुनॆरिगिनवाडु. सकलमुलगु शक्तुलु कलवाडु. परमेश्वरु डनु पेरुकलवाडु. इट्टि पूर्वोक्त मुलगु लक्षणमुलु कल पुरुषो त्त मुडु ए ज्ञानमुचे (आगममुल वलन कल्गिन विद्यचे) तॆलियबडुचु न्नाडो, दर्शनमुतो समानमुगनेर्पडिन येभक्ति रूपमगु ज्ञा
+ज्ञान मुचे दर्शिंपबडुचुन्नाडो-अट्टि ज्ञानमे वास्तवमैन ज्ञानमु. दानि कंटॆ वेरैनदि अज्ञानमेननि चॆप्पबडिनदि' (वि.पु. 6-5-83/87).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1852,6 +1819,9 @@ He is a mass of only excellences like radiance, power, rulership, omniscience, v
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सर्वेश्वरः सर्वदृक् सर्ववेत्ता समस्त शक्तिः
+स्वरूपः।
 
 दुक्त म्|| इति, परब्रह्म स्वरूपनिर्णयायैवस्त्र वृत्तम् |
 
@@ -1959,6 +1929,8 @@ He is the Lord of all. He sees all. He knows all.
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
+संज्ञायतेयेन तदस दोषं शुद्धपरंनिर्मलमेकरूपम् | संदृश्यतेवाप्यधिगम्यते वातद् ज्ञानमज्ञानमतोzन्य
+
 डॆनो) ऎव्वनियंदु लयमुनु पॊंदुनो', ओ महाभागा ओ ऋषि पुंगवा! (इदियंतयु नीनुंडि विनगोरुचुन्नानु.' अनि पर ब्रह्ममननेमियनि प्रारंभिंचि - (वि.पु. 1-1-4/5)
 </details>
 
@@ -2023,6 +1995,8 @@ He is all-powerful. He is the supreme God. That by which this pure, taintless, t
 आ परब्रह्मभूतुडगु वासुदेवुडु पृथिव्यादि समस्त भूतमु लकु मूलमैन प्रकृतिनि, विकारमुलगु पदार्थमुलनु, गुणमु लनु (सत्त्व-रजस्त मस्सुलनु) दोषमुलनु अतिक्रमिंचिनवाडै, समस्त मुलैन आवरणमुलनु (प्रकृत्यादुलनु) दाटि सर्वमुनकु आत्म यैयुन्नाडु. आ परब्रह्ममुचेतने ई जगत्तु यॊक्क मध्य त्रागमु आवरिंपबडियुन्नदि. निखिलमुलैन कल्याणगुणमुलु कल वाडुनु, तन शक्ति यॊक्क अंशमुचेतने समस्त प्राणिकोटिनि उद्दरिंचि
 344
 वेदार्थ संग्रहः
+
+मू॥ अन्यानि सर्वपुराणानि अन्यपराणि एतदविरोधेन नेया- नि। अन्यपरत्वंच तत्तदारंभप्रकारैः अवगम्यते | सर्वात्मना विरुद्धांशः तामसत्वात् अनादरणीयः।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2056,13 +2030,6 @@ Iu this way the Vishnu Purana is interested only in determining the specific for
 
 All other processes of cogitation are mere ignorance (Vi. Pu. 6:5: 83-87)’. Thus the (Vishnu Purana) exhibits itself as meant solely for the declaration of the determinate identity of the supreme Brahman.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-आ
-नवाडुनु, स्वसंकल्पमुचेतने परिग्रहिंपबडिन अप्राकृत दिव्य विग्रहमुकलवाडुनु, समस्त जगत्तुनकुनु हितमुनु साधिंचिन वाडुनु, तेजस्सु, बलमु, ऐश्वर्यमु, महाज्ञानमु, वीर्यमु, शक्ति अनु षड्गुणमुल केकराशियैनवाडु. श्रेष्ठुलगु वारंदरिलोनु परमश्रेष्ठुडगु आ परात्परुनियंदु समस्तमुलैन क्लेशमुलॆव्वियु लेवु. (क्लेशमुलनगा योगशास्त्र प्रसिद्धमुलगु अविद्यास्मितकर्मविपा काशयादुलु) अट्टि या परमात्म वासुदेव, संकर्षण, प्रद्युम्न, अनिरुद्धुलनु नाल्गुव्यूहरूपमुलचेतनु, रामकृष्णाद्यवतारमुल चेतनु सृष्टिसमष्टि स्वरूपुडु. परवासुदेवरूपमुचे अव्यक्त स्वरूपुडु, व्यूहरूपमुलचे व्यक्तुडु. स्पष्टमगुस्वरूपमु कल वाडु. आयन अंतटिकि नियामकुडु. समस्तमुनु दर्शिंचुवाडु. समस्त मुनॆरिगिनवाडु. सकलमुलगु शक्तुलु कलवाडु. परमेश्वरु डनु पेरुकलवाडु. इट्टि पूर्वोक्त मुलगु लक्षणमुलु कल पुरुषो त्त मुडु ए ज्ञानमुचे (आगममुल वलन कल्गिन विद्यचे) तॆलियबडुचु न्नाडो, दर्शनमुतो समानमुगनेर्पडिन येभक्ति रूपमगु ज्ञा
-ज्ञान मुचे दर्शिंपबडुचुन्नाडो-अट्टि ज्ञानमे वास्तवमैन ज्ञानमु. दानि कंटॆ वेरैनदि अज्ञानमेननि चॆप्पबडिनदि' (वि.पु. 6-5-83/87).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2110,7 +2077,16 @@ All other Puranas with other aims must be interpreted consistently with this Pur
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनि परब्रह्ममुयॊक्क विशिष्टमैन स्वरूपमुनु निर्णयिंचु टके विष्णुपुराणमु प्र्रवर्तिंचुचुन्नदि.
+अनुवादमु:- इतरमुलैन पुराणमुलन्नियु इतरदेवता प्राधान्यमुनु बोधिंचुनवि (कनुक) अवि ई वैष्णवपुराणमुनकु विरुद्धमुलु काकुंडुनट्लु समन्वयिंपदगि युन्नवि. आ पुराणमुलु
+
+वेदार्थ संग्रहमु
+345
+
+इतरदेवतापरमुलनि आयायि पुराणमुल प्रारंभमुनुबट्टि तॆलि युचुन्नदि. सर्वथा तमोगुणपूर्णमगु विरुद्दांशमु आदरिंप
+
+तगदु.
+
+मू॥ नन्वस्मिन्नपि—' सृष्टिस्थित्यस्त करिणीं ब्रह्मविष्णुशिवात्म- काम्| ससंज्ञांयातिभगवान् एक एवजनार्दन' इति त्रिमूर्ति साम्यं प्रतीयते।
 </details>
 
 <details><summary>मूलम्</summary>

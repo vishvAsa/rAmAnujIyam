@@ -218,10 +218,21 @@ Another view (concerning the correct interpretation of the Vedas) has been uphel
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-356
-वेदार्थ संग्रहः
+यदपिकै श्चिदुक म् - सर्वस्यशब्दजातस्य मू॥यदपिकै म् सर्वस्यशब्दजातस्य विध्यर्थवाद.
 
-देवमनुष्यादि संख्यापूरण मॊनर्चिनाडनिकूड स्पष्टपरुपबडिनदि.
+मंत्ररूपस्य कार्याभिधायित्वेनै वस्त्रामाण्यं वर्णनी.
+
+यम् | व्यवहारादन्यत्प्र शब्दस्य बोधकत्त्वशक्त्यवधारणा संभवात् व्यवहारस्यच कार्यबुद्धि मूलत्वात् कार्यरूप एप शब्दार्थः| नपरिनिष्फन्नेवस्तुनि शब्द स्प्रमाणम्|
+अनुवादमु:- कॊंदरिचेनिट्लु चॆप्पबडिनदि.
+
+एमन "विधि, अर्थवादमु, मंत्रमु अनु रूपमुतोनुन्न समस्त शब्दसमुदाय मुनकुनु, आदि ‘कार्य'रूपमगुनर्थमुनु बोधिंचुटछेतने प्रामाण्य मु चॆप्पदगियुन्नदि.
+
+'व्यवहारमु' कंटॆ वेरैन विषयमुन शब्द मुनकु‘बोधकत्वशक्ति नि' निश्चयिंचुटकुदरदुकनुक, व्यवहारमनुनदि कार्यज्ञानमुने मूलमुगा चेसिकॊनि युन्नदि कनुक, शब्दमुयॊक्क अर्थमु कार्यरूपमेतप्प, सिद्दिंचियुन्न वस्तुवुनु बोधिंचुटलो शब्दमु प्रमाणमुकादु” अनि.
+
+न कार्यत्वेन संबंधमर्हति क्षणभंगतः | तस्मान्नि
+योज्य संबंध समर्थविधिवाचिभिः कार्यं कालान्तरस्थायि क्रियातो भिन्न मुच्यते॥'
+
+दगिन स्वर्गादिफलमुनु पुट्टिंप समर्थमुकादु. क्षणकालमुन नशिंचु नदि कनुकने यागादिक्रिय 'कार्यमु'गा संबंधिंपतगदु. कनुक नियोज्युडगु (कार्यमंदु प्रवर्तिंपजेयबडु) पुरुषुनितो संबं धिंचुटकु समर्थमैन विधिनि बोधिंचु लिजादि प्रत्ययमुलचे कालांत रमुन कूड (यागादुलु नशिंचिन तरुवातकूड) प्रधानफलमु लभिंचुनंतवरकु स्थिरमुगा नुंडुनट्टि 'कार्यमु अनगा अपूर्वमु यगादि क्रियकंटॆ वेरुग चॆप्पबडुचुन्नदि' अनि.. इप्पुडु कार्यमे वाक्यार्थमनु वादमुनु, अपूर्वमे फलमुनिच्चुननु वादमुनु भग वद्रामानुजुलु खंडिंचुचुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -399,9 +410,12 @@ It is impossible to apprehend the meaning of words except in connection with act
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-C
-:: कार्यवाक्यार्थवादुल मतमु - तत्अखंडनमु :: मू॥ यदपिकै श्चिदुक म् - सर्वस्यशब्दजातस्य मू॥यदपिकै म् सर्वस्यशब्दजातस्य विध्यर्थवाद. मंत्ररूपस्य कार्याभिधायित्वेनै वस्त्रामाण्यं वर्णनी. यम् | व्यवहारादन्यत्प्र शब्दस्य बोधकत्त्वशक्त्यवधारणा संभवात् व्यवहारस्यच कार्यबुद्धि मूलत्वात् कार्यरूप एप शब्दार्थः| नपरिनिष्फन्नेवस्तुनि शब्द स्प्रमाणम्|
-अनुवादमु:- कॊंदरिचेनिट्लु चॆप्पबडिनदि. एमन "विधि, अर्थवादमु, मंत्रमु अनु रूपमुतोनुन्न समस्त शब्दसमुदाय मुनकुनु, आदि ‘कार्य'रूपमगुनर्थमुनु बोधिंचुटछेतने प्रामाण्य मु चॆप्पदगियुन्नदि. 'व्यवहारमु' कंटॆ वेरैन विषयमुन शब्द मुनकु‘बोधकत्वशक्ति नि' निश्चयिंचुटकुदरदुकनुक, व्यवहारमनुनदि कार्यज्ञानमुने मूलमुगा चेसिकॊनि युन्नदि कनुक, शब्दमुयॊक्क अर्थमु कार्यरूपमेतप्प, सिद्दिंचियुन्न वस्तुवुनु बोधिंचुटलो शब्दमु प्रमाणमुकादु” अनि.
+पूर्वमु चॆप्पबडिन मीमांसकुललोनि प्रभाकरमिश्रमतानु यायुलैन प्राथाकरमीमांसकुलु लोकव्यवहारमुनुबट्टि क्रियये कार्यमुगा तॆलियुचुन्नदि कनुक व्यवहारदशलो प्रयोगिंचु पद समुदायरूपमगु वाक्यमुनकु - क्रियात्मकमगु कार्यमे अर्थमु, अनगा क्रियारूपमगु कार्यमे वाक्यार्थमु अनि चॆप्पुदुरु. लोक मुन ऒक व्यक्ति – वेरॊकनितो 'गोवुनु तॆम्मु' अनियन्नप्पुडु—ई वाक्यमुयॊक्क अर्थमु तॆलियनि तटस्थुडगु व्यक्ति- रॆंडववाडुचेसिन चेष्टलनुबट्टि, मॊदटिवाडु पल्किन पदमुल यर्थमुनु तॆलिसिकॊनिये, वाडापनिनि चेयुचुन्नाडनि ऊहिंचि, वानि चेष्टलकुनु - मॊदटिवाडु पल्किन माटलकुनु संबंधमुन्नदनि तॆलिसिकॊनुनु. इट्ले 'गुर्र मुनु तॆम्मु' 'गोवुनु तोड्कॊनिपॊम्मु' इत्यादि वाक्यप्रयोगमुल नु, वाटिनिबट्टि रॆंडववाडु चेसिन चेष्टलनु लॆस्सगा गमनिंचि-आयायि वाक्यमुलकुनु, चेस्टारूपमुलगु क्रियलकुनुगल संबंधमुनुगूड तॆलिसिकॊनि, क्रियलतो अन्वयिंचिन आयायि वस्तुवुलनु अनगा गोवु, गुर्रमु मुन्नगुवाटिनिकूड तॆलिसिकॊनुनु. ईविधमुग क्रिय तो अन्वयिंचिन वस्तुबोधकमुलगु पदमुलकु तप्प केवलवस्तुबोधकमु लगु पदमुलकु अनगा कॊंड, चॆट्टु, पुट्ट इत्यादि सिद्धवस्तुवुलनु बोधिंचुपदमुलकु अर्थमुलेदनि चॆप्पुदुरु. दीनिकि कारणमेमनगा शब्दव्यवहारमनुनदि ऎदुटिवारिकि प्रवृत्तिनो, लेक निवृत्तिनो कलिगिं चुट केतप्प तटस्थबुद्धिनि कलिगिंचुटकुकादु. 'इदिकॊंड' अनि अन्नचो दानिनि विन्न वानिकि प्रवृत्ति गानि, निवृत्ति गानि कलुगदु. कनुक इट्टि.. सिद्धवस्तुवुलनु अनगा क्रियासंबंधमुलेनि केवलवस्तुवुलनु बोधिंचु शब्दमुलकु व्यवहारयोग्यत लेदुकनुक, वाटिकि बोधकत्वमुलेदु. लोकसाम्यमुनुबट्टि वैदिकवाक्यमुललोकूड विधिबोधकमुलैन लिज्, लोट्, तव्यप्रत्ययमुलतो कूडिन शब्दमुलुनु वाटिचे बोधिंपबडिन 'कार्यमु'तो अन्वयिंचि वाक्यमुलुगा नेर्पडिन शब्दमुलके बोधकत्व
+:
+
+लिजादि स्तत्र कार्यंचेत् क्रियामेवावबोधयेत् | सनुन्वयो नियोज्येन तदानीमेव हियते॥ क्रियाहि क्षणिकत्वेन लोकान्नर विभाविनः | स्वर्गादेः साध्यमानस्य असमर्थजननं प्रति॥
+
+'यजेत स्वर्गकामः' इत्यादि वैदिक वाक्यमुलयंदु ‘यजेत’ (यागमु नॊनर्पवलयुनु) अनुचोटुनगल 'लिज्' मुन्नगु विधि प्रत्ययमुलु लोकमुनंदुवलॆ क्रियने कार्यमुगा बोधिंचिनचो, कार्यमंदु प्रवर्तिंपजेयबडु पुरुषुनकु (नियोज्युनकु आ क्रिय तो संबंधमु अप्पुडे (क्रिय पूर्तियैन वॆंटने) पोवुनु. क्रिय यनुनदि क्षणकालमुंडि नशिंचुनदिकनुक वेरॊक लोकमुन संपादिंप
 </details>
 
 <details><summary>मूलम्</summary>
@@ -530,6 +544,10 @@ Suppose a person tells another person by means of gesture that the latter must t
 शैलिननुसरिंचिनवारु भाट्टुलुकागा, प्रभाकरमिश्रुनि मतमु ना श्र यिंचिनवारु प्राथाकरुलु. वाक्यार्थनिर्णयविषयमुन वीरिकि मत भेदमुकलदु. भाट्टुलनु अभिहितान्वयवादुलनियु, प्राथाकरुलनु अन्विताभिधानवादुलु अनियु व्यवहरिंतुरु. शंकरभगवत्पादुलु ब्रह्ममीमांसकुनु, जैमिनि प्रोक्तमगु धर्ममीमांसकुनु (कर्ममी मांसकुनु) ऎंतमात्रमु संबंधमुलेदनि ई रॆंडुशास्त्रमुलनु वेरुचेसिरि. ब्रह्ममीमांसकु कर्ममीमांस अक्करलेदनि वारि तात्प र्यमु. इक भगवद्रामानुजुलट्लुकाक 'स्वाध्यायोध्येतव्यः' अनि वेदमंतयु अध्ययनमुचेयवलयुननि चॆप्पबडुटचे कर्म प्रतिपादक वेदभागमुनकु कूड, ब्रह्म प्रतिपादकनुगु नुपनिषद्भाग मुतोपाटु अध्ययनमु, अंगमुलतो वाटि अवगाहनमु अवसर मनियु, अंदुकॊरकु ब्रह्ममीमांसकु मुंदु कर्ममीमांसकूड चेयवलयुननियु, कर्ममीमांस चेसिनवाडुमात्रमे कर्ममुल अल्पास्थिरफलत्वमुनु (अनगा कर्ममुलु अल्पमु, अस्थिरमुनैन स्वर्गादि प्रयोजनमुनु, अभ्युदयमुनु मात्रमे कल्गिंचुनवनि) यॆरिगि, वेदाध्ययन समयमुन अध्ययनमुचेयबडिन युपनि षद्वाक्यमुलवलन ब्रह्मज्ञानमु अनन्तस्थिरफलमु निच्चुनदियनि सामान्यमुग तॆलिसिकॊनि ब्रह्मजिज्ञासयंदु प्रवर्तिंचुननि पेर्कॊ निरि. कनुकने - 'वृत्तात् कर्माधिगमादननरं ब्रह्म विविधिषा' 'मुंदु कर्मविचारमुनु चेसिनतरुवात ब्रह्मजिज्ञानचेयवलयुनु’ अनु वृत्ति कारवचनमुनुबट्टियु, 'संहितमेतच्छारीरकं जै. मिनी येन षोडशलक्षणेन इति शास्त्रिकत्वसिद्धिः' 'ई शारीरकशास्त्रमु (वेदान्त शास्त्रमु) जै मिनिप्रोक्तमगु कर्ममीमांसतो (पदुनारु अध्याय मुलु कल धर्ममीमांसतो) कलसि ऒके शास्त्रमगुचुन्नदि' अनु वचन मुनु बट्टियु - कर्ममीमांसा - ब्रह्ममीमांसलु कलिसि मॊत्त मु कर्ममीमांसा-ब्रह्ममीमांसलु मॊत्तमु 20 अध्यायमुल मीमांसाशास्त्रमनि भगवद्रामानुजुल सिद्धान्तमु.
 358
 वेदार्थ संग्रहः
+
+मुंडुनु. कनुक वेदवाक्यमुलुकूड कार्यार्थमुने बोधिंचुनु. कानि वेदवाक्यमुलचे प्रतिपादिंपबडु 'कार्यमु' क्रियारूपमुकादु. अदि यागादि क्रियलकुनु स्वर्गादिफलमुलकुनु नडुमकल्पिंपबडिन 'अ पूर्वमु' अनुनर्थमु. इदि यागादुलकु संबंधिंचिन उत्तरकालिक मगु सूक्ष्मदशयनि मीमांसकुलु चॆप्पुदुरु. यागादिक्रियलु वॆंटने नशिंचुनविकनुक, अवि स्वर्गादिफलमु सिद्दिंचुवरकु स्थिरमुग नुंडुनविकावु. कनुक यागादिक्रियलु 'अपूर्वमु' लेक 'अदृष्टमु' अनुदानिनि पुट्टिंचि तामु नशिंचुनु. ई अपूर्वमु लेक अदृष्टमु अनुनदिये कार्यमु. दीनिनि पुरस्करिंचुकॊनिये लोकमुन पुरुषुन कु यागादि वै दिकक्रियलपट्ल प्रवृत्ति कल्गुनु कनुक इदिये 'प्रवर्त कमु' (प्रवर्तिंपचेयुनदि) अनिकूड व्यवहरिंपबडुनु. लोकमुन दानादुलु चेयुदुमु. वाटिवलन फलमेदियु वॆंटने कनुपिंपदु. चेसिनकर्ममु अप्पुडे नशिंचिनदि. चेसिनदानिकि फलमुलेनिदे ऎव्वडु आकर्ममुनु चेयडु कदा! कनुक चेसिन आ कर्ममु ऒक अपूर्वमुनु लेदा अदृष्टमुनु पुट्टिंचुननियु, अदिये कालान्तरमुन प्रधान फलमुनु अनगा स्वर्गादिकमुनु कल्गिंचि तानुनु तॊलगिपोवुननियु वारि अभिप्रायमु. कनुक सर्ववाक्यमुलु अपूर्वमनु कार्यरूप मगु अर्थमुने वाक्यार्थमुगा बोधिंचुननियु, विधि प्रत्ययमुलु आ कार्यमुने बोधिंचुननियु प्राभाकरमीमांसकुलु तॆल्पुदुरु. इक वेदान्त वाक्यमुलु सिद्धवस्तुवगु ब्रह्ममुनु बोधिंचुनवे कनुक वाटिकि व्युत्पत्ति (अर्थबोधकत्वमु) लेदनि वारियभिप्रायमु. प्रस्तु तमगु नी कार्यवाक्यार्थ वादमुनु - ई क्रिंदि श्लोकमुलु विशदपरचुचुन्नवि.
+
+('नयुद्यमणि'लो मेघनादारिसूरिचे वाक्यार्थदीपमुन नुट्टं किंपबडिन श्लोकमुलु पुट. 46, 47) ईश्लोकमुल भावमिदि--
 </details>
 
 <details><summary>मूलम्</summary>
@@ -556,28 +574,21 @@ Suppose a person tells another person by means of gesture that the latter must t
 
 </details>
 
-<details><summary>Van Buitenen</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-A does not tell him by word of mouth but employs a gesture of the hand.
+कत्वशक्त ्यवधारणं कर्तव्यमितिकिमियं राजा सिद्ध
+- वस्तुषु शब्दस्यबोधकत्वशक्ति ग्रहणम् अत्यन्त सुकरम् | तथाहि... केनचित् हस्त चेष्टादिना --- 'अपवरकेदंडः स्थितः' इति देवदत्ताय ज्ञापयेति प्रेषितः कश्चित् तद्ज्ञापने
 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-A fourth person С who stood by and understood the gesture employed by B like a dumb man may not at first know the meaning of the words employed.
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-Accordingly the second person proceeds to Devadatta and communicates to51 him the message not by gestures but by actual words.
-
+अनुवादमु:- इच्चट (समाधानमु) चॆप्पबडुचुन्नदि-पुरु षुलनु प्र्रनर्तिंपजेयु वाक्यमुलयॊक्क व्यवहारमंदे (क्रिया रूपमगु कार्यमंदे) शब्दमुलकु अर्थबोधकत्वशक्तिनि निश्चयिंपवल युननुनदि राजाज्ञ याः (क्रिय कंटॆ वेरैन) सिद्धिवस्तुवुलयंदु (कीयकंटॆ शब्दमुनकु बोधकत्वशक्तिनि (अर्थमुनु बोधिंचुटकुवलसिन शक्तिनि
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-पूर्वमु चॆप्पबडिन मीमांसकुललोनि प्रभाकरमिश्रमतानु यायुलैन प्राथाकरमीमांसकुलु लोकव्यवहारमुनुबट्टि क्रियये कार्यमुगा तॆलियुचुन्नदि कनुक व्यवहारदशलो प्रयोगिंचु पद समुदायरूपमगु वाक्यमुनकु - क्रियात्मकमगु कार्यमे अर्थमु, अनगा क्रियारूपमगु कार्यमे वाक्यार्थमु अनि चॆप्पुदुरु. लोक मुन ऒक व्यक्ति – वेरॊकनितो 'गोवुनु तॆम्मु' अनियन्नप्पुडु—ई वाक्यमुयॊक्क अर्थमु तॆलियनि तटस्थुडगु व्यक्ति- रॆंडववाडुचेसिन चेष्टलनुबट्टि, मॊदटिवाडु पल्किन पदमुल यर्थमुनु तॆलिसिकॊनिये, वाडापनिनि चेयुचुन्नाडनि ऊहिंचि, वानि चेष्टलकुनु - मॊदटिवाडु पल्किन माटलकुनु संबंधमुन्नदनि तॆलिसिकॊनुनु. इट्ले 'गुर्र मुनु तॆम्मु' 'गोवुनु तोड्कॊनिपॊम्मु' इत्यादि वाक्यप्रयोगमुल नु, वाटिनिबट्टि रॆंडववाडु चेसिन चेष्टलनु लॆस्सगा गमनिंचि-आयायि वाक्यमुलकुनु, चेस्टारूपमुलगु क्रियलकुनुगल संबंधमुनुगूड तॆलिसिकॊनि, क्रियलतो अन्वयिंचिन आयायि वस्तुवुलनु अनगा गोवु, गुर्रमु मुन्नगुवाटिनिकूड तॆलिसिकॊनुनु. ईविधमुग क्रिय तो अन्वयिंचिन वस्तुबोधकमुलगु पदमुलकु तप्प केवलवस्तुबोधकमु लगु पदमुलकु अनगा कॊंड, चॆट्टु, पुट्ट इत्यादि सिद्धवस्तुवुलनु बोधिंचुपदमुलकु अर्थमुलेदनि चॆप्पुदुरु. दीनिकि कारणमेमनगा शब्दव्यवहारमनुनदि ऎदुटिवारिकि प्रवृत्तिनो, लेक निवृत्तिनो कलिगिं चुट केतप्प तटस्थबुद्धिनि कलिगिंचुटकुकादु. 'इदिकॊंड' अनि अन्नचो दानिनि विन्न वानिकि प्रवृत्ति गानि, निवृत्ति गानि कलुगदु. कनुक इट्टि.. सिद्धवस्तुवुलनु अनगा क्रियासंबंधमुलेनि केवलवस्तुवुलनु बोधिंचु शब्दमुलकु व्यवहारयोग्यत लेदुकनुक, वाटिकि बोधकत्वमुलेदु. लोकसाम्यमुनुबट्टि वैदिकवाक्यमुललोकूड विधिबोधकमुलैन लिज्, लोट्, तव्यप्रत्ययमुलतो कूडिन शब्दमुलुनु वाटिचे बोधिंपबडिन 'कार्यमु'तो अन्वयिंचि वाक्यमुलुगा नेर्पडिन शब्दमुलके बोधकत्व
-:
+विवरणमु:- पै ग्रंथमुनु बट्टि क्रियतो लेक कार्यमुतोकूडिन अर्थमुने शब्दमुलु बोधिंपवलयुननु प्राथाकर मीमांसकुल मतमु सरिकादनियु, क्रियतो संबंधमुलेनि केवलार्थमुलुकूड अनगा, अम्म, नान्न, मेनमाम, चंद्रुडु मुन्नगु विडिविडि अर्थमुलुकूड बोधिंपबडवच्चुननियु भगवद्रामानुजुलु स्पष्टपरिचि
+
+नारु.
+
+मू॥ अतः, परिनिष्पन्नेवस्तुनि शब्दस्य बोधकत्वशक्त्यवधारणात् सर्वाणि वेदान्त वाक्यानि सकलजगत् कारणं सर्वकल्याण - गुणाकरम्, उत्त लक्षणं ब्रह्मबोधयन्त्यावः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -623,20 +634,14 @@ Accordingly the second person proceeds to Devadatta and communicates to51 him th
 
 <details><summary>Van Buitenen</summary>
 
-If B wants to tell that to Devadatta, he will use spoken language to the effect: "The stick is in the inner room. " Now another per- son Ĉ keeps him company; C knows what that original manual gesture sig- nifies, as a dumb man would, but he had no knowledge before of significative language, nevertheless, he knows now what sense the sentence: "The stick is in the inner room," conveys, as he has witnessed how it was used. What is difficult about this? [^268_611] Similarly the father, mother etc, teach a child by degrees how to speak;
+A does not tell him by word of mouth but employs a gesture of the hand. If B wants to tell that to Devadatta, he will use spoken language to the effect: "The stick is in the inner room. " Now another per- son Ĉ keeps him company; C knows what that original manual gesture sig- nifies, as a dumb man would, but he had no knowledge before of significative language, nevertheless, he knows now what sense the sentence: "The stick is in the inner room," conveys, as he has witnessed how it was used. What is difficult about this? [^268_611] Similarly the father, mother etc, teach a child by degrees how to speak;
 [^268_611]: 611. It is interesting to remark that R. appears not to have been satisfied with this example: in ŚBh. 1, 1, 1, p. 127 he changed it: prakaranäntarenapi sabdarthasamban- dhava dharanam sušakam/kenacit purusena hastacestädini pitä te sukham asta iti devadat- täya jñāpayeti preșitaḥ kascit tajjnäpane pravṛttah pită te sukham asta iti sabdam pra- yunkte / pārsvastho 'nyo vyäpitsur mükavac cestavišeṣajñas tajjñāpane pravṛttam imam jñātvānugatas tajjñāpanāya prayuktam imam sabdam śrutvāyam sabdas tadarthabuddhi- hetur iti niścinoti käryärtha eva vyutpattir iti nibandho nirnibandhanaḥ: indeed, the Prabhakara might consider the example sadhyavikala. Devadatta on obtaining this infor- mation that the stick is in the inner room might quite conceivably act upon it and retrieve the stick and by his action show the dumb person the meaning of the sentence. In other words, the sentence can be construed as an injunction, so that R. has not really made his point. The SBh, example "your father is keeping well" does not admit of any construction as a karya.
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-[[170]] Notwith- standing this, he observes these words employed by A to signify to Devadatta that the stick is in the room and learns that these words convey this meaning.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-A fourth person is witnessing the whole proceeding from the first gesture-communication of the first person to the second person and latter’s discharge of his commission. We have to suppose him to be ignorant of the meaning of the words to start with and he has all along watched the proceeding like a dumb person. He understands the significance of the gestures of the first man and hears the words of the second man addressed to Devadatta. He apprehends that the meaning conveyed through the first person’s gestures is the meaning of the words spoken by the second, ‘The staff is to be found in the inner apartment’. What is the difficulty in understanding the existential import of words here ?
+Accordingly the second person proceeds to Devadatta and communicates to51 him the message not by gestures but by actual words.
 
 </details>
 
@@ -713,21 +718,26 @@ first they point again and again with their finger at various persons and object
 
 <details><summary>rAjagopAla</summary>
 
-Where is the impossibility here? (In "the stick is in the room", there is no activity enjoined). ##### Pointing and identifying So also, deliberately, it may be learnt by the teaching of others. For example, the child is told again and again by parents and others with words accompanied by fingers pointing to the respective objects, "This is father", "This is mother', "This is uncle", "This is a man," "This is a beast", "This is the moon", "This is a serpent".
+A fourth person С who stood by and understood the gesture employed by B like a dumb man may not at first know the meaning of the words employed. [[170]] Notwith- standing this, he observes these words employed by A to signify to Devadatta that the stick is in the room and learns that these words convey this meaning. Where is the impossibility here? (In "the stick is in the room", there is no activity enjoined). ##### Pointing and identifying So also, deliberately, it may be learnt by the teaching of others. For example, the child is told again and again by parents and others with words accompanied by fingers pointing to the respective objects, "This is father", "This is mother', "This is uncle", "This is a man," "This is a beast", "This is the moon", "This is a serpent".
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-(The way children learn language is this). The child is trained gradually by the parents and elders by being shown persons and things and by the utterance at the same time of words like ‘This is father’, ‘This is mother’, ‘This is uncle’, ‘This is a man’, ‘This is the moon’ and ‘This is a serpent’. This the elders do gradually and frequently. Afterwards whenever the child hears those words again, its mind recalls the meanings.
+A fourth person is witnessing the whole proceeding from the first gesture-communication of the first person to the second person and latter’s discharge of his commission. We have to suppose him to be ignorant of the meaning of the words to start with and he has all along watched the proceeding like a dumb person. He understands the significance of the gestures of the first man and hears the words of the second man addressed to Devadatta. He apprehends that the meaning conveyed through the first person’s gestures is the meaning of the words spoken by the second, ‘The staff is to be found in the inner apartment’. What is the difficulty in understanding the existential import of words here ? (The way children learn language is this). The child is trained gradually by the parents and elders by being shown persons and things and by the utterance at the same time of words like ‘This is father’, ‘This is mother’, ‘This is uncle’, ‘This is a man’, ‘This is the moon’ and ‘This is a serpent’. This the elders do gradually and frequently. Afterwards whenever the child hears those words again, its mind recalls the meanings.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मुंडुनु. कनुक वेदवाक्यमुलुकूड कार्यार्थमुने बोधिंचुनु. कानि वेदवाक्यमुलचे प्रतिपादिंपबडु 'कार्यमु' क्रियारूपमुकादु. अदि यागादि क्रियलकुनु स्वर्गादिफलमुलकुनु नडुमकल्पिंपबडिन 'अ पूर्वमु' अनुनर्थमु. इदि यागादुलकु संबंधिंचिन उत्तरकालिक मगु सूक्ष्मदशयनि मीमांसकुलु चॆप्पुदुरु. यागादिक्रियलु वॆंटने नशिंचुनविकनुक, अवि स्वर्गादिफलमु सिद्दिंचुवरकु स्थिरमुग नुंडुनविकावु. कनुक यागादिक्रियलु 'अपूर्वमु' लेक 'अदृष्टमु' अनुदानिनि पुट्टिंचि तामु नशिंचुनु. ई अपूर्वमु लेक अदृष्टमु अनुनदिये कार्यमु. दीनिनि पुरस्करिंचुकॊनिये लोकमुन पुरुषुन कु यागादि वै दिकक्रियलपट्ल प्रवृत्ति कल्गुनु कनुक इदिये 'प्रवर्त कमु' (प्रवर्तिंपचेयुनदि) अनिकूड व्यवहरिंपबडुनु. लोकमुन दानादुलु चेयुदुमु. वाटिवलन फलमेदियु वॆंटने कनुपिंपदु. चेसिनकर्ममु अप्पुडे नशिंचिनदि. चेसिनदानिकि फलमुलेनिदे ऎव्वडु आकर्ममुनु चेयडु कदा! कनुक चेसिन आ कर्ममु ऒक अपूर्वमुनु लेदा अदृष्टमुनु पुट्टिंचुननियु, अदिये कालान्तरमुन प्रधान फलमुनु अनगा स्वर्गादिकमुनु कल्गिंचि तानुनु तॊलगिपोवुननियु वारि अभिप्रायमु. कनुक सर्ववाक्यमुलु अपूर्वमनु कार्यरूप मगु अर्थमुने वाक्यार्थमुगा बोधिंचुननियु, विधि प्रत्ययमुलु आ कार्यमुने बोधिंचुननियु प्राभाकरमीमांसकुलु तॆल्पुदुरु. इक वेदान्त वाक्यमुलु सिद्धवस्तुवगु ब्रह्ममुनु बोधिंचुनवे कनुक वाटिकि व्युत्पत्ति (अर्थबोधकत्वमु) लेदनि वारियभिप्रायमु. प्रस्तु तमगु नी कार्यवाक्यार्थ वादमुनु - ई क्रिंदि श्लोकमुलु विशदपरचुचुन्नवि.
+प्रवृत्त ः. 'अपवरके दंडः स्थितः ' इति शब्दंस्त्रयुक्ते। मूशवत् हस्त चेष्टामिमां जानन् पार्श्वस्थोसैन्यः प्र्रागव्युत्पन्नोऒपि एत्तस्यार्थस्य बोधनाय ‘अपवर `के दंडःस्थितः' इत्यस्य शब्दस्य प्रयोगदर्शनात् 'अस्य अर्थस्य अयंकद्दो बोधकः' इति जानाति इति किमत दुष्करम् |
 
-लिजादि स्तत्र कार्यंचेत् क्रियामेवावबोधयेत् | सनुन्वयो नियोज्येन तदानीमेव हियते॥ क्रियाहि क्षणिकत्वेन लोकान्नर विभाविनः | स्वर्गादेः साध्यमानस्य असमर्थजननं प्रति॥
+ग्रहिंचुट मिक्किलि सुलभमु. ऎट्लनगा - ऒकानॊकव्यक्ति चे चेतिनि कदुपुट मुन्नगु चेपादुलचे-'गदिलो कर्रकलदु' अनि देवदत्तुनिकि अनि पंपबडिनवाडै वेरॊकडु ई विषयमुनु तॆलियजेयुटकुद्यमिंचिनवाडै, 'गदिलो कर्रकलदु' अनु शब्दमुनु प्रयोगिंचुनु. मूगवानिवलॆ ई चेतिनि कदुपुट मुन्नगु हस्त चेष्टनु तॆलिसिकॊनि प्रक्कनुन्न मरियॊकव्यक्ति (मूडववाडु) पूर्व मीविषयमॆरुगनिवाडै नप्पटिकिनि (ई शब्दमुल यर्थमु नॆरुगनिवा डै नप्पटिकिनि)—ई विषयमुनु तॆलियजेयुटकु 'गदिलो कर्रकलदु' अनु शब्दमुयॊक्क प्रयोगमुनु चूचिनवाडगुटचे - 'ई अर्थमुनकु ई शब्दमु बोधकमु (अनगा ई यर्थमुनु ई शब्दमु बोधिंचुनु) अनि तॆलिसिकॊनुचुन्नाडु. कनुक इक्कड कष्टमेमुन्नदि?
+-
+
+363
+
+तानुग समस्त वाक्यसमुदायमुनु प्रयोगिंचुनु. इट्ले अन्नि पदमुलु तमतमयर्थमुल बोधिंचु लक्षणमु कलवनियु, पद समुदायमुलु अक्कड वास्तवमुगनुन्न परस्परसमन्वय विशे षमुनु बोधिंचुट लक्षणमुगा कलवनियु तॆलिसिकॊनुचुन्नाडु. कनुक, 'कार्यरूपमैन क्रियारूपमैन) अर्थमंदे व्युत्पत्ति (शब्द मुलकु बोधकत्वमु) कलदनि' निर्बंधिंचुट निर्हेतुकमेयगुनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -801,6 +811,12 @@ Being taught in this way, the child finds a knowledge of their meanings arising 
 
 It also makes out that things and persons were pointed out and the words were uttered, because the words are naturally the names of those persons and things, especially as there is no other possible relation between those words and things and as no particular convention is known to have been made by any individual to that effect.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तथा_बालः 'तातो यम्' 'इयमंबा' 'अयं मातुलः' ‘अयं मनुष्यः' 'अयं मृगः' 'चंद्रो 2 यम्' 'अयं सर्प:' इति मातापितृप्रभृतिभिः शनैः शनैः अंगुल्यानिर्देशन तत्र तत बहुशः शिक्षितः. तै रेवशट्टॆः तेष्वश्लेषु स्वात्मनश्च बुद्ध्युत्पत्ति ंदृष्ट्वा, तेष्वर्थेषु तेषांशब्दानाम् अंगुल्या निर्देशपूर्वक प योगः संबंधान राभावात् संकेतयितृ पुरुषाज्ञाना च्चणोधकत्वनिबंधनः इतिकमेणनिश्चित्य, पुनरपि - ‘अस्यशब्दन्य अयमर्थः” इति पूर्ववृत्तैः शिक्षितः सर्व - शब्दाना मर्थमवगम्य
+मर्थमवगम्य स्वयमपि
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -919,10 +935,10 @@ Thus gradually realizing and again receiving training from elders, it learns the
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-न कार्यत्वेन संबंधमर्हति क्षणभंगतः | तस्मान्नि
-योज्य संबंध समर्थविधिवाचिभिः कार्यं कालान्तरस्थायि क्रियातो भिन्न मुच्यते॥'
+अट्ले (पूर्वमु प्रदर्शिंपबडिन मूडवव्यक्ती वलॆने (ऒक) बालुडु ‘ईयन तंड्रि' 'ईमॆ अम्म' 'ईयन मेनमाम' 'वीडु मनुष्युडु' 'इदि मृगमु' 'इदि चंद्रबिंबमु' 'अदि पामु' अनि तल्लि, तंड्रि मुन्नगुवारिचे शब्दमुल प्रयोगिंचुटद्वारा मॆल्लमॆल्लगा वेलितो चूपिंचुटचे आयायि अर्थमुलंदु चाल सारुलु शिक्षिंपबडिनवाडै (नेर्पबडिनवाडै), आ शब्दमुलचेतने (तल्लि दंड्रुलचे पलुकबडिन शब्दमुलचेतने) आ यर्थमुलयंदे (तल्लि दंड्रु लचे व्रेळ्ळतो चूपबडिन अर्थमुलयंदे) तनकुनु अर्थमु तॆलियु टनु कनुगॊनि, - आयायि अर्थमुलंदु आयायि शब्दमुल व्रेळ्ळतो निर्देशिंचुटद्वारा प्रयोगिंचुट अनुनदि, वेरॊक संबंधमु लेदु कनुकनु, ई शब्दमुकिदि यर्थमनि बोधकत्वशक्तिनि निर्णयिंचिन पुरुषु डॆव्वडो तॆलियदु कनुकनु, (इदि केवलमु) आयायि शब्दमुल कायायि अर्थमुलबोधिंचु शक्तियुंडुटवलन कलिगिनदनि, क्रम मुगा निर्णयिंचि, मरल 'ई शब्दमुनकिदि यर्थमु' अनि वॆनुकटि पॆद्द लचे नेर्पबडिनवाडै, अन्नि शब्दमुल यर्थमुलनु तॆलिसिकॊनि, तनंत
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -973,17 +989,6 @@ Thus gradually realizing and again receiving training from elders, it learns the
 
 Later the child is told by elders, "This word means such and such a thing" and learns the meanings of all words and himself also employs collections of words (sentences).
 
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-It is thus that words acquire their determinate denotations, and groups of words come to represent particular relations of facts.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-('नयुद्यमणि'लो मेघनादारिसूरिचे वाक्यार्थदीपमुन नुट्टं किंपबडिन श्लोकमुलु पुट. 46, 47) ईश्लोकमुल भावमिदि--
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1048,15 +1053,14 @@ In the same way, he learns the signification of all words and, in specific group
 
 <details><summary>rAghavAchAr</summary>
 
-Thus the regulation that all words acquire meaning in the context of action and imperatives has no foundation.
+It is thus that words acquire their determinate denotations, and groups of words come to represent particular relations of facts. Thus the regulation that all words acquire meaning in the context of action and imperatives has no foundation.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-'यजेत स्वर्गकामः' इत्यादि वैदिक वाक्यमुलयंदु ‘यजेत’ (यागमु नॊनर्पवलयुनु) अनुचोटुनगल 'लिज्' मुन्नगु विधि प्रत्ययमुलु लोकमुनंदुवलॆ क्रियने कार्यमुगा बोधिंचिनचो, कार्यमंदु प्रवर्तिंपजेयबडु पुरुषुनकु (नियोज्युनकु आ क्रिय तो संबंधमु अप्पुडे (क्रिय पूर्तियैन वॆंटने) पोवुनु. क्रिय यनुनदि क्षणकालमुंडि नशिंचुनदिकनुक वेरॊक लोकमुन संपादिंप
-
-दगिन स्वर्गादिफलमुनु पुट्टिंप समर्थमुकादु. क्षणकालमुन नशिंचु नदि कनुकने यागादिक्रिय 'कार्यमु'गा संबंधिंपतगदु. कनुक नियोज्युडगु (कार्यमंदु प्रवर्तिंपजेयबडु) पुरुषुनितो संबं धिंचुटकु समर्थमैन विधिनि बोधिंचु लिजादि प्रत्ययमुलचे कालांत रमुन कूड (यागादुलु नशिंचिन तरुवातकूड) प्रधानफलमु लभिंचुनंतवरकु स्थिरमुगा नुंडुनट्टि 'कार्यमु अनगा अपूर्वमु यगादि क्रियकंटॆ वेरुग चॆप्पबडुचुन्नदि' अनि.. इप्पुडु कार्यमे वाक्यार्थमनु वादमुनु, अपूर्वमे फलमुनिच्चुननु वादमुनु भग वद्रामानुजुलु खंडिंचुचुन्नारु.
+स्वयमपि सर्ववाक्यजातं. प्र्रयुक्ते | एवमेव सर्वपदानां स्वार्थाभिधायित्वं, संघात विशेषाणांच यथावस्थित संसर्गविशेषबोधकत्वं च जानाति इति 'कार्यार्थे एव व्युत्पत्ति ः' इत्यादि - निर्बंधो निर्निबंधनः॥
+-FTGI
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1120,6 +1124,8 @@ Further, let us even admit that all words convey ideas of what is to be accompli
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 मू॥ अत्य्रोच्यते - प्रवर्त क वाक्यव्यवहार एवशब्दानासुर्थ बोध -
+
+अनुवादमु:- कनुक, इदिवरके सिद्धिंचियुन्न वस्तुवुनु बोधिंचुटलो शब्दमुनकु शक्ति कलदनि निश्चयिंपबडिनंदुन, समस्त मुलैन वेदान्त वाक्यमुलु (सत्यंज्ञानमनन्तंब्रह्म इत्यादि श्रुति वचनमुलु) समस्त जगत्तुलकु कारणमैनदियु, सकलकल्याणगुण मुलकु खनियैनदियुनगु पूर्वमु चॆप्पबडिन लक्षणमुलुकल पर ब्रह्ममुनु तप्पक बोधिंचुचुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>

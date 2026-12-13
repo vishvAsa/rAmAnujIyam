@@ -40,7 +40,14 @@ title = "०४ वैकुण्ठे श्रुतयः"
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवाधमु:- “सूर्यप्रभाभासमानुडुनु, तमोरूपमगु प्रकृतिकि आवलनुन्न वाडगु ई महापुरुषुनि नेनॆरुगुदुनु" "आधित्य मंडलांतर्भागमुन स्वर्णमय देहुडैन ई पुरुषुडु (परमात्म) कलडु. आयन कन्नुलु सूर्यकिरणविकसितमुलगु पद्ममुलवंटिवि” “हृदयमध्यभागमुन नेयाकाशमुन्नदो दानि नडुम मनस्सुचे ग्रहिंपदगुवाडुनु, अमृतस्वभावुडुनु, स्वर्णमय देहुडुनु अगु पुरुषुडुन्नाडु." "मनोमयः" अनगा निर्मलमगु मनस्सु चेतने (रजस्तमस्सुलंटनि सत्त्वसंपन्न मगु मनस्सुचेतने) ग्रहिंपबडुचुन्नाडनि यर्थमु. "विद्युद्वर्णुडगु पुरुषुनि नुंडि
+अनुवादमु:- 'ई समस्त जगत्तुनकु नियामकुरालुनु विष्णु पत्नि यु' 'भूदेवियु लक्ष्मियु नी पत्नुलु' 'आविष्णुवुयॊक्क सर्वोत्कृष्टमगु स्थानमुनु विद्वांसुलॆल्लप्पुडुनु दर्शिंचु चुन्नारु.' 'ई रजोगुणमुनकावल निवसिंचुचुन्न वानिनि' 'एदि अद्वि तीयमु इंद्रियमुलकु गोचरिंपनिदियु, अनेक रूपमुलुकल विश्वमे शरीरमुगा कलदियु, अनादियु, तमस्सुनकावलनुन्न दियु (अगुपरब्रह्ममु)' (महा. ना. 5) अप्राकृताकाशमनि पिलुव
+
+बडु परमपदमुननुन्न परमात्मनु ऎव्वडॆरुगुनो' (तै. 21) 'ऎव्वडी समस्तमुनकु नियामकुडो आ परमात्म परमपदमुन सुन्नाडु' 'आ 'परब्रह्ममे भूतभविष्यत्प्रपंचमु शरीरमुगा कलदै परमव्योममनि पिलुवबडु नाशरहितमगु परमपदमुन नुन्नदि' (महा. ना. 2) मुन्नगु वंदलादि वेदवचनमुलचे नी विष यमु निश्चयिंपबडिनदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पैनिपेर्कॊनबडिन श्रुतुलन्नियु 'परमव्योम' मनि पिलुवबडु भगवन्नि वासस्थानमगु परमपदमुनु प्रतिपादिंचु चुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -111,15 +118,16 @@ title = "०४ वैकुण्ठे श्रुतयः"
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+"Ha lives beyond this universe of matter (rajas); His celestial form is endless; It is incomprehensible (avyakta), ancient, omnipresent and beyondthe region of tamas".
+
+</details>
+
 <details><summary>rAghavAchAr</summary>
 
 ‘That one, unmanifested, infinite, the totality of the universe, the primeval one, lives beyond tamas’ (M.B.);
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-समस्तमुलगु सूक्ष्मकालविशेषमुलु (निमेषमुलु) पुट्टिनवि.” (महा. 1-8) विद्युद्वर्णमुकल मॆरुपुतीगवंटि कांतिगल] पुरुषुनि नुंडियनि यर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -151,21 +159,10 @@ title = "०४ वैकुण्ठे श्रुतयः"
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-"Ha lives beyond this universe of matter (rajas); His celestial form is endless; It is incomprehensible (avyakta), ancient, omnipresent and beyondthe region of tamas".
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 ‘He who knows that which is treasured in the cavern, in the highest heavens (.Tai. 2:1);
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-“नल्लनि मेघमुनु मध्यभागमंदु कल्गिन विद्युल्लेखवलॆ प्रकाश मानमगु" [महा.ना. 4_11] मध्यभागमंदु नल्ल निमेघमुकलदि यगु मॆरुपुतीगवलॆ सूक्ष्ममगु [दहर] हृदयपद्म मध्यभाग मुनंदलि आकाशमुननुन्न एयी अग्नि शिखकलदो [अदि] तनलोपल निमिड्चुकॊन्न नीलमेघमुवंटि कांतिगल परमात्मस्वरूपमुकल दै -तनलो निमिड्चुकॊन्न नल्लनिमेघमुकल मॆरुपुतीगवलॆ प्रकाशिंचु चुन्न दनियर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -201,11 +198,6 @@ man bogat, ettomuti ei oll1 [[195]] "He who meditates on this Brahman set within
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-विवरणमु:- सायणादुलु 'नल्ल निमेघमुयॊक्क मध्य भागमुनगल मॆरुपुतीगवंटि कांतिरेख' (नीलतोयदमध्यस्थाविद्यु ल्ले खेव) अनि यर्थमुनु व्रासिनारु. कानि भगवद्रामानुजुलु — नीलतोयदः मध्यस्थः यस्याः सा \= नल्लनि मेघमु मध्यभागमंदु - कलदियगु विद्युल्ले ख अनि यर्थमुनु व्रासि भगवद्देहकांति नीलमेघ श्यामलमनियु_—विद्युल्ले खयॊक्क कांतिचे चुट्टुवारिन नल्लनि मेघ मुवलॆ हृदयपुंडरीक मध्यमुनगल याकाशमुन प्रकाशिंचु वह्नि शिखकलदनि व्याख्यानिंचिनारु.
-</details>
-
 <details><summary>मूलम्</summary>
 
 योऽस्याध्यक्षः परमे व्योमन् (तै.ब्रा.२.८.९.६), 
@@ -232,6 +224,14 @@ man bogat, ettomuti ei oll1 [[195]] "He who meditates on this Brahman set within
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^283_696] that is what is and what shall be, thut is in the imperishable Supreme Heaven. "[^283_697]
+[^283_696]: 696. RV. 10, 129, 7 yo 'syadhykṣaḥ parame vyoman.
+[^283_697]: 697. RV. 10, 90, 2 tad eva bhutam u bhavyama, etc., cf. MahānārUp. 1, 2.[[P284]]
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 “It alone is the past and it is the future and it is in the Supreme Ether that never changes".
@@ -242,11 +242,6 @@ man bogat, ettomuti ei oll1 [[195]] "He who meditates on this Brahman set within
 
 He indeed is all this, all that is past, that’ will be in future and that is present. (M.B.)’.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मू॥ 'मनोमयः पाणशरीर थारूपः सत्यकामः सत्यसंक- ल्सः आकाशात्मा सर्वकर्मा सर्वकामः सर्वगंधः सर्व रसः सर्वमिदमख्यात्तो वाक्यनादरः' (छां. 3-14-2) 'महारजतंवासः' इत्याद्याः|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -275,14 +270,6 @@ He indeed is all this, all that is past, that’ will be in future and that is p
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-[^283_696] that is what is and what shall be, thut is in the imperishable Supreme Heaven. "[^283_697]
-[^283_696]: 696. RV. 10, 129, 7 yo 'syadhykṣaḥ parame vyoman.
-[^283_697]: 697. RV. 10, 90, 2 tad eva bhutam u bhavyama, etc., cf. MahānārUp. 1, 2.[[P284]]
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
 It is from these and hundreds of such srutis that all this is ascertained.
@@ -298,6 +285,13 @@ Thus hundreds of Shruti passages specifically embody these truths.
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 26
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- 'तद्विष्णोः ' इत्यादि श्रुतिचे परमपदमुतोपाटु, आ परनुपदमुनु निरंतरमु दर्शिंचु अनंत-गरुड-विष्वक्सेनादि नित्यासंकुचिज्ञानुलगु परमपथवासुलु कलरनिकूड तॆलियुचुन्नदि.
+404
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>

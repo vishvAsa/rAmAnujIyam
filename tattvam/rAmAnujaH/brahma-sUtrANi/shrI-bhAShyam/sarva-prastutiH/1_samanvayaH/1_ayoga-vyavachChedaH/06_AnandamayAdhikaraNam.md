@@ -807,7 +807,7 @@ It may also be said 360 that, in accordance with the scriptural statement-"The B
 
 <details><summary>ललित-कृष्णः</summary>
 
-( शंका की जाती है कि ) "ब्रह्म पुच्छं प्रतिष्ठा" से तो, आनन्दमय से अतिरिक्त ब्रह्म तत्व है, ऐसा प्रतीत होता है [ शंका का निवारण करते हैं] ऐसी बात नहीं है- ब्रह्म को ही, स्व और स्वभाव विशेष रूप से, शिर पक्ष- पुच्छ रूप वाला पुरुष बतलाया गया है।
+( शंका की जाती है कि ) "ब्रह्म पुच्छं प्रतिष्ठा" से तो, आनन्दमय से अतिरिक्त ब्रह्म तत्व है, ऐसा प्रतीत होता है
 </details>
 </details>
 
@@ -847,7 +847,7 @@ The Brahman Himself who is (here) conceived to have the form of an embodied pers
 
 <details><summary>ललित-कृष्णः</summary>
 
-जैसे कि अन्नमय शरीर अपने अवयवों से भिन्न नहीं है, सारे अवयव उसी के रूप हैं, वैसे ही "यस्येदं- शिरः" इत्यादि वाक्य से शिर-पक्ष पुच्छ आदि अंगों को बतलाया गया है।
+[ शंका का निवारण करते हैं] ऐसी बात नहीं है- ब्रह्म को ही, स्व और स्वभाव विशेष रूप से, शिर पक्ष- पुच्छ रूप वाला पुरुष बतलाया गया है।
 </details>
 </details>
 
@@ -889,7 +889,7 @@ Just as, in the scriptural statement beginning with "This is its head"—[Taitt.
 
 <details><summary>ललित-कृष्णः</summary>
 
-उसी प्रकार आनन्दमय ब्रह्म को भी, उससे अभिन्न प्रिय मोद प्रमोद आदि अवयवों वाला बतलाया गया है। वहाँ, अवयवरूप से निरूपित प्रिय- मोद-प्रमोद आदि के आश्रय होने से अखण्डरूप आनंदमय को "ब्रह्मपुच्छं प्रतिष्ठा" बतलाया गया है।
+जैसे कि अन्नमय शरीर अपने अवयवों से भिन्न नहीं है, सारे अवयव उसी के रूप हैं, वैसे ही "यस्येदं- शिरः" इत्यादि वाक्य से शिर-पक्ष पुच्छ आदि अंगों को बतलाया गया है। उसी प्रकार आनन्दमय ब्रह्म को भी, उससे अभिन्न प्रिय मोद प्रमोद आदि अवयवों वाला बतलाया गया है।
 </details>
 </details>
 
@@ -927,6 +927,10 @@ and of them all the unmixed bliss-constituted Brahman is said to be the tail or 
 <details><summary>रङ्ग-वरदौ (En)</summary>
 
 It being so, on account of His being the seat of joy, pleasure, satisfaction and bliss, which are (all) described to be (His) constituent parts, the Anandamaya who is an indivisible whole is spoken of as "the Brahman who is the tail and the support."
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+वहाँ, अवयवरूप से निरूपित प्रिय- मोद-प्रमोद आदि के आश्रय होने से अखण्डरूप आनंदमय को "ब्रह्मपुच्छं प्रतिष्ठा" बतलाया गया है।
 </details>
 </details>
 

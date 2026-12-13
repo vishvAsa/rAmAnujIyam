@@ -45,13 +45,12 @@ The Lord says, “I am the beginning and the end of the whole universe (Gita, 7:
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मू॥यत्पुनरिदमाशंकितम्-'अथयदमस्मिन् ब्रह्मपुरे
+अनुवादमु:- आ श्रीमन्नारायणुनके 'सहस्र शीर्षं देवम् 'अनन्त शिरस्सुलुगल देवुनि' अनि केवलमु विशिष्टमगु परतत्त्व मुनु मात्रमे प्रतिपादिंचुलक्ष्यमुगल नारायणानुवाकमुचे, अंदरिकंटॆ श्रेष्ठत्वमे विस्तरिंपबडिनदि. इतरमुनु बोधिंपनि यी नारायणासुवाकमुचे प्रतिपादिंपबडिनदे परतत्त्वमु, इतरमुल बोधिंचु वाक्यमुलन्निटियंदुनु एशब्दमुचेतनैननु स्फुरिंचुन ददियेननि (नारायणुडनु परतत्त्वमेननि तॆलियुचुन्नदि अनि —
 
-दहरं पुंडरीकं वेश्म, दहरोस्मिन् अंतराकाशः, तस्मिन् यदन्त ः तदन्वेष्टव्यम्, तद्वावविजिज्ञासितव्यम्' (छां. 8-12) इत्यत आकाशशब्देन जगदुपादानकारणं प्रतिपाद्य. तदन्तर्वर्तिनः कस्यचित् तत्त्वविशेषस्य अन्वे- स्थन्यता प्रतिपाद्यते! अस्य आकाशस्यनामरूपयोः निर्वा हकत्वश्रवणात्, पुरुषसूक्ते पुरुषस्यनामरूपयोः कर्तृत्वदर्शनात्, आकाशपर्यायभूतात् पुरुषात्
-
-22
 वेदार्थ संग्रहमु
-327
+325
+
+मू॥यत्पुनरिदमाशंकितम्-'अथयदमस्मिन् ब्रह्मपुरे
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,7 +164,7 @@ This Supreme Entity, dealt with by that text exclusively, is also in all other t
 
 <details><summary>rAjagopAla</summary>
 
-The same Supreme Reality (Paratattva) which is determined in this Anuvaka that has no other purpose is denoted by other words in all passages which treat of other subjects (like the cause of the world). And this truth is brought out by the Sutrakara in Brahmasutra (I1-81) which says: "This instruction (is based) on insight into the Sastras, as by Vamadeva".
+The same Supreme Reality (Paratattva) which is determined in this Anuvaka that has no other purpose is denoted by other words in all passages which treat of other subjects (like the cause of the world). And this truth is brought out by the Sutrakara in Brahmasutra (I1-81) which says: "This instruction (is based) on insight into the Sastras, as by Vamadeva". In what is called Pratardama Vidya in Koushitaki Upanishad, Indra says, "Worship me, Indra, the slayer of Vritra', The Sutrakara discusses the meaning of this passage and comes to the conclusion that the object of meditation or worship is not Indra but the Inner Self of Indra (namely) Brahman. So, Indra's teaching is that the Inner Self within himselt should be meditated on. In this he had in mind the Sastra which says that Brahman is the Inner Self of all, Vamadeva. the seer, taught in the same way. So here too, Brahma and Siva mean the Inner Self of Brahma and Siva, namely, Narayana,
 
 </details>
 
@@ -175,10 +174,23 @@ The Shruti also lays down, “A” is the designation of Brahman”, and ‘All 
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'शास्त्र दृष्ट्यातु उपदेशो वामदेववत्' अनुसूत्रमुचे बादरायणुडु निर्णयिंचुचुन्नाडु.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-अन्यस्य अन्वेष्टव्यतया उपास्यत्वं प्रतीयते। इति |
-अनुवादमु:- मरियु ई क्रिंदिविधमुग संदेहमु रेकॆत्तिंच बडिनदि. (ऎट्लन) 'इक ई ब्रह्मपुरमुन (शरीरमुनंदु) ए दहर पुंडरीकमनु प्रदेशमुन्नदो (सूक्ष्ममगु हृदयपद्मस्थानमुन्न दो) दानि नडुम ए सूक्ष्ममैन (दहर) आकाशमुन्नदो, दानि नडुम नन्वेषिंपवलयुनु (वॆदुकवलयुनु) दानिने विचारिंपवलयुनु' अनुचोटुन आकाशशब्दमुचे जगत्तुनकु संबंधिंचिन उपादानकारण मुनु प्रतिपादिंचि, दानिलोपलनुन्न ऒकानॊक तत्त्वमेदो अदिये अन्वेषिंपदगिनदनि प्रतिपादिंपबडिनदि. ई आकाशमु- नाममु (पेरु) रूपमु (आकारमु) अनुवाटिनि निर्वहिंचुनदगुटवलननु, पुरुष सूक्तमुन प्रतिपादिंपबडिन पुरुषुडु नामरूपमुलकु कर्तगा कन्पट्टुचुन्नाडु कनुकनु, आकाशशब्दमुनकु पर्यायशब्दमैन पुरुषशब्द मुचे बोधिंपबडु पुरुषुनिकंटॆ वेरॊकदानिके 'अन्वेषिंप दगुटनु बट्टि ‘उपासिंपदगियुंडुट' अनुनदि स्फुरिंचुचुन्नदि अनि. (इदि पूर्वपक्षमु)
+विवरणमु :- 'शास्त्र दृष्ट्यातूपदेशो वामदेववत्' (ब्र. सू. 1-1-31) अनुसूत्रमुनकिदि संग्रहतात्पर्यमु. कौषीतकी ब्राह्मण मुन ‘प्रतर्दनविद्य’यंदु 'प्रतर्दनोहमै दैवोदासि रिंद्रस्य प्रियंधामोपजगाम, युद्धे न चपौरुषेणच' (दिवोदासुनि कुमारु डगु प्रतर्दनुडनुवाडु 'पौरुषवंतमगु युद्धमुनु निमित्तमुग चेसिकॊनि इंद्रुनि प्रेमास्पदमगु निवासमुनकु वॆळ्ळॆनु) अनि यारं भिंचि—'वरं वृणिष्व' (वरमु कोरिकॊम्मु) अनि यिंद्रुडु पलिकिन माटकु प्रतर्दनुडु_‘त्वमेवमेवरं वृणीष्व, यंत्वंमनुष्याय हिततमं मन्यसे' (नीवे मनुष्युनकु एदि मेलुनु चेकूर्चुनो
+
+वरमुनु कॊरुकॊम्मु) अनि बदुलु पल्कॆनु. अंत इंद्रुडु 'मामु पास्व' (नन्ने उपासिंपुमु) अनि पल्कॆनु. इच्चट इंद्रुडु तननु पासिंपुमनियुपदेशिंचुट शास्त्रदृष्टिनि हेतुवुग चेसिकॊनियेकानि 7व लमु इतर प्रमाणमुलवलन कल्गिन आत्मावलोकनमुचे कादु. इच्चट शास्त्रदृष्टियनगा शास्त्रमूलमगु योगदृष्टियनि अर्थमु. अनगा 'एष सर्वभूतांतरात्मा अपहतपाप्मा दिव्योदेव एकोनारायणः ' इत्यादि शास्त्रमुचे श्रीमन्नारायणुडे सर्वांतर्यामियनि यॆरिगिन वाडु कनुक इंद्रुडु 'शास्त्र दृष्ट्या \= शास्त्रमूलमगु योगदृष्टितो; उपदेशः \= -\= उपदेशिंचिनाडु. अनगा नन्नुपासिंपुमु (नालोनि श्री मन्नारायणुनुपासिंपुमु अनिचॆप्पिनाडु. ऎट्लनगा वामदेव वत् _ वासुदेवुडॆट्लुग पर ब्रह्ममु सर्वांतर्यामियनियॆरिगि तन यंदुनु श्रीमन्नारायणुडु (परब्रह्ममु) न्नाडनि गुर्तिंचि ‘अहंमनुरभवम् सूर्यश्च' (नेनु मनुवु, सूर्युडु अयितिनि) अनि पलिकिनाडु. अट्ले नन्नु फासिंपुमनि यिंद्रुडनुट तनयंदु परब्रह्मनूत्मगा नुन्नदनु शास्त्रदृष्टितोने अनि सूत्रतात्पर्यमु.
+!
+
+11
+326
+वेदार्थ संग्रहः
+
+दीनिनिबट्टि इंद्रादिपदमुलन्नियु नारायण बोधकमुलेननि स्पष्ट मगुचुन्नदि. ईयभिप्रायमे मूलग्रंथमुन स्पष्टपरुपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -243,14 +255,15 @@ On [[19]] [[4]] L shakavu p [[150]] the ground that the Supreme Brahman is signi
 
 <details><summary>rAghavAchAr</summary>
 
-Of that Narayana, transcendent supremacy is predicated in the Narayana-Anuvaka, commencing with ‘Thousand-headed God’, which anuvaka has as its sole purport the determinate characterization and exposition of the ultimate reality. The supreme principle is what is so determined by this section, which has no other function than such determination. Other sections whose purport is other than this determination, may designate the ultimate principle in other ways, through other terms. The Sutra-kara, in the aphorism ‘The instruction is from the standpoint of the Shastra as in the case of Vamadeva (B.S. 1, 1, 31)’, conveys the decision, that what is named by other names in sections not devoted to the determination of the supreme principle must be taken as one with the principle, which is specifically designated and determined in this section with the sole purport of such specific designation and determination.
+Of that Narayana, transcendent supremacy is predicated in the Narayana-Anuvaka, commencing with ‘Thousand-headed God’, which anuvaka has as its sole purport the determinate characterization and exposition of the ultimate reality. The supreme principle is what is so determined by this section, which has no other function than such determination. Other sections whose purport is other than this determination, may designate the ultimate principle in other ways, through other terms. The Sutra-kara, in the aphorism ‘The instruction is from the standpoint of the Shastra as in the case of Vamadeva (B.S. 1, 1, 31)’, conveys the decision, that what is named by other names in sections not devoted to the determination of the supreme principle must be taken as one with the principle, which is specifically designated and determined in this section with the sole purport of such specific designation and determination. If this ultimate principle is sometimes referred to as Brahma or Siva, it does not prove that the deities Brahma and Shiva, are the highest reality. That possibility is ruled out in the section, which equates them with Indra etc. and thus assigns to them status of the glories of the ultimate principle, Narayana. The exegetical situation is similar to the other, well established practice (in Vedanta) of not taking the physical akasha and prana as the highest principle, just on the ground that some scriptural sections refer to the highest principle as akasha and prana.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मू॥ अनधीत वेदानाम्, अदृष्टरास्त्रविदाम् इदंचोद्यं, यतः तत्प्रश्रुति रेव अस्यपरिहारमाह, वाक्यकारश्च. 'दह - रोस्मिन्नंतराकाशः किंतदविद्यते यदन्वेष्टव्यं यद्वाव विजिज्ञासितव्यम्' इतिचोदिते, 'यावान्वा अय माकाशः तावानेषोनर्हृदय आकाशः' इत्यादिना अस्य आकाशशब्दवाच्यस्य परमपुरुषस्य अनवधिकमहत्त्वं, सकलजगत्कारणतया सकलजगदाधारत्वं प्रतिपाद्य 'तस्मिन्कामाः समाहिताः' इति, अपहतपाप्मत्वादि सत्यकामशब्देन सत्यसंकल्पत्वपर्यन्त गुणाष्टकं निहित मिति, परमपुरुषवत् परमपुरुषगुणाष्टकस्यापी पृथग्वि जिज्ञासीतव्यता प्रतिपिपादयिषया 'तस्मिन् यदन सद
-328
+मू॥ तदेतत् परंब्रह्मक्वचित् ब्रह्म शिवादिशङ्ञावगतमिति केवलब्रह्म शिवयो॥ न परत्व प्रसंगः॥ अस्मिन् अनन्य. पठे अनुवाके तयोरिंद्रादितुल्यतया तद्विभूतित्व- प्रतिपादनात् । क्वचित् आकाश प्राणादिशब्देन परं ब्रह्माभि... हिठम् इति भूताकाशपाणादेः यथानपरत्वम् |
+
+अनुवादमु:- अट्टि यी पर ब्रह्ममु कॊन्नि चोटुलंदु ब्रह्म -शिवुडु मुन्नगु शब्दमुलचे तॆलियबडिनदि कनुक, केवलमु ब्रह्म, शिवुडु अनु वीरिरुवुरकु परत्वमॆंतमात्रमु कलुगदु. केवल नारायणत त्त्वमुनुमात्रमे प्रतिपादिंचु यी नारायणानुवाक मुन वारिरुवुरुनु (ब्रह्म-शिवुलु) इंद्रादुलतो समानमुग भग वद्विभूतुलुगा प्रतिपादिंपबडिनारु. कॊन्नि चोटुलंदु आकाशमु - प्राणमु मुन्नगु शब्दमुचे परंब्रह्ममु बोधिंपबडिनदिकदायनि पंचभूतमुललोनि आकाशमुनकु प्राणमु मुन्नगुवाटिनि बोधिंचु शब्दमुचे परब्रह्ममु चॆप्पबडिनप्पटिकिनि भूताकाशमु मुन्नगुनवि परत्वमुनु पॊंदनट्ले (ब्रह्म-शिवादुलुनु) अनि यॆरुगवलयुनु.
 </details>
 
 <details><summary>मूलम्</summary>

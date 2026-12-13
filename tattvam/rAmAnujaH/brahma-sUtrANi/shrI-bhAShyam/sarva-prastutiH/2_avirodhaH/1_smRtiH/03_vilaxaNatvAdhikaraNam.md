@@ -118,6 +118,10 @@ It has been already stated above, in refuting the Smṛiti of the Sāṅkhyas, t
 
 > **Note 726:** The authority of the Smṛitis of Manu and others is here attacked on the ground that, in teaching the Brahman to be the cause of the world, they are unreasonable. For there is no similarity between the Brahman and the world, as may be seen by the attributes of the one being the opposites of those of the other. Kapila's Smṛiti conforms to reason by denying the dissimilar Brahman to be the cause and accepting the similar pradhāna in His place.
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+विरोधी, स्मृति वादी पुनः तर्क का आश्रय लेकर सम्मुख आते है कि जो तुमने सांख्य स्मृति का निराकरण करके, जगत को ब्रह्म का कार्य बतलाया 'वो असंगत है; प्रत्यक्ष आदि प्रमाणों से ज्ञात होता है कि यह जगत, अचेतन, अशुद्ध, अनीश्वर, दुःखात्मक और जड़चेतानात्मक है तथा वह तुम्हारे अभिमत सर्वज्ञ, सर्वेश्वर, सर्वोत्तम एकमात्र आनंदमय से विलक्षण है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,8 +169,6 @@ It is not merely through direct perception and other means of proof that the ent
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
-
-विरोधी, स्मृति वादी पुनः तर्क का आश्रय लेकर सम्मुख आते है कि जो तुमने सांख्य स्मृति का निराकरण करके, जगत को ब्रह्म का कार्य बतलाया 'वो असंगत है; प्रत्यक्ष आदि प्रमाणों से ज्ञात होता है कि यह जगत, अचेतन, अशुद्ध, अनीश्वर, दुःखात्मक और जड़चेतानात्मक है तथा वह तुम्हारे अभिमत सर्वज्ञ, सर्वेश्वर, सर्वोत्तम एकमात्र आनंदमय से विलक्षण है।
 
 केवल प्रत्यक्षादि प्रमाणों से ही जगत की विलक्षणता ज्ञात होती हो ऐसा नहीं है अपितु शब्द शास्त्र भी उसे विलक्षण बतलाता है - " यह जगत विज्ञान मौर अविज्ञान (जड़ चेतन) है "ये भूतमात्रायें ( शब्द आदि विषय) बुद्धि वृत्ति के अधीन हैं, वह बुद्धि प्राण के अधीन है "जीव एक ही वृक्ष पर अवस्थित होकर, अनीश्वर होने से, मुग्ध और शोकाकुल होता है जीव भोक्ता होने के कारण, पराधीन होकर विषयानुभूति करता है" इत्यादि शास्त्र वाक्यों में कार्यभूत जगत की जड़ता, दुखात्मकता आदि विलक्षणतायें बतलाई गई हैं।
 </details>
@@ -495,6 +497,10 @@ It is with a view to such confirmation of the sense of Scripture by means of Rea
 
 Now here it might possibly be said that as Brahman is ascertained from Scripture to be the sole cause of the world, it must be admitted that intelligence exists in the world also, which is an effect of Brahman.
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि श्रुति से जगत के एकमात्र कारण ब्रह्म को निश्चित कर देने से, तदनुसार उसके कार्य रूप जगत को भी चैतन्य वृत्ति वाला मानलेंगे,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -531,8 +537,7 @@ In the same way as the consciousness of an intelligent being is not perceived wh
 
 <details><summary>ललित-कृष्णः</summary>
 
-यदि कहो कि श्रुति से जगत के एकमात्र कारण ब्रह्म को निश्चित कर देने से, तदनुसार उसके कार्य रूप जगत को भी चैतन्य वृत्ति वाला मानलेंगे, जैसे कि चैतन्य की सुषुप्ति मूर्च्छा इत्यादि अवस्थाओं में, चैन्योचित चेष्टायें नहीं पाई जातीं, उसी प्रकार घट आदि जागतिक पदार्थों में भी, जो कि चैतन्य ही हैं, चैतन्यता अव्यक्त रहती है. ऐसा मानने से, चेतनाचेतन का भेद भी संगत हो जाता है इत्यादि, तुम्हारा यह कथन सर्वथा हास्यास्पद है, जागतिक घट आदि पदार्थ सदा ही
-अचेतन रहते हैं, कभी भी उनमें चेतनता नहीं पाई जाती, इसलिए, जगत् में अव्यक्त चैतन्य शक्ति भी है, यह कथन भी निरस्त हो जाता है।
+जैसे कि चैतन्य की सुषुप्ति मूर्च्छा इत्यादि अवस्थाओं में, चैन्योचित चेष्टायें नहीं पाई जातीं, उसी प्रकार घट आदि जागतिक पदार्थों में भी, जो कि चैतन्य ही हैं, चैतन्यता अव्यक्त रहती है.
 </details>
 </details>
 
@@ -571,6 +576,11 @@ so the intelligent nature of jars and the like also is not observed, although it
 <details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may, however, be objected (by the followers of Yādavaprakāśa) that when it is definitely determined through the scripture that the world has the Brahman for its sole cause, then the persistence of consciousness in the world, which is the produced effect, has to be accepted; that just as an intelligent being has no manifestation of consciousness in the states of dreamless sleep and swooning, similarly the consciousness which is really existent even in pots and other similar things is unmanifest; and that the distinction of things as the intelligent and the non-intelligent is due to this reason.
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा मानने से, चेतनाचेतन का भेद भी संगत हो जाता है इत्यादि, तुम्हारा यह कथन सर्वथा हास्यास्पद है, जागतिक घट आदि पदार्थ सदा ही
+अचेतन रहते हैं, कभी भी उनमें चेतनता नहीं पाई जाती, इसलिए, जगत् में अव्यक्त चैतन्य शक्ति भी है, यह कथन भी निरस्त हो जाता है।
 </details>
 </details>
 

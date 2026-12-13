@@ -49,14 +49,6 @@ title = "०२ कर्मोपकर्मिता भक्तिः"
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-then will he be able to attain the Supreme Person by virtue of his bhakti, which takes on the form of contemplation in the highest degree of lucid perception,[^249_435] directed to none but Him, uninter- rupted, pre-eminent and held preciously dear.
-[^249_435]: 435. visadatamapratyakṣatapanna”. This has been declared by that most eminent Guru, the venerable Yamunācārya himself: ubhayapari- karmitasvantasyaikāntikātyantikabhaktiyogalabhyah,[^249_436] that means: ".... by someone whose inner faculty has been prepared by karmayoga and jñāna- yoga.
-[^249_436]: 436. Atmasiddhi (in Siddhitraya), stated as the siddhanta in an enumeration of the various views taken of the manner in which God can be attained: "Release is only to be attained by the exclusive bhakti discipline of one whose inner faculty has been trained by both"; refer to my remarks Chapt. III.
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
 [[17]] [[134]] So has it been said by Bhagavan Yamunacharya, the great spiritual teacher, "He can be attained (only) by him whose mind has been purified by the two (viz., karma yoga and jnana yoga) and whose devotion is absolute and is exclusively directed towards the Lord. Note:-Karma Yoga and jnana Yoga: Karma Yoga consiste in the performance of duties and rites prescribed for each caste and each asrama (stage of life), without caring for their fruits and with the idea that these acts are of the nature of the worship of the Lord. Jnana Yoga is realisation of one's self by the practice of Karma Yoga and of the disciplines prescribed in Yoga. These lead in their turn to Bhakti Yoga, which alone is directly capable of enabling a person to attain the Lord.
@@ -67,6 +59,11 @@ then will he be able to attain the Supreme Person by virtue of his bhakti, which
 
 Now this supreme Brahman, the supreme Person is to be attained. The pathway through which he is to be attained is as follows: By an accumulation of the greatest merit, the sins of the past gathered through all past lives, are destroyed. A person, whose sins are thus destroyed through great merit, seeks refuge at the feet of the supreme Person. Such self-surrender begets an inclination towards Mm. Then the aspirant acquires knowledge of reality from the scriptures aided by the instruction of holy teachers. Then by a steady effort he develops in an ever increasing measure the qualities of soul, like the control of the mind, the control of senses, austerity, purity, forgiveness, straightforwardness, discrimination as to what is to be feared and not feared, mercy and non-violence. He is devoted to the performance of the nitya and naimittika duties pertaining to his varna and ashrama, and avoids actions prohibited, such a course of conduct being conceived as the worship of the supreme Person. He offers his all and his very self at the lotus-like feet of the supreme Person. Actuated by loving devotion to him, he offers perpetual praise and obeisance, engages in perpetual remembrance of him, bows down before him in adoration perpetually, exerts himself always in the god ward direction, always sings his glories, always listens to the exalted accounts of his perfections, speaks perpetually of those perfections, meditates upon him continuously, ceaselessly worships him and dedicates himself once for all to him. The supreme Person, who is overflowing with compassion, being pleased with such love, showers his grace on the aspirant, which destroys all his inner darkness. Bhakti develops in such a devotee towards the supreme Person, which is valued for its own sake, which is uninterrupted, which is an absolute delight in itself and which is meditation that has taken on the character of the most vivid and immediate vision. Through such Bhakti is the Supreme attained.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- परमगुरुवुलगु श्रीमद्यामुनाचार्य श्रीचरणु लचे इदिये यिट्लु चॆप्पबडिनदि. “उभयपरिकर्मितस्वांतस्य ऐकान्ति कात्यन्ति कभ क्ति योगलभ्यः" *(*सिद्धिश्रयमुलोनि आत्मसिद्धियंदु) अनि. (उभय \= ज्ञान-कर्मयोगमुलचे, परिकर्मित - संस्करिंपबडिन, स्वांतस्य \== मनस्सुकल जीवुनकु) "ज्ञानयोगकर्मयोगमुलचे संस्करिंपबडिन अंतःकरणमु कलवानिकि” (ऐकान्ति कात्यन्तिक \= अन न्यमु निरतिशयमुनैन, भक्ति योग साध्यभक्ति चे, लभ्यः \= पर मात्म पॊंददगियुन्नाडु) अनि यर्थमु. श्रुतिगूड यिट्लु चॆप्पु चुन्न दि_“विद्यनु, अविद्यनु ई रॆंडिटिनि ऎव्वडुपासिंचुचुन्नाडो वाडु अविद्यचे मृत्युवुनतिक्रमिंचि (संसारमुनुदाटि) विद्यचे अमृतत्वमुनु (भगवत्प्रप्तिनि) पॊंदुचुन्नाडु” अनि (ईशा.11). इक्कड 'अविद्या' शब्दमुचे विद्यकंटॆ भिन्न मैन वर्णाश्रमाचारादिरूप मगु पूर्वमु चॆप्पबडिन कर्ममु बोधिंपबडुचुन्नदि. 'विद्या' शब्दमुचे भक्ति रूपमुग नेर्पडिन ‘ध्यानमु' बोधिंपबडुचुन्नदि. इदिये यिट्लु चॆप्पबडिनदि. "शास्त्रमुवलन कल्गिन ज्ञानमुकलयातडु ब्रह्मविद्यनुद्देशिंचियु (विवेकमुवलन पुट्टिन ज्ञानमु नालंबिं चियु) वर्णाश्रमाचारादि कर्मरूपमगु अविद्यचे मृत्युवुनु (संसा रमु) दाटगोरि अनेकमुलगु यज्ञमुलचेसॆनु" अनि (वि.पु 6-6-12). “आ परमात्मनीप्रकारमुगा नुपासिंचुवाडु इक्कडे अमृतत्वमुनु पॊंदुनु. (परमात्मनु पॊंदुटकु) वेरु मार्गमुलेदु. (तै.पु. 18-4). “ऎव्वरि परमात्मनुपासिंतुरो वारमृतत्वमुनु पॊंदु
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -226,8 +223,9 @@ Here, the word avidya means avidya means that which is other than vidya, namely,
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-"नायमात्मा प्र्रवचनेनलभ्यः नमेधया बहु... धावा श्रुतेन। यमेवैषवृणुते तेनलभ्यः तस्यैष आत्मा विवृणुते तनूंस्वाम्" इति (मुं. 3-2-3) भक्ति रूपा- पन्ना नुध्यानेनैव लभ्यते, नकेवल वेदनमात्रेण, "नमे. धया" इति केवलस्य निषिद्धत्वात् | एतदुक्तं भवति —
-1
+इयाज, सोऒपि सुबहून् यज्ञान् ज्ञानव्यपाश्रयः॥ ब्रह्मविद्यामधिष्ठाय तर्तुं मृत्युमविद्यया॥
+वेदार्थ संग्रहमु
+> > > > > > > > > > > > 295
 </details>
 
 <details><summary>मूलम्</summary>

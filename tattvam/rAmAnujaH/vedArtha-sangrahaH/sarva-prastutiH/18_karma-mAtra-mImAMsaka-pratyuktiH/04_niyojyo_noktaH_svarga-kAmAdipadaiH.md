@@ -111,7 +111,7 @@ title = "०४ नियोज्यो नोक्तः स्वर्ग-�
 <details><summary>Van Buitenen</summary>
 
 § 123. Moreover,[^275_638] in the mandate svargakāmo yajeta, and similar mandates, the word svargakāma designates the particular agent that is[[P276]] denoted by the termination of the verb.
-[^275_638]: 638. Ramanuja questions here the propriety of introducing the notion of niyojya; acc. to the Prabhakara the niyojya is the one who knows that the karya is his to do, and is distinguishable from the agent: the latter is agent of acting, the other of knowing; the personal ending of the verb indicates the niyojya in a general way, the word svargakāma specifies him. R. argues that this procedure is ungrammatical: the personal ending refers to the karty who is specified as evargakāma.
+[^275_638]: 638. Ramanuja questions here the propriety of introducing the notion of niyojya; acc. to the Prabhakara the niyojya is the one who knows that the karya is his to do, and is distinguishable from the agent: the latter is agent of acting, the other of knowing; the personal ending of the verb indicates the niyojya in a general way, the word svargakāma specifies him. R. argues that this procedure is ungrammatical: the personal ending refers to the karty who is specified as evargakāma. Now, how do we arrive at the view that this word against the rules of grammar designates the particular niyojya, or the person prompted by the mandate?
 
 </details>
 
@@ -132,15 +132,29 @@ and we ask "Whence is it inferred?".
 
 <details><summary>rAghavAchAr</summary>
 
-Moreover, what ground is there for taking words like ‘desirous of heaven’ in a sentence like ‘He, who is desirous of heaven, should sacrifice’ as qualifying the subject of the injunction and not the agent of the sacrifice? In the injunction, the mood etc. of the verb indicate the agent of the action proposed (who must be specifically characterised by some term), and the clause.
+Moreover, what ground is there for taking words like ‘desirous of heaven’ in a sentence like ‘He, who is desirous of heaven, should sacrifice’ as qualifying the subject of the injunction and not the agent of the sacrifice? In the injunction, the mood etc. of the verb indicate the agent of the action proposed (who must be specifically characterised by some term), and the clause. ‘He, who is desirous of heaven’ supplies the required qualification of the agent. Taking it as a qualification of the subject of injunction and not of the agent of action is in contradiction to the principles of the science of language.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- मरियु, “स्वर्गमुनु कोरुवाडु यागमॊनर्प वलयुनु" *(*स्वर्गकामोयजेत) इत्यादि स्थलमुलंदु (विध्यर्थमुकल लिज्लनु) लकारमुचेत बोधिंपबडिन (ऒकानॊक) कर्तनु समर्पिंचु नट्टि 'स्वर्गकामुडु' मुन्नगु पदमुलु, व्याकरणशास्त्र विरुद्धमुगा नियोज्यविशेषमुल समर्पिंचुननुट देनिचे तॆलियुचुन्नदि? "साध्य मैन स्वर्गमुतो कूडिनवानिकि स्वर्गमुनकंटॆ भिन्न मैनदानिनि (क्रिय नु) साधिंचुटलो कर्तगा अन्वयिंचुट कुदरदनि यन्न चो नियोज्यमुगा (नियोगिंपबडु दानिनिगा) अन्वयिंचुटकूड कुदरदनु कारणमुचेतने स्वर्गमुनुमात्रमे साधिंचुटयनुनदि निश्चयिंपबडि · नदि. शास्त्रमुचेतने (यागादि क्रियलो) कर्तगा अन्वयमु सिद्धिंपगा स्वर्गमुनु साधिंचुटयनुनदिकूड (वानिके) निश्चयिंपबडुचुन्नदि. ऎट्लुगा—“भोजनमंदिच्छ कलवाडु देवदत्तुनियिंटिकि वॆळ्ल वलयुनु” अनियनगा—भोजनमंदिच्छकलवानिकि - देवदत्तगृहमु गुरिंचि “वॆळ्लुट” अनु क्रियलोने अन्वयमु शब्दमुचे विनबडिनंदुवल्लने, पूर्वमु तॆलियबडनि दैनप्पटिकिनि देवदत्तुनियिंटिकि वॆळ्लुट अनुनदि भोजनमुनु साधिंचुनदेननि तॆलियुचुन्नदो इट्ले इच्चटकूड नगु चुन्नदि..
+
+384
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-कलसि समन्वयिंचिये अर्थमुलनु बोधिंचुनु कनुक, वारिमतमु ननुसरिंचिननू', 'यजेत स्वर्गकामः' अनुचोटुन, 'यजेत' अनुनदि स्वर्गकामपदमुतो अन्वयिंचि यागमनुनदि स्वर्गसाधनमनियु आ यागमु पुरुषप्रयत्न साध्यमनियु बोधिंचुनेतप्प, केवल नियोगमुनकु प्राधान्यमुनु बोधिंपजालदनि भगवद्रामानुजाभि प्रायमु. मरियु नियोगमु सुखरूपमनि प्राथाकरुलमतमु. कानि लोकमुन कूड 'इदि चेयुमु' अनि नियोगिंचिनप्पुडु पनि चेयुट दुःखकारणमेकानि सुखरूपमॆंत मात्रमु कादु. अट्ले इक्कडनु. अंदुवलन नियोगमु सुखरूपमु कादनियुवारि यभि
-380
-वेदार्थ संग्रहः
+विशेष समर्पणपराणां स्वर्णकामादि पदानां नियोज्य
+वेदार्थ संग्रहमु
+383
+
+विवरणमु:- अपूर्व कार्यवादुलु “यजेत स्वर्गकामः" अनु चोटुन यागकर्तकु अपूर्वसाधनमुन कर्तृत्वमु नंगीकरिंतुरु. इट्टि कर्त के नियोज्युडु (नियोगमुनु साधिंचु कर्त) अनि व्यवहार मु. ऎव्वडु अपूर्वमुनु तनदनु बुद्धिनुंचुनो वाडे नियोज्युडनि प्र्राभाकरुल मतमु. इदि व्याकरणशास्त्र विरुद्दमु कनुक युक्त मु
+वेदार्थ संग्रहमु
+385
+
+कादनि भगवत्प्रमानुजाभिप्रायमु. “यजेत स्वर्गकामः" अनुचोटुन प्रकृति त्ययमुल परस्पर समन्वयमुनु, पदमुल परस्पर समन्वयमुनु परिशीलिंचिनप्पुडु “यजेत" अनुचोटुनगल यज् धातुवुनकु यागक्रिय अर्थमुकागा, 'त' अनु लिज् प्रत्ययमुनकु 'कर्त' (चेयुवाडु) अर्थमु. वीनिकि विशेषणमुगा 'स्वर्गकामः' अनि वेयबडिनदि. स्वर्गमंदिच्छकलवाडु यागक्रियनु चेयवलयु ननि समन्वयसिद्धमगु नर्थमु. इच्चट यागक्रियलो कर्तयैन वानिकि, यागमु स्वर्गसाधनमुकनुक - स्वर्गसाधनमंदु कूड कर्तृ त्वमु सिद्दिंचुचुन्नदि. कानि अपूर्वमुलो कर्तृत्वमु (नियोज्य त्वमु) सिद्दिंचुटलेदु. यागकर्तृत्वमु-स्वर्गसाधनत्वमु अनु वाटिनि विडचि - अपूर्वमनु कार्यमंदु तत्साधनमंदु कर्तृत्व मुनु कल्पिंचुट युक्तमुकादनियु, इदि शास्त्र विरुद्धमनियु भगवद्रामानुजाभिप्रायमु. मरि-विधिप्रत्ययमुन्नदिकदा! दानि केमियर्थमन्न चो_यागादि क्रियलयंदुगल स्वर्गसाधनत्ववे: ननि पूर्वमे विवरिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -241,27 +255,20 @@ Moreover, what ground is there for taking words like ‘desirous of heaven’ in
 
 <details><summary>Van Buitenen</summary>
 
-Now, how do we arrive at the view that this word against the rules of grammar designates the particular niyojya, or the person prompted by the mandate?
+-It is impossible that a person qualified by svarga as the objective to be realized is construed as the agent of an action that is not a means of realizing svarga.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-The Mimamsaka might reply, "How can a man who is qualified by the desire for the attainment of scarga be the agent or doer when he does not know that the activity, namely, the performance of the sacrifice is a means to attain svarga.
+The Mimamsaka might reply, "How can a man who is qualified by the desire for the attainment of scarga be the agent or doer when he does not know that the activity, namely, the performance of the sacrifice is a means to attain svarga. We ask the Mimamsaka in return, "How can one qualified by the desire for the attainment of starga understand in his mind that he is a niyojya (i. e.) one who should acquire apurva?
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-‘He, who is desirous of heaven’ supplies the required qualification of the agent.
+You may argue, ‘The person with whom heaven is the end, cannot be made the agent of an action, not instrumental to the securing of heaven’2. We answer, ‘He cannot also be, for the same reason, made the subject of the injunction’.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-प्रायमु.
-
-मू॥ कृतिं" प्रतिशेषित्वं कृत्युद्देश्यत्वमितिचेत्, किमिदं शेषित्वं, किंचशेषत्वम् इतिवक्त व्यम्, 'कार्यं प्रति सं- बंधी शेषं, तत्प्रतिसंबंधित्वं शेषित्वम् ' इतिचेत्, एवं तर्हि कार्यत्वमेव शेषित्व मित्युक्तं भवतिः कार्य- त्वमेवहि विचार्यते। 'परोदेशव वृत्त कृतिव्याप्त ्यर्ह त्वं शेषत्व 'मिलिचेत्, कोस्रेयं परोद्देशोना मेति अयमेवहि विचार्यते! 'उद्देश्यत्वं नामई पीतसाध्यत्व ' मितिचेत्, पुरुषन्य कृत्यारंभप्रयोजन मेवहि कृतिप्रयोजनष्; सच इच्चाविषयः कृत्यधीनात्मलाभइति पूर्वोक एवः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -295,27 +302,10 @@ The Mimamsaka might reply, "How can a man who is qualified by the desire for the
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
--It is impossible that a person qualified by svarga as the objective to be realized is construed as the agent of an action that is not a means of realizing svarga.
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
-We ask the Mimamsaka in return, "How can one qualified by the desire for the attainment of starga understand in his mind that he is a niyojya (i. e.) one who should acquire apurva?
+It is because of this difficulty that the Mimamsaka says he arrives at the conclusion that the niyoga or (apurva) is the means of attaining svarga. We [[183]] may also reply in the same way, "We arrive at the conclusion that the activity in the performance of a sacrifice is the means of attaining svarga (without any such niyoga or apurva).
 
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-Taking it as a qualification of the subject of injunction and not of the agent of action is in contradiction to the principles of the science of language.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमुु:- कृतिनि उद्देशिंचि 'शेषि' (प्रधानमु) अगुटये 'कृत्युद्देश्यत्वमु” (कृतिकि ( प्रयत्नमुनकु) प्रधानमुग लक्ष्य मगुट) अनियन्न चो, 'शेषित्व' मनगानेमि? 'शेषत्व' मनगानेमि यो चॆप्पवलयुनु. (ई शेष शेष लक्षणमुलु निरूपिंपवलयुननि तात्प र्यमु) 'कार्यमुनकु संबंधिंचिनदि शेषमु (अपूर्वमुनकु अंग मैनदि शेषमु) अट्टि शेषमुतो (अंगमुतो) संबंधिंचियुंडुट शिषित्वमु (प्रधानत्वमु) अनियन्नचो—इट्टियॆड कार्यत्वमु—— शेषित्वमु ऒक्कटेननि चॆप्पबडिनट्लैनदि. कार्यत्वमननेमो अदिये इप्पुडु विचारिंपबडुचुन्नदि. परमुनु उद्देशिंचि प्रवर्तिंचिन ये कृतिकलदो दानिकि विषयमगुट शेषत्वमनियुन्नचो, (इक्कड) परो देशमनगानेरियो . अदिये विचारिंपबडुचुन्नदि. उद्देश्यत्वमु अनगा कोरबडिनदै साधिंपबडुनदेदो अदिये अनियन्नचो, कोरबडु नदेदि? कृतिकि (प्रयत्नमुनकु) एदि प्रयोजन मैयुन्नदो अदिये कोरबडुनदि (ईप्सितमु) अनियन्नचो, कृतिनि (प्रयत्नमुनु) आरंभिंचुटकेदि प्रयोजनमो अदियॆकदा कृतिकि प्रयोजनमु. अदि कोरिककु विषयमैनदै (कोरबडिन दै) कृतिकि स्वाधीनपडिन स्वस्वरूप
 </details>
 
 <details><summary>मूलम्</summary>
@@ -367,19 +357,9 @@ Taking it as a qualification of the subject of injunction and not of the agent o
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-It is because of this difficulty that the Mimamsaka says he arrives at the conclusion that the niyoga or (apurva) is the means of attaining svarga.
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-You may argue, ‘The person with whom heaven is the end, cannot be made the agent of an action, not instrumental to the securing of heaven’2.
-
-</details>
-
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+विशेष समर्पण परत्वं शब्दानुशासन विरुद्धं केसअव गम्यते साध्य स्वर्गविशिष्टस्य अस्वर्गसाधने कर्तृत्वान्व यो नघटते इतिचेत्, नियोज्यत्वा स्वय्कोपि नघटले इतिहि स्वर्गसाधनत्वनिश्चयः, सतुशास्त्रसिद्धे कर्तृत्वा स्वये स्वर्गसाधनत्वनिश्चयः क्रियते। यथा- 'भोक्तु कामोदेवद त्त गृहं गच्छेत् ' इत्युक्ते. भोजनकामस्य देवदत्त गृहगमने कर्तृत्वश्रवणादेव प्रागज्ञातमपी भोजन साधनत्वं देवदत्त गमनस्य अवगम्यते। एव - मत्रापि भवति।
 
 वेदार्थ संग्रहमु
 </details>
@@ -413,24 +393,6 @@ You may argue, ‘The person with whom heaven is the end, cannot be made the age
 [^276_641] Would it be proper to imagine that one who is said to be the agent of one action is[[P277]] the agent of another action?
 [^276_641]: 641. Agency in one act does not imply agency in another act; acc. to the Pra- bhakara, the niyojya is in the first place the agent of knowing that the kärya is his task and in the second place and consequently the karty. But this "agency of know- ing" is merely presumed, not given in the injunction, so that the notion of niyojya has no title to take precedence over that of kartr; so the värttika quoted Prakarana- pañcikā, p. 182: tathapi svasambandhikāryaboddhṛtvenaivänvayo varnaniya iti niyojya- samarpakatvam eväsriyata ity evam api kim ity dha-niyojyah... budhyate (text: bud- dhyate): "yet the construction (of the svargakama with the karya) is to be described as his being the knower of the karya as related to himself: so (the word svargakāma) is taken as conveying the niyojya. He explains how this is in the stanza: "the niyojya, etc," "
 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-We [[183]] may also reply in the same way, "We arrive at the conclusion that the activity in the performance of a sacrifice is the means of attaining svarga (without any such niyoga or apurva).
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-We answer, ‘He cannot also be, for the same reason, made the subject of the injunction’.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-प्राप्ति कलदि अनि पूर्वमु चॆप्पबडिनदे!
-381
 </details>
 
 <details><summary>मूलम्</summary>
@@ -472,10 +434,10 @@ Therefore it is to be construed decisively that the sacrifice is a means to the 
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-विवरणमु:- शेषत्वलक्षणमु चॆप्पुचु पूर्वपक्षि - 'परोद्देशप्रवृ त्त कृति व्याप्त्यर्हत्वम् शेषत्वम्' अनि लक्षणमुनु चॆप्पिनाडु. दीनि यर्थमेमनगा-‘परम्' अनगा फलादिकमु. दानिनुद्देशिंचि प्रवर्तिं चिन अनगा पुट्टिन पुरुषुनियॊक्क प्रयत्नमे 'परोद्देशप्रवृत्त कृति.' तद्व्याप्त्यर्ह त्वम् \= दानिकि (अट्टि प्रयत्नमुनकु) विषय मग्गुट. अनगा स्वर्गादि परमफलमुल निच्चुनट्टि अपूर्वमनॆडु कार्यमे ‘परमु'.. दानिनुद्देशिंचि पुरुषुडु आंतरमु, बाह्यमु नैन प्रयत्नमु चेसिनाडु. आ प्रयत्नमे कृति... दानिकि विषय मैन यागादिकमु_शेषमु. इट्लनुटवलन कृतिकि शेषत्वमुलेकपो वलसिवच्चुनु. अप्पुडु कृतिसाध्यमैनदि अनगा अपूर्वमु कूड शेषि काकपोवलसिवच्चुनु. कनुक ई लक्षणमु सरियैनदि कादनि तात्पर्यमु. मूः अयमेवहि सर्वत्प्रशेष शेषभावः --- परगतातिशयाथाने.
-च्छया उपादेयत्वमेवयस्यस्वरूपं सः शेषः परः शेषः फलोत्पत्ति च्चया यागादे! तत्प्रयत्नस्यच उपादेयत्वम्| यागादि सिद्दिच्चया अन्यत् सर्वमु. पादेयम् | एवं गर्भदासादिनामपि पुरुषविशेषातिश- याधानेच्चया उपादेयत्वमेव स्वरूपम् : एवम् ईश्वरगतातीशयाधानेच्छया उपादेयत्वमेव चेतना- चेतनात्मकस्य नित्यस्य अनित्यस्य च सर्वस्य वस्तुनः स्वरूपमिति, सर्वम् ईश्वरशेषभूतं, सर्वस्यच ईश्वरः शेषिति-' सर्वस्यवशी सर्व स्येशानः' 'पतिं विश्वस्य' इत्याद्युक्तम्_‘कृतिसाध्यं प्रधानं यत् तत्कार्य- मभिधीयते इत्ययमर्थः श्रद्दधानेष्वेव शोभते।
+अनुवादमु:- ऒक क्रियलो कर्त गा अन्वयिंचिनवानिकि वेरॊक क्रियलो कर्तृत्वमुनु कल्पिंचुटयनुनदि तगिनदिकादु. "यजेत” (यागमुनु चेयवलयुनु) अनि यागकर्तगा तॆलियबडिन (विन बडिन) वानिकि बुद्धियंदु कर्तृत्वमुनु कल्पिंचुट जरुगुचुन्नदि. (पूर्वपक्षुलमतमुन) बुद्धिकि संबंधिंचि कर्तृत्वमुनु कल्पिंचुट ये नियोज्यत्वमनुनदि. इदिये यिट्लु चॆप्पबडिनदि —"ऎव्वडु कार्यमुनु *(*अनगा अपूर्वफलमुनु) तनदिगा भाविंचुनो अतडे नियोज्युडु" अनि. "यागक्रिया कर्तृत्वमुनकु अनुगुणमे ई बुद्धिलो कर्तयगुट" अनियन्नचो "देवदत्तुडु वंडवलयुनु" अनि पाठक्रियलो कर्तगा विनबडुचुन्न देवदत्तुनकु, पाकमुकॊरकु वॆळ्लुट अनु क्रियकूड पाकनिर्माणमुन कनुकूलमेननु कारणमुचे —गमनक्रियलो (वॆळ्लुट अनु क्रियलो) कर्तृत्वमुनु कल्पिंचुट युक्त मुकादुकदा!
+a
 </details>
 
 <details><summary>मूलम्</summary>
@@ -517,13 +479,6 @@ When a statement is made such as "He who desires to eat should go to the house o
 
 When it is said, “One desirous of a meal, must go to Devadatta’s house”, the man desirous of a meal is brought into connection with the action of going to Devadatta’s house as the agent of that action, and therefore, we understand, even if it was not understood before, that going to Devadatta’s house is the means of securing a meal.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमु:- शेषशेषभावमनगा अन्नि चोटलंदुनु इदिये ( अनगा यी क्रिंद निरूपिंपबडिनदनि तात्पर्यमु) परमैन वस्तुवु
-
-382
 </details>
 
 <details><summary>मूलम्</summary>
@@ -576,13 +531,6 @@ It is not proper on the part of the Mimamsaka to attribute, to a person describe
 
 Such is the case in the present instance also.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-वेदार्थ संग्रहः
-
-नकु गॊप्पतनमुनु कल्गिंपवलयुननु कोरिकतो परिग्रहिंपबडुट अनुनदिये देनिकि स्वरूपमो अदिये शेषमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -674,8 +622,7 @@ Further, one who is associated in the injunction with one action, as its agent, 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-परवस्तुवु शेषि. फलमुनु पुट्टिंपवलयुननु कोरिकचेतने यागादि क्रिययु, दानि गुरिंचिन प्रयत्नमु परिग्रहिंप दगिनवगुचुन्नवि. यागादिक्रियनु सिद्धिंपचेय वलयुननु
-कोरिकचे इतरमैन दंतयु (यागमुनु सिद्धिंपजेयुनदंतयु) परिग्रहिंपदगिन दगुनु. ईविधमुगा 'गर्भदासुडु' (सेवकुडु) मुन्नगुवारु कूड तमकु आश्रयभूतु डैन (यजमानरूपुडगु) पुरुषुनकु गॊप्पदनमुनु कल्गिंपवलयुननिये ग्रहिंपबडुचुन्नारु. इट्लु ग्रहिंपबडुटये वारि स्वरूपमु. ई विधनु:ग ईश्वरुनियंदु अतिशयमुनु (उत्कर्षनु) कल्गिंपवलयुननु कोरिकचे परिग्रहिंप बडुटये जीव_जडात्मकमगु समस्त नित्यानित्यवस्तुवुयॊक्क स्वरू पमु. कनुक समस्तमु (जीवजडात्मक नित्यानित्य प्रपंचमंतयु) ईश्वरुनकु शेषमैनदि. (ईश्वरुनकतिशयमुनु कल्गिंचुनदि). सम स्तमुनकु नियामकुडैन परमात्म शेषि. 'सर्वमुनु तन वशमं दुंचुकुन्नवाडै अंतटिकि ईश्वरुडैनवाडु' (बृह. 6-4-22) 'विश्व मुनकंतटिकीनि पालकुडैनवानिनि' (महा. ना.) मुन्नगुनदि चॆप्प बडिनदि. दीनिवलन‘कृतिचे साधिंपबडुनदै एदि प्रधानमो अदिये कार्यमनि चॆप्पबडुचुन्नदि' अनुनी विषयमु (मीमांसक विषय मु) मारुमाटाडक श्रद्धाळुवुलै विनुवारिलो मात्रमे अंदगिंचुनु. (युक्ति परुललो अंदगिंपदनि तात्पर्यमु.)
+मू॰ नहि क्रियांतरं प्रतिकर्तृतया श्रुतस्य क्रियांतने कर्तृत्वकल्पनं युक्तम् | 'यजेत' इतिहि यागकर्तृ तया श्रुतस्य बुद्दा कर्तृत्वकल्पनं क्रियते। बुद्धेश कर्तृत्वकल्पन मेवहि नियोज्यत्वम्| यथो क्रम्-'नियो ज्यः सच कार्यंयः स्वकीयत्वेन बुद्ध्यते, इति, यष्टृ त्वानुगुणं तद्बोद्दृत्वम् इतिचेत्, 'देवदत्त पचेत्' इति पाककर्तृतयाश्रुतस्य देवदत्तस्य पाकार्थगमनं पाकानु गुणमिति गमने कर्तृत्वकल्पनं नयुज्यते।
 </details>
 
 <details><summary>मूलम्</summary>

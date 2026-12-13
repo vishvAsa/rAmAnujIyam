@@ -1555,6 +1555,14 @@ Therefore, the Highest Person Himself, who is possessed of unsurpassable splendo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इसकी महिमा पुरुष नाम से भी महान है,
+</details>
+</details>
+
 <!-- TRANSLATION-SKIPPED -->
 
 <details><summary>मूलम्</summary>
@@ -1577,6 +1585,14 @@ Therefore, the Highest Person Himself, who is possessed of unsurpassable splendo
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसके एक चरण में विश्व के समस्त भूत हैं तथा तीन अमृतमय चरण द्यलोक में व्याप्त हैं। "
+</details>
+</details>
 
 <!-- TRANSLATION-SKIPPED -->
 
@@ -1674,6 +1690,10 @@ Therefore, the Highest Person Himself, who is possessed of unsurpassable splendo
 
 Him who in the former passage is called four-footed, we know to have an extraordinarily beautiful shape and colour-
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+इस वाक्य के प्रतिपादित चतुष्पद परं पुरुष का ही "
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1712,7 +1732,7 @@ And the Highest Person is declared to have four feet in this passage,-"Such is H
 
 <details><summary>ललित-कृष्णः</summary>
 
-"इसकी महिमा पुरुष नाम से भी महान है, इसके एक चरण में विश्व के समस्त भूत हैं तथा तीन अमृतमय चरण द्यलोक में व्याप्त हैं। " इस वाक्य के प्रतिपादित चतुष्पद परं पुरुष का ही "आदित्यवर्ण ( ज्योतिर्मय ) अज्ञानातीत इस महापुरुष को जानता हूँ इस प्रकार अलौकिक वर्णन किया गया है। इससे ज्ञात होता है कि-- अप्राकृत रूप संपन्न ज्योति भी अलौकिक ही है। इसलिए निर्दोष ब्रह्म ही ज्योति शब्दवाची है ऐसा सिद्ध होता है।
+आदित्यवर्ण ( ज्योतिर्मय ) अज्ञानातीत इस महापुरुष को जानता हूँ इस प्रकार अलौकिक वर्णन किया गया है। इससे ज्ञात होता है कि-- अप्राकृत रूप संपन्न ज्योति भी अलौकिक ही है। इसलिए निर्दोष ब्रह्म ही ज्योति शब्दवाची है ऐसा सिद्ध होता है।
 </details>
 </details>
 

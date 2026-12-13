@@ -192,19 +192,19 @@ title = "०१ ईश्वरे दोषानुभवः"
 
 § 58. The third school[^225_253] assumes that the individual soul and Brahman are different-non-different: it follows that Brahman is identical with soul and that in the same way as Saubhari[^225_254] is different from himself and the Lord is different from His own incarnations, everyone is different from the Lord.
 [^225_253]: 253. School of Yadavaprakasa, S. sums up the difference between Bhaskara and Yadava: acidbrahmanos tu sarvasya brahmätmakatvaśruteh, nirmalatvādiśruter upādhyan- tarabhyupagame 'navasthänäcca bhedabhedau sväbhävikäv abhyupagatau bhaskaramate /yüdavaprakāśamate tu muktav api bhedanirdeśaśruter jivabrahmanos ca svabhävikäv abhimatāv iti bhidā.
-[^225_254]: 254. Saubhari, mythical person, reputed to possess 50 bodies at once to satisfy his 50 wives (drsyate hi saubhariprabhṛtinam aktimatām yugapad anekasarirapratipattiḥ, SBh. 1, 3, 26), of which he was the sole jiva (saubhariprabhṛtisu hy amaikatvenāneka- sariraprayuktasukhadipratisamdhanam ekasya dreyate, ib. 2, 1, 15 p. 434); for the story see VP. 4, 2, 66-133; BhP. 9, 6, 38-55. The purpose of saubharibhedavat as well of sud- vatārabhedavat is to exemplify identity in the guise of plurality: in spite of the seeming difference there is but identity: God is the individual soul.
+[^225_254]: 254. Saubhari, mythical person, reputed to possess 50 bodies at once to satisfy his 50 wives (drsyate hi saubhariprabhṛtinam aktimatām yugapad anekasarirapratipattiḥ, SBh. 1, 3, 26), of which he was the sole jiva (saubhariprabhṛtisu hy amaikatvenāneka- sariraprayuktasukhadipratisamdhanam ekasya dreyate, ib. 2, 1, 15 p. 434); for the story see VP. 4, 2, 66-133; BhP. 9, 6, 38-55. The purpose of saubharibhedavat as well of sud- vatārabhedavat is to exemplify identity in the guise of plurality: in spite of the seeming difference there is but identity: God is the individual soul. This leads consequently to the conclusion that the defects inherent in the jīvas are also His.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-Noter-According to the Sankhya system, there are 25 reals or (tattvas) beginning with prakrili or matter in its un-evolved state and ending with purusha or the individual self. Prakriti evolves into mahat, the next to evolve is akankara, which is one of the evolutes from primordial matter. It is this ahankara that is referred to above. The word akankara also means egeism or [[97]] arrogance, but this has nothing to do with the ahankara referred to in the text above. The Vedantins adopt such of the conventions of the Sankhyas as are not in conflict with their system. Note:- The eleven senses; five Jnarendriyas or senses affording knowledge, viz sight, hearing, touch, karmendriyas or senses used in action, smell and taste; live viz, speech, hand, foot, arms, thh organ of reproduction; the cleventh sense is the mind. Refutation of Yadavaprakasa's Bhedabheda. Note; -In Yadavaprakasi's system as in Bhaskara's, the world is real, the Scripture is not illusory error. The Bhaskarites hold that the Jiva becomes Brahman in moksha (when freed from Upadhi) and that the difference between them (during sumsara) is due to upadhi. By nature or in reality, they are not different from each other. The difference is merely due to Upadhi. In regard to achit or nonsentient things and Brahman, both difference and non-difference are natural svabhavika. Yadavaprakasa, on the other hand, holds that a portion (or sakti) of Brahman changes or evolves into the individual self and that, even in moksha, the individual self remains different from Brahman. So, both difference and non-difference between chit and Brahman are natural as between achit and Brahman.
+Noter-According to the Sankhya system, there are 25 reals or (tattvas) beginning with prakrili or matter in its un-evolved state and ending with purusha or the individual self. Prakriti evolves into mahat, the next to evolve is akankara, which is one of the evolutes from primordial matter. It is this ahankara that is referred to above. The word akankara also means egeism or [[97]] arrogance, but this has nothing to do with the ahankara referred to in the text above. The Vedantins adopt such of the conventions of the Sankhyas as are not in conflict with their system. Note:- The eleven senses; five Jnarendriyas or senses affording knowledge, viz sight, hearing, touch, karmendriyas or senses used in action, smell and taste; live viz, speech, hand, foot, arms, thh organ of reproduction; the cleventh sense is the mind. Refutation of Yadavaprakasa's Bhedabheda. Note; -In Yadavaprakasi's system as in Bhaskara's, the world is real, the Scripture is not illusory error. The Bhaskarites hold that the Jiva becomes Brahman in moksha (when freed from Upadhi) and that the difference between them (during sumsara) is due to upadhi. By nature or in reality, they are not different from each other. The difference is merely due to Upadhi. In regard to achit or nonsentient things and Brahman, both difference and non-difference are natural svabhavika. Yadavaprakasa, on the other hand, holds that a portion (or sakti) of Brahman changes or evolves into the individual self and that, even in moksha, the individual self remains different from Brahman. So, both difference and non-difference between chit and Brahman are natural as between achit and Brahman. In the third view (that of Yadavaprakasa) it is maintained that the individual self and Brahman are both really different and non-different. If so, the individual self is different from Brahman only to the extent that Saubhari's many bodies taken by him at the same time were different from one another (i. e) having only one soul among them), and in the same way as the several avatars of Iswara (Vishnu) were different from one another (all of them having, however, the quality of being Iswara).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-The third standpoint also maintains that there is both identity and difference between Brahman and the jiva. The position is similar to that of the sage Saubhari, said to have been embodied in several bodies simultaneously.
+The third standpoint also maintains that there is both identity and difference between Brahman and the jiva. The position is similar to that of the sage Saubhari, said to have been embodied in several bodies simultaneously. It is also similar to that of God in relation to his multiplicity of incarnations.
 
 </details>
 
@@ -247,19 +247,13 @@ The third standpoint also maintains that there is both identity and difference b
 
 <details><summary>Van Buitenen</summary>
 
-This leads consequently to the conclusion that the defects inherent in the jīvas are also His.
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-In the third view (that of Yadavaprakasa) it is maintained that the individual self and Brahman are both really different and non-different.
+In other words: the view that God Himself constitutes, in His essence, the various creatures gods, men, brutes, plants etc, declares that God is identical with these creatures in essence.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-It is also similar to that of God in relation to his multiplicity of incarnations.
+The explanation of the school is that God himself, in his own essential nature exists as the individual selves of the various species— gods, men, animals and plants and so on.
 
 </details>
 
@@ -376,25 +370,14 @@ In that case, the evils attaching to the individual selves would affect the supr
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-In other words: the view that God Himself constitutes, in His essence, the various creatures gods, men, brutes, plants etc, declares that God is identical with these creatures in essence.
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-If so, the individual self is different from Brahman only to the extent that Saubhari's many bodies taken by him at the same time were different from one another (i. e) having only one soul among them), and in the same way as the several avatars of Iswara (Vishnu) were different from one another (all of them having, however, the quality of being Iswara).
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-The explanation of the school is that God himself, in his own essential nature exists as the individual selves of the various species— gods, men, animals and plants and so on.
-
-</details>
-
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- “मरि, कुंड, मुंत मुन्नगु वस्तुवुलकु उपयोगिंपबडनि मट्टियँदु_'नीटिनि दॆच्चुट' मुन्नगु पनुलॆट्लु लेवो अट्ले देवतलु, मनुष्युलु मुन्नगु जीवुलुगा उपयोगिंपबडनि ईश्वरुडु-सर्वज्ञुडु, सत्यसंकल्पत्वमु मुन्नगु गुणमुलकु स्थानमैनवाडु —" अनियन्नचो, सत्यमु! आ ईश्वरुडे ऒक अंश मुनु पुरस्करिंचुकॊनि कल्याणगुणमुलकु आश्रयमैनवाडु, आयने वेरॊक अंशमुनु पुरस्करिंचुकॊनि निंद्यमुलैन गुणमुलकु आश्र यमैयुन्नाडु अनि चॆप्पिनट्लैनदि. रॆंडु अंशमुलुसु (जीवादु तॆलुगा उपयोगिंपबडिन ईश्वरांशमु - अट्लुग उपयोगिंपबडनि ईश्वरांशमु अनु रॆंडुनु) समानमुग ईश्वरत्वमुतो कूडिन वे
+
+कदा!
+
+I
+मू॥ "द्वावंशा व्यवस्थितो इतिचेत्. कस्तेनलाभःः एकस्यैव एकांशेन—नित्यदुःखित्वात् अंशांतरेण सुखित्वमपी न ईश्वरत्वाय - कल्पते यथा देवदत्तस्य एकस्मिन् हस्ते चंदनसंकानु लेपः --- केयूरकटकांगुलीयकालं- कारः, एतस्यैव अन्यस्मिन् हस्ते मुद्गराभिघातः काला- नलज्वालानुप्रवेशश्च, तद्वदेव ईश्वरस्यस्यात्, इति- ब्रह्माज्ञानपक्षादपि पापियान् अयं भेदाभेदपक्षः, अपरिमितदुःखस्य पारमार्थिकत्वात्, संसारिणामनन्त - त्वेन दुस्त रत्वाच्च।
 
 वेदार्थ संग्रहमु
 > > > > > > > > > > > > > 231
@@ -510,13 +493,6 @@ But the various uses to which the many products of one lump of clay are put are 
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमु:- “मरि, कुंड, मुंत मुन्नगु वस्तुवुलकु उपयोगिंपबडनि मट्टियँदु_'नीटिनि दॆच्चुट' मुन्नगु पनुलॆट्लु लेवो अट्ले देवतलु, मनुष्युलु मुन्नगु जीवुलुगा उपयोगिंपबडनि ईश्वरुडु-सर्वज्ञुडु, सत्यसंकल्पत्वमु मुन्नगु गुणमुलकु स्थानमैनवाडु —" अनियन्नचो, सत्यमु! आ ईश्वरुडे ऒक अंश मुनु पुरस्करिंचुकॊनि कल्याणगुणमुलकु आश्रयमैनवाडु, आयने वेरॊक अंशमुनु पुरस्करिंचुकॊनि निंद्यमुलैन गुणमुलकु आश्र यमैयुन्नाडु अनि चॆप्पिनट्लैनदि. रॆंडु अंशमुलुसु (जीवादु तॆलुगा उपयोगिंपबडिन ईश्वरांशमु - अट्लुग उपयोगिंपबडनि ईश्वरांशमु अनु रॆंडुनु) समानमुग ईश्वरत्वमुतो कूडिन वे
-
-कदा!
-</details>
-
 <details><summary>मूलम्</summary>
 
 एकस्यैवानेकांशेन नित्यदुःखित्वाद् अंशान्तरेण सुखित्वम् अपि नेश्वरत्वाय कल्पते । 
@@ -619,12 +595,6 @@ If they reply, "The two parts are distinguished or differentiated from each othe
 
 If you say that the two parts of God are distinct and that there is no overlapping, we ask, ‘What is the gain thereby? ’ When the same person is eternally miserable in one part, his being happy in a different part, cannot raise him to the status of the supreme Godhead. Suppose one, Devadatta, has one of his arms bedecked with superfine jewels and perfumed and anointed with sandal paste, while the other arm is hammered and placed in deadly flames. Such is the predicament of God in this theory. In the final estimate, this theory of identity and difference is more unholy than even the view that ascribes nescience to Brahman; for the unlimited sorrow of transmigratory existence is taken as real and that transmigratory existence will never cease as an infinite number of individual selves are posited.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-I
-मू॥ "द्वावंशा व्यवस्थितो इतिचेत्. कस्तेनलाभःः एकस्यैव एकांशेन—नित्यदुःखित्वात् अंशांतरेण सुखित्वमपी न ईश्वरत्वाय - कल्पते यथा देवदत्तस्य एकस्मिन् हस्ते चंदनसंकानु लेपः --- केयूरकटकांगुलीयकालं- कारः, एतस्यैव अन्यस्मिन् हस्ते मुद्गराभिघातः काला- नलज्वालानुप्रवेशश्च, तद्वदेव ईश्वरस्यस्यात्, इति- ब्रह्माज्ञानपक्षादपि पापियान् अयं भेदाभेदपक्षः, अपरिमितदुःखस्य पारमार्थिकत्वात्, संसारिणामनन्त - त्वेन दुस्त रत्वाच्च।
 </details>
 
 <details><summary>मूलम्</summary>

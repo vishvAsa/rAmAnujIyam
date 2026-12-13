@@ -67,17 +67,6 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-नदि.
-
-314
-वेदार्थ संग्रहः
-
-ई वाक्यमु केवलमु परमात्मस्वरूपमुनु (परतत्त्वमु नु) प्रतिपादिंचिनदेकानि, इतरमैन अंशमेदियु इच्चट विधिंप बडुटलेदु. ई वाक्यमंदु प्रतिपादिंपबडि अंदरिकंटे उत्कृष्टमै युंडिन परब्रह्ममुनकु संबंधिंचिन उपाननमु मुन्नगुनदि ‘ब्रह्मविदाप्नो तिपरम्' (ब्रह्ममुनुपासिंचिनवाडु ब्रह्ममुनु पॊंदुनु) इत्यादि वाक्यमुलंदु विधिंपबडुचुन्नदि.
-विवरणमु:- श्रुतिवचनमुललो कॊन्नि चोटुलंदु नारायणुडु, मरिकॊन्नि चोटुलंदु शिवुडु, कॊन्नि चोटुलंदु ब्रह्म परतत्त्वमुलु गा प्रतिपादिंपबडुचुन्नट्लु कनबडुचुन्नदिकनुक नारायणुडे वर तत्त्वमनि निश्चयिंचुट ऎट्लु कुदुरुनु? अनि पूर्वपक्षाशयमु. दीनिकि समाधानमुग भिन्नभिन्न वेदशाखलकु चॆंदिन वाक्यमुल नुदा हरिंचि नाटियन्नि टिचेतनु प्रतिपादिंपबडु परतत्त्वमु श्रीमन्ना रायणुडेननि भगवद्रामानुजुलु निरूपिंचिनारु.
-</details>
-
 <details><summary>मूलम्</summary>
 
 यम् अन्तः समुद्रे कवयो वयन्तीत्यादि 
@@ -135,6 +124,11 @@ No one rules over Him. He, indeed, is greatly famous (as the creator and protect
 
 To explain: On the authority of the aphorism ‘That from which the creation etc. of this universe proceed is Brahman (Brh. Ar. 1, 1, 2)’ and the text ‘That from which all these creatures are born ‘ that in which they all subsist and that into which they all enter, enquire into that and that is Brahman (Tai. 111, 2)’, we make out that cause of the creation etc. of the world is Brahman.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ "यमन्तः समुदे कवयोपयन्ति' इत्यादि, "नैन-- 'मूर्थ्वं नतिर्यंचं, नमध्ये परिजग्रथत् , नतस्येशॆ- कश्चन तस्यनाम महद्यशः। नसंदृशे तिष्ठतिरूपमस्य, नचक्षुषा पश्यति कश्चनैनम्| हृदामनीषा मनसाभि क्लुप्तो, यएनं विदुरमृतास्तेभवनि " इति सर्वस्मात् परत्वम् अस्य प्रतिपाद्य, "नतस्येशेकर्चन" इति, तस्मात् परं किमपिन विद्यते इतिच प्रतिषिध्य, "अदभ्यः
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -380,6 +374,16 @@ He sees all things; He looks after the welfare of the Universe; The Universe is 
 
 The same truth is conveyed in another branch of the text, ‘All this was atman only in the beginning and nothing else was there (Ai. 1)’. This brings out that atman itself was described in the other two sections as ‘sat’ and ‘Brahman’. Similarly in another text it is said, ‘Only Narayana existed, neither Brahma, nor Isana, nor the sky and earth (Mahopanisad, 1, 1)’. The culminating inference is that Narayana himself has been described in the other sections by the terms ‘sat’, ‘Brahman’ and ‘atman’ all of which are applied to the ultimate cause.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+312
+वेदार्थ संग्रहः
+
+संभूतो हिरण्यगर्भइत्यष्टा" इति, तेन एकवाक्यतां गमयति; तच्च महापुरुषप्रकरणम्-"ह्रीश्च तेलक्ष्मी- श्च सत्न्या" इति नारायण एवेतिद्योतयति।
+
+मात्मनुपासिंचिनवारु अमृतत्वमुनु पॊंदुदुरु. (मुक्तुलगु दुरु) ' (महा. ना. 10) अनि. अंतटिकंटॆनु आ परब्रह्ममे गॊप्पदनि प्रतिपादिंचि, 'आतनि नॆव्वडु नियमिंपजालडु' (नत स्येशि कश्चन) अनि आ परमात्मकंटॆ गॊप्पदि वेरेमियुलेदनि निषेधिंचि, 'अद्भ्यः संभूतः हिरण्यगर्भ इत्यष्टा' अनि आरंभिंचि चॆप्पबडिन ऎनिमिदि ऋक्कुलकुनु पूर्वमुचॆप्पबडिन ऋक्कुलतो एकवाक्यतनु (ऒके अर्थमुनु अनगा श्रीमन्नारायणुनि बोधिंचुटने सूचिंचु चुन्नदि. इदि महापुरुषुनि बोधिंचु प्रकरणमु- 'नीकु ह्री अनु पेरुगल भूदेवियु, श्रीदेवियु पत्नुलु' (ह्रीश्चते लक्ष्मीश्चपत्न्यौ) अनुवाक्यमु नारायणुडेननि स्फुरिंपजेयुचुन्नदि.
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>

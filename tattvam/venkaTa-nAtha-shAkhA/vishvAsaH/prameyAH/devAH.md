@@ -9,6 +9,33 @@ title = "देवाः"
 ईश्वरत्वम् अन्यत्र [व्याख्यातम्](../jIvAnAM_sheShatvam) ।  
 लक्ष्मी-सहितो विष्णुर् एवेश्वरो, देवा अन्ये जीवा एव।  
 
+#### ईश्वरानेकत्व-सामञ्जस्यम्
+"अनेनेश्वर-द्वित्वम् कलहकारणम् भवती"ति तॆन्नाचार्याः केचिद् आक्षिपन्ति युक्त्या -  
+किञ्च द्वित्वमात्रं न कलहकारणम् - विरसताऽपि स्याद् इति परिहारः।  
+तद् इदं वेङ्कटनाथार्येण तत्र तत्रोक्तम् (चतुश्-श्लोकी-व्याख्यानादौ)।  
+आक्षेपान्ताराण्य् [अन्यत्र](../lokAchAryAdibhyo_bhedaH) परिहृतानि। 
+
+There is no rule that all these attributes can reside in only one supreme being. There can be multiple supreme beings - as long as they are in perfect harmony.
+
+यथा जीवानाम् बहुत्वे सविशेषस्य +अद्वैतस्य न हानिः,  
+ईश्वरानेकत्वे ऽपि तथा।   
+
+ईश्वर-शब्दस्यैकवचनेन निर्देश ईश्वरजात्य्-अपेक्षया -  
+गौश् चतुष्पाद् इत्यत्र यथा।
+
+shAstra-s naturally declare that the _class_ of supreme beings (Ishvara-tattva) is one in number. They don't say that this class has only one member.
+
+When one says "jIva is subservient to Ishvara", or "Horse is larger than frog", they are talking about classes (jAti), rather than particular individuals (vyakti).
+
+
+
+#### परस्परं स्वरूप-निरूपणम्
+श्रीमत्त्वं नारायण-स्वरूप-निरूपक-धर्मं मन्यते पराशरभट्टो गुणरत्नकोशे - घटे घटत्वम् इव,  
+नोपलक्षणमात्रम् - केदारे बक इव।  
+ततो हि वेदेषु न पृथग् उल्लेखः।  
+तद् इदं वेङ्कटनाथार्येण तद्-व्याख्यातृभिश् च रहस्यत्रयसारे साधु प्रतिपादितम्।  
+
+### लक्ष्मीः
 #### लक्ष्म्याम् आकराः
 लक्ष्मी-विषये पूर्वाचार्य-विचारा अत्र विद्यन्ते 
 
@@ -94,10 +121,10 @@ title = "देवाः"
 </details>
 
 #### ब्रह्मत्वम्
-सपत्नीक एव नारायणः कारणमिति सर्वसम्मतम्।  
+सपत्नीक एव नारायणः कारणम् इति सर्वसम्मतम्।  
 तर्हि लक्ष्म्या अपि कारणत्वम् उक्तमेव खलु?  
 ब्रह्मणि कारणे सति, लक्ष्म्या अपि ब्रह्मत्वं सिध्यत्य् एव।  
-यज्ञे पत्न्य् अपि करोति, पतिरपि - द्वयोर्  अपि यज्ञ-कारणत्वम् अस्ति।  
+यज्ञे पत्न्य् अपि करोति, पतिर् अपि - द्वयोर्  अपि यज्ञ-कारणत्वम् अस्ति।  
 "शक्तिमात्रम् अस्ति, न करणम्" इति न।
 
 कुमार-वरदेनोक्तम् - 
@@ -132,6 +159,8 @@ title = "देवाः"
 प्राप्यत्वम् अत्रेत्य् आरभ्य नोक्त-शङ्कावकाशः इत्य्-अन्तेन,  
 स्त्रीत्व, पत्नीत्व-पति-पारार्थ्यादिभिर् आरभ्य युज्यते इत्य् अन्तेन वाक्येन च  
 क्रमेण +++(लक्ष्म्याम्)+++ ब्रह्म-लक्षण--जगत्-कारणत्व-प्रयुक्त- -कृत्स्न-व्यापार-कर्तृत्व--परम-प्राप्यत्व--निग्रह-कर्तुत्व- -तत्-तत्-फलोपधानाद्य्-अनङ्गीकारस्य, पुरुष-कारत्व--शेषत्वादेर् अङ्गीकारस्य च स्फुटतरं प्रतिपादनात् ॥ 
+
+
 
 #### निग्रह-नैय्यून्यम्
 "निग्रहो लक्ष्म्या नास्ती"ति केचेत्।  
@@ -211,12 +240,29 @@ title = "देवाः"
 इति पराशरभट्टः। 
 </details>
 
+#### उभयेच्छा-कारित-गौणता
+shAstra states AnurUpyam of the diva-dampatI, well beyond that between nityas and them. Barring explicitly stated constraints (such as gender, role), there is no reason to constrict this AnurUpya in the case of the choice. So, by the principle of parsimony, we refuse to fabricate an assymetry there.
+
+Further there are suggestions aplenty that her restraint is entirely voluntary. For example, "… **तपसश् चानुपालनात्** न त्वां कुर्मि दशग्रीव भस्म भस्मार्ह तेजसा".
+
+एवं लक्ष्म्या भगवच्-छरीरत्वं सिद्धम् एव। 
+
+##### शरीरत्वम्
+नारायणापेक्षया लक्ष्म्याः शेषत्वे सति,  
+शरीरत्वम् अप्य् अस्ति।  
+रामानुजाद्य्-उक्त-शरीर-लक्षणेनापि सङ्गच्छते। [TW](/rAmAnujIyam/content/tattvam/venkaTa-nAtha-shAkhA/vishvAsaH/prameyAH/jIvAnAM_sheShatvam)
+
+> शरीरं च हरेरस्मि
+
+इति च लक्ष्मी-तन्त्रे ५०.८०।  
+
+शरीरत्वेऽपि न शरीरि-व्याप्ताव् इह निषेधः कश्चन। व्याप्तिलक्षणं भिन्नम्, शरीर-लक्षणम् भिन्नम्।
+
 
 #### व्याप्तिः
 अधो दर्शितैर् वचनैः, यत्र यत्र नारायण उच्यते, तत्र तत्र श्रीर् अप्य् उच्यत एव (न तु गरुड-विष्वक्सेनादयः)।  
 
-अतो  
-यत्र विष्णोर् विभुत्व-प्रभुत्वाद्य्-उक्तम्,  
+अतो यत्र विष्णोर् विभुत्व-प्रभुत्वाद्य्-उक्तम्,  
 तत्र सापि ग्राह्या, नेतरय्  
 इति खलु सिध्यति?
 
@@ -265,39 +311,6 @@ title = "देवाः"
 > "अनन्या राघवेणाहं  
 भास्करेण प्रभा यथा", 
 
-
-#### ईश्वरानेकत्व-सामञ्जस्यम्
-"अनेनेश्वर-द्वित्वम् कलहकारणम् भवती"ति तॆन्नाचार्याः केचिद् आक्षिपन्ति युक्त्या -  
-किञ्च द्वित्वमात्रं न कलहकारणम् - विरसताऽपि स्याद् इति परिहारः।  
-तद् इदं वेङ्कटनाथार्येण तत्र तत्रोक्तम् (चतुश्-श्लोकी-व्याख्यानादौ)।  
-आक्षेपान्ताराण्य् [अन्यत्र](../lokAchAryAdibhyo_bhedaH) परिहृतानि। 
-
-There is no rule that all these attributes can reside in only one supreme being. There can be multiple supreme beings - as long as they are in perfect harmony.
-
-यथा जीवानाम् बहुत्वे सविशेषस्य +अद्वैतस्य न हानिः,  
-ईश्वरानेकत्वे ऽपि तथा।   
-
-ईश्वर-शब्दस्यैकवचनेन निर्देश ईश्वरजात्य्-अपेक्षया -  
-गौश् चतुष्पाद् इत्यत्र यथा।
-
-shAstra-s naturally declare that the _class_ of supreme beings (Ishvara-tattva) is one in number. They don't say that this class has only one member.
-
-When one says "jIva is subservient to Ishvara", or "Horse is larger than frog", they are talking about classes (jAti), rather than particular individuals (vyakti).
-
-
-
-#### परस्परं स्वरूप-निरूपणम्
-श्रीमत्त्वं नारायण-स्वरूप-निरूपक-धर्मं मन्यते पराशरभट्टो गुणरत्नकोशे - घटे घटत्वम् इव,  
-नोपलक्षणमात्रम् - केदारे बक इव।  
-ततो हि वेदेषु न पृथग् उल्लेखः।  
-तद् इदं वेङ्कटनाथार्येण तद्-व्याख्यातृभिश् च रहस्यत्रयसारे साधु प्रतिपादितम्।  
-
-#### उभयेच्छा-कारित-गौणता
-shAstra states AnurUpyam of the diva-dampatI, well beyond that between nityas and them. Barring explicitly stated constraints (such as gender, role), there is no reason to constrict this AnurUpya in the case of the choice. So, by the principle of parsimony, we refuse to fabricate an assymetry there.
-
-Further there are suggestions aplenty that her restraint is entirely voluntary. For example, "… **तपसश् चानुपालनात्** न त्वां कुर्मि दशग्रीव भस्म भस्मार्ह तेजसा".
-
-एवं लक्ष्म्या भगवच्-छरीरत्वं सिद्धम् एव। 
 
 ### नित्य-सूरयः
 तेषु गरुडानन्त-निभास् तु नित्य-सूरयो  

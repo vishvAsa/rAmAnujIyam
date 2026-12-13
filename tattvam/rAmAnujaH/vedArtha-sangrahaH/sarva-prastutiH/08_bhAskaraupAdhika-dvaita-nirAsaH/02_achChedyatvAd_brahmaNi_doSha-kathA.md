@@ -58,13 +58,13 @@ title = "०२ अच्छेद्यत्वाद् ब्रह्मण
 
 <details><summary>rAjagopAla</summary>
 
-In the same way, the faults and imperfections of the individual self (Jiva) who is marked off from the rest (of Brahman) by the differences due to the Upadhis may not affect Brahman".
+The Bhaskarites might defend their position by saying "Ether (akasa) is all - pervasive, but the ether confined to a pot and the like is looked upon as different from the allpervasive ether elsewhere and as possessing different attributes; neither the good qualities nor the bad qualities in the ether within the pot become associated with the extensive ether elsewhere. In the same way, the faults and imperfections of the individual self (Jiva) who is marked off from the rest (of Brahman) by the differences due to the Upadhis may not affect Brahman".
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-The merits or defects pertaining to the limited space do not affect the universal space. Even so is the case in the present context.
+(Objection): It may be argued that the universal space is different from space conditioned by a jar, because the latter is limited. There is thus a difference between universal space and the limited space contained in a jar. The merits or defects pertaining to the limited space do not affect the universal space. Even so is the case in the present context.
 
 </details>
 
@@ -75,6 +75,15 @@ The merits or defects pertaining to the limited space do not affect the universa
 
 "यथा, घटाकारा देशि परिच्छिन्नतया महाकाशाद्वै लक्षण्यं, परस्पर भेदश्चदृश्यते, तत्प्रस्थाः दोषाः गुणावा अनवच्चिन्ने महाकाश् नसंबध्यस्ते, एवम् उपा - धिकृतभेदप्यवस्थिताः जीवगताः दोषाः अनुसहिते परे-- ब्रह्मणि नसंबध्यने " इतिचेत् नैतदुपपद्यते। निरव यवस्य आकाशस्य अनवच्छेद्यस्य घटादिखिः छेदासंभ_ वात्, तेनैवाकाशन घटादयः संयुक्ता इति, ब्रह्म णोऒस्यच्छेद्यत्वात् ब्रह्मैव उपाधिसंयुक्तंस्यात् |
 2
+
+वेदार्थ संग्रहः
+
+नुन्न -जीवुलयंदलि दोषमुलॆव्वियु, उपाधिसंबंधमॆंतमात्रमु लेनि परब्रह्ममंदु तगुलुकॊनवु.'-अनियन्न चो— इदि कुदरदु. ऎट्टि अवयवमुलु लेनि दै मुक्कलुगा परिमितत्वमुनु (अंशमुलनु) कल्पिंचुटकु वीलुकानि, आकाशमुनकु घटमु मुन्नगु वस्तुवुलचे भागमुल कल्पिंचुट कुदरदुकदा! कनुक, अट्टि आकाशमुतोडने घटमु मुन्नगु वस्तुवुलु दग्गरगा चेरियुन्नवनि चॆप्पवलसियुन्नदि, कनुक परब्रह्ममुकूड (आकाशमु वलॆने) उपाधुलचे विभजिंचुट कवकाशमुलेनिदिकनुक, ब्रह्ममुनके (देहादि) उपाधुलयॊक्क सं सर्गमु एर्पडवलसियुंडुनु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इक्कड घटादि वस्तु प्रदेशमुलचे परिच्छिन्नमु लैन (परिमितत्वमुनु पॊंदिन) आकाशमुल वंटिवारु जीवुलुकागा, उपाधुल संबंधमॆंतमात्रमु लेनि 'महाकाशमु' वंटिदि पर ब्रह्ममु. परिच्छिन्न प्रदेशमुलंदलि आकाशमुलंदुगल गुणदोष मुलु महाकाशमुनकु अंटनट्ले, ब्रह्ममंदु देहाद्युपाधुल सं बंधमुचे नेर्पडिन विभिन्न जीवुलंदुगल दोषगुणमुलु, उपाधि सं बंधमुलेनि ब्रह्ममंदु अंटवनि पूर्वपक्षतात्पर्यमु. ई घटा काश दृष्टान्त समन्वयमुनु शांकरमत विवेचन संदर्भमुन 'अवच्छेद’वादमुनु विवरिंचुनप्पुडु चूपिंचुट जरिगिनदि. 50, 51 पुटलु चूडनगुनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -132,7 +141,8 @@ The merits or defects pertaining to the limited space do not affect the universa
 
 <details><summary>Van Buitenen</summary>
 
-Similarly, the defects inherent in the embodied soul, which is set apart and determined by diver- sity brought about by adjuncts, do not affect the Supreme Brahman, i.e the Brahman that is not subjected to adjuncts. This proves nothing. It is not possible to cut the indivisible main space off from the jug etc for it cannot be divided up; so that the jug remains connected with the main space itself.
+Similarly, the defects inherent in the embodied soul, which is set apart and determined by diver- sity brought about by adjuncts, do not affect the Supreme Brahman, i.e the Brahman that is not subjected to adjuncts. This proves nothing. It is not possible to cut the indivisible main space off from the jug etc for it cannot be divided up; so that the jug remains connected with the main space itself. [^222_240] Similarly it would follow that since Brahman cannot be cut off, He would remain connected with the adjuncts in his entirety.
+[^222_240]: 240. In other words: the finite character of the space enclosed in a jug cannot be separated from the main space: the main space contains the finitized extent so that, in its entirety, the main space is restricted: it can never transcend this extent. -But the particular place in space connected with the jug differs from all other places in space.
 
 </details>
 
@@ -144,7 +154,7 @@ If it is so so stated, it cannot be considered convincing. Ether akasa is not a 
 
 <details><summary>rAghavAchAr</summary>
 
-The imperfections belong to the individual self, whose distinction from all else is determined by the limiting adjunct. The unconditioned Brahman is free from these imperfections. (Reply): We answer that the explanation is not correct — Space being part less and non composite, cannot be divided. The limiting conditions like the jar cannot break it up into parts. Therefore the universal space itself is in conjunction with the conditions like the jar.
+The imperfections belong to the individual self, whose distinction from all else is determined by the limiting adjunct. The unconditioned Brahman is free from these imperfections. (Reply): We answer that the explanation is not correct — Space being part less and non composite, cannot be divided. The limiting conditions like the jar cannot break it up into parts. Therefore the universal space itself is in conjunction with the conditions like the jar. Similarly Brahman being invisible, the limiting conditions must condition Brahman itself.
 
 </details>
 
@@ -154,6 +164,14 @@ The imperfections belong to the individual self, whose distinction from all else
 
 'एविधमुग, घटमु मुन्नगु प्रदेशमुलंदु परिमितमै युन्न आकाशमुनकु, इट्टि प्रदेश परिमितिलेनि 'महाकाशमु' कंटॆ विलक्षणत्वमु ऒकदानिकंटॆ मरियॊकटि (घटाकाशमुकंटॆ महाकाश मु_महाकाशमुकंटॆ घटाकाशमु) भिन्नमुलैयुंडुट कनुपिंचु चुन्नदो, घटादिप्रदेशमुलचे परिमितमुगानुन्न आकाशमुनंदुगल दोषमुलुगानि, गुणमुलुगानि, ऎट्टि परिमितिलेनि महाकाशमुनंदु संबद्धमुलगुटलेदो, अट्ले (ब्रह्ममंदु) उपाधुलयॊक्क (शरीरादि जडवस्तु वुलयॊक्क) संबंधमुचे नेर्पडिन भेदमुलनुबट्टि नेरुवेरुग
 222
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मू॥ "घटसंयुक्ताकाशस्त्रदेशः
+अन्यस्मादाकाशस्त्रदेशाद् भिद्यते"--इतिचेत्, आकाशस्य एक न्यैवस्त्र देश भेदेन घटादि संयोगात्, घटादौगच्छति, तस्यचप्रदेशस्य अनियम इति, तद्वद्-ब्रह्मण्ये वस्त्र देश भेदानियमेन उपाधि संसर्गात्. उपाधौगच्चति संयुक्त वियुक्त ब्रह्मप्रदेश भेवाच्च ब्रह्मण्येवउपाधि संसर्गः क्षणेक्षणेबरीधो मोक्षर्च भवति इति सनः परिहसन्ति |
+वेदार्थ संग्रहमु
+223
 </details>
 
 <details><summary>मूलम्</summary>

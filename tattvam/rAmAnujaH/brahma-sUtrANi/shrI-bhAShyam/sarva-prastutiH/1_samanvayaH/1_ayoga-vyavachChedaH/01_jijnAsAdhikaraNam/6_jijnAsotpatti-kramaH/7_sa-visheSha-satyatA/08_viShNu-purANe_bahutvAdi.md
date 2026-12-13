@@ -5005,7 +5005,7 @@ Nor does the passage 'If there is some other (para) different (anya) from me,' &
 
 <details><summary>ललित-कृष्णः</summary>
 
-"यदि कोई दूसरी अन्य वस्तु भी है" इस वाक्य से भी आत्मैक्य प्रतीति नहीं होती 'यदि मुझसे अतिरिक्त कोई अन्य है, " इसकथन में
+"यदि कोई दूसरी अन्य वस्तु भी है" इस वाक्य से भी आत्मैक्य प्रतीति नहीं होती 'यदि मुझसे अतिरिक्त कोई अन्य है, " इसकथन में "अतिरिक्त" और "अन्य"'' शब्द का एक ही अर्थ में प्रयोग किया गया है,
 </details>
 </details>
 
@@ -5048,7 +5048,7 @@ In this passage also which begins with" If there were any other like me or any o
 
 <details><summary>ललित-कृष्णः</summary>
 
-"अतिरिक्त" और "अन्य"'' शब्द का एक ही अर्थ में प्रयोग किया गया है, जिससे ज्ञात होता है कि "अतिरिक्त शब्द, अपने से भिन्न आत्मवाची है। "अन्य" शब्द उस आत्मा का ज्ञानाकार रूप होने से, अन्याकारता ( असमानता) का प्रतिषेधक है। कहने का तात्पर्य यह है कि यदि मुझसे भिन्न कोई भी आत्मा मेरे आकार रूप ज्ञानाकार से भिन्न आकार का है तो वहाँ कहा जाएगा कि - " मैं इस आकार का" तथा "यह अन्य प्रकार के आकार का है।" सभी आत्माएं परमात्मा से अनुस्यूत - ज्ञानाकार होने से समान आकार वाली हों, ऐसा भी नहीं है [ज्ञानाकार होते हुए भी भिन्न-भिन्न वासनाओं से अभिभूत होने के कारण आत्माओं में पार्थक्य का व्यवहार होता है ]
+जिससे ज्ञात होता है कि "अतिरिक्त शब्द, अपने से भिन्न आत्मवाची है। "अन्य" शब्द उस आत्मा का ज्ञानाकार रूप होने से, अन्याकारता ( असमानता) का प्रतिषेधक है।
 </details>
 </details>
 
@@ -5092,6 +5092,10 @@ the sense of the passage thus is 'If there is some Self distinct from mine, and 
 <details><summary>रङ्ग-वरदौ (En)</summary>
 
 What is said is this:-"If some individual self other than my own self be of a different nature from intelligence which is my nature, then, it is possible to mention-I am of this nature, he is of a different nature.' But it is not seen to be so, because all (the individual selves) are wholly of the nature of intelligence, and are therefore undoubtedly alike in nature."
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+कहने का तात्पर्य यह है कि यदि मुझसे भिन्न कोई भी आत्मा मेरे आकार रूप ज्ञानाकार से भिन्न आकार का है तो वहाँ कहा जाएगा कि - " मैं इस आकार का" तथा "यह अन्य प्रकार के आकार का है।" सभी आत्माएं परमात्मा से अनुस्यूत - ज्ञानाकार होने से समान आकार वाली हों, ऐसा भी नहीं है [ज्ञानाकार होते हुए भी भिन्न-भिन्न वासनाओं से अभिभूत होने के कारण आत्माओं में पार्थक्य का व्यवहार होता है ]
 </details>
 </details>
 

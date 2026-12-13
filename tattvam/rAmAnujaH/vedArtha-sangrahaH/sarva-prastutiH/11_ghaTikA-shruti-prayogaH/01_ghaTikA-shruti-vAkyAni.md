@@ -179,13 +179,6 @@ By this same argument, the contention that sense perception apprehends mere exis
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-5. "योमृत्युमंतरे संचरन्, यस्यमृत्युः शरीरं, यंमृत्युः नवेद" "एष सर्वभूतान्त रात्मा अपहतपाप्मा दिव्योदेव एकोनारायणः"
-
-6. 'द्वासुपर्णा सयुजा सखाया
-</details>
-
 <details><summary>मूलम्</summary>
 
 यः पृथिवीम् अन्तरे संचरन् यस्य पृथिवी शरीरं यं पृथिवी न वेदेत्यादि 
@@ -221,8 +214,6 @@ One of them (the Jiva) eats the ripe fruit, while the other (the Supreme Self) s
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-समानं वृक्षं परिषस्वजाते
 
 > > > > तयोरन्यः पिप्पलं स्वाद्वति
 </details>
@@ -269,10 +260,14 @@ One of them (the Jiva) eats the ripe fruit, while the other (the Supreme Self) s
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनर्नन्नन्यो भिचाकशीति' (मुंडक 3-1-1)
+5. "योमृत्युमंतरे संचरन्, यस्यमृत्युः शरीरं, यंमृत्युः नवेद" "एष सर्वभूतान्त रात्मा अपहतपाप्मा दिव्योदेव एकोनारायणः"
 
 7. 'अंतःप्रविष्णशास्त्राजनानां सर्वात्मा' 8. 'तत्सृष्ट्वात देवानु प्राविशत्, तदनु प्रविश्य
 नच्च त्यच्च अथवत्' इत्यादि;
+
+6. 'द्वासुपर्णा सयुजा सखाया
+
+अनर्नन्नन्यो भिचाकशीति' (मुंडक 3-1-1)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -336,6 +331,8 @@ the fruit is the result of karma.
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+समानं वृक्षं परिषस्वजाते
 
 9. 'सत्यंच अनृतंच सत्यमभवत् '
 </details>
@@ -447,6 +444,8 @@ having entered into it, He became Sat, the individual self which remains ever th
 
 11. 'पृथगात्मासं प्र्रारितारंचमत्वा,
 स्त त स्तेनामृतत्व मेति ’
+
+16. 'ई सृष्टिलो भगवंतुनि सत्त्वगुण स्वभावमुचे नेये वस्तुवु सृजिंपबडुचुन्नदो अदियॆल्लनु सृजिंपबडुटकु कारणमैनदि श्रीहरि देहमे !' (विष्णु. पु. 1-22-38]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -547,11 +546,6 @@ having entered it It became present and yonder, true and untrue; [^228_274] By w
 
 (Taittiriya Upanisha:1.) "I will enter with the Jiva as his atma or soul and will create the various forms and give them their names". (Chandogya Upanishad 6-3-2).
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-13. "नित्योनित्यानां चेतनश्चेतनानाम्, एको- बहूनांयोविदधातिकामान् "
 </details>
 
 <details><summary>मूलम्</summary>

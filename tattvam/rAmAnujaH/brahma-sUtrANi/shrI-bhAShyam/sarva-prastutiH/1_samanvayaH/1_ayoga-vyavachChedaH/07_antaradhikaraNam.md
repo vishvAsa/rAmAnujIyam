@@ -1011,6 +1011,10 @@ Where the texts speak of that which is neither coarse nor fine nor short, &c., t
 
 This being the case, the scriptural passage-"That which is neither gross, nor atomic, nor short, &c."—[Bṛih. Up. III. 8. 8.] and others like it are intended to import the essential nature of the individual self.
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+"अस्थूल, अणु-अहृस्व'' इत्यादि विशेषण भी जीवात्मा बोधक हो सिद्ध होते हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1044,7 +1048,7 @@ And those scriptures which deal with final release are intended to teach the ess
 
 <details><summary>ललित-कृष्णः</summary>
 
-"अस्थूल, अणु-अहृस्व'' इत्यादि विशेषण भी जीवात्मा बोधक हो सिद्ध होते हैं तथा मोक्षोपदेशक शास्त्र वाक्य भी जीव स्वरूप निर्देशक एवं प्राप्ति उपाय के रूप में ही घटित होने हैं, ऐसा मानना होगा।
+तथा मोक्षोपदेशक शास्त्र वाक्य भी जीव स्वरूप निर्देशक एवं प्राप्ति उपाय के रूप में ही घटित होने हैं, ऐसा मानना होगा।
 </details>
 </details>
 

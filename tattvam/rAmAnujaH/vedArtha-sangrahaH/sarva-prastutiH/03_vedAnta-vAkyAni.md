@@ -47,6 +47,11 @@ title = "०३ वेदान्त-वाक्यानि"
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+This is the gist of the Upanishads whose aim is to impart distinctive knowledge of what is good to the whole world:- Meditation, adoration, obeisance, etc., of the two feet of the Supreme Being, done with intense love, are the means of attaining Him, when they are accompanied by the performance of the duties of one's varna (caste) and asrama (stage of life) and preceded by a knowledge of the real nature of the Jiva and of the Supreme Being. 
+</details>
+
 <details><summary>rAghavAchAr</summary>
 
 1. The crown of Vedas i.e., The Upanishads, which lays down the good of the whole  world, enshrines this truth: A seeker, after first acquiring a true understanding of  the individual self and the Supreme and equipped with the performance of the duties  pertaining to his station in life, must devote himself to the meditation, worship and  adoring salutation of the blessed feet of the supreme Person. This done with immeasurable  joy leads to the attainment of the Supreme. 
@@ -69,7 +74,6 @@ title = "०३ वेदान्त-वाक्यानि"
 
 10
 ?
-
 
 ध्यानिंचुट, अर्चिंचुट, नमस्करिंचुट मुन्नगुनदि अत्यंत प्रेमास्पदमै—भगवताप्तिये फलमुगा कलिगियुन्नदि.
 
@@ -162,11 +166,6 @@ H
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-This is the gist of the Upanishads whose aim is to impart distinctive knowledge of what is good to the whole world:- Meditation, adoration, obeisance, etc., of the two feet of the Supreme Being, done with intense love, are the means of attaining Him, when they are accompanied by the performance of the duties of one's varna (caste) and asrama (stage of life) and preceded by a knowledge of the real nature of the Jiva and of the Supreme Being. 
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 The individual self is subject to beginningless nescience, which has brought about an  accumulation of karma, of the nature of both merit and demerit. The flood of such  karma causes his entry into four kinds of bodies — heavenly, human, animal and plant  beginning with that of Brahma downwards. This ingression into bodies produces the  delusion of identity with those respective bodies (and the consequent attachments and  aversions). This delusion inevitably brings about all the fears inherent in the state of  worldly existence. The entire body of Vedanta aims at the annihilation of these fears. To  accomplish their annihilation they teach the following:  
@@ -193,8 +192,6 @@ The Vedanta aims at making known the goal attainable through such a life of medi
 तत्स्वभाव-तदुपासन-तत्फलभूतात्मस्वरूपाविर्भाव
 
 पूर्वकानवधिकातिशयानंद ब्रह्मानुभवज्ञापने प्रवृ त्तं हि वेदान वाक्यजातम्
-
-"तत्त्वमसि"; "अयमात्मा ब्रह्म;" "य आत्मनि तिष्ठन् आत्मनोऒनरो यमात्मा नवेद यस्यात्मा शरीरं, य आत्मानमनरो यमयति सते आत्मा अंतर्याम्यमृतः"; "एषसर्वभूतांतरात्मा अप हतपाप्मा दिव्योदेव एकोनारायणः"; "तमेवं वेदानुवचनेन ब्राह्मणाविविदिषन्ति यज्ञेन. दानेन, तपसा७नाशकेन"; "ब्रह्मविदाप्नोति परम्"; "तमे वं विद्वानमृत इहभवति, नान्यः पंथा आयनाय विद्यते" इत्यादिकम्.
 
 अनुवादमु:- ई जीवात्म अनादियगु अविद्यचे पुण्यपाप रूपमगु कर्मपरंपरनु प्रोगुचेसिकॊनुचुन्नाडु. दीनिवलन ब्रह्म मॊदलु देवतलु, नरुलु, सशुपक्ष्यादुलु, पर्वतमु मुन्नगु नालुगु विधमुलगु देहमुललो प्रवेशिंचुचुन्नाडु. इट्लु प्रवेशिंचुटवलस आयायि देहमुले आत्मलनु अभिमानमु कलिगि, दानिचे परिहरिंस शक्यमुगानि संसारभयमुनु पॊंदुचुन्नाडु. इट्टि संसारभय मुनु पोगॊट्टुकॊनुट कै - देहमुकंटॆ वे रैन आत्मयॊक्क स्वगूपमु, दानि स्वभावमु आ जीवात्मयंदु अंतर्यामिगा *(*लोनुंडि निय मिंचुवानिगा) नुन्न परमात्मयॊक्क स्वरूपमु, स्वभावमु, आ भगवानुनि युपासनमु, दानिकि फलमैन, आत्मस्वरूपमाविर्भविं
 
@@ -431,6 +428,11 @@ ww
 ‘The Brahmanas desire to know this one, through the study of the  Vedas, through sacrifices, charity, austerities and fasting (Brh. Ar. 6:4:22)’; 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+"तत्त्वमसि"; "अयमात्मा ब्रह्म;" "य आत्मनि तिष्ठन् आत्मनोऒनरो यमात्मा नवेद यस्यात्मा शरीरं, य आत्मानमनरो यमयति सते आत्मा अंतर्याम्यमृतः"; "एषसर्वभूतांतरात्मा अप हतपाप्मा दिव्योदेव एकोनारायणः"; "तमेवं वेदानुवचनेन ब्राह्मणाविविदिषन्ति यज्ञेन. दानेन, तपसा७नाशकेन"; "ब्रह्मविदाप्नोति परम्"; "तमे वं विद्वानमृत इहभवति, नान्यः पंथा आयनाय विद्यते" इत्यादिकम्.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
 एषः \= ई; सर्वभूतांतरात्मा - सर्वभूतमुलकु लोपल आत्मगानुन्न भगवानुडु; अपहतपाप्मा पापादि दोषसंबंध मॆंतमात्रमु लेनिवाडुनु; दिव्यः परमव्योममनि पिलुवबडु श्रीवै कुंठमुनधिवसिंचिन वाडुनु; देवः \= नित्यप्रकाशशीलुडुनु;
@@ -532,7 +534,6 @@ NOTE :—According to Ramanuja, the word knows (veda) here means adores
 भगवत्प्रप्तिकि शरणागतिपूर्वकमगु नुपासनमुतप्प वेरु उपायमुलेदनि भावमु. ई श्रुति उपायांतरमुल निषेधिंचु
 
 नदि.
-
 
 वेदार्थ संग्रहमु
 21

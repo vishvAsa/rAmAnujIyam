@@ -599,6 +599,10 @@ This aphorism, however, has been interpreted by other schools747 as intended to 
 
 > **Note 747:** The reference is to Śaṅkara, Bhāskara and Yatavaprakasa. Nescience is posited by Śaṅkara, limiting adjuncts by Bhāskara and a power or capability by Yādavaprakāśa. See Note 235 and pp. 275-181 of Vol. I for outlines of the views of Bhāskara and Yadavaprakas'a. It may be noted that, while Rāmānuja and Nimbarka take bhoktrapatti in the Sūtra to mean the attainment of the condition of the enjoyer by the Brahman, Śaṅkara understands thereby the object of enjoyment becoming the enjoyer. It may also be noted that Vallabha's interpretation is similar to Śaṅkara's. Madhva seeks to establish the difference between the individual self and the Brahman in mokṣha on the basis of the known difference in saṁsāra.
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+जो लोग, ब्रह्मकारणवाद में भोक्ता और भोग्य विभाग न होने की आशंका करते हैं तथा समुद्र और उनके फेन तरंग आदि का दृष्टांत देकर इस सूत्र की व्याख्या करते हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -638,7 +642,7 @@ It is not right to say so. Because those who accept the view that creation proce
 
 <details><summary>ललित-कृष्णः</summary>
 
-जो लोग, ब्रह्मकारणवाद में भोक्ता और भोग्य विभाग न होने की आशंका करते हैं तथा समुद्र और उनके फेन तरंग आदि का दृष्टांत देकर इस सूत्र की व्याख्या करते हैं वे भी असंगत है, क्योंकि वे लोग जब आवरण और विक्ष ेप शक्ति समन्वित, अविद्या उपहित ब्रह्म से सृष्टि मानते हैं तो उनके द्वारा, इस प्रकार का शंका समाधान कभी हो नही सकता (यदि वे करते हैं तो ग़लत करते हैं) क्योंकि आवरण विक्षेप अविद्या शक्तियुक्त ब्रह्म, स्वयं भोक्ता तथा उपाधिअविद्या (और अविद्या का परिणाम जगत) उसका योग्य है सिद्ध होता है, इस प्रकार उन दोनों में
+वे भी असंगत है, क्योंकि वे लोग जब आवरण और विक्ष ेप शक्ति समन्वित, अविद्या उपहित ब्रह्म से सृष्टि मानते हैं तो उनके द्वारा, इस प्रकार का शंका समाधान कभी हो नही सकता (यदि वे करते हैं तो ग़लत करते हैं) क्योंकि आवरण विक्षेप अविद्या शक्तियुक्त ब्रह्म, स्वयं भोक्ता तथा उपाधिअविद्या (और अविद्या का परिणाम जगत) उसका योग्य है सिद्ध होता है, इस प्रकार उन दोनों में
 वैलक्षण्य के रहते, परस्पर एकभावापत्ति (अविभाग संभव नहीं है।
 </details>
 </details>
