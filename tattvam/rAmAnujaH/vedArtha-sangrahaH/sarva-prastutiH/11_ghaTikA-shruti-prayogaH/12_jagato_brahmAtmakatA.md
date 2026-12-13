@@ -19,6 +19,30 @@ title = "१२ जगतो ब्रह्मात्मकता"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+In this manner it is established very well that knowledge of all can be had through knowledge of one. At the same time it is stated, on the strength of the causal relation etc established hereby,[^231_297] that the sum-total of spiritual and non-spiritual enti- ties is ensouled by the Supreme Brahman inasmuch as it modifies Him.
+[^231_297]: 297. S. explains kästhasya rumayaś ca dharmabhede saty eva kaṣṭhasya samsar- gaprayuktam lavanatvam drivate: evam dharmabhede 'pi samsargaprayukto yaḥ samkaras tasya sarirasaririnor asambhavad ity arthah. (Wait, note 297 S. explains käryakaranabhävaśabdena sanmülāḥ satpratisthäḥ (ChUp. 6, 8, 6) ity asyartho vivaksitaḥ.) [[OCR mixed up here, actually note 297: 297. S. explains käryakaranabhävaśabdena sanmülāḥ satpratisthäḥ (ChUp. 6, 8, 6) ity asyartho vivaksitaḥ.]]
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+All these are inseparable attributes of Iswara. These are all effects (karya) and are Brahman.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The knowledge of Brahman in its causal state leads to the knowledge of all. The idea of the knowledge of the ‘one’ leading to the knowledge of all, becomes, thereby, perfectly intelligible. Through a consideration of the principles like causation, the great truth that Brahman is the self of all, as all sentient and nonsentient entities are its modes, is propounded.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अतः प्रकृति - पुरुष महद् अहंकारं -- तन्मात्र - भूतेंद्रिय - तदारब्धचतुर्दशभुवनात्मक ब्रह्मांड तदन्त र्व र्ति देवतिर्यङ्म नुष्यस्थावरा दिसर्व प्रकार संस्थान—संस्थितं. कार्यमनि सर्वं ब्रह्मैवणति, कारणभूत ब्रह्म विज्ञानादेव सर्वं विज्ञातंभवति इति, एक विज्ञानेन सर्वविज्ञानम्, उपपन्न तरम्। तदेवं कार्य- कारणभावादिमुखेन कृत्स्नस्य चिदचिद्वस्तुनः परब्रह्म - प्र्रकारतया तदात्मकत्वम् उक्तम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् एवं कार्यकारणभावादिमुखेन कृत्स्नस्य चिदचिद्वस्तुनः परब्रह्मप्रकारतया तदात्मकत्वम् उक्तम् ।

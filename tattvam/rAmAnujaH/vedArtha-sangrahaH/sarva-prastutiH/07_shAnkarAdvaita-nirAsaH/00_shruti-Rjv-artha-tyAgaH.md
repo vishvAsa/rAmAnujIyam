@@ -11,6 +11,18 @@ title = "०० श्रुति-+ऋज्व्-अर्थ-त्याग
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>नीलमेघः</summary>
+
+(क) इस प्रकार श्रीरामानुज स्वामी जी ने तीनों मतों का वर्णन कर इनका निराकरण किया है । यह निराकरण द्वितीय श्लोक के उत्तरार्ध में संगृहीत है । सर्वप्रथम श्रीरामानुज स्वामी जी ने श्रीशङ्कराचायें मत का निराकरण करते हुये यह कहा है कि उपनिषद के एकाच वाक्यमात्र से तृप्त न होकर सम्पूर्ण उपनिषदों के सभी वाक्यों के तात्पर्यार्थों का पर्यालोचन करने में प्रवृत्त विद्वान प्रथम वर्णित श्रीशङ्कराचार्य पक्ष में निम्नलिखित दोषों को बतलाते हैं जिनका निराकरण अशक्य है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 10. [[Philosopher|Philosophers]] who have pondered over the true meaning of the śruti have pointed out a number of errors in the first school which cannot be explained away. [^188_61] As a matter of fact, the śruti passage from "It wished: I be many;
+[^188_61]: 61. Here starts R.'s refutation of advaitavada: first it is shown that the doctrine of absolute non-duality is contradicted by śruti, §§ 10-39.
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 Criticism of Sankara's Advaita.  
@@ -19,9 +31,57 @@ Against the first of these three views (Sankara's Advaita), those who have made 
 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-(क) इस प्रकार श्रीरामानुज स्वामी जी ने तीनों मतों का वर्णन कर इनका निराकरण किया है । यह निराकरण द्वितीय श्लोक के उत्तरार्ध में संगृहीत है । सर्वप्रथम श्रीरामानुज स्वामी जी ने श्रीशङ्कराचायें मत का निराकरण करते हुये यह कहा है कि उपनिषद के एकाच वाक्यमात्र से तृप्त न होकर सम्पूर्ण उपनिषदों के सभी वाक्यों के तात्पर्यार्थों का पर्यालोचन करने में प्रवृत्त विद्वान प्रथम वर्णित श्रीशङ्कराचार्य पक्ष में निम्नलिखित दोषों को बतलाते हैं जिनका निराकरण अशक्य है ।  
+|| शंकरभगवत्पादमत निराकरणमु ॥
+
+मू॥ तत्र प्रथमपक्षे श्रुत्यर्थपर्यालोचनपराः-दुष्परिह- रान्' दोषान् उदाहरन्ति. तथाहि - प्रकृतपरामर्शि तच्चद्धावगतस्यब्रह्मणः, स्वसंकल्पकृतजगदुदय. विभवलयादयः_ ‘तदैक्षतबहुस्यां प्रजायेय' (छां. 6.2.3) इत्यारथ्य'सन्मूलाः सोम्यः इमाः सर्वाः
+70
+वेदार्थ संग्रहः
+
+प्रजाः सदायतनाः॥ सत्प्रतिष्ठाः' इत्यादिखिः पदै! प्रतिपादिताः| तत्संबंधितया, प्रकरणांतर निर्दिष्टाः सर्वज्ञ ता-सर्वशक्ति त्व-सर्वेश्वरत्व-सर्वस्त्रकारत्व--- समाढ्यधिकनिवृत्ति -सत्यकामत्व-सत्यसंकल्पत्व-सर्वा पभासकत्वाद्यनवधि कातिशयासंख्येयकल्याणगुणगणाः 'अपहतपाप्मा' (छां.8-7-1) इत्याद्यनेकवाक्यावगत निरस्त निखिलदोषता च सर्वे तस्मिन् पविहन्यंते.
+
+अनुवादमु:- ई मूडु पक्षमुललोसु.. मॊदटिपक्षमुन शुृतिवचन तात्पर्यमुनु पर्यालोचन मॊनर्चुटयंदु अभिनिविष्टुलैन विद्वां सुलु, एविधमुगनु तॊलगिंपनलविकानि दोषमुलनुट्टंकिंचुचुन्नारु. ऎट्लनगा —(तत्त्वमसि अनुचोट) प्रस्तुतमुनु परामर्शिंचु तच्छब्द मुचे तॆलियबडिन ब्रह्ममुनकु' तदैक्षत बहुस्यां प्रजायेय' अनि यारंभिंचि छांदोग्यमुन- 'सन्मूलाः सोम्य: इमास्सर्वाः प्रजाः समुधायतनाः सत् प्रतिष्ठाः' इत्यादिवचनमुलचे प्रतिपादिंपबडि नवियु, भगवत् संकल्पमुचेतने कल्पिंपबडिनवियुनगु - जग दुत्पत्ति -स्थिति-लयमुलुनु; अट्ले परब्रह्ममुनकु संबंधिंचिनविगा इतर प्रकरणमुलंदु निर्देशिंपबडिन - सर्वज्ञत्वमु (सर्वमुनॆरिगिन वाडगुट); सर्वशक्ति त्वमु (संपूर्णशक्ति मंतुडै युंडुट); सर्वे श्वरत्वमु (समस्तमुनकु नियामकुडगुट); सर्वप्रकारत्वमु (समस्त चिदचित्प्रपंचमुनु प्रकारमुगा कलिगियुंडुट); समभ्य धिकनिवृत्ति (समानुडु अधिकुडु लेनिवाडगुट); सत्यकामत्वमु (भोग्यमु- भोगोपकरणमुलु - भोगस्थानमु मुन्नगु नित्यमुलैन काममुलु कलिगियुंडुट); सत्यसंकल्पत्वमु (अमोघमगु संक ल्पमु कलिगियुंडुट); सर्वावभासकत्वमु (समस्त मुनुप्रकाशिंप जेयुवाडगुट) मुन्नगु अपरिच्छिन्नमगु नतिशयमुतो(महत्त्व मुतो) कूडिन असंख्याकमुलगु कल्याणगुणवृंदमुलु, अट्ले - 'अप
+1
+
+6
+वेदार्ल संग्रहमु
+71
+
+हत पाप्मा' मुन्नगु अनेक 'वेदान्त वाक्यमुलवलन तॆलियबडिन 'निखिलदोषराहित्यमु' (ऎट्टिदोषमुलु लेकुंडुट), अनुनविय न्नियु—ई पक्षमुन (शांकरपक्षमुन) प्रतिहतमुलगुचुन्नवि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- भगवद्रामानुजुलु मॊदट शंकरभगवत्पाद मतमुन यामुनादि पूर्वाचार्युलचे 'सिद्धत्रया'दि ग्रंथमुलंदु द्भावितमुलैन दोषमुलनुद्घाटिंचुचुन्नारु. वाटिलो मॊदटि दोषमु -ब्रह्ममुनकु सगुणत्वमुनु प्रतिपादिंचु श्रुतुलकु व्याघा तमु कल्गुट अनुनदि.
+अनुनदि. जगत्सृष्टिस्थितिल
+जगत् सृष्टिस्थितिलयादुलनु भगवंतुडु स्वसंकल्पमुचेतने कल्पिंचुचुन्नाडनि - 'तदैक्षत' इत्यादिछांदोग्य वचनमुचे सिद्धिंचुचुन्न यर्थमु प्रतिहतमगुचुन्नदि. एलयन- शंकरभगवत्पादुलु निर्विशेषब्रह्ममु नंगीकरिंचिनारु कनुक - वारि मतमुन सगुणत्वबोधकमुलगु श्रुतुलु व्यर्थमुलु कावलसिवच्चुनु. 'तत्त्वमसि' अनुवाक्यमुनगल 'तत्' अनु शब्दमुचे परब्रह्ममु बोधिंपबडुचुन्नदनि यंगीकरिंपबडिनदि. दीनिकिमुंदुगल 'तदैक्षत, बहुस्यां प्रजायेय इति' अनुवाक्यमुनगल तच्छब्दमुकूड प्रकृत विषयमुने अनगा परब्रह्ममुने परामर्शिंचुचुन्नदि. 'तत् \= आ वरब्रह्ममु; बहुस्यां प्रजायेय \= अनेकविधमुलुगा पुट्टुदुनु गाक; इति \= अनि; ऐक्षत \= संकल्पिंचिनदि'. अनियारंभिंचि... 'सन्मूलाः' इत्यादि चॆप्पबडिनदि (सोम्य ! \= सोमार्हुडवगुनोश्वेत केतू!, इमाः \= ई कन्पट्टुचुन्न; सर्वाः प्रजाः \= समस्त प्रजलुनु (समस्त जीवुलुनु); सन्मूलाः \= 'सत्' अनि पिलुवबडु ब्रह्ममुने मूलमुगाकल्गियुन्नारु; सदायतनाः \= आसद्रूपमगु ब्रह्म मुने आश्रयमुगकलिगियुन्नारु; सत्प्रतिष्ठाः \= आ 'सत्' पदार्थ मगु परब्रह्ममुनंदे स्थानमुनु पॊंदियुन्नारु). अनिचॆप्पुटचे- आपरमात्मये समस्त सृष्टिकि, स्थितिकि, लयमुनकु कारणमनियु, ई विधमुग उपनिषद्वाक्यमुलंदु 'तच्छब्दमुचे प्रतिपादिंपबडिन
+ई
+\=
+\=
+
+\=
+*72*
+वेदार्थ संग्रहः
+
+ब्रह्ममुनकु 'स्रष्टृत्वमु' (सृष्टिकर्तृत्वमु) मुन्नगु गुणमु लुन्नवनि तॆलियुचुन्नदि. निर्विशेषब्रह्मवादमुन नी गुणबोधक श्रुतिवाक्यमुलु निरर्थकमुलु कावलसिवच्चुनु. मरियु—इतर प्रकरणमुलंदु—
+
+1. यःसर्वज्ञःसर्ववित् ऎव्वडु सर्वज्ञुडो, सर्ववेत्तयो) अनु मुक्तिकोपनिषद्वचनमु परब्रह्ममुनकु सर्वज्ञत्वमुनु प्रति पादिंचुचुन्नदि, (1-1-10).
+
+2. परास्यशक्ति र्विविधै वशूयते स्वाभाविकीज्ञानबल क्रियाच
+
+“आ भगवानुनकु सहजसिद्धमगु ज्ञानमु, बलमु, क्रिय मुन्नगु, सर्वोत्कृष्टशक्ति अनेक प्रकारमुलुगा विनबडुचुन्नदि.” अनु श्वेताश्वतरवचनमुचे भगवानुनकु 'सर्वशक्तित्वमु' अनु गुणमु प्रतिपादिंपबडुचुन्नदि. (8–6).
+1
+
+3. सईशो६स्यजगतो नित्यमेव, नाऒन्योहेतुर्विद्यते ईशनाय (अस्यजगतः\=ई प्रपंचमुनकु, नित्यमेव\=निरंतरमु, सईशः\= आतडे नियामकुडु; ईशनाय - ई जगत्तुनु नियमिंचुटकु समर्थ
+ई मगु, अन्यो हेतुः \= परमात्मकंटॆ वेरैन कारणमु, नलेदु) (श्वेताश्वतरोपनिषत् - 6) अनु वचनमु 'सर्वेश्वरत्वमु'नु प्रतिपा दिंचुचुन्नदि.
+
+4. नतत्समश्चाभ्यधिकश्चविद्यते (श्वे. 6) (तत्समश्च - आ वरमात्मतो समानमैनवाडुनु, अभ्यधिकश्च \= स्वरूपगुणादुलचे गॊप्पवाडुनु, नविद्यते - लेडु) अनु वचनमुचे 'समाभ्यधिकनिवृत्ति ' बोधिंपबडुचुन्नदि.
+\=
+
+5. सत्यकामः सत्यसंकल्पः (छां. 8-7-1) अनु वचनमुचे सत्यकामत्व-सत्यसंकल्पत्वमुलु तॆलियुचुन्नवि. कामशब्दमु
+वेदार्थ संग्रहमु
+73
 </details>
 
 <details><summary>मूलम्</summary>
@@ -45,20 +105,6 @@ Against the first of these three views (Sankara's Advaita), those who have made 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-Those given to a thorough reflection on the import of the Vedas point out fallacies in the  first view, which can in no way be obviated. The criticism can be elaborated as follows:  The term ‘that’ (in ‘That thou art’) signifies Brahman, the subject-matter of the discourse.  The statements like ‘It thought, “Let me be many, let me grow forth into many” (Chan.  6:2: 3)’, and ‘All these creatures have Being as their source, they abide in Being and they  are based on Being (Chan. 6:8:6)’  
-affirm that the origin, maintenance and disappearance of  the world are the sport of Brahman, by whose will these processes are brought about. 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-For instance:  
-The word That (in "That Thou art") refers to Brahman as the subject treated in the context.  
-The origin, sustenance, and dissolution of the world are said to arise from its will in such words as begin with "It willed to become many" and end with "The world with all the souls (Prajas) in it,[[44]] my child, has its origin in Sat (Reality) or Brahman, its support aud sustenance in Sat (Reality or Brahman) and its dissolution in Sat". 
-
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 तथाहि - "तत्त्वमसि' वाक्य का अर्थ करते हुये श्रीशङ्कराचार्य इत्यादि अद्वैतियों ने यह माना है कि "तत्" शब्द से निर्गुण ब्रह्म विवक्षित है। उपर्युक्त अर्थ ठीक नहीं क्योंकि तच्छन्द पूर्व वर्णित ब्रह्म को बतलाता है । पूर्व वर्णित ब्रह्म सगुण है । इसमें दो हेतु हैं । 
@@ -71,6 +117,42 @@ The origin, sustenance, and dissolution of the world are said to arise from its 
 
 "तत्त्वमसि" और उपयुक्त " तदैक्षत" इत्यादि वाक्य एक ही प्रकरण में पढ़े गये हैं । इन समान प्रकरणस्थ वाक्यों से ब्रह्म में संकल्प और जगत्कारणत्व इत्यादि गुण सिद्ध होते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+I will multiply"[^188_62] to "all these creatures, my dear son,[[P189]] have their roots in real being;
+[^188_62]: 62. tad aikṣata bahu syam prajayeyeti ChUp. 6, 2, 3 sanmuläḥ somyemäḥ etc.. ChUp. 6, 8, 4; this entire context is the theme of §§ 10-22.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For instance:  
+The word That (in "That Thou art") refers to Brahman as the subject treated in the context.  
+The origin, sustenance, and dissolution of the world are said to arise from its will in such words as begin with "It willed to become many" and end with "The world with all the souls (Prajas) in it,[[44]] my child, has its origin in Sat (Reality) or Brahman, its support aud sustenance in Sat (Reality or Brahman) and its dissolution in Sat". 
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Those given to a thorough reflection on the import of the Vedas point out fallacies in the  first view, which can in no way be obviated. The criticism can be elaborated as follows:  The term ‘that’ (in ‘That thou art’) signifies Brahman, the subject-matter of the discourse.  The statements like ‘It thought, “Let me be many, let me grow forth into many” (Chan.  6:2: 3)’, and ‘All these creatures have Being as their source, they abide in Being and they  are based on Being (Chan. 6:8:6)’  
+affirm that the origin, maintenance and disappearance of  the world are the sport of Brahman, by whose will these processes are brought about. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नकु कोरिकलनि यर्थमुकादु. कामशब्दमुनकु 'भोग्यभोगोपकरणादु ल'नि यर्थमु. सत्यमुलैन भोग्यभोगोपकरणादुलु कलवाडु सत्य कामुडु. सत्यसंकल्पशब्दमुनकु अप्रतिहतमैन (मॊक्कवोनि) सं कल्पमु कलवाडनि यर्थमु. इच्चट सत्यकामत्त्वमु, सत्यसंकल्प त्वमु अनु गुणमुलु प्रतिपादिंपबडिनवि...
+
+6. तस्यभासा सर्वमिदं विभाति (कठो. 25-15) (तस्य \= आ परमात्मयॊक्क, भासा - दीप्ति चे, इदं सर्वं \= ई समस्त प्रपं चमु, विभाति \= प्रकाशिंचुचुन्नदि) अनु वचनमुचे सर्वावभास कत्वमु (अंतटिनि प्रकाशिंपजेयुट) अनु गुणमु प्रतिपादिंप
+
+बडिनदि.
+
+7. अपहतपाप्मा (छां. 8-7-1) (सुकृतदुष्कृतमुलकु फलमुलैन जरारोगादि दोषमुलॆंत मात्रमु अंटनिवाडु.) ई वच नमुचे अपहतपाप्मत्वमनुनदि चॆप्पबडिनदि.
+
+ई वाक्यमुलनुबट्टि सकल कल्याण गुणाकरत्वमु, हेयप्रत्य नीकत्वमु (निंद्यमुलैन गुणमुलकु विरुद्दमै युंडुट) अनु उभयलिंग वैशिष्ट्यमु (रॆंडु असाधारण लक्षणमुलु कलिगियुं डुट) तॆलियुचुंडगा निर्गुणवादमुन नी श्रीश्रुतुलन्नि यु निरर्थकमुलु कावलसिवच्चुननि तात्पर्यमु.
+
+11 अवांतरपूर्वपक्ष मु ||
 </details>
 
 <details><summary>मूलम्</summary>
@@ -97,16 +179,6 @@ The origin, sustenance, and dissolution of the world are said to arise from its 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-Other  scriptural passages dealing with the same theme enunciate, as related to Brahman’s  authorship of these processes, countless auspicious attributes of surpassing perfection like  omniscience, omnipotence, universal overlordship, the possession of all entities as its  modes, the negation of the superiority and equality of everything else to it, and the power  of realising all desires and will and the effulgence that illumines the whole universe. And  several other passages like ‘Free from sin (Cha. 8:7:1)’ etc., speak of Brahman as being  free from all imperfections. Now all these characterizations of Brahman get negated on the  first view. 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-In other contexts, boundless, unsurpassed and innumerable auspicious attributes like omniscience, omnipotence, the lordship of all, the attribute of having all things as its modes (prakaras), having neither equals nor superiors, the nature of one who has all the means of satisfying whatever is desired and whose purposes are for ever realised and the power of illuminating all other things are predicated (in the Srutis) and likewise His being at variance with every form of imperfection as in the words "untouched by sin ". All these are adversely affected on this view (Advaita), as it holds that Brahman is without any difference or particularity or attribute (nirvisesha). 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 (२) पूर्वमीमांसा में सर्वशाखा प्रत्यय न्याय वर्णित है । उससे यह सिद्ध होता है सभी शाखाओं में वर्णित अर्थ एक है । उसके अनुसार यह मानना पड़ता है कि सभी उपनिषदों में वर्णित ब्रह्म एक ही है, भिन्न २ नहीं है । विभिन्न उपनिषदों में वर्णित गुण एक ही ब्रह्म का है । जिस ब्रह्म का वर्णन प्रकृत सद्विद्या में हो रहा है, उसी ब्रह्म का वर्णन अन्यान्य उपनिषदों में भी होता है । 
@@ -117,6 +189,29 @@ In other contexts, boundless, unsurpassed and innumerable auspicious attributes 
 नामक  
   
 धर्म सिद्ध होता है। उपनिषद में ब्रह्म के विषय में यह वर्णन मिलता है कि “सत्यकामः सत्यसंकल्पः' अर्थात् परमात्मा सदा विद्यमान अनन्त भोग्य पदार्थों से युक्त है, तथा सत्यसंकल्प वाले हैं । इससे सत्यकामत्व और सत्यसंकल्पत्व ऐसे दो गुण सिद्ध होते हैं । उपनिषद में यह भी वर्णन मिलता है कि “तस्य भासा सर्वमिदं विभाति" अर्थात् उस परमात्मा के तेज से यह सब प्रपञ्च भासित होता है । इससे परमात्मा में सर्वावभासकत्व नामक गुण सिद्ध होता है । इतने ही गुण नहीं, इस प्रकार के अत्युच्च कोटि के असंख्य कल्याणगुण उपनिषदों में वर्णित हैं । उपनिषद में " अपहतपाप्मा विरजो विमृत्युर्विशोको विजिघत्सोऽपिपासः” इत्यादि वाक्यों से ब्रह्म के विषय में यह कहा गया है कि परमात्मा पाप जरामरण शोक बुभुक्षा और पिपासा से रहित है । इससे परमात्मा सर्वदोष रहित सिद्ध होते हैं । अन्यान्य उपनिषदों में परमात्मा के विषय में वर्णित सर्वज्ञत्व सर्वशक्तित्व सर्वेश्वरत्व सर्वप्रकारत्व समाभ्यधिकराहित्य सत्यकामत्व सत्यसंकल्पत्व सर्वावभासकत्व इत्यादि उच्चकोटि के असंख्य कल्याणगुण एवं निर्दोषत्व ये सभी विशेषण ब्रह्म के जगत्कारणत्व के समर्थक हैं । “तत्त्वमसि' वाक्य युक्त छान्दोग्य उपनिषद में वर्णित संकल्पवत्व और जगत्कारणत्व तथा इनका समर्थन करने वाले अन्यान्य उपनिषद्वर्णित उपयुक्त गुणों पर ध्यान देने पर यही निष्कर्ष होता है कि "तत्त्वमसि' इस वाक्य में तच्छब्द से वर्णित ब्रह्म सगुण एवं निर्दोष है । उसका अल्पज्ञ एवं दुःख इत्यादि दोषों से युक्त जीव के साथ स्वरूपैक्य हो नहीं सकता है । यहाँ उस स्वरूपैक्य को छोड़कर दूसरा ही अर्थ विवक्षित है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+therein they have their abode and their foundation," expounds that the origination, subsistence and resorption etc of the world are due to the will of Brahman, to whom the word It, indi- cative of the topic under discussion, refers. Besides, all the perfect attributes which according to other contexts belong to Brahman, those multitudes of immeasurable, perfect and in- numerable perfections like omniscience, omnipotence, universal sovereignty, his being modified by all, unequalled and unsurpassed, having all desires materialized and every will realized,[^189_63] and being all-illuminat- ing, as well as his absolute freedom from evil as is proved by countless expressions like He, who is free from sin,[^189_64] etc,-all those perfec- tions are done with in this school.
+[^189_63]: 63. satyakāma- (explained infra §132) and satyasamkalpa- from ChUp. 8, 7, 1.
+[^189_64]: 64. apahatapāpma ChUp. 8, 7, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In other contexts, boundless, unsurpassed and innumerable auspicious attributes like omniscience, omnipotence, the lordship of all, the attribute of having all things as its modes (prakaras), having neither equals nor superiors, the nature of one who has all the means of satisfying whatever is desired and whose purposes are for ever realised and the power of illuminating all other things are predicated (in the Srutis) and likewise His being at variance with every form of imperfection as in the words "untouched by sin ". All these are adversely affected on this view (Advaita), as it holds that Brahman is without any difference or particularity or attribute (nirvisesha). 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Other  scriptural passages dealing with the same theme enunciate, as related to Brahman’s  authorship of these processes, countless auspicious attributes of surpassing perfection like  omniscience, omnipotence, universal overlordship, the possession of all entities as its  modes, the negation of the superiority and equality of everything else to it, and the power  of realising all desires and will and the effulgence that illumines the whole universe. And  several other passages like ‘Free from sin (Cha. 8:7:1)’ etc., speak of Brahman as being  free from all imperfections. Now all these characterizations of Brahman get negated on the  first view. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+|| अवांतरपूर्वपक्ष खंडनमु ||
 </details>
 
 <details><summary>मूलम्</summary>

@@ -30,6 +30,31 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 अपने अभिमत के अनुरूप मंगलमय दिव्य विग्रह से युक्त हैं।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 136. In other words: even as the text "Brahman, who is real, know- ledge, eternal"[^292_764] declares that the proper form of the Supreme Spirit is essentially different from everything else inasmuch as it is antagonistic to all evil and comprises only boundless bliss, and inasmuch as it is undefinable-
+[^292_764]: 764. TaittUp. 2, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Just as from the sruti which declares that Brahman has countless qualities like jnana, we understand that : [[907]] Brahman has attributes in the form of innumerable auspicious qualities, so also from the sruti: "He has a form radiant like the sun"; we under stand that Narayana, who is the Supreme Brahman and Purushottama, has a form which is to His liking and which is suited to His nature. Similarly from such srutis as "The Spouse of Vishnu is the queen of the world, "The goddess of the earth and the goddess Lakshmi are His wives".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Just as, on the strength of the holy texts asserting the infinite auspicious attributes of Brahman like jñana, the supreme Brahman is admitted to be characterized by countless hosts of auspicious attributes, on the strength of the same holy texts like the one which describes him as ‘Purusha resplendent like the sun’, the supreme Purusha, Narayana, must be admitted as possessing the most auspicious and sublime form, at once pleasing to him and worthy of him.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+अनुवादमु:- ऎट्लुग- ज्ञानमु मुन्नगु अनन्तमुलैन कल्या णगुणमुलुन्न वनि निर्देशिंचुटवलन अपारमुलैन कल्याणगुणमुलतो कूडिनदि परब्रह्ममनि तॆलियुचुन्नदो, अट्ले 'आदित्यवर्णुडगु पुरु षुनि' मुन्नगु निर्देशमुनुबट्टि तन किष्टमैन अत्यन्त कल्याणास्पद मगु रूपमु कलवाडु परब्रह्ममगु पुरुषोत्तमुडु श्रीमन्नारा यणुडु अनि तॆलियुचुन्नदि. अट्ले - 'आ परमात्मकु संबंधिंचिन ईश्वरि” 'भूमियु लक्ष्मीयु नी पत्नुलु' 'ऎल्लप्पुडु सूरुलुचूचु चुंदुरु’ ‘अज्ञानांधकारमुकंटॆ आवलनुन्नदि' 'प्रकृति कंटॆ अवल निवसिंचियुन्न' मुन्नगुवाटिचे पत्नि -परिचारकपृंदमु-निवास स्थानमु अनुवाटिनि निर्देशिंचुटनुबट्टिये अट्ले कलरनि तॆलियुचुन्नदि. भाष्यकारुडु ( द्रमिडाचार्युडु ) उन्नदुन्नट्लुग - चॆप्पुनदे शास्त्रमु' अनि चॆप्पॆनु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा ज्ञानादिकल्याणगुणगणानन्तर्यनिर्देशात् अपरिमितकल्याण-गुणगणविशिष्टं परं ब्रह्मेत्यवगम्यत एवमादित्यवर्णं पुरुषमित्यादिनिर्देशात् स्वाभिमतस्वानुरूपकल्याणतमरूपः परब्रह्मभूतः पुरुषोत्तमो नारायण इति ज्ञायते।
@@ -51,6 +76,12 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 इससे उनकी सत्यता प्रमाणित होती है ।  
 वे निर्देश ये हैं कि - "अस्येशाना जगतो विष्णुपत्नी” 
 अर्थात् श्रीविष्णु भगवान की पत्नी इस जगत की ईश्वरी हैं । 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Similarly on the basis of texts like ‘The Queen of this world (Ya. 4:7:39)’, ‘Hri and Laksmi are your consorts (Pu.Suk. 24)’, ‘The enlightened seers always see’, ‘He is beyond tamas (Pu.Suk. 20)’, and ‘He lives beyond this rajas’, which speak of his divine consorts, servants and abode, they are to be admitted as realities.
+
 </details>
 
 <details><summary>मूलम्</summary>
@@ -95,6 +126,11 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 सूरि लोग सदा परमपद का दर्शन करते हैं । 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ परस्यब्रह्मणोरूपवत्वं सूत्रकारश्चवदति --'अंत-
+</details>
+
 <details><summary>मूलम्</summary>
 
 सदा पश्यन्ति सूरयः (सु.बा.६), 
@@ -114,6 +150,11 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 उन वचनों से विदित होता है कि श्रीभगवान का दिव्यस्थान है । 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सद्धर्मोपदेशात् ' इति |
+</details>
+
 <details><summary>मूलम्</summary>
 
 तमसः परस्तात् (तै.आ.पु,३.१३.२), 
@@ -127,6 +168,12 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>rAjagopAla</summary>
+
+"The suris are always gazing etc.," "beyond tamas" "dwelling in a region beyond rajas," we learn that He has consorts, attendants, a place of abode and the like.
+
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -142,6 +189,11 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ यथाज्ञानादि कल्याणगुणान स्त्य निर्देरात् अपरिमित कळ्याणगुणविशिष्टं परंब्रह्मेत्यवगम्यते. एवम् 'आदित्यवर्णं पुरुषम्' इत्यादि निर्देशात् स्वाभिमतकल्याण- तनुरूपः परब्रह्मभूतः पुरुषोत्त मोनारायणः इति ज्ञायते। तथा ' अन्येशाना' 'हिश्चतेलक्ष्मीश्चपत्न्या' 'सदापश्यन्ति सूरयः' 'तमसःपरस्तात्' 'क्षयन मस्य - रजसः पराके' इत्यादिना पत्नी परिजनस्थानादीनां निर्देशा- देव तथैव संतीत्यवगम्यते। यथाह भाष्यकारः-- 'यथाभूतवादि हि शास्त्रम्' इति |
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -171,6 +223,18 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 शास्त्र सत्य बातों का ही वर्णन करता है।  
 शास्त्र बताता है कि श्रीभगवान की पत्नी परिजन और स्थान इत्यादि हैं  
 उन्हें सत्य ही मानना चाहिये ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Thus says the Bhashyakara (Dramidacharya):- "The Sastra teaches things just as they really are".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+As ‘the Bhasyakara observes, ‘The Shastra verily speaks the truth’.
+
 </details>
 
 <details><summary>मूलम्</summary>
@@ -207,6 +271,21 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 इस दृष्टि से वह  
 सकल इतर पदार्थों से अत्यन्त विलक्षण हैं।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+426
+वेदार्थ संग्रहः
+
+निर्देशात् परमात्मस्वरूपं समस्त हेयप्रत्यनीकान-- पधिकानक्षैक तानतया अपरिच्छेद्यतयाच सकलेतरविल— क्षणं, तथा—'यस्सर्वज्ञः सर्ववित्' ''परास्यशक्ति र्विवि - धैवूयते स्वाभाविकी ज्ञानबलक्ट्रियाच' 'तवेवथास्त - मनुभाति सर्वं तस्यभासा सर्वमिदं विभातिः' इत्यादि निर्देशात् रूप परिजनस्थानादयश्च सकलेतर विलक्षणा ! स्वासाधारणाः अनिर्देश्यरूपस्वभावाः इति।
+
+अनुवादमु:- इदि चॆप्पबडिनट्लगुचुन्नदि ऎट्लुग - 'सत्यम् ज्ञानमनन्तं ब्रह्म' अनि निर्देशिंचुटनुबट्टि परमात्मयॊक्क स्वरू पमु निखिलमुलैन निंद्य दोषमुलकु विरुद्धमैन अपरिमितानंदमे घनमैयुंडि, इंतनि कॊलुचुटकु वीलु कानिदगुटचेतनु तनकंटॆ वेरैन समस्त वस्तुजातमुकंटॆनु विलक्षणमैनदो, अट्ले - 'ऎव्वडु सर्वज्ञुडो-सर्व वेत्त यो' 'आ परमात्मयॊक्क अत्युत्कृष्टमगु शक्ति, नाना प्रकारमुग ज्ञानमु, बलमु क्रियारूपमुग स्वभाव सिद्धमैनदि' ‘प्रकाशिंचुचुन्न आ परमात्म ननुसरिंचिये समस्तमु प्रकाशिंचुचुन्नदि. आ परमात्मयॊक्क दीप्ति चेतने ई समस्त जगत्तु भासिंचुचुन्नदि.' मुन्नगु निर्देशमुलनुबट्टि निरतिशयमु लुनु लॆक्किंपनलवि कानिवियुनगु समस्त विलक्षणमुलैन गुणमुलु, अट्ले - 'आदित्यवर्णम्' (सूर्युनिवंटि कांति कलवानिनि) इत्यादि निर्देश मुनुबट्टि रूपमु, परिवारमु, निवासस्थानमु मुन्नगुननि तनकंटॆ पेरैन समस्त मुकंटॆनु भिन्नमुलै तनकु मात्रमे असाधारणमुग एर्पडिनवै इट्टिवनि निरूपिंचुट वीलुकानिवि कलवनि (तॆलियुचुन्नदि.)
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'एष आत्मा
 </details>
 
 <details><summary>मूलम्</summary>
@@ -252,6 +331,21 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 [[३०८]]  
 श्रीभगवान की पराशक्ति जो नाना प्रकार की है- सुनने में आती है  
 तथा उनकी स्वाभाविक ज्ञान बलक्रिया भी सुनने में आती है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+even as, further, the texts "Who is omniscient, all-knowing,"[^292_765] "His supreme. potency is diverse, His knowledge, power and works are proper to His nature, "[^292_766] "everything derives its light from this luminary, all this is luminous by His luminosity, "[^292_767] etc declare that His qualities which are unsurpassed. and innumerable are essentially different from everything else
+[^292_765]: 765. MundUp. 2, 2, 7 yah sarvajñaḥ sarvavit.
+[^292_766]: 766. SvetUp. 6, 8 parasya saktir vividhaiva,
+[^292_767]: 767. MundUp. 2, 3, 10/SvetUp. 6, 14 tam eva bhantam.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+420
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -329,6 +423,12 @@ title = "१० गुणवद् रूप-पत्नी-परिजना�
 इनका स्वरूप और स्वभाव वर्णनानीत है ।  
 इस प्रकार श्रीरामानुजस्वामी जी ने  
 श्रीभगवान के दिव्यस्थान परिजन और पत्नी इत्यादि विशेषार्थों को सिद्ध किया है।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+in the same manner the text "who has the colour of the sun," etc declares that His form, attendants, residence etc are essentially different from everything else, are proper to Him exclusively and have an inexplicable proper form and nature.
+
 </details>
 
 <details><summary>मूलम्</summary>

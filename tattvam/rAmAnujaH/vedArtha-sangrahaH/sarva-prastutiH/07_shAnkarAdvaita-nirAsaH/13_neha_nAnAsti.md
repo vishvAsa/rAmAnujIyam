@@ -18,6 +18,32 @@ title = "१३ नेह नानास्ति"
 इसका यह अर्थ है कि यहाँ नाना प्रकार के पदार्थ सर्वथा हैं ही नहीं । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 39. But the śruti neha nānāsti kimcana[^211_180] clearly denies that there is variety.
+[^211_180]: 180. BAUP. 6, 4, 19 "there is no variety here of any kind."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"There is no such thing as plurality (or the manifold) here.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it be said that the dictum, ‘There is no plurality here (Brh. Ar. 6:4:19)’ and many other texts repudiate plurality, we explain as follows —
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+3. नेहनानास्ति किंचन - इह \= इक्कड, नाना \= ब्रह्मात्म कमुकानि, वेरैनवस्तुजातमु, किंचन \= इसुमंतयैननु, नास्ति \=
+
+लेदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नेह नानास्ति किंचनेत्यादिना नानात्वप्रतिषेध एव दृष्यत इति चेत् … 
@@ -60,6 +86,35 @@ title = "१३ नेह नानास्ति"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Here too it is declared later on, in sarvasya vaši sarvasyeśānaḥ,[^211_181] that Brahman is satyasamkalpa and sovereign Lord respectively.
+[^211_181]: 181. BAUp. 6, 4, 22 "the ruler of all, the lord of all." Hence what is actually denied is not what you think but: a variety that would not be ensouled by Brahman: that alone is the opposite of what is declared in the assertion that the Lord has all entities, spiritual as well as non-spiritual, for his body and that therefore, as the Lord of all and as being modified by all, He exists as the sole One. In all śrutis of this description there is nowhere[[P212]] a word to be found which in unmistakable terms denies that Brahman is differentiated. [^212_182]
+[^212_182]: 182. This concluding statement rounds off the first part of R.'s refutation of advai- tavāda, which is, according to the programmatic stanza (§ 2) śrutinyāyāpeta- "in conflict alike with śruti and reason." It has now been shown that the Scriptures lend no sup- port to advaita. R. will now demonstrate that its theses cannot stand the test of rational criticism.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In this and other Vedic sentences, the denial of plurality alone is seen. " If it is stated so, we answer:- "Here also, immediately afterwards, the Sruti says, "He has all under His power, He rules over all. " This brings out Brahman's irresistible will and lordship over all. The passage in question therefore means, "Iswara has all things, sentient and non-sentient as his body and is seen in all modes (or prakaras). He is the Lord of all. " What is denied here is the existence of anything other than those that have Brahman as their soul and not the plurality that Advaitins have in mind. This is the real meaning Br. Up. 4-8-6. Br. Up. 6-4-22,75 of all such Srutis. Therefore, nowhere do we find any Sruti which denies Brahman's being qualified with attributes. Here ends the argument that the doctrine of Brahman's association with ignorance is against the spirit of the Srutis. The argument that Brahman's association with ignorance is also against reason.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The text adduced is followed immediately in the same discourse of the Upanishad by the glorification of the ‘Ruler of all, the Lord of all (Brh. Ar. 6:4:22)’. The subsequent texts assert that Brahman’s will comes true and that Brahman is the Lord of all. The truth is that the supreme ruler has all sentient and non-sentient entities as his body and has them as his modes. He is the sole lord of all existence. Plurality of existence as not sustained and ensouled by Brahman is repudiated in this passage. It is this plurality, antithetical to the assertion of the absolute supremacy of the highest Self that is denied. So this denial of plurality does not meet the requirements of your position. All texts of this character follow this fundamental principle. Nowhere, therefore, do we meet with a scriptural utterance that repudiates all differentiations.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'नेहनानास्ति किंचन' इत्यादिना नानात्व प्रति षेध एवदृश्यत इतिचेत्, अत्रापि उत्तरत्र 'सर्वस्यवळी सर्व स्येशानः' इति सत्यसंकल्पत्व-सर्वेश्वरत्व प्रति- पादनात्, चेतनाचेतनवस्तु शरीरः ईश्वरइति, सर्वप्रकार संस्थितः सर्वेश्वरः सएक ए वेति, तत्प्रत्यनीका ब्रह्मात्मक
+186
+वेदार्थ संग्रहः
+
+नानात्वं प्रतिषिद्धं. नभवदभिमतम् । सर्वासु एवं प्रकारासु श्रुतिषु इयमेव स्थितिःइति, न क्वचिदपि ब्रह्मणः सविशेषत्व निषेधवाची कोऒ पिशद्दो दृश्यते।
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्राप्य् उत्तरत्र सर्वस्य वशी सर्वस्येशन इति 
@@ -88,6 +143,30 @@ title = "१३ नेह नानास्ति"
 <details><summary>नीलमेघः</summary>
 
 अन्यान्य श्रुतिवाक्यों का भी निर्वाह इस प्रकार हो जाता है। अबतक कहे गये न्यायों के अनुसार सब श्रुतियों का समन्वय हो जाता है । सब श्रुतियों का अर्थ ऐसा ही है जैसा अबतक कहा गया है। श्रुतियों में कहीं भी ब्रह्म के सविशेषत्व का खण्डन करने वाला एक भी शब्द नहीं है । इस विस्तृत विचार से सिद्ध होता है कि श्रीशंकराचार्यप्रवर्तित अद्वै तसिद्धान्त श्रुतिविरुद्ध है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 40. Furthermore, you cannot interpret like this: Brahman who in reality is mere non-differentiated knowledge finds nonetheless variety in Himself when his own proper form is obscured by obscuring nescience. Obscuration is by definition the negation of illumination; so, since you do not admit that illumination is a property of, and exceeding, the proper form itself, it would follow that illumination is the proper form so that actually the proper form itself would disappear! To say that knowledge synonymous with illumination is permanent and that illumination is obscured by nescience, means either that the illumination is prevented from originating, or that existing illumination is terminated. Either alternative would mean that, since no illumination can originate, the proper form has ceased to exist. -But illumination remains permanent and untransformed. Then what you say boils down to this: even though there be nescience, there is nothing hidden in Brahman: hence follows that He finds variety in Himself. Now this makes no sense to honest people. [^212_182a]
+[^212_182a]: 182a. satso anirvacaniyam: a pun on the repetitious sadasadanirvacaniya- with which the advaitin describes his māyā or avidyā,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Further, the contention of the Advaitins that Brahman is pure consciousness without any attributes (or particularising features) and that, its real nature being concealed by avidya (ignorance or nescience), Brahman sees plurality imposed on it (illusorily), this contention is untenable. Concealment means obstruction to luminosity. You do not admit that Brahman, which is consciousness (light or luminosity,) has any attribute called luminosity other than itself. If (you say) that there is obstruction or concealment of luminosity which is (Brahman), it would mean that Brahman itself ceases to exist. To say that consciousness (Brahman), which is a synonym for luminosity, is eternal and, at the same time, to say that this luminosity is concealed by avidya is childish, (because it would be making contradictory statements.). When it is said that luminosity is concealed by avidya, it should mean (one of two things)-obstruction to the origination (utpatti) of luminosity or (obscuration or) destruction of already existing luminosity. Since (it is held) that luminosity is not a thing which has been newly created, it would follow that luminosity already existing perishes. (How then could it be said to be [[76]] eternal?). If, on the other hand, it is maintained that luminosity is eternal and unchanging, nothing could be said to be concealed in Brahman by avidya, even though the latter exists. To say that, owing to avidya, Brahman suffers obscuration and sees plurality is inconsistent.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further you hold that pure undifferentiated knowledge is Brahman and having its essential nature veiled by the veiling nescience, it observes pluralities within itself. Now this is an untenable doctrine. Veiling means elimination of light. As you do not admit an attributive light distinct from the substantive nature of Brahman, and as you hold that the substantive nature of Brahman is this light of knowledge, the postulated elimination of light would be the destruction of the substantive nature of Brahman. If it be said, ‘Light here means knowledge. Knowledge is eternal. The light of knowledge is veiled by nescience, we say in reply that these are contentions indicative of immaturity of thought. If the light is concealed by nescience, this concealment should take one of these two forms: It must obstruct the generation of light or it must annihilate the existing light. Since you do not admit that this light is subject to processes like generation, the concealment posited can be nothing but annihilation. When you assert that it is eternal and immutable and it abides as such, you are saying In effect that though nescience is there, nothing is concealed in Brahman. In the same breath you say that Brahman observes plurality. Surely a doctrine like this cannot be submitted to the scrutiny of those who know.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -123,6 +202,50 @@ title = "१३ नेह नानास्ति"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 41. But even you must agree[^212_183] that the proper form of the soul is knowledge and that the soul is self-illuminating.
+[^212_183]: 183. Both R. and S. hold that the atman is essentially knowledge, but where S. defines the essence as knowledge, R. regards knowledge as the essential property of a substance; and where S. accepts only one atman that is at once identical with Brahman, R. admits an infinite plurality of individual atmans subordinated to the Supreme Brahman. Now, when the soul is erroneously identified[^212_184] with the proper form of its body, god etc, we must necessarily resort to assuming that the illumination of its proper form is obscured, inasmuch as no other formation[^212_185] can be superimposed on the soul proper when the soul's proper form is known.
+[^212_184]: 184. abhimana, see supra note § 24.
+[^212_185]: 185. akara- "configuration, characteristic form". The atman is, acc. to R. jñānai- kakara ( jñanasvarupa-); by the process of abhimana "présumption (Renou)" the atman is erroneously identified with the empirical ego of a given body: the body's akära is superimposed on it; now, this superimposition is only conceivable if the proper form is not evident as such.-The term adhyasa supra note 136 belongs particularly to the advaitin's terminology; R. avoids using it. Besides, the error that you have pointed out applies to only one soul in our case, whereas in your case, since you assume an infinite number of souls, you have to solve it for all souls. [[P213]]
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This position of the Advaitin is indeed inexpressible, anirvachaniya, (not worth putting forward) in the presence of thinking men. Nors-Advaitins say that avidya is neither an existent like Brahman nor a non-existent like the flower in the sky, but a thing that has an inexplicable or inexpressible (anirvachaniya) existence, Ramanuja uses the word here in a different sense, meaning that their position is indeed indefensible. But, sir, the Advaitin might say, "You have also to postulate a self whose nature is knowledge or consciousness and state that this consciousness is self-luminous. When this self imagines that it is a god and the like, it will have to be admitted (by you alsɔ) that this self-luminosity undergoes obscuration, for if there is self-luminosity, it would be impossible to imagine the super-imposition on itself of any other form (like that of god, man and the like). Therefore, the untenability that you have pointed out in our doctrine is common to you also.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): But you too must hold that the essential nature of the Atman is consciousness. Atman is self-luminous. To account for its wrong identification with the body, the concealment of the essential nature must be postulated. If the nature of an entity stands revealed, it is impossible that characteristics that do not belong to it can be wrongly attributed to it. Therefore, the difficulty, you urge against us, faces you also. Indeed the position is far worse for you. Since we maintain that there is only one self, the unaccountability urged, attaches to our account of that one single entity.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अपिच "निर्विशेषज्ञानमात्रंब्रह्मः तच्च आच्छादिका- विद्यातिरोहितस्वरूपं, स्वगतनानात्वं पश्यति" इत्य- यमर्दनघट ते |
+
+अनुवादमु:- मरियु, 'ऎट्टि विशेषमुलु लेनि ज्ञानमुमात्रमे स्वरूपमुगागल ब्रह्ममु, तनसु आवरिंचिन अविद्यचे कप्पबडि तॆलियरानि स्वरूपमु कलदियै, तनयंदे तानु भेदमुनु दर्शिंचु चुन्नदि' अनुनीविषयमु कुदरदु. तिरोधानमु (कप्पबडि तॆलिय : राकुंडुट) अनगा प्रकाशमु निवारिंपबडुटये. ब्रह्ममुनकु स्वरूपमुकंटे वेरुग 'प्रकाशम'नु धर्ममेदियु अंगीकरिंपबड लेदु कनुक, प्रकाशमे ब्रह्ममुनकु स्वरूपमु. कावुन (प्रकाशमु तिरोहितमैनदि अन्नप्पुडु) स्वरूपनाशमे कलुगवलसिवच्चुनु. प्रकाशमनगा ज्ञानमेकनुक, ज्ञानरूपमैन प्रकाशमु अविद्यचे कप्पबडिन दन्नचो, इदि अज्ञुडु पलिकिन माटियगुनु. अविद्यचे 'प्रकाशमु' तिरोहितमैनदि (कप्पबडिनदि) अन्नचो, प्रकाशमु (ज्ञानमु) पुट्टुनदि कादु कावुन दानिकि स्वरूपनाशमेर्पडिनदनिये अनवलसिवच्चुनु.. मरि, प्रकाशमु.---नित्यमु, निर्विकारमुनै युंडुननि यंदुरा? अट्लैनचो, अविद्ययुन्नप्पटिकिनि, नित्यप्रकाशमगु ब्रह्ममंदु कप्पबडिन यंशमेदियुलेदु कनुक, अट्टि ब्रह्ममु नानात्वमुनु (प्रपंचरूपमगु भेदमुनु) चूचुचुन्नदनु मी व्यवहारमु सज्ज नुललो 'अनिर्वचनीयमे' (निर्वचिंपरानिदे) यगुनुक.दाः (इट्टिदनि विवरिंचुटकु कुदरनिदे यगुननि तात्पर्यमु)
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इच्चटिनुंडि प्रारंभिंचि भगवद्रामानुजुलु भगवत्पादशंकरुलचे निरूपिंपबडिन 'अविद्य'यनु विषयमुन एडु विधमुलगु अनुपपत्तुलनु (दोषमुलनु) चूपुचुन्नारु. ई घट्टमु वारि श्रीभाष्यमुनगल जिज्ञासाधिकरणमुन चाल विस्तारमुग बहु विध युक्तुलतो निरूपिंपबडिनदि. ई मुंदु निरूपिंपबोवु मूल ग्रंथमु स्पष्टपडुटकै आयेडु अनुपपत्तुलनिच्चट संग्रहिंचि चूपुट जरुगुचुन्नदि,
+190
+वेदार्थ संग्रहः
+
+(3) स्वरूपानुपपत्ति:- अविद्ययनु दोषमु, परमार्थमाः (वास्तवमा?) अपरमार्थमा? परमार्थमन्नचो ब्रह्ममुकंटॆ भिन्न मा? बह्म स्वरूपमा? ब्रह्ममुकंटॆ भिन्न मन्नचो - दृगू वमा? दृष्टया? लेक दृश्यमा? इवियेवियु कुदरवनुट,
+
+(6) इट्टि अविद्यनु निर्विशेषचिन्मात्रमगु ब्रह्ममुयॊक्क ज्ञानमे पोगॊट्टुनु अनुनदि कुदरदनुट 'निवर्त कानुपपत्ति .’
+
+ति
+(7) ब्रह्मात्मैकत्व ज्ञानमुचेतने (ब्रह्ममु- आत्म ऒक्कटेननु ज्ञानमुचेतने) अविद्यानिवृत्ति (अविद्य तॊलगुट) अनुनदि कुदरदनुट निवृत्त्यनुपपत्ति . ई सप्त विध दोषमुले इप्पटिनुंडि मुंदुमुंदु ग्रंथमुन भगवद्रामानुजुलचे निरूपिंपबडुचुन्नवि.
+
+इच्चट अविद्यचे ब्रह्ममु तिरोहितमैनदनुट कुदरदनि चॆप्पु टचे ब्रह्ममु अविद्य काश्रयमु कादनि चॆप्पिनट्लै नदि कनुक 'आश्र यानुपपति ' अनु मॊदटि दोषमु सूचिंपबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च निर्विशेषज्ञानमात्रं ब्रह्म तच् चाच्छादिकाविद्यातिरोहितस्वरूपं स्वगतनानात्वं पश्यतीत्य् अयम् अर्थो न घटते । 
@@ -140,6 +263,27 @@ title = "१३ नेह नानास्ति"
 <details><summary>नीलमेघः</summary>
 
 प्रकाश को नष्ट करना ही तिरोधान है । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Furthermore, the untenability pointed out by you against us is only in relation to a single self (viz., Brahman), whereas, since you postulate an infinity of souls (the jivatmas or individual souls), this untenability will, in your case, have to be disproved in all of them".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+As you uphold the existence of an infinite number of selves, you have to face this charge of unaccountability in your account of all those infinite number of entities.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'आश्रयो ऒस्यास्ति रोधिः, स्वरूपं, सदसदन्यता ! मानं, निवर्तकंचैव, निवृत्ति र्नो पपद्यते॥
+
+(2) तिरोधानानानुपपत्ति:- अविद्य, प्रकाशस्वरूपमगु वर ब्रह्ममुनु कप्पिपुच्चुननुनदि कुदरदनुट.
+
+तदाह मनुः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -172,6 +316,33 @@ title = "१३ नेह नानास्ति"
 ऐसी स्थिति में अविद्या से ब्रह्मस्वरूप का तिरोधान होते समय ब्रह्मस्वरूप को नष्ट होना पड़ेगा ।  
 यह दोष उपस्थित होता है अद्वैतियों ने ब्रह्म को नित्य माना है ।  
 यह अर्थ खण्डित हो जाता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 42. The reply to this objection is this. The Supreme Brahman is by nature such that his proper form is absolutely opposed to imperfection and is solely constituted by infinite knowledge and bliss. He is an ocean of noble qualities[^213_186]-unlimited, unsurpassed and immeasurable which are proper to his nature.
+[^213_186]: 186. udaraguna-, synonymous with kalyanaguna-, supra note 5. His mode of being is that He is modified by all creatures, for his body is constituted by all entities because he is the inner Ruler of all entities: firstly the non-spiritual entities which enable the spiritual entities to attain the supreme salutary Goal, which are liable to evolutions of infinite variety and which are the objects of experiences for the spiritual entities, and secondly, the spiritual entities themselves which are of an infinite variety, either bond or released: the sum-total of these entities consti- tutes a particle of Brahman and forms the material for his sport.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+To this we reply, "There is nothing difficult for us to prove since we believe that the aim of Vedanta is a knowledge of God or Brahman, that Brahman is, by nature, free from all imperfections, that He is solely of the nature of knowledge and bliss, that He is the abode, by nature, of bound- [[77]] less, unsurpassed, and innumerable noble qualities;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): Our thesis about the Reality and the ways of knowing can be formulated n this way: The supreme Brahman is by its inherent nature antithetical to all imperfections. Its substantive nature consists solely of infinite knowledge and bliss. It is an ocean of exalted attributes which are natural to it and are all-surpassing in their excellence. Its glories are boundless and not tainted by mutations in time, time which is the operative principle of change in the form of origination, subsistence and destruction and consists of limitless number of units, like seconds, minutes, hours up to vast epochs. Brahman has as the instruments of its mighty sport and as forming its own parts an infinite number of individual souls bound as well as free and also the physical universe, which latter has the power of passing through evolutions marvellous and boundless. Brahman is the inner ruler of the finite selves and the non-sentient nature. They form its body. It owns them as its modes. Such supreme Brahman is the reality to be known.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+191
+
+मू॥ ननु च भवतो2पि विज्ञानस्वरूप आत्मा अभ्युपगंतव्यः. सच स्वयंप्रकाशः | तस्यदेवादि स्वरूपात्माभिमाने स्वरूपप्रकाशतिरोधानमवळ्याश्रयणीयम् । स्वरूप - प्रकाशेसति स्वात्मनि आकारान राध्यासाऒ.योगात् | अशोधवतश्च समान्कोयंदोषः। किंच अस्माकमेक- स्मिन्नेव आत्मनि भवदुदीरितं दुर्घटम्, भवताम् आत्मा नन्त्या2भ्युपगमात् सर्वेष्वयं दोषः परिहरणीयः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -219,6 +390,12 @@ title = "१३ नेह नानास्ति"
 क्या इसका यह भाव है कि  
 अविद्या से प्रकाश की उत्पत्ति रुक जाती है,  
 अथवा यह भाव है कि विद्यमान प्रकाश का नाश हो जाता है। 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+(5) प्रमाणा नुपपत्ति
+:- अविद्य - प्रत्यक्षादि प्रमाणमुलचे सिद्दिंपदनुट.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -270,6 +447,22 @@ title = "१३ नेह नानास्ति"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तिरोधानंनाम प्रकाशनिवारणम् | स्वरूपाति रेकि- प्रकाशधर्मानभ्युपगमेन, प्रकाशस्यैव स्वरूपत्वात् स्वरूपनाश एवस्यात् प्रकाशपर्यायं 'ज्ञानं नित्यं, सचप्रकाशः अविद्यातिरोहितइति बालिश भाषितमिदम् | | अविद्यया प्रकाशस्ति रोहितइति प्रकाशस्य अनुत्पाद्य- त्वात् स्वरूपनाशएवस्यात् | प्रकाशः नित्योनिर्विकार - नैष्ठति इतिचेत्', सत्यामप्यविद्यायां ब्रह्मणिन किंचित् तिरोहितमिति, नानात्वंपश्यति इति भवतामयं व्यव-
+वेदार्थ संग्रहमु
+
+हारः सत्सु अनिर्वचनीयः एमः
+189
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+(1) आश्रयानुपपत्ति :- अविद्य जीवु नाश्रयिंचियुन्नदा? लेक ब्रह्ममुना? अनि विकल्पिंचि 'आश्रयमु' कुदरदनुट.
+
+(4) अविद्य- सत्तु कादु- असत्तु कादु ई रॆंडिंटिकंटॆ भिन्नमै अनिर्वचनीयमु. इट्ल नुट कुदरदनि निरूपिंचुट 'अनिर्वचनीयानु पपत्ति .'
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रकाशो नित्यो निर्विकारस् तिष्ठतीति चेत् - सत्याम् अप्य् अविद्यायां ब्रह्मणि न किंचित् तिरोहितम् इति नानात्वं पश्यतीति भवताम् अयं व्यवहारः सत्स्व् अनिर्वचनीय एव ।
@@ -311,6 +504,14 @@ title = "१३ नेह नानास्ति"
 यह वाक्य आत्मा को  
 स्वयंप्रकाश सिद्ध करता है ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ओयी! मी मतमुनकूड (भगवद्रामानुज मतमुनकूड) आत्म-विज्ञानमे स्वरूपमुगा कलदनि यंगीकरिंप वलसियुन्नदि. आ विज्ञान स्वरूपमगु आत्म- स्वयंप्रकाशमु.
+आ
+1
+192
 </details>
 
 <details><summary>मूलम्</summary>
@@ -576,6 +777,12 @@ title = "१३ नेह नानास्ति"
 
 </details>
 
+<details><summary>rAghavAchAr</summary>
+
+The Veda, Rik.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वाभाविकानवधिकातिशयापरिमितोदारगुणसागरं 
@@ -659,6 +866,38 @@ title = "१३ नेह नानास्ति"
 अद्वैतियों के शास्त्रविरुद्ध ये अर्थ  
 तर्क से कट सकते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+They constitute his infinite, universal supernal manifestation which is not affected by the evolutions[^213_187] that are brought about by Time, whose proper form comprises countless divisions, from the smallest to the highest units[^213_188] and which is the operative cause of all evolutions of the Universe: origination, subsistence, resorption etc It is this Brahman who is the object of our knowledge, that is knowledge imparted by the Veda.
+[^213_187]: 187. parinama-
+[^213_188]: 188. nimesakasthakalamuhurtaparardhaparyanta-; nimesa- "instant": 15 nimesas make one kasthä: 30 kasthas 1 kala; 30 kalas 1 muhurta: 30 muhurtas one natural day (cf. VP. 1, 3, 8-9); parärdha- "half the duration of Brahma's life; cosmic life so far lapsed" VP. 1, 3, 26-28. To this passage cf. VP, 4, 1, 84 kalamuhurtadimayaś ca kalo na yadvibhuteḥ parinämahetuh. S. adds that Time, though effecting evolution in matter, is subject to evolution itself: nimesa etc. are the various products. There is no evidence that R. subscribed to the Pañcaratra conception of akhandakala- "impartite Time" cf. SCHRADER, Pancarātra p. 66; repeated YID V, p. 77; def. ib. akhandah kalo nityah karyah punar anityaḥ (sc. kalah).
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+that Brahman has two regions of magnificence (vibhuti), that of these two, one (nitya vibhuti) is infinite and untouched by the modifications or changes due to time which is the accessory (nimitta) cause of all modifications like the origin, continuance and perishing of all material things, (Prakrita)-time which is subject to modifications like nimesha, kashta, kala, muhurtha and other measures extending up to parardha, that the other region of magnificence (lila vibhuti) consists of infinite sentient beings, bound and free (baddha and mukta), who are parts of Himself and, likewise, of all nonsentient things which are subject to infinite, wonderful and varied changes and which form the objects of enjoyment for the sentient beings, that Brahman has all these as accessories for His sportful activity (Lila);
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अत्य्रोच्यते!
+
+स्वभावतः मलप्र्रात्यनीकानन्त ज्ञानानंदैकस्वरूपं. स्वाभाविकाशतिशयापरिमितो दारगुणसागरं. निमेषन् काषा... कला-मुहूर्तादि. परार्थपर्यन्ता परिमितव्यवच्चेद - स्वरूप.सर्वोत्पत्ति स्थितिविनाशादि - सर्वपरिणामनिमित्त भूत कालकृतपरिणामास्पृष्ट- "अनंतमहाविभूति", स्वलीला परिकरस्वांशभूतानन - बद्द - मुक्त - नानाविधचेतन - तद्भो ग्यानन्त विचित्रपरिणामशक्ति चेत नेतरवस्तुजातान्त र्यामित्व- कृत-सर्वशरीरत्व-सर्वप्रकारावस्थानावस्थितम्,
+
+दीनिकि इक्कड समाधानमु चॆप्पबडुचुन्नदि. 'माकु पर मात्म (परब्रह्ममु) वेद्युडु (तॆलियदगिनवाडु) आयन ऎट्टिवाडु? अन्न चो— स्वभावमुचेतने सकल दोषमुलकु विरुद्दमु लै अपरिच्छि न्नमुलैन (इंत अनि कॊलुचुटकु वीलुकानि ज्ञानानंदमुले स्वरू पमुगा कलवाडु. सहजमुगने अंतुलेनि अतिशयमुतो (महत्त्व मुतो) कूडिन लॆक्किंप वीलुकानि उदारमुलैन गुणमुलकु समुद्र मुवलॆ स्थानमैनवाडु. निमेषमु (रॆप्पपाटु कालमु) काष्ठ (पदि हेनु निमेषमुलु) कळ मुप्पदि काष्टमुलु) मुहूर्तमु मुप्पदि कळलु) मॊदलु, परार्थमु (चिट्टचिवरि संख्य) वरकुगल अनंतमु
+वेदार्थ संग्रहमु
+193
+
+मुनु—इट्टि सत्यमगु वेदमुनु (प्रमाणमुग) अंगीकरिंचिन माकु सिद्दिंपनिदेमुंडुनु?
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- 'विधि' अनगा इदि चेयवलयुननि नियमिंचु वेदवाक्यमु. मंत्रमुलनगा यागादि प्रयोगमुलंदलि यर्थ मुलनु स्मरिंपजेयु वेदवाक्यमुलु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -754,6 +993,58 @@ title = "१३ नेह नानास्ति"
 अद्वैतमत और विशिष्टाद्वैतमत में  
 समता सर्वथा है ही नहीं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+This Veda consists of numberless branches arranging themselves according to the part they belong to, Rg-, Yajur-, Sama- and Atharvaveda, whose established doctrines have been transmitted in an uninterrupted series of studies,[^213_189] itihasa, purāṇa, dharmasastra etc which are all founded on the Veda, consisting in vidhi,[^213_190] arthavada[^213_191] and mantra,[^213_192] and which are instituted by a great number of sages who were capable of immediate presentation of Brahman, such as the venerable Dvaipayana, Parāśara, Valmiki, Manu, Yajnavalkya,[^213_193] Gautama,[^213_194] Apastamba[^214_195] etc Now we recognize Brahman as the object of our know- ledge and the Veda as the pramana of our knowledge: could we then be unable to reach a proved conclusion?
+[^213_189]: 189. patha- "lit. recital" the oral traditions of the Vedic schools; the idea is that these texts do only repeat, in a more comprehensible form, what from all eternity had been formulated in the Veda.
+[^213_190]: 190. vidhi- "injunction."
+[^213_191]: 191. arthavada- "exegetical portion."
+[^213_192]: 192. mantra- "Vedic stanza used in ritual,"
+[^213_193]: 193. Author of Yajnyavalkyasmrti.
+[^213_194]: 194. Author of Gautamiyadharmasastra. As the venerable Dvaipāyaṇa declares in the Mahābhārata: .... who knows that I, unborn and undying, am the world's sovereign lord,[^214_196] Two orders of entities are in this world, a transi- tory and an imperishable one: the transitory comprises all elements, the imperishable one is called kütastha. But there is another higher person that is called the Supreme Spirit, who is the eternal Lord who penetrates and supports the entire Universe.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+and that by being the inner ruler or controller within them, He has all things as His body and as His modes or attributes. We believe also that the sources of our knowledge are the Vedas, Rik, Yajus, Saman, and Atharvan, which are true and consist of endless branches (sakha) and have come down to us in a continuous oral tradition without beginning and without end and that these Vedas find their elucidation and elaboration (Upabrahmanam) in the Puranas and Dharmasastras, which are themselves based on the Vedas with their three parts, injunctions (vidhi), explanations (arthavada) and hymns (mantra) and which were composed by many sages capable of realising Brahman-sages like Bhagavan Dvaipayana (Vyasa), Parasara, Valmiki, Manu, Yagnavalkya, Goutama, and Apastamba. For instance, it has been said by Bhagavan Dvaipayana in the Mahabharata, "He who knows that I have no birth, that I am always free from birth and that I am the Supreme Ruler of the world (he will be made pure of [[10]] [[78]] all sins)".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Yajus, Saman and Atharvan, branching forth thousandfold, beginningless and endless in its unbroken tradition, embodying the ultimate truth, is the basis of philosophical knowledge. This, in all its three sections, namely, injunctions, explanations and hymns, is supported and interpreted by the Itihasas, Puranas, and Dharma Shastras, composed by the great sages, like Bhagavan Dvaipayana, Parashara, Valmiki, Manu, Yajñavalkya, Gautama and Apastamba, who have attained the direct vision of the supreme Brahman. This body of transcendent knowledge, interpreted and augmented in the supplementary sacred texts of these perfect sages, is the final authority. Can there be any insuperable difficulty for us, possessed of this magnificent conception of knowledge and reality?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+—
+परं-
+
+ब्रह्म च वेद्यं, तत्साक्षातारक्षम-भगवद् द्वैपायन- पराशर_वाल्मीकि — मनु - याज्ञ वल्क्य - गौतमापस्तंब प्रभृति...मुनिगणप्रणीत .-. विध्यर्थ वादमंत्ररूप वेद. मूलेतिहासपुराण_धर्मशास्त्रोपबृंहित---परमार्थ भू- तानादि निधनाविच्छिन्न संप्रदाय .ऋग्यजुस्सामाधर्व- रूपानस्त राखं वेदं च अभ्युपगच्छतामस्माकं किं न सेत्प्यति?
+
+...
+> > > > > > > > > > > वेदार्थ संग्रहः
+
+(तनंत तानु, तनकॊरकु प्रकाशिंचुनदि.) दानिकि देवतलु मुन्नगु ( देवतलु, मनुष्युलु, पशुपक्षुलु, वृक्षमुलु, पर्वतमुलु ( मुन्नगु) देहमुलयंदु, आत्माभिनूनमु कलिगि प्पुडु (ई देहमे आत्म अनु तादात्म्यबुद्धि कलिगिनप्पुडु) (आत्मयॊक्क) विज्ञान स्वरूपमुनकु 'तिरोधानमु' (कप्पबडुट अनुनदि) एर्पडिनदनि तप्पक आश्रयिंपवलसिनदे कदा! तनंत तानु स्वयमुगा तन आत्म स्वरूपमु प्रकाशिंचुचुंडगा, वेरॊक आकारमुनु आरोपिंचुट कुदरदु कदा! कावुन मी मतमुनकूड भगवद्रामानुजमतमुनकूड) 'प्रकाश तिरोधानमु' (आत्मकु स्वरूपमैन ज्ञानमुयॊक्क प्रकाशमु कप्पबडुट) अनु दोषमु समानमुगने उन्नदिकदा! मरियु, मा मतमुन (आत्म ऒक्कटेननि अंगीकरिंचिन शांकरमतमुन) आत्म ऒक्कटे कनुक, ऒक आत्मयंदु मात्रमे मीरु चॆप्पिन दोषमु मरि, मीको-आत्मलु अनंतमुलनि कदा अभिमतमु: अप्पुडु—आत्मलन्निंटियंदुनु - आत्मलकु स्वरूपमैन ज्ञानमुल यॊक्क प्रकाशमु (प्रसारमु) तिरोहितमगुट (कप्पबडुट) अनु दोषमु कलुगुचुन्नदिकदा! (कनुक) ई दोषमुनु, मीरुकूड तॊल गिंचुकॊनवलसिनदे! (इदि पूर्वपक्षमु)
+उंडुनु.
+
+लैन विभागमुलु स्वरूपमुगा कलिगि, प्रपंचमुयॊक्क, पुट्टुक- उनिकि_लयमु मुन्नगु समस्त परिणाममुलकु (मार्पुलकु) कारणमैन, ये कालमुन्नदो अट्टि कालमुचे कल्पिंपबडिन परिणा ममु टॆंतमात्रमु अंटक 'महाविभूति'यनि व्यवहरिंपबडु वाडु, तन लीलकु साधनमुलुगा, तनकु अंशमुलुगा अमरियुन्न असंख्याकुलगु (लॆक्ककुमिंचिन) बद्दुलु ( संसारबंधमु कलवारु) मुक्तुलु *(*मोक्षमुनु पॊंदिनवारु) मुन्नगु चेतनुलगु जीवुललो अंतर्यामिगा प्रवेशिंचियुन्नवाडु. मरियु, ई जीवुलंदरिकि भोगस्थानमुगा अपारमैन परिणामशक्तितो कूडिन ये वस्तुसमुदाय मुन्नदो दानिलोकूड 'अंतर्यामि'गा प्रवेशिंचियुन्नवाडु. (ई कारणमुग) इवियन्नियु (अनंतसंख्यगल जीवुलु वारिकि भोग स्थानमैन वस्तु समुदायमुलुनु) 'शरीरमु'गा कल्गिनवाडै विभिन्न स्वरूप-स्वभावमुलुकल आकृतुलतो कूडिनवाडु. इट्टि यी पर ब्रह्ममुनु प्रतिपादिंचुनदि ऋक्-यजुस्-साम-अधर्वणमुलनु पेरुलतो अनंतमु लै नशाखलु गल वेदमु. ई वेदमु, आद्यंत मुलुलेनि अविच्चिन्न संप्रदायमु (तॆगिपोनि संप्रदायमु) कलदि. मरियु, परब्रह्ममुनु साक्षात्करिंचुकॊन्न भगवंतुलगु--कृष्ण द्वैपायनुडु, पराशरुडु (व्यासुनि तंड्रि), वाल्मीकि, मनुवु, याज्ञवल्क्युडु, गौतमुडु, आपस्तंबुडु मुन्नगु ऋषुलयॊक्क बृंदमुलचे रचिंपबडि, विधुलु, अर्थवादमुलु, मंत्रमुलु अनु वाटिनि (वेदभागमुलनु) मूलमुगाजेसिकॊनि आविर्भविंचिन इतिहास मुलचेतनु (रामायण-भारतमुलचेतनु) पुराणमुलचेतनु (विष्णु पुराणमु मुन्नगुवाटिचेतनु) धर्मशास्त्रमुलचेतनु उपबृंहितमै (विवरिंपबडि) यथार्थमैनदि. (सत्यमैनदि). इट्टि परब्रह्म
+
+13
+194
+वेदार्थ संग्रहः
+
+वेदार्थ संग्रहमु
+113
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'अर्थवादमु' अनगा --स्तु तिनि, लेक निंदनु बोधिंचु वेदनाक्यमु. 'उपबृंहण’मनगा तामु अध्ययनमुचेसिन वेदशाखल यंदलि अर्थमुलचे, अध्ययनमु चेसियुंडनि शाखललोनि अर्थमुलनु विवरिं चुट. इतिहासपुराणादुलचे वेदार्थमुनु विवरिंपवलयुननि संप्र दायमु. 'इतिहास पुराणाभ्यां वेदं समुपबृंहयेत्' अनि प्र्रमाणमु. इतिहास पुराण धर्मशास्त्रमुलनु रचिंचिनवारु मह र्षुलु कनुक.. वेदमुलवलॆ वारि अनुभवमुकूड सत्यमे तप्प 'मिथ्य' कादनि अभिप्रायमु. कनुक माकु सत्यमैन वेदात्मक प्रमाणमु न्नदनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -963,6 +1254,19 @@ TIT
 इससे पुरुषोत्तमतत्त्व चेतनाचेतनों से सर्वथा विलक्षण प्रमाणित होता है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'द्वाविमौ पुरुषौलोके क्षरश्चाक्षर एवच ः क्षरःसर्वाणि भूतानि कूट स्टोऒक्षर उच्यते ॥ उत्त मः पुरुषस्त्वन्यः परमात्मेत्युदाहृतः॥ योलोकत्प्रयमाविश्य भिभर्यव्यय ईश्वरः॥'
+
+तुडगु मु क्त जीवुडु.'
+
+'ई क्षराक्षर पुरुषुलकंटॆ (बद्ध-मु क्त जीवुलकंटॆ) भिन्नुडुनु, सर्वोत्तमुडुनु अयिन ए पुरुषुडु कलडो आतडे परमात्मयनि चॆप्पबडुचुन्नाडु. ई पुरुषोत्त मुडगु परमात्मये लोकत्रय मुनु (जडप्रकृति--बद्ध जीवुलु, मुक्तजीवुलु अनु मूडिटिनि) अंत
+196
+वेदार्थ संग्रहः
+
+र्यामिगा प्रवेशिंचि, भरिंचुचु, नाशसंबंधमॆंत मात्रमु लेनि वाडुनु, सर्वनियामकुडुनु अयि उन्नाडु'. (श्रीगीत 15-17)
+</details>
+
 <details><summary>मूलम्</summary>
 
 > उत्तमः पुरुषस् त्व् अन्यः  
@@ -1001,6 +1305,32 @@ TIT
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^214_197] And He matures the time; no time is there, there is the Lord alone.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Bhagavan Dvaipayana says in the Mahabharata:— ‘He who knows me, the birthless, and beginningless One, the supreme Lord of the worlds (Gita, 10:3)’ and ‘There are two persons in the world, the perishable and the imperishable. All creatures are the perishable Purusha. The immutable One is the imperishable Purusha. The Purusha who is other than and far surpassing these two is called the supreme Atman. He fills the three worlds and sustains them. He is the everlasting Godhead, (Gita, 15:26)’. ‘Time is subdued there by him. Time is not the master there.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+[श्रीगीत 15-16]
+
+81
+"कालं स पचते तत्प्रनकालस्त त पै प्रभुः| एते पै निरयास्तातः स्थानस्य परमात्मनः॥
+वेदार्थ संग्रहमु
+195
+
+(इंतवरकु चित्-अचित् अनु रॆंडिटिकंटॆनु वेरैन परमात्म- वाटिलो प्रवेशिंचियुंडि भरिंचुचु, स्वामियैयुन्नाडनि चॆप्पबडि नदि.)
+
+‘आ भगवानुडु कालमुनु परिणमिंपजेयुचुन्नाडु. कानि आ कालमु आयनकु अधीनमैयुंडि आयननु स्पृशिंपजालदु. नायना! ईलोकमुलन्नियु परमात्मयॊक्क परमपदस्थानमुनु बट्टि (पोल्चि) चूचिनप्पुडु दुःखभाजनमुलगु नरकमुले यगु चुन्नवि.' (नित्यमगु सुखमुतोकूडि, कालपरिणाममुलकु लॊंगनिदि- परमपदमु लेदा श्रीवैकुंठमनि भावमु) (महाभारतमु-मोक्ष धर्ममु--25-9)
+</details>
+
 <details><summary>मूलम्</summary>
 
 > कालं च पचते तत्र  
@@ -1033,6 +1363,31 @@ TIT
 ये सब श्रीमन्नारायण भगवान् की लीलाविभूति हैं ।  
 इन्हें तर समझना चाहिये क्योंकि यह नश्वर हैं । इस वचन से लीलाविभूति सिद्ध होती है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Those, my dear, are the evolutions of the realm of the Supreme Spirit.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Bhagavad Gita Chapter 10, sloka 3. "In this world there are two kinds of purushas or Jivas - kshara and akshara. Kshara is the class of Jivas bound to Samsara. Akshara is the class of released souls (freed from bondage), "There is a third kind of purusha, who is different (from these two) and who is called Paramatma (the Supreme Self) (in the Srutis).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All these are places of punishment in contrast to the blessed region of the highest Atman’ and ‘All this, beginning from the unmanifested to the particular objects in creation, is subject to mutation and growth.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अव्यक्तादिविशेषान्तं परिणामर्थि संयुतम् | क्रीडा हरेरिदं सर्वं क्षर इत्यवधार्यताम् || "
+
+‘अव्यक्तमु मॊदलु (मूलप्रकृति मॊदलु) सृष्टिलोनि प्रति विशेषवस्तुवु वरकुनुगल 'समस्तमु' परिणाममु चॆंदुट, वृद्धि चॆंदुट अनु विकारमुलकुलोनै उन्नदि. इदियंतयु श्रीमन्नारा यणुनि क्रीडापरिकरमु (आटवस्तुवु), क्षरमु (नाशनशीलमु) अनि तॆलियदगियुन्नदि. (मोक्षधर्ममु 25–10)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1068,6 +1423,36 @@ TIT
 के लिये है, उनके मुखोल्लास के लिये है । 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+He has entered into the three lokas and supports them as their eternal Ruler". Bhagavad Gita Chapter 15, Slokas 16, & 17.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Let all this be understood as the perishable embodiment of Hari’s cosmic play (Bha. Moksha, 25:9)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+[भार, मोक्षधर्म. 25-9]
+
+"कृष्ण एवहिलोकाना मुत्पत्ति रपिचाप्ययः॥ कृष्णस्यहिकृते भूतमिदं विश्वं चराचरम् || " इति |
+
+'अजुडुनु (पुट्टुक लेनिवाडुनु, विकारास्पदमैन अचेतनमगु जडप्रपंचमुकंटॆनु, दानियंदुन्न चेतनुडुगु जीवुनिकंटॆनु भिन्नु डुनु); अनादियु (आदि कलिगिन मुक्तुलैन जीवुलकंटॆ भिन्नु डुनु) सर्वलोकमुलकु महेश्वरुडुनु अयिन नन्नु, ऎव्वडु मोहमुलेनिवाडै तॆलिसिकॊनुनो, वाडु सर्वपापमुलनुंडि विमुक्तु डगुनु' *(*श्रीगीत-10-3)
+
+'भगवानुडगु कृष्णुडे समस्त लोकमुल पुट्टुककु, लयमुनकु कारणमु. कृष्णुनिकॊरके ई समस्त चराचर प्रपंचमु एर्पडिनदि.' (भार. सभा, 38-23)
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+\=
+
+\=
+</details>
+
 <details><summary>मूलम्</summary>
 
 > कृष्ण एव हि लोकानाम्  
@@ -1091,6 +1476,39 @@ TIT
 <details><summary>नीलमेघः</summary>
 
 इस वचन से सिद्ध होता है कि इस जगत् की उत्पत्ति स्थिति और विनाश श्रीभगवान् के अधीन हैं तथा यह जगत् श्रीभगवान् की वस्तु है ।[[९६]]  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+You should reflect on this that this entire transcient Universe, evolving from the unevolved to the last differentiations and owning a wealth of developments, is Hari's sport. [^214_198] For in Kṛṣṇa alone is the rise and decline of the worlds, and for Krsna exist all these beings animate and inanimate. [^214_199] Here *kṛṣṇasya hi kyte* "for Krsna" means that the Universe is an accessory to Krsna.
+[^214_199]: 199. MBh. 2, 38, 23 Krsna eva hi lokānām.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+NOTE LokasThe word here does not mean worlds'. but those that are known by the pramanas as existing (i. e.) matter (the non-sentient) and sentient beings who are either bound to samsara or released from it, "Time (which changes all things here) is itself worn out there (in nitya vibhuti) (or the transcendental world of Brahman) and has no control at all there". Mahabharata: Santiparva 196-9. "Compared to that (transcendental world of Brahman), these things (that we see) here are hells. " Santiparva 198-6. “All this of the name of kshara from avyakta to visesha, which are subject to change is for the sport of Hari.” Santiparva 206-58. "Krishna is indeed the origin of the worlds and, likewise, of their dissolution. This universe with all moving and non-moving things exists for Krishna." The phrase "for Krishna" means that everything is for (the fulfilment of) His purposes.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Krishna is the beginning and the end of all the worlds. The entire universe of animate and inanimate existences is for his sake (Bha. Sabha, 38: 23)’. The terms ‘for his sake’ mean that it has value only in being instrumental to him.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+[भा. सभा. 38–23)
+
+कृष्णस्य हिकृते इति। कृष्णस्य शेषभूतमित्यर्थः|
+
+अनुवादमु:- भगवानुडगु कृष्णद्वैपायनुडु .—महाभारत मुन निट्लु चॆप्पिनाडु.
+
+'क्षरुडुनु-अक्षरुडुनु अनि इद्दरु पुरुषुलु लोकमुन प्रसिद्धुलु. चतुर्मुखब्रह्ममॊदलु स्तंबमु (दुब्बु) वरकुगल नशिंचु स्वभा वमुगल जडप्रकृतितोकूडिन सर्वभूतमुलुनु क्षरशब्दमुचे चॆप्प अक्षरुडनगा जडमैन प्रकृतितो संबंधमु लेवि विकाररहि
+बडुनु.
+
+इक्कड “कृष्णस्यकृते” ‘कृष्णुनिकॊरकु' अनियनुटचे कृष्णुनकु (परमात्मकु) 'शेषमु' (आयनकु परतंत्रमै आयनके अतिशय मुनु तॆच्चुनदि) अनियर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1147,6 +1565,27 @@ TIT
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^214_200] The venerable Parāśara too declares: "The word Bhagavat is used for the pure Supreme Brahman in his infinite manifestation as the first universal cause.
+[^214_200]: 200. Same interpretation GBh. 4, 4; on sesa- supra note 3 and infra § 122. [^214_201] The word Bhagavat connotes all his perfections, knowledge, power, strength, sovereignty, forti- tude and glory, without any imperfect quality etc[^214_202] Thus this word Bhagavat is a master-word applicable to none but Vasudeva who is the Supreme Brahman.
+[^214_201]: 201. VP. 6, 5, 72 suddhe mahāvibhūtyäkhye.
+[^214_202]: 202. VP. 6, 5, 79 jñanasaktibalaiśvarya-.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+And Bhagavan Parasara says:- "The word 'Bhagavan' denotes, O Maitreya, the Supreme Brahman, who is ever pure, for whom exist the two (great) vibhutis and who is the (final) cause of all causes. " Vishnu Puranam 6, 5, 72. [[79]] Jnana (wisdom), power, strength, lordship, prowess, splendour - these are, without any exception, expressed by the word "Bhagavan" without any imperfections whatsoever. " Vishnupuranam 6-5-79 O Maitreya, this great word "Bhagavan" refers only to Vasudeva, who is the Supreme Brahman". Vishnupuranam 6-1-76.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Bhagavan Parashara also says: ‘Maitreya, the name “Bhagavat” is applied to the pure One of infinite glory, to the supreme Brahman, who is the cause of all causes (Vi, 6:5:72)’ ‘The word “Bhagavat” signifies knowledge, power of action, sustaining strength, sovereignty (in rule), energy and radiance. It signifies these perfections in their entirety and also the total exclusion of evil attributes (Vi, 6:5:79)’.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 भगवता पराशरेणाप्य् उक्तम्  
@@ -1183,6 +1622,15 @@ TIT
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+"शुद्धे महाविभूत्याख्ये पठेब्रह्मणि शब्द्यते मैत्रेयः भगवच्छब्दः सर्वकारण कारणे॥ ज्ञानशक्ति बलैश्वर्य वीर्यतेजांस्यशेषतः॥ भगवच्छब्दवाच्यानि विना हेयैर्गुणादिखि |
+
+'ज्ञानमु, शक्ति, बलयु, ऐश्वर्यमु, वीर्यमु, तेजस्सु, अनु-ई यारुगुणमुलुनु- निंद्यमुलगु गुणमुलनु विडचि भगव च्छब्दमुचे पेर्कॊनदगियुन्नवि. '
+
+'वासुदेवुनियंदुमात्रमे.. 'पूजिंपदगिनवाडु' अनुव्युत्पत्ति (निर्वचनमु)कल भगवच्छब्दमु मुख्यमुग प्रयोगिंपबडुचुन्नदि. इतरत्र (पेरुव्यक्तुलयंदु) औपचारिकमुग (कॊन्नि धर्ममुल नारोपिंचुटद्वारा) भगवच्छब्दमु व्यवहरिंपबडुचुन्नदि.' [भग वच्छब्दमुयॊक्क निर्वचनमुनु, 31, 32व पेजीललो चूडुडु ]
+</details>
+
 <details><summary>मूलम्</summary>
 
 > ज्ञानशक्तिबलैश्वर्य-  
@@ -1216,6 +1664,28 @@ TIT
 योगशक्ति है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^214_203] This term, whose object, expression and signification are so worthy, applies directly only to Him, and to others only indirectly.
+[^214_203]: 203. VP. 6, 5, 76 evam esa mahāśabdo.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Thus the great name “Bhagavat” denotes Vasudeva, the highest Brahman. It applies to none else. It also carries the significance of the word “adorable”. Its application to the highest One, Vasudeva, is direct and primary. When it is used for any one else, it is used in a secondary sense (Vi, 6:5:75)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- भगवानुडगु पराशरुनिचेगूड निट्लुचॆप्पबडिनदि. 'ओ मैत्रेयुडा सर्वकारणमुलकु कारणमैनवाडुनु, विशुद्दमगु ‘महाविभूति’यनि पिलुवदगिन परब्रह्मस्वरूपुडगु श्रीमन्नाराय णुनियंदे 'भगवान् 'अनुशब्दमु व्यवहरिंपबडुचुन्नदि.'
+
+‘ईविधमुग, ओ मैत्रेयुडाः भगवानुडनु नी महाशब्दमु परब्रह्मस्वरूपुडगु 'वासुदेवु' नियंदुतप्प वेरॊकनियंदु प्रव र्तिंचुनदि कादु' (वेरॊकरिनि बोधिंचुनदिकादनि यभिप्रायमु)
+198
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 > एवम् एष महाशब्दो  
@@ -1245,6 +1715,31 @@ TIT
 यदि अन्य किसी अर्थ में प्रयुक्त हो तो वह गौण अर्थ है । 
 
 श्रीपराशर के इन वचनों से श्रीभगवान् की दोनों विभूतियाँ तथा श्रीभगवान् का नित्य निर्दोषत्व और कल्याणगुणाकरत्व सिद्ध होते हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^214_204] That Supreme Order called Visnu is thus qualified;
+[^214_204]: 204. VP. 6, 5, 77 tatra pujyapadarthokti-
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"To Him, this word is applicable both in its etymological sense (yoga) and in its conventional acceptance (roodi) and not for mere courtesy. To others (it is applicable only) for courtesy's sake”. Vishnu Purana - (6–5–77). "That supreme goal (parama padam) which goes by the name of Vishnu has these attributes (of released souls)and is ever the antithesis of all that is impure;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Such is the ultimate ideal called “Vishnu”.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+एवमेष महाशज्जो मैत्रेयभगवानिति। परसुब्रह्मभूतस्य वासुदेवस्य नान्यगः॥ तत्र पूज्य पदार्णोक्ति परिभाषा समन्वितःः शब्दाऒयं नोपचारेण त्वन
+ह्युपचारतः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1285,6 +1780,31 @@ TIT
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+it is immaculate, real, pervasive, perennial and free from all imperfections.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+it is eternal, all pervasive, imperishable and free from all inperfections". Vishnu Puranam: 1, 22, 53.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is pure, real, omnipresent, and imperishable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+एवं प्रकारममलं नित्यंव्यापकमक्षयं समस्त हेयरहितं विष्ण्वाख्यं परमंपदम्||
+
+‘इट्टि निर्मलमुनु, नित्यमुनु कालपरिच्छेदमु लेनिदियुनु ] अंतट व्यापिंचियुन्नदियुनु, नाशरहितमुनु, समस्त हेय गुणमुलु [निंदिंपदगु गुणमुलु] लेनिदियु अगुनदि विष्णुवनि पिलुवबडु परम पदमु.”
+</details>
+
 <details><summary>मूलम्</summary>
 
 > एवंप्रकारम् अमलं  
@@ -1319,6 +1839,19 @@ TIT
 
 </details>
 
+<details><summary>rAghavAchAr</summary>
+
+It transcends all evil (Vi. Pu. 1:22:53)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+कलामुहूर्तादिमयश्चकालो
+
+नयद्विभूतेः परिणाम हेतुः|
+</details>
+
 <details><summary>मूलम्</summary>
 
 > कलामुहूर्तादिमयश् च कालो  
@@ -1349,6 +1882,32 @@ TIT
 उनकी लीला को देखो।  
 इससे प्रमाणित होता है कि श्रीभगवान् इस लीलाविभूति में लीला करते रहते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^214_205] And Time, compris- ing minute, hour etc, is no cause of any evolution in His manifestation.
+[^214_205]: 205. VP. 1, 22, 53 evamprakaram alam, [^214_206] Hear the exploits of Him that sports like a child.
+[^214_206]: 206. VP. 4, 1, 84 kalamuhurtādi-
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"Time which has such modifications as kala and muhurtham is not the cause of any modifi. cation in His transcendental world nitya vibhuti”. Vishnu Puranam 4, 6, 84.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Time consisting of durational units like kala and muhurta, has no power of affecting his glory with change (Vi, 1:2: 84)’. ‘Look at him, sporting like a boy (Vi, 1:2:18)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+क्रीडतो बालक स्येव चेष्टां तस्य निरामयः इत्यादि।
+197
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1387,6 +1946,36 @@ TIT
 इस प्रकार मनु ने श्रीभगवान् की कई विशेषताओं का वर्णन किया है ।  
 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^214_207] Manu, too, says: .... the Commander of all, subtler than the subtle[^214_208]. .
+[^214_207]: 207. VP. 1, 2, 18 kridato balakasyeva.
+[^214_208]: 208. Manusmrti 12, 122; the Vulgate reads aniyāmsam amorapi.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"Behold his activitles which are like those of a child that plays" (ever spontaneous). Vishnu Purana: 1, 2, 18. Manu also says:- "He (Brahman) controls. all and is more subtle than the subtlest". Note-- (12-122).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Manu also voices forth the same truth: ‘He is the supreme law-giver for all. He is subtler than the subtlest (M.S.22:122)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'समस्तमैन जीव-जडात्मक प्रपंचमुनकुनु, नियामकुडैन वाडुनु, अणुवुलकंटॆगूड अणुवैनवाडुनु, अयिन परमात्मनु,... इत्यादिग चॆप्पबडिनदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+k
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1431,6 +2020,32 @@ TIT
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+, Yajnavalkya,[^214_209] too: the puri- fication of the *kṣetrajña* by knowledge of God is deemed the highest.
+[^214_209]: 209. Yajnavalkyasmrti 3, 34 kṣetrajñasyešvarajñānād visuddhiḥ parama matā.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The six qualities or gunas of Bhagavan:- (1) jnana (Knowledge). (2) Aisvarya (Lordship) unimpeded activity, activity based on independence (3) Sakti (ability)-potency to become the material cause of the world; also the power of bring. ing about what appears impossible of being brought about (4) bala (strength)- absence of fatigue, sustaining power (5) Virya (virility)-changelessness in spite of being the material cause of the world (6) tejas (splendour)' might, the power to overcome others. [[80]] And Yagnavalkya says "The purification which results from a knowledge of God (Iswara) is considered the greatest of all purifications”.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Yajñavalkya also says: ‘The individual spirit attains the highest purity through the knowledge of God (34)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+‘कळ-मुहूर्तमु-मुन्नगु स्वरूपमुलु कल कालमु, ए भगवानुनि महाविभूतिकि परिणाममुनु कलिगिंपलेदो, अट्टि परिणाम शीलमगु [मार्पुचॆंदुनट्टि स्वभावमुकल] कालमु आडुकॊनु बालु नकुवलॆ आ भगवानुनकॊक चेष्टानूत्रमेननि यॆरुगुमु.' [विष्णु.पु. ] मू॥ मनुनाऒपि—"प्रशासितारं सर्वेषामणीयांस मणीय- साम्" इत्याद्युक्त म् याज्ञवल्क्येनापि "क्षेत्रज्ञ स्ये- श्वरज्ञाना द्विशुद्धिः परमामता" इत्यादि। आपस्तंबे नाऒपि — "पूःप्र्राणिनस्वर्वगुहाशयस्य। " इतिः सर्वे प्र्राणिनः, गुहाशयस्य परमात्मनः पूः\=ःपुरं\= शरीर
+
+याज्ञवल्क्युनिचे —'ई जीवुनकु परमात्मयॊक्क ज्ञानमुचेतने सर्वोत्कृष्टमगु परिशुद्दि एर्पडुचुन्नदि' अनि चॆप्पबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 याज्ञवल्क्येनापि
@@ -1467,6 +2082,54 @@ TIT
 श्रीभगवान् सबके अन्तर्यामी हैं ।  
 
 इस प्रकार श्रीभाष्यकार स्वामी जी ने महर्षियों के वचनों का उद्धरण देकर अपने उन सैद्धान्तिक अर्थों को प्रामाणिक सिद्ध किया जिनका अबतक आपने वर्णन किया है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+And[[P215]] Apastamba declares: *püḥ präninaḥ sarva eva guhaśayasya*,[^215_210] i.e "all breath- ing beings constitute the *pur* "town" or "body"[^215_211] of Him whose dwelling- place is secret: the Supreme Spirit";
+[^215_210]: 210. Apastambiyadharmasutra 1, 8, 22, 4 piḥ praninaḥ sarva eva guhāśayasya; the reading sarvaguhasayasya of some MSS., adopted by Sudarsanachari, is, as follows from R.'s own interpretation and Bühler's edition, to be rejected.
+[^215_211]: 211. S. quotes 'the Naighantukas' (= Halayudha, Abhidhanaratnamālā 2, 355) angam vapur varsma puram pratikam.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So also Apastamba: "All breathing things are the city (body) of Him who takes His repose in the cave". The breathing things are the bodily structure, constituted of the (five) elements, which has the Jiva or the individual self as its soul. "Well", the Advaitin perhaps says, "Wherefore all this verbose declamation?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Apastamba has it thus: ‘All pranis are the puh of this One, the in dweller in all caverns (20:4)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मित्यर्थः॥ प्र्राणिन इति जीवात्मकभूतसंघाताः॥
+
+*
+सर्वेप्राणिनः \= प्र्राणुलंदरुनु, गुहाशयस्य-परमात्मनः - हृदयमनु गुहलो निवसिंचियुंडॆडु परमात्मकु, पूः . पुरमु [अनगा] शरीरमनि यर्थमु. प्र्राणिनःइति \= प्राणुलनगा, जीवुडु आत्मगा कलिगिन [पृथिवि-जलमु मुन्नगु] भूतमुलयॊक्क समु दायमुलु. [जीवतत्त्वमुतो कूडिन पृथिव्यादि विकारमुलन्नियु अनगा पदार्थमुलन्नियु परमात्मकु शरीरमनि यभिप्रायमु]
+
+वेदार्थ संग्रहमु
+
+कलुगुचुन्नदि.
+
+ई विषयमे इट्लु चॆप्पबडिनदि.
+201
+
+अनुवादमु:- मनुवुचेगूड-
+
+14
+वेदार्थ संग्रहमु
+199
+
+आप स्तंबुनिचे कूड _ 'आपरमात्मकु ई जीवविशिष्टमगु भूत समुदायमुलु पुरमु.'
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+6. उपवति अनुनवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1690,6 +2353,22 @@ TIT
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॰ "ननु च किमनेन आडंबरेण? चोद्यं तु नषरिहृतम्|" उच्यते"एवमभ्युपगच्छता मस्माकम्, आत्मधर्म- भूतस्य चैतन्यस्य स्वाभाविकस्यापि कर्मणा, पार- मार्थिकं संकोचं विकासंच ब्रुवतां, सर्वमिदं परि हृतम्। भवतस्तु प्रकाश एव स्वरूपमिति प्रकाशो न धर्मभूतः, तस्य संकोचो विकासोवा नाथ्युप गम्यते। प्रकाशसारानुत्पत्ति मेव तिरोधानभूताः. कर्मादयः कुर्वन्ति। अविद्याचेत् तिरोधानं. तिरोधानभूतया तया, स्वरूपभूतप्रकाशनाशः पूर्वमेवोक्त ः, अस्मा- कं तु अविद्यारू पेण कर्मणा स्वरूप नित्यधर्मभूत- ज्ञानप्रकाशः संकुचित, तेन देवादिरूपात्माभिमानो भवतीति विशेषः
+
+पा
+अनुवादमुः- 'ई माटल याटोपमुचे प्रयोजन मे नुन्नदि? मेमुचूपिन शंक-परिहरिंपबडलेदुकदा!' अन्नचो चॆप्पु चुन्नामु. पूर्वमु चॆप्पबडिनट्लु परमात्मनु, तत्प्रतिपादक मैन पुराणेतिहासादुलचे उपबृंहितमै (निर्वचिंपबडिन दै] यथार्थ मैन वेदमुनु प्रमाणमुगा] अंगीकरिंचुचु, आत्मकु धर्ममैन चैतन्यमु [ज्ञानमु] स्वभावसिद्धमैन दैनप्पटिकिनि, दानिकि चैत न्यमुनकु] कर्ममुचे वास्त वमुगने संकोचमु, विकासमु कलुगु चुन्नदनि नॊडुवुचुन्न माकु, मीरु चूपिनदंतयु [दोषमंत यु] परिहरिंपबडिनदि. [समाधानिंपबडिनदि] [इक] मीकु मात्रमु 'प्रकाशमे' [ज्ञानमे] आत्मकु स्वरूपमु कनुक, 'प्रका शमु' धर्ममुकादु कनुक दानिकि संकोचमुकानि, विकासमुगानि अंगी करिंपबडुटलेदुकदा! तिरोधानमुगा [पैनि कप्पुगा] नुन्न कर्म मु मुन्नगुनवि [आत्मस्वरूपमैन] प्रकाशमुयॊक्क प्रसारमु नु कलुगकुंडग नूत्रमे चेयुचुन्नवि. अविद्यये 'प्रकाशमु'नु कप्पिपुच्चुचुन्नदनि अंगीकरिंचिनप्पुडु, तिरोधानमुनु कप्पिपुच्चु टनु कल्गिंचुनट्टि आ यविद्यचे, आत्मकुस्वरूपमैन प्रकाशमु [ज्ञानमु]नकु नाशनमे कल्गुचुन्नदनि पूर्वमे चॆप्पियुंटिमि. मा मतमुन अविद्यारूपमगु कर्ममुचे, आत्मस्वरूपमुनाश्रयिंचि युंडि नित्यमैयुन्न ज्ञानमुनु धर्ममुयॊक्क प्रकाशमु [वसा रमु] मात्रमे संकोचमुनु, विकासमुनु पॊंदिनदि, दानिचे [इट्टि ज्ञानधर्ममुयॊक्क संकोचविकासमुलचे देवतलु, नरुलु मुन्नगु देहमुलयंदु आत्मकु अभिमानमु [ताबात्म्यबुद्धि ]
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+202
+
+एतत् सर्वमिदं विश्वं जगदेतच्चरच्चरम्
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 उच्यते । एवम् अभ्युपगच्छताम् अस्माकम् आत्मधर्मभूतस्य चैतन्यस्य स्वाभाविकस्यापि कर्मणा पारमार्थिकं संकोचं विकासं च ब्रुवतां सर्वम् इदं परिहृतम् । 
@@ -1716,6 +2395,12 @@ TIT
 प्रकाश आत्मा का धर्म है,  
 उसका संकोच और विकास होता है । 
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+117
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1801,6 +2486,12 @@ TIT
 
 </details>
 
+<details><summary>rAghavAchAr</summary>
+
+Puh means ‘city’.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्माकं त्व् अविद्यारूपेण कर्मणा स्वरूपनित्यधर्मभूतप्रकाशः संकुचितः । 
@@ -1842,6 +2533,11 @@ TIT
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई क्रिंदि विषयमु विशेषमुग गमनिंपदगियुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेन देवादिस्वरूपात्माभिमानो भवतीति विशेषः । 
@@ -1881,6 +2577,20 @@ TIT
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+यथोक्त म्
+
+अविद्याकर्म संज्ञान्या तृतीयाश क्ति रिष्यते | ययाक्षेत्रज्ञ श क्ति स्सा वेष्टितानृपसर्वगा 1 संसारतापानखिलान् अवाप्नोत्यति संततान् II
+200
+वेदार्थ संग्रहः
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'विष्णुशक्ति ः परास्त्रोक्ता क्षेत्रज्ञाख्यातथापरा! अविद्या कर्म संज्ञान्या तृतीयाशक्ति रिष्यते!
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तम्
@@ -1907,6 +2617,19 @@ TIT
 आवृत होकर  
 लगातार होने वाले सर्वविध संसारतापों को  
 भोगता रहता है । 
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+*praninah*[^215_212] means "the composite beings of matter ensouled by the individual soul. "
+[^215_212]: 212. pranin-, synonymous with saririn "soul in the body."
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That means body. ‘Pranis’ means creatures which are material configurations ensouled by individual selves.
 
 </details>
 
@@ -1949,6 +2672,16 @@ TIT
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तयातिरोहितत्वाच्छशक्तिः क्षेत्रज्ञ संज्ञता | सर्वभूतेषुभूपाल तारतम्येनावर्त ते॥
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+T
+</details>
+
 <details><summary>मूलम्</summary>
 
 तया तिरोहितत्वाच् च  
@@ -1977,6 +2710,43 @@ TIT
 जीव का धर्मभूतज्ञान  
 कर्म से संकुचित एवं विकसित होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 43. But what is the use of this pathos? The objection is still not refuted! We reply: once we agree upon this we have refuted your entire objection by asserting that contraction and expansion of consciousness,[^215_213] which is a dharma of the soul that belongs to its very nature, are supremely real inasmuch as they are caused by karman.
+[^215_213]: 213. caitanya- "spirituality" (<cetana- "spiritual being"; advaitic term rarely used by R.), synonymous with jñana- or praloasa-; for a systematic account of the theory of dharmabhutajnana- see YID chapter VII. For you, however, illumina- tion is not a dharma but the proper form itself: so contraction and expansion of it cannot reasonably be admitted. Factors like karman,[^215_214] which bring about the obscuration, are the cause that illumination cannot originate.
+[^215_214]: 214. Other factors are, acc, to S., vasana "residue of former impressions creating habits of thought and practice" and the prakṛti with its three constituent gunas. If you assume that nescience is the obscuring factor, then the illumination, which is the proper form, is annihilated, as we have pointed out before. For us, on the other hand, the illumination of knowledge, which is an eternal dharma of the proper form, is contracted by karman that takes on the form of ignorance. Owing to that contraction the identification[^215_215] of the soul with the proper form of its body, god etc, is brought about.
+[^215_215]: 215. abhimana. This is the difference between our views. As has been said: ignorance, also called karman, is considered to be the third power by which the power which is the individual soul that is in everyone is frustrated and has its share of all the sufferings of samsara which have too long a life. And in proportion that this power called individual soul is obscured by the ignorance it works in all beings in different degrees. [^215_216] Which shows that ignorance, or the karman of the individual souls, causes the knowledge, which is a dharma proper to them, to contract and expand.
+[^215_216]: 216. VP. 6, 7, 61-63; for R.'s interpretation of this VP. context I may refer to my paper The Subhasrayaprakarana etc.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The objection (pointed out by me) has not been shown to be false". Here is the answer (to him):- To us who hold this view and who maintain that the self (or atman) which is of the nature of knowledge or consciousness has by nature an attribute which is also knowledge (dharmabhutajnana) and which, as the result of (past) karma undergoes expansion (vikasa) or contraction (samkocha)- to us, this objection is easily disproved. According to you (the Advaitin), luminosity is the nature (of Brahman), and is not His attribute nor do you believe in its expansion or contraction. In our system, karma and the like which are the factors that cause obscuration prevent only the rise of the spread of luminosity. The avidya (ignorance or nescience) which you postulate is the cause of concealment or obscuration. If so, it has already been pointed out that the very being or nature (svarupa) of Brahman would perish; whereas, for us, by (avidya), which is really (past) karma, it is only the luminosity of the attributive knowledge of the eternal self that undergoes contraction (and not the very being or nature of the self which is knowledge). By this avidya or karma. arises the identification of the self with (the body of) god, man and the like. Here lies the difference between our two positions.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): But what is the use of all this flourish? Our criticism remains unanswered. (Reply): The answer follows. For us who hold this conception of Brahman and the Veda, the criticism has no force. Consciousness, we maintain, though an inherent attribute of the individual is subject to real contraction and expansion by the force of karma. Thus the difficulty urged is eliminated. For you, consciousness is the substantive nature of the self and not its attribute. You do not admit either contraction or expansion. In our account, concealing factors like karma, bring about the non-origination of the spread of consciousness. If the nature of nescience is to veil, nescience, the agency that veils, must be, as urged before, destructive of the essential nature of consciousness itself. According to us karma, in the form of nescience, brings about the contraction of the consciousness that is an eternal attribute of the substantive nature of the atman. By virtue of this contraction arises the wrong attitude to the self, taking it for gods, men, or any other empirical creature.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+क्षेत्रज्ञानां स्वधर्मभूतज्ञानस्य कर्म संज्ञ या अविद्यया संकोचं विकासं च दर्शयति।
+
+'कर्ममनि पेरुगल अविद्यारूपमगु मूडवशक्ति कलदु. दानिचे अंतटगल क्षेत्रज्ञशक्ति [जीवशक्ति] चुट्टुवारियुन्नदि. ई क्षेत्रज्ञशक्ति -शर्मात्मळमगु अविद्याश क्ति चे चुट्टुवारियुन्नंदुवलनने निरंतरमुलगु संसारदुःखमुलनु पॊंदुचुन्नदि. [जीवशक्तु लन गा जीवात्मलनि यभिप्रायमु] ' अनि.
+
+ई संदर्भमु-क्षेत्रज्ञुलगु जीवुलकु धर्ममुगानुन्न आत्मकु गुणमुगानुन्न] ज्ञानमुनकु, अविद्यचे संकोच विकासमुलु कलुगु चुन्न वनि स्पष्टपरचुचुन्नदि.
+विवरणमु:-आत्म-ज्ञानस्वरूपमनि भगवत्पादशंकर सिद्धास्त मु. दानिकि अविद्यचे तिरोधानमु कल्गिनदनि यंगीकरिंचिनचो स्व रूपमे कप्पबडि नशिंचिनदनि चॆप्पवलसिवच्चुनु. इक भगवदान नुजमतमुन आत्मकु_ज्ञानमनुनदि स्वरूपमेकाक गुणमुकूड अगु चुन्नदि. इक्कड आत्मस्वरूपमैन ज्ञानमुनकु ऎट्टि विकारमुलु लेकुन्ननु, आत्मकु धर्ममैन (गुणमैन] ज्ञानमुनकुमात्रमु अविद्ययनि पिलुवबडु कर्ममुचे संकोचविकासमुलेर्पडि_आत्मकु देव मनुष्यादि देहमुलयंदु तादात्म्यबुद्धि कलुगुचुन्नदनि अंगीक रिंपबडिनदि. कनुक ‘अविद्यातिरोधानमु' अनु दोषमु आत्मकु अंट दनि यभिप्रायमु. ई विषयमुन 120, 121, 122 पेजीललोनि विव रणमु चूडदगियुन्नदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+परब्रह्म स्वरूपस्य विष्णोःशक्ति समन्वितम्॥' अनु विष्णुपुराण वचनमुनुबट्टि-‘ई समस्त चराचर प्रपंचमु विष्णुशक्तितो कूडि युन्नदि. ई विष्णुशक्ति कंटॆ वेरुग क्षेत्रज्ञशक्ति - अविद्याशक्ति अनि मरि रॆंडु शक्तुलुकलवु. मूडवदियगु अविद्याशक्ति - कर्मस्वरू पमु. दीनिचे रॆंडवशक्तियैन क्षेत्रज्ञशक्ति अनगा जीवशक्ति कप्पबडु चुन्नदि. दीनिवलनने चतुर्मुखब्रह्म मॊदलु अतिसूक्ष्ममैन वस्तुवु वरकु क्षेत्रज्ञशक्ति तारतम्यमुनु पॊंदियुन्नदि' अनि तॆलियु चुन्नदि. ई विषयमुन 98व पेजीलोनि विवरणमु चूडनगुनु. 22, 23 पुटललोनि विवरणमु कूड चूडनगुनु.
 </details>
 
 <details><summary>मूलम्</summary>

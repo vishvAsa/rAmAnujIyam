@@ -22,6 +22,29 @@ title = "०२ भेदाभेद-समर्थनम्"
 आप किसका समर्थन करते हैं ?  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 85. Such being the case, the question arises: what is the sense to be concluded from the Veda that is herewith established?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, bhedabheda is proved also to be true (in a sense).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This is the significance of the declarations that Brahman is sheer bliss and knowledge.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मू॥ "एवंच सति अभेदोवा, भेदोवा, द्व्यात्मकतावा वेदा- न्त वेद्यः? कोऒयमर्थः समर्थितोभवति?" सर्वस्य वेद- वेद्यत्वात् सर्वं समर्थितम् ।
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं च सत्य् अभेदो वा भेदो वा द्व्यात्मकता वा वेदान्तवेद्यः को ऽयम् अर्थः समर्थितो भवति ।  
@@ -59,6 +82,27 @@ title = "०२ भेदाभेद-समर्थनम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+That there is no difference,[^244_407] or that there is difference,[^244_408] or that there is a double essence, being at once different and non-different?
+[^244_407]: 407. The opinion of the Advaitin.
+[^244_408]: 408. The opinion of the later Dvaitins, esp. Madhva and his school, to whose pre- cursors, possibly under influence of Samkhya dualism, Rämänuja may refer. [^244_409] All of them are established, because each can be concluded from the Vedanta.
+[^244_409]: 409. The opinion of the bhedabhedavadins; for dvyätmakata, cf. supra $30.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+We hold that chit and achit are different both in their essential nature (svarupa) and in their attributes (svabhava) from Iswara and should not be confounded with one another.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The passages proclaiming unity have a well-established significance.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वस्य वेदवेद्यत्वात् सर्वं समर्थितम् । 
@@ -88,6 +132,32 @@ title = "०२ भेदाभेद-समर्थनम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Non-difference is established in the sense that Brahman is modi- fied by all because all constitute his body.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, the bheda doctrine is also accepted as true.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Through the conception of Brahman and the world as constituting soul and body, identification, urged by co-ordinate predication, is brought out in the primary manner and thus the concept of ultimate unity is made to stand secure.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सर्वशरीरतया सर्वप्रकारं ब्रह्मैन अवस्थित- मिति अभेदः समर्थितः। एक मेवब्रह्म नानाभूत चिदचिद् - वस्तुप्रकारं नानात्वेन अवस्थितमिति भेदाभेदौ । अचिद्व- स्तुनश्च – चिद्वस्तुनश्च - ईश्वरस्यच स्वरूपस्वभाव वैलक्षण्यात्, असंकराच्च भेदः समर्थितः॥
+
+अन
+असुवादमु:- “मरि ई विधमुग नंगीकरिंचिनप्पुडु 'अभे दघु' वेदान्त वाक्यमुलचे तॆलियदगिनदा? 'भेदमु' तॆलियदगि नदा? 'भेदाभेदमु'लु तॆलियदगिनवा? एदि समर्थिंपबडिनट्लैनदि?” अन्नचो अंतयु (अनगा अभेदमु, भेदमु, भेदाभेदमुलु मूडुनु) वेदान्त वाक्यमुलचे तॆलियबडुचुन्नदि कनुक सर्वमु समर्थिंपबडिनदि. समस्त प्रपंचमुनु शरीरमुगनु, प्रकारमुगनु कलिगि ऒक्क परब्रह्ममे उन्नदि कनुक 'अभेदमु' समर्थिंपबडिनदि. ऒक्क ब्रह्ममे अनेक विधमुलुगानुन्न जीवुलु-जडवस्तुवुलु प्रकार मुलुगा कलिगि अनेक प्रकारमुलुगा (अनेकरूपमुलतो) सुन्नदि कनुक ‘भेनाभेदमुलु' समर्थिंपबडिनवि. इक अचिद्वस्तुवुनकु (जडमैन प्रपंचमुनकु) - चिद्वस्तुवुनकु (जीवात्मकु) - ईश्वरुनकु (परमा
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वशरीरतया सर्वप्रकारं ब्रह्मैवावस्थितम् इत्य् अभेदः समर्थितः । 
@@ -112,6 +182,28 @@ title = "०२ भेदाभेद-समर्थनम्"
 विभिन्न रूपों में अवस्थित है  
 इस प्रकार भेदाभेदों का समर्थन हो जाता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Both difference and non-differ- ence are established in the sense that the sole Brahman, being modified by the variety of spiritual and non-spiriual entities, abides in variety.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It may be asked, ‘What is your final position? Do you uphold unity or plurality or both unity and plurality? Which of these three forms the substance of the Vedanta on your interpretation? ’ We reply that we uphold all the three as they are all affirmed in the Veda. We uphold unity because Brahman alone exists, with all other entities as its modes. We uphold both unity and plurality, as the one Brahman itself, has all the spiritual and physical substances as its modes and thus exists qualified by a plurality.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पै वाक्यमुलनुबट्टि युपनिषत्तुलु केवलमु अभेद मुने बोधिंचुचुन्नवनि वादिंचुवारि मतमुकानि, केवलमु भेदमुने बोधिंचुचुन्नवनि वादिंचुवारि मतमुकानि, अट्ले भेदाभेदवादुल मतमुकानि सरियैनदिकादनियु वीटियन्निटिकिनि समन्वयमु प्रद र्शिंचु "विशिष्टाद्वैतमे' औपनिषददर्शनमनि स्पष्टमगुचुन्नदि. सद्विद्याप्रकरणादुलु विशिष्टाद्वैतमुने निरूपिंचुचुन्नवनि पूर्वमे निरूपिंपबडिनदि. 116, 117 पुटलु चूडनगुनु,
+
+वेदार्थ संग्रहमु
+
+-
+277
 </details>
 
 <details><summary>मूलम्</summary>
@@ -144,6 +236,26 @@ title = "०२ भेदाभेद-समर्थनम्"
 वैदिक रूप दिया जा सकता है।  
 किसी एक से पक्षपात करना उचित नहीं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+There is difference inasmuch as the non-spiritual order, the spiritual order and the Lord have categorically different proper forms and natures and are never confused.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+We uphold plurality as the three categories, sentient selves and nonsentient existents and the supremo Lord, are mutually distinct in their substantive nature and attributes and there is no mutual transposition of their characteristics.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+281
+
+त्मकु) स्वरूपमु-स्वभावमु वेरुवेरुगनुन्न विठनुकनु, वाटि लक्ष णमुललो सांकर्यमु (ऒकदानि लक्षणमु वेरॊकदानिकि पट्टुट अनु नदि) लेदु कनुकनु, (अनगा वाटिवाटि स्वरूपस्वभावमुललो भेदमु स्पष्टमुग गोचरिंचुचुन्नदि कनुकनु) 'भेदमु' समर्थिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>

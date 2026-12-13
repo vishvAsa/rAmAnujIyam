@@ -36,6 +36,24 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 48. Furthermore, of what kind is the subject of the knowledge which denies everything that is different from Brahman as pure consciousness?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Untenability of assigning to any knower this knowledge of unity which causes the cessation of avidya: Jnatranupapatti. Besides this knowledge which denies the reality of all things other than Brahman, which is pure consciousness (chinmatra), it has to be stated by the Advaitin who the knower is.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+And now let us turn to the knower involved in the knowledge that negates everything other than Brahman, which is of the nature of pure consciousness.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च चिन्मात्रब्रह्मव्यतिरिक्तकृत्स्ननिषेधविषयज्ञानस्य को ऽयं ज्ञाता ।  
@@ -64,6 +82,24 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 निवर्तकज्ञान का कर्म बनता है,  
 कर्ता ज्ञाता नहीं बन सकता ।  
 यह दोष इस पक्ष में होता है । 
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+-He has the form of superimposition. No, for then he is to be denied by, and consequently the object of, the terminating knowledge so that he cannot be its subject.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+If it is said that the knower is the Jiva or individual self falsely super-imposed on Brahman, it would be illogical; for this illusory superimposition (adhyasa) *(of the individual self) is the thing to be removed or denied and is therefore the object (karma) of the action to be effected by the knowledge of unity. [[87]] Since it is the object, it cannot, at the same time, be the subject who owns that knowledge (i. e.) it cannot be the knower. If, on the other hand, Brahman itself is stated to be the knower, what is the nature of this 'knowership' in Brahman?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Is that knower the ego that emerges from the fictitious subject-object superimposition? That would be untenable, for that ego falls within the area of the object of negation and therefore cannot be the subject of negation.
 
 </details>
 
@@ -96,6 +132,38 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+-Brahman's proper form then.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Is it real in Brahman's nature?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+211
+
+गल ब्रह्ममुकंटॆ वेरैन समस्त वस्तुवुयॊक्क निषेधज्ञानमुनु तॆलिसिकॊनुवाडॆव्वडु? आ तॆलिसिकॊनुवाडु (ज्ञात) ‘अध्यासरूपुडु' (मिथ्यारूपुडु) अन्नचो, इट्टि अध्यासरूपुडगु (मिथ्यारूपुडगु) ज्ञात शि षेधिंपदगियुन्नाडु कनुक, निवर्तकज्ञानमुनकु कर्ममे यगुनुगानि 'कर्त' काडु. (निषेधिंपबडुवाडेकानि - निषेधज्ञानमुनु पॊँदुवाडुकाडु). इक 'ब्रह्मस्वरूपमे निषेधज्ञानमुनु ग्रहिंचु नट्टि ज्ञात'—अन्नचो, इदि कुदरदु. एलन-ब्रह्ममु निवर्त कज्ञानमु - नकु (अविद्यनु तॊलगिंचुनट्टि ब्रह्मत्मैक्य ज्ञानमुनकु) 'ज्ञात' (ग्रहिंचुवाडु) अन्न चो - ब्रह्ममुनकुगल ज्ञातृत्वमु ऎट्टिदि? (दानि स्वरूपमेमि?) इदि (ज्ञातृत्वमु-तॆलिसिकॊनुवाडै युंडुट अनु धर्ममु) ब्रह्मस्वरूपमा? लेक ब्रह्ममंदु अध्यस्त मैनदा? (आरोपिंचबडिनदा?). ऒकवेळ, 'अध्यस्तमु' (आरोपिंपबडिनदि) अनि यन्न चो-ई अध्यासमु (आरोपमु); दानिकि मूलमैन वेरॊक 'अविद्य' - निवर्त कज्ञानमुनकु विषयमुकाकये मिगिलियुंडुनु. दीनिनि तॊलगिंचुटकु वेरॊक निवर्तकमुनु तॊलगिंचु ज्ञानमुनु) अंगीकरिंतुमन्नचो — अदिकूड (आ निवर्त कज्ञानमुकूड) ज्ञात
+चो ज्ञेयमु-ज्ञानमु अनु मूडु रूपमुलु कलिगियुंडुनु कनुक, मरल दीनिकि 'ज्ञात' ऎव्वडु? इत्यादि प्रश्न कलुगुनु. ई विधमुग अनेकमुलैन निवर्त कज्ञानमुल कल्पिंचुचुंडवलसिवच्चुनु कनुक 'अनवस्थ' यनु दोषमेर्पडुनु. (अप्रमाणमुलैन असंख्याकमु लगु पदार्थमुल नविच्चिन्नमुगा कल्पिंपवलसियुंडुटये अनवस्थ ) प्रतिज्ञानमु, ज्ञात (तॆलिसिकॊनुवाडु) ज्ञेयमु (तॆलिय बडु विषयमु) ज्ञानमु अनु मूडु रूपमुलतो कूडियुंडनिचो अदि ज्ञानमे काजालदु कदा! ज्ञानमनगा ऒकानॊक व्यक्तिकि - ऒकानॊक विषयमुनु (वस्तुवुनु) उद्देशिंचि एर्पडिनदेकदा! (कावुन ज्ञानमु नकु ज्ञात-ज्ञेयमु-ज्ञानमु अनु मूडु रूपमुलु लेकुन्नचो,
+1
+212
+वेदार्थ संग्रहः
+
+(ब्रह्ममुयॊक्क) स्वरूपमैन ज्ञानमुवलॆ, निवर्त कज्ञानमुकूड (अविद्यनु) तॊलगिंचुनदि काकपोवलसिवच्चुनु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'अध्यासरूप' इतिचेत्, स॥ तस्य
+- नि षेध्यतया निवर्त कज्ञानकर्मत्वात् तत्कर्तृत्वानु - पपत्तेः 'ब्रह्मस्वरूपमेव'- इतिचेत्, न ब्रह्मणः निवर्त कज्ञानं प्रति ज्ञातृत्वं किं?
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मस्वरूप एवेति चेन् न । ब्रह्मणो निवर्तकज्ञानं प्रति ज्ञातृत्वं किं स्वरूपम् उताध्यस्तम् । 
@@ -124,6 +192,29 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 इसलिये उससे निवृत्त नहीं होंगे,  
 बने ही रहेंगे।  
 यह दोष उपर्युक्त पक्ष में होता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Then we have two alternatives: is Brahman's proper form in its pure form the subject of the terminating knowledge or in its superimposed form?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Or is it an illusory super-imposition?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it be said that the knower is Brahman itself, then the question arises whether that knowership of Brahman is real or superimposed.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'स्वरूपम्', उत-- 'अध्यस्तम्'? ‘अध्यस्त म्’—चेत्, अयमध्यासः, तन्मूलाविद्यान रंच निवर्तरज्ञानाविषयतयातिष्ठत्येव तन्नि वर्त कास्त राभ्युपगमे, तयापि त्रिरूपतया अन...
 </details>
 
 <details><summary>मूलम्</summary>
@@ -166,6 +257,24 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+If it is superimposed, than this superimposition and another nescience from which it derives will persist because they themselves are not the objects of the terminating knowledge. If still another knowledge is assumed to put an end to them, there will be a regressus ad infinitum, because this knowledge will also have the triple character of all knowledge.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+If the latter, then this illusory superimposition and the avidya which causes it will stand unaffected by the knowledge of unity which removes the original avidya, because they are not within the scope of that knowledge. If you admit another knowledge which could dispel this (second), avidya there would be a further difficulty. This knowledge, too, would require the three essentials (triputi) of all knowledge, viz., a knower, a thing to be known, and the action of knowing. The question wonld then arise "Who is its knower? " and thus you will be landed in infinite regress (anavastha.)
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it is superimposed, then this superimposition and the nescience at the bottom of the superimposition, remain falling outside the scope of the negating knowledge. If another means is posited for the negation of that superimposition and the nescience that is its basis, that means also must be knowledge and must therefore involve the three factors, knower, knowledge and the known. Further discussion about this new knowledge, which is inevitable, lands the argument in infinite regress.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 तन्निवर्तकान्तराभ्युपगमे तस्यापि त्रिरूपतयानवस्थैव । 
@@ -188,6 +297,32 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 तो वह ज्ञान ही न होगा ।  
 सब ज्ञानों में त्रिपुटी नियत है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+For if it lacks this triple character[^218_226] all knowledge ceases to be knowledge at all, since know- ledge is of some subject and has the form of a definite validity for a definite object.
+[^218_226]: 226. The 'triple character' (trirüpatva), or the three constituent factors of all knowledge are 1. jñāt "the subject of knowing"; 2. jnana- "the act of knowing"; 3. jñeya- "the object of knowing".
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Without these three essentials (knower, knowing and what is known), there could be no such thing as knowledge at all. For knowledge is that which illumines something to a knower.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All knowledge, bereft of these three factors, loses the character of being knowledge. All knowledge is the apprehension of an object by a subject.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वनैवः सर्वस्यहि ज्ञानस्य त्रिरूपत्वविरहे ज्ञानत्व- मेव हीयते।
+
+कस्यचित् कंचन अर्थविशेषं प्रतिसिद्धरूप- त्वात्।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -221,6 +356,25 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So if it lacks this triple character of all knowledge, your terminating knowledge is no more terminating than a knowledge constituting a proper form.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Any knowledge that is not of this nature would be incapable of eliminating nescience, even as the consciousness constitutive of Brahman’s nature — being devoid of this nature — is not capable of eliminating illusion.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ज्ञानस्य श्रीरूपत्वविरहे, भवतां स्वरूप..
+
+भूतज्ञानवत् निवर्त कज्ञानमपि अनिवर्त कंस्यात् : ब्रह्म - स्वरूपस्यैव ज्ञातृत्वाभ्युपगमे, अस्मदीयपक्ष एव परिगृहीतः स्यात् | निवर्त रज्ञानस्वरूपज्ञातृत्वं स्वनि- वर्त्यान्तर्गतम् इतिवचनं, "भूतलव्यतिरिक्तं कृत्स्नं भिन्नं देवदत्तेन" इति अस्यामेव छेदनक्रियायां, अस्याः छेदनक्रियायाः छेतृत्वस्यच छेद्यान र्भाव वचनवत् उपहास्यम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानस्य त्रिरूपत्वविरहे भवतां स्वरूपभूतज्ञानवन् निवर्तकज्ञानम् अप्य् अनिवर्तकं स्यात् । 
@@ -252,6 +406,31 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 स्वाभाविक मानने पर  
 अद्वैती को अपसिद्धान्त दोष भी लगेगा ।+++(5)+++  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+When you assume that the subject of knowledge is Brahman's proper[[P219]] form in pure form, then you adopt our point of view.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+If you hold that this knowledge of unity which dispels avidya has none of these three essentials, it would be like the knowledge, which is Brahman (for that is mere consciousness without the triputi and like that knolwedge, it would be incapable of dispelling avidya. If, on the other hand, you accept the former position, viz., that Brahman itself is really the knower, then you will have come to accept our position, namely, that Brahman is not mere consciousness or knowledge, but is also the knower who has knowledge as an attribute of His.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If you admit that the non-phenomenal nature of Brahman itself is to be the knower, you are accepting our theory itself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अत एव इदमपि निरसम्, एकमेव शरीरं जीववत्,
+
+अनुवादमु:- मरियु, चैतन्यमु मात्रमे स्वरूपमुगा
 </details>
 
 <details><summary>मूलम्</summary>
@@ -331,6 +510,33 @@ title = "१६ अविद्या-निवृत्ति-ज्ञात�
 श्रीभाष्यकार स्वामी जी ने  
 निवर्तकज्ञान के ज्ञाता का खण्डन किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+It is ridiculous to say that the proper form of the terminating knowledge as well as the person that exercises this knowledge are to be numbered among the objects that they themselves terminate: not less ridiculous, in fact, than if in the case of an action of cutting wood, when it is said: "Devadatta cuts everything but the earth," this would be taken to mean that the person cutting and the cutting activity itself are to be reckoned among the things that are cut! [^219_227]
+[^219_227]: 227. Same comparison SBh. 1, 1, 1, p. 125 where THIBAUT renders bhutalavyatirik- tam "everything on the surface of the earth", instead of "everything different from the earth itself:" to bhutala- corresponds Brahman, the act of knowing sublates everything different from Brahman. LACOMBE translates "tout ce qui dépassait la surface de la terre", which is not very clear.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+If you should state that the knowership of the knowledge of unity which dispels avidya is also [[88]] among the targets to be dispelled, it would be funny. For when it is stated that everything except the ground was cut down by Devadatta, it would be ridiculous to include in the action of being out down, the action of cutting, the person who cuts, and that which is cut down. NOTE:-Advaitins hold that Brahman is mere chit or consciousness.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The proposition that the knowledge that eliminates nescience and its effects and the knowership of the knower in that knowledge are also included in the body of what is eliminated sounds ridiculous like the proposition that ‘Everything other than the floor was cut by Devadatta and therefore in that process of cutting, the action of cutting, and the fact of Devadatta being a cutter, were also included in the body o f what was cut’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इक बह्मस्वरूपमे 'ज्ञात' यनि यंगीकरिंचिनचो, मा पक्षमे स्वीकरिंपबडिनट्ले नदि. ऒकवेळ, 'निवर्त कज्ञानमुयॊक्क स्वरूपमु नकु संबंधिंचिन 'ज्ञातृत्वमु' अनुनदिकूड तॊलगिंपजेयदगिन अंशमुललोने चेरियुन्नदि' (कनुक दानिनि तॊलगिंचुटकु वेरुग दीनिनि अंगीकरिंपनक्करलेदु) अनि यन्नचो- 'भूतलमुकंटॆ भिन्न मैन समस्तमु देवदत्तुनिचे छेदिंपबडिनदि. ई छेदन क्रियलोने छेत्तृत्वमु (छेदिंचुवानि धर्ममु) छेदिंपदगिन यंशमु, अंत र्भविंचियुन्नवनु माट ऎंत आपहास्यमुग नुंडुनो इदियुनु (निवर्तिंपजेयदगिन ज्ञानमुलोने ज्ञातृत्वमु चेरियुन्नदनुट) अपहास्यास्पदमे यगुनु.
+चि
+
+मू॥ अपिच निखिलभेदनिवर्त कमिदमैक्यज्ञानं केनजातमिति विवेच नीयम् | श्रुत्यैव इतिचेत्, न तस्याः ब्रह्मव्यति- रिक्तायाः अविद्यापरिकल्पितत्वात् प्रपंचबाधकज्ञानो- त्पादकत्वं नसंभवति| तथाहि...दुष्टकारणजन्यमपि रज्जुसर्पज्ञानं, दुष्टकारणजन्येन 'रज्जुरियंनसर्पः' इति ज्ञानेननबाध्यते। रज्जुसर्पज्ञानभये वर्तमाने. केन चिद् ज्ञानेन पुरुषेण - 'रज्जुरियंन सर्पः ' इत्युक्ते ऒ.पि. 'अयंथानः' इतिज्ञानेसति तद्वचनं रज्जु सर्पज्ञान स्य- बाधकं नभवति। भयंचिन निवर्तते॥ प्रयोजक ज्ञानवतः श्रवण वेलाया मेवहि ब्रह्मव्यतिरिक्त त्वेन श्रुतेरपि थान्ति मूलत्वं ज्ञातम् इति।
 </details>
 
 <details><summary>मूलम्</summary>

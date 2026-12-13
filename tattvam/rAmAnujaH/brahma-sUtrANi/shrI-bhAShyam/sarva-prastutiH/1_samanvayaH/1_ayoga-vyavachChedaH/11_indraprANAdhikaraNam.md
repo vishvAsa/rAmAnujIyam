@@ -438,10 +438,6 @@ But what is most beneficial to man is only the means to attain immortality,
 and such a means is found in meditation on the causal principle of the world, as we know from the text, 'For him there is delay only so long as he is not delivered; then he will be perfect' (Cḥ. Up. VI, 14, 2).
 </details>
 
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि प्रसिद्ध जीवभाव को प्राप्त इन्द्र ही कारण ब्रह्म है।
-</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -462,6 +458,10 @@ and such a means is found in meditation on the causal principle of the world, as
 <details><summary>Thibaut</summary>
 
 We hence conclude that Indra, who is known as an individual soul, is the causal principle, Brahman.
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि प्रसिद्ध जीवभाव को प्राप्त इन्द्र ही कारण ब्रह्म है।
 </details>
 </details>
 

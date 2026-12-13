@@ -16,6 +16,19 @@ title = "१२ नेति नेति"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+§ 38. But the śruti athäta ädeso neti neti[^211_175] is obviously a negation all the way round.
+[^211_175]: 175. BAUP, 2, 3, 6 "so now the teaching it is not such nor such'". I would ask: exactly what does it negate?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it be said that negation is conveyed in many ways as in the declaration, ‘Then, therefore, the instruction is, “Not so, not so” (Brh. Ar. 4:3:6)’ we urge that what exactly is negated here must be determined.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथात आदेशो नेति नेतीति बहुधा निषेधो दृष्यत इति चेत् - किम् अत्र निषिध्यत इति वक्तव्यम् । 
@@ -61,6 +74,33 @@ title = "१२ नेति नेति"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The entire phenomenal world which consists of incorporated and unincorporated beings according to the śruti dve vava brahmano rupe murtam caivāmurtam ca.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it is pointed out that the whole universe consisting of forms and formless principles as enumerated in the sentence, ‘There are two aspects of Brahman that with form and that without, form (Brh. Ar. 4:3:1)’ is negated here by the instruction ‘Not so, not so’, we contend that this is an unreasonable method of interpretation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+बडिनदि.
+।
+
+“मरि, 'अथात आदेशोनेतिनेति' (इक, ईकारणमुचेतने इदि कादु इदिकादु अनि) (ब्ब. 4-3-6) ईविधमुगा अनेकविधमुल निषे धमु कन्पट्टुचुन्न दिकदा!" अन्नचो इक्कडनेमि निषेधिंपबडुचुन्नदो चॆप्पवलयुनु. "द्वेवावब्रह्मणोरूपे मूर्तंचामूर्त मेवच' (ब्रह्मणः – परमात्मकु; मूर्तं - कंटिकगुपिंचुनदियु, अमू र्त मेवच . कंटिकगुपिंपनिदियनु, द्वेवाव \= रॆंडे; रूपे \= रूप मुलुन्नवि.) . 'परब्रह्ममुनकु कंटिकगुपिंचॆडिदि, अगुपिंपनिदि यनिरॆंडे रूपमुलुन्नवि' अनुचोटुन निर्देशिंपबडिन मूर्तमु, अमूर्तमुनैन प्रपंचमंतयु निषेधिंपबडुचुन्नदि" अनि यन्नचो, ब्रह्ममुनकु रूपमुगा पूर्वमु तॆलियनि समस्त प्रपंचमुनु, रूपमुगा नुपदेशिंचि, मरल दानिने निषेधिंचुट युक्तमु कादु. 'अडुसु तॊक्कनेल कालु कडुगनेल'यनिकदा लोक न्यायमु.
+वेदार्थ संग्रहमु
+185
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+इदि दीनि तात्पर्यमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 द्वे वाव ब्रह्मणो रूपे मूर्तं चैवामूर्तं चेति मूर्तामूर्तात्मकः प्रपञ्चः सर्वो ऽपि निषिध्यत इति चेन् नैवम् ।  
@@ -98,6 +138,31 @@ title = "१२ नेति नेति"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^211_176] But, considering the maxim: Better keep from touching mud than wash it off,[^211_177] it seems hardly appropriate first to teach that all that was not suspected before to be Brahman's form is actually His form and then in the same breath to deny that same teaching.
+[^211_176]: 176. BAUp. 2, 3, 1 "verily Brahman has two forms, one embodied and one disem- bodied;" cf. S ad BrS. 3, 2, 22 kim ayam pratigedho (sc. neti neti) rupe (sc. murtam caivāmūrtam ca) rupavaccobhayam api pratisedhati... dvau caitau pratiședhau, dvirne- tisabdaprayogāt.
+[^211_177]: 177. praksalanäddhi pankasya düräd asparšanam varam a popular maxim (nydya): quoted twice in Vimuktatman's Istasiddhi (pp. 25; 215); to be found in Hitopadeša I, 185, where the first half reads: dharmartham yasya vitteha varam tasya nirthata.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(The Advaitin) might say:- In the text "Then (comes) the instruction not so, not so.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+After imparting the knowledge that all that, which from the normal empirical point of view is not known as an aspect of Brahman, constitutes an aspect of Brahman, to go on to negate It is surely a very unreasonable method of discourse. The rule is that ‘it is better to avoid mire from a distance than to wash it off after staining oneself with it’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ध्यतइतिचेत्, ब्रह्मणोरूपतया अप्रज्ञातं सर्वं रूपतया उपदिश्य पुनस्तदेवः निषेद्दुमयुक्त म् | 'प्रजालद्धि पंकस्य दूरादस्पर्शनं वरम्' न्यायात् ।
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मणो रूपतयाप्रज्ञातं सर्वं रूपतयोपदिश्य पुनस् तद् एव निषेद्धुम् अयुक्तम् - प्रक्षालनाद् धि पङ्कस्य दूराद् अस्पर्शनं वरम् इति न्यायात् । 
@@ -117,6 +182,30 @@ title = "१२ नेति नेति"
 अब प्रश्न उठता है कि  
 यह  
 उपर्युक्त वाक्य का क्या अर्थ होना चाहिये । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Let us see what the negation really means.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+†(neti neti),” there is a repeated denial (of the world).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Then, what is the import of this negative proposition ?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+कनुक ऎच्चटनु ब्रह्ममुनकुगल सविशेषत्वमुनु (विशेषमुलतो कूडिनदि ब्रह्मतुनुटनु) निषेधिंचु शब्दमॊक्कटियु कन्पट्टुटलेदु.
+विवरणमु:- पैनि पेर्कॊनबडिन ग्रंथमुलोनु बाहरिंचिन वाक्यमुल यर्थमिदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -141,6 +230,31 @@ title = "१२ नेति नेति"
 <details><summary>नीलमेघः</summary>
 
 उत्तर देते हुये श्रीरामानुज स्वामी जी ने कहा कि ब्रह्मसूत्रकार ने “प्रकृतंतावत्त्वं हि प्रतिषेधति ततो नवीति च भूयः" इस सूत्र के द्वारा उपर्युक्त श्रुतिवाक्य का अर्थ स्वयं इस प्रकार किया है कि “नेति नेति" इस वाक्य का यह अर्थ है कि ब्रह्म मूर्तामूर्तप्रपञ्च रूप वाला है, इतना ही ब्रह्म का रूप नहीं है, ब्रह्म का रूप इससे कहीं अधिक है । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The Author of the Sutras himself declares: for it denies that Brahman is only so much as has been said and asserts that He is more than that: [^211_178] so since immediately afterwards in atha namadheyam satyasya satyam iti prāṇā vai satyam teṣām esa satyam[^211_179] a host of qualities like satya etc is propound- ed, the preceding neti neti denies merely that Brahman is only so much: Brahman is much more than has been stated before.
+[^211_178]: 178. BrS. 3, 2, 22 prakṛtaitavattuam hi pratised hati tato braviti ca bhūyaḥ.
+[^211_179]: 179. BAUp. 4, 3, 6 "so, the name of the real is the real: thus the real is verily the vital airs and the possessor of them is the real."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(We ask): What is denied here must be stated. The Advaitin might reply:- "Brahman has two forms, tangible and intangible" "The world of two kinds-that with (a visible material form (like earth and water) and that with an (invisible) intangible form like air, ether, etc.) is all denied here as existing". (We answer), "Having explained what was previously not known as His form viz., that the world is the form of Brahman, it would be improper (for the Sruti, immediately afterwards, to deny it (as existing). "Better not to touch mire Taittiriya Br. 6. + Br-Up 4-3-6. Br-Up 4-3-6. [[74]] at all than to wash it off after getting smeared with it" says the proverb. What. then, it might be asked, is the meaning of the negative sentence? The author of the Brahma Sutras has himself stated the meaning (in 3-2-21). "The denial is only of the possibility of limiting Brahman's nature to the two forms stated before in the context. Therefore, the Sruti, after this denial of limitation in two forms, proceeds again to state (a number of Brahman's qualities). Immediately after the sentence neti neti, the Sruti says, ""His name is the True of the True, the individual souls are true and He (Brahman) is the True, more true than they". Since, in this way a number of attributes are declared of Brahman, it is only the limiting of Brahman to what has been already stated that is objected to (and not attributes).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The author of the Vedanta Sutras (3:2:22) himself furnishes the interpretation: ‘That the aforesaid principles exhaust the forms of Brahman is what is denied, just because the passage goes on to speak of the further glories of Brahman. ’ The further text of the Shruti is ‘Then its name is “The real21 of the reals”, for life-principles are real and this is more real than life-principles (Brh. Ar. 4:3:6)’. Thus further attributes are praised in the subsequent portions of the text. Therefore the text, ‘Not so, not so’ fundamentally means that Brahman is not confined to the aspects enumerated.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+रिंतुरु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -199,6 +313,52 @@ title = "१२ नेति नेति"
 <details><summary>नीलमेघः - निगमनम्</summary>
 
 इससे विदित होता है कि “नेति नेति” श्रुति का प्रपञ्च के निषेध में तात्पर्य नहीं है, किन्तु ब्रह्म की इयत्ता के निषेध में तात्पर्य है । इस प्रकार सूत्रकार ने ही उपर्युक्त श्रुति का अर्थ किया है। इस विवेचन से सिद्ध होता है। कि "नेति नेति” श्रुति निर्विशेष ब्रह्म की प्रतिपादिका नहीं, न प्रपञ्च की ही निषेधिका है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+This is the meaning of the above sutra.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is the meaning of the Sutra. The Advaitin might say (neha nanasti kinchana).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus the finitude of Brahman is what is denied in the text in question.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- मरि, ‘नेति नेति' (कादु, कादु) अनु निषेधमुनु बोधिंचु वाक्यमुयॊक्क अर्थमेमि? अन्नचो सूत्रकारुडगु बाद रायणुडे स्वयमुग निट्लु चॆप्पुचुन्नाडु. 'प्रकृतैतावत्त्वं हि प्रतिषेधति, ततोब्रवीतिन भूयः' (ब्र. सू. 2-2-22) मुंदुमुंदु (उपनिषत्तुन) 'अथनामधेयं, सत्यस्यसत्यमिति, प्राणापै सत्य म्, तेषामेषसत्यम्' (बृ. 4-3-6) इत्यादि ग्रंथमुचे गुणपमु दायमे प्रतिपादिंपबडिनदिकदा! 'पूर्वमु प्रकृतमुनैन यिंत मात्रमे ब्रह्ममुकाद'नि ब्रह्ममुनकु एतावन्मात्रत्वमु (इंत मात्रमे ब्रह्ममु अनु परिच्छिन्नत्वमु) निषेधिंपबडुचुन्न दनि सूत्रमुन कर्थमु, मरि, 'नेहनानास्ति किंचन' (इक्कड भेदमॆंत मात्रमुलेदु) इत्यादि वचनमुलचे अनेकत्वरूपमैन भेदमे निषे धिंपबडुचुन्नट्लु कन्पिंचुचुन्नदिकदा! अन्नचो (ई युपनिषत्तु नंदे) मुंदुमुंदु 'सर्वस्यवशी सर्वस्येशानः' (अंतटिनि तन वश मंदुंचुकॊन्न वाडै समस्तमुनकु नियामकुडु) मुन्नगु वाक्य मुलचे सत्यसंकल्पत्वमु ( मॊक्कवोनि संकल्पमु कलिगियुंडुट) सर्वेश्वरत्वमु (अंतटिकि नियामकुडै युंडुट) अनुनवे प्रति पादिंपबडुचुन्न विकदा! समस्तमैन चेतनाचेतनात्मकमैन (जीव जडात्मकमैन) पदार्थजातमु शरीरमुगा कलवाडु ईश्वरुडनियु, समस्त प्रपंचमु प्रकारमुग (वेरुचेयरानि अंगमुग) कलिगि युन्नवाडै सर्वेश्वरुडु ऒक्कडेननियु, ब्रह्ममुकंटॆ वेरुग ब्रह्मात्मकमुकानि विविधवस्तुजातमेदियु लेदनिमात्रमे निषेधिंपबडि नदेकानि, मीकु सम्मतमैन (निर्विशेष ब्रह्मवादुलकु सम्मतमैन) भेदनिषेधमेऱियु तेदु. इटुवंटि श्रुतुलन्नि टियंदुनु इडियेस्थिति.
+वेदार्थ संग्रृहमु
+187
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मू॥ कस्तरि निषेधवाक्यार्थः? सूत्रकारः स्वयमेव नदति? ‘प्रकृतै तावत्त्वंहि प्रतिषेधति, ततो ब्रवीतिच भूयः' (ब. 3-2-22) इति उत्तरत्र - 'अथनामधेयं, सत्य स्य सत्यमिति, प्र्राणावै सत्यम्, तेषामेष सत्यम्' (बृह. 4-3-6) इत्यादिना गुणगणस्य प्रतिपादितत्वात् पूर्वप्रकृतैतावन्मात्रं न भवति ब्रह्मेति, ब्रह्मण एतावन्मात्रता प्रतिषिध्यते इतिसूत्रार्थ॥
+
+1. 'प्रकृतैतानत्त्वंहि प्रतिषेधति, ईतो ब्रवीतिच भूयः' इदि उभयलिंगादिकरणमुलो (ब्रह्म सूत्रमुललो) गल सूत्रमु. दीनिचे ब्रह्ममुनकु, मूर्तिमूर्त रूपमुलु लेवनि निषेधिंपबडु चुन्नवनि भगवत्पादशंकरुल व्याख्यानमु. 'अथनेतिनेति' इत्यादि श्रुतिवाक्यमुन रॆंडु निषेधवाचकमुलु (न, न) अनुनविकलवुकनुक वीटिचे ब्रह्ममु निषेधिंपबडुचुन्नडा? लेक ब्रह्ममुनगल मूर्ता मू र्त रूपमुला? अनि विकल्पिंचि, ब्रह्ममुनु निषेधिंचिनचो शास्त्रमु व्यर्थमगुनुकनुक, ब्रह्ममुन मूर्तामूर्त रूपमुलु लेवनिये निषेधिंपबडुचुन्न दनि सूत्रार्धमुनु वारु वर्णिंचिरि. ब्रह्ममुनकु प्रकृतमुन चॆप्पबडिन ए गुणमुलुन्नवो यिंतमात्रमे स्वरूप मनुनदि निषेधिंचि, इंकनु अधिकमुगगुणमुलुन्न वनि सूत्रमु प्रतिपादिंचुचुन्नदनियु, बृहदारण्यकमुनगल 'नेति नेति' अनुवाक्यमुतरुवातगल 'नह्येतस्मादि तिनेत्यन्यतपरमस्ति, अथनामधेयं,
+सत्यस्यसत्यमिति, प्राणावैसत्यं तेषामेव सत्यम्' अनुवाक्यमु अधिकगुणजातमुनु प्रतिपाधिंचुचुन्नदनियु भगवद्रामानुजुलु पै सूत्रमुनु व्याख्यानिंचिरि. सूत्रार्थमिदि. ब्रह्मणः \= परब्रह्ममुनकु; प्रकृतैतावत्त्वं \= प्रकृतमुलैन येविशेषमुलु चॆप्पबडिनवो वाटितोकूडि यिंतमात्रमे ब्रह्ममु अनुट; प्रतिषेधति — नेतिनेति इत्यादि श्रुतिवचनमु निषेधिंचुचुन्नदि; ततः \= अटुपिम्मट; भूयः \= अधिकमुगा; ऐवीतिन \= गुणजातमुनु नॊडुवुचुन्नदि.
+7
+
+\=
+\=
+188
+
+——
+
+\=
+वेदार्थ संग्रहः
+
+\=
+2. उपनिषद्वाक्यार्थमिदि इतिना - 'नेतिनेत्यात्मा' अनुचोटुन गल 'इति' अनु शब्दमुचे निर्देशिंपबडिन येपरब्रह्ममुकलदो, एत स्मात् \= दानिकंटे; अन्यत् \= इतरमु; परं - उत्कृष्टमु; सह्यस्ति \= लेदुकदा! ब्रह्ममुकंटॆ गुणमुलबट्टि गॊप्पदेदियु लेदनि तात्पर्यमु. इट्टि ब्रह्ममुनकु; सत्यस्य सत्यम् सत्यमुनकु कूड सत्यमैनदि (अनि); नामधेयं पेरु (निर्वचनमु); प्राणावै \== जीवुले; सत्यम् \= स्वरूपपरिणाममुलेक सत्यस्वरूपुले: तेषां \= वारंदरिलो (वारिकंटे); एषः \= ई परमात्म; सत्यम् सत्यमु.
 </details>
 
 <details><summary>मूलम्</summary>

@@ -13,15 +13,6 @@ title = "०२ गुरु-वन्दनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-Gloriously triumphs the sage Yamuna, who dispelled the delusive darkness filling the  world in the shape of doctrines devoid of both scriptural authority and reason  maintaining that :— 
-(a) the highest Brahman itself is bereft of knowledge and is caught up in  illusion and hence wanders in the realm of transmigration,  
-(b) it is conditioned by an alien adjunct and is rendered helpless and that  
-(c) it has become the seat of evil. (2) 
-
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 आगे द्वितीय श्लोक से श्रीरामानुज स्वामी जी ने गुरूपासनरूप मङ्गलाचरण किया है । यह मङ्गलाचरण कण्ठोक्त है, इससे परपक्षनिरास अर्थसिद्ध होता है । पूर्वार्ध में परपक्षों का उल्लेख तथा उत्तरार्ध में उनका निरास वर्णित है । श्रीशङ्कराचार्य श्रीभास्कराचार्य और श्रीयादवप्रकाशाचार्य के द्वारा जो अर्थ वर्णित हैं, वे सब यहाँ परपक्ष माने जाते हैं । उनका निरास इस श्लोक में है ।  
@@ -46,6 +37,92 @@ Gloriously triumphs the sage Yamuna, who dispelled the delusive darkness filling
 उसके  
 श्रीरामानुज स्वामी जी ने दोनों श्लोकों से दोनों पर अपना भक्तिभाव प्रकट किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 2. May the Sage[^183_7] Yamuna[^183_8] prosper: He has dispelled the bewildering obscurity of ignorance which, albeit contrary to revelation and[[P184]]
+
+[^183_7]: 7. muni- invariably defined atmanananasila-, enlarged on SBh. 4, 4, 46 (Th. 710) idam ca maunam Sravanapratisthärthän mananad arthäntarabhūtam upāsanālambanasya punah punaḥ samsilanam tadbhāvanārupam "this mauna ('muni-hood') is something dif- ferent from mere reflection on the basis of scriptural instruction: it is the repeated men- tal representation of the very object of worshipful meditation itself, so that it grows upon the mind." 
+
+[^183_8]: 8. YAMUNA (dravidicè ALAVANDAR), [[teachers's|teacher's]] teacher of R., attacks in his Siddhi- traya the theses of SANKARA and BHASKARA. On R.'s relation cf. Introd. III, 
+
+reason, has spread all over the world: such errors[^184_9] as the view that the Supreme Brahman, being nescient and afflicted with misconceptions, is impli- cated in samsara; or that the Supreme Brahman is liable to adventitious limiting adjuncts[^184_10] that are different from itself,[^184_11] and as such is subject to karman; or that the Supreme Brahman itself is the abode of imperfection.[^184_12]
+
+[^184_9]: 9. Resp. the advaitin's and the two types (Bhaskara and Yadavaprakasa) of bheda- bhedavadin's positions, summarized and refuted below. 
+
+[^184_10]: 10. upadhi- "non-essential element or factor adjoined to the pure form (svarūpa-) of an entity which is thereby delimited and conditioned. 
+
+[^184_11]: 11. para "other", showing the insoluble dualism ultimately fundamental to bhe- dabhedavāda.
+
+[^184_12]: 12. aśubha- or heya-, opp. of kalyana-, "imperfect, affected by the various limi- tations etc., due to karman to which souls are subject.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+2. Pre-eminent shines the sage Yamuna by whom was dispelled the darkness of delusion (1) which maintained that Brahman was subject to ignorance or avidya and fell into the bondage of births and deaths (samsara), (2) the delusion which held that Brahman became helpless owing to its connexion with adjuncts other than itself (paraupadhi) and likewise, too, the delusion that Brahman is the seat of imperfections (owing to its evolution into the sentient and the non-sentient world). 
+
+NOTE:-In the second sloka, Sri Ramanuja pays his homage to his great Guru, Yamunacharya (otherwise known as Alavandar) who, by his treatises, Atmasiddhi, Samvit Siddhi, Iswara Siddhi, Gitartha Sangraha and the like, refuted the doctrines of rival systems like Advaita by showing that they were against the Srulis and against 
+reason. 
+
+In (1) the delusion is that of the Advaitins;  
+in (2) it is that of Bhaskara, the exponent of one school of Bhedabheda and in  
+(3) Ramanuja refers to the view of Yadavaprakasa who favoured another school of Bhedabheda. 
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Gloriously triumphs the sage Yamuna, who dispelled the delusive darkness filling the  world in the shape of doctrines devoid of both scriptural authority and reason  maintaining that :— 
+(a) the highest Brahman itself is bereft of knowledge and is caught up in  illusion and hence wanders in the realm of transmigration,  
+(b) it is conditioned by an alien adjunct and is rendered helpless and that  
+(c) it has become the seat of evil. (2) 
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+श्लो॥ परब्रह्मैवाज्ञं, भमपरिगतं, संसरति, तत्
+疆
+
+परोपाध्यालीढं विवशमशुभस्यास्पदमिति?
+
+श्रुतिन्याया पेतं जगति विततं मोहन मिदं
+
+तमोयेनापास्तं सहि विजयते यामुनमुनिः॥
+
+अनुवादमु:- पूर्वमु
+चॆप्पबडिन निखिल गुणाकरमु. --
+
+समस्त जीवजडात्मक प्रपंच विशिष्टमु, नारायणाख्यमैन या पर ब्रह्ममे, अज्ञानविशिष्टमै देहात्मत्वादि भ्रांतितो कूडिनदै संसार मुनु पॊंदुचुन्नदि. आ परब्रह्ममु तनकंटॆ वेरैनयॊक उपाधि विशेषमुतो कूडिनदै, अमंगळास्पदमै, पराधीनमगुचुन्नदि. अनि
+
+7
+
+यी विधमुगा श्रुति विरुद्धमु (वेदविरुद्धमु) युक्ति विदूरमुनैन ये अज्ञानमु लोकमुन व्यापिंपचेयबडिनदो, आ मोहत्मकतमस्सु नेमहानुभावुलु पटापंचलु चेसिरो यट्टि यामुनमुनुलु सर्वोत्क र्षनु पॊंदुचुन्नारु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई श्लोकमुन पूर्वाचार्युलगु श्री यामुनाचार्यु लनु भगवद्रामानुजुलु स्तुतिंचुचुन्नारु. वीरु सिद्धत्रयमु, आगमप्रामाण्यमु, स्तोत्ररत्नमु मुन्नगु ग्रंथमुल ननु ग हिंचि कुवादध्वांतनिरसनमॊनर्चि भगवद्रामानुजुलकु मार्ग दर्शकुलैन महानुभावुलु. वीरिनि स्तुतिंचु प्रस्तुतश्लोकमुन माया वाद भेदाभेदवादादि निराकरणमॊनर्पबडुचुन्नदि. 'परब्रह्मै बाज्ञं भ्रमपरिगतं संसरति' अनुनदि शांकरमतसारमु. परब्रह्मैव \= निखिल कल्याणगुणाकरमै, षाड्गुण्यपूर्णमै यंतर्यामिग समस्तमुनु व्यापिंचियुन्न परब्रह्ममे; अज्ञं अविद्यचे कप्पबडिन स्वरू समु कलदै भमपरिगतं - विविधभेददर्शनरूपमगु कांतितो कूडिनदै; संसरति भेददर्शनमुवलन नेर्पडिन जन्ममु, जर मरणमु मुन्नगु सांसारिक दुःखमुनकु भॊजनमगुनुन्नदि. 'परब्रह्मैव' अनुचोटगल 'विव' अनु अवधारणार्थक शब्दमु विरोध मुनु बोधिंचुचुन्नदि. अनगा सकलकल्याणगुणाकरमु, सर्वज्ञमु, सर्वशक्ति संपन्न मुनै न परब्रह्ममे अज्ञानमुचे तिरोहितमैनप्पुडु इक लोकमुनु रक्षिंचुवारॆवरुंदुरु. कनुक इदि विरुद्धमनि यभि प्रायमु, परब्रह्ममे अनाद्यविद्यारूपमगु दोषमुतोकूडिन दै ज्ञाने नानाजीव जगदूपमैन भेदमुनु दर्शिंचुचु, ई भेददर्शन रूपमैन भ्रांतिचे (देहात्मादि थांतिचे जन्ममु, जर (मुदुसलि तनमु) मरणमु मुन्नगु अपारसंसार क्ले शमुलबडुचुन्न दनि शांकरमत संक्षेपमु. 'तक् परोपाध्याल्टीढं, विवशम्, अशुभस्य अस्पदम्! अनिभास्करयादवप्रकाशमतमुलु निर्देशिंपबडिनवि. परोपाध्यालीढं,
+
+8
+1
+
+Arch
+विवशम् अनु रॆंडुपदमुलु भास्करमतमुनु सूचिंचुचुन्नवि. परोपाध्यालीढम् (पर - तनकंटॆ वेरैन, उपाधि \= ऒकानॊकधर्म मुतो, आलीढम् — कूडियुन्न दै); विवशम्.. कर्ममुनकु वशपडि युन्नदि. आ परब्रह्ममे ऒकानॊक उपाधितोकूडिन दै कर्मपरवशमगु चुन्नदनि भास्करमतमु. इंक 'अशुभस्य आस्पदम्' अनु रॆंडु पदमुलचेतनु यादवप्रकाशमतमु निर्देशिंपबडिनदि. आ परब्रह्ममु जडप्रपंचगतमगु परिणाममुन कास्पदमगुट, जीनगतमगु अपुरु षार्थमुनकु आस्पदमगुट यनुद्विविधमुलैन अशुभमुलकु स्थान मगुचुन्नदि. भास्करमतमुन अचिद्रूपमैन जगत्तुनकु ब्रह्म मुनकु अभेदमु सहजमु, भेदमुनु सहजमे, चिद्रूपुडै न जीवुनकु, ब्रह्ममुनकु अभेदमे स्वाभाविकमु. भेदमु उपाधिवलन नेर्पडुचुन्नदि. मुक्तियंदु जीवुडु ब्रह्मभेदमुनु पॊंदु चुन्नाडु. यादवप्रकाशमतमुन जीवब्रह्ममुलकुनु, जडजगद्... ब्रह्ममुलकु भेदाभेदमुलु रॆंडुनु सहजमुले. मुक्ति यंदुकूड भेदमुन्न दिकनुक. ई विधमुग मूडु मतमुलु रॆंडुपादमुल लोनु निर्देशिंपबडिनवि.
+
+ई मतत्रितयमु श्रुतिन्यायापेतम् - श्रुतियनगा वेद वचनमु, न्यायमनगा दानिकनुकूलमैन युक्ति
+लेक तर्कमु, ई रॆंडुनु लेनिदि. अनगा पूर्वमतत्रयमु नुपपादनमुचेयु श्रुतिप्रमाणमु कानि, युक्ति कानि लेदनि तात्पर्यमु. कॊंदरु 'श्रुति- न्याय' शब्दमुनकु प्रमाणतर्कमनि यर्थमुचॆप्पि — इच्चट प्रमाण तर्कमु लेदु, बाधतर्कमु मात्रमे कलदनि व्याख्यानिंचियुन्नारु. ईविधमुग श्रुतिप्रमाणमुगानि, श्रुत्यनुकूलमैन स्मृतिपुराणेति हासप्रमाणमुगानि, श्रुत्यनुकूलयुक्तिगानि लेनि ई यज्ञान तमस्सु लोकमुन विजृंभिंपगा, दीनिनि तत्त्वदीपप्रभचे पटापंचलु चेसि विशि ष्टाद्वैतमुन कप्रतिहतमैन मार्गमुनु चूपिंचिन श्रीमद्यामुन
+
+9
+मुनुलु जयिंचुचुन्नारनि तात्पर्यमु.
+
+श्रुतिन्यायापेतमैनदानिनि निराकरिंचुटकु विशेषप्रयत्न मेल चेयवलयुननि यन्नचो दीनिकि समाधानमुगा 'जगति विततं मोहन मिदम् तम्म' अनि चॆप्पबडिनदि. 'तमः' अनगा वास्तवज्ञानमुनकु प्रतिरोधियैन आवरणाज्ञानमु. 'मोहनम्' अनगा अज्ञानमुनंदे ज्ञानबुद्धि लेदा अपार्थमुनंदे तत्त्वार्थबुद्धि. इदि तप्पक निरसिंप दगिनदेननि भावमु. इट्टि ‘मोहन'मगु 'तमस्सु' नणचि यंधकार निवारकु लैनवारे 'गुरु' 'आचार्य' शब्दवाच्युलु. श्रीमद्यामुलु भगव द्रामानुजुलकु गुरुवैन याचार्यपुरुषुलु कनुक 'विजयते' अनु शब्दमुचे वारिकि नमस्कारमनिये पर्यवसितार्थमु.
+
+ईविधमुग नी रॆंडु श्लोकमुललोनु इष्टदेवतोपासनमु, आचार्यो पासनमु, स्वाभिमत सिद्धांत प्रतिपादन, परमत निरसनपुरस्सर मुगा निर्देशिंपबडिनदि.
+
+इप्पुडु स्वमतमुनु संक्षेपमुग निर्देशिंचुचुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>

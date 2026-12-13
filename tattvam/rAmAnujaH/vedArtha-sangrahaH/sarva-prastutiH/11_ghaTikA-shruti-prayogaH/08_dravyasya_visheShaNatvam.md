@@ -67,6 +67,32 @@ title = "०८ द्रव्यस्य विशेषणत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 67. However, it is a matter of common knowledge that only class and property are modifications of a substance in the form of its generic and specific structure, so that they alone can have the attributive function denot- ed by the word such, and not the substance itself.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+At this an objection might be raised that only the genus and the qualities (of a thing) and not a substance (dravya) are usually seen as attributes. These attributes are always connected with that thing as its configuration or mode and answer to the words "of this kind”.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): ‘But only the generic character (universal) and attributes are seen to be modes of things and to constitute the meaning of the term ‘thus’. No substance ever becomes such a mode and the meaning of the term ‘thus’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- “मरि, संस्थानमैयुंडुटचे (आकारमु लेक अवयवसन्नि वेशमु अयिउंडुटचे) “एवं" (इट्लु) अनु शब्दमुनकु अर्थमैन “प्रकारमु”गा (वेरुचेयरानि यंगमुगा) जाति, गुणमु अनु रॆंडुमात्रमे उंडुट व्यवहारसिद्धमै कनुपिंचुचुन्नदि. द्रव्यमुनकु (वस्तुवुनकु) ई विधमुग प्रकारत्वमु *(*वेरुचेयरानि यंशमै युंडुट) अनुनदि लेदुकदा! स्वतंत्य्रमैन उनिकिकि तगिन योग्यतगल पदार्थमु -‘एवं' अनु शब्दमुनकु अर्थमुगा परमेश्वरु नकु प्रकारमु मात्रमे अयिउंडुट अनुनदि युक्त मुकादुकदा!” (जातिगुणमुलु धर्ममुलु कनुक, ऒक धर्ममु, आ धर्ममुतो कूडिन
+
+वेदार्थ संग्रहमु
+245
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु च संस्थानरूपेण प्रकारतयैवंशब्दार्थत्वम् जातिगुणयोर् एव दृष्टं न द्रव्यस्य ।  
@@ -99,6 +125,29 @@ title = "०८ द्रव्यस्य विशेषणत्वम्"
 ईश्वरद्रव्य के प्रति विशेषण बनकर भासने में  
 किसी को भी आपत्ति नहीं करनी चाहिये ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So it is improper to contend that a padartha capable of independent function is merely, as an attributive 'such," a modification of the Lord.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+A substance (dravya) which [[106]] can stand by itself (independent of others) cannot rightly be considered as an attribute or mode of Iswara answering to the words (of this kind) so that there may be grammatical co-ordination between them.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore, substances, capable of independent existence, cannot be the meaning of the term ‘thus’ in relation to Ishvara; nor can they be his modes’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वस्तुवुनकु (गोत्वमु, नल्लदनमु, गोवुकु विडदीयरानि विशेषण मैनट्लु) प्रकारमु (विडदीयरानि विशेषणमु लेक अंगमु) कावच्चुनु. कानि ऒक स्वतंत्रमैन द्रव्यमु वेरॊक दानिकि प्रकारमॆट्लगुनु? अनगा प्रपंचमु ब्रह्ममुनकु हकारमॆट्लगुनु? अनि पूर्वपक्षा शयमु)—अन्नचो समाधानमु चॆप्पबडुचुन्नदि. द्रव्यमैन (स्वतंत्र पदार्थमैन दंडमु *(*कर) कुंडलमु (चॆविपोगु) मुन्नगुनविकूड वेरॊक वस्तुवुनकु (व्यक्तिकि) प्रकारमगुट लोकमुन चूचुचुन्न दे कदा!
 </details>
 
 <details><summary>मूलम्</summary>

@@ -3423,6 +3423,10 @@ Further, on the theory of Brahman being mere non-differenced light it would be d
 
 Moreover, according to the position which maintains that the Brahman is pure luminosity devoid of characterising attributes, it is difficult even to establish that He is (such) luminosity.
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+एक बात और है कि ब्रह्म को निर्विशेष प्रकाश मात्र कहने से उसके प्रकाशत्व का उपपादन नहीं होता
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3459,7 +3463,7 @@ Luminosity (or intelligence) is indeed. known to be that particular thing which 
 
 <details><summary>ललित-कृष्णः</summary>
 
-एक बात और है कि ब्रह्म को निर्विशेष प्रकाश मात्र कहने से उसके प्रकाशत्व का उपपादन नहीं होता क्योंकि स्वतः और दूसरे की व्यवहारयोग्यता संपादक वस्तु विशेष को प्रकाश कहते हैं।
+क्योंकि स्वतः और दूसरे की व्यवहारयोग्यता संपादक वस्तु विशेष को प्रकाश कहते हैं।
 </details>
 </details>
 

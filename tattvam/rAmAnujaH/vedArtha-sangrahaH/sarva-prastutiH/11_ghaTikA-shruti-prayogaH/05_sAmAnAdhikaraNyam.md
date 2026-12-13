@@ -20,6 +20,18 @@ title = "०५ सामानाधिकरण्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+For sāmānādhikaranya is the application of two terms to connote one meaning under the aspects of two modifications.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Co-ordinate predication is the application of two terms to a single entity through connotation of its two modes.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 सामानाधिकरण्यं हि द्वयोः पदयोः प्रकारद्वयमुखेनैकार्थनिष्ठत्वम् । 
@@ -39,6 +51,18 @@ title = "०५ सामानाधिकरण्यम्"
 यह समानाधिकरण निर्देश विशिष्टाद्वैतपक्ष में  
 मुख्यवृत्ति अर्थात् शब्दशक्ति के अनुसार ही लग जाता है,  
 लक्षणा को अपनाने की आवश्यकता नहीं पड़ती ।  
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+In our interpretation it retains its primary meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+On our view co-ordinate predication is given its straight and primary significance.
 
 </details>
 

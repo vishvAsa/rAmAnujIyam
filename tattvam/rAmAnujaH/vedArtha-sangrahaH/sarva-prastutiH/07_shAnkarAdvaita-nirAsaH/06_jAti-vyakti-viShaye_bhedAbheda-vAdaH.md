@@ -122,6 +122,38 @@ title = "०६ जाति-व्यक्ति-विषये भेदा�
 इससे भेद ही सिद्ध होता है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+On the strength of this observation it is said that second and subsequent cognitions are determinate.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+NOTE :-Bhaskara and Yadavaprakasa reason as follows:-Experience shows that all objects are perceived both as different and as nondifferent.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The second and latter perceptions are designated determinate, because in them the possession of the same structure as their characteristic by many objects is grasped.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अतएव, एकस्य पदार्थस्य भिन्ना भिन्नरूपेण विरुद्धं ध्व्यात्मकत्वं प्रत्युक्तम् । संस्थानस्य संस्था- निनः प्रकारतया पदार्थानरत्वं, प्रकारत्वा देव पृथ सिद्ध्यनर्हत्वं, पृथगनुपलंभश्च-इति-नद्व्या- त्मकत्वसिद्दिः|
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+यॆरुगवलयुनु.
+
+ई संदर्भमुग भिन्नत्वाभिन्न त्वरूपमुग पदार्थमु रॆंडु स्वरूपमुलु कलिगियुन्नदनि अंगीकरिंचिन भेद भेदवादुल गु भास्करादुलु मतमुनु भगवद्रामानुजुलु निराकरिंचिवारु. ई
+वेदार्थ संग्रहमु
+> > > > > > > > > > > > 157
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत एवैकस्य पदार्थस्य भिन्नाभिन्नत्वरूपेण द्व्यात्मकत्वं विरुद्धं प्रत्युक्तम् । 
@@ -143,6 +175,37 @@ title = "०६ जाति-व्यक्ति-विषये भेदा�
 [[७०]]  
 विशेष्य-विशेषण-भावरूपी भेदक आकार प्रथमपिण्ड-ग्रहण में भी भासता है उससे जाति और व्यक्ति में भेद ही सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+From this appears that the assumption[^204_147] that one and the same padartha has a double essence according to its being at once different and non-different should be rejected as self-contradictory.
+[^204_147]: 147. bhedabheda view, to be refuted in greater detail infra $$ 54ff; they reason thus: one substance may have two "modes of being" (dvyātmakatva); it may be modified and it may be non-modified. The modifying feature has no real being of its own: it cannot exist apart from its substance. So the modified substance, the substance con- joined with its mode, has an essence of its own. Then the substance may be devoid of modes that are extrinsic to it: so it has another essence of pure entity (svarupa). So one substance has two essence, one including and one excluding its mode. The generic struc- ture itself is a padartha different from the entity that has this structure;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The cow appears different from the horse, but in as much as both are beasts, they are also non-different. Therefore both cows and horses are different and not different. Again between the material cause and the effect (what is made out of it), there is both difference and non-difference. The pot appears different from the mud, but we also say that the pot is mud. The two are equated and this would be possible only if there were no difference. Õ་ NOTE: They argue further —It is not possible to perceive the individua). without, at the same time, perceiving the genus (jati) to which it belongs. The two are always seen together. So, there is [[66]] both difference and non-difference between an individual object (vyakti) and the genus (jati) to which it belongs. Further, the same word denotes both the individual (vyakti) and the genus (jati). When we say "the cow", it refers to the cow with horas, the cow without horns, and the cow with broken horns, while it denotes also the genus 'cow'. So, the individual and the genus are both different and non-different.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+For the same reason, the view maintaining both the difference and the identity of things, and thus positing the (self-contradictory) twofoldness of reality stands rejected as untenable. Structure being the mode of a substance, is different from its Substantive essence.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+दंडमुकलवाडु
+पेदार्थ संग्रहः
+
+इक्कड नीविषयमुकूड गुर्तिंपदगियुन्नदि. भेदाभेदवादु लचे ई वादमु संगीकरिंचुटकु, ए हेतुवुलु चूपबडुचुन्नवो, अवि, पूर्वोक्तमगु प्रकार प्रकारिभावमुनुबट्टि कुदुरुन वेकनुक, भेदा भेदमुलनिंदुकॊरकु अंगीकरिंपनक्करलेदनु नभिप्रायमुने-'संस्था
+158
+वेदार्थ संग्रहः
+
+नस्य, संस्थानिनः प्रकारतया पदार्थानरत्वम्, प्रकारत्वादेव पृथ सिद्ध्यनर्हत्वं, पृथगनुपलंभश्च इति, नद्व्यात्मकत्वसिद्धिः' अनु वाक्यमुचे पेर्कॊनिनारु. संस्थानमनगा अवयवसन्नि वेश रूपमगु आकृतियनि पूर्वमे चॆप्पबडिनदि. इट्टि आकृतितोकूडिन वस्तुवुनु संस्थानि (संस्थानमुकलदि) अनियंदुरु. आकृतिरूपमैन संस्थानमु संस्थानिनुंडि (आकृतिगल वस्तुवुनुंडि) वेरुचेयनलवि कानिदिकनुक 'पृथक्सिद्ध्यनर्हमु' (वेरुगसिद्धिंचुयोग्यतलेनिदि) अनि यंदुरु. इदिये प्रकारमनबडुनु. दीनितो कूडिन वस्तुवु प्रकारि. प्रकारमु प्रकारिकंटॆ वेरुग लभिंपदु. कनुक इक्कड वस्तुवु द्व्यात्मकमु (रॆंडुरूपमुलु कलदि) कादनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -242,6 +305,29 @@ title = "०६ जाति-व्यक्ति-विषये भेदा�
 
 यह विचार अद्वैत से सम्बन्ध न रखने पर भी प्रसंगसंगति से यहाँ वर्णित हुआ है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+because it is a modification of it, it is incapable of functioning separately[[P205]] and for the same reason it is not separately apprehensible. But all this does not prove that that entity has a double essence.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Ramanuja's answer is that because the same word expresses both the individual and the geous, it does not follow that there is no difference between them. It only shows that the genus or configuration (samsihana) is an attribute inseparable from the individual (vyakti) and not that the attribute is the same as the object possessing the attribute.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Because it is a mode, it does not exist independently of its substantive substratum. Because it is a mode, it is not cognised independently of the substance of which it is the mode.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई पूर्वोक्त विषयमे भगवद्रामानुजुल श्रीभाष्यमुन जिज्ञा- साधिकरणमंदलि—महासिद्धान्तारंभमुन निरूपिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>

@@ -25,6 +25,34 @@ title = "०६ तत् त्वम् असि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So in the sāmānādhikaranya of tat and tvam in tat tuam asi[^229_288] the word tat refers to the perfect Brahman who is the universal cause and the possessor of all perfections;
+[^229_288]: 288. ChUp. 6, 8, 7.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Thus it is; in the co-ordination or apposition "That Thou Art", "That' refers to Brahman the (material) cause of the world, the abode of all auspicious qualities, (the one) who is free from all imperfections.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To explain: In the passage affirming identity ‘That thou art’, the term ‘that’ signifies Brahman, as the cause of the world, as the abode of all perfections.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 'सामानाधिकरण्यमु' अनगा रॆंडु पदमुलु भिन्नमुलगु रॆंडु प्रकारमुलनु (विशेष धर्ममुलनु) पुरस्करिंचु कॊनि ऒके यर्थमुनु बोधिंचुट. ई सामानाधिकरण्यमु ई पक्षमुन (जीव-ब्रह्ममुलकु आत्म-शरीरभाव मूलमगु तादात्म्यमु नंगीक रिंचिन पक्षमुन) मुख्यमु. (सहजमु). ऎट्लनगा - 'तत्-त्वम्'
+वेदार्थ संग्रहमु
+243
+
+(अदि-नीवु) अनु पदमुलकुगल सामानाधिकरण्यमुन (ऒके विभक्ति गल शब्दमुलचे निर्देशिंचिन चोटुन 'तत्' पदमुचे निखिल जगत्तुकु कारण मैनवाडुनु, समस्त कल्याणगुणमुलु कलवाडुनु, ऎट्टि दोषमुलु लेनिवाडुनु अगु परमात्म चॆप्पबडुचुन्नाडु. 'त्वम्' अनु जीवुनि बोधिंचुनदिगानुन्न शब्दमुचे, जीवुनि यंदंतर्यामियै, जीवुडु शरीरमुगा कलिगि, जीवुनिकि आत्मगा नुन्नवाडुनु, जीवुनि वेरुचेयरानि विशेषणमुग (अवयवमुग) कल्गिनवाडुनु अयिन परमात्म बोधिंप बडुचुन्नाडु. इक इतर पक्षमुललो (शांकर-भास्कर-यादवा दि पक्षमुललो) ‘सामानाधिकरण्यमु' अनुनदि कुदरकपोवुट, परब्रह्म मुनकु दोषमुलंटुट कलुगुनु. (शांकरमतमुन सामानाधिकर ण्यमु कुदरदनु विषयमुनकु पुटलु 104, 105, 132 चूडनगुनु.)
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा हि तत् त्वम् इति सामानाधिकरण्ये तद् इत्यनेन जगत्कारणं सर्वकल्याणगुणगणाकरं निरवद्यं ब्रह्मोच्यते ।  
@@ -70,6 +98,29 @@ title = "०६ तत् त्वम् असि"
 विशिष्टाद्वैत सिद्धान्त में माना जाता है ।  
 
 यह अर्थ निदुष्ट है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+whereas the word tuam, which is used predicatively of spiritual entities, refers to Brahman as being qualified by the individual soul, or as embodied by that soul, exist- ing as the inner Ruler of the soul that constitutes His body.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The word "Thou" that enters into the co-ordination refers to the Inner Ruler within the Jiva who has the Jira as His body, who is the soul of His body which is the Jiva, and who has that body as His mode or inseparable attribute. In the interpretations of other systems, there is no such (direct) apposition and Brahman becomes involved also in faults or imperfections.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By the term ‘thou’ also, denotative of the individual self, Brahman itself is signified as the inner ruler of the jiva, as possessed of it as its body, as existing within the jiva as its self and as possessing the jiva as its mode. On all other theories, two glaring errors ensue, namely, that of giving up the governing principle of co-ordination and of ascribing evil to Brahman itself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुखेनै कार्थ निष्ठत्वम् | तस्यच एतस्मिन् पठेमुख्यता। तथाहि - 'ठत्-त्वम्' इति सामानाधिकरण्ये 'तत्' इत्यनेन जगत्कारणं सर्वकल्याणगुणाकरं निरवद्यं ब्रह्म उच्यते! 'त्वम् ' इतिच चेतन समानाधिकरण- वृत्तैन जीवान्त र्यामिरूपि, तच्छरीरं, तदात्मतया अवस्थितं. तत्प्रकारं ब्रह्म उच्यते। इतरेषु पक्षेषु सामानाधिकरण्यहानिः ब्रह्मणः सदोषताचस्यात् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -132,6 +183,24 @@ title = "०६ तत् त्वम् असि"
 
 विशिष्टाद्वैतसिद्धान्त में वर्णित अर्थ निदुष्ट है,  
 अतएव संग्राह्य है ।  
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+When taken[[P230]] in the sense that the other schools adopt the samanadhikaranya proper would be violated and Brahman made imperfect.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is what it comes to mean:- (In the Srutis and the Smritis) Brahman is declared to be of a particular nature.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+When we say, ‘Brahman exists thus’, the term ‘thus’ signifies the mode in which the subject, Brahman, exists.
 
 </details>
 

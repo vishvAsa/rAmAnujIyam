@@ -52,6 +52,33 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+At the same time they do not rest on Me: behold my miraculous power !
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Behold my unique sovereignty (9, 1, 5,). Thus, the varied nature of His divine Lordship is stated to arise from the possession of all powers. The same same idea is proclaimed again (in the following sloka):- "I hold the whole world under my control with a fragment of my might". It means: "I enter into this wonderful and varied universe as its soul and hold it under my control by my will. Thus, I am the possessor of the boundless splendour of this universe. I am the abode of immeasurable noble qualities and stand as an object of unsurpassed wonder".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Narayana, who is the supreme marvel, who is like the blue cloud, with eyes wide and pure like the petals of lotus, and with the radiance of a thousand suns. He dwells in the transcendent realm as spoken of in the Vedic passages, ‘Who knows him as treasured in the cavern of the highest sky (Tai. 1, 4)’ and ‘In that imperishable and highest sky’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मू॥ तदिदमाह
+11
+“एकत्वे सति नानात्वं नानात्वे सति चैकता! अचिन्त्यं ब्रह्मणोरूपं कस्त द्वेदि तुमर्हति " इति, प्रशासितृत्वेन एकएवसन् विचित्र चिदचिद्वस्तुषु अंतरात्मतया प्र्रविश्य, तत्तदूपेण विचित्रप्रकारः, विचित्रकर्मकारयन् नानारूपतांभजते॥ एवं स्वल्पा- लांशेन तु सर्वाश्चर्यमयं नानारूपंजगत् तदं-
+वेदार्थ संग्रहमु
+269
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् इदम् आह - 
@@ -100,6 +127,19 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^239_362] the Lord explains the diversity of the forms of His sovereignty by His omnipotence.
+[^239_362]: 362. BhG. 9, 5ab.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So has it been said:- "The Lord is manifold while (remaining) one;
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रशासितृत्वेनैक एव सन्विचित्रचिदचिद्वस्तुष्व् अन्तरात्मतया प्रविश्य तत्तद्रूपेण विचित्रप्रकारो विचित्रकर्म कारयन् नानारूपतां भजते । 
@@ -129,6 +169,20 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 वे एक हैं, अद्वितीय हैं,  
 उनके समान कोई पदार्थ नहीं है,  
 उनसे बढ़कर तो हो ही कौन सकता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Likewise He says: vistabhyaham idam kṛtsnam ekämsena sthito jagat,[^239_363] i.e "having entered into the world which is of an infinitely varied, miraculous character- as its[[P240]] immanent soul with an infinitesimal particle[^240_364] of Myself, I keep supporting it entirely by My will and I remain, while in this form possessing an infinite supernal manifestation, the abode of boundless perfect qualities as I am supremely miraculous.
+[^239_363]: 363. BhG. 10, 42 "supporting this universe I constitute the world with a single portion of myself"".
+[^240_364]: 364. ayutāmsena "myriadth portion" has become in GBh. ad 10, 42 even ayutayutamsena.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+while He is manifold, He remains single.
+
 </details>
 
 <details><summary>मूलम्</summary>
@@ -183,6 +237,17 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 उसी प्रकार इससे तीन गुनी बढ़ी हुई भोगविभूति  
 और उसमें विराजमान असंख्य मुक्तपुरुष और नित्यसूरियों के भी  
 नित्यसिद्ध स्वामी हैं।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+His [[121]] form is beyond thought; who is there capable of understanding it?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तरात्मतयास्त्रविश्य विष्टभ्य नानात्वेन अवस्थितो ऒपिसन् अनवधिकातिशयासंख्येयकल्याण गुणगणः सर्वेश्वरेश्वरः परब्रहभूतः पुरुषोत्तमः नारायणः निरतिशया- श्चर्यभूतः नीलतो यदसंकाशः पुंडरीकदलामलायते-- क्षणः सहस्रांशुः सहस्र किरणः, परमे व्योम्नि "यो- वेदनिहितं गुहायां परमेव्योमन्" "तदशी रे परमे व्योमन्" इत्यादिश्रुतिसिद्धे, एक एव अवतिष्ठ तेँ
 </details>
 
 <details><summary>मूलम्</summary>
@@ -246,6 +311,24 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+" The same He says in: ekatve sati nānātvam nānātve sati caikata/acintyam brahmano rūpam kas tad veditum arhati,[^240_365] i.e "while remaining one by being its sole controller, He enters the Universe as the soul immanent in the various spiritual and non-spiritual entities;
+[^240_365]: 365. ? "in unity there is diversity and unity is in diversity: who is able to know Brahman's inconceivable form?"
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+As ruler and controller, He remains one, enters into the varied forms of chit and achit as their inner self and thus appears in varied modes (prakarah), directs them to perform varied deeds, and thus assumes many forms.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+नुन्नप्पटिकिनि, तानॊक्कडे उन्नाडु. ऎट्लनगा) अंतुलेनि अति शयमुतो कूडिन लॆक्किंपनलविकानि कल्याण गुणसमुदायमु कल वाडुनु, नियामकुलैनवारिनंदरिनि नियमिंचुवाडुनु, परब्रह्म स्वरूपुडुनु, पुरुषोत्तमुडुनु, श्रीमन्नारायणुडुनु, अपरिमित मैन आश्चर्यमुनकु कारणमैनवाडुनु, नीलमेघसमानकांतियु, पद्मप तविशालनयनुडुनु, सूर्य सहस्र समानकांतिनि नलु वैपुल वॆदजल्लुचुन्न वा डै. 'योवेदनिहितं गुहायां वरमे व्योमन्' (तै. 1-1) 'ऎव्वडु हृदयमनु गुहयंदुनु, श्री वैकुंठमु नंदुनु उन्न परमात्मनु तॆलिसिकॊनुनो' (वाडु सर्वकाममुलनु पॊंदुनु.) 'तदक्षरे परमेव्योमन्' (तै. 1-1-2] 'अक्षरमगु नित्य मगु] परमपदमुनंदुन' इत्यादि श्रुतिवचनमुलचे सिद्धिंचिन परम व्योममनि पिलुवबडु परमपदमुन अनगा श्री वैकुंठमुन [ऒक्क डुगने उन्नाडु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 परमे व्योम्नि यो वेद निहितं गुहायां परमे व्योमंन् तदक्षरे परमे व्योमन्न् इत्यादिश्रुतिसिद्ध एक एवावतिष्ठते ।
@@ -291,6 +374,18 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 यह बात दीखने में आती है ।  
 ब्रह्म ही एक पदार्थ ऐसा है  
 जिसमें सब तरह के स्वभाव शक्ति और रूप विद्यमान रहते हैं ।  
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+having a variety of modifications in the forms of these entities and instigating a variety of activities He partakes of variety Himself. .
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Having entered into the world consisting of varied and wonderful forms with an extremely small fragment of His might, as their inner controlling self, He is seen as manifold.
 
 </details>
 
@@ -370,6 +465,41 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Having thus, with an infinitesimal particle of Himself, entered into the Universe with all its wonders and variety as its immanent soul and visṭabhya,[^240_366] i.e though abiding in variety, the Sovereign Lord of lords, the Supreme Brahman, the Supreme Person, Nārāyaṇa, whose hosts of perfections are boundless, unsurpassed and innumerable-who is the perfectly miraculous One-who appears like a blue cloud-who has long eyes so spotless as a lotus leaf- who is radiant with the splendour of thousands of suns-, the One in the Supreme Heaven revealed by śrutis such as yo veda nihitam guhāyām parame vyoman[^240_367] tad aksare parame vyoman[^240_368] etc, remains nonetheless essentially one.
+[^240_366]: 366. From BhG. 10, 42 cited above, forming part of the context of śrutis and smrtis expounding the Universe's utter dependence on God.
+[^240_367]: 367. TaittUp. 2, 1, 1 "who knows that which is laid down in the inner- most of the Supreme Heaven".
+[^240_368]: 368. MahānārUp. 1, 2 "that is in the indestructible Supreme Heaven",
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+At the same time, Narayana, who is the Supreme Brahman and Purushottama, remains One, the Lord of all Lords, possessed of boundless. wonderful and innumerable auspicious qualities. He is of unsurpassed splendour and has a complexion similar to that of a black cloud. His eyes are clear and long like the petals of a lotus; He has a form resembling a thousand suns (radiating countless beams). As the Srutis declare, "He is * in the cave in the Supreme Ether (nitya vibhuti), in the § heavenly world yonder" (and remains One). Nowhere else than in the Lord is it possible that a thing possessing a certain nature and certain powers capable of performing only one kind of action and having only a single form could have other forms, other characteristics and other powers.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+No entity, other than Brahman, endowed with one type of nature, capable of performing one type of activity and having one particular type of form, can possess another type of form, another type of nature and another type of capacity.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ऒहव्यतिरिक्त स्यकस्य चिदपिवस्तुनः. एकस्वभावस्य एककार्यश क्ति युक्त स्य एकरूपस्य रूपांतरयोगः स्वभावान्त रयोगः शक्त्यन्त रयोगश्च नघटते। तस्यएक- स्य सरस्यब्रह्मणः सर्ववस्तुविसजातीयतया सर्वस्वभा- वत्वं सर्वशक्ति योगश्चेति, एकस्यैव विचित्रानन्तनाना- रूपता च, पुनरपि अनन्तपरिमिताश्चर्ययोगेन एक - रूपताच नविरुद्दा इति वस्तुमात्रसाम्यात् विरोधचिन्ता.. नयुक्ता इत्यर्थः॥
+
+अनुवादमु:- दीनिने यिट्लु चॆप्पुचुन्नाडु. 'एकत्वमु (अभे दमु) उन्नप्पटिकिनि अनेकत्वमु (भेदमु) कलदियु, अनेक रूप मुलु कलदैनप्पटिकिनि ऒक्कटिगने उन्नट्टिदियुनैन परब्रह्ममु यॊक्क रूपमु मनस्सुचे भाविंपनलविकानिदि. दानिनॆव्वडु तॆलिसि कॊन समर्थुडु?'अनि. प्रशासकुनिगा (नियामकुनिगा) ऒक्कडे अयि उन्ननु, आश्चर्यकरमुलैन चिदचिद्वस्तुवुलयंदु (जीव-जडपदार्थ मुलयंदु अंतरात्मगा प्रवेशिंचि, आयायि वस्तुवुलयॊक्क रूपमुतो विचित्रमैन स्वभावमुकलवाडै, विचित्रमुलैन कर्म मुल चेयिंचुचु अनेकरूपमुल धरिंचुचुन्नाडु. इदे अत्यल्प मैन अंशमुतो अत्यंताश्चर्ययुतमै अनेक रूपमुलतोकूडिन जगत्तुलोपल अंतरात्मगा प्रवेशिंचि नियमिंचुचु अनेकविधमुलुगा
+270
+वेदार्थ संग्रहः
+
+परब्रह्ममुकंटॆ वेरैन ए वस्तुवुनकुनु अनगा ऒकेविधमगु स्वभावमु, ऒके पनिनि चेयगल शक्ति कलिगिनदियु, ऒके रूपमुकल वस्तुवुनकु वेरॊकरूपमुयॊक्कयु, वेरॊक स्वभावमुयॊक्कयु, वेरॊक शक्ति यॊक्कयु संबंधमॆंतमात्रमु कुदरदु. ऒके अग्नि -काल्पुशक्ति कलदि, ऎर्रगा नुंडुनदि, वेडितनमु कलदियै-अदिये चल्ल दनमु कल्गिंचुशक्ति कलिगि, वेरॊकरूपमुतो, गंधादि विशिष्टमुनु काजालदुकदा! केवलमापरब्रह्ममुनकु मात्रमे अदि समस्त वस्तु वुलकंटॆ अत्यंत विलक्षणमैनदि कनुक, अन्नि स्वभावमुल तोडनु, अन्नि शक्तुलतोडनु, विचित्रमुलैन अनन्तरूपमुल तोडनु कूडि युंडुट कुदुरुनु. मरियु, अनंतमुलुनु, अपरिमितमुलुनु [परिमिति लेनिवियु] अत्यन्ताश्चर्यकरमुलगु शक्तु लयॊक्क संबंध मुचे 'ऒक्कटे' अयियुंडुटकूड विरुद्धमॆंतमात्रमु कादु. कनुक लौकिकमुलैन सामान्यवस्तुवुलयॊक्क पोलिक नुबट्टि वरब्रह्म
+
+विषयमुन विरोधमु शंकिंपतगदनि यर्थमु.
+271
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्यैतस्य परब्रह्मणः सर्ववस्तुविजातीयतया सर्वस्वभावत्वं सर्वशक्तियोगश् चेत्य् एकस्यैव विचित्रानन्तरूपता च पुनर् अप्य् अनन्तापरिमिताश्चर्ययोगेनैकरूपता च न विरुद्धेति वस्तुमात्रसाम्याद् विरोधचिन्ता न युक्तेत्यर्थः 
@@ -424,6 +554,32 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 82. For any other entity but Brahman it is impossible to have another form, nature and power added to its own form, nature and power. [^240_369] But this Supreme Brahman, being categorically different from all enti- ties, has all natures and all powers.
+[^240_369]: 369. S. comments: nahi dahasakto 'gnir jāḍyajananasaktaḥ. Therefore it is not contradictory that this one being has an infinite and wonderful variety of forms and still retains His uniformity in this infinite and immeasurable diversity.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Supreme Brahman described above is different from all other things and has the characteristics of all and possesses all kinds of power. Though He is single, He is of manifold forms, countless and varied. Since He has wonderful resources which are innumerable, He is also one that has neither an equal nor a superior. In Him manifoldness and singleness are not opposed to each other.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Only the supreme Brahman, even though it is a single reality, has all natures and capacities, being unique and altogether different from every other entity. Though it is one only, it has wondrous, infinite and manifold forms, and again by reason of its infinite, unlimited and mysterious powers it is of one form. This is not a self-contradiction in Brahman. Because it is similar to others, in being an entity, we ought not to regard it a self-contradiction in Brahman to have diversity of forms, powers and qualities as well as unity of being.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ यथोक्तम् _ "शक्तयः सर्वभावानामचिंत्यज्ञान गोचराः! यतो2.तोब्रह्मणस्तास्तु सर्गाद्याभावशक्तयः॥ भवन्ति - तपतां श्रेष्ठः पावक स्ययथोष्णता!" एतदुक्त ँ भवति. सर्वेषाम् अग्नि जलादीनां भावानां एकस्मिन्नपीठावे. दृषैव शक्तिः, तद्विसजातीय भावान्त रेपि इति नचिंत- यितुंयुक्ताः जलादौ अदृष्टाऒपि, तद्विसजातीयेपावके भासकत्वोष्णत्वादिशक्ति ः यथादृश्यते, एवमेवसर्ववस्तु. विसजातीये ब्रह्मणि सर्वसाम्यं नानुमातुंयुक्त म् इति। अतःविचित्रानन शक्ति युक्त ०ब्रह्म इत्यर्थः| तदाह... जगदेतन्म हाश्चर्यंरूपंयस्य महात्मनः॥ तेनाश्चर्यवरेणाहं भवताकृष्णसंगतः ॥ इतिः
+
+अनुवादमु:- ई विषयमे इट्लु चॆप्पबडिनदि _ 'ओ तापसो. मा! ऎट्लुग-ई सृष्टिलोगल समस्त पदार्थमुलयॊक्क शक्तुलु तर्क मुचे चिंतिंपरानिवै, स्वप्रमाणगोचरमुलगुचुन्नवो, आ कारणमु चेतने परब्रह्ममुनकु संबंधिंचिन जगत्सृष्टि मुन्नगु स्वाभाविक शक्तु लुनु अट्टिवे! [अनगा तर्कमुचे बाविंपरानिवनि यभिप्रायमु] अग्निकि उष्णत्वमु (वॆच्चदनमु] ऎट्लु स्वाभाविकमो अट्ले परब्रह्म मुयॊक्क शक्तुलुनु.' [वी. पु. 1-3-1,2]
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं
@@ -455,6 +611,37 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 बहुत से पदार्थ जगत् में विद्यमान है ।  
 एक पदार्थों में एक शक्ति देखने में आती है,  
 विजातीय दूसरे पदार्थ में भी उस शक्ति को मानने के लिये आग्रह करना उचित नहीं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So the fear lest there be contradiction in so far as He would be similar to a mere common entity is not justified. As has been said: saktayaḥ sarvabhāvanām acintyajñānagocaraḥ/yato 'to brahmanas tās tu sargādya bhāvaśaktayaḥ // bhavanti tapasām śrestha pävakasya yathosnata: [^240_370] in other words: it is not fit to think that a certain power observed in one single being exclusively[[P241]] among all other beings, such as fire, water etc, is also to be found in another being that is categorically different from the former one: for instance the power of brightness, heat etc found in fire is not to be found in water, which is categorically different from fire.
+[^240_370]: 370. VP. 1, 3, 2-3 "the potencies of all entities transcend all except inconceivable knowledge: for these potencies, like fieriness in fire, rise from Brahman's creation O most excellent of ascetics!"
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+On the ground that Taittiriya Aranyaka (1-1). § Taittiriya (6-1). [[122]] He is also an object (like others), it is not proper to say that there is opposition or incongruity between the two (namely, oneness and manifoldness). Note: This world with all its wonderful variety is called Bhagavan's Lila vibhuti, the splendid scene created for His play or Lila. Bhaga van also transcends this world and exists in the heavenly world, which is eternal and unchanging and which is called nitya vibhuti. So has it been said :- "The (unique) powers of all things (like fire, water and the rest) are such as cannot be explained by reason or thought. (What one substance possesses as its unique quality or power is not found in others).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This has been stated by Bhagavan Parashara in the following verses: ‘O the best of ascetics!
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इदि इच्चट चॆप्पबडुचुन्नदि - 'अग्नि, जलमु मुन्नगु पदा र्थमुललो एदियो ऒक पदार्थमंदु अगुपिंचुचुन्न शक्तिये, दानि कंटॆ वेरैन वस्तुवुनंदु कलदनुटयॆट्लु आलोचिंचुटके युक्तमु कादो, जलमु मुन्नगुवाटियंदु लेनि प्रकाशकत्वमु [वॆलुगु
+272
+वेदार्थ संग्रहः
+
+निच्चुट] उष्ठत्वमु वेडिनिच्चुट] मुन्नगु शक्ति ऎट्लुग अग्नि यंदु कन्पट्टुचुन्नदो, ईविधमुगने समस्त पदार्थमुलकंटॆ विलक्षणमैन परब्रह्ममंदु इतरमुलैन समप्त वस्तुवुल पोलिक भाविंपतगदनि यभिप्रायमु.
+
+अयिन जीवुनकु...
+294
 </details>
 
 <details><summary>मूलम्</summary>
@@ -489,6 +676,29 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Similarly it is not fit to infer that Brahman is similar to any other being in anything: He is categorically different from any other.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For the same reason (unique) powers such as that of creation and the like belong to Brahman (which is different from all else).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+the powers of all beings, incomprehensible to thought, like the power of creation, belong to Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 जलादाव् अदृष्टापि तद्विजातीयपावके भास्वरत्वोष्णतादिशक्तिर् यथा दृश्यते, एवम् एव सर्ववस्तुविसजातीये ब्रह्मणि सर्वसाम्यं नानुमातुं युक्तम् इति । 
@@ -521,6 +731,24 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 शास्त्रावगत अर्थ को कुतर्कों से काटना  
 अग्नि में प्रत्यक्षावगत उष्णता को  
 कुतर्क से काटने के समान है। +++(5)+++  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+What is meant hereby is: hence follows that Brahman possesses an infinite variety of powers.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+O best of those that have performed austere penances, this is like the heat possessed by fire which is not to be found, for example, in water.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All such powers belong to it, even as heat belongs to fire (Vi. Pu. 1:3:2-3)’.
+
 </details>
 
 <details><summary>मूलम्</summary>
@@ -569,6 +797,30 @@ title = "०५ ब्रह्म-वैशिष्ट्यम्"
 अत्याश्चर्यमय रूप वाले सर्वशरीरक सर्वान्तर्यामी श्रीभगवान् की  
 सर्वशक्तिसम्पन्नता और अद्वितीयता का वर्णन करता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So it says: With Thee, Most Eminent One, whose form is this greatly miraculous world, with Thee, greatest of miracles, I am united, O Krsna. [^241_371]
+[^241_371]: 371. VP. 5, 19, 7.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Vishnupuranam (1-3-2) This is what it comes to mean:-It would be unreasonable to expect that a certain power found in any one of such substances as fire, water and the like will be seen in others different from that substance.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The significance of the statement is this: Among the varied kinds of beings like fire and water, a power observed in one cannot be inferred as belonging to another category of things.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+दीनिने चॆप्पुचुन्नाडु - 'ओ श्रीकृष्णा! ए महात्मुनिकि ई अत्या श्चर्यकरमगु जगत्तु रूपमैयुन्नदो, अट्टि आश्चर्यकर वस्तुवुललो श्रेष्टतममैन नीतो नेनु कूडितिनि' वि. पु. 5-19-7)
 </details>
 
 <details><summary>मूलम्</summary>

@@ -332,7 +332,7 @@ To the same effect it is declared by the Divine Lord Himself that the essential 
 
 <details><summary>ललित-कृष्णः</summary>
 
-स्वयं भगवान भी जीव का अकर्तृत्व तथा कर्तृत्वाभिमान को व्यामोह बतलाते हैं- “ प्राकृतिक गुणो द्वारा क्रियमाण संपूर्ण कमों को अहंकार से विमूढ़ व्यक्ति " मैं करता हूं" ऐसा अभिमान करता है, बुद्धिमान सूक्ष्म दृष्टि वाला, गुणों के अतिरिक्त किसी को कर्ता नहीं मानता। कार्य और कारण के कर्तृत्व का हेतु, प्रकृति कहा गया है तथा सुख दुःख आदि भोक्तृत्व पुरुष का बतलाया गया है। इस प्रकार पुरुष की भोक्ता और प्रकृति की कर्त्तता बतलाई गई है।
+स्वयं भगवान भी जीव का अकर्तृत्व तथा कर्तृत्वाभिमान को व्यामोह बतलाते हैं-
 </details>
 </details>
 
@@ -370,6 +370,10 @@ To the same effect it is declared by the Divine Lord Himself that the essential 
 <details><summary>Thibaut</summary>
 
 He who is deluded by self-conceit thinks 'I am the agent'; 'when the seer beholds no other agent than the guṇas'; 'Prakr̥ti is said to be the cause of all agency of causes and effects,
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+“ प्राकृतिक गुणो द्वारा क्रियमाण संपूर्ण कमों को अहंकार से विमूढ़ व्यक्ति " मैं करता हूं" ऐसा अभिमान करता है, बुद्धिमान सूक्ष्म दृष्टि वाला, गुणों के अतिरिक्त किसी को कर्ता नहीं मानता। कार्य और कारण के कर्तृत्व का हेतु, प्रकृति कहा गया है तथा सुख दुःख आदि भोक्तृत्व पुरुष का बतलाया गया है। इस प्रकार पुरुष की भोक्ता और प्रकृति की कर्त्तता बतलाई गई है।
 </details>
 </details>
 

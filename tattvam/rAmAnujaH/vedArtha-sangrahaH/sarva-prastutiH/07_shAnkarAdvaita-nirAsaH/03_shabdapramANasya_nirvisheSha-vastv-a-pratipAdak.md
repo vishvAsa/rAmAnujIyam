@@ -81,6 +81,64 @@ title = "०३ शब्दप्रमाणस्य निर्विशे
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 27. Furthermore,[^201_135] speech can never be a pramāņa to prove a non- differentiated thing;
+[^201_135]: 135. Cf. SBh. 1, 1, 1, p. 28, the passage sabdasya tu višesena savišesa eva vastuny abhidhānasāmarthyam/..na nirvisesavastuni sabdaḥ pramāṇam/ for speech derives its character of pramana from the peculiar nature of the words and sentences in which it consists.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Moreover, sabda, verbal testimony testimony (Sruti), obtains its validity as the result of words signifying different meanings and of sentences signifying the relation between these meanings. Therefore Sabda or (Sruti) is incapable of signifying objects without differences (or particularities) and cannot be the authority for the existence of an object without particularities (nirvisesha vastu). [[8]] [[62]] Nōtë; -Among the sources of valid knowledge (pramana), the following are important; -Sense perception (pratyaksha), inference (anumana), and sabda (verbal testimony) (i. e.) the words of one whose reliability is unquestioned. Advaitins who speak of Brahman as something without particularities or attributes rely on the authority of sabda or Sruti which they consider superior to sense perception in its validity. This explains the relevancy of Ramanuja's argument given above.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further, to proceed to a more general consideration, verbal testimony owes its authoritativeness to being made up of words and sentences corresponding to various referents of’ the words and their specific inter-relations. Hence verbal testimony of this nature can never communicate knowledge of an undifferentiated entity.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ निर्विशेष वस्तुबोधनमुन शब्दमुस्त्रमाणमुकाडनि निरूपिंचुट ॥
+
+मूग अपिच अर्थभेद-तत्संसर्गवि शेषबोधनकृतपदवाक्यस्वरू
+
+अनुवादमु:-- अर्थभेदमुननु, विभिन्नार्थमुलगु शब्दमुलकु गल परस्परसंबंध विशेषमुलनु बोधिंचुट वलननु, एर्पडिन पद मुलु_वाक्यमुलु मुन्नगु स्वरूपमुलनुपॊंदि, तन्मूलमुगने प्रमाणमगुचुन्न शब्दमु, निर्विशेषवस्तुवुनु (ऎट्टि विशेषमुलुलेनि वस्तुवुनु) बोधिंचुटलो समर्थमुकादु. (कनुकने) ऎट्टिविशेषमुलुलेनि (निर्विशेषमैन) वस्तुवु विषयमुन शब्दमु प्रमाणमुकादु. निर्वि शेषादि शब्दमुलुकूड एदियो ऒक विशेषमुकलदिगा तॆलियबडिन वस्तु वुनकु, इतर वस्तुवुलंदुगल विशेषमुलु लेवनि निषेधिंचुटद्वारमु नने अर्थबोधकमुलगुचुन्नवि. अट्लुकानिचो आ निर्विशेषादि शब्दमुलु कूड अर्थबोधकमुलु काकपोवलसि वच्चुनु. प्रकृति, प्रत्ययमु इत्यादि रूपमुग पदमे अनेक विशेषमुलतोकूडि युन्नदिकदा! इट्टि (अनेक विशेषमुलतोकूडिन) पदमुलचे बोधिंपबडिन पदार्थमुल यॊक्क परस्पर संबंधमुनु बोधिंचुनदे-वाक्यमु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इप्पुडु, पराभिमतमगु - 'निर्विशेषवस्तुवु', शब्द प्रतिपाद्यमु काजालदनि निरूपिंपबडुचुन्नदि. ऎट्लन, शब्दमुनकु सहजमुग सविशेषवस्तुबोधनमंदे तप्प निर्विशेषवस्तु बोधनमंदु सामर्थ्यमुलेदु. एलयन पदमुलकु पदत्वमु, वाक्यमुलकु वाक्यत्वमु ऎट्लु सिद्दिंचिनदनि पर्यालोचनमॊनर्चिनप्पुडु, भिन्न भिन्नार्थमुल बोधिंचुटचेतने पदमुलकु पदत्वमु; पदमुलचे '
+136
+वेदार्थ संग्रहः
+
+बोधिंपबडिन यर्थमुलकुगल परस्पर संबंधमुनु (संसर्गमुनु) बोधिंचुटचे, पदसमुदाय रूपमगु वाक्यमुनकु वाक्यत्वमु, सिद्धिंचिनवनि यॆरुगवलयुनु. ई विषयमुनु मरिकॊंत विवेचिंचि नचो अक्षर समुदाय रूपमगु शब्दमु, तनकंटे वेरैन शब्दमुचे बोधिंपबडिन यर्थमुकंटॆ, भिन्नमैन विशेषमुलुकल यर्थमुनु बोधिंचिनप्पुडे अदि पदमनि व्यवहरिंपबडुनु. ऒक्कॊकप्पुडु
+
+वेरॊकशब्दमुचे बोधिंपबडिन यर्थमुने तानुनु बोधिंपवलसिवच्चिननु —एदियो ऒक विशेषमुनु प्रवृत्ति निमित्तमुग (व्यवहारकारण मुग) चेसिकॊनिये आ यर्थमुनु बोधिंचि पदत्वमुनु पॊंदुचुन्नदि. घटः (कुंड) पटः (वस्त्रमु) अनु रॆंडुशब्दमुल यर्थमुलनु परिशी लिंचिनचो, घटशब्दमु तनकंटॆ वेरैन - पटशब्दमुचे बोधिंपबडिन यर्थमुकंटे भिन्नमैन कंबुग्रीवादुलतो (शंखमुवंटि मॆड मुन्नगु अवयवमुलतो कूडि जलादुलु दॆच्चुटकुपयोगिंचु वस्तुवुनु बोधिंचुटचेतने तानु पदमगुचुन्नदि. इच्चट घटशब्दमु घटत्वमनु धर्ममुनु जातिनि प्रवृत्ति निमित्तमुग जेसिकॊनि 'कुंड'यनु वस्तुवुनु बोधिंचि पदमगुचुन्नदि. इट्ले पटशब्दमु पटत्वमुनु प्रवृत्ति निमित्तमुगा जेसिकॊनि वस्त्रमुनु बोधिंचु चुन्नदि. एदेनियॊक शब्दमु ऒक अर्थमुनु बोधिंपवलयुनन्नचो, एदेनि निमित्तमुंडवलयुनु. दानिने (व्यवहार कारणमुने) शास्त्र कारुलु प्रवृत्ति निमित्तमुयंदुरनि पूर्वमे पेर्कॊनियुंटिनि. ऒक्कॊकप्पुडु रॆंडुशब्दमुलु एकविभक्त्यन्तशब्दमुलचे निर्देशिंपबडि ऒके यर्थमुनु बोधिंपवलसिनप्पुडु आ रॆंडु शब्दमुलुनु भिन्नभिन्न प्रवृत्ति. निमि त्त मुलनुबट्टि आ यर्थमुनु (ऒके यर्थमुनु) बोधिंचि ननु पर्यायपदमुलुकावु.
+
+दीनिनिबट्टि तेलिनदेमनगा पदमुलु भिन्नभिन्न प्रवृत्ति निमित्त मुलनुबट्टि आयायि यर्थमुलु बोधिंचुकु व्वारा वाक्यमुग नेर्पडि,
+वेदार्थ संग्रहमु
+137
+
+समुदायरूपमगु वाक्यार्थमुनु बोधिंचुचुन्नवि. शास्त्रकारुलु इट्लु पदमुलॊकदानितो नॊकटि कलसि समुदायरूपमगु वाक्यार्थमु नु बोधिंचुटने 'संहत्यकारित्व'मनि व्यवहरिंतुरु. ई पदमुल समुदायमे वाक्यमनियु, ऒकदानितो नॊकटिकलसि पदमुलु बोधिं चिन समुदायार्थमुने वाक्यार्थमनियु शास्त्रकारुलु व्यवहरिंचिरि. वाक्यार्थमु विषयमुनगल विविधवादमुलु इक्कड प्रस्तुतमुकादु.
+
+ईविधमुग पदार्थबोधचे पदमुलु, पदार्थ समन्वय रूप मगु 'पंसर्ग'मुनु बोधिंचुटचे वाक्यमु, प्रमाणमुलगुचुन्नवि. इट्लु
+सविशेषमगु (अनेक विशेषमुलतो कूडिन) अर्थमुनु बोधिंचुट चेतने पद-वाक्यरूपमगु शब्दमु प्रामाण्यमुनु पॊंदुचुन्नदि. कनुक शब्दमुनकु सविशेषार्थबोधनमंदेतप्प निर्विशेषमगु वस्तुवुनु बोधिंचुट कॆट्टि सामर्थ्यमुलेदनि स्पष्टमगुचुन्नदि. ई यभिप्राय मुने भगवद्रामानुजुलु 'अर्थभेद - तत्संसर्ग विशेषबोधनकृत पद वाक्यस्वरूपतालब्धप्रमाणभावस्य शब्दस्य निर्विशेषवस्तुबोधना सा मर्थ्यात् न निर्विशेषवस्तुनि - शब्दः प्रमाणम्' अनु वाक्यमुचे 'पेर्कॊनि
+
+नारु.
+
+'मरि, 'निर्विशेष' शब्दमुन्नदिकदा! अदि सर्वविशेष निषेधमुने बोधिंचुचुन्नदि कदा! अन्नचोनट्लुकादु. निर्विशेषादि शब्दमुलुकूड एदेनियॊक विशेषमुतोकूडिनदिगा तॆलियबडिन वस्तुवुनंदु-इतड वस्तुवुलंदुगल विशेषमुलुलेवनि बोधिंचुनेकानि, ऎंतमात्रमु ऎट्टि विशेषमुलुलेवनि बोधिंपजालवु. वीलन 'निर्विशेष' शब्दमु कूड पूर्वमु पेर्कॊनिनट्लु पदमै यर्थमुनु बोधिंचि प्रमा णमु कावलयुनन्न चो दानिकंटॆ विभक्ति प्रत्ययमुलु चेरुट, इतर पदमुलतो नन्वयिंचि अर्थमुनु बोधिंचुट कलदु. अट्टियॆड प्रकृति-प्रत्ययमुल संबंधमुचेतनु, पदार्थान्तर समन्वयमु चेतनु बोधिंपदगु विशेषमुलनु 'निर्विशेष' शब्दमुकूड निषेधिंप
+138
+वेदार्थ संग्रहः
+
+जालदुकदा! ई अभिप्रायमुने भगवद्रामानुजुलु 'निर्विशेष इत्यादि शब्दास्तु' अनियारंभिंचि 'इतरथातेषामपि अनवबोधकत्व मेव' अनुनंतवरकु चॆप्पिनारु. विशेष बोधनमुलेनिदे निर्विशेषादि शब्दमुलुकूड अर्थावबोधकत्वमुनु कोल्पोवुननि तात्पर्यमु. प्रकृति प्रत्ययवि भागमुलतोडनु, पद. वाक्यभेदमुतोनु कूडिन शब्दमु सविशेषवस्तुमात्रबोधकमनि संपिंडितार्थमु.
+
+ईविधमुग अर्थबोधन स्वभावमुनुबट्टि लौकिकशब्दमुलु नविशेषा र्थबोधन मात्रसमर्थमुलनि तॆलियुचुंडगा उपनिषत्तुलंदलि निर्वि शेषश्रुतुलु (निर्गुण वाक्यमुलु) विशेषांतरमुलव्यावर्तिंप जेयु न वेगानि, स्वगतविशेषमुलु निषेधिंचुनवि कावनि भगवद्रामानुज ग्रंथतात्पर्यमु,
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि चार्थभेदतत्संसर्गविशेषबोधनकृतपदवाक्यस्वरूपतालब्धप्रमाणभावस्य शब्दस्य निर्विशेषवस्तुबोधनासामर्थ्यान् न निर्विशेषवस्तुनि शब्दः प्रमाणम् । 
@@ -156,9 +214,30 @@ title = "०३ शब्दप्रमाणस्य निर्विशे
 सभी शब्द सविशेष वस्तु के ही प्रतिपादक हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The nature of a word is to signify the peculiar difference of the object to which it corresponds;
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 Words like 'without particularities' signify an object understood as qualified by some (attribute) or particularity as being without particularities understood as existing in other objects. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore verbal testimony cannot furnish the proof for such an entity.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+10
+वेदार्थ संग्रहमु
+135
+
+पता..-लब्धप्र्रमाणभावस्य शब्दस्य, निर्विशेषवस्तुबोधना सानुर्थ्यात्, ननिर्विशेषवस्तुनि शब्दःप्रमाणम्, निर्विशेष इत्यादि शब्दास्तु केनचिद्विशेषेण विशिष्टतया अवगतस्य वस्तुनः, वस्त्वंतरावगतविशेषनि षेधपरतया बोधकाः, इतरथा तेषामपि अनवबोधकत्वमेव; प्रकृति प्रत्यय रूपेण पदस्यैव अनेकवि शेषगर्भितत्वात् अनेक पदार्थ संसर्गबोधकत्वाच्च वाक्यस्य
 </details>
 
 <details><summary>मूलम्</summary>
@@ -178,6 +257,12 @@ Words like 'without particularities' signify an object understood as qualified b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+that of a sentence to signify the peculiar difference of a com- plex of such differentiated objects. It follows that speech can never signify a non-differentiated object. Words like "non-different" etc signify an object- which we have already found to be differentiated by a specific difference by denying that it has any of the differentiating features found in other objects. Otherwise such words would signify nothing at all, for a word implies numerous differences in the object signified by its radical element and affix, and a sentence signifies numerous complexes of such padarthas.
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 Otherwise, they can signify nothing.  
@@ -185,6 +270,12 @@ Words which are constituted of roots and terminations (prakriti and pratyaya)
 imply through them many particularities or attributes  
 and much truer is this of sentences,  
 as they signify the connection existing among more words than one.  
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even terms like ‘undifferentiated’ deny of the subject of discourse characteristics belonging to other entities and the subject would then be conceived as characterized by other characteristics. If they function otherwise, they impart no information whatever. Even a single word constituted of its root and affix embodies several determinate constituents of meaning and a sentence conveys the combination of such determinate meanings as it is a combination of words with determinate meanings.
 
 </details>
 

@@ -131,6 +131,36 @@ title = "११ अवतार-सामञ्जस्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 107. We have to understand that when Visnu[^260_543]-who is the Sup- reme Entity as declared in the text (which deals with this topic exclusively), that only the cause is the right object of meditation-enters into an effect, then this entering into an effect is a voluntary descent of Him, so as to help the world, just for his sport: thereby He completes the number of entities of certain categories which are his own effects.
+[^260_543]: 543. The Supreme Being is here referred to by His name Visnu (rather denoting an aspect of the total divine personality Narayana,), because this name figures in the. AtharvasikhUp.; rightly S. comments: atha brahmavisnurudrendräs te sarve samprasu- yanta iti vinoh karyatvasravanat paratvavaikalyasankam vyudasyati. It would appear from this paragraph that to R. Visnu would primarily denote the God as the God of incarnations: the etymology vis-, always present to his mind, would favour this view.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+But it may be asked:- "How is it that, in a sentence which lays down (the injunction) that only the (Ultimate) Cause is to be meditated upon, Vishnu, who is described as the Supreme Reality in passages which are devoted to no other purpose than the determination (of the Supreme Reality) is placed among created beings? " (The answer to this question is as follows:-) "We have to understand that Vishnu who is placed here alongside Brahma and Rudra wanted to complete the number of the Reals (tattvas) who were His own creations and, by way of sport and by His own will, incarnated as Vishnu (to make the number three).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In some passages directing the seeker to meditate upon the cause of the universe Vishnu, specifically determined as the highest reality in sections meant exclusively for the specific determination of the highest reality, is himself included and enumerated among the effects. That inclusion and enumeration among the effects of that ultimate cause itself is to be understood in terms of the descent of the cause into the realm of the effects, as a matter of voluntary ingression, in pure sport, for fulfilling its own effects-series and to accomplish the good of the world.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ यः पुनः कारणस्यैवध्येयताप्रतिपादनप रेवाक्येविष्णोः अनन्यपरवाक्यप्रतिपादित परतत्त्वभूतस्य कार्यमध्ये- निवेशः, सः स्वकार्यभूततत्त्वसंख्यापूरणं कुर्वतः,
+
+332
+
+पादिंपबडिनट्लु पूर्वमे चॆप्पबडिनदि.
+वेदार्थ संस्त्रहः
+विवरणमु:- ई पै ग्रंथमुनुबट्टि ब्रह्मरुद्रेंद्रादिदेवतल यंदॆट्टि पुट्टुककलदो अट्टिदे श्रीमन्नारायणुनियंदु कलदनुट कुदरदनियु, आयायि युगमुलयंदु, लोकोद्धरणमुनकै लील गा भगवानुनि स्वसंकल्पमुचे कल्पिंचुकॊन्न अवतारमुले अवि कनुक वाटिनि ब्रह्मादुलपुट्टुक वंटिविगा परिगणिंपरादनियु कनुक 'कारणंतु ध्येयः' इत्यादि अधर्वशिरोवाक्यमुन पुट्टुकगल ब्रह्म रुद्रादुल नडुम विष्णुनिर्देशमु विरुद्धमॆंतमात्रमु कादनि भगव द्रामानुजुल तात्पर्यमु स्पष्टमगुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यः पुनः कारणस्यैव  
@@ -181,6 +211,34 @@ title = "११ अवतार-सामञ्जस्यम्"
 यह बात पहले ही कही जा चुकी है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So, as a matter of sport, the Supreme One becomes Upendra,[^260_544] completing thereby the number of divini- ties.
+[^260_544]: 544. For the story of Krsna and the cows and Kṛṣṇa's consecration by Indra with the name Upendra, cf. Harivamša ch. 75 and VP. 5, 12, esp. 12-15. Likewise the Supreme Brahman has voluntarily descended into the shape of Dasaratha's son Rāma, thereby completing the number of kings of the Solar Dynasty. Similarly the Venerable Lord has voluntarily descended in the House of Vasudeva, to incarnate Himself in Krsna in order to support the world, thereby completing the number of scions of the Lunar Dynasty.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is just like [[153]] of the Supreme Being incarnating as Upendra, by way of sport, to complete the number of the gods (devas), and also like the Supreme Brahman incarnating, by His by His own will, as the son Dasaratha to complete the number of kings born of the solar race, and like Bhagavan incarnating in the house of Vasudeva by His own will to relieve the burden on the goddess of the earth, while completing the number of the kings of the lunar race.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The supreme Lord did become the younger brother of Indra, thereby fulfilling the realm of the gods. He voluntarily descended to the mundane world and became the son of Dasaratha, thereby fulfilling the dynasty of the solar kings. The same Lord took birth in Vasudeva’s household voluntarily for removing the burden on earth, thereby fulfilling the Lunar Dynasty.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+स्वलीलया जगदुपकाराय स्वेच्चावतारं, इत्यवगनव्यः| यथालीलया देवसंख्यापूरणंकुर्वतः उपेंद्रत्वं परस्यैवः यथाच सूर्यवंशोद्भव राजसंख्यापूरणं कुर्वतः परस्यैवब्रह्मणः दाशरथिरूपेण स्वेच्चान तारः, यथाचसोमवंश संख्यापूरणं कुर्वतो भगवतः भूभारावतरणाय स्वेच्छया वसुदेवगृहे 2वतारं. सृष्टिस्त्रलयप्रकरणेषु नारायण एव परमकारणतया प्रतिपाद्यते इति पूर्वमेवोक्तम् |
+
+अनुवादमु:- कारणमे ध्यानिंपदगुननि प्रतिपादिंचिन ('प्राणं मनसिसह करणैः' अनु पूर्वप्रदर्शितमगु अधर्वशिरो वाक्यमुन, नारायणुनि मात्रमे परतत्त्वमुगा निश्चयिंचिन नारायणानुवाकादि वाक्यमुलचे परतत्त्वमुगा निश्चयिंपबडिन श्री महाविष्णुवुनकु (ब्रह्मविष्णुरुद्रेंद्राःते सर्वेसं प्रसूय स्ते - ब्रह्म विष्णुवु रुद्रुडु - इंद्रुडु वीरंदरु पुट्टिंपबडुचुन्ना रनि) पुट्टॆडु वारगु ब्रह्मरुद्रादुल नडुम निर्देशमु चेयबडिनदि. इदि तन वलन पुट्टिन तत्त्वमुल (वस्तुवुल) संख्यनु पूरिंचुचुन्न आ भग वानुनकु लोकोपकारार्थमै तनलीलचे तानु कल्पिंचुकॊन्न स्वतंत्राव तारमेननि तॆलियदगियुन्नदि. ऎट्लुग लीलचे देवतलसंख्यनु पूरिंचुचुन्न परमात्मके 'उपेंद्रुनिगा (वामनुनिगा) अवतार मु. ऎट्लुग——सूर्यवंशमुन पुट्टिन राजुलसंख्यनु पूरिंचुचुन्न आ परब्रह्ममुनके श्रीरामचंद्रुनिगा स्वेच्छावतारमु (तनयिच्छ चे कल्पिंचुकॊन्न अवतारमु). ऎट्लुग सोमवंशमुन (चंद्र वंशमुन) पुट्टिन राजुलसंख्यनु पूरिंचुचुन्न आ भगवानुनके भू भारमुनु तॊलगिंचुटकै स्वसंकल्पमात्रमुचे वसुदेवुनियिंट कृष्णुनिगा अवतारमु. सृष्टिनि, प्रलयमुनु बोधिंचुनट्टि प्रकरण मुलंदु श्रीमन्नारायणुडे परमकारणमनि मूलकारणमनि) प्रति
+
+मू॥यत्पुनः अथर्वशिरसि रुद्रेण स्व सर्वैश्वर्यं प्रपं- चितं, तत् 'सोबन रादन रंपाविशत्' इति परमात्म प्र्रवेशादुक्त म् इति श्रुत्यैव व्यक्तम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा लीलया देवसंख्यापूरणं कुर्वत उपेन्द्रत्वं परस्यैव,  
@@ -198,6 +256,24 @@ title = "११ अवतार-सामञ्जस्यम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+§ 108. We have explained before that it is Nārāyaṇa whom the con- texts that deal with creation and resorption declare to be the supreme cause.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It has already been said that, in dealing with creation (srishti) and (pralaya), Narayana alone is stated to ultimate cause.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In the sections devoted specifically to the topic of the creation and dissolution of world, Narayana alone is represented as the ultimate cause, as previously elucidated.
+
+</details>
 
 <details><summary>मूलम्</summary>
 

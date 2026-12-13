@@ -10,6 +10,30 @@ title = "०९ शरीरि-वाच्यता मतुब्-अभा�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+Not less common is the knowledge that a substance, too, e.g a stick, an ear-ring etc, serves to modify another substance. But then we see that a possessive suffix[^230_291] is required to make an independent substance like a stick etc into a mode of another substance: danda dandin, kundala - kundalin etc Therefore it is against reason, if by means of sāmānādhikaranya a spiritual or non-spiritual entity that is a substance of the same order as an ox is declared to be a modification of the Lord.
+[^230_291]: 291. matvarthiyapratyaya- "suffix with the sense exemplified by matu (p) mant-/ mat-," Panini 5, 2, 94 tad asyästy asminn "that is of /in this."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Well, the reply is as follows:- Even substances like the stick and the ear-ring are often seen attributes of another substance (say, a man) (as when we speak of a man with a stick or with an ear-ring). Note:-The objection stated by thinkers of other schools is to this effect; The Jiva is a substance and Iswara is also a substance. How can one substance (dravya) be an atribute of another substance (dravya) so that the two may be put in grammatical co-ordination (samanadhikaranya) with each other in "That Thou Art". ? Note:-GENUS – QUALITY: 'cow' refers to an individual, 'cowness' is the genus (jati) which is in all cows. "White or Whiteness" is a quality in chalk, which is a substance having the quality. Here genus and quality are easily seen as attributes to substances; but how can a substance be an attribute of another substance ? This is the objection raised. But this answer might be said to be unsatisfactory and the objector might say, "When one substance, such as stick and ear-ring, which can have an independent existence, is an attribute of another substance, we (invariably) speak of that other substance possessing the substance and do not speak of them as being in apposition with each other.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): Even substances like a staff or ear-ring can become modes of other substances as implied in terms ‘dandin’ (man holding a staff) and ‘kundalin’ (man wearing earrings).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ "ननु च परस्यब्रह्मणः स्वरूपेण परिणामास्पदत्वं निर्विकारनिरवद्य श्रुतिव्याकोप प्रसंगेन निवारितम् | ‘प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात्' (ब्र. सू.1-4-24)
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु च दण्डादेः स्वतन्त्रस्य द्रव्यान्तरप्रकारत्वे मत्वर्थीयप्रत्ययो दृष्टः -  
@@ -76,6 +100,32 @@ title = "०९ शरीरि-वाच्यता मतुब्-अभा�
 
 यह शंका है। 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+I reply: it is common usage in Vedic as well as in profane speech to call, by samānādhikaranya, certain substances, forming complexes of elements-ox, horse, man, god etc the modes of spiritual beings, gods etc, namely as their bodies: for example "Devadatta is born a man because of his good karman;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For example, we speak of Devadatta possessing a a stick and not Devadatta as being a stick, "Devadatta has a stick". Therefore, it will not be proper to consider substances dravya like sentient and nonsentient beings as being similar to genus like 'cowness' and speak of them as modes or attributes of Iswara put in grammatical co-ordination with each other. The reply to this objection is as follows:- This kind of co-ordination is quite common in (ordinary intercourse) and in the Vedas. The words ་ [[107]] 'cow', 'horse', 'man', 'god' and the like denote the respective bodies which are substances built up of non-sentient matter. And yet it is often said, "Devadatta was born as a a man owing to certain meritorious actions (in his past life)".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): The cases instanced are different from the one under consideration. When a substance itself is a mode of another substance, an affix indicative of possession is used (indicative of the meaning of ‘having’) as in the examples of staff-bearer and ear-ring wearer. Therefore the individual selves and physical entities, being substances, cannot be mere modes of Ishvara, like ‘cowness’ in relation to a cow and the terms standing for them cannot signify God (without the aforesaid affix) as it is contended. 31 (Reply): The terms, cow, horse, man and god signify substances, brought about by specific combination of basic material elements. They are material products and substances. So both in empirical usage and Vedic usage, the terms used for them are put in apposition with terms representing the souls embodied in them, as they are just modes of those individual selves.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- "मरि, दंडमु (कर्र) मुन्नगु स्वतंत्र मैन वस्तुवु वेरॊक द्रव्यमुनकु 'प्रकारमु' (वेरुचेयरानि विशेष णमु) अयिनप्पुडु, दानिनि बोधिंचु दंडादि शब्दमुकंटे 'मत्वर्थीय प्रत्ययमु' (दीनितोकूडिनवाडु अनु अर्थमुन 'मतुप्' मुन्नगु प्रत्ययमु) कन्पट्टुचुन्नदि. ऎट्लनगा-दंडि, कुंडली इत्यादि. (इक्कड दंडमु कलवाडु-कुंडलमु कलवाडु अनु अर्थमुन दंड, कुंडल शब्दमुलकंटॆ 'नि' प्रत्ययमु चेर्चगा दंड + इन् \= दंडी, कुंडल + इन् \= कुंडली अनु रूपमुलैनवि) कनुक, गोत्वमु
+;
+
+मुन्नगु (धर्ममुलतो) समानमुगा द्रव्यमैन चेतनमु, अचेत नमु (मुन्नगु) वस्तुवुनु, ईश्वरुनकु प्रकारमुगा *(*वेरुचेयरानि विशेषणमुगा) सामानाधिकरण्यमुतो (ऒके विभक्ति प्रत्ययमुलु गल पदमुलतो) निर्देशिंचि प्रतिपादिंचुट युक्तमुकादु.” (अन्नचो) समाधानमु चॆप्पबडुचुन्नदि. गोवु, अश्वमु, मनुष्युडु, देवत अनि प्राणुलयॊक्क समुदायरूपमुलैन द्रव्यमुलनु (अनगा वस्तुवुलनु) चेतनुडैन जीवुनकु 'प्रकारमु'गा सामानाधिकरण्य प्रयोगमु द्वारमुन प्रतिपादिंचुट कन्पट्टुचुन्नदि. (ऎट्लन)-
 </details>
 
 <details><summary>मूलम्</summary>
@@ -176,6 +226,47 @@ title = "०९ शरीरि-वाच्यता मतुब्-अभा�
 इन शरीरों के आत्मा तक का बोध करा सकते हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Yajñadatta is born a cow because of his bad karman; another spiritual being is born a god because of his exceedingly good karman," etc
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"Yagnadatta was born as a cow owing to sinfnl actions". "Another sentient being was born as a god owing to meritorious deeds of a superior character". In all these instances, the bodies of these, man, god and the like are put in grammatical co-ordination (samanadhikaranya) with sentient beings as their modes or (prakaras) or attributes. Thus, substances(namely, the five elements which build up the body) are spoken of as prakaras or attributes of other substances in grammatical apposition(i.e.) Devadatta is a man', Yagnadatta is a cow, and the like.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+We say, ‘Devadatta, owing to particular merit is born a man, Yajñadatta, owing to sinful actions in the past, is born a cow, another soul, owing to excessive merit, is born a god’. Thus the bodies being the modes of the souls, the terms representing the bodies are equated with those signifying the souls and are treated as standing for the souls themselves.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ ननुच दंडादे स्वतंत्य्रस्य द्रव्यान्त रष्त्रकारत्वे मत्वल्टीयप्रत्ययोदृष्टः. यथा-दंडी. कुंडली इलि| अतः गोत्वादितुल्यतया चेतनाचेतनस्य द्रव्यभूतस्य वस्तुनः ईश्वर प्रकारतया सामानाधिकरण्येन प्रति- पादनं नयुज्यते! अलोच्यते। गौरश्वोमनुष्यो देव इति. भूतसंघातरूपाणां द्रव्याणामेव — “देवदत्तो मनुष्योजातः पुण्यविशेषेण'; 'यज्ञदत्तो गौरातः पापेन कर्मणा', 'अन्य श्चेतनः पुण्याति रेकेण देवोजातः ' इत्यादि देवादिशरीराणां, चेतनप्रकारतया, लोक वेदयोः सामानाधिकरण्येन प्रतिपादनंदृष्टम्
+-
+
+'देवदत्तुडु पुण्यविशेषमुचे मनुष्युडैनाडु' 'यज्ञदत्तुडु पापकर्मचे गोवैनाडु', 'वेरॊक जीवुडु पुण्यातिशयमुचे देवतयैनाडु' इत्यादि — स्थलमुललो देवादि शरीरमुलु - जीवुलकु प्रकारमुलगुट-लोक
+
+मुनंदुनु वेदमुनंदुनु कलदु.-
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- यज्ञदत्तु डु अनगा जीवात्मयनियु, मनुष्युडु अनगा भौतिकमगु देहमनियु तात्पर्यमु. अट्ले यज्ञदत्तुडनगा जीवात्म-गोवु अनगा शरीरमु. इच्चट आत्म-शरीरमगुट कुदरदु. कानि ऒकदानिनुंडि मरियॊकटि वेरुचेय वीलुकानिदनि तॆलुपुटके इट्लु सामानाधिकरण्यप्रयोगमु (अनगा देवदत्तुडु-मनुष्युडु; यज्ञ दत्तुडु.-गोवु, जीवुडु-देवत अनु नीविधमुगा ऒके विभक्तितो निर्देशिं चुट) चेयबडिनदि. इच्चट मनुष्य शरीरमु 'प्रकारमु' अनगा विडदीयरानि विशेषणमु अनगा अंगमु. यज्ञदत्तुडु अनगा जीवुडु 'प्रकारि'.. (विडदीयरानि अंशमुतो कूडिनवाडु) इट्ले इतरत्रकूड तॆलिसिकॊनवलयुनु. इच्चट 'लक्षण' (पुटलु 107, 108 चूडुडु.) अक्करलेकये मुख्यमुगने उन्न यर्थमुनकु ऎट्टि मार्पुलेकये सामानाधिकरण्यमु कुदुरुचुन्नदनि तात्पर्यमु, दीनिनिबट्टि केवलमु _जातीगुणमुलनु धर्ममुलु मात्रमे वेरॊक वस्तुवुकु प्रकारमुलु
+
+17
+वेदार्थ संग्रहमु
+247
+
+कानक्करलेदनियु, ऒक द्रव्यमु (मनुष्य-गो-देवतादि देहमुलु) पेरॊक द्रव्यमुनकु *(*जीवात्मकु) प्रकारमुलु कावच्चुननि निरूपिंप
+
+बडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्रोच्यते गौर् अश्वो मनुष्यो देव इति भूतसंघातरूपाणां द्रव्याणाम् एव देवदत्तो मनुष्यो जातः पुण्यविशेषेण यज्ञदत्तो गौर्जातः पापेन, अन्यश् चेतनः पुण्यातिरेकेण देवो जात इत्यादिदेवादिशरीराणां चेतनप्रकारतया लोकदेवयोः सामानाधिकरण्येन प्रतिपादनं दृष्टम् ।
@@ -212,6 +303,24 @@ title = "०९ शरीरि-वाच्यता मतुब्-अभा�
 > शरीरवाचक शब्द आत्मा को शब्दशक्ति से बताते हैं ? 
 
 यह प्रश्न है । 
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 68. What we mean is this: we are not concerned about whether class, or property, or substance may constitute a mode.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The truth is as follows:- It does not matter whether it is a genus (Jati) a quality (guna) or a subtance (dravya).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The central principle is this: Whatever exists only as an attribute of a substance — be it a generic character or a quality or a substance itself, there being no speciality attached to any category in this matter — that being inseparable from that substance, as its mode only, can be designated as one with that substance.
 
 </details>
 
@@ -294,6 +403,35 @@ title = "०९ शरीरि-वाच्यता मतुब्-अभा�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+When a certain entity serves as a distinctive feature for a certain substance, then we can properly say, by means of a samanadhikaranya construction coordinating that entity with that substance, that it has no function apart from that[[P231]] substance and therefore constitutes a mode of it. [^231_292] And if a substance that may have a separate function is in some place at some time wanted as a mode for another substance, then it has a possessive suffix;
+[^231_292]: 292. ie, all the material objects and their ensouling spiritual principles (jiva-) are in essence nothing but a mode of the Supreme Being. In the same way as the name of a body may conveniently be used to refer to the spiritual principle residing in it (e.g. devadatto manusyo jatah, where Devadatta jive and manusya- is the body.), so the Supreme Being may be denoted by the name of the jiva (e.g. tat tvam asi). and that is all the difference there is.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+When any of them exists as an attribute of a particular substance, provided it is an inseparable attribute, it may be put in grammatical apposition with that substance. But if a substance which can stand independently by itself is considered at any time and in any place as an attribute or (prakara) of another substance, then they cannot be put in grammatical co-ordination and usage will require "being with" or 'possessing' as in “Davadatta is with a stick and not Devadatta is a stick". In the same way, all objects, either moving or non-moving, (sthavara or jangama) being the body of Iswara, can exist only as inseparable attributes of His. Therefore, Iswara who has them as His attributes is referred to also by the respective words denoting them and can be spoken of be in grammatical co-ordination with them.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+But if a substance, capable of independent being, comes to from a mode of another substance contingently at only some points of space and time, the term signifying the modal substance can signify the basic substance through the use of the possessive affix.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ आयमर्थः, जातिर्वागुणोवा नतत आदरः॥ कंचन द्रव्यविशेषंप्रति विशेषणतयैन यस्यसद्भावः, तस्य तदपृथक्सिद्धेः प्र्राकारतया तत्सामानाधिकरण्येन प्रति पादनं युक्तम् । यस्यपुनः द्रव्यस्य पृथक्सद्धस्यैव कदाचित् क्वचित् व्यान्तर स्त्रकारत्वमिष्यते, तत्प्र मत्वर्थीय प्रत्ययः इतिविशेषः. एवमेव स्थावरजंगमा . त्मकस्य सर्वस्यवस्तुनः ईश्वरशरीरत्वेन तत्प्रकारत- यैव रूपसद्भापणति, तत्प्रकारिईश्वर एव तत्त च्चद्देन अभिधीयत इति, तत्सामानाधिकरण्येन प्रतिपादनं युक्त म् | त देतत् पूर्वमेव नामरूपव्याकरण श्रुति - विवरणे प्रपंचितम् ।
+
+अनुवादमु:- इदि दीनियर्थमु: जातिगानि, द्रव्यमु (वस्तुवु) गानि, गुणमुगानि एदियैननु विशेषमेमियुलेदु. एदि, ए वस्तुवु नकु विशेषणमुगने (अवयवमुगने) उनिकिनि पॊंदुचुन्नदो, अदि, आ वस्तुवुकंटॆ वेरुग सिद्धिंपदुकनुक, दानिनि प्रकारमुगा (वेरुचेय
+
+248
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 कंचन द्रव्यविशेषं प्रति विशेषणतयैव यस्य सद्भावस् तस्य तदपृथक्सिद्धेस् तत्प्रकारतया तत्सामानाधिकरण्येन प्रतिपादनं युक्तम् । 
@@ -320,6 +458,11 @@ title = "०९ शरीरि-वाच्यता मतुब्-अभा�
 तो दण्डवाचक शब्द " वाला” शब्द का सहारा लेकर ही दण्ड वाले पुरुष को बताता है ।  
 "दण्डवाला" कहने पर ही दण्ड वाले पुरुष का बोध होता है, केवल दण्ड कहने पर नहीं ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>मूलम्</summary>

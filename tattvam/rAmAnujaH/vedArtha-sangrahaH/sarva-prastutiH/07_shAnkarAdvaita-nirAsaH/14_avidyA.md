@@ -36,6 +36,31 @@ title = "१४ अविद्या"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 44. Furthermore, on the authority of the śrutis and on the strength of the doctrine of identity, you have to[^216_217] resort to an obscuring nescience that is a deficiency which causes Brahman's proper form to disappear.
+[^216_217]: 217. "Have to" because the advaitin identifies the proper form with the obscured knowledge. Inasmuch as this nescience itself is false, it requires another deficiency that gives rise to the very notion of nescience, just as the phenomenal world requires a deficiency giving rise to the very notion of phenomenal world, viz the nescience. Therefore, considering that nescience itself cannot be the ultimate cause of false notions, Brahman Itself must be the ultimate cause of false notions: since it has no beginning this nescience must have been false from all eternity: so it must from all eternity have been falsely conceiv- ed by Brahman; and since it cannot be admitted that the deficiency that gives rise to the false notion of nescience is ultimately real itself, therefore Brahman Itself is the ultimate cause of the false notion of nescience, this means that Brahman being eternal we would never get rid of nescience and so never be released. [^216_218]
+[^216_218]: 218. Since the advaitin considers the avidya to be "illusory" (mithyārupa-), ie. to have no ultimate reality. of its own, he must derive whatever reality it has from a source or basis (adhisthana-) that is real, just as he, in order to explain the 'illusory' phenomenal world, resorts to avidya as the source of this illusion. This source of the deficiency avidya, which therefore must itself be deficient, must be real and not illu- sory in its turn: otherwise there would be anavastha "regressus ad inifinitum", every unreal deficiency deriving from a preceding one. This real source or substratum can be no one but Brahman. Avidya is admittedly unreal from all eternity, so Brahman must have had this Nescience from all eternity. Now, the advaitin cannot allow the eternal co-existence of truth and untruth; it follows that in the final analysis he allows only for untruth: untruth, falsity etc. is the ultimate reality.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Again, on the explicit authority of the Srutis and by inference also from the teaching of unity (between That and Thou, for example), you (the Advaitin) postulate a concealing entity called avidya (acchadika avidya) as a defect or fault which causes the obscuration of the being of Brahman. Since, according to you, this avidya (or ignorance [[82]] the an or nescience) is itself illusory like world, its appearance would also require explanatory cause in the form of a defect or fault (in the same way as you postulate the fault called avidya to explain the illusion of the world). (This defect of avidya, by itself, cannot explain its own illusory appearance). So, you will have to postulate another defect to explain the illusory avidya. If this defect were real, there would be two entities, Brahman and the defect and the central doctrine of unity (advaita) would go to pieces. If, on the other hand, you say that this defect is unreal (aparamartha), it would require, for its own illusory appearance, another defect (dosha) and so on. Thus, there would be infinite regress in the argument (anarastha dosha). To avoid these two undesirable results, you may have to maintain that Brahman itself is the cause of the illusory appearance of the (original) avidya. NOTE: The argument here is as follows:-When Brahman sees the world or prapancha which is illusory, it must be due to some fault or dosha (for whenever we see an illusory appearance, it is due to some fault in us (defective vision, sic). So, the Advaitins postulate a dosha or factor causing the illusion of the world and call it avidya; but, since their doctrine declares that there is only one Real, namely, Brahman, this avidya too. has to be stated by them to be illusory. Ramanuja asks ''What is the dosha or fault owing to which this avidya or illusion exists? If" you explain it by saying that there is some other dosha, it, too, must be illusory so that Brahman might be the only Real and that other dosha will have to be explained by stating its cause. Thus, there would be an endless series of doshas. This is the infinite regress referred to (amavastha.) To avoid this, one of the two explanations should be adopted by the Advaitins: that Brahman itself is the cause of the illusory appearance (and not avidya). This would, on the very face of it, be absurd. The alternative explanation would be :-Tbe cause of the illusory appearance of the world is avidya which is also illusory: but. since avidya is beginningless or anadi, its cause should not be asked for. In the [[83]] Visishtadvaitic system, karma is said to be anadi and its cause is therefore not sought. -So also in regard to advaitic avidya. Even though (you maintain that) avidya is beginningless and therefore requires no explanatory defect as cause, the very circumstance of its being illusory would imply that Brahman sees the illusion as beginningless. As you do not admit any real defect (paramartha dosha) for Brahman's seeing this illusory avidya, it would follow that Brahman would itself be the cause of the (illusion). As Brahman is eternal, the avidya would also be eternally there and there would, on this view, be no such thing as release from the bondage of avidya.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): This principle of concealing nescience has been postulated for two reasons: Some sacred texts posit it and the teaching of identity between the jiva and Brahman necessitates it. It has been maintained that this nescience veils the nature of Brahman. (Reply): Now, we argue that this nescience is also phenomenal and unreal. Just as the manifold world being unreal, can become an object of perception only owing to a defect, namely this nescience, this nescience also, being equally phenomenal, presupposes a defect to account for its becoming an object of perception. Therefore nescience itself cannot be considered the fundamental and original defect, at the root of all illusion. Thus you will be driven to regard Brahman itself as the root of all illusions. Even if nescience is considered beginningless, since it can be beginningless only as phenomenal and as such, only as an object of the perception of Brahman, and since you do not admit a real, non-phenomenal defects as its root, Brahman itself must be the source of the illusory perception of nescience. Brahman being eternal, it follows that there can be no liberation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥अविद्याविषयमुन सप्तविधानुपपत्तुल निरूपिंचुट॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि चाच्छादिकाविद्या श्रुतिभिश् चैक्योपदेशबलाच् च ब्रह्मस्वरूपतिरोधानहेयदोषरूपाश्रीयते । 
@@ -84,6 +109,39 @@ title = "१४ अविद्या"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 45. On the same grounds[^216_219] we reject the theory: that there is only one body with one soul and the other bodies have no soul, just as the bodies we see in our dreams have no souls: in a dream only the dreamer's body has a soul and all the various and endless bodies that appear during the dream have no souls at all, because they are only the products of the imagination of that single one, so that their souls are false.
+[^216_219]: 219. Viz. that all except Brahman is illusory (S.).
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+the other bodies seen by him in his dream are just bodies created (by his imagination) and have no souls, being illusory bodies", (This doctrine is called the doctrine of a single individual self eka jiva vada).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Really on your hypothesis, Brahman fictitiously sets up in imagination individuation and all bodies, both of which are other than its essential nature.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- मरियु, मीमतमुन] आत्मयॊक्क स्वरू पमुनु कप्पियुंचुनट्टि अविद्य, तत्त्वमसि - अहंब्रह्मास्मि [तत्त्वमसि-अहंब्रह्मास्मि मुन्नगु] वेदवाक्यमुलचे आत्म- ब्रह्ममुलोक्कटेननि चॆप्पबडिनं दुन, ब्रह्ममुयॊक्क स्वरूपमुनु कप्पिपुच्चुटकु कारणमैन ऒक दोषमनिये आश्रयिंपबडुचुन्नदि. इदि [अविद्य] प्रपंचमुवलॆ मिथ्य. [वास्तवमैनदिकादु कनुक, इदि दीनिनि दर्शिंचुटकु
+वेदार्थ संग्रहमु
+
+मूलमैन वेरॊकदोषमुन वेक्षिंचि युंडुनु. कावुन,
+203
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई वाक्यमुलु यभिप्रायमिदि. भगवत्पाद शंकरुलु—" ब्रह्ममुकंटॆभिन्नमुग विविधभेदविशिष्टमुग कन्पट्टु जगत्तु मिथ्ययनियु, ई मिथ्याभूतमगु जगत्तु अनादियगु 'अविद्य'चे कल्पिंपबडुचुन्नदनि चॆप्पुदुरु. दीनिनिबट्टि तेलिनदेम नगा—मिथ्ययैन समस्तभेदमुनु दर्शिंचुटकु अविद्ययेमूलमु अनि. .इक्कडनिदि प्रश्निंपवलयुनु. मिथ्यादर्शनमुनकु मूल मैन अविद्य-वास्तवमा? अवास्तवमाः वास्तवमनुटकुदरदु. ब्रह्ममुकंटॆ वेरुग वेरॊक वस्तुवुलेदुकदा! इक 'अविद्य कूड अवास्त वमे, अनगा मिथ्ययेननि स्पष्टमगुचुन्नदि. ईविधमुग वास्त व मुगलेनि, अनगा मिथ्ययैन अविद्यये मिथ्ययैन प्रपंचमु यॊक्क दर्शनमुनकु मूलमनि अवगतमगुचुन्नदि. इदिकुदरदु. असलु वास्त वमुगलेनि अविद्य-मिथ्ययै तानुनु ऒक दोषमे कावल
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्याश्च मिथ्यारूपत्वेन प्रपञ्चवत्स्वदर्शनमूलदोषापेक्षत्वात्न सा मिथ्या दर्शनमूलदोषः स्यादिति ब्रह्मैव मिथ्यादर्शनमूलं स्यात्। 
@@ -129,6 +187,45 @@ title = "१४ अविद्या"
 इसलिये मानना होगा कि  
 ब्रह्म ही अविद्यादर्शन का मूल कारण है,  
 दूसरा कोई दोष नहीं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^216_220] Now we say,[^216_221] since Brahman[[P217]] only imagines the existence of souls different from his own proper form and further only imagines that there are any bodies at all, the real existence of an embodied soul in one single body is as false as the body itself, so it follows that all bodies are false and the existence of souls in those bodies is false too.
+[^216_220]: 220. ekajivavada; Appaya Diksita, Siddhantalesasamgraha, 2, 2, 32 describes this theory in very similar terms and images: eko jivah, tena caikam eva sariram sajivam, anyani svapnadrotasariraniva nirjiväni, tadajñánakalpitam jagat, tasya svapnadarśanavat yavadavidyam sarvo vyavaharah; baddhamuktavyavasthäpi nästi jivasyaikatvät; suka- muktyädikam api svapnapurusantaramuktyädikam iva kalpitam; atra ca sambhävitasakala- sankapankaprakṣalanam svapnadrstäntasaliladharayaiva kartavyam iti.
+[^216_221]: 221. R.'s argument is: acc. to the advaita only Brahman is real and everything else illusory; consequently all bodies are unreal and there exists no proper jīva existent in a body. Granted that the bodies and souls that we dream about are illusory, the advaitin cannot even maintain that there is an embodied dreamer; the embodied dreamer is also illusory. The bodies and souls that the (illusory) dreamer dreams about are illusory in the second degree, but the illusory dreamer is no more real than the phan- toms of his dream. So, in the final analysis, there is no difference at all between the existence of any body and the existence therein of any soul, whether they are illusory in the first or in the second degree. So the entire instance is inappropriate: appropriate is it when the reality of the dreamer and his body is accepted: only then the illusoriness of the dream's bodies and souls can be defined by the reality of the dreamer's body and soul.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Since, according to Advaita, the individual self as apart from Brahman as well as all bodies are just false or imaginary creations of Brahman, it would follow that the existence of a self Jiva even in one body is illusory in the same way as all the bodies are illusory;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even in a single body, since the body and likewise the individuation of the jiva in it, are unreal, all bodies are unreal and the individuation of the jiva in all of them is unreal. This being the case, there is no meaning in attaching any speciality to a single body and the individuation of the self in relation to it.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अपिच आच्छादिका अविद्या, श्रुतिभिश्च ऐक्योपदेश बलाच्च ब्रह्मस्वरूपतिरोधान हेतु दोषरूपा आश्रीयते। त- स्याश्च मिथ्यारूपत्वेन प्रपंचवत् स्वदर्शनमुल दोषापेक्षत्वात्, न सा मिथ्यादर्शन मूलदोषः स्यात्, इति -ब्रह्मैव मिथ्यादर्शनमूलं स्यात्। तस्याश्च अनादित्वेपि मिथ्यारूपत्वादेव ब्रह्म दृश्यत्वेनैव अनादित्वात्, तद्दर्शनमूल परमार्थदोषानभ्युपगमाच्च, ब्रह्मैव तद्दर्शनमूलं स्यात्; तस्य नित्यत्वात् अनिर्मोक्ष एवः
+
+इदिये
+
+[अविद्यये] मिथ्यादर्शनरूपमगु दोषमुनकु मूलमनियनुट कुदरदु. ई विधमुग परब्रह्ममे मिथ्यादृष्टिकि मूलमुकावल युनु. ई अविद्य—अनादि [मॊदलुलेनिदि] अनि अंगीकरिंपबडि नप्पटिकिनि, इदि मिथ्यारूपमेकनुक, ब्रह्ममुचे दर्शिंचबडिनदगुट चेतने दीनिनि 'अनादि' अनियनवलयुनु. ई अविद्यनु दर्शिंचुटकु कारणमैन परमार्थमगु दोषमुनु वेरॊकदानिनि अंगीकरिंपलेदु कनुक, परब्रह्ममे ई अविद्यादर्शनमुनकु [अविद्यनुचूचुटकु ] मूलमगुनु. ब्रह्ममु नित्यमुकनुक अविद्य नाब्रह्ममु दर्शिं चुटकूड नित्यमेकावुन इक ब्रह्ममुनकु संसारमुनुंडि मोक्षमे लेकपोवलसिवच्चुनुकदा!
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+युनु.
+कनुक मिथ्ययै दोषमैन ई अविद्यनु कूड दर्शिंचुनदेदो वेरॊकटि- युंडवलयुनु. अट्टिदानिनि दीनिनि अंगीकरिंपलेदुकनुक ब्रह्ममे _आविद्यनु दर्शिंचुननियनवलयुनु. अविद्य अनादि.
+पेकार्थ संग्रहः
+
+ब्रह्ममु नित्यमु.. नित्यमैन ब्रह्ममुचे दर्शिंपबडुटचेतनेकदा अविद्य अनादियैनदनि चॆप्पवलयुनुः कावुन निरंतरमु, ब्रह्ममु, अविद्यनु दर्शिंचुचुंडुनु. कनुक ब्रह्ममुनकु अविद्या दर्शनरूपमगु संसारमु नित्यमुकावलयुनु.
+मरि इक ब्रह्म मुनकु मोक्षमेलेदु. ऒक वेळ 'ब्रह्मात्तै ्मकत्वज्ञानमु' कल्गिनवॆंटने अविद्यातस्त्शनमुपोयि सुक्ति कलुगुनन्नचो ब्रह्मा त्त्विकत्वज्ञान मुनु कल्गिंचु शास्त्रमुकूड मिथ्ययनियॆ अंगीकरिंचबडिनदिकदा? अट्टियॊड, मिथ्ययैन शास्त्रमुचे तात्त्विकज्ञानमॆट्लु कलुगुनु? कनुक ई आविद्यादर्शनमुनु ब्रह्ममुवकंगीकरिंपरादनि भगवद्रामानुज मतमु. जीवुनकु अविद्या संबंधमंगीकरिंपबडिनदि. भगवद्रामा नुजमतमुन अविद्य मिथ्य कादु, वास्तवमु. इदि ब्रह्ममुकंटॆ भिन्नमु. कर्मस्वरूपमु. ई कर्मात्मकमगु अविद्यचे जीव तत्त्वमे आसरिंपबडि देहात्माभिमानमुनु पॊंदुचुन्नदि. कनुक पूर्वमु चूपबडिनदोषमु लेवियु यिच्चट अंटवु. अविद्यकु आश्र यमु कुदरदु, अविद्यास्वरूपमु कुदरदनि भगवत्पादशांकरमत मंत्र रूपबडिन आश्रयानुपपत्ति ', 'स्वरूपानुपसत्ति ' अनु दोष मुलु भगवद्रामानुजमतमुन वंटननि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -235,6 +332,18 @@ title = "१४ अविद्या"
 केवल वही शरीर जीववाला है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Hence there is no difference between one body and the real existence of a soul in it.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+there is no special reason to hold that one body alone is peculiar and has a self · $ [[84]] in it (while all others have none.) According to our system, on the other hand, the person that dreams finds that his body aud the existence of the self in it are not contradicted on waking, while the other bodies (seen in his dream) and the souls imagined in them during the dream are contradicted (as they do not persist). So, they are all illusory; his own body and the existence of the self in it are real (paramartha). This This is the difference between the view of the Advaitins and ours.
+
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र स्वप्ने द्रष्टुः शरीरम् एकम् एव जीववत् । 
@@ -260,6 +369,17 @@ title = "१४ अविद्या"
 वे सब जीवयुक्त प्रतीत होने पर भी वास्तव में निर्जीव हैं ।  
 यही अद्वैतियों का एकजीववाद है । 
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वानि इतराणि शरीराणि। यथास्वप्न दृष्टनाना विध श रीरा णां निर्जीवत्वम्। तत्र स्वप्ने द्रष्टुः शरीर मेक मेन जीववत्, तस्य स्वप्न वेलायां दृश्यभूतनानाविधौ- नन शरीराणां निर्देवत्वमेव अनेन एकेनैव परिकल्पित - त्वात् .जीवाः मिथ्याभूताः इतिः
+
+अनुवादमु:- कनुकने [ब्रह्ममुकंटॆ वेरैन समस्तमु मिथ्ययनि शांकरमतमु कावुन] “ऒक्क शरीरमे जीवुनितो कूडिनदि, ऎट्लुग स्वप्नमुन चूडबडिन अनेक विधमुलगु शरीरमुलु जीवरहित
+वेदार्थ संग्रहमु
+205
+
+मुलो, अट्ले इतर देहमुलन्नियु जीवरहितमुले. स्वप्प मुनु आ स्वप्नमुनु दर्शिंचु वाडॆव्वडु कलडो, वानि देहमॊक्कटी नूत्रमे जीवुनितो कूडियुन्नदि. अतडु, स्वप्नदशलो दर्शिंचु अनेक विधमुलैन शरीरमुलन्नियु निर्जीवमुले. ई स्वप्नमु दर्शिंचुचुन्नवाडु कल्पिंचिनवारे आ जीवुलु कनुक, मिथ्याभूतुले (असत्यमैनवारे]" अनु - वादमुकूड तिरस्करिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,6 +418,30 @@ title = "१४ अविद्या"
 
 क्योंकि अद्वैतसिद्धान्त के अनुसार  
 वह एक शरीर भी मिथ्या ही है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+But for us when we awake from our dream the personal body of the dreamer and the real existence of a soul in it are not sublated whereas the other bodies and the indwelling souls of our dream are sublated.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In our account of the matter, the dreamer’s body and the existence of the self in it, are not sublated in the waking state. The other bodies seen in dream and the individual souls embodied in them are sublated in the waking state. Therefore the latter are all unreal and the dreamer’s body and soul are real. Herein lies the distinction.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:-- परब्रह्ममुचे तनस्वरूपमुकंटॆ वेरुग जीव तत्त्वमु, सर्वशरीरमुलुनु कल्पिंपबडिनवि. ऒक शरीरमुनंदैननु शरीरमुवलॆने जीवुनि उनिकि अविद्यचे कल्पिंपबडिनदै] मिथ्यये
+206
+वेदार्थ संग्रहः
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई एक जीववादमुनु गुरिंचि शांकरमत निरूप णावसरमुन निरूपिंपबडिनदि. ई एकजीव वादमुनु कुदुर्चुटकु स्वप्नदृष्टानमु पैवाक्यमुललो समन्वयिंपबडिनदि. ब्रह्माति गि क्त मैनदंतयु मिथ्ययनि शांकरमतमु कनुक- जीवतत्वमे अविद्याकल्पितमैनप्पुडु- एकजीववादमैननु, अनेक जीववादमैनसु विशेषमेमियुलेदुकनुक ईवादमु सरियैनदिकादनि भगवदासूनु जुलु निराकरिंचुचुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -353,6 +497,13 @@ title = "१४ अविद्या"
 भले ही निर्जीववाद सिद्ध हो,  
 एकजीववाद सिद्ध नहीं हो सकता ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ यथोक्तं—भगवताद्वैपायनेन महाभारते
+
+[श्रीगीत 10–3]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -425,6 +576,30 @@ title = "१४ अविद्या"
 इस प्रकार श्रीरामानुज स्वामी जी ने  
 प्रसंगसंगति से  
 एकजीववाद का खण्डन किया है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+It follows that they are all false and that only the personal body with its indwelling soul has any reality at all: that is the difference we make.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+श्लो॥ 'यो मामज मनादिंच, सर्वलोकमहेश्वरम् | '
+
+कनुक, शरीरमुलन्नियु मिथ्यारूपमुले. आ शरीरमुललो जीवु डुन्नाडनुटकूड मिथ्यये. ईविधमुग ऒक शरीरमुनकु, दानि यंदु जीवुनि उनिकिकिनि विशेषमेमियुलेदु. एकजीववादमुन विशेष मेमियुलेदनि यभिप्रायमु] इक मा मतमुन-स्वप्नमुन- कलगनु व्यक्ति यॊक्क शरीरमु, दानियंदु आत्मयॊक्क उनिकि मॆलकुव कलिगिन तरुवातकूड बाधिंपबडलेदु कावुन, [सत्यमु]. [कललो कनुपिंचिन] इतर शरीरमुलुनु, वाटियंदुगल जीवतत्त्व मुलुनु मॆलकुव कल्गिन तरुवात कनुपिंचुटलेदु कनुक बाधिंप बडुचुन्नवि. कावुन अवियन्नियु वास्तवमुग लेनिवे. मिथ्या रूपमुले. ] तन शरीर मॊक्कटिमात्रमे, दानियंदुगल जीवस त्त तो पाटु वा स्तवमु अनुनदि विशेषमु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+*मू*॥ बह्मणा स्वरूपव्यतिरिक्त स्य जीवभावस्य सर्वशरीराणां च कल्पितत्वात्, एकस्मिन्नपिशरीरे—शरीरवत्, जीवसद्भा- वस्य मिथ्यारूपत्वात्, सर्वाणि शरीराणि मिथ्यारूपाणि| तत्र जीवभावश्चमिथ्यारूप इति। एकस्य शरीरस्य तत्प्र जीससद्भावस्यच न कश्चिद्विशेषःः अस्माकंतु स्वप्ने दफ्टुः शरीरस्य तस्मिन्नात्मसद्भावस्यच प्रबोधवेला- याम् अबाधितत्वात्, अन्येषां शरीराणां, तद्गतजीवा- नां च बाधितत्वात् तेसर्वे मिथ्याभूताः॥ स्वशरीर मेकंतस्मिन् जीवभावश्च परमार्थइति विशेषः॥
+
+विवरणमु:- स्वप्नमुललो जीवसद्भावमु-वास्त वमा? कादा? अनु विषयमुनु भगवद्रामानुजुलु 'वैधर्म्याच्चन स्वप्नादिवत्' [ब्र. सू. 2-2-28] अनु सूत्र श्रीभाष्यमुन विचारिंचिनारु. स्वप्न साम्यमुनुबट्टि, जाग्रद्दशलो अनुभवगोचरमैन प्रपंचमु मिथ्य यनुट युक्तमुकादनि वारि अभिप्रायमु. मरि स्वप्नमुन गोच रिंचिन वस्तुवुलु मॆलकुव कलिगिन तरुवात कनिपिंचुट लेदुकदा? अन्नचो निजमे. इंतमात्रमुचे अवि असत्यमुलु काजालवु. भग वानुडु. स्वप्नमुन विविधपदार्थमुल सृजिंचुननि 'न तत्ररथाः, न रथ योगाः, न पंथानो भवन्ति, अथरथान् रथयोगान्, पथः सृजते....सहिकर्ता' [बृहदा. 6-10] 'अच्चट रथमुलु लेवु. गुर्रमुलु लेवु, तोवलुलेवु, कानि भगवानुडु रथमुलनु, गुर्र मुलनु, मार्गमुलनु सृजिंचुचुन्नाडु' अनु श्रुतिवचनमुनुबट्टि... स्वप्न द्रष्टकु (कलगनुवानिकि]. स्वाप्निक पदार्थमुलन्नियु उन्नव नियु, कानि अवि जाग्रद्दशलो बाधितमुलुकनुक तात्कालिकमुलै अनि त्यमुलुमात्रमेननि स्पष्टमगुचुन्नदि. सत्यसंकल्पुडु, आश्चर्य
+वेदार्थ संग्रहमु
+207
+
+करमैन शक्ति कल भगवानुडट्टि तात्कालिक वस्तुवुल सृजिंचुट कुदुरु ननिचॆप्पि, अवि मिथ्यकादनि भगवद्रामानुजुलु जिज्ञासासूत्रभाष्यमुन निरूपिंचियुन्नारु. मिथ्यात्ववादुलकी श्रुतिवचनमुलु विरोधिंचु ननि तात्पर्यमु. स्वप्न साम्यमु-जाग्रद्दशलोनि प्रपंचमुनकॆंत मात्रमु लेदनि यभिप्रायमु. कलगनुनप्पुडु कललो तानु, तन शरीरमुनु, दानियंदुगल आत्मयॊक्क सद्भावमुनु दर्शिंचिनप्पु डु अदिये मॆलकुवकल्गिन तरुवात कनुपिंचुचुन्न दिकनुक मिथ्य कादनि स्पष्टमगुचुन्नदि. इंतवरकु आश्रयानुवपत्ति, स्वरूपानु पपत्ति अनु रॆंडु दोषमुलु चॆप्पबडिनवि.
 </details>
 
 <details><summary>मूलम्</summary>
