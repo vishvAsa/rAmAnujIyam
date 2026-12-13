@@ -12,17 +12,6 @@ title = "०४ जीवात्म-स्वरूपम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-1\. The essential nature of the individual self is devoid of the manifold distinctions  pertaining to the various modifications of material nature constitutive of the bodies of the  various kinds like heavenly and human.  
-It has only knowledge and bliss as its attributes.  
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-The soul of the Jiva, in its real nature, has none of the varied differences arising from the specific modifications of Prakriti or matter, such as gods and men and has knowledge and bliss alone as its attributes. 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 यहाँ पर यह जिज्ञासा होती है कि श्रुति स्मृति इतिहास और पुराणों के अनुसार जीवात्मा और परमात्मा का स्वरूप कैसे निर्णीत होता है ? इस जिज्ञासा को शान्त करने के लिये जीवात्मा और परमात्मा क्रे स्वरूप के विषय में वह निर्णय उपस्थित किया जाता है जो इतिहास पुराणों के अनुसार श्रुत्यर्थ को व्यक्त करने पर बुद्धयारूढ होता है। शास्त्रों में जीवात्मा का स्वरूप इस प्रकार कहा गया है कि जीवात्मा देहकृत भेद से रहित है । देव मनुष्य पशु मृग पक्षी और स्थावर इत्यादि भेद वास्तव में देह में होते हैं । सभी देह प्रकृति के परिणाम हैं क्योंकि प्रकृति परिणत होती २ अन्त में विविध देहों के रूप को धारण करती है । इन देहों में भेद हैं । देहसम्बन्ध के कारण भले ही भ्रम से आत्मा में ये भेद झलकें परन्तु वास्तव में ये भेद आत्मा में नहीं रहते। जिस प्रकार ऋजु या वक्र काष्ठ में लगी हुई अभि में, काष्ट में अवस्थित ऋजुत्व या वक्रत्व, दिखाई देने पर भी, वास्तव में हैं, नहीं, जिस प्रकार श्वेत स्फटिक में समक्ष में अवस्थित जपापुष्प की लालिमा दिखाई देने पर भी वास्तव में स्फटिक लाल नहीं है किन्तु श्वेत ही है । वैसे ही शरीर में रहने वाले ये भेद अहंकार अर्थात् देहात्मभ्रम के कारण आत्मा में दिखाई देने पर भी वास्तव में आत्मा में ये भेद नहीं होते, ये भेद देहों में रह जाते हैं । इसीलिये शास्त्रों में आत्मा शरीरों में रहने पर भी शरीरकृत भेदों से रहित बतलाया गया है । यहाँ पर ये तीनों श्लोक ध्यान देने योग्य हैं ।  
@@ -68,6 +57,55 @@ The soul of the Jiva, in its real nature, has none of the varied differences ari
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 5. The proper form of the soul is free from all various differentia- tions consisting in the distinctions that are brought about by the natural evolution[^185_33] of prakṛti into the bodies of gods, men, etc In essence it is only characterized by knowledge and beatitude.
+[^185_33]: 33. parinama- "the effectuation of an entity which has the same degree of being as its material cause" (cf. e.g. the definition in Vedantaparibhasa I parināmo nāmopādā- na sama sattākakäryäpattiḥ); on the parināmavāda see Intr. I.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The soul of the Jiva, in its real nature, has none of the varied differences arising from the specific modifications of Prakriti or matter, such as gods and men and has knowledge and bliss alone as its attributes. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+1\. The essential nature of the individual self is devoid of the manifold distinctions  pertaining to the various modifications of material nature constitutive of the bodies of the  various kinds like heavenly and human.  
+It has only knowledge and bliss as its attributes.  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥जीवात्म स्वरूप मु ॥
+
+मूलमु॥ जीवात्मस्वरूपम्, देवमनुष्यादि प्रकृतिपरिणाम विशेषरूपनानाविध भेदरहितम्, ज्ञानानंदै कगुणम्,
+22
+वेदार्थ संग्रहः
+
+तस्य एतस्य कर्मकृतदेवादिभेदे अपध्वस्ते, स्वरूप भेदो वाचामगोचरः, स्वसंवेद्यः, 'ज्ञान-स्वरू पम्'-इत्येतावदेव निर्देश्यम्. तच्च सर्वेषामात्म
+
+नां समानम्.
+
+अनुवादमु:- इँक जीवात्मस्वरूपमेमन, देवतलु, मनु ष्युलु, मुन्नगु प्रकृति परिणाममुवलन कल्गिन विविधशरीरभेदमुलु लेक, ज्ञानमु, आनंदमु, अनुनविये गुणमुलुगा कलिगियुंडुट. अट्टि ई जीवात्मलकु कर्मसंबंधमुचे नेर्पडिन विविधशरीरभेदमु नशिंचगा, चिवरकु मिगिलिन वास्त वमगुभेदमु, माटलतो चॆप्पनलवि कानिदि. केवलमु स्वानुभवमुचे तॆलियदगिनदि. 'ज्ञानस्वरूपमु' अनि मात्रमे पेर्कॊनदगिनदि. ई स्वरूपमु जीवात्मलन्निंटिकिनि समानमे.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु: मुंदु जीवात्मयॊक्क स्वरूपमु निरूपिंपबडु चुन्नदि. जीवात्मकु प्रकृतिसंसर्गमूलमुग देवनरतिर्यगादि विविध देहसंबंधमेर्पडुचुन्नदिकानि, स्वरूपतः ऎट्टि परिणाममु लेदु. कावुनने, पुंस्त्वमु, देवत्वमु, नरत्वमु, पशुत्वमु, वृक्षत्वमु, मुन्नगु शरीरभेदमुलु, आकारभेदमुलु कर्ममुवलन प्रकृती सं बंधमुचे नेर्पडिन परिणाममे. ई विषयमुने भगवद्रामानुजुलु 'अनाद्यविद्यासंचित ' इत्यादि वाक्यमुन पेर्कॊनिनारु. श्रीविष्णु पुराणमुकूड -
+
+'तथात्मा प्रकृतौ संगादीहम्मानादि दूषितः|
+
+भजते प्राकृतान्धर्मान् अन्यस्ते भ्योहिस्को व्ययः ॥'
+
+(वि.पु. 6-7-24)
+
+'अट्ले आत्म, प्रकृतिसंसर्गमुचे 'नेनुनादि' अनु अभिमानमुचे दूषितमै प्रकृतिसंबंधमुलगु धर्ममुलनु पॊंदुचुन्नदि. वीटि
+
+3
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 जीवात्मनः स्वरूपं देवमनुष्यादिप्रकृतिपरिणामविशेषरूपनानाविधभेदरहितं ज्ञानानन्दैकगुणम्। 
@@ -86,18 +124,6 @@ The soul of the Jiva, in its real nature, has none of the varied differences ari
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-When the bodily differentiations born of karma are destroyed,  
-the essential individuality,  indescribable but self-cognised,  
-can only be represented as of the ‘nature of consciousness  (Vi, 1:4:40)’.+++(5)+++ 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-When the difference such as exists between gods, men and the like, arising from karma has been destroyed, the difference between one soul (Jiva) and another is not capable of being expressed in words and can only be felt by themselves. Only this much can be said of the soul, that it is of the nature of knowledge or consciousness. 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 आत्मा में दो प्रकार का भेद है । एक देव आदि भेद है जो कर्मकृत देहसम्बन्ध के कारण हुआ करता है। मोक्षदशा में यह भेद नहीं रहता क्योंकि सभी कर्म मोक्षदशा में नष्ट हो जाते हैं, देवादिप्राकृतशरीरसम्बन्ध उस समय नहीं रहता । श्रतएव जीवात्माओं में देवादिभेद मोक्षदशा में नहीं रहता । दूसरा भेद है स्वरूपभेद । यह भेद मोक्षदशा में भी बना रहता है जिस प्रकार स्वर्ण से बने हुये अनेक घट स्वर्ण की दृष्टि से एक से होने पर भी परस्पर भिन्न होते हैं, उसी प्रकार मोक्षदशा में सभी जीवात्मा ज्ञानानन्दस्वरूप होने के कारण एक से होने पर भी परस्पर भेद रखते हैं । मोक्ष में भी प्रत्येक जीव अपने को  
@@ -105,6 +131,50 @@ When the difference such as exists between gods, men and the like, arising from 
 १७  
 दूसरों से भिन्न ही समझता है । यह नहीं कि मोक्ष में एक जीव अपने को दूसरे से अभिन्न मान लेता हो । मोक्ष में भी प्रत्येक जीव अपने को “अहम” अर्थात् “मैं” ऐसा समझता है, अन्य जीवों को "यह जीव" और "वह जीव" ऐसा समझता है । एक जीव दूसरे जीव को अहं के रूप में नहीं समझता है । इसलिये मानना पड़ता है कि कर्मकृत देवादिभेद नष्ट होने के बाद भी परिशुद्धज्ञानानन्दस्वरूप में पहुँचने के बाद  भी जीवात्माओं में स्वरूपभेद बना रहता है । यह भेद देवादि शब्दों से व्यक्त नहीं किया जा सकता क्योंकि कर्मकृतदेवादिभेद ही देवादि शब्दों से व्यक्त किये जा सकते हैं । यह स्वरूपभेद केवल स्वसंवेद्य है अर्थात् अपनी समझ में ही आने वाला है क्योंकि विशुद्धदशा में पहुँचने के बाद भी प्रत्येक जीव अपने को अहं के रूप में तथा अन्यान्य जीवों को “यह वह" के रूप में समझता है इस प्रकार समझने के कारण ही वह स्वरूपभेद सिद्ध होता है । परिशुद्ध सभी जीवात्मा ज्ञानस्वरूप हैं । ज्ञानस्वरूप कहकर ही उनका निर्देश शब्दों से किया जा सकता है जो परिशुद्धावस्था में पहुँच गये हैं । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+When these differentia- tions of god, man, etc, which have been brought about by the karman of the soul-have vanished[^185_34] there persists a differentiation in its proper form[^185_35];
+[^185_34]: 34. S. is unquestionably right in quoting as R.'s references the slokas ekasvarūpa- bhedo hi bahyakarmāvṛtiprajah/devadibhede 'padhvaste nasty evavārno hi saḥ//VP. 2, 14, 33 "the differentiation in the actually undifferentiated proper form has its origin in the obscuration caused by karman that is extrinsic to the proper form; so when those differentiations of god etc. have disappeared, there is no obscuration left," (also quoted SBh. 1, 1, 1, p. 81 in similar context), and pratyastamitabhedam yat sattämätram agoca- ram/vacasāmātmasamvedyam taj jñānam brahmasamjñitam // VP. 6, 7, 53 (where brahma- =ātma-), discussed in detail $Bh. 1, 1, 1, p. 69 sqq. and explained in my paper The Subhasrayaprakarana etc.
+[^185_35]: 35. svarupabheda- "essentially distinct as an individual, having essentially distinct individualities." it is beyond the power of expression and can only be known by the soul itself.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+When the difference such as exists between gods, men and the like, arising from karma has been destroyed, the difference between one soul (Jiva) and another is not capable of being expressed in words and can only be felt by themselves. Only this much can be said of the soul, that it is of the nature of knowledge or consciousness. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+When the bodily differentiations born of karma are destroyed,  
+the essential individuality,  indescribable but self-cognised,  
+can only be represented as of the ‘nature of consciousness  (Vi, 1:4:40)’.+++(5)+++ 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+कंटॆ भिन्नुडु, नित्युडुनैनवाडु जीवुडु' अनियु,
+
+पुमांस्त्री गौरजोवाजी कुंजरो विहगस्तरुः|
+
+देहेषुलोकसंज्ञेयं विज्ञेयाकर्महेतुषु॥
+23
+
+'पुरुषुडु, स्त्रि, गोवु, मेक, गुर्रमु, एनुगु, पक्षि, चॆट्टु मुन्नगु कर्ममुनुबट्टि येर्पडिन देहमुलयंदु लोकव्यवहारमे तप्प वेरुकादु' अनियु,
+
+'पुमान्न देवो, ननरः, नपशुर्नच पादपःः
+
+शरीराकृतिभिदास्तु भूपै तेकर्मयोनयः॥' (वि.पु. 2-13-38)
+
+'जीवुडु वास्तवमुनकु देवत, नरुडु, पशुवु, वृक्षमु इविये वियु काडु. ओ राजा! ई शरीरभेदमुलन्नियु केवलमु कर्ममुल वलन कलुगुचुन्नवि' अनियु तॆलुपुचुन्नदि. कावुन प्रकृति संबं धमुचेनेर्पडु विविधदेहमुलेवियु लेनिदे आत्म. मरियु दीनिकि "ज्ञानानंदमुले गुणमुलु,
+कनुक अज्ञानमु मुन्नगु दोषमुलु प्रकृतिकि संबंधिंचिन वेकानि आत्मकु संबंधिंचिनविकावु. यमे विष्णुपुराणमुन -
+
+'निर्वाणमय एवायमात्मा ज्ञानमयो 2मलः1
+ई विष
+
+दुःखाज्ञान मलाधर्माः प्राकृतास्ते नचात्मनः॥' (वि.पु. 6-7-22) ‘ज्ञानानंदमयुडै निर्मलस्वभावुडैन यीजीवुनकु दुःखमु, अज्ञानमुमुन्नगु धर्ममुलु प्रकृतिसंबंधमुचे नेर्पडिन वेकानि, आत्मकु सहजमुलु कावु.' अनिकूड चॆप्पबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -121,9 +191,17 @@ When the difference such as exists between gods, men and the like, arising from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-This essential nature is common to all individual selves.
+ज्ञानस्वरूपता सभी जीवों में समानरूप से संगत होती है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So the soul can only be defined as essentially knowledge; [^185_36] and this essential nature is common to all souls. [^185_37][[P186]]
+[^185_36]: 36. jñānasvarupamityetävannirdesyam cannot be taken to mean that that the atman is pure knowledge, but that the knowledge characteristic for the atman is a svarupani- rupanadharma "an attribute describing the proper form," cf. infra § 43; the tenet that jñana is an attribute, not the essence, is fundamental to R.'s doctrine. SUDARSANACHARI in his ed., traces jñanasvarupam to VP. 1, 4, 40, but this st. refers to the Supreme Spirit. I would rather connect it with 6, 7, 53 yat sattāmātram taj jñānam brahmasamjnitam, interpreted SBh. 1, 1, 1, p. 69 atmanaḥ svarupam jñanasattaikalaksanam.
+[^185_37]: 37. R. endorses the Samkhya view that there is an infinite number of atmans which although mutually distinguished, all have the same generic structure (äkära-) of un- restricted knowledge.
+
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -131,9 +209,43 @@ This essential nature is common to all individual selves.
 This is true of all souls. 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-ज्ञानस्वरूपता सभी जीवों में समानरूप से संगत होती है ।  
+This essential nature is common to all individual selves.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ईविधमुग कर्ममुलवलन कल्गिन विविधदेहमुललो प्रवेशिंचु चुन्न, ज्ञानानंदादि गुणमुलुकल जीवुलकु, कर्ममूलकमुलगु देव मनुष्यादिदेह भेदमुलु नशिंचगा, स्वरूपभेदमु अनगा जीवुलकु कल परस्परभेदमु, वाक्कुलचे चॆप्पनलविकानिदियु, स्वसंवेद्यमु,
+24
+
+अनगा तानु तनंतग तॆलियदगिनदनि भावमु,
+वेदार्थ संग्रहः
+
+ईविषयमुनु कूड विष्णुपुराणमिट्लु स्पष्टपरचुचुन्नदि. 'एकस्वरूपभेदोहि बाह्यकर्मावृति प्रजः|
+
+देवादि भेदे ऒ पध्वस्ते नास्त्येवावरणोहिसः॥' (वि. पु. 2-4-33)
+
+ज्ञानानं दै कस्वरूपुडगु जीवात्मकु, बुद्धिसुखमु मुन्नगु आ)तरथेवमु (अंतर्गतभेदमु) संसारकारणमगु कर्ममुवलन कल्गिन विविधदेहमुलनॆडि यावरणमुलकु हेतुवगुचुन्नदि. अनगा शरीरमुलनॆडि यावरणमुलु ( पै निकप्पियुंडॆडि मुसुगुल वंटिवि) वास्त वमुनकु समानस्वरूपस्वभावमुलुकल जीवात्मलकु भेदमुनु कल्गिंचुचुन्नवि. ई शरीरावरणमुलु नशिंचगने आत्मलकु पैनिकनु पिंचुचुन्न भेदमुलु तॊलगिपोवुनु. मरि, अप्पुडु जीवुलंदरु ऒक्क टिगा तादात्म्यमुनु चॆंदुदुरा? लेक अप्पुडुकूड जीवुलकु पर स्परभेदमुंडुना? अनु प्रश्नमुनु समाधानिंचुटके... 'स्वरूप भेदोवाचामगोचरः स्वसंवेद्यः' अनि भगवद्रामानुजुलु चॆप्पि नारु. आ दशलोनु *(*देहादुलु अपध्वस्तमुलैन दशलोनु) जीवुलकु (आत्मलकु) परस्परभेदमुन्नदि. कानि अदिमाटलतो चॆप्पनलवि कानिदि. तानुमात्रमे तॆलिसिकॊनदगिनदि. मरि आदशलो जीवुलकॆट्टि व्यवहारमुन्नदि? अन्नचो- 'ज्ञानस्वरूपम्' 'ज्ञानमेस्वरूपमु गनु, गुणमुगनु, कलवाडु' अनि जीवुलंदरियंदु समाना कार मगु व्यवहारमु कलदु. कनुक ज्ञानस्वरूपत्वमुनुबट्टि जीवु लंदरुसमानुलेननि तात्पर्यमु.
+
+'जीवात्मस्वरूपम् ' अनियारंभिंचि - 'तच्च सर्वेषां समा नम्' अनुनंतवरकु पेर्कॊनबडिन जीवस्वरूपमुनुबट्टि अद्वैत सिद्धांतमुनकु—रानूनुजसिद्धांतमुनकु जीवस्वरूप निर्वचन मुनगल भेदमु स्पष्टमुग तॆलियदगुनु. अद्वैतमुन जीवब्रह्म
+वेदार्थ संग्रहमु
+25
+
+मुलकु वास्तवमुगा तादात्म्यमे. अनगा ब्रह्ममुकंटॆवेरै स जीवत त्वमेदियुलेदु. कावुन आत्मयनगा ब्रह्ममे. नित्यमु, शुद्धमु, बुद्धमु, मुक्तमु, निर्गुणमु, ज्ञानानंदस्वरूपमुनैन ब्रह्ममु, अनाद्यविद्ययॊक्क संबंधमुचे जीवादिभेदमुलतो भासिं चुचु, संसारचक्रमुन तगिलियुन्नदि.
+तगिलियुन्नदि. इदि तॊलगगने ब्रह्म स्वरूपमु अनिर्वचनीयमै भासिंचुनु. ईयभिप्रायमुने ई क्रिंदि विष्णुपुराणश्लोकमु स्पष्टपरचुचुन्नदि.
+
+'प्रत्यस्त मितभेदं यत् सत्तामात्रमगोचरम् | वचसामात्म संवेद्यं, तज्ज्ञानं ब्रह्म संज्ञितम् ॥' अनि.
+
+ऎट्टि भेदमुलु लेनिदै केवलमु 'सत्' अनि मात्रमे पिलुवदगि युंडि, वाक्कुनकु गोचरमुकाक (अनिर्वचनीयमै) आत्ममात्र संवेद्यमैन (तॆलियदगिन) ज्ञानमे ब्रह्ममनि व्यवहरिंपबडुनु.
+
+इदि विशिष्टाद्वैतसम्मतमुकादु. पैनि निर्देशिंपबडिन भगवद्रा मानुजग्रंथमुनुबट्टि-परमात्मतोपाटु जीवुलकुनु, जीवुललो कूड परस्परमु भेदमे वास्तवमु. जीवुलंदरु ज्ञानानंदस्वरूपु लुनु, जॊनानंदगुणमुलु कलवारुनु कावुन समानुले. कानि वारिकि कर्ममनि चॆप्पबडु अविद्यवलन प्रकृति संबंधमेर्पडि, देवमनु ष्यादि विविधदेहमुलयंदु प्रवेशमुकलिगि-बाह्यमगुभेदमुकूड स्पष्टमगुचुन्नदि. कानि यी बाह्यभेदमु प्राकृतिकदेहसंबंधमु वलन कलिगिनदिकनुक, तन्मूलमैन कर्मसंबंधमु नशिंपगने अदि युनु नशिंचुनु. ई बाह्यभेदमु नशिंचिनप्पुडु जीवुलंदरु ज्ञानानंदस्वरूपुलै, ज्ञानानंदादि गुणमुलु कलिगि समानुलुग नुंदुरेतप्प वारिकि वास्तवमैन स्वरूपभेदमु नशिंपदु. कानि आ भेदमु वाचामगोचरमु, अनगा चॆप्पनलविकानिदि. केवलस्वात्म मात्रसंवेद्यमु. ई क्रिंदि शौसकीयवचनमुचे कूड.....
+26
+
+'कर्मिणां कर्मभेदेन देवभेदादयो यतः। कर्मक्षयादशेषाणां भेदानां संक्षयस्ततः ॥ '
+वेदार्ल संग्रहः
+
+कर्मवश्युलैन जीवुलकु कर्मभेदमुनु बट्टि कल्गिन देवमनुष्यादि बाह्यभेदमुलन्नि यु, कर्मक्षयमुकागाने नशिंचुननि चॆप्पबडिनदि. 'अशेषाणां भेदानां संक्षयः' अनगा अन्नि भेदमुलु नशिंचुननि यर्थमु. ई वचनमु बाह्यभेदमुलन्नियु नशिंचुननि चॆप्पुने कानि, स्वभावसिद्धमैन जीवभेदमु नशिंचुननि चॆप्पदु. कनुक स्वभाव भेदमुंडितीरुनु. कानि वाग्गोचरमुकादनि पर्यवसितार्थमु.
 </details>
 
 <details><summary>मूलम्</summary>

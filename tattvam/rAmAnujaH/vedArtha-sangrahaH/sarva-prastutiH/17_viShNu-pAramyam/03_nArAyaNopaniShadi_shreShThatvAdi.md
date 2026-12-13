@@ -54,6 +54,30 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 यह प्रकरण श्रीमन्नारायण भगवान् का वर्णन करता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 97. In the passage: [^254_496] "Him, whom the sages weave in the middle of the sea, Him one cannot apprehend as vertical or horizontal or in be- tween.
+[^254_496]: 496. TaittAr. 10, 1, 3 yam antaḥ samudre kavayo vayanti.... nainam urdhvam na tiryañcam na madhye parijagrabhat etc.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): This is a very trivial issue. The truth may be summed up in these words: The entire body of the Vedas, amplified by the words of the best of the knowers of the Vedas and the canons of interpretation, declares that Hari is the cause of the origin etc. of this universe.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+नदि.
+
+314
+वेदार्थ संग्रहः
+
+ई वाक्यमु केवलमु परमात्मस्वरूपमुनु (परतत्त्वमु नु) प्रतिपादिंचिनदेकानि, इतरमैन अंशमेदियु इच्चट विधिंप बडुटलेदु. ई वाक्यमंदु प्रतिपादिंपबडि अंदरिकंटे उत्कृष्टमै युंडिन परब्रह्ममुनकु संबंधिंचिन उपाननमु मुन्नगुनदि ‘ब्रह्मविदाप्नो तिपरम्' (ब्रह्ममुनुपासिंचिनवाडु ब्रह्ममुनु पॊंदुनु) इत्यादि वाक्यमुलंदु विधिंपबडुचुन्नदि.
+विवरणमु:- श्रुतिवचनमुललो कॊन्नि चोटुलंदु नारायणुडु, मरिकॊन्नि चोटुलंदु शिवुडु, कॊन्नि चोटुलंदु ब्रह्म परतत्त्वमुलु गा प्रतिपादिंपबडुचुन्नट्लु कनबडुचुन्नदिकनुक नारायणुडे वर तत्त्वमनि निश्चयिंचुट ऎट्लु कुदुरुनु? अनि पूर्वपक्षाशयमु. दीनिकि समाधानमुग भिन्नभिन्न वेदशाखलकु चॆंदिन वाक्यमुल नुदा हरिंचि नाटियन्नि टिचेतनु प्रतिपादिंपबडु परतत्त्वमु श्रीमन्ना रायणुडेननि भगवद्रामानुजुलु निरूपिंचिनारु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यम् अन्तः समुद्रे कवयो वयन्तीत्यादि 
@@ -93,6 +117,34 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 > किसी ने भी नहीं जाना है ।  
 > उस परमात्मा के ऊपर शासन करने वाला कोई नहीं है ।  
 > उनकी कीर्ति अपार है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+No one is master to Him and His alone is great fame.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+No one rules over Him. He, indeed, is greatly famous (as the creator and protector of the world).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To explain: On the authority of the aphorism ‘That from which the creation etc. of this universe proceed is Brahman (Brh. Ar. 1, 1, 2)’ and the text ‘That from which all these creatures are born ‘ that in which they all subsist and that into which they all enter, enquire into that and that is Brahman (Tai. 111, 2)’, we make out that cause of the creation etc. of the world is Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+‘सदेवसोम्य!' इत्यादि सामवेदशाखकु चॆंदिन छांदोग्य उपनि षद्वचनमुचे सच्छब्दवाच्यमुगा चॆप्पबडिनदियुनु, 'ब्रह्मवा इद मग्र आसीत्' इत्यादि शुक्लयजुर्वेदीय बृहदारण्यकोपनिषद्वचन मुचे ब्रह्मशब्दमुचे निर्देशिंपबडिनदियु, 'आत्मा वा इदमग्र आसीत्' इत्यादि अथर्वशाखीयमगु ऐतरेयोपनिषद्वाक्यमुचे 'आत्म' शब्दमुचे बोधिंपबडिनदियु, 'एकोह वै नारायण आसीत्' इत्यादि सुहोपनिषद्वचनमुचे निर्देशिंपबडिनदियु श्रीमन्नाराय णात्मकमगु ऒ केत त्त्वमनियु, ई तत्त्वमे तैत्तिरीय नारायणानु वाकमुचे परब्रह्ममुगनु, ब्रह्म शिवादि देवता न्त रमुल यंदंत र्यामिगनु नुन्नदनियु 'यमन्त ःसमुद्रे' इत्यादि मस्त्रमुतो प्रारंभिंपबडिन मूलग्रंथमुन भगवद्रामानुजुलु निरूपिंचिरि. महानारायणोपनिषत्तु नंदलि — 'यमन्तः समुद्रे' इत्यादि ऋक्कु समुद्रशायियगु श्रीमन्नारायणुनि असाधारण अवस्थानमुनु
+
+वेदार्थ संग्रहमु
+315
+
+निरूपिंचुचुन्न दनियु - 'स्रीश्चते लक्ष्मीश्च पत्न्या' अनु वचनमुन श्रीमन्नारायणुनियंदु मात्रमेकल लक्ष्मीपतित्वादि असाधारण लक्षणमुल बोधिंचुचुन्नदनियु महानारायणोपनिषद्व्याख्यातलु कूड उट्टंकिंचिरि. महानारायणमुन हिरण्यगर्भ, शिवरुद्रादि शब्दमुलचे निर्देशिंपबडिन परमात्म श्रीमन्नारायणुडेननि वारु निष्क र्षिंचिरि. श्रीनारायणुडनु भाष्यकर्त ई क्रिंदि विधमुगा नीविषय मुने स्पष्टपरचिनाडु. 'आदिदेवस्य नारायणस्य वैकुंठपतेः, क्षीराब्धिशायिनो जगदंतर्यामिणोऒ न्तर्यामि ब्राह्मण प्रतिपाद्यस्य.... उपनिषदमाह' ‘आदिदेवुडुनु वैकुंठपतियु, क्षीरसागरमंदु शय निंचिनवाडुनु, अंतर्यामिबाह्मणमंदु अंतर्यामिगा प्रतिपादिंप बडिनवाडुनु अगु श्रीमन्नारायणुनि युपनिषत्तुनु चॆप्पॆनु' (महा नारायणोपनिषद्दीपिका. पुट 28)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -137,6 +189,31 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 सबसे श्रेष्ठत्व सिद्ध होता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+His form is not to be beheld, and no one can see Him with his eyes: the wise conceive Him with their minds in their hearts: they who know Him so become im- mortal," His absolute superiority is propounded;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+His form is incapable of being seen, and no one can see Him with his eye. He can be realised only by the mind endowed with devotion and resoluteness.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+We have to study it only in the sections which deal with the subject-matter of creation and dissolution.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नारायण परा वेदाः, देवानारायणांगजाः|
+
+नारायण वरालोकाः, नारायण परामखाः ॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 न संदृशे तिष्ठति रूपम् अस्य  
@@ -170,6 +247,29 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 इससे परमपुरुष से श्रेष्ठ बनने वाले तत्त्व का  
 निषेध किया गया है।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+and it is denied that there is anything superior to Him in the passage: "No one is master to Him.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Those who meditate on Him become immortal"—this passage brings out His His being beyond all else, denies the existence of anything superior to Him and then states that this passage should be taken as being one with the + eight hymns (riks) beginning with "Hiranyagarbha arose from the waters. " That these riks treat of the Supreme Person and are in praise of Narayana is indicated by the sentence, "Hrih (i. e.) Bhumi) and Lakshmi are His consorts. ” • 'Lying on the ocean' and 'being the Spouse of Lakshmi' are marks from which it may be inferred that the deity referred to is Narayana. + See Appendix for the meaning of these eight hymns.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The text ‘Being only, without a second (Cha. VI, ii, 1)’ declares that the ultimate cause, described therein as ‘Being’ is Brahman by virtue of its being the material cause, efficient cause and the inner controller of the world. The same entity is spoken of in another section and is designated ‘Brahman’, as ‘All this was Brahman, Brahman only, in the beginning (Brh. Ar. 3:4;10)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नारायण परायोगाः, नारायण परंतपः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -210,6 +310,23 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+145 The same idea is explicitly idea is explicitly stated in the Narayana Anuvaka:- "He is the God with a thousand heads;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By this we are made to understand that the principle described as ‘sat’ is Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नारायण परंज्ञानं, नारायण परागतिः॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 > अद्भ्यः सम्भूतो हिरण्यगर्भ इत्यष्टाव् 
@@ -241,6 +358,34 @@ title = "०३ नारायणोपनिषदि श्रेष्ठत
 इस विवेचन से सिद्ध होता है कि  
 श्रीमन्नारायण भगवान् ही परतत्त्व एवं परब्रह्म हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+" Immediately thereafter the quotation in: adbhyaḥ sambhuto hiranyagarbha ity astau,[^254_497] connects the above passage as one coherent context with the text beginning: adbhyah sambhutaḥ,[^254_498] where the so-called mahapuruşa con-[[P255]] text: [^255_499] "Hri and Lakṣmi are His consorts,[^255_500] elucidates that all this bears on Nārāyaṇa alone.
+[^254_497]: 497. astau, i.e. eight rks RV. 10, 121, 1: hiranyagarbhaḥ sam avartatagre bhutasija jätaḥ patir eka äsit, ff.
+[^254_498]: 498. TaittAr. 3, 13, 2.
+[^255_499]: 499. Name derived from the stanza vedaham etam puruşam mahāntam.
+[^255_500]: 500. ie. TaittÄr. 3, 13, 2 hris ca te lakṣmis ca patnyau.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He sees all things; He looks after the welfare of the Universe; The Universe is Narayana (because He is its soul). The Purusha is the Universe because it depends on Him for its existence.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The same truth is conveyed in another branch of the text, ‘All this was atman only in the beginning and nothing else was there (Ai. 1)’. This brings out that atman itself was described in the other two sections as ‘sat’ and ‘Brahman’. Similarly in another text it is said, ‘Only Narayana existed, neither Brahma, nor Isana, nor the sky and earth (Mahopanisad, 1, 1)’. The culminating inference is that Narayana himself has been described in the other sections by the terms ‘sat’, ‘Brahman’ and ‘atman’ all of which are applied to the ultimate cause.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+इत्यादि शिष्टवचनमुलु-- वेदमुलु, देवतलु, लोकमुलु, यज्ञमु लु, योगमुलु, तपस्सु, ज्ञानमु, सर्वगतुलु नारायणवरमु लनि स्पष्टपरचुचुन्नवि. महानारायणमुनँदलि 'सहस्रशीर्षं देवम्' इत्यादि एकादशानुवाक भाष्यमुन सायणाचार्युलु श्रीमन्ना रायणुडे परमात्मयनियु, पूर्वानुवाकमुन हृदय पुंडरीक मंदुपासिंपबडु परमात्म स्वरूपमे उपास्यगुणविशेष पुरस्सर मुग निच्चट निर्देशिंपबडुचुन्न दनियु व्याख्यानिंचिनारु. ईक्रिंदि वाक्यमुलीविषयमुनु स्पष्टपरचुचुन्नवि. 'पुराणेषु नारायण शब्देन व्यवहिय माणः यःपरमेश्वरः सवीव परमुत्कृष्टं सत्य ज्ञानानंदादि वाण्यैः प्रतिपाद्यस्य ब्रह्मणस्तत्त्वम् | अतो नारायणः
+316
 </details>
 
 <details><summary>मूलम्</summary>

@@ -47,6 +47,39 @@ title = "०४ नारायणानुवाके विभूत्यु
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This sense is further enlarged upon in the Nārāyaṇa section,[^255_501] from sahasraširṣam devam onwards, concluding with: "He is Brahmā, He is Šiva and Indra,[^255_502] He is Aksara, He the Supreme self-sufficient Sovereign.
+[^255_501]: 501. TaittAr. 10, 11, 1 sahasrasirsam devam visvaksam visvasambhuvam / visvam nārāyaṇam devam aksaram paramam prabhum / sa brahma sa sivaḥ sendraḥ so 'ksaraḥ paramaḥ svarat; cf. AtharvasikhUp. 2.
+[^255_502]: 502. sendrah, irregular sandhi for sa indraḥ.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Narayana is the Supreme Brahman, Narayana is the Supreme Reality or Truth, Narayana is the Supreme Light, Narayana is the Supreme Self. He is the infinite, changeless Seer who has his residence in the ocean. He confers benefits on the world; Beginning with these Beginning with these sentences and ending with "He is Brahma, He is Siva, He is Indra, He is the freed soul (akshara);
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further, the text commencing with ‘In the centre of the sea the wise men intuit him’, goes on to say, ‘none grasps him above, none horizontally, none in the centre; none rules over him.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+
+परवी वात्मा नत्वपरोमूर्ति विशेषःः तथापरोज्योतिः यदेतदुत्कृष्टं ज्योतिः छांदोगैः परंज्योतिरुपसंपद, इत्याम्नातं तदपि नारा यण एवः तस्मान्नारायणः परमात्मा' 'पुराणमुलयंदु नारा यण शब्दमुचे व्यवहरिंपबडु ए परमेश्वरुडु कलडो आतडे (नारा यणुडे) ‘सत्यं ज्ञानमनन्तं ब्रह्म' इत्यादि वाक्यमुलचे प्रतिपा दिंपदगु सर्वोत्कृष्टमगु ब्रह्मतत्त्वमु. कनुक परुडगु नारा यणुडे आत्म. वेरगु मूर्ति विशेषमेमियु इट्टिदिकादु. अट्ले छांदो ग्यमुन 'परंज्योतिरुपसंपद्य' इत्यादिग चॆप्पबडिन युत्कृष्ट मगु ज्योतिस्सुकूड श्रीमन्नारायणुडे. कनुक नारायणुडु मात्म.' (महा. ना सायणभाष्यमु) नारायणपरत्वमे यी अनु वाकमुन लॆस्सग प्रतिपादिंपबडिनदि. ई परमात्मये (नारायणु डे इंद्रसूर्यादि रूपमुग नुन्नाडुकनुक 'देव'शब्दमुचे व्यवह रिंपबडुचुन्नाडनिगूड चॆप्पबडिनदि.
+ना.
+
+તુ
+पर
+
+मरियु, वेदविदसरुडगु भगवान् आपस्तंबर्षि कल्पसूत्र मुलंदु 'सहस्रशीर्षापुरुषः इत्युवहितां पुरुषेन नारायणेन यजमान उपतिष्ठते' 'नारायणाख्यामुपस्थानम्.? 'उत्तरनाराय णेन आदित्यघुपतिष्ठते' इत्यादि सूत्रमुलचे नारायणानुवाकमु नारायणपर मनि पेर्कॊनिनाडु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयमर्थो नारायणानुवाके प्रपञ्चितः । 
@@ -88,6 +121,33 @@ title = "०४ नारायणानुवाके विभूत्यु
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+" Here- with first all the words which in all the different sākhās denote the Supreme Entity akşara, siva, sambhu, parabrahman, parajyotis, paratattva, parā- yana, paramātman, etc with all the qualities inherent in them, are applied to Nārāyaṇa, then it is asserted that all things collectively that are different from Him are dependent on Him, pervaded by Him, supported by Him, con- trolled by Him, accessory to Him and ensouled by Him;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He is the Supreme Ruler with absolute sway (svarat)", (the Anuvaka) employs words which, in all the branches of the Vedas, denote the Supreme Reality (Tattva)- words like 'the freed soul', 'Siva', 'Sambhu', "The Supreme Brahman”, "The Supreme Light', "The Supreme Truth or Reality", "The Supreme Goal', and the 'Supreme Being' to denote only Narayana as endowed with the respective qualities. (The Anuvaka) further points out that all other things are dependent on Him, are pervaded by Him, supported by Him, are controlled by Him, exist for Him to serve His purposes and have Him as their soul.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+His glory is indeed great. His form does not get sighted.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'वेदाहमेतं पुरुषं महान्तम् आदित्यवर्थं तमसस्तु पारे' अनु तैत्ति रिय पुरुषसूक्त वचनमुकूड परमपुरुषुडगु श्रीमन्ना रायणुनि असाधारणँक्षणमगु 'विद्युद्वर्णमुतो कूडिन पुरुषु डै युंडुट' अनुदानिनि प्रतिपादिंचुचुन्नदि.
+
+कठव ल्लि कूड... ‘सर्वे वेदायत् पदमामनन्ति' (अन्नि वेदमुलु ए स्थानमुनु गुरिंचि चॆप्पुचुन्नवो) इत्यादिग प्रारंभिंचि, 'सोऒ ध्वनः परमाप्नोति तद्विष्णोः परमंपदम्' 'अतडु मार्गमुयॊक्क
+पेदार्थ संग्रहमु
+317
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्व्यतिरिक्तस्य समस्तस्य तदाधारतां तन्नियाम्यतां तच्छेषताम्तदात्मकतां च प्रतिपाद्य 
@@ -118,6 +178,29 @@ title = "०४ नारायणानुवाके विभूत्यु
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+and finally it is declared that Brahmā and Śiva are likewise manifestations of Him, because they are of the same order as Indra and the like.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It shows how Brahma and Siva are of the same category as Indra and others and are therefore among His glories (vibhuti).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+None sees him with his eyes. He is grasped by the wise with the heart and the mind.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+तुदिनि पॊंदुचुन्नाडु. अदि विष्णुवुयॊक्क परमपदमु' अनि विष्णु पारम्यमुनु चॆप्पुचुन्नदि. इट्ले मैतावर णीयोपनिषत्तुकूड *-* 'एवं सवितुर्वरेण्यं ध्रुव मचलममृतं विष्णुसंज्ञं सर्वाधारं धाम' ‘इट्लु सूर्युनियॊक्क वरणीयमु, निश्चयमु, अचंचलमु, अमृतमु-विष्णुवनु पेरुगलदियु सर्वुलकु आधारमैन स्थानमु' इत्यादिगा वैष्णवपदमे सर्वुलकु प्राप्यमनि प्रतिपादिंचुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मशिवयोर् अपीन्द्रादिसमानाकारतया तद्विभूतित्वं च प्रतिपादितम् ।
@@ -142,6 +225,29 @@ title = "०४ नारायणानुवाके विभूत्यु
 दूसरे किसी अपूर्व अर्थ का  
 इस अनुवाक में वर्णन नहीं है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+This entire text serves only to expound who is the Supreme Entity;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This passage in the Anuvaka is solely intended to determine the nature of the Supreme Reality (or tattva).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Those who know him become immortal (M.B.)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ईविधमुग विविधमुलगु नुपनिषत्तुलु.. तद्व्याख्यातल यभिप्रा यमुलु श्रीमन्नारायणपरत्वमुने नाडुपुचुन्न वनि तात्पर्यमु. मू॥ अतः "प्र्राणं मनसि सहकरणैः" इत्यादिवाक्यं सर्व कारणे परमात्मनिकरणप्र्राणादि सर्वं विकारजातमुप - संहृत्य तमेव परमात्मानं सर्वस्य ईशानं भ्यायीत इति, परब्रह्मथूतनारायणस्यैवध्यानं विदधाती। "पतिंविश्वस्य" "नतस्येशेकश्चन" इति तस्यैव सर्वेशानता प्रतिपादिता | अतएव - “सर्वैश्वर्यसंपन्नः सर्वेश्वरः शंभुः आकाशमध्ये ध्येयः" इति नारायण 'स्यैव परमकारणस्य शंभुशब्दवाच्यस्य ध्यानंवीधीयते; "कश्चध्येयः" इत्यारभ्य "कारणंतुध्येयः" इति कार्यस्य अध्येयतापूर्वकं कारणैक ध्येयतापरत्वात् वाक्यस्य तस्यैव नारायणस्य परमकारणतो शंभुशब्द वाच्यताच परमकारणप्रतिपादनैकपरे नारायणानु - वाके एव प्रतिपन्ना इति, तद्विरोध्यरास्तर परिकल्पनं कारणस्यैवध्येयत्व विधिवाक्ये न युज्यते|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -250,11 +356,6 @@ title = "०४ नारायणानुवाके विभूत्यु
 यह निर्णय नारायणानुवाक से प्रमाणित है । 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्मिन् वाक्ये प्रतिपादितस्य सर्वस्मात् परत्वेनावस्थितस्य ब्रह्मणो वाक्यान्तरेषु ब्रह्मविद् आप्नोति परम् इत्यादिषूपासनादि विधीयते । 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 [[२११]]  
@@ -274,5 +375,34 @@ title = "०४ नारायणानुवाके विभूत्यु
 आगे पूर्वपक्षी के द्वारा उदाहृत प्रत्येक वाक्य का  
 नारायण में समन्वय किया जाता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+it enjoins nothing else.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Apart from this, nothing else is prescribed here.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus his greatness beyond all else is declared and that there can be anything greater than him is denied by the sentence, ‘None rules over him’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- कनुक, 'प्राणम्मनसिसहकरणैः' मुन्नगु वाक्यमु समस्तमुनकु कारणमैन परमात्मयंदु इंद्रियमुलु, प्राणमु मॊदलगु विकारसमुदायमंतयु, लयिंपजेसि (प्रव र्तिंपजेसि) सर्वमुनकु नियामकुडगु आ परमात्मने ध्यानिंपवल
+318
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्मिन् वाक्ये प्रतिपादितस्य सर्वस्मात् परत्वेनावस्थितस्य ब्रह्मणो वाक्यान्तरेषु ब्रह्मविद् आप्नोति परम् इत्यादिषूपासनादि विधीयते । 
 </details>
 </details>

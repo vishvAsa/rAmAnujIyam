@@ -54,6 +54,33 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 56. The one indivisible space is the auditory sense but nevertheless space is only partially defined as a sense: [^223_243] similarly Brahman too can be shown to be partially defined.
+[^223_243]: 243. The argument is that only that part of space contained in the aural cavity is the auditory sense. This argument is essentially the same one as that put forward above: even though ākāśa be partially defined as a sense (which R. does not admit), there is no spatially fixed part for it: any part of space may take on this function.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+An admission of this kind would be ridiculous in the eyes of impartial thinkers. The Bhaskarite might argue as follows:- "Although ether (akasa) is non-composite and therefore without parts, ether is considered as the sense (organ of hearing) and it is usual to distinguish between that region which is called the sense of hearing and the rest of ether which is not the organ of hearing. In the same manner, it may be possible to distinguish between Brahman with Upadhi and Brahman without Upadhi. " But this argument is fallacious.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- “मरि, घटमुतो संयोगमुनु (संबंधमु नु) पॊंदिन आकाशप्रदेशमु, तदितरमगु आकाशप्रदेशमुकंटे भेद मुनु पॊंदुचुन्न दिकदा!” अन्नचो - ऒके आकाशमुनकु भिन्न भिन्न प्रदेशमुलनुबट्टि घटमु मुन्नगु उपाधुल यॊक्क (वस्तुवुल यॊक्क) संबंधमुन्नचो, घटादुलु कदलुचुन्नप्पुडु घटादुलतो संयुक्तमुलैन आकाशप्रदेशमुलकु नियममु ऎट्लुगलेदो, अट्ले परब्रह्ममंदुकूड ई प्रदेशमुन उपाधिसंबंधमुन्नदि, इक्कड लेदु अनु नियममुलेकये उपाधुल (देहादुल) संबंधमु कलिगि नप्पुडु, देहादुलु कदलुचुन्नप्पुडु आ युपाधुलतोकूडिन ब्रह्म मंदलि प्रदेशमुलुकूड मारुचुंडुनु कनुक, क्षणक्षणमु उपाधि संबंधमुन्न चोट 'बंधमु', उपाधि संबंधमुलेनिचोट 'मोक्षमु’ कलुगुचुन्न दनि सज्जनुलु परिहासमॊनर्चुचुन्नारु.
+
+मू॥ "निरवयवस्य आकाशस्यैव श्रोत्रेंद्रियत्वेफि इं- द्रिय व्यवस्थावत् बह्मण्यपि व्यवस्था उपपद्यते" इति चेत्, न। वायुविशेषसंस्कृत कर्णष्त्र देश संयुक्त स्यैव आकाशप्रदेशस्य इंद्रियत्वात् | तस्यच प्रदेशान रात् भेदानियमेऒपी इंद्रि यव्यवस्था उपपद्यते। आकाशस्य तु सर्वेषां शरीरेषु- गच्छत्सु, अनियमेन सर्वप्र्रदेश संयोगः इति ब्रह्मण्यपि उपाधि संयोगप्रदेशा.
+
+नियमएव
+
+अनुवादमु:- "ऎट्टि अवयवमुलुलेनि आकाशमे शोत्रेंद्रिय मनि अंगीकरिंपबडिननु - इंद्रियव्यवस्थ ऎट्लु कुदुरुचुन्नदो *अट्ले* ब्रह्ममंदुकूड व्यवस्थ कुदुरुनु" [ऎट्टि अवयवमुलु (अंशमुलु) लेनि आकाशमे शोत्रेंद्रियमनि यन्नप्पटिकिनि ऒक व्यक्तिकिगल श्रोत्रेंद्रियमुकंटे वेरॊक व्यक्ति यॊक्क शोत्रेंद्रियमु वेरु अनियु, इट्ले. इदि यिंद्रिय प्रदेशमु, इदि यिंद्रियमुकानि
+"
+224
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 निरवयवस्यैवाकाशस्य श्रोत्रेन्द्रियत्वे ऽपीन्द्रियव्यवस्थावद् ब्रह्मण्य् अपि व्यवस्थोपपद्यत इति चेत् - न 
@@ -131,6 +158,14 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 यही श्रोत्रेन्द्रियों में परस्पर व्यवस्था है ।  
 यह इस प्रकार घट जाती है ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+प्रदेशमु अनु व्यवस्थ ऎट्लु कुदुरुचुन्नदो अट्ले ऎट्टि अंशमुलु लेनि परब्रह्ममु _ उपाधुल संबंधमुचे भिन्न भिन्न जीवुलुगा एर्पडि ननु_वीडु जीवुडु-इदि ब्रह्ममु अनु व्यवस्थयु, जीवुललो वीनि कंटॆ वीडु भिस्नुडु अनु व्यवस्थयु कुदुरुटलो अभ्यन्तरमु लेदनि पूर्वपक्षाभिप्रायमु. ]
+
+.
+अनियन्नचो—इदि युक्तमुकादु. एलन) श्रवणेंद्रिय मनगा ऒकानॊक वायुवुचे संस्करिंपबडिन 'कर्णमु' (चॆवि) अनि व्यवहरिंपबडु देह प्रदेशमुतोकूडिन आकाशमु. (केवलमगु-‘आका शमु' कादु) इट्टि 'कर्ण प्रदेशमु' नंदुगल आकाशमु शरीरमुनँदु गल यितर प्रदेशमुलकंटॆ भिन्नमनि अनुटलो ऎट्टि नियममु लेकुन्ननु (शब्दमुनु ग्रहिंचुटनुबट्टि) इदिये शोत्रेंद्रियमु अनु व्यवस्थ कुदुरुट तगुनु. मरि आकाशमुनकोः शरीरमुलन्नियु कदुलुचुन्नप्पुडु ऎट्टि नियममु लेकये सर्व प्रदेशमुलतोडनु संयोगमु (कलयिक) एर्पडुचुन्नदि. कनुक (इट्ले) परब्रह्ममु नंदुकूड उपाधुलयॊक्क (देहादुलयॊक्क) संबंधमु ए प्रदेश मुन उंडुनु, ए प्रदेशमुन उंडदु अनुटलो नियममेमियु लेदनिये चॆप्पवलयुनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -252,6 +287,20 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- भास्करमतमु ननुसरिंचि ब्रह्ममे देहादि उपाधुलयॊक्क संबंधमुचे ताने विविध जीवभेदमुनु पॊंदुचुन्न दनियु, इट्लु पॊंदिननु, ब्रह्ममुनकॆट्टि दोषमंटदनियु तॆलियु चुन्नदि. दीनिनि कुदुर्चुटकु भास्करुडु घटादिवस्तुवुलतो कूडिन आकाशमुयॊक्क दृष्टानमु निच्चिनाडु. आकाशमु तानु स्वयमुग अपरिच्छिन्नमैननु घटमु मुन्नगु वस्तुवुल (उपाधुल) संबंध मुचे परिच्छेदमुनु (परिमितिनि पॊंदुचुन्नदनियु, इट्लैननु, इट्टि परिच्छेदमुलुलेनि महाकाशमु, परिच्छिन्नमुलैन आकाशमुलकंटॆ वेरुग, ऎट्टि दोषमुलंटकये युन्नदनियु पेर्कॊनिनाडु. ई
+
+i
+वेदार्थ संग्रहमु
+225
+
+दृष्टान्तमे भगवत्पादुलु मतमु ननुसरिंचिन वाचस्पति मिश्रुलचे अवच्छेदवादमुग निरूपिंपबडिनदि. (50, 51 पुटलु चूडवलयुनु) इदि सरिकादनि भगवद्रामानुज मतमु. ऎट्टि अवयवमुलुलेनि आका शमुनकु घटादिपरिच्छेदमु परिमिति) कुदरनट्ले ब्रह्ममुनकु उपाधिपरिच्छेदमु (देहादुलचे परिमिति) कुदरदनि वारि यखि प्र्रायमु. दीनिपै मरल, श्रवणेंद्रिय दृष्टान्तमुद्वारा आकाशमु नकु परिमिति युन्नट्ले, ब्रह्ममुनकु परिच्छेदमु कुदुरुननि पूर्व पक्षमु चेयबडिनदि. . ‘कर्णशष्कुल्यवच्छिन्नः आकाशपदेशः शोत्रें दियम्' ‘चक्किलमुवंटि चॆवियॊक्क प्रदेशमुचे परिमितमैन आका शमे (अवकाशमे) श्रवणेंद्रियमु' अनि शास्त्रकारुलचे नंगीकरिंप बडुटचे श्रवणेंद्रियरूपमुगा आकाशमुनकु परिमिति कलदुकदा अनि पूर्वपक्षाभिप्रायमु. इदिकूड सरिकादनि भगवद्रामानुज मतमु. आकाशमे श्रोत्रेंद्रियमनु मतमु नंगीकरिंचिननु वेरॊक विधमुग ( शब्दमुनु ग्रहिंचुट - ग्रहिंपकपोवुटलनुबट्टि) श्रवणेंद्रिय व्यवस्थनु कुदर्पवच्चुननियु, दीनिवलन आकाशमुनकु उपाधि संबं धमुचे
+दोषमुलंटवनु माट कुदरदनि भगवद्रामानुजुल
+
+आशयमु..
+</details>
+
 <details><summary>मूलम्</summary>
 
 आकाशस्य तु सर्वेषां शरीरेषु गच्छत्स्वनियमेन सर्वप्रदेशसंयोग इति ब्रह्मण्य् उपाधिसंयोगप्रदेशानियम एव।  
@@ -275,6 +324,36 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 उपर्युक्त विवेचन आकाश स्वरूप को श्रोत्रेन्द्रिय मानकर किया गया है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+It is not reasonable to say that, since a definite place in space if connected with a certain room in the ear that has been prepared by a special sort of wind takes on the function of sense,[^223_244] therefore space itself is partially defined as a sense, although that place is infinitely variable.
+[^223_244]: 244. The Naiyayika theory of sound holds that śrotra- "auditory organ" is that extent of space that is delimited by the aural cavity (karnasaskulyavacchinnam). The organ of hearing therefore cannot move out to find its object (as the organ of seeing goes out to find its object), since outside the aural cavity it is plain ākāśa, not śrotra. So the space inside the ear (śrotra) receives the sound. R's expression vayuvišeṣasam- skrta is explained by S. uccāraṇaprayatnajanitavāyuvišeṣasamyogasamskṛta- "prepared by the contact with a particular current of air produced by the energy of producing sounds."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is only the region of the ether which is connected with the cavity of the ear modified by a special kind of air that is95 called the sense of hearing. Though there is no distinguishing feature between this region of ether and the rest of ether, it may be proper to distinguish it as the sense of hearing.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): The impartite space itself is the organ of hearing; but still the organ of hearing is a well-determined part of space and not the whole space indefinitely. On the same principle the phenomenon of individuation can be explained. (Reply): If this be said, we do not accept the explanation. Space by itself is not the organ of hearing. Only that part of space, which is conjoined with the region of the ear which is influenced by a particular kind of air, constitutes the organ of hearing. Even if there is no fixity of conjunction between any part of space and the region of the ear, there is no difficulty in accounting for the location of the organ of hearing in a particular part of space. Just as space, without any fixity of points of contact, comes in conjunction with the moving organisms, Brahman’s parts also must be conceived as coming in conjunction with the moving limiting adjuncts without any definiteness and fixity of one to one conjunction.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+भगवद्रामानुजुल मतमुन श्रोत्रेंद्रियमु भौतिकमुकादु. अनगा आकाशमुकादु. ई विषयमुनु मुंदु निरूपिंचुचुन्नारु. आकाशमुनकु अवयवमुलु लेवु कनुक अदि उपाधुलचे परिच्चिन्नमु कानट्ले, ब्रह्ममुकूड उपाधुलचे परिच्छिन्नमु कादनियु, ब्रह्म मुकंटॆ वेरुगने जीवतत्त्वमुन्न दनियु, ई कारणमुचेतने (ब्रह्म मुकंटॆ जीवुलु स्वरूप स्वभावमुलबट्टि भिन्नुलु कनुकने) जीवगत दोषमुलु ब्रह्ममुनकंटवनि भगवद्रामानुज मतमु.
+
+15
+226
+वेदार्थ संग्रहः
+
+i/ आकाशमु श्रोत्रेंद्रियमुकादनि निरूपिंचुट ॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 आकाशस्य स्वरूपेणैव श्रोत्रेन्द्रियत्वम् अभ्युपगम्यापीन्द्रियव्यवस्थोकता । 
@@ -294,6 +373,13 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 वास्तव में आकाश श्रोत्रेन्द्रिय नहीं हैं ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ आकाशस्य स्वरूपेशैव श्रोत्रेंद्रियत्वमभ्युपगम्यापि इंद्रियव्यवस्था उत्ता, परमार्थतस्तु आकाळो नश्रोत्रें- दियम्
+
+'वै कारिकादहंकारा देकादशेंद्रियाणिजायर्ते' इतिहि वैदिकाःः यथोक्तं भगवता पराश रेण---
+</details>
+
 <details><summary>मूलम्</summary>
 
 परमार्थतस् त्व् आकाशो न श्रोत्रेन्द्रियम् । 
@@ -311,6 +397,11 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 <details><summary>नीलमेघः</summary>
 
 वैदिकों का यह सिद्धान्त है कि सात्त्विकाहंकार से एकादश (ग्यारह) इन्द्रिय उत्पन्न होते हैं ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'तैजसानींद्रियाण्याहुः, देवावैकारिका दशः एकादशम्मनर्चात्र देवावैकारिकाः स्मृताः ' इति
 </details>
 
 <details><summary>मूलम्</summary>
@@ -353,6 +444,11 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अयमर्थः - वैकारिकः, तैजसः भूतादिः इति त्रिवि- धो..हंकारः॥ सचक्रमात् सात्त्विको, राजसः, ताम सश्च। तत्य्र तामसाद् भूतादेश्. आकाशादीनि भूतानि जायन्हे' इति सृष्टिक्रममुक्त्वा, 'तैजसात्-राजसाहं. कारात् एकादशेंद्रियाणिजायस्ते' इति परमतमुपन्य- स्य.. 'सात्त्विकाहंकाराद् वैकारिकाणि इंद्रियाणि जायन्त् ' इति स्वमतमुच्यते 'देवावै कारिकाःस्मृताः' इदि। देवाः\=इंद्रियाणि; एवम् अहंकारिकाणाम् भूतैश्च आप्यायनं महाभारते उच्यते!
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं भगवता पराशरेणतैजसानीन्द्रियाण्य् आहुर् देवा वैकारिका दश ।एकादशं मनश् चात्र देवा वैकारिकाः स्मृताः ॥ इति ।
@@ -378,6 +474,11 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 भावार्थ यह है कि अहंकार तीन प्रकार का है (१) वैकारिक (२) तैजस और (३) भूतादि ।  
 ये ही सात्त्विक राजस और तामस कहलाते हैं ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- (इंतवरकु) आकाशमु स्वस्वरूपमु चेतने श्रोत्रेंद्रियमगुननु मतमु नंगीकरिंचि इंद्रियमुल व्यवस्थ कुदर्पबडिनदि. वास्तवमुग आकाशमु - श्रोत्रेंद्रियमु कादु. 'वै कारिकमगु अहंकारमुनुंडि पदकॊंडु इंद्रियमुलु एर्पडु चुन्नवि' अनि वेदवेत्तलु चॆप्पुचुन्नारु. इदिये भगवानुडगु परा शरुनिचे नी क्रिंदि विधमुग चॆप्पबडिनदि..
 </details>
 
 <details><summary>मूलम्</summary>
@@ -419,6 +520,27 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^223_245] The bodies of all beings move freely without any restriction through space: therefore they are all connected with all and sundry places in space.
+[^223_245]: 245. R.'s objection is that all space must be definable as śrotra since space is indi- visible: any part of space may happen to be contained in an aural cavity, so all space must have this function.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+When the bodies (of beings) move, all regions of ether contact them without any fixed rule or restriction (niyama). So also Upadhis (while moving) contact all regions of Brahman without any restriction or reservation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+‘कॊंदरु इंद्रियमुलनु तै जनमुलनि यनिरि. (कॊन्नि पदि
+
+वेदार्थ संग्रहमु
+227
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्र तामसाद् भूतादेर् आकाशादीनि भूतानि जायन्त इति सृष्टिक्रमम् उक्त्वा  
@@ -439,6 +561,11 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 <details><summary>नीलमेघः</summary>
 
 इस श्लोक में देवशब्द इन्द्रियों का वाचक है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इंद्रियमुलु पैकारिकमुलु. पदकॊंडवदियगु मनस्सुकूड निट्टिदे (वैकारिकमे) (कनुक) इंद्रियमुलन्नियु पै कारिकमु लनिये चॆप्पबडिनवि.’
 </details>
 
 <details><summary>मूलम्</summary>
@@ -463,6 +590,18 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 इस मर्म को बिना समझे ही  
 वैशेषिकों ने  
 इन्द्रियों को भौतिक घोषित किया है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इदि दीनि यर्थमु. पै कारिकमु-तै जसमु-भूतादि अनि अहं कारमु मूडु विधमुलु. पै कारिकमगु अहंकारमे सात्त्विक मनियु, तैजसमगु अहंकारमु राजसमनियु, भूतादियगु अहंकारमु तामसमनियु क्रममुग व्यवहारमु. वीटिलो 'भूतादियनि पिलुवबडु तामसाहंकारमु नुंडिये आकाशमु मुन्नगु भूतमुलु पुट्टुचुन्नवि. (पंचभूतमुल पुट्टुककु मूलमु कनुक दीनिकि 'भूतादि' अनि पेरु)' अनि सृष्टिकममुनु चॆप्पि, 'तैजसमैन राजसाहंकारमुनुंडि पदकॊंडु इंद्रियमुलु पुट्टुचुन्न वनि' इतरुल पक्षमुनु (इतरुल अभिप्रायमुनु) पेरॊनि; 'सात्त्विकाहंकारमुनुंडि (पै कारिकाहंकारमुनुंडि) वैकारिकमु लगु इंद्रियमुलु पुट्टुचुन्नवनि' तन मतमु 'देवापै कारिकाः स्मृताः' अनु माटचे चॆप्पबडुचुन्नदि. देवाः – अनगा इंद्रिय मुलनि यर्थमु. ई विधमुग (पै कारिकमगु) अहंकारमुनुंडि पुट्टिन इंद्रियमुलु भूतमुलचे (आकाशमु मुन्नगु पंचभूतमु लचे) पोषिंपबडुचुन्नवनि महाभारतमुन चॆप्पबडुचुन्नदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई ग्रंथमुनुबट्टि तामसाहंकारमुनुंडि आका शादिभूतमुलु पुट्टगा, वैकारिकमनि पिलुवबडु सात्त्विकाहंकारमु नुंडि मनस्सुतोपाटु पदकॊंडु यिंद्रियमुलु पुट्टिनवनि विष्णु पुराणमु नॊडुवुचुन्नदि कनुक, इंद्रियमेदियु, भूतमुलनुंडि (पृथिव्यादुल नुंडि) पुट्टिनदिकादनि स्पष्टमगुचुंडगा - 'श्रोत्रेंद्रि यमु आकाशमे' ननि यनुट कुदरदनि भगवद्रामानुजुल यभि प्रायमु. मरि, इंद्रियमुलकु पंचभूतमुलतो संबंधमु लेदा? अन्नचो—उन्नदि. पंचभूतमुलु इंद्रियमुलनु पोषिंचु
+228
+'वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -513,6 +652,11 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+चुन्न वनि महाभारतमु स्पष्टपरचुचुन्नदि. कनुक श्रोत्रेंद्रिय रूपमुगकूड आकाशमुनकु परिच्छिन्नत परिमिति) लेनट्ले ब्रह्ममु नकुकूड उपाधि परिच्छेदमु कुदरदनि यभिप्रायमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 भौतिकत्वे ऽपीन्द्रियाणाम् आकाशादिभूतविकारत्वाद् एवाकाशादिभूतपरिणामविशेषा व्यवस्थिता एव शरीरवत् पुरुषाणाम् इन्द्रियाणि भवन्तीति  
@@ -550,6 +694,17 @@ title = "०४ कर्णाकाश-श्रोत्रवन् न ज�
 मनन करने में असमर्थ हैं ।  
 यह पक्ष शास्त्रज्ञों के बहुमान का पात्र नहीं बन सकता ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So, if applied to our topic, it would rather follow that there is endless variation in and no constant restriction to the places in Brahman that are connected with adjuncts.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ भौतिकत्वे ऒपि इंद्रियाणाम् आकाशादिभूतविकारत्वा- देव आकाशादिभूतपरिणामविशेषाः व्यवस्थिताएव | शरीरवत् पुरुषाणामिंद्रियाणिभवन्ति इति; ब्रह्मणि अच्छेद्ये निरवयवे निर्विकारेतु अनियमेन अनन्त हेयोपाधि संसर्गदोषो दुष्परिहरएव इति; श्रद्दधानामेव अयं पक्षइति, शास्त्रविदोनबहुमन्यस्ते !
 </details>
 
 <details><summary>मूलम्</summary>

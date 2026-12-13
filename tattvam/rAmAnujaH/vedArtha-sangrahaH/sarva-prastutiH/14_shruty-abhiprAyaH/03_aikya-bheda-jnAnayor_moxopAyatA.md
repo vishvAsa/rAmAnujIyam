@@ -66,6 +66,39 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 86. But are we not to understand that the knowledge of identity as declared in tat tvam asi Svetaketo,[^244_410] tasya tavad eva ciram,[^244_411] is the means by which Release - that is man's supreme End- is attained?
+[^244_410]: 410. ChUp. 6, 8, 7.
+[^244_411]: 411. ChUp. 6, 14, 2 tasya tavad eva ciram yāvan na vimokṣya atha sampatsya iti "it will take him some time before he will have freed himself: then he shall succeed". S., ChUpBh. comments: ato brahmavido jivanādiprayojanabhave'pi pravṛttaphalānām karmaṇām avasyam eva phalopabhogaḥ syad iti mukteṣuvat tasya tavad eva ciram iti yuktam evoktam iti..
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Advaitin might here object and say, "But the sruti states: "That Thou art" and "There is delay for him (who knows the unity of the Jiva and Iswara) only until he becomes free from the body. " These passages imply that only the knowledge of unity between the Jiva and Iswara is the means of attaining release from bondage, which is the supreme goal or end of life.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘But’, it may be said in objection, ‘Only knowledge of unity is put forward as the means of attaining the summum bonum, the final liberation, in the passages, “That thou art, Svetaketu” and “Only as long as he is not liberated”.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥अविकारश्रुतयः स्वरूपपरिणाम परिहारा देवमुख्यार्था॥
+निर्गुणवादाश्चप्र्राकृत हेयगुणनि षेधविषयतया व्य- वस्थिताः। नानात्वनिषेधवादाश्च एकन्यैन ब्रह्मणः शरीरतया प्रकारभूतं सर्वं चेतनाचेतनं वस्त्विति सर्वस्यआत्मतया सर्वप्रकारंब्रह्मैव अवस्थितमिति सुरक्षिताः| सर्वविलक्षणत्व पतित्वेश्वरत्व - कल्याण- गुणाकरत्व - सत्यकामत्व सत्यसंकल्पत्वादिवाक्यं तदभ्युपगमादेव सुरक्षितम् । ज्ञानानंदमात्प्रवादि च सर्वस्माद्. अन्यस्य सर्वकल्याणगुणाश्रयस्य सर्वेश्व- रस्य सर्वश्लेषिणः सर्वाधारस्य सर्वोत्पत्ति स्थिति प्रलय- हेतुभूतस्य निरवद्यस्य निर्विकारस्य सर्वात्मभूतन्य परस्यब्रह्मणः स्वरूपनिरूपकधर्मः मलप्रत्यनीका- नंदरूपज्ञानमेवेति, स्वप्रकाशतया स्वरूपमपि ज्ञान-
+—
+
+278
+वेदार्थ संग्रहः
+
+मेवेति च प्रतिपादनात् अनुपालितम् । ऐक्यवादाश्च
+च | शरीरात्मभावेन समानाधिकरण-मुख्यार्थतो सपादना देव सुस्थिताः |
+</details>
+
 <details><summary>मूलम्</summary>
 
 > ननु च  
@@ -133,6 +166,13 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 भेदज्ञान का मोक्षोपायत्व कण्ठोक्त है ।  
 यह अन्तर ध्यान देने योग्य है ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- परमात्मकु ऎट्टि विकारमु लेदनि बोधिंचु श्रुति वाक्यमुलु (निरंजनं, निर्विकारम् मुन्नगुनवि) परमात्मकु स्व रूपमंदु ऎट्टि परिणाममु लेदनि (शक्तिपरिणाममु मात्रमे कलद नि) चॆप्पि परिणामदोषमुनु तॊलगिंचुटद्वारा वास्त वमगु सर्थमुने (मुख्यार्थमुने) बोधिंचुचुन्नवि.
+
+इक निर्गुणवादमुलु (अनगा परमात्म यंदॆट्टि गुणमुलु लेवनि निषेधिंचु 'निर्गुणम्' मुन्नगु वाक्यमुलु) परमात्मयंदु प्रकृतिकि संबंधिंचि रजस्सु मुन्नगु निंद्यमुलैन गुणमुलेवियु लेवनि निषेधिंचुनविगा व्यवस्थनु (कुदुरुबाटुनु) पॊंदिनवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -214,6 +254,36 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+No, that is not so.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The passage in We answer:- "It is not so.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The position is not as you construe it.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+भेववादमुलु (ई प्रपंचमुन कन्पट्टु ज्ञात-ज्ञेयमु_ज्ञानमु मुन्नगु भेदमुलेदनि निषेधिंचु 'नेहनानास्ति किंचन' इत्यादि वाक्य मुलु) ऒके ब्रह्ममुनकु शरीरमुगा विडदीयरानि यंशमै (प्रकार मै) ई समस्त जीव-जडात्मक पदार्थजातमुन्न दनु कारणमुचे... समस्तमुनकु ‘आत्मगा, समस्तमु प्रकारमुगा कल्गिन ब्रह्ममे (अनगा ई समस्त प्रपंचमुनु तननुंडि वेरुचेयरानि यंशमु गा कल्गिन ब्रह्ममॊक्कटे) कलदनि चॆप्पुटद्वारा रक्षिंपबडिनवि. (कुदुरुबाटुनु पॊंदिनवि)
+
+परमात्म समस्त चिदचिदात्मक प्रपंचमुकंटॆ विलक्षणमैन वाडनियु, सर्व परिपालकुडनियु, ईश्वरुडनियु, असंख्येयमु लैन (लॆक्किंपनलविकानि) कल्याणगुणमुलकु स्थानमैनवाडनियु, सत्यकामुडनियु, सत्यसंकल्पुडनियु ईविधमुलगु गुणगणमुल बोधिंचिन वाक्यजातमु (अनगा एष सर्व भूतान्तरात्मा, अपहत
+वेदार्थ संग्रहमु
+279
+
+19
+पाप्मा, विजरो विमृत्युः इत्यादि सगुणवाक्य समुदायमु) यथा तथमुग (ऎट्टिमार्पुनु लेकये) अंगीकरिंपबडिनँदुन लॆस्सग रक्षिंप बडिनदि. (कुदर्पबडिनदि.)
+</details>
+
 <details><summary>मूलम्</summary>
 
 ऐक्यवाक्यविरोधाद् एतदपरमार्थसगुणब्रह्मप्राप्तिविषयम् इत्य् अभ्युपगन्तव्यम् इति चेत् । पृथक्त्वज्ञानस्यैव साक्षादमृतत्वप्राप्तिसाधनत्वश्रवणाद् विपरीतं कस्मान् न भवति । 
@@ -249,6 +319,20 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 
 [[१८३]]  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इक (सत्यं ज्ञानमन न्तं ब्रह्म' 'आनंदोब्रह्म' इत्यादिग) ज्ञानानंदमुलु मात्रमे ब्रह्मस्वरूपमनि चॆप्पुनट्टि वाक्यसमु दायमु —— समस्त प्रपंचमुकंटॆ वेरुगनुन्न परब्रह्ममु समस्त कल्याणगुणमुलकु आश्रयमनियु, समस्तमुनु नियमिंचु नदनियु, सर्वमुनकु शेषि (स्वामि) अयिनदनियु, समस्त मुनकु आधारमनियु, प्रपंचमुयॊक्क पुट्टुक-उनिकि_लयमु अनुवाटिकि कारणमनियु, ऎट्टि दोषमुलंटनिदनियु, ऎट्टि प्राकृतविकारमुलु लेनिदनियु, समस्तमुनकु 'आत्मयै' अंतर्यामिगा लोनुन्नदनि यु, अट्टि सरब्रह्ममु यॊक्क स्वरूपमुनु निरूपिंचुनट्टि 'धर्ममु' समस्त दोषमुलकु विरुद्धमैन आनंदरूपमगु ज्ञानमेननियु, तनंततानुग प्रकाशिंचुनदगुटचे नाज्ञानमे स्वरूपमुकूडननियु प्रतिपादिंचिनंद:न-रक्षिंपबडिनदि (कुदर्पबडिनदि)
+
+ब्रह्मम. ई समस्त जीवजडात्मक प्रपंचमु ऒक्कटेननि ऐक्य मुनु बोधिंचु वाक्यमुलु (ऐक्यवादमुलु) 'शरीरात्मभावमुद्वारा (अनगा ब्रह्ममु आत्म-ई समस्त प्रपंचमु शरीरमु अनि शरीर- शरीरि (आत्म) भावमु नंगीकरिंचुटद्वारा) 'सामानाधिकरण्यमु' — 'मुख्यार्थत्वमु' (लक्षण अक्करलेकये यथातथमुग सहजमगु वाच्यार्थमे कुदुरुननि निरूपिंचुट) अनुनवि उपपादिंचुट वलनने कुदर्पबडिनवि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतवरकु सगुणश्रुतुलतो निर्गुणश्रुतुलकुगानि, भेदवादमुलतो ऐक्यवादमुलकुगानि, निर्विकारश्रुतुलकुनु- ब्रह्ममे जगत्तुकु उपादान कारणमनि बोधिंचु श्रुतुलकुगानि-परस्पर मॆंत
+280
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -290,6 +374,32 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 त्वं शब्द से अभिहित होता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Let us consider the śruti pṛthag ätmanam pre- ritāram ca matvā justas tatas tenāmṛtatvam eti,[^244_412] that means: "after having acquired the knowledge that the soul and its Mover, i.e, the inner Ruler, are separate from each other, one attains tatas, i.e, in consequence of this very knowledge that they are separate, the immortality by the favour of that Supreme Spirit.
+[^244_412]: 412. Svet Up. 1, 12 "knowing the atman and the actuator to be different one attains consequently by His favour the immortality".
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Svetasvatara Upanishad I says, "Only by knowing that the Inner Self within, directing the Jiva, is different from the Jiva-(only thus does the latter attain immortality (amritatvam), having been admitted into His favour by Him". "Thus" means "by reason of the knowledge of separateness". "By Him" means "by the Supreme Self". The words "becomes immortal, having been admitted into His favour" make it clear that the direct means of attaining immortality is the knowledge of the difference between the individual self and the Inner Ruler who [[128]] controls and directs.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Here is a passage speaking of this matter, ‘Knowing the self and the directing power as distinct, and thereby favoured by that power be attains immortality (Sve. 1;12)’. This is the meaning of the passage: Having known the self and the inner controller as distinct and by virtue of this knowledge of distinction, he attains immortality, graciously favoured by the supreme Self. Thus the direct means for the achievement of immortality is laid down to be the understanding of the difference between the individual self and the supreme controller.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मात्रमु विरोधमु लेदनियु, अन्नि श्रुतुलुनु परस्पर समन्वय मुतो ऒके तात्पर्यमुनु निरूपिंचुचुन्न वनियु-दीनिवलन कॊन्निं टिनि मुख्यमुलनि यंगीकरिंचि मरिकॊन्निंटिनि अमुख्यमुलनि अन्या र्थमुल कल्पिंपनक्करलेदनियु, ई विधमुगा औपनिषदमगु दर्शन मु निराबाधमु, प्रमाणमुननि भगवद्रामानुजुल याशयमु स्पष्टपरुपबडिनदि.
+
+मू॥ "एवंच सति अभेदोवा, भेदोवा, द्व्यात्मकतावा वेदा- न्त वेद्यः? कोऒयमर्थः समर्थितोभवति?" सर्वस्य वेद- वेद्यत्वात् सर्वं समर्थितम् ।
+</details>
+
 <details><summary>मूलम्</summary>
 
 "कथम् अविरोध" इति चेत् -  
@@ -312,6 +422,14 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 एवं जगत्कारण ब्रह्म में  
 अभेद समझना चाहिये।  
 यह "तत्त्वमसि " का प्रतिपाद्य विषय है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सर्वशरीरतया सर्वप्रकारं ब्रह्मैन अवस्थित- मिति अभेदः समर्थितः। एक मेवब्रह्म नानाभूत चिदचिद् - वस्तुप्रकारं नानात्वेन अवस्थितमिति भेदाभेदौ । अचिद्व- स्तुनश्च – चिद्वस्तुनश्च - ईश्वरस्यच स्वरूपस्वभाव वैलक्षण्यात्, असंकराच्च भेदः समर्थितः॥
+
+अन
+असुवादमु:- “मरि ई विधमुग नंगीकरिंचिनप्पुडु 'अभे दघु' वेदान्त वाक्यमुलचे तॆलियदगिनदा? 'भेदमु' तॆलियदगि नदा? 'भेदाभेदमु'लु तॆलियदगिनवा? एदि समर्थिंपबडिनट्लैनदि?” अन्नचो अंतयु (अनगा अभेदमु, भेदमु, भेदाभेदमुलु मूडुनु) वेदान्त वाक्यमुलचे तॆलियबडुचुन्नदि कनुक सर्वमु समर्थिंपबडिनदि. समस्त प्रपंचमुनु शरीरमुगनु, प्रकारमुगनु कलिगि ऒक्क परब्रह्ममे उन्नदि कनुक 'अभेदमु' समर्थिंपबडिनदि. ऒक्क ब्रह्ममे अनेक विधमुलुगानुन्न जीवुलु-जडवस्तुवुलु प्रकार मुलुगा कलिगि अनेक प्रकारमुलुगा (अनेकरूपमुलतो) सुन्नदि कनुक ‘भेनाभेदमुलु' समर्थिंपबडिनवि. इक अचिद्वस्तुवुनकु (जडमैन प्रपंचमुनकु) - चिद्वस्तुवुनकु (जीवात्मकु) - ईश्वरुनकु (परमा
 </details>
 
 <details><summary>मूलम्</summary>
@@ -374,6 +492,20 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So we have rather to understand that the means by which we can attain immortality in person is the knowledge that the soul and its Controller exist separately.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+281
+
+त्मकु) स्वरूपमु-स्वभावमु वेरुवेरुगनुन्न विठनुकनु, वाटि लक्ष णमुललो सांकर्यमु (ऒकदानि लक्षणमु वेरॊकदानिकि पट्टुट अनु नदि) लेदु कनुकनु, (अनगा वाटिवाटि स्वरूपस्वभावमुललो भेदमु स्पष्टमुग गोचरिंचुचुन्नदि कनुकनु) 'भेदमु' समर्थिंपबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवंभूताज् जीवात् तदात्मतयावस्थितस्य परमात्मनो निखिलदोषरहिततया सत्यसंकल्पत्वाद् अनवधिकातिशयासंख्येयकल्याणगुणगणाकरत्वेन च यः पृथग्भावः सो ऽनुसंधेय इत्य् अस्य वाक्यस्य विषय इत्य् अयम् अर्थः पूर्वम् असकृदुक्तः । 
@@ -427,6 +559,34 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 87. -But as this view is incompatible with the assertion that both are identical, we are compelled to assume that this knowledge works only the attainment of the qualified, not absolutely real Brahman. Why then could not the opposite be true,[^245_413] on the authority of our śruti that only by means of the knowledge that both are separate we can attain immortality in person?
+[^245_413]: 413. Here R. turns the tables on the advaitin by assuming the same intransigence of interpretation: but where the advaitin on the strength of a few citations (moreover, according to R., misquoted and misrepresented) rejects all other śrutis, R. proceeds to reconcile the differences which the advaitin, just by taking his obstinate stand, had exag- gerated and, it is true, grossly overrated. In other words: when two equally valid views are seemingly contra- dictory, we have to discover for both a common connotation in which they do not contradict each other. - But how can they possibly be reconciled? The word tuam refers to Brahman as modified by the embodied soul, for this embodied soul is a mode of the Supreme Brahman-who is the inner Ruler - because it constitutes the body of Him as inner Ruler. The meaning of your śruti is that this is the knowledge to be acquired. Whereas the meaning of our śruti is this: it must be realized that the Supreme Spirit-who is the soul of the embodied soul, exists separately from that embodied soul because He is free from all defects and possesses immeasurable, unsurpassed and innumerable beautiful qualities, such as that of having his every will realized, etc The śruti bhokta bhogyam preri- tāram ca matvä means that we are to know the Supreme Brahman's three modes of being: 1. The natural properties of the order of bhogya, or object: that it is non-spiritual, absolutely real[^245_414] and always the substratum of transfor- mations; 2. the natural properties of the bhoktr, or subject, i.e, the embodied soul: that, in spite of its being in essence unimpaired,[^245_415] uncircumscribable knowledge and bliss, it is susceptible to various degrees of contraction and expansion due to ignorance in the form of ageless karman;
+[^245_414]: 414. paramartha-: this in fundamental opposition to the advaitin who does not admit the ultimate reality of inanimate matter.-bhogya- "object of the soul's pheno- menal activities" describes the inanimate matter as having no function apart from, and being completely subservient to, the order of souls.
+[^245_415]: 415. For the soul as such is not subject to transformations, only his property. knowledge is.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+it may be asked. The meaning of the Chandogya text is, "Since the individual self is the body of the Supreme Self, who is within the former as his inner ruler and director, the word "thou" means "Brahman who has thee (the individual self) as His prakara or mode". It should be understood in this way". The meaning of the Svetasvatara text is that the difference between the Jiva who is the body or prakara and the Supreme Self who abides in him as his soul, who is free from all defects and imperfections, and who is the abode of wonderful and innumerable auspicious qualities should be borne in mind. This has been repeatedly explained.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The proper approach to the whole situation would be to discern and extract a reconciling principle, when there are two (seemingly) contradictory pronouncements, possessing equal authority as sacred texts. If we are asked how our understanding of the texts establishes reconciliation, we reply thus: We maintain in the first place, that Brahman is the inner ruler and of this inner ruler, the individual self is a mode, being his body. Thus by the term ‘thou’ only the highest Brahman, characterized by the individual self as his mode is designated and denoted. This truth must be apprehended as such without any qualification. This is the meaning of the text ‘That thou art’. In the second place, the highest Self is other than the individual self, in which the Supreme abides as the inmost self. As the Supreme is devoid of all imperfections and is characterized by countless and surpassing attributes of excellence, this ‘otherness’ in relation to the individual self is a verity. That this difference must be contemplated upon is the purport of the second passage. This has been set forth already many times.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पै वाक्यमुलनुबट्टि युपनिषत्तुलु केवलमु अभेद मुने बोधिंचुचुन्नवनि वादिंचुवारि मतमुकानि, केवलमु भेदमुने बोधिंचुचुन्नवनि वादिंचुवारि मतमुकानि, अट्ले भेदाभेदवादुल मतमुकानि सरियैनदिकादनियु वीटियन्निटिकिनि समन्वयमु प्रद र्शिंचु "विशिष्टाद्वैतमे' औपनिषददर्शनमनि स्पष्टमगुचुन्नदि. सद्विद्याप्रकरणादुलु विशिष्टाद्वैतमुने निरूपिंचुचुन्नवनि पूर्वमे निरूपिंपबडिनदि. 116, 117 पुटलु चूडनगुनु,
+
+॥ ब्रह्मात्मैक्यज्ञानमे मोक्षसाधनमनुट कुदरदु | मू॥ "ननुच-"तत्त्वमसि श्वेतकेतो"; "तस्यतावदेवचिरम्"— इति ऐक्यज्ञानमेव परमपुरुषार्थ लक्षणमोक्षसाधनमिति - गम्यते " - नै त देवम्| "पृथगात्थानं प्रेरितारंचमत्वा" इति, आत्मानं, प्रेरितारंच अंतर्यामिणंपृथक् मक्वा, ततः पृथक्त्वज्ञानाद्धेतो, शेसपरमात्मना जुष्टः अमृतत्वमेति इति. साक्षात् अमृतत्वप्राप्ति साधनम् आत्मनः-नियन्तुश्च पृथग् भावज्ञानमित्यवगम्यते|
+</details>
+
 <details><summary>मूलम्</summary>
 
 भोक्ता भोग्यं प्रेरितारं च मत्वेति भोग्यरूपस्य वस्तुनो ऽचेतनत्वं परमार्थत्वं सततं विकारास्पदत्वम् इत्यादयः स्वभावाः, 
@@ -458,6 +618,34 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 वह मोक्ष को प्राप्त करता है ।  
 ये सब जीवात्मा का स्वभाव हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+that it is naturally[[P246]] conjoined with the non-spiritual order which is its object;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+of (In the Svetasvatara Upanishad I) it is said, "The experiencing subject (the individual self), the object of experience (achit) and the Ruler who directs all etc." A thing which is the object experience is of this nature:- it is non-sentient: it exists always for others;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The distinctions, whose knowledge is inculcated, are outlined in the passage, ‘Comprehending the experiencer, the objects of experience and the directing power, all this threefold Brahman is expounded (Sve. 1;12)’. All objects of experience are insentient, real and are always subject to modification. These qualities of physical nature must be discriminated.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- “मरि, 'ओ श्वेतकेतो नीवु ब्रह्मवै युन्नावु' 'गुरूपदेशमुचे ब्रह्मात्मकत्वज्ञानमुनुपॊंदि यनुसंधानमॊन र्चिनवानिकि प्र्रारब्धकर्ममुवलन कलिगिन शरीरमॆंतवरकुंडुनो *अंत* मात्रमे 'मोक्षमुनकु व्यवधानमु (विलंबमु) उन्नदि.' (छां. 6–14-2) इत्यादिग-बह्मात्मैक्यज्ञानमे परमपुरुषार्थमैन मोक्षमु नु साधिंचुटकुपायमनि तॆलियुचुन्नदिकदा?” (भेदज्ञानमु मोक्ष
+
+282
+
+साधनमु काजालदनि तात्पर्यमु) अनि यन्न चो-
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -496,6 +684,33 @@ title = "०३ ऐक्य-भेद-ज्ञानयोर् मोक्�
 उसमें श्रुति का तात्पर्य होना चाहिये -  
 खण्डन किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+and that it is capable of release through worship of the Supreme Spirit; etc 3. The mode of being of the inner Ruler of the above subject and object, and, in essence, the abode of immeasurable virtues.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+it is subject to changes or modifications and so on. The individual self, who is the experiencing subject, is of the following nature. It is essentially of the nature of infinite and pure knowledge and bliss; but owing to avidya, [[129]] which is of the nature of beginningless karma, its knowledge is subject to contraction and expansion and it becomes connected with non-sentient matter, which is the object of experience or enjoyment and it is capable of obtaining release from bondage by devout adoration of the Supreme Being and has such other qualities. Brahman exists in the individual self as its Inner Ruler and also in non-sentient things as their Inner Ruler. (Apart from these two) He exists also, in His essential nature, as the abode of countless attributes. Thus, the meaning of the Svetasvatara text is that Brahman exists in three forms.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The individual self who enjoys and suffers has pure and unlimited knowledge and bliss as his inherent character. But his inherent character of knowledge and bliss sometimes expands and sometimes contracts in a multiplicity of ways conditioned by nescience, taking shape as the stream of beginningless karma. Consequently there is association with physical nature, described previously as ‘the objects of experience’. The emancipation of the individual self is effected by the meditation on the supreme Self. These are the distinctive facts concerning the individual self. Brahman exists as the inner ruler of the non-sentient realm of ‘the objects of experience’ and of the individual self, the ‘experiencer’, both possessing the aforesaid characteristics. Brahman exists in its own intrinsic form, radiant with its own infinite perfections. These three forms of its existence are to be understood. The passage in question inculcates discriminating knowledge of the three entities and the three forms in which Brahman exists.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इदि यिट्लु कादु. "जीवात्मनु, दानिकि प्रेरकुडैन परमात्मनु तॆलिसिकॊनि, आ कारणमुचेतने परमात्मतोकूडिनवाडै अमृतत्वमुनु (मोक्षमुनु) पॊंदुचुन्नाडु" (श्वेता. 1-12) अनि -- जीवात्मनु (आत्मानं) – वानिकि अंतर्यामिगा प्रेरकुडैन परमात्मनु (प्रेरि. तारंच) वेरुवेरुग तॆलिसिकॊनि (पृथक् मत्वा); (ततः) आ विधमुग जीवात्म-परमात्मल वृथक्त्वज्ञानमुवलनने (अनगा वारिरुवुरु वेरनि तॆलिसिकॊनुटवलनने) आ परमात्मतो कूडिनवाडै (तेनजुष्टः); अमृत त्वमुनु पॊंदुचुन्नाडु (अमृतत्वम्-एति) अनि- साक्षात्तुग आत्म यॊक्क यु-दानिनि नियमिंचु परमात्मयॊक्कयु "वेरुतन मुनु' तॆलिसिकॊनुटये मोक्षमुनकुपायमनि तॆलियबडुचुन्नदि
+
+कदा!
+
+मिति
 </details>
 
 <details><summary>मूलम्</summary>

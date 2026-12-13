@@ -31,6 +31,32 @@ title = "०४ शरीर-शरीरि-भावोक्तिः"
 शरीर का स्वभाव होता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+(2) since the body is a padartha[^229_285] only by virtue of its function of modifying the being it embodies; and
+[^229_285]: 285. ie., exists as a describable magnitude with a definite function.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The body being the inseparable attribute of the soul which owns the body is therefore its prakara or mode. Therefore, the word denoting the body denotes also the soul whose prakara or mode the body is.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The body is an entity and has being only by virtue of its being the mode of the soul of which it is the body.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+3. 'समस्त चिदचिदात्मक प्रपंचमुनु सृजिंचि अंदु प्रवे शिंचिनाडु. प्रवेशिंचि, निर्विकारमुगु चेतनतत्त्वमु [सच्च); विकारास्पदमगु अचेतन [जड] तत्त्वमु [त्यच्च] अय्यॆनु.
+
+ति. विकार रहितमगु चेतनतत्त्वमु [सत्यं]; अचेतन तत्त्वमु [अनृतम्] ताने अयिनप्पटिकि-सत्यस्वभावुडे [निर्विकार स्वभावुडे) परमात्म आयनु'. ई रॆंडु वाक्यमुलु तै. आनंद वल्ली. 8 अ.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्यादिवेदविदग्रेसरवाल्मीकिपराशरद्वैपायनवचोभिश् च  
@@ -86,6 +112,31 @@ title = "०४ शरीर-शरीरि-भावोक्तिः"
 शरीरों में अन्तरात्मा के रूप में  
 गाढ सम्बन्ध रखने पर भी  
 इनके दोषों से अस्पृष्ट होकर ही रहता है।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+(3) since, although body and embodied being have different properties, they are not confused with each other.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Though the body and the soul have different attributes, the two do not get mixed up with each other. Since Brahman has everything as its body, all grammatical appositions or co-ordinations (samanadhikaranya) (like "That Thou Art" and "All this is Brahman") which reveal the magnificence of Brahman, refer to Brahman who has all sentient and non-sentient things as his prakara (mode) directly without any lakshana. *Note:-THOUGH THE BODY AND THE SOUL HAVE DIFFERENT ATTRIBUTES :- We see, in the world, things with different qualities getting mixed up. A log of wood exposed in a salt pan gets coated with salt in a short time.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The body and soul, though characterized by different attributes do not get mixed up.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+10. 'ई जीवुनिद्वारा स्वयमुग प्रवेशिंचि नाम रूपमुल कल्पिंतुनु' मुन्नगुनवियु; [छां. 6-3-237
+
+11. 'जीवुनि प्रेरकुडगु परमात्मनु वेरुग तॆलिसिकॊन्नवाडै ब्रह्ममुचे ननुग्रहिंपबडिनवाडै [तेनजुष्टः], अमृतत्वमुनु पॊंदुचुन्नाडु'. श्वेताश्वतरोपनिषद् 112]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -156,6 +207,33 @@ title = "०४ शरीर-शरीरि-भावोक्तिः"
 शब्द शक्ति के द्वारा-न कि लक्षणा के द्वारा -  
 सर्वचेतनाचेतनविशिष्ट रूप में  
 ब्रह्म ही अभिहित होता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^229_286] This doctrine of a Brahman modified by all spirit and non-spirit they propound by the use of sāmānādhikaranya constructions etc, taken in their primary sense, which set forth Brahman's supernal manifestation[^229_287] by declaring that Brahman is embodied by all.
+[^229_286]: 286. S. explains: kästhasya rumayaś ca dharmabhede saty eva kaṣṭhasya samsar- gaprayuktam lavanatvam drivate: evam dharmabhede 'pi samsargaprayukto yaḥ samkaras tasya sarirasaririnor asambhavad ity arthah.
+[^229_287]: 287. vaibhava- "totality of the phenomenal manifestations (vibhuti) of the divine Personality."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+But no such mixing up takes place in the case of Brahman and the world of sentient and non-sentient things, because of the unique greatness or splendour of Brahman, Grammatical co-ordination (samanadhikaranya) is said to be present, when two words refer to the same object in two different ways and this co-105 ordination is direct (or without lakshana) and literal in our interpretation.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+From all this follows the central teaching that Brahman, with all the nonsentient and sentient entities as its modes, is the ultimate. The scriptures declare this glory of Brahman by saying that Brahman has the whole universe as its body. They also identify Brahman and the world in the manner of co-ordinate predication, which bears in this connection direct and primary meaning.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+12. 'परमात्मये भोक्त, भोग्यमु, नियामकुडु अनि यॆरिगि, ई मूडु विधमुलुगमन्न ब्रह्ममु नाचे चॆप्पबडिनदि.' [श्वेत. 1-15]
+
+13. ‘नित्युलैन जीवुललो तानु नित्युडै, चेतनुललो चेतनु डै तानॊक्कडे, अनेकुलुगानुन्न जीवुल कोरिकलनु तीर्चुचुन्नाडु.' [s.5-13]
 </details>
 
 <details><summary>मूलम्</summary>

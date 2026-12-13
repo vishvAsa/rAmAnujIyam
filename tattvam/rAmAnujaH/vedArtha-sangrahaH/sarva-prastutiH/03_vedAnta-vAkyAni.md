@@ -15,24 +15,6 @@ title = "०३ वेदान्त-वाक्यानि"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-1. The crown of Vedas i.e., The Upanishads, which lays down the good of the whole  world, enshrines this truth: A seeker, after first acquiring a true understanding of  the individual self and the Supreme and equipped with the performance of the duties  pertaining to his station in life, must devote himself to the meditation, worship and  adoring salutation of the blessed feet of the supreme Person. This done with immeasurable  joy leads to the attainment of the Supreme. 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-1. Pre-eminent shines the sage Yamuna by whom was dispelled the darkness of delusion (1) which maintained that Brahman was subject to ignorance or avidya and fell into the bondage of births and deaths (samsara), (2) the delusion which held that Brahman became helpless owing to its connexion with adjuncts other than itself (paraupadhi) and likewise, too, the delusion that Brahman is the seat of imperfections (owing to its evolution into the sentient and the non-sentient world). 
-
-NOTE:-In the second sloka, Sri Ramanuja pays his homage to his great Guru, Yamunacharya (otherwise known as Alavandar) who, by his treatises, Atmasiddhi, Samvit Siddhi, Iswara Siddhi, Gitartha Sangraha and the like, refuted the doctrines of rival systems like Advaita by showing that they were against the Srulis and against 
-reason. 
-
-In (1) the delusion is that of the Advaitins;  
-in (2) it is that of Bhaskara, the exponent of one school of Bhedabheda and in  
-(3) Ramanuja refers to the view of Yadavaprakasa who favoured another school of Bhedabheda. 
-
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 (१) वेद परमप्रमाण हैं । वेद अपौरुषेय हैं वे किसी पुरुष के द्वारा निर्मित नहीं हैं । अतएव वे निर्दोष हैं क्योंकि वक्ता पुरुष के द्वारा ही वाक्य में दोष हुआ करते हैं । वक्ता यदि भ्रम प्रमाद अशक्ति और विप्रलम्भ (प्रतारण करने की इच्छा) इत्यादि दोषों से युक्त हों तो उनके द्वारा उच्चारित वाक्य दूषित एवं अप्रमाण बन जाते हैं वेद का कर्ता कोई नहीं है, अतएव वेद वक्तृदोषों से रहित होने से परमप्रमाण हैं । वेद को श्रुति कहते हैं । "श्रूयते नित्यमिति श्रुतिः " ऐसी व्युत्पत्ति है । वेद सदा सुनने में ही आते रहते हैं, जिस प्रकार आज वेद अध्यापकों से सुने जाते हैं। ऐसा ही सदा होता आया । कभी वेद किसी से निर्मित नहीं हुये । इस प्रकार अपौरुषेय होने के कारण वेद निर्दोष एवं परमप्रमाण हैं ।  
@@ -50,6 +32,80 @@ in (2) it is that of Bhaskara, the exponent of one school of Bhedabheda and in
 
 [[१०]]  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§3. The only meaning which is to be found in the most important part of the whole body of śrutis,[^184_13] which set forth what is blissful for the entire Universe, is as follows: [^184_14] True knowledge of the individual soul[^184_15] and of the Supreme Spirit,[^184_16] applied to the obligations imposed[^184_17] by the various dharmas pertaining to each stage and station of life,[^184_18] are to precede pious and humble acts of devotion for and meditation on the Supreme Spirit-acts held extremely dear[^184_19] by the devotee that ultimately result in the attain- ment of the Supreme Spirit.
+[^184_13]: 13. ie., the upanisads or Vedanta.
+[^184_14]: 14. This sums up the three stages of the one road from transmigration in bondage (samsara-) to the ultimate attainment of perfect bliss; corresponds completely to the three paths-jñāna, karma, bhakti of the Gita as interpreted by R. See my Rāmānuja etc. Intr. 19 sqq.
+[^184_15]: 15. jivātman-"the individualized atman in natural conjunction with (samsṛta- "created jointly with", generally "related to, having a relation") the body."
+[^184_16]: 16. paramatman-"God as the atman beyond the individual ätman, as the atman's inner ätman," connoting both God's transcendence and immanence.
+[^184_17]: 17. itikartavyata, for the meaning of this term, cf. MNPr. § 126. dhyana- "con- templation inspired by love" synonymous with bhakti- and upasana-; arcana- esp. "wor- ship of God's image".
+[^184_18]: 18. Station and stage of life varṇāśrama: varna- "social order founded on reli- gious law" rather than "(sociological) class"-drama- the ideal life-periods of brahma- carin "boy initiated into religiously founded society"; grhastha-"pater familias, keeper of the fire"-vanaprastha-"retired from public life"-samnyasin "retired from all social and marital life."
+[^184_19]: 19. R. frequently emphasizes the fact that the loving devotion to God is an act which in itself is extremely dear to the devotee and, as an entirely disinterested mental act, is its own reward. Cf. Ved. § 141-144.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+1. The crown of Vedas i.e., The Upanishads, which lays down the good of the whole  world, enshrines this truth: A seeker, after first acquiring a true understanding of  the individual self and the Supreme and equipped with the performance of the duties  pertaining to his station in life, must devote himself to the meditation, worship and  adoring salutation of the blessed feet of the supreme Person. This done with immeasurable  joy leads to the attainment of the Supreme. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥स्वमतसं क्षेपमु॥
+
+अशेष जगद्धितानुशासनश्रुतिनिकरशिरसि, समधिगतो जय
+मू॥
+
+मर्थः॥
+जीव_पर-याधात्म्यज्ञान पूर्वक,
+वर्णाश्रम
+
+धर्मेति कर्तव्यताक. परमपुरुषचरणयुगलध्याना- र्चन प्रणामादिः अत्यर्थप्रियः तत्पाप्ति फलः|
+
+अनुवादमु:- सम स्त लोकमुलकु हितमुनु शासिंचुनट्टि वेदा न्त वाक्यरूपमु लैन युपनिषत्तु लंदु, ईविषयमु तॆलियु चुन्नदि. जीवुडु_परुडु ई इरुवुरियॊक्क यथार्थस्वरूपमु नॆरुगुटद्वारा, नॆरुगुट द्वारा, वर्णधर्ममुलु आश्रमधर्ममुलुनु अंगमुलुगा गलिगिन, परमपुरुषुडगु श्रीमन्नारायणुनि पादद्वंद्वमुनु
+
+10
+?
+
+
+ध्यानिंचुट, अर्चिंचुट, नमस्करिंचुट मुन्नगुनदि अत्यंत प्रेमास्पदमै—भगवताप्तिये फलमुगा कलिगियुन्नदि.
+
+H
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- 'तत्य्राप्ति फलः' अनु शब्दमुनकु तत्प्राप्ति ः फलं यस्यसः \= भगवत्प्रप्तिये फलमुगा कलदनि यर्थमु. भगव ताप्ति -फलमनि पर्यवसितार्थमु. इदि दीनिकि फलमु? अन्नप्पुडु 'परम पुरुष चरणयुगल ध्यानार्चनादिः' अनुनदि विधेयमुगा विशेष्यमैयुन्नदि. परमपुरुषुडनगा पुरुषोत्तमुडु. अनगा परमात्मयगु श्रीमन्नारायणुडु. 'उत्तम पुरुषस्त्वन्यः परमात्मे त्युदाहृतः' अनि कदा गीतावचनमु. अक्कड पुरुषोत्तमुडु वासु देव शब्दवाच्युडगु श्रीमन्नारायणुडे. अट्टि भगवानुनि पादद्वंद्व मुनु ध्यानिंचुट, आराधिंचुट, नमस्करिंचुट यनुनदे भगव त्य्राप्ति कुपायमु. इंतकंटे इतरमुलैन युपायमुलॆव्वियु भगवानुनकु प्रीतिकरमुलु कावनि तॆल्पुटके *'*अत्यर्थप्रियः' अनि विशेषणमु. अत्यन्त प्रेमास्पदमनि तात्पर्यमु. 'अर्चनादिः' अनुचोट आदिशब्दमुचे संकीर्तनादुलु कूड ग्रहिंपदगियुन्नवि. ध्यान मनुसदि_मनस्सुनकु, नामसंकीर्त नमु—वाक्कुनकु, आर्ब नादिकमु.—शरीरमुनकु संबंधिंचिन क्रियलु अनगा मनो वाक्यायकर्ममुलतो भगवदुपासनमॊनर्पवलयुननि तात्पर्यमु.
+
+'सततं की र्तयंतोमाम्' अनियु,
+
+'स्मरणं कीर्तनं विष्णोः श्रवणं पादसेवनम्!
+
+अर्चनं वंदनं दास्यं सख्यमात्म निवेदनम् ' अनियु चॆप्पबडिन युपासना प्रक्रियललो ध्यानमु प्रधानतममु. ई ध्यानमुयॊक्क परविपाकदशये परभक्तियनि व्यवहरिंपबडुनु. इट्टि युपासनमुवलन उपेयमैन भगवत्तत्त्वमुनकु विरोधियैन चित्त संस्कारमु नशिंचुनु. अप्पुडा मनस्सु अनन्यभावनतो भग वानुनि चरणद्वंद्वमुने याश्रयिंचुनु. अप्पुडे तत्य्राप्ति रूप
+
+11
+
+मगु फलमु लभिंचुट. इट्टि ध्यानार्चनादिकमुनकु वर्णाश्रमधर्म मुलु अंगमुलु. दीनिनिबट्टि भगवदुपासनांगमुलुकानि केवल वर्णा श्रमाचारमुलु भस्म हवनतुल्यमुलेननि ऎरुगवलयुनु. कनुकने श्री कुलशेखरुलु मुकुंदमाललो-
+
+आम्ना याभ्यसनान्यरण्यरुदितं, वेदवतान्यन्वहं मेदश्छे दफलानि, पूर्तविधयः सर्वेहुतं भस्मनि। तीर्थानामनगाहनानिच गजस्नानं, विनायत्पद द्वंद्वांभोरुह संस्कृतिं विजयते देवस्सनारायणः | श्रीमन्नारायणचरणयुगलकमल संस्मरण विदूरमुलैन- लौकिकमै दिककर्मजातमुलु निष्फलमुलनि चॆप्पिनारु. कनुक वर्णाश्रम धर्ममुलन्नियु परमपुरुषचरणयुगल ध्यानार्बनाद्युपासन मुन कंगमुलगुननि चॆप्पुटके 'वर्णाश्रमधर्मेति कर्तव्यताक' अनि विशेषणमु. इतिकर्त व्यता शब्दमुनकु अंगमुलनियर्थमु. दीनिकि मुंदु कावलसिनदि जीवुडननेमो, परुडननेमो, यथार्थमुग तॆलिसि कॊनुट. जीव स्वरूपमुनु, पर स्वरूपमुनु यथार्थमुग तॆलिय लेनिवाडु देहात्मतादात्म्यबुद्धितोडने प्रवर्तिंचुनु. कावुन मॊदट जीवस्वरूपमेमो-स्वभावमेमो, अट्ले परमात्मयॊक्क स्वरूप स्वभावमुलेमो यॆरुगवलयुनु. दीनिनिबट्टि पर्यवसिंचिन यर्थमे
+
+मनगा,
+
+ऎव्वडु, जीवात्मपरमात्मल यॊक्क यथार्थस्वरूपमु नॆरिगि, वर्णाश्रमधर्ममुलनु, भगवत्पादार्चनमु, ध्यानमु, नमस्का रमु मुन्नगु नुपासनमुन कंगमुलुगा जेसि, याचरिंचुचुंडुनो वानिकि भगवत्र्पाप्ति कलुगुनु अनि.
+
+इक्कडनीविषयमु विशेषमुग तॆलियदगियुन्नदि. प्रस्तुत ग्रंथमुचे _जीवपर यथार्थस्वरूप परिज्ञानपुरस्सरमुग — वर्णा
+
+12
+श्रमधर्म निर्वहणमंगमुगागल भगवदुपासनात्मकमैन भक्ति ये भगवत्र्पाप्ति कि उपायमनि स्फुरिंचुचुन्नदि. कानि भगवदामा नुजुल गीताचरमश्लोकभाष्यमुनुबट्टियु, शरणागति गद्यनुबट्टियु प्रपत्ति लेक शरणागतिये मोक्षप्राप्त्युपायमनि सिद्धिंचुचुन्नदनि पॆद्दलु चॆप्पुदुरु. दीनिनिबट्टि प्राप्युपायमु 'भगवानुडेतप्प भक्ति कादु. अनगा प्राप्युडु (उपेयमु) प्रापकमु (उपायमु) भग वानुडेननि तात्पर्यमु. ई विधमुग भगवानुने पापकमुग निश्च यिंचि शरणुजॊच्चुट प्रपत्ति. दीनि विशिष्टतनु श्रीवचन भूषणमु सुन्नगु सांप्रदायग्रंथमुलु प्रतिपादिंचुचुन्नवि. ई प्रपत्ति श्रुतिपुराणादि समतमे. 'मुसुकु र्वैशरणमहं प्रपद्ये' अनु श्वेता श्वतरवचनमु, 'तस्मान्न्यासमेषां तपसामतिरिक्त माहुः ' अनु तैत्तिरीयवचनमु, 'प्रपत्तिं सर्वफलदां सर्वोपायनपेक्षिणीम्' इत्यादि सनत्कुमारसंहितावचनमु, इट्टिवेयगुननेक वचनमुलु प्रमाणमुलु. ई प्रपत्तिकि देशकाल व्यवस्थगानि, अधिकारतारतम्यमु कानि लेदु. इदि संदर्भोचितमुग मुंदु विवरिंपबडगलदु.
+
+पूर्वोक्त भगवद्रामानुज ग्रंथमुनु ई क्रिंदि विष्णुपुराण वचनमुलु प्रमाणिंचु चुन्नवि.
+
+'वर्णाश्रमाचारवता पुरुषेण परःपुमान् । विष्णुराराध्यते नान्यःपंधाः तत्तोषकारकः ॥
+
+'वर्णाश्रमाचार संपन्नुडगु पुरुषुनिचे पुरुषोत्तमुडगु विष्णुवु आराधिंपबडुचुन्नाडु. इंतकंटॆ तत्तोषकरमगु वेरु मार्गमुलेदु.' अनि दीनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -79,24 +135,6 @@ in (2) it is that of Bhaskara, the exponent of one school of Bhedabheda and in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-The individual self is subject to beginningless nescience, which has brought about an  accumulation of karma, of the nature of both merit and demerit. The flood of such  karma causes his entry into four kinds of bodies — heavenly, human, animal and plant  beginning with that of Brahma downwards. This ingression into bodies produces the  delusion of identity with those respective bodies (and the consequent attachments and  aversions). This delusion inevitably brings about all the fears inherent in the state of  worldly existence. The entire body of Vedanta aims at the annihilation of these fears. To  accomplish their annihilation they teach the following:  
-(1) The essential nature of the individual self as transcending the body.  
-(2) The attributes of the individual self.  
-(3) The essential nature of the Supreme that is the inmost controller of both the  material universe and the individual selves.  
-(4) The attributes of the Supreme.  
-(5) The devout meditation upon the Supreme.  
-(6) The goal to which such meditation, leads.  
-The Vedanta aims at making known the goal attainable through such a life of meditation,  the goal being the realization, of the real nature of the individual self and after and through  that realization, the direct experience of Brahman, which is of the nature of bliss  [[10]] infinite and perfect. 
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-This is the gist of the Upanishads whose aim is to impart distinctive knowledge of what is good to the whole world:- Meditation, adoration, obeisance, etc., of the two feet of the Supreme Being, done with intense love, are the means of attaining Him, when they are accompanied by the performance of the duties of one's varna (caste) and asrama (stage of life) and preceded by a knowledge of the real nature of the Jiva and of the Supreme Being. 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 अब यह विचारना चाहिये कि सम्पूर्ण वेदान्तवाक्य किन अर्थों को बतलाते हैं। विचार करने पर यह निर्णय सम्पन्न होता है कि यह जीवात्मा अनादिकाल से संसार में पड़कर तापत्रय को भोगता आ रहा है । दोषाकर इस जीवात्मा का निर्दोष परमात्मा से ऐक्य हो ही नहीं सकता । जीवात्मा के सांसारिक तापत्रय भोगने का यही कारण है कि अनादिकाल से जीवात्मा अविद्या में फँसा रहता है । अविद्या किसे कहते हैं ? श्रीपराशरत्रह्मर्षि ने अविद्या स्वरूप का वर्णन करते हुये यह कहा है कि-  
@@ -117,6 +155,55 @@ This is the gist of the Upanishads whose aim is to impart distinctive knowledge 
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 4. In truth, all declarations of the Vedanta are meant to set forth the knowledge of the proper form[^184_20] and nature of the individual soul which are[[P185]] different from the body;
+[^184_20]: 20. svarupa- "proper form" (where 'form' is the principle of individuality, cf. nama- rupa-), free from adventitious adjuncts but (for R.) possessed of essential properties; svabhava- "this essential form in the process of being and becoming with and through its essential qualities."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is the gist of the Upanishads whose aim is to impart distinctive knowledge of what is good to the whole world:- Meditation, adoration, obeisance, etc., of the two feet of the Supreme Being, done with intense love, are the means of attaining Him, when they are accompanied by the performance of the duties of one's varna (caste) and asrama (stage of life) and preceded by a knowledge of the real nature of the Jiva and of the Supreme Being. 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The individual self is subject to beginningless nescience, which has brought about an  accumulation of karma, of the nature of both merit and demerit. The flood of such  karma causes his entry into four kinds of bodies — heavenly, human, animal and plant  beginning with that of Brahma downwards. This ingression into bodies produces the  delusion of identity with those respective bodies (and the consequent attachments and  aversions). This delusion inevitably brings about all the fears inherent in the state of  worldly existence. The entire body of Vedanta aims at the annihilation of these fears. To  accomplish their annihilation they teach the following:  
+(1) The essential nature of the individual self as transcending the body.  
+(2) The attributes of the individual self.  
+(3) The essential nature of the Supreme that is the inmost controller of both the  material universe and the individual selves.  
+(4) The attributes of the Supreme.  
+(5) The devout meditation upon the Supreme.  
+(6) The goal to which such meditation, leads.  
+The Vedanta aims at making known the goal attainable through such a life of meditation,  the goal being the realization, of the real nature of the individual self and after and through  that realization, the direct experience of Brahman, which is of the nature of bliss  [[10]] infinite and perfect. 
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥वेदान्तवाक्य प्रयोजनमु!॥
+
+मू॥ अस्य जीवात्मनोऒनाद्यविद्या संचितपुण्यपापरूप
+
+13
+-
+कर्मप्रवाह 'हेतुक ब्रह्मादि सुरनरतिर्यक् स्थान- रात्मक चतुर्विध देहप्रवेशकृत-तत्त दात्माभिमान जनितावर्णनीय भवभयविध्वंसनाय, देहातिरिक्तात्मस्व रूप—तत्स्वभाव-तदन्तर्यामि परमात्म स्वरूप
+
+तत्स्वभाव-तदुपासन-तत्फलभूतात्मस्वरूपाविर्भाव
+
+पूर्वकानवधिकातिशयानंद ब्रह्मानुभवज्ञापने प्रवृ त्तं हि वेदान वाक्यजातम्
+
+"तत्त्वमसि"; "अयमात्मा ब्रह्म;" "य आत्मनि तिष्ठन् आत्मनोऒनरो यमात्मा नवेद यस्यात्मा शरीरं, य आत्मानमनरो यमयति सते आत्मा अंतर्याम्यमृतः"; "एषसर्वभूतांतरात्मा अप हतपाप्मा दिव्योदेव एकोनारायणः"; "तमेवं वेदानुवचनेन ब्राह्मणाविविदिषन्ति यज्ञेन. दानेन, तपसा७नाशकेन"; "ब्रह्मविदाप्नोति परम्"; "तमे वं विद्वानमृत इहभवति, नान्यः पंथा आयनाय विद्यते" इत्यादिकम्.
+
+अनुवादमु:- ई जीवात्म अनादियगु अविद्यचे पुण्यपाप रूपमगु कर्मपरंपरनु प्रोगुचेसिकॊनुचुन्नाडु. दीनिवलन ब्रह्म मॊदलु देवतलु, नरुलु, सशुपक्ष्यादुलु, पर्वतमु मुन्नगु नालुगु विधमुलगु देहमुललो प्रवेशिंचुचुन्नाडु. इट्लु प्रवेशिंचुटवलस आयायि देहमुले आत्मलनु अभिमानमु कलिगि, दानिचे परिहरिंस शक्यमुगानि संसारभयमुनु पॊंदुचुन्नाडु. इट्टि संसारभय मुनु पोगॊट्टुकॊनुट कै - देहमुकंटॆ वे रैन आत्मयॊक्क स्वगूपमु, दानि स्वभावमु आ जीवात्मयंदु अंतर्यामिगा *(*लोनुंडि निय मिंचुवानिगा) नुन्न परमात्मयॊक्क स्वरूपमु, स्वभावमु, आ भगवानुनि युपासनमु, दानिकि फलमैन, आत्मस्वरूपमाविर्भविं
+
+14
+G
+चुटद्वारा निरवधिकमगु अतिशयमुतोकूडिन आनंदस्वरूपमगु ब्रह्ममुयॊक्क अनुभवमुनु _तॆलियजेयुटयंदु
+वेदान्त
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्य जीवात्मनो ऽनाद्यविद्यासंचितपुण्यपापरूपकर्मप्रवाहहेतुकब्रह्मादिसुरनरतिर्यक्स्थावरात्मकचतुर्विधदेहप्रवेशकृततत्तदभिमानजनितावर्जनीयभवभयविध्वंसनाय देहातिरिक्तात्मस्वरूपतत्स्वभावतदन्तर्यामिपरमात्मस्वरूपतत्स्वभावतदुपासनतत्फलभूतात्मस्वरूपाविर्भावपूर्वकानवधिकातिशयानन्दब्रह्मानुभवज्ञापने प्रवृत्तं हि वेदान्तवाक्यजातम्, 
@@ -132,17 +219,48 @@ This is the gist of the Upanishads whose aim is to impart distinctive knowledge 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
-
-The passages to this effect may be illustrated by the following: ‘That  thou art (Chan. 6:9:4)’; ‘This self is Brahman (Brh. Ar. 6:4:5)’; 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 सर्वप्रथम “तत्त्वमसि' इस वाक्य को लिया जाय । यह वाक्य ६ प्रकार के तात्पर्यलिङ्गों से युक्त होने के कारण प्रथम लेने योग्य है । यह वाक्य बतलाता है कि जीव ब्रह्मात्मक है, जीव का अन्तरात्मा ब्रह्म है जीव अपने अन्तरात्मा के रूप में परब्रह्म को लिये हुये रहता है । यही जीव का ब्रह्मात्मकत्व है । इस वाक्य में श्वेतकेतु नामक जीवविशेष का ब्रह्मात्मकत्व वर्णित है । 
 
 दूसरा वाक्य है "अयमात्मा ब्रह्म" यह वाक्य उपर्युक्तरीति से सभी जीवों को अर्थात् जीवसामान्य को ब्रह्मात्मक बतलाता है । इस प्रकार अभेद वाक्यों से जीवों का ब्रह्मात्मकत्व सिद्ध है । अभेद वाक्यों का यह बतलाने में तात्पर्य नहीं कि जीव और ब्रह्म का स्वरूपैक्य है । वैसा मानने पर वे भेद श्रुतियाँ बाधित हो जायेंगी जो जीव और ब्रह्म में भेद बतलाती हैं। तथा उन घटक श्रुतियों से भी विरोध उपस्थित होगा जो जीव को शरीर तथा ब्रह्म को आत्मा कहकर इनमें शरीरात्मभाव सम्बन्ध को बतलाती हैं । इसलिये उपर्युक्तरीति से जीव को ब्रह्मात्मक बतलाने में ही अतश्रुतियों का तात्पर्य सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^185_21] the proper form and nature of the Supreme Spirit who is the inner Ruler of the soul;
+[^185_21]: 21. Note R.'s definition of body: yasya cetanasya yad dravyam sarvātmanā svärthe niyantum dhārayitum ca sakyam taccheṣataikasvarupam ca tat tasya sariram iti sarira- lakṣaṇam dstheyam SBh. 2, 1, 9; cf. LACOMBE, ASV. 108 sqq.; Proceedings, All-India Conf., 1946.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The passages to this effect may be illustrated by the following: ‘That  thou art (Chan. 6:9:4)’; ‘This self is Brahman (Brh. Ar. 6:4:5)’; 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वाक्यमुलु प्रवर्तिंचुचुन्नवि. (अवियेवन) 'तत्त्वमसि' मुन्नगुनवि.
+
+ड
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इक्कड जीवात्मकु अविद्यासंबंधमु अविद्य वलन पुण्यपापकर्माचरणमु दीनिनि निमित्तमुगा जेसिकॊनि देवतलु, नरुलु, पशुपक्ष्यादुलु, पर्वतादुलु अनु नालुगुविधमुलैन देह मुललो प्रवेशमुदेहप्रवेशमु वलन देहमे यात्मयनु अभि मानमु_दानिवलन —अपरिहार्यमैन तॊलगिंचुकॊन नलविकानि) संसारभयमुअनु नी क्रममु अनुभवसिद्धमैयुन्नदि.
+
+'अस्य जीवात्मनः' 'ई जीवात्मकु' अनुटचे परमात्मकंटॆ भिन्न मैन स्वरूपस्वभावमुलु कलवाडु जीवात्मयनि चॆप्पबडुचुन्नदि. कनुक 'अविद्या' संबंधमु जीवुनकेकानि परमात्मकु कादनि स्पष्टमु. अविद्ययनगा आत्मकानिदानियंदु आत्मयनु बुद्दिये. अट्ले तनदि कानिदानियंदु तनदि अनु बुद्धिकूड अविद्यये. विष्णुपुराणमिट्लु नुडुवुचुन्नदि.
+
+'श्रूयतांचाप्य विद्यायाः स्वरूपं कुरुनंदन। अनात्मन्यात्मबुद्धि र्या, अस्वे स्वमितियामतिः॥'
+
+(वि. पु. 6-8-10)
+
+दीनिवलनने (अविद्य वलनने) कर्ममु प्रोगुचेसिकॊनबडुचुन्नदि.
+
+ई कर्ममु पुण्यरूपमु — पापरूपमुननि द्विविधमु.
+
+दीनिने विष्णुपुराणमु—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,9 +283,19 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-‘He who dwells in the  self, who is in the self, whom the self does not know, whose body this self is, who rules  this self from within, that one is your self, the inner Ruler, the Immortal. (Brh. Ar. 5:7)’;  
+जीव और ब्रह्म में शरीरात्मभाव को बतलाने वाली श्रुतियाँ घटकश्रुति मानी जाती हैं । उनको घटकश्रुति मानने का कारण यह है कि वे भेदश्रुति और अभेदश्रुतियों में उपस्थित विरोध को शान्त कर उन्हें परस्पर संगत कर देती हैं । वह घटकश्रुति यह है कि "य आत्मनि तिष्ठन् आत्मनोऽन्तरो यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स ते आत्मा अन्तर्याम्यमृतः” अर्थात् जो परमात्मा जीवात्मा में रहता है, अन्दर रहता है, जिसे जीव नहीं जाना, जिसका जीवात्मा शरीर है, तथा जो अन्दर रहकर जीवात्मा का नियमन करता है, वही तुम्हारा अन्तरात्मा निर्दोष अन्तर्यामी है । यह वाक्य जीवात्मा को शरीर एवं ब्रह्म  
+  
+[[१३]] को उसके अन्दर रहने वाला अन्तर्यामी परमात्मा कहता है । इससे जीव और ब्रह्म में शरीरात्मभाव सम्बन्ध प्रमाणित होता है । इससे भेदश्रुति और अभेदश्रुतियों में विरोध शान्त होता है इस जड़शरीर और जीवात्मा में जैसा भेद है, वैसा ही जीव और परमात्मा में भेद है । इसी भेद को भेद श्रुतियाँ बतलाती हैं । शरीर और जीवात्मा में भेद रहने पर भी लोक में यह व्यवहार देखने में आता है कि मनुष्य जानता है, देव सुखी है, इत्यादि । इस व्यवहार में देव मनुष्य आदि शब्द विशेषण के रूप में उन २ शरीरों को बतलाते हुये विशेष्य के रूप में उन २ देहों में रहने वाले जीवात्मा को बतलाते हैं । मनुष्य जानता है इस व्यवहार का यही अर्थ है कि मनुष्यशरीरविशिष्ट आत्मा जानता है। इसी प्रकार देव सुखी है इत्यादि व्यवहार में भी समझना चाहिये । वैसे ही जीववाचक तुम हम इत्यादि शब्द भी जीवविशिष्ट परमात्मा को बतलाने में सामर्थ्य रखते हैं । " तत्त्वमसि' इत्यादि अभेदवाक्य जीवान्तर्यामी और ब्रह्म में अभेद को बतलाते हुये यह सिद्ध करते हैं कि जीव ब्रह्मात्मक है अर्थात् ब्रह्म को आत्मा के रूप में लिये हुये है । यहाँ एक ही त्वं पद से जीव विशेषण रूप में परमात्मा विशेष्य रूप में अभिहित है । इससे इनमें भेद ही सिद्ध होता है इस तत्त्व को न समझ कर कई वादी भ्रम से यह समझ बैठते हैं कि यह वाक्य जीव और ब्रह्म में अभेद बतलाता है । वैसा मानने पर भेदश्रुति और घटकश्रुतियों से विरोध उपस्थित होगा । इसलिये अभेद श्रुतियों का तार्यार्थ यही सिद्ध होता है कि जीव ब्रह्मात्मक है ।  
+
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^185_22] the worship of the Supreme Spirit;
+[^185_22]: 22. antaryāmin- "God as the immanent principle directing and guiding the soul in its actions in the same way as the soul directs the body;" term from Antaryami- brāhmaṇa (BAUp. 3, 7, 22) in the madhyamdina recension, which reads ya atmani tisthann antaro 'tmanah, etc.; on this difference cf. SBh. 1, 4, 27; 2, 3, 19.
+
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -175,12 +303,38 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 "He who is in the soul and within the soul, whom the soul is not aware of, He whose body is the soul (of the Jiva), who controls the soul, that spirit is the Inner Ruler Immortal". Brh. Up. (5-7—22) 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-जीव और ब्रह्म में शरीरात्मभाव को बतलाने वाली श्रुतियाँ घटकश्रुति मानी जाती हैं । उनको घटकश्रुति मानने का कारण यह है कि वे भेदश्रुति और अभेदश्रुतियों में उपस्थित विरोध को शान्त कर उन्हें परस्पर संगत कर देती हैं । वह घटकश्रुति यह है कि "य आत्मनि तिष्ठन् आत्मनोऽन्तरो यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स ते आत्मा अन्तर्याम्यमृतः” अर्थात् जो परमात्मा जीवात्मा में रहता है, अन्दर रहता है, जिसे जीव नहीं जाना, जिसका जीवात्मा शरीर है, तथा जो अन्दर रहकर जीवात्मा का नियमन करता है, वही तुम्हारा अन्तरात्मा निर्दोष अन्तर्यामी है । यह वाक्य जीवात्मा को शरीर एवं ब्रह्म  
-  
-[[१३]] को उसके अन्दर रहने वाला अन्तर्यामी परमात्मा कहता है । इससे जीव और ब्रह्म में शरीरात्मभाव सम्बन्ध प्रमाणित होता है । इससे भेदश्रुति और अभेदश्रुतियों में विरोध शान्त होता है इस जड़शरीर और जीवात्मा में जैसा भेद है, वैसा ही जीव और परमात्मा में भेद है । इसी भेद को भेद श्रुतियाँ बतलाती हैं । शरीर और जीवात्मा में भेद रहने पर भी लोक में यह व्यवहार देखने में आता है कि मनुष्य जानता है, देव सुखी है, इत्यादि । इस व्यवहार में देव मनुष्य आदि शब्द विशेषण के रूप में उन २ शरीरों को बतलाते हुये विशेष्य के रूप में उन २ देहों में रहने वाले जीवात्मा को बतलाते हैं । मनुष्य जानता है इस व्यवहार का यही अर्थ है कि मनुष्यशरीरविशिष्ट आत्मा जानता है। इसी प्रकार देव सुखी है इत्यादि व्यवहार में भी समझना चाहिये । वैसे ही जीववाचक तुम हम इत्यादि शब्द भी जीवविशिष्ट परमात्मा को बतलाने में सामर्थ्य रखते हैं । " तत्त्वमसि' इत्यादि अभेदवाक्य जीवान्तर्यामी और ब्रह्म में अभेद को बतलाते हुये यह सिद्ध करते हैं कि जीव ब्रह्मात्मक है अर्थात् ब्रह्म को आत्मा के रूप में लिये हुये है । यहाँ एक ही त्वं पद से जीव विशेषण रूप में परमात्मा विशेष्य रूप में अभिहित है । इससे इनमें भेद ही सिद्ध होता है इस तत्त्व को न समझ कर कई वादी भ्रम से यह समझ बैठते हैं कि यह वाक्य जीव और ब्रह्म में अभेद बतलाता है । वैसा मानने पर भेदश्रुति और घटकश्रुतियों से विरोध उपस्थित होगा । इसलिये अभेद श्रुतियों का तार्यार्थ यही सिद्ध होता है कि जीव ब्रह्मात्मक है ।  
+‘He who dwells in the  self, who is in the self, whom the self does not know, whose body this self is, who rules  this self from within, that one is your self, the inner Ruler, the Immortal. (Brh. Ar. 5:7)’;  
+</details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'कर्मवश्यागुणा ह्येते सत्त्वाद्याः पृथिवीपते|.
+
+अविद्यासंचितं कर्म तच्चाशेषेषु जंतुषु
+
+(वि. पु. 2-13-70)
+
+15:
+इत्यादिग कर्मपरंपर अविद्यवलन नेर्पडुचुन्नदनि तॆलुपु चुन्नदि. मरि, पापमु अविद्यामूलमु कनुक देहमंदु आत्माभिमानमुकल जीवुडु दाविनाचरिंचुट सहजमु. कानि पुण्यमु अविद्यामूल मॆट्लगुनुः अन्नचो इदि समाधानमु. ई आत्म भग वानुनकु 'शेष'मैयुन्नदि. कनुक दानिकि स्वतंत्रमैन आत्म ज्ञानमुकूड अविद्यये. दानिवलन (स्वतंत्रमैन यात्मज्ञानमु
+
+वलन) जीवुडु पुण्यकर्ममुलैन यज्ञादुलु नाचरिंचि स्वर्गादुलनु — देवतादेहादुलु पॊंदुचुन्नाडु. कनुक पुण्यमुकूड अविद्यामूल मगु कर्ममे. जडमुकानि यात्मयंदु जडत्वादुल नारोपिंचु कॊनुट ऎट्ल विद्ययो, अट्ले स्वतंत्रमुकानि यात्मयंदु स्वतं त्रतनु, कर्तृत्वादुल नारोपिंचुकॊनुटयु अविद्यये. ई अविद्य -दीनिवलन पुण्यपाप कर्माचरणमु अनादिगा प्रवाहरूपमुग ऎडतॆगक कलुगुचुन्नदि. अविद्यचे कर्माचरणमु — कर्माचरणमु वलन ——देह प्रवेशमु देहसंबंधमुचे देहमंदात्मबुद्धिरूप मैन अविद्य —मरल कर्माचरणमु - देहप्रवेशमु. ई विधमुगनी प्रवाहमु अविच्छन्नमुग सागुचुनेयुन्नदि. कनुक ई अविद्या -कर्म देह प्र वेशरूपमैन प्रवाहमु अवर्णनीयमु. विडिपिंचु कॊंदमन्ननु अलवि कानिदि. दीनिने भवभयमंदुरु. 'अवर्जनीय मु' अनुटचे—ई जन्मजरामरणादि भयमु-मिथ्ययनि, वेयि सार्लु ऎलुगॆत्ति चाटिननु इदिपोदनि तेलुचुन्नदि. कनुक दीनिनि नशिंप जेसिकॊनुट केमि युपायमनु प्रश्नमुनकु समाधानमु - 'देहाति रिक्तात्मस्वरूप' अनियारंभिंचि 'प्रवृत्तंहि वेधान वाक्य जातम्' इत्यादि ग्रंथमुचे निर्देशिंपबडिनदि. ई वाक्यमुन 'बह्मानु भवमे' भवभय विध्वंसन हेतुवनि चॆप्पबडिनदि. ई ब्रह्मानु भवमु——‘अनवधिकातिशयानंद'मे स्वरूपमुगा कलदि. अनगा अपरिमितमैन यतिशयमु (वैभवमु)तो कूडिन यानंदमे ब्रह्मानुभव स्वरूपमनि भावमु. इदि ऎप्पुडु कल्गुनु? 'आत्म
+वलनदेहप्रवेशमु-देहसंबंधमुचे
+
+16
+वेदार्थ संग्रहमु
+17
+
+स्वरूपाविर्भाव' मैनप्पुडु. अनगा आत्मकुगल देहादि व्यतिरिक्तत्व मु, परमात्मकु परतंत्रमैयुंडुट अनु स्वरूपमु एर्पडि नप्पुडनि तात्पर्यमु. इट्टि आत्मस्वरूप माविर्भविंचुट ऎट्लु? पर मात्मयॊक्क उपासनमुचेतने. अनगा परमात्मयॊक्क उपासन मुनकु फलमे आत्मस्वरूपाविर्भावमु, तत्पूर्वकमुगा ब्रह्मानु भवमु. परमात्मयॊक्क उपासनमॆप्पुडु कल्गुनु? देहमुकंटॆ वेरुग नात्म कलदनि दानि स्वरूपमु, स्वभावमु तॆलिसिकॊनुटयु, इट्टि जीवात्मकु लोपलनुंडि नियमिंचुचु परमात्म कलडनियु, आयन स्वरूपमु, स्वभावमु. इट्टिदि अनि तॆलिसिनप्पुडे. दीनिवलन पर्यवसिंचिन देमनगा मुंदुग देहमुकंटॆ वेरुगा जीवात्मकल दनि ऎरुगवलयुनु. दानि 'स्वरूपमु' ज्ञानानंदमुलेननियु, भगवंतुनकु शेषमै (परतंत्रमै युंडुटे दानि 'स्वभाव' मनियु तॆलिसिकॊनवलयुनु. ऎप्पुडु तानु परतंत्रुडननि यॆरिगि नाडो...तननु नियमिंचुनट्टि सर्वस्वतंत्रुडैन परमात्मयॆट्टि वाडु? आयन स्वरूपस्वभावमुलॆट्टिवि? अनि तॆलिसिकॊनगोरुनु. आयन (परमात्म) अंतर्यामियनियु अनगा तनलो नुंडि नियमिंचुवाडनि यु, नियामकत्वमु लेदा ईश्वरत्वमु आयनयॊक्क स्वरूप मनियु, प्रणतुलैनवारिकि सुलभुडगुट स्वभावमनियु तॆलिसि कॊनुनु. ई विषयमुनंतटिनि अनगा देहातिरिक्तात्म स्वरूपस्वभा वमुलनु, अंतर्यामियैन परमात्मयॊक्क स्वरूपस्वभावमुलनु, परमात्मोपासनमुनु, दानिकि फलमैन ब्रह्मानुभवमुनु, दानि स्वरूपमुनु निष्कर्षिंचुनवि वेदान्त वाक्यमुले. कनुक वेदान्त वाक्य पर्यालोचनमु अत्यावश्यकमनि सूचिंपबडुचुन्नदि. मरि यावेदान्त वाक्यमुलेवि? अनु प्रश्नमुनु समाधानिंचुट कै -
+
+2
+18
+वेदार्थ संग्रहः
+
+"तत्त्वमसि' अनि यारंभिंचि वेदान्त वाक्यमुलु निर्देशिंपबडिनवि. इदि वीटि सामान्याभिप्रायमु.
+
+1. 'तत्त्वमसि' (छां. 6_9_4) त्वम् – नीवु, तत् \= ब्रह्मात्म कुडवु, असी – अयिवुन्नावु. शास्त्रकारुलचे चॆप्पबडु षड्विध तात्प र्य लिंगमुलु कलदि कनुक ई वाक्यमु मुंदु निर्देशिंपबडिनदि. (षड्विथतात्पर्य लिंगमुलननेमो मुंदु निरूपिंपबडगलदु.) इदि जीवविशेषमगु श्वेतकेतुवुनकु ब्रह्मात्मकत्वमुनु प्रतिपादिंचु चुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -197,9 +351,15 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-‘He is the inner self of all creatures, free from all imperfections, the divine, the sole God  Narayana (Su. 7)’; 
+जीवों का अन्तरात्मा परमात्मा कौन देवता है ? इस अर्थ को एक वाक्य बतलाता है । वह यह है कि " एप सर्वभूतान्तरात्मा श्रपहतपाप्मा दिव्यो देव एको नारायण." अर्थात् पापरहित यह सर्वभूतों का अन्तरात्मा दिव्य देव एक नारायण ही है । इस वाक्य से सिद्ध होता है कि नारायणदेव ही अन्तरात्मा है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+and the apprehension of Brahman as perfect boundless bliss which presupposes the revelation of the proper form of the soul that results from the worship of the Supreme Spirit.
+
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -207,9 +367,37 @@ The passages to this effect may be illustrated by the following: ‘That  thou a
 This (Being) is the innermost soul of all beings, free from all imperfections, resplendent, the same everywhere. He is Narayana". Subala Upanishad (7). 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-जीवों का अन्तरात्मा परमात्मा कौन देवता है ? इस अर्थ को एक वाक्य बतलाता है । वह यह है कि " एप सर्वभूतान्तरात्मा श्रपहतपाप्मा दिव्यो देव एको नारायण." अर्थात् पापरहित यह सर्वभूतों का अन्तरात्मा दिव्य देव एक नारायण ही है । इस वाक्य से सिद्ध होता है कि नारायणदेव ही अन्तरात्मा है ।  
+‘He is the inner self of all creatures, free from all imperfections, the divine, the sole God  Narayana (Su. 7)’; 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+2. 'अयमात्मा ब्रह्म' (बृह. 6-4-5)
+
+ww
+अयम् — ई, आत्मा - जीवुडु, ब्रह्म - ब्रह्मात्मकुडु ई वाक्यमु जीवुलंदरकु ब्रह्मात्मकत्वमुनु प्रतिपादिंचु चुन्नदि.
+
+3. य आत्मनि तिष्ठन् आत्मनो न रोयमात्मान वेद
+
+यस्यात्मा शरीरं यआत्मानं यमयति सतआत्मा अंतर्याम्यमृतः! (बृह. 5–7–7.)
+
+\=
+
+\=
+यः \= ए परमात्म; आत्मनि – जीवुनियंदु; तिष्ठन् - अधिष्ठातग उन्नवाडै; आत्मनः \= जीवात्मकु; अंतरः \= लोपलनंतर्यामिग नुन्नाडो; यं \= ए परमात्मनु (अंतर्यामिग तनलोनुन्न वानिनि); आत्मा \=जीवात्म; नवेद . तॆलिसिकॊनुचुंडुटलेदो ; यस्य \= ए पर मात्मकु; आत्मा \=जीवात्म; शरीरम् - देहमैयुन्नाडो (परमात्म कु जीवात्म शरीरमनि यभिप्रायमु); यः \= ए परमात्म; आत्मा- नं \= जीवात्मनु; अंतरः - लोनुंडि; यमयति — नियमिंचु चुन्नाडो; सः \=आ परमात्मये; तेज नीकु (जीवुनकु); अंतर्यामि \= अंतर्यामिस्वरूपुडु; अमृतः \= नाशरहितमैन शाश्वतस्वभावमु
+
+कलवाडु.
+\=
+
+\=
+वेदार्थ संग्रहमु
+19
+
+परमात्म, तानंतर्यामिग जीवुनियंदुंडि नियमिंचु चुन्ननु, जीवुडु तॆलियजालकुन्नाडनियु, जीवुडु.- अंतर्यामियु अमृतस्वभावुडैन परमात्मकु शरीरमनियु ई मंत्र तात्प र्यमु. ई श्रुति, जीवात्म परमात्मलकुगल संबंधमुनु बोधिंचु 'घटक' श्रुति.
+
+4. एषसर्वभूतांतरात्मा अपहतपाप्मा दिव्योदेव एको नारायणः (सुबाल. 7)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -228,9 +416,9 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-‘The Brahmanas desire to know this one, through the study of the  Vedas, through sacrifices, charity, austerities and fasting (Brh. Ar. 6:4:22)’; 
+वर्णाश्रमधर्मों के अनुष्ठान से ब्रह्मविद्या सिद्ध होती है । इस अर्थ को एक वाक्य बतलाता है । वह यह है कि " तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन" अर्थात् ब्राह्मण वेदाध्ययन यज्ञ दान तपस्या और उपवास इत्यादि के द्वारा ब्रह्मविद्या को प्राप्त करना चाहते हैं । इससे सिद्ध होता हैं कि वेदाध्ययन यज्ञ दान और तपस्या इत्यादि के द्वारा ही ब्रह्मविद्या प्राप्त हो सकती है । ये ब्रह्मविद्या के अङ्ग हैं ।  
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -238,9 +426,38 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 "The seers of Brahman long to know Him with the help of the Vedic texts, by the performance of sacrifices (yajna) in accordance with varna and asrama, by charitable gifts, by tapas (meditation) and by freedom from desires. Brh. Up. 6-4-22. 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-वर्णाश्रमधर्मों के अनुष्ठान से ब्रह्मविद्या सिद्ध होती है । इस अर्थ को एक वाक्य बतलाता है । वह यह है कि " तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन" अर्थात् ब्राह्मण वेदाध्ययन यज्ञ दान तपस्या और उपवास इत्यादि के द्वारा ब्रह्मविद्या को प्राप्त करना चाहते हैं । इससे सिद्ध होता हैं कि वेदाध्ययन यज्ञ दान और तपस्या इत्यादि के द्वारा ही ब्रह्मविद्या प्राप्त हो सकती है । ये ब्रह्मविद्या के अङ्ग हैं ।  
+‘The Brahmanas desire to know this one, through the study of the  Vedas, through sacrifices, charity, austerities and fasting (Brh. Ar. 6:4:22)’; 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+एषः \= ई; सर्वभूतांतरात्मा - सर्वभूतमुलकु लोपल आत्मगानुन्न भगवानुडु; अपहतपाप्मा पापादि दोषसंबंध मॆंतमात्रमु लेनिवाडुनु; दिव्यः परमव्योममनि पिलुवबडु श्रीवै कुंठमुनधिवसिंचिन वाडुनु; देवः \= नित्यप्रकाशशीलुडुनु;
+
+(अयिन) एकः \= ऒक्क; नारायणः
+\=
+नारायणुडे.
+
+सर्वभूतमुलयंदंतर्यामिगानुन्न परमात्म, समस्त कल्याणगुणोपेतुडुनु, निरस्त समस्त दोषुडुनु, श्रीवैकुंठुडुनु, परं ज्योतियुनगु श्रीमन्नारायणुडॊक्कडे.
+
+ई श्रुति, उपास्यमगु देवताविशेषमुनु निर्णयिंचुनदि. 5. तमेतं वेदानुवचनेन ब्राह्मणा विविदिषन्ति, यज्ञेन, दानेन, तपसाऒनाशकेन. (बृ. 4-4)
+
+तं \= ई, एतम् – परमात्मनु; वेदानुवचनेन \= वेदवाक्य मुल यध्ययनमुचेतनु; यज्ञेन - यागादि कर्मानुस्थानमुचेतनु; दानेन \= त्यागमुचेतनु; अनाशकेन - फलाभिसंधिरहितमगु; तपसा\= तपस्सुचेतनु; ब्राह्मणाः \= ब्रह्मज्ञानसंपन्नुलु; विविदिषन्ति \= प्रीति पूर्वकमुग नुपासिंचुचुन्नारु. 'अनाशकेन' अनु शब्दमुनकु द्विविधमुलैन यर्थमुलु चॆप्पबडुचुन्नवि. आशः \= अशनमु (तिनुट) अदि लेनिदि -अनाशकमु-उपवासमनियर्थमु. आशः \= फलाभिसंधि, अदि
+20
+वेदार्थ संग्रहः
+
+लेनिदि अनाशकमु, फलाभिसंधिरहितमनि मरियॊक अर्थमु.
+
+ई परमात्मनु, अनेक प्रकारमुलुगा नुपासिंचुचुन्नारु. कॊंदरु वेदाध्ययनमुचेतनु, मरिकॊंदरु यज्ञादिनिर्वहणमु
+
+चेतनु, मरिकॊंदरु दानमुचेतनु, कॊंदरु फलाभिसंधिरहितमैन तपस्सुचेतनु उपासिंचुचुन्नारनि तात्पर्यमु.
+तात्पर्यमु. ई वा
+ई वाक्यमु- वर्णधर्ममुलु, आश्रमधर्ममुलु उपासनमुनकु अंगमुलनि बोधिं
+
+चुनदि.
+
+6. ब्रह्मविदाप्नोतिपरम्. (तै. आनंद.7)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -257,9 +474,30 @@ This (Being) is the innermost soul of all beings, free from all imperfections, r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-‘The knower  of Brahman attains the Highest (Tai. 2:1)’; 
+उपासन ही भगवत्प्राप्ति का उपाय है ।  
+इस अर्थ को एक वाक्य बतलाता है ।  
+वह यह है कि “ब्रह्मविदाप्नोति परम्"  
+अर्थात् ब्रह्म को जानने वाला  
+अर्थात् ब्रह्म की उपासना करने वाला साधक  
+परब्रह्म को प्राप्त करता है । इससे सिद्ध होता है कि उपासनरूप ब्रह्मविद्या ही ब्रह्मप्राप्ति का साधन है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^185_23] By setting forth all this the declarations of the Vedanta serve to remove the danger of rebirth which is inevitable since it results from the misconception[^185_24] of the individual soul that it is identi- cal itself with that one of the four types of bodies-sc gods, from Brahma onwards, — men — animals- inanimate beings, into which it has entered by the impulsion of the continuous flow of good or evil karman amassed during ageless ignorance.
+[^185_23]: 23. For it is by dedicating all actions to God (BhG. 18, 46) and devoting himself entirely to God (cf. GBh. 2, 61 sqq.) that a person is able to shed the bonds of karman and realize, i.e., recognize, his soul for what it is in essence.
+[^185_24]: 24. abhimana- "misconception (lit. "prejudice, bias, self-centred opinion") that the aloof atman is identical with the body which, with the psychological functions of ahamkara "subjectifier", constitutes the empirical ego that is mistaken for the ätman, Cf. also K. C. VARADACHART'S paper on abhimana in Ramanuja's Theory of Knowledge.- There has never been a paradisiac period before the "Fall" (jnanabhramsa, pañcaratric term); samsara has existed from all eternity; for the corresponding eternity of souls that are never implicated in samsara, the nityas or suris, cf. infra § 128.--For the way in which the atman's unlimited knowledge is contracted (samkucita-) to the scope of a body-bound soul, see infra. [^185_25] Such declarations are met with in śrutis like "Thou art That,[^185_26] this soul is Brahman,[^185_27] He who, although residing in the soul, is different from that soul, whom the soul does not know, whose body is the soul, and who directs the soul from within, He is the immortal inner Ruler of thy soul,[^185_28] He is the inner soul of all beings, free from all evil, the divine and sole God Narayana,[^185_29] 'tis He whom the Brahmans aspire to know by repeating the Vedas, by sacrifice, charity, mortification and fasting,[^185_30] he that knows Brah- man attains the Most-High,[^185_31] he that knows this is immortal: there is no other way to tread,"[^185_32] and so on and so forth.
+[^185_25]: 25. Sharply to be distinguished from Sankara's avidya (always rendered "nescience"), R.'s "ignorance" is a real factor which is not some undefinable shadow of the absolute but a concrete lack of knowledge in the samsaric being of the funda- mental autonomy of its individual atman as a spiritual entity of unlimited knowledge subject to the supreme Spirit. As the advaitin takes knowledge as the essence, nescience takes on a completely different, ultimately inexplicable character; whereas for R. who considers knowledge a property of a substance (dharmabhūtajñāna-) ignorance has its limited and definable scope of action. On this point see infra § 43. Besides, whereas the cessation of nescience, however conceived, is for the advaitin equal to the summum bonum, the self-realisation/self-recognition of the individual atman in the Samkhyan sense is for R., although doubtless release, but the next step to the supreme goal of attaining God.
+[^185_26]: 26. tat tvam asi ChUp. 6, 9, 4, etc.
+[^185_27]: 27. ayam ātma brahma MandUp. 2.
+[^185_28]: 28. yä ätmani tisthann etc. BAUp. 3, 7, 22 (Madhyamdina recension)
+[^185_29]: 29. sa eşa sarvabhutantaratma SubalUp. 7.
+[^185_30]: 30. tam etam vedanuvacanena etc. BAUp. 4, 4, 22.
+[^185_31]: 31. brahmavid äpnoti param TaittUp. 2, 1
+[^185_32]: 32. SvetUp. 3, 8.
+
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -270,14 +508,34 @@ NOTE :—According to Ramanuja, the word knows (veda) here means adores
 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-उपासन ही भगवत्प्राप्ति का उपाय है ।  
-इस अर्थ को एक वाक्य बतलाता है ।  
-वह यह है कि “ब्रह्मविदाप्नोति परम्"  
-अर्थात् ब्रह्म को जानने वाला  
-अर्थात् ब्रह्म की उपासना करने वाला साधक  
-परब्रह्म को प्राप्त करता है । इससे सिद्ध होता है कि उपासनरूप ब्रह्मविद्या ही ब्रह्मप्राप्ति का साधन है ।  
+‘The knower  of Brahman attains the Highest (Tai. 2:1)’; 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मवित् \= परमपुरुषुडैन श्रीमन्नारायणुनि उपासिंचु वाडु, परं \= परमप्राप्युडगु परमात्मने; आप्नो ति \= पॊंदु चुन्नाडु.
+
+ब्रह्ममुनुपासिंचुवारु आपरब्रह्ममुने पॊंदुदुरु. 'यान्ति मद्याजिनोऒ हिमाम्' नन्नु उपासिंचिनवारु सन्ने इदि उपासनमु उपायमनि निर्ण
+पॊंदुदुरनिकदा गीतावचनमु.
+
+यिंचु श्रुति.
+
+7. तमेवं विद्वानमृत इहभवति नान्यः पंथा अयनाय विद्यते (पुरुष सूक्तमु.)
+
+तं—आ परमात्मनु; एवं ई प्रकारमुगा; विद्वान् \= उपासिंचिनवाडु, इह- इक्कडने, अमृतः भवति - अमृतत्वमु नु पॊंदुनु. अनगा जननमरणप्रवाहरूपमगु संसारभयमुनु नशिंपजेसिकॊनुननि तात्पर्यमु.
+
+\=
+अयनाय – अट्टि परमात्मनु पॊंदुटकु; अन्यः \= इतरमैन; पंथाः \= मार्गमु; न \= लेदु;
+
+भगवत्प्रप्तिकि शरणागतिपूर्वकमगु नुपासनमुतप्प वेरु उपायमुलेदनि भावमु. ई श्रुति उपायांतरमुल निषेधिंचु
+
+नदि.
+
+
+वेदार्थ संग्रहमु
+21
 </details>
 
 <details><summary>मूलम्</summary>
@@ -299,9 +557,9 @@ NOTE :—According to Ramanuja, the word knows (veda) here means adores
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>rAghavAchAr</summary>
+<details><summary>नीलमेघः</summary>
 
-‘He who knows him thus attains immortality  here. There is no other pathway to this goal (Pu.Suk. 6)’. 
+ब्रह्मविद्या को छोड़कर दूसरा कोई साधन नहीं जो ब्रह्म को प्राप्त करा सके। इस अर्थ को एक वाक्य बतलाता है. वह यह है कि "तमेवं विद्वानमृत इह भवति नान्यः पन्था अयनाय विद्यते" अर्थात् यहाँ पर उस परमपुरुष को इस प्रकार जानने वाला अर्थात् उपासन करने वाला साधक मुक्त हो जाता है। इसे छोड़  [[१४]]  कर ब्रह्मप्राप्ति के लिये दूसरा कोई साधन नहीं है । इससे सिद्ध होता है कि ब्रह्मविद्या ही मोक्षसाधन हैं, दूसरा कोई नहीं । इस प्रकार उपनिषदों में अन्यान्य वचन भी हैं जिनसे उपर्युक्त सभी अर्थसिद्ध होते हैं । विस्तार भय से यहाँ पर उनका उल्लेख नहीं किया जाता ।  
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -311,9 +569,28 @@ NOTE :—According to Ramanuja, the word knows (veda) here means adores
 Note -Knows means worships or adores. Vide Note above. 
 </details>
 
-<details><summary>नीलमेघः</summary>
+<details><summary>rAghavAchAr</summary>
 
-ब्रह्मविद्या को छोड़कर दूसरा कोई साधन नहीं जो ब्रह्म को प्राप्त करा सके। इस अर्थ को एक वाक्य बतलाता है. वह यह है कि "तमेवं विद्वानमृत इह भवति नान्यः पन्था अयनाय विद्यते" अर्थात् यहाँ पर उस परमपुरुष को इस प्रकार जानने वाला अर्थात् उपासन करने वाला साधक मुक्त हो जाता है। इसे छोड़  [[१४]]  कर ब्रह्मप्राप्ति के लिये दूसरा कोई साधन नहीं है । इससे सिद्ध होता है कि ब्रह्मविद्या ही मोक्षसाधन हैं, दूसरा कोई नहीं । इस प्रकार उपनिषदों में अन्यान्य वचन भी हैं जिनसे उपर्युक्त सभी अर्थसिद्ध होते हैं । विस्तार भय से यहाँ पर उनका उल्लेख नहीं किया जाता ।  
+‘He who knows him thus attains immortality  here. There is no other pathway to this goal (Pu.Suk. 6)’. 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई पै निबेर्कॊनिन श्रुतिवचनमुलु जीवपरयाथात्म्यज्ञान पूर्वकमुग भगवत् प्राप्युपायमु नॆरिगिंचि भवभयमुनु पोद्रोलुननि संपिंडितार्थमु. इक्कड निविषयमुकूड गुर्तिंपवल युनु. श्रीवैष्णव सांप्रदायमुन, प्रति ऒक्कनिकि, अर्थपंचक ज्ञानमवसरमनि चॆप्पबडिनदि.
+
+1. स्वस्वरूप 2. परस्वरूप 3. विरोधिस्वरूप 4. उपाय स्वरूप 5. पुरुषार्थस्वरूपमुलु अर्थपंचकमनि यंदुरु.
+
+‘देहातिरिक्ता त्मस्वरूपतत स्वभाव' अनु माटचे ‘स्वस्वरूपमु' यॊक्कयु (ताननगानेमो तॆलिसिकॊनुट)
+
+'तदंतर्यामि परमात्मस्वरूपत स्वभाव' अनु माटचे 'पर स्वरूपमु” यॊक्कयु, (परमात्मयननेमो यॆरुगुट);
+
+'अनाद्यविद्यासंचित' अनि यारंभिंचि 'भवभय' वरकु 'विरो धिस्वरूपमु' यॊक्कयु, तनकु परमात्मप्राप्ति कलुगनीयक प्रतिबंधमैनदेमो ऎरुगुट);
+
+'तदुपासन' अनुमाटचे 'उपायस्वरूपमु' यॊक्कयु *(*भगवासुनि पॊंदुटकुपायमाभगवानुडेननि यॆरुगुट);
+
+‘आत्मस्वरूपाविर्भाव पूर्वका नवधिकातिशयानंद ब्रह्मानुभव' अनु माटचे 'पुरुषार्थस्वरूपमु' यॊक्कयु (भगवत्प्रप्तिये परमपुरुषार्थमनि यॆरुगुट); स्वरूपमुलु परामर्शिंपबडिनवनि
+
+यॆरुगवलयुनु.
 </details>
 
 <details><summary>मूलम्</summary>

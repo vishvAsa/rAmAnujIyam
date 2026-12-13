@@ -48,6 +48,42 @@ title = "१० दहराकाशे विज्ञेयम्"
 उसका श्रवण एवं मनन करना चाहिये, तथा उस वर्णित परमपुरुष तत्त्व की उपासना करनी चाहिये।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 105. But here an objection may be raised. In the text: "In this town of Brahman there is a little lotus that is a dwelling-place: inside there is a tiny space: that which is inside that space, that should be sought after, that indeed should be inquired into,[^258_531] the word space, serves to denote the material cause of the world, and it is declared that some sort of entity that dwells in that space should be sought after.
+[^258_531]: 531. ChUp. 8, 1, 1, the daharavidya, with which compare MahanärUp. 10, 7 quoted supra note 520.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In what is called Pratardama Vidya in Koushitaki Upanishad, Indra says, "Worship me, Indra, the slayer of Vritra', The Sutrakara discusses the meaning of this passage and comes to the conclusion that the object of meditation or worship is not Indra but the Inner Self of Indra (namely) Brahman. So, Indra's teaching is that the Inner Self within himselt should be meditated on. In this he had in mind the Sastra which says that Brahman is the Inner Self of all, Vamadeva. the seer, taught in the same way. So here too, Brahma and Siva mean the Inner Self of Brahma and Siva, namely, Narayana, Now for another objection:-In Chandogya Upanishad (I-8) occurs the following passage :- "In this city of Brahman (viz., the body of the worshipper) there is a small abode like the lotus (viz., the heart); inside (that abode) there is an infinitely small akasa (ether). What is within that akasa or ether should be sought. That is to be known". "The word akasa here denotes (Brahman), the material cause of the world, and what we are asked to do is to seek (and know) something that is within that akasa (for purposes of meditation). This akasa is said to be the dispenser of names and forms. As in the Purusha Sukta, the Purusha [[151]] is called the the object of the Akasa or is within the Purusha. dispenser of search and naides and forms, meditation is (not Purusha) but something else that Akasa which is synonymous with Note:-This view is that of Vjomasita Vadis (i. c.) those who hold that beyond vyoman or Akasa viz., Narayana, there is 2 higher principle, a higher Real or fativa which is prescribed as the object of meditation or worship.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If this ultimate principle is sometimes referred to as Brahma or Siva, it does not prove that the deities Brahma and Shiva, are the highest reality. That possibility is ruled out in the section, which equates them with Indra etc. and thus assigns to them status of the glories of the ultimate principle, Narayana. The exegetical situation is similar to the other, well established practice (in Vedanta) of not taking the physical akasha and prana as the highest principle, just on the ground that some scriptural sections refer to the highest principle as akasha and prana.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+
+न्वेष्टव्यम्' इत्युक्त म् इति श्रुत्यैव सर्वं परिहृतम्|
+
+-
+अनुवादमु:- वेदाध्ययनमॊनर्पनिवारिकिनि, शास्त्रवेत्तलगु विद्वांसुल नुपासिंचनिवारिकिनि इट्टि शंक पुट्टुनु. एलन — इक्कड श्रुतिये (वेदमे) दीनिकि परिहारमुनु चॆप्पिनदि. वाक्यकारुडुकूड परिहारमुनु चॆप्पिनाडु. 'सूक्ष्ममैन (दहरमैन) ई आकाशमध्य मुन एदि अन्वेषिंपदगियुन्नदो, एदि विचारिंपदगियुन्नदो अट्टि विशेषमेमुन्नदि?' अनि याशंकिंपबडगा - 'ऎंत यी आकाशमुन्नदो अंतये ई हृदयमंदुगल आकाशमु.' मुन्नगुवाक्यमुलचे आकाशशब्दमुचे बोधिंपदगिन परमपुरुषुडु अंतुलेनि महिम कल वाडनियु, समस्त जगत्तु लकु कारणमैयुन्नाडु कनुक, सकल जग त्तुलकाधारमनि प्रतिपादिंचि, 'अस्मिन् कामाः समाहिताः' (ई आकाश शब्दबोध्यमैन परब्रह्ममंदु काममुलु(कल्याणगुणमुलु) उन्न वि.? अनि. अपहतपावृत्वमु मॊदलु सत्यकामशब्दमुचे सत्यसंकल्प त्वमुवरकुगल ऎनिमिदिगुणमुलु उन्न वनियु, परमपुरुषुनिवलॆने आ परमपुरुषुनि ऎनिमिदि गुणमुलुनु वेरुग जिज्ञास चेयदगिनवनि प्रतिपादिंपदलचि ‘तस्मिन् यद न स दन्वेषव्यम्' 'दानिलोपलनेदिकल दो अदि अन्वीषिंपदगुन'नि श्रुतिये समस्तमुनु समाधानिंचिनदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इच्चट आकाशशब्दमुनकु आसमन्तात् काशते इति आकाशः' अंतट प्रकाशिंचुनदि अनु व्युत्पत्ति निबट्टि परमात्मयनि अर्थमु, ब्रह्मपुरमनगा परब्रह्ममुनकु स्थानमैन शरीरमु. दहरमनगा सूक्ष्ममनि यर्थमु. शरीरमुनगल हृदयमनु पुंडरीकपु नडुम आकाशशब्दमुचे चॆप्पदगु ए परब्रह्ममुकलदो, दानिलोगल ऎनिमिदि गुणमुलनु कूड, विडिगा उपासिंपवलयुननि तात्पर्यमु. आ ऎनिमिदि गुणमुलने उपनिषत्तु. ईक्रिंदि विधमुगा छांदोग्यमुन निर्देशिंचिनदि. 'एष आत्मा अपहतपाप्मा, विजरो, वि मृत्युः, विशोकः, विजिघत्सः, अपिपासः, सत्यकामः, सत्यसंकल्पः'
+वेदार्थ संग्रहमु
+329
+</details>
+
 <details><summary>मूलम्</summary>
 
 यत्पुनरिदमाशङ्कितम्
@@ -132,6 +168,38 @@ title = "१० दहराकाशे विज्ञेयम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+But, since we hear in the śruti that space effects names-and-forms[^258_532] and we see in the Purusasukta[^258_533] that the puruşa or Person is the agent of the effecting of names-and-forms,[[P259]] we understand that the One whom we are to revere as the object of the commended inbuiry must be another than that Person who is synonymous with space,[^259_534] This kind of objection is only raised by people who have not studied the Veda and have not seen the śāstras.
+[^258_532]: 532. ChUp. 8, 14, 1 akašo vai nāma nāmarüpayor nirvähitā,
+[^258_533]: 533. RV. 10, 90, 6ff.
+[^259_534]: 534. This objection seems to be inspired by Sankara's ChUpBh. 8, 1, 1 antarākāśa ākāśākhyam brahma / akašo vai nama iti vaksyati, ff.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This objection can be raised only by those who have not studied the Veda (properly) and who have not seen the writings of those that have studied the scriptures.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+A further objection is raised by the opponent in connection with the section dealing with the meditation on Brahman, as seated in the heart: ‘Then in this city of Brahman there is the mansion of the subtle lotus.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+अनि. अपहतपाप्मत्वमु \= नशिंचिन पापमुकलवाडु (पावसंबंध मॆंतमात्रमु लेकपोवुट) विजरत्वमु (मुदुसलितनमु लेकपोवुट) विमृत्युत्वमु (मरणमु लेकपोवुट) विशोकत्वमु (दुःखमु लेक पोवुट) विजिघत्सत्वमु (आकलिलेकपोवुट) अपिपासत्वमु (दप्पिकलेक पोवुट) सत्यकामत्वमु (भोग्य-भोगोपकरण-भोग्यस्थानरूपमुलगु नित्यकाममुलु कलिगियुंडुट) सत्यसंकल्पत्वमु (अमोघमैन संकल्पमु कलिगियुंडुट) अनुनीयॆनिमिदि गुणमुलु वेरुग ब्रह्ममुतोपाटु उपासिंपदगुननु भावमुने 'तस्मिन्यदन्तस्त दन्वेष्टव्यम्' आ दहराकाशमध्यमुननेदिकलदो अदि अन्वेषिंपदगुननि चॆप्पबडिनदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ एतदुकंभवति - 'किंतदतविद्यते यदन्वेष्टव्यम्' इत्य- स्यचोड्यस्यतस्मिन् सर्वस्यजगतः स्रष्टृत्वम्, आधार-- त्वं, नियन्तृत्वंशेषित्वम्, अपहतपाप्मत्वादयो गुणाश्चविद्यनै इति परिहारः इति। तथाच वाक्यकार— वचनम्" तस्मिन् यदन इति कामव्यपदेशः" - इति। काम्यने इतिकामाः अपहतपाप्मत्वादयोगुणाइत्यर्थ ः॥
+अनुवादमु:- इदि चॆप्पबडिनट्लैनदि. 'एदि वॆदुकदगुनो अट्टि दच्चट एमुन्नदि?' अनु शंककु 'दानियंदि समस्त जगत्तुनकु संबंधिंचि सृष्टि नॊनर्चुट, आधारमैयुंडुट, नियमिंचुट, स्वामियैयुंडुट, अपहतपाप्मत्वमु मुन्नगु गुणमुलुनु कल व'नि परिहारमु (समाधानमु) अनि. कनुक) अट्ले वाक्यकारुनि वचनमुकूड ‘तस्मिन्दनः' (दानिलोपलनेमुन्नदो) अनुमाटचे 'काममुलु' निर्देशिंपबडुचुन्नवि. काम्य स्ते - कामिंपबडुचुन्नवि (कोरबडुचुन्नवि) कनुक, कामाः - अपहतपाप्मत्वमु मुन्नगु गुणमुलु_अनियर्थमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अस्याकाशस्य नामरूपयोर् निर्वोढृत्व(निर्वाहकत्व)श्रवणात् पुरुषसूक्ते पुरुषस्य नामरूपयोः कर्तृत्वदर्शनाच् चाकाशपर्यायभूतात् पुरुषाद् अन्यस्यान्वेष्टव्यतयोपास्यत्वं प्रतीयत इत्यनधीतवेदानाम् अदृष्टशास्त्राणाम् इदं चोद्यं यतस् तत्र श्रुतिर् एवास्य परिहारम् आह । 
@@ -168,6 +236,34 @@ title = "१० दहराकाशे विज्ञेयम्"
 कुछ भी रह नहीं सकता ।  
 यह प्रश्न का तात्पर्य है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+For the śruti itself. disposes of this objection there and then, and so does the Author of the Vakya.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For the Sruti itself gives the answer to this objection. So also the Vakyakara.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In this abides the subtle akasha.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- कामशब्दमुनकु भिन्न भिन्न स्थलमुललो भिन्न भिन्ना
+
+330
+वेदार्थ संग्रहः
+
+र्थमुलु चॆप्पबडिनवि. प्रस्तुतमुन कामशब्दमुनकु कोरबडु वट्टि गुण मुलनियर्थमु. सत्यकामःइत्यादि स्थलमुनंदु कामशब्दमुनकु भोग्य भोगोपकरण...भोग्यस्थानमुलनि यर्थमु. अकामहतस्यइत्यादि तैत्ति रीयवचनमुनंदलि कामशब्दमुनकु वांछलु लेक कोरिकलनियर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -226,6 +322,32 @@ title = "१० दहराकाशे विज्ञेयम्"
 सकलजगत्कारण होने से  
 द्यावापृथिवी इत्यादि सम्पूर्ण जगत् का आधार हैं,  
 सम्पूर्ण जगत् उनमें निहित है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The śruti reads: "What is there to be found in that tiny space within the lotus that is to be sought after and inquired into?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Sruti raises the question, “What is there within that small akasa that should be sought and that should be known?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+What is in that akasha must be searched out, must be investigated (Chan. 8:1:2)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ एतदुक्तं भवति-यदेतत् दहराकाशशब्दाभिधेयम्, निखिलजगदुदयविभवलयलीलं परंब्रह्म, तस्मिन्य दनर्हितम् अनवधिकातिशयम् अपहतपास्मत्वादिगुणा ष्टकम्, तदुभयमपि अन्वेष्टव्यं. विजिज्ञासितव्यम्....इति। यथाह ... 'अथय इहात्मानमनुविद्य प्रजस्त्यतांश्च सत्यान् कामांश्लेषां सर्वेषुलोकेषु कामचारोभवति' (छां.8-1-6)
+
+ल
+अनुवादमु:- ई क्रिंदि विधमुग चॆप्पबडिनट्ल गुचुन्नदि. 'दहराकाशम’नु शब्दमुचे बोधिंपदगिनदियु, सम स्त जगत्तु ल पुट्टुक, उनिकि, लयमु अनुवाटिनि. 'लील'गा कल्गिनदियुनैन येपर ब्रह्ममुकलदो अदियु; आ परब्रह्ममंदु पैकि कानराक अंतर्गत मैयुन्न —अपारमगु नतिशयमुतो कूडिन अपहतपाप्मत्वमु मुन्नगु गुणाष्टकमु; (ऎनिमिदिगुणमुल वृंदमु) अनु नीरॆंडुनु (अनगा परब्रह्ममु दानियंदुगल गुणाष्टकमु अनुनी रॆंडु नु) अन्वेषिंपदगियुन्नदि, विचारिंपदगियुन्नदि' —अनि. दीनिने यिट्लुचॆप्पिनाडु_‘इक इक्कड नॆव्वरु आत्मनु, सत्यमुलैन गुण मुलनु उपासिंचि वॆडलुदुरो वारिकि लोकमुलन्निंटियंदु नु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -304,6 +426,35 @@ title = "१० दहराकाशे विज्ञेयम्"
 कल्याणगुणों का ध्यान करना चाहिये । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^259_535] and in reply to this objection the śruti first asserts in "Not less vast than the main space is that tiny space contained in the heart,"[^259_536] that there are no limits to the vastness of the Supreme Person, here denoted by the word space, and that He sup- ports the entire Universe because He is the cause of the entire Universe,[^259_537] then, in "All desires are contained therein,"[^259_538]-i.e, "in Him are the eight qualities, culminating in satyasamkalpa,[^259_539] contained as in a treasury-the śruti wants to make it clear with the words apahatapāpmā satyakāmaḥ[^259_540] that the Supreme Person as well as these eight qualities are to be inquired into separately, and so states that "that which is in Him should be sought after;
+[^259_535]: 535. ChUp. 8, 1, 2.
+[^259_536]: 536. ChUp. 7, 1, 3 yāvān vā ayam ākāśās tävän eso 'ntarhṛdaya ākāśaḥ.
+[^259_537]: 537. ChUp. 8, 1, 3 sarvam tad asmin samahitam iti.
+[^259_538]: 538. ChUp. 8, 1, 5 asmin kämäḥ samähitāḥ.
+[^259_539]: 539. sc. those summed up 8, 1, 5.
+[^259_540]: 540. ChUp. 8, 1, 1
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+and answers thus "This akasa, which is within the heart, is as immense as the physical or material akasa, thereby indicating that Brahman, the Supreme Person, who is denoted by the word akasa, is of boundless splendour and is the cause and the support of the world. Then the Sruti proceeds to state: "In this, all auspicious qualities (kamas which are objects of desire) are established eternally. This self (atma) is untainted by evil,, has no old age, nor death, no sorrow, no hunger, nor thirst: it has all objects of desire and its will is irresistible. Thus, the eight qualities beginning with freedom from evil and ending with irresistible will are placed in it (namely, the akasa or Brahman). So, by saying that, in the same way as the Supreme Person is meditated on, the eight qualities of the Supreme Person, too, are to be separately known (and meditated on), the sruti itself has refuted this objection.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Here the term akasha stands for the material cause of the world and some other specific principle that dwells in it is held out as the goal of search and investigation. This akasha is said to evolve names and forms and in the hymn on the Purusha, Purusha is declared to be the architect of names and forms.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+स्वेच्छा संचारमुंडुनु.' अनि. (छां. 8-1-6)
+</details>
+
 <details><summary>मूलम्</summary>
 
 > तस्मिन् कामाः समाहिता  
@@ -342,6 +493,30 @@ title = "१० दहराकाशे विज्ञेयम्"
 इस दहराकाश परमात्मा में  
 जगत्स्रष्टृत्व जगदाधारत्व जगन्नियन्तृत्व जगत्स्वामित्व और अपहतपाप्मत्व इत्यादि कल्याणगुण रहते हैं । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"[^259_541] so the śruti itself refutes the entire objection.
+[^259_541]: 541. ChUp 8, 1, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+15% This is what it comes to:- "What is there within it that is to be sought?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In the present section, therefore, a principle, other than the Purusha, the latter being named akasha here, is represented as the object of meditation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ यः पुनः कारणस्यैवध्येयताप्रतिपादनप रेवाक्येविष्णोः अनन्यपरवाक्यप्रतिपादित परतत्त्वभूतस्य कार्यमध्ये- निवेशः, सः स्वकार्यभूततत्त्वसंख्यापूरणं कुर्वतः,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -404,6 +579,30 @@ title = "१० दहराकाशे विज्ञेयम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+§ 106. In other words: the objection raised with "what is there to be found that should be sought after" is refuted by the statement that in Him there reside his nature of being creator, substratum, controller and principal of the entire world, as well as his qualities apahatapapma etc Therefore the Author of the Vakya declares: tasmin yad antar iti kamavyapadeśaḥ "the words "that which is therein" refer to His desires," desire means: desired objects;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+To this question the answer is: "In Him (viz., the akasa) are qualities like being the creator and supporter of the world, the quality of being its controller, the quality of being one for whom the world exists, freedom from evil and the like. This is the refutation of the view held by the Vyomatitavadins. The Vakyakara, too, says: By "What is within it" the kamas are referred to. Kamas are those which are desired (i. e.) attributes like freedom from evil.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Now, this objection could emanate only from those who have not studied the Vedas and not met seers who have comprehended the Vedas. We judge so because the sacred text itself answers the objection and also the commentator, Vakyakara. To the question, ‘What is in that subtle, inner akasha which has to be searched out and investigated? (Chan. 8:1: 2)’ the answer is provided by the sacred text: ‘As extensive as this outer akasha is that inner akasha in the heart (Chan. 8:1:3)’. This brings out that the inner akasha by which the supreme Person is meant is of infinite immensity and is the cause and ground of the whole universe. Further the statement ‘In it are treasured the desires (Chan. 8:1: 5)’ explains that the eightfold perfection of attributes like freedom from sin, the power of fulfilling all desires and will, are treasured in that supreme Person named the ‘inner46 akasha’. Thus, just as the supreme Person is to be meditated upon, the eightfold attributes of’ the supreme Person are also to be made objects of distinct meditation. When the Shruti says, ‘What is in that is to be searched out, to be investigated (Chan. 8:1: 1)’, it is this meditation on the attributes that is commended. Thus all objections are answered by the sacred text itself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+331
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा च वाक्यकारवचनम् तस्मिन् यद् अन्तर् इति कामव्यपदेश इति । 
@@ -445,6 +644,29 @@ title = "१० दहराकाशे विज्ञेयम्"
 यहाँ शिवजी का प्रस्ताव तक नहीं है ।  
 
 श्रुति को उपर्युक्त अर्थ को बतलाने में तात्पर्य है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+ie, the qualities of being apahatapāpmā etc In other words: the Supreme Brahman, denoted by the words "tiny space", who creates, sustains and dissolves the entire Universe: that which is contained within that Supreme Brahman-sc His immeasurable transcendence and his eight qualities of being free from sin etc, should both be the objects of inquiry.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The real purport is the following:- That Brahman, which is referred to by the word Dahara Akasa (the small ether) and which, as a form of play, creates. maintains and dissolves the whole world and so also, the supremely wonderful eight qualities like freedom from evil which are within it, both these are to be sought and known.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The substance of the answer to the question ‘What is in that, which has to be searched out, to be investigated? ’ Is that in Brahman (represented here as the subtle space in the lotus of the heart) are found existing the perfect attributes like being the creator, the ground, the controller and the master of the whole world and the freedom from imperfections. The Vakyakara expresses himself to the same effect: “What is in that” means the desires’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+स्वलीलया जगदुपकाराय स्वेच्चावतारं, इत्यवगनव्यः| यथालीलया देवसंख्यापूरणंकुर्वतः उपेंद्रत्वं परस्यैवः यथाच सूर्यवंशोद्भव राजसंख्यापूरणं कुर्वतः परस्यैवब्रह्मणः दाशरथिरूपेण स्वेच्चान तारः, यथाचसोमवंश संख्यापूरणं कुर्वतो भगवतः भूभारावतरणाय स्वेच्छया वसुदेवगृहे 2वतारं. सृष्टिस्त्रलयप्रकरणेषु नारायण एव परमकारणतया प्रतिपाद्यते इति पूर्वमेवोक्तम् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -502,6 +724,30 @@ title = "१० दहराकाशे विज्ञेयम्"
 
 इस दहरविद्या से  
 शिवजी की नारायण से श्रेष्ठता सिद्ध नहीं होती ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+So the text continues: "Those who, here on earth, come to know the Spirit and the actualized desires shall find their desires fulfilled in all the worlds. "[^259_542][[P260]]
+[^259_542]: 542. ChUp. 8, 1, 6 atha ya ihātmānam anuvidya vrajanty etäms ca satyan kämän teşām sarvesu lokeşu kāmacāro bhavati,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Sruti says again, "Those who depart (from this world) after knowing this atmin (Brahman) and also its qualities-to them there is freedom to go about as they please in all the worlds.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By desires are meant what are desired. What are desired are the excellences of attributes, like the absence of imperfection.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- कारणमे ध्यानिंपदगुननि प्रतिपादिंचिन ('प्राणं मनसिसह करणैः' अनु पूर्वप्रदर्शितमगु अधर्वशिरो वाक्यमुन, नारायणुनि मात्रमे परतत्त्वमुगा निश्चयिंचिन नारायणानुवाकादि वाक्यमुलचे परतत्त्वमुगा निश्चयिंपबडिन श्री महाविष्णुवुनकु (ब्रह्मविष्णुरुद्रेंद्राःते सर्वेसं प्रसूय स्ते - ब्रह्म विष्णुवु रुद्रुडु - इंद्रुडु वीरंदरु पुट्टिंपबडुचुन्ना रनि) पुट्टॆडु वारगु ब्रह्मरुद्रादुल नडुम निर्देशमु चेयबडिनदि. इदि तन वलन पुट्टिन तत्त्वमुल (वस्तुवुल) संख्यनु पूरिंचुचुन्न आ भग वानुनकु लोकोपकारार्थमै तनलीलचे तानु कल्पिंचुकॊन्न स्वतंत्राव तारमेननि तॆलियदगियुन्नदि. ऎट्लुग लीलचे देवतलसंख्यनु पूरिंचुचुन्न परमात्मके 'उपेंद्रुनिगा (वामनुनिगा) अवतार मु. ऎट्लुग——सूर्यवंशमुन पुट्टिन राजुलसंख्यनु पूरिंचुचुन्न आ परब्रह्ममुनके श्रीरामचंद्रुनिगा स्वेच्छावतारमु (तनयिच्छ चे कल्पिंचुकॊन्न अवतारमु). ऎट्लुग सोमवंशमुन (चंद्र वंशमुन) पुट्टिन राजुलसंख्यनु पूरिंचुचुन्न आ भगवानुनके भू भारमुनु तॊलगिंचुटकै स्वसंकल्पमात्रमुचे वसुदेवुनियिंट कृष्णुनिगा अवतारमु. सृष्टिनि, प्रलयमुनु बोधिंचुनट्टि प्रकरण मुलंदु श्रीमन्नारायणुडे परमकारणमनि मूलकारणमनि) प्रति
 </details>
 
 <details><summary>मूलम्</summary>

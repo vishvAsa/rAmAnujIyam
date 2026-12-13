@@ -78,6 +78,39 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 103. Moreover, this Person-with whom no equal or superior can co-exist, as witness the above text "no one is master to Him-is first declared to be cf in the same section "subtler than the subtle"[^257_518]-the sovereign of the Om syllable, which is the matrix of the Vedas it is its beginning and end, inasmuch as He is denoted by the A that constitutes the radical element of Om,[^257_519] Then, after this declaration is made, it is said that this Person is to be worshipped as dwelling in the space contained within the Little Lotus.
+[^257_518]: 518. SvetUp. 3, 10: This reference to His subtlety is made to facilitate the transi- tion to the discussion of the OM syllable, which, as will be shown, is the subtlest entity to which the entire Veda can be reduced.
+[^257_519]: 519. For this passage cf. MahānārUp. 10, 8 yo vedadau prokto vedante ca pratisthi- tah/tasya prakṛtilinasya yah parah sa mahesvaraḥ.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Only Siva existed", everything should be interpreted (as before) (i. e.) Siva refers to Narayana. Further, in the Anuvaka (section) which begins with (Ambhasyapare) "In the boundless water (i. e.) (the ocean) the Purusha is described as One who is without an equal or a superior in "No one rules over Him". The same Purusha is described in the Anuvaka or section beginning with "He is subtler than the atom" and is called "Maheswara" who is signified by the syllable a (3) which is the origin (prakriti) of pranava (the syllable aum (3), which, in turn, is the origin of the Veda, being both the beginning and the end thereof. The Anuvaka then prescribes the meditation of the Purusha as existing within the ether (akasa) of the lotus-like heart. This is the meaning:- Of all the Vedas, the syllable aum (pranava) is called the origin. Of pranava, too, the origin is the syllable a (). The Veda which is an evolute from pranava has (namely, pranava).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Then what is the purport of the passage in question? The discourse runs thus: In the beginning of the section it is said, ‘Knowing only him, one passes beyond death. There is no other way (Sve. 6:15)’. The knowledge of the Purusha is stated to be the means for immortality and nothing else is said to lead to that goal. Then beginning with ‘Other than whom there is none that is great (Sve. 3: 9)’ and ending with ‘By that Purusha is all this filled (Sve. 3: 10) the discourse explains the greatness of the Purusha beyond all else. Then the text ‘Tatah yaduttarataram’ occurs. It means: Because the Reality, the Purusha, is great beyond all else, therefore (tatah) that same great Purusha, which is formless and stainless, is such that those who know it become immortal and others sink into sorrow. Thus knowledge of that Purusha is the road to immortality and nothing else is. The opening declaration is brought to a reasoned conclusion. On any other interpretation, the (two) opening propositions would be nullified. And again, as this Purusha is pure, texts like ‘Eternal Shiva, imperishable (M.B.)’ describe him as Shiva. In the present text also Shiva signifies the Purusha. In the further sentence, ‘This Purusha is the great Lord, the initiator of sattva (Sve. 3:12)’ the ground for designating him ‘Shiva’ is stated. On the same principle other passages like ‘There was no being or non-being, Shiva alone existed (Sve. 4:18)’ must be explained.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- तैत्तिरीयोपनिषत्तुलोनि नारायणप्रश्न मंदलि - ‘अंभस्यपारे भुवनस्यमध्ये' अनि यारंभिंचियुन्न मंत्रमु लन्निंटिकि प्रधानमुग प्रतिपादिंपदगु तत्त्वमु श्रीमन्नारायणु डेननियु, आयने 'पुरुषशब्दमु चेकूड निर्देशिंपबडिनाडनियु, आयन कंटॆ वेरगु परतत्त्वमेदियु लेदनियु, शिव-शंभु-हिरण्यगर्भादि शब्दमुलन्नियु आ नारायणुवे मुख्यमुग बोधिंचुचुन्न वनियु, आयने सर्वकारणमनियु-आयननुंडि पुट्टि आयनकु 'विभूतुलैन '
+वेदार्थ संग्रहमु
+323
+
+ब्रह्मरुद्रादुलु 'कार्यमैनवारु' (पुट्टिनवारु) कनुक वारिनिकाक, कारणमैन श्रीमन्नारायणतत्त्वमे ध्यानिंपदगियुन्नदनि सविस्तर मुग नारायणानुवाक तात्पर्यमुनु निरूपिंचि, इप्पुडु भगव द्रामानुजुलुइदेयनुवाकमुनगल— 'यो वेदादौ स्वरः प्रोक्तः वेदा नेषुप्रतिष्ठि तः, तस्यप्रकृतिलीनस्ययः परस्समहेश्वरः॥' अनु मंत्रमुचे प्रतिपादिंपबडु महेश्वरुडुकूड श्रीमन्नारायणुडे ननि निरूपिंचुचुन्नारु. वेदादियंदुनु चिवरनु प्रणवमनि पिलुवबडु 'ॐकार' स्वरमु संपुटीकरिंपबडुनु. वेदान्तमुल यंदी प्रणवमे ब्रह्मस्वरूपमुगनु, ब्रह्ममुनकु बोधकमुगनु निरूपिंपबडिनदि. ई प्रणवमुन अ.उम् अनु मूडक्षरमुलुन्नवि. ध्यानदशयंदु सम स्त वेदमु प्रणवमंदुलीनमगुनु. अ+ उ +
++ म् अनु मूडक्षरमुललोनि चिवरिदगु मकारमु उकारमुलोनु, उकार मु अकारमुलोनु लयमैपोवुनु. इक मिगिलिनदि 'अकारमु’. इदिये वेदमूलमगु प्रणवमुनकुकूड मूलमु. दीनिकंटॆ परुडै वाच्यु डुगा (अनगा बोधिंपदगियर्थमुगा) नुन्नवाडे श्रीमन्नारायणु डु. आयनके परमेश्वरुडनि कूड व्यवहारमु अनि पैमंत्र तात्प र्यमुने भगवद्रामानुजुलु पूर्वमुचूपबडिन मूलग्रंथमुन निरूपिंचिनारु. इप्पुडु अकारबोध्युडु श्रीमन्नारायणुडनु विष यमुनु, अकारमे अन्निटिकि मूलमनु विषयमुनु सप्रमाणमुग निरूपिंचुचुन्नारु.
+-
+
+मू॥ यथोक्तं भगवता-
+</details>
+
 <details><summary>मूलम्</summary>
 
 किंच 
@@ -104,6 +137,24 @@ title = "०८ यः परस् स महेश्वरः"
 सम्पूर्ण वेदों का मूलकारण प्रणव है, 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^257_520] The meaning is as follows: the Om syllable is the matrix of the entire Veda, and the A is the matrix of the Om syllable.
+[^257_520]: 520. MahānārUp. 10, 7 dahram vipäpmam varam vesmabhutam yat pundarikam puramadhyastham / tatrapi dahram gaganam visokam tasminn anyat tad upäsitavyam; with which compare the daharavidyä, ChUp. 8, 1, 1.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'अहं कृत्स्नस्यजगतः प्रभवस्त्रलयस्तथा| मत्त ः परतरंनान्यत् किंचिदस्ति धनंजय॥'
+
+(श्रीगीत. 7.6)
+
+'अक्षराणामकारोस्मि' इति. 'अइतिह्म' इतिच श्रुते॥
+324
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 अयम् अर्थः सर्वस्य वेदजातस्य प्रकृतिः प्रणव उक्तः ।  
@@ -120,6 +171,32 @@ title = "०८ यः परस् स महेश्वरः"
 <details><summary>नीलमेघः</summary>
 
 प्रणव का मूलकारण अकार है,  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The Veda-a transforma- tion of the Om syllable is dissolved in the Om which is its own matrix, and the Om being a transformation of the A is dissolved in the A which is its own matrix.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+syllable a () is Maheswara. [[149]] obtained the form of its origin He who is expressed by the which is the origin of pranava He who is denoted by the syllable a which is the origin of all words that are expressive and who is also the origin of all things denoted by words-He is Narayana. The Bhagavan has said the same following):- (in the "I am the origin of all the world and, likewise, of its dissolution. Dhananjaya, there is nothing else that is above me". Bhagavad Gita 7-6 & 7). "Of all syllables, I am the syllable a", Ibid (10-33).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Again, in this section of the Upanishad, which speaks of the Purusha, as one ‘over whom no one rules’ meaning that it is impossible even to imagine any other being either as equal or superior to the Purusha, and as ‘subtler than the subtlest’, he, the Purusha is further on described as the supreme Godhead as he is denoted by the letter ‘A’ which is the root of the pranava, which in its turn is the seed of the Vedas, being the foundation as well as the fruition of the Vedas; and the meditation on him is advocated as dwelling in the akasha in the centre of the subtle lotus of the heart.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'अकारोवै सर्वावाक्' इतिच वाचकजातस्य अकारप्रकृति - त्वं,' वाच्यजातस्य ब्रह्मप्रकृतित्वंच सुस्पष्टम्| अतः बहणः अकारवाच्यताप्रतिपादनात् अकारवाच्यो नारायणएव म हेश्वर इति सिद्धम्|
+
+ना
+अनुवादमु:- भगवानुडगु श्रीकृष्णुनिचे निट्लुचॆप्पबडिनदि. - 'ओ धनंजया! ने नीसमस्त जगत्तुनकु पुट्टुक मरियु लयमु. कंटॆ श्रेष्ठमैनदि वेरॊकटिलेदु.' ‘अक्षरमुललो अकारमु नै युन्नानु' (श्रीगीत. 10–33). 'अकारमनगा ब्रह्ममु' अनि वेदमु कूड नॊडुवु चुन्नदि. 'अकारमे समस्त वाक्कु (शब्दमु)' अनियुनु शब्दसमुदा यमु अकारमे प्रकृतिगा (मूलमुगा) कलदनियु, अर्थसमुदाय मंतयु परब्रह्ममे प्रकृतिगा कलदनियु विशदमगुचुन्नदि. कनुक ब्रह्ममु अकारमुचे प्रतिपादिंपदगिनयर्थमनि प्रतिपादिंचुट वलन नारायणुडे महेश्वरुडनि सिद्दिंचुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -141,6 +218,18 @@ title = "०८ यः परस् स महेश्वरः"
 प्रणव से उत्पन्न होने वाले वेद प्रणव में लीन होते हैं,  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Narayana is that which is denoted by the syllable a, for the Sruti says "A is Brahman".
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+पादनपरेण
+मू॥ तस्यैव ‘सहस्रशीर्षं देवम् ' इति केवलपरतत्त्व विशेषप्रति नारायणानुवाकेन सर्वस्मात् परत्वं प्रपंचितम् । अनेन अनन्यपरेण प्रतिपादितमे पर तत्त्वम् अन्यपरेषु सर्वेषु वाक्येषु केनापिशब्देन प्रदीय मानं तदेवेति अवगम्यते इति... शास्त्र दृष्ट्यातूपदेशो वाम देववत् ' इति सूत्रकारेण निर्णीतम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रणवविकारो वेदः स्वप्रकृतिभूते प्रणवे लीनः । 
@@ -159,6 +248,20 @@ title = "०८ यः परस् स महेश्वरः"
 
 अकार से उत्पन्न होने वाला प्रणव भी  
 अपने कारण अकार में लीन हो जाता है ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+All words have the syllable a as their origin, for it is said "All speech is the syllable a".
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- आ श्रीमन्नारायणुनके 'सहस्र शीर्षं देवम् 'अनन्त शिरस्सुलुगल देवुनि' अनि केवलमु विशिष्टमगु परतत्त्व मुनु मात्रमे प्रतिपादिंचुलक्ष्यमुगल नारायणानुवाकमुचे, अंदरिकंटॆ श्रेष्ठत्वमे विस्तरिंपबडिनदि. इतरमुनु बोधिंपनि यी नारायणासुवाकमुचे प्रतिपादिंपबडिनदे परतत्त्वमु, इतरमुल बोधिंचु वाक्यमुलन्निटियंदुनु एशब्दमुचेतनैननु स्फुरिंचुन ददियेननि (नारायणुडनु परतत्त्वमेननि तॆलियुचुन्नदि अनि —
+
+वेदार्थ संग्रहमु
+325
 </details>
 
 <details><summary>मूलम्</summary>
@@ -191,6 +294,24 @@ title = "०८ यः परस् स महेश्वरः"
 इन दोनों मूलकारणों में  
 वाच्य-वाचक-भाव-सम्बन्ध है ।  
 सर्वशब्दकारण अकार वाचक है,  सर्ववाच्यकारण नारायण उसका वाच्यार्थ है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Now, the One who is the para of, (i.e the object denoted by) the A which is the matrix of the Om,[^257_521] that One is the sovereign Lord.
+[^257_521]: 521. MahānārUp. 10, 8 cited above: tasya prakṛtilinasya yaḥ paraḥ sa makešvaraḥ.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+That all things expressed or denoted by words have Brahman as their origin is evident.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'शास्त्र दृष्ट्यातु उपदेशो वामदेववत्' अनुसूत्रमुचे बादरायणुडु निर्णयिंचुचुन्नाडु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -246,6 +367,23 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Consequently, the Nārāyaṇa who is denoted by the A which is the matrix of all denotative words, and who is the matrix of all the objects denoted by those words, is the sovereign Lord: this is the meaning.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So since the syllable a denotes Narayana, it follows that Narayana is the Maheswara (referred to in this Anuvaku and not Siva).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु :- 'शास्त्र दृष्ट्यातूपदेशो वामदेववत्' (ब्र. सू. 1-1-31) अनुसूत्रमुनकिदि संग्रहतात्पर्यमु. कौषीतकी ब्राह्मण मुन ‘प्रतर्दनविद्य’यंदु 'प्रतर्दनोहमै दैवोदासि रिंद्रस्य प्रियंधामोपजगाम, युद्धे न चपौरुषेणच' (दिवोदासुनि कुमारु डगु प्रतर्दनुडनुवाडु 'पौरुषवंतमगु युद्धमुनु निमित्तमुग चेसिकॊनि इंद्रुनि प्रेमास्पदमगु निवासमुनकु वॆळ्ळॆनु) अनि यारं भिंचि—'वरं वृणिष्व' (वरमु कोरिकॊम्मु) अनि यिंद्रुडु पलिकिन माटकु प्रतर्दनुडु_‘त्वमेवमेवरं वृणीष्व, यंत्वंमनुष्याय हिततमं मन्यसे' (नीवे मनुष्युनकु एदि मेलुनु चेकूर्चुनो
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं भगवता
@@ -278,6 +416,28 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+As the Venerable Lord has said: "I am the origin and the dissolution of the entire Universe: there is nothing more supreme than I am.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Its explanation is as follows: The root of all the Vedas is said to be pranava, the sacred syllable ‘Aum’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वरमुनु कॊरुकॊम्मु) अनि बदुलु पल्कॆनु. अंत इंद्रुडु 'मामु पास्व' (नन्ने उपासिंपुमु) अनि पल्कॆनु. इच्चट इंद्रुडु तननु पासिंपुमनियुपदेशिंचुट शास्त्रदृष्टिनि हेतुवुग चेसिकॊनियेकानि 7व लमु इतर प्रमाणमुलवलन कल्गिन आत्मावलोकनमुचे कादु. इच्चट शास्त्रदृष्टियनगा शास्त्रमूलमगु योगदृष्टियनि अर्थमु. अनगा 'एष सर्वभूतांतरात्मा अपहतपाप्मा दिव्योदेव एकोनारायणः ' इत्यादि शास्त्रमुचे श्रीमन्नारायणुडे सर्वांतर्यामियनि यॆरिगिन वाडु कनुक इंद्रुडु 'शास्त्र दृष्ट्या \= शास्त्रमूलमगु योगदृष्टितो; उपदेशः \= -\= उपदेशिंचिनाडु. अनगा नन्नुपासिंपुमु (नालोनि श्री मन्नारायणुनुपासिंपुमु अनिचॆप्पिनाडु. ऎट्लनगा वामदेव वत् _ वासुदेवुडॆट्लुग पर ब्रह्ममु सर्वांतर्यामियनियॆरिगि तन यंदुनु श्रीमन्नारायणुडु (परब्रह्ममु) न्नाडनि गुर्तिंचि ‘अहंमनुरभवम् सूर्यश्च' (नेनु मनुवु, सूर्युडु अयितिनि) अनि पलिकिनाडु. अट्ले नन्नु फासिंपुमनि यिंद्रुडनुट तनयंदु परब्रह्मनूत्मगा नुन्नदनु शास्त्रदृष्टितोने अनि सूत्रतात्पर्यमु.
+!
+
+11
+326
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 "अ इति ब्रह्मे"ति च श्रुतेः ।  
@@ -303,6 +463,27 @@ title = "०८ यः परस् स महेश्वरः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^257_522] I am the A among the letters etc[^257_523] On the authority of the śruti "the A is Brahman",[^257_524] and "the A is[[P258]] the entire language,"[^258_525] it is very clear that the A is the matrix of all denotative words and that Brahman is the matrix of all things denoted by words.
+[^257_522]: 522. BhG. 7, 6cd-7ab.
+[^257_523]: 523. BhG. 10, 33.
+[^257_524]: 524. AitA. 2, 3, 8 (ad finem) a iti brahma,
+[^258_525]: 525. Aitär. 2, 3, 6 (ad finem) akāro vai sarvā vāk.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The root of pranava is the sacred letter ‘A’. The whole of the Veda, being the modification of pranava, is resolved into pranava, its cause.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+दीनिनिबट्टि इंद्रादिपदमुलन्नियु नारायण बोधकमुलेननि स्पष्ट मगुचुन्नदि. ईयभिप्रायमे मूलग्रंथमुन स्पष्टपरुपबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 > अकारो वै सर्वा वाग् 
@@ -326,6 +507,17 @@ title = "०८ यः परस् स महेश्वरः"
 अकार एवं सर्व शब्दों में अभेद  
 कहा गया है । 
 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Pranava, the modification of the letter ‘A’, is resolved into its cause ‘A’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ तदेतत् परंब्रह्मक्वचित् ब्रह्म शिवादिशङ्ञावगतमिति केवलब्रह्म शिवयो॥ न परत्व प्रसंगः॥ अस्मिन् अनन्य. पठे अनुवाके तयोरिंद्रादितुल्यतया तद्विभूतित्व- प्रतिपादनात् । क्वचित् आकाश प्राणादिशब्देन परं ब्रह्माभि... हिठम् इति भूताकाशपाणादेः यथानपरत्वम् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -360,6 +552,23 @@ title = "०८ यः परस् स महेश्वरः"
 हृदयकमल के मध्य में  
 विद्यमान आकाश के अन्दर रहने वाले परब्रह्म का उपासन ही दहरविद्या है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Therefore, the assertion that Brahman is denoted by the A proves that Narayana, who is denoted by the A, is the sovereign Lord.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He who is named by that ‘A’ which is the root of pranava, is the supreme God. The root of all names is ‘A’ and the root of all entities, that bear those names, is Narayana. This Narayana, who is the root of all entities named by the expression which is the root of all names, is the supreme God.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- अट्टि यी पर ब्रह्ममु कॊन्नि चोटुलंदु ब्रह्म -शिवुडु मुन्नगु शब्दमुलचे तॆलियबडिनदि कनुक, केवलमु ब्रह्म, शिवुडु अनु वीरिरुवुरकु परत्वमॆंतमात्रमु कलुगदु. केवल नारायणत त्त्वमुनुमात्रमे प्रतिपादिंचु यी नारायणानुवाक मुन वारिरुवुरुनु (ब्रह्म-शिवुलु) इंद्रादुलतो समानमुग भग वद्विभूतुलुगा प्रतिपादिंपबडिनारु. कॊन्नि चोटुलंदु आकाशमु - प्राणमु मुन्नगु शब्दमुचे परंब्रह्ममु बोधिंपबडिनदिकदायनि पंचभूतमुललोनि आकाशमुनकु प्राणमु मुन्नगुवाटिनि बोधिंचु शब्दमुचे परब्रह्ममु चॆप्पबडिनप्पटिकिनि भूताकाशमु मुन्नगुनवि परत्वमुनु पॊंदनट्ले (ब्रह्म-शिवादुलुनु) अनि यॆरुगवलयुनु.
 </details>
 
 <details><summary>मूलम्</summary>

@@ -32,6 +32,30 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 अनेक सूरिगण विद्यमान हैं । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 128. On the authority of the statement in the śruti tad Visnoh para- mam padam that the suris always regard the supreme residence of Visnu the Supreme Brahman, we know that there is a class of beings of perfect knowledge who have the gift of regarding at all times.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In "That supreme abode of Vishnu etc.," it is stated that the Suris are always gazing at it. From the words "always gazing", it is learnt that there are certain beings with perfect knowledge or wisdom whose vision is eternal.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The statement, ‘The enlightened seers always see the supreme abode of Vishnu’ meaning that the supreme abode of the Brahman is always seen by the enlightened seers, implies that ‘ there are some endowed with complete knowledge, who always see.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:_ 'परिशुद्धमनोग्राह्युडुनु, सर्वप्राणधारकु
+402
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्विष्णोः परमं पदम् (सुबा.उ.५) इति विष्णोः परस्य ब्रह्मणः परं पदं सदा पश्यन्ति सूरय इति वचनात्सर्वकालदर्शनवन्तः परिपूर्णज्ञानाः केचन सन्तीति विज्ञायते ।
@@ -116,6 +140,18 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 यह शंका उपस्थित होती है।
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+The words may be interpretted to mean either "Those who are suris gaze always" or "Those who always gaze are suris”.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+.
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 ये सूरयस्ते सदा पश्यन्तीति वचनव्यक्तिः, ये सदा पश्यन्ति ते सूरय इति वा ।
@@ -141,6 +177,30 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 ये तीनों अर्थ प्रतिपादित होते हैं,  
 यह तीनों अर्थ प्रमाणान्तर से अवगत नहीं हैं  
 इसलिये यहाँ सर्वविशेषण-विशिष्ट एक परम स्थान का विधान माना जाता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The specification of the statement is either that those who are suris regard it, or that those who regard it are sūris. -But in neither case more than one guna can be enjoined.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In both cases, it cannot be said that the sentence cannot be considered as declaring more things than one.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The sentence may be construed either as, ‘Those who are enlightened seers, always see’, or as ‘Those who always see are enlightened seers.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+डुनु, भास्वर स्वरूपुडुनु, अप्रतिहतसंकल्पुडुनु, आकाशमुवलॆ सूक्ष्मस्वच्छस्वरूपुडुनु, समस्त जगत्तुनु कर्ममुगा कलवाडुनु " परिशुद्धमुलगु भोग्यभोगोपकरणादुलु कलवाडुनु,
+कलवाडुनु, अप्राकृत गंधमु-अप्राकृतरसमु कलवाडुनु, ई समस्त कल्याणगुणजात मुनु परिग्रहिंचिनवाडै, (परिपूर्णेश्वर्युडुकनुक) पलुककुंडु वाडुनु, (समस्त काममुलु पॊंदिनवाडुकनुक) काममुलंदु आद रमुलेनिवाडुनु (अयिनवाडु परमात्म) (छां. 3-14-2) 'कुसुंभ वर्णयुतमगु वस्त्रमु' (बृ. 4-3-6) मुन्नगुनवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -185,6 +245,32 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 इस सूत्र से बतलाया है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+-That is not true here, because all gunas have not been established: [[699|698]] the supreme residence that is qualified by all gunas is enjoined;
+[^284_698]: 698. KMS. 1, 4, 9; the problem is as follows: in the above declaration, however read, two different statements are found: they see that supreme place, and: they are sūris, by which different gunas are 'enjoined'; now in the case where the karman "act" has already been established by another declaration, another subsiduary declaration may describe only one guna, since otherwise there is vakyabheda "syntactical discontinuity": prapte karmany anekavidhane vakyabhedapatteḥ (MNPr. § 33, which quotes Kumārila, TantrV. 2, 2, 6 ab. prapte karmani naneko vidhātum sakyate gunah "when the acts has been established elsewhere not more than one guna can be enjoined"). There is another case, which R. envisages, where more than one guna is allowed, viz. in a visistavidhi "injunction of an act as being further specified", (MNPr. § 12) for which the quoted. KMSūtra provides. as witness the Sutra: "When the gunas are not laid down by another sentence, the Sacrifice as well as its Accessories are enjoined by the same statement;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Since these things cannot be proved by any other pramana than the sruti, in this passage, three things are declared as existing; the suris who are eternal; their vision, and the Supreme Abode which has them both or, in other words, the Supreme Abode qualified by the suris and their gaze is here declared to exist, as it has not been established elsewhere (aprapta) or by other pramanas. (The sage Jaimini) says in his Purva Mimamsa: "If they are not taught elsewhere, the ancillary aspects of a rite mentioned along with the performance of the rite itself should be considered as also prescribed, because they are inseparable from the rite itself. " For example, in vidhis enjoining the rite like "The offering made to Agni shall be in eight potsherds," both the rite itself and the ancillary features of the rite (like the potsherds) and the god Agni, which have not been established elsewhere should be considered as prescribed; (ie) what is ordained is the rite ! [[7]] of [[196]] all their qualified by all ancillary features 80 also here there is nothing inappropriate in saying that the Supreme Abode of Brahman is declared to exist with Suris gazing at it always," because they have not been established elsewhere or otherwise.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): Now, on either interpretation, the proposition is taken as embodying two different assertions.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ‘वेदाहमेतम्' इत्यादि श्रुतुलचे अस्त्राकृत रूपमु, ‘नीलतोयद' इत्यादिश्रुतिचे नीलमेघश्यामलत्वमु, “मनो मय्य' इत्यादिश्रुतिचे कल्याणगुणमुलु, महारजतम्' इत्यादि श्रुतिचे महार्ट् (अमूल्य) वस्त्रधारित्वमु अनुनवि तॆलियुचुन्नवि. मू॥ 'अ स्येशाना जगतो विष्णुपत्नी' 'हिश्चते लक्ष्मीश्चपत्न्यौ' (पु. सू.) तद्विष्णोः परमं पदं सदापश्यन्ति सूरयः' 'क्षयंत मस्य रजसः पराके' 'यदेशमव्यक्त मनंतरूपं विश्वं पुराणं तमनः परस्तात्' 'यो वेदनिहितंगुहा - यां परमेव्योमन्' 'योऒन्य अध्यक्षः परमेव्योमन्: इत्यादिश्रुतिशतनिश्चितो 2यमर्थ 1
+
+अनुवादमु:- 'ई समस्त जगत्तुनकु नियामकुरालुनु विष्णु पत्नि यु' 'भूदेवियु लक्ष्मियु नी पत्नुलु' 'आविष्णुवुयॊक्क सर्वोत्कृष्टमगु स्थानमुनु विद्वांसुलॆल्लप्पुडुनु दर्शिंचु चुन्नारु.' 'ई रजोगुणमुनकावल निवसिंचुचुन्न वानिनि' 'एदि अद्वि तीयमु इंद्रियमुलकु गोचरिंपनिदियु, अनेक रूपमुलुकल विश्वमे शरीरमुगा कलदियु, अनादियु, तमस्सुनकावलनुन्न दियु (अगुपरब्रह्ममु)' (महा. ना. 5) अप्राकृताकाशमनि पिलुव
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं तद्गुणास्ते विधीयेरन्नविभागाद्विधानार्थे न चेदन्येन शिष्टाः (पू.मी.सू.१.४.९) इति । 
@@ -224,6 +310,26 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+because of their being mixed up in the Injunctive word, but not when the act is set forth by another statement. "[^284_699] Even as in the injunction of an act, e.g yad agneyo 'ṣṭakapalo.... bhavati,[^284_700] an act is enjoined that is qualified by all gunas or accessories because neither act nor gunas have yet been established: similarly our śruti propounds the supreme residence of Visnu that has not yet been established as being always regarded by the sūris: so there is no contradiction.
+[^284_699]: 699. KMS. 1, 4, 9.
+[^284_700]: 700. yad agneyo 'stakapalo ('māvāsyām paurṇamāsyām cäcyuto) bhavati (suvar- gasya lokasyābhijityai), adduced as an instance in case by Sabara ad 1, 4, 9, to whose commentary I may refer; the reference is TaittS. 2, 6, 33.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That is not a correct view, as every proposition must embody a single assertion.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+403
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा यदाग्नेयोऽष्टाकपालः (तै.सं.२.६.३.४) इत्यादिकर्मविधौ  
@@ -252,6 +358,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 यह श्रुति करती है ।  
 ऐसा मानने पर कोई विरोध उपस्थित नहीं होता ।  
 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): As all the contents of the proposition are not established otherwise than by this proposition, we have to interpret it as affirming the transcendent realm, as characterised by all else, which the proposition itself puts forward.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+बडु परमपदमुननुन्न परमात्मनु ऎव्वडॆरुगुनो' (तै. 21) 'ऎव्वडी समस्तमुनकु नियामकुडो आ परमात्म परमपदमुन सुन्नाडु' 'आ 'परब्रह्ममे भूतभविष्यत्प्रपंचमु शरीरमुगा कलदै परमव्योममनि पिलुवबडु नाशरहितमगु परमपदमुन नुन्नदि' (महा. ना. 2) मुन्नगु वंदलादि वेदवचनमुलचे नी विष यमु निश्चयिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -342,6 +459,19 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 वेद आदि शास्त्र का वैशिष्ट्य सिद्ध होता है ।
 </details>
 
+<details><summary>rAghavAchAr</summary>
+
+(Such an interpretation is not uncommon in Vedic exegesis) For instance, it is said, ‘Its attributes are affirmed as there is no division in affirmation, provided they are not taken over from other sections (Mi. 1:4:9)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पैनिपेर्कॊनबडिन श्रुतुलन्नियु 'परमव्योम' मनि पिलुवबडु भगवन्नि वासस्थानमगु परमपदमुनु प्रतिपादिंचु चुन्नवि.
+
+मू॥ 'तद्विष्णोः परमंपदम्' इति, विष्णोः परस्य ब्रह्मणः परमं पदं—' सदापश्यन्ति सूरयः' इतिवचनात् सर्व कालदर्शनवन्तः परिपूर्णज्ञाना। केचनसंति इतिज्ञायते ये सूरयः ते सदापश्यन्ति इतिवचन व्यक्तिः, ये सदा सश्यंति ते सूरयः इतिवा |
+</details>
+
 <details><summary>मूलम्</summary>
 
 करणमन्त्राः क्रियमाणानुवादिनः स्तोत्रशस्त्ररूपा जपादिषु विनियुक्ताश्च प्रकरणपठिताश्च अप्रकरणपठिताश्च स्वार्थं सर्वं यथावस्थितमेवाप्राप्तमविरुद्धं ब्राह्मणवद्बोधयन्तीति हि वैदिकाः । 
@@ -360,6 +490,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 <details><summary>नीलमेघः</summary>
 
 गाये जाने वाले मन्त्रों के द्वारा देवता इत्यादि गुणवान पदार्थों के गुणों का वर्णन करना **स्तोत्र** कहलाता है ।
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In the injunction concerning ‘agneya’ ritual of the nature of ‘astakapala’ the ritual is enjoined, with all the particulars, specifically mentioned only by the injunction itself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ‘अदि विष्णुवुयॊक्क परमस्थानमु' अनि पर ब्रह्ममगु विष्णुवुयॊक्क परमपदमुनु (अत्युत्कृष्टस्थानमुनु) 'सूरुलॆप्पुडुनु चूचुचुन्नारु' अनिचॆप्पुटवलन ऎल्ल वेळलयं दुनु भगवद्दर्शनमु कलवारुनु, परिपूर्णमैन ज्ञानमुकलवारुनु अगुकॊंदरु (अनंत-गरुड-विष्वक्सेनादुलु) कलरनि तॆलियुचुन्नदि. ऎव्वरु ‘सूरु’लो (परिपूर्णमैन ज्ञानमुकलवारो) वारु ऎल्लप्पुडु दर्शिंचुचुन्नारनि शब्दस्वरूपमु. लेदा, ऎव्वरु ऎल्लप्पुडु दर्शिं चुचुन्नारो वारु “सूरुलु' (परिपूर्णज्ञानुलु) अनि कूड.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -382,6 +523,19 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 उन मन्त्रों के द्वारा गुणवान देवता आदि पदार्थों के गुणों का वर्णन करना **शस्त्र** कहलाता है ।  
 स्तोत्र के काम में आने वाले मन्त्र **स्तोत्र**  
 तथा **शस्त्र** के काम में आने वाले मन्त्र शस्त्र कहलाते हैं ।
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The ritual in the specifically characterized mode, is prescribed.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- 'तद्विष्णोः ' इत्यादि श्रुतिचे परमपदमुतोपाटु, आ परनुपदमुनु निरंतरमु दर्शिंचु अनंत-गरुड-विष्वक्सेनादि नित्यासंकुचिज्ञानुलगु परमपथवासुलु कलरनिकूड तॆलियुचुन्नदि.
+404
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -434,6 +588,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 [[२९२]]  
 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Similar is the situation in this passage which asserts the existence of the supreme abode of Vishnu as being perpetually seen by the enlightened seers.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ उभयपक्षे ऒपि अनेक विधानं न संभवति इतिचेत्, न अस्त्राप्तत्वात् सर्वस्य, सर्वविशिष्टं परमं स्थानं विधि- यते। यथोक्तं-'तद्गुणास्तु विधियेरन् अविभागाद्विधा. नार्थे नचेत् अन्येनशिष्टाः' (जै.सू. 1-4-9) इति. ‘यथा आग्नेयोष्टा कपालः' इत्यादि कर्मविधौ कर्मणोगुणा- नां च अप्राप्त त्वेन सर्वगुणविशिष्टं कर्म विधीयते. तथा अत्रापि सूरिखिः सदादृश्यत्वेन विष्णोः परं स्थान मप्राप्तं प्रतिपादयति इतिन कश्चिद्विरोधः|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -507,6 +672,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 वे नित्यसुरि ही हो सकते हैं, मुक्त नहीं ।  
 </details>
 
+<details><summary>rAghavAchAr</summary>
+
+There is no contradiction in the method of interpretation adopted.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+1
+</details>
+
 <details><summary>मूलम्</summary>
 
 नेयं श्रुतिर्मुक्तजनविषया - तेषां सदादर्शनानुपपत्तेः ।
@@ -573,6 +749,36 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+According to the Mimamsakas, the mantras which are kara- nas,[^284_701] which allude to something that is being acted,[^284_702] which have the form[[P285]] of stotra[^285_703] and sastra,[^285_704] which are applied to japa etc,[^285_705] which are recited in context[^285_706] or not recited in context,[^285_707] all denote their proper sense, if not contradictory and not yet established, in the same way as the brahmanas.
+[^284_701]: 701. karanamanträḥ, explained by S. homädisadhanataya vihitaḥ "enjoined as the means for homa. etc., rites".
+[^284_702]: 702. kriyamāṇānuvadinaḥ, expl. by S.: barhir devasadanam dāmi ityadayah; cf. MNPT. § 92 tad dhi barhiḥ samskāradvārāpūrvasambandhiti mantrasya samarthyāt tadar- thatve sati nanarthakyam prasajyate, etc., "inasmuch as the mantra, by virtue of its own denotative potency, is related to the apurva by means of the preparation of barhis and is thus significant, no insignificance can be imputed to it", etc.; the text is MaitrS. 1, 1, 2.
+[^285_703]: 703. S.: ganavisistamantroccarana- "recital of mantras by chanting".
+[^285_704]: 704. S.: ganarahitam ekaśrutirupoccarana- "recital (of mantras), without chanting as one śruti".
+[^285_705]: 705. S. ie., japa and adhyayana, the former being recital in a low voice, the latter in a loud voice,
+[^285_706]: 706. As e.g., the mantra barhir devasadanam dāmi is recited in the context of the darśapūrṇamāsa ritual; cf, MNPr. § 92; on prakarana- as a criterion (pramana) for decid- ing the function of subsiduaries (anga-/sesa-, among which mantra is included), cf. MNPr. §§ 116 ff. below.
+[^285_707]: 707. On mantras recited out of context, cf. MNPr. §§ 94 f., and §§ 248 ff.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Vedic scholars maintain that the mantras uttered while offering (homa) in the fire and the mantras repeated while it is being offered, the mantras used in japas, the mantras which are chanted (stotra) and also those that are uttered (without chanting) (sustra), those which are found in the respective contexts and those which are found elsewhere out of these contexts that these are significance and convey meaning just as they stand in the way as the Brahmanas, provided what they state has not been already established and provided also that what they express is not opposed to the pramanas.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The followers of the Vedas maintain that the hymns, that are accessory to ritual action, describing the action under performance, of both the stotra and Sastra types of hymns, and those which are for sacred repetition, whether they belong to the relevant section of the Vedas or are taken from elsewhere, do actually teach all that they affirm, like the brahmana portions, provided what they affirm is not contradictory and is not given to us elsewhere.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- '(पूर्वमु पेर्कॊन्न रॆंडु पक्षमुललोनु (ऎव्वरु सूरुलो वारु ऎल्लप्पुडु दर्शिंचुचुन्नारु-ऎव्वरॆल्लप्पुडु दर्शिंचुचुन्नारो वारु सूरुलु अनु रॆंडुपक्षमुललोनु) अनेकमुल विधिंचुट (परमपदमु- सूरुलु_दर्शिंचुट अनु अनेकांशमुल विधिंचुट) ओदरदु' अनि अन्नचो- प्रमाणांतरमुलचे अंतयु तॆलियबडनंदुन, सर्वविधांशमुलतोकूडिन 'परमपदमु' विधिंप बडुचुन्नदि. (इदिये) इट्लु चॆप्पबडिनदि. 'विधानमुकॊरकैन शब्द मुन, वेरुचेयकुंडग चॆप्पबडिनप्पुडु, इतर प्रमाणमुलचे तॆलियकुन्नचो (उपदेशिंपबडकुन्नचो) गुणमुलुनु विधिंपबड वच्चुनु' (जै . सू. 1-4-9) अनि. ऎट्लुग - 'यदाग्नेयो ऒष्टाकपालः' मुन्नगु कर्ममुनु (यागमुनु) विधिंचुवाक्यमुन, यागमुन कुनु, गुणमुलकुनु प्राप्ति लेदुकनुक, अन्नि गुणमुलतोडनु कूडि युन्न यागमु (कर्ममु) विधिंपबडुचुन्नदो, अट्ले, इक्कडनु, ऎल्लप्पुडु सूरुलचे दर्शिंपदगिनदिगा विष्णुवुयॊक्क अत्युत्कृष्ट मगुस्थानमु वेरॊक प्रमाणमुचे (लेदा वेरॊक वाक्यमुचे) तॆलिय ऒडलेदुकनुक, दानिने प्रतिपादिंचुचुन्नदि. कावुन ऎट्टि विरोधमु लेदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नापि मुक्तप्रवाहविषया -  
@@ -602,6 +808,12 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 मानना चाहिये ।
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ करणमुंताः क्रियमाणानुवादिनः स्तोत्रशस्त्ररूपाः
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 मन्त्रार्थवादगता ह्यर्थाः कार्यपरत्वेऽपि सिद्ध्यन्तीत्युक्तम्। 
@@ -628,6 +840,24 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 कुछ भी बाधा नहीं पड़ती।  
 इसलिये परब्रह्म परमपद मौर नित्यसूरि इत्यादि सभी अर्थ  
 मान्य हो जाते हैं ।
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^285_708] A stotra is a description of gunas found in the gunin which is to be realized by mantras that are sung;
+[^285_708]: 708. i.e., the vidhi-, brahmana- par excellence,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+A Stotra tells of the attributes of a god and is intended to be chanted or sung.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+405
 </details>
 
 <details><summary>मूलम्</summary>
@@ -689,6 +919,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+sastra is a description of gunas to be found in the gunin which is to be realized by mantras that are not sung.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+*पादिषुविनियुक्ताश्च प्रकरण परिताश्च अल्ट्राकरणपलि. ताश्च स्वार्थं सर्वं यथावस्थितमेव अप्राप्त मविरुद्धं ब्राह्मणवत् बोधयन्ति इतिहि वैदिकाः॥ विनियुक्तार्थ- स्त्रकाशिनां च देवतादिषु अप्राप्ताविरुद्ध गुणविशेषप्रति-
+</details>
+
 <details><summary>मूलम्</summary>
 
 > ननु चात्र "तद्विष्णोः परमं पदम्" (सुबा.उ.६) इति परस्वरूपमेव परमपदशब्देनाभिधीयते - समस्तहेयरहितं विष्ण्वाख्यं परं पदम् (वि.पु.१.२२.५३) इत्यादिष्वव्यतिरेकदर्शनात् ।
@@ -714,6 +955,11 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 अर्थात् — इस रजोमय प्रकृतिमण्डल के ऊपर स्थान में श्रीभगवान निवास करते हैं ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+पादनं विनियोगानुगुणमेव!
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैवम् ।  
@@ -732,6 +978,29 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 <details><summary>नीलमेघः</summary>
 
 अविनाशी परमाकाश में श्रीभगवान रहते हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The declara- tion which the mantras that elucidate their meanings in application make about the particular gunas — neither yet established nor contradictory that are to be found in deities etc are in agreement with that application.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+A Sastra, on the other hand, speaks of the attributes of a god and is to be uttered (without being sung). In the case of mantras which describe the materials to be employed in the rite, those statements which are made in them about the attributes of particular deities, provided they have not been established otherwise and are not opposed (to the pramanas) are appropriate to the application of the rite.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The texts throwing light on the act enjoined, subserve the purpose of the injunction itself, by describing the particulars about the deities etc., the particulars being free from contradiction and newly presented by the texts themselves under consideration.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+[प्र्रगीत मंत्प्रसाध्य गुणिनिष्ठगुणाभिधानंस्तोत्रम् अगीत मंत्प्रसाध्य गुणिनिष्ठगुणाखिधानंशस्त्रम् - इति क्वचित् अधिकः पाठः]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -755,6 +1024,12 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+गा
+अनुवादमु:- करणमंत्रमुलु (होमादि कर्ममुनकु साध नमुलैन मंत्रमुलु) चेयबडुचुन्न यागादिक्रियनु अनुव दिंचुचुन्न वै स्तोत्ररूपमुलुगनु (गानविशिष्टमुग मंत्रमुनुच्च रिंचुट--स्तो त्रमु) शस्त्ररूपमुगनु (गा लमुतोकूडियुंडनि मंत्रोच्चारणमु शस्त्रमु) जपमु (अध्ययनमु) मुन्नगु वाटि यंदु विनियोगिंपबडिनवै आ प्रकरणमुलयंदु पठिंपबडिनव य्युनु आया प्रकरणमुलयंदु पठिंपबडनिवय्युनु ब्राह्मण वाक्यमुलकु वलॆने तमयॊक्क अर्थमुनु उन्नदानिनि उन्नट्लुगने वेरॊकप्रमाणमुचे सिद्धिंपक विरोधमॆंतमात्रमु लेनिदानिनि (अर्थमु नु) बोधिंचुचुन्नवनि वैदिकुलु चॆप्पुदुरु. विनियुक्तमगु (अनु हेयमगु) विषयमुनु तॆलियजेयु श्रुतिवचनमुलकुकूड (कर्ममु लकु विशेषमुलैन) देवतादुलयंदलि प्रमाणांतरमुचे सिद्धिंपनि वियु, विरुद्धमुलु कानिवियुनगु, गुणविशेषमुलनु (अनगा आ देव तलस्थानमु, पत्नुलु, परिजनमु मुन्नगु अंशमुलनु) प्रति पादिंचुटयनुनदि विनियोगमुनकु अनुकूलमेयगुनु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यो अस्याध्याक्षः परमे व्योमन् (तै.ब्रा.२.८.९.६), 
@@ -776,6 +1051,11 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 परब्रह्म का अनुभव करता रहता है । 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+(प्रकृष्टमगु गानमुतोकूडिन मंत्रमुलचे साधिंपबडु विष यमुनंदलि (वस्तुवुनंदलि) गुणमुलनु बोधिंचुट स्तोत्रमु—
+</details>
+
 <details><summary>मूलम्</summary>
 
 यो वेद निहितं गुहायां परमे व्योमन् (तै.उ.आ.१.१)
@@ -794,6 +1074,11 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 इन वचनों से श्रीभगवान का निवासस्थान सिद्ध होता है ।  
 उसका अपलाप नहीं हो सकता । 
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+406
 </details>
 
 <details><summary>मूलम्</summary>
@@ -818,6 +1103,11 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 क्योंकि वैसा मानने पर भेद खण्डित हो जाता है ।  
 इसलिये इस श्रुति से विष्णु के स्वरूप से अतिरिक्त  
 परमपद का प्रतिपादन मानना ही युक्त है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+> > > > > > > > > > > वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -848,6 +1138,11 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 वह दूसरा परमपद  
 दिव्यस्थान ही है  
 इससे सिद्ध होता है कि विष्णुपुराण को दिव्यस्थान अभिमत है ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+गीतरहितमुलगु मंत्रमुलचे साधिंपबडु विषयमुनंदलि गुण मुल चॆप्पुट शस्त्रमु - अनि कॊन्नि ग्रंथमुललो अधिकपाठमुकलदु).
 </details>
 
 <details><summary>मूलम्</summary>
@@ -895,6 +1190,33 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+— The above śruti[[703|709]] does not apply to persons who are released because it would not be proper to say of them that they always regard.
+[^285_709]: 709. ie., tad visnoḥ paramam padam sada pasyanti sürayah. [^285_710] Nor does it apply to the continuous flow of released souls as a whole, for that would stultify the śruti because it tells us in sadā pasyanti that it applies to each agent separately.
+[^285_710]: 710. For before they were released they did not see. [^285_711] We have said before that even if we assume that mantras and arthavādas have meanings only for a thing to do their meanings are established: so a fortiori when etymological explication proves that they have in fact bearing upon an established thing in their own right.
+[^285_711]: 711. For cf. the sequel: tad viprāso vipanyavo jagṛvamsah samindhate, explained below. In this manner everything is sound.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+same This passage in the sruti, viz., "The Suris always gaze at this supreme abode of Vishnu” ... is “nöt concerned with souls that have obtained release, for the word "always" (which means eternally) would then be out of place. Nor can it be said that the Suris refer to the beginningless stream of released souls in which case "always" might be justified. "Gaze” always signifies that each of ther i [[197]] is the doer of the action of gazing. So, other interpretations would be against the spirit of the sruti. Even in regard to passages which refer to an action, it has already been shown that mantras and arthavadas convey valid ideas.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The present passage cannot be taken as referring to the liberated souls, for they do not always see the transcendent realm. Nor can it refer to the stream of liberated souls, for the Shruti maintaining that each individual seer always sees, would then be contradicted. We have already proved that the contents of even hymns and laudatory explanations, that are subordinate to the injunctions of sacred obligations, ought to be taken as revelatory of existent realities.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु :- पूर्वमु 'तद्विष्णोः परमं पदम् ' इत्यादि श्रुतिचे— प्रमाणांतरसिद्धमुकानि सर्वविशेष विशिष्टमगु परमपदमु विधिंपबडुचुन्न दनि चॆप्पबडिनदि. इट्लु विशिष्टविधिनि अंगीकरिंचिनसु, मंत्रमुलु अनुष्टेयमगु नर्थमुनेतप्प इतरमुलैन अंशमुलु बोधिंचुट कुदरदनि पूर्वपक्षमु. मंत्रमुलु अनुष्टेयविषयमु तोपाटु, दानिकि विशेषणमुलुगानुन्न इतरांशमुलनुकूड बोधिं चुट कुदुरुननि समाधानमु. ऒकवेळ केवलमु अनुष्टेयार्थमंदु सूत्रमे मंत्रमुलकु तात्पर्यमनियन्नचो 'वेदमेव जपे - न्नित्यं यथाकालमतंद्रितः' इत्यादि वाक्यमुलचे वेदमंतयु जपिंचुटमात्रमे चेयदगियुंडुनु कनुक
+ब्राह्मणमुलंदलि वाक्यमुलुकूड स्वार्थबोधकमुलु काकपोवलसिवच्चुनु. कनुक वेद मंत्रमुलु वसूणांतरमुचे सिद्धिंपनि अविरुद्धमुलैन अंशमुल नन्निटिनि यथातथमुग बोधिंचुननि तात्पर्यमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदिदं परस्थानं सूरिभिः सदा दृश्यत्वेन प्रतिपाद्यते ।
@@ -915,6 +1237,23 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 <details><summary>नीलमेघः</summary>
 
 श्रीविष्णुपुराण में तीन परमपदों का वर्णन मिलता है।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Much more then, should there be a real idea in passages concerning an established entity (siddhavastu) which is understood from the interpretation of the words.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+A fortiori the import of directly existential passages, like the present one, can, without any contradiction, be taken as objectively veridical.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ नेयंश्रुतिः मुक जनमा विषया, तेषां सदादर्श- नानुपपत्ते, नापिमुक्त प्रवाहविषया, 'सदापश्यन्ति' इत्येकैक कर्त ृविषयतयापतीतेः श्रुतिभंगसंगात् | मंत्रार्थवादगताह्यर्थाः कार्यपरत्वे....पि सिद्ध्यंति इत्यु - क्षम्, किंपुनः सिद्धवस्तुन्येव तात्पर्मे व्युत्पत्ति सिद्धे - इति सर्वमुपपन्नम्|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -938,6 +1277,30 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 (१) एक परमपद दिव्यस्थान है जिसका वर्णन “एकान्तिनः सदा ब्रह्म-ध्यायिनः” इस श्लोक में है  
 तथा "तद्विष्णोः परमं पदम् " इस श्रुति वाक्य में भी हैं।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^285_712] But in the assertion tad Visnoḥ paramam padam the words paramam padam denote the proper form of the Supreme One, for we cannot detect a difference between this śruti and śrutis like: "the Supreme 'pada', free from all imperfection, that has the name of Visnu.
+[^285_712]: 712. Cf. supra.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore the reasoning followed here to prove the existence of the Supreme Abode of Brahman and of the eternal Suris is just. The (following) objection may be made here :- "The word Paramapada in the sruti which has been rendered into 'the Supreme Abode of Brahman' really means the essential nature (svarupa) of the Supreme Being. In passages like "Paramapada, which has the name Vishnu, is absolutely free from all that is objectionable or faulty", Paramapada and Vishnu are spoken of as being identical. (So how could the sruti in question prove the existence of the Supreme Abode of Vishnu?).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): But the terms ‘The supreme abode of Vishnu’ need not be taken as referring to any realm. The very nature of Vishnu is represented as the supreme abode. No distinction is made between Vishnu and his realm in texts like, ‘The highest abode called Vishnu, free from all evil (Vi, 1:12: 53)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ई श्रुतिवचनमु (तद्विष्णोः परमंपदम् - इत्यादिकमु) मुक्तु लैन जीवुलनुमात्रमे उद्देशिंचिनदिकादु. वारु निरंतरमु दर्शिंचुट कुदरदुकदा! लेदा मुक्त जनसमुदायमु नकु संबंधिंचिनदियनुटकूडा कुदरदु. 'सदा पश्यंति' (ऎल्लप्पु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -977,6 +1340,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 > वह भी परमपद है ।
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+We answer: "It is not so.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+27
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्गस्थित्यन्तकालेषु त्रिविधैव प्रवर्तते । गुणप्रवृत्त्या परमं पदं तस्यागुणं महत् ॥ (वि.पु.१.२२.४१) इत्यत्र प्रकृतिवियुक्तात्मस्वरूपम् । 
@@ -1000,6 +1374,25 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 इस परमपद का वर्णन “समस्तहेयरहितम्" इस पूर्वोदाहृत श्लोक में है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+" [^285_713] -That is not true, for in śrutis like: "lying beyond matter;
+[^285_713]: 713. VP. 1, 22, 53.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Supreme Abode is itself declared to exist in passages like the following:- "He dwells beyond this world of rajas or matter. " Rajas here stands for sattvam and tamas as well, all the three of them being qualities of matter.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+407
+</details>
+
 <details><summary>मूलम्</summary>
 
 समस्तहेयरहितं विष्ण्वाख्यं परमं पदम् ॥ (वि.पु.१.२२.५३) इत्यत्र भगवत्स्वरूपम् । 
@@ -1014,6 +1407,25 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+"[^285_714] "that is in the imperishable Supreme Heaven,"[^285_715] "who watches in the Supreme[[P286]] Heaven;
+[^285_714]: 714. TaittS. 2, 2, 12, 5,
+[^285_715]: 715. TaittUp. 2, 1,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"He lives in the Supreme Ether (vyoman) which is imperishable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+डु चूचुचुन्नारु) अनि, ऒक्कॊक्क कर्तकु (जीवुनकु) संबंधिंचि नदिगा तॆलियुचुन्नदि कनुक, श्रुति भग्नमैपोवुनु (अप्रमाण मगुनु) कदा! मंत्रमुलंदुनु अर्थवाक्यमुलंदुनु गल विषय मुलु, आ मंत्रमुलु- 'कार्य' बोधकमुलन्नप्पुडुकूड सिद्धिंचु चुने युन्नवनि चॆप्पबडिनदि. अट्टियॆड -सिद्धवस्तुवुनंदे वाक्यमु लकु तात्पर्यमु व्युत्पत्ति चे (प्रकृति प्रत्ययादि निर्वचन प्रक्रि यचे) सिद्धिंचुचुन्न प्पुडु इक चॆप्पवलसिनदेमुंडुनु? अंतयु कुदुरुचुनेयुन्नदि.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1051,6 +1463,32 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 इसलिये ये तीनों एक साथ प्राप्य होने से  
 तथा श्रेष्ठ प्राप्य होने से  
 परमपद कहलाते हैं ।+++(4)+++ 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"[^286_716] "who knows that which is laid down in the innermost Supreme Heaven,"[^286_717] only a Supreme place is indicated, and in "that Supreme pada of Visnu"[^286_718] it is designated that there is difference between one and the other.
+[^286_716]: 716. RV. 10, 129, 7.
+[^286_717]: 717. TaittUp. 2, 1.
+[^286_718]: 718. i.e., the Supreme Residence. So by this very text we learn from the specification "the Supreme 'pada' that has the name of Visnu" that there is yet another supreme 'pada" different from this one, but it is declared that it is this 'pada' or 'place' that is always regarded by the sūris.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+: "He who presides over all dwells in the Supreme Ether.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): This is not the correct position. The texts, ‘He who lives beyond this rajas (Ya. 2:2:12)’, ‘In that imperishable highest heavens’, ‘He, who is the lord of this, in the highest heavens (Rig. 10: 129:7)’ and ‘He who knows that one treasured in the cavern, in the highest heavens (Tai. 2:1)’ definitely proclaim the existence of the highest abode. The very description of it as Vishnu’s abode points to the realm as different from Vishnu. Even in the text adduced, the qualification ‘The highest abode called Vishnu’ proves that there is another highest abode, not one in substance with Vishnu. It is this abode that is described as being always seen by the enlightened seers.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ ननुच अल्ट्रा ‘तद्विष्णोः परमंपदम्' इति परस्वरूपमेव परमपदशब्देन अभिधीयते'समस्त हेयरहितं विष्ण्वा- ख्यं परमं पदम्' इत्यादिषु अव्यतिरेक दर्शनात् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1092,6 +1530,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 श्रुति में अनृतशब्द से कर्म का वर्णन है ।
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+[[25]] [[1]] [[198]] "He who knows Him that dwells in the Supreme Ether within the cave.......
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+नै वम्| 'क्षयन्त मस्यरजसः पराके' ‘तदक्ष रे परमे व्योमन्' ‘योऒस्याध्यक्षः परमेव्योमन्' 'यो वेदनिहि - तं गुहायाम् परमेव्योमन्' इत्यादिषु परस्थानस्यैव - दर्शनात्, 'विष्णो परमं पदम्' इति व्यतिरेक निर्देशिच्च विष्ण्वाख्यं परमं पदम्' इति विशेषणात् अन्यदपि पर मं पदं विद्यते इति, तेनैव ज्ञायते, तदिदं परस्थानं सूरिभिः सदादृश्यत्वेनप्रतिपाद्यते!
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वकर्मबन्धविनिर्मुक्तात्मस्वरूपावाप्तिः भगवत्प्राप्तिगर्भा "त इमे सत्याः कामा अनृतापिधानाः" (छा.उ.८.३.१) इति भगवतो गुणगणस्य तिरोधायकत्वेनानृतशब्देन स्वकर्मणः प्रतिपादनात् ।
@@ -1120,6 +1569,17 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 यह कैसे विदित होता है ?  
 इसमें क्या प्रमाण है ?  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Further that the Paramapada is the abode and is different from Vishnu is clear also from the genitive or sixth case in "of Vishnu.' Moreover when it is stated, The Paramapada which has the name Vishnu," there is an implication that there are other par mapadas.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- “मरि, इक्कड 'तद्विष्णोः परमंपदम्' (इदि विष्णुवुयॊक्क परमस्थानमु) अनि परमात्मस्वरूपमे परमपद मनु शब्दनुंचे चॆप्पबडुचुन्नदि. 'निखिलमुलैन निंद्यदोषमुलु लेनिदि विष्णुवनि पिलुवबडु परमपदमु' (वि.पु.1-1253) मुन्नगु वाक्यमुलंदु अभेदमे कन्पट्टुचुन्नदिकदा !"
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1178,6 +1638,33 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 129. — In other words: in some texts the words paramam padam refer to a supreme place, in other texts they refer to the proper form of the soul as separated from prakṛrti; and in other texts again they refer to the pro- per form of the Venerable Lord Himself. The Supreme Place is referred to in "The sūris regard always the paramam padam of Visnu. " The proper form of the soul separated from prakṛti is referred to in: "During creation, subsistence and resorption the prakṛti exists on in a triple form according to the activity of the three gunas; but its paramam padam is beyond gunas and great. "[^286_719] Finally the proper form of the Venerable Lord is referred to in "The paramam padam, free from all imperfection, that has the name of Visnu.
+[^286_719]: 719. VP. 1, 22, 41. [^286_720] The words paramam padam can refer to all three because they constitute the highest attainable end.
+[^286_720]: 720. VP. 1, 22, 53. -But how can all three of them be the highest attainable end? -The proper form of the Venerable Lord is the supreme pada, because that is the highest attainable end in its own right. The other two are supreme 'padas' inasmuch as they are implied in the attainment of the Lord. The realization of the proper form of the soul released from all bonds of karman is implied in the attainment of the Lord: [^286_721] this on the authority of the instruction imparted by the śruti "those desires are real but they are concealed by the unreal,[^286_722] which, by using the word "unreal" declares that the hosts of perfections of the Lord are concealed by one's personal karman.
+[^286_721]: 721. Or, to put it differently: the essence of God cannot be attained, i.e., intui- tionally realized, unless the soul's essence has been recognized: dtmavalokana- is a pro- paedeusis to the attainment of God: cf. my Ramanuja, etc. Intr. IV.
+[^286_722]: 722. ChUp. 8, 3, 1 ta ime satyaḥ kämä anṛtäpidhänäḥ, - But how do you make out that this concealment in the form of the "unreal" is due to the karman of the embodied soul?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the passage "The paramapada named Vishnu is without anything objectionable or faulty", the word means Vishnu. All these three meanings are conveyed by the word paramapada, as each of them is the supreme object of attainment. If it is asked how all these three could be objects of: attainment, we answer as follows:- Bhagavan is the supreme end or goal to be attained. The other two are also objects, of attainment, as they are attained along with Bhagavan. The attainment of that condition of the soul which is free from all the bondage of matter takes place along with the attainment of Bhagavan as is stated in the following sruti- "Those [[199]] auspicious qualities that are desired in moksha are obscured by anrita. " The word anrita means karma which obscures from us the true qualities of Bhagavan. If it is asked, "How are we to know that the anrita which obscures is the karma of the self in bondage, we cite the following slskas in support of the contention: "Avidya which has the name karma is a third power (sakti) other (than these two).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘How can all the three be supreme ideals, the summum bonum? ’ If this be asked, we answer thus: The Lord is primarily the supreme ideal to be attained, and therefore he is the ‘parama-pada’. The other two are included as constituent factors in the attainment of the Bhagavan. Hence they are designated ‘parama-pada’. The realization by the individual self of its real nature, through emancipation from the bondage of karma is included in the attainment of the Supreme. The text, ‘These eternal perfections are veiled by evil (Chan. 8:3:1)’ intimates that the auspicious attributes of the Bhagavan are veiled from the view of the individual self by its own karma.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इदि यिट्लुकादु. ‘रजोगुणमुन कावलनुन्न स्थानमुन निवसिंचु वानिनि' 'नाशरहितमगु परमव्योममनि पिलुवबडु सर्वोत्कृष्ट
+</details>
+
 <details><summary>मूलम्</summary>
 
 >अविद्या कर्मसंज्ञान्या तृतीया शक्तिरिष्यते । (वि.पु.६.७.६१)
@@ -1206,6 +1693,31 @@ title = "०५ नित्य-सूरयः - \"तद्विष्णो�
 ये तीनों परमपद कहे गये हैं ।  
 इन तीनों की प्राप्ति एक दूसरे के साथ गुथी हुई हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 130. -[[P287]] On the authority of the assertion: "Ignorance, otherwise called karman, is regarded as another potency by which the ubiquitous potency of the embodied soul is enveloped, and it meets all the sufferings of samsara in endless succession because it is concealed by that ignorance,[^287_723] etc"
+[^287_723]: 723. VP. 6, 7, 61-62.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By it, O king, the power (sakti) called the soul in bondage (kshetrajna) which is found in all bodies is covered or obscured.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it be asked how it is known that the individual’s61 karma is the evil that conceals the Supreme, we cite the following textual authority: ‘There is the third power, sattva, called karma, by which power, the all-penetrating power of the individual self is covered up, and thus covered up, the individual gets enmeshed in all the persisting afflictions of bondage (Vi. Pu. 7:61-62)’. Even the ascent to the highest abode is included as a factor in the attainment of the Bhagavan.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+408
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>

@@ -45,6 +45,32 @@ title = "०८ मृद्-विकार-दृष्टान्ते म�
 यह महान् दोष है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 32. Besides, if it were alleged by the śruti yenāśrutam śrutam that everything different from Brahman is unreal, the example yatha somyaikena mrpindena would fail to illustrate the point. [^206_154] But the point is another one.
+[^206_154]: 154. sadhyavikala-; sädhya- "probandum", i.e., the assertion that we may know all by knowing one. The obvious sense of the distanta is that there is a causal process of parināma by which a lump of clay is transformed into clay jugs: which means that these clay jugs, etc., are as real as the lump of clay; so the instance cannot illustrate the irreality of the "all to be known".
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Besides, if, by passages like, "By hearing of which, what is unheard of becomes heard", it is declared that everything except Brahman is illusory, then the illustrative example like "just as, my dear, by one lump of mud" will be of no use.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If you were to argue that the proposition, ‘By which that which was not heard of, becomes heard of (Chan. 6:1: 3)’ etc., means that everything other than Brahman is unreal, we urge in reply that, in that case, the illustration of clay and its modification (Chan. 6:1:4) would not serve to establish that purport.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नाधिकरण्यमु (एकविभक्त्यन्त शब्दनिर्देशमु) मुख्यमुगने कुदुरुननि निरूपिंपबडुचुन्नदि. ई विषयमिंकनु विस्तृत विचारपुरस्सर मुग निरूपिंपबडगलदु. लक्षणनु गुरिंचिकूड यथासंदर्भमुग
+
+मुंदु विवरिंपबडगलदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च येनाश्रुतं श्रुतम् इत्यादिना ब्रह्मव्यतिरिक्तस्य सर्वस्य मिथ्यात्वं प्रतिज्ञातं चेद् यथा सोम्यैकेन मृत्पिण्डेनेत्यादिदृष्टान्तः साध्यविकलः स्यात् । 
@@ -81,6 +107,31 @@ title = "०८ मृद्-विकार-दृष्टान्ते म�
 न ऐसी कोई युक्ति है  
 जिससे वह घट और शराव आदि को मिथ्या जान सके ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The lack of reality of the transfor- mations of clay-jug, bowl, etc, comparable to the falsity of the snake in the rope, etc,[^206_155] is not proved for Svetaketu, who is eager to learn, by another pramana and the ratiocination.
+[^206_155]: 155. The erroneous cognition of a snake where there is only a coiled rope is the stock-example of the falsity of our cognition of diversity in the Universe where there is nothing but the One self-identical Brahman. The 'metamorphosis' of the rope into snake is an instance of vivarta (cf. infra §§ 36; 49). [^206_156] It is this point that our passage means to prove.
+[^206_156]: 156. The advaitin is made to suggest that where both sensorial evidence and ratiocination fail to prove the falsity of the world, the sentence yatha etc. is a statement of scriptural authority (sabdapramana) which proves this falsity apodictically. The other pramana is the pratyaksa, ratiocination (yukti) stands for anumanapramana; cf. S. pra- tyakṣena bädhädarsanan mithyātväsiddhih/vyāvartamānatvädiyukter äābhāsatvāc ca na mithyatvasiddhih.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+because the illusoriness of modifications, pot, dish and the like, is not, like the illusion of the serpent in the rope, previously known to Svetaketu, the disciple, either by reason or by any other valid source of knowledge. If it is said (by the Advaitins) that even the illusoriness of pot, dish and the like is sought to be proved thereby, the introduction (of them) as examples by the use of the word "just as" would be improper (for it would be proper only on the assumption that Svetaketu was already aware of it). Chand.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+That clay-products like a jar are unreal, like the snake-in-the-rope, is not a point that is obvious and well-known to Svetaketu through any other valid source of knowledge and reasoning. If it be said, ‘Even that point is sought to be established in this proposition’, we say that it cannot be the case for if so, reference to the illustration as a previously well-established matter would be impossible.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ एवमहिखिते सति अयमरो ज्ञायते। "त्वम्" इति यः पूर्वं देहस्य अधिष्टातृतया प्रतीतः, सः परमात्म शरीरकया परमात्मस्त्रकारभूतः परमात्म पर्यन्त : अतः "त्वम्" इति शब्दः तत्प्रकार विशिष्टं तदन्त र्यामिण - मेव आचष्टे इतिः "अनेन जीवेन आत्मना अनुप्रविश्य नामरू पेव्याकरवाणि " इति बहातकतयैव जीपस्यशरी- रिणः स्वनामभाक्त्वात्, "ठत्" "त्वम् " इति समानाधि करण प्रवृत्त योः द्वयोरपिपदयोः ब्र ह्मैववाच्यम्. तत्प्र "तत्" पदं जगत्कारणभूतं सर्वकल्याणगुणा करं निरवद्यं निर्विकारमाचषे, "त्वम्" इति च, तदेव ब्रह्म, जीवान्तर्यामिरूपं सशरीर जी वस्त्रकार विशिष्ट माचषे. तदेवं प्रवृत्ति निमित्त भेदेन एकस्मिन् बह ण्येव "तत्- त्वम्" इति द्वयोः पदयोः वृत्तिरुक्ता. ब्रह्मणो निरवद्यत्वं निर्विकारत्वं सर्वकल्याणगुणाक- रत्वं जगत्कारणत्वंच अबाधितम्.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -123,6 +174,19 @@ title = "०८ मृद्-विकार-दृष्टान्ते म�
 
 [[७४]]  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+— No, you cannot possibly assume that, for that violates the charac- ter of an example introduced by yatha,[^206_157]
+[^206_157]: 157. yatha introduces a statement of analogy, not a final assertion.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इट्लु चॆप्पबडगा ई क्रिंदियर्थमु तॆलियु चुन्नदि. 'स्वम्' अनु शब्दमुचे देहमुनंदधिष्ठातगा (देहमुलो नुन्न) ए जीवुडु चॆप्पबडिनाडो आ जीवुडु परमात्मकु शरीरमै युन्नाडुकावुन परमात्मकु प्रकारमु *(*वेरुचेयरानि विशेषणमु) अयि युन्नाडु. कावुन परमात्मये पर्यंतमुगा (पर्यवसान मुगा-परमप्राप्यमुगा) कलिगियुन्नाडु. कनुक 'त्वम् ' अनु शब्दमु जीवुनि प्रकारमुगा कलिगि जीवुनियंदंतर्यामिगानुन्न परमा
+106
 </details>
 
 <details><summary>मूलम्</summary>

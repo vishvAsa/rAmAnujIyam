@@ -42,6 +42,29 @@ title = "२० शब्दः"
 तो वेदों का प्रामाण्य एवं सार्थकत्व बना रहेगा ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 137. If the Vedas are pramaņa, then they denote. the sum-total of unprecedented and compatible meanings, classified under vidhi, arthavāda and mantra, so as they are in reality.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The matter stands this way: Just as, on the authority of texts like ‘Brahman is real, knowledge and infinite (Tai. 2:I)’, the substantive nature of the supreme Self is recognised as unique, transcending all else, being opposed to all evil, of the nature of absolute bliss and infinite, even so, on the authority of texts like ‘He knows all, cognises all (Mun.2:2:7)’, ‘His supreme manifold power and his inherent knowledge, strength and activity are spoken of in the Vedas (Sve. 6:7)’ and ‘. He is luminous and all ‘things shine after him, the luminous one. Through his radiance does all this shine (Ka. 2:5:15)’, Brahman is to be recognised as distinguished by unsurpassed and countless excellences which are his unique attributes; similarly, on the authority of texts like “The Purusha resplendent like the sun’, his (divine) form, (eternal) devotees and (transcendent) abode, which are unique and indescribable, must be recognized.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ वेदमुलु अपौरुषेयमुलनि निरूपिंचुट ॥
+
+मू॥ वेदाः प्रमाणंचेत्, विध्यर्थवादमंत्प्रगतं सर्वम् अपूर्वम् अविरुद्धम् अर्थजातं यथावस्थित वेवबोधयन्ति .
+वेदार्थ संग्रहमु
+427
+
+प्रामाण्यंच शब्दानाम् - 'औत्पत्ति कस्तु शब्दस्यार्थेन संबंधः' ‘इत्युक्तम्| यथा अग्नि जलादीनाम् औष्ण्यादि - शक्तियोगः स्वाभाविकः, यथाच चक्षुरादीनाम् इंदि -- याणां बुद्धिविशेष जननशक्ति ः स्वाभाविकी, तथा शब्दस्यापी बोधकत्वशक्ति : स्वाभाविकी।
+</details>
+
 <details><summary>मूलम्</summary>
 
 वेदाः प्रमाणं चेद्विध्यर्थवादमन्त्रगतं सर्वमपूर्वमविरुद्धमर्थजातं यथावस्थितमेव बोधयन्ति । 
@@ -70,6 +93,36 @@ title = "२० शब्दः"
 शब्द का सम्बन्ध स्वाभाविक है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+That the Vedas are pramāņa is stated in the sutra. "Meaning is inherent in the word.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+To explain:- Just as from the statement "Brahman is Truth, Knowledge, and Infiniteness”, we learn that Brahman is free from all trace of blemish and is the abode of infinite bliss and has no limitations whatsoever and is therefore different from all other things, just as from the srutis, "He knows all things; He knows all the characteristics of everything"; "He has various kinds of supreme power, and the strength, knowledge and activity which belong to His nature are also varied and supreme"; "While He shines, everything else shines and that too only by His splendour"-just as from these we have to understand that He has unsurpassed and innumerable qualities which are different from those of all others, so also from srutis like "He has a form radiant like the sun", we have to understand that He has a form, attendants, an abode and other things different from those of others, unique and found exclusively in Him and that their nature and character baffle description. If the Vedas are valid sources of knowledge, vidhis or sentences which enjoin an activity, mantras [[808]] which sing the praises of deities and arthavadas which explain the explain the performance of the rites and give reasons for the injunction, should all be considered as valid sources of knowledge, so long as these ideas have not been already established elsewhere and are not opposed to the other pramanas. The authority of the Vedas is thus declared in the Jaimini Sutra:- "The relation between the word and its meaning is something innate and eterna!
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If the Vedas are the sources of valid knowledge, they truly teach all that is contained in the injunctions, explanations and hymns, provided they transcend other sources of knowledge and are free from contradiction. The truth of the Vedas is affirmed in the aphorism, ‘The relation of words to facts is natural (Mim. 1:1:7)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+नचहस्त चेष्टादेवत् संकेतमूलं बोधकत्वम् इति वक्तुं शक्यम् अनाद्यनुसंधाना विच्चे देऒपि संकेत यितृ पुरुषाज्ञानात्, यानिसंकेतमूलानितानि सर्वाणि साक्षाद्वापरंपरयावा ज्ञायस्ते। नच देवदत्तादिशब्दवत् कल्पयितुंयुक्त म् | तेषुचसाक्षाद्वा
+तेषु च साक्षाद््व परंपरयावा संकेतोज्ञायते, गवादिशब्दानांतु अनाद्यनु संधाना विच्छेदे...पि संकेताज्ञानादेव बोधकत्वशक्तिः स्वाभाविकी | अशः अग्न्यादीनाम् औष्ण्यादिवत् इंद्रियाणां बोध- कत्वश क्ति वच्च शब्दस्यापि बोधकत्वशक्तिः आश्रयणीयाः
+
+अनुवादमु:- वेदमुलु प्रमाणमैनचो (अवि) विधिवाक्यमु लंदुनु, अर्थवादवाक्यमुलंदुनु, मंत्रमुलंदुनु, चॆप्पबडि नवियु इतर प्रमाणमुलचे तॆलियनिवियु *(*अपूर्वमुलु) विरोध मॆंतमात्रमु लेनिवियु अयिन समस्त विषयमुलनु यथातथ मुग (उन्नवि युन्नट्लुगने) बोधिंचुचुन्नवि. वेदमुलु प्रमाण मुलनु विषयमु (जै मिनि ऋषिचे पूर्वमीमांसा सूत्रमुललो) “औत्पत्ति कस्तु शब्दस्यार्थेन संबंधः' (शब्दमुनकु अर्थमुतो गल संबं धमु अनादिसिद्धमु) (1-1-7) अनि चॆप्पबडिनदि. निप्पु, नीरु मुन्नगु वाटिकि वॆच्चदनमुनु चल्लदनमुनु कलिगिंचु शक्तुलयॊक्क संबं धमु ऎट्लु स्वभावसिद्धमो, कन्नुलु मुन्नगु इंद्रियमुलकु (आयायि वस्तुवुल) ज्ञानमुनु कलिगिंचु शक्ति ऎट्लुग सहजसिद्धमो अट्ले शब्दमुनकुकूड अर्थमुनु बोधिंचु शक्ति सहजसिद्धमैनदि. (अनगा
+428
+वेदार्थ संग्रहः
+
+ऎव्वरिचेतनु कल्पिंपबडिनदि कादनि तात्पर्यमु). चेतिसैगलु ऎट्लुग संकेतमुनुबट्टि (ई सै गकु इदि यर्थमु अनु गुरुतुनुबट्टि) अर्थमु नु बोधिंचुचुन्नवो शब्दमुकूड अट्ले संकेतमुनु मूलमुगा जेसि कॊनि अर्थमुनु बोधिंचुचुन्नदनुट कुदरदु. अनादिसिद्धमैन अनु संधानमुनकु (ई शब्दमुनकिदि यर्थमुनु संबंध ग्रहणमुनकु) विच्छेदमु लेकुन्ननु, संकेतमुनु कल्पिंचिन व्यक्ति ऎव्वडो तॆलि यदुकावुन (शब्दमुलकुगल बोधकत्वशक्ति संकेतमूलमनुट वीलुकादु कदा!) ए शब्दमुलु संकेतमुनु पुरस्करिंचुकॊनि यर्थमुल बोधिं चुनो आ यर्थमुलु साक्षात्तु गनो परंपरगनो (ऒकरिनुंडि मरियॊक रिकि अनु नी क्रममुननो) तॆलियुचुन्नवि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रामाण्यं च वेदानां औत्पत्तिकस्तु शब्दस्यार्थेन संबन्धः (पू.मी.सू.१.१.७) इत्युक्तम् । 
@@ -93,6 +146,37 @@ title = "२० शब्दः"
 वैसे ही शब्दों में विद्यमान अर्थ प्रतिपादन शक्ति भी स्वाभाविक है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^292_768] Even as the power of heat is inherent in fire etc, and even as the power of originating particular cog- nitions is inherent in the senses of vision etc, in the same way the power of denotation is inherent in language.
+[^292_768]: 768. KMS. 1, 1, 5 autpattikas tu sabdasyarthena sambandhaḥ.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(and not conventional). In the same way as fire is hot and water cold by their very nature (svabhavika) — in the same way as the senses like sight have, by their very nature, the power of giving rise to knowledge of a specific kind, even so, the power of a word to give rise to a meaning is innate and natural. It connot be maintained that the power of a word to convey a meaning is based on convention (sanketa), just like conventional gestures made with the hand. The relation between the word and its meaning has continued from time immemorial without any break. Further.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Just as fire and water do naturally possess their properties like heat, just as the senses like sight and hearing are naturally productive or particular kinds of cognition. the words also have a natural power of imparting knowledge.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+देवदत्तुडु मुन्नगु शब्दमुलकुवलॆ संकेतमूलमे बोधकत्त्व मनि निर्णयिंचुट तगदु. देवदत्तादि शब्दमुल विषयमुन साक्षात्तु गनो परंपरगनो संकेतमु तॆलियुचुन्नदि. (देवदत्तुडनि ऒकनिकि पेरु पॆट्टिनप्पुडु आ पेरु पॆट्टिनवाडु मनकु तॆलियुनु कनुक साक्षात्तु गनो, लेक वाडिनि आ पेरुतो पिलुचुचुंडुटनुबट्टि परंपरगनो आ पेरु वानिकि संकेतमनि तॆलियुनु. इवि आधुनिक संकेतमुलु कदा!) गोवु मुन्नगु शब्दमुलकु मात्रमु अनादिसिद्धमगु अनुसंधानमुनकु विच्छेदमु लेकुन्ननु (अनादिकालमु नुंडि ऎट्टि विच्छेदमु लेकये आ वस्तुवुनु आ शब्दमुचेतने व्यवहरिंचुचुन्नप्पटिकिनि) इट्लु व्यवहरिं चुटकु संकेतमॆव्वरु कल्पिंचिरो तॆलियदु कावुनने गवादि शब्दमुलकु वाटिवाटि यर्थमुनु बोधिंचुटकुगल शक्ति सहजसिद्धमैनदेशनि (अंगि करिंपवलयुनु कनुक निप्पु मुन्नगुवाटिकि वेडिनि कल्गिंचुट मुन्नगु शक्तु लॆट्लु सहजसिद्दमुलो, चक्षुरादींद्रियमुलकु विषय मुल ग्रहिंचु शक्ति ऎट्लु सहजसिद्धमो अट्ले शब्दमुलकुगूडननि आश्र यिंपवलसियुन्नदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- शब्दमुलकर्थमुनु बोधिंचुटकु वलयुशक्ति सहज
+वेदार्ल संगिृहमु
+429
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथाग्निजलादीनामौष्ण्यादिशक्तियोगः स्वाभाविकः, यथा च चक्षुरादीनामिन्द्रियाणां बुद्धिविशेष-जननशक्तिः स्वाभाविकी तथा शब्दस्यापि बोधनशक्तिः स्वाभाविकी ।
@@ -113,11 +197,6 @@ title = "२० शब्दः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>विश्वास-टिप्पनी</summary>
-
-नैतद् युक्तम् उक्तम् - सन्ति हि प्रसिद्ध-सुभाषितादीन्य् अनामकानि, स्तोत्राणि च। किञ्चाग्रे वक्ष्यमाणं कारणान्तरं वरम्।  +++(5)+++
-</details>
 
 <details><summary>नीलमेघः - पूर्वपक्षः</summary>
 
@@ -171,6 +250,37 @@ title = "२० शब्दः"
 किन्तु उसकी बोधकत्वशक्ति स्वाभाविक है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^292_769] It is not right to say that the deno- tativeness of language is based on convention, as is that of the language of gestures.
+[^292_769]: 769. This theory of the originality of language is the one generally adhered to by the ancient systems, though the (ancient) Naiyayikas formulate it thus that the denotativeness of language is a convention established by God himself, [[P293]] is no break in the beginningless transmission of the notion of denotativeness, the power of denotation is inherent. Hence follows that we must assume that the cognitive power of language is inherent in it just as the power of heat is inherent in fire and the power of cognition in the senses of vision etc.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+no one knows who established any such convention between the word and its meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is not reasonable to maintain that the signifying power of words is due to arbitrary conventions set up by men as in the case of gesture.
+
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+नैतद् युक्तम् उक्तम् - सन्ति हि प्रसिद्ध-सुभाषितादीन्य् अनामकानि, स्तोत्राणि च। किञ्चाग्रे वक्ष्यमाणं कारणान्तरं वरम्।  +++(5)+++
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+सिद्धमा? लेक संकेत मूलमुग कल्पिंपबडिनदा? अनु विषयमुन शास्त्रकारुलकु अभिप्रायभेदमुन्नदि.
+
+'सामयकत्वात् शब्दार्थ संप्रत्ययस्य' (न्या. सू.2-1-55)
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च हस्तचेष्टादिवत्संकेतमूलं शब्दस्य बोधकत्वमिति वक्तुं शक्यम् - अनाद्यनुसंधानाविच्छेदेऽपि संकेतयितृपुरुषाज्ञानात् ।
@@ -185,6 +295,34 @@ title = "२० शब्दः"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+In the very absence of any knowledge about a person or persons who fixed the convention, although there is no break in the beginningless transmission of the notion (of the denotative character of language), the originally conventional meanings would have been known as such either directly or traditionally.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Wherever there is a convention, the author of the convention is (invariably) known directly or indirectly.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This is proved by the fact that there is unbroken continuity of linguistic tradition from begininngless past, and there is no historical knowledge regarding the founding of such fresh and arbitrary conventions. Wherever there is such setting up of conventions, there is either direct or indirect knowledge bearing on the initiation of such conventions.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'शब्दारमुल ज्ञानमु सामयिकमु (समयमुनुबट्टि एर्पडु नदि) कदा' अनु सूत्रमुचे शब्दारमुल ज्ञानमु 'समयमुनुबट्टि एर्पडुसनि तॆलियुचुन्नदि. समयमनगानेमि? अनि विचारिंचुचु- भाष्यकारुडगु वात्स्यायनुडु इट्लु पेर्कॊनिनाडु- 'कः पुनरयं समयःः अस्यशब्दस्येदमर्थजात मभिधेयमिति अभिधानाभिधेयनियम नियोगः॥ तस्मिन्नु पयुक्ते शब्दार्थ संप्रत्ययो भवति। विपर्यये हि शब्दशश्रवणेऒपि प्रत्ययाभावः| संबंधवादिनो ऒपि चायमवर्णनीय इति' (ई समयमनगानेमि? ई शब्दमुनकि यर्थसमुदायमु बोध्यमु (बोधिंपदगिनदि) अनि शब्दमुनकुनु - दानिचे बोधिंपदगिन यर्थमुनकुन नियममुनु एर्परचुट. इदि युपयोगिंपबडि नप्पुडे शब्धारमुल ज्ञानमु कल्गुनु. अट्लुकानिचो शब्दमुनु विन्नप्प टिकिनि (नियममुनु ग्रहिंपनंदुन ज्ञानमु कलुगदु. शब्दार्थमुलकु नित्य संबंधमुन्न दनि वादिंचु मीमांसकुलुनु, वैयाकरणुलुनु . ई समयमुनु तप्पक अंगीकरिंपवलसिनदे). न्यायवार्तिक टीका कारुलु दीनिनिट्लु विवरिंचिरि. 'अभिधानाभिधेययोः नियमः - गोशब्दस्य सास्ना दिमानेवार्थः, एवमश्वशब्दस्य केसरादिमानवेतिः तस्मिन्नि योगः बोद्धव्यः इति, भगवतः परमेश्वरस्य सर्गादौ, सोमयं समयः इत्यर्थः। संबंधवादिन्कोपीति। ये ऒपिमीमांनकाः वैयाकरणावा स्वाभाविकं शब्दारयोः संबंधनूस्थिषत शेषामपि नैन सत्ता मात्रेण गमकः अपितुज्ञातःसन्। विज्ञानेच अयमस्य वाचक इतिवा, अस्माद यं बोद्धर्य इतिवा संकेतएवोपायः॥ वृद्धव्यवहारोपि गवादि शब्दानां देवदत्तादिशब्दवत् संकेतपूर्व एव तद् वरमस्तु संकेत एवः कृतमत्प्रस्वाभाविकेन संबंधेन। तन्मात्रादेव प्रयोगपति
+
+430
+वेदार्थ संग्रहः
+
+पत्ति व्यवहाराणामुपपत्ते रित्यर्थः ' 'शब्दारमुलयॊक्क नियममु (अनगा) गोवु अनु शब्दमुनकु गंगडोलुकल वस्तु वे अर्थमु, इट्ले गुर्रमनु शब्दमुनकु जूलु कलदिये अर्थमु अनि.. ई विषयमुन नियोगमु (नियममु) तॆलियदगुनु अनि भगवंतुडगु परमेश्व रुडु सृष्ट्यादिलो चेसिनदे ई नियममु अनि यर्थमु. (संबंध वादुलुकूड) ये मीमासंकुलुनु, वैयाकरणुलुनु शब्दार्थमुलकु स्वभावसिद्धमगु संबंधमुन्न दनि अंगीकरिंचिरो, वारिकिकूड केवल मी नियममुन्नंत मात्रमुनने अर्थमुनु तॆलियजेयदु. इक आ नियममु तॆलियबडिनप्पुडु (अर्थमुनु तॆलियजेयुनु) आ नियम मुनु तॆलिसिनप्पुडु ई शब्दमु ई अर्थमुनकु बोधकमु अनिगानि, ई शब्दमुवलन नी यर्थमु तॆलियवलयुननिगानि ए संकेतमुन्नदो अदिये उपायमु. वृद्ध व्यवहारमुगूड देवदत्तादि शब्दमुलकु वलॆने गोवु मुन्नगु शब्दमुल विषयमुनगूड संकेतमुनु मूल मुग जेसिकॊनिये एर्पडुचुन्नदि. कनुक 'संकेतमे' उंडनिम्मु. सहजसिद्धमगु संबंध मॆंदुलकु संकेतमात्रमुनने शब्दप्रयोग मुल ज्ञानमु, व्यवहारमुलुनु कुदुरुचुन्न विकदा अनि यर्थमु'
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -227,6 +365,31 @@ title = "२० शब्दः"
 इस प्रकार संकेत को लोग जानते हैं । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Nor is it right to imagine that the denotativeness of language is as conventional as that of words like Devadatta etc, for with words of that type the convention is known either directly or traditionally. .
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It cannot be stated that the relation between the word and its meaning is conventional as in the word "Devadatta" used as the name of a person. In such words as "Devadatta", it is known to be a convention directly or indirectly. (We know who gave the person the name "Devadatta").
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The significance of all terms cannot be construed on the analogy of proper names like ‘Devadatta’. In relation to the latter type of words, there is either direct or indirect information on the fixing of such names. In the case of terms like ‘cow’ there is an unbroken tradition of usage from beginningless past and yet, there is no knowledge of any definite foundation of arbitrary symbolism.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+(न्यायवार्तिक तात्पर्यटीक)
+
+ई संकेतमूलमे शब्दमुलकु बोधकत्वशक्तियनु नैयायिक वादमुनु भगवद्रामानुजुलु अंगीकरिंपरैरि. मीमांसकुलुनु, वैयाकरणुलुनु अंगीकरिंचिनट्लु वीरुनु शब्दार्थ संबंधमु अनादि सिद्धमनिये अंगीकरिंचिरि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च देवदत्तादिशब्दवत्कल्पयितुं युक्तम् ।  
@@ -251,6 +414,34 @@ title = "२० शब्दः"
 लोग संकेत को नहीं जानते हैं ।
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+With words like cow, inasmuch as no convention is known, although there.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+But in the case of words like "cow", though the meaning has been conveyed by the word from beginningless time, no one knows by whom any such convention as in "Devadatta" was first established.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Hence, as fire etc., have their inherent properties like heat, and as the particular sense-organs originate cognition about particular aspects of nature, we are obliged to acknowledge that the power of words to signify is natural.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+‘औत्पत्ति कस्तुशब्दस्यार्थेन संबंधः' अनु जैमिनीय सूत्रमुनु बट्टि शब्दारमुलकुगल संबंधमु अनादिसिद्दमनियु, अदि सहजमनि यु मीमांसकु अंगीकरिंतुरु. पै सूत्रमुनु व्याख्यानिंचुचु शबरस्वामि- 'अपौरुषेयः शब्दस्यार्थेन संबंधः' (शब्दमुनकु अर्थमु तोगल संबंधमु पुरुषकल्पितमु कादनि तात्पर्यमु) अनि पेर्कॊनि
+1
+
+
+वेदार्थ संग्रहमु
+431
+</details>
+
 <details><summary>मूलम्</summary>
 
 गवादिशब्दानां त्वनाद्यनुसंधानाविच्छेदेऽपि संकेताज्ञानादेव बोधकत्वशक्तिः स्वाभाविकी । 
@@ -267,11 +458,6 @@ title = "२० शब्दः"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-कालक्रमेण शब्दार्थसम्बन्ध-परिवर्तनम् आधुनिक-भाषा-शास्त्रज्ञाः प्रदर्शयन्ति। 
-</details>
-
 <details><summary>नीलमेघः</summary>
 
 इसलिये ये मानना पड़ता है कि  
@@ -279,6 +465,37 @@ title = "२० शब्दः"
 किन्तु उसी प्रकार स्वाभाविक हैं  
 जिस प्रकार अग्नि आदि पदार्थों की दाहकत्वादिशक्ति स्वाभाविक हैं,  
 इन्द्रियों की बोधकत्व शक्ति स्वाभाविक है । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 138. However, if the denotative power of language is inherent in it as it is in the senses, then why is it necessary for a word, in order to be denotative, that its relation to its denotation is apprehended? -We reply: it is as with the mark-of-inference[^293_770] in logic: just as marks like smoke have invariably a definite relation with the thing marked, fire etc, and so give rise to the cognition that there is fire, so language has also an invariable relation with the denotation and so gives rise to a certain cognition.
+[^293_770]: 770. linga-; I refer to Tarkasamgraha, Buddhikanda § 48 with Athalye's notes. -But then language, being the inferential mark of denotation, would be Inference and not a pramana in its own right. -No: the relation between word and meaning is that between means and object of cognition. Smoke etc, have another relation: via an inter- mediate stage of knowledge of that relation they give rise to a definite cog- nition, that is the difference. Summing up, inasmuch as we see that a word has the power of de- noting a meaning when the relation between both is apprehended, and inas- much we have no knowledge of any convention, although there is no break in the beginningless transmission of our notion of the denotativeness of language, therefore we conclude that the power of denotation is inherent in the word itself.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, the power of such words as "cow" to convey their respective meanings should be considered innate or eternal (and not conventional), It is as natural [[309]] as the power of fire to burn and the power of the senses to generate perception. It may be asked, "If the word has the power of conveying a meaning by its very nature just like the senses in giving perceptual knowledge, why should a knowledge of the association (sambandha) between the word and its meaning be necessary for conveying the meaning? ", The answer is "As in the case of the reason (linga) when an inference is made". That is, in the same way as a knowledge of the invariable association between smoke and fire is necessary while making the inference, "Because there is smoke here, there must be fire here", a knowledge of the invariable association between the word and its meaning is necessary for the conveyance of the specific meaning. If so, it may be asked, "Would it not be a case of inference (anumana) when the meaning is conveyed by the word? We answer as follows:- "No. The association or relationship between a word and its meaning is of one kind and that between reason (hetu) and the knowledge derived from inference is of another kind. The resemblance is only in respect of knowledge arising out of a knowledge of relationship or association. (In (anumana) or inference, the relationship is that between cause (fire) and effect (smoke). Here in the case of words, the relationship is that between the idea conveyed and that which conveys it).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It may be asked in objection, why there is a necessity to learn the connection of particular words with particular meanings, if their power of giving information is natural and Inherent, on the analogy of sense-organs. We reply that the necessity arises as in the case of the inferential mark (middle term). The smoke originates the thought of fire only through the understanding of the connection between smoke and fire. Even so a term originates thought of a particular object only through the understanding its connection with its proper meaning. ‘If so’, it may be said:— “words being nothing but inferential marks of meanings, apprehension originating from verbal testimony is merely a species of inference’. We answer that the case is not so. The words are related to things as signifiers to the signified. The relation of smoke to fire etc., is relation of another type. It is through knowledge of that relationship that words have the power of originating knowledge.
+
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+कालक्रमेण शब्दार्थसम्बन्ध-परिवर्तनम् आधुनिक-भाषा-शास्त्रज्ञाः प्रदर्शयन्ति। 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नाडु. औत्पत्ति कः \= स्वाभाविकमु. अनगा सहजसिद्धमनि यर्थमु. पै याकरणुलु इंचुमिंचुग ई अभिप्रायमुने वॆलिबुच्चिरि, वाक्य पदीयकारुडगु भर्तृहरि 'संबंध समुद्देशमु'न.-
+
+इंद्रियाणां स्वविषयेष्वनादि र्योग्यतायथा! अनादिर र्थेश्शब्दानां संबंधो योग्यतातथा|| (वासं.न. 29
 </details>
 
 <details><summary>मूलम्</summary>
@@ -356,6 +573,19 @@ title = "२० शब्दः"
 शब्द की बोधकत्वशक्ति स्वाभाविक बनी रहती है। 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 139. So, denotative combinations of simple words are to be called contextual language.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'चक्षुरादि इंद्रियमुलकु वाटिवाटि विषयमुलंदु अनादिसिद्ध मैन योग्यत ऎट्लु कलदो अट्ले अर्थमुलतो शब्दमुलकु योग्यतये अनादीसिद्धमगु संबंधमु'. अनि शब्दार संबंधमु अनादिसिद्धमनि पेर्कॊनिनाडु.
+
+भगवद्रामानुजुलु ई वादमुने वस्तुत ग्रंथमुन परि ग्रहिंचि वेदमुल कपौरुषेयत्वमुनु निरूपिंचुचुन्नारु.. मू॥ ननुच_ इंद्रियवत् शब्दस्यापिबोधकत्वं स्वाभाविकं संबंधग्रहणं बोधकत्वाय किमिति अपेक्षले? लिंगपत् इत्युच्यते यथा ज्ञात संबंध नियमं - धूमादि अग्न्यादिविज्ञानजनकं, तथा ज्ञातसंबंधनियमने शब्दा पि अर्थविशेषबुद्धि जनक ःः. एवंतर्हि, शुद्दो2पी अर्थचिशेषस्य लिंगमिति अनुमान मेवस्यात्, नैवम्: शब्दार्थयोः सं- बंधः बोध्यबोधक भावएव, धूमादीनांतु संबंधान र मिति, तस्य संबंधस्य ज्ञानद्वारेण बुद्धिजनकत्वमिति विशेषः ।
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु च इन्द्रियवच्छब्दस्यापि बोधकत्वं स्वाभाविकं संबन्धग्रहणं बोधकत्वाय किमित्यपेक्षते
@@ -400,6 +630,15 @@ title = "२० शब्दः"
 स्वाभाविक मानने में बाधा नहीं होती है ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- 'मरि, चक्षुरादींद्रियमुलु ऎट्लुग स्वभावसिद्ध मुग नर्थमुल ग्रहिंचुचुन्न वो अट्ले शब्दमुलुनु सहजमुगने बोध कत्वशक्ति कलिगियुन्नवनि यन्नप्पुडु, 'शब्दमुलर्थमुल बोधिंचुटकु आ रॆंडिंटि संबंधमुनु ग्रहिंपवलसिन 'यवसरमेमुन्नदि?' अन्नचो-लिंगमुवलॆ (वह्निनि तॆलियजेयु धूमादि साधनमुलु
+432
+वेदार्ध संग्रहं
+
+लिंगमुलु-वाटिवलॆ) ननि चॆप्पुदुमु. ऎट्लुग - (धूममुन्नचोट निप्पुंडुनवि) धूनूग्नुलकुगल संबंधमु तॆलिसिनप्पुडे - धूमा दुलु अग्न्यादुल ज्ञानमुनु पुट्टिंप समर्थमुलो, अट्ले (ई शब्दमुन की यर्थमुन्न दनु) संबंधमु तॆलियबडिप्पुडे शब्दमुकूड अर्थ विशे षमुयॊक्क ज्ञानमुनु पुट्टिंचुचुन्नदि. “मरि अट्लॆ नचो (धूसू ग्नुल संबंधमुनकुवलॆने शब्दार संबंधमुकूड ग्रहिंपक तप्पनि चो) शब्दमुकूड अर्थविशेषमुनकु लिंगमु *(*अनुमापकमु लेदा कार णमु) अगुचुन्न दि कनुक (शब्दार्थ व्यवहारमुकूड) अनुमान मा णमे कावलसिवच्चुनु.' अन्नचो, इट्लुकादु, शब्दार्थमुलकु गल संबं धमु ‘बोध्यबोधकभावमे.' (बोधिंपबडु अर्थमुनकुनु दानिनि बोधिंचु शब्दमुनकुगल संबंधमु) इक धूमादुलकुनु अग्नि किनिगल संबं धमु मात्रमु वेरैनदे. ई संबंधमनुनदि तॆलियबडुटचेतने ज्ञानमुनु कल्गिंपगलुगुटयनि विशेषमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लिङ्गादिवदिति उच्यते यथा ज्ञातसंबन्धनियमं धूमाद्यग्न्यादिविज्ञानजनकं तथा ज्ञातसंबन्ध-नियमः शब्दोऽप्यर्थविशेषबुद्धिजनकः ।
@@ -424,6 +663,20 @@ title = "२० शब्दः"
 तो शब्द को अनुमान प्रमाण में अन्तर्भाव करना चाहिये,  
 शब्द को पृथक प्रमाण क्यों माना जाता है ?  
 यह प्रश्न है । 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥एवं गृहीतसंबंधस्य बोधकत्वदर्शनात् अनाद्यनु. संधाना विच्छेदेऒपि संकेताज्ञानात् बोधकत्वशक्ति रेवेति निश्चयते! एनं बोधकानां पदसंघातानां संसर्ग - विशेषबोधकत्वेन वाक्यशब्दाभिधेयानाम् उच्चारण. क्रमोयक्त्र पुरुषबुद्धिपूर्वकः, तेपौरुषेयाः शब्दा इत्युच्यंते॥ यत्प्रतु उच्चारणकमः पूर्वपूर्वो-- च्छारण क्रमजनित संस्कारपूर्वकः सर्वदा अपौरु - ' षेयाः लेच वेदाः इत्युच्यने !
+
+अनुवादमु:- इट्लु ग्रहिंपबडिन संबंधमुनके (अर्थ) बोध कत्वमु कनुपिंचुचुन्नदि कनुकनु, अनादिसिद्धमगु अनुसंधानमु नकु (ई शब्द मी यर्थमुनु बोधिंचुननु व्यवहारमुनकु) भंगमु (विच्छेदमु) लेकुन्ननु, ई शब्दमुलकिदि यर्थमनि संकेत मॆट्लेर्पडि नदो तॆलियनंदुन (इदि) स्वाभाविकमगु बोधकत्वशक्तिये (अर्थमुनु
+वेदार्थ संग्रहमु
+433
+
+बोधिंचुटकु शब्दमंदुगल सामर्थ्यमे) ननि निश्चयिंपबडु चुन्नदि. ई विधमुग बोधिंचु पदसमुदायमुलु विशिष्टमगु सम स्वयमुनु (संसर्गरूपमगु परस्पर संबंधमुनु) बोधिंचुन वगुटचेतने 'वाक्यम”नु शब्दमुचे भोधिंपबडुचुन्नदि. ई वाक्यमु
+श्री लयॊक्क उच्चारणकममु (अनगा शब्दमुल नुच्चरिंचु विधानमु) ऎक्कड-(उच्चरिंचुनट्टि) पुरुषुनियॊक्क बुद्धि ननुसरिंचियुंडुनो आ शब्दमुलु पौरुषेयशब्दमुलनि चॆप्पबडुचुन्नवि. ऎक्कड ई उच्चा रणकममु (तनकु मुंदुगल वारि उच्चारण क्रममुवलन कल्गिन संस्कारमुनुबट्टि एर्पडुनो (अनगा तनकंटॆ पूर्वुलैन वारा शब्द मुल नॆट्लुच्चरिंचिरो पलुमारुलु विनि (अभ्यसिंचि) दानिवलन कल्गिन संस्कारमुनुबट्टि येर्पडिनदैनचो) अट्टियॆड ऎल्लप्पुडुनु (आ शब्द मुलु) अपौरुषेयमुलै वेदमुलनि चॆप्पबडुचुन्नवि. मू॥ एत देववेदाना मपौरुषेयत्वं नित्यत्वंच, यत् पूर्वोच्चारणकमजनितसंस्कारेण तमेवक्रमविशेषं स्मृत्वा तेनैवक्त्रमेण उच्चार्यमाणत्वम् । तेच आनु- पूर्वीविशेषेण संस्थिताः अक्षरराशयो वेदाः ऋग्यजु - स्सामाधर्व भेदभिन्नाः अनंतशाखावर्तने तेचविध्यर्थ - वादमंत्प्ररूपा। वेदाः परब्रह्म भूतनारायण. स्वरूपं, तदाराधन प्रकारं आराधितात् फलविशेषं च बोधयन्ति। परमपुरुषवत् तत् स्वरूप तदाराधन... तत्पलज्ञापक — वेदाख्यं शब्दजातं नित्यमेव!
+4
+1
 </details>
 
 <details><summary>मूलम्</summary>
@@ -467,6 +720,25 @@ title = "२० शब्दः"
 भिन्न भिन्न प्रमाण माने जाते हैं । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^293_771] There where the word-order in speaking derives from human cognition[^293_772] we speak of human language.
+[^293_771]: 771. vakyasabda- "language consisting in propositions and phrases in which a number of single words (padas) are coordinated and subordinated to a vakyärtha"; on padasamghata- cf. Sabarasvamin's definition samhatyārtham abhidadhali padāni (KMSBh. 3, 3, 14).
+[^293_772]: 772. ie. the construction of sentences and phrases as representing a certain train of thought traceable to human experience.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- वेदमुलु अपौरुषेयत्वमु नित्यत्वमु अनगा निदिये, (एमन-) पूर्वपूर्वजनुलयॊक्क उच्चारणक्रममुवलन पुट्टिन संस्कारमुननुसरिंचि आ क्रममुने स्मरिंचि अदे क्रममुतो
+
+28
+434
+वेदार्थ संग्रहः
+
+उच्चरिंपबडुट. ऒक नियतमगु क्रममुतो कूडियुन्न आ यक्षर समुदायमुलु अनन्तशाखलु गल ऋग्वेदमु-यजुर्वेदमु--साम वेदमु-अधर्वणवेदमु अनु भेदमुकलिगि वेरु वेरुगनुन्नवि. विधि- अर्थवादमु_मंत्रमु अनु स्वरूपमुकल या वेदमुलु परब्रह्म मैन श्रीमन्नारायणुनि स्वरूपमुनु, आयननाराधिंचु पद्धतिनि, आराधिंपबडिन परमात्मवलन कलुगु विशिष्टफलमुनु, बोधिंचुचुन्नवि. परमपुरुषुनिवलॆने आयन स्वरूपमुनु, आयन यॊक्क आराधन मुनु, दानियॊक्क फलमुनु तॆलियजेयुनट्टि वेदमनु शब्दसमुदा यमु नित्यमे.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नैवम् ।  
@@ -494,6 +766,21 @@ title = "२० शब्दः"
 इससे यहो मानना पड़ता है कि किसी ने भी संकेत नहीं किया ।  
 शब्द की बोधकत्व शक्ति स्वाभाविक है ।  
 इस प्रकार श्रीरामानुजस्वामी जी ने सामान्य रूप से शब्द प्रमाण को सिद्ध किया ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनगा ऒक
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- लोकमुलो पदसमुदाय रूपमुलगु नाक्यमुल नुच्चरिंचु पद्धति आयायिव्यक्तुल बुद्दुलपै नाधारपडि युंडुनु तप्प- मार्पुलेनि क्रमविधानमेदियु वाटिकि उंडदु. डुच्चरिंचिनवाक्यमुने वेरॊकडु आ पदमुलने मुंदुवॆनुकलकु मार्चि, लेदा अर्थमु चॆडकुंडुनट्लु पदमुलमार्चि पलुकवच्चुनु. इच्चट अर्थबोध कलुगुटये प्रधानमुतप्प उच्चारण क्रममुलो नॆट्टि नियममु आवश्यकमुकारु. इक वेदात्मकमुलगु वाक्यमुलु कट्लु काक उदात्तानुदात्तादि स्वरमुलचे बंधिंपबडिन पदमुलयॊक्क ऒक क्रमविधानमुंडुनु. ई क्रममु पूर्वपूर्व वैदिक संप्रदा यमुननुसरिंचिये युंडुनु. अनगा गुरुशिष्यपरंपरगा ऎट्टि सूर्पुनुलेक उच्चरिंपबडुट अनु विशेषलक्षणमुंडुननि अभिप्रा यमु. तम चित्तमुनकु तोचिनट्लु अर्थानुगुणमुग पदमुल क्रममुनु मार्चुटगानि, पर्यायपदमुलु चेर्चुटगानि चेयरादु. मार्चिनचो वाटिकिगल महत्त्वमु पोवुनु. कनुकने मंत्रोच्चारण विषयमुन पै दिकपाठसंप्रदायनिष्ठुडगु गुरुवुनुंडि अभ्यसिंचिन विधानमुननुसरिंचितप्प - इच्चवच्चिनट्लु मंत्रमुलनुच्चरिंचिनचो स्वरवर्णादिपै कल्यमु कलिगि-आ मंत्रमुलु वज्रायुधमुलै यज
+
+W
+वेदार्थ संग्रहमु
+
+मानुनि चंपुननि श्रुतिये चॆप्पुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -546,6 +833,34 @@ title = "२० शब्दः"
 उन कवियों की के अनुसार बना है।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+But there where the word-order in speaking always derives from the mental impression[^293_773] left by the previous word-order in an endless retrogressive chain we call them[[P294]] preterhuman[^294_774] and we say that the Vedas are preterhuman.
+[^293_773]: 773. samskara-.
+[^294_774]: 774. apauruşeya-; the sentences of the Veda do not represent a train of thought traceable to human experience: a sentence like svargakāmo yajeta can only have a preterhuman origin since its contents cannot be derived from human knowledge: hence it is "unprecedented". All such sentences together form a huge frame of interdependen- ces in which elements are comprehensible from within but never from without. That which makes the Vedas preterhuman and eternal is that it is spoken in exactly the same precise order that has been remembered by the mental impressions left by previous orders in an endless retrogressive chain.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Since the power of conveying a meaning is seen whenever the knowledge of the relationship (between the word and its meaning) is present and since, in spite of continuity, from beginningless time, of this power, no one has known of any one who established any such convention, we conclude that, in the word itself, there is an innate or natural power. [[210]] a Similarly, when a number of words, each with a meaning of its own, are employed to form what is called a sentence, they express or convey meaning, when the mutual relationship between the different words comes to be known. When the way in which the words are uttered in succession depends upon the intelligence of a man, these sentences are said to be of human authorship. On the other hand, when the order in which the words are uttered depends upon immemorial tradition, they are said to be without human authorship and are called “Vedas”.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus, the relationship between words and their meaning being understood, then power to cause the thought of things must be admitted to be natural as there s unbroken tradition of usage from immemorial past and yet there is no knowledge of the foundation of any arbitrary symbolism. Thus the power of words to convey meaning being natural, groups of words, conveying particular combinations of such meanings, are described as sentences. All cases in which the words are uttered in the order arranged by human intelligence are called ‘personal’. Those cases are always said to be impersonal and constitutive of the Vedas in which the order of words in utterance is governed by the Culture born of a prior recitation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मंत्रोहीनः स्वरतोवर्णतोवा
+
+मिथ्याप्रयक्तः नतमर्थमाह। सवाग्वजोयजमानं हीनस्ति यथेंद्रशतुः स्वरतो पराधात् H
+435
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवं बोधकानां पदसंघातानां संसर्गविशेषबोधकत्वेन वाक्यशब्दाभिधेयानामुच्चारणक्रमो यत्र पुरुषबुद्धिपूर्वकस्ते पौरुषेयाः शब्दा इत्युच्यन्ते । 
@@ -578,6 +893,20 @@ title = "२० शब्दः"
 पुरुषों का अधिकार नहीं है,  
 पूर्वपूर्व क्रम के अनुसार उच्चारण करने का ही अधिकार है ।  
 ऐसे अपौरुषेय शब्द वेद ही हैं ।  
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+आ
+मंत्रमु स्वरमुचेगानि, वर्णमुलचेगानि दुष्टमैनचो आ मंत्रमु ईयवलसिन यर्थमुनीयकपोगा विपरीतफलमुलगूड निच्चुनु. वृत्रुडनुवाडु वेदमंत्रोच्चारण दोषमुवलनने इंद्रुनि चेतिलो चच्चिनाडनि तात्पर्यमु. इट्टि वेदमु भगवत्स्वरूप - तदा राधन- तत्फलादुल प्रतिपादिंचुनदेननि तात्पर्यमु. मू॥नेदानामनस्तत्वात् दुशवगाहत्वाच्च परमपुरुष - नियुक्ताः परमर्षयः कल्पेकल्पे निखिलजगदुपकारार्थं नेदार्थं स्मृत्वा विध्यर्थवादमंत्रमूलानि धर्मशास्त्राणि जतिहासपुराणानिच चक्रुः|
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- वेदमुलु अनंतमुलु (असंख्याकमुलु) कनु कनु, अवगाहनमॊनर्चुकॊनुटकु कष्टतरमुलैनवि कनुकनु, परम पुरुषुडगु परमात्मचे नियोगिंपबडिनवारै ऋषिपुंगवुलु प्रति कल्पमुननु समस्तलोकमुल कुपकारमॊनर्चुटकै वेदप्रतिपादित मुलगु अर्थमुलनु स्मरिंचि विधिवाक्यमुलनु (यजेत-यागमु चेयुमु इत्यादिग विधिंचु वाक्यमुलनु), अर्थवादवाक्यमुलनु (स्तुति-निंदारूपमुग प्राशस्त्यमुनु-अप्राशस्त्यमुनु बोधिंचु वाक्यमुलु), मंत्रमुलनु (यागादि प्रयोगमुलंदुगल विषय मुनु स्मरिंपजेयु वेदभागमुलु) आधारमुगजेसिकॊनि धर्मशास्त्रमु लनु (स्मृतुलनु) (भारतादि) इतिहासमुलनु, (वैष्णवादि) पुराण मुलनु निर्मिंचिरि.
+
+436
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -623,6 +952,21 @@ title = "२० शब्दः"
 [[३१३]]
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ लौरिकाश्च शब्दा वेदराशे उद्धृत्यैव तत्त दरविशेषनाम - तयापूर्ववत् स्त्रयुक्ताः पारंपर्येण प्रयुज्यंते। ननुच वैदिकाएवसर्वेवाचकाः शब्दाश्चेत् - 'छंद स्येवं भाषाया मेवम्' इति लक्षणभेदः श्री थमुपपद्यते उच्यते! तेषामेवशब्दानां तस्यामेव आनुपूर्व्यांवर्त मानानां तथैवस्त्रयोगः, अन्यत्प्रप्रयुज्यमानानामन्यभेतिन कश्चिद् देषः|
+?
+
+अनुवादमु:- लोकमुन व्यवहरिंपबडु शब्दमुलु वेदराशि नुंडि वॆलिकिदीसि आयायि विशिष्टार्थमुलकु पेरुलुगा प्रयोगिंपबडि नवै कालक्रममुन व्यवहरिंपबडुचुन्नवि. मरि, वैदिक शब्दमुले अन्नियु (लोकमुन) वाचकशब्दमुलन्नचो 'वेदमुननिट्लु, लोकव्यव हारमुननिट्लु' अनि लक्षणमुललोनि भेदमु ऎट्लुकुदुरुनु? चॆप्पबडु चुन्नदि-आ शब्दमुलके अदे अक्षरक्रममुललो नुन्न वाटिकि अट्ले (मार्पुलेकुंडग) प्रयोगमु, वेरॊकचोट प्रयोगिंपबडिन आ शब्दमुलके वेरगु विधानमु, कनुक दोषमेमियु लेदु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- वैदिकशब्दमुले लोकमुन प्रयोगिंपबडुचुन्न वनि पूर्वमु चॆप्पबडिनदि. अट्लैनचो - पाणिनीय व्याकरणादु लंदु - 'छंदसि सहः' 'प्रत्यये भाषायां नित्यम्' इत्यादिग वै दिकशब्दमुलकु- लौकिक शब्दमुलकु प्रयोग - प्रक्रियाविधानमु वेरुवेरुग चॆप्पबडिनदि. इदियॆट्लु कुदुरुनुः अनियन्न चो- पूर्वपूर्वोच्चारण क्रममु ननुसरिंचि मार्पुलेनि अविच्छिन्न संप्रदायमु ननुसरिंचिन शब्दप्रयोगमुलु - वैदिकमुलनियु, कालमुनुबट्टि भिन्न भिन्नार्थमुललो भिन्न भिन्न परिणाममुलतो प्रयो गिंपबडु शब्दमुलु लौकिकमुलनियु, ई विधमुग शब्दमुलविये अयि ननु प्रयोगभेदमुनुबट्टि वैदिकलौकिकव्यवस्थ कुदुरुननि तात्पर्यमु. मू॥ एवम्, इतिहासपुराण धर्मशास्त्रोप बृंहितसांग वेद
+वेदार्थ संग्रहमु
+437
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतदेव वेदानामपौरुषेयत्वं नित्यत्वं च यत्पूर्वोच्चारणक्रमजनितसंस्कारेण तमेव क्रमविशेषं स्मृत्वा तेनैव क्रमेणोच्चार्यमाणत्वम् । 
@@ -643,6 +987,29 @@ title = "२० शब्दः"
 विलक्षण आनुपूर्वी में अवस्थित अपौरुषेय अक्षर राशि वेद हैं ।  
 ये वेद ऋग्यजु साम और अथर्व नाम से चार प्रकार के हैं ।  
 इन वेदों की शाखा अनन्त हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+And these Vedas congeries of syllables, each of which has its definite place in a regular order from the beginning onwards-continue in an infinite number of branches differing according to the Veda-Ṛg-, Yajur-, Sama- or Atharva- Veda - to which they belong.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is what is meant by saying that the Vedas are not of human authorship and that they are eternal.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This is what is meant by the impersonal character and eternality of the Vedas.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नेद्यः परब्रह्मभूतः नारायणः निखिल हेय प्रत्यनीकः सकलेतर विलक्षणः अपरिच्छिन्न ज्ञानानंदैक स्वरूपः स्वाभाविकानवधिका&शया संख्येय कल्याणगुणगणाकरः स्वसंकल्पानुविधायि स्वरूपस्थितिप्रवृत्ति भेदचिदचिद्वस्तु जातः, अपरिच्छेद्यस्वरूपस्वभावानन महाविभूति । नानाविधानन चेतनाचेतनात्मकप्रपंच लीलो पकरणः इति प्रतिपादितम् ।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -676,6 +1043,32 @@ title = "२० शब्दः"
 एवं आराधित नारायण से प्राप्त होने वाले फलों का प्रतिपादन करता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+And these Vedas, in the form of vidhi, artha- vāda and mantra, denote the proper form of Nārāyaṇa, who is the Supreme Brahman, and the manner in which He is to be propitiated, and finally the particular results that follow when He is propitiated. The entire body of language called Veda, which gives rise to the knowledge of the Supreme Person, of His proper form, of the propitiation of Him, and of the fruit thereof, is eternal.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The words in Vedic passages are uttered in a certain order which is invariably followed by a remembrance of the traditional order existing from time immemorial.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This impersonal character and eternality may be defined in the following manner: A body of’ words is said to possess impersonal character and eternality, if their order of utterance conforms to a pre-established order and proceeds from a remembrance of that order, which arises from the culture shaped by the prior practice of utterance in the same order.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ई विधमुग इतिहासमुलु, पुराणमुलु, धर्म शास्त्रमुलु अनु वीटिचे उपबृंहितमै (विवरणमुलचे पोषिंपबडि नदै ) अंगमुलतो *(*शिक्षा, व्याकरणम्, छंदः, निरुक्तं, ज्योतिषं, कल्पः-अनु आरु अंगमुलतो) कूडिन वेदमुचे तॆलियदगिनवाडुनु, परब्रह्ममैन श्रीमन्नारायणुडु समस्त निंद्यदोषमुलकु विरुद्द मैन स्वभावमुकलवाडु, तनकंटे भिन्नमैन समस्त प्रपंचमु कंटॆ (स्वरूपमुचेतनु, गुणमुलचेतनु) अत्यंत विलक्षणुडैन वाडुनु, कॊलुचुटकु वीलुगानि अपारमुलैन ज्ञानमु, आनंदमु अनुनवि स्वरूपमुग कलवाडु. सहजसिद्धमैन अपरिमितातिशयमु गलिगि लॆक्किंपनलविकानि कल्याणगुणवृंदमुलकु खनियैनवाडु. तन यॊक्क संकल्पमुचे (इच्छचे) नियमिंपबडु स्वरूपमु, उनिकि, प्रवृत्ति (चेष्ट मुन्नगुनदि) पारस्परिकभेदमु अनु वीटितो कूडिन जीव_जडात्मक वस्तुसमुदायमु कलवाडु. इंतयनि कॊलुवरानि स्वरूपमु, स्वभावमु कलिगिन अपारमगु महाविभूति कलवाडु, (महाविभूति शब्दमु इच्चट नित्यविभूतिनि बोधिंचुनु. नित्यविभूति यनगा भगवंतुनकु भोग्यमुगनु, भोगोपकरणमुलु गनु अमरि युन्न श्रीवैकुंठादि समस्तमु.) अनेक विधमुलुग अपारमै युन्न जीव जडात्मक समस्त प्रपंचमुनु तन लीलकु साधनमुगा चेसिकॊन्न वाडु, (कनुक दीनिनि लीलाविभूतियंदुरु.) अनि चॆप्पबडिनदि.
+
+438
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 ते च विध्यर्थवादमन्त्ररूपा वेदाः परब्रह्मभूतनारायणस्वरूपं तदाराधनप्रकारमाराधितात्फलविशेषं च बोधयन्ति। 
@@ -696,6 +1089,23 @@ title = "२० शब्दः"
 
 जिस प्रकार परब्रह्म परमपुरुष श्रीमन्नारायण नित्य हैं  
 वैसे ही उनका स्वरूप, उसका आराधन और उससे मिलने वाले फल इत्यादि अर्थों को बतलाने वाले वेदाख्य शब्द समूह भी नित्य ही है ।  
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is what constitutes non-human authorship and eternal being.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+This order is being maintained by the tradition of recitation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतवरकु चाल विस्तारमुग निरूपिंपबडिन विष यमुलने भगवद्रामानुजुलु ग्रंथनिगमनार्थमै (ग्रंथमुनु मुगिंचुटकै) मरल संग्रहमुग प्रदर्शिंचुचुन्नारु. पै वाक्य मुललो नित्यविभूतितोनु, लीलाविभूतितोनु कूडि निखिल वेद प्रतिपाद्य मैन श्रीमन्नारायणात्मक परंब्रह्मतत्त्वमुनु निरूपिंचिनारु. इप्पुडु सर्वशब्दमुलचेतनु, सर्वमु शरीरमुगा कलिगि- सर्वमुन कंतरात्मयैन श्रीमन्नारायणुडे सामानाधिकरण्यनिर्देशमुनुबट्टि प्रतिपादिंपबडुचुन्नाडनि चॆप्पबडुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -733,6 +1143,32 @@ title = "२० शब्दः"
 इतिहास और पुराणों का निर्माण किया है।+++(5)+++  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Since the Vedas are endless and difficult to understand, the great rsis have been ordered by the Supreme Person to transmit the sense of the Veda in every age in order to help all the worlds, and they have composed the dharmasastras, epics and puranas which are founded on vidhi, arthavāda and mantra. [^294_775] The profane words are extracted as before from the vocabulary of the Vedas and are applied, as before, to certain objects as their names,[^294_776] and their usage is fixed by tradition.
+[^294_775]: 775. S. suggests a distinction between the dharmasastras as continuing and sup- porting the purvabhaga-pre-upanisad Veda-and the epics and puraņas supporting the Upanisads.
+[^294_776]: 776. S. refers justly to VP. 1, 5, 63, quoted by R. supra § 21 in a similar connexion. However, if all the words denoting meanings are ultimately Vedic, is it proper then to define them separately as belonging either to the hymns or to profane parlance?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+These collections of words or syllables existing in a certain order of succession are Vedas and they are four: Rik, Yajus, Saman and Atharvan and each has innumerable branches.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The group of words, so preserved in a fixed order, constitute the Vedas divided into Rik, Yajus. Sama, Atharvana, containing an endless number of branches. The Vedic statements have three forms — vidhi (injunction.) — arthavada (explanatory passage commending the prescribed action or condemning the prohibited action) and mantra (hymns).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+2
+मू॥ ‘सर्वं खल्विदंब्रह्म' 'ऐतदात्म्यमिदं सर्वम् ' 'तत्त्व मसि श्वेत केतो!' एनमेकेवदन्त्यग्निं मरुतो न्ये प्रजा पतिम् | इंद्रमे केप रेप्र्राणम् अपरेब्रह्म शाश्वतम्॥' ‘ज्योतींषिशुकाणिचयानिलो केतयोलोकालोक सालास्त्र. यीच। तयोग्न यश्चाहुतयश्चपंच सर्वे देवा देवकीपुत्रएव॥' ‘त्वंयज्ञस्त्वंवषट्कारः त्वमोंकारः परंतपः॥' 'ऋतधामावसुः पूर्वः वसूनांत्वं प्रजा
+</details>
+
 <details><summary>मूलम्</summary>
 
 वेदानामनन्तत्वाद्दुरवगाहत्वाच्च परमपुरुषनियुक्ताः परमर्षयः कल्पे कल्पे निखिलजगदुपकारार्थं वेदार्थं स्मृत्वा विध्यर्थवादमन्त्रमूलानि धर्मशास्त्राणीतिहासपुराणानि च चक्रुः ।
@@ -764,6 +1200,27 @@ title = "२० शब्दः"
 इन लौकिक शब्दों का मूल स्वरूप वैदिक ही है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+These Vedas consisting of injunctions (vidhis), mantras (hymus), and arthavadas explanatory comments teach us the essential nature of Narayana, who is the Supreme Brahman, the way of worshipping Him and the fruit of such worship.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Now through all these divisions, branches and forms, the Vedas in their totality teach us the nature of Narayana, the supreme Brahman, the mode of worshipping him and the purposes whose fulfilment is brought about by him as a result of such worship.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+पतिः' 'जगत् सर्वं शरीरंते स्थैर्यते वसुधातलम्| अग्निः कोपः प्रसादस्ते सोमः श्रीवत्सलक्षणः||' 'ज्योतिंषि विष्णुः भुवनानिविष्णुः वनानिविष्णुर्गिरयोदिशश्च। वद्यस्समुद्राश्च सएवसर्वं यदस्तियन्नास्तिच विप्र्रवर्य | ' इत्यादि सामानाधिकरण्यप्रयोगेषु सर्वैशः सर्वशरीरतया सर्वप्रकारं ब्रह्मैव अभिधीयत इतिभोक्त म् |
+
+अनुवादमु:- ‘ई समस्तमु ब्रह्ममु' 'इदियंतयु वर मात्मने आत्मगा कलिगियुन्नदि' 'ब्रह्मात्मकुडवु नीवु ः ओ श्वेतकेतू ! ” 'ई परमात्मनु कॊंदरु अग्नियनि चॆप्पुचुन्नारु. कॊंदरु मरु त्तुलनुचुन्नारु. मरिकॊंदरु प्रजापति (ब्रह्म) अनुचुन्नारु.
+वेदार्थ संग्रहमु
+439
+</details>
+
 <details><summary>मूलम्</summary>
 
 लौकिकाश्च शब्दा वेदराशेरुद्धृत्यैव तत्तदर्थविशेषनामतया पूर्ववत्प्रयुक्ताः पारंपर्येण प्रयुज्यन्ते । 
@@ -791,6 +1248,24 @@ title = "२० शब्दः"
 संस्कृत भाषा शब्द और वैदिक शब्द भिन्न है ।  
 ऐसी स्थिति में इन शब्दों को एक कैसे माना जाय ?  
 यह प्रश्न है । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The collections of words called 'Vedas' which remind us of the us of the Supreme Person, His worship and the fruit of that worship are eternal as the Supreme Person Himself.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even as the supreme Person is eternal, the system of words embodying the knowledge concerning him, his worship and the fruits accruing there from, is eternal.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+29
+कॊंदरु इंद्रुडनि, प्राणमनि मरिकॊंदरु, इतरुलु नित्यमगु पर ब्रह्ममनियु चॆप्पुचुन्नारु'. 'लोकमुनगल शुभ्रवर्णमुलगु नक्ष त्रादि ग्रहमुलुनु, मूडुलोकमुलुनु, लोकपालकुलुनु, ऋग्यजु स्पामात्मकमगु वेदत्रयमुनु, दक्षिणाग्नि, गार्हपत्यमु, आहव नीयमनु मूडग्नुलुनु, ऐदु आहुतुलुनु, समस्त देवतलुनु देवकीपुत्रुडगु श्रीकृष्णुडे' 'नीवु यज्ञस्वरूपुडवु, नीवे वषट्कारमु, नीवे प्रणवमु, नीवे उत्कृष्टमगु तपस्सुवु.' 'पूर्ववसुवुललो ऋतुधामयनु नाममुगल वसुवु नीवे, नीवे प्रजापतिवि' 'श्रीवत्स मनु चिह्नमुगल नीकु ई समस्त जगत्तु देहमु, भूमियंतयु नी धैर्यमु, वह्नि नी क्रोधमु, प्रसन्नत-चंद्रुडु' 'नक्षत्रादु लन्नियु विष्णुवे, लोकमुलु विष्णुवे, अरण्यमुलु विष्णुवु, पर्वत मुलु विष्णुवु, दिक्कुलु, नदुलु, समुद्रमुलु, उन्नदि लेनिदि अंतयु--ओ मैत्रेया: विप्रश्रेष्ठा! आ विष्णुवे!' मुन्नगु सामा नाधिकरण्य प्रयोगमुलंदु अन्नि शब्दमुलचेतनु सर्वमु शरीरमु गा कलिगि, सर्वमु प्रकारमुगा (विडदीयरानि विशेषणमुगा) कलिगिन
 </details>
 
 <details><summary>मूलम्</summary>
@@ -821,11 +1296,6 @@ title = "२० शब्दः"
 वेद में कैसा रूप होता है इत्यादि ।  
 </details>
 
-<details><summary>मूलम्</summary>
-
-उच्यते तेषामेव शब्दानां तस्यामेवानुपूर्व्यां वर्तमानानां तथैव प्रयोगः, अन्यत्र प्रयुज्यमानानामन्यथेति न कश्चिद्दोषः ।
-</details>
-
 <details><summary>नीलमेघः - उपसंहारः</summary>
 
 इसे उन शब्दों में भेद नहीं होता है ।  
@@ -836,6 +1306,35 @@ title = "२० शब्दः"
 वेद प्रतिपादित ईश्वर उनका आराधन और उनसे होने वाले फल इत्यादिकों को  
 वैसे सत्य मानना ही वैदिकता है उनमें हेर फेर करना  
 या तोड़ मरोड़ करना उचित नहीं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[[???|777]] In the Vedas the same words have their appointed place in that regular order only and are there alone used, whereas the words used else- where are used differently, so we commit no error.
+[^294_777]: 777. Resp. chandas- and bhāṣā; for references see RENOU, Terminologie, s.v, bhas-.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The words The words employed in ordinary or [[211]] life were also picked out from the Vedas and have been employed in successive ages to denote their respective meanings as before in the Vedas. "If so", it may be asked, (i. e.) if all words with their meanings have been taken from the Vedas, why should a distinction be made between them saying, "This is so in the Vedas" and "This is so and so in ordinary language? " The answer is, "These words used in the Vedic order of succession have a certain meaning. whereas the same words used elsewhere in a different way have a different meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even words used in ordinary linguistic practice, have been taken out of the huge mass of Vedic utterances and are used in their various meanings in accordance with previous usage and flow of tradition. If it is asked, ‘If all words are Vedic words, why are there separate definitions of the Vedic sense and ordinary sense of words? ’ the explanation is that when words are used in the pre-established Vedic order, they carry their original significance, and when they are used in a different order, they bear other meanings. There is no flaw in the procedure whatever.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ब्रह्ममे चॆप्पबडुचुन्नदनि चॆप्पितिमि.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उच्यते तेषामेव शब्दानां तस्यामेवानुपूर्व्यां वर्तमानानां तथैव प्रयोगः, अन्यत्र प्रयुज्यमानानामन्यथेति न कश्चिद्दोषः ।
 </details>
 </details>
 

@@ -20,6 +20,25 @@ title = "०५ सामानाधिकरण्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+For sāmānādhikaranya is the application of two terms to connote one meaning under the aspects of two modifications.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Co-ordinate predication is the application of two terms to a single entity through connotation of its two modes.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+14. 'प्रकृति-पुरुषुलु नियमिंचुवाडुनु, त्रिगुणमुल कतीतु डै वाटिनि वशपरचुकुन्नवाडुनु परमात्म] [श्वे. 6-32]
+
+'पुट्टुकलेनि वारिरुवुरु कलरु. ऒकडु सर्वस्वतंत्रुडगु वर मात्म. रॆंडववाडु आतनिचे नियमिंपबडु जीवुडु.' [श्वे. 1-17] इत्यादि वंदलादि श्रुतिवचनमुल चेतनु, वाटिनि पोषिंचुनट्टि-
+</details>
+
 <details><summary>मूलम्</summary>
 
 सामानाधिकरण्यं हि द्वयोः पदयोः प्रकारद्वयमुखेनैकार्थनिष्ठत्वम् । 
@@ -40,6 +59,23 @@ title = "०५ सामानाधिकरण्यम्"
 मुख्यवृत्ति अर्थात् शब्दशक्ति के अनुसार ही लग जाता है,  
 लक्षणा को अपनाने की आवश्यकता नहीं पड़ती ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+In our interpretation it retains its primary meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+On our view co-ordinate predication is given its straight and primary significance.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+15. 'ई जगत्तु अंतयु नीकु शरीरमु. ई भूतलमे नीकु
 </details>
 
 <details><summary>मूलम्</summary>

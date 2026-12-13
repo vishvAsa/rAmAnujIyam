@@ -48,6 +48,37 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^261_550] So, again, in the Mahabharata in the Brahmarudrasamvada, where Brahma tells Rudra: "He is the immanent soul of you and me and whoever else has a body: "[^261_551] i.e, the sovereign Lord Narayana exists as the immanent soul in Rudra, Brahma and all embodied beings.
+[^261_550]: 550. BrS. 4, 1, 3 atmeti tupagacchanti grähyanti ca; cf. ŚBh.: The sages look upon God as the all-ensouling principle, for this is taught by a number of texts like the Antaryämibrähmana.
+[^261_551]: 551. MBh. 12, 353 ff. (Calc. Ed. 13743) which reads mamantarātmā tava ca.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the Mahabharata also, in the dialogue between Brahma and Rudra, Brahma says Rudra:- to ""* (He) is the inner self of you, of myself, and of all who are called embodied beings" (i. e.) Narayana, who is the Supreme Ruler (Parameswara) is the Inner Self of Rudra, Brahma, and other embodied beings, (dehi).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+So it is that itself which exists as cause and effect. He alone is thus embodied in all conditions. The Vakyakara brings out the reason in the words, ‘For all emanates from it’. The Sutrakara has formulated the idea in the Sutra, ‘The seekers meditate on him as the self and the scriptures teach him as the self (4:1:3)’. 1. 53. In the Mahabharata Brahma addressed these words to Rudra: ‘Your inner self, my inner self, and the inner self of all embodied beings is the supreme Lord, Narayana (Moksha. 179:4)’. The supreme Lord Narayana exists as the inner self of Rudra, Brahma and all other embodied beings.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+इति.
+मू॥ महाभारतेच ब्रह्मरुद्र संवादे ब्रह्मरुद्रं प्र - त्याह - तवांतरात्मा ममच. येचान्येदेहि संज्ञिताः' इति रुद्रस्य, ब्रह्मणश्च अन्येषां च देहिनां पर- मेश्वरो नारायणः अंतरात्मतया अवस्थितः इति | तथा ततैव- 'विष्णुरात्मा भगवतो भवस्यामिततेजसः तस्माद्ध- नुर्ट्या स्पर्शं सविषेषे महेश्वरः॥ इति | ततैन 'एता द्वौविबुधश्रेष्ट्ला प्रसादधतौ स्मृता।
+336
+2
+वेदार्थ संग्रहः
+
+तदादर्शितपँथानौ सृष्टिसंहारकारकौ॥ अंतरा - त्मतया अवस्थित नारायणदर्शितपथ ब्रह्मरु सृष्टि संहारकार्यकरौ इत्यर्थ॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 महाभारते च ब्रह्मरुद्रसंवादे  
@@ -101,6 +132,29 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 इस वचन से भी  
 श्रीविष्णु भगवान् शंकरजी के अन्तरात्मा सिद्ध होते हैं।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Likewise in the same epic: "Visnu is the soul of the venerable Bhava whose might is immense.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the same (treatise) occurs (the following):- "Vishnu is the soul of Bhagavan Siva (Bhava) who is possessed of immeasurable splendour”).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+And in the same work these further passages are found: ‘Vishnu is the atman of the blessed Bhava, possessing unlimited energy.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- महाभारतमुन ब्रह्मरुद्रुल संवादमु नंदु ब्रह्म-रुद्रुनितो निट्ल नॆनु--
 </details>
 
 <details><summary>मूलम्</summary>
@@ -161,6 +215,31 @@ title = "१३ ब्रह्म-शिवान्तर्यामिता
 इस अन्तर्यामी परमात्मा पर ध्यान रखकर ही  
 अथर्व शिर में रुद्र ने अपने अन्तर्यामी की महिमा का वर्णन किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Therefore the sovereign Lord suffers the bow to be drawn"; [^261_552] again in "those two chief gods, who are believed to have sprung from His serenity and from His wrath, work creation and destruction when He has shown them the way,"[^261_553] i.e, Nārāyaṇa, existing as their immanent soul, shows Brahma and Rudra the way so that they can work creation and resorption respectively.
+[^261_552]: 552. MBh. 8, 1503cd-1504ab (C. reading Visnus cātmā); in the context Vişnu enters the bow.
+[^261_553]: 553. MBh. 12, 343, 19 (C. 12146, reading adesita): Brahma is sprung from His serenity (prasada), Rudra from His wrath.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+* Mahabharata: mo: 179-4 + Do Do: 196-16 ··155 In the same (again occurs) the following):- "* These two (Brahma and Rudra), greatest of gods who are stated to have been produced from the graciousness (prasada) and wrath (respectively) of Vishnu, act as the agents of creation and destruction following the path pointed out by Him (Narayana)". The meaning is:- Brahma and Rudra carry out the work of creation and destruction, having been shown the way by Narayana who resides within them as their Inner Self.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He withstood therefore the touch of that bow-string (Karna. 35: 50). ’ Again, these two are the best of the celestials. They are born of favour and anger. They are shown the way by him and bring about creation and destruction (Mokhsa. 169:19)’. It means that Narayana, who dwells in them as their inner soul, shows them the way and thus they, Brahma and Rudra, become the creator and destroyer respectively.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+“नीकुनु, नाकुनु, देहधारुलैन इतरुलॆव्वरुकलरो वारिकिनि अंतरात्म (श्रीमन्नारायणुडु)" अनि (भार. मो. धर्म-173) “रुद्रु नकु, ब्रह्मकुनु, इतरुलगु देहधारुलगु जीवुलकुनु परमेश्वरुडगु श्रीमन्नारायणुडे अंतरात्मगा नुन्नाडु" अनि (अर्थमु).
 </details>
 
 <details><summary>मूलम्</summary>

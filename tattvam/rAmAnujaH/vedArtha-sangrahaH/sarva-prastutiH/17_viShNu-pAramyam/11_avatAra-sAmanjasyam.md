@@ -131,6 +131,34 @@ title = "११ अवतार-सामञ्जस्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 107. We have to understand that when Visnu[^260_543]-who is the Sup- reme Entity as declared in the text (which deals with this topic exclusively), that only the cause is the right object of meditation-enters into an effect, then this entering into an effect is a voluntary descent of Him, so as to help the world, just for his sport: thereby He completes the number of entities of certain categories which are his own effects.
+[^260_543]: 543. The Supreme Being is here referred to by His name Visnu (rather denoting an aspect of the total divine personality Narayana,), because this name figures in the. AtharvasikhUp.; rightly S. comments: atha brahmavisnurudrendräs te sarve samprasu- yanta iti vinoh karyatvasravanat paratvavaikalyasankam vyudasyati. It would appear from this paragraph that to R. Visnu would primarily denote the God as the God of incarnations: the etymology vis-, always present to his mind, would favour this view.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+But it may be asked:- "How is it that, in a sentence which lays down (the injunction) that only the (Ultimate) Cause is to be meditated upon, Vishnu, who is described as the Supreme Reality in passages which are devoted to no other purpose than the determination (of the Supreme Reality) is placed among created beings? " (The answer to this question is as follows:-) "We have to understand that Vishnu who is placed here alongside Brahma and Rudra wanted to complete the number of the Reals (tattvas) who were His own creations and, by way of sport and by His own will, incarnated as Vishnu (to make the number three).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The passage may be summed up in these words: The supreme Brahman which is designated here as ‘the subtle space’ is that reality, whose play unfolds itself as the creation, maintenance, and dissolution of the entire cosmos.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+332
+
+पादिंपबडिनट्लु पूर्वमे चॆप्पबडिनदि.
+वेदार्थ संस्त्रहः
+विवरणमु:- ई पै ग्रंथमुनुबट्टि ब्रह्मरुद्रेंद्रादिदेवतल यंदॆट्टि पुट्टुककलदो अट्टिदे श्रीमन्नारायणुनियंदु कलदनुट कुदरदनियु, आयायि युगमुलयंदु, लोकोद्धरणमुनकै लील गा भगवानुनि स्वसंकल्पमुचे कल्पिंचुकॊन्न अवतारमुले अवि कनुक वाटिनि ब्रह्मादुलपुट्टुक वंटिविगा परिगणिंपरादनियु कनुक 'कारणंतु ध्येयः' इत्यादि अधर्वशिरोवाक्यमुन पुट्टुकगल ब्रह्म रुद्रादुल नडुम विष्णुनिर्देशमु विरुद्धमॆंतमात्रमु कादनि भगव द्रामानुजुल तात्पर्यमु स्पष्टमगुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यः पुनः कारणस्यैव  
@@ -181,6 +209,30 @@ title = "११ अवतार-सामञ्जस्यम्"
 यह बात पहले ही कही जा चुकी है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So, as a matter of sport, the Supreme One becomes Upendra,[^260_544] completing thereby the number of divini- ties.
+[^260_544]: 544. For the story of Krsna and the cows and Kṛṣṇa's consecration by Indra with the name Upendra, cf. Harivamša ch. 75 and VP. 5, 12, esp. 12-15. Likewise the Supreme Brahman has voluntarily descended into the shape of Dasaratha's son Rāma, thereby completing the number of kings of the Solar Dynasty.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This is just like [[153]] of the Supreme Being incarnating as Upendra, by way of sport, to complete the number of the gods (devas), and also like the Supreme Brahman incarnating, by His by His own will, as the son Dasaratha to complete the number of kings born of the solar race, and like Bhagavan incarnating in the house of Vasudeva by His own will to relieve the burden on the goddess of the earth, while completing the number of the kings of the lunar race.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To that reality belong the eightfold qualitative perfections like the total impossibility of sin and sorrow.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥यत्पुनः अथर्वशिरसि रुद्रेण स्व सर्वैश्वर्यं प्रपं- चितं, तत् 'सोबन रादन रंपाविशत्' इति परमात्म प्र्रवेशादुक्त म् इति श्रुत्यैव व्यक्तम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा लीलया देवसंख्यापूरणं कुर्वत उपेन्द्रत्वं परस्यैव,  
@@ -198,6 +250,31 @@ title = "११ अवतार-सामञ्जस्यम्"
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+Similarly the Venerable Lord has voluntarily descended in the House of Vasudeva, to incarnate Himself in Krsna in order to support the world, thereby completing the number of scions of the Lunar Dynasty.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It has already been said that, in dealing with creation (srishti) and (pralaya), Narayana alone is stated to ultimate cause.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Both these — the substantive being of Brahman and its glorious perfections — are to be searched out and investigated.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+‘रास्त्रदृष्ट्यातूपदेश्लो वामदेववत्' (ब. सू. 1-1-31) इति सूत्रकारेण एवमादी नामर्थः प्रतिपा-
+
+दितः 1
+</details>
 
 <details><summary>मूलम्</summary>
 

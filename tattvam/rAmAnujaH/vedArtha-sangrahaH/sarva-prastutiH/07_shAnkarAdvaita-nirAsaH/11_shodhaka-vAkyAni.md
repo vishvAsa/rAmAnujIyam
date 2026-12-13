@@ -77,6 +77,36 @@ title = "११ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 37. We have already pointed out that Brahman is declared to be differentiated by all the qualities ascribed to him: for even the so-called purifying statements, satyam jñānam anantam brahma, anando brahma etc, do not contradict the assertion that one denoted object may be qualified by a number of qualities which are established by sämänädhikaranya[^210_174] construc- tions and by the original sense of the terms. [[P211]]
+[^210_174]: 174. samanadhikaranya shows a distinct peculiarity in the one entity denoted: the stock-example nila utpalah is "a lotus that is blue and thus distinguished from white and red ones." The sense of a word established by grammatical analysis into root (dhatu), stem (prätipadika) and declined form (pada) shows again a number of peculiari- ties proper to the concept denoted: it may have a gender, be singular, dual or plural, govern or be governed in case relation etc., supra § 28.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the clarificatory passages also, like "Brahman is the true, the conscious, the infinite" and *"Brahman is bliss (ananda)," it has already been pointed out that only a Brahman with all manner of attributes is referred to, since the purport of grainmatical apposition (samanadhikaranya) is not opposed to the indication of a single object qualified by more attributes than one.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Coming to those passages in the Scriptures which aim at determining the nature of Brahman, the direction of interpretation has already been laid down. The definitive sentences like ‘Brahman is real, knowledge and infinite (Tai. 2:2)’ and ‘Brahman is bliss (Tai. 3:6)’ following the principle of co-ordinate predication, define Brahmin as characterized by plurality of qualities. There is no contradiction involved in the procedure. Brahman characterized by all the qualities is thus presented.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥शोधकवाक्यान्यपि निरवद्यं सर्वकल्याणगुणाकरं ब्रह्म
+118
+वेदार्थ संग्रहः
+
+शोधयन्ति. सर्वप्रत्यनीकाकारबोधने..पि, तत्तत्प्रत्य नीकाकारतायां भेदस्य अवर्णनीयत्वात् न निर्विशेषत्व सिद्धिः.
+
+अनुवादमु:- शोधकवाक्यमुलुकूड निरवद्यमु (ऎट्टिदोष मुलु लेनिदियु) समस्त कल्याणगुणमुलकु स्थानमैनट्टिदियुनगु परब्रह्ममुने शोधिंचुचुन्नवि. सर्वविध हेयगुणविरहितमुग परब्रह्ममु (शोधकवाक्यमुलचे) बोधिंपबडिनप्पटिकिनि, आयायि हेयगुणमुलकु प्रत्यनीकमगु (विरुद्दमगु) भेदमु कूड विडुव रानिदेकावुन, ऎट्टि विशेषमुलुलेनिदि. ब्रह्ममनुट सिद्धिंपदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 शोधकेष्व् अपि सत्यं ज्ञानम् अनन्तं ब्रह्म, आनन्दो ब्रह्मेत्यादिषु वाक्येषु सामान्याधिकरण्यव्युत्पत्तिसिद्धानेकगुणविशिष्टैकार्थावबोधनम् अविरुद्धम् इति सर्वगुणविशिष्टं ब्रह्माभिधीयत इति पूर्वम् एवोक्तम् ।
