@@ -804,7 +804,7 @@ Otherwise, even in that case, the predication of non-unity would be unavoidable 
 
 <details><summary>मूलम्</summary>
 
-... otherwise the distinctive power of several attributes would lead us, in this case also, to the assumption of several substances to which the several attributes belong.
+अन्यथा तत्रापि व्यावर्तकत्वेनानेकत्वमपरिहार्यम्।
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
@@ -2197,7 +2197,7 @@ Therefore, by means of this passage, namely,287 "The Brahman is Existence, Knowl
 
 <details><summary>ललित-कृष्णः</summary>
 
-विशेषणों को व्यावर्त्तक ( इतर भेदक ) प्रवृत्ति होती है।
+विशेषणों को व्यावर्त्तक ( इतर भेदक ) प्रवृत्ति होती है। 'सत्यं ज्ञान मनन्तं ब्रह्म" इस वाक्य से, जगज्जन्मादि कारण रूप से प्रतिज्ञात ब्रह्म अन्यान्य समस्त पदार्थों से विलक्षण स्वरूप वाला लक्षित होता है,, इसलिए दोनों प्रकार के विशेषणों में अन्योन्याश्रता नहीं होती।
 </details>
 </details>
 
@@ -2259,7 +2259,7 @@ Consequently, it is a settled conclusion that the Brahman who is the cause of th
 
 <details><summary>ललित-कृष्णः</summary>
 
-'सत्यं ज्ञान मनन्तं ब्रह्म" इस वाक्य से, जगज्जन्मादि कारण रूप से प्रतिज्ञात ब्रह्म अन्यान्य समस्त पदार्थों से विलक्षण स्वरूप वाला लक्षित होता है,, इसलिए दोनों प्रकार के विशेषणों में अन्योन्याश्रता नहीं होती। समस्त जगत् के जन्मादि के कारण, निर्दोष, सर्वज्ञ, सत्य संकल्प और सर्वशक्ति संपन्न ब्रह्म लक्षण द्वारा प्रतिपाध है, ऐसा सिद्ध होता है।
+समस्त जगत् के जन्मादि के कारण, निर्दोष, सर्वज्ञ, सत्य संकल्प और सर्वशक्ति संपन्न ब्रह्म लक्षण द्वारा प्रतिपाध है, ऐसा सिद्ध होता है।
 </details>
 </details>
 

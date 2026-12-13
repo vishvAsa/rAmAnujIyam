@@ -119,19 +119,20 @@ title = "१२ अन्तरात्म-परामर्शेनोक्
 
 <details><summary>Van Buitenen</summary>
 
-§ 108. We have explained before that it is Nārāyaṇa whom the con- texts that deal with creation and resorption declare to be the supreme cause.
+If in the Atharvaśiras Upanisad Rudra enlarges upon his own universal sovereignty,[^260_545] then this is true-as witness so'ntarād antaram prāviśat — in so far as the Supreme Spirit has entered into him: this is made clear by the śruti itself.
+[^260_545]: 545. AtharvasirUp. 1 deva ha vai svargam lokam ayams te rudram aprechan ko bhavan iti/ so 'bravid aham ekah prathamam asid vartāmi ca bhaviṣyāmi ca nanyaḥ kaścin matto vyatirikta iti/ so 'ntarad antaram prāvisad diso vyantaram prāvisat (S. reads disaś cantaram samprāvisat).
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-all contexts dissolution be the Note:-An avatara is not a creation by somebody else. It is a form taken by the Supreme Being, by His own will, for a definite purpose. So an avatara is not a karya (effect) and may be the karana or cause, It may be objected again that, in the Atharva Siras, Siva describes himself as possessed of supreme lordship.
+all contexts dissolution be the Note:-An avatara is not a creation by somebody else. It is a form taken by the Supreme Being, by His own will, for a definite purpose. So an avatara is not a karya (effect) and may be the karana or cause, It may be objected again that, in the Atharva Siras, Siva describes himself as possessed of supreme lordship. The Sruti itself replies to this objection by saying: "He has entered into all and into all the quarters. " (The word 'He' in this sentence refers to the Supreme Being and not to Siva). Therefore, it was said so by Siva on the ground that the Supreme Being had entered into Him.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-There are concordant texts like the one which says, ‘To those who understand here the atman and his eternal excellences, will accrue freedom in all the worlds (Chan. 8:1: 6)’.
+In the Upanishad called Atharvangiras, Rudra expatiates upon his universal greatness and glory. That has to be understood as a speech grounded on the fact of Brahman entering into all beings as their soul. The text itself clarifies the whole position by saying, ‘He entered the inmost recess’.
 
 </details>
 
@@ -194,23 +195,23 @@ There are concordant texts like the one which says, ‘To those who understand h
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-If in the Atharvaśiras Upanisad Rudra enlarges upon his own universal sovereignty,[^260_545] then this is true-as witness so'ntarād antaram prāviśat — in so far as the Supreme Spirit has entered into him: this is made clear by the śruti itself.
-[^260_545]: 545. AtharvasirUp. 1 deva ha vai svargam lokam ayams te rudram aprechan ko bhavan iti/ so 'bravid aham ekah prathamam asid vartāmi ca bhaviṣyāmi ca nanyaḥ kaścin matto vyatirikta iti/ so 'ntarad antaram prāvisad diso vyantaram prāvisat (S. reads disaś cantaram samprāvisat).
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
-The Sruti itself replies to this objection by saying: "He has entered into all and into all the quarters. " (The word 'He' in this sentence refers to the Supreme Being and not to Siva). Therefore, it was said so by Siva on the ground that the Supreme Being had entered into Him.
+The Sutrakara himself has explained the meaning of this and other such passages by saying, "This instruction (is based) on insight into the Sastras, as by Vamadeva" (I-1-81).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-In some passages directing the seeker to meditate upon the cause of the universe Vishnu, specifically determined as the highest reality in sections meant exclusively for the specific determination of the highest reality, is himself included and enumerated among the effects. That inclusion and enumeration among the effects of that ultimate cause itself is to be understood in terms of the descent of the cause into the realm of the effects, as a matter of voluntary ingression, in pure sport, for fulfilling its own effects-series and to accomplish the good of the world. The supreme Lord did become the younger brother of Indra, thereby fulfilling the realm of the gods.
+The law governing the right interpretation of all such texts has been laid down by the author of the Sutras, ‘The instruction is from the standpoint of the Shastras as in the case of Vamadeva (1, i, 31)’.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+‘रास्त्रदृष्ट्यातूपदेश्लो वामदेववत्' (ब. सू. 1-1-31) इति सूत्रकारेण एवमादी नामर्थः प्रतिपा-
+
+दितः 1
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -218,10 +219,6 @@ In some passages directing the seeker to meditate upon the cause of the universe
 गलनु.
 ‘देवतलु स्वर्गलोकमुन रुद्रुनि दरिचेरि प्रश्निंचिरि. 'नीवॆव्व डवु' अनि. अतडनेनु 'ने नॊक्कडने मुंदुंटिनि, उन्नानु, उंड नाकंटॆ वेरॆव्वरुलेरु.' अनि. परमात्मतो कूडिनवाडगुटचे (स्को नरात्) शरीरमुन लोनगल प्राणादुलकुगूड लोपलनुन्न जीवुनि (अन्तरं) प्रवेशिंचॆनु (प्राविशत्) दिक्कुलकु लोन प्रवेशिंचॆनु. नेने नित्यानित्युडनगु ब्रह्मनु. नेने ब्रह्ममुनु' अनि वैवाक्य तात्पर्यमु. इक्कड रुद्रुडु जीवादुललो प्रवेशिंचि तन सर्वेश्वर त्वमुनु चाटिनाडु कनुक रुद्रुणे सर्वेश्वरुडु एल कारादनि पूर्व पक्षाभिप्रायमु. 'सोऒनरात्' अनुचोटुनगल ‘सः' अनुपदमुनकु परमात्मयनियर्थमु. सोन्तराद् - परमात्मतोकूडिनवाडुकनुक;
 \= अन्तरं\=लोन; प्राविशत् \= प्रवेशिंचॆनु. अनियर्थमु. दीनिनिबट्टि रुद्रुनकुगल सर्वेश्वरत्वमु-परमात्मतोकूडियुंडुटवलन कल्गि नदेतप्प स्वतंत्रमैनदिकादनियु, परमात्म श्रीमन्नारायणुडे कनुक सर्वेश्वरत्वमु वास्त वमुग नायनदेननियु वैश्रुति स्पष्ट परचुचुन्नदनि यभिप्रायमु.
-
-मू॥ यथोक्तं पह्ला देनापि—'सर्वगत्वादनन स्य स एवाह - मवस्थितः| मत्तः सर्व, महं सर्वं, मयि सर्वं नना- तने॥' इत्यादि. (वि. 1-19-85) अत-‘सर्वगत्वाद नन्तस्य' इति हेतुरुकः॥ स्वशरीरभूतस्य सर्वस्य चिद - चिद्वस्तुनः आत्मत्वेन सर्वगतः परमात्मा इति, सर्वे- शब्दाः सर्वशरीरं परमात्मानमेव अभिदधतीत्युक्त म् ।
-334
-वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -275,26 +272,39 @@ In some passages directing the seeker to meditate upon the cause of the universe
 
 <details><summary>Van Buitenen</summary>
 
-[^260_546] The author of the Sutras declares in sastradṛṣṭyā tūpadeso vämadevavat that this is the meaning of statements of this type;
-[^260_546]: 546. "He has entered within from elsewhere": S: sarirad antarasya praṇader apy- antaram jivam prāvisat.
+[^260_546] The author of the Sutras declares in sastradṛṣṭyā tūpadeso vämadevavat that this is the meaning of statements of this type; like that of Prahlada for example: "Because the Infinite One is omnipresent, I am He.
+[^260_546]:546. "He has entered within from elsewhere": S: sarirad antarasya praṇader apy- antaram jivam prāvisat.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-The Sutrakara himself has explained the meaning of this and other such passages by saying, "This instruction (is based) on insight into the Sastras, as by Vamadeva" (I-1-81). So also has it been stated by Prahlada:- "Since Ananta (Narayana) pervades everywhere, I am He; from me (arises) all; I am all; everything is in me who am eternal. " Vishnu puranam: 1-19-85.
+So also has it been stated by Prahlada:- "Since Ananta (Narayana) pervades everywhere, I am He; from me (arises) all; I am all; everything is in me who am eternal. " Vishnu puranam: 1-19-85.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-He voluntarily descended to the mundane world and became the son of Dasaratha, thereby fulfilling the dynasty of the solar kings. The same Lord took birth in Vasudeva’s household voluntarily for removing the burden on earth, thereby fulfilling the Lunar Dynasty. In the sections devoted specifically to the topic of the creation and dissolution of world, Narayana alone is represented as the ultimate cause, as previously elucidated.
+Even Prahlada proclaims, ‘As the infinite one is all-pervading, I am he, all things arise out of me and they all dwell In me, the primeval one (Vi. Pu. 1:19:85),.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 अतः ‘अहम्' इतिशब्दः स्वात्मस्त्रकारिणं परसूत्मान- “मेव अच्छ षैः
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मू॥ यथोक्तं पह्ला देनापि—'सर्वगत्वादनन स्य स एवाह - मवस्थितः| मत्तः सर्व, महं सर्वं, मयि सर्वं नना- तने॥' इत्यादि. (वि. 1-19-85) अत-‘सर्वगत्वाद नन्तस्य' इति हेतुरुकः॥ स्वशरीरभूतस्य सर्वस्य चिद - चिद्वस्तुनः आत्मत्वेन सर्वगतः परमात्मा इति, सर्वे- शब्दाः सर्वशरीरं परमात्मानमेव अभिदधतीत्युक्त म् ।
+334
+वेदार्थ संग्रहः
+
+इति.
+मू॥ महाभारतेच ब्रह्मरुद्र संवादे ब्रह्मरुद्रं प्र - त्याह - तवांतरात्मा ममच. येचान्येदेहि संज्ञिताः' इति रुद्रस्य, ब्रह्मणश्च अन्येषां च देहिनां पर- मेश्वरो नारायणः अंतरात्मतया अवस्थितः इति | तथा ततैव- 'विष्णुरात्मा भगवतो भवस्यामिततेजसः तस्माद्ध- नुर्ट्या स्पर्शं सविषेषे महेश्वरः॥ इति | ततैन 'एता द्वौविबुधश्रेष्ट्ला प्रसादधतौ स्मृता।
+336
+2
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -324,15 +334,9 @@ He voluntarily descended to the mundane world and became the son of Dasaratha, t
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-like that of Prahlada for example: "Because the Infinite One is omnipresent, I am He.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
-In the Upanishad called Atharvangiras, Rudra expatiates upon his universal greatness and glory.
+Here the basis for such a proclamation is given clearly by the clause, ‘As the infinite one is all-pervading’.
 
 </details>
 
@@ -381,7 +385,7 @@ All is from me, I am all, all is in me everlasting, etc"[^260_547] Here the grou
 
 <details><summary>rAghavAchAr</summary>
 
-That has to be understood as a speech grounded on the fact of Brahman entering into all beings as their soul. The text itself clarifies the whole position by saying, ‘He entered the inmost recess’. The law governing the right interpretation of all such texts has been laid down by the author of the Sutras, ‘The instruction is from the standpoint of the Shastras as in the case of Vamadeva (1, i, 31)’. Even Prahlada proclaims, ‘As the infinite one is all-pervading, I am he, all things arise out of me and they all dwell In me, the primeval one (Vi. Pu. 1:19:85),.
+As the highest Self pervades all beings, sentient and non-sentient, and as they form his body, all terms denote him, whose body all these entities are.
 
 </details>
 
@@ -425,19 +429,19 @@ That has to be understood as a speech grounded on the fact of Brahman entering i
 <details><summary>Van Buitenen</summary>
 
 So we have said[^260_548] that all words denote the Supreme Spirit Himself as embodied by all entities.
-[^260_548]: 548. Supra, $17.
+[^260_548]: 548. Supra, $17. Hence the word "I" denotes the Supreme Spirit as the substance modified by a mode of which He himself is the soul.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-Therefore, it has been said that all words (like Siva and the rest) denote only the Supreme Being.
+Therefore, it has been said that all words (like Siva and the rest) denote only the Supreme Being. Hence the word 'I' (aham) in Prahlada's speech refers only to the Supreme Being who has for His modes (prakara) the soul of himself.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-Here the basis for such a proclamation is given clearly by the clause, ‘As the infinite one is all-pervading’.
+Therefore the term ‘1’ signifies the Paramatman of whom the individual self is a mode.
 
 </details>
 
@@ -480,21 +484,9 @@ Here the basis for such a proclamation is given clearly by the clause, ‘As the
 अहंबुद्धि से परमात्मा की उपासना करनी चाहिये  
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-Hence the word "I" denotes the Supreme Spirit as the substance modified by a mode of which He himself is the soul.
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-Hence the word 'I' (aham) in Prahlada's speech refers only to the Supreme Being who has for His modes (prakara) the soul of himself.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
-As the highest Self pervades all beings, sentient and non-sentient, and as they form his body, all terms denote him, whose body all these entities are.
+It is for this reason that the Vakyakara holds, ‘One should grasp it as one’s own atman, for all emanates from it’, and thus advocates the meditation on Brahman as the ‘ego’.
 
 </details>
 
@@ -548,7 +540,7 @@ The Vakyakara, therefore says, "It is said in such statements as Brahman should 
 
 <details><summary>rAghavAchAr</summary>
 
-Therefore the term ‘1’ signifies the Paramatman of whom the individual self is a mode.
+All entities—individual selves and physical forms— both in unmanifested and manifested states are constitutive of the body of the highest Self. So it is that itself which exists as cause and effect. He alone is thus embodied in all conditions. The Vakyakara brings out the reason in the words, ‘For all emanates from it’.
 
 </details>
 
@@ -624,7 +616,7 @@ The same declares the Author of the Sutras in: "But as the self: this they accep
 
 <details><summary>rAghavAchAr</summary>
 
-It is for this reason that the Vakyakara holds, ‘One should grasp it as one’s own atman, for all emanates from it’, and thus advocates the meditation on Brahman as the ‘ego’. All entities—individual selves and physical forms— both in unmanifested and manifested states are constitutive of the body of the highest Self.
+The Sutrakara has formulated the idea in the Sutra, ‘The seekers meditate on him as the self and the scriptures teach him as the self (4:1:3)’.
 
 </details>
 

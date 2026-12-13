@@ -105,12 +105,6 @@ This error results from your taking the identity taught in the Upanishads as ide
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
--
-नादि : महान् गुणगणः प्रतिपादितोभवति । सामानाधि- करण्यंच मुख्यवृत्त म् |
-</details>
-
 <details><summary>मूलम्</summary>
 
 ईश्वरस्य स्वरूपेण तादात्म्यवर्णने स्याद् अयं दोषः । 
@@ -158,7 +152,7 @@ The grammatical apposition or co-ordination samanadhikaranya in "That Thou Art" 
 
 <details><summary>rAghavAchAr</summary>
 
-Not merely is there no error, but there is also the merit of fully elucidating the great attributes of God involved in his sustaining the entire universe as its Ruler. And further, the passages embodying co-ordinate predication are taken in their direct and primary import.
+Not merely is there no error, but there is also the merit of fully elucidating the great attributes of God involved in his sustaining the entire universe as its Ruler.
 
 </details>
 
@@ -266,6 +260,18 @@ and the samānādhikaranya thus retains its proper sense.
 
 If the pot is different from the cloth, the pot cannot exist in the cloth.
 
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+And further, the passages embodying co-ordinate predication are taken in their direct and primary import.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+नादि : महान् गुणगणः प्रतिपादितोभवति । सामानाधि- करण्यंच मुख्यवृत्त म् |
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>

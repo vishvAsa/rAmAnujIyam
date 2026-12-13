@@ -51,27 +51,27 @@ title = "०२ जीवनां स्वरूपं साम्यं च"
 
 <details><summary>rAjagopAla</summary>
 
-As stated in the following sloka :— "The soul or self is of the nature of bliss (ananda); it is of the nature of knowledge (jnana); it is spotless (pure). Suffering (dukkha), ignorance and impurities are the qualities of prakriti (or matter) and not of the soul. This means that since the qualities (like suffering, ignorance and impurities) are due to karma, which arises from the soul's association with prakriti, they do not pertain to the substance or essential nature (svarupa) of the soul. By association with prakriti, suffering and the like result;
+As stated in the following sloka :— "The soul or self is of the nature of bliss (ananda); it is of the nature of knowledge (jnana); it is spotless (pure). Suffering (dukkha), ignorance and impurities are the qualities of prakriti (or matter) and not of the soul. This means that since the qualities (like suffering, ignorance and impurities) are due to karma, which arises from the soul's association with prakriti, they do not pertain to the substance or essential nature (svarupa) of the soul. By association with prakriti, suffering and the like result; by dissociation from prakriti, they cease to exist.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-That these are the quintessential principles may be substantiated: ‘The self is filled with nirvana; and is filled with knowledge and is pure. Sorrow, ignorance and impurity are the properties of matter and not of the self (Vi. Pu. 7:7:22)’.
+That these are the quintessential principles may be substantiated: ‘The self is filled with nirvana; and is filled with knowledge and is pure. Sorrow, ignorance and impurity are the properties of matter and not of the self (Vi. Pu. 7:7:22)’. The latter are contingent, having been brought about by karma, which is due to association with matter. They are not due to the inherent characteristics of the self.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मू॥ "ऐक्यवाक्यविरोधात् एतत् अपरमार्थसगुणब्रह्म विषय
-अभ्युपगन्त व्यम्"--इत्तिचेत्; पृथक्त्वज्ञान स्यैव साक्षात् अमृतत्वप्राप्ति साधनत्वश्रवणात् विपरीतं कस्मात् नभवति?
+अनुवादमु:- इट्लु चॆप्पबडिनदि - 'ज्ञानानंदमयुडै निर्मल स्वभावुडै न ई जीवुनकु दुःखमु, अज्ञानमु मुन्नगु धर्ममुलु प्रकृति (देहमु) यॊक्क संबंधमुचे नेर्पडिन वेकानि आत्मकु सह जमुलुकावु' (पुट 23 चू.) प्रकृतियॊक्क संबंधमुचे कल्गिन कर्म. मुनुबट्टि एर्पडिन नगुटचे (सुख दुःखादुलु) आत्मस्वरूप मूलमु लगु धर्ममुलु कावनि यर्थमु. प्रकृति संबंधमुन्नप्पुडे दुःखादी प्राप्ति, प्रकृति संबंधमु लेनप्पुडु दुखाःदुलु अप्राप्ति (अनगा दुःखादुलु लेकपोवुट) अनु ज्ञानमुनुबट्टि 'दुःखादि धर्म मुलु सकृतिकि चॆंदिन वे' अनि चॆप्पबडिनदि. (वि.पु. 7-8-22)
+</details>
 
-अनुवादमु:- “परब्रह्ममुनकु - जीव_जडप्रपंचमुनकु ऐक्य मुनु बोधिंचु 'तत्त्वमसि' 'ऐतदात्म्य मिदं सर्वं' 'अहं ब्रह्मा स्मि' इत्यादि वाक्यमुकु विरोधमु कल्गुनु कनुक ई वाक्यमु (अन गा 'पृथगात्मानम्' - इत्यादि भेदबोधक वाक्यमु) अवास्तवमैन सगुणब्रह्ममुनु बोधिंचुनदियनि अंगीकरिंपवलसियुन्नदि (अन गा ई वाक्यमु यथार्थतत्त्वमुनु बोधिंचुनदि कादु कनुक —ऐक्य, बोधक वाक्यमुनकु विरोधमु कलुगकुंडगने दीनिनि समन्वयिंपनल युसु)”—अनियन्न चो-'जीवात्म-परमात्मलु वेरनि बोधिंचु वाक्य मुलयॊक्क ज्ञानमे (अनगा भेदज्ञानमे) साक्षात्तु ग अमृतत्वमुनु साधिंचुटक पायमनि श्रुतिवलन तॆलियुचुन्नदिकनुक-विपरीतमुगने,
-वेदार्थ संग्रहमु
-283
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-एल चॆप्परादु? (अनगा ई भेदबोधकवाक्यमुनकु विरोधमु कलुग कुंडग .—अभे वभोधकवाक्यमुने अवास्त वार्णबोधकमनि येल समन्व यिंपरादु) (अनगा इदिये वास्तवमु - इदिये अवास्तवमु अनि निर्णयिंचु ‘विनिगमकमु' (ऒकेपक्षमुनु साधिंचु प्रमाणमु) लेदु कनुक रॆंडिटिनि मुख्यमुगने ग्रहिंपवलसियुंडुननि तात्पर्यमु) मू॥ एतदुक्तं भवति द्वयोः तुल्ययोः विरोधेसति अविरोधे नतयोः विषयः विवेचनीयः इति | कथमविरोधः इतिचेत्. अंतर्यामिरू पेण अवस्थितन्य परस्य ब्रह्मणः शरीर- तया प्रकारत्वात् जीवात्मनः, तत्प्रकारं ह्मैव "त्वम्" इति शब्देन अभिधीयते; तथैवज्ञातव्यम् इति तस्य वाक्यस्य अर्थः॥ एवं भूतात् वात् तदात्मतया अवस्थी तस्य परमात्मनः निखिलदोषरहिततया सत्यसंकल्प- त्वाद्यनवधिकातिशयासंख्येय कल्याणगुणाकरत्वेनच यः पृथग् भावः सोनुसंधेय इति. अस्य वाक्यस्य विषयः इत्ययमर्थः पूर्वमेव असकृदुक्त ः1
-&
+18
+-
+मू॥ यथोक्तं — 'निर्वाणमयएवायमात्माज्ञानमय्कोमलः1 दुःखाज्ञानमलाधर्माः प्राकृतास्तेनचात्मनः॥' प्रकृति संसर्गकृतकर्ममूलत्वात् न आत्मस्वरूपस्त्रयुक्ताः धर्माः इत्यर्थः॥ प्र्राष्त्राप्राप्त विवेकेन 'प्रकृते देवधर्मा.' इत्युक्त म् |
+81
 </details>
 
 <details><summary>मूलम्</summary>
@@ -143,22 +143,14 @@ What is said is this: by distinguishing between that which has got and that whic
 
 <details><summary>rAjagopAla</summary>
 
-by dissociation from prakriti, they cease to exist.
+Hence, by this discernment, they may be seen to belong to prakriti.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-The latter are contingent, having been brought about by karma, which is due to association with matter. They are not due to the inherent characteristics of the self.
+By the method of difference, they are stated to be the properties of matter.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुनादमु:- इदि चॆप्पबडिनट्लगुचुन्नदि. समान बलमुकल रॆंडिटिकि विरोधमु कल्गिनप्पुडु, विरोधमु लेकुंडुनट्लुग वाटियॊक्क विषयमु पर्यालोचन मॊनर्पबडवलसियुंडुनु अनि. विरोधमु लेकुंडुटयॆट्लु? अन्न चो— 'अंतर्यामि स्वरूपुडुगानुन्न परमा त्मकु शरीरमै प्रकारमुगा जीवात्म अमरियुन्नाडुकनुक, जीवात्म प्रकारमुगा (विडदीयरानि विशेषणमुगा) कलिगिन परब्रह्ममे 'त्वम्' (नीवु) अनु शब्दमुचे चॆप्पबडुचुन्नदि. अट्ले अदि तॆलिय दगियुन्नदनि आ वाक्यमुनकर्णमु. जीवात्मकु अंतर्यामिगा आत्म यैयुन्नवाडै समस्त दोषमुलु लेनिवाडुनु, 'सत्यसंकल्पत्वमु' मुन्नगु लॆक्कलेनि अतिशयमुकल कल्याणगुणमुलकु स्थानमैनवाडु नु अयियुन्नाडु कनुक परमात्मकु इट्टि जीवात्मकंटॆ (शरीरमै
-
-284
-वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -272,21 +264,38 @@ The latter are contingent, having been brought about by karma, which is due to a
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Likewise in vidyavinayasampanne brahmane gavi hastini/śuni caiva śvāpake ca panditaḥ samadarsinah[^238_351a] i.e panditaḥ are they whose in- tellects[^238_352] discriminate the proper form of the soul from the prakṛti in the form of god, man, animal, inanimate things with which it is conjoined;
+[^238_351a]: 351a. BhG. 5. 18 "wise men see the same in a Brahmin accomplished in know- ledge and self-discipline, in a cow, an elephant, a dog and a dog-eater". [^238_352]: 352. buddhi-; cf. R. GBh. 5, 18 panditähätmayathatmyavido "knowing the essentials of the atman".
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
-Hence, by this discernment, they may be seen to belong to prakriti.
+The Bhagavad Gita says:- * "In one endowed with learning and character, in one who is a Brahmin only in name, in a cow, in an elephant, so also in a dog and in the man who eats dog's flesh, the wise see the souls to be of the same nature (though in association with bodies that are diverse)". Chap. 5, 18. "The wise" are those who have the wisdom to differentiate, the soul (or atma) from matter The first two words in the sloka are interpreted by Sri Ramunuja in his Gita Bhashya as referring to two individuals. At first sight, it might appear that they mean "in a Brahmin endowed with learning and character”. + [[119]] a (prakriti) which has taken the shapes of gods, animals, men and plants.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-By the method of difference, they are stated to be the properties of matter.
+‘The wise look upon as equal one blessed with knowledge and humility, a mere brahmin, a cow, an elephant, a dog and an outcaste (Gita, 5:18)1. The wise are those who can distinguish the essential nature of the self even though it is associated with any of the varied kinds of bodies, like the heavenly, human, animal and plant.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-प्रकारमुगनमरियुन्न जीवात्मकंटे 'वेरुतनमु' (उपनिषद्वा क्यमुलचे तॆलियबडिन ये भेदमुकलदो अदि) अनुसंधिंपदगि युन्नदि' अनि ईवाक्यमुनकु विषयमु अनि यी यर्थमु पूर्व मे पलुमारुलु चॆप्पबडिनदि.
+('प्र्राष्त्राप्राप्त विवेकेन' अनुमाटकु शास्त्रीयपरिभाषलो अन्वय व्यतिरेकमुलनि यर्थमु. प्रकृतियुन्नचो दुःखादुलुंडुट, अदि लेनिचो दुःखादुलु लेकपोवुट. दीनिनिबट्टि दुःखादुलु प्रकृतिवेतप्प आत्मकु चॆंदिनवि कावनि यभिप्रायमु) ‘विद्या विनयमुलतोकूडिन वानिनि, सामान्य ब्राह्मणुनि, गोवुनु, एनुगुनु, कुक्कनु, नीचजाति
+264
+वेदार्थ संग्रहः
+
+वानिनि समानमुग चूडगलवारे पंडितुलु.' अनि-देवत-पशुपक्ष्या दुलु, मनुष्युडु, चॆट्टुपुट्ट मुन्नगु प्रकृतितो कलसियुन्न आत्म यॊक्क स्वरूपमिदियनि तॆलियगल बुद्धि ऎव्वरिकि कलदो वारे पंडि तुलु, वारु, आयायि प्रकृतितो (देहमुतो) विडिवडिन आत्म यॊक्क यथार्थ स्वरूपमु नॆरिगिनवारै, आयायि देहमुलयंदु विषममु लैन (ऒकदानितोनॊकटि पॊंतन लेक वेरु वेरुगनुन्न) अकृ तुलतो कूडियुन्न आत्मनु 'अदियु इदियु ऒक्कटे' अनि समान रूपमुग चूचुदुरुकनुक 'समदर्शिनः' समानमुग चूचुवारु) अनि चॆप्पबडिनदि. (श्रीगीत. 5-18)
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+-
+'विद्याविनयसंपन्ने ब्राह्मणेगविहस्तिनि। कुनि- चैवश्वपाकेच पंडितास्समदर्शिनः॥' इति देव- तिर्यण्- मनुष्य--स्थावर-रूपप्रकृतिसंसृष्टस्य आत्मनः स्वरूप विवेचनीबुद्धिः येषांतेपंडिताः, तत्तत् प्रकृतिवि शेष वियुक्तात्मयाथात्म्यज्ञानवस्तः, तत्य्र *तत* अत्यन्त विष - माकारे वर्त मानम् आज्ञानं समानाकारं पश्यन्ति इति 'समदर्शिन' इत्युक्त म् |
 </details>
 
 <details><summary>मूलम्</summary>
@@ -313,27 +322,23 @@ By the method of difference, they are stated to be the properties of matter.
 
 <details><summary>Van Buitenen</summary>
 
-Likewise in vidyavinayasampanne brahmane gavi hastini/śuni caiva śvāpake ca panditaḥ samadarsinah[^238_351a] i.e panditaḥ are they whose in- tellects[^238_352] discriminate the proper form of the soul from the prakṛti in the form of god, man, animal, inanimate things with which it is conjoined;
-[^238_351a]: 351a. BhG. 5. 18 "wise men see the same in a Brahmin accomplished in know- ledge and self-discipline, in a cow, an elephant, a dog and a dog-eater".
-[^238_352]: 352. buddhi-; cf. R. GBh. 5, 18 panditähätmayathatmyavido "knowing the essentials of the atman". they are samadarsinah, i.e by knowing the real nature of the soul, viz that it is separate from the differentiated forms of that prakṛti, they see that the soul that exists in any of these infinitely diversified configurations has the same form as all other souls.
+they are samadarsinah, i.e by knowing the real nature of the soul, viz that it is separate from the differentiated forms of that prakṛti, they see that the soul that exists in any of these infinitely diversified configurations has the same form as all other souls.[^238_353]
+[^238_353]: 353. Cf. GBh. 5, 18 jānaikākārataya sarvatra samadarsinaḥ/viṣamākāras tu prakrter nätmanaḥ/ ātmā tu sarvatra jñānaikākārataya sama ili pasyantity arthah.
+[^239_354]: 354. BhG. 5, 19 "Those who have already here on earth overcome the conjunction have their minds focused on equality; for, if free from defect, the atmans are equal;" sarga- in this (Ved.) connexion is doubtless to be taken as samsarga- (GBh. sarga- = samsara-); note that R. here interprets brahma as atmavastu- "the order of atman" (neuter *vastu- corresponding with the neuter of brahma) as in GBh. 5, 19; on the equation brahman atman (ie. individual atman), cf. my Ramanuja etc., p. 34-35,
+[^239_355]: 355. nirvāṇa- in the above sense "beatitude" (VP. 6, 7, 22).
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-The Bhagavad Gita says:- * "In one endowed with learning and character, in one who is a Brahmin only in name, in a cow, in an elephant, so also in a dog and in the man who eats dog's flesh, the wise see the souls to be of the same nature (though in association with bodies that are diverse)". Chap. 5, 18.
+Those who have knowledge of the true nature of the soul when it is dissociated from the specific form of matter see (all) souls to be of the same nature, though existing in widely different forms and are therefore "seers of sameness” (samadarsanah).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-‘The wise look upon as equal one blessed with knowledge and humility, a mere brahmin, a cow, an elephant, a dog and an outcaste (Gita, 5:18)1. The wise are those who can distinguish the essential nature of the self even though it is associated with any of the varied kinds of bodies, like the heavenly, human, animal and plant. They are enlightened about the nature of the self, as transcending the varied and specialized modifications of material nature. They discern the equal nature of all selves, embodied in the most unequal and dissimilar material forms.
+They are enlightened about the nature of the self, as transcending the varied and specialized modifications of material nature. They discern the equal nature of all selves, embodied in the most unequal and dissimilar material forms. Therefore they are said to have the vision of equality.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-विवरणमु:- 'तत्त्वमसि' इत्यादि वाक्यमुलचे सिद्धिंचिन जीवा त्म परमात्मल अभेदमु ऎंत मुख्यमो, 'पृथगात्मानं प्रेरिता. रंच मत्वा' इत्यादि भेदश्रुतुलवलन सिद्धिंचिन पृथग्भावमु (जीवा त्म-परमात्मल भेदभावमु) कूड मुख्यमेकनुक ई भेदाभेदश्रुतुल रॆंडिटिकिनि कनुपिंचुचुन्न विरोधमुनु परिहरिंचि रॆंडिटि यर्थमु नु अनुसंधिंपवलयुनेतप्प ऒक्कटे मुख्यमनि रॆंडवदानिनि निराक रिंपतगदनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -420,19 +425,8 @@ The Bhagavad Gita says:- * "In one endowed with learning and character, in one w
 
 <details><summary>rAjagopAla</summary>
 
-"The wise" are those who have the wisdom to differentiate, the soul (or atma) from matter The first two words in the sloka are interpreted by Sri Ramunuja in his Gita Bhashya as referring to two individuals.
+The Gita declares as follows:- "Those whose mind is aware of the sameness (of souls when freed from matter) by them has release from bondage (moksha) been secured even here (((i. e.) though they have not yet obtained moksha, they are, for all practical purposes, like released souls). The soul dissociated from matter is without faults (differences) and may be called Brahman; they are therefore in Brahman (Hence, they may be called released souls.)
 
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-Therefore they are said to have the vision of equality.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मू॥ "भोक्ता भोग्यं प्रेरितारंच मत्वा" इति. भोग्यभूतस्य वस्तुनः अचेतनत्वं, परमार्थत्वं, सततविकारास्पद - त्वम्, इत्यादयः स्वभावाः भोक्तुः जीवात्मनश्च अमलापरिच्छिन्नज्ञानानंदस्वभावस्यैव अनादिकर्मरूपा विद्याकृतनानाविधज्ञानसंकोचविकासौ, भोग्यभूता--- चिद्वस्तुसंसर्गश्च परमात्मोपासनात् मोक्षश्च इत्या- दयः स्वभावाः, एवंभूतभोक भोग्ययोः अंतर्यामि रूपेण अवस्थानं, स्वरूपेण च अपरिमित गुणाघा श्र - यत्वेन अवस्थानमिति, वरस्यब्रह्मणः त्रिविधावस्थानम् ज्ञातव्यमित्यर्थः॥
 </details>
 
 <details><summary>मूलम् - समता</summary>
@@ -483,16 +477,13 @@ Therefore they are said to have the vision of equality.
 
 <details><summary>Van Buitenen</summary>
 
-[^238_353] So the pronouncement ihaiva tair jitaḥ sargo[[P239]] yeṣām sāmye sthitam manah/nirdosam hi samam brahma tasmad brahmani te sthitaḥ,[^239_354] where nirdoșa- means "free from the defect of natural conjunc- tion with differentiated forms of prakṛti, such as gods etc": thus any mem- ber of the order of souls is, when abiding in its proper form, equal to any other member, because it has the common form of knowledge as nirvana. [^239_355]
-[^238_353]: 353. Cf. GBh. 5, 18 jānaikākārataya sarvatra samadarsinaḥ/viṣamākāras tu prakrter nätmanaḥ/ ātmā tu sarvatra jñānaikākārataya sama ili pasyantity arthah.
-[^239_354]: 354. BhG. 5, 19 "Those who have already here on earth overcome the conjunction have their minds focused on equality; for, if free from defect, the atmans are equal;" sarga- in this (Ved.) connexion is doubtless to be taken as samsarga- (GBh. sarga- = samsara-); note that R. here interprets brahma as atmavastu- "the order of atman" (neuter *vastu- corresponding with the neuter of brahma) as in GBh. 5, 19; on the equation brahman atman (ie. individual atman), cf. my Ramanuja etc., p. 34-35,
-[^239_355]: 355. nirvāṇa- in the above sense "beatitude" (VP. 6, 7, 22).
+So the pronouncement ihaiva tair jitaḥ sargo[[P239]] yeṣām sāmye sthitam manah/nirdosam hi samam brahma tasmad brahmani te sthitaḥ,[^239_354] where nirdoșa- means "free from the defect of natural conjunc- tion with differentiated forms of prakṛti, such as gods etc": thus any mem- ber of the order of souls is, when abiding in its proper form, equal to any other member, because it has the common form of knowledge as nirvana. [^239_355]
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-At first sight, it might appear that they mean "in a Brahmin endowed with learning and character”. + [[119]] a (prakriti) which has taken the shapes of gods, animals, men and plants. Those who have knowledge of the true nature of the soul when it is dissociated from the specific form of matter see (all) souls to be of the same nature, though existing in widely different forms and are therefore "seers of sameness” (samadarsanah). The Gita declares as follows:- "Those whose mind is aware of the sameness (of souls when freed from matter) by them has release from bondage (moksha) been secured even here (((i. e.) though they have not yet obtained moksha, they are, for all practical purposes, like released souls). The soul dissociated from matter is without faults (differences) and may be called Brahman; they are therefore in Brahman (Hence, they may be called released souls.) "without 'Without faults' (nirdosham) means the faults arising from association with specific forms of matter like the bodies of gods and the rest". The soul of every one, in its essential nature or substance (svarupa), (apart from matter or prakriti) has only the nature of bliss or knowledge and is therefore alike (in all).
+"without 'Without faults' (nirdosham) means the faults arising from association with specific forms of matter like the bodies of gods and the rest". The soul of every one, in its essential nature or substance (svarupa), (apart from matter or prakriti) has only the nature of bliss or knowledge and is therefore alike (in all).
 
 </details>
 
@@ -504,9 +495,17 @@ It is further said, ‘Those whose minds are established in equality, have overc
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- 'भोक्ता भोग्यं प्रेरितारंचमत्वा' (भोक्तयगु जीवुडु, भोग्यमगु जडवस्तुवुनु, प्रेरकुडगु परमात्मनु भाविंचि) “अनु श्रुतिवचनमुनुबट्टि - भोग्यमगु वस्तुवु अचेतनमनियु, वास्तव मनियु (मिथ्यकादनियु) निरंतरमु विकारमुलकु (मार्पुलकु)
-*वेदार्थ* संग्रहमु
-285
+मू॥ तदिदमाह _ 'इहैवतैर्जितःस्वर्गो येषांसाम्ये स्थितं मनः॥ निर्दोषं हि समंब्रह्म, तस्त्राद्य्रह्मणितेस्थिताः॥' इति। निर्दोषं \= देवादि प्रकृतिवि शेषसंसर्ग रूसदोषरहि- तम्| स्वरू पेणावस्थितं सर्वम् आत्मवस्तु निर्वाणरूप ज्ञानैकाकारतया 'समम्' इत्यर्थः॥ (श्रीगीता: 5–19)
+
+'ऎव्वरि
+अनुवादमु:- कनुकने इदि (गूड) चॆप्पुचुन्नाडु मनसु साम्यस्थितिनि पॊंदियुन्नदो (अंतटगल यात्मलु समान मुलेननि तॆलिसिकॊनुचुन्नदो) वारिच्चटने मोक्षमुनु स्वाधीनपरचु कॊनुचुन्नारु. प्रकृतिसंबंधमु मुन्नगु दोषमुलु लेनिधगु आत्म-ब्रह्ममे कनुक, वारि मनस्सु ब्रह्ममंदुन्नट्ले' अनि. 'निर्दो षम्' अनगा देवतलु, मनुष्युलु मुन्नगु प्रकृति देहादिकमु) यॊक्क संबंधमु कलिगियुंडुटयनु दोषमु लेनट्टिदि. ई कारणमुचेतने] स्वस्वरूपमुतो ऎट्टि विकारमुलेकयेयुन्न आत्म वस्तुवुलन्नियु ज्ञानानंदमुले स्वरूपमुगा कलवि कनुक 'समान म'नि यर्थमु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतवरकुगल ग्रंथमुचे जीवात्मस्वरूपमु
+वेदार्थ संग्रहमु
+265
 </details>
 
 <details><summary>मूलम्</summary>
@@ -581,7 +580,15 @@ Further, the individual self, so constituted, is wholly subservient to the Lord 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-आस्पदमगुचुन्न दनियु, इविये (अचेतनमैयुंडुट, यथार्थमै युंडुट, विकारमुलकास्पदमगुट मुन्नगुनविये) दानि स्वभाव मुलु. भोक्तयगु (भोगिंचुवाडगु) जीवात्म निर्मलमुलुनु, परि च्छिन्नमु (परिमितमुलु) लु कानिवियुनगु ज्ञानमु, आनंदमु अनुनविये स्वभावमुगा (सहजसिद्ध स्वरूपमुलु धर्ममुलुगनु) कलिगिनवाडै नप्पटिकिनि, वानिके अनादियैन अविद्ययनि पिलुवबडु कर्ममुयॊक्क संबंधमुवलन कलिगिन यनेकविधमुलगु ज्ञानमुल संकोचमु-विकासमु अनुनवियुनु, भोग्यमैन अचित्तु (अचेतन मगु प्रकृति) यॊक्क संबंधमु, परमात्मयॊक्क उपासनमुचे मोक्षमु मुन्नगुनवि स्वभावमुलु. इट्टि भोक्तयगु जीवुनकु अंतर्यामियै युंडुट, अचित्तुनकु जडवस्तुवुनकु] अंत र्यामियैयुंडुट, तन स्वरूपमुचेतने अपरिमितमुलैन गुणमु ल बृंदमुलकु आश्रयमैयुंडुट अनि, परब्रह्ममुनकु मूडु विधमुलगु उनिकि तॆलियदगियुन्नदनि यर्थमु.
+अनुवादमु:– इट्टि ई जीवात्म-भगवंतुनकु शेषमै (आयन के परतंत्रुडै, आयनके अतिशयमुनु कल्गिंचुवाडै युंडुटे स्वभावमुग कलिगियुन्नाडनियु, आयनचे नियमिंपबडुचुन्ना डनियु, परमात्मने आधारमुगा (आश्रयमुगा) कलिगियुन्नाडनि यु, 'तच्छरीरमु' (आयनयॊक्क शरीरमु) 'तत्त नुवु' (आयन यॊक्क देहमु) इत्यादि शब्दमुलचे 'सामानाधिकरण्य निर्देशमु. द्वारमुन श्रुतुलु (तत्वमसि इत्यादुलु) स्मृतुलु, रामायण भारतेतिहासमुलु, पुराणमुलु मुन्नगु वाटियंदु प्रतिपादिंप बडुचुन्नाडनि पूर्वमे चॆप्पबडिनदि. (पुटलु -35, 36 चूडनगुनु)
+-
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+प्रकृति संबंधमुचे भिन्नमुगनुन्ननु स्वस्वरूपमुनुबट्टि (ज्ञाना नंद स्वरूपमुलनुबट्टि) समानमेननियु स्पष्टपरुपबडिनदि. ई विषयमे ग्रंथारंभमुन 'तच्च सर्वेषां समानम्' अनु ग्रंथमुचे निर्देशिंपबडिनदि. (पुटलु 22, 23, 24 चूडनगुनु.) मू॥ तस्यैवंभूतस्यआत्मनः भगवच्छेषतैकरसता, तन्निया
+
+म्यता, तदेकाधारताच, तत्तच्च रीर तत्त नुप्रभृतिभिः शब्लैः सामानाधिकरण्येनच श्रुतिस्मृतीतिहास पुराणादिषु प्रतिपाद्यते इतिपूर्व मेवोक्तम् |
 </details>
 
 <details><summary>मूलम्</summary>

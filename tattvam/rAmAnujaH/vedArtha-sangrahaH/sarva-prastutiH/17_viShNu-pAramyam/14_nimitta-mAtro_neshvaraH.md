@@ -74,19 +74,6 @@ Those who posit that the material cause and the efficient cause are different en
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-इट्ले अक्कडने (महा. भार. कर्ण. प. 35-50) अत्यन्ति तेजश्शालि यु, भगवानुडुनगु रुद्रुनकु विष्णुवे “आत्म." कनुकने आ विंटि नारियॊक्क स्पर्शनु महेश्वरुडु (रुद्रुडु) सहिंपगल्गॆनु” अनि. (चॆप्पबडिनदि). अक्कडने (महाभारतमु. मोक्ष. 169-19) “आ पर मात्मयॊक्क प्रसादगुणमुनुंडियु, क्रोधमुनुंडियु पुट्टिन देव श्रेष्ठुलु वीरिरुवुरे. आ परमात्मचे चूपबडिन मार्गमुकलवा रै— समस्त सृष्टिकि - प्रलयमुनकु कारकुलगुचुन्नारु.” अंतरात्मगा
-- लोन निवसिंचियुन्न श्रीमन्नारायणुनिचे चूपबडिन मार्गमुकल वारै ब्रह्म-रुद्रुडु अनु वीरिरुवुरुनु जगत्सृष्टि-जगत्संहारमु अनु कृत्यमुल निर्वहिंचुचुन्ना रनियर्थमु.
-
-'सदेव.
-मू॥ निमित्तोपादानयोस्तु भेदं वदन श्री वेदबाह्य एवस्यु ? |
-
-‘जन्माद्यस्ययतः'; 'प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरो- धात्’—इत्यादि वेदवित् प्रणीत सूत्र विरोधार् सोम्येदमग्र आसीत् एकमेवाद्वितीयम्' 'ब्रह्मवनं ब्रह्म सवृक्ष आसीत्, यतोद्यावा पृथिवी निष्टतक्षुः, ब्रह्मध्यतिष्ठद् भुवना निधारयन्' 'सर्वेनिमेषा जज्जिरे
-वेदार्थ संग्रहमु
-337
-</details>
-
 <details><summary>मूलम्</summary>
 
 निमित्तोपादानयोस् तु भेदं वदन्तो वेदबाह्या एव स्युः-   
@@ -128,7 +115,9 @@ All the aggregates of Shruti passages also would negate that position;
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-विद्युतः पुरुषादधि' 'न तस्येशे कश्चनतस्यनाम मह- द्यशः' 'सहनानास्ति किंचन' 'सर्वस्यवशी सर्व स्वेशानः' 'पुरुषए वेदं यद्भूतं यच्चभव्यं' 'उतामृतत्व- स्येशानः' 'नान्यः पंथाः अयनाय विद्यते' इत्यादि सर्व श्रुतिगण विरोधाच्च।
+‘जन्माद्यस्ययतः'; 'प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरो- धात्’—इत्यादि वेदवित् प्रणीत सूत्र विरोधार् सोम्येदमग्र आसीत् एकमेवाद्वितीयम्' 'ब्रह्मवनं ब्रह्म सवृक्ष आसीत्, यतोद्यावा पृथिवी निष्टतक्षुः, ब्रह्मध्यतिष्ठद् भुवना निधारयन्' 'सर्वेनिमेषा जज्जिरे
+वेदार्थ संग्रहमु
+337
 
 अनुवादमु:- निमित्तमु वेरु, उपादानमु वेरु अनिचॆप्पु वारु वेदबाह्युले (अवैदिकुले) अगुदुरु. (कॊंदरु “उपादानंतु भगवान्-निमि त्तंतु महेश्वरः" उपादानमु श्रीमन्नारायणुडु-- निमि त्त्वमु परम शिवुडु अनि उपादान निमित्तमुलु वेरनिचॆप्पुदुरु. अट्टिवारु वेदविरुद्दमुग चॆप्पुचुन्नारु कनुक वेदबाह्युलनि यभि प्रायमु). "ई जगत्तु यॊक्क पुट्टुक, स्थिति, लयमु अनुनवि यॆव्वनिवलन कलुगुचुन्नवो" (ब्र. सू. 1-1-2) “उपादानमुकूड परब्रह्ममे प्रतिज्ञादृष्टांतमुलकु वैरुद्ध्यमुलेदुकनुक" (ब्र. सू. 1_4_3) इत्यादि — वेदवेत्तयगु बादरायणुनिचे व्रायबडिन सूत्र मुलकु वैरुद्ध्यमु कलुगुचुन्नदिकनुक. (इट्ले ई क्रिंदि) श्रुतिवचन समुदायमुनकुगूड वैरुद्ध्यमु कल्गुचुन्नदिकनुक (आ श्रुतिवच नमुलेवियन)
 </details>
@@ -200,26 +189,6 @@ All the aggregates of Shruti passages also would negate that position;
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-"In the beginning, my dear son, this was sat: it was alone and without second,[^261_557] that reflected: I be many: I will multiply;
-[^261_557]: 557. ChUp. 6, 2, 1. [^261_558] the forest was Brahman and the tree was Brah- man out of which they build heaven and earth: Brahman underlies the[[P262]] worlds supporting it;
-[^261_558]: 558. ChUp. 6, 2, 3,
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-It is also against a large number of srutis (e. g.) (1) "This, my dear, existed at the beginning sat and without a second" (2) "It resolved *Mahabharata: ka. Par: 35-50 [[156]] that it should become the manifold", (8) "Brahman is the forest and Brahman is the tree from which they made the world", (3) "Brahman presided supporting the worlds", (4) "All the moments (of time) took their origin from the Purusha, whose splendour is like that of lightning", (5) "No one rules over Him.
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-such as, ‘Being alone, all this was in the beginning, one only, without a second (Chan. 6:2:1)’;
-
-</details>
-
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 1. "ओ सोम्युडाः इदियंतयु सृष्टिकिपूर्वमु सत्पदार्थमे अयि उंडॆनु. ऒक्कटे. रॆंडवदिलेदु.” (इदि ब्रह्ममुनकु उपा दानत्वमु-निमित्त त्वमुलनु चॆप्पुनट्टि छांदोग्यवचनमु).
@@ -273,9 +242,23 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"In the beginning, my dear son, this was sat: it was alone and without second,[^261_557] that reflected: I be many: I will multiply;
+[^261_557]: 557. ChUp. 6, 2, 1. [^261_558] the forest was Brahman and the tree was Brah- man out of which they build heaven and earth: Brahman underlies the[[P262]] worlds supporting it;
+[^261_558]: 558. ChUp. 6, 2, 3,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is also against a large number of srutis (e. g.) (1) "This, my dear, existed at the beginning sat and without a second" (2) "It resolved *Mahabharata: ka. Par: 35-50 [[156]] that it should become the manifold", (8) "Brahman is the forest and Brahman is the tree from which they made the world", (3) "Brahman presided supporting the worlds", (4) "All the moments (of time) took their origin from the Purusha, whose splendour is like that of lightning", (5) "No one rules over Him.
+
+</details>
+
 <details><summary>rAghavAchAr</summary>
 
-‘Brahman is the forest and Brahman is the tree, out of which they fashioned the earth and the sky.
+such as, ‘Being alone, all this was in the beginning, one only, without a second (Chan. 6:2:1)’;
 
 </details>
 
@@ -302,12 +285,6 @@ such as, ‘Being alone, all this was in the beginning, one only, without a seco
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>rAghavAchAr</summary>
-
-He stood on Brahman, sustaining the world. (Tai. Brahmana, 2:8:9)’;
-
-</details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
@@ -336,6 +313,12 @@ He stood on Brahman, sustaining the world. (Tai. Brahmana, 2:8:9)’;
 <details><summary>नीलमेघः</summary>
 
 (२) "ब्रह्म वनं ब्रह्म स वृक्ष प्रासीद्यतो द्यावापृथिवी निष्टतक्षुः । ब्रह्माध्यतिष्ठद् भुवनानि धारयन्” अर्थात् जिस प्रकार बन में रहने वाले वृक्ष को विविध स्तम्भादि के रूप में परिणत करके बढ़ई आदि शिल्पी के द्वारा गृह का निर्माण होता है उसी प्रकार ही द्यावापृथिवी इत्यादि इस सम्पूर्ण प्रपश्च का निर्माण हुआ है । यहाँ बन के समान आधारकारण बनने वाला ब्रह्म है, वृक्ष के समान उपादानकारण भी ब्रह्म है, बढ़ई के समान अधिष्ठाता निमित्तकारण भी वही ब्रह्म है जिससे गृह के समान इस प्रपञ्च का निर्माण हुआ है । इस श्रुति में ब्रह्म को सर्वविधकारण माना गया है ।  
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Brahman is the forest and Brahman is the tree, out of which they fashioned the earth and the sky. He stood on Brahman, sustaining the world. (Tai. Brahmana, 2:8:9)’;
+
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
@@ -382,11 +365,13 @@ He stood on Brahman, sustaining the world. (Tai. Brahmana, 2:8:9)’;
 
 <details><summary>rAghavAchAr</summary>
 
-‘All moments of time, originated from the Purusha. with the brilliance of lightning (M.B.)’;
+‘All moments of time, originated from the Purusha. with the brilliance of lightning (M.B.)’; ‘No one rules over him, his fame is indeed great (M.B. )’;
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+विद्युतः पुरुषादधि' 'न तस्येशे कश्चनतस्यनाम मह- द्यशः' 'सहनानास्ति किंचन' 'सर्वस्यवशी सर्व स्वेशानः' 'पुरुषए वेदं यद्भूतं यच्चभव्यं' 'उतामृतत्व- स्येशानः' 'नान्यः पंथाः अयनाय विद्यते' इत्यादि सर्व श्रुतिगण विरोधाच्च।
 
 8. 'मोक्षरूपमुगु अमृतत्वमुनकातडे नियामकुडु" (ई तै . पुरुषसू क्त वचनमु आतडे.मुक्ति प्रदुडनि चॆप्पुचुन्नदि.)
 </details>
@@ -414,12 +399,6 @@ He stood on Brahman, sustaining the world. (Tai. Brahmana, 2:8:9)’;
 
 (४) "नेह नानास्ति किंचन" "सर्वस्य वशी सर्वस्येशानः" अर्थात् यहाँ अनेक पदार्थ कुछ भी नहीं है, सव ब्रह्म का कार्य होने से ब्रह्मात्मक हैं । इससे ब्रह्म उपादानकारण सिद्ध होता है । वह ब्रह्म सबको वश में रखने वाला एवं सब पर शासन करने वाला है । इससे ब्रह्म निमित्तकारण सिद्ध होता है ।  
 [[२३०]]  
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-‘No one rules over him, his fame is indeed great (M.B. )’;
 
 </details>
 

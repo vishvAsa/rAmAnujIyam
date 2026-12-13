@@ -4266,6 +4266,10 @@ Because this is so, therefore this context "denies (in relation to the Brahman H
 
 in the context, the Brahman has been introduced as being so much as is qualified by the above-mentioned modes;
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकार से प्रस्तुत ब्रह्म की विशिष्ट इयत्ता
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4295,7 +4299,7 @@ that (i.e., His being so much only) is referred to by the word, 'so'; this is th
 
 <details><summary>ललित-कृष्णः</summary>
 
-उक्त प्रकार से प्रस्तुत ब्रह्म की विशिष्ट इयत्ता को इति शब्द से बतलाया गया है।
+को इति शब्द से बतलाया गया है।
 </details>
 </details>
 

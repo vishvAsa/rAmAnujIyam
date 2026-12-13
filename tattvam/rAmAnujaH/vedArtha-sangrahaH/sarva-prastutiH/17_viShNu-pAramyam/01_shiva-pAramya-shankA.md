@@ -152,8 +152,6 @@ The idea of the foregoing is this: Brahma is the first individual self (in the r
 308
 वेदार्थ संग्रहः
 
-सर्वाननशिरो ग्रीवः सर्वभूतगुहाशयः॥ सर्वव्यापीच भगवान् तस्मात् सर्वगतश्शिवः (श्वे. 3-18) यदा तमस्त न्न दिवानरात्रि, नसन्नचानन् शिवएव केवलः | तदक्षरं तत्सवितुर्वरेण्यं, प्रज्ञाचतस्मात् प्रनृता पुराणी॥ (श्वे. 4-35) इत्यादि: "नारायणः परं ब्रह्म" इतिच पूर्वमेव प्रतिपादितम् , तेनास्यकथ.... मविरोधः?
-
 अनुवादमु:- “वास्तवमुनकिदि विरुद्धमुगनुन्नट्लु कन्पट्टु चुन्नदि. एमन) 'प्राणमु मनस्सुनंदुनु इंद्रियमुलतो पाटु नादान्तमुन परमात्मुनियंदु निलिपि ध्यानिंपवलयुनु. ईशानुनि (शिवुनि) लॆस्सग ध्यानिंपवलयुनु. इदियंतयु, ब्रह्म विष्णुवु, रुद्रुडु, इंद्रुडु वीरंदरुनु पुट्टिंपबडुचुन्नारु. (कावुन) कारणमु कादु.... कारणमे ध्यानिंपदगियुन्नदि. सर्वविध मुलगु नैश्वर्यमुलतो *(*अणिमादि शक्तुलतो कूडिनवाडुनु, सम स मुनु नियमिंचुवाडुनु अयिन शंभुडु आकाशमथ्यमुन (हृद याकाशमंदु) ध्यानिंपदगियुन्नाडु.' (अथर्व) 'ऎव्वनिकंटॆ वेरुग उत्कृष्टमैनदिलेदो, ऎव्वनिकंटॆ अणुवुवलॆ सूक्ष्मतरमैनदि, महत्तरमैनदिलेदो, ऎव्वडु वृक्षमुवलॆ स्थिरमुग आकाशमुन प्रका शिंचुचु असमानमुगनुंडुनो, अट्टि पुरुषुनिचे ई समस्तमु निंडि युन्नदि. वानिकंटॆ एदि उत्तममो आ तत्त्वमु रूपरहितमु, दोषरहितमु. दानिनॆरिगिनवारु अमृतत्वमुनु पॊंदुदुरु. इक इतरुलु दुःखमुने पॊंदुदुरु. कनुक, अंतट व्यापिंचिनवाडै सम समैन वदनमुलु, शिरस्सुलु, मॆडलु तनविगा कलवाडै, सर्व प्राणुल हृदयमुलंदु निवसिंचुचुन्न भगवानुडु. शिवुडु.' ( श्वेता. 2-9/10 ) 'ऎप्पुडु अज्ञानांधकारमु तॊलगिपोयिनदो अप्पुडु पगलु, रात्रि, सत्तु, असत्तु अनुनवेवियु लेवु. केवलमु
 वेदार्थ संग्रहमु
 309
@@ -202,7 +200,7 @@ The idea of the foregoing is this: Brahma is the first individual self (in the r
 
 <details><summary>Van Buitenen</summary>
 
-" "Higher than Whom there is nothing;
+" "Higher than Whom there is nothing; smaller or larger than Whom there is no one; like a tree He alone stands steadfast in the sky. This Person fills the entire world.
 
 </details>
 
@@ -253,12 +251,6 @@ Therefore even in him, some days sattva, some days rajas, and some days tamas pr
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-smaller or larger than Whom there is no one;
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 The Lord has said, ‘There is no creature either on earth or in heaven among the gods, which is free from these material properties (Gita, 18:40)’.
@@ -294,12 +286,6 @@ The Lord has said, ‘There is no creature either on earth or in heaven among th
 इस तत्व को जो जानते हैं वे मुक्त होते हैं,  
 दूसरे लोग दुःख को प्राप्त होते हैं ।  
 इस मन्त्र में नारायण से भी श्रेष्ठ बनने वाले एक तत्त्व का वर्णन है । 
-
-</details>
-
-<details><summary>Van Buitenen</summary>
-
-like a tree He alone stands steadfast in the sky.
 
 </details>
 
@@ -361,9 +347,9 @@ The Vedic text ‘He, who first creates Brahma and imparts the Vedas to him (Sve
 
 </details>
 
-<details><summary>Van Buitenen</summary>
+<details><summary>rAjagopAla</summary>
 
-This Person fills the entire world.
+That (Being) has its faces everywhere, its heads everywhere, its necks everywhere. It lives in the cave of the heart of all creatures. It pervades all things. It is Bhagavan who is called Siva." Svetasvatara Upanishad (Chap III).
 
 </details>
 
@@ -374,6 +360,8 @@ Further, it is to be understood, that in case there is a conflict between the Pu
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सर्वाननशिरो ग्रीवः सर्वभूतगुहाशयः॥ सर्वव्यापीच भगवान् तस्मात् सर्वगतश्शिवः (श्वे. 3-18) यदा तमस्त न्न दिवानरात्रि, नसन्नचानन् शिवएव केवलः | तदक्षरं तत्सवितुर्वरेण्यं, प्रज्ञाचतस्मात् प्रनृता पुराणी॥ (श्वे. 4-35) इत्यादि: "नारायणः परं ब्रह्म" इतिच पूर्वमेव प्रतिपादितम् , तेनास्यकथ.... मविरोधः?
 
 मू॥अत्यल्पमेतत् -
 </details>
@@ -437,7 +425,7 @@ Therefore that which is most supreme, that is formless and without defect. Those
 
 <details><summary>rAjagopAla</summary>
 
-That (Being) has its faces everywhere, its heads everywhere, its necks everywhere. It lives in the cave of the heart of all creatures. It pervades all things.
+(4) "When there was darkness (tamas) every - where, there was no such (division) as day and as night; there was no sat (existence) and no asat (non-existence). Only 'Siva existed'.
 
 </details>
 
@@ -445,16 +433,6 @@ That (Being) has its faces everywhere, its heads everywhere, its necks everywher
 
 This principle of evaluation has been formulated by Brahma, himself, when established in and devoted to sattva. The effects of the three qualities have been enumerated and classified by the Lord himself: ‘Sattva originates knowledge, rajas originates covetousness and tamas originates inadvertence, delusion and ignorance (Gita, 14:17); “O Partha, do thou understand that buddhi is sattvika, which discerns action and non-action, what is to be done and what is not to be done, what is to be feared and what is not to be feared, and bondage and emancipation. That buddhi is rajas through which dharma and adharma, actions to be done and actions not to be done are not cognised in the correct manner. That buddhi is tamasa, which being enveloped in darkness takes adharma for dharma and in general takes everything, for its exact opposite (Gita, 18:30-32)’. The author of each of the Puranas, first of all gathered from Brahma himself all the materials that should go into the particular Purana and then transmitted that body of information through his composition. Accordingly it has been stated, ‘I will tell you, as Brahma, told, in reply to the questions put to him by the great sages like Daksa (Vi. Pu. 1:2:8)’. (This is the governing principle of evaluation in connection with the Puranas).
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-वेदवित् प्रवर प्रोक्त वाक्यन्यायोपबृंहिताः॥ वेदास्सांगा हरिंप्राहुः, जगज्जन्मादिकारणम् | 'जन्माद्यस्ययतः' 'यतोवा इमानि भूतानिजायन्तॆ, येनजातानि जीवन्ति. यत् प्रयन्त्याभिनंविशंति, तद्वि- जिज्ञासस्वतद् ब्रह्म' इति जगज्जन्मादिकारणं ब्रह्मेत्य- 'नगम्यते! तच्च जगत्सृष्टिस्त्रलय प्रकरणे ष्वेव अवग न व्यम् | 'सदेव सोम्येदमग्र आसीत्, एकमेवाद्वितीयम्' इति जगदुपादानता जगन्निमित्तता जगदन्त र्यामितादि
-
-310
-
-:
-वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -496,21 +474,10 @@ Then how could there be contradiction?
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-It is Bhagavan who is called Siva." Svetasvatara Upanishad (Chap III).
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 It may be asked, how we ought to proceed when we are confronted with conflicting passages of the Vedas, which are not personal compositions.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मुथेस परमकारणं सच्छब्देन प्रतिपादितम् । अयमे— वार्थ ः - 'ब्रह्मवाइदमेकमग्र आसीत्' इति राखान रे ब्रह्मशद्धेन प्रतिपादितः॥ अनेन सच्छद्दाभिहितं ब्रहे त्यपगतम्| अयमेवार्थ: राखांतरे 'आत्मावा इदमेक एवाग्रआसीत्' 'नान्यत् किंचनमिषत् ' इति। तथा सद् -- बहशब्दाभ्यामात्मैव अभिहित अत्यवगम्यते। तथाच शाखास्त रे- 'एकोहवै नारायणआसीत्, नब्रह्मा, नेशानो, नेवेद्यावापृथिवी, इत्यादिना नद् ब्रह्मत्वादि परमु-- कारणवाचिखिः शब्दाः नारायणएवाभिधीयते इति निश्चयते॥
 </details>
 
 <details><summary>मूलम्</summary>

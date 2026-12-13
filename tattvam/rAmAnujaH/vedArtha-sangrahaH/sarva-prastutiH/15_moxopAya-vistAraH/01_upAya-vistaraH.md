@@ -37,10 +37,11 @@ title = "०१ उपाय-विस्तरः"
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-मू॥ तदुक्तं परमगुरुभिः भगवद्यामुनाचार्यपादै :-
-"उभयपरिकर्मितस्वांतस्य ऐकान्ति कात्यन्ति कभक्ति योग- लभ्यः" इतिः ज्ञानयोगकर्मयोगसंस्कृतास्त ःकरणस्य इत्यर्थः। तथाच श्रुतिः “विद्यांचाविद्यांच यस्त - द्वेदोढयंसह, अविद्यायामृत्युं तीर्त्वा विद्यया अमृतमश्नुते " इति। अत्र अविद्याशक्तेन विद्येतरत् वर्णाश्रमाचारादि पूर्वोक्तं कर्म उच्यते। निद्याशब्देन भक्ति रूपापन्न ध्यानमुच्यते। यथोक्तं—
+.---
+मू॥ सोडियं पर ब्रह्मभूतः पुरुषोत्तमः निरतिशयपुण्य संचयक्षिणा शेषजन्मोपचित पापराशे. परमपुरुषचर - णारविंदशरणागतिजनिततदाभिमुख्यस्य, सदाचार्योप देशोपबृंहितशास्त्राधिगत तत्त्वयाथात्यावबोधपूर्व काहर हरुपचीयमान शम दम- तपन् शाच - क्षमार्जव- भयाभयस्थानविवेक - दयाहिंसाद्यात्मगुणो पेतस्य' वर्णाश्रमोचित परमपुरुषाराधन- वेष - नित्यनै मित्ति क कर्मोपसंहृति निषिद्धपरिहार निष्टस्य, परमपुरुषचरणा- रवींदयुगलन्यस्तात्मात्मीयस्य, तद्भक्ति कारितानवरत स्तुति स्मृति-नमस्कृति--यतन - कीर्तन - गुणश्रवण- वचन--ध्यानार्चन - प्रणामादिपित - परमकारुणिक पुरुषोत्त म - प्रसादविध्वस्त स्वांतध्वान्तन्य. अनन्य प्रयोजनानवरतनिरतिशय प्रिय विशदतमस्त्रत्यक्षता- पन्ना नुध्यानरूपभक्त्येकलभ्यः॥
+-
 </details>
 
 <details><summary>मूलम्</summary>
@@ -70,13 +71,6 @@ title = "०१ उपाय-विस्तरः"
 वह साधक श्रीभगवान् का अभिमुख हो जाता है ।  
 उसको श्रीभगवत्प्राप्ति ही  
 जीवन का ध्येय बन जाती है ।  
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-इयाज, सोऒपि सुबहून् यज्ञान् ज्ञानव्यपाश्रयः॥ ब्रह्मविद्यामधिष्ठाय तर्तुं मृत्युमविद्यया॥
-वेदार्थ संग्रहमु
-> > > > > > > > > > > > 295
 </details>
 
 <details><summary>मूलम्</summary>
@@ -194,7 +188,9 @@ The Lord has stated these principles: ‘To those, who seek union with me always
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-"तमेवं विद्वान् अमृत इहभवति नान्यः पंथा अय नाय विद्यते।" "य एवं विदुरमृतास्ते भवन्ति ' *ब्रह्मविदाप्नोतिपरम्" "ब्रह्म वेद ब्रह्मैवभवति इत्यादि। वेदनशब्देन ध्यानमेवाभिहितं "निधिध्यासितव्यः" इत्यादिना ऐकार्थ्यात् |
+293
+
+उत्तमुलैन आचार्यपुरुषुलु उपदेशमुचे परिपुष्टमैन शास्त्रमु कलिगि- दानिवलन यथार्थमगु तत्त्वज्ञानमुनुपॊंदि - तत्पू र्वकमुग प्रतिदिनमु वृद्धिनॊंदुचुन्न शममु (मनोनियम नमु) - दममु (बाह्येंद्रियनिग्रहमु) - तपस्सु - शौचमु (मनस्सु-नाक्कु.शरीरमु अनुनीमूडिटि परिशुद्धि) क्षम (दुःखमुनोर्व गल्गुट)-आर्जवमु (ऋजुबुद्धि) भयाभयस्थानविवेकमु (ऎच्चट भयपडवलयुनो, ऎच्चट भयपडरादो तॆलिसिकॊनुट) (अनगा भग वंतुनकपचार मॊनर्चुट भयकारणमनियु, भगवच्छरणागति अभयकारणमनियु ऎरुगुट) - दय अहिंस मुन्नगु आत्मगुण मुलतो कूडिनवाडुनु,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -225,7 +221,7 @@ The Lord has stated these principles: ‘To those, who seek union with me always
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- परमगुरुवुलगु श्रीमद्यामुनाचार्य श्रीचरणु लचे इदिये यिट्लु चॆप्पबडिनदि. “उभयपरिकर्मितस्वांतस्य ऐकान्ति कात्यन्ति कभ क्ति योगलभ्यः" *(*सिद्धिश्रयमुलोनि आत्मसिद्धियंदु) अनि. (उभय \= ज्ञान-कर्मयोगमुलचे, परिकर्मित - संस्करिंपबडिन, स्वांतस्य \== मनस्सुकल जीवुनकु) "ज्ञानयोगकर्मयोगमुलचे संस्करिंपबडिन अंतःकरणमु कलवानिकि” (ऐकान्ति कात्यन्तिक \= अन न्यमु निरतिशयमुनैन, भक्ति योग साध्यभक्ति चे, लभ्यः \= पर मात्म पॊंददगियुन्नाडु) अनि यर्थमु. श्रुतिगूड यिट्लु चॆप्पु चुन्न दि_“विद्यनु, अविद्यनु ई रॆंडिटिनि ऎव्वडुपासिंचुचुन्नाडो वाडु अविद्यचे मृत्युवुनतिक्रमिंचि (संसारमुनुदाटि) विद्यचे अमृतत्वमुनु (भगवत्प्रप्तिनि) पॊंदुचुन्नाडु” अनि (ईशा.11). इक्कड 'अविद्या' शब्दमुचे विद्यकंटॆ भिन्न मैन वर्णाश्रमाचारादिरूप मगु पूर्वमु चॆप्पबडिन कर्ममु बोधिंपबडुचुन्नदि. 'विद्या' शब्दमुचे भक्ति रूपमुग नेर्पडिन ‘ध्यानमु' बोधिंपबडुचुन्नदि. इदिये यिट्लु चॆप्पबडिनदि. "शास्त्रमुवलन कल्गिन ज्ञानमुकलयातडु ब्रह्मविद्यनुद्देशिंचियु (विवेकमुवलन पुट्टिन ज्ञानमु नालंबिं चियु) वर्णाश्रमाचारादि कर्मरूपमगु अविद्यचे मृत्युवुनु (संसा रमु) दाटगोरि अनेकमुलगु यज्ञमुलचेसॆनु" अनि (वि.पु 6-6-12). “आ परमात्मनीप्रकारमुगा नुपासिंचुवाडु इक्कडे अमृतत्वमुनु पॊंदुनु. (परमात्मनु पॊंदुटकु) वेरु मार्गमुलेदु. (तै.पु. 18-4). “ऎव्वरि परमात्मनुपासिंतुरो वारमृतत्वमुनु पॊंदु
+वर्णाश्रमधर्ममुलकु उचितमैन भगवदाराधनमु वेषमु (वस्त्रतिलका साधारणमु) - नित्यकर्ममुल यॊक्कयु, नैमित्तिक कर्म मुल यॊक्कयु अनुष्ठानमु-शास्त्रमुलचे निषेधिंपबडिनवाटिनि विड चुट—अनु सदाचारविषयमुलंदु निष्ठकलवाडुनु,
 </details>
 
 <details><summary>मूलम्</summary>
@@ -261,6 +257,10 @@ when he throws himself altogether[^248_427] at the lotus-like feet of the Suprem
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+परमपुरुषुडगु परमात्मयॊक्क पादपद्मद्वंद्वमुनंदे समर्पिंपबडिन आत्मयु, आत्मीयमुलगु (समस्त) वस्तुवुलु कल
+
+वाडुनु,
 
 296
 वेदार्थ संग्रहः
@@ -316,9 +316,27 @@ when he throws himself altogether[^248_427] at the lotus-like feet of the Suprem
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+when the darkness concealing his innermost self is dispelled by the grace of the Supreme Person who, supremely compassionate as He is, is pleased with the uninterrupted acts of worship that are dictated by the devotee's bhakti in glorification,[^248_428] remem- brance,[^248_429] homage,[^248_430] salutation,[^248_431] mortification,[^248_432] exaltation,[^248_433] the listening to the description of His perfections and narrating them himself, meditation,[^248_434][[P249]] adoration and prostration, etc;
+[^248_428]: 428. stuti-; S. gunakathanam bandikṛtyam vā.
+[^248_429]: 429. smṛti- "pondering over God's perfections and representing them incessantly to oneself".
+[^248_430]: 430. namaskeṛti-.
+[^248_431]: 431. vandana-.
+[^248_432]: 432. yatana- "self-sacrifice", which S., in harmony with the temple atmosphere evoked by namaskṛti and vandana, explains as bhagavadudyānādikaranam.
+[^248_433]: 433. kirtana S. bhagavannāmoccaranam, probably alluding to Visnu's thousand names (MBh. 13, 433) a litany very popular among Vaisnavas,
+[^248_434]: 434. anudhyana- cf. SBh. 1, 1, 1, p. 11-12.
+
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-दुरु" (तै .उ.ना. 1-10). "ब्रह्ममुनुपासिंचिनवाडु ब्रह्ममुनु पॊंदुनु" (तै .उ.आ. 1.1). “ब्रह्ममुनुपासिंचिनवाडु ब्रह्मात्मकु डे यगुनु" *(*मु.उ.3-2-8) मुन्नगुनवि. (इच्चट) 'वेदनमु' अनु शब्दमुचे ध्यानमे बोधिंपबडुचुन्नदि. 'निदिध्यासितव्यः' (ब्ब. उ. 6–5–6) “निदिध्यासिंपवलयुनु" अनु दानितोपाटुग ऒके यर्थ
+परमात्मयंदुगल भक्तिचे प्रेरितुडै निरंतरमु भगवत् स्तुति_भगवत्स्मरणमु-नमस्कारमु-भगवंतुनिकॊरकु उद्यानादि निर्माणमु - भगवद्गुणकीर्त नमु-भगवद्गुणश्रवणमु - भगवद्गुणनिरूप णमु (इतरुलकु वर्णिंचिचॆप्पुट) ध्यानमु- आराधनमु- प्रणाममु- मुन्न गुनवि
+
+याचरिंचिनंदुन परितुष्टुडैन परमकृपाळुडगु श्रीमन्नारायणुनि यनुग्रहमुचे मनस्सुनंटियुन्न पापमूल मुलगु रजस्तमस्सुलु नशिंपजेसिकॊन्न वाडुनु,
+
+मू॥ तदुक्तं परमगुरुभिः भगवद्यामुनाचार्यपादै :-
+"उभयपरिकर्मितस्वांतस्य ऐकान्ति कात्यन्ति कभक्ति योग- लभ्यः" इतिः ज्ञानयोगकर्मयोगसंस्कृतास्त ःकरणस्य इत्यर्थः। तथाच श्रुतिः “विद्यांचाविद्यांच यस्त - द्वेदोढयंसह, अविद्यायामृत्युं तीर्त्वा विद्यया अमृतमश्नुते " इति। अत्र अविद्याशक्तेन विद्येतरत् वर्णाश्रमाचारादि पूर्वोक्तं कर्म उच्यते। निद्याशब्देन भक्ति रूपापन्न ध्यानमुच्यते। यथोक्तं—
 </details>
 
 <details><summary>मूलम्</summary>
@@ -383,14 +401,9 @@ when he throws himself altogether[^248_427] at the lotus-like feet of the Suprem
 
 <details><summary>Van Buitenen</summary>
 
-when the darkness concealing his innermost self is dispelled by the grace of the Supreme Person who, supremely compassionate as He is, is pleased with the uninterrupted acts of worship that are dictated by the devotee's bhakti in glorification,[^248_428] remem- brance,[^248_429] homage,[^248_430] salutation,[^248_431] mortification,[^248_432] exaltation,[^248_433] the listening to the description of His perfections and narrating them himself, meditation,[^248_434][[P249]] adoration and prostration, etc;
-[^248_428]: 428. stuti-; S. gunakathanam bandikṛtyam vā.
-[^248_429]: 429. smṛti- "pondering over God's perfections and representing them incessantly to oneself".
-[^248_430]: 430. namaskeṛti-.
-[^248_431]: 431. vandana-.
-[^248_432]: 432. yatana- "self-sacrifice", which S., in harmony with the temple atmosphere evoked by namaskṛti and vandana, explains as bhagavadudyānādikaranam.
-[^248_433]: 433. kirtana S. bhagavannāmoccaranam, probably alluding to Visnu's thousand names (MBh. 13, 433) a litany very popular among Vaisnavas,
-[^248_434]: 434. anudhyana- cf. SBh. 1, 1, 1, p. 11-12.
+then will he be able to attain the Supreme Person by virtue of his bhakti, which takes on the form of contemplation in the highest degree of lucid perception,[^249_435] directed to none but Him, uninter- rupted, pre-eminent and held preciously dear.
+[^249_435]: 435. visadatamapratyakṣatapanna”. This has been declared by that most eminent Guru, the venerable Yamunācārya himself: ubhayapari- karmitasvantasyaikāntikātyantikabhaktiyogalabhyah,[^249_436] that means: ".... by someone whose inner faculty has been prepared by karmayoga and jñāna- yoga.
+[^249_436]: 436. Atmasiddhi (in Siddhitraya), stated as the siddhanta in an enumeration of the various views taken of the manner in which God can be attained: "Release is only to be attained by the exclusive bhakti discipline of one whose inner faculty has been trained by both"; refer to my remarks Chapt. III.
 
 </details>
 
@@ -408,7 +421,17 @@ But I cast again and again into unholy births, into samsara, those who hate me, 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
+अनुवादमु:- अत्यधिकमगु पुण्यसमुदायमुचे बहुजन्म समुपार्जितमैन पापराशिनि नशिंपजेसिकॊन्नवाडुनु, परमपुरुषुडगु श्रीमन्नारायणुनि पादपद्ममुलंदु शरणुजॊच्चुटचे कल्गिन भगव दनुकूलप्रवृत्ति कलवाडुनु,
+वेदार्थ संग्रहमु
+
+अट्टि यी परब्रह्ममगु पुरुषोत्त मुडु (श्रीमन्नारायणुडु) इतरमुलगु ऎट्टि प्रयोजनमुलुलेक निरंतरमु प्रीतिपात्रमै स्वच्छमगु प्रत्यक्षमुवलॆ (कंटिकगुपिंचुचुन्नट्लु) एर्पडिन - 'अनु ध्यान'रूसमगु भ क्ति चेमात्रमे पॊंददगियुन्नाडु.
+
 मुनु बोधिंचुनुकदा!
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- अनुध्यानमनुशब्दमु भक्तिकि पर्यायपदमु. दीनिके 'ध्रुवानुस्मृति' अनिकूड व्यवहारमु. तै आधारवलॆ ऎडतॆगक युन्न स्मृतिपरंपरये अनुध्यानमु. इदि 'दर्शनमु' (प्रत्य क्षमु) तो समानमैनदि. “आत्मावा अर्मे दष्टव्यः" "ओरी! आत्म दर्शिंपदगियुन्नदि" (बृह. 6-5-6) इत्यादिग चॆप्पबडिन दर्शन मुतो समानमगु ‘निदिध्यासनमु' स्मृतिरूपमे. स्मृति अनुनदि प्रकर्षनु (अतिशयमुनु) बट्टि दर्शनमुवंटिदे साक्षात्कारमु वंटिदे) अगुनु. कनुकने “विशदतमप्रत्यक्ष तापन्ना नुध्यान" अनि चॆप्पबडिनदि. "भक्त्यात्वनन्ययालभ्यः" अनु गीतावचनमु इट्टि भक्ति ने भगवत्पाप्ति कि उपायमुगा नॊडुवुचुन्नदि. विशेषमुलकु श्रीभाष्यमुलोनि जिज्ञासाधिकरणमु चूडनगुनु.
 </details>
 
 <details><summary>मूलम्</summary>

@@ -116,6 +116,16 @@ In the same breath, it is maintained by you that the Supreme person is the mater
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इति एकविज्ञानेन सर्वविज्ञानप्रतिज्ञा - मृत् तत् - कार्यदृष्टानाभ्यां, परमपुरुषस्य जगदुपादानकारण- त्वं च प्रतिपादितम् । उपादान कारणत्वं च परिणा- मास्पदत्वमेवः कथमिदमुपपद्यते? *
+
+अनुवादमु:- “मरि, परब्रह्ममु स्वस्वरूपमु चेतने परि णाममुलकु आश्रयमगुचुन्न दनुट- ' ब्रह्ममंदॆट्टि विकारमुलुलेवु, ब्रह्ममु निर्दुषमु' अनि प्रतिपादिंचु 'निर्विकारं' 'निरवद्यम्' इत्यादि श्रुतिवाक्यमुलकु पैरुध्यमु एर्पडुननु कारणमुचे निवा रिंपबडिनदि. 'प्रकृतिश्च, प्रतिज्ञा दृष्टानानुपरोधात्' (परब्रह्ममु उपादानकारणमु, प्रतिज्ञा-दृष्टान्तमुलकु विरोधमु लेदुकनुक) अनु ब्रह्मसूत्रमुचे_‘ऒकटि तॆलिसिनचो सर्वमु तॆलियुनु- अनु प्रतिज्ञा वचनमु’_‘मट्टि, दानिवलन पुट्टिन घटादुल दृष्टांतमु' अनु नी रॆंडिटिद्वारमुन परमपुरुषुडगु परमात्म - जगत्तुकु उपादान कारणमनि प्रतिपादिंपबडिनदि. 'उपादान कारणमु' अनगा परिणा ममुनकु (सूर्पुकु) आश्रयमगुटयेकदा! इदि यॆट्लु कुदुरुसु?'
+-
+
+(ऒकवंक श्रुतुलकु विरोधमु कल्गुननु भावमुतो ब्रह्ममुनकु परिणाममुनु निवारिंचुचु, मरियॊकवंक अदे परब्रह्ममुनकु जगदुपादान कारणत्वमु नंगीकरिंचिनचो मरल परिणाममुन काश्रयमनि यंगीकरिंचुटेकदा? इदियॆट्लु कुदुरुनु? अनि पूर्व पक्षाशयमु)
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
 \=
@@ -173,8 +183,6 @@ In the same breath, it is maintained by you that the Supreme person is the mater
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
 अनादित्वात् \= जीवुडु, कर्म परंपर कूड अनादि कनुक, उपपद्यते चापि \= वैषम्यमु (तरतमभावमु) कुदुरुचुन्नदि कनुक; उप लभ्यतेच\= अट्ले श्रुतुलवलन तॆलियुचुन्नदि कनुक- अनि तात्पर्यमु•
-
-मू॥ तथा प्रकृतेरप्यनादिता श्रुतिभिः प्रतिपादिता। "अजा- मेकां लोहितकृष्ण शुक्लां बह्वीं प्रजां जनयन्तीं स- रूपाम् | अजो ह्येकोजुषमाणो 2नु शेते जहात्येनां भुक्त भोगामजोZस्यः॥" इति प्रकृति पुरुषयोरज- त्वंदर्शयति। "अस्मान्मायीसृजते विश्वमेतत्, ई- स्मिंश्चान्योमाययासंनिरुद्धः| मायांतु प्रकृतिं विद्यात्, मायिनंतु महेश्वरम्" इति प्रकृति रेव स्वरू पेण विकारास्पदमितिच दर्शयति। "गौरनाद्यन- स्तवती साजनित्री भूतभाविनि"—इतिच।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -226,13 +234,6 @@ It has been said that the pheno- menal world animated by souls does equally cons
 
 If Ishvara is admitted to transform himself into the individual self, the aphorism, ‘The self is not originated, because the scripture denies origination of the self and also because the scriptural texts speak of the eternity of the self (B.S. 12:3:19)’ is contradicted.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमु:- अट्ले प्रकृतिकूड अनादियनि श्रुतिवचनमुलचे प्रतिपादिंपबडिनदि.. 'ऎरुपु, तॆलुपु, नलुपु रंगुलु कलदियु (रजस्सु-सत्त्वमु-तमस्सु अनुगुणमुलु कलदियु) तनतो समान मुलैन रूपमुलुकलु अनेकमुलैन संतानमुलनु कनुचुन्न [सृजिंचुचुन्न] पुट्टुवुलेनि प्रकृतिनि, जन्मरहितुडगु जीवुडनुभ विंचुचुंडगा, मरियॊकडु [परमात्म] अनुभविंपबडिन भोगमु [आस्वादमु] कल प्रकृतिनि विडचुचुन्नाडु.' अनि प्रकृति-पुरुषुडु अनु नी यिरुवुरु पुट्टुवु लेनिवारनि ई श्रुति नॊडुवुचुन्नदि. [श्वे.4-5] 'ई कारणमुवलनने, मायतो कूडिनवाडगु परमात्म समस्त प्रपं चमुनु सृजिंचुचुन्नाडु. ईप्रपंचमुन मरियॊकडु अनगा जीवुडु] मायतो बंधिंपबडिनाडु.' 'माययनगा प्रकृतियनि यॆरुगवलयुसु. मायतोकूडिनवाडु महेश्वरुडु अनगा पर मात्म ] अनि तॆलियवलयुनु', अनि प्रकृतिये स्वस्वरूपमुचे विका रमुनकु (विविध परिणाममुलकु] आश्रयमनि श्रुतिचूपुचुन्नदि.
-वेदार्थ संग्रहमु
-253
 </details>
 
 <details><summary>मूलम्</summary>
@@ -369,11 +370,13 @@ The ascription of partiality and cruelty to Ishvara is repudiated on the ground 
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-‘आदि_अंशमुलेनि प्रकृति [गोः] ये भूतमुलनु, समस्त प्रपं चमुनु पुट्टिंचुचुन्नदि" अनुनदिकूड [इट्ले ].
+1. नात्मा शृतेः नित्यत्वाच्छताभ्यः (ब्र. सू 2-3-19) आत्मा न – आत्म पुट्टुनदि कादु; (ऎंदुवलनः)
 
-मू॥ स्मृतिश्च—"प्रकृतिं पुरुषं चैव विद्यनादी उभावपि"; 'भूमि - रापोनलो, वायुः, खं, मनो, बुद्धि रेवच | अहंकार इतीयं खिन्ना प्रकृतिरष्टधा॥ अपरेयमित - स्वन्यां प्रकृतिं विद्धिमेपराम् | जीवभूतां महाबा - होययेदं धार्यते जगत्" "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनःपुनः" "मयाध्यक्षेण प्रकृतिः सूयते सचराचरम्" इत्यादिका|
+श्रुतेः \= 'नजायते म्रियतेवा विपश्चित् ' (कठो. 2-18)
+
+इत्यादि श्रुतिवचनमुलचे जीवुनकु उत्पत्ति निषेधिंपबडिनदि कनुक; ताभ्यः नित्यत्वाच्च \= ई श्रुतुलवलन 'आत्म' नित्यमुनि तॆलियुचुन्नदि कनुकनु. आत्म नित्यमनि श्रुतुलु प्रतिपादिंचु चुन्नवि कनुक आत्म पुट्टदनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -468,10 +471,24 @@ The aphorisms connected with this issue are, ‘Partiality and cruelty are not t
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- ईविषयमुनु स्मृतुलुकूड प्रतिपादिंचु चुन्नवि. [ऎट्लन] [श्रीगीत] ‘प्रकृति-पुरुषुडु अनु नी रॆंडुनु अनादियनि यॆरुगुमु. ' 'भूमि, जलमु, अग्नि, वायुवु, आका शमु, मनस्सु, बुद्धि, अहंकारमु अनु नी ऎनिमिदि विधमुलै नदि ना प्रकृति. इदिये अपराप्रकृतियनि व्यवहरिंपबडुनु. इक ना पराप्रकृतिनि गुरिंचि यॆरुगुमु. ओ महाबाहू! ई समस्त जग त्तुनु धरिंचु जीवस्वरूपमैनददिये ''ना प्रकृतिनि आश्रयिंचि [अनगा ऎनिमिदि विधमुलुगा परिणमिंपजेसि.] ई देव - तिर्यङ्मनुष्य - स्थावरात्मकमगु भूतसमुदायमुनु माटिमाटिकि विडचुचुन्नानु.” [श्रीगीत. ए-8] 'नेनु जीवुनि कर्ममुलननुसरिंचि वीक्षिंचुचुंडगा ना प्रकृति समस्त चराचर प्रपंचमुनु आविष्करिंचुचुन्नदि.' [श्रीगीत. 9-10) मुन्न गुनवि.
+अत्य्रोच्यते। नजीवन्य प्रपंचस्य अविशेषेण कारणमुक्तम् तत्य्र ईश्वरस्य जीवरूपपरिणामाभ्यु- पगमे, 'नात्माश्रुतेर्नित्यत्वाच्छताभ्यः' इति विरुध्यते! वैषम्यनैर्घृण्य परिहारश्च, जीवानामनादित्वाभ्युपग. मेन तत्कर्म निमित्ततया प्रतिपादितः. 'वैषम्यनै- र्घृण्येन सापेक्षत्वात्', 'न कर्माविभागादितिचेन्न, अनादित्वादुपपद्यते चाप्युपलभ्यतेच' इति, अकृता- भ्यागम--कृत-विप्रणाश प्रसंगश्च अनित्यत्वे अभि-
 
-मू॥एवंच प्रकृतेरपि ईश्वरशरीरत्वात्, प्रकृतिशज्ञो2पि तदात्मभूतस्य ईश्वरस्य तत्प्रकार संस्थितस्य वाचकः॥ पुरुषशद्दो2पि तदात्मभूतस्य ईश्वरस्य पुरुषप्रकार संस्थितस्य वाचकः॥ अतः तद्विकाराणावुपि तथै पईश्वर
-254
+हितः|
+250
+पेदार्थ संग्रहः
+
+इक्कड समाधानमु चॆप्पबडुचुन्नदि. जीवुनितोकूडिन प्रपं चमुनकु समानमुग (परब्रह्ममु) कारणमनि चॆप्पबडिनदि. ईश्व रुडु जीवरूपमुग परिणमिंचुननि यंगीकरिंचिनचो 'नात्माश्रुतेः, नित्यत्वाच्छताभ्यः' अनु सूत्रमुनकु विरोधमु कल्गुनु. (मरियु) 'वैषम्य नैघृण्येन सापेक्षत्वात् ' 'नकर्म विभागादितिचेन्न अनादि त्वादुपपद्यते चाप्युपलभ्यतेच' अनु सूत्रमुलचे जीवुलु अनादि यनियु, वारि कर्ममुलनु पुरस्करिंचुकॊनिये जीवुललो तारतम्य मेर्पडुचुन्नदनि यंगीकरिंचि, परमात्मकु जीवुलपट्ल वैषम्यमु (तरतम भानमु)गानी, नैर्घृण्यमु (निर्दय) गानि लेवनि निरूपिंप बडिनदि. (इट्लुकाक) जीवुलु अनित्युलु अनि अंगीकरिंचिनचो - 'वारु
+1
+
+251
+
+चेयनि कर्ममुल फलमुल वारनुभविंचुट' (अकृताभ्यागममु); 'वारुचेसिन कर्ममुलकु फलमु लेकपोवुट' (कृतविप्रणाशमु) अनु दोषमुलु कलुगुननि चॆप्पबडिनदि.
+विवरणमु:- पैनि निर्देशिंपबडिन सूत्रमुल यर्थमिदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+2. वैषम्य नैर्घृण्ये, न, सापेक्षत्वात् तथाहिदर्शयति (ऒ. सू. 2-1-34) वैषम्य नैरृण्ये \= परमात्मकु जीवुलपट्ल तरतम भावमुकानि, दयलेकपोवुटगानि; न \= लेदु. (ऎंदुवलनः) सापेक्ष त्वात् _ जीवुललोगल तरतम भेदमुलकु वारिवारि कर्ममुलयॊक्क अपेक्ष उन्नदि कनुक. अनगा जीवुल कर्म तारतम्यमुनुबट्टिये वारि लोनि सुखदुःखादि तारतम्यमुंडुननि तात्पर्यमु; तथाहि दर्श यति \= 'साधकारी साधुर्भवति, पावकारि पापोभवति' 'मंचिपनि चेसिन वाडु सज्जनुडगुनु, पापकर्ममॊनर्चिनवाडु पापात्मुडगुनु' अनि श्रुति - वारि कर्ममुलनुबट्टिये भेदमुनु चूपुचुन्नदि कनुक, अनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -537,7 +554,7 @@ The aphorisms connected with this issue are, ‘Partiality and cruelty are not t
 
 <details><summary>rAjagopAla</summary>
 
-In the same way (as the individual self is said to be without any beginning), matter (prakriti) also is declared by the Srutis to be without a beginning. That matter (prakriti) and the iudividual self (purusha) were not created (and had no beginning) is also brought out in the following Vedic text:- "A certain thing (matter) which has no beginning produces many things of the same nature [[111]] (namely, things constituted of the five elements) and is red, white and black (i. e. it has the colours, respectively, of the elements, fire, water and earth). Another thing which has no beginning (the individual self) imagines (in ignorance) that it is the same as the other (viz., matter) and follows its ways.
+In the same way (as the individual self is said to be without any beginning), matter (prakriti) also is declared by the Srutis to be without a beginning. That matter (prakriti) and the iudividual self (purusha) were not created (and had no beginning) is also brought out in the following Vedic text:- "A certain thing (matter) which has no beginning produces many things of the same nature [[111]] (namely, things constituted of the five elements) and is red, white and black (i. e. it has the colours, respectively, of the elements, fire, water and earth). Another thing which has no beginning (the individual self) imagines (in ignorance) that it is the same as the other (viz., matter) and follows its ways. Another being who is without beginning (the person who is wise) enjoys it (i. e.) matter or prakriti for a short time) and then abandons it (in disgust). (Svetasvatara Upanishad 4–5).
 
 </details>
 
@@ -547,11 +564,9 @@ In the same way the texts state that Prakriti is also beginningless: ‘There is
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-वेदार्थ संग्रहः
-
-आत्मा! तदाह_“व्यक्तं विष्णुस्तथा व्यक्तं पुरुषः काल- एवच", "सएवक्षोभकोब्रह्मन् क्षोभ्यश्च परमेश्वरः" - इति। अतः प्रकृति प्रकारसंस्थिते परमात्मनि प्रकार - भूत प्रकृत्यं शे विकारः, प्रकार्यंठेचअविकारःः एवमेव जीव प्रकार संस्थिते परमात्मनि च प्रकारभूत जीवांशे सर्वेच अपुरुषार्थाल प्रकार्यंशः नियन्ता. निरवद्यः सर्वकल्याणगुणाश्रयं. सत्यसंकल्प एव. तथाच सति कारणावस्थ ईश्वर ए वेति, तदुपादानक- जगत् कार्यप्टो पि स एवेति, कार्यकारणयोरनस्यत्वं, सर्वश्रुत्यविरोधश्च भवति।
+मू॥ तथा प्रकृतेरप्यनादिता श्रुतिभिः प्रतिपादिता। "अजा- मेकां लोहितकृष्ण शुक्लां बह्वीं प्रजां जनयन्तीं स- रूपाम् | अजो ह्येकोजुषमाणो 2नु शेते जहात्येनां भुक्त भोगामजोZस्यः॥" इति प्रकृति पुरुषयोरज- त्वंदर्शयति। "अस्मान्मायीसृजते विश्वमेतत्, ई- स्मिंश्चान्योमाययासंनिरुद्धः| मायांतु प्रकृतिं विद्यात्, मायिनंतु महेश्वरम्" इति प्रकृति रेव स्वरू पेण विकारास्पदमितिच दर्शयति। "गौरनाद्यन- स्तवती साजनित्री भूतभाविनि"—इतिच।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -596,22 +611,21 @@ In the same way the texts state that Prakriti is also beginningless: ‘There is
 
 <details><summary>rAjagopAla</summary>
 
-Another being who is without beginning (the person who is wise) enjoys it (i. e.) matter or prakriti for a short time) and then abandons it (in disgust). (Svetasvatara Upanishad 4–5).
+It is also shown that only prakriti (matter) is subject to change in its nature. The one who controls Prakriti (Mayi) creates the world out of prakriti; another (the jiva) is bound by prakriti (maya)”. "It should be known that prakriti (with its three qualities, sattvam, rajas and tamas) is maya and that that He He who controls prakriti is Maheswara". Svetasvatara Upanishad 4-10). Note: This passage explains what is meant by the word Maya. Prakriti is called Maya because it is the cause of the varied and wonderful creation (srishti).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-‘From that the magician fashions the entire world and another is imprisoned in the magic;
+‘From that the magician fashions the entire world and another is imprisoned in the magic; know Prakriti to be Maya, the wielder of Maya is the great Lord (Sve. 4:9-10)’. It is pointed out here that Prakriti is subject to change in its essential being.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-त देवं नामरूपविभागानर्ल सूक्ष्म दशापन्न -- प्रकृतिपुरुषशरीरं ब्रह्म कारणावस्थम् | जगतः तदा. पत्ति रेवस्त्रलयः॥नामरूपविभागविभक्त स्थूलचि चिद्वस्तु. शरीरंब्रह्मकार्यावस्थम्| ब्रह्मणः तथाविध स्थूलभाव- एवसृष्टि : इत्युच्यते। यथोक्तं भगवता पराशरं...... "प्रधानपुंसोरजयोः कारणं कार्यभूतयोः॥
-
-अनुवादमु:- ईविधमुग प्रकृतिकूड परमात्मकु शरीरमु कनुक, 'प्रकृति' अनु शब्दमुकूड प्रकृतिनि प्रकारमुगा कलिगि, दानि यंदु आत्मगानुन्न परमात्मने बोधिंचुचुन्नदि. पुरुषशब्दमुकूड, पुरुषुडु [जीवुडु] प्रकारमुगा कलिगि पुरुषुनिलोनुन्न परमात्मने बोधि०चुचुन्नदि. कनुक वीटि परिणाममुवलन नेर्पडिन वस्तुवुलकु कूड परमात्मये ‘आत्म' इदिये 'व्यक्तमु, अव्यक्तमु, पुरुषुडु, कालमु अंतयु विष्णुवे.' 'ओ महर्षी! आ परमात्मये सुखदुःख विकारमुल कल्गिंचुवाडुनु, स्वयमुग पॊंदुवाडुनु अयि उन्नाडु.' (वि. पु. 1-2-18/30] अनि चॆप्पुचुन्नाडु. (पराशरुडु ]. कनुक 'प्रकृतिनि' प्रकारमुगा [तननुंडि विडदीयरानि यंशमुगा ]
+अनुवादमु:- अट्ले प्रकृतिकूड अनादियनि श्रुतिवचनमुलचे प्रतिपादिंपबडिनदि.. 'ऎरुपु, तॆलुपु, नलुपु रंगुलु कलदियु (रजस्सु-सत्त्वमु-तमस्सु अनुगुणमुलु कलदियु) तनतो समान मुलैन रूपमुलुकलु अनेकमुलैन संतानमुलनु कनुचुन्न [सृजिंचुचुन्न] पुट्टुवुलेनि प्रकृतिनि, जन्मरहितुडगु जीवुडनुभ विंचुचुंडगा, मरियॊकडु [परमात्म] अनुभविंपबडिन भोगमु [आस्वादमु] कल प्रकृतिनि विडचुचुन्नाडु.' अनि प्रकृति-पुरुषुडु अनु नी यिरुवुरु पुट्टुवु लेनिवारनि ई श्रुति नॊडुवुचुन्नदि. [श्वे.4-5] 'ई कारणमुवलनने, मायतो कूडिनवाडगु परमात्म समस्त प्रपं चमुनु सृजिंचुचुन्नाडु. ईप्रपंचमुन मरियॊकडु अनगा जीवुडु] मायतो बंधिंपबडिनाडु.' 'माययनगा प्रकृतियनि यॆरुगवलयुसु. मायतोकूडिनवाडु महेश्वरुडु अनगा पर मात्म ] अनि तॆलियवलयुनु', अनि प्रकृतिये स्वस्वरूपमुचे विका रमुनकु (विविध परिणाममुलकु] आश्रयमनि श्रुतिचूपुचुन्नदि.
 वेदार्थ संग्रहमु
+253
 </details>
 
 <details><summary>मूलम्</summary>
@@ -653,21 +667,14 @@ Another being who is without beginning (the person who is wise) enjoys it (i. e.
 
 <details><summary>rAjagopAla</summary>
 
-It is also shown that only prakriti (matter) is subject to change in its nature.
+Smriti also states: "Prakriti (the cow), which has neither beginning nor end, produces (fire, water and earth) and creates also the world" Mantrika Upanishad. 1 Note:-First comes the evolution into the aggregate ¦ (samashti) and then the individual objects (vyashti).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-know Prakriti to be Maya, the wielder of Maya is the great Lord (Sve. 4:9-10)’.
+‘The cow, without a beginning and end, is the creatrix fashioning all beings’.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-255
-
-कलिगिन परमात्मयंदु प्रकारमुगानमरिन प्रकृतिकिचॆंदिन अंश मंदु (भागमुन] विकारमुकलदु परमात्मांशमंदु विकारमु लेदु. इट्ले जीवुनिप्रकारमुगा कलिगियुन्न परमात्मयंदु जीवांश मुन [प्रकारांशमुन] सुखदुःखादि दोषमुलुन्नवि. परमात्मां. शमु [प्रकार्यंशमु] सर्वनियामकमु, ऎट्टि दोषमुलु लेनिदि, सम स्त कल्याणगुणमुलतो कूडिनदि, सत्यसंकल्पमुनै युन्नदि. ई विधमुग कारणावस्थतोकूडिनवाडु परमात्मयेननियु, अट्टि पर मात्मनु उपादान कारणमुगा कलिगियुन्न जगत्तु अनगा कार्यावस्थ कूड आ परमात्मयेननियु, ई कारणमुग, कार्यमु जगत्तुगा नुन्न ब्रह्ममु] कारणमु [मूलमैन ब्रह्ममु] ई रॆंडुनु अभिन्नमुलु (ऒक्कटे] अनियु ई विधमुग श्रुतिवचनमुलकु वेटिकि विरोधमु लेदनियु पर्यवसिंचुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -720,21 +727,19 @@ The śrutis out of this the Master of māyā created this entire Universe and th
 
 <details><summary>rAjagopAla</summary>
 
-The one who controls Prakriti (Mayi) creates the world out of prakriti; another (the jiva) is bound by prakriti (maya)”. "It should be known that prakriti (with its three qualities, sattvam, rajas and tamas) is maya and that that He He who controls prakriti is Maheswara".
+The following slokas from the Bhagavad Gita also declare that only prakriti evolves into the world:- 1. "Know that Prakriti (matter) and Purusha (the individual self) (which are associated with each other) are both of them, without beginning.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-It is pointed out here that Prakriti is subject to change in its essential being.
+The Smrtis also say, ‘Know that Prakriti and Purusha are both beginningless (Gita, 13:19),.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-कनुक ई विधमुग नाममु पेरु ] रूपमु मुन्नगु विभागमु नकु योग्यमुकानि सूक्ष्मदशतो कूडिन प्रकृतिनि पुरुषुनि शरीरमुगा जेसिकॊन्न ब्रह्ममु कारणावस्थतो कूडिनदि. जगत्तु अट्लु सूक्ष्मदशनु पॊंदुटे ‘प्रळय' मनबडुनु. नाम रूप विभागमुचे वेरु वेरुग स्थूलमुगनुन्न जीव-जडात्मकवस्तु जातमु शरीरमुगा कलिगिन पर ब्रह्ममु कार्यावस्थतो कूडियुन्नदि. परब्रह्ममुन किट्टि स्थूलस्थिति येर्पडुटये 'सृष्टि'यनि चॆप्पबडुचुन्नदि. इदिये भगवानुडगु पराशरुनिचे निट्लु चॆप्पबडिनदि. 'पुट्टुवुलेनि प्रकृति पुरुषुलु कार्यमै नप्पुडु परमात्म कारणमु' अनि.
-
-मू॥ तस्मात् ईश्वरस्त्रकारभूत सर्वावस्थप्रकृतिपुरुषवा- चिनः शब्दाः तत्प्रकार विशिष्टतया अवस्थिते परमात्मनि मुख्यतयावर्तने जीवात्मवाचि देवमनुष्यादिशब्दवत् |
+‘आदि_अंशमुलेनि प्रकृति [गोः] ये भूतमुलनु, समस्त प्रपं चमुनु पुट्टिंचुचुन्नदि" अनुनदिकूड [इट्ले ].
 </details>
 
 <details><summary>मूलम्</summary>
@@ -772,21 +777,19 @@ It is pointed out here that Prakriti is subject to change in its essential being
 
 <details><summary>rAjagopAla</summary>
 
-Svetasvatara Upanishad 4-10). Note: This passage explains what is meant by the word Maya. Prakriti is called Maya because it is the cause of the varied and wonderful creation (srishti).
+"Earth, water, fire, air, ether (akasa), the mind (manas), buddhi (mahat) and ahankara these eight forms of prakriti are mine".
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-‘The cow, without a beginning and end, is the creatrix fashioning all beings’.
+‘The earth, water, fire, air, ether, mind, intellect and ego, these eight constitute a distinct Prakriti of mine. This is my inferior Prakriti.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-! यथादेव मनुष्यादिशब्दाः देवमनुष्यादिप्रकृतिपरिणा- मविशेषाणां जीनात्मस्त्रकारतयैव पदार्थत्वात्, प्रका-
-256
-वेदार्थ संग्रहः
+अनुवादमु:- ईविषयमुनु स्मृतुलुकूड प्रतिपादिंचु चुन्नवि. [ऎट्लन] [श्रीगीत] ‘प्रकृति-पुरुषुडु अनु नी रॆंडुनु अनादियनि यॆरुगुमु. ' 'भूमि, जलमु, अग्नि, वायुवु, आका शमु, मनस्सु, बुद्धि, अहंकारमु अनु नी ऎनिमिदि विधमुलै नदि ना प्रकृति. इदिये अपराप्रकृतियनि व्यवहरिंपबडुनु. इक ना पराप्रकृतिनि गुरिंचि यॆरुगुमु. ओ महाबाहू! ई समस्त जग त्तुनु धरिंचु जीवस्वरूपमैनददिये ''ना प्रकृतिनि आश्रयिंचि [अनगा ऎनिमिदि विधमुलुगा परिणमिंपजेसि.] ई देव - तिर्यङ्मनुष्य - स्थावरात्मकमगु भूतसमुदायमुनु माटिमाटिकि विडचुचुन्नानु.” [श्रीगीत. ए-8] 'नेनु जीवुनि कर्ममुलननुसरिंचि वीक्षिंचुचुंडगा ना प्रकृति समस्त चराचर प्रपंचमुनु आविष्करिंचुचुन्नदि.' [श्रीगीत. 9-10) मुन्न गुनवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -831,19 +834,14 @@ Svetasvatara Upanishad 4-10). Note: This passage explains what is meant by the w
 
 <details><summary>rAjagopAla</summary>
 
-Smriti also states: "Prakriti (the cow), which has neither beginning nor end, produces (fire, water and earth) and creates also the world" Mantrika Upanishad. 1 Note:-First comes the evolution into the aggregate ¦ (samashti) and then the individual objects (vyashti). The following slokas from the Bhagavad Gita also declare that only prakriti evolves into the world:- 1. "Know that Prakriti (matter) and Purusha (the individual self) (which are associated with each other) are both of them, without beginning. "Earth, water, fire, air, ether (akasa), the mind (manas), buddhi (mahat) and ahankara these eight forms of prakriti are mine". "Know also that there is another prakriti (splendour) of mine different from the preceding. It is of the nature of the Jiva (the individual self) and is more important. By it (the Jiva), the world of matter (prakriti) is supported".
+"Know also that there is another prakriti (splendour) of mine different from the preceding. It is of the nature of the Jiva (the individual self) and is more important. By it (the Jiva), the world of matter (prakriti) is supported".
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-The Smrtis also say, ‘Know that Prakriti and Purusha are both beginningless (Gita, 13:19),. ‘The earth, water, fire, air, ether, mind, intellect and ego, these eight constitute a distinct Prakriti of mine. This is my inferior Prakriti. There is a superior Prakriti of mine.
+There is a superior Prakriti of mine.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-रिणि जीवात्मनि मुख्यतयावर्तंते। तस्मात् सर्वस्यचिदं चिद्वस्तुनः परमात्मशरीरतया तत्प्रकारत्वात् पर- मात्मनि मुख्यतयावर्तंते सर्वे तद्वाचकाः शब्दाः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -901,8 +899,7 @@ That, know thou, O Arjuna, is of the nature of the jivas, by which this world is
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु.:_ कावुन, परमात्मकु 'प्रकारमु'गा नमरि युंडि अनेकावस्थलतो कूडियुन्न प्रकृति-पुरुषुडु [जीवुडु] अनु नी रॆंडिंटिनि बोधिंचु शब्दमुलु, वीटिनि प्रकारमुलुगा कलिगियुन्न परमात्मनु बोधिंचुटलो सहजमुगने मुख्यमुगने प्रवर्तिंचु चुन्नवि. जीवात्मनु बोधिंचु देवत, मनुष्युडु इत्यादि शब्दमु लॆट्लो इवियुनट्ले. ऎट्लनगा- देवत मनुष्युडु मुन्नगु देहमुलु प्रकृतियॊक्क परिणाममुलु कनुक, जीवुनकु प्रकारमु लै युन्नवि. कनुक देवमनुष्यादि शब्दमुलुकूड ई देहमुलनु प्रकारमुलुगा कलिगियुन्न जीवात्मने बोधिंचुचुन्नवि. कनुक, समस्तमैन चिद चिदात्मक पदार्थमु परमात्मकु शरीरमुगा नुंडि आयनकु 'प्रका रमु'. [विडदीयरानि यंशमु. ] कावुन अट्टि पदार्थमुलनु बोधिंचु
-न शब्दमुलन्नियु परमात्मने मुख्यमुगा बोधिंचुचुन्नवि. [ई विषयमुन पुटलु 15, 96, 97 चूडवलयुनु. ]
+मू॥ स्मृतिश्च—"प्रकृतिं पुरुषं चैव विद्यनादी उभावपि"; 'भूमि - रापोनलो, वायुः, खं, मनो, बुद्धि रेवच | अहंकार इतीयं खिन्ना प्रकृतिरष्टधा॥ अपरेयमित - स्वन्यां प्रकृतिं विद्धिमेपराम् | जीवभूतां महाबा - होययेदं धार्यते जगत्" "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनःपुनः" "मयाध्यक्षेण प्रकृतिः सूयते सचराचरम्" इत्यादिका|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -955,9 +952,12 @@ Now Prakriti also constitutes the body of Ishvara. Therefore, the term ‘Prakri
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-:: शेष शेष भावमूलकमुग सर्वशब्दमुलु परमात्म बोधकमुले ::
+मू॥एवंच प्रकृतेरपि ईश्वरशरीरत्वात्, प्रकृतिशज्ञो2पि तदात्मभूतस्य ईश्वरस्य तत्प्रकार संस्थितस्य वाचकः॥ पुरुषशद्दो2पि तदात्मभूतस्य ईश्वरस्य पुरुषप्रकार संस्थितस्य वाचकः॥ अतः तद्विकाराणावुपि तथै पईश्वर
+254
 
-मू॥ अयमेवच आत्मशरीरभावः पृथक् सिद्ध्यनर्षाराराधेय- शेषशेष भावश्च!
+मू॥ तस्मात् ईश्वरस्त्रकारभूत सर्वावस्थप्रकृतिपुरुषवा- चिनः शब्दाः तत्प्रकार विशिष्टतया अवस्थिते परमात्मनि मुख्यतयावर्तने जीवात्मवाचि देवमनुष्यादिशब्दवत् |
+
+:: शेष शेष भावमूलकमुग सर्वशब्दमुलु परमात्म बोधकमुले ::
 </details>
 
 <details><summary>मूलम्</summary>
@@ -996,12 +996,6 @@ The term ‘Purusha’ also denotes Ishvara, who is the inner self of the Purush
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-भावः,
-नियन नियाम्यभावमु,
-</details>
-
 <details><summary>मूलम्</summary>
 
 पुरुषशब्दो ऽपि तदात्मभूतस्येश्वरस्य पुरुषप्रकारसंस्थितस्य वाचकः । 
@@ -1036,13 +1030,6 @@ Hence, Iswara is the soul of the world constituted of purusha and prakriti. So, 
 
 Therefore, Ishvara is the indwelling self of the modification of Prakriti as well as Purusha. This truth is recorded thus: ‘The manifested nature is Vishnu. Even so the unmanifested nature is Vishnu. The individual self is Vishnu. Time is Vishnu (Vi. Pu. 1:2:18)’ and ‘He, the supreme Lord is the agitator as well as the agitated (Vi. Pu. 1:2:31)’.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-सर्वात्मना आधारतया, नियन्तृतया, शेषितयाच "आप्नोति इति अत्ता", सर्वात्मना आधेयतया विया_ म्यतया, शेषतयाच "अपृथक् सिद्दं पकारभूत" - मिति आकारःशरीरम् इतिच उच्यते। एवमेप जीवात्मनः
-वेदार्थ संग्रहमु
-257
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1096,13 +1083,15 @@ the same Sovereign Lord is alike that which moves[^233_314] and that which is mo
 
 <details><summary>rAjagopAla</summary>
 
-"Vishnu is both the causal reality (avyaktam) and the reality which is called the effect (vyaktam), He is Purusha (the individual self) and also Time (kala).
+"Vishnu is both the causal reality (avyaktam) and the reality which is called the effect (vyaktam), He is Purusha (the individual self) and also Time (kala). He is the Prime Mover (kshobhaka) and, likewise, the thing that is moved (kshobhya) and is the Supreme Ruler.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-स्वशरीरसंबंधः॥ एवमेव परमात्मनः सर्वशरीरत्वेन सर्वशब्दवाच्यत्वम् ।
+वेदार्थ संग्रहः
+
+आत्मा! तदाह_“व्यक्तं विष्णुस्तथा व्यक्तं पुरुषः काल- एवच", "सएवक्षोभकोब्रह्मन् क्षोभ्यश्च परमेश्वरः" - इति। अतः प्रकृति प्रकारसंस्थिते परमात्मनि प्रकार - भूत प्रकृत्यं शे विकारः, प्रकार्यंठेचअविकारःः एवमेव जीव प्रकार संस्थिते परमात्मनि च प्रकारभूत जीवांशे सर्वेच अपुरुषार्थाल प्रकार्यंशः नियन्ता. निरवद्यः सर्वकल्याणगुणाश्रयं. सत्यसंकल्प एव. तथाच सति कारणावस्थ ईश्वर ए वेति, तदुपादानक- जगत् कार्यप्टो पि स एवेति, कार्यकारणयोरनस्यत्वं, सर्वश्रुत्यविरोधश्च भवति।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1150,15 +1139,14 @@ the same Sovereign Lord is alike that which moves[^233_314] and that which is mo
 
 <details><summary>rAjagopAla</summary>
 
-He is the Prime Mover (kshobhaka) and, likewise, the thing that is moved (kshobhya) and is the Supreme Ruler.
+Hence, it is only prakriti (or matter) that is the mode or attribute of the Supreme Self who has it as His attribute-it is only this part or aspect prakara that undergoes change. He who has prakriti as His [[113]] prakara or mode-the (Prakarin) does not undergo any change.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>rAghavAchAr</summary>
 
-तदाहश्रुतिगणः। "सर्वे वेदायत्पदमामनन्ति " "सर्वे वेदायत्रैकं भवन्ति"-इति। तस्य एकस्यवाच्य त्वात् एकार्णवाचिनोभवन्तीत्यर्थं "एकोदेवो बहुधा सन्निविष्टः" "सहैव सन्तं नविजानन्ति देवाः" इत्यादि। देवाः\= इंद्रियाणि देवमनुष्यादीनामन्त र्यामितया आत्मत्वेननिविश्य, "सहैवसनं" तेषामिंद्रियाणि मनः पर्यन्तानिन "विजाननि" इत्यर्थः॥
+Thus in the supreme Self, characterized by Prakriti as his mode, there is change in the aspect of the mode consisting of Prakriti, and changelessness in the substantive aspect, in which the mode is inherent.
 
-अनुवादमु:- इदिये [प्रपंचमु परमात्मकु शरीरमै प्र्रकारमगुट_परमात्म दानिलो आत्मगा 'प्रकारि' प्रकारमु कल वाडु] अगुट] ‘आत्मशरीरभावमु' आत्मकु-शरीरमुनकुगल संबं धमु]; वेरुग सिद्धिंचुटकु योग्यतलेनि 'आधाराधेयभावमु ' आश याश्रयिभावमनि यर्थमु]; 'नियंतृ नियाम्यभावमु' (निय मिंचुवानिकि नियमिंपबडु वस्तुवुनकुगल संबंधमु]; 'शेषशेषि भावमु' [दासुनकु स्वामिकि [यजमानुनकु] गल संबंधमु ] कूड. अन्नि विधमुल आधारमु, नियमिंचुवाडु, स्वामियैन वाडुनु अयि लोपल व्यापिंचियुंडुवाडु कनुक परमात्मये 'आत्म' अन्नि विधमुल वेरॊकदानिपै आधारपडियुंडुनदि, निय मींपबडुनदि, अंगमुगा स्वतंत्रमुकानिदियुनै परमात्मकंटे वेरुग सिद्धिंपजालदु कनुक ई चिदचिदात्मक प्रपंचमु ''आकारमु' ‘शरीरमु’. अनि चॆप्पबडुचुन्नदि. इट्ले जीवात्मकु-तन शरीरमुतो गल संबंधमनि यॆरुगवलयुनु. ई प्रकारमुग परमात्म सम स्तमु शरीरमुगा कलवाडगुटचेतने समस्त शब्दमुल चेतनु चॆप्पबडु
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1214,13 +1202,13 @@ that part in Him that is the substratum of this modification is not subject to t
 
 <details><summary>rAjagopAla</summary>
 
-Hence, it is only prakriti (or matter) that is the mode or attribute of the Supreme Self who has it as His attribute-it is only this part or aspect prakara that undergoes change. He who has prakriti as His [[113]] prakara or mode-the (Prakarin) does not undergo any change.
+In the same way, in the Supreme Self who has the individual self as His prakara or mode, it is only the Jiva, the attributive part, that is subject to the ills of samsara (apurushartha), the Prakarin (amsa) is the controller, spotless and full of all auspicious. qualities and His will is omnipotent.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-Thus in the supreme Self, characterized by Prakriti as his mode, there is change in the aspect of the mode consisting of Prakriti, and changelessness in the substantive aspect, in which the mode is inherent. In the same way, in the highest Self, characterized by the individual self as his mode, there are imperfections in, the aspect of the mode consisting of the individual self, while in the substantive aspect, in which, the mode is inherent, he is the ruler, free from flaws, the abode of all auspicious attributes and has a will that unfailingly realizes itself.
+In the same way, in the highest Self, characterized by the individual self as his mode, there are imperfections in, the aspect of the mode consisting of the individual self, while in the substantive aspect, in which, the mode is inherent, he is the ruler, free from flaws, the abode of all auspicious attributes and has a will that unfailingly realizes itself.
 
 </details>
 

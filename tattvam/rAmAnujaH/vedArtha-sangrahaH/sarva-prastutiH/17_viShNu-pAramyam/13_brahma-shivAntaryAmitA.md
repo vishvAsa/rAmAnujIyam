@@ -64,17 +64,11 @@ In the Mahabharata also, in the dialogue between Brahma and Rudra, Brahma says R
 
 <details><summary>rAghavAchAr</summary>
 
-So it is that itself which exists as cause and effect. He alone is thus embodied in all conditions. The Vakyakara brings out the reason in the words, ‘For all emanates from it’. The Sutrakara has formulated the idea in the Sutra, ‘The seekers meditate on him as the self and the scriptures teach him as the self (4:1:3)’. 1. 53. In the Mahabharata Brahma addressed these words to Rudra: ‘Your inner self, my inner self, and the inner self of all embodied beings is the supreme Lord, Narayana (Moksha. 179:4)’. The supreme Lord Narayana exists as the inner self of Rudra, Brahma and all other embodied beings.
+1. 53. In the Mahabharata Brahma addressed these words to Rudra: ‘Your inner self, my inner self, and the inner self of all embodied beings is the supreme Lord, Narayana (Moksha. 179:4)’. The supreme Lord Narayana exists as the inner self of Rudra, Brahma and all other embodied beings.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-इति.
-मू॥ महाभारतेच ब्रह्मरुद्र संवादे ब्रह्मरुद्रं प्र - त्याह - तवांतरात्मा ममच. येचान्येदेहि संज्ञिताः' इति रुद्रस्य, ब्रह्मणश्च अन्येषां च देहिनां पर- मेश्वरो नारायणः अंतरात्मतया अवस्थितः इति | तथा ततैव- 'विष्णुरात्मा भगवतो भवस्यामिततेजसः तस्माद्ध- नुर्ट्या स्पर्शं सविषेषे महेश्वरः॥ इति | ततैन 'एता द्वौविबुधश्रेष्ट्ला प्रसादधतौ स्मृता।
-336
-2
-वेदार्थ संग्रहः
 
 तदादर्शितपँथानौ सृष्टिसंहारकारकौ॥ अंतरा - त्मतया अवस्थित नारायणदर्शितपथ ब्रह्मरु सृष्टि संहारकार्यकरौ इत्यर्थ॥
 </details>
@@ -240,6 +234,12 @@ He withstood therefore the touch of that bow-string (Karna. 35: 50). ’ Again, 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 “नीकुनु, नाकुनु, देहधारुलैन इतरुलॆव्वरुकलरो वारिकिनि अंतरात्म (श्रीमन्नारायणुडु)" अनि (भार. मो. धर्म-173) “रुद्रु नकु, ब्रह्मकुनु, इतरुलगु देहधारुलगु जीवुलकुनु परमेश्वरुडगु श्रीमन्नारायणुडे अंतरात्मगा नुन्नाडु" अनि (अर्थमु).
+
+इट्ले अक्कडने (महा. भार. कर्ण. प. 35-50) अत्यन्ति तेजश्शालि यु, भगवानुडुनगु रुद्रुनकु विष्णुवे “आत्म." कनुकने आ विंटि नारियॊक्क स्पर्शनु महेश्वरुडु (रुद्रुडु) सहिंपगल्गॆनु” अनि. (चॆप्पबडिनदि). अक्कडने (महाभारतमु. मोक्ष. 169-19) “आ पर मात्मयॊक्क प्रसादगुणमुनुंडियु, क्रोधमुनुंडियु पुट्टिन देव श्रेष्ठुलु वीरिरुवुरे. आ परमात्मचे चूपबडिन मार्गमुकलवा रै— समस्त सृष्टिकि - प्रलयमुनकु कारकुलगुचुन्नारु.” अंतरात्मगा
+- लोन निवसिंचियुन्न श्रीमन्नारायणुनिचे चूपबडिन मार्गमुकल वारै ब्रह्म-रुद्रुडु अनु वीरिरुवुरुनु जगत्सृष्टि-जगत्संहारमु अनु कृत्यमुल निर्वहिंचुचुन्ना रनियर्थमु.
+
+'सदेव.
+मू॥ निमित्तोपादानयोस्तु भेदं वदन श्री वेदबाह्य एवस्यु ? |
 </details>
 
 <details><summary>मूलम्</summary>

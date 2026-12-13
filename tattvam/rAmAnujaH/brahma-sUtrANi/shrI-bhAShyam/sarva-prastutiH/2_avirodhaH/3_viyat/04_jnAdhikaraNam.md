@@ -3210,6 +3210,10 @@ but only that in the case of that Self there is absent that knowledge (experienc
 
 In the passage "There is no consciousness after death" (Bṛih. Up. II. 4. 12 & IV. 5. 13)-it is not stated that a released self has no knowledge; but what is stated is this, that birth and death etc., which are seen to exist in the condition of saṁsāra, and arise from subjection to the great external elements-they do not exist in relation to the released self, as declared in the passage :-"Rising up from these external elements, it (i.e., the individual self) perishes after them" (Bṛih. Up. II. 4. 12 & IV. 5. 13).
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्त जीव मृत्यु नहीं देखता, न रोग और दुःख ही देखता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3243,7 +3247,7 @@ Because that passage has oneness of meaning with the following, among other simi
 
 <details><summary>ललित-कृष्णः</summary>
 
-मुक्त जीव मृत्यु नहीं देखता, न रोग और दुःख ही देखता है, बाकी सब कुछ देखता और सब कुछ प्राप्त करता" है उसे अतिनिकटस्थ इस शरीर का भी स्मरण नहीं रहता है मन से ही समस्त है ' इत्यादि श्रुतियाँ एक स्वर से उक्त तथ्य की ही पुष्टि करती है।
+बाकी सब कुछ देखता और सब कुछ प्राप्त करता" है उसे अतिनिकटस्थ इस शरीर का भी स्मरण नहीं रहता है मन से ही समस्त है ' इत्यादि श्रुतियाँ एक स्वर से उक्त तथ्य की ही पुष्टि करती है।
 </details>
 </details>
 

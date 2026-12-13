@@ -30,6 +30,12 @@ title = "०१ श्रुति-समन्वयः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 83. I have arrived at the exclusion that this is the doctrine of the scriptures after a painstaking study not only of the endless number of all the various śrutis, but also of the commentaries on them which have been accepted by judicious scholars.
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 Just as heat and other like qualities not.
@@ -44,13 +50,11 @@ The powers like heat and light, though not observed in water, do belong to fire,
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- इट्लु चॆप्पबडिनदि - 'ज्ञानानंदमयुडै निर्मल स्वभावुडै न ई जीवुनकु दुःखमु, अज्ञानमु मुन्नगु धर्ममुलु प्रकृति (देहमु) यॊक्क संबंधमुचे नेर्पडिन वेकानि आत्मकु सह जमुलुकावु' (पुट 23 चू.) प्रकृतियॊक्क संबंधमुचे कल्गिन कर्म. मुनुबट्टि एर्पडिन नगुटचे (सुख दुःखादुलु) आत्मस्वरूप मूलमु लगु धर्ममुलु कावनि यर्थमु. प्रकृति संबंधमुन्नप्पुडे दुःखादी प्राप्ति, प्रकृति संबंधमु लेनप्पुडु दुखाःदुलु अप्राप्ति (अनगा दुःखादुलु लेकपोवुट) अनु ज्ञानमुनुबट्टि 'दुःखादि धर्म मुलु सकृतिकि चॆंदिन वे' अनि चॆप्पबडिनदि. (वि.पु. 7-8-22)
+तदेतत्, नानाविधानन श्रुतिनिकर - शिष्टपरिगृहित- तद्व्याख्यान परिश्रमात्--अवधारितम् |
 
-('प्र्राष्त्राप्राप्त विवेकेन' अनुमाटकु शास्त्रीयपरिभाषलो अन्वय व्यतिरेकमुलनि यर्थमु. प्रकृतियुन्नचो दुःखादुलुंडुट, अदि लेनिचो दुःखादुलु लेकपोवुट. दीनिनिबट्टि दुःखादुलु प्रकृतिवेतप्प आत्मकु चॆंदिनवि कावनि यभिप्रायमु) ‘विद्या विनयमुलतोकूडिन वानिनि, सामान्य ब्राह्मणुनि, गोवुनु, एनुगुनु, कुक्कनु, नीचजाति
-264
-वेदार्थ संग्रहः
+ई विषयमंतयु अनेक प्रकारमुलुगानुन्न अनन्तमुलैन वेदवाक्य समुदायमुल यॊक्कयु, आचार्यवर्युलचे ग्रहिंप बडिनवाटि व्याख्यावमुलयॊक्कयु अध्ययनमुचे निश्चयिंपबडि
 
-वानिनि समानमुग चूडगलवारे पंडितुलु.' अनि-देवत-पशुपक्ष्या दुलु, मनुष्युडु, चॆट्टुपुट्ट मुन्नगु प्रकृतितो कलसियुन्न आत्म यॊक्क स्वरूपमिदियनि तॆलियगल बुद्धि ऎव्वरिकि कलदो वारे पंडि तुलु, वारु, आयायि प्रकृतितो (देहमुतो) विडिवडिन आत्म यॊक्क यथार्थ स्वरूपमु नॆरिगिनवारै, आयायि देहमुलयंदु विषममु लैन (ऒकदानितोनॊकटि पॊंतन लेक वेरु वेरुगनुन्न) अकृ तुलतो कूडियुन्न आत्मनु 'अदियु इदियु ऒक्कटे' अनि समान रूपमुग चूचुदुरुकनुक 'समदर्शिनः' समानमुग चूचुवारु) अनि चॆप्पबडिनदि. (श्रीगीत. 5-18)
+नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -108,7 +112,7 @@ The powers like heat and light, though not observed in water, do belong to fire,
 
 <details><summary>Van Buitenen</summary>
 
-§ 83. I have arrived at the exclusion that this is the doctrine of the scriptures after a painstaking study not only of the endless number of all the various śrutis, but also of the commentaries on them which have been accepted by judicious scholars.
+It is like this: several śrutis declare that. creation and resorption-which are not empirically known by other pramānas and which are diversified by a continual succession of a plurality of elements whose developments are unlimited-are the doing of Brahman.
 
 </details>
 
@@ -126,17 +130,12 @@ Even so, Brahman which is unique and different from all other entities in kind, 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मू॥ तदिदमाह _ 'इहैवतैर्जितःस्वर्गो येषांसाम्ये स्थितं मनः॥ निर्दोषं हि समंब्रह्म, तस्त्राद्य्रह्मणितेस्थिताः॥' इति। निर्दोषं \= देवादि प्रकृतिवि शेषसंसर्ग रूसदोषरहि- तम्| स्वरू पेणावस्थितं सर्वम् आत्मवस्तु निर्वाणरूप ज्ञानैकाकारतया 'समम्' इत्यर्थः॥ (श्रीगीता: 5–19)
+P
+मू॥ तथाहि - प्रमाणांतरापरिदृष्टा परिमितपरिणामानेक — _ तत्त्वनियतः मविशिष्टा सृष्टिलयौ अनेक विधाःश्रुत - योवदन्ति ।
 
-'ऎव्वरि
-अनुवादमु:- कनुकने इदि (गूड) चॆप्पुचुन्नाडु मनसु साम्यस्थितिनि पॊंदियुन्नदो (अंतटगल यात्मलु समान मुलेननि तॆलिसिकॊनुचुन्नदो) वारिच्चटने मोक्षमुनु स्वाधीनपरचु कॊनुचुन्नारु. प्रकृतिसंबंधमु मुन्नगु दोषमुलु लेनिधगु आत्म-ब्रह्ममे कनुक, वारि मनस्सु ब्रह्ममंदुन्नट्ले' अनि. 'निर्दो षम्' अनगा देवतलु, मनुष्युलु मुन्नगु प्रकृति देहादिकमु) यॊक्क संबंधमु कलिगियुंडुटयनु दोषमु लेनट्टिदि. ई कारणमुचेतने] स्वस्वरूपमुतो ऎट्टि विकारमुलेकयेयुन्न आत्म वस्तुवुलन्नियु ज्ञानानंदमुले स्वरूपमुगा कलवि कनुक 'समान म'नि यर्थमु.
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-विवरणमु:- इंतवरकुगल ग्रंथमुचे जीवात्मस्वरूपमु
+अनुवादमु:- [वेदमुकंटे] इतरमुलैन प्रमाणमुल चे तॆलियनिवियु, अपारमुलैन परिणाममुलकु आस्पदमुलैन अनेक स्वभावमुलतोकूडिन क्रममुकलवियगु सृष्टि- प्रलयमुलु, पर ब्रह्ममुनकु संबंधिंचिनविगा अनेक श्रुतुलु नॊडुवुचुन्नवि. पर ब्रह्ममुचे कल्पिंपबडिनवे सृष्टि प्रलयमुलनि यभिप्रायमु ] मू॥ "निरवद्यम्" "निरंजनम्" विज्ञानमानंदं निर्विकारं निष्कलं. निष्क्रियं. शास्त्रं. निर्गुण"मित्यादिकाः निर्गुणं ज्ञानस्वरूपं ब्रहेति काश्चनश्रुतयो 2खि दधति ।
 वेदार्थ संग्रहमु
-265
+273
 </details>
 
 <details><summary>मूलम्</summary>
@@ -161,8 +160,7 @@ Even so, Brahman which is unique and different from all other entities in kind, 
 
 <details><summary>Van Buitenen</summary>
 
-It is like this: several śrutis declare that. creation and resorption-which are not empirically known by other pramānas and which are diversified by a continual succession of a plurality of elements whose developments are unlimited-are the doing of Brahman. Some śrutis, e.g niravadyam niranjanam,[^241_372] vijñānam;
-[^241_372]: 372. SvetUp. 6, 19 niskalam nişkriyam santam niravadyam nirañjanam: "without parts, without action, tranquil, irreproachable and immaculate".
+Some śrutis, e.g niravadyam niranjanam,[^241_372] vijñānam; [^241_372]: 372. SvetUp. 6, 19 niskalam nişkriyam santam niravadyam nirañjanam: "without parts, without action, tranquil, irreproachable and immaculate".
 
 </details>
 
@@ -178,11 +176,9 @@ Therefore, Brahman has wondrously manifold and infinite powers. (Akrura exclaims
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-प्रकृति संबंधमुचे भिन्नमुगनुन्ननु स्वस्वरूपमुनुबट्टि (ज्ञाना नंद स्वरूपमुलनुबट्टि) समानमेननियु स्पष्टपरुपबडिनदि. ई विषयमे ग्रंथारंभमुन 'तच्च सर्वेषां समानम्' अनु ग्रंथमुचे निर्देशिंपबडिनदि. (पुटलु 22, 23, 24 चूडनगुनु.) मू॥ तस्यैवंभूतस्यआत्मनः भगवच्छेषतैकरसता, तन्निया
-
-म्यता, तदेकाधारताच, तत्तच्च रीर तत्त नुप्रभृतिभिः शब्लैः सामानाधिकरण्येनच श्रुतिस्मृतीतिहास पुराणादिषु प्रतिपाद्यते इतिपूर्व मेवोक्तम् |
+अनुवादमु:- 'ऎट्टि दोषमुलु लेनिदि' 'आरोपित धर्ममुलु लेनिदि' ‘ज्ञानस्वरूपमु' 'आनंदस्वरूपमु' 'विकारमु लेनिदि' ‘अंश मुलु लेनिदि' 'क्रियलु लेनिदि' 'शास्त्र स्वभावमैनदि' 'ऎट्टिगुणमुलु लेनिदि' मुन्नगु कॊन्नि श्रुतुलु गुणरहितमै ज्ञानमे स्वरूपमुगा गलदि ब्रह्ममनि चॆप्पुचुन्नवि. [इवि निर्गुणश्रुतुलु] 'इक्कड भेद मॆंतमात्रमु लेदु' 'ऎव्वडिक्कड भेदमुनु चूचुनोवाडु जनन मरणात्मक संसारमुनु पॊंदुचुन्नाडु' 'अंतयु आत्मये अयि नप्पुडु देनिचे देनिनि चूडवलयुनु? देनितो देनिनि तॆलिसिकॊनवलयु नु?' मुन्नगु कॊन्नि श्रुतुलु भेदमुनु निषेधिंचुन वैयुन्नवि. [इवि भेदमुनु निषेधिंचु श्रुतुलु]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -236,9 +232,6 @@ This insight is the outcome of a devoted application to the study of the manifol
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:– इट्टि ई जीवात्म-भगवंतुनकु शेषमै (आयन के परतंत्रुडै, आयनके अतिशयमुनु कल्गिंचुवाडै युंडुटे स्वभावमुग कलिगियुन्नाडनियु, आयनचे नियमिंपबडुचुन्ना डनियु, परमात्मने आधारमुगा (आश्रयमुगा) कलिगियुन्नाडनि यु, 'तच्छरीरमु' (आयनयॊक्क शरीरमु) 'तत्त नुवु' (आयन यॊक्क देहमु) इत्यादि शब्दमुलचे 'सामानाधिकरण्य निर्देशमु. द्वारमुन श्रुतुलु (तत्वमसि इत्यादुलु) स्मृतुलु, रामायण भारतेतिहासमुलु, पुराणमुलु मुन्नगु वाटियंदु प्रतिपादिंप बडुचुन्नाडनि पूर्वमे चॆप्पबडिनदि. (पुटलु -35, 36 चूडनगुनु)
--
-
 मू॥ ' दै वी ह्येषागुणमयी मममायादुरत्यया।
 </details>
 
@@ -286,25 +279,19 @@ This insight is the outcome of a devoted application to the study of the manifol
 
 <details><summary>rAjagopAla</summary>
 
-He who sees difference (or differentiating features) in Brahman - he goes from samsara to samsara (bondage to bondage)" Kata Upanishad 4-10. Brihadaranyaka Upanishad 6 - 4 – 14).
+He who sees difference (or differentiating features) in Brahman - he goes from samsara to samsara (bondage to bondage)" Kata Upanishad 4-10. Brihadaranyaka Upanishad 6 - 4 – 14). "When one has realised that all is Brahman, how is it possible to say that one sees and that another is seen, that one knows and that another is known". Brihadaranyaka Upanishad 4-4-14). There are these and other Vedic texts of this kind which deny plurality (i. e.) that there are other things besides Brahman).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-There is another type of texts which denies plurality. The following serve as illustrations: ‘There is no plurality here. He goes from death to death, who sees plurality here (Brh. Ar. 4:4:19)’; ‘Where everything becomes the atman, there, what is there to be seen? And by what means can anything be seen?
+There is another type of texts which denies plurality. The following serve as illustrations: ‘There is no plurality here. He goes from death to death, who sees plurality here (Brh. Ar. 4:4:19)’; ‘Where everything becomes the atman, there, what is there to be seen? And by what means can anything be seen? There, what is there to be known? And by what means can anything be known? (Brh. Ar. 4:5:15)’.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मा मेवयेप्र्रपद्यंते मायामेतां तरन्ति ते' इति
-
-तस्यैतस्यआत्मनः कर्मकृतविचित्रगुणमय प्रकृति संसर्गरूपात् संसारात् मोक्षः भगवत्प्रपत्ति मन्त रेण नोपपद्यते इत्युक्तं भवति;
-
-"नान्यः पंथा अयनाय विद्यते" इत्यादिखिः श्रुतिभिश्च। "मयाततमिदं सर्वं जगदव्यक्तमूर्तिना ।
-266
-वेदार्थ संग्रहः
+"नेहनानास्ति किंचन" "मृत्योस्समृत्युमा- सोतियणह नानेव पश्यति" "यत्प्रत्वस्यसर्वमात्मै- वाभूत्, तत् केनकं पश्येत्, केनकं विजानीयात्" लत्यादिकाः, नानात्व निषेधवादिन्यः संति कार्चन- श्रुतयः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -328,27 +315,6 @@ There is another type of texts which denies plurality. The following serve as il
 
 (१) “यः सर्वज्ञः सर्वविद् यस्य ज्ञानमयं तपः" अर्थात् जो परमात्मा स्वरूप से सबको जानते हैं, तथा प्रकारों को लेकर सबको जानते हैं, जिनका ज्ञानमय तप है ।  
 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-"When one has realised that all is Brahman, how is it possible to say that one sees and that another is seen, that one knows and that another is known".
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-There, what is there to be known?
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मत् स्थानी सर्वभूतानि नचाहं तेष्ववस्थितः॥॥ नचमत् स्थानिभूतानिपश्य मेयोगमैश्वरम्| " इति,
-
-1
-90
-सर्वशक्ति योगात्' स्वैश्वर्य वैचित्र्यमुक्त तदाह_"विष्टभ्याहमिदंकृत्स्न मेकांशेन स्थितो जगत् |" इति। अनन्त विचित्र महाश्चर्यरूपं जगत् ममअयुता. युतांशांशेन आत्मतयास्त्रविश्य, सर्वं मत् संक- ल्पेन विष्टभ्य, अनेनरूपेण अनन्त महाविभूतिः अपरिमि- तोदारगुणसागरः निरतिशयाश्चर्यभूतः स्थितः अहम् इत्यर्थ 11
 </details>
 
 <details><summary>मूलम्</summary>
@@ -376,28 +342,6 @@ There, what is there to be known?
   
 [[१७७]]  
 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-Brihadaranyaka Upanishad 4-4-14). There are these and other Vedic texts of this kind which deny plurality (i. e.) that there are other things besides Brahman).
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-And by what means can anything be known? (Brh. Ar. 4:5:15)’.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमु:- ‘स त्त्वमु-रजस्सु- तमस्सु अनु मूडु गुणमु लतो कूडिन दै लील कै ( क्रीडार्थमै) प्रवर्तिंचिन नाचे निर्मिंपबडिन दै ( दैवी) ना माय (आश्चर्यकरमुलगु कृत्यमुलु चेयुनदि कनुक. माय) दाटरानिदे! ऎव्वरु नन्ने उपायमुगा आश्रयिंचि सेविंतु गो वारु नामायनु दाटगल्गुदुरु. (श्रीगित. 7-14) अनि ई जीवा त्मकु कर्मसंबंधमु वलन नेर्पडिनविचित्रमुलगु गुणमुलु कल प्रकृतियॊक्क संगमे सांसारमु कनुक, इट्टि संसारमुनुंडि मोक्षमु-भगवंतुनियॊक्क 'प्रपत्ति' लेनिचो कुदरदनि चॆप्पबडिनदि. 'भगवत्प्रप्तिकि पेरु नूर्गमुलेदु' इत्यादि श्रुतिवचनमुल चेगूड निदिये चॆप्पबडिनदि.
-
-‘ई चेतनाचेतनात्मकमगु समस्तजगत्तु कंटिकगुपिंपनि यंतर्यामिरूपुडनगु नाचे व्यापिंपबडियुन्नदि. ई कारणमुचे समस्त भूतमुलु अंतर्यामिनगु नायंदे उन्नवि. नेनुमात्रमु आ भूतमुल पै आधारपडिलेनु. घटादुलु जलमु मुन्नगुवाटिकि आधारमैनट्लु नेनु वाटिकि आधारमुनु कानु. (कानि ना संकल्पमु चेतने आधारमैयुन्नाननि भावमु) इतरत्र ऎच्चट ऊहिंपवीलु कानि नायॊक्क असाधारणमगु ऐश्वर्ययोगमनि दर्शिंपुमु.”
-'
-वेदार्थ संग्रहमु
-267
 </details>
 
 <details><summary>मूलम्</summary>
@@ -447,11 +391,6 @@ There is another class of Shrutis which denies of Brahman everything that is cog
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-(श्रीगीत. 9. 4/5) अनि सर्वविधमुलगु शक्तुलु कलिगियुंडुटचे तन यॊक्क ऐश्वर्य विचित्रत चॆप्पबडिनदि. दीनिने यिट्लु चॆप्पुचुन्नाडु- ई चिदचिदात्मकमैन (जीव जडात्मकमैन) ई समस्त जगत्तुनु ना स्वरूपमुयॊक्क ऒकभागमुतो प्रवेशिंचियुन्नानु.” *(*श्रीगीत. 11-42) अनि. अपारमै अत्यन्ताश्चर्यकरमैन ई प्रपंचमुनु अति सूक्ष्मांशमुतो आत्मगा लोपल प्रवेशिंचि, अंतटिनि नासंकल्पमुचे आवरिंचि उन्नवाडनै, ई कारणमुचे अपारमगु महाविभूति (पर मैश्वर्यमु) कलवाडुनु, अंतुलेनि उदारगुणमुलकु समुद्रमु वलॆ एकाश्रयमुनु, मिक्किलि आश्चर्यमुनु कलिगिंचु स्वभावमु कलवाडनु अयि नेने उन्नानु' अनिअर्थमु.
-</details>
-
 <details><summary>मूलम्</summary>
 
 सर्वे निमेषा जज्ञिरे विद्युतः पुरुषादधि
@@ -497,12 +436,6 @@ There is another class of Shrutis which denies of Brahman everything that is cog
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-पदि
-विवरणमु:- मूलमुन 'अंशेन' अनुपदमुनकु 'अयुता युतांशेन' अनियर्थमु व्रायबडिनदि. अयुतांशमनगा वेलवभागमु. दानिलो सदिवेलव भागमु-अयुतायुतांशमु. अत्यंत सूक्ष्मांश स्वरूपमुचे प्रवेशिंचियुन्नाडनि तात्पर्यमु. भगवत्प्रपत्तिये मोक्षसाधनमनि मूलमुन पेर्कॊनबडिनदि. ई क्रिंदि श्लोकमुललो प्रपत्तियननेमो स्पष्टपरुवबडिनदि.
-</details>
-
 <details><summary>मूलम्</summary>
 
 अपहतपाप्मा विजरो विमृत्युर् विशोको विजिघत्सो ऽपिपासः सत्यकामः सत्यसंकल्प 
@@ -541,9 +474,13 @@ These texts deny the presence of such qualities as are considered imperfections 
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-'साधनं भगवत्प्रप्ता सवीवेति स्थिरामतिः ॥ साध्य भ क्ति स्त थासैव प्रपत्ति रिति गीयते॥ उपायो भ क्ति रेवेति तत्प्रपौयातुसामतिः | उपायभ क्ति रेतस्या पूर्वोकैव गरीयसी॥
+मू॥ 'यःसर्वज्ञ ! सर्ववित्' 'यस्यज्ञानमयं तपः' 'सर्वाणि रूपाणिविचित्यधीरः नामानिकृत्वा अभिपदना यदास्ते॥' 'स'र्वे निमेषाजण्णि रे विद्युतः पुरुषादधि' 'अपहतपापा. विजरो, विमृत्युः, विशोको, विजिघत्सो, अपिपासः, सत्य कामः, सत्यसंकल्पः' इति, सर्वस्मिन् जगति हेयतया अवगतं सर्वंगुणं प्रतिषिध्य, निरतिशयकल्याणगुणा- नन्यं सर्वज्ञतां, सर्वशक्तियोगं, सर्वनामरूप - व्याकरणं, सर्वस्य आधारतां च काश्चनश्रुतयः बुवते |
+274
+वेदार्थ संग्रहः
+
+अनुवादमु:- ‘ऎव्वडु सर्वज्ञुडो, सर्ववेत्तयो' [वस्तुवु अंदलि विशेषमु लॆरिगिनवाडो] 'ऎव्वनि संकल्पमु ज्ञानमुतो कूडिन दो' 'समस्त वस्तुवुलयॊक्क रूपमुलनु सृजिंचि धीरस्वभावमु गल आ परमात्म व्यवहारमुनु कल्गिंचुचुन्नाडु.' (पुरुष. सू.16] ‘ई परमपुरुषुनिनुंडिये समस्त निमेषमुलु (कालविभागमुलु] पुट्टिनवि' (महानारायणमु - तै. 6-1-8] 'ऎट्टि पापस्पर्शलेनिवाडु, मुदुसलितनमु लेनिवाडु, मृत्युवु लेनिवाडु, शोकमु लेनिवाडु, आकलि लेनिवाडु,. दप्पिक लेनिवाडु, अप्रतिहतमैन काममुलु कल वाडु, सत्यमैन संकल्पमु कलवाडु' [छां. 8-7-1] इत्यादि श्रुति वचनमुलु.. निंद्यमुलुगा तॆलियबडिन समस्त गुणमुलनु निषे धिंचि, निरतिशयमुलैन कल्याणगुणमुलयॊक्क अपरिमितत्वमुनु, सर्वज्ञत्वमुनु, सर्वविधशक्तुल यॊक्क संबंधमुनु, समस्त पदार्थमुल नामरूप विभाग कर्तृत्वमुनु, समस्तमुनकु आधार मैयुंडुटनु नॊडुवुचुन्नवि. इवि सगुणश्रुतुलु]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -589,16 +526,6 @@ He has all desires fulfilled and his will comes true (Chan. 8:8:1)’.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-:
-उपायभक्ति ः प्रारब्धव्यतिरिक्ता घनाशिनी।
-
-साध्यभक्ति स्तुसा ह स्त्री प्रारब्धस्यापि भूयसी॥' भक्ति रॆंडुविधमुलु, साधन भक्ति साध्यभक्ति अनि भगवत्पाप्ति कि भक्ति ये साधनमनु भावनये उपायभक्ति यनबडुनु. अट्लुकाक - भगवत्प्रप्तिकि भगवानुडे उपायमनि दृढमैन निश्चयमे साध्य भक्ति. इदिये प्रपत्तियनि व्यवहरिंपबडुनु. इदिये गॊप्पदि.
-268
-वेदार्थ संग्रहः
-</details>
-
 <details><summary>मूलम्</summary>
 
 सर्वं खल्विदं ब्रह्म तज्जलानिति
@@ -632,11 +559,6 @@ There is, again, another variety of Shruti: ‘All this is indeed Brahman, as al
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-एलन_साधनभ क्ति -प्रारब्धकर्ममुकंटॆ वेरैन पापमुलमात्रमे नशिंपजेयुनु.” प्रपत्ति (साध्यभक्ति) प्रारब्धकर्ममुनुगूड पो द्रोलुनु. ई रॆंडिटिलो साधनभक्ति लेक उपायभक्ति अनुनदि शास्त्र प्रतिपादितमुलैन विवेकमु, विमोकमु, अभ्यासमु, क्रिय, कल्याणमुलु, अनवसादमु, अनुद्धर्षमु अनु एडु साधनमुलवलन पुट्टुनु. इक साध्यभक्ति प्रपत्ति) अनुनदि केवलमु भगवंतुनि कृपचेमात्रमे लभिंचुनु.
-</details>
-
 <details><summary>मूलम्</summary>
 
 ऐतदात्म्यम् इदं सर्वं 
@@ -659,18 +581,6 @@ There is, again, another variety of Shruti: ‘All this is indeed Brahman, as al
 
 > एक होते हुये परमात्मा  
 > अनेक रूपों को लेकर विचर रहे हैं, अथवा समझे जाते हैं । 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-O
-'नायमात्मा प्रवचनेन लभ्यः' इत्यादि श्रुतिवचनमु ई भक्ति ने निर्देशिंचुचुन्नदि. श्री विष्वक्सेन संहित प्रपत्तिये मोक्षसाधन मनि नॊडुवुचुन्नदि. 'आत्मनो दुर्दशापत्ति विमृश्यचगुणान् मम । मदेकोपायसंवित्ति ःमां प्रपन्नो विमुच्यते!!' 'तनयॊक्क दुर्दशनु (ऎट्टि साधनमुनु आश्रयिंपलेनि अशक्ततनु); भगवानुनि कल्याणगुणमुलनु लॆस्सग विमर्शिंचि भगवानुडु मात्रमे उपाय मनु बुद्धितो भगवानुनि आश्रयिंचिनवाडे मुक्तिनि पॊंदगलड'नि तात्पर्यमु. 'सर्वधर्मान् परित्यज्य मामेकं शरणंप्रज' अनु श्री गीतावचनमुकूड प्रपत्तिये मोक्षोपायमनि चॆप्पुचुन्नदि. इक 'माया'शब्दमुनकु आश्चर्यकरमगु शक्ति अनिये अर्थमुकानि मिथ्य यनि कादु. भगवत्पादमतमुन 'माय' तुच्छमैनदि. भगव द्रामानुजमतमुन अदि तुच्छमु कादु. आश्चर्यकरमगु भगव च्छक्ति.,
-
-मू॥ तदिदमाह
-11
-“एकत्वे सति नानात्वं नानात्वे सति चैकता! अचिन्त्यं ब्रह्मणोरूपं कस्त द्वेदि तुमर्हति " इति, प्रशासितृत्वेन एकएवसन् विचित्र चिदचिद्वस्तुषु अंतरात्मतया प्र्रविश्य, तत्तदूपेण विचित्रप्रकारः, विचित्रकर्मकारयन् नानारूपतांभजते॥ एवं स्वल्पा- लांशेन तु सर्वाश्चर्यमयं नानारूपंजगत् तदं-
-वेदार्थ संग्रहमु
-269
 </details>
 
 <details><summary>मूलम्</summary>
@@ -719,7 +629,15 @@ O
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-तरात्मतयास्त्रविश्य विष्टभ्य नानात्वेन अवस्थितो ऒपिसन् अनवधिकातिशयासंख्येयकल्याण गुणगणः सर्वेश्वरेश्वरः परब्रहभूतः पुरुषोत्तमः नारायणः निरतिशया- श्चर्यभूतः नीलतो यदसंकाशः पुंडरीकदलामलायते-- क्षणः सहस्रांशुः सहस्र किरणः, परमे व्योम्नि "यो- वेदनिहितं गुहायां परमेव्योमन्" "तदशी रे परमे व्योमन्" इत्यादिश्रुतिसिद्धे, एक एव अवतिष्ठ तेँ
+‘सर्वं खल्विदं ब्रह्मतज्ञलानिति' 'ऐतदात्ममिदं सर्वम्' ‘एकस्सन् बहुधा विचारः' इत्यादिकाः--ब्रह्म - सृष्टिं जगत्-नानाकारं प्रतिपाद्य तदैत्यं च प्रति पादयन्ति काळ्चनुतयः॥
+
+आ
+मरिकॊन्नि श्रुतुलु_'ई समस्त प्रपंचमु परब्रह्ममे, परब्रह्ममुनुंडि सृष्टि, स्थितिलयमुलु पॊंदुचुन्नदि' (छां. 3-14-1] ‘ई परब्रह्ममे आत्मगा कलदि समस्तमु' [छां. 6-8-7] 'ऒक्कडे अयिनप्पटिकिनि अनेकप्रकारमुलुगा संचरिंचु चुन्नाडु' (तै. आरण्यकमु-6-3] इत्यादुलु परब्रह्ममुचे सृजिंपबडिन ई जगत्तु अनेक आकृतुलतो कूडिनदनि [भेदमुनु ] प्रतिपादिंचि, ई प्रपंचमु ऒक्कटे अनि एकत्वमुनुगूड प्रतिपा
+.
+वेदार्थ संग्रहमु
+275
+
+दिंचुचुन्नवि. इवि अभेदश्रुतुलु]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -755,15 +673,6 @@ O
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-ऒहव्यतिरिक्त स्यकस्य चिदपिवस्तुनः. एकस्वभावस्य एककार्यश क्ति युक्त स्य एकरूपस्य रूपांतरयोगः स्वभावान्त रयोगः शक्त्यन्त रयोगश्च नघटते। तस्यएक- स्य सरस्यब्रह्मणः सर्ववस्तुविसजातीयतया सर्वस्वभा- वत्वं सर्वशक्ति योगश्चेति, एकस्यैव विचित्रानन्तनाना- रूपता च, पुनरपि अनन्तपरिमिताश्चर्ययोगेन एक - रूपताच नविरुद्दा इति वस्तुमात्रसाम्यात् विरोधचिन्ता.. नयुक्ता इत्यर्थः॥
-
-अनुवादमु:- दीनिने यिट्लु चॆप्पुचुन्नाडु. 'एकत्वमु (अभे दमु) उन्नप्पटिकिनि अनेकत्वमु (भेदमु) कलदियु, अनेक रूप मुलु कलदैनप्पटिकिनि ऒक्कटिगने उन्नट्टिदियुनैन परब्रह्ममु यॊक्क रूपमु मनस्सुचे भाविंपनलविकानिदि. दानिनॆव्वडु तॆलिसि कॊन समर्थुडु?'अनि. प्रशासकुनिगा (नियामकुनिगा) ऒक्कडे अयि उन्ननु, आश्चर्यकरमुलैन चिदचिद्वस्तुवुलयंदु (जीव-जडपदार्थ मुलयंदु अंतरात्मगा प्रवेशिंचि, आयायि वस्तुवुलयॊक्क रूपमुतो विचित्रमैन स्वभावमुकलवाडै, विचित्रमुलैन कर्म मुल चेयिंचुचु अनेकरूपमुल धरिंचुचुन्नाडु. इदे अत्यल्प मैन अंशमुतो अत्यंताश्चर्ययुतमै अनेक रूपमुलतोकूडिन जगत्तुलोपल अंतरात्मगा प्रवेशिंचि नियमिंचुचु अनेकविधमुलुगा
-270
-वेदार्थ संग्रहः
-</details>
-
 <details><summary>मूलम्</summary>
 
 पृथगात्मानं प्रेरितारं च मत्वा 
@@ -791,7 +700,9 @@ Other śrutis, e.g, pṛthag ātmānam preritāram ca matvā;
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-नुन्नप्पटिकिनि, तानॊक्कडे उन्नाडु. ऎट्लनगा) अंतुलेनि अति शयमुतो कूडिन लॆक्किंपनलविकानि कल्याण गुणसमुदायमु कल वाडुनु, नियामकुलैनवारिनंदरिनि नियमिंचुवाडुनु, परब्रह्म स्वरूपुडुनु, पुरुषोत्तमुडुनु, श्रीमन्नारायणुडुनु, अपरिमित मैन आश्चर्यमुनकु कारणमैनवाडुनु, नीलमेघसमानकांतियु, पद्मप तविशालनयनुडुनु, सूर्य सहस्र समानकांतिनि नलु वैपुल वॆदजल्लुचुन्न वा डै. 'योवेदनिहितं गुहायां वरमे व्योमन्' (तै. 1-1) 'ऎव्वडु हृदयमनु गुहयंदुनु, श्री वैकुंठमु नंदुनु उन्न परमात्मनु तॆलिसिकॊनुनो' (वाडु सर्वकाममुलनु पॊंदुनु.) 'तदक्षरे परमेव्योमन्' (तै. 1-1-2] 'अक्षरमगु नित्य मगु] परमपदमुनंदुन' इत्यादि श्रुतिवचनमुलचे सिद्धिंचिन परम व्योममनि पिलुवबडु परमपदमुन अनगा श्री वैकुंठमुन [ऒक्क डुगने उन्नाडु.
+[इवि
+
+मू॥ 'पृथगात्मानं स्त्रेरितारंचमत्वा' 'भोक्ताभोग्यं पेरि. तारंचमत्वा' 'प्रजापतिरकामयत प्रजाः सृजेयेति' 'पतिं विश्वस्यात्मेश्वरं शाश्वतं शिवमच्युतम्' 'तमी. श्वराणां परमं महेश्वरं तंदेवतानां परमंच. दैवतम्" "सर्वस्य वशि- सर्व स्येशानः" - इत्यादिकाः, बह्मणः सर्वस्मादन्यत्वं, सर्वस्य ईशितव्यत्वम् ईश्वरत्वंच ब्रह्मणः, सर्वस्य शेषतां, पतित्वं च ईश्वरस्य काश्चन!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -812,11 +723,6 @@ Other śrutis, e.g, pṛthag ātmānam preritāram ca matvā;
 <details><summary>नीलमेघः</summary>
 
 (३) "प्रजापतिरकामयत प्रजाः सृजेयेति" अर्थात प्रजाओं के स्वामी ईश्वर ने यह कामना की कि हम प्रजाओं की सृष्टि करें ।  
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-परब्रह्ममुकंटॆ वेरैन ए वस्तुवुनकुनु अनगा ऒकेविधमगु स्वभावमु, ऒके पनिनि चेयगल शक्ति कलिगिनदियु, ऒके रूपमुकल वस्तुवुनकु वेरॊकरूपमुयॊक्कयु, वेरॊक स्वभावमुयॊक्कयु, वेरॊक शक्ति यॊक्कयु संबंधमॆंतमात्रमु कुदरदु. ऒके अग्नि -काल्पुशक्ति कलदि, ऎर्रगा नुंडुनदि, वेडितनमु कलदियै-अदिये चल्ल दनमु कल्गिंचुशक्ति कलिगि, वेरॊकरूपमुतो, गंधादि विशिष्टमुनु काजालदुकदा! केवलमापरब्रह्ममुनकु मात्रमे अदि समस्त वस्तु वुलकंटॆ अत्यंत विलक्षणमैनदि कनुक, अन्नि स्वभावमुल तोडनु, अन्नि शक्तुलतोडनु, विचित्रमुलैन अनन्तरूपमुल तोडनु कूडि युंडुट कुदुरुनु. मरियु, अनंतमुलुनु, अपरिमितमुलुनु [परिमिति लेनिवियु] अत्यन्ताश्चर्यकरमुलगु शक्तु लयॊक्क संबंध मुचे 'ऒक्कटे' अयियुंडुटकूड विरुद्धमॆंतमात्रमु कादु. कनुक लौकिकमुलैन सामान्यवस्तुवुलयॊक्क पोलिक नुबट्टि वरब्रह्म
 </details>
 
 <details><summary>मूलम्</summary>
@@ -908,12 +814,6 @@ Prajapati desired as follows:- "I will create these beings".
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-विषयमुन विरोधमु शंकिंपतगदनि यर्थमु.
-271
-</details>
-
 <details><summary>मूलम्</summary>
 
 तम् ईश्वराणां परं महेश्वरं तं देवतानां परं च दैवतम् 
@@ -957,11 +857,6 @@ Prajapati desired as follows:- "I will create these beings".
 
 ‘Him, who is the great Sovereign of sovereigns, the ultimate God of gods (Sve. 6:13); ’ ‘He in whose control everything is, and who rules all (Brh. Ar. 6:4:22). ’
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मू॥ यथोक्तम् _ "शक्तयः सर्वभावानामचिंत्यज्ञान गोचराः! यतो2.तोब्रह्मणस्तास्तु सर्गाद्याभावशक्तयः॥ भवन्ति - तपतां श्रेष्ठः पावक स्ययथोष्णता!" एतदुक्त ँ भवति. सर्वेषाम् अग्नि जलादीनां भावानां एकस्मिन्नपीठावे. दृषैव शक्तिः, तद्विसजातीय भावान्त रेपि इति नचिंत- यितुंयुक्ताः जलादौ अदृष्टाऒपि, तद्विसजातीयेपावके भासकत्वोष्णत्वादिशक्ति ः यथादृश्यते, एवमेवसर्ववस्तु. विसजातीये ब्रह्मणि सर्वसाम्यं नानुमातुंयुक्त म् इति। अतःविचित्रानन शक्ति युक्त ०ब्रह्म इत्यर्थः| तदाह... जगदेतन्म हाश्चर्यंरूपंयस्य महात्मनः॥ तेनाश्चर्यवरेणाहं भवताकृष्णसंगतः ॥ इतिः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1009,11 +904,6 @@ Lastly, there are Shruti texts like the following which declare that Brahman is 
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-तदेतत्, नानाविधानन श्रुतिनिकर - शिष्टपरिगृहित- तद्व्याख्यान परिश्रमात्--अवधारितम् |
-</details>
-
 <details><summary>मूलम्</summary>
 
 इत्यादिका ब्रह्मणः सर्वस्माद् अन्यत्वं सर्वस्येशितव्यत्वम् ईश्वरत्वं च ब्रह्मणः सर्वस्य शेषतां पतित्वं चेश्वरस्य काश्चन । 
@@ -1048,6 +938,12 @@ Lastly, there are Shruti texts like the following which declare that Brahman is 
 अर्थात् परमात्मा जीवों के अन्दर प्रविष्ट होकर शासन करते हैं, इसलिये सबके आत्मा हैं । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Others again like antaḥpravistaḥ śāstā janānām sarvātmā;
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 "This self is the Inner Ruler who is immortal" (Brihadaranyaka Upanishad (5-7); “He whose body is the earth, He of whom water is the body, He to whom fire is the body. He to whom primordial matter before it undergoes transformation (avyaktam) is the body, He to whom akshara (chit) is the body, He to whom Death is the body, He to whom the soul of the Jiva is the body" (Brihadaranyaka Upanishad 5-7).
@@ -1058,15 +954,6 @@ Lastly, there are Shruti texts like the following which declare that Brahman is 
 
 ‘He, whose body the earth is, whose body the waters are, whose body fire is, whose body the unmanifest is, whose body the imperishable is, whose body death is, whose body the individual self is (Su. 7)’.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमु:- ई विषयमे इट्लु चॆप्पबडिनदि _ 'ओ तापसो. मा! ऎट्लुग-ई सृष्टिलोगल समस्त पदार्थमुलयॊक्क शक्तुलु तर्क मुचे चिंतिंपरानिवै, स्वप्रमाणगोचरमुलगुचुन्नवो, आ कारणमु चेतने परब्रह्ममुनकु संबंधिंचिन जगत्सृष्टि मुन्नगु स्वाभाविक शक्तु लुनु अट्टिवे! [अनगा तर्कमुचे बाविंपरानिवनि यभिप्रायमु] अग्निकि उष्णत्वमु (वॆच्चदनमु] ऎट्लु स्वाभाविकमो अट्ले परब्रह्म मुयॊक्क शक्तुलुनु.' [वी. पु. 1-3-1,2]
-
-इदि इच्चट चॆप्पबडुचुन्नदि - 'अग्नि, जलमु मुन्नगु पदा र्थमुललो एदियो ऒक पदार्थमंदु अगुपिंचुचुन्न शक्तिये, दानि कंटॆ वेरैन वस्तुवुनंदु कलदनुटयॆट्लु आलोचिंचुटके युक्तमु कादो, जलमु मुन्नगुवाटियंदु लेनि प्रकाशकत्वमु [वॆलुगु
-272
-वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1089,27 +976,10 @@ Lastly, there are Shruti texts like the following which declare that Brahman is 
 यही निर्दोष अन्तर्यामी तुम्हारा आत्मा है, 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-Others again like antaḥpravistaḥ śāstā janānām sarvātmā;
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-These srutis show that the relationship between every object other than Brahman and Brahman is that between the body and the soul.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 The interpretation of the various types of texts must be such that they are not made to contradict among themselves in their contents;
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-निच्चुट] उष्ठत्वमु वेडिनिच्चुट] मुन्नगु शक्ति ऎट्लुग अग्नि यंदु कन्पट्टुचुन्नदो, ईविधमुगने समस्त पदार्थमुलकंटॆ विलक्षणमैन परब्रह्ममंदु इतरमुलैन समप्त वस्तुवुल पोलिक भाविंपतगदनि यभिप्रायमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1151,12 +1021,6 @@ The interpretation of the various types of texts must be such that they are not 
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-This being the case, these passages which are diverse in their meaning should be interpreted in such a way that they do not conflict with one another and that the primary and direct meaning (mukhyartha) is not given up and they have been so interpreted (by us).
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 and not a single text should be so interpreted as to be divested of its primary and fundamental significance.
@@ -1165,7 +1029,7 @@ and not a single text should be so interpreted as to be divested of its primary 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-दीनिने चॆप्पुचुन्नाडु - 'ओ श्रीकृष्णा! ए महात्मुनिकि ई अत्या श्चर्यकरमगु जगत्तु रूपमैयुन्नदो, अट्टि आश्चर्यकर वस्तुवुललो श्रेष्टतममैन नीतो नेनु कूडितिनि' वि. पु. 5-19-7)
+"अंतःप्रविष्टः शास्त्रा जनानांसर्वात्या" "एषत आत्ता अंतर्याम्यमृतः" "यस्यपृथिवीशरीरं, यस्याप॥शरी- रं यस्य तेजश्शरीरम्" इत्यादि, "यस्याव्यक्तं शरीरं यस्याक्षरं शरीरं यस्यमृत्युश्शरीरं यस्यात्माशरी- रम्" इति, ब्रह्मव्यतिरिक्त न्य सर्वस्यवस्तुनः, ब्रह्म- णश्च शरीरात्मभावं दर्शयन्ति काश्चन, इति नानारूपा- णां वाक्यानामविरोधः, मुख्यार्थपरित्यागश्चयथानं- भवति तथैव वर्णनीयं वर्णितं च।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1199,7 +1063,7 @@ and not a single text should be so interpreted as to be divested of its primary 
 
 <details><summary>rAjagopAla</summary>
 
-The Vedic texts which deny change or modification in Brahman have their direct meaning, because we state that the essential nature of Brahman (svarupa) is not subject to modification (and that these modifications are only in His body consisting of chit and achit).
+These srutis show that the relationship between every object other than Brahman and Brahman is that between the body and the soul.
 
 </details>
 
@@ -1207,13 +1071,6 @@ The Vedic texts which deny change or modification in Brahman have their direct m
 
 Such is the exposition developed herein.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-ई विषयमंतयु अनेक प्रकारमुलुगानुन्न अनन्तमुलैन वेदवाक्य समुदायमुल यॊक्कयु, आचार्यवर्युलचे ग्रहिंप बडिनवाटि व्याख्यावमुलयॊक्कयु अध्ययनमुचे निश्चयिंपबडि
-
-नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1280,7 +1137,7 @@ Such is the exposition developed herein.
 
 <details><summary>rAjagopAla</summary>
 
-The passages in the sruti which say that Brahman is nirguna (without attributes or qualities) are interpreted (by us) as meaning that Brahman is without those (objectionable qualities) or imperfections that are found in the world associated with matter.
+This being the case, these passages which are diverse in their meaning should be interpreted in such a way that they do not conflict with one another and that the primary and direct meaning (mukhyartha) is not given up and they have been so interpreted (by us).
 
 </details>
 
@@ -1293,6 +1150,19 @@ The texts of the Shruti declaring ‘changelessness’ are taken in their primar
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 ॥ अन्नि श्रुतिवचनमुलुनु प्रमाणमुले ॥
+
+अनुवादमु:- 'जीवात्मनु - तत्प्रेरकुडगु परमात्मनु वेरुग तॆलिसिकॊनि: [श्वे. 1-12] 'भोक्त नु (भोगमुननुभविंचु जीवात्मनु] भोग्वमुनु [जीवात्मकु भोगास्पदमैन प्रकृतिनि प्रेरकुडैन पर मात्मनु भाविंचि' (श्वे. 1-25] ‘चतुर्मुख ब्रह्मकु अंतर्यामिगा नुन्न परमात्म प्रजासृष्टि नॊनर्तुनुगाकयनि संकल्पिंचॆनु” 'समस्त विश्वमुनकु पालकु डैनवाडुनु, जीवुलंदरकु नियामकु डैन वाडुनु, नित्युडुनु, मंगळस्वभावुडुनु, नाशरहितुडुनु अयिन परमात्मनु' (नारायणमु. 11) 'शासकुलैन वारंदरिकिनि परम
+276
+वेदार्थ संग्रहः
+
+शासकुडैनवाडुनु, देवतलंदरकु दैवमैनवाडुनु अयिन परमा त्मनु' (श्वे. (−13) ‘समस्तमुनु तन वशमुन नुंचुकॊन्नवाडुनु, समस्तमुनु शासिंचुवाडुनु' (बृ. 6-4-22) मुन्नगुुतुलु- पर ब्रह्ममु अन्निटिकंटॆ भिन्नमैनदनियु, समस्त प्रपंचमु पर मात्मचे नियमिंपबडुनदनियु, आ परमात्मये ईश्वरुडनियु, समस्त प्रपंचमु आयनकु परतंत्रमै आयनके अतिशयमुनु कलि गिंचुनट्टिदि (शेषमु) अनियु, परमात्मये दानिकि परिपालकुडनि यु प्रतिपादिंचुचुन्नवि. (इवियन्नियु भेदमुनु प्रतिपादिंचु श्रुतुलु) 'सर्वजीवुललोनु अंतर्यामिगा प्रवेशिंचि नियमिंचुवाडु” (तै. आरण्यक 3-29) 'ई अमृतस्वरूपुडगु परमात्मये नीकु आत्मगा अंतर्यामियै युन्नाडु.' (बृ. 5-7-3) 'ऎव्वनिकि ई पृथिवि-शरीरमो, ऎव्वनिकि जलमु शरीरमो, ऎव्वनिकि तेजस्सु शरीरमो मुन्नगुनवियु, 'ऎव्वनिकि मूल प्रकृति शरीरमो, ऎव्वनिकि अक्षर मु शरीरमो, ऎव्वनिकि मृत्युवु शरीरमो, ऎव्वनिकि आत्म (जीवुडु) शरीरमो, अनि- ब्रह्ममुकंटॆ वेरैन समस्त पदार्थमुनकुनु—— परब्रह्ममुनकु शरीरात्मभाव संबंधमु (शरीरमुनकुनु - दानिलो गल जीवुनकुनुगल संबंधमे) कलदनि कॊन्नि श्रुतुलु चॆप्पुचुन्नवि. (इवि शरीरात्मभावमुनु चॆप्पुश्रुतुलु) (ईविधमुग) अनेकरूपमुल तो (भेवमु, अभेदमु, सगुणमु, निर्गुणमु इत्यादि विधमुग अनेक विधमुलुगा) नुन्न श्रुतिवाक्यमुलकु विरोधमॆंतमात्रमु लेकुंडु टयु, इच्चट आयायि वाक्यमुलकुगल वास्तवमगु नर्थमु (मुख्यार्थमु) विडुवबडकुंडुटयु ऎट्लु एर्पडुनो अट्ले यर्थमु चॆप्पवलसियुन्नदि, अट्ले चॆप्पबडिनदि.
+विवरणमु:- पै निर्देशिंपबडिन श्रुतिवाक्यमुललो कॊंदरु भेद वाक्यमुलु मुख्यमुलनि, अभेदवाक्यमुल कर्थमुल मार्चुटयु, लेदा निर्गुणश्रुतुलनु मुख्यमुगा दीसिकॊनि सगुणश्रुतुलकु वेरु अर्थ
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुनु कल्पिंचुटयु लेदा कॊंत कॊंत यर्थमुनु विडचुटयु जरिगि नदि. दीनिकि कारणमु _ आयायि श्रुतिवाक्यमुलु अनगा निर्गुणश्रुतुलु- सगुणशुतुलु, भेदश्रुतुलु-अभेदश्रुतुलु परस्पर विरुद्दमुलैन यर्थ मुल बोधिंचुचुन्नट्लु कन्नट्टुटचे निर्गुणस गुणमुललो ऒक्कटि मात्रमे सत्यमु_रॆंडवदि तदनुगुणमुग समन्वयिंपवलयुननियु, अट्ले भेद--अभेदश्रुतुल विषयमुननु- अनि वारि अभिप्रायमु. कानि भगवद्रामानुजुलु, पै विधानमुन कॊन्नि श्रुतुलकुमात्रमे प्रामा ण्यमुकलिगि कॊन्नि अन्यार्थकमुलै प्रामाण्यमुनु कोल्पोवुननि भाविंचि. सर्वश्रुतुलकु विरोधमु लेकुंडुनट्लु अपूर्वमैन समन्व यमुनु प्रदर्शिंचिनारु. वीरि मतमुन श्रुतुलकु वेटिकि विरोधमु ऎंतमात्रमु लेदु. अन्नियु तम तम वास्तवार्थमुलने अनगा ए यर्थमुनु विडचिपॆट्टकये बोधिंचुचुन्नवनि वारि तात्पर्यमु मुंदु मुंदु ग्रंथमुन विशदपरुपबडुचुन्नदि.
+ए
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1362,7 +1232,7 @@ The texts of the Shruti declaring ‘changelessness’ are taken in their primar
 
 <details><summary>rAjagopAla</summary>
 
-The texts which deny plurality (nanatva) are, in no way, disregarded, because we hold that all things other than Brahman, both chit and achit, are His bodies or modes (prakara) and that He is the inner self of [[16]] ་་ [[126]] all, who has them as His modes.
+The Vedic texts which deny change or modification in Brahman have their direct meaning, because we state that the essential nature of Brahman (svarupa) is not subject to modification (and that these modifications are only in His body consisting of chit and achit).
 
 </details>
 
@@ -1374,12 +1244,7 @@ The propositions affirming Brahman to be ‘attributeless’ are given a determi
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-P
-मू॥ तथाहि - प्रमाणांतरापरिदृष्टा परिमितपरिणामानेक — _ तत्त्वनियतः मविशिष्टा सृष्टिलयौ अनेक विधाःश्रुत - योवदन्ति ।
-
-अनुवादमु:- [वेदमुकंटे] इतरमुलैन प्रमाणमुल चे तॆलियनिवियु, अपारमुलैन परिणाममुलकु आस्पदमुलैन अनेक स्वभावमुलतोकूडिन क्रममुकलवियगु सृष्टि- प्रलयमुलु, पर ब्रह्ममुनकु संबंधिंचिनविगा अनेक श्रुतुलु नॊडुवुचुन्नवि. पर ब्रह्ममुचे कल्पिंपबडिनवे सृष्टि प्रलयमुलनि यभिप्रायमु ] मू॥ "निरवद्यम्" "निरंजनम्" विज्ञानमानंदं निर्विकारं निष्कलं. निष्क्रियं. शास्त्रं. निर्गुण"मित्यादिकाः निर्गुणं ज्ञानस्वरूपं ब्रहेति काश्चनश्रुतयो 2खि दधति ।
-वेदार्थ संग्रहमु
-273
+अनुवादमु:- परमात्मकु ऎट्टि विकारमु लेदनि बोधिंचु श्रुति वाक्यमुलु (निरंजनं, निर्विकारम् मुन्नगुनवि) परमात्मकु स्व रूपमंदु ऎट्टि परिणाममु लेदनि (शक्तिपरिणाममु मात्रमे कलद नि) चॆप्पि परिणामदोषमुनु तॊलगिंचुटद्वारा वास्त वमगु सर्थमुने (मुख्यार्थमुने) बोधिंचुचुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1413,7 +1278,7 @@ P
 
 <details><summary>rAjagopAla</summary>
 
-In this sense (we hold) that there is only one thing, viz., Brahman.
+The passages in the sruti which say that Brahman is nirguna (without attributes or qualities) are interpreted (by us) as meaning that Brahman is without those (objectionable qualities) or imperfections that are found in the world associated with matter.
 
 </details>
 
@@ -1425,7 +1290,7 @@ The texts denying plurality, have their affirmations supported and sustained, th
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-"नेहनानास्ति किंचन" "मृत्योस्समृत्युमा- सोतियणह नानेव पश्यति" "यत्प्रत्वस्यसर्वमात्मै- वाभूत्, तत् केनकं पश्येत्, केनकं विजानीयात्" लत्यादिकाः, नानात्व निषेधवादिन्यः संति कार्चन- श्रुतयः॥
+इक निर्गुणवादमुलु (अनगा परमात्म यंदॆट्टि गुणमुलु लेवनि निषेधिंचु 'निर्गुणम्' मुन्नगु वाक्यमुलु) परमात्मयंदु प्रकृतिकि संबंधिंचि रजस्सु मुन्नगु निंद्यमुलैन गुणमुलेवियु लेवनि निषेधिंचुनविगा व्यवस्थनु (कुदुरुबाटुनु) पॊंदिनवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1486,7 +1351,7 @@ The texts denying plurality, have their affirmations supported and sustained, th
 
 <details><summary>rAjagopAla</summary>
 
-The passages which say that Brahman is different from all else, that He is the Lord and Ruler, that He is the abode of all auspicious qualities, that the objects of desire are ever with Him and that His will is supreme - these passages are accepted by us (just as they are) and stand unshaken.
+The texts which deny plurality (nanatva) are, in no way, disregarded, because we hold that all things other than Brahman, both chit and achit, are His bodies or modes (prakara) and that He is the inner self of [[16]] ་་ [[126]] all, who has them as His modes. In this sense (we hold) that there is only one thing, viz., Brahman.
 
 </details>
 
@@ -1498,11 +1363,7 @@ The passages speaking of Brahman ‘as different from all, as the Lord, as the s
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- 'ऎट्टि दोषमुलु लेनिदि' 'आरोपित धर्ममुलु लेनिदि' ‘ज्ञानस्वरूपमु' 'आनंदस्वरूपमु' 'विकारमु लेनिदि' ‘अंश मुलु लेनिदि' 'क्रियलु लेनिदि' 'शास्त्र स्वभावमैनदि' 'ऎट्टिगुणमुलु लेनिदि' मुन्नगु कॊन्नि श्रुतुलु गुणरहितमै ज्ञानमे स्वरूपमुगा गलदि ब्रह्ममनि चॆप्पुचुन्नवि. [इवि निर्गुणश्रुतुलु] 'इक्कड भेद मॆंतमात्रमु लेदु' 'ऎव्वडिक्कड भेदमुनु चूचुनोवाडु जनन मरणात्मक संसारमुनु पॊंदुचुन्नाडु' 'अंतयु आत्मये अयि नप्पुडु देनिचे देनिनि चूडवलयुनु? देनितो देनिनि तॆलिसिकॊनवलयु नु?' मुन्नगु कॊन्नि श्रुतुलु भेदमुनु निषेधिंचुन वैयुन्नवि. [इवि भेदमुनु निषेधिंचु श्रुतुलु]
-
-मू॥ 'यःसर्वज्ञ ! सर्ववित्' 'यस्यज्ञानमयं तपः' 'सर्वाणि रूपाणिविचित्यधीरः नामानिकृत्वा अभिपदना यदास्ते॥' 'स'र्वे निमेषाजण्णि रे विद्युतः पुरुषादधि' 'अपहतपापा. विजरो, विमृत्युः, विशोको, विजिघत्सो, अपिपासः, सत्य कामः, सत्यसंकल्पः' इति, सर्वस्मिन् जगति हेयतया अवगतं सर्वंगुणं प्रतिषिध्य, निरतिशयकल्याणगुणा- नन्यं सर्वज्ञतां, सर्वशक्तियोगं, सर्वनामरूप - व्याकरणं, सर्वस्य आधारतां च काश्चनश्रुतयः बुवते |
-274
-वेदार्थ संग्रहः
+भेववादमुलु (ई प्रपंचमुन कन्पट्टु ज्ञात-ज्ञेयमु_ज्ञानमु मुन्नगु भेदमुलेदनि निषेधिंचु 'नेहनानास्ति किंचन' इत्यादि वाक्य मुलु) ऒके ब्रह्ममुनकु शरीरमुगा विडदीयरानि यंशमै (प्रकार मै) ई समस्त जीव-जडात्मक पदार्थजातमुन्न दनु कारणमुचे... समस्तमुनकु ‘आत्मगा, समस्तमु प्रकारमुगा कल्गिन ब्रह्ममे (अनगा ई समस्त प्रपंचमुनु तननुंडि वेरुचेयरानि यंशमु गा कल्गिन ब्रह्ममॊक्कटे) कलदनि चॆप्पुटद्वारा रक्षिंपबडिनवि. (कुदुरुबाटुनु पॊंदिनवि)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1533,7 +1394,7 @@ The passages speaking of Brahman ‘as different from all, as the Lord, as the s
 
 <details><summary>rAjagopAla</summary>
 
-The texts which declare that Brahman is mere knowledge or bliss are interpreted by us as follows:- The Supreme Brahman, who is other than everything else, who is the abode of all auspicious qualities, who is the Ruler over all, for whose purposes everything else exists, who is the support of all things, who is the cause of the origin, continuance, and dissolution of everything else, who is free from all imperfections, who is not subject to any change or modification (vikara), who is the soul, of all (this Supreme Brahman) possesses (in our doctrine) knowledge which is of the nature of bliss as His essential attribute (the attribute which defines His svarupa) and which is opposed to all impurity and that His essential nature (svarupa) is also knowledge, because He is selfevident or self-luminous.
+The passages which say that Brahman is different from all else, that He is the Lord and Ruler, that He is the abode of all auspicious qualities, that the objects of desire are ever with Him and that His will is supreme - these passages are accepted by us (just as they are) and stand unshaken.
 
 </details>
 
@@ -1545,7 +1406,12 @@ The texts describing Brahman as sheer ‘knowledge’ and ‘bliss’ have their
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-‘सर्वं खल्विदं ब्रह्मतज्ञलानिति' 'ऐतदात्ममिदं सर्वम्' ‘एकस्सन् बहुधा विचारः' इत्यादिकाः--ब्रह्म - सृष्टिं जगत्-नानाकारं प्रतिपाद्य तदैत्यं च प्रति पादयन्ति काळ्चनुतयः॥
+परमात्म समस्त चिदचिदात्मक प्रपंचमुकंटॆ विलक्षणमैन वाडनियु, सर्व परिपालकुडनियु, ईश्वरुडनियु, असंख्येयमु लैन (लॆक्किंपनलविकानि) कल्याणगुणमुलकु स्थानमैनवाडनियु, सत्यकामुडनियु, सत्यसंकल्पुडनियु ईविधमुलगु गुणगणमुल बोधिंचिन वाक्यजातमु (अनगा एष सर्व भूतान्तरात्मा, अपहत
+वेदार्थ संग्रहमु
+279
+
+19
+पाप्मा, विजरो विमृत्युः इत्यादि सगुणवाक्य समुदायमु) यथा तथमुग (ऎट्टिमार्पुनु लेकये) अंगीकरिंपबडिनँदुन लॆस्सग रक्षिंप बडिनदि. (कुदर्पबडिनदि.)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1640,7 +1506,7 @@ The texts describing Brahman as sheer ‘knowledge’ and ‘bliss’ have their
 
 <details><summary>rAjagopAla</summary>
 
-The declarations of unity (between the Jiva and Brahman found in the srutis like "That Thou Art") bring out the relationship of the body and the soul that exists between them and that accounts for the grammatical co-ordination.
+The texts which declare that Brahman is mere knowledge or bliss are interpreted by us as follows:- The Supreme Brahman, who is other than everything else, who is the abode of all auspicious qualities, who is the Ruler over all, for whose purposes everything else exists, who is the support of all things, who is the cause of the origin, continuance, and dissolution of everything else, who is free from all imperfections, who is not subject to any change or modification (vikara), who is the soul, of all (this Supreme Brahman) possesses (in our doctrine) knowledge which is of the nature of bliss as His essential attribute (the attribute which defines His svarupa) and which is opposed to all impurity and that His essential nature (svarupa) is also knowledge, because He is selfevident or self-luminous.
 
 </details>
 
@@ -1652,13 +1518,16 @@ The supreme Brahman, the unique, the abode of all excellences, the ruler of all,
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- ‘ऎव्वडु सर्वज्ञुडो, सर्ववेत्तयो' [वस्तुवु अंदलि विशेषमु लॆरिगिनवाडो] 'ऎव्वनि संकल्पमु ज्ञानमुतो कूडिन दो' 'समस्त वस्तुवुलयॊक्क रूपमुलनु सृजिंचि धीरस्वभावमु गल आ परमात्म व्यवहारमुनु कल्गिंचुचुन्नाडु.' (पुरुष. सू.16] ‘ई परमपुरुषुनिनुंडिये समस्त निमेषमुलु (कालविभागमुलु] पुट्टिनवि' (महानारायणमु - तै. 6-1-8] 'ऎट्टि पापस्पर्शलेनिवाडु, मुदुसलितनमु लेनिवाडु, मृत्युवु लेनिवाडु, शोकमु लेनिवाडु, आकलि लेनिवाडु,. दप्पिक लेनिवाडु, अप्रतिहतमैन काममुलु कल वाडु, सत्यमैन संकल्पमु कलवाडु' [छां. 8-7-1] इत्यादि श्रुति वचनमुलु.. निंद्यमुलुगा तॆलियबडिन समस्त गुणमुलनु निषे धिंचि, निरतिशयमुलैन कल्याणगुणमुलयॊक्क अपरिमितत्वमुनु, सर्वज्ञत्वमुनु, सर्वविधशक्तुल यॊक्क संबंधमुनु, समस्त पदार्थमुल नामरूप विभाग कर्तृत्वमुनु, समस्तमुनकु आधार मैयुंडुटनु नॊडुवुचुन्नवि. इवि सगुणश्रुतुलु]
+मू॥अविकारश्रुतयः स्वरूपपरिणाम परिहारा देवमुख्यार्था॥
+निर्गुणवादाश्चप्र्राकृत हेयगुणनि षेधविषयतया व्य- वस्थिताः। नानात्वनिषेधवादाश्च एकन्यैन ब्रह्मणः शरीरतया प्रकारभूतं सर्वं चेतनाचेतनं वस्त्विति सर्वस्यआत्मतया सर्वप्रकारंब्रह्मैव अवस्थितमिति सुरक्षिताः| सर्वविलक्षणत्व पतित्वेश्वरत्व - कल्याण- गुणाकरत्व - सत्यकामत्व सत्यसंकल्पत्वादिवाक्यं तदभ्युपगमादेव सुरक्षितम् । ज्ञानानंदमात्प्रवादि च सर्वस्माद्. अन्यस्य सर्वकल्याणगुणाश्रयस्य सर्वेश्व- रस्य सर्वश्लेषिणः सर्वाधारस्य सर्वोत्पत्ति स्थिति प्रलय- हेतुभूतस्य निरवद्यस्य निर्विकारस्य सर्वात्मभूतन्य परस्यब्रह्मणः स्वरूपनिरूपकधर्मः मलप्रत्यनीका- नंदरूपज्ञानमेवेति, स्वप्रकाशतया स्वरूपमपि ज्ञान-
+—
 
-आ
-मरिकॊन्नि श्रुतुलु_'ई समस्त प्रपंचमु परब्रह्ममे, परब्रह्ममुनुंडि सृष्टि, स्थितिलयमुलु पॊंदुचुन्नदि' (छां. 3-14-1] ‘ई परब्रह्ममे आत्मगा कलदि समस्तमु' [छां. 6-8-7] 'ऒक्कडे अयिनप्पटिकिनि अनेकप्रकारमुलुगा संचरिंचु चुन्नाडु' (तै. आरण्यकमु-6-3] इत्यादुलु परब्रह्ममुचे सृजिंपबडिन ई जगत्तु अनेक आकृतुलतो कूडिनदनि [भेदमुनु ] प्रतिपादिंचि, ई प्रपंचमु ऒक्कटे अनि एकत्वमुनुगूड प्रतिपा
-.
-वेदार्थ संग्रहमु
-275
+इक (सत्यं ज्ञानमन न्तं ब्रह्म' 'आनंदोब्रह्म' इत्यादिग) ज्ञानानंदमुलु मात्रमे ब्रह्मस्वरूपमनि चॆप्पुनट्टि वाक्यसमु दायमु —— समस्त प्रपंचमुकंटॆ वेरुगनुन्न परब्रह्ममु समस्त कल्याणगुणमुलकु आश्रयमनियु, समस्तमुनु नियमिंचु नदनियु, सर्वमुनकु शेषि (स्वामि) अयिनदनियु, समस्त मुनकु आधारमनियु, प्रपंचमुयॊक्क पुट्टुक-उनिकि_लयमु अनुवाटिकि कारणमनियु, ऎट्टि दोषमुलंटनिदनियु, ऎट्टि प्राकृतविकारमुलु लेनिदनियु, समस्तमुनकु 'आत्मयै' अंतर्यामिगा लोनुन्नदनि यु, अट्टि सरब्रह्ममु यॊक्क स्वरूपमुनु निरूपिंचुनट्टि 'धर्ममु' समस्त दोषमुलकु विरुद्धमैन आनंदरूपमगु ज्ञानमेननियु, तनंततानुग प्रकाशिंचुनदगुटचे नाज्ञानमे स्वरूपमुकूडननियु प्रतिपादिंचिनंद:न-रक्षिंपबडिनदि (कुदर्पबडिनदि)
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मात्रमु विरोधमु लेदनियु, अन्नि श्रुतुलुनु परस्पर समन्वय मुतो ऒके तात्पर्यमुनु निरूपिंचुचुन्न वनियु-दीनिवलन कॊन्निं टिनि मुख्यमुलनि यंगीकरिंचि मरिकॊन्निंटिनि अमुख्यमुलनि अन्या र्थमुल कल्पिंपनक्करलेदनियु, ई विधमुगा औपनिषदमगु दर्शन मु निराबाधमु, प्रमाणमुननि भगवद्रामानुजुल याशयमु स्पष्टपरुपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1707,7 +1576,7 @@ The supreme Brahman, the unique, the abode of all excellences, the ruler of all,
 
 <details><summary>rAjagopAla</summary>
 
-In this sense we accept the authority of these passages also. By this interpretation, it may be asked, which of the doctrines (siddhanta) is proved as true according to the Vedas, the doctrine of non-difference (abheda) (otherwise called advaita) or the doctrine of bhedabheda, difference as well as non-difference or the doctrine of plurality or bheda. The answer is [[187]] as follows: Since every one of them is taught in the Vedas, every one of them is accepted as trus (in a sense). Since Brahman has everything else as His body and as His prakara or mode, He is the only existing thing. Thus, abheda or advaita is proved as true (in this sense). The one Brahman, we maintain, has sentient aud non-sentient things, which are many and varied, as His prakaras or modes and stands manifold.
+The declarations of unity (between the Jiva and Brahman found in the srutis like "That Thou Art") bring out the relationship of the body and the soul that exists between them and that accounts for the grammatical co-ordination. In this sense we accept the authority of these passages also. By this interpretation, it may be asked, which of the doctrines (siddhanta) is proved as true according to the Vedas, the doctrine of non-difference (abheda) (otherwise called advaita) or the doctrine of bhedabheda, difference as well as non-difference or the doctrine of plurality or bheda. The answer is [[187]] as follows: Since every one of them is taught in the Vedas, every one of them is accepted as trus (in a sense). Since Brahman has everything else as His body and as His prakara or mode, He is the only existing thing. Thus, abheda or advaita is proved as true (in this sense). The one Brahman, we maintain, has sentient aud non-sentient things, which are many and varied, as His prakaras or modes and stands manifold.
 
 </details>
 
@@ -1719,7 +1588,20 @@ and being self-luminous, its substantive nature also is knowledge itself.
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-दिंचुचुन्नवि. इवि अभेदश्रुतुलु]
+278
+वेदार्थ संग्रहः
+
+मेवेति च प्रतिपादनात् अनुपालितम् । ऐक्यवादाश्च
+च | शरीरात्मभावेन समानाधिकरण-मुख्यार्थतो सपादना देव सुस्थिताः |
+
+ब्रह्मम. ई समस्त जीवजडात्मक प्रपंचमु ऒक्कटेननि ऐक्य मुनु बोधिंचु वाक्यमुलु (ऐक्यवादमुलु) 'शरीरात्मभावमुद्वारा (अनगा ब्रह्ममु आत्म-ई समस्त प्रपंचमु शरीरमु अनि शरीर- शरीरि (आत्म) भावमु नंगीकरिंचुटद्वारा) 'सामानाधिकरण्यमु' — 'मुख्यार्थत्वमु' (लक्षण अक्करलेकये यथातथमुग सहजमगु वाच्यार्थमे कुदुरुननि निरूपिंचुट) अनुनवि उपपादिंचुट वलनने कुदर्पबडिनवि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इंतवरकु सगुणश्रुतुलतो निर्गुणश्रुतुलकुगानि, भेदवादमुलतो ऐक्यवादमुलकुगानि, निर्विकारश्रुतुलकुनु- ब्रह्ममे जगत्तुकु उपादान कारणमनि बोधिंचु श्रुतुलकुगानि-परस्पर मॆंत
+280
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>

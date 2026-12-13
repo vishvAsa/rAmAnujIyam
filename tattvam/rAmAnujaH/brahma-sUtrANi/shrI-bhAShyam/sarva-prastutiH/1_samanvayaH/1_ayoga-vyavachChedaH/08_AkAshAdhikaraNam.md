@@ -2054,6 +2054,10 @@ but as it denotes a special non-intelligent thing which cannot be admitted as th
 
 Further, this word Akasa, even when it is capable of importing a particular (well known) entity, denotes that particular non-intelligent thing which it is not possible to think of as forming the cause of the intelligent thing. Such excerpts from scriptural passages as the following among others, namely,-" It thought "—[Chhānd. Up. VI. 2. 3.]"He desired-May I become manifold"—[Taitt. Up. II. 6. 1.], enable us to know that peculiar Being who is characterised by the attribute of omniscience and the attribute of willing the truth, &c.; and now to cause, by means of that (akasa), the import of those scriptural passages, which are capable of proving that (Being), to be other than what that (import) really is, this is not (certainly) within the province of correct reasoning.
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थ विशेष ( भताकाश) के प्रतिपादक होते हुए भी इस (आकाश) में चेतनांश की कारणता असंभव है। अचेतन विशेष प्रति गदक आकाश में
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2087,6 +2091,10 @@ Further, this word Akasa, even when it is capable of importing a particular (wel
 
 > 'it thought, may I be many, may I grow forth,' 
 </details>
+<details><summary>ललित-कृष्णः</summary>
+
+उसने सोचा में बहुत हो जाऊँ"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2114,6 +2122,10 @@ Further, this word Akasa, even when it is capable of importing a particular (wel
 and 
 
 > 'it desired, may I be many, may I grow forth.' 
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+उसने बहुत होने का संकल्प किया इत्यादि वाक्यों से ज्ञात,
 </details>
 </details>
 
@@ -2153,7 +2165,7 @@ which we ascertain from certain complementary texts-such as (the above).
 
 <details><summary>ललित-कृष्णः</summary>
 
-अर्थ विशेष ( भताकाश) के प्रतिपादक होते हुए भी इस (आकाश) में चेतनांश की कारणता असंभव है। अचेतन विशेष प्रति गदक आकाश में उसने सोचा में बहुत हो जाऊँ" उसने बहुत होने का संकल्प किया इत्यादि वाक्यों से ज्ञात, सर्वज्ञता, सर्वसंकल्पता आदि विशिष्ट अलौकिक प्रतिशदक अर्थों को झुठला कर अपने लिए प्रमाण रूप से इन वाक्यों को मनवा लेना संभव नहीं है। अनन्त विशेषण विशिष्ट अपूर्व अर्थ प्रतिपादनक्षम अनेक वाक्यों की जो एक सामान्य गति है ( अर्थात् जो विशेष विशेषणों से, एक चेतनविशिष्ट ब्रह्म का ही प्रतिपादन कर रहे हैं।
+सर्वज्ञता, सर्वसंकल्पता आदि विशिष्ट अलौकिक प्रतिशदक अर्थों को झुठला कर अपने लिए प्रमाण रूप से इन वाक्यों को मनवा लेना संभव नहीं है।
 </details>
 </details>
 
@@ -2199,7 +2211,7 @@ Similarly, it is not also possible to make the common import of those numerous p
 
 <details><summary>ललित-कृष्णः</summary>
 
-उसे आकाश शब्द के प्रतिपादन के लिए, केवल अनुवाद मात्र कह कर झुठलाया भी नहीं जा सकता।
+अनन्त विशेषण विशिष्ट अपूर्व अर्थ प्रतिपादनक्षम अनेक वाक्यों की जो एक सामान्य गति है ( अर्थात् जो विशेष विशेषणों से, एक चेतनविशिष्ट ब्रह्म का ही प्रतिपादन कर रहे हैं। उसे आकाश शब्द के प्रतिपादन के लिए, केवल अनुवाद मात्र कह कर झुठलाया भी नहीं जा सकता।
 </details>
 </details>
 
