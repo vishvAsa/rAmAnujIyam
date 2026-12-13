@@ -22,9 +22,26 @@ title = "०२ जन्माद्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What then is that Brahman which is here said to be an object that should be enquired into?--To this question the second Sūtra gives a reply.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA II.**
+
+Janmādyadhikaraṇa.
+
+To point out what that Brahman really is which is stated to be the object of the enquiry here, he (the Sūtrakāra) says-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिसे जिज्ञास्य कहा गया है, वह ब्रह्म कैसा है ? इसी आकांक्षा का समाधान करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -61,20 +78,6 @@ What then is that Brahman which is here said to be an object that should be enqu
 यज् जिज्ञास्यम् उच्यत इति ।  
 नहि किं पुनर् ब्रह्मेत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA II.**
-
-Janmādyadhikaraṇa.
-
-To point out what that Brahman really is which is stated to be the object of the enquiry here, he (the Sūtrakāra) says-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिसे जिज्ञास्य कहा गया है, वह ब्रह्म कैसा है ? इसी आकांक्षा का समाधान करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,9 +87,19 @@ To point out what that Brahman really is which is stated to be the object of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2. (Brahman is that) from which the origin, &c., of this (world proceed).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sutra 2. Janmadyasya yatah.**
+
+(The Brahman is that) from whom (proceed) the creation, &c., of this (universe).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -97,13 +110,6 @@ To point out what that Brahman really is which is stated to be the object of the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सूत्रम् उपादत्ते जन्माद्य् अस्य यतः इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sutra 2. Janmadyasya yatah.**
-
-(The Brahman is that) from whom (proceed) the creation, &c., of this (universe).
 </details>
 </details>
 
@@ -116,9 +122,24 @@ To point out what that Brahman really is which is stated to be the object of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The expression 'the origin', &c., means 'creation, subsistence, and reabsorption'.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word janmādi means creation, preservation, and destruction. The attributive compound 285 (here) denotes that (collection of things) which is characterised (as having 'creation' at its beginning).
+
+> **Note 285:** Vide Patanjali's Maha-Bhashya on Panini 1. 1. 27; II. 2. 24; VI. 1. 1.-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जन्मादि का अर्थ है, सृष्टि, स्थिति और प्रलय।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -141,18 +162,6 @@ The expression 'the origin', &c., means 'creation, subsistence, and reabsorption
 इति इतरेतर-योग-द्वन्द्वः कृतः, उभयोर् अपि फलैक्यात् ।  
 जन्मादीतीत्य् अत्र इति-करणेन तत्रैकवचने तात्पर्यम् गम्यते,  
 तत्र पदार्थ-योजनायां सृष्टि-स्थिति-प्रलयम् इत्य् एक-वचनान्त-पदेन सौत्र-पदस्य एक-वचनम् अनुसृतम् तत्राप्य् एक-वचनम्, सृष्टि-स्थिति-प्रलयानाम् समुदायो लक्षणम्, न त्व् एकैकम् इति ज्ञापनार्थम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word janmādi means creation, preservation, and destruction. The attributive compound 285 (here) denotes that (collection of things) which is characterised (as having 'creation' at its beginning).
-
-> **Note 285:** Vide Patanjali's Maha-Bhashya on Panini 1. 1. 27; II. 2. 24; VI. 1. 1.-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जन्मादि का अर्थ है, सृष्टि, स्थिति और प्रलय।
 </details>
 </details>
 
@@ -215,9 +224,22 @@ The word janmādi means creation, preservation, and destruction. The attributive
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'this' (in 'of this') denotes this entire world with its manifold wonderful arrangements, not to be fathomed by thought, and comprising within itself the aggregate of living souls from Brahmā down to blades of grass, all of which experience the fruits (of their former actions) in definite places and at definite times. 'That from which,' i.e. that highest Person who is the ruler of all; whose nature is antagonistic to all evil; whose purposes come true; who possesses infinite auspicious qualities, such as knowledge, blessedness, and so on; who is omniscient, omnipotent, supremely merciful; from whom the creation, subsistence, and reabsorption of this world proceed – he is Brahman: such is the meaning of the Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word asya. denotes the world which is constituted in an unthinkably varied and wonderful fashion, and which is mixed up with (all) the individual souls, beginning with Brahma and ending with a clump of grass, each of which has its own particularly assigned enjoyment of the fruits (of karmas) limited to particular times and places. The word yataḥ denotes that that Highest Person who is the Lord of all, who possesses a nature which is hostile to all that is evil, who wills the truth, who possesses innumerable auspicious qualities, such as knowledge, bliss, &c., who is omniscient, omnipotent, and merciful in the highest degree, and from whom proceed creation, preservation, and destruction,- (it denotes that that Highest Person) is the Brahman. This is the meaning of this sutra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ तद्गुण संविज्ञान बहुब्रीहि समास है। अस्य का अर्थ; अचिन्त्य, विविध, विचित्र रचनात्मक, नियमित देश-काल- फलोपभोग संपन्न, ब्रह्म से लेकर स्तम्ब पर्यन्त, जीवों से युक्त जगत् है। यतः का तात्पर्य है - जिस, हीन दोष रहित, सत्यसंकल्प, ज्ञानआनंदादि अनंत कल्याणमय गुणवाले, सर्वज्ञ, सर्वशक्तिमान्, परमकारुणिक, सर्वेश्वर, परब्रह्म, परमात्मा, से सृष्टि- स्थिति- प्रलय का प्रवर्तन होता है, वही ब्रह्म है। यही सूत्रार्थ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -408,16 +430,6 @@ The 'this' (in 'of this') denotes this entire world with its manifold wonderful 
 यत इत्य् अस्यानुवाद-रूपत्वात् विजिज्ञासस्वेति जिज्ञास्यत्व-वचनाच् च जिज्ञास्यत्वोपयोगि-शोधक-वाक्यार्थश् च यच्छब्दे गर्भितः ।  
 तस्मात् यस्माद् इत्यादि-विशेषणान्युक्तानि ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word asya. denotes the world which is constituted in an unthinkably varied and wonderful fashion, and which is mixed up with (all) the individual souls, beginning with Brahma and ending with a clump of grass, each of which has its own particularly assigned enjoyment of the fruits (of karmas) limited to particular times and places. The word yataḥ denotes that that Highest Person who is the Lord of all, who possesses a nature which is hostile to all that is evil, who wills the truth, who possesses innumerable auspicious qualities, such as knowledge, bliss, &c., who is omniscient, omnipotent, and merciful in the highest degree, and from whom proceed creation, preservation, and destruction,- (it denotes that that Highest Person) is the Brahman. This is the meaning of this sutra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ तद्गुण संविज्ञान बहुब्रीहि समास है। अस्य का अर्थ; अचिन्त्य, विविध, विचित्र रचनात्मक, नियमित देश-काल- फलोपभोग संपन्न, ब्रह्म से लेकर स्तम्ब पर्यन्त, जीवों से युक्त जगत् है। यतः का तात्पर्य है - जिस, हीन दोष रहित, सत्यसंकल्प, ज्ञानआनंदादि अनंत कल्याणमय गुणवाले, सर्वज्ञ, सर्वशक्तिमान्, परमकारुणिक, सर्वेश्वर, परब्रह्म, परमात्मा, से सृष्टि- स्थिति- प्रलय का प्रवर्तन होता है, वही ब्रह्म है। यही सूत्रार्थ है।
-</details>
 </details>
 
 ## विषयः
@@ -441,9 +453,22 @@ The word asya. denotes the world which is constituted in an unthinkably varied a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The definition here given of Brahman is founded on the text Taitt. Up. III, 1, 'Bhr̥gu Vāruṇi went to his father Varuṇa, saying, Sir, teach me Brahman', &c., up to 'That from which these beings are born, that by which when born they live, that into which they enter at their death, try to know that: that is Brahman.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the scriptural passage which begins with "The celebrated Bhrigu, son of Varuna,- approached his father, saying 'Reverend sir, teach me the Brahman",-and concludes with "From whom all these beings are born, by whom, when born, they are all preserved, and to whom they go when they perish, do thou desire to know that well; that is the Brahman." [Taitt. Up. III. 1. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" वरुण पुत्र भृगु, वरुण के निकट जाकर कहते हैं - भगवन् ! मुझे ब्रह्म का उपदेश दें- जिससे यह सारा भूत-समुदाय उत्पन्न होता है, जिसके आधार पर जीवित रहता है, तथा प्रयाण के समय जिनमें लीन हो जाता है, उसी को जानने की चेष्टा करो वही ब्रह्म है - "ऐसा श्रुति प्रमाण है। यहाँ संशय होता है कि इस वाक्य से ब्रह्म का लक्षण जाना जा सकता है या नहीं ? कह सकते हैं कि- नहीं जान सकते, क्योंकि- उक्त वाक्य में जन्म आदि विशेषणों वाले ब्रह्म का व्याख्यान है, अनेक विशेषणों से युक्त मानने से ब्रह्म में अनेकता आजायगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -493,16 +518,6 @@ The definition here given of Brahman is founded on the text Taitt. Up. III, 1, '
 अथ श्रुतिर् एव लक्षणं प्रतिपादयति चेत्, किं सूत्रेणेति शङ्कायाम्, सूत्र-तात्पर्यार्थं विवक्षुः संशयं दर्शयितुं  
 श्रुति-गत-हेतुनैव संशयोत्पत्तिं दर्शयति तत्रेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the scriptural passage which begins with "The celebrated Bhrigu, son of Varuna,- approached his father, saying 'Reverend sir, teach me the Brahman",-and concludes with "From whom all these beings are born, by whom, when born, they are all preserved, and to whom they go when they perish, do thou desire to know that well; that is the Brahman." [Taitt. Up. III. 1. 1.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" वरुण पुत्र भृगु, वरुण के निकट जाकर कहते हैं - भगवन् ! मुझे ब्रह्म का उपदेश दें- जिससे यह सारा भूत-समुदाय उत्पन्न होता है, जिसके आधार पर जीवित रहता है, तथा प्रयाण के समय जिनमें लीन हो जाता है, उसी को जानने की चेष्टा करो वही ब्रह्म है - "ऐसा श्रुति प्रमाण है। यहाँ संशय होता है कि इस वाक्य से ब्रह्म का लक्षण जाना जा सकता है या नहीं ? कह सकते हैं कि- नहीं जान सकते, क्योंकि- उक्त वाक्य में जन्म आदि विशेषणों वाले ब्रह्म का व्याख्यान है, अनेक विशेषणों से युक्त मानने से ब्रह्म में अनेकता आजायगी।
-</details>
 </details>
 
 ## संशयः
@@ -519,9 +534,17 @@ There is the scriptural passage which begins with "The celebrated Bhrigu, son of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt arises here. Is it possible, or not, to gain a knowledge of Brahman from the characteristic marks stated in this passage?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here there arises the doubt whether or not it is possible to know the Brahman definitely by means of this passage.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -558,11 +581,6 @@ A doubt arises here. Is it possible, or not, to gain a knowledge of Brahman from
 विरोधिधर्म-व्यावर्त्तकतयैव विशेषणत्वे विशेष्य-भेदाभावाज् जन्मादीनां विशेषणत्वोपपत्तेः आकारान्तर-प्रतिपत्ति-सद्भावाद् उपलक्षणत्वोपपत्तेश् च उभयथाऽपि लक्षणत्व-सम्भवाद् इदं वाक्यं ब्रह्म लक्षणतः प्रतिपादयितुं शक्नोतीति  
 लक्षण-सौष्ठवेन ब्रह्मणि शास्त्र-प्रामाण्योपपत्तेः तद् विचारस्यारम्भणीयत्वं सिद्धान्ते फलितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here there arises the doubt whether or not it is possible to know the Brahman definitely by means of this passage.
-</details>
 </details>
 
 ## पूर्वपक्षः - अनेकता
@@ -574,9 +592,17 @@ Here there arises the doubt whether or not it is possible to know the Brahman de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is not possible, the Pūrvapakshin contends.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps held that it is not possible.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -587,11 +613,6 @@ It is not possible, the Pūrvapakshin contends.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तत्र पूर्व-पक्षम् उपपादयितुं प्रतिजानीते न शक्यम् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps held that it is not possible.
 </details>
 </details>
 
@@ -605,9 +626,22 @@ It is perhaps held that it is not possible.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The attributes stated in that passage – viz. being that from which the world originates, and so on – do not properly indicate Brahman; for as the essence of an attribute lies in its separative or distinctive function, there would result from the plurality of distinctive attributes plurality on the part of Brahman itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The words creation, &c., do not, indeed, define the Brahman by constituting His characterising attributes; for, (if they did), there would result the predication of non-unity in relation to the Brahman, in consequence of His being characterised by many attributes.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विशेषणता क अर्थ ही पार्थक्य साधक होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -621,16 +655,6 @@ The attributes stated in that passage – viz. being that from which the world o
 कथं विशेषणत्वेन न लक्षयन्तीत्य्-अत्राह अनेकेति ।  
 अनेकत्व-प्रसक्तिर् व्यावर्त्तकत्वं वा कथम् इत्य् अत्राह विशेषणत्वं हीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The words creation, &c., do not, indeed, define the Brahman by constituting His characterising attributes; for, (if they did), there would result the predication of non-unity in relation to the Brahman, in consequence of His being characterised by many attributes.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विशेषणता क अर्थ ही पार्थक्य साधक होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -640,9 +664,17 @@ The words creation, &c., do not, indeed, define the Brahman by constituting His 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For being an attribute consists in being distinctive (exclusionary).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed to be the characterising attribute (of a thing) is to be that which distinguishes it (from other things).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -653,11 +685,6 @@ For being an attribute consists in being distinctive (exclusionary).
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 विशेष्यते ऽनेनेति निर्वचनानुसारेण भेदकं विशेषणं भेद्यं विशेष्यम् इति प्रसिद्धेः, खण्डो मुण्डः पूर्ण-शृङ्गः, नीलं शुक्लं पीतम्, अजो गजो महिष इत्यादिषु तथा दर्शनाच् चेति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed to be the characterising attribute (of a thing) is to be that which distinguishes it (from other things).
 </details>
 </details>
 
@@ -671,9 +698,22 @@ Indeed to be the characterising attribute (of a thing) is to be that which disti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But when we say 'Devadatta is of a dark complexion, is young, has reddish eyes,' &c., we also make a statement as to several attributes, and yet we are understood to refer to one Devadatta only;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be urged that in the instance,-"Devadatta is brown, youthful, red-eyed, and symmetrical in form", there is seen only one Devadatta, although there are many characterising attributes (in relation to him); and that, similarly, in the case here also there is only one Brahman. It can not be so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(तर्क) "देवदत्त श्यामवर्ण का युवा, लालनेत्रों वाला सुडौल व्यक्ति है" इस वर्णन में, अनेक विशेषणों वाला एकही व्यक्ति कहा गया है, वैसे ही उपर्युक्त ब्रह्मलक्षण बोधक श्रुति वाक्य में अनेक विशेषणों वाले एक ही ब्रह्म का वर्णन है [वितर्क] ऐसी बात नहीं है क्योंकि- देवदत्त के वर्णन में तो, प्रत्यक्ष आदि प्रमाणों से एक देवदत्त की स्पष्ट प्रतीति होती है, इसलिए अनेक विशेषणों का समन्वय हो जाता है, यदि स्पष्ट प्रतीति न होती तो, विशिष्टता ज्ञापक पार्थक्य से अनेकता अनिवार्य हो जाती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -685,16 +725,6 @@ But when we say 'Devadatta is of a dark complexion, is young, has reddish eyes,'
 
 सिद्धान्तिच्छायया चोदयति - **नन्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be urged that in the instance,-"Devadatta is brown, youthful, red-eyed, and symmetrical in form", there is seen only one Devadatta, although there are many characterising attributes (in relation to him); and that, similarly, in the case here also there is only one Brahman. It can not be so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(तर्क) "देवदत्त श्यामवर्ण का युवा, लालनेत्रों वाला सुडौल व्यक्ति है" इस वर्णन में, अनेक विशेषणों वाला एकही व्यक्ति कहा गया है, वैसे ही उपर्युक्त ब्रह्मलक्षण बोधक श्रुति वाक्य में अनेक विशेषणों वाले एक ही ब्रह्म का वर्णन है [वितर्क] ऐसी बात नहीं है क्योंकि- देवदत्त के वर्णन में तो, प्रत्यक्ष आदि प्रमाणों से एक देवदत्त की स्पष्ट प्रतीति होती है, इसलिए अनेक विशेषणों का समन्वय हो जाता है, यदि स्पष्ट प्रतीति न होती तो, विशिष्टता ज्ञापक पार्थक्य से अनेकता अनिवार्य हो जाती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -704,9 +734,12 @@ It may be urged that in the instance,-"Devadatta is brown, youthful, red-eyed, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 similarly we understand in the case under discussion also that there is one Brahman only!
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -724,9 +757,17 @@ similarly we understand in the case under discussion also that there is one Brah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply. In Devadatta's case we connect all attributes with one person, because we know his unity through other means of knowledge;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In that case, all the characterising attributes meet in only one individual, because the oneness (which relates to Devadatta) is made out through other means of proof.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -739,11 +780,6 @@ Not so, we reply. In Devadatta's case we connect all attributes with one person,
 **परिहरति** - **नैवम्** इति ।  
 **उपसंहारः** - पर्यवसानम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In that case, all the characterising attributes meet in only one individual, because the oneness (which relates to Devadatta) is made out through other means of proof.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -753,9 +789,17 @@ In that case, all the characterising attributes meet in only one individual, bec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 otherwise the distinctive power of several attributes would lead us, in this case also, to the assumption of several substances to which the several attributes belong.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, even in that case, the predication of non-unity would be unavoidable on account of this distinguishing character (of those attributes).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -768,11 +812,6 @@ otherwise the distinctive power of several attributes would lead us, in this cas
 **अन्यथा** - प्रमाणान्तरेणैक्य-प्रतीत्य्-अभावे सतीत्यर्थः ।  
 **तत्रापि** - देवदत्तादावपि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, even in that case, the predication of non-unity would be unavoidable on account of this distinguishing character (of those attributes).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -784,9 +823,22 @@ Otherwise, even in that case, the predication of non-unity would be unavoidable 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case under discussion, on the other hand, we do not, apart from the statement as to attributes, know anything about the unity of Brahman, and the distinctive power of the attributes thus necessarily urges upon us the idea of several Brahmans.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But here, (in the case under discussion), it is intended to define the Brahman by means of this same (collectively given) attribute (of creation, &c.,); accordingly, that predication of plurality in relation to the Brahman, which results from a variety of distinguishing attributes, is unavoidable for the reason that the oneness of the Brahman is not made out by other means of proof.. If it be said that that oneness is made out here also, because the word Brahman (in the scriptural passage under discussion) is only one, it is replied that it cannot be so made out.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के प्रसंग में तो, विशेषणों द्वारा ही लक्षण बतलाने की चेष्टा की गई है, किसी अन्य प्रमाण से तो उसकी एकता ज्ञात होती नही, इसलिए विभिन्न विशेषताओं से ब्रह्म की अनेकता अनिवार्य हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -800,16 +852,6 @@ In the case under discussion, on the other hand, we do not, apart from the state
 प्रमाणान्तरेणैक्यम् अनवगतम् इति वदतो ऽयं भावः - "एकम् एवाद्वितीयम्" इत्य्-आदिभिर् अपि नैकत्व-निश्चयः,  
 तत्राप्येकत्वादि-विशेषण-भेदेन बहुत्वापत्तेः ।  
 एकमित्यादि-पदानाम्; एको व्रीहिः इत्यादिवन् निर्वाह-सम्भवाच् चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But here, (in the case under discussion), it is intended to define the Brahman by means of this same (collectively given) attribute (of creation, &c.,); accordingly, that predication of plurality in relation to the Brahman, which results from a variety of distinguishing attributes, is unavoidable for the reason that the oneness of the Brahman is not made out by other means of proof.. If it be said that that oneness is made out here also, because the word Brahman (in the scriptural passage under discussion) is only one, it is replied that it cannot be so made out.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म के प्रसंग में तो, विशेषणों द्वारा ही लक्षण बतलाने की चेष्टा की गई है, किसी अन्य प्रमाण से तो उसकी एकता ज्ञात होती नही, इसलिए विभिन्न विशेषताओं से ब्रह्म की अनेकता अनिवार्य हो जाती है।
 </details>
 </details>
 
@@ -830,9 +872,22 @@ But here, (in the case under discussion), it is intended to define the Brahman b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But we maintain that the unity of the term 'Brahman' intimates the unity of the thing 'Brahman'!--By no means, we reply. If a man who knows nothing about cows, but wishes to know about them, is told 'a cow is that which has either entire horns, or mutilated horns, or no horns,' the mutally exclusive ideas of the possession of entire horns, and so on, raise in his mind the ideas of several individual cows, although the term 'cow' is one only; and in the same way we are led to the idea of several distinct Brahmans.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, to a person who does not know any individual ox, and who is desirous to know (the ox), it is given out "An ox is that which is broken-horned, hornless and fully horned", there will then be the apprehension (by him) of a plurality of individual oxen, owing to there being a variety of distinguishing attributes, such as the possession of broken horns and so on, although the word ox is used only once; accordingly, there must be many individual Brahmans.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म शब्द एक है, इसलिए सारे विशेषण भी एक होंगे ऐसा भी नहीं कह सकते; जैसे- जो व्यक्ति गौ को नहीं जानता, वह उसे जानना चाहता है, यदि उससे कहा जाय कि - " षण्ड-मुंड बड़ी सींगों वाली गौ होती है" तो उसे एक गौ के विशेषणों के पार्थक्य से अनेक गो रूपों की प्रतीति होगी, वैसे ही ब्रह्म की भी बहुत्व प्रतीति होगी। केवल लक्षणों द्वारा जानी जाने वाली वस्तु अनेक विशेषणों से सम्मिलित लक्षण वाली नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -855,16 +910,6 @@ But we maintain that the unity of the term 'Brahman' intimates the unity of the 
 खण्डो मुण्ड इत्यादि-वाक्य-प्रयोगासम्भव-व्युदासाय जिज्ञासोर् इत्य् उक्तम् ।  
 गो-सामान्य-ज्ञाने सत्य-दृष्ट-गो-व्यक्तित्वाज्जिज्ञासासम्भवात् प्रयोग-सम्भवः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, to a person who does not know any individual ox, and who is desirous to know (the ox), it is given out "An ox is that which is broken-horned, hornless and fully horned", there will then be the apprehension (by him) of a plurality of individual oxen, owing to there being a variety of distinguishing attributes, such as the possession of broken horns and so on, although the word ox is used only once; accordingly, there must be many individual Brahmans.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म शब्द एक है, इसलिए सारे विशेषण भी एक होंगे ऐसा भी नहीं कह सकते; जैसे- जो व्यक्ति गौ को नहीं जानता, वह उसे जानना चाहता है, यदि उससे कहा जाय कि - " षण्ड-मुंड बड़ी सींगों वाली गौ होती है" तो उसे एक गौ के विशेषणों के पार्थक्य से अनेक गो रूपों की प्रतीति होगी, वैसे ही ब्रह्म की भी बहुत्व प्रतीति होगी। केवल लक्षणों द्वारा जानी जाने वाली वस्तु अनेक विशेषणों से सम्मिलित लक्षण वाली नहीं हो सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -875,9 +920,17 @@ If, to a person who does not know any individual ox, and who is desirous to know
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason, even the different attributes combined are incapable of defining the thing, the definition of which is desired.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this very reason it is not possible for these characteristics (of creation, &c.,) to constitute even collectively the definition of the thing which it is intended to define.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -892,11 +945,6 @@ For this reason, even the different attributes combined are incapable of definin
 अत एव - विशेषण-भेदस्य  
 स्वतो विशेष्य-भेदापादकत्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this very reason it is not possible for these characteristics (of creation, &c.,) to constitute even collectively the definition of the thing which it is intended to define.
-</details>
 </details>
 
 ### नोपलक्षणता
@@ -909,9 +957,17 @@ For this very reason it is not possible for these characteristics (of creation, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor again are the characteristics enumerated in the Taitt. passage (viz. creation of the world, &c.) capable of defining Brahman in the way of secondary marks (upalakshaṇa), because the thing to be defined by them is not previously known in a different aspect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor can (these attributes of creation, &c.,) point out (the Brahman) by constituting (His) accidental characteristics, because there is no apprehension (of the Brahman) in any other form.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -922,11 +978,6 @@ Nor again are the characteristics enumerated in the Taitt. passage (viz. creatio
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उपलक्षण-पक्षं दूषयति नापीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor can (these attributes of creation, &c.,) point out (the Brahman) by constituting (His) accidental characteristics, because there is no apprehension (of the Brahman) in any other form.
 </details>
 </details>
 
@@ -940,9 +991,22 @@ Nor can (these attributes of creation, &c.,) point out (the Brahman) by constitu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So-called secondary marks are the cause of something already known from a certain point of view, being known in a different aspect – as when it is said 'Where that crane is standing, that is the irrigated field of Devadatta.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, all accidental characteristics are seen to be the means of apprehending, under a different form, a thing already known in some one particular form; as in the following among other instances, namely, "Where there is that crane, that is Devadatta's field."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त विशेषण, उपलक्षण के रूप से कहे गए हों, ऐसा भी नहीं है, क्योंकि उक्त लक्षणों से अतिरिक्त कोई अन्य रूप का वर्णन उपलब्ध नहीं होता। "जहाँ वह सारस बैठा है वही देवदत्त का खेत है" इत्यादि उदाहरण में उपलक्षण विशेषणों की एकाकार प्रतीति अन्य प्रकार की होती है (ब्रह्म के प्रसंग में ऐसी अन्य प्रकार की प्रतीति नहीं होती इसलिए, उपलक्षण की बात असंगत है)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -985,16 +1049,6 @@ So-called secondary marks are the cause of something already known from a certai
 
 अनेन निर्विशेष-वस्तु-वादे तूपलक्षणत्वम् अपि नोपपद्यते इत्य् उक्तं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, all accidental characteristics are seen to be the means of apprehending, under a different form, a thing already known in some one particular form; as in the following among other instances, namely, "Where there is that crane, that is Devadatta's field."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त विशेषण, उपलक्षण के रूप से कहे गए हों, ऐसा भी नहीं है, क्योंकि उक्त लक्षणों से अतिरिक्त कोई अन्य रूप का वर्णन उपलब्ध नहीं होता। "जहाँ वह सारस बैठा है वही देवदत्त का खेत है" इत्यादि उदाहरण में उपलक्षण विशेषणों की एकाकार प्रतीति अन्य प्रकार की होती है (ब्रह्म के प्रसंग में ऐसी अन्य प्रकार की प्रतीति नहीं होती इसलिए, उपलक्षण की बात असंगत है)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1005,9 +1059,22 @@ Indeed, all accidental characteristics are seen to be the means of apprehending,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But may we not say that from the text 'The True, knowledge, the Infinite is Brahman,' we already have an idea of Brahman, and that hence its being the cause of the origin, &c., of the world may be taken as collateral indications (pointing to something already known in a certain way)?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it may be said that the creation, &c., of the world form accidental characterisations in relation to Him who has already been made out by means of (the passage) "The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म सत्य ज्ञान अनंत स्वरूप है" इस वाक्य से जैसा ब्रह्म का रूप ज्ञात होता है, जगज्जन्मादि उसी के उपलक्षण है, ऐसा मानना भी ठीक नहीं है; दोनों ही समान रूप से ब्रह्म के स्वरूप लक्षण हैं, ऐसा मानने से दोनों में परस्पर अन्योन्याश्रयता हो जायगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1019,16 +1086,6 @@ But may we not say that from the text 'The True, knowledge, the Infinite is Brah
 
 तृतीयाकार-प्रतिपत्तिर् अस्तीति चोदयति ननु चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it may be said that the creation, &c., of the world form accidental characterisations in relation to Him who has already been made out by means of (the passage) "The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म सत्य ज्ञान अनंत स्वरूप है" इस वाक्य से जैसा ब्रह्म का रूप ज्ञात होता है, जगज्जन्मादि उसी के उपलक्षण है, ऐसा मानना भी ठीक नहीं है; दोनों ही समान रूप से ब्रह्म के स्वरूप लक्षण हैं, ऐसा मानने से दोनों में परस्पर अन्योन्याश्रयता हो जायगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1039,9 +1096,22 @@ And it may be said that the creation, &c., of the world form accidental characte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply; either of these two defining texts has a meaning only with reference to an aspect of Brahman already known from the other one, and this mutual dependence deprives both of their force.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it is not right, for the reason that, in relation to these two passages which define the Brahman, there results the fallacy of reciprocal dependence; in as much as the form (of the thing to be defined) denoted by either (of those passages) is dependent upon that which is denoted by the other.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+फिर किसी भी लक्षण द्वारा ब्रह्म के स्वरूप का प्रतिपादन नहीं हो सकेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1059,16 +1129,6 @@ Not so, we reply; either of these two defining texts has a meaning only with ref
 अतः यतो वा इमानीत्यादि-वाक्येन आकारान्तर-प्रतिपत्तिर् वक्तव्या ।  
 ततश् चान्योन्याश्रय इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it is not right, for the reason that, in relation to these two passages which define the Brahman, there results the fallacy of reciprocal dependence; in as much as the form (of the thing to be defined) denoted by either (of those passages) is dependent upon that which is denoted by the other.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-फिर किसी भी लक्षण द्वारा ब्रह्म के स्वरूप का प्रतिपादन नहीं हो सकेगा।
-</details>
 </details>
 
 ### निगमनम्
@@ -1079,9 +1139,17 @@ But it is not right, for the reason that, in relation to these two passages whic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman cannot therefore be known through the characteristic marks mentioned in the text under discussion.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore it is not possible to know the Brahman by means of any definition.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1093,11 +1161,6 @@ Brahman cannot therefore be known through the characteristic marks mentioned in 
 
 अत इति ।  
 विशेषणत्वोपलक्षणत्वायोगादित्यर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore it is not possible to know the Brahman by means of any definition.
 </details>
 </details>
 
@@ -1113,9 +1176,22 @@ Therefore it is not possible to know the Brahman by means of any definition.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this primā facie view we make the following reply. Brahman can be known on the basis of the origination, subsistence, and reabsorption of the world – these characteristics occupying the position of collateral marks.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this it is said in reply as follows:-It is possible to know the Brahman by means of the creation, preservation, and destruction of the world, which (together) constitute (His) accidental characteristics. Moreover, there can be (here) no non-apprehension of the Brahman due to the non-apprehension of a form (in relation to Him), other than the form which is characterised by these accidental characteristics.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगत सृष्टि-स्थिति- प्रलय से उपलक्षित ब्रह्म का प्रतिपादन किया जा सकता है। यह कहना भूल है कि - उपलक्षण और औपलक्ष्य इन दोनों के आकार से भिन्न किसी प्रकार की प्रतीति के बिना ब्रह्म की स्वरूप प्रतीति नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1135,16 +1211,6 @@ To this primā facie view we make the following reply. Brahman can be known on t
 एवं शब्दतो धीस्थतया स्व-विशिष्ट-प्रतीतौ हेतु-भूतं विशेषणम् इति उभयथापि लक्षणत्वोपपत्तिं वक्ष्यन्, "एकानेक-स्वरूपाय  
 स्थूल-सूक्ष्मात्मने नमः" इतिवच्चरमोक्तमुपलक्षण-पक्षे बुद्धिस्थतया प्रथमम् उपपादयितुं प्रतिजानीते जगद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this it is said in reply as follows:-It is possible to know the Brahman by means of the creation, preservation, and destruction of the world, which (together) constitute (His) accidental characteristics. Moreover, there can be (here) no non-apprehension of the Brahman due to the non-apprehension of a form (in relation to Him), other than the form which is characterised by these accidental characteristics.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगत सृष्टि-स्थिति- प्रलय से उपलक्षित ब्रह्म का प्रतिपादन किया जा सकता है। यह कहना भूल है कि - उपलक्षण और औपलक्ष्य इन दोनों के आकार से भिन्न किसी प्रकार की प्रतीति के बिना ब्रह्म की स्वरूप प्रतीति नहीं हो सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1155,9 +1221,17 @@ To this it is said in reply as follows:-It is possible to know the Brahman by me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 No objection can be raised against this view, on the ground that, apart from what these collateral marks point to, no other aspect of Brahman is known;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+औपलक्ष्य (ब्रह्म) सीमा रहित, अतिबृहत् और वृहंण अर्थात् जगद् वृद्धि का हेतु है, "वृह" धातु का यही शब्दार्थ होता है। जगत् का जन्म- स्थिति और लय उसके ही उपलक्षण स्वरूप ( परिचायक ) हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1170,11 +1244,6 @@ No objection can be raised against this view, on the ground that, apart from wha
 ननूप-लक्षण-पक्षे अनुपपत्तिर् उक्तेत्य् अत्राह न चेति ।  
 **आकारान्तरम्** - आकार-विशेषः; स चोपलक्षणोपलक्ष्याकारातिरिक्त इत्य् अपुनर्-उक्तिः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-औपलक्ष्य (ब्रह्म) सीमा रहित, अतिबृहत् और वृहंण अर्थात् जगद् वृद्धि का हेतु है, "वृह" धातु का यही शब्दार्थ होता है। जगत् का जन्म- स्थिति और लय उसके ही उपलक्षण स्वरूप ( परिचायक ) हैं।
-</details>
 </details>
 
 #### उपलक्ष्यं बृहत्
@@ -1186,9 +1255,19 @@ No objection can be raised against this view, on the ground that, apart from wha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for as a matter of fact they point to that which is known to us as possessing supreme greatness (br̥hattva) and power of growth (b_rim_hana)--this being the meaning of the root b_rim_h (from which 'Brahman' is derived).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, that which is characterised (here) by means of accidental characteristics is Greatness unsurpassed in excellence; and it is Growth also, because the root286 brih (to grow) is capable of that meaning.
+
+> **Note 286:** See Ath. Up. 4. & also V. P. III. 3. 22.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1235,13 +1314,6 @@ for as a matter of fact they point to that which is known to us as possessing su
 तद् अर्थत्वाद् इति पञ्चम्या अन्वयः ।  
 यद् वा न चेत्यादिना पूर्व-वाक्येनान्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, that which is characterised (here) by means of accidental characteristics is Greatness unsurpassed in excellence; and it is Growth also, because the root286 brih (to grow) is capable of that meaning.
-
-> **Note 286:** See Ath. Up. 4. & also V. P. III. 3. 22.
-</details>
 </details>
 
 #### उपलक्षणम्
@@ -1252,9 +1324,22 @@ Indeed, that which is characterised (here) by means of accidental characteristic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this Brahman, thus already known (on the basis of etymology), the origination, sustentation, and reabsorption of the world are collateral marks.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the creation, preservation, and destruction of the world constitute the accidental characteristics of that (Brahman thus made out to be Greatness and Growth). By the expressions-from whom', 'by whom' and '(to) whom', the cause of the creation, &c., (of the world) is pointed out (in this passage) as though it is a well known thing; and it is, accordingly, restated here in conformity with that well known knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यतः येन और यत् ये तीनों पद, जन्मादि आदि का प्रसिद्ध की तरह निर्देश करते हैं, ये लोक प्रसिद्ध जन्मादि कारण के अनुवादक मात्र हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1265,16 +1350,6 @@ Of this Brahman, thus already known (on the basis of etymology), the origination
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उपलक्षणाकारम् आह तद् उपलक्षणेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the creation, preservation, and destruction of the world constitute the accidental characteristics of that (Brahman thus made out to be Greatness and Growth). By the expressions-from whom', 'by whom' and '(to) whom', the cause of the creation, &c., (of the world) is pointed out (in this passage) as though it is a well known thing; and it is, accordingly, restated here in conformity with that well known knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यतः येन और यत् ये तीनों पद, जन्मादि आदि का प्रसिद्ध की तरह निर्देश करते हैं, ये लोक प्रसिद्ध जन्मादि कारण के अनुवादक मात्र हैं।
 </details>
 </details>
 
@@ -1287,9 +1362,17 @@ And the creation, preservation, and destruction of the world constitute the acci
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, in the Taitt. text under discussion, the relative pronoun – which appears in three forms, (that) 'from whence,' (that) 'by which,' (that) 'into which'--refers to something which is already known as the cause of the origin, and so on, of the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" हे सोभ्य ! यह जगत् सृष्टि के पूर्व एक अद्वितीय सत् ही था, उन्होंने विचार किया कि मैं बहुत होकर जन्म लूँ, उन्होंने तेज की सृष्टि की " इस श्रुति में "सत्" पद वाच्य एक ही ब्रह्म की निमित्त और उपादान कारणता सुस्पष्ट है। "यह जगत पहले एक सत् स्वरूप था" इससे ब्रह्म की उपादान कारणता का प्रतिपादन करके "अद्वितीयं" पद से अन्य अधिष्ठाता (निमित्त कारण) का निषेध करके "उन्होंने विचार किया बहुत होकर जन्म लूं और फिर तेज की सृष्टि की" इस वाक्य में एक ही ब्रह्म की उपादान और निमित्त कारणता का प्रतिपादन किया गया है, इससे उक्त तथ्य की पुष्टि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1302,11 +1385,6 @@ Moreover, in the Taitt. text under discussion, the relative pronoun – which ap
 ननु सारसस्य केदारेणेव जन्मादीनां ब्रह्मणा सह सम्बन्धो वक्तव्यः, किञ्च ब्रह्मण उपादानत्वे बाह्यमत इव निमित्तान्तराधिष्ठेयता-प्रसङ्गेन  
 सत्य-सङ्कल्पत्वादि-गुणान्वय-लक्षण-बृंहणत्वासिद्धिश् च स्याद् इत्य् एतच्-छङ्का-द्वयं परिहरन् तृतीया कारोपस्थापकं वाक्यं चावतारयति यतो येनेत्यादिना ।  
 पूर्ववद् अर्थः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" हे सोभ्य ! यह जगत् सृष्टि के पूर्व एक अद्वितीय सत् ही था, उन्होंने विचार किया कि मैं बहुत होकर जन्म लूँ, उन्होंने तेज की सृष्टि की " इस श्रुति में "सत्" पद वाच्य एक ही ब्रह्म की निमित्त और उपादान कारणता सुस्पष्ट है। "यह जगत पहले एक सत् स्वरूप था" इससे ब्रह्म की उपादान कारणता का प्रतिपादन करके "अद्वितीयं" पद से अन्य अधिष्ठाता (निमित्त कारण) का निषेध करके "उन्होंने विचार किया बहुत होकर जन्म लूं और फिर तेज की सृष्टि की" इस वाक्य में एक ही ब्रह्म की उपादान और निमित्त कारणता का प्रतिपादन किया गया है, इससे उक्त तथ्य की पुष्टि होती है।
 </details>
 </details>
 
@@ -1325,19 +1403,22 @@ Moreover, in the Taitt. text under discussion, the relative pronoun – which ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This previous knowledge rests on the Cḥ. passage, 'Being only this was in the beginning,' &c., up to 'it sent forth fire'--which declares that the one principle denoted as 'being' is the universal material, and instrumental cause. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रसिद्धिश्च सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयं (छां.६.२.१) तदैक्षत बहु स्यां प्रजायेयेति तत्तेजोऽसृजत (छां.६.२.१) इत्येकस्यैव सच्छब्दवाच्यस्य निमित्तोपादानकारणत्वेन 
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इससे ज्ञात होता है कि- जगत् की सृष्टि-स्थिति और लय का मूल ब्रह्म ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रसिद्धिश्च सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयं (छां.६.२.१) तदैक्षत बहु स्यां प्रजायेयेति तत्तेजोऽसृजत (छां.६.२.१) इत्येकस्यैव सच्छब्दवाच्यस्य निमित्तोपादानकारणत्वेन 
 </details>
 </details>
 
@@ -1355,9 +1436,22 @@ This previous knowledge rests on the Cḥ. passage, 'Being only this was in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There the clause 'Being only this was in the beginning, one only,' establishes that one being as the general material cause; the word 'without a second' negatives the existence of a second operative cause; and the clauses 'it thought, may I be many, may I grow forth', and 'it sent forth fire', establish that one being (as the cause and substance of everything).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the fact of (that cause) being thus well known is due to the only one thing, which is expressed by the word 'Existence' (or sat), forming the instrumental and the material cause (of the world), as it is given in the passage-"Existence alone, my dear child, this was in the beginning, one only, without a second.......It thought-May I become many and be born'. It created tejas." [Chhānd. Up. VI. 2. 1 & 3.]. And this (fact of the Brahman forming the instrumental and the material cause of the world) results thus from the statement that this 'Existence' was one only in the beginning, there is the predication of the character of a material cause (in relation to that only one thing); and from the expression without a second', there is the negation of any other presiding deity; and again from the statement-"It thought, 'May I become many and be born'; It created tejas"-there is the declaration of only one (Being as constituting the deity presiding over creation).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त वाक्य जन्स - - स्थिति और लय के निमित्त और उपादान कारण को ब्रह्म कह कर लक्षित करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1374,16 +1468,6 @@ There the clause 'Being only this was in the beginning, one only,' establishes t
 राम-कृष्णादि-रूपेण बहु-भवन-व्यावृत्त्य्-अर्थे  
 जगद्-रूपेण बहु-भवनम् इति दर्शितम्, "तत्तेजो असृजत" इत्य्-अनेन ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the fact of (that cause) being thus well known is due to the only one thing, which is expressed by the word 'Existence' (or sat), forming the instrumental and the material cause (of the world), as it is given in the passage-"Existence alone, my dear child, this was in the beginning, one only, without a second.......It thought-May I become many and be born'. It created tejas." [Chhānd. Up. VI. 2. 1 & 3.]. And this (fact of the Brahman forming the instrumental and the material cause of the world) results thus from the statement that this 'Existence' was one only in the beginning, there is the predication of the character of a material cause (in relation to that only one thing); and from the expression without a second', there is the negation of any other presiding deity; and again from the statement-"It thought, 'May I become many and be born'; It created tejas"-there is the declaration of only one (Being as constituting the deity presiding over creation).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त वाक्य जन्स - - स्थिति और लय के निमित्त और उपादान कारण को ब्रह्म कह कर लक्षित करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1395,9 +1479,17 @@ And the fact of (that cause) being thus well known is due to the only one thing,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, then, it is said that Brahman is that which is the root of the world's origination, subsistence, and reabsorption, those three processes sufficiently indicate Brahman as that entity which is their material and operative cause;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence that is the Brahman from whom proceed the creation, preservation, and destruction of the world; consequently, the attributes of creation, preservation and destruction define the Brahman to be that thing which is their own instrumental and material cause. The Brahman is understood to be that Greatness which consists in possessing omniscience, the quality of willing the truth, and wonderful powers and so on, which are all implied in His being the instrumental and the material cause of the world; and for this reason also there does not arise the inappropriateness which is due to the non-realisation of another form (in relation to the Brahman), because creation, &c., constitute the characteristics (of the Brahman) so realised.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1412,11 +1504,6 @@ If, then, it is said that Brahman is that which is the root of the world's origi
 तथा ब्रह्मण उपलक्षण-भूत-जन्मादिभिर् हेतुमद्भावः सम्बन्ध इत्य् उक्तं भवति, यथा प्रसिद्धि अनुवाद-रूपतया वाक्यस्य ।  
 निमित्तान्तर-शङ्का चार्थात् परिहृता भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence that is the Brahman from whom proceed the creation, preservation, and destruction of the world; consequently, the attributes of creation, preservation and destruction define the Brahman to be that thing which is their own instrumental and material cause. The Brahman is understood to be that Greatness which consists in possessing omniscience, the quality of willing the truth, and wonderful powers and so on, which are all implied in His being the instrumental and the material cause of the world; and for this reason also there does not arise the inappropriateness which is due to the non-realisation of another form (in relation to the Brahman), because creation, &c., constitute the characteristics (of the Brahman) so realised.
-</details>
 </details>
 
 #### आक्षिप्ताकारान्तरम्
@@ -1430,9 +1517,17 @@ Hence that is the Brahman from whom proceed the creation, preservation, and dest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as being the material and the operative cause implies greatness (br̥hattva) manifesting itself in various powers, such as omniscience, and so on, Brahman thus is something already known; and as hence origination, etc., of the world are marks of something already known, the objection founded above on the absence of knowledge of another aspect of Brahman is seen to be invalid.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगत् के निमित्त और उपादान कारण होने से ही ब्रह्म, सर्वज्ञ - सत्य संकल्प - विलक्षण शक्ति और बृहत्व से पूर्ण है। जन्मादि तथा उसी प्रकार की विशेषताओं से लक्षित होने से, ब्रह्म के लिए की गई आकारान्तर की अनुपपत्ति की शंका भी व्यर्थ हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1457,11 +1552,6 @@ and as being the material and the operative cause implies greatness (br̥hattva)
 सारसाधिकरणत्व-देव-दत्त-सम्बन्धित्वोपय-योगि,  
 तथा सर्व-ज्ञत्वादयोऽप्यनवधिकातिशय-बृहत्त्व-बृंहणत्व-जन्मादि-कारणत्वोपयोगिनः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगत् के निमित्त और उपादान कारण होने से ही ब्रह्म, सर्वज्ञ - सत्य संकल्प - विलक्षण शक्ति और बृहत्व से पूर्ण है। जन्मादि तथा उसी प्रकार की विशेषताओं से लक्षित होने से, ब्रह्म के लिए की गई आकारान्तर की अनुपपत्ति की शंका भी व्यर्थ हो जाती है।
-</details>
 </details>
 
 ### लक्षणत्वम्
@@ -1474,9 +1564,12 @@ and as being the material and the operative cause implies greatness (br̥hattva)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there really any objection to the origination, &c., of the world being taken as characteristic marks of Brahman in so far as they are distinctive attributes.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1498,9 +1591,22 @@ Nor is there really any objection to the origination, &c., of the world being ta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For taken as attributes they indicate Brahman as something different from what is opposed to those attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is nothing wrong in creation, &c., forming even the defining characteristics (of the Brahman), in as much as they are (His) attributes.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगज्जन्मादि विशेषणों से लक्षित होने पर भी ब्रह्म में किसी प्रकार का दोष संभव नहीं है। लक्षणात्मक विशेषण, अपनी विरुद्ध अविशिष्ट वस्तु को ही लक्षित करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1516,16 +1622,6 @@ For taken as attributes they indicate Brahman as something different from what i
 **स्व-विरोधि-व्यावृत्तम्** - नियत-भिन्नाश्रय-विशेषणाश्रयाद् व्यावृत्तम्; न त्वविरुद्ध-विशेषणाश्रयाद् व्यावृत्तमित्य् अर्थः ।  
 अयं ग्रन्थः पक्ष-विषयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is nothing wrong in creation, &c., forming even the defining characteristics (of the Brahman), in as much as they are (His) attributes.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगज्जन्मादि विशेषणों से लक्षित होने पर भी ब्रह्म में किसी प्रकार का दोष संभव नहीं है। लक्षणात्मक विशेषण, अपनी विरुद्ध अविशिष्ट वस्तु को ही लक्षित करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1539,9 +1635,22 @@ There is nothing wrong in creation, &c., forming even the defining characteristi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Several attributes which do not contradict each other may serve quite well as characteristic marks defining one thing, the nature of which is not otherwise known, without the plurality of the attributes in any way involving plurality of the thing defined; for as those attributes are at once understood to belong to one substrate, we naturally combine them within that one substrate.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even those attributes which form the defining characteristics (of a thing) denote that thing which is contrary to what is characterised by their opposites. Even when the thing, which it is desired to define, happens to be (only) one and has its essential nature unknown,-(even then for that one thing) to be characterised by many attributes, which do not conflict with each other, does not imply any differentiation (in relation to it); because all the characterising attributes are seen to relate to one and the same thing, and are thus applied together to one and the same thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनेक विशेषण, अज्ञात स्वरूप एक ही वस्तु में, लक्षित होने के लिए प्रस्तुत होकर भी, परस्पर विरोधी नहीं होते, ऐसी बहु विशेषणात्मक लक्षणता, प्रतिपाद्य वस्तु में, विभिन्नता नहीं लाती। विशेषणों की एकाश्रयता प्रतीति से उन सभी का एक में ही समन्वय होता है [ षण्ड, मुण्ड, पूर्ण शृङ्ग आदि परस्पर विरुद्ध विशेषतायें तो व्यक्ति में भेद की परिचायिका हैं ] परन्तु जगत् के जन्मादि विशेषणों में तो विभिन्न कालीनता है इसलिए कोई विरोध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1565,16 +1674,6 @@ Several attributes which do not contradict each other may serve quite well as ch
 कुत इत्य्-अत्राह - **विशेषणानाम्** इति ।  
 देवदत्तः श्यामो युवा लोहिताक्षः इत्य् आदावविरुद्ध-विशेषणानाम् एकाश्रयत्व-दर्शनात् पक्षीकृते ऽप्य् एकस्मिन्न् एव विशेषणानाम् अन्वयोपपत्तेर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even those attributes which form the defining characteristics (of a thing) denote that thing which is contrary to what is characterised by their opposites. Even when the thing, which it is desired to define, happens to be (only) one and has its essential nature unknown,-(even then for that one thing) to be characterised by many attributes, which do not conflict with each other, does not imply any differentiation (in relation to it); because all the characterising attributes are seen to relate to one and the same thing, and are thus applied together to one and the same thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनेक विशेषण, अज्ञात स्वरूप एक ही वस्तु में, लक्षित होने के लिए प्रस्तुत होकर भी, परस्पर विरोधी नहीं होते, ऐसी बहु विशेषणात्मक लक्षणता, प्रतिपाद्य वस्तु में, विभिन्नता नहीं लाती। विशेषणों की एकाश्रयता प्रतीति से उन सभी का एक में ही समन्वय होता है [ षण्ड, मुण्ड, पूर्ण शृङ्ग आदि परस्पर विरुद्ध विशेषतायें तो व्यक्ति में भेद की परिचायिका हैं ] परन्तु जगत् के जन्मादि विशेषणों में तो विभिन्न कालीनता है इसलिए कोई विरोध नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1585,9 +1684,17 @@ Even those attributes which form the defining characteristics (of a thing) denot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such attributes, of course, as the possession of mutilated horns (mentioned above), which are contradictorily opposed to each other, necessarily lead to the assumption of several individual cows to which they severally belong;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But the attributes of being broken-horned, &c., (mentioned before in relation to the ox), indicate different individual oxen, solely by reason of the contradiction (existing between the attributes themselves).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1599,11 +1706,6 @@ Such attributes, of course, as the possession of mutilated horns (mentioned abov
 
 अविरुद्ध-विशेषणानां विशेष्य-भेदानापादकत्वम् उक्तम्; विपक्ष-भूत-खण्डादिषु बहुत्व-नियामकम् आह - **खण्डत्वादयस्त्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But the attributes of being broken-horned, &c., (mentioned before in relation to the ox), indicate different individual oxen, solely by reason of the contradiction (existing between the attributes themselves).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1613,9 +1715,17 @@ But the attributes of being broken-horned, &c., (mentioned before in relation to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but the origination, &c., of the world are processes separated from each other by difference of time only, and may therefore, without contradiction, be connected with one Brahman in succession.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But here (i.e. in the case of the Brahman) the attributes of creation, &c., do not contradict (each other) owing to the difference in the time (of their occurrence).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1643,11 +1753,6 @@ but the origination, &c., of the world are processes separated from each other b
 अत्र तु बहुत्वैकत्वयोः को निर्णायक इति चेत् नियत-भिन्नाश्रय-दृष्ट-विशेषण-बहुत्वं विशेष्यैक्यविरोधि, अनियत-भिन्नाश्रय  
 दृष्ट-विशेषण-बहुत्वं नैक्यविरोधीति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But here (i.e. in the case of the Brahman) the attributes of creation, &c., do not contradict (each other) owing to the difference in the time (of their occurrence).
-</details>
 </details>
 
 ### सत्य-ज्ञानादि-लक्षणत्वम्
@@ -1665,9 +1770,22 @@ But here (i.e. in the case of the Brahman) the attributes of creation, &c., do n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text 'from whence these beings', &c., teaches us that Brahman is the cause of the origination, &c., of the world, and of this Brahman thus known the other text 'The True, knowledge, the Infinite is Brahman', tells us that its essential nature marks it off from everything else.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Brahman, who is the cause of the creation, &c., of the world, is apprehended from the passage which begins with "From whom all these beings are born"—[Taitt. Up. III. 1. 1.], and deals with the cause of the universe; and the scriptural passage-" The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II. 1. 1.], -denotes that essential nature of His which is different from all other things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कारणता बोधक "यतो वा इमानि" इत्यादि वाक्य से, ब्रह्म को, जगत् के जन्मादि का कारण बतलाकर "सत्यं ज्ञान' इत्यादि वाक्य से, ब्रह्म की, अन्यान्य पदार्थों से विलक्षणता दिखलाई गई है। उक्त वाक्य में- सत्य पद, निरुपाधिसत्ता अर्थात् स्वाभाविक सत्ता विशिष्ट ब्रह्म का प्रतिपादक है। जिससे विकार पूर्ण अचेतन तथा उससे संबद्ध चेतन की ब्रह्मता का प्रतिषेध हो जाता है, क्योकि ये दोनों ही वस्तुएं विभिन्ननामों की मूलकारण, विभिन्न अवस्थाओंवाली होती हैं, इसलिए इनमें निरुपाधिक सत्ता की अर्हता नहीं रहती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1703,16 +1821,6 @@ The text 'from whence these beings', &c., teaches us that Brahman is the cause o
 इति तज्-जातीयता-व्यावृत्तिः सत्य-ज्ञानादि-वाक्येन प्रतिपाद्यत  
 इति तस्य सकलेतर-व्यावृत्त-स्वरूप-बोधकतोक्तिर्युक्तेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Brahman, who is the cause of the creation, &c., of the world, is apprehended from the passage which begins with "From whom all these beings are born"—[Taitt. Up. III. 1. 1.], and deals with the cause of the universe; and the scriptural passage-" The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II. 1. 1.], -denotes that essential nature of His which is different from all other things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कारणता बोधक "यतो वा इमानि" इत्यादि वाक्य से, ब्रह्म को, जगत् के जन्मादि का कारण बतलाकर "सत्यं ज्ञान' इत्यादि वाक्य से, ब्रह्म की, अन्यान्य पदार्थों से विलक्षणता दिखलाई गई है। उक्त वाक्य में- सत्य पद, निरुपाधिसत्ता अर्थात् स्वाभाविक सत्ता विशिष्ट ब्रह्म का प्रतिपादक है। जिससे विकार पूर्ण अचेतन तथा उससे संबद्ध चेतन की ब्रह्मता का प्रतिषेध हो जाता है, क्योकि ये दोनों ही वस्तुएं विभिन्ननामों की मूलकारण, विभिन्न अवस्थाओंवाली होती हैं, इसलिए इनमें निरुपाधिक सत्ता की अर्हता नहीं रहती।
-</details>
 </details>
 
 #### सत्यम्
@@ -1723,9 +1831,22 @@ The Brahman, who is the cause of the creation, &c., of the world, is apprehended
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'True' expresses Brahman in so far as possessing absolutely non-conditioned existence,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the word 'Existence' denotes the Brahman as possessing the state of the unconditioned being.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञान-पद, नित्य-विकसित अद्वैत बिशिष्ट ज्ञान का द्योतक है, जिससे संकुचित ज्ञानवाले मुक्त पुरुषों से भिन्नता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1739,16 +1860,6 @@ The term 'True' expresses Brahman in so far as possessing absolutely non-conditi
 केनापि परिणाम-विशेषेण तत् तद् अवस्थस्य सत्ता सोपाधिक-सत्ता,  
 अतो निरुपाधिक-सत्ता निर्विकारत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the word 'Existence' denotes the Brahman as possessing the state of the unconditioned being.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञान-पद, नित्य-विकसित अद्वैत बिशिष्ट ज्ञान का द्योतक है, जिससे संकुचित ज्ञानवाले मुक्त पुरुषों से भिन्नता सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1761,11 +1872,24 @@ Here the word 'Existence' denotes the Brahman as possessing the state of the unc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thus distinguishes it from non-intelligent matter, the abode of change, and the souls implicated in matter;
 
 for as both of these enter into different states of existence called by different names, they do not enjoy unconditioned being.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By this (word) the non-intelligent thing (or matter) which is subject to modifications, and the intelligent thing (or the individual soul) which is associated with it are (both) excluded; because these two (things) are not capable of unconditioned existence, owing to the fact that they are capable of existing in various states so as to assume various names.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनन्त पद, देश-काल और वस्तु कृत परिच्छेद रहित स्वरूप का परिचायक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1780,16 +1904,6 @@ for as both of these enter into different states of existence called by differen
 कथम् इत्य् अत्राह - नामान्तरेति ।  
 निरुपपदं सत्य-पदम् असङ्कोचात् स्वरूपतो धर्मतश् चैकरूपत्वं ज्ञापयतीत्य-चित्त तत् संसृष्ट-जीव-व्यावृत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By this (word) the non-intelligent thing (or matter) which is subject to modifications, and the intelligent thing (or the individual soul) which is associated with it are (both) excluded; because these two (things) are not capable of unconditioned existence, owing to the fact that they are capable of existing in various states so as to assume various names.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनन्त पद, देश-काल और वस्तु कृत परिच्छेद रहित स्वरूप का परिचायक है।
-</details>
 </details>
 
 #### ज्ञानम्
@@ -1800,9 +1914,17 @@ By this (word) the non-intelligent thing (or matter) which is subject to modific
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'knowledge' expresses the characteristic of permanently non-contracted intelligence,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'Knowledge' denotes (in relation to Him) the eternal and uncontracted condition of pure intelligence.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1877,11 +1999,6 @@ The term 'knowledge' expresses the characteristic of permanently non-contracted 
 प्रमाणान्तर-विरोध सति तु निवर्त्तते ।  
 अतो यथोक्तार्थ उपपन्नः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'Knowledge' denotes (in relation to Him) the eternal and uncontracted condition of pure intelligence.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1891,9 +2008,17 @@ The word 'Knowledge' denotes (in relation to Him) the eternal and uncontracted c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thus distinguishes Brahman from the released souls whose intelligence is sometimes in a contracted state.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By this (word) the released souls are excluded (from the definition of the Brahman), owing to the fact that their intelligence must have been at one time in a contracted state.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1906,11 +2031,6 @@ and thus distinguishes Brahman from the released souls whose intelligence is som
 अतः साक्षात् प्रणाड्या च नित्यासङ्कुचित-ज्ञानैकाकारत्वं दर्शयता  
 ज्ञान-पदेन मुक्त-व्यावृत्ति-सिद्धिम् आह तेनेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By this (word) the released souls are excluded (from the definition of the Brahman), owing to the fact that their intelligence must have been at one time in a contracted state.
-</details>
 </details>
 
 #### अनन्तम्
@@ -1921,9 +2041,22 @@ By this (word) the released souls are excluded (from the definition of the Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the term 'Infinite' denotes that, whose nature is free from all limitation of place, time, and particular substantial nature;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'Infinity' denotes that essential nature (of His) which is free from the limitations of space, of time, and of being some one particular thing (among others).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म का स्वरूप सगुण है, इसलिए वह गुण और स्वरूप दोनों से अनन्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1941,16 +2074,6 @@ And the term 'Infinite' denotes that, whose nature is free from all limitation o
 सत्यवस्त्व्-अन्तराभावः स इति चेत् - तर्हि स्वनिष्ठवस्त्व्-अन्तराभावः स इत्य् अभ्युपगमो वरम्; प्रमाणान्तराविरोधात् ।  
 सत्यवस्त्व्-अन्तराभावो हि तत्-तद्धर्मिग्राहक-प्रमाण-विरुद्धः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'Infinity' denotes that essential nature (of His) which is free from the limitations of space, of time, and of being some one particular thing (among others).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म का स्वरूप सगुण है, इसलिए वह गुण और स्वरूप दोनों से अनन्त है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1961,9 +2084,17 @@ The word 'Infinity' denotes that essential nature (of His) which is free from th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as Brahman's essential nature possesses attributes, infinity belongs both to the essential nature and to the attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This essential nature (of the Brahman) is possessed of attributes, and therefore (His) infinity is the consequence of (His) nature as well as qualities.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1989,11 +2120,6 @@ and as Brahman's essential nature possesses attributes, infinity belongs both to
 तद् धि सर्व-शरीरकत्वम् ।  
 तच् च नियमन-धारण-शेषित्व-काष्ठेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This essential nature (of the Brahman) is possessed of attributes, and therefore (His) infinity is the consequence of (His) nature as well as qualities.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2005,9 +2131,22 @@ This essential nature (of the Brahman) is possessed of attributes, and therefore
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The qualification of Infinity excludes all those individual souls whose essential nature and attributes are not unsurpassable, and who are distinct from the two classes of beings already excluded by the two former terms (viz. 'true being' and 'knowledge').
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By this (word) are excluded (all) those freed individual souls whose nature and qualities are not unsurpassed (in excellence), and who are distinct from the two classes of things already excluded (from the definition of the Brahman) by means of the first two words (Existence and Knowledge); because characterising attributes possess the power of exclusively defining things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पद से पूर्वोक्त दोनों, सत्य और ज्ञान पदों से प्रतिषिद्ध दो अंशों (असत्य और जड) से भी विलक्षण सातिशय, नित्य, स्वरूप और स्वगुण का भी प्रतिषेध हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2025,16 +2164,6 @@ The qualification of Infinity excludes all those individual souls whose essentia
 अपराधीनत्व-रूपस्यातिशयस्य परस्मिन् विद्यमानत्वात् स्वाभाविकत्वेऽपि  
 गुणानां सातिशयत्वम् इति ज्ञापनार्थः स्व-शब्दः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By this (word) are excluded (all) those freed individual souls whose nature and qualities are not unsurpassed (in excellence), and who are distinct from the two classes of things already excluded (from the definition of the Brahman) by means of the first two words (Existence and Knowledge); because characterising attributes possess the power of exclusively defining things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पद से पूर्वोक्त दोनों, सत्य और ज्ञान पदों से प्रतिषिद्ध दो अंशों (असत्य और जड) से भी विलक्षण सातिशय, नित्य, स्वरूप और स्वगुण का भी प्रतिषेध हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2051,10 +2180,25 @@ By this (word) are excluded (all) those freed individual souls whose nature and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For attributes are distinctive.
 The entire text therefore defines Brahman – which is already known to be the cause of the origination, &c., of the world – as that which is in kind different from all other things; and it is therefore not true that the two texts under discussion have no force because mutually depending on each other.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, by means of this passage, namely,287 "The Brahman is Existence, Knowledge, Infinity", that Brahman, whose true nature is made out from the creation, &c., of the world, is defined as being different from all other things; and thus there is (here) no fallacy of reciprocal dependence.
+
+> **Note 287:** Taitt. Up. II. 1. 1,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विशेषणों को व्यावर्त्तक ( इतर भेदक ) प्रवृत्ति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2088,18 +2232,6 @@ The entire text therefore defines Brahman – which is already known to be the c
 दृष्टान्ततयोपजीव्य अर्थान्तरोपपादन-परत्वाच् च सत्य-ज्ञानादि-वाक्यार्थश्चेहाभिप्रेतः - इत्य् अभिप्रायेण  
 भाष्यकारैर्निखिल-हेय-प्रत्यनीक-स्वरूपाद् इत्यादि विशेषणम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, by means of this passage, namely,287 "The Brahman is Existence, Knowledge, Infinity", that Brahman, whose true nature is made out from the creation, &c., of the world, is defined as being different from all other things; and thus there is (here) no fallacy of reciprocal dependence.
-
-> **Note 287:** Taitt. Up. II. 1. 1,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विशेषणों को व्यावर्त्तक ( इतर भेदक ) प्रवृत्ति होती है।
-</details>
 </details>
 
 ## उपसंहारः
@@ -2113,9 +2245,22 @@ Therefore, by means of this passage, namely,287 "The Brahman is Existence, Knowl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And from this it follows that a knowledge of Brahman may be gained on the ground of its characteristic marks – such as its being the cause of the origination, &c., of the world, free from all evil, omniscient, all-powerful, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, it is a settled conclusion that the Brahman who is the cause of the creation, &c., of all the worlds, who is untainted, who is omniscient, who wills the truth, and who is omnipotent, is capable of being understood by means of a definition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+'सत्यं ज्ञान मनन्तं ब्रह्म" इस वाक्य से, जगज्जन्मादि कारण रूप से प्रतिज्ञात ब्रह्म अन्यान्य समस्त पदार्थों से विलक्षण स्वरूप वाला लक्षित होता है,, इसलिए दोनों प्रकार के विशेषणों में अन्योन्याश्रता नहीं होती। समस्त जगत् के जन्मादि के कारण, निर्दोष, सर्वज्ञ, सत्य संकल्प और सर्वशक्ति संपन्न ब्रह्म लक्षण द्वारा प्रतिपाध है, ऐसा सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2130,16 +2275,6 @@ And from this it follows that a knowledge of Brahman may be gained on the ground
 अतः जन्मादीनां विशेषणतया उपलक्षणतया च लक्षणत्वोपपत्तेः ।  
 जिज्ञास्यत्वोपयोगि-शोधक-वाक्यावगताकार-विशिष्टम् एव कारणवस्तु "यतो वा इमानि" इत्यादि-वाक्ये अर्थलब्धमित्य् अभिप्रायेणाह निरवद्यम् इति ।  
 सर्वज्ञत्वादि-गुण-जातं कारणत्वाक्षिप्तं यत इति अत्रानूद्यत इत्य् अभिप्रायेण तद् उक्तिः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, it is a settled conclusion that the Brahman who is the cause of the creation, &c., of all the worlds, who is untainted, who is omniscient, who wills the truth, and who is omnipotent, is capable of being understood by means of a definition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-'सत्यं ज्ञान मनन्तं ब्रह्म" इस वाक्य से, जगज्जन्मादि कारण रूप से प्रतिज्ञात ब्रह्म अन्यान्य समस्त पदार्थों से विलक्षण स्वरूप वाला लक्षित होता है,, इसलिए दोनों प्रकार के विशेषणों में अन्योन्याश्रता नहीं होती। समस्त जगत् के जन्मादि के कारण, निर्दोष, सर्वज्ञ, सत्य संकल्प और सर्वशक्ति संपन्न ब्रह्म लक्षण द्वारा प्रतिपाध है, ऐसा सिद्ध होता है।
 </details>
 </details>
 
@@ -2156,9 +2291,26 @@ Consequently, it is a settled conclusion that the Brahman who is the cause of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To those, on the other hand, who maintain that the object of enquiry is a substance devoid of all difference, neither the first nor the second Sūtra can be acceptable; for the Brahman, the enquiry into which the first Sūtra proposes, is, according to authoritative etymology, something of supreme greatness; and according to the second Sūtra it is the cause of the origin, subsistence, and final destruction of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Those again who say that the object of the enquiry (here) is the attributeless thing, according to their view, the aphorisms 288_"(Then therefore) the enquiry into the Brahman", and "(That is the Brahman) from whom (proceed) the creation, &c., of this (universe)."-would be inappropriate; because there is (here) the etymological explanation 289 that the Brahman is unsurpassed Greatness and Growth; and also because that same Brahman is declared (herein) to be the cause of the creation, &c., of the world. Similarly, in the groups of succeeding aphorisms, as well as in the groups of scriptural passages quoted under those aphorisms, it may be observed that the association of the powers of 'seeing', &c., is predicated (in relation to the Brahman). Hence the sutras (or aphorisms) and the scriptural passages quoted under those aphorisms do not constitute any authority for that (i.e. for holding the view that the object of the enquiry here is the attributeless thing).
+
+> **Note 288:** Vide Ved. Sūt. 1. 1. 1 & 2.
+
+> **Note 289:** Vide supra n. 286.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहते हैं कि- निर्विशेष वस्तु ही जिज्ञास्य है, उनके मतानुसार “ब्रह्मजिज्ञासा" कहने के बाद "जन्माद्यस्ययतः " कहना हो असंगत होगा। क्योंकि जो सर्वापेक्षा बृहत् तथा सभी वस्तुओं की वृद्धि के कारण, ब्रह्म कहा जाता है, वही ब्रह्म जगत के जन्मादि का कारण बतलाया गया है। इसी प्रकार परवर्ती सूत्रों में भी, सूत्रों और सूत्रों में उदाहृत श्रुतियों में ईक्षण आदि विशेषताओं से उस का संबंध दिखलाया गया है, इसलिए उन सूत्रों और सूत्रोदाहृत श्रुतियों को तो निर्विशेष वस्तु में प्रमाण कह नहीं सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2175,20 +2327,6 @@ To those, on the other hand, who maintain that the object of enquiry is a substa
 द्वितीय-सूत्रासङ्गतिं विवृणोति तच् चेति ।  
 न हि, जगतो ऽध्यासो यत इति लिलक्षयिषितम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those again who say that the object of the enquiry (here) is the attributeless thing, according to their view, the aphorisms 288_"(Then therefore) the enquiry into the Brahman", and "(That is the Brahman) from whom (proceed) the creation, &c., of this (universe)."-would be inappropriate; because there is (here) the etymological explanation 289 that the Brahman is unsurpassed Greatness and Growth; and also because that same Brahman is declared (herein) to be the cause of the creation, &c., of the world. Similarly, in the groups of succeeding aphorisms, as well as in the groups of scriptural passages quoted under those aphorisms, it may be observed that the association of the powers of 'seeing', &c., is predicated (in relation to the Brahman). Hence the sutras (or aphorisms) and the scriptural passages quoted under those aphorisms do not constitute any authority for that (i.e. for holding the view that the object of the enquiry here is the attributeless thing).
-
-> **Note 288:** Vide Ved. Sūt. 1. 1. 1 & 2.
-
-> **Note 289:** Vide supra n. 286.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहते हैं कि- निर्विशेष वस्तु ही जिज्ञास्य है, उनके मतानुसार “ब्रह्मजिज्ञासा" कहने के बाद "जन्माद्यस्ययतः " कहना हो असंगत होगा। क्योंकि जो सर्वापेक्षा बृहत् तथा सभी वस्तुओं की वृद्धि के कारण, ब्रह्म कहा जाता है, वही ब्रह्म जगत के जन्मादि का कारण बतलाया गया है। इसी प्रकार परवर्ती सूत्रों में भी, सूत्रों और सूत्रों में उदाहृत श्रुतियों में ईक्षण आदि विशेषताओं से उस का संबंध दिखलाया गया है, इसलिए उन सूत्रों और सूत्रोदाहृत श्रुतियों को तो निर्विशेष वस्तु में प्रमाण कह नहीं सकते।
-</details>
 </details>
 
 ### न श्रुतिभिः
@@ -2203,9 +2341,17 @@ Those again who say that the object of the enquiry (here) is the attributeless t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same remark holds good with regard to all following Sūtras, and the scriptural texts on which they are based – none of them confirm the theory of a substance devoid of all difference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो साधन, साध्य या प्रतिपाद्य विषय के धर्म को नहीं छोड़ सकता, ऐसे साधन धर्म संबद्ध पदार्थ के विषय में ही तर्क किया जा सकता, निर्विशेष वस्तु में तो तर्क भी प्रमाण नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2221,11 +2367,6 @@ The same remark holds good with regard to all following Sūtras, and the scriptu
 सूत्र-गणेष्व् इति ।  
 नैकैकं सूत्रं वाक्यं वा विरुद्धम्; अपि तु तत् तद् विषय-वाक्य-जातं च विरुद्धम् इति भावः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो साधन, साध्य या प्रतिपाद्य विषय के धर्म को नहीं छोड़ सकता, ऐसे साधन धर्म संबद्ध पदार्थ के विषय में ही तर्क किया जा सकता, निर्विशेष वस्तु में तो तर्क भी प्रमाण नहीं हो सकता।
-</details>
 </details>
 
 ### न तर्केण
@@ -2238,9 +2379,24 @@ The same remark holds good with regard to all following Sūtras, and the scriptu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor, again, does Reasoning prove such a theory; for Reasoning has for its object things possessing a 'proving' attribute which constantly goes together with an attribute 'to be proved.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Logic also is no means of proving that thing which is devoid of characterising attributes; because it 290 deals with such a thing as is associated with the characteristics of that which forms the basis of logical inference, and which is invariably concomitant with the characteristics of the thing to be proved.
+
+> **Note 290:** The meaning is this:-In a syllogism, the minor term is found associated with the characteristics of the middle term which is associated with the characteristics of the major term. Thus in the syllogism, "The mountain is fiery, because it smokes", the minor term 'mountain' is associated with the characteristics of the middle term 'smoke' which again is associated with the characteristics of the major term 'fire',
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगत् का जम्मादि भ्रम जिससे हो वह ब्रह्म है, ऐसी आपकी अभिमत उत्प्रेक्षा ( असंभव की संभावना ) में भी निर्विशेष वस्तु की सिद्धि नहीं हो सकती क्योंकि भ्रम अज्ञानमूलक होता है, और आप ही ब्रह्म को अज्ञान का साक्षी मानते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2252,18 +2408,6 @@ Nor, again, does Reasoning prove such a theory; for Reasoning has for its object
 
 तर्काननुगुणत्वम् आह तर्कश् चेति ।  
 तर्क-शब्दो ऽनुमान-परः; प्रमाणानुग्राहक-तर्क-परो वा ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Logic also is no means of proving that thing which is devoid of characterising attributes; because it 290 deals with such a thing as is associated with the characteristics of that which forms the basis of logical inference, and which is invariably concomitant with the characteristics of the thing to be proved.
-
-> **Note 290:** The meaning is this:-In a syllogism, the minor term is found associated with the characteristics of the middle term which is associated with the characteristics of the major term. Thus in the syllogism, "The mountain is fiery, because it smokes", the minor term 'mountain' is associated with the characteristics of the middle term 'smoke' which again is associated with the characteristics of the major term 'fire',
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगत् का जम्मादि भ्रम जिससे हो वह ब्रह्म है, ऐसी आपकी अभिमत उत्प्रेक्षा ( असंभव की संभावना ) में भी निर्विशेष वस्तु की सिद्धि नहीं हो सकती क्योंकि भ्रम अज्ञानमूलक होता है, और आप ही ब्रह्म को अज्ञान का साक्षी मानते हैं।
 </details>
 </details>
 
@@ -2281,9 +2425,22 @@ Logic also is no means of proving that thing which is devoid of characterising a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And even if, in agreement with your view, we explained the second Sūtra as meaning 'Brahman is that whence proceeds the error of the origination, &c., of the world', we should not thereby advance your theory of a substance devoid of all difference. For, as you teach, the root of all error is Nescience, and Brahman is that which witnesses (is conscious of) Nescience,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The thing which is devoid of characterising attributes is not established even according to your own imaginary position that the Brahman is that from whom proceeds the illusion regarding the creation, &c., of the world; because thereby it will have to be admitted that ignorance (or avidya) is the source of this illusion, and that the Brahman is the witness of this ignorance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकाश या अज्ञान का अभाव ही साक्षित्व है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2303,16 +2460,6 @@ And even if, in agreement with your view, we explained the second Sūtra as mean
 तस्माज्जगज्-जन्मादि-भ्रमो यतः तद् ब्रह्मेत्य् अयम् अर्थः स्वयमार्जितः, न तु श्रुति-सिद्ध इति ।  
 परोत्प्रेक्षित-पक्षे तन्-निर्विशेषत्वासिद्धिम् उपपादयति भ्रम-मूलम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The thing which is devoid of characterising attributes is not established even according to your own imaginary position that the Brahman is that from whom proceeds the illusion regarding the creation, &c., of the world; because thereby it will have to be admitted that ignorance (or avidya) is the source of this illusion, and that the Brahman is the witness of this ignorance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकाश या अज्ञान का अभाव ही साक्षित्व है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2322,9 +2469,12 @@ The thing which is devoid of characterising attributes is not established even a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the essence of witnessing consciousness consists in being pure light (intelligence),
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2346,9 +2496,22 @@ and the essence of witnessing consciousness consists in being pure light (intell
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the essence of pure light or intelligence is that, distinguishing itself from the Non-intelligent, it renders itself, as well as what is different from it, capable of becoming the object of empiric thought and speech (vyavahāra).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, (He) is said to be a witness simply because (He) has the character of homogeneous luminosity. And luminosity is a characteristic which distinguishes (the possessor thereof) from what is non-intelligence, and it has the nature of what makes itself and other things fit to be realised (by the mind).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकाशता जड से भिन्न वस्तु है, एवं स्वत: और दूसरे को व्यवहार योग्य बनाने वाली होती है। ऐसे प्रकाशमान ब्रह्म में सविशेषता ही हो सकती है; निर्विशेष मानने से उसमें प्रकाशतां नहीं रह सकती, वह तुच्छ ( मिथ्या ) हो जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2363,16 +2526,6 @@ and the essence of pure light or intelligence is that, distinguishing itself fro
 व्यवहार-योग्यतापादन-स्वभावेनेति ।  
 व्यवहार-योग्यतापादनम् एव स्वभावः, तेन भवति - स्व-पर-व्यवहार-योग्यतापादन-रूप-स्वभाव एव प्रकाशत्वमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, (He) is said to be a witness simply because (He) has the character of homogeneous luminosity. And luminosity is a characteristic which distinguishes (the possessor thereof) from what is non-intelligence, and it has the nature of what makes itself and other things fit to be realised (by the mind).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकाशता जड से भिन्न वस्तु है, एवं स्वत: और दूसरे को व्यवहार योग्य बनाने वाली होती है। ऐसे प्रकाशमान ब्रह्म में सविशेषता ही हो सकती है; निर्विशेष मानने से उसमें प्रकाशतां नहीं रह सकती, वह तुच्छ ( मिथ्या ) हो जायगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2382,9 +2535,12 @@ Indeed, (He) is said to be a witness simply because (He) has the character of ho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this implies the presence of difference –
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2406,9 +2562,12 @@ All this implies the presence of difference –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 if there were no difference, light or intelligence could not be what it is,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2429,19 +2588,22 @@ if there were no difference, light or intelligence could not be what it is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it would be something altogether void, without any meaning.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If this be so (admitted), then there results (to the Brahman) the condition of being qualified by characterising attributes.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तुच्छतैव स्यात्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If this be so (admitted), then there results (to the Brahman) the condition of being qualified by characterising attributes.
 </details>
 </details>
 
@@ -2452,18 +2614,21 @@ If this be so (admitted), then there results (to the Brahman) the condition of b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'origination and so on.'
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If this be not (so admitted), there would be no luminosity at all, and there would be only nothingness.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **इति श्रीशारीरकमीमांसाभाष्ये जन्माद्यधिकरणम्॥२॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If this be not (so admitted), there would be no luminosity at all, and there would be only nothingness.
 </details>
 </details>

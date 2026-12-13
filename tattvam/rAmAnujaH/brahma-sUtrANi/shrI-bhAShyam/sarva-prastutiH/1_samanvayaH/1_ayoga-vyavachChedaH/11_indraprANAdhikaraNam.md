@@ -21,17 +21,14 @@ title = "११ इन्द्रप्राणाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been shown that the being endowed with supreme brilliance, called 'Light,' which the text mentions as something well known, is the highest Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-निरतिशयदीप्तियुक्तं ज्योतिश्शब्दाभिधेयं प्रसिद्धवन्निर्दिष्टं परमपुरुष एवेत्युक्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA XI.**
 
@@ -46,6 +43,12 @@ It has been stated that that which is associated with unsurpassable splendour, w
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+निरतिशयदीप्तियुक्तं ज्योतिश्शब्दाभिधेयं प्रसिद्धवन्निर्दिष्टं परमपुरुष एवेत्युक्तम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदानीं कारणत्व-व्याप्तामृतत्व-प्राप्त्य्-उपायतयोपास्यत्वेन श्रुत  
@@ -55,17 +58,14 @@ It has been stated that that which is associated with unsurpassable splendour, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtrakāra will now show that the being designated as Indra and Prāṇa, which the text enjoins as an object of meditation, for the reason that it is the means for attaining immortality – a power which is inseparable from causal power --, is likewise the highest Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदानीं कारणत्वव्याप्तामृतत्वप्राप्त्युपायतयोपास्यत्वेन श्रुत इन्द्रप्राणादिशब्दाभिधेयोऽपि परमपुरुष एवेत्याह
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now, he (the Sūtrakāra) says that what are denoted also by Indra, Prana and other such words, and are declared in the scriptures to constitute objects of worship, owing to their forming the means of attaining that immortality which is invariably associated with what constitutes the cause of the world,- (they) are (all the same as) the Highest Person Himself,
 </details>
@@ -76,6 +76,12 @@ Now, he (the Sūtrakāra) says that what are denoted also by Indra, Prana and ot
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इदानीं कारणत्वव्याप्तामृतत्वप्राप्त्युपायतयोपास्यत्वेन श्रुत इन्द्रप्राणादिशब्दाभिधेयोऽपि परमपुरुष एवेत्याह
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > २९. +++(इद्र-प्रतर्दन-संवादे ब्रह्म हि)+++ प्राणस् – +++("प्राण एव प्रज्ञात्मा ऽऽनन्दो ऽजरो ऽमृतः"→)+++ तथा +++(प्रकरणे वाक्य-)+++ऽनुगमात् ॥ १-१-२९ ॥
@@ -83,9 +89,19 @@ Now, he (the Sūtrakāra) says that what are denoted also by Indra, Prana and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 29\. Prāṇa is Brahman, on account of connexion.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 29. Prāṇastathānugamāt.**
+
+That which is denoted by Praṇa (Indra and other such words is the Brahman), because it is so understood in the sequel.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -113,13 +129,6 @@ Now, he (the Sūtrakāra) says that what are denoted also by Indra, Prana and ot
 शिरो ऽन्तरं परोक्तमयुक्तम् इति भावः ।
 
 प्राण-लिङ्गे सत्य् अपि प्राणो ऽस्मीति सामानाधिकरण्येन प्राणस्य जीव-विशेषणत्व-प्रतीतेः प्राधान्येन प्रतिपाद्यत्व-शङ्काया असंभवात् प्राणो वेति चानुपन्यस्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 29. Prāṇastathānugamāt.**
-
-That which is denoted by Praṇa (Indra and other such words is the Brahman), because it is so understood in the sequel.
 </details>
 </details>
 
@@ -153,17 +162,14 @@ That which is denoted by Praṇa (Indra and other such words is the Brahman), be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Pratardana-vidyā in the Kaushītaki-brāhmaṇa that 'Pratardana, the son of Divodāsa, came, by fighting and strength, to the beloved abode of Indra.' Being asked by Indra to choose a boon he requests the God to bestow on him that boon which he himself considers most beneficial to man; whereupon Indra says, 'I am prāṇa (breath), the intelligent Self, meditate on me as Life, as Immortality.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-कौषीतकीब्राह्मणे प्रतर्दनविद्यायां प्रतर्दनो ह वै दैवोदासिरिन्द्रस्य प्रियं धामोपजगाम युद्धेन च पौरुषेण च (कौ.३-१) इत्यारभ्य वरं वृणीष्व (कौ.३.१) इति वक्तारमिन्द्रं प्रति त्वमेव मे वरं वृणीष्व यं त्वं मनुष्याय हिततमं मन्यसे (कौ.३.१) इति प्रतर्दनेनोक्ते स होवाच प्राणोऽस्मि प्रज्ञात्मा तं मामायुरमृतमित्युपास्स्व (कौ.३.१) इति श्रूयते ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the Kaushitaki-Brahmana, the context413 dealing with the vidya (or form of worship) taught to Pratardana is begun with the passage--"Now Pratardana, the son of Divodāsa, went to the favourite abode of Indra by means of battle and valour"; and therein it is remarked by Pratardana to Indra, who had asked him to choose a boon," You yourself choose for me that boon which you think is most beneficial to man"; and thereafter, it is declared thus (in the same context):-" He said-'Indeed, I am the Prana and the omniscient Self. Worship and meditate on me as life, as immortality'." [Kaush. Up. III. 1.].
 
@@ -173,6 +179,12 @@ In the Kaushitaki-Brahmana, the context413 dealing with the vidya (or form of wo
 <details><summary>ललित-कृष्णः</summary>
 
 कौषीतकि ब्राह्मण की प्रतर्दन विद्या में 'दिवोदास का पुत्र प्रतर्दन, युद्ध और पौरुष के बल से इन्द्र के प्रिय भवन में पहुँच गया" ऐसा प्रारंभ करके - "तुम वर की प्रार्थना करो" ऐसा उपदेष्टा इन्द्र से "तुम ही मेरे वर हो, मुझे वह उपदेश देकर स्वीकारो जिसे कि मनुष्यों के लिए हितकर समझते हो ऐसा प्रतर्दन के कहने पर उस इन्द्र ने कहा -- मै ही प्रज्ञात्मक प्राण हूँ तुम मुझे अमृत और आयु समझ कर मेरी उपासना करो" ऐसा वर्णन किया गया है। संशय होता है कि जो हिततम उपास्य इन्द्र हैं वो प्राण शब्द निर्दिष्ट जीव है अथवा परमात्मा ?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कौषीतकीब्राह्मणे प्रतर्दनविद्यायां प्रतर्दनो ह वै दैवोदासिरिन्द्रस्य प्रियं धामोपजगाम युद्धेन च पौरुषेण च (कौ.३-१) इत्यारभ्य वरं वृणीष्व (कौ.३.१) इति वक्तारमिन्द्रं प्रति त्वमेव मे वरं वृणीष्व यं त्वं मनुष्याय हिततमं मन्यसे (कौ.३.१) इति प्रतर्दनेनोक्ते स होवाच प्राणोऽस्मि प्रज्ञात्मा तं मामायुरमृतमित्युपास्स्व (कौ.३.१) इति श्रूयते ॥
 </details>
 </details>
 
@@ -190,10 +202,18 @@ In the Kaushitaki-Brahmana, the context413 dealing with the vidya (or form of wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the doubt arises whether the being called Prāṇa and Indra, and designating itself as the object of a meditation most beneficial to man, is an individual soul,
 or the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether this Being, who is denoted by the words Indra and Prana to be the object of such worship as is most beneficial (to man), is the individual self himself; or whether He is the Supreme Self who is other than the individual self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -224,11 +244,6 @@ or the highest Self.
 जीव-विशेष एव प्रसिद्धेर् इति ।  
 अनेन जीव-मात्र पक्षस्यानुदयः सूचितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether this Being, who is denoted by the words Indra and Prana to be the object of such worship as is most beneficial (to man), is the individual self himself; or whether He is the Supreme Self who is other than the individual self.
-</details>
 </details>
 
 ## शची-पति-पक्षः
@@ -240,19 +255,22 @@ Here the doubt arises whether this Being, who is denoted by the words Indra and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --An individual soul, the Pūrvapakshin maintains.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps thought right to hold that that (Being) is the individual self himself.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्, जीव एवेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps thought right to hold that that (Being) is the individual self himself.
 </details>
 </details>
 
@@ -263,9 +281,12 @@ It is perhaps thought right to hold that that (Being) is the individual self him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -284,9 +305,22 @@ For, he says,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the word 'Indra' is known to denote an individual God, and the word 'Prāṇa,' which stands in grammatical co-ordination with Indra, also applies to individual souls.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because the word Indra is ordinarily well known to denote only a particular individual self, and the word Prana also which is grammatically equated with that (word Indra) signifies that same (individual self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( पूर्वपक्ष ) जीव ही हो सकता है, क्योंकि -- इन्द्र शब्द की जीव विशेष के रूप में प्रसिद्धि है और उसका सामानाधिकरण्य रूप प्राण भी उसी अर्थ का बोधक है। इन्द्र नामक जीव से प्रतर्दन ने कहा कि- "तुम्ही मेरे लिए श्रेष्ठ हो, मुझे वो उपदेश दो जो मनुष्य के लिए हित- कारी हो" इस पर इन्द्र ने कहा- "मेरी ही उपासना करो" इस प्रसँग में हिततम आत्मोपासना का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,16 +332,6 @@ the word 'Indra' is known to denote an individual God, and the word 'Prāṇa,' 
 
 प्राण-शब्दस्य कथं जीवपरत्वमित्य् अत्राह - **तत्-समानाधिकरणस्येति** ।  
 अनेन प्राधान्येन प्राण-परत्वशङ्कानुत्थानमप्यर्थात् सूचितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because the word Indra is ordinarily well known to denote only a particular individual self, and the word Prana also which is grammatically equated with that (word Indra) signifies that same (individual self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-( पूर्वपक्ष ) जीव ही हो सकता है, क्योंकि -- इन्द्र शब्द की जीव विशेष के रूप में प्रसिद्धि है और उसका सामानाधिकरण्य रूप प्राण भी उसी अर्थ का बोधक है। इन्द्र नामक जीव से प्रतर्दन ने कहा कि- "तुम्ही मेरे लिए श्रेष्ठ हो, मुझे वो उपदेश दो जो मनुष्य के लिए हित- कारी हो" इस पर इन्द्र ने कहा- "मेरी ही उपासना करो" इस प्रसँग में हिततम आत्मोपासना का उपदेश दिया गया है।
 </details>
 </details>
 
@@ -330,9 +354,22 @@ Why? Because the word Indra is ordinarily well known to denote only a particular
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This individual being, called Indra, instructs Pratardana that meditation on himself is most beneficial to man.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When this individual self having the name of Indra was told by Pratardana to the effect-"You yourself choose for me that boon which you think is most benefi427, cial to man."—[Kaush. Up. III. 1.], he (i.e. Indra) taught the worship of himself as being the most beneficial by saying "Worship me." [Kaush. Up. III. 1.1. And what is most beneficial (here) is nothing other than what forms the means for the attainment of immortality. That the worship of that (Being), which is the cause of the world, forms the means for the attainment of immortality, is made out from this passage-"So long as he is not freed (from the body), so long there is delay; then he will be blessed." [Chhānd. Up. VI. 14. 2.]. Therefore the well known Indra himself who has the nature of an individual self is tliat Brahman who forms the cause of the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हिततम की उपासना ही अमृतत्व प्राप्ति का उपाय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -344,16 +381,6 @@ This individual being, called Indra, instructs Pratardana that meditation on him
 
 इन्द्रस्य जीवत्वे कथं कारणस्य जीवानतिरिक्तत्वमित्य् अत्राह अयम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When this individual self having the name of Indra was told by Pratardana to the effect-"You yourself choose for me that boon which you think is most benefi427, cial to man."—[Kaush. Up. III. 1.], he (i.e. Indra) taught the worship of himself as being the most beneficial by saying "Worship me." [Kaush. Up. III. 1.1. And what is most beneficial (here) is nothing other than what forms the means for the attainment of immortality. That the worship of that (Being), which is the cause of the world, forms the means for the attainment of immortality, is made out from this passage-"So long as he is not freed (from the body), so long there is delay; then he will be blessed." [Chhānd. Up. VI. 14. 2.]. Therefore the well known Indra himself who has the nature of an individual self is tliat Brahman who forms the cause of the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हिततम की उपासना ही अमृतत्व प्राप्ति का उपाय है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -363,9 +390,17 @@ When this individual self having the name of Indra was told by Pratardana to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But what is most beneficial to man is only the means to attain immortality,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगतकर्त्ता की उपासना की अमृतत्त्व प्राप्ति हेतुता भी " उसके मोक्ष मे तभी तक का विलम्ब है जब तक शरीर से छुटकारा नहीं मिलता, उसके बाद ही मोक्ष संपन्न होता है। " इस वाक्य से ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -378,11 +413,6 @@ But what is most beneficial to man is only the means to attain immortality,
 स्वात्मोपासनं हिततममुपदिष्टम् अस्तु, ततः किम् इन्द्रस्य जगत्-कारणत्वे इत्यत्राह हिततम इति ।
 
 ततः किम् इत्य् अपेक्षायां मुमुक्षूपास्यत्वस्य कारणत्वव्याप्तिं दर्शयति जगद् इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगतकर्त्ता की उपासना की अमृतत्त्व प्राप्ति हेतुता भी " उसके मोक्ष मे तभी तक का विलम्ब है जब तक शरीर से छुटकारा नहीं मिलता, उसके बाद ही मोक्ष संपन्न होता है। " इस वाक्य से ज्ञात होती है।
 </details>
 </details>
 
@@ -401,19 +431,22 @@ But what is most beneficial to man is only the means to attain immortality,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and such a means is found in meditation on the causal principle of the world, as we know from the text, 'For him there is delay only so long as he is not delivered; then he will be perfect' (Cḥ. Up. VI, 14, 2).
 </details>
 
-<details><summary>मूलम्</summary>
-
-जगत्कारणोपासनस्यैव अमृतत्वप्राप्तिहेतुता तस्य तावदेव चिरं यावन्न विमोक्ष्ये अथ सम्पत्स्ये (छा.६.१४.२) इत्यवगता।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इससे सिद्ध होता है कि प्रसिद्ध जीवभाव को प्राप्त इन्द्र ही कारण ब्रह्म है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+जगत्कारणोपासनस्यैव अमृतत्वप्राप्तिहेतुता तस्य तावदेव चिरं यावन्न विमोक्ष्ये अथ सम्पत्स्ये (छा.६.१४.२) इत्यवगता।
 </details>
 </details>
 
@@ -424,9 +457,12 @@ and such a means is found in meditation on the causal principle of the world, as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We hence conclude that Indra, who is known as an individual soul, is the causal principle, Brahman.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -453,19 +489,22 @@ We hence conclude that Indra, who is known as an individual soul, is the causal 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is rejected by the Sūtra.
 </details>
 
-<details><summary>मूलम्</summary>
-
-– इत्याशङ्कायाम् अभिधीयते प्राणस्तथानुगमात् – इति;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त संशय की निवृत्ति के लिए ही "प्राणस्तथानुगमात् " सूत्र बनाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+– इत्याशङ्कायाम् अभिधीयते प्राणस्तथानुगमात् – इति;
 </details>
 </details>
 
@@ -482,11 +521,24 @@ This view is rejected by the Sūtra.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The being called Indra and Prāṇa is not a mere individual soul, but the highest Brahman, which is other than all individual souls.
 
 For on this supposition only it is appropriate that the being introduced as Indra and Prāṇa should, in the way of grammatical co-ordination, be connected with such terms as 'blessed,' 'non-ageing,' 'immortal.' ('That Prāṇa indeed is the intelligent Self, blessed, non-ageing, immortal,' Kau. Up. III, 9.)
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this supposition there is this reply" That which is denoted by Prana (Indra and other such words is the Brahman); because it is so understood in the sequel." [Ved. Sut. I. 1. 29.] This Being who is denoted by the words Indra and Prana is not merely the individual self; but, on the other hand, He is the Highest Brahman who is a different entity from the individual self; because it is only on such a supposition that that meaning in the sequel becomes appropriate which is derived from the grammatical equation of what is in the very commencement denoted by the words Indra and Prana with the words ananda (blissful), ajará (undecaying), and amrita (immortal), as mentioned in the scriptural passage- "That same Prana is the omniscient Self who is blissful, undecaying and immortal." [Kaush. Up. III. 9.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन्द्र शब्द प्राण शब्दवाची भी है एक मात्र जीव विशेष का ही बोधक नहीं है अपितु जीव से भिन्न परमात्मवाची भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -508,16 +560,6 @@ For on this supposition only it is appropriate that the being introduced as Indr
 
 प्राणः-परमात्मा;
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this supposition there is this reply" That which is denoted by Prana (Indra and other such words is the Brahman); because it is so understood in the sequel." [Ved. Sut. I. 1. 29.] This Being who is denoted by the words Indra and Prana is not merely the individual self; but, on the other hand, He is the Highest Brahman who is a different entity from the individual self; because it is only on such a supposition that that meaning in the sequel becomes appropriate which is derived from the grammatical equation of what is in the very commencement denoted by the words Indra and Prana with the words ananda (blissful), ajará (undecaying), and amrita (immortal), as mentioned in the scriptural passage- "That same Prana is the omniscient Self who is blissful, undecaying and immortal." [Kaush. Up. III. 9.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन्द्र शब्द प्राण शब्दवाची भी है एक मात्र जीव विशेष का ही बोधक नहीं है अपितु जीव से भिन्न परमात्मवाची भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,6 +568,14 @@ To this supposition there is this reply" That which is denoted by Prana (Indra a
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह प्रज्ञात्मक प्राण ही आनंद, अजर और अमृत स्वरूप है" इत्यादि वाक्य में इन्द्र और प्राण के लिए प्रस्तुत आनंद, अजर और अमृत शब्द का सामानाधिकरण्य सही ढंग से होता है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -552,11 +602,6 @@ To this supposition there is this reply" That which is denoted by Prana (Indra a
 प्राण-शब्द-चिह्नितस्यापि प्राणोऽस्मीत्यादेरत्रानुदाहरणम् अन्य-विशेषण-भूत-परमात्म-लिङ्गत्वात् ।  
 "प्राणे ऽर्पिताः" इत्यस्यानुदाहरणं तु सूत्रान्तरैकार्थ्यात् ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह प्रज्ञात्मक प्राण ही आनंद, अजर और अमृत स्वरूप है" इत्यादि वाक्य में इन्द्र और प्राण के लिए प्रस्तुत आनंद, अजर और अमृत शब्द का सामानाधिकरण्य सही ढंग से होता है।
-</details>
 </details>
 
 ## जीवात्मोपदेशः?
@@ -568,9 +613,21 @@ To this supposition there is this reply" That which is denoted by Prana (Indra a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 30\. If it be said that (Brahman is) not (denoted) on account of the speaker denoting himself; (we say, not so), because the multitude of connexions with the inner Self (is possible only) in that (speaker if viewed as Brahman).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 30. Navakturätmopadesáditichedadhyatma.**
+
+sambandhabhu māhyasmin.
+
+If it be said that, on account of the speaker (Indra) declaring himself (to be the object of worship, what is428 denoted by the words Indra and Prara is) not (the Brahman, it is replied that it cannot be right to say so); because there is here (in this context) the mention of a multitude of attributes belonging to the Inner Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -581,15 +638,6 @@ To this supposition there is this reply" That which is denoted by Prana (Indra a
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 न वक्तुर् आत्मोपदेशाद् इति चेद् अध्यात्म-संबन्ध-भूमा ह्यस्मिन् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 30. Navakturätmopadesáditichedadhyatma.**
-
-sambandhabhu māhyasmin.
-
-If it be said that, on account of the speaker (Indra) declaring himself (to be the object of worship, what is428 denoted by the words Indra and Prara is) not (the Brahman, it is replied that it cannot be right to say so); because there is here (in this context) the mention of a multitude of attributes belonging to the Inner Self.
 </details>
 </details>
 
@@ -621,9 +669,22 @@ If it be said that, on account of the speaker (Indra) declaring himself (to be t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An objection is raised. --That the being introduced as Indra and Prāṇa should be the highest Brahman, for the reason that it is identical with him who, later on, is called 'blessed,' 'non-ageing, 'immortal' --this we cannot admit. 'Know me only, I am prāṇa, meditate on me as the intelligent Self, as life, as immortality' --the speaker of these words is Indra, and this Indra enjoins on Pratardana meditation on his own person only, the individual character of which is brought out by reference to certain deeds of strength such as the slaying of the son of Tvash_tri_ ('I slew the three-headed son of Tvash_tri_,' &c.).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated to the effect that He who is denoted by the words Indra and Prana is the Supreme Brahman, in as much as He is that same entity that is imported by the passage-" He is blissful, undecaying, and immortal."—[Kaush. Up. III. 9.],-that is not appropriate; because Indra, who is the speaker in the passages-"Know me alone."—[Kaush. Up. III. 1.] and-"I am the Prana and the omniscient self. Meditate on me as life, as immortality."—[Kaush. Up. III. 1.],-teaches Pratardana that he himself, who is made out to be of the nature of an individual self on account of his having killed Tvashtra and of having done other (such acts) as are stated in the following passage among others-namely "I killed the three-headed Tvashtra", [Kaush. Up. III. 1.], is undoubtedly the object of worship (sought after). Hence, it having been understood in the beginning (of the context) that he (Indra) is a particular individual self, the conclusion (of that context) with "He is blissful, undecaying and immortal, &c."—[Kaush. Up. III. 9.]-has (necessarily) to be interpreted in conformity with that (commencement).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि - इन्द्र प्राण शब्द " आनंद अजर अमर" से एकार्थक होने से ब्रह्म के ही बोधक हैं सो ठीक नहीं जंचता क्योंकि-- "मुझे ही प्रज्ञात्मक प्राण जानो और मेरे इस अमृत आयुरूप की उपासना करो" ऐसा कहने वाले इन्द्र ने "तीन सिर वाले त्वष्ट्रा का मैंने बघ किया" इत्यादि से ज्ञात त्वष्ट्रा के बधकर्त्ता होने से, जीव रूप अपने को ही उपास्य रूप से प्रतर्दन विद्या में उपदेश किया है। इस उपक्रम के अनुसार ही "आनंद अजर अमर" इस उपसंहारात्मक वाक्य की भी व्याख्या करनी चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -636,16 +697,6 @@ An objection is raised. --That the being introduced as Indra and Prāṇa should
 निषेध्याध्याहारेण नञर्थम् आह यद् उक्तम् इति ।
 
 त्वाष्ट्र-वधादीत्यत्र आदि-शब्दे न साला-वृक-यति-प्रदानदैत्यातिसन्धान पौलोम-निरासेन्द्र-शब्दाः विवक्षिताः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated to the effect that He who is denoted by the words Indra and Prana is the Supreme Brahman, in as much as He is that same entity that is imported by the passage-" He is blissful, undecaying, and immortal."—[Kaush. Up. III. 9.],-that is not appropriate; because Indra, who is the speaker in the passages-"Know me alone."—[Kaush. Up. III. 1.] and-"I am the Prana and the omniscient self. Meditate on me as life, as immortality."—[Kaush. Up. III. 1.],-teaches Pratardana that he himself, who is made out to be of the nature of an individual self on account of his having killed Tvashtra and of having done other (such acts) as are stated in the following passage among others-namely "I killed the three-headed Tvashtra", [Kaush. Up. III. 1.], is undoubtedly the object of worship (sought after). Hence, it having been understood in the beginning (of the context) that he (Indra) is a particular individual self, the conclusion (of that context) with "He is blissful, undecaying and immortal, &c."—[Kaush. Up. III. 9.]-has (necessarily) to be interpreted in conformity with that (commencement).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि - इन्द्र प्राण शब्द " आनंद अजर अमर" से एकार्थक होने से ब्रह्म के ही बोधक हैं सो ठीक नहीं जंचता क्योंकि-- "मुझे ही प्रज्ञात्मक प्राण जानो और मेरे इस अमृत आयुरूप की उपासना करो" ऐसा कहने वाले इन्द्र ने "तीन सिर वाले त्वष्ट्रा का मैंने बघ किया" इत्यादि से ज्ञात त्वष्ट्रा के बधकर्त्ता होने से, जीव रूप अपने को ही उपास्य रूप से प्रतर्दन विद्या में उपदेश किया है। इस उपक्रम के अनुसार ही "आनंद अजर अमर" इस उपसंहारात्मक वाक्य की भी व्याख्या करनी चाहिए।
 </details>
 </details>
 
@@ -663,9 +714,12 @@ What has been stated to the effect that He who is denoted by the words Indra and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus the initial part of the section clearly refers to an individual being, the terms occurring in the concluding part ('blessed,' 'non-ageing,' 'immortal') must be interpreted so as to make them agree with what precedes.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -693,9 +747,12 @@ As thus the initial part of the section clearly refers to an individual being, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This objection the Sūtra disposes of. 'For the multitude of connexions with the Self'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -731,6 +788,14 @@ As thus the initial part of the section clearly refers to an individual being, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय का परिहार करते हुए सूत्रकार कहते हैं- आत्मा का जो संबंध है वह अध्यात्म है जो कि भूमा अर्थात् बाहुल्य बोधक है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तस्य भूमा – भूयस्त्वम् – बहुत्वमित्यर्थः।
@@ -744,11 +809,6 @@ As thus the initial part of the section clearly refers to an individual being, t
 
 पूर्वपक्ष-युक्ति-बहुत्वाद् अपि बहुतरम् इति भावः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय का परिहार करते हुए सूत्रकार कहते हैं- आत्मा का जो संबंध है वह अध्यात्म है जो कि भूमा अर्थात् बाहुल्य बोधक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -759,9 +819,22 @@ As thus the initial part of the section clearly refers to an individual being, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --i.e. the multitude of things connected with the Self as its attributes
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When it is so held, he (the Sūtrakāra) disproves (such a supposition) by saying-"Because there is here (in this context) the mention of a multitude of attributes belonging to the Inner Self." That related quality which exists in the Self is the attribute of the Inner Self. Its 'multitudinousness' is its abundance. The meaning is that it is manifold. This manifoldness of the related quality results from the manifoldness of the things which are related to the Self so as to be contained in Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मा में आधेय रूप से जो अनेक गुणों का संबंध बाहुल्य दिखलाया गया है वह परमात्मा में ही संभव हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -775,16 +848,6 @@ As thus the initial part of the section clearly refers to an individual being, t
 
 संबन्धः कीदृश इत्यत्राह - **आधेयतयेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When it is so held, he (the Sūtrakāra) disproves (such a supposition) by saying-"Because there is here (in this context) the mention of a multitude of attributes belonging to the Inner Self." That related quality which exists in the Self is the attribute of the Inner Self. Its 'multitudinousness' is its abundance. The meaning is that it is manifold. This manifoldness of the related quality results from the manifoldness of the things which are related to the Self so as to be contained in Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मा में आधेय रूप से जो अनेक गुणों का संबंध बाहुल्य दिखलाया गया है वह परमात्मा में ही संभव हो सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -794,9 +857,17 @@ When it is so held, he (the Sūtrakāra) disproves (such a supposition) by sayin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 – is possible only 'in that,' i.e. in that speaker viewed as the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this (manifoldness of attributes) is indeed possible only in relation to the Highest Self taken to be the speaker here.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -807,11 +878,6 @@ When it is so held, he (the Sūtrakāra) disproves (such a supposition) by sayin
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अस्मिन्निति पदं व्याचष्टे तच् चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this (manifoldness of attributes) is indeed possible only in relation to the Highest Self taken to be the speaker here.
 </details>
 </details>
 
@@ -836,6 +902,24 @@ And this (manifoldness of attributes) is indeed possible only in relation to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+'For, as in a car, the circumference of the wheel is placed on the spokes, and the spokes on the nave, thus are these objects placed on the subjects, and the subjects on the prāna. That prāṇa indeed is the intelligent Self, blessed, non-ageing, immortal.' The 'objects' (bhūtamātrāḥ) here are the aggregate of non-sentient things; the 'subjects' (prajñāmātrāḥ) are the sentient beings in which the objects are said to abide; when thereupon the texts says that of these subjects the being called Indra and Prāṇa is the abode, and that he is blessed, non-ageing, immortal;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, in the passage-"Just as, in a chariot, the circumference (of a wheel) is fixed to the spokes and the spokes are fixed to the nave, so also these subtle material elements (bhutamātras) are made to depend on the subtle intelligences (prajñāmātras), and the subtle intelligences are made to depend upon the Prana.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि - "रथ के आराओं में नेमि बंधा रहता है आरा नाभि में बंधे रहते हैं, वैसे ही ये भूतमात्रायें, प्रज्ञामात्राओं में बंधी रहती हैं, प्रज्ञामात्रायें प्राण में बंधी रहती हैं, वह प्राण ही प्रज्ञात्म आनंद, अजर अमृत है" यहाँ भूतमात्रा से अचेतन वस्तुओं का निर्देश करके, प्रज्ञामात्र चेतनवर्ग को उसका आधार बतलाते हुए उसके भी आधाररूप इन्द्र को ही प्राण बतलाया गया है तथा उसे ही "आनंद अजर अमर" कहा गया है।
+</details>
+</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -883,11 +967,6 @@ And this (manifoldness of attributes) is indeed possible only in relation to the
 तदानीम् अपि तद्-आधारतय चेतनाधारत्वं परस्यार्थसिद्धम् ।
 
 इति। 
-</details>
-
-<details><summary>Thibaut</summary>
-
-'For, as in a car, the circumference of the wheel is placed on the spokes, and the spokes on the nave, thus are these objects placed on the subjects, and the subjects on the prāna. That prāṇa indeed is the intelligent Self, blessed, non-ageing, immortal.' The 'objects' (bhūtamātrāḥ) here are the aggregate of non-sentient things; the 'subjects' (prajñāmātrāḥ) are the sentient beings in which the objects are said to abide; when thereupon the texts says that of these subjects the being called Indra and Prāṇa is the abode, and that he is blessed, non-ageing, immortal;
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1040,16 +1119,6 @@ And this (manifoldness of attributes) is indeed possible only in relation to the
 न च लोक-शब्दो लोकनीय-विषय-परः; देवेभ्यो लोका  
 इत्य्-अत्र विषयाणां ज्ञानतो निष्क्रमणाभावात् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, in the passage-"Just as, in a chariot, the circumference (of a wheel) is fixed to the spokes and the spokes are fixed to the nave, so also these subtle material elements (bhutamātras) are made to depend on the subtle intelligences (prajñāmātras), and the subtle intelligences are made to depend upon the Prana.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि - "रथ के आराओं में नेमि बंधा रहता है आरा नाभि में बंधे रहते हैं, वैसे ही ये भूतमात्रायें, प्रज्ञामात्राओं में बंधी रहती हैं, प्रज्ञामात्रायें प्राण में बंधी रहती हैं, वह प्राण ही प्रज्ञात्म आनंद, अजर अमृत है" यहाँ भूतमात्रा से अचेतन वस्तुओं का निर्देश करके, प्रज्ञामात्र चेतनवर्ग को उसका आधार बतलाते हुए उसके भी आधाररूप इन्द्र को ही प्राण बतलाया गया है तथा उसे ही "आनंद अजर अमर" कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1061,9 +1130,22 @@ Thus, in the passage-"Just as, in a chariot, the circumference (of a wheel) is f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 this qualification of being the abode of this Universe, with all its non-sentient and sentient beings, can belong to the highest Self only, which is other than all individual souls.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This same Prana Himself is the omniscient Self, who is blissful, undecaying, and immortal." [Kaush. Up. III. 9.], the whole collection of non-intelligent things is denoted by the word bhutamātra; then by means of the word prajñāmatra the whole series of intelligent individual selves is denoted as forming the support of those (non-intelligent things); then it is pointed out that the subject of the context denoted by the words Indra and Prana forms the support of those (intelligent individual selves) also; and (finally), it (viz. that context) teaches that that same Being is "blissful, undecaying, and immortal." The meaning is, that this quality of being the support of all the things, which consist of the intelligent and the non-intelligent entities, is appropriate only in relation to that Highest Self who is a different entity from the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् यह समस्त जड चेतनात्मक का आधार स्वरूप, जीव से विलक्षण परमात्मा का ही उपपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1176,16 +1258,6 @@ this qualification of being the abode of this Universe, with all its non-sentien
 
 तेन उपक्रमास्वारस्याद् अपि समुदाय-स्वारस्यं प्रबलम् इति फलितम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This same Prana Himself is the omniscient Self, who is blissful, undecaying, and immortal." [Kaush. Up. III. 9.], the whole collection of non-intelligent things is denoted by the word bhutamātra; then by means of the word prajñāmatra the whole series of intelligent individual selves is denoted as forming the support of those (non-intelligent things); then it is pointed out that the subject of the context denoted by the words Indra and Prana forms the support of those (intelligent individual selves) also; and (finally), it (viz. that context) teaches that that same Being is "blissful, undecaying, and immortal." The meaning is, that this quality of being the support of all the things, which consist of the intelligent and the non-intelligent entities, is appropriate only in relation to that Highest Self who is a different entity from the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् यह समस्त जड चेतनात्मक का आधार स्वरूप, जीव से विलक्षण परमात्मा का ही उपपादन किया गया है।
-</details>
 </details>
 
 #### ब्रह्मासाधारण-धर्म-भूयस्ता
@@ -1201,9 +1273,17 @@ This same Prana Himself is the omniscient Self, who is blissful, undecaying, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtra may also be explained in a somewhat different way, viz. 'there is a multitude of connexions belonging to the highest Self, i.e. of attributes special to the highest Self,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or, in the expression-"Because there is here (in this context) the mention of a multitude of attributes be longing to the Inner Self, "the attributes of the Inner Self' are those attributes which are the peculiar characteristics of the Highest Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1274,11 +1354,6 @@ The Sūtra may also be explained in a somewhat different way, viz. 'there is a m
 शरीरे ऽपि प्राणेऽन्द्रिय-मनः-प्रभृतीनां विद्यमानतया  
 तत्-प्रतिक्षेपासामर्थ्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or, in the expression-"Because there is here (in this context) the mention of a multitude of attributes be longing to the Inner Self, "the attributes of the Inner Self' are those attributes which are the peculiar characteristics of the Highest Self.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1289,9 +1364,17 @@ Or, in the expression-"Because there is here (in this context) the mention of a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in that, viz. section.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अध्यात्म संबंधभूमाह्यस्मिन्" का यह भी तात्पर्य हो सकता है कि- परमात्मा की जो असाधारण विशेषतायें हैं वह उनके अतिरिक्त किसी अन्य में संभव नहीं हैं, इस प्रकरण में उनको ही बाहुल्य बोधक भूमा शब्द से निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1304,11 +1387,6 @@ in that, viz. section.'
 "अस्मिञ्छरीरे" इति निर्देशो हीन्द्र-शरीरे ऽपि संभवति, "सद् एव सोम्येदम्" इतीदं-शब्दवत् सर्व-नाम-पदस्य साधारणत्वात् ॥
 
 प्रत्यग्-अर्थ-विषयस्योपदेशस्य पराचीन-देवता-विषयत्वम् अयुक्तम् इति चेन्न, इन्द्रस्यापि स्वात्मानं प्रति अहम् इति प्रत्यक्तया ऽवभासात् ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अध्यात्म संबंधभूमाह्यस्मिन्" का यह भी तात्पर्य हो सकता है कि- परमात्मा की जो असाधारण विशेषतायें हैं वह उनके अतिरिक्त किसी अन्य में संभव नहीं हैं, इस प्रकरण में उनको ही बाहुल्य बोधक भूमा शब्द से निर्देश किया गया है।
 </details>
 </details>
 
@@ -1326,9 +1404,22 @@ in that, viz. section.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text at first says, 'Choose thou that boon for me which thou deemest most beneficial to man ' --to which the reply is, 'Meditate on me.' Here Indra-prāṇa is represented as the object of a meditation which is to bring about Release; the object of such meditation can be none but the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Their 'multitudinousness', that is, their manifoldness is indeed found 'here', that is, in the present context. Accordingly, at the outset it is made out in the passages "You yourself choose for me that boon which you think is most beneficial to man,"—[Kaush. Up. III. 1.] and "Worship me."—[Kaush. Up. III.1.], that the Indra, who is denoted by the word Prana, is the object of that peculiar worship of the Highest Self, which forms the means for the attainment of final release.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तभी तो -- "मनुष्यों के लिए जिसे हित्तम समझते हो उसे मुझे उपदेश करो "ऐसा प्रतर्दन के कहने पर " मेरी ही उपासना करो" ऐसा परमात्मा का असाधारण, मोक्ष का साघनीभूत उपासना कर्म प्राणशब्द वाची ब्रह्म के लिए ही बतलाया गया अतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1344,16 +1435,6 @@ The text at first says, 'Choose thou that boon for me which thou deemest most be
 इति चेन्न; प्राणेन्द्रियमनआदि-संबन्धानां  
 तत्-प्रतिक्षेपासामर्थ्यात् ।  
 सौत्रवचनव्यक्तय्-अनुगुणता च न स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Their 'multitudinousness', that is, their manifoldness is indeed found 'here', that is, in the present context. Accordingly, at the outset it is made out in the passages "You yourself choose for me that boon which you think is most beneficial to man,"—[Kaush. Up. III. 1.] and "Worship me."—[Kaush. Up. III.1.], that the Indra, who is denoted by the word Prana, is the object of that peculiar worship of the Highest Self, which forms the means for the attainment of final release.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तभी तो -- "मनुष्यों के लिए जिसे हित्तम समझते हो उसे मुझे उपदेश करो "ऐसा प्रतर्दन के कहने पर " मेरी ही उपासना करो" ऐसा परमात्मा का असाधारण, मोक्ष का साघनीभूत उपासना कर्म प्राणशब्द वाची ब्रह्म के लिए ही बतलाया गया अतीत होता है।
 </details>
 </details>
 
@@ -1371,9 +1452,22 @@ Their 'multitudinousness', that is, their manifoldness is indeed found 'here', t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --'He makes him whom he wishes to lead up from these worlds do a good deed; and him whom he wishes to lead down from these worlds he makes do a bad deed.' The causality with regard to all actions which is here described is again a special attribute of the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, to be the Impeller of all activities, in accordance with the passage "He of Himself induces him, whom He wishes to lead beyond these worlds, to do work which is good; He of Himself induces him, whom He wishes to lead downwards, to do work which is not good."—[Kaush. Up. III. 9.], is also an attribute of the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा --" उन्ही से साधुकर्म कराते हैं, जिन्हे बे ऊर्ध्वगति देना चाहते हैं, जिन्हें नीचे गिराना चाहते हैं उनसे असाधु कर्म कराते हैं" इस श्रुति से ज्ञात होता है कि असाधारण सभी प्रकार के कर्म कराने की सामर्थ्य परमात्मा की ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1385,16 +1479,6 @@ Their 'multitudinousness', that is, their manifoldness is indeed found 'here', t
 
 प्राणः परमात्मेति प्रतिज्ञातमाद्यसूत्रे ।  
 द्वितीय-सूत्र-स्थेन नञा परमात्मत्वम् एव निषेध्यम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, to be the Impeller of all activities, in accordance with the passage "He of Himself induces him, whom He wishes to lead beyond these worlds, to do work which is good; He of Himself induces him, whom He wishes to lead downwards, to do work which is not good."—[Kaush. Up. III. 9.], is also an attribute of the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा --" उन्ही से साधुकर्म कराते हैं, जिन्हे बे ऊर्ध्वगति देना चाहते हैं, जिन्हें नीचे गिराना चाहते हैं उनसे असाधु कर्म कराते हैं" इस श्रुति से ज्ञात होता है कि असाधारण सभी प्रकार के कर्म कराने की सामर्थ्य परमात्मा की ही है।
 </details>
 </details>
 
@@ -1412,9 +1496,22 @@ Similarly, to be the Impeller of all activities, in accordance with the passage 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The same has to be said with regard to the attribute of being the abode of all, in the passage about the wheel and spokes, quoted above;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+So also to be the support of all, in accordance with the passage- "Just as, in a chariot, the circumference (of a wheel) is fixed to the spokes, and the spokes are fixed to the nave, so also these subtle material elements are made to depend upon the subtle intelligences, and the subtle intelligences are made to depend upon the Prana,"—[Kaush. Up. III. 9.]-is an attribute of Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा - - " जैसे कि - रथ के आरों में निमि बंधी रहती है आरे नाभि से बंधे रहते हैं, वैसे ही भूतमात्रायें, प्रज्ञासात्राओं में बंधी रहती हैं तथा प्रज्ञामात्रायें प्राण में बंधी रहती हैं। इस श्रुति से परमात्मा की सर्वाधारकता भी ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1427,16 +1524,6 @@ Similarly, to be the Impeller of all activities, in accordance with the passage 
 
 न परमात्मेति पूर्वपक्षिते, तत्-प्रतिसमाधान-परेण, परमात्मैव प्राण  
 इति प्रतिज्ञाय समर्थनीयम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-So also to be the support of all, in accordance with the passage- "Just as, in a chariot, the circumference (of a wheel) is fixed to the spokes, and the spokes are fixed to the nave, so also these subtle material elements are made to depend upon the subtle intelligences, and the subtle intelligences are made to depend upon the Prana,"—[Kaush. Up. III. 9.]-is an attribute of Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा - - " जैसे कि - रथ के आरों में निमि बंधी रहती है आरे नाभि से बंधे रहते हैं, वैसे ही भूतमात्रायें, प्रज्ञासात्राओं में बंधी रहती हैं तथा प्रज्ञामात्रायें प्राण में बंधी रहती हैं। इस श्रुति से परमात्मा की सर्वाधारकता भी ज्ञात होती है।
 </details>
 </details>
 
@@ -1451,9 +1538,17 @@ So also to be the support of all, in accordance with the passage- "Just as, in a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and with regard to the attributes of bliss, absence of old age and immortality, referred to in another passage quoted before.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा - " वही प्राण, प्रज्ञात्मा, आनन्द अजर और अमर है" इत्यादि भी परमात्मा के ही धर्म निश्चित होते हैं। "यही लोकाधिपति यही सर्वेश्वर हैं" इत्यादि विशेषतायें भी परमात्मा में ही संभव हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1482,11 +1577,6 @@ and with regard to the attributes of bliss, absence of old age and immortality, 
 
 "इदि परमैश्वर्ये" इत्यादि-प्रकृति-प्रत्यय-विभागेन परमात्म-परत्वमिन्द्रादि-शब्दानाम् अयुक्तम्; त्वाष्ट्र-वधादि-लिङ्ग-निर्वाहानुपपत्तेः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा - " वही प्राण, प्रज्ञात्मा, आनन्द अजर और अमर है" इत्यादि भी परमात्मा के ही धर्म निश्चित होते हैं। "यही लोकाधिपति यही सर्वेश्वर हैं" इत्यादि विशेषतायें भी परमात्मा में ही संभव हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1498,9 +1588,17 @@ and with regard to the attributes of bliss, absence of old age and immortality, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Also the attributes of being 'the ruler of the worlds, the lord of all,' can belong to the highest Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly again those attributes, which are found mentioned in the passage-- "This same Prana Himself is the omniscient Self who is blissful, undecaying and immortal."—[Kaush. Up. III. 9.], belong to that Supreme Self Himself. And these (attributes) also, namely, that "He is the Lord of all the worlds" and that "He is the Lord of all"—[Kaush. Up. III. 9.],-are possible only in relation to the Supreme Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1515,11 +1613,6 @@ Also the attributes of being 'the ruler of the worlds, the lord of all,' can bel
 
 पूर्वपक्ष-युक्तेः कः परिहार इत्य् अपेक्षायां सूत्रावतार इत्य् अर्थः ॥ 30 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly again those attributes, which are found mentioned in the passage-- "This same Prana Himself is the omniscient Self who is blissful, undecaying and immortal."—[Kaush. Up. III. 9.], belong to that Supreme Self Himself. And these (attributes) also, namely, that "He is the Lord of all the worlds" and that "He is the Lord of all"—[Kaush. Up. III. 9.],-are possible only in relation to the Supreme Self.
-</details>
 </details>
 
 #### निगमनम्
@@ -1532,17 +1625,14 @@ Similarly again those attributes, which are found mentioned in the passage-- "Th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The conclusion therefore is that the being called Indra and Prāṇa is none other but the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदेवमध्यात्मसम्बन्धभूम्नोऽत्र विद्यमानत्वात्परमात्मैवात्रेन्द्रप्राणशब्दनिर्दिष्टः॥३०॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Consequently, in as much as the attributes of the Supreme Self are here abundantly mentioned, it is the Supreme Self Himself who is denoted by the words Indra and Prana here.
 </details>
@@ -1550,6 +1640,12 @@ Consequently, in as much as the attributes of the Supreme Self are here abundant
 <details><summary>ललित-कृष्णः</summary>
 
 इन सब से निश्चित होता है कि अध्यात्म संबंध बोधक भूमा परमात्मा ही, उक्त प्रसंग में इन्द्र और प्राण शब्द से निर्दिष्ट है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदेवमध्यात्मसम्बन्धभूम्नोऽत्र विद्यमानत्वात्परमात्मैवात्रेन्द्रप्राणशब्दनिर्दिष्टः॥३०॥
 </details>
 </details>
 
@@ -1563,9 +1659,22 @@ Consequently, in as much as the attributes of the Supreme Self are here abundant
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But how then can Indra, who is known to be an individual person only, enjoin meditation on himself?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To point out how under such a circumstance it becomes appropriate for Indra, who is well known to be of the nature of an individual self, to teach that he himself is the object of worship, he (the Sūtrakāra) says:-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुनः संशय करते हैं कि-- यदि इन्द्र, जीवविशेष है तो फिर उसने अपनी उपासना का उपदेश कैसे दिया ? उस पर कहते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1578,16 +1687,6 @@ Consequently, in as much as the attributes of the Supreme Self are here abundant
 शास्त्र-दृष्ट्या तूपदेशो वाम देववत् ॥  
 कीदृश उपदेश इत्यत्राह - **प्रज्ञातेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To point out how under such a circumstance it becomes appropriate for Indra, who is well known to be of the nature of an individual self, to teach that he himself is the object of worship, he (the Sūtrakāra) says:-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुनः संशय करते हैं कि-- यदि इन्द्र, जीवविशेष है तो फिर उसने अपनी उपासना का उपदेश कैसे दिया ? उस पर कहते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1597,9 +1696,12 @@ To point out how under such a circumstance it becomes appropriate for Indra, who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --To this question the next Sūtra replies.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1615,21 +1717,24 @@ To point out how under such a circumstance it becomes appropriate for Indra, who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 31\. The instruction (given by Indra about himself) (is possible) through insight based on Scripture, as in the case of Vāmadeva.
 </details>
 
-<details><summary>मूलम्</summary>
-
-३१. शास्त्रदृष्ट्या तूपदेशो वामदेववत् ॥ १-१-३१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 31. Śāstradṛiṣhṭyā tūpadeśo Vāmadevavat.**
 
 And the teaching (in the context) is, as in the case of Vamadeva, in accordance with the view found in the scripture.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+३१. शास्त्रदृष्ट्या तूपदेशो वामदेववत् ॥ १-१-३१ ॥
 </details>
 </details>
 
@@ -1649,9 +1754,17 @@ And the teaching (in the context) is, as in the case of Vamadeva, in accordance 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The instruction which, in the passages quoted, Indra gives as to the object of meditation, i.e. Brahman constituting his Self, is not based on such an insight into his own nature as is established by other means of proof, but on an intuition of his own Self, mediated by Scripture.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रसिद्ध जीव विशेष इन्द्र ने "मुझे ही जानो" मेरी ही उगमना करो" इत्यादि में जो अपने को ही उपास्य बतलाया है वह, शास्त्रोपदिष्ट आत्म दर्शन के भाव से कहा है। अन्य प्रमाणों में जो जीवात्म चिन्तन की बात है, उस भाव से नहीं कहा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1671,11 +1784,6 @@ The instruction which, in the passages quoted, Indra gives as to the object of m
 तन्-मूल-योगेन चात्मानुभवे परमात्म-पर्यन्ततया प्रकाश इति भावः ।
 
 न हि प्रमाण-विशेषेण अन्यत् प्रमेयम् अन्यद् भवति; तच् च शास्त्रं किम् इत्य् अत्राह एतद् उक्तम् इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रसिद्ध जीव विशेष इन्द्र ने "मुझे ही जानो" मेरी ही उगमना करो" इत्यादि में जो अपने को ही उपास्य बतलाया है वह, शास्त्रोपदिष्ट आत्म दर्शन के भाव से कहा है। अन्य प्रमाणों में जो जीवात्म चिन्तन की बात है, उस भाव से नहीं कहा है।
 </details>
 </details>
 
@@ -1712,9 +1820,22 @@ The instruction which, in the passages quoted, Indra gives as to the object of m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Having entered into them with this living Self let me evolve names and forms' (Cḥ. Up. VI, 3, 2); 'In it all that exists has its Self (Cḥ. Up.VI, 8, 7); Entered within, the ruler of creatures, the Self of all' (Taitt. Ar. III, 21); 'He who dwelling in the Self is different from the Self,' &c. (Br̥. Up. III, 7, 22) --from these and similar texts Indra has learned that the highest Self has the indiviual souls for its body, and that hence words such as 'I' and 'thou,' which denote individual beings, extend in their connotation up to the highest Self; when, therefore, he says, 'Know me only', and 'Meditate on me', he really means to teach that the highest Self, of which his own individual person is the body, is the proper object of meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This teaching, which, in the statements--" Know me alone"—[Kaush. Up. III.1.] and-"Worship me"—[Kaush. Up. III. 1.], is given to the effect that his own self is the Brahman who has to be worshipped, is not derived from that self-knowledge which is obtained from other means of proof (than the scripture); but, on the other hand, it is the result of the self-knowledge which is derived from the scripture itself. What is said is this:-In accordance with the following and other similar passages, namely, "Entering in along with this individual self, which is (also) the same as Myself, I evolve the differentiations of name and form [hand. Up. VI. 3. 2.], "All this has That for its Self."—[Chhānd. Up. VI.8.7.], "He who has entered within is the ruler of all things that are born, and is the Self of all."—[Taitt. Ar. III. 21.], "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, and who internally rules the self, &c."—[Madh. Bṛih. Up. III. 7. 22.], "He is the internal Self of all beings, He is devoid of sin, He is the Divine Lord, He is the One Nārāyaṇa."—[Sub. Up. VII.1.], he (i.e. Indra) had in mind. that the Supreme Self owns the individual selves as His body, and knew also that the words I, thou, and others, which denote individual selves, include the Supreme Self Himself within their import; and thereafter, by means of the scriptural statements "Know me alone"—[Kaush. Up. III. 1.] and-"Worship me "—[Kaush. Up. III. 1.] he taught that none other than the Supreme Self who has (Indra) himself for His body forms the object of worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कहने का तात्पर्य यह है कि इस जीव में स्वयं प्रविष्ट होकर नामरूप का विस्तार करूँगा" ये सारा जगत परमात्मा रूप ही है" प्राणिमात्र का आत्मा, अन्तः करण में विराज कर संयमन करता है"- जो कि जीवात्मा से भिन्न है, जीवात्मा जिसे नहीं जानता, आत्मा उसका शरीर है जो कि आत्मा में रहकर आत्मा का सयमन करता है" -- यही प्राणिमात्र के अन्तर्यामी निष्पाप दिव्य देव एक नारायण हैं" इत्यादि शास्त्र वाक्यों से जीवात्मा रूप शरीर वाले परमात्मा को जानकर, जीवात्मवाची अहं त्वं आदि शब्दों की अंतिम सीमा परमात्मा ही है, ऐसा समझकर "मुझे ही जानो" मेरी ही उपासना करो" इत्यादि में अपने आत्मा के शरीरी परमात्मा का उपास्यरूप से उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1736,16 +1857,6 @@ The instruction which, in the passages quoted, Indra gives as to the object of m
 उपदिदेशेत्यन्तेन शास्त्र-दृष्टया तूपदेश इत्य् अंशो व्याख्यातः ।
 
 वाम-देववदित्यंशं व्याचष्टे - **यथेति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This teaching, which, in the statements--" Know me alone"—[Kaush. Up. III.1.] and-"Worship me"—[Kaush. Up. III. 1.], is given to the effect that his own self is the Brahman who has to be worshipped, is not derived from that self-knowledge which is obtained from other means of proof (than the scripture); but, on the other hand, it is the result of the self-knowledge which is derived from the scripture itself. What is said is this:-In accordance with the following and other similar passages, namely, "Entering in along with this individual self, which is (also) the same as Myself, I evolve the differentiations of name and form [hand. Up. VI. 3. 2.], "All this has That for its Self."—[Chhānd. Up. VI.8.7.], "He who has entered within is the ruler of all things that are born, and is the Self of all."—[Taitt. Ar. III. 21.], "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, and who internally rules the self, &c."—[Madh. Bṛih. Up. III. 7. 22.], "He is the internal Self of all beings, He is devoid of sin, He is the Divine Lord, He is the One Nārāyaṇa."—[Sub. Up. VII.1.], he (i.e. Indra) had in mind. that the Supreme Self owns the individual selves as His body, and knew also that the words I, thou, and others, which denote individual selves, include the Supreme Self Himself within their import; and thereafter, by means of the scriptural statements "Know me alone"—[Kaush. Up. III. 1.] and-"Worship me "—[Kaush. Up. III. 1.] he taught that none other than the Supreme Self who has (Indra) himself for His body forms the object of worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कहने का तात्पर्य यह है कि इस जीव में स्वयं प्रविष्ट होकर नामरूप का विस्तार करूँगा" ये सारा जगत परमात्मा रूप ही है" प्राणिमात्र का आत्मा, अन्तः करण में विराज कर संयमन करता है"- जो कि जीवात्मा से भिन्न है, जीवात्मा जिसे नहीं जानता, आत्मा उसका शरीर है जो कि आत्मा में रहकर आत्मा का सयमन करता है" -- यही प्राणिमात्र के अन्तर्यामी निष्पाप दिव्य देव एक नारायण हैं" इत्यादि शास्त्र वाक्यों से जीवात्मा रूप शरीर वाले परमात्मा को जानकर, जीवात्मवाची अहं त्वं आदि शब्दों की अंतिम सीमा परमात्मा ही है, ऐसा समझकर "मुझे ही जानो" मेरी ही उपासना करो" इत्यादि में अपने आत्मा के शरीरी परमात्मा का उपास्यरूप से उपदेश दिया गया है।
 </details>
 </details>
 
@@ -1770,9 +1881,22 @@ This teaching, which, in the statements--" Know me alone"—[Kaush. Up. III.1.] 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'As in the case of Vāmadeva.' As the R̥shi Vāmadeva perceiving that Brahman is the inner Self of all, that all things constitute its body, and that the meaning of words denoting a body extends up to the principle embodied, denotes with the word 'I' the highest Brahman to which he himself stands in the relation of a body, and then predicates of this 'I' Manu Sūrya and other beings --'Seeing this the R̥shi. Vāmadeva understood, I am Manu, I am Sūrya' (Br̥. Up. I, 4, 10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As in the case of Vāmadeva." That is, Vāmadeva realised that the Highest Brahman forms the internal Self of all things and that all things form His body, and that those words which denote material embodiments include the embodied in their import; and then he indicated the Highest Brahman who has himself (i.e. Vamadeva) for His body by the word 'I'; and (lastly) he taught, with the help of a grammatical equation with that ('I'), that he (himself) was Manu, the sun, &c., in the following and other passages:-"After seeing this (Brahman), the sage Vamadeva experienced I have become Manu and the sun also."—[Bṛih. Up. I. 4. 10.], "I am the sage and seer Kakshivat." [R. V. IV. 26. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि वामदेव ऋषि ने परब्रह्म को सर्वान्तर्यामी जीवात्मा का शरीरी कहा है- शरीरवाची शब्दों की अंतिम सीमा जानकर, आत्मशरीरी परब्रह्म की ओर लक्ष्य करके उन्होंने "अहं" शब्द से सूर्य मनु आदि का समानाधिकरण बतलाया है। उन्होंने प्रसिद्ध ब्रह्म तत्व का उपदेश करते हुए कहा कि-- " मैं ही सूर्य और मनु हुआ और मैं ही कक्षीवान् ऋषि हूं" इत्यादि। ऐसे ही प्रह्लाद ने भी कहा था "अनंत ब्रह्म सर्वगत हैं, मैं भी उन्हीं में स्थित हूं, मुझसे ही सारा जगत हुआ है। "
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1784,16 +1908,6 @@ This teaching, which, in the statements--" Know me alone"—[Kaush. Up. III.1.] 
 
 शरीरिणि पर्यवसानं पश्यन्नित्यन्तेन  
 तद्धैतत्पश्यन् इत्य् एतत् व्याख्यातम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As in the case of Vāmadeva." That is, Vāmadeva realised that the Highest Brahman forms the internal Self of all things and that all things form His body, and that those words which denote material embodiments include the embodied in their import; and then he indicated the Highest Brahman who has himself (i.e. Vamadeva) for His body by the word 'I'; and (lastly) he taught, with the help of a grammatical equation with that ('I'), that he (himself) was Manu, the sun, &c., in the following and other passages:-"After seeing this (Brahman), the sage Vamadeva experienced I have become Manu and the sun also."—[Bṛih. Up. I. 4. 10.], "I am the sage and seer Kakshivat." [R. V. IV. 26. 1.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि वामदेव ऋषि ने परब्रह्म को सर्वान्तर्यामी जीवात्मा का शरीरी कहा है- शरीरवाची शब्दों की अंतिम सीमा जानकर, आत्मशरीरी परब्रह्म की ओर लक्ष्य करके उन्होंने "अहं" शब्द से सूर्य मनु आदि का समानाधिकरण बतलाया है। उन्होंने प्रसिद्ध ब्रह्म तत्व का उपदेश करते हुए कहा कि-- " मैं ही सूर्य और मनु हुआ और मैं ही कक्षीवान् ऋषि हूं" इत्यादि। ऐसे ही प्रह्लाद ने भी कहा था "अनंत ब्रह्म सर्वगत हैं, मैं भी उन्हीं में स्थित हूं, मुझसे ही सारा जगत हुआ है। "
 </details>
 </details>
 
@@ -1811,10 +1925,13 @@ This teaching, which, in the statements--" Know me alone"—[Kaush. Up. III.1.] 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly Prahlāda says, 'As the Infinite one abides within all, he constitutes my "I" also;
 all is from me, I am all, within me is all.' (Vi. Pu. I, 19, 85.)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1838,9 +1955,24 @@ all is from me, I am all, within me is all.' (Vi. Pu. I, 19, 85.)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra states, in reply to an objection, the reason why, in the section under discussion, terms denoting the individual soul, and others denoting non-sentient things are applied to Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And Prahlada also says the same thing thus:-"Since the Infinite One exists in all things, I am also none other than He; all things proceed from me, I am all things and all things exist in me who am eternal." [V. P. I. 19. 85.].
+
+After previously stating an objection (that may be raised against his position), he (the Sūtrakāra) gives below the reason why, in this context, the words that denote the individual self and denote also certain non-intelligent things (such as the prana or the principal vital air) are used to denote the Highest Brahman who forms the object of worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में जौव वाची शब्दों तथा अचि विशेषाभिधायि शब्दों द्वारा उपास्य ब्रह्म का उपदेश दिया गया है, इसी तथ्य को शंका समाधान पूर्वक पुनः कहते हैं--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1865,18 +1997,6 @@ The next Sūtra states, in reply to an objection, the reason why, in the section
 
 तत् चोद्य-रूपेण पृष्टवान् इत्य्-अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And Prahlada also says the same thing thus:-"Since the Infinite One exists in all things, I am also none other than He; all things proceed from me, I am all things and all things exist in me who am eternal." [V. P. I. 19. 85.].
-
-After previously stating an objection (that may be raised against his position), he (the Sūtrakāra) gives below the reason why, in this context, the words that denote the individual self and denote also certain non-intelligent things (such as the prana or the principal vital air) are used to denote the Highest Brahman who forms the object of worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में जौव वाची शब्दों तथा अचि विशेषाभिधायि शब्दों द्वारा उपास्य ब्रह्म का उपदेश दिया गया है, इसी तथ्य को शंका समाधान पूर्वक पुनः कहते हैं--
-</details>
 </details>
 
 ### जीव–मुख्य-प्राण-लिङ्गानि?
@@ -1888,9 +2008,21 @@ After previously stating an objection (that may be raised against his position),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 32\. If it be said (that Brahman is not meant) on account of characteristic marks of the individual soul and the chief vital air; we say no, on account of the threefoldness of meditation; on account of (such threefold meditation) being met (in other texts also); and on account of (such threefold meditation) being appropriate here (also).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 32. Jīvamukhyaprāṇaliṅgānneti chennopāsātraividhyādāśritatvādiha tadyogāt.**
+
+If it be said that, on account of the characteristics of the individual self and of the principal vital air (being mentioned in the context), there is no (reference to theAdhik. X1. Sut. 32.] SRI-BHASHYA.
+
+Brahman here at all, it is replied that) it cannot be (right to say) so; because the worship (of the Brahman) has a threefold nature; because (elsewhere) this (threefold nature of His worship) is taken for granted; and because here (i.e. in the present context also) that (same kind of worship) may be appropriately referred to.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1910,15 +2042,6 @@ After previously stating an objection (that may be raised against his position),
 मुख्य-शब्दः इन्द्रियादि-व्यावृत्त्य्-अर्थः ।  
 नञो निषेध्या-काङ्क्षायामनतिविप्रकृष्टं  
 सौत्र-पदम् अध्याहृतम् अध्यात्मेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 32. Jīvamukhyaprāṇaliṅgānneti chennopāsātraividhyādāśritatvādiha tadyogāt.**
-
-If it be said that, on account of the characteristics of the individual self and of the principal vital air (being mentioned in the context), there is no (reference to theAdhik. X1. Sut. 32.] SRI-BHASHYA.
-
-Brahman here at all, it is replied that) it cannot be (right to say) so; because the worship (of the Brahman) has a threefold nature; because (elsewhere) this (threefold nature of His worship) is taken for granted; and because here (i.e. in the present context also) that (same kind of worship) may be appropriately referred to.
 </details>
 </details>
 
@@ -1944,16 +2067,13 @@ Brahman here at all, it is replied that) it cannot be (right to say) so; because
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An objection is raised. 'Let none try to find out what speech is, let him know the speaker'; 'I slew the three-headed son of Tvash_tri_; I delivered the Arunmukhas, the devotees, to the wolves'; these passages state characteristic marks of an individual soul (viz. the god Indra). --'As long as Prāṇa dwells in this body, so long there is life'; 'Prāṇa alone is the conscious Self, and having laid hold of this body, it makes it rise up.' --These passages again mention characteristic attributes of the chief vital air. Hence there is here no 'multitude of attributes belonging to the Self.' </details>
 
-<details><summary>मूलम्</summary>
-
-न वाचं विजिज्ञासीत वक्तारं विद्यात् (कौ.१.८), त्रिशीर्षाणं त्वाष्ट्रमहनम् अरुन्मुखान्यतीन् सालावृकेभ्यः प्रायच्छम् (कौषी ३.१) इत्यादिजीवलिङ्गात्, यावदस्मिन् शरीरे प्राणो वसति तावदायुः (कौ.३.१) अथ खलु प्राण एव प्रज्ञात्मेदं शरीरं परिगृह्योत्थापयति (कौ.३.१) इति मुख्यप्राणलिङ्गाच्च नाध्यात्मसम्बन्धभूमा
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The characteristics of the individual self are mentioned in the following and other passages:-"Let no man specially desire to know what speech is, let him understand who the speaker is."—[Kaush. Up. III. 8.]; "I killed the three-headed Tvashtra; I handed over the devotees, (named) Arunmukhas to the wolves."—[Kaush. Up. III. 1.]. The characteristics of the principal vital air are given in the following passages:-"So long as the prana dwells in this body, so long surely there is life."—[Kaush. Up. III. 1.]; "Now indeed the sentient prana, firmly taking hold of this body, makes it rise up."—[Kaush. Up. III. 2.]. If it be said that, in consequence, there is here (i.e. in this context) no mention (really) of a multitude of attributes belonging to the Inner Self, (it is replied that) it cannot be so for this reason, namely, that the worship (of the Brahman) has a threefold nature.
 </details>
@@ -1961,6 +2081,12 @@ The characteristics of the individual self are mentioned in the following and ot
 <details><summary>ललित-कृष्णः</summary>
 
 " वाक्य विषयक जिज्ञासा मत करो वाचक को जानने की चेष्टा करो" तीन शिर वाले, त्वष्टा के पुत्र विश्वरूप को मारा " वेदानभिज्ञ यतियों को गृहपालित कुत्तों की तरह दिया" इत्यादि जीववाची प्रमाणों तथा " इस शरीर में जब तक प्राण रहते हैं तभी तक शरीर की आयु होती है प्रज्ञात्मक प्राण ही शरीर को सहारा देकर उठाता है" इत्यादि मुख्य प्राण वाची प्रमाणों से सिद्ध होता है कि अध्यात्म सम्बन्धी बाहुल्य ही शास्त्रों का अभिधेय नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न वाचं विजिज्ञासीत वक्तारं विद्यात् (कौ.१.८), त्रिशीर्षाणं त्वाष्ट्रमहनम् अरुन्मुखान्यतीन् सालावृकेभ्यः प्रायच्छम् (कौषी ३.१) इत्यादिजीवलिङ्गात्, यावदस्मिन् शरीरे प्राणो वसति तावदायुः (कौ.३.१) अथ खलु प्राण एव प्रज्ञात्मेदं शरीरं परिगृह्योत्थापयति (कौ.३.१) इति मुख्यप्राणलिङ्गाच्च नाध्यात्मसम्बन्धभूमा
 </details>
 </details>
 
@@ -1979,9 +2105,22 @@ The characteristics of the individual self are mentioned in the following and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The latter part of the Sūtra refutes this objection. The highest Self is called by these different terms in order to teach threefoldness of devout meditation; viz. meditation on Brahman in itself as the cause of the entire world; on Brahman as having for its body the totality of enjoying (individual) souls; and on Brahman as having for its body the objects and means of enjoyment.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The denotation (of the Brahman) by means of certain particular words (in this context) is meant to teach the threefold nature of (His) worship. The meaning is that it is meant to serve the object of teaching the three kinds of continued meditation (in relation to the Brahman), namely, the continued' meditation of the Brahman as forming the only cause of all the worlds in accordance with His own essential nature; the continued meditation (of the Brahman) as having the whole series of enjoyers (or the individual selves) for His body; and the continued meditation (of the Brahman) as having the enjoyable (material) things and the auxiliary (material) helps to enjoyment for His body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त कथन उपयुक्त नहीं है—क्योंकि शास्त्रों में तीन प्रकार की उपासना बतलाई गई है (१) निखिल कारण स्वरूप ब्रह्म का उसके रूप में ही अनुसंधान (२) भोक्ता शरीरक जीवात्मा का अनुसंधान (३) भोग्य शरीर का अनुसंधान। अर्थात् तीन प्रकार के अनुसंधानों का उपदेश मिलता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2000,16 +2139,6 @@ The characteristics of the individual self are mentioned in the following and ot
 
 त्रिविधानुसन्धानस्य प्रमाण-मूलत्वे सिद्धे ह्ययं निर्वाह उपपन्नः स्याद् इति शङ्कायाम्, आश्रितत्वाद् इत्य् एतद् व्याचष्टे तद् इदम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The denotation (of the Brahman) by means of certain particular words (in this context) is meant to teach the threefold nature of (His) worship. The meaning is that it is meant to serve the object of teaching the three kinds of continued meditation (in relation to the Brahman), namely, the continued' meditation of the Brahman as forming the only cause of all the worlds in accordance with His own essential nature; the continued meditation (of the Brahman) as having the whole series of enjoyers (or the individual selves) for His body; and the continued meditation (of the Brahman) as having the enjoyable (material) things and the auxiliary (material) helps to enjoyment for His body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त कथन उपयुक्त नहीं है—क्योंकि शास्त्रों में तीन प्रकार की उपासना बतलाई गई है (१) निखिल कारण स्वरूप ब्रह्म का उसके रूप में ही अनुसंधान (२) भोक्ता शरीरक जीवात्मा का अनुसंधान (३) भोग्य शरीर का अनुसंधान। अर्थात् तीन प्रकार के अनुसंधानों का उपदेश मिलता है।
-</details>
 </details>
 
 ### अन्यत्राश्रितता
@@ -2022,19 +2151,22 @@ The denotation (of the Brahman) by means of certain particular words (in this co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This threefold meditation on Brahman, moreover, is met with also in other chapters of the sacred text. 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This same threefold continued meditation of the Brahman is taken for granted in other (scriptural) contexts also.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदिदं त्रिविधं ब्रह्मानुसन्धानं प्रकरणान्तरेष्वप्याश्रितं 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This same threefold continued meditation of the Brahman is taken for granted in other (scriptural) contexts also.
 </details>
 </details>
 
@@ -2048,9 +2180,17 @@ This same threefold continued meditation of the Brahman is taken for granted in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Passages such as 'The True, knowledge, infinite is Brahman,' 'Bliss is Brahman,' dwell on Brahman in itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following and other passages, namely, "The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II.1.1.]-and "The Brahman is bliss."—[Taitt. Up. III. 6. 1.], the continued meditation (of the Brahman) as He is in His own essential nature (is taken for granted).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2063,11 +2203,6 @@ Passages such as 'The True, knowledge, infinite is Brahman,' 'Bliss is Brahman,'
 कुत्रेत्यपेक्षायां प्रकरणान्तरेष्व् अपीत्य्-उक्तम् ।
 
 आश्रितम् - प्रतिपन्नम् इत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following and other passages, namely, "The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II.1.1.]-and "The Brahman is bliss."—[Taitt. Up. III. 6. 1.], the continued meditation (of the Brahman) as He is in His own essential nature (is taken for granted).
 </details>
 </details>
 
@@ -2088,9 +2223,22 @@ In the following and other passages, namely, "The Brahman is Existence, Knowledg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Passages again such as 'Having created that he entered into it. Having entered it he became _sat_ and _tyat_, defined and undefined,' &c. (Taitt. Up. II, 6), represent Brahman as having for its body the individual souls and inanimate nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following and other passages, namely, -"Having created it, He entered into it; having entered into it, He became the sat and the tyat, the defined and the undefined, the possessor of a home and the homeless one, the intelligent thing and the non-intelligent thing. While being the unchangeable individual self (satya) and the changeable matter, He has (nevertheless) remained true to His own nature." [Taitt. Up. 11. 6. 1.],-the continued meditation (of the Brahman) as having the enjoyers (or the individual selves) for His body and also as having the enjoyable (material) things and the (material) auxiliaries of enjoyment for His body, (is taken for granted). The meaning is that here, that is, in the (present) context also, this threefold meditation of the Brahman is appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त तीनों प्रकार के अनुसंधानों का वर्णन विभिन्न श्रुतियो में मिलता है -- "ब्रह्म सत्य ज्ञान अनंत स्वरूप है "ब्रह्म आनन्द स्वरूप है" इत्यादि श्रुतियों में स्वरूपानुसंधान का निर्देश है। " उसकी रचना करके उसी में प्रविष्ट हो गए, उसमें प्रविष्ट होकर सत् और त्यत् ( परोक्ष अपरोक्ष) निक्क्त और अनिरुक्त (वाच्य और अनिर्वाच्य) निलयन और अनिलयन (मश्रित और अनाश्रित) विज्ञान और अविज्ञान (चेतन और जड़) सत्य और असत्य हुये " इत्यादि श्रुति, भोक्ता जीव और भोग्य शरीर के रूप में अनुसंधान का उपदेश देती है। इस इन्द्र प्रणादि प्रकरण में भी त्रिविध ब्रह्मानुसधान का ही उपदेश है, ऐसा मानना चाहिये।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2166,16 +2314,6 @@ Passages again such as 'Having created that he entered into it. Having entered i
 त्रिविधोपासन–पर-श्रुत्य्-अन्तरार्थ-विशदीकार-हेतुत्वाद् आनन्द-वल्ली-वाक्यम् इहोदाहृतम् ।  
 अन्यत् त्व् अभिप्रेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following and other passages, namely, -"Having created it, He entered into it; having entered into it, He became the sat and the tyat, the defined and the undefined, the possessor of a home and the homeless one, the intelligent thing and the non-intelligent thing. While being the unchangeable individual self (satya) and the changeable matter, He has (nevertheless) remained true to His own nature." [Taitt. Up. 11. 6. 1.],-the continued meditation (of the Brahman) as having the enjoyers (or the individual selves) for His body and also as having the enjoyable (material) things and the (material) auxiliaries of enjoyment for His body, (is taken for granted). The meaning is that here, that is, in the (present) context also, this threefold meditation of the Brahman is appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त तीनों प्रकार के अनुसंधानों का वर्णन विभिन्न श्रुतियो में मिलता है -- "ब्रह्म सत्य ज्ञान अनंत स्वरूप है "ब्रह्म आनन्द स्वरूप है" इत्यादि श्रुतियों में स्वरूपानुसंधान का निर्देश है। " उसकी रचना करके उसी में प्रविष्ट हो गए, उसमें प्रविष्ट होकर सत् और त्यत् ( परोक्ष अपरोक्ष) निक्क्त और अनिरुक्त (वाच्य और अनिर्वाच्य) निलयन और अनिलयन (मश्रित और अनाश्रित) विज्ञान और अविज्ञान (चेतन और जड़) सत्य और असत्य हुये " इत्यादि श्रुति, भोक्ता जीव और भोग्य शरीर के रूप में अनुसंधान का उपदेश देती है। इस इन्द्र प्रणादि प्रकरण में भी त्रिविध ब्रह्मानुसधान का ही उपदेश है, ऐसा मानना चाहिये।
-</details>
 </details>
 
 ### इहापि
@@ -2188,9 +2326,12 @@ In the following and other passages, namely, -"Having created it, He entered int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence, in the chapter under discussion also, this threefold view of Brahman is quite appropriate.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2223,9 +2364,24 @@ Hence, in the chapter under discussion also, this threefold view of Brahman is q
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where to particular individual beings such as Hiraṇyagarbha, and so on, or to particular inanimate things such as prakr̥ti, and so on, there are attributed qualities especially belonging – to the highest Self; or where with words denoting such persons and things there are co-ordinated terms denoting the highest Self,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this: Wherever particular individual selves from the four-faced Brahma downwards and particular nonintelligent things from the prakriti downwards are found mentioned in association with the peculiarly characteristic attributes of the Supreme Self, or wherever the words denoting them (i.e. those intelligent individual selves and those non-intelligent things) are seen to be grammatically equated with the words denoting the Supreme Self;- in all such cases, what is intended to be taught is the continued meditation of the Brahman as forming the Inner Self of those particular intelligent and non-intelligent entities.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रथम पाद समाप्त।
+
+कहने का तात्पर्य यह है कि - जहाँ परमात्मा की असाधारण विशेषताओं के साथ हिरण्यगर्भ आदि विशिष्ट जीवों का अथवा प्रकृति आदि विशिष्ट अचेतनों का योग दिखलाई देता है अथवा हिरण्यगर्भ आदि विशिष्ट जीवों के वाचक या प्रकृति आदि शरीर वाचक शब्दों का, परमात्म सम्बन्धी शब्दों के साथ सामानाधिकरण्य दिखलाया गया है, उससे समझना चाहिए कि परमात्मा के इन दोनों जड़ और चेतन रूपों के त्मानुसंधान का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2253,18 +2409,6 @@ Where to particular individual beings such as Hiraṇyagarbha, and so on, or to 
 अनन्य-परेण नारायणानुवाकेन सर्व-विद्यासूपास्यो नारायण एवेति निर्णीतत्वाद् इन्द्राद्य्-उपासने ऽपि तद् अन्तर्यामी नारायण एवोपास्य इति भावः ।  
 पाशुपताधिकरणे तथा ऽनुवदिष्यमाणत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this: Wherever particular individual selves from the four-faced Brahma downwards and particular nonintelligent things from the prakriti downwards are found mentioned in association with the peculiarly characteristic attributes of the Supreme Self, or wherever the words denoting them (i.e. those intelligent individual selves and those non-intelligent things) are seen to be grammatically equated with the words denoting the Supreme Self;- in all such cases, what is intended to be taught is the continued meditation of the Brahman as forming the Inner Self of those particular intelligent and non-intelligent entities.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रथम पाद समाप्त।
-
-कहने का तात्पर्य यह है कि - जहाँ परमात्मा की असाधारण विशेषताओं के साथ हिरण्यगर्भ आदि विशिष्ट जीवों का अथवा प्रकृति आदि विशिष्ट अचेतनों का योग दिखलाई देता है अथवा हिरण्यगर्भ आदि विशिष्ट जीवों के वाचक या प्रकृति आदि शरीर वाचक शब्दों का, परमात्म सम्बन्धी शब्दों के साथ सामानाधिकरण्य दिखलाया गया है, उससे समझना चाहिए कि परमात्मा के इन दोनों जड़ और चेतन रूपों के त्मानुसंधान का प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2275,9 +2419,12 @@ What is said is this: Wherever particular individual selves from the four-faced 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the intention of the texts is to convey the idea of the highest Self being the inner Self of all such persons and things.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2302,9 +2449,22 @@ the intention of the texts is to convey the idea of the highest Self being the i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The settled conclusion, therefore, is that the being designated as Indra and Prāṇa is other than an individual soul, viz. the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, it is an established conclusion that he who is denoted by the words Indra and Prana here (i.e. in the context under reference) is the Supreme Self Himself, who is a different entity from the individual selves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि उक्त प्रकरण में भी, जीव से विलक्षण परमात्मा का ही, इन्द्र प्राण आदि शब्दों से प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2386,16 +2546,6 @@ the intention of the texts is to convey the idea of the highest Self being the i
 
 अतो यथोक्तम् एव उपासा-त्रैविध्यम् इति सिद्धम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, it is an established conclusion that he who is denoted by the words Indra and Prana here (i.e. in the context under reference) is the Supreme Self Himself, who is a different entity from the individual selves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि उक्त प्रकरण में भी, जीव से विलक्षण परमात्मा का ही, इन्द्र प्राण आदि शब्दों से प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2433,16 +2583,19 @@ Consequently, it is an established conclusion that he who is denoted by the word
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+CHAPTER I
+</details>
+</details>
+
 <!-- TRANSLATION-SKIPPED -->
 
 <details><summary>मूलम्</summary>
 
 **इति श्रीभगवद्रामानुजविरचिते शारीरकमीमांसाभाष्ये प्रथमस्याध्यायस्य प्रथमःपादः ॥१॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-CHAPTER I
 </details>
 </details>
 

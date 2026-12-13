@@ -17,22 +17,14 @@ title = "०६ समानाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19\. And (the qualities) thus being equal, on account of non-difference.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३७३. समान एवं चाभेदात् ॥ ३–३–१९ ॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-समान एवं चाभेदात् ॥ ३-३-१९ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA VI: SAMĀNĀDHIKARAṆA**
 
@@ -44,6 +36,17 @@ There being the same (characteristics in regard to the Brahman in the Śāṇḍ
 <details><summary>ललित-कृष्णः</summary>
 
 **६. समानाधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३७३. समान एवं चाभेदात् ॥ ३–३–१९ ॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+समान एवं चाभेदात् ॥ ३-३-१९ ॥
 </details>
 </details>
 
@@ -64,9 +67,22 @@ There being the same (characteristics in regard to the Brahman in the Śāṇḍ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the book of the Vājasaneyaka, called Agnirahasya, we meet with a meditation on Brahman called Śāṇḍilyavidyā;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Agnirahasya section (i.e., Śat. Br. X) of the Vājasaneyins the Śāṇḍilya-vidyā is declared thus: "One should meditate on the Brahman as Truth. Now, indeed, this person is characterised by worship" (Śat. Br. X. 6. 3); and then it concludes thus: "He (i.e., the worshipper) should meditate upon the Self, who is mind-made (i.e., is grasped by the pure mind), who has life for His body, who has light for His form, who wills the truth and who is like the spatial ether" (Śat. Br. X. 6. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शुक्लयजुर्वेदीय बृहदारण्यक में अग्निरहस्य के प्रकरण में शांडिल्य विद्या का उपदेश है—"सत्यब्रह्म की उपासना करो, यह पुरुष (जीव) निश्चित ही क्रतुमय है" इत्यादि से प्रारंभ करके "मनोमय, प्राणस्वरूप, ज्योतिर्मय, सत्यसंकल्प, आकाशात्मक उस आत्मा की उपासना करो।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -77,16 +93,6 @@ In the book of the Vājasaneyaka, called Agnirahasya, we meet with a meditation 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **वाजसनेयके अग्नि-रहस्ये शाण्डिल्य-विद्या** .. ..... **सत्य-सङ्कल्पत्व-गुणाभेदान्न रूप-भेदः अतो विद्यैक्यम्** ॥ १९ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Agnirahasya section (i.e., Śat. Br. X) of the Vājasaneyins the Śāṇḍilya-vidyā is declared thus: "One should meditate on the Brahman as Truth. Now, indeed, this person is characterised by worship" (Śat. Br. X. 6. 3); and then it concludes thus: "He (i.e., the worshipper) should meditate upon the Self, who is mind-made (i.e., is grasped by the pure mind), who has life for His body, who has light for His form, who wills the truth and who is like the spatial ether" (Śat. Br. X. 6. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शुक्लयजुर्वेदीय बृहदारण्यक में अग्निरहस्य के प्रकरण में शांडिल्य विद्या का उपदेश है—"सत्यब्रह्म की उपासना करो, यह पुरुष (जीव) निश्चित ही क्रतुमय है" इत्यादि से प्रारंभ करके "मनोमय, प्राणस्वरूप, ज्योतिर्मय, सत्यसंकल्प, आकाशात्मक उस आत्मा की उपासना करो।"
 </details>
 </details>
 
@@ -101,17 +107,14 @@ In the Agnirahasya section (i.e., Śat. Br. X) of the Vājasaneyins the Śāṇ�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and there is also a Śāṇḍilya-vidyā in the Br̥hadāraṇyaka .
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा तस्मिन्नेव बृहदारण्यके पुनरपि शाण्डिल्यविद्याऽऽम्नायते **मनोमयोऽयं पुरुषो भास्सत्यं तस्मिन्नन्तर्हृादये यथा व्रीहिर्वा यवो वा स एष सर्वस्य वशी सर्वस्येशानस्सर्वस्याधिपतिस्सर्वमिदं प्रशास्ति यदिदं किञ्च** (बृ.७.६.१) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect, the Śāṇḍilya-vidyā again declares in the same (Śatapatha-Brāhmaṇa) in the following passage of the Bṛihadāraṇyaka (Upanishad): "This Person is mind-made, He is (of the form of) light, He is the (unchanging) Truth, He is within the heart, He is like a grain of rice or barley; this Person Himself is the controller of all, is the lord of all, is the Supreme Lord of all, He rules over all this, howsoever small it is" (Mādh. Bṛih. Up. VII. 6. 1).
 </details>
@@ -119,6 +122,12 @@ To the same effect, the Śāṇḍilya-vidyā again declares in the same (Śatap
 <details><summary>ललित-कृष्णः</summary>
 
 उसी बृहदारण्यक में पुनः शाण्डिल्य विद्या का उपदेश इस प्रकार है—"अन्तःकरण में ज्योति और सत्यस्वरूप मनोमय पुरुष स्थित है, जैसे कि ब्रीहि या यव होते हैं, वैसे ही वह है, वही सर्वस्य वशी, सर्वेश्वर, सर्वाधिपति तथा सारे विश्व का प्रशासक है" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा तस्मिन्नेव बृहदारण्यके पुनरपि शाण्डिल्यविद्याऽऽम्नायते **मनोमयोऽयं पुरुषो भास्सत्यं तस्मिन्नन्तर्हृादये यथा व्रीहिर्वा यवो वा स एष सर्वस्य वशी सर्वस्येशानस्सर्वस्याधिपतिस्सर्वमिदं प्रशास्ति यदिदं किञ्च** (बृ.७.६.१) इति।
 </details>
 </details>
 
@@ -131,12 +140,9 @@ To the same effect, the Śāṇḍilya-vidyā again declares in the same (Śatap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तत्र संशयः – किमत्र विद्या भिद्यते, उत नेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here there is this doubt, namely, whether the vidyās differ or not.
 </details>
@@ -144,6 +150,12 @@ Here there is this doubt, namely, whether the vidyās differ or not.
 <details><summary>ललित-कृष्णः</summary>
 
 अब संशय होता है कि यहाँ विद्या में भेद है या नहीं?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र संशयः – किमत्र विद्या भिद्यते, उत नेति ।
 </details>
 </details>
 
@@ -156,17 +168,14 @@ Here there is this doubt, namely, whether the vidyās differ or not.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin holds that these two meditations are different since the latter text mentions qualities – such as Brahman being the lord of all – which are not mentioned in the former; the objects of meditation thus being different, the meditations themselves are different.
 </details>
 
-<details><summary>मूलम्</summary>
-
-संयोगचोदनाख्यानामविशेषेऽपि वशित्वाद्युपास्यगुणभेदेन रूपभेदाद्विद्याभेदः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Although there is no distinction between them in regard to connection (with fruits), injunction and name, there is distinction between them in regard to the (Brahman's) quality of being the controller etc., and therefore there is distinction of form, and hence there is distinction between the vidyās.
 </details>
@@ -174,6 +183,12 @@ Although there is no distinction between them in regard to connection (with frui
 <details><summary>ललित-कृष्णः</summary>
 
 फल संयोग, विधिवाक्य और नाम विषयक पृथकता न होते हुए भी उपास्यगत वशित्व आदि गुणों का भेद होने से, विद्या भिन्न ही प्रतीत होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+संयोगचोदनाख्यानामविशेषेऽपि वशित्वाद्युपास्यगुणभेदेन रूपभेदाद्विद्याभेदः ।
 </details>
 </details>
 
@@ -189,9 +204,24 @@ Although there is no distinction between them in regard to connection (with frui
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This the Sūtra negatives. The object of meditation is 'equal,' for both texts state the same qualities, such as 'consisting of mind,' and so on; and the additional qualities stated in the Br̥had-āraṇyaka, such as the rulership of Brahman,'do not differ' from those equally stated by both texts, such as Brahman realising all its purposes, and so on. Thus the objects of meditation do not differ in character.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is replied:—"There being the same (characteristics in regard to the Brahman in the Śāṇḍilya-vidyā as taught in the Agnirahasya and the Bṛihadāraṇyaka Upanishad), (there is oneness of vidyās); and because in this manner also there is no distinction" (Ved. Sūt. III. 3. 19). Just as, in the Agnirahasya the collection of the qualities consisting of being mind-made, having life for the body, having light for form, and willing the truth are declared in relation to Him; in the same manner, in the Bṛihadāraṇyaka also, the qualities of being mind-made etc. are the same; it being so, and the extra qualities of being the controller etc. not being distinct from the quality of willing the truth, there is no distinction of form. Therefore, there is oneness of the vidyās. (Note 1129)
+
+> **Note 1129:** (i) The expression, 'sarvasya vaśī', rendered as 'the controller of all', is found only in the Mādh. Bṛih. Up. (ii) Because the Brahman wills the truth, He is the controller of all. The latter quality is an effect of the former.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त प्रस्तुत करते हैं—जैसे कि अग्निरहस्य में मनोमय, प्राणशरीर, भारूप, सत्यसंकल्पता आदि गुणों का उल्लेख है, वैसे ही बृहदारण्यक में भी मनोमयता आदि तो समान हैं ही, वशित्व आदि गुण, सत्यसंकल्पता आदि गुणों की अपेक्षा अभिन्न ही हैं। उनमें कोई भेद न होने से रूपभेद नहीं है, इसलिए विद्या एक ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -233,18 +263,6 @@ Although there is no distinction between them in regard to connection (with frui
 येषाम् अग्नि-रहस्ये ऽनुक्ता गुणा बृहद्-आरण्यके विधीयन्त इति पक्षः, तेषां "प्राप्ते कर्मणि नानेको विधातुं शक्यते गुणः" इति न्यायेन प्राप्तायां विद्यायाम् अनेक-गुण-विधाने वाक्य-भेदः प्रसजेत् ।  
 ऐश्वर्य-गुण एको विधीयत इत्य् अन्ये परिहरन्ति; गुणान्तरत्वे सिद्धे हि तथा निर्वाह उपपद्यते, गुण-विशेषान्तर्-भाव-सम्भवात् तु भाष्ये तद्-अनादरः ॥ १९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is replied:—"There being the same (characteristics in regard to the Brahman in the Śāṇḍilya-vidyā as taught in the Agnirahasya and the Bṛihadāraṇyaka Upanishad), (there is oneness of vidyās); and because in this manner also there is no distinction" (Ved. Sūt. III. 3. 19). Just as, in the Agnirahasya the collection of the qualities consisting of being mind-made, having life for the body, having light for form, and willing the truth are declared in relation to Him; in the same manner, in the Bṛihadāraṇyaka also, the qualities of being mind-made etc. are the same; it being so, and the extra qualities of being the controller etc. not being distinct from the quality of willing the truth, there is no distinction of form. Therefore, there is oneness of the vidyās. (Note 1129)
-
-> **Note 1129:** (i) The expression, 'sarvasya vaśī', rendered as 'the controller of all', is found only in the Mādh. Bṛih. Up. (ii) Because the Brahman wills the truth, He is the controller of all. The latter quality is an effect of the former.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त प्रस्तुत करते हैं—जैसे कि अग्निरहस्य में मनोमय, प्राणशरीर, भारूप, सत्यसंकल्पता आदि गुणों का उल्लेख है, वैसे ही बृहदारण्यक में भी मनोमयता आदि तो समान हैं ही, वशित्व आदि गुण, सत्यसंकल्पता आदि गुणों की अपेक्षा अभिन्न ही हैं। उनमें कोई भेद न होने से रूपभेद नहीं है, इसलिए विद्या एक ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -254,9 +272,12 @@ If it be so arrived at, it is replied:—"There being the same (characteristics 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'what is equal.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

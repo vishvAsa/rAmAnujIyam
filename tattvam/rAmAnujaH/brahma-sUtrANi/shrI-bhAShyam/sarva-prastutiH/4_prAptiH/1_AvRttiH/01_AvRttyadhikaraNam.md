@@ -10,9 +10,12 @@ title = "०१ आवृत्त्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 **FOURTH ADHYĀYA**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -32,9 +35,12 @@ title = "०१ आवृत्त्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 **FIRST PĀDA.**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -70,9 +76,19 @@ title = "०१ आवृत्त्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1\. Repetition, on account of the text teaching (what has to be done more than once).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 1. Āvṛittirasakṛidupadeśāt (470)**
+
+Frequent repetition (of meditation) (is to be practised), because it is so taught.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -86,13 +102,6 @@ title = "०१ आवृत्त्यधिकरणम्"
 
 तृतीये ऽध्याये साधनैः सह विद्या ... ... वेदनादि-शब्दैर् अभिधीयते इति निश्चीयते ॥ 1 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 1. Āvṛittirasakṛidupadeśāt (470)**
-
-Frequent repetition (of meditation) (is to be practised), because it is so taught.
-</details>
 </details>
 
 ## अध्यायसङ्गतिः
@@ -105,9 +114,22 @@ Frequent repetition (of meditation) (is to be practised), because it is so taugh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The third adhyāya was concerned with the consideration of meditation, together with its means. The Sūtras now enter on a consideration of the results of meditation, after a further preliminary clearing up of the nature of meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Vidyā, together with the means of producing it, was taken up for consideration in the third Chapter. Hereafter the fruit of vidyā, after examining the essential nature of vidyā, is taken up for consideration.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तीसरे अध्याय में साधनों के साथ विद्या पर विचार किया गया। अब विद्या के स्वरूप पर विमर्श करते हुए विद्या के फल पर विचार करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -144,16 +166,6 @@ The third adhyāya was concerned with the consideration of meditation, together 
 अस्य साध्यस्येदं साधनम् इति साध्य-साधन-भाव-सम्बन्ध-ज्ञापनार्थं,  
 भक्ति-रूपापन्न-ज्ञानस्य प्रीति-रूपतया फल-कोटि-निवेश-ज्ञापनार्थं च,  
 कर्म-योगापेक्षया च साध्यत्वम् अस्तीत्य् अत्र चिन्त्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Vidyā, together with the means of producing it, was taken up for consideration in the third Chapter. Hereafter the fruit of vidyā, after examining the essential nature of vidyā, is taken up for consideration.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तीसरे अध्याय में साधनों के साथ विद्या पर विचार किया गया। अब विद्या के स्वरूप पर विमर्श करते हुए विद्या के फल पर विचार करते हैं।
 </details>
 </details>
 
@@ -197,17 +209,14 @@ Vidyā, together with the means of producing it, was taken up for consideration 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question here arises whether the act of knowledge of Brahman inculcated in Vedānta-texts, such as 'He who knows Brahman reaches the Highest,' 'Having known him thus he passes beyond death,' 'He knows Brahman, he becomes Brahman,' is, in the view of Scripture, to be performed once only, or to be repeated more than once.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ब्रह्मविदाप्नोति परम्** (तै.आन.१.१) **तमेव विदित्वाऽतिमृत्युमेति** (श्वे.३.८) **ब्रह्म वेद ब्रह्मैव भवति** (मु.३.२.९) **यदा पश्यः पश्यते रुक्मवर्णम्** (मु.३.१.३) इत्यादि वेदान्तवाक्येषु ब्रह्मप्राप्तिसाधनतया विहितं वेदनं किं सकृत्कृतमेव शास्त्रार्थः, उतासकृदावृत्तमिति संशयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It being so, the following passages, among others, are given in the Vedānta in this connection: "He who knows the Brahman attains the highest" (Taitt. Up. II. 1. 1); "Knowing Him thus, one transcends death" (Śvet. Up. III. 8); "He who knows the Brahman becomes like unto the Brahman" (Muṇḍ. Up. III. 2. 9); and "When the wise seer sees Him who is bright like gold..." (Ibid. III. 1. 3). Here the doubt is raised whether the purport of the śāstras is that the vedana (or vidyā) that is prescribed in these passages as the means of attaining the Brahman is to be practised only once, or whether it has to be frequently repeated. (Note 1221)
 
@@ -220,6 +229,12 @@ It being so, the following passages, among others, are given in the Vedānta in 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**ब्रह्मविदाप्नोति परम्** (तै.आन.१.१) **तमेव विदित्वाऽतिमृत्युमेति** (श्वे.३.८) **ब्रह्म वेद ब्रह्मैव भवति** (मु.३.२.९) **यदा पश्यः पश्यते रुक्मवर्णम्** (मु.३.१.३) इत्यादि वेदान्तवाक्येषु ब्रह्मप्राप्तिसाधनतया विहितं वेदनं किं सकृत्कृतमेव शास्त्रार्थः, उतासकृदावृत्तमिति संशयः।
+</details>
+</details>
+
 ## सयुक्तिकः पूर्वपक्षः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -229,14 +244,17 @@ It being so, the following passages, among others, are given in the Vedānta in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -247,19 +265,22 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Once suffices, the Pūrvapakshin maintains;
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That it should be practised only once. Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सकृत्कृतमिति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That it should be practised only once. Why?
 </details>
 </details>
 
@@ -272,17 +293,14 @@ That it should be practised only once. Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for as the text enjoins nothing more than knowing there is no authority for a repetition of the act.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ब्रह्म वेद ब्रह्मैव भवति** (मु.३.२.९) इति वेदनमात्रस्यैव विधानात्, असकृदावृत्तौ प्रमाणाभावात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because in the passage, "He who knows the Brahman becomes like unto the Brahman" (Ibid. III. 2. 9), mere vedana is itself enjoined, and because also there is no authority for frequent repetition.
 </details>
@@ -290,6 +308,12 @@ Because in the passage, "He who knows the Brahman becomes like unto the Brahman"
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा संशय होने पर विचार होता है कि — "ब्रह्म को जान ब्रह्म ही होता है" इस वाक्य में एक मात्र वेदन का विधान बतलाया गया है, इसलिए एक बार की जानकारी ही विहित है, बार-बार की आवृत्ति का प्रमाण नहीं मिलता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**ब्रह्म वेद ब्रह्मैव भवति** (मु.३.२.९) इति वेदनमात्रस्यैव विधानात्, असकृदावृत्तौ प्रमाणाभावात् ।
 </details>
 </details>
 
@@ -303,9 +327,24 @@ Because in the passage, "He who knows the Brahman becomes like unto the Brahman"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that the act of knowing, analogous to the act of beating the rice-grains until they are freed from the husks, is a visible means towards effecting the intuition of Brahman, and hence must, like the beating, be repeated until the effect is accomplished; for knowing is not a visible means towards anything.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible to say that, as is the case with the husking (of paddy) etc. (Note 1222), vedana is the directly perceived means for acquiring the direct perception of the Brahman, and that therefore repetition of it has to be practised till the end is attained—because vedana does not possess the character of a directly perceived means.
+
+> **Note 1222:** The husking of paddy, when enjoined, involves repeated operations till the rice grain is free of its sheath. But enjoined rituals like Jyotiṣṭoma are performed only once for them to yield the promised fruits. The question here is: whether meditation on the Brahman has to be performed once or repeatedly.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदन ऐसा कोई प्रत्यक्ष उपाय तो है नहीं जिससे कि प्रत्यक्ष ब्रह्म में उसे बार-बार स्पर्श कराया जा सके, ब्रह्म और वेदन दोनों ही परोक्ष हैं जो एक बार ही संभव हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -322,18 +361,6 @@ Nor can it be said that the act of knowing, analogous to the act of beating the 
 
 आवृत्तौ प्रमाणाभावे ऽपि दृष्टोपयोगेष्व् आवृत्तिः क्रियत इत्य् अत्राह — **न चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible to say that, as is the case with the husking (of paddy) etc. (Note 1222), vedana is the directly perceived means for acquiring the direct perception of the Brahman, and that therefore repetition of it has to be practised till the end is attained—because vedana does not possess the character of a directly perceived means.
-
-> **Note 1222:** The husking of paddy, when enjoined, involves repeated operations till the rice grain is free of its sheath. But enjoined rituals like Jyotiṣṭoma are performed only once for them to yield the promised fruits. The question here is: whether meditation on the Brahman has to be performed once or repeatedly.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदन ऐसा कोई प्रत्यक्ष उपाय तो है नहीं जिससे कि प्रत्यक्ष ब्रह्म में उसे बार-बार स्पर्श कराया जा सके, ब्रह्म और वेदन दोनों ही परोक्ष हैं जो एक बार ही संभव हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -345,9 +372,22 @@ It is not possible to say that, as is the case with the husking (of paddy) etc. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such acts as the Jyotishṭoma sacrifice and the knowledge inculcated in the Vedānta-texts are alike of the nature of conciliation of the Supreme Person; through whom thus conciliated man obtains all that is beneficial to him, viz. religious duty, wealth, pleasure, and final Release. This has been shown under III, 2, 38.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Rituals like Jyotiṣṭoma, as also the vedana prescribed in the Vedānta, are of the nature of the worship of the Supreme Person, and the attainment of the objects of human pursuit known as duty, wealth, desire and salvation results from the Supreme Person (so) worshipped; this indeed has been established under the aphorism: "From Him are produced (all) the results, because it is appropriate" (Ved. Sūt. III. 2. 37).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्योतिष्टोमादि यज्ञ और वेदान्त विहित वेदन दोनों ही परंपुरुष के आराधनरूप उपाय हैं, इनसे परम पुरुष की आराधना करने पर धर्म-अर्थ-काम-मोक्ष आदि पुरुषार्थ की प्राप्ति होती है, ऐसा "फलमत उपपत्तेः" में प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -359,16 +399,6 @@ Such acts as the Jyotishṭoma sacrifice and the knowledge inculcated in the Ved
 
 अदृष्टोपायत्वं सिद्धान्तिनैवोक्तम् इत्य् आह — **ज्योतिष्टोमादी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Rituals like Jyotiṣṭoma, as also the vedana prescribed in the Vedānta, are of the nature of the worship of the Supreme Person, and the attainment of the objects of human pursuit known as duty, wealth, desire and salvation results from the Supreme Person (so) worshipped; this indeed has been established under the aphorism: "From Him are produced (all) the results, because it is appropriate" (Ved. Sūt. III. 2. 37).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्योतिष्टोमादि यज्ञ और वेदान्त विहित वेदन दोनों ही परंपुरुष के आराधनरूप उपाय हैं, इनसे परम पुरुष की आराधना करने पर धर्म-अर्थ-काम-मोक्ष आदि पुरुषार्थ की प्राप्ति होती है, ऐसा "फलमत उपपत्तेः" में प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -378,17 +408,14 @@ Rituals like Jyotiṣṭoma, as also the vedana prescribed in the Vedānta, are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning of Scripture therefore is accomplished by performing the act of knowledge once only, as the Jyotishṭoma is performed once.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो ज्योतिष्टोमादिवद्यथाशब्दं सकृत्कृतमेव शास्त्रार्थः –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the purport of the śāstra is that it (i.e., vedana) should be performed only once like the Jyotiṣṭoma etc., according to the scriptural text.
 </details>
@@ -396,6 +423,12 @@ Therefore, the purport of the śāstra is that it (i.e., vedana) should be perfo
 <details><summary>ललित-कृष्णः</summary>
 
 अतः ज्योतिष्टोम आदि की तरह वेदन भी एक शास्त्रीय साधन (शब्द) है जो कि एक बार ही कर्तव्य है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो ज्योतिष्टोमादिवद्यथाशब्दं सकृत्कृतमेव शास्त्रार्थः –
 </details>
 </details>
 
@@ -409,9 +442,22 @@ Therefore, the purport of the śāstra is that it (i.e., vedana) should be perfo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra sets aside. The meaning of Scripture is fulfilled only by repeated acts of knowledge
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we give the reply as follows: that repetition is frequent. The purport of the śāstra is that vedana has to be frequently repeated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से सूत्र प्रस्तुत करते हैं कि वेदन पुनः पुनः आवृत्ति के अर्थ में ही प्रयुक्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -424,16 +470,6 @@ This view the Sūtra sets aside. The meaning of Scripture is fulfilled only by r
 
 सिद्धान्तम् आह — **इति प्राप्त** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we give the reply as follows: that repetition is frequent. The purport of the śāstra is that vedana has to be frequently repeated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से सूत्र प्रस्तुत करते हैं कि वेदन पुनः पुनः आवृत्ति के अर्थ में ही प्रयुक्त है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -443,14 +479,17 @@ If it be so arrived at, we give the reply as follows: that repetition is frequen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -461,17 +500,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'on account of teaching,' i.e. because the teaching of Scripture is conveyed by means of the term 'knowing' (vedana), which is synonymous with meditating (dhyāna, upāsana).
 </details>
 
-<details><summary>मूलम्</summary>
-
-उपदेशात् – ध्यानोपासनपर्यायेण वेदनशब्देनोपदेशात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is so taught." Because it is taught by the word 'vedana', which is synonymous with the words 'vidi', 'dhyāna' and 'upāsana'. (Note 1223)
 
@@ -484,6 +520,12 @@ Why?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+उपदेशात् – ध्यानोपासनपर्यायेण वेदनशब्देनोपदेशात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्-पर्यायत्वं च विद्य्-उपास्ति-ध्यायतीनाम् एकस्मिन् विषये  
@@ -492,9 +534,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That these terms are so synonymous appears from the fact that the verbs vid, upās, dhyāi are in one and the same text used with reference to one and the same object of knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Their synonymity is made out from the use of 'upāsti' and 'dhyāyati' in the passages relating to the teaching about vedana in respect of one and the same object.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदनोपदेश परक वाक्यों में, प्रायः, वेदन, ध्यान और उपासना आदि शब्द एक ही अर्थ में प्रयुक्त हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -513,16 +568,6 @@ That these terms are so synonymous appears from the fact that the verbs vid, up�
 अत्र निमित्त-भेदे ऽप्य् एकार्थ-पर्यवसायित्वं पर्यायत्वं विवक्षितम्,  
 पर्यायत्वं कथम् इत्य् अत्राह — **तत्-पर्यायत्वं चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Their synonymity is made out from the use of 'upāsti' and 'dhyāyati' in the passages relating to the teaching about vedana in respect of one and the same object.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदनोपदेश परक वाक्यों में, प्रायः, वेदन, ध्यान और उपासना आदि शब्द एक ही अर्थ में प्रयुक्त हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -538,9 +583,22 @@ Their synonymity is made out from the use of 'upāsti' and 'dhyāyati' in the pa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A text begins, e.g. 'Let him meditate (upāsīta) on mind as Brahman,' and concludes 'he who knows (veda) this shines, warms,' &c. (Cḥ. Up. III, 18).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It comes out thus: The topic which was begun in the context with the word 'upāsi', in the passage, "Worship (upāsīta) the mind as the Brahman" (Chhānd. Up. III. 18. 1), is concluded by the word 'vid', in the passage, "He who knows (veda) thus shines and warms up through fame, greatness and spiritual glory" (Chhānd. Up. III. 18. 6).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — "मनो ब्रह्मेत्युपासीत" इत्यादि में जो उपासना शब्द से अभिधेय है वही "भाति च तपति च कीर्त्या यशसा ब्रह्मवर्चसेन स एवं वेद" इत्यादि में वेदन शब्द से विधेय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -574,16 +632,6 @@ A text begins, e.g. 'Let him meditate (upāsīta) on mind as Brahman,' and concl
 स वेदिता रैक्वः, तद् वेद्यं ब्रह्म चोभयं मयोक्तम् इत्य् अर्थः;  
 पुंल्लिङ्ग-निर्देशो रैक्वाभिप्रायेण ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It comes out thus: The topic which was begun in the context with the word 'upāsi', in the passage, "Worship (upāsīta) the mind as the Brahman" (Chhānd. Up. III. 18. 1), is concluded by the word 'vid', in the passage, "He who knows (veda) thus shines and warms up through fame, greatness and spiritual glory" (Chhānd. Up. III. 18. 6).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — "मनो ब्रह्मेत्युपासीत" इत्यादि में जो उपासना शब्द से अभिधेय है वही "भाति च तपति च कीर्त्या यशसा ब्रह्मवर्चसेन स एवं वेद" इत्यादि में वेदन शब्द से विधेय है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,9 +647,22 @@ It comes out thus: The topic which was begun in the context with the word 'upās
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the knowledge of Raikva is at first referred to by means of vid, 'He who knows (veda) what he knows is thus spoken of by me,' and further on by means of upās,'teach me the deity on which you meditate' (Cḥ. Up. IV, 1, 2).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, in the beginning of the passage namely, "Whoever knows anything, that he (i.e., Raikva) knows: he has been told this by me" (Chhānd. Up. IV. 1. 4), the knowledge of Raikva is taught by the word 'vidi'; (this knowledge) is in the concluding passage taught by the word 'upāsi': "Reverend sir, that deity which you worship (upāsse), teach that deity unto me" (Ibid. IV. 2. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "यस्तद् वेद" इत्यादि वेद शब्द से उल्लेख्य रैक्व के ज्ञान का "अनु म एतां भगवो" में उपासना से उपसंहार किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -616,16 +677,6 @@ In the same way the knowledge of Raikva is at first referred to by means of vid,
 
 **उपसंह्रियते** — उपक्रमोक्तिः पश्चाद् अनूद्यत इत्य् अर्थः ।  
 एकैकत्र विद्य्-उपास्त्योर् एकार्थ-विषययोः प्रयोगो दर्शितः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, in the beginning of the passage namely, "Whoever knows anything, that he (i.e., Raikva) knows: he has been told this by me" (Chhānd. Up. IV. 1. 4), the knowledge of Raikva is taught by the word 'vidi'; (this knowledge) is in the concluding passage taught by the word 'upāsi': "Reverend sir, that deity which you worship (upāsse), teach that deity unto me" (Ibid. IV. 2. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "यस्तद् वेद" इत्यादि वेद शब्द से उल्लेख्य रैक्व के ज्ञान का "अनु म एतां भगवो" में उपासना से उपसंहार किया गया है।
 </details>
 </details>
 
@@ -643,9 +694,22 @@ Similarly, in the beginning of the passage namely, "Whoever knows anything, that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly texts which have the same meaning as the text 'He who knows Brahman reaches the Highest'--viz. 'the Self should be seen, be heard, be reflected on, be meditated upon (nididhyāsitavya)'--'Then he sees him meditating (dhyāyamāna) on him as without parts' (Mu. Up. III, 1, 8), and others – use the verb dhyāi to express the meaning of vid.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, in the passages which have the same meaning as the passage, "He who knows the Brahman attains the highest" (Taitt. Up. II. 1. 1), such as the following among other similar passages, "Verily, the Self has to be seen, to be heard, to be reflected upon, to be steadily meditated upon" (Bṛih. Up. II. 4. 5) and "But then he who is engaged in meditation (or dhyāna) sees Him who is free from parts" (Muṇḍ. Up. III. 1. 8), vedana is denoted by the word 'dhyāyati'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मविदाप्नोति परम्" वाक्य के समानार्थक "आत्मा वा अरे द्रष्टव्यः", "ततस्तु तं पश्यति निष्कलं ध्यायमानः" आदि वाक्यों में वेदन अर्थ में ध्यान शब्द का प्रयोग किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -658,16 +722,6 @@ Similarly texts which have the same meaning as the text 'He who knows Brahman re
 
 अथानेकत्र प्रदेश-भेदेनैकैकस्य प्रयोगं दर्शयति — **तथे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, in the passages which have the same meaning as the passage, "He who knows the Brahman attains the highest" (Taitt. Up. II. 1. 1), such as the following among other similar passages, "Verily, the Self has to be seen, to be heard, to be reflected upon, to be steadily meditated upon" (Bṛih. Up. II. 4. 5) and "But then he who is engaged in meditation (or dhyāna) sees Him who is free from parts" (Muṇḍ. Up. III. 1. 8), vedana is denoted by the word 'dhyāyati'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मविदाप्नोति परम्" वाक्य के समानार्थक "आत्मा वा अरे द्रष्टव्यः", "ततस्तु तं पश्यति निष्कलं ध्यायमानः" आदि वाक्यों में वेदन अर्थ में ध्यान शब्द का प्रयोग किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,9 +731,22 @@ Similarly, in the passages which have the same meaning as the passage, "He who k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now dhyāi means to think of something not in the way of mere representation (smr̥ti), but in the way of _continued_ representation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And 'dhyāna' is contemplation,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ध्यान और चिन्तन समानार्थक हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -698,16 +765,6 @@ Now dhyāi means to think of something not in the way of mere representation (sm
 **ध्यायमान**-शब्दोपादानेन **"निदिध्यासितव्यः"** इत्य् अत्र सन्-प्रत्ययस्येष्यमाण-प्रधानत्वं दर्शितम्,  
 ध्यायतिना वेदनम् उच्यताम्, ततः किम् असकृद्-आवृत्तेर् इत्य् अत्राह — **ध्यानं च चिन्तनम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And 'dhyāna' is contemplation,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ध्यान और चिन्तन समानार्थक हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -717,12 +774,9 @@ And 'dhyāna' is contemplation,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-चिन्तनं च स्मृतिसन्ततिरूपम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and contemplation is of the nature of a stream of remembrances,
 </details>
@@ -733,6 +787,12 @@ and contemplation is of the nature of a stream of remembrances,
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+चिन्तनं च स्मृतिसन्ततिरूपम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न स्मृति-मात्रम् ॥
@@ -740,12 +800,9 @@ and contemplation is of the nature of a stream of remembrances,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-न स्मृतिमात्रम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but it is not mere remembrance.
 </details>
@@ -753,6 +810,12 @@ but it is not mere remembrance.
 <details><summary>ललित-कृष्णः</summary>
 
 केवल स्मृति को चिन्तन नहीं कह सकते,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न स्मृतिमात्रम् ॥
 </details>
 </details>
 
@@ -765,17 +828,14 @@ but it is not mere remembrance.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And upās has the same meaning; for we see it used in the sense of thinking with uninterrupted concentration of the mind on one object.
 </details>
 
-<details><summary>मूलम्</summary>
-
-उपास्तिरपि तदेकार्थः, एकाग्रचित्तवृत्तिनैरन्तर्ये प्रयोगदर्शनात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word 'upāsti' also has the same meaning with it, because it is seen used to denote the uninterrupted series of the activities of the mind that is one-pointed.
 </details>
@@ -783,6 +843,12 @@ The word 'upāsti' also has the same meaning with it, because it is seen used to
 <details><summary>ललित-कृष्णः</summary>
 
 उपासना शब्द भी इसी अर्थ में प्रयुक्त होता है। एकाग्रचित्तवृत्ति और नैरन्तर्य दोनों का एक ही अर्थ में प्रयोग किया गया है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उपास्तिरपि तदेकार्थः, एकाग्रचित्तवृत्तिनैरन्तर्ये प्रयोगदर्शनात्;
 </details>
 </details>
 
@@ -797,9 +863,22 @@ The word 'upāsti' also has the same meaning with it, because it is seen used to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude that as the verb 'vid' is used interchangeably with dhyāi and upās, the mental activity referred to in texts such as 'he knows Brahman' and the like is an often-repeated continuous representation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As both these words mean the same thing, the stream of frequently repeated remembrances is here definitely determined as denoted by the words 'vedana' etc., which are given in such passages as the following: "He who knows (veda) the Brahman attains the highest" (Taitt. Up. II. 1. 1) and "Knowing (jñātvā) the Lord, he is free from all sins" (Śvet. Up. II. 15).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए "ब्रह्म वेद ब्रह्मैव भवति", "ज्ञात्वा देवं मुच्यते सर्वपाशैः" इत्यादि में प्रयुक्त वेदन आदि शब्द निरन्तर स्मृतिरूप पुनः पुनः आवृत्ति अर्थ के ही ज्ञापक हैं ऐसा निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -812,16 +891,6 @@ We therefore conclude that as the verb 'vid' is used interchangeably with dhyāi
 **"ध्यै चिन्तायाम्"** इति हि धातुः;  
 असकृद्-आवृत्तत्वं विच्छेदे ऽप्य् उपपद्यत इति तद्-व्यावृत्त्य्-अर्थम् आह — **असकृद्-आवृत्त-सन्तत-स्मृतिर्** इति ॥ 1 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As both these words mean the same thing, the stream of frequently repeated remembrances is here definitely determined as denoted by the words 'vedana' etc., which are given in such passages as the following: "He who knows (veda) the Brahman attains the highest" (Taitt. Up. II. 1. 1) and "Knowing (jñātvā) the Lord, he is free from all sins" (Śvet. Up. II. 15).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए "ब्रह्म वेद ब्रह्मैव भवति", "ज्ञात्वा देवं मुच्यते सर्वपाशैः" इत्यादि में प्रयुक्त वेदन आदि शब्द निरन्तर स्मृतिरूप पुनः पुनः आवृत्ति अर्थ के ही ज्ञापक हैं ऐसा निश्चित होता है।
-</details>
 </details>
 
 ## उक्तार्थस्य पुराणस्मृतितः दृढीकरणम्
@@ -833,9 +902,19 @@ As both these words mean the same thing, the stream of frequently repeated remem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. And on account of an inferential mark.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Liṅgāccha (471)**
+
+Because also there is the Smṛiti.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -847,13 +926,6 @@ As both these words mean the same thing, the stream of frequently repeated remem
 
 > **लिङ्गाच् च ॥ 4-1-2 ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Liṅgāccha (471)**
-
-Because also there is the Smṛiti.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -863,9 +935,22 @@ Because also there is the Smṛiti.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Inferential mark here means Smr̥ti.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Liṅga' (in the Sūtra) means 'Smṛiti'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+लिङ्ग का तात्पर्य है स्मृति।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -885,16 +970,6 @@ Inferential mark here means Smr̥ti.
 
 लिङ्ग-शब्दं व्याचष्टे — **लिङ्गं स्मृतिर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Liṅga' (in the Sūtra) means 'Smṛiti'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-लिङ्ग का तात्पर्य है स्मृति।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -904,17 +979,14 @@ Inferential mark here means Smr̥ti.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti also declares that that knowledge which effects Release is of the nature of continued representation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्मृतेश्चायमर्थोऽवगम्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This conclusion is made out from the Smṛiti also.
 </details>
@@ -922,6 +994,12 @@ This conclusion is made out from the Smṛiti also.
 <details><summary>ललित-कृष्णः</summary>
 
 इसी अर्थ में स्मृति भी वेदन शब्द का प्रयोग करती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मृतेश्चायमर्थोऽवगम्यते।
 </details>
 </details>
 
@@ -937,9 +1015,24 @@ This conclusion is made out from the Smṛiti also.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Meditation therefore has to be repeated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is stated in the Smṛiti that the vedana which is the means of attaining salvation has the nature of a stream of remembrances, as in the following passage: "The meditation on His form is one stream without attachment to anything else. Meditation on Him is thus produced by the first six elements (of the process of meditation and mental concentration known as yoga)" (V. P. VI. 7. 91). (Note 1224) Therefore the purport of the śāstra is that vedana is undoubtedly repeated frequently.
+
+> **Note 1224:** In the context in the V. P. meditation on the Lord is taught in varied ways. The six elements or stages of yoga mentioned in the quoted verse are yama (self-control), niyama (religious vows and austerities), āsana (postures for meditation), prāṇāyāma (control of breath), pratyāhāra (withdrawal of the senses from external objects), and dhāraṇā (steady abstraction of the mind). The two other stages are dhyāna (meditation) and samādhi (perfect absorption of thought into the object of meditation).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मोक्ष की साधन रूप प्रवाहमयी स्मृति को ही स्मृति शास्त्र में भी वेदन कहा गया है, जैसे कि — "तद्रूपप्रत्यये चैका सन्ततिश्चान्यनिःस्पृहा, तद्ध्यानं प्रथमैः षड्भिरङ्गैर्निष्पाद्यते तथा" इत्यादि। इसलिए वेदन शब्द का अर्थ असकृत् आवृत्ति ही निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1013,18 +1106,6 @@ Meditation therefore has to be repeated.
 किञ्च अहम्-अर्थ-मात्र-साक्षात्कारो नित्य-सिद्ध इति नोपास्ति-साध्यता,  
 ईश्वर-तादात्म्यं घटस्य शरावत्ववद् अतात्त्विकम् इति शब्द-प्रतीति-मात्र-सिद्धस्य न साक्षात्कार उपपद्यते ॥ 2 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is stated in the Smṛiti that the vedana which is the means of attaining salvation has the nature of a stream of remembrances, as in the following passage: "The meditation on His form is one stream without attachment to anything else. Meditation on Him is thus produced by the first six elements (of the process of meditation and mental concentration known as yoga)" (V. P. VI. 7. 91). (Note 1224) Therefore the purport of the śāstra is that vedana is undoubtedly repeated frequently.
-
-> **Note 1224:** In the context in the V. P. meditation on the Lord is taught in varied ways. The six elements or stages of yoga mentioned in the quoted verse are yama (self-control), niyama (religious vows and austerities), āsana (postures for meditation), prāṇāyāma (control of breath), pratyāhāra (withdrawal of the senses from external objects), and dhāraṇā (steady abstraction of the mind). The two other stages are dhyāna (meditation) and samādhi (perfect absorption of thought into the object of meditation).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मोक्ष की साधन रूप प्रवाहमयी स्मृति को ही स्मृति शास्त्र में भी वेदन कहा गया है, जैसे कि — "तद्रूपप्रत्यये चैका सन्ततिश्चान्यनिःस्पृहा, तद्ध्यानं प्रथमैः षड्भिरङ्गैर्निष्पाद्यते तथा" इत्यादि। इसलिए वेदन शब्द का अर्थ असकृत् आवृत्ति ही निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1034,9 +1115,12 @@ Indeed, it is stated in the Smṛiti that the vedana which is the means of attai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'repetition.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -12,9 +12,22 @@ title = "३ स्वतो मीमांसा-श्रवणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is further observed that the Veda thus apprehended through reading spontaneously gives rise to the ideas of certain things subserving certain purposes. A person, therefore, who has formed notions of those things immediately, i.e. on the mere apprehension of the text of the Veda through reading, thereupon naturally applies himself to the study of the Mimāṁsa, which consists in a methodical discussion of the sentences constituting the text of the Veda, and has for its result the accurate determination of the nature of those things and their different modes. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the Vedas, as learnt by oral recitation, are, of their own nature, seen to give us knowledge of purposeful (i.e., fruit-giving) things, the person who has learnt the Vedas perceives, in the first instance, those purposeful (fruit-giving) things which are disclosed to him by the Vedas so learnt; and then betakes himself, of his own accord, to the 'hearing' (i.e., the study) of the Mīmāṁsā which is of the nature of an enquiry into Vedic texts, having for its result the determination of the special character and mode of those (purposeful and fruit-giving) things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अध्ययन-गृहीत अक्षर राशि रूप स्वाध्याय के प्रयोजनीय (यज्ञ, उपासना आदि) अर्थावबोध की प्रवृत्ति स्वतः ही होती है तथा वेद के विधिवत् कण्ठस्थ हो जाने पर प्रयोजनीय विषयों को वेदों में आदि से अन्त तक देखकर उनके स्वरूप, प्रकार विशेष आदि के निर्धारण के लिए वेद-वाक्य विचारात्मक मीमांसा शास्त्र के श्रवण में वेद पढ़ा हुआ व्यक्ति स्वयं ही उन्मुख होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -282,16 +295,6 @@ It is further observed that the Veda thus apprehended through reading spontaneou
 
 एवम् अन्यतः प्रवृत्तौ सम्भवन्त्यां शब्द-शक्त्य्-उल्लङ्घनेन मीमांसाश्रवणस्य विधेयत्व-कल्पनम् अयुक्तम्, ऐकशास्त्र्यं रागतः प्रवृत्तिश् चास्तु कथं पौर्वापर्य-नियमस्तत्राह - **तत्रे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the Vedas, as learnt by oral recitation, are, of their own nature, seen to give us knowledge of purposeful (i.e., fruit-giving) things, the person who has learnt the Vedas perceives, in the first instance, those purposeful (fruit-giving) things which are disclosed to him by the Vedas so learnt; and then betakes himself, of his own accord, to the 'hearing' (i.e., the study) of the Mīmāṁsā which is of the nature of an enquiry into Vedic texts, having for its result the determination of the special character and mode of those (purposeful and fruit-giving) things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अध्ययन-गृहीत अक्षर राशि रूप स्वाध्याय के प्रयोजनीय (यज्ञ, उपासना आदि) अर्थावबोध की प्रवृत्ति स्वतः ही होती है तथा वेद के विधिवत् कण्ठस्थ हो जाने पर प्रयोजनीय विषयों को वेदों में आदि से अन्त तक देखकर उनके स्वरूप, प्रकार विशेष आदि के निर्धारण के लिए वेद-वाक्य विचारात्मक मीमांसा शास्त्र के श्रवण में वेद पढ़ा हुआ व्यक्ति स्वयं ही उन्मुख होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -305,9 +308,22 @@ Because the Vedas, as learnt by oral recitation, are, of their own nature, seen 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Through this study the student ascertains the character of the injunctions of work which form part of the Veda, and observes that all work leads only to non-permanent results; and as, on the other hand, he immediately becomes aware that the Upanishad sections – which form part of the Veda which he has apprehended through reading – refer to an infinite and permanent result, viz. immortality, he applies himself to the study of the Sārīraka-Mīmāṁsā, which consists in a systematic discussion of the Vedānta-texts, and has for its result the accurate determination of their sense. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There (i.e., in the Vedas), after the true nature of the injunctions regarding works has been ascertained, he observes the insignificant and impermanent character of the result of works. And then because, from the passages of the Upaniṣads which are a part of the Vedas learnt by oral recitation, a prima facie mental impression about an infinite and permanent result in the form of immortality arises, he therefore becomes qualified for the study of the Mīmāṁsā of the Embodied (the Brahma-Mīmāṁsā) which is such an enquiry into Vedāntic texts as results in the determination of the nature of that (immortality).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्म मीमांसा के कर्म विधि के स्वरूप निरूपण प्रकरण में कर्मों की अल्प अस्थिर फलता को देखकर तथा अध्ययन के सिलसिले में अधीत उपनिषद् वाक्यों में ब्रह्मज्ञान की अनन्त स्थिर फलता की प्रतीति होने पर ब्रह्मतत्त्व निर्णायक वेदान्त विचार रूप शारीरक मीमांसा में स्वाभाविक प्रवृत्ति होती है। विचारक स्वतः ही शारीरक मीमांसा का अध्ययन करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -363,16 +379,6 @@ Through this study the student ascertains the character of the injunctions of wo
 अधिकारी भवति, एवं कर्म-विचारकृदेवाधिकारी भवति न तु साधन-चतुष्टयवान् इत्यभिप्रायः ।  
 एवम् ऐकशास्त्र्य-क्रम-नियमारम्भणीयत्वान्य् उपपादितानि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There (i.e., in the Vedas), after the true nature of the injunctions regarding works has been ascertained, he observes the insignificant and impermanent character of the result of works. And then because, from the passages of the Upaniṣads which are a part of the Vedas learnt by oral recitation, a prima facie mental impression about an infinite and permanent result in the form of immortality arises, he therefore becomes qualified for the study of the Mīmāṁsā of the Embodied (the Brahma-Mīmāṁsā) which is such an enquiry into Vedāntic texts as results in the determination of the nature of that (immortality).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्म मीमांसा के कर्म विधि के स्वरूप निरूपण प्रकरण में कर्मों की अल्प अस्थिर फलता को देखकर तथा अध्ययन के सिलसिले में अधीत उपनिषद् वाक्यों में ब्रह्मज्ञान की अनन्त स्थिर फलता की प्रतीति होने पर ब्रह्मतत्त्व निर्णायक वेदान्त विचार रूप शारीरक मीमांसा में स्वाभाविक प्रवृत्ति होती है। विचारक स्वतः ही शारीरक मीमांसा का अध्ययन करता है।
-</details>
 </details>
 
 ## कर्म-क्षय-श्रुतयः
@@ -385,9 +391,22 @@ There (i.e., in the Vedas), after the true nature of the injunctions regarding w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the fruit of mere works is transitory, while the result of the knowledge of Brahman is something permanent, the Vedanta-texts declare in many places--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, Vedāntic texts declare the destructibility of the results of mere works and the indestructible character of the results arising from the knowledge of the Brahman:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदान्त वाक्य ज्ञानरहित कर्मफल की क्षीणता तथा ब्रह्मज्ञान की अक्षय फलता का ऐसा विवेचन करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -423,16 +442,6 @@ That the fruit of mere works is transitory, while the result of the knowledge of
 इत्य् अत्राह - **तथा चे**ति - यथा-सूत्रं व्याख्यातं  
 तथेत्यर्थः, चश्शङ्का-निवृत्तौ प्रसिद्धौ वा केवल-शब्देन ज्ञानाङ्ग-कर्म-व्यावृत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, Vedāntic texts declare the destructibility of the results of mere works and the indestructible character of the results arising from the knowledge of the Brahman:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदान्त वाक्य ज्ञानरहित कर्मफल की क्षीणता तथा ब्रह्मज्ञान की अक्षय फलता का ऐसा विवेचन करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -444,9 +453,22 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'And as here the world acquired by work perishes, so there the world acquired by merit perishes' (Cḥ. Up. VIII, 1,6); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Just as the world obtained by works perishes here, so also, there, the world obtained by merit perishes." [Chhānd. Up. VIII. 1. 6].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इस लोक की वस्तुएँ जैसे नाशवान् हैं वैसे ही पारलौकिक वस्तुएँ भी नाशवान् हैं"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -464,16 +486,6 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 लोक्यतइति लोकः फलम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Just as the world obtained by works perishes here, so also, there, the world obtained by merit perishes." [Chhānd. Up. VIII. 1. 6].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इस लोक की वस्तुएँ जैसे नाशवान् हैं वैसे ही पारलौकिक वस्तुएँ भी नाशवान् हैं"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,17 +495,14 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'That work of his has an end' (Br̥. Up. III, 8, 10); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्तवदेवास्य तद्भवति (बृ.५.८.१०) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "To him that (world obtained by works) indeed comes to an end." [Bṛh. Up. III. 8. 10].
 </details>
@@ -504,6 +513,12 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अन्तवदेवास्य तद्भवति (बृ.५.८.१०) 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > न ह्य् अ-ध्रुवैः प्राप्यते +++(ध्रुवम्)+++ (कठ.२.१०) 
@@ -511,9 +526,22 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'By non-permanent works the Permanent **is not obtained**' (Ka. Up. I, 2, 10); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"It is not reached by the non-eternal (works)." [Kaṭh. Up. II. 10].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"क्षणभङ्गुर कर्मों से नित्य फल कभी नहीं मिलता"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -534,16 +562,6 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 सांसारिक-फलस्या ऽध्रुवत्वं स्यात् कर्मभिर् एव ध्रुवं फलं संपाद्यताम् इति शङ्काव्युदासाय उपादत्ते -  
 **न ह्य् अध्रुवैः प्राप्यते** इति, ध्रुवं तद् इति वाक्य-खण्डः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"It is not reached by the non-eternal (works)." [Kaṭh. Up. II. 10].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"क्षणभङ्गुर कर्मों से नित्य फल कभी नहीं मिलता"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,9 +571,22 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Frail indeed are those boats, the sacrifices' (Mu. Up. I, 2, 7); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Frail, indeed, are these floats in the form of sacrifices." [Muṇḍ. Up. I. 2. 7].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यज्ञादि कर्म संसार से पार करने वाली दृढ़ नौकाएँ नहीं हैं"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -575,16 +606,6 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 संसार-पारं तारयितुन्नालं मध्ये भङ्गुरत्वादित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Frail, indeed, are these floats in the form of sacrifices." [Muṇḍ. Up. I. 2. 7].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यज्ञादि कर्म संसार से पार करने वाली दृढ़ नौकाएँ नहीं हैं"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -597,10 +618,23 @@ Accordingly, Vedāntic texts declare the destructibility of the results of mere 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Let a Brāhmaṇa, after he has examined all these worlds that are gained by works, acquire freedom from all desires. What is not made cannot be gained by what is made.  
 To understand this, let the pupil, with fuel in his hand, go to a teacher who is learned and dwells entirely in Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Having examined the worlds obtained by works, let a Brāhmaṇa acquire freedom from all desires. The changeless is not (gained) by the changeable; to know that, let him approach, with fuel in hand, a preceptor who is learned in the Vedas and has a sure footing in the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"लौकिक कर्मों का भली भाँति पर्यवेक्षण करके कर्मों की अक्षमता समझ कर ब्राह्मण को सांसारिक कर्मों की ओर से निर्वेद होता है, वह ब्रह्म तत्त्व की जिज्ञासा से हाथ में कुश आदि पूजन सामग्रियों को लेकर श्रोत्रिय और ब्रह्मनिष्ठ गुरु के निकट उपस्थित होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -660,16 +694,6 @@ To understand this, let the pupil, with fuel in his hand, go to a teacher who is
 
 तद् विज्ञानार्थम् इति हि प्रकृतं सामान्यतः कारणाभिप्रायो वा लिङ्ग-व्यत्ययो वा; अक्षरं स्वरूपेणाविकारं, सत्यं-गुणतोऽप्यविकारम्" आभ्यामचिज्-जीव-व्यावृत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Having examined the worlds obtained by works, let a Brāhmaṇa acquire freedom from all desires. The changeless is not (gained) by the changeable; to know that, let him approach, with fuel in hand, a preceptor who is learned in the Vedas and has a sure footing in the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"लौकिक कर्मों का भली भाँति पर्यवेक्षण करके कर्मों की अक्षमता समझ कर ब्राह्मण को सांसारिक कर्मों की ओर से निर्वेद होता है, वह ब्रह्म तत्त्व की जिज्ञासा से हाथ में कुश आदि पूजन सामग्रियों को लेकर श्रोत्रिय और ब्रह्मनिष्ठ गुरु के निकट उपस्थित होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -682,10 +706,23 @@ To understand this, let the pupil, with fuel in his hand, go to a teacher who is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > To that pupil who has approached him respectfully, whose mind is altogether calm, the wise teacher truly told that knowledge of Brahman through which he knows the imperishable true Person' (Mu. Up. I, 2, 12, l3).  
 ('Told' here means 'he is to tell.')
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To him (i.e., to such a pupil) who, with restrained senses and fully tranquilled mind, has thus approached him (i.e., the preceptor), that wise man (the Guru) should speak of that knowledge of the Brahman by which the ever-existent and indestructible Person (Puruṣa) is known." [Muṇḍ. Up. I. 2. 12 & 13]. 'Should speak of' has (here) the same meaning as 'should teach'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गुरु अपने निकट उपस्थित प्रशान्तचित्त संयतेन्द्रिय शिष्य को ब्रह्मविद्या का उपदेश दें जिससे कि वह अक्षर तथा सत्य से अवगत हो जाय"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -713,16 +750,6 @@ To understand this, let the pupil, with fuel in his hand, go to a teacher who is
 शास्त्र-जन्य-ज्ञानवत्त्वमुक्तं, भूत्वा  
 पश्येदित्य् उपासनस्य शमाद्य्-अङ्गकत्वं स्थापितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To him (i.e., to such a pupil) who, with restrained senses and fully tranquilled mind, has thus approached him (i.e., the preceptor), that wise man (the Guru) should speak of that knowledge of the Brahman by which the ever-existent and indestructible Person (Puruṣa) is known." [Muṇḍ. Up. I. 2. 12 & 13]. 'Should speak of' has (here) the same meaning as 'should teach'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-गुरु अपने निकट उपस्थित प्रशान्तचित्त संयतेन्द्रिय शिष्य को ब्रह्मविद्या का उपदेश दें जिससे कि वह अक्षर तथा सत्य से अवगत हो जाय"—
-</details>
 </details>
 
 ## अक्षय्य-ब्रह्म-श्रुतयः
@@ -734,11 +761,24 @@ To him (i.e., to such a pupil) who, with restrained senses and fully tranquilled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the other hand, 
 
 > 'He who knows Brahman attains the Highest' (Taitt. Up. II, 1, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who knows the Brahman attains the Highest." [Taitt. Up. II. 1. 1].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मवेत्ता परब्रह्म को प्राप्त करता है"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -759,16 +799,6 @@ On the other hand,
 
 अत्रानुवाके "यतो वाचो निवर्त्तन्त" इति श्रवणाद् अनन्त-स्थिर-फलत्व-सिद्धिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who knows the Brahman attains the Highest." [Taitt. Up. II. 1. 1].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मवेत्ता परब्रह्म को प्राप्त करता है"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -779,9 +809,22 @@ On the other hand,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He who sees this does not see death' (Cḥ. Up. VII, 26, 2); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He comes not to death again who sees that One." [?]. "He who sees (that One) does not see Death." [Chhānd. Up. VII. 26. 2].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पुनः मृत्यु को प्राप्त नहीं करता"— "वह एक ही वस्तु को देखता है, जागतिक कामनाओं को न देखने वाला मृत्यु को नहीं देखता"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -817,16 +860,6 @@ On the other hand,
 
 न पुनर् इत्यादि-वाक्यं ब्रह्मणि दृष्टे मृत्युप्रमुख-निवृत्तिर् इति ज्ञापनार्थम् न पश्यो मृत्युमित्य्-अत्रापि पश्य-शब्दस्य ब्रह्म-दर्शीत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He comes not to death again who sees that One." [?]. "He who sees (that One) does not see Death." [Chhānd. Up. VII. 26. 2].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पुनः मृत्यु को प्राप्त नहीं करता"— "वह एक ही वस्तु को देखता है, जागतिक कामनाओं को न देखने वाला मृत्यु को नहीं देखता"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -836,9 +869,22 @@ On the other hand,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He becomes a self-ruler' (Cḥ. Up. VII, 25, 2); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He (who knows the Brahman) becomes free." [Chhānd. Up. VII. 25. 2].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह स्वतन्त्र हो जाता है"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -859,16 +905,6 @@ On the other hand,
 
 "स्वराट् स्वतन्त्रो विज्ञेय" इति नैघण्टुकाः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He (who knows the Brahman) becomes free." [Chhānd. Up. VII. 25. 2].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह स्वतन्त्र हो जाता है"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -879,11 +915,24 @@ On the other hand,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Knowing him he becomes immortal here' (Taitt. Ār. III, 12, 7);  
 > 'Having known him he passes over death;  
 there is no other path to go' (Śvet. Up. VI, 15); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who knows Him thus becomes immortal here. There is no other path for the attainment of final release." [Taitt. Ār. III. 12. 7].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसको जानने वाला अमृत हो जाता है, उसे जानकर मृत्यु का अतिक्रमण करता है, इसके अतिरिक्त मोक्ष का दूसरा उपाय नहीं है"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -900,16 +949,6 @@ there is no other path to go' (Śvet. Up. VI, 15);
 
 तम् एवं-विद्वान् इति वाक्येन निर्विशेषचिन्-मात्र-ज्ञान-देवतान्तरोपासनाद्य्-उपायान्तर-व्यावृत्ति-सिद्धिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who knows Him thus becomes immortal here. There is no other path for the attainment of final release." [Taitt. Ār. III. 12. 7].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसको जानने वाला अमृत हो जाता है, उसे जानकर मृत्यु का अतिक्रमण करता है, इसके अतिरिक्त मोक्ष का दूसरा उपाय नहीं है"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -923,12 +962,25 @@ there is no other path to go' (Śvet. Up. VI, 15);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Having known as separate his Self and the Mover,  
 pleased thereby he goes to immortality'  
 (Śvet. Up. I, 6).
 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Knowing the individual self and the Impeller (i.e., the Brahman) to be separate, and being therefore blessed by Him, he attains immortality." [Śvet. Up. I. 6]. To the same effect there are also other texts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्रेरक आत्मा को भिन्न मानकर उसका कृपा पात्र होता है और उसी से अमृतत्व प्राप्त करता है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -964,16 +1016,6 @@ pleased thereby he goes to immortality'
 मीमांसा-निरपेक्षं स्वर्गादेर् एव केवल-कर्म-फलत्वं,  
 स्वर्गादेश् च क्षयित्वं, ब्रह्मोपासनस्याक्षय-फलत्वं च ज्ञायत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Knowing the individual self and the Impeller (i.e., the Brahman) to be separate, and being therefore blessed by Him, he attains immortality." [Śvet. Up. I. 6]. To the same effect there are also other texts.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्रेरक आत्मा को भिन्न मानकर उसका कृपा पात्र होता है और उसी से अमृतत्व प्राप्त करता है।" इत्यादि।
-</details>
 </details>
 
 ## कर्म-मीमांसापेक्षा ब्रह्म-मीमांसापेक्षेव
@@ -990,11 +1032,24 @@ pleased thereby he goes to immortality'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But – an objection here is raised--
 
 > the mere learning of the Veda with its auxiliary disciplines gives rise to the knowledge that the heavenly world and the like are the results of works, and that all such results are transitory, while immortality is the fruit of meditation on Brahman. Possessing such knowledge, a person desirous of final release may at once proceed to the enquiry into Brahman; and what need is there of a systematic consideration of religious duty (i.e. of the study of the Purva Mimāṁsā)? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that Svarga (the celestial world of enjoyment) and other such results of works, the destructibility of Svarga and of such other things, and immortality as the result of the worship of the Brahman—are (all) undoubtedly made out merely by learning the Vedas with their limbs; and that (therefore) he, who (having so learnt the Vedas) is desirous of obtaining final release, may at once betake himself to the enquiry into the Brahman immediately afterwards. What then is the reason for the (alleged) necessity of the (previous) enquiry into (ritualistic) duty (dharma)?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) वेद वेदाङ्ग के अध्ययन से ही कर्मों की स्वर्गादि फलता, स्वर्गादि की क्षीणता एवं ब्रह्मोपासना की अमृतफलता ज्ञात हो जाती है तो मोक्ष की इच्छा वालों की ब्रह्म जिज्ञासा में ही प्रवृत्ति होगी, उन्हें धर्म विचार की अपेक्षा ही क्या है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1027,16 +1082,6 @@ But – an objection here is raised--
 कर्मणो ऽल्पास्थिर-फलत्व-ज्ञानेन मुमुक्षा-सिद्ध्य्-अर्थं हि कर्म-विचारः, तन्-निरपेक्षमेवाल्पास्थिर-फलत्व-ज्ञानान् मुमुक्षा-सिद्धेः  
 ब्रह्म-जिज्ञासैव कर्त्तव्या, धर्म-विचारे प्रयोजनाभावादित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that Svarga (the celestial world of enjoyment) and other such results of works, the destructibility of Svarga and of such other things, and immortality as the result of the worship of the Brahman—are (all) undoubtedly made out merely by learning the Vedas with their limbs; and that (therefore) he, who (having so learnt the Vedas) is desirous of obtaining final release, may at once betake himself to the enquiry into the Brahman immediately afterwards. What then is the reason for the (alleged) necessity of the (previous) enquiry into (ritualistic) duty (dharma)?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) वेद वेदाङ्ग के अध्ययन से ही कर्मों की स्वर्गादि फलता, स्वर्गादि की क्षीणता एवं ब्रह्मोपासना की अमृतफलता ज्ञात हो जाती है तो मोक्ष की इच्छा वालों की ब्रह्म जिज्ञासा में ही प्रवृत्ति होगी, उन्हें धर्म विचार की अपेक्षा ही क्या है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1047,9 +1092,22 @@ It may, however, be said that Svarga (the celestial world of enjoyment) and othe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --If this reasoning were valid, we reply, tin – person desirous of release need not even apply himself to the study of the Sārīraka Mīmāṁsā, since Brahman is known from the mere reading of the Veda with its auxiliary disciplines.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so asked—we reply: "Let him not enter on the study of the Mīmāṁsā of the Embodied also, since, by merely learning the Vedas with their limbs, all things become known."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उत्तर) यदि ऐसी ही बात है कि वेदाध्ययन से ही सब कुछ ज्ञात हो जाता है तो शारीरक मीमांसा में ही क्यों प्रवृत्ति होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1072,16 +1130,6 @@ It may, however, be said that Svarga (the celestial world of enjoyment) and othe
 वेदान्त-वाक्यान्य् अपि स्फुटार्थानि ह्यस्माभिरुदाहृतानि, तेषामर्थो ऽपि मीमांसानपेक्षं ज्ञायते  
 अतो ऽनन्त-स्थिर-फल-ज्ञानाय न ब्रह्म-विचारः कर्त्तव्य इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so asked—we reply: "Let him not enter on the study of the Mīmāṁsā of the Embodied also, since, by merely learning the Vedas with their limbs, all things become known."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उत्तर) यदि ऐसी ही बात है कि वेदाध्ययन से ही सब कुछ ज्ञात हो जाता है तो शारीरक मीमांसा में ही क्यों प्रवृत्ति होगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1098,9 +1146,22 @@ If so asked—we reply: "Let him not enter on the study of the Mīmāṁsā of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > True. Such knowledge arises indeed immediately (without deeper enquiry). But a matter apprehended in this immediate way is not raised above doubt and mistake. Hence a systematic discussion of the Vedānta-texts must he undertaken in order that their sense may be fully ascertained--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be again said, however,—"True, there certainly arises a prima facie notion (of all those things mentioned above); still, as a sentence is capable of definitely importing a true meaning only when it is supported by logic, this notion, even though it at first sight appears of itself, does not transcend doubt and wrong apprehension. Hence to determine that (true meaning), an enquiry into Vedāntic passages has to be undertaken."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(पूर्वपक्ष) उक्त विषयों की सामान्य प्रतीति अध्ययन से हो जाती है ऐसा सत्य है; फिर भी न्यायानुमोदित वाक्य के अर्थनिर्णायक होने से अविचारित रूप से प्रतीत होने वाला सामान्य अर्थ संशय और विपर्यय (भ्रम) की निवृत्ति नहीं कर पाता, इसलिए अर्थ निर्णायक वेदान्त वाक्यों का विचार आवश्यक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1121,16 +1182,6 @@ If so asked—we reply: "Let him not enter on the study of the Mīmāṁsā of t
 सत्यम् इत्यर्द्धाङ्गीकारे आपात-प्रतीतावभ्युपगमः, ब्रह्म-विचार-नैरपेक्ष्ये ऽनभ्युपगमः - आपातेति ।  
 अपात-प्रतीतिः अज्ञान-निवृत्ति-मात्रेण संशय-विपर्यय-सह-ज्ञानम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be again said, however,—"True, there certainly arises a prima facie notion (of all those things mentioned above); still, as a sentence is capable of definitely importing a true meaning only when it is supported by logic, this notion, even though it at first sight appears of itself, does not transcend doubt and wrong apprehension. Hence to determine that (true meaning), an enquiry into Vedāntic passages has to be undertaken."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(पूर्वपक्ष) उक्त विषयों की सामान्य प्रतीति अध्ययन से हो जाती है ऐसा सत्य है; फिर भी न्यायानुमोदित वाक्य के अर्थनिर्णायक होने से अविचारित रूप से प्रतीत होने वाला सामान्य अर्थ संशय और विपर्यय (भ्रम) की निवृत्ति नहीं कर पाता, इसलिए अर्थ निर्णायक वेदान्त वाक्यों का विचार आवश्यक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1141,9 +1192,22 @@ It may be again said, however,—"True, there certainly arises a prima facie not
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We agree. But you will have to admit that for the very same reason we must undertake a systematic enquiry into religious duty!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, (we rejoin): "You please see to it that the enquiry into (ritualistic) duty also has to be undertaken for that very same reason."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उत्तर पक्ष) आपके उक्त मत के अनुसार ही धर्म विचार भी आवश्यक हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1213,16 +1277,6 @@ We agree. But you will have to admit that for the very same reason we must under
 ततः किम् इत्य् अत्राह "न धर्मे "ति ।
 
 कुत इत्यत्राह "अधीते"ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, (we rejoin): "You please see to it that the enquiry into (ritualistic) duty also has to be undertaken for that very same reason."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उत्तर पक्ष) आपके उक्त मत के अनुसार ही धर्म विचार भी आवश्यक हो जाता है।
 </details>
 </details>
 

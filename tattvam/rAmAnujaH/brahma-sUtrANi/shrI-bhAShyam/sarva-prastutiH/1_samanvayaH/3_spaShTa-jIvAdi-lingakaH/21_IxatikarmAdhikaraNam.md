@@ -39,9 +39,19 @@ title = "२१ ईक्षतिकर्माधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. On account of his being designated as the object of seeing, he (i.e. the highest Self) (is that object).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Īkṣatikarmavyapadeśāt saḥ (77)**
+
+The object of the action of seeing is He (i.e., the Supreme Self) on account of (its) being taught (to be the Supreme Self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -69,13 +79,6 @@ title = "२१ ईक्षतिकर्माधिकरणम्"
 तथा अन्तरिक्ष-शब्दस्य न मुखान्तरेण निर्वाहस् सुवच इति शङ्कया सङ्गतिः ।  
 यद् वा आकाश-शब्दस्याम्बरान्त-परत्ववत् ब्रह्मलोक-शब्दस्य नान्यथा निर्वाहो ऽस्तीति शङ्कया सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Īkṣatikarmavyapadeśāt saḥ (77)**
-
-The object of the action of seeing is He (i.e., the Supreme Self) on account of (its) being taught (to be the Supreme Self).
-</details>
 </details>
 
 ## विषयवाक्यप्रदर्शनम्
@@ -90,9 +93,24 @@ The object of the action of seeing is He (i.e., the Supreme Self) on account of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The followers of the Atharva-veda, in the section containing the question asked by Satyakāma, read as follows: 'He again who meditates with this syllable Aum of three Mātrās on the highest Person, he comes to light and to the sun.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the context dealing with the questions put by Satyakāma, (Note 526) the Ātharvaṇikas declare in their scriptures to the following effect:—"But he, who, on the other hand, meditates on the Highest Person with the help of the syllable Om of three mātrās, attains unto the light of the sun;
+
+> **Note 526:** The context is Pr. Up. (V), where Satyakāma, the son of Śibi, asks the preceptor, Pippalāda, some questions about the Oṁkāra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथर्ववेदीय प्रश्नोपनिषद् के सत्यकाम के प्रश्न के प्रसंग में कहा गया कि — "जो त्रिमात्रात्मक अक्षर रूप परंपुरुष का ध्यान करते हैं वह तेज में सूर्य के समान होते हैं;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -104,18 +122,6 @@ The followers of the Atharva-veda, in the section containing the question asked 
 
 **आथर्वणिकाः सत्य-काम-प्रश्ने ऽधीयते** - यः पुनर् एतं .... .... एवं चतुर्मुखत्वे निश्चिते  
 अजरत्वादयो यथा-कथञ्चिन् नेतव्याः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the context dealing with the questions put by Satyakāma, (Note 526) the Ātharvaṇikas declare in their scriptures to the following effect:—"But he, who, on the other hand, meditates on the Highest Person with the help of the syllable Om of three mātrās, attains unto the light of the sun;
-
-> **Note 526:** The context is Pr. Up. (V), where Satyakāma, the son of Śibi, asks the preceptor, Pippalāda, some questions about the Oṁkāra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथर्ववेदीय प्रश्नोपनिषद् के सत्यकाम के प्रश्न के प्रसंग में कहा गया कि — "जो त्रिमात्रात्मक अक्षर रूप परंपुरुष का ध्यान करते हैं वह तेज में सूर्य के समान होते हैं;
 </details>
 </details>
 
@@ -130,9 +136,22 @@ In the context dealing with the questions put by Satyakāma, (Note 526) the Āth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As a snake frees itself from its skin, so he frees himself from evil. He is led up by the Sāman verses to the Brahma-world; he sees the person dwelling in the castle who is higher than the individual souls concreted with bodies and higher (than those)' (Pra. Up. V, 2).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and as a snake is freed from its skin, so is he freed indeed from sin; he is led up into the Brahmaloka (i.e., the world of the Brahman) accompanied with the singing of the sāman; he sees the Highest Person, who is seated in the 'cave' of the heart and is higher than the free self, who in his turn is higher than the embodied individual self." (Pr. Up. V. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि सर्प अपना केंचुल छोड़ देता है, वैसे ही वे भी पाप से छूट जाते हैं। वे सामगणों द्वारा ब्रह्मलोक में ले जाए जाते हैं, वे इन जीवों से श्रेष्ठ परम पुरुष को हृदय में देखते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -145,16 +164,6 @@ As a snake frees itself from its skin, so he frees himself from evil. He is led 
 **"स सामभिर् उन्नीयते"**  
 "एतत् साम गायन्न् आस्ते" इतिवत् साम-गान-सहितैर् इत्य् अर्थः ।  
 यद् वा सान्त्व-वाद-युक्तैर् आतिवाहिकैर् उन्नीयत इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and as a snake is freed from its skin, so is he freed indeed from sin; he is led up into the Brahmaloka (i.e., the world of the Brahman) accompanied with the singing of the sāman; he sees the Highest Person, who is seated in the 'cave' of the heart and is higher than the free self, who in his turn is higher than the embodied individual self." (Pr. Up. V. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि सर्प अपना केंचुल छोड़ देता है, वैसे ही वे भी पाप से छूट जाते हैं। वे सामगणों द्वारा ब्रह्मलोक में ले जाए जाते हैं, वे इन जीवों से श्रेष्ठ परम पुरुष को हृदय में देखते हैं।"
 </details>
 </details>
 
@@ -172,9 +181,22 @@ and as a snake is freed from its skin, so is he freed indeed from sin; he is led
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the terms 'he meditates' and 'he sees' have the same sense, 'seeing' being the result of devout meditation; for according to the principle expressed in the text (Cḥ. Up. III, 14) 'According as man's thought is in this world,' what is reached by the devotee is the object of meditation; and moreover the text exhibits the same object, viz. 'the highest Person' in connexion with both verbs.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, the two words denoting the acts of meditating and of seeing have a common object; inasmuch as such an act of seeing is the result of meditation, and inasmuch as the object of attainment has to be the same as the object of meditation in accordance with the rule—"As is a man's work (of worship) in this world, (so will his attainment be after he has departed this life)"—(Chhānd. Up. III. 14. 1), and inasmuch again as the thing which forms the object of both (the words denoting the acts of meditating and seeing) is recognisably referred to (here) by means of the (same) expression, 'Highest Person'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ ध्यान और दर्शन दोनों को एक ही बतलाया गया है। वैसे दर्शन या साक्षात्कार ध्यान का ही फल है, "पुरुष इस लोक में जैसा चिन्तन करता है" इत्यादि में ध्यान को ही प्राप्य वस्तु का कारण बतलाया गया है। ध्यान और दर्शन दोनों में "परंपुरुष" की प्राप्ति की अभिलाषा रहती है इसीलिए उक्त वाक्य में दोनों को एक विषयक दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -207,16 +229,6 @@ Here the terms 'he meditates' and 'he sees' have the same sense, 'seeing' being 
 बद्धावस्थ-जीव-ध्यानान् मुक्तावस्थस्य प्राप्तिर् इत्य् अनुपपन्नम्,  
 तस्मात् ध्यायतीक्षत्योर् उभयोर् अपि चतुर्मुख-विषयत्वम् एव पूर्व-पक्षी-कर्तुं युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, the two words denoting the acts of meditating and of seeing have a common object; inasmuch as such an act of seeing is the result of meditation, and inasmuch as the object of attainment has to be the same as the object of meditation in accordance with the rule—"As is a man's work (of worship) in this world, (so will his attainment be after he has departed this life)"—(Chhānd. Up. III. 14. 1), and inasmuch again as the thing which forms the object of both (the words denoting the acts of meditating and seeing) is recognisably referred to (here) by means of the (same) expression, 'Highest Person'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ ध्यान और दर्शन दोनों को एक ही बतलाया गया है। वैसे दर्शन या साक्षात्कार ध्यान का ही फल है, "पुरुष इस लोक में जैसा चिन्तन करता है" इत्यादि में ध्यान को ही प्राप्य वस्तु का कारण बतलाया गया है। ध्यान और दर्शन दोनों में "परंपुरुष" की प्राप्ति की अभिलाषा रहती है इसीलिए उक्त वाक्य में दोनों को एक विषयक दिखलाया गया है।
-</details>
 </details>
 
 ## संशयाकारप्रदर्शनम्
@@ -229,9 +241,24 @@ Here, the two words denoting the acts of meditating and of seeing have a common 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here presents itself whether the highest Person in this text be the so-called four-faced Brahmā, the Lord of the mundane egg who represents the individual souls in their collective aspect, or the supreme Person who is the Lord of all.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether the Being referred to in this passage by the expression 'Highest Person' is the four-faced Brahmā (the creator), who is the lord of the egg-shaped universe and is of the form of the totality of the individual selves, or whether it is the Lord of All, who is the Supreme Person. (Note 527)
+
+> **Note 527:** The pūrvapakṣa of Śaṅkara here is that the Apara-Brahman is to be meditated on and the Para-Brahman to be seen, while that of Yādavaprakāśa is that the object of dhyāna is the bound soul and that of vision is the released soul. Pointing out the unreasonableness of having two different objects for the two actions, Rāmānuja deals with another view that Brahmā the creator is to be both meditated on and seen. Here Brahmā is described as the jīvas in their totality, because during naimittika-pralayas, jīvas in the dissolved worlds and their sense organs are gathered in him. See Rāmānuja's commentary on B. G. (VIII. 17–19), etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब संशय होता है कि — परं पुरुष पद से निर्दिष्ट, जीव समष्टि रूप ब्रह्माण्डपति चतुर्मुख हैं अथवा सर्वेश्वर पुरुषोत्तम?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -255,18 +282,6 @@ The doubt here presents itself whether the highest Person in this text be the so
 यदा वैष्णव-पद-प्रत्यभिज्ञानेन ब्रह्म-लोक-शब्दः परम-व्योम-वाची,  
 यदा च जीव-घन-शब्देन चतुर्मुखस्यापि ग्रहणं,  
 तदानीं शान्तत्वाजरत्वादीनां मुख्यत्वाद् ध्यायतीक्षति-कर्म परमात्मेति सिद्धान्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether the Being referred to in this passage by the expression 'Highest Person' is the four-faced Brahmā (the creator), who is the lord of the egg-shaped universe and is of the form of the totality of the individual selves, or whether it is the Lord of All, who is the Supreme Person. (Note 527)
-
-> **Note 527:** The pūrvapakṣa of Śaṅkara here is that the Apara-Brahman is to be meditated on and the Para-Brahman to be seen, while that of Yādavaprakāśa is that the object of dhyāna is the bound soul and that of vision is the released soul. Pointing out the unreasonableness of having two different objects for the two actions, Rāmānuja deals with another view that Brahmā the creator is to be both meditated on and seen. Here Brahmā is described as the jīvas in their totality, because during naimittika-pralayas, jīvas in the dissolved worlds and their sense organs are gathered in him. See Rāmānuja's commentary on B. G. (VIII. 17–19), etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब संशय होता है कि — परं पुरुष पद से निर्दिष्ट, जीव समष्टि रूप ब्रह्माण्डपति चतुर्मुख हैं अथवा सर्वेश्वर पुरुषोत्तम?
 </details>
 </details>
 
@@ -292,9 +307,22 @@ Here the doubt arises whether the Being referred to in this passage by the expre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former view.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps thought right to hold that it is (Brahmā who is) the individual selves in totality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कह सकते हैं कि समष्टि क्षेत्रज्ञ ब्रह्मा ही है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -305,16 +333,6 @@ The Pūrvapakshin maintains the former view.
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 चतुर्मुखस्य समष्टित्वं देवाद्य्-अपेक्षया ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps thought right to hold that it is (Brahmā who is) the individual selves in totality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कह सकते हैं कि समष्टि क्षेत्रज्ञ ब्रह्मा ही है
 </details>
 </details>
 
@@ -333,9 +351,22 @@ It is perhaps thought right to hold that it is (Brahmā who is) the individual s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he argues, on the introductory question, 'He who here among men should meditate until death on the syllable Om, what would he obtain by it?' The text first declares that he who meditates on that syllable as having one Mātrā, obtains the world of men; and next, that he who meditates on it as having two Mātrās obtains the world of the atmosphere. Hence the Brahma-world, which the text after that represents as the object reached by him who meditates on Om as having three syllables, must be the world of Brahmā Caturmukha who is constituted by the aggregate of the individual souls. What the soul having reached that world sees, therefore is the same Brahmā Caturmukha;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? The context (here) begins with the passage—"Now, reverend sir, he among men, who meditates, till he departs this life, on the syllable Om, what is the world he will surely win thereby?" (Pr. Up. V. 1); then it teaches that he who meditates on the syllable Om of one mātrā attains the world of men; thereafter, it states that he who meditates on the syllable (Om) of two mātrās attains the middle world (antarikṣa); and lastly, the brahma-loka, which is mentioned to be the object of attainment for him who meditates on the syllable Om of three mātrās, is made out to be that world which is beyond the middle world (antarikṣa) and belongs to the four-faced Brahmā, who is all the individual selves in their totality. And the lord of that (brahma-loka), who is seen by whoever goes into that (loka or world), is none other than that four-faced Brahmā (the creator).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि "हे भगवन्! इस मनुष्य लोक में जो मनुष्य आजीवन ओंकार का चिन्तन करते हैं वो कौन सा लोक जीत लेते हैं?" ऐसा उपक्रम करके, एकमात्रा का चिन्तन मनुष्य लोक की प्राप्ति कराता है, दो मात्रा का चिन्तन अंतरिक्ष लोक की प्राप्ति कराता है तथा त्रिमात्रा का चिन्तन अंतरिक्ष से श्रेष्ठ ब्रह्मलोक की प्राप्ति कराता है जो कि जीव समष्टि रूप चतुर्मुख ब्रह्मा का लोक है; इत्यादि बतलाया गया है। उस ब्रह्मलोक में प्राप्त जीवों का दृश्यमान पर पुरुष चतुर्मुख ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -348,16 +379,6 @@ For, he argues, on the introductory question, 'He who here among men should medi
 **चतुर्मुखस्ये**ति - भूम्यन्तरिक्ष-क्रम-प्राप्तश् चतुर्मुख-लोक इत्य् अर्थः ।  
 ततः किम् इत्य् अत्राह - **तद्-गतेन चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? The context (here) begins with the passage—"Now, reverend sir, he among men, who meditates, till he departs this life, on the syllable Om, what is the world he will surely win thereby?" (Pr. Up. V. 1); then it teaches that he who meditates on the syllable Om of one mātrā attains the world of men; thereafter, it states that he who meditates on the syllable (Om) of two mātrās attains the middle world (antarikṣa); and lastly, the brahma-loka, which is mentioned to be the object of attainment for him who meditates on the syllable Om of three mātrās, is made out to be that world which is beyond the middle world (antarikṣa) and belongs to the four-faced Brahmā, who is all the individual selves in their totality. And the lord of that (brahma-loka), who is seen by whoever goes into that (loka or world), is none other than that four-faced Brahmā (the creator).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि "हे भगवन्! इस मनुष्य लोक में जो मनुष्य आजीवन ओंकार का चिन्तन करते हैं वो कौन सा लोक जीत लेते हैं?" ऐसा उपक्रम करके, एकमात्रा का चिन्तन मनुष्य लोक की प्राप्ति कराता है, दो मात्रा का चिन्तन अंतरिक्ष लोक की प्राप्ति कराता है तथा त्रिमात्रा का चिन्तन अंतरिक्ष से श्रेष्ठ ब्रह्मलोक की प्राप्ति कराता है जो कि जीव समष्टि रूप चतुर्मुख ब्रह्मा का लोक है; इत्यादि बतलाया गया है। उस ब्रह्मलोक में प्राप्त जीवों का दृश्यमान पर पुरुष चतुर्मुख ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -369,9 +390,24 @@ Why? The context (here) begins with the passage—"Now, reverend sir, he among m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thus only the attribute 'etasmāj' jīvaghanāt parāt param' is suitable; for the collective soul, i. e. Brahmā Caturmukha, residing in the Brahma-world is higher (para) than the distributive or discrete soul (jīva) which is concreted (ghanī-bhūta) with the body and sense-organs, and at the same time is higher (para) than these.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the expression (Note 528)—"who is higher than the higher individual selves in their totality"—(Pr. Up. V. 5)—is (thus) appropriate, inasmuch as the four-faced Brahmā,—who dwells in the brahmaloka and is all the individual selves in their totality—is higher than the individual self in its separateness, who becomes concrete (or embodied) with the body, the senses, etc., and is (only) higher than the body, the senses, etc.
+
+> **Note 528:** The original runs thus: etasmāj jīvaghanāt parāt param. The objector here takes parāt as qualifying jīvaghanāt, and the meaning is as given above. The Vedāntin however takes parāt as a qualified word equivalent to a substantive: and the resulting meaning is: 'who is higher than him who is higher than the individual souls in their totality'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"श्रेष्ठ जीवों से भी श्रेष्ठ" इत्यादि में देह इन्द्रिय आदि से श्रेष्ठ, देह इन्द्रिय आदि सहित घनीभूत जीव पुरुष से, ब्रह्मलोकवासी समष्टि पुरुष चतुर्मुख की श्रेष्ठता का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -385,18 +421,6 @@ and thus only the attribute 'etasmāj' jīvaghanāt parāt param' is suitable; f
 जीवघन-पर-शब्दयोः सामानाधिकरण्येनोपपद्यत इत्य् अर्थः ।  
 ब्रह्मणः समष्टि-पुरुषत्वं देव-तिर्यग्-भावाद्य्-अपेक्षया ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the expression (Note 528)—"who is higher than the higher individual selves in their totality"—(Pr. Up. V. 5)—is (thus) appropriate, inasmuch as the four-faced Brahmā,—who dwells in the brahmaloka and is all the individual selves in their totality—is higher than the individual self in its separateness, who becomes concrete (or embodied) with the body, the senses, etc., and is (only) higher than the body, the senses, etc.
-
-> **Note 528:** The original runs thus: etasmāj jīvaghanāt parāt param. The objector here takes parāt as qualifying jīvaghanāt, and the meaning is as given above. The Vedāntin however takes parāt as a qualified word equivalent to a substantive: and the resulting meaning is: 'who is higher than him who is higher than the individual souls in their totality'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"श्रेष्ठ जीवों से भी श्रेष्ठ" इत्यादि में देह इन्द्रिय आदि से श्रेष्ठ, देह इन्द्रिय आदि सहित घनीभूत जीव पुरुष से, ब्रह्मलोकवासी समष्टि पुरुष चतुर्मुख की श्रेष्ठता का प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -407,9 +431,24 @@ Moreover, the expression (Note 528)—"who is higher than the higher individual 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The highest Person mentioned in the text, therefore, is Brahmāa Caturmukha; and the qualities mentioned further on, such as absence of decay, &c., must be taken in such a way as to agree with that Brahmā.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the 'Highest Person', who is pointed out here, is the four-faced Brahmā himself, who is all the individual selves in their totality. It having been thus definitely determined that it is the four-faced Brahmā (who is the 'Highest Person'), the attributes of being free from old age, etc. (given in the context here) have somehow or other (Note 529) to be interpreted (in relation to him).
+
+> **Note 529:** The qualities enumerated in Pr. Up. (V. 7) are freedom from old age, from death and from fear. The astoundingly long life of Brahmā may justify his being regarded as ever young and deathless. Compared with other souls in saṁsāra, he is fearless.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे ज्ञात होता है कि उक्त प्रसंग में जिस परंपुरुष का व्याख्यान किया गया है, वह समष्टि पुरुष चतुर्मुख ही है। इस प्रकार परं पुरुष की चतुर्मुखता निश्चित हो जाने पर, अजरत्व आदि गुणों का प्रतिपादन भी उन्हीं के लिए किसी न किसी प्रकार करना होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -424,18 +463,6 @@ The highest Person mentioned in the text, therefore, is Brahmāa Caturmukha; and
 चिर-काल-स्थायित्वाभिप्रायेण वा चतुर्मुखस्यैव परिशुद्धावस्थ-स्वरूप-परत्वेन वा निर्वाह इति भावः ।  
 अत एवोपक्रमे "परं चापरं च" इति निर्देशश् च कृत-निर्वाहः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the 'Highest Person', who is pointed out here, is the four-faced Brahmā himself, who is all the individual selves in their totality. It having been thus definitely determined that it is the four-faced Brahmā (who is the 'Highest Person'), the attributes of being free from old age, etc. (given in the context here) have somehow or other (Note 529) to be interpreted (in relation to him).
-
-> **Note 529:** The qualities enumerated in Pr. Up. (V. 7) are freedom from old age, from death and from fear. The astoundingly long life of Brahmā may justify his being regarded as ever young and deathless. Compared with other souls in saṁsāra, he is fearless.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे ज्ञात होता है कि उक्त प्रसंग में जिस परंपुरुष का व्याख्यान किया गया है, वह समष्टि पुरुष चतुर्मुख ही है। इस प्रकार परं पुरुष की चतुर्मुखता निश्चित हो जाने पर, अजरत्व आदि गुणों का प्रतिपादन भी उन्हीं के लिए किसी न किसी प्रकार करना होगा।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -448,9 +475,22 @@ Therefore, the 'Highest Person', who is pointed out here, is the four-faced Brah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this primā facie view the Sūtra replies that the object of seeing is He, i.e. the highest Self, on account of designation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, the reply is—"The object of the action of seeing (in the context) is He (i.e., the Supreme Self) on account of (its) being taught (to be the Supreme Self)." (Ved. Sūt. I. 3. 12). The object of the act of seeing is He, that is, the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सूत्रकार सिद्धान्तरूप से "ईक्षतिकर्म" इत्यादि सूत्र प्रस्तुत करते हैं। अर्थात् वह परमात्मा ईक्षति क्रिया का कर्म है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -463,16 +503,6 @@ To this primā facie view the Sūtra replies that the object of seeing is He, i.
 सिद्धान्तः - **इति प्राप्ते प्रचक्ष्महे - ईक्षतिकर्म-व्यपदेशात् सः** । ...  
 परम् एव ब्रह्म प्राप्यतयोपदिशतीति सर्वं समञ्जसम् । अत ईक्षतिकर्म परमात्मा ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, the reply is—"The object of the action of seeing (in the context) is He (i.e., the Supreme Self) on account of (its) being taught (to be the Supreme Self)." (Ved. Sūt. I. 3. 12). The object of the act of seeing is He, that is, the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सूत्रकार सिद्धान्तरूप से "ईक्षतिकर्म" इत्यादि सूत्र प्रस्तुत करते हैं। अर्थात् वह परमात्मा ईक्षति क्रिया का कर्म है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -483,17 +513,14 @@ If it be so arrived at, the reply is—"The object of the action of seeing (in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text clearly designates the object of seeing as the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुत**😕** व्यपदेशात् – व्यपदिश्यते हीक्षतिकर्म परमात्मत्वेन।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Because it is so taught. Indeed, the object of the act of seeing is taught (here) to be the Supreme Self.
 </details>
@@ -501,6 +528,12 @@ Why? Because it is so taught. Indeed, the object of the act of seeing is taught 
 <details><summary>ललित-कृष्णः</summary>
 
 परमात्मा के लिए ही ईक्षण का निर्देश किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुत**😕** व्यपदेशात् – व्यपदिश्यते हीक्षतिकर्म परमात्मत्वेन।
 </details>
 </details>
 
@@ -516,17 +549,14 @@ Why? Because it is so taught. Indeed, the object of the act of seeing is taught 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the concluding śloka, which refers to that object of seeing, declares that 'by means of the Oṁkāra he who knows reaches that which is tranquil, free from decay, immortal, fearless, the highest'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हि ईक्षतिकर्मविषयतयोदाहृते श्लोके तमोङ्कारेणैवायनेनान्वेति विद्वान्यत्तच्छान्तमजरममृतमभयं परं च (प्रश्न.५.७) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, in the śloka quoted in relation to the object of the act of seeing, there is this:—"Solely by way of the syllable Om, the wise man goes to Him who is calm, free from old age, free from death, free from fear, and is the Highest" (Pr. Up. V. 7).
 </details>
@@ -534,6 +564,12 @@ Accordingly, in the śloka quoted in relation to the object of the act of seeing
 <details><summary>ललित-कृष्णः</summary>
 
 ईक्षण कर्म विषयक उदाहरण के श्लोक में जैसे — "विद्वान् पुरुष ओंकार के अवलंबन से ही शांत, अजर, अमर, अक्षय स्वरूप परमात्मा को प्राप्त करता है" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि ईक्षतिकर्मविषयतयोदाहृते श्लोके तमोङ्कारेणैवायनेनान्वेति विद्वान्यत्तच्छान्तमजरममृतमभयं परं च (प्रश्न.५.७) इति ।
 </details>
 </details>
 
@@ -549,9 +585,24 @@ Accordingly, in the śloka quoted in relation to the object of the act of seeing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 all which attributes properly belong to the highest Self only, as we know from texts such as 'that is the Immortal, that is the fearless, that is Brahman' (Cḥ. Up. IV, 15, i).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The characteristics mentioned here, namely, to be the Highest, to be calm, free from old age, free from fear and free from death, certainly belong to the Supreme Self alone, as (it can be made out) from scriptural passages such as the following: "He (i.e., the Lord) is free from death, He is free from fear, He is the Brahman" (Chhānd. Up. IV. 15. 1). (Note 530)
+
+> **Note 530:** The reference may be to the characteristics mentioned in the sentence, or to those in the quotation from Chhānd. Up. here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा शांत अजर अमर रूप परमात्मा का ही है, ऐसा "एतदमृतम्" इत्यादि श्रुति से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -578,18 +629,6 @@ all which attributes properly belong to the highest Self only, as we know from t
 "शान्तम् अजरम् अमृतम् अभयम्" इति व्यपदेशस्य कथं परमात्म-साधकत्वम् इत्य् अपेक्षायां श्रुत्य्-अन्तरेषु परमात्मनस् तादृक्त्वेन प्रसिद्धेर् इति वक्तव्यम्,  
 अतस् तथात्वेन श्रुत्य्-अन्तर-प्रसिद्धि-द्योतनं **स** इति पदस्य प्रयोजनम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The characteristics mentioned here, namely, to be the Highest, to be calm, free from old age, free from fear and free from death, certainly belong to the Supreme Self alone, as (it can be made out) from scriptural passages such as the following: "He (i.e., the Lord) is free from death, He is free from fear, He is the Brahman" (Chhānd. Up. IV. 15. 1). (Note 530)
-
-> **Note 530:** The reference may be to the characteristics mentioned in the sentence, or to those in the quotation from Chhānd. Up. here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा शांत अजर अमर रूप परमात्मा का ही है, ऐसा "एतदमृतम्" इत्यादि श्रुति से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -600,9 +639,22 @@ The characteristics mentioned here, namely, to be the Highest, to be calm, free 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The qualification expressed in the clause 'etasmā_g g_īva.--ghanāt,' &c. may also refer to the highest Self only, not to Brahmā Caturmukha; for the latter is himself comprehended by the term 'jīvaghana.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The statement—"He is higher than him who is higher than this embodied individual self" (Pr. Up. V. 5)—is also given to denote the Supreme Self, not the four-faced Brahmā, because he also comes within the meaning of the word jīvaghana (i.e., the embodied individual self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"एतस्माज्जीवघनात् परात्परम्" इत्यादि श्रुति में भी परमात्मा का ही निर्देश है, चतुर्मुख ब्रह्मा का नहीं। ब्रह्मा को भी जीवघन ही बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -615,16 +667,6 @@ The qualification expressed in the clause 'etasmā_g g_īva.--ghanāt,' &c. may 
 व्यपदेश-शब्द-विवक्षितं हेत्व्-अन्तरम् आह - **एतस्माद्** इति ।  
 कथं चतुर्मुखस्यैतद्-व्यपदेशासम्भव इत्य् अत्राह - **तस्यापी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The statement—"He is higher than him who is higher than this embodied individual self" (Pr. Up. V. 5)—is also given to denote the Supreme Self, not the four-faced Brahmā, because he also comes within the meaning of the word jīvaghana (i.e., the embodied individual self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"एतस्माज्जीवघनात् परात्परम्" इत्यादि श्रुति में भी परमात्मा का ही निर्देश है, चतुर्मुख ब्रह्मा का नहीं। ब्रह्मा को भी जीवघन ही बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -634,9 +676,22 @@ The statement—"He is higher than him who is higher than this embodied individu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For that term denotes all souls which are embodied owing to karman;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, he is called jīvaghana, who, in consequence of his karma, is an embodied being.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्मों के फलस्वरूप देह प्राप्ति ही जीवघनत्व है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -648,16 +703,6 @@ For that term denotes all souls which are embodied owing to karman;
 
 कथं तस्य जीव-घन-शब्द-गृहीतत्वम् इत्य् अत्राह - **यस्य ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, he is called jīvaghana, who, in consequence of his karma, is an embodied being.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्मों के फलस्वरूप देह प्राप्ति ही जीवघनत्व है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -667,9 +712,24 @@ Indeed, he is called jīvaghana, who, in consequence of his karma, is an embodie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that Caturmukha is one of those we know from texts such as 'He who first creates Brahmā' (Śvet. Up. VI, 18).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In relation to the four-faced Brahmā also, this (condition) of being embodied is taught in the scriptures in passages such as the following:—"He (i.e., the Lord) creates the four-faced Brahmā at first" (Śvet. Up. VI. 18). (Note 531)
+
+> **Note 531:** The Upaniṣad text goes on: "and then communicates the Vedas to him." This shows the limited range of the knowledge of the creator, and his being subject to karma and embodied.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+चतुर्मुख ब्रह्मा के जन्म की बात भी "जिन्होंने प्रथम ब्रह्मा को उत्पन्न किया" इत्यादि में प्रसिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -705,18 +765,6 @@ and that Caturmukha is one of those we know from texts such as 'He who first cre
 तेनापि सङ्कोचक-कर्म-सम्बन्ध-सिद्धिः,  
 एवं सृज्यत्वाद् उपदेश-सापेक्ष-ज्ञान-प्रसरत्वाच् च कर्म-वश्यत्वाच् चतुर्मुखस्य जीव-घन-शब्द-गृहीतत्व-सिद्धिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In relation to the four-faced Brahmā also, this (condition) of being embodied is taught in the scriptures in passages such as the following:—"He (i.e., the Lord) creates the four-faced Brahmā at first" (Śvet. Up. VI. 18). (Note 531)
-
-> **Note 531:** The Upaniṣad text goes on: "and then communicates the Vedas to him." This shows the limited range of the knowledge of the creator, and his being subject to karma and embodied.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-चतुर्मुख ब्रह्मा के जन्म की बात भी "जिन्होंने प्रथम ब्रह्मा को उत्पन्न किया" इत्यादि में प्रसिद्ध है।
-</details>
 </details>
 
 ## चतुर्मुखपरत्वे युक्तिः, तन्निरासश्च
@@ -731,9 +779,22 @@ In relation to the four-faced Brahmā also, this (condition) of being embodied i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any strength in the argument that, since the Brahma-world mentioned in the text is known to be the world of Caturmukha, as it follows next on the world of the atmosphere, the being abiding there must needs be Caturmukha. We rather argue as follows – as from the concluding clause 'that which is tranquil, free from decay,' &c., we ascertain that the object of intuition is the highest Brahman, the Brahma-world spoken of as the abode of the seeing devotee cannot be the perishable world of Brahmā Caturmukha.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This again has been stated above, namely, that the brahma-loka pointed out to be beyond the middle world (antarikṣa-loka), is seen to be the world of the four-faced Brahmā, and that, therefore, he who resides therein (as its lord) is this four-faced creator. This is not right. In the passage which says—"He is calm, free from old age, free from death, free from fear" (Pr. Up. V. 7)—the object of the act of seeing is definitely determined to be the Supreme Self: therefore, the brahma-loka which is pointed out to be the (final) abode of (such a) seer does not deserve to be the perishable world of the four-faced Brahmā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कि — अंतरिक्ष लोक के ऊपर जो ब्रह्मलोक है, वह ब्रह्मा का ही लोक प्रतीत होता है, क्योंकि वहाँ के दर्शनीय पुरुष चतुर्मुख हैं; सो यह कथन भी असंगत है, क्योंकि — जब "यच्छान्तमजरम्" इत्यादि से परमात्मा का ईक्षण कर्म निश्चित हो चुका तब ब्रह्मलोक जो कि ईक्षण कर्म वाले का ही स्थान है, वह क्षयशील ब्रह्मा का लोक कैसे हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -744,16 +805,6 @@ Nor is there any strength in the argument that, since the Brahma-world mentioned
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **यत् पुनर्** इत्य् अनूदितं पूर्व-पक्ष-हेतुं परिहरति - **तद् अयुक्तम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This again has been stated above, namely, that the brahma-loka pointed out to be beyond the middle world (antarikṣa-loka), is seen to be the world of the four-faced Brahmā, and that, therefore, he who resides therein (as its lord) is this four-faced creator. This is not right. In the passage which says—"He is calm, free from old age, free from death, free from fear" (Pr. Up. V. 7)—the object of the act of seeing is definitely determined to be the Supreme Self: therefore, the brahma-loka which is pointed out to be the (final) abode of (such a) seer does not deserve to be the perishable world of the four-faced Brahmā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कि — अंतरिक्ष लोक के ऊपर जो ब्रह्मलोक है, वह ब्रह्मा का ही लोक प्रतीत होता है, क्योंकि वहाँ के दर्शनीय पुरुष चतुर्मुख हैं; सो यह कथन भी असंगत है, क्योंकि — जब "यच्छान्तमजरम्" इत्यादि से परमात्मा का ईक्षण कर्म निश्चित हो चुका तब ब्रह्मलोक जो कि ईक्षण कर्म वाले का ही स्थान है, वह क्षयशील ब्रह्मा का लोक कैसे हो सकता है।
 </details>
 </details>
 
@@ -771,17 +822,14 @@ This again has been stated above, namely, that the brahma-loka pointed out to be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A further reason for this conclusion is supplied by what the text says about 'him who is freed from all evil being led up by the Sāman verses to the world of Brahman'; for the place reached by him who is freed from all evil cannot be the mere abode of Caturmukha.
 </details>
 
-<details><summary>मूलम्</summary>
-
-किञ्च यथा पादोदरस्त्वचा विनिर्मुच्यते एवं ह वै स पाप्मना विनिर्मुक्तस्स सामभिरुन्नीयते ब्रह्मलोकम् (प्रश्न.५.२) इति सर्वपापविनिर्मुक्तस्य प्राप्यतयोच्यमानं न चतुर्मुखस्थानम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Further, in accordance with the statement beginning with—"As a snake is freed from its skin, so is he freed, indeed, from sin; he is led up into the Brahma-loka (or the world of the Brahman), accompanied with the singing of the sāman" (Pr. Up. V. 5)—what is mentioned as the goal to be attained by him, who is freed from all sin, cannot be the abode of the four-faced Brahmā (the creator).
 </details>
@@ -789,6 +837,12 @@ Further, in accordance with the statement beginning with—"As a snake is freed 
 <details><summary>ललित-कृष्णः</summary>
 
 तथा — "जैसे सर्प केंचुल छोड़ देता है, वैसे ही वह साधक भी पापों को छोड़ देता है, सामगण उसे ब्रह्मलोक पहुँचाते हैं।" इत्यादि में उदाहृत निष्पाप पुरुष के लिए जिस प्राप्य लोक का वर्णन किया गया है वह चतुर्मुख का स्थान नहीं हो सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च यथा पादोदरस्त्वचा विनिर्मुच्यते एवं ह वै स पाप्मना विनिर्मुक्तस्स सामभिरुन्नीयते ब्रह्मलोकम् (प्रश्न.५.२) इति सर्वपापविनिर्मुक्तस्य प्राप्यतयोच्यमानं न चतुर्मुखस्थानम्।
 </details>
 </details>
 
@@ -800,9 +854,22 @@ Further, in accordance with the statement beginning with—"As a snake is freed 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence also the concluding śloka says with reference to that Brahma-world 'that which the wise teach':
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is for this very reason that, in the (scriptural) śloka quoted (here), the following declaration is made concerning this same Brahma-loka—"That which the transcendental seers know is this" (Pr. Up. V. 7).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उदाहरणरूप से प्रस्तुत श्लोक में इस लोक को ब्रह्मलोक कहा गया है "जिसे कवि ही जानते हैं," इत्यादि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -814,16 +881,6 @@ Hence also the concluding śloka says with reference to that Brahma-world 'that 
 
 परमात्म-लोकत्वे हेतु-त्रयम् आह - **यत् तद्** इत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is for this very reason that, in the (scriptural) śloka quoted (here), the following declaration is made concerning this same Brahma-loka—"That which the transcendental seers know is this" (Pr. Up. V. 7).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उदाहरणरूप से प्रस्तुत श्लोक में इस लोक को ब्रह्मलोक कहा गया है "जिसे कवि ही जानते हैं," इत्यादि
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -832,6 +889,19 @@ It is for this very reason that, in the (scriptural) śloka quoted (here), the f
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The 'transcendental seers' (here) are the transcendental knowers.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कवयः का अर्थ सूरयः (ज्ञानीभक्त) है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -842,16 +912,6 @@ It is for this very reason that, in the (scriptural) śloka quoted (here), the f
 
 **कवयः सूरय** इति - कवयः - क्रान्त-दर्शिनः ।  
 अकर्म-वश्यत्वाद् असङ्कुचित-ज्ञानाः, सूरयश् च ज्ञानाधिकाः प्रसिद्धाः, अतो ऽर्थ-वशात् सूरि-प्रत्यभिज्ञानम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The 'transcendental seers' (here) are the transcendental knowers.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कवयः का अर्थ सूरयः (ज्ञानीभक्त) है।
 </details>
 </details>
 
@@ -866,9 +926,24 @@ The 'transcendental seers' (here) are the transcendental knowers.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 what the wise see and teach is the abode of the highest, of Vishṇu; cp. the text 'the wise ever see that highest abode of Vishṇu.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that which is worthy to be seen by the transcendental knowers is the abode of Viṣṇu, since it is stated to be so in the following among other passages (Note 532): "The transcendental seers always see that highest home of Viṣṇu" (Pr. Up. V. 10 and Taitt. Saṁh. IV. 2. 9. 4).
+
+> **Note 532:** Vide Chhānd. Up. VIII. 3. 4, 7. 4, 8. 3, 10. 1; Maitrī. Up. II. 2; and Nṛis. Up.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूरियों के द्वारा दृष्ट वैष्णव पद "तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः" इत्यादि वाक्यों में बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -884,18 +959,6 @@ what the wise see and teach is the abode of the highest, of Vishṇu; cp. the te
 सर्व-कर्म-विनिर्मुक्तस्य प्राप्य-स्थानत्वात्,  
 सूरिभिर् दृश्यत्व-प्रत्यभिज्ञानाच् च न चतुर्मुख-लोक इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that which is worthy to be seen by the transcendental knowers is the abode of Viṣṇu, since it is stated to be so in the following among other passages (Note 532): "The transcendental seers always see that highest home of Viṣṇu" (Pr. Up. V. 10 and Taitt. Saṁh. IV. 2. 9. 4).
-
-> **Note 532:** Vide Chhānd. Up. VIII. 3. 4, 7. 4, 8. 3, 10. 1; Maitrī. Up. II. 2; and Nṛis. Up.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूरियों के द्वारा दृष्ट वैष्णव पद "तद्विष्णोः परमं पदं सदा पश्यन्ति सूरयः" इत्यादि वाक्यों में बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -905,9 +968,22 @@ And that which is worthy to be seen by the transcendental knowers is the abode o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it even strictly true that the world of Brahmā follows on the atmosphere, for the svarga-world and several others lie between the two.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, the world of the four-faced Brahmā is not (immediately) above the middle world (antarikṣa); because there are, in the interval (between), many (other worlds), such as the world known as Svarga, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अंतरिक्ष के बाद चतुर्मुख का लोक ही नहीं है, मध्य में स्वर्ग आदि और भी बहुत से लोक हैं, इससे भी उक्त बात कट जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -927,16 +1003,6 @@ Nor is it even strictly true that the world of Brahmā follows on the atmosphere
 अस्वारस्यं तुल्यम् इत्य् अर्थः ।  
 ननु नास्माकं व्यवहितत्वाद् अस्वारस्यम्, अन्तरिक्ष-शब्दस्य ब्रह्म-लोकाद् अर्वाचीन-लोकानां प्रदर्शनार्थत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, the world of the four-faced Brahmā is not (immediately) above the middle world (antarikṣa); because there are, in the interval (between), many (other worlds), such as the world known as Svarga, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अंतरिक्ष के बाद चतुर्मुख का लोक ही नहीं है, मध्य में स्वर्ग आदि और भी बहुत से लोक हैं, इससे भी उक्त बात कट जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -954,9 +1020,22 @@ Again, the world of the four-faced Brahmā is not (immediately) above the middle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore shortly explain the drift of the whole chapter as follows. At the outset of the reply given to Satyakāma there is mentioned, in addition to the highest (para) Brahman, a lower (apara) Brahman. This lower or effected (kārya) Brahman is distinguished as twofold, being connected either with this terrestrial world or yonder, non-terrestrial, world. Him who meditates on the Praṇava as having one syllable, the text declares to obtain a reward in this world – he reaches the world of men. He, on the other hand, who meditates on the Praṇava as having two syllables is said to obtain his reward in a super-terrestrial sphere – he reaches the world of the atmosphere. And he finally who, by means of the trisyllabic Praṇava which denotes the highest Brahman, meditates on this very highest Brahman, is said to reach that Brahman, i. e. the supreme Person.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in the reply given (to Satyakāma) to the effect—"This syllable Om is, indeed, O Satyakāma, that Brahman, which is the highest and the lowest; therefore, the wise man attains either of them by this means alone" (Pr. Up. V. 2)—that Brahman, who is pointed out to be the lower in His condition as effect, is divided into two kinds, one as belonging to this world and the other to the next; then it is stated that those who meditate on the syllable Om of one mātrā will obtain thereby the mundane result, which is the attainment of the world of men; then, again, it is stated that those who meditate on the syllable Om of two mātrās will obtain the other-worldly result, which is indicated by the word antarikṣa; lastly, there is the teaching that the Highest Brahman Himself is to be attained by those, who (constantly) meditate on the Highest Person with the help of the syllable Om of three mātrās, which (itself) denotes the Highest Brahman. Thus the whole (of our argument) is consistent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सत्यकाम! जो यह ओंकार है, यही पर और अपर ब्रह्म है, उपासक विद्वान् इसकी उपासना करके एक एक लोकों की प्राप्ति करते हैं।" इस आचार्य द्वारा दिए गए उत्तर में, जिस अपर कार्य ब्रह्म का उल्लेख किया गया है, उसके ऐहिक और आमुष्मिक दो रूप दिखलाकर, एकमात्रा के प्रणव के उपासकों की मनुष्य लोक प्राप्ति, द्विमात्रा के उपासकों की अंतरिक्ष नाम वाली आमुष्मिक प्राप्ति बतलाकर, त्रिमात्रा वाले परब्रह्म वाची प्रणव से, परंपुरुष के ध्यान करने वालों को परब्रह्म की ही प्राप्ति बतलाई है, इस प्रकार प्रासंगिक असंगति का सामंजस्य कर दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1010,16 +1089,6 @@ We therefore shortly explain the drift of the whole chapter as follows. At the o
 उपलक्षणतया व्यवधान-परिहारः समानः,  
 "अजरम् अभयम्", "परात् परं पुरिशयं पुरुषम्", "यथा पादोदरस् त्वचा विनिर्मुक्तः", "यत् तत् कवयो वेदयन्ते" इत्यादीनि च वाक्यानि स्वरसानीति वैषम्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in the reply given (to Satyakāma) to the effect—"This syllable Om is, indeed, O Satyakāma, that Brahman, which is the highest and the lowest; therefore, the wise man attains either of them by this means alone" (Pr. Up. V. 2)—that Brahman, who is pointed out to be the lower in His condition as effect, is divided into two kinds, one as belonging to this world and the other to the next; then it is stated that those who meditate on the syllable Om of one mātrā will obtain thereby the mundane result, which is the attainment of the world of men; then, again, it is stated that those who meditate on the syllable Om of two mātrās will obtain the other-worldly result, which is indicated by the word antarikṣa; lastly, there is the teaching that the Highest Brahman Himself is to be attained by those, who (constantly) meditate on the Highest Person with the help of the syllable Om of three mātrās, which (itself) denotes the Highest Brahman. Thus the whole (of our argument) is consistent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सत्यकाम! जो यह ओंकार है, यही पर और अपर ब्रह्म है, उपासक विद्वान् इसकी उपासना करके एक एक लोकों की प्राप्ति करते हैं।" इस आचार्य द्वारा दिए गए उत्तर में, जिस अपर कार्य ब्रह्म का उल्लेख किया गया है, उसके ऐहिक और आमुष्मिक दो रूप दिखलाकर, एकमात्रा के प्रणव के उपासकों की मनुष्य लोक प्राप्ति, द्विमात्रा के उपासकों की अंतरिक्ष नाम वाली आमुष्मिक प्राप्ति बतलाकर, त्रिमात्रा वाले परब्रह्म वाची प्रणव से, परंपुरुष के ध्यान करने वालों को परब्रह्म की ही प्राप्ति बतलाई है, इस प्रकार प्रासंगिक असंगति का सामंजस्य कर दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1029,9 +1098,22 @@ Therefore, in the reply given (to Satyakāma) to the effect—"This syllable Om 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The object of seeing is thus none other than the highest Self.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore the object of the action of seeing is the Supreme Self Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित हो गया कि ईक्षति कर्म परमात्मा का ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1049,16 +1131,6 @@ The object of seeing is thus none other than the highest Self.--
 अधिकरणार्थम् उपसंहरति - **अत** इति ॥  
 इति ईक्षतिकर्माधिकरणम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore the object of the action of seeing is the Supreme Self Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित हो गया कि ईक्षति कर्म परमात्मा का ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1068,9 +1140,12 @@ Therefore the object of the action of seeing is the Supreme Self Himself.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of the 'object of seeing.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

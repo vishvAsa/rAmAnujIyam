@@ -17,9 +17,19 @@ title = "०४ आदित्यादिमत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 6\. And the ideas of Āditya and the rest on the member; on account of this being rational.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 6. Ādityādimatayaśchāṅga upapatteḥ (475)**
+
+In regard to the auxiliary (such as, the udgītha in the ritual), to view (it) as the sun-god etc. is indeed (proper), because it is appropriate.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,13 +46,6 @@ title = "०४ आदित्यादिमत्यधिकरणम्"
 
 > **॥ आदित्यादि-मतयश् चाङ्ग उपपत्तेः ॥ 6 ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 6. Ādityādimatayaśchāṅga upapatteḥ (475)**
-
-In regard to the auxiliary (such as, the udgītha in the ritual), to view (it) as the sun-god etc. is indeed (proper), because it is appropriate.
-</details>
 </details>
 
 ## विषयसंशयौ
@@ -57,9 +60,22 @@ In regard to the auxiliary (such as, the udgītha in the ritual), to view (it) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who shines up there let a man meditate on him as the Udgītha' (Cḥ. Up. I, 3, 1).--With regard to this and similar meditations connected with subordinate parts of sacrificial performances there arises the doubt whether the idea of Āditya and so on has to be superimposed on the subordinate part of the sacrifice, such as the Udgītha, or vice versā (i.e. whether Āditya should be meditated upon under the aspect of the Udgītha, or vice versā).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meditations whose objects are the auxiliaries of rituals are given in the following among other such passages: "He who burns (i.e., the sun), meditate upon him in relation to the udgītha" (Chhānd. Up. I. 3. 1); in this connection the doubt arises whether, in regard to the udgītha etc., which are the auxiliaries of rituals, the view that they are the sun etc. should be taken, or whether in regard to the sun etc. the view that they are the udgītha etc. should be taken.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"य एवासौ तपति" इत्यादि कर्माङ्गाश्रित उपासनाओं के कर्माङ्ग उद्गीथ आदि में आदित्य दृष्टि करना चाहिए अथवा आदित्य आदि में उद्गीथ आदि दृष्टि करनी चाहिए?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -70,16 +86,6 @@ In regard to the auxiliary (such as, the udgītha in the ritual), to view (it) a
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 > **य एवासौ तपति तम् उद्गीथम् ... ... कर्मणाम् अपि फल-साधनत्वम् ; अतः तद्-दृष्टिर् उद्गीथाद्य्-अङ्गे ॥ 6 ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meditations whose objects are the auxiliaries of rituals are given in the following among other such passages: "He who burns (i.e., the sun), meditate upon him in relation to the udgītha" (Chhānd. Up. I. 3. 1); in this connection the doubt arises whether, in regard to the udgītha etc., which are the auxiliaries of rituals, the view that they are the sun etc. should be taken, or whether in regard to the sun etc. the view that they are the udgītha etc. should be taken.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"य एवासौ तपति" इत्यादि कर्माङ्गाश्रित उपासनाओं के कर्माङ्ग उद्गीथ आदि में आदित्य दृष्टि करना चाहिए अथवा आदित्य आदि में उद्गीथ आदि दृष्टि करनी चाहिए?
 </details>
 </details>
 
@@ -92,9 +98,22 @@ The meditations whose objects are the auxiliaries of rituals are given in the fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin holds the former view. For the general principle is that the lower being should be viewed under the aspect of the higher, and the Udgītha and so on, which are parts of the sacrifices through which certain results are effected, are superior to the divinities who do not accomplish any result.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because it stands to reason that in regard to that which is inferior the view that it is superior should be taken, and because also the udgītha etc., owing to their being the auxiliaries of rituals, which are the means of attaining desired results, are superior to the sun etc., which yield no fruits,—the view that they are the udgītha etc. should be taken in regard to the sun etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निकृष्ट में उत्कृष्ट दृष्टि करना चाहिए, इस नियम के अनुसार और कर्माङ्ग होने से फलसाधनभूत उद्गीथ आदि आदित्य आदि से उत्कृष्ट ही निश्चित होते हैं इसलिए उद्गीथ आदि दृष्टि ही समीचीन प्रतीत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -127,16 +146,6 @@ The Pūrvapakshin holds the former view. For the general principle is that the l
 देवतायां यद्-वृत्त-योगात् प्राथम्याच् चोद्देश्यत्वम् इत्य् अपि पूर्व-पक्ष-युक्तिर् अभिप्रेता ।  
 **अफलेभ्यः** — अफल-साधनेभ्यः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because it stands to reason that in regard to that which is inferior the view that it is superior should be taken, and because also the udgītha etc., owing to their being the auxiliaries of rituals, which are the means of attaining desired results, are superior to the sun etc., which yield no fruits,—the view that they are the udgītha etc. should be taken in regard to the sun etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निकृष्ट में उत्कृष्ट दृष्टि करना चाहिए, इस नियम के अनुसार और कर्माङ्ग होने से फलसाधनभूत उद्गीथ आदि आदित्य आदि से उत्कृष्ट ही निश्चित होते हैं इसलिए उद्गीथ आदि दृष्टि ही समीचीन प्रतीत होती है।
-</details>
 </details>
 
 ## सूत्रार्थतः सिद्धान्तः
@@ -148,9 +157,22 @@ Because it stands to reason that in regard to that which is inferior the view th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this view the Sūtra disposes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, the reply to it is given as follows: "In regard to the auxiliary (such as the udgītha in the ritual), to view it as the sun-god etc. is indeed (proper), because it is appropriate" (Ved. Sūt. IV. 1. 6).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "आदित्यादिमतयश्चाङ्गे" इत्यादि सूत्र प्रस्तुत करते हुए सूत्रकार कहते हैं कि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -164,16 +186,6 @@ Of this view the Sūtra disposes.
 इह तु उपासि-शब्देन अव्यवहितम् उद्गीथ-पदं प्रथमाकाङ्क्षितोपास्य-परम् ।  
 व्यवहितं तु आदित्यादि-पदं पाश्चात्य-विशेषणाकाङ्क्षा-पूरकम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, the reply to it is given as follows: "In regard to the auxiliary (such as the udgītha in the ritual), to view it as the sun-god etc. is indeed (proper), because it is appropriate" (Ved. Sūt. IV. 1. 6).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "आदित्यादिमतयश्चाङ्गे" इत्यादि सूत्र प्रस्तुत करते हुए सूत्रकार कहते हैं कि
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -183,14 +195,17 @@ If it be so arrived at, the reply to it is given as follows: "In regard to the a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'cha' (rendered as 'indeed') is used in the sense of determination.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 चशब्दोऽवधारणे;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'cha' (rendered as 'indeed') is used in the sense of determination.
 </details>
 </details>
 
@@ -201,17 +216,14 @@ The word 'cha' (rendered as 'indeed') is used in the sense of determination.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The ideas of Āditya and so on are to be superimposed on the 'members,' i.e. the Udgītha and so on, which are constituent members of the sacrifices;
 </details>
 
-<details><summary>मूलम्</summary>
-
-क्रत्वङ्गे उद्गीथादावादित्यादिदृष्टय एव कार्याः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In regard to the udgītha etc., which are the auxiliaries of rituals, only the views that they are the sun etc. should be taken.
 </details>
@@ -222,6 +234,12 @@ In regard to the udgītha etc., which are the auxiliaries of rituals, only the v
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+क्रत्वङ्गे उद्गीथादावादित्यादिदृष्टय एव कार्याः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -229,14 +247,17 @@ In regard to the udgītha etc., which are the auxiliaries of rituals, only the v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -247,17 +268,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because of the gods only superiority can be established.
 </details>
 
-<details><summary>मूलम्</summary>
-
-उपपत्तेः – आदित्यादीनामेवोत्कृष्टत्वोपपत्तेः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is appropriate"; because the sun etc. can alone be appropriately superior.
 </details>
@@ -268,6 +286,12 @@ because of the gods only superiority can be established.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+उपपत्तेः – आदित्यादीनामेवोत्कृष्टत्वोपपत्तेः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आदित्यादि-देवताराधन-द्वारेण हि कर्मणाम् अपि फल-साधनत्वम्;
@@ -275,9 +299,22 @@ because of the gods only superiority can be established.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For it is only through the propitiation of the gods that sacrifices are capable of bringing about their results.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, through the worship of the deities such as the sun, even rituals get the character of being the means for realising fruits.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आदित्य आदि देवताओं की आराधना के द्वारा ही कर्म की फलसाधनता होती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -300,16 +337,6 @@ For it is only through the propitiation of the gods that sacrifices are capable 
 **"लोकेषु पञ्च-विधं सामोपासीत"** इति लोकानाम् अधिकरणत्व-श्रवणात् तत्र क्रत्वङ्गाध्यासः;  
 **"पृथिवी हिङ्कार"** इति प्रथम-निर्देशाच् च पृथिव्याद्य्-उद्देशेन हिङ्कारत्वादि-दृष्टि-विधिर् इति पूर्व-पक्ष-हेतव उपन्यस्ताः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, through the worship of the deities such as the sun, even rituals get the character of being the means for realising fruits.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आदित्य आदि देवताओं की आराधना के द्वारा ही कर्म की फलसाधनता होती है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -319,9 +346,24 @@ Indeed, through the worship of the deities such as the sun, even rituals get the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Udgītha and the rest therefore are to be viewed under the aspect of Āditya and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the view that they are the sun etc. should be taken in regard to the udgītha etc. (Note 1228)
+
+> **Note 1228:** The pūrvapakṣa assumes that the ritual is greater than the deity propitiated thereby, that the propitiation is incidental and that the fruits are yielded by the ritual. The correct view is that the ritual is of the nature of the worship and propitiation of the deity and that the deity, pleased thereby, grants the desired fruits.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उद्गीथ आदि अङ्गों में उनकी दृष्टि करना ही युक्तियुक्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -380,18 +422,6 @@ The Udgītha and the rest therefore are to be viewed under the aspect of Āditya
 क्रत्वङ्ग-विषयेषु क्रत्वधिकृतानुष्ठेयत्वम् अप्य् अभ्युच्चय-हेतुः स्यात्;  
 सर्वत्राप्य् उत्कर्षानुगुणम् एव दृष्टि-विशेषणत्व-निर्णयो युक्तः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the view that they are the sun etc. should be taken in regard to the udgītha etc. (Note 1228)
-
-> **Note 1228:** The pūrvapakṣa assumes that the ritual is greater than the deity propitiated thereby, that the propitiation is incidental and that the fruits are yielded by the ritual. The correct view is that the ritual is of the nature of the worship and propitiation of the deity and that the deity, pleased thereby, grants the desired fruits.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उद्गीथ आदि अङ्गों में उनकी दृष्टि करना ही युक्तियुक्त है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -401,9 +431,12 @@ Therefore, the view that they are the sun etc. should be taken in regard to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the ideas of Āditya and so on.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

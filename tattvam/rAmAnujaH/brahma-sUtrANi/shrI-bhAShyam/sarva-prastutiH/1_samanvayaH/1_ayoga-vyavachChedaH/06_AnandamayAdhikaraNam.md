@@ -11,17 +11,14 @@ title = "०६ आनन्दमयाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far the Sūtras have declared that the Brahman which forms the object of enquiry is different from the non-intelligent Pradhāna, which is merely an object of fruition for intelligent beings. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं जिज्ञासितस्य ब्रह्मणश्चेतनभोग्यभूतजडरूपसत्त्वरजस्तमोमयप्रधानाद्व्यावृत्तिरुक्ता 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA VI.**
 
@@ -36,6 +33,12 @@ It has thus been pointed out how the Brahman, who is to be enquired into, is dis
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं जिज्ञासितस्य ब्रह्मणश्चेतनभोग्यभूतजडरूपसत्त्वरजस्तमोमयप्रधानाद्व्यावृत्तिरुक्ता 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इदानीं कर्म-वश्यात् त्रि-गुणात्मक-प्रकृति-संसर्ग-निमित्त- -नाना-विधानन्त-दुःख-सागर-निमज्जनेन अशुद्धात्  
@@ -45,17 +48,14 @@ It has thus been pointed out how the Brahman, who is to be enquired into, is dis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They now proceed to show that Brahman – which is antagonistic to all evil and constituted by supreme bliss – is different from the individual soul, which is subject to karman, whether that soul be in its purified state or in the impure state that is due to its immersion in the ocean of manifold and endless sufferings, springing from the soul's contact with Prakr̥ti (Pradhāna).
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदानीं कर्मवश्यात् त्रिगुणात्मकप्रकृतिसंसर्गनिमित्तनानाविधानन्तदुःखसागरनिमज्जनेन अशुद्धात् शुद्धाच्च प्रत्यगात्मनोऽन्यत् निखिलहेयप्रत्यनीकनिरतिशयानन्दं ब्रह्मेति प्रतिपाद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now, it will be declared that the Brahman, who is hostile to all that is evil and who is unsurpassed bliss itself, is distinct (both) from the subjective self who is pure, and also (from the subjective self) who is under the influence of karma and is (thus) impure, owing to his being immersed in the ocean of varied and endless miseries resulting from his association with the prakriti which is made up of the three qualities (of sattva, &c.).
 </details>
@@ -63,6 +63,12 @@ Now, it will be declared that the Brahman, who is hostile to all that is evil an
 <details><summary>ललित-कृष्णः</summary>
 
 अब शुभाशुभ कर्मो से वशीभूत, त्रिगुणात्मक प्रकृति संबंध से अनेक प्रकार के दुःखों के सागर में निमग्न, बद्ध और मुक्त जीवों से, ब्रह्म की पृथकता, हेयगुण रहित और निरतिशय आनंद रूप से बतलाई जावेगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदानीं कर्मवश्यात् त्रिगुणात्मकप्रकृतिसंसर्गनिमित्तनानाविधानन्तदुःखसागरनिमज्जनेन अशुद्धात् शुद्धाच्च प्रत्यगात्मनोऽन्यत् निखिलहेयप्रत्यनीकनिरतिशयानन्दं ब्रह्मेति प्रतिपाद्यते।
 </details>
 </details>
 
@@ -75,9 +81,19 @@ Now, it will be declared that the Brahman, who is hostile to all that is evil an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13. The Self consisting of Bliss (is the highest Self) on account of multiplication.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sutra 13. Ānandamayobhyāsāt.**
+
+That which is denoted by the word Anandamaya (is the Brahman); because there is, (in the context), the repetition of various grades (of bliss which culminate in the Anandamaya or the Highest Bliss).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -89,13 +105,6 @@ Now, it will be declared that the Brahman, who is hostile to all that is evil an
 
 **आनन्दमयो ऽभ्यासात् ॥** कारण-विषयस्य "तस्माद् वा एतस्माद् आत्मनः" इति वाक्यस्य उत्तरत्र चोद्य-परिहार-मुखेन उदाहरिष्यमाणत्वात् प्रथमम् आत्म-शब्द-व्याख्यानोपक्रम-भूतं "स वा एष पुरुषः" इत्य् आदिमद् उपात्तम्,  
 अत एव हि प्रबन्धान्तरे "तस्माद् वा" इत्य् आदिमद् उदाहृतम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sutra 13. Ānandamayobhyāsāt.**
-
-That which is denoted by the word Anandamaya (is the Brahman); because there is, (in the context), the repetition of various grades (of bliss which culminate in the Anandamaya or the Highest Bliss).
 </details>
 </details>
 
@@ -115,23 +124,26 @@ That which is denoted by the word Anandamaya (is the Brahman); because there is,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the text of the Taittirīyas, 'Different from this Self, which consists of Understanding, is the other inner Self which consists of bliss' (Taitt. Up. II, 5).-- Here the doubt arises whether the Self consisting of bliss be the highest Self, which is different from the inner Self subject to bondage and release, and termed 'jīva' (i.e. living self or individual soul), or whether it be that very inner Self, i.e. the jīva.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तैत्तिरीया अधीयते – स वा एष पुरुषोऽन्नरसमयः (तै.आन.८.१) तस्माद्वा एतस्मात् विज्ञानमयात्। अन्योऽन्तर आत्माऽनन्दमयः (तै.आन.५.२) इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Starting (the exposition of) the subject-matter of the context in the passage "This purusha 358 is thus a modification of the essence of food", —[Taitt. Up. II. 1. 1.], the Taittiriyas recite-"Different from this which consists of understanding (or knowledge) is the (still) inner Self, the Anandamaya (or That which consists of Bliss)." [Taitt. Up. II. 5. 1.]. Here the doubt arises whether this Anandamaya is the Highest Self, who is different from the individual self that is subject to bondage and release, and is generally denoted by the word jiva; or whether (the Anandamaya is) that (individual self) himself. It is perhaps thought right to hold 359 that it is the individual self. Why? Because, in the passage- "This itself is the embodied Self of that (which consists of understanding or knowledge)."—[Taitt. Up. II. 5. 1.]- it is declared that the Anandamaya is associated with an embodiment.
 
 > **Note 358:** The word Purusha is here interpreted to mean the body.
 
 > **Note 359:** The Pūrvapakṣhin or the objector here is the Sankhya.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तैत्तिरीया अधीयते – स वा एष पुरुषोऽन्नरसमयः (तै.आन.८.१) तस्माद्वा एतस्मात् विज्ञानमयात्। अन्योऽन्तर आत्माऽनन्दमयः (तै.आन.५.२) इति ॥
 </details>
 </details>
 
@@ -148,9 +160,22 @@ Starting (the exposition of) the subject-matter of the context in the passage "T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the doubt arises whether the Self consisting of bliss be the highest Self, which is different from the inner Self subject to bondage and release, and termed 'jīva.' (i.e. living self or individual soul), or whether it be that very inner Self, i.e. the jīva.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed the embodied one is that individual self who is in association with the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तैत्तरीयोपनिषद् में "वह पुरुष अन्नरसमय है" ऐसा कहकर इस विज्ञानमय से भी सूक्ष्म एक दूसरा अन्तरात्मा आनंदमय है" ऐसा कहागया। इस पर संदेह होता है कि यह आनंदमय कौन है ? बंधन मुक्ति वाला प्रत्यगात्मा जो कि जीव नाम से जाना जाता है, वह है अथवा उससे श्रेष्ठ परमात्मा है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -182,16 +207,6 @@ Here the doubt arises whether the Self consisting of bliss be the highest Self, 
 तदानीम् आनन्द-प्राचुर्यस्य निरवधिकतया ऽवगतस्य श्रुति-विरुद्धाश्रुतोपाधि-कल्पना-योगेन स्वतः निरतिशयस्य जीवात्मन्य् असम्भवात् तद्-विरोधेन शरीर-सम्बन्धस्य जीवासाधारण-कर्म-मूलत्वाभावाच् च न आनन्दमयः प्रत्यग्-आत्मा,  
 यदा च श्लोक-स्थ-विज्ञान-शब्दो विज्ञान-गुणके प्रत्यग्-आत्मनि वर्तते तदा विज्ञानमय-शब्दस्य अपि प्राचुर्यार्थ-मयडन्ततया प्रत्यग्-आत्मा-वाचित्वाच् च तद्-अन्तर आनन्दमयः परमात्मेति फल-फलि-भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed the embodied one is that individual self who is in association with the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तैत्तरीयोपनिषद् में "वह पुरुष अन्नरसमय है" ऐसा कहकर इस विज्ञानमय से भी सूक्ष्म एक दूसरा अन्तरात्मा आनंदमय है" ऐसा कहागया। इस पर संदेह होता है कि यह आनंदमय कौन है ? बंधन मुक्ति वाला प्रत्यगात्मा जो कि जीव नाम से जाना जाता है, वह है अथवा उससे श्रेष्ठ परमात्मा है ?
-</details>
 </details>
 
 ## साङ्ख्य-पक्षः
@@ -203,19 +218,22 @@ Indeed the embodied one is that individual self who is in association with the b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is that inner Self, the Pūrvapakshin contends.
 </details>
 
-<details><summary>मूलम्</summary>
-
-किं युक्तम्? प्रत्यगात्मेति।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 दोनों में कौन हो सकता है ?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किं युक्तम्? प्रत्यगात्मेति।
 </details>
 </details>
 
@@ -233,19 +251,22 @@ It is that inner Self, the Pūrvapakshin contends.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the text says 'of that this, i.e. the Self consisting of bliss, is the śārīra Self'; and śārīra means that which is joined to a body, in other words, the so-called jīva.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुतः? तस्यैष एव शारीर आत्मा (तै.आन.५.१) इत्यानन्दमयस्य शारीरत्वश्रवणात्; शारीरो हि शरीरसम्बन्धी जीवात्मा॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 विचारने पर तो जीवात्मा ही प्रतीत होता है, क्योंकि - " वह शरीर धारक ही यह आत्मा है" इस वाक्य में आनंदमय के लिए शरीर कहा गया है। शरीर संबंधी जीवात्मा ही, निश्चित होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः? तस्यैष एव शारीर आत्मा (तै.आन.५.१) इत्यानन्दमयस्य शारीरत्वश्रवणात्; शारीरो हि शरीरसम्बन्धी जीवात्मा॥
 </details>
 </details>
 
@@ -260,9 +281,22 @@ For the text says 'of that this, i.e. the Self consisting of bliss, is the śār
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, the text enumerates the different Selfs, beginning with the Self consisting of [[bliss|food, etc.]], to the end that man may obtain the bliss of Brahman, which was, at the outset, stated to be the cause of the world (II, 1), and in the end teaches that the Self consisting of bliss is the cause of the world (II, 6).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be said that the scripture has (here) the aim of showing what that happiness is which is enjoyed by the Brahman, who is declared to be the cause of the world; and that, (with that object in view), it refers in the beginning to what consists of food, &c.; and that, going on step by step, it finally teaches that that same cause of the world is what consists of Bliss.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( प्रतिवाद) नही; जगत कारण के रूप से प्रतिपादित ब्रह्म को सरलता पूर्वक जाना जा सके इसलिए अन्नमयादि रूपों से कहते हुए अंत में आनंदमय को ही जगत का कारण बतलाया गया और उसकी जगत् कारणता को, "उसने संकल्प किया" इस वाक्यगत ईक्षण क्रिया के आधार पर उसे सर्वज्ञ सर्वेश्वर बतलाते हुए सिद्ध किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -277,16 +311,6 @@ But, an objection is raised, the text enumerates the different Selfs, beginning 
 अनेन जगत्-कारण-प्रकरणस्य अविच्-छित्तिर् द्योतिता ।  
 तद् एव जगत्-कारणम् इति वक्ष्यमाण-पर्यालोचनया विभूति-प्रकर्षाधीनातिशयितानन्दस्य आश्रयत्वोपपादकं सकल-जगत्-कारणत्वम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be said that the scripture has (here) the aim of showing what that happiness is which is enjoyed by the Brahman, who is declared to be the cause of the world; and that, (with that object in view), it refers in the beginning to what consists of food, &c.; and that, going on step by step, it finally teaches that that same cause of the world is what consists of Bliss.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-( प्रतिवाद) नही; जगत कारण के रूप से प्रतिपादित ब्रह्म को सरलता पूर्वक जाना जा सके इसलिए अन्नमयादि रूपों से कहते हुए अंत में आनंदमय को ही जगत का कारण बतलाया गया और उसकी जगत् कारणता को, "उसने संकल्प किया" इस वाक्यगत ईक्षण क्रिया के आधार पर उसे सर्वज्ञ सर्वेश्वर बतलाते हुए सिद्ध किया गया है।
-</details>
 </details>
 
 ---
@@ -300,9 +324,17 @@ It may however be said that the scripture has (here) the aim of showing what tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that the cause of the world is the all-knowing Lord, since Scripture says of him that 'he thought,' we have already explained.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that which is the cause of the world has been stated to be the omniscient Lord of all, because it is revealed in the scriptural sentence-"It saw "[Chhand Up. VI. 2. 3.]- that that (cause) is capable of the activity of seeing' (i.e. of thinking).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -313,11 +345,6 @@ And that the cause of the world is the all-knowing Lord, since Scripture says of
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ततः किम् इत्य् आह - जगत्-कारणञ्चेति । ज्ञान-शक्त्य्-उपयोग-ज्ञापनाय जगत्-कारणम् इति पुनर् उपादानम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that which is the cause of the world has been stated to be the omniscient Lord of all, because it is revealed in the scriptural sentence-"It saw "[Chhand Up. VI. 2. 3.]- that that (cause) is capable of the activity of seeing' (i.e. of thinking).
 </details>
 </details>
 
@@ -337,9 +364,22 @@ And that which is the cause of the world has been stated to be the omniscient Lo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That cause of the world, the Pūrvapakshin rejoins, is not different from the jīva; for in the text of the Cḥāndogyas that Being which first is described as the creator of the world is exhibited, in two passages, in co-ordination with the jīva ('having entered into them with that living Self' and 'Thou art that, O Śvetaketu').
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+True, it has been (so) stated; but that (cause of the world) is nothing other than the jiva (or the individual self); because, in the passages-" Entering in along with this individual self which is (also) the same as Myself, &c."—[Chhānd. Up. VI. 3. 2.]; "That thou art, O Svetaketu."—[Chhānd. Up. VI. 8. 7.], that which is pointed out to be the cause of the world is seen to be grammatically equated with the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद) आप तो ठीक कह रहे हैं - वह ब्रह्म जीव से भिन्न है कहाँ ? जैसा कि - "जीव ब्रह्म से स्वयं प्रविष्ट होकर " तथा " श्वेतकेतु तू वही है " इन वाक्यों में कारण रूप से निर्दिष्ट जीव रूप का सामानाधिकरण्य दिखलाया गया है। अभिन्नता का प्रतिपादन ही सामानाधिकरण्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -351,16 +391,6 @@ That cause of the world, the Pūrvapakshin rejoins, is not different from the j�
 
 परिहरति - **सत्यम्** इति चेतनत्वाद् आव अभ्युपगमः, जीवाद अतिरेके विवादः ।  
 सामानाधिकरण्य-निर्देशो ऽस्तु, ततः किं जीवाद अवैलक्षण्यस्य इत्य् अत्राह - **सामानाधिकरण्यम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-True, it has been (so) stated; but that (cause of the world) is nothing other than the jiva (or the individual self); because, in the passages-" Entering in along with this individual self which is (also) the same as Myself, &c."—[Chhānd. Up. VI. 3. 2.]; "That thou art, O Svetaketu."—[Chhānd. Up. VI. 8. 7.], that which is pointed out to be the cause of the world is seen to be grammatically equated with the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद) आप तो ठीक कह रहे हैं - वह ब्रह्म जीव से भिन्न है कहाँ ? जैसा कि - "जीव ब्रह्म से स्वयं प्रविष्ट होकर " तथा " श्वेतकेतु तू वही है " इन वाक्यों में कारण रूप से निर्दिष्ट जीव रूप का सामानाधिकरण्य दिखलाया गया है। अभिन्नता का प्रतिपादन ही सामानाधिकरण्य है।
 </details>
 </details>
 
@@ -374,17 +404,14 @@ True, it has been (so) stated; but that (cause of the world) is nothing other th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the purport of co-ordination is to express oneness of being, as when we say, 'This person here is that Devadatta we knew before.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-सामानाधिकरण्यं ह्येकत्वप्रतिपादनपरम्; यथा सोऽयं देवदत्तः इत्यादौ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 A grammatical equation is indeed intended to give the teaching of oneness (about the things equated therein); as in the instance-" This is that Devadatta", and in other (such instances).
 </details>
@@ -392,6 +419,12 @@ A grammatical equation is indeed intended to give the teaching of oneness (about
 <details><summary>ललित-कृष्णः</summary>
 
 जैसेकि "यह वही देवदत्त है" इत्यादि में सामानाधिकरण्य दिखलाया जाता है ईक्षा पूर्विका सृष्टि चैतन्य जीव की ही बतलाई गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सामानाधिकरण्यं ह्येकत्वप्रतिपादनपरम्; यथा सोऽयं देवदत्तः इत्यादौ।
 </details>
 </details>
 
@@ -404,9 +437,17 @@ A grammatical equation is indeed intended to give the teaching of oneness (about
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And creation preceded by thought can very well be ascribed to an intelligent jīva.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that act of creation which is invariably preceded by 'seeing' (i.e. by thinking) is certainly appropriate to the intelligent individual self (also).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -417,11 +458,6 @@ And creation preceded by thought can very well be ascribed to an intelligent jī
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ईक्षेति । उपपद्यत एव इत्य् एव-कारः अस्वारस्य-सूचकः । साक्षित्वम् एव ईक्षितृत्वम् इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that act of creation which is invariably preceded by 'seeing' (i.e. by thinking) is certainly appropriate to the intelligent individual self (also).
 </details>
 </details>
 
@@ -436,9 +472,22 @@ And that act of creation which is invariably preceded by 'seeing' (i.e. by think
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The connexion of the whole Taittirīya-text then is as follows. In the introductory clause, 'He who knows Brahman attains the Highest,' the true nature of the jīva, free from all connexion with matter, is referred to as something to be attained;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, by means of the passage-"He who knows the Brahman attains the Highest."—[Taitt. Up. II. 1. 1.], that essential nature of the individual self, which is (altogether) free from association with the non-intelligent thing (viz. matter), is taught to be the (final) object of attainment.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मवेत्ता परता प्राप्त करता है" ऐसे जीव के, जनसंसर्ग रहित स्वरूप को प्राप्य बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -457,16 +506,6 @@ The connexion of the whole Taittirīya-text then is as follows. In the introduct
 अतः परमात्मैव प्रतिपाद्यत इति शङ्कां परिहरन् पूर्व-पक्षम् आह - **अतो ब्रह्म-विद्** इति ।  
 अतः शारीरत्व-श्रवणात् सामानाधिकरण्य-बलेन ऐक्यस्य प्रतिपन्नत्वाच् च अचित्-वियुक्त-स्वरूप-प्राप्यता-परत्वं कल्प्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, by means of the passage-"He who knows the Brahman attains the Highest."—[Taitt. Up. II. 1. 1.], that essential nature of the individual self, which is (altogether) free from association with the non-intelligent thing (viz. matter), is taught to be the (final) object of attainment.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मवेत्ता परता प्राप्त करता है" ऐसे जीव के, जनसंसर्ग रहित स्वरूप को प्राप्य बतलाया गया है।
-</details>
 </details>
 
 ---
@@ -484,9 +523,22 @@ Therefore, by means of the passage-"He who knows the Brahman attains the Highest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and of this nature a definition is given in the words, 'The True, knowledge, the Infinite is Brahman.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The definition of that essential nature, which is free from association with the nonintelligent thing (matter), is said to be this, namely, "The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जड संसर्ग रहित स्वरूप का लक्षण इस प्रकार बतलाया गया कि - " ब्रह्म सत्य ज्ञान अनंत स्वरूप है"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -497,16 +549,6 @@ and of this nature a definition is given in the words, 'The True, knowledge, the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 लक्षण-कथनं तत्-प्रतिपत्त्य्-अर्थं तद्-विशेषोक्तिश् च अचिद्-वियुक्ते स्वरूपे सम्भवतीत्य् आह - अचिद्-वियुक्तेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The definition of that essential nature, which is free from association with the nonintelligent thing (matter), is said to be this, namely, "The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जड संसर्ग रहित स्वरूप का लक्षण इस प्रकार बतलाया गया कि - " ब्रह्म सत्य ज्ञान अनंत स्वरूप है"।
 </details>
 </details>
 
@@ -519,9 +561,22 @@ The definition of that essential nature, which is free from association with the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The attainment of the jīva in this form is what constitutes Release,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed final release is nothing other than the attainment of this nature (by the individual self); because "To him who is and has a body, there is no destruction of the pleasing and the unpleasing; the pleasing and the unpleasing touch not him who is and has no body." [Chhānd. Up. VIII. 12. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वस्तुतः उस ब्रह्म के रूप की प्राप्ति ही तो मोक्ष है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -535,16 +590,6 @@ The attainment of the jīva in this form is what constitutes Release,
 हि-शब्दः श्रुति-प्रसिद्धि-द्योतकः ।  
 यद्वा स्वरूपस्य एवौपाधिकाकार-निवृत्ति-मात्र-पर-मोक्ष-शब्द-स्वारस्य सूचकः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed final release is nothing other than the attainment of this nature (by the individual self); because "To him who is and has a body, there is no destruction of the pleasing and the unpleasing; the pleasing and the unpleasing touch not him who is and has no body." [Chhānd. Up. VIII. 12. 1.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वस्तुतः उस ब्रह्म के रूप की प्राप्ति ही तो मोक्ष है।
-</details>
 </details>
 
 ---
@@ -557,9 +602,12 @@ Indeed final release is nothing other than the attainment of this nature (by the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'So long as he is in the body he cannot get free from pleasure and pain;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -584,19 +632,22 @@ Indeed final release is nothing other than the attainment of this nature (by the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but when he is free from the body then neither pleasure nor pain touches him' (_Kh._ Up. VIII, 12, 1).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः (छां.८.१२.१) इति ।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 जैसा कि इस वाक्य से स्पष्ट हो जाता है—' शुभ और अशुभ जन्य पाप पुण्य, शरीर रहते हुए समाप्त नहीं होते, शरीर रहित होने पर पाप पुण्य ( जीव का) स्पर्श नहीं कर सकते।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अशरीरं वाव सन्तं न प्रियाप्रिये स्पृशतः (छां.८.१२.१) इति ।
 </details>
 </details>
 
@@ -611,9 +662,22 @@ but when he is free from the body then neither pleasure nor pain touches him' (_
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This true nature of the Self, free from all avidyā, which the text begins by presenting as an object to be attained, is thereupon declared to be the Self consisting of bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, that essential nature of the individual self, which is free from ignorance (or avidya) and is referred to in the very beginning (of the context under reference),-(that) is taught to be the Anandamava (or that which consists of bliss).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" इससे ज्ञात होता है कि-जीव के अविद्या रहित स्वरूप को प्राप्य बतलाते हुए उसे ही आनंदमय बतलाया गया है। तथा हि शाखाचंद्रन्यायेनात्मस्वरूपं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -624,16 +688,6 @@ This true nature of the Self, free from all avidyā, which the text begins by pr
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 प्राप्यत्वानुगुण-पुरुषार्थतां दर्शयन् निगमयति - **अत** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, that essential nature of the individual self, which is free from ignorance (or avidya) and is referred to in the very beginning (of the context under reference),-(that) is taught to be the Anandamava (or that which consists of bliss).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" इससे ज्ञात होता है कि-जीव के अविद्या रहित स्वरूप को प्राप्य बतलाते हुए उसे ही आनंदमय बतलाया गया है। तथा हि शाखाचंद्रन्यायेनात्मस्वरूपं
 </details>
 </details>
 
@@ -655,9 +709,22 @@ Hence, that essential nature of the individual self, which is free from ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order to lead up to this – just as a man points out to another the moon by first pointing out the branch of a tree near which the moon is to be seen – the text at first refers to the body ('Man consists of food'); next to the vital breath with its five modifications which is within the body and supports it; then to the manas within the vital breath; then to the buddhi within the manas--'the Self consisting of breath'; 'the Self consisting of mind' (manas); 'the Self consisting of understanding' (vijñāna). Having thus gradually led up to the jīva, the text finally points out the latter, which is the innermost of all ('Different from that is the inner Self which consists of bliss'), and thus completes the series of Selfs one inside the other.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, with a view to indicate the essential nature of the individual self, the body is, in accordance with the manner of pointing out the moon with the help of (an apparently contiguous) branch of a tree, first of all pointed out in the statement that the purusha is made up of food—[Taitt. Up. II.1. 1.]; and then the five-fold prana existing within that (body) and forming its support, then the mind existing even in the interior of that (prana) and then the intellect existing within that (mind), are all mentioned, each in its particular place, in an order helpful to ready apprehension, by means of the expressions (that the purusha is) pranamaya (or that which consists of prana), is manomaya (or that which consists of mind), and is vijanamaya (or that which consists of understanding or knowledge); afterwards, the individual self which exists in the interior of all these things is taught in the passage-"Different (from the vijnanamaya) is the inner self, the anandamaya." [Taitt. Up. II. 5. 1.]; and then it (i.e. the context under reference) brings to a close the series leading to the internal self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा शाखा चन्द्र न्याय से आत्मा के स्वरूप को बतलाने के लिए "अन्नमयः पुरुषः " कहकर सर्व प्रथम स्थूल शरीर को बतलाकर, उसके अन्तर्भूत, उसके धारक पंच प्रवृत्ति वाले प्राण प्राणके अन्तर्भूत मन और उसके अन्तर्भूत बुद्धि को "प्राणमय मनोमय विज्ञानमय" रूप से बुद्धि ग्राह्य कराते हुए, सबके अन्तर्भूत जीवात्मा को "अन्योऽन्तर आत्मा आनंदमय :" बतला कर अन्तरात्म परम्परा के उपदेश को समाप्त किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -677,16 +744,6 @@ In order to lead up to this – just as a man points out to another the moon by 
 शारीरत्व-श्रवणात् जीव-सामानाधिकरण्याद् विज्ञानमय-शब्दस्य अन्तःकरण-परत्वाद् प्राप्यत्वादेः परिशुद्ध-स्वरूपे ऽप्य् उपपन्नत्वाच् छरीरस्योपलक्षणत्वेन तद्-वियुक्त-स्वरूपेण प्राप्यत्वादीनां सम्भवान् मयट्-प्रत्ययस्य स्वार्थिकत्वेन विकार-परत्वाभावाच् च परिशुद्ध-प्रत्यग्-आत्म-स्वरूप-विषयम् इदं वाक्यम् इति पूर्व-पक्ष-सङ्ग्रहः,  
 तत्र द्वौ हेतू साधकौ, अन्ये तु शङ्कित-दूषणान्यथा-सिद्धि-रूपाः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, with a view to indicate the essential nature of the individual self, the body is, in accordance with the manner of pointing out the moon with the help of (an apparently contiguous) branch of a tree, first of all pointed out in the statement that the purusha is made up of food—[Taitt. Up. II.1. 1.]; and then the five-fold prana existing within that (body) and forming its support, then the mind existing even in the interior of that (prana) and then the intellect existing within that (mind), are all mentioned, each in its particular place, in an order helpful to ready apprehension, by means of the expressions (that the purusha is) pranamaya (or that which consists of prana), is manomaya (or that which consists of mind), and is vijanamaya (or that which consists of understanding or knowledge); afterwards, the individual self which exists in the interior of all these things is taught in the passage-"Different (from the vijnanamaya) is the inner self, the anandamaya." [Taitt. Up. II. 5. 1.]; and then it (i.e. the context under reference) brings to a close the series leading to the internal self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा शाखा चन्द्र न्याय से आत्मा के स्वरूप को बतलाने के लिए "अन्नमयः पुरुषः " कहकर सर्व प्रथम स्थूल शरीर को बतलाकर, उसके अन्तर्भूत, उसके धारक पंच प्रवृत्ति वाले प्राण प्राणके अन्तर्भूत मन और उसके अन्तर्भूत बुद्धि को "प्राणमय मनोमय विज्ञानमय" रूप से बुद्धि ग्राह्य कराते हुए, सबके अन्तर्भूत जीवात्मा को "अन्योऽन्तर आत्मा आनंदमय :" बतला कर अन्तरात्म परम्परा के उपदेश को समाप्त किया गया है।
-</details>
 </details>
 
 ---
@@ -701,17 +758,14 @@ Accordingly, with a view to indicate the essential nature of the individual self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We hence conclude that the Self consisting of bliss is that same jīva-self which was at the outset pointed out as the Brahman to be attained.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो जीवात्मस्वरूपमेव ब्रह्मविदाप्नोति (तै.आन.१) इति प्रक्रान्तं ब्रह्म; तदेवाऽनन्दमय इत्युपदिष्टमिति निश्चीयते॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Consequently, it is definitely determined that what is (here) taught is that the essential nature of the individual self itself is that Brahman which is referred to in the very beginning of the context in the passage-" He who knows the Brahman attains (the Highest)."—[Taitt. Up. II. 1. 1.], and that that same (essential nature of the individual self) is the anandamaya (or what consists of bliss).
 </details>
@@ -719,6 +773,12 @@ Consequently, it is definitely determined that what is (here) taught is that the
 <details><summary>ललित-कृष्णः</summary>
 
 इससे ज्ञात होता है कि-जीवात्मा ही "ब्रह्मवेत्ता परता प्राप्त करता है" इस नियम के अनुसार, प्राप्य ब्रह्म है, उसे ही आनन्दमय रूप से बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो जीवात्मस्वरूपमेव ब्रह्मविदाप्नोति (तै.आन.१) इति प्रक्रान्तं ब्रह्म; तदेवाऽनन्दमय इत्युपदिष्टमिति निश्चीयते॥
 </details>
 </details>
 
@@ -731,9 +791,24 @@ Consequently, it is definitely determined that what is (here) taught is that the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But the clause immediately following, 'Brahman is the tail, the support (of the Self of bliss'), indicates that Brahman is something different from the Self of bliss!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may also be said 360 that, in accordance with the scriptural statement-"The Brahman is the tail and the support."[Taitt. Up. II. 5. 1.], the Brahman is made out to be other than the Anandamaya (or that which consists of bliss). But it can not be so(made out).
+
+> **Note 360:** This objection against the Sankhya proceeds from the.Adwaitin.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( शंका की जाती है कि ) "ब्रह्म पुच्छं प्रतिष्ठा" से तो, आनन्दमय से अतिरिक्त ब्रह्म तत्व है, ऐसा प्रतीत होता है [ शंका का निवारण करते हैं] ऐसी बात नहीं है- ब्रह्म को ही, स्व और स्वभाव विशेष रूप से, शिर पक्ष- पुच्छ रूप वाला पुरुष बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -745,18 +820,6 @@ But the clause immediately following, 'Brahman is the tail, the support (of the 
 
 एवम् आनन्दमय-शब्दस्य प्रत्यग्-आत्म-परत्व-वादिनं पूर्व-पक्षिणं साङ्ख्यं मृषा-वादि-पक्ष-स्थश् चोदयति - ननु चेति ।  
 तस्य पुच्छम् इति षष्ठ्या अवयवि-सम्बन्ध-प्रतीतेः सम्बन्धस्य द्वि-निष्ठतया प्रतिष्ठा-तद्वद्-भावेन च व्यतिरेकावगमाद् अन्यत्वम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may also be said 360 that, in accordance with the scriptural statement-"The Brahman is the tail and the support."[Taitt. Up. II. 5. 1.], the Brahman is made out to be other than the Anandamaya (or that which consists of bliss). But it can not be so(made out).
-
-> **Note 360:** This objection against the Sankhya proceeds from the.Adwaitin.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-( शंका की जाती है कि ) "ब्रह्म पुच्छं प्रतिष्ठा" से तो, आनन्दमय से अतिरिक्त ब्रह्म तत्व है, ऐसा प्रतीत होता है [ शंका का निवारण करते हैं] ऐसी बात नहीं है- ब्रह्म को ही, स्व और स्वभाव विशेष रूप से, शिर पक्ष- पुच्छ रूप वाला पुरुष बतलाया गया है।
 </details>
 </details>
 
@@ -770,9 +833,22 @@ It may also be said 360 that, in accordance with the scriptural statement-"The B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --By no means (the Pūrvapakshin rejoins). Brahman is, owing to its different characteristics, there compared to an animal body, and head, wings, and tail are ascribed to it,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Brahman Himself who is (here) conceived to have the form of an embodied person (or purusha) is, in harmony with His own peculiar nature, represented to be possessed of the head, the arm and the tail.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि अन्नमय शरीर अपने अवयवों से भिन्न नहीं है, सारे अवयव उसी के रूप हैं, वैसे ही "यस्येदं- शिरः" इत्यादि वाक्य से शिर-पक्ष पुच्छ आदि अंगों को बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -783,16 +859,6 @@ It may also be said 360 that, in accordance with the scriptural statement-"The B
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 "अन्वयं पुरुष-विधः" इति श्रुति-वाक्य-स्मरणार्थं पुरुष-विधत्व-रूपितम् इत्य् उक्तम् । पुरुष-विधत्वेन रूपितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Brahman Himself who is (here) conceived to have the form of an embodied person (or purusha) is, in harmony with His own peculiar nature, represented to be possessed of the head, the arm and the tail.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि अन्नमय शरीर अपने अवयवों से भिन्न नहीं है, सारे अवयव उसी के रूप हैं, वैसे ही "यस्येदं- शिरः" इत्यादि वाक्य से शिर-पक्ष पुच्छ आदि अंगों को बतलाया गया है।
 </details>
 </details>
 
@@ -809,9 +875,22 @@ The Brahman Himself who is (here) conceived to have the form of an embodied pers
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 just as in a preceding clause the body consisting of food had also been imagined as having head, wings, and tail – these members not being something different from the body, but the body itself. Joy, satisfaction, great satisfaction, bliss, are imagined as the members, non-different from it, of Brahman consisting of bliss,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as, in the scriptural statement beginning with "This is its head"—[Taitt. Up. II. 1. 1.], the body, which is a modification of food and is an organic whole made up of constituent parts, is described as possessing the head, the arm and the tail which are (all) its own constituent parts and are not different from itself; so also, the Brahman too, who consists of bliss, is described by means of joy, &c., which are not different from Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी प्रकार आनन्दमय ब्रह्म को भी, उससे अभिन्न प्रिय मोद प्रमोद आदि अवयवों वाला बतलाया गया है। वहाँ, अवयवरूप से निरूपित प्रिय- मोद-प्रमोद आदि के आश्रय होने से अखण्डरूप आनंदमय को "ब्रह्मपुच्छं प्रतिष्ठा" बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -824,16 +903,6 @@ just as in a preceding clause the body consisting of food had also been imagined
 अनतिरिक्तत्वम् उपपादयति - यथेति ।  
 प्रकरणे स्वस्माद् अनतिरिक्तैः स्वावयवैः पुच्छ-प्रतिष्ठात्व-रूपण-दर्शनाद् अत्रापि पुच्छ-प्रतिष्ठात्वेन रूपितं ब्रह्म आनन्दमयाद् अनतिरिक्तम् इत्य् अर्थः ।  
 षष्ठी-निर्देशः समुदाय-तद्-एकदेशत्व-निबन्धनतयोपपन्न इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as, in the scriptural statement beginning with "This is its head"—[Taitt. Up. II. 1. 1.], the body, which is a modification of food and is an organic whole made up of constituent parts, is described as possessing the head, the arm and the tail which are (all) its own constituent parts and are not different from itself; so also, the Brahman too, who consists of bliss, is described by means of joy, &c., which are not different from Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी प्रकार आनन्दमय ब्रह्म को भी, उससे अभिन्न प्रिय मोद प्रमोद आदि अवयवों वाला बतलाया गया है। वहाँ, अवयवरूप से निरूपित प्रिय- मोद-प्रमोद आदि के आश्रय होने से अखण्डरूप आनंदमय को "ब्रह्मपुच्छं प्रतिष्ठा" बतलाया गया है।
 </details>
 </details>
 
@@ -848,9 +917,17 @@ Just as, in the scriptural statement beginning with "This is its head"—[Taitt.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and of them all the unmixed bliss-constituted Brahman is said to be the tail or support.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being so, on account of His being the seat of joy, pleasure, satisfaction and bliss, which are (all) described to be (His) constituent parts, the Anandamaya who is an indivisible whole is spoken of as "the Brahman who is the tail and the support."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -870,11 +947,6 @@ and of them all the unmixed bliss-constituted Brahman is said to be the tail or 
 आनन्दमयस्य अब्रह्मत्वम्;  
 अतः तद्-निरास-मुखेन पुच्छस्य तद्-अन्तर्भावो अभिधीयते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being so, on account of His being the seat of joy, pleasure, satisfaction and bliss, which are (all) described to be (His) constituent parts, the Anandamaya who is an indivisible whole is spoken of as "the Brahman who is the tail and the support."
-</details>
 </details>
 
 ---
@@ -888,9 +960,22 @@ It being so, on account of His being the seat of joy, pleasure, satisfaction and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If Brahman were something different from the Self consisting of bliss, the text would have continued, 'Different from this Self consisting of bliss is the other inner Self – Brahman.' But there is no such continuation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if anything other than the Anandamaya (or what consists of Bliss) had been the Brahman, then it would have also been described to the effect that "Different from this, indeed, which consists of Bliss, is the (still) inner Self, the Brahman." And it is not so described.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि आनंदमय से अतिरिक्त कोई ब्रह्मतत्त्व होता तो - " इस आनंदमय से अतिरिक्त अन्तरात्मा कोई ब्रह्म है" ऐसा भी कहा जाता, पर ऐसा नहीं कहा गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -901,16 +986,6 @@ If Brahman were something different from the Self consisting of bliss, the text 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 हेत्वन्तरम् आह - यदि चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if anything other than the Anandamaya (or what consists of Bliss) had been the Brahman, then it would have also been described to the effect that "Different from this, indeed, which consists of Bliss, is the (still) inner Self, the Brahman." And it is not so described.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि आनंदमय से अतिरिक्त कोई ब्रह्मतत्त्व होता तो - " इस आनंदमय से अतिरिक्त अन्तरात्मा कोई ब्रह्म है" ऐसा भी कहा जाता, पर ऐसा नहीं कहा गया।
 </details>
 </details>
 
@@ -944,9 +1019,26 @@ And if anything other than the Anandamaya (or what consists of Bliss) had been t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The connexion of the different clauses stands as follows: After Brahman has been introduced as the topic of the section ('He who knows Brahman attains the Highest'), and defined as different in nature from everything else ('The True, knowledge'), the text designates it by the term 'Self,' &c. ('From that Self sprang ether'), and then, in order to make it clear that Brahman is the innermost Self of all, enumerates the praṇamaya and so on – designating them in succession as more and more inward Selfs--, and finally leads up to the ānandamaya as the innermost Self('Different from this,&c., is the Self consisting of bliss').
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:-The Brahman, who is referred to in the very beginning (of the present context) in the passage- "He who knows the Brahman attains the Highest ".—[Taitt. Up. II. 1. 1.], is by means of the definition given in the passage 361" The Brahman is Existence, Knowledge, Infinity" declared to possess such a nature as distinguishes Him from all other things; and then that same Brahman is mentioned by the word Atman (or Self) in the passage-"From that same Self, indeed, (the spatial ether came into existence)",—[Taitt. Up. II. 1. 1.]; and then the scriptural passage, which explains self-hood to consist in being the innermost (essence) of all, gradually passes in review the pranamaya and other such things which, owing to each of them being more and more within, are, one after another, represented to be the self of those things which are denoted as the annamaya and so on; and then (lastly) what is pointed out by the word Atman (or Self), in the scriptural statement-"Different (from the vijñanamaya) is the inner Self, the Anandamaya"—[Taitt. Up. II. 5. 1.], is made to have its final meaning in (denoting) the Anandamaya (or what consists of Bliss).
+
+> **Note 361:** Taitt. Up. II. 1. L.
+
+> **Note 362:** See under aphorism 14 infra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि - "ब्रह्मवेत्ता परता को प्राप्त करता है" इस वाक्य मैं ब्रह्मत्व प्राप्त वस्तु को ही "ब्रह्म सत्य ज्ञान अनंत स्वरूप है" सभी वस्तुओं से विलक्षण बतला कर उसे ही "तस्माद्वा" इत्यादि में आत्मा शब्द से बतलाते हुए, उसको ही, सर्वान्तरात्मा रूप से आत्मा बतलाने वाले अन्नमयादि वाक्य में, एक एक के अन्तरात्मा रूप से प्राणमय आदि को, आत्मा स्वरूप दिखला कर " इनसे भिन्न आत्मा अन्तर्यामी आनन्दमय है" उस आत्मा के निर्देश को आनंदमय में लाकर समाप्त किया गया है। इस से ज्ञान होता है कि आत्म शब्द से निर्दिष्ट ब्रह्म नामवाला ही आनंदमय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -964,20 +1056,6 @@ The connexion of the different clauses stands as follows: After Brahman has been
 "तस्माद् वा एतस्मात्" इति ।  
 तद् एतच्छब्दौ प्रकृत-परामर्शिनाव इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:-The Brahman, who is referred to in the very beginning (of the present context) in the passage- "He who knows the Brahman attains the Highest ".—[Taitt. Up. II. 1. 1.], is by means of the definition given in the passage 361" The Brahman is Existence, Knowledge, Infinity" declared to possess such a nature as distinguishes Him from all other things; and then that same Brahman is mentioned by the word Atman (or Self) in the passage-"From that same Self, indeed, (the spatial ether came into existence)",—[Taitt. Up. II. 1. 1.]; and then the scriptural passage, which explains self-hood to consist in being the innermost (essence) of all, gradually passes in review the pranamaya and other such things which, owing to each of them being more and more within, are, one after another, represented to be the self of those things which are denoted as the annamaya and so on; and then (lastly) what is pointed out by the word Atman (or Self), in the scriptural statement-"Different (from the vijñanamaya) is the inner Self, the Anandamaya"—[Taitt. Up. II. 5. 1.], is made to have its final meaning in (denoting) the Anandamaya (or what consists of Bliss).
-
-> **Note 361:** Taitt. Up. II. 1. L.
-
-> **Note 362:** See under aphorism 14 infra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि - "ब्रह्मवेत्ता परता को प्राप्त करता है" इस वाक्य मैं ब्रह्मत्व प्राप्त वस्तु को ही "ब्रह्म सत्य ज्ञान अनंत स्वरूप है" सभी वस्तुओं से विलक्षण बतला कर उसे ही "तस्माद्वा" इत्यादि में आत्मा शब्द से बतलाते हुए, उसको ही, सर्वान्तरात्मा रूप से आत्मा बतलाने वाले अन्नमयादि वाक्य में, एक एक के अन्तरात्मा रूप से प्राणमय आदि को, आत्मा स्वरूप दिखला कर " इनसे भिन्न आत्मा अन्तर्यामी आनन्दमय है" उस आत्मा के निर्देश को आनंदमय में लाकर समाप्त किया गया है। इस से ज्ञान होता है कि आत्म शब्द से निर्दिष्ट ब्रह्म नामवाला ही आनंदमय है।
-</details>
 </details>
 
 ---
@@ -992,9 +1070,12 @@ What is said is this:-The Brahman, who is referred to in the very beginning (of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From all which it appears that the term 'Self' up to the end denotes the Brahman mentioned at the beginning.--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1022,9 +1103,22 @@ From all which it appears that the term 'Self' up to the end denotes the Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, in immediate continuation of the clause, 'Brahman is the tail, the support,' the text exhibits the following śloka: 'Non-existing becomes he who views Brahman as non-existing; who knows Brahman as existing, him we know as himself existing.' Here the existence and non-existence of the Self are declared to depend on the knowledge and non-knowledge of Brahman, not of the Self consisting of bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, by means of (the use of) the word Atman (or Self), it is definitely determined that the Brahman who is referred to in the very beginning (of this context) is the Anandamaya (or what consists of Bliss) It may again be said as follows:-After stating that "the Brahman is the tail and the support"—[Taitt. Up. II. 5. 1.], it (viz. the context here) points out, by means of this (Sloka)-"Whoever knows the Brahman as non-existent, he becomes non-existent indeed; whoever knows the Brahman as existent, him, therefore, they know as existing." [Taitt. Up. II. 6. 1.], that the existence and non-existence of the self result (respectively) from the knowledge and the ignorance relating to the Brahman, but not from the knowledge and the ignorance relating to the anandamaya (or what consists of bliss).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शंका की जाती है कि ) उक्त प्रसंग में "ब्रह्मपुच्छं प्रतिष्ठा" ऐसा कहने के बाद कहा गया कि - "ब्रह्म को यदि असत् कहते हो तो वह निश्चित ही असद् हो जावेगा, यदि उसे सद् कहते हो तो, इसे भी सत् ही मानों" इस श्रुति में ब्रह्म ज्ञान और अज्ञान से, आत्मा का सद्भाव और असद्भाव दिखलाया गया है, आनंदमय के ज्ञान और अज्ञान की तो चर्चा भी नहीं है | आनंदमय की, प्रिय मोद आदि रूपों से, लोक प्रसिद्ध सद्भाव और असद्भाव ज्ञानवाली प्रतीकता, दिखलाई गई हो ऐसा भी नहीं कह सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1042,16 +1136,6 @@ But, in immediate continuation of the clause, 'Brahman is the tail, the support,
 तस्माद् आनन्दमयस्य न प्राधान्यम् अतः पुच्छ-ब्रह्मैव प्रधान-प्रतिपाद्यम् इत्य् अर्थः ।  
 ब्रह्म-शब्दस्य आनन्दमय-विषयत्वे सिद्धे ब्रह्म-शब्देन निर्देशो न दोष इति शङ्काम् अर्थात् परिहरन् युक्त्य्-अन्तरम् आह - **न चानन्दमयस्य** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, by means of (the use of) the word Atman (or Self), it is definitely determined that the Brahman who is referred to in the very beginning (of this context) is the Anandamaya (or what consists of Bliss) It may again be said as follows:-After stating that "the Brahman is the tail and the support"—[Taitt. Up. II. 5. 1.], it (viz. the context here) points out, by means of this (Sloka)-"Whoever knows the Brahman as non-existent, he becomes non-existent indeed; whoever knows the Brahman as existent, him, therefore, they know as existing." [Taitt. Up. II. 6. 1.], that the existence and non-existence of the self result (respectively) from the knowledge and the ignorance relating to the Brahman, but not from the knowledge and the ignorance relating to the anandamaya (or what consists of bliss).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शंका की जाती है कि ) उक्त प्रसंग में "ब्रह्मपुच्छं प्रतिष्ठा" ऐसा कहने के बाद कहा गया कि - "ब्रह्म को यदि असत् कहते हो तो वह निश्चित ही असद् हो जावेगा, यदि उसे सद् कहते हो तो, इसे भी सत् ही मानों" इस श्रुति में ब्रह्म ज्ञान और अज्ञान से, आत्मा का सद्भाव और असद्भाव दिखलाया गया है, आनंदमय के ज्ञान और अज्ञान की तो चर्चा भी नहीं है | आनंदमय की, प्रिय मोद आदि रूपों से, लोक प्रसिद्ध सद्भाव और असद्भाव ज्ञानवाली प्रतीकता, दिखलाई गई हो ऐसा भी नहीं कह सकते।
-</details>
 </details>
 
 ---
@@ -1065,9 +1149,22 @@ Therefore, by means of (the use of) the word Atman (or Self), it is definitely d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now no doubt can possibly arise as to the existence or non-existence of this latter Self, which, in the form of joy, satisfaction, &c., is known to every one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further it is not appropriate to have any doubt in relation to the knowledge of the existence and non-existence of such an anandamaya as is known all the world over to consist of joy, pleasure, &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि यह श्लोक, आनंदमय के लिए नहीं कहा गया है। आनंदमय से भिन्न ब्रह्म के लिए ही कहा गया प्रतीत होता है, इसलिए आनंदमय से भिन्न ही ब्रह्म है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1079,16 +1176,6 @@ Now no doubt can possibly arise as to the existence or non-existence of this lat
 
 आशङ्का-शब्देनोदाहृत-श्रुति-वाक्य-द्वय-स्थः चेद् अर्थो व्याख्यातः ।  
 सर्व-लोक-प्रसिद्धस्य दुरपह्नवत्वेनासद्-भाव इव सद्भावे ऽप्याशङ्कावादो न युक्त इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further it is not appropriate to have any doubt in relation to the knowledge of the existence and non-existence of such an anandamaya as is known all the world over to consist of joy, pleasure, &c.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि यह श्लोक, आनंदमय के लिए नहीं कहा गया है। आनंदमय से भिन्न ब्रह्म के लिए ही कहा गया प्रतीत होता है, इसलिए आनंदमय से भिन्न ही ब्रह्म है।
 </details>
 </details>
 
@@ -1102,21 +1189,24 @@ Further it is not appropriate to have any doubt in relation to the knowledge of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the śloka cannot refer to that Self, and hence Brahman is different from that Self.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो नानन्दमयमधिकृत्यायं श्लोक उदाहृतः। तस्मादानन्दमयात् अन्यद्ब्रह्म।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore this sloka (mentioned above) is not given in reference to the Anandamaya (or what consists of Bliss). Accordingly the Brahman is other than the Anandamava (or what consists of bliss).
 
 But it is not (right to say) so.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो नानन्दमयमधिकृत्यायं श्लोक उदाहृतः। तस्मादानन्दमयात् अन्यद्ब्रह्म।
 </details>
 </details>
 
@@ -1151,9 +1241,22 @@ But it is not (right to say) so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This objection, the Pūrvapakshin rejoins, is unfounded. In the earlier parts of the chapter we have corresponding ślokas, each of them following on a preceding clause that refers to the tail or support of a particular Self: in the case, e.g. of the Self consisting of food, we read, 'This is the tail, the support,' and then comes the śloka, 'From food are produced all creatures,' &c. Now it is evident that all these ślokas are meant to set forth not only what had been called 'tail,' but the entire Self concerned (Self of food, Self of breath, &c.); and from this it follows that also the śloka, 'Non-existing becomes he,' does not refer to the 'tail' only as something other than the Self of bliss, but to the entire Self of bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as, after making the statements-"This is the tail and the support."—[Taitt. Up. II. 1. 1.], "The earth is the tail and the support."—[Taitt. Up. II. 2. 1.], "The Atharvãngirases (or the hymns revealed by the Atharvas and Angirases) are the tail and the support."-—[Taitt. Up. II. 3. 1.], "The mahas (or splendour) is the tail and the support.".[Taitt. Up. II. 4. 1.],-the slokas commencing with "All the creatures are produced from food (anna)" -—[Taitt. Up. II. 2. 1.], are all given in their respective contexts so as not to denote merely the tail, but so as to denote the (whole) body which is made up of food, &c.; so also, here too, this sloka which says" He becomes nonexistent indeed, &c."-relates to the Anandamaya, but does not relate to the tail which is different from the Anandamaya.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) बात ऐसी नहीं है- उसी श्रुति में आगे चल कर "यह पुच्छ वसने का आधार है, पृथिवी मे भी वही आधार है, आगिरस गोत्रीय अथर्ववेद के मत्रद्रष्टा मे वही आधार है, तथा बुद्धिगत चिदाभास मे भी वह आधार है" ऐसा कहते हुए, उदाहरण प्रस्तुत किये गए है। अन्नाद वै प्रजाः प्रजायते" इत्यादि श्लोक जैसे केवल पुच्छ मात्र के प्रतिपादक नहीं हैं अपितु अन्नमयादि पुरुष के प्रतिपादक है, वैसे ही आनंदमय के प्रकरण में भी " असन्न एव" इत्यादि श्लोक आनंदमय पुरुष का प्रतिपादक है, अन्य पुच्छ का प्रतिपादक नहीं है। आनदमय मे ब्रह्मत्व होते हुए भी, प्रिय, मोद आदि रूपों से रूपित अपरिच्छिन्न आनंद की सद्भाव और असद्भाव संबंधी आशंका युक्ति युक्त ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1165,16 +1268,6 @@ This objection, the Pūrvapakshin rejoins, is unfounded. In the earlier parts of
 
 ब्रह्मात्मानन्दमय-शब्दानाम् ऐकार्थ्ये निश्चिते आनन्दमय-शब्द-निर्देश-समो ब्रह्म-शब्द-निर्देश इति स्फुटम् इति बुद्ध्वा आनन्दमय-प्राधान्ये युक्तिम् आह - **इदं पुच्छम्** इति ।  
 प्रकरण-स्थ-पूर्वश्लोकानां पुच्छ-मात्र-प्रतिपादन-परत्वाभावाद् अयम् अपि श्लोको न पुच्छ-मात्र-प्रतिपादन-पर इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as, after making the statements-"This is the tail and the support."—[Taitt. Up. II. 1. 1.], "The earth is the tail and the support."—[Taitt. Up. II. 2. 1.], "The Atharvãngirases (or the hymns revealed by the Atharvas and Angirases) are the tail and the support."-—[Taitt. Up. II. 3. 1.], "The mahas (or splendour) is the tail and the support.".[Taitt. Up. II. 4. 1.],-the slokas commencing with "All the creatures are produced from food (anna)" -—[Taitt. Up. II. 2. 1.], are all given in their respective contexts so as not to denote merely the tail, but so as to denote the (whole) body which is made up of food, &c.; so also, here too, this sloka which says" He becomes nonexistent indeed, &c."-relates to the Anandamaya, but does not relate to the tail which is different from the Anandamaya.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) बात ऐसी नहीं है- उसी श्रुति में आगे चल कर "यह पुच्छ वसने का आधार है, पृथिवी मे भी वही आधार है, आगिरस गोत्रीय अथर्ववेद के मत्रद्रष्टा मे वही आधार है, तथा बुद्धिगत चिदाभास मे भी वह आधार है" ऐसा कहते हुए, उदाहरण प्रस्तुत किये गए है। अन्नाद वै प्रजाः प्रजायते" इत्यादि श्लोक जैसे केवल पुच्छ मात्र के प्रतिपादक नहीं हैं अपितु अन्नमयादि पुरुष के प्रतिपादक है, वैसे ही आनंदमय के प्रकरण में भी " असन्न एव" इत्यादि श्लोक आनंदमय पुरुष का प्रतिपादक है, अन्य पुच्छ का प्रतिपादक नहीं है। आनदमय मे ब्रह्मत्व होते हुए भी, प्रिय, मोद आदि रूपों से रूपित अपरिच्छिन्न आनंद की सद्भाव और असद्भाव संबंधी आशंका युक्ति युक्त ही है।
 </details>
 </details>
 
@@ -1191,9 +1284,17 @@ Just as, after making the statements-"This is the tail and the support."—[Tait
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And there may very well be a doubt with regard to the knowledge or non-knowledge of the existence of that Self consisting of unlimited bliss. On your view also the circumstance of Brahman which forms the tail not being known is due to its being of the nature of limitless bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even when the Anandamaya is itself taken to be the Brahman, it is certainly appropriate to have the doubt regarding the existence and non-existence of that bliss which is (in itself) undefinable but is (merely) described as consisting of joy, pleasure, &c.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1208,11 +1309,6 @@ And there may very well be a doubt with regard to the knowledge or non-knowledge
 "विज्ञानम् आनन्दं ब्रह्म" "आनन्दो ब्रह्म" इत्य् आदि-वाक्येन ब्रह्मण आनन्द-रूपत्वस्योक्तत्वात् आनन्दस्य च प्रसिद्धत्वात् न तस्य सद्भावासद्भाव-ज्ञानाशङ्का युक्तेति चोदिते,  
 तस्य आनन्द-रूपस्य ब्रह्मणो ऽविदितत्वम् अपरिच्छिन्नानन्दत्वाद् एव हि त्वयोपपादनीयम्,  
 तद् अत्रापि तुल्यम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even when the Anandamaya is itself taken to be the Brahman, it is certainly appropriate to have the doubt regarding the existence and non-existence of that bliss which is (in itself) undefinable but is (merely) described as consisting of joy, pleasure, &c.
 </details>
 </details>
 
@@ -1230,9 +1326,22 @@ Even when the Anandamaya is itself taken to be the Brahman, it is certainly appr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And should it be said that the Self of bliss cannot be Brahman because Brahman does not possess a head and other members; the answer is that Brahman also does not possess the quality of being a tail or support, and that hence Brahman cannot be a tail.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The unknowability of that Brahman also who is spoken of as the tail is altogether due to (His) consisting of undefinable bliss. If it be said that the Anandamaya is not the Brahman, because the Brahman does not possess the head and other such constituent parts; it is replied that the tail also cannot be the Brahman, because the Brahman does not possess the nature of being a tail, and (does not also possess) the nature of being a support.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुच्छ ब्रह्म की अपरिच्छिन्न आनंद रूप से प्रसिद्धि नहीं है। यदि कहा जाय कि शिर इत्यादि अवयवो के अभाव से ब्रह्म, 'आनंदमय ब्रह्म' नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1247,16 +1356,6 @@ And should it be said that the Self of bliss cannot be Brahman because Brahman d
 पुच्छत्वम्-अवयव-विशेषत्वम् ।  
 प्रतिष्ठात्वम्-आधारत्वम् ।  
 ब्रह्मणो ऽवयवित्वम् अनुपपन्नम् इति चेत्, अवयवत्वम् अप्य् अनुपपन्नम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The unknowability of that Brahman also who is spoken of as the tail is altogether due to (His) consisting of undefinable bliss. If it be said that the Anandamaya is not the Brahman, because the Brahman does not possess the head and other such constituent parts; it is replied that the tail also cannot be the Brahman, because the Brahman does not possess the nature of being a tail, and (does not also possess) the nature of being a support.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुच्छ ब्रह्म की अपरिच्छिन्न आनंद रूप से प्रसिद्धि नहीं है। यदि कहा जाय कि शिर इत्यादि अवयवो के अभाव से ब्रह्म, 'आनंदमय ब्रह्म' नहीं हो सकता।
 </details>
 </details>
 
@@ -1278,9 +1377,22 @@ The unknowability of that Brahman also who is spoken of as the tail is altogethe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let it then be said that the expression, 'Brahman is the tail,' is merely figurative, in so far as Brahman is the substrate of all things imagined through avidyā!--But, the Pūrvapakshin rejoins, we may as well assume that the ascription to Brahman of joy, as its head and so on, is also merely figurative, meant to illustrate the nature of Brahman, i.e. the Self of bliss as free from all pain.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may (here) be said, however, that the expression-'the tail and the support' is a merely indicatory description of the Brahman, in as much as He forms the basis of that thing which is illusorily caused by ignorance (or avidya). Then, indeed, to possess joy as the head, and other things as other parts (of the body) will (also) form an indicatory description of that Brahman who is different from pain and consists of bliss.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तब तो ब्रह्म में पुच्छत्व के अभाव होने से, पुच्छ ब्रह्म भी, ब्रह्म नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1293,16 +1405,6 @@ Let it then be said that the expression, 'Brahman is the tail,' is merely figura
 अवयवत्वं रूपण-मात्रम् इति शङ्कते - अथेति ।  
 परिहरति - हन्त तर्हीति ।  
 असुखाद् इति - असुख-व्यावृत्ति-विशेषाः शिरः-प्रभृतित्वेन रूपिता इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may (here) be said, however, that the expression-'the tail and the support' is a merely indicatory description of the Brahman, in as much as He forms the basis of that thing which is illusorily caused by ignorance (or avidya). Then, indeed, to possess joy as the head, and other things as other parts (of the body) will (also) form an indicatory description of that Brahman who is different from pain and consists of bliss.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तब तो ब्रह्म में पुच्छत्व के अभाव होने से, पुच्छ ब्रह्म भी, ब्रह्म नहीं हो सकता।
 </details>
 </details>
 
@@ -1321,9 +1423,22 @@ It may (here) be said, however, that the expression-'the tail and the support' i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To speak of Brahman or the Self as consisting of bliss has thus the purpose of separating from all pain and grief that which in a preceding clause ('The True, knowledge, the Infinite is Brahman') had already been separated from all changeful material things.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The result is this:-In the passage-"The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II. 1. 1.], He is declared to be different from all things which are other than Himself, which are subject to modification, and which are non-intelligent and definable; and the statement that He is Anandamaya teaches that He is different (also) from pain.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि अविद्या परिकल्पित वस्तु के आश्रयभूत होने से ब्रह्म की "पुच्छ प्रतिष्ठा" इस रूपक से वर्णन किया गया है- (ब्रह्म के अवयव वास्तविक नहीं हैं) तब तो दु:ख रहित आनंदमय ब्रह्म के, प्रिय-शिर आदि अवयव भी रूपक ही हो जायेंगे। इसी प्रकार "सत्यं ज्ञानमनंत ब्रह्म" इस वाक्य में, विकारास्पद जड परिच्छिन्न पदार्थ से पृथक्, परिष्कृत सुख से पूर्ण आनंदमय का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1334,16 +1449,6 @@ To speak of Brahman or the Self as consisting of bliss has thus the purpose of s
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सत्य-ज्ञानादि-वाक्येन सकलेतर-व्यावृत्तत्वे सिद्धे किम् अत्र क्रियत इत्य् अत्राह - एवञ्चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The result is this:-In the passage-"The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II. 1. 1.], He is declared to be different from all things which are other than Himself, which are subject to modification, and which are non-intelligent and definable; and the statement that He is Anandamaya teaches that He is different (also) from pain.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि अविद्या परिकल्पित वस्तु के आश्रयभूत होने से ब्रह्म की "पुच्छ प्रतिष्ठा" इस रूपक से वर्णन किया गया है- (ब्रह्म के अवयव वास्तविक नहीं हैं) तब तो दु:ख रहित आनंदमय ब्रह्म के, प्रिय-शिर आदि अवयव भी रूपक ही हो जायेंगे। इसी प्रकार "सत्यं ज्ञानमनंत ब्रह्म" इस वाक्य में, विकारास्पद जड परिच्छिन्न पदार्थ से पृथक्, परिष्कृत सुख से पूर्ण आनंदमय का उपदेश दिया गया है।
 </details>
 </details>
 
@@ -1360,9 +1465,22 @@ The result is this:-In the passage-"The Brahman is Existence, Knowledge, Infinit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As applied to Brahman (or the Self), whose nature is nothing but absolute bliss, the term 'ānandamaya' therefore has to be interpreted as meaning nothing more than 'ānanda'; just as prāṇamaya means prāṇa.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And for this reason the affix mayat found in (the word) Anandamaya, which relates to the Brahman who is indivisible and wholly consists of uniform bliss, has to be understood to denote the same thing as the word to which it is affixed (viz. the word Ananda), in the same way in which (that affix has to be understood) in the word pranamaya.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा अखण्डैकरस आनंदरूप ब्रह्म में प्रयुक्त आनंदमय शब्द में जो मयट् प्रत्यय है वह, प्राणमय की तरह, स्वार्थिक जानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1379,16 +1497,6 @@ As applied to Brahman (or the Self), whose nature is nothing but absolute bliss,
 आनन्दमयस् त्व् एतद्-वाक्यापेक्षया व्यवहित इति न स परामृश्यत इति चेन् न;  
 "तस्यैष एव शारीर आत्मा" इति वाक्य-स्थस्य आत्मनः सर्व-पर्याय-साधारणत्वेन एतत्-पर्यायस्य प्रधान-प्रतिपाद्यत्वाभावात् सर्वनाम-शब्दस्य प्रधान-परामर्शित्व-स्वारस्याच् च स इत्य् आनन्दमय एवोच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And for this reason the affix mayat found in (the word) Anandamaya, which relates to the Brahman who is indivisible and wholly consists of uniform bliss, has to be understood to denote the same thing as the word to which it is affixed (viz. the word Ananda), in the same way in which (that affix has to be understood) in the word pranamaya.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा अखण्डैकरस आनंदरूप ब्रह्म में प्रयुक्त आनंदमय शब्द में जो मयट् प्रत्यय है वह, प्राणमय की तरह, स्वार्थिक जानना चाहिए।
-</details>
 </details>
 
 ---
@@ -1403,9 +1511,22 @@ And for this reason the affix mayat found in (the word) Anandamaya, which relate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The outcome of all this is that the term 'ānandamaya' denotes the true essential nature – which is nothing but absolute uniform bliss – of the jiva that appears as distinguished by all the manifold individualising forms which are the figments of Nescience. The Self of bliss is the jīva or pratyag-ātman, i.e. the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The individual self, who is differentiated into the varied and wonderful divisions manufactured by ignorance (or avidya) and consisting of gods and other such (embodied) beings, has such an essential nature as is indivisible and homogeneous and forms the only seat of pleasure; and he is accordingly called Anandamaya (or that which consists of bliss). Consequently this Anandamaya is the subjective self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे ज्ञात होता है कि अविद्या परिकल्पित, विविध विचित्र देवादि भेदों वाले जीवात्मा की स्वाभाविक अखण्डैकरस रूप की सुखैकतानता को ही "आनन्दमय" नाम से बतलाया गया है, इसलिए जीवात्मा हो आनंदमय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1422,16 +1543,6 @@ The outcome of all this is that the term 'ānandamaya' denotes the true essentia
 "आनन्दो ब्रह्म" इत्य् आनन्द-शब्दस्य ब्रह्म-परत्वाभ्युपगमात् "आनन्दो ब्रह्मेति व्यजानात्" "सङ्क्रम्य" इत्य् आनन्दानन्दमय-शब्दयोर् एकार्थत्वेन आनन्दमय-शब्दस्य अपि पर-ब्रह्म-परत्वात् आनन्दमय-शब्द-तुल्यार्थानन्द-शब्द-वाच्य-ब्रह्म-ज्ञानानन्तरं वरुणोपसत्त्य्-अश्रवणात् सूत्र-स्वारस्यात् स्वस्माद् अनतिरिक्त-स्वावयवैर् एव शिरः-पक्ष-पुच्छादि-रूपण-पर-प्रकरणानुगुण्येन षष्ठी-निर्देशस्य समुदाय-समुदायि-भाव-निबन्धनत्वोपपत्तेर् आनन्दमयात्म-ब्रह्म-शब्दकानाम् ऐकार्थ्येन तेष्व् अन्यतमेन तद्-विषय-श्लोके निर्देशस्य युक्तत्वाद् अपरिच्छिन्नानन्दस्य अप्रसिद्धत्वेन "आनन्दो ब्रह्म" इत्य् उक्ततया अभ्युपेत-पुच्छ-ब्रह्मण इव सद्भावासद्भाव-शङ्कासम्भवाद् [[अवयत्ववत्|अवयवत्ववत्]] अवयवित्वेन रूपण-सम्भवाद् आनन्दमय इत्य् अत्र मयट्-प्रत्ययस्य स्वार्थिकत्वेन [[प्राचुयर्ार्थत्वेन|प्राचुर्यार्थत्वेन]] वा विकार-परत्वाभावेन ब्रह्मणो निर्विकारत्वाविरोधात् "तस्यैष एव शारीर आत्मा" इति वाक्यस्य अनन्यात्मत्व-प्रतिपादन-परत्वात् "अन्नमय-प्राणमय-मनोमय-विज्ञानमयानन्दमया मे शुद्ध्यन्ताम्" इत्य् अत्र शोधनं तत्तद्-वस्त्व्-अनुगुणं कार्यम् इति प्रत्यग्-आत्मत्व-पक्षे संसार-निर्हरणेन शोध्यत्वाद् अतिरिक्तत्व-पक्षे भगवतः कालुष्य-शान्ति-रूप-शोध्यत्वस्य प्रपदन-साध्यस्योपपन्नत्वाच् च आनन्दमयानतिरिक्तं पुच्छ-ब्रह्मेत्य् आनन्दमय एव परमात्मेति पुच्छ-ब्रह्म-वाद-निराकरण-युक्ति-सङ्ग्रहः,  
 अत्र आद्यं हेतु-षट्कम् सिद्धान्त-साधकम्, इतर-हेतु-गणश् शङ्कित-विपक्ष-युक्ति-परिहार-परः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The individual self, who is differentiated into the varied and wonderful divisions manufactured by ignorance (or avidya) and consisting of gods and other such (embodied) beings, has such an essential nature as is indivisible and homogeneous and forms the only seat of pleasure; and he is accordingly called Anandamaya (or that which consists of bliss). Consequently this Anandamaya is the subjective self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे ज्ञात होता है कि अविद्या परिकल्पित, विविध विचित्र देवादि भेदों वाले जीवात्मा की स्वाभाविक अखण्डैकरस रूप की सुखैकतानता को ही "आनन्दमय" नाम से बतलाया गया है, इसलिए जीवात्मा हो आनंदमय है।
-</details>
 </details>
 
 ## आनन्दमयोऽभ्यासात्
@@ -1443,9 +1554,12 @@ The individual self, who is differentiated into the varied and wonderful divisio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this primā facie view the Sūtrakāra contends that 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1473,19 +1587,22 @@ Against this primā facie view the Sūtrakāra contends that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13. The Self consisting of Bliss (is the highest Self) on account of multiplication.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so argued, we say in reply "That which is denoted by the word Anandamaya (is the Brahman), because there is, (in the context), the repetition (of various grades of bliss which culminate in the Anandamaya or the Highest Bliss)." [Ved. Sut. I. 1. 13.]. The Anandamaya (or That which consists of Bliss) is the Highest Self.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 १३. आनन्दमयोऽभ्यासात् ॥ १-१-१३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so argued, we say in reply "That which is denoted by the word Anandamaya (is the Brahman), because there is, (in the context), the repetition (of various grades of bliss which culminate in the Anandamaya or the Highest Bliss)." [Ved. Sut. I. 1. 13.]. The Anandamaya (or That which consists of Bliss) is the Highest Self.
 </details>
 </details>
 
@@ -1498,14 +1615,17 @@ If it be so argued, we say in reply "That which is denoted by the word Anandamay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-आनन्दमयः परमात्मा।
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 सिद्धान्त: - इस प्रकार के विचार के समक्ष आने पर अपना सिद्धान्त प्रस्तुत करते हैं- "आनंदमयोऽभ्यासात्" अर्थात् आनंदमय परमात्मा ही है, क्योंकि शास्त्र में उसके लिए ही पुनः पुनः आनंदमय शब्द का प्रयोग किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आनन्दमयः परमात्मा।
 </details>
 </details>
 
@@ -1516,9 +1636,12 @@ If it be so argued, we say in reply "That which is denoted by the word Anandamay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How so? 'On account of multiplication.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1574,9 +1697,22 @@ How so? 'On account of multiplication.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The section which begins with the words, 'This is an examination of bliss,' and terminates with the śloka, 'from whence all speech turns back' (Taitt. Up. II, 8), arrives at bliss, supreme and not to be surpassed, by successively multiplying inferior stages of bliss by a hundred; now such supreme bliss cannot possibly belong to the individual soul which enjoys only a small share of very limited happiness, mixed with endless pain and grief; and therefore clearly indicates, as its abode, the highest Self, which differs from all other Selfs in so far as being radically opposed to all evil and of an unmixed blessed nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because there is a (graded) repetition (of bliss). In the passage beginning with "Now this is an investigation into bliss."—[Taitt. Up. II. 8. 1.] and ending with "From Whom speech 'returns, &c. "—[Taitt. Up. II. 9. 1.],-bliss is continuously repeated, in an order in which each succeeding (bliss) is a hundredfold of the bliss (preceding it), so as to reach that (bliss) which forms the summit of an unsurpassable condition. This (last bliss) is not possible to the individual self who is capable of enjoying (only) a small and limited amount of pleasure which is mixed with endless miseries; and it (viz. this bliss), in consequence, denotes, as forming its abode, the Highest Self Himself who is hostile to all that is evil, who is the only seat of all auspicious qualities and is quite distinct from all other things (than Himself).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सैषा आनंदस्य मीमांसा भवति" से प्रारंभ कर "यतो वाचो निवत्तन्ते" इस अंतिम वाक्य तक शतगुणितोत्तर क्रम से जिस निरतिशय श्रेष्ठतम मूर्धन्यदशा को बार बार आनंद नाम से कहा गया है वह, अनंत दुःख संवलित, परिमित लवमात्र सुख को प्राप्त करने वाले जीवात्मा में नितान्त असंभव है। वह तो समस्त हीन दोषों से रहित कल्याणकतान समस्त अन्यान्य पदार्थों से विलक्षण परमात्मा में ही संभव है, आनंद का एकमात्र आश्रय परमात्मा ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1596,16 +1732,6 @@ The section which begins with the words, 'This is an examination of bliss,' and 
 धर्मी-वाचिनापि मयडन्तेन विज्ञानमय-शब्देन सर्वोपाधि-विनिर्मुक्तं स्वाभाविक-रूपम् असङ्कुचित-ज्ञानम् इत्य् अवयव-शक्त्या दर्शितम् ।  
 अनेन वाक्येन स्वभाव-परिशुद्धस्य अपि जीवस्य कर्म-कृतानन्त-दुःख-भाजनस्य निरतिशयानन्दासम्भवात् ततः परमात्मनो विलक्षणत्वं प्रतिपादितम्
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because there is a (graded) repetition (of bliss). In the passage beginning with "Now this is an investigation into bliss."—[Taitt. Up. II. 8. 1.] and ending with "From Whom speech 'returns, &c. "—[Taitt. Up. II. 9. 1.],-bliss is continuously repeated, in an order in which each succeeding (bliss) is a hundredfold of the bliss (preceding it), so as to reach that (bliss) which forms the summit of an unsurpassable condition. This (last bliss) is not possible to the individual self who is capable of enjoying (only) a small and limited amount of pleasure which is mixed with endless miseries; and it (viz. this bliss), in consequence, denotes, as forming its abode, the Highest Self Himself who is hostile to all that is evil, who is the only seat of all auspicious qualities and is quite distinct from all other things (than Himself).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सैषा आनंदस्य मीमांसा भवति" से प्रारंभ कर "यतो वाचो निवत्तन्ते" इस अंतिम वाक्य तक शतगुणितोत्तर क्रम से जिस निरतिशय श्रेष्ठतम मूर्धन्यदशा को बार बार आनंद नाम से कहा गया है वह, अनंत दुःख संवलित, परिमित लवमात्र सुख को प्राप्त करने वाले जीवात्मा में नितान्त असंभव है। वह तो समस्त हीन दोषों से रहित कल्याणकतान समस्त अन्यान्य पदार्थों से विलक्षण परमात्मा में ही संभव है, आनंद का एकमात्र आश्रय परमात्मा ही है।
-</details>
 </details>
 
 ---
@@ -1624,19 +1750,22 @@ Why? Because there is a (graded) repetition (of bliss). In the passage beginning
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As Scripture says: 'Different from this Self consisting of understanding (vijñāna) there is the inner Self consisting of bliss'.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the following passage says "Different from this which consists of understanding (or the vijnanamaya) is the (still) inner Self, the Anandamaya (or That which consists of Bliss)." [Taitt. Up. II. 5. 1.].
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथाऽऽह – तस्माद्वा एतस्माद्विज्ञानमयात् । अन्योऽन्तर आत्माऽनन्दमयः (तै.आन.५.२) इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the following passage says "Different from this which consists of understanding (or the vijnanamaya) is the (still) inner Self, the Anandamaya (or That which consists of Bliss)." [Taitt. Up. II. 5. 1.].
 </details>
 </details>
 
@@ -1651,9 +1780,22 @@ Accordingly, the following passage says "Different from this which consists of u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now that which consists of understanding (vijñāna) is the individual soul (jīva), not the internal organ (buddhi) only; for the formative element, 'maya,' ('consisting of'; in vijñānamaya) indicates a difference (between vijñāna and vijñānamaya).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The vijñanamaya (or that which consists of understanding or knowledge) is, indeed, the individual self, and not merely the intellect; because, by means of the affix mayat, a distinction is implied (between vijñāna and vijñanamaya). But, in the case of the word pranamaya, it is accepted as a matter of necessity that that (affix mayat) imports the same thing (as the word prāņa to which it is affixed). Here (in vijanamaya) however, in as much as it is possible for the individual self to possess it (i.e. vijñana, or understanding), it is not right to make that (affix mayat) meaningless. We have already mentioned that the individual self, in the bound and released conditions, is nothing other than the knower.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि उसी आनद तत्त्व के व्याख्यान के प्रसग मे कहा गया कि- " विज्ञानमय से भिन्न उसका अंतरात्मा अग्नदमय है" इसमे विज्ञान मय का तात्पर्य जीवात्मा है, केवल बुद्धि ही नहीं है, मयट् प्रत्यय से ही जीवात्मा और बुद्धि की पृथकता होती है ( अर्थात् केवल विज्ञान शब्द बुद्धिवाचक है, मयट् प्रत्यय युक्त विज्ञानमय शब्द जीव वाचक है) प्राणमय शब्द में शब्द के अर्थ की कोई दूसरी गति नहीं है, इसलिए वहाँ उसका विकारार्थं ही ग्राह्य होगा ( प्राण बहुलता ऐसा अर्थ हो नहीं सकता ) विज्ञानमय शब्द मे तो, जीव में विज्ञानवत्ता संभव हैं, इसलिए मयट् का विकारार्थ करना अनर्थ होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1676,16 +1818,6 @@ Now that which consists of understanding (vijñāna) is the individual soul (jī
 पक्षे तद्-वैषम्यम् आह - इह त्वति ।  
 तद्वतो इति - [[प्राचुर्यार्थत्वं|प्राचुर्यार्थत्वं]] सम्भवतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The vijñanamaya (or that which consists of understanding or knowledge) is, indeed, the individual self, and not merely the intellect; because, by means of the affix mayat, a distinction is implied (between vijñāna and vijñanamaya). But, in the case of the word pranamaya, it is accepted as a matter of necessity that that (affix mayat) imports the same thing (as the word prāņa to which it is affixed). Here (in vijanamaya) however, in as much as it is possible for the individual self to possess it (i.e. vijñana, or understanding), it is not right to make that (affix mayat) meaningless. We have already mentioned that the individual self, in the bound and released conditions, is nothing other than the knower.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि उसी आनद तत्त्व के व्याख्यान के प्रसग मे कहा गया कि- " विज्ञानमय से भिन्न उसका अंतरात्मा अग्नदमय है" इसमे विज्ञान मय का तात्पर्य जीवात्मा है, केवल बुद्धि ही नहीं है, मयट् प्रत्यय से ही जीवात्मा और बुद्धि की पृथकता होती है ( अर्थात् केवल विज्ञान शब्द बुद्धिवाचक है, मयट् प्रत्यय युक्त विज्ञानमय शब्द जीव वाचक है) प्राणमय शब्द में शब्द के अर्थ की कोई दूसरी गति नहीं है, इसलिए वहाँ उसका विकारार्थं ही ग्राह्य होगा ( प्राण बहुलता ऐसा अर्थ हो नहीं सकता ) विज्ञानमय शब्द मे तो, जीव में विज्ञानवत्ता संभव हैं, इसलिए मयट् का विकारार्थ करना अनर्थ होगा।
-</details>
 </details>
 
 ---
@@ -1697,9 +1829,12 @@ The vijñanamaya (or that which consists of understanding or knowledge) is, inde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'prāṇa-maya' ('consisting of breath ') we explain to mean 'prāṇa' only, because no other explanation is possible;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1718,9 +1853,12 @@ The term 'prāṇa-maya' ('consisting of breath ') we explain to mean 'prāṇa'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but as vijñānamaya may be explained as jīva, we have no right to neglect 'maya' as unmeaning.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1739,9 +1877,17 @@ but as vijñānamaya may be explained as jīva, we have no right to neglect 'may
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this interpretation is quite suitable, as the soul in the states of bondage and release alike is a 'knowing' subject.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बद्ध एवं मुक्त जीवात्मा मे जो ज्ञातापन है, विज्ञानमय शब्द, उसी का द्योतक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1752,11 +1898,6 @@ And this interpretation is quite suitable, as the soul in the states of bondage 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 नात्र मयड्-अर्थस् सम्भवति, ज्ञप्ति-मात्र-स्वरूपो ह्य् आत्मा, ज्ञातृत्वं हि काल्पनिकम्, मुक्तावस्थायां तद् अपि नास्तीत्याह - बद्ध इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बद्ध एवं मुक्त जीवात्मा मे जो ज्ञातापन है, विज्ञानमय शब्द, उसी का द्योतक है।
 </details>
 </details>
 
@@ -1770,9 +1911,17 @@ And this interpretation is quite suitable, as the soul in the states of bondage 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That moreover even in 'prāṇamaya', and so on, the affix 'maya' may be taken as having a meaning will be shown further on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it will be stated presently show, in the case of the (word) pranamaya and others, the affix mayat is capable of being (fully) significant.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1783,11 +1932,6 @@ That moreover even in 'prāṇamaya', and so on, the affix 'maya' may be taken a
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 प्राणमयादौ स्वार्थिकत्वम् अभ्युपगम्य परिहार उक्तः । अथ तद् एव नास्तीत्याह - प्राणमयादाविति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it will be stated presently show, in the case of the (word) pranamaya and others, the affix mayat is capable of being (fully) significant.
 </details>
 </details>
 
@@ -1803,9 +1947,22 @@ And it will be stated presently show, in the case of the (word) pranamaya and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how is it then that in the śloka which refers to the vijñānamaya, 'Understanding (vijñāna) performs the sacrifice', the term 'vijñāna' only is used?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked, how, if such be the case, the use of the word vijñana itself (to denote the individual self) is appropriate in the sloka which, beginning with "The vijana performs the sacrifice."—[Taitt. Up. II. 5. 1.], relates to the vijanamaya (or that which consists of understanding).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राणमय आदि शब्दों में मयट् का प्राचुर्य्यार्थ घटाना असंभव है, ऐसा अन्यत्र कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1817,16 +1974,6 @@ But how is it then that in the śloka which refers to the vijñānamaya, 'Unders
 
 विज्ञानमय-शब्दस्य तद्-विषय-श्लोक-स्थ-विज्ञान-शब्द-समानार्थत्वात् मयट् स्वार्थिक इत्य् अभिप्रायेण पृच्छति - कथं तर्हीति ।  
 [[उपपद्यतेन हि|उपपद्यते न हि]] विज्ञानस्य विज्ञानान्तराश्रयत्वं सम्भवतीति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked, how, if such be the case, the use of the word vijñana itself (to denote the individual self) is appropriate in the sloka which, beginning with "The vijana performs the sacrifice."—[Taitt. Up. II. 5. 1.], relates to the vijanamaya (or that which consists of understanding).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राणमय आदि शब्दों में मयट् का प्राचुर्य्यार्थ घटाना असंभव है, ऐसा अन्यत्र कहते हैं।
 </details>
 </details>
 
@@ -1843,9 +1990,22 @@ It may be asked, how, if such be the case, the use of the word vijñana itself (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The essential nature, we reply, of the knowing subject is suitably called 'knowledge', and this term is transferred to the knowing subject itself which is defined as possessing that nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is nothing wrong to speak of vijñana (or understanding) as constituting the essential nature of the individual self who is none other than the knower; because he possesses self-luminosity, and because also the essential nature of the knower (too) has to be described only by means of (his) knowledge. Indeed those words, which denote such attributes as are descriptive of the essential nature of things, import, by means of (those same) attributes, the essential nature also of that thing which is the possessor of those attributes; like ox and other words (which by means of the general attributes they denote import also the essential nature of the thing to which they belong).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संबंधी श्लोक में "विज्ञान ही विज्ञान शब्द का ही उपादान अन्तर नहीं आता, क्योंकि- इसलिए उसे केवल "विज्ञान (शंका) यदि ऐसा है तो विज्ञानमय यज्ञ का विस्तार करता है" ऐसा, केवल क्योंकिया गया है ? (समाधान) इससे कोई विज्ञाता आत्मा का स्वरूप स्वप्रकाश है, शब्द से भी बतला दिया गया। ज्ञाता का स्वरूप ज्ञान द्वारा ही निरूपित हो सकता है। धर्मो के स्वरूप के निरूपक शब्द, जो कि उसके धर्म का बोध कराते है वह गौ शब्द की तरह हैं, अर्थात् साश्नालांगूलककुदखुर- विषाण आदि चिन्हों को धारण करने वाला जो जीव है उसे गो कहते हैं, इसी तरह विज्ञान शब्द 'ज्ञान को धारण करने वाला जीवात्मा है ' इस तथ्य का निरूपण करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1859,16 +2019,6 @@ The essential nature, we reply, of the knowing subject is suitably called 'knowl
 एव-कारश् [[शङ्कट|शङ्कित]]-विरोधाभाव-द्योतकः, अपि-शब्दः स्वरूप-धर्मयोर् निमित्त-साधारण्य-परः ।  
 ज्ञातृ-शब्द-तुल्यार्थतया अपि निर्वाहं दर्शयति - ज्ञानैक-निरूपणीयत्वाच् च ज्ञातुस् स्वरूपस्य ।  
 स्वरूप-निरूपण-धर्म-शब्दा हि धर्म-मुखेन धर्मी-स्वरूपम् अपि प्रतिपादयन्ति, गवादि-शब्द-वत् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is nothing wrong to speak of vijñana (or understanding) as constituting the essential nature of the individual self who is none other than the knower; because he possesses self-luminosity, and because also the essential nature of the knower (too) has to be described only by means of (his) knowledge. Indeed those words, which denote such attributes as are descriptive of the essential nature of things, import, by means of (those same) attributes, the essential nature also of that thing which is the possessor of those attributes; like ox and other words (which by means of the general attributes they denote import also the essential nature of the thing to which they belong).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संबंधी श्लोक में "विज्ञान ही विज्ञान शब्द का ही उपादान अन्तर नहीं आता, क्योंकि- इसलिए उसे केवल "विज्ञान (शंका) यदि ऐसा है तो विज्ञानमय यज्ञ का विस्तार करता है" ऐसा, केवल क्योंकिया गया है ? (समाधान) इससे कोई विज्ञाता आत्मा का स्वरूप स्वप्रकाश है, शब्द से भी बतला दिया गया। ज्ञाता का स्वरूप ज्ञान द्वारा ही निरूपित हो सकता है। धर्मो के स्वरूप के निरूपक शब्द, जो कि उसके धर्म का बोध कराते है वह गौ शब्द की तरह हैं, अर्थात् साश्नालांगूलककुदखुर- विषाण आदि चिन्हों को धारण करने वाला जो जीव है उसे गो कहते हैं, इसी तरह विज्ञान शब्द 'ज्ञान को धारण करने वाला जीवात्मा है ' इस तथ्य का निरूपण करता है।
 </details>
 </details>
 
@@ -1885,9 +2035,24 @@ It is nothing wrong to speak of vijñana (or understanding) as constituting the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For Pāṇini says 'The affixes of the kṛtya-group and lyuṭ are applied diversely' (III, 3, 113) or we may rely on the class of words beginning with 'nandi' (Pā. III, 1, 134) to justify the suffix lyuṭ in the sense of the agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or, in accordance with the (grammatical) aphorism-"The kritya affix 363 lyut has more than one significance."—[Panini. III. 3. 113.],it has to be accepted that, (in the case of the root jna, to know, associated with the suffix vi), the affix lyut denotes the agent.
+
+> **Note 363:** The Kritya affix Lyut (i.e. And) may denote the agent or the object or impersonal activity.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+व्याकरणीय " कृत्यल्युटोबहुलम् " इस नियम से कर्तृवाच्य में ल्युट प्रत्यय के आश्रय से तथा नंद्यादि धातुओं के पाठ में ज्ञा धातु के पाठ होने से " नंदिग्रहि" इत्यादि व्याकरणीय नियम से कर्तृवाच्य में " ल्यु" प्रत्यय करके तथा व्याकरणीय नियम से ल्यु को अन् प्रत्यय करने से ज्ञान शब्द निष्पन्न होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1899,18 +2064,6 @@ For Pāṇini says 'The affixes of the kṛtya-group and lyuṭ are applied dive
 
 [[कृत्युल्युटो|कृत्यल्युटो]] बहुलम् (अष्टाध्याय्यां.३.३.११३) इति वा कर्तरि ल्युड् आश्रीयते ।  
 नन्द्यादित्वं वा ऽऽश्रित्य नन्दि-ग्रहि (अष्टाध्याय्यां.३.१.१३४) इत्य् आदिना कर्तरि ल्युः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or, in accordance with the (grammatical) aphorism-"The kritya affix 363 lyut has more than one significance."—[Panini. III. 3. 113.],it has to be accepted that, (in the case of the root jna, to know, associated with the suffix vi), the affix lyut denotes the agent.
-
-> **Note 363:** The Kritya affix Lyut (i.e. And) may denote the agent or the object or impersonal activity.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-व्याकरणीय " कृत्यल्युटोबहुलम् " इस नियम से कर्तृवाच्य में ल्युट प्रत्यय के आश्रय से तथा नंद्यादि धातुओं के पाठ में ज्ञा धातु के पाठ होने से " नंदिग्रहि" इत्यादि व्याकरणीय नियम से कर्तृवाच्य में " ल्यु" प्रत्यय करके तथा व्याकरणीय नियम से ल्यु को अन् प्रत्यय करने से ज्ञान शब्द निष्पन्न होता है।
 </details>
 </details>
 
@@ -1930,9 +2083,24 @@ Or, in accordance with the (grammatical) aphorism-"The kritya affix 363 lyut has
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This also accounts for the fact that the śloka ('Vijñāna performs the sacrifice, it performs all sacred acts') speaks of vijñāna as being the agent in sacrifices and so on; the buddhi alone could not be called an agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or, accepting that it (viz. the root jna to know) belongs to the group of roots commencing with nand (to please), the affix lyur has to be understood, (in the case of the root jna to know), to denote the agent, in accordance with the (grammatical) aphorism, which begins with (the group of roots commencing with) nand, (to please), and (the group of roots commencing with) grah, (to seize), and which prescribes (the affixes) lyur, &c., (to those respective groups of roots). [Panini. III. 1. 134.]. 364 And it is for this very reason that it is declared in the scriptural passage "The vijana performs the sacrifice, and it also performs the karmas." [Taitt. Up. II. 5. 1.], that the vijana possesses the quality of being the agent in performing sacrifices, &c. Indeed it is not possible for the mere intellect to possess the quality of being an agent.
+
+> **Note 364:** That is to say, the affix Lyur is to be applied to the group of roots beginning with Nand to please; the affix nini is to be applied to the group of roots beginning with Grah to seize; and the affix Ach is to be applied to the group of roots beginning with Pach to cook. By the application of these several affixes nouns signifying agents are derived from these several roots.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए "विज्ञानं यज्ञं तनुते कर्माणि तनुतेऽपि च" इस वाक्य में यज्ञादिकर्म का कर्तृत्व विज्ञान का बतलाया गया। केवल बुद्धि में तो कर्तृत्व संभव है नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1947,18 +2115,6 @@ This also accounts for the fact that the śloka ('Vijñāna performs the sacrifi
 यज्ञादि-कर्तृत्वे श्रुते [[कधं|कथं]] विज्ञान-शब्द-वाच्यस्य चेतनत्वम् इत्य् अत्राह - **बुद्धि-मात्रस्य** इति ।  
 बोद्धुर् एव हि कर्तृत्वं प्रत्यक्ष-श्रुतिभिस् सूत्रैश् च सिद्धम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or, accepting that it (viz. the root jna to know) belongs to the group of roots commencing with nand (to please), the affix lyur has to be understood, (in the case of the root jna to know), to denote the agent, in accordance with the (grammatical) aphorism, which begins with (the group of roots commencing with) nand, (to please), and (the group of roots commencing with) grah, (to seize), and which prescribes (the affixes) lyur, &c., (to those respective groups of roots). [Panini. III. 1. 134.]. 364 And it is for this very reason that it is declared in the scriptural passage "The vijana performs the sacrifice, and it also performs the karmas." [Taitt. Up. II. 5. 1.], that the vijana possesses the quality of being the agent in performing sacrifices, &c. Indeed it is not possible for the mere intellect to possess the quality of being an agent.
-
-> **Note 364:** That is to say, the affix Lyur is to be applied to the group of roots beginning with Nand to please; the affix nini is to be applied to the group of roots beginning with Grah to seize; and the affix Ach is to be applied to the group of roots beginning with Pach to cook. By the application of these several affixes nouns signifying agents are derived from these several roots.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए "विज्ञानं यज्ञं तनुते कर्माणि तनुतेऽपि च" इस वाक्य में यज्ञादिकर्म का कर्तृत्व विज्ञान का बतलाया गया। केवल बुद्धि में तो कर्तृत्व संभव है नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1970,9 +2126,22 @@ Or, accepting that it (viz. the root jna to know) belongs to the group of roots 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason the text does not ascribe agency to the other Selfs (the prāṇamaya and so on) which are mentioned before the vijñānamaya; for they are non-intelligent instruments of intelligence, and the latter only can be an agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As a matter of fact, in relation to what is made up of food (i.e. the annamaya), as also in relation to other (similar) things which are all non-intelligent, which are all serviceable to intelligent beings, and which are all mentioned before the vijanamaya (is mentioned in the context), there is no declaration of that quality of agentship which forms (exclusively) the attribute of intelligent beings.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रसंग में विज्ञानमय के पूर्ववर्ती अन्नमय आदि में तो चेतन धर्म की कोई चर्चा ही नहीं है। जो कि, चेतन के उपकरण स्वरूप हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1987,16 +2156,6 @@ For this reason the text does not ascribe agency to the other Selfs (the prāṇ
 अत्र विज्ञान-शब्द-स्वारस्यम् उभयोर् अप्य् अविशिष्टम्, यज्ञादि-कर्तृत्वास्वारस्यं तु परस्य अधिकम् ।  
 ननु "अद्यते ऽत्ति च भूतानि" इत्य् अन्नमय इव प्राकरणिकम् औपचारिकं [[कर्तृत्वउपकरणत्वाविशेषात्|कर्तृत्वोपकरणत्वाविशेषात्]] बुद्धेर अपि स्याद इत्य् अत्राह - अचेतनेषु हीति ।  
 बाधकाभावे सति उपचार एव दोषः, स च प्रकरणानुवृत्तश् चेत् सोढव्यः स्यात्, न च तद्-अनुवृत्तिः, प्राणमये मनोमये च तस्य विच्छिन्नत्वाद् इत्य् अभिप्रायः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As a matter of fact, in relation to what is made up of food (i.e. the annamaya), as also in relation to other (similar) things which are all non-intelligent, which are all serviceable to intelligent beings, and which are all mentioned before the vijanamaya (is mentioned in the context), there is no declaration of that quality of agentship which forms (exclusively) the attribute of intelligent beings.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रसंग में विज्ञानमय के पूर्ववर्ती अन्नमय आदि में तो चेतन धर्म की कोई चर्चा ही नहीं है। जो कि, चेतन के उपकरण स्वरूप हैं।
 </details>
 </details>
 
@@ -2016,9 +2175,22 @@ As a matter of fact, in relation to what is made up of food (i.e. the annamaya),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With the same view the text further on (II, 6), distinguishing the intelligent and the non-intelligent by means of their different characteristic attributes, says in the end 'knowledge and non-knowledge,' meaning thereby that which possesses the attribute of knowledge and that which does not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the same reason, the scriptural passage- "(He i.e. the Supreme Person became) the intelligent thing and the non-intelligent thing."—[Taitt. Up. II. 6. 1.] -separately points out the intelligent thing (or the individual self) and the non-intelligent thing (or matter) by means of their characteristic peculiarities of having a home and of being homeless (respectively); and accordingly this (passage) indicates by means of the word vijñana (i.e. knowledge or understanding) the intelligent being who possesses that (vijnana) as his characteristic quality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विज्ञान शब्द का चेतन अर्थ करने के लिए ही, निलयता ( विश्वाधारत) अनिलयता आदि असाधारण स्वीय धर्म विशेष द्वारा विभक्त, चेतन और अचेतन, के निर्देशक "विज्ञानं चाविज्ञानं" वाक्य में, विज्ञान शब्द से, विज्ञान गुणसंपन्न चेतन को बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2031,16 +2203,6 @@ With the same view the text further on (II, 6), distinguishing the intelligent a
 विज्ञान-शब्दस्य चेतन-परत्वे प्रयोगान्तरं दर्शयति - **अत एव चेतनम्** इति ।  
 अत एव विज्ञान-शब्दस्य चेतन-परत्वाद् एव इत्य् अर्थः ।  
 चेतनम् अचेतनं च स्वासाधारणैः निलयनत्वानिलयनत्वादिभिर् धर्मी-विशेषैर् विभज्य निर्दिशद् वाक्यं विज्ञानं च अविज्ञानं च (तै.उ.आन.3-3) इति विज्ञान-शब्देन तद्-गुणं चेतनं वदति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the same reason, the scriptural passage- "(He i.e. the Supreme Person became) the intelligent thing and the non-intelligent thing."—[Taitt. Up. II. 6. 1.] -separately points out the intelligent thing (or the individual self) and the non-intelligent thing (or matter) by means of their characteristic peculiarities of having a home and of being homeless (respectively); and accordingly this (passage) indicates by means of the word vijñana (i.e. knowledge or understanding) the intelligent being who possesses that (vijnana) as his characteristic quality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विज्ञान शब्द का चेतन अर्थ करने के लिए ही, निलयता ( विश्वाधारत) अनिलयता आदि असाधारण स्वीय धर्म विशेष द्वारा विभक्त, चेतन और अचेतन, के निर्देशक "विज्ञानं चाविज्ञानं" वाक्य में, विज्ञान शब्द से, विज्ञान गुणसंपन्न चेतन को बतलाया गया है।
 </details>
 </details>
 
@@ -2060,9 +2222,24 @@ For the same reason, the scriptural passage- "(He i.e. the Supreme Person became
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An analogous case is met with in the so-called antaryāmi-brāhmaṇa (Br̥. Up. III. 7). There the Kāṇvas read, 'He who dwells in knowledge' (vijñāna; III, 7, 16), but instead of this the Mādhyandinas read 'he who dwells in the Self,' and so make clear that what the Kāṇvas designate as 'knowledge' really is the knowing Self.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, in the Brahmana 365 which relates to Him who is the Internal Ruler of all, the Madhyandinas-who mention the alternative passage which is to the effect-"He who, dwelling in the self, &c." [Madh. Bṛih. Up. III. 7. 22.], in the place of that passage which is stated in other words, in the recension of the Kanvas to the effect" He who, dwelling in knowledge (or understanding), &c."—[Kan. Bṛih. Up. III. 7. 22.], make it clear that what is denoted by the word vijñāna (or understanding), as contained in the recension of the Kanvas, is (nothing other than) the individual self.
+
+> **Note 365:** This is the seventh Brahmana of the third chapter of the Brihadaranyaka-Upanishad.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा इसी प्रकार काण्वशाखोक्त अन्तर्यामी ब्राह्मण के "जो विज्ञान में अवस्थान करता है" इस वाक्य में जिसे "विज्ञान" शब्द से निर्देश किया गया है, उसे ही माध्यन्दिन शाखीय "जो आत्मा में अवस्थान करता है" इस वाक्य मे "आत्मा" शब्द से बतलाया गया, इस प्रकार विज्ञान का पर्यायवाची शब्द आत्मा सिद्ध होता है जिससे विज्ञान का अर्थं जीवात्मा सुस्पष्ट है। विज्ञान शब्द का जो नपुंसक लिंग में प्रयोग किया गया है, वह वस्तुत्व का बोधक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2082,18 +2259,6 @@ An analogous case is met with in the so-called antaryāmi-brāhmaṇa (Br̥. Up.
 "य आत्मनि तिष्ठन्" इत्य् अत्र आत्मान्तर-स्थिति-श्रवणात्, आत्मान्तर-व्याप्यस्य परमात्मत्वासिद्धेः,  
 सर्वत्र प्रयुक्तस्य विज्ञान-शब्दस्य ल्युट्-प्रत्ययान्तत्वे विशेष्यानुगुण-लिङ्गत्वाद् आत्म-विषयस्य तस्य [[कधं|कथं]] नपुंसकत्वम् इत्य् अत्राह - **विज्ञानम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, in the Brahmana 365 which relates to Him who is the Internal Ruler of all, the Madhyandinas-who mention the alternative passage which is to the effect-"He who, dwelling in the self, &c." [Madh. Bṛih. Up. III. 7. 22.], in the place of that passage which is stated in other words, in the recension of the Kanvas to the effect" He who, dwelling in knowledge (or understanding), &c."—[Kan. Bṛih. Up. III. 7. 22.], make it clear that what is denoted by the word vijñāna (or understanding), as contained in the recension of the Kanvas, is (nothing other than) the individual self.
-
-> **Note 365:** This is the seventh Brahmana of the third chapter of the Brihadaranyaka-Upanishad.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा इसी प्रकार काण्वशाखोक्त अन्तर्यामी ब्राह्मण के "जो विज्ञान में अवस्थान करता है" इस वाक्य में जिसे "विज्ञान" शब्द से निर्देश किया गया है, उसे ही माध्यन्दिन शाखीय "जो आत्मा में अवस्थान करता है" इस वाक्य मे "आत्मा" शब्द से बतलाया गया, इस प्रकार विज्ञान का पर्यायवाची शब्द आत्मा सिद्ध होता है जिससे विज्ञान का अर्थं जीवात्मा सुस्पष्ट है। विज्ञान शब्द का जो नपुंसक लिंग में प्रयोग किया गया है, वह वस्तुत्व का बोधक है।
-</details>
 </details>
 
 ---
@@ -2108,17 +2273,14 @@ Accordingly, in the Brahmana 365 which relates to Him who is the Internal Ruler 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the word vijñāna, although denoting the knowing Self, yet has a neuter termination, is meant to denote it as something substantial. We hence conclude that he who is different from the Self consisting of knowledge, i.e. the individual Self, is the highest Self which consists of bliss.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विज्ञानमिति च नपुंसकलिङ्गं वस्तुत्वाभिप्रायम्। तदेवं विज्ञानमयाज्जीवादन्यस्तदन्तरः परमात्मा आनन्दमयः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The neuter gender used in the case of the word vijñāna denotes that it is intended to point it out as a thing. Therefore the Anandamaya (or That which consists of Bliss) is accordingly different from the individual self consisting of intelligence, and is the Highest Self who exists within that (individual self).
 </details>
@@ -2126,6 +2288,12 @@ The neuter gender used in the case of the word vijñāna denotes that it is inte
 <details><summary>ललित-कृष्णः</summary>
 
 इससे निर्णय होता है कि-- विज्ञानमय जीव से अतिरिक्त कोई विज्ञानमय का अन्तरात्मा परमात्मा आनंदमय है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विज्ञानमिति च नपुंसकलिङ्गं वस्तुत्वाभिप्रायम्। तदेवं विज्ञानमयाज्जीवादन्यस्तदन्तरः परमात्मा आनन्दमयः ॥
 </details>
 </details>
 
@@ -2147,9 +2315,22 @@ The neuter gender used in the case of the word vijñāna denotes that it is inte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is true indeed that the śloka, 'Knowledge performs the sacrifice, 'directly mentions knowledge only, not the knowing Self; all the same we have to understand that what is meant is the latter, who is referred to in the clause, 'different from this is the inner Self which consists of knowledge.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although, in the sloka-"The vijana performs the sacrifice, &c."—[Taitt. Up. II. 5. 1.], mere knowledge alone is mentioned but not the knower; nevertheless, by means of the statement--" Different (from the manomaya) is this inner self, the vijñanamaya (or that which consists of knowledge)."—[Taitt. Up. II. 4. 1.],-it is the knower himself who possesses that (vijana or knowledge) that is taught (to be the individual self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि -- विज्ञान यज्ञ का विस्तार करता है" इस वाक्य में ज्ञान मात्र का ही उपादान किया गया है, ज्ञाता का नहीं, फिर भी "भिन्न हो कोई अन्तरात्मा है, जो कि विज्ञानमय है" इस वाक्य में विज्ञानमय ज्ञाता (जीव ) का ही निर्देश किया गया है। जैसे कि - "अन्न से ही प्रजा का जन्म होता है' इस श्लोक में केवल अन्न को उपादान बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2162,16 +2343,6 @@ It is true indeed that the śloka, 'Knowledge performs the sacrifice, 'directly 
 श्लोक-स्थ-विज्ञान-शब्दस्य ज्ञातृ-परत्वोपपादनेन विज्ञानमय-शब्दस्य ज्ञातृ-परत्वम् उक्तम् ।  
 अथ श्लोकस्य ज्ञातृ-परत्वाभावे ऽपि विज्ञानमय-शब्दस्य ज्ञातृ-परत्वम् आह - यद्यपीति ।  
 मयड्-रहित-वाक्ये तद्-अर्थः परित्यक्त इति तद्-वत्य् अपि वाक्ये स न त्याज्य इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although, in the sloka-"The vijana performs the sacrifice, &c."—[Taitt. Up. II. 5. 1.], mere knowledge alone is mentioned but not the knower; nevertheless, by means of the statement--" Different (from the manomaya) is this inner self, the vijñanamaya (or that which consists of knowledge)."—[Taitt. Up. II. 4. 1.],-it is the knower himself who possesses that (vijana or knowledge) that is taught (to be the individual self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि -- विज्ञान यज्ञ का विस्तार करता है" इस वाक्य में ज्ञान मात्र का ही उपादान किया गया है, ज्ञाता का नहीं, फिर भी "भिन्न हो कोई अन्तरात्मा है, जो कि विज्ञानमय है" इस वाक्य में विज्ञानमय ज्ञाता (जीव ) का ही निर्देश किया गया है। जैसे कि - "अन्न से ही प्रजा का जन्म होता है' इस श्लोक में केवल अन्न को उपादान बतलाया गया है।
 </details>
 </details>
 
@@ -2193,9 +2364,22 @@ Although, in the sloka-"The vijana performs the sacrifice, &c."—[Taitt. Up. II
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This conclusion is supported by the śloka referring to the Self which consists of food (II, 2); for that śloka refers to food only, 'From food are produced all creatures,' &c., all the same the preceding clause 'this man consists of the essence of food' does not refer to food, but to an effect of it which consists of food.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For example, although merely the food is mentioned, in the following śloka, namely,-"All creatures are produced from food, &c."—[Taitt. Up. II.2.1.]; nevertheless, in this (other) passage, namely, "This same embodied person (purusha) is thus what is made up of the essence of food."—[Taitt. Up. II. 1. 1.], it is not merely the food that is pointed out; but, on the other hand, (what is pointed out) is that which is made up of that (food), that is, what is a modification thereof.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा " वही यह पुरुष अन्नरसमय है" इस वाक्य में अन्नमय के विकृतदेह का उल्लेख किया गया है। इन सभी बातों को हृदयंगम करके सूत्रकार ने स्वयं ही "भेदव्यपदेशात्" मूत्र में जीवात्मा-परमात्मा की भिन्नता स्पष्ट बतला दी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2209,16 +2393,6 @@ This conclusion is supported by the śloka referring to the Self which consists 
 पूर्व-वाक्योक्तार्थैक-देश-विषयत्वात् श्लोकस्य तद्-ऐकार्थ्यम्, यथा अन्नमय-विषय-श्लोकस्य इत्य् अर्थः ।  
 तन्मय इति श्रुति-वाक्य-गतमयडार्थानुवादः ।  
 तद्-विकार इति तद्-व्याख्यानम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For example, although merely the food is mentioned, in the following śloka, namely,-"All creatures are produced from food, &c."—[Taitt. Up. II.2.1.]; nevertheless, in this (other) passage, namely, "This same embodied person (purusha) is thus what is made up of the essence of food."—[Taitt. Up. II. 1. 1.], it is not merely the food that is pointed out; but, on the other hand, (what is pointed out) is that which is made up of that (food), that is, what is a modification thereof.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा " वही यह पुरुष अन्नरसमय है" इस वाक्य में अन्नमय के विकृतदेह का उल्लेख किया गया है। इन सभी बातों को हृदयंगम करके सूत्रकार ने स्वयं ही "भेदव्यपदेशात्" मूत्र में जीवात्मा-परमात्मा की भिन्नता स्पष्ट बतला दी है।
 </details>
 </details>
 
@@ -2236,9 +2410,12 @@ For example, although merely the food is mentioned, in the following śloka, nam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Considering all this the Sūtrakāra himself in a subsequent Sūtra (I, 1, 18) bases his view on the declaration, in the scriptural text, of difference.--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2279,9 +2456,24 @@ Considering all this the Sūtrakāra himself in a subsequent Sūtra (I, 1, 18) b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We now turn to the assertion, made by the Pūrvapakshin, that the cause of the world is not different from the individual soul because in two Cḥāndogya passages it is exhibited in co-ordination with the latter ('having entered into them with this living Self,' 'Thou art that'); and that hence the introductory clause of the Taitt. passage ('He who knows Brahman reaches the Highest') refers to the individual soul – which further on is called 'consisting of bliss,' because it is free from all that is not pleasure.-- This view cannot be upheld;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Bearing all this in mind, the Sutrakära himself says (almost) immediately afterwards, (that the Anandamaya is different from the individual self)-- "Because (also), there is, (in the context), the declaration of difference (between the individual self and the Brahman)." [Ved. Sut. I. 1. 18.].
+
+It has been stated (by the Pirvapakshin) to the effect that what forms the cause of the world is also none other than what possesses the essential nature of the individual self, on the ground that He who is mentioned to be the cause of the world is (again) pointed out by being grammatically equated with the individual self in the scriptural passages" Entering along with this individual self which is (also) the same as Myself, &c."—[Chhānd. Up. VI. 3. 2.], and "That thou art"—[Chhānd. Up. VI. 8. 7.]; and (it has also been stated) that, bearing this in mind, that essential nature of the individual self itself, which, at starting, is referred to in the passage-" He who knows the Brahman attains the Highest."—[Taitt. Up. II. 1. 1.], is taught to be the Anandamaya (or that which consists of bliss) owing to its being distinct from pain. This is not right; because, although the individual self possesses the nature of an intelligent being, it is not possible for it to be associated with that varied and wonderful act of creation which is invariably preceded by his own volition (as forming the cause thereof), in accordance with the passage-"It thought- "May I become manifold and be born': It created tejas." [Chhānd. Up. VI. 2. 3.]. Under the aphorisms-" Except in the matter of the activity relating to (the creation, &c., of) the world"—[Ved. Sut. IV. 4. 17.],-and-" And on account of the characteristic of equality (between the individual self and the Supreme Self) being solely confined to (the item of) enjoyment"—[Ved. Sut. IV. 4. 21.],-it will be established that, even when he (the individual self) is in the pure and free condition (of release), he cannot have the activity relating to (the creation, &c., of) the world. If it be asked, how, when the Brahman who is the cause of the world, is not admitted to possess the same essential nature as the individual self, the grammatical equation in the statements- "(Entering along) with this individual self which is (also) the same as Myself"—[Chhānd. Up. VI. 3. 2.],--and- "That thou art."—[Chhānd. Up. VI. i8. 7.], would be appropriate; it is asked in reply, how the Brahmanwho is devoid of even the smallest taint of all that is evil, who wills the truth, who is omniscient and omnipotent, who possesses the whole collection of innumerable auspicious qualities unsurpassed in excellence, and who is the cause of all things,--can acquire that essential nature of the individual self which is full of thinking and blinking, and (full) of all other similar activities resulting from the karma which is the abode of endless and varied miseries. If it be said that it (viz. the grammatical equation) becomes appropriate when either of the two (equated things) is taken to be false, it is asked-Pray, to which (does that falsity belong)? Does it belong to that (individual self) which is associated with evil, or to that (Supreme Self) the essential nature whereof is hostile to evil and forms the only abode of all auspicious qualities?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहते हैं कि-जगत कारण रूप से निर्दिष्ट "मैं ही जीव रूप से इसमें प्रवेश कर" तथा "तू वही है" इत्यादि वाक्यों में जीवात्मा और परमात्मा का जो सामानाधिकरण्य अभेद संबंध बतलाया गया है, वह जीव के अतिरिक्त परमात्मा कोई अन्य वस्तु नहीं है, ऐसा बतलाता है तथा जीव के ही स्वरूप को ' ब्रह्मवेत्ता परंतत्व को पा जाता है" इस वाक्य में, परतत्त्वता को प्राप्त, दुःख से अनावृत आनंदमय कहा गया है। सो आपका यह कथन भी असंगत है- क्योंकि "उसने विचार किया कि बहुत होकर प्रकट होऊँ" उसने तेज की सृष्टि की "इत्यादि वाक्यों में जिस स्वसंकल्पात्मिका विविधरूपा सृष्टि का वर्णन किया गया है, वह चेतनता होते हुए भी, जीव के सामर्थ्य के बाहर की बात हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2293,18 +2485,6 @@ We now turn to the assertion, made by the Pūrvapakshin, that the cause of the w
 
 पूर्व-पक्षे जीव-सामानाधिकरण्यं शारीरत्व-श्रवणं च हेतु-द्वयम् उक्तम्,  
 तत्र सामानाधिकरण्यस्य भेदावहत्वम् उपपादयितुं यदुक्तम् इत्य् आदिना उपदिश्यत इत्य् अन्तेन अनूदितं पूर्व-पक्ष-हेतुं दूषयति - **तद् अयुक्तम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Bearing all this in mind, the Sutrakära himself says (almost) immediately afterwards, (that the Anandamaya is different from the individual self)-- "Because (also), there is, (in the context), the declaration of difference (between the individual self and the Brahman)." [Ved. Sut. I. 1. 18.].
-
-It has been stated (by the Pirvapakshin) to the effect that what forms the cause of the world is also none other than what possesses the essential nature of the individual self, on the ground that He who is mentioned to be the cause of the world is (again) pointed out by being grammatically equated with the individual self in the scriptural passages" Entering along with this individual self which is (also) the same as Myself, &c."—[Chhānd. Up. VI. 3. 2.], and "That thou art"—[Chhānd. Up. VI. 8. 7.]; and (it has also been stated) that, bearing this in mind, that essential nature of the individual self itself, which, at starting, is referred to in the passage-" He who knows the Brahman attains the Highest."—[Taitt. Up. II. 1. 1.], is taught to be the Anandamaya (or that which consists of bliss) owing to its being distinct from pain. This is not right; because, although the individual self possesses the nature of an intelligent being, it is not possible for it to be associated with that varied and wonderful act of creation which is invariably preceded by his own volition (as forming the cause thereof), in accordance with the passage-"It thought- "May I become manifold and be born': It created tejas." [Chhānd. Up. VI. 2. 3.]. Under the aphorisms-" Except in the matter of the activity relating to (the creation, &c., of) the world"—[Ved. Sut. IV. 4. 17.],-and-" And on account of the characteristic of equality (between the individual self and the Supreme Self) being solely confined to (the item of) enjoyment"—[Ved. Sut. IV. 4. 21.],-it will be established that, even when he (the individual self) is in the pure and free condition (of release), he cannot have the activity relating to (the creation, &c., of) the world. If it be asked, how, when the Brahman who is the cause of the world, is not admitted to possess the same essential nature as the individual self, the grammatical equation in the statements- "(Entering along) with this individual self which is (also) the same as Myself"—[Chhānd. Up. VI. 3. 2.],--and- "That thou art."—[Chhānd. Up. VI. i8. 7.], would be appropriate; it is asked in reply, how the Brahmanwho is devoid of even the smallest taint of all that is evil, who wills the truth, who is omniscient and omnipotent, who possesses the whole collection of innumerable auspicious qualities unsurpassed in excellence, and who is the cause of all things,--can acquire that essential nature of the individual self which is full of thinking and blinking, and (full) of all other similar activities resulting from the karma which is the abode of endless and varied miseries. If it be said that it (viz. the grammatical equation) becomes appropriate when either of the two (equated things) is taken to be false, it is asked-Pray, to which (does that falsity belong)? Does it belong to that (individual self) which is associated with evil, or to that (Supreme Self) the essential nature whereof is hostile to evil and forms the only abode of all auspicious qualities?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहते हैं कि-जगत कारण रूप से निर्दिष्ट "मैं ही जीव रूप से इसमें प्रवेश कर" तथा "तू वही है" इत्यादि वाक्यों में जीवात्मा और परमात्मा का जो सामानाधिकरण्य अभेद संबंध बतलाया गया है, वह जीव के अतिरिक्त परमात्मा कोई अन्य वस्तु नहीं है, ऐसा बतलाता है तथा जीव के ही स्वरूप को ' ब्रह्मवेत्ता परंतत्व को पा जाता है" इस वाक्य में, परतत्त्वता को प्राप्त, दुःख से अनावृत आनंदमय कहा गया है। सो आपका यह कथन भी असंगत है- क्योंकि "उसने विचार किया कि बहुत होकर प्रकट होऊँ" उसने तेज की सृष्टि की "इत्यादि वाक्यों में जिस स्वसंकल्पात्मिका विविधरूपा सृष्टि का वर्णन किया गया है, वह चेतनता होते हुए भी, जीव के सामर्थ्य के बाहर की बात हैं।
 </details>
 </details>
 
@@ -2323,9 +2503,17 @@ It has been stated (by the Pirvapakshin) to the effect that what forms the cause
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for although the individual soul is intelligent, it is incapable of producing through its volition this infinite and wonderful Universe – a process described in texts such as 'It thought, may I be many, may I grow forth.--It sent forth fire,' &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" विशुद्ध। वस्थापन्न जीव से भी ऐसी जागतिक सृष्टि संभव नहीं है। ऐसा ही - सूत्रकार - " जगद्व्यापारवर्जम् "तथा" भोगमात्र साम्यलिंगाच्च" सूत्रों में बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2337,11 +2525,6 @@ for although the individual soul is intelligent, it is incapable of producing th
 
 प्राकरणिक-वाक्यैस् समानाधिकरण-पद-प्रातिपदिकांशेन च विरुद्ध-धर्माध्यास-प्रतिपत्त्या भेद-सिद्धेः कालात्ययापदिष्ट-हेतुर् इव परोक्त-हेतुर् न साध्य-साधक इति दूषणं वक्तुं तत्-पदोपस्थाप्य-विशेष-समर्पकैः प्राकरणिक-वाक्यैः पराभिमतैक्य-विरुद्ध-भेद-सिद्धिं दर्शयति - जीवस्येति ।  
 प्रलय-दशायाम् उपसंहृत-करण-कलेवरस्य कर्म-वश्यस्य सङ्कल्प-मात्रेण विचित्र-जगत्-सर्गायोगात् बद्धस्य स्रष्टृत्वम् अनुपपन्नम् इत्य् अर्थः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" विशुद्ध। वस्थापन्न जीव से भी ऐसी जागतिक सृष्टि संभव नहीं है। ऐसा ही - सूत्रकार - " जगद्व्यापारवर्जम् "तथा" भोगमात्र साम्यलिंगाच्च" सूत्रों में बतलाते हैं।
 </details>
 </details>
 
@@ -2362,9 +2545,12 @@ for although the individual soul is intelligent, it is incapable of producing th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That even the released soul is unequal to such 'world business' as creation, two later Sūtras will expressly declare.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2396,9 +2582,17 @@ That even the released soul is unequal to such 'world business' as creation, two
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, if you deny that Brahman, the cause of the world, is identical with the individual soul, how then do you account for the co-ordination in which the two appear in the Cḥāndogya texts?--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि आप पूछें कि - कारणभूत ब्रह्म की जीवस्वरूपता न मानने से "अनेन जीवेन" तथा "तत्वमसि " आदि वाक्यों से सम्मत सामान्याधिकरण रूप अद्वैत की बात कैसे बनेगी ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2409,11 +2603,6 @@ But, if you deny that Brahman, the cause of the world, is identical with the ind
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उक्तं विपरीतुं शङ्कते - कारणेति । समान-विभक्त्य्-अवगतैक्योपपत्तिः कथम् इत्य् अर्थः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि आप पूछें कि - कारणभूत ब्रह्म की जीवस्वरूपता न मानने से "अनेन जीवेन" तथा "तत्वमसि " आदि वाक्यों से सम्मत सामान्याधिकरण रूप अद्वैत की बात कैसे बनेगी ?
 </details>
 </details>
 
@@ -2428,9 +2617,17 @@ But, if you deny that Brahman, the cause of the world, is identical with the ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How, we ask in return, can Brahman, the cause of all, free from all shadow of imperfection, omniscient, omnipotent, &c. &c., be one with the individual soul, all whose activities – whether it be thinking, or winking of an eye, or anything else – depend on karman, which implies endless suffering of various kind?--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मैं पूछता हूं कि - समस्त दोषों से रहित, सत्य संकल्प, सर्वज्ञ, सर्वशक्ति, अनंत अपार असंख्य कल्याण गुणकराशि, सभी के एकमात्र कारण ब्रह्म की, अनेक दुःखों की खान, कर्माधीन, चिन्तित, क्षणभंगुर प्रवृत्तिवाली जीव स्वरूपता कैसे संभव होगी ? आप कहें कि - जीवात्मा परमात्मा की भिन्नता, मिथ्यात्व आभास मात्र है। तो वह मिथ्यात्व आप किसका मानते हैं ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2447,11 +2644,6 @@ How, we ask in return, can Brahman, the cause of all, free from all shadow of im
 जीव-स्वरूपत्वम् - जीवेन सह स्वरूपैक्यम् ।  
 जीवत्वम् इत्य् उक्ते जीव-शरीरकत्व-प्रतिपत्तिश् च सम्भवतीति तद्-व्यावृत्त्यर्थं जीव-स्वरूपत्वम् इत्य् उक्तम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मैं पूछता हूं कि - समस्त दोषों से रहित, सत्य संकल्प, सर्वज्ञ, सर्वशक्ति, अनंत अपार असंख्य कल्याण गुणकराशि, सभी के एकमात्र कारण ब्रह्म की, अनेक दुःखों की खान, कर्माधीन, चिन्तित, क्षणभंगुर प्रवृत्तिवाली जीव स्वरूपता कैसे संभव होगी ? आप कहें कि - जीवात्मा परमात्मा की भिन्नता, मिथ्यात्व आभास मात्र है। तो वह मिथ्यात्व आप किसका मानते हैं ?
-</details>
 </details>
 
 #### नैक-मिथ्यात्वेन
@@ -2467,9 +2659,12 @@ How, we ask in return, can Brahman, the cause of all, free from all shadow of im
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If you reply that this is possible if one of two things is unreal, we ask – which then do you mean to be unreal? Brahman's connexion with what is evil?--or its essential nature, owing to which it is absolutely good and antagonistic to all evil?--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2502,9 +2697,22 @@ If you reply that this is possible if one of two things is unreal, we ask – wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You will perhaps reply that, owing to the fact of Brahman, which is absolutely good and antagonistic to all evil, being the substrate of beginningless Nescience, there presents itself the false appearance of its being connected with evil. But there you maintain what is contradictory. On the one side there is Brahman's absolute perfection and antagonism to all evil; on the other it is the substrate of Nescience, and thereby the substrate of a false appearance which is involved in endless pain;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said that the Brahman, who is hostile to evil and forms the only abode of auspicious qualities, constitutes the basis of the beginningless ignorance (or avidya), and thus appears falsely to be associated with evil, and that this (apparent association with evil) is false in nature; then it amounts to making a self-contradictory statement to the effect that the Brahman is hostile to evil and forms the only abode of auspicious qualities, and becomes, (at the same time), owing to His forming the basis of the beginningless ignorance (or avidya) the abode of such false appearances as give rise to endless miseries. Indeed to be associated with evil is nothing other than to be the basis of ignorance (or avidya), and to be also the abode of such false appearances as lead to the miseries resulting from that (avidya).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीवात्मा के हेयगुण संबंधों का अथवा हेयगुणों के प्रतिपक्षी कल्याणगुण समन्वित परमात्मा के स्वभाव का? यदि, हेयता रहित कल्याणैकतान ब्रह्म का, अनादि अविद्या के आश्रय से हेय संबंध मिथ्या प्रतिभास है, तो एक ही ब्रह्म में, हीनता रहित कल्याणगुणैकतानता और अनादि अविद्याश्रित अनंत दुःखों का विषयता संबंधी मिथ्या प्रतिभासाश्रय, ये दोनों परस्पर विरोधी बातें कैसे संभव है ? अविद्या की आश्रयता तथा उससे संभूत दुःख प्रतिभासाश्रयी हेयगुण संबंध, और ब्रह्म संबंधी हेयगुण प्रतिपक्षता, ये दोनों बातें विरुद्ध ही तो हैं। इस पर भी मिथ्याभास का आश्रय लेकर यह मत कहो कि - विरुद्धता नहीं होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2523,16 +2731,6 @@ You will perhaps reply that, owing to the fact of Brahman, which is absolutely g
 विप्रतिषेधम् उपपादयति - **अविद्याश्रयत्वम्** इति ।  
 न केवलं दुःखम् एव हेयम्, अपि तु तद्-हेतु-तद्-प्रतिभासाव् अपि हेयाव् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said that the Brahman, who is hostile to evil and forms the only abode of auspicious qualities, constitutes the basis of the beginningless ignorance (or avidya), and thus appears falsely to be associated with evil, and that this (apparent association with evil) is false in nature; then it amounts to making a self-contradictory statement to the effect that the Brahman is hostile to evil and forms the only abode of auspicious qualities, and becomes, (at the same time), owing to His forming the basis of the beginningless ignorance (or avidya) the abode of such false appearances as give rise to endless miseries. Indeed to be associated with evil is nothing other than to be the basis of ignorance (or avidya), and to be also the abode of such false appearances as lead to the miseries resulting from that (avidya).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीवात्मा के हेयगुण संबंधों का अथवा हेयगुणों के प्रतिपक्षी कल्याणगुण समन्वित परमात्मा के स्वभाव का? यदि, हेयता रहित कल्याणैकतान ब्रह्म का, अनादि अविद्या के आश्रय से हेय संबंध मिथ्या प्रतिभास है, तो एक ही ब्रह्म में, हीनता रहित कल्याणगुणैकतानता और अनादि अविद्याश्रित अनंत दुःखों का विषयता संबंधी मिथ्या प्रतिभासाश्रय, ये दोनों परस्पर विरोधी बातें कैसे संभव है ? अविद्या की आश्रयता तथा उससे संभूत दुःख प्रतिभासाश्रयी हेयगुण संबंध, और ब्रह्म संबंधी हेयगुण प्रतिपक्षता, ये दोनों बातें विरुद्ध ही तो हैं। इस पर भी मिथ्याभास का आश्रय लेकर यह मत कहो कि - विरुद्धता नहीं होगी।
-</details>
 </details>
 
 ---
@@ -2546,9 +2744,12 @@ If it be said that the Brahman, who is hostile to evil and forms the only abode 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for to be connected with evil means to be the substrate of Nescience and the appearance of suffering which is produced thereby. Now it is a contradiction to say that Brahman is connected with all this and at the same time antagonistic to it!--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2584,9 +2785,22 @@ for to be connected with evil means to be the substrate of Nescience and the app
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we allow you to say that there is no real contradiction because that appearance is something false. For whatever is false belongs to that group of things contrary to man's true interest, for the destruction of which the Vedānta-texts are studied. To be connected with what is hurtful to man, and to be absolutely perfect and antagonistic to all evil is self-contradictory.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To be associated with them (viz. with avidya or ignorance and its effects) and to be hostile to them are certainly contradictory of each other. In spite of this being so, do not say that there is no contradiction, for the reason that that (association with avidya or ignorance and its results) is of a false nature. Whatever is of a false nature,--that certainly constitutes a wrong aim of life; and you yourself say that (the study of) the whole of the Vedanta is commenced for the destruction of that (wrong aim).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मिथ्या होते हुए भी वह त्याज्य है, उसको हटाने के लिए सारे ही वेदांत वाक्य उपदेश देते हैं, ऐसा भी तुम्हीं स्वीकारते हो [ अर्थात् मिथ्यात्व को, हेय और त्याज्य मानते हो तो उसे मिथ्याभास कैसे कह सकते हो ? ] जिस वस्तु को त्याज्य मानते हैं, वह हेय प्रतिपक्षी कल्याणैक्तान गुणो से विरुद्ध ही है, तभी तो त्याज्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2607,16 +2821,6 @@ Nor can we allow you to say that there is no real contradiction because that app
 प्रथमे निरसनीयाभावात् तन्-निरासाय शास्त्रारम्भो न स्यात् ।  
 द्वितीये च मिथ्याभूतस्य अपुरुषार्थत्वम् अस्ति, न वा ?  
 न चेन् निरसनीयत्वाभावाच् छास्त्रारम्भ-वैयर्थ्यम्, अपुरुषार्थत्वम् अस्ति चेद् हेय-प्रत्यनीकत्व-व्याघातो दुष्परिहर इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To be associated with them (viz. with avidya or ignorance and its effects) and to be hostile to them are certainly contradictory of each other. In spite of this being so, do not say that there is no contradiction, for the reason that that (association with avidya or ignorance and its results) is of a false nature. Whatever is of a false nature,--that certainly constitutes a wrong aim of life; and you yourself say that (the study of) the whole of the Vedanta is commenced for the destruction of that (wrong aim).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मिथ्या होते हुए भी वह त्याज्य है, उसको हटाने के लिए सारे ही वेदांत वाक्य उपदेश देते हैं, ऐसा भी तुम्हीं स्वीकारते हो [ अर्थात् मिथ्यात्व को, हेय और त्याज्य मानते हो तो उसे मिथ्याभास कैसे कह सकते हो ? ] जिस वस्तु को त्याज्य मानते हैं, वह हेय प्रतिपक्षी कल्याणैक्तान गुणो से विरुद्ध ही है, तभी तो त्याज्य है।
 </details>
 </details>
 
@@ -2652,9 +2856,22 @@ To be associated with them (viz. with avidya or ignorance and its effects) and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, our adversary now rejoins, what after all are we to do? The holy text at first clearly promises that through the cognition of one thing everything will be known ('by which that which is not heard is heard,' &c., Cḥ. Up. VI, 1, 3); thereupon declares that Brahman is the sole cause of the world ('Being only this was in the beginning'), and possesses exalted qualities such as the power of realising its intentions ('it thought, may I be many'); and then finally, by means of the co-ordination, 'Thou art that' intimates that Brahman is one with the individual soul, which we know to be subject to endless suffering! Nothing therefore is left to us but the hypothesis that Brahman is the substrate of Nescience and all that springs from it!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the association, with such a wrong aim of life as deserves to be set at naught, is undoubtedly contradicted by that nature (of the Brahman) which is hostile to evil and forms the only abode of (all) auspicious qualities. It may be said-What shall we do? The proposition that, by knowing one thing, all things become known has been enunciated in the passage-"(Did you ask for that teaching) by which what is not heard becomes heard?" [Chhānd. Up. VI. 1. 3.]; and then, in the passage beginning with--- "Existence alone, my dear child, this was in the beginning" —[Chhānd. Up. VI. 2. 1.], it has been declared that the Brahman is the only cause of all the worlds; and in the passage "It thought-May I become manifold ?"—[Chhānd. Up. VI. 2. 3.], (it has been declared) that He possesses the quality of willing the truth; and afterwards, by means of the grammatical equation, contained in the passage- "That thou art"—[Chhānd. Up. VI. 8. 7], it has been predicated in relation to that same Brahman that 'That' is one with the individual self who is the abode of endless miseries and now, because this (oneness) is incapable of being otherwise explained, it has to be assumed that the Brahman Himself is the basis of ignorance (or avidya) and of other such things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विवश होकर यदि कहो कि क्या करे ? " जिसके द्वारा अश्रुत भी श्रुत होता है" इस वाक्य से एक विज्ञान से समस्त विज्ञान की बात को बतलाकर " हे सौम्य यह सारा जगत् सत् ही था "इत्यादि वाक्य से ब्रह्म की सर्व जगत्कारणता मानकर " उसने विचार किया कि बहुत हो जाऊँ" इस वाक्य से ब्रह्म की सत्य सकल्पता का भी प्रतिपादन करके, उसी ब्रह्म को " तू वही है" इस वाक्य द्वारा अनंत दुखाश्रयी जीव की सामानाधिकरण्य रूप एकता प्रतिपादित की गई है, इसलिए अगत्या हमें, ब्रह्म की परस्पर विरोधी असगत ( बद्धता और मुक्तता ) बातों के परिहार के लिए, ब्रह्म मे ही अविद्याश्रयत्व आदि की परिकल्पना करनी पडती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2665,16 +2882,6 @@ But, our adversary now rejoins, what after all are we to do? The holy text at fi
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तद्-विरोधे ऽपि हेय-सम्बन्धस्य श्रुति-बलाद् अभ्युपगन्तव्यत्वं शङ्कते - **किं कुर्म** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the association, with such a wrong aim of life as deserves to be set at naught, is undoubtedly contradicted by that nature (of the Brahman) which is hostile to evil and forms the only abode of (all) auspicious qualities. It may be said-What shall we do? The proposition that, by knowing one thing, all things become known has been enunciated in the passage-"(Did you ask for that teaching) by which what is not heard becomes heard?" [Chhānd. Up. VI. 1. 3.]; and then, in the passage beginning with--- "Existence alone, my dear child, this was in the beginning" —[Chhānd. Up. VI. 2. 1.], it has been declared that the Brahman is the only cause of all the worlds; and in the passage "It thought-May I become manifold ?"—[Chhānd. Up. VI. 2. 3.], (it has been declared) that He possesses the quality of willing the truth; and afterwards, by means of the grammatical equation, contained in the passage- "That thou art"—[Chhānd. Up. VI. 8. 7], it has been predicated in relation to that same Brahman that 'That' is one with the individual self who is the abode of endless miseries and now, because this (oneness) is incapable of being otherwise explained, it has to be assumed that the Brahman Himself is the basis of ignorance (or avidya) and of other such things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विवश होकर यदि कहो कि क्या करे ? " जिसके द्वारा अश्रुत भी श्रुत होता है" इस वाक्य से एक विज्ञान से समस्त विज्ञान की बात को बतलाकर " हे सौम्य यह सारा जगत् सत् ही था "इत्यादि वाक्य से ब्रह्म की सर्व जगत्कारणता मानकर " उसने विचार किया कि बहुत हो जाऊँ" इस वाक्य से ब्रह्म की सत्य सकल्पता का भी प्रतिपादन करके, उसी ब्रह्म को " तू वही है" इस वाक्य द्वारा अनंत दुखाश्रयी जीव की सामानाधिकरण्य रूप एकता प्रतिपादित की गई है, इसलिए अगत्या हमें, ब्रह्म की परस्पर विरोधी असगत ( बद्धता और मुक्तता ) बातों के परिहार के लिए, ब्रह्म मे ही अविद्याश्रयत्व आदि की परिकल्पना करनी पडती है।
 </details>
 </details>
 
@@ -2687,9 +2894,22 @@ And the association, with such a wrong aim of life as deserves to be set at naug
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not even for the purpose, we reply, of making sense of Scripture may we assume what in itself is senseless and contradictory!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so said, it is replied that what is inappropriate and opposed to reason should not be assumed even for the purpose of making the scripture appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+( विवाद ) ऐसी शास्त्र विरुद्ध और युक्ति विरुद्ध कल्पना करना ठीक नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2704,16 +2924,6 @@ Not even for the purpose, we reply, of making sense of Scripture may we assume w
 विरुद्धम् - प्रमाण-विरुद्धम् ।  
 "अपहत-पाप्मा" "विशोको विजघत्सः" "एष हि सर्वेभ्यः पाप्मभ्य उदितः" "अनश्नन्न् अन्यः" "अनीशया शोचति मुह्यमानः । जुष्टं यदा पश्यत्य् अन्यम् ईशम्" "अनार्तां देवतां प्रपद्ये" इत्य् आदि-श्रुति-विरोधः ।  
 एकस्मिन् हेय-प्रत्यनीकत्व-हेयास्पदत्वादि-विरुद्ध-धर्मान्वयानुपपत्तिस् तर्क-विरोधः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so said, it is replied that what is inappropriate and opposed to reason should not be assumed even for the purpose of making the scripture appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-( विवाद ) ऐसी शास्त्र विरुद्ध और युक्ति विरुद्ध कल्पना करना ठीक नहीं है।
 </details>
 </details>
 
@@ -2737,9 +2947,24 @@ If it be so said, it is replied that what is inappropriate and opposed to reason
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let us then say that Brahman's connexion with evil is real, and its absolute perfection unreal!-- Scripture, we reply, aims at comforting the soul afflicted by the assaults of threefold pain, and now, according to you, it teaches that the assaults of suffering are real, while its essential perfection and happiness are unreal figments, due to error! This is excellent comfort indeed!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then again it may be said that (His) association with evil is indeed a reality, but (His) possessing the character of being the only abode of (all) auspicious qualities is of the nature of an unreality. Then this sastra, which has been promulgated with the object of saving such intelligent beings (or individual souls) as are tormented by the three 366 miseries, saves them well enough indeed by teaching them that, in relation to Him (viz. the Brahman), the torment of the three miseries is alone real while (His) character of pure and unmixed auspiciousness is superimposed by illusion !!
+
+> **Note 366:** Vide supra n. 12.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि हेयगुण संबंध को परमार्थिक तथा कल्याणैकतान स्वभावता को अपारमार्थिक मान लेंगे तो, त्रितापतापित चेतन जीवों की शांति के लिए जो उपाय शास्त्रों में बतलाए गए हैं, उनका क्या समाधान होगा ? क्या तापत्रयाभिहति को ही पारमार्थिक तथा कल्याण स्वभाव वस्तु को भ्रांति कल्पित मानना उचित होगा? यदि उक्त दोष के परिहार के लिए, ब्रह्म के निर्विशेष चैतन्य स्वरूप के विरोधी जीवत्व, दुखित्व आदि धर्म तथा सत्यसंकल्पत्व, कल्याणगुणाकरत्व, जगत्कारणत्व बादि सभी मिथ्या हैं, ऐसी परिकल्पना करते हैं, तो आपकी वाक्यपर्यालोचना के कौशल की बलिहारी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2752,18 +2977,6 @@ Let us then say that Brahman's connexion with evil is real, and its absolute per
 शिरो ऽन्तरं शङ्कते - अथेति ।  
 दूषयति - **हन्तैवम्** इति ।  
 शास्त्रस्य प्रयोजन-पर्यवसायित्वाभावाद् अप्रामाण्यं प्रसजेद् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then again it may be said that (His) association with evil is indeed a reality, but (His) possessing the character of being the only abode of (all) auspicious qualities is of the nature of an unreality. Then this sastra, which has been promulgated with the object of saving such intelligent beings (or individual souls) as are tormented by the three 366 miseries, saves them well enough indeed by teaching them that, in relation to Him (viz. the Brahman), the torment of the three miseries is alone real while (His) character of pure and unmixed auspiciousness is superimposed by illusion !!
-
-> **Note 366:** Vide supra n. 12.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि हेयगुण संबंध को परमार्थिक तथा कल्याणैकतान स्वभावता को अपारमार्थिक मान लेंगे तो, त्रितापतापित चेतन जीवों की शांति के लिए जो उपाय शास्त्रों में बतलाए गए हैं, उनका क्या समाधान होगा ? क्या तापत्रयाभिहति को ही पारमार्थिक तथा कल्याण स्वभाव वस्तु को भ्रांति कल्पित मानना उचित होगा? यदि उक्त दोष के परिहार के लिए, ब्रह्म के निर्विशेष चैतन्य स्वरूप के विरोधी जीवत्व, दुखित्व आदि धर्म तथा सत्यसंकल्पत्व, कल्याणगुणाकरत्व, जगत्कारणत्व बादि सभी मिथ्या हैं, ऐसी परिकल्पना करते हैं, तो आपकी वाक्यपर्यालोचना के कौशल की बलिहारी है।
 </details>
 </details>
 
@@ -2783,9 +2996,22 @@ Then again it may be said that (His) association with evil is indeed a reality, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To avoid these difficulties let us then assume that both aspects of Brahman – viz. on the one hand its entering into the distressful condition of individual souls other than non-differenced intelligence, and on the other its being the cause of the world, endowed with all perfections, &c.--are alike unreal!-- Well, we reply, we do not exactly admire the depth of your insight into the connected meaning of texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And again with the desire of avoiding this erroneous conclusion it may be said, regarding the Brahman,-that His possessing the character of the individual self and of one who is misery-stricken, &c., which are all different from His essential nature of pure and attributeless Intelligence, must be assumed to be false; and that similarly His possessing the quality of willing the truth, His being the abode of auspicious qualities, His being the cause of the world, and His other such qualities also (have all to be assumed to be false). If you say so, how wonderful must be your skill in thinking out the meanings of sentences !
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाह, समस्त वस्तु के मिथ्या हो जाने पर कोई ज्ञातव्य विषय ही न रह जायगा, तथा एक के ज्ञान से समस्त का ज्ञान होता है, यह नियम भी व्यर्थ हो जायगा। जब एक वस्तु संबंधी ज्ञान परमार्थं विषयक होगा तभी, समस्त विषयक ज्ञान पारमार्थिक हो सकता है तभी यह नियम लागू हो सकेगा कि एक की जानकारी से समस्त की जानकारी होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2798,16 +3024,6 @@ To avoid these difficulties let us then assume that both aspects of Brahman – 
 परस्य सिद्धान्त-भूतम् उभय-प्रहाणं शङ्कते - अथैतदिति ।  
 परिहरति - **अहो भवताम्** इति ।  
 अर्थ-निष्कर्षोपयुक्त-पद-द्वय-वाक्यैतत्-प्रकरण- -प्रकरणान्तरोपनिषद्-अन्तर- -प्रमाणान्तर-तर्क-सामानाधिकरण्य-निरूपणं पर्यालोचनम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And again with the desire of avoiding this erroneous conclusion it may be said, regarding the Brahman,-that His possessing the character of the individual self and of one who is misery-stricken, &c., which are all different from His essential nature of pure and attributeless Intelligence, must be assumed to be false; and that similarly His possessing the quality of willing the truth, His being the abode of auspicious qualities, His being the cause of the world, and His other such qualities also (have all to be assumed to be false). If you say so, how wonderful must be your skill in thinking out the meanings of sentences !
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाह, समस्त वस्तु के मिथ्या हो जाने पर कोई ज्ञातव्य विषय ही न रह जायगा, तथा एक के ज्ञान से समस्त का ज्ञान होता है, यह नियम भी व्यर्थ हो जायगा। जब एक वस्तु संबंधी ज्ञान परमार्थं विषयक होगा तभी, समस्त विषयक ज्ञान पारमार्थिक हो सकता है तभी यह नियम लागू हो सकेगा कि एक की जानकारी से समस्त की जानकारी होती है।
 </details>
 </details>
 
@@ -2823,9 +3039,12 @@ And again with the desire of avoiding this erroneous conclusion it may be said, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The promise that through the knowledge of one thing everything will be known can certainly not be fulfilled if everything is false, for in that case there exists nothing that could be known. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2857,9 +3076,22 @@ The promise that through the knowledge of one thing everything will be known can
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In so far as the cognition of one thing has something real for its object, and the cognition of all things is of the same kind, and moreover is comprised in the cognition of one thing; in so far it can be said that everything is known through one thing being known. Through the cognition of the real shell we do not cognise the unreal silver of which the shell is the substrate.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The proposition that, by knowing one thing, all things become known, cannot at all hold good, when all things are taken to be unreal, in as much as all the things that have to be known will then be non-existent. If, in the way in which the knowledge in relation to the one thing is real, the knowledge relating to all things also is equally real and is included in that (knowledge relating to that one thing), then indeed, it is possible to say that, by knowing that (one thing), all things become known. As a matter of fact, by knowing the really existent mother-of-pearl, the silver that is superimposed upon that (mother-of-pearl) and is unreal does not become known. It may be again said that the meaning of the proposition that, by knowing one thing, all things become known is this:-that thing which is attributeless is alone real and all else is unreal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्यथा, सीप का मही ज्ञान और चांदी संबंधी ज्ञान जो कि सीप नहीं है तथा सीप के समान सही भी नहीं है, उन दोनों को एक मानना पड़ेगा। परमार्थिक सीप संबंधी ज्ञान से, सीप के आश्रित अपारमार्थिक रजत, की प्रतीति नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2876,16 +3108,6 @@ In so far as the cognition of one thing has something real for its object, and t
 सर्वत्व-विशिष्टाकारेण ज्ञातत्वं वा, प्राग् एवायं मया ज्ञात इत्य् अपि हि धर्मि-मात्रस्यैव ज्ञातत्वम्,  
 न त्व् एतद्-अवस्था-विशेष-विशिष्टस्य, देश-कालादि-भेदात् ।  
 न हि पूर्वम् एतत्-कालादि-विशिष्टतया ज्ञातत्वम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The proposition that, by knowing one thing, all things become known, cannot at all hold good, when all things are taken to be unreal, in as much as all the things that have to be known will then be non-existent. If, in the way in which the knowledge in relation to the one thing is real, the knowledge relating to all things also is equally real and is included in that (knowledge relating to that one thing), then indeed, it is possible to say that, by knowing that (one thing), all things become known. As a matter of fact, by knowing the really existent mother-of-pearl, the silver that is superimposed upon that (mother-of-pearl) and is unreal does not become known. It may be again said that the meaning of the proposition that, by knowing one thing, all things become known is this:-that thing which is attributeless is alone real and all else is unreal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्यथा, सीप का मही ज्ञान और चांदी संबंधी ज्ञान जो कि सीप नहीं है तथा सीप के समान सही भी नहीं है, उन दोनों को एक मानना पड़ेगा। परमार्थिक सीप संबंधी ज्ञान से, सीप के आश्रित अपारमार्थिक रजत, की प्रतीति नहीं हो सकती।
 </details>
 </details>
 
@@ -2904,9 +3126,17 @@ The proposition that, by knowing one thing, all things become known, cannot at a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Well, our adversary resumes, let it then be said that the meaning of the declaration that through the cognition of one thing everything is to be known is that only non-differenced Being is real, while everything else is unreal.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहो कि एक विज्ञान से सर्व विज्ञान की प्रतिज्ञा का तात्पर्य है कि "निर्विशेष वस्तु मात्र ही सत्य है। " सो यह कथन भी ठीक न होगा। " जिससे अश्रुत श्रुत-अमत, मत तथा अज्ञात, ज्ञात होता है" इस वाक्य का सही अर्थ यह है कि - जिससे अश्रुत पदार्थ भी परिश्रुत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2917,11 +3147,6 @@ Well, our adversary resumes, let it then be said that the meaning of the declara
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ब्रह्मैकम् एव सत्यम् इति ज्ञाते अन्यन् मिथ्यात्वेन ज्ञातं स्याद् इति शङ्कते - अथोच्येतेति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहो कि एक विज्ञान से सर्व विज्ञान की प्रतिज्ञा का तात्पर्य है कि "निर्विशेष वस्तु मात्र ही सत्य है। " सो यह कथन भी ठीक न होगा। " जिससे अश्रुत श्रुत-अमत, मत तथा अज्ञात, ज्ञात होता है" इस वाक्य का सही अर्थ यह है कि - जिससे अश्रुत पदार्थ भी परिश्रुत होता है।
 </details>
 </details>
 
@@ -2942,9 +3167,24 @@ Well, our adversary resumes, let it then be said that the meaning of the declara
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If this were so, we rejoin, the text would not say, 'by which the non-heard is heard, the non-known is known'; for the meaning of this is, 'by which when heard and known' (not 'known as false') 'the non-heard is heard,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then surely it would not have been declared in the scripture thus:-" (Did you ask for that teaching) by which what is not heard becomes heard, what is not thought becomes thought, what is not known becomes known ?"367 [Chhānd. Up. VI. 1. 3.]. The meaning of this passage is indeed this-when that one thing is heard, all that which was unheard becomes also heard.
+
+> **Note 367:** But it would have been declared to the effect-"Did you ask for that teaching by which all things are (taught) to be of a false nature, or by which all things become stultified."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि, एकमात्र कारणता विशिष्ट को ही शास्त्र में सत्य माना गया होता तो, "सोम्य ! एक मृत्पिण्ड से मारे मृण्मय पदार्थों का ज्ञान हो जाता है" यह दृष्टान्त संगत नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2960,18 +3200,6 @@ If this were so, we rejoin, the text would not say, 'by which the non-heard is h
 स्वर-सतः प्राप्तं हि ज्ञानैकरुप्यम्, तच् च भज्यते,  
 ज्ञातं भवतीति ज्ञातृ-ज्ञेय-तद्-अवच्छिन्न-ज्ञानाभावान् निवृत्ति-लक्षणा चेति दोष-त्रयम् अभिप्रेतम्,  
 श्रूयमाणान्वय-प्रकारस्य पर-विरुद्धताम् आह - येनेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then surely it would not have been declared in the scripture thus:-" (Did you ask for that teaching) by which what is not heard becomes heard, what is not thought becomes thought, what is not known becomes known ?"367 [Chhānd. Up. VI. 1. 3.]. The meaning of this passage is indeed this-when that one thing is heard, all that which was unheard becomes also heard.
-
-> **Note 367:** But it would have been declared to the effect-"Did you ask for that teaching by which all things are (taught) to be of a false nature, or by which all things become stultified."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि, एकमात्र कारणता विशिष्ट को ही शास्त्र में सत्य माना गया होता तो, "सोम्य ! एक मृत्पिण्ड से मारे मृण्मय पदार्थों का ज्ञान हो जाता है" यह दृष्टान्त संगत नहीं हो सकता।
 </details>
 </details>
 
@@ -2992,9 +3220,22 @@ Then surely it would not have been declared in the scripture thus:-" (Did you as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, if the meaning were that only the one non-differenced substance understood to be the cause of the world is real, the illustrative instance, 'As by one lump of clay everything made of clay is known,' would not be suitable; for what is meant there is that through the cognition of the (real) lump of clay its (real) effects are known.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the real existence of that one thing alone, which is attributeless and is defined to be the cause of the world, had been enunciated in the proposition, then the illustrative example given to the effect-"Just as, my dear child, by one lump of clay, all that is made of clay becomes known "- (Chhānd. Up. VI. 1. 4.), would also have been found to be inappropriate. Indeed what is illustrated (here) is that, by knowing the lump of clay, all the modifications of that (clay) become known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इम उदाहरण में मृत्पिण्ड से विकारता दिखलाई गई है। इस पर भी कहें कि यहाँ भी, विकार की असत्यता ही कही गई है, तो भी मिट्टी के निर्मित घड़े आदि, रस्सी में सर्प की भ्रांति की तरह, असत्य तो प्रतीत होते नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3008,16 +3249,6 @@ Moreover, if the meaning were that only the one non-differenced substance unders
 अथ दृष्टान्त-वाक्याननुगुणत्वम् आह - कारणतयेति ।  
 अघटितत्वम् उपपादयति - मृत्पिण्डेति ।  
 न हि शुक्ति-ज्ञानाद् रजत-निवृत्तित्व-मृत्पिण्ड-ज्ञानात् घटादि-निवृत्तिर् दर्शितेति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the real existence of that one thing alone, which is attributeless and is defined to be the cause of the world, had been enunciated in the proposition, then the illustrative example given to the effect-"Just as, my dear child, by one lump of clay, all that is made of clay becomes known "- (Chhānd. Up. VI. 1. 4.), would also have been found to be inappropriate. Indeed what is illustrated (here) is that, by knowing the lump of clay, all the modifications of that (clay) become known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इम उदाहरण में मृत्पिण्ड से विकारता दिखलाई गई है। इस पर भी कहें कि यहाँ भी, विकार की असत्यता ही कही गई है, तो भी मिट्टी के निर्मित घड़े आदि, रस्सी में सर्प की भ्रांति की तरह, असत्य तो प्रतीत होते नहीं।
 </details>
 </details>
 
@@ -3036,22 +3267,14 @@ If the real existence of that one thing alone, which is attributeless and is def
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must you say that in the illustrative instance also the unreality of the effect is set forth; for as the person to be informed is not in any way convinced at the outset that things made of clay are unreal, like the snake imagined in the rope, it is impossible that such unreality should be referred to as if it were something well known (and the clause, 'as by one lump of clay,' &c., undoubtedly does refer to something well known), in order to render the initial assertion plausible.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रापि विकारस्यासत्यताऽभिप्रेतेति चेत्- मृद्विकारस्य रज्जुसर्पादिवदसत्यत्वं शुश्रूषोरसिद्धमिति प्रतिज्ञातार्थसम्भावनाप्रदर्शनाय यथा सोम्य (छां.६.१) इति प्रसिद्धवदुपन्यासो न युज्यते।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-दृष्टान्ताविरोधं शङ्कते - तत्रापीति । प्रसिद्धवद्-उपन्यासानुपपत्त्या दूषयति - मृद्विकारस्येति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may be said that here (i.e. in this illustration) the unreality of the modifications is also implied. But then the unreality of these modifications of clay could not have been such a conclusively proved thing to the pupil 368 (Svetaketu), as the (illusorily perceived) snake in the rope and other (such falsely perceived) objects (would have been). Accordingly, to illustrate the import of the proposition enunciated, it could not have been appropriate to introduce,as if they had been well known, the examples beginning with- "Just as, my dear child, &c."—[Chhānd. Up. VI. 1. 4. 5 & 6.].369
 
@@ -3066,6 +3289,17 @@ It may be said that here (i.e. in this illustration) the unreality of the modifi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्रापि विकारस्यासत्यताऽभिप्रेतेति चेत्- मृद्विकारस्य रज्जुसर्पादिवदसत्यत्वं शुश्रूषोरसिद्धमिति प्रतिज्ञातार्थसम्भावनाप्रदर्शनाय यथा सोम्य (छां.६.१) इति प्रसिद्धवदुपन्यासो न युज्यते।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+दृष्टान्ताविरोधं शङ्कते - तत्रापीति । प्रसिद्धवद्-उपन्यासानुपपत्त्या दूषयति - मृद्विकारस्येति ।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3077,9 +3311,22 @@ It may be said that here (i.e. in this illustration) the unreality of the modifi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And we are not aware of any means of knowledge – assisted or non-assisted by ratiocination – that would prove the non-reality of things effected, previous to the cognition produced by texts such as 'That art thou';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover it cannot be said that, previous to the genesis of the knowledge produced by the scriptural passage- "That thou art."—[Chhānd. Up. VI. 8. 7.]-and by other similar passages, we have any such criterion of truth, either with or without the support of logic, as gives rise to the knowledge of that unreality which is associated with all modifications.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस सारे तात्पर्य को सूत्रकार — तदन्यत्वमारम्भणशब्दादिभ्यः' सूत्र में बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3091,16 +3338,6 @@ And we are not aware of any means of knowledge – assisted or non-assisted by r
 
 मृद्-विकारासत्यत्वम् अनुमानादिना ऽवगतम् इत्य् अत्राह - न चेति ।  
 अननुगृहीतम् इति ज्वालैक्य-बुद्धिवद् आपात-प्रतीति-मात्र-जनकं विवक्षितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover it cannot be said that, previous to the genesis of the knowledge produced by the scriptural passage- "That thou art."—[Chhānd. Up. VI. 8. 7.]-and by other similar passages, we have any such criterion of truth, either with or without the support of logic, as gives rise to the knowledge of that unreality which is associated with all modifications.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस सारे तात्पर्य को सूत्रकार — तदन्यत्वमारम्भणशब्दादिभ्यः' सूत्र में बतलाते हैं।
 </details>
 </details>
 
@@ -3117,9 +3354,12 @@ Moreover it cannot be said that, previous to the genesis of the knowledge produc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 a point which will be discussed at length under II, 1.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3140,9 +3380,22 @@ a point which will be discussed at length under II, 1.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Being only this was in the beginning, one, without a second';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This subject will be dealt with under the aphorism "(The world) is not different from that (Brahman), because (it is so made out) from the (group of) passages having the word 'beginning' at their commencement." [Ved. Sūt. II. 1. 15.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा - " हे सौम्य ! यह जगत पहिले एक अद्वितीय सत् स्वरूप था " -" उसने विचार किया मैं अनेक हो जाऊँ" - "उसने तेज की सृष्टि की"- "मैं इस जीवात्मा के अन्तःकरण में प्रविष्ट होकर इन तीनों ( तेज-जल- पृथिवी ) देवताओं के नाम और रूप को व्यक्त करूँ" "हे सौम्य ! यह समस्त प्रजा, सत से ही उत्पन्न, सत् में ही अवस्थित और सत में ही विलीन हो जाती है "यह सारा ही जगत ब्रह्मात्मक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3161,16 +3414,6 @@ a point which will be discussed at length under II, 1.
 
 न हि विधेर् अनुवादित्वम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This subject will be dealt with under the aphorism "(The world) is not different from that (Brahman), because (it is so made out) from the (group of) passages having the word 'beginning' at their commencement." [Ved. Sūt. II. 1. 15.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा - " हे सौम्य ! यह जगत पहिले एक अद्वितीय सत् स्वरूप था " -" उसने विचार किया मैं अनेक हो जाऊँ" - "उसने तेज की सृष्टि की"- "मैं इस जीवात्मा के अन्तःकरण में प्रविष्ट होकर इन तीनों ( तेज-जल- पृथिवी ) देवताओं के नाम और रूप को व्यक्त करूँ" "हे सौम्य ! यह समस्त प्रजा, सत से ही उत्पन्न, सत् में ही अवस्थित और सत में ही विलीन हो जाती है "यह सारा ही जगत ब्रह्मात्मक है।
-</details>
 </details>
 
 ---
@@ -3182,9 +3425,12 @@ This subject will be dealt with under the aphorism "(The world) is not different
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'it thought, may I be many, may I grow forth;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3202,9 +3448,12 @@ This subject will be dealt with under the aphorism "(The world) is not different
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it sent forth fire';
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3224,19 +3473,22 @@ it sent forth fire';
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Let me now enter those three beings with this living Self and evolve names and forms';
 </details>
 
-<details><summary>मूलम्</summary>
-
-[[हन्तहमिमास्तिस्रो|हन्ताहम् इमास् तिस्रो]] देवतानेन जीवेनाऽत्मनाऽनुप्रविश्य नामरूपे व्याकरवाणि (छा.६.३.२),
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 " इत्यादि शास्त्र वाक्यों में, जगत की सदात्मकता, सृष्टि के पूर्व नाम रूप विभाग का निराकरण तथा सृष्टि कालिक अनंत स्थावर जंगम रूपों में व्यक्त होने का ब्रह्म का अनन्य असाधारण संकल्प विशेष, संकल्पानुरूप विलक्षण क्रम विशेष, विचित्र विशिष्ट सृष्टि रचना, एवं समस्त अचेतन वस्तुओं में जीवरूप से प्रवेश कर नाम रूप व्याकृति, अपने में ही समस्त जीवों की लीनता, इत्यादि ब्रह्म की अनंत विशेषताओं का प्रतिपादन किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+[[हन्तहमिमास्तिस्रो|हन्ताहम् इमास् तिस्रो]] देवतानेन जीवेनाऽत्मनाऽनुप्रविश्य नामरूपे व्याकरवाणि (छा.६.३.२),
 </details>
 </details>
 
@@ -3250,9 +3502,12 @@ it sent forth fire';
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'All these creatures, my son, have their root in the True, they dwell in the True, they rest in the True,' &c.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3281,17 +3536,14 @@ it sent forth fire';
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 these passages declare in succession that that which really is is the Self of this world; that previous to creation there is no distinction of names and forms; that for the creation of the world Brahman, termed 'the True' (or 'Real'), requires no other operative cause but itself; that at the time of creation it forms a resolution, possible to itself only, of making itself manifold in the form of endless movable and immovable things; that in accordance with this resolution there takes place a creation, proceeding in a particular order, of an infinite number of manifold beings; that by Brahman entering into all non-intelligent beings with the living soul – which has its Self in Brahman – there takes place an evolution, infinite in extent, of all their particular names and forms; and that everything different from Brahman has its root and abode in that, is moved by that, lives by that, rests on that.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ऐतदात्म्यमिदं सर्वम् (छा.६.८.३) इत्यादिनास्य जगतस्सदात्मकता सृष्टेः पूर्वकाले नामरूपविभागप्रहाणम्, [[जगदुत्पत्तौ|जगद्-उत्पत्तौ]] सच्छब्दवाच्यस्य ब्रह्मणस् [[स्वव्यतिरक्तनिमित्तान्तरानपेक्षत्वम्|स्व-व्यतिरिक्त-निमित्तान्तरानपेक्षत्वम्]], सृष्टिकालेऽहमेवानन्त-स्थिरत्रसरूपेण बहुस्याम् इत्यनन्यसाधारणसङ्कल्पविशेषः, यथासङ्कल्पमनन्तविचित्रतत्त्वानां [[विलक्षणक्रमविशेषविशष्टा|विलक्षण-क्रम-विशेष-विशिष्टा]] सृष्टिः समस्तेष्वचेतनेषु वस्तुषु स्वात्मकजीवानुप्रवेशेनैवानन्त-नामरूपव्याकरणम्, स्वव्यतिरिक्तस्य समस्तस्य स्वमूलत्वम्, स्वायतनत्वम्, स्वप्रवर्त्यत्वम्, स्वेनैव जीवनम्; स्वप्रतिष्ठत्वमित्याद्यनन्त-विशेषाश्शास्त्रैकसमधिगम्याः प्रतिपादिताः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly there are the following and other similar passages:-"Existence alone, my dear child, this was SRI-BHASHYA, in the beginning, one only, without a second."—[Chhānd. Up. VI 2. 1.]; "It thought-May I become manifold and be born.' It created tejas."—[Chhānd. Up. VI. 2. 3.]; "Indeed, entering these three deities along with this individual self which is (also) the same as Myself, I evolve the differentiations of name and form."—[Chhānd. Up. VI. 3. 2.]; "All these things which are born, my dear one, have their origin in the Sat (i.e. in the One Existence), have their abode in the Sat, and are established in the Sat." [Chhānd. Up. VI. 8. 4 & 6.]; "All this has That for its Self."—[Chhānd. Up. VI. 8. 7.]. And by means of these, innumerable characteristic attributes (in relation to the Brahman), such as are capable of being made out solely by means of the sastras,-are predicated; and (those predications) are the following and others:-This world has the Sat (or the Brahman) for its Self; before the time of creation it is destitute of the differentiation of names and forms; in the matter of creating the world the Brahman, who is denoted by the word Sat (or Existence), does not stand in need of any cause other than Himself; He is at the time of creation possessed of that characteristic volition which is peculiar to none other than Himself and is to the effect-"I will myself become manifold in the form of endless immovable and movable things"; in accordance with His volition, creation is characterised by a peculiarly well defined arrangement of endless and wonderful entities; the differentiation of endless names and forms results from the entrance of the individual self, which has (the Brahman) Himself for its Self, into all the non-intelligent things; and all things other than (the Brahman) Himself have Himself for their basis, have Himself for their abode, are capable of activity through Himself, live by none other than Himself, and are established in Himself.
 </details>
@@ -3299,6 +3551,12 @@ Accordingly there are the following and other similar passages:-"Existence alone
 <details><summary>ललित-कृष्णः</summary>
 
 उन्हीं विशेषताओं से संबंधित अन्य प्रकरणों में भी, निष्पापता, निर्दोषता, सर्वज्ञता, सर्वेश्वरता, सत्यकामता, सत्यसंकल्पना, सर्वानंद - कारिता, अत्यानंदमयता, इत्यादि अनेक प्रामाणिक सहस्रों विशेषताओं का भी प्रतिपादन किया गया है। इस प्रकार असाधारण अगोचर, अनंत विशेषण विशिष्ट ज्ञेय ब्रह्म के बोधक " तत्" शब्द की निविशेष (सामान्य) वस्तुओं से समता नितान्त असंगत प्रतीत होती है, यह तो प्रमत्तों का सा प्रलाप है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऐतदात्म्यमिदं सर्वम् (छा.६.८.३) इत्यादिनास्य जगतस्सदात्मकता सृष्टेः पूर्वकाले नामरूपविभागप्रहाणम्, [[जगदुत्पत्तौ|जगद्-उत्पत्तौ]] सच्छब्दवाच्यस्य ब्रह्मणस् [[स्वव्यतिरक्तनिमित्तान्तरानपेक्षत्वम्|स्व-व्यतिरिक्त-निमित्तान्तरानपेक्षत्वम्]], सृष्टिकालेऽहमेवानन्त-स्थिरत्रसरूपेण बहुस्याम् इत्यनन्यसाधारणसङ्कल्पविशेषः, यथासङ्कल्पमनन्तविचित्रतत्त्वानां [[विलक्षणक्रमविशेषविशष्टा|विलक्षण-क्रम-विशेष-विशिष्टा]] सृष्टिः समस्तेष्वचेतनेषु वस्तुषु स्वात्मकजीवानुप्रवेशेनैवानन्त-नामरूपव्याकरणम्, स्वव्यतिरिक्तस्य समस्तस्य स्वमूलत्वम्, स्वायतनत्वम्, स्वप्रवर्त्यत्वम्, स्वेनैव जीवनम्; स्वप्रतिष्ठत्वमित्याद्यनन्त-विशेषाश्शास्त्रैकसमधिगम्याः प्रतिपादिताः।
 </details>
 </details>
 
@@ -3314,9 +3572,22 @@ Accordingly there are the following and other similar passages:-"Existence alone
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All the different points – to be learned from Scripture only – which are here set forth agree with what numerous other scriptural texts teach about Brahman, viz. that it is free from all evil, devoid of all imperfection, all-knowing, all-powerful; that all its wishes and purposes realise themselves; that it is the cause of all bliss; that it enjoys bliss not to be surpassed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In other contexts also such qualities as are all incapable of being made out by all other means of proof (than the sastras) are in a thousand ways declared to be found in association with Him; and they are, among others, the quality of being devoid of all that is evil so as to be wholly free from sin and of such other evil things, the quality of omniscience, the quality of being the Lord of all, the quality of desiring the truth and the quality of willing the truth, the quality of possessing that unsurpassed bliss which forms the cause of the bliss that belongs to all (others).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" त्वं" पद संसारी विशिष्ट जीवात्मा का बोधक है उसकी भी यदि निर्विशेष ( सामान्य ) रूप से कल्पना की जाय तो, "त्वं" पद के वास्तविक अर्थ का गला घोटना मात्र है। वह निर्विशेष प्रकाशस्वरूप वस्तु अविद्या से आवृत हो जाती है इसलिए उसके वास्तविक स्वरूप का नाश हो जाता है; यह संभावना भी असंभव है, ऐसा पहिले ही कह चुका हूँ।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3334,16 +3605,6 @@ All the different points – to be learned from Scripture only – which are her
 
 ततः किमित्याकाङ्क्षां पूरयन् पद-द्वय-पर्यालोचनाभावं दर्शयति - एवमिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In other contexts also such qualities as are all incapable of being made out by all other means of proof (than the sastras) are in a thousand ways declared to be found in association with Him; and they are, among others, the quality of being devoid of all that is evil so as to be wholly free from sin and of such other evil things, the quality of omniscience, the quality of being the Lord of all, the quality of desiring the truth and the quality of willing the truth, the quality of possessing that unsurpassed bliss which forms the cause of the bliss that belongs to all (others).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" त्वं" पद संसारी विशिष्ट जीवात्मा का बोधक है उसकी भी यदि निर्विशेष ( सामान्य ) रूप से कल्पना की जाय तो, "त्वं" पद के वास्तविक अर्थ का गला घोटना मात्र है। वह निर्विशेष प्रकाशस्वरूप वस्तु अविद्या से आवृत हो जाती है इसलिए उसके वास्तविक स्वरूप का नाश हो जाता है; यह संभावना भी असंभव है, ऐसा पहिले ही कह चुका हूँ।
-</details>
 </details>
 
 ---
@@ -3357,9 +3618,17 @@ In other contexts also such qualities as are all incapable of being made out by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To maintain then that the word 'that,' which refers back to the Brahman mentioned before, i.e. a Brahman possessing infinite attributes, should aim at conveying instruction about a substance devoid of all attributes, is as unmeaning as the incoherent talk of a madman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(In the passage That thou art'), the word 'That' points out the Brahman, who forms the subject of the context and is characterised by endless attributes, which are (all), in this manner, not within the province of any other means of proof (than the scripture); and to say that that (word) is intended to teach only that thing which is devoid of attributes is to talk incoherently like a mad man; because it is (so very) inappropriate (to say so).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3372,11 +3641,6 @@ To maintain then that the word 'that,' which refers back to the Brahman mentione
 एवम् अनन्य-गोचरानन्त-विशेष-विशिष्ट-प्रकृतेत्य्-अनेन प्राकरणिक-वाक्य-विरोधो विवक्षितः ।
 
 प्रकृत-ब्रह्म-परामर्शितच्छब्दस्येत्य्-अनेन यत्र क्वापि प्रकृताकार-विशिष्ट-परामर्शितया तच्छब्दव्युत्पत्ति-विरोध उक्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(In the passage That thou art'), the word 'That' points out the Brahman, who forms the subject of the context and is characterised by endless attributes, which are (all), in this manner, not within the province of any other means of proof (than the scripture); and to say that that (word) is intended to teach only that thing which is devoid of attributes is to talk incoherently like a mad man; because it is (so very) inappropriate (to say so).
 </details>
 </details>
 
@@ -3391,9 +3655,17 @@ To maintain then that the word 'that,' which refers back to the Brahman mentione
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'thou' again denotes the individual soul as distinguished by its implication in the course of transmigratory existence,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the word thou' denotes the individual self who is associated with the condition of being in samsara (or the circuit of mundane existence). If this (word) also be intended to denote that (thing) the essential nature of which is free from all attributes, then its own real signification would have to be given up.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3409,11 +3681,6 @@ The word 'thou' again denotes the individual soul as distinguished by its implic
 तस्माद् बोधनार्हतोपयोग्य्-आकार-विशिष्टस् त्वम्-अर्थः ।  
 अतः स परित्यक्तो भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the word thou' denotes the individual self who is associated with the condition of being in samsara (or the circuit of mundane existence). If this (word) also be intended to denote that (thing) the essential nature of which is free from all attributes, then its own real signification would have to be given up.
-</details>
 </details>
 
 ---
@@ -3427,9 +3694,12 @@ And the word thou' denotes the individual self who is associated with the condit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the proper sense of this term also would have to be abandoned if it were meant to suggest a substance devoid of all distinctions.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3456,17 +3726,14 @@ and the proper sense of this term also would have to be abandoned if it were mea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that, in the case of a being consisting of non-differenced light, obscuration by Nescience would be tantamount to complete destruction, we have already explained above.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-निर्विशेषप्रकाशस्वरूपस्य च वस्तुनो ह्यविद्यया तिरोधानं स्वरूपनाशप्रसङ्गादिभिर्न सम्भवतीति पूर्वमेवोक्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover it has been already 370 pointed out that concealment by ignorance (or avidya) is indeed not possible in relation to that thing which is, by nature, attributeless and luminous; the reason is that, (if it were possible), it would lead to the destruction of the essential nature (of that thing) itself and to other such (inconsistencies).
 
@@ -3476,6 +3743,12 @@ Moreover it has been already 370 pointed out that concealment by ignorance (or a
 <details><summary>ललित-कृष्णः</summary>
 
 यदि ऐसा मान लेंगे तो, सामानाधिकरण्य बोध्य तत् त्वं दोनों ही पदों के मुख्यार्थ का त्याग करके लक्षणा का आश्रय लेना पड़ेगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+निर्विशेषप्रकाशस्वरूपस्य च वस्तुनो ह्यविद्यया तिरोधानं स्वरूपनाशप्रसङ्गादिभिर्न सम्भवतीति पूर्वमेवोक्तम्।
 </details>
 </details>
 
@@ -3489,9 +3762,19 @@ Moreover it has been already 370 pointed out that concealment by ignorance (or a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this being thus, your interpretation would involve that the proper meaning of the two words 'that' and 'thou'--which refer to one thing – would have to be abandoned, and both words would have to be taken in an implied sense only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again in such a case, in regard to both the words 'That' and 'thou' which are found in the grammatical equation ('That thou art)', their main and natural significance has to be given up, and in consequence a figurative significance (in relation to both of them) has necessarily to be accepted.
+
+Further, it may be said thus:-The (words) which are found in a grammatical equation are not at all capable of importing (any) thing which has the character of a special attribute, because they are all intended to denote only one thing. And solely from this there results the negation of attributes which gives rise to the denotation of the oneness of the thing itself. Therefore there is no room for any figurative interpretation (here).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3504,13 +3787,6 @@ All this being thus, your interpretation would involve that the proper meaning o
 सामानाधिकरण्य-बलान् निर्विशेष-वस्त्व्-अभ्युपगम इति शङ्कायां पद-द्वय-लक्षणा-लक्षणं दूषणम् आह - एवञ्चेति ।
 
 एवञ्च सति - निर्विशेष-स्वरूपोपस्थापन-परत्वे मुख्यार्थ-संबन्धितया वस्तु-मात्रावबोधने ऽभ्युपगते लक्षणास्वीकार इत्यर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again in such a case, in regard to both the words 'That' and 'thou' which are found in the grammatical equation ('That thou art)', their main and natural significance has to be given up, and in consequence a figurative significance (in relation to both of them) has necessarily to be accepted.
-
-Further, it may be said thus:-The (words) which are found in a grammatical equation are not at all capable of importing (any) thing which has the character of a special attribute, because they are all intended to denote only one thing. And solely from this there results the negation of attributes which gives rise to the denotation of the oneness of the thing itself. Therefore there is no room for any figurative interpretation (here).
 </details>
 </details>
 
@@ -3528,9 +3804,17 @@ Further, it may be said thus:-The (words) which are found in a grammatical equat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Several words which are applied to one thing are meant to express one sense, and as this is not possible in so far as the words connote different attributes, this part of their connotation becomes inoperative, and they denote only the unity of one substance; implication (lakshaṇā), therefore, does not take place.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि - समानता बतलाने वाले शब्दों का तात्पर्य अभेद प्रतिपादन ही है, इसलिए यहाँ - जीव, ब्रह्म का विशिष्ट अश है-- ऐसा अर्थ नहीं हो सकता। समानता के प्रसंग में विशेषता का प्रश्न स्वत: ही निवृत्त हो जाता है तथा वस्तुगत एकत्व मात्र की प्रतीति होती है इसलिए लक्षणा द्वारा अर्थ करने की बात ही उपस्थित नहीं होती [ अर्थात् परमात्मा और जीवात्मा की विशेषताओ को हटाकर उनकी वास्तविक एकता को समझ लिया जावे तो वह और तू का भेद, जो कि औपचारिक अर्थ है - समाप्त हो जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3556,11 +3840,6 @@ Several words which are applied to one thing are meant to express one sense, and
 
 वाच्याबहिर्-भूत प्रतिपादनाद् इति भावः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि - समानता बतलाने वाले शब्दों का तात्पर्य अभेद प्रतिपादन ही है, इसलिए यहाँ - जीव, ब्रह्म का विशिष्ट अश है-- ऐसा अर्थ नहीं हो सकता। समानता के प्रसंग में विशेषता का प्रश्न स्वत: ही निवृत्त हो जाता है तथा वस्तुगत एकत्व मात्र की प्रतीति होती है इसलिए लक्षणा द्वारा अर्थ करने की बात ही उपस्थित नहीं होती [ अर्थात् परमात्मा और जीवात्मा की विशेषताओ को हटाकर उनकी वास्तविक एकता को समझ लिया जावे तो वह और तू का भेद, जो कि औपचारिक अर्थ है - समाप्त हो जायगा।
-</details>
 </details>
 
 ---
@@ -3574,9 +3853,17 @@ Several words which are applied to one thing are meant to express one sense, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When we say 'blue (is) (the) lotus' we employ two words with the intention of expressing the unity of one thing, and hence do not aim at expressing a duality of attributes, viz. the quality of blueness and the generic character of a lotus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+लक्ष्यार्थं करने की क्या आवश्यकता है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3588,11 +3875,6 @@ When we say 'blue (is) (the) lotus' we employ two words with the intention of ex
 
 एवं पक्ष-विषये सङ्क्षेपेणोक्तम्-अर्थम् उपपादयति - यथेत्यादिना ।  
 तत्र महा-भाष्योक्ते ऽप्य् उदाहरणे विशेष-णांशे तात्पर्यासम्भवं सिद्धं कृत्वा उदाहृतः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-लक्ष्यार्थं करने की क्या आवश्यकता है ?
 </details>
 </details>
 
@@ -3606,9 +3888,22 @@ When we say 'blue (is) (the) lotus' we employ two words with the intention of ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If this latter point was aimed at, it would follow that the sentence would convey the oneness of the two aspects of the thing, viz. its being blue and its being a lotus;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For example, in the instance"The lily is blue"-the two words (blue and lily) are intended to point out the oneness of that thing which is characterised (by what they denote); and therefore the quality of being a lily and (the quality) of being blue are not both meant to be spoken of (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+] जैसे कि - "नील उत्पल" वाक्य मे दो पदों द्वारा विशेष्य और विशेषण का प्रतिपादन किया गया है, न कि नीलत्व और उत्पलत्व दो विशेषणों की योजना है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3621,16 +3916,6 @@ If this latter point was aimed at, it would follow that the sentence would conve
 कथं तत्र विशेष-णांशाविवक्षेत्य्-अत्राह - **तद् विवक्षायाम्** इति ।
 
 प्रसक्तस्यानिष्टतां दर्शयति - तत्त्विति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For example, in the instance"The lily is blue"-the two words (blue and lily) are intended to point out the oneness of that thing which is characterised (by what they denote); and therefore the quality of being a lily and (the quality) of being blue are not both meant to be spoken of (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-] जैसे कि - "नील उत्पल" वाक्य मे दो पदों द्वारा विशेष्य और विशेषण का प्रतिपादन किया गया है, न कि नीलत्व और उत्पलत्व दो विशेषणों की योजना है।
 </details>
 </details>
 
@@ -3646,9 +3931,24 @@ For example, in the instance"The lily is blue"-the two words (blue and lily) are
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but this is not possible, for the thing (denoted by the two terms) is not characterised by (the denotation of) the word 'lotus,' in so far as itself characterised by blueness; for this would imply a reciprocal inherence (samavāya) of class-characteristics and quality [^fn_28].
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If they were (so) meant to be spoken of, then, indeed, there would result the denotation of the oneness of that form which is characterised by the quality of being a lily, with that (other) form which is characterised by the quality of being blue. But this cannot be. Indeed that (one) thing (which is imported by the grammatical equation) is not characterised by (what is signified by) the word lily, which is (itself) in the form of what is characterised by blueness; because there would (otherwise) be room for the relation of reciprocal inherence371 between a class and a quality. Therefore what is denoted by the grammatical equation (here) is merely the oneness of that thing which is (at once) characterised by the quality of being blue and the quality of being a lily.
+
+> **Note 371:** The class would have to be inherent in the quality and the quality in the class. As a matter of fact, it is the quality that is inherent in the class,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि इन दोनो को अलग-अलग विशेषण रूप से कहा गया होता तो नीलत्व विशिष्टाकार से, उत्पलत्व विशिष्टाकार की एकता का प्रतिपादन हो जाता। सो तो संभव हो नहीं सकता, क्यों उत्पलत्व, नीलत्व का विशेषण होगा नहीं।
+</details>
 </details>
 
 <details><summary>Translation - Notes</summary>
@@ -3668,18 +3968,6 @@ but this is not possible, for the thing (denoted by the two terms) is not charac
 क्रम-पक्षे ऽपि पूर्व-पद-प्रतिपन्नाकार-विशिष्टस्य पदान्तर-प्रतिपन्नाकार-विशिष्टवस्तु-तादात्म्यं किं समान-विभक्तया बोध्यम् ?  
 उत पूर्व-पद-प्रतिपन्ने विशिष्टे विशेषणान्तरान्वय ? इति विकल्पम् अभिप्रेत्य प्रथमे विशेषण-भूत-जाति-गुणयोर् अप्य् ऐक्य-प्रसङ्गं सिद्धं बुद्ध्वा द्वितीये शिरस्य् अन्योन्य-समवाय-प्रसङ्गम् आह - **जाति-गुणयोर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If they were (so) meant to be spoken of, then, indeed, there would result the denotation of the oneness of that form which is characterised by the quality of being a lily, with that (other) form which is characterised by the quality of being blue. But this cannot be. Indeed that (one) thing (which is imported by the grammatical equation) is not characterised by (what is signified by) the word lily, which is (itself) in the form of what is characterised by blueness; because there would (otherwise) be room for the relation of reciprocal inherence371 between a class and a quality. Therefore what is denoted by the grammatical equation (here) is merely the oneness of that thing which is (at once) characterised by the quality of being blue and the quality of being a lily.
-
-> **Note 371:** The class would have to be inherent in the quality and the quality in the class. As a matter of fact, it is the quality that is inherent in the class,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि इन दोनो को अलग-अलग विशेषण रूप से कहा गया होता तो नीलत्व विशिष्टाकार से, उत्पलत्व विशिष्टाकार की एकता का प्रतिपादन हो जाता। सो तो संभव हो नहीं सकता, क्यों उत्पलत्व, नीलत्व का विशेषण होगा नहीं।
-</details>
 </details>
 
 ---
@@ -3691,9 +3979,17 @@ If they were (so) meant to be spoken of, then, indeed, there would result the de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What the co-ordination of the two words conveys is, therefore, only the oneness of a substance characterised by the quality of blueness, and at the same time by the class attributes of a lotus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा होने से तो जाति और गुण का अन्योन्य समवाय संबंध हो जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3704,11 +4000,6 @@ What the co-ordination of the two words conveys is, therefore, only the oneness 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तात्पर्य-बहिष्ठस्यापि विशेषणस्योपयोगं दर्शयन् फलितम् आह - **अत** इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा होने से तो जाति और गुण का अन्योन्य समवाय संबंध हो जायगा।
 </details>
 </details>
 
@@ -3724,9 +4015,22 @@ What the co-ordination of the two words conveys is, therefore, only the oneness 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way, when we say 'this (person is) that Devadatta' the co-ordination of the words cannot possibly mean that Devadatta in so far as distinguished by his connexion with a past time and a distant place is one with Devadatta in so far as distinguished by his connexion with the present time and a near place; what it means to express is only that there is oneness on the part of a personal substance – which substance is characterised by connexion with both places and moments of time.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For example, in the instance,This is that Devadatta'-it is not possible for the grammatical equation to denote that a person, who was in association with a past time and a far off place, is existing in that very same condition in association with a near place and the present time; accordingly, what is denoted by the grammatical equation (here) is merely the oneness of that essential nature (of the person) which is characterised by (its) association with both (those) times and both (those) places.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए समझना चाहिए कि- नीलत्व और उत्पलत्व धर्मद्वयविशिष्ट वस्तुओं की, सामानाधिकरण्य द्वारा ही, एकता बतलाई गई है। तथा "यह वही देवदस है" इस वाक्य में भी, अतीत काल और स्थान विशेष में देखे गए, देवदत्त को देखकर वर्त्तमान काल में जो उपलब्धि होती है, उसमें रूप सामानाधिकरण्य ही, कारण है। इसी से एकता की प्रतीत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3738,16 +4042,6 @@ In the same way, when we say 'this (person is) that Devadatta' the co-ordination
 
 नीलोत्पलमित्य्-अत्र विशेषणान्वये स्फुटेपि तात्पर्याभाव उक्तः,  
 तत्र विशेषणान्वयस्यास्फुटत्वाद् विशेषणान्वये स्पष्ट-तात्पर्याभावमुदाहरणान्तरं दर्शयति - तथेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For example, in the instance,This is that Devadatta'-it is not possible for the grammatical equation to denote that a person, who was in association with a past time and a far off place, is existing in that very same condition in association with a near place and the present time; accordingly, what is denoted by the grammatical equation (here) is merely the oneness of that essential nature (of the person) which is characterised by (its) association with both (those) times and both (those) places.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए समझना चाहिए कि- नीलत्व और उत्पलत्व धर्मद्वयविशिष्ट वस्तुओं की, सामानाधिकरण्य द्वारा ही, एकता बतलाई गई है। तथा "यह वही देवदस है" इस वाक्य में भी, अतीत काल और स्थान विशेष में देखे गए, देवदत्त को देखकर वर्त्तमान काल में जो उपलब्धि होती है, उसमें रूप सामानाधिकरण्य ही, कारण है। इसी से एकता की प्रतीत होती है।
 </details>
 </details>
 
@@ -3761,9 +4055,22 @@ For example, in the instance,This is that Devadatta'-it is not possible for the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is true indeed that when we at first hear the one word 'blue' we form the idea of the attribute of blueness, while, after having apprehended the relation of co-ordination (expressed in 'blue is the lotus'), this idea no longer presents itself, for this would imply a contradiction;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although that quality, which is made out at the time of hearing a single word such as 'blue' or any other, is not, on account of contradiction, denoted (by that word) at the time when it is grammatically equated (with any other word or words); nevertheless, as it denotes a main part of the thing which is intended to be denoted (by the grammatical equation), there is no figurative significance (in relation to it).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि केवल एक पद "नील" को सुनकर यही ज्ञात होता है कि, यह किसी वस्तु की विशेषता का बोधक है, पर जब उसकी समानता की जाती है तब विरोधी तत्त्व होने के कारण उसकी वैसी प्रतीति नहीं होती, किन्तु वाच्यार्थ में प्रधान अंश का प्रतिपादन ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3779,16 +4086,6 @@ It is true indeed that when we at first hear the one word 'blue' we form the ide
 
 वाच्येऽर्थे न हि शक्ति-विषयाद् विशिष्टाद् बहिर्-भूतं विशेष्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although that quality, which is made out at the time of hearing a single word such as 'blue' or any other, is not, on account of contradiction, denoted (by that word) at the time when it is grammatically equated (with any other word or words); nevertheless, as it denotes a main part of the thing which is intended to be denoted (by the grammatical equation), there is no figurative significance (in relation to it).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि केवल एक पद "नील" को सुनकर यही ज्ञात होता है कि, यह किसी वस्तु की विशेषता का बोधक है, पर जब उसकी समानता की जाती है तब विरोधी तत्त्व होने के कारण उसकी वैसी प्रतीति नहीं होती, किन्तु वाच्यार्थ में प्रधान अंश का प्रतिपादन ज्ञात होता है।
-</details>
 </details>
 
 ---
@@ -3800,9 +4097,17 @@ Although that quality, which is made out at the time of hearing a single word su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but all the same 'implication' does not take place.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+On the other hand there is merely a desire not to mention (any) thing which constitutes a quality (of that one thing which forms the import of the equation).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3813,11 +4118,6 @@ but all the same 'implication' does not take place.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 प्रधानांशस्येति - तात्पर्य-विषयतया धर्मितया च प्रधानस्य विशेष्यांशस्यावर्जनादप्रधान-विशेषणत्यागेऽप्यङ्गुल्यादि-विकले पुरुष-शब्दस्येव न लक्षणेति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-On the other hand there is merely a desire not to mention (any) thing which constitutes a quality (of that one thing which forms the import of the equation).
 </details>
 </details>
 
@@ -3830,9 +4130,17 @@ On the other hand there is merely a desire not to mention (any) thing which cons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The essence of co-ordination consists, in all cases, therein that it suppresses the distinguishing elements in the words co-ordinated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This indeed is the nature of a grammatical equation in all cases.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3846,11 +4154,6 @@ The essence of co-ordination consists, in all cases, therein that it suppresses 
 
 अविवक्षा-मात्रम् इति - अशक्ये क्वचिद् व्यापाराभावात् व्यापार-विषयांशे ऽपि न ह्यशक्तिर् इति भावः ।  
 पूर्वं पक्षे लक्षणाभाव उक्तः, इदानीं सपक्षे विशदीकृतो भवति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This indeed is the nature of a grammatical equation in all cases.
 </details>
 </details>
 
@@ -3866,9 +4169,24 @@ This indeed is the nature of a grammatical equation in all cases.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as thus our explanation cannot be charged with 'implication,' it cannot be objected to.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore there is nothing wrong (here).
+
+This aforesaid (argument) is of no value.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उक्त प्रसंग में लक्षणा करने की आवश्यकता नहीं होती अपितु विशेषणांश के जानने मात्र की आवश्यकता होती है। सभी जगह सामानाधिकरण्य का ऐसा ही विधान है इसलिए कोई दोष नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3885,18 +4203,6 @@ And as thus our explanation cannot be charged with 'implication,' it cannot be o
 
 इमं पूर्वपक्षं प्रतिक्षिपति - **तद् इदम् असारम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore there is nothing wrong (here).
-
-This aforesaid (argument) is of no value.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उक्त प्रसंग में लक्षणा करने की आवश्यकता नहीं होती अपितु विशेषणांश के जानने मात्र की आवश्यकता होती है। सभी जगह सामानाधिकरण्य का ऐसा ही विधान है इसलिए कोई दोष नहीं है।
-</details>
 </details>
 
 #### व्युत्पन्नार्थ-संसर्गो वाक्यार्थः
@@ -3910,11 +4216,24 @@ This aforesaid (argument) is of no value.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this, we rejoin, is unfounded.  
 What the words in all sentences whatsoever aim at conveying  
 is only a particular connexion of the things known to be denoted by those words.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed in all sentences what is to be understood is merely those particular relations which are found between the things imported by the words (in those sentences), and which have arisen in accordance with the proper process of making out the meanings of words. Even when they are used in a grammatical equation, words like 'blue', &c., denote the thing which is characterised by blueness, &c., as established in accordance with the proper process of making out the meanings of words; and (they denote that thing) in its relation with the (other) things denoted by the other words (therein).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद) ऊपर कही गई सारी युक्तियाँ असंगत हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3933,16 +4252,6 @@ is only a particular connexion of the things known to be denoted by those words.
 व्युत्पत्त्य्-अन्तराभावे ऽपि वाक्यानां परस्पर-वैषम्य-सम्भवोपपादन-परं व्युत्पत्ति-सिद्धार्थ-संसर्ग-विशेष-मात्रम् इतिपदम् ।  
 व्युत्पत्ति-सिद्धार्थ-संसर्ग-विशेषाद् वाक्य-वैषम्यम्, न तु प्रकृत्य्-अंशस्य व्युत्पत्त्य्-अनवगतार्थान्तर-कल्पनादित्यभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed in all sentences what is to be understood is merely those particular relations which are found between the things imported by the words (in those sentences), and which have arisen in accordance with the proper process of making out the meanings of words. Even when they are used in a grammatical equation, words like 'blue', &c., denote the thing which is characterised by blueness, &c., as established in accordance with the proper process of making out the meanings of words; and (they denote that thing) in its relation with the (other) things denoted by the other words (therein).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद) ऊपर कही गई सारी युक्तियाँ असंगत हैं।
-</details>
 </details>
 
 ---
@@ -3956,9 +4265,17 @@ Indeed in all sentences what is to be understood is merely those particular rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Words such as 'blue,' standing in co-ordination with others, express that some matter possessing the attribute of blueness, &c., as known from the ordinary use of language, is connected with some other matter.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रायः सभी वाक्यों में पद समूहों का केवल व्युत्पत्ति लभ्य अर्थ का विशेष संबंध ही, प्रतीति गम्य होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3976,11 +4293,6 @@ Words such as 'blue,' standing in co-ordination with others, express that some m
 प्रत्यक्ष-विषयं परोक्षविषयञ्च उदाहरण-द्वयम्, अत एव ह्यानीयते प्रतीयत इत्युक्तम्,  
 कारक-विभक्त्य्-अन्तत्वं न सामानाधिकरण्य-विरोधीत्य् अभिप्रायेण नीलम् उत्पलम् आनयेत्य् उक्तम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रायः सभी वाक्यों में पद समूहों का केवल व्युत्पत्ति लभ्य अर्थ का विशेष संबंध ही, प्रतीति गम्य होता है।
-</details>
 </details>
 
 ---
@@ -3993,9 +4305,22 @@ Words such as 'blue,' standing in co-ordination with others, express that some m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, e.g., somebody says 'bring the blue lotus,' a thing is brought which possesses the attribute of blueness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For instance, when it is said-368 'Bring the blue lily,'-what is brought is a thing which is characterised by blueness, &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सामानाधिकरण्य में प्रवृत्त, "नील" पद का विशिष्ट अर्थ "नीलिमा" ही व्युत्पत्ति सिद्ध अर्थ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4028,16 +4353,6 @@ When, e.g., somebody says 'bring the blue lotus,' a thing is brought which posse
 
 इत्थं प्रत्यक्ष-परोक्ष-विभाग-रहितं समानाधिकरण-पदानाम् अनेक-विशेषण-विशिष्टैकार्थ-बोधकत्वं दृश्यत इति चरमपर्वाभिप्रायेणोदाहरण-द्वयं दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For instance, when it is said-368 'Bring the blue lily,'-what is brought is a thing which is characterised by blueness, &c.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सामानाधिकरण्य में प्रवृत्त, "नील" पद का विशिष्ट अर्थ "नीलिमा" ही व्युत्पत्ति सिद्ध अर्थ है।
-</details>
 </details>
 
 ---
@@ -4053,19 +4368,22 @@ For instance, when it is said-368 'Bring the blue lily,'-what is brought is a th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And when we are told that 'a herd of elephants excited with passion lives in the Vindhya-forest,' we again understand that what is meant is something possessing several attributes denoted by several words.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, when it is said-"A herd of elephants, which is excited with ruttishness (madamudita), exists in the Vindhya forest (or Vindhyatavi),"-what is pointed out is only that thing which is characterised by the attributes denoted by the two words (madamudita and Vindhyaṭavi).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा च विन्ध्याटव्यां मदमुदितो [[मातङ्गणस्तिष्ठति|मातङ्गस् तिष्ठति]] इति पदद्वयावगतविशेषण[[विशष्ट|विशिष्ट]] एवार्थः प्रतीयते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, when it is said-"A herd of elephants, which is excited with ruttishness (madamudita), exists in the Vindhya forest (or Vindhyatavi),"-what is pointed out is only that thing which is characterised by the attributes denoted by the two words (madamudita and Vindhyaṭavi).
 </details>
 </details>
 
@@ -4079,9 +4397,23 @@ Again, when it is said-"A herd of elephants, which is excited with ruttishness (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogously we have to understand, as the thing intimated by Vedānta-texts in the form of coordination, Brahman as possessing such and such attributes.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the same manner, in Vedantic passages also wherein grammatical equations are mentioned, what is to be understood is that Brahman who is undoubtedly characterised by all (those) particular attributes (which are denoted by the various words in those grammatical equations).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि अन्य पदार्थ से संबंधित हो सकता है जैसे कि नीलकमल लाओ" कहने पर नीलिमा गुण विशिष्ट कमल ही लाया जाता है। तथा " इस विन्ध्याटवी में मदोन्मत्त हाथियों के झुंड रहते हैं" इस वाक्य में भी मदोन्मत्त और हस्ति समूह इन दो पदों में विशेषण और विशिष्ट अर्थ की प्रतीति होती है।
+इसी प्रकार समानाधिकरण्य बोधक वेदांत वाक्यों में भी, विशेषण और विशिष्ट भाव से ब्रह्म का प्रतिपादन किया गया है। जहाँ कहीं भी, विशेषण द्वारा विशेषता बतलाने की चेष्टा की गई है, वहां विशिष्टाकार- वाली किसी अन्य वस्तु की विशेषता नहीं बतलाई गई है। अपितु सभी विशेषणों से स्वरूप की ही विशेषता बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4092,17 +4424,6 @@ Analogously we have to understand, as the thing intimated by Vedānta-texts in t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तस्मात्, "य एव लौकिकास्त एव वैदिकाः" इति लोक-वेदाधिकरण-न्यायेन वेदान्त-वाक्येष्व् अपि पद-द्वयावगत-विशेषणापरित्यागेनैवार्थः प्रतिपत्तव्य इत्य् आह - एवं वेदान्तेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the same manner, in Vedantic passages also wherein grammatical equations are mentioned, what is to be understood is that Brahman who is undoubtedly characterised by all (those) particular attributes (which are denoted by the various words in those grammatical equations).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि अन्य पदार्थ से संबंधित हो सकता है जैसे कि नीलकमल लाओ" कहने पर नीलिमा गुण विशिष्ट कमल ही लाया जाता है। तथा " इस विन्ध्याटवी में मदोन्मत्त हाथियों के झुंड रहते हैं" इस वाक्य में भी मदोन्मत्त और हस्ति समूह इन दो पदों में विशेषण और विशिष्ट अर्थ की प्रतीति होती है।
-इसी प्रकार समानाधिकरण्य बोधक वेदांत वाक्यों में भी, विशेषण और विशिष्ट भाव से ब्रह्म का प्रतिपादन किया गया है। जहाँ कहीं भी, विशेषण द्वारा विशेषता बतलाने की चेष्टा की गई है, वहां विशिष्टाकार- वाली किसी अन्य वस्तु की विशेषता नहीं बतलाई गई है। अपितु सभी विशेषणों से स्वरूप की ही विशेषता बतलाई गई है।
 </details>
 </details>
 
@@ -4116,9 +4437,12 @@ In the same manner, in Vedantic passages also wherein grammatical equations are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is an error to assume that, where a sentence aims at setting forth attributes, one attribute is to be taken as qualifying the thing in so far as qualified by another attribute;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4145,9 +4469,17 @@ It is an error to assume that, where a sentence aims at setting forth attributes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the case rather is that the thing itself is equally qualified by all attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, when it is desired to mention an attribute (as qualifying a thing), it is not that a thing, which has a form already characterised by some attributes, is (again) to be characterised by some (other) attributes; but, on the other hand, the essential nature (of that one thing itself) is to be characterised by all the attributes.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4162,11 +4494,6 @@ the case rather is that the thing itself is equally qualified by all attributes.
 सर्व-विशेषणैः स्वरूपस्य विशेष्यत्वे ऽनुगुणं सामानाधिकरण्य-लक्षणम् इत्य् आह - तथा हीति ।
 
 न हि विशेषणान्तर-विशिष्टाकारे विशेषणान्तरान्वय-प्रतिपादनं सामानाधिकरण्यम् इत्य् उक्तम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, when it is desired to mention an attribute (as qualifying a thing), it is not that a thing, which has a form already characterised by some attributes, is (again) to be characterised by some (other) attributes; but, on the other hand, the essential nature (of that one thing itself) is to be characterised by all the attributes.
 </details>
 </details>
 
@@ -4185,9 +4512,24 @@ Moreover, when it is desired to mention an attribute (as qualifying a thing), it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For co-ordination means the application, to one thing, of several words having different reasons of application; and the effect of co-ordination is that one and the same thing, because being connected – positively or negatively – with some attribute other than that which is conveyed by one word, is also known through other words.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly "A grammatical equation (between words) means that words having a variety of significations are used so as to import only one thing."372 The function of a grammatical equation is to predicate, (in relation to a thing), either affirmatively or negatively, by means of certain words that that same thing which has already a particular form denoted by some words is also possessed of a certain other form: as, in the instance-" Devadatta is brown, youthful, and red-eyed, without mental weakness, without money, and without fault."
+
+> **Note 372:** Vide supra n. 75.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा --" विभिन्नार्थ बोधक शब्द रामूहों की जो एक मात्र अर्थ- बोधकता है उसे ही सामानाधिकरण्य कहते है इस नियम के अनुसार, अन्वय द्वारा हो या अन्यार्थ बोध द्वारा हो, दोनों ही स्थिति में, पदान्तर प्रतिपाद्य विषय में अर्थगत पार्थक्य नहीं होता। एक ही वस्तु को विभिन्न पदों से प्रतिपादन करना ही समानाधिकरण्य का कार्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4202,18 +4544,6 @@ For co-ordination means the application, to one thing, of several words having d
 अन्वय-रूपार्थस्य व्यावृत्ति-रूपार्थत्वं न कल्प्यम्,  
 यथा-व्युत्पत्ति अन्वय-मुखेन व्यावृत्ति-मुखेन वा वस्तुनः पदान्तर-प्रतिपाद्याकाराद् आकारान्तर-युक्तता-प्रतिपादनं समानाधिकरण-पद-समुदाय-कार्यम् इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly "A grammatical equation (between words) means that words having a variety of significations are used so as to import only one thing."372 The function of a grammatical equation is to predicate, (in relation to a thing), either affirmatively or negatively, by means of certain words that that same thing which has already a particular form denoted by some words is also possessed of a certain other form: as, in the instance-" Devadatta is brown, youthful, and red-eyed, without mental weakness, without money, and without fault."
-
-> **Note 372:** Vide supra n. 75.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा --" विभिन्नार्थ बोधक शब्द रामूहों की जो एक मात्र अर्थ- बोधकता है उसे ही सामानाधिकरण्य कहते है इस नियम के अनुसार, अन्वय द्वारा हो या अन्यार्थ बोध द्वारा हो, दोनों ही स्थिति में, पदान्तर प्रतिपाद्य विषय में अर्थगत पार्थक्य नहीं होता। एक ही वस्तु को विभिन्न पदों से प्रतिपादन करना ही समानाधिकरण्य का कार्य है।
-</details>
 </details>
 
 ---
@@ -4225,9 +4555,12 @@ Accordingly "A grammatical equation (between words) means that words having a va
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As e.g. when it is said that 'Devadatta (is) dark-complexioned, young, reddish-eyed, not stupid, not poor, of irreproachable character.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4282,9 +4615,24 @@ As e.g. when it is said that 'Devadatta (is) dark-complexioned, young, reddish-e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where two co-ordinate words express two attributes which cannot exist combined in one thing, one of the two words is to be taken in a secondary sense, while the other retains its primary meaning,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And where, by the words of a grammatical equation, any two attributes are mentioned which are not capable of being consistently applied to one and the same thing, even there it has necessarily to be accepted that (only) one of the two words (signifying those attributes) can not have its main and natural significance, but not both of them; as in the instance," The man of the Vahika country is a go 373 (or a brute)."
+
+> **Note 373:** The original here is Gaurvähikaḥ, and the word Vähika is also interpreted to mean the person who is outside the pale of Vedic religion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि-- "देवदत्त श्यामवर्णवाला युवक रक्तनेत्र, अदीन अकृपण और अनवद्य है" -- इस वाक्य में सामानाधिकरण्य के नियम से अनेक गुणों वाला एक ही देवदत्त है। जहाँ एक ही वस्तु में समन्वय के अयोग्य, दो विशेषण, समानाधिकरण्य भाव से प्रयुक्त होते हैं, वहाँ पर भी एक पद का गौण अर्थ स्वीकारना होगा, दोनों का मुख्य अर्थ नहीं होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4302,18 +4650,6 @@ Where two co-ordinate words express two attributes which cannot exist combined i
 यदा वृत्त्य्-अन्तर-कल्पनं तदानीम् अप्य् अन्यतर-पदस्यामुख्यत्व-कल्पनम्, तावतैव विरोध-समनात्,  
 न पुनस्-सर्वेषां पदानाम्, तात्पर्य-निश्चायकाभाव-प्रसङ्गात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And where, by the words of a grammatical equation, any two attributes are mentioned which are not capable of being consistently applied to one and the same thing, even there it has necessarily to be accepted that (only) one of the two words (signifying those attributes) can not have its main and natural significance, but not both of them; as in the instance," The man of the Vahika country is a go 373 (or a brute)."
-
-> **Note 373:** The original here is Gaurvähikaḥ, and the word Vähika is also interpreted to mean the person who is outside the pale of Vedic religion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि-- "देवदत्त श्यामवर्णवाला युवक रक्तनेत्र, अदीन अकृपण और अनवद्य है" -- इस वाक्य में सामानाधिकरण्य के नियम से अनेक गुणों वाला एक ही देवदत्त है। जहाँ एक ही वस्तु में समन्वय के अयोग्य, दो विशेषण, समानाधिकरण्य भाव से प्रयुक्त होते हैं, वहाँ पर भी एक पद का गौण अर्थ स्वीकारना होगा, दोनों का मुख्य अर्थ नहीं होगा।
-</details>
 </details>
 
 ---
@@ -4325,9 +4661,12 @@ And where, by the words of a grammatical equation, any two attributes are mentio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as e.g. in the case of the sentence, 'The Vāhīka man is an ox.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4351,9 +4690,22 @@ as e.g. in the case of the sentence, 'The Vāhīka man is an ox.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But in the case of the 'blue lotus' and the like, where there is nothing contradictory in the connexion of the two attributes with one thing, co-ordination expresses the fact of one thing being characterised by two attributes.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the instance-The lily is blue'--and in others like it, there is no contradiction of the co-existence of two attributes (in one and the same thing); and hence what is denoted (there) is only one thing as characterised by two attributes.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि 'भार वाही बैल" इसमें एक का मुख्य और दूसरे का गौण अर्थ है। 'नीलोत्पल" में तो दो विशेषणों के समन्वय में विरोध होने से एकता है इसलिए दोनों में विशिष्टता का प्रतिपादन हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4364,16 +4716,6 @@ But in the case of the 'blue lotus' and the like, where there is nothing contrad
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 नीलोत्पलादि-वाक्येषु वृत्त्य्-अन्तर-कल्पन-हेतुर् एव नास्तीत्याह - नीलेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the instance-The lily is blue'--and in others like it, there is no contradiction of the co-existence of two attributes (in one and the same thing); and hence what is denoted (there) is only one thing as characterised by two attributes.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि 'भार वाही बैल" इसमें एक का मुख्य और दूसरे का गौण अर्थ है। 'नीलोत्पल" में तो दो विशेषणों के समन्वय में विरोध होने से एकता है इसलिए दोनों में विशिष्टता का प्रतिपादन हो जाता है।
 </details>
 </details>
 
@@ -4396,9 +4738,24 @@ In the instance-The lily is blue'--and in others like it, there is no contradict
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Possibly our opponent will here make the following remark. A thing in so far as defined by its correlation to some one attribute is something different from the thing in so far as defined by its correlation to some second attribute; hence, even if there is equality of case affixes (as in 'nīlam utpalam'), the words co-ordinated are incapable of expressing oneness, and cannot, therefore, express the oneness of a thing qualified by several attributes; not any more than the juxtaposition of two words such as 'jar' and 'cloth'--both having the same case-ending – can prove that these two things are one. A statement of co-ordination, therefore, rather aims at expressing the oneness of a thing in that way that it presents to the mind the essential nature of the thing by means of (words denoting) its attributes.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again you may hold as follows: What is pointed out as being correlated to (any) one particular attribute is distinct in nature from what is correlated to some other attribute. Accordingly, even though (the words in a grammatical equation) are found in the same grammatical case, it is not (thereby) possible for them to import oneness (in regard to the thing they denote), as (it is not possible) in the case, for instance, of (the words) pot and cloth. Therefore (the words in a grammatical equation) are not capable of denoting (only) one thing as characterised by many attributes. On the other hand, it is the essential nature (of a certain thing) that is first explained by means of the attributes (denoted by the words in the grammatical equa tion); and it is subsequently (to this) that they (viz. those words) become capable of denoting the oneness of that (thing).
+
+It may be so, provided (only) that the mere correlation (of a thing) to two attributes is opposed to the oneness (of that thing).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि यह मानें कि कोई वस्तु एक विशेषण से विशेषित होने पर, दूसरी विशेषण विशिष्ट वस्तु से निश्चित हो विलक्षण या भिन्न होगी। जैसे, घट पट आदि में समान विभक्ति के होते हुए भी, एकता संभव नहीं हैं। वैसे ही अन्यत्र भी समान विभक्ति का निर्देश होने पर विभिन्न विशेषण विशिष्ट पदार्थों का ऐक्य नहीं होगा इसलिए समाना- धिकरण शब्द का विशिष्टार्थ प्रतिपादन में तात्पर्य नहीं होता, अपितु विशेषण के रूप से वस्तु के स्वरूप का उपस्थापन या बोध संपादन कराकर उन सबका ऐक्य प्रतिपादन करना ही उसका कार्य होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4426,18 +4783,6 @@ Possibly our opponent will here make the following remark. A thing in so far as 
 
 तात्पर्याविषयस्यापि विशेषणस्य परामर्श-दशा-प्रतीति-मात्रेण तद् विशेष्य-प्रतीति-सिद्धेस् तद् ऐक्य-प्रतिपादनं सम्भवतीत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again you may hold as follows: What is pointed out as being correlated to (any) one particular attribute is distinct in nature from what is correlated to some other attribute. Accordingly, even though (the words in a grammatical equation) are found in the same grammatical case, it is not (thereby) possible for them to import oneness (in regard to the thing they denote), as (it is not possible) in the case, for instance, of (the words) pot and cloth. Therefore (the words in a grammatical equation) are not capable of denoting (only) one thing as characterised by many attributes. On the other hand, it is the essential nature (of a certain thing) that is first explained by means of the attributes (denoted by the words in the grammatical equa tion); and it is subsequently (to this) that they (viz. those words) become capable of denoting the oneness of that (thing).
-
-It may be so, provided (only) that the mere correlation (of a thing) to two attributes is opposed to the oneness (of that thing).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि यह मानें कि कोई वस्तु एक विशेषण से विशेषित होने पर, दूसरी विशेषण विशिष्ट वस्तु से निश्चित हो विलक्षण या भिन्न होगी। जैसे, घट पट आदि में समान विभक्ति के होते हुए भी, एकता संभव नहीं हैं। वैसे ही अन्यत्र भी समान विभक्ति का निर्देश होने पर विभिन्न विशेषण विशिष्ट पदार्थों का ऐक्य नहीं होगा इसलिए समाना- धिकरण शब्द का विशिष्टार्थ प्रतिपादन में तात्पर्य नहीं होता, अपितु विशेषण के रूप से वस्तु के स्वरूप का उपस्थापन या बोध संपादन कराकर उन सबका ऐक्य प्रतिपादन करना ही उसका कार्य होता है।
-</details>
 </details>
 
 ---
@@ -4450,9 +4795,17 @@ It may be so, provided (only) that the mere correlation (of a thing) to two attr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This would be so, we reply, if it were only the fact of a thing's standing in correlation to two attributes that is in the way of its unity.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हो सकता है, ऐसा हो, पर केवल दो विशेषणों का संबंध ही अभेद का निरोधक हो, ऐसा नहीं है, अपितु एक धर्मी ( विशेष पदार्थ ) से दो विभिन्न धर्मों वाले विशेषणों का संबंध सर्वथा अयोग्य है वही एकता का विरोधी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4463,11 +4816,6 @@ This would be so, we reply, if it were only the fact of a thing's standing in co
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परिहरति - **स्याद् एतद्** इति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हो सकता है, ऐसा हो, पर केवल दो विशेषणों का संबंध ही अभेद का निरोधक हो, ऐसा नहीं है, अपितु एक धर्मी ( विशेष पदार्थ ) से दो विभिन्न धर्मों वाले विशेषणों का संबंध सर्वथा अयोग्य है वही एकता का विरोधी है।
 </details>
 </details>
 
@@ -4481,17 +4829,14 @@ This would be so, we reply, if it were only the fact of a thing's standing in co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this is not the case; for what stands in the way of such unity is the fact of there being several attributes which are not capable of being combined in one thing.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नचैतदस्ति; एकस्मिन्धर्मिण्युपसंहर्तुमयोग्यधर्मद्वयविशिष्टत्वमेव ह्येकत्वं निरुणद्धि।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This, however, is not seen to be the case. Indeed, what stands in the way of the oneness (of What is to be noted in this illustration is that the word go instead of meaning an ox as usual means a senseless brute. a thing) is only the association (of that thing) with two such attributes, as are not capable of meeting together in one and the same thing that is to be characterised by (those) attributes.
 </details>
@@ -4499,6 +4844,12 @@ This, however, is not seen to be the case. Indeed, what stands in the way of the
 <details><summary>ललित-कृष्णः</summary>
 
 घटत्व और पटत्व में जो इस प्रकार की अयोग्यता है, वह प्रत्यक्ष आदि प्रमाणों से सिद्ध होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचैतदस्ति; एकस्मिन्धर्मिण्युपसंहर्तुमयोग्यधर्मद्वयविशिष्टत्वमेव ह्येकत्वं निरुणद्धि।
 </details>
 </details>
 
@@ -4511,9 +4862,17 @@ This, however, is not seen to be the case. Indeed, what stands in the way of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such incapability is, in the case of the generic character of a jar and that of a piece of cloth, proved by other means of knowledge;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And (such) incapability (of meeting together in one and the same thing) is, in the case of the characteristics of the pot and those of the cloth, established by other means of proof.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4526,11 +4885,6 @@ Such incapability is, in the case of the generic character of a jar and that of 
 यत्रायोग्यत्वम् अभ्युपगतं तत्रापि विशेषणत्वम् एव ह्ययोग्यत्वे प्रयोजकम्, अतो नीलत्वादि-विशेषणम् अपि विरुद्धं स्यादित्यत्राह - अयोग्यता चेति ।
 
 प्रमाणान्तर-सिद्धेति - न पुनर्-विशेषणत्व-प्रयुक्तमयोग्यत्वम् इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And (such) incapability (of meeting together in one and the same thing) is, in the case of the characteristics of the pot and those of the cloth, established by other means of proof.
 </details>
 </details>
 
@@ -4545,9 +4899,22 @@ And (such) incapability (of meeting together in one and the same thing) is, in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but there is no contradiction between a thing being blue and its being a lotus; not any more than there is between a man and the stick or the earrings he wears, or than there is between the colour, taste, smell, &c., of one and the same thing.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But, in the instance-The lily is blue-and in others like it, no such contradiction is perceived; in the same way in which no contradiction is perceived in the case where the attribute of owning a stick and the attribute of wearing an ear-ring (are both found in association with one and the same person), and also in the case where the attribute of having a form, the attribute of having a taste, the attribute of possessing a smell, &c., (are found in association with one and the same thing).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"नील उत्पल" इस उदाहरण में "दडित्व, कुण्डलित्व'' की तरह रूपत्व, रसवत्व और गंधवत्व आदि होते हुए भी एकता के विरुद्ध नहीं है। इस प्रकार केवल विरोध का अभाव ही नहीं है, अपितु प्रवृत्ति निवृत्ति के भेदानुसार जो सामानाधिकरण्य का नियम है, उसके अनुसार भी दो धर्मो वाली विशेषताओं का उपपादन हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4563,16 +4930,6 @@ but there is no contradiction between a thing being blue and its being a lotus; 
 न केवलं भिन्नाश्रयत्व-मात्रं विरोधः,  
 अपि तु तन्-नियमः, न च नीलत्वोत्पलत्वयोस् तादृश-विरोधः, क्वचित् सह-प्रतीतत्वाद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But, in the instance-The lily is blue-and in others like it, no such contradiction is perceived; in the same way in which no contradiction is perceived in the case where the attribute of owning a stick and the attribute of wearing an ear-ring (are both found in association with one and the same person), and also in the case where the attribute of having a form, the attribute of having a taste, the attribute of possessing a smell, &c., (are found in association with one and the same thing).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"नील उत्पल" इस उदाहरण में "दडित्व, कुण्डलित्व'' की तरह रूपत्व, रसवत्व और गंधवत्व आदि होते हुए भी एकता के विरुद्ध नहीं है। इस प्रकार केवल विरोध का अभाव ही नहीं है, अपितु प्रवृत्ति निवृत्ति के भेदानुसार जो सामानाधिकरण्य का नियम है, उसके अनुसार भी दो धर्मो वाली विशेषताओं का उपपादन हो जाता है।
-</details>
 </details>
 
 ---
@@ -4587,17 +4944,14 @@ But, in the instance-The lily is blue-and in others like it, no such contradicti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not only is there no contradiction, but it is this very fact of one thing possessing two attributes which makes possible co-ordination – the essence of which is that, owing to a difference of causes of application, several words express one and the same thing.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न केवलमविरोध एव; प्रवृत्तिनिमित्तभेदेनैकार्थ-निष्ठत्वरूपं सामानाधिकरण्यमुपपादयत्येव धर्मद्वयविशिष्टताम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is not merely that there is no (such) contradiction whatsoever: but the association (of a thing) with two attributes (denoted by two words in a grammatical equation) certainly proves (also) that a grammatical equation has the power of importing a single thing through the difference in the significations (of the words used therein).
 </details>
@@ -4605,6 +4959,12 @@ It is not merely that there is no (such) contradiction whatsoever: but the assoc
 <details><summary>ललित-कृष्णः</summary>
 
 केवल वस्तु स्वरूप की एकता के बतलाने, या अनेक पदों के प्रयुक्त होने पर भी उपयुक्त कारण न होने से सामानाधिकरण्य का नियम लागू नहीं हो सकता। विशेष्य के साथ विशेषणों का संबंध स्वीकार न करके, केवल वस्तुमात्र बोधक ना ही स्वीकारी जाय, तब भी, एक विशेषण से ही जब वस्तु की विशेषता उपलक्षित हो जाती है, तब अन्यान्य विशेषण स्वतः ही व्यर्थ हो जाते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न केवलमविरोध एव; प्रवृत्तिनिमित्तभेदेनैकार्थ-निष्ठत्वरूपं सामानाधिकरण्यमुपपादयत्येव धर्मद्वयविशिष्टताम्।
 </details>
 </details>
 
@@ -4619,19 +4979,22 @@ It is not merely that there is no (such) contradiction whatsoever: but the assoc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For if there were nothing but essential unity of being, what reason would there be for the employment of several words?
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, there would be no reason to use more than one word to indicate merely the oneness of the essential nature (of a thing); and thus there would be no grammatical equation at all.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यथा स्वरूपमात्रैक्ये अनेकपदप्रवृत्तौ निमित्ताभावात्सामानाधिकरण्यएव न स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, there would be no reason to use more than one word to indicate merely the oneness of the essential nature (of a thing); and thus there would be no grammatical equation at all.
 </details>
 </details>
 
@@ -4646,17 +5009,14 @@ Otherwise, there would be no reason to use more than one word to indicate merely
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the purport of the attributes were, not to intimate their connexion with the thing, but merely to suggest the thing itself, one attribute would suffice for such suggestion, and anything further would be meaningless.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विशेषणानां स्वसम्बन्धानादरेण वस्तुस्वरूपोपलक्षणपरत्वे सत्येकेनैव वस्तूपलक्षितमिति उपलक्षणान्तरमनर्थकमेव;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If, irrespective of their own relation (to themselves and to the thing they qualify), the attributes (denoted by the words in a grammatical equation) be taken to denote only the accidental characteristic of the essential nature (of that thing), then, that thing would be sufficiently well marked out by only one (such accidental attribute); and, in consequence, all other accidental attributes would certainly become meaningless. If another form, characterised by (these) other accidental attributes, be admitted (in relation to the essential nature of that thing), then, there would be room for saying that it (i.e. that essential nature) is a qualified thing.
 </details>
@@ -4664,6 +5024,12 @@ If, irrespective of their own relation (to themselves and to the thing they qual
 <details><summary>ललित-कृष्णः</summary>
 
 अन्यान्य विशेषणों द्वारा यदि उपलक्ष्य वस्तु का, आकार भेद ही माना जावे, तब भी उन विशेषणों से वस्तु की सविशेषता सिद्ध हो जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेषणानां स्वसम्बन्धानादरेण वस्तुस्वरूपोपलक्षणपरत्वे सत्येकेनैव वस्तूपलक्षितमिति उपलक्षणान्तरमनर्थकमेव;
 </details>
 </details>
 
@@ -4677,9 +5043,12 @@ If, irrespective of their own relation (to themselves and to the thing they qual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, on the other hand, it were assumed that the use of a further 'suggestive' attribute is to bring out a difference of aspect in the thing suggested, such difference of aspect would imply differentiation in the thing (which you maintain to be free from all difference).--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4699,9 +5068,17 @@ If, on the other hand, it were assumed that the use of a further 'suggestive' at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any shade even of 'implication' in the judgment, 'This person is that Devadatta'; for there is absolutely no contradiction
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह वही देवदत्त है" इस उदाहरण में भी किसी प्रकार की लक्षणा की संभावना नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4716,11 +5093,6 @@ Nor is there any shade even of 'implication' in the judgment, 'This person is th
 तत् प्रतिवक्ति सो ऽयमित्यादिना ।  
 विरोधाभावात्- मुख्यार्थ-भूत-विशेषण-द्वय-संबन्धे विरोधाभावात् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह वही देवदत्त है" इस उदाहरण में भी किसी प्रकार की लक्षणा की संभावना नहीं है।
-</details>
 </details>
 
 ---
@@ -4733,9 +5105,17 @@ Nor is there any shade even of 'implication' in the judgment, 'This person is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 between the past Devadatta, who was connected with some distant place, and the present Devadatta, who is connected with the place before us.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again in the instance-This is that Devadatta', there is not even the slightest room for (any) figurative (or secondary) interpretation; because there is no contradiction (to be thereby got over), in as much as that thing, which at a past time was in association with a particular far off place, may, without any contradiction, exist at the present time in association with a near place.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4767,11 +5147,6 @@ between the past Devadatta, who was connected with some distant place, and the p
 
 एवम् एकस्य स्व-प्राग्-अभावस्व-ध्वंसोपहित-काल-संबन्धस्यैव विरुद्धत्वात् अन्यापेक्षया ऽतीतागाम्युपाधिमत्-काल-संबन्धे तद् अभावाच् च स्वाभावानुपहित-काल-द्वय-संबन्ध एकस्य वस्तुन उपपन्न इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again in the instance-This is that Devadatta', there is not even the slightest room for (any) figurative (or secondary) interpretation; because there is no contradiction (to be thereby got over), in as much as that thing, which at a past time was in association with a particular far off place, may, without any contradiction, exist at the present time in association with a near place.
-</details>
 </details>
 
 ---
@@ -4785,9 +5160,24 @@ Again in the instance-This is that Devadatta', there is not even the slightest r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this very reason those who maintain the permanency of things prove the oneness of a thing related to two moments of time on the basis of the judgment of recognition ('this is that');
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed it is by means of this very reason that those who maintain374 the perdurability of external objects prove through the recognitive cognition-This is that person', that a thing which has been in association with two different periods (or points) of time is (really) one and the same.
+
+> **Note 374:** As against the Saugatas or Buddhists who maintain that all external things are transitory.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि - लक्षणा का कारणीभूत किसी भी प्रकार का विरोध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4798,18 +5188,6 @@ For this very reason those who maintain the permanency of things prove the onene
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 युक्त्य्-अन्तरञ्चाह अत एवेति । अत एव काल-द्वय-संबन्धा-विरोधाद् एव ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed it is by means of this very reason that those who maintain374 the perdurability of external objects prove through the recognitive cognition-This is that person', that a thing which has been in association with two different periods (or points) of time is (really) one and the same.
-
-> **Note 374:** As against the Saugatas or Buddhists who maintain that all external things are transitory.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि - लक्षणा का कारणीभूत किसी भी प्रकार का विरोध नहीं है।
 </details>
 </details>
 
@@ -4823,9 +5201,22 @@ Indeed it is by means of this very reason that those who maintain374 the perdura
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 if there really were a contradiction between the two representations it would follow that all things are (not permanent but) momentary only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, there would be a contradiction between the (same) perceptions (belonging to different times), and all things would in consequence acquire the character of being transient in existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अतीत और स्थानान्तर में दृष्ट व्यक्ति के वर्त्तमान में देखे जाने पर उस व्यक्ति में कोई अन्तर तो आ नहीं जाता; ' यह वही है" ऐसा जो स्मृति परक ज्ञान है, वह काल द्वय ( भूत और वर्त्तमान) में दृष्ट एक ही व्यक्ति के अभेद का ही द्योतक है-- ऐसा वस्तुस्थिरत्व वादियों का मत है। अन्यथा, प्रतीति के अनुसार भेद मान लेने से तो, सारी ही वस्तुएं क्षणिक माननी पड़ेंगी दो स्थानों की जो विभिन्नता है, वह कालभेद से निवृत्त हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4846,16 +5237,6 @@ if there really were a contradiction between the two representations it would fo
 सर्वेषां क्षणिकत्वम् एव स्यादिति ।  
 एकस्य देश-द्वय-काल-द्वयान्वय-विरोधे देश-कालान्तर-साध्य-फल-साधन-विधानम् आत्म-नित्यत्वोपदेशश् चाप्रमाणं स्यादित्यभिप्रायः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, there would be a contradiction between the (same) perceptions (belonging to different times), and all things would in consequence acquire the character of being transient in existence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अतीत और स्थानान्तर में दृष्ट व्यक्ति के वर्त्तमान में देखे जाने पर उस व्यक्ति में कोई अन्तर तो आ नहीं जाता; ' यह वही है" ऐसा जो स्मृति परक ज्ञान है, वह काल द्वय ( भूत और वर्त्तमान) में दृष्ट एक ही व्यक्ति के अभेद का ही द्योतक है-- ऐसा वस्तुस्थिरत्व वादियों का मत है। अन्यथा, प्रतीति के अनुसार भेद मान लेने से तो, सारी ही वस्तुएं क्षणिक माननी पड़ेंगी दो स्थानों की जो विभिन्नता है, वह कालभेद से निवृत्त हो जाती है।
-</details>
 </details>
 
 ---
@@ -4868,9 +5249,17 @@ Otherwise, there would be a contradiction between the (same) perceptions (belong
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The fact is that the contradiction involved in one thing being connected with two places is removed by the difference of the correlative moments of time. We therefore hold to the conclusion that co-ordinated words denote one thing qualified by the possession of several attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the contradiction resulting from the association (of one and the same thing) with two different places is, however, invalidated by the difference in time.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4884,11 +5273,6 @@ The fact is that the contradiction involved in one thing being connected with tw
 
 परिच्छिन्नस्य वस्तुनः स्वानवच्छिन्न-देश-संबन्धौ यौगपद्य एव विरुध्यते; न तु क्रम-भावित्वे इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the contradiction resulting from the association (of one and the same thing) with two different places is, however, invalidated by the difference in time.
-</details>
 </details>
 
 ### अरुणैकहायनी पिङ्गाक्षी
@@ -4900,6 +5284,14 @@ And the contradiction resulting from the association (of one and the same thing)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि समानाधिकरण पदों की अनेक विशेषण विशिष्ट एकार्थं बोधकता है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यतस्समानाधिकरणपदानामनेकविशेषणविशिष्टैकार्थवाचित्वम्।
@@ -4910,11 +5302,6 @@ And the contradiction resulting from the association (of one and the same thing)
 एवं लोक-सिद्धस्य नीलोत्पलादि-समानाधिकरण-पद-प्रयोगस्य विशेषण-विवक्षा स्थापिता ।  
 एवं प्रवृत्ति-निमित्तभेदेनैकार्थ-पर्यवसायित्वं समानाधिकरण-पदानां वैदिक-प्रयोग-सिद्धं चेत्याह यत इति ।  
 अनेन वस्तु-मात्र-परत्वे अरुणाधिकरण-सिद्धान्त-न्याय-विरोधश् चोक्तः स्यात् ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि समानाधिकरण पदों की अनेक विशेषण विशिष्ट एकार्थं बोधकता है।
 </details>
 </details>
 
@@ -4932,9 +5319,22 @@ And the contradiction resulting from the association (of one and the same thing)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this very reason the Vedic passage, 'He buys the Soma by means of a cow one year old, of a tawny colour, with reddish-brown eyes' (aruṇayā, ekahāyanyā, piñgākshyā), must be understood to enjoin that the purchase is to be effected by means of a cow one year old, possessing the attributes of tawny colour, &c. This point is discussed Pū. Mī. Sū. III, 1, l2.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For whatever reason the words used in a grammatical equation possess the power of denoting a single thing which is characterised by many attributes, for that very same reason, the exchange (in return for the soma) of the heifer, which is one year old and is characterised by redness, &c., is enjoined as the thing that has to be done under the commandment-"With the red, tawney-eyed heifer, one year, old, let him purchase the soma plant." [Taitt. Samh. VI. 1. 6. 7.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि - " रक्तवर्णा पिंगाक्षी एक वर्ष वाली गो के बदले वह सोम खरीदता है" इसमें अरुणत्वादिविशिष्ट गौ से सोमय की साध्यता बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4947,16 +5347,6 @@ For this very reason the Vedic passage, 'He buys the Soma by means of a cow one 
 यतः अत एवेति लौकिक-प्रयोग-सिद्धवत्-कारोक्त्या पूर्वोक्तस्व-पक्ष-पर-पक्ष-साधन-दूषणानि अरुणाधिकरणे(ण) विवक्षितानीति भावः ॥
 
 अरुणयैकहायन्येत्यादि-वाक्ये पदानां न सामानाधिकरण्यम् इत्य् अत्राह - **तद् उक्तम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For whatever reason the words used in a grammatical equation possess the power of denoting a single thing which is characterised by many attributes, for that very same reason, the exchange (in return for the soma) of the heifer, which is one year old and is characterised by redness, &c., is enjoined as the thing that has to be done under the commandment-"With the red, tawney-eyed heifer, one year, old, let him purchase the soma plant." [Taitt. Samh. VI. 1. 6. 7.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि - " रक्तवर्णा पिंगाक्षी एक वर्ष वाली गो के बदले वह सोम खरीदता है" इसमें अरुणत्वादिविशिष्ट गौ से सोमय की साध्यता बतलाई गई है।
 </details>
 </details>
 
@@ -4971,9 +5361,22 @@ For whatever reason the words used in a grammatical equation possess the power o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin there argues as follows: We admit that the word 'aruṇayā' ('by means of a tawny one') denotes the quality of tawniness inclusive of the thing possessing that quality; for qualities as well as generic character exist only in so far as being modes of substances.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it is accordingly stated thus:"Because the substance (heifer) and the quality (redness) are associated with one and the same action (of buying in the above passage), there is the binding rule that they shall together denote one and the same thing." [Pur. Mim. III 1. 12.]. The pūrvapakṣhin (or the objector) here is of the following opinion:-No doubt, the word 'red' denotes the quality of redness which is contained in substances, for the reason that quality also, like genus (or jāti) possesses the singular character of being a mode of substances.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्वमीमांसादर्शन में कहा गया है कि--" अर्थ ( प्रयोजन ) यदि > एक हो तो गुण और द्रव्य ( अर्थात् विशेष्य और विशेषण ) का एक कर्म से ही प्रयोजन सिद्ध होगा, ऐसा नियम है। " इस नियम के अनुसार पूर्व पक्षी ऐसा मानते हैं कि आकृति के समान गुण भी जब द्रव्य का प्रकार (विशेषण) होता है तब आकृति और गुण एक स्वभाव के होते हैं "बरुणया " पद अरुणिमा युक्त द्रव्य का सही अर्थ "लाल गौ" ठीक ही करता है, फिर भी "अरुणिमा" की एकहायनीयता के साथ अन्वय की आवश्यकता सिद्ध नहीं हो पाती। "एकवर्षीया से खरीदता है" और वह भी "लाल रंग वाली से" ये दो भिन्न विशेषताओं को बतलाने वाले, समानता के विपरीत विशेषण हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5036,16 +5439,6 @@ The Pūrvapakshin there argues as follows: We admit that the word 'aruṇayā' (
 अतो ऽरुणयैकहायन्येति पद-द्वयं पृथक्-करण-वाचीत्य् एतावत् सिद्धं कृत्वा,  
 वैयधिकरण्ये सति स्व-वाक्यस्थतया आरुण्यस्यैक-हायन्य्-अन्वय-नियमे ऽनुपपत्तिरुच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it is accordingly stated thus:"Because the substance (heifer) and the quality (redness) are associated with one and the same action (of buying in the above passage), there is the binding rule that they shall together denote one and the same thing." [Pur. Mim. III 1. 12.]. The pūrvapakṣhin (or the objector) here is of the following opinion:-No doubt, the word 'red' denotes the quality of redness which is contained in substances, for the reason that quality also, like genus (or jāti) possesses the singular character of being a mode of substances.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पूर्वमीमांसादर्शन में कहा गया है कि--" अर्थ ( प्रयोजन ) यदि > एक हो तो गुण और द्रव्य ( अर्थात् विशेष्य और विशेषण ) का एक कर्म से ही प्रयोजन सिद्ध होगा, ऐसा नियम है। " इस नियम के अनुसार पूर्व पक्षी ऐसा मानते हैं कि आकृति के समान गुण भी जब द्रव्य का प्रकार (विशेषण) होता है तब आकृति और गुण एक स्वभाव के होते हैं "बरुणया " पद अरुणिमा युक्त द्रव्य का सही अर्थ "लाल गौ" ठीक ही करता है, फिर भी "अरुणिमा" की एकहायनीयता के साथ अन्वय की आवश्यकता सिद्ध नहीं हो पाती। "एकवर्षीया से खरीदता है" और वह भी "लाल रंग वाली से" ये दो भिन्न विशेषताओं को बतलाने वाले, समानता के विपरीत विशेषण हैं।
-</details>
 </details>
 
 ---
@@ -5058,9 +5451,12 @@ And it is accordingly stated thus:"Because the substance (heifer) and the qualit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But it is not possible to restrict tawny colour to connexion with a cow one year old,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5079,9 +5475,17 @@ But it is not possible to restrict tawny colour to connexion with a cow one year
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the injunction of two different things (which would result from such restriction; and which would necessitate the sentence to be construed as----) 'He buys by means of a cow one year old, and that a red one' is not permissible [^fn_29].
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nevertheless, in relation to the redness (here), there is no rule compelling its invariable association with the one year old heifer; because it is not possible, (in one commandment), to enjoin two things to the effect-"Let him purchase 'with the one year old heifer, and let that (purchase) be made in exchange for a red one."
+</details>
 </details>
 
 <details><summary>Translation - Notes</summary>
@@ -5106,11 +5510,6 @@ for the injunction of two different things (which would result from such restric
 
 ततश् चैकहायन्याः क्रय-संबन्धोऽरुणिमसंबन्धश् चेत्यर्थ-द्वयस्यैक-वाक्येन विधानासंभवाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nevertheless, in relation to the redness (here), there is no rule compelling its invariable association with the one year old heifer; because it is not possible, (in one commandment), to enjoin two things to the effect-"Let him purchase 'with the one year old heifer, and let that (purchase) be made in exchange for a red one."
-</details>
 </details>
 
 ---
@@ -5124,9 +5523,22 @@ Nevertheless, in relation to the redness (here), there is no rule compelling its
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We must therefore break up the sentence into two, one of which is constituted by the one word 'aruṇayā'--this word expressing that tawny colour extends equally to all the substances enjoined in that section (as instrumental towards the end of the sacrifice).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And for this reason, the sentence is to be broken up where the word aruṇaya (i.e. red) occurs, so as surely to denote without distinction that redness which is contained in all the things mentioned in the context as necessary (for the sacrifice).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन दोनों को मानने से ' अरुणया" इत्यादि वाक्य से, प्रकरणस्थ सभी द्रव्यों का अरुणिमा से संबंध हो जाता है। अरुणया" पद में जो स्त्रीलिंग का निर्देश किया गया है, वह प्रकरणस्थ संपूर्ण लिंगक द्रव्यों का बोधक है, यह भी मानना पड़ेगा। "अरुणिमा" के साथ "एक वर्षीया " का संबंध हो ही ऐसा कोई नियम नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5140,16 +5552,6 @@ We must therefore break up the sentence into two, one of which is constituted by
 
 वाक्यभेदे सति स्व-वाक्य-स्थत्वाभावाद् अवान्तर-प्रकरणेन वा महाप्रकरणेन वा द्रव्य-विशेष-निश्चये वासो यजमानादि-सर्व द्रव्याणां प्रकरणान्वयाविशेषात् क्रीणातीति वाक्यं भित्त्वा अरुणयेति पदं प्राकरणिक सर्व-द्रव्य-पर्यन्तं स्वार्थम् अरुणि-मानम् अभिदधातीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And for this reason, the sentence is to be broken up where the word aruṇaya (i.e. red) occurs, so as surely to denote without distinction that redness which is contained in all the things mentioned in the context as necessary (for the sacrifice).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन दोनों को मानने से ' अरुणया" इत्यादि वाक्य से, प्रकरणस्थ सभी द्रव्यों का अरुणिमा से संबंध हो जाता है। अरुणया" पद में जो स्त्रीलिंग का निर्देश किया गया है, वह प्रकरणस्थ संपूर्ण लिंगक द्रव्यों का बोधक है, यह भी मानना पड़ेगा। "अरुणिमा" के साथ "एक वर्षीया " का संबंध हो ही ऐसा कोई नियम नहीं है।
-</details>
 </details>
 
 ---
@@ -5162,9 +5564,17 @@ And for this reason, the sentence is to be broken up where the word aruṇaya (i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the use of the feminine case-termination of the word is merely meant to suggest a special instance (viz. the cow) of all the things, of whatever gender, which are enjoined in that section.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The use of the feminine gender in connection with the word 'red' is intended to denote (in a general way all) the things which are mentioned as necessary in the context and which are of all genders.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5175,11 +5585,6 @@ And the use of the feminine case-termination of the word is merely meant to sugg
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अरुणयेति स्त्री-लिङ्ग-निर्देशः कथम् इत्य् अत्राह अरुणयेतीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The use of the feminine gender in connection with the word 'red' is intended to denote (in a general way all) the things which are mentioned as necessary in the context and which are of all genders.
 </details>
 </details>
 
@@ -5195,9 +5600,17 @@ The use of the feminine gender in connection with the word 'red' is intended to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Tawniness must not therefore be restricted to the cow one year old only.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in relation to the redness (here), there is no rule compelling its invariable association with the one year old heifer.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5208,11 +5621,6 @@ Tawniness must not therefore be restricted to the cow one year old only.--
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पूर्व-पक्षम् उपसंहरति तस्मादिति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in relation to the redness (here), there is no rule compelling its invariable association with the one year old heifer.
 </details>
 </details>
 
@@ -5228,9 +5636,12 @@ Therefore, in relation to the redness (here), there is no rule compelling its in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this pūrvapaksha the Sūtra disposes in the following words: 'There being oneness of sense, and hence connexion of substance and quality with one action, there is restriction.'--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5278,9 +5689,22 @@ Of this pūrvapaksha the Sūtra disposes in the following words: 'There being on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The fact that the two words 'aruṇayā' and 'ekahāyanyā'--which denote a substance, viz. a cow one year old, distinguished by the quality of possessing tawny colour – stand in co-ordination establishes that they have one sense; and is the substance, viz. the cow, and the quality, viz. tawny colour – which the word 'aruṇayā' denotes as standing in the relation of distinguishing attribute and thing distinguished thereby – can thus, without any contradiction, be connected with the one action called 'the buying of the Soma', tawny colour is restricted to the cow one year old which is instrumental with regard to the purchase.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In reply to this it is stated as follows:-"Because the substance (heifer) and the quality (redness) are associated with one and the same action (of buying), there is the binding rule that they shall together denote one and the same thing." [Pur. Mim. III. 1. 12.]. By means of the grammatical equation (in the passage above quoted), the words arunaya and ekahayanya, which (respectively) depote the thing that is characterised by redness and theAdhik. VI. Sūt. 13.] SRI-BHASHYA. thing that is only one year old, are made out to import one and the same thing; and this being the case, the thing heifer which is one year old and the quality of redness are (both) declared by that very word arunaya to be related to each other in the form of the qualified and the qualifier; and there is nothing opposed to reason in their being (thus) associated together in relation to one and the same action of buying; consequently, it is unavoidably necessary for redness to be associated with the one year old heifer which forms the means for the purchase (of the soma plant).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर यजुर्वेद ६। ११६ में निर्णय किया गया है कि - " अर्थ ( प्रयोजन ) यदि एक हो तो गुण और द्रव्य ( विशेषण - विशेष्य ) दोनों का एक कर्म से प्रयोजन सिद्ध होगा" "अरुण्यै कहायन्या" इस उदाहरण में अरुण्यत्व विशिष्ट द्रव्यवाची अरुण शब्द और एकहायनी द्रव्यवाची एकहायनी शब्द की सामानाधिकरण्य के नियम से एकार्थ प्रतिपादनता जब सिद्ध हो जाती है तब "अरुण्या" पद द्वारा विशेषण विशेष्य भाव संबंध विशिष्ट रूप से कथित “एकहायनी द्रव्य का "अरुणत्व गुण के साथ ऋय कार्य में कोई विरोव नहीं होता, तथा अरुणिमा क्रय के साधनी भूत " एकहायनी" पद के समन्वय का नियम भी सिद्ध हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5298,16 +5722,6 @@ The fact that the two words 'aruṇayā' and 'ekahāyanyā'--which denote a subs
 
 सर्व-द्रव्य-साधारण-प्रकरणानपेक्षत्वाद् वाक्य-स्थतयैव नियम-सिद्धिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In reply to this it is stated as follows:-"Because the substance (heifer) and the quality (redness) are associated with one and the same action (of buying), there is the binding rule that they shall together denote one and the same thing." [Pur. Mim. III. 1. 12.]. By means of the grammatical equation (in the passage above quoted), the words arunaya and ekahayanya, which (respectively) depote the thing that is characterised by redness and theAdhik. VI. Sūt. 13.] SRI-BHASHYA. thing that is only one year old, are made out to import one and the same thing; and this being the case, the thing heifer which is one year old and the quality of redness are (both) declared by that very word arunaya to be related to each other in the form of the qualified and the qualifier; and there is nothing opposed to reason in their being (thus) associated together in relation to one and the same action of buying; consequently, it is unavoidably necessary for redness to be associated with the one year old heifer which forms the means for the purchase (of the soma plant).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर यजुर्वेद ६। ११६ में निर्णय किया गया है कि - " अर्थ ( प्रयोजन ) यदि एक हो तो गुण और द्रव्य ( विशेषण - विशेष्य ) दोनों का एक कर्म से प्रयोजन सिद्ध होगा" "अरुण्यै कहायन्या" इस उदाहरण में अरुण्यत्व विशिष्ट द्रव्यवाची अरुण शब्द और एकहायनी द्रव्यवाची एकहायनी शब्द की सामानाधिकरण्य के नियम से एकार्थ प्रतिपादनता जब सिद्ध हो जाती है तब "अरुण्या" पद द्वारा विशेषण विशेष्य भाव संबंध विशिष्ट रूप से कथित “एकहायनी द्रव्य का "अरुणत्व गुण के साथ ऋय कार्य में कोई विरोव नहीं होता, तथा अरुणिमा क्रय के साधनी भूत " एकहायनी" पद के समन्वय का नियम भी सिद्ध हो जाता है।
-</details>
 </details>
 
 ---
@@ -5321,9 +5735,17 @@ In reply to this it is stated as follows:-"Because the substance (heifer) and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the connexion of tawniness with the action of buying were to be determined from syntactical connexion – in the same way as there is made out the connexion of the cow one year old with that action – then the injunctory sentence would indeed enjoin two matters (and this would be objectionable).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, like the association of the act of buying with the one year old heifer, the association of redness also (with it) is to be definitely made out by means of the (mandatory) sentence itself, then the (one) sentence will have to be construed as having two meanings.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5347,11 +5769,6 @@ If the connexion of tawniness with the action of buying were to be determined fr
 अत्र गुण-संबन्धः प्रातिपदिकावसेयो ऽस्तु;  
 ततः किं वाक्य-भेदायत्त्ता-नियम् अपरिहारस्येति शङ्कायां सूत्राक्षर-योजनायां सङ्ग्रहेणोक्तम्-अर्थं विवृणोति यदीत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, like the association of the act of buying with the one year old heifer, the association of redness also (with it) is to be definitely made out by means of the (mandatory) sentence itself, then the (one) sentence will have to be construed as having two meanings.
-</details>
 </details>
 
 ---
@@ -5364,9 +5781,22 @@ If, like the association of the act of buying with the one year old heifer, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But such is not the case; for the one word 'aruṇyā' denotes a substance characterised by the quality of tawniness,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But this is not found to be the case.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि एकहायनी और क्रय के संबंध की तरह अरुणिम संबंध भी वाक्य लभ्य होता तो, इस एक ही वाक्य के दो अर्थ होते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5387,16 +5817,6 @@ But such is not the case; for the one word 'aruṇyā' denotes a substance chara
 
 प्रातिपदिकस्य धर्मिपर्यन्तत्वमाकृत्य्-अधिकरणार्थः, अनेक-प्रातिपदिक स्थ-समान-विभक्तेर् विशेष्यैक्य-परत्व-प्रतिपादकमरुणाधिकरणम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But this is not found to be the case.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि एकहायनी और क्रय के संबंध की तरह अरुणिम संबंध भी वाक्य लभ्य होता तो, इस एक ही वाक्य के दो अर्थ होते।
-</details>
 </details>
 
 ---
@@ -5410,17 +5830,14 @@ But this is not found to be the case.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the co-ordination in which 'aruṇayā' stands to 'ekahāyanyā' makes us apprehend merely that the thing characterised by tawniness also is one year old, but does not make a special statement as to the connexion of that quality with the thing.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एकहायनीपदसामानाधिकरण्येन तस्यैकहायनीत्वमात्रमवगम्यते; न गुणसम्बन्धः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 By means of the word 'red' (arunaya) itself, the thing which is characterised by redness is expressed; what is made out by its being grammatically equated with the word ekahayanya (i.e. the one year old heifer) is merely the fact that that thing is the one year old heifer; and its association with this quality is not (what is so made out). Indeed, a grammatical equation imports nothing other than the oneness of that thing which is characterised by (many) attributes.
 </details>
@@ -5428,6 +5845,12 @@ By means of the word 'red' (arunaya) itself, the thing which is characterised by
 <details><summary>ललित-कृष्णः</summary>
 
 सो तो है नहीं, "अरुण्या" पद से तो अरुणिम विशिष्ट द्रव्य का निर्देश है। 'एकहायनी" पद की सामानाधिकरण्य के नियम से एकहायनीयता मात्र ही प्रतीत होती है, गुण संबंध तो प्रतीत होता नहीं। विशिष्ट द्रव्यों की एकता करना ही सामानाधिकरण्य का कार्य है। जैसा कि — कैय्यट ने वृद्ध याह्निक पर लक्षण बतलाया कि- “ विभिन्नार्थ बोधक शब्द समूहों की एक मात्र अर्थ बोधकता ही सामानाधिकरण्य है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एकहायनीपदसामानाधिकरण्येन तस्यैकहायनीत्वमात्रमवगम्यते; न गुणसम्बन्धः;
 </details>
 </details>
 
@@ -5448,9 +5871,17 @@ By means of the word 'red' (arunaya) itself, the thing which is characterised by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the purport of co-ordination is the unity of a thing distinguished by attributes; according to the definition that the application to one thing of several words possessing different reasons of application, constitutes co-ordination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" [अर्थात् एक- हायनी शब्द गाय का विशेषण नहीं है अपितु उसकी उम्र का बोधकमात्र है, जब कि अरुणिम शब्द उसकी वर्ण विशेषता का परिचायक है; एक हायनी के बदले सोमक्रय करना कोई विशेषता नहीं रखता अपितु अरुणिम होने से गाय की विशिष्टतापरक बहुमूल्यता सिद्ध होती है। इसलिए एकहायनी और अरुणिमा का कोई साथ नहीं है, अतः उनका अभेद संबंध भी नहीं हो सकता ]
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5479,11 +5910,6 @@ For the purport of co-ordination is the unity of a thing distinguished by attrib
 अर्थवादस्य श्रूयमाणत्वात् तत्रापि विधेराकाङ्क्षाऽस्तीति कल्प्यम्;  
 तस्माद् उत्थापिताकाङ्क्षो ऽर्थवादः विधिनैक-वाक्यतया ऽन्वित इति निश्चितः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" [अर्थात् एक- हायनी शब्द गाय का विशेषण नहीं है अपितु उसकी उम्र का बोधकमात्र है, जब कि अरुणिम शब्द उसकी वर्ण विशेषता का परिचायक है; एक हायनी के बदले सोमक्रय करना कोई विशेषता नहीं रखता अपितु अरुणिम होने से गाय की विशिष्टतापरक बहुमूल्यता सिद्ध होती है। इसलिए एकहायनी और अरुणिमा का कोई साथ नहीं है, अतः उनका अभेद संबंध भी नहीं हो सकता ]
-</details>
 </details>
 
 ### उदाहरणान्तराणि
@@ -5499,9 +5925,19 @@ For the purport of co-ordination is the unity of a thing distinguished by attrib
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the same reason, the syntactical unity (ekavākyatvam) of sentences such as 'the cloth is red' follows from all the words referring to one thing.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The definition of a grammatical equation is surely as follows "A grammatical equation 375 (between words) means that words having a variety of significations are used so as to import only one thing." It is certainly thus that the statement-The cloth is red'-and other such statements constitute (each) a single sentence owing to (the words in them) importing only one thing.
+
+> **Note 375:** Vide supra n. 75.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5518,13 +5954,6 @@ For the same reason, the syntactical unity (ekavākyatvam) of sentences such as 
 एवम् अत्रापि अरुणयेतिपदं श्रूयमाणम् उत्थापिताकाङ्क्षत्वाद् एक-वाक्यतया ऽन्वितम् इति भावः ।  
 अत एव कृत्य्-अत्रयस्यापि यथोक्त-प्रकारत्वाद् एव ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The definition of a grammatical equation is surely as follows "A grammatical equation 375 (between words) means that words having a variety of significations are used so as to import only one thing." It is certainly thus that the statement-The cloth is red'-and other such statements constitute (each) a single sentence owing to (the words in them) importing only one thing.
-
-> **Note 375:** Vide supra n. 75.
-</details>
 </details>
 
 ---
@@ -5538,9 +5967,22 @@ The definition of a grammatical equation is surely as follows "A grammatical equ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The function of the syntactical collocation is to express the connexion of the cloth with the action of being; the connexion of the red colour (with the cloth) on the other hand is denoted by the word 'red' only. And what is ascertained from co-ordination (sāmānādhikaraṇya) is only that the cloth is a substance to which a certain colour belongs.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed (here) the function of this sentence consists in (denoting) the association of the cloth with the predication expressed by the verb 'to be'. But its association with the red colour is expressed merely by the word red. What is definitely made out by the grammatical equation is only this much, that the cloth is that substance which is associated with the red colour.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+'कपड़ा लाल होता है" इस उदाहरण में अर्थगत ऐक्य होने से, एक वाक्यता है वस्त्र का होना क्रिया से संबंध दिखलाना ही वाक्य का प्रयोजन है। उसके रंग का संबंध तो रक्तवर्ण से ही प्रतीत होता है "राग संबंधी द्रव्य पट है" केवल इतना अर्थ ही सामानाधिकरण्य से ज्ञात होता है। इसी प्रकार अन्यान्य सामानाधिकरण्य के प्रसंगों में प्रयुक्त पदसमूह समष्टि रूप हों अथवा पृथक् पृथक् हों, दोनों ही स्थिति में, एक दो या अनेक गुण विशेषित वस्तु का बोध कराकर, सामानाधिकरण्य से समस्त विशेषणों से विशिष्ट वस्तु एक है, यही प्रतिपादन किया जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5558,16 +6000,6 @@ The function of the syntactical collocation is to express the connexion of the c
 अत्र तु पदानि व्यस्तानि ।  
 तत्र प्रथमान्तत्वात् सामानाधिकरण्यम्;  
 अत्र तु पदानि कारक-विभक्त्य्-अन्तानि ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed (here) the function of this sentence consists in (denoting) the association of the cloth with the predication expressed by the verb 'to be'. But its association with the red colour is expressed merely by the word red. What is definitely made out by the grammatical equation is only this much, that the cloth is that substance which is associated with the red colour.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-'कपड़ा लाल होता है" इस उदाहरण में अर्थगत ऐक्य होने से, एक वाक्यता है वस्त्र का होना क्रिया से संबंध दिखलाना ही वाक्य का प्रयोजन है। उसके रंग का संबंध तो रक्तवर्ण से ही प्रतीत होता है "राग संबंधी द्रव्य पट है" केवल इतना अर्थ ही सामानाधिकरण्य से ज्ञात होता है। इसी प्रकार अन्यान्य सामानाधिकरण्य के प्रसंगों में प्रयुक्त पदसमूह समष्टि रूप हों अथवा पृथक् पृथक् हों, दोनों ही स्थिति में, एक दो या अनेक गुण विशेषित वस्तु का बोध कराकर, सामानाधिकरण्य से समस्त विशेषणों से विशिष्ट वस्तु एक है, यही प्रतिपादन किया जाता है।
 </details>
 </details>
 
@@ -5593,9 +6025,26 @@ Indeed (here) the function of this sentence consists in (denoting) the associati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The whole matter may, without any contradiction, be conceived as follows. Several words – having either the affixes of the oblique cases or that of the nominative case – which denote one or two or several qualities, present to the mind the idea of that which is characterised by those qualities, and their co-ordination intimates that the thing characterised by all those attributes is one only; and the entire sentence finally expresses the connexion in which the thing with its attributes stands to the action denoted by the verb. This may be illustrated by various sentences exhibiting the co-ordination of words possessing different case-endings, as e.g. 'There stands Devadatta, a young man of a darkish complexion, with red eyes, wearing earrings and carrying a stick' (where all the words standing in apposition to Devadatta have the nominative termination); 'Let him make a stage curtain by means of a white cloth' (where 'white' and 'cloth' have instrumental case-endings), &c. &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus it is nothing wrong to say -that, (in any particular sentence forming a grammatical equation), a thing which is characterised by one attribute, or two attributes, or many attributes is denoted by certain particular words used in agreement either with the karaka case-affixes 376 or with the nominative case-affix; and that it is made out by means of the grammatical equation that the thing so characterised by all the attributes is only one; and that this one thing is associated with the action denoted by the verb (forming the predicate of the sentence). (To illustrate this) there are the following instances:-" Devadatta is brown, youthful, red-eyed, possesses a stick, and wears an ear-ring" "Let him make the curtain by means of the white cloth "-" Bring the lily which is blue "-" Bring the blue lily "Bring the cow which is white and which possesses beautiful eyes"-"Let him offer the sacrificial cake of rice (purodasa) in eight clay cups to Agni who shows the way." [Taitt. Samh. II. 2. 2. 1.].377 And the same is the case with the scriptural passage-"With the red, tawney-eyed heifer, one year old, let him purchase the soma plant." [Taitt. Samh. VI. 1. 6. 7.] What is said is this:-Just as, when it is said "Let him cook the rice in a vessel by means of fire-sticks,"--one single action denoted by the verb is made out to be simultaneously associated with different words which are in more than one karaka case,- so also, at the very time when any particular kāraka relation is made out (in a grammatical equation), every such karaka relation as is mentioned in the group of words forming the grammatical equation is perceived to be characterised by many attributes at once: and thus it is that each (such relation) agrees with the verb.
+
+> **Note 376:** The word Karaka expresses the relation of a noun to the verb in a sentence. There are six such relations according to Panini, viz. (1). Karman, the object or the idea expressed by the accusative case; (2). Karana, the instrument or the idea expressed by the instrumental case; (3). Kartri, the agent expressed by the instrumental case; if not expressed by the instrumental case, it is not considered a Karaka when expressed by the nominative case; the agent and the instrument are both capable of being expressed by the instrumental case; (4) Sampradana, the recipient of the object of a gift; this is the idea expressed by the dative case; (5) Apadana, ablation i.e. the departure or removal of a thing from a fixed point; this is the idea expressed by the ablative case; and (6) Adhikaraṇa, location or the place of action,; this is the idea expressed by the locative case The genitive or possessive case is not considered a Karaka, because it expresses the relation between two nouns but not the relation between a noun and a verb.
+
+> **Note 377:** Vide also Ait. Br.VII. 8,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए समस्त विशेषण विशिष्ट वस्तु का जो क्रिया विशेष के साथ संबंध दिखलाया जाता है उसमें कोई विरोध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5672,20 +6121,6 @@ The whole matter may, without any contradiction, be conceived as follows. Severa
 
 अथान्योन्य-समवायः परिहर्तव्यः, विशिष्टम् उपस्थाप्य", "विशिष्टो ऽर्थ एक इति ज्ञापयित्वा" इति ल्यप्-क्त्वान्त-निर्देशेन कृत्य्-अत्रयस्य क्रम-भावित्वं प्रतीयते ततश् चान्योन्य-समवाय-प्रसङ्ग इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus it is nothing wrong to say -that, (in any particular sentence forming a grammatical equation), a thing which is characterised by one attribute, or two attributes, or many attributes is denoted by certain particular words used in agreement either with the karaka case-affixes 376 or with the nominative case-affix; and that it is made out by means of the grammatical equation that the thing so characterised by all the attributes is only one; and that this one thing is associated with the action denoted by the verb (forming the predicate of the sentence). (To illustrate this) there are the following instances:-" Devadatta is brown, youthful, red-eyed, possesses a stick, and wears an ear-ring" "Let him make the curtain by means of the white cloth "-" Bring the lily which is blue "-" Bring the blue lily "Bring the cow which is white and which possesses beautiful eyes"-"Let him offer the sacrificial cake of rice (purodasa) in eight clay cups to Agni who shows the way." [Taitt. Samh. II. 2. 2. 1.].377 And the same is the case with the scriptural passage-"With the red, tawney-eyed heifer, one year old, let him purchase the soma plant." [Taitt. Samh. VI. 1. 6. 7.] What is said is this:-Just as, when it is said "Let him cook the rice in a vessel by means of fire-sticks,"--one single action denoted by the verb is made out to be simultaneously associated with different words which are in more than one karaka case,- so also, at the very time when any particular kāraka relation is made out (in a grammatical equation), every such karaka relation as is mentioned in the group of words forming the grammatical equation is perceived to be characterised by many attributes at once: and thus it is that each (such relation) agrees with the verb.
-
-> **Note 376:** The word Karaka expresses the relation of a noun to the verb in a sentence. There are six such relations according to Panini, viz. (1). Karman, the object or the idea expressed by the accusative case; (2). Karana, the instrument or the idea expressed by the instrumental case; (3). Kartri, the agent expressed by the instrumental case; if not expressed by the instrumental case, it is not considered a Karaka when expressed by the nominative case; the agent and the instrument are both capable of being expressed by the instrumental case; (4) Sampradana, the recipient of the object of a gift; this is the idea expressed by the dative case; (5) Apadana, ablation i.e. the departure or removal of a thing from a fixed point; this is the idea expressed by the ablative case; and (6) Adhikaraṇa, location or the place of action,; this is the idea expressed by the locative case The genitive or possessive case is not considered a Karaka, because it expresses the relation between two nouns but not the relation between a noun and a verb.
-
-> **Note 377:** Vide also Ait. Br.VII. 8,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए समस्त विशेषण विशिष्ट वस्तु का जो क्रिया विशेष के साथ संबंध दिखलाया जाता है उसमें कोई विरोध नहीं है।
-</details>
 </details>
 
 ---
@@ -5701,19 +6136,22 @@ Thus it is nothing wrong to say -that, (in any particular sentence forming a gra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We may further illustrate the entire relation of co-ordinated words to the action by means of the following example: 'He buys the Soma by means of a cow one year old, of a tawny colour, with reddish-brown eyes' (aruṇayā, ekahāyanyā, piñgākshyā).
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवम् अरुणयैकहायन्या पिङ्गाक्ष्या सोमं क्रीणाति (यजु.६.१.६) इति।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 “श्यामवर्णं- वाला युवा रतनारे नैन का कुण्डलधारी देवदत्त लाठी लेकर खड़ा है", "धवल वस्त्र से परदा बनावेगा" "नीले रंग का कमल लाओ", श्वेत आँखों वाली गाय लाओ", "पथिकृत अग्नि के लिए अष्टकपाल ( आठपात्रों मे शोधित) पुरोडाश ( पिष्टक के प्रकरण का एक खाद्य विशेष ) दूँगा " इत्यादि उदारहणों की तरह "रक्तवर्णा, एकहायनी, कपिल नेत्री गाय से सोम खरीदता है" इस उदाहरण मे भी सामानाधिकरण्य विशिष्ट का एकत्व प्रतिपादन करना चाहिये।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवम् अरुणयैकहायन्या पिङ्गाक्ष्या सोमं क्रीणाति (यजु.६.१.६) इति।
 </details>
 </details>
 
@@ -5733,9 +6171,17 @@ We may further illustrate the entire relation of co-ordinated words to the actio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 here we take in simultaneously the idea of an action distinguished by its connexion with several things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि- “सूखी लकड़ियों से बटुये में चावल पकाता है" इस उदाहरण में जैसे एक साथ ही काष्ठादि अनेक कारक विशिष्ट एक क्रिया का ज्ञान होता है, सामानाधिकरण्य के प्रसंग में भी वैसे ही, पद समूह में प्रयुक्त एक-एक कारक की जब प्रतिपत्ति की जाती है, तब उन सबका एक साथ अनेक विशेषण विशिष्ट क्रिया में, निर्विरोध समन्वय हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5753,11 +6199,6 @@ here we take in simultaneously the idea of an action distinguished by its connex
 
 यौगपद्य-कथनेन पूर्वं ल्यबन्त निर्देशः कृत्यत्रय-भेद-निर्वाहक-परामर्श-क्रमप्रकटनार्थमित्युक्तं भवति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि- “सूखी लकड़ियों से बटुये में चावल पकाता है" इस उदाहरण में जैसे एक साथ ही काष्ठादि अनेक कारक विशिष्ट एक क्रिया का ज्ञान होता है, सामानाधिकरण्य के प्रसंग में भी वैसे ही, पद समूह में प्रयुक्त एक-एक कारक की जब प्रतिपत्ति की जाती है, तब उन सबका एक साथ अनेक विशेषण विशिष्ट क्रिया में, निर्विरोध समन्वय हो जाता है।
-</details>
 </details>
 
 ---
@@ -5772,9 +6213,17 @@ here we take in simultaneously the idea of an action distinguished by its connex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but as soon as each thing is apprehended, it is at one and the same moment conceived as something distinguished by several attributes, and as such connects itself with the action expressed by the verb.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि सूखी लकड़ियों मे उचित परिमाण वाले पात्र मैं शाली के चावल की खीर चतुर रसोइया पकाता है" इत्यादि में एक क्रिया से संबंद्ध कारकों में कोई विरोध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5789,11 +6238,6 @@ but as soon as each thing is apprehended, it is at one and the same moment conce
 विरोधो ऽन्योन्य-समवायादिर् विवक्षितः ।
 
 युगपत्-प्रतिपन्नम् इत्य् अनेन तत्र परिहारो विवक्षितः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि सूखी लकड़ियों मे उचित परिमाण वाले पात्र मैं शाली के चावल की खीर चतुर रसोइया पकाता है" इत्यादि में एक क्रिया से संबंद्ध कारकों में कोई विरोध नहीं है।
 </details>
 </details>
 
@@ -5811,9 +6255,17 @@ but as soon as each thing is apprehended, it is at one and the same moment conce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If we now consider the following amplified sentence, 'Let a skilful cook prepare, in a vessel of even shape, boiled rice mixed with milk, by means of sticks of dry khādira wood,' [we find that each thing connected with the action is denoted by an aggregate of co-ordinated words] ... in all this there is no contradiction whatever.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this there is nothing opposed to reason, and there are the following and other similar instances (to show it):-"Let the clever cook cook the food prepared with milk, in a propersized vessel, by means of dry fire-sticks got out of the khadira tree (Acacia Catechu).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5852,11 +6304,6 @@ If we now consider the following amplified sentence, 'Let a skilful cook prepare
 
 पटः शुक्ल इत्यादिषु उपात्त-द्रव्यक-वाक्य-स्थत्वेऽपि तद् अपवादक-सामानाधिकरण्यात् गुणिपर्यन्ताभिधानम् इति चाभ्युपेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this there is nothing opposed to reason, and there are the following and other similar instances (to show it):-"Let the clever cook cook the food prepared with milk, in a propersized vessel, by means of dry fire-sticks got out of the khadira tree (Acacia Catechu).
-</details>
 </details>
 
 ### गुण-वाचिनो द्रव्यपर्यन्त-वाचिता
@@ -5876,9 +6323,22 @@ In this there is nothing opposed to reason, and there are the following and othe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We must further object to the assertion that a word denoting a quality which stands in a sentence that has already mentioned a substance denotes the quality only (exclusive of the substance so qualified), and that hence the word 'aruṇayā' also denotes a quality only. The fact is that neither in ordinary nor in Vedic language we ever meet with a word which – denoting a quality and at the same time standing in co-ordination with a word denoting a substance – denotes a _mere_ quality.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been (by implication) stated to the effect that a word, which denotes a quality and is used in a sentence in which a substance has been already mentioned, denotes merely a quality, and that therefore the word 'red' (arunaya) in the sentence (given above) denotes nothing other than a mere quality,-that is not appropriate; because it is not anywhere seen, either in popular usage or in the Vedas, that a word, which denotes a quality and is grammatically equated with (another) word denoting a substance, imports merely a quality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो यह कहते हैं कि जिस वाक्य में द्रव्यवाचक पद का उल्लेख होता है, उस वाक्य का गुणवाचक शब्द, उस गुण का ही बोधक होता है, इसलिए ' अरुणया" पद से केवल गुण का ही अनुमान करेंगे ( उसको द्रव्य की विशेषता नहीं मानेंगे ) ( मेरी दृष्टि में) ऐसा मानना संगत् न होगा, क्योंकि लौकिक व्यवहार या वैदिक भाषा में कहीं भी, द्रव्य वाचक शब्द के साथ, सामानाधिकरण्य रूप से प्रयुक्त गुणवाचक पद को, केवल गुणमात्र ही माना गया हो, ऐसा उदाहरण नहीं मिलता। द्रव्यवाचक पद वाले वाक्य में आए हुये गुणवाचक पद की, एकमात्र गुणबोधकता असंगत भी है। द्रव्यवाचक पद घटित "सफेद वस्त्र" इस वाक्य में भी गुणविशिष्टार्थ का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5897,16 +6357,6 @@ We must further object to the assertion that a word denoting a quality which sta
 तस्यापवाद-रूप-सामानाधिकरण्यस्य अरुणयेत्यादि-वाक्ये विद्यमानत्वोपपादनात् केवल-गुणाभिधायित्वम् अयुक्तम् इत्यर्थः ।  
 एवं परोक्त-प्रयोजकाभ्युपगमेन तत्-साध्य-प्रयोज्यं गुण-मात्र-पर्यन्तत्वं दूषितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been (by implication) stated to the effect that a word, which denotes a quality and is used in a sentence in which a substance has been already mentioned, denotes merely a quality, and that therefore the word 'red' (arunaya) in the sentence (given above) denotes nothing other than a mere quality,-that is not appropriate; because it is not anywhere seen, either in popular usage or in the Vedas, that a word, which denotes a quality and is grammatically equated with (another) word denoting a substance, imports merely a quality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो यह कहते हैं कि जिस वाक्य में द्रव्यवाचक पद का उल्लेख होता है, उस वाक्य का गुणवाचक शब्द, उस गुण का ही बोधक होता है, इसलिए ' अरुणया" पद से केवल गुण का ही अनुमान करेंगे ( उसको द्रव्य की विशेषता नहीं मानेंगे ) ( मेरी दृष्टि में) ऐसा मानना संगत् न होगा, क्योंकि लौकिक व्यवहार या वैदिक भाषा में कहीं भी, द्रव्य वाचक शब्द के साथ, सामानाधिकरण्य रूप से प्रयुक्त गुणवाचक पद को, केवल गुणमात्र ही माना गया हो, ऐसा उदाहरण नहीं मिलता। द्रव्यवाचक पद वाले वाक्य में आए हुये गुणवाचक पद की, एकमात्र गुणबोधकता असंगत भी है। द्रव्यवाचक पद घटित "सफेद वस्त्र" इस वाक्य में भी गुणविशिष्टार्थ का प्रतिपादन किया गया है।
-</details>
 </details>
 
 ---
@@ -5919,9 +6369,17 @@ What has been (by implication) stated to the effect that a word, which denotes a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it correct to say that a quality-word occurring in a sentence which has already mentioned a substance denotes a mere quality:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is even wrong to say that a word, which denotes a quality and exists in a sentence in which a substance has been already mentioned, denotes merely a quality; because, in the instance-"The cloth is white"--and in others like it, although a substance is made mention of, what is denoted (by the sentence) is nothing other than a substance which is characterised by a quality.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5932,11 +6390,6 @@ Nor is it correct to say that a quality-word occurring in a sentence which has a
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथ तदुक्तं प्रयोजकं दूषयति उपात्त-द्रव्यकेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is even wrong to say that a word, which denotes a quality and exists in a sentence in which a substance has been already mentioned, denotes merely a quality; because, in the instance-"The cloth is white"--and in others like it, although a substance is made mention of, what is denoted (by the sentence) is nothing other than a substance which is characterised by a quality.
 </details>
 </details>
 
@@ -5951,9 +6404,12 @@ It is even wrong to say that a word, which denotes a quality and exists in a sen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for in a sentence such as 'the cloth (is) white,' where a substance is mentioned in the first place, the quality-word clearly denotes (not mere whiteness but) something which possesses the quality of whiteness.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5983,9 +6439,24 @@ for in a sentence such as 'the cloth (is) white,' where a substance is mentioned
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, on the other hand, we have a collocation of words such as 'paṭasya śuklaḥ' ('of the cloth'--gen.; 'white' nom.), the idea of a cloth distinguished by whiteness does not arise; but this is due not to the fact of the substance being mentioned first, but to the fact of the two words exhibiting different case-terminations.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following instance, namely, "The white..... belonging to the cloth", 378 the non-apprehension of the cloth which is characterised by whiteness is due to the mention of the words in dissimilar grammatical cases; but is not at all due to a substance having been already mentioned (in the sentence).
+
+> **Note 378:** The Sanskrit equivalent of this as given in the original is as follows:- Palasya suklah. Patasya is the genitive of pala and so is in the genitive case, and suklah is in the nominative case. Thus there are two dissimilar grammatical cases here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" कपड़े की सफेदी" इस वाक्य में, शुक्ल गुण विशिष्ट पद की प्रतीत नहीं होती, क्योंकि इसमें असमान विभक्ति दीखती है। द्रव्य संबंध से यहाँ गुण विशिष्टता की प्रतीति न हो रही हो, सो बात नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6004,18 +6475,6 @@ When, on the other hand, we have a collocation of words such as 'paṭasya śukl
 व्यभिचारिणः प्रयोजकत्व-कल्पनं व्यभिचार-स्थले तद् अपवाद् अकल्पनं चायुक्तम्;  
 अव्यभिचारि-प्रयोजक-सद्-भावादित्यभिप्रायः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following instance, namely, "The white..... belonging to the cloth", 378 the non-apprehension of the cloth which is characterised by whiteness is due to the mention of the words in dissimilar grammatical cases; but is not at all due to a substance having been already mentioned (in the sentence).
-
-> **Note 378:** The Sanskrit equivalent of this as given in the original is as follows:- Palasya suklah. Patasya is the genitive of pala and so is in the genitive case, and suklah is in the nominative case. Thus there are two dissimilar grammatical cases here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" कपड़े की सफेदी" इस वाक्य में, शुक्ल गुण विशिष्ट पद की प्रतीत नहीं होती, क्योंकि इसमें असमान विभक्ति दीखती है। द्रव्य संबंध से यहाँ गुण विशिष्टता की प्रतीति न हो रही हो, सो बात नहीं है।
-</details>
 </details>
 
 ---
@@ -6028,9 +6487,17 @@ In the following instance, namely, "The white..... belonging to the cloth", 378 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As soon as we add to those two words an appropriate third one, e.g. 'bhāgaḥ' (so that the whole means 'The white part of a cloth'), the co-ordination of two words with the same case-termination gives rise to the idea of a thing distinguished by the attribute of whiteness.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Adopting that same instance, we may speak of- The white part belonging to the cloth', --or some such thing. In this case, the words (sukla i.e. white and bhaga i.e. part) are (both) used in the same grammatical case, and what is therefore apprehended is a substance which is characterised by whiteness.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6059,11 +6526,6 @@ As soon as we add to those two words an appropriate third one, e.g. 'bhāgaḥ' 
 
 इदम् अर्थ-सिद्धम् इति न कल्पनागौरवं-कण्ठोक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Adopting that same instance, we may speak of- The white part belonging to the cloth', --or some such thing. In this case, the words (sukla i.e. white and bhaga i.e. part) are (both) used in the same grammatical case, and what is therefore apprehended is a substance which is characterised by whiteness.
-</details>
 </details>
 
 ---
@@ -6082,9 +6544,22 @@ Adopting that same instance, we may speak of- The white part belonging to the cl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we agree to the contention that, as the buying of the Soma is exclusively concluded by the cow one year old (as instrumental in the purchase), the quality of tawniness (denoted by the word 'aruṇayā') cannot connect itself with the action expressed by the verb; for a word that denotes a quality and stands in co-ordination with a word denoting a substance which has no qualities opposed in nature to that quality, denotes a quality abiding in that substance, and thus naturally connects itself with the action expressed by the verb.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been further stated to the effect that, since the purchase (of the soma plant) is completely concluded with the exchange of the one year old heifer, (its) redness has no necessary relation whatsoever to this transaction of purchase, that also is inappropriate; because a word,- which denotes a quality (such as redness) and is found in a grammatical equation along with any other word denoting a substance that is not characterised by any quality opposed (to the quality already referred to),-expresses that quality as abiding in that (substance); and hence there is nothing wrong in such a quality being associated with the action denoted by the verb (in the sentence). Moreover, it having been established by means of the foregoing argument that the quality of redness has, according to grammar, a certain relation to the substance (i.e. to the one year old heifer), the conclusion (of the pūrvapakṣhin) was accordingly given to the effect that, since substance and quality are not (separately) capable of serving as the means for purchasing (the soma plant), it is proved by implication that they are both mutually related to one another that also is inappropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कपड़े का सफेद हिस्सा इस वाक्य में समान विभक्ति है, इसमें शुक्ल गुण विशिष्ट द्रव्य की प्रतीति होती है। और फिर जो यह कहा कि - समीपवर्ती "एकहायनी" पद के साथ "क्रय का संबंध हो सकता है "अरुणिम" पद के साथ नहीं हो सकता, सो यह भी असंगत बात है, क्योंकि - यह नियम है कि-गुण- वाची पद के साथ यदि द्रव्यवाची पद का सामानाधिकरण्य होता है और उस द्रव्य का किसी अन्य विरुद्ध गुण का संबंध नहीं होता तो सामाना - धिकरण विशिष्ट गुणवाची पद की आश्रित जो गुण बोधकता है, उसका क्रियापद से निर्विरोध समस्त्रय हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6106,16 +6581,6 @@ Nor can we agree to the contention that, as the buying of the Soma is exclusivel
 
 गुण-पदस्यैव गुणिपर्यन्तत्वेन गुण-विशिष्टमेकं करणम् इति अरुणिम्नो द्रव्य-द्वारा क्रयान्वयात् क्रयान्वयासंभवो ऽनुपपन्न इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been further stated to the effect that, since the purchase (of the soma plant) is completely concluded with the exchange of the one year old heifer, (its) redness has no necessary relation whatsoever to this transaction of purchase, that also is inappropriate; because a word,- which denotes a quality (such as redness) and is found in a grammatical equation along with any other word denoting a substance that is not characterised by any quality opposed (to the quality already referred to),-expresses that quality as abiding in that (substance); and hence there is nothing wrong in such a quality being associated with the action denoted by the verb (in the sentence). Moreover, it having been established by means of the foregoing argument that the quality of redness has, according to grammar, a certain relation to the substance (i.e. to the one year old heifer), the conclusion (of the pūrvapakṣhin) was accordingly given to the effect that, since substance and quality are not (separately) capable of serving as the means for purchasing (the soma plant), it is proved by implication that they are both mutually related to one another that also is inappropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कपड़े का सफेद हिस्सा इस वाक्य में समान विभक्ति है, इसमें शुक्ल गुण विशिष्ट द्रव्य की प्रतीति होती है। और फिर जो यह कहा कि - समीपवर्ती "एकहायनी" पद के साथ "क्रय का संबंध हो सकता है "अरुणिम" पद के साथ नहीं हो सकता, सो यह भी असंगत बात है, क्योंकि - यह नियम है कि-गुण- वाची पद के साथ यदि द्रव्यवाची पद का सामानाधिकरण्य होता है और उस द्रव्य का किसी अन्य विरुद्ध गुण का संबंध नहीं होता तो सामाना - धिकरण विशिष्ट गुणवाची पद की आश्रित जो गुण बोधकता है, उसका क्रियापद से निर्विरोध समस्त्रय हो जाता है।
-</details>
 </details>
 
 ---
@@ -6133,10 +6598,18 @@ What has been further stated to the effect that, since the purchase (of the soma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And since, as shown, the quality of tawniness connects itself with its substance (the cow) on the mere basis of the form of the words,  
 it is wrong (on the part of the Pūrvapakshin to abandon this natural connexion and) to establish their connexion on the ground of their being otherwise incapable of serving as means of the purchase.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपर्युक्त नियमानुसार सिद्धान्तत " अरुणिमा" शब्द का अन्वय सिद्ध हो जाने पर भी, द्रव्य और गुण दोनों का ऋय साधनता में समन्वय न मान, अर्थात् परस्पर समन्वय की बात सिद्ध हो जाने पर भी, यह असंभावना बनी रहे, यह भी प्रसंगत बात है [ निर्णयपूर्वक सिद्ध हो जाने पर भी यह कहते रहें कि - द्रव्य और गुण का क्रय साधन में समन्वय नहीं हो सकता, यह हठवाद मात्र है ] उपर्युक्त बात ही यथार्थ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6153,11 +6626,6 @@ it is wrong (on the part of the Pūrvapakshin to abandon this natural connexion 
 
 तदयुक्तम् शाब्दान्वय-सिद्धेर् इत्यर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपर्युक्त नियमानुसार सिद्धान्तत " अरुणिमा" शब्द का अन्वय सिद्ध हो जाने पर भी, द्रव्य और गुण दोनों का ऋय साधनता में समन्वय न मान, अर्थात् परस्पर समन्वय की बात सिद्ध हो जाने पर भी, यह असंभावना बनी रहे, यह भी प्रसंगत बात है [ निर्णयपूर्वक सिद्ध हो जाने पर भी यह कहते रहें कि - द्रव्य और गुण का क्रय साधन में समन्वय नहीं हो सकता, यह हठवाद मात्र है ] उपर्युक्त बात ही यथार्थ है।
-</details>
 </details>
 
 ---
@@ -6169,9 +6637,19 @@ it is wrong (on the part of the Pūrvapakshin to abandon this natural connexion 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this confirms our contention, viz. that the co-ordination of 'thou' and 'that' must be understood to express oneness, without, at the same time, there being given up the different attributes denoted by the two words.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore the meaning of this (Purva-Mimamsa aphorism) is nothing other than what has been given above (by us).
+
+Accordingly, in the grammatical equation-That thou art' and in others like it, the teaching of oneness has to be brought out without giving up, even in the least, the qualifications denoted by both the words ('That' and 'thou').
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6200,13 +6678,6 @@ All this confirms our contention, viz. that the co-ordination of 'thou' and 'tha
 अत इमौ पूर्व-पक्षराद्धान्तौ, अतिदुस्स्थतया, सूत्र-काराभिमताविति वक्तुम् अयुक्तम् ।  
 अतो ऽस्याधिकरणस्य यथोक्ताव् एव पूर्व-पक्षराद्धान्तौ सूत्र-काराभिमतौ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore the meaning of this (Purva-Mimamsa aphorism) is nothing other than what has been given above (by us).
-
-Accordingly, in the grammatical equation-That thou art' and in others like it, the teaching of oneness has to be brought out without giving up, even in the least, the qualifications denoted by both the words ('That' and 'thou').
-</details>
 </details>
 
 ### "तत् त्वम् असी"त्यत्र विशेषणात्यागः
@@ -6219,9 +6690,17 @@ Accordingly, in the grammatical equation-That thou art' and in others like it, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This however is not feasible for those who do not admit a highest Self
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But this is not possible for him who does not admit the Highest Self (or the Brahman) to be hostile to all that is evil, to form the only abode of all the innumerable auspicious qualities, and to be a separate Being from the intelligent individual soul, which is capable of existing both in the pure and in the impure condition and is subject to endless miseries superimposed by the beginningless ignorance (or avidya).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6235,11 +6714,6 @@ This however is not feasible for those who do not admit a highest Self
 ततः किं प्रस्तुत-सामानाधिकरण्यस्येत्यत्राह तस्मादिति ।  
 तस्मात् सामानाधिकरण्यस्य अनेक-विशेषण-विशिष्टैकार्थ-परत्वस्य लोक-वेद-सिद्धत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But this is not possible for him who does not admit the Highest Self (or the Brahman) to be hostile to all that is evil, to form the only abode of all the innumerable auspicious qualities, and to be a separate Being from the intelligent individual soul, which is capable of existing both in the pure and in the impure condition and is subject to endless miseries superimposed by the beginningless ignorance (or avidya).
-</details>
 </details>
 
 ---
@@ -6252,9 +6726,17 @@ But this is not possible for him who does not admit the Highest Self (or the Bra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 free from all imperfection and endowed with all perfections, and different from that intelligent soul which is conditioned by Nescience, involved in endless suffering and undergoing alternate states of purity and impurity.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी प्रकार " तत्त्वमसि' इत्यादि सामानाधिकरण्यबोधक वाक्य के दो पदों में जो विशेषण भाव निहित है, उस भाव को साथ में रखते हुए, विशेषण द्वारा ही, एकत्व के प्रतिपादन का समर्थन करना चाहिए। किन्तु अनादि अविद्या से आवृत, अपार दुःख भागी, शुद्ध अशुद्ध अवस्था वाले, चेतन जीव से पृथक् परमात्मा को हीनता रहित अत्युत्कृष्ट अनंत कल्याण गुणों का आश्रय न माना जाय यह असंभव बात है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6276,11 +6758,6 @@ free from all imperfection and endowed with all perfections, and different from 
 स्वेतर-वैलक्षण्यं तृणादेर् अप्य् अस्तीति तद्-व्यावृत्त्य्-अर्थम् उभय-लिङ्गत्वेन वैषम्यम् उक्तम् अशेषेत्यादिना ।  
 निर्विशेष-वादिना इत्य् एतावता पर्याप्तत्वे ऽपि स्व-पक्ष-मनभ्युपगच्छतो दूषण-वचनं कुदृष्टि-पक्ष-त्रये ऽपि दूषण-साम्यज्ञापनार्थम् ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी प्रकार " तत्त्वमसि' इत्यादि सामानाधिकरण्यबोधक वाक्य के दो पदों में जो विशेषण भाव निहित है, उस भाव को साथ में रखते हुए, विशेषण द्वारा ही, एकत्व के प्रतिपादन का समर्थन करना चाहिए। किन्तु अनादि अविद्या से आवृत, अपार दुःख भागी, शुद्ध अशुद्ध अवस्था वाले, चेतन जीव से पृथक् परमात्मा को हीनता रहित अत्युत्कृष्ट अनंत कल्याण गुणों का आश्रय न माना जाय यह असंभव बात है।
-</details>
 </details>
 
 ---
@@ -6296,9 +6773,22 @@ free from all imperfection and endowed with all perfections, and different from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, even if such a highest Self be acknowledged, it would have to be admitted that the sentence aims at conveying the oneness of that which is distinguished by the different attributes denoted by the words co-ordinated, and from this it follows that the highest Self participates in all the suffering expressed by the word 'thou'!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Since it has to be accepted that the words used in a grammatical equation are intended to denote the oneness of that thing which is characterised by such attributes as are given (therein), it may be said that, even when one admits (the Highest Self as described above), the association with all those evils that belong to what is denoted by the word 'thou' will tend to affect the Highest Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि यदि ऐसा मानने पर भी, समानाधिकरण पदों के समस्त विशेषण विशिष्ट पदार्थों की एकता होने से, "त्वं" पदवाची जीवात्मा के संपूर्ण दोष परमात्मा में भी प्रसक्त हो जायेंगे ? नहीं "त्वं" पद से भी, जीवान्तर्यामी परमात्मा ही मान लें तो, दोष प्रसक्ति का प्रश्न ही नहीं उठेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6310,16 +6800,6 @@ But, an objection is raised, even if such a highest Self be acknowledged, it wou
 
 तच्छब्दावगत-विशेषणाभ्युपगमवत् त्वं-शब्दावगत-विशेषणम् अभ्युपगन्तव्यम्;  
 तथा सति ब्रह्मणो दुःखित्वादि-प्रसङ्ग इति शङ्कते अभ्युपगच्छतो ऽपीत्यादिना ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Since it has to be accepted that the words used in a grammatical equation are intended to denote the oneness of that thing which is characterised by such attributes as are given (therein), it may be said that, even when one admits (the Highest Self as described above), the association with all those evils that belong to what is denoted by the word 'thou' will tend to affect the Highest Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि यदि ऐसा मानने पर भी, समानाधिकरण पदों के समस्त विशेषण विशिष्ट पदार्थों की एकता होने से, "त्वं" पदवाची जीवात्मा के संपूर्ण दोष परमात्मा में भी प्रसक्त हो जायेंगे ? नहीं "त्वं" पद से भी, जीवान्तर्यामी परमात्मा ही मान लें तो, दोष प्रसक्ति का प्रश्न ही नहीं उठेगा।
 </details>
 </details>
 
@@ -6333,9 +6813,17 @@ Since it has to be accepted that the words used in a grammatical equation are in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is not so, we reply; since the word 'thou' also denotes the highest Self, viz. in so far as it is the inner Ruler (antaryāmin) of all souls.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it is replied that it is not (right to say) so; because, by means of the word 'thou' also, it is the Highest Self alone that is denoted as forming the internal ruler of the individual selves.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6395,11 +6883,6 @@ This is not so, we reply; since the word 'thou' also denotes the highest Self, v
 
 इत्य् आदिभिर् ऐकार्थ्यात् ;जाताविति व्याख्यातं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it is replied that it is not (right to say) so; because, by means of the word 'thou' also, it is the Highest Self alone that is denoted as forming the internal ruler of the individual selves.
-</details>
 </details>
 
 #### अनुप्रवेशादि
@@ -6421,9 +6904,22 @@ But it is replied that it is not (right to say) so; because, by means of the wor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The connected meaning of the text is as follows. That which is denoted as 'Being,' i.e. the highest Brahman which is the cause of all, free from all shadow of imperfection, &c., resolved 'to be many'; it thereupon sent forth the entire world, consisting of fire, water, &c. introduced, in this world so sent forth, the whole mass of individual souls into different bodies divine, human, &c., corresponding to the desert of each soul – the souls thus constituting the Self of the bodies; and finally, itself entering according to its wish into these souls – so as to constitute their inner Self – evolved in all these aggregates, names and forms,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this: The Highest Brahman-who is denoted by the word Sat (or Existence), who is devoid of even the smallest taint of all that is evil, who possesses, together with the quality of willing the truth, the whole collection of innumerable auspicious qualities unsurpassed in excellence, and who forms the cause of all things,-willed to the effect 'May I become many'; then He created in order the whole world consisting of (the elements of) fire, water, earth, and of such other things; then, in that world existing in the form of the wonderful material configurations known as gods, &c., He caused the whole series of intelligent individual souls to enter into such material embodiments as were suited to their own respective karmas so that they might (severally) constitute the self (of those embodiments); then He Himself, wholly of His own accord, entered into the individual selves so as to form their internal Self; and then He introduced the differentiation of names and forms among the material embodiments which are known as gods, &c., and which, being of this nature, are composite and include Him also within themselves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि- समस्त दोषों से रहित अवधि और संख्या रहित, सर्वाधिक, सत्य संकल्प इत्यादि कल्याणमय गुणों से युक्त, सर्व- कारण वह ब्रह्म "सत्" शब्द से संबोधित किये गए हैं, उन्होंने 'एक से अनेक हो जाऊँ" इस संकल्प से तेज जल आदि समस्त जगत की सृष्टि करके, देवता आदि विभिन्न रूपों वाले शरीरों में, चेतन जीवों के गुण- कर्मानुसार आत्मा रूप से प्रविष्ट कराके स्वयं ही स्वेच्छा से, जीवों में अन्तर्यामी रूप से स्थित होकर देवता आदि जीवों और स्वयं अपने भी नागरूप को व्यक्त किया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6448,16 +6944,6 @@ The connected meaning of the text is as follows. That which is denoted as 'Being
 "नामरूपे व्याकरोत्" इत्युक्ते नाम-रूप-व्याकरणस्य परमात्म-पर्यन्तत्वस्यास्फुटत्वात् तत् विशदयति एवमिति ।  
 पूर्वं ल्यबन्त-निर्दिष्टानां क्रियाणां क्रम-विवक्षा-राहित्यं चानेन प्रदर्श्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this: The Highest Brahman-who is denoted by the word Sat (or Existence), who is devoid of even the smallest taint of all that is evil, who possesses, together with the quality of willing the truth, the whole collection of innumerable auspicious qualities unsurpassed in excellence, and who forms the cause of all things,-willed to the effect 'May I become many'; then He created in order the whole world consisting of (the elements of) fire, water, earth, and of such other things; then, in that world existing in the form of the wonderful material configurations known as gods, &c., He caused the whole series of intelligent individual souls to enter into such material embodiments as were suited to their own respective karmas so that they might (severally) constitute the self (of those embodiments); then He Himself, wholly of His own accord, entered into the individual selves so as to form their internal Self; and then He introduced the differentiation of names and forms among the material embodiments which are known as gods, &c., and which, being of this nature, are composite and include Him also within themselves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि- समस्त दोषों से रहित अवधि और संख्या रहित, सर्वाधिक, सत्य संकल्प इत्यादि कल्याणमय गुणों से युक्त, सर्व- कारण वह ब्रह्म "सत्" शब्द से संबोधित किये गए हैं, उन्होंने 'एक से अनेक हो जाऊँ" इस संकल्प से तेज जल आदि समस्त जगत की सृष्टि करके, देवता आदि विभिन्न रूपों वाले शरीरों में, चेतन जीवों के गुण- कर्मानुसार आत्मा रूप से प्रविष्ट कराके स्वयं ही स्वेच्छा से, जीवों में अन्तर्यामी रूप से स्थित होकर देवता आदि जीवों और स्वयं अपने भी नागरूप को व्यक्त किया।
-</details>
 </details>
 
 ---
@@ -6470,9 +6956,17 @@ What is said is this: The Highest Brahman-who is denoted by the word Sat (or Exi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. rendered each aggregate something substantial (vastu) and capable of being denoted by a word.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that He caused the composite mass, which is altogether of this nature, to assume the character of a thing and also to become capable of being denoted by words.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6491,11 +6985,6 @@ i.e. rendered each aggregate something substantial (vastu) and capable of being 
 
 शरीरिशरीर-रूप-सङ्घातस्येत्यर्थः । वस्तुत्वम् देवादि-वस्तुत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that He caused the composite mass, which is altogether of this nature, to assume the character of a thing and also to become capable of being denoted by words.
-</details>
 </details>
 
 ---
@@ -6508,9 +6997,23 @@ The meaning is that He caused the composite mass, which is altogether of this na
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Let me enter into these beings with this living Self (jīvena ātmana) [means 'with this living me,' and] this shows the living Self, i.e. the individual soul to have Brahman for its Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage-379"(Entering along) with this individual self which is (also) the same as Myself', the expression -with this individual self which is also the same as Myself',-shows that the individual self has the Brahman for his Self. And it is made out that the individual self has the Brahman for his Self for the reason that the Brahman has entered into this individual self so. as to constitute his Self; because in the context in which the passage 380-"He created all this, whatever there is. Having created it, He entered into that same thing. Having entered into it, He became the sat and the tyat."381-occurs, the two things, namely, the intelligent thing and the non-intelligent thing, which are denoted by the expression 'all this', are separately pointed out by means of the words sat and tyat, as also by means of the words vijana and avijñāna; and then the Brahman is spoken of as entering even into the intelligent thing (viz. the individual self).
+
+> **Note 379:** Vide Chhānd. Up. VI. 3. 2.
+
+> **Note 380:** Vide Taitt. Up. II. 6. [ The continuation of this passage is as follows:-"He became the Nirukta or the defined and the Anirukta or the undefined, the Nilayana or what has a home and the Anilayana or the homeless, the Vijnana or the intelligent thing and the Avijñana or the nonintelligent thing, &c."
+
+> **Note 381:** Vide supra n. 183.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6525,17 +7028,6 @@ The meaning is that He caused the composite mass, which is altogether of this na
 आत्म-शब्दस्यास्मद्वाचित्वे सति हि ब्रह्मात्मकत्वं दर्शितं भवति ।
 
 स्वरूपैक्य-शङ्कां व्युदस्यति ब्रह्मात्मकत्वं चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage-379"(Entering along) with this individual self which is (also) the same as Myself', the expression -with this individual self which is also the same as Myself',-shows that the individual self has the Brahman for his Self. And it is made out that the individual self has the Brahman for his Self for the reason that the Brahman has entered into this individual self so. as to constitute his Self; because in the context in which the passage 380-"He created all this, whatever there is. Having created it, He entered into that same thing. Having entered into it, He became the sat and the tyat."381-occurs, the two things, namely, the intelligent thing and the non-intelligent thing, which are denoted by the expression 'all this', are separately pointed out by means of the words sat and tyat, as also by means of the words vijana and avijñāna; and then the Brahman is spoken of as entering even into the intelligent thing (viz. the individual self).
-
-> **Note 379:** Vide Chhānd. Up. VI. 3. 2.
-
-> **Note 380:** Vide Taitt. Up. II. 6. [ The continuation of this passage is as follows:-"He became the Nirukta or the defined and the Anirukta or the undefined, the Nilayana or what has a home and the Anilayana or the homeless, the Vijnana or the intelligent thing and the Avijñana or the nonintelligent thing, &c."
-
-> **Note 381:** Vide supra n. 183.
 </details>
 </details>
 
@@ -6563,9 +7055,17 @@ In the passage-379"(Entering along) with this individual self which is (also) th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that this having Brahman for its Self means Brahman's being the inner Self of the soul (i.e. the Self inside the soul, but not identical with it), Scripture declares by saying that Brahman entered into it. This is clearly stated in the passage Taitt. Up. II, 6, 'He sent forth all this, whatever there is. Having sent forth he entered into it. Having entered it he became _sat_ and _tyat_.' For here 'all this' comprises beings intelligent as well as non-intelligent, which afterwards are distinguished as _sat_ and _tyat_, as knowledge (vijñāna) and non-knowledge. Brahman is thus said to enter into intelligent beings also.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् जड़ चेतन और ईश्वरात्मक जगत् समष्टि की सत्ता की वस्तुता और शब्दवाच्यता का संपादन किया। ' इस जीवात्म रूप में अपने को ही" इत्यादि श्रीतवाक्य में भी जीव का ब्रह्मात्मभाव दिखलाया गया है। जीवान्तरात्मा के रूप में ब्रह्म के अनु- प्रवेश से ही जीव के ब्रह्मात्म भाव का स्पष्ट ज्ञान होता है। जैसा कि- श्रीतवाक्यों से भी स्पष्ट है-'सृष्टि करके वे उसी में प्रविष्ट हो गए" " प्रविष्ट होकर वे सत् और त्यत् हो गए" इत्यादि। यहाँ "इदं सर्वम् " का तात्पर्य जड चेतन दोनों से है। सत् और स्यत् शब्द से भी विज्ञान और अविज्ञान के भेद को बतला कर चिद् (जीव) में ब्रह्म के अनुप्रवेश का स्पष्ट उल्लेख किया गया है। इससे ज्ञात होता है कि नाम रूप के बोधक सारे शब्द, अचित् जीवविशिष्ट परमात्मा के बोधक हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6576,11 +7076,6 @@ And that this having Brahman for its Self means Brahman's being the inner Self o
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 इदं सर्वम् इति निर्दिष्टं चेतनाचेतनवस्तु-द्वयम् इति । अत्र सर्व-शब्दस्यासङ्कोचो ऽभिप्रेतः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् जड़ चेतन और ईश्वरात्मक जगत् समष्टि की सत्ता की वस्तुता और शब्दवाच्यता का संपादन किया। ' इस जीवात्म रूप में अपने को ही" इत्यादि श्रीतवाक्य में भी जीव का ब्रह्मात्मभाव दिखलाया गया है। जीवान्तरात्मा के रूप में ब्रह्म के अनु- प्रवेश से ही जीव के ब्रह्मात्म भाव का स्पष्ट ज्ञान होता है। जैसा कि- श्रीतवाक्यों से भी स्पष्ट है-'सृष्टि करके वे उसी में प्रविष्ट हो गए" " प्रविष्ट होकर वे सत् और त्यत् हो गए" इत्यादि। यहाँ "इदं सर्वम् " का तात्पर्य जड चेतन दोनों से है। सत् और स्यत् शब्द से भी विज्ञान और अविज्ञान के भेद को बतला कर चिद् (जीव) में ब्रह्म के अनुप्रवेश का स्पष्ट उल्लेख किया गया है। इससे ज्ञात होता है कि नाम रूप के बोधक सारे शब्द, अचित् जीवविशिष्ट परमात्मा के बोधक हैं।
 </details>
 </details>
 
@@ -6597,19 +7092,22 @@ And that this having Brahman for its Self means Brahman's being the inner Self o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence, owing to this evolution of names and forms, all words denote the highest Self distinguished by non-intelligent matter and intelligent souls.--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore it has to be understood that, owing to the differentiation of names and forms having taken place in this manner, all significant words denote the Highest Self as associated with the non-intelligent thing (matter) and with the (intelligent) individual self.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत एव नामरूपव्याकरणात्सर्वे वाचकाश्शब्दा अचिज्जीवविशिष्टपरमात्मवाचिन इत्यवगतम् – इति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore it has to be understood that, owing to the differentiation of names and forms having taken place in this manner, all significant words denote the Highest Self as associated with the non-intelligent thing (matter) and with the (intelligent) individual self.
 </details>
 </details>
 
@@ -6624,9 +7122,22 @@ Therefore it has to be understood that, owing to the differentiation of names an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Another text, viz. Cḥ. Up. VI, 8, 7,'All this has its Self in that,' denotes by 'all this' the entire world inclusive of intelligent souls, and says that of this world that (i.e. Brahman) is the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, by means of the passage-"All this has That for its Self."—[Chhānd. Up. VI. 8. 7.], the world which is associated with the intelligent things (or the individual selves) is (first) pointed out as 'all this', and then it is declared that He, (the Lord), is the Self thereof. And since the Brahman forms in this manner the Self of all the intelligent things and the non-intelligent things, the whole world together with all the intelligent individual selves forms His body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अधिक क्या - "यह सब ब्रह्मात्मक है" इस वाक्य से चेतन मिश्रित प्रपंच जगत को " इदं सर्वम्" द्वारा बतलाकर "वही इसका आत्मा है" ऐसा ब्रह्मात्मभाव का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6656,16 +7167,6 @@ Another text, viz. Cḥ. Up. VI, 8, 7,'All this has its Self in that,' denotes b
 सर्व-शब्दानां परमात्म-पर्यन्तत्वे मानं दर्शितम् ।  
 देह-वाचि-शब्देष्वाकृति-नय-सञ्चारणेन परमात्म-पर्यन्तत्वमुपपादयिष्यन् शरीरत्वाक्षेपकं वाक्यं दर्शयति किञ्चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, by means of the passage-"All this has That for its Self."—[Chhānd. Up. VI. 8. 7.], the world which is associated with the intelligent things (or the individual selves) is (first) pointed out as 'all this', and then it is declared that He, (the Lord), is the Self thereof. And since the Brahman forms in this manner the Self of all the intelligent things and the non-intelligent things, the whole world together with all the intelligent individual selves forms His body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अधिक क्या - "यह सब ब्रह्मात्मक है" इस वाक्य से चेतन मिश्रित प्रपंच जगत को " इदं सर्वम्" द्वारा बतलाकर "वही इसका आत्मा है" ऐसा ब्रह्मात्मभाव का प्रतिपादन किया गया है।
-</details>
 </details>
 
 ---
@@ -6679,9 +7180,12 @@ Moreover, by means of the passage-"All this has That for its Self."—[Chhānd. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman thus being the Self with regard to the whole universe of matter and souls, the universe inclusive of intelligent souls is the body of Brahman.--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6707,9 +7211,12 @@ Brahman thus being the Self with regard to the whole universe of matter and soul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Other scriptural texts teach the same doctrine; cp. 'Entered within, the ruler of beings, the Self of all' (Taitt.Ār. III, 24);
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6754,17 +7261,14 @@ Other scriptural texts teach the same doctrine; cp. 'Entered within, the ruler o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who dwelling in the earth is within the earth – whose body is the earth,' &c., up to 'he who dwelling within the Self is within the Self, whom the Self does not know, of whom the Self is the body, who rules the Self from within, he is thy Self, the Ruler within, the Immortal' (Br̥. Up. III, 7, 3-22; Mādhyand. Sā.);
 </details>
 
-<details><summary>मूलम्</summary>
-
-यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद। यस्य पृथिवी शरीरम्। यः पृथिवीमन्तरो यमयति। स त आत्माऽन्तर्याम्यमृतः (बृ.५.७.३) इति प्रारभ्य य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्याऽत्मा शरीरम्। य आत्मानमन्तरो यमयति। स त आत्माऽन्तर्याम्यमृतः (बृह.५.७.३) इत्यादि
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And to this effect there are these other scriptural passages:-"He, who has entered within, is the ruler of all things that are born, and (He) is the Self of all."-—[Taitt. Ar. III. 24.]; " He who, dwelling in the earth, is within the earth, whom the earth does not know, whose body is the earth, and who internally rules the earth, He is thy internal ruler and immortal Self...... He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, and who internally rules the self,-He is thy internal ruler and immortal Self." [Madh. Bṛih. Up. III. 7. 3 to 22.]; "He who is moving within the earth, whose body is the earth,......He who is moving within the waters, whose body is the waters..................He who is moving within the akshara, whose body is the akshara,382 whom the akshara does not know.........He is the internal Self of all beings, He is devoid of all sins, He is the Divine Lord, He is the one Nārāyaṇa." [Sub. Up. VII. 1.]. These and other passages first point out that the whole world together with the intelligent individual selves constitutes His body, and then they teach that the Highest Self forms the Self of that (world). Therefore those words also, which denote the intelligent things (or the individual selves), denote the Highest Self alone who forms the Self also of the intelligent things and has these intelligent things for His body; in the same manner in which those words which denote the non-intelligent configurated material masses known as gods, &c., denote only those individual selves who have those particular masses of matter for their bodies.
 
@@ -6774,6 +7278,12 @@ And to this effect there are these other scriptural passages:-"He, who has enter
 <details><summary>ललित-कृष्णः</summary>
 
 इस प्रकार सारा चेतन अचेतन जगत ब्रह्मात्मक होने से सचेतन है और उस ब्रह्म का शरीर है। तथा अन्य श्रौत वाक्य भी ' वही जन समूह के अन्तस्थ शासक और सर्वात्मा हैं, जो कि पृथिवी में अन्तर्यामी रूप से नियमन करते हैं, पृथिवी उन्हें नहीं जानती पृथिवी उनका शरीर है, वही अमृत स्वरूप परमात्मा तुम्हारे अन्तर्यामी हैं" "जो आत्मा में विराजते हैं, आत्मा से भिन्न हैं, आत्मा उन्हें नहीं जानता, आत्मा ही उनका शरीर है, जो अन्तर्यामी रूप से आत्मा का संयमन करते हैं, वही अमृत स्वरूप, तुम्हारे अन्तर्यामी आत्मा है। " तथा - 'जो पृथिवी में संचरण करते हैं, पृथिवी उनका शरीर है, जो जल में संचरण करते हैं, जल उनका शरीर है" "जो अक्षर (जीव) में संचरण करते हैं, अक्षर ही उनका शरीर है, बक्षर जिन्हें नहीं जानता, वह नारायण ही सब भूतों के अंतरात्मा, निष्पाप, अलौकिक, द्योतमान एक और अद्वितीय है" इत्यादि - सचेतन जगत को उनका शरीर बतलाकर उस जगत के आत्म स्वरूप परमात्मा का उपदेश दिया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यः पृथिव्यां तिष्ठन् पृथिव्या अन्तरो यं पृथिवी न वेद। यस्य पृथिवी शरीरम्। यः पृथिवीमन्तरो यमयति। स त आत्माऽन्तर्याम्यमृतः (बृ.५.७.३) इति प्रारभ्य य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्याऽत्मा शरीरम्। य आत्मानमन्तरो यमयति। स त आत्माऽन्तर्याम्यमृतः (बृह.५.७.३) इत्यादि
 </details>
 </details>
 
@@ -6800,17 +7310,14 @@ And to this effect there are these other scriptural passages:-"He, who has enter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who moves within the earth, of whom the earth is the body, &c.--who moves within the Imperishable, of whom the Imperishable is the body, whom the Imperishable does not know; he the inward ruler of all beings, free from evil, the divine, the one god, Nārayaṇa' (Subā. Up. VII). All these texts declare that the world inclusive of intelligent souls is the body of the highest Self, and the latter the Self of everything.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-यः पृथिवीमन्तरे सञ्चरन् यस्य पृथिवी शरीरम्। योऽपामन्तरे सञ्चरन् यस्यापश्शरीरम् इत्यारभ्य योऽक्षरमन्तरे सञ्चरन् यस्याक्षरं शरीरम् । यमक्षरं न वेद। एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः (सुबाल.७) इत्यादीनि सचेतनं जगत् तस्य शरीरत्वेन निर्दिश्य तस्यात्मत्वेन परमात्मानमुपदिशन्ति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (To illustrate this) there are the following and other (examples)" The four who perform the sacrifice known as the panchadasarātra acquire god-hood."383
 
@@ -6820,6 +7327,12 @@ And to this effect there are these other scriptural passages:-"He, who has enter
 <details><summary>ललित-कृष्णः</summary>
 
 अचेतन वाचक शब्द समूह भी, चेतन शरीर बारी तथा चेतन के भी आत्मभत परमात्मा के ही, अभिधायक हैं। जैसे कि- "पंद्रह दिन के अनुष्ठान से चारो देवत्व प्राप्त करते हैं" अर्थात् देवता होते हैं। इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यः पृथिवीमन्तरे सञ्चरन् यस्य पृथिवी शरीरम्। योऽपामन्तरे सञ्चरन् यस्यापश्शरीरम् इत्यारभ्य योऽक्षरमन्तरे सञ्चरन् यस्याक्षरं शरीरम् । यमक्षरं न वेद। एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः (सुबाल.७) इत्यादीनि सचेतनं जगत् तस्य शरीरत्वेन निर्दिश्य तस्यात्मत्वेन परमात्मानमुपदिशन्ति ॥
 </details>
 </details>
 
@@ -6833,9 +7346,12 @@ And to this effect there are these other scriptural passages:-"He, who has enter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence those words also that denote intelligent souls designate the highest Self as having intelligent souls for his body and constituting the Self of them;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6866,9 +7382,17 @@ Hence those words also that denote intelligent souls designate the highest Self 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in the same way as words denoting non-sentient masses of matter, such as the bodies of gods, men, &c., designate the individual souls to which those bodies belong.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that they become gods.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6890,11 +7414,6 @@ in the same way as words denoting non-sentient masses of matter, such as the bod
 
 अतो भाव-प्रत्ययान्तत्वं प्रकृति-भूत-देवशब्दस्य शरीरिपर्यन्तत्व-ज्ञापकमित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that they become gods.
-</details>
 </details>
 
 ---
@@ -6910,9 +7429,22 @@ The meaning is that they become gods.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the body stands towards the embodied soul in the relation of a mode (prakāra); and as words denoting a mode accomplish their full function only in denoting the thing to which the mode belongs, we must admit an analogous comprehensiveness of meaning for those words which denote a body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of words which denote material embodiments, it is right (to say) that they also include in their import that which is the embodied; because a material embodiment possesses, in relation to the embodied, the character of being a mode (thereof); and because also those words which denote modes include in their import the things which are the possessors of those modes.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शरीर शरीरी का एक ही प्रकार है अत प्रकार वाचक शब्द का प्रकारी में ही पर्यवसित होना स्वाभाविक है, इसलिए शरीर वाचक शब्दों का शरीरी में ही पर्यवसान होना चाहिए। “यह ऐसा है" इस वाक्य में "ऐसा है" यह वाक्यांश वस्तु के प्रकार का ही बोधक है। प्रकार वस्तुसापेक्ष होता है। वस्तु की प्रतीति, प्रकार अपेक्षित होती है, इसलिए वस्तु में उसके प्रकारवाची शब्द का पर्यवसान स्वाभाविक ही है, उसका प्रतिपादक शब्द भी उसी में पर्यवसित हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6925,16 +7457,6 @@ For the body stands towards the embodied soul in the relation of a mode (prakār
 शरीर-वाचि-पदानां शरीरिपर्यन्त-बोधकत्वम् अपि लाक्षणिकमित्य्-अत्राह शरीरस्येति ।
 
 शरीर-वाचिनां प्रकारि-पर्यन्तत्वं जाति-गुण-वाचि-पदानाम् इव आकृत्य्-अधिकरण-न्यायसिद्धमित्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of words which denote material embodiments, it is right (to say) that they also include in their import that which is the embodied; because a material embodiment possesses, in relation to the embodied, the character of being a mode (thereof); and because also those words which denote modes include in their import the things which are the possessors of those modes.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शरीर शरीरी का एक ही प्रकार है अत प्रकार वाचक शब्द का प्रकारी में ही पर्यवसित होना स्वाभाविक है, इसलिए शरीर वाचक शब्दों का शरीरी में ही पर्यवसान होना चाहिए। “यह ऐसा है" इस वाक्य में "ऐसा है" यह वाक्यांश वस्तु के प्रकार का ही बोधक है। प्रकार वस्तुसापेक्ष होता है। वस्तु की प्रतीति, प्रकार अपेक्षित होती है, इसलिए वस्तु में उसके प्रकारवाची शब्द का पर्यवसान स्वाभाविक ही है, उसका प्रतिपादक शब्द भी उसी में पर्यवसित हो जाता है।
 </details>
 </details>
 
@@ -6949,9 +7471,12 @@ In the case of words which denote material embodiments, it is right (to say) tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, when a thing is apprehended under the form 'this is such,' the element apprehended as 'such' is what constitutes a mode;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6977,9 +7502,22 @@ For, when a thing is apprehended under the form 'this is such,' the element appr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 now as this element is relative to the thing, the idea of it is also relative to the thing, and finds its accomplishment in the thing only; hence the word also which expresses the mode finds its accomplishment in the thing.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed what is meant by a mode is that aspect, which is made out to be of a particular nature, and which is in relation to the thing that is denoted, when it is said "This thing is of this nature." That (mode) is necessarily dependent upon that thing; hence, the knowledge of that (mode) is necessarily dependent upon that (thing); consequently, it is proper (for that mode) to include (within its significance) that very thing. Accordingly, even the word which denotes that (mode) includes that (thing) in its import.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"गो- मनुष्य अश्व" इत्यादि प्रकारभूत, आकृतिवाचक, प्रकारी के देहपिण्ड के अर्थ में पर्यवसित शब्द, उन शरीरों में जो चेतनता है उसके प्रकार का बोध कराते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6990,16 +7528,6 @@ now as this element is relative to the thing, the idea of it is also relative to
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तद् वाचि-शब्दस्य प्रकारि-पर्यन्तत्वमुपपादयति तस्येति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed what is meant by a mode is that aspect, which is made out to be of a particular nature, and which is in relation to the thing that is denoted, when it is said "This thing is of this nature." That (mode) is necessarily dependent upon that thing; hence, the knowledge of that (mode) is necessarily dependent upon that (thing); consequently, it is proper (for that mode) to include (within its significance) that very thing. Accordingly, even the word which denotes that (mode) includes that (thing) in its import.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"गो- मनुष्य अश्व" इत्यादि प्रकारभूत, आकृतिवाचक, प्रकारी के देहपिण्ड के अर्थ में पर्यवसित शब्द, उन शरीरों में जो चेतनता है उसके प्रकार का बोध कराते हैं।
 </details>
 </details>
 
@@ -7018,9 +7546,22 @@ Indeed what is meant by a mode is that aspect, which is made out to be of a part
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence words such as 'cow', 'horse, 'man', which denote a mode, viz. a species, comprise in their meaning also that mass of matter which exhibits the characteristics of the species, and as that mass of matter constitutes the body and therefore is a mode of a soul, and as that soul again, so embodied, is a mode of the highest Self; it follows that all these words extend in their signification up to the highest Self. The meaning of all words then is the highest Self, and hence their co-ordination with words directly denoting that highest Self is a primary (not merely 'implied') one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is for this very reason that ox, horse, man, and other such words, as are denotative of particular genera and are the modes of particular masses of matter, include in their import the masses of matter which are (respectively) characterised by (those) modes. And any such mass of matter, constituting the body of an intelligent individual soul, forms his mode. Similarly, even those intelligent individual souls, who have particular masses of matter for their bodies, form modes of the Highest Self. Therefore they (i.e. those words) finally include in their import the Highest Self Himself. Thus the Highest Self Himself is denoted by all words. And consequently the grammatical equation (of the word 'That'), with the word ('thou'), which (so) denotes the Highest Self, has certainly a primary and natural significance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह देह विशिष्ट चेतन परमात्मा का प्रकार मात्र है, इसलिए शब्दों के अर्थों का पर्यवसान उस परमात्मा में ही है। सभी शब्दों का वाच्यार्य परमात्मा ही है। इस प्रकार परमात्मवाची शब्दों के साथ जो सामाधिकरण्य है, वह मुख्य ही है (गौरा नहीं)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7070,16 +7611,6 @@ Hence words such as 'cow', 'horse, 'man', which denote a mode, viz. a species, c
 
 यद्वा पर्यवस्यन्तः पर्यवस्थातुं प्रवृत्ता इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is for this very reason that ox, horse, man, and other such words, as are denotative of particular genera and are the modes of particular masses of matter, include in their import the masses of matter which are (respectively) characterised by (those) modes. And any such mass of matter, constituting the body of an intelligent individual soul, forms his mode. Similarly, even those intelligent individual souls, who have particular masses of matter for their bodies, form modes of the Highest Self. Therefore they (i.e. those words) finally include in their import the Highest Self Himself. Thus the Highest Self Himself is denoted by all words. And consequently the grammatical equation (of the word 'That'), with the word ('thou'), which (so) denotes the Highest Self, has certainly a primary and natural significance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह देह विशिष्ट चेतन परमात्मा का प्रकार मात्र है, इसलिए शब्दों के अर्थों का पर्यवसान उस परमात्मा में ही है। सभी शब्दों का वाच्यार्य परमात्मा ही है। इस प्रकार परमात्मवाची शब्दों के साथ जो सामाधिकरण्य है, वह मुख्य ही है (गौरा नहीं)
-</details>
 </details>
 
 #### द्रव्यस्य द्रव्य-प्रकारत्वेऽपि
@@ -7096,9 +7627,26 @@ It is for this very reason that ox, horse, man, and other such words, as are den
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, we indeed observe that words denoting species or qualities stand in co-ordination to words denoting substances, 'the ox is short-horned,' 'the sugar is white'; but where substances appear as the modes of other substances we find that formative affixes are used, 'the man is daṇḍin, kuṇḍalin' (bearing a stick; wearing earrings).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said (here) thus:-It is only such words as denote genera and qualities that are seen to be grammatically equated with words denoting substances; as, in the instances, The ox is broken-horned','The candied sugar is white'. And in the case of such substances as form the modes of other substances, the affix having the force of matup 384 is seen to be applied to them (when they are used in grammatical equations); as in the instances of dandin (or one who is the possessor of a stick) and kundalin (or one who is the wearer of an ear-ring).
+
+But it is not right to say so.
+
+> **Note 384:** This affix has the sense of possession. The affix nini also has the same signification. This is the affix used in Dandm and Kundalin.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संदेह होता है कि " षण्ड गौ, शुक्ल षण्ड" आदि वाक्यों में जाति गुणवाची (गो और शुक्ल) पदों के साथ सामानाधिकरण्य स्पष्ट दीख रहा है, किन्तु द्रव्यवाची पदों के अन्य प्रकारक द्रव्यों के साथ मत्वर्थीय प्रत्यय वाले " दण्डी - कुण्डली " ऐसे प्रयोग भी देखे जाते हैं [अर्थात् विशेषण विशेष्य के अलग-अलग होने पर तो दोनों पदों का सामानाधिकरण्य मुख्य होता ही है, परन्तु मत् प्रत्यय से निष्पन्न विशेषणविशेष्य युक्त " दण्डी कुण्डली" आदि प्रयोगों में सामानाधिकरण्य मुख्य है या गौण ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7119,20 +7667,6 @@ But, an objection is raised, we indeed observe that words denoting species or qu
 
 प्रयोग-दर्शनमविशिष्टमित्य् अभिप्रायेण द्रव्यं वेत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said (here) thus:-It is only such words as denote genera and qualities that are seen to be grammatically equated with words denoting substances; as, in the instances, The ox is broken-horned','The candied sugar is white'. And in the case of such substances as form the modes of other substances, the affix having the force of matup 384 is seen to be applied to them (when they are used in grammatical equations); as in the instances of dandin (or one who is the possessor of a stick) and kundalin (or one who is the wearer of an ear-ring).
-
-But it is not right to say so.
-
-> **Note 384:** This affix has the sense of possession. The affix nini also has the same signification. This is the affix used in Dandm and Kundalin.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संदेह होता है कि " षण्ड गौ, शुक्ल षण्ड" आदि वाक्यों में जाति गुणवाची (गो और शुक्ल) पदों के साथ सामानाधिकरण्य स्पष्ट दीख रहा है, किन्तु द्रव्यवाची पदों के अन्य प्रकारक द्रव्यों के साथ मत्वर्थीय प्रत्यय वाले " दण्डी - कुण्डली " ऐसे प्रयोग भी देखे जाते हैं [अर्थात् विशेषण विशेष्य के अलग-अलग होने पर तो दोनों पदों का सामानाधिकरण्य मुख्य होता ही है, परन्तु मत् प्रत्यय से निष्पन्न विशेषणविशेष्य युक्त " दण्डी कुण्डली" आदि प्रयोगों में सामानाधिकरण्य मुख्य है या गौण ?
-</details>
 </details>
 
 ---
@@ -7146,9 +7680,17 @@ But it is not right to say so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is not so, we reply. There is nothing to single out either species, or quality, or substance, as what determines co-ordination: co-ordination disregards such limitations.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Neither the genus, nor the quality, nor the substance,nor any single one of these can make a grammatical equation (fully) significant; because each of them may stray into the other.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7170,11 +7712,6 @@ This is not so, we reply. There is nothing to single out either species, or qual
 
 जाति-गुणयोर् अन्यतरत्वञ्च अव्याप्तमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Neither the genus, nor the quality, nor the substance,nor any single one of these can make a grammatical equation (fully) significant; because each of them may stray into the other.
-</details>
 </details>
 
 ---
@@ -7189,9 +7726,22 @@ Neither the genus, nor the quality, nor the substance,nor any single one of thes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Whenever a _thing_ (whether species, or quality, or substance) has existence as a _mode_ only – owing to its proof, existence and conception being inseparably connected with something else – the words denoting it, as they designate a substance characterised by the attribute denoted by them, appropriately enter into co-ordination with other words denoting the same substance as characterised by other attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of a thing which can exist as the mode of another thing, the existence, persistence, and realisation (of that thing) are invariably associated with this (other) thing. Hence the words which denote that (mode) possess the power of denoting the substance which is characterised by what is denoted by themselves. Consequently, it is certainly proper for them to be grammatically equated with the word which denotes that substance as characterised by an attribute different (from what they themselves denote).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+] उत्तर - बात ऐसी नहीं है अपितु जाति, गुण अथवा द्रव्य इन तीनों की एकता सामानाधिकरण्य में प्रयोजक नहीं है, क्योंकि इनमें परस्पर व्यभिचार रहता है। जिस पदार्थ की किसी अन्य प्रकार (विशेषण) से ही स्थिति ज्ञात होती है; उसकी उस प्रकार (विशेषण) से अप्रथक सिद्ध स्थिति, प्रतीति से भी अभिन्न ही रहती है [ अर्थात् उस पदार्थ की सत्ता और प्रतीति विशेषण से ही होती है ] प्रकार (विशेषण) द्वारा पदार्थ के बोधक शब्दों की अभिधेयविशिष्ट वाचकता होने से, अन्य विशिष्ट गुणों को धारण करने वाले, उसी द्रव्य के बोधक शब्दों के साथ सामानाधिकरण्य युक्ति संगत हैं, असंगत नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7213,16 +7763,6 @@ Whenever a _thing_ (whether species, or quality, or substance) has existence as 
 
 निष्कर्षक-शब्दान्यत्वे सतीति विशेषितव्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of a thing which can exist as the mode of another thing, the existence, persistence, and realisation (of that thing) are invariably associated with this (other) thing. Hence the words which denote that (mode) possess the power of denoting the substance which is characterised by what is denoted by themselves. Consequently, it is certainly proper for them to be grammatically equated with the word which denotes that substance as characterised by an attribute different (from what they themselves denote).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-] उत्तर - बात ऐसी नहीं है अपितु जाति, गुण अथवा द्रव्य इन तीनों की एकता सामानाधिकरण्य में प्रयोजक नहीं है, क्योंकि इनमें परस्पर व्यभिचार रहता है। जिस पदार्थ की किसी अन्य प्रकार (विशेषण) से ही स्थिति ज्ञात होती है; उसकी उस प्रकार (विशेषण) से अप्रथक सिद्ध स्थिति, प्रतीति से भी अभिन्न ही रहती है [ अर्थात् उस पदार्थ की सत्ता और प्रतीति विशेषण से ही होती है ] प्रकार (विशेषण) द्वारा पदार्थ के बोधक शब्दों की अभिधेयविशिष्ट वाचकता होने से, अन्य विशिष्ट गुणों को धारण करने वाले, उसी द्रव्य के बोधक शब्दों के साथ सामानाधिकरण्य युक्ति संगत हैं, असंगत नहीं।
-</details>
 </details>
 
 ---
@@ -7237,9 +7777,22 @@ In the case of a thing which can exist as the mode of another thing, the existen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where, on the other hand, a substance which is established in separation from other things and rests on itself, is assumed to stand occasionally in the relation of mode to another substance, this is appropriately expressed by the use of derived forms such as 'daṇḍin, kuṇḍalin.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Where, on the other hand, it is desired that a substance, which is capable of being realised separately and exists in itself, should form, somewhere and at some time the mode of another substance, there, the affix having the force of matup becomes applicable. Thus it (i.e. the position here maintained) is faultless.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जहाँ कभी, पृथक् सिद्ध स्वनिष्ठ द्रव्य की, अन्य द्रव्य की प्रकारता से ही प्रतीति होती है, वहाँ मत्वर्थीय प्रत्यय ही उचित अर्थ बोधक होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7256,16 +7809,6 @@ Where, on the other hand, a substance which is established in separation from ot
 मत्वर्थीय-प्रत्यय-सापेक्ष-दण्ड-कुण्डलादि-व्यावृत्तं मत्वर्थीय-प्रत्यय-निरपेक्ष-सर्व-प्रयोग-विषयानुयायि-प्रयोजकं सिद्धमिति नाव्याप्त्यादि-दोष इत्य् अर्थः ।
 
 इति निरवद्यम् इत्यनेन सहोपलम्भ-नियमादेः प्रयोजकत्व-शङ्का-परिहारादिः प्रथम-सूत्रोक्तो ऽभिप्रेतः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Where, on the other hand, it is desired that a substance, which is capable of being realised separately and exists in itself, should form, somewhere and at some time the mode of another substance, there, the affix having the force of matup becomes applicable. Thus it (i.e. the position here maintained) is faultless.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जहाँ कभी, पृथक् सिद्ध स्वनिष्ठ द्रव्य की, अन्य द्रव्य की प्रकारता से ही प्रतीति होती है, वहाँ मत्वर्थीय प्रत्यय ही उचित अर्थ बोधक होता है।
 </details>
 </details>
 
@@ -7284,9 +7827,17 @@ Where, on the other hand, it is desired that a substance, which is capable of be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence such words as 'I,' 'thou,' &c., which are different forms of appellation of the individual soul, at bottom denote the highest Self only; for the individual souls together with non-sentient matter are the body – and hence modes – of the highest Self. This entire view is condensed in the co-ordination 'Thou art that.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore the words 'T', 'thou', and others, which in themselves specially denote the individual self, signify the Highest Self Himself, owing to the individual selves also, who are associated with the non-intelligent thing (matter), forming a mode of that (Highest Self); the reason for this is that they thus constitute the body of the Highest Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7309,11 +7860,6 @@ Hence such words as 'I,' 'thou,' &c., which are different forms of appellation o
 
 तथापि तत्-संसर्गात् तत्-प्रसङ्ग इत्य् अत्राह एवञ्च सतीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore the words 'T', 'thou', and others, which in themselves specially denote the individual self, signify the Highest Self Himself, owing to the individual selves also, who are associated with the non-intelligent thing (matter), forming a mode of that (Highest Self); the reason for this is that they thus constitute the body of the Highest Self.
-</details>
 </details>
 
 ---
@@ -7331,9 +7877,22 @@ Therefore the words 'T', 'thou', and others, which in themselves specially denot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The individual soul being thus connected with the highest Self as its body, its attributes do not touch the highest Self, not any more than infancy, youth, and other attributes of the material body touch the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this (view) is summed up in the grammatical equation -"That thou art'. Such being the case, in consequence of the individual self (thus) standing in the relation of the body to the Highest Self, those peculiar attributes which belong to the individual self do not affect the Highest Self; in the same way in which childhood, youth, and other such conditions, which are associated with one's own body, do not affect the individual self. Therefore, in the grammatical equation-That thou art', the word 'That' denotes the Highest Self who is the cause of the world, who wills the truth, who is the abode of all auspicious qualities, who is devoid of even the smallest taint of all that is evil; and (the word) 'thou' also denotes that same (Supreme Self) as possessing for His body that embodied individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार अचिद् विशिष्ट जीव जो कि परमात्मा का शरीर है, वह उसकी प्रकारता ( धर्म स्वरूप ) का बोधक है, और ऐसा मानने पर अचिद् विशिष्ट जीव निर्देशक "मैं और तुम" इत्यादि संबोधन भी परमात्मा के ही बोधक हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7350,16 +7909,6 @@ The individual soul being thus connected with the highest Self as its body, its 
 अयं हेतुः प्रकरणाविरोधादीनाम् अपि साधारणः ।  
 पद-द्वयावगत-विशेषणापरित्यागेन विशेष्यैक्यात् सामानाधिकरण्यस्य मुख्यत्व-सिद्धिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this (view) is summed up in the grammatical equation -"That thou art'. Such being the case, in consequence of the individual self (thus) standing in the relation of the body to the Highest Self, those peculiar attributes which belong to the individual self do not affect the Highest Self; in the same way in which childhood, youth, and other such conditions, which are associated with one's own body, do not affect the individual self. Therefore, in the grammatical equation-That thou art', the word 'That' denotes the Highest Self who is the cause of the world, who wills the truth, who is the abode of all auspicious qualities, who is devoid of even the smallest taint of all that is evil; and (the word) 'thou' also denotes that same (Supreme Self) as possessing for His body that embodied individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार अचिद् विशिष्ट जीव जो कि परमात्मा का शरीर है, वह उसकी प्रकारता ( धर्म स्वरूप ) का बोधक है, और ऐसा मानने पर अचिद् विशिष्ट जीव निर्देशक "मैं और तुम" इत्यादि संबोधन भी परमात्मा के ही बोधक हैं।
-</details>
 </details>
 
 #### तत् त्वम् असि
@@ -7373,17 +7922,14 @@ And this (view) is summed up in the grammatical equation -"That thou art'. Such 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence, in the co-ordination 'Thou art that,' the word 'that' denotes the highest Brahman which is the cause of the world, whose purposes come true, which comprises within itself all blessed qualities, which is free from all shadow of evil;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतः तत्त्वमसि (छा.६.८.७) इति सामानाधिकरण्ये तत्पदं जगत्कारणभूतं सत्यसङ्कल्पं, सर्वकल्याणगुणाकरं, निरस्तसमस्तहेयगन्धं, परमात्मानमाचष्टे,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, the grammatical equation ('That thou art') has a primary and natural significance; there is no contradiction of the context (wherein it occurs); there is no contradiction of any one of all the scriptural passages; and even the slightest taint of ignorance (or avidya) and of other evils does not become possible in relation to the Brahman who is free from impurity and forms the only abode of auspicious qualities.
 </details>
@@ -7392,6 +7938,12 @@ Accordingly, the grammatical equation ('That thou art') has a primary and natura
 
 ऐसा ही "तत्त्वमसि' इस सामानाधिकरण्य वाक्य में भी है। ऐसा मानने से, देह स्वरूप जीव के धर्मं शरीरी परमात्मा का स्पर्श नहीं कर सकते जैसे कि बचपन, जवानी बुढापा आदि शरीरिक धर्मं जीव को स्पर्श नहीं करते।
 "तत्त्वमसि" वाक्य में "तत्" शब्द जगत के कारण सत्यसंकल्प सर्व कल्याणगुणाकर निर्दोष परमात्मा का बोधक है तथा "त्वम्" पद भी उसी जीव रूपी शरीर वाले शरीरी परमात्मा का ही बोधक है। इस प्रकार सामानाधिकरण्य निर्बाध रूप से सिद्ध हो जाता है तथा निर्दोष, सर्व कल्याण प्रवरण ब्रह्म के विषय में प्रकरण या श्रति विरोध भी नहीं होता। सामानाधिकरण्य में विशेषणीभूत जीव से परमात्मा की भिन्नता भी प्रतिपादित हो जाती है, इससे सिद्ध होता है कि विज्ञानमय जीवात्मा से भिन्न परमात्मा ही आनंदमय है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः तत्त्वमसि (छा.६.८.७) इति सामानाधिकरण्ये तत्पदं जगत्कारणभूतं सत्यसङ्कल्पं, सर्वकल्याणगुणाकरं, निरस्तसमस्तहेयगन्धं, परमात्मानमाचष्टे,
 </details>
 </details>
 
@@ -7406,9 +7958,12 @@ Accordingly, the grammatical equation ('That thou art') has a primary and natura
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while the word 'thou' denotes the same highest Self in so far as having for its body the individual souls together with their bodies. The terms co-ordinated may thus be taken in their primary senses;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7427,9 +7982,12 @@ while the word 'thou' denotes the same highest Self in so far as having for its 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 there is no contradiction either with the subject-matter of the section, or with scripture in general; and not a shadow of imperfection such as Nescience, and so on, attaches to Brahman, the blameless, the absolutely blessed.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7462,9 +8020,17 @@ there is no contradiction either with the subject-matter of the section, or with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The co-ordination with the individual soul thus proves only the difference of Brahman from the soul, which is a mere mode of Brahman; and hence we hold that different from the Self consisting of knowledge, i.e. the individual soul, is the Self consisting of bliss, i.e. the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Since the fact of (the Brahman) being grammatically equated with the individual self also imports in this manner that He is different from the individual self who forms His attribute,-therefore the Anandamaya (or He who consists of Bliss), who is the Highest Self, is different from the individual self who consists of knowledge (or understanding).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7481,11 +8047,6 @@ The co-ordination with the individual soul thus proves only the difference of Br
 उक्तम्-अर्थं परमप्रकृतेन सङ्गमयति - **इति विज्ञानमयाद्** इति । इति शब्दो हेतौ ॥
 
 पूर्वपक्षे जीवानतिरेक-साधकतयोक्तस्य जीव-सामानाधिकरण्यस्य भेदावहत्वाद् एतद् अधिकरण-साध्यमानन्दमयस्य जीवाद्-अन्यत्वं सुस्थमित्यर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Since the fact of (the Brahman) being grammatically equated with the individual self also imports in this manner that He is different from the individual self who forms His attribute,-therefore the Anandamaya (or He who consists of Bliss), who is the Highest Self, is different from the individual self who consists of knowledge (or understanding).
 </details>
 </details>
 
@@ -7505,9 +8066,24 @@ Since the fact of (the Brahman) being grammatically equated with the individual 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any force in the objection that as the Self of bliss is said to be 'sārira,' i.e. embodied-viz. in the clause 'of him the embodied Self is the same' (Taitt. Up. II, 5, 6)--it cannot be different from the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above 385 to the effect that, in the statement-"This itself is the embodied Self of that (which consists of knowledge or understanding)"—[Taitt. Up. II. 5. 1.], the anandamaya (or he who consists of bliss) is declared to be associated with a body, and that it is not thus possible for him to be other than the individual self; that is not right: because, in this context, by means of the statement-"The embodied Self of this is the same as that of the former." [Taitt. Up. II. 3. 1. II. 4. I. & II. 5. 1.], it is declared in each case that the Highest Self Himself is the embodied Self (of all).
+
+> **Note 385:** Vide the objection-statement, supra pp. 347 & 348.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहते हैं कि- "यह शरीर (जीव) ही आत्मा है" इस उदाहरण में आनन्दमय को शरीरी रूप से वर्णन किया गया है, इसलिए जीवात्मा के अतिरिक्त दूसरा शरीरी नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7523,18 +8099,6 @@ Nor is there any force in the objection that as the Self of bliss is said to be 
 
 ननु प्राणमय-पर्याय स्थ-शरीरात्म-शब्दो मनोमय-परः, मनोमय-पर्यायस्थस्तु विज्ञानमय-परः, तत् तद् अन्तर-सद्-भाव-ज्ञापन-परत्वाच् छारीरात्म-शब्दस्य;  
 अतः सर्वत्र शारीरात्मत्वं परमात्मन एवेति कथम् अवगतम् इति पृच्छति कथमिति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above 385 to the effect that, in the statement-"This itself is the embodied Self of that (which consists of knowledge or understanding)"—[Taitt. Up. II. 5. 1.], the anandamaya (or he who consists of bliss) is declared to be associated with a body, and that it is not thus possible for him to be other than the individual self; that is not right: because, in this context, by means of the statement-"The embodied Self of this is the same as that of the former." [Taitt. Up. II. 3. 1. II. 4. I. & II. 5. 1.], it is declared in each case that the Highest Self Himself is the embodied Self (of all).
-
-> **Note 385:** Vide the objection-statement, supra pp. 347 & 348.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहते हैं कि- "यह शरीर (जीव) ही आत्मा है" इस उदाहरण में आनन्दमय को शरीरी रूप से वर्णन किया गया है, इसलिए जीवात्मा के अतिरिक्त दूसरा शरीरी नहीं हो सकता।
 </details>
 </details>
 
@@ -7552,9 +8116,12 @@ What has been stated above 385 to the effect that, in the statement-"This itself
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For throughout this section the recurring clause 'of him the embodied Self is the same as of the preceding one,' refers to the highest Self, calling that the 'embodied' one.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7582,9 +8149,22 @@ For throughout this section the recurring clause 'of him the embodied Self is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The clause 'From that same Self sprang ether' (II, 1) designates the highest Brahman-which is different from the individual soul and is introduced as the highest cause of all things created – as the 'Self'; whence we conclude that all things different from it – from ether up to the Self of food constitute its body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How? Because the Highest Brahman who is other than the individual self, and who, in accordance with the scriptural statement-"From that same Self, indeed, the spatial ether came into existence."—[Taitt. Up. II. 1. 1.], is known to be the supreme cause of the whole series of created objects such as the spatial ether and other things, is (Himself) taught to be the Self;--it is (therefore) made out 'that the spatial ether and other things including the annamaya (or what is made up of food), which are all different from Him, constitute His body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह कथन युक्ति- युक्त नहीं है, क्योंकि आनन्दमय के प्रकरण में सभी जगह "यही उसका शरीर (शरीराभिमानी) आत्मा है, जो कि पूर्वतन का आत्मा है" इस प्रकार परमात्मा को ही शरीरी कहा गया है, "इस आत्मा से आकाश उत्पन्न हुआ" इस उदाहरण में सृज्यमान आकाश की तरह, आकाश से लेकर अन्नमय तक सभी पदार्थों को परमात्मा का शरीर बतलाया गया है जो कि जीव से भिन्न, परम कारण परमात्मा की आत्मरूपता का द्योतक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7611,16 +8191,6 @@ The clause 'From that same Self sprang ether' (II, 1) designates the highest Bra
 जीवस्य सृष्ट्यक्षमत्वाद्  
 आकाशादि-स्रष्टृत्वं जीव-वैलक्षण्य-साधकम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How? Because the Highest Brahman who is other than the individual self, and who, in accordance with the scriptural statement-"From that same Self, indeed, the spatial ether came into existence."—[Taitt. Up. II. 1. 1.], is known to be the supreme cause of the whole series of created objects such as the spatial ether and other things, is (Himself) taught to be the Self;--it is (therefore) made out 'that the spatial ether and other things including the annamaya (or what is made up of food), which are all different from Him, constitute His body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह कथन युक्ति- युक्त नहीं है, क्योंकि आनन्दमय के प्रकरण में सभी जगह "यही उसका शरीर (शरीराभिमानी) आत्मा है, जो कि पूर्वतन का आत्मा है" इस प्रकार परमात्मा को ही शरीरी कहा गया है, "इस आत्मा से आकाश उत्पन्न हुआ" इस उदाहरण में सृज्यमान आकाश की तरह, आकाश से लेकर अन्नमय तक सभी पदार्थों को परमात्मा का शरीर बतलाया गया है जो कि जीव से भिन्न, परम कारण परमात्मा की आत्मरूपता का द्योतक है।
-</details>
 </details>
 
 ---
@@ -7642,9 +8212,22 @@ How? Because the Highest Brahman who is other than the individual self, and who,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Subāla-upanishad moreover states quite directly that all beings constitute the body of the highest Self: 'He of whom the earth is the body, of whom water is the body, of whom fire is the body, of whom wind is the body, of whom ether is the body, of whom the Imperishable is the body, of whom Death is the body, he the inner Self of all, the divine one, the one god Nārāyaṇa.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And by means of the following passage belonging to the Subalopanishad-" (He) whose body is the earth....whose body is the waters,....whose body is the fire....whose body is the air.....whose body is the spatial ether.... whose body is the akshara....whose body is mrityu (ie. prakriti or nature),....He is the internal Self of all beings, He is devoid of all sins, He is the Divine Lord, He is the One Nārāyaṇa." [Sub. Up. VII. 1.], it is clearly stated that all the constituent principles of the universe form the body of the Highest Self. Therefore, in this very passage, namely," From that same Self, indeed, (the spatial ether came into existence) '-—[Taitt. Up. II. 1. 1.], what is made out is that the Highest Self Himself forms the embodied Self of the annamaya (or what is made up of food).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पृथिवी जिसका शरीर है, जल जिसका शरीर है तेज जिसका शरीर है, वायु जिसका शरीर है, आकाश जिसका शरीर है अक्षर (जीव ) जिसका शरीर है, मृत्यु (पंचभूत) जिसका शरीर है, ऐसे सर्वान्तर्यामी निर्दोष निष्पाप दिव्य देव एक नारायण हैं। " ऐसी सुबाल श्रुति से सभी तत्त्वों की परमात्म शरीरता स्पष्ट बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7657,16 +8240,6 @@ The Subāla-upanishad moreover states quite directly that all beings constitute 
 तस्य जीव-विलक्षणस्याऽऽत्म-शब्देनाभिधानाद् आत्म-शब्दस्य पुत्रादिवत् सप्रतियोगिकत्वात् अन्नमयादीनां परमात्म-शरीरत्वमर्थाद् अवगतम् इत्यर्थः ।
 
 शरीरत्वं कण्ठोक्तं चेत्याह यस्य पृथिवीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And by means of the following passage belonging to the Subalopanishad-" (He) whose body is the earth....whose body is the waters,....whose body is the fire....whose body is the air.....whose body is the spatial ether.... whose body is the akshara....whose body is mrityu (ie. prakriti or nature),....He is the internal Self of all beings, He is devoid of all sins, He is the Divine Lord, He is the One Nārāyaṇa." [Sub. Up. VII. 1.], it is clearly stated that all the constituent principles of the universe form the body of the Highest Self. Therefore, in this very passage, namely," From that same Self, indeed, (the spatial ether came into existence) '-—[Taitt. Up. II. 1. 1.], what is made out is that the Highest Self Himself forms the embodied Self of the annamaya (or what is made up of food).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पृथिवी जिसका शरीर है, जल जिसका शरीर है तेज जिसका शरीर है, वायु जिसका शरीर है, आकाश जिसका शरीर है अक्षर (जीव ) जिसका शरीर है, मृत्यु (पंचभूत) जिसका शरीर है, ऐसे सर्वान्तर्यामी निर्दोष निष्पाप दिव्य देव एक नारायण हैं। " ऐसी सुबाल श्रुति से सभी तत्त्वों की परमात्म शरीरता स्पष्ट बतलाई गई है।
 </details>
 </details>
 
@@ -7683,9 +8256,17 @@ And by means of the following passage belonging to the Subalopanishad-" (He) who
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this it follows that what constitutes the embodied Self of the Self of food is nothing else but the highest Self referred to in the clause 'From that same Self sprang ether.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तस्माद्वा" इत्यादि उदाहरण में उल्लेख्य अन्नमय के शारीर आत्मा परमात्मा ही ज्ञात होते है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7704,11 +8285,6 @@ From this it follows that what constitutes the embodied Self of the Self of food
 उपादित्सितस्य तस्यैष इति वाक्यस्य प्राणमय-परत्व-ज्ञापनायाह प्राणमयं प्रकृत्येति ।
 
 तद् व्याचष्टे पूर्वस्येति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तस्माद्वा" इत्यादि उदाहरण में उल्लेख्य अन्नमय के शारीर आत्मा परमात्मा ही ज्ञात होते है।
 </details>
 </details>
 
@@ -7729,9 +8305,22 @@ From this it follows that what constitutes the embodied Self of the Self of food
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, then, the text further on says with regard to the Self of breath, 'of him the embodied Self is the same as of the preceding one' (II, 3), the meaning can only be that what constitutes the embodied Self of the 'preceding' Self of food, viz. the highest Self which is the universal cause, is also the embodied Self of the Self consisting of breath. The same reasoning holds good with regard to the Self consisting of mind and the Self consisting of knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The context speaks of the pranamaya (or what consists of prana) in the passage-" He who is (the embodied Self) of the former-He Himself is the embodied Self of this." [Taitt. Up. II. 3. 1.]. The meaning is that He who is the embodied Self of the annamaya mentioned before, and who forms the supreme cause (of the universe), as established by means of other scriptural passages, is Himself the Highest Self; it is He alone who is the embodied Self also of the pranamaya (or what is made up of prana).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राणमय के शरीरी भी परमात्मा हैं, ऐसा " तस्यैष एव आत्मा" श्रुति में बतलाया गया है। इस श्रुति का तात्पर्य है कि- "जो पूर्व कोष अन्नमय के शारीर आत्मा हैं जो कि- अन्यान्य श्रुतियों में परमकारणभूत परमात्मा के नाम से अभिव्यक्त हैं वे ही उस प्राणमय के शरीर आत्मा हैं। " ऐसा ही मनोमय और विज्ञानमय के लिए भी समझना चाहिए। आनंदमय प्रकरण में तो "यही" शब्द उनके अनन्यात्मत्व का निर्देशक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7744,16 +8333,6 @@ When, then, the text further on says with regard to the Self of breath, 'of him 
 य इति प्रसिद्धवन्-निर्देशः श्रुत्य्-अन्तर-सिद्धिम् एतत्प्रकरणसिद्धिञ्च ज्ञापयतीत्यभिप्रायेण श्रुत्य्-अन्तर-सिद्धः परम-कारण-भूत इति विशेषण-द्वयम् उक्तम् ।
 
 उक्तम्-अर्थं मनोमयादावतिदिशति एवमिति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The context speaks of the pranamaya (or what consists of prana) in the passage-" He who is (the embodied Self) of the former-He Himself is the embodied Self of this." [Taitt. Up. II. 3. 1.]. The meaning is that He who is the embodied Self of the annamaya mentioned before, and who forms the supreme cause (of the universe), as established by means of other scriptural passages, is Himself the Highest Self; it is He alone who is the embodied Self also of the pranamaya (or what is made up of prana).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राणमय के शरीरी भी परमात्मा हैं, ऐसा " तस्यैष एव आत्मा" श्रुति में बतलाया गया है। इस श्रुति का तात्पर्य है कि- "जो पूर्व कोष अन्नमय के शारीर आत्मा हैं जो कि- अन्यान्य श्रुतियों में परमकारणभूत परमात्मा के नाम से अभिव्यक्त हैं वे ही उस प्राणमय के शरीर आत्मा हैं। " ऐसा ही मनोमय और विज्ञानमय के लिए भी समझना चाहिए। आनंदमय प्रकरण में तो "यही" शब्द उनके अनन्यात्मत्व का निर्देशक है।
 </details>
 </details>
 
@@ -7771,9 +8350,12 @@ The context speaks of the pranamaya (or what consists of prana) in the passage-"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case, finally, of the Self consisting of bliss, the expression 'the same' (esha eva) is meant to convey that that Self has its Self in nothing different from itself.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7802,9 +8384,17 @@ In the case, finally, of the Self consisting of bliss, the expression 'the same'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For when, after having understood that the highest Self is the embodied Self of the vijñānamaya also,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner it (viz. the context) has to be understood in the case of the manomaya (or what consists of mind) and the vijanamaya (or what consists of knowledge).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7826,11 +8416,6 @@ For when, after having understood that the highest Self is the embodied Self of 
 
 ततः किम् इत्य् अत्राह एवं सतीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner it (viz. the context) has to be understood in the case of the manomaya (or what consists of mind) and the vijanamaya (or what consists of knowledge).
-</details>
 </details>
 
 ---
@@ -7846,10 +8431,25 @@ In this manner it (viz. the context) has to be understood in the case of the man
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we are told that the embodied Self of that vijñānamaya is also the embodied Self of the ānandamaya,  
 we understand that of the ānandamaya – which we know to be the highest Self on the ground of 'multiplication'--its own Self is the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But in regard to the Anandamaya (or that which consists of bliss), the indicative expression 386_" He Himself" [Taitt. Up. II.6.1.]--is given to show that He has none other for His Self. How is that? In the foregoing manner, it has been made out that the Highest Self Himself is the embodied Self of the vijanamaya (or what consists of knowledge) also. This being the case, if it be said that He who is the embodied Self of the vijñanamaya (or what consists of knowledge) is Himself the embodied Self of the Anandamaya (or what consists of bliss) also: then, the Anandamaya who is made out by the repetition (of the word 'bliss '), to be the Supreme Self will Himself have to be understood as forming the Self of the Supreme Self.
+
+> **Note 386:** This expression is contained in the passage-"The embodied Self of this (which consists of bliss) is He Himself who is (the embodied Self) of the former (whieh consists of understanding)."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विज्ञानमय प्रकरण में भी पूर्वोक्त नीति के अनुसार परमात्मा ही शारीर आत्मा ज्ञात होते हैं इसी प्रकार जो विज्ञानमय का शारीर आत्मा है वही आनंदमय का भी शारीर आत्मा है, आनन्दमय का बार-बार उल्लेख होने से प्रतीत होता है कि- परमात्मभाव को प्राप्त स्वयं परमात्मा ही अपने आत्मा हैं। परमात्मा से भिन्न चेतन अचेतन सभी वस्तुएं उनकी शरीर स्थानीय हैं, वे ही सब के तिरूपाधि (स्वाभाविक) शारीर आत्मा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7892,18 +8492,6 @@ we understand that of the ānandamaya – which we know to be the highest Self o
 एवम् आनन्दमयस्य शारीरात्मनश् च परमात्मत्वे सति परमात्म-द्वित्वासंभवात् परमात्मन आत्मान्तर्-अवत्त्व-व्याघाताच् च,  
 "तस्यैष एव शारीर आत्मा" इत्युक्तिः आत्मेश्वरमित्यादिवत् तस्यानन्यात्मत्व-ज्ञापनार्थेत्यर्थ-सामर्थ्याद् अवगम्यत इत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But in regard to the Anandamaya (or that which consists of bliss), the indicative expression 386_" He Himself" [Taitt. Up. II.6.1.]--is given to show that He has none other for His Self. How is that? In the foregoing manner, it has been made out that the Highest Self Himself is the embodied Self of the vijanamaya (or what consists of knowledge) also. This being the case, if it be said that He who is the embodied Self of the vijñanamaya (or what consists of knowledge) is Himself the embodied Self of the Anandamaya (or what consists of bliss) also: then, the Anandamaya who is made out by the repetition (of the word 'bliss '), to be the Supreme Self will Himself have to be understood as forming the Self of the Supreme Self.
-
-> **Note 386:** This expression is contained in the passage-"The embodied Self of this (which consists of bliss) is He Himself who is (the embodied Self) of the former (whieh consists of understanding)."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विज्ञानमय प्रकरण में भी पूर्वोक्त नीति के अनुसार परमात्मा ही शारीर आत्मा ज्ञात होते हैं इसी प्रकार जो विज्ञानमय का शारीर आत्मा है वही आनंदमय का भी शारीर आत्मा है, आनन्दमय का बार-बार उल्लेख होने से प्रतीत होता है कि- परमात्मभाव को प्राप्त स्वयं परमात्मा ही अपने आत्मा हैं। परमात्मा से भिन्न चेतन अचेतन सभी वस्तुएं उनकी शरीर स्थानीय हैं, वे ही सब के तिरूपाधि (स्वाभाविक) शारीर आत्मा है।
-</details>
 </details>
 
 ---
@@ -7916,9 +8504,17 @@ But in regard to the Anandamaya (or that which consists of bliss), the indicativ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The final purport of the whole section thus is that everything different from the highest Self, whether of intelligent or non-intelligent nature, constitutes its body, while that Self alone is the non-conditioned embodied Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly the whole. collection of intelligent and non-intelligent things which are different from Himself constitute His body. He alone is in consequence the unconditioned embodied Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7933,11 +8529,6 @@ The final purport of the whole section thus is that everything different from th
 निरुपाधिक इति ।
 
 क्वचित् कदाचित् किञ्चित् प्रति कर्मानुगुणं हि कश्चिद् आत्मा भवति, अयं तु सर्वेषां सर्वदा सर्वत्राकर्म-वश्यः स्वतआत्मेति निरुपाधिक इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly the whole. collection of intelligent and non-intelligent things which are different from Himself constitute His body. He alone is in consequence the unconditioned embodied Self.
 </details>
 </details>
 
@@ -7955,9 +8546,22 @@ Accordingly the whole. collection of intelligent and non-intelligent things whic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this very reason competent persons designate this doctrine which has the highest Brahman for its subject-matter as the 'śārīraka,' i. e. the doctrine of the 'embodied' Self.--We have thus arrived at the conclusion that the Self of bliss is something different from the individual Self, viz. the highest Self.--13.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is for this very reason that this sastra which is promulgated in relation to the Highest Brahman is called by worthy persons as the Science of the Embodied. Consequently the Anandamaya who is the Highest Self is undoubtedly distinct from the individual self who consists of knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी लिए परब्रह्म के प्रतिपादक इस शास्त्र को विद्वद्गण ' शारीरक मीमांसा" नाम से परिचय कराते हैं। इससे निश्चित होता है कि-विज्ञानमय जीव से भिन्न परमात्मा ही आनंदमय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7975,16 +8579,6 @@ For this very reason competent persons designate this doctrine which has the hig
 
 मुखान्तरेणानन्दमय-शब्दस्य परमात्म-परतामाक्षिप्य प्रतिवक्ति विकारेत्यादिना सूत्रेण ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is for this very reason that this sastra which is promulgated in relation to the Highest Brahman is called by worthy persons as the Science of the Embodied. Consequently the Anandamaya who is the Highest Self is undoubtedly distinct from the individual self who consists of knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी लिए परब्रह्म के प्रतिपादक इस शास्त्र को विद्वद्गण ' शारीरक मीमांसा" नाम से परिचय कराते हैं। इससे निश्चित होता है कि-विज्ञानमय जीव से भिन्न परमात्मा ही आनंदमय है।
-</details>
 </details>
 
 ## वृद्धाद् विकारे मयट्?
@@ -8001,9 +8595,24 @@ It is for this very reason that this sastra which is promulgated in relation to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the Pūrvapakshin raises the following objection.--The Self consisting of bliss (ānandamaya) is not something different from the individual soul, because the formative element – maya denotes something made, a thing effected. That this is the meaning of – maya in ānandamaya we know from Pāṇini IV, 3, l44.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (a pūrvapakṣhin) might say (here) as follows:- This Anandamaya is not different from the individual self, because the affix mayat which signifies modification is found to be used (here). The affix mayat is taught to possess the significance of modification in the (grammatical) aphorism which (for the first time) introduces (its modificatory significance) by saying "The affix mayat also is used in these two (significations)"—[Panini. IV. 3. 143.]; and (it is) also (taught) in the aphorism which is to the effect-"It (viz. the affix mayat) is always used (in the sense of modification) after the words known as the vriddhas 387 and after the group of words beginning with sara." [Panini. IV. 3. 144.].
+
+> **Note 387:** The definition of this word is given in Panini I. 1. 73. That word the first vowel of which is subjected to the process known as Triddhi (i.e. lengthening) is a Vriddha, as in the word Ananda where the first vowel is a lengthened 4.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद ) कहते हैं कि - आनंदमय जीव से भिन्न नहीं है, क्योंकि मयट् प्रत्यय का प्रयोग विकार अर्थ में किया जाता है। "मयट् वैतयो- भषायाम भक्ष्याच्छादनयोः "अर्थात् अभक्ष्य और आच्छादन को छोड़कर प्रकृतिमात्र में वैकल्पिक मयट् प्रत्यय विकार अर्थ में होता है। तथा " नित्यं वृद्धशरादिभ्यः " ( वृद्धशर आदि में नित्यमयट् प्रत्यय विकार अर्थ में होता है इन दो पाणनीय व्याकरण सूत्रों में विकारार्थक मयट् प्रत्यय का विधान किया गया है | आनंदमय शब्द वृद्ध संज्ञक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8028,18 +8637,6 @@ Here the Pūrvapakshin raises the following objection.--The Self consisting of b
 
 सिद्धान् तच्-छायया चोदयति नन्विति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (a pūrvapakṣhin) might say (here) as follows:- This Anandamaya is not different from the individual self, because the affix mayat which signifies modification is found to be used (here). The affix mayat is taught to possess the significance of modification in the (grammatical) aphorism which (for the first time) introduces (its modificatory significance) by saying "The affix mayat also is used in these two (significations)"—[Panini. IV. 3. 143.]; and (it is) also (taught) in the aphorism which is to the effect-"It (viz. the affix mayat) is always used (in the sense of modification) after the words known as the vriddhas 387 and after the group of words beginning with sara." [Panini. IV. 3. 144.].
-
-> **Note 387:** The definition of this word is given in Panini I. 1. 73. That word the first vowel of which is subjected to the process known as Triddhi (i.e. lengthening) is a Vriddha, as in the word Ananda where the first vowel is a lengthened 4.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद ) कहते हैं कि - आनंदमय जीव से भिन्न नहीं है, क्योंकि मयट् प्रत्यय का प्रयोग विकार अर्थ में किया जाता है। "मयट् वैतयो- भषायाम भक्ष्याच्छादनयोः "अर्थात् अभक्ष्य और आच्छादन को छोड़कर प्रकृतिमात्र में वैकल्पिक मयट् प्रत्यय विकार अर्थ में होता है। तथा " नित्यं वृद्धशरादिभ्यः " ( वृद्धशर आदि में नित्यमयट् प्रत्यय विकार अर्थ में होता है इन दो पाणनीय व्याकरण सूत्रों में विकारार्थक मयट् प्रत्यय का विधान किया गया है | आनंदमय शब्द वृद्ध संज्ञक है।
-</details>
 </details>
 
 ---
@@ -8051,19 +8648,22 @@ He (a pūrvapakṣhin) might say (here) as follows:- This Anandamaya is not diff
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this आनन्द word is वृद्ध संज्ञक [of long vowel origin].
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this word Anandamaya is a vriddha.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 वृद्धश्चायमानन्दशब्दः॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this word Anandamaya is a vriddha.
 </details>
 </details>
 
@@ -8082,9 +8682,17 @@ And this word Anandamaya is a vriddha.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But according to Pā. V, 4, 21,--maya has also the sense of 'abounding in'; as when we say 'the sacrifice is annamaya,' i.e. abounds in food. And this may be its sense in 'ānandamaya' also!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may (again) be said (here) that the affix mayat has also the power of signifying abundance, because it is taught (to have that signification) in the aphorism-"The affix mayat is (to be employed) wherever the abundance of a thing has to be expressed." [Panini. V. 4. 21.]; for example, where it is said "The sacrifice is abundantly full of food (annamaya)" that (affix mayat) has this (signification) alone. It is, (however), not right to say so. It (viz. the affix mayat) in annamaya is seen in the very beginning (of this context) to possess the significance of modification.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8102,11 +8710,6 @@ And this word Anandamaya is a vriddha.
 
 अग्न्यप्राय-न्यायेन परिहरति नैवमिति । अतः- उपक्रम-दर्शनात् ॥ औचित्यात्- उपक्रम-प्रतिपन्न-स्वीकारौचित्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may (again) be said (here) that the affix mayat has also the power of signifying abundance, because it is taught (to have that signification) in the aphorism-"The affix mayat is (to be employed) wherever the abundance of a thing has to be expressed." [Panini. V. 4. 21.]; for example, where it is said "The sacrifice is abundantly full of food (annamaya)" that (affix mayat) has this (signification) alone. It is, (however), not right to say so. It (viz. the affix mayat) in annamaya is seen in the very beginning (of this context) to possess the significance of modification.
-</details>
 </details>
 
 ---
@@ -8120,20 +8723,23 @@ It may (again) be said (here) that the affix mayat has also the power of signify
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, the Pūrvapakshin replies. In 'annamaya,' in an earlier part of the chapter,--maya has the sense of 'made of', 'consisting of'; and for the sake of consistency, we must hence ascribe the same sense to it in 'ānandamaya.'
-</details>
-
-<details><summary>मूलम्</summary>
-
-नैवम् – अन्नमय इत्युपक्रमे विकारार्थत्वं दृष्टम्, अत औचित्यादस्यापि विकारार्थत्वमेव युक्तम्॥
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
 ( विवाद ) नहीं - प्राचुर्य्य अर्थ में भी मयट् प्रत्यय होता है, "तत्प्रकृतवचने मयट् ” ( प्राचुर्य्य प्रतिपादक अर्थ में मयट् होता है ) ऐसा पाणिनीय सूत्र है "अन्नमय यज्ञ" ऐसा प्राचुर्य्यार्थिक प्रयोग भी होता है, उसी प्रकार आनंदमय में भी होगा।
 (वाद) ऐसा नहीं है, "अन्नमय विज्ञानमय" आदि के उपक्रम में स्पष्ट विकारार्थ की प्रतीति हो रही है, उचित भी यही है कि शब्द से जो प्राथमिक वाच्यार्थ लब्ध हो उसे ही अन्ततः माना जाय, इसलिए आनंदमय में विकारार्थ ही युक्ति संगत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैवम् – अन्नमय इत्युपक्रमे विकारार्थत्वं दृष्टम्, अत औचित्यादस्यापि विकारार्थत्वमेव युक्तम्॥
 </details>
 </details>
 
@@ -8149,9 +8755,17 @@ Not so, the Pūrvapakshin replies. In 'annamaya,' in an earlier part of the chap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And even if, in the latter word, it denoted abundance, this would not prove that the ānandamaya is other than the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, according to the propriety of interpretation suited to the context, it is right for this (affix mayat in the word Anandamaya) also to have nothing other than the signification of modification. Moreover, even if it (viz. the affix mayat) have the signification of abundance (in Anandamaya), the character of being other than the individual self cannot result to that (Anandamaya).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8162,11 +8776,6 @@ And even if, in the latter word, it denoted abundance, this would not prove that
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 प्राचुर्यार्थत्वेऽप्यभिमता-सिद्धिम् आह प्राचुर्येति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, according to the propriety of interpretation suited to the context, it is right for this (affix mayat in the word Anandamaya) also to have nothing other than the signification of modification. Moreover, even if it (viz. the affix mayat) have the signification of abundance (in Anandamaya), the character of being other than the individual self cannot result to that (Anandamaya).
 </details>
 </details>
 
@@ -8181,9 +8790,17 @@ Therefore, according to the propriety of interpretation suited to the context, i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For if we say that a Self 'abounds' in bliss, this implies that with all this bliss there is mixed some small part of pain;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, when it is said that one is abundantly full of bliss, it is indeed unavoidable (for that one) to be mixed up with misery; for an abundance of bliss implies the possession of a small modicum of misery.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8194,11 +8811,6 @@ For if we say that a Self 'abounds' in bliss, this implies that with all this bl
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 जीवाद्-अनन्यत्वे हेतुमाह तथा हीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, when it is said that one is abundantly full of bliss, it is indeed unavoidable (for that one) to be mixed up with misery; for an abundance of bliss implies the possession of a small modicum of misery.
 </details>
 </details>
 
@@ -8214,9 +8826,17 @@ Thus, when it is said that one is abundantly full of bliss, it is indeed unavoid
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and to be 'mixed with pain' is what constitutes the character of the individual soul. It is therefore proper to assume, in agreement with its previous use, that 'ānandamaya' means 'consisting of bliss.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ऐसा न भी मानें, प्राचुर्य्य अर्थ ही मानलें, तब भी जीव की परमात्मा से भिन्नता सिद्ध नहीं होती प्रचुर आनंद कहने से दुःख मिश्रण अनिवार्य हो जाता है, आनंद की प्रचुरता दुःख की अल्पता बतलाती। दुःख मिश्रता ही जीवत्व है। इसलिए विकारार्थं ही उचित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8236,11 +8856,6 @@ and to be 'mixed with pain' is what constitutes the character of the individual 
 
 अतः- प्राचुर्ये ऽपि जीवान्यत्वासिद्धेः औचित्यस्याधिकत्वाच् च विकारार्थत्वम् एव ग्राह्यम् इत्यर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ऐसा न भी मानें, प्राचुर्य्य अर्थ ही मानलें, तब भी जीव की परमात्मा से भिन्नता सिद्ध नहीं होती प्रचुर आनंद कहने से दुःख मिश्रण अनिवार्य हो जाता है, आनंद की प्रचुरता दुःख की अल्पता बतलाती। दुःख मिश्रता ही जीवत्व है। इसलिए विकारार्थं ही उचित है।
-</details>
 </details>
 
 ---
@@ -8256,9 +8871,17 @@ and to be 'mixed with pain' is what constitutes the character of the individual 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In ordinary speech as well as in Vedic language (cp. common words such as 'mr̥nmaya,' 'hiraṇmaya'; and Vedic clauses such as 'parṇamayijuhūḥ') -maya as a rule means 'consisting of,' and this meaning hence presents itself to the mind first.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा - " मृन्मय" हिरण्मय " दारुमय'' इत्यादि लौकिक तथा "पर्णमयी जुहू" शमीमय श्रवाये "दर्भमयी रसना इत्यादि वैदिक प्रयोगो में विकारार्थ का ही बाहुल्य मिलता है, इसलिए मयट् का विकारार्थ ही सबसे प्रथम बुद्धि में आरूढ होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8273,11 +8896,6 @@ In ordinary speech as well as in Vedic language (cp. common words such as 'mr̥n
 अवयवार्थाद् अपि प्राचुर्यार्थे प्रयोग-बाहुल्यात् तद्-व्यावृत्त्यर्थं प्रथमतरम् इति तरपः प्रयोगः ।
 
 प्रसिद्धमप्ययोग्यंन ग्राह्यम् इति शङ्कायां जीवस्य विकारत्वमुपपादयति जीवस्य चेति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा - " मृन्मय" हिरण्मय " दारुमय'' इत्यादि लौकिक तथा "पर्णमयी जुहू" शमीमय श्रवाये "दर्भमयी रसना इत्यादि वैदिक प्रयोगो में विकारार्थ का ही बाहुल्य मिलता है, इसलिए मयट् का विकारार्थ ही सबसे प्रथम बुद्धि में आरूढ होता है।
 </details>
 </details>
 
@@ -8298,9 +8916,24 @@ In ordinary speech as well as in Vedic language (cp. common words such as 'mr̥n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the individual soul _may_ be denoted as 'made of bliss'; for in itself it is of the essence of bliss, and its Saṁsāra state therefore is something 'made of bliss.' The conclusion therefore is that, owing to the received meaning of -maya, the ānandamaya is none other than the individual soul.--To this primā facie view the next Sūtra refers and refutes it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed to be an individual self is nothing other than to be associated with misery. Therefore it is right. (for the affix mayat) to have only that significance of modification which is arrived at in accordance with that propriety of interpretation which is suited to the context. Furthermore, in popular usage as in the instances mrinmaya (or what is made up of clay), hiranmaya (or what is made up of gold), darumaya (or what is made up of wood), and in other such instances and in the Vedas as in the instances of the semicircular vessel which is made of leaves (parnamayi), and of the ladles which are made of the wood called sami (samimayyah), and of the girdle which is made of grass (darbhamayi) and in other such instances, the affix mayat is very frequently used in the sense of modification; and consequently that (sense) alone comes to the mind at the very outset. And the individual self does certainly possess the character of being a modification of bliss. To that (individual self) who is in himself of the nature of bliss, the condition of being found in the state of samsara is nothing other than becoming388 a modification of that (bliss). In as much as the affix mayat which denotes modification is found to be used (in the case of the word anandamaya), the anandamaya (or what consists of bliss) is accordingly nothing other than the individual self.
+
+> **Note 388:** The five activities are of the Prana or the principal vital activity, the Apana or excretory activity, the Samana or digestive activity, the Vyana or circulatory activity and the Udana or respiratory activity.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव का आनद विकृत ही है, स्वभावतः जीव आनंद स्वरूप है, संसारदशा में वह आनंद विकृत हो जाता है इसलिए विकारवाची मयट् प्रत्यय का वर्णन होने से निश्चित होता है कि- " आनन्दमय" तत्त्व जीव से अभिन्न वस्तु है। इस प्रकार के मत का विवेचन करते हुए परिहार करते है-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8318,18 +8951,6 @@ And the individual soul _may_ be denoted as 'made of bliss'; for in itself it is
 
 शङ्कायाः सूत्र-स्थत्वात् अनुभाष्येत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed to be an individual self is nothing other than to be associated with misery. Therefore it is right. (for the affix mayat) to have only that significance of modification which is arrived at in accordance with that propriety of interpretation which is suited to the context. Furthermore, in popular usage as in the instances mrinmaya (or what is made up of clay), hiranmaya (or what is made up of gold), darumaya (or what is made up of wood), and in other such instances and in the Vedas as in the instances of the semicircular vessel which is made of leaves (parnamayi), and of the ladles which are made of the wood called sami (samimayyah), and of the girdle which is made of grass (darbhamayi) and in other such instances, the affix mayat is very frequently used in the sense of modification; and consequently that (sense) alone comes to the mind at the very outset. And the individual self does certainly possess the character of being a modification of bliss. To that (individual self) who is in himself of the nature of bliss, the condition of being found in the state of samsara is nothing other than becoming388 a modification of that (bliss). In as much as the affix mayat which denotes modification is found to be used (in the case of the word anandamaya), the anandamaya (or what consists of bliss) is accordingly nothing other than the individual self.
-
-> **Note 388:** The five activities are of the Prana or the principal vital activity, the Apana or excretory activity, the Samana or digestive activity, the Vyana or circulatory activity and the Udana or respiratory activity.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव का आनद विकृत ही है, स्वभावतः जीव आनंद स्वरूप है, संसारदशा में वह आनंद विकृत हो जाता है इसलिए विकारवाची मयट् प्रत्यय का वर्णन होने से निश्चित होता है कि- " आनन्दमय" तत्त्व जीव से अभिन्न वस्तु है। इस प्रकार के मत का विवेचन करते हुए परिहार करते है-
-</details>
 </details>
 
 ---
@@ -8343,19 +8964,22 @@ Indeed to be an individual self is nothing other than to be associated with mise
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Refuting this, the text proceeds:
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After stating this (objection) thus, he (the Sūtrakāra) invalidates it (as follows):-
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदेतदनुभाष्य परिहरति –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After stating this (objection) thus, he (the Sūtrakāra) invalidates it (as follows):-
 </details>
 </details>
 
@@ -8366,9 +8990,12 @@ After stating this (objection) thus, he (the Sūtrakāra) invalidates it (as fol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14. If, on account of its being a word denoting an effect, (ānandamaya be said) not (to denote the highest Self); (we say) no, on account of abundance.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8393,9 +9020,26 @@ After stating this (objection) thus, he (the Sūtrakāra) invalidates it (as fol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We deny the conclusion of the Pūrvapakshin, on the ground of there being abundance of bliss in the highest Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 14. Vikāraśabdānneti chenna prāchuryāt.**
+
+It may be said that owing to there being the affix (maya!) significant of modification, (the Anandamaya is not (the Brahman); but it is not (right to say) so; because that (affix mayat) signifies abundance.
+
+This (above-stated position of the Pūrvapakṣhin) is not right.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह कहना ठीक नहीं है कि जीवात्मा ही आनंदमय है, क्योंकि- परब्रह्म में आनंद की प्रचुरता है, इसलिए यह शब्द उन्हीं के लिए प्रयुक्त किया गया है। प्राचुर्यार्थ में भी मयट् होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8411,20 +9055,6 @@ We deny the conclusion of the Pūrvapakshin, on the ground of there being abunda
 
 कस्मिन् कस्य प्राचुर्यमित्यपेक्षायाम् आह परस्मिन्निति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 14. Vikāraśabdānneti chenna prāchuryāt.**
-
-It may be said that owing to there being the affix (maya!) significant of modification, (the Anandamaya is not (the Brahman); but it is not (right to say) so; because that (affix mayat) signifies abundance.
-
-This (above-stated position of the Pūrvapakṣhin) is not right.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह कहना ठीक नहीं है कि जीवात्मा ही आनंदमय है, क्योंकि- परब्रह्म में आनंद की प्रचुरता है, इसलिए यह शब्द उन्हीं के लिए प्रयुक्त किया गया है। प्राचुर्यार्थ में भी मयट् होता है।
-</details>
 </details>
 
 ---
@@ -8436,9 +9066,17 @@ This (above-stated position of the Pūrvapakṣhin) is not right.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'abundance' being one of the possible meanings of -maya.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because of there being the significance of abundance. That is, because there is an abundance of bliss in the Highest Brahman, and because also it is possible for the affix mayat to signify abundance.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8449,11 +9087,6 @@ and 'abundance' being one of the possible meanings of -maya.--
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 न केवलं प्राचुर्य-रूपार्थ-सद्भावेनालम्, शब्द-शक्तिश्चापेक्षितेति शङ्कायां सूत्राभिप्रेतार्थम् आह प्राचुर्यार्थे चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because of there being the significance of abundance. That is, because there is an abundance of bliss in the Highest Brahman, and because also it is possible for the affix mayat to signify abundance.
 </details>
 </details>
 
@@ -8474,9 +9107,22 @@ Why? Because of there being the significance of abundance. That is, because ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Since bliss such as described in the Taitt. Up.--bliss which is reached by successively multiplying by hundred all inferior kinds of bliss – cannot belong to the individual soul, we conclude that it belongs to Brahman; and as Brahman cannot be an effect, and as -maya may have the sense of 'abounding in,' we conclude that the ānandamaya is Brahman itself; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this: This Bliss is resident in the Brahman, because it is not possible for the individual self to be the abode of that Ananda (or bliss) which is continuously repeated in an order in which each succeeding bliss is a hundredfold of the bliss (preceding it). It being so determined, the Anandamaya (or That which consists of Bliss) must be the Highest Brahman, because there can be no modification in relation to that Brahman, and because also it is possible for the rule regulating the use of the affix mayat to operate so as to signify abundance also.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शतगुणित्तोत्तर क्रम से बार बार जिस आनंद की अनुवृत्ति की गई है, वह जीव में कदापि सभव नहीं है। वह तो ब्रह्म में ही संभव है, उस ब्रह्म में विकार की शून्यता तथा प्राचुर्यार्थं में भी मयट् विधि के होने से यह निश्चित होता है कि-परब्रह्म ही आनदमय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8490,16 +9136,6 @@ Since bliss such as described in the Taitt. Up.--bliss which is reached by succe
 अभ्यस्य मानानन्द-योगः उत्तर-सूत्र-गतानाम् अन्येषाम् अपि हेतूनां प्रदर्शनार्थः ।
 
 अयोग्यत्वं त्याग-हेतुर् इत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this: This Bliss is resident in the Brahman, because it is not possible for the individual self to be the abode of that Ananda (or bliss) which is continuously repeated in an order in which each succeeding bliss is a hundredfold of the bliss (preceding it). It being so determined, the Anandamaya (or That which consists of Bliss) must be the Highest Brahman, because there can be no modification in relation to that Brahman, and because also it is possible for the rule regulating the use of the affix mayat to operate so as to signify abundance also.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शतगुणित्तोत्तर क्रम से बार बार जिस आनंद की अनुवृत्ति की गई है, वह जीव में कदापि सभव नहीं है। वह तो ब्रह्म में ही संभव है, उस ब्रह्म में विकार की शून्यता तथा प्राचुर्यार्थं में भी मयट् विधि के होने से यह निश्चित होता है कि-परब्रह्म ही आनदमय है।
 </details>
 </details>
 
@@ -8516,9 +9152,22 @@ What is said is this: This Bliss is resident in the Brahman, because it is not p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 inner contradiction obliging us to set aside that sense of -maya which is recommended by regard to 'consequence' and frequency of usage.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even on account of the propriety of interpretation suited to the context, and on account of the frequency of its use (in the sense of modification), the affix mayat cannot (here) have the significance of modification; because, (if it did), there would be the contradiction of the context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+औचित्य और प्रयोग प्रौढ़ि से भी मयट् का विकारार्थत्व, अर्थ विरोध होने से, संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8546,16 +9195,6 @@ inner contradiction obliging us to set aside that sense of -maya which is recomm
 अर्थ-विरोधात् -  
 आनन्दमये जीवत्व-विकारत्वयोः पूर्वोक्ताद् असंभवाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even on account of the propriety of interpretation suited to the context, and on account of the frequency of its use (in the sense of modification), the affix mayat cannot (here) have the significance of modification; because, (if it did), there would be the contradiction of the context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-औचित्य और प्रयोग प्रौढ़ि से भी मयट् का विकारार्थत्व, अर्थ विरोध होने से, संभव नहीं है।
-</details>
 </details>
 
 ---
@@ -8569,9 +9208,22 @@ Even on account of the propriety of interpretation suited to the context, and on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The regard for consistency, moreover, already has to be set aside in the case of the 'prāṇamaya'; for in that term -maya cannot denote 'made of.'  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover (this) propriety of interpretation suited to the context has been given up even in relation to the word pranamaya itself; because, in the case of that word, it is not possible (for the affix mayat) to import modification.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राणमय में तो प्रचुरार्थ मानना ही उचित था, जिसकी आपने अवहेलना कर दी, वहाँ विकारार्थ किसी भी प्रकार हो ही नहीं सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8594,16 +9246,6 @@ The regard for consistency, moreover, already has to be set aside in the case of
 
 प्रत्ययस्यानर्थक्याद् अमुख्यार्थत्वं वरमिति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover (this) propriety of interpretation suited to the context has been given up even in relation to the word pranamaya itself; because, in the case of that word, it is not possible (for the affix mayat) to import modification.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राणमय में तो प्रचुरार्थ मानना ही उचित था, जिसकी आपने अवहेलना कर दी, वहाँ विकारार्थ किसी भी प्रकार हो ही नहीं सकता।
-</details>
 </details>
 
 ---
@@ -8618,10 +9260,23 @@ Moreover (this) propriety of interpretation suited to the context has been given
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'prāṇamaya' Self can only be called by that name in so far as air with its five modifications has (among others) the modification called prāṇa, i.e. breathing out,
 or because among the five modifications or functions of air prāṇa is the 'abounding,' i.e. prevailing one.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, in this case, the vayu (or vital air), which usually has a five-fold 388 activity, becomes capable of being denoted merely by the word pranamaya, for the reason that it is in possession of the activity of the prana, or for the reason that, among the five activities known as the prana (or the vital activity), the apana (or the excretory activity), &c., the activity of the prana is here in abundance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पंचवृत्ति वाले वायु में प्राणवृत्तिमत्ता श्रेष्ठ और विशिष्ट है इसलिए तथा प्राण, अपान आदि पांचवत्तियों में प्राण वृत्ति की प्रचुरता होने से ही उसकी प्राणमयता है। यह भी नहीं कह सकते कि - मयट् प्रत्यय के प्राचुर्यार्थिक प्रयोग अधिक नहीं देखे जाते, जिससे प्राचुर्यार्थ की प्रौढ़ि सिद्ध हो सके, "अन्नमय यज्ञ' "शंकटमयी यात्रा" आदि अनेक प्राचुर्य्यार्थिंक प्रयोग होते है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8632,16 +9287,6 @@ or because among the five modifications or functions of air prāṇa is the 'abo
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उचिततमं योजनान्तरम् आह प्राणापानादिष्विति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, in this case, the vayu (or vital air), which usually has a five-fold 388 activity, becomes capable of being denoted merely by the word pranamaya, for the reason that it is in possession of the activity of the prana, or for the reason that, among the five activities known as the prana (or the vital activity), the apana (or the excretory activity), &c., the activity of the prana is here in abundance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पंचवृत्ति वाले वायु में प्राणवृत्तिमत्ता श्रेष्ठ और विशिष्ट है इसलिए तथा प्राण, अपान आदि पांचवत्तियों में प्राण वृत्ति की प्रचुरता होने से ही उसकी प्राणमयता है। यह भी नहीं कह सकते कि - मयट् प्रत्यय के प्राचुर्यार्थिक प्रयोग अधिक नहीं देखे जाते, जिससे प्राचुर्यार्थ की प्रौढ़ि सिद्ध हो सके, "अन्नमय यज्ञ' "शंकटमयी यात्रा" आदि अनेक प्राचुर्य्यार्थिंक प्रयोग होते है।
 </details>
 </details>
 
@@ -8656,19 +9301,22 @@ Thus, in this case, the vayu (or vital air), which usually has a five-fold 388 a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be truly said that -maya is but rarely used in the sense of 'abounding in': expressions such as 'a sacrifice abounding in food' (annamaya), 'a procession with many carriages' (śakaṭamayī), are by no means uncommon.--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it cannot be said that the affix mayat is not largely used in the sense of abundance; because it is so seen in the following and other instances "The sacrifice is abundantly full of food (annamaya)"-"The journey is abundantly full of carts (sakațamayi).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न च प्राचुर्ये मयट् प्रत्ययस्य प्रौढिर्नास्ति, अन्नमयो यज्ञः, शकटमयी यात्रा इत्यादिषु दर्शनात्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it cannot be said that the affix mayat is not largely used in the sense of abundance; because it is so seen in the following and other instances "The sacrifice is abundantly full of food (annamaya)"-"The journey is abundantly full of carts (sakațamayi).
 </details>
 </details>
 
@@ -8686,9 +9334,22 @@ Again, it cannot be said that the affix mayat is not largely used in the sense o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we admit that to call something 'abounding in bliss' implies the presence of _some_ pain. For 'abundance' precludes paucity on the part of that which is said to abound, but does not imply the presence of what is contrary.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that an abundance of bliss necessarily implies the existence of a small amount of misery,-that is not right. Indeed the abundance of a thing is the same as having an exceedingly large amount of it, and this does not necessarily imply the existence of another thing. On the other hand, it implies the negation of the smallness of that thing itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि प्राचुर्य आनंद अर्थ करने से अल्प दुःख की प्रतीति होती है, सो यह कथन भी असत् है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8711,16 +9372,6 @@ Nor can we admit that to call something 'abounding in bliss' implies the presenc
 
 ततः किम् इत्य् अत्राह तच्चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that an abundance of bliss necessarily implies the existence of a small amount of misery,-that is not right. Indeed the abundance of a thing is the same as having an exceedingly large amount of it, and this does not necessarily imply the existence of another thing. On the other hand, it implies the negation of the smallness of that thing itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि प्राचुर्य आनंद अर्थ करने से अल्प दुःख की प्रतीति होती है, सो यह कथन भी असत् है।
-</details>
 </details>
 
 ---
@@ -8738,9 +9389,22 @@ What has been stated above to the effect that an abundance of bliss necessarily 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The presence or absence of what is contrary has to be ascertained by other means of proof; and in our case we do ascertain the absence of what is contrary to bliss by such means, viz. the clause 'free from evil,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The existence and non-existence of that other thing have to be made out by other means of proof. And in the present case, the absence of such other things is made out by this other means of proof found in the scriptural passage-"He who is devoid of sin."—[Chhānd. Up. VIII. 7. 1.]-and in others like it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आनंद की प्रचुरता, प्रभूतत्व का बोध कराती है उसके अतिरिक्त उसमें दूसरे की सत्ता की प्रतीति नहीं होती अपितु उसकी अल्पता का निराकरण करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8756,16 +9420,6 @@ The presence or absence of what is contrary has to be ascertained by other means
 
 ततः किम् इत्य् अपेक्षायां पराभिमत-प्रतियोग्य-भावो ब्रह्मणि प्रमाण-सिद्ध इत्य् आह इह चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The existence and non-existence of that other thing have to be made out by other means of proof. And in the present case, the absence of such other things is made out by this other means of proof found in the scriptural passage-"He who is devoid of sin."—[Chhānd. Up. VIII. 7. 1.]-and in others like it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आनंद की प्रचुरता, प्रभूतत्व का बोध कराती है उसके अतिरिक्त उसमें दूसरे की सत्ता की प्रतीति नहीं होती अपितु उसकी अल्पता का निराकरण करती है।
-</details>
 </details>
 
 ---
@@ -8779,9 +9433,17 @@ The existence and non-existence of that other thing have to be made out by other
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Abundance of bliss on the part of Brahman certainly implies a relation to paucity on the part of some other bliss;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under these circumstances, only this much can be said, that the exceedingly large amount of the bliss belonging to the Brahman necessarily implies the smallness of the bliss belonging to others.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8820,11 +9482,6 @@ Abundance of bliss on the part of Brahman certainly implies a relation to paucit
 अतो ऽन्तरङ्गत्वं विफलम्- एवं ब्रह्मणि समानाश्रयम् आनन्द-विजातीय-दुःखाल्पत्व-रूपं प्रतियोगि श्रुति-निषिद्धम्;  
 अन्याश्रयं सजातीयाल्पत्व-लक्षणं प्रतियोगि श्रुत्यैव सिद्धमिति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under these circumstances, only this much can be said, that the exceedingly large amount of the bliss belonging to the Brahman necessarily implies the smallness of the bliss belonging to others.
-</details>
 </details>
 
 ---
@@ -8841,17 +9498,14 @@ Under these circumstances, only this much can be said, that the exceedingly larg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and in accordance with this demand the text says 'That is one measure of human bliss,' &c. (II, 8, 1). The bliss of Brahman is of measureless abundance, compared to the bliss of the individual soul.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-उच्यते च तत् स एको मानुष आनन्दः (तै.आन.८.अनु) इत्यादिना जीवानन्दापेक्षया ब्रह्मानन्दो निरतिशयदशापन्नः प्रभूत इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And in the passage beginning with-"That is one unit of human bliss." —[Taitt. Up. II. 8. 1.],-this (fact) is declared to the effect that, in comparison with the bliss belonging to the individual self, the Bliss belonging to the Brahman is in an unsurpassable condition and is exceedingly large.
 </details>
@@ -8859,6 +9513,12 @@ And in the passage beginning with-"That is one unit of human bliss." —[Taitt. 
 <details><summary>ललित-कृष्णः</summary>
 
 दूसरी वस्तुओं के सद्भाव और असद्भाव का निराकरण तो प्रमाणान्तरों पर आधारित होता है, पर इसमें प्रमाणान्तरों से अभाव की ही प्रतीति होती है " अपहत- पाप्मा" इत्यादि प्रमाण दुःख के अभाव के ही परिचायक हैं, यहाँ केवल इतना ही कहना पर्याप्त है कि- ब्रह्मानंद की जो प्रभूतता है वह अन्यान्य आनंदों से अपेक्षाकृत श्रेष्ठ, है उसके समक्ष सारे आनंद अल्प हैं--इसके लिए कहा भी गया है कि - "मानुष आनंद एक अंश मात्र है। " जीव नद की अपेक्षा ब्रह्मानंद अत्यन्त आनंदपूर्ण हैं |
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उच्यते च तत् स एको मानुष आनन्दः (तै.आन.८.अनु) इत्यादिना जीवानन्दापेक्षया ब्रह्मानन्दो निरतिशयदशापन्नः प्रभूत इति।
 </details>
 </details>
 
@@ -8877,9 +9537,22 @@ And in the passage beginning with-"That is one unit of human bliss." —[Taitt. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be maintained that the individual soul may be viewed as being an effect of bliss. For that a soul whose essential nature is knowledge and bliss should in any way be changed into something else, as a lump of clay is made into a pot, is an assumption contradicted by all scripture, sacred tradition, and reasoning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been further stated to the effect that it is possible for the individual self to become a modification of bliss, that also is not appropriate. That, in the way in which clay becomes modified into the form of pots, &c., the individual self, whose essential nature consists of knowledge and bliss, becomes modified into some form or other is against all scripture, tradition and logic.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहते हो कि - जीव की विकारता ही संभव है सो यह कथन भी असंगत है, मिट्टी का जैसा घट आदि आकार वाला विकृत परिणाम होता है, वैसा ज्ञान और आनंद स्वरूप जीव का भी संभव हो, ऐसा श्रुति स्मृति और युक्ति से विरुद्ध है। संसार दशा में कर्म से, ज्ञान और आनंद संकुचित हो जाते है, इसका विवेचन आगे करेंगे। जीव से भिन्न परमात्मा ही आनंदमय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8897,16 +9570,6 @@ Nor can it be maintained that the individual soul may be viewed as being an effe
 
 तच्चात्र नास्तीत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been further stated to the effect that it is possible for the individual self to become a modification of bliss, that also is not appropriate. That, in the way in which clay becomes modified into the form of pots, &c., the individual self, whose essential nature consists of knowledge and bliss, becomes modified into some form or other is against all scripture, tradition and logic.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहते हो कि - जीव की विकारता ही संभव है सो यह कथन भी असंगत है, मिट्टी का जैसा घट आदि आकार वाला विकृत परिणाम होता है, वैसा ज्ञान और आनंद स्वरूप जीव का भी संभव हो, ऐसा श्रुति स्मृति और युक्ति से विरुद्ध है। संसार दशा में कर्म से, ज्ञान और आनंद संकुचित हो जाते है, इसका विवेचन आगे करेंगे। जीव से भिन्न परमात्मा ही आनंदमय है।
-</details>
 </details>
 
 ---
@@ -8919,9 +9582,19 @@ What has been further stated to the effect that it is possible for the individua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That in the Saṁsāra state the soul's bliss and knowledge are contracted owing to karman will be shown later on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it will be established hereafter 389 that, in the condition of samsara, his knowledge and bliss are (merely) in a contracted condition under the influence of karma.
+
+> **Note 389:** Vide Sri-Bhashya under Ved. Sūt. III. 2. 3.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8932,13 +9605,6 @@ That in the Saṁsāra state the soul's bliss and knowledge are contracted owing
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ज्ञानानन्दौ जीवस्य स्वरूपञ्चेत् कथं दुःखाज्ञान-संभव इत्य् अत्राह संसार-दशायांत्विति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it will be established hereafter 389 that, in the condition of samsara, his knowledge and bliss are (merely) in a contracted condition under the influence of karma.
-
-> **Note 389:** Vide Sri-Bhashya under Ved. Sūt. III. 2. 3.
 </details>
 </details>
 
@@ -8951,9 +9617,12 @@ And it will be established hereafter 389 that, in the condition of samsara, his 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self of bliss therefore is other than the individual soul; it is Brahman itself. A further reason for this conclusion is supplied by the next Sūtra.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8979,17 +9648,14 @@ The Self of bliss therefore is other than the individual soul; it is Brahman its
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And for this reason also, the Self consisting of bliss is the Highest Self:
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतश्च जीवान्दन्य आनन्दमयः परं ब्रह्म –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore also, the Anandamaya (or That which consists of Bliss) is different from the individual self and is the Supreme Brahman.
 
@@ -9002,6 +9668,12 @@ The Anandamaya (or That which consists of Bliss) is different from the individua
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इतश्च जीवान्दन्य आनन्दमयः परं ब्रह्म –
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9011,9 +9683,12 @@ The Anandamaya (or That which consists of Bliss) is different from the individua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15. And because he is declared to be the cause of that.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9046,9 +9721,17 @@ The Anandamaya (or That which consists of Bliss) is different from the individua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'For who could breathe, who could breathe forth, if that bliss existed not in the ether? He alone causes bliss' (Taitt. Up. II, 7). This means – He alone is the cause of bliss on the part of the individual souls.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यदि यह आकाश (ब्रह्म) आनंद ( जीवान्तरवर्त्ती दहराकाश) न होता तो कौन चेष्टा करता और कौन प्राण धारण करता" इस उदाहरण से ज्ञात होता है कि - परमात्मा ही जीवो के आनद का हेतु और जीवों का आनंददाता है। आनंद करने वाले जीवात्मा से, आनंद- दाता ब्रह्म भिन्न ही है, जो कि --आनंदमय शब्द से जाना जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9066,11 +9749,6 @@ The Anandamaya (or That which consists of Bliss) is different from the individua
 यद्वा सत्ता-हेतुत्वं सुख-हेतुत्वं चोक्तम् ।  
 पूर्वोक्त एव सम्यग्-अर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यदि यह आकाश (ब्रह्म) आनंद ( जीवान्तरवर्त्ती दहराकाश) न होता तो कौन चेष्टा करता और कौन प्राण धारण करता" इस उदाहरण से ज्ञात होता है कि - परमात्मा ही जीवो के आनद का हेतु और जीवों का आनंददाता है। आनंद करने वाले जीवात्मा से, आनंद- दाता ब्रह्म भिन्न ही है, जो कि --आनंदमय शब्द से जाना जाता है।
-</details>
 </details>
 
 ---
@@ -9083,24 +9761,14 @@ The Anandamaya (or That which consists of Bliss) is different from the individua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Some one is here designated as the cause of bliss enjoyed by the souls; and we thus conclude that the causer of bliss, who must be other than the souls to which bliss is imparted, is the highest Self abounding in bliss.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतश्चआनन्दयितव्याज्जीवादानन्दयिताऽयमन्य आनन्दमयः परमात्मेति विज्ञायते।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-फलित-हेतुम् आह अतश्चेति ।
-
-कर्म-कर्त्रैक्यं न संभवतीति हेतुः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sutra 15. Taddhetuvyapadesachcha.**
 
@@ -9115,6 +9783,19 @@ Because also He (the Anandamaya) is declared (in the context) to be the cause of
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतश्चआनन्दयितव्याज्जीवादानन्दयिताऽयमन्य आनन्दमयः परमात्मेति विज्ञायते।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+फलित-हेतुम् आह अतश्चेति ।
+
+कर्म-कर्त्रैक्यं न संभवतीति हेतुः ।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9125,9 +9806,12 @@ Because also He (the Anandamaya) is declared (in the context) to be the cause of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the passage quoted the term 'bliss' denotes him who abounds in bliss, as will be shown later on.--A further reason is given in the next Sūtra.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9152,9 +9836,19 @@ In the passage quoted the term 'bliss' denotes him who abounds in bliss, as will
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And for this reason also, the Self of bliss is other than the individual soul:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For He Himself causes bliss." [Taitt. Up. II. 7. 1.]. In this passage, by means of the statement-'He Himself causes bliss'-it is declared that He is the cause of bliss to the individual selves. Therefore it is to be understood that this bliss-giver who is the Anandamaya is that Highest Self who is different from the individual self that is to be blessed. And it will be stated presently that the Anandamaya Himself is here 390 denoted by the word Ananda (or Bliss.) The Anandamaya is different from the individual self for the following reason also:-
+
+> **Note 390:** Vide Sri-Bhashya under Ved. Sūt. I. 1. 20. infra.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9165,13 +9859,6 @@ And for this reason also, the Self of bliss is other than the individual soul:
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथानन्द-वल्लीम् आदि-मध्यान्ततो ऽनुसंघाय अर्थं निष्क्रष्टु-कामः प्रथम् अनुपक्रम स्थ-हेतुम् अवतारयति इतश्चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For He Himself causes bliss." [Taitt. Up. II. 7. 1.]. In this passage, by means of the statement-'He Himself causes bliss'-it is declared that He is the cause of bliss to the individual selves. Therefore it is to be understood that this bliss-giver who is the Anandamaya is that Highest Self who is different from the individual self that is to be blessed. And it will be stated presently that the Anandamaya Himself is here 390 denoted by the word Ananda (or Bliss.) The Anandamaya is different from the individual self for the following reason also:-
-
-> **Note 390:** Vide Sri-Bhashya under Ved. Sūt. I. 1. 20. infra.
 </details>
 </details>
 
@@ -9184,17 +9871,14 @@ For He Himself causes bliss." [Taitt. Up. II. 7. 1.]. In this passage, by means 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16. And because that (Brahman) which is referred to in the mantra is declared (to be the ānandamaya).
 </details>
 
-<details><summary>मूलम्</summary>
-
-१६. मान्त्रवर्णिकमेव च गीयते ॥ १-१-१६ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 16. Mantravarṇikameva cha gīyate.**
 
@@ -9203,6 +9887,12 @@ For He Himself causes bliss." [Taitt. Up. II. 7. 1.]. In this passage, by means 
 That same Brahman who is denoted by the words of the mantra, which begins with "The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II. 1. 1 ], is spoken of as the Anandamaya.
 
 > **Note 391:** This mantra is to the following effect: "The Brahman is Existence, Knowledge, Infinity; He is hidden in the cave of the heart, in the highest ether; and he who knows (Him thus) attains along with the Omniscient Brahman all the auspicious qualities." Taitt. Up. II. 1. I. The word Mantra means a metrical composition,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+१६. मान्त्रवर्णिकमेव च गीयते ॥ १-१-१६ ॥
 </details>
 </details>
 
@@ -9217,9 +9907,19 @@ That same Brahman who is denoted by the words of the mantra, which begins with "
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That Brahman which is described in the mantra, 'True Being, knowledge, infinite is Brahman,' is proclaimed as the Self abounding in bliss.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी आनंदमय जीव से भिन्न है कि-
+
+८ सत्यं ज्ञानमनंतं ब्रह्म" इस मंत्र में उल्लेख्य ब्रह्म को ही बार-बार "आनंदमय " नाम से बतलाया गया है। इसलिए जीव स्वरूप से भिन्न परब्रह्म है, ऐसा निश्चित होता है। "ब्रह्मवेसा ही परब्रह्म को प्राप्त करता है" इस मंत्र में भी जीव के प्राप्य ब्रह्म का निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9233,13 +9933,6 @@ That Brahman which is described in the mantra, 'True Being, knowledge, infinite 
 
 शाब्द एवार्थः, न तु उच्छब्दः फलित इति ज्ञापयितुं वर्ण-शब्दः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी आनंदमय जीव से भिन्न है कि-
-
-८ सत्यं ज्ञानमनंतं ब्रह्म" इस मंत्र में उल्लेख्य ब्रह्म को ही बार-बार "आनंदमय " नाम से बतलाया गया है। इसलिए जीव स्वरूप से भिन्न परब्रह्म है, ऐसा निश्चित होता है। "ब्रह्मवेसा ही परब्रह्म को प्राप्त करता है" इस मंत्र में भी जीव के प्राप्य ब्रह्म का निर्देश किया गया है।
-</details>
 </details>
 
 ---
@@ -9251,9 +9944,17 @@ That Brahman which is described in the mantra, 'True Being, knowledge, infinite 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that Brahman is the highest Brahman, other than the individual soul;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that (Anandamaya) is the Highest Brahman who is different from what constitutes the essential nature of the individual self. And accordingly, by means of the passage" He who knows the Brahman attains the Highest."—[Taitt. Up. II. 1. 1.], it is pointed out that the Brahman is the object that is to be attained by the individual self. In (the sentence)-" This is stated in relation to That."—[Taitt. Up. II. 1. 1.], (the word) 'That' means the Brahman.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9264,11 +9965,6 @@ And that Brahman is the highest Brahman, other than the individual soul;
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ततः किम् इत्य् अत्राह तत्त्विति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that (Anandamaya) is the Highest Brahman who is different from what constitutes the essential nature of the individual self. And accordingly, by means of the passage" He who knows the Brahman attains the Highest."—[Taitt. Up. II. 1. 1.], it is pointed out that the Brahman is the object that is to be attained by the individual self. In (the sentence)-" This is stated in relation to That."—[Taitt. Up. II. 1. 1.], (the word) 'That' means the Brahman.
 </details>
 </details>
 
@@ -9285,9 +9981,12 @@ And that (Anandamaya) is the Highest Brahman who is different from what constitu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the passage 'He who knows Brahman attains the Highest' refers to Brahman as something to be obtained by the individual soul,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9317,9 +10016,22 @@ for the passage 'He who knows Brahman attains the Highest' refers to Brahman as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the words 'On this the following verse is recorded' show that the verse is related to that same Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Having that (Brahman) in view, that is, accepting Him as the thing to be taught, this rik (or verse) is repeated by those who study the Vedas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तदेषाभ्युक्ता" ( तत् = ब्रह्म को अभिमुख करके एषा = ऋक् मत्र+उक्ता = पाठकों द्वारा कहा गया ) इस मंत्र में ब्रह्म को प्रतिपाद्य मानकर पाठकों ने उसका विश्लेषण किया है यह मंत्र उपरोक्त ब्राह्मण मंत्र का ही परिष्कृत अर्थ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9340,16 +10052,6 @@ and the words 'On this the following verse is recorded' show that the verse is r
 
 उक्तेति कथिते पौरुषेयत्वशङ्का स्यादिति तद्-व्युदासार्थम् आह - **अध्येतृभिर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Having that (Brahman) in view, that is, accepting Him as the thing to be taught, this rik (or verse) is repeated by those who study the Vedas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तदेषाभ्युक्ता" ( तत् = ब्रह्म को अभिमुख करके एषा = ऋक् मत्र+उक्ता = पाठकों द्वारा कहा गया ) इस मंत्र में ब्रह्म को प्रतिपाद्य मानकर पाठकों ने उसका विश्लेषण किया है यह मंत्र उपरोक्त ब्राह्मण मंत्र का ही परिष्कृत अर्थ है।
-</details>
 </details>
 
 ---
@@ -9364,9 +10066,19 @@ Having that (Brahman) in view, that is, accepting Him as the thing to be taught,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The mantra thus is meant to render clear the meaning of the Brāhmaṇa passage. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that the subject mentioned in the brahmana392 is clearly explained by means of this mantra.
+
+> **Note 392:** A Brahmana is a prose commentary on a Mantra or a metrical composition. The Taittirīyopaniṣhad consists also of a miscellaneous collection of Mantras and Brahmanas like the Taittiriya-Samhita itself.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9385,13 +10097,6 @@ The mantra thus is meant to render clear the meaning of the Brāhmaṇa passage.
 
 नित्य-निर्दोषत्वाविशेषात् मन्त्र-ब्राह्मणयोः प्राबल्य-दौर्बल्य-विभागो ऽनुपपन्न इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that the subject mentioned in the brahmana392 is clearly explained by means of this mantra.
-
-> **Note 392:** A Brahmana is a prose commentary on a Mantra or a metrical composition. The Taittirīyopaniṣhad consists also of a miscellaneous collection of Mantras and Brahmanas like the Taittiriya-Samhita itself.
-</details>
 </details>
 
 ---
@@ -9404,9 +10109,17 @@ The meaning is that the subject mentioned in the brahmana392 is clearly explaine
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the Brahman to be reached by the meditating Devotee must be something different from him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि - उपासक जीव का उपास्य ब्रह्म जीव से निश्चित ही विलक्षण है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9419,11 +10132,6 @@ Now the Brahman to be reached by the meditating Devotee must be something differ
 एवं मन्त्र-वर्णेन जीव-ब्रह्म-भेदसिद्धिं फलितां दर्शयति जीवस्येति ।
 
 प्राप्तुरस्योपासकात्म-स्वरूपस्य, प्राप्तव्यस्य परब्रह्मणश् च कथम् ऐक्यम् इत्य् अर्थः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि - उपासक जीव का उपास्य ब्रह्म जीव से निश्चित ही विलक्षण है।
 </details>
 </details>
 
@@ -9442,9 +10150,26 @@ Now the Brahman to be reached by the meditating Devotee must be something differ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same point is rendered clear by all the following Brāhmaṇa passages and mantras: 'from that same Self sprang ether,' and so on. The Self abounding in bliss therefore is other than the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The object to be attained by the individual self who is the worshipper is certainly the Brahman who is entirely distinct from him. And immediately afterwards (in the context), by means of the succeeding brahmanas as well as the mantras, beginning with the passage-" From that same Self, indeed, the spatial ether came into existence." [Taitt. Up. II. 1. 1.], this same (thing) is clearly expounded. Therefore the Anandamaya is different from the individual self.
+
+Here he (a pūrvapakṣhin) might say thus:-No doubt, He who has to be attained (by the individual self) must be different from the individual self who is the worshipper. Nevertheless, the Brahman denoted by the words of the mantra (above) is not a different thing from the individual self; but, on the other hand, He is that pure essential nature of the aforesaid worshipper himself, which is devoid of even the smallest taint of all evils, which is devoid of attributes, and which is pure undifferentiated intelligence. That same (essential nature of the individual self) is clearly brought out by means of the mantra begin. ning with "The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1.]. That same (essential nature of the individual self) again is known to be devoid of attributes owing to its being beyond the province of speech and mind, in accordance with the passage-"Without being able to attain Him, speech returns with the mind." [Taitt. Up. II. 9. 1.]. Hence, it is that same (essential nature of the individual self) which is denoted by the words of the mantra (under reference). Consequently the Anandamaya is not other than that (essential nature of the individual self).
+
+To this he (the Sūtrakāra) gives the following reply:-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य प्रकरण में भी जैसे -' इसी आत्मा से आकाश हुआ" इस वाक्य से प्रारंभ करके उत्तरोत्तर ब्राह्मण और वैदिक मंत्रों में इसी तथ्य को विशद किया गया है इसलिए जीव से भिन्न ही आनंदमय है, ऐसा सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9461,20 +10186,6 @@ The same point is rendered clear by all the following Brāhmaṇa passages and m
 
 तद्धि "आनन्दमयो ऽभ्यासात्" इति सूत्र-शेषम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The object to be attained by the individual self who is the worshipper is certainly the Brahman who is entirely distinct from him. And immediately afterwards (in the context), by means of the succeeding brahmanas as well as the mantras, beginning with the passage-" From that same Self, indeed, the spatial ether came into existence." [Taitt. Up. II. 1. 1.], this same (thing) is clearly expounded. Therefore the Anandamaya is different from the individual self.
-
-Here he (a pūrvapakṣhin) might say thus:-No doubt, He who has to be attained (by the individual self) must be different from the individual self who is the worshipper. Nevertheless, the Brahman denoted by the words of the mantra (above) is not a different thing from the individual self; but, on the other hand, He is that pure essential nature of the aforesaid worshipper himself, which is devoid of even the smallest taint of all evils, which is devoid of attributes, and which is pure undifferentiated intelligence. That same (essential nature of the individual self) is clearly brought out by means of the mantra begin. ning with "The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1.]. That same (essential nature of the individual self) again is known to be devoid of attributes owing to its being beyond the province of speech and mind, in accordance with the passage-"Without being able to attain Him, speech returns with the mind." [Taitt. Up. II. 9. 1.]. Hence, it is that same (essential nature of the individual self) which is denoted by the words of the mantra (under reference). Consequently the Anandamaya is not other than that (essential nature of the individual self).
-
-To this he (the Sūtrakāra) gives the following reply:-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य प्रकरण में भी जैसे -' इसी आत्मा से आकाश हुआ" इस वाक्य से प्रारंभ करके उत्तरोत्तर ब्राह्मण और वैदिक मंत्रों में इसी तथ्य को विशद किया गया है इसलिए जीव से भिन्न ही आनंदमय है, ऐसा सिद्ध होता है।
-</details>
 </details>
 
 ### प्राप्य-प्राप्त्र्-अभेदः?
@@ -9489,9 +10200,12 @@ To this he (the Sūtrakāra) gives the following reply:-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here an opponent argues as follows:--We indeed must acknowledge that the object to be reached is something different from the meditating Devotee; but the fact is that the Brahman described in the mantra does not substantially differ from the individual soul;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9515,9 +10229,17 @@ Here an opponent argues as follows:--We indeed must acknowledge that the object 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that Brahman is nothing but the soul of the Devotee in its pure state, consisting of mere non-differenced intelligence, free from all shade of Nescience. To this pure condition it is reduced in the mantra describing it as true Being, knowledge, infinite.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर विपक्षी कहते हैं कि--उपासक से उपास्य का भेद होना चाहिए परन्तु मंत्रोक्त ब्रह्म, जीव से भिन्न नहीं है, उपासक का जो अविद्या रहित निर्विशेष चिन्मात्र एकरस शुद्ध स्वरूप है उसी को "सत्यं ज्ञानमनन्तं ब्रह्म" मंत्र द्वारा बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9534,11 +10256,6 @@ that Brahman is nothing but the soul of the Devotee in its pure state, consistin
 गन्ध-शब्देनापारमार्थ्यं फलितम्;  
 अपुनः-संबन्धो वाऽभिप्रेतः ।  
 शुद्धम्- कर्म तत्-फलान्वय-रहितम् ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर विपक्षी कहते हैं कि--उपासक से उपास्य का भेद होना चाहिए परन्तु मंत्रोक्त ब्रह्म, जीव से भिन्न नहीं है, उपासक का जो अविद्या रहित निर्विशेष चिन्मात्र एकरस शुद्ध स्वरूप है उसी को "सत्यं ज्ञानमनन्तं ब्रह्म" मंत्र द्वारा बतलाया गया है।
 </details>
 </details>
 
@@ -9557,9 +10274,17 @@ that Brahman is nothing but the soul of the Devotee in its pure state, consistin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A subsequent passage, 'that from which all speech, with the mind, turns away, unable to reach it' (II. 9), expresses this same state of non-differentiation, describing it as lying beyond mind and speech.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी का "यतो वाचो" आदि मंत्र से अवाङ् मनस अगोचर प्रतिपादन किया गया है, शुद्धावस्था- पन्न जीव ही मंत्रों का प्रतिपाद्य है, उससे भिन्न कोई अन्य आनंदमय नहीं है। इस कथन का उत्तर देते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9577,11 +10302,6 @@ A subsequent passage, 'that from which all speech, with the mind, turns away, un
 
 उपासक-प्राप्य-भेदो ऽवस्थाभेदेनाप्य् उपपन्न इति न जीव-विलक्षणत्व-सिद्धिर् इत्यर्थः ॥ 16 ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी का "यतो वाचो" आदि मंत्र से अवाङ् मनस अगोचर प्रतिपादन किया गया है, शुद्धावस्था- पन्न जीव ही मंत्रों का प्रतिपाद्य है, उससे भिन्न कोई अन्य आनंदमय नहीं है। इस कथन का उत्तर देते हैं-
-</details>
 </details>
 
 ---
@@ -9596,9 +10316,12 @@ A subsequent passage, 'that from which all speech, with the mind, turns away, un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is this therefore to which the mantra refers, and the Self of bliss is identical with it.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9618,9 +10341,12 @@ It is this therefore to which the mantra refers, and the Self of bliss is identi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --To this view the next Sūtra replies.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9636,9 +10362,12 @@ It is this therefore to which the mantra refers, and the Self of bliss is identi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17. Not the other, on account of impossibility.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9657,22 +10386,14 @@ It is this therefore to which the mantra refers, and the Self of bliss is identi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The other than the highest Self, i.e. the one called jīva, even in the state of release, is not that Self which the mantra describes; for this is not possible.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमात्मन इतरो जीवशब्दाभिलप्यो मुक्तावस्थोऽपि न भवति मान्त्रवर्णिकः। कुतः? अनुपपत्तेः।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**नेतरो ऽनुपपत्तेः ॥** इतर-शब्दस्य सप्रतियोगिकत्वात् परमात्मन इत्युक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sutra 17. Netaronupapatteḥ.**
 
@@ -9689,6 +10410,17 @@ He who is different from the Highest Self and is denoted by the word jiva (which
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+परमात्मन इतरो जीवशब्दाभिलप्यो मुक्तावस्थोऽपि न भवति मान्त्रवर्णिकः। कुतः? अनुपपत्तेः।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**नेतरो ऽनुपपत्तेः ॥** इतर-शब्दस्य सप्रतियोगिकत्वात् परमात्मन इत्युक्तम् ।
+</details>
+</details>
+
 ---
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9699,9 +10431,12 @@ He who is different from the Highest Self and is denoted by the word jiva (which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For to a Self of that kind unconditioned intelligence (such as is, in the mantra, ascribed to Brahman; cp. the term 'vipaścitā') cannot belong.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9735,9 +10470,17 @@ For to a Self of that kind unconditioned intelligence (such as is, in the mantra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Unconditioned intelligence is illustrated by the power of all one's purposes realising themselves; as expressed in the text 'He desired, may I be many, may I grow forth.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसका अभिन्न रूप से किसी भी मंत्र में उल्लेख नहीं मिलता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9748,11 +10491,6 @@ Unconditioned intelligence is illustrated by the power of all one's purposes rea
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 न केवलं निरुपपदत्वात् विपश्चित्त्वस्य निरुपाधिकत्वम् अर्थ-सिद्धम्; श्रुति-सिद्धम् अपीत्याह इदमेवेति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसका अभिन्न रूप से किसी भी मंत्र में उल्लेख नहीं मिलता।
 </details>
 </details>
 
@@ -9768,9 +10506,17 @@ Unconditioned intelligence is illustrated by the power of all one's purposes rea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Intelligence (vipaścittvam, i.e. power of insight into various things) does indeed belong to the soul in the state of release;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निर्विशेष विशुद्ध स्वरूप आत्मा का निरुपाधिक विपश्चित्व "सोऽकामयत" इत्यादि मंत्र में सत्य संकल्पन्व के रूप से बतलाया गया है। अनेक तत्त्वों की युगपत दर्शन शक्ति को ही विपश्चित्त्व कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9791,11 +10537,6 @@ Intelligence (vipaścittvam, i.e. power of insight into various things) does ind
 पृषच्छब्दावयवत-कारलोपवत् यच्छब्दलोपः ।  
 पाणिनिवत् आप्ततम-मुनिभिः कृत-निर्वाहत्वात् ईदृश-शब्दानां साधुत्वस्य पाणिन्यभिमतत्वम् अनेन ज्ञातं भवति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निर्विशेष विशुद्ध स्वरूप आत्मा का निरुपाधिक विपश्चित्व "सोऽकामयत" इत्यादि मंत्र में सत्य संकल्पन्व के रूप से बतलाया गया है। अनेक तत्त्वों की युगपत दर्शन शक्ति को ही विपश्चित्त्व कहते हैं।
-</details>
 </details>
 
 ---
@@ -9810,9 +10551,17 @@ Intelligence (vipaścittvam, i.e. power of insight into various things) does ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but as in the Saṁsāra state the same soul is devoid of such insight, we cannot ascribe to it non-conditioned intelligence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" पृषोदरादि" व्याकरणीय सूत्र से पश्यत् पद के अवयव यत् अश को लुप्त करके विपश्चित् शब्द बनाया जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9832,11 +10581,6 @@ but as in the Saṁsāra state the same soul is devoid of such insight, we canno
 
 न संभवतीतीत्यत्र इतिशब्दः सूत्र स्थ-पञ्चमीव्याख्यानम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" पृषोदरादि" व्याकरणीय सूत्र से पश्यत् पद के अवयव यत् अश को लुप्त करके विपश्चित् शब्द बनाया जाता है।
-</details>
 </details>
 
 ---
@@ -9854,9 +10598,24 @@ but as in the Saṁsāra state the same soul is devoid of such insight, we canno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if the released soul is viewed as being mere non-differenced intelligence, it does not possess the capacity of seeing different things, and hence cannot of course possess vipaścittva in the sense stated above. That, however, the existence of a substance devoid of all difference cannot be proved by any means of knowledge, we have already shown before.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been already 394 pointed out that the thing which is devoid of attributes cannot be made out by any accepted criteria of truth whatsoever.
+
+> **Note 394:** Vide supra pp. 54 to 60.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि मुक्त जीवात्मा में भी विपश्चित्व हो सकता है, उसी आत्मा का संसार दशा में अविपश्चित्व भी संभव है, उसमें निरुपाधिक विपश्चित्व नहीं हो सकता। निर्विशेष चिन्मात्र अवस्था वाले मुक्तात्मा में एक साथ सब कुछ जान लेने की क्षमता भी नहीं है, इसलिए उसमें विपश्चित्त्व नहीं हो सकता, और न किसी भी प्रमाण से निर्विशेष वस्तु प्रमाणित की जा सकती है, ऐसा हम पहिले ही बतला चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9873,18 +10632,6 @@ And if the released soul is viewed as being mere non-differenced intelligence, i
 यदीत्य्-अनुज्ञा(न)प्रदर्शनम् (नार्थम्) ।
 
 तर्हि किमवगमयेद् इत्य् अपेक्षायाम् न केवलम् इष्टा-बोधकत्वम्, किंत्व् अनिष्ट-बोधकत्वं चेत्यभिप्रयन्नाह अपि त्विति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been already 394 pointed out that the thing which is devoid of attributes cannot be made out by any accepted criteria of truth whatsoever.
-
-> **Note 394:** Vide supra pp. 54 to 60.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि मुक्त जीवात्मा में भी विपश्चित्व हो सकता है, उसी आत्मा का संसार दशा में अविपश्चित्व भी संभव है, उसमें निरुपाधिक विपश्चित्व नहीं हो सकता। निर्विशेष चिन्मात्र अवस्था वाले मुक्तात्मा में एक साथ सब कुछ जान लेने की क्षमता भी नहीं है, इसलिए उसमें विपश्चित्त्व नहीं हो सकता, और न किसी भी प्रमाण से निर्विशेष वस्तु प्रमाणित की जा सकती है, ऐसा हम पहिले ही बतला चुके हैं।
 </details>
 </details>
 
@@ -9904,9 +10651,22 @@ It has been already 394 pointed out that the thing which is devoid of attributes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Again, if the clause 'from whence speech returns,' &c., were meant to express that speech and mind return from Brahman, this could not mean that the Real is devoid of all difference, but only that mind and speech are not means for the knowledge of Brahman. And from this it would follow that Brahman is something altogether empty, futile.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the passage- "(Without being able to attain) Him, speech returns (with the mind)." [Taitt. Up. II. 9. 1.]-declare the return of speech and mind from the Brahman (without attaining Him), it (surely) can not thereby become capable of giving rise to the knowledge of the attributelessness of (that) Being. But, on the other hand, it will merely tell us that speech and mind form no means of proving that (Being).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यतो वाचो निवर्त्तन्ते" इस वाक्य को यदि, वाणी और मन से निवृत्ति प्रतिपादक मान लें तो भी निर्विशेष वस्तु की प्रतीति उक्त वाक्य से नहीं होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9922,16 +10682,6 @@ Again, if the clause 'from whence speech returns,' &c., were meant to express th
 ।
 
 द्वितीय-शिरसो ऽभ्युपगमो वक्ष्यत इति प्रथमशिरसि तुच्छत्वम् उक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the passage- "(Without being able to attain) Him, speech returns (with the mind)." [Taitt. Up. II. 9. 1.]-declare the return of speech and mind from the Brahman (without attaining Him), it (surely) can not thereby become capable of giving rise to the knowledge of the attributelessness of (that) Being. But, on the other hand, it will merely tell us that speech and mind form no means of proving that (Being).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यतो वाचो निवर्त्तन्ते" इस वाक्य को यदि, वाणी और मन से निवृत्ति प्रतिपादक मान लें तो भी निर्विशेष वस्तु की प्रतीति उक्त वाक्य से नहीं होगी।
 </details>
 </details>
 
@@ -9954,9 +10704,26 @@ If the passage- "(Without being able to attain) Him, speech returns (with the mi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let us examine the context. The whole section, beginning with 'He who knows Brahman reaches Brahman,' declares that Brahman is all-knowing, the cause of the world, consisting of pure bliss, the cause of bliss in others; that through its mere wish it creates the whole universe comprising matter and souls; that entering into the universe of created things it constitutes their Self; that it is the cause of fear and fearlessness; that it rules Vāyu Āditya and other divine beings; that its bliss is ever so much superior to all other bliss; and many other points. Now, all at once, the clause 'from whence speech returns' is said to mean that neither speech nor mind applies to Brahman, and that thus there are no means whatever of knowing Brahman! This is idle talk indeed!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And accordingly, He will acquire the character of a mere nothing. Beginning with the statement 395.
+
+"He who knows the Brahman attains (the Highest)", it is mentioned (in the scripture) that the Brahman is omniscient, that He is the, cause of the world, that He is the only abode of knowledge and bliss, that He is the bestower of bliss on all others, that He is, of His own free will, the creator of the whole world made up of the intelligent things and the non-intelligent things, that He forms the Self of the whole series of created things by entering into them, that He is the cause of fear and of fearlessness, that He is the ruler of the wind, the sun, &c., that He possesses that bliss which is unsurpassed in the order in which each succeeding bliss is a hundredfold of the bliss immediately preceding it, and that He is many other such things. And it is the idle talk of a deluded person to say that the Brahman is, after all (these are mentioned), declared to be incapable of any proof, in as much as speech and mind cannot operate (so as to give rise to any knowledge) in relation to the Brahman.
+
+> **Note 395:** Taitt Up. 11. I, I,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु वाणी और मन से उसकी अप्रामाणिकता ज्ञात होती है, यदि वाणी और मन से उसे अज्ञात मानकर निर्विशेष बतलाने की चेष्टा करेंगे तो ब्रह्म में तुच्छता मा जायगी। "ब्रह्मविदाप्नोति परं" वाक्य से प्रारंभ करके ब्रह्म की विपश्चित्व, जगत्कारणता, आनंदे कानता आनंददातृता, संकल्प मात्र से जड चेतन संपूर्ण जगत सृष्टि की शक्तिमत्ता, सृष्टि जगत में अनुस्यूत होकर तात्मकता, भय अभय की कारणता, वायु आदि की शासकता, निरतिशय आनंदमयता आदि अनेक शतगुणितोत्तर क्रम से वर्णित गुणों का प्रतिपादन करके अन्त में यह कह दिया जाय कि उक्त वाक्य ब्रह्म की निर्वि शेषता का प्रतिपादक है, तो ऐसा कथन नितान्त भ्रामक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9978,20 +10745,6 @@ Let us examine the context. The whole section, beginning with 'He who knows Brah
 अन्यच्चेति आदित्य-मण्डलान्त-वर्तित्वादिकं विवक्षितम् ।
 
 एवम्पूर्वापर-वाक्य-व्याहति-परिहारार्थं स्वरूपम् अङ्गीक्रियते चेत्, तद्वत् गुणाश्च स्वीकार्या इत्युक्तं भवति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And accordingly, He will acquire the character of a mere nothing. Beginning with the statement 395.
-
-"He who knows the Brahman attains (the Highest)", it is mentioned (in the scripture) that the Brahman is omniscient, that He is the, cause of the world, that He is the only abode of knowledge and bliss, that He is the bestower of bliss on all others, that He is, of His own free will, the creator of the whole world made up of the intelligent things and the non-intelligent things, that He forms the Self of the whole series of created things by entering into them, that He is the cause of fear and of fearlessness, that He is the ruler of the wind, the sun, &c., that He possesses that bliss which is unsurpassed in the order in which each succeeding bliss is a hundredfold of the bliss immediately preceding it, and that He is many other such things. And it is the idle talk of a deluded person to say that the Brahman is, after all (these are mentioned), declared to be incapable of any proof, in as much as speech and mind cannot operate (so as to give rise to any knowledge) in relation to the Brahman.
-
-> **Note 395:** Taitt Up. 11. I, I,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु वाणी और मन से उसकी अप्रामाणिकता ज्ञात होती है, यदि वाणी और मन से उसे अज्ञात मानकर निर्विशेष बतलाने की चेष्टा करेंगे तो ब्रह्म में तुच्छता मा जायगी। "ब्रह्मविदाप्नोति परं" वाक्य से प्रारंभ करके ब्रह्म की विपश्चित्व, जगत्कारणता, आनंदे कानता आनंददातृता, संकल्प मात्र से जड चेतन संपूर्ण जगत सृष्टि की शक्तिमत्ता, सृष्टि जगत में अनुस्यूत होकर तात्मकता, भय अभय की कारणता, वायु आदि की शासकता, निरतिशय आनंदमयता आदि अनेक शतगुणितोत्तर क्रम से वर्णित गुणों का प्रतिपादन करके अन्त में यह कह दिया जाय कि उक्त वाक्य ब्रह्म की निर्वि शेषता का प्रतिपादक है, तो ऐसा कथन नितान्त भ्रामक है।
 </details>
 </details>
 
@@ -10015,6 +10768,24 @@ And accordingly, He will acquire the character of a mere nothing. Beginning with
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+In the clause '(that) from which speech returns,' the relative pronoun 'from which' denotes bliss; this bliss is again explicitly referred to in the clause 'knowing the bliss of Brahman'--the genitive 'of Brahman' intimating that the bliss belongs to Brahman; what then could be the meaning of this clause which distinctly speaks of a knowledge of Brahman, if Brahman had at the same time to be conceived as transcending all thought and speech? What the clause really means rather is that if one undertakes to state the definite amount of the bliss of Brahman
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the word Ananda (or Bliss) in the expression "He who knows the Bliss of the Brahman"—[Taitt. Up. II. 9. 1.], this passage refers to the Bliss pointed out by the word yat in the expression" (Without being able to attain) that (Bliss) speech returns (with the mind)"—[Taitt. Up. II. 9. 1.]; it then says that that Bliss is related to the Brahman by distinctly mentioning that it belongs to the Brahman; and if, by saying he who knows', it then speaks of the knowledge of that same Bliss which is beyond the province of speech and mind, it will be, like the bellowing noise of an old bull and other such things, (altogether) meaningless, and will not at all fall within the class of what are called sentences. Accordingly, it (viz. this passage) proceeds to give the definite measurement of the excellence of the Bliss of the Brahman in that order in which each succeeding bliss is a hundred fold of the bliss (immediately preceding it); and then speech and mind return from Him (without attaining Him) on account of that (Bliss) being incapable of (such) definite measurement. And it is this that is stated in the expression (Without being able to attain) that (Bliss) speech returns (with the mind)'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यतो वाचो" वाक्य मे " यत्" पद जिस तत्त्व का निर्देश करता है "आनंद ब्रह्मणो" वाक्य "आनंद" पद से उसी तत्व का प्रतिनिर्देश करके ब्रह्मणः पद से उसका संबंध बतलाता है, यदि उसी वाङ्मनसातीत को विद्वान" पद वाच्य ज्ञाता कहा जाये तो उक्त वाक्य ' जरद्गव" इत्यादि वाक्य को तरह निरर्थक हो जायगा। अर्थात् ज्ञाता और ज्ञेय का स्पष्ट होल्लेख होते हुए भी उसे अभिन्न बतलाना क्लिष्ट कल्पना मात्र है।
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > > अनन्वितार्थोदाहरणतया शाबर-भाष्य- दर्शितम्, 
@@ -10026,11 +10797,6 @@ And accordingly, He will acquire the character of a mere nothing. Beginning with
 > इत्यादि ; तादृशपदजातवदित्यर्थः ।
 
 इति भाष्यार्थदर्पणे। 
-</details>
-
-<details><summary>Thibaut</summary>
-
-In the clause '(that) from which speech returns,' the relative pronoun 'from which' denotes bliss; this bliss is again explicitly referred to in the clause 'knowing the bliss of Brahman'--the genitive 'of Brahman' intimating that the bliss belongs to Brahman; what then could be the meaning of this clause which distinctly speaks of a knowledge of Brahman, if Brahman had at the same time to be conceived as transcending all thought and speech? What the clause really means rather is that if one undertakes to state the definite amount of the bliss of Brahman
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10045,16 +10811,6 @@ In the clause '(that) from which speech returns,' the relative pronoun 'from whi
 यच्-छब्द-निर्दिष्टम् आनन्दम् इत्य् अत्र "कश्चै(स्यै)ष मौनः" "यतो न वेदाः" इति सनत्-सुजातोक्त-श्लोक-द्वयैकार्थ्यम् अनुसन्धेयम् ।
 
 व्यतिरेक-निर्देशेन- भेद-निर्देशेन; वैयधिकरण्येनेत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the word Ananda (or Bliss) in the expression "He who knows the Bliss of the Brahman"—[Taitt. Up. II. 9. 1.], this passage refers to the Bliss pointed out by the word yat in the expression" (Without being able to attain) that (Bliss) speech returns (with the mind)"—[Taitt. Up. II. 9. 1.]; it then says that that Bliss is related to the Brahman by distinctly mentioning that it belongs to the Brahman; and if, by saying he who knows', it then speaks of the knowledge of that same Bliss which is beyond the province of speech and mind, it will be, like the bellowing noise of an old bull and other such things, (altogether) meaningless, and will not at all fall within the class of what are called sentences. Accordingly, it (viz. this passage) proceeds to give the definite measurement of the excellence of the Bliss of the Brahman in that order in which each succeeding bliss is a hundred fold of the bliss (immediately preceding it); and then speech and mind return from Him (without attaining Him) on account of that (Bliss) being incapable of (such) definite measurement. And it is this that is stated in the expression (Without being able to attain) that (Bliss) speech returns (with the mind)'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यतो वाचो" वाक्य मे " यत्" पद जिस तत्त्व का निर्देश करता है "आनंद ब्रह्मणो" वाक्य "आनंद" पद से उसी तत्व का प्रतिनिर्देश करके ब्रह्मणः पद से उसका संबंध बतलाता है, यदि उसी वाङ्मनसातीत को विद्वान" पद वाच्य ज्ञाता कहा जाये तो उक्त वाक्य ' जरद्गव" इत्यादि वाक्य को तरह निरर्थक हो जायगा। अर्थात् ज्ञाता और ज्ञेय का स्पष्ट होल्लेख होते हुए भी उसे अभिन्न बतलाना क्लिष्ट कल्पना मात्र है।
 </details>
 </details>
 
@@ -10073,19 +10829,22 @@ By means of the word Ananda (or Bliss) in the expression "He who knows the Bliss
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 – the superabundance of which is illustrated by the successive multiplications with hundred – mind and speech have to turn back powerless, since no such definite amount can be assigned.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतश्शतगुणितोत्तरक्रमेण ब्रह्मानन्दस्यातिशयेयत्तां वक्तुमुद्यम्य तस्येयत्ताया अभावादेव वाङ्मनसयोस्ततो निवृत्तिः यतो वाचो निवर्तन्ते (तै.आन.९) इत्युच्यते।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 शतगुणितोत्तर क्रम से सर्वाधिक ब्रह्मानंद ही अतिशय इमसा रहित निस्सीम है, इसीलिए वाक्य और मन उसकी थाह न पाकर निवृत्त हो जाते हैं, यही "यतो वाचो" वाक्य का तात्पर्य है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतश्शतगुणितोत्तरक्रमेण ब्रह्मानन्दस्यातिशयेयत्तां वक्तुमुद्यम्य तस्येयत्ताया अभावादेव वाङ्मनसयोस्ततो निवृत्तिः यतो वाचो निवर्तन्ते (तै.आन.९) इत्युच्यते।
 </details>
 </details>
 
@@ -10100,9 +10859,17 @@ By means of the word Ananda (or Bliss) in the expression "He who knows the Bliss
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He who knows the bliss of Brahman as not to be defined by any definite amount, does not fear anything.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is said that he who knows that Bliss of the Brahman, which is in this manner incapable of definite measurement, need not have any fear from anywhere.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10123,11 +10890,6 @@ He who knows the bliss of Brahman as not to be defined by any definite amount, d
 
 वाक्यत्वे व्याहतिर् अनिवार्येति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is said that he who knows that Bliss of the Brahman, which is in this manner incapable of definite measurement, need not have any fear from anywhere.
-</details>
 </details>
 
 ---
@@ -10144,17 +10906,14 @@ It is said that he who knows that Bliss of the Brahman, which is in this manner 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That, moreover, the all-wise being referred to in the mantra is other than the individual soul in the state of release, is rendered perfectly clear by what – in passages such as 'it desired,' &c.--is said about its effecting, through its mere volition, the origination and subsistence of the world, its being the inner Self of the world, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-किञ्च अस्य मान्त्रवर्णिकस्य विपश्चितः सोऽकामयत (तै.आन.६) इत्यारभ्य वक्ष्यमाणस्वसङ्कल्पाव प्तजगज्जन्मस्थितिजगदन्तरात्मत्वादेः मुक्तात्मस्वरूपादन्यत्वं सुस्पष्टमेव॥१७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover it is undoubtedly very clear that this omniscient Being who is denoted by the words of the mantra (under reference), and who is subsequently declared in the passage beginning with "He desired, &c."—[Taitt. Up. II. 6.1.], to have of His own free will thought it fit to create and preserve the world, to be the internal Self of the world, &c., has in consequence characteristics other than those which constitute the essential nature of the released individual self.
 </details>
@@ -10162,6 +10921,12 @@ Moreover it is undoubtedly very clear that this omniscient Being who is denoted 
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसे निस्सीम ब्रह्म के लिए ही कहा गया कि "जो उसे जानता है वह किसी से भयभीत नहीं होता। " मंत्राक्षरों के उल्लेख्य "विपश्चित् " की ' सोऽकामयत्" से लेकर स्वसंकल्प संपादित जगत सृष्टि स्थिति और जगदन्तर्यामिता पर्यन्त छवि बतलाकर, जीव के स्वरूप से सुस्पष्ट भिन्नता बतलाई गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च अस्य मान्त्रवर्णिकस्य विपश्चितः सोऽकामयत (तै.आन.६) इत्यारभ्य वक्ष्यमाणस्वसङ्कल्पाव प्तजगज्जन्मस्थितिजगदन्तरात्मत्वादेः मुक्तात्मस्वरूपादन्यत्वं सुस्पष्टमेव॥१७॥
 </details>
 </details>
 
@@ -10174,17 +10939,14 @@ Moreover it is undoubtedly very clear that this omniscient Being who is denoted 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And on account of the declaration of difference, the Self consisting of bliss is other than the individual soul:
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतश्चोभयावस्थात्प्रत्यगात्मनोऽन्य आनन्दमयः –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For the following reason also, the Anandamaya (or that which consists of bliss) is different from the individual self, who is capable of existing in both the states (of bondage and of final release).
 </details>
@@ -10192,6 +10954,12 @@ For the following reason also, the Anandamaya (or that which consists of bliss) 
 <details><summary>ललित-कृष्णः</summary>
 
 बद्ध मुक्त अवस्था वाले जीवात्मा से आनंदमय इसलिए भी भिन्न हैं कि-
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतश्चोभयावस्थात्प्रत्यगात्मनोऽन्य आनन्दमयः –
 </details>
 </details>
 
@@ -10204,9 +10972,12 @@ For the following reason also, the Anandamaya (or that which consists of bliss) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18. And on account of the declaration of difference.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10229,9 +11000,17 @@ For the following reason also, the Anandamaya (or that which consists of bliss) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The part of the chapter – beginning with the words 'From that same Self there sprang ether'--which sets forth the nature of the Brahman referred to in the mantra, declares its difference from the individual soul, no less than from the Selfs consisting of food, breath, and mind,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसी आत्मा से यह आकाश हुआ" ऐसा प्रारंभ करके मांत्रवणिक ब्रह्मबोधक "उस आनंदमय से विज्ञानमय आदि भिन्न हैं" इस वाक्य में प्राणमय आदि से जैसे आनंदमय की भिन्नता दिखलाई गई है, वैसे ही जीवात्मा से भी भेद का उल्लेख होने से, मंत्रवर्णोक्त आनंदमय निश्चित ही भिन्न प्रतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10250,11 +11029,6 @@ The part of the chapter – beginning with the words 'From that same Self there 
 तथापि गुणानां च सत्यत्वं दुरपह्नवम्, प्रमाण-सिद्धत्वात् ।  
 प्रामाणिकत्वं हि सत्यत्वम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसी आत्मा से यह आकाश हुआ" ऐसा प्रारंभ करके मांत्रवणिक ब्रह्मबोधक "उस आनंदमय से विज्ञानमय आदि भिन्न हैं" इस वाक्य में प्राणमय आदि से जैसे आनंदमय की भिन्नता दिखलाई गई है, वैसे ही जीवात्मा से भी भेद का उल्लेख होने से, मंत्रवर्णोक्त आनंदमय निश्चित ही भिन्न प्रतीत होता है।
-</details>
 </details>
 
 ---
@@ -10269,9 +11043,12 @@ The part of the chapter – beginning with the words 'From that same Self there 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 viz. in the clause 'different from this which consists of knowledge, is the other inner Self which consists of bliss.'--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10290,17 +11067,14 @@ viz. in the clause 'different from this which consists of knowledge, is the othe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Through this declaration of difference from the individual soul we know that the Self of bliss referred to in the mantra is other than the individual soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो जीवाद्भेदस्य व्यपदेशाच्चायं मान्त्रवर्णिक आनन्दमयोऽन्य एवेति ज्ञायते ॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sutra 18. Bhedavyapadeśāchcha.**
 
@@ -10317,6 +11091,12 @@ For the following reason also, (the Anandamaya) is different from the individual
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो जीवाद्भेदस्य व्यपदेशाच्चायं मान्त्रवर्णिक आनन्दमयोऽन्य एवेति ज्ञायते ॥१८॥
+</details>
+</details>
+
 ### अचित्-संसर्गः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10326,9 +11106,12 @@ For the following reason also, (the Anandamaya) is different from the individual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And on account of desire, the Self of bliss is other than the individual soul:
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10346,9 +11129,12 @@ And on account of desire, the Self of bliss is other than the individual soul:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19. And on account of desire, there is no regard to what is inferred (i.e. matter).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10415,25 +11201,14 @@ And on account of desire, the Self of bliss is other than the individual soul:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order that the individual soul which is enthralled by Nescience may operate as the cause of the world, it must needs be connected with non-sentient matter, called by such names as pradhāna, or ānumānika (that which is inferred). For such is the condition for the creative energy of Brahmā and similar beings.
 </details>
 
-<details><summary>मूलम्</summary>
-
-जीवस्याविद्यापरवशस्य जगत्कारणत्वे ह्यवर्जनीया आनुमानिक-प्रधानादिशब्दाभिधेयाचिद्वस्तुसंसर्गापेक्षा; तथैव हि चतुर्मुखादीनां कारणत्वम्,
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-जीवस्येति ।  
-अत्यन्तम् अचिद्-अनपेक्षत्वे  
-स्वरूप-परिणाम-प्रसङ्गः ।  
-देहातिरिक्ताचिद्-अनपेक्षत्वं देवादि-सृष्टौ चतुर्-मुखादीनाम् अप्य् अस्ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sutra 19. Kāmāchcha nānumānāpekṣhā.**
 
@@ -10447,6 +11222,20 @@ In connection with the act of creating the world, it is impossible for the indiv
 <details><summary>ललित-कृष्णः</summary>
 
 प्रधान आदि शब्द वाध्य आनुमानिक जड प्रकृति की अपेक्षा तो अविद्याsधीन जीवात्मा को ही जगत का कारण मानना पड़ेगा, इसीलिए जीव विशेष ब्रह्मा आदि को जगत् कर्ता माना भी गया। किंतु इस प्रसंग में 'सोऽकामयत" वाक्य से जड्संसर्ग रहित केवल ब्रह्म से ही जड चेतनात्मक समस्त सृष्टि 'इदं सव" इत्यादि से बतलाई गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+जीवस्याविद्यापरवशस्य जगत्कारणत्वे ह्यवर्जनीया आनुमानिक-प्रधानादिशब्दाभिधेयाचिद्वस्तुसंसर्गापेक्षा; तथैव हि चतुर्मुखादीनां कारणत्वम्,
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+जीवस्येति ।  
+अत्यन्तम् अचिद्-अनपेक्षत्वे  
+स्वरूप-परिणाम-प्रसङ्गः ।  
+देहातिरिक्ताचिद्-अनपेक्षत्वं देवादि-सृष्टौ चतुर्-मुखादीनाम् अप्य् अस्ति ।
 </details>
 </details>
 
@@ -10469,9 +11258,22 @@ In connection with the act of creating the world, it is impossible for the indiv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Our text, on the other hand, teaches that the creation of the aggregate of sentient and non-sentient things results from the mere wish of a being free from all connexion with non-sentient matter, 'He desired, may I be many, may I grow forth;' 'He sent forth all, whatever there is' (Taitt. Up. II, 6).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the present instance, however, the creation of wonderful intelligent and non-intelligent things is, in the statement-"He created all this, whatever there is."—[Taitt. Up. II. 6. 1.], declared to take place solely from that will, which belongs to Him who is devoid of any association with the non-intelligent thing (pradhana), and which is referred to in the statement-" He desired (i.e. willed), 'May I become manifold and be born." [Taitt. Up. II. 6.1.]. It is accordingly made out that the Anandamaya does not, while creating the world, stand in need of any association with the non-intelligent thing pradhana.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रसंग से तो आनंदमय की जगत्सर्जनता, आनुमानिक जड प्रधान ( प्रकृति ) संसर्गसापेक्ष ज्ञात नहीं होती। इससे भी जीव से भिन्न आनंदमय सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10488,16 +11290,6 @@ Our text, on the other hand, teaches that the creation of the aggregate of senti
 देहानपेक्षं सत्य-सङ्कल्पत्व-कार्यं स्रष्टृत्वम् आविर्भूत-गुणाष्टकस्य मुक्तस्यापि श्रूयत इति शङ्कां परिहरन्,  
 "सो ऽकामयत" इति वाक्याद् उपरितनहेत्व्-अन्तरम् आह ॥19 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the present instance, however, the creation of wonderful intelligent and non-intelligent things is, in the statement-"He created all this, whatever there is."—[Taitt. Up. II. 6. 1.], declared to take place solely from that will, which belongs to Him who is devoid of any association with the non-intelligent thing (pradhana), and which is referred to in the statement-" He desired (i.e. willed), 'May I become manifold and be born." [Taitt. Up. II. 6.1.]. It is accordingly made out that the Anandamaya does not, while creating the world, stand in need of any association with the non-intelligent thing pradhana.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रसंग से तो आनंदमय की जगत्सर्जनता, आनुमानिक जड प्रधान ( प्रकृति ) संसर्गसापेक्ष ज्ञात नहीं होती। इससे भी जीव से भिन्न आनंदमय सिद्ध होता है।
-</details>
 </details>
 
 ---
@@ -10511,14 +11303,22 @@ In the present instance, however, the creation of wonderful intelligent and non-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-सूक्ष्माचिद्-वस्त्व् अपेक्ष्यतय् इति तु सिद्धान्तः।  
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 We understand that that Self of bliss which sends forth the world does not require connexion with non-sentient matter called ānumānika, and hence conclude that it is other than the individual soul.--A further reason is stated in the next Sūtra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इतश्च - इससे भी भिन्नता सिद्ध होती है कि--
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+सूक्ष्माचिद्-वस्त्व् अपेक्ष्यतय् इति तु सिद्धान्तः।  
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10531,11 +11331,6 @@ We understand that that Self of bliss which sends forth the world does not requi
 अस्मिन्नस्य च तद्योगं शास्ति ।  
 कस्मिन् कस्य केन योगं किं शास्तीत्य् अपेक्षायाम् अक्षरार्थम् आह - **अस्मिन् आनन्दमय** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इतश्च - इससे भी भिन्नता सिद्ध होती है कि--
-</details>
 </details>
 
 ### आनन्दमय-योगेनानन्द-लाभः
@@ -10547,19 +11342,22 @@ We understand that that Self of bliss which sends forth the world does not requi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And on account of joining also, the Self consisting of bliss is other than the individual soul:
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Anandamaya is different from the individual self for the following reason also:-
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतश्च जीवादन्यः आनन्दमयः –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Anandamaya is different from the individual self for the following reason also:-
 </details>
 </details>
 
@@ -10572,9 +11370,23 @@ The Anandamaya is different from the individual self for the following reason al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 20. And Scripture teaches the joining of this (i.e. the individual soul) with that (i.e. bliss) in that (i.e. the ānandamaya).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 20. Asminnasya cha tadyogaṁ śāsti.**
+
+(Because) also it (viz. the scripture) declares (that) his (i.e. the individual self's) acquisition of that (bliss takes place when he is) in (association with) this (Anandamaya).
+
+'In this' means-in the Anandamaya. 'His'-of the individual self. The acquisition of that' means-the acquisition of bliss. It declares', that is, the scripture declares.
+
+It is said "Bliss indeed is He. Having obtained that very same Bliss, he (the individual self) becomes blissful." [Taitt. Up. II.7. 1.]. The meaning is this:-When it is declared that, by attaining the Anandamaya who is denoted by the word Bliss, that being, who is apt to be denoted by the word jiva (which means the individual self), becomes blissful, then, who but a mad man will say that, by attaining whichever (Being) whoever becomes blissful, he is himself that same (Being)?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10586,17 +11398,6 @@ The Anandamaya is different from the individual self for the following reason al
 
 अस्मिन्निति विषय-सप्तमी ।  
 ब्रह्मानुभव-रूपानन्दस्य ह्य् अवच्छेदकं ब्रह्म ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 20. Asminnasya cha tadyogaṁ śāsti.**
-
-(Because) also it (viz. the scripture) declares (that) his (i.e. the individual self's) acquisition of that (bliss takes place when he is) in (association with) this (Anandamaya).
-
-'In this' means-in the Anandamaya. 'His'-of the individual self. The acquisition of that' means-the acquisition of bliss. It declares', that is, the scripture declares.
-
-It is said "Bliss indeed is He. Having obtained that very same Bliss, he (the individual self) becomes blissful." [Taitt. Up. II.7. 1.]. The meaning is this:-When it is declared that, by attaining the Anandamaya who is denoted by the word Bliss, that being, who is apt to be denoted by the word jiva (which means the individual self), becomes blissful, then, who but a mad man will say that, by attaining whichever (Being) whoever becomes blissful, he is himself that same (Being)?
 </details>
 </details>
 
@@ -10614,9 +11415,17 @@ It is said "Bliss indeed is He. Having obtained that very same Bliss, he (the in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'A flavour he is indeed; having obtained a flavour this one enjoys bliss' (Taitt. Up. II, 7). This text declares that this one, i.e. the so-called individual soul, enjoys bliss through obtaining the ānandamaya, here called 'flavour.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह रस स्वरूप है - यह जीव उस रस का आस्वादन करके आनंदित होता है" इत्यादि प्रसिद्ध मंत्र इस जीव का, आनंदमय से आनंद संबंध बतलाता है। इम वाक्य में "रस" का अर्थ आनंदमय तथा "अर्थ" का अर्थ जीव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10632,11 +11441,6 @@ It is said "Bliss indeed is He. Having obtained that very same Bliss, he (the in
 
 उच्यमान इति शास्ति-शब्दार्थ उक्तः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह रस स्वरूप है - यह जीव उस रस का आस्वादन करके आनंदित होता है" इत्यादि प्रसिद्ध मंत्र इस जीव का, आनंदमय से आनंद संबंध बतलाता है। इम वाक्य में "रस" का अर्थ आनंदमय तथा "अर्थ" का अर्थ जीव है।
-</details>
 </details>
 
 ---
@@ -10651,9 +11455,17 @@ It is said "Bliss indeed is He. Having obtained that very same Bliss, he (the in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now to say that any one is identical with that by obtaining which he enjoys bliss, would be madness indeed.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह बीव, आनंदमय रस को प्राप्त कर आनदित होता है, ऐसा स्पष्ट उल्लेख होने पर भी, जिसकी प्राप्ति से जो आनंदित होता है वे भिन्न दो प्राप्य प्रापक, एक हैं, ऐसा पागल के अतिरिक्त कोई और तो कह नहीं सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10667,11 +11479,6 @@ Now to say that any one is identical with that by obtaining which he enjoys blis
 
 हेतु त्वस्य स्फुटतरत्वात् सूत्रे हेतुत्वानिर्देश इत्य् अभिप्रायेण अनुन्मत्तः को ब्रवीतीत्युक्तम् ।  
 मान्त्र-वर्णिक-सूत्रे ऽपि हेतुत्वानिर्देशस्यायम् एवाभिप्रायः ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह बीव, आनंदमय रस को प्राप्त कर आनदित होता है, ऐसा स्पष्ट उल्लेख होने पर भी, जिसकी प्राप्ति से जो आनंदित होता है वे भिन्न दो प्राप्य प्रापक, एक हैं, ऐसा पागल के अतिरिक्त कोई और तो कह नहीं सकता।
 </details>
 </details>
 
@@ -10691,9 +11498,22 @@ Now to say that any one is identical with that by obtaining which he enjoys blis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It being thus ascertained that the Self of bliss is the highest Brahman, we conclude that in passages such as 'if that bliss were not in the ether' (Taitt. Up. II, 7). and 'knowledge, bliss is Brahman' (Br̥. Up. III, 9, 28), the word 'ānanda' denotes the 'ānandamaya'; just as vijñāna means the vijñānamaya.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been thus determined that the Anandamaya is the Highest Brahman, and hence it is that that same Anandamaya is denoted by the word Ananda (or Bliss) in the following and other scriptural passages:-" If this Akasa be not Bliss"—[Taitt. Up. II. 7. 1.]; "The Brahman is Knowledge, Bliss." —[Bṛih. Up. III. 9. 28.]; in the same way in which the vijñānamaya (or what consists of knowledge) is (denoted) by the word vijñana (or knowledge.) It is for this very reason (of our having to interpret Ananda as Anandamaya) that there is given a distinct indication (to that effect) in the passage "He who knows the Bliss of the Brahman (need not have any fear from anywhere)." [Taitt. Up. II. 9. 1.]. And it is for this same reason again that the result (of such knowledge of the Bliss of the Brahman) is pointed out in the statement-"He reaches that Self who is the Anandamaya."—[Taitt. Up. II. 8. 1.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मानंदमय तत्त्व परब्रह्म ही है, ऐसा निश्चित हो जाने पर "विज्ञान" शब्द से जैसे विज्ञानमय अर्थ की प्रतीति होती है उसी प्रकार " यदेष आकाश आनंद : " "विज्ञानमानंदं ब्रह्म" इत्यादि वाक्योक्त "आनंद" शब्द से आनंदमय अर्थ की प्रतीति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10710,16 +11530,6 @@ It being thus ascertained that the Self of bliss is the highest Brahman, we conc
 
 स्वरूपस्यानुकूल-वेदनीयत्वाद् आनन्द-शब्दो धर्मिपरः; धर्म-परत्वे ऽप्य् अपर्यवसानाद् धर्मि-पर इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been thus determined that the Anandamaya is the Highest Brahman, and hence it is that that same Anandamaya is denoted by the word Ananda (or Bliss) in the following and other scriptural passages:-" If this Akasa be not Bliss"—[Taitt. Up. II. 7. 1.]; "The Brahman is Knowledge, Bliss." —[Bṛih. Up. III. 9. 28.]; in the same way in which the vijñānamaya (or what consists of knowledge) is (denoted) by the word vijñana (or knowledge.) It is for this very reason (of our having to interpret Ananda as Anandamaya) that there is given a distinct indication (to that effect) in the passage "He who knows the Bliss of the Brahman (need not have any fear from anywhere)." [Taitt. Up. II. 9. 1.]. And it is for this same reason again that the result (of such knowledge of the Bliss of the Brahman) is pointed out in the statement-"He reaches that Self who is the Anandamaya."—[Taitt. Up. II. 8. 1.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मानंदमय तत्त्व परब्रह्म ही है, ऐसा निश्चित हो जाने पर "विज्ञान" शब्द से जैसे विज्ञानमय अर्थ की प्रतीति होती है उसी प्रकार " यदेष आकाश आनंद : " "विज्ञानमानंदं ब्रह्म" इत्यादि वाक्योक्त "आनंद" शब्द से आनंदमय अर्थ की प्रतीति होती है।
-</details>
 </details>
 
 ---
@@ -10735,9 +11545,12 @@ It has been thus determined that the Anandamaya is the Highest Brahman, and henc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is for the same reason (viz. of ānanda meaning the same as ānandamaya) that the clause 'he who knows the bliss of Brahman' exhibits Brahman as being connected with ānanda,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10766,9 +11579,12 @@ It is for the same reason (viz. of ānanda meaning the same as ānandamaya) that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that the further clause 'he who knows this reaches the Self of bliss,' declares the reaching of the Self of bliss to be the fruit of the knowledge of bliss.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10800,9 +11616,26 @@ and that the further clause 'he who knows this reaches the Self of bliss,' decla
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the subsequent anuvāka also, in the clauses 'he perceived that food is Brahman,' 'he perceived that breath is Brahman,' &c. (III, i; 2, &c.), the words 'food,' 'breath,' and so on, are meant to suggest the Self made of food, the Self made of breath, &c., mentioned in the preceding anuvāka;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover the annamaya (or what is made up of food) and the other things, which have been mentioned in the earlier397 anuvāka are recapitulated in the later398 anuvaka to the following effect:"Let him know the anna (or food) as the Brahman." [Taitt. Up. III. 2. 1.]; "Let him know the prana (or the principal vital air) as the Brahman." [Taitt. Up. III. 3. 1.]; "Let him know the manas (or mind) as the Brahman." [Taitt. Up. III. 4. 1.]; "Let him know the vijñāna (or knowledge) as the Brahman." [Taitt. Up. III. 5. 1.].
+
+> **Note 397:** The earlier Anuvaka is the Anandavalli-Chapter II of the Taitt. Ub.
+
+> **Note 398:** The later Anuvāka is the Bhṛiguvallī-Chapter III of the same Taitt. Up.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आनंद ब्रह्मणो विद्वान् " वाक्य में ज्ञाता ज्ञेय का भेद दिखलाया गया है, तथा "मानंद- मयमात्मानमुपसंक्रामति में आनंदमय आत्मा की प्राप्ति रूप फल का निर्देश है। परवर्ती अनुवाक (परिच्छेद) में, पूर्व अनुवाक में बतलाये गए अनमय आदि को अन्न ब्रह्म है - प्राण ब्रह्म है-मन ब्रह्म है-विज्ञान (जीव ) ब्रह्म है" जिस प्रकार प्रतिपादन किया गया है उससे निश्चित होता है कि- "आनंद ब्रह्म है" इस वाक्य का उल्लेख्य "आनंद" शब्द भी मानंदमय शब्द का प्रतिपादक है। इसीलिए उक्त प्रकरण के अन्त में "आनंदमयमात्मानमुपसंक्रम्य" ऐसा आनंदमय निर्देशक उपसंहार किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10830,20 +11663,6 @@ In the subsequent anuvāka also, in the clauses 'he perceived that food is Brahm
 
 अथवा अन्यादिति सत्ताहेतुत्वं प्राण्याद् इत्य् अविशेषेण त्रैवर्गिकापवर्गिक-सकल-सुख-हेतुत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover the annamaya (or what is made up of food) and the other things, which have been mentioned in the earlier397 anuvāka are recapitulated in the later398 anuvaka to the following effect:"Let him know the anna (or food) as the Brahman." [Taitt. Up. III. 2. 1.]; "Let him know the prana (or the principal vital air) as the Brahman." [Taitt. Up. III. 3. 1.]; "Let him know the manas (or mind) as the Brahman." [Taitt. Up. III. 4. 1.]; "Let him know the vijñāna (or knowledge) as the Brahman." [Taitt. Up. III. 5. 1.].
-
-> **Note 397:** The earlier Anuvaka is the Anandavalli-Chapter II of the Taitt. Ub.
-
-> **Note 398:** The later Anuvāka is the Bhṛiguvallī-Chapter III of the same Taitt. Up.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आनंद ब्रह्मणो विद्वान् " वाक्य में ज्ञाता ज्ञेय का भेद दिखलाया गया है, तथा "मानंद- मयमात्मानमुपसंक्रामति में आनंदमय आत्मा की प्राप्ति रूप फल का निर्देश है। परवर्ती अनुवाक (परिच्छेद) में, पूर्व अनुवाक में बतलाये गए अनमय आदि को अन्न ब्रह्म है - प्राण ब्रह्म है-मन ब्रह्म है-विज्ञान (जीव ) ब्रह्म है" जिस प्रकार प्रतिपादन किया गया है उससे निश्चित होता है कि- "आनंद ब्रह्म है" इस वाक्य का उल्लेख्य "आनंद" शब्द भी मानंदमय शब्द का प्रतिपादक है। इसीलिए उक्त प्रकरण के अन्त में "आनंदमयमात्मानमुपसंक्रम्य" ऐसा आनंदमय निर्देशक उपसंहार किया गया है।
-</details>
 </details>
 
 ---
@@ -10862,19 +11681,22 @@ Moreover the annamaya (or what is made up of food) and the other things, which h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence also in the clause 'he perceived that bliss is Brahman,' the word 'bliss' must be understood to denote the Self of bliss. Hence, in the same anuvāka, the account of the fate after death of the man who knows concludes with the words 'having reached the Self of bliss' (III, 10,5).
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence it is made out that, in this statement also, namely, "(Let him know) the Ananda (or Bliss) as the Brahman." [Taitt. Up. III. 6. 1.], it is the Anandamaya Himself that is taught (by means of the word Ananda). And for that same reason, even that (i.e. the later anuvaka) is concluded by the statement-" He (i.e. the released self) having reached that Self which consists of Bliss (Anandamaya)...(sits down singing this saman-Ha, Vüha, Vüha, Vi)." [Taitt. Up. III. 10 5.].
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 आनन्दो ब्रह्म (तै.भृ.६.१) इत्यप्यानन्दमयस्यैव प्रतिपादनमिति विज्ञायते; तत एव तत्रापि आनन्दमयमात्मानमुपसङ्क्रम्य (तै.भृ.) इत्युपसंहृतम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence it is made out that, in this statement also, namely, "(Let him know) the Ananda (or Bliss) as the Brahman." [Taitt. Up. III. 6. 1.], it is the Anandamaya Himself that is taught (by means of the word Ananda). And for that same reason, even that (i.e. the later anuvaka) is concluded by the statement-" He (i.e. the released self) having reached that Self which consists of Bliss (Anandamaya)...(sits down singing this saman-Ha, Vüha, Vüha, Vi)." [Taitt. Up. III. 10 5.].
 </details>
 </details>
 
@@ -10889,9 +11711,22 @@ Hence it is made out that, in this statement also, namely, "(Let him know) the A
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is thus finally proved that the highest Brahman – which in the previous adhikaraṇa had to be shown to be other than the so-called Pradhāna – is also other than the being called individual soul.--This concludes the topic of the ānandamaya.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is a demonstrated conclusion that that Highest Brahman, who is a different entity from what is apt to be denoted by the word pradhana, is also a different entity from that (other) entity, which is capable of being signified by the word jiva (which means the individual self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार प्रधान शब्द वाच्य प्रकृति से भिन्न परब्रह्म की, जीवात्मा से भी भिन्नता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10987,16 +11822,6 @@ It is thus finally proved that the highest Brahman – which in the previous adh
 अतः सूत्राणां यथोक्त एवार्थः ॥  
 इति आनन्दमयाधिकरणम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is a demonstrated conclusion that that Highest Brahman, who is a different entity from what is apt to be denoted by the word pradhana, is also a different entity from that (other) entity, which is capable of being signified by the word jiva (which means the individual self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार प्रधान शब्द वाच्य प्रकृति से भिन्न परब्रह्म की, जीवात्मा से भी भिन्नता सिद्ध होती है।
-</details>
 </details>
 
 ---
@@ -11008,9 +11833,12 @@ Therefore, it is a demonstrated conclusion that that Highest Brahman, who is a d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 **Thus ends the Anandamayādhikaraṇa.**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

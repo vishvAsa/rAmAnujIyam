@@ -10,17 +10,20 @@ title = "६ स-विशेष-मिथ्यात्वम्? महा-�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 THE GREAT PŪRVAPAKSHA.  
 THE ONLY REALITY IS BRAHMAN.
 </details>
 
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What they (the Pūrvapakṣins, or the objectors) further say is as follows:— (Note 24)
 
 > **Note 24:** These Pūrvapakṣins or objectors are the Advaitins known also as the Māyā-vādins.
+</details>
 </details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
@@ -41,9 +44,22 @@ What they (the Pūrvapakṣins, or the objectors) further say is as follows:— 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman, which is pure intelligence and opposed to all difference, constitutes the only reality; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Brahman alone, who is pure intelligence and hostile to all characterising attributes, is real;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(महापूर्वपक्षः — शाङ्करमत) — सर्व प्रकार के विशेष धर्मों से रहित चिन्मय ब्रह्म ही यथार्थ सत्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -100,16 +116,6 @@ Brahman, which is pure intelligence and opposed to all difference, constitutes t
 
 कथं ब्रह्मण एव सत्यत्वम् ? अन्यद् अपि हि प्रतीयत इति शङ्कायां ब्रह्मण एव परमार्थत्व-सिद्धये तद् व्यतिरिक्तस्य तज्-ज्ञान-निवर्त्यत्वाय च विश्वस्य मिथ्यात्वं प्रतिजानीते - **तद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Brahman alone, who is pure intelligence and hostile to all characterising attributes, is real;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(महापूर्वपक्षः — शाङ्करमत) — सर्व प्रकार के विशेष धर्मों से रहित चिन्मय ब्रह्म ही यथार्थ सत्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,9 +126,22 @@ The Brahman alone, who is pure intelligence and hostile to all characterising at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and everything else, i.e. the plurality of manifold knowing subjects, objects of knowledge, and acts of knowledge depending on those two, is only imagined on (or 'in') that Brahman, and is essentially false.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+all other things than Him, such as the varied distinctions of the knower and the known and the knowledge arising therefrom, etc., are merely assumed to exist in Him and are unreal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसके अतिरिक्त ज्ञाता, ज्ञेय, ज्ञान आदि सभी प्रकार के भेद उस ब्रह्म में ही कल्पित हैं, सभी मिथ्या हैं, जैसा कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -165,16 +184,6 @@ and everything else, i.e. the plurality of manifold knowing subjects, objects of
 
 **मिथ्याभूतम्** - मिथ्याभाववत् वक्ष्यमाण-मिथ्यात्व-लक्षणवद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-all other things than Him, such as the varied distinctions of the knower and the known and the knowledge arising therefrom, etc., are merely assumed to exist in Him and are unreal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसके अतिरिक्त ज्ञाता, ज्ञेय, ज्ञान आदि सभी प्रकार के भेद उस ब्रह्म में ही कल्पित हैं, सभी मिथ्या हैं, जैसा कि—
-</details>
 </details>
 
 
@@ -189,9 +198,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'In the beginning, my dear, there was that only which is, one only without a second' (Cḥ. Up. VI, 2, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Existence alone, my dear child, this was in the beginning, one only without a second." [Chhānd. Up. VI. 2. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"हे सौम्य! यह सब कुछ पहले एक अद्वितीय सत् ही था",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -213,16 +235,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 सदे वेति विजातीय-भेदो व्यावर्त्यते, एकम् एवेति सजातीय-भेदः, अद्वितीयम् इति स्व-गत-भावाभाव-रूप-भेदः,  
 षड्विध-तात्पर्य-लिङ्गोपेत–सद्-विद्या-गतत्वाद् इदं वाक्यं प्रथमम् उपात्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Existence alone, my dear child, this was in the beginning, one only without a second." [Chhānd. Up. VI. 2. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"हे सौम्य! यह सब कुछ पहले एक अद्वितीय सत् ही था",
-</details>
 </details>
 
 
@@ -238,9 +250,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The higher knowledge is that by which the Indestructible is apprehended' (Mu. Up. I, 1, 5); 'That which cannot be seen nor seized, which has no eyes nor ears, no hands nor feet, the permanent, the all-pervading, the most subtle, the imperishable which the wise regard as the source of all beings' (Mu. Up. I, 1, 6); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"And that is the higher knowledge (vidyā) by which that Indestructible Being is known—that (Being) which is invisible, which cannot be seized, which has no family (or which has no name), which has no colour, no eyes, no ears: That which has no hands and no feet, and That which the wise see as the source of all beings, is the eternal, the omnipresent, the all-pervading, the extremely subtle, and the imperishable One." [Muṇḍ. Up. I. 1. 6];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"बाद में परा से अक्षर की अभिव्यक्ति हुई, जो बुद्धीन्द्रिय अगम्य, कर्मेन्द्रिय अगम्य, मूल कारण रहित, स्थूलता शुक्लता आदि अवस्थाओं से रहित, नेत्र-कान-हाथ-पैर रहित, नित्य, विभु, सूक्ष्म, अव्यय और भूतों के कारण हैं, उनको धीर लोग सभी ओर देखते हैं",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -272,16 +297,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 सुसूक्ष्मम् - अदृश्यत्वं न तुच्छत्वातिदूरत्वादिना, किन्तु सुसूक्ष्मत्वाद् इत्य् अभिप्रायः,  
 वाक्य-भेदाद् अनेक-यत्-तच्छब्दान्वयोपपत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"And that is the higher knowledge (vidyā) by which that Indestructible Being is known—that (Being) which is invisible, which cannot be seized, which has no family (or which has no name), which has no colour, no eyes, no ears: That which has no hands and no feet, and That which the wise see as the source of all beings, is the eternal, the omnipresent, the all-pervading, the extremely subtle, and the imperishable One." [Muṇḍ. Up. I. 1. 6];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"बाद में परा से अक्षर की अभिव्यक्ति हुई, जो बुद्धीन्द्रिय अगम्य, कर्मेन्द्रिय अगम्य, मूल कारण रहित, स्थूलता शुक्लता आदि अवस्थाओं से रहित, नेत्र-कान-हाथ-पैर रहित, नित्य, विभु, सूक्ष्म, अव्यय और भूतों के कारण हैं, उनको धीर लोग सभी ओर देखते हैं",
-</details>
 </details>
 
 
@@ -292,9 +307,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The True, knowledge, the Infinite is Brahman' (Taitt. Up. II, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म सत्य ज्ञान और अनन्त रूप है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -320,16 +348,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 अशनायापिपासे शोक-मोहौ जरामृत्यू चोर्मयः ।  
 निरवद्यं निरञ्जनम् कर्म-सम्बन्ध तत्-फल-रहितम्, अनेन सत्य-ज्ञानादि-वाक्यगर्भि तव्यावृत्तिः स्फुटी-कृता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म सत्य ज्ञान और अनन्त रूप है",
-</details>
 </details>
 
 
@@ -341,9 +359,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He who is without parts, without actions, tranquil, without fault, without taint' (Śvet. Up. VI, 19); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He is without parts, without actions, tranquil, and without fault, without taint." [Śvet. Up. VI. 19];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह अखण्ड निष्क्रिय शान्त निर्दोष और निर्मल है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -358,16 +389,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 **शान्तम् इत्यादि** - **ऊर्मि-षट्क-रहितम्** इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He is without parts, without actions, tranquil, and without fault, without taint." [Śvet. Up. VI. 19];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह अखण्ड निष्क्रिय शान्त निर्दोष और निर्मल है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -380,9 +401,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'By whom it is not thought, by him it is thought; he by whom it is thought knows it not. It is not known by those who know it, known by those who do not know it' (Ke. Up. II, 3); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who is of opinion (that that Brahman) is unknown—to him (He) is known; he who is of opinion (that that Brahman) is known to him—he does not know (Him), (because) to those who know well, (He) is unknown; to those who do not know well, (He) is known." [Ken. Up. II. 3];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो सोचते हैं कि हम ब्रह्म को नहीं जानते वस्तुतः वे ही यथार्थ ज्ञाता हैं, ब्रह्म विशेषज्ञों से अज्ञात तथा अज्ञों से ज्ञात है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -401,16 +435,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 अमतम् अविज्ञातम् इति श्रवण-मननादि-रूप-ज्ञानाविषयत्वोक्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who is of opinion (that that Brahman) is unknown—to him (He) is known; he who is of opinion (that that Brahman) is known to him—he does not know (Him), (because) to those who know well, (He) is unknown; to those who do not know well, (He) is known." [Ken. Up. II. 3];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो सोचते हैं कि हम ब्रह्म को नहीं जानते वस्तुतः वे ही यथार्थ ज्ञाता हैं, ब्रह्म विशेषज्ञों से अज्ञात तथा अज्ञों से ज्ञात है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -421,9 +445,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Thou mayest not see the seer of sight; thou mayest not think the thinker of thought' (Br̥. Up. III, 4, 2); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Thou shalt not see the seer of the sight nor think the thinker of the thought." [Bṛh. Up. III. 4. 2];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह द्रष्टा की दृष्टि से दृष्ट तथा मनन करने वाले के मन से मननीय नहीं है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -440,16 +477,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 अथ ज्ञातृत्व-निषेध-परं वाक्यम् आह - **न दृष्टेर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Thou shalt not see the seer of the sight nor think the thinker of the thought." [Bṛh. Up. III. 4. 2];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह द्रष्टा की दृष्टि से दृष्ट तथा मनन करने वाले के मन से मननीय नहीं है",
-</details>
 </details>
 
 
@@ -460,9 +487,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Bliss is Brahman' (Taitt. Up. III, 6, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Brahman is bliss." [Taitt. Up. III. 6. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म आनन्द है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -482,16 +522,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 अत एव ह्यानन्दीत्य्-उक्तिः, इत्थं ब्रह्मणो निर्विशेष-चिन्-मात्रत्वे श्रुति-वाक्य-जातम् उपन्यस्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Brahman is bliss." [Taitt. Up. III. 6. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म आनन्द है",
-</details>
 </details>
 
 
@@ -502,9 +532,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'All this is that Self' (Br̥. Up. IV, 5, 7); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That which is all this is this Self." [Bṛh. Up. IV. 5. 7];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह सब कुछ आत्म-स्वरूप है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -528,16 +571,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 पूर्वं सर्वं तस्मिन्न् एवेति प्रतिज्ञातं ब्रह्मणः सर्वाध्यासाधिष्ठानत्वञ्चानेन वाक्येन दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That which is all this is this Self." [Bṛh. Up. IV. 5. 7];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह सब कुछ आत्म-स्वरूप है",
-</details>
 </details>
 
 
@@ -549,9 +582,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'There is here no diversity whatever' (Br̥. Up. IV, 4, 19); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"There is nothing here that is many and varied." [Bṛh. Up. IV. 4. 19];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इसमें कोई विभिन्नता नहीं है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -568,16 +614,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 व्यतिरिक्त-निषेध-कण्ठोक्तिं दर्शयति - नेह नानास्ति किञ्चनेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"There is nothing here that is many and varied." [Bṛh. Up. IV. 4. 19];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इसमें कोई विभिन्नता नहीं है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,9 +624,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'From death to death goes he who sees any difference here' (Ka. Up. II, 4, 10); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who sees this world, as though it were varied, obtains death (mṛtyu) from death." [Bṛh. Up. IV. 4. 19 & Kaṭh. Up. IV. 10];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो इसमें भेद देखता है वह बार-बार मृत्यु को प्राप्त करता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -616,16 +665,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 इतिवत्, इव शब्देन नानात्वस्यापारमार्थ्यं दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who sees this world, as though it were varied, obtains death (mṛtyu) from death." [Bṛh. Up. IV. 4. 19 & Kaṭh. Up. IV. 10];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो इसमें भेद देखता है वह बार-बार मृत्यु को प्राप्त करता है",
-</details>
 </details>
 
 
@@ -640,10 +679,23 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'For where there is duality as it were, there one sees the other';  
 > 'but where the Self has become all of him, by what means, and whom, should he see? by what means, and whom, should he know?' (Br̥. Up. IV, 5, 15); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"But where there is duality, as it were, there one sees another; but where to one all this becomes the Self, there who shall see whom by what, and who shall know which by what?" [Bṛh. Up. II. 4. 14 & IV. 5. 15];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जब द्वैत भाव में रहता है तभी दूसरे को दूसरा समझता है, जब सब कुछ आत्मभूत है तो कौन किसे देखे, कौन किसे जाने?",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -677,16 +729,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 केन कं पश्येत् क इत्य् अध्याहार्यम् इतर इत्य् उक्तत्वात् पश्येद् विजानीयाद् इति ज्ञान-पर्वभेदोक्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"But where there is duality, as it were, there one sees another; but where to one all this becomes the Self, there who shall see whom by what, and who shall know which by what?" [Bṛh. Up. II. 4. 14 & IV. 5. 15];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जब द्वैत भाव में रहता है तभी दूसरे को दूसरा समझता है, जब सब कुछ आत्मभूत है तो कौन किसे देखे, कौन किसे जाने?",
-</details>
 </details>
 
 
@@ -698,9 +740,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'the effect is a name merely which has its origin in speech; the truth is that (the thing made of clay) is clay merely' (Cḥ. Up. VI, 1, 4); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Modification (i.e., vikāra) is (mere) name having its origin in speech; that it is all clay is alone the reality." [Chhānd. Up. VI. 1. 4];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"घट आदि केवल कहने मात्र के हैं, एक मात्र मिट्टी ही यथार्थ है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -721,16 +776,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 तस्मान् मृत्तिकेत्य् एव सत्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Modification (i.e., vikāra) is (mere) name having its origin in speech; that it is all clay is alone the reality." [Chhānd. Up. VI. 1. 4];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"घट आदि केवल कहने मात्र के हैं, एक मात्र मिट्टी ही यथार्थ है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -741,9 +786,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'for if he makes but the smallest distinction in it there is fear for him' (Taitt. Up. II, 7);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"For whenever he perceives in Him even the smallest distinction, then, indeed, there is fear for him." [Taitt. Up. II. 7. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जिस समय इसमें भेद देखता है तभी जीव भयभीत होता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -768,16 +826,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 यद् वा, उत् अरम् उदित्य् अस्य भवतीत्य् अनेनान्वयः "व्यवहिताश्चे"ति सूत्रात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"For whenever he perceives in Him even the smallest distinction, then, indeed, there is fear for him." [Taitt. Up. II. 7. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जिस समय इसमें भेद देखता है तभी जीव भयभीत होता है",
-</details>
 </details>
 
 ### ब्रह्म-सूत्रे
@@ -789,9 +837,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --the two following Vedānta-sūtras: III, 2, 11; III, 2, 3
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Not even on account of the peculiarity of situation can the twofold characteristics (viz., positive and negative) belong to the Highest, for everywhere (That is taught to be without distinctions)." [Ved. Sūt. III. 2. 11];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"किसी भी उपाधि से परब्रह्म में दोनों बातें (सविशेषता और निर्विशेषता) नहीं हो सकतीं, सर्वत्र इसकी निर्विशेष रूपता ही बतलाई गई है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -812,16 +873,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 **उभयलिङ्गं** - साकारत्वं साकार-निराकारत्वञ्च, सर्वत्र स्थितस्यापि ब्रह्मणो नास्ति निराकारमित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Not even on account of the peculiarity of situation can the twofold characteristics (viz., positive and negative) belong to the Highest, for everywhere (That is taught to be without distinctions)." [Ved. Sūt. III. 2. 11];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"किसी भी उपाधि से परब्रह्म में दोनों बातें (सविशेषता और निर्विशेषता) नहीं हो सकतीं, सर्वत्र इसकी निर्विशेष रूपता ही बतलाई गई है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -831,6 +882,19 @@ all other things than Him, such as the varied distinctions of the knower and the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"But it (i.e., the world of dreams) is altogether a mere illusion, on account of its being of an unmanifest nature." [Ved. Sūt. III. 2. 3];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"स्वप्न दृष्ट वस्तु मायामय है क्योंकि उनकी अभिव्यक्ति नहीं होती",
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -844,16 +908,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 स्वाप्नम् अर्थ-जातं कार्त्स्न्येन मायामात्रम् कुत इति चेत् ? अनभिव्यक्तस्वरूपत्वात् - दुर्निरूपत्वात्,  
 बाधितत्वाद् इत्य् अर्थः ।  
 स्वाप्नार्थ-मिथ्यात्वं जगन्मिथ्यात्व-दृष्टान्ततया दर्शितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"But it (i.e., the world of dreams) is altogether a mere illusion, on account of its being of an unmanifest nature." [Ved. Sūt. III. 2. 3];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"स्वप्न दृष्ट वस्तु मायामय है क्योंकि उनकी अभिव्यक्ति नहीं होती",
 </details>
 </details>
 
@@ -871,11 +925,24 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --the following passages from the Vishṇu-purāṇa:
 
 > 'In which all difference vanishes, which is pure Being, which is not the object of words, which is known by the Self only – that knowledge is called Brahman' (VI, 7, 53); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That in which differences have vanished, which is pure existence, which is beyond the sphere of speech, which is self-knowing—That is the Intelligence, called Brahman by name." [V.P. VI. 7. 53];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"भेद रहित, सत्ता मात्र, अगोचर, वाणी और अन्तःकरण से संवेद्य ज्ञान ही ब्रह्म नाम वाला है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -906,16 +973,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 ब्रह्म-संज्ञितम् इति - ब्रह्मेति संज्ञा-मात्रम् एव, न तु ब्रह्मत्वादि-गुण-योग इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That in which differences have vanished, which is pure existence, which is beyond the sphere of speech, which is self-knowing—That is the Intelligence, called Brahman by name." [V.P. VI. 7. 53];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"भेद रहित, सत्ता मात्र, अगोचर, वाणी और अन्तःकरण से संवेद्य ज्ञान ही ब्रह्म नाम वाला है",
-</details>
 </details>
 
 
@@ -931,11 +988,24 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Him whose essential nature is knowledge, who is stainless in reality'; 
 
 > 'Him who, owing to erroneous view, abides in the form of things' (I, 2, 6); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"(I bow) to Him alone who in reality is of the nature of Intelligence and is absolutely pure (i.e., devoid of all attributes), and who, nevertheless, exists, in consequence of (our) illusive vision, in the form of material objects." [V.P. I. 2. 6];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"नितान्त निर्मल ज्ञानस्वरूप वह भ्रमवश विकारों के रूप में परिलक्षित होता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -957,16 +1027,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 अत्यन्तनिर्मलम् - सकल-विशेष-रहितम् ।  
 अर्थ-स्वरूपेण जड-स्वरूपेण ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"(I bow) to Him alone who in reality is of the nature of Intelligence and is absolutely pure (i.e., devoid of all attributes), and who, nevertheless, exists, in consequence of (our) illusive vision, in the form of material objects." [V.P. I. 2. 6];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"नितान्त निर्मल ज्ञानस्वरूप वह भ्रमवश विकारों के रूप में परिलक्षित होता है",
-</details>
 </details>
 
 
@@ -979,9 +1039,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > the Reality thou art alone, there is no other, O Lord of the world!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O Lord of the universe! Thou alone art the only reality, and there is none other." [V.P. I. 4. 38];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"हे प्रभु! एक मात्र आप ही परमार्थ सत्य हैं, और सब कुछ मिथ्या है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1001,16 +1074,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 अर्थनानात्वस्य भ्रान्ति-सिद्धत्वाद् एक एव परमार्थ इति दर्शयति - **परमार्थस्त्वम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O Lord of the universe! Thou alone art the only reality, and there is none other." [V.P. I. 4. 38];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"हे प्रभु! एक मात्र आप ही परमार्थ सत्य हैं, और सब कुछ मिथ्या है",
-</details>
 </details>
 
 
@@ -1024,9 +1087,22 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > --whatever matter is seen belongs to thee whose being is knowledge; but owing to their erroneous opinion the non-devout look on it as the form of the world. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"This which appears embodied belongs to Thee who art of the nature of Intelligence; and those who are not Yogins (i.e., those who are ignorant) look upon it, on account of (their) illusive perception, as though it formed the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आप ज्ञानमय हैं, यह दृश्यमान जगत् आपकी ही मूर्ति है, योग रहित व्यक्ति ही इस जगत् को आपसे भिन्न देखता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1038,16 +1114,6 @@ all other things than Him, such as the varied distinctions of the knower and the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एतद् विवृणोति श्लोक-द्वयेन - **यद् एतद्** इत्य् आदिना ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"This which appears embodied belongs to Thee who art of the nature of Intelligence; and those who are not Yogins (i.e., those who are ignorant) look upon it, on account of (their) illusive perception, as though it formed the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आप ज्ञानमय हैं, यह दृश्यमान जगत् आपकी ही मूर्ति है, योग रहित व्यक्ति ही इस जगत् को आपसे भिन्न देखता है",
 </details>
 </details>
 
@@ -1061,17 +1127,14 @@ all other things than Him, such as the varied distinctions of the knower and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > This whole world has knowledge for its essential nature, but the Unwise viewing it as being of the nature of material things are driven round on the ocean of delusion. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्ञानस्वरूपमखिलं जगदेतदबुद्धयः। अर्थस्वरूपं पश्यन्तो भ्राम्यन्ते मोहसम्प्लवे॥ 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 All this world is of the nature of Intelligence. Ignorant men look upon it as though it were made up of material things, and are tossed to and fro in a flood of illusions.
 </details>
@@ -1079,6 +1142,12 @@ All this world is of the nature of Intelligence. Ignorant men look upon it as th
 <details><summary>ललित-कृष्णः</summary>
 
 (यह सम्पूर्ण जगत् ज्ञानस्वरूप है, अज्ञानी ही इसे पदार्थ रूप देखकर मोह के प्रवाह में भटकते हैं,)
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञानस्वरूपमखिलं जगदेतदबुद्धयः। अर्थस्वरूपं पश्यन्तो भ्राम्यन्ते मोहसम्प्लवे॥ 
 </details>
 </details>
 
@@ -1094,9 +1163,22 @@ All this world is of the nature of Intelligence. Ignorant men look upon it as th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Those however who possess true knowledge and pure minds see this whole world as having knowledge for its Self, as thy form, O highest Lord!' (Vi. Pu. I, 4, 38 ff.).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Highest Lord! Those who know what is knowledge, and whose minds are pure, look upon the whole world as being made up of Intelligence and as consisting of Yourself." [V.P. I. 4. 39 to 41];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो शुद्ध चित्त ज्ञाता हैं वे समस्त जगत् को ज्ञानात्मक आपका ही रूप मानते हैं",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1113,16 +1195,6 @@ All this world is of the nature of Intelligence. Ignorant men look upon it as th
 
 भ्रान्तिश् चेत् क्वचिन् निवर्त्तेतेत्य् आकाङ्क्षायां केषाञ्चित् तन्-निवृत्तिं दशर्यति - **ये तु ज्ञान-विद्** इति - ज्ञान-सत्यत्वं जड-मिथ्यात्वञ्चोक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Highest Lord! Those who know what is knowledge, and whose minds are pure, look upon the whole world as being made up of Intelligence and as consisting of Yourself." [V.P. I. 4. 39 to 41];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो शुद्ध चित्त ज्ञाता हैं वे समस्त जगत् को ज्ञानात्मक आपका ही रूप मानते हैं",
-</details>
 </details>
 
 
@@ -1137,9 +1209,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > --'Of that Self, although it exists in one's own and in other bodies, the knowledge is of one kind, and that is Reality; those who maintain duality hold a false view' (II, 14, 31); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Although He is to be found in one's own body and in that of all others, Intelligence, which is one and simple, indeed, constitutes His reality. Dualists see things wrongly." [V.P. II. 14. 31];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो अपने और दूसरे शरीरों में एक मात्र सत् को देखते हैं, उनका ऐसा विज्ञान ही परमार्थ है, द्वैतवादी वस्तुतः तथ्य नहीं जानते",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1160,16 +1245,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 अथ ज्ञानाकारणात्मनाम् ऐक्योक्तिं दर्शयति - तस्येति ।  
 एकमयम् - एकम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Although He is to be found in one's own body and in that of all others, Intelligence, which is one and simple, indeed, constitutes His reality. Dualists see things wrongly." [V.P. II. 14. 31];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो अपने और दूसरे शरीरों में एक मात्र सत् को देखते हैं, उनका ऐसा विज्ञान ही परमार्थ है, द्वैतवादी वस्तुतः तथ्य नहीं जानते",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1182,9 +1257,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'If there is some other one, different from me, then it can be said, "I am this and that one is another"' (II, 13, 86); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O, thou the best of kings, if there were any other like me or any other unlike me, then alone would it be proper to say that such an one is me and such an one is not me." [V.P. II. 13. 90];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यदि मुझसे कुछ भिन्न है तब तो यह मैं हूँ, अमुक दूसरा है ऐसा कहा जा सकता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1195,16 +1283,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 आत्म-परिनिर्देश-कृत-भेदशङ्काम् अपि व्युदस्यति - यद्यन्योस्तीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O, thou the best of kings, if there were any other like me or any other unlike me, then alone would it be proper to say that such an one is me and such an one is not me." [V.P. II. 13. 90];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यदि मुझसे कुछ भिन्न है तब तो यह मैं हूँ, अमुक दूसरा है ऐसा कहा जा सकता है",
 </details>
 </details>
 
@@ -1220,9 +1298,24 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'As owing to the difference of the holes of the flute the air equally passing through them all is called by the names of the different notes of the musical scale; so it is with the universal Self' (II, 14, 32); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"It is in consequence of the difference due to the holes in a flute, that the distinctions named ṣaḍja, etc., (corresponding to the pitch of the sound) result to the air, which pervades all without distinction; just so is it the case with the Highest Self." [V.P. II. 14. 32]; (Note 25)
+
+> **Note 25:** Ṣaḍja is the name of the first note of the gamut and corresponds to the symbol do in do, re, mi, fa, sol, la, si, which are given in Indian music thus: sa, ri, ga, ma, pa, dha, ni. The seven notes of the scale have the following names in Sanskrit: ṣaḍja, ṛṣabha, gāndhāra, madhyama, pañcama, dhaivata, niṣāda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जैसे एक व्यापक वायु वेणुरन्ध्रों में प्रवेश करके षड्ज आदि नाम प्राप्त करता है, वैसे ही परमात्मा में भी भेद है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1243,18 +1336,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 अत्र दृष्टान्तम् आह - वेणु-रन्ध्रेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"It is in consequence of the difference due to the holes in a flute, that the distinctions named ṣaḍja, etc., (corresponding to the pitch of the sound) result to the air, which pervades all without distinction; just so is it the case with the Highest Self." [V.P. II. 14. 32]; (Note 25)
-
-> **Note 25:** Ṣaḍja is the name of the first note of the gamut and corresponds to the symbol do in do, re, mi, fa, sol, la, si, which are given in Indian music thus: sa, ri, ga, ma, pa, dha, ni. The seven notes of the scale have the following names in Sanskrit: ṣaḍja, ṛṣabha, gāndhāra, madhyama, pañcama, dhaivata, niṣāda.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जैसे एक व्यापक वायु वेणुरन्ध्रों में प्रवेश करके षड्ज आदि नाम प्राप्त करता है, वैसे ही परमात्मा में भी भेद है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1267,9 +1348,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He is I; he is thou; he is all: this Universe is his form. Abandon the error of difference. The king being thus instructed, abandoned the view of difference, having gained an intuition of Reality' (II, 16, 24). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He is myself, and He is yourself, and all this is the same as the Self. Give up the illusion of distinctions. Thus taught by him, that great king saw the Highest Reality and gave up distinctions." [V.P. II. 16. 23 & 24];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो मैं हूँ, वही तुम हो, तुम्हीं सब कुछ हो, तब भेदभ्रम छोड़ दो— इस प्रकार कहने पर उस राजा ने परमार्थ दृष्टि से भेद भाव का त्याग कर दिया",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1282,16 +1376,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 अस्योपपादितस्यार्थस्योपदेशं दर्शयति - सोऽहमिति ।
 
 यथोपदिष्टम् अकरोद् इत्य् आह - तत्याजेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He is myself, and He is yourself, and all this is the same as the Self. Give up the illusion of distinctions. Thus taught by him, that great king saw the Highest Reality and gave up distinctions." [V.P. II. 16. 23 & 24];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो मैं हूँ, वही तुम हो, तुम्हीं सब कुछ हो, तब भेदभ्रम छोड़ दो— इस प्रकार कहने पर उस राजा ने परमार्थ दृष्टि से भेद भाव का त्याग कर दिया",
 </details>
 </details>
 
@@ -1306,9 +1390,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'When that view which gives rise to difference is absolutely destroyed, who then will make the untrue distinction between the individual Self and Brahman?' (VI, 7, 94).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"When the knowledge, which gives rise to distinctions, has undergone complete destruction, (then) who will create the unreal difference between the self and the Brahman?" [V.P. VI. 7. 96];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"भेद के मूल कारण भ्रमात्मक वृत्ति के नष्ट हो जाने पर, आत्मा और ब्रह्म के भेद की बात कौन कर सकता है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1325,16 +1422,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 अथात्मनां ब्रह्मणैक्योक्तिं दर्शयति - **विभेद-जनक** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"When the knowledge, which gives rise to distinctions, has undergone complete destruction, (then) who will create the unreal difference between the self and the Brahman?" [V.P. VI. 7. 96];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"भेद के मूल कारण भ्रमात्मक वृत्ति के नष्ट हो जाने पर, आत्मा और ब्रह्म के भेद की बात कौन कर सकता है",
-</details>
 </details>
 
 ### भगवद्-गीता
@@ -1347,11 +1434,26 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The following passages from the Bhagavad-Gītā: 
 
 > 'I am the Self dwelling within all beings' (X, 20); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O Guḍākeśa, in the form of the individual self, I exist within the heart of all beings." [B.G. X. 20]; (Note 26)
+
+> **Note 26:** Guḍākeśa is one of the names of Arjuna. Vide also B.G. I. 24, II. 9 & XI. 7. Literally it means one who has conquered sleep, or one who has a profusion of hair.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मैं ही समस्त भूतों का हृदयस्थ आत्मा हूँ",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1370,18 +1472,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 अथ भगवद्-गीतायां सर्वात्मनां परस्परं ब्रह्मणा च सहैक्योक्तिमुदाहरति - अहम् आत्मेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O Guḍākeśa, in the form of the individual self, I exist within the heart of all beings." [B.G. X. 20]; (Note 26)
-
-> **Note 26:** Guḍākeśa is one of the names of Arjuna. Vide also B.G. I. 24, II. 9 & XI. 7. Literally it means one who has conquered sleep, or one who has a profusion of hair.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मैं ही समस्त भूतों का हृदयस्थ आत्मा हूँ",
-</details>
 </details>
 
 
@@ -1395,9 +1485,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Know me to be the soul within all bodies' (XIII, 2); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O Bhārata, know Me also as the knower of the body (i.e., as the individual self) in all bodies." [B.G. XIII. 2];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मुझे सब क्षेत्रों में क्षेत्रज्ञ जानो",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1416,16 +1519,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 सर्व-क्षेत्रेष्व् इत्य् अनेन भूत-शब्दस्य शरीर-परत्वं स्फुटी-कृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O Bhārata, know Me also as the knower of the body (i.e., as the individual self) in all bodies." [B.G. XIII. 2];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मुझे सब क्षेत्रों में क्षेत्रज्ञ जानो",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1436,9 +1529,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Being there is none, movable or immovable, which is without me' (X, 39).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"There does not exist any being, moveable or immoveable, which is without Me." [B.G. X. 39].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मेरे अतिरिक्त स्थावर जंगम कुछ भी नहीं है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1459,16 +1565,6 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 वस्तु-स्वरूपोपदेश-परैः, न तूपाय-परैः, अनन्य-परैर् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"There does not exist any being, moveable or immoveable, which is without Me." [B.G. X. 39].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मेरे अतिरिक्त स्थावर जंगम कुछ भी नहीं है।"
-</details>
 </details>
 
 ### निगमनम्
@@ -1484,9 +1580,22 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --All these and other texts, the purport of which clearly is instruction as to the essential nature of things, declare that Brahman only, i.e. non-differenced pure intelligence is real, while everything else is false.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because, by means of the above and other śāstraic passages which are devoted to the teaching of the true nature of the principal subject (of the Brahma-mīmāṁsā), it is declared that the Brahman alone who is pure intelligence and devoid of attributes is real, and that all else is unreal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि वस्तु स्वरूप का निरूपण करने वाले शास्त्र वचनों से "निर्विशेष चिन्मात्र ब्रह्म ही सत्य है और सब कुछ मिथ्या है" ऐसा सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1510,24 +1619,17 @@ Highest Lord! Those who know what is knowledge, and whose minds are pure, look u
 अत्यन्तासत्त्वं चानुपपन्नं, ख्यातेः ।  
 स्वयं-प्रकाशस्य वस्तुनो भ्रमाधिष्ठानत्वं नोपपद्यते, स्व-याथात्म्याप्रकाश-मूलो ह्यध्यासः पराधीन-प्रकाशस्य जडस्यैव तत्-सम्भवः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because, by means of the above and other śāstraic passages which are devoted to the teaching of the true nature of the principal subject (of the Brahma-mīmāṁsā), it is declared that the Brahman alone who is pure intelligence and devoid of attributes is real, and that all else is unreal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि वस्तु स्वरूप का निरूपण करने वाले शास्त्र वचनों से "निर्विशेष चिन्मात्र ब्रह्म ही सत्य है और सब कुछ मिथ्या है" ऐसा सिद्ध होता है।
-</details>
 </details>
 
 ## मिथ्या ऽविद्यया
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The appearance of plurality is due to avidyā.
+</details>
 </details>
 </details>
 
@@ -1541,9 +1643,22 @@ The appearance of plurality is due to avidyā.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Falsehood' (mithyātva) belongs to what admits of being terminated by the cognition of the real thing – such cognition being preceded by conscious activity (not by mere absence of consciousness or knowledge). The snake, e.g. which has for its substrate a rope or the like is false; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Unreality is that which, being grounded upon what is perceived, is liable to be stultified by means of the knowledge of things as they actually are; as, for instance, it can be made out in the case of the (falsely perceived) serpent, etc., having for their foundation a (real) rope, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिसकी पहले प्रतीति हो, यथार्थता का ज्ञान हो जाने पर जिस प्रतीति की निवृत्ति हो जाये, उस प्रतीत ज्ञान को मिथ्या ज्ञान कहते हैं जैसे कि रज्जु आदि अधिकरणों में सर्प आदि की भ्रान्ति।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1596,16 +1711,6 @@ The appearance of plurality is due to avidyā.
 
 अस्य मिथ्यात्व-लक्षणस्य सम्प्रतिपन्न-मिथ्या-भूतेष्व् अनुकतत्वं दर्शयति - यथेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Unreality is that which, being grounded upon what is perceived, is liable to be stultified by means of the knowledge of things as they actually are; as, for instance, it can be made out in the case of the (falsely perceived) serpent, etc., having for their foundation a (real) rope, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिसकी पहले प्रतीति हो, यथार्थता का ज्ञान हो जाने पर जिस प्रतीति की निवृत्ति हो जाये, उस प्रतीत ज्ञान को मिथ्या ज्ञान कहते हैं जैसे कि रज्जु आदि अधिकरणों में सर्प आदि की भ्रान्ति।
-</details>
 </details>
 
 
@@ -1616,9 +1721,22 @@ Unreality is that which, being grounded upon what is perceived, is liable to be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for it is due to an imperfection (dosha) that the snake is imagined in (or 'on') the rope. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The assumption of the existence of that (serpent) there (i.e., in the rope) is due to something wrong that misguides us.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भ्रान्ति-वश ही रज्जु आदि में सर्प आदि की परिकल्पना होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1647,16 +1765,6 @@ for it is due to an imperfection (dosha) that the snake is imagined in (or 'on')
 
 कथम् एकस्मिन्नधिष्ठाने युगपन्मिथो ऽत्यन्त-विसदृशानन्त-प्रपञ्चाध्यास इत्य् एका "यः सर्वज्ञ" इत्यादिषु सर्व-ज्ञतादि-गुणकत्वेन प्रतीते ब्रह्मणि कथं वाध्यास इति द्वितीया चिन्-मात्र-वपुषीत्यनेन पूर्वोक्तां स्वयं-प्रकाशत्व-कृतामध्यासानुपपत्तिं स्फोरयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The assumption of the existence of that (serpent) there (i.e., in the rope) is due to something wrong that misguides us.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भ्रान्ति-वश ही रज्जु आदि में सर्प आदि की परिकल्पना होती है।
-</details>
 </details>
 
 ### ब्रह्मणि
@@ -1670,9 +1778,22 @@ The assumption of the existence of that (serpent) there (i.e., in the rope) is d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way this entire world, with its distinctions of gods, men, animals, inanimate matter, and so on, is, owing to an imperfection, wrongly imagined in the highest Brahman whose substance is mere intelligence, and therefore is false in so far as it may be sublated by the cognition of the nature of the real Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, owing to a certain something that misguides us, all this world which is made up of the distinctions of gods, animals, men, immoveable things, etc., is assumed to exist in the Highest Brahman whose essence is pure Intelligence; and it (viz., the world) is liable to be injuriously affected by the knowledge of the true nature of the Brahman as He is, and has therefore the character of unreality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार चिन्मात्र शरीर ब्रह्म में देव, पशु-पक्षी, मनुष्य, स्थावर आदि भेद वाला सारा जगत् परिकल्पित है, जिससे कि ब्रह्म के यथार्थ स्वरूप में बाध्य रूप मिथ्यात्व की प्रतीति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1718,16 +1839,6 @@ In the same way this entire world, with its distinctions of gods, men, animals, 
 
 किञ्च नानाध्यासानां नाना-दोष-मूलत्वं दृष्टम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, owing to a certain something that misguides us, all this world which is made up of the distinctions of gods, animals, men, immoveable things, etc., is assumed to exist in the Highest Brahman whose essence is pure Intelligence; and it (viz., the world) is liable to be injuriously affected by the knowledge of the true nature of the Brahman as He is, and has therefore the character of unreality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार चिन्मात्र शरीर ब्रह्म में देव, पशु-पक्षी, मनुष्य, स्थावर आदि भेद वाला सारा जगत् परिकल्पित है, जिससे कि ब्रह्म के यथार्थ स्वरूप में बाध्य रूप मिथ्यात्व की प्रतीति होती है।
-</details>
 </details>
 
 
@@ -1742,9 +1853,22 @@ Similarly, owing to a certain something that misguides us, all this world which 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What constitutes that imperfection is beginningless Nescience (avidyā), which, hiding the truth of things, gives rise to manifold illusions, and cannot be defined either as something that is or as something that is not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that something which so misguides us is the beginningless ignorance (avidyā) which is the cause of the varied and wonderful superimpositions that veil the true nature (of the Brahman), and is (itself) unfit to be described either as existence or as non-existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त दोष की उत्पादिका, स्वरूप को तिरोहित करने वाली, विभिन्न विचित्र विक्षेपकारिणी, सत् असत् से विलक्षण, अकथ्य, अनादि अविद्या ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1779,16 +1903,6 @@ What constitutes that imperfection is beginningless Nescience (avidyā), which, 
 विक्षेपः - अध्यासः ।  
 आच्छादिकाऽविद्या विक्षेपिकाऽविद्येत्य् अविद्याया एकस्या एवावस्था-द्वयं तद् अभिमतं तिरोधान-विक्षेप-हेतुत्व-वचनात् सूचितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that something which so misguides us is the beginningless ignorance (avidyā) which is the cause of the varied and wonderful superimpositions that veil the true nature (of the Brahman), and is (itself) unfit to be described either as existence or as non-existence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त दोष की उत्पादिका, स्वरूप को तिरोहित करने वाली, विभिन्न विचित्र विक्षेपकारिणी, सत् असत् से विलक्षण, अकथ्य, अनादि अविद्या ही है।
-</details>
 </details>
 
 ### शास्त्रोक्तयः
@@ -1799,9 +1913,22 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'By the Untrue they are hidden; ' ; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"For they (i.e., the creatures) are drawn away (from the Brahman) by means of ignorance (anṛta=avidyā)." [Chhānd. Up. VIII. 3. 2];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अनृत (मिथ्या) द्वारा आवृत
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1822,16 +1949,6 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 एवम्भूतामविद्यां प्रतिज्ञाय, एतद् अनुगुणं प्रमाणम् आह - अनृतनेत्यादिना ।  
 प्रत्यूढाः - प्रतीपं नीताः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"For they (i.e., the creatures) are drawn away (from the Brahman) by means of ignorance (anṛta=avidyā)." [Chhānd. Up. VIII. 3. 2];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अनृत (मिथ्या) द्वारा आवृत
-</details>
 </details>
 
 
@@ -1843,10 +1960,23 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > of them which are true the Untrue is the covering  
 (Cḥ, Up. VIII, 3, 1)
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Those who are (dependent on themselves) have ignorance; their desires remain unfulfilled." [Chhānd. Up. VIII. 3. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह सत्य होते हुए भी असत्य है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1865,16 +1995,6 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 
 प्रत्यूढ-शब्द-वैशद्यार्थम् उपादत्ते - तेषामिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Those who are (dependent on themselves) have ignorance; their desires remain unfulfilled." [Chhānd. Up. VIII. 3. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह सत्य होते हुए भी असत्य है,
-</details>
 </details>
 
 
@@ -1885,17 +2005,9 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-नासदासीन्नो सदासीत्तदानीं 
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-नात्र बहु-वचने तात्पर्यम् "अदितिः पाशान् प्रमुमोक्तु" इतिवत्, अस्याः सद्-असद्-अनिर्वचनीयत्वम् उच्यते - **नासदासीन् नो सदासीद्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Then there was neither existence nor non-existence,
 </details>
@@ -1906,6 +2018,17 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नासदासीन्नो सदासीत्तदानीं 
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+नात्र बहु-वचने तात्पर्यम् "अदितिः पाशान् प्रमुमोक्तु" इतिवत्, अस्याः सद्-असद्-अनिर्वचनीयत्वम् उच्यते - **नासदासीन् नो सदासीद्** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > तम आसीत् तमसा गूढम् अग्रे प्रकेतम् (यजु.२अष्ट.८.प्र.९अनु.) 
@@ -1913,17 +2036,9 @@ And that something which so misguides us is the beginningless ignorance (avidyā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-> तम आसीत् तमसा गूढमग्रे प्रकेतम् (यजु.२अष्ट.८.प्र.९अनु.) 
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**किमासीदित्य्-अत्राह** - **तम** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 there was darkness (tamas=avidyā); at first, Intelligence was veiled by darkness." [Ṛ.V. X. 129. 1 & 3]; (Note 27)
 
@@ -1936,6 +2051,17 @@ there was darkness (tamas=avidyā); at first, Intelligence was veiled by darknes
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+> तम आसीत् तमसा गूढमग्रे प्रकेतम् (यजु.२अष्ट.८.प्र.९अनु.) 
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**किमासीदित्य्-अत्राह** - **तम** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > मायां तु प्रकृतिं विद्यान्  
@@ -1944,11 +2070,24 @@ there was darkness (tamas=avidyā); at first, Intelligence was veiled by darknes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Know Māya to be Prakr̥ti,  
 and the great Lord him who is associated with Māya'  
 (Śvet. Up. IV, 10); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Know then that Prakṛti (Nature) is māyā, and the great Lord, the Māyin (i.e., the possessor of the māyā)." [Śvet. Up. IV. 10];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+माया को प्रकृति तथा मायावान् को महेश्वर जानो,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1965,16 +2104,6 @@ and the great Lord him who is associated with Māya'
 
 तमश् शब्देनाच्छादकत्वं विवक्षितम् तमो नाम "अक्षरं तमसिं लीयत" इति प्रकृतिरुच्यत इति शङ्कायामुदाहरति - **मायान्तु प्रकृतिम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Know then that Prakṛti (Nature) is māyā, and the great Lord, the Māyin (i.e., the possessor of the māyā)." [Śvet. Up. IV. 10];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-माया को प्रकृति तथा मायावान् को महेश्वर जानो,
-</details>
 </details>
 
 
@@ -1985,9 +2114,22 @@ and the great Lord him who is associated with Māya'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Indra appears manifold through the Māyās' (Br̥. Up. II, 5, 19); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Indra (i.e., the Highest Lord) is known to assume many forms through the power of illusions (māyā)." [Bṛh. Up. II. 5. 19];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ईश्वर माया द्वारा अनेक रूपों में व्यक्त होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2004,16 +2146,6 @@ and the great Lord him who is associated with Māya'
 
 विविधाध्यास-हेतुत्वं दर्शयति - **इन्द्रो मायाभिर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Indra (i.e., the Highest Lord) is known to assume many forms through the power of illusions (māyā)." [Bṛh. Up. II. 5. 19];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ईश्वर माया द्वारा अनेक रूपों में व्यक्त होता है,
-</details>
 </details>
 
 
@@ -2024,9 +2156,22 @@ and the great Lord him who is associated with Māya'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'My Māya is hard to overcome' (Bha. Gī. VII, 14); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"My māyā is difficult to transcend." [B.G. VII. 14];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मेरी माया दुरतिक्रमणीया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2043,16 +2188,6 @@ and the great Lord him who is associated with Māya'
 
 अस्या ऐक्य-ज्ञानेन विना अनिवर्त्त्यत्वम् आह - ममेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"My māyā is difficult to transcend." [B.G. VII. 14];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मेरी माया दुरतिक्रमणीया है,
-</details>
 </details>
 
 
@@ -2064,9 +2199,22 @@ and the great Lord him who is associated with Māya'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'When the soul slumbering in beginningless Māyā awakes' (Gau. Kā. I, 16).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"When the individual soul, that has been asleep under the influence of the beginningless māyā, wakes up, (then he knows the Unborn One)." [Māṇḍ. Up. II. 21].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनादि माया से सुप्त जीव जब उठता है।" इत्यादि वाक्यों से ज्ञात होता है कि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2088,16 +2236,6 @@ and the great Lord him who is associated with Māya'
 
 **अनादित्वमाह** - अनादीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"When the individual soul, that has been asleep under the influence of the beginningless māyā, wakes up, (then he knows the Unborn One)." [Māṇḍ. Up. II. 21].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनादि माया से सुप्त जीव जब उठता है।" इत्यादि वाक्यों से ज्ञात होता है कि
-</details>
 </details>
 
 
@@ -2110,9 +2248,22 @@ and the great Lord him who is associated with Māya'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --These and similar texts teach that it is through beginningless Māyā that to Brahman which truly is pure non-differenced intelligence its own nature hides itself, and that it sees diversity within itself. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+From the above and other passages it is evident that the Brahman Himself, who is devoid of attributes and is pure Intelligence, has His true nature veiled by the beginningless ignorance which is unfit to be described either as existence or as non-existence, and He thereby perceives the manifoldness existing within Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निर्विशेष चिन्मात्र ब्रह्म ही स्वयं, सद् असद् अनिर्वचनीया माया से आवृत होकर अपने को भिन्न-भिन्न रूपों में देखता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2140,16 +2291,6 @@ and the great Lord him who is associated with Māya'
 न तु सजातीय–विजातीय–सह-पठित-स्व-गत-नानात्वम् ।  
 एवं दोष-वाचिवाक्य-गतम् इन्द्र-महेश्वरादि-पद-जातम् अर्थ-स्वारस्येन स्वरूप–पर–वाक्य–प्राबल्यान् निर्विशेष-वस्तु-परं व्याख्यातम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-From the above and other passages it is evident that the Brahman Himself, who is devoid of attributes and is pure Intelligence, has His true nature veiled by the beginningless ignorance which is unfit to be described either as existence or as non-existence, and He thereby perceives the manifoldness existing within Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निर्विशेष चिन्मात्र ब्रह्म ही स्वयं, सद् असद् अनिर्वचनीया माया से आवृत होकर अपने को भिन्न-भिन्न रूपों में देखता है।
-</details>
 </details>
 
 
@@ -2168,6 +2309,8 @@ From the above and other passages it is evident that the Brahman Himself, who is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As has been said, 
@@ -2177,6 +2320,17 @@ As has been said,
 22:1 In agreement with the use made of this passage by the Pūrvapakshin,  
 vijñāna must here be understood in the sense of avidyā.  
 Vijñānasabdena vividhaṁ jñāyate-neneti karaṇavyutpattyā-vidyā-bhidhiyate. Śru. Pra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the same effect are the following passages:—"Because the Lord is of the nature of Intelligence, therefore He has the All for His form. But He is no material thing. Know then that the distinctions of mountain, ocean, land, etc., are indeed born out of Him and are the outcome of the display of illusion in Intelligence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि— "यह अनन्त भगवान् ज्ञानस्वरूप हैं, वस्तुरूप नहीं, इसलिए शैल, सागर, पृथिवी आदि भेदों को विज्ञान का स्फुरण मात्र समझो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2206,16 +2360,6 @@ Vijñānasabdena vividhaṁ jñāyate-neneti karaṇavyutpattyā-vidyā-bhidhiya
 
 न तु वस्तुभूतः - वक्ष्यमाण-शैलाब्धि-धरादि-वस्तु-भूतो न भवतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the same effect are the following passages:—"Because the Lord is of the nature of Intelligence, therefore He has the All for His form. But He is no material thing. Know then that the distinctions of mountain, ocean, land, etc., are indeed born out of Him and are the outcome of the display of illusion in Intelligence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि— "यह अनन्त भगवान् ज्ञानस्वरूप हैं, वस्तुरूप नहीं, इसलिए शैल, सागर, पृथिवी आदि भेदों को विज्ञान का स्फुरण मात्र समझो।
-</details>
 </details>
 
 
@@ -2230,9 +2374,22 @@ To the same effect are the following passages:—"Because the Lord is of the nat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But when, on the cessation of all work, everything is only pure intelligence in its own proper form, without any imperfections; then no differences – the fruit of the tree of wishes – any longer exist between things. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But when, after all the effects of works are destroyed, there remains Intelligence alone in Its own true form, pure and devoid of evil, then indeed cease to exist those fruits of the tree of illusion (saṅkalpa=avidyā) which form the distinctions of things in things." [V.P. II. 12. 39 & 40];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जब समस्त कर्म और उनके संस्कारों का क्षय हो जाता है तभी शुद्ध (अविद्या रहित), निर्दोष (रागादिशून्य), भेददृष्टि रहित ज्ञान का अपना वास्तविक रूप प्रकट होता है। इस निर्दुष्ट स्थिति में कल्पना रूपी वृक्ष के वस्तुभेदमय फल आदि का उद्गम नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2269,16 +2426,6 @@ To the same effect are the following passages:—"Because the Lord is of the nat
 मध्ये "वस्त्व् अस्ति किं मही-घटत्व"मिति श्लोक-द्वयं जगद्-उपलब्धि-प्रकारेण वस्तु-भेदासत्यत्वोपपादकत्वेनोपपाद्य प्रमेयाधिक्याभावाद् अत्रानुपात्तं,  
 तञ्च सिद्धान्ते दर्शयिष्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But when, after all the effects of works are destroyed, there remains Intelligence alone in Its own true form, pure and devoid of evil, then indeed cease to exist those fruits of the tree of illusion (saṅkalpa=avidyā) which form the distinctions of things in things." [V.P. II. 12. 39 & 40];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जब समस्त कर्म और उनके संस्कारों का क्षय हो जाता है तभी शुद्ध (अविद्या रहित), निर्दोष (रागादिशून्य), भेददृष्टि रहित ज्ञान का अपना वास्तविक रूप प्रकट होता है। इस निर्दुष्ट स्थिति में कल्पना रूपी वृक्ष के वस्तुभेदमय फल आदि का उद्गम नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2291,9 +2438,22 @@ But when, after all the effects of works are destroyed, there remains Intelligen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Therefore nothing whatever, at any place or any time, exists apart from intelligence: intelligence, which is one only, is viewed as manifold by those whose minds are distracted by the effects of their own works. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Therefore, at no time and in no place, can there be any group of things other than Intelligence, O thou, twice-born one. The One Intelligence is apprehended in many ways, by those whose minds are variously constituted on account of the variety of their own actions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विज्ञान के अतिरिक्त कहीं भी कुछ नहीं है, अपने-अपने कर्मों के भेद से जीव, एक विज्ञान को अनेक रूपों में देखते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2311,16 +2471,6 @@ But when, after all the effects of works are destroyed, there remains Intelligen
 विजातीयभेदाभावमुपसंहरति - **तस्माद्** इति पूर्वार्द्धेन ।  
 अथात्म-बहुत्वस्य काल्पनिकत्वमुच्यते - विज्ञानम् इत्यर्द्धेन ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Therefore, at no time and in no place, can there be any group of things other than Intelligence, O thou, twice-born one. The One Intelligence is apprehended in many ways, by those whose minds are variously constituted on account of the variety of their own actions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विज्ञान के अतिरिक्त कहीं भी कुछ नहीं है, अपने-अपने कर्मों के भेद से जीव, एक विज्ञान को अनेक रूपों में देखते हैं।
-</details>
 </details>
 
 
@@ -2335,9 +2485,22 @@ But when, after all the effects of works are destroyed, there remains Intelligen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Intelligence pure, free from stain, free from grief, free from all contact with desire and other affections, everlastingly one is the highest Lord – Vāsudeva apart from whom nothing exists. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Intelligence which is pure, devoid of evil, devoid of sorrow and is free from contact with all greed, etc., is one and always one, is the Highest and the Highest Lord; He is Vāsudeva, other than whom there is nothing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विशुद्ध, विमल, शोक लोभादि रहित, सदा एक, ज्ञान स्वरूप वे वासुदेव ही एक मात्र तथ्य हैं, उनके अतिरिक्त और कुछ भी नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2361,16 +2524,6 @@ But when, after all the effects of works are destroyed, there remains Intelligen
 सदैकम् ।  
 जन्म-वृद्ध्यादि-रहितम्, यतो ऽन्यन्नास्ति तद् यथोक्त-स्वरूपमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Intelligence which is pure, devoid of evil, devoid of sorrow and is free from contact with all greed, etc., is one and always one, is the Highest and the Highest Lord; He is Vāsudeva, other than whom there is nothing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विशुद्ध, विमल, शोक लोभादि रहित, सदा एक, ज्ञान स्वरूप वे वासुदेव ही एक मात्र तथ्य हैं, उनके अतिरिक्त और कुछ भी नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2384,9 +2537,22 @@ The Intelligence which is pure, devoid of evil, devoid of sorrow and is free fro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 I have thus declared to you the lasting truth of things – that intelligence only is true and everything else untrue. And that also which is the cause of ordinary worldly existence has been declared to you' (Vi. Pu. II, 12, 39, 40, 43-45).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus have I told you of what is real existence, and how Intelligence is real and all else unreal; and I have told you also that this, which is phenomenally realised well for practical purposes, is indeed that on which the world is dependent." [V.P. II. 12. 43 to 45].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञान ही सत्य है और सब कुछ असत्य है, ऐसे सत्य तथा जागतिक व्यवहारों का मैं तुम्हें उपदेश देता हूँ।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2412,25 +2578,18 @@ I have thus declared to you the lasting truth of things – that intelligence on
 
 एवं सिद्ध-पर-वाक्य-पर्यालोचनया ब्रह्मण एव सत्यत्वं व्यतिरिक्तस्याविद्या-परिकल्पितत्वञ्च तत्त्वमित्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus have I told you of what is real existence, and how Intelligence is real and all else unreal; and I have told you also that this, which is phenomenally realised well for practical purposes, is indeed that on which the world is dependent." [V.P. II. 12. 43 to 45].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञान ही सत्य है और सब कुछ असत्य है, ऐसे सत्य तथा जागतिक व्यवहारों का मैं तुम्हें उपदेश देता हूँ।"
-</details>
 </details>
 
 ## अविद्या-निवृत्तिः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Avidyā is put an end to by true Knowledge.
+</details>
 </details>
 </details>
 
@@ -2444,9 +2603,22 @@ Avidyā is put an end to by true Knowledge.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Other texts declare that this Nescience comes to an end through the cognition of the essential unity of the Self with Brahman which is nothing but non-differenced intelligence. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The following and other scriptural passages speak of the destruction of ignorance (avidyā), by means of the knowledge of the oneness of the self with the Brahman, who is devoid of characterising attributes and is pure Intelligence:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि श्रुतियों से ज्ञात होता है कि निर्विशेष शुद्ध चिन्मय ब्रह्म और आत्मा के अभेद ज्ञान मात्र से अविद्या की निवृत्ति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2470,16 +2642,6 @@ Other texts declare that this Nescience comes to an end through the cognition of
 
 अस्या इत्य् अनेन सद्-असद्-अनिर्वचनीयत्वादि-विशेषण-विशिष्टता विवक्षिता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The following and other scriptural passages speak of the destruction of ignorance (avidyā), by means of the knowledge of the oneness of the self with the Brahman, who is devoid of characterising attributes and is pure Intelligence:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि श्रुतियों से ज्ञात होता है कि निर्विशेष शुद्ध चिन्मय ब्रह्म और आत्मा के अभेद ज्ञान मात्र से अविद्या की निवृत्ति होती है।
-</details>
 </details>
 
 ### श्रुतयः
@@ -2491,10 +2653,23 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He does not again go to death;'   
 'He sees this as one;' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He comes not to Death (mṛtyu) who sees that One". [?];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पुनः मृत्यु के लिए ही एकता नहीं देखता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2511,16 +2686,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 तस्या निवृत्तौ प्रमाणं दर्शयति न पुनर् इति - मृत्युर् अत्राविद्या, तन्निवृत्तिश्चैक्यज्ञानादित्याह - तद् एकं पश्यतीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He comes not to Death (mṛtyu) who sees that One". [?];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पुनः मृत्यु के लिए ही एकता नहीं देखता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2530,9 +2695,22 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who sees this does not see death' (_Kh._ Up. VI, 27); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who sees that One does not see Death". [Chhānd. Up. VII. 26. 2];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अद्वैतदर्शी मृत्यु नहीं देखता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2543,16 +2721,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 मृत्युकार्यस्य रोगादेर् अपि निवृत्तिं ज्ञापयति - **न पश्यो मृत्युम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who sees that One does not see Death". [Chhānd. Up. VII. 26. 2];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अद्वैतदर्शी मृत्यु नहीं देखता।
 </details>
 </details>
 
@@ -2567,9 +2735,22 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'When he finds freedom from fear and rest in that which is invisible, incorporeal, undefined, unsupported, then he has obtained the fearless' (Taitt. Up. II, 7); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"For, indeed, when he obtains fearless support in that which is invisible, incorporeal, undefinable, homeless, then he obtains fearlessness." [Taitt. Up. II. 7. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह जीव जब अदृश्य, अनात्म्य (अशरीर), अकथ्य, निराधार ब्रह्म में निर्भय होकर प्रतिष्ठित हो जाता है तो उसकी अभय गति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2596,16 +2777,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 अभयम् - अभयार्थम्, अव्ययी-भाव-समासः ।  
 प्रतिष्ठा - निष्ठा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"For, indeed, when he obtains fearless support in that which is invisible, incorporeal, undefinable, homeless, then he obtains fearlessness." [Taitt. Up. II. 7. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह जीव जब अदृश्य, अनात्म्य (अशरीर), अकथ्य, निराधार ब्रह्म में निर्भय होकर प्रतिष्ठित हो जाता है तो उसकी अभय गति होती है।
-</details>
 </details>
 
 
@@ -2619,9 +2790,22 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The fetter of the heart is broken, all doubts are solved and all his works perish when he has been beheld who is high and low' (Mu. Up. II, 2, 8); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"When He who is the highest and lowest is beheld, then the knot of the heart is broken, doubts are all shattered, and his karmas perish." [Muṇḍ. Up. II. 2. 8];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परावर ब्रह्म को देखकर हृदय की ग्रन्थियाँ खुल जाती हैं, सारे संशय उच्छिन्न हो जाते हैं, समस्त कर्म क्षीण हो जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2639,16 +2823,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 वादिभिर् बन्ध-मूलत्वेनाभ्युपगतस्य कर्मणोऽप्य-विद्या-कल्पितत्वात् तस्यापि ज्ञानेन निवृत्तिम् आह - **भिद्यत** इति ।  
 हृदयग्रन्थिर् अविद्या ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"When He who is the highest and lowest is beheld, then the knot of the heart is broken, doubts are all shattered, and his karmas perish." [Muṇḍ. Up. II. 2. 8];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परावर ब्रह्म को देखकर हृदय की ग्रन्थियाँ खुल जाती हैं, सारे संशय उच्छिन्न हो जाते हैं, समस्त कर्म क्षीण हो जाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2660,9 +2834,22 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He knows Brahman, he becomes Brahman only' (Mu. Up. III, 2, 9); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who knows the Brahman becomes the Brahman indeed." [Muṇḍ. Up. III. 2. 9];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मवेत्ता ब्रह्म ही होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2684,16 +2871,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 उपायान्तर-निषेधार्थम् उदाहरति तम् एवम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who knows the Brahman becomes the Brahman indeed." [Muṇḍ. Up. III. 2. 9];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मवेत्ता ब्रह्म ही होता है।
-</details>
 </details>
 
 
@@ -2707,9 +2884,22 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Knowing him only a man passes over death; there is no other path to go' (Śvet. Up. III, 8). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who thus knows Him transcends death (mṛtyu=avidyā); there is no other path for the attainment of final release."—[Śvet. Up. III. 8]; etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उन्हें इस प्रकार जानकर अमरता प्राप्त करता है। इसके अतिरिक्त कोई दूसरा मार्ग नहीं है।" इत्यादि श्रुतियाँ भी उक्त मत की पुष्टि करती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2721,16 +2911,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 
 उपायान्तर-निषेधम् आह - **तम् एव** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who thus knows Him transcends death (mṛtyu=avidyā); there is no other path for the attainment of final release."—[Śvet. Up. III. 8]; etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उन्हें इस प्रकार जानकर अमरता प्राप्त करता है। इसके अतिरिक्त कोई दूसरा मार्ग नहीं है।" इत्यादि श्रुतियाँ भी उक्त मत की पुष्टि करती हैं।
-</details>
 </details>
 
 
@@ -2741,6 +2921,19 @@ The following and other scriptural passages speak of the destruction of ignoranc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here avidyā (ignorance) is denoted by the word mṛtyu,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ मृत्यु शब्द अविद्यावाची है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2760,16 +2953,6 @@ The following and other scriptural passages speak of the destruction of ignoranc
 अत्रेति - **बन्ध-निवृत्ति-पर-वाक्येष्व्** इत्य् अर्थः ।  
 तत्र प्रयोगं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here avidyā (ignorance) is denoted by the word mṛtyu,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ मृत्यु शब्द अविद्यावाची है।
-</details>
 </details>
 
 
@@ -2786,12 +2969,25 @@ Here avidyā (ignorance) is denoted by the word mṛtyu,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In these and similar passages, the term 'death' denotes Nescience;  
 analogously to the use of the term in the following words of Sanatsujāta, 
 
 > 'Delusion I call death; and freedom from delusion I call immortality' (Sanatsuj. II, 5). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+as in this speech of Sanatsujāta: "I say that false perception is death (mṛtyu), and I also say that right perception is always immortality." [M.Bh. V. 41. 4].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सनत्सुजात संहिता में भी— "प्रमाद को ही मैं मृत्यु मानता हूँ तथा प्रमाद के अभाव को अमरता।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2813,16 +3009,6 @@ analogously to the use of the term in the following words of Sanatsujāta,
 
 प्रमादो यथावद् अप्रतिपत्तिः, स्वरूपाग्रहणे हि अन्यथाप्रतिपत्तिः, तस्मान् मोहस्यापि हेतुर् आत्मन्यनवधान-रूपः प्रमाद इति तद्धेतु-भूताविद्यैव प्रमाद-शब्देन विवक्षितेति सैव मृत्युर् इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-as in this speech of Sanatsujāta: "I say that false perception is death (mṛtyu), and I also say that right perception is always immortality." [M.Bh. V. 41. 4].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सनत्सुजात संहिता में भी— "प्रमाद को ही मैं मृत्यु मानता हूँ तथा प्रमाद के अभाव को अमरता।"
-</details>
 </details>
 
 
@@ -2836,9 +3022,22 @@ as in this speech of Sanatsujāta: "I say that false perception is death (mṛty
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The True, knowledge, the Infinite is Brahman' (Taitt. Up. II, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Brahman is Existence, Knowledge (or Intelligence), Infinity"—[Taitt. Up. II. 1. 1],
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सत्यं ज्ञानमनन्तं ब्रह्म"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2856,16 +3055,6 @@ as in this speech of Sanatsujāta: "I say that false perception is death (mṛty
 
 उपात्तेषु वाक्येषु ज्ञानस्याविद्या-निवर्त्तकत्वं प्रतिपन्नं ब्रह्मणो निविर्शेषचिन्-मात्रत्वं तेनात्मन एकत्व-ज्ञानं निवर्त्तकम् इति च न प्रतिपन्नम् इत्यत्राह - **सत्यं ज्ञानम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Brahman is Existence, Knowledge (or Intelligence), Infinity"—[Taitt. Up. II. 1. 1],
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सत्यं ज्ञानमनन्तं ब्रह्म"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2875,9 +3064,22 @@ as in this speech of Sanatsujāta: "I say that false perception is death (mṛty
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Knowledge, bliss is Brahman' (Br̥. Up. III, 9, 28)--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Brahman is Knowledge, Bliss"—[Bṛh. Up. III. 9. 28],
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म विज्ञान और आनन्द स्वरूप है"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2890,16 +3092,6 @@ as in this speech of Sanatsujāta: "I say that false perception is death (mṛty
 सत्य-ज्ञानादि-वाक्यं सर्वतो व्यावृत्तत्व-प्रदर्शनार्थम् उपात्तं, पुरुषार्थत्वाया-सुखाद्य्वावृत्ति-ज्ञापनार्थम् उपात्तं विज्ञानम् आनन्दम् इति आदि-शब्देनास्थूलम् इत्यादि गृह्यते,  
 एवं ब्रह्मणो निर्विशेषत्वे शोधक-वाक्यान्य् उदाहृतानि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Brahman is Knowledge, Bliss"—[Bṛh. Up. III. 9. 28],
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म विज्ञान और आनन्द स्वरूप है"
-</details>
 </details>
   
 
@@ -2910,17 +3102,14 @@ as in this speech of Sanatsujāta: "I say that false perception is death (mṛty
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The knowledge again of the essential unity and non-difference of Brahman – which is ascertained from decisive texts such as (the above).
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्यादिशोधकवाक्यावसेयनिर्विशेषस्वरूपब्रह्मात्मैकत्वविज्ञानं च 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 these and other such probative passages (in the Vedānta) conclusively establish the essential nature of the Brahman to be free from attributes; and the knowledge, that this (Brahman) is identical with the (individual) self, results logically from the following and other scriptural passages:—
 </details>
@@ -2928,6 +3117,12 @@ these and other such probative passages (in the Vedānta) conclusively establish
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि वाक्यों से निर्विशेष ब्रह्म के साथ आत्मा की एकता ज्ञात होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्यादिशोधकवाक्यावसेयनिर्विशेषस्वरूपब्रह्मात्मैकत्वविज्ञानं च 
 </details>
 </details>
 
@@ -2941,9 +3136,22 @@ these and other such probative passages (in the Vedānta) conclusively establish
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Now if a man meditates on another deity, thinking the deity is one and he another, he does not know' (Br̥. Up. I, 4, 10); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"And he who worships another deity, thinking that that (deity) is one, and he another, he does not know." [Bṛh. Up. I. 4. 10];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह दूसरा है, मैं दूसरा हूँ, ऐसा मानकर जो देवता की उपासना करता है, वह उपासना नहीं जानता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2960,16 +3168,6 @@ these and other such probative passages (in the Vedānta) conclusively establish
 
 अथ ब्रह्मात्मैक्य-प्रतिपत्तौ श्रुतिमुपादत्ते - **अथ य** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"And he who worships another deity, thinking that that (deity) is one, and he another, he does not know." [Bṛh. Up. I. 4. 10];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह दूसरा है, मैं दूसरा हूँ, ऐसा मानकर जो देवता की उपासना करता है, वह उपासना नहीं जानता,
-</details>
 </details>
 
 
@@ -2980,14 +3178,17 @@ these and other such probative passages (in the Vedānta) conclusively establish
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He (the self) is not all this....
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अकृत्स्नो ह्येषः (बृ.३.४.७) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He (the self) is not all this....
 </details>
 </details>
 
@@ -2999,17 +3200,14 @@ these and other such probative passages (in the Vedānta) conclusively establish
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Let men meditate upon him as the Self (Br̥. Up. I, 4, 7); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आत्मेत्येवोपासीत (बृ.उ.३.४.७) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 </details>
@@ -3017,6 +3215,12 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 <details><summary>ललित-कृष्णः</summary>
 
 उपास्य को आत्मा मानकर उपासना करनी चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मेत्येवोपासीत (बृ.उ.३.४.७) 
 </details>
 </details>
 
@@ -3028,9 +3232,22 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Thou art that' (Cḥ. Up. VI, 8, 7); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That thou art." [Chhānd. Up. VI. 8. 7];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तुम वही हो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3043,16 +3260,6 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 भेदधीर् निषिद्धा;  
 अथोपदेशं दर्शयति - **तत्त्वम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That thou art." [Chhānd. Up. VI. 8. 7];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तुम वही हो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3063,9 +3270,22 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Am I thou, O holy deity? and art thou me, O holy deity?'; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Reverend deity, I am you, reverend deity, thou art me." [?];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हे भगवन्, तुम मैं हूँ और मैं तुम हूँ;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3085,16 +3305,6 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 अथ यो ऽन्याम् इत्य् एक्योपासन-विधि-भेदवासनानिरासार्थः, विहितोपासनस्यैक्य-विषयतां ज्ञापयितुम् ऐक्योपदेशं दर्शयति - तत्त्वम् असीति - उपदेशानुगुणम् उपासको देवतां प्रत्याह - त्वं वेति ।  
 उपदिष्टार्थम् आत्मन्य् अनुसन्धत्ते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Reverend deity, I am you, reverend deity, thou art me." [?];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हे भगवन्, तुम मैं हूँ और मैं तुम हूँ;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3106,9 +3316,22 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'What I am that is he; what he is that am I.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Therefore whatever I am, that is that (deity), and whatever that (deity) is, that am I." [Ait. Ār. II. 2. 4. 6].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो मैं हूँ सो वह है, जो वह है सो मैं हूँ।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3122,16 +3345,6 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 
 अस्यार्थस्य श्रुति-विवक्षितत्व-सिद्धये सूत्रं दर्शयति - वक्ष्यति चेति - "आत्मेति तूपगच्छन्ति ग्राहयन्ति च" "आत्मेत्युपासीत" तथा ह्युपगच्छन्ति मुमुक्षव उपासत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Therefore whatever I am, that is that (deity), and whatever that (deity) is, that am I." [Ait. Ār. II. 2. 4. 6].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो मैं हूँ सो वह है, जो वह है सो मैं हूँ।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3141,19 +3354,22 @@ Let him worship Him as the self itself." [Bṛh. Up. I. 4. 7];
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is confirmed by other passages, such as (the above).
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्यादिवाक्यसिद्धम्। 
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि वाक्यों से भी उक्त बात सिद्ध होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्यादिवाक्यसिद्धम्। 
 </details>
 </details>
 
@@ -3169,9 +3385,22 @@ This is confirmed by other passages, such as (the above).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the Sūtrakāra himself will declare 'But as the Self (scriptural texts) acknowledge and make us apprehend (the Lord)' (Ve. Sū. IV, 1, 3). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(The Sūtra-kāra) also says the very same thing thus:—"But they (viz., the Jābālas) worship (the Lord) as the self, and they (viz., the scriptural texts) make us comprehend (it as such)." [Ved. Sūt. IV. 1. 3].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रकार भी "आत्मेति तूपगच्छन्ति" में ऐसा ही कहते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3182,16 +3411,6 @@ This the Sūtrakāra himself will declare 'But as the Self (scriptural texts) ac
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अस्य सौत्रताम् आह - **वक्ष्यति** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(The Sūtra-kāra) also says the very same thing thus:—"But they (viz., the Jābālas) worship (the Lord) as the self, and they (viz., the scriptural texts) make us comprehend (it as such)." [Ved. Sūt. IV. 1. 3].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रकार भी "आत्मेति तूपगच्छन्ति" में ऐसा ही कहते हैं,
 </details>
 </details>
 
@@ -3208,9 +3427,22 @@ This the Sūtrakāra himself will declare 'But as the Self (scriptural texts) ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus the Vākyakāra also, 'It is the Self – thus one should apprehend (everything), for everything is effected by that.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the Vākyakāra also says: "The Lord is to be comprehended as nothing other than the self, since everything is assumed to exist in Him."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा वाक्यकार— "आत्मा मानकर ब्रह्म ग्रहण करो, क्योंकि सब कुछ उसी से निष्पन्न होता है" ऐसा कहकर उक्त बात की ही पुष्टि करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3230,16 +3462,6 @@ Thus the Vākyakāra also, 'It is the Self – thus one should apprehend (everyt
 
 **तन्निष्पत्तेः** - **तत्र कल्पितत्वाद्** इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the Vākyakāra also says: "The Lord is to be comprehended as nothing other than the self, since everything is assumed to exist in Him."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा वाक्यकार— "आत्मा मानकर ब्रह्म ग्रहण करो, क्योंकि सब कुछ उसी से निष्पन्न होता है" ऐसा कहकर उक्त बात की ही पुष्टि करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3251,9 +3473,22 @@ Similarly, the Vākyakāra also says: "The Lord is to be comprehended as nothing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And to hold that by such cognition of the oneness of Brahman essentially false bondage, together with its cause, comes to an end, is only reasonable.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus by means of this knowledge of the oneness of the self and the Brahman, the destruction of the bondage of unreality and of its cause comes on quite appropriately.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे ब्रह्मात्मैक्य विज्ञान से मिथ्या भ्रान्ति और उसकी मूल कारण अविद्या की निवृत्ति होती है, यह युक्तिसंगत बात है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3280,16 +3515,6 @@ And to hold that by such cognition of the oneness of Brahman essentially false b
 हेतुत्वं गर्भितम् ।  
 सकारणस्य - अविद्या-भेद-दर्शन-सहितस्य ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus by means of this knowledge of the oneness of the self and the Brahman, the destruction of the bondage of unreality and of its cause comes on quite appropriately.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे ब्रह्मात्मैक्य विज्ञान से मिथ्या भ्रान्ति और उसकी मूल कारण अविद्या की निवृत्ति होती है, यह युक्तिसंगत बात है।
-</details>
 </details>
 
 
@@ -3297,9 +3522,12 @@ Thus by means of this knowledge of the oneness of the self and the Brahman, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture is of greater force than Perception
+</details>
 </details>
 </details>
 
@@ -3311,11 +3539,24 @@ Scripture is of greater force than Perception
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised--
 
 > how can knowledge, springing from the sacred texts, bring about a cessation of the view of difference, in manifest opposition to the evidence of Perception?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+However, it may be asked—how is that cessation of all distinctions, which is contrary to perception, accomplished by the knowledge that is derived out of the scripture?—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(प्रश्न) समस्त भेद की निवृत्ति तो कहीं भी नहीं देखी जाती, शास्त्र जन्य ज्ञान से उसे कैसे निवृत्त किया जा सकता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3335,16 +3576,6 @@ But, an objection is raised--
 
 व्याप्ति–लिङ्ग-धर्मि-धी-व्युत्पत्त्याद्य्-अर्थं प्रत्यक्ष-सापेक्षत्वात् वह्न्य्-अनुष्णत्व–हेतु-द्रव्यत्ववत् यूपादित्यैक्य-वाक्यवत् तद् विरुद्धं श्रुतिर् न बोधयेद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-However, it may be asked—how is that cessation of all distinctions, which is contrary to perception, accomplished by the knowledge that is derived out of the scripture?—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(प्रश्न) समस्त भेद की निवृत्ति तो कहीं भी नहीं देखी जाती, शास्त्र जन्य ज्ञान से उसे कैसे निवृत्त किया जा सकता है?
-</details>
 </details>
 
 
@@ -3356,9 +3587,22 @@ However, it may be asked—how is that cessation of all distinctions, which is c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > How then, we rejoin, can the knowledge that this thing is a rope and not a snake bring about, in opposition to actual perception, the cessation of the (idea of the) snake?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+or, how, (for instance), by means of the knowledge 'This is a rope, not a serpent', is the destruction of the serpent-perception effected—(the destruction) that has to contradict what is actually perceived?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उत्तर) "यह रज्जु है, सर्प नहीं" ऐसे ज्ञान से प्रत्यक्ष विरुद्धा सर्पभ्रान्ति की निवृत्ति कैसे कर लेते हो?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3390,16 +3634,6 @@ However, it may be asked—how is that cessation of all distinctions, which is c
 प्रतीति-दशायाम् आभासत्वानवगमात् पश्चात् प्रमाण-बाधेन ज्ञायत इति चेत् तत् प्रपञ्चग्राहि-प्रत्यक्षस्यापि तुल्यं,  
 भेदस्य श्रुति-बाधाद् इत्य् एतद् अत्राभिप्रेतम् मूलित्वात् परोक्षत्वाञ्च न बाधकं शास्त्रम् इति शङ्कते - तत्रेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-or, how, (for instance), by means of the knowledge 'This is a rope, not a serpent', is the destruction of the serpent-perception effected—(the destruction) that has to contradict what is actually perceived?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उत्तर) "यह रज्जु है, सर्प नहीं" ऐसे ज्ञान से प्रत्यक्ष विरुद्धा सर्पभ्रान्ति की निवृत्ति कैसे कर लेते हो?
-</details>
 </details>
 
 
@@ -3414,9 +3648,22 @@ or, how, (for instance), by means of the knowledge 'This is a rope, not a serpen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > You will perhaps reply that in this latter case there is a conflict between two forms of perception, while in the case under discussion the conflict is between direct perception and Scripture which is based on perception. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here (i.e., in the instance of the serpent falsely perceived in the rope) there is contradiction between two perceptions; there, however, (the contradiction lies) between perception (on the one hand) and the scripture based upon perceptions (on the other).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि रज्जु और सर्प की प्रत्यक्षता में तो नितान्त विपरीतता है और ब्रह्म जगत् सम्बन्ध में तो प्रत्यक्ष मूलक शास्त्र और प्रत्यक्ष का स्पष्ट विरोध है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3438,16 +3685,6 @@ or, how, (for instance), by means of the knowledge 'This is a rope, not a serpen
 
 शास्त्रस्येति - **परोक्षत्वान्न बाधकम्** इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here (i.e., in the instance of the serpent falsely perceived in the rope) there is contradiction between two perceptions; there, however, (the contradiction lies) between perception (on the one hand) and the scripture based upon perceptions (on the other).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि रज्जु और सर्प की प्रत्यक्षता में तो नितान्त विपरीतता है और ब्रह्म जगत् सम्बन्ध में तो प्रत्यक्ष मूलक शास्त्र और प्रत्यक्ष का स्पष्ट विरोध है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3457,9 +3694,22 @@ Here (i.e., in the instance of the serpent falsely perceived in the rope) there 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But against this we would ask the question how, in the case of a conflict between two equal cognitions, we decide as to which of the two is refuted (sublated) by the other. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under these circumstances, when there is contradiction between two equally strong things, how can there be between them the relation of the stultified and the stultifier?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(तो मैं पूछता हूँ कि) दोनों की तुलना और विरोध में तुमने बाध्य बाधक भाव कैसे किया?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3477,16 +3727,6 @@ Here (i.e., in the instance of the serpent falsely perceived in the rope) there 
 तुल्यत्वे प्रयोजके सति बाध्य-बाधक-भावो विपर्ययेणापि स्याद् इति तदप्रयोजकम्, अतस् तत्र बाध्य-बाधक-भावे प्रयोजकान्तरं त्वया वक्तव्यं,  
 तद् एवास्माकम् अपि प्रयोजकम् इत्य् अभिप्रायेणाह - **तुल्ययोर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under these circumstances, when there is contradiction between two equally strong things, how can there be between them the relation of the stultified and the stultifier?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(तो मैं पूछता हूँ कि) दोनों की तुलना और विरोध में तुमने बाध्य बाधक भाव कैसे किया?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3498,10 +3738,23 @@ Under these circumstances, when there is contradiction between two equally stron
 </details>
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > If – as is to be expected – you reply that what makes the difference between the two is that one of them is due to a defective cause while the other is not:  
 we point out that this distinction holds good also in the case of Scripture and perception being in conflict. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said in reply that it (viz., the relation of the stultified and the stultifier) results from the fact of the former (i.e., the thing stultified) being produced by a misguiding cause, and the latter (i.e., the stultifier) not being so (produced), then, this same (contention) is equally applicable to the case of scripture and perception also.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि पूर्व बाध्यज्ञान दुष्ट कारणोत्पन्न होता है तथा पर बाधकज्ञान अदुष्ट कारण जन्य होता है (इस आधार पर हमने बाध्य बाधक ज्ञान किया), (तो मैं कहता हूँ कि) अद्वैत बोधक शास्त्र तथा प्रत्यक्ष जागतिक भेद में भी उक्त सिद्धान्त लागू हो सकता है। दोनों एक सी ही बातें हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3525,16 +3778,6 @@ we point out that this distinction holds good also in the case of Scripture and 
 
 त्वद्-उक्तं प्रयोजकमत्रापि तुल्यमित्याह - शास्त्रेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said in reply that it (viz., the relation of the stultified and the stultifier) results from the fact of the former (i.e., the thing stultified) being produced by a misguiding cause, and the latter (i.e., the stultifier) not being so (produced), then, this same (contention) is equally applicable to the case of scripture and perception also.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि पूर्व बाध्यज्ञान दुष्ट कारणोत्पन्न होता है तथा पर बाधकज्ञान अदुष्ट कारण जन्य होता है (इस आधार पर हमने बाध्य बाधक ज्ञान किया), (तो मैं कहता हूँ कि) अद्वैत बोधक शास्त्र तथा प्रत्यक्ष जागतिक भेद में भी उक्त सिद्धान्त लागू हो सकता है। दोनों एक सी ही बातें हैं।
-</details>
 </details>
 
 
@@ -3550,11 +3793,26 @@ If it be said in reply that it (viz., the relation of the stultified and the stu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is not considerations as to the equality of conflicting cognitions, as to their being dependent or independent, and so on,  
 that determine which of the two sublates the other;  
 if that were the case, the perception which presents to us the flame of the lamp as one only would not be sublated by the cognition arrived at by inference that there is a succession of different flames. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:—The cause of the relation of the stultified and the stultifier is neither similarity, nor dependence, nor independence (in respect of any two things); because it is not possible to stultify (for instance), the direct perceptual knowledge, (of the singleness of the flame in a lamp) by means of the inference regarding the (constantly) changing character of flames. In this case, the oneness of the flame is undoubtedly made out by means of direct perception. (Note 28)
+
+> **Note 28:** The body of the syllogism in regard to this inference is given as follows:—Madhyakṣaṇaparamparāvartinī jvālā pratikṣaṇam utpattivināśavatī, vartyavayavavināśitvayogāt, prathamacaramakṣaṇajvālāvat. That is to say:—The flame burning during the successive moments intermediate (between the moment of its birth and the moment of its extinction) is born and extinguished from moment to moment, because it also shares the destructibility of the lit portion of the wick, in the same way in which the flame is seen to do so during the first moment of its birth and the last moment of its extinction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बाध्य बाधक भाव में (प्रमाण की) तुल्यता, सापेक्षता या निरपेक्षता नहीं होती, जैसे कि— अग्नि शिखाओं के भेद से अग्नि की प्रत्यक्ष एकता में तो कोई बाधा नहीं होती; वहाँ एक ही ज्वाला की प्रत्यक्ष प्रतीति होती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3609,18 +3867,6 @@ if that were the case, the perception which presents to us the flame of the lamp
 
 **अनवकाशत्वं नाम** - विषयान्तरालाभो ऽप्रमाण-कोटिनिवेशाभावो वा, अप्रमाण-कोट्य्-अनन्तर्भाव-विषयान्तरालाभाभ्यां विरुद्धार्थोपस्थापक-प्रमाणाबाधेनानुदयत्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:—The cause of the relation of the stultified and the stultifier is neither similarity, nor dependence, nor independence (in respect of any two things); because it is not possible to stultify (for instance), the direct perceptual knowledge, (of the singleness of the flame in a lamp) by means of the inference regarding the (constantly) changing character of flames. In this case, the oneness of the flame is undoubtedly made out by means of direct perception. (Note 28)
-
-> **Note 28:** The body of the syllogism in regard to this inference is given as follows:—Madhyakṣaṇaparamparāvartinī jvālā pratikṣaṇam utpattivināśavatī, vartyavayavavināśitvayogāt, prathamacaramakṣaṇajvālāvat. That is to say:—The flame burning during the successive moments intermediate (between the moment of its birth and the moment of its extinction) is born and extinguished from moment to moment, because it also shares the destructibility of the lit portion of the wick, in the same way in which the flame is seen to do so during the first moment of its birth and the last moment of its extinction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बाध्य बाधक भाव में (प्रमाण की) तुल्यता, सापेक्षता या निरपेक्षता नहीं होती, जैसे कि— अग्नि शिखाओं के भेद से अग्नि की प्रत्यक्ष एकता में तो कोई बाधा नहीं होती; वहाँ एक ही ज्वाला की प्रत्यक्ष प्रतीति होती है,
-</details>
 </details>
 
 
@@ -3639,10 +3885,23 @@ What is said is this:—The cause of the relation of the stultified and the stul
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Wherever there is a conflict between cognitions based on two different means of knowledge we assign the position of the 'sublated one' to that which admits of being accounted for in some other way; while that cognition which affords no opening for being held unauthoritative and cannot be accounted for in another way, is the 'sublating one.'  
 This is the principle on which the relation between 'what sublates' and 'what is sublated' is decided everywhere. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Such being the case, when there is contradiction between two means of knowledge, then, that one happens to be the stultified, the logical result of which it is possible to realise otherwise, while that other happens to be the stultifier, (the logical result of) which cannot be otherwise established, and is, moreover, singular and undoubted. That this is the relation of the stultified and the stultifier is established in all cases.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी प्रकार दो भावों की विरोधस्थिति में संभाव्य अन्यथा सिद्धि (जो प्रकारान्तर से सिद्ध हो सके) ही बाध्य कहलाती है तथा अनन्यथा सिद्ध बाधक कहलाती है। यही बाध्य बाधक भाव का सामान्य सिद्धान्त है।
+</details>
 </details>
 
 <details><summary>Thibaut - Note</summary>
@@ -3672,16 +3931,6 @@ This is the principle on which the relation between 'what sublates' and 'what is
 
 **इति सर्वत्र** - उक्त-प्रकारेण सजातीययोर् विजातीययोर् वा प्रमाणयोर् विरोध इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Such being the case, when there is contradiction between two means of knowledge, then, that one happens to be the stultified, the logical result of which it is possible to realise otherwise, while that other happens to be the stultifier, (the logical result of) which cannot be otherwise established, and is, moreover, singular and undoubted. That this is the relation of the stultified and the stultifier is established in all cases.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी प्रकार दो भावों की विरोधस्थिति में संभाव्य अन्यथा सिद्धि (जो प्रकारान्तर से सिद्ध हो सके) ही बाध्य कहलाती है तथा अनन्यथा सिद्ध बाधक कहलाती है। यही बाध्य बाधक भाव का सामान्य सिद्धान्त है।
-</details>
 </details>
 
 
@@ -3694,6 +3943,8 @@ Such being the case, when there is contradiction between two means of knowledge,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now apprehension of Brahman – which is mere intelligence, eternal, pure, free, self-luminous – is effected by Scripture which rests on endless unbroken tradition, cannot therefore be suspected of any, even the least, imperfection, and hence cannot be non-authoritative;  
@@ -3701,6 +3952,17 @@ the state of bondage, on the other hand, with its manifold distinctions is prove
 which are capable of imperfections and therefore may be non-authoritative. 
 
 It is therefore reasonable to conclude that the state of bondage is put an end to by the apprehension of Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is but proper that the cessation of that bondage, which is of the form of varied superimpositions resulting from direct perception, etc., which allow room for possible errors, does take place by means of the knowledge of the oneness of the self with the Brahman, who is unmixed Intelligence, destitute of attributes, eternal, pure, free, intelligent, and self-luminous—(the knowledge) that results from the scripture which, being in accordance with the tradition that is beginningless, endless and unbroken, does not admit of the smallest error, and is (as a means of knowledge) singular and undoubted (in value).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे यह सिद्ध होता है कि उत्पत्ति विनाश रहित, अखण्ड, निर्दोष, प्रयोजनान्तर रहित, शास्त्रजन्य, निर्विशेष, नित्य शुद्ध बुद्ध मुक्त स्वप्रकाश चिन्मात्र ब्रह्म में एकात्म भाव होने से, संभावित दोषों की प्रत्यक्ष सिद्ध भेद कल्पना रूपी बन्धन की विमुक्ति शास्त्र सम्मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3754,16 +4016,6 @@ It is therefore reasonable to conclude that the state of bondage is put an end t
 
 **ब्रह्मात्मभावावबोधेन** - एवम्-भूतस्य ब्रह्मणः स्वस्य चैक्यावबोधेनेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is but proper that the cessation of that bondage, which is of the form of varied superimpositions resulting from direct perception, etc., which allow room for possible errors, does take place by means of the knowledge of the oneness of the self with the Brahman, who is unmixed Intelligence, destitute of attributes, eternal, pure, free, intelligent, and self-luminous—(the knowledge) that results from the scripture which, being in accordance with the tradition that is beginningless, endless and unbroken, does not admit of the smallest error, and is (as a means of knowledge) singular and undoubted (in value).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे यह सिद्ध होता है कि उत्पत्ति विनाश रहित, अखण्ड, निर्दोष, प्रयोजनान्तर रहित, शास्त्रजन्य, निर्विशेष, नित्य शुद्ध बुद्ध मुक्त स्वप्रकाश चिन्मात्र ब्रह्म में एकात्म भाव होने से, संभावित दोषों की प्रत्यक्ष सिद्ध भेद कल्पना रूपी बन्धन की विमुक्ति शास्त्र सम्मत है।
-</details>
 </details>
 
 ### अनाद्य्-अविद्या-दोषात्
@@ -3775,9 +4027,22 @@ Therefore, it is but proper that the cessation of that bondage, which is of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that imperfection of which Perception – through which we apprehend a world of manifold distinctions – may be assumed to be capable, is so-called Nescience, which consists in the beginningless wrong imagination of difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But in regard to direct perception, which apprehends the world of distinctions resulting from varied superimpositions, the defect (or misguiding cause) known as avidyā (or ignorance), which mainly consists of the beginninglessly old innate impression of distinctions, is admissible and has its scope.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रत्यक्ष आदि प्रमाणों में तो किसी न किसी प्रकार के दोष की संभावना रहती है, जिससे इस प्रपंचमय जगत् में विभिन्न भेदों की कल्पना, अनादि भेदवासना रूपी अविद्या नामक दोष से होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3840,16 +4105,6 @@ And that imperfection of which Perception – through which we apprehend a world
 
 इति हि न्याय-विदः, अन्य-परत्वञ्च तात्पर्य-लिङ्गाभावाद् अवगम्यते आदित्यो यूप इतिवाक्यं यूपाञ्जन-विधि-शेषत्वाद् अन्य-परम् इति परस्याभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But in regard to direct perception, which apprehends the world of distinctions resulting from varied superimpositions, the defect (or misguiding cause) known as avidyā (or ignorance), which mainly consists of the beginninglessly old innate impression of distinctions, is admissible and has its scope.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रत्यक्ष आदि प्रमाणों में तो किसी न किसी प्रकार के दोष की संभावना रहती है, जिससे इस प्रपंचमय जगत् में विभिन्न भेदों की कल्पना, अनादि भेदवासना रूपी अविद्या नामक दोष से होती है।
-</details>
 </details>
 
 
@@ -3858,9 +4113,12 @@ But in regard to direct perception, which apprehends the world of distinctions r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The texts which represent Brahman as devoid of qualities have greater force
+</details>
 </details>
 </details>
 
@@ -3874,9 +4132,24 @@ The texts which represent Brahman as devoid of qualities have greater force
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Well then-- a further objection is raised-- let us admit that Scripture is perfect because resting on an endless unbroken tradition; but must we then not admit that texts evidently presupposing the view of duality, as e.g. 'Let him who desires the heavenly world offer the Jyotishṭoma-sacrifice'--are liable to refutation?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+However, stultification may possibly result to those scriptures (or śāstras) also, which are free from all defects on account of their being in accord with the beginningless, endless, and unbroken tradition; because they deal with distinctions in such passages as "Let him who is desirous of Svarga (or the celestial world of enjoyments) perform the Jyotiṣṭoma sacrifice." (Note 29)
+
+> **Note 29:** Vide Taitt. Saṁh. VII. 4. 1 to 12, and Pūr. Mīm. IV. 4. 39 to 41.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) यदि उक्त बात मान लेंगे तो— उत्पत्ति विनाश रहित, परम्परित निर्दोष "स्वर्ग की कामना से ज्योतिष्टोम यज्ञ करना चाहिए" इत्यादि भेदावलम्बी शास्त्र वाक्य भी बाधित हो जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3921,18 +4194,6 @@ The texts which represent Brahman as devoid of qualities have greater force
 उत्तरस्य तु स्वोत्पत्ति-काले विरोधि-सद्भावात् तद्-अबाधेनोत्पत्त्य्-अनुपपत्त्या पूर्वं बाधित्वेनोत्पन्नम् इत्य् अनन्यथा-सिद्धत्वाद् उत्तरस्य प्राबल्यम् इति पूर्वाबाधेन नोत्पत्तिर् उत्तरस्य हि सिद्ध्यतीति हि न्याय-विदः न नूत्तर-शास्त्रम् उदयेत चेत् पूर्वाबाधेनानुदयः स्यात् पूर्व-शास्त्रम् उत्तरोत्पत्ति-प्रतिबन्धकं किं न स्यात् ? नैवम्;  
 निमित्तस्योत्पन्नत्वान् नैमित्तिकं शास्त्रम् उदितम् एवेति तत्रोत्तरस्योदयतः पूर्वाबाधेनोत्पत्त्य्-अनुपपत्त्या पूर्वं बाधितम् एव ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-However, stultification may possibly result to those scriptures (or śāstras) also, which are free from all defects on account of their being in accord with the beginningless, endless, and unbroken tradition; because they deal with distinctions in such passages as "Let him who is desirous of Svarga (or the celestial world of enjoyments) perform the Jyotiṣṭoma sacrifice." (Note 29)
-
-> **Note 29:** Vide Taitt. Saṁh. VII. 4. 1 to 12, and Pūr. Mīm. IV. 4. 39 to 41.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) यदि उक्त बात मान लेंगे तो— उत्पत्ति विनाश रहित, परम्परित निर्दोष "स्वर्ग की कामना से ज्योतिष्टोम यज्ञ करना चाहिए" इत्यादि भेदावलम्बी शास्त्र वाक्य भी बाधित हो जायगा।
-</details>
 </details>
 
 ### परत्वात्
@@ -3946,12 +4207,27 @@ However, stultification may possibly result to those scriptures (or śāstras) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --True, we reply.  
 As in the case of the Udgātr̥ and Pratihartr̥ breaking the chain (not at the same time, but) in succession [fn_4], so here also the earlier texts (which refer to duality and transitory rewards) are sublated by the later texts which teach final release, and are not themselves sublated by anything else.
 
 [fn_4]: 26:1 The reference is to the point discussed Pū. Mī. Sū. VI, 5, 54 (Jaim. Nyā. Mālā Vistara, p. 285).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Yes; and the śāstra that deals with final release is of singular and undoubted authority; therefore, it (viz., the śāstra dealing with distinctions) is certainly stultified thereby, in the same way in which the śāstraic injunction (imposing a penance) for an earlier disconnection (between the officiating priests connected together in a chain in the performance of the Prātaḥsavana sacrifice) is stultified (by the injunction relating to the later disconnection), when an earlier and a later disconnection do take place. (Note 30)
+
+> **Note 30:** In the sacrifice known as the Prātaḥsavana, five Ṛtviks (or officiating priests) move one behind the other, taking hold of each other's girdle. The Prastotṛ takes hold of the Adhvaryu from behind, the Pratihartṛ takes hold of the Prastotṛ similarly, the Udgātṛ takes hold of the Pratihartṛ similarly, the Brahmā priest takes hold of the Udgātṛ in the same manner, and the Yajamāna takes hold of the Brahmā priest. While so moving, if the Udgātṛ disconnect himself from the Pratihartṛ, then the expiation prescribed therefor is, that the sacrifice so interrupted has to be completed, without, however, distributing the dakṣiṇā (or the money intended for distribution among the priests), and then the whole thing is to be performed over again. If the Pratihartṛ disconnect himself from the Prastotṛ, then the expiation prescribed therefor is, that all the property of the sacrificer should be distributed then and there. If both the Udgātṛ and the Pratihartṛ disconnect themselves from the chain of priests, one after another, in the same sacrificial act, then the expiation prescribed in the case of him who disconnects himself later on has alone to be gone through, but not the expiation prescribed in the case of the earlier disconnection. Vide Pūr. Mīm. VI. 5. 49 to 55.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) पूर्व और परवर्ती वाक्य में अपच्छेद (व्याघात) होने पर पूर्व शास्त्र दुर्बल माना जाता है, इसलिए निरवकाश मोक्ष शास्त्र द्वारा पूर्व शास्त्र का बाधित होना स्वाभाविक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3987,18 +4263,6 @@ As in the case of the Udgātr̥ and Pratihartr̥ breaking the chain (not at the 
 
 एवम् उत्तर-शास्त्रस्येव मोक्ष-शास्त्रस्य निरवकाशत्वात् भेदावलम्बि शासिं पूर्व-शास्त्रवद्बाध्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Yes; and the śāstra that deals with final release is of singular and undoubted authority; therefore, it (viz., the śāstra dealing with distinctions) is certainly stultified thereby, in the same way in which the śāstraic injunction (imposing a penance) for an earlier disconnection (between the officiating priests connected together in a chain in the performance of the Prātaḥsavana sacrifice) is stultified (by the injunction relating to the later disconnection), when an earlier and a later disconnection do take place. (Note 30)
-
-> **Note 30:** In the sacrifice known as the Prātaḥsavana, five Ṛtviks (or officiating priests) move one behind the other, taking hold of each other's girdle. The Prastotṛ takes hold of the Adhvaryu from behind, the Pratihartṛ takes hold of the Prastotṛ similarly, the Udgātṛ takes hold of the Pratihartṛ similarly, the Brahmā priest takes hold of the Udgātṛ in the same manner, and the Yajamāna takes hold of the Brahmā priest. While so moving, if the Udgātṛ disconnect himself from the Pratihartṛ, then the expiation prescribed therefor is, that the sacrifice so interrupted has to be completed, without, however, distributing the dakṣiṇā (or the money intended for distribution among the priests), and then the whole thing is to be performed over again. If the Pratihartṛ disconnect himself from the Prastotṛ, then the expiation prescribed therefor is, that all the property of the sacrificer should be distributed then and there. If both the Udgātṛ and the Pratihartṛ disconnect themselves from the chain of priests, one after another, in the same sacrificial act, then the expiation prescribed in the case of him who disconnects himself later on has alone to be gone through, but not the expiation prescribed in the case of the earlier disconnection. Vide Pūr. Mīm. VI. 5. 49 to 55.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) पूर्व और परवर्ती वाक्य में अपच्छेद (व्याघात) होने पर पूर्व शास्त्र दुर्बल माना जाता है, इसलिए निरवकाश मोक्ष शास्त्र द्वारा पूर्व शास्त्र का बाधित होना स्वाभाविक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4011,9 +4275,22 @@ Yes; and the śāstra that deals with final release is of singular and undoubted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same reasoning applies to those passages in the Vedānta-texts which inculcate meditation on the qualified Brahman, since the highest Brahman is without any qualities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In Vedāntic passages also this same rule holds good in respect of those injunctions which relate to the worship of the qualified Brahman, because the Supreme Brahman is devoid of attributes (and has, therefore, to be realised after the qualified Brahman is known).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदान्त वाक्यों में भी सगुण ब्रह्मोपासना के उपदेशक शास्त्रों में भी यही नियम है, क्योंकि परब्रह्म निर्गुण है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4044,16 +4321,6 @@ The same reasoning applies to those passages in the Vedānta-texts which inculca
 "जक्षन् क्रीडन् रममाणः" इत्यादि-फल-श्रुतेस्तात्त्विकत्वा–तात्त्विकत्व-निरूपणान् आदरेण प्रथमं सगुणोपासने प्रावण्यम्,  
 निरूपको हि निर्गुण-पर-ब्रह्म-वेदनाधिकारीति पौर्वापर्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In Vedāntic passages also this same rule holds good in respect of those injunctions which relate to the worship of the qualified Brahman, because the Supreme Brahman is devoid of attributes (and has, therefore, to be realised after the qualified Brahman is known).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदान्त वाक्यों में भी सगुण ब्रह्मोपासना के उपदेशक शास्त्रों में भी यही नियम है, क्योंकि परब्रह्म निर्गुण है।
-</details>
 </details>
 
 
@@ -4066,10 +4333,23 @@ In Vedāntic passages also this same rule holds good in respect of those injunct
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But consider such passages as  
 'He who cognises all, who knows all' (Mu. Up. I, 1, 9); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it may be asked, how there can be the stultification of the following and other śāstraic statements which are intended to teach the essential nature of the Brahman:—"He who understands all and who knows all"—[Muṇḍ. Up. I. 1. 9 and II. 2. 7];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) "जो सर्वज्ञ और सर्वविद् है"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4086,16 +4366,6 @@ In Vedāntic passages also this same rule holds good in respect of those injunct
 
 उपासन–पर–सगुण-निर्गुण-वाक्ययोः फल-द्वारा पौर्वापर्यम् उक्तम्, तत् तु स्व-रूप–पर–सगुण-निर्गुण-वाक्ययोर् नास्तीति कथं तत्र बाध्य-बाधक-भावः ? इति चोदयति - ननु चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it may be asked, how there can be the stultification of the following and other śāstraic statements which are intended to teach the essential nature of the Brahman:—"He who understands all and who knows all"—[Muṇḍ. Up. I. 1. 9 and II. 2. 7];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) "जो सर्वज्ञ और सर्वविद् है"—
-</details>
 </details>
 
 
@@ -4107,17 +4377,14 @@ But it may be asked, how there can be the stultification of the following and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > > 'His high power is revealed as manifold, as essential, acting as force and knowledge' (Śvet. Up. VI, 8); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च (श्वे.उ.६.८) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "His supreme power is revealed, indeed, as varied, natural, and as consisting of knowledge, strength, and action."—[Śvet. Up. VI. 8];
 </details>
@@ -4125,6 +4392,12 @@ But it may be asked, how there can be the stultification of the following and ot
 <details><summary>ललित-कृष्णः</summary>
 
 "पर की ज्ञान बल क्रिया आदि अनेक स्वाभाविक शक्तियाँ सुनी जाती हैं"—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च (श्वे.उ.६.८) 
 </details>
 </details>
 
@@ -4136,6 +4409,8 @@ But it may be asked, how there can be the stultification of the following and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 
@@ -4143,12 +4418,7 @@ But it may be asked, how there can be the stultification of the following and ot
 whose purposes are true' (Cḥ. Up. VIII, 1, 5); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत्यकामस्सत्यसङ्कल्पः (छा.उ.८.१.५) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He who desires the truth and He who wills the truth"—[Chhānd. Up. VIII. 1. 5];
 </details>
@@ -4159,6 +4429,12 @@ whose purposes are true' (Cḥ. Up. VIII, 1, 5);
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सत्यकामस्सत्यसङ्कल्पः (छा.उ.८.१.५) 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > इत्य्-आदि-- ब्रह्म--स्व-रूप--प्रतिपादन-पराणां शास्त्राणां कथं बाध्यत्वम्? 
@@ -4166,17 +4442,14 @@ whose purposes are true' (Cḥ. Up. VIII, 1, 5);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > how can these passages, which clearly aim at defining the nature of Brahman, be liable to refutation?
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्यादिब्रह्मस्वरूपप्रतिपादन-पराणां शास्त्राणां कथं बाध्यत्वम्? 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 etc.
 </details>
@@ -4184,6 +4457,12 @@ etc.
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि ब्रह्मस्वरूप प्रतिपादक शास्त्रों को बाध्य कैसे करोगे?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्यादिब्रह्मस्वरूपप्रतिपादन-पराणां शास्त्राणां कथं बाध्यत्वम्? 
 </details>
 </details>
 
@@ -4195,9 +4474,22 @@ etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Owing to the greater weight, we reply, of those texts which set forth Brahman as devoid of qualities. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so asked, we answer that it (viz., such stultification) results from the power of the passages relating to the non-qualified (Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उत्तर) निर्गुण विधायक वाक्यों के सामर्थ्य से।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4214,16 +4506,6 @@ Owing to the greater weight, we reply, of those texts which set forth Brahman as
 
 विधि-निषेध-रूपं पौर्वापर्यं हृदि निधायाह निर्गुणेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so asked, we answer that it (viz., such stultification) results from the power of the passages relating to the non-qualified (Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उत्तर) निर्गुण विधायक वाक्यों के सामर्थ्य से।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4235,9 +4517,22 @@ If so asked, we answer that it (viz., such stultification) results from the powe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'It is not coarse, not fine, not short, not long' (Br̥. Up. III, 8, 8); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:—The following and other similar passages, viz., "That which is neither gross, nor atomic, nor short, nor long"—[Bṛh. Up. III. 8. 8],
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बात यह है— "ब्रह्म स्थूल अणु ह्रस्व और दीर्घ नहीं है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4265,16 +4560,6 @@ If so asked, we answer that it (viz., such stultification) results from the powe
 
 कानि निर्गुण-वाक्यानि, कथं तेषां सामर्थ्यम् ? इत्य् अत्राह - **एतद् उक्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:—The following and other similar passages, viz., "That which is neither gross, nor atomic, nor short, nor long"—[Bṛh. Up. III. 8. 8],
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बात यह है— "ब्रह्म स्थूल अणु ह्रस्व और दीर्घ नहीं है",
-</details>
 </details>
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -4283,17 +4568,14 @@ What is said is this:—The following and other similar passages, viz., "That wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The True, knowledge, infinite is Brahman' (Taitt. Up. II, 1); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत्यं ज्ञानमनन्तं ब्रह्म (तै.आन.१) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "The Brahman is Existence, Knowledge, Infinity."—[Taitt. Up. II. 1. 1],
 </details>
@@ -4304,6 +4586,12 @@ What is said is this:—The following and other similar passages, viz., "That wh
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सत्यं ज्ञानमनन्तं ब्रह्म (तै.आन.१) 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > निर्गुणम् (आत्मोपनिषत्) 
@@ -4311,9 +4599,22 @@ What is said is this:—The following and other similar passages, viz., "That wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'That which is free from qualities,' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That which is without attributes,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह निर्गुण
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4333,16 +4634,6 @@ What is said is this:—The following and other similar passages, viz., "That wh
 निर्गुणमित्यादि-वाक्यं गुण-सामान्य-निषेध-परम् आदि-शब्देन यत् तद् अद्रेश्यम् इत्यादि गृह्यते ।  
 विरोधं स्फोरयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That which is without attributes,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह निर्गुण
-</details>
 </details>
 
 
@@ -4353,17 +4644,14 @@ What is said is this:—The following and other similar passages, viz., "That wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'that which is free from stain'
 </details>
 
-<details><summary>मूलम्</summary>
-
-निरञ्जनम् (श्वे.उ.६.१९.) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 without taint"—[A.M. Nār. 7], (Note 31)
 
@@ -4373,6 +4661,12 @@ without taint"—[A.M. Nār. 7], (Note 31)
 <details><summary>ललित-कृष्णः</summary>
 
 निरञ्जन है"—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+निरञ्जनम् (श्वे.उ.६.१९.) 
 </details>
 </details>
 
@@ -4389,16 +4683,29 @@ without taint"—[A.M. Nār. 7], (Note 31)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+--these and similar texts convey the notion of Brahman being changeless, eternal intelligence devoid of all difference; while the other texts – quoted before – teach the qualified Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+declare that the Brahman is Intelligence, eternally unchangeable, and devoid of all attributes: while others (declare that He is) qualified.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि वाक्य निर्विशेष नित्य चैतन्य ब्रह्म का प्रतिपादन करते हैं; और कुछ वाक्य सगुण के प्रतिपादक हैं।
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > न च निर्गुण-वाक्य-विरोधः, प्राकृत-हेय-गुण-विषयत्वात् तेषां निर्गुणं, निरञ्जनं, निष्कलं, निष्क्रियं, शान्तम् इत्य् आदिनाम्।
 
 इति प्रतिवक्ष्यति। 
-</details>
-
-<details><summary>Thibaut</summary>
-
---these and similar texts convey the notion of Brahman being changeless, eternal intelligence devoid of all difference; while the other texts – quoted before – teach the qualified Brahman. 
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4421,16 +4728,6 @@ without taint"—[A.M. Nār. 7], (Note 31)
 
 **तेनैव** - पूर्वोत्तर-भाग-विरोधे य उत्तरस्य प्राबल्य-हेतुर् उक्तस् तेनैवेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-declare that the Brahman is Intelligence, eternally unchangeable, and devoid of all attributes: while others (declare that He is) qualified.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि वाक्य निर्विशेष नित्य चैतन्य ब्रह्म का प्रतिपादन करते हैं; और कुछ वाक्य सगुण के प्रतिपादक हैं।
-</details>
 </details>
 
 #### परत्वाद् बलम्
@@ -4444,11 +4741,24 @@ declare that the Brahman is Intelligence, eternally unchangeable, and devoid of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And there being a conflict between the two sets of passages, we – according to the Mīmāṁsā principle referred to above – decide that the texts referring to Brahman as devoid of qualities are of greater force, because they are later in order [fn_5] than those which speak of Brahman as having qualities. Thus everything is settled.
 
 [fn_5]: 27:1 The texts which deny all qualities of Brahman are later in order than the texts which refer to Brahman as qualified, because denial presupposes that which is to be denied.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There being (thus) a conflict between (these) two kinds of passages, it is nothing wrong if, according to that very rule which is applicable to the disconnection (in the chain of priests), the passages relating to the non-qualified (Brahman) are found to be more powerful, for the reason that these (latter) desiderate the (predication of) qualities, and have, therefore, to come into operation after (the passages which relate to the qualified Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दोनों प्रकार के परस्पर विरुद्ध वाक्यों में उक्त अपच्छेद न्याय से निर्गुण विधायक वाक्यों की ही बलवत्ता सिद्ध होती है, क्योंकि निर्गुण विधायक वाक्य गुण विधायक वाक्यों की अपेक्षा से परवर्ती होने से बलीय हैं। इसलिए हमारे मत में किसी प्रकार की हानि नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4485,16 +4795,6 @@ And there being a conflict between the two sets of passages, we – according to
 निर्गुण-वाक्यैः सहोपात्तस्य सत्य-ज्ञानादि-वाक्यस्य सगुण-परत्व-बुद्ध्या चोदयति - ननु चेति ।  
 चश्चोद्य-समुच्चये ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There being (thus) a conflict between (these) two kinds of passages, it is nothing wrong if, according to that very rule which is applicable to the disconnection (in the chain of priests), the passages relating to the non-qualified (Brahman) are found to be more powerful, for the reason that these (latter) desiderate the (predication of) qualities, and have, therefore, to come into operation after (the passages which relate to the qualified Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दोनों प्रकार के परस्पर विरुद्ध वाक्यों में उक्त अपच्छेद न्याय से निर्गुण विधायक वाक्यों की ही बलवत्ता सिद्ध होती है, क्योंकि निर्गुण विधायक वाक्य गुण विधायक वाक्यों की अपेक्षा से परवर्ती होने से बलीय हैं। इसलिए हमारे मत में किसी प्रकार की हानि नहीं होती।
-</details>
 </details>
 
 
@@ -4502,9 +4802,12 @@ There being (thus) a conflict between (these) two kinds of passages, it is nothi
 ## सत्यादि-गुणाः?
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text Taitt. Up. II, 1 refers to Brahman as devoid of qualities.
+</details>
 </details>
 </details>
 
@@ -4517,11 +4820,24 @@ The text Taitt. Up. II, 1 refers to Brahman as devoid of qualities.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But – an objection is raised--
 
 > even the passage 'The True, knowledge, infinite is Brahman' intimates certain qualities of Brahman, viz. true being, knowledge, infinity!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But if it be said that in the passage "The Brahman is Existence, Knowledge, Infinity"—knowledge, etc., are declared to be the attributes of the Brahman,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) "सत्यं ज्ञानमनन्तं ब्रह्म" इस वाक्य में सत्य ज्ञान आदि परमात्मा के गुण प्रतीत होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4700,16 +5016,6 @@ But – an objection is raised--
 
 तस्मात् समानाधिकरण-वाक्यं वस्तुम् आत्र-परम् एवेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But if it be said that in the passage "The Brahman is Existence, Knowledge, Infinity"—knowledge, etc., are declared to be the attributes of the Brahman,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) "सत्यं ज्ञानमनन्तं ब्रह्म" इस वाक्य में सत्य ज्ञान आदि परमात्मा के गुण प्रतीत होते हैं।
-</details>
 </details>
 
 
@@ -4720,11 +5026,24 @@ But if it be said that in the passage "The Brahman is Existence, Knowledge, Infi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply.  
 From the circumstance that all the terms of the sentence stand in co-ordination,  
 it follows that they convey the idea of one matter (sense) only. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+it is replied that it is not so; because there has to be oneness in the meaning (of these words) due to the fact of their being grammatically equated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) उक्त कथन ठीक नहीं है, इनमें परस्पर समानाधिकरण्य से एकार्थता प्रतीत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4752,16 +5071,6 @@ it follows that they convey the idea of one matter (sense) only.
 
 यथा व्यधिकरण-वाक्येषु भिन्नार्थ-पर्यवसायि-कारक-पदार्थापरित्यागे ऽपि प्रधानार्थ-कार्यस्यैकत्वम् "अर्थैकत्वाद् एकं वाक्यम्" (पू.मी. 2-1-46) इत्य् अत्र निश्चीयते - तथा समानाधिकरण-वाक्येष्व् अपि विशेषण-भूत-गुण-वाचि-शब्दार्थापरित्यागे ऽपि विशेष्यैक्यं सिद्ध्यतीत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-it is replied that it is not so; because there has to be oneness in the meaning (of these words) due to the fact of their being grammatically equated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) उक्त कथन ठीक नहीं है, इनमें परस्पर समानाधिकरण्य से एकार्थता प्रतीत होती है।
-</details>
 </details>
 
 ### अविशिष्टम् एकम्
@@ -4774,9 +5083,22 @@ it is replied that it is not so; because there has to be oneness in the meaning 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If against this you urge that the sentence may convey the idea of one matter only, even if directly expressing a thing distinguished by several qualities; we must remark that you display an ignorance of the meaning of language which appears to point to some weak-mindedness on your part. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be (again) said that even in describing that which is characterised by many attributes, oneness in the meaning (of the words used to describe it) is not opposed to reason, then, (it has to be said that) whoever is (so) ignorant of the denotative power of words is (foolish like sheep which, being fit for sacrifices, are) beloved of the gods.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि अनेक गुण विशिष्ट मानने पर भी तो एकार्थता भंग नहीं होती। तो सम्भवतः आपको अभिधान-तत्त्व का ज्ञान नहीं है— आप "देवानां प्रियः" हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4803,16 +5125,6 @@ If against this you urge that the sentence may convey the idea of one matter onl
 
 **देवानां प्रियः** - मेषः, अज्ञ इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be (again) said that even in describing that which is characterised by many attributes, oneness in the meaning (of the words used to describe it) is not opposed to reason, then, (it has to be said that) whoever is (so) ignorant of the denotative power of words is (foolish like sheep which, being fit for sacrifices, are) beloved of the gods.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि अनेक गुण विशिष्ट मानने पर भी तो एकार्थता भंग नहीं होती। तो सम्भवतः आपको अभिधान-तत्त्व का ज्ञान नहीं है— आप "देवानां प्रियः" हैं।
-</details>
 </details>
 
 
@@ -4823,9 +5135,22 @@ If it be (again) said that even in describing that which is characterised by man
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A sentence conveys the idea of one matter (sense) only when all its constitutive words denote one and the same thing; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Oneness in meaning implies that all the words (in a grammatical equation) denote the same thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समस्त पदों के अर्थैक्य की ही एकार्थता होती है;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4849,16 +5174,6 @@ A sentence conveys the idea of one matter (sense) only when all its constitutive
 पृथक् पृथग्-अर्थ-पर्यवसायिनां पदानाम् एक-प्रधानार्थान्वयाद् अर्थैकत्वं व्यधिकरण-वाक्य एव,  
 समानाधिकरण-वाक्ये तु पदानाम् एवैकार्थ-पर्यवसायित्वम् इत्य् उक्तं भवति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Oneness in meaning implies that all the words (in a grammatical equation) denote the same thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समस्त पदों के अर्थैक्य की ही एकार्थता होती है;
-</details>
 </details>
 
 
@@ -4869,9 +5184,22 @@ Oneness in meaning implies that all the words (in a grammatical equation) denote
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 if, on the othcr hand, it expresses a thing possessing several attributes, the difference of these attributes necessarily leads to a difference in meaning on the part of the individual words, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Whenever a thing that is characterised by attributes is described (in words), then, the difference in meaning between those (various characterising) words, in accordance with the difference in the characterising attributes (they denote), is unavoidable;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विशिष्ट पदों के अभिधान में तो विशेषण के भेद से पदों के अर्थ का भेद आवश्यक होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4924,16 +5252,6 @@ if, on the othcr hand, it expresses a thing possessing several attributes, the d
 विशेषणानाम् अनेकत्वाद् एकार्थत्व-हानिरित्यर्थः ।  
 एवं पदानां प्रतिपाद्यभेदः प्रसञ्जितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Whenever a thing that is characterised by attributes is described (in words), then, the difference in meaning between those (various characterising) words, in accordance with the difference in the characterising attributes (they denote), is unavoidable;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विशिष्ट पदों के अभिधान में तो विशेषण के भेद से पदों के अर्थ का भेद आवश्यक होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4943,9 +5261,22 @@ Whenever a thing that is characterised by attributes is described (in words), th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and then the oneness of meaning of the sentence is lost.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and therefore (such) oneness in meaning does not result (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उनमें एकार्थता की सिद्धि नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4968,16 +5299,6 @@ and then the oneness of meaning of the sentence is lost.
 अतो वस्तुम् आत्र-परम् इति परिशेष-सिद्धम्, तद् अनुवादेन चोदयति - **एवम्** इति ।  
 एवं तर्हि वस्तुम् आत्र-परत्वे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and therefore (such) oneness in meaning does not result (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उनमें एकार्थता की सिद्धि नहीं होती।
-</details>
 </details>
 
 ### अपर्यायत्वं विरुद्धार्थ-तिरस्कृत्या
@@ -4989,9 +5310,22 @@ and therefore (such) oneness in meaning does not result (here).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But from your view of the passage it would follow that the several words are mere synonyms!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If, however, it does result even as against this, then all the words cannot but have a synonymity in meaning, inasmuch as they have (all) to denote one and the same characterless thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) यदि ऐसी बात है तो सभी पदों की पर्यायता सिद्ध होती है, क्योंकि सभी पदों में अविशिष्ट अर्थ का अभिधान रहता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5015,16 +5349,6 @@ and therefore (such) oneness in meaning does not result (here).
 अत्र पर्यायत्व-चोद्ये प्रवृत्ति-निमित्त-भेदाभावात् सामानाधिकरण्य-लक्षण-हानिः,  
 एकतर-पद-वैयर्थ्यं चेति चोद्य-दूषमभिप्रेतं, परिहरिष्यमाणत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If, however, it does result even as against this, then all the words cannot but have a synonymity in meaning, inasmuch as they have (all) to denote one and the same characterless thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) यदि ऐसी बात है तो सभी पदों की पर्यायता सिद्ध होती है, क्योंकि सभी पदों में अविशिष्ट अर्थ का अभिधान रहता है।
-</details>
 </details>
 
 
@@ -5035,11 +5359,24 @@ If, however, it does result even as against this, then all the words cannot but 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Give us your attention, we reply,  
 and learn that several words may convey one meaning  
 without being idle synonyms. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But listen attentively how there can be no (such) synonymity even when they import one and the same thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) पदों के एकार्थाभिधायी होने पर भी उनमें पर्यायता नहीं होती, इस बात को आप ध्यान देकर सुन लें कि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5060,16 +5397,6 @@ without being idle synonyms.
 
 अवहित-मनाः शृणु-प्रतिवचनस्यानेक-वाक्य-साध्यत्वान्मध्ये न चोदनीयं, किन्त्व्-अर्थस्य गहनत्वाद् अवघातव्यम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But listen attentively how there can be no (such) synonymity even when they import one and the same thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) पदों के एकार्थाभिधायी होने पर भी उनमें पर्यायता नहीं होती, इस बात को आप ध्यान देकर सुन लें कि
-</details>
 </details>
 
 
@@ -5082,11 +5409,24 @@ But listen attentively how there can be no (such) synonymity even when they impo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From the determination of the unity of purport of the whole sentence [fn_6] we conclude that the several words, applied to one thing, aim at expressing what is opposite in nature to whatever is contrary to the meanings of the several words, and that thus they have meaning and unity of meaning and yet are not mere synonyms.
 
 [fn_6]: 27:2 The unity of purport of the sentence is inferred from its constituent words having the same case-ending.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is settled that (in a grammatical equation) there is oneness of import, and hence it is that the one particular thing (mentioned therein) has the power of being denoted by the opposite of what is contradictory to the meaning of the several words (used in that equation). It follows, therefore, that all the words (in a grammatical equation) have (their own) meanings, and have oneness of import, and are not synonymous.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पदों का एक ही अर्थ में निश्चित तात्पर्य होता है जो कि तत्तत्पदार्थविरोधी से नितान्त विपरीत होता है, जिससे समस्त पदों की सार्थकता, एकार्थता और अपर्यायता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5113,16 +5453,6 @@ From the determination of the unity of purport of the whole sentence [fn_6] we c
 
 व्यावर्त्य-भेद-कृत-व्यावृत्ति-भेदाद् अपर्यायत्वं व्यावृत्ति–रूप-प्रवृत्ति-निमित्त-लाभात् सामानाधिकरण्य-सिद्धिर् व्यावृत्ति-बहुत्वात् पदानां तत्तद्-व्यावृत्ति-रूप-प्रयोजनवत्त्वं चेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is settled that (in a grammatical equation) there is oneness of import, and hence it is that the one particular thing (mentioned therein) has the power of being denoted by the opposite of what is contradictory to the meaning of the several words (used in that equation). It follows, therefore, that all the words (in a grammatical equation) have (their own) meanings, and have oneness of import, and are not synonymous.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पदों का एक ही अर्थ में निश्चित तात्पर्य होता है जो कि तत्तत्पदार्थविरोधी से नितान्त विपरीत होता है, जिससे समस्त पदों की सार्थकता, एकार्थता और अपर्यायता सिद्ध होती है।
-</details>
 </details>
 
 
@@ -5138,9 +5468,22 @@ It is settled that (in a grammatical equation) there is oneness of import, and h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The details are as follows. Brahman is to be defined as what is contrary in nature to all other things. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this: The Brahman, who has to be understood as He really is, is of a nature which is the opposite of all things other (than Himself).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि लक्षण से जानने योग्य ब्रह्म, अन्य समस्त पदार्थों से विलक्षण रूप वाला है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5169,16 +5512,6 @@ The details are as follows. Brahman is to be defined as what is contrary in natu
 
 बहु-व्यावृत्तिभिर् अनेकार्थत्व पसङ्गं परिहरति - **तद्विरोधिरूपम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this: The Brahman, who has to be understood as He really is, is of a nature which is the opposite of all things other (than Himself).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि लक्षण से जानने योग्य ब्रह्म, अन्य समस्त पदार्थों से विलक्षण रूप वाला है।
-</details>
 </details>
 
 
@@ -5190,9 +5523,22 @@ What is said is this: The Brahman, who has to be understood as He really is, is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now whatever is opposed to Brahman is virtually set aside by the three words (constituting the definition of Brahman in the Taittiriya-text). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+All things, which are (thus) by nature opposed to Him, are, in the result, negatived by these three words (viz., existence, knowledge, and infinity).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसका यह विलक्षण रूप सत्य, ज्ञान और अनन्त पदों से स्पष्ट हो जाता है, उसे समस्त पदार्थों से अलग कर देता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5220,16 +5566,6 @@ Now whatever is opposed to Brahman is virtually set aside by the three words (co
 **विरोधीनि कानीत्यत्राह** - तत्रेति ।  
 जगत्-कारणत्वेन तुच्छता व्यावृत्ता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All things, which are (thus) by nature opposed to Him, are, in the result, negatived by these three words (viz., existence, knowledge, and infinity).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसका यह विलक्षण रूप सत्य, ज्ञान और अनन्त पदों से स्पष्ट हो जाता है, उसे समस्त पदार्थों से अलग कर देता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5239,9 +5575,22 @@ All things, which are (thus) by nature opposed to Him, are, in the result, negat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'true' (or 'truly being') has the purport of distinguishing Brahman from whatever things have no truth, as being the abodes of change; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Of these, the word existence refers to the Brahman as being other than that thing, which, on account of its being subject to modifications, is unreal;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सत्य" पद विकारास्पद असत् वस्तुओं से अलग करने वाला,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5271,16 +5620,6 @@ The word 'true' (or 'truly being') has the purport of distinguishing Brahman fro
 
 व्यावृत्तिर् धर्मो न चेत्, किं स्याद् इत्य् अत्राह - अपि त्विति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Of these, the word existence refers to the Brahman as being other than that thing, which, on account of its being subject to modifications, is unreal;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सत्य" पद विकारास्पद असत् वस्तुओं से अलग करने वाला,
-</details>
 </details>
 
 
@@ -5291,17 +5630,14 @@ Of these, the word existence refers to the Brahman as being other than that thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the word 'knowledge' distinguishes Brahman from all non-sentient things whose light depends on something else (which are not self-luminous); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्ञानपदं चान्याधीनप्रकाशजडरूपाद्वस्तुनो व्यावृत्तपरम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the word knowledge refers (to the same Brahman) as being other than that thing, which is, by nature, non-intelligent, and the luminosity of which is dependent upon other things;
 </details>
@@ -5309,6 +5645,12 @@ the word knowledge refers (to the same Brahman) as being other than that thing, 
 <details><summary>ललित-कृष्णः</summary>
 
 "ज्ञान" पद अन्य से प्रकाशित जड़ रूप से अलग करने वाला,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञानपदं चान्याधीनप्रकाशजडरूपाद्वस्तुनो व्यावृत्तपरम्। 
 </details>
 </details>
 
@@ -5321,17 +5663,14 @@ the word knowledge refers (to the same Brahman) as being other than that thing, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the word 'infinite' distinguishes it from whatever is limited in time or space or nature. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनन्तपदं च देशतः कालतो वस्तुतश्च परिच्छिन्नात् व्यावृत्तपरम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the word infinity refers (also to Him) as being other than that which is limited by time, by space, and by its own definite character as a thing.
 </details>
@@ -5339,6 +5678,12 @@ and the word infinity refers (also to Him) as being other than that which is lim
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "अनन्त" पद देश काल और वस्तु की परिच्छिन्नता से अलग करने वाला है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनन्तपदं च देशतः कालतो वस्तुतश्च परिच्छिन्नात् व्यावृत्तपरम्। 
 </details>
 </details>
 
@@ -5350,9 +5695,22 @@ and the word infinity refers (also to Him) as being other than that which is lim
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is this 'distinction' some positive or negative attribute of Brahman, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, this logical exclusion (of all that is not a thing from what is that thing) forms no positive or negative characterising attribute thereof,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त व्यावृत्ति कोई भाव रूप या अभाव रूप धर्म नहीं है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5370,16 +5728,6 @@ Nor is this 'distinction' some positive or negative attribute of Brahman,
 
 शुक्तयादौ हि धर्मस्य व्यावृत्तित्वं रजतादि-विरोधित्वाद् अभ्युपगम्यते, एवं ब्रह्म च सकलेतर-विरोधित्वात् स्वयम् एव व्यावृत्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, this logical exclusion (of all that is not a thing from what is that thing) forms no positive or negative characterising attribute thereof,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त व्यावृत्ति कोई भाव रूप या अभाव रूप धर्म नहीं है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5389,9 +5737,22 @@ Moreover, this logical exclusion (of all that is not a thing from what is that t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it rather is just Brahman itself as opposed to everything else; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but means the Brahman Himself who is not any thing other (than Himself).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु सकलेतर-विरोधी ब्रह्म ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5405,16 +5766,6 @@ it rather is just Brahman itself as opposed to everything else;
 
 निदर्शयति - **यथा** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but means the Brahman Himself who is not any thing other (than Himself).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु सकलेतर-विरोधी ब्रह्म ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5424,9 +5775,22 @@ but means the Brahman Himself who is not any thing other (than Himself).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 just as the distinction of white colour from black and other colours is just the true nature of white, not an attribute of it. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as, in the case of whiteness or any other such thing, the logical exclusion of it, from blackness or any other such thing, gives the true nature of that particular thing itself (viz., whiteness or any other such thing), but forms no new characterising property (of that whiteness or any other such thing);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि "शुक्लता" आदि की कालिमा आदि से व्यावृत्ति उन-उन पदार्थों के स्वरूप के सूचक पद हैं, उन पदार्थों के किसी अन्य गुण के ज्ञापक नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5468,16 +5832,6 @@ just as the distinction of white colour from black and other colours is just the
 प्रत्यक्षागोचरे तुपरे ब्रह्मणि सकलेतर-व्यावृत्ति-वचनम् अधिक-प्रयोजनम् इति दृष्टान्तात् प्रयोजनाधिक्यम् जगत्-कारण-भूतस्य ब्रह्मणः शङ्कित-दोष-व्यावृत्तिर् एवापेक्षिता,  
 न तु गुणान्तरम् इति भेद-वादि-पक्षात् प्रयोजनाधिक्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as, in the case of whiteness or any other such thing, the logical exclusion of it, from blackness or any other such thing, gives the true nature of that particular thing itself (viz., whiteness or any other such thing), but forms no new characterising property (of that whiteness or any other such thing);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि "शुक्लता" आदि की कालिमा आदि से व्यावृत्ति उन-उन पदार्थों के स्वरूप के सूचक पद हैं, उन पदार्थों के किसी अन्य गुण के ज्ञापक नहीं हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5489,17 +5843,14 @@ Just as, in the case of whiteness or any other such thing, the logical exclusion
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The three words constituting the text thus _have_ a meaning, have _one_ meaning, and are non-synonymous, in so far as they convey the essential distinction of one thing, viz. Brahman from everything else. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवमेकस्यैव वस्तुनस्सकलेतरविरोध्याकारतामवगमयदर्थवत्तरमेकार्थमपर्यायं च पदत्रयम्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 so also, these three words, by indicating that the one particular thing (mentioned in the given grammatical equation) is opposed by nature to all things different from itself, are abundantly full of meaning, have one and the same import, and (yet) are not synonymous.
 </details>
@@ -5507,6 +5858,12 @@ so also, these three words, by indicating that the one particular thing (mention
 <details><summary>ललित-कृष्णः</summary>
 
 इसी प्रकार उक्त तीनों पद एक ही वस्तु (ब्रह्म) को अन्य सभी पदार्थों से विलक्षण आकार वाला प्रतीत कराते हैं, इस प्रकार उनकी सार्थकता, एकार्थता और अपर्यायता तीनों बातें संगत हो जाती हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवमेकस्यैव वस्तुनस्सकलेतरविरोध्याकारतामवगमयदर्थवत्तरमेकार्थमपर्यायं च पदत्रयम्॥
 </details>
 </details>
 
@@ -5522,9 +5879,22 @@ so also, these three words, by indicating that the one particular thing (mention
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text thus declares the one Brahman which is self-luminous and free from all difference. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it has been demonstrated that the Brahman, which is one only, is self-luminous and is free from all characterising attributes.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए उस अद्वैत ब्रह्म को स्वयं प्रकाश और प्रकार भेद रहित कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5551,16 +5921,6 @@ The text thus declares the one Brahman which is self-luminous and free from all 
 
 **एवम्** - निर्विशेष-परत्वेन निर्वाहे सत्य् एव, कारण-वाक्यैकार्थ्यमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it has been demonstrated that the Brahman, which is one only, is self-luminous and is free from all characterising attributes.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए उस अद्वैत ब्रह्म को स्वयं प्रकाश और प्रकार भेद रहित कहा गया है।
-</details>
 </details>
 
 
@@ -5578,6 +5938,8 @@ Therefore, it has been demonstrated that the Brahman, which is one only, is self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On this interpretation of the text we discern its oneness in purport with other texts, such as 
@@ -5585,12 +5947,7 @@ On this interpretation of the text we discern its oneness in purport with other 
 > 'Being only this was in the beginning, one only, without a second.' 
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं वाक्यार्थप्रतिपादने सत्येव सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् (छां.६.२.१) – इत्यादिभिरैकार्थ्यम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is only when the meaning of this sentence is thus propounded, that there will be agreement in sense between it and the following passage among others:—"Existence alone, my dear child, this was in the beginning, one only, without a second." [Chhānd. Up. VI. 2. 1].
 </details>
@@ -5598,6 +5955,12 @@ It is only when the meaning of this sentence is thus propounded, that there will
 <details><summary>ललित-कृष्णः</summary>
 
 (निर्विशेषता बोधक) वाक्य के अर्थ से भी ऐसा ही ज्ञात होता है। "हे सौम्य! सृष्टि के पूर्व यह सब एक अद्वितीय सत् ही था" इत्यादि से एकार्थता तथा
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं वाक्यार्थप्रतिपादने सत्येव सदेव सोम्येदमग्र आसीदेकमेवाद्वितीयम् (छां.६.२.१) – इत्यादिभिरैकार्थ्यम्।
 </details>
 </details>
 
@@ -5609,9 +5972,22 @@ It is only when the meaning of this sentence is thus propounded, that there will
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'That from whence these beings are born' (Taitt. Up. III, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जिससे ये सारे भूत उत्पन्न होते हैं"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5625,16 +6001,6 @@ It is only when the meaning of this sentence is thus propounded, that there will
 
 यतो वा इमानीत्यादि लक्षण-वाक्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जिससे ये सारे भूत उत्पन्न होते हैं"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5644,9 +6010,22 @@ The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Being only this was in the beginning' (Cḥ. Up. VI, 2, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Existence alone, my dear child, this was in the beginning."—[Chhānd. Up. VI. 2. 1];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पहिले सब सत् ही था"—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5658,16 +6037,6 @@ The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 
 
 एतस्य कारणत्वानुवादेन लक्षण-परत्वात् कारणत्व-प्रापकं वाक्यम् आह - सद् एवेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Existence alone, my dear child, this was in the beginning."—[Chhānd. Up. VI. 2. 1];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पहिले सब सत् ही था"—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5677,17 +6046,14 @@ The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Self alone was this in the beginning' (Br̥. Up. I, 4, 1), &c., 
 </details>
 
-<details><summary>मूलम्</summary>
-
-आत्मा वा इदमेक एवाग्र आसीत् (ऐ.१.१.१) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Indeed the Self, this one only, was in the beginning."—[Ait. Up. I. 1]
 </details>
@@ -5695,6 +6061,12 @@ The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 
 <details><summary>ललित-कृष्णः</summary>
 
 "पहिले सब कुछ आत्मा ही था"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मा वा इदमेक एवाग्र आसीत् (ऐ.१.१.१) 
 </details>
 </details>
 
@@ -5710,10 +6082,23 @@ The passages—"Whence indeed all these beings are born—" [Taitt. Up. III. 1. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts such as (the above) describe Brahman as the cause of the world; and of this Brahman the Taittirīya passage 'The True, knowledge, infinite is Brahman' gives the strict definition.
 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+—these and other similar passages define the Brahman as the cause of the world; and His essential nature is here described to the effect that "The Brahman is Existence, Knowledge, Infinity."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि से परमात्मा की जगत्कारणरूपता का निरूपण करके, उसके स्वरूप को इस प्रकार वर्णन किया गया कि— "ब्रह्म सत्य ज्ञान और अनन्त स्वरूप है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5729,16 +6114,6 @@ Texts such as (the above) describe Brahman as the cause of the world; and of thi
 
 कारणवस्तुनः स्वरूप-शोधकत्वात् कारण-वाक्यैकार्थ्यम् अस्यापेक्षितम् इत्य् उक्तं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-—these and other similar passages define the Brahman as the cause of the world; and His essential nature is here described to the effect that "The Brahman is Existence, Knowledge, Infinity."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि से परमात्मा की जगत्कारणरूपता का निरूपण करके, उसके स्वरूप को इस प्रकार वर्णन किया गया कि— "ब्रह्म सत्य ज्ञान और अनन्त स्वरूप है।"
-</details>
 </details>
 
 
@@ -5753,9 +6128,24 @@ Texts such as (the above) describe Brahman as the cause of the world; and of thi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In agreement with the principle that all śākhās teach the same doctrine we have to understand that, in all the texts which speak of Brahman as cause, Brahman must be taken as being 'without a second', i.e. without any other being of the same or a different kind; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under these circumstances, in accordance with the rule (Note 32) which enforces faith (in the truthfulness of all that is said about any one thing) in all the recensions of the Vedas, it is the Brahman Himself, who is without a second and excludes (from Himself) (all) similars and dissimilars, that is to be made out in all the passages which characterise Him to be the cause (of the world).
+
+> **Note 32:** This rule termed the Sarvaśākhāpratyayanyāya may be explained as follows:—The rituals known as the new-moon and full-moon sacrifices are mentioned in several recensions of the Vedas such as Kāṭhaka, Kāṇva, Mādhyandina, Taittirīya, etc. Each of these recensions mentions only a few of the characteristics of those sacrifices, and those that are mentioned in any one of them are not all mentioned in the others. Nevertheless, all the characteristics mentioned in all the recensions have to be put together in performing those sacrifices in accordance with any recension, because the essential nature of those sacrifices has to be the same throughout. Consequently, the new-moon and full-moon sacrifices are not different in the different recensions of the Vedas. Similarly, all the statements made about any one particular thing in all the recensions of the Vedas have to be taken together as really characterising that particular thing in each recension. Vide Pūr. Mīm. II. 4. 8 to 32.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्वशाखा प्रत्ययन्याय (उपनिषद् की एक शाखा में जो नियम निर्धारित किया गया, उसे सभी शाखाओं में सामंजस्य करने) के अनुसार कारणता बोधक सभी वाक्यों से सजातीय विजातीय सभी पदार्थों से विलक्षण अद्वैत ब्रह्म की अवगति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5776,18 +6166,6 @@ In agreement with the principle that all śākhās teach the same doctrine we ha
 
 ततः किमित्यत्राह - **जगद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under these circumstances, in accordance with the rule (Note 32) which enforces faith (in the truthfulness of all that is said about any one thing) in all the recensions of the Vedas, it is the Brahman Himself, who is without a second and excludes (from Himself) (all) similars and dissimilars, that is to be made out in all the passages which characterise Him to be the cause (of the world).
-
-> **Note 32:** This rule termed the Sarvaśākhāpratyayanyāya may be explained as follows:—The rituals known as the new-moon and full-moon sacrifices are mentioned in several recensions of the Vedas such as Kāṭhaka, Kāṇva, Mādhyandina, Taittirīya, etc. Each of these recensions mentions only a few of the characteristics of those sacrifices, and those that are mentioned in any one of them are not all mentioned in the others. Nevertheless, all the characteristics mentioned in all the recensions have to be put together in performing those sacrifices in accordance with any recension, because the essential nature of those sacrifices has to be the same throughout. Consequently, the new-moon and full-moon sacrifices are not different in the different recensions of the Vedas. Similarly, all the statements made about any one particular thing in all the recensions of the Vedas have to be taken together as really characterising that particular thing in each recension. Vide Pūr. Mīm. II. 4. 8 to 32.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सर्वशाखा प्रत्ययन्याय (उपनिषद् की एक शाखा में जो नियम निर्धारित किया गया, उसे सभी शाखाओं में सामंजस्य करने) के अनुसार कारणता बोधक सभी वाक्यों से सजातीय विजातीय सभी पदार्थों से विलक्षण अद्वैत ब्रह्म की अवगति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5799,9 +6177,22 @@ Under these circumstances, in accordance with the rule (Note 32) which enforces 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the text which aims at defining Brahman has then to be interpreted in accordance with this characteristic of Brahman, viz. its being without a second. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That essential nature, which is (here) intended to be propounded, and belongs to the Brahman, who is without a second and is pointed out to be the cause of the world, has (therefore) to be explained so as not to contradict this (aforesaid characterisation).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगत्कारण रूप से उपलक्षित अद्वैत ब्रह्म के जिस रूप का प्रतिपादन किया गया है, वह अविरोध से मानना चाहिए,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5817,16 +6208,6 @@ and the text which aims at defining Brahman has then to be interpreted in accord
 
 **तदविरोधेन वक्तव्यम्** - कारण-वाक्य-प्रतिपन्न–ब्रह्मस्वरूप-शोधकत्वात् तद्-अविरोधेनानेन वाक्येन वक्तव्यमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That essential nature, which is (here) intended to be propounded, and belongs to the Brahman, who is without a second and is pointed out to be the cause of the world, has (therefore) to be explained so as not to contradict this (aforesaid characterisation).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगत्कारण रूप से उपलक्षित अद्वैत ब्रह्म के जिस रूप का प्रतिपादन किया गया है, वह अविरोध से मानना चाहिए,
-</details>
 </details>
 
 
@@ -5838,9 +6219,22 @@ That essential nature, which is (here) intended to be propounded, and belongs to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The statement of the Cḥāndogya as to Brahman being without a second must also be taken to imply that Brahman is non-dual as far as qualities are concerned;  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural text relating to His being without a second does not admit the existence of any second thing even in the form of a quality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अद्वैतता की प्रतिपादक श्रुति किसी भी प्रकार गुण रूप से द्वैत भाव को सहन नहीं करती,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5855,16 +6249,6 @@ The statement of the Cḥāndogya as to Brahman being without a second must also
 सद् एव एकम् एवेति विजातीय–सजातीय-व्यावर्तकावधारण-द्वय-समभिव्याहृतत्वाद् इदम् अद्वितीय-पदं गुणतो ऽपि सद्वितीयतां न सहत इत्य् अभिप्रायः ।  
 एवं कारण-वाक्यैकार्थ्यात् सत्य-ज्ञानादि-वाक्यस्य वस्तुम् आत्र-परत्वम् उपपादितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural text relating to His being without a second does not admit the existence of any second thing even in the form of a quality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अद्वैतता की प्रतिपादक श्रुति किसी भी प्रकार गुण रूप से द्वैत भाव को सहन नहीं करती,
-</details>
 </details>
 
 
@@ -5875,9 +6259,22 @@ The scriptural text relating to His being without a second does not admit the ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 otherwise it would conflict with those passages which speak of Brahman as being without qualities and without stain. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, there will be a contradiction also of the statement which says (He is) "untainted" and "devoid of attributes," etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्यथा "ब्रह्म निरञ्जन निर्गुण है" इत्यादि श्रुतिप्रतिपाद्य तत्त्व से वह विरुद्ध सिद्ध हो जायगी,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5894,16 +6291,6 @@ otherwise it would conflict with those passages which speak of Brahman as being 
 
 अन्यथा निर्गुणं निरञ्जनम् इत्यादिभिर् विरोधश् चेत्य् अनेनाद्वितीयत्व-श्रुतेर् गुणतो ऽपि सद्वितीयता-निषेध-परत्वं चार्थाद् उपपादितं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, there will be a contradiction also of the statement which says (He is) "untainted" and "devoid of attributes," etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्यथा "ब्रह्म निरञ्जन निर्गुण है" इत्यादि श्रुतिप्रतिपाद्य तत्त्व से वह विरुद्ध सिद्ध हो जायगी,
-</details>
 </details>
 
 
@@ -5915,9 +6302,22 @@ Otherwise, there will be a contradiction also of the statement which says (He is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude that the defining Taittirīya-text teaches Brahman to be an absolutely homogeneous substance.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, this passage which defines (the Brahman) denotes only That which is indivisible and homogeneous.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि स्वरूप लक्षण बोधक (सत्यं ज्ञानमनन्तं ब्रह्म) वाक्य अखण्ड, एकरस अद्वैत ब्रह्म का प्रतिपादक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5936,16 +6336,6 @@ We therefore conclude that the defining Taittirīya-text teaches Brahman to be a
 
 अथ मुख्यार्थ-परित्यागेन लक्षणा स्वीकार-दोषम् उद्घाटयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, this passage which defines (the Brahman) denotes only That which is indivisible and homogeneous.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि स्वरूप लक्षण बोधक (सत्यं ज्ञानमनन्तं ब्रह्म) वाक्य अखण्ड, एकरस अद्वैत ब्रह्म का प्रतिपादक है।
-</details>
 </details>
 
 
@@ -5960,9 +6350,24 @@ Therefore, this passage which defines (the Brahman) denotes only That which is i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But, the above explanation of the passage being accepted, it follows that the words 'true being,' 'knowledge,' &c., have to be viewed as abandoning their direct sense, and merely suggesting a thing distinct in nature from all that is opposite (to what the three words directly denote), and this means that we resort to so-called implication (implied meaning, lakshaṇā)!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be said that there is an indicative (Note 33) (or figurative) sense in the use of the words 'Existence,' 'Knowledge,' etc., since, by losing their own proper meanings, they express the nature of that thing which excludes the opposite of what they denote.
+
+> **Note 33:** Vide supra p. 4, note 10.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) सत्य ज्ञान आदि पद यदि अपने शब्दार्थ का परित्याग कर स्वार्थ विरुद्ध किसी व्यावृत्त वस्तुस्वरूप का स्थापन करते हैं तो, उन पदों में लक्षणा करनी होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5977,18 +6382,6 @@ Therefore, this passage which defines (the Brahman) denotes only That which is i
 **स्वार्थ-प्रहाणेन** - स्वार्थो हि विशेषण-द्वारकं विशेष्यं, तत्-प्रहाणेनेत्य् अर्थः ।  
 लक्षणात्वम् अभ्युपगम्यादोषतां प्रतिजानीते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be said that there is an indicative (Note 33) (or figurative) sense in the use of the words 'Existence,' 'Knowledge,' etc., since, by losing their own proper meanings, they express the nature of that thing which excludes the opposite of what they denote.
-
-> **Note 33:** Vide supra p. 4, note 10.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) सत्य ज्ञान आदि पद यदि अपने शब्दार्थ का परित्याग कर स्वार्थ विरुद्ध किसी व्यावृत्त वस्तुस्वरूप का स्थापन करते हैं तो, उन पदों में लक्षणा करनी होगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6000,9 +6393,22 @@ It may however be said that there is an indicative (Note 33) (or figurative) sen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What objection is there to such a proceeding? we reply. The force of the general purport of a sentence is greater than that of the direct denotative power of the simple terms, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is nothing wrong, because the purportive power (of words) is stronger than their denotative power.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) उक्त दोष नहीं होगा, क्योंकि अभिधा वृत्ति (शब्द के मुख्यार्थ) से तात्पर्य वृत्ति (तात्पर्यार्थ) बलवान होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6021,16 +6427,6 @@ What objection is there to such a proceeding? we reply. The force of the general
 
 कस्मिन्नर्थे तात्पर्यम्, यद् अनुरोधाय लक्षणास्वीकारः ? इत्य् अत्राह - सामानाधिकरण्यस्येति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is nothing wrong, because the purportive power (of words) is stronger than their denotative power.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) उक्त दोष नहीं होगा, क्योंकि अभिधा वृत्ति (शब्द के मुख्यार्थ) से तात्पर्य वृत्ति (तात्पर्यार्थ) बलवान होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6042,9 +6438,22 @@ This is nothing wrong, because the purportive power (of words) is stronger than 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it is generally admitted that the purport of grammatical co-ordination is oneness (of the matter denoted by the terms co-ordinated).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is surely agreed on all hands that the purpose of a grammatical equation is to be found solely in (its) oneness (of import).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सामानाधिकरण्य (अभेद विशेषण विशेष्य मानने) में एक्य में ही तात्पर्य होता है, ऐसा सर्वसम्मत सिद्धान्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6059,16 +6468,6 @@ and it is generally admitted that the purport of grammatical co-ordination is on
 
 **सर्व-सम्मतम्** - विशिष्टैक्य-विदिभिर् अन्यैश् च सम्मतमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is surely agreed on all hands that the purpose of a grammatical equation is to be found solely in (its) oneness (of import).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सामानाधिकरण्य (अभेद विशेषण विशेष्य मानने) में एक्य में ही तात्पर्य होता है, ऐसा सर्वसम्मत सिद्धान्त है।
-</details>
 </details>
 
 
@@ -6079,9 +6478,22 @@ It is surely agreed on all hands that the purpose of a grammatical equation is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But we never observe that all words of a sentence are to be understood in an implied sense!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said that all the words (in a sentence) are not commonly seen to be used in a figurative sense.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) सभी पदों की लक्षणा तो कहीं भी नहीं देखी जाती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6096,16 +6508,6 @@ It is surely agreed on all hands that the purpose of a grammatical equation is t
 ननु चेति - तात्पर्य-निश्चायक-कतिपय-मुख्य-वृत्त्या तद् अनुगुणम् अन्येषां पदानां लाक्षणिकत्वम् आश्रयणीयम्,  
 सर्व-पद-लक्षणायां तु तन् न सम्भवतीत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said that all the words (in a sentence) are not commonly seen to be used in a figurative sense.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) सभी पदों की लक्षणा तो कहीं भी नहीं देखी जाती।
-</details>
 </details>
 
 
@@ -6117,9 +6519,22 @@ Again, it may be said that all the words (in a sentence) are not commonly seen t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Is it then not observed, we reply, that (not even) _one_ word is to be taken in its implied meaning if ~~otherwise~~ it would('nt) contradict the purport of the whole sentence?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What of it? Such use is not seen in the case of even a single word, when, (in adopting the purely denotative sense of the words), there is no contradiction of the purport of the sentence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उत्तर) इससे क्या होता है? वाक्य के अविरुद्ध तात्पर्य होने पर तो एक पद की लक्षणा भी नहीं देखी जाती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6133,16 +6548,6 @@ Is it then not observed, we reply, that (not even) _one_ word is to be taken in 
 
 ततः किम् इत्य् अभिप्रेतं विवृण्वन् प्रतिबन्दि-मुखेन विवक्षितार्थं दर्शयित्वा परिहर्तुं विपक्षे बाध-गर्भां प्रतिबन्दीमाह - वाक्य-तात्पर्येति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What of it? Such use is not seen in the case of even a single word, when, (in adopting the purely denotative sense of the words), there is no contradiction of the purport of the sentence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उत्तर) इससे क्या होता है? वाक्य के अविरुद्ध तात्पर्य होने पर तो एक पद की लक्षणा भी नहीं देखी जाती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6155,14 +6560,27 @@ What of it? Such use is not seen in the case of even a single word, when, (in ad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-अनेन ग्रन्थपीडनेनेष्टाभिप्रायोद्भावनं सम्मतम् :-D।
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 And if the purport of the sentence, which is nothing but an aggregate of words employed together, has once been ascertained, why should we not take two or three or all words in an implied sense – just as we had taken one – and thus make them fit in with the general purport? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After it has been determined that such and such is the main purport of a group of words, which are used together (in a sentence), then, for the purpose of removing any contradiction (which the purely denotative sense of the words may give rise to) in relation to that (purport), (to adopt) the figurative interpretation in relation to two, or three, or all (the words), is in no way wrong, just as (it is not wrong to do so) in relation to any one (word).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वस्तुतः एक साथ प्रयुक्त पदों के वाक्य का यही तात्पर्य है, ऐसा निश्चित हो जाने पर दो या तीन या सभी पदों की, उनके अविरुद्धार्थ प्रकाशन के लिए, एक जैसी लक्षणा करना दोष नहीं है,
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+अनेन ग्रन्थपीडनेनेष्टाभिप्रायोद्भावनं सम्मतम् :-D।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6182,16 +6600,6 @@ And if the purport of the sentence, which is nothing but an aggregate of words e
 द्वयोस् त्रयाणाम् इत्यादि - अविरोध-विरोधाव् एव मुख्य-लक्षणा-वृत्ति-स्वीकार-प्रयोजकौ,  
 न तु पदानाम् एकत्व-द्वित्वादिकम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After it has been determined that such and such is the main purport of a group of words, which are used together (in a sentence), then, for the purpose of removing any contradiction (which the purely denotative sense of the words may give rise to) in relation to that (purport), (to adopt) the figurative interpretation in relation to two, or three, or all (the words), is in no way wrong, just as (it is not wrong to do so) in relation to any one (word).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वस्तुतः एक साथ प्रयुक्त पदों के वाक्य का यही तात्पर्य है, ऐसा निश्चित हो जाने पर दो या तीन या सभी पदों की, उनके अविरुद्धार्थ प्रकाशन के लिए, एक जैसी लक्षणा करना दोष नहीं है,
-</details>
 </details>
 
 #### प्राभाकर-सम्मतिः
@@ -6201,9 +6609,22 @@ After it has been determined that such and such is the main purport of a group o
 </details>
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (This is) in agreement herewith those scholars 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is so admitted by (all) those who take their stand on the śāstras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा शास्त्रज्ञ भी स्वीकार करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6219,16 +6640,6 @@ After it has been determined that such and such is the main purport of a group o
 
 अभ्युपगम्यते - **अभ्युपगम-हेतु-सद्-भावाद् अभ्युपगमः फलित** इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is so admitted by (all) those who take their stand on the śāstras.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा शास्त्रज्ञ भी स्वीकार करते हैं।
-</details>
 </details>
 
 
@@ -6240,22 +6651,14 @@ This is so admitted by (all) those who take their stand on the śāstras.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 who explain to us the sense of imperative sentences, teach that in imperative sentences belonging to ordinary speech all words have an implied meaning only (not their directly denotative meaning). 
 </details>
 
-<details><summary>मूलम्</summary>
-
-कार्यवाक्यार्थवादिभिः लौकिकवाक्येषु सर्वेषां पदानां लक्षणा समाश्रीयते। 
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-कैः परीक्षकैः केषु वाक्येषु सर्व-पद-लक्षणाश्रितेत्य् अत्राह - कार्य-वाक्यार्थेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Those (Note 34) who maintain that the syntactical meaning of sentences is to be finally found in action, acknowledge that all the words that are found in the sentences of ordinary language possess the figurative significance;
 
@@ -6268,6 +6671,17 @@ Those (Note 34) who maintain that the syntactical meaning of sentences is to be 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कार्यवाक्यार्थवादिभिः लौकिकवाक्येषु सर्वेषां पदानां लक्षणा समाश्रीयते। 
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+कैः परीक्षकैः केषु वाक्येषु सर्व-पद-लक्षणाश्रितेत्य् अत्राह - कार्य-वाक्यार्थेति ।
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -6277,22 +6691,14 @@ Those (Note 34) who maintain that the syntactical meaning of sentences is to be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, they maintain, imperative forms have their primary meaning only in (Vedic) sentences which enjoin something not established by other means; and hence in ordinary speech the effect of the action is conveyed by implication only. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपूर्वकार्य एव लिङादेर्मुख्यवृत्तत्वात् लिङादिभिः क्रियाकार्यं लक्षणया प्रतिपाद्यते। 
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-लौकिक-वाक्येषु सर्व-पद-लाक्षणिकत्वम् उपपादयति - अपूर्व-कार्य एवेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 because (according to them) the mandatory and other verbal forms such as the liṅ etc. (Note 35) are primarily used so as to signify the production of the (new unperceivable principle) apūrva (Note 36). The action signified by verbs is (only) figuratively made known by means of (their) mandatory and other forms.
 
@@ -6307,6 +6713,17 @@ because (according to them) the mandatory and other verbal forms such as the li�
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपूर्वकार्य एव लिङादेर्मुख्यवृत्तत्वात् लिङादिभिः क्रियाकार्यं लक्षणया प्रतिपाद्यते। 
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+लौकिक-वाक्येषु सर्व-पद-लाक्षणिकत्वम् उपपादयति - अपूर्व-कार्य एवेति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > कार्यान्वित-स्वार्थाभिधायिनां चेतरेषां पदानाम्  
@@ -6318,9 +6735,22 @@ because (according to them) the mandatory and other verbal forms such as the li�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The other words also, which form part of those imperative sentences and denote matters connected with the action, have their primary meaning only if connected with an action not established by other means; while if connected with an ordinary action they have a secondary, implied, meaning only [fn_7].
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And those other words, which (being different from verbs) denote their own meanings which are dependent upon action, have also their primary sense undoubtedly in producing the unperceivable principle apūrva; and hence to declare that they are (also) significant of action like verbs is (to make them) altogether figurative.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्यान्य यज्ञादि क्रिया बोधक वाक्यों से सम्बद्ध पदों का जब अपूर्वकार्य सम्बद्ध अर्थ ही मुख्यार्थ होता है तो, जो पद एक मात्र अनुष्ठेय कर्म सम्बन्धी अर्थ का ही प्रतिपादन करते हैं, वे तो लाक्षणिक ही होंगे।
+</details>
 </details>
 
 <details><summary>Thibaut - Note</summary>
@@ -6431,16 +6861,6 @@ and this conclusion is extended, somewhat unwarrantably one should say, to all t
 स्वार्थ-प्रहाणेन स्वार्थो हि विशेषण-द्वारकं विशेष्यं, तत्-प्रहाणेनेत्य् अर्थः ।  
 लक्षणात्वम् अभ्युपगम्यादोषतां प्रतिजानीते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And those other words, which (being different from verbs) denote their own meanings which are dependent upon action, have also their primary sense undoubtedly in producing the unperceivable principle apūrva; and hence to declare that they are (also) significant of action like verbs is (to make them) altogether figurative.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्यान्य यज्ञादि क्रिया बोधक वाक्यों से सम्बद्ध पदों का जब अपूर्वकार्य सम्बद्ध अर्थ ही मुख्यार्थ होता है तो, जो पद एक मात्र अनुष्ठेय कर्म सम्बन्धी अर्थ का ही प्रतिपादन करते हैं, वे तो लाक्षणिक ही होंगे।
-</details>
 </details>
 
 
@@ -6454,6 +6874,19 @@ And those other words, which (being different from verbs) denote their own meani
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, there is nothing wrong in (adopting) the figurative interpretation of even all the words (in a sentence), if it is to serve the purpose of counteracting the contradiction of the purport of sentences.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए वाक्य तात्पर्य के विरोध निवारण के लिए सभी पदों की लक्षणा भी दोषावह नहीं होगी।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6556,16 +6989,6 @@ And those other words, which (being different from verbs) denote their own meani
 
 अतः सर्व-पद-लक्षणाया उपपत्ति-सिद्धत्वात् लौकिकैः परीक्षकैर् अप्य् आङ्गीकृतत्वाच् चेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, there is nothing wrong in (adopting) the figurative interpretation of even all the words (in a sentence), if it is to serve the purpose of counteracting the contradiction of the purport of sentences.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए वाक्य तात्पर्य के विरोध निवारण के लिए सभी पदों की लक्षणा भी दोषावह नहीं होगी।
-</details>
 </details>
 
 
@@ -6575,6 +6998,19 @@ Therefore, there is nothing wrong in (adopting) the figurative interpretation of
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore the Vedānta is undoubtedly expressive of all these conclusions, and is, in consequence, unquestionably authoritative.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पूर्व मीमांसा के सिद्धान्त का प्रतिपादन करने से ही वेदान्त वाक्य प्रामाणिक हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6595,16 +7031,6 @@ Therefore, there is nothing wrong in (adopting) the figurative interpretation of
 
 वाक्यान्तराणां काल्पनिकार्थ-परत्वेन तत्त्वावेदकत्वाभावाद् उक्तार्थ-विषयम् एव वाक्य-जातं तत्त्वे प्रमाणमित्य् अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore the Vedānta is undoubtedly expressive of all these conclusions, and is, in consequence, unquestionably authoritative.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पूर्व मीमांसा के सिद्धान्त का प्रतिपादन करने से ही वेदान्त वाक्य प्रामाणिक हैं।
-</details>
 </details>
 
 
@@ -6612,9 +7038,12 @@ Therefore the Vedānta is undoubtedly expressive of all these conclusions, and i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Perception reveals to us non-differenced substance only
+</details>
 </details>
 </details>
 
@@ -6627,9 +7056,22 @@ Perception reveals to us non-differenced substance only
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have so far shown that in the case of a conflict between Scripture and Perception and the other instruments of knowledge, Scripture is of greater force. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, it has been stated (above) that, in the event of there being a conflict (of the śāstras) with perception, etc., the śāstras are more powerful.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रत्यक्ष आदि प्रमाणों के पारस्परिक विरोध होने पर शास्त्र प्रमाण की बलवत्ता कही गयी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6648,16 +7090,6 @@ We have so far shown that in the case of a conflict between Scripture and Percep
 
 विरोधाभ्युपगमे ऽपीत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, it has been stated (above) that, in the event of there being a conflict (of the śāstras) with perception, etc., the śāstras are more powerful.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रत्यक्ष आदि प्रमाणों के पारस्परिक विरोध होने पर शास्त्र प्रमाण की बलवत्ता कही गयी है।
-</details>
 </details>
 
 
@@ -6669,6 +7101,19 @@ Moreover, it has been stated (above) that, in the event of there being a conflic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is only when there is any (such) conflict, that the higher authoritativeness (of the śāstras) has to be asserted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विरोध होने पर ही बलवान प्रमाण की बलवत्ता माननी चाहिए,
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सति च विरोधे बलीयस्त्वं वक्तव्यम्। 
@@ -6678,16 +7123,6 @@ Moreover, it has been stated (above) that, in the event of there being a conflic
 
 सति चेति ।अत्र च शब्दो हि शब्दार्थः ।  
 अविरोधं प्रतिजानीते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is only when there is any (such) conflict, that the higher authoritativeness (of the śāstras) has to be asserted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विरोध होने पर ही बलवान प्रमाण की बलवत्ता माननी चाहिए,
 </details>
 </details>
 
@@ -6701,10 +7136,23 @@ It is only when there is any (such) conflict, that the higher authoritativeness 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The fact, however, is that no such conflict is observed to exist,  
 since Perception itself gives rise to the apprehension of a non-differenced Brahman whose nature is pure Being.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But there is no (such) conflict noticeable at all, because perception (also) apprehends the Brahman who is devoid of attributes and is pure existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ तो कोई विरोध ही नहीं दीखता, निर्विशेष सत् स्वरूप ब्रह्म ही एकमात्र प्रत्यक्ष प्रमाण से ग्राह्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6718,16 +7166,6 @@ since Perception itself gives rise to the apprehension of a non-differenced Brah
 
 हेतुम् आह निर्विशेषेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But there is no (such) conflict noticeable at all, because perception (also) apprehends the Brahman who is devoid of attributes and is pure existence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ तो कोई विरोध ही नहीं दीखता, निर्विशेष सत् स्वरूप ब्रह्म ही एकमात्र प्रत्यक्ष प्रमाण से ग्राह्य है।
-</details>
 </details>
 
 ### एक-व्यवहार-हेतुता
@@ -6740,9 +7178,22 @@ But there is no (such) conflict noticeable at all, because perception (also) app
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But how can it be said that Perception, which has for its object things of various kinds – and accordingly expresses itself in judgments such as 'Here is a jar,' 'There is a piece of cloth'--causes the apprehension of mere Being? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked, how it can be said that perception apprehends pure existence, seeing that it has for its objects a variety of things, as when (it is perceived) that a jar exists, that a cloth exists, and so on.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उक्त मत पर आपत्ति) घट और पट के अस्तित्व के समान अनेक जागतिक आकारों की प्रत्यक्ष प्रतीति होती है, तो यह कैसे कहा कि— "निर्विशेष सत् ही एक मात्र प्रत्यक्ष प्रमाण ग्राह्य है?"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6762,16 +7213,6 @@ But there is no (such) conflict noticeable at all, because perception (also) app
 
 न हि केवलम्, अस्तीति प्रतीतिः, अपि तु "घटो ऽस्ति" "पटोऽस्ती"इत्य् एव हि प्रतीतिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked, how it can be said that perception apprehends pure existence, seeing that it has for its objects a variety of things, as when (it is perceived) that a jar exists, that a cloth exists, and so on.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उक्त मत पर आपत्ति) घट और पट के अस्तित्व के समान अनेक जागतिक आकारों की प्रत्यक्ष प्रतीति होती है, तो यह कैसे कहा कि— "निर्विशेष सत् ही एक मात्र प्रत्यक्ष प्रमाण ग्राह्य है?"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6783,9 +7224,22 @@ It may be asked, how it can be said that perception apprehends pure existence, s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If there were no apprehension of difference, all cognitions would have one and the same object, and therefore would give rise to one judgment only – as takes place when one unbroken perceptional cognition is continued for some time.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If (in perception) there be no apprehension of distinctions, then all perceptions will relate to only one object, and will, accordingly, be the cause of only one realisation, as in the case of the knowledge which results from a continuous stream (of similar perceptions).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि उक्त बात ही सही होती, कि समस्त जगत् में विभिन्नताओं की प्रतीति का अभाव तथा एक मात्र सत् की ही प्रतीति होती, तो जगत् सम्बन्धी सारी प्रतीतियाँ एक ही प्रकार की होतीं, सभी में सदा प्रवाहमय एक सी ही प्रतीति होती रहती तथा सभी पदार्थों में एक सा ही व्यवहार होता रहता [सो तो है नहीं अतः उक्त कथन निराधार है]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6810,16 +7264,6 @@ If there were no apprehension of difference, all cognitions would have one and t
 अत्र घटादि-विषयस्वरूप-विषय-व्यवहार-समुदाये ।  
 विविच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If (in perception) there be no apprehension of distinctions, then all perceptions will relate to only one object, and will, accordingly, be the cause of only one realisation, as in the case of the knowledge which results from a continuous stream (of similar perceptions).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि उक्त बात ही सही होती, कि समस्त जगत् में विभिन्नताओं की प्रतीति का अभाव तथा एक मात्र सत् की ही प्रतीति होती, तो जगत् सम्बन्धी सारी प्रतीतियाँ एक ही प्रकार की होतीं, सभी में सदा प्रवाहमय एक सी ही प्रतीति होती रहती तथा सभी पदार्थों में एक सा ही व्यवहार होता रहता [सो तो है नहीं अतः उक्त कथन निराधार है]।
-</details>
 </details>
 
 
@@ -6830,9 +7274,22 @@ If (in perception) there be no apprehension of distinctions, then all perception
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --True. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(This is, no doubt,) true; and it shall be examined here accordingly.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उक्त आपत्ति का निराकरण) ठीक है, आपकी शंकानुसार हम यहाँ उक्त विचार का विवेचन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6850,16 +7307,6 @@ If (in perception) there be no apprehension of distinctions, then all perception
 
 यौक्तिक-बाधो ऽस्तीत्याशयेनाह घटो ऽस्तीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(This is, no doubt,) true; and it shall be examined here accordingly.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उक्त आपत्ति का निराकरण) ठीक है, आपकी शंकानुसार हम यहाँ उक्त विचार का विवेचन करते हैं।
-</details>
 </details>
 
 
@@ -6870,14 +7317,17 @@ If (in perception) there be no apprehension of distinctions, then all perception
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-कथं?
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 मैं पूछता हूँ कि
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कथं?
 </details>
 </details>
 
@@ -6889,9 +7339,22 @@ If (in perception) there be no apprehension of distinctions, then all perception
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore have to enquire in what way,in the judgment 'here is a jar,' an assertion is made about being as well as some special form of being. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How are existence and its differentiation made out when it is realised that a jar exists?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"घट है" इस प्रतीति में उस वस्तु के अस्तित्व और उस वस्तु की अन्य वस्तु से भिन्नता का व्यवहार किस आधार पर करते हो?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6910,16 +7373,6 @@ We therefore have to enquire in what way,in the judgment 'here is a jar,' an ass
 
 भिन्न इति व्यवहारइव घट इत्य् असाधारण-व्यवहारे ऽपि घटस्य पटाद् व्यावृत्ततया प्रतीतौ प्रतियोगि-सापेक्षत्वात् घाट-व्यवहार एव भेद-व्यवहार इत्य् उच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How are existence and its differentiation made out when it is realised that a jar exists?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"घट है" इस प्रतीति में उस वस्तु के अस्तित्व और उस वस्तु की अन्य वस्तु से भिन्नता का व्यवहार किस आधार पर करते हो?
-</details>
 </details>
 
 #### प्रत्यक्ष-मूलं स्वरूपम्
@@ -6932,6 +7385,24 @@ How are existence and its differentiation made out when it is realised that a ja
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+These implied judgments cannot both be founded on perception, for they are the results of acts of cognition occupying different moments of time, while the perceptional cognition takes place in one moment (is instantaneous). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Both these realisations cannot indeed have perception for their basis; because they result from knowledge born at different times, and because also perceptual knowledge lasts only for a moment.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दो वस्तुओं का एककालिक व्यवहार प्रत्यक्ष मूलक तो हो नहीं सकता (अर्थात् दो वस्तुएँ एक साथ ही देख कर समझी नहीं जा सकतीं) क्योंकि प्रत्यक्ष ज्ञान एक क्षण में एक ही वस्तु का सम्भव है तथा दो वस्तुओं की भिन्न काल में ही प्रतीति होती है।
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > एक-क्षण-वर्तित्वेऽपि  
@@ -6939,11 +7410,6 @@ How are existence and its differentiation made out when it is realised that a ja
 क्षणान्तर-ग्राह्यं न किञ्चिद् इह तिष्ठति॥
 
 इति प्रतिवक्ष्यति। 
-</details>
-
-<details><summary>Thibaut</summary>
-
-These implied judgments cannot both be founded on perception, for they are the results of acts of cognition occupying different moments of time, while the perceptional cognition takes place in one moment (is instantaneous). 
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6961,16 +7427,6 @@ These implied judgments cannot both be founded on perception, for they are the r
 तयोर् इति ।  
 प्रतियोग्य्-अपेक्षानपेक्षा-रूप-वैषम्याद् इत्य् अभिप्रेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Both these realisations cannot indeed have perception for their basis; because they result from knowledge born at different times, and because also perceptual knowledge lasts only for a moment.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दो वस्तुओं का एककालिक व्यवहार प्रत्यक्ष मूलक तो हो नहीं सकता (अर्थात् दो वस्तुएँ एक साथ ही देख कर समझी नहीं जा सकतीं) क्योंकि प्रत्यक्ष ज्ञान एक क्षण में एक ही वस्तु का सम्भव है तथा दो वस्तुओं की भिन्न काल में ही प्रतीति होती है।
-</details>
 </details>
 
 
@@ -6982,9 +7438,22 @@ Both these realisations cannot indeed have perception for their basis; because t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore must decide whether it is the essential nature of the jar, or its difference from other things, that is the object of perception. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it has to be ascertained whether that which forms the object of perception is the (essential) nature of things or (their apparent) differentiation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए वस्तु का स्वरूप या भेद प्रत्यक्ष ज्ञान का विषय है या नहीं; यह विवेचन का विषय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6998,16 +7467,6 @@ We therefore must decide whether it is the essential nature of the jar, or its d
 चः समुच्चये ।
 
 एवं युगपत् क्रमेण चोभव्यवहारस्य प्रत्यक्ष-मूलत्वम् अनुपपन्नम् इति तयोर् अन्यतरस्य प्रत्यक्ष-विषयत्वम् आह तत्रेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it has to be ascertained whether that which forms the object of perception is the (essential) nature of things or (their apparent) differentiation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए वस्तु का स्वरूप या भेद प्रत्यक्ष ज्ञान का विषय है या नहीं; यह विवेचन का विषय है।
 </details>
 </details>
 
@@ -7023,11 +7482,24 @@ Therefore, it has to be ascertained whether that which forms the object of perce
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And we must adopt the former alternative,  
 because the apprehension of difference presupposes the apprehension of the essential nature of the thing,  
 and, in addition, the remembrance of its counterentities (i.e. the things from which the given thing differs).  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Since the apprehension of differentiation very naturally pre-supposes the apprehension of the essential nature of things, and also (pre-supposes) the remembrance of the correlatives of that (differentiation), for this very reason it has necessarily to be admitted that sense-perception has the essential nature of things for its object; and so, differentiation is not apprehended by means of sense-perception.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वस्तु की स्वरूपानुभूति और जिस वस्तु से उसका भेद करना है, ऐसी प्रतियोगी वस्तु को भूल जाने के बाद तो कभी भेद निर्धारण किया नहीं जा सकता, इसलिए वस्तु के स्वरूप को ही केवल प्रत्यक्ष प्रमाण का विषय मानना चाहिए, भेद को नहीं, क्योंकि भेद की प्रत्यक्ष प्रतीति तो होती नहीं;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7041,16 +7513,6 @@ and, in addition, the remembrance of its counterentities (i.e. the things from w
 
 अस्तित्व-भेदयोर् ऐक्या-योगे तद् वयवहारयोर् भिन्न-काल-ज्ञान-फलत्वे च य एव हेतुः, तेनैवेत्य् एव-काराभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Since the apprehension of differentiation very naturally pre-supposes the apprehension of the essential nature of things, and also (pre-supposes) the remembrance of the correlatives of that (differentiation), for this very reason it has necessarily to be admitted that sense-perception has the essential nature of things for its object; and so, differentiation is not apprehended by means of sense-perception.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वस्तु की स्वरूपानुभूति और जिस वस्तु से उसका भेद करना है, ऐसी प्रतियोगी वस्तु को भूल जाने के बाद तो कभी भेद निर्धारण किया नहीं जा सकता, इसलिए वस्तु के स्वरूप को ही केवल प्रत्यक्ष प्रमाण का विषय मानना चाहिए, भेद को नहीं, क्योंकि भेद की प्रत्यक्ष प्रतीति तो होती नहीं;
-</details>
 </details>
 
 #### भेद-भ्रान्तिः
@@ -7061,9 +7523,22 @@ Since the apprehension of differentiation very naturally pre-supposes the appreh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence difference is not apprehended by Perception; and all judgments and propositions relative to difference are founded on error only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the realisation of distinctions is altogether based upon error.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि भेद का व्यवहार भ्रान्ति मूलक ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7080,16 +7555,6 @@ Hence difference is not apprehended by Perception; and all judgments and proposi
 व्यवच्छेदः भेद-ग्रहणम् ।  
 विदानम् स्व-रूप–ग्रहणम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the realisation of distinctions is altogether based upon error.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि भेद का व्यवहार भ्रान्ति मूलक ही है।
-</details>
 </details>
 
 
@@ -7104,9 +7569,22 @@ Therefore, the realisation of distinctions is altogether based upon error.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Difference – bheda – does not admit of logical definition
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, that something which is known as differentiation is not capable of being defined by those who know the science of logic.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नैयायिक विद्वान् भेदनामक किसी पदार्थ विशेष का निरूपण नहीं कर सकते,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7127,16 +7605,6 @@ Difference – bheda – does not admit of logical definition
 
 न त्वापात-प्रतीति-तृप्तैर् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, that something which is known as differentiation is not capable of being defined by those who know the science of logic.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नैयायिक विद्वान् भेदनामक किसी पदार्थ विशेष का निरूपण नहीं कर सकते,
-</details>
 </details>
 
 ### न स्वरूपम्
@@ -7150,9 +7618,22 @@ Again, that something which is known as differentiation is not capable of being 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Logicians, moreover, are unable to give a definition of such a thing as 'difference.' Difference cannot in the first place be the essential nature (of that which differs); for from that it would follow that on the apprehension of the essential nature of a thing there would at once arise not only the judgment as to that essential nature but also judgments as to its difference from everything else.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, differentiation does not constitute the essential nature of things. Otherwise, when the essential nature of a thing is perceived, then, in the same way in which there results the realisation of that essential nature, there will have to result (also) the realisation of the distinctions differentiating it from all other things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि भेद कोई वस्तु रूप तो है नहीं, यदि उसे वस्तु रूप मान लेंगे तो, स्वरूप व्यवहार की तरह, सभी पदार्थों से सभी का भेदव्यवहार सिद्ध हो जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7174,16 +7655,6 @@ The Logicians, moreover, are unable to give a definition of such a thing as 'dif
 तथा प्रतियोगि-स्मरणम् अपि भेद-व्यवहार-सामग्र्य्-अन्तर्भूतम्;  
 अतस् तत्-स्मरणाभावात् तदानीम् एव भेद-व्यवहाराभावः न तु भेदाग्रहणाद् इति परमतमाशङ्कयाह न चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, differentiation does not constitute the essential nature of things. Otherwise, when the essential nature of a thing is perceived, then, in the same way in which there results the realisation of that essential nature, there will have to result (also) the realisation of the distinctions differentiating it from all other things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि भेद कोई वस्तु रूप तो है नहीं, यदि उसे वस्तु रूप मान लेंगे तो, स्वरूप व्यवहार की तरह, सभी पदार्थों से सभी का भेदव्यवहार सिद्ध हो जायगा।
-</details>
 </details>
 
 #### प्रतियोगि-स्मरणानपेक्षा
@@ -7200,6 +7671,8 @@ Indeed, differentiation does not constitute the essential nature of things. Othe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But, it may be objected to this, 
@@ -7207,6 +7680,17 @@ Indeed, differentiation does not constitute the essential nature of things. Othe
 > even when the essential nature of a thing is apprehended, the judgment 'this thing is different from other things' depends on the remembrance of its counterentities, and as long as this remembrance does not take place so long the judgment of difference is not formed!--
 
 Such reasoning, we reply, is inadmissible.  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The realisation that one thing is different (from another) desiderates the remembrance of correlatives; therefore, it should not be urged that, even when the essential nature of things is apprehended, there happens to be no realisation of distinctions, for want of the remembrance, at that very time, of the correlatives of that (differentiation);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह नहीं कह सकते कि स्वरूप का ग्रहण होने पर भी "यह वस्तु अमुक से भिन्न है" ऐसी प्रतीति में प्रतियोगी वस्तु की स्मृति अपेक्षित है, क्योंकि उस वस्तु की यदि विस्मृति हो गई तो उस समय भेद करना कठिन हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7223,16 +7707,6 @@ Such reasoning, we reply, is inadmissible.
 
 स्व-रूप–ग्रहण इव भेद-व्यवहारे प्रतियोग्य्-अपेक्षाया असम्भवादित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The realisation that one thing is different (from another) desiderates the remembrance of correlatives; therefore, it should not be urged that, even when the essential nature of things is apprehended, there happens to be no realisation of distinctions, for want of the remembrance, at that very time, of the correlatives of that (differentiation);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह नहीं कह सकते कि स्वरूप का ग्रहण होने पर भी "यह वस्तु अमुक से भिन्न है" ऐसी प्रतीति में प्रतियोगी वस्तु की स्मृति अपेक्षित है, क्योंकि उस वस्तु की यदि विस्मृति हो गई तो उस समय भेद करना कठिन हो जाता है।
-</details>
 </details>
 
 
@@ -7245,11 +7719,24 @@ The realisation that one thing is different (from another) desiderates the remem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He who maintains that 'difference' is nothing but 'essential nature'  
 has no right to assume a dependence on counterentities  
 since, according to him, essential nature and difference are the same, i.e. nothing but essential nature:  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+for, surely, it is not allowable, on the part of him who holds that differentiation is not at all distinct from the essential nature of things, to posit that (before realising differentiation) it is necessary to know the connected correlatives; because, (according to him) the essential nature of things and its differentiation have both the character of not being different from that essential nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो लोग केवल स्वरूप में ही भेद मानते हैं वे भी प्रतियोगी की अपेक्षा के बिना भेद का निर्णय नहीं कर सकते, क्योंकि स्वरूप भेद में कोई विशेष स्वरूपता तो होती नहीं (अर्थात् एक घट से दूसरे घट का भेद करने में भी यह स्मरण रखना आवश्यक हो जाता है कि अमुक घट, अमुक घट से अमुक कारण से भिन्न है, अन्यथा घटों का स्वरूप तो प्रायः समान ही होता है उसमें भेद करना कठिन होगा)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7261,16 +7748,6 @@ since, according to him, essential nature and difference are the same, i.e. noth
 
 असम्भवः कुत इत्य् अत्राह स्वरूपेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-for, surely, it is not allowable, on the part of him who holds that differentiation is not at all distinct from the essential nature of things, to posit that (before realising differentiation) it is necessary to know the connected correlatives; because, (according to him) the essential nature of things and its differentiation have both the character of not being different from that essential nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो लोग केवल स्वरूप में ही भेद मानते हैं वे भी प्रतियोगी की अपेक्षा के बिना भेद का निर्णय नहीं कर सकते, क्योंकि स्वरूप भेद में कोई विशेष स्वरूपता तो होती नहीं (अर्थात् एक घट से दूसरे घट का भेद करने में भी यह स्मरण रखना आवश्यक हो जाता है कि अमुक घट, अमुक घट से अमुक कारण से भिन्न है, अन्यथा घटों का स्वरूप तो प्रायः समान ही होता है उसमें भेद करना कठिन होगा)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7281,9 +7758,22 @@ for, surely, it is not allowable, on the part of him who holds that differentiat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the judgment of difference can, on his view, depend on counterentities no more than the judgment of essential nature does. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if there is no need to know any correlatives in the case of the realisation of the essential nature of things, so also must it be in the case of the realisation of differentiation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे स्वरूप के व्यवहार में प्रतियोगी वस्तु अपेक्षित नहीं है, उसी प्रकार भेद व्यवहार में भी प्रतियोग्यपेक्षा न होनी चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7294,16 +7784,6 @@ the judgment of difference can, on his view, depend on counterentities no more t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 स्वरूप-भेदयोः स्वरूपत्वम् अविशिष्टम् अस्तु, ततः किं प्रतियोगि-निरपेक्ष-भेद-व्यवहार-प्रसक्तेः इति शङ्कायां तद् विवृणोति यथेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if there is no need to know any correlatives in the case of the realisation of the essential nature of things, so also must it be in the case of the realisation of differentiation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे स्वरूप के व्यवहार में प्रतियोगी वस्तु अपेक्षित नहीं है, उसी प्रकार भेद व्यवहार में भी प्रतियोग्यपेक्षा न होनी चाहिए।
 </details>
 </details>
 
@@ -7316,9 +7796,22 @@ And if there is no need to know any correlatives in the case of the realisation 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 His view really implies that the two words 'the jar' and 'different' (in the judgment 'the jar is different') are synonymous, just as the words 'hasta' and 'kara' are (both of which mean 'hand').
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the statement that a jar is different (from other things), must then be, like the statement that the hand is the hand, an identical proposition (affirming the admitted identity between the jar and its differentiation from other things).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हाथ और कर के पर्याय के समान, "घट भिन्न है" यह भी पर्याय मात्र ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7339,16 +7832,6 @@ His view really implies that the two words 'the jar' and 'different' (in the jud
 
 एतद्वयवहार-सिद्धये यदि स्वरूप–भूत-भेदान्तरं स्वीक्रियते, तत्रापि भिन्न इति व्यवहारस्यायुक्तत्वात् तत्-स्वरूप–भूत-भेदान्तरम् आश्रयणीयम् इत्य् अनवस्था ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the statement that a jar is different (from other things), must then be, like the statement that the hand is the hand, an identical proposition (affirming the admitted identity between the jar and its differentiation from other things).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हाथ और कर के पर्याय के समान, "घट भिन्न है" यह भी पर्याय मात्र ही है।
-</details>
 </details>
 
 ### न धर्मः
@@ -7360,9 +7843,22 @@ And the statement that a jar is different (from other things), must then be, lik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor, in the second place, can 'difference' be held to be an attribute (dharma). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor is (differentiation) a qualifying attribute.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भेद कोई धर्म भी नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7387,16 +7883,6 @@ Nor, in the second place, can 'difference' be held to be an attribute (dharma).
 
 अथ धर्म-पक्षं दूषयति नापीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor is (differentiation) a qualifying attribute.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भेद कोई धर्म भी नहीं है,
-</details>
 </details>
 
 
@@ -7409,9 +7895,22 @@ Nor is (differentiation) a qualifying attribute.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For if it were that, we should have to assume that 'difference' possesses difference (i.e. is different) from essential nature; for otherwise it would be the same as the latter. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it have the character of a qualifying attribute, then it has necessarily to be accepted that it (viz., this qualifying attribute) is distinct from that essential nature of things (which is qualified by it). Otherwise, it (viz., differentiation) will certainly be the same as the essential nature of things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि उसकी धर्मता हो जायगी तो उस धर्म का स्वरूप से भी भेद मानना पड़ेगा (क्योंकि धर्म और धर्मी में भेद होता है), अन्यथा भेद ही वस्तु का स्वरूप हो जायेगा,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7436,16 +7935,6 @@ For if it were that, we should have to assume that 'difference' possesses differ
 तदा(था) च स्व-रूप-पक्ष-दूषणानि स्युः;  
 सो ऽपि भेदो धर्मः, तस्यापि स्व-रूपाद् भेदः इत्य् अनवस्थेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it have the character of a qualifying attribute, then it has necessarily to be accepted that it (viz., this qualifying attribute) is distinct from that essential nature of things (which is qualified by it). Otherwise, it (viz., differentiation) will certainly be the same as the essential nature of things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि उसकी धर्मता हो जायगी तो उस धर्म का स्वरूप से भी भेद मानना पड़ेगा (क्योंकि धर्म और धर्मी में भेद होता है), अन्यथा भेद ही वस्तु का स्वरूप हो जायेगा,
-</details>
 </details>
 
 #### अनवस्था
@@ -7455,6 +7944,24 @@ If it have the character of a qualifying attribute, then it has necessarily to b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+And this latter difference would have to be viewed as an attribute of the first difference, and this would lead us on to a third difference, and so in infinitum. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be granted that there is a distinction (between the essential nature of things and its differentiating attributes), then in regard to this differentiation (which has been hypothetically taken to be a qualifying attribute), its own character as a differentiation forms its qualifying attribute, and in regard to this also, (it being again different from the essential nature of things, its own character as a differentiation forms its qualifying attribute, and so on); thus (arises) a regressus in infinitum.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और फिर भेद में भेद होते चले जायेंगे जिससे अनवस्था (गड़बड़ घोटाला) हो जायगी।
+</details>
+</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -7467,24 +7974,9 @@ If it have the character of a qualifying attribute, then it has necessarily to b
 इति प्रति-वक्ष्यते। 
 </details>
 
-<details><summary>Thibaut</summary>
-
-And this latter difference would have to be viewed as an attribute of the first difference, and this would lead us on to a third difference, and so in infinitum. 
-</details>
-
 <details><summary>मूलम्</summary>
 
 भेदे च तस्यापि भेदस्तद्धर्मस्तस्यापीत्यनवस्था। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be granted that there is a distinction (between the essential nature of things and its differentiating attributes), then in regard to this differentiation (which has been hypothetically taken to be a qualifying attribute), its own character as a differentiation forms its qualifying attribute, and in regard to this also, (it being again different from the essential nature of things, its own character as a differentiation forms its qualifying attribute, and so on); thus (arises) a regressus in infinitum.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और फिर भेद में भेद होते चले जायेंगे जिससे अनवस्था (गड़बड़ घोटाला) हो जायगी।
 </details>
 </details>
 
@@ -7497,17 +7989,30 @@ If it be granted that there is a distinction (between the essential nature of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+And the view of 'difference' being an attribute would further imply that difference is apprehended on the apprehension of a thing distinguished by attributes such as generic character and so on, and at the same time that the thing thus distinguished is apprehended on the apprehension of difference; and this would constitute a logical seesaw.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, (if it be held that differentiation is a qualifying attribute), then, there will also be the logical fallacy of reciprocal dependence; for, there will then result the apprehension of (individual) differentiation when there is the apprehension of things as characterised by (their) generic and other (such) qualities, and there will (similarly) arise the apprehension of things as characterised by (their) generic and other (such) qualities when there is (merely) the apprehension of (individual) differentiation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट आदि एक जाति में शुक्लता आदि विशेष गुणों के आधार पर ही उनके स्वरूपगत भेद की प्रतीति होती है उस भेद प्रतीति से ही जाति विशिष्ट वस्तु का ज्ञान होता है— इस प्रकार अन्योन्याश्रय दोष घटित होता है।
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 जात्य्-आदिवद् भेदोऽपि विशेषो नास्तीति कथम्?  
 वक्ष्यति - 
 
 > संस्थानम् एव जातिः। … गोत्वादिरेव भेदः।
-</details>
-
-<details><summary>Thibaut</summary>
-
-And the view of 'difference' being an attribute would further imply that difference is apprehended on the apprehension of a thing distinguished by attributes such as generic character and so on, and at the same time that the thing thus distinguished is apprehended on the apprehension of difference; and this would constitute a logical seesaw.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7526,16 +8031,6 @@ And the view of 'difference' being an attribute would further imply that differe
 पटाद् भेद-ग्रहणम् इदं-शब्द-निर्दिष्टस्य घट-जातीयत्व-ग्रहण-पूर्वकम्, अन्यथा पटत्व-प्रसङ्गाद् इति;  
 एवं धर्मधर्मिग्रहणे धर्मितया प्रतियोगितया च ग्रहणे तत्तज्-जातीयत्व-ग्रहणे च त्रिधाऽन्योन्याश्रयणम् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, (if it be held that differentiation is a qualifying attribute), then, there will also be the logical fallacy of reciprocal dependence; for, there will then result the apprehension of (individual) differentiation when there is the apprehension of things as characterised by (their) generic and other (such) qualities, and there will (similarly) arise the apprehension of things as characterised by (their) generic and other (such) qualities when there is (merely) the apprehension of (individual) differentiation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घट आदि एक जाति में शुक्लता आदि विशेष गुणों के आधार पर ही उनके स्वरूपगत भेद की प्रतीति होती है उस भेद प्रतीति से ही जाति विशिष्ट वस्तु का ज्ञान होता है— इस प्रकार अन्योन्याश्रय दोष घटित होता है।
-</details>
 </details>
 
 ### निगमनम्
@@ -7547,9 +8042,22 @@ Moreover, (if it be held that differentiation is a qualifying attribute), then, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Difference' thus showing itself incapable of logical definition, we are confirmed in our view that perception reveals mere 'Being' only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, differentiation being difficult of definition, perception brings to light pure existence alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस तरह भेद का विवेचन दुरूह है, [स्वरूप, जाति आदि भेदों को एक मिथ्या भ्रान्ति ही मानना चाहिए] वस्तुतः सत् वस्तु ही प्रत्यक्ष लब्ध है [समस्त विभिन्नताएँ उसी की रूपान्तरमात्र हैं]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7576,16 +8084,6 @@ Moreover, (if it be held that differentiation is a qualifying attribute), then, 
 अनुवृत्तत्व-प्रदर्शनाय घटो ऽस्ति पटो ऽस्तीत्युक्तम् ।  
 सद्-अनुमूत्योर् एकत्वं वक्ष्यमाणं हृदि निधायानुभूतेर् अनुवृत्तिं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, differentiation being difficult of definition, perception brings to light pure existence alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस तरह भेद का विवेचन दुरूह है, [स्वरूप, जाति आदि भेदों को एक मिथ्या भ्रान्ति ही मानना चाहिए] वस्तुतः सत् वस्तु ही प्रत्यक्ष लब्ध है [समस्त विभिन्नताएँ उसी की रूपान्तरमात्र हैं]।
-</details>
 </details>
 
 ## अनुवर्तमान-व्यावर्तमान-भेदः
@@ -7606,9 +8104,22 @@ Therefore, differentiation being difficult of definition, perception brings to l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, it appears that in states of consciousness such as 'Here is a jar,' 'There is a piece of cloth,' 'The jar is perceived,' 'The piece of cloth is perceived,' that which constitutes the things is Being (existence; sattā) and perception (or 'consciousness'; anubhūti). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, from the instances such as a jar exists, a cloth exists, a jar is experienced, and a cloth is experienced,—it is seen that all external objects are invariably apprehended as compounded of existence and experience.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट है— पट है, घट की अनुभूति होती है— पट की अनुभूति होती है, इस प्रकार सभी पदार्थ अस्तित्व और अनुभवगम्य प्रतीत होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7619,16 +8130,6 @@ Moreover, it appears that in states of consciousness such as 'Here is a jar,' 'T
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 घटो ऽनुभूयते पटो ऽनुभूयत इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, from the instances such as a jar exists, a cloth exists, a jar is experienced, and a cloth is experienced,—it is seen that all external objects are invariably apprehended as compounded of existence and experience.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घट है— पट है, घट की अनुभूति होती है— पट की अनुभूति होती है, इस प्रकार सभी पदार्थ अस्तित्व और अनुभवगम्य प्रतीत होते हैं।
 </details>
 </details>
 
@@ -7641,9 +8142,22 @@ Again, from the instances such as a jar exists, a cloth exists, a jar is experie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And we observe that it is pure Being only which persists in all states of cognition: this pure Being alone, therefore, is _real_. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, in all cognitions, existence alone is seen to persist always, and so it alone is the reality;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन सबकी प्रतीति में एक अस्तित्ववान् सत् वस्तु अनुस्यूत है, ऐसा निश्चित है; वह अनुस्यूत सत् ही परमार्थ है। यह मानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7658,16 +8172,6 @@ And we observe that it is pure Being only which persists in all states of cognit
 
 **रज्जु-सर्पादिवत्** - रज्ज्व्-आदिवत् सर्पादिवच् चेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, in all cognitions, existence alone is seen to persist always, and so it alone is the reality;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन सबकी प्रतीति में एक अस्तित्ववान् सत् वस्तु अनुस्यूत है, ऐसा निश्चित है; वह अनुस्यूत सत् ही परमार्थ है। यह मानना चाहिए।
-</details>
 </details>
 
 ### विशेषा व्यावर्तमानाः
@@ -7679,6 +8183,24 @@ Now, in all cognitions, existence alone is seen to persist always, and so it alo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+The differences, on the other hand, which do not persist, are unreal. The case is analogous to that of the snake-rope. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and the differentiating attributes (which are specific of jars, cloths, etc.,) are all unreal, on account of their having to be (one after another) excluded, as, for example, the (falsely perceived) serpent in a (real) rope (is excluded).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बाकी जो वस्तुगत विशेषताएँ हैं, जो कि एक दूसरे से भिन्न प्रतीति कराने वाली हैं; वे सब, रज्जु सर्प की तरह मिथ्या हैं।
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > बाधितस्यैव व्यावृत्तिः।  
@@ -7687,24 +8209,9 @@ Now, in all cognitions, existence alone is seen to persist always, and so it alo
 इति रज्जु-सर्पादिष्व् इव व्यावृत्ति-शब्दस्यार्थान्तरं वरं प्रतिवक्ष्यति।
 </details>
 
-<details><summary>Thibaut</summary>
-
-The differences, on the other hand, which do not persist, are unreal. The case is analogous to that of the snake-rope. 
-</details>
-
 <details><summary>मूलम्</summary>
 
 विशेषास्तु व्यावर्तमानतया अपरमार्थाः, रज्जुसर्पादिवत्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and the differentiating attributes (which are specific of jars, cloths, etc.,) are all unreal, on account of their having to be (one after another) excluded, as, for example, the (falsely perceived) serpent in a (real) rope (is excluded).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बाकी जो वस्तुगत विशेषताएँ हैं, जो कि एक दूसरे से भिन्न प्रतीति कराने वाली हैं; वे सब, रज्जु सर्प की तरह मिथ्या हैं।
 </details>
 </details>
 
@@ -7718,9 +8225,22 @@ and the differentiating attributes (which are specific of jars, cloths, etc.,) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The rope which persists as a substrate is real, while the non-continuous things (which by wrong imagination are superimposed on the rope) such as a snake, a cleft in the ground, a watercourse, and so on, are unreal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That is to say, the rope is the (real) entity and forms the persistent basis (of all the false perceptions); and the (falsely perceived) snake, crack in the earth, stream of water, etc., are all unreal, inasmuch as they are all liable to be excluded one after another.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि सर्प की अधिष्ठान रज्जु सत्तावाली होने से सत्य मानी जाती है तथा परिवर्तनशील सर्प, भूप्रदरण रेखा और जलधारा आदि भ्रामक होने से असत्य माने जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7733,16 +8253,6 @@ The rope which persists as a substrate is real, while the non-continuous things 
 तद् विवृणोति यथेत्यादिना ।
 
 बाधितत्वाबाधितत्वाभ्यां द्वयोर् अपि हेत्वोः सोपाधिकत्वं दर्शयं-रचोदयति ननु चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That is to say, the rope is the (real) entity and forms the persistent basis (of all the false perceptions); and the (falsely perceived) snake, crack in the earth, stream of water, etc., are all unreal, inasmuch as they are all liable to be excluded one after another.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि सर्प की अधिष्ठान रज्जु सत्तावाली होने से सत्य मानी जाती है तथा परिवर्तनशील सर्प, भूप्रदरण रेखा और जलधारा आदि भ्रामक होने से असत्य माने जाते हैं।
 </details>
 </details>
 
@@ -7760,6 +8270,8 @@ That is to say, the rope is the (real) entity and forms the persistent basis (of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But – our adversary objects--
@@ -7767,12 +8279,7 @@ But – our adversary objects--
 > the instance is not truly analogous. In the case of the snake-rope the non-reality of the snake results from the snake's being sublated (bādhita) by the cognition of the true nature of the substrate 'This is a rope, not a snake'; it does not result from the non-continuousness of the snake. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-ननु च रज्जुसर्पादौ रज्जुरियं न सर्पः इत्यादि रज्ज्वाद्यधिष्ठानयाथार्थ्यज्ञानेन बाधितत्वात्सर्पादेरपारमार्थ्यम्, न व्यावर्तमानत्वात्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this it may be objected thus:—In the case of the (falsely perceived) snake, etc., in a (real) rope, the snake, etc., are of an unreal nature, because (the perception in regard to them) is stultified by knowing the actual reality of their basis, such as the rope, etc., through making out that it (viz., the thing perceived) is a rope but no snake; but not because those (perceptions) are one after another excluded.
 </details>
@@ -7780,6 +8287,12 @@ To this it may be objected thus:—In the case of the (falsely perceived) snake,
 <details><summary>ललित-कृष्णः</summary>
 
 (आपत्ति) आपने जो रज्जुसर्प का उदाहरण प्रस्तुत किया उसमें तो— "यह रज्जु है सर्प नहीं" इत्यादि अवगति में रज्जु आदि अधिष्ठान के यथार्थ ज्ञान हो जाने पर सर्प आदि सम्बन्धी असत्य भ्रान्ति का निराकरण हो जाता है, परिवर्तनशील होने से उक्त भ्रान्ति का निराकरण होता हो सो तो है नहीं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु च रज्जुसर्पादौ रज्जुरियं न सर्पः इत्यादि रज्ज्वाद्यधिष्ठानयाथार्थ्यज्ञानेन बाधितत्वात्सर्पादेरपारमार्थ्यम्, न व्यावर्तमानत्वात्। 
 </details>
 </details>
 
@@ -7792,17 +8305,14 @@ To this it may be objected thus:—In the case of the (falsely perceived) snake,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the reality of the rope does not follow from its persistence, but from the fact of its being not sublated (by another cognition). 
 </details>
 
-<details><summary>मूलम्</summary>
-
-रज्ज्वादेरपि पारमार्थ्यं नानुवर्तमानतया, किन्त्वबाधितत्वात्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the reality of the rope, etc., is not due to their persistence all along, but is due to their remaining unstultified (even by the knowledge of what forms their basic reality).
 </details>
@@ -7813,6 +8323,12 @@ And the reality of the rope, etc., is not due to their persistence all along, bu
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+रज्ज्वादेरपि पारमार्थ्यं नानुवर्तमानतया, किन्त्वबाधितत्वात्। 
+</details>
+</details>
+
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -7820,9 +8336,22 @@ And the reality of the rope, etc., is not due to their persistence all along, bu
 </details>
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But what, we ask, establishes the non-reality of jars and pieces of cloth?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But, in the present instance, how can there be unreality in regard to jars, etc., the perceptions whereof are not (so) stultified?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पर घट आदि वस्तुओं में जो भिन्नता की प्रतीति होती है, वह तो नितान्त अबाधित है (अर्थात् इसमें तो रज्जु में सर्प प्रतीति की भाँति कोई दूसरी प्रकार की प्रतीति होती नहीं जो बाध्य होने पर भ्रान्त सिद्ध हो सके, यहाँ तो प्रारम्भ से अन्त तक घट में घट की ही प्रतीति होती है) इसलिए इन पदार्थों की भेद प्रतीति को कैसे मिथ्या कहते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7836,16 +8365,6 @@ And the reality of the rope, etc., is not due to their persistence all along, bu
 
 विपरीतोपाधि-सद्-भावाच् च व्याधात इति चाभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But, in the present instance, how can there be unreality in regard to jars, etc., the perceptions whereof are not (so) stultified?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पर घट आदि वस्तुओं में जो भिन्नता की प्रतीति होती है, वह तो नितान्त अबाधित है (अर्थात् इसमें तो रज्जु में सर्प प्रतीति की भाँति कोई दूसरी प्रकार की प्रतीति होती नहीं जो बाध्य होने पर भ्रान्त सिद्ध हो सके, यहाँ तो प्रारम्भ से अन्त तक घट में घट की ही प्रतीति होती है) इसलिए इन पदार्थों की भेद प्रतीति को कैसे मिथ्या कहते हैं?
-</details>
 </details>
 
 #### बाध-फलं विषय-निवृत्तिः
@@ -7858,10 +8377,23 @@ But, in the present instance, how can there be unreality in regard to jars, etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All are agreed, we reply, that we observe, in jars and similar things, individual difference (vyāvr̥tti, literally 'separation,' 'distinction').  
 The point to decide is of what nature such difference is. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This objection is thus answered:—The logical exclusion—well, it has to be ascertained of what nature that (exclusion) is.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(उक्त आपत्ति का निराकरण) घट आदि में दीखने वाली भिन्नता किस प्रकार की है, यह विवेचनीय विषय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7879,16 +8411,6 @@ The point to decide is of what nature such difference is.
 तत्र परेणोपाधित्वेनोक्तस्य धर्मस्य पक्षे विद्यमानत्व-कथनेन व्यावर्त्तमानत्व-हेतोः सोपाधिकत्वं दूषयिष्यन् तद् उपयोगित्वेन,  
 घटादिषु दृष्टा व्यावृत्तिः किं संवाद-फल-भूता, उत बाध-फल-भूतेति विवेचनीयमित्याह सा किं रूपेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This objection is thus answered:—The logical exclusion—well, it has to be ascertained of what nature that (exclusion) is.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(उक्त आपत्ति का निराकरण) घट आदि में दीखने वाली भिन्नता किस प्रकार की है, यह विवेचनीय विषय है।
-</details>
 </details>
 
 
@@ -7899,9 +8421,22 @@ This objection is thus answered:—The logical exclusion—well, it has to be as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Does it not mean that the judgment 'This is a jar' implies the negation of pieces of cloth and other things? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Is it, (for example, of the nature of) the non-existence of cloth, etc., in the cognition that a jar exists?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"घट है" ऐसी प्रतीति में, क्या पट आदि के अभाव का बोध होता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7915,16 +8450,6 @@ Does it not mean that the judgment 'This is a jar' implies the negation of piece
 
 घटो ऽस्तीति प्रतीते विषये पटाभाव इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Is it, (for example, of the nature of) the non-existence of cloth, etc., in the cognition that a jar exists?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"घट है" ऐसी प्रतीति में, क्या पट आदि के अभाव का बोध होता है?
-</details>
 </details>
 
 
@@ -7935,9 +8460,22 @@ Is it, (for example, of the nature of) the non-existence of cloth, etc., in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this means that by this judgment pieces of cloth and other things are sublated (bādhita). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, it must be concluded that the stultification of (the cognition of) cloth, etc., results from this (cognition) that a jar exists.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ऐसी बात है तो,— "घट है" इतना कहने से ही पट आदि के अस्तित्व में बाधा उपस्थित हो जाती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7951,16 +8489,6 @@ But this means that by this judgment pieces of cloth and other things are sublat
 
 रज्जौ भू-दलनादीनाम् अभावो हि बाधितत्वम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, it must be concluded that the stultification of (the cognition of) cloth, etc., results from this (cognition) that a jar exists.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ऐसी बात है तो,— "घट है" इतना कहने से ही पट आदि के अस्तित्व में बाधा उपस्थित हो जाती है,
-</details>
 </details>
 
 
@@ -7971,9 +8499,22 @@ If so, it must be concluded that the stultification of (the cognition of) cloth,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Individual difference (vyāvr̥tti) thus means the cessation (or absence), due to sublation, of certain objects of cognition, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence logical exclusion is such a negation of (the cognition of) objects as is based upon (such a) stultification.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिससे निष्कर्ष निकलता है कि पटादि विषयक निषेधात्मक जो व्यावृत्ति (भिन्नता) है वह पट आदि की बाधता के फल स्वरूप ही है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7989,16 +8530,6 @@ Individual difference (vyāvr̥tti) thus means the cessation (or absence), due t
 
 एवं निरुपाधिकत्वाद् व्यावर्त्तमानत्वम् अपारमार्थ्य-साधकमित्याह सेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence logical exclusion is such a negation of (the cognition of) objects as is based upon (such a) stultification.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिससे निष्कर्ष निकलता है कि पटादि विषयक निषेधात्मक जो व्यावृत्ति (भिन्नता) है वह पट आदि की बाधता के फल स्वरूप ही है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8007,6 +8538,24 @@ Hence logical exclusion is such a negation of (the cognition of) objects as is b
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+and it proves the non-reality of whatever has non-continuous existence; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this kind of (exclusion) establishes the unreality of those objects which are (so) excluded.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि पट आदि की व्यावर्तमान असत्यता को व्यक्त करती है।
+</details>
+</details>
 
 <details><summary>विश्वास-टिप्पनी</summary>
 
@@ -8018,24 +8567,9 @@ Hence logical exclusion is such a negation of (the cognition of) objects as is b
 इति प्रतिवक्ष्यति। 
 </details>
 
-<details><summary>Thibaut</summary>
-
-and it proves the non-reality of whatever has non-continuous existence; 
-</details>
-
 <details><summary>मूलम्</summary>
 
 सा व्यावर्तमानानामपारमार्थ्यं साधयति। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this kind of (exclusion) establishes the unreality of those objects which are (so) excluded.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि पट आदि की व्यावर्तमान असत्यता को व्यक्त करती है।
 </details>
 </details>
 
@@ -8048,9 +8582,22 @@ And this kind of (exclusion) establishes the unreality of those objects which ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while on the other hand, pure Being, like the rope, persists non-sublated. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Pure existence alone, being unstultified, persists all along, like the rope (for example, in the falsely perceived instances of the snake, the crack in the earth, etc., referred to above).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+रज्जु की तरह अबाधित सत्ता मात्र का अनुवर्त्तन (अनुसरण) करती है (कोई नई बात तो करती नहीं),
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8065,16 +8612,6 @@ while on the other hand, pure Being, like the rope, persists non-sublated.
 पुरो वर्त्तिनि सद्-भावो वा ।  
 इत्थं व्याप्तिः शिक्षिता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Pure existence alone, being unstultified, persists all along, like the rope (for example, in the falsely perceived instances of the snake, the crack in the earth, etc., referred to above).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-रज्जु की तरह अबाधित सत्ता मात्र का अनुवर्त्तन (अनुसरण) करती है (कोई नई बात तो करती नहीं),
-</details>
 </details>
 
 
@@ -8085,17 +8622,14 @@ Pure existence alone, being unstultified, persists all along, like the rope (for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence everything that is additional to pure Being is non-real.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्मात्सन्मात्रातिरेकि सर्वमपरमार्थः। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, all that is other than pure existence is unreal.
 </details>
@@ -8103,6 +8637,12 @@ Therefore, all that is other than pure existence is unreal.
 <details><summary>ललित-कृष्णः</summary>
 
 इससे सिद्ध होता है कि सत् के अतिरिक्त बाकी सब कुछ असत्य है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात्सन्मात्रातिरेकि सर्वमपरमार्थः। 
 </details>
 </details>
 
@@ -8115,9 +8655,22 @@ Therefore, all that is other than pure existence is unreal.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This admits of being expressed in technical form. 'Being' is real because it persists, as proved by the case of the rope in the snake-rope; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the syllogistic statement (here) is as follows:—Existence is real, because it continues to persist all along, like the rope, etc., in the instances of the rope-serpent, etc., (above referred to).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा कहा भी जाता है कि— "सत्" ही एक मात्र सत्य है, इसी की हर जगह अनुवृत्ति होती है, जैसे कि रज्जु सर्प में रज्जु सत्ता की अनुवृत्ति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8130,16 +8683,6 @@ Therefore, all that is other than pure existence is unreal.
 न केवलं तर्कः;  
 अनुग्राह्यम् अप्य् अस्तीत्य् आह प्रयोगश् च भवतीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the syllogistic statement (here) is as follows:—Existence is real, because it continues to persist all along, like the rope, etc., in the instances of the rope-serpent, etc., (above referred to).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा कहा भी जाता है कि— "सत्" ही एक मात्र सत्य है, इसी की हर जगह अनुवृत्ति होती है, जैसे कि रज्जु सर्प में रज्जु सत्ता की अनुवृत्ति है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8151,17 +8694,14 @@ And the syllogistic statement (here) is as follows:—Existence is real, because
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 jars and similar things are non-real because they are non-continuous, as proved by the case of the snake that has the rope for its substrate.
 </details>
 
-<details><summary>मूलम्</summary>
-
-घटादयोऽपरमार्थाः, व्यावर्तमानत्वात्, रज्ज्वद्यधिष्ठानसर्पादिवत् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Jars, etc., are unreal, because they are (all one after another) excluded, like the (falsely perceived) snake, etc., that have for their basis the (real) rope, etc.
 </details>
@@ -8172,14 +8712,23 @@ Jars, etc., are unreal, because they are (all one after another) excluded, like 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+घटादयोऽपरमार्थाः, व्यावर्तमानत्वात्, रज्ज्वद्यधिष्ठानसर्पादिवत् – इति।
+</details>
+</details>
+
 ## अनुभूतिः
 ### सत्-अनुभूत्योर् ऐक्यम्
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Being and consciousness are one. 
+</details>
 </details>
 </details>
 
@@ -8192,9 +8741,22 @@ Being and consciousness are one.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From all this it follows that persisting consciousness only has real being; it alone is.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Such being the case, it is only experience, which continues to persist all along, that constitutes reality, and it (viz., experience) is existence itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निष्कर्ष निकलता है कि वस्तु में होने वाली अनुभूति वास्तविक सत्य है, और वही सत् है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8213,16 +8775,6 @@ From all this it follows that persisting consciousness only has real being; it a
 
 अथ सद्-अनुमूत्योर् विषय-विषयिभाव-रूपं भेदम् उद्धाटयंश्चोदयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Such being the case, it is only experience, which continues to persist all along, that constitutes reality, and it (viz., experience) is existence itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निष्कर्ष निकलता है कि वस्तु में होने वाली अनुभूति वास्तविक सत्य है, और वही सत् है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8234,11 +8786,24 @@ Such being the case, it is only experience, which continues to persist all along
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, our adversary objects, 
 
 > as mere Being is the object of consciousness, it is different therefrom (and thus there exists after all 'difference' or 'plurality').--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said again that pure existence, being the object of experience, is different from it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(आपत्ति) यदि आपके मत से एकमात्र सत् ही अनुभूति का विषय है तब वह भिन्न रूप वाला ही है (क्योंकि— जागतिक अस्तित्व वाले पदार्थों में भिन्नता का प्रत्यक्ष अनुभव होता है)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8254,16 +8819,6 @@ But, our adversary objects,
 
 परिहरति नैवम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said again that pure existence, being the object of experience, is different from it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(आपत्ति) यदि आपके मत से एकमात्र सत् ही अनुभूति का विषय है तब वह भिन्न रूप वाला ही है (क्योंकि— जागतिक अस्तित्व वाले पदार्थों में भिन्नता का प्रत्यक्ष अनुभव होता है)।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8275,9 +8830,22 @@ It may, however, be said again that pure existence, being the object of experien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, we reply. That there is no such thing as 'difference,' we have already shown above on the grounds that it is not the object of perception, and moreover incapable of definition. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not so, because (all such) differentiation has already been set aside, as not forming the content of perception, and as being difficult of definition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(निराकरण) ऐसी बात नहीं है, प्रत्यक्ष का अविषय तथा दुर्बोध होने से भेद का निराकरण पहले ही किया जा चुका है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8293,16 +8861,6 @@ Not so, we reply. That there is no such thing as 'difference,' we have already s
 
 हेत्व्-अंशं दूषयति अत इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not so, because (all such) differentiation has already been set aside, as not forming the content of perception, and as being difficult of definition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(निराकरण) ऐसी बात नहीं है, प्रत्यक्ष का अविषय तथा दुर्बोध होने से भेद का निराकरण पहले ही किया जा चुका है।
-</details>
 </details>
 
 
@@ -8314,9 +8872,22 @@ It is not so, because (all such) differentiation has already been set aside, as 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It cannot therefore be proved that 'Being' is the object of consciousness. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And for this same reason, the idea that existence forms the object of experience cannot be in agreement with any authoritative position in logic.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सत् अनुभूति का विषय होते हुए भी प्रमाणित नहीं किया जा सकता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8334,16 +8905,6 @@ It cannot therefore be proved that 'Being' is the object of consciousness.
 श्रुति-प्रतिपाद्यान् अर्थान् तकैणापि साधयन्, विषय-विषयिभावे निरस्ते ग्राहकाभावाच् छून्यत्वशङ्काञ्च व्यावर्तयन् स्व-प्रकाशत्वम् उपपादयति सा चेति ।  
 चः शङ्काया निवृत्तौ ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And for this same reason, the idea that existence forms the object of experience cannot be in agreement with any authoritative position in logic.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सत् अनुभूति का विषय होते हुए भी प्रमाणित नहीं किया जा सकता,
-</details>
 </details>
 
 
@@ -8354,9 +8915,22 @@ And for this same reason, the idea that existence forms the object of experience
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence Consciousness itself is 'Being'--that which is.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore existence is the same as experience.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अतः सत् अनुभूति ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8368,24 +8942,17 @@ Hence Consciousness itself is 'Being'--that which is.
 
 तत्र व्यतिरेकिणं हेतुम् आह अनुभूतित्वाद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore existence is the same as experience.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अतः सत् अनुभूति ही है।
-</details>
 </details>
 
 ### स्वयम्-प्रकाशता
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness is svayaṁprakāsa.
+</details>
 </details>
 </details>
 
@@ -8398,17 +8965,14 @@ Consciousness is svayaṁprakāsa.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This consciousness is self-proved, just because it is consciousness. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-सा च स्वतस्सिद्धा, अनुभूतित्वात्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And this (experience) is self-evident, (simply) because it has the nature of an experience.
 </details>
@@ -8416,6 +8980,12 @@ And this (experience) is self-evident, (simply) because it has the nature of an 
 <details><summary>ललित-कृष्णः</summary>
 
 सत् की अनुभूति ही उसका स्वतः प्रमाण है क्योंकि उसकी अनुभूति होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सा च स्वतस्सिद्धा, अनुभूतित्वात्। 
 </details>
 </details>
 
@@ -8428,9 +8998,22 @@ And this (experience) is self-evident, (simply) because it has the nature of an 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Were it proved through something else, it would follow that like jars and similar things it is not consciousness. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it have any other proof (than itself), then, there will be room to characterise it as no experience, in the same way in which jars and such other things (are not experience).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि सत् की अनुभूति अन्य प्रमाणों से सिद्ध होने लगे तो उसकी घट आदि स्थूलों की सी अनुभूति होगी, जो कि उसके अपने वास्तविक स्वरूप से नितान्त विपरीत होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8457,16 +9040,6 @@ Were it proved through something else, it would follow that like jars and simila
 
 अनुमानान्तरं चेति वाऽर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it have any other proof (than itself), then, there will be room to characterise it as no experience, in the same way in which jars and such other things (are not experience).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि सत् की अनुभूति अन्य प्रमाणों से सिद्ध होने लगे तो उसकी घट आदि स्थूलों की सी अनुभूति होगी, जो कि उसके अपने वास्तविक स्वरूप से नितान्त विपरीत होगी।
-</details>
 </details>
 
 
@@ -8480,9 +9053,22 @@ If it have any other proof (than itself), then, there will be room to characteri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can there be assumed, for consciousness, the need of another act of consciousness (through which its knowledge would be established); for it shines forth (prakāśate) through its own being. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, it is not possible to posit the necessity of one experience for (making out) another experience, because it (viz., experience) is capable of becoming evident merely by its own existence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अस्तित्व की अनुभूति अपनी सत्ता से ही स्वयं प्रकाशित होती है, इसके लिए अन्य प्रकार की अनुभूति की कल्पना भी शक्य नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8496,16 +9082,6 @@ Nor can there be assumed, for consciousness, the need of another act of consciou
 पूर्वोक्त-समुच्चेतव्य-द्वये किञ्च-शब्द-समुच्चिताद् अन्यस्य समुच्चय-परः च शब्द: ।  
 न शक्या कल्पयितुम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, it is not possible to posit the necessity of one experience for (making out) another experience, because it (viz., experience) is capable of becoming evident merely by its own existence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अस्तित्व की अनुभूति अपनी सत्ता से ही स्वयं प्रकाशित होती है, इसके लिए अन्य प्रकार की अनुभूति की कल्पना भी शक्य नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8517,9 +9093,22 @@ Further, it is not possible to posit the necessity of one experience for (making
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 While it exists, consciousness – differing therein from jars and the like – is never observed not to shine forth, and it cannot therefore be held to depend, in its shining forth, on something else.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, experience, while it exists, is not found to be incapable of becoming evident like jars, etc., (which are incapable of becoming evident simply because they exist). Otherwise, (i.e., if experience be found to be incapable of becoming evident simply through its existence), it will have to be acknowledged that it has its knowability dependent upon something other than itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट आदि की अनुभूति की तरह, इस अनुभूति का अप्रकाश भी नहीं होता, जिससे उसके प्रकाश को परायत्त (पराश्रित) कहा जा सके।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8557,16 +9146,6 @@ While it exists, consciousness – differing therein from jars and the like – 
 
 अनेन स्वोक्तस्य, "वस्तुत्वात्" "भासमानत्वात्" इत्यादि-प्रत्यनुमानस्य सोपधिकत्व-व्युदासः सेत्स्यतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, experience, while it exists, is not found to be incapable of becoming evident like jars, etc., (which are incapable of becoming evident simply because they exist). Otherwise, (i.e., if experience be found to be incapable of becoming evident simply through its existence), it will have to be acknowledged that it has its knowability dependent upon something other than itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घट आदि की अनुभूति की तरह, इस अनुभूति का अप्रकाश भी नहीं होता, जिससे उसके प्रकाश को परायत्त (पराश्रित) कहा जा सके।
-</details>
 </details>
 
 
@@ -8583,6 +9162,8 @@ Indeed, experience, while it exists, is not found to be incapable of becoming ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You (who object to the above reasoning) perhaps hold the following view:--
@@ -8591,6 +9172,17 @@ You (who object to the above reasoning) perhaps hold the following view:--
 it is the object only which shines forth--  
 a fact expressed in sentences such as:  
 "the jar is perceived". 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then perhaps you hold as follows:—Even in the case of an experience that has (actually) come into existence, it is merely the object (of that experience) that is brought to light, as (for instance) when a jar is experienced;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ऐसा मानें कि— अनुभूति के होने पर केवल विषय की ही प्रतीति होती है, जैसे कि घट अनुभूत होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8604,16 +9196,6 @@ a fact expressed in sentences such as:
 
 घटोऽयमिति विषय-मात्रम् अवभासत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then perhaps you hold as follows:—Even in the case of an experience that has (actually) come into existence, it is merely the object (of that experience) that is brought to light, as (for instance) when a jar is experienced;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ऐसा मानें कि— अनुभूति के होने पर केवल विषय की ही प्रतीति होती है, जैसे कि घट अनुभूत होता है,
-</details>
 </details>
 
 
@@ -8625,9 +9207,22 @@ Then perhaps you hold as follows:—Even in the case of an experience that has (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > When a person forms the judgment 'This is a jar,' he is not at the time conscious of a consciousness which is not an object and is not of a definite character. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because no one, who knows that a certain particular thing is a jar, also experiences at that very same time experience-in-itself, which forms no object (of experience) and is not of the nature of what may be (externally) pointed to by the word 'this'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सो तो है नहीं। घट की अनुभूति में नेत्र आदि इन्द्रियों का सम्पर्क रहता है वैसा इस अलौकिक सद् अनुभूति में तो होता नहीं यह तो अतीन्द्रिय अनुभूति है, इसका अस्तित्व मात्र ही अवभासित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8674,16 +9269,6 @@ Then perhaps you hold as follows:—Even in the case of an experience that has (
 
 अस्यैव विवरणम् न हीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because no one, who knows that a certain particular thing is a jar, also experiences at that very same time experience-in-itself, which forms no object (of experience) and is not of the nature of what may be (externally) pointed to by the word 'this'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सो तो है नहीं। घट की अनुभूति में नेत्र आदि इन्द्रियों का सम्पर्क रहता है वैसा इस अलौकिक सद् अनुभूति में तो होता नहीं यह तो अतीन्द्रिय अनुभूति है, इसका अस्तित्व मात्र ही अवभासित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8694,9 +9279,22 @@ because no one, who knows that a certain particular thing is a jar, also experie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Hence the existence of consciousness is the reason which brings about the 'shining forth' of jars and other objects, and thus has a similar office as the approximation of the object to the eye or the other organs of sense (which is another condition of perceptive consciousness). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in the same way in which contact with the eye and other similar senses is the cause of the production of the knowability of jars and other external objects, an (external) entity alone forms the cause of the production of that same knowability in relation to experience.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(इसलिए घट आदि प्रकाशन में चक्षु आदि इन्द्रिय-सन्निकर्ष की भाँति अनुभूति का सद्भाव ही कारण है।)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8716,16 +9314,6 @@ because no one, who knows that a certain particular thing is a jar, also experie
 
 स्व-सत्तयैव प्रकाशमानत्व-हेतोर् असिद्धेः, अस्मद्-उक्त-हेतोः सोपाधिकत्व-निरासाच्चेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in the same way in which contact with the eye and other similar senses is the cause of the production of the knowability of jars and other external objects, an (external) entity alone forms the cause of the production of that same knowability in relation to experience.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(इसलिए घट आदि प्रकाशन में चक्षु आदि इन्द्रिय-सन्निकर्ष की भाँति अनुभूति का सद्भाव ही कारण है।)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8735,11 +9323,24 @@ Therefore, in the same way in which contact with the eye and other similar sense
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 After this the existence of consciousness is inferred on the ground that the shining forth of the object is (not permanent, but) occasional only [fn_8]. 
 
 [fn_8]: 34:1 Being not permanent but occasional, it is an effect only, and as such must have a cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Immediately afterwards, (that is, after perceiving an object) experience is inferred from the logical basis of distinct knowability which is momentarily associated with that object.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट आदि अनुभूतियों से विलक्षण, जागतिक पदार्थों के क्रियाकलापों के अन्दर ही आकस्मिक अलौकिक प्रकाश के रूप में सत् की अनुभूति की अनुमिति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8767,16 +9368,6 @@ After this the existence of consciousness is inferred on the ground that the shi
 मृषावादी स्व-दर्शन-प्रसिद्ध्याऽनिष्टं प्रसञ्जयति एवं तर्हीति जडत्वम् - ज्ञान-व्यतिरिक्तत्वम्,  
 अचित्त्वमित्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Immediately afterwards, (that is, after perceiving an object) experience is inferred from the logical basis of distinct knowability which is momentarily associated with that object.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घट आदि अनुभूतियों से विलक्षण, जागतिक पदार्थों के क्रियाकलापों के अन्दर ही आकस्मिक अलौकिक प्रकाश के रूप में सत् की अनुभूति की अनुमिति होती है।
-</details>
 </details>
 
 ###### जडता?
@@ -8790,17 +9381,14 @@ Immediately afterwards, (that is, after perceiving an object) experience is infe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And should this argumentation be objected to on the ground of its implying that consciousness – which is essentially of the nature of intelligence – is something non-intelligent like material things, 
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं तर्ह्यनुभूतेरजडाया अर्थवज्जडत्वमापद्यत इति चेत्; 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If that be so, it may be said that experience, which is intelligence, acquires the nature of non-intelligence.
 </details>
@@ -8808,6 +9396,12 @@ If that be so, it may be said that experience, which is intelligence, acquires t
 <details><summary>ललित-कृष्णः</summary>
 
 यदि कहो कि उक्त मत स्वीकारने से, घट आदि विषयों की तरह, चिन्मय अनुभूति भी जड़ हो जायगी
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं तर्ह्यनुभूतेरजडाया अर्थवज्जडत्वमापद्यत इति चेत्; 
 </details>
 </details>
 
@@ -8822,10 +9416,23 @@ If that be so, it may be said that experience, which is intelligence, acquires t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > we ask you to define this negation of non-intelligence (which you declare to be characteristic of consciousness). Have we, perhaps, to understand by it the invariable concomitance of existence and shining forth? If so, we point out that this invariable concomitance is also found in the case of pleasure and similar affections;  
 for when pleasure and so on exist at all, they never are non-perceived (i.e. they exist in so far only as we are conscious of them). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What, then, is the nature of this intelligence known to be? Surely, it cannot be the invariable association of knowability with its own existence, because (such knowability) is found to exist (also) in association with pleasures, etc. Indeed, pleasures, etc., while they exist, are never unfelt.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो उसकी अजड़ता (चिन्मयता) का स्वरूप क्या है? स्वयं प्रकाशित शुद्ध अस्तित्व को तो चिन्मयता कह नहीं सकते, यदि ऐसा मानेंगे तो सुखादि में भी चिन्मयता की संभावना हो जायेगी— सुख आदि अनुभूतियाँ कभी भी अनुपलब्ध तो होती नहीं (उनकी तो सदा उपलब्धि होती है)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8852,16 +9459,6 @@ for when pleasure and so on exist at all, they never are non-perceived (i.e. the
 तद् विवृणोति न हीति ।  
 शिरो ऽन्तरं दूषयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What, then, is the nature of this intelligence known to be? Surely, it cannot be the invariable association of knowability with its own existence, because (such knowability) is found to exist (also) in association with pleasures, etc. Indeed, pleasures, etc., while they exist, are never unfelt.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो उसकी अजड़ता (चिन्मयता) का स्वरूप क्या है? स्वयं प्रकाशित शुद्ध अस्तित्व को तो चिन्मयता कह नहीं सकते, यदि ऐसा मानेंगे तो सुखादि में भी चिन्मयता की संभावना हो जायेगी— सुख आदि अनुभूतियाँ कभी भी अनुपलब्ध तो होती नहीं (उनकी तो सदा उपलब्धि होती है)।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -8875,9 +9472,22 @@ What, then, is the nature of this intelligence known to be? Surely, it cannot be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > It is thus clear that we have no consciousness of consciousness itself – just as the tip of a finger, although touching other things, is incapable of touching itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, experience-in-itself is not experienced by itself, on account of the impossibility of such a thing (taking place), in the same way in which (it is impossible) for the finger-tip, which feels all other things by touch, to perceive itself by touching itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति स्वयं ही अपना भान नहीं कर पाती जैसे कि अंगुली के अग्रभाग से समस्त पदार्थों की स्पर्शानुभूति होती है, पर स्वयं अपने को स्पर्श करने की क्षमता अंगुली में नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8907,16 +9517,6 @@ What, then, is the nature of this intelligence known to be? Surely, it cannot be
 
 इति ? अथैवं मनुष इति पूर्वत्रान्वयः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, experience-in-itself is not experienced by itself, on account of the impossibility of such a thing (taking place), in the same way in which (it is impossible) for the finger-tip, which feels all other things by touch, to perceive itself by touching itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति स्वयं ही अपना भान नहीं कर पाती जैसे कि अंगुली के अग्रभाग से समस्त पदार्थों की स्पर्शानुभूति होती है, पर स्वयं अपने को स्पर्श करने की क्षमता अंगुली में नहीं होती।
-</details>
 </details>
 
 
@@ -8928,9 +9528,22 @@ Therefore, experience-in-itself is not experienced by itself, on account of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this reasoning, we reply, is entirely spun out of your own fancy, without any due consideration of the power of consciousness. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(To all this, it is thus replied):—All this (above contention) is simply the foolish display of the intelligence of him who has not himself understood the peculiar nature of experience,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकार की आपत्तियाँ, अनुभूति के महत्त्व को न जानने वालों की मनगढ़न्त कल्पनामात्र हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -8955,16 +9568,6 @@ All this reasoning, we reply, is entirely spun out of your own fancy, without an
 
 पारिशेष्यात् स्वयं-प्रकाशत्वम् अभ्युपगमयितुं प्रथमं प्राकट्य-लिङ्गं प्रतिक्षिपति अनुभूतीत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(To all this, it is thus replied):—All this (above contention) is simply the foolish display of the intelligence of him who has not himself understood the peculiar nature of experience,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकार की आपत्तियाँ, अनुभूति के महत्त्व को न जानने वालों की मनगढ़न्त कल्पनामात्र हैं।
-</details>
 </details>
 
 
@@ -8977,9 +9580,22 @@ All this reasoning, we reply, is entirely spun out of your own fancy, without an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The fact is, that in perceiving colour and other qualities of things, we are not aware of a 'shining forth' as an attribute of those things, and as something different from consciousness; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+since that knowability which, like colour, etc., forms a property of objects, and is other than experience, is not (at all) known to exist;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति से भिन्न, स्थूल विषयों की, रूप आदि धर्मों से जैसी अभिव्यक्ति होती है, वैसी उपलब्धि अनुभूति की तो होती नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9026,16 +9642,6 @@ The fact is, that in perceiving colour and other qualities of things, we are not
 विषय-विषयिभाव-सम्बन्धस्य विद्यमानाश्रयत्व-नियमाभावाद् विषय-विषयिभाव एव प्राकट्यम् इति चेन्न,  
 सम्बन्धस्य सम्बन्धिभ्यां विना प्रतीत्य्-अनुपपत्त्या संबन्धि ज्ञानं च प्रतीयत इत्य् अनुमेयम् एव न स्यात् इति प्राकट्यं लिङ्गं न भवति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-since that knowability which, like colour, etc., forms a property of objects, and is other than experience, is not (at all) known to exist;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति से भिन्न, स्थूल विषयों की, रूप आदि धर्मों से जैसी अभिव्यक्ति होती है, वैसी उपलब्धि अनुभूति की तो होती नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9047,9 +9653,22 @@ since that knowability which, like colour, etc., forms a property of objects, an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 nor can the assumption of an attribute of things called 'light,' or 'shining forth,' be proved in any way, since the entire empirical world itself can be proved only through consciousness, the existence of which we both admit. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+moreover, it is not proper to assume (the existence of) a property called knowability, when it is possible to realise all things by means of that experience alone which is admitted by both (sides);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि (वादी प्रतिवादी) दोनों की अनुभूति चिन्तन के आधार पर ही सारे व्यवहारों की सिद्धि हो जाय तो विषय प्रकाशक नामक अतिरिक्त धर्म कल्पना की आवश्यकता ही क्या है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9099,16 +9718,6 @@ nor can the assumption of an attribute of things called 'light,' or 'shining for
 
 अतः अनुपलब्धि-व्यवहारान्यथा-सिद्धिभ्यां प्राकट्याभावात् अनुभूतिर् न प्राकट्यानुमेयेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-moreover, it is not proper to assume (the existence of) a property called knowability, when it is possible to realise all things by means of that experience alone which is admitted by both (sides);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि (वादी प्रतिवादी) दोनों की अनुभूति चिन्तन के आधार पर ही सारे व्यवहारों की सिद्धि हो जाय तो विषय प्रकाशक नामक अतिरिक्त धर्म कल्पना की आवश्यकता ही क्या है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9118,9 +9727,22 @@ moreover, it is not proper to assume (the existence of) a property called knowab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness, therefore, is not something which is inferred or proved through some other act of knowledge; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+consequently, experience is not made out by means of inference, and is not also made evident by any other means of knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति का अनुमान नहीं किया जा सकता और न किन्हीं अन्य प्रकार के ज्ञान से ही उसे सिद्ध किया जा सकता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9183,16 +9805,6 @@ Consciousness, therefore, is not something which is inferred or proved through s
 
 एवमाद्य्-अभिप्रायेण नापि ज्ञानान्तर-सिद्धा इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-consequently, experience is not made out by means of inference, and is not also made evident by any other means of knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति का अनुमान नहीं किया जा सकता और न किन्हीं अन्य प्रकार के ज्ञान से ही उसे सिद्ध किया जा सकता है,
-</details>
 </details>
 
 
@@ -9204,9 +9816,22 @@ consequently, experience is not made out by means of inference, and is not also 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but while proving everything else it is proved by itself. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But, on the contrary, experience, which proves all things, proves itself,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु सभी व्यवहारों की साधिका अनुभूति स्वयं सिद्ध वस्तु है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9272,16 +9897,6 @@ but while proving everything else it is proved by itself.
 
 व्यवहारानुगुण्य-मात्रं हि प्रकाशत इति व्यवहारस्य निमित्तम् पर-ज्ञान-व्यवहारे कालात्ययापदेश-परिहारायापेक्षा-नियम-राहित्य-विवक्षा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But, on the contrary, experience, which proves all things, proves itself,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु सभी व्यवहारों की साधिका अनुभूति स्वयं सिद्ध वस्तु है।
-</details>
 </details>
 
 #### अनुमान-प्रयोगः
@@ -9294,10 +9909,23 @@ But, on the contrary, experience, which proves all things, proves itself,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This may be expressed in technical form as follows--  
 Consciousness is, with regard to its attributes and to the empirical judgments concerning it, independent of any other thing, because through its connexion with other things it is the cause of their attributes and the empirical judgments concerning them. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and the syllogistic statement here is as follows:—Experience is that in respect of which its own characteristic property and the realisation thereof are (both) independent of any thing else; because it (viz., experience) forms, through its association (with another thing), the means of having that property and that realisation in connection with that other thing;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसके लिए ऐसा कहा जा सकता है कि— अनुभूति अपनी स्वाभाविक अभिव्यक्ति में किसी अन्य के अधीन नहीं है, अनुभूति तो अपने से सम्बद्ध अन्य विषयों के व्यवहार की कारण है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9365,16 +9993,6 @@ Consciousness is, with regard to its attributes and to the empirical judgments c
 
 व्याप्ति-प्रदर्शन-पूर्वकं दृष्टान्तम् आह य इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and the syllogistic statement here is as follows:—Experience is that in respect of which its own characteristic property and the realisation thereof are (both) independent of any thing else; because it (viz., experience) forms, through its association (with another thing), the means of having that property and that realisation in connection with that other thing;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसके लिए ऐसा कहा जा सकता है कि— अनुभूति अपनी स्वाभाविक अभिव्यक्ति में किसी अन्य के अधीन नहीं है, अनुभूति तो अपने से सम्बद्ध अन्य विषयों के व्यवहार की कारण है।
-</details>
 </details>
 
 ##### रूपवत्
@@ -9388,6 +10006,8 @@ and the syllogistic statement here is as follows:—Experience is that in respec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For it is a general principle that  
@@ -9396,12 +10016,7 @@ that which through its connexion with the other is the cause of the attributes o
 is itself independent of that other as to those two points.  
 </details>
 
-<details><summary>मूलम्</summary>
-
-यस्स्वसम्बन्धादर्थान्तरे यद्धर्मव्यवहारहेतुस्स तयोस्स्वस्मिन्ननन्याधीनो दृष्टः; यथा रूपादिश्चाक्षुषत्वादौ। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 whatever is, by its own association (with another thing), the means of giving rise to a characterising property and its realisation in that other thing, that is seen to be independent of all other things in the matter of that (property) and that (realisation) in reference to itself. For instance, there is the case of colour, etc., in relation to visibility, etc.
 </details>
@@ -9409,6 +10024,12 @@ whatever is, by its own association (with another thing), the means of giving ri
 <details><summary>ललित-कृष्णः</summary>
 
 जो अन्य विषयों के व्यवहार का हेतु है, वह अपने धर्म और व्यवहार में दूसरे के अधीन नहीं हो सकती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यस्स्वसम्बन्धादर्थान्तरे यद्धर्मव्यवहारहेतुस्स तयोस्स्वस्मिन्ननन्याधीनो दृष्टः; यथा रूपादिश्चाक्षुषत्वादौ। 
 </details>
 </details>
 
@@ -9421,9 +10042,22 @@ whatever is, by its own association (with another thing), the means of giving ri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We see e.g. that colour, through its conjunction with earth and the like, produces in them the quality of visibility, but does not itself depend for its visibility on conjunction with colour. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Colour, etc., while producing by means of their own association, visibility, etc., in the earth and such other things, are not themselves dependent upon the association of colour, etc., for the production of visibility, etc., in relation to themselves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि— श्वेत पीत आदि रूप, जो स्वसम्बन्धी पृथिवी आदि का चाक्षुष प्रत्यक्ष कराते हैं, वे स्वयं किसी पृथक् कारणों की अपेक्षा नहीं करते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9434,16 +10068,6 @@ We see e.g. that colour, through its conjunction with earth and the like, produc
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 साध्य-साधन-धर्मौ सपक्षे दर्शयति - रूपादिर्हीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Colour, etc., while producing by means of their own association, visibility, etc., in the earth and such other things, are not themselves dependent upon the association of colour, etc., for the production of visibility, etc., in relation to themselves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि— श्वेत पीत आदि रूप, जो स्वसम्बन्धी पृथिवी आदि का चाक्षुष प्रत्यक्ष कराते हैं, वे स्वयं किसी पृथक् कारणों की अपेक्षा नहीं करते।
 </details>
 </details>
 
@@ -9458,9 +10082,22 @@ Colour, etc., while producing by means of their own association, visibility, etc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence consciousness is itself the cause of its own 'shining forth,' as well as of the empirically observed shining forth of objects such as jars and the like.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, experience is itself the cause of its own knowability as well as of the realisation that it is knowable.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि— अनुभूति स्वयं प्रकाश होने से, "प्रकाशते" इस व्यवहार की स्वयं ही कारण है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9520,25 +10157,18 @@ Hence consciousness is itself the cause of its own 'shining forth,' as well as o
 **सेयम्** - परमार्थ-भूत–सन्-मात्रैक्या प्रमाणा-विषय-भूता चेत्य् अर्थः;  
 यद् वा स्वयं प्रकाशत्व–हेतु-भूत-धर्मवत्तया प्रसिद्धेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, experience is itself the cause of its own knowability as well as of the realisation that it is knowable.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि— अनुभूति स्वयं प्रकाश होने से, "प्रकाशते" इस व्यवहार की स्वयं ही कारण है।
-</details>
 </details>
 
 
 ### नित्यता
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness is eternal and incapable of change.
+</details>
 </details>
 </details>
 
@@ -9551,9 +10181,24 @@ Consciousness is eternal and incapable of change.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This self-luminous consciousness, further, is eternal, for it is not capable of any form of non-existence – whether so – called antecedent non-existence or any other form. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This same experience which is self-luminous is also eternal, because antecedent non-existence and other non-existences are absent (in relation to it). (Note 37)
+
+> **Note 37:** Non-existence (or abhāva) is of four kinds, viz., prāgabhāva, pradhvaṁsābhāva, anyonyābhāva, and atyantābhāva. Prāgabhāva or antecedent non-existence exists antecedently to the production of an effect such as a pot; that is, the pot is non-existent before it is produced. Thus, this non-existence is incapable of having a beginning but capable of having an end. Pradhvaṁsābhāva is the non-existence consequent on the destruction of a thing such as a pot; that is, the pot is non-existent after it is destroyed. So this particular non-existence is capable of having an origin but is incapable of having an end. For example, when a pot or any other such thing is destroyed, this particular non-existence comes into being and thereafter persists for ever. Anyonyābhāva or mutual non-existence means that in any one thing there is the non-existence of another, as when it is said that a pot is not a cloth. This coincides with what is generally known as 'difference.' Atyantābhāva or absolute non-existence is that kind of non-existence which negates the existence of a thing at all times. For instance, the horns of a hare are non-existent at all times.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी स्वयं प्रकाशा अनुभूति नित्या है क्योंकि इसमें प्रागभाव आदि अभावों का अभाव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9569,18 +10214,6 @@ This self-luminous consciousness, further, is eternal, for it is not capable of 
 
 कुत इत्य् अत्राह प्रागभावादीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This same experience which is self-luminous is also eternal, because antecedent non-existence and other non-existences are absent (in relation to it). (Note 37)
-
-> **Note 37:** Non-existence (or abhāva) is of four kinds, viz., prāgabhāva, pradhvaṁsābhāva, anyonyābhāva, and atyantābhāva. Prāgabhāva or antecedent non-existence exists antecedently to the production of an effect such as a pot; that is, the pot is non-existent before it is produced. Thus, this non-existence is incapable of having a beginning but capable of having an end. Pradhvaṁsābhāva is the non-existence consequent on the destruction of a thing such as a pot; that is, the pot is non-existent after it is destroyed. So this particular non-existence is capable of having an origin but is incapable of having an end. For example, when a pot or any other such thing is destroyed, this particular non-existence comes into being and thereafter persists for ever. Anyonyābhāva or mutual non-existence means that in any one thing there is the non-existence of another, as when it is said that a pot is not a cloth. This coincides with what is generally known as 'difference.' Atyantābhāva or absolute non-existence is that kind of non-existence which negates the existence of a thing at all times. For instance, the horns of a hare are non-existent at all times.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी स्वयं प्रकाशा अनुभूति नित्या है क्योंकि इसमें प्रागभाव आदि अभावों का अभाव है।
-</details>
 </details>
 
 
@@ -9591,9 +10224,22 @@ This same experience which is self-luminous is also eternal, because antecedent 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This follows from its being self-established. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And such absence (of non-existence) certainly results from the self-evident nature (of experience).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह स्वतः सिद्ध है, इसीलिए इसमें किसी प्रकार के अभाव नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9605,16 +10251,6 @@ This follows from its being self-established.
 
 स च कथम् इति शङ्कायां ग्राहकाभावाद् इत्य् अभिप्रायेणाह तद् अभावश् चेति ।  
 स्वतः-सिद्धत्वेन प्रागभावाद्यमावं विकल्प-मुखेन उपपिपादयिषुर् विकल्प-शिरो-द्वयेऽनुपपत्तिं प्रतिजा नीते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And such absence (of non-existence) certainly results from the self-evident nature (of experience).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह स्वतः सिद्ध है, इसीलिए इसमें किसी प्रकार के अभाव नहीं हैं।
 </details>
 </details>
 
@@ -9628,9 +10264,22 @@ And such absence (of non-existence) certainly results from the self-evident natu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the antecedent non-existence of self-established consciousness cannot be apprehended either through consciousness or anything else. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it is not possible to make out the 'antecedent non-existence' of self-evident experience, either by itself, or by other means.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वतः सिद्ध अनुभूति का प्रागभाव, स्वयं या किसी अन्य साधन से जाना नहीं जा सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9641,16 +10290,6 @@ For the antecedent non-existence of self-established consciousness cannot be app
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 न हीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it is not possible to make out the 'antecedent non-existence' of self-evident experience, either by itself, or by other means.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वतः सिद्ध अनुभूति का प्रागभाव, स्वयं या किसी अन्य साधन से जाना नहीं जा सकता।
 </details>
 </details>
 
@@ -9663,14 +10302,27 @@ Indeed, it is not possible to make out the 'antecedent non-existence' of self-ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-कालान्तर-वर्तिन्या अभावं त्व् अवगमयेद् इति वक्ष्यते।
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 If consciousness itself gave rise to the apprehension of its own non-existence, it could not do so in so far as 'being,' for that would contradict its being; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Experience—if it have to cause the knowledge of its own 'non-existence'—does not, as a matter of fact, cause such knowledge, while it is itself existent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभूति अपने अभाव को जानती हुई भी स्वयं उतना नहीं जानती।
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+कालान्तर-वर्तिन्या अभावं त्व् अवगमयेद् इति वक्ष्यते।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9681,16 +10333,6 @@ If consciousness itself gave rise to the apprehension of its own non-existence, 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 स्वतः-पक्षे अनुभूतिः किं सती स्वाभावमवगमयति, उतासती इति विकल्पम् अभिप्रेत्य सत्त्व-पक्षं दूषयति अनुभूतिर् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Experience—if it have to cause the knowledge of its own 'non-existence'—does not, as a matter of fact, cause such knowledge, while it is itself existent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभूति अपने अभाव को जानती हुई भी स्वयं उतना नहीं जानती।
 </details>
 </details>
 
@@ -9704,9 +10346,22 @@ Experience—if it have to cause the knowledge of its own 'non-existence'—does
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 if it is, i.e. if its non-existence is not, how can it give rise to the idea of its non-existence? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+While it is existent, simply because there will (otherwise) be contradiction, its 'non-existence' cannot exist. And so, how can it cause the knowledge of its own 'non-existence'?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि, अनुभूति के अस्तित्व में तो उसका अभाव रहता नहीं, इसलिए वह अपने अभाव को जाने भी कैसे?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9720,16 +10375,6 @@ if it is, i.e. if its non-existence is not, how can it give rise to the idea of 
 
 ग्राह्याभावाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-While it is existent, simply because there will (otherwise) be contradiction, its 'non-existence' cannot exist. And so, how can it cause the knowledge of its own 'non-existence'?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि, अनुभूति के अस्तित्व में तो उसका अभाव रहता नहीं, इसलिए वह अपने अभाव को जाने भी कैसे?
-</details>
 </details>
 
 
@@ -9742,9 +10387,22 @@ While it is existent, simply because there will (otherwise) be contradiction, it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it do so if not being; for if consciousness itself is not, how can it furnish a proof for its own non-existence? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, even when not existent, it (viz., experience) does not cause the knowledge (of its 'non-existence'). How can experience, being itself non-existent, become the means of proving its own 'non-existence'?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार वह अपने अनस्तित्व को भी नहीं जान सकती। अनुभूति जब स्वयं अस्तित्वहीन होती है उस समय अपने अभाव को प्रमाणित भी कैसे कर सकती है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9758,16 +10416,6 @@ Nor can it do so if not being; for if consciousness itself is not, how can it fu
 
 पूर्वाभिप्रेत-विकल्प-शिरसोरसत्त्व-पक्षं ग्राहकाभावेन दूषयति एवम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, even when not existent, it (viz., experience) does not cause the knowledge (of its 'non-existence'). How can experience, being itself non-existent, become the means of proving its own 'non-existence'?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार वह अपने अनस्तित्व को भी नहीं जान सकती। अनुभूति जब स्वयं अस्तित्वहीन होती है उस समय अपने अभाव को प्रमाणित भी कैसे कर सकती है?
-</details>
 </details>
 
 ##### नान्यतः
@@ -9779,9 +10427,22 @@ Similarly, even when not existent, it (viz., experience) does not cause the know
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can the non- existence of consciousness be apprehended through anything else; for consciousness cannot be the object of anything else. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor is it possible to know it (viz., 'non-existence') by other means, because experience is not the object of anything other than itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसके अभाव को किसी अन्य साधन से भी नहीं जान सकते, क्योंकि अनुभूति किसी अन्य से ज्ञेय नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9792,16 +10453,6 @@ Nor can the non- existence of consciousness be apprehended through anything else
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पूर्वतराभिहितयोर् विकल्प-शिरसोरन्यत इति पक्षं दूषयति नापीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor is it possible to know it (viz., 'non-existence') by other means, because experience is not the object of anything other than itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसके अभाव को किसी अन्य साधन से भी नहीं जान सकते, क्योंकि अनुभूति किसी अन्य से ज्ञेय नहीं है।
 </details>
 </details>
 
@@ -9815,9 +10466,22 @@ Nor is it possible to know it (viz., 'non-existence') by other means, because ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Any instrument of knowledge proving the non-existence of consciousness, could do so only by making consciousness its object--'this is consciousness'; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The means of proof, that can prove the 'antecedent non-existence' of this (viz., experience), has to prove such 'non-existence' after making out objectively what experience really is.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कोई भी प्रमाण इसके प्रागभाव को बतलाने के प्रथम "यह अनुभूति है" ऐसा अस्तित्व का अनुभव करके ही उसका अभाव बतला सकता है;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9831,16 +10495,6 @@ Any instrument of knowledge proving the non-existence of consciousness, could do
 ततः किम् अभावाग्रहणस्य? अभावो ह्यन्य-गोचरत्वम् अर्हतीत्य् अत्राह अस्या इति ।  
 अस्याः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The means of proof, that can prove the 'antecedent non-existence' of this (viz., experience), has to prove such 'non-existence' after making out objectively what experience really is.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कोई भी प्रमाण इसके प्रागभाव को बतलाने के प्रथम "यह अनुभूति है" ऐसा अस्तित्व का अनुभव करके ही उसका अभाव बतला सकता है;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -9851,9 +10505,22 @@ The means of proof, that can prove the 'antecedent non-existence' of this (viz.,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but consciousness, as being self-established, does not admit of that objectivation which is implied in the word 'this,' and hence its previous non-existence cannot be proved by anything lying outside itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible to know its 'non-existence' by other means, because it is self-evident, and is not therefore capable of being perceived definitely as an external object, so as to say 'This it is'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पर जो स्वयं सिद्ध वस्तु है, उसे "यह" कहकर सम्बोधित करना भी शक्य नहीं है। इसलिए अनुभूति के प्रागभाव को अन्य किसी भी प्रमाण से प्रमाणित नहीं कर सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9867,16 +10534,6 @@ but consciousness, as being self-established, does not admit of that objectivati
 अपि त्वनुभूतेर् एव;  
 तस्मात् तां विषयी-कृत्यैव तद् अभावो ग्राह्यः;  
 तस्या विषयी-भावानर्हत्वान्न तत्-प्राग्-अभाव-ग्रहणं शक्यमित्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible to know its 'non-existence' by other means, because it is self-evident, and is not therefore capable of being perceived definitely as an external object, so as to say 'This it is'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पर जो स्वयं सिद्ध वस्तु है, उसे "यह" कहकर सम्बोधित करना भी शक्य नहीं है। इसलिए अनुभूति के प्रागभाव को अन्य किसी भी प्रमाण से प्रमाणित नहीं कर सकते।
 </details>
 </details>
 
@@ -9892,14 +10549,29 @@ It is not possible to know its 'non-existence' by other means, because it is sel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-प्राग्-अभावाभावस् तिरस्करिष्यते।  
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 As consciousness thus does not admit of antecedent non-existence, it further cannot be held to originate, and hence also all those other states of being which depend on origination cannot be predicated of it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, it cannot be said that experience is originated, as there is the absence of 'antecedent non-existence' in relation to it. Therefore, it has also none of those other modifications of the produced thing, which are invariably associated with origination. (Note 38)
+
+> **Note 38:** These modifications are stated to be six in number and are given as follows:—"Ṣaḍ bhāvavikārā bhavantīti Vārṣyāyaṇiḥ: jāyate 'sti vipariṇamate vardhate 'pakṣīyate vinaśyatīti." Nir. I. 1. 3. They are: Origination, existence, modification, increase, decrease and destruction. Vide also V.P. I. 2. 11.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार जब इसका प्रागभाव ही नहीं सिद्ध होता, तो इसकी उत्पत्ति की बात भी कैसे कही जा सकती है, और जब इसकी उत्पत्ति असिद्ध हो जाती है, तब अन्य (वृद्धिक्षय आदि) होने वाले विकार भी इसमें नहीं हैं यह भी निश्चित बात है।
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+प्राग्-अभावाभावस् तिरस्करिष्यते।  
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9922,18 +10594,6 @@ As consciousness thus does not admit of antecedent non-existence, it further can
 अनुभूतिर् नान्तवती, भावत्वे सत्य् अनुत्पन्नत्वात्;  
 यद् अन्तवत् तत् भावत्वे सत्य् अनुत्पन्नं न भवति, यथा घट इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, it cannot be said that experience is originated, as there is the absence of 'antecedent non-existence' in relation to it. Therefore, it has also none of those other modifications of the produced thing, which are invariably associated with origination. (Note 38)
-
-> **Note 38:** These modifications are stated to be six in number and are given as follows:—"Ṣaḍ bhāvavikārā bhavantīti Vārṣyāyaṇiḥ: jāyate 'sti vipariṇamate vardhate 'pakṣīyate vinaśyatīti." Nir. I. 1. 3. They are: Origination, existence, modification, increase, decrease and destruction. Vide also V.P. I. 2. 11.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार जब इसका प्रागभाव ही नहीं सिद्ध होता, तो इसकी उत्पत्ति की बात भी कैसे कही जा सकती है, और जब इसकी उत्पत्ति असिद्ध हो जाती है, तब अन्य (वृद्धिक्षय आदि) होने वाले विकार भी इसमें नहीं हैं यह भी निश्चित बात है।
-</details>
 </details>
 
 
@@ -9948,6 +10608,8 @@ Hence, it cannot be said that experience is originated, as there is the absence 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As consciousness is beginningless,  
@@ -9956,6 +10618,17 @@ for we observe in this case
 the presence of something which is contrary to what invariably accompanies plurality  
 (this something being 'beginninglessness' which is contrary to the quality of having a beginning--  
 which quality invariably accompanies plurality). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This un-originated experience does not admit of any manifoldness (or variation) within itself, because, in relation to it, there is the realisation of what is contradictory to the predication (of such manifoldness, i.e., the realisation of non-origination).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जन्म रहित यह अनुभूति अपने में अनेकता भी नहीं सह सकती, क्योंकि अनेकता होने से उसकी व्यापक उपलब्धि से विरुद्धता होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -9982,16 +10655,6 @@ which quality invariably accompanies plurality).
 
 अनेनोत्पत्ति-निवृत्त्या नानात्व-निवृत्तिर् इत्यर्थ-सिद्धम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This un-originated experience does not admit of any manifoldness (or variation) within itself, because, in relation to it, there is the realisation of what is contradictory to the predication (of such manifoldness, i.e., the realisation of non-origination).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जन्म रहित यह अनुभूति अपने में अनेकता भी नहीं सह सकती, क्योंकि अनेकता होने से उसकी व्यापक उपलब्धि से विरुद्धता होती है।
-</details>
 </details>
 
 
@@ -10002,9 +10665,22 @@ This un-originated experience does not admit of any manifoldness (or variation) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For we never observe a thing characterised by plurality to be without a beginning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, that which is not originated has never been seen to be manifold (or varied in character).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जन्म रहित वस्तु की अनेकता देखी भी नहीं जाती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10025,16 +10701,6 @@ For we never observe a thing characterised by plurality to be without a beginnin
 तेषाम् उत्पत्तिमत्त्वेन वेदान्तिभिर् अभ्युपगमाद् इति भावः ।  
 एवं सजातीय-भेदो निषिद्धः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, that which is not originated has never been seen to be manifold (or varied in character).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जन्म रहित वस्तु की अनेकता देखी भी नहीं जाती।
-</details>
 </details>
 
 #### भेदो नानुभूति-धर्मः
@@ -10047,10 +10713,23 @@ Indeed, that which is not originated has never been seen to be manifold (or vari
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And moreover difference, origination, &c., are objects of consciousness, like colour and other qualities,  
 and hence cannot be attributes of consciousness. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, distinction and such other things are (themselves) capable of being experienced (i.e., of becoming the objects of experience), and cannot, therefore, be the qualifying attributes of experience, in the same way in which colour and such other things are not (such attributes).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अनुभव से होने वाले भेद आदि की, रूप रस आदि की तरह अनुभूति धर्मता नहीं हो सकती (अर्थात् रूप रस आदि विषयों की जैसी विभिन्न प्रकार की प्रतीति होती है, वैसी अनुभूति लब्ध भेद प्रतीति नहीं होती अनुभूति की अपनी निराली ही प्रतीति होती है)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10065,16 +10744,6 @@ and hence cannot be attributes of consciousness.
 
 भेदादयो नानुभूति-धर्माः अनुमाव्यत्वात् रूपादिवदिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, distinction and such other things are (themselves) capable of being experienced (i.e., of becoming the objects of experience), and cannot, therefore, be the qualifying attributes of experience, in the same way in which colour and such other things are not (such attributes).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनुभव से होने वाले भेद आदि की, रूप रस आदि की तरह अनुभूति धर्मता नहीं हो सकती (अर्थात् रूप रस आदि विषयों की जैसी विभिन्न प्रकार की प्रतीति होती है, वैसी अनुभूति लब्ध भेद प्रतीति नहीं होती अनुभूति की अपनी निराली ही प्रतीति होती है)।
-</details>
 </details>
 
 #### अनुभाव्यो न धर्मः
@@ -10086,11 +10755,24 @@ Moreover, distinction and such other things are (themselves) capable of being ex
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Therefore, consciousness being essentially consciousness only,  
 nothing else that is an object of consciousness can be its attribute.  
 The conclusion is that consciousness is free from difference of any kind.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, as experience is of the nature of experience alone, nothing else that is capable of being experienced can be its qualifying attribute.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं अनुभव स्वरूप होने से अनुभूति का अनुभाव्य कोई अन्य धर्म नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10135,16 +10817,6 @@ The conclusion is that consciousness is free from difference of any kind.
 
 वेदान्तैर् आत्मनः प्रतिपादितं स्वयम्-प्रकाशत्वं संविद उपपन्नम् इति सैवात्मेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, as experience is of the nature of experience alone, nothing else that is capable of being experienced can be its qualifying attribute.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं अनुभव स्वरूप होने से अनुभूति का अनुभाव्य कोई अन्य धर्म नहीं हो सकता।
-</details>
 </details>
 
 
@@ -10152,9 +10824,12 @@ Therefore, as experience is of the nature of experience alone, nothing else that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The apparent difference between Consciousness and the conscious subject is due to the unreal ahaṁkāra.
+</details>
 </details>
 </details>
 
@@ -10167,9 +10842,22 @@ The apparent difference between Consciousness and the conscious subject is due t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this it further follows that there is no substrate of consciousness-- different from consciousness itself-- such as people ordinarily mean when speaking of a 'knower.' It is self-luminous consciousness itself which constitutes the so-called 'knower.'  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For whatever reason consciousness is devoid of all distinctions, for that same reason, it has not, for its basis, a knowing subject called the ātman (or the self), which is different from its own essential nature (as consciousness). Therefore, and also because it has an intelligent nature, that very thing (viz., consciousness), which possesses the character of being self-luminous, itself constitutes the ātman (or the self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि यह संवित् समस्त भेदों से रहित स्वच्छ स्वरूपा है। इसीलिए इसके स्वरूप के अतिरिक्त इसका कोई आश्रय ज्ञाता नहीं है; स्वयं प्रकाशरूपा वह स्वयं ही आत्मा है, क्योंकि वह चैतन्य (अजड़) है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10180,16 +10868,6 @@ From this it further follows that there is no substrate of consciousness-- diffe
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 यद् वा तुच्छत्व-शङ्का-निरासार्थम् उक्तं स्व-प्रकाश-रूपेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For whatever reason consciousness is devoid of all distinctions, for that same reason, it has not, for its basis, a knowing subject called the ātman (or the self), which is different from its own essential nature (as consciousness). Therefore, and also because it has an intelligent nature, that very thing (viz., consciousness), which possesses the character of being self-luminous, itself constitutes the ātman (or the self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि यह संवित् समस्त भेदों से रहित स्वच्छ स्वरूपा है। इसीलिए इसके स्वरूप के अतिरिक्त इसका कोई आश्रय ज्ञाता नहीं है; स्वयं प्रकाशरूपा वह स्वयं ही आत्मा है, क्योंकि वह चैतन्य (अजड़) है।
 </details>
 </details>
 
@@ -10205,14 +10883,27 @@ For whatever reason consciousness is devoid of all distinctions, for that same r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-शुद्धसत्त्वं नात्र परिगणितम्। 
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 This follows therefrom also that consciousness is not non-intelligent (jaḍa); for non-intelligence invariably accompanies absence of Selfhood (anātmatva); hence, non-intelligence being absent in consciousness, consciousness is not non-Self, that means, it is the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Non-intelligence also, which is invariably concomitant with what is not the self, and is logically excluded from consciousness, indeed, negatives (the view) that consciousness (itself) does not constitute the ātman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जड़ता अनात्म वस्तुओं में ही व्याप्त है, अनुभूति जड़ता रहित है, इसलिए उसकी अनात्मता भी बाधित हो जाती है (अर्थात् अनुभूति आत्मरूप है)।
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+शुद्धसत्त्वं नात्र परिगणितम्। 
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10237,16 +10928,6 @@ This follows therefrom also that consciousness is not non-intelligent (jaḍa); 
 तर्केण ज्ञातृत्वे प्रतिक्षिप्ते आत्मनो ऽहं-प्रत्यय-गोचरत्वस्य स्वानुभव-प्रत्यक्ष सिद्धत्वेन चोदयति ननु चेति ।  
 चश्चोद्य-समुञ्चये ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Non-intelligence also, which is invariably concomitant with what is not the self, and is logically excluded from consciousness, indeed, negatives (the view) that consciousness (itself) does not constitute the ātman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जड़ता अनात्म वस्तुओं में ही व्याप्त है, अनुभूति जड़ता रहित है, इसलिए उसकी अनात्मता भी बाधित हो जाती है (अर्थात् अनुभूति आत्मरूप है)।
-</details>
 </details>
 
 
@@ -10259,9 +10940,22 @@ Non-intelligence also, which is invariably concomitant with what is not the self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, our adversary again objects, the consciousness which expresses itself in the judgment 'I know,' proves that the quality of being a 'knower' belongs to consciousness!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that the (self's) character of being the knower is established by the cognition 'I know'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शङ्का) "मैं जानता हूँ" ऐसी ज्ञातृता तो प्रतीति सिद्ध है (फिर कैसे कहते हैं कि अनुभूति स्वयं सिद्ध वस्तु है, किसी अन्य से ज्ञेय नहीं है?)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10274,16 +10968,6 @@ But, our adversary again objects, the consciousness which expresses itself in th
 प्रतीति-सिद्धा-स्वानुभव-रूप-प्रतीति-सिद्धेत्यर्थः ।
 
 अत्राह नैवम् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that the (self's) character of being the knower is established by the cognition 'I know'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शङ्का) "मैं जानता हूँ" ऐसी ज्ञातृता तो प्रतीति सिद्ध है (फिर कैसे कहते हैं कि अनुभूति स्वयं सिद्ध वस्तु है, किसी अन्य से ज्ञेय नहीं है?)
 </details>
 </details>
 
@@ -10298,15 +10982,28 @@ It may, however, be said that the (self's) character of being the knower is esta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-"शुक्ती रजतम्" इतिवद्  
-"अनुभूतिर् अहम्" इति प्रतीतिर् नास्तीति प्रतिवक्ष्यते। 
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 --By no means, we reply. The attribution to consciousness of this quality rests on error, no less than the attribution, to the shell, of the quality of being silver. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not so; it results from illusion, in the same way in which the characteristics of silver are (illusorily perceived) in a bit of the mother-of-pearl. Because experience does not possess the property of being the subject of any predication, of which it is itself the object;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) बात ऐसी नहीं है, सीप के टुकड़े में जैसी चाँदी की भ्रान्ति होती है, वैसी ही "मैं जानता हूँ" इस प्रतीति में आत्मज्ञान की भ्रान्ति होती है। आत्मा में स्वतन्त्र अनुभूति करने का अभाव है।
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+"शुक्ती रजतम्" इतिवद्  
+"अनुभूतिर् अहम्" इति प्रतीतिर् नास्तीति प्रतिवक्ष्यते। 
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10330,16 +11027,6 @@ It may, however, be said that the (self's) character of being the knower is esta
 
 अदुभूतेर् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not so; it results from illusion, in the same way in which the characteristics of silver are (illusorily perceived) in a bit of the mother-of-pearl. Because experience does not possess the property of being the subject of any predication, of which it is itself the object;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) बात ऐसी नहीं है, सीप के टुकड़े में जैसी चाँदी की भ्रान्ति होती है, वैसी ही "मैं जानता हूँ" इस प्रतीति में आत्मज्ञान की भ्रान्ति होती है। आत्मा में स्वतन्त्र अनुभूति करने का अभाव है।
-</details>
 </details>
 
 
@@ -10352,9 +11039,22 @@ It is not so; it results from illusion, in the same way in which the characteris
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consciousness cannot stand in the relation of an agent toward itself: the attribute of being a knowing agent is erroneously imputed to it – an error analogous to that expressed in the judgment 'I am a man,' which identifies the Self of a person with the outward aggregate of matter that bears the external characteristics of humanity. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+therefore, this character of being the knower is (simply) super-imposed (upon consciousness), in the same way in which, when one says 'I am a man,' the love of self, due to the feeling that a thing is one's own, is (superimposed) upon the altogether external lump (of matter) that is characterised by the generic and other properties of the thing called man.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मैं मनुष्य हूँ" ऐसी जो प्रतीति होती है, वह आत्मा से अत्यन्त भिन्न, मनुष्यता आदि विशिष्ट गुणों से युक्त पाञ्चभौतिक शरीर में होती है जो कि वस्तुतः आत्मा नहीं है; शरीर में अहं की प्रतीति आत्माभिमान मात्र है जो कि भ्रान्ति है। उसी तरह "मैं जानता हूँ" यह प्रतीति भी मिथ्या भ्रान्ति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10378,16 +11078,6 @@ Consciousness cannot stand in the relation of an agent toward itself: the attrib
 
 पिण्डस्योत्पत्त्यादिभिर् आत्म-व्यतिरिक्तत्वस्य सम्प्रतिपन्नत्वाद् अत्यन्त-बहिर्भूतेत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-therefore, this character of being the knower is (simply) super-imposed (upon consciousness), in the same way in which, when one says 'I am a man,' the love of self, due to the feeling that a thing is one's own, is (superimposed) upon the altogether external lump (of matter) that is characterised by the generic and other properties of the thing called man.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मैं मनुष्य हूँ" ऐसी जो प्रतीति होती है, वह आत्मा से अत्यन्त भिन्न, मनुष्यता आदि विशिष्ट गुणों से युक्त पाञ्चभौतिक शरीर में होती है जो कि वस्तुतः आत्मा नहीं है; शरीर में अहं की प्रतीति आत्माभिमान मात्र है जो कि भ्रान्ति है। उसी तरह "मैं जानता हूँ" यह प्रतीति भी मिथ्या भ्रान्ति है।
-</details>
 </details>
 
 #### कर्तृत्वम्
@@ -10398,9 +11088,22 @@ therefore, this character of being the knower is (simply) super-imposed (upon co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To be a 'knower' means to be the agent in the action of knowing; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To be the knower is, in fact, to be the same as the subject of the predication of knowing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञान क्रिया कर्तृत्व ही तो ज्ञातृता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10411,16 +11114,6 @@ To be a 'knower' means to be the agent in the action of knowing;
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथ न केवलं स्वापेक्षया कर्तृत्वम् अनुपपन्नम्, अपि तु स्व-पर-विभाग-निर्विशेषं कर्तृत्व-मात्रम् एवानुपपन्नम् इत्य् अभिप्रायेण द्वितीयं शिरो दूषयति ज्ञातृत्वं हीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To be the knower is, in fact, to be the same as the subject of the predication of knowing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञान क्रिया कर्तृत्व ही तो ज्ञातृता है,
 </details>
 </details>
 
@@ -10433,6 +11126,26 @@ To be the knower is, in fact, to be the same as the subject of the predication o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+and this is something essentially changeful and non-intelligent (jaḍa), having its abode in the ahaṁkāra, which is itself a thing subject to change. How, on the other hand, could such agency possibly belong to the changeless 'witness' (of all change, i.e. consciousness) whose nature is pure Being? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it (viz., this knower-ship) is subject to modification, is non-intelligent and is seated in the knot of the evolved principle of egoity known as the ahaṅkāra. (Note 39) How can this become possible in relation to the immodifiable witnessing principle, the ātman, which is entirely made up of pure intelligence?
+
+> **Note 39:** Ahaṅkāra forms the third of the twenty-four material principles that go to make up the objective world according to the Sāṅkhyas. The Puruṣa or the soul is the twenty-fifth principle, differing from all the material principles on account of its intelligent character. The notion of egoity is here held to be due to the association of this intelligent principle with matter or Prakṛti. Primordial Prakṛti is held to give rise to the Mahat or the 'Great Principle' which is also known as Buddhi, perhaps for the reason that the cognisability of the external world by the Puruṣa is due to it. Out of this Mahat is evolved the principle known as Ahaṅkāra, which is a kind of 'mind-stuff' responsible for our sense of egoity and for the production of the senses and the mind, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि विक्रियात्मक, जड़, विकारी द्रव्य अहङ्कार ग्रन्थि में स्थित है, अविकृत साक्षिस्वरूप चिन्मात्र आत्मा में ऐसी विकृत ज्ञातृता कैसे सम्भव है? (अर्थात् विकारी अहङ्कार ग्रन्थि में स्थित ज्ञातृता अनात्म है, इसलिए वह भ्रान्त और अप्रामाणिक है। अनुभूति आत्म स्वरूप है अतः वही सत्य और प्रामाणिक है)।
+</details>
+</details>
+
 <details><summary>विश्वास-टिप्पनी</summary>
 
 > (अहंकारो हि देहादिवन् न ज्ञाता।)  
@@ -10440,11 +11153,6 @@ To be the knower is, in fact, to be the same as the subject of the predication o
 ज्ञानं चास्य नित्यस्य स्वाभाविक-धर्मत्वेन नित्यम्।
 
 इति वक्ष्यति। 
-</details>
-
-<details><summary>Thibaut</summary>
-
-and this is something essentially changeful and non-intelligent (jaḍa), having its abode in the ahaṁkāra, which is itself a thing subject to change. How, on the other hand, could such agency possibly belong to the changeless 'witness' (of all change, i.e. consciousness) whose nature is pure Being? 
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10475,18 +11183,6 @@ and this is something essentially changeful and non-intelligent (jaḍa), having
 ज्ञातृत्वमजडस्य न संभवतीति भावः ।  
 कर्तृत्वादिर् नात्म-धर्मः,दृश्याधीन-सिद्धित्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it (viz., this knower-ship) is subject to modification, is non-intelligent and is seated in the knot of the evolved principle of egoity known as the ahaṅkāra. (Note 39) How can this become possible in relation to the immodifiable witnessing principle, the ātman, which is entirely made up of pure intelligence?
-
-> **Note 39:** Ahaṅkāra forms the third of the twenty-four material principles that go to make up the objective world according to the Sāṅkhyas. The Puruṣa or the soul is the twenty-fifth principle, differing from all the material principles on account of its intelligent character. The notion of egoity is here held to be due to the association of this intelligent principle with matter or Prakṛti. Primordial Prakṛti is held to give rise to the Mahat or the 'Great Principle' which is also known as Buddhi, perhaps for the reason that the cognisability of the external world by the Puruṣa is due to it. Out of this Mahat is evolved the principle known as Ahaṅkāra, which is a kind of 'mind-stuff' responsible for our sense of egoity and for the production of the senses and the mind, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि विक्रियात्मक, जड़, विकारी द्रव्य अहङ्कार ग्रन्थि में स्थित है, अविकृत साक्षिस्वरूप चिन्मात्र आत्मा में ऐसी विकृत ज्ञातृता कैसे सम्भव है? (अर्थात् विकारी अहङ्कार ग्रन्थि में स्थित ज्ञातृता अनात्म है, इसलिए वह भ्रान्त और अप्रामाणिक है। अनुभूति आत्म स्वरूप है अतः वही सत्य और प्रामाणिक है)।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -10497,11 +11193,24 @@ And it (viz., this knower-ship) is subject to modification, is non-intelligent a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That agency cannot be an attribute of the Self  
 follows therefrom also that,  
 like colour and other qualities, agency depends, for its own proof, on seeing, i.e. consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The quality of being the subject of a predication and other such qualities do not form the attributes of the self, simply because they are, like colour and such other things, realisable by means of direct perception.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञानाधीन रूप रस आदि की प्रतीति जैसे आत्मा का धर्म नहीं है वैसे ही ज्ञानाधीन प्रतीति के विषय कर्तृत्व आदि भी आत्मा के धर्म नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10517,16 +11226,6 @@ like colour and other qualities, agency depends, for its own proof, on seeing, i
 
 य एव भेदादीनाम् अनुभूति-धर्मत्वाभावे हेतुः, तेनैवेत्य् एव-काराभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The quality of being the subject of a predication and other such qualities do not form the attributes of the self, simply because they are, like colour and such other things, realisable by means of direct perception.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञानाधीन रूप रस आदि की प्रतीति जैसे आत्मा का धर्म नहीं है वैसे ही ज्ञानाधीन प्रतीति के विषय कर्तृत्व आदि भी आत्मा के धर्म नहीं हैं।
-</details>
 </details>
 
 #### सुषुप्ति-मूर्च्छादौ
@@ -10540,9 +11239,22 @@ The quality of being the subject of a predication and other such qualities do no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the Self does not fall within the sphere (is not an object of), the idea of 'I' is proved thereby also that in deep sleep, swoon, and similar states, the idea of the 'I' is absent, while the consciousness of the Self persists. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is seen that there is self-experience, even when there is no notion of egoity, as during dreamless sleep, swoon, etc.; therefore, the self does not fall within the sphere of the notion of egoity.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सुषुप्ति, मूर्च्छा आदि अवस्थाओं में "अहं" प्रत्यय का अभाव रहने पर भी आत्मानुभूति होती है, इससे स्पष्ट है कि "अहं" प्रतीति का विषय आत्मा नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10556,16 +11268,6 @@ That the Self does not fall within the sphere (is not an object of), the idea of
 
 "नाहं खलु" इत्यादि-श्रुत्य्-उपजीवनेनाहं-प्रत्ययापाये ऽपीत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is seen that there is self-experience, even when there is no notion of egoity, as during dreamless sleep, swoon, etc.; therefore, the self does not fall within the sphere of the notion of egoity.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सुषुप्ति, मूर्च्छा आदि अवस्थाओं में "अहं" प्रत्यय का अभाव रहने पर भी आत्मानुभूति होती है, इससे स्पष्ट है कि "अहं" प्रतीति का विषय आत्मा नहीं है।
-</details>
 </details>
 
 #### कर्तृत्वे पराक्त्वादि
@@ -10577,9 +11279,22 @@ It is seen that there is self-experience, even when there is no notion of egoity
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, if the Self were admitted to be an agent and an object of the idea of 'I,' it would be difficult to avoid the conclusion that like the body it is non-intelligent, something merely outward ('being for others only, not for itself') and destitute of Selfhood. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the property of being the subject of a predication as well as the property of being the object of the notion of egoity be (both) admitted of the self, then, as in the case of the body, (which possesses both these properties), it is difficult to avoid, (in relation to the self), the resulting attribution of non-intelligence, externality, and non-self-hood, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मा में कर्तृता, अहं प्रतीति विषयता, मानने से देह की तरह जड़ता, बाह्यपदार्थता और अनात्मता आदि दोष उसमें घटित हो जावेंगे, जिन्हें उसमें से अलग करना कठिन हो जायेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10601,16 +11316,6 @@ Moreover, if the Self were admitted to be an agent and an object of the idea of 
 तद् अभावो ऽनात्मत्वम् ।  
 आदि-शब्देन क्षयित्वादिकं विवक्षितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the property of being the subject of a predication as well as the property of being the object of the notion of egoity be (both) admitted of the self, then, as in the case of the body, (which possesses both these properties), it is difficult to avoid, (in relation to the self), the resulting attribution of non-intelligence, externality, and non-self-hood, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मा में कर्तृता, अहं प्रतीति विषयता, मानने से देह की तरह जड़ता, बाह्यपदार्थता और अनात्मता आदि दोष उसमें घटित हो जावेंगे, जिन्हें उसमें से अलग करना कठिन हो जायेगा।
-</details>
 </details>
 
 ##### देहभेदः
@@ -10623,9 +11328,22 @@ If the property of being the subject of a predication as well as the property of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That from the body, which is the object of the idea of 'I,' and known to be an agent, there is different that Self which enjoys the results of the body's actions, viz. the heavenly word, and so on, is acknowledged by all who admit the validity of the instruments of knowledge; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is, indeed, well-known among those who follow the well-established criteria of truth, that the self, which is the enjoyer of Svarga and other similar fruits of the actions of the body, is different from the body, which falls within the sphere of the notion of egoity, and is generally well known to be the subject of predications.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अहं बुद्धि के विषय, कर्ता रूप से प्रसिद्ध देह से उसकी क्रियाओं के फलस्वरूप प्राप्त होने वाले स्वर्गादि फलों के भोक्ता आत्मा का जो भेद है, उसे प्रमाण ज्ञाता लोग जानते ही हैं;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10642,16 +11360,6 @@ That from the body, which is the object of the idea of 'I,' and known to be an a
 
 अनात्मनः अहङ्कारस्य कर्तृत्वे कथम् आत्मनः संसार-भोक्तृत्वम् इति च शङ्का शरीर-प्रतिबन्द्या निरस्ता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is, indeed, well-known among those who follow the well-established criteria of truth, that the self, which is the enjoyer of Svarga and other similar fruits of the actions of the body, is different from the body, which falls within the sphere of the notion of egoity, and is generally well known to be the subject of predications.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अहं बुद्धि के विषय, कर्ता रूप से प्रसिद्ध देह से उसकी क्रियाओं के फलस्वरूप प्राप्त होने वाले स्वर्गादि फलों के भोक्ता आत्मा का जो भेद है, उसे प्रमाण ज्ञाता लोग जानते ही हैं;
-</details>
 </details>
 
 #### निगमनम्
@@ -10664,9 +11372,22 @@ It is, indeed, well-known among those who follow the well-established criteria o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 analogously, therefore, we must admit that different from the knower whom we understand by the term 'I,' is the 'witnessing' inward Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And, similarly, it has to be understood that the internal self, the witness, is altogether different from the knower, which is the thing 'I'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी प्रकार "अहं" अर्थात् ज्ञाता (अहङ्कार) से भी विलक्षण, साक्षी प्रत्यगात्मा (जीव) है, ऐसा जानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10689,16 +11410,6 @@ analogously, therefore, we must admit that different from the knower whom we und
 
 अतः प्रामाणिका-प्रामाणिक-विभागाभावेनाहं-प्रत्यय-गोचरत्व-मात्रम् एवानात्मत्व-साधकम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And, similarly, it has to be understood that the internal self, the witness, is altogether different from the knower, which is the thing 'I'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी प्रकार "अहं" अर्थात् ज्ञाता (अहङ्कार) से भी विलक्षण, साक्षी प्रत्यगात्मा (जीव) है, ऐसा जानना चाहिए।
-</details>
 </details>
 
 
@@ -10713,9 +11424,22 @@ And, similarly, it has to be understood that the internal self, the witness, is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The non-intelligent ahaṁkāra thus merely serves to manifest the nature of non-changing consciousness, and it effects this by being its abode; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus the principle of egoity, which, though non-intelligent, reveals the self to be the same as the immodifiable experience, does reveal it as constituting its own basis.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार अविकृत अनुभव के स्वरूप का अभिव्यञ्जक अहङ्कार स्वयं जड़ होते हुए भी, अपने आश्रय से उस अनुभव को अभिव्यक्त करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10733,16 +11457,6 @@ The non-intelligent ahaṁkāra thus merely serves to manifest the nature of non
 
 अभिव्यञ्जकत्व-प्रयुक्तो ऽयमहङ्कारस्य संविद्-आश्रय-भाव इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus the principle of egoity, which, though non-intelligent, reveals the self to be the same as the immodifiable experience, does reveal it as constituting its own basis.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार अविकृत अनुभव के स्वरूप का अभिव्यञ्जक अहङ्कार स्वयं जड़ होते हुए भी, अपने आश्रय से उस अनुभव को अभिव्यक्त करता है।
-</details>
 </details>
 
 
@@ -10754,9 +11468,22 @@ Thus the principle of egoity, which, though non-intelligent, reveals the self to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for it is the proper quality of manifesting agents to manifest the objects manifested, in so far as the latter abide in them. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The nature of revealers is to reveal the revealed, as though they (i.e., the revealed things) were within themselves (i.e., the revealers).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अभिव्यङ्ग्य वस्तु को आत्मस्वरूप से अभिव्यञ्जित करना ही अभिव्यञ्जक का स्वभाव होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10772,16 +11499,6 @@ for it is the proper quality of manifesting agents to manifest the objects manif
 
 क्कचित् प्रमाण-बाधश् चेत्, न तथेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The nature of revealers is to reveal the revealed, as though they (i.e., the revealed things) were within themselves (i.e., the revealers).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अभिव्यङ्ग्य वस्तु को आत्मस्वरूप से अभिव्यञ्जित करना ही अभिव्यञ्जक का स्वभाव होता है।
-</details>
 </details>
 
 
@@ -10793,9 +11510,22 @@ The nature of revealers is to reveal the revealed, as though they (i.e., the rev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A mirror, e.g., or a sheet of water, or a certain mass of matter, manifests a face or the disc of the moon (reflected in the mirror or water) or the generic character of a cow (impressed on the mass of matter) in so far as all those things abide in them.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, a mirror, a sheet of water, a mass of matter, etc., (respectively) reveal a face, the orb of the moon, and the outline of a cow, etc., as though these were (actually) within them.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दर्पण, जल आदि मुख, चन्द्र आदि को आत्मस्थ रूप से ही अभिव्यक्त करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10810,16 +11540,6 @@ A mirror, e.g., or a sheet of water, or a certain mass of matter, manifests a fa
 आत्मस्थतया ऽभिव्यञ्जनं न दर्पणत्व-प्रयुक्तम्, न च प्रतिबिम्बत्व-प्रयुक्तम्, अभिव्यञ्जकत्व-मात्र-प्रयुक्तम् इति दर्शयितुं खण्डादि-ग्रहणम् ।  
 आदि-शब्देन मुण्डादि(?) ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, a mirror, a sheet of water, a mass of matter, etc., (respectively) reveal a face, the orb of the moon, and the outline of a cow, etc., as though these were (actually) within them.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दर्पण, जल आदि मुख, चन्द्र आदि को आत्मस्थ रूप से ही अभिव्यक्त करते हैं।
-</details>
 </details>
 
 
@@ -10830,9 +11550,22 @@ Indeed, a mirror, a sheet of water, a mass of matter, etc., (respectively) revea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --In this way, then, there arises the erroneous view that finds expression in the judgment 'I know.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The illusion 'I know' is due to this same fact.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "मैं जानता हूँ" ऐसी प्रतीति भी व्यङ्ग्यव्यञ्जक भाव कृत भ्रममात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10843,16 +11576,6 @@ Indeed, a mirror, a sheet of water, a mass of matter, etc., (respectively) revea
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एवं व्यङ्क्तृव्यङ्गय-भाव-कृतो ज्ञातृत्वावभासः संविद इत्य् आह तत्-कृत इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The illusion 'I know' is due to this same fact.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "मैं जानता हूँ" ऐसी प्रतीति भी व्यङ्ग्यव्यञ्जक भाव कृत भ्रममात्र है।
 </details>
 </details>
 
@@ -10869,9 +11592,22 @@ The illusion 'I know' is due to this same fact.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Nor must you, in the way of objection, raise the question how self-luminous consciousness is to be manifested by the non-intelligent ahaṁkāra, which rather is itself manifested by consciousness; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Do not ask how experience, which is self-luminous, can be revealed by the non-intelligent principle of egoity, which is itself revealed by that (experience);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं प्रकाश अनुभूति अपने अभिव्यङ्ग्य जड़ रूप अहङ्कार से कैसे अभिव्यञ्जित हो सकती है? ऐसा संशय नहीं करना चाहिए क्योंकि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10885,16 +11621,6 @@ The illusion 'I know' is due to this same fact.
 स्व-प्रकाशस्य वस्तुनो ऽभिव्यङ्गयत्वं चायुक्तम्;  
 संविद्-अभिव्यङ्ग्यस्य च विशेषेण तद् अभिव्यञ्जकत्वम् अयुक्तम् इतीमामाशङ्कां स्वयम् एवोत्थाप्य प्रतिक्षिपति स्वप्रकाशाया इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Do not ask how experience, which is self-luminous, can be revealed by the non-intelligent principle of egoity, which is itself revealed by that (experience);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं प्रकाश अनुभूति अपने अभिव्यङ्ग्य जड़ रूप अहङ्कार से कैसे अभिव्यञ्जित हो सकती है? ऐसा संशय नहीं करना चाहिए क्योंकि—
-</details>
 </details>
 
 
@@ -10905,9 +11631,22 @@ Do not ask how experience, which is self-luminous, can be revealed by the non-in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for we observe that the surface of the hand, which itself is manifested by the rays of sunlight falling on it, at the same time manifests those rays. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+surely, it is seen that the palm of the hand, which is revealed by a beam of the sun's rays, itself reveals them (at the same time).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूर्य किरणों से अभिव्यङ्ग्य करतल की अभिव्यञ्जकता देखी जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10918,16 +11657,6 @@ for we observe that the surface of the hand, which itself is manifested by the r
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 कुत इत्यत्राह रविकरेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-surely, it is seen that the palm of the hand, which is revealed by a beam of the sun's rays, itself reveals them (at the same time).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूर्य किरणों से अभिव्यङ्ग्य करतल की अभिव्यञ्जकता देखी जाती है।
 </details>
 </details>
 
@@ -10940,9 +11669,22 @@ surely, it is seen that the palm of the hand, which is revealed by a beam of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is clearly seen in the case of rays passing through the interstices of network; the light of those rays is intensified by the hand on which they fall, and which at the same time is itself manifested by the rays.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the rays of the sun passing through the holes of a window are frequently seen to become more brilliant by means of (their contact with) the palm of the hand, which is (itself) revealed by them.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+खिड़की के छिद्रों से आने वाली सूर्य किरणों से करतल प्रकाशित होता है, उस करतल से वे किरणें और अधिक प्रकाशित होती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -10954,16 +11696,6 @@ This is clearly seen in the case of rays passing through the interstices of netw
 
 कर-तलस्य किरणाभिव्यञ्जकत्वं क्व दृष्टम् इत्य् अत्राह जालकेति ।  
 एवं ज्ञातृत्वस्यापारमार्थिकत्वम् उक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the rays of the sun passing through the holes of a window are frequently seen to become more brilliant by means of (their contact with) the palm of the hand, which is (itself) revealed by them.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-खिड़की के छिद्रों से आने वाली सूर्य किरणों से करतल प्रकाशित होता है, उस करतल से वे किरणें और अधिक प्रकाशित होती हैं।
 </details>
 </details>
 
@@ -10978,9 +11710,22 @@ Indeed, the rays of the sun passing through the holes of a window are frequently
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus appears that the 'knowing agent,' who is denoted by the 'I,' in the judgment 'I know,' constitutes no real attribute of the Self, the nature of which is pure intelligence. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the cognition 'I know', for whatever reason, this knower, which is the thing 'I', forms no real attribute of the self, which is pure intelligence; for that same reason, it (viz., the thing 'I') does not find its way into the states of dreamless sleep and final release.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मैं जानता हूँ" इस प्रतीति का ज्ञाता "अहं" आत्मा का स्वाभाविक धर्म नहीं है, इसलिए सुषुप्ति और मुक्ति में वह सम्बद्ध नहीं रहता;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -11011,16 +11756,6 @@ It thus appears that the 'knowing agent,' who is denoted by the 'I,' in the judg
 "अहङ्कार-विमूढात्मा कर्त्ताऽहमिति मन्यते" इति तस्य भ्रान्ति-सिद्धत्वम् उच्यते ।  
 हि शब्दः श्रुति-स्मृति-प्रसिद्धि-द्योतनार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the cognition 'I know', for whatever reason, this knower, which is the thing 'I', forms no real attribute of the self, which is pure intelligence; for that same reason, it (viz., the thing 'I') does not find its way into the states of dreamless sleep and final release.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मैं जानता हूँ" इस प्रतीति का ज्ञाता "अहं" आत्मा का स्वाभाविक धर्म नहीं है, इसलिए सुषुप्ति और मुक्ति में वह सम्बद्ध नहीं रहता;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -11031,17 +11766,14 @@ In the cognition 'I know', for whatever reason, this knower, which is the thing 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is also the reason why the consciousness of Egoity does not persist in the states of deep sleep and final release: in those states this special form of consciousness passes away, and the Self appears in its true nature, i.e. as pure consciousness. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र ह्यहमर्थोल्लेखविगमेन स्वाभाविकानुभवमात्ररूपेणाऽत्माऽवभासते। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, here (in these states), by reason of the cessation of the super-imposition of the thing 'I', the self shines forth altogether in the form of pure and natural experience.
 </details>
@@ -11049,6 +11781,12 @@ Indeed, here (in these states), by reason of the cessation of the super-impositi
 <details><summary>ललित-कृष्णः</summary>
 
 उन परिस्थितियों में "अहं" प्रतीति नहीं रहती, आत्मा केवल स्वभाव सिद्ध अनुभव के रूप में स्वयं प्रकाशित रहता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र ह्यहमर्थोल्लेखविगमेन स्वाभाविकानुभवमात्ररूपेणाऽत्माऽवभासते। 
 </details>
 </details>
 
@@ -11060,9 +11798,22 @@ Indeed, here (in these states), by reason of the cessation of the super-impositi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence a person who has risen from deep, dreamless sleep reflects, 'Just now I was unconscious of myself.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is only in consequence of this fact that one who has risen from deep sleep observes sometimes 'I did not know even myself'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए प्रगाढ़ निद्रा से उठा हुआ व्यक्ति कभी "मैं अपने को भी नहीं जानता" ऐसा परामर्श (सन्देहात्मक विचार) करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -11083,25 +11834,18 @@ Hence a person who has risen from deep, dreamless sleep reflects, 'Just now I wa
 
 तस्मात् अन्गिमत्त्वाद् एव हि धूमोद्गम इतिवत् उत्पत्तौ हेतुत्वम् अपेक्ष्य अत एवेत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is only in consequence of this fact that one who has risen from deep sleep observes sometimes 'I did not know even myself'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए प्रगाढ़ निद्रा से उठा हुआ व्यक्ति कभी "मैं अपने को भी नहीं जानता" ऐसा परामर्श (सन्देहात्मक विचार) करता है।
-</details>
 </details>
 
 ### सङ्ग्रहः
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Summing up of the pūrvapaksha view.
+</details>
 </details>
 </details>
 
@@ -11116,9 +11860,22 @@ Summing up of the pūrvapaksha view.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the outcome of all this, we sum up our view as follows.--Eternal, absolutely non-changing consciousness, whose nature is pure non-differenced intelligence, free from all distinction whatever, owing to error illusorily manifests itself (vivarttate) as broken up into manifold distinctions – knowing subjects, objects of knowledge, acts of knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, consciousness alone, which, in reality, is destitute of all distinctions and alternations, which is destitute of attributes and is pure intelligence, which is homogeneous and eternally unchangeable, manifests itself, through illusion, as wonderfully and variedly manifold in the forms of the knower, the known, and knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि सब प्रकार की भेद कल्पनाओं से रहित निर्विशेष, चिन्मयमात्र एकरस, कूटस्थ नित्य संवित् (अनुभूति) ही भ्रान्तिवश ज्ञाता, ज्ञेय और ज्ञान रूप अनेक विभिन्न भेदों में विवर्तित होती है (अर्थात् स्वभाव से उसी प्रकार रहते हुए केवल रूपान्तरित होती रहती है)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -11153,16 +11910,6 @@ As the outcome of all this, we sum up our view as follows.--Eternal, absolutely 
 बुद्धम् स्वयं-प्रकाशम् ।  
 मुक्तम् परमार्थतो भेद-दर्शन-जन्मादि-रहितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, consciousness alone, which, in reality, is destitute of all distinctions and alternations, which is destitute of attributes and is pure intelligence, which is homogeneous and eternally unchangeable, manifests itself, through illusion, as wonderfully and variedly manifold in the forms of the knower, the known, and knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि सब प्रकार की भेद कल्पनाओं से रहित निर्विशेष, चिन्मयमात्र एकरस, कूटस्थ नित्य संवित् (अनुभूति) ही भ्रान्तिवश ज्ञाता, ज्ञेय और ज्ञान रूप अनेक विभिन्न भेदों में विवर्तित होती है (अर्थात् स्वभाव से उसी प्रकार रहते हुए केवल रूपान्तरित होती रहती है)।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -11176,9 +11923,22 @@ Thus, consciousness alone, which, in reality, is destitute of all distinctions a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the purpose for which we enter on the consideration of the Vedānta-texts is utterly to destroy what is the root of that error, i.e. Nescience, and thus to obtain a firm knowledge of the oneness of Brahman, whose nature is mere intelligence – free, pure, eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore (the study of) the whole of the Vedānta has to be undertaken to remove the ignorance, which is at the root of this (manifestation), so as to attain the knowledge of the oneness of the self with the Brahman who is, by nature, eternal, pure, self-luminous and free.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त अनुभूति विवर्त्त की मूल कारण अविद्या की निवृत्ति के लिए ही, नित्य-शुद्ध बुद्ध मुक्त स्वभाव ब्रह्मात्मा के अद्वैत ज्ञान को बतलाने के लिए समस्त वेदान्त वाक्य प्रयास करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -11199,16 +11959,6 @@ And the purpose for which we enter on the consideration of the Vedānta-texts is
 अतो बन्धस्य मिथ्यात्वेन ज्ञान-मात्र-निवर्त्यत्वात् ज्ञान-प्रधानस्य शास्त्रस्य कर्म-विचारो न पूर्व-वृत्त इत्य् उक्तं भवतीति वैषम्यम् ।
 
 उपाय आत्मैकत्व-विज्ञानम्, उपेयं निर्विशेष-चिन्-मात्रं ब्रह्म, निवर्त्यं च मिथ्याभूतम् इति त्रयं कर्म-विचारस्यानपेक्षितत्वाय पूर्वं विस्तरेणोपपादितं निगमन-ग्रन्थे संक्षिप्तं भवति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore (the study of) the whole of the Vedānta has to be undertaken to remove the ignorance, which is at the root of this (manifestation), so as to attain the knowledge of the oneness of the self with the Brahman who is, by nature, eternal, pure, self-luminous and free.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त अनुभूति विवर्त्त की मूल कारण अविद्या की निवृत्ति के लिए ही, नित्य-शुद्ध बुद्ध मुक्त स्वभाव ब्रह्मात्मा के अद्वैत ज्ञान को बतलाने के लिए समस्त वेदान्त वाक्य प्रयास करते हैं।
 </details>
 </details>
 

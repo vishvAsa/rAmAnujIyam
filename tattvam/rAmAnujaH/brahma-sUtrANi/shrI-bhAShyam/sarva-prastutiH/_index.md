@@ -18,13 +18,13 @@ Source: [व्२ - समन्वयाधिकरणम्](https://archive
 Source: [TW](https://archive.org/details/nYWi_sri-bhashyam-of-ramanujacharya-vedanta-sutra-with-shruta-prakashika-tattva-comme/page/n19/mode/2up)
 
 Thibaut (English): [Archive.org](https://archive.org/details/vedntasutrastr03badauoft)  
-Ranga-Varadau (English, M. Rangacharya & M. B. Varadaraja Aiyangar, 3 Vols., The Educational Publishing Co., Madras, 1961–1965): [Archive.org (3 Vols.)](https://archive.org/details/sri_bhashya_english_translation_by_m_rangacharya_mb_varadaraja_aiyangar_1899)  
+रङ्ग-वरदौ (En) — M. Rangacharya & M. B. Varadaraja Aiyangar, 3 Vols., The Educational Publishing Co., Madras, 1961–1965: [Archive.org (3 Vols.)](https://archive.org/details/sri_bhashya_english_translation_by_m_rangacharya_mb_varadaraja_aiyangar_1899)  
 ललित-कृष्णः (हिन्दी-अनुवादः, स्वामी ललितकृष्ण गोस्वामी महाराज, भगवानदास मुन्नीलाल, बाँदा, वि.सं. २०३० / १९७३–७४): [भाग १ (Archive.org)](https://archive.org/details/SriBhasyaHindi01), [भाग २ (Archive.org)](https://archive.org/details/SriBhasyaHindi02)
 </details>
 
 <details><summary>लुप्त-पृष्ठानि</summary>
 
-- **Ranga-Varadau — Vol. III, pp. 73–80**  
+- **रङ्ग-वरदौ (En) — Vol. III, pp. 73–80**  
   - **Book:** *The Vedānta-Sūtras with the Śrī-Bhāṣya of Rāmānujācārya*, translated into English by M. Rangacharya & M. B. Varadaraja Aiyangar, **Vol. III**, The Educational Publishing Co., Nungambakkam, Madras-6, First Edition, December 1965.  
   - **Archive link:** [archive.org/details/sri_bhashya_english_translation_by_m_rangacharya_mb_varadaraja_aiyangar_1899](https://archive.org/details/sri_bhashya_english_translation_by_m_rangacharya_mb_varadaraja_aiyangar_1899) (`Sri Bhashya English Translation Vol 3 - M Rangacharya, MB Varadaraja Aiyangar 1965.pdf`).  
   - **Affected sections:** `2_avirodhaH/2_tarkaH/07_pashupatyadhikaraNam.md` (Adhikaraṇa 2.2.7, Sūtras 2.2.35–38) and opening of `2_avirodhaH/2_tarkaH/08_utpattyasambhavAdhikaraNam.md` (Sūtra 2.2.39, clusters 0–2; Notes 957–962).

@@ -17,9 +17,26 @@ title = "०३ समुदायाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17\. Even on the aggregate with its two causes, there is non-establishment of that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA III: SAMUDĀYĀDHIKARAṆA**
+
+**Sūtra 17. Samudāya ubhayahetuke'pi tadaprāptiḥ (191)**
+
+Although (the state of being) the aggregate (of effects) is assumed to have two causes, its production is not appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**३. समुदायाधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,20 +53,6 @@ title = "०३ समुदायाधिकरणम्"
 समुदाय उभय-हेतुके ऽपि तद्-अप्राप्तिः ।  
 परमाणुषु चातुर्विध्यैकान्तत्वोपगम-साम्यात् सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA III: SAMUDĀYĀDHIKARAṆA**
-
-**Sūtra 17. Samudāya ubhayahetuke'pi tadaprāptiḥ (191)**
-
-Although (the state of being) the aggregate (of effects) is assumed to have two causes, its production is not appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**३. समुदायाधिकरणम्**
-</details>
 </details>
 
 ## सङ्गतिप्रदर्शनम्
@@ -61,9 +64,22 @@ Although (the state of being) the aggregate (of effects) is assumed to have two 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We so far have refuted the Vaiseshikas, who hold the doctrine of atoms constituting the general cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Vaiśeṣikas who maintain that the infinitesimal atoms form the cause of the world have (till now) been discomfited.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमाणु कारणवादियों का वैशेषिक मत निरस्त हो चुका।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -80,16 +96,6 @@ We so far have refuted the Vaiseshikas, who hold the doctrine of atoms constitut
 आर्हत-मते स्थिरत्वास्थिरत्वादिभिर् अनैकान्त्यम् अनेक-विध्यं च परमाणूनां हि स्वीकृतं,  
 न हि सर्वैर् अपि बौद्धैः परमाणु-कारणत्वम् अङ्गीकृतम् इत्य् अत्राह—
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Vaiśeṣikas who maintain that the infinitesimal atoms form the cause of the world have (till now) been discomfited.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमाणु कारणवादियों का वैशेषिक मत निरस्त हो चुका।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -100,17 +106,14 @@ The Vaiśeṣikas who maintain that the infinitesimal atoms form the cause of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the followers of Buddha also teach that the world originates from atoms, and the Sūtras therefore proceed to declare that on their view also the origination, course, and so on, of the world cannot rationally be accounted for.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सौगताश्च जगतः परमाणुकारणत्वम् अभ्युपगच्छन्तीत्यनन्तरं तन्मतेऽपि जगदुत्पत्तितद्व्यवहारादिकं नोपपद्यत इत्युच्यते ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Saugatas (or Buddhists) also admit that the infinitesimal atoms form the cause; therefore it is that it is (now) stated immediately afterwards that, even according to their opinion, the production of the world and the practical realisation thereof cannot be appropriately explained.
 
@@ -120,6 +123,12 @@ The Saugatas (or Buddhists) also admit that the infinitesimal atoms form the cau
 <details><summary>ललित-कृष्णः</summary>
 
 अब सौगत (बौद्ध) भी परमाणु कारणवाद को जगत् की सृष्टि के लिए स्वीकारते हैं, उनके मतानुसार भी जगत् की उत्पत्ति आदि का व्यवहार उपपन्न नहीं हो सकता, इत्यादि का प्रतिपादन करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सौगताश्च जगतः परमाणुकारणत्वम् अभ्युपगच्छन्तीत्यनन्तरं तन्मतेऽपि जगदुत्पत्तितद्व्यवहारादिकं नोपपद्यत इत्युच्यते ॥
 </details>
 </details>
 
@@ -138,9 +147,24 @@ The Saugatas (or Buddhists) also admit that the infinitesimal atoms form the cau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 These Bauddhas belong to four different classes. Some of them hold that all outward things, which are either elements (bhūta) or elemental (bhautika), and all inward things which are either mind (kitta) or mental (kaitta),--all these things consisting of aggregates of the atoms of earth, water, fire and air – are proved by means of Perception as well as Inference. Others hold that all external things, earth, and so on, are only to be inferred from ideas (vijñāna). Others again teach that the only reality are ideas to which no outward things correspond; the (so-called) outward things are like the things seen in dreams. The three schools mentioned agree in holding that the things admitted by them have a momentary existence only, and do not allow that, in addition to the things mentioned, viz. elements and elemental things, mind and mental things, there are certain further independent entities such as ether, Self, and so on.--Others finally assert a universal void, i.e. the non-reality of everything.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+These (Buddhists) are divided into four schools. Some of them (i.e., the Vaibhāṣikas) admit the external things which consist of the elements and the products of those elements, and which have all of them the nature of an aggregate constituted by infinitesimal atoms belonging to the elements, earth, water, fire and air, as also the internal things consisting of the unceasing flow of consciousness, love and hatred; (they hold) that these are all established by perception and inference. Others, however, (i.e., the Sautrāntikas) are of opinion that all the external things consisting of the earth etc. are capable of being inferred by means of the understanding. Others, again, (i.e., the Yogāchāras) hold that the understanding without (any) external objects is alone the real entity, while all the external objects resemble the objects perceived in dreams. All these three schools also hold that the reality accepted by them is momentary in nature; they do not accept, at least, even as they are in essence, the self, the element of the ether etc., which are all above and beyond the abovementioned elements, the mind and the modifications of the mind. There are others still (i.e., the Mādhyamikas) who uphold the nothingness of all things.
+
+> **Note 909:** The division of Buddhist philosophy into four schools is possibly for the sake of facilitating analysis and argument. The Vaibhāṣikas are said to be followers of the Vibhāṣā, an ancient commentary on the philosophical teachings of the Buddha known as the Abhidhamma. They are realists. The Sautrāntikas are said to go back to the Sūtras or the Sutta. They are representationists holding that only a part of reality is perceived and that the rest has to be inferred. The Yogāchāras are idealists: they evidently derive their name from their association with yoga practices. The Mādhyamikas claim to hold a middle position in various ways. But they are extreme nihilists. All the schools analyse the world into five skandhas (or aggregates or groups). The rūpaskandha comprises the physical elements (except the ākāśa which is not recognised as an element by the Buddhists) and the sense organs. That of vijñāna is the stream of consciousness which seizes knowledge and the idea of the ego superimposed thereon. Pleasure, pain and indifference resulting from likable, hateful and neutral experiences constitute the vedanā-skandha. The saṁjñā (i.e., name or symbol) collection is taken to refer to judgements. Finally, we have the collection of innate impressions and tendencies (saṁskāras), that consist of attachment, aversion and delusion. Of the five skandhas, that of rūpa is external. Of the rest, that of vijñāna refers to mind and the others are mental products according to Bhāskara. Vāchaspati refers to another view that the rūpa-skandha is a mental product. Rāmānuja places the phrase, "chitta-chaitta-rūpān, consisting of the flow of consciousness and its products," between 'bāhyān' (external things) and 'ābhyantarān' (internal things), so as to qualify both, if necessary, or the latter alone.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे बौद्ध चार संप्रदायों में विभक्त हैं, उनमें से एक— पार्थिव, जलीय, तेजस और वायवीय परमाणुओं की समष्टि को भूत (पृथ्वी आदि) और भौतिक (घट-पट आदि) तथा चित्त और चैतसिक (चित्तगत सुखदुःखादि) रूप से बाह्य और आभ्यंतर पदार्थ मानते हैं, ये लोग प्रत्यक्ष और अनुमान के आधार पर ऐसा मानते हैं। दूसरे— पृथ्वी आदि समस्त बाह्य पदार्थों को बुद्धि अनुमेय बतलाते हैं, प्रत्यक्ष सिद्ध नहीं मानते। तीसरे— विज्ञान (बुद्धि वृत्ति) को ही एकमात्र सत्य मानते हैं, बाह्य पदार्थों को स्वप्न की तरह काल्पनिक मानते हैं। ये तीनों ही अपने स्वीकृत पदार्थों को क्षणिक मानते हैं। इन भूत-भौतिक-चित्त-चैतसिक पदार्थों के अतिरिक्त, आत्मा और आकाश आदि का स्वरूपतः अस्तित्व नहीं मानते। चौथे— सब कुछ शून्य ही बतलाते हैं [अर्थात् शून्य ही एकमात्र सत्य, और सब कुछ मिथ्या है]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -188,18 +212,6 @@ These Bauddhas belong to four different classes. Some of them hold that all outw
 रूप-स्कन्ध-व्यतिरिक्त-स्कन्ध-चतुष्टयं चित्त-चैत्तान्तर्गतम् इति भास्कर-भाष्ये, तद् इदम् आह—**रूपांश् चाभ्यन्तरान् अर्थान्** इति ।  
 **अन्ये त्व्** इति—पृथिव्य्-आदि-विषय-ज्ञानेन तत्-तद्-विषयानुमानम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-These (Buddhists) are divided into four schools. Some of them (i.e., the Vaibhāṣikas) admit the external things which consist of the elements and the products of those elements, and which have all of them the nature of an aggregate constituted by infinitesimal atoms belonging to the elements, earth, water, fire and air, as also the internal things consisting of the unceasing flow of consciousness, love and hatred; (they hold) that these are all established by perception and inference. Others, however, (i.e., the Sautrāntikas) are of opinion that all the external things consisting of the earth etc. are capable of being inferred by means of the understanding. Others, again, (i.e., the Yogāchāras) hold that the understanding without (any) external objects is alone the real entity, while all the external objects resemble the objects perceived in dreams. All these three schools also hold that the reality accepted by them is momentary in nature; they do not accept, at least, even as they are in essence, the self, the element of the ether etc., which are all above and beyond the abovementioned elements, the mind and the modifications of the mind. There are others still (i.e., the Mādhyamikas) who uphold the nothingness of all things.
-
-> **Note 909:** The division of Buddhist philosophy into four schools is possibly for the sake of facilitating analysis and argument. The Vaibhāṣikas are said to be followers of the Vibhāṣā, an ancient commentary on the philosophical teachings of the Buddha known as the Abhidhamma. They are realists. The Sautrāntikas are said to go back to the Sūtras or the Sutta. They are representationists holding that only a part of reality is perceived and that the rest has to be inferred. The Yogāchāras are idealists: they evidently derive their name from their association with yoga practices. The Mādhyamikas claim to hold a middle position in various ways. But they are extreme nihilists. All the schools analyse the world into five skandhas (or aggregates or groups). The rūpaskandha comprises the physical elements (except the ākāśa which is not recognised as an element by the Buddhists) and the sense organs. That of vijñāna is the stream of consciousness which seizes knowledge and the idea of the ego superimposed thereon. Pleasure, pain and indifference resulting from likable, hateful and neutral experiences constitute the vedanā-skandha. The saṁjñā (i.e., name or symbol) collection is taken to refer to judgements. Finally, we have the collection of innate impressions and tendencies (saṁskāras), that consist of attachment, aversion and delusion. Of the five skandhas, that of rūpa is external. Of the rest, that of vijñāna refers to mind and the others are mental products according to Bhāskara. Vāchaspati refers to another view that the rūpa-skandha is a mental product. Rāmānuja places the phrase, "chitta-chaitta-rūpān, consisting of the flow of consciousness and its products," between 'bāhyān' (external things) and 'ābhyantarān' (internal things), so as to qualify both, if necessary, or the latter alone.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे बौद्ध चार संप्रदायों में विभक्त हैं, उनमें से एक— पार्थिव, जलीय, तेजस और वायवीय परमाणुओं की समष्टि को भूत (पृथ्वी आदि) और भौतिक (घट-पट आदि) तथा चित्त और चैतसिक (चित्तगत सुखदुःखादि) रूप से बाह्य और आभ्यंतर पदार्थ मानते हैं, ये लोग प्रत्यक्ष और अनुमान के आधार पर ऐसा मानते हैं। दूसरे— पृथ्वी आदि समस्त बाह्य पदार्थों को बुद्धि अनुमेय बतलाते हैं, प्रत्यक्ष सिद्ध नहीं मानते। तीसरे— विज्ञान (बुद्धि वृत्ति) को ही एकमात्र सत्य मानते हैं, बाह्य पदार्थों को स्वप्न की तरह काल्पनिक मानते हैं। ये तीनों ही अपने स्वीकृत पदार्थों को क्षणिक मानते हैं। इन भूत-भौतिक-चित्त-चैतसिक पदार्थों के अतिरिक्त, आत्मा और आकाश आदि का स्वरूपतः अस्तित्व नहीं मानते। चौथे— सब कुछ शून्य ही बतलाते हैं [अर्थात् शून्य ही एकमात्र सत्य, और सब कुछ मिथ्या है]।
-</details>
 </details>
 
 ## वैभाषिक-सौत्रान्तिकबौद्धयोर्निरासः
@@ -213,17 +225,14 @@ These (Buddhists) are divided into four schools. Some of them (i.e., the Vaibhā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras at first dispose of the theory of those who acknowledge the real existence of external things.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र ये बाह्यार्थास्तित्ववादिनः, ते तावन्निरस्यन्ते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Of these, those who maintain the reality of external objects, (i.e., the Vaibhāṣikas and Sautrāntikas)—they are surely contradicted (at first).
 </details>
@@ -231,6 +240,12 @@ Of these, those who maintain the reality of external objects, (i.e., the Vaibhā
 <details><summary>ललित-कृष्णः</summary>
 
 इनमें बाह्यार्थास्तित्ववादी निरस्त किए जाते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र ये बाह्यार्थास्तित्ववादिनः, ते तावन्निरस्यन्ते ।
 </details>
 </details>
 
@@ -246,9 +261,22 @@ Of these, those who maintain the reality of external objects, (i.e., the Vaibhā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Their opinion is as follows. The atoms of earth which possess the qualities of colour, taste, touch and smell; the atoms of water which possess the qualities of colour, taste and touch; the atoms of fire which possess the qualities of colour and touch; and the atoms of air which possess the quality of touch only, combine so as to constitute earth, water, fire and air; and out of the latter there originate the aggregates called bodies, sense-organs, and objects of sense-organs. And that flow of ideas, which assumes the form of the imagination of an apprehending agent abiding within the body, is what constitutes the so-called Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And they are of the following opinion. The earthly infinitesimal atoms possess the characteristics of colour, taste and touch; the fiery ones again possess the characteristics of colour and touch; and the airy ones possess the characteristic of touch. All these are brought together into masses in the forms of the earth, water, fire and air: out of these elements of earth etc., also are produced the aggregates known as the body, the sensory organs and the objective forms. And this being so, it is merely the unceasing flow of consciousness which exists inside the body and is overpowered by egotism as the knower that stands in the position of the Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे कहते हैं कि— रूप-रस-स्पर्श और गंध, ये चार गुण पार्थिव परमाणुओं के; रूप-रस और स्पर्श ये तीन गुण जलीय परमाणुओं के; रूप और स्पर्श ये दो गुण तैजस परमाणुओं के; स्पर्शमात्र वायवीय परमाणुओं के स्वाभाविक गुण हैं। ये चारों पृथ्वी आदि चार स्थूल आकारों में एकत्र होते हैं, तब इनके सम्मिलन से शरीर, इन्द्रिय, और इन्द्रियों के विषय रूप संघात होते हैं। शरीर का अन्तर्वर्ती जो ज्ञातृत्वाभिमानी विज्ञान संतान (बुद्धि का वृत्ति प्रवाह) है, वही आत्मा है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -261,16 +289,6 @@ Their opinion is as follows. The atoms of earth which possess the qualities of c
 **तत्र चे**ति ।  
 अहं जानामीति ग्राहकत्वेनाभिमानो ग्राहकाभिमानः, तम् आरूढ इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And they are of the following opinion. The earthly infinitesimal atoms possess the characteristics of colour, taste and touch; the fiery ones again possess the characteristics of colour and touch; and the airy ones possess the characteristic of touch. All these are brought together into masses in the forms of the earth, water, fire and air: out of these elements of earth etc., also are produced the aggregates known as the body, the sensory organs and the objective forms. And this being so, it is merely the unceasing flow of consciousness which exists inside the body and is overpowered by egotism as the knower that stands in the position of the Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे कहते हैं कि— रूप-रस-स्पर्श और गंध, ये चार गुण पार्थिव परमाणुओं के; रूप-रस और स्पर्श ये तीन गुण जलीय परमाणुओं के; रूप और स्पर्श ये दो गुण तैजस परमाणुओं के; स्पर्शमात्र वायवीय परमाणुओं के स्वाभाविक गुण हैं। ये चारों पृथ्वी आदि चार स्थूल आकारों में एकत्र होते हैं, तब इनके सम्मिलन से शरीर, इन्द्रिय, और इन्द्रियों के विषय रूप संघात होते हैं। शरीर का अन्तर्वर्ती जो ज्ञातृत्वाभिमानी विज्ञान संतान (बुद्धि का वृत्ति प्रवाह) है, वही आत्मा है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -280,17 +298,14 @@ And they are of the following opinion. The earthly infinitesimal atoms possess t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the agencies enumerated there rests the entire empiric world.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत एव सर्वो लौकिको व्यवहारः प्रवर्तते – इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Out of this alone does every practical realization in the world take place.
 </details>
@@ -298,6 +313,12 @@ Out of this alone does every practical realization in the world take place.
 <details><summary>ललित-कृष्णः</summary>
 
 उसी से सारे लौकिक व्यवहार संपादित होते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत एव सर्वो लौकिको व्यवहारः प्रवर्तते – इति ॥
 </details>
 </details>
 
@@ -314,9 +335,22 @@ Out of this alone does every practical realization in the world take place.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On this view the Sūtra remarks, 'Even on the aggregate with its two causes, there is non-establishment of that'. That aggregate which consists of earth and the other elements and of which the atoms are the cause; and that further aggregate which consists of bodies, sense-organs and objects, and of which the elements are the cause – on neither of these two aggregates with their twofold causes can there be proved establishment of that, i.e. can the origination of that aggregate which we call the world be rationally established.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is stated in reply to this: "Although (the state of being) the aggregate (of effects) is assumed to have two causes, its production is not (appropriate)" (Ved. Sūt. II. 2. 17). The (state of the) aggregate which has the atoms for its cause and is made up of the earth and other elements, and that (state of the) aggregate which has the earth and other elements for its cause and consists of the body, the organs of sense and the objective forms—although (the state of being) the aggregate has (thus) two causes, its production is not appropriately brought about. The meaning is that the production of the aggregate which consists of the world is not appropriately brought about.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर कथन यह है कि— दोनों प्रकार के कारणों के मानने पर भी संघात संभव नहीं है। अर्थात् परमाणुओं से उत्पन्न पृथ्वी आदि का भूतात्मक समुदाय, तथा पृथ्वी आदि भूतों से उत्पन्न भौतिक शरीर-इन्द्रिय और विषयों का समुदाय, इन दोनों को मानने पर भी जगदाकार समुदायोत्पत्ति नहीं हो सकती,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -333,16 +367,6 @@ On this view the Sūtra remarks, 'Even on the aggregate with its two causes, the
 
 **तत्-प्राप्तिः** समुदायत्व-प्राप्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is stated in reply to this: "Although (the state of being) the aggregate (of effects) is assumed to have two causes, its production is not (appropriate)" (Ved. Sūt. II. 2. 17). The (state of the) aggregate which has the atoms for its cause and is made up of the earth and other elements, and that (state of the) aggregate which has the earth and other elements for its cause and consists of the body, the organs of sense and the objective forms—although (the state of being) the aggregate has (thus) two causes, its production is not appropriately brought about. The meaning is that the production of the aggregate which consists of the world is not appropriately brought about.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर कथन यह है कि— दोनों प्रकार के कारणों के मानने पर भी संघात संभव नहीं है। अर्थात् परमाणुओं से उत्पन्न पृथ्वी आदि का भूतात्मक समुदाय, तथा पृथ्वी आदि भूतों से उत्पन्न भौतिक शरीर-इन्द्रिय और विषयों का समुदाय, इन दोनों को मानने पर भी जगदाकार समुदायोत्पत्ति नहीं हो सकती,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -358,9 +382,22 @@ It is stated in reply to this: "Although (the state of being) the aggregate (of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the atoms as well as eaith and the other elements are held to have a momentary existence only, when, we ask, do the atoms which perish within a moment, and the elements, move towards combination, and when do they combine? and when do they become the 'objects of states of consciousness'? and when do they become the abodes of the activities of appropriation, avoidance and so on (on the part of agents)? and what is the cognising Self? and with what objects does it enter into contact through the sense-organs? and which cognising Self cognises which objects, and at what time? and which Self proceeds to appropriate which objects, and at what time?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because it is admitted that the infinitesimal atoms as well as the earth and the elements are of a momentary nature. The infinitesimal atoms and the elements which are (both) momentarily destructible—when are they operated upon to form a mass, indeed, when are they brought together, when do they form objects of perceptive knowledge, when do they assume also the condition of being practically realised so as to be worthy of acceptance, rejection etc.? Who is the knowing self, and what objects of knowledge does he contact (through the senses)? Which knowing self knows which object of knowledge and when? Which knowing self accepts which thing that has already become an object of knowledge, and when?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि— परमाणु और पृथ्वी आदि भूतों को जब क्षणिक मानते हो तो उन क्षणिक विनाशशील परमाणुओं और भूतों का संगठन कब होगा? और वे बुद्धिगम्य किस क्षण में होंगे? उनका हेय और उपादेय रूप से व्यवहार कब होगा? विज्ञानात्मा किसे कहोगे और विषय को स्पर्श करने वाला किसे कहोगे? विज्ञानात्मा किस विषय को कब ग्रहण करेगा? उस ज्ञात विषय का कौन, कब अनुभव करेगा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -385,16 +422,6 @@ If the atoms as well as eaith and the other elements are held to have a momentar
 **कदा** - न कदाचिद् इति भावः ।  
 उपपादयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because it is admitted that the infinitesimal atoms as well as the earth and the elements are of a momentary nature. The infinitesimal atoms and the elements which are (both) momentarily destructible—when are they operated upon to form a mass, indeed, when are they brought together, when do they form objects of perceptive knowledge, when do they assume also the condition of being practically realised so as to be worthy of acceptance, rejection etc.? Who is the knowing self, and what objects of knowledge does he contact (through the senses)? Which knowing self knows which object of knowledge and when? Which knowing self accepts which thing that has already become an object of knowledge, and when?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि— परमाणु और पृथ्वी आदि भूतों को जब क्षणिक मानते हो तो उन क्षणिक विनाशशील परमाणुओं और भूतों का संगठन कब होगा? और वे बुद्धिगम्य किस क्षण में होंगे? उनका हेय और उपादेय रूप से व्यवहार कब होगा? विज्ञानात्मा किसे कहोगे और विषय को स्पर्श करने वाला किसे कहोगे? विज्ञानात्मा किस विषय को कब ग्रहण करेगा? उस ज्ञात विषय का कौन, कब अनुभव करेगा?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,9 +431,22 @@ Because it is admitted that the infinitesimal atoms as well as the earth and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the sentient subject has perished, and the object of sensation has perished;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The perceiver is indeed destroyed; the thing perceived is also destroyed;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जब स्पर्श करने वाला नष्ट है, स्पर्श होने वाला नष्ट है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -418,16 +458,6 @@ For the sentient subject has perished, and the object of sensation has perished;
 
 तद् एवोपपादयति—**स्प्रष्टा हि** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The perceiver is indeed destroyed; the thing perceived is also destroyed;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जब स्पर्श करने वाला नष्ट है, स्पर्श होने वाला नष्ट है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -437,17 +467,14 @@ The perceiver is indeed destroyed; the thing perceived is also destroyed;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the cognising subject has perished, and the object cognised has perished.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा वेदिता विदितश्च नष्टः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and similarly the knower and the known are lost.
 </details>
@@ -455,6 +482,12 @@ and similarly the knower and the known are lost.
 <details><summary>ललित-कृष्णः</summary>
 
 तथा ज्ञाता और ज्ञेय आदि सभी क्षणभंगुर नष्ट हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा वेदिता विदितश्च नष्टः;
 </details>
 </details>
 
@@ -466,9 +499,22 @@ and similarly the knower and the known are lost.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And how can one subject cognise what has been apprehended through the senses of another? and how is one subject to take to itself what another subject has cognised?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(That being the case) how can one know what is perceived by another? And how can one take to oneself a thing known by another?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तब किसी दूसरे द्वारा स्पृष्ट वस्तु का कोई अन्य कैसे अनुभव कर सकेगा? तथा एक के द्वारा ज्ञात विषय को कोई दूसरा कैसे ग्रहण कर सकेगा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -486,16 +532,6 @@ And how can one subject cognise what has been apprehended through the senses of 
 
 **स्प्रष्टा ही**ति—ततः किम् इत्य् अत्राह—**कथम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(That being the case) how can one know what is perceived by another? And how can one take to oneself a thing known by another?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तब किसी दूसरे द्वारा स्पृष्ट वस्तु का कोई अन्य कैसे अनुभव कर सकेगा? तथा एक के द्वारा ज्ञात विषय को कोई दूसरा कैसे ग्रहण कर सकेगा?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -506,9 +542,22 @@ And how can one subject cognise what has been apprehended through the senses of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And should it be said that each stream of cognitions is one (whereby a kind of unity of the cognising subject is claimed to be established), yet this affords no sufficient basis for tne ordinary notions and activities of life, since the stream really is nothing different from the constituent parts of the stream (all of which are momentary and hence discrete).--That in reality the Ego constitutes the Self and is the knowing subject, we have proved previously.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although a series (of perceptions) possesses unity in nature, it is not admitted in relation to them that they possess as things in reality the character of being different entities from the members of the stream (of perceptions); on that basis there cannot result to the members of the stream (of perceptions) any kind of practical realisation or such other things. It has been stated before already that the thing 'I' is the self and that it is itself the knower.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संतान की एकता मानने पर भी संतानिभ्यों से पृथक् वस्तु न मानने से लोकव्यवहार सध नहीं सकता, क्योंकि— "अहं" अर्थ ही तो आत्मा है और वह ज्ञाता ही है, ऐसा पहले प्रतिपादन कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -535,16 +584,6 @@ And should it be said that each stream of cognitions is one (whereby a kind of u
 गर्भारम्भ-दूषणाद् अपि जगद्-आरम्भ-दूषणस्य प्राधान्येन चास्मिन् पादे प्रक्रान्तत्वात्;  
 अतः समुदाय-शब्दस्यैवम्-अर्थः प्रतिपादितः ॥ 17 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although a series (of perceptions) possesses unity in nature, it is not admitted in relation to them that they possess as things in reality the character of being different entities from the members of the stream (of perceptions); on that basis there cannot result to the members of the stream (of perceptions) any kind of practical realisation or such other things. It has been stated before already that the thing 'I' is the self and that it is itself the knower.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संतान की एकता मानने पर भी संतानिभ्यों से पृथक् वस्तु न मानने से लोकव्यवहार सध नहीं सकता, क्योंकि— "अहं" अर्थ ही तो आत्मा है और वह ज्ञाता ही है, ऐसा पहले प्रतिपादन कर चुके हैं।
-</details>
 </details>
 
 ## अविद्यादीनां मिथः कार्यकारणभावेन सङ्घातभावोपपत्तिशङ्का-तत्परिहारौ
@@ -556,9 +595,21 @@ Although a series (of perceptions) possesses unity in nature, it is not admitted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18\. If it be said that (this) is to be explained through successive causality; we say 'no,' on account of their not being the causes of aggregation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 18. Itaretarapratyayatvād upapannam iti chen na saṅghātabhāvānimittatvāt (192)**
+
+If it be said that, on the principle of the former being the cause of the latter, this (i.e., the production of the world) is appropriate, it is not so; because they (i.e., ignorance etc. mentioned by the Buddhists as successive causes) do not stand in the position of the cause to the formation of the aggregate.
+
+> **Note 910:** The Sūtra as given is claimed by the Ś.P. to follow the Vṛtti. Śaṅkara reads: Itaretarapratyayātvād iti chen notpattimātranimittatvāt. The B.P. gives another reading also. This is the same as Śaṅkara's with the difference that there is the word upapannam after pratyayatvāt and before iti.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -583,15 +634,6 @@ Although a series (of perceptions) possesses unity in nature, it is not admitted
 इतरेतर-प्रत्ययत्वाद् उपपन्नम् इति चेन् न सङ्घात-भावानिमित्तत्वात् ॥  
 अयम् एवाकृत्रिमो वृत्ति-सिद्धः पाठः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 18. Itaretarapratyayatvād upapannam iti chen na saṅghātabhāvānimittatvāt (192)**
-
-If it be said that, on the principle of the former being the cause of the latter, this (i.e., the production of the world) is appropriate, it is not so; because they (i.e., ignorance etc. mentioned by the Buddhists as successive causes) do not stand in the position of the cause to the formation of the aggregate.
-
-> **Note 910:** The Sūtra as given is claimed by the Ś.P. to follow the Vṛtti. Śaṅkara reads: Itaretarapratyayātvād iti chen notpattimātranimittatvāt. The B.P. gives another reading also. This is the same as Śaṅkara's with the difference that there is the word upapannam after pratyayatvāt and before iti.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -603,9 +645,22 @@ If it be said that, on the principle of the former being the cause of the latter
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'If it be said that through the successive causality of Nescience and so on, the formation of aggregates and other matters may be satisfactorily accounted for.' To explain. Although all the entities (acknowledged by the Bauddhas) have a merely momentary existence, yet all that is accounted for by avidyā.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be said that the formation (becoming the object of knowledge, practical realization) etc. of the aggregate are appropriate, because, among ignorance and others, the preceding one forms in order the cause of the latter one. What is said is this. No doubt all things are of a momentary nature. Nevertheless, they are appropriately called into being by ignorance itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि अविद्या आदि पदार्थों में परस्पर हेतुता है, जिससे कि संघात सद्भावादि उपपन्न हो जाते हैं। यद्यपि सारे भाव क्षणिक हैं, तथापि अविद्या द्वारा ये सब उपपन्न होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -624,16 +679,6 @@ If it be said that, on the principle of the former being the cause of the latter
 **सङ्घात-भावादिकम्** अपि—आदि-शब्देन विज्ञान-विषयत्वं व्यवहारास्पदत्वं च विवक्षितम् ।  
 अविद्यादयः के, कथं तेषाम् अन्योन्य-हेतुत्वं, तेन सङ्घात-भावोपपत्तिः कथम् इत्य् अत्राह—**एतद् उक्तं भवति** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be said that the formation (becoming the object of knowledge, practical realization) etc. of the aggregate are appropriate, because, among ignorance and others, the preceding one forms in order the cause of the latter one. What is said is this. No doubt all things are of a momentary nature. Nevertheless, they are appropriately called into being by ignorance itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि अविद्या आदि पदार्थों में परस्पर हेतुता है, जिससे कि संघात सद्भावादि उपपन्न हो जाते हैं। यद्यपि सारे भाव क्षणिक हैं, तथापि अविद्या द्वारा ये सब उपपन्न होते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -643,9 +688,22 @@ It may be said that the formation (becoming the object of knowledge, practical r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Avidyā means that conception, contrary to reality, by which permanency, and so on, are ascribed to what is momentary, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Ignorance indeed is false knowledge, and in regard to momentary things etc., it finds scope for the idea of permanence etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्षणिकता आदि में स्थिरता आदि विपरीत बुद्धि का होना ही अविद्या है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -659,16 +717,6 @@ Avidyā means that conception, contrary to reality, by which permanency, and so 
 **क्षणिकादिष्व्** इति—आदि-शब्द-द्वयं कार्यत्व-नित्यत्वादि-मिथो-विरुद्धाकार-परं,  
 क्षणिक-कार्य-दुःख-शून्य-स्वभावेषु पदार्थेषु स्थायि-नित्य-सुख-वस्तुत्व-बुद्धिर् इत्य् अर्थः;
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Ignorance indeed is false knowledge, and in regard to momentary things etc., it finds scope for the idea of permanence etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्षणिकता आदि में स्थिरता आदि विपरीत बुद्धि का होना ही अविद्या है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -678,9 +726,22 @@ Ignorance indeed is false knowledge, and in regard to momentary things etc., it 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Through avidyā there are originated desire, aversion, &c., which are comprised under the general term 'impression' (saṁskāra);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of it are produced love, hatred etc., which go by the name of mental impressions (saṁskāras).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस अविद्या से ही राग द्वेष आदि संस्कार उत्पन्न होते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -692,16 +753,6 @@ Through avidyā there are originated desire, aversion, &c., which are comprised 
 
 तस्या रागादि-हेतुत्वं स्फुटं, रागादयः संस्काराः;
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of it are produced love, hatred etc., which go by the name of mental impressions (saṁskāras).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस अविद्या से ही राग द्वेष आदि संस्कार उत्पन्न होते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -711,9 +762,22 @@ Out of it are produced love, hatred etc., which go by the name of mental impress
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and from those there springs cognition (vijñāna) which consists in the 'kindling' of mind;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of these again is produced perceptual consciousness, which has the nature of the flaming forth of the mind.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उससे चित्त का स्फुरण रूप विज्ञान पैदा होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -727,16 +791,6 @@ and from those there springs cognition (vijñāna) which consists in the 'kindli
 गर्भ-गतस्य तद्-अनन्तर-भाविनी विषय-ज्ञप्तिर् विज्ञानं,  
 तद् इदम् आह—**ततश् चित्ताभिज्वलन-रूपम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of these again is produced perceptual consciousness, which has the nature of the flaming forth of the mind.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उससे चित्त का स्फुरण रूप विज्ञान पैदा होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -746,9 +800,22 @@ Out of these again is produced perceptual consciousness, which has the nature of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 from that mind (citta) and what is of the nature of mind (caitta) and the substances possessing colour, and so on. viz. earth, water, &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of this are also produced the mind and the products of the mind known as 'names', together with the earth and the substances possessing forms.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस विज्ञान से संज्ञात्मक चित्त और चैत्तधर्मसमुदाय तथा रूपयुक्त पृथिवी आदि समुदाय होते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -763,16 +830,6 @@ from that mind (citta) and what is of the nature of mind (caitta) and the substa
 एते चित्त-चैत्त-नामाख्याः;  
 **ततश् च पृथिव्य्-आदिकं च रूपि-द्रव्यम्** इति—कालातिक्रमेण पुञ्जीभाव-सिद्धिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of this are also produced the mind and the products of the mind known as 'names', together with the earth and the substances possessing forms.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस विज्ञान से संज्ञात्मक चित्त और चैत्तधर्मसमुदाय तथा रूपयुक्त पृथिवी आदि समुदाय होते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -782,9 +839,22 @@ Out of this are also produced the mind and the products of the mind known as 'na
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From that again the six sense-organs, called 'the six abodes';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of these are produced the six senses known as the 'six seats'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उससे छः इन्द्रियाँ,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -796,16 +866,6 @@ From that again the six sense-organs, called 'the six abodes';
 
 तत इन्द्रिय-षट्क-निष्पत्तिम् आह—**तत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of these are produced the six senses known as the 'six seats'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उससे छः इन्द्रियाँ,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -815,9 +875,22 @@ Out of these are produced the six senses known as the 'six seats'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 from that the body, called 'touch' (sparśa);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of this is produced the body known as the 'touch'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्पर्शनामक देह,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -829,16 +902,6 @@ from that the body, called 'touch' (sparśa);
 
 अत्र स्पर्श-शब्दश् चैत्त-कुशल-धर्मान्तर्गत-स्पर्शाद् अर्थान्तर-परः काय-वाचित्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of this is produced the body known as the 'touch'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्पर्शनामक देह,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -848,9 +911,22 @@ Out of this is produced the body known as the 'touch'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 from that sensation (vedanā), and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence result feelings etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उससे वेदना या अनुभूति का जन्म होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -867,16 +943,6 @@ from that sensation (vedanā), and so on.
 अविद्यादिभिर् वेदनादयः, वेदनादिभिर् अविद्यादयः, आदिभिर् जन्म-जरादयस् तैर् अविद्यादय इति वा स्याद् इतरेतर-प्रत्ययत्वम्,  
 उभयथापि नार्थ-भेदः, वेदनादिषु जन्म-जरादीनाम् अन्तर्गतत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence result feelings etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उससे वेदना या अनुभूति का जन्म होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -887,17 +953,14 @@ Hence result feelings etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And from that again avidyā, and the whole series as described; so that there is an endlessly revolving cycle, in which avidyā, and so on, are in turn the causes of the links succeeding them.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ततश्च पुनरप्यविद्यादयो यथोक्ताः इत्यनादिरयमविद्यादिकाऽन्योन्यमूला चक्रपरिवृत्तिः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And hence again are produced the aforementioned ignorance etc. In this manner, this circular motion of the wheel, which begins with ignorance, and is based upon (the) mutual dependence (of these things), is without beginning.
 </details>
@@ -908,6 +971,12 @@ And hence again are produced the aforementioned ignorance etc. In this manner, t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ततश्च पुनरप्यविद्यादयो यथोक्ताः इत्यनादिरयमविद्यादिकाऽन्योन्यमूला चक्रपरिवृत्तिः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतच् च सर्वं पृथिव्य्-आदि-भूत-भौतिक-सङ्घातम् अन्तरेण नोपपद्यते।
@@ -915,9 +984,22 @@ And hence again are produced the aforementioned ignorance etc. In this manner, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now all this is not possible without those aggregates of the elements and elemental things which are called earth, and so on;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+All this again cannot come into existence in the absence of the aggregate consisting of the earth and other elements and the products of elements.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पृथ्वी आदि भूत भौतिकमय संघात के अभाव में यह चक्र सिद्ध नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -935,16 +1017,6 @@ Now all this is not possible without those aggregates of the elements and elemen
 
 **एतश् चे**ति—अविद्यादिभिः सङ्घातः, सङ्घाताद् अविद्यादिकम् इति उपलभ्यमानं चक्रकम् अविद्यादि-हेतु-भूत-सङ्घातानभ्युपगमे तु नोपपद्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All this again cannot come into existence in the absence of the aggregate consisting of the earth and other elements and the products of elements.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पृथ्वी आदि भूत भौतिकमय संघात के अभाव में यह चक्र सिद्ध नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -954,17 +1026,14 @@ All this again cannot come into existence in the absence of the aggregate consis
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thereby the rationality of the formation of those aggregates is proved.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतस्सङ्घातभावादिकमुपपन्नम् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus the formation of the aggregate is all appropriately brought about.
 
@@ -977,6 +1046,12 @@ Thus the formation of the aggregate is all appropriately brought about.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतस्सङ्घातभावादिकमुपपन्नम् – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्रोत्तरं – **न सङ्घात-भावानिमित्तत्वात्** – इति ।
@@ -984,17 +1059,14 @@ Thus the formation of the aggregate is all appropriately brought about.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the second half of the Sūtra replies 'Not so, on account of (their) not being the causes of aggregation'.-
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रोत्तरं – न सङ्घातभावानिमत्तत्वात् – इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this the reply is given: "It is not so because they (i.e., ignorance etc. mentioned by the Buddhists as successive causes) do not stand in the position of the cause to the formation of the aggregate."
 </details>
@@ -1005,6 +1077,12 @@ To this the reply is given: "It is not so because they (i.e., ignorance etc. men
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्रोत्तरं – न सङ्घातभावानिमत्तत्वात् – इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैतद् उपपद्यते – एषाम् अविद्यादीनां पृथिव्य्-आदि-भूत-भौतिक-सङ्घात-भावं प्रत्य् अनिमित्तत्वात्;
@@ -1012,17 +1090,14 @@ To this the reply is given: "It is not so because they (i.e., ignorance etc. men
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This cannot rationally be assumed, because avidyā, and so on, cannot be operative causes with regard to the aggregation of earth and the other elements and elemental things.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैतदुपपद्यते – एषामविद्यादीनां पृथिव्यादिभूतभौतिकसङ्घातभावं प्रत्यनिमित्तत्वात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This is not appropriately brought about, because the above-mentioned ignorance etc., do not stand in the position of the cause to the formation of the aggregate consisting of the earth and other elements, and the products of the elements.
 
@@ -1035,6 +1110,12 @@ This is not appropriately brought about, because the above-mentioned ignorance e
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नैतदुपपद्यते – एषामविद्यादीनां पृथिव्यादिभूतभौतिकसङ्घातभावं प्रत्यनिमित्तत्वात्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न खल्व् अस्थिरादिषु स्थिरत्वादि-बुद्ध्यात्मिका ऽविद्या  
@@ -1043,17 +1124,14 @@ This is not appropriately brought about, because the above-mentioned ignorance e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For avidyā, which consists in the view of permanency and so on, belonging to what is non-permanent, and desire, aversion and the rest, which are originated by avidyā cannot constitute the causes of (other) momentary things entering into aggregation;
 </details>
 
-<details><summary>मूलम्</summary>
-
-न खल्वस्थिरादिषु स्थिरत्वादिबुद्ध्यात्मिकाऽविद्या तन्निमित्ता रागद्वेषादयो वाऽर्थान्तरस्य क्षणिकस्य संहतिहेतुतां प्रतिपद्यन्ते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, neither the ignorance which gives rise to the idea of permanence etc., in regard to impermanent things etc., nor the love, hatred etc., which are based upon that (ignorance), attain the character of a cause in relation to the aggregation of a different thing which is momentary.
 </details>
@@ -1064,6 +1142,12 @@ Indeed, neither the ignorance which gives rise to the idea of permanence etc., i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न खल्वस्थिरादिषु स्थिरत्वादिबुद्ध्यात्मिकाऽविद्या तन्निमित्ता रागद्वेषादयो वाऽर्थान्तरस्य क्षणिकस्य संहतिहेतुतां प्रतिपद्यन्ते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शुक्तिका-रजतादि-बुद्धिर् हि न शुक्त्याद्य्-अर्थ-संहति-हेतुर् भवति;
@@ -1071,9 +1155,24 @@ Indeed, neither the ignorance which gives rise to the idea of permanence etc., i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not any more than the mistaken idea of shell-silver is the cause of the aggregation of things such as shells.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As a matter of fact, the idea of silver in the mother-of-pearl and other such ideas do not become the causes for the production of the aggregate of the mother-of-pearl or other such things.
+
+> **Note 913:** Avidyā can produce delusions, but not anything which can be practically realised. Mistaking an oyster-shell for silver does not create any silver afresh: the falsely perceived silver in the shell cannot be used for making ornaments or vessels.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सीप में जो चाँदी की प्रतीति होती है, वह कभी सीप आदि पदार्थों के संघात की हेतु नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1093,18 +1192,6 @@ not any more than the mistaken idea of shell-silver is the cause of the aggregat
 न हि शुक्तिकादौ रजतादि-भ्रमे सति शुक्तिका-द्वयं संहतं भवतीत्य् अर्थः ।  
 यद् वा न शुक्तिर् अङ्गुलीयकादि-कार्यकरी भवतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As a matter of fact, the idea of silver in the mother-of-pearl and other such ideas do not become the causes for the production of the aggregate of the mother-of-pearl or other such things.
-
-> **Note 913:** Avidyā can produce delusions, but not anything which can be practically realised. Mistaking an oyster-shell for silver does not create any silver afresh: the falsely perceived silver in the shell cannot be used for making ornaments or vessels.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सीप में जो चाँदी की प्रतीति होती है, वह कभी सीप आदि पदार्थों के संघात की हेतु नहीं हो सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1115,9 +1202,22 @@ As a matter of fact, the idea of silver in the mother-of-pearl and other such id
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, on the Bauddha doctrine, he who views a momentary thing as permanent himself perishes at the same moment; who then is the subject in whom the so-called saṁskāras. i.e. desire, aversion, and so on, originate?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, whoever has the idea of permanence in regard to whatever is momentary, he is himself destroyed then and there; therefore, there can be none in whom love etc. can take birth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक बात और भी है कि— क्षणिक पदार्थों में जिसकी स्थिरत्व बुद्धि होती है वह क्षणिक होने से उसी समय नष्ट हो जाती है, फिर राग आदि होंगे किस आधार पर?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1134,16 +1234,6 @@ Moreover, on the Bauddha doctrine, he who views a momentary thing as permanent h
 
 सूत्राभिप्रेतं सहकारि-वैकल्यम् आह—**किञ्चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, whoever has the idea of permanence in regard to whatever is momentary, he is himself destroyed then and there; therefore, there can be none in whom love etc. can take birth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक बात और भी है कि— क्षणिक पदार्थों में जिसकी स्थिरत्व बुद्धि होती है वह क्षणिक होने से उसी समय नष्ट हो जाती है, फिर राग आदि होंगे किस आधार पर?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1153,9 +1243,22 @@ Moreover, whoever has the idea of permanence in regard to whatever is momentary,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those who do not acknowledge one permanent substance constituting the abode of the saṁskāras have no right to assume the continuance of the saṁskāras.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For those who do not accept one single, permanent substance as forming the seat of mental impressions, it is not possible to postulate the persistence before consciousness of (such) innate impressions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो स्थिरतर किसी एक द्रव्य को ज्ञान संस्कार का आश्रय नहीं मानते, उनके मतानुसार ज्ञान संस्कार की जो उत्तरोत्तर अनुवृत्ति है, उसकी कल्पना होगी कैसे?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1173,16 +1276,6 @@ Those who do not acknowledge one permanent substance constituting the abode of t
 संस्कारेणेति चेत् तत्राह—**संस्काराश्रयम्** इति ।  
 संस्कारश् च तद्-आश्रयश् च नष्ट इत्य् अर्थः ॥ 18 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For those who do not accept one single, permanent substance as forming the seat of mental impressions, it is not possible to postulate the persistence before consciousness of (such) innate impressions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो स्थिरतर किसी एक द्रव्य को ज्ञान संस्कार का आश्रय नहीं मानते, उनके मतानुसार ज्ञान संस्कार की जो उत्तरोत्तर अनुवृत्ति है, उसकी कल्पना होगी कैसे?
-</details>
 </details>
 
 ## क्षणिकत्वपक्षे जगदुत्पत्तेः अनुपपत्त्या दूषणम्
@@ -1194,9 +1287,19 @@ For those who do not accept one single, permanent substance as forming the seat 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19\. And on account of the cessation of the preceding one on the origination of the subsequent one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 19. Uttarotpāde cha pūrvanirodhāt (193)**
+
+Because also the preceding (momentary) thing is destroyed when the succeeding (momentary) thing is produced (the production of the world is inappropriate).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1207,13 +1310,6 @@ For those who do not accept one single, permanent substance as forming the seat 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 उत्तरोत्पादे च पूर्व-निरोधात् ॥ 2-2-19 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 19. Uttarotpāde cha pūrvanirodhāt (193)**
-
-Because also the preceding (momentary) thing is destroyed when the succeeding (momentary) thing is produced (the production of the world is inappropriate).
 </details>
 </details>
 
@@ -1226,9 +1322,22 @@ Because also the preceding (momentary) thing is destroyed when the succeeding (m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the following reason also the origination of the world cannot be accounted for on the view of the momentariness of all existence. At the time when the subsequent momentary existence originates, the preceding momentary existence has passed away, and it cannot therefore stand in a causal relation towards the subsequent one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the theory which holds that things are momentary, the creation of the world is not appropriately brought about for the following reason also. At the time a thing is produced at a subsequent moment, that which is produced at the previous moment is lost; therefore it does not stand in the position of a cause to the thing produced at the subsequent moment.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी क्षणिक वादियों के मत से जगदुत्पत्ति संभव नहीं है कि— कार्य क्षण की उत्पत्ति के समय ही कारण क्षण तत्काल नष्ट हो जाता है, इसलिए वह परवर्ती कार्यक्षण का कारण तो कहलायेगा नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1245,16 +1354,6 @@ For the following reason also the origination of the world cannot be accounted f
 घट-क्षणस् तद्-देश-सन्तान-स्थ-घट-क्षणान्तर-हेतुर् इति चायुक्तम् ।  
 देशान्तर-नयने घट-क्षणाद् उत्पत्ति-प्रसङ्गाद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the theory which holds that things are momentary, the creation of the world is not appropriately brought about for the following reason also. At the time a thing is produced at a subsequent moment, that which is produced at the previous moment is lost; therefore it does not stand in the position of a cause to the thing produced at the subsequent moment.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी क्षणिक वादियों के मत से जगदुत्पत्ति संभव नहीं है कि— कार्य क्षण की उत्पत्ति के समय ही कारण क्षण तत्काल नष्ट हो जाता है, इसलिए वह परवर्ती कार्यक्षण का कारण तो कहलायेगा नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1264,17 +1363,14 @@ According to the theory which holds that things are momentary, the creation of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For if non-existence had causal power, anything might originate at any time at any place.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अभावस्य हेतुत्वे सर्वं सर्वत्र सर्वदोत्पद्येत;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If non-existence is taken to be the cause (of the thing produced in the second moment), all things will always be produced in all places.
 
@@ -1287,6 +1383,12 @@ If non-existence is taken to be the cause (of the thing produced in the second m
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अभावस्य हेतुत्वे सर्वं सर्वत्र सर्वदोत्पद्येत;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथ पूर्व-क्षण-वर्तित्वम् एव हेतुत्वम् इत्य् उच्यते,  
@@ -1295,17 +1397,14 @@ If non-existence is taken to be the cause (of the thing produced in the second m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let it then be said that what constitutes a cause is nothing else but existence in a previous moment.--But, if this were so, the previous momentary existence of a jar, let us say, would be the cause of all things whatever that would be met with in this threefold world in the subsequent moment-cows, buffaloes, horses, chairs, stones, &c.!--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथ पूर्वक्षणवर्तित्वमेव हेतुत्वमित्युच्यते, एवं तर्हि कश्चिदेव घटक्षणस्तदुत्तरकालभाविनां सर्वेषामेव गोमहिषाश्वकुड्यपाषाणादीनां त्रैलोक्यवर्तिनां हेतुस्स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, it may be said that the existence (of the prior thing) at a former moment is itself the cause (of the posterior thing). In such a case, any moment during which a pot has been in existence may become the cause of all the things existing in the three worlds, such as buffaloes, horses, walls, stones etc., which succeed that (pot) in point of time.
 
@@ -1318,6 +1417,12 @@ Again, it may be said that the existence (of the prior thing) at a former moment
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अथ पूर्वक्षणवर्तित्वमेव हेतुत्वमित्युच्यते, एवं तर्हि कश्चिदेव घटक्षणस्तदुत्तरकालभाविनां सर्वेषामेव गोमहिषाश्वकुड्यपाषाणादीनां त्रैलोक्यवर्तिनां हेतुस्स्यात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथैक-जातीयस्यैव पूर्व-क्षण-वर्तिनो हेतुत्वम् इष्यते,  
@@ -1326,17 +1431,14 @@ Again, it may be said that the existence (of the prior thing) at a former moment
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let us then say that a thing existing in a previous moment is the cause only of those things, existing in the subsequent moment, which belong to the same species.--But from this again it would follow that one jar existing in the previous moment would be the cause of all jars, to be met with in any place, existing in the following moment!--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथैकजातीयस्यैव पूर्वक्षणवर्तिनो हेतुत्वमिष्यते, तथापि सर्वदेशवर्तिनामुत्तरक्षणभाविनां घटानामेक एव पूर्वक्षणवर्तिघटो हेतुस्स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, it may be said that the character of being the cause (of things at a subsequent moment) appertains to the very same kind of things existent at a former moment. Under such a circumstance also, one and the same pot existent at a former moment will be the cause of all pots which are found to exist in all places and have come into existence at a subsequent moment.
 
@@ -1349,6 +1451,12 @@ Again, it may be said that the character of being the cause (of things at a subs
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अथैकजातीयस्यैव पूर्वक्षणवर्तिनो हेतुत्वमिष्यते, तथापि सर्वदेशवर्तिनामुत्तरक्षणभाविनां घटानामेक एव पूर्वक्षणवर्तिघटो हेतुस्स्यात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अथैकस्यैव हेतुर् एक इति मनुषे,  
@@ -1357,17 +1465,14 @@ Again, it may be said that the character of being the cause (of things at a subs
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Perhaps you mean to say that one thing is the cause of one subsequent thing only. But how then are we to know which thing is the cause of which one subsequent thing?--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथैकस्यैव हेतुरेक इति मनुषे तथापि कस्यैकस्य को हेतुरिति न ज्ञायते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 You may again think that one (thing) is the cause of only one (other) thing. Even then, it is not known which is the cause of which one.
 </details>
@@ -1375,6 +1480,12 @@ You may again think that one (thing) is the cause of only one (other) thing. Eve
 <details><summary>ललित-कृष्णः</summary>
 
 यदि एक क्षण को एक कार्य का ही कारण मानो, तो कौन-सा क्षण किस कार्य का कारण है, इसका निर्णय कैसे करोगे?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथैकस्यैव हेतुरेक इति मनुषे तथापि कस्यैकस्य को हेतुरिति न ज्ञायते ।
 </details>
 </details>
 
@@ -1387,9 +1498,24 @@ You may again think that one (thing) is the cause of only one (other) thing. Eve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Well then I say that the momentarily existing jar which exists in a certain place is the cause of that one subsequent momentary jar only which exists at the very same place!--Very good, then you hold that a place is something permanent! (while yet your doctrine is that there is nothing permanent).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said that with whichever place whichever pot having a momentary existence is associated, that (momentary pot) is the cause of the pot existing during the subsequent moment and solely associated with that place. Do you then attribute permanence to that place?
+
+> **Note 917:** Buddhist idealism does not accept the reality of space. But if a momentary pot associated with a momentary place is claimed to give rise to a series of momentary pots associated with momentary places derived from the first momentary place, what about a pot taken from one place to another?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि— जिस स्थान में जो घटक्षण है, वह उसी स्थान में स्थित उत्तर घटक्षण का कारण होगा, तो क्या आप उस स्थान को स्थिर मानते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1404,18 +1530,6 @@ Well then I say that the momentarily existing jar which exists in a certain plac
 **किं देशस्ये**त्यादि-भाष्यानन्तरम् इदम् अपि पदक-पर्वाभिप्रेतं यद् देश-सन्तान-स्थितो यो घटः स तद्-देश-सन्तान-सम्बन्धिन उत्तर-घट-क्षणस्य हेतुर् इति चेन् न,  
 देशान्तरं नीयमानस्य तस्याप्य् उत्तरोत्तरं देशान्तर-सम्बन्धि-सन्तान-दर्शनाद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said that with whichever place whichever pot having a momentary existence is associated, that (momentary pot) is the cause of the pot existing during the subsequent moment and solely associated with that place. Do you then attribute permanence to that place?
-
-> **Note 917:** Buddhist idealism does not accept the reality of space. But if a momentary pot associated with a momentary place is claimed to give rise to a series of momentary pots associated with momentary places derived from the first momentary place, what about a pot taken from one place to another?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि— जिस स्थान में जो घटक्षण है, वह उसी स्थान में स्थित उत्तर घटक्षण का कारण होगा, तो क्या आप उस स्थान को स्थिर मानते हैं?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1425,9 +1539,24 @@ Again, it may be said that with whichever place whichever pot having a momentary
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover as, on your theory, the thing which has entered into contact with the eye or some other sense-organ does no longer exist at the time when the idea originates, nothing can ever be the object of a cognition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, a thing which has been brought into contact with the eye and other sensory organs cannot exist at the (later) time of the production of knowledge, and therefore nothing can become an object of knowledge.
+
+> **Note 918:** The point here is that there is an interval of time, however minute, between the sense organ contacting the object of knowledge and the rise of perceptive knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और भी एक बात है— नेत्र आदि के साथ जो पदार्थ का संबंध होता है, ज्ञानोत्पत्ति काल में यदि वह पदार्थ विद्यमान न रहेगा, तो कोई भी पदार्थ ज्ञान का विषय होगा कैसे?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1445,18 +1574,6 @@ Moreover as, on your theory, the thing which has entered into contact with the e
 
 उक्तं दूषणं न वस्तुन्य् एव, ज्ञाने ऽपि तुल्यम् इत्य् अभिप्रायेणाह—**किञ्चे**ति ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, a thing which has been brought into contact with the eye and other sensory organs cannot exist at the (later) time of the production of knowledge, and therefore nothing can become an object of knowledge.
-
-> **Note 918:** The point here is that there is an interval of time, however minute, between the sense organ contacting the object of knowledge and the rise of perceptive knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और भी एक बात है— नेत्र आदि के साथ जो पदार्थ का संबंध होता है, ज्ञानोत्पत्ति काल में यदि वह पदार्थ विद्यमान न रहेगा, तो कोई भी पदार्थ ज्ञान का विषय होगा कैसे?
-</details>
 </details>
 
 ## हेतोरभावेऽपि कार्योत्पादः इति वर्णनायोगः
@@ -1468,9 +1585,19 @@ Moreover, a thing which has been brought into contact with the eye and other sen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 20\. There not being (a cause), there results contradiction of the admitted principle; otherwise simultaneousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 20. Asati pratijñoparodho yaugapadyam anyathā (194)**
+
+If it (i.e., the cause) does not exist, there will result contradiction of the proposition; if otherwise, (then) simultaneity (of cause and effect).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1481,13 +1608,6 @@ Moreover, a thing which has been brought into contact with the eye and other sen
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 असति प्रतिज्ञोपरोधो यौगपद्यम् अन्यथा ॥ 2-2-20 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 20. Asati pratijñoparodho yaugapadyam anyathā (194)**
-
-If it (i.e., the cause) does not exist, there will result contradiction of the proposition; if otherwise, (then) simultaneity (of cause and effect).
 </details>
 </details>
 
@@ -1500,9 +1620,24 @@ If it (i.e., the cause) does not exist, there will result contradiction of the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If it be said that the effect may originate even when a cause does not exist, then – as we have pointed out before – anything might originate anywhere and at any time. And not only would the origination of the effect thus remain unexplained, but an admitted principle would also be contradicted. For you hold the principle that there are four causes bringing about the origination of a cognition, viz. the adhipati-cause, the sahakāri-cause, the ālambhana-cause, and the samanantara-cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that, if the effect is produced even though the cause is non-existent, then all things will always be produced in all places. It is not merely the contradiction of the production (of effects) that is the result. Your proposition will also suffer contradiction. Your proposition runs thus: "The dominant, the auxiliary, the supporting and the immediate causes are the four causes that lead to the production of knowledge."
+
+> **Note 919:** Generally, but not always, four causes are mentioned by the Buddhists. In respect of a cognition of blueness, the Bhāmatī analyses them thus: the dominant, auxiliary, supporting and immediate causes are respectively the eye, the ocular aura (for which see p. 82, Vol. I), etc., the blue object of knowledge and the state of consciousness during the immediately preceding moment. Another list of the four causes omits the auxiliary, but adds hetu as the true and effective cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हेतु के अभाव में भी यदि कार्य की उत्पत्ति मानो तो, हर समय, हर स्थान में, हर कार्य की उत्पत्ति होती रहेगी। इतना ही नहीं, तुम्हारी प्रतिज्ञा में भी व्याघात होगा, तुम्हारी प्रतिज्ञा है कि— अधिपति, सहकारी, आलंबन और समनंतर प्रत्यय, इन चार कारणों से विज्ञान की उत्पत्ति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1521,18 +1656,6 @@ If it be said that the effect may originate even when a cause does not exist, th
 असति प्रतिज्ञोपरोधो यौगपद्यम् अन्यथा ॥  
 सहकारी - आलोकादिः, आलम्बनं विषयः, समनन्तर-प्रत्ययः - अनन्तर-पूर्व-क्षण-प्रत्ययः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that, if the effect is produced even though the cause is non-existent, then all things will always be produced in all places. It is not merely the contradiction of the production (of effects) that is the result. Your proposition will also suffer contradiction. Your proposition runs thus: "The dominant, the auxiliary, the supporting and the immediate causes are the four causes that lead to the production of knowledge."
-
-> **Note 919:** Generally, but not always, four causes are mentioned by the Buddhists. In respect of a cognition of blueness, the Bhāmatī analyses them thus: the dominant, auxiliary, supporting and immediate causes are respectively the eye, the ocular aura (for which see p. 82, Vol. I), etc., the blue object of knowledge and the state of consciousness during the immediately preceding moment. Another list of the four causes omits the auxiliary, but adds hetu as the true and effective cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हेतु के अभाव में भी यदि कार्य की उत्पत्ति मानो तो, हर समय, हर स्थान में, हर कार्य की उत्पत्ति होती रहेगी। इतना ही नहीं, तुम्हारी प्रतिज्ञा में भी व्याघात होगा, तुम्हारी प्रतिज्ञा है कि— अधिपति, सहकारी, आलंबन और समनंतर प्रत्यय, इन चार कारणों से विज्ञान की उत्पत्ति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1542,17 +1665,14 @@ It has been stated above that, if the effect is produced even though the cause i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term adhipati denotes the sense-organs.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अधिपतिः इन्द्रियम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The dominant (cause) is the sensory organ.
 </details>
@@ -1560,6 +1680,12 @@ The dominant (cause) is the sensory organ.
 <details><summary>ललित-कृष्णः</summary>
 
 अधिपति का अर्थ इन्द्रिय है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अधिपतिः इन्द्रियम् ।
 </details>
 </details>
 
@@ -1572,9 +1698,22 @@ The dominant (cause) is the sensory organ.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if, in order to avoid opposition to an acknowledged principle, it be assumed that the origination of a further momentary jar takes place at the time when the previous momentary jar still exists, then it would follow that the two momentary jars, the causal one and the effected one, would be perceived together; but as a matter of fact they are not so perceived. And, further, the doctrine of general momentariness would thus be given up.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it may be said that, in order that no contradiction of the proposition may result, during the moment a (given) momentary pot is in existence, the production of another momentary pot is effected. If so, then will follow the simultaneous perception of two momentary pots which stand in the position of cause and effect. And as there is no such perception, the proposition relating to the proof of the momentariness of things will also have to be given up.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त दोष के परिहार के लिए, यदि एक ही घटक्षण के रहते हुए अपर घटक्षण की उत्पत्ति मानो तो, कार्य और कारण दोनों घटक्षणों की एक साथ उपलब्धि होगी, पर दो क्षणों की एक साथ उपलब्धि कहीं भी देखी नहीं जाती, इसलिए तुम्हारा क्षणिकवाद हीन सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1587,16 +1726,6 @@ And if, in order to avoid opposition to an acknowledged principle, it be assumed
 शङ्कते ।  
 **अथे**ति—पूर्व-क्षणस्योत्तर-क्षणानुवृत्तौ युगपद् उपलब्धि-प्रसङ्गः क्षणिकत्व-हानिश् चेति दूषण-द्वयम् आह—**तथा चे**त्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it may be said that, in order that no contradiction of the proposition may result, during the moment a (given) momentary pot is in existence, the production of another momentary pot is effected. If so, then will follow the simultaneous perception of two momentary pots which stand in the position of cause and effect. And as there is no such perception, the proposition relating to the proof of the momentariness of things will also have to be given up.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त दोष के परिहार के लिए, यदि एक ही घटक्षण के रहते हुए अपर घटक्षण की उत्पत्ति मानो तो, कार्य और कारण दोनों घटक्षणों की एक साथ उपलब्धि होगी, पर दो क्षणों की एक साथ उपलब्धि कहीं भी देखी नहीं जाती, इसलिए तुम्हारा क्षणिकवाद हीन सिद्ध होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1606,9 +1735,24 @@ Again, it may be said that, in order that no contradiction of the proposition ma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And should it be said that (this is not so, but that) momentariness remains, it would follow that the connexion of the sense-organ with the object and the cognition are simultaneous.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said that momentariness has been undoubtedly established, then will follow simultaneity between sense-contact and knowledge.
+
+> **Note 920:** If one momentary thing is to be the cause of another momentary thing immediately succeeding it, then either the causal and effected things cease to be momentary, or they have to be perceived simultaneously. It may then be urged that the later momentary existence is merged in the previous one: in which case there has to be simultaneity between sense contact and perception, as also between the causal thing and the effected thing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि क्षणिकत्व का सिद्धान्त ही स्थिर है, तब तो विषयों के साथ इन्द्रियों का संयोग और तद्विषयक ज्ञान एक साथ होंगे [जो कि तुम्हें स्वीकार नहीं है]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1634,18 +1778,6 @@ And should it be said that (this is not so, but that) momentariness remains, it 
 युगपद्-उपलब्धि-प्रसङ्गश् चार्थ-सिद्धः; ज्ञान-तत्-कारण-यौगपद्य-प्रसङ्गः प्रदर्शनार्थः,  
 अर्थेष्व् अपि कारण-भूत–घट-क्षण–कार्य-भूत–घट-क्षणयोर् यौगपद्य-प्रसङ्ग इत्य् अभिप्रायः ॥ 20 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said that momentariness has been undoubtedly established, then will follow simultaneity between sense-contact and knowledge.
-
-> **Note 920:** If one momentary thing is to be the cause of another momentary thing immediately succeeding it, then either the causal and effected things cease to be momentary, or they have to be perceived simultaneously. It may then be urged that the later momentary existence is merged in the previous one: in which case there has to be simultaneity between sense contact and perception, as also between the causal thing and the effected thing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि क्षणिकत्व का सिद्धान्त ही स्थिर है, तब तो विषयों के साथ इन्द्रियों का संयोग और तद्विषयक ज्ञान एक साथ होंगे [जो कि तुम्हें स्वीकार नहीं है]।
-</details>
 </details>
 
 ## सतोऽर्थस्य निरन्वयविनाशायोगेन क्षणिकत्वायोगः
@@ -1657,9 +1789,19 @@ If it be said that momentariness has been undoubtedly established, then will fol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 21\. There is non-establishment of pratisankhyā and apratisankhyā destruction, on account of non-interruption.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 21. Pratisaṅkhyāpratisaṅkhyānirodhāprāptir avichchhedāt (195)**
+
+Artificial as well as natural annihilation of objects does not result, because there is no break (in the continuity of existence).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1671,13 +1813,6 @@ If it be said that momentariness has been undoubtedly established, then will fol
 
 प्रतिसङ्ख्या-प्रतिसङ्ख्या-निरोधाप्राप्तिर् अविच्छेदात् ॥ 2-2-21 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 21. Pratisaṅkhyāpratisaṅkhyānirodhāprāptir avichchhedāt (195)**
-
-Artificial as well as natural annihilation of objects does not result, because there is no break (in the continuity of existence).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1687,9 +1822,22 @@ Artificial as well as natural annihilation of objects does not result, because t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far the hypothesis of origination from that which is not has been refuted.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely the production of effects out of nothing has been negatived in the manner mentioned above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+असद् उत्पत्ति का निराकरण कर चुके,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1701,16 +1849,6 @@ So far the hypothesis of origination from that which is not has been refuted.
 
 एवं तावद् असत उत्पत्तिर् निरस्ता ... ... तत्रापि अवस्थान्तरापत्ति-कल्पनस्यैव युक्तत्वात् ॥ 21 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely the production of effects out of nothing has been negatived in the manner mentioned above.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-असद् उत्पत्ति का निराकरण कर चुके,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1720,17 +1858,14 @@ Surely the production of effects out of nothing has been negatived in the manner
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The present Sūtra now goes on to declare that also the absolute (niranvaya) destruction of that which is cannot rationally be demonstrated.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सतो निरन्वयविनाशोऽपि नोपपद्यत इत्युच्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It will now be stated that unobserved annihilation cannot appropriately result to whatever is really existent.
 </details>
@@ -1738,6 +1873,12 @@ It will now be stated that unobserved annihilation cannot appropriately result t
 <details><summary>ललित-कृष्णः</summary>
 
 अब सत् के निरन्वय विनाश की अनुपपत्ति बतलावेंगे।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सतो निरन्वयविनाशोऽपि नोपपद्यत इत्युच्यते;
 </details>
 </details>
 
@@ -1750,17 +1891,14 @@ It will now be stated that unobserved annihilation cannot appropriately result t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those who maintain the momentariness of all things teach that there are two kinds of destruction, one of a gross kind, which consists in the termination of a series of similar momentary existences, and is capable of being perceived as immediately resulting from agencies such as the blow of a hammer (breaking a jar, e.g.); and the other of a subtle kind, not capable of being perceived, and taking place in a series of similar momentary existences at every moment. The former is called pratisankhyā-destruction; the latter apratisankhyā-destruction.--Both these kinds of destruction are not possible.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-क्षणिकत्ववादिभिर्मुद्गराभिघाताद्यनन्तरभावितयोपलब्धियोग्यः सदृशसन्तानावसानरूपः स्थूलो यः, सदृशसन्ताने प्रतिक्षणभावी चोपलब्ध्यनर्हास्सूक्ष्मश्च यो निरन्वयो विनाशः प्रतिसङ्ख्याप्रतिसङ्ख्यानिरोधशब्दाभ्यामभिधीयेते, तौ न सम्भवत इत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The meaning is this: That gross annihilation (of the pot, for instance) which is capable of being perceived as coming into existence immediately after the stroke with the mallet etc., and which is the same as the termination of a similar series (of conscious states), (and) that subtle unobserved annihilation which, even during the continuance of a similar series (of conscious states), comes into being every moment, and is incapable of being perceived—these two (types of annihilation) are denoted by the words, "artificial and natural annihilation", by those who maintain the momentariness of things; both those cannot possibly come into existence.
 </details>
@@ -1771,6 +1909,12 @@ The meaning is this: That gross annihilation (of the pot, for instance) which is
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+क्षणिकत्ववादिभिर्मुद्गराभिघाताद्यनन्तरभावितयोपलब्धियोग्यः सदृशसन्तानावसानरूपः स्थूलो यः, सदृशसन्ताने प्रतिक्षणभावी चोपलब्ध्यनर्हास्सूक्ष्मश्च यो निरन्वयो विनाशः प्रतिसङ्ख्याप्रतिसङ्ख्यानिरोधशब्दाभ्यामभिधीयेते, तौ न सम्भवत इत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -1778,17 +1922,14 @@ The meaning is this: That gross annihilation (of the pot, for instance) which is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Why?--
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why?
 </details>
@@ -1799,6 +1940,12 @@ Why?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुतः?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अविच्छेदात् – सतो निरन्वय-विच्छेदासम्भवात्।
@@ -1806,17 +1953,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On account of the non-interruption, i.e. on account of the impossibility of the complete destruction of that which is.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अविच्छेदात् – सतो निरन्वयविच्छेदासम्भवात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because there is no break. Because in regard to whatever is existent there cannot possibly be complete discontinuity (in existence).
 </details>
@@ -1827,6 +1971,12 @@ Because there is no break. Because in regard to whatever is existent there canno
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अविच्छेदात् – सतो निरन्वयविच्छेदासम्भवात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 असम्भवश् च सत उत्पत्ति-विनाशौ नामावस्थान्तरापत्तिर् एव;
@@ -1834,12 +1984,9 @@ Because there is no break. Because in regard to whatever is existent there canno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-असम्भवश्च सत उत्पत्तिविनाशौ नामावस्थान्तरापत्तिरेव;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the origination and destruction which belong to a real existence are indeed nothing other than its attaining distinct conditions,
 </details>
@@ -1850,6 +1997,12 @@ And the origination and destruction which belong to a real existence are indeed 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+असम्भवश्च सत उत्पत्तिविनाशौ नामावस्थान्तरापत्तिरेव;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अवस्था-योगि तु द्रव्यम् एकम् एव स्थिरम् इति कारणाद् अनन्यत्वं कार्यस्योपपादयद्भिर् अस्माभिः **तद् अनन्यत्वम्** (शा.२.१.१५) इत्य् अत्र प्रतिपादितः।
@@ -1857,9 +2010,24 @@ And the origination and destruction which belong to a real existence are indeed 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The impossibility of such destruction was proved by us under II, 1, 14, where we showed that origination and destruction mean only the assumption of new states on the part of one and the same permanent substance, and therefrom proved the non-difference of the effect from the cause.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+whereas this impossibility has been demonstrated by us under the aphorism, "The identity (of the world) with Him..." (Ved. Sūt. II. 1. 15), while we were maintaining the identity of the effect with the cause, by pointing out that the substance associated with (these) conditions is one only and permanent.
+
+> **Note 921:** The theory of momentariness requires that the persistence of anything in time must be deemed illusory. It is supposed that destruction overtakes everything in the world every moment, but it is subtle and unobserved. When a pot is seen to exist for a number of moments, a series of similar momentary pots are seen in reality and not one pot. The destruction of a pot by a blow with a hammer is different. It is gross and visible. (The two types of destruction are included by the Buddhists in the 75 dharmas or categories into which they analyse the world. Unobserved destruction includes failure to notice things when the attention is engaged elsewhere. Deliberate destruction as a category refers to the final destruction of bondage.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तदनन्यत्वम्" इत्यादि सूत्र के प्रसंग में इसका प्रतिपादन कर चुके हैं कि अवस्थावान् द्रव्य स्थिर एक ही है, इसलिए कारण से कार्य अभिन्न वस्तु है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1878,18 +2046,6 @@ The impossibility of such destruction was proved by us under II, 1, 14, where we
 प्रतिसङ्ख्या-प्रतिसङ्ख्या-निरोधाप्राप्तिर् अविच्छेदात् ॥  
 **तद् अनन्यत्वम्** इत्य् अत्र **प्रतिपादित** इति—वस्त्व्-अन्तरानुपलब्धेः बुद्धि-शब्दान्तरादीनाम् अन्यथोपपत्तेश् चेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-whereas this impossibility has been demonstrated by us under the aphorism, "The identity (of the world) with Him..." (Ved. Sūt. II. 1. 15), while we were maintaining the identity of the effect with the cause, by pointing out that the substance associated with (these) conditions is one only and permanent.
-
-> **Note 921:** The theory of momentariness requires that the persistence of anything in time must be deemed illusory. It is supposed that destruction overtakes everything in the world every moment, but it is subtle and unobserved. When a pot is seen to exist for a number of moments, a series of similar momentary pots are seen in reality and not one pot. The destruction of a pot by a blow with a hammer is different. It is gross and visible. (The two types of destruction are included by the Buddhists in the 75 dharmas or categories into which they analyse the world. Unobserved destruction includes failure to notice things when the attention is engaged elsewhere. Deliberate destruction as a category refers to the final destruction of bondage.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तदनन्यत्वम्" इत्यादि सूत्र के प्रसंग में इसका प्रतिपादन कर चुके हैं कि अवस्थावान् द्रव्य स्थिर एक ही है, इसलिए कारण से कार्य अभिन्न वस्तु है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1899,9 +2055,22 @@ whereas this impossibility has been demonstrated by us under the aphorism, "The 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here it may possibly be objected that as we see that a light when extinguished passes away absolutely, such absolute destruction may be inferred in other cases also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be said that complete destruction is seen to happen to a light which goes off, and that therefore it is inferred that destruction elsewhere also is complete. It is not right to say so;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि— दीप निर्वाण के बाद, दीप का निरन्वय (स्थूल) विनाश देखा जाता है, उसी के अनुसार अन्यत्र भी निरन्वय विनाश का अनुमान किया जा सकता है। नहीं, ऐसा नहीं कर सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1912,16 +2081,6 @@ Here it may possibly be objected that as we see that a light when extinguished p
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **निर्वाणस्ये**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be said that complete destruction is seen to happen to a light which goes off, and that therefore it is inferred that destruction elsewhere also is complete. It is not right to say so;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि— दीप निर्वाण के बाद, दीप का निरन्वय (स्थूल) विनाश देखा जाता है, उसी के अनुसार अन्यत्र भी निरन्वय विनाश का अनुमान किया जा सकता है। नहीं, ऐसा नहीं कर सकते।
 </details>
 </details>
 
@@ -1934,9 +2093,22 @@ It may however be said that complete destruction is seen to happen to a light wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But against this we point out that in the case of a vessel of clay being smashed we perceive that the material, i.e. clay, continues to exist, and that therefrom destruction is ascertained to be nothing else but the passing over of a real substance into another state.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because it is definitely determined, in consequence of the perception in pots, dishes etc. of the persistence of clay and other substances, that the destruction of a substance is nothing other than its attaining a different condition: therefore, in regard to lights etc., it is possible to have no perception for the reason that they have attained a subtle condition;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+घट प्याला आदि सत्तावान पदार्थों में, उनकी कारण मिट्टी की अनुवृत्ति दिखलाई पड़ती है, जिससे निश्चित होता है कि— सत् पदार्थ की अवस्थान्तर प्राप्ति का नाम ही विनाश है। प्रदीप आदि के सूक्ष्म दशा में चले जाने से प्रत्यक्ष न होना संभव है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1954,16 +2126,6 @@ But against this we point out that in the case of a vessel of clay being smashed
 अबाधित-प्रत्यभिज्ञया मृद्-अनुवृत्तौ सत्यां न तद्-अपह्नवो युक्तः,  
 दृष्टेनादृष्ट-कल्पनं हि युक्तं न तु दृष्ट-हानम् इत्य् अर्थः ॥ 21 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because it is definitely determined, in consequence of the perception in pots, dishes etc. of the persistence of clay and other substances, that the destruction of a substance is nothing other than its attaining a different condition: therefore, in regard to lights etc., it is possible to have no perception for the reason that they have attained a subtle condition;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-घट प्याला आदि सत्तावान पदार्थों में, उनकी कारण मिट्टी की अनुवृत्ति दिखलाई पड़ती है, जिससे निश्चित होता है कि— सत् पदार्थ की अवस्थान्तर प्राप्ति का नाम ही विनाश है। प्रदीप आदि के सूक्ष्म दशा में चले जाने से प्रत्यक्ष न होना संभव है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1973,17 +2135,14 @@ because it is definitely determined, in consequence of the perception in pots, d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The proper assumption, therefore, is that the extinguished light also has passed over into a different state, and that in that state it is no longer perceptible may be explained by that state being an extremely subtle one.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राप्यवस्थान्तरापत्तिकल्पनस्यैव युक्तत्वात्॥२१॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 consequently, in such cases also, it is proper to make the very assumption that they have attained a different condition.
 
@@ -1996,6 +2155,12 @@ consequently, in such cases also, it is proper to make the very assumption that 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राप्यवस्थान्तरापत्तिकल्पनस्यैव युक्तत्वात्॥२१॥
+</details>
+</details>
+
 ## बौद्धाभिमतयोः उत्पत्तिविनाशयोः दुष्टता
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2005,9 +2170,19 @@ consequently, in such cases also, it is proper to make the very assumption that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 22\. And on account of the objections presenting themselves in either case.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 22. Ubhayathā cha doṣāt (196)**
+
+Because also there is error in both the cases (there cannot be origination or destruction according to the Buddhist view).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2019,13 +2194,6 @@ consequently, in such cases also, it is proper to make the very assumption that 
 
 उभयधा च दोषात् ॥ 2-2-22 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 22. Ubhayathā cha doṣāt (196)**
-
-Because also there is error in both the cases (there cannot be origination or destruction according to the Buddhist view).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2035,9 +2203,22 @@ Because also there is error in both the cases (there cannot be origination or de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been shown that neither origination from nothing, as held by the advocates of general momentariness, is possible; nor the passing away into nothing on the part of the thing originated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the view accepted by those who maintain the momentariness of things—that creation proceeds out of nothing and that products acquire the character of nothingness—cannot possibly be held.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्षणिकवादी कहते हैं कि— कार्य वस्तु तुच्छ कारण से उत्पन्न होती है और उत्पत्ति के बाद भी तुच्छ रूपता को ही प्राप्त होती है, उनकी यह बात भी संभव नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2050,16 +2231,6 @@ It has been shown that neither origination from nothing, as held by the advocate
 क्षणिकत्व-वादिभिर् अभ्युपेता तुच्छाद् उत्पत्तिः ... ...  
 न भवद्-उक्त-प्रकारावुत्पत्ति-निरोधौ ॥ 22 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the view accepted by those who maintain the momentariness of things—that creation proceeds out of nothing and that products acquire the character of nothingness—cannot possibly be held.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्षणिकवादी कहते हैं कि— कार्य वस्तु तुच्छ कारण से उत्पन्न होती है और उत्पत्ति के बाद भी तुच्छ रूपता को ही प्राप्त होती है, उनकी यह बात भी संभव नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2069,17 +2240,14 @@ It has been stated above that the view accepted by those who maintain the moment
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The acknowledgment of either of these views gives rise to difficulties.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदुभयप्रकाराभ्युपगतौ दोषश्च भवति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The (simultaneous) acceptance of both those divisions of the view also gives rise to error.
 </details>
@@ -2090,6 +2258,12 @@ The (simultaneous) acceptance of both those divisions of the view also gives ris
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तदुभयप्रकाराभ्युपगतौ दोषश्च भवति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तुच्छाद् उत्पत्तौ तुच्छात्मकम् एव कार्यं स्यात्;
@@ -2097,17 +2271,14 @@ The (simultaneous) acceptance of both those divisions of the view also gives ris
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the effect originates from nothing, it is itself of the nature of nothing;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तुच्छादुत्पत्तौ तुच्छात्मकमेव कार्यं स्यात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If production is taken to proceed out of nothingness, products will all invariably consist of nothingness.
 
@@ -2120,6 +2291,12 @@ If production is taken to proceed out of nothingness, products will all invariab
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तुच्छादुत्पत्तौ तुच्छात्मकमेव कार्यं स्यात्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद् धि यस्माद् उत्पद्यते, तत् तद्-आत्मकं दृष्टम्,  
@@ -2129,17 +2306,14 @@ If production is taken to proceed out of nothingness, products will all invariab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for it is observed that effects share the nature of what they originate from. Pitchers and ornaments, e.g. which are produced from clay and gold respectively, possess the nature of their causal substances. But you hold yourself that the world is not seen to be of the nature of nothingness;
 </details>
 
-<details><summary>मूलम्</summary>
-
-यद्धि यस्मादुत्पद्यते, तत्तदात्मकं दृष्टम्, यथा मृत्सुवर्णादेरुत्पन्नं मणिकमकुटादि मृत्सुवर्णाद्यात्मकं दृष्टम्, न च जगत्तुच्छात्मकं भवद्भिरभ्युपगम्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, whatever thing is produced out of whichever (other) thing, that is seen to consist of that (other) thing, even as water-jars, crowns etc., produced out of clay, gold etc., are seen to consist of clay, gold etc. Moreover, it is not accepted by you (i.e., the Vaibhāṣikas) that the world consists of nothing,
 </details>
@@ -2150,6 +2324,12 @@ Indeed, whatever thing is produced out of whichever (other) thing, that is seen 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यद्धि यस्मादुत्पद्यते, तत्तदात्मकं दृष्टम्, यथा मृत्सुवर्णादेरुत्पन्नं मणिकमकुटादि मृत्सुवर्णाद्यात्मकं दृष्टम्, न च जगत्तुच्छात्मकं भवद्भिरभ्युपगम्यते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च प्रतीयते।
@@ -2157,9 +2337,22 @@ Indeed, whatever thing is produced out of whichever (other) thing, that is seen 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and certainly it is not observed to be so.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+nor is it so perceived.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और न ऐसी प्रतीति ही होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2178,16 +2371,6 @@ and certainly it is not observed to be so.--
 उभयथा च दोषात् ॥  
 **न च प्रतीयते** - न तुच्छत्वेन प्रतीयत इत्य् अर्थः ॥ 22 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-nor is it so perceived.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और न ऐसी प्रतीति ही होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2198,17 +2381,14 @@ nor is it so perceived.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Again, if that which is underwent absolute destruction, it would follow that after one moment the entire world would pass away into nothingness; and subsequently the world again originating from nothingness, it would follow that, as shown above, it would itself be of the nature of nothingness (i.e. there would no longer be a _real_ world).--
 </details>
 
-<details><summary>मूलम्</summary>
-
-सतो निरन्वयविनाशे सत्येकक्षणादूर्ध्वं कृत्स्नस्य जगतस्तुच्छतापत्तिरेव स्यात्, पश्चात्तुच्छाज्जगदुत्पत्तौ अनन्तरोक्तं तुच्छात्मकत्वमेव स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If whatever is really existent undergoes unobserved destruction, the whole world will have to attain the condition of nothingness after the lapse of a single moment. If, however, the world is produced again, there will surely result to it the condition of nothingness, as mentioned immediately above.
 </details>
@@ -2219,6 +2399,12 @@ If whatever is really existent undergoes unobserved destruction, the whole world
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सतो निरन्वयविनाशे सत्येकक्षणादूर्ध्वं कृत्स्नस्य जगतस्तुच्छतापत्तिरेव स्यात्, पश्चात्तुच्छाज्जगदुत्पत्तौ अनन्तरोक्तं तुच्छात्मकत्वमेव स्यात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत उभयधापि दोषान् न भवद्-उक्त-प्रकाराव् उत्पत्ति-निरोधौ॥२२॥
@@ -2226,17 +2412,14 @@ If whatever is really existent undergoes unobserved destruction, the whole world
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There being thus difficulties on both views, origination and destruction cannot take place as described by you.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत उभयधापि दोषान्न भवदुक्तप्रकारावुत्पत्तिनिरोधौ॥२२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, in both the cases also, there arises error, and hence production and destruction do not take place in the manner stated by you.
 
@@ -2249,6 +2432,12 @@ Therefore, in both the cases also, there arises error, and hence production and 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत उभयधापि दोषान्न भवदुक्तप्रकारावुत्पत्तिनिरोधौ॥२२॥
+</details>
+</details>
+
 ## सौगतसम्मताकाशतुच्छताप्रतिक्षेपः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2258,9 +2447,19 @@ Therefore, in both the cases also, there arises error, and hence production and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 23\. And in the case of space also, on account of there being no difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 23. Ākāśe chāviśeṣāt (197)**
+
+Because also in the case of the ākāśa, there is no difference (of it from other real things as an object of perception).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2272,13 +2471,6 @@ Therefore, in both the cases also, there arises error, and hence production and 
 
 आकाशे चाविशेषात् ॥ 2-2-23 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 23. Ākāśe chāviśeṣāt (197)**
-
-Because also in the case of the ākāśa, there is no difference (of it from other real things as an object of perception).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2289,9 +2481,22 @@ Because also in the case of the ākāśa, there is no difference (of it from oth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order to prove the permanency of external and internal things, we have disproved the view that the two forms of destruction called pratisankhyā and apratisankhyā mean reduction of an existing thing to nothing.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the purpose of establishing the permanence of external and internal things, it has been disproved that both artificial and natural destructions have the character of nothingness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बाह्य और आभ्यंतर पदार्थों की स्थिरता बतलाने के लिए प्रतिसंख्या और अप्रतिसंख्या निरोध की तुच्छरूपता का निराकरण किया गया,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2312,16 +2517,6 @@ In order to prove the permanency of external and internal things, we have dispro
 आकाशे चाविशेषात् ॥  
 **बाह्ये**त्यादि—क्षणिकत्व-दूषणोपयुक्तत्वाभावात् प्रसङ्गात् सङ्गतिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the purpose of establishing the permanence of external and internal things, it has been disproved that both artificial and natural destructions have the character of nothingness.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बाह्य और आभ्यंतर पदार्थों की स्थिरता बतलाने के लिए प्रतिसंख्या और अप्रतिसंख्या निरोध की तुच्छरूपता का निराकरण किया गया,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2332,17 +2527,14 @@ For the purpose of establishing the permanence of external and internal things, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This gives us an opportunity to disprove the view of Ether(space) being likewise a mere irrational non-entity, as the Bauddhas hold it to be.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्प्रसङ्गेन ताभ्यां सह तुच्छत्वेन सौगतैः परिगणितस्याकाशस्यापि तुच्छता प्रतिक्षिप्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Incidentally thereto, what is (here) sought to be controverted is the nothingness also of the ākāśa, which is, along with those two (destructions), enumerated by the Buddhists as being nothing.
 
@@ -2355,6 +2547,12 @@ Incidentally thereto, what is (here) sought to be controverted is the nothingnes
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्प्रसङ्गेन ताभ्यां सह तुच्छत्वेन सौगतैः परिगणितस्याकाशस्यापि तुच्छता प्रतिक्षिप्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आकाशे च निरुपाख्यता न युक्ता,  
@@ -2363,17 +2561,14 @@ Incidentally thereto, what is (here) sought to be controverted is the nothingnes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Ether cannot be held to be a mere irrational non-entity, because, like those things which are admitted to be positive existences, i.e. earth, and so on, it is proved by consciousness not invalidated by any means of proof.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आकाशे च निरुपाख्यता न युक्ता, भावरूपत्वेनाभ्युपगतपृथिव्यादिवदाकाशस्यापि अबाधितप्रतीतिसिद्धत्वाविशेषात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is not right to attribute nothingness to the ākāśa; because, like the earth etc., which have all been accepted as being positive entities, the ākāśa also similarly possesses without difference the property of being established by unstultified perception.
 </details>
@@ -2381,6 +2576,12 @@ It is not right to attribute nothingness to the ākāśa; because, like the eart
 <details><summary>ललित-कृष्णः</summary>
 
 आकाश की तुच्छता युक्ति संगत नहीं है, जब पृथ्वी आदि का अस्तित्व स्वीकारते हो, उसी प्रकार आकाश की भी तो अबाधित प्रतीति होती है, उसका अस्तित्व क्यों नहीं मानोगे?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आकाशे च निरुपाख्यता न युक्ता, भावरूपत्वेनाभ्युपगतपृथिव्यादिवदाकाशस्यापि अबाधितप्रतीतिसिद्धत्वाविशेषात् ।
 </details>
 </details>
 
@@ -2392,17 +2593,14 @@ It is not right to attribute nothingness to the ākāśa; because, like the eart
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the formation of immediate judgments such as 'here a hawk flies, and there a vulture,' implies our being conscious of ether as marking the different places of the flight of the different birds.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रतीयते ह्याकाशः – अत्र श्येनः पतति, अत्र गृध्रः इति श्येनादिपतनदेशत्वेन ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the ākāśa is perceived to be the place wherein the hawk and other such creatures fly, as in the expressions, "The hawk flies here," "The eagle flies here," etc.
 </details>
@@ -2410,6 +2608,12 @@ Indeed, the ākāśa is perceived to be the place wherein the hawk and other suc
 <details><summary>ललित-कृष्णः</summary>
 
 "यहाँ बाज उड़ता है, यहाँ गिद्ध उड़ता है" ऐसे बाज आदि के उड़ने के स्थान रूप से आकाश की प्रत्यक्ष उपलब्धि होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रतीयते ह्याकाशः – अत्र श्येनः पतति, अत्र गृध्रः इति श्येनादिपतनदेशत्वेन ॥
 </details>
 </details>
 
@@ -2422,17 +2626,14 @@ Indeed, the ākāśa is perceived to be the place wherein the hawk and other suc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it possible to hold that Space is nothing else but the non-existence (abhāva) of earth, and so on; for this view collapses as soon as set forth in definite alternatives.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च पृथिव्याद्यभावमात्रमाकाश इति वक्तुं शक्यम्, विकल्पासहत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is not possible, moreover, to say that the ākāśa is merely the negation of the earth etc., because such a statement does not admit of any alternatives (in reference to it).
 </details>
@@ -2440,6 +2641,12 @@ It is not possible, moreover, to say that the ākāśa is merely the negation of
 <details><summary>ललित-कृष्णः</summary>
 
 यह नहीं कह सकते कि— पृथ्वी आदि सत्तावान पदार्थों का अभाव ही आकाश है, ऐसा कहना विकल्प-असह है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च पृथिव्याद्यभावमात्रमाकाश इति वक्तुं शक्यम्, विकल्पासहत्वात्।
 </details>
 </details>
 
@@ -2452,17 +2659,14 @@ It is not possible, moreover, to say that the ākāśa is merely the negation of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For whether we define Space as the antecedent and subsequent non-existence of earth, and so on, or as their mutual non-existence, or as their absolute non-existence – on none of these alternatives we attain the proper idea of Space.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पृथिव्यादेः प्रागभावः, प्रध्वंसाभावः, इतरेतराभावः, अत्यन्ताभावो वा आकाशः, सर्वथाऽप्याकाशप्रतीत्यनुपपत्तिस्स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Is the ākāśa the antecedent non-existence of the earth etc., or (their) consequent non-existence, or (their) reciprocal non-existence, or (their) absolute non-existence? Because in any case whatsoever the perception of the ākāśa has to be an impossibility.
 </details>
@@ -2470,6 +2674,12 @@ Is the ākāśa the antecedent non-existence of the earth etc., or (their) conse
 <details><summary>ललित-कृष्णः</summary>
 
 पृथ्वी आदि के प्रागभाव, प्रध्वंसाभाव, इतरेतराभाव और अत्यन्ताभाव में से किस प्रकार का अभाव आकाश को मानोगे? इनमें से किसी भी प्रकार को मान लो, आकाश की प्रतीति नहीं हो सकती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पृथिव्यादेः प्रागभावः, प्रध्वंसाभावः, इतरेतराभावः, अत्यन्ताभावो वा आकाशः, सर्वथाऽप्याकाशप्रतीत्यनुपपत्तिस्स्यात्।
 </details>
 </details>
 
@@ -2481,17 +2691,14 @@ Is the ākāśa the antecedent non-existence of the earth etc., or (their) conse
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, in the first place, we define it as the antecedent and subsequent non-existence of earth, and so on, it will follow that, as the idea of Space can thus not be connected with earth and other things existing at the present moment, the whole world is without Space.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रागभावप्रध्वंसाभावयोः आकाशत्वे पृथिव्यादिषु वर्तमानेषु आकाशप्रतीत्ययोगात् निराकाशं जगत्स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If the antecedent non-existence or the consequent non-existence of the earth etc. is taken to be the ākāśa, then, inasmuch as the perception of the ākāśa cannot be had so long as the earth etc. are in existence, the world will have to be without the ākāśa.
 </details>
@@ -2502,6 +2709,12 @@ If the antecedent non-existence or the consequent non-existence of the earth etc
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्रागभावप्रध्वंसाभावयोः आकाशत्वे पृथिव्यादिषु वर्तमानेषु आकाशप्रतीत्ययोगात् निराकाशं जगत्स्यात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतरेतराभावस्याकाशत्वे ऽपि इतरेतराभावस्य तत्-तद्-वस्तु-गतत्वेन तेषाम् अन्तराले आकाश-प्रतीतिर् न स्यात् ।
@@ -2509,17 +2722,14 @@ If the antecedent non-existence or the consequent non-existence of the earth etc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, in the second place, we define it as the mutual non-existence of earth, and so on, it will follow that, as such mutual non-existence inheres in the things only which stand towards each other in the relation of mutual non-existence, there is no perception of Space in the intervals between those things(while as a matter of fact there is).
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतरेतराभावस्याकाशत्वेऽपि इतरेतराभावस्य तत्तद्वस्तुगतत्वेन तेषामन्तराले आकाशप्रतीतिर्न स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If the reciprocal non-existence of the earth etc. is taken to be the ākāśa, then, inasmuch as reciprocal non-existence is existence in different particular things, in their interspaces there can be no perception of the ākāśa.
 </details>
@@ -2530,6 +2740,12 @@ If the reciprocal non-existence of the earth etc. is taken to be the ākāśa, t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इतरेतराभावस्याकाशत्वेऽपि इतरेतराभावस्य तत्तद्वस्तुगतत्वेन तेषामन्तराले आकाशप्रतीतिर्न स्यात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्यन्ताभावस् तु पृथिव्य्-आदीनां न सम्भवति ।
@@ -2537,17 +2753,14 @@ If the reciprocal non-existence of the earth etc. is taken to be the ākāśa, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, in the third place, absolute non-existence of earth, and so on, cannot of course be admitted.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्यन्ताभावस्तु पृथिव्यादीनां न सम्भवति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Absolute non-existence, however, cannot possibly be brought about in relation to the earth etc.
 </details>
@@ -2555,6 +2768,12 @@ Absolute non-existence, however, cannot possibly be brought about in relation to
 <details><summary>ललित-कृष्णः</summary>
 
 पृथिवी आदि का अत्यन्ताभाव तो हो नहीं सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत्यन्ताभावस्तु पृथिव्यादीनां न सम्भवति ।
 </details>
 </details>
 
@@ -2566,25 +2785,14 @@ Absolute non-existence, however, cannot possibly be brought about in relation to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as non-existence (abhāva) is clearly conceived as a special state of something actually existing, Space even if admitted to be of the nature of abhāva, would not on that account be a futile non-entity (something 'tu_kkh_a' or 'nirupākhya').
 </details>
 
-<details><summary>मूलम्</summary>
-
-अभावस्य विद्यमानपदार्थावस्थाविशेषत्वोपपादनाच्चाकाशस्याभावरूपत्वेऽपि न निरुपाख्यत्वम्।  
-अण्डान्तर्वर्तिनः आकाशस्य त्रिवृत्करणोपदेशप्रदर्शितपञ्चीकरणेन रूपवत्त्वाच्चाक्षुषत्वेऽपि अविरोधः॥२३॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**चाक्षुषत्वे ऽप्य् अविरोध** इति ।  
-अनेनानुमेयत्वम् अप्य् अनुमतम् इत्य् अवगम्यते ।  
-यद् वा चाक्षुषम् एव, तथापि तत्-प्रयुक्त-विरोधो नास्तीत्य् अर्थः ॥ 23 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because non-existence also is explained to be a particular condition of things actually existent, therefore the ākāśa, even though it be a negative entity, cannot possess the property of being a non-entity. It is nothing wrong, even if the ākāśa, which exists within this egg-shaped universe, possesses the property of being perceived by the eye, owing to its possessing form in consequence of its undergoing a fivefold division, as pointed out while giving the teaching relating to tripartition.
 
@@ -2599,6 +2807,20 @@ Because non-existence also is explained to be a particular condition of things a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अभावस्य विद्यमानपदार्थावस्थाविशेषत्वोपपादनाच्चाकाशस्याभावरूपत्वेऽपि न निरुपाख्यत्वम्।  
+अण्डान्तर्वर्तिनः आकाशस्य त्रिवृत्करणोपदेशप्रदर्शितपञ्चीकरणेन रूपवत्त्वाच्चाक्षुषत्वेऽपि अविरोधः॥२३॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**चाक्षुषत्वे ऽप्य् अविरोध** इति ।  
+अनेनानुमेयत्वम् अप्य् अनुमतम् इत्य् अवगम्यते ।  
+यद् वा चाक्षुषम् एव, तथापि तत्-प्रयुक्त-विरोधो नास्तीत्य् अर्थः ॥ 23 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **१९८. अनुस्मृतेश् च ॥२–२–२४॥**
@@ -2606,9 +2828,19 @@ Because non-existence also is explained to be a particular condition of things a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 24\. And on account of recognition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 24. Anusmṛteś cha (198)**
+
+And because also of recognition (at a later moment of what was experienced at an earlier one, the momentariness of things is disproved).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2619,13 +2851,6 @@ Because non-existence also is explained to be a particular condition of things a
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अनुस्मृतेश् च ॥ 2-2-24 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 24. Anusmṛteś cha (198)**
-
-And because also of recognition (at a later moment of what was experienced at an earlier one, the momentariness of things is disproved).
 </details>
 </details>
 
@@ -2639,9 +2864,22 @@ And because also of recognition (at a later moment of what was experienced at an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We return to the proof of the, previously mooted, permanence of things. The 'anusmr̥ti' of the Sūtra means cognition of what was previously perceived, i.e. recognition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is (here) explained is that same permanence of things which has been already introduced in the very beginning. Recognition is the knowledge relating to things already experienced. The meaning is that it is knowledge leading to subsequent remembrance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पहले जो वस्तु की स्थिरता प्रतिपादन की गई, यहाँ उसका ही उपपादन किया जायेगा। अनुस्मृति का अर्थ है— पूर्वानुभूत वस्तु विषयक ज्ञान, अर्थात् प्रत्यभिज्ञा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2660,16 +2898,6 @@ We return to the proof of the, previously mooted, permanence of things. The 'anu
 अनुस्मृतेश् च ॥  
 प्रत्यभिज्ञानाद् इत्य् अर्थः, स्मृति-सादृश्याद् अनुस्मृति-शब्देनाभिधानम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is (here) explained is that same permanence of things which has been already introduced in the very beginning. Recognition is the knowledge relating to things already experienced. The meaning is that it is knowledge leading to subsequent remembrance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पहले जो वस्तु की स्थिरता प्रतिपादन की गई, यहाँ उसका ही उपपादन किया जायेगा। अनुस्मृति का अर्थ है— पूर्वानुभूत वस्तु विषयक ज्ञान, अर्थात् प्रत्यभिज्ञा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2679,17 +2907,14 @@ What is (here) explained is that same permanence of things which has been alread
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is a fact that all things which were perceived in the past may be recognised, such recognition expressing itself in the form 'this is just that (I knew before).'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदेवेदमिति सर्वं वस्तुजातमतीतकालानुभूतं प्रत्यभिज्ञायते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The totality of things which have been experienced at a past time is recognised thus: This (which is seen now) is that indeed (which was seen before).
 </details>
@@ -2697,6 +2922,12 @@ The totality of things which have been experienced at a past time is recognised 
 <details><summary>ललित-कृष्णः</summary>
 
 पूर्वानुभूत समस्त वस्तु "यह वही वस्तु है" ऐसी प्रत्यभिज्ञा ज्ञान का विषय होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदेवेदमिति सर्वं वस्तुजातमतीतकालानुभूतं प्रत्यभिज्ञायते ।
 </details>
 </details>
 
@@ -2708,17 +2939,14 @@ The totality of things which have been experienced at a past time is recognised 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must you say that this is a mere erroneous assumption of oneness due to the fact of the thing now perceived being similar to the thing perceived before, as in the case of the flame (where a succession of flames continually produced anew is mistaken for one continuous flame); for you do not admit that there is one permanent knowing subject that could have that erroneous idea.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च भवद्भिर्ज्वालादिष्विव सादृश्यनिबन्धनोऽयमेकत्वव्यामोह इति वक्तुं शक्यम्, व्यामुह्यतो ज्ञातुरेकस्यानभ्युपगमात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And it is not possible for you to say that this is an error of identity (in regard to things) based upon similarity, as is the case with lamp-flames and such other things, because it is not accepted (by you) that there is one knower who is in error.
 </details>
@@ -2729,6 +2957,12 @@ And it is not possible for you to say that this is an error of identity (in rega
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च भवद्भिर्ज्वालादिष्विव सादृश्यनिबन्धनोऽयमेकत्वव्यामोह इति वक्तुं शक्यम्, व्यामुह्यतो ज्ञातुरेकस्यानभ्युपगमात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्य् अन्यानुभूतेनैकत्वं सादृश्यं वा स्वानुभूतस्यान्यो ऽनुसन्धत्ते ।
@@ -2736,17 +2970,14 @@ And it is not possible for you to say that this is an error of identity (in rega
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What one person has perceived, another cannot judge to be the same as, or similar to, what he is perceiving himself.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नह्यन्यानुभूतेनैकत्वं सादृश्यं वा स्वानुभूतस्यान्योऽनुसन्धत्ते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, one does not constantly meditate on the identity or similarity of one's own experience with that experienced by another.
 </details>
@@ -2754,6 +2985,12 @@ Indeed, one does not constantly meditate on the identity or similarity of one's 
 <details><summary>ललित-कृष्णः</summary>
 
 दूसरा कोई व्यक्ति किसी अन्य के अनुभूत विषय के साथ अपनी स्वानुभूति की एकता या सादृश्य तो मानता नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नह्यन्यानुभूतेनैकत्वं सादृश्यं वा स्वानुभूतस्यान्योऽनुसन्धत्ते ।
 </details>
 </details>
 
@@ -2765,17 +3002,14 @@ Indeed, one does not constantly meditate on the identity or similarity of one's 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If therefore you hold that there is an erroneous idea of oneness due to the perception of similarity residing in different things perceived at different times, you necessarily must acknowledge oneness on the part of the cognising subject.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो भिन्नकालवस्त्वाश्रयसादृश्यानुभवनिबन्धनमेकत्वव्यामोहं वदद्भिर्ज्ञातुरेकत्वमवश्याश्रयणीयम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, those who hold that there is an error of identity based on the experience of similarity abiding in things belonging to different periods of time, have necessarily to accept the oneness of the knower.
 </details>
@@ -2786,6 +3020,12 @@ Therefore, those who hold that there is an error of identity based on the experi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो भिन्नकालवस्त्वाश्रयसादृश्यानुभवनिबन्धनमेकत्वव्यामोहं वदद्भिर्ज्ञातुरेकत्वमवश्याश्रयणीयम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च ज्ञेयेष्व् अपि घटादिषु ज्वालादिष्व् इव भेद-साधन-प्रमाणम् उपलभामहे;
@@ -2793,9 +3033,22 @@ Therefore, those who hold that there is an error of identity based on the experi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of the flame there is a valid means of knowledge to prove that there really is a succession of similar flames, but in the case of the jar, we are not aware of such a means,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, we do not find any means of proving distinctions (from moment to moment) in regard to pots and other objects of knowledge also, as we find in regard to lamp-flames,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अग्निशिखा आदि में जैसा भेद साधक प्रमाण मिलता है, ज्ञातव्य घट आदि में वैसा प्रमाण नहीं मिलता
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2807,16 +3060,6 @@ In the case of the flame there is a valid means of knowledge to prove that there
 
 **घटादिषु ज्वालादिष्व् इवे**ति—उत्पत्ति-विनाश–सामग्र्य्-अनुवृत्त्य्-अभावाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, we do not find any means of proving distinctions (from moment to moment) in regard to pots and other objects of knowledge also, as we find in regard to lamp-flames,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अग्निशिखा आदि में जैसा भेद साधक प्रमाण मिलता है, ज्ञातव्य घट आदि में वैसा प्रमाण नहीं मिलता
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2826,17 +3069,14 @@ Further, we do not find any means of proving distinctions (from moment to moment
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and we therefore have no right to assume that recognition is due to the similarity of many successive jars.---
 </details>
 
-<details><summary>मूलम्</summary>
-
-येन सादृश्यनिबन्धनां प्रत्यभिज्ञां कल्पयेम।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 so that we may presume recognition as having similarity for its basis.
 </details>
@@ -2844,6 +3084,12 @@ so that we may presume recognition as having similarity for its basis.
 <details><summary>ललित-कृष्णः</summary>
 
 जिससे कि— प्रत्यभिज्ञा को सादृश्यमूलक भ्रम कहा जा सके।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+येन सादृश्यनिबन्धनां प्रत्यभिज्ञां कल्पयेम।
 </details>
 </details>
 
@@ -2861,17 +3107,14 @@ so that we may presume recognition as having similarity for its basis.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Perhaps you will here argue as follows. The momentariness of jars and the like is proved by Perception as well as Inference. Perception in the first place presents as its object the present thing which is different from non-present things, in the same way as it presents the blue thing as different from the yellow; it is in this way that we know the difference of the present thing from the past and the future. Inference again proceeds as follows – jars and the like are momentary because they produce effects and have existence (sattva); what is non-momentary, such as the horn of a hare, does not produce effects and does not possess existence.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यदपि चेदमुच्यते प्रत्यक्षानुमानाभ्यां घटादेः क्षणिकत्वं सिध्यति; प्रत्यक्षं तावद्वर्तमानार्थविषयमवर्तमानाद्वस्तुनो व्यावृत्तं स्वविषयमवगमयति, नीलमिव पीतात् । एवं च भूतभविष्यद्भ्यां वर्तमानस्य वस्त्वन्तरत्वमवगतं भवति। अनुमानमपि अर्थक्रियाकारित्वात्सत्त्वाच्च घटादिः क्षणिकः, यदक्षणिकं शशविषाणादि, तदनर्थक्रियाकार्यसच्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And suppose it is said: The momentariness of pots etc. is proved by perception and inference. Surely, perception which relates to external objects existing in the present time gives rise to the knowledge that its own external object is logically excluded from things not existing in the present time, in the same way in which the blue colour is (logically excluded) from the yellow. And thus whatever exists in the present time is understood to be a distinct thing from what was existent in the past or will be existent in the future. Inference also may run thus: Pots etc. are momentary, because they serve a purposeful object and are existent entities. What is not momentary, as, for instance, the (imaginary) horns of the hare etc.—that is an unreal thing.
 
@@ -2884,6 +3127,12 @@ And suppose it is said: The momentariness of pots etc. is proved by perception a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यदपि चेदमुच्यते प्रत्यक्षानुमानाभ्यां घटादेः क्षणिकत्वं सिध्यति; प्रत्यक्षं तावद्वर्तमानार्थविषयमवर्तमानाद्वस्तुनो व्यावृत्तं स्वविषयमवगमयति, नीलमिव पीतात् । एवं च भूतभविष्यद्भ्यां वर्तमानस्य वस्त्वन्तरत्वमवगतं भवति। अनुमानमपि अर्थक्रियाकारित्वात्सत्त्वाच्च घटादिः क्षणिकः, यदक्षणिकं शशविषाणादि, तदनर्थक्रियाकार्यसच्च।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा अन्त्य-घट-क्षण-सत्त्वात् पूर्व-घट-क्षण-सत्त्वानि विनाशीनि,  
@@ -2892,17 +3141,14 @@ And suppose it is said: The momentariness of pots etc. is proved by perception a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude from the existence of the last momentary jar that the preceding jar-existences also are perishable, just because they are momentary existences like the existence of the last jar.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा अन्त्यघटक्षणसत्त्वात्पूर्वघटक्षणसत्त्वानि विनाशीनि, घटक्षणसत्त्वात्, अन्त्यघटक्षणसत्त्ववत् – इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, all the momentary existences of a pot prior to the existence at the last moment are destructible, because they are momentary existences of the pot, like the existence of the pot at the last moment.
 </details>
@@ -2913,6 +3159,12 @@ Similarly, all the momentary existences of a pot prior to the existence at the l
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा अन्त्यघटक्षणसत्त्वात्पूर्वघटक्षणसत्त्वानि विनाशीनि, घटक्षणसत्त्वात्, अन्त्यघटक्षणसत्त्ववत् – इति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तच् च कार्य-कारण-भावानुपपत्त्यादिभिः पूर्वम् एव निरस्तम्।
@@ -2920,9 +3172,24 @@ Similarly, all the momentary existences of a pot prior to the existence at the l
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But both this perception and this inference have already been disproved by what was said above about the impossibility of momentary existences standing to one another in the relation of cause and effect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+All this has already been disproved on the ground, among others, that the relation of cause and effect (under those conditions) is itself inappropriate.
+
+> **Note 929:** Recognition is perception supported by inference: and by its help, the inference of the momentariness of things which is opposed to perception, is set aside, as shown in the immediately preceding Sūtras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि कार्यकारण भाव की अनुपपत्ति बतलाते हुए इस मत का पहले ही निराकरण कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2942,18 +3209,6 @@ But both this perception and this inference have already been disproved by what 
 **तच् च कार्य-कारणे**ति—तर्कानुगृहीत-प्रत्यभिज्ञा-प्रत्यक्षेण तर्क-विरुद्धम् अनुमानं बाधितम् इत्य् अर्थः ।  
 **कार्य-कारण-भावानुपपत्त्यादिभिर्** इति—प्रत्यक्षानुमान-साधारणं दूषणम् उक्तम्, अथ प्रत्यक्षस्य क्षणिक-विषयत्वं दूषयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All this has already been disproved on the ground, among others, that the relation of cause and effect (under those conditions) is itself inappropriate.
-
-> **Note 929:** Recognition is perception supported by inference: and by its help, the inference of the momentariness of things which is opposed to perception, is set aside, as shown in the immediately preceding Sūtras.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि कार्यकारण भाव की अनुपपत्ति बतलाते हुए इस मत का पहले ही निराकरण कर चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2963,9 +3218,22 @@ All this has already been disproved on the ground, among others, that the relati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, that difference of the present object from the non-present object which is intimated by Perception does not prove the present object to be a different _thing_ (from the past object of Perception),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, falling as it does within the range of perception, the logical exclusion of what exists in the present time from what does not exist in the present time, does not give rise to the knowledge that whatever thing exists in the present time assumes the condition of a different entity (at another time).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+एक बात और भी है कि— वर्त्तमान की जो अवर्त्तमान वस्तु से व्यावृत्ति (भेद) है, वह प्रत्यक्ष होते हुए भी, वस्तुतः उस वस्तु से भिन्नता नहीं बतलाती,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2981,16 +3249,6 @@ Moreover, that difference of the present object from the non-present object whic
 पूर्वोत्तरावस्थातो वर्तमानत्वावस्था-भेदश् चेति क्षणिकत्व-साधकतयोच्यते ।  
 एकस्य नीलत्वोत्पलत्व-योगवत् काल-द्वय-योगाविरोधात् न क्षणिकत्व-साधकता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, falling as it does within the range of perception, the logical exclusion of what exists in the present time from what does not exist in the present time, does not give rise to the knowledge that whatever thing exists in the present time assumes the condition of a different entity (at another time).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-एक बात और भी है कि— वर्त्तमान की जो अवर्त्तमान वस्तु से व्यावृत्ति (भेद) है, वह प्रत्यक्ष होते हुए भी, वस्तुतः उस वस्तु से भिन्नता नहीं बतलाती,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3001,9 +3259,22 @@ Moreover, falling as it does within the range of perception, the logical exclusi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but merely its being connected with the present time. This does not prove it to be a different thing, for the same thing can be connected with different times.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+On the contrary, it gives rise only to a capability (on the part of things existent at the present moment) to be associated with the present moment. And by this much, it is not proved that it (i.e., whatever exists at the present moment) acquires the character of a different entity (from what exists at other moments), because it itself can possibly be in association with a different moment.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु उस वस्तु का वर्त्तमान काल में अस्तित्व ही ज्ञापन करती है, इसलिए उसकी पृथक् वस्तुता नहीं सिद्ध होती और उस वर्त्तमान वस्तु का ही कालान्तर के साथ संबंध संभव हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3015,16 +3286,6 @@ but merely its being connected with the present time. This does not prove it to 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **किञ्चे**ति—**तस्यैवे**ति—यथा वस्तुनो नीलत्वोत्पलत्व-योगो न वस्त्व्-अन्तरत्व-साधकस् तथा काल-द्वय-योगो ऽपि सम्भवतीत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-On the contrary, it gives rise only to a capability (on the part of things existent at the present moment) to be associated with the present moment. And by this much, it is not proved that it (i.e., whatever exists at the present moment) acquires the character of a different entity (from what exists at other moments), because it itself can possibly be in association with a different moment.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु उस वस्तु का वर्त्तमान काल में अस्तित्व ही ज्ञापन करती है, इसलिए उसकी पृथक् वस्तुता नहीं सिद्ध होती और उस वर्त्तमान वस्तु का ही कालान्तर के साथ संबंध संभव हो जाता है।
 </details>
 </details>
 
@@ -3038,9 +3299,22 @@ On the contrary, it gives rise only to a capability (on the part of things exist
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The two reasons again which were said to prove the momentariness of jars are invalid because they may be made to prove just the contrary of what they are alleged to prove.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Two causes, however, have been given above to prove the momentariness of a thing—that it is an existence and that it has to serve a purposeful object: this leads to the fallacy of contradiction, because it (i.e., the twofold cause) forms the means of proving the opposite of what is intended to be proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्षणिकत्व साधन के लिए जो सत्त्व और अर्थक्रियाकारिता, इन दो कारणों का उल्लेख किया है, वह भी तुम्हारे अभिप्राय का प्रतिपादक न होकर विरुद्ध ही सिद्ध होता है। उससे क्षणिकता सिद्ध नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3062,16 +3336,6 @@ The two reasons again which were said to prove the momentariness of jars are inv
 **यत् त्व्** इति—तद् अभिमत-विपरीत-साधनत्वात् विपर्ययेणापि व्याप्ति-सद्-भावात् विरुद्धं विपरीतस्यापि साधकम् इत्य् अर्थः ।  
 विपरीत-व्याप्तिं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Two causes, however, have been given above to prove the momentariness of a thing—that it is an existence and that it has to serve a purposeful object: this leads to the fallacy of contradiction, because it (i.e., the twofold cause) forms the means of proving the opposite of what is intended to be proved.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्षणिकत्व साधन के लिए जो सत्त्व और अर्थक्रियाकारिता, इन दो कारणों का उल्लेख किया है, वह भी तुम्हारे अभिप्राय का प्रतिपादक न होकर विरुद्ध ही सिद्ध होता है। उससे क्षणिकता सिद्ध नहीं होती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3083,22 +3347,14 @@ Two causes, however, have been given above to prove the momentariness of a thing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For we may argue as follows – From existence and from their having effects it follows that jars, and so on, are permanent; for whatever is non-permanent, is non-existent, and does not produce effects, as e.g. the horn of a hare.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत्त्वादर्थक्रियाकारित्वाद्वा घटादि स्थास्नु, यदस्थास्नु तदसदनर्थक्रियाकारि च, यथा शशविषाणमित्यपि हि वक्तुं शक्यम् ।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**सत्त्वाद्** इति—प्रकरण-समत्वम् उक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is indeed possible to argue thus: A pot or some such thing is permanent, either because it is an existence, or because it serves a purposeful object: whatever is not permanent, that is non-existent and does not serve any purposeful object, as, for instance, the horns of a hare.
 
@@ -3111,6 +3367,17 @@ It is indeed possible to argue thus: A pot or some such thing is permanent, eith
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सत्त्वादर्थक्रियाकारित्वाद्वा घटादि स्थास्नु, यदस्थास्नु तदसदनर्थक्रियाकारि च, यथा शशविषाणमित्यपि हि वक्तुं शक्यम् ।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**सत्त्वाद्** इति—प्रकरण-समत्वम् उक्तम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किञ्च अर्थ-क्रिया-कारित्वम् अक्षणिकत्वम् एव साधयेत्।
@@ -3118,9 +3385,24 @@ It is indeed possible to argue thus: A pot or some such thing is permanent, eith
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The capacity of producing effects can in fact be used only to prove non-momentariness on the part of jars, and so on;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, to be able to serve a purposeful object may certainly help to prove what is other than momentariness.
+
+> **Note 931:** The fallacy here is known as viruddha, as the middle term proves the opposite of what is intended to be proved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा— अर्थक्रियाकारिता वस्तु की अक्षणिकता का ही साधन करती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3137,18 +3419,6 @@ The capacity of producing effects can in fact be used only to prove non-momentar
 
 अर्थ-क्रिया-कारित्वस्य हेतोर् अभिमत-विरुद्धस्यैव साधकत्वम् आह—**किञ्चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, to be able to serve a purposeful object may certainly help to prove what is other than momentariness.
-
-> **Note 931:** The fallacy here is known as viruddha, as the middle term proves the opposite of what is intended to be proved.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा— अर्थक्रियाकारिता वस्तु की अक्षणिकता का ही साधन करती है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3158,9 +3428,22 @@ Again, to be able to serve a purposeful object may certainly help to prove what 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for as things perishing within a moment are not capable of acting, they are not capable of producing effects.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it has been already stated that things which undergo momentary destruction are incapable of leading to any practical realisations, and therefore (in relation to themselves) they cannot serve any useful object.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्षणध्वंसी पदार्थों में जब किसी प्रकार की कार्यक्षमता ही नहीं है, तब उसमें अर्थक्रियाकारिता भी संभव नहीं है, ऐसा पहले ही कह चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3173,16 +3456,6 @@ for as things perishing within a moment are not capable of acting, they are not 
 **व्यापारासम्भवात्** - व्यापारस्य हेतुत्वम् आश्रयत्वं च न सम्भवति, उत्पत्त्य्-अनन्तर-क्षण एव विनष्टत्वात्, अतो नाभिमत-कार्य-करत्वम् इत्य् अर्थः;  
 समीहित-विपर्यय-साधनो विरुद्ध इति विरुद्ध-लक्षणम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it has been already stated that things which undergo momentary destruction are incapable of leading to any practical realisations, and therefore (in relation to themselves) they cannot serve any useful object.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्षणध्वंसी पदार्थों में जब किसी प्रकार की कार्यक्षमता ही नहीं है, तब उसमें अर्थक्रियाकारिता भी संभव नहीं है, ऐसा पहले ही कह चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3193,9 +3466,24 @@ Indeed, it has been already stated that things which undergo momentary destructi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Further, as it is seen in the case of the last momentary existence that its destruction is due to a visible cause (viz. the blow of a hammer or the like), the proper conclusion is that also the other momentary jars (preceding the last one) require visible causes for their destruction; and (as no such causes are seen, it follows that) the jar is permanent and continuous up to the time when a destructive cause, such as the blow of a hammer, supervenes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the last momentary existence of a pot is seen to undergo destruction as the result of a (visible and external) cause (like the stroke of a mallet); therefore the other momentary existences of the pot can also undergo such destruction as is brought about by certain causes; thus, till (the stroke with) the mallet and such causes overtake it, there is certainly permanence (for the pot).
+
+> **Note 932:** Because the pot undergoes destruction at the last moment of its existence, it is inferred by the Buddhists to undergo destruction every moment. The reply is given here that the destruction of the pot at the last moment is due to causes other than its essential nature, and that, in the absence of such causes, there is no basis for proving the momentariness of the pot during other moments. There is a variant reading, mudgarādihetunipātāt, for amudgarādihetunipātāt adopted for the translation. With prāk understood, the meaning is the same.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा— अंतिम घट क्षण का जब कारणाधीन विनाश देखा जाता है, तब अन्यान्य घटक्षणों का कारणाधीन विनाश भी निश्चित है, अतः मुद्गर आदि विनाश हेतु के प्राप्त होने तक स्थिरत्व ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3212,18 +3500,6 @@ Further, as it is seen in the case of the last momentary existence that its dest
 
 घट-क्षण-सत्त्वस्य हेतोः सोपाधिकत्वम् आह—**तथा ऽन्त्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the last momentary existence of a pot is seen to undergo destruction as the result of a (visible and external) cause (like the stroke of a mallet); therefore the other momentary existences of the pot can also undergo such destruction as is brought about by certain causes; thus, till (the stroke with) the mallet and such causes overtake it, there is certainly permanence (for the pot).
-
-> **Note 932:** Because the pot undergoes destruction at the last moment of its existence, it is inferred by the Buddhists to undergo destruction every moment. The reply is given here that the destruction of the pot at the last moment is due to causes other than its essential nature, and that, in the absence of such causes, there is no basis for proving the momentariness of the pot during other moments. There is a variant reading, mudgarādihetunipātāt, for amudgarādihetunipātāt adopted for the translation. With prāk understood, the meaning is the same.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा— अंतिम घट क्षण का जब कारणाधीन विनाश देखा जाता है, तब अन्यान्य घटक्षणों का कारणाधीन विनाश भी निश्चित है, अतः मुद्गर आदि विनाश हेतु के प्राप्त होने तक स्थिरत्व ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3235,17 +3511,14 @@ Similarly, the last momentary existence of a pot is seen to undergo destruction 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that hammers and the like are not the causes of destruction, but only the causes of the origination of a new series of momentary existences dissimilar to the former ones – in the case of the jar, e.g. of a series of momentary fragments of a jar; for we have proved before that the destruction of jars, and so on, means nothing but their passing over into a different condition, e.g. that of fragments.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च वाच्यं न मुद्गरादयो विनाशहेतवः, अपि तु कपालादिविसदृशसन्तानोत्पत्तिहेतव इति, कपालत्वावस्थापत्तिरेव घटादीनां विनाश इत्युपपादितत्वात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It should not, however, be urged that that (stroke with the) mallet and other such things are no causes of destruction, but that, on the contrary, they are the causes of producing the (two) halves of the pot and other such series of things which are distinct (from the pot); because it has been already explained that the destruction of the pots etc. is nothing other than the attainment of the condition of being the two halves of the pot (etc.).
 </details>
@@ -3253,6 +3526,12 @@ It should not, however, be urged that that (stroke with the) mallet and other su
 <details><summary>ललित-कृष्णः</summary>
 
 यह भी नहीं कह सकते कि— मुद्गर आदि विनाश के कारण नहीं हैं, केवल कपाल के रूप में परिवर्तित घटावयव ही विनाश के कारण हैं; कपाल के रूप में परिवर्तित हो जाना ही तो घट का विनाश है, ऐसा पहले भी कह चुके हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च वाच्यं न मुद्गरादयो विनाशहेतवः, अपि तु कपालादिविसदृशसन्तानोत्पत्तिहेतव इति, कपालत्वावस्थापत्तिरेव घटादीनां विनाश इत्युपपादितत्वात् ।
 </details>
 </details>
 
@@ -3264,9 +3543,22 @@ It should not, however, be urged that that (stroke with the) mallet and other su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And even if destruction were held to be something different from the origination of fragments, it would yet be reasonable to infer, on the ground of immediate succession in time, that the cause of the destruction is the blow of the hammer.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even if the destruction (of a pot) is admitted to be a different condition from the production of the (two) halves of the pot, it is proper (to hold) that, owing to their directly preceding it, (the stroke with) the mallet and other such things form the causes of the destruction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विनाश को यदि कपाल से भिन्न मानते हो तो, मुद्गर के प्रहार के बाद जो घट का विनाश दीखता है, उसे देखकर मुद्गर आदि ही विनाश के कारण सिद्ध होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3278,16 +3570,6 @@ And even if destruction were held to be something different from the origination
 
 **आनन्तर्याद्य्-उक्तम्** इति—न हि घटे तिष्ठति कपालोत्पत्तिः, अपि तु विनाशाद् अनन्तरम् एवोत्पत्तिः;  
 मुद्गराभिघाताद्य्-अनन्तर-भावी विनाश इति अनन्तर-भाविनं प्रति हेतुत्वं युक्तं न तु व्यवहितं प्रतीत्य् अभिप्रायः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even if the destruction (of a pot) is admitted to be a different condition from the production of the (two) halves of the pot, it is proper (to hold) that, owing to their directly preceding it, (the stroke with) the mallet and other such things form the causes of the destruction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विनाश को यदि कपाल से भिन्न मानते हो तो, मुद्गर के प्रहार के बाद जो घट का विनाश दीखता है, उसे देखकर मुद्गर आदि ही विनाश के कारण सिद्ध होते हैं।
 </details>
 </details>
 
@@ -3301,17 +3583,14 @@ Even if the destruction (of a pot) is admitted to be a different condition from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence it is impossible to deny in any way the permanency of things as proved by the fact of recognition.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतः प्रत्यभिज्ञया स्थिरत्वमवगम्यमानं न केनापि प्रकारेणापह्नोतुं शक्यम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the permanence of things, which is known through recognitive perception, is not capable of being negatived in any manner whatsoever.
 </details>
@@ -3319,6 +3598,12 @@ Therefore, the permanence of things, which is known through recognitive percepti
 <details><summary>ललित-कृष्णः</summary>
 
 इस प्रकार प्रत्यभिज्ञा से ज्ञात वस्तु की स्थिरता को किन्हीं भी प्रमाणों से झुठलाया नहीं जा सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः प्रत्यभिज्ञया स्थिरत्वमवगम्यमानं न केनापि प्रकारेणापह्नोतुं शक्यम्।
 </details>
 </details>
 
@@ -3333,9 +3618,24 @@ Therefore, the permanence of things, which is known through recognitive percepti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He who maintains that recognition which has for its object the oneness of a thing connected with successive points of time has for its objects different things, might as well say that several cognitions of, let us say, blue colour have for their object something different from blue colour. Moreover, for him who maintains the momentariness of the cognising subject and of the objects of cognition, it would be difficult indeed to admit the fact of Inference which presupposes the ascertainment and remembrance of general propositions. He would in fact not be able to set forth the reason required to prove his assertion that things are momentary; for the speaker perishes in the very moment when he states the proposition to be proved, and another person is unable to complete what has been begun by another and about which he himself does not know anything.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+One who says that the recognitive perception which relates to the oneness of a thing connected with an earlier and a later time, relates to a different entity—says that the knowledge relating to blueness etc. relates to a thing other than blueness etc. Further, according to those who hold that the knower and the known are momentary in character, the admission of the logical process of inference also—which is based on the ascertainment of (the) invariable concomitance (of the middle and major terms), and also on the remembrance of that (invariable concomitance)—can hardly be entertained. Similarly, the statement, among others, of the reason in conformity with the proposition to be proved, "This is momentary," cannot also appropriately result to you, because, at the very moment that the proposition to be proved is stated, the speaker (thereof) has gone out of existence. Indeed, it is not possible for those who do not know what has been stated by another to complete it.
+
+> **Note 933:** It is stated here that inference is possible neither for oneself nor for others, so long as the momentariness of things is believed in. The latter arises from the former and is expressed in the formal syllogism. Of the distinction between the two, Croce has said: "Indian logic studies the naturalistic syllogism in itself, as internal thought, distinguishing it from the syllogism for others, that is to say, from the more or less usual but always extrinsic and accidental forms of communication and dispute." (Logic as the Science of Pure Concept).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और यदि अतीत और वर्त्तमान कालवर्ती एक वस्तु विषयक प्रत्यभिज्ञा के विषय भेद की कल्पना करते हो तो, नीलिमा विषयक ज्ञान को भी नीलादि भिन्न पदार्थ विषयक मानना पड़ेगा। तथा जो— प्रमाता (ज्ञाता) और प्रमेय (ज्ञेय) इन दोनों के क्षणिक होने से अनुमानोपयोगी व्याप्ति के अवधारण और उसके स्मरण पूर्वक अनुमान की कल्पना को भी सहज नहीं माना जा सकता, ऐसा मानने से "यह क्षणिक है" इत्यादि प्रतिज्ञा का उल्लेख भी उत्पन्न नहीं हो सकेगा, क्योंकि— आपके मतानुसार तो साध्यनिर्देश के उपक्रम काल तक वक्ता को नष्ट हो जाना चाहिए, दूसरे को वह बता भी कैसे सकेगा तथा दूसरा बिना जाने उस कार्य को पूरा भी कैसे कर सकेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3364,18 +3664,6 @@ He who maintains that recognition which has for its object the oneness of a thin
 एक-ज्ञानतयैवावभासमानत्वात् सम्प्रतिपन्नैक-ज्ञानवत्; एकत्वं हि प्रतीयते;  
 नापि विषयानुपपत्तिः, एकस्य वस्तुनः काल-द्वय-सम्बन्ध-विषयत्वात् काल-विशिष्टाकारे कालान्तरान्वय-परत्वाभावात् ॥ 24 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-One who says that the recognitive perception which relates to the oneness of a thing connected with an earlier and a later time, relates to a different entity—says that the knowledge relating to blueness etc. relates to a thing other than blueness etc. Further, according to those who hold that the knower and the known are momentary in character, the admission of the logical process of inference also—which is based on the ascertainment of (the) invariable concomitance (of the middle and major terms), and also on the remembrance of that (invariable concomitance)—can hardly be entertained. Similarly, the statement, among others, of the reason in conformity with the proposition to be proved, "This is momentary," cannot also appropriately result to you, because, at the very moment that the proposition to be proved is stated, the speaker (thereof) has gone out of existence. Indeed, it is not possible for those who do not know what has been stated by another to complete it.
-
-> **Note 933:** It is stated here that inference is possible neither for oneself nor for others, so long as the momentariness of things is believed in. The latter arises from the former and is expressed in the formal syllogism. Of the distinction between the two, Croce has said: "Indian logic studies the naturalistic syllogism in itself, as internal thought, distinguishing it from the syllogism for others, that is to say, from the more or less usual but always extrinsic and accidental forms of communication and dispute." (Logic as the Science of Pure Concept).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और यदि अतीत और वर्त्तमान कालवर्ती एक वस्तु विषयक प्रत्यभिज्ञा के विषय भेद की कल्पना करते हो तो, नीलिमा विषयक ज्ञान को भी नीलादि भिन्न पदार्थ विषयक मानना पड़ेगा। तथा जो— प्रमाता (ज्ञाता) और प्रमेय (ज्ञेय) इन दोनों के क्षणिक होने से अनुमानोपयोगी व्याप्ति के अवधारण और उसके स्मरण पूर्वक अनुमान की कल्पना को भी सहज नहीं माना जा सकता, ऐसा मानने से "यह क्षणिक है" इत्यादि प्रतिज्ञा का उल्लेख भी उत्पन्न नहीं हो सकेगा, क्योंकि— आपके मतानुसार तो साध्यनिर्देश के उपक्रम काल तक वक्ता को नष्ट हो जाना चाहिए, दूसरे को वह बता भी कैसे सकेगा तथा दूसरा बिना जाने उस कार्य को पूरा भी कैसे कर सकेगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3385,9 +3673,21 @@ One who says that the recognitive perception which relates to the oneness of a t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 25\. Not from non-entity, this not being observed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 25. Nāsato'dṛṣṭatvāt (199)**
+
+(The external world cannot be known from inference) because in regard to what has ceased to exist, it (i.e., the passing over of its properties to another thing) is not seen.
+
+> **Note 934:** This Sūtra is explained by Śaṅkara as refuting Buddhist nihilism.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3405,15 +3705,6 @@ One who says that the recognitive perception which relates to the oneness of a t
 उत्तरोत्पादे इत्यादि-सूत्र-षट्कं दृष्टानुबन्धि-दूषण-परम् इति,  
 तद्-अनन्तरं तत्-परिहाराय सौत्रान्तिकावसरः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 25. Nāsato'dṛṣṭatvāt (199)**
-
-(The external world cannot be known from inference) because in regard to what has ceased to exist, it (i.e., the passing over of its properties to another thing) is not seen.
-
-> **Note 934:** This Sūtra is explained by Śaṅkara as refuting Buddhist nihilism.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3423,17 +3714,14 @@ One who says that the recognitive perception which relates to the oneness of a t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far we have set forth the arguments refuting the views of the Vaibhāshikas as well as the Sautrāntikas – both which schools maintain the reality of external things.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं तावद्वैभाषिकसौत्रान्तिकयोर्बाह्यार्थास्तित्ववादिनोस्साधारणानि दूषणान्युक्तानि;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 So far, surely, those errors have been pointed out which belong in common to the Vaibhāṣikas and the Sautrāntikas, who both maintain the reality of the external objects.
 </details>
@@ -3441,6 +3729,12 @@ So far, surely, those errors have been pointed out which belong in common to the
 <details><summary>ललित-कृष्णः</summary>
 
 बाह्य पदार्थ के अस्तित्व मानने वाले वैभाषिक और सौत्रांतिकों के मत के साधारण दोषों का दिग्दर्शन कराया गया।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं तावद्वैभाषिकसौत्रान्तिकयोर्बाह्यार्थास्तित्ववादिनोस्साधारणानि दूषणान्युक्तानि;
 </details>
 </details>
 
@@ -3452,9 +3746,22 @@ So far, surely, those errors have been pointed out which belong in common to the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the Sautrāntika comes forward and opposes one of the arguments set forth by us above, viz. that, on the view of general momentariness. nothing can ever become an object of cognition, since the thing which enters into connexion with the sense-organ is no longer in existence when the cognition originates.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being so, what has been stated above to the effect that, (according to the theory of the momentariness of all things) at the time of the genesis of the knowledge relating to an object brought into contact with the senses, that (object) is not existent, and therefore it is not possible for any object to become an object of knowledge—in regard to that, the Sautrāntika raises the following objection.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उनमें जो यह कहा कि— ज्ञानोत्पत्ति के समय इन्द्रिय संयुक्त विषय की स्थिति न होने से कोई वस्तु ज्ञान का विषय नहीं हो सकती—इस पर सौत्रांतिक प्रतिपक्षी के रूप में कहते हैं कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3469,16 +3776,6 @@ Now the Sautrāntika comes forward and opposes one of the arguments set forth by
 **तत्र यद् उक्तम्** इति—उत्तरोत्पादे चेत्यादि सूत्र-षट्कं दृष्ट-मुखेन दूषण-परम्,  
 अतो दृष्टानुबन्धि-दूषणानन्तरं सौत्रान्तिकावसरः दृष्टानुबन्धि-दूषण-परिहारार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being so, what has been stated above to the effect that, (according to the theory of the momentariness of all things) at the time of the genesis of the knowledge relating to an object brought into contact with the senses, that (object) is not existent, and therefore it is not possible for any object to become an object of knowledge—in regard to that, the Sautrāntika raises the following objection.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उनमें जो यह कहा कि— ज्ञानोत्पत्ति के समय इन्द्रिय संयुक्त विषय की स्थिति न होने से कोई वस्तु ज्ञान का विषय नहीं हो सकती—इस पर सौत्रांतिक प्रतिपक्षी के रूप में कहते हैं कि—
-</details>
 </details>
 
 ## ज्ञेयार्थस्य ज्ञानसमकालवर्तितायाः अनुपयोगिता, सौत्रान्तिकोक्ता
@@ -3490,17 +3787,14 @@ It being so, what has been stated above to the effect that, (according to the th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is not, he says, the persistence of the thing up to the time of cognition which is the cause of its becoming an object of cognition.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न ज्ञानकालेऽनवस्थानमर्थस्य ज्ञानाविषयत्वहेतुः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The non-existence of a thing at the time of its knowledge need not result in its not becoming an object of knowledge.
 </details>
@@ -3511,6 +3805,12 @@ The non-existence of a thing at the time of its knowledge need not result in its
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न ज्ञानकालेऽनवस्थानमर्थस्य ज्ञानाविषयत्वहेतुः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञानोत्पत्ति-हेतुत्वम् एव हि ज्ञान-विषयत्वम् ।
@@ -3518,17 +3818,14 @@ The non-existence of a thing at the time of its knowledge need not result in its
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To be an object of cognition means nothing more than to be the cause of the origination of cognition.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्ञानोत्पत्तिहेतुत्वमेव हि ज्ञानविषयत्वम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, it is only the property of being the cause of the origin of knowledge that constitutes being the object of knowledge.
 
@@ -3541,6 +3838,12 @@ Indeed, it is only the property of being the cause of the origin of knowledge th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ज्ञानोत्पत्तिहेतुत्वमेव हि ज्ञानविषयत्वम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चैतावता चक्षुर्-आदेः ज्ञान-विषयत्व-प्रसङ्गः,  
@@ -3549,17 +3852,14 @@ Indeed, it is only the property of being the cause of the origin of knowledge th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor does this definition imply that the sense-organs also are the objects of cognition. For a cause of cognition is held to be an object of cognition only in so far as it imparts to the cognition its own form (and this the sense-organs do not).
 </details>
 
-<details><summary>मूलम्</summary>
-
-न चैतावता चक्षुरादेः ज्ञानविषयत्वप्रसङ्गः, स्वाकारसमर्पणेन ज्ञानहेतोरेव ज्ञानविषयत्वाभ्युपगमात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And by so much it does not follow that the eye etc. (which are the causes of the origin of knowledge) form the objects of knowledge; because it is admitted that the condition of becoming the object of knowledge comes to the object of knowledge only through giving up its own form (to the consciousness).
 </details>
@@ -3570,6 +3870,12 @@ And by so much it does not follow that the eye etc. (which are the causes of the
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न चैतावता चक्षुरादेः ज्ञानविषयत्वप्रसङ्गः, स्वाकारसमर्पणेन ज्ञानहेतोरेव ज्ञानविषयत्वाभ्युपगमात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्ञाने स्वाकारं समर्प्य विनष्टो ऽप्य् अर्थो ज्ञान-गतेन नीलाद्याकारेणानुमीयते।
@@ -3577,17 +3883,14 @@ And by so much it does not follow that the eye etc. (which are the causes of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now even a thing that has perished may have imparted its form to the cognition, and on the basis of that form, blue colour, and so on, the thing itself is inferred.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्ञाने स्वाकारं समर्प्य विनष्टोऽप्यर्थो ज्ञानगतेन नीलाद्याकारेणानुमीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Although a thing has disappeared after giving up its own form (to the consciousness), it is nevertheless inferred to exist in the form of blueness etc., which is found in association with knowledge.
 </details>
@@ -3595,6 +3898,12 @@ Although a thing has disappeared after giving up its own form (to the consciousn
 <details><summary>ललित-कृष्णः</summary>
 
 नील आदि दृश्य पदार्थ अपने आकार से नीलिमा विषयक ज्ञान कराकर यदि नष्ट भी हो जावें, तो भी नीले आकार को देखकर उनका अनुमान हो सकता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्ञाने स्वाकारं समर्प्य विनष्टोऽप्यर्थो ज्ञानगतेन नीलाद्याकारेणानुमीयते।
 </details>
 </details>
 
@@ -3606,9 +3915,22 @@ Although a thing has disappeared after giving up its own form (to the consciousn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said (as the Yogācāras do) that the form of subsequent cognitions is due to the action of previous cognitions (and not to the external thing); for on this hypothesis it could not be explained how in the midst of a series of cognitions of blue colour there all at once arises the cognition of yellow colour.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the form of every posterior state of knowledge does not result from every prior state of knowledge; because then it will follow that during the existence of a series of states of knowledge relating to blueness, the state of knowledge relating to the yellow colour cannot originate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह नहीं कह सकते कि पूर्व-पूर्व ज्ञान की सहायता से ही उत्तरोत्तर ज्ञान के आकार की सिद्धि होती है, ऐसा मानने से नीलाकार में पीताकार की प्रतीति न हो सकेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3625,16 +3947,6 @@ Nor can it be said (as the Yogācāras do) that the form of subsequent cognition
 
 योगाचार-मतम् आशङ्क्य दूषयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the form of every posterior state of knowledge does not result from every prior state of knowledge; because then it will follow that during the existence of a series of states of knowledge relating to blueness, the state of knowledge relating to the yellow colour cannot originate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह नहीं कह सकते कि पूर्व-पूर्व ज्ञान की सहायता से ही उत्तरोत्तर ज्ञान के आकार की सिद्धि होती है, ऐसा मानने से नीलाकार में पीताकार की प्रतीति न हो सकेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3644,17 +3956,14 @@ Moreover, the form of every posterior state of knowledge does not result from ev
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The manifold character of cognitions must therefore be held to be due to the manifold character of real thing.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽर्थकृतमेव ज्ञानवैचित्र्यम् – इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the variety relating to knowledge is solely due to the external objects.
 
@@ -3664,6 +3973,12 @@ Therefore, the variety relating to knowledge is solely due to the external objec
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए मानना होगा कि ज्ञेय विषय ही ज्ञानगत वैचित्र्य (पार्थक्य) का कारण होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽर्थकृतमेव ज्ञानवैचित्र्यम् – इति ।
 </details>
 </details>
 
@@ -3678,9 +3993,22 @@ Therefore, the variety relating to knowledge is solely due to the external objec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this we reply 'not from non-entity; this not being observed.' The special forms of cognition, such as blue colour, and so on, cannot be the forms of things that have perished, and therefore are not in Being,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this, the reply is given thus: "(The external world cannot be known from inference) because in regard to what has ceased to exist, it (i.e., the passing over of its properties to another thing) is not seen" (Ved. Sūt. II. 2. 25). The above-mentioned blueness and other forms which are found in association with knowledge—they cannot be the forms of external objects which have disappeared out of existence and which are not really existent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सूत्रकार— "नासतोऽदृष्टत्वात्" सूत्र प्रस्तुत करते हैं, वे कहते हैं कि— ज्ञान में जो नीलादि विषयक आकार दीखता है, वह कभी विनष्ट अर्थात् असत् पदार्थ का आकार नहीं हो सकता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3692,16 +4020,6 @@ To this we reply 'not from non-entity; this not being observed.' The special for
 
 **अत्र** इत्यादि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this, the reply is given thus: "(The external world cannot be known from inference) because in regard to what has ceased to exist, it (i.e., the passing over of its properties to another thing) is not seen" (Ved. Sūt. II. 2. 25). The above-mentioned blueness and other forms which are found in association with knowledge—they cannot be the forms of external objects which have disappeared out of existence and which are not really existent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सूत्रकार— "नासतोऽदृष्टत्वात्" सूत्र प्रस्तुत करते हैं, वे कहते हैं कि— ज्ञान में जो नीलादि विषयक आकार दीखता है, वह कभी विनष्ट अर्थात् असत् पदार्थ का आकार नहीं हो सकता,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3711,12 +4029,9 @@ To this, the reply is given thus: "(The external world cannot be known from infe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why?
 </details>
@@ -3727,6 +4042,12 @@ Why?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुतः?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अदृष्टत्वात् – न खलु धर्मिणि विनष्टे तद्-धर्मस्यार्थान्तरे सङ्क्रमणं दृष्टम्।
@@ -3734,17 +4055,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since this is not observed. For it is not observed that when a substrate of attributes has perished, its attributes pass over into another thing.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अदृष्टत्वात् – न खलु धर्मिणि विनष्टे तद्धर्मस्यार्थान्तरे सङ्क्रमणं दृष्टम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is not seen." Indeed, when a thing possessing particular attributes has gone out of existence, its attributes are not seen to pass over to another thing.
 </details>
@@ -3752,6 +4070,12 @@ since this is not observed. For it is not observed that when a substrate of attr
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा कहीं भी देखा नहीं जाता—धर्म या गुण जिसके आश्रय में रहता है, वह धर्मी यदि नष्ट हो जाय तो उसका धर्म कहीं अन्यत्र संक्रामित हो जाता है, ऐसा दृष्टिगत नहीं होता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अदृष्टत्वात् – न खलु धर्मिणि विनष्टे तद्धर्मस्यार्थान्तरे सङ्क्रमणं दृष्टम्।
 </details>
 </details>
 
@@ -3763,9 +4087,24 @@ since this is not observed. For it is not observed that when a substrate of attr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (Nor can it be said that the thing that perished leaves in cognition a reflection of itself, for) reflections also are only of persisting things, not of mere attributes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Reflections etc. are also only of what is permanent. Even then it is not merely of the particular attributes (that there is reflection, but also of the possessor of those attributes).
+
+> **Note 937:** The Ś.P. says that in addition to reflections (from mirrors) such phenomena as those which arise when a china rose is placed by the side of a transparent crystal are meant here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रतिबिंब भी स्थिर वस्तु का ही होता है। उसमें भी केवल धर्म का संक्रमण नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3785,18 +4124,6 @@ since this is not observed. For it is not observed that when a substrate of attr
 आदि-शब्देन स्फाटिके जपा-कुसुमस्य छायापत्तिर् विवक्षिता ।  
 **तत्रापी**ति—न केवलं धर्म-मात्रस्य प्रतिबिम्बो दृष्टः, धर्मिण एव तु दृष्ट इत्य् अर्थः ॥ 25 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Reflections etc. are also only of what is permanent. Even then it is not merely of the particular attributes (that there is reflection, but also of the possessor of those attributes).
-
-> **Note 937:** The Ś.P. says that in addition to reflections (from mirrors) such phenomena as those which arise when a china rose is placed by the side of a transparent crystal are meant here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रतिबिंब भी स्थिर वस्तु का ही होता है। उसमें भी केवल धर्म का संक्रमण नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3806,17 +4133,14 @@ Reflections etc. are also only of what is permanent. Even then it is not merely 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude that the manifoldness of cognitions can result from the manifoldness of things only on the condition of the thing persisting at the time of cognition.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽर्थवैचित्र्यकृतं ज्ञानवैचित्र्यमर्थस्य ज्ञानकालेऽवस्थानादेव भवति॥२५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the variety which appertains to states of knowledge and which arises out of the variety of external objects, results only from the existence of external objects at the time of (the origin of) knowledge.
 </details>
@@ -3824,6 +4148,12 @@ Therefore, the variety which appertains to states of knowledge and which arises 
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए दृश्य पदार्थ की विचित्रता से जन्य जो ज्ञान वैचित्र्य है, वह ज्ञान के समय ज्ञेय पदार्थ की स्थिति में ही संभव हो सकता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽर्थवैचित्र्यकृतं ज्ञानवैचित्र्यमर्थस्य ज्ञानकालेऽवस्थानादेव भवति॥२५॥
 </details>
 </details>
 
@@ -3836,9 +4166,22 @@ Therefore, the variety which appertains to states of knowledge and which arises 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras now set forth a further objection which applies to both schools.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Once again, he (i.e., the Sūtrakāra) speaks of the errors common (to both the Vaibhāṣikas and the Sautrāntikas).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुनः साधारण दूषण बतलाते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3850,16 +4193,6 @@ The Sūtras now set forth a further objection which applies to both schools.
 
 पुनर् अपि साधारणं दूषणम् आह—उदासीनानाम् अपि चैवं सिद्धिः ॥ 2-2-26 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Once again, he (i.e., the Sūtrakāra) speaks of the errors common (to both the Vaibhāṣikas and the Sautrāntikas).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुनः साधारण दूषण बतलाते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3869,21 +4202,24 @@ Once again, he (i.e., the Sūtrakāra) speaks of the errors common (to both the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. And thus there would be accomplishment on the part of non-active people also.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२००. उदासीनानामपि चैवं सिद्धिः ॥ २–२–२६ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 26. Udāsīnānām api chaivaṁ siddhiḥ (200)**
 
 The accomplishment (of everything) even to the indifferent (may result from the theories of momentariness etc.) thus.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२००. उदासीनानामपि चैवं सिद्धिः ॥ २–२–२६ ॥**
 </details>
 </details>
 
@@ -3895,9 +4231,22 @@ The accomplishment (of everything) even to the indifferent (may result from the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus, i.e. on the theory of universal momentariness, origination from the non-existent, causeless cognition, and so on, it would follow that persons also not making any efforts may accomplish all their ends.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, that is, when the theories of momentariness, of creation out of nothing and of destruction without a cause, are all admitted, everything may result to the indifferent, i.e., even those who do not hold themselves in readiness to act.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्षणिकता, असदुत्पत्ति और अहैतुक विनाश स्वीकारने से उदासीन निश्चेष्ट व्यक्तियों को भी सर्वार्थसिद्धि हो जायेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3910,16 +4259,6 @@ Thus, i.e. on the theory of universal momentariness, origination from the non-ex
 एवं क्षणिकत्वासद्-उत्पत्त्य्-अहेतुक ... ....  
 उदासीनानाम् अप्य् ऐहिकामुष्मिक-फलं मोक्षश् च सिद्ध्येत् ॥ 26 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, that is, when the theories of momentariness, of creation out of nothing and of destruction without a cause, are all admitted, everything may result to the indifferent, i.e., even those who do not hold themselves in readiness to act.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्षणिकता, असदुत्पत्ति और अहैतुक विनाश स्वीकारने से उदासीन निश्चेष्ट व्यक्तियों को भी सर्वार्थसिद्धि हो जायेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3929,9 +4268,22 @@ Thus, that is, when the theories of momentariness, of creation out of nothing an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is a fact that the attainment of things desired and the warding off of things not desired is effected through effort, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is accomplished by efforts etc. is either attainment of what is desirable or the avoidance of what is undesirable.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रयत्न आदि से अभीष्ट की प्राप्ति और अनिष्ट की निवृत्ति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3950,16 +4302,6 @@ It is a fact that the attainment of things desired and the warding off of things
 उदासीनानाम् अपि चैवं सिद्धिः ॥  
 उदासीनानाम् अर्थ-सिद्धेर् अनिष्टत्वम् आह—**इष्टे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is accomplished by efforts etc. is either attainment of what is desirable or the avoidance of what is undesirable.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रयत्न आदि से अभीष्ट की प्राप्ति और अनिष्ट की निवृत्ति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3971,9 +4313,22 @@ What is accomplished by efforts etc. is either attainment of what is desirable o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if all existences momentarily perish, a previously existing thing, or special attributes of it, such as after-effects (through which Svarga and the like are effected) or knowledge (through which Release is effected) do not persist, and hence nothing whatever can be accomplished by effort.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if all things are momentarily destructible, every preceding thing, or the attribute associated with it, such as latent effects etc. (leading to Svarga etc.) or knowledge etc. (leading to final release), does not ever persist anywhere in the succeeding moments; and therefore, there is nothing that remains to be accomplished by efforts etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारे पदार्थ यदि क्षणिक होंगे तो समस्त भाव पदार्थों की पूर्व-पूर्व वस्तु और उनके संस्कार आदि या विद्या आदि विशेषतायें परवर्ती पदार्थों में अनुवृत्त न हो पावेंगी, जिसके फलस्वरूप प्रयत्न से साध्य कोई कार्य न रह जायगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3991,16 +4346,6 @@ But if all existences momentarily perish, a previously existing thing, or specia
 प्रयत्न-साध्यत्वाद् असम्भवम् आह—**क्षण-ध्वंसे ही**ति ।  
 स्वर्गादि-हेतु-भूत-विशेषः संस्कारादिः, मोक्ष-हेतु-विशेषो विद्यादिः ॥ 26 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if all things are momentarily destructible, every preceding thing, or the attribute associated with it, such as latent effects etc. (leading to Svarga etc.) or knowledge etc. (leading to final release), does not ever persist anywhere in the succeeding moments; and therefore, there is nothing that remains to be accomplished by efforts etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सारे पदार्थ यदि क्षणिक होंगे तो समस्त भाव पदार्थों की पूर्व-पूर्व वस्तु और उनके संस्कार आदि या विद्या आदि विशेषतायें परवर्ती पदार्थों में अनुवृत्त न हो पावेंगी, जिसके फलस्वरूप प्रयत्न से साध्य कोई कार्य न रह जायगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4010,17 +4355,14 @@ Indeed, if all things are momentarily destructible, every preceding thing, or th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as thus all effects would be accomplished without a cause, even perfectly inert men would accomplish all the ends to be reached in this and in the next life, including final release.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं सत्यहेतुसाध्यत्वात्सर्वसिद्धीनाम् उदासीनानामप्यैहिकामुष्मिक-फलं मोक्षश्च सिद्ध्येत् ॥२६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Under such a circumstance, because all ends are accomplished without effort, the fruits appertaining to this world and the next, and the final release result to the indifferent also.
 </details>
@@ -4031,6 +4373,12 @@ Under such a circumstance, because all ends are accomplished without effort, the
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं सत्यहेतुसाध्यत्वात्सर्वसिद्धीनाम् उदासीनानामप्यैहिकामुष्मिक-फलं मोक्षश्च सिद्ध्येत् ॥२६॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति शारीरकमीमांसाभाष्ये समुदायाधिकरणं समाप्तम्॥३॥**
@@ -4038,9 +4386,12 @@ Under such a circumstance, because all ends are accomplished without effort, the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikarana of 'the aggregates.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

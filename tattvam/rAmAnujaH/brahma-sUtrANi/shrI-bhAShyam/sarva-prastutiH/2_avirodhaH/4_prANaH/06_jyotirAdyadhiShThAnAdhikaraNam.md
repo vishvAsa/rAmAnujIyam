@@ -14,17 +14,14 @@ title = "०६ ज्योतिराद्यधिष्ठानाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. But the rule (over the prāṇas) on the part of Fire and the rest, together with him to whom the prāṇa belong (i.e. the soul), is owing to the thinking of that (viz. the highest Self); on account of scriptural statement.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२८१. ज्योतिराद्यधिष्ठानं तु तदामननात्प्राणवता शब्दात् ॥ २–४–१३ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa VI: Jyotirādyadhiṣṭhānādhikaraṇa**
 
@@ -39,6 +36,12 @@ The control, however, by the god of fire etc., along with the individual self (o
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**२८१. ज्योतिराद्यधिष्ठानं तु तदामननात्प्राणवता शब्दात् ॥ २–४–१३ ॥**
+</details>
+</details>
+
 ## अधिकरणद्वयार्थनिगमनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -48,9 +51,22 @@ The control, however, by the god of fire etc., along with the individual self (o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been shown that the prāṇas, together with the main prāṇa, originate from Brahman, and have a limited size.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The origin of the prāṇas (or the senses) along with the śreṣṭha (or the vital air) from the Brahman, their number and size have all been stated above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुख्य प्राण सहित समस्त प्राणों की उत्पत्ति ब्रह्म से बतला कर उनका परिमाण निश्चित किया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -64,16 +80,6 @@ It has been shown that the prāṇas, together with the main prāṇa, originate
 अवान्तर-सङ्गतिं वदन् विषयं शोधयति — **सश्रेष्ठानाम्** इति ।  
 इयत्ता सङ्ख्या, परिमाणं सङ्ख्यातानां प्रत्येकं परिमितिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The origin of the prāṇas (or the senses) along with the śreṣṭha (or the vital air) from the Brahman, their number and size have all been stated above.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुख्य प्राण सहित समस्त प्राणों की उत्पत्ति ब्रह्म से बतला कर उनका परिमाण निश्चित किया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -85,17 +91,14 @@ The origin of the prāṇas (or the senses) along with the śreṣṭha (or the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the prāṇas are guided by Agni and other divine beings has also been explained on a previous occasion, viz. under Sū. II, 1, 5.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेषां प्राणानामग्न्यादिदेवताधिष्ठितत्वं च पूर्वमेव **अभिमानिव्यपदेशस्तु विशेषानुगतिभ्याम्** (शारी.२.१.५) इत्यनेन सूत्रेण प्रसङ्गादुपपादितम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That those prāṇas are presided over by the god of fire and other gods has already been incidentally demonstrated under this aphorism, namely: "(Where non-intelligent things are mentioned as possessing consciousness) it is however the presiding deities that are taught; it is made out to be so by means of the qualifying attributes and of the movement (of those deities) subsequent (to creation)" (Ved. Sūt. II. 1. 5).
 </details>
@@ -103,6 +106,12 @@ That those prāṇas are presided over by the god of fire and other gods has alr
 <details><summary>ललित-कृष्णः</summary>
 
 उन प्राणों की अग्नि आदि देवताओं से अधिष्ठातृता भी "अभिमानव्यपदेशस्तु" सूत्र से प्रसंगतः बतलाई गई।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषां प्राणानामग्न्यादिदेवताधिष्ठितत्वं च पूर्वमेव **अभिमानिव्यपदेशस्तु विशेषानुगतिभ्याम्** (शारी.२.१.५) इत्यनेन सूत्रेण प्रसङ्गादुपपादितम्;
 </details>
 </details>
 
@@ -117,17 +126,14 @@ That those prāṇas are presided over by the god of fire and other gods has alr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And it is known from ordinary experience that the organs are ruled by the individual soul, which uses them as means of experience and fruition. And this is also established by scriptural texts, such as 'Having taken these prāṇas he (i.e. the soul) moves about in his own body, according to his pleasure'(Br̥. Up. II, 1, 18).
 </details>
 
-<details><summary>मूलम्</summary>
-
-जीवस्य च स्वभोगसाधनानामेषामधिष्ठातृत्वं लोकसिद्धम्, **एवमेवैष एतान् प्राणान् गृहीत्वा स्वे शरीरे यथाकामं परिवर्तते** (बृ.४.१.१८) इत्यादिश्रुतिसिद्धं च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That those prāṇas, which are the means of enjoyment for the individual self, are presided over by the self is well established in the scriptural passages, as in the following:—"In this manner this above-mentioned self (in the state of dreaming), after seizing the prāṇas (from their places) at this time, moves in its body as it likes" (Bṛih. Up. II. 1. 18).
 </details>
@@ -135,6 +141,12 @@ That those prāṇas, which are the means of enjoyment for the individual self, 
 <details><summary>ललित-कृष्णः</summary>
 
 इन प्राणों की, जीवाधिष्ठाता तो, भोग साधन रूप से लोक व्यवहार में प्रसिद्ध ही है तथा "यह जीव इन प्राणों के आश्रय से अपने शरीर में यथेष्ट भोगों की अनुभूति करता है" इत्यादि श्रुतियों से भी सिद्ध है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+जीवस्य च स्वभोगसाधनानामेषामधिष्ठातृत्वं लोकसिद्धम्, **एवमेवैष एतान् प्राणान् गृहीत्वा स्वे शरीरे यथाकामं परिवर्तते** (बृ.४.१.१८) इत्यादिश्रुतिसिद्धं च।
 </details>
 </details>
 
@@ -147,9 +159,22 @@ That those prāṇas, which are the means of enjoyment for the individual self, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question now arises whether the rule of the soul and of the presiding divine beings over the prāṇas depends on them (i.e. the soul and the divinities) only,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, the doubt is whether this act of presiding over, which, in relation to the prāṇas, belongs to the individual self, as well as to the god of fire and other gods, is dependent upon themselves,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस जीव का अग्नि आदि देवताओं का जो प्राणविषयक अधिष्ठान है, वह स्वायत्त है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -163,16 +188,6 @@ The question now arises whether the rule of the soul and of the presiding divine
 तेषां तत्र नैरपेक्ष्य-प्रतीतिः समीचीना? उत भ्रान्तिमूलेति;  
 समीचीनत्वे स्वायत्तता, भ्रान्ति-मूलत्वे परमात्माधीनता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, the doubt is whether this act of presiding over, which, in relation to the prāṇas, belongs to the individual self, as well as to the god of fire and other gods, is dependent upon themselves,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस जीव का अग्नि आदि देवताओं का जो प्राणविषयक अधिष्ठान है, वह स्वायत्त है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -182,9 +197,22 @@ Now, the doubt is whether this act of presiding over, which, in relation to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or on some other being.--On them only, since they depend on no one else!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+or whether it is dependent upon the Supreme Self. It being so, it is dependent on themselves (says the objector here), because they (i.e., the self and the gods) do not stand in need of any one else in this behalf.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा परमात्मायत्त—इस विषय में कहते हैं कि—जीव को अपने यथेष्ट भोगों में परमात्मा की अपेक्षा दृष्टिगत नहीं होती, इसलिए स्वायत्त ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -195,16 +223,6 @@ or on some other being.--On them only, since they depend on no one else!--
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **नैरपेक्ष्यात्** — जीवस्याप्य् आराध्यत्वात् तस्याभिमत-फल-प्रदत्वाद् इति भावः ॥ * ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-or whether it is dependent upon the Supreme Self. It being so, it is dependent on themselves (says the objector here), because they (i.e., the self and the gods) do not stand in need of any one else in this behalf.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथवा परमात्मायत्त—इस विषय में कहते हैं कि—जीव को अपने यथेष्ट भोगों में परमात्मा की अपेक्षा दृष्टिगत नहीं होती, इसलिए स्वायत्त ही है।
 </details>
 </details>
 
@@ -217,17 +235,14 @@ or whether it is dependent upon the Supreme Self. It being so, it is dependent o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, the Sūtra declares.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्त उच्यते – ज्योतिराद्यधिष्ठानमिति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated in reply as follows:—"The control by the god of fire and so on" (Ved. Sūt. II. 4. 13).
 </details>
@@ -235,6 +250,12 @@ If it be so arrived at, it is stated in reply as follows:—"The control by the 
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त संशय पर कहते हैं कि—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति प्राप्त उच्यते – ज्योतिराद्यधिष्ठानमिति ।
 </details>
 </details>
 
@@ -246,9 +267,22 @@ If it be so arrived at, it is stated in reply as follows:—"The control by the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The rule which light, and so on, i.e. Agni and the other divinities, together with him to whom the prāṇas belong i.e. the soul, exercise over the prāṇas, proceeds from the thinking of that,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Along with the possessor of the prāṇas, that is, along with the individual self, the control by jyotis etc., that is, by the god of fire and other gods, over the prāṇas is due to His thought; that is, it is due to the thought of the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राणवान जीव के साथ, ज्योति आदि देवताओं का जो प्राण विषयक अधिष्ठान है, वह परमात्मा के आमनन से होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -260,16 +294,6 @@ The rule which light, and so on, i.e. Agni and the other divinities, together wi
 
 **परात् तु तच्छ्रुतेर्** इत्य् अधिकरणे जीवस्य परायत्त-कर्तृत्वे सिद्धे ऽप्य् अत्र **प्राणवच्-छब्देन** जीवस्योपादानं दृष्टान्ततयेति मन्तव्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Along with the possessor of the prāṇas, that is, along with the individual self, the control by jyotis etc., that is, by the god of fire and other gods, over the prāṇas is due to His thought; that is, it is due to the thought of the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राणवान जीव के साथ, ज्योति आदि देवताओं का जो प्राण विषयक अधिष्ठान है, वह परमात्मा के आमनन से होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -279,17 +303,14 @@ Along with the possessor of the prāṇas, that is, along with the individual se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. from the will of the highest Self.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-आमननम् – आभिमुख्येन मननम्, परमात्मनस्सङ्कल्पादेव भवतीत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thought means directed thinking. The meaning is that it is due only to the resolution of the Supreme Self.
 </details>
@@ -300,6 +321,12 @@ Thought means directed thinking. The meaning is that it is due only to the resol
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आमननम् – आभिमुख्येन मननम्, परमात्मनस्सङ्कल्पादेव भवतीत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुत एतत्?
@@ -307,19 +334,22 @@ Thought means directed thinking. The meaning is that it is due only to the resol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How is this known?--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुत एतत्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -331,17 +361,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'From scriptural statement.' For Scripture teaches that the organs, together with their guiding divinities and the individual soul, depend in all their doings on the thought of the highest Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-शब्दात् – इन्द्रियाणां साभिमानिदेवतानां जीवात्मनश्च स्वकार्येषु परमपुरुषमननायत्तत्त्वशास्त्रात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because the scripture says so; that is, because in regard to the actions of the senses with the presiding gods and (those) of the individual self, the śāstra says that those (actions) are dependent upon the resolution of the Supreme Self.
 
@@ -351,6 +378,12 @@ Because the scripture says so; that is, because in regard to the actions of the 
 <details><summary>ललित-कृष्णः</summary>
 
 इंद्रिय और इंद्रियाभिमानी देवताओं तथा जीवात्मा के अपने-अपने कार्यों में परमपुरुष परमात्मा की इच्छा शक्ति की ही प्रेरणा रहती है, ऐसा शास्त्र का मत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+शब्दात् – इन्द्रियाणां साभिमानिदेवतानां जीवात्मनश्च स्वकार्येषु परमपुरुषमननायत्तत्त्वशास्त्रात्।
 </details>
 </details>
 
@@ -368,19 +401,14 @@ Because the scripture says so; that is, because in regard to the actions of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He, who abiding within Fire, rules Fire from within.--He, who abiding within the air – within the Self – within the eye, and so on' (Br̥. Up III, 7); 'From fear of it the wind blows, from fear of it the sun rises, from fear of it Agni and Indra,
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथाऽन्तर्यामिब्राह्मणादिषु **योऽग्नौ तिष्ठन्नग्नेरन्तरो यमग्निर्न वेद यस्याग्निश्शरीरं योऽग्निमन्तरो यमयति स त आत्माऽन्तर्याम्यमृतः** (बृ.५.७.५) **यो वायौ तिष्ठन् (बृ.५.७.५) य आदित्ये तिष्ठन्** (बृह.५.७.५) **य आत्मनि तिष्ठन्** (बृह.५.७.५) **यश्चक्षुषि तिष्ठन्** (बृह.५.७.५) इत्यादि।  
-यथा च **भीषाऽस्माद्वातः पवते भीषोदेति सूर्यः।  
-भीषाऽस्मादग्निश्चेन्द्रश्च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For instance, in the Antaryāmi-Brāhmaṇa, (i.e., Bṛih. Up. III. 7) there are the following and other passages to that effect:—"He who, dwelling in the fire, is within the fire, whom the fire does not know, whose body is the fire, who controls the fire from within, He is your Internal Ruler and Immortal Self.......He who, dwelling within the air......He who dwelling within the sun......He who dwelling within the individual self.......He who dwelling within the eye......" (Bṛih. Up. III. 7. 5, 7, 9, 22 & 18). To the same effect the following passage is given: "Through fear of Him the wind blows, through (that) fear the sun rises, through fear of Him fire and Indra (perform their duties),
 </details>
@@ -391,6 +419,14 @@ For instance, in the Antaryāmi-Brāhmaṇa, (i.e., Bṛih. Up. III. 7) there ar
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथाऽन्तर्यामिब्राह्मणादिषु **योऽग्नौ तिष्ठन्नग्नेरन्तरो यमग्निर्न वेद यस्याग्निश्शरीरं योऽग्निमन्तरो यमयति स त आत्माऽन्तर्याम्यमृतः** (बृ.५.७.५) **यो वायौ तिष्ठन् (बृ.५.७.५) य आदित्ये तिष्ठन्** (बृह.५.७.५) **य आत्मनि तिष्ठन्** (बृह.५.७.५) **यश्चक्षुषि तिष्ठन्** (बृह.५.७.५) इत्यादि।  
+यथा च **भीषाऽस्माद्वातः पवते भीषोदेति सूर्यः।  
+भीषाऽस्मादग्निश्चेन्द्रश्च ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > मृत्युर् धावति पञ्चमः** (तै.आन.८.१) इति ।
@@ -398,17 +434,14 @@ For instance, in the Antaryāmi-Brāhmaṇa, (i.e., Bṛih. Up. III. 7) there ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 yea Death runs as the fifth' (Taitt. Up. II, 8, 1);
 </details>
 
-<details><summary>मूलम्</summary>
-
-मृत्युर्धावति पञ्चमः** (तै.आन.८.१) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and Death runs as the fifth." (Taitt. Up. II. 8. 1);
 </details>
@@ -416,6 +449,12 @@ and Death runs as the fifth." (Taitt. Up. II. 8. 1);
 <details><summary>ललित-कृष्णः</summary>
 
 पाँचवाँ मृत्यु भी दौड़ता है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मृत्युर्धावति पञ्चमः** (तै.आन.८.१) इति ।
 </details>
 </details>
 
@@ -430,17 +469,14 @@ and Death runs as the fifth." (Taitt. Up. II. 8. 1);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'By the command of that Imperishable one, sun and moon stand, held apart'(Br̥ Up III, 8, 9).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा **एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः** (बृ.५.८.९) इत्यादि ॥१३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 as also the following passage: "Indeed, under the supreme command of this Akṣara, the sun and the moon, O Gārgī, stand well supported" (Bṛih. Up. III. 8. 9); and so on.
 </details>
@@ -448,6 +484,12 @@ as also the following passage: "Indeed, under the supreme command of this Akṣa
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "हे गार्गी! इसके प्रशासन में सूर्य और चंद्र स्थिर हैं।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा **एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः** (बृ.५.८.९) इत्यादि ॥१३॥
 </details>
 </details>
 
@@ -460,21 +502,24 @@ as also the following passage: "Indeed, under the supreme command of this Akṣa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. And on account of the eternity of this.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२८२. तस्य च नित्यत्वात् ॥ २–४–१४ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 14. Tasya cha nityatvāt (282)**
 
 Because also that (i.e., the control by the Brahman) is eternal.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२८२. तस्य च नित्यत्वात् ॥ २–४–१४ ॥**
 </details>
 </details>
 
@@ -486,17 +531,14 @@ Because also that (i.e., the control by the Brahman) is eternal.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the quality, inhering in all things, of being ruled by the highest Self, is eternal and definitely fixed by being connected with his essential nature, it is an unavoidable conclusion that the rule of the soul and of the divinities over the organs depends on the will of the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्वेषां परमात्माधिष्ठितत्वस्य नित्यत्वात्, स्वरूपानुबन्धित्वेन नियतत्वाच्च तत्सङ्कल्पादेवैषामधिष्ठातृत्वमवर्जनीयम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For the reason that the condition possessed by all things of being controlled by the Supreme Self is eternal, and because also it (i.e., that condition) is invariably associated with Him through its being firmly attached to His essential nature, in the case of these (i.e., the god of fire etc.), their act of presiding over (the prāṇas) is due solely to His (i.e., the Brahman's) resolution.
 </details>
@@ -504,6 +546,12 @@ For the reason that the condition possessed by all things of being controlled by
 <details><summary>ललित-कृष्णः</summary>
 
 सभी का परमात्मा के साथ जो अधिष्ठान है, वह नित्य है, अर्थात् स्थित है, तथा परमात्मा जीवात्मा आदि के अंतःकरण में निश्चित स्थित हैं, उन्हीं के संकल्प से कार्य जीवादि कर पाते हैं, इससे अधिष्ठान अनिवार्य सिद्ध होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्वेषां परमात्माधिष्ठितत्वस्य नित्यत्वात्, स्वरूपानुबन्धित्वेन नियतत्वाच्च तत्सङ्कल्पादेवैषामधिष्ठातृत्वमवर्जनीयम्।
 </details>
 </details>
 
@@ -516,9 +564,22 @@ For the reason that the condition possessed by all things of being controlled by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text, 'Having sent forth this he entered into it, having entered into it he became sat and tyat' (Taitt. Up. II, 6), shows that the entering on the part of the highest Person into all things, so as to be their ruler, is connected with his essential nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with—"Having created it, He entered into it; having entered into it, He became the sat and the tyat" (Taitt. Up. II. 6. 1)—it is declared that the entrance of the Supreme Person, by virtue of (His) being the Controller, into all the intelligent and non-intelligent things is firmly connected with His essential nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसकी रचना कर उसी में प्रविष्ट हो गए, उसमें प्रवेश करके सत् और त्यत् हुए" इत्यादि वाक्यों में, परम पुरुष से नियंत्रित समस्त जड़चेतन में अनुप्रवेश स्वरूपानुबंधी (वास्तविक रूप से अभिन्न रूपवाला) कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -534,16 +595,6 @@ The text, 'Having sent forth this he entered into it, having entered into it he 
 अपि तु तेषां सत्ता ऽपि परमात्मायत्ता,  
 किं पुनर् इन्द्रियाद्य्-अधिष्ठानस्य परायत्तत्वम् इत्य् अर्थः —
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage beginning with—"Having created it, He entered into it; having entered into it, He became the sat and the tyat" (Taitt. Up. II. 6. 1)—it is declared that the entrance of the Supreme Person, by virtue of (His) being the Controller, into all the intelligent and non-intelligent things is firmly connected with His essential nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसकी रचना कर उसी में प्रविष्ट हो गए, उसमें प्रवेश करके सत् और त्यत् हुए" इत्यादि वाक्यों में, परम पुरुष से नियंत्रित समस्त जड़चेतन में अनुप्रवेश स्वरूपानुबंधी (वास्तविक रूप से अभिन्न रूपवाला) कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,9 +608,22 @@ In the passage beginning with—"Having created it, He entered into it; having e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly Smr̥ti says, 'Pervading this entire Universe by a portion of mine I do abide' (Bha. Gī. X, 42).--Here terminates the adhikaraṇa of 'the rule of Fire and the rest.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is also declared in the following passage of the Smṛti: "I stand supporting the whole of this world through a part of Myself (i.e., through a part of My power)" (B. G. X. 42).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि स्मृति में भी—"मैं एकांश से सारे जगत में परिव्याप्त हूँ।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -588,16 +652,6 @@ Similarly Smr̥ti says, 'Pervading this entire Universe by a portion of mine I d
 इह तत्-परिहारैकान्तत्वाभावात् सूत्राक्षराणाम् इहाभिप्रेततया वर्णितस्य परिहारस्य अभिमानि-व्यपदेश-सूत्रेणैवाभिप्रेतत्वोपपत्तेः,  
 परमात्माधीनत्वस्य श्रुति-सिद्धत्वस्य निरूपणीयत्वाच् च तद्-विषयत्वम् एव युक्तं,  
 तथा च सति **"प्राणवता शब्दा"**द् इत्यस्य पृथक्-सूत्रत्वाभावो ऽर्थ-वाद् एव भवति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is also declared in the following passage of the Smṛti: "I stand supporting the whole of this world through a part of Myself (i.e., through a part of My power)" (B. G. X. 42).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि स्मृति में भी—"मैं एकांश से सारे जगत में परिव्याप्त हूँ।" इत्यादि।
 </details>
 </details>
 

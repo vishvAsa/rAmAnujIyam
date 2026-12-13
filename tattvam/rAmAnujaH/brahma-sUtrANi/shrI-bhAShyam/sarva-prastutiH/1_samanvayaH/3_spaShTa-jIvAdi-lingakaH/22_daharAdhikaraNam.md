@@ -41,9 +41,19 @@ title = "२२ दहराधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. The small (ether) (is Brahman), on account of the subsequent (arguments).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 13. Dahara uttarebhyaḥ (78)**
+
+The 'little ether' (within the heart denotes the Brahman), because (the reasons found in) the subsequent statements (in the context refer to Him).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -54,13 +64,6 @@ title = "२२ दहराधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 दहर उत्तरेभ्यः ॥ 1-3-13 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 13. Dahara uttarebhyaḥ (78)**
-
-The 'little ether' (within the heart denotes the Brahman), because (the reasons found in) the subsequent statements (in the context refer to Him).
 </details>
 </details>
 
@@ -73,9 +76,22 @@ The 'little ether' (within the heart denotes the Brahman), because (the reasons 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Cḥandogas have the following text, 'Now in that city of Brahman there is the palace, the small lotus, and in it that small ether. Now what is within that small ether that is to be sought for, that is to be understood' (Cḥ. Up. VIII, 1, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Chhāndogas declare to the following effect in their scripture (i.e., Chhāndogya-Upaniṣad):—"Now, in that small lotus-like home (i.e., the heart) which is in this city of the Brahman (viz., the body), inside of it, there is the little ether (or dahara-ākāśa); and what exists within that, that has to be sought after, that has, indeed, to be specially desired and known." (Chhānd. Up. VIII. 1. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छान्दोग्योपनिषद् में कहा गया कि — "इस ब्रह्मपुर में जो सूक्ष्म पुण्डरीक गृह है जिसमें कि सूक्ष्म आकाश विद्यमान है, उसके भी अंदर जो विद्यमान है, उसी के अन्वेषण और जानने की चेष्टा करनी चाहिए"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -100,16 +116,6 @@ The Cḥandogas have the following text, 'Now in that city of Brahman there is t
 विषयादिकं दर्शयति - **इदम्** इत्य्-आदिना ।  
 परस्मिन्न् अन्वेष्टव्यान्तर-प्रतीत्य्-अनुपपत्तेः पक्षान्तर-द्वयेऽप्युपमानोपमेय-भावाद्य्-अनुपपत्तेश् च संशयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Chhāndogas declare to the following effect in their scripture (i.e., Chhāndogya-Upaniṣad):—"Now, in that small lotus-like home (i.e., the heart) which is in this city of the Brahman (viz., the body), inside of it, there is the little ether (or dahara-ākāśa); and what exists within that, that has to be sought after, that has, indeed, to be specially desired and known." (Chhānd. Up. VIII. 1. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छान्दोग्योपनिषद् में कहा गया कि — "इस ब्रह्मपुर में जो सूक्ष्म पुण्डरीक गृह है जिसमें कि सूक्ष्म आकाश विद्यमान है, उसके भी अंदर जो विद्यमान है, उसी के अन्वेषण और जानने की चेष्टा करनी चाहिए"
-</details>
 </details>
 
 ## संशयाकारप्रदर्शनम्
@@ -123,9 +129,24 @@ The Chhāndogas declare to the following effect in their scripture (i.e., Chhān
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question here arises whether that small ether (space) within the lotus of the heart be the material clement called ether, or the individual Self, or the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether this dahara-ākāśa (or 'little ether') is one of the great material elements (viz., the spatial ether), or whether it is the individual self, or whether it is the Supreme Self (Itself). (Note 533)
+
+> **Note 533:** The grounds for the doubt are: (i) as something is inside the dahara-ākāśa, it cannot be the Brahman; and (ii) as it is compared to the elemental ether, it cannot be the ether.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि उल्लेख्य हृदयपुण्डरीक मध्यवर्ती दहराकाश, महाभूत विशेष आकाश है, अथवा जीवात्मा है अथवा परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -145,18 +166,6 @@ The question here arises whether that small ether (space) within the lotus of th
 इति विचारः ।
 
 यदा तस्मिन् पदन्तरितिनिर्देशो ऽर्थान्तर-परः तदा ऽन्वेष्टव्य-शब्दस्य विषयत्वाभावेन दहराकाशस्य भूताकाशत्वं स्यात्, यदा एष आत्मेति वाक्योक्त-गुणाष्टकस्य प्रजापति-वाक्योक्त–जीव-धर्मत्वे स्वारस्यम् अस्ति तदानीम् एष आत्मेति वाक्यस्य जीव-विषयतया दहराकाशो जीवः स्याद् इति पूर्व-पक्षे फल-फलिभावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether this dahara-ākāśa (or 'little ether') is one of the great material elements (viz., the spatial ether), or whether it is the individual self, or whether it is the Supreme Self (Itself). (Note 533)
-
-> **Note 533:** The grounds for the doubt are: (i) as something is inside the dahara-ākāśa, it cannot be the Brahman; and (ii) as it is compared to the elemental ether, it cannot be the ether.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि उल्लेख्य हृदयपुण्डरीक मध्यवर्ती दहराकाश, महाभूत विशेष आकाश है, अथवा जीवात्मा है अथवा परमात्मा?
 </details>
 </details>
 
@@ -182,17 +191,14 @@ Here the doubt arises whether this dahara-ākāśa (or 'little ether') is one of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The first view presenting itself is that the element is meant,
 </details>
 
-<details><summary>मूलम्</summary>
-
-महाभूतिविशेष इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Which, indeed, is it that is appropriate (here)? It is one of the great material elements (viz., the spatial ether).
 </details>
@@ -203,6 +209,12 @@ Which, indeed, is it that is appropriate (here)? It is one of the great material
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+महाभूतिविशेष इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः? आकाश-शब्दस्य भूताकाशे ब्रह्मणि च प्रसिद्धत्वे ऽपि भूताकाशे प्रसिद्धि-प्रकर्षात्।
@@ -210,9 +222,22 @@ Which, indeed, is it that is appropriate (here)? It is one of the great material
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the reason that the word 'ether' is generally used in that sense;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because the word, ākāśa, is largely understood to denote the material element of ether,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आकाश शब्द, भूताकाश और परमात्मा दोनों के लिए ही प्रयुक्त होता है, पर भूताकाशरूप में अधिक प्रसिद्ध है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -226,16 +251,6 @@ for the reason that the word 'ether' is generally used in that sense;
 
 आकाश-शब्दस्य क्वचित् परमात्म-परत्वं दृष्टम् इति तद्-व्यावृत्त्य्-अर्थं प्रसिद्धि-प्रकर्षाद् इत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because the word, ākāśa, is largely understood to denote the material element of ether,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आकाश शब्द, भूताकाश और परमात्मा दोनों के लिए ही प्रयुक्त होता है, पर भूताकाशरूप में अधिक प्रसिद्ध है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,9 +260,22 @@ Why? Because the word, ākāśa, is largely understood to denote the material el
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and because the clause 'what is within that small ether' shows that the ether mentioned constitutes the abode of something else that is to be enquired into.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and because also from the statement—"What exists within that, that has to be sought after"—it (viz., the ākāśa) is made out to be the support of something else which has to be sought after.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "तदस्मिन्" इत्यादि में अन्वेष्टव्य का आन्तरिक आधार के रूप में जो वर्णन किया गया है उससे भी भूताकाश की ही प्रतीति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -268,16 +296,6 @@ and because the clause 'what is within that small ether' shows that the ether me
 
 एतच् चोत्तरत्राथ स्याद् इत्यादिना व्यक्तीभविष्यति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because also from the statement—"What exists within that, that has to be sought after"—it (viz., the ākāśa) is made out to be the support of something else which has to be sought after.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "तदस्मिन्" इत्यादि में अन्वेष्टव्य का आन्तरिक आधार के रूप में जो वर्णन किया गया है उससे भी भूताकाश की ही प्रतीति होती है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -291,9 +309,22 @@ and because also from the statement—"What exists within that, that has to be s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is set aside by the Sūtra. The small ether within the heart is the highest Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, it is stated in reply—"The 'little ether' (within the heart) denotes (the Brahman), because (the reasons found in) the subsequent statements (in the context, refer to Him)." (Ved. Sūt. I. 3. 13). The dahara-ākāśa (or the 'little ether') here is the Highest Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय की निवृत्ति के लिए सूत्रकार सिद्धान्त रूप से "दहर उत्तरेभ्यः" सूत्र प्रस्तुत करते हैं। अर्थात् दहराकाश परब्रह्म है —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -305,16 +336,6 @@ This view is set aside by the Sūtra. The small ether within the heart is the hi
 
 राद्धान्तमाह - एवं प्राप्त इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, it is stated in reply—"The 'little ether' (within the heart) denotes (the Brahman), because (the reasons found in) the subsequent statements (in the context, refer to Him)." (Ved. Sūt. I. 3. 13). The dahara-ākāśa (or the 'little ether') here is the Highest Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय की निवृत्ति के लिए सूत्रकार सिद्धान्त रूप से "दहर उत्तरेभ्यः" सूत्र प्रस्तुत करते हैं। अर्थात् दहराकाश परब्रह्म है —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -324,9 +345,22 @@ If it be so held, it is stated in reply—"The 'little ether' (within the heart)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 on account of the subsequent reasons, contained in clauses of the same section.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because the subsequent statements", that is, the reasons found stated in the passages coming afterwards ("in the context, refer to Him").
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि उक्त वाक्य के परवर्ती वाक्य में जो दहर संबंधी हेतु प्रस्तुत किये गए हैं उनसे यही निर्णय होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -351,16 +385,6 @@ on account of the subsequent reasons, contained in clauses of the same section.
 
 उत्तर-वाक्य-गत-हेतून् दर्शयति - **एष** इत्य्-आदिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because the subsequent statements", that is, the reasons found stated in the passages coming afterwards ("in the context, refer to Him").
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि उक्त वाक्य के परवर्ती वाक्य में जो दहर संबंधी हेतु प्रस्तुत किये गए हैं उनसे यही निर्णय होता है।
-</details>
 </details>
 
 ## सिद्धान्तार्थोपपादनम्
@@ -375,9 +399,24 @@ Why? "Because the subsequent statements", that is, the reasons found stated in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The passage 'That Self which is free from evil, free from old age, free from death, free from grief, free from hunger and thirst, whose wishes and purposes come true' (VIII, 7, 1) ascribes to that small ether qualities – such as unconditioned Selfhood, freedom from evil, &c.--which clearly show that ether to be the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following passage—"This Self (Note 534) is devoid of sin, free from old age, free from death, free from sorrow, free from hunger, and free from thirst, desires the truth and wills the truth" (Chhānd. Up. VIII. 1. 5)—the following qualities, namely, the quality of being the unconditioned Self, the quality of being devoid of sin, etc., the quality of desiring the truth and the quality of willing the truth are all declared to belong to the daharākāśa; and these give rise to the knowledge that the daharākāśa is the Highest Brahman.
+
+> **Note 534:** 'This Self' here means 'the unconditioned Self'. But the pūrvapakṣa wrongly takes the word, Ātman, (literally, the pervader) as the ākāśa, which pervades the other four elements, or as the individual self which 'pervades' by its knowledge. The unconditioned Self is here distinctly shown to have no evil qualities and to be full of auspicious qualities.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह आत्मा निष्पाप, अजर-अमर, शोक-भूख-प्यास रहित, सत्यकाम और सत्यसंकल्प है।" इस परवर्ती वाक्य में, दहराकाश के जो गुण कहे गए हैं, वे दहराकाश में स्थित, स्वाभाविक निष्पाप, सत्यकाम सत्यसंकल्प परब्रह्म की विशेषताओं के द्योतक हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -395,18 +434,6 @@ The passage 'That Self which is free from evil, free from old age, free from dea
 
 अपहत-पाप्मत्वादिकम् इत्यादि-शब्देन सत्य-काम त्वादिग्रहणे शक्ये ऽपि गुणानां विधि-निषेध-रूपेण द्वैविध्य-ज्ञापनाय सत्य-कामत्वादेः पृथगुपादानम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following passage—"This Self (Note 534) is devoid of sin, free from old age, free from death, free from sorrow, free from hunger, and free from thirst, desires the truth and wills the truth" (Chhānd. Up. VIII. 1. 5)—the following qualities, namely, the quality of being the unconditioned Self, the quality of being devoid of sin, etc., the quality of desiring the truth and the quality of willing the truth are all declared to belong to the daharākāśa; and these give rise to the knowledge that the daharākāśa is the Highest Brahman.
-
-> **Note 534:** 'This Self' here means 'the unconditioned Self'. But the pūrvapakṣa wrongly takes the word, Ātman, (literally, the pervader) as the ākāśa, which pervades the other four elements, or as the individual self which 'pervades' by its knowledge. The unconditioned Self is here distinctly shown to have no evil qualities and to be full of auspicious qualities.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह आत्मा निष्पाप, अजर-अमर, शोक-भूख-प्यास रहित, सत्यकाम और सत्यसंकल्प है।" इस परवर्ती वाक्य में, दहराकाश के जो गुण कहे गए हैं, वे दहराकाश में स्थित, स्वाभाविक निष्पाप, सत्यकाम सत्यसंकल्प परब्रह्म की विशेषताओं के द्योतक हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -416,17 +443,14 @@ In the following passage—"This Self (Note 534) is devoid of sin, free from old
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this conclusion is confirmed by what other texts say about him who knows the small ether attaining the power of realising his own wishes,'Those who depart from hence having come to know the Self and those real wishes, for them there is freedom in all worlds'; and 'whatever object he desires, by his mere will it comes to him; having obtained it he is happy' (Cḥ, Up. VIII, 1, 6; 2, 9).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथ य इहात्मानमनुविद्य व्रजन्त्येतांश्च सत्यान्कामांस्तेषां सर्वेषु लोकेषु कामचारो भवति (छा.८.१.६) इत्यादिना यं कामं कामयते सोऽस्य सङ्कल्पादेव समुत्तिष्ठति तेन सम्पन्नो महीयते (छा.८.२.१०) इत्यन्तेन दहराकाशवेदिनस्सत्यसङ्कल्पत्वप्राप्तिश्चोच्यमाना दहराकाशं परं ब्रह्मेत्यवगमयति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the passage beginning with "Now, to those who depart from here, after having known the Self and also His eternal auspicious qualities, to them there is free movement in all the worlds", and ending with—"Whatever desires he (i.e., the released self) may indulge in, that will befall him (merely) through his will and will be fulfilled through that (will); and (thus) obtaining it, he becomes blessed" (Chhānd. Up. VIII. 1. 6 to 2. 10)—it is stated that he who knows the daharākāśa attains the power of willing the truth: and this also gives rise to the knowledge that the daharākāśa is the Supreme Brahman.
 </details>
@@ -434,6 +458,12 @@ In the passage beginning with "Now, to those who depart from here, after having 
 <details><summary>ललित-कृष्णः</summary>
 
 तथा — "जो इस लोक में, परमात्मा और उनके संकल्पों को जान लेता है, वह देहांत के बाद सभी लोकों में स्वच्छंदतापूर्वक भ्रमण कर सकता है" इत्यादि से तथा "ऐसा व्यक्ति जो भी कामनाएँ करता है, वह तत्काल उसके समक्ष प्रस्तुत हो जाती हैं जिससे कि वह प्रफुल्ल हो जाता है" इस अंतिम वाक्य से, दहराकाश के ज्ञाताओं की सत्यसंकल्पता की जो प्राप्ति बतलाई गई है, वह दहराकाश की परब्रह्मता का द्योतन करती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ य इहात्मानमनुविद्य व्रजन्त्येतांश्च सत्यान्कामांस्तेषां सर्वेषु लोकेषु कामचारो भवति (छा.८.१.६) इत्यादिना यं कामं कामयते सोऽस्य सङ्कल्पादेव समुत्तिष्ठति तेन सम्पन्नो महीयते (छा.८.२.१०) इत्यन्तेन दहराकाशवेदिनस्सत्यसङ्कल्पत्वप्राप्तिश्चोच्यमाना दहराकाशं परं ब्रह्मेत्यवगमयति।
 </details>
 </details>
 
@@ -446,9 +476,22 @@ In the passage beginning with "Now, to those who depart from here, after having 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If moreover the ether within the heart were the elemental ether, the comparison instituted in the passage 'As large as that (elemental) ether is, so large is this ether within the heart' would be wholly inappropriate.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, in the passage "Whatever is the magnitude of this (elemental) ether, that is the magnitude of this daharākāśa within the heart" (Chhānd. Up. VIII. 1. 3) there is given (between the daharākāśa and the elemental ether) the relation of a subject of comparison to the thing with which it is compared; and this cannot be appropriate, if the daharākāśa is taken to be the elemental ether.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जितना यह भूताकाश है, उतना ही हृदयान्तर्गत आकाश भी है" इसमें आकाश का उपमान-उपमेय भाव दिखलाया गया है। उपमान और उपमेय दो वस्तुएँ एक नहीं हो सकतीं, इसलिए दहराकाश कभी भूताकाश नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -460,16 +503,6 @@ If moreover the ether within the heart were the elemental ether, the comparison 
 
 उपमानेति - एकस्यैवोपमानोपमेय-भावो न घटत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, in the passage "Whatever is the magnitude of this (elemental) ether, that is the magnitude of this daharākāśa within the heart" (Chhānd. Up. VIII. 1. 3) there is given (between the daharākāśa and the elemental ether) the relation of a subject of comparison to the thing with which it is compared; and this cannot be appropriate, if the daharākāśa is taken to be the elemental ether.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जितना यह भूताकाश है, उतना ही हृदयान्तर्गत आकाश भी है" इसमें आकाश का उपमान-उपमेय भाव दिखलाया गया है। उपमान और उपमेय दो वस्तुएँ एक नहीं हो सकतीं, इसलिए दहराकाश कभी भूताकाश नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -480,9 +513,22 @@ Moreover, in the passage "Whatever is the magnitude of this (elemental) ether, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must it be said that that comparison rests on the limitation of the ether within the heart (so that the two terms compared would be the limited elemental ether within the heart, and the universal elemental ether); for there still would remain the inappropriate assertion that the ether within the heart is the abode of heaven, earth and all other things.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that this relation of a subject of comparison to the thing with which it is compared is founded upon the limitation due to the heart (as an enclosing organ). In such a case, it cannot be appropriate for the ākāśa limited by the heart to be the abode of all things including heaven and earth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि — हृदय में पृथक् स्थित होने के कारण, दहराकाश और भूताकाश में उपमान-उपमेय भाव दिखलाया गया है, वस्तुतः उनमें कोई भेद नहीं है; ऐसा मानने पर तो, शास्त्रों में जो दहराकाश की द्यु पृथ्वी आदि की आश्रयता बतलाई गई है, वह अवच्छिन्न (खण्ड) आकाश की तो हो नहीं सकती; आश्रयता तो अखण्ड वस्तु में ही संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -496,16 +542,6 @@ Nor must it be said that that comparison rests on the limitation of the ether wi
 
 अत एवेदम् अपि नाशङ्कनीयम् "राम-रावणयोर् युद्धं रामरावणयोर् इव" इतिवद् उपमान-शून्यताज्ञान-परं वाक्यम् इति, यावच्-छब्दानुपपत्तेः अंशमेदोक्तेश्च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that this relation of a subject of comparison to the thing with which it is compared is founded upon the limitation due to the heart (as an enclosing organ). In such a case, it cannot be appropriate for the ākāśa limited by the heart to be the abode of all things including heaven and earth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि — हृदय में पृथक् स्थित होने के कारण, दहराकाश और भूताकाश में उपमान-उपमेय भाव दिखलाया गया है, वस्तुतः उनमें कोई भेद नहीं है; ऐसा मानने पर तो, शास्त्रों में जो दहराकाश की द्यु पृथ्वी आदि की आश्रयता बतलाई गई है, वह अवच्छिन्न (खण्ड) आकाश की तो हो नहीं सकती; आश्रयता तो अखण्ड वस्तु में ही संभव है।
-</details>
 </details>
 
 ## औपम्यानुपपत्तिशङ्का – परिहारौ
@@ -518,9 +554,26 @@ It may, however, be said that this relation of a subject of comparison to the th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, also on the alternative of the small ether being the highest Brahman, the comparison to the universal elemental ether is unsuitable; for scripture explicitly states that the highest Self is (not as large but) larger than everything else, 'larger than the earth, larger than the sky,' &c. (Cḥ. Up. III, 14, 3). Not so, we reply; what the text says as to the ether within the heart being as large as the universal ether is meant (not to make a conclusive statement as to its extent but only) to negative that smallness of the ether which is established by its abiding within the heart.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be further objected (here) that even in the case where the daharākāśa is understood to be the Supreme Self, it is not (at all) possible for that ākāśa to be the subject of a comparison with the external elemental ether, because in the passage beginning with "It is greater than the earth, it is greater than mid-heaven" (Chhānd. Up. III. 14. 3), it (viz., the daharākāśa) is declared to be greater than all things. (Note 535)
+
+But this is not right; because the passage (under notice) here is intended to negate, in relation to the daharākāśa, that littleness which would result to it from its being contained within the interior of the lotus-like heart;
+
+> **Note 535:** The elemental ether is not really intended to be compared with the dahara-ākāśa as the former is not greater in magnitude than the Brahman. The purported comparison only negates the littleness of the dahara-ākāśa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि — दहराकाश की परमात्मता मान लेने पर बाह्याकाश से उपमेयता संभव नहीं है, "वह पृथ्वी से श्रेष्ठ आकाश से श्रेष्ठ है" इत्यादि वाक्यों में अनुपम बतलाया है अतः वह कैसे उपमेय हो सकता है? बात ऐसी नहीं है — दहराकाश के हृदयपुण्डरीक की अल्पता का निवारण ही उक्त वाक्य का प्रयोजन है —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -539,20 +592,6 @@ But, an objection is raised, also on the alternative of the small ether being th
 
 अन्यून-परिमाणत्व-मात्रं साधर्म्यमिति परिहरति - नैवमिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be further objected (here) that even in the case where the daharākāśa is understood to be the Supreme Self, it is not (at all) possible for that ākāśa to be the subject of a comparison with the external elemental ether, because in the passage beginning with "It is greater than the earth, it is greater than mid-heaven" (Chhānd. Up. III. 14. 3), it (viz., the daharākāśa) is declared to be greater than all things. (Note 535)
-
-But this is not right; because the passage (under notice) here is intended to negate, in relation to the daharākāśa, that littleness which would result to it from its being contained within the interior of the lotus-like heart;
-
-> **Note 535:** The elemental ether is not really intended to be compared with the dahara-ākāśa as the former is not greater in magnitude than the Brahman. The purported comparison only negates the littleness of the dahara-ākāśa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि — दहराकाश की परमात्मता मान लेने पर बाह्याकाश से उपमेयता संभव नहीं है, "वह पृथ्वी से श्रेष्ठ आकाश से श्रेष्ठ है" इत्यादि वाक्यों में अनुपम बतलाया है अतः वह कैसे उपमेय हो सकता है? बात ऐसी नहीं है — दहराकाश के हृदयपुण्डरीक की अल्पता का निवारण ही उक्त वाक्य का प्रयोजन है —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -562,17 +601,14 @@ But this is not right; because the passage (under notice) here is intended to ne
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly we say 'the sun moves with the speed of an arrow'; the sun indeed moves much faster than an arrow, but what our assertion means is merely that he does not move slowly.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा अधिकजवेऽपि सवितरि इषुवद्गच्छति सविता इति वचनं गतिमान्द्यनिवृत्तिपरम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 as, for instance, the statement that the sun goes like an arrow is intended to deny slowness of motion in relation to the sun who really moves much more quickly (than the arrow).
 </details>
@@ -580,6 +616,12 @@ as, for instance, the statement that the sun goes like an arrow is intended to d
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि अधिक वेगवान् सूर्य के होते हुए भी "सूर्य तीर की तरह जाता है" इत्यादि में उसकी मंदगति का निवारण किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा अधिकजवेऽपि सवितरि इषुवद्गच्छति सविता इति वचनं गतिमान्द्यनिवृत्तिपरम्।
 </details>
 </details>
 
@@ -595,9 +637,22 @@ as, for instance, the statement that the sun goes like an arrow is intended to d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, a further doubt is started, the passage 'That Self which is free from sin,' &c. does not appear to refer back to the small ether within the heart. For the text makes a distinction between that ether and that within that ether which it declares to be the due object of search and enquiry. This latter object therefore is the topic of discussion, and when the text says later on 'That Self, free from sin, &c. is to be searched out' we must understand it to refer to the same object of search.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may again be said thus. In the passage beginning with "This Self is devoid of sin" (Chhānd. Up. VIII. 1. 5)—it is not the daharākāśa that is referred to; because in the statement—"Inside of it, there is the little ether (or daharākāśa); what exists within that, that has to be sought after" (Chhānd. Up. VIII. 1. 1)—what exists within the daharākāśa, and is different from it, is spoken of as the object fit to be sought after; therefore (in connection with the passage) here, it is proper to point out that what is described therein as 'This Self which is devoid of sin' constitutes that very object which is fit to be sought after.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आपत्ति की जाती है कि — "यह आत्मा निष्पाप है" इत्यादि में दहराकाश का निर्देश नहीं है, "दहर आकाश में जो आकाश है उसके अन्तर्वर्ती का अन्वेषण करना चाहिए" इत्यादि में दहराकाशान्तर्वर्ती किसी अन्य के अन्वेषण का उल्लेख मिलता है, इसलिए "यह आत्मा निष्पाप है" इत्यादि में उसी के अन्वेषण का निर्देश मानना संगत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -622,16 +677,6 @@ But, a further doubt is started, the passage 'That Self which is free from sin,'
 
 अथ स्याद् इति यद्यपि "यावान् वा अयम् आकाशः" इति मध्यगत-वाक्यस्याकाश एव प्रथमा-निर्दिष्टत्वाद् आसन्नत्वाच् च एष इति परामर्शनीयः, तथाप्य् उपक्रमे "तस्मिन् यद् अन्तस्तद्-अन्वेष्टव्यम्" इत्यादिष्व् आत्मनो ऽन्वेष्ट-व्यत्व–निश्चयाद् इहाप्य्-अन्वेष्टव्यस्य तदन्त र्वर्तिनो ऽन्वेष्ट-व्यस्यात्मनः परामर्शः, अत आत्माधिकरणतया ऽवगतत्वेन तद्-व्यतिरिक्तत्वाद्य्-उपपत्त्य्-अनुरोधेन भूताकाश एवायं दहराकाश इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may again be said thus. In the passage beginning with "This Self is devoid of sin" (Chhānd. Up. VIII. 1. 5)—it is not the daharākāśa that is referred to; because in the statement—"Inside of it, there is the little ether (or daharākāśa); what exists within that, that has to be sought after" (Chhānd. Up. VIII. 1. 1)—what exists within the daharākāśa, and is different from it, is spoken of as the object fit to be sought after; therefore (in connection with the passage) here, it is proper to point out that what is described therein as 'This Self which is devoid of sin' constitutes that very object which is fit to be sought after.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आपत्ति की जाती है कि — "यह आत्मा निष्पाप है" इत्यादि में दहराकाश का निर्देश नहीं है, "दहर आकाश में जो आकाश है उसके अन्तर्वर्ती का अन्वेषण करना चाहिए" इत्यादि में दहराकाशान्तर्वर्ती किसी अन्य के अन्वेषण का उल्लेख मिलता है, इसलिए "यह आत्मा निष्पाप है" इत्यादि में उसी के अन्वेषण का निर्देश मानना संगत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -641,9 +686,22 @@ It may again be said thus. In the passage beginning with "This Self is devoid of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This would be so, we reply, if the text did not distinguish the small ether and that which abides within it;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This would be so, provided the scripture itself did not differentiate the daharākāśa from what exists within it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आपत्ति उचित ही है क्योंकि उक्त श्रुति में दहराकाश और उसके मध्यवर्ती का भेद नहीं बतलाया गया है ऐसा प्रतीत होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -659,16 +717,6 @@ This would be so, we reply, if the text did not distinguish the small ether and 
 
 ब्रह्मपुर-शब्दार्थम् आह - उपास्यस्येति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This would be so, provided the scripture itself did not differentiate the daharākāśa from what exists within it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आपत्ति उचित ही है क्योंकि उक्त श्रुति में दहराकाश और उसके मध्यवर्ती का भेद नहीं बतलाया गया है ऐसा प्रतीत होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -678,17 +726,14 @@ This would be so, provided the scripture itself did not differentiate the dahar�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but as a matter of fact it does distinguish the two.
 </details>
 
-<details><summary>मूलम्</summary>
-
-व्यभाङक्षीत्तु सा;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 But it (viz., the scripture) has differentiated (these).
 </details>
@@ -696,6 +741,12 @@ But it (viz., the scripture) has differentiated (these).
 <details><summary>ललित-कृष्णः</summary>
 
 पर उस श्रुति में भेद दिखलाया गया है, विश्लेषण करने पर ही ज्ञात हो सकता है —
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यभाङक्षीत्तु सा;
 </details>
 </details>
 
@@ -707,9 +758,24 @@ But it (viz., the scripture) has differentiated (these).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The connexion is as follows. The text at first refers to the body of the devotee as the city of Brahman, the idea being that Brahman is present therein as object of meditation; and then designates an organ of that body, viz. the small lotus-shaped heart as the palace of Brahman. It then further refers to Brahman – the all knowing, all powerful, whose love towards his devotees is boundless like the ocean – as the small ether within the heart, meaning thereby that Brahman who for the benefit of his devotees is present within that palace should be meditated upon as of minute size, and finally – in the clause 'that is to be searched out'--enjoins as the object of meditation that which abides in that Brahman, i.e. on the one hand, its essential freedom from all evil qualities, and on the other the whole treasure of its auspicious qualities, its power of realising its wishes and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, in the passage (Note 536) "Now (there is) that small lotus-like home which is in this city of the Brahman (Brahmapura); that subtle ether (daharākāśa) which is inside of it and what exists within that (subtle ether), that (i.e., the subtle ether and what is inside it) has to be sought after" (Chhānd. Up. VIII. 1. 1)—the Supreme Brahman, as an object of worship, being conceived to be quite close (to the worshipper), the body of the worshipper is (first) pointed out by the word Brahmapura, then the heart, which is within that (body) and forms a member thereof, having the shape of a lotus and possessing a small size, is stated to be the home of the Supreme Brahman; then, for the purpose of graciously assisting the worshipper, He who is omniscient and omnipotent and is the one ocean of tender love to all those who seek refuge (with Him), is referred to by the word, daharākāśa, as existing quite within that home and as being worthy to be meditated upon in a condition that is wholly fine; then the whole collection of qualities which are contained in Him, namely, the quality of being naturally free from all evil, that is, being devoid of sin, etc., the auspicious quality of being naturally unsurpassed in excellence, that is, willing the truth, etc., is pointed out in the statement—'That has to be sought after'—to constitute the object which has to be meditated upon.
+
+> **Note 536:** In this key sentence Śaṅkara understands 'what exists within that' as the dahara-ākāśa existing within the lotus-like home. Rāmānuja, referring to the nearest possible antecedent of 'that', makes it clear that the quest and the upāsanā refer to both the 'subtle ether' and its host of qualities. Tat in the sentence can be regarded as a dvandva compound of saḥ and tat, reduced to the form of a single word in the singular number.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — "इस ब्रह्मपुर में दहर पुण्डरीक कोष है, उसमें जो दहर आकाश है, उसके मध्यवर्ती का अन्वेषण करना चाहिए।" इस वाक्य में, ब्रह्मपुर शब्द से उपास्य परब्रह्म के स्थानीय उपासक के शरीर बतलाकर तथा, उस शरीर के मध्यवर्ती उसी के अवयव, कमल के आकार वाले सूक्ष्म हृदय को परब्रह्म का घर बतलाकर, सर्वेश, सर्वशक्तिमान्, आश्रित, करुणा सागर, उपासक के अनुग्रह के लिए उसी में स्थित, सूक्ष्मरूप से ध्येय को, दहराकाश शब्द से निर्देश करके, उसी के अन्तर्वर्ती, स्वभाव से निष्पाप, महान्, सत्यकाम सत्यसंकल्प आदि गुणों वाले ध्येय को अन्वेष्टव्य कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -732,18 +798,6 @@ The connexion is as follows. The text at first refers to the body of the devotee
 
 सत्य-कामत्वस्य सङ्कल्पत्व-सिद्धान् गुणानाह - स्वाभाविकेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, in the passage (Note 536) "Now (there is) that small lotus-like home which is in this city of the Brahman (Brahmapura); that subtle ether (daharākāśa) which is inside of it and what exists within that (subtle ether), that (i.e., the subtle ether and what is inside it) has to be sought after" (Chhānd. Up. VIII. 1. 1)—the Supreme Brahman, as an object of worship, being conceived to be quite close (to the worshipper), the body of the worshipper is (first) pointed out by the word Brahmapura, then the heart, which is within that (body) and forms a member thereof, having the shape of a lotus and possessing a small size, is stated to be the home of the Supreme Brahman; then, for the purpose of graciously assisting the worshipper, He who is omniscient and omnipotent and is the one ocean of tender love to all those who seek refuge (with Him), is referred to by the word, daharākāśa, as existing quite within that home and as being worthy to be meditated upon in a condition that is wholly fine; then the whole collection of qualities which are contained in Him, namely, the quality of being naturally free from all evil, that is, being devoid of sin, etc., the auspicious quality of being naturally unsurpassed in excellence, that is, willing the truth, etc., is pointed out in the statement—'That has to be sought after'—to constitute the object which has to be meditated upon.
-
-> **Note 536:** In this key sentence Śaṅkara understands 'what exists within that' as the dahara-ākāśa existing within the lotus-like home. Rāmānuja, referring to the nearest possible antecedent of 'that', makes it clear that the quest and the upāsanā refer to both the 'subtle ether' and its host of qualities. Tat in the sentence can be regarded as a dvandva compound of saḥ and tat, reduced to the form of a single word in the singular number.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — "इस ब्रह्मपुर में दहर पुण्डरीक कोष है, उसमें जो दहर आकाश है, उसके मध्यवर्ती का अन्वेषण करना चाहिए।" इस वाक्य में, ब्रह्मपुर शब्द से उपास्य परब्रह्म के स्थानीय उपासक के शरीर बतलाकर तथा, उस शरीर के मध्यवर्ती उसी के अवयव, कमल के आकार वाले सूक्ष्म हृदय को परब्रह्म का घर बतलाकर, सर्वेश, सर्वशक्तिमान्, आश्रित, करुणा सागर, उपासक के अनुग्रह के लिए उसी में स्थित, सूक्ष्मरूप से ध्येय को, दहराकाश शब्द से निर्देश करके, उसी के अन्तर्वर्ती, स्वभाव से निष्पाप, महान्, सत्यकाम सत्यसंकल्प आदि गुणों वाले ध्येय को अन्वेष्टव्य कहा गया है।
-</details>
 </details>
 
 ## अन्वेष्टव्यमुभयम्
@@ -756,9 +810,22 @@ Accordingly, in the passage (Note 536) "Now (there is) that small lotus-like hom
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'that' (in 'that is to be searched out') enjoins as objects of search the small ether, i.e. Brahman itself as well as the qualities abiding within it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here in the statement—'That has to be sought after'—the daharākāśa and the collection of qualities existing within it are both contemplated by the use of the word, 'that'; and it is taught that both of them have to be sought after.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तदन्वेष्टव्यम्" पद में "तद्" शब्द दहराकाश और उसके अन्तर्वर्ती गुणों, दोनों का ही द्योतक है, इन दोनों को ही अन्वेषणीय कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -778,16 +845,6 @@ The 'that' (in 'that is to be searched out') enjoins as objects of search the sm
 तच्छब्द एवोभय-परामर्शीत्य् अर्थः ।  
 ननु यच्छब्दनिर्द्दिष्टं हि तच्छब्देन परामृश्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here in the statement—'That has to be sought after'—the daharākāśa and the collection of qualities existing within it are both contemplated by the use of the word, 'that'; and it is taught that both of them have to be sought after.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तदन्वेष्टव्यम्" पद में "तद्" शब्द दहराकाश और उसके अन्तर्वर्ती गुणों, दोनों का ही द्योतक है, इन दोनों को ही अन्वेषणीय कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -796,6 +853,19 @@ Here in the statement—'That has to be sought after'—the daharākāśa and th
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is this, that after the explanatory statement—'Now (there is) that small lotus-like home which is in this city of the Brahman'—it is enjoined that the daharākāśa within that small lotus-like home and the collection of qualities within that daharākāśa have both to be sought after.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इस ब्रह्मपुर में जो सूक्ष्म पुण्डरीक गृह है" इस वाक्य में पुनरुल्लेख पूर्वक, उसी दहर पुण्डरीक में स्थित दहराकाश और उसके अन्तर्वर्ती गुणों का अन्वेषण बतलाया गया है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -817,16 +887,6 @@ Here in the statement—'That has to be sought after'—the daharākāśa and th
 
 अयम् अर्थः, यद् इदं दहरं पुण्डरीकं वेश्म तस्मिन् दहराकाश इति दहराकाशस्य पुण्डरीकवेश्माधारत्वस्योक्तत्वात् पुनर् अपि "तस्मिन् यद् अन्त"रिति आकाशस्य पुण्डरीक-वेश्माधारत्व-कथन-वैयर्थ्यं स्याद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is this, that after the explanatory statement—'Now (there is) that small lotus-like home which is in this city of the Brahman'—it is enjoined that the daharākāśa within that small lotus-like home and the collection of qualities within that daharākāśa have both to be sought after.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इस ब्रह्मपुर में जो सूक्ष्म पुण्डरीक गृह है" इस वाक्य में पुनरुल्लेख पूर्वक, उसी दहर पुण्डरीक में स्थित दहराकाश और उसके अन्तर्वर्ती गुणों का अन्वेषण बतलाया गया है।
-</details>
 </details>
 
 ## गुणिनो गुणजातस्य चान्वेष्टव्यत्वे गमकचिन्ता
@@ -839,9 +899,22 @@ The meaning is this, that after the explanatory statement—'Now (there is) that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how, it may be asked, do you know that the word 'that' really refers to both, viz. the highest Brahman, there called 'small ether,' and the qualities abiding in it, and that hence the clause enjoins an enquiry into both these entities?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may (now) be asked how it is made out that what is denoted by the word, daharākāśa, is the Highest Brahman, that what is referred to in the expression, 'what exists within that', relates to His qualities, and that there is a commandment given, which, contemplating both these by the use of the word, 'that', enjoins that both of them have to be sought after.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि दहराकाश शब्द का तात्पर्य परब्रह्म तथा "तस्मिन् यदन्तः" इत्यादि में उसके गुणों को उपास्य कहा गया है, यह कैसे जाना?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -860,16 +933,6 @@ But how, it may be asked, do you know that the word 'that' really refers to both
 
 तस्मिन् यद् अन्तर् इति गुण-विषयत्वे तु न वैयर्थ्यम्, पूर्वम् अनुक्तत्वात्, अतो ऽपेक्षित-विधेरनपेक्षित-विधानं दुर्बलम् ।  
 अत्र दूषणान्तराण्य् अप्य् अभिप्रेतानि अव्यवहित-दहराकाशं विहाय व्यवहित-पुण्डरीक-वेश्म-परामर्शो ऽनुपपन्नः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may (now) be asked how it is made out that what is denoted by the word, daharākāśa, is the Highest Brahman, that what is referred to in the expression, 'what exists within that', relates to His qualities, and that there is a commandment given, which, contemplating both these by the use of the word, 'that', enjoins that both of them have to be sought after.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि दहराकाश शब्द का तात्पर्य परब्रह्म तथा "तस्मिन् यदन्तः" इत्यादि में उसके गुणों को उपास्य कहा गया है, यह कैसे जाना?
 </details>
 </details>
 
@@ -894,9 +957,26 @@ It may (now) be asked how it is made out that what is denoted by the word, dahar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Listen, attentively, we reply, to our explanation! The clause 'As large as this ether is, so large is this ether within the heart' declares the exceeding greatness of the small ether; the clause 'Both heaven and earth are contained within it' up to 'lightning and stars' declares that same small ether to be the abode of the entire world; and the clause 'And whatever there is for him in this world, and whatever there is not, all that is contained within it' declares that whatever objects of enjoyment there are for the devotee in this world, and whatever other objects there are not for him, i.e. are merely wishes but not obtained by him, all those objects are contained within that same small ether. The text next declares that that small ether, although dwelling within the heart which is a part of the body, is not affected by the body's old age and decay, for being extremely minute it is not capable of change; and adds 'that true being is the Brahman-city,' i.e. that Reality which is the cause of all is the city called Brahman, i.e. the abode of the entire Universe. The following clause 'in it all desires are contained' again referring to the small ether ('in it') declares that in it all desires, i.e. all desirable qualities are contained. The text next proceeds to set forth that the small ether possesses Selfhood and certain desirable auspicious qualities-this is done in the passage 'It is the Self free from sin' &c. up to 'whose purposes realise themselves.' The following section--'And as here on earth' down to 'for them there is freedom in all the worlds '--declares that those who do not know those eight qualities and the Self, called 'small ether,' which is characterised by them, and who perform actions aiming at objects of enjoyment different from that Self, obtain perishable results only, and do not attain the power of realising their wishes; while those on the other hand who know the Self called 'small ether' and the qualities abiding within it, through the grace of that very same highest Self, obtain all their wishes and the power of realising their purposes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then listen with an attentive mind. (Note 537) In the statement—'Whatever is the magnitude of the elemental ether, that is the magnitude of this ether (daharākāśa) within the heart' (Chhānd. Up. VIII. 1. 3)—it is declared that the daharākāśa is very great in magnitude; then, in the statement—"In this (asmin), which is wholly inside of it, are contained both heaven and earth, both fire and air, both the sun and the moon, lightnings and stars" (Chhānd. Up. VIII. 1. 3)—the daharākāśa which is itself the subject under consideration is referred to by the word, 'asmin' ('in this'), and it is declared that it (viz., the daharākāśa) forms the support of the whole world; then in the statement—"Whatever there is here as belonging to him (i.e., to the worshipper), and whatever is not, all that is contained in this (asmin)" (Chhānd. Up. VIII. 1. 3)—that very daharākāśa is thought of again by means of the word, 'asmin' ('in this'); and it is therein declared (further) that the daharākāśa possesses an unsurpassably enjoyable character by mentioning that whatever there is here in this world in relation to the worshipper in the way of a collection of enjoyable things, and whatever such enjoyable things there are not here, but are merely (included) within the range of his desires,—the whole of that totality of enjoyable things is contained within this above-mentioned daharākāśa; then it is said that, although this daharākāśa exists within the heart which forms a member of the body, and although the body is subject to old age, death, etc., it (viz., the daharākāśa) does not undergo any modification whatsoever, for the reason that it (viz., the daharākāśa) is very fine and minute owing to its being the Supreme Cause of all things; (Note 538) then in the statement—"It is for this very reason, indeed, that this real entity is the Brahma-pura" (Chhānd. Up. VIII. 1. 5)—it is taught that that same daharākāśa is what constitutes the real entity and forms the city known as the Brahman, which is the abode of the whole world; then in the statement—"In this (asmin) are contained all the desires (kāmāḥ)" (Chhānd. Up. VIII. 1. 5)—the daharākāśa is referred to by the word, asmin, and the qualities which are worthy of being desired (are referred to) by the word, kāmāḥ, and it is pointed out (further) that those (qualities) exist within the daharākāśa; then this same idea of the daharākāśa being characterised by all such auspicious qualities as are worthy to be desired, as well as of its being the Self, is made clear by the passage which begins with "This Self is devoid of sin", and concludes with—"He wills the truth" (Chhānd. Up. VIII. 1. 5); then in the passage beginning with—"Just as people here on earth follow", and ending with—"For them, there is no free movement in all the worlds" (Chhānd. Up. VIII. 1. 6)—it is declared that those who do not know the eight qualities which are given here in the context, and do not also know the Self characterised by them and denoted by the word, daharākāśa, as well as those who perform religious rituals for the attainment of such enjoyable objects as are different from that (Self)—both these (kinds of persons) attain impermanent results and cannot possess the power of willing the truth; and then in the passage beginning with "Now those who depart from here, after having known the Self and also His eternal and auspicious qualities, for them there is free movement in all the worlds" (Chhānd. Up. VIII. 1. 6)—it is said that those, who know the Self denoted by the word, daharākāśa, and the desirable qualities which exist therein and which consist of the quality of being devoid of sin, etc., obtain, solely through the grace of that Highest Person who is the ocean of all noble qualities, the fulfilment of all desires and the power of willing the truth.
+
+> **Note 537:** Rāmānuja now makes a survey of the whole of VIII. 1, showing the continuity of thought and paying special attention to pronouns and their antecedents. After meditation on the dahara-ākāśa and what is inside it is taught (1), the disciples ask for particulars about what is inside the 'little ether' (2). The teacher points out that the dahara-ākāśa is not little and that all things are contained in it. This he does by suggesting a comparison with the elemental ether: at the same time the attractiveness of the former is also made clear (3). Before he can say more about the dahara-ākāśa, the pupils interrupt him hastily with a question about the effects on it of the decay and death of the body (4). In 5, the immortality of the dahara-ākāśa is first taught, and then the thread of the teaching, interrupted by the hasty question in 4, is resumed from where it was left at the end of 3. The desirable qualities of the dahara-ākāśa are now enumerated. All kāmas are included in it like ponds in the sea, because it has the qualities given here. (Satyakāma in 5 may mean that the means for the enjoyment of the Lord's desires are eternal, or it may refer to His highest heaven.) Then the fruits of the meditation taught are described (4–6).
+
+> **Note 538:** The cause is always subtler than the effect and is not involved in the modifications of the effect. The Supreme Cause is subtler than all other causes, being the Internal Controller of each of them. It is therefore described as Satyam, the Reality or Real Entity which does not undergo any modification.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो ध्यान देकर सुनो — "जितना यह भूताकाश है, उतना ही हृदयस्थ आकाश है" इसमें दहराकाश की महत्ता बतलाकर — "द्युलोक और भूलोक, अग्नि और वायु, सूर्य और चंद्र, विद्युत् और नक्षत्र, ये सभी अभ्यंतर में हैं" इसमें अस्मिन् शब्द से दहराकाश को स्वभावतः संपूर्ण जगत का आधार बतलाकर — "जो कुछ भी यहाँ है, और जो नहीं है, वह सभी कुछ इस दहर में समाहित है" इसमें पुनः अस्मिन् शब्द से दहराकाश का उल्लेख करके उपासक के शरीर में जो भोग्य हैं, जो कि एकमात्र अभिलाषा के विषयीभूत हैं, वे सारे ही इस निरतिशय दहराकाश के निरतिशय भोग्य हैं, इत्यादि का प्रतिपादन करके देह के अवयव हृदय में होते हुए भी, देह के जराध्वंस आदि विकारों से रहित, परमकारण अतिसूक्ष्म दहराकाश की निर्विकारता का प्रतिपादन करते हुए, उसी दहराकाश को "यही सत्यस्वरूप ब्रह्मपुर है" समस्त जगत के आधार स्वरूप ब्रह्मपुर बतलाया गया है। "इसी में कामनाएँ समाहित हैं" इत्यादि में अस्मिन् शब्दवाची दहराकाश के काम्यगुणों को काम शब्द से बतलाते हुए अन्तर्वर्ती कहा गया है। उस दहराकाश के काम्यभूत कल्याण गुण विशिष्टों को "एष आत्मा अपहतपाप्मा" से लेकर "सत्यसंकल्पः" तक बतलाकर "प्राणी इसी में अनुप्रविष्ट होते हैं" इत्यादि से "उनकी सभी लोकों में यथेच्छगति हो जाती है" इस अंतिम वाक्य तक यह बतलाया गया कि आठ विशिष्ट गुणों से युक्त दहराकाश नामवाले आत्मा को न जानने से ही, जीव भोग्य पदार्थों की प्राप्ति के लिए कर्मासक्त रहता है, जिससे उसे ध्वंसशील संसार ही प्राप्त होता है, उसके विचार भी असत्य होते हैं। तथा — "जो इस आत्मा को जानकर सत्य संकल्प वाला होता है, उसकी सभी लोकों में अप्रतिहत गति होती है" इसमें निर्दिष्ट दहराकाश आत्मा और उसके अन्तरस्थ काम्यभूत निष्पाप आदि गुणों के ज्ञाता की, उदारगुण सागर परमपुरुष की कृपा से, सभी कामनाओं की प्राप्ति और सत्यसंकल्पता होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -918,20 +998,6 @@ Listen, attentively, we reply, to our explanation! The clause 'As large as this 
 
 दहरो ऽस्मिन्न् इति वाक्यं व्याचष्टे - तस्मिन् दहरेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then listen with an attentive mind. (Note 537) In the statement—'Whatever is the magnitude of the elemental ether, that is the magnitude of this ether (daharākāśa) within the heart' (Chhānd. Up. VIII. 1. 3)—it is declared that the daharākāśa is very great in magnitude; then, in the statement—"In this (asmin), which is wholly inside of it, are contained both heaven and earth, both fire and air, both the sun and the moon, lightnings and stars" (Chhānd. Up. VIII. 1. 3)—the daharākāśa which is itself the subject under consideration is referred to by the word, 'asmin' ('in this'), and it is declared that it (viz., the daharākāśa) forms the support of the whole world; then in the statement—"Whatever there is here as belonging to him (i.e., to the worshipper), and whatever is not, all that is contained in this (asmin)" (Chhānd. Up. VIII. 1. 3)—that very daharākāśa is thought of again by means of the word, 'asmin' ('in this'); and it is therein declared (further) that the daharākāśa possesses an unsurpassably enjoyable character by mentioning that whatever there is here in this world in relation to the worshipper in the way of a collection of enjoyable things, and whatever such enjoyable things there are not here, but are merely (included) within the range of his desires,—the whole of that totality of enjoyable things is contained within this above-mentioned daharākāśa; then it is said that, although this daharākāśa exists within the heart which forms a member of the body, and although the body is subject to old age, death, etc., it (viz., the daharākāśa) does not undergo any modification whatsoever, for the reason that it (viz., the daharākāśa) is very fine and minute owing to its being the Supreme Cause of all things; (Note 538) then in the statement—"It is for this very reason, indeed, that this real entity is the Brahma-pura" (Chhānd. Up. VIII. 1. 5)—it is taught that that same daharākāśa is what constitutes the real entity and forms the city known as the Brahman, which is the abode of the whole world; then in the statement—"In this (asmin) are contained all the desires (kāmāḥ)" (Chhānd. Up. VIII. 1. 5)—the daharākāśa is referred to by the word, asmin, and the qualities which are worthy of being desired (are referred to) by the word, kāmāḥ, and it is pointed out (further) that those (qualities) exist within the daharākāśa; then this same idea of the daharākāśa being characterised by all such auspicious qualities as are worthy to be desired, as well as of its being the Self, is made clear by the passage which begins with "This Self is devoid of sin", and concludes with—"He wills the truth" (Chhānd. Up. VIII. 1. 5); then in the passage beginning with—"Just as people here on earth follow", and ending with—"For them, there is no free movement in all the worlds" (Chhānd. Up. VIII. 1. 6)—it is declared that those who do not know the eight qualities which are given here in the context, and do not also know the Self characterised by them and denoted by the word, daharākāśa, as well as those who perform religious rituals for the attainment of such enjoyable objects as are different from that (Self)—both these (kinds of persons) attain impermanent results and cannot possess the power of willing the truth; and then in the passage beginning with "Now those who depart from here, after having known the Self and also His eternal and auspicious qualities, for them there is free movement in all the worlds" (Chhānd. Up. VIII. 1. 6)—it is said that those, who know the Self denoted by the word, daharākāśa, and the desirable qualities which exist therein and which consist of the quality of being devoid of sin, etc., obtain, solely through the grace of that Highest Person who is the ocean of all noble qualities, the fulfilment of all desires and the power of willing the truth.
-
-> **Note 537:** Rāmānuja now makes a survey of the whole of VIII. 1, showing the continuity of thought and paying special attention to pronouns and their antecedents. After meditation on the dahara-ākāśa and what is inside it is taught (1), the disciples ask for particulars about what is inside the 'little ether' (2). The teacher points out that the dahara-ākāśa is not little and that all things are contained in it. This he does by suggesting a comparison with the elemental ether: at the same time the attractiveness of the former is also made clear (3). Before he can say more about the dahara-ākāśa, the pupils interrupt him hastily with a question about the effects on it of the decay and death of the body (4). In 5, the immortality of the dahara-ākāśa is first taught, and then the thread of the teaching, interrupted by the hasty question in 4, is resumed from where it was left at the end of 3. The desirable qualities of the dahara-ākāśa are now enumerated. All kāmas are included in it like ponds in the sea, because it has the qualities given here. (Satyakāma in 5 may mean that the means for the enjoyment of the Lord's desires are eternal, or it may refer to His highest heaven.) Then the fruits of the meditation taught are described (4–6).
-
-> **Note 538:** The cause is always subtler than the effect and is not involved in the modifications of the effect. The Supreme Cause is subtler than all other causes, being the Internal Controller of each of them. It is therefore described as Satyam, the Reality or Real Entity which does not undergo any modification.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो ध्यान देकर सुनो — "जितना यह भूताकाश है, उतना ही हृदयस्थ आकाश है" इसमें दहराकाश की महत्ता बतलाकर — "द्युलोक और भूलोक, अग्नि और वायु, सूर्य और चंद्र, विद्युत् और नक्षत्र, ये सभी अभ्यंतर में हैं" इसमें अस्मिन् शब्द से दहराकाश को स्वभावतः संपूर्ण जगत का आधार बतलाकर — "जो कुछ भी यहाँ है, और जो नहीं है, वह सभी कुछ इस दहर में समाहित है" इसमें पुनः अस्मिन् शब्द से दहराकाश का उल्लेख करके उपासक के शरीर में जो भोग्य हैं, जो कि एकमात्र अभिलाषा के विषयीभूत हैं, वे सारे ही इस निरतिशय दहराकाश के निरतिशय भोग्य हैं, इत्यादि का प्रतिपादन करके देह के अवयव हृदय में होते हुए भी, देह के जराध्वंस आदि विकारों से रहित, परमकारण अतिसूक्ष्म दहराकाश की निर्विकारता का प्रतिपादन करते हुए, उसी दहराकाश को "यही सत्यस्वरूप ब्रह्मपुर है" समस्त जगत के आधार स्वरूप ब्रह्मपुर बतलाया गया है। "इसी में कामनाएँ समाहित हैं" इत्यादि में अस्मिन् शब्दवाची दहराकाश के काम्यगुणों को काम शब्द से बतलाते हुए अन्तर्वर्ती कहा गया है। उस दहराकाश के काम्यभूत कल्याण गुण विशिष्टों को "एष आत्मा अपहतपाप्मा" से लेकर "सत्यसंकल्पः" तक बतलाकर "प्राणी इसी में अनुप्रविष्ट होते हैं" इत्यादि से "उनकी सभी लोकों में यथेच्छगति हो जाती है" इस अंतिम वाक्य तक यह बतलाया गया कि आठ विशिष्ट गुणों से युक्त दहराकाश नामवाले आत्मा को न जानने से ही, जीव भोग्य पदार्थों की प्राप्ति के लिए कर्मासक्त रहता है, जिससे उसे ध्वंसशील संसार ही प्राप्त होता है, उसके विचार भी असत्य होते हैं। तथा — "जो इस आत्मा को जानकर सत्य संकल्प वाला होता है, उसकी सभी लोकों में अप्रतिहत गति होती है" इसमें निर्दिष्ट दहराकाश आत्मा और उसके अन्तरस्थ काम्यभूत निष्पाप आदि गुणों के ज्ञाता की, उदारगुण सागर परमपुरुष की कृपा से, सभी कामनाओं की प्राप्ति और सत्यसंकल्पता होती है।
-</details>
 </details>
 
 ## उभयस्यान्वेष्टव्यता निगमनम्
@@ -943,9 +1009,22 @@ Then listen with an attentive mind. (Note 537) In the statement—'Whatever is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the ground of this connected consideration of the whole chapter we are able to decide that the text enjoins as the object of search and enquiry both the highest Brahman and the whole body of auspicious qualities abiding within it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is definitely determined that what is taught here is that the daharākāśa is the Highest Brahman, that the collection of desirable qualities, beginning with the quality of being free from sin, exists within it (i.e., the daharākāśa), and that both these things (viz., the Brahman and the qualities inherent in Him) have to be sought after and specially desired to be known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त विश्लेषण से ज्ञात होता है कि — दहराकाश परब्रह्म है, उसके अंदर स्थित निष्पापता आदि विशिष्ट गुणों सहित, उसका अनुसंधान करना चाहिए; उसे ही ज्ञातव्य बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -970,16 +1049,6 @@ On the ground of this connected consideration of the whole chapter we are able t
 
 प्रतिवक्ति - तद् अवहितेत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is definitely determined that what is taught here is that the daharākāśa is the Highest Brahman, that the collection of desirable qualities, beginning with the quality of being free from sin, exists within it (i.e., the daharākāśa), and that both these things (viz., the Brahman and the qualities inherent in Him) have to be sought after and specially desired to be known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त विश्लेषण से ज्ञात होता है कि — दहराकाश परब्रह्म है, उसके अंदर स्थित निष्पापता आदि विशिष्ट गुणों सहित, उसका अनुसंधान करना चाहिए; उसे ही ज्ञातव्य बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -989,9 +1058,22 @@ Therefore, it is definitely determined that what is taught here is that the daha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the Vākyakāra also renders clear in the passage beginning 'In the text "what is within that" there is designation of wishes (i.e. desirable qualities).'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the Vākyakāra also makes this point clear in the passage beginning with—"The scriptural expression, 'what exists within that' (Chhānd. Up. VIII. 1. 1), refers to qualities that are worthy of being desired".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाक्यकार ने भी ऐसा ही कहा है — "उसमें जो विशिष्ट गुणों का निर्देश है, वह ज्ञातव्य है"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1013,16 +1095,6 @@ This the Vākyakāra also renders clear in the passage beginning 'In the text "w
 
 अथान्तर्वर्तिनः कामत्वं सम्प्रदायो दृढयति - तद् एतद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the Vākyakāra also makes this point clear in the passage beginning with—"The scriptural expression, 'what exists within that' (Chhānd. Up. VIII. 1. 1), refers to qualities that are worthy of being desired".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाक्यकार ने भी ऐसा ही कहा है — "उसमें जो विशिष्ट गुणों का निर्देश है, वह ज्ञातव्य है"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1032,9 +1104,22 @@ Accordingly, the Vākyakāra also makes this point clear in the passage beginnin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For all these reasons the small ether is the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this very manner, for the foregoing reasons, the daharākāśa denotes the Supreme Brahman Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि से सिद्ध होता है कि — दहराकाश परब्रह्म है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1168,16 +1253,6 @@ For all these reasons the small ether is the highest Brahman.
 
 सूत्रार्थम् उपसंहरति - अत एतेभ्य इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this very manner, for the foregoing reasons, the daharākāśa denotes the Supreme Brahman Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि से सिद्ध होता है कि — दहराकाश परब्रह्म है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1200,9 +1275,19 @@ In this very manner, for the foregoing reasons, the daharākāśa denotes the Su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. On account of the going and of the word; for thus it is seen; and (there is) an inferential sign.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 14. Gatiśabdābhyāṁ tathāhi dṛiṣṭaṁ liṅgaṁ cha (79)**
+
+On account of (the individual selves) going to (and returning from) it and on account (also) of (its being indicated by) the word (Brahma-loka), (the daharākāśa is the Brahman); accordingly, it is so seen declared in the scriptures, and there are also grounds of inference (in this behalf).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1216,13 +1301,6 @@ In this very manner, for the foregoing reasons, the daharākāśa denotes the Su
 
 इतश्च दहराकाशः परं ब्रह्म - तद्यथा हिरण्यनिधिं ... ... सर्वासां प्रजानाम् अजानतीनां गतिरस्य पर-ब्रह्मत्वे पर्याप्तं लिङ्गम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 14. Gatiśabdābhyāṁ tathāhi dṛiṣṭaṁ liṅgaṁ cha (79)**
-
-On account of (the individual selves) going to (and returning from) it and on account (also) of (its being indicated by) the word (Brahma-loka), (the daharākāśa is the Brahman); accordingly, it is so seen declared in the scriptures, and there are also grounds of inference (in this behalf).
-</details>
 </details>
 
 ## सूत्रार्थविवरणम्
@@ -1235,9 +1313,24 @@ On account of (the individual selves) going to (and returning from) it and on ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'As people who do not know the country walk again and again over a gold treasure' &c., 'thus do all these creatures day after day go into _that_ Brahma-world' (Cḥ. Up. VIII, 3, 2). The circumstance, here stated, of all individual souls going to a place which the qualification _'that'_ connects with the subject-matter of the whole chapter, i.e. the small ether; and the further circumstance of the goal of their going being called the Brahma-world, also prove that the small ether is none other than the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The daharākāśa is the Highest Brahman for the following reason also. (Note 539) In the passage—"Just as those who, not knowing the land (well), walk over it again and again and do not come upon the golden treasure hidden therein; so also these beings, in spite of their moving in that direction day after day, do not yet win this (etam) Brahma-loka, for they are ridden upon by ignorance" (Chhānd. Up. VIII. 3. 2)—the daharākāśa, which is the subject under consideration here, is pointed out by the word, 'this'. The fact that all beings are therein said to move in that direction day after day, and the fact that that daharākāśa towards which they move is referred to by the word, Brahma-loka—both go to show that the daharākāśa is the Highest Brahman.
+
+> **Note 539:** The question of sleep is discussed at greater length in Ved. Sūt. III. 2. The argument here is that the daharākāśa, described as Brahmapura and Satya here, is called Brahmaloka in Chhānd. Up. VIII. 3. 2 and Bṛih. Up. IV. 3. 33 and IV. 4. 23. In these latter passages, the individual soul is said to rest in the Brahmaloka during deep sleep. This is taken as proving that the daharākāśa is the Supreme Brahman. Rāmānuja interprets Chhānd. Up. VIII. 3. 2 in another way also, taking the Brahmaloka to be the Internal Controller. In the analogy of ignorant men walking over the hidden golden treasure, we have a movement in space above the treasure. The movement of the individual soul cannot be in space, but only towards a state or condition where the Brahman and the individual soul cannot be easily distinguished. Alternatively the movement of the soul can be in time: that is, it exists at all times. It may also be noted that Rāmānuja quotes the analogy about the hidden treasure in full, in order to refute a possible objection that the soul rests in the space inside the heart and not in the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी दहराकाश परब्रह्म है कि — "जैसे भूविद्या को न जानने वाले, भूमि के ऊपर-ऊपर ही घूमते रहते हैं, भूमिस्थ सुवर्णराशि को प्राप्त नहीं करते, वैसे ही सांसारिक प्रवाह में बहते हुए प्राणी, ब्रह्मलोक की प्राप्ति नहीं कर पाते, क्योंकि वे अज्ञान से आवृत हैं" इस वाक्य में "एतम्" पद से उल्लेख्य ब्रह्मलोक को बतलाकर समस्त प्रजाओं के नित्य गमन की बात कही गई, तथा दहराकाश शब्द से ब्रह्मलोक का उल्लेख किया गया, इन दोनों से दहराकाश की परब्रह्मता ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1250,18 +1343,6 @@ On account of (the individual selves) going to (and returning from) it and on ac
 **॥ गतिशब्दाभ्यां तथा हि लिङ्गं च ॥**  
 अहर्-अहर् गच्छन्त्य इति सुषुप्तौ गमनं विवक्षितम्, तच् च पृथक्-प्रतिपत्ति-व्यवहारानर्हतया स्थितिः ।  
 निर्गमनं पृथक् प्रतिपत्त्य्-अर्हतापत्तिः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The daharākāśa is the Highest Brahman for the following reason also. (Note 539) In the passage—"Just as those who, not knowing the land (well), walk over it again and again and do not come upon the golden treasure hidden therein; so also these beings, in spite of their moving in that direction day after day, do not yet win this (etam) Brahma-loka, for they are ridden upon by ignorance" (Chhānd. Up. VIII. 3. 2)—the daharākāśa, which is the subject under consideration here, is pointed out by the word, 'this'. The fact that all beings are therein said to move in that direction day after day, and the fact that that daharākāśa towards which they move is referred to by the word, Brahma-loka—both go to show that the daharākāśa is the Highest Brahman.
-
-> **Note 539:** The question of sleep is discussed at greater length in Ved. Sūt. III. 2. The argument here is that the daharākāśa, described as Brahmapura and Satya here, is called Brahmaloka in Chhānd. Up. VIII. 3. 2 and Bṛih. Up. IV. 3. 33 and IV. 4. 23. In these latter passages, the individual soul is said to rest in the Brahmaloka during deep sleep. This is taken as proving that the daharākāśa is the Supreme Brahman. Rāmānuja interprets Chhānd. Up. VIII. 3. 2 in another way also, taking the Brahmaloka to be the Internal Controller. In the analogy of ignorant men walking over the hidden golden treasure, we have a movement in space above the treasure. The movement of the individual soul cannot be in space, but only towards a state or condition where the Brahman and the individual soul cannot be easily distinguished. Alternatively the movement of the soul can be in time: that is, it exists at all times. It may also be noted that Rāmānuja quotes the analogy about the hidden treasure in full, in order to refute a possible objection that the soul rests in the space inside the heart and not in the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी दहराकाश परब्रह्म है कि — "जैसे भूविद्या को न जानने वाले, भूमि के ऊपर-ऊपर ही घूमते रहते हैं, भूमिस्थ सुवर्णराशि को प्राप्त नहीं करते, वैसे ही सांसारिक प्रवाह में बहते हुए प्राणी, ब्रह्मलोक की प्राप्ति नहीं कर पाते, क्योंकि वे अज्ञान से आवृत हैं" इस वाक्य में "एतम्" पद से उल्लेख्य ब्रह्मलोक को बतलाकर समस्त प्रजाओं के नित्य गमन की बात कही गई, तथा दहराकाश शब्द से ब्रह्मलोक का उल्लेख किया गया, इन दोनों से दहराकाश की परब्रह्मता ज्ञात होती है।
 </details>
 </details>
 
@@ -1276,9 +1357,22 @@ The daharākāśa is the Highest Brahman for the following reason also. (Note 53
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But in what way do these two points prove what they are claimed to prove?--'For thus it is seen'; the Sūtra adds.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked how these two things are capable of establishing that this (daharākāśa) is the Highest Brahman. To this the reply is given that "accordingly, it is so seen declared in the scriptures".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि ये दोनों ही दहराकाश की ब्रह्मात्मकता को सिद्ध करने वाले हैं, यह कैसे जाना? सो इनका ऐसा ही वर्णन मिलता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1294,16 +1388,6 @@ But in what way do these two points prove what they are claimed to prove?--'For 
 
 तथा हि दृष्टम् इति सूत्रखण्डं परमात्म-पर-स्व-पक्ष-भूत-वाक्येष्व् अन्वय-दर्शन-भूतपरं व्याचष्टे - तथा हीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked how these two things are capable of establishing that this (daharākāśa) is the Highest Brahman. To this the reply is given that "accordingly, it is so seen declared in the scriptures".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि ये दोनों ही दहराकाश की ब्रह्मात्मकता को सिद्ध करने वाले हैं, यह कैसे जाना? सो इनका ऐसा ही वर्णन मिलता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1315,9 +1399,22 @@ It may be asked how these two things are capable of establishing that this (daha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For we see it stated in other texts, that all individual souls go daily to Brahman, viz. in the state of deep sleep, 'All these creatures having become united with the True do not know that they are united with the True'; 'Having come back from the True they know not that they have come back from the True' (Cḥ. Up. VI, 9, 2; 10, 2).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Elsewhere in the scriptures it is seen declared that, during deep sleep, all the individual selves go to the Highest Brahman day after day, as (for instance) in the following passage—"In this very manner, indeed, my dear child, all these beings reach the Sat, and do not still know that they are going to reach the Sat; and having returned from the Sat, they do not know that they have returned from the Sat." (Chhānd. Up. VI. 9. 2 and VI. 10. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी जीव, सुषुप्ति अवस्था में परब्रह्म में प्रविष्ट होते हैं, ऐसा भी वर्णन मिलता है — "हे सोम्य! ठीक इसी प्रकार यह सारी प्रजा, नित्य, सद्ब्रह्म से संपन्न होकर, यह नहीं जान पाती कि वह सद्ब्रह्म से संलग्न है तथा सद्ब्रह्म से लौटने पर भी यह नहीं जान पाती कि सद्ब्रह्म के निकट से लौटे हैं"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1329,16 +1426,6 @@ For we see it stated in other texts, that all individual souls go daily to Brahm
 
 गतेः श्रुत्य्-अन्तर-प्रसिद्धिं दर्शयति - परस्मिन्निति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Elsewhere in the scriptures it is seen declared that, during deep sleep, all the individual selves go to the Highest Brahman day after day, as (for instance) in the following passage—"In this very manner, indeed, my dear child, all these beings reach the Sat, and do not still know that they are going to reach the Sat; and having returned from the Sat, they do not know that they have returned from the Sat." (Chhānd. Up. VI. 9. 2 and VI. 10. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी जीव, सुषुप्ति अवस्था में परब्रह्म में प्रविष्ट होते हैं, ऐसा भी वर्णन मिलता है — "हे सोम्य! ठीक इसी प्रकार यह सारी प्रजा, नित्य, सद्ब्रह्म से संपन्न होकर, यह नहीं जान पाती कि वह सद्ब्रह्म से संलग्न है तथा सद्ब्रह्म से लौटने पर भी यह नहीं जान पाती कि सद्ब्रह्म के निकट से लौटे हैं"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1348,9 +1435,22 @@ Elsewhere in the scriptures it is seen declared that, during deep sleep, all the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in the same way we see that the word 'Brahma-world' denotes the highest Brahman; so e.g.'this is the Brahma-world, O King' (Br̥. Up. IV, 3, 32).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the word, 'Brahma-loka', also is (elsewhere) seen used to denote the Highest Brahman, as in the passage "Thus said he (i.e., Yājñavalkya): 'Thou, supreme sovereign (Janaka), this (upholder of the individual selves during deep sleep) is the Brahma-loka'" (Bṛih. Up. IV. 3. 33 and IV. 4. 23).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार ब्रह्मलोक शब्द परब्रह्म के लिए प्रयुक्त देखा जाता है — "उसने कहा हे सम्राट्! यही ब्रह्मलोक है" इत्यादि ही ब्रह्म दर्शन संबंधी पर्याप्त प्रमाण हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1361,16 +1461,6 @@ And in the same way we see that the word 'Brahma-world' denotes the highest Brah
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 शब्दस्यान्यत्र प्रसिद्धिं दर्शयति - तथेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the word, 'Brahma-loka', also is (elsewhere) seen used to denote the Highest Brahman, as in the passage "Thus said he (i.e., Yājñavalkya): 'Thou, supreme sovereign (Janaka), this (upholder of the individual selves during deep sleep) is the Brahma-loka'" (Bṛih. Up. IV. 3. 33 and IV. 4. 23).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार ब्रह्मलोक शब्द परब्रह्म के लिए प्रयुक्त देखा जाता है — "उसने कहा हे सम्राट्! यही ब्रह्मलोक है" इत्यादि ही ब्रह्म दर्शन संबंधी पर्याप्त प्रमाण हैं।
 </details>
 </details>
 
@@ -1383,9 +1473,17 @@ Similarly, the word, 'Brahma-loka', also is (elsewhere) seen used to denote the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtra subjoins a further reason.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The movement (of the individual souls) to the Brahman is not seen in other texts (dealing with other things than the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1397,11 +1495,6 @@ The Sūtra subjoins a further reason.
 
 लिङ्गं चेति सूत्रखण्डं जीवादि-प्रतिपादक-विपक्ष-भूत-वाक्येष्व् अदर्शन–रूप–व्यतिरेकाद् गति-शब्दयोः साध्य-साधकत्व-परं व्याचष्टे - माभूदिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The movement (of the individual souls) to the Brahman is not seen in other texts (dealing with other things than the Brahman).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1411,9 +1504,22 @@ The movement (of the individual souls) to the Brahman is not seen in other texts
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Even if the going of the souls to Brahman were not seen in other texts, the fact that the text under discussion declares the individual souls to abide in Brahman in the state of deep sleep, enjoying freedom from all pain and trouble just as if they were merged in the pralaya state, is a sufficient 'inferential sign' to prove that the 'small ether' is the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But this very thing is (actually) declared in the scriptures, that all the individual selves remain in the daharākāśa, free from sorrow, during deep sleep, as at the time of universal dissolution. And this is a sufficient basis for the inference that this (daharākāśa) is the Highest Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रलय काल की तरह सुषुप्ति अवस्था में भी, दहराकाश में अवस्थान करने पर, जीवों के आत्यंतिक दुःख का अभाव हो जाता है, ऐसा श्रुतियों का वचन है। इसी से दहराकाश की ब्रह्मरूपता सिद्ध हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1429,16 +1535,6 @@ Even if the going of the souls to Brahman were not seen in other texts, the fact
 
 तद्यथेत्यादेर् वाक्यस्योदाहृतत्वाद् अत्र निधि-दृष्टान्तस्य श्रुतत्वान् निधि-दृष्टान्तावगत–परम-पुरुषार्थ-भावस्येति योजनान्तरे अनन्तरम् एवोच्यमानत्वाच् च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But this very thing is (actually) declared in the scriptures, that all the individual selves remain in the daharākāśa, free from sorrow, during deep sleep, as at the time of universal dissolution. And this is a sufficient basis for the inference that this (daharākāśa) is the Highest Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रलय काल की तरह सुषुप्ति अवस्था में भी, दहराकाश में अवस्थान करने पर, जीवों के आत्यंतिक दुःख का अभाव हो जाता है, ऐसा श्रुतियों का वचन है। इसी से दहराकाश की ब्रह्मरूपता सिद्ध हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1450,9 +1546,22 @@ But this very thing is (actually) declared in the scriptures, that all the indiv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And similarly the term 'Brahma-world' as exhibited in the text under discussion, if understood as denoting co-ordination (i.e. 'that world which is Brahman'), is sufficient to prove by itself that the 'small ether'--to which that term is applied – is the highest Brahman; it therefore is needless to appeal to other passages.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, the word 'Brahma-loka' (in the context) being used with the significance of a grammatical equation (between) its component parts (Brahman and loka), so as to denote this daharākāśa (in the sense of the Brahman who is Himself the world to be attained), may, independently of any other authoritative employment (thereof), be taken to be sufficient basis for the inference that this (daharākāśa) is the Highest Brahman. To this effect says he (i.e., the Sūtrakāra)—"There are also grounds of inference (in this behalf)."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समानाधिकरण्य भाव से, दहराकाश के लिए प्रयुक्त, ब्रह्मलोक शब्द भी, इसका पर्याप्त प्रमाण है कि दहराकाश परब्रह्म है, सूत्र में "लिङ्गं च" पद से यही बात कही गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1466,16 +1575,6 @@ And similarly the term 'Brahma-world' as exhibited in the text under discussion,
 
 शब्दस्य च न्याय-विशेषानुगृहीतस्य श्रुत्य्-अन्तरे ऽन्वय-निरपेक्षं साध्य-साधकत्वम् आह - तथा ब्रह्म-लोकेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the word 'Brahma-loka' (in the context) being used with the significance of a grammatical equation (between) its component parts (Brahman and loka), so as to denote this daharākāśa (in the sense of the Brahman who is Himself the world to be attained), may, independently of any other authoritative employment (thereof), be taken to be sufficient basis for the inference that this (daharākāśa) is the Highest Brahman. To this effect says he (i.e., the Sūtrakāra)—"There are also grounds of inference (in this behalf)."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समानाधिकरण्य भाव से, दहराकाश के लिए प्रयुक्त, ब्रह्मलोक शब्द भी, इसका पर्याप्त प्रमाण है कि दहराकाश परब्रह्म है, सूत्र में "लिङ्गं च" पद से यही बात कही गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1485,9 +1584,24 @@ Similarly, the word 'Brahma-loka' (in the context) being used with the significa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That this explanation of 'Brahma-world' is preferable to the one which understands by Brahma-world 'the world of Brahman' is proved by considerations similar to those by which the Pū. Mī. Sūtras prove that 'Nishāda-sthapati' means a headman who at the same time is a Nishāda.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the rule applicable to the compound word niṣāda-sthapati (or the lord who is a niṣāda or non-Aryan), it is more reasonable to adopt the karmadhāraya word-composition here than the ṣaṣṭhī-tatpuruṣa. (Vide Pūr. Mīm. VI. 1. 51 & 52.) (Note 540)
+
+> **Note 540:** Jaimini discusses and settles the question who is the niṣāda-sthapati (the niṣāda-lord) entitled to perform the Vedic sacrifice called the Raudra. He is not a lord of the niṣādas, himself not being a niṣāda, but belonging to one of the classes entitled to study the Vedas; but he is a lord who is himself a niṣāda. The compound word has to be taken to be karmadhāraya (or appositional) and not tatpuruṣa (or determinative). Wherever possible, compound words should be regarded as appositional, as the full force of the component terms is only then brought out. In the instance here, Brahmaloka has to be understood as 'the Brahman who is Himself the world to be attained', and not as 'a world belonging to or related to the Brahman'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रयोग में निषाद-स्थपति न्याय की तरह तत्पुरुष समास की अपेक्षा, कर्मधारय समास करना उचित होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1523,18 +1637,6 @@ That this explanation of 'Brahma-world' is preferable to the one which understan
 
 ब्रह्म-लोक-शब्दस्य चतुर्-मुख-लोक-परत्वशङ्का-निवर्तक-लिङ्गम् अहर्-अहर्-गमनम्, न हि प्रजाः प्रत्यहं चतुर्-मुख-लोकं गच्छन्तीत्य् एतद्-अर्थ-परं लिङ्गं चेति सूत्र-खण्डम् अन्यैर् व्याख्यातम्, तदानीं गति-शब्दयोः परस्परोपपाद्योपपादक-भावेन समुच्चित्य परमात्मत्व-साधकत्वं स्यात्, न त्वेकैकस्य ततो ऽपि परं प्रत्येकं पर्याप्त-लिङ्ग-सिद्धिर् इत्य् अभिप्रायेण तद् अनादृत्यैवं व्याख्यातम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the rule applicable to the compound word niṣāda-sthapati (or the lord who is a niṣāda or non-Aryan), it is more reasonable to adopt the karmadhāraya word-composition here than the ṣaṣṭhī-tatpuruṣa. (Vide Pūr. Mīm. VI. 1. 51 & 52.) (Note 540)
-
-> **Note 540:** Jaimini discusses and settles the question who is the niṣāda-sthapati (the niṣāda-lord) entitled to perform the Vedic sacrifice called the Raudra. He is not a lord of the niṣādas, himself not being a niṣāda, but belonging to one of the classes entitled to study the Vedas; but he is a lord who is himself a niṣāda. The compound word has to be taken to be karmadhāraya (or appositional) and not tatpuruṣa (or determinative). Wherever possible, compound words should be regarded as appositional, as the full force of the component terms is only then brought out. In the instance here, Brahmaloka has to be understood as 'the Brahman who is Himself the world to be attained', and not as 'a world belonging to or related to the Brahman'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रयोग में निषाद-स्थपति न्याय की तरह तत्पुरुष समास की अपेक्षा, कर्मधारय समास करना उचित होगा।
-</details>
 </details>
 
 ## श्रुतेः प्रकारान्तरेण नयनम्
@@ -1547,9 +1649,22 @@ According to the rule applicable to the compound word niṣāda-sthapati (or the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Another explanation of the passage under discussion may also be given. What is said there about all these creatures daily 'going into the Brahma-world,' may not refer at all to the state of deep sleep,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or, the passage—"They move (in that direction) day after day" (Chhānd. Up. VIII. 3. 2)—does not speak of the movement (of the individual selves towards the Sat) during the time of deep sleep;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा "प्राणी नित्य-नित्य जाता है" इत्यादि में सुषुप्ति विषयक गमन की बात न मानकर,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1566,16 +1681,6 @@ Another explanation of the passage under discussion may also be given. What is s
 
 गति-शब्द-मात्रस्य योजनान्तरमाह - अथवेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or, the passage—"They move (in that direction) day after day" (Chhānd. Up. VIII. 3. 2)—does not speak of the movement (of the individual selves towards the Sat) during the time of deep sleep;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथवा "प्राणी नित्य-नित्य जाता है" इत्यादि में सुषुप्ति विषयक गमन की बात न मानकर,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1586,9 +1691,22 @@ Or, the passage—"They move (in that direction) day after day" (Chhānd. Up. VI
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but rather mean that although 'daily going into the Brahman-world,' i. e. although at all time moving above the small ether, i. e. Brahman which as the universal Self is everywhere, yet all these creatures not knowing Brahman do not find, i.e. obtain it;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+on the other hand, (it says that) they move day after day over the daharākāśa, which is always existent as the Internal Self (of all beings) and which forms the highest object of human pursuit: that is, themselves existing at all times and not knowing Him, they do not obtain Him, that is, do not attain Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह भी कहा जा सकता है कि अंतरात्मा के रूप से सदा वर्तमान, परमपुरुषार्थ रूप दहराकाश की, बाह्य चाकचिक्य में भ्रमित होने से, प्राप्ति नहीं कर पाते, न जान ही पाते हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1600,16 +1718,6 @@ but rather mean that although 'daily going into the Brahman-world,' i. e. althou
 
 पूर्वयोजनायां दृष्टान्त एवोपरि-शब्दान्वयः, अत्र तु दार्ष्टान्तिके ऽपि - दहराकाशस्योपरीति - धर्म्यैक्याभिप्रायेणैवम् उक्तम्, अन्तरात्मतया स्थितत्वेन ह्याधारः, न तु उपासकानुग्रहतया स्थितत्वेन ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-on the other hand, (it says that) they move day after day over the daharākāśa, which is always existent as the Internal Self (of all beings) and which forms the highest object of human pursuit: that is, themselves existing at all times and not knowing Him, they do not obtain Him, that is, do not attain Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह भी कहा जा सकता है कि अंतरात्मा के रूप से सदा वर्तमान, परमपुरुषार्थ रूप दहराकाश की, बाह्य चाकचिक्य में भ्रमित होने से, प्राप्ति नहीं कर पाते, न जान ही पाते हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1619,17 +1727,14 @@ on the other hand, (it says that) they move day after day over the daharākāśa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 just as men not knowing the place where a treasure is hidden do not find it, although they constantly pass over it.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा हिरण्यनिधिं निहितं तत्स्थानमजानानास्तदुपरि सर्वदा वर्तमाना अपि न लभन्ते, तद्वदित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as those, who do not know the hidden golden treasure and the place wherein it is (hidden), although they may be always moving thereon, do not yet come by it, just so (is it the case here). Such is the meaning (here).
 </details>
@@ -1637,6 +1742,12 @@ Just as those, who do not know the hidden golden treasure and the place wherein 
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि भूमि में गड़े हुए धन को भूमि पर घूमते फिरते हुए भी न देख पाते हैं न जान पाते हैं, यह रहस्य भी वैसा ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा हिरण्यनिधिं निहितं तत्स्थानमजानानास्तदुपरि सर्वदा वर्तमाना अपि न लभन्ते, तद्वदित्यर्थः।
 </details>
 </details>
 
@@ -1649,9 +1760,22 @@ Just as those, who do not know the hidden golden treasure and the place wherein 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This constant moving about on the part of ignorant creatures on the surface, as it were, of the small ether abiding within as their inward Ruler, proves that small ether to be the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This very same constant movement (of the individual selves) over the (hidden) daharākāśa, which is existent as the Internal Self (of all beings), (the movement) which belongs to all beings who are controlled by that (daharākāśa) and are ignorant thereof, goes to show that that daharākāśa is the Highest Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्तरात्मा रूप से अवस्थित दहराकाश के ऊपर की जो स्थिति है वह भी उसी के नियमन पर आधारित है, यही दहराकाश की परब्रह्मता का प्रमाण है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1670,16 +1794,6 @@ This constant moving about on the part of ignorant creatures on the surface, as 
 उपरि तन्-नियमितानाम् इति ।  
 अस्मिन् प्रकरणे सत्य-शब्द-निर्वचनावगतं हि चेतनाचेतनयोर् नियन्तृत्वं परस्य "य आत्मानम् अन्तरो यमयती" त्यादि-श्रुत्य्-अन्तर-प्रसिद्धं चेत्य्-अभिप्रेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This very same constant movement (of the individual selves) over the (hidden) daharākāśa, which is existent as the Internal Self (of all beings), (the movement) which belongs to all beings who are controlled by that (daharākāśa) and are ignorant thereof, goes to show that that daharākāśa is the Highest Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्तरात्मा रूप से अवस्थित दहराकाश के ऊपर की जो स्थिति है वह भी उसी के नियमन पर आधारित है, यही दहराकाश की परब्रह्मता का प्रमाण है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1689,17 +1803,14 @@ This very same constant movement (of the individual selves) over the (hidden) da
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the highest Brahman abides within as the inner Self of creatures which dwell in it and are ruled by it, we are told in other texts also,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथाह्यन्यत्र परस्य ब्रह्मणोऽन्तरात्मतयाऽवस्थितस्य स्वनियाम्याभिस्स्वस्मिन्वर्तमानाभिः प्रजाभिरवेदनं दृष्टम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, elsewhere (in the scriptures) it is seen declared that the Highest Brahman who exists as the Internal Self (of all beings) is not realised by the beings who are controlled by Him and abide in Him.
 </details>
@@ -1707,6 +1818,12 @@ Accordingly, elsewhere (in the scriptures) it is seen declared that the Highest 
 <details><summary>ललित-कृष्णः</summary>
 
 अन्यान्य श्रुतिवाक्यों में भी, परब्रह्म की अन्तरात्मा रूप से स्थिति और नियामकता, तथा जीवात्मा की अल्पज्ञता का वर्णन किया गया है —
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाह्यन्यत्र परस्य ब्रह्मणोऽन्तरात्मतयाऽवस्थितस्य स्वनियाम्याभिस्स्वस्मिन्वर्तमानाभिः प्रजाभिरवेदनं दृष्टम्।
 </details>
 </details>
 
@@ -1720,22 +1837,14 @@ Accordingly, elsewhere (in the scriptures) it is seen declared that the Highest 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so e.g. in the Antaryāmin-brāhmaṇa. 'He who dwells in the Self, within the Self, whom the Self does not know, of whom the Self is the body, who rules the Self within; unseen but seeing, unheard but hearing' (Br̥. Up. III, 7, 22; 23).--On this interpretation we explain the last part of the Sūtra as follows. Even if other texts did not refer to it, this daily moving about on the part of ignorant creatures, on the ether within the heart – which the comparison with the treasure of gold shows to be the supreme good of man--, is in itself a sufficient proof for the small ether being Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा अन्तर्यामिब्राह्मणे य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्याऽत्मा शरीरं य आत्मानमन्तरो यमयति (बृ.५.७.२२) इति, अदृष्टो द्रष्टा अश्रुतश्श्रोता (बृ.५.७.२३) इति च। मा भूदन्यत्र दर्शनम्; स्वयमेव त्वियं निधिदृष्टान्तावगतपरमपुरुषार्थभावस्यास्य हृदयस्थस्योपरि तदाधारतयाऽहरहस्सर्वदा सर्वासां प्रजानामजानतीनां गतिरस्य परब्रह्मत्वे पर्याप्तं लिङ्गम् ॥१४॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-अस्य पर-ब्रह्मत्वे पर्याप्तं लिङ्गम् इति लिङ्गम् इत्य् अस्यैवार्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For instance, (it is declared) in the Antaryāmi-brāhmaṇa (i.e., Bṛih. Up. III. 7) thus:—"He, who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, and who internally rules the self—(He is thy Internal Ruler and immortal Self)" (Mādh. Bṛih. Up. III. 7. 22); "He sees unseen, hears unheard" (Bṛih. Up. III. 7. 23). It is needless to see this declared elsewhere (also in the scriptures). This constant movement of all beings over Him who exists in the heart and is made out, from the illustrative example of the (hidden golden) treasure, to be the highest object of human pursuit—(the movement) which, having Him as its basis, belongs at all times to all the beings who are ignorant (thereof)—is itself a sufficient ground for the inference that this (daharākāśa) is the Highest Brahman. (Note 541)
 
@@ -1748,12 +1857,36 @@ For instance, (it is declared) in the Antaryāmi-brāhmaṇa (i.e., Bṛih. Up. 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथा अन्तर्यामिब्राह्मणे य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्याऽत्मा शरीरं य आत्मानमन्तरो यमयति (बृ.५.७.२२) इति, अदृष्टो द्रष्टा अश्रुतश्श्रोता (बृ.५.७.२३) इति च। मा भूदन्यत्र दर्शनम्; स्वयमेव त्वियं निधिदृष्टान्तावगतपरमपुरुषार्थभावस्यास्य हृदयस्थस्योपरि तदाधारतयाऽहरहस्सर्वदा सर्वासां प्रजानामजानतीनां गतिरस्य परब्रह्मत्वे पर्याप्तं लिङ्गम् ॥१४॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+अस्य पर-ब्रह्मत्वे पर्याप्तं लिङ्गम् इति लिङ्गम् इत्य् अस्यैवार्थः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतश्च दहराकाशं परं ब्रह्म –
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the following reason also, the daharākāśa is the Highest Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी दहराकाश परब्रह्म है कि —
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1770,16 +1903,6 @@ For instance, (it is declared) in the Antaryāmi-brāhmaṇa (i.e., Bṛih. Up. 
 **॥ धृतेश्च महिम्नो ऽस्यास्मिन्न् उपलब्धेः ॥**  
 **अस्य** - परमात्मनः महिमा धृतिः । **तस्यास्मिन्** - दहराकाशे उपलब्धेर् इत्य् अर्थः । **धृतिः** - विधृतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the following reason also, the daharākāśa is the Highest Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी दहराकाश परब्रह्म है कि —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1789,21 +1912,24 @@ For the following reason also, the daharākāśa is the Highest Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15\. And on account of there being observed in that (small ether), supporting which is a greatness of that (i. e. Brahman).
 </details>
 
-<details><summary>मूलम्</summary>
-
-८०. धृतेश्च महिम्नोऽस्यास्मिन्नुपलब्धेः ॥ १–३–१५ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 15. Dhṛiteścha mahimno'syāsminnupalabdheḥ (80)**
 
 Because also His (i.e., the Brahman's) greatness as the support (of the world) is found (mentioned) in relation to this (daharākāśa).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+८०. धृतेश्च महिम्नोऽस्यास्मिन्नुपलब्धेः ॥ १–३–१५ ॥
 </details>
 </details>
 
@@ -1817,9 +1943,22 @@ Because also His (i.e., the Brahman's) greatness as the support (of the world) i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In continuation of the passage 'It is the Self free from Sin,' &c., which refers to the small ether, the text says: 'it is a bank, a limitary support, that these worlds may not be confounded.' What the text here says about the small ether supporting the world proves it to be the highest Brahman;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with—"He, the Self, (is the bridge)" (Chhānd. Up. VIII. 4. 1)—the daharākāśa, which is the subject under consideration (here), is referred to. Then in the passage—"He is the bridge, the support of all these worlds, so that they may not get into confusion" (Chhānd. Up. VIII. 4. 1)—(the state of) being the support of the world is declared (in relation to the daharākāśa). And this goes to show that the daharākāśa is the Highest Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो आत्मा..." इत्यादि में दहराकाश के वास्तविक स्वरूप का वर्णन करके — "इस समस्त जगत के संभेद अर्थात् सांकर्य का निवारण करने वाला वह सेतु है" इत्यादि में जो जगद् धारकता बतलाई गई है, उससे दहराकाश की परब्रह्मता ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1834,16 +1973,6 @@ In continuation of the passage 'It is the Self free from Sin,' &c., which refers
 
 धृतेश् च महिम्नो ऽस्यास्मिन्न् उपलब्धेः ।  
 धृतिः - विधृतिः , असङ्कीर्णत्वेन धारणम् ॥ 15 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage beginning with—"He, the Self, (is the bridge)" (Chhānd. Up. VIII. 4. 1)—the daharākāśa, which is the subject under consideration (here), is referred to. Then in the passage—"He is the bridge, the support of all these worlds, so that they may not get into confusion" (Chhānd. Up. VIII. 4. 1)—(the state of) being the support of the world is declared (in relation to the daharākāśa). And this goes to show that the daharākāśa is the Highest Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो आत्मा..." इत्यादि में दहराकाश के वास्तविक स्वरूप का वर्णन करके — "इस समस्त जगत के संभेद अर्थात् सांकर्य का निवारण करने वाला वह सेतु है" इत्यादि में जो जगद् धारकता बतलाई गई है, उससे दहराकाश की परब्रह्मता ज्ञात होती है।
 </details>
 </details>
 
@@ -1862,9 +1991,22 @@ In the passage beginning with—"He, the Self, (is the bridge)" (Chhānd. Up. VI
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for to support the world is the glory of Brahman. Compare 'He is the Lord of all, the king of all things, the protector of all things. He is a bank and a boundary, so that these worlds may not be confounded' (Br̥. Up. IV, 4, 22); 'By the command of that Imperishable, O Gārgī, heaven and earth stand, held apart' (Br̥. Up. III, 8, 9).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, to be the support of the world constitutes the greatness of the Highest Brahman, as it may be made out from the following and other passages:—"He is the Lord of all, He is the master of all beings, He is the protector of all beings, He is the bridge and the support of all the worlds so that they may not get into confusion" (Bṛih. Up. IV. 4. 22); "Under the supreme command of this Akṣara (or the Imperishable Brahman), O Gārgī, the sun and the moon stand well supported" (Bṛih. Up. III. 8. 9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म की महिमा को बतलाने वाली जगद्धारकता "यही सर्वेश्वर, भूताधिपति, भूतपालक और जगत् की मर्यादा की रक्षा करने वाले सेतु हैं", "हे गार्गि! इस अक्षर के प्रशासन में ही सूर्य और चंद्र स्थित रहते हैं" इत्यादि वाक्यों से भी ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1876,16 +2018,6 @@ for to support the world is the glory of Brahman. Compare 'He is the Lord of all
 
 अतो दहराकाशः परं ब्रह्मेति - भूताकाशाद् अन्यत्वे तात्पर्यम्, भूताकाशत्वं प्रतिक्षिप्तम् इति हि वक्ष्यते, स एव वस्तुगत्या परमात्मेति परं ब्रह्मेत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, to be the support of the world constitutes the greatness of the Highest Brahman, as it may be made out from the following and other passages:—"He is the Lord of all, He is the master of all beings, He is the protector of all beings, He is the bridge and the support of all the worlds so that they may not get into confusion" (Bṛih. Up. IV. 4. 22); "Under the supreme command of this Akṣara (or the Imperishable Brahman), O Gārgī, the sun and the moon stand well supported" (Bṛih. Up. III. 8. 9).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म की महिमा को बतलाने वाली जगद्धारकता "यही सर्वेश्वर, भूताधिपति, भूतपालक और जगत् की मर्यादा की रक्षा करने वाले सेतु हैं", "हे गार्गि! इस अक्षर के प्रशासन में ही सूर्य और चंद्र स्थित रहते हैं" इत्यादि वाक्यों से भी ज्ञात होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1895,17 +2027,14 @@ Indeed, to be the support of the world constitutes the greatness of the Highest 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now this specific greatness of the highest Brahman, which consists in its supporting the world, is also observed in the small ether
 </details>
 
-<details><summary>मूलम्</summary>
-
-स चायं तस्य परस्य ब्रह्मणो धृत्याख्यो महिमाऽस्मिन्दहराकाशे उपलभ्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And this above-mentioned greatness which is known as the support (of all) and belongs to Him who is the Supreme Brahman is found to exist in relation to this daharākāśa.
 </details>
@@ -1916,6 +2045,12 @@ And this above-mentioned greatness which is known as the support (of all) and be
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स चायं तस्य परस्य ब्रह्मणो धृत्याख्यो महिमाऽस्मिन्दहराकाशे उपलभ्यते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो दहराकाशः परं ब्रह्म॥१५॥
@@ -1923,17 +2058,14 @@ And this above-mentioned greatness which is known as the support (of all) and be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 – which proves the latter to be none other than Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो दहराकाशः परं ब्रह्म॥१५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore the daharākāśa is the Highest Brahman.
 </details>
@@ -1944,6 +2076,12 @@ Therefore the daharākāśa is the Highest Brahman.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो दहराकाशः परं ब्रह्म॥१५॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ८१. प्रसिद्धेश् च ॥ १–३–१६ ॥
@@ -1951,9 +2089,19 @@ Therefore the daharākāśa is the Highest Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. And on account of the settled meaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 16. Prasiddheścha (81)**
+
+And because also it is well known (that the word Ākāśa means the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1964,13 +2112,6 @@ Therefore the daharākāśa is the Highest Brahman.
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 प्रसिद्धेश्च ॥ 1-3-16 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 16. Prasiddheścha (81)**
-
-And because also it is well known (that the word Ākāśa means the Brahman).
 </details>
 </details>
 
@@ -1983,9 +2124,22 @@ And because also it is well known (that the word Ākāśa means the Brahman).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'ether,' moreover, is known to have, among other meanings, that of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the word 'Ākāśa' is well known to denote the Highest Brahman, as in the following and other passages: "If this Ākāśa (i.e., the Brahman) be not Bliss, who indeed is there that can live and who that can enjoy?"
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह आकाश यदि आनंद स्वरूप न होता तो, आनंद की चेष्टाएँ कौन कर सकता?"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1996,16 +2150,6 @@ The word 'ether,' moreover, is known to have, among other meanings, that of Brah
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 आकाश-शब्दश् च परस्मिन् ब्रह्मणि ... ... प्रसिद्धः भूताकाश-प्रसिद्धेर् वलीयसीत्यभिप्रायः ॥ 16 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the word 'Ākāśa' is well known to denote the Highest Brahman, as in the following and other passages: "If this Ākāśa (i.e., the Brahman) be not Bliss, who indeed is there that can live and who that can enjoy?"
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह आकाश यदि आनंद स्वरूप न होता तो, आनंद की चेष्टाएँ कौन कर सकता?"
 </details>
 </details>
 
@@ -2021,9 +2165,24 @@ Moreover, the word 'Ākāśa' is well known to denote the Highest Brahman, as in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Compare 'For who could breathe, who could breathe forth, if that ether were not bliss?' (Taitt. Up. II, 7); 'All these beings take their rise from the ether' (Cḥ. Up. I, 9, 1). It has to be kept in view that in the text under discussion the meaning 'Brahman' is supported by what is said about the qualities of the small ether – viz. freedom from sin, &c.--and hence is stronger than the other meaning--, according to which ākāśa signifies the elemental ether.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Note 542) (Taitt. Up. II. 7. 1); "All those beings are indeed born out of the Ākāśa above" (Chhānd. Up. I. 9. 1). The idea here is this, that the well-known use (of the word Ākāśa) when characterised by the qualities of being devoid of sin etc., (in the sense of the Brahman) is of stronger authority than its (other) well-known use to denote the material element of ether.
+
+> **Note 542:** The verbs, anyāt and prāṇyāt, (being the potential third person singular respectively of an and pra-an) refer to breathing. Raṅgarāmānuja interprets them as expressive of enjoyment of happiness in this world and of bliss in mokṣa. Śaṅkara in his commentary on the Taitt. Up. takes them as referring to the activities of the apāna and the prāṇa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सारे ही प्राणी आकाश से उत्पन्न होते हैं" इत्यादि वाक्यों में प्रयुक्त आकाश शब्द, परब्रह्म के लिए प्रसिद्ध है। निष्पापता आदि गुणों से युक्त जो प्रसिद्धि है, वही भूताकाश से, दहराकाश की श्रेष्ठता की द्योतिका है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2042,18 +2201,6 @@ Compare 'For who could breathe, who could breathe forth, if that ether were not 
 **॥ प्रसिद्धेश्च ॥**  
 प्रसिद्धि-प्राचुर्यं हि भूताकाश इत्यत्राह - अपहतेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Note 542) (Taitt. Up. II. 7. 1); "All those beings are indeed born out of the Ākāśa above" (Chhānd. Up. I. 9. 1). The idea here is this, that the well-known use (of the word Ākāśa) when characterised by the qualities of being devoid of sin etc., (in the sense of the Brahman) is of stronger authority than its (other) well-known use to denote the material element of ether.
-
-> **Note 542:** The verbs, anyāt and prāṇyāt, (being the potential third person singular respectively of an and pra-an) refer to breathing. Raṅgarāmānuja interprets them as expressive of enjoyment of happiness in this world and of bliss in mokṣa. Śaṅkara in his commentary on the Taitt. Up. takes them as referring to the activities of the apāna and the prāṇa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सारे ही प्राणी आकाश से उत्पन्न होते हैं" इत्यादि वाक्यों में प्रयुक्त आकाश शब्द, परब्रह्म के लिए प्रसिद्ध है। निष्पापता आदि गुणों से युक्त जो प्रसिद्धि है, वही भूताकाश से, दहराकाश की श्रेष्ठता की द्योतिका है।
-</details>
 </details>
 
 ## सूत्रसङ्गतिः
@@ -2065,9 +2212,22 @@ Compare 'For who could breathe, who could breathe forth, if that ether were not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far the Sūtras have refuted the view of the small ether being the element.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus indeed has the view that the daharākāśa is the material element of ether been refuted (in the preceding four Sūtras).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब तक दहराकाश की, भूताकाशता का निराकरण किया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2089,16 +2249,6 @@ So far the Sūtras have refuted the view of the small ether being the element.
 
 उपक्रमत इत्य्-अनेन अनन्तर-सूत्रं नाधिकरणान्तरम् इति सूचितम्, अविच्छेद-प्रतीतेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus indeed has the view that the daharākāśa is the material element of ether been refuted (in the preceding four Sūtras).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब तक दहराकाश की, भूताकाशता का निराकरण किया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2108,9 +2258,22 @@ Thus indeed has the view that the daharākāśa is the material element of ether
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They now enter on combating the notion that the small ether may possibly be the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, however, after raising the doubt that the daharākāśa is the internal individual self, he (i.e., the Sūtrakāra) proceeds to disprove it thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब आगे दहराकाश की जीवात्मकता की आशंका करके, उसका निराकरण करते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2122,16 +2285,6 @@ They now enter on combating the notion that the small ether may possibly be the 
 
 उक्तं वदन् वक्ष्यमाणमाह - अथ इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, however, after raising the doubt that the daharākāśa is the internal individual self, he (i.e., the Sūtrakāra) proceeds to disprove it thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब आगे दहराकाश की जीवात्मकता की आशंका करके, उसका निराकरण करते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2141,9 +2294,19 @@ Now, however, after raising the doubt that the daharākāśa is the internal ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17\. If it be said that on account of reference to the other one he is meant; we say no, on account of impossibility.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 17. Itaraparāmarśāt sa itichennāsambhavāt (82)**
+
+If it be said that, owing to there being a reference to another (than the Brahman), it is he (viz., that other, namely, the individual self, who is the daharākāśa), it is replied that it is not so; because of the inappropriateness (of the qualities of the daharākāśa being attributed to the individual self).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2160,13 +2323,6 @@ Now, however, after raising the doubt that the daharākāśa is the internal ind
 
 **॥ इतर-परामर्शात् स इति चेन् नासम्भवात् ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 17. Itaraparāmarśāt sa itichennāsambhavāt (82)**
-
-If it be said that, owing to there being a reference to another (than the Brahman), it is he (viz., that other, namely, the individual self, who is the daharākāśa), it is replied that it is not so; because of the inappropriateness (of the qualities of the daharākāśa being attributed to the individual self).
-</details>
 </details>
 
 ## सूत्रगताक्षेपभागनिषेधः
@@ -2181,11 +2337,30 @@ If it be said that, owing to there being a reference to another (than the Brahma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An objection is raised to the argumentation that, on account of complementary passages, the small ether must be explained to mean the highest Self.
 
 For, the objector says, a clear reference to him who is 'other' than the highest Self, i.e. to the individual soul, is contained in the following passage (VIII, 12, 3): 'Thus does that serenity (samprasāda), having risen from this body and approached the highest light, appear in its own form.' 'That is the Self,' he said. 'That is the immortal, the fearless, this is Brahman' (VIII, 7, 3?). We admit that for the different reasons stated above the ether within the heart cannot be the elemental ether; but owing to the force of the intimations conveyed by the complementary passages just quoted, we must adopt the view that what is meant is the individual soul. And as the word 'ākāśa' may be connected with prakāśa (light), it may be applied to the individual soul also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that, in accordance with the other parts of the context, the daharākāśa is the Highest Brahman—that is not right; because in the other parts of the context, it is that which is other than the Highest Brahman, that is, it is the individual self, which is directly referred to; as in the following passage—"Now this jīva rises up from this body, and, having reached the Highest Light, he (i.e., the released individual self) manifests himself in his own true form. He is the self, said he (i.e., the teacher). He is immortality, he is the fearless, he is the Brahman". (Chhānd. Up. VIII. 3. 4).
+
+No doubt, it is not possible for the ākāśa, which, in the statement—"Inside of it, there is the little ether (or daharākāśa)" (Chhānd. Up. VIII. 1. 1)—is taught to be within the lotus-like heart (of man), to possess the character of the material element of ether, inasmuch as (between these two ākāśas) there cannot be, among other things, the relation of the subject of comparison to the thing with which it is compared; nevertheless, it is proper to accept (in relation to the daharākāśa) that, in accordance with the other parts of the context, it has the character of the individual self. Moreover, the word, ākāśa, owing to its (import) being in association with luminousness and other such (qualities), is applicable only to the individual self. (Note 543)
+
+> **Note 543:** The pūrvapakṣa seeks to identify the samprasāda in VIII. 3. 4 (which can only be the individual self) with the daharākāśa. It is argued that this samprasāda is described as the Ātman and the Brahman, as immortality and as the fearless. But it is the Highest Light who is thus described—not the samprasāda. The qualities of the daharākāśa are unconditioned; those of the released soul are made manifest on its being emancipated.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि अंतिम वाक्य से ज्ञात होता है कि दहराकाश परब्रह्म है, सो कथन ठीक नहीं, उसमें तो परमात्मा से भिन्न जीवात्मा का ही स्पष्ट उल्लेख प्रतीत होता है — जैसे कि "यह संप्रसाद इस शरीर से उठकर, परंज्योति को प्राप्त कर अपने वास्तविक रूप को प्राप्त करता है यही अमृत, अभय और ब्रह्मस्वरूप है।" इत्यादि।
+
+यद्यपि — "दहर के अंदर का आकाश" इत्यादि में उल्लेख्य आकाश का बाह्याकाश के साथ उपमानोपमेय भाव संभव नहीं है, फिर भी हृदय पुण्डरीक के मध्यवर्ती दहराकाश की भूताकाशता नहीं हो सकती यह ठीक है, किन्तु वाक्य शेष के अनुसार उसे जीवात्मा मानना उचित है। प्रकाशमयता आदि गुणों से संबद्ध होने से आकाश शब्द जीव वाची ही हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2215,22 +2390,6 @@ For, the objector says, a clear reference to him who is 'other' than the highest
 
 उपमानोपमेय-भावाद्य-स्वारस्यं वाक्य-शेष-वशात् सोढव्यमिति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that, in accordance with the other parts of the context, the daharākāśa is the Highest Brahman—that is not right; because in the other parts of the context, it is that which is other than the Highest Brahman, that is, it is the individual self, which is directly referred to; as in the following passage—"Now this jīva rises up from this body, and, having reached the Highest Light, he (i.e., the released individual self) manifests himself in his own true form. He is the self, said he (i.e., the teacher). He is immortality, he is the fearless, he is the Brahman". (Chhānd. Up. VIII. 3. 4).
-
-No doubt, it is not possible for the ākāśa, which, in the statement—"Inside of it, there is the little ether (or daharākāśa)" (Chhānd. Up. VIII. 1. 1)—is taught to be within the lotus-like heart (of man), to possess the character of the material element of ether, inasmuch as (between these two ākāśas) there cannot be, among other things, the relation of the subject of comparison to the thing with which it is compared; nevertheless, it is proper to accept (in relation to the daharākāśa) that, in accordance with the other parts of the context, it has the character of the individual self. Moreover, the word, ākāśa, owing to its (import) being in association with luminousness and other such (qualities), is applicable only to the individual self. (Note 543)
-
-> **Note 543:** The pūrvapakṣa seeks to identify the samprasāda in VIII. 3. 4 (which can only be the individual self) with the daharākāśa. It is argued that this samprasāda is described as the Ātman and the Brahman, as immortality and as the fearless. But it is the Highest Light who is thus described—not the samprasāda. The qualities of the daharākāśa are unconditioned; those of the released soul are made manifest on its being emancipated.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि अंतिम वाक्य से ज्ञात होता है कि दहराकाश परब्रह्म है, सो कथन ठीक नहीं, उसमें तो परमात्मा से भिन्न जीवात्मा का ही स्पष्ट उल्लेख प्रतीत होता है — जैसे कि "यह संप्रसाद इस शरीर से उठकर, परंज्योति को प्राप्त कर अपने वास्तविक रूप को प्राप्त करता है यही अमृत, अभय और ब्रह्मस्वरूप है।" इत्यादि।
-
-यद्यपि — "दहर के अंदर का आकाश" इत्यादि में उल्लेख्य आकाश का बाह्याकाश के साथ उपमानोपमेय भाव संभव नहीं है, फिर भी हृदय पुण्डरीक के मध्यवर्ती दहराकाश की भूताकाशता नहीं हो सकती यह ठीक है, किन्तु वाक्य शेष के अनुसार उसे जीवात्मा मानना उचित है। प्रकाशमयता आदि गुणों से संबद्ध होने से आकाश शब्द जीव वाची ही हो सकता है।
-</details>
 </details>
 
 ## समाधानार्थविवृतिः
@@ -2244,17 +2403,14 @@ No doubt, it is not possible for the ākāśa, which, in the statement—"Inside
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is set aside by the Sūtra.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्रोत्तरं – नासम्भवात् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so held, the reply to it is this: "it is not so because of the inappropriateness."
 </details>
@@ -2265,6 +2421,12 @@ If it be so held, the reply to it is this: "it is not so because of the inapprop
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत्रोत्तरं – नासम्भवात् – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नायं जीवः;
@@ -2272,19 +2434,22 @@ If it be so held, the reply to it is this: "it is not so because of the inapprop
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The small ether cannot be the individual soul
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This (daharākāśa) is not the individual self;
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 नायं जीवः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This (daharākāśa) is not the individual self;
 </details>
 </details>
 
@@ -2295,9 +2460,22 @@ This (daharākāśa) is not the individual self;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because the qualities attributed in the text to the former, viz. freedom from sin, &c., cannot possibly belong to the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because the qualities of being devoid of sin, etc., cannot exist in relation to the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् निष्पापता आदि गुण जीव में संभव नहीं हैं, इसलिए यह जीव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2314,16 +2492,6 @@ because the qualities attributed in the text to the former, viz. freedom from si
 
 न ह्यपहतेति - परामर्शान्यथा-सिद्धेर् वक्ष्यमाणत्वाद् अपहत-पाप्मत्वादि-श्रुति-स्वारस्यम् अनपोदितम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because the qualities of being devoid of sin, etc., cannot exist in relation to the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् निष्पापता आदि गुण जीव में संभव नहीं हैं, इसलिए यह जीव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2333,9 +2501,19 @@ because the qualities of being devoid of sin, etc., cannot exist in relation to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18\. Should it be said that from a subsequent passage (it appears that the individual Soul is meant); rather (the soul) in so far as its true nature has become manifest.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 18. Uttarāchchedāvirbhūtasvarūpastu (83)**
+
+If it be said that it (viz., the idea of the daharākāśa being the individual self) results from a subsequent passage, it is replied that (it is not so); for that (individual self which is mentioned later in the context) is, on the contrary, what has its essential nature made manifest (by the removal of the concealing veil of the effects of karma).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2359,13 +2537,6 @@ because the qualities of being devoid of sin, etc., cannot exist in relation to 
 
 किम् इदं प्रजापति-वाक्यं तत्रापहत-पाप्मत्वादिः प्रतीतो ऽपि परमात्मन एव स्याद् इत्य् अत्राह एतद् उक्तम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 18. Uttarāchchedāvirbhūtasvarūpastu (83)**
-
-If it be said that it (viz., the idea of the daharākāśa being the individual self) results from a subsequent passage, it is replied that (it is not so); for that (individual self which is mentioned later in the context) is, on the contrary, what has its essential nature made manifest (by the removal of the concealing veil of the effects of karma).
-</details>
 </details>
 
 ## सूत्रगतचेदन्तार्थविवरणम्
@@ -2382,9 +2553,28 @@ If it be said that it (viz., the idea of the daharākāśa being the individual 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin now maintains that we ascertain from a subsequent declaration made by Prajāpati that it is just the individual Soul that possesses freedom from sin and the other qualities enumerated. The whole teaching of Prajāpati, he says, refers to the individual Soul only. Indra having heard that Prajāpati had spoken about a Self free from sin, old age, &c., the enquiry into which enables the soul to obtain all worlds and desires, approaches Prajāpati with the wish to learn the true nature of that Self which should be enquired into. Prajāpati thereupon, wishing to test the capacity of his pupil for receiving true instruction, gives him successive information about the embodied soul in the state of waking, dream and dreamless sleep. When he finds that Indra sees no good in instruction of this kind and thus shows himself fit to receive instruction about the true nature of the disembodied Self, he explains to him that the body is a mere abode for a ruling Self; that that bodiless Self is essentially immortal;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that from a subsequent passage (in the context), that is, from the passage uttered by Prajāpati, it is definitely determined that it is the individual self which is associated with the qualities of being devoid of sin, etc.
+
+What is (here) said is this:—The passage (Note 544) attributed to Prajāpati (in the context) relates certainly to the individual self. Accordingly, Indra heard (from somebody) in the form of a tradition the utterance of Prajāpati to the effect: "He who is the ātman (or the self) is devoid of sin, is free from old age, free from death, free from sorrow, free from hunger, free from thirst, and desires the truth and wills the truth; he has to be sought after, he has to be specially desired to be known; he who understands and knows (Note 545) that self attains all worlds as well as all desires" (Chhānd. Up. VIII. 7. 1): he then approached Prajāpati with the object of knowing the essential nature of the self (or ātman) that has to be sought after; then with the intention of finding out the capacity of his pupil, Prajāpati gradually taught him (i.e., the pupil, Indra) the embodied individual self as he is found in the conditions of waking, dreaming and dreamless sleep; then, on noticing that Indra did not find anything (in the self) worthy of acceptance in each of those (conditions), and that he was thus fit to receive the teaching regarding the essential nature of the pure self, he (i.e., Prajāpati) said to him (Indra) thus—"This body, O Indra, is indeed liable to decay; it is subject to death; it is (simply) the abode of this incorporeal and immortal self" (Chhānd. Up. VIII. 12. 1); and it was explained to him (therein) that the body serves as an abode (for the self), that the self presides therein, and that this (self) which is unembodied is characterised by immortality as its nature; then in the passage "To him who remains with a body, there is no destruction of the pleasing and the unpleasing;
+
+> **Note 544:** Rāmānuja here sums up Chhānd. Up. VIII. 7 to 12, where Prajāpati teaches Indra the nature of the individual self. Indra learns to distinguish the self from the body which can be seen reflected in a mirror and from one's own form as seen in dreams. In dreamless sleep the self seems to him to be almost extinct. Then Prajāpati shows how the self is different from the senses and what its pure state in mokṣa is. The teaching of Prajāpati is regarded as an aṅga, a subsidiary part, of the dahara-vidyā, the teaching relating to the worship of the Brahman as the daharākāśa. The fruits of the latter are prescribed for the former also.
+
+> **Note 545:** "Understands" (which is how anuvidya has been rendered) signifies "has knowledge of the syntactical meaning of scriptural sentences about"; "knows" (or vijānāti) means "meditates on, performs dhyāna about". See Vol. I, p. 16, where this explanation is given.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बाद के प्रजापति वाक्य से, निष्पापता आदि गुण जीव के ही निश्चित होते हैं, कथन यह है कि प्रजापति वाक्य जीव पर ही है — जैसा कि — "जो निष्पाप, अजर, अमर, शोक तथा भूख-प्यास रहित सत्य संकल्प है, वह अन्वेष्टव्य और जिज्ञास्य है, जो उसे जान लेते हैं, समस्त कामनाओं और समस्त लोकों को प्राप्त कर लेते हैं" इस प्रजापति वाक्य को ऐतिह्य (जनश्रुति) के रूप श्रवण करके इन्द्र, अन्वेषणीय आत्म स्वरूप की जिज्ञासा से प्रजापति के पास गए। प्रजापति ने जिज्ञासु की योग्यता की परीक्षा के लिए क्रमशः जाग्रत्, स्वप्न, सुषुप्ति अवस्थात्रय संपन्न सशरीर जीवात्मा का उपदेश देकर देखा कि इन्द्र पर उपदिष्ट विषयों में भोग्य का कोई असर नहीं हुआ तब, विशुद्ध आत्मस्वरूप उपदेश योग्य इन्द्र से उन्होंने — "हे मघवन्! यह शरीर मर्त्य और मृत्यु ग्रस्त है, यही अशरीरी अमृत आत्मा का आश्रय स्थल है" इत्यादि से शरीर की अधिष्ठानता, आत्मा की अधिष्ठातृता तथा अशरीर आत्मा की अमृत स्वरूपता बतलाकर — "शरीरी रहते हुए दुःख सुख का अंत नहीं होता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2428,22 +2618,6 @@ The Pūrvapakshin now maintains that we ascertain from a subsequent declaration 
 
 तद् उपदेश-प्रकारम् आह - **शरीरस्याधिष्ठानताम्** इत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that from a subsequent passage (in the context), that is, from the passage uttered by Prajāpati, it is definitely determined that it is the individual self which is associated with the qualities of being devoid of sin, etc.
-
-What is (here) said is this:—The passage (Note 544) attributed to Prajāpati (in the context) relates certainly to the individual self. Accordingly, Indra heard (from somebody) in the form of a tradition the utterance of Prajāpati to the effect: "He who is the ātman (or the self) is devoid of sin, is free from old age, free from death, free from sorrow, free from hunger, free from thirst, and desires the truth and wills the truth; he has to be sought after, he has to be specially desired to be known; he who understands and knows (Note 545) that self attains all worlds as well as all desires" (Chhānd. Up. VIII. 7. 1): he then approached Prajāpati with the object of knowing the essential nature of the self (or ātman) that has to be sought after; then with the intention of finding out the capacity of his pupil, Prajāpati gradually taught him (i.e., the pupil, Indra) the embodied individual self as he is found in the conditions of waking, dreaming and dreamless sleep; then, on noticing that Indra did not find anything (in the self) worthy of acceptance in each of those (conditions), and that he was thus fit to receive the teaching regarding the essential nature of the pure self, he (i.e., Prajāpati) said to him (Indra) thus—"This body, O Indra, is indeed liable to decay; it is subject to death; it is (simply) the abode of this incorporeal and immortal self" (Chhānd. Up. VIII. 12. 1); and it was explained to him (therein) that the body serves as an abode (for the self), that the self presides therein, and that this (self) which is unembodied is characterised by immortality as its nature; then in the passage "To him who remains with a body, there is no destruction of the pleasing and the unpleasing;
-
-> **Note 544:** Rāmānuja here sums up Chhānd. Up. VIII. 7 to 12, where Prajāpati teaches Indra the nature of the individual self. Indra learns to distinguish the self from the body which can be seen reflected in a mirror and from one's own form as seen in dreams. In dreamless sleep the self seems to him to be almost extinct. Then Prajāpati shows how the self is different from the senses and what its pure state in mokṣa is. The teaching of Prajāpati is regarded as an aṅga, a subsidiary part, of the dahara-vidyā, the teaching relating to the worship of the Brahman as the daharākāśa. The fruits of the latter are prescribed for the former also.
-
-> **Note 545:** "Understands" (which is how anuvidya has been rendered) signifies "has knowledge of the syntactical meaning of scriptural sentences about"; "knows" (or vijānāti) means "meditates on, performs dhyāna about". See Vol. I, p. 16, where this explanation is given.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बाद के प्रजापति वाक्य से, निष्पापता आदि गुण जीव के ही निश्चित होते हैं, कथन यह है कि प्रजापति वाक्य जीव पर ही है — जैसा कि — "जो निष्पाप, अजर, अमर, शोक तथा भूख-प्यास रहित सत्य संकल्प है, वह अन्वेष्टव्य और जिज्ञास्य है, जो उसे जान लेते हैं, समस्त कामनाओं और समस्त लोकों को प्राप्त कर लेते हैं" इस प्रजापति वाक्य को ऐतिह्य (जनश्रुति) के रूप श्रवण करके इन्द्र, अन्वेषणीय आत्म स्वरूप की जिज्ञासा से प्रजापति के पास गए। प्रजापति ने जिज्ञासु की योग्यता की परीक्षा के लिए क्रमशः जाग्रत्, स्वप्न, सुषुप्ति अवस्थात्रय संपन्न सशरीर जीवात्मा का उपदेश देकर देखा कि इन्द्र पर उपदिष्ट विषयों में भोग्य का कोई असर नहीं हुआ तब, विशुद्ध आत्मस्वरूप उपदेश योग्य इन्द्र से उन्होंने — "हे मघवन्! यह शरीर मर्त्य और मृत्यु ग्रस्त है, यही अशरीरी अमृत आत्मा का आश्रय स्थल है" इत्यादि से शरीर की अधिष्ठानता, आत्मा की अधिष्ठातृता तथा अशरीर आत्मा की अमृत स्वरूपता बतलाकर — "शरीरी रहते हुए दुःख सुख का अंत नहीं होता,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2456,9 +2630,22 @@ What is (here) said is this:—The passage (Note 544) attributed to Prajāpati (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that the soul, as long as it is joined to a body due to karman, is compelled to experience pleasure and pain corresponding to its embodied state, while it rises above all this when it has freed itself from the body (VIII, 12, 1). He then continues: 'Thus that serenity having risen from this body and approached the highest light, appears in its own form'; thus teaching him the true nature, free from a body, of the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the pleasing and the unpleasing touch not him who remains without a body" (Chhānd. Up. VIII. 12. 1)—it is taught that he, who is associated with a body evolved in response to karma, has thereby to undergo miseries consisting of the experience of pleasures and pains, and that, when he is finally freed from the body, those miseries also come to an end; then in the passage "In this very manner, this same samprasāda (or the individual self), rising up from this body, attains the Supreme Light, and becomes manifest in his true nature" (Chhānd. Up. VIII. 12. 2)—(Prajāpati) taught complete dissociation from the body to be the essential nature of the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सदा के लिए शरीर के समाप्त हो जाने पर सुख दुःख का स्पर्श नहीं होता।" इस श्रुति से पुण्यपापमय कर्मोत्पादित शरीरधारी व्यक्ति के कर्मानुसार सुख दुःख आदि भोगों के ज्ञापन के लिए, शरीर की समाप्ति पर सुख दुःख का अभाव बतलाकर — "यह संप्रसाद इस शरीर से उठकर परं ज्योतिरूपता को प्राप्त कर अपने स्वरूप को प्राप्त कर लेता है।" इत्यादि में शरीर विमुक्त जीवात्मा के स्वरूप का उपदेश दिया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2511,16 +2698,6 @@ and that the soul, as long as it is joined to a body due to karman, is compelled
 स उत्तमः पुरुष इति यदुपसम्पद्यते स उपसदनीयः पुरुषः उत्तमः पुरुष इति यदुपसम्पद्यते स उपसदनीयः पुरुष उत्तम इत्य् अर्थः ।  
 स तत्र पर्येतीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the pleasing and the unpleasing touch not him who remains without a body" (Chhānd. Up. VIII. 12. 1)—it is taught that he, who is associated with a body evolved in response to karma, has thereby to undergo miseries consisting of the experience of pleasures and pains, and that, when he is finally freed from the body, those miseries also come to an end; then in the passage "In this very manner, this same samprasāda (or the individual self), rising up from this body, attains the Supreme Light, and becomes manifest in his true nature" (Chhānd. Up. VIII. 12. 2)—(Prajāpati) taught complete dissociation from the body to be the essential nature of the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सदा के लिए शरीर के समाप्त हो जाने पर सुख दुःख का स्पर्श नहीं होता।" इस श्रुति से पुण्यपापमय कर्मोत्पादित शरीरधारी व्यक्ति के कर्मानुसार सुख दुःख आदि भोगों के ज्ञापन के लिए, शरीर की समाप्ति पर सुख दुःख का अभाव बतलाकर — "यह संप्रसाद इस शरीर से उठकर परं ज्योतिरूपता को प्राप्त कर अपने स्वरूप को प्राप्त कर लेता है।" इत्यादि में शरीर विमुक्त जीवात्मा के स्वरूप का उपदेश दिया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2532,9 +2709,26 @@ the pleasing and the unpleasing touch not him who remains without a body" (Chhā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He next informs him that the 'highest light' which the soul reaches is the supreme Person ('That is the supreme Person'), and that the soul having reached that highest light and freed itself from what obscured its own true nature, obtains in the world of Brahman whatever enjoyments it desires, and is no longer connected with a body springing from karman and inseparable from pain and pleasure, or with anything else that causes distress. ('He moves about there laughing,' &c.). He next illustrates the connexion with a body, of the soul in the Saṁsāra state, by means of a comparison: 'Like as a horse attached to a cart,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then, in the passage "He (i.e., the Lord) is the Highest Person; he (i.e., the released self) moves about there (in the Highest Heaven), eating, playing and enjoying either in the company of women, or with vehicles, or in the company of relatives; he (in His presence) does not mind this body which has had birth" (Chhānd. Up. VIII. 12. 3)—it is stated that the Supreme Light which is the object to be attained is the Highest Person, that the individual self, whose veil of ignorance has been removed, and who has attained unto the Supreme Light, obtains, in the world of the Brahman, all the objects of enjoyment desired by him, and that all the wrong aims of life, such as (the love of) the body which are due to karma and are inseparably associated with pleasure and pain, are not even thought of (there); then in the passage—"Just as the draught animal is yoked to the cart, similarly, prāṇa (or the self characterised by life) is yoked to this body" (Chhānd. Up. VIII. 12. 3)—by means of the illustrative example of the yoking together of the draught animal and the cart it is explained that it is to that very thing (i.e., the individual self) which has the essential nature mentioned above, that there results, in the state of saṁsāra, such an association with the body as is dependent upon karma.
+
+Then in the passage—"Now where the eye is fixed upon visible form, there is the person of the eye (i.e., the self); (Note 546) the eye itself is the instrument of vision; and he who knows, 'I smell this', he is the self; the nose is the organ of smelling; and he who knows 'I utter this,' he is the self; the tongue is the organ of speech; and he who knows 'I hear this', he is the self; the ear is the organ of hearing;
+
+> **Note 546:** "The person of the eye" here stands for the individual self to whom the eye is an instrument of knowledge. But the same expression in Chhānd. Up. VI. 15. 1 stands for the Supreme Person. See Antarādhikaraṇa, pp. 31–44 above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह उत्तम पुरुष, उस अवस्था में, हंसता खेलता, स्त्री, यान और ज्ञाति जनों के साथ रमण करता हुआ, मानव देह को भुलाकर विचरण करता है" इस वाक्य में प्राप्य, परंज्योतिषरूप पुरुषोत्तमत्व, तथा अविद्याकृत स्वरूप तिरोधान निवृत्ति के उपरांत, परंज्योतिसंपन्न जीवात्मा की, ब्रह्मलोक में यथेष्ट भोगावाप्ति, एवं प्रिय अप्रिय संयोग सहकृत कर्म से समुत्पन्न शरीरादि का अपुरुषार्थत्व बतलाकर — "जैसे कि घोड़ा या बैल गाड़ी से जुता रहता है, वैसे ही यह प्राण इस शरीर में जुता हुआ है" इस युग्म शकट के दृष्टांत द्वारा, जीव की संसार दशा में कर्माधीन शरीर संबंध की पुष्टि करके — "जिसमें यह चक्षु द्वारा उपलक्षित आकाश अनुगत है वह चाक्षुष पुरुष है, उसके रूप ग्रहण के लिए नेत्रेन्द्रिय है, गंध ग्रहण के लिए नासिका है। जो ऐसा समझता है कि मैं शब्द बोलूँ वही आत्मा है उसके शब्दोच्चारण के लिए वागिन्द्रिय है, जो ऐसा जानता है कि मैं शब्द श्रवण करूँ वह भी आत्मा है, उसके श्रवण के लिए श्रवणेन्द्रिय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2558,20 +2752,6 @@ He next informs him that the 'highest light' which the soul reaches is the supre
 ननु य उपसम्पद्याभिनिष्पद्यते स उत्तमः पुरुषः इति युक्तम्, तच्छब्देन प्रथमानिर्द्दिष्ट-प्रकृत-परामर्श-स्वारस्यात् "स तत्र पर्येती "त्यनन्तर् अवाक्यस्य प्रथमान्त-तच्-छब्देनैकार्थत्व-प्रतीतेश् च ।  
 नैवम्, उपसम्पत्तव्यस्यापि प्रकृतत्वात् प्रथमा-निर्दिष्टेतर-विषयत्वे तच्-छब्द-स्वारस्याभावे ऽप्य् उत्तम-पुरुष-शब्दयोर् उभयोर् अपि स्वारस्याच् च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then, in the passage "He (i.e., the Lord) is the Highest Person; he (i.e., the released self) moves about there (in the Highest Heaven), eating, playing and enjoying either in the company of women, or with vehicles, or in the company of relatives; he (in His presence) does not mind this body which has had birth" (Chhānd. Up. VIII. 12. 3)—it is stated that the Supreme Light which is the object to be attained is the Highest Person, that the individual self, whose veil of ignorance has been removed, and who has attained unto the Supreme Light, obtains, in the world of the Brahman, all the objects of enjoyment desired by him, and that all the wrong aims of life, such as (the love of) the body which are due to karma and are inseparably associated with pleasure and pain, are not even thought of (there); then in the passage—"Just as the draught animal is yoked to the cart, similarly, prāṇa (or the self characterised by life) is yoked to this body" (Chhānd. Up. VIII. 12. 3)—by means of the illustrative example of the yoking together of the draught animal and the cart it is explained that it is to that very thing (i.e., the individual self) which has the essential nature mentioned above, that there results, in the state of saṁsāra, such an association with the body as is dependent upon karma.
-
-Then in the passage—"Now where the eye is fixed upon visible form, there is the person of the eye (i.e., the self); (Note 546) the eye itself is the instrument of vision; and he who knows, 'I smell this', he is the self; the nose is the organ of smelling; and he who knows 'I utter this,' he is the self; the tongue is the organ of speech; and he who knows 'I hear this', he is the self; the ear is the organ of hearing;
-
-> **Note 546:** "The person of the eye" here stands for the individual self to whom the eye is an instrument of knowledge. But the same expression in Chhānd. Up. VI. 15. 1 stands for the Supreme Person. See Antarādhikaraṇa, pp. 31–44 above.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह उत्तम पुरुष, उस अवस्था में, हंसता खेलता, स्त्री, यान और ज्ञाति जनों के साथ रमण करता हुआ, मानव देह को भुलाकर विचरण करता है" इस वाक्य में प्राप्य, परंज्योतिषरूप पुरुषोत्तमत्व, तथा अविद्याकृत स्वरूप तिरोधान निवृत्ति के उपरांत, परंज्योतिसंपन्न जीवात्मा की, ब्रह्मलोक में यथेष्ट भोगावाप्ति, एवं प्रिय अप्रिय संयोग सहकृत कर्म से समुत्पन्न शरीरादि का अपुरुषार्थत्व बतलाकर — "जैसे कि घोड़ा या बैल गाड़ी से जुता रहता है, वैसे ही यह प्राण इस शरीर में जुता हुआ है" इस युग्म शकट के दृष्टांत द्वारा, जीव की संसार दशा में कर्माधीन शरीर संबंध की पुष्टि करके — "जिसमें यह चक्षु द्वारा उपलक्षित आकाश अनुगत है वह चाक्षुष पुरुष है, उसके रूप ग्रहण के लिए नेत्रेन्द्रिय है, गंध ग्रहण के लिए नासिका है। जो ऐसा समझता है कि मैं शब्द बोलूँ वही आत्मा है उसके शब्दोच्चारण के लिए वागिन्द्रिय है, जो ऐसा जानता है कि मैं शब्द श्रवण करूँ वह भी आत्मा है, उसके श्रवण के लिए श्रवणेन्द्रिय है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2587,9 +2767,26 @@ Then in the passage—"Now where the eye is fixed upon visible form, there is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 After that he explains that the eye and the other sense-organs are instruments of knowledge, colour, and so on, the objects of knowledge, and the individual Self the knowing subject; and that hence that Self is different from the body and the sense-organs ('Now where the sight has entered' up to 'the mind is his divine eye'). Next he declares that, after having divested itself of the body and the senses, the Self perceives all the objects of its desire by means of its 'divine eye,' i.e. the power of cognition which constitutes its essential nature ('He by means of the divine eye,' &c.). He further declares that those who have true knowledge know the Self as such ('on that Self the devas meditate'); and in conclusion teaches that he who has that true knowledge of the Self obtains for his reward the intuition of Brahman – which is suggested by what the text says about the obtaining of all worlds and all desires ('He obtains all worlds and all desires,' &c., up to the end of the chapter).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and he who knows 'I know this,' he is the self; the mind is his divine eye" (Chhānd. Up. VIII. 12. 4 and 5)—it is clearly shown that the eye and the other (sensory organs) are the instruments of sensation, that visibility, etc., are the objects of knowledge, and that he (i.e., the self) is the knower (thereof); thus it is explained that, for these very reasons, he (i.e., the individual self) is distinct from the body, the senses, etc.
+
+Then by means of the passage—"This above-mentioned person, indeed, perceiving with this mind, namely, his divine eye, enjoys all those desires which are found in the world of the Brahman (or the Brahma-loka)" (Chhānd. Up. VIII. 12. 5)—it is taught that that same (self), when he has shaken off the body and the senses, which are dependent upon karma, enjoys all desires through the divine, i.e., the spiritually natural knowledge denoted by the word, mind; (Note 547) then in the passage—"Indeed, the gods worship this above-mentioned self; from it, all the worlds have been obtained by them as well as all desires" (Chhānd. Up. VIII. 12. 6)—it is given that those, who have knowledge, realise the self to be possessed of the nature mentioned above; then it (viz., the context here) is concluded with the passage—"He who understands and knows that self, attains all worlds, as well as all desires: thus said Prajāpati indeed" (Chhānd. Up. VIII. 12. 6)—wherein it is taught that he, who knows the self to be possessed of the nature mentioned above, obtains in the result that experience of the Brahman which is characterised by the complete attainment of all worlds and all desires.
+
+> **Note 547:** The mind as the divine eye is mentioned twice in VIII. 12. 5—first in association with the self in the state of saṁsāra, and then in association with the released self. In the latter case the reference is to the dharmabhūta-jñāna of the self, its attribute of knowledge, expanded to fullest proportions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह जानता है कि मैं मनन करूँ वह आत्मा है, मन उसका दिव्य नेत्र है।" इत्यादि में चक्षु आदि इन्द्रियों की करणता, रूप आदि विषयों की ज्ञेयता, तथा जीव की ज्ञातृता बतलाकर — शरीरादि से उसकी भिन्नता का प्रतिपादन किया गया है। "जो ये भोग इस ब्रह्मलोक में हैं उन्हें यह जीव मनोमय दिव्य चक्षु द्वारा देखता हुआ रमण करता है" इस श्रुति में कर्मजन्य शरीरेन्द्रिय संबंध परित्याग कर ही जीवात्मा स्वभावसिद्ध मानस ज्ञान के द्वारा समस्त विषयों का अनुभव करता है, यह बतलाया गया है। "इस आत्मा की देवता उपासना करते हैं, इसी से उन्हें संपूर्ण लोक और समस्त भोग प्राप्त हैं" इत्यादि में, ज्ञानी लोग ऐसे आत्मा को जानते हैं, ऐसा प्रतिपादन करके — "वह संपूर्ण लोक और समस्त भोगों को प्राप्त करता है, जिसने कि ऐसे आत्मस्वरूप का अनुभव कर लिया है — प्रजापति ने ऐसा कहा" इस उपसंहारात्मक वाक्य में आत्माभिज्ञ व्यक्ति की सर्वलोक और सर्वकाम विशेषित ब्रह्मानुभवात्मक फलावाप्ति होती है, यह निर्णय कर प्रकरण की पूर्ति की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2611,20 +2808,6 @@ After that he explains that the eye and the other sense-organs are instruments o
 "अथ यत्रैतत्, इत्यादि-श्रुतेर् अर्थम् आह - **चक्षुर्-आदीनाम्** इति ।  
 आकाशम् प्रकाशकम् आलोकादि-प्रकाशमानं रूपं वा, प्रकाशयति यः स चाक्षुषः, चक्षुर्-उपकरणकः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and he who knows 'I know this,' he is the self; the mind is his divine eye" (Chhānd. Up. VIII. 12. 4 and 5)—it is clearly shown that the eye and the other (sensory organs) are the instruments of sensation, that visibility, etc., are the objects of knowledge, and that he (i.e., the self) is the knower (thereof); thus it is explained that, for these very reasons, he (i.e., the individual self) is distinct from the body, the senses, etc.
-
-Then by means of the passage—"This above-mentioned person, indeed, perceiving with this mind, namely, his divine eye, enjoys all those desires which are found in the world of the Brahman (or the Brahma-loka)" (Chhānd. Up. VIII. 12. 5)—it is taught that that same (self), when he has shaken off the body and the senses, which are dependent upon karma, enjoys all desires through the divine, i.e., the spiritually natural knowledge denoted by the word, mind; (Note 547) then in the passage—"Indeed, the gods worship this above-mentioned self; from it, all the worlds have been obtained by them as well as all desires" (Chhānd. Up. VIII. 12. 6)—it is given that those, who have knowledge, realise the self to be possessed of the nature mentioned above; then it (viz., the context here) is concluded with the passage—"He who understands and knows that self, attains all worlds, as well as all desires: thus said Prajāpati indeed" (Chhānd. Up. VIII. 12. 6)—wherein it is taught that he, who knows the self to be possessed of the nature mentioned above, obtains in the result that experience of the Brahman which is characterised by the complete attainment of all worlds and all desires.
-
-> **Note 547:** The mind as the divine eye is mentioned twice in VIII. 12. 5—first in association with the self in the state of saṁsāra, and then in association with the released self. In the latter case the reference is to the dharmabhūta-jñāna of the self, its attribute of knowledge, expanded to fullest proportions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह जानता है कि मैं मनन करूँ वह आत्मा है, मन उसका दिव्य नेत्र है।" इत्यादि में चक्षु आदि इन्द्रियों की करणता, रूप आदि विषयों की ज्ञेयता, तथा जीव की ज्ञातृता बतलाकर — शरीरादि से उसकी भिन्नता का प्रतिपादन किया गया है। "जो ये भोग इस ब्रह्मलोक में हैं उन्हें यह जीव मनोमय दिव्य चक्षु द्वारा देखता हुआ रमण करता है" इस श्रुति में कर्मजन्य शरीरेन्द्रिय संबंध परित्याग कर ही जीवात्मा स्वभावसिद्ध मानस ज्ञान के द्वारा समस्त विषयों का अनुभव करता है, यह बतलाया गया है। "इस आत्मा की देवता उपासना करते हैं, इसी से उन्हें संपूर्ण लोक और समस्त भोग प्राप्त हैं" इत्यादि में, ज्ञानी लोग ऐसे आत्मा को जानते हैं, ऐसा प्रतिपादन करके — "वह संपूर्ण लोक और समस्त भोगों को प्राप्त करता है, जिसने कि ऐसे आत्मस्वरूप का अनुभव कर लिया है — प्रजापति ने ऐसा कहा" इस उपसंहारात्मक वाक्य में आत्माभिज्ञ व्यक्ति की सर्वलोक और सर्वकाम विशेषित ब्रह्मानुभवात्मक फलावाप्ति होती है, यह निर्णय कर प्रकरण की पूर्ति की गई है।
-</details>
 </details>
 
 ## दहराकाशस्य परिशुद्धजीवस्वरूपत्वरूपत्वाक्षेपोपसंहारः
@@ -2636,9 +2819,22 @@ Then by means of the passage—"This above-mentioned person, indeed, perceiving 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus appears that the entire chapter proposes as the object of cognition the individual soul free from sin, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, from this passage (which is attributed to Prajāpati) it is made out that that which possesses the qualities of being free from sin, etc., and is mentioned in the very beginning (of the context) as the object to be known, is certainly the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि — निष्पापता आदि वाला जीव ही उक्त प्रकरण में ज्ञातव्य बतलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2650,16 +2846,6 @@ It thus appears that the entire chapter proposes as the object of cognition the 
 
 तत्-फलितम् अर्थम् आह - तत एवेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, from this passage (which is attributed to Prajāpati) it is made out that that which possesses the qualities of being free from sin, etc., and is mentioned in the very beginning (of the context) as the object to be known, is certainly the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि — निष्पापता आदि वाला जीव ही उक्त प्रकरण में ज्ञातव्य बतलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2669,17 +2855,14 @@ Therefore, from this passage (which is attributed to Prajāpati) it is made out 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The qualities, viz. freedom from guilt, &c., may thus belong to the individual Self,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो जीवस्यापहतपाप्मत्वादयः सम्भवन्ति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus it is possible for the individual self to possess the qualities of being free from sin, etc.
 </details>
@@ -2687,6 +2870,12 @@ Thus it is possible for the individual self to possess the qualities of being fr
 <details><summary>ललित-कृष्णः</summary>
 
 इस जीव में निष्पापता आदि गुणों की संभावना है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो जीवस्यापहतपाप्मत्वादयः सम्भवन्ति।
 </details>
 </details>
 
@@ -2698,9 +2887,22 @@ Thus it is possible for the individual self to possess the qualities of being fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and on this ground we conclude that the small ether is the individual Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, it being possible for the individual self mentioned in the later portion of the passage relating to the daharākāśa to possess the qualities of being free from sin, etc., that (individual self) alone is definitely determined to be the daharākāśa (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दहर वाक्य के अंत में जीव के ही निष्पापता आदि गुण बतलाए गए हैं इसलिए वह जीव ही दहराकाश है। इत्यादि संशय उपस्थित किया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2712,16 +2914,6 @@ and on this ground we conclude that the small ether is the individual Self.
 
 इति चेत् इति ।  
 एतद् उक्तम् इत्यन्वयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, it being possible for the individual self mentioned in the later portion of the passage relating to the daharākāśa to possess the qualities of being free from sin, etc., that (individual self) alone is definitely determined to be the daharākāśa (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दहर वाक्य के अंत में जीव के ही निष्पापता आदि गुण बतलाए गए हैं इसलिए वह जीव ही दहराकाश है। इत्यादि संशय उपस्थित किया।
 </details>
 </details>
 
@@ -2735,9 +2927,24 @@ Consequently, it being possible for the individual self mentioned in the later p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the second half of the Sūtra sets aside.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In reply to this (position), he (i.e., the Sūtrakāra) says: "For that (individual self mentioned later in the context) is, on the contrary, what has its essential nature made manifest (by the removal of the concealing veil of the effects of karma)". (Ved. Sūt. I. 3. 18). (Note 548)
+
+> **Note 548:** This paragraph brings out the force of tu (rendered as 'on the contrary') in the Sūtra. The Sūtrakāra in effect says: "What is referred to is only the individual self whose essential nature has been made manifest, not the daharākāśa. Even the released individual self cannot be the daharākāśa whose qualities are unconditioned." In his commentary on Ved. Sūt. IV. 4. 1, Rāmānuja explains what is meant by the individual self having its essential nature made manifest on attaining the Supreme Light.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर समाधान रूप से सूत्रकार "आविर्भूतस्वरूपस्तु" पद प्रस्तुत करते हैं
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2754,18 +2961,6 @@ This view the second half of the Sūtra sets aside.
 
 इति चेदितीति - एतदुक्तं भवतीत्य् अनेनान्वयः "आविर्भूतस्वरूप" इति सूत्रखण्डं व्याचष्टे - आविरिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In reply to this (position), he (i.e., the Sūtrakāra) says: "For that (individual self mentioned later in the context) is, on the contrary, what has its essential nature made manifest (by the removal of the concealing veil of the effects of karma)". (Ved. Sūt. I. 3. 18). (Note 548)
-
-> **Note 548:** This paragraph brings out the force of tu (rendered as 'on the contrary') in the Sūtra. The Sūtrakāra in effect says: "What is referred to is only the individual self whose essential nature has been made manifest, not the daharākāśa. Even the released individual self cannot be the daharākāśa whose qualities are unconditioned." In his commentary on Ved. Sūt. IV. 4. 1, Rāmānuja explains what is meant by the individual self having its essential nature made manifest on attaining the Supreme Light.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर समाधान रूप से सूत्रकार "आविर्भूतस्वरूपस्तु" पद प्रस्तुत करते हैं
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2775,9 +2970,22 @@ In reply to this (position), he (i.e., the Sūtrakāra) says: "For that (individ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The two sections, that which treats of the small ether and that which contains the teaching of Prajāpati, have different topics. Prajāpati's teaching refers to the individual soul, whose true nature, with its qualities such as freedom from evil, &c., is at first hidden by untruth, while later on, when it has freed itself from the bondage of karman, risen from the body, and approached the highest light, it manifests itself in its true form and then is characterised by freedom from all evil and by other auspicious qualities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this passage which is attributed to Prajāpati (here in the context), that individual self is mentioned which is of this nature, namely, that it possesses an essential nature characterised by the qualities of being free from sin, etc., (all) originally concealed by ignorance; which afterwards, becoming free from the bondage of karma and rising up from the body, attains unto the Highest Light; and which then, having its truly essential nature revealed, becomes distinctly characterised by the qualities of being free from sin, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् प्रजापति वाक्य में बतलाया गया है कि — जीवात्मा के जो अपहतपाप्मत्व आदि गुण हैं वे मिथ्या ज्ञान से आवृत रहते हैं, कर्म बन्धनों के विच्छेद के बाद, शरीर से छूटने पर, परं ज्योति परमात्मा की प्राप्ति होने पर ही उसे अपना स्वाभाविक प्रकृत स्वरूप प्राप्त होता है, तभी वह अपहतपाप्मत्व आदि गुणों वाला होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2789,16 +2997,6 @@ The two sections, that which treats of the small ether and that which contains t
 
 तु-शब्द-सिद्धम् अर्थम् आह - आविर्भूत-स्वरूपस्यापीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this passage which is attributed to Prajāpati (here in the context), that individual self is mentioned which is of this nature, namely, that it possesses an essential nature characterised by the qualities of being free from sin, etc., (all) originally concealed by ignorance; which afterwards, becoming free from the bondage of karma and rising up from the body, attains unto the Highest Light; and which then, having its truly essential nature revealed, becomes distinctly characterised by the qualities of being free from sin, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् प्रजापति वाक्य में बतलाया गया है कि — जीवात्मा के जो अपहतपाप्मत्व आदि गुण हैं वे मिथ्या ज्ञान से आवृत रहते हैं, कर्म बन्धनों के विच्छेद के बाद, शरीर से छूटने पर, परं ज्योति परमात्मा की प्राप्ति होने पर ही उसे अपना स्वाभाविक प्रकृत स्वरूप प्राप्त होता है, तभी वह अपहतपाप्मत्व आदि गुणों वाला होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2808,9 +3006,22 @@ In this passage which is attributed to Prajāpati (here in the context), that in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the section treating of the small ether, on the other hand, we have to do with the small ether, i.e. the highest Brahman, whose true nature is never hidden, and which therefore is unconditionally characterised by freedom from evil, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+On the other hand, in the passage relating to the daharākāśa, it is the daharākāśa, whose essential nature is (ever) unconcealed and is associated with the qualities of being free from sin, etc., that has to be truly understood.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दहर वाक्य में तो अतिरोहित, सदा एकरस अपहतपाप्मत्वादि गुण वाला दहर बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2822,16 +3033,6 @@ In the section treating of the small ether, on the other hand, we have to do wit
 
 आविर्भूत-स्वरूपस्य प्रजापति-वाक्योक्तत्वात् दहराकाशस्य स्वत एवापहत-पाप्मत्वादि-प्रतिपादनात् तच्-छरीरान्त-स्थितस्यैव गुणाष्टक-प्रतिपादनान् मुक्तेष्व् असम्भवाद् इति सर्वलोक-विधरणादि-श्रुतेश् च दहराकाशः परं ब्रह्मेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-On the other hand, in the passage relating to the daharākāśa, it is the daharākāśa, whose essential nature is (ever) unconcealed and is associated with the qualities of being free from sin, etc., that has to be truly understood.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दहर वाक्य में तो अतिरोहित, सदा एकरस अपहतपाप्मत्वादि गुण वाला दहर बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2841,17 +3042,14 @@ On the other hand, in the passage relating to the daharākāśa, it is the dahar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the daharākāśa-section ascribes to the small ether other attributes which cannot belong to the individual Self even 'when its true nature has manifested itself.' The small ether is there called a bank and support of all worlds; and one of its names,'satyam,' is explained to imply that it governs all sentient and non-sentient beings. All this also proves that the small ether is none other than the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आविर्भूतस्वरूपस्यापि जीवस्यासम्भावनीयाः सेतुत्वसर्वलोक-विधरणत्वादयः सत्यशब्दनिर्वचनावगतं चेतनाचेतनयोः नियन्तृत्वं दहराकाशस्य परब्रह्मतां साधयन्ति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The attribute of being the "bridge", of being the support of all the worlds, and other such attributes can, under no circumstances, belong to the individual self, even when it stands revealed in its essential nature; these (attributes) and the attribute of being the controller of the intelligent and non-intelligent things, as learnt from the etymological significance of the word satya (Note 549)—truth or existence—go to prove that the daharākāśa is the Highest Brahman.
 
@@ -2864,6 +3062,12 @@ The attribute of being the "bridge", of being the support of all the worlds, and
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आविर्भूतस्वरूपस्यापि जीवस्यासम्भावनीयाः सेतुत्वसर्वलोक-विधरणत्वादयः सत्यशब्दनिर्वचनावगतं चेतनाचेतनयोः नियन्तृत्वं दहराकाशस्य परब्रह्मतां साधयन्ति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सेतुत्व–सर्व-लोक-विधरणत्वादय आविर्भूत-स्वरूपस्यापि न सम्भवन्तीति जगद्-व्यापार-वर्जम् (शारी.४.४.१७) इत्य् अत्रोपपादयिष्यामः ॥१८॥
@@ -2871,17 +3075,14 @@ The attribute of being the "bridge", of being the support of all the worlds, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the individual soul, 'even when its true nature is manifest,' cannot be viewed as a bank and support of the worlds, &c., we shall show under IV, 4.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सेतुत्व–सर्वलोकविधरणत्वादय आविर्भूतस्वरूपस्यापि न सम्भवन्तीति जगद्व्यापारवर्जम् (शारी.४.४.१७) इत्यत्रोपपादियष्यामः॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Under the aphorism beginning with—"Except in the matter of the activity relating to the creation, etc. of the world" (Ved. Sūt. IV. 4. 17) (Note 550)—we shall establish that the attribute of being the "bridge", of being the support, and other such attributes cannot at all belong to (the self) even when it has its essential nature revealed.
 
@@ -2891,6 +3092,12 @@ Under the aphorism beginning with—"Except in the matter of the activity relati
 <details><summary>ललित-कृष्णः</summary>
 
 सेतुत्व, सर्वलोक विधारकत्व आदि विशेषताएँ, आविर्भूत स्वरूप होने पर भी जीवात्मा में संभव नहीं हैं, यह हम "जगद्व्यापारवर्जम्" सूत्र के प्रसंग में सिद्ध करेंगे।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सेतुत्व–सर्वलोकविधरणत्वादय आविर्भूतस्वरूपस्यापि न सम्भवन्तीति जगद्व्यापारवर्जम् (शारी.४.४.१७) इत्यत्रोपपादियष्यामः॥१८॥
 </details>
 </details>
 
@@ -2905,11 +3112,26 @@ Under the aphorism beginning with—"Except in the matter of the activity relati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if this is so, what then is the meaning of the reference to the individual soul which is made in the section treating of the small ether, viz. in the passage, 'Now that serene being, which after having risen from this body,' &c. (VIII, 3, 4)?
 
 To this question the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, the question may be asked why it is that, in the passage relating to the daharākāśa, the individual self is mentioned at all in the statement beginning with "Now this same samprasāda (attains the Supreme Light)" (Chhānd. Up. VIII. 12. 2). To this objection, (Note 551) he (i.e., the Sūtrakāra) gives the answer as follows:—
+
+> **Note 551:** The pūrvapakṣa argues that the reference to the samprasāda here can only be with a view to teach that it should be the object of meditation: hence it must be identical with the daharākāśa. The reference is not called for either by way of answer to any question or by way of a subsidiary meditation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ऐसी ही बात है तो, दहर वाक्य में "अथ एष संप्रसादः" इत्यादि से, जीव को प्रस्तुत करने का क्या तात्पर्य है? इस संशय पर कहते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2930,18 +3152,6 @@ To this question the next Sūtra replies.
 अतः प्रकृतोपासन-कर्मत्वेनैव जीव-परामर्शः, अन्यथा तत्-प्रतिपादन-वैयर्थ्यात्;  
 प्रकृतोपासन-कर्मत्वे च दहराकाशो जीवः स्याद् इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, the question may be asked why it is that, in the passage relating to the daharākāśa, the individual self is mentioned at all in the statement beginning with "Now this same samprasāda (attains the Supreme Light)" (Chhānd. Up. VIII. 12. 2). To this objection, (Note 551) he (i.e., the Sūtrakāra) gives the answer as follows:—
-
-> **Note 551:** The pūrvapakṣa argues that the reference to the samprasāda here can only be with a view to teach that it should be the object of meditation: hence it must be identical with the daharākāśa. The reference is not called for either by way of answer to any question or by way of a subsidiary meditation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ऐसी ही बात है तो, दहर वाक्य में "अथ एष संप्रसादः" इत्यादि से, जीव को प्रस्तुत करने का क्या तात्पर्य है? इस संशय पर कहते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2951,21 +3161,24 @@ If so, the question may be asked why it is that, in the passage relating to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19\. And the reference has a different meaning.
 </details>
 
-<details><summary>मूलम्</summary>
-
-८४. अन्यार्थश्च परामर्शः ॥ १–३–१९ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 19. Anyārthaścha parāmarśaḥ (84)**
 
 And the reference also (to the individual self) is made (in the context) with a different object in view.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+८४. अन्यार्थश्च परामर्शः ॥ १–३–१९ ॥
 </details>
 </details>
 
@@ -2978,9 +3191,22 @@ And the reference also (to the individual self) is made (in the context) with a 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text in question declares that the released individual soul when reaching the highest light, i.e. Brahman, which is free from all sin, and so on, attains its true nature, which is characterised by similar freedom from sin, and so on. Now this reference to the individual soul, as described in the teaching of Prajāpati, has the purpose of giving instruction (not about the qualities of the individual soul, but) about the nature of that which is the cause of the qualities of the individual soul, i.e. the qualities specially belonging to the supreme Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(In the passage relating to the daharākāśa in the context here) it is stated that, in the same way in which the daharākāśa possesses the qualities of being free from sin, of supporting the world, etc., the released individual self, on attaining unto that (daharākāśa), attains its own natural condition characterised by the auspicious qualities of being free from sin etc. Through this (statement) it is intended to teach that peculiar qualification of the Highest Person which constitutes the cause of such (attainment by the individual self); therefore it is that the individual self mentioned in the passage attributed to Prajāpati is referred to herein.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दहराकाश में जैसे निष्पापता, जगद्विधारकता आदि विशेषताएँ हैं, वैसे दहरोपासना द्वारा उक्त कल्याणमय गुण विशिष्ट स्वभाव सिद्ध स्वरूप मुक्त पुरुष में भी हो सकते हैं, इस बात को निर्णय करने के लिए तथा परम पुरुष के असाधारण गुण ही स्वरूप प्राप्ति के एक मात्र कारण हैं इस उपदेश के लिए, प्रजापति वाक्य में बतलाए गए जीवात्मा के स्वरूप को इस दहर प्रकरण में प्रस्तुत किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2992,16 +3218,6 @@ The text in question declares that the released individual soul when reaching th
 
 दहराकाशस्यैवापहतपात्मत्व–जगद्-विधरणत्वादिवत् ... प्रजापति-वाक्ये कीर्त्यमानं फलम् अपि दहर-विद्या-फलम् एव ॥ 19 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(In the passage relating to the daharākāśa in the context here) it is stated that, in the same way in which the daharākāśa possesses the qualities of being free from sin, of supporting the world, etc., the released individual self, on attaining unto that (daharākāśa), attains its own natural condition characterised by the auspicious qualities of being free from sin etc. Through this (statement) it is intended to teach that peculiar qualification of the Highest Person which constitutes the cause of such (attainment by the individual self); therefore it is that the individual self mentioned in the passage attributed to Prajāpati is referred to herein.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दहराकाश में जैसे निष्पापता, जगद्विधारकता आदि विशेषताएँ हैं, वैसे दहरोपासना द्वारा उक्त कल्याणमय गुण विशिष्ट स्वभाव सिद्ध स्वरूप मुक्त पुरुष में भी हो सकते हैं, इस बात को निर्णय करने के लिए तथा परम पुरुष के असाधारण गुण ही स्वरूप प्राप्ति के एक मात्र कारण हैं इस उपदेश के लिए, प्रजापति वाक्य में बतलाए गए जीवात्मा के स्वरूप को इस दहर प्रकरण में प्रस्तुत किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3011,9 +3227,24 @@ The text in question declares that the released individual soul when reaching th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The reason why, in the section containing the teaching of Prajāpati, information is given as to the true nature of the released individual soul is that such knowledge assists the doctrine referring to the small ether.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, (Note 552) in the passage attributed to Prajāpati, the knowledge relating to the reality of the essential nature of the released individual self has been mentioned so as to be helpful to the worship and meditation relating to the daharākāśa;
+
+> **Note 552:** This replies to a possible objection that no purpose is served in the context by the description of the nature of the individual self, which cannot be an object of worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रजापति वाक्य में, मुक्तात्म स्वरूप के याथात्म्य ज्ञान के लिए, दहर विद्या की उपयोगिता बतलाई गई है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3034,18 +3265,6 @@ The reason why, in the section containing the teaching of Prajāpati, informatio
 कथं च तस्य फल-कथनम् ?  
 इत्य्-अत्राह - प्रजापति-वाक्ये चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, (Note 552) in the passage attributed to Prajāpati, the knowledge relating to the reality of the essential nature of the released individual self has been mentioned so as to be helpful to the worship and meditation relating to the daharākāśa;
-
-> **Note 552:** This replies to a possible objection that no purpose is served in the context by the description of the nature of the individual self, which cannot be an object of worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रजापति वाक्य में, मुक्तात्म स्वरूप के याथात्म्य ज्ञान के लिए, दहर विद्या की उपयोगिता बतलाई गई है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3055,9 +3274,22 @@ Moreover, (Note 552) in the passage attributed to Prajāpati, the knowledge rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the individual Self which wishes to reach Brahman must know his own true nature also,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+for the individual self who is desirous of attaining the Brahman, has necessarily to know his own essential nature;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म प्राप्ति के इच्छुक व्यक्तियों को जीवात्मा का प्रकृत स्वरूप भी अवश्य जानना चाहिए,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3070,16 +3302,6 @@ For the individual Self which wishes to reach Brahman must know his own true nat
 परमात्मोपासने परस्य रूपं हि ध्येयम्, तत्-कथनम् अनुपास्यजीवात्म-विज्ञानोपयोगः ?  
 इति शङ्कायां तद् उपयोगित्वम् उपपादयति - ब्रह्म-प्रेप्सोरिति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-for the individual self who is desirous of attaining the Brahman, has necessarily to know his own essential nature;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म प्राप्ति के इच्छुक व्यक्तियों को जीवात्मा का प्रकृत स्वरूप भी अवश्य जानना चाहिए,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3089,9 +3311,22 @@ for the individual self who is desirous of attaining the Brahman, has necessaril
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so as to realise that he, as being himself endowed with auspicious qualities, will finally arrive at an intuition of the highest Brahman, which is a mass of auspicious qualities raised to the highest degree of excellence. The cognition of the soul's own true nature is itself comprised in the result of the meditation on Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because, owing to the fact that a person who is himself possessed of auspicious qualities, obtains the experience relating to the Highest Brahman, who is possessed of an incalculable series of auspicious qualities unsurpassed in excellence, the knowledge relating to the reality of one's own essential nature is included among the results flowing from the worship of and meditation on the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि जीव स्वयं कल्याणमय गुणों से संपन्न होते हुए भी, निरवधि, निरतिशय कल्याणमय गुणों वाले परब्रह्म का अनुभव करता है। स्वस्वरूप का याथात्म्य ज्ञान भी ब्रह्मोपासना के फलस्वरूप ही होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3103,16 +3338,6 @@ so as to realise that he, as being himself endowed with auspicious qualities, wi
 
 ब्रह्मणः प्रेप्सितव्यत्वे जीवात्म-स्वरूपस्य कथं ज्ञातव्यत्वम् इत्य्-अत्राह - स्वयम् अपीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because, owing to the fact that a person who is himself possessed of auspicious qualities, obtains the experience relating to the Highest Brahman, who is possessed of an incalculable series of auspicious qualities unsurpassed in excellence, the knowledge relating to the reality of one's own essential nature is included among the results flowing from the worship of and meditation on the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि जीव स्वयं कल्याणमय गुणों से संपन्न होते हुए भी, निरवधि, निरतिशय कल्याणमय गुणों वाले परब्रह्म का अनुभव करता है। स्वस्वरूप का याथात्म्य ज्ञान भी ब्रह्मोपासना के फलस्वरूप ही होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3122,9 +3347,22 @@ because, owing to the fact that a person who is himself possessed of auspicious 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the results which are proclaimed in the teaching of Prajāpati ('He obtains all worlds and all wishes'; 'He moves about there laughing,' &c.) thus really are results of the knowledge of the small ether.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He attains all worlds, as well as all desires" (Chhānd. Up. VIII. 7. 1): "He moves about there, eating, playing" (Chhānd. Up. VIII. 12. 3)—these and other such results to be attained, which are all mentioned in the passage attributed to Prajāpati, are also the same as the results that arise out of the meditation and worship relating to the daharākāśa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रजापति वाक्य में जो यह कहा गया कि — "वह समस्त लोक और समस्त काम्यफलों को प्राप्त करता है", "हास्य और क्रीड़ा करते हुए विचरण करता है" यह सब भी दहर विद्या के फलस्वरूप ही होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3152,16 +3390,6 @@ and the results which are proclaimed in the teaching of Prajāpati ('He obtains 
 अङ्गिनः फलम् एवाङ्गे कथितमित्यर्थः ।  
 अनेन सूत्रेण उपसंहार-गत-हेतुः प्रत्युक्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He attains all worlds, as well as all desires" (Chhānd. Up. VIII. 7. 1): "He moves about there, eating, playing" (Chhānd. Up. VIII. 12. 3)—these and other such results to be attained, which are all mentioned in the passage attributed to Prajāpati, are also the same as the results that arise out of the meditation and worship relating to the daharākāśa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रजापति वाक्य में जो यह कहा गया कि — "वह समस्त लोक और समस्त काम्यफलों को प्राप्त करता है", "हास्य और क्रीड़ा करते हुए विचरण करता है" यह सब भी दहर विद्या के फलस्वरूप ही होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3171,9 +3399,19 @@ and the results which are proclaimed in the teaching of Prajāpati ('He obtains 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 20\. If it be said, owing to the scriptural declaration of smallness; that has been explained.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 20. Alpaśruteriti chettaduktam (85)**
+
+If it be said that, owing to its (i.e., the daharākāśa's) being declared in the scripture to be "little", (it is not the Brahman, then it is replied thereunto that) this (objection) has been already answered.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3202,13 +3440,6 @@ and the results which are proclaimed in the teaching of Prajāpati ('He obtains 
 यद् वा, इह वाक्य-शेष–सह-कृताल्पत्व–श्रुतेर् अल्पत्वं स्वाभाविकम् इत्य् अधिकाशङ्का, न हि शाण्डिल्य-विद्यायां वाक्य-शेष–सह-कृताल्पत्व-श्रुतिः ।  
 प्रकरण-रूप–वाक्य-शेषापेक्षया ऽपहतपाप्मत्वादि-लिङ्गं प्रबलमित्य् अधिकः परिहारः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 20. Alpaśruteriti chettaduktam (85)**
-
-If it be said that, owing to its (i.e., the daharākāśa's) being declared in the scripture to be "little", (it is not the Brahman, then it is replied thereunto that) this (objection) has been already answered.
-</details>
 </details>
 
 ## सूत्रार्थविवृतिः
@@ -3221,9 +3452,24 @@ If it be said that, owing to its (i.e., the daharākāśa's) being declared in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text describes the ether within the heart as being of small compass, and this agrees indeed with the individual soul which elsewhere is compared to the point of an awl, but not with Brahman, which is greater than everything.--The reply to this objection has virtually been given before, viz. under I, 2, 7, where it is said that Brahman may be viewed as of small size, for the purpose of devout meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may again be said that in the scriptural statement—"Inside of it there is the 'little' ether (daharākāśa)"—(Chhānd. Up. VIII. 1. 1)—the scriptural declaration of a small magnitude appropriately belongs only to the individual self, who is compared to the point of a goad, (Note 553) but is not applicable to the Brahman who is greater than all. Whatever answer has to be given to this objection has indeed been already given by the aphorism containing the expression, "because He is to be so realised" (Ved. Sūt. I. 2. 8).
+
+> **Note 553:** Vide Śvet. Up. (V. 8).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि दहराकाश की अल्पता के प्रतिपादक "दहरोऽस्मिन्" इत्यादि वाक्य में आरा के अग्रभाग के समान सूक्ष्म जीवात्मा का ही उपपादन किया गया है, सर्वश्रेष्ठ परमात्मा का नहीं? इस विषय में हमें जो कुछ कहना था वह "निचाय्यत्वादेवम्" सूत्र में ही कह चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3243,18 +3489,6 @@ The text describes the ether within the heart as being of small compass, and thi
 उत्तरसूत्रयोः परम-प्रकृतेन सङ्गतिं ज्ञापयितुम् आह अतः - इति ।  
 ज्ञानादयः सत्य-सङ्कल्पत्व-फलिताः ॥ 20 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may again be said that in the scriptural statement—"Inside of it there is the 'little' ether (daharākāśa)"—(Chhānd. Up. VIII. 1. 1)—the scriptural declaration of a small magnitude appropriately belongs only to the individual self, who is compared to the point of a goad, (Note 553) but is not applicable to the Brahman who is greater than all. Whatever answer has to be given to this objection has indeed been already given by the aphorism containing the expression, "because He is to be so realised" (Ved. Sūt. I. 2. 8).
-
-> **Note 553:** Vide Śvet. Up. (V. 8).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि दहराकाश की अल्पता के प्रतिपादक "दहरोऽस्मिन्" इत्यादि वाक्य में आरा के अग्रभाग के समान सूक्ष्म जीवात्मा का ही उपपादन किया गया है, सर्वश्रेष्ठ परमात्मा का नहीं? इस विषय में हमें जो कुछ कहना था वह "निचाय्यत्वादेवम्" सूत्र में ही कह चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3264,23 +3498,14 @@ It may again be said that in the scriptural statement—"Inside of it there is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus remains a settled conclusion that the small ether is none other but the highest Person who is untouched by even a shadow of imperfection, and is an ocean of infinite, supremely exalted, qualities – knowledge, strength, lordly power, &c.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो दहराकाशोऽनाघ्राताविद्याद्यशेषदोषगन्धः स्वाभाविकनिरतिशय–ज्ञानबलैश्वर्यवीर्यशक्ति–तेजःप्रभृत्यपरिमितोदारगुणसागरः पुरुषोत्तम एव।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-वस्तु-सामर्थ्यं दर्शयति - अनाघ्रातेत्यादिना ।  
-अत्र ज्ञान-शक्त्यादयस् सत्य-सङ्कल्पत्व–फलितत्वाद् उक्ताः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the daharākāśa is none other than the Highest Person, who is free from even the smallest taint of ignorance and all other evil, and who is an ocean of innumerable noble qualities such as knowledge, strength, sovereignty, heroism, power and valour, which are all natural to Him and are unsurpassed in excellence. (Note 554)
 
@@ -3293,6 +3518,18 @@ Therefore, the daharākāśa is none other than the Highest Person, who is free 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो दहराकाशोऽनाघ्राताविद्याद्यशेषदोषगन्धः स्वाभाविकनिरतिशय–ज्ञानबलैश्वर्यवीर्यशक्ति–तेजःप्रभृत्यपरिमितोदारगुणसागरः पुरुषोत्तम एव।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+वस्तु-सामर्थ्यं दर्शयति - अनाघ्रातेत्यादिना ।  
+अत्र ज्ञान-शक्त्यादयस् सत्य-सङ्कल्पत्व–फलितत्वाद् उक्ताः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रजापतिवाक्य-निर्दिष्टस्तु घ्रन्ति त्वेवैवं विच्छादयन्ति (छा.८.१०.२) इत्य्-एवमादिभिर् अवगत-कर्म-निमित्तदेह-परिग्रहः पश्चात् परं ज्योतिर् उपसम्पद्याऽऽविर्भूतापहतपाप्मत्वादि-गुण-स्वरूप इति न दहराकाशः॥ २०॥
@@ -3300,17 +3537,14 @@ Therefore, the daharākāśa is none other than the Highest Person, who is free 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The being, on the other hand, which in the teaching of Prajāpati is described as first having a body due to karman – as we see from passages such as 'they strike it as it were, they cut it as it were'--and as afterwards approaching the highest light, and then manifesting its essential qualities, viz. freedom from sin, &c., is the individual soul; not the small ether (or Brahman).
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रजापतिवाक्यनिर्दिष्टस्तु घ्रन्ति त्वेवैवं विच्छादयन्ति (छा.८.१०.२) इत्येवमादिभिरवगतकर्मनिमित्तदेहपरिग्रहः पश्चात् परञ्ज्योतिरुपसम्पद्याऽऽविर्भूतापहतपाप्मत्वादिगुणस्वरूप इति न दहराकाशः॥ २०॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 But he who is pointed out in the passage attributed to Prajāpati has the body due to karma, as made out from the following passage among others, "It is as if they struck him (the dream image), as if they chased him" (Chhānd. Up. VIII. 10. 2) and who, owing to the subsequent attainment of the Supreme Light, has his essential nature revealed, marked by the qualities of being free from sin, etc.: thus this (individual self existing in the condition of final release) cannot be the daharākāśa.
 </details>
@@ -3321,6 +3555,12 @@ But he who is pointed out in the passage attributed to Prajāpati has the body d
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्रजापतिवाक्यनिर्दिष्टस्तु घ्रन्ति त्वेवैवं विच्छादयन्ति (छा.८.१०.२) इत्येवमादिभिरवगतकर्मनिमित्तदेहपरिग्रहः पश्चात् परञ्ज्योतिरुपसम्पद्याऽऽविर्भूतापहतपाप्मत्वादिगुणस्वरूप इति न दहराकाशः॥ २०॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतश्चैतदेवम्–
@@ -3328,9 +3568,22 @@ But he who is pointed out in the passage attributed to Prajāpati has the body d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra supplies a further reason for this conclusion.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the following reason also, this (daharākāśa) is in this manner (different from the individual self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे भी यह बात स्पष्ट है कि —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3342,16 +3595,6 @@ The next Sūtra supplies a further reason for this conclusion.
 
 इतश्चैतद् एवम् - अनुकृतेस्तस्य च ॥ 1-3-21 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the following reason also, this (daharākāśa) is in this manner (different from the individual self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे भी यह बात स्पष्ट है कि —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3361,9 +3604,19 @@ For the following reason also, this (daharākāśa) is in this manner (different
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 21\. And on account of the imitation of that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 21. Anukṛitestasya cha (86)**
+
+Because also of its resemblance to Him (this individual self is not the daharākāśa or the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3375,13 +3628,6 @@ For the following reason also, this (daharākāśa) is in this manner (different
 
 एवम् उपक्रमोपसंहार-निर्वाहः प्रमाणान्तरेण परमात्मात्मनोर् अपहत-पाप्मत्वादीनां स्वाभाविकत्वास्वाभाविकत्वे सिद्धे ह्युपपद्यते, अन्यथा "अनुक्तमन्यतो ग्राह्यम्" इति न्यायाद् दहर-वाक्ये ऽपि मुक्तावस्थस्य गुणाष्टकान्वयो विवक्षितः स्याद् इति शङ्कायाम् आह - ॥  
 अनुकृतेस् तस्य च ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 21. Anukṛitestasya cha (86)**
-
-Because also of its resemblance to Him (this individual self is not the daharākāśa or the Brahman).
 </details>
 </details>
 
@@ -3395,9 +3641,22 @@ Because also of its resemblance to Him (this individual self is not the daharāk
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The individual soul, free from bondage, and thus possessing the qualities of freedom from sin, &c., cannot be the small ether, i.e. the highest Brahman, because it is stated to 'imitate,' i.e. to be equal to that Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This internal individual self which is freed of bondage, and which, owing to its resembling that daharākāśa which is the Supreme Brahman, obtains the qualities of being free from sin, etc., cannot be the daharākāśa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव जब, परब्रह्म दहराकाश के समान अपहतपाप्मत्वादि गुणों से संपन्न होकर बंधन विमुक्त होता है, तो दहराकाश नहीं कह सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3412,16 +3671,6 @@ The individual soul, free from bondage, and thus possessing the qualities of fre
 अनुकृतेस् तस्य च ।  
 स्पष्टम् ॥ 21 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This internal individual self which is freed of bondage, and which, owing to its resembling that daharākāśa which is the Supreme Brahman, obtains the qualities of being free from sin, etc., cannot be the daharākāśa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव जब, परब्रह्म दहराकाश के समान अपहतपाप्मत्वादि गुणों से संपन्न होकर बंधन विमुक्त होता है, तो दहराकाश नहीं कह सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3432,19 +3681,9 @@ This internal individual self which is freed of bondage, and which, owing to its
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदनुकारः – तत्साम्यम्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-अतथाभूतस्य तथा-भावाभिनय-शङ्का-प्रतिक्षेपार्थम् आह - **तद् अनुकारस् तत्-साम्यम्** इति ।  
-तद्वद्-वृत्तिर् इहानुकारो विवक्षितः, तेन तन्-मूल-भूतं गुण-साम्यम् अपि लक्षितं भवति ।  
-सारे तु "स्वच्छन्द-वृत्ति-रूपस् तद् अनुकारः श्रूयते" इत्य्-उक्तिर् गुण-साम्योपलक्षणार्था ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To resemble Him (tadanukāraḥ) is to become similar to Him. (Note 555)
 
@@ -3457,6 +3696,19 @@ To resemble Him (tadanukāraḥ) is to become similar to Him. (Note 555)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तदनुकारः – तत्साम्यम्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+अतथाभूतस्य तथा-भावाभिनय-शङ्का-प्रतिक्षेपार्थम् आह - **तद् अनुकारस् तत्-साम्यम्** इति ।  
+तद्वद्-वृत्तिर् इहानुकारो विवक्षितः, तेन तन्-मूल-भूतं गुण-साम्यम् अपि लक्षितं भवति ।  
+सारे तु "स्वच्छन्द-वृत्ति-रूपस् तद् अनुकारः श्रूयते" इत्य्-उक्तिर् गुण-साम्योपलक्षणार्था ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा हि प्रत्यग्-आत्मनो विमुक्तस्य पर-ब्रह्मानुकारः श्रूयते -
@@ -3466,17 +3718,14 @@ To resemble Him (tadanukāraḥ) is to become similar to Him. (Note 555)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text making that statement is Mu. Up. III, 1, 3, 'When the seer (i.e. the individual soul) sees the brilliant maker, the Lord, the Person who has his source in Brahman;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हि प्रत्यगात्मनो विमुक्तस्य परब्रह्मानुकारः श्रूयते यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus the finally released individual self is declared in the following passage to become similar to the Supreme Brahman: "When the wise seer sees that Person, who is bright like gold and is the creating Lord, and who is the source of the material universe,
 </details>
@@ -3484,6 +3733,12 @@ Thus the finally released individual self is declared in the following passage t
 <details><summary>ललित-कृष्णः</summary>
 
 विमुक्त जीवात्मा की परब्रह्मानुकृति निम्नोक्त श्रुति में प्रसिद्ध है — "जब यह द्रष्टा (जीव) सबके शासक, ब्रह्मा के भी आदि कारण, संपूर्ण जगत के रचयिता, दिव्य प्रकाश स्वरूप परंपुरुष का साक्षात्कार कर लेता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि प्रत्यगात्मनो विमुक्तस्य परब्रह्मानुकारः श्रूयते यदा पश्यः पश्यते रुक्मवर्णं कर्तारमीशं पुरुषं ब्रह्मयोनिम्।
 </details>
 </details>
 
@@ -3497,17 +3752,14 @@ Thus the finally released individual self is declared in the following passage t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 then becoming wise and shaking off good and evil, he reaches the highest equality, free from passions.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपौति (छा.३.१.३) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 then that wise man, shaking off merit and demerit and being untainted, attains the highest degree of equality (i.e., similarity with the Brahman)" (Muṇḍ. Up. III. 1. 3).
 </details>
@@ -3515,6 +3767,12 @@ then that wise man, shaking off merit and demerit and being untainted, attains t
 <details><summary>ललित-कृष्णः</summary>
 
 उस समय पुण्यपाप से विमुक्त होकर निर्मल वह ज्ञानी महात्मा सर्वोत्तम समता को प्राप्त कर लेता है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदा विद्वान् पुण्यपापे विधूय निरञ्जनः परमं साम्यमुपौति (छा.३.१.३) इति ।
 </details>
 </details>
 
@@ -3526,18 +3784,14 @@ then that wise man, shaking off merit and demerit and being untainted, attains t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The being to which the teaching of Prajāpati refers is the 'imitator,' i.e. the individual soul; the Brahman which is 'imitated' is the small ether.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽनुकर्ता प्रजापतिवाक्यनिर्दिष्टः।  
-अनुकार्यं ब्रह्म दहराकाशः॥२१॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, that which is mentioned in the passage attributed to Prajāpati is the being that is similar, and that to which it has to be similar is the daharākāśa which is the Supreme Brahman.
 </details>
@@ -3548,6 +3802,13 @@ Therefore, that which is mentioned in the passage attributed to Prajāpati is th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतोऽनुकर्ता प्रजापतिवाक्यनिर्दिष्टः।  
+अनुकार्यं ब्रह्म दहराकाशः॥२१॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ८७. अपि स्मर्यते ॥ १–३–२२ ॥
@@ -3555,9 +3816,19 @@ Therefore, that which is mentioned in the passage attributed to Prajāpati is th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 22\. The same is declared by Smr̥ti also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 22. Api smaryate (87)**
+
+The Smṛiti also declares (to the same effect).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3568,13 +3839,6 @@ Therefore, that which is mentioned in the passage attributed to Prajāpati is th
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अपि स्मर्यते ॥ 1-3-22 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 22. Api smaryate (87)**
-
-The Smṛiti also declares (to the same effect).
 </details>
 </details>
 
@@ -3590,9 +3854,24 @@ The Smṛiti also declares (to the same effect).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti also declares that the transmigrating soul when reaching the state of Release 'imitates,' i.e. attains supreme equality of attributes with the highest Brahman. 'Abiding by this knowledge they, attaining to equality of attributes with me,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even he who is involved in saṁsāra is declared in the Smṛitis to possess, when in the condition of final release, such a resemblance to the Highest Brahman as is characterised by the highest degree of similarity (to Him), (Note 556) as in the following passage:—"Depending upon this knowledge, those who attain sameness of nature with Myself
+
+> **Note 556:** In the Vedāntadīpa Rāmānuja takes api in the Sūtra in the sense of cha ('and'). But here the meaning suggested is 'even'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संसारी जीवात्मा की भी मुक्तावस्था में परम साम्यावस्था रूप परब्रह्मानुकारिता, स्मृति में भी बतलाई गई है — "इस ज्ञान का आश्रय लेकर मेरे साधर्म्य को प्राप्त हुए पुरुष,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3604,18 +3883,6 @@ Smr̥ti also declares that the transmigrating soul when reaching the state of Re
 
 संसारिणोऽपि मुक्तावस्थायां ... ... परस्य ब्रह्मणो भारूपत्वावगतेश् च पूर्व-पक्षानुत्थानाद् अयुक्तम् ।  
 सूत्राक्षर-वैरूप्यं च ॥ 22 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even he who is involved in saṁsāra is declared in the Smṛitis to possess, when in the condition of final release, such a resemblance to the Highest Brahman as is characterised by the highest degree of similarity (to Him), (Note 556) as in the following passage:—"Depending upon this knowledge, those who attain sameness of nature with Myself
-
-> **Note 556:** In the Vedāntadīpa Rāmānuja takes api in the Sūtra in the sense of cha ('and'). But here the meaning suggested is 'even'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संसारी जीवात्मा की भी मुक्तावस्था में परम साम्यावस्था रूप परब्रह्मानुकारिता, स्मृति में भी बतलाई गई है — "इस ज्ञान का आश्रय लेकर मेरे साधर्म्य को प्राप्त हुए पुरुष,
 </details>
 </details>
 
@@ -3629,17 +3896,14 @@ Even he who is involved in saṁsāra is declared in the Smṛitis to possess, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 are not born again at the time of creation, nor are they affected by the general dissolution of the world' (Bha. Gī. XIV, 2).
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च (भ.गी.१४.२) इति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 are not born at the time of creation and are not hurt at the time of dissolution" (B. G. XIV. 2).
 </details>
@@ -3647,6 +3911,12 @@ are not born at the time of creation and are not hurt at the time of dissolution
 <details><summary>ललित-कृष्णः</summary>
 
 न तो सृष्टिकाल में उत्पन्न होते हैं न प्रलयकाल में व्यथित होते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्गेऽपि नोपजायन्ते प्रलये न व्यथन्ति च (भ.गी.१४.२) इति॥
 </details>
 </details>
 
@@ -3660,9 +3930,24 @@ are not born at the time of creation and are not hurt at the time of dissolution
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Some maintain that the last two Sūtras constitute a separate adhikaraṇa (head of discussion), meant to prove that the text Mu. Up. II, 2, 10 ('After him the shining one, everything shines; by the light of him all this is lighted'), refers to the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Some are of opinion that the two aphorisms, namely, "Because also of its resemblance to Him (this individual self is not the daharākāśa or the Brahman)" (Ved. Sūt. I. 3. 21) and "The Smṛiti also declares (to the same effect)" (Ved. Sūt. I. 3. 22)—constitute a different adhikaraṇa (or section) by themselves, and have been given (by the Sūtrakāra) for the purpose of establishing that the scriptural passage—"He shining, all this shines after Him, and by His light is all this lighted up" (Kaṭh. Up. V. 15 and Muṇḍ. Up. II. 2. 10)—relates to the Highest Brahman. (Note 557)
+
+> **Note 557:** Śaṅkara has a new adhikaraṇa for Sūtras 21 and 22. (Madhva also starts such an adhikaraṇa). The cha in Sūtra 21 suggests the continuation of the old adhikaraṇa. Śaṅkara tries to solve the difficulty by taking cha to refer to the last line of Kaṭh. Up. V. 15, in addition to the other lines describing the shining 'after Him'. Rāmānuja appears to feel that the word anukṛiti in the Sūtra cannot be made to mean anubhāna without misreading or misunderstanding it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कोई (श्री शंकर) "अनुकृतेस्तस्य च" "अपि स्मर्यते" इन दो सूत्रों को, अन्य प्रकरण की "उसके प्रकाशित होने पर ही सब प्रकाशित होते हैं, उसी से यह सारा जगत प्रकाशित है" इत्यादि श्रुति के परब्रह्मत्व का निर्णायक बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3682,18 +3967,6 @@ Some maintain that the last two Sūtras constitute a separate adhikaraṇa (head
 "साम्यम् उपैति" इत्य् उक्ते केन धर्मिणा साम्यमित्य् अपेक्षा-पूरणार्थं "मम साधर्म्यम् आगताः" इति वचनम् उपात्तम् ।  
 परैः कृतम् अधिकरण-भेदम् अनूद्य दूषयति - **केचिद्** इत्य्-आदिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Some are of opinion that the two aphorisms, namely, "Because also of its resemblance to Him (this individual self is not the daharākāśa or the Brahman)" (Ved. Sūt. I. 3. 21) and "The Smṛiti also declares (to the same effect)" (Ved. Sūt. I. 3. 22)—constitute a different adhikaraṇa (or section) by themselves, and have been given (by the Sūtrakāra) for the purpose of establishing that the scriptural passage—"He shining, all this shines after Him, and by His light is all this lighted up" (Kaṭh. Up. V. 15 and Muṇḍ. Up. II. 2. 10)—relates to the Highest Brahman. (Note 557)
-
-> **Note 557:** Śaṅkara has a new adhikaraṇa for Sūtras 21 and 22. (Madhva also starts such an adhikaraṇa). The cha in Sūtra 21 suggests the continuation of the old adhikaraṇa. Śaṅkara tries to solve the difficulty by taking cha to refer to the last line of Kaṭh. Up. V. 15, in addition to the other lines describing the shining 'after Him'. Rāmānuja appears to feel that the word anukṛiti in the Sūtra cannot be made to mean anubhāna without misreading or misunderstanding it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कोई (श्री शंकर) "अनुकृतेस्तस्य च" "अपि स्मर्यते" इन दो सूत्रों को, अन्य प्रकरण की "उसके प्रकाशित होने पर ही सब प्रकाशित होते हैं, उसी से यह सारा जगत प्रकाशित है" इत्यादि श्रुति के परब्रह्मत्व का निर्णायक बतलाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3703,9 +3976,22 @@ Some are of opinion that the two aphorisms, namely, "Because also of its resembl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is, however, inadmissible, for the reason that with regard to the text quoted no pūrvapaksha can arise, it having been proved under I, 2, 21 ff., and 1,3, 1, ff., that the whole section of which that text forms part is concerned with Brahman; and it further having been shown under I, 1, 24 ff., that Brahman is apprehended under the form of light.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But by means of two adhikaraṇas, namely, the adhikaraṇa beginning with the aphorism, Adṛiśyatvādiguṇako dharmokteḥ (Ved. Sūt. I. 2. 22 to 24), and the adhikaraṇa beginning with the aphorism, Dyubhvādyāyatanaṁ svaśabdāt (Ved. Sūt. I. 3. 1 to 6), that context has been explained to relate to the Highest Brahman; and in the aphorism—"That which is denoted by the word Jyotis (is the Brahman) because there is the mention of (His) feet (in a connected context)" (Ved. Sūt. I. 1. 25)—and in other aphorisms following it, it is made out that the Highest Brahman possesses the form of splendour: therefore, as no previous objection can be appropriately raised (in regard to the passage here), that (position) is untenable.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह बात कुछ जचती नहीं, क्योंकि — "अदृश्यत्वादि", "द्युभ्वाद्यायतन" आदि दोनों अधिकरणों में परब्रह्म विषयक प्रतिपादन किया गया है। "ज्योतिश्चरणाभिधान" इत्यादि में भी परब्रह्म के भारूपता अवगत हो जाती है, इसलिए पुनः उसी विषय को यहाँ भी उठाना अयुक्त है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3723,16 +4009,6 @@ This view is, however, inadmissible, for the reason that with regard to the text
 भारूपत्व-श्रवणात् प्राकृत-ज्योतिष्ट्व-शङ्का-निवृत्त्य्-अर्थम् अधिकरणारम्भो युक्त इत्य्-अत्राह - ज्योतिश् चरणाभिधानाद् इत्यादिष्विति ।  
 एक-प्रकरणस्यानेकाधिकरण-निरूप्यत्वं ह्य् अधिकाशङ्कायां सत्याम् उचितम्, अत्र तद्-अभावाद् अयुक्तम् इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But by means of two adhikaraṇas, namely, the adhikaraṇa beginning with the aphorism, Adṛiśyatvādiguṇako dharmokteḥ (Ved. Sūt. I. 2. 22 to 24), and the adhikaraṇa beginning with the aphorism, Dyubhvādyāyatanaṁ svaśabdāt (Ved. Sūt. I. 3. 1 to 6), that context has been explained to relate to the Highest Brahman; and in the aphorism—"That which is denoted by the word Jyotis (is the Brahman) because there is the mention of (His) feet (in a connected context)" (Ved. Sūt. I. 1. 25)—and in other aphorisms following it, it is made out that the Highest Brahman possesses the form of splendour: therefore, as no previous objection can be appropriately raised (in regard to the passage here), that (position) is untenable.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह बात कुछ जचती नहीं, क्योंकि — "अदृश्यत्वादि", "द्युभ्वाद्यायतन" आदि दोनों अधिकरणों में परब्रह्म विषयक प्रतिपादन किया गया है। "ज्योतिश्चरणाभिधान" इत्यादि में भी परब्रह्म के भारूपता अवगत हो जाती है, इसलिए पुनः उसी विषय को यहाँ भी उठाना अयुक्त है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3742,9 +4018,22 @@ But by means of two adhikaraṇas, namely, the adhikaraṇa beginning with the a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The interpretation moreover does not fit in with the wording of the Sūtras.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, (under such a supposition) there has to be a misinterpretation of the words of the Sūtras (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा सूत्राक्षरों से विपरीत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3810,16 +4099,6 @@ The interpretation moreover does not fit in with the wording of the Sūtras.
 शाण्डिल्य-विद्यायां च "आकाशात्मा" "एष म आत्मान्तर्-हृदये" इत्यादि-वाक्यैर् आकाशवत् सूक्ष्म-स्वच्छ-व्यापि-स्व-रूपस्य हृदि वर्तमानत्वम् उच्यत इत्य् अन्यथा-सिद्धम्;  
 अतो ऽनुपपन्नम् इदम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, (under such a supposition) there has to be a misinterpretation of the words of the Sūtras (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा सूत्राक्षरों से विपरीत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3829,9 +4108,12 @@ Moreover, (under such a supposition) there has to be a misinterpretation of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of the 'small one.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

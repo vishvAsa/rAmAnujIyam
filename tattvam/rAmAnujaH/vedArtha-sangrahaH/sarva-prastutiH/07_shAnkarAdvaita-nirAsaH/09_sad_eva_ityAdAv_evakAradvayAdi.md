@@ -49,6 +49,26 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§33. But in the śruti sad eva somyedam agra āsīd ekam evādvitiyam[^206_158] it is obvious that both emphatical particles sad eva and ekam eva and the emphatical advitiyam deny all homogeneous and heterogeneous differentia- tions exceeding pure being.
+[^206_158]: 158. ChUp. 6, 2, 1
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Objection): But, by the two terms of exclusive emphasis in the phrases, ‘Being alone’ and ‘One only’ and by the expression, ‘Without a second’ all entities other than pure Being both of the same kind as well as of a different kind are repudiated.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+
+त्मने बोधिंचुचुन्नदि. “अनेनजीवेन आत्मना अनुप्रविश्यनामरूपे व्याकरवाणि" “ई जीवुनिद्वारा लोपल प्रवेशिंचि नामरूपमुल कल्पिं तुनुगाक_" अनुवाक्यमुचे शरीरधारियगुजीवुडु - ब्रह्ममुनात्मगा कलिगिनवाडगुटचेतने, तानु नामव्यवहारमुनु पॊंदुचुन्नाडु. (ईविधमुग) 'तत्' ‘त्वम्' अनि सामानाधिकरण्यमु (एकविभ क्त्य न शब्दमुल निर्देशमु)चे व्यवहरिंपबडुचुन्न रॆंडुशब्दमुलकु पर ब्रह्ममे वाच्यार्थमु (मुख्यार्थमु). ई रॆंडुशब्दमुललो 'तत् अनुनदि निखिलजगत्तुकु कारणमैनट्टिदियु, समस्त कल्याणगुणमुलकु आस्पदमैनट्टिदियु, ऎट्टिदोषमुलु, विकारमुलु लेनिदियुनगु पर ब्रह्ममुनु बोधिंचुचुन्नदि. 'त्वम् ' अनु पदमुजीवुनियंदु अंतर्यामिगानुंडि, शरीरविशिष्टुडैन जीवुडे प्रकारमुगा कलिगिन आ परब्रह्ममुने बोधिंचुचुन्नदि. ई विधमुगा प्रवृत्ति निमित्तमुल (व्यवहारकारणमुल) भेदमुनुबट्टि, ऒक्क परब्रह्ममनु अर्थमुंदे 'तत्'-'त्वम्' अनु रॆंडुपदमुलु बोधकमुलुगा प्रवर्तिंचुचु न्नवि. (इट्लु चॆप्पबडिननु) परब्रह्ममुनकुगल निरवद्यत्वमु (ऎट्टिदोषमुलुलेकुंडुट); निर्विकारत्वमु (ऎट्टि विकारमुलकास्पदमु काकुंडुट); समस्त कल्याणगुणमुलकु स्थानमैयुंडुट, जगत्कारण मैयुंडुट अनु धर्ममुलकु ऎट्टि बाधयु लेदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सद् एव सोम्येदम् अग्र आसीद् एकम् एवाद्वितीयम् एवाद्वितीयम् इत्य् अत्र सद् एवैकम् एवेत्य् अवधारणद्वयेनाद्वितीयम् इत्य् अनेन च सन्मात्रातिरेकिसजातीयविजातीयाः सर्वे विशेषा निषिद्धा इति प्रतीयत इति चेन्नैतद् एवम् । 
@@ -103,6 +123,30 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^206_159] This is not true.
+[^206_159]: 159. "This (Universe contained in its cause) was sat at the beginning. "Ś. explains sat as sattämätram. First he had illustrated with an example that the knowledge of one entity (which can have two modes of being, that of cause and that of effect) when having one mode of being, will give rise to the knowledge that it remains that same entity, even though it have another mode of being.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[69]] (kinds of) power is not inconceivable.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): The reply to this is that the matter is not so. That the same substance is the cause in one state and is the effect in another state and that by the understanding of that substance in its causal state, we understand it as existing in another state also owing to the continuity of substance are the principles that are explained to Svetaketu with illustrations.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई वाक्यमुलचे भगवद्रामानुजुलु 'तत्-त्वम्- असि' अनु छांदोग्यवाक्यमुनगल तत्त्वम् अनु रॆंडु पदमुलकु, ऒक्क परब्रह्ममे वाच्यार्थमनि चॆप्पुचुन्नारु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कार्यकारणभावावस्थाद्वयावस्थितस्यैकस्य वस्तुन एकावस्थावस्थितस्य ज्ञानेनावस्थान्तरावस्थितस्यापि वस्त्वैक्येन ज्ञाततां दृष्टान्तेन दर्शयित्वा श्वेतकेतोर् अप्रज्ञातं सर्वस्य ब्रह्मकारणत्वं च वक्तुं सद् एव सोम्येदम् इत्य् आरब्धम् । 
@@ -120,6 +164,32 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+Then, in order to propound that Brahman is the universal cause- which Svetaketu does not yet know he begins sad eva somyedam. In this passage, to be construed idam agre sad evasid, the word agra- denotes[[P207]] a specific time, and idam[^207_160] refers to the phenomenal world.
+[^207_160]: 160. It (idam) is a substance because real being (sat) can be predicated of it.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+the phrase "without a second" denies the existence of any other instrumental cause or agent.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Then the fundamental truth that Brahman is the cause of all, altogether unknown to Svetaketu, is introduced in the words, ‘Being itself, this was in the beginning’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+आ
+ए शब्दमु सहजमुग ऎट्टि बाधयुलेक एयर्थमुनुबोधिंचुनो आ यर्थमे वाच्यार्थमु. शास्त्रीयपरिभाषलो ई वाच्यार्थमुने मुख्या र्थमु, संकेतिकार्थमु, अभिधेयार्थमु अनि अंदुरु. घटमु अनगा कुंड अनुनर्थमु शब्दमु विन्न वॆंटने सहजमुग स्फुरिंचुनदिकसुक वाच्यार्थमु. इट्टियर्थमुनु शब्दमु बोधिंपवलयुनन्न दानियंदॊक
+वेदार्थ संग्रहमु
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -162,6 +232,19 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Of this world denoted by idam he says that it exercises an action, viz, the action of being real, and that it is a really being substance.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+107
+
+सहजश क्ति युंडवलयुनु कनुक, आ शक्तिये अभिध, वाचकत्वमु, मुख्यशक्ति, बोधकत्वमु, वाच्यवाचकभावमु मुन्नगु शब्दमुलचे शास्त्रकारुलचे व्यवहरिंपबडुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 इदंशब्दवाच्यस्य प्रपञ्चस्य सदापत्तिरूपां क्रियां सद्रव्यतां च वदति । 
@@ -200,6 +283,23 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The words ekam eva deny that this was already transformed into a variety of names-and-forms.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It means, ‘This, in the beginning, was Being itself’. The words, ‘In the beginning’ signify a particular period of time, and the term ‘was’ signifies a particular mode of activity consisting of fusion with Being implying that the world has Being as its substantive essence. The words ‘One only’ signify that differentiations of names and forms were non-existent then.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई शक्ति चे बोधिंपबडिनयर्थमु कुदरनप्पुडु, कुदुरुनट्टि वेरॊक यर्थमुनु बोधिंचुटकै 'लक्षण' अनु रॆंडवशक्ति निकूड शास्त्रकारुलं गीकरिंचिनारु. ई क्रिंदि वाक्यप्रयोगमुललोनि भेदमुनु परिशीलिंचि नचो अभिधा--लक्षणाशक्तुल स्वभावभेदमु स्पष्टमगुनु. “गंगलो स्नानमु चेयुचुन्नाडु” अनुचोट 'गंगलो' अनुपदमुनकु 'गंगा प्रवाहमुन' अनि सहजमुग स्फुरिंचुनर्थमु. इक्कड ई यर्थमु बागुगने कुदुरुचुन्नदिकनुक आयायिशब्दमुलु तम सहज शक्तियगु “अभिधद्वारमुवने अर्थमुलनु बोधिंचुचुन्नवि. कनुक इच्चट शब्दमुलचे बोधिंपबडिन यर्थमुलु वाच्यार्थमुलु लेक मुख्या र्थमुलु अनि व्यवहरिंपबडुनु. “गंगलो गॊल्लपल्लियुन्नदि" अनि वेरॊक प्रयोगमुन्नदि. इच्चटकूड 'गंगलो' अनु पदमुनकु 'गंगा प्रवाहमुन' अनु मुख्यर्थमु मुंदु स्फुरिंचुचुन्नदि. कानि प्रवाहमुन गॊल्ल पल्लि युंडुट कुदरदुकदा! कनुक वाच्यार्थ
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकम् एवेति चास्य नानानामरूपविकारप्रहाणम् ।  
@@ -236,6 +336,26 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 तथा बहुत्वावस्थाविशिष्ट इस प्रपञ्च का कार्यत्व व्यक्त होता है ।  
 इस कार्यकारणभाव को व्यक्त करने के लिये ही "एकमेव" कहा गया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^207_161] When this has been declared, it is set forth that the world has a material cause which is sat.
+[^207_161]: 161. It was not yet manifested as a plurality but abode in a single mass.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+When these ideas are clearly laid down, it becomes manifest that the world has ‘Being’ as its material cause.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुनकु (सहजमुग स्फुरिंचुनर्थमुनकु) बाध (कुदुरुबाटु लेकुं डुट) कलदु. *कनुक* इक्कड ‘गंगलो' अनु पदमुनकु 'प्रवाह मुन' अनुनर्थमुनु विडिचि 'गंग ऒड्डुन' अनि वेरॊकयर्थमुनु चॆप्पिकॊन्नप्पुडु, वाक्यमुयॊक्क अर्थमु कुदुरुनु.
+इट्टि. रॆंडव यर्थमुनु बोधिंचुटकु पदमुलकु सहजशक्ति पनिकिरादु कनुक वेरॊक शक्ति नि अंगीकरिंपवलसियुन्नदि. इट्टि रॆंडवशक्तिये "लक्षण" लेक
+क्तिनि अमुख्यशक्ति, उपचारमु इत्यादि पारिभाषिक पदमुलचे शास्त्रकारुलु व्यवहरिंचुचुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -304,6 +424,29 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+The fact that the omniscient Brahman is a material cause for something else does not contradict His omnipotence for even in the view that He is associated with something different from Himself as its operator, He remains essentially different from everything else.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is only because Brahman is omnipotent that some Vedio passages first declare Him to be the to be the material cause and then state that He is also the instrumental cause or agent as this Sruti does. Other Vedic passages, having first admitted Brahman's being the instrumental cause, ask how he could (at the same time) be the material cause and the like.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In other cases of causation, the material cause requires an efficient cause other than itself. But in this case of cosmic causation the omniscient Brahman, being unique, transcendent and being distinguished from everything else, there is no contradiction involved in its being omnipotent. The words ‘without a second’ affirm the absence of another intelligent cause. This wholly follows from the omnipotence of Brahman. Some texts state first that Brahman is the material cause and then add that the efficient cause is also Brahman itself.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+“तत्त्वमसी’ अनुचोट मुख्यशक्ति चेतने अर्थमु कुदुरुननि भगव
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यत्रोपादानकारणस्य स्वव्यतिरिक्ताधिष्ठात्रपेक्षादर्शनेऽपि सर्वविलक्षणत्वादस्य सर्वज्ञस्य ब्रह्मणः सर्वशक्तियोगो न विरुद्ध इत्यद्वितीयपदमधिष्ठात्रन्तरं निवारयति - सर्वशक्तियुक्तत्वाद् एव ब्रह्मणः । 
@@ -344,6 +487,24 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>Van Buitenen</summary>
+
+Therefore the word advitiyam negates, on the ground of Brahman's omnipotence, the existence of a separate operator.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+To this class of texts belongs the present passage.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+108
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 काश्चन श्रुतयः प्रथमम् उपादानकारणत्वं प्रतिपाद्य निमित्तकारणम् अपि तद् एवेति प्रतिपादयन्ति - यथेयं श्रुतिः । 
@@ -373,6 +534,31 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+There are a number of śrutis, like ours, which first declare that Brahman is the material cause and afterwards that He is also the operative cause. Other śrutis first admit that Brahman is the operative cause and then raise the question: if Brahman is different from everything else, then how can He be the material cause, etc, as well? - and then, by reasoning from Brahman's omnipotence, solve the apparent contradiction and assert that the same Brahman is the material cause and all subsidiary causes as well.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+They answer (the question) by saying that, owing to his possession of all forms of power, Brahman can be the material cause and also other accessory aids (required for the production of the effect). (Consider) this text "O Sages.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Other texts begin with the statement that Brahman is the efficient cause and then raise the question as to how it can be the material cause also and develop the answer that Brahman, being omnipotent, can be the material cause also and all other accessory causes as well.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+द्रामानुजमतमुकागा, इच्चट तत्-त्वम् अनु रॆंडुपदमुलकु लक्षणाशक्ति नंगीकरिंचि यर्थमुचॆप्पवलयुननि यद्वैतवादुलु चॆप्पु दुरु. 'तत्त्वमसि'यनु वाक्यमु मूडुविधमुलैन संबंधमुलनु बट्टि अखंडमैन यर्थमु बोधिंचुचुन्नदनि वारियभिप्रायमु. ई संबंधत्रयमेदियनगा- पदमुलकु सामानाधिकरण्यमु, पदार्थमु लकु-विशेषणविशेष्यभावमु, पदार्थ- प्रत्यगात्मलकु लक्ष्यलक्षकभावमु. ई विषयमे सुरेश्वराचार्युलु नैष्कर्म्यसिद्धिलोनि यी क्रिंदि श्लोकमु स्पष्टपरचुचुन्नदि.
+
+'सानूनाधिकरण्यंच विशेषण विशेष्यता ।
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्याश् च श्रुतयो ब्रह्मणो निमित्तकारणत्वम् अनुज्ञायास्यैवोपादानतादि कथम् इति परिचोद्य, सर्वशक्तियुक्तत्वाद् उपादानकारणं तदितराशेषोपकरणं च ब्रह्मैवेति परिहरन्ति 
@@ -398,6 +584,31 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+In the śruti kim svid vanam ka u sa vṛkṣa āsīd yato dyāvāpṛthivī nistatakṣur manīṣino manasă prechated u tad yad adhyatisthad bhuvanāni dhārayan[^207_162] it is first imagined that, if Brahman be the material cause, this would contradict our inference from general observation : [^207_163] but subsequently this seeming contradiction is solved by Brahman's categorical difference from everything else in existence: brahma vanam brahma sa vṛkṣa āsīd yato nistatakṣur manīṣino manasā vibravimi vaḥ brahmadhyatiṣṭhad bhuvanäni dharayan.
+[^207_162]: 162. TaittBr. 2, 8, 9, 6 "What was the wood, or which was the tree, out of which they fashioned heaven and earth? Ask this with your minds, O wise, that which super- vises and supports the worlds." In this śruti, it is assumed, the material cause (vana-, vrksa-) is distinguished from the operative cause or adhisthätṛ (sc. tad yad adhyatiṣṭhat); I have translated accordingly.
+[^207_163]: 163. sāmānyato drstam "knowledge by inference from general observations explained by Vatsyayana (Bhasya ad NS. 1, 1, 5) vrajyapurvakam anyatra dṛṣṭasyan- yatra darśanam iti/tatha cadityayasya / tasmad asty apratyakṣapy adityasya vrajyeti / "We see an object in another place than we saw it in before when it has moved; so we conclude the same for the sun (though we have not seen it move); so, albeit unper- ceived, we know that the sun moves." Similarly, it is observed generally, that no material cause is simultaneously the operative cause as well, so that we might be led to infer the same for Brahman. But since Brahman is categorically different from every- thing else (sarvavilaksana-), this general observation has no validity as to Him.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+, with what trees did He build up the sky and the earth? Where was the forest from which the trees were brought? Does it not support the world and remain as its controller? Is it this question that you ask?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The following passage (Rig. 10:6:13:4) is an instance in point: ‘What was the wood, what was the tree, from which they shaped the heaven and earth?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+लक्ष्यलक्षण संबंधः पदार्थवत्यगात्मनाम् ' अनि.
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -491,6 +702,30 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^207_164][[P208]] To resume.
+[^207_164]: 164. TaittBr. 2, 8, 9, 6: "Brahman is the wood, and Br, is the tree, out of which they fashioned heaven and earth: I tell you with the mind, O wise, that it is Brahman that supervises and supports the worlds". (cf. supra note 162).
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Brahman is the forest. Brahman is the tree (timber) for the construction of the sky and the earth. I tell you, in reply, that He supports the world and controls it. " Here having raised a possible cbjection from what is commonly seen, the objection is removed on the ground of Brahman's being different from all else.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+You wise ones, search in your minds; where on fie stood, supporting the worlds? Brahman was the wood, Brahman the tree from which they shaped heaven and earth; you, wise ones, I tell you, he stood on Brahman, supporting the worlds’. The oneness of the material and efficient cause is questioned on the ground of the common conception of causation and is supported in answer, on the ground of the uniqueness and uncommon power of Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+अद्वैतमतमु ननुसरिंचि - तत्-त्वम् ' अनु रॆंडु पदमुल लोनु 'तत्' अनु पदमु सर्वज्ञत्वादुलतो कूडिन चैतन्यमुनु बोधिंचुचुन्नदि. 'त्वम् ' अनु पदमु अंतःकरणादि विशिष्टमुनु बोधिंचुचुन्नदि. ई रॆंडुनु ऒक्कटेननुट कुदरदु कनुक सर्वज्ञ त्वादि धर्ममुल विडचि केवल चैतन्यरूपार्थमे 'लक्षणाशक्ति' द्वार मुन चॆप्पबडुचुन्नदि. अनगा निच्चटि तत्-त्वम् पदमुलु तमतम यर्थमुललोनि कॊंत भागमुनु विडचि कॊंत यर्थमुने लक्षणद्वारा बोधिंचुचुन्नवि. कनुक दीनिनि भागलक्षण लेक जहदजहल्लक्षणयनि वारु व्यवहरिंचिरि, ई विषयमु मुंदुमुंदु मरिकॊंत विव
+</details>
+
 <details><summary>मूलम्</summary>
 
 इति सामान्यतो दृष्टेन विरोधम् आशङ्क्य ब्रह्मणः सर्वविलक्षणत्वेन परिहार उक्तः । 
@@ -520,6 +755,29 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+In the passage under discussion the words agra, etc, show therefore that there are a number of differentiations in Brahman Him- self. There is no word to be found in it that voices a negation of differen- tiations such as you are pleased to assume.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So also in the passage, "This, my dear, existed only as sat," many attributes or particular features (Viseshas) like 'at first' are indicated.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Therefore in the very statement, ‘Being alone, this was in the beginning (Chan. 6:2:1)’ several differentiations are affirmed in relation to Brahman by phrases like ‘in the beginning’. There is not a single word whatever which negates distinctions as you desire.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+रिंपबडगलदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतः सद् एव सोम्येदम् अग्र आसीद् इत्य् अत्राप्य् अग्र इत्याद्यनेकविशेषा ब्रह्मणः प्रतिपादिताः । 
@@ -543,6 +801,30 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+On the contrary the existence of a time-differentiation shows clearly that Brahman is the cause and the world his effect: asit denotes a specific action;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+There is not a single word expressive of denial of attributes, which Advaitins favour.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘In the beginning’ implies the existence of a specific time. ‘Was’ implies a specific mode of action.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+इच्चट तत्-त्वम् पदमुलु रॆंडुनु ऒके यर्थमुनु बोधिंचु चुन्नवि कनुक सामानाधिकरण्यमु मुख्यमुगने कुदुरुननि भगव द्रामानुज मतमु. मरि-ऒके यर्थमुकल रॆंडु शब्दमुलनु वॆंट वॆंटने ऒके वाक्यमुन कलिपि प्रयोगिंचिनचो पुनरुक्ति दोषमु कल्गुनु गदाः अनियन्नचो प्रवृत्ति निमित्त भेदमुचे रॆंडु पदमुलॊकि यर्ल
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 भवदभिमतविशेषनिषेधवाची को ऽपि शब्दो न दृश्यते । 
@@ -562,6 +844,29 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 इस वाक्य में "अग्र" शब्द से  
 कालविशेष का सद्भाव  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+then there are His modes of being the material as well as the operative cause of the world;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+On the other hand, to explain the causal relation between Brahman and the world, the Srutis indicate thousands of attributes (or particular features), unknown before, like the existense of a particular time, as in the *Ashtaka II, Prasna VIII, Anuvaka VII, Pan. VIII.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The attribute of being the material cause and the attribute of being the efficient cause are also ascribed to Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुनु बोधिंचुट कुदुरुननि यॆरुगवलॆनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -585,6 +890,29 @@ title = "०९ \"सद् एव\" इत्यादाव् एवकार
 <details><summary>नीलमेघः</summary>
 
 प्रतिपादित हुआ है । "एकमेव " शब्द से ब्रह्म को जगत् का उपादानकारण कहा गया है। इससे ब्रह्म में जगदुपादानत्वरूप विशेष सिद्ध होता है । "अद्वितीयम्" शब्द से ब्रह्म को निमित्तकारण कहा गया है। इससे ब्रह्म में जगन्निमित्तत्व नामक विशेष सिद्ध होता है । जगत् के विषय में उपादानकारण और निमित्तकारण में भेद का निराकरण करके उसी ब्रह्म का सर्वशक्तित्वनामक विशेष कहा गया है । इस प्रकार अज्ञात अनेक विशेष बताये गये हैं । इससे सिद्ध होता है कि यह वाक्य सविशेष ब्रह्म का प्रतिपादन करने के लिये ही प्रवृत्त है ।
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+then again His quality of omnipotence as proved by the denial of difference between material and operative: thus differentiations, unsuspected before, are ex- pounded by thousands!
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[9]] [[70]] words 'at first,' a specific kind of action as in the word "was", Brahman's being both the material cause and the instrumental cause and so also, by the answer to the objection that the instrumental cause is (usually) different from the material cause, Brahman's possession of omnipotence.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The denial of the dualism of material and efficient causes brings in the all-accomplishing power of Brahman — Thus differentiations are posited in thousands, which are not matters of previous knowledge.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+109
 </details>
 
 <details><summary>मूलम्</summary>

@@ -10695,8 +10695,6 @@ a la ciudad que **no fue construida** por nadie.
 
 <details><summary>परकाल-यतिः - सार-प्रकाशिका-सङ्ग्रहः (यान्त्रिक-पाठः)</summary>
 
-।  
-॥  
 इति श्रीसारप्रकाशिकासङ्गहे निर्याणाधिकारो विंशः
 </details>
 

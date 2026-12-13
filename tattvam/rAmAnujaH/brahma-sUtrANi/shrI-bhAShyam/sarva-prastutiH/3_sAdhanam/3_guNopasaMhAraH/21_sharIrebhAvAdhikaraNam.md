@@ -17,9 +17,26 @@ title = "२१ शरीरेभावाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 51\. Some, on account of the existence of a Self within a body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA XXI: ŚARĪREBHĀVĀDHIKARAṆA**
+
+**Sūtra 51. Eka ātmanaśśarīre bhāvāt (405)**
+
+Some are of opinion (that the individual self as associated with the qualities of being the agent of action etc., has to be meditated upon), because the self is of that character in the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**२१. शरीरेभावाधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,20 +53,6 @@ title = "२१ शरीरेभावाधिकरणम्"
 
 ॥ एक आत्मनः शरीरे भावात् ॥ 51 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA XXI: ŚARĪREBHĀVĀDHIKARAṆA**
-
-**Sūtra 51. Eka ātmanaśśarīre bhāvāt (405)**
-
-Some are of opinion (that the individual self as associated with the qualities of being the agent of action etc., has to be meditated upon), because the self is of that character in the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**२१. शरीरेभावाधिकरणम्**
-</details>
 </details>
 
 ## विचारणीयविषयोपस्थापनम्
@@ -65,9 +68,24 @@ Some are of opinion (that the individual self as associated with the qualities o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In all meditations on the highest Self the nature of the meditating subject has to be ascertained no less than the nature of the object of meditation and of the mode of meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under the aphorism, "Accordingly, this exposition and question (in the context here) relate only to the three" (Ved. Sūt. I. 4. 6), it has been established that in all the meditations relating to the Supreme Being, as is the case with the essential nature of the meditation and of the object of worship, so also in regard to the meditating (individual self), its essential nature has to be known. (Note 1165)
+
+> **Note 1165:** The interpretation of Ved. Sūt. (I. 4. 6) here seems to be as set out in V.D. and V.S. In the Śrībhāshya, the three are declared to be "the means of attainment, the object of attainment and the attainer" (Vol. II, pp. 208-9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी परविद्याओं में उपास्य और उपासनाओं के स्वरूप की तरह उपासक के स्वरूप को भी ज्ञातव्य कहा गया है। "त्रयाणामेव चैवमुपन्यासः प्रश्नश्च" सूत्र से यही मत स्थिर होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -91,18 +109,6 @@ In all meditations on the highest Self the nature of the meditating subject has 
 तत्र सर्व-विद्यासु भगवत एवोपास्यत्वम् उक्तम्, तथा प्रत्यग्-आत्माऽप्य् अनुसन्धेय इति सङ्गतिः **सर्वास्व्** इत्यादिना सूचिता ।  
 "त्रयाणाम्" इत्यादि-सूत्रे **त्रयाणाम्** इति पदम् उपायोपेयोपेतृ-परं व्याख्यातं भाष्ये, दीप-सारयोर् उपास्योपासकोपासन-परं व्याख्यातम्; एतद्-अभिप्रायेणाह – **सर्वास्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under the aphorism, "Accordingly, this exposition and question (in the context here) relate only to the three" (Ved. Sūt. I. 4. 6), it has been established that in all the meditations relating to the Supreme Being, as is the case with the essential nature of the meditation and of the object of worship, so also in regard to the meditating (individual self), its essential nature has to be known. (Note 1165)
-
-> **Note 1165:** The interpretation of Ved. Sūt. (I. 4. 6) here seems to be as set out in V.D. and V.S. In the Śrībhāshya, the three are declared to be "the means of attainment, the object of attainment and the attainer" (Vol. II, pp. 208-9).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी परविद्याओं में उपास्य और उपासनाओं के स्वरूप की तरह उपासक के स्वरूप को भी ज्ञातव्य कहा गया है। "त्रयाणामेव चैवमुपन्यासः प्रश्नश्च" सूत्र से यही मत स्थिर होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -115,6 +121,19 @@ Under the aphorism, "Accordingly, this exposition and question (in the context h
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Later on, he (i.e., the Sūtrakāra) says under the aphorism, "But they (i.e., the Jābālas) worship the Lord as the self, and they (i.e., the scriptures) make us comprehend (it as such)" (Ved. Sūt. IV. 1. 3), that the meditation on the individual self has to be made as having the Supreme Self for its self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आत्मेति तूपगच्छन्ति ग्राहयन्ति च" सूत्र में भी इस जीवात्मा के परमात्मात्मक होने के चिन्तन का विधान बतलायेंगे।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -131,16 +150,6 @@ Under the aphorism, "Accordingly, this exposition and question (in the context h
 सिद्धान्ते प्रत्यग्-आत्मन उपास्य-कोटि-निक्षेपस्य वक्ष्यमाणत्वात् तद्-उपयोगित्वेनाह – **वक्ष्यति च** इति ।  
 सूत्र-द्वयोक्तार्थोपजीवनेनेदम् अधिकरणं प्रवर्तत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Later on, he (i.e., the Sūtrakāra) says under the aphorism, "But they (i.e., the Jābālas) worship the Lord as the self, and they (i.e., the scriptures) make us comprehend (it as such)" (Ved. Sūt. IV. 1. 3), that the meditation on the individual self has to be made as having the Supreme Self for its self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आत्मेति तूपगच्छन्ति ग्राहयन्ति च" सूत्र में भी इस जीवात्मा के परमात्मात्मक होने के चिन्तन का विधान बतलायेंगे।
-</details>
 </details>
 
 ## विचारौपयिकः संशयः
@@ -153,9 +162,22 @@ Later on, he (i.e., the Sūtrakāra) says under the aphorism, "But they (i.e., t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question then arises whether the meditating Self is to be viewed as the knowing, doing, and enjoying Self, subject to transmigration; or as that Self which Prajāpati describes (Cḥ. Up. VIII, 1), viz. a Self free from all sin and imperfection.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked whether this individual self has to be meditated upon as the agent of action, the enjoyer, the knower and one capable of movement both here and in the next world, or whether he is to be meditated upon as having the essential nature which consists of the qualities of being free from sin etc., which are given in the passage attributed to Prajāpati (in Chhānd. Up. VIII. 7).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि यह जीवात्मा ज्ञाता-कर्त्ता-भोक्ता तथा इहलोक-परलोक-संचारक्षम रूप से अनुसंधेय है अथवा प्रजापति वाक्य में उल्लिखित निष्पापता आदि गुणों के स्वरूप वाला है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -171,16 +193,6 @@ The question then arises whether the meditating Self is to be viewed as the know
 परमात्म-मात्र-परत्वे यथोपासन-प्राप्ति-वचनस्य पर-विषयत्वात् ज्ञातृत्वादि-मात्राकारेण प्रत्यग्-आत्मा ऽनुसन्धेयः;  
 जीव-शरीरक-परमात्म-परत्वे **यथा-क्रतुर्** इति श्रुतेर् विशेषण-भूत-जीवांश-विषयत्वस्यापि सम्भवात् अपहत-पाप्मत्वाद्याकारो ऽनुसन्धेयः स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked whether this individual self has to be meditated upon as the agent of action, the enjoyer, the knower and one capable of movement both here and in the next world, or whether he is to be meditated upon as having the essential nature which consists of the qualities of being free from sin etc., which are given in the passage attributed to Prajāpati (in Chhānd. Up. VIII. 7).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि यह जीवात्मा ज्ञाता-कर्त्ता-भोक्ता तथा इहलोक-परलोक-संचारक्षम रूप से अनुसंधेय है अथवा प्रजापति वाक्य में उल्लिखित निष्पापता आदि गुणों के स्वरूप वाला है?
-</details>
 </details>
 
 ## सहेतुकः पूर्वः पक्षः
@@ -192,17 +204,14 @@ It may be asked whether this individual self has to be meditated upon as the age
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Some hold the former view,
 </details>
 
-<details><summary>मूलम्</summary>
-
-किं युक्तम्? ज्ञातृत्वाद्याकारमात्र इत्येके मन्यन्ते ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What is it that is properly arrived at by reasoning? Some are of opinion that he is (to be meditated upon as) merely of the form of the knower etc.
 </details>
@@ -210,6 +219,12 @@ What is it that is properly arrived at by reasoning? Some are of opinion that he
 <details><summary>ललित-कृष्णः</summary>
 
 इस पर एक का कथन है कि—ज्ञातृत्वादि विशिष्ट आकार मात्र ही यहाँ विवक्षित है;
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किं युक्तम्? ज्ञातृत्वाद्याकारमात्र इत्येके मन्यन्ते ॥
 </details>
 </details>
 
@@ -222,9 +237,22 @@ What is it that is properly arrived at by reasoning? Some are of opinion that he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 on the ground that the meditating Self is within a body. For as long as the Self dwells within a body, it is a knower, doer, enjoyer, and so on, and it can bring about the result of its meditation only as viewed under that aspect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because this self, who is the meditator, exists in the body; that is, the self who exists in the body has that very form; and because also by such meditation itself its fruit appropriately results.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि—उपासक के शरीर में उसकी सत्ता रहती है, शरीर में वर्तमान उसका वैसा ही रूप होता है और उतने ही चिन्तन से उसके फल की सिद्धि उपपन्न हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -241,16 +269,6 @@ on the ground that the meditating Self is within a body. For as long as the Self
 
 शरीर-स्थस्य रूपं तादृशम् अस्तु, ततः किं तथा ऽनुसन्धानस्येत्य् अत्राह – **तावतैव** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because this self, who is the meditator, exists in the body; that is, the self who exists in the body has that very form; and because also by such meditation itself its fruit appropriately results.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि—उपासक के शरीर में उसकी सत्ता रहती है, शरीर में वर्तमान उसका वैसा ही रूप होता है और उतने ही चिन्तन से उसके फल की सिद्धि उपपन्न हो जाती है।
-</details>
 </details>
 
 ## उक्तार्थे काम्यकर्मानुष्ठातृदृष्टान्तीकरणम्
@@ -266,9 +284,22 @@ Why? Because this self, who is the meditator, exists in the body; that is, the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A person who, desirous of the heavenly world or a similar result, enters on some sacrificial action may, after he has reached that result, possess characteristics different from those of a knowing, doing, and enjoying subject, but those characteristics cannot be attributed to him as long as he is in the state of having to bring about the means of accomplishing those ends; in the latter state he must be viewed as an ordinary agent, and there it would be of no use to view him as something different. And the same holds equally good with regard to a person engaged in meditation.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, as regards those who are qualified to do ritualistic works and who are desirous of the fruit of Svarga etc., whatever form they have at the time of the enjoyment of the fruit over and above the quality of knowership etc., that same form has to be meditated upon at the time of practising the means; because by so much only such practice of the means and its result are arrived at, and because also there is no use in meditating upon what is different from that. Not being distinct therefrom here also, the case is very similar thereto.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कर्मानुष्ठान के अधिकारी और स्वर्गफलाभिलाषी हैं, फलानुभव काल में ज्ञातृत्व आदि से भिन्न उनका जैसा स्वरूप होता है, साधनानुष्ठान काल में वैसे स्वरूप का चिन्तन आवश्यक नहीं है। क्योंकि—उतने ही चिन्तन द्वारा जब उनका साधनानुष्ठान और उसका फल संपन्न हो जाता है तो अतिरिक्त चिन्तन का कोई प्रयोजन ही नहीं रह जाता, वैसे ही यहाँ भी स्थिति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -279,16 +310,6 @@ A person who, desirous of the heavenly world or a similar result, enters on some
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 फल-सिद्ध्य्-उपपत्तिं दर्शयति – **न ही**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, as regards those who are qualified to do ritualistic works and who are desirous of the fruit of Svarga etc., whatever form they have at the time of the enjoyment of the fruit over and above the quality of knowership etc., that same form has to be meditated upon at the time of practising the means; because by so much only such practice of the means and its result are arrived at, and because also there is no use in meditating upon what is different from that. Not being distinct therefrom here also, the case is very similar thereto.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कर्मानुष्ठान के अधिकारी और स्वर्गफलाभिलाषी हैं, फलानुभव काल में ज्ञातृत्व आदि से भिन्न उनका जैसा स्वरूप होता है, साधनानुष्ठान काल में वैसे स्वरूप का चिन्तन आवश्यक नहीं है। क्योंकि—उतने ही चिन्तन द्वारा जब उनका साधनानुष्ठान और उसका फल संपन्न हो जाता है तो अतिरिक्त चिन्तन का कोई प्रयोजन ही नहीं रह जाता, वैसे ही यहाँ भी स्थिति है।
 </details>
 </details>
 
@@ -305,9 +326,22 @@ Indeed, as regards those who are qualified to do ritualistic works and who are d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, the text 'as the thought of a man is in this world, so he will be when he has departed this life' (_Kh._ Up. III, 14, 1) _does_ declare a difference (between the agent engaged in sacrificial action, and the meditating subject), and from this it follows that the meditating Self is to be conceived as having a nature free from all evil, and so on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that there is the specific statement: "Just as a person's worship is in this world, so also after death will he be in the next" (Chhānd. Up. III. 14. 1); hence the form which is free from sin etc. should alone be meditated upon.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब प्रश्न होता है कि—"साधक इस लोक में जैसी उपासना करता है, मरणोपरान्त वैसी ही अवस्था प्राप्त करता है" इत्यादि विशेष वचन से तो यही ज्ञात होता है कि निष्पापता आदि विशिष्ट आकार का ही चिन्तन करना चाहिए;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -319,16 +353,6 @@ But, an objection is raised, the text 'as the thought of a man is in this world,
 
 तावता फल-सिद्ध्य्-अनुपपत्ति-मुखेन चोदयति – **ननु च** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that there is the specific statement: "Just as a person's worship is in this world, so also after death will he be in the next" (Chhānd. Up. III. 14. 1); hence the form which is free from sin etc. should alone be meditated upon.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब प्रश्न होता है कि—"साधक इस लोक में जैसी उपासना करता है, मरणोपरान्त वैसी ही अवस्था प्राप्त करता है" इत्यादि विशेष वचन से तो यही ज्ञात होता है कि निष्पापता आदि विशिष्ट आकार का ही चिन्तन करना चाहिए;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -338,9 +362,22 @@ It may, however, be said that there is the specific statement: "Just as a person
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Not so, the Pūrvapakshin replies; for the clause, 'howsoever they meditate on him,' proves that that text refers to the equality of the object meditated upon (not of the meditating subject).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it is not so, because that (statement) deals with the object of meditation, as stated in the passage: "In whatsoever manner he meditates upon Him..." (Mudgala Upanishad, 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सो बात नहीं है, "उसे जैसे-जैसे भजते हैं" इत्यादि में वह उपास्य विषयक है, उपासक विषयक नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -351,16 +388,6 @@ Not so, the Pūrvapakshin replies; for the clause, 'howsoever they meditate on h
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 विषय-व्यवस्थया परिहरति – **नैवम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it is not so, because that (statement) deals with the object of meditation, as stated in the passage: "In whatsoever manner he meditates upon Him..." (Mudgala Upanishad, 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सो बात नहीं है, "उसे जैसे-जैसे भजते हैं" इत्यादि में वह उपास्य विषयक है, उपासक विषयक नहीं।
 </details>
 </details>
 
@@ -375,11 +402,28 @@ But it is not so, because that (statement) deals with the object of meditation, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the next Sūtra replies.
 
 52\. But this is not so, (but rather) difference; since it is of the being of that; as in the case of intuition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we give the reply as follows:
+
+**Sūtra 52. Vyatirekastadbhāvabhāvitvānna tūpalabdhivat (406)**
+
+It is not so; what is different (from the bound self) (has to be meditated upon); because it is that form (of the released self who is free from sin etc.) which is to come to pass; as is the case with (the) knowledge (i.e., meditation relating to the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस मत पर सूत्रकार सिद्धान्त प्रस्तुत करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -400,20 +444,6 @@ To this the next Sūtra replies.
 
 ॥ **व्यतिरेकस् तद्-भाव-भावित्वात् न तूपलब्धिवत्** ॥ 52 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we give the reply as follows:
-
-**Sūtra 52. Vyatirekastadbhāvabhāvitvānna tūpalabdhivat (406)**
-
-It is not so; what is different (from the bound self) (has to be meditated upon); because it is that form (of the released self who is free from sin etc.) which is to come to pass; as is the case with (the) knowledge (i.e., meditation relating to the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस मत पर सूत्रकार सिद्धान्त प्रस्तुत करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -424,9 +454,22 @@ It is not so; what is different (from the bound self) (has to be meditated upon)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is not true that the meditating subject must be conceived as having the ordinary characteristics of knowing, acting, &c.;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This, however, cannot be, that the form associated with the knowership etc. alone has to be meditated upon.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बात उक्त प्रकार की नहीं है कि ज्ञातृत्व आदि आकार का ही चिन्तन करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -438,16 +481,6 @@ It is not true that the meditating subject must be conceived as having the ordin
 
 **न त्व् एतद् अस्ति — यत् ज्ञातृत्वाद्याकार** ... ... तावन्-मात्रम् एव तत्रापेक्षितम् इति न किञ्चिद् अपहीनम् ॥ 52 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This, however, cannot be, that the form associated with the knowership etc. alone has to be meditated upon.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बात उक्त प्रकार की नहीं है कि ज्ञातृत्व आदि आकार का ही चिन्तन करना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,17 +491,14 @@ This, however, cannot be, that the form associated with the knowership etc. alon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it rather possesses those characteristic properties – freedom from evil, and so on – which distinguish the state of Release from the Saṁsāra state.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्यात्मनस्संसारदशायाः मोक्षदशायां यो व्यतिरेकः, सोऽपहतपाप्मत्वादिकोऽनुसन्धेयः; 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Whatever is the difference, as regards this individual self, in the condition of final release from the condition of saṁsāra, that (state of difference), marked by the qualities of being free from sin etc., has to be meditated upon.
 </details>
@@ -476,6 +506,12 @@ Whatever is the difference, as regards this individual self, in the condition of
 <details><summary>ललित-कृष्णः</summary>
 
 इस जीव का संसार दशा से मोक्ष दशा का जो भेद है वह अनुसंधेय निष्पापता आदि विशिष्ट आकार से ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्यात्मनस्संसारदशायाः मोक्षदशायां यो व्यतिरेकः, सोऽपहतपाप्मत्वादिकोऽनुसन्धेयः; 
 </details>
 </details>
 
@@ -487,9 +523,22 @@ Whatever is the difference, as regards this individual self, in the condition of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 At the time of meditation the Self of the devotee is of exactly the same nature as the released Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Whatever is its form in the condition of final release, the self having that same form has to be meditated upon at the time of meditation; this is the meaning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् इसका मोक्ष दशा का जैसा रूप है, वैसे ही रूप का उपासना के समय आत्मा में अनुसंधान करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -507,16 +556,6 @@ At the time of meditation the Self of the devotee is of exactly the same nature 
 
 **व्यतिरेक** इत्य् उक्ते धर्म-मात्रस्यानुसन्धेयत्व-शङ्का-निवृत्त्य्-अर्थम् आह – **अस्य मोक्ष-दशायाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Whatever is its form in the condition of final release, the self having that same form has to be meditated upon at the time of meditation; this is the meaning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् इसका मोक्ष दशा का जैसा रूप है, वैसे ही रूप का उपासना के समय आत्मा में अनुसंधान करना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -526,9 +565,22 @@ Whatever is its form in the condition of final release, the self having that sam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'For it is of the being of that,' i.e. it attains the nature of that – as proved by the texts,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because it is that form which is to come to pass"; that is, because the form of that released self is attained.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस रूप की प्राप्ति के लिए तद्भावभावित होना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -540,16 +592,6 @@ Whatever is its form in the condition of final release, the self having that sam
 
 **तद्-भाव-भावित्वात् तद्-रूपापत्तेर्** इति – अपहत-पाप्मत्वादि-रूपापत्तेः, तथा ऽनुसन्धान-सद्-भाव-भावित्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because it is that form which is to come to pass"; that is, because the form of that released self is attained.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस रूप की प्राप्ति के लिए तद्भावभावित होना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -559,17 +601,14 @@ Why? "Because it is that form which is to come to pass"; that is, because the fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'as the thought of a man is in this world, so he will be when he has departed,'
 </details>
 
-<details><summary>मूलम्</summary>
-
-**यथाक्रतुरस्मिन् लोके पुरुषो भवति तथेतः प्रेत्य भवति** (छा.३.१४.१)  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the passages, "Just as a man's worship is in this world, so also after death will he be in the next" (Chhānd. Up. III. 14. 1)
 </details>
@@ -580,6 +619,12 @@ In the passages, "Just as a man's worship is in this world, so also after death 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**यथाक्रतुरस्मिन् लोके पुरुषो भवति तथेतः प्रेत्य भवति** (छा.३.१४.१)  
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **तं यथा-यथोपासते तथैव भवति** (मुद्गल.उप.३.१) 
@@ -587,17 +632,14 @@ In the passages, "Just as a man's worship is in this world, so also after death 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'howsoever he meditate on him, such he becomes himself.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-**तं यथायथोपासते तथैव भवति** (मुद्गल.उप.३.१) 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and "In whatsoever manner he meditates upon Him, he becomes that same thing" (Mudgala Upanishad 3), the attainment is, indeed, declared to be suited to the meditation.
 </details>
@@ -605,6 +647,12 @@ and "In whatsoever manner he meditates upon Him, he becomes that same thing" (Mu
 <details><summary>ललित-कृष्णः</summary>
 
 "उसको जैसे-जैसे भजता है वैसा ही होता है" इन वाक्यों में उपासनानुसार ही फलावाप्ति बतलाई गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**तं यथायथोपासते तथैव भवति** (मुद्गल.उप.३.१) 
 </details>
 </details>
 
@@ -630,9 +678,22 @@ and "In whatsoever manner he meditates upon Him, he becomes that same thing" (Mu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be maintained that these texts refer only to meditation on the highest Self (without declaring anything as to the personal Self of the devotee); for the personal Self constitutes the body of Brahman which is the object of meditation, and hence itself falls under the category of object of meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not, moreover, proper to say that this relates only to the essential nature of the Supreme Being, because, as forming the body of the Supreme Self who is the object of meditation, even the individual self is included among the things which are the objects of meditation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा नहीं कह सकते कि यह वाक्य परमात्म विषयक ही है। जीवात्मा, उपास्य परमात्मा का शरीर ही तो है इसलिए उसे भी उपास्य श्रेणी के अंदर ही समझना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -643,16 +704,6 @@ Nor can it be maintained that these texts refer only to meditation on the highes
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **न च** इत्यादि – यथोपासन-फल-श्रुतिर् न विशेष्य-मात्र-विषया, अपि तु विशिष्ट-विषयेत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not, moreover, proper to say that this relates only to the essential nature of the Supreme Being, because, as forming the body of the Supreme Self who is the object of meditation, even the individual self is included among the things which are the objects of meditation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा नहीं कह सकते कि यह वाक्य परमात्म विषयक ही है। जीवात्मा, उपास्य परमात्मा का शरीर ही तो है इसलिए उसे भी उपास्य श्रेणी के अंदर ही समझना चाहिए।
 </details>
 </details>
 
@@ -665,9 +716,22 @@ It is not, moreover, proper to say that this relates only to the essential natur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The character of such meditation, therefore, is that it is a meditation on the highest Self as having for its body the individual Self, distinguished by freedom from evil and the other qualities mentioned in the teaching of Prajāpati.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, what is said is this: the object of attainment of the meditation upon the Supreme Self—who has as His body the individual self possessed of the qualities of being free from sin etc., which are declared in the teaching of Prajāpati—is of that very same form.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि प्रजापतिवाक्य में उल्लेख्य निष्पापता आदि गुणों वाले जीवात्मा के शरीरी परमात्मा की उपासना का, वैसा (निष्पापता आदि गुणों वाला) ही रूप प्राप्य बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -687,16 +751,6 @@ The character of such meditation, therefore, is that it is a meditation on the h
 तस्माद् ब्रह्म-गुणानाम् इव शुद्ध-स्व-रूपस्यापि ब्रह्म-विशेषणत्वात् तद् अनुसन्धेयम् इत्य् अर्थः ।  
 **तं यथा यथोपासते** इत्य् अत्र तच्-छब्दो विशिष्ट-विषय इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, what is said is this: the object of attainment of the meditation upon the Supreme Self—who has as His body the individual self possessed of the qualities of being free from sin etc., which are declared in the teaching of Prajāpati—is of that very same form.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि प्रजापतिवाक्य में उल्लेख्य निष्पापता आदि गुणों वाले जीवात्मा के शरीरी परमात्मा की उपासना का, वैसा (निष्पापता आदि गुणों वाला) ही रूप प्राप्य बतलाया गया है।
-</details>
 </details>
 
 ## प्राप्याकारस्यैवाऽनुसन्धेयता
@@ -712,6 +766,19 @@ Therefore, what is said is this: the object of attainment of the meditation upon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this very reason, it is stated thus: "As is my meditation, so indeed will I become after departing this world" (?)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए "मैं यहाँ जैसा संकल्प वाला हूँ परलोक में वैसे ही रूप का होऊँगा" इत्यादि कहा गया।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत एव एवं क्रतुर्हामुं लोकं प्रेत्याभिसम्भवितास्मि (अग्निरहस्यं) इत्युच्यते। 
@@ -726,16 +793,6 @@ Therefore, what is said is this: the object of attainment of the meditation upon
 
 **अत एव** इति – प्राप्याकारस्यानुसन्धेयत्वाद् एव हि प्राप्य-चिन्तनम् उच्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this very reason, it is stated thus: "As is my meditation, so indeed will I become after departing this world" (?)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए "मैं यहाँ जैसा संकल्प वाला हूँ परलोक में वैसे ही रूप का होऊँगा" इत्यादि कहा गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -745,17 +802,14 @@ For this very reason, it is stated thus: "As is my meditation, so indeed will I 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And hence the individual Self is, in such meditation, to be conceived (not as the ordinary Self, but) under that form which it has to attain (i.e. the pure form which belongs to it in the state of Release).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्मात्प्रत्यगात्मा प्राप्याकार एवानुसन्धेयः। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the individual self has to be meditated upon in that form which has to be attained. (Note 1166)
 
@@ -765,6 +819,12 @@ Therefore, the individual self has to be meditated upon in that form which has t
 <details><summary>ललित-कृष्णः</summary>
 
 इस श्रुति से ज्ञात होता है कि—जीवात्मा का प्राप्य आकार ही अनुसंधेय है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात्प्रत्यगात्मा प्राप्याकार एवानुसन्धेयः। 
 </details>
 </details>
 
@@ -782,9 +842,22 @@ Therefore, the individual self has to be meditated upon in that form which has t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'As in the case of intuition'--i.e. as in the case of intuition of Brahman. As the intuition of Brahman has for its object the essential nature of Brahman, so the intuition of the individual soul also has for its object its permanent essential nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As is the case with knowledge", that is, with the knowledge relating to the Brahman. For instance, even as the knowledge relating to the Brahman is enjoined as having for its content the essential nature of the Brahman as He is, similarly the knowledge relating to the individual self has for its content the essential nature of the individual self as it is: this is the meaning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि ब्रह्मोपलब्धि, ब्रह्मस्वरूपविषया होने पर ही यथार्थ रूप से संभव है, वैसे ही आत्मोपलब्धि भी, आत्मस्वरूपविषया होने पर ही यथार्थ हो सकती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -812,16 +885,6 @@ Therefore, the individual self has to be meditated upon in that form which has t
 सम्भूत्य्-उपासने विनाशोपासने चास्तित्वम् उभयोर् आकार इत्य् अपि दुरुक्तम्, जीव-ब्रह्म-तादात्म्य-ज्ञानस्य जड-जीव-तादात्म्यानुसन्धानस्य च वैषम्याभावात्, असाधारणाकारानुसन्धाने हि वैषम्य-सिद्धिः, सत्ता च सर्व-साधारणी, सद् अस्मीत्य् अनुसन्धाने च शास्त्र-वैयर्थ्यम्, न ह्य् असद् अस्मीति कश्चिद् आत्मानं जानाति, असाधारणाकारानुसन्धाने च भेद एवानुसंहितः स्यात् न तु तादात्म्यम्; असाधारणाकार-प्रतिपन्नयोर् जीव-परयोः साधारणाकारानुसन्धानम् एव तादात्म्य-प्रतिपत्तिर् इति चेत् तर्हि खण्डो मुण्डो गौर् इतिवद् एक-जातीयत्वम् एवानुसंहितं स्यात्, ततश् च तादात्म्य-विधान-वैयर्थ्यम्, न हि साधारणाकार-विधुरं किञ्चिद् द्रव्यम् अस्ति ।  
 **"अस्तीत्य् एवोपलब्धव्यः"** इति श्रुतिस् तु जन्मादि-भाव-विकार-राहित्य-विषया, न सन्-मात्रं ब्रह्मेत्य्-एवं-परा; अतो यथा-भाष्यम् एवाधिकरणं युक्तम् ॥ 52 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As is the case with knowledge", that is, with the knowledge relating to the Brahman. For instance, even as the knowledge relating to the Brahman is enjoined as having for its content the essential nature of the Brahman as He is, similarly the knowledge relating to the individual self has for its content the essential nature of the individual self as it is: this is the meaning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि ब्रह्मोपलब्धि, ब्रह्मस्वरूपविषया होने पर ही यथार्थ रूप से संभव है, वैसे ही आत्मोपलब्धि भी, आत्मस्वरूपविषया होने पर ही यथार्थ हो सकती है।
-</details>
 </details>
 
 ## काम्यानुष्ठातुः दृष्टान्तत्वस्य वैषम्यम्
@@ -834,9 +897,22 @@ Therefore, the individual self has to be meditated upon in that form which has t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of sacrificial works the conception of the true nature of the Self forms an auxiliary factor. An injunction such as 'Let him who is desirous of the heavenly world sacrifice,' enjoins the performance of the sacrifice to the end of a certain result being reached;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In connection with rituals, the meditation on the essential nature of the self is a subsidiary to rituals. Indeed, it is the very performance of the ritual that is given in the commandment, "One who is desirous of Svarga should perform the sacrifice": and it incites to (the seeking for) the fruit.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्मानुष्ठान में आत्मचिंतन कर्म का ही एक अंग है, "स्वर्ग की कामना से यज्ञ करना चाहिए" इत्यादि में शुद्ध कर्मानुष्ठान ही फलोत्पादन में विहित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -848,16 +924,6 @@ In the case of sacrificial works the conception of the true nature of the Self f
 
 पूर्व-पक्षोक्त-दृष्टान्तस्य वैषम्यम् आह – **कर्मसु** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In connection with rituals, the meditation on the essential nature of the self is a subsidiary to rituals. Indeed, it is the very performance of the ritual that is given in the commandment, "One who is desirous of Svarga should perform the sacrifice": and it incites to (the seeking for) the fruit.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्मानुष्ठान में आत्मचिंतन कर्म का ही एक अंग है, "स्वर्ग की कामना से यज्ञ करना चाहिए" इत्यादि में शुद्ध कर्मानुष्ठान ही फलोत्पादन में विहित है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -868,9 +934,22 @@ In connection with rituals, the meditation on the essential nature of the self i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while the conception of the Self as possessing characteristics such as being a knowing subject, and so on – which are separate from the body – has the function of proving its qualification for works meant to effect results which will come about at some future time. So much only (i.e. the mere cognition of the Self as something different from the body) is required for works (as distinguished from meditations).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The knowledge of the self as having the form marked by the qualities of being the knower etc., which are different from the body, is intended to produce the qualification required for the performance of works which are the means for realising the fruit that will come into existence at a later time: thus much is required in that connection, and therefore there is nothing here that is left out.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देहातिरिक्त ज्ञातृत्वादिविशिष्ट आत्मा की जो अनुभूति होती है, वह कालान्तर में होने वाले फल के उपाय स्वरूप कर्माधिकार की द्योतिका मात्र होती है, वहीं इसकी अपेक्षा रहती है, अतः कुछ भी अपहीन नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -882,16 +961,6 @@ while the conception of the Self as possessing characteristics such as being a k
 
 वैधत्वावैधत्वे वैषम्यम् इत्य् अर्थः ॥ 52 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The knowledge of the self as having the form marked by the qualities of being the knower etc., which are different from the body, is intended to produce the qualification required for the performance of works which are the means for realising the fruit that will come into existence at a later time: thus much is required in that connection, and therefore there is nothing here that is left out.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देहातिरिक्त ज्ञातृत्वादिविशिष्ट आत्मा की जो अनुभूति होती है, वह कालान्तर में होने वाले फल के उपाय स्वरूप कर्माधिकार की द्योतिका मात्र होती है, वहीं इसकी अपेक्षा रहती है, अतः कुछ भी अपहीन नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -901,9 +970,12 @@ The knowledge of the self as having the form marked by the qualities of being th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'being in the body.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

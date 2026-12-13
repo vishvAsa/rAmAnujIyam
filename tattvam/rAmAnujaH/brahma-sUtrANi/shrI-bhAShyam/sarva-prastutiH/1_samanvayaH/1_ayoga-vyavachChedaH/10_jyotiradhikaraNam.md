@@ -21,17 +21,14 @@ title = "१० ज्योतिरधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The subsequent Sūtras up to the end of the Pāda demonstrate that the being which the texts refer to as 'Light or 'Indra' --terms which in ordinary language are applied to certain other well-known beings --, and which is represented as possessing some one or other supremely exalted quality that is invariably connected with world-creative power, is no other than the highest Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतः परं जगत्कारणत्वव्याप्तेन येनकेनापि निरतिशयोत्कृष्टगुणेन जुष्टं ज्योतिरिन्द्रादिशब्दैरर्थान्तरप्रसिद्धैरप्यभिधीयमानं परं ब्रह्मैवेत्यभिधीयते – ज्योतिश्चरणाभिधानात् इत्यादिना
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA X.**
 
@@ -46,6 +43,12 @@ Hereafter, by means of the aphorism-"That which is denoted by the word Jyotis (i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतः परं जगत्कारणत्वव्याप्तेन येनकेनापि निरतिशयोत्कृष्टगुणेन जुष्टं ज्योतिरिन्द्रादिशब्दैरर्थान्तरप्रसिद्धैरप्यभिधीयमानं परं ब्रह्मैवेत्यभिधीयते – ज्योतिश्चरणाभिधानात् इत्यादिना
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २५. +++(ब्रह्म)+++ ज्योतिश् चरणाभिधानात् ॥ १-१-२५ ॥
@@ -53,21 +56,24 @@ Hereafter, by means of the aphorism-"That which is denoted by the word Jyotis (i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 25\. The light (is Brahman), on account of the mention of feet.
 </details>
 
-<details><summary>मूलम्</summary>
-
-२५. ज्योतिश्चरणाभिधानात् ॥ १-१-२५ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 25. Jyotischaraṇābhidhānāt.**
 
 That which is denoted by the word Jyotis (is the Brahman), because there is the mention of (His) feet (in a connected context).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+२५. ज्योतिश्चरणाभिधानात् ॥ १-१-२५ ॥
 </details>
 </details>
 
@@ -87,9 +93,17 @@ That which is denoted by the word Jyotis (is the Brahman), because there is the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Cḥāndogya. (III, 13, 7), 'Now that light which shines above this heaven, higher than everything, in the highest worlds beyond which there are no other worlds, that is the same light which is within man.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is revealed in the Chhāndogya to this effect:-"Now that Light which shines beyond this Highest Heaven, beyond all the things in the universe, beyond the whole universe, in the highest worlds than which there are no higher worlds, that is that same Light indeed which is within this person." [Chhānd. Up. III. 13. 7.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -109,11 +123,6 @@ We read in the Cḥāndogya. (III, 13, 7), 'Now that light which shines above th
 इति योजनासंभवात् पूर्व-पक्षोत्थानम् ।  
 आदित्यो हित ऊर्ध्व लोकेष्व् अपि रश्मिद्वारा दीप्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is revealed in the Chhāndogya to this effect:-"Now that Light which shines beyond this Highest Heaven, beyond all the things in the universe, beyond the whole universe, in the highest worlds than which there are no higher worlds, that is that same Light indeed which is within this person." [Chhānd. Up. III. 13. 7.].
-</details>
 </details>
 
 ### संशयः
@@ -131,9 +140,22 @@ It is revealed in the Chhāndogya to this effect:-"Now that Light which shines b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here a doubt arises, viz. whether the brightly shining thing here called 'light' is the well-known light of the sun and so on, viewed as a causal universal principle (Brahman); or the all-knowing, &c., highest Person of infinite splendour, who is different in nature from all sentient and non-sentient beings, and is the highest cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here there arises the doubt whether that thing which is denoted by the word Jyotis (or Light), which is associated with unsurpassable brilliance and forms that same well known light which belongs to the sun-god and others,-(whether that) is the Brahman that forms the cause of the world; or whether that (thing) is the Highest Person, who is altogether distinct from the aggregate of intelligent and non-intelligent things, who is the highest cause, who has unlimited splendour, who is omniscient and wills the truth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छांदोग्य का प्रवचन है कि- "द्य लोक, विश्व, तथा उत्तमाधम समस्त लोकों के ऊपर जो ज्योति प्रकाशित हो रही है वह पुरुषों की अन्तःस्थ ज्योति ही है। ' इस प्रसंग पर संशय होता है कि- क्या उक्त ज्योति शब्द से निर्दिष्ट अतिशय दीप्ति अर्थवाली प्रसिद्ध सूर्य आदि की ज्योति ही कारण ब्रह्म है अथवा समस्त जडचेतन वस्तुओं से विलक्षण सभी के कारण अमित दीप्तिमान सर्वज्ञसत्यसंकल्प पुरुषोत्तम ज्योति- नाम से अभिहित हैं ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -207,16 +229,6 @@ It is revealed in the Chhāndogya to this effect:-"Now that Light which shines b
 
 इति हि श्रूयते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here there arises the doubt whether that thing which is denoted by the word Jyotis (or Light), which is associated with unsurpassable brilliance and forms that same well known light which belongs to the sun-god and others,-(whether that) is the Brahman that forms the cause of the world; or whether that (thing) is the Highest Person, who is altogether distinct from the aggregate of intelligent and non-intelligent things, who is the highest cause, who has unlimited splendour, who is omniscient and wills the truth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छांदोग्य का प्रवचन है कि- "द्य लोक, विश्व, तथा उत्तमाधम समस्त लोकों के ऊपर जो ज्योति प्रकाशित हो रही है वह पुरुषों की अन्तःस्थ ज्योति ही है। ' इस प्रसंग पर संशय होता है कि- क्या उक्त ज्योति शब्द से निर्दिष्ट अतिशय दीप्ति अर्थवाली प्रसिद्ध सूर्य आदि की ज्योति ही कारण ब्रह्म है अथवा समस्त जडचेतन वस्तुओं से विलक्षण सभी के कारण अमित दीप्तिमान सर्वज्ञसत्यसंकल्प पुरुषोत्तम ज्योति- नाम से अभिहित हैं ?
-</details>
 </details>
 
 ## परं-ब्रह्म-लिङ्गाभावः?
@@ -243,9 +255,17 @@ Here there arises the doubt whether that thing which is denoted by the word Jyot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The Pūrvapakshin maintains that the reference is to ordinary light.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त दोनों में कौन समीचीन है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -258,11 +278,6 @@ Here there arises the doubt whether that thing which is denoted by the word Jyot
 प्रसिद्धम् एव ज्योतिर् इति ।
 
 आदित्यादौ ज्योतिश्-शब्दस्य प्रसिद्धत्वाद् इति भावः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त दोनों में कौन समीचीन है ?
 </details>
 </details>
 
@@ -279,9 +294,24 @@ Here there arises the doubt whether that thing which is denoted by the word Jyot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, the passage does not mention a particular characteristic attribute which can belong to the highest Self only – while such attributes _were_ met with in the texts referring to Ether and Breath --, and as thus there is no opening for a recognition of the highest Self, and as at the same time the text identifies 'light' with the intestinal heat of living beings, we conclude that the text represents the well-known ordinary light as Brahman, the cause of the world – which is possible as causal agency is connected with extreme light and heat.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps thought right to hold that it is the ordinarily well known light itself (which is denoted by the word Jyotis). Why? Because, although it (viz. Jyotis) is described as if it were an already well known thing, there are not found mentioned in the passage in which it occurs any such characteristics as are invariably associated with the Highest Self, in the same way in which (they are seen to be so associated) with (what is denoted by) Ākāśa, Prāna, and other such words; and it is not, in consequence, possible to derive (from that context) any knowledge which leads to the recognition of the Highest Person (therein) and because also that (Jyotis itself) is taught to be the same as the digestive heat in the stomach. The ordinarily well known light itself has (thus) to be the Brahman that forms the cause of the world; for, there is associated with it (also) that unsurpassable splendour which is invariably concomitant withi what constitutes the cause (of the world).
+
+If it be so held, we state in reply-"That which is denoted by the word Jyotis (is the Brahman), because there is the mention of (His) feet (in a connected context)." [Ved. Sut. I. 1. 25.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(पूर्वण्क्ष) प्रसिद्ध ज्योति ही कारण ब्रह्म हो सकती है क्योंकि - प्रसिद्ध की तरह निर्देश होते हुए भी आकाश और प्राण की तरह उक्त वाक्य में, परमात्म ग्राहक कोई निर्देश नहीं किया गया है तथा ज्योति की परमात्म विषयक कोई प्रत्यभिज्ञा भी नहीं की गई है। उदरस्थ ज्योति से प्रसिद्ध ज्योति का ऐक्य भी बतलाया है। जिससे ज्ञात होता है कि- प्रसिद्ध ज्योति हो कारण ब्रह्म है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -308,18 +338,6 @@ For, he says, the passage does not mention a particular characteristic attribute
 विद्यानुकूल-सकल-फल-प्रदत्वात् परमात्मन उपपद्यते ।  
 एवम् एतेषां हेतूनाम् अधिकरणान्तर-परिहार्यत्वादमी पूर्व-पक्षे ऽनादृताः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps thought right to hold that it is the ordinarily well known light itself (which is denoted by the word Jyotis). Why? Because, although it (viz. Jyotis) is described as if it were an already well known thing, there are not found mentioned in the passage in which it occurs any such characteristics as are invariably associated with the Highest Self, in the same way in which (they are seen to be so associated) with (what is denoted by) Ākāśa, Prāna, and other such words; and it is not, in consequence, possible to derive (from that context) any knowledge which leads to the recognition of the Highest Person (therein) and because also that (Jyotis itself) is taught to be the same as the digestive heat in the stomach. The ordinarily well known light itself has (thus) to be the Brahman that forms the cause of the world; for, there is associated with it (also) that unsurpassable splendour which is invariably concomitant withi what constitutes the cause (of the world).
-
-If it be so held, we state in reply-"That which is denoted by the word Jyotis (is the Brahman), because there is the mention of (His) feet (in a connected context)." [Ved. Sut. I. 1. 25.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(पूर्वण्क्ष) प्रसिद्ध ज्योति ही कारण ब्रह्म हो सकती है क्योंकि - प्रसिद्ध की तरह निर्देश होते हुए भी आकाश और प्राण की तरह उक्त वाक्य में, परमात्म ग्राहक कोई निर्देश नहीं किया गया है तथा ज्योति की परमात्म विषयक कोई प्रत्यभिज्ञा भी नहीं की गई है। उदरस्थ ज्योति से प्रसिद्ध ज्योति का ऐक्य भी बतलाया है। जिससे ज्ञात होता है कि- प्रसिद्ध ज्योति हो कारण ब्रह्म है।
-</details>
 </details>
 
 ## त्रिपाद् दिवि
@@ -336,9 +354,17 @@ If it be so held, we state in reply-"That which is denoted by the word Jyotis (i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This primā facie view the Sūtra sets aside. The light which the text states to be connected with heaven and possessing supreme splendour can be the highest Person only,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That 'Light', which is described as being related to the Highest Heaven and is associated with unsurpassable splendour, is the Highest Person Himself.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -530,11 +556,6 @@ If it be so held, we state in reply-"That which is denoted by the word Jyotis (i
 भगवद्-अनुभव-मात्र-परैश् च नित्य-सिद्धैः, मुक्तैश्चात्मभिर् वा संभवति ।  
 एवञ्चास्य दिवीति व्यतिरेक-निर्देशो ऽमृतत्वं च मुख्यं भवतीति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That 'Light', which is described as being related to the Highest Heaven and is associated with unsurpassable splendour, is the Highest Person Himself.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -550,17 +571,14 @@ That 'Light', which is described as being related to the Highest Heaven and is a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since a preceding passage in the same section --' All the beings are one foot of it, three feet are the Immortal in heaven' --refers to all beings as being a foot of that same being which is connected with heaven.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुतः पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि (छां.३.१२.६) इत्यस्यैव द्युसम्बन्धिनश्चरणत्वेन सर्वभूताभिधानात्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Because, in the passage-" All beings make up His one foot; His three immortal feet are in the Highest Heaven."—[Chhānd. Up. III. 12. 6.], all beings are declared to form the foot of this same entity who is in relation with the Highest Heaven.
 </details>
@@ -568,6 +586,12 @@ Why? Because, in the passage-" All beings make up His one foot; His three immort
 <details><summary>ललित-कृष्णः</summary>
 
 सिद्धान्त -- इस पर मेरा मत यह है कि द्युलोक से संबद्ध अतिशय दीप्तिमती ज्योति परब्रह्म ही है, क्योंकि - " समस्त भूत समुदाय उसका एक पाद है तथा उससे तीन पाद द्युलोक में स्थित हैं" इस वाक्य में समस्त भूत समुदाय को द्य संबंध विशिष्ट उक्त ज्योति के चरण रूप से कहा गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः पादोऽस्य सर्वा भूतानि त्रिपादस्यामृतं दिवि (छां.३.१२.६) इत्यस्यैव द्युसम्बन्धिनश्चरणत्वेन सर्वभूताभिधानात्॥
 </details>
 </details>
 
@@ -583,9 +607,17 @@ Why? Because, in the passage-" All beings make up His one foot; His three immort
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although the passage, 'That light which shines above,' &c., does not mention a special attribute of the highest Person,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि- "इस द्युलोक के ऊपर जो ज्योति प्रकाशित हो रही है" इस वाक्य में यद्यपि परंपुरुष का ग्राहक कोई लिंग (चिन्ह) नहीं है, फिर भी पूर्व वाक्य में द्यु संबंधी जिस परंपुरुष का निर्देश है, उसी से इस वाक्य की उल्लेख्य ज्योति विशिष्ट का संबंध समन्वय प्रतीत होता है, इस ज्योति से उदरस्थ ज्योति की जो एकता बतलाई गई वह भी इसी तथ्य की पुष्टि करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -619,11 +651,6 @@ Although the passage, 'That light which shines above,' &c., does not mention a s
 इत्य्-अत्र  
 तद् एतच्छब्दौ तद् आत्मक-ज्योतिर्-विषयौ, तद् आत्मकत्वेन प्रकृतत्वाद् इति भावः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि- "इस द्युलोक के ऊपर जो ज्योति प्रकाशित हो रही है" इस वाक्य में यद्यपि परंपुरुष का ग्राहक कोई लिंग (चिन्ह) नहीं है, फिर भी पूर्व वाक्य में द्यु संबंधी जिस परंपुरुष का निर्देश है, उसी से इस वाक्य की उल्लेख्य ज्योति विशिष्ट का संबंध समन्वय प्रतीत होता है, इस ज्योति से उदरस्थ ज्योति की जो एकता बतलाई गई वह भी इसी तथ्य की पुष्टि करती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -637,19 +664,22 @@ Although the passage, 'That light which shines above,' &c., does not mention a s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 yet the passage previously quoted refers to the highest Person as connected with heaven, and we therefore recognise that Person as the light connected with heaven, mentioned in the subsequent passage.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:- In the passage-"That Light which is beyond the Highest Heaven, &c."—[Chhānd. Up. III. 13.7.], the peculiar characteristics of the Highest Person are certainly not mentioned; nevertheless, it is recognised that, since the Highest Person is mentioned in a former passage (in the same context) as being related to the Highest Heaven, this Light also which is related to that Highest Heaven is that Person Himself.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथापि पूर्ववाक्ये द्युसम्बन्धितया परमपुरुषस्य निर्देशादिदमपि द्युसम्बन्धिज्योतिस्स एवेति प्रत्यभिज्ञायत इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:- In the passage-"That Light which is beyond the Highest Heaven, &c."—[Chhānd. Up. III. 13.7.], the peculiar characteristics of the Highest Person are certainly not mentioned; nevertheless, it is recognised that, since the Highest Person is mentioned in a former passage (in the same context) as being related to the Highest Heaven, this Light also which is related to that Highest Heaven is that Person Himself.
 </details>
 </details>
 
@@ -664,9 +694,22 @@ What is said is this:- In the passage-"That Light which is beyond the Highest He
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor does the identification, made in a clause of the text, of light with the intestinal heat give rise to any difficulty; for that clause is meant to enjoin meditation on the highest Brahman in the form of intestinal heat, such meditation having a special result of its own.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And in the teaching that that (Jyotis) is one with the digestive heat of the stomach, there is nothing wrong; because it (viz. that teaching) is a commandment enjoining the continued meditation of that (Highest Person) in the form of that (digestive heat) for the purpose of attaining the fruition of a desired result.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+फल विशेष की प्राप्ति के लिए ही उदरस्थ ज्योति की एकता बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -677,16 +720,6 @@ Nor does the identification, made in a clause of the text, of light with the int
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 "अन्नादो वसुदानः", "चतुर्-विधा भजन्ते माम्", "सकल-फल-प्रदो हि विष्णुः" इत्यादि-श्रुति-स्मृति-वशात् सकल-फल-प्रदस्य परमात्मनश् चक्षुष्यत्वादि-विद्यानुगुण-फल-हेतुत्वम् अत्र युक्तमित्य् अभिप्रायेणाह न कश्चिद् दोष इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And in the teaching that that (Jyotis) is one with the digestive heat of the stomach, there is nothing wrong; because it (viz. that teaching) is a commandment enjoining the continued meditation of that (Highest Person) in the form of that (digestive heat) for the purpose of attaining the fruition of a desired result.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-फल विशेष की प्राप्ति के लिए ही उदरस्थ ज्योति की एकता बतलाई गई है।
 </details>
 </details>
 
@@ -703,9 +736,24 @@ And in the teaching that that (Jyotis) is one with the digestive heat of the sto
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the Lord himself declares that he constitutes the Self of the intestinal fire, 'Becoming the Vaiśvānara-fire I abide in the body of living creatures' (Bha. Gī. XV, 14).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that the digestive heat of the stomach has the character of that (Highest Person) is declared by the Lord Himself in the passage-"Becoming the vaisvanara,409 I dwell in the bodies of all living beings." [B. G. XV. 14.].
+
+> **Note 409:** This is an epithet of Agni or Fire. Here, this word denotes the digestive heat of the stomach in accordance with the scriptural passage-"This Fire which is within man and by which food is digested-that is the laisvinara." Bṛih. Up. V. 9. 1,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उदरस्थ ज्योति की ब्रह्मा त्मकता स्वयं भगवान ने ही बतलाई है - "मैं ही प्राणियों में जाठराग्नि के रूप में स्थित हूँ। "
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -721,18 +769,6 @@ Moreover, the Lord himself declares that he constitutes the Self of the intestin
 अतस्मिस्तद्-दृष्टि-रूपताश्रयणं परोक्तमयुक्तम् इति भावः ।  
 द्युसंबन्धिविषयस्य पूर्व-वाक्यस्य परमात्म-परत्वमाक्षिष्य समाधते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that the digestive heat of the stomach has the character of that (Highest Person) is declared by the Lord Himself in the passage-"Becoming the vaisvanara,409 I dwell in the bodies of all living beings." [B. G. XV. 14.].
-
-> **Note 409:** This is an epithet of Agni or Fire. Here, this word denotes the digestive heat of the stomach in accordance with the scriptural passage-"This Fire which is within man and by which food is digested-that is the laisvinara." Bṛih. Up. V. 9. 1,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उदरस्थ ज्योति की ब्रह्मा त्मकता स्वयं भगवान ने ही बतलाई है - "मैं ही प्राणियों में जाठराग्नि के रूप में स्थित हूँ। "
-</details>
 </details>
 
 ## गायत्र्य्-उक्तिः
@@ -744,9 +780,19 @@ And that the digestive heat of the stomach has the character of that (Highest Pe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. If it be objected that (Brahman is) not (denoted) on account of the metre being denoted; (we reply) not so, because thus the direction of the mind (on Brahman) is declared; for thus it is seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 26. Chhandobhidhānānneti chenna tathā chetorpaṇanigamāt tathā hi darśanam.**
+
+torpaṇanigamat tathāhidarsanam. If it be said that, on account of the metre (known as the gayatri) being mentioned (in the context, the Light or Jyotis described above is) not (the Brahman), it is not (right to say) so; because the teaching (here) relates to the concentration of the mind (on the Brahman) conceived as that same (gayatri): indeed the scripture declares it accordingly.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -757,13 +803,6 @@ And that the digestive heat of the stomach has the character of that (Highest Pe
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 छन्दोभिधानान्नेति चेन्न तथा चेतोर्पणनिगमात् तथा हि दर्शनम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 26. Chhandobhidhānānneti chenna tathā chetorpaṇanigamāt tathā hi darśanam.**
-
-torpaṇanigamat tathāhidarsanam. If it be said that, on account of the metre (known as the gayatri) being mentioned (in the context, the Light or Jyotis described above is) not (the Brahman), it is not (right to say) so; because the teaching (here) relates to the concentration of the mind (on the Brahman) conceived as that same (gayatri): indeed the scripture declares it accordingly.
 </details>
 </details>
 
@@ -791,9 +830,19 @@ torpaṇanigamat tathāhidarsanam. If it be said that, on account of the metre (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The previous section at first refers to the metre called Gāyatrī, 'The Gāyatrī indeed is everything' (III, 12, 1), and then introduces – with the words 'this is also declared by a _Rik_ verse' --the verse, 'Such is the greatness of it (viz. the Gāyatrī),' &c. Now, as this verse also refers to the metre, there is not any reference to the highest Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In a former passage (in the same context), the metre known as the gayatri is mentioned in the statement-"The Gayatri indeed is all this."—[Chhānd. Up. III. 12. 1.]; and this Rik verse also, which is then quoted after the statement "Therefore this same (Gayatri known as the Brahman) is also declared in a Rik410 verse."—[Chhānd. Up. III. 12. 5.] to the effect-" Such is His greatness." [Chhānd. Up. III. 12. 6.], relates to (that) metre: hence, here (i.e. in the passage under discussion) there is no mention of the Highest Person.
+
+> **Note 410:** Vide R. V. X. 90. 3.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -809,13 +858,6 @@ The previous section at first refers to the metre called Gāyatrī, 'The Gāyatr
 
 छन्दोभिधानं नेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In a former passage (in the same context), the metre known as the gayatri is mentioned in the statement-"The Gayatri indeed is all this."—[Chhānd. Up. III. 12. 1.]; and this Rik verse also, which is then quoted after the statement "Therefore this same (Gayatri known as the Brahman) is also declared in a Rik410 verse."—[Chhānd. Up. III. 12. 5.] to the effect-" Such is His greatness." [Chhānd. Up. III. 12. 6.], relates to (that) metre: hence, here (i.e. in the passage under discussion) there is no mention of the Highest Person.
-
-> **Note 410:** Vide R. V. X. 90. 3.
-</details>
 </details>
 
 ### दृष्टि-विधिः
@@ -830,9 +872,22 @@ In a former passage (in the same context), the metre known as the gayatri is men
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --To this objection the second part of the Sūtra replies. The word 'Gāyatrī' does not here denote the metre only, since this cannot possibly be the Self of all; but the text declares the application of the idea of Gāyatrī to Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, (it is replied that) it cannot be (right to maintain) So,-"Because the teaching (here) relates to the concentration of the mind (on the Brahman) cónceived as that same (gayatri)." Here it is not merely the metre (gayatri) that is denoted by the word Gayatri; because it is impossible for what is merely a metre to form the Self of all. But on the other hand, it is taught here that the mind as concentrated on the gayatri is to be applied to the Brahman Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त ज्योति प्रसंग के पूर्ववर्ती वाक्य में "गायत्री ही ये सारा जगत है" गायत्री छंद का उल्लेख करके - "इसे ही मंत्र कहते है" यह समस्त उसी की महिमा है" इत्यादि में गायत्री मंत्र का ही उल्लेख है इसलिए उक्त प्रसंग परमपुरुष का अभिधायक नहीं है; ऐसा कथन असंगत है। उक्त प्रसंग में वस्तुतः चित्त समर्पण की विधि का उल्लेख है। यहाँ "गायत्री" शब्द केवल छंद के अर्थ में ही प्रयुक्त हो सो बात नहीं है, अपितु गायत्री से ब्रह्म अर्थ भी अभिप्रेत है, उसी में चित्त समर्पण का उपदेश दिया गया हैं, अर्थात् फलविशेष की प्राप्ति के लिए, ब्रह्म का ही गायत्री की तरह चिन्तन करने का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -850,16 +905,6 @@ In a former passage (in the same context), the metre known as the gayatri is men
 पूर्व-सूत्रे चरणाभिधानाद् इति स्व-पक्ष-साधकतया कण्ठोक्तस्य  
 हेतोः पूर्व-पक्षे ऽनुपपत्तिः सूत्र-काराभिप्रेतेति भावः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, (it is replied that) it cannot be (right to maintain) So,-"Because the teaching (here) relates to the concentration of the mind (on the Brahman) cónceived as that same (gayatri)." Here it is not merely the metre (gayatri) that is denoted by the word Gayatri; because it is impossible for what is merely a metre to form the Self of all. But on the other hand, it is taught here that the mind as concentrated on the gayatri is to be applied to the Brahman Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त ज्योति प्रसंग के पूर्ववर्ती वाक्य में "गायत्री ही ये सारा जगत है" गायत्री छंद का उल्लेख करके - "इसे ही मंत्र कहते है" यह समस्त उसी की महिमा है" इत्यादि में गायत्री मंत्र का ही उल्लेख है इसलिए उक्त प्रसंग परमपुरुष का अभिधायक नहीं है; ऐसा कथन असंगत है। उक्त प्रसंग में वस्तुतः चित्त समर्पण की विधि का उल्लेख है। यहाँ "गायत्री" शब्द केवल छंद के अर्थ में ही प्रयुक्त हो सो बात नहीं है, अपितु गायत्री से ब्रह्म अर्थ भी अभिप्रेत है, उसी में चित्त समर्पण का उपदेश दिया गया हैं, अर्थात् फलविशेष की प्राप्ति के लिए, ब्रह्म का ही गायत्री की तरह चिन्तन करने का उपदेश दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -870,19 +915,22 @@ If it be so held, (it is replied that) it cannot be (right to maintain) So,-"Bec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. teaches, to the end of a certain result being obtained, meditation on Brahman in so far as similar to Gāyatrī.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning isthat, for the purpose of attaining the fruition of the desired result, it is taught in relation to the Brahman that He is to be continuously conceived and meditated upon as being similar to the gayatri.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मणि गायत्रीसादृश्यानुसन्धानं फलायोपदिश्यत इत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning isthat, for the purpose of attaining the fruition of the desired result, it is taught in relation to the Brahman that He is to be continuously conceived and meditated upon as being similar to the gayatri.
 </details>
 </details>
 
@@ -901,10 +949,23 @@ The meaning isthat, for the purpose of attaining the fruition of the desired res
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For Brahman having four feet, in the sense indicated by the _rik_,
 may be compared to the Gāyatrī with its four (metrical) feet.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And from the passage- "All beings make up His one foot; His three immortal feet are in the Highest Heaven"—[Chhānd. Up. III. 12. 6.], there arises a similarity between the Brahman who (thus) has four feet and the gayatri which also has four feet.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इसके एक चरण में सारा विश्व है, तथा इसके तीन चरण अमृत लोक में हैं" इस श्रुति से चतुष्पद ब्रह्म से चतुष्पदा गायत्री का सादृश्य ज्ञान होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -970,16 +1031,6 @@ may be compared to the Gāyatrī with its four (metrical) feet.
 
 "त्रिपदा गायत्री" इति हि श्रुतिः, तत् कथं चतुष्पात्त्वमित्य्-अत्राह चतुष्-पदा चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And from the passage- "All beings make up His one foot; His three immortal feet are in the Highest Heaven"—[Chhānd. Up. III. 12. 6.], there arises a similarity between the Brahman who (thus) has four feet and the gayatri which also has four feet.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इसके एक चरण में सारा विश्व है, तथा इसके तीन चरण अमृत लोक में हैं" इस श्रुति से चतुष्पद ब्रह्म से चतुष्पदा गायत्री का सादृश्य ज्ञान होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -989,17 +1040,14 @@ And from the passage- "All beings make up His one foot; His three immortal feet 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Gāyatrī (indeed has as a rule three feet, but) occasionally a Gāyatrī with four feet is met with;
 </details>
 
-<details><summary>मूलम्</summary>
-
-चतुष्पदा च गायत्री क्वचिद्दृश्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the gayatri (metre) with four feet is met with occasionally, as in the following instance:Indrassachipatiḥ | Valenapiditaḥ || Duschyavano vrisha | Samitsu sāsahiḥ || 411 "Indeed (the scripture declares it) accordingly "-that is -elsewhere also a word which ordinarily denotes a metre is used to denote other things, in consequence of its similarity with them; for example, in connection with the vidya (or the form of worship) in which the vital air is enjoined to be meditated upon and worshipped as having the quality of absorbing all things at once into itself, it is declared, in the passage beginning with- "Now these five and the other five make ten."-412 [Chhānd. Up. IV. 3. 8.], that "this same (ten-syllabled metre) viraj (which consists of ten constituent parts) is that which eats the food (consisting of ten parts)." [Chhānd. Up. IV. 3. 8.].
 
@@ -1008,6 +1056,12 @@ For the following reason also, what is denoted by the word Gayatri is the Brahma
 > **Note 411:** Halayudhabhatta quotes these lines almost as they are given above in his commentary under the following aphorism of Pingala in his work on Sanskrit prosody: Adyam chatushpat ritubhih. Here the metre known as Gayatri is said to consist of four parts of six syllables each. And in illustration of this the following example is given :- Indrassachīpatiḥ | Balena pīḍitaḥ || Duśchyavano vṛiṣhā | Samitsu sāsahiḥ ||
 
 > **Note 412:** The first five are-Vayu, air, Agni, fire, Aditya, sun, Chandra, moon, and Ap, water; the second five are-Prana, breath, Vāk, speech, Chakshus, sight, Srotra, hearing, and Manas, mind.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+चतुष्पदा च गायत्री क्वचिद्दृश्यते।
 </details>
 </details>
 
@@ -1025,6 +1079,8 @@ For the following reason also, what is denoted by the word Gayatri is the Brahma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so, e.g., 'Indraś śacīpatiḥ |
@@ -1033,17 +1089,18 @@ duścyavano vr̥shā |
 samitsu sāsahiḥ.'
 </details>
 
+<details><summary>ललित-कृष्णः</summary>
+
+कहीं-कहीं चतुष्पदा गायत्री देखी भी जाती है, जैसे कि -- (१) " इन्द्र शचीपतिः (२) बलेन पीड़ित (३) दुश्च्यवनो वृषा (४) " समित्सु सासहिः कहीं सादृश्य छंदबोधक शब्द का दूसरा अर्थ भी देखा जाता है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्यथा इन्द्रश्शचीपतिः।
 वलेन पीडितः।
 दुश्च्यवनो वृषा।
 समित्सुसासहिः इति।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कहीं-कहीं चतुष्पदा गायत्री देखी भी जाती है, जैसे कि -- (१) " इन्द्र शचीपतिः (२) बलेन पीड़ित (३) दुश्च्यवनो वृषा (४) " समित्सु सासहिः कहीं सादृश्य छंदबोधक शब्द का दूसरा अर्थ भी देखा जाता है।
 </details>
 </details>
 
@@ -1057,9 +1114,17 @@ samitsu sāsahiḥ.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We see that in other passages also words primarily denoting metres are employed in other senses;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि संवर्ग विद्या में - "ये अग्नि आदि पंच महाभूत और वाग् आदि पंच ज्ञानेन्द्रिया मिलकर दस होते हैं। " ऐसा कहकर "वे ही विराट के भक्ष्य अन्न हैं। " ऐसा बतलाया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1087,11 +1152,6 @@ We see that in other passages also words primarily denoting metres are employed 
 
 उपक्रमस्थ-गायत्री-शब्दानुरोधेन मन्त्र-गत-सर्वात्मकत्वमस्वारस्येन निर्वाह्यम्; न तु सर्वात्मकत्वानुरोधेनोपकमस्थगायत्री-पदा स्वारस्यं न्याय्यम् इति शङ्कायाम् उपक्रम एव गायत्री-परत्वे स्वारस्य-हानिर् उच्यते ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि संवर्ग विद्या में - "ये अग्नि आदि पंच महाभूत और वाग् आदि पंच ज्ञानेन्द्रिया मिलकर दस होते हैं। " ऐसा कहकर "वे ही विराट के भक्ष्य अन्न हैं। " ऐसा बतलाया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1109,9 +1169,12 @@ We see that in other passages also words primarily denoting metres are employed 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 thus, e.g., in the saṁvargavidyā (Cḥ. Up. IV, 3, 8), where Virāj (the name of a metre of ten syllables) denotes a group of ten divine beings.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1201,19 +1264,22 @@ thus, e.g., in the saṁvargavidyā (Cḥ. Up. IV, 3, 8), where Virāj (the name
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this conclusion the next Sūtra supplies a further argument.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतश्च गायत्रीशब्देन ब्रह्मैवाभिधीयते –
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए भी गायत्री शब्द से ब्रह्म की प्रतीति होती है कि--
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतश्च गायत्रीशब्देन ब्रह्मैवाभिधीयते –
 </details>
 </details>
 
@@ -1224,21 +1290,24 @@ For this conclusion the next Sūtra supplies a further argument.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 27\. And thus also, because (thus only) the designation of the beings, and so on, being the (four) feet is possible.
 </details>
 
-<details><summary>मूलम्</summary>
-
-२७. भूतादिपादव्यपदेशोपपत्तेश्चैवम् ॥ १-१-२७ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 27. Bhūtādipādavyapadeśopapatteśchaivam.**
 
 Because also it is appropriate only thus to declare that (intelligent) beings and other objects form the feet (of the Gayatri).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+२७. भूतादिपादव्यपदेशोपपत्तेश्चैवम् ॥ १-१-२७ ॥
 </details>
 </details>
 
@@ -1254,9 +1323,22 @@ Because also it is appropriate only thus to declare that (intelligent) beings an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text, moreover, designates the Gāyatrī as having four feet, after having referred to the beings, the earth, the body, and the heart; now this has a sense only if it is Brahman, which here is called Gāyatrī.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After pointing out the (intelligent) beings, the earth, the body, and the heart (to form the feet of the Gayatri), there is this teaching which is given to the effect-"This above-mentioned (Gayatri) has four feet."—[Chhānd. Up. III. 12. 5.]; and such (a teaching) can be highly appropriate only in relation to the Brahman Himself, who is (here) denoted by the word Gayatri.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भूत, पृथ्वी, शरीर और हृदय को निर्देश करते हुए बतलाया गया कि - " इन चारों से चतुष्पदा हैं। " ऐसा व्यपदेश ब्रह्म के लिए ही, गायत्री शब्द से किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1308,16 +1390,6 @@ The text, moreover, designates the Gāyatrī as having four feet, after having r
 नन्व् एवं तर्हि ब्रह्मणः परिच्छिन्नत्वं स्याद् इति शङ्कायाम्, उक्तस्य महिम्न एतावत्त्व-प्रतिक्षेपिकामृचमुदाहरति तद् एतद् इति ।  
 ब्रह्माभिप्रायेण नपुंसकत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After pointing out the (intelligent) beings, the earth, the body, and the heart (to form the feet of the Gayatri), there is this teaching which is given to the effect-"This above-mentioned (Gayatri) has four feet."—[Chhānd. Up. III. 12. 5.]; and such (a teaching) can be highly appropriate only in relation to the Brahman Himself, who is (here) denoted by the word Gayatri.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भूत, पृथ्वी, शरीर और हृदय को निर्देश करते हुए बतलाया गया कि - " इन चारों से चतुष्पदा हैं। " ऐसा व्यपदेश ब्रह्म के लिए ही, गायत्री शब्द से किया गया है।
-</details>
 </details>
 
 ## ??
@@ -1330,23 +1402,26 @@ After pointing out the (intelligent) beings, the earth, the body, and the heart 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 28\. If it be said that (Brahman is) not (recognised) on account of the difference of designation; (we say) not so, on account of there being no contradiction in either (designation).
 </details>
 
-<details><summary>मूलम्</summary>
-
-२८. उपदेशभेदान्नेति चेन्नोभयस्मिन्नप्यविरोधात् ॥ १-१-२८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 28. Upadeśabhedānneti chennobhayasminnapyavirodhāt.**
 
 avirodhāt.
 
 If it be said that, on account of there being a difference between the (two) teachings (given in the context, what is denoted by the word Jyotis or Light) is not (the Brahman), it cannot be (right to say) so; because even in both those (teachings) there is nothing that is contradictory (of each other).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+२८. उपदेशभेदान्नेति चेन्नोभयस्मिन्नप्यविरोधात् ॥ १-१-२८ ॥
 </details>
 </details>
 
@@ -1371,9 +1446,22 @@ If it be said that, on account of there being a difference between the (two) tea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the former passage, 'three feet of it are what is immortal in heaven,' heaven is referred to as the abode of the being under discussion; while in the latter passage, 'that light which shines above this heaven,' heaven is mentioned as marking its boundary. Owing to this discrepancy, the Brahman referred to in the former text is not recognised in the latter. --This objection the Sūtra disposes of by pointing out that owing to the essential agreement of the two statements, nothing stands in the way of the required recognition.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In a former passage (in the same context), namely,- "His three immortal feet are in the Highest Heaven (divi)."—[Chhānd. Up. III. 12. 6.], the Highest Heaven (dyu) is pointed out as the position of location; and here (i.e. in the passage under reference), viz.-"Beyond the Highest Heaven, (divah)"—[Chhānd. Up. III. 13.7.], it (viz. that Highest Heaven) is indicated to be a boundary; and thus the teaching has different forms. Consequently that Brahman who is declared in the previous passage cannot be recognised in the subsequent one. If it be so held, (it is replied that) it cannot be so; because even in (regard to) both those teachings there is a similarity in the nature of their import, and there is thus nothing to hinder such a recognition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि - " इसके अमृत स्वरूप तीन चरण द्यलोक में हैं'' इस वाक्य में द्युलोक को तीन चरणों का अधिकरण कहा गया है भौर "द्य लोक से पर" इस वाक्य में उसकी अवधि कही गई है, इस प्रकार दोनों उपदेशों में विभिन्नता है। इसलिए ये दोनों बचन ब्रह्मवाची नहीं हैं। आपका यह कथन असंगत है। दोनों विभिन्न होते हुए भी एकार्थक हैं, इसलिए सिद्धान्त समर्थन में विरोध नहीं है। जैसे कि -- “ वृक्ष की फुनगी में बाज है या 'वृक्ष के ऊपर बाज है' इस कथन में कोई अर्थ भेद नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1392,16 +1480,6 @@ In the former passage, 'three feet of it are what is immortal in heaven,' heaven
 इति पुरुष-सूक्ते श्रूयते ।  
 इह च पृथिव्यां भूत-शरीर-हृदयानि अन्तर्गतानि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In a former passage (in the same context), namely,- "His three immortal feet are in the Highest Heaven (divi)."—[Chhānd. Up. III. 12. 6.], the Highest Heaven (dyu) is pointed out as the position of location; and here (i.e. in the passage under reference), viz.-"Beyond the Highest Heaven, (divah)"—[Chhānd. Up. III. 13.7.], it (viz. that Highest Heaven) is indicated to be a boundary; and thus the teaching has different forms. Consequently that Brahman who is declared in the previous passage cannot be recognised in the subsequent one. If it be so held, (it is replied that) it cannot be so; because even in (regard to) both those teachings there is a similarity in the nature of their import, and there is thus nothing to hinder such a recognition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि - " इसके अमृत स्वरूप तीन चरण द्यलोक में हैं'' इस वाक्य में द्युलोक को तीन चरणों का अधिकरण कहा गया है भौर "द्य लोक से पर" इस वाक्य में उसकी अवधि कही गई है, इस प्रकार दोनों उपदेशों में विभिन्नता है। इसलिए ये दोनों बचन ब्रह्मवाची नहीं हैं। आपका यह कथन असंगत है। दोनों विभिन्न होते हुए भी एकार्थक हैं, इसलिए सिद्धान्त समर्थन में विरोध नहीं है। जैसे कि -- “ वृक्ष की फुनगी में बाज है या 'वृक्ष के ऊपर बाज है' इस कथन में कोई अर्थ भेद नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1415,19 +1493,22 @@ In a former passage (in the same context), namely,- "His three immortal feet are
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When we say, 'The hawk is on the top of the tree,' and 'the hawk is above the top of the tree,' we mean one and the same thing.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For an (analogous) example, there is this instance-"The hawk is on the top of the tree," and "The hawk is above the top of the tree."
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा वृक्षाग्रे श्येनो वृक्षाग्रात्परतश्श्येनः इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For an (analogous) example, there is this instance-"The hawk is on the top of the tree," and "The hawk is above the top of the tree."
 </details>
 </details>
 
@@ -1440,17 +1521,14 @@ For an (analogous) example, there is this instance-"The hawk is on the top of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The 'light,' therefore, is nothing else but the most glorious and luminous highest Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्मात्परमपुरुष एव निरतिशयतेजस्को दिवः परो ज्योतिर्दीप्यत इति प्रतिपाद्यते ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the Highest Person Himself, who is possessed of unsurpassable splendour, is declared to be that Jyotis (or Light) which is resplendent beyond the Highest Heaven.
 </details>
@@ -1458,6 +1536,12 @@ Therefore, the Highest Person Himself, who is possessed of unsurpassable splendo
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए परम पुरुष के ही असीम तेज का 'परोदिवोज्योति- दीप्यते' ऐसा प्रतिपादन किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्मात्परमपुरुष एव निरतिशयतेजस्को दिवः परो ज्योतिर्दीप्यत इति प्रतिपाद्यते ॥
 </details>
 </details>
 
@@ -1584,9 +1668,12 @@ Therefore, the Highest Person Himself, who is possessed of unsurpassable splendo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Him who in the former passage is called four-footed, we know to have an extraordinarily beautiful shape and colour-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1609,11 +1696,24 @@ Him who in the former passage is called four-footed, we know to have an extraord
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 (cp., e.g., 'I know that great Person of sunlike colour beyond the darkness' (Śvet.Up. III, 9) --, 
 
 and as hence his brilliancy also must be extraordinary, he is, in the text under discussion, quite appropriately called 'light.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the Highest Person is declared to have four feet in this passage,-"Such is His greatness. Greater than that is the Purusha. All beings make up His one foot. His three immortal feet are in the Highest Heaven." [R. V. X. 90. 3. & Chhānd. Up. III. 12. 6.]: and He is also declared to have an immaterial form in the passage-"I know this great Person of sunlike lustre who is beyond darkness."—[Taitt. Ār. III. 12. 7.]; and the splendour belonging to such (a Person) is also non-material.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इसकी महिमा पुरुष नाम से भी महान है, इसके एक चरण में विश्व के समस्त भूत हैं तथा तीन अमृतमय चरण द्यलोक में व्याप्त हैं। " इस वाक्य के प्रतिपादित चतुष्पद परं पुरुष का ही "आदित्यवर्ण ( ज्योतिर्मय ) अज्ञानातीत इस महापुरुष को जानता हूँ इस प्रकार अलौकिक वर्णन किया गया है। इससे ज्ञात होता है कि-- अप्राकृत रूप संपन्न ज्योति भी अलौकिक ही है। इसलिए निर्दोष ब्रह्म ही ज्योति शब्दवाची है ऐसा सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1869,16 +1969,6 @@ and as hence his brilliancy also must be extraordinary, he is, in the text under
 अत्र प्रसिद्धवागाद्य्-उत्पत्तौ प्रतिपाद्यमानायाम् आख्यात-पदानां कारक-पदानां च स्वरसता स्यात् ।  
 इतरत्र अस्वारस्यम् एव ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the Highest Person is declared to have four feet in this passage,-"Such is His greatness. Greater than that is the Purusha. All beings make up His one foot. His three immortal feet are in the Highest Heaven." [R. V. X. 90. 3. & Chhānd. Up. III. 12. 6.]: and He is also declared to have an immaterial form in the passage-"I know this great Person of sunlike lustre who is beyond darkness."—[Taitt. Ār. III. 12. 7.]; and the splendour belonging to such (a Person) is also non-material.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इसकी महिमा पुरुष नाम से भी महान है, इसके एक चरण में विश्व के समस्त भूत हैं तथा तीन अमृतमय चरण द्यलोक में व्याप्त हैं। " इस वाक्य के प्रतिपादित चतुष्पद परं पुरुष का ही "आदित्यवर्ण ( ज्योतिर्मय ) अज्ञानातीत इस महापुरुष को जानता हूँ इस प्रकार अलौकिक वर्णन किया गया है। इससे ज्ञात होता है कि-- अप्राकृत रूप संपन्न ज्योति भी अलौकिक ही है। इसलिए निर्दोष ब्रह्म ही ज्योति शब्दवाची है ऐसा सिद्ध होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1888,9 +1978,17 @@ And the Highest Person is declared to have four feet in this passage,-"Such is H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'light.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, it is faultless to say that, owing to His possessing that (splendour), He Himself is denoted by the word Jyotis (or Light here).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2165,11 +2263,6 @@ And the Highest Person is declared to have four feet in this passage,-"Such is H
 पूर्वाधिकरणे परम-पुरुषस्य ज्योतिः  
 शब्दाभिधेयत्वम् उक्तम्; तदयुक्तम्; परम-पुरुषाद् अन्यस्येन्द्रादि शब्द-वाच्यस्य वेदान्त-प्रतिपाद्यत्वाद् इति शङ्कया सङ्गतिर् इत्यर्थः ।  
 तत्र कारणत्वाक्षेपक-लिङ्ग-भूयस्त्वम् अनुसन्धेयम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, it is faultless to say that, owing to His possessing that (splendour), He Himself is denoted by the word Jyotis (or Light here).
 </details>
 </details>
 

@@ -17,23 +17,26 @@ title = "०९ विधुराधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 36\. Also in the case of those outside, as this is seen.
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **४५४. अन्तरा चापि तु तद्दृष्टेः ॥ ३–४–३६ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA IX — VIDHURĀDHIKARAṆA**
 
 **Sūtra 36. Antarā chāpi tu taddṛishṭeḥ (454)**
 
 But (there is indeed fitness) even for (those who are) outside (the stage of life), because it is so seen declared in the scripture.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> **४५४. अन्तरा चापि तु तद्दृष्टेः ॥ ३–४–३६ ॥**
 </details>
 </details>
 
@@ -47,9 +50,22 @@ But (there is indeed fitness) even for (those who are) outside (the stage of lif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been declared that the members of the four āśramas have a claim to the knowledge of Brahman, and that the duties connected with each āśrama promote knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that all those who belong to the four āśramas are qualified to practise the knowledge of the Brahman and that the duties of the āśramas are helpful in the production of vidyā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+चारों आश्रम वालों का ब्रह्मविद्या में अधिकार है तथा आश्रम धर्म विद्या के सहकारी हैं, ऐसा निर्णय हो चुका।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -66,16 +82,6 @@ It has been declared that the members of the four āśramas have a claim to the 
 
 अवान्तर-सङ्गतिम् आह – **चतुर्णाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that all those who belong to the four āśramas are qualified to practise the knowledge of the Brahman and that the duties of the āśramas are helpful in the production of vidyā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-चारों आश्रम वालों का ब्रह्मविद्या में अधिकार है तथा आश्रम धर्म विद्या के सहकारी हैं, ऐसा निर्णय हो चुका।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -86,9 +92,22 @@ It has been stated above that all those who belong to the four āśramas are qua
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt now arises whether those men also who, on account of poverty and so on, stand outside the āśramas are qualified for the knowledge of Brahman, or not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to those, however, who are outside the sanctioned stages of life, namely, widowers and others (like those who have completed the student stage and are unmarried), the doubt is raised whether or not they have the qualification to practise the knowledge of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब विचार करते हैं कि जो आश्रम रहित विधुर आदि हैं उन्हें ब्रह्म विद्या में अधिकार है या नहीं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -107,16 +126,6 @@ A doubt now arises whether those men also who, on account of poverty and so on, 
 किं तेषां साङ्ग-ब्रह्म-विद्योपसंहार-सामर्थ्यम् अस्ति, नेति;  
 किम् आश्रमाणां साधारण-धर्माङ्गिका विद्या भवतीति, नेति;
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to those, however, who are outside the sanctioned stages of life, namely, widowers and others (like those who have completed the student stage and are unmarried), the doubt is raised whether or not they have the qualification to practise the knowledge of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब विचार करते हैं कि जो आश्रम रहित विधुर आदि हैं उन्हें ब्रह्म विद्या में अधिकार है या नहीं?
-</details>
 </details>
 
 ## पूर्वः पक्षः
@@ -131,17 +140,14 @@ In regard to those, however, who are outside the sanctioned stages of life, name
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --They are not, the Pūrvapakshin holds, since such knowledge is to be attained in a way dependent on the special duties of each āśrama; while those who do not belong to an āśrama are not concerned with āśrama duties.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आश्रमधर्मेतिकर्तव्यताकत्वाद्विद्यायाः, अनाश्रमिणां चाश्रमधर्माभावान्नास्त्यधिकार इति प्राप्ते-
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is stated they have no such qualification, because it is the duties of the āśramas that form the essential elements of vidyā and because also those who belong to no āśramas have no duties of the āśramas.
 </details>
@@ -149,6 +155,12 @@ It is stated they have no such qualification, because it is the duties of the ā
 <details><summary>ललित-कृष्णः</summary>
 
 इस पर विचारने पर मत होता है कि—आश्रम धर्म वालों के लिए ही विद्या को कर्तव्य रूप से बतलाया गया है, इसलिए आश्रम रहित के लिए आश्रमधर्म का अभाव है अतएव वे उसके अधिकारी नहीं हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आश्रमधर्मेतिकर्तव्यताकत्वाद्विद्यायाः, अनाश्रमिणां चाश्रमधर्माभावान्नास्त्यधिकार इति प्राप्ते-
 </details>
 </details>
 
@@ -162,17 +174,14 @@ It is stated they have no such qualification, because it is the duties of the ā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --This view the Sūtra rejects.
 </details>
 
-<details><summary>मूलम्</summary>
-
-उच्यते – **अन्तरा चापि तु** – इति। तुशब्दः पक्षव्यावृत्त्यर्थः; चशब्दोऽवधारणे।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated in reply thus: "But (there is fitness) even for (those who are) outside (the sanctioned stages of life)" (Ved. Sūt. III. 4. 36). The word, 'but', sets aside the objection raised; and the word, 'cha' (rendered as 'even'), shows emphasis.
 </details>
@@ -180,6 +189,12 @@ If it be so arrived at, it is stated in reply thus: "But (there is fitness) even
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त संशय पर सिद्धान्त रूप से "अन्तरा चापि तु" सूत्र प्रस्तुत करते हैं। तु शब्द पक्ष का व्यावर्त्तक है तथा च शब्द अवधारक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उच्यते – **अन्तरा चापि तु** – इति। तुशब्दः पक्षव्यावृत्त्यर्थः; चशब्दोऽवधारणे।
 </details>
 </details>
 
@@ -194,9 +209,24 @@ If it be so arrived at, it is stated in reply thus: "But (there is fitness) even
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those also who do not stand within any āśrama are qualified for knowledge, 'because that is seen,' i.e. because the texts declare that men such as Raikva, Bhīshma, Saṁvarta and others who did not belong to āśrama were well grounded in the knowledge of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Those who are outside, that is, even those who do not belong to any āśramas, have undoubtedly the qualification for the knowledge of the Brahman. Why? "Because it is so seen declared in the scripture" (Ibid.); it is indeed seen in the case of Raikva, Bhīshma, Saṁvarta etc., (Note 1210) that even though they belonged to no āśramas they were devoted to the knowledge of the Brahman.
+
+> **Note 1210:** Raikva is a sage mentioned in Chhānd. Up. (IV). King Jānaśruti offers him his daughter in marriage. Evidently, he has been living unmarried after completing his studies. Saṁvarta is mentioned in (M. B. XIV) and in other places. A son of Aṅgiras, he quarrels with his brother, Bṛihaspati, retires to a forest and lives there in nudity. Bhīshma, the grand-uncle of the Pāṇḍavas and the Kauravas in the M.B., took on a vow of perpetual celibacy after completing the student stage. All the three are neither students, nor householders, nor anchorites nor ascetics.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिससे निश्चित होता है कि—आश्रम रहित व्यक्तियों को भी ब्रह्मविद्या में अधिकार है, रैक्व, भीष्म, संवर्तक आदि आश्रम विहीन व्यक्तियों की ब्रह्म विद्या निष्ठता प्रसिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -210,18 +240,6 @@ Those also who do not stand within any āśrama are qualified for knowledge, 'be
 न चेत् साधारण-धर्माङ्गकत्वासम्भवात् साङ्ग-विद्योपसंहारासामर्थ्येन विधुरादीनाम् अनधिकारः अवगमयति;  
 चेत् साधारण-धर्माङ्गकत्वेन विद्यायास् तद्-उपसंहार-सामर्थ्याद् विधुरादीनां ब्रह्म-विद्याधिकारः ।  
 **विधुरः** – मृत-दारः; **आदि**-शब्दोपात्ताकृत-दारः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those who are outside, that is, even those who do not belong to any āśramas, have undoubtedly the qualification for the knowledge of the Brahman. Why? "Because it is so seen declared in the scripture" (Ibid.); it is indeed seen in the case of Raikva, Bhīshma, Saṁvarta etc., (Note 1210) that even though they belonged to no āśramas they were devoted to the knowledge of the Brahman.
-
-> **Note 1210:** Raikva is a sage mentioned in Chhānd. Up. (IV). King Jānaśruti offers him his daughter in marriage. Evidently, he has been living unmarried after completing his studies. Saṁvarta is mentioned in (M. B. XIV) and in other places. A son of Aṅgiras, he quarrels with his brother, Bṛihaspati, retires to a forest and lives there in nudity. Bhīshma, the grand-uncle of the Pāṇḍavas and the Kauravas in the M.B., took on a vow of perpetual celibacy after completing the student stage. All the three are neither students, nor householders, nor anchorites nor ascetics.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिससे निश्चित होता है कि—आश्रम रहित व्यक्तियों को भी ब्रह्मविद्या में अधिकार है, रैक्व, भीष्म, संवर्तक आदि आश्रम विहीन व्यक्तियों की ब्रह्म विद्या निष्ठता प्रसिद्ध है।
 </details>
 </details>
 
@@ -238,9 +256,22 @@ Those who are outside, that is, even those who do not belong to any āśramas, h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It can by no means be maintained that it is āśrama duties only that promote knowledge; for the text 'by gifts, by penance, by fasting, and so on' (Br̥. Up. IV, 4, 22) distinctly declares that charity also and other practices, which are not confined to the āśramas, are helpful towards knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible to say that there is help to vidyā only from the duties of the āśramas, because in the passage, "They desire to know (Him) by sacrifices, by giving gifts, by austerities associated with fasting" (Bṛih. Up. IV. 4. 22), it is declared that even giving gifts etc., which are not invariably concomitant with particular stages of life, are capable of assisting in the production of vidyā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आश्रम धर्म ही विद्या के उपकारक हैं ऐसा नहीं कह सकते। "यज्ञ, दान, तप और इन्द्रिय प्रत्याहार द्वारा" इत्यादि वाक्य में, आश्रम विशेष में अनियत दान आदि धर्म से भी विद्या प्राप्ति की बात कही गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -259,16 +290,6 @@ It can by no means be maintained that it is āśrama duties only that promote kn
 **न च** इति – आश्रम-धर्मानुपपत्तौ वर्ण-धर्मैर् अनुग्रह उपपद्यते इत्य् अर्थः;  
 **अनैकान्तिकानाम्** – अनियतानाम् ॥ ३६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible to say that there is help to vidyā only from the duties of the āśramas, because in the passage, "They desire to know (Him) by sacrifices, by giving gifts, by austerities associated with fasting" (Bṛih. Up. IV. 4. 22), it is declared that even giving gifts etc., which are not invariably concomitant with particular stages of life, are capable of assisting in the production of vidyā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आश्रम धर्म ही विद्या के उपकारक हैं ऐसा नहीं कह सकते। "यज्ञ, दान, तप और इन्द्रिय प्रत्याहार द्वारा" इत्यादि वाक्य में, आश्रम विशेष में अनियत दान आदि धर्म से भी विद्या प्राप्ति की बात कही गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -281,17 +302,14 @@ It is not possible to say that there is help to vidyā only from the duties of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way as in the case of those bound to chastity – who, as the texts show, may possess the knowledge of Brahman – knowledge is promoted by practices other than the Agnihotra and the like, so – it is concluded – in the case of those also who do not belong to any āśrama knowledge may be promoted by certain practices not exclusively connected with any āśrama, such as prayer, fasting, charity, propitiation of the divinity, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथोर्ध्वरेतस्सु विद्यानिष्ठत्वदर्शनादग्निहोत्रादिव्यतिरिक्तैरेव विद्यानुग्रहः क्रियते; तथाऽनाश्रमिष्वपि विद्यादर्शनादाश्रमानियतैर्जपोपवासदानदेवताराधनादिभिः विद्यानुग्रहश्शक्यते कर्तुम् ॥३६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For instance, among the celibates, it is seen that they are devoted to vidyā, and therefore the support for vidyā (in their case) is derived through things which are other than Agnihotra etc. Similarly, even among those who belong to no āśramas, vidyā is seen to exist; therefore, it is possible to get help for vidyā through prayer, fasting, giving gifts, worship of the Deity etc., which are all not exclusively connected with particular stages of life. (Note 1211)
 
@@ -304,6 +322,12 @@ For instance, among the celibates, it is seen that they are devoted to vidyā, a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथोर्ध्वरेतस्सु विद्यानिष्ठत्वदर्शनादग्निहोत्रादिव्यतिरिक्तैरेव विद्यानुग्रहः क्रियते; तथाऽनाश्रमिष्वपि विद्यादर्शनादाश्रमानियतैर्जपोपवासदानदेवताराधनादिभिः विद्यानुग्रहश्शक्यते कर्तुम् ॥३६॥
+</details>
+</details>
+
 ### स्मृतिः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -313,21 +337,24 @@ For instance, among the celibates, it is seen that they are devoted to vidyā, a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 37\. Smr̥ti also states this.
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **४५५. अपि स्मर्यते ॥ ३–४–३७ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 37. Api smaryate (455)**
 
 It is also given in the Smṛitis.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> **४५५. अपि स्मर्यते ॥ ३–४–३७ ॥**
 </details>
 </details>
 
@@ -345,9 +372,22 @@ It is also given in the Smṛitis.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti also declares that men not belonging to an āśrama grow in knowledge through prayer and the like. 'Through prayer also a Brāhmaṇa may become perfect. May he perform other works or not, one who befriends all creatures is called a Brāhmaṇa' (Manu Smr̥. II, 17).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of those who belong to none of the stages of life, it is taught in the Smṛitis that help for vidyā is from muttered prayer etc. in the passage: "He (who is devoted to vidyā) obtains perfection even through muttered prayer; there is no doubt about this; let him do or not do anything else, he who is devoted to the Brahman is the friend (of all beings)" (Manu. II. 87).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या निष्ठता के जपादि साधनों का अनाश्रमियों के लिए स्मृति में भी उल्लेख है—"ब्राह्मण केवल जप से ही सिद्धि प्राप्त कर सकता है, वह कुछ करे या न करे संसार उसे मैत्र कह कर ही पुकारेगा।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -364,16 +404,6 @@ Smr̥ti also declares that men not belonging to an āśrama grow in knowledge th
 
 **ब्राह्मणः** – ब्रह्म-विद्या-निष्ठः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of those who belong to none of the stages of life, it is taught in the Smṛitis that help for vidyā is from muttered prayer etc. in the passage: "He (who is devoted to vidyā) obtains perfection even through muttered prayer; there is no doubt about this; let him do or not do anything else, he who is devoted to the Brahman is the friend (of all beings)" (Manu. II. 87).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या निष्ठता के जपादि साधनों का अनाश्रमियों के लिए स्मृति में भी उल्लेख है—"ब्राह्मण केवल जप से ही सिद्धि प्राप्त कर सकता है, वह कुछ करे या न करे संसार उसे मैत्र कह कर ही पुकारेगा।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -382,6 +412,19 @@ In the case of those who belong to none of the stages of life, it is taught in t
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He obtains perfection"; the meaning is that he becomes perfected through vidyā which is assisted by muttered prayer etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"संसिध्येत्" का तात्पर्य है कि वह जपादिपरिपोषित विद्या से सिद्धि प्राप्त करते हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -397,16 +440,6 @@ In the case of those who belong to none of the stages of life, it is taught in t
 
 अत्र जपादिना विद्यानुग्रहः कथं ज्ञायत इत्य् अत्राह – **जपाद्य्-अनुगृहीतयेति** ॥ ३७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He obtains perfection"; the meaning is that he becomes perfected through vidyā which is assisted by muttered prayer etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"संसिध्येत्" का तात्पर्य है कि वह जपादिपरिपोषित विद्या से सिद्धि प्राप्त करते हैं।
-</details>
 </details>
 
 ## धर्म-विशेषानुग्रहः
@@ -418,9 +451,19 @@ In the case of those who belong to none of the stages of life, it is taught in t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 38\. And there is the promotion (of knowledge) through special acts (of duty).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 38. Viśeshānugrahaścha (456)**
+
+There is also special help.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -437,13 +480,6 @@ In the case of those who belong to none of the stages of life, it is taught in t
 
 **विशेष**-शब्दं समासं च व्याचष्टे – **धर्म-विशेषैर् विद्यानुग्रह** इति ॥ ३८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 38. Viśeshānugrahaścha (456)**
-
-There is also special help.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -458,9 +494,22 @@ There is also special help.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The above conclusion is founded not only on Reasoning and Smr̥ti; but Scripture even directly states that knowledge is benefited by practices not exclusively prescribed for the āśramas, 'By penance, abstinence, faith, and knowledge he is to seek the Self' (Pr. Up. I, 10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This conclusion is to be established not merely through reasoning and Smṛiti. It is also declared in the scripture that through particular duties (or rites) which are not exclusively connected with particular stages of life, help is obtained for vidyā: "One should search for the Self through austerities, celibacy, faith and vidyā (or meditation on the individual self)" (Pr. Up. I. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+न केवल युक्ति और स्मृति से ही उक्त मत पुष्ट होता है अपितु अनाश्रम नियत धर्म विशेष का श्रुति में स्पष्ट उल्लेख भी है—"तप, ब्रह्मचर्य, श्रद्धा और विद्या से आत्मानुसंधान करना चाहिए।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -474,16 +523,6 @@ The above conclusion is founded not only on Reasoning and Smr̥ti; but Scripture
 आश्रम-प्राप्ति-क्षमैर् अप्य् आश्रमा उपेक्ष्येरन्,  
 ततश् च यज्ञादि-श्रुति-वैयर्थ्यं स्याद् इत्य् अत्राह ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This conclusion is to be established not merely through reasoning and Smṛiti. It is also declared in the scripture that through particular duties (or rites) which are not exclusively connected with particular stages of life, help is obtained for vidyā: "One should search for the Self through austerities, celibacy, faith and vidyā (or meditation on the individual self)" (Pr. Up. I. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-न केवल युक्ति और स्मृति से ही उक्त मत पुष्ट होता है अपितु अनाश्रम नियत धर्म विशेष का श्रुति में स्पष्ट उल्लेख भी है—"तप, ब्रह्मचर्य, श्रद्धा और विद्या से आत्मानुसंधान करना चाहिए।"
-</details>
 </details>
 
 ## अनापदि आश्रमित्वम् अवर्जनीयम्
@@ -495,9 +534,19 @@ This conclusion is to be established not merely through reasoning and Smṛiti. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 39\. But better than that is the other also on account of an inferential mark.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 39. Atastvitarajjyāyo liṅgāchcha (457)**
+
+The other (i.e., belonging to a stage of life), indeed, is greater than this, (i.e., not belonging to any stage) (because of more numerous duties and rites and) because also of the Smṛiti.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -508,13 +557,6 @@ This conclusion is to be established not merely through reasoning and Smṛiti. 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 तर्हि शक्तैर् अप्य् आश्रमा उपेक्ष्या इत्य् अत्राह – **अतस् त्व् इतरज् ज्यायो लिङ्गाच् च** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 39. Atastvitarajjyāyo liṅgāchcha (457)**
-
-The other (i.e., belonging to a stage of life), indeed, is greater than this, (i.e., not belonging to any stage) (because of more numerous duties and rites and) because also of the Smṛiti.
 </details>
 </details>
 
@@ -530,9 +572,22 @@ The other (i.e., belonging to a stage of life), indeed, is greater than this, (i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Better than to be outside the āśramas is the condition of standing within an āśrama. The latter state may be due to misfortune; but he who can should be within an āśrama, which state is the more holy and beneficial one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'tu' (rendered as 'indeed') indicates emphasis. "Than this", that is, than belonging to no āśrama, "the other", that is, to have an āśrama, "is greater". To belong to no āśramas relates to conditions of distress. The meaning is that one who is capable has to resort to having āśramas, because that which has many dharmas and that which has few dharmas do not have equal effects (in regard to one who is capable).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्र में तु शब्द अवधारण अर्थ में प्रयुक्त है। आश्रमिता ही श्रेष्ठ है, अनाश्रमी रहना तो आपत् धर्म है। सामर्थ्यवान के लिए तो आश्रम धर्म ग्रहण करना ही उचित है। अधिक गुण संपन्न और अल्प गुण संपन्न में समान कार्य साधकता तो हो नहीं सकती, यह स्वभाव सुलभ बात है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -549,16 +604,6 @@ Better than to be outside the āśramas is the condition of standing within an �
 
 **भूयो-धर्मकाल्प-धर्मकयोः अतुल्य-कार्यत्वाद्** इति – शक्तं प्रत्य् अतुल्य-कार्यत्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'tu' (rendered as 'indeed') indicates emphasis. "Than this", that is, than belonging to no āśrama, "the other", that is, to have an āśrama, "is greater". To belong to no āśramas relates to conditions of distress. The meaning is that one who is capable has to resort to having āśramas, because that which has many dharmas and that which has few dharmas do not have equal effects (in regard to one who is capable).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्र में तु शब्द अवधारण अर्थ में प्रयुक्त है। आश्रमिता ही श्रेष्ठ है, अनाश्रमी रहना तो आपत् धर्म है। सामर्थ्यवान के लिए तो आश्रम धर्म ग्रहण करना ही उचित है। अधिक गुण संपन्न और अल्प गुण संपन्न में समान कार्य साधकता तो हो नहीं सकती, यह स्वभाव सुलभ बात है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -574,9 +619,22 @@ The word, 'tu' (rendered as 'indeed') indicates emphasis. "Than this", that is, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This follows from inference only, i.e. Smr̥ti; for Smr̥ti says, 'A Brāhmaṇa is to remain outside the āśramas not even for one day.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because also of liṅga"; the meaning is, "because of the Smṛiti". In the Smṛiti, it is stated that āśramas have to be accepted by one who is capable of entering into them, as in the following among other similar passages: "A twice-born one should not, even for a day, remain without an āśrama" (?).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा लिंग अर्थात् स्मृति का प्रमाण भी है—"द्विज एक दिन भी आश्रम रहित होकर न रहे" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -588,16 +646,6 @@ This follows from inference only, i.e. Smr̥ti; for Smr̥ti says, 'A Brāhmaṇa
 
 श्रुतेर् अनुमापकत्वात् स्मृतिर् **लिङ्ग**-शब्देनोच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because also of liṅga"; the meaning is, "because of the Smṛiti". In the Smṛiti, it is stated that āśramas have to be accepted by one who is capable of entering into them, as in the following among other similar passages: "A twice-born one should not, even for a day, remain without an āśrama" (?).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा लिंग अर्थात् स्मृति का प्रमाण भी है—"द्विज एक दिन भी आश्रम रहित होकर न रहे" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -608,9 +656,22 @@ This follows from inference only, i.e. Smr̥ti; for Smr̥ti says, 'A Brāhmaṇa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For one who has passed beyond the stage of Brahmacarya, or whose wife has died, the impossibility to procure a wife constitutes the misfortune (which prevents him from belonging to an āśrama).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The condition of distress for one who has finished the student stage and for one whose wife is dead, if they have no freedom from attachment, is not getting a wife.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो व्यक्ति ब्रह्मचर्य से निवृत्त हो गया हो अथवा जिसकी पत्नी का देहांत हो गया हो, उसे यदि वैराग्य न हो और किसी भी प्रकार स्त्री की प्राप्ति न हो पावे तो वह उसका आपत् काल ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -646,16 +707,6 @@ For one who has passed beyond the stage of Brahmacarya, or whose wife has died, 
 "**लिङ्गाच् च**" इत्य् एतस्य "**अग्ने गृहपते सुगृहपतिस् तेनेति ब्रह्मवित् पुण्यकृत् तैजसश् च**" इति गार्हस्थ्यस्य प्राशस्त्य-गमक-श्रौत-लिङ्गाद् अनाश्रम-निन्दा-पर-स्मृति-लिङ्गाच् च इत्य् अर्थम् आहुः;  
 तत्र ज्यायस्त्व-प्रतीतेर् अस्फुटत्वाच् छ्रौत-लिङ्गानादरः ॥ ३९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The condition of distress for one who has finished the student stage and for one whose wife is dead, if they have no freedom from attachment, is not getting a wife.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो व्यक्ति ब्रह्मचर्य से निवृत्त हो गया हो अथवा जिसकी पत्नी का देहांत हो गया हो, उसे यदि वैराग्य न हो और किसी भी प्रकार स्त्री की प्राप्ति न हो पावे तो वह उसका आपत् काल ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -665,9 +716,12 @@ The condition of distress for one who has finished the student stage and for one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'widowers.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

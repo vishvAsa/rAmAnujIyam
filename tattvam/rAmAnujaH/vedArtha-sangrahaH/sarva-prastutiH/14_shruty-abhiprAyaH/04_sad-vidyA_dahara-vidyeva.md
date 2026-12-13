@@ -38,6 +38,33 @@ title = "०४ सद्-विद्या दहर-विद्येव"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 88. As has been explained by the competent early ācāryas[^246_416] in their commentaries, the object of worshipful meditation in the so-called sadvidya tat tvam asi is Brahman as qualified by qualities.
+[^246_416]: 416. The purvācāryas who are actually quoted by Ramanuja in Ved. and SBh. are the authors of the Dramidabhasya, of the Vṛtti and of the Vakya; I refer to Intr. II and Appendix.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(Moreover) the sentence, "That Thou Art," has been commented upon by wise acharyas of ancient times as teaching that the Brahman who is to be adored in sad-vidya is possessed of attributes (saguna) and that the fruit of this adoration is the attainment of Saguna-Brahman (Brahman with attributes). For instance, the Vakyakara says, "It is in accordance with reason that the goal is the attainment of Saguna-Brahman (since the adoration) according to sadvidya is of Saguna Brahman. " This has been commented upon as follows by Dramidacharya, while pointing out the optional nature of the vidyas ( (i. e.) between Dahara Vidya and Sad Vidya):- "He who has 'sat in his mind does not meditate on the multitudinous qualities as apart from the deity, (as in the dahara vidya).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The great ancient teachers dealing with the meditation on ‘sat’ (advocated in the Chandogya Upanishad), in relation to which meditation, the dictum ‘That thou art’ occurs, have maintained in their commentaries that Brahman, the subject-matter of the meditation is characterized by excellences of attributes and that the fruit of that meditation is the attainment of Brahman as abounding in attributes.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+286
+वेदार्थ संग्रहः
+
+द्विभक्तं दहरविद्यानिष्ठ इव सच्चिन स्मरेत् | तथापि अंतर्गुणामेव देवतां भजते\= देवस्वरूपानुबंधित्वात् सकलकल्याणगुणस्य, केनचित् पर देवता साधारणेन निखिल जगत्कारणत्वादिना गुणेन उपास्यमानापि देवता, वस्तुतः स्वरूपानुबंधि सर्वकल्याणगुणगणविशिषैन उपास्यते। अतः सगुणमेवब्रह्मततापि स्क्राप्यमिति सद्विद्यादहरविद्ययोः विकल्पः|
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत् त्वम् असीति सद्विद्यायाम् उपास्यं ब्रह्म सगुणं सगुणब्रह्मप्राप्तिश् च फलम् इत्य् अभियुक्तैः पूर्वाचार्यैर् व्याख्यातम् । 
@@ -80,6 +107,27 @@ title = "०४ सद्-विद्या दहर-विद्येव"
 फल में कोई अन्तर नहीं होगा ।  
 इसी बात को विकल्प कहते हैं । 
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Nevertheless, he worships only the deity that has qualities.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Vakyakara says, ‘It is as qualified by attributes that Brahman is attained, for the meditation on Brahman is also as qualified’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ‘त त्त्वमसि' अनि छांदोग्यसद्विद्याप्रकरण मंदलि उपासनयंदु उपासिंपबडुनदि सगुणब्रह्ममे. सगुण ब्रह्ममु यॊक्क प्राप्तिये अच्चट फलमु अनि अनुभव परिणतुल गु प्राचीनाचार्युलचे व्याख्यानिंपबडिनदि. वाक्यकारुडगु ब्रह्म नंदिचे निट्लुचॆप्पबडिनदि. 'इदि युक्तमे. गुणविशिष्टमगु ब्रह्ममे उपासिंपबडिनदिकनुक' अनि.' (सगुणब्रह्ममुयॊक्क उपासनमु युक्तमे. सद्विद्यादुलंदट्ले उपासिंपबडिनदिकदा अनि तात्प र्यमु). सद्विद्या-दहर विद्यलकु विकल्पमु [ई रॆंडिटिलो देनि नै ननु परिग्रहिंपवच्चुननुट] नु चॆप्पुचुन्न द्रमिणाचार्युनिचे निट्लु व्याख्यानिंपबडिनदि. “वास्तवमुनकु -सद्विद्यानिष्ठुडैन युपा सकुडु (सच्चित्तः) उपासिंपदगिन दैवमुकंटॆ 'वेरुगनुन्न [निर्भुग्न दैवतं) गुणवृंदमुनु (अनगा केवलमुलगु भगवद्गुण मुलनु] . मनस्सुतो [मनसा] नअनुधा वेत् \= अनुसरिंपरादु [अनगा ध्यानिंपरादु]. अयिनप्पटिकिनि [तथापि] गुणमुलनु तनलो निमिड्चिकॊनियुन्न दैवतमुने [अंतर्गुणा मेवदेवतां सेविंचुनु [भजते] कनुक (इति] गुणमुलतोकूडिन देवतये [अनगा सगुण मग्गु ब्रह्ममे] (सगु णैव देवता ] पॊंदबडुचुन्नदि [प्राप्यते ]" - अनि.
+
+सच्चित्तुडु अनगा सद्विद्यानिष्ठुडु. देवतकंटॆ वेरुगनुन्न
+वेदार्थ संग्रहमु
+287
 </details>
 
 <details><summary>मूलम्</summary>
@@ -138,6 +186,23 @@ title = "०४ सद्-विद्या दहर-विद्येव"
 विशेषरूप से कई गुणों का अनुसन्धान होता है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Therefore, even by the meditation according to sad vidya, the fruit that results is the attainment of Saguna Brahman.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Dramidacarya, who advocated choice of meditations, explains the principle as follows: ‘The seeker meditating on ‘sat’ does not pursue meditatively the attributes to the exclusion of the Deity.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+गुणगणमुनु ध्यानिंपरादु [अनगा] उपासिंपबडु परमात्मकंटॆ वेरुचेयबडिन ‘अपहतपाप्मत्वमु' मुन्नगु गुणमुल समुदाय मुलनु, दहरविद्यानिष्ठुनिवलॆ सद्विद्यानिष्ठुडु स्मरिंपरादु. अयि नप्पटिकिनि गुणगणमुलतो कूडियुन्न परमात्मने सेविंचुचुन्नाडु. [उपासिंचुचुन्नाडु.] [इदि द्रमिणाचार्यवचनमुलकु भगवद्रा मानुज विवरणमु]
+</details>
+
 <details><summary>मूलम्</summary>
 
 व्याख्यातं च द्रमिडाचार्येण विद्याविकल्पं वदता यद्य् अपि सच्चित्तो न निर्भुग्नदैवतं गुणगणं मनसानुधावेत् तथाप्य् अन्तर्गुणाम् एव देवतां भजत इति तत्रापि सगुणैव देवता प्राप्यत इति । 
@@ -168,6 +233,23 @@ title = "०४ सद्-विद्या दहर-विद्येव"
 सत्यत्व और ज्ञानत्व इत्यादि  
 सभी ब्रह्मविद्याओं में अनुसन्धेय साधारणगुण है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"He who has sat in his mind" means "he who meditates in accordance with sad vidya," The rest of the sentence means:- even though he does not F [[130]] meditate on the multitudinous auspicious qualities like freedom from blemish or sin as apart from the deity, like the one who practises the dahara vidya, he worships only the deity who has these qualities;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+But still he meditates on the Deity as inclusive of attributes and as such, the Deity attained is also possessed of attributes’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'समस्तमुलगु कल्याणगुणमुलु वृंदमुलुनु उपासिंपबडु देवतयॊक्क [परमात्मयॊक्क] स्वरूपमुतो अनुबंधिंचिये युंडुनु कनुक, परदेवतकु [परमात्मकु] सामान्यमैन 'समस्त जगत्तु लकु कारणमैयुंडुट' मुन्नगु गुणमुतोडने देवतयुपा सिंपबडिननु, वास्तवमुग देवतास्वरूपमुनकु अनुबंधिंचियुन्न समस्तमुलैन कल्याणगुणमुलतो कूडिये उपासिंपबडुचुन्नदि. कनुक, सगुणनुगु ब्रह्ममे अक्कडकूड [सद्विद्ययंदुकूड] पॊंद दगियुन्न दिकनुक, सद्विद्य-दहर विद्य अनु नी रॆंडिटिकि विकल्पमु अनियर्थमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -256,6 +338,27 @@ title = "०४ सद्-विद्या दहर-विद्येव"
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+since all these multitudinous and auspicious qualties are always associated with the essential nature (svarupa) of the deity.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘The seeker meditating on “sat” ‘ means one who is devoted to the meditation prescribed and elaborated in the section of Chandogya known as sadvidya.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- छांदोग्योपनिषत्तुलोनि विभिन्न प्रकरणमुललो उपासकुल तारतम्यमुनुबट्टि अनेक विद्यलु (उपासना प्रक्रियलु) चॆप्पबडिनवि. ऎनिमिदव अध्यायमुन दहरविद्य निरूपिंपबडिनदि. "अथय इहात्मानमनुविद्य स्ट्रोजन्ति एतांश्चसत्यान् कामान्, तेषां सर्वेषुलोकेषु कामचारो भवति" (इक ऎवरिच्चट (दहरविद्ययँदु) आत्मनु, ई अवहतपापस्थित्वादि कल्याणगुणमुलनु (सत्यकाममु लनु) उपासिंतुरो वारु परलोकमुलनु (अनगा परमात्मयॊक्क विभूतुलैन विकारलोकमुलननुभविंचि परितृप्तुलै पारतंत्य्रमु नु पॊंदरु)—इत्यादिग ब्रह्मोपासनमु, दानिकंटॆ वेरुग गुणोपा सनमु रॆंडुनु चॆप्पबडिनवि. कावुन दहरविद्योपासकुडु परमात्म कंटॆ वेरुग तदीय कल्याणगुणमुलनुपासिंचुनु. कानि सद्विद्य
+288
+
+चू. पु.
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथाप्य् अन्तर्गुणाम् एव देवतां भजते  
@@ -289,6 +392,33 @@ title = "०४ सद्-विद्या दहर-विद्येव"
 पूर्वाचार्य ग्रन्थ विरुद्ध होने से  
 अप्रामाणिक एवं अग्राह्य प्रतीत होती हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The Author of the Vākya declares: yuktam tadgunakopäsanad,[^246_417] and Dramiḍācārya when treating of the distinctions between the vidyas[^246_418] comments as follows: yady api saccitto na nirbhugnadaivatam gunaganam manasānudhavet tathāpy antarguṇām eva devatām bhajata iti tatrāpi sagunaiva devatā prāpyate, that means: "although a person who is saccitta, i.e wholly concentrated on the sadvidya, does not rememorize immediately as he would when concentrating on the daharavidya -the multitude of qualities like freedom from sin which are distinct from pure godhead[^246_419] yet the Deity is also worshipped for anyone of His qualities that are exclusively His as the Supreme Deity—e.g that of being the universal cause[^246_420], because all beautiful qualities are inherent in His proper form, so that in the sadvidya too He is actually worshipped as being distinguished by all the beautiful qualities inherent in His proper form: therefore in the sadvidya, too, the end to be attained is the qualified Brahman: thus are sadvidya and daharavidya distinguished. "
+[^246_417]: 417. "This is appropriate, on account of the worship of Him as being possessed of these gunas", also quoted SBh. 1, 1, 1, p. 79; the quotation probably refers to the daharavidya where ChUp. 8, 7, 1 a number of properties qualifying the Supreme Soul are enumerated.
+[^246_418]: 418. Selected portions of the principal Upanisads, constituting a special knowledge and meditation of one of the aspects of the Supreme Being. For a complete list see that appended to A. Govindācārya's Śrī Bhagavad-Gita with Ramanuja's commentary in English (Madras 1898). The daharavidya has its name from ChUp. 8, 1, 1 atha yad idam asmin brahmapure daharam pundarikam vesma daharo 'sminn antarākā- tah/tasmin yad antas tad arvestavyam tad vāva vijijñāsitavyam; the sadvidya from ChUp.: 6, 2, 1 sad eva somyedam agra äsid, etc.
+[^246_419]: 419. R. explains nirbhugnadaivatam (attributive to gunaganam) "that by which godhead is altered" (nirbhugna- "bent awry") by gunaganam daivatad vibhaktam; for my translation, see Appendix § 2, Fragment XV.
+[^246_420]: 420. Since according to ChUp. 6, 2, 3 the creation proceeds from sat,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Though the deity is meditated on as possessed only of its peculiar and unique qualities, such as being the cause of the world and the like, yet the worship of the deity is only as qualified by all the auspicious qualities which, as a matter of fact, are connected with its essential nature. Therefore, even in sad-vidya the goal is only the attainment of Saguna Brahman. Hence sad-vidya and dahara vidya are optional ( (i. e) either of them may be chosen, the result being the same). Neto:-Sad-vidya, dahara vidya:- The Upanishads ordain some thirtytwo forms of meditation or adoration of the Supreme Being. In sad-vidya the meditation is on the Supren e Self as being the cause of the world. In dahara vidya the meditation is on the qualities or attributes of the Supreme Being. These vidyas or forms of meditation are not all of them prescribed as necessary for everyone, Any one of them will do for attaining the desired goal. So they are alternatives and it is within the option of each man to choose the form of vidya suited to his own nature.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘Does not pursue meditatively the attributes to the exclusion of the Deity’ means that even though the devotee of the meditation on ‘sat’ does not dwell on the auspicious qualities like ‘freedom from sin’ apart from the Deity unlike the devotee of the meditation on dahara’ (i.e., subtle ethereal space in the heart), he does meditate on the Deity as inclusive of attributes. All the glorious attributes of Brahman are inherent in its substantive nature and even when only some inherent and unique attributes, like being the cause of the world, are taken up for meditation along with the Deity, in reality, the Deity is meditated upon as characterized by all the inherent excellences of attributes. Therefore the Brahman to be reached by this meditation on sat’ also, is Brahman with attributes. Therefore either of these two types of meditation, sadvidya or daharavidya can be chosen for cultivation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+यंरु (सद्विद्याप्रकरण तात्पर्यमु पूर्वमे निरूपिंपबडिनदि. ) सर्वप्रकरणसाधारणमुग चॆप्पबडिन जग त्कारणत्वादिगुणमुतोकूडिन ब्रह्ममुने उपासिंचिननु, इतरमु लैन ज्ञानानंदादि सर्वगुणमुलु आ परमात्मलोने अंतर्गतमु लै युन्न विकनुक, सर्वगुणविशिष्टमगु ब्रह्ममुने उपासिंचुचुन्नाडु. कानि गुणमुलने दहरविद्ययंदुवलॆ परमात्मकंटॆ वेरुगनुपासिं पडु. इदिये ई रॆंडुविद्यलकुगल भेदमु. कावुन ई रॆंडिटिलो देनिनैननु उपासिंपवच्चुननि दहरविद्यकु-सद्विद्यकु-विकल्पमुनु द्रमिडाचार्युलु पेर्कॊनिनारु, कावुन सद्विद्या प्रकरणमुनकूड सगुणब्रह्ममे उपासिंपबडुचुन्नदनि स्पष्टमगुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>

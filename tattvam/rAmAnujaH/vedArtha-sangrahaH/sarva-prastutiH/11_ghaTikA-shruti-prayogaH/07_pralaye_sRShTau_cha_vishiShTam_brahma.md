@@ -90,6 +90,30 @@ title = "०७ प्रलये सृष्टौ च विशिष्ट�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 66. In other words, the declaration that Brahman is such proves the reality in subtle and gross phase alike of the phenomenal world, consisting in a plurality of spiritual and non-spiritual entities, as the mode denoted by the word such.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This particular nature of Brahman persists in all states or conditions. So, in all these states, this manifold and varied world consisting of sentient and non-sentient things exists either in the gross or in the subtle form. Only then can the text "I will become the many" have any real meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Now the universe of sentient and non-sentient entities, in both its gross and subtle states, forms the meaning of the term ‘thus’ as it forms the mode of Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+16
+242
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतद् उक्तं भवति -  
@@ -130,6 +154,33 @@ title = "०७ प्रलये सृष्टौ च विशिष्ट�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Thus the full meaning of the passage bahu syam prajayeyeti[^230_289] is exhausted: the sum-total of spiritual and non-spiritual entities exists conditionally as the generic structure[^230_290] of this same Lord who has several generic structures, being either cause or effect,
+[^230_289]: 289. ChUp. 6, 2, 3.
+[^230_290]: 290. samsthana-.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, it follows that all sentient and nonsentient things chit and achit exist as configurations or inseparable attributes of Brahman who is in the different configurations as cause and as effect. Note :-GROSS AND SUBTLE: Before creation or srishti, the world in in a subtle state.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is only from this standpoint that the passage, ‘Let me become many, let me grow forth (Chan. 6:2:3)’ becomes meaningful. Ishvara exists as the cause and as the effect, assuming diversity of forms.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अवयवमुगाकल ब्रह्ममे चॆप्पबडुचुन्नदि.
+वेदार्थ संग्रहः
+विवरणमु:- पैनि निर्देशिंचिन महर्षि वचनमुलु परब्रह्ममु नकुनु ई कंटि कगुपिंचु समस्त प्रपंचमुनकुनुगल संबंधमु शरीर—शरीरिभावमनि स्पष्टपरचुचुन्नवि. अनगा ई भौतिकदेहमु नकु_दानिलोगल जीवुनकु ऎट्लु विडदीयरानि संबंधमुन्नदो, अट्ले ई जीवजडात्मक प्रपंचमु ब्रह्ममुनकु शरीरमनियु, अंदुवलनने विडदीयरानि यंशमैयुन्नदियु स्पष्टपरचुचुन्नवि. पूर्वमु सद्विद्या प्रकरणादि वाक्यमुल समन्वयिंचुनप्पुडु चूपिन शुत्रुलुकूड ई शरीर-शरीरि भावमुने सूचिंचुचुन्नवि. दीनिनिबट्टिये श्रुतिवाक्यमुललोनु, इतरत्रकूड 'सामानाधिकरण्यमु' लक्षण अक्क रलेकये कुदुरुचुन्नदनि पूर्वमे निरूपिंपबडिनदि. दीनिनिबट्टि शांक रादि मतमुलकंटॆ निदि विलक्षणमनि स्पष्टमु. (पुटलु 107, 108, 100 चूड नगुनु.]
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथा च बहु स्यां प्रजायेयेत्ययमर्थः संपन्नो भवति । 
@@ -165,6 +216,25 @@ title = "०७ प्रलये सृष्टौ च विशिष्ट�
 इसलिये ब्रह्म का चेतनाचेतनों के साथ  
 सदा शरीरात्मभावसम्बन्ध बना रहता है ।  
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+After srishti it assumes a gross manifestation.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The sentient and non-sentient entities constitute those forms.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ सामानाधिकरण्यंहिद्वयोः पदयोः प्रकारद्वय-
+
+'
 </details>
 
 <details><summary>मूलम्</summary>

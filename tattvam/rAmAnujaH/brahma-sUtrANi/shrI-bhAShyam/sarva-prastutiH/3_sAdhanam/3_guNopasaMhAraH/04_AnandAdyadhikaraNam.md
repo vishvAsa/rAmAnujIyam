@@ -21,17 +21,9 @@ title = "०४ आनन्दाद्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-प्राणाविद्याविषयमन्यदपि निरूपणमनन्तरमेव करिष्यते।
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-प्राण-विद्याङ्ग-विषयम् अन्यद् अपि निरूपणम् ... ... आनन्दादयः प्रधानस्य ॥ 3-3-11 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA IV: ĀNANDĀDYADHIKARAṆA**
 
@@ -46,6 +38,17 @@ Another investigation which relates to the component parts of the prāṇa-vidy�
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्राणाविद्याविषयमन्यदपि निरूपणमनन्तरमेव करिष्यते।
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+प्राण-विद्याङ्ग-विषयम् अन्यद् अपि निरूपणम् ... ... आनन्दादयः प्रधानस्य ॥ 3-3-11 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा प्राणस्य वसिष्ठत्वाद्य्-अनुसन्धानेन विना ज्यैष्ठ्य-श्रैष्ठ्यानुसन्धानानुपपत्तेर् अनुक्तानाम् अपि वसिष्ठत्वादीनां  
@@ -55,12 +58,9 @@ Another investigation which relates to the component parts of the prāṇa-vidy�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-यथा प्राणस्य वसिष्ठत्वाद्यनुसन्धानेन विना ज्यैष्ठ्यश्रैष्ठ्यानुसन्धनानुपपत्तेरनुक्तानामपि वसिष्ठत्वादीनां कौषीतकिप्राणविद्यायां प्राप्तिः; तथा ब्रह्मस्वरूपानुसन्धानं यैर्गुणैर्विना नोपपद्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as, in the case of the prāṇa, the meditation on the qualities of being the eldest and most praiseworthy cannot appropriately come to pass without the meditation on the qualities of richness etc., and therefore there is the acceptance of the qualities of richness etc. in the prāṇa-vidyā of the Kaushītakins, even though they are [not] mentioned (there); similarly, without whatever qualities, the meditation on the essential nature of the Brahman is impossible to achieve,
 </details>
@@ -68,6 +68,12 @@ Just as, in the case of the prāṇa, the meditation on the qualities of being t
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि प्राण की वसिष्ठता आदि के अनुसंधान के बिना ज्येष्ठता-श्रेष्ठता आदि की प्रतीति नहीं होती इस बात को बतलाये बिना ही, वसिष्ठता आदि गुणों का कौषीतकि प्राणविद्या में जो उल्लेख है तथा बिना समस्त गुणों की जानकारी के ब्रह्म का स्वरूप ज्ञान संभव नहीं है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा प्राणस्य वसिष्ठत्वाद्यनुसन्धानेन विना ज्यैष्ठ्यश्रैष्ठ्यानुसन्धनानुपपत्तेरनुक्तानामपि वसिष्ठत्वादीनां कौषीतकिप्राणविद्यायां प्राप्तिः; तथा ब्रह्मस्वरूपानुसन्धानं यैर्गुणैर्विना नोपपद्यते;
 </details>
 </details>
 
@@ -79,12 +85,9 @@ Just as, in the case of the prāṇa, the meditation on the qualities of being t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-ते ब्रह्मविद्यासु सर्वास्वप्यनुसन्धेया इत्ययमर्थः – प्रतिपाद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 they have to be meditated upon, indeed, in all the meditations on the Brahman; this topic is dealt with thus:—
 </details>
@@ -95,6 +98,12 @@ they have to be meditated upon, indeed, in all the meditations on the Brahman; t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ते ब्रह्मविद्यासु सर्वास्वप्यनुसन्धेया इत्ययमर्थः – प्रतिपाद्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **३६५. आनन्दादयः प्रधानस्य ॥ ३–३–११ ॥**
@@ -102,21 +111,24 @@ they have to be meditated upon, indeed, in all the meditations on the Brahman; t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. Bliss and other qualities, as belonging to the subject of the qualities.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३६५. आनन्दादयः प्रधानस्य ॥ ३–३–११ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 11. Ānandādayaḥ pradhānasya (365)**
 
 The qualities of (being) bliss etc. (are to be included in all meditations, because there is no distinction throughout) in regard to the Possessor of the qualities.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३६५. आनन्दादयः प्रधानस्य ॥ ३–३–११ ॥**
 </details>
 </details>
 
@@ -130,9 +142,22 @@ The qualities of (being) bliss etc. (are to be included in all meditations, beca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The point to be decided here is whether, or not, the essential qualities of Brahman are to be included in all meditations on the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here what is enquired into is whether or not in all the meditations on the Supreme Being there is the inclusion of the qualities of the essential nature of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के स्वरूपगत गुणों का सभी विद्याओं में उपसंहार है या नहीं इस पर विचार करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -156,16 +181,6 @@ The point to be decided here is whether, or not, the essential qualities of Brah
 **आनन्दादयः** - आनन्दत्वादयः ।  
 **"द्व्येकयोः"** इतिवत् ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here what is enquired into is whether or not in all the meditations on the Supreme Being there is the inclusion of the qualities of the essential nature of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म के स्वरूपगत गुणों का सभी विद्याओं में उपसंहार है या नहीं इस पर विचार करते हैं।
-</details>
 </details>
 
 ## पूर्वपक्षः युक्तिसहितः
@@ -178,9 +193,22 @@ Here what is enquired into is whether or not in all the meditations on the Supre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Since there is no valid reason for including in a meditation those qualities which are not expressly mentioned in the section containing that meditation, only those qualities which are thus expressly mentioned should be included!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As there is no sanction for the inclusion of the qualities that are not mentioned in the contexts which are under reference (and in other parallel contexts), the inclusion can only be of those (qualities) that are declared to exist in the particular context itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भिन्न प्रकरणों में कहे गये गुणों के उपसंहार का कोई प्रमाण नहीं मिलता, इसलिए ज्ञात होता है कि प्रस्तुत प्रकरण में कहे गए गुणों का स्वतः में ही उपसंहार है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -198,16 +226,6 @@ Since there is no valid reason for including in a meditation those qualities whi
 **अप्रकरणेति** - स्व-प्रकरणे समान-प्रकरणे चानधीतानाम् उपसंहारे ऽतिप्रसङ्गाद् इति भावः ।  
 **अभेदाद् इति वर्त्तत** इति - **"सर्वाभेदाद् अन्यत्रेमे"** इति सूत्र-स्थाभेद-शब्दो ऽत्रानुवर्त्तत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As there is no sanction for the inclusion of the qualities that are not mentioned in the contexts which are under reference (and in other parallel contexts), the inclusion can only be of those (qualities) that are declared to exist in the particular context itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भिन्न प्रकरणों में कहे गये गुणों के उपसंहार का कोई प्रमाण नहीं मिलता, इसलिए ज्ञात होता है कि प्रस्तुत प्रकरण में कहे गए गुणों का स्वतः में ही उपसंहार है।
-</details>
 </details>
 
 ## सिद्धान्तः सयुक्तिकः
@@ -219,17 +237,14 @@ As there is no sanction for the inclusion of the qualities that are not mentione
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view is negatived by the Sūtra. The clause, 'on account of non-difference,' has to be carried on from the preceding Sūtra.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं प्राप्ते ब्रूमः – आनन्दादयः प्रधानस्य – अभेदादिति वर्तते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, we give the reply thus: "The qualities of (being) bliss etc. (are to be included in all meditations, because there is no distinction throughout) in regard to the Possessor of the qualities." The expression, "because there is no distinction," is continued here from the previous Sūtra.
 </details>
@@ -237,6 +252,12 @@ If it be so arrived at, we give the reply thus: "The qualities of (being) bliss 
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त कथन पर सिद्धान्त बतलाते हैं कि पूर्व सूत्र से "अभेदात्" पद की इस सूत्र में भी अनुवृत्ति है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं प्राप्ते ब्रूमः – आनन्दादयः प्रधानस्य – अभेदादिति वर्तते;
 </details>
 </details>
 
@@ -249,9 +270,24 @@ If it be so arrived at, we give the reply thus: "The qualities of (being) bliss 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the 'subject of the qualities,' i.e. Brahman is the same in all meditations, the qualities which do not exist apart from their subject, viz. bliss, and so on, are to be comprised in all meditations.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because in all the meditations there is no distinction in regard to the Pradhāna, that is, the Brahman who is possessed of the qualities, and as the qualities are inseparably associated with the Possessor of the qualities everywhere (in all meditations about Him), His qualities such as (being) bliss and others have to be included. (Note 1122)
+
+> **Note 1122:** The qualities of the Brahman here under reference are being bliss, being the True (or the Real), being knowledge, purity and infinity. (See under Sūtra 13). They appertain to His essential nature, because there can be no knowledge of this essential nature without the knowledge of these qualities. They are related to Him, it has been said, like radiance to a precious stone or scent to a flower. Other qualities of the Brahman are cognised as qualifying an essential nature already determined by the above-mentioned five qualities.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिससे अर्थ होता है कि आनंदादि प्रधान गुणों वाले ब्रह्म का सभी उपासनाओं से अभेद संबंध होने से तथा गुण और गुणी की अपृथक्ता होने से, आनंदादि गुणों का सभी विद्याओं में उपसंहार करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -268,18 +304,6 @@ As the 'subject of the qualities,' i.e. Brahman is the same in all meditations, 
 **गुणानाम्** इति साधारण-शब्द-निर्देश उत्तर-सूत्र-शङ्कोत्थानार्थः,  
 **आनन्दादयः** - आनन्दत्वादयः **"द्व्येकयोः"** इतिवत् भाव-प्रधानो निर्देशः ॥ 11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because in all the meditations there is no distinction in regard to the Pradhāna, that is, the Brahman who is possessed of the qualities, and as the qualities are inseparably associated with the Possessor of the qualities everywhere (in all meditations about Him), His qualities such as (being) bliss and others have to be included. (Note 1122)
-
-> **Note 1122:** The qualities of the Brahman here under reference are being bliss, being the True (or the Real), being knowledge, purity and infinity. (See under Sūtra 13). They appertain to His essential nature, because there can be no knowledge of this essential nature without the knowledge of these qualities. They are related to Him, it has been said, like radiance to a precious stone or scent to a flower. Other qualities of the Brahman are cognised as qualifying an essential nature already determined by the above-mentioned five qualities.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिससे अर्थ होता है कि आनंदादि प्रधान गुणों वाले ब्रह्म का सभी उपासनाओं से अभेद संबंध होने से तथा गुण और गुणी की अपृथक्ता होने से, आनंदादि गुणों का सभी विद्याओं में उपसंहार करना चाहिए।
-</details>
 </details>
 
 ## प्रियशिरस्त्वादीनामपि सर्वत्रोपसंहारशङ्का-तन्निरासौ
@@ -292,9 +316,22 @@ Because in all the meditations there is no distinction in regard to the Pradhān
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But for the same reason then such qualities as 'having joy for its head' (Taitt. Up. II, 5) would also have to be included in all meditations on Brahman!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be objected as follows. If so, then, owing to inseparable association itself, the qualities of joy being the head etc., which are declared to be the qualities of the Brahman in the scriptural passage beginning with, "Joy is His head" (Taitt. Up. II. 5. 2), will have to find a place everywhere in the meditations on Him, like the qualities of (being) bliss etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शंका) ऐसा मानने से तो गुणी से अभिन्न आनंदादि की तरह आनंद के अंग प्रियशिर आदि जो कि—"तस्य प्रियमेव शिरः" इत्यादि में ब्रह्म के गुण रूप ही कहे गए हैं, उनका भी सब जगह उपसंहार करना होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -311,16 +348,6 @@ But for the same reason then such qualities as 'having joy for its head' (Taitt.
 
 अनन्तर-सूत्रस्य शङ्काम् आह - **एवं तर्हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be objected as follows. If so, then, owing to inseparable association itself, the qualities of joy being the head etc., which are declared to be the qualities of the Brahman in the scriptural passage beginning with, "Joy is His head" (Taitt. Up. II. 5. 2), will have to find a place everywhere in the meditations on Him, like the qualities of (being) bliss etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शंका) ऐसा मानने से तो गुणी से अभिन्न आनंदादि की तरह आनंद के अंग प्रियशिर आदि जो कि—"तस्य प्रियमेव शिरः" इत्यादि में ब्रह्म के गुण रूप ही कहे गए हैं, उनका भी सब जगह उपसंहार करना होगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -330,17 +357,14 @@ It may, however, be objected as follows. If so, then, owing to inseparable assoc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the next Sūtra negatives.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नेत्याह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, he (i.e., the Sūtrakāra) replies in the negative thus:—
 </details>
@@ -351,6 +375,12 @@ To this objection, he (i.e., the Sūtrakāra) replies in the negative thus:—
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नेत्याह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **३६६. प्रिय-शिरस्त्वाद्य्-अप्राप्तिर् उपचयापचयौ हि भेदे ॥ ३–३–१२ ॥**
@@ -358,21 +388,24 @@ To this objection, he (i.e., the Sūtrakāra) replies in the negative thus:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. Such qualities as having joy for its head, and so on, are not established, for if there were difference (of members) there would be increase and decrease.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३६६. प्रियशिरस्त्वाद्यप्राप्तिरुपचयापचयौ हि भेदे ॥ ३–३–१२ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 12. Priyaśirastvādyaprāptirupachayāpachayau hi bhede (366)**
 
 The qualities of having joy as the head (of the Brahman) etc. are not accepted (as qualities belonging to the Brahman); otherwise, bigness and smallness (will result to Him in different parts).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३६६. प्रियशिरस्त्वाद्यप्राप्तिरुपचयापचयौ हि भेदे ॥ ३–३–१२ ॥**
 </details>
 </details>
 
@@ -384,9 +417,22 @@ The qualities of having joy as the head (of the Brahman) etc. are not accepted (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The declaration that the essential qualities of Brahman are established for all meditations, does not imply that such attributes as 'having joy for its head' are equally established. For the latter are not qualities of Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When the acceptance of the qualities of the essential nature of the Brahman (in all meditations on Him) is stated, there is no acceptance of the qualities of having joy as the head etc., as they are not the qualities of the Brahman;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के स्वरूप भूत गुणों की गणना करने में, प्रियशिरत्व आदि गुणों की गणना नहीं हो सकती, क्योंकि वे ब्रह्म के गुण नहीं हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -410,16 +456,6 @@ The declaration that the essential qualities of Brahman are established for all 
 **अब्रह्म-गुणत्वात्** ब्रह्म-गुणत्वाभावात्, तद् एवोपपादयति ।  
 **ब्रह्मण** इति - भेद-पदं व्याचष्टे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When the acceptance of the qualities of the essential nature of the Brahman (in all meditations on Him) is stated, there is no acceptance of the qualities of having joy as the head etc., as they are not the qualities of the Brahman;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म के स्वरूप भूत गुणों की गणना करने में, प्रियशिरत्व आदि गुणों की गणना नहीं हो सकती, क्योंकि वे ब्रह्म के गुण नहीं हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -429,17 +465,14 @@ When the acceptance of the qualities of the essential nature of the Brahman (in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since they are mere elements in a figurative representation of Brahman under the form of an animal body.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्मणःपुरुषविधत्वरूपणमात्रान्तर्गतत्वात्प्रियशिरस्त्वादीनाम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 for the qualities of having joy as the head etc. fall within an anthropomorphic metaphor of the Brahman;
 </details>
@@ -447,6 +480,12 @@ for the qualities of having joy as the head etc. fall within an anthropomorphic 
 <details><summary>ललित-कृष्णः</summary>
 
 अपितु वे प्रियशिरता आदि, ब्रह्म के पुरुषविधत्व के निरूपण करने वाले अवान्तर गुण मात्र हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्मणःपुरुषविधत्वरूपणमात्रान्तर्गतत्वात्प्रियशिरस्त्वादीनाम्।
 </details>
 </details>
 
@@ -458,17 +497,14 @@ for the qualities of having joy as the head etc. fall within an anthropomorphic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Otherwise, i.e. if Brahman really possessed different members, such as head, wings, and so on, it would be liable to increase and decrease,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्यथा शिरःपक्षुपुच्छाद्यवयवभेदे सति ब्रह्मणोऽप्युपचयापचयौ प्रसज्येयाताम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 otherwise, if He has the distinctions of the head, sides, tail and other parts, then bigness and smallness will accrue to the Brahman (so far as His parts are concerned);
 </details>
@@ -479,6 +515,12 @@ otherwise, if He has the distinctions of the head, sides, tail and other parts, 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अन्यथा शिरःपक्षुपुच्छाद्यवयवभेदे सति ब्रह्मणोऽप्युपचयापचयौ प्रसज्येयाताम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा च सति **सत्यं ज्ञानम् अनन्तं ब्रह्म** (तै.आ.१.१) इत्यादि विरुध्यते ॥१२॥
@@ -486,9 +528,24 @@ otherwise, if He has the distinctions of the head, sides, tail and other parts, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this would be in conflict with texts such as 'the True, knowledge, infinite is Brahman.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and it being so, it will contradict such passages as, "The Brahman is existence, knowledge, infinity" (Taitt. Up. II. 1. 1). (Note 1123)
+
+> **Note 1123:** (i) The reference here is to Taitt. Up. (II. 5), where the Brahman, as consisting of bliss, is described in human form. Joy is said to be His head, pleasure and satisfaction His sides and bliss His very Self. (ii) The expression, 'upachayāpachayau', which occurs in the Sūtra, usually means 'increase and decrease'. But in the context here we have no change of magnitude dependent on time. There is mention of the head, sides etc. of the Brahman; and this evidently means that the head and what it stands for are different in size from the sides and what they stand for, and so on. Hence the above expression has to be rendered as 'bigness and smallness'. (iii) The Ś.P. has pointed out that the peculiar and auspicious form of the Lord is not denied by this aphorism. (iv) In addition to Taitt. Up. (II. 1. 1) referred to, Bṛih. Up. (III. 8. 8), where the Brahman is said to be neither gross nor atomic, neither long nor short, may be borne in mind.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो कि—"सत्यं ज्ञानमनन्तं ब्रह्म" इत्यादि ब्रह्मस्वरूप के विरुद्ध बात होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -517,18 +574,6 @@ and this would be in conflict with texts such as 'the True, knowledge, infinite 
 अतः स्थूलत्व-कृशत्व-रूपं प्रदेश-भेदेन युगपद्-भावि-परिमाण-तारतम्यम् अस्थूलत्वादि-श्रुति-विरुद्धं स्वरूपे प्रसञ्जनीयतया विवक्षितम् इति न कश्चिद् विरोध इति ।  
 त्व् अपरः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and it being so, it will contradict such passages as, "The Brahman is existence, knowledge, infinity" (Taitt. Up. II. 1. 1). (Note 1123)
-
-> **Note 1123:** (i) The reference here is to Taitt. Up. (II. 5), where the Brahman, as consisting of bliss, is described in human form. Joy is said to be His head, pleasure and satisfaction His sides and bliss His very Self. (ii) The expression, 'upachayāpachayau', which occurs in the Sūtra, usually means 'increase and decrease'. But in the context here we have no change of magnitude dependent on time. There is mention of the head, sides etc. of the Brahman; and this evidently means that the head and what it stands for are different in size from the sides and what they stand for, and so on. Hence the above expression has to be rendered as 'bigness and smallness'. (iii) The Ś.P. has pointed out that the peculiar and auspicious form of the Lord is not denied by this aphorism. (iv) In addition to Taitt. Up. (II. 1. 1) referred to, Bṛih. Up. (III. 8. 8), where the Brahman is said to be neither gross nor atomic, neither long nor short, may be borne in mind.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो कि—"सत्यं ज्ञानमनन्तं ब्रह्म" इत्यादि ब्रह्मस्वरूप के विरुद्ध बात होगी।
-</details>
 </details>
 
 ## अश्रुतानामप्युपसंहारे सर्वत्रापि सर्वप्रसक्ति-तत्परिहारौ
@@ -542,9 +587,22 @@ and it being so, it will contradict such passages as, "The Brahman is existence,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if this reasoning holds good, then all the infinite qualities belonging to Brahman such as lordly power, generosity, compassion, and so on – all of which are incapable of existing apart from the subject to which they belong—would have to be comprehended in all those meditations on Brahman where they are not expressly mentioned; and this could not possibly be done, as those qualities are infinite in number.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be objected as follows. The qualities of lordship, nobility, generosity, mercy and so on, which are certainly related to the Brahman, are innumerable in number; and merely because they are inseparably associated with Him, if those (qualities) which are not mentioned there are also to be included (in every meditation), then all the qualities would indeed in that manner find a place everywhere; and (such) inclusion is impossible, owing to their being innumerable in number.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार तो ब्रह्म संबंधी, ऐश्वर्य-गांभीर्य-औदार्य-कारुण्य आदि अनंत गुणों की, गुणी से अपृथक्ता होने से, जहाँ गुणों का कथन नहीं है, वहाँ भी समस्त गुणों की उपस्थिति अनिवार्य हो जायेगी; ब्रह्म के अनंत गुणों का उपसंहार संभव भी नहीं है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -562,16 +620,6 @@ But if this reasoning holds good, then all the infinite qualities belonging to B
 **ब्रह्म-सम्बन्धिनाम् एवेति** - अत्रैव-कारो ब्रह्म-सम्बन्ध-दार्ढ्यार्थः ।  
 ततश् चैश्वर्यादीनां वास्तवत्व-सिद्धिर् विवक्षिता भवति ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be objected as follows. The qualities of lordship, nobility, generosity, mercy and so on, which are certainly related to the Brahman, are innumerable in number; and merely because they are inseparably associated with Him, if those (qualities) which are not mentioned there are also to be included (in every meditation), then all the qualities would indeed in that manner find a place everywhere; and (such) inclusion is impossible, owing to their being innumerable in number.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार तो ब्रह्म संबंधी, ऐश्वर्य-गांभीर्य-औदार्य-कारुण्य आदि अनंत गुणों की, गुणी से अपृथक्ता होने से, जहाँ गुणों का कथन नहीं है, वहाँ भी समस्त गुणों की उपस्थिति अनिवार्य हो जायेगी; ब्रह्म के अनंत गुणों का उपसंहार संभव भी नहीं है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -581,17 +629,14 @@ It may, however, be objected as follows. The qualities of lordship, nobility, ge
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This difficulty the next Sūtra removes.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, he (i.e., the Sūtrakāra) replies thus:—
 </details>
@@ -602,6 +647,12 @@ To this objection, he (i.e., the Sūtrakāra) replies thus:—
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **३६७. इतरे त्व् अर्थ-सामान्यात् ॥ ३–३–१३ ॥**
@@ -609,21 +660,24 @@ To this objection, he (i.e., the Sūtrakāra) replies thus:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 13\. But the others, on account of equality with the thing.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३६७. इतरे त्वर्थसामान्यात् ॥ ३–३–१३ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 13. Itare tvarthasāmānyāt (367)**
 
 The other (qualities), however, (continue everywhere) because they are equal to the entity (they qualify).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३६७. इतरे त्वर्थसामान्यात् ॥ ३–३–१३ ॥**
 </details>
 </details>
 
@@ -634,12 +688,9 @@ The other (qualities), however, (continue everywhere) because they are equal to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तुशब्दश्चोद्यं व्यावर्तयति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'however', sets aside the above objection.
 </details>
@@ -650,6 +701,12 @@ The word, 'however', sets aside the above objection.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तुशब्दश्चोद्यं व्यावर्तयति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतरे तु – आनन्दादयः अर्थ-सामान्यात् सर्वत्रानुवर्तन्ते ।
@@ -657,12 +714,9 @@ The word, 'however', sets aside the above objection.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-इतरेतु – आनन्दादयः अर्थसामान्यात्सर्वत्रानुवर्तन्ते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "The other (qualities), however," that is, (being) bliss etc., continue everywhere, because they are equal to the entity (they qualify).
 </details>
@@ -670,6 +724,12 @@ The word, 'however', sets aside the above objection.
 <details><summary>ललित-कृष्णः</summary>
 
 आनंद आदि सामान्य अर्थ बोधक होने से सभी विद्याओं में अनुवृत्त हो सकते हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतरेतु – आनन्दादयः अर्थसामान्यात्सर्वत्रानुवर्तन्ते ।
 </details>
 </details>
 
@@ -682,19 +742,14 @@ The word, 'however', sets aside the above objection.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those other qualities which are 'equal to the thing,' i. e. which are attributes determining the essential character of the thing, and therefore necessarily entering into the idea of the thing, must be included in all meditations, no less than the thing itself. To this class belong qualities such as true being, knowledge, bliss, purity, infinity, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ये त्वर्थसमानाः – अर्थस्वरूपनिरूपणधर्मत्वेनार्थप्रतीत्यनुबन्धिनः;  
-तेऽर्थस्वरूपवत्सर्वत्रानुवर्तन्ते।  
-ते च गुणास्सत्यज्ञानानन्दामलत्वानन्तत्वानि।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Those qualities, indeed, which are equal to the entity—they are necessarily involved in the knowledge relating to that entity, because they are the properties that define the essential nature of the entity; they, like the essential nature of the entity, continue everywhere. And those qualities are existence, knowledge, bliss, purity and infinity.
 </details>
@@ -702,6 +757,14 @@ Those qualities, indeed, which are equal to the entity—they are necessarily in
 <details><summary>ललित-कृष्णः</summary>
 
 जो कि गुणी के समानार्थक गुण हैं, अर्थात् जो अर्थ स्वरूप के निरूपक होने से एकमात्र अर्थ प्रतीति के कारण ही गुण वाच्य हैं, वे जिस गुणी की अर्थ प्रतीति कराते हैं, उस गुणी की तरह ही, समस्त विद्याओं में अनुवृत्त हो सकते हैं। वे गुण—सत्य, ज्ञान, आनंद, अमलत्व और अनंतता ही हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ये त्वर्थसमानाः – अर्थस्वरूपनिरूपणधर्मत्वेनार्थप्रतीत्यनुबन्धिनः;  
+तेऽर्थस्वरूपवत्सर्वत्रानुवर्तन्ते।  
+ते च गुणास्सत्यज्ञानानन्दामलत्वानन्तत्वानि।
 </details>
 </details>
 
@@ -716,17 +779,14 @@ Those qualities, indeed, which are equal to the entity—they are necessarily in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For of Brahman – which by texts such as 'that from which all these beings,' &c. had been suggested as the cause of the world – the essential definition is given in texts such as 'the True, knowledge, infinite is Brahman'; 'bliss is Brahman,' and others;
 </details>
 
-<details><summary>मूलम्</summary>
-
-**यतो वा इमानि** (तै.भृगु.१) इत्यादिना जगत्कारणतयोपलक्षितं ब्रह्म सत्यं ज्ञानमनन्तं ब्रह्म (तै.आ.१.१) **आनन्दो ब्रह्म** (तै.भृगु.६.१) इत्यानन्दादिभिर्हि स्वरूपतो निरूप्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Brahman who was characterised with the help of an accidental characteristic as the cause of the world in the passage, "He from whom all these beings (are born)" (Taitt. Up. III. 1. 1), is defined through His own essential nature in the following and such other passages: "The Brahman is existence, knowledge, infinity" (Ibid. II. 1. 1) and "The Brahman is bliss" (Ibid. III. 6. 1).
 </details>
@@ -734,6 +794,12 @@ The Brahman who was characterised with the help of an accidental characteristic 
 <details><summary>ललित-कृष्णः</summary>
 
 “यतो वा इमानि” इत्यादि से, जगत् कारणरूप से उपलक्षित ब्रह्म ही "सत्यं ज्ञानमनन्तं ब्रह्म", "आनन्दो ब्रह्म" इत्यादि वाक्यों में आनंद आदि रूपवाले निरूपण किये गए हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**यतो वा इमानि** (तै.भृगु.१) इत्यादिना जगत्कारणतयोपलक्षितं ब्रह्म सत्यं ज्ञानमनन्तं ब्रह्म (तै.आ.१.१) **आनन्दो ब्रह्म** (तै.भृगु.६.१) इत्यानन्दादिभिर्हि स्वरूपतो निरूप्यते।
 </details>
 </details>
 
@@ -745,17 +811,14 @@ The Brahman who was characterised with the help of an accidental characteristic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence, in order that a true notion may be formed of Brahman as the object of meditation, such qualities as true being, bliss, and so on, have to be included in all meditations on Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत उपास्यब्रह्मस्वरूपावगमाय सर्वासु विद्यास्वानन्दादयोऽनुवर्तन्ते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, for the purpose of comprehending the essential nature of the Brahman who is the object of meditation, the qualities of bliss etc. continue in all the vidyās.
 </details>
@@ -763,6 +826,12 @@ Therefore, for the purpose of comprehending the essential nature of the Brahman 
 <details><summary>ललित-कृष्णः</summary>
 
 उपास्य ब्रह्म स्वरूप की प्रतीति के लिए ही सभी विद्याओं में बार-बार अनुवर्त्तन किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत उपास्यब्रह्मस्वरूपावगमाय सर्वासु विद्यास्वानन्दादयोऽनुवर्तन्ते।
 </details>
 </details>
 
@@ -777,9 +846,24 @@ Therefore, for the purpose of comprehending the essential nature of the Brahman 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such additional qualities, on the other hand, as e.g. compassion, which indeed cannot exist apart from the subject to which they belong, but are not necessary elements of the idea of Brahman, are to be included in those meditations only where they are specially mentioned.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But those qualities of mercy etc., which are made out as belonging to the Brahman whose essential nature has been (already) determined, even though they remain inseparably associated with the possessor of the qualities, are not necessarily involved in the knowledge of the Brahman; therefore, those of them which are declared in the scripture in any place, there they have to be included; thus, it is all unobjectionable. (Note 1124)
+
+> **Note 1124:** A guṇa is an essential attribute, knowledge about which is necessary for the knowledge of the object it qualifies. In this sense the attribute is 'equal' to the object. An upalakṣaṇa is a secondary or accidental attribute, which does not form a part of all the cognitions of the object it qualifies. "Indeed, all accidental characteristics are seen to be the means of apprehending under a different form a thing already known in some one particular form." (Vol. I, p. 230). The Brahman is bliss; He is also the cause of the world. In the former case, we have a svarūpa-guṇa, in the latter an upalakṣaṇa. (See Vol. I, pp. 230-2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकार से निरूपित ब्रह्म के कारुण्य आदि प्रसिद्ध गुणों की गुणी से अपृथक् स्थिति होते हुए भी, उन गुणों से एकमात्र ब्रह्म की ही प्रतीति होती हो, अन्य की नहीं, ऐसा कोई अनुबंध न होने के कारण वे कारुण्य आदि गुण जहाँ कहे गए हैं, उनका वहीं उपसंहार होगा, अन्यत्र नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -822,18 +906,6 @@ Such additional qualities, on the other hand, as e.g. compassion, which indeed c
 अमलत्व-श्रुतिः **"निष्कलं निष्क्रियम्"**, **"अपहतपाप्मा"** इत्यादिर् द्रष्टव्या।  
 **स्वरूपतः** - असाधारणाकारेण ॥ 13 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But those qualities of mercy etc., which are made out as belonging to the Brahman whose essential nature has been (already) determined, even though they remain inseparably associated with the possessor of the qualities, are not necessarily involved in the knowledge of the Brahman; therefore, those of them which are declared in the scripture in any place, there they have to be included; thus, it is all unobjectionable. (Note 1124)
-
-> **Note 1124:** A guṇa is an essential attribute, knowledge about which is necessary for the knowledge of the object it qualifies. In this sense the attribute is 'equal' to the object. An upalakṣaṇa is a secondary or accidental attribute, which does not form a part of all the cognitions of the object it qualifies. "Indeed, all accidental characteristics are seen to be the means of apprehending under a different form a thing already known in some one particular form." (Vol. I, p. 230). The Brahman is bliss; He is also the cause of the world. In the former case, we have a svarūpa-guṇa, in the latter an upalakṣaṇa. (See Vol. I, pp. 230-2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकार से निरूपित ब्रह्म के कारुण्य आदि प्रसिद्ध गुणों की गुणी से अपृथक् स्थिति होते हुए भी, उन गुणों से एकमात्र ब्रह्म की ही प्रतीति होती हो, अन्य की नहीं, ऐसा कोई अनुबंध न होने के कारण वे कारुण्य आदि गुण जहाँ कहे गए हैं, उनका वहीं उपसंहार होगा, अन्यत्र नहीं।
-</details>
 </details>
 
 ## प्रियशिरस्त्वादीनामपि श्रुतितः अर्थप्रतीत्यनुबन्धित्वदर्शनम्
@@ -852,9 +924,22 @@ But those qualities of mercy etc., which are made out as belonging to the Brahma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, if 'having joy for its head' and the like are not qualities of Brahman, but merely serve the purpose of a figurative representation of Brahman, for what purpose then is this representation introduced? For if something is represented as something else, there must be some motive for doing so. Where, e.g. the sacred text compares the meditating devotee to a charioteer, its body and organs to a chariot, and so on, it does so for the purpose of assisting the subjection to the Self of the means of meditation, i.e. the body, the senses, and so on. But in the present case no such purpose is to be discerned, and hence it must needs be admitted that having joy for its head, and so on, are real qualities of Brahman.--The next Sūtra disposes of this difficulty.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said as follows. Because they lead to (the postulation of) bigness and smallness (in the parts of the Brahman), if the qualities of having joy as the head etc. are intended merely for an anthropomorphic representation of the Brahman but are not the qualities of the Brahman, then it is asked with what object He who does not possess that form is metaphorically represented as having that form. There must surely be some purpose in metaphorically describing one who is not such as having that form. For instance, in the passage beginning with, "Know the (individual) self to be the rider in the chariot" (Kaṭh. Up. III. 3), the metaphorical representation of the worshipper and his auxiliary instruments as the rider in the chariot and the chariot etc., has been stated as having been done with the object of (teaching) the control of the body and the senses etc., which are the auxiliary instruments of meditation. And here no such object whatever is seen; thus, perforce, the qualities of having joy as the head etc. have to be admitted as the qualities of the Brahman. To this objection, he (i.e., the Sūtrakāra) replies thus:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि—ब्रह्म के पुरुषविधत्व की ही पक्षिरूप से कल्पना की गई है उसी के लिए प्रियशिरत्व आदि कल्पित हैं, वस्तुतः वे परमात्मा के गुण नहीं हैं। यदि ऐसा ही है तो, ब्रह्म के पक्षिरूप कल्पना का प्रयोजन क्या होगा? असंभव वस्तु की संभव कल्पना का कोई न कोई प्रयोजन अवश्य होता है। जैसे कि "आत्मा को रथी जानो" इत्यादि कल्पना में उपासक जीव और उसकी साधना के उपकरण इन्द्रिय आदि का रथी-रथ आदि रूपों से जो निरूपण किया गया है, वह उपासना के साधनभूत शरीरेन्द्रियादि के वशीकरण के लिए है, वही उसका प्रयोजन है। इस प्रकार का कोई भी प्रयोजन, पक्षिरूप की कल्पना में तो दीखता नहीं, इसलिए अगत्या प्रियशिरता आदि को परमात्मा का ही गुण मानना पड़ेगा। इसका उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -872,16 +957,6 @@ But, an objection is raised, if 'having joy for its head' and the like are not q
 अनन्तर-सूत्र-शङ्काम् आह - **यदीति** ।  
 अतथा-भूतस्य तथात्व-रूपणे प्रयोजनं दृष्टम्, अत्र तु प्रयोजनाभावात् प्रिय-शिरस्त्वादिकं न रूपण-मात्रम् अपि तु गुण एवेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said as follows. Because they lead to (the postulation of) bigness and smallness (in the parts of the Brahman), if the qualities of having joy as the head etc. are intended merely for an anthropomorphic representation of the Brahman but are not the qualities of the Brahman, then it is asked with what object He who does not possess that form is metaphorically represented as having that form. There must surely be some purpose in metaphorically describing one who is not such as having that form. For instance, in the passage beginning with, "Know the (individual) self to be the rider in the chariot" (Kaṭh. Up. III. 3), the metaphorical representation of the worshipper and his auxiliary instruments as the rider in the chariot and the chariot etc., has been stated as having been done with the object of (teaching) the control of the body and the senses etc., which are the auxiliary instruments of meditation. And here no such object whatever is seen; thus, perforce, the qualities of having joy as the head etc. have to be admitted as the qualities of the Brahman. To this objection, he (i.e., the Sūtrakāra) replies thus:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि—ब्रह्म के पुरुषविधत्व की ही पक्षिरूप से कल्पना की गई है उसी के लिए प्रियशिरत्व आदि कल्पित हैं, वस्तुतः वे परमात्मा के गुण नहीं हैं। यदि ऐसा ही है तो, ब्रह्म के पक्षिरूप कल्पना का प्रयोजन क्या होगा? असंभव वस्तु की संभव कल्पना का कोई न कोई प्रयोजन अवश्य होता है। जैसे कि "आत्मा को रथी जानो" इत्यादि कल्पना में उपासक जीव और उसकी साधना के उपकरण इन्द्रिय आदि का रथी-रथ आदि रूपों से जो निरूपण किया गया है, वह उपासना के साधनभूत शरीरेन्द्रियादि के वशीकरण के लिए है, वही उसका प्रयोजन है। इस प्रकार का कोई भी प्रयोजन, पक्षिरूप की कल्पना में तो दीखता नहीं, इसलिए अगत्या प्रियशिरता आदि को परमात्मा का ही गुण मानना पड़ेगा। इसका उत्तर देते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -891,21 +966,24 @@ It may, however, be said as follows. Because they lead to (the postulation of) b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 14\. For meditation, owing to the absence of purpose.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३६८. आध्यानाय प्रयोजनाभावात् ॥ ३–३–१४ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 14. Ādhyānāya prayojanābhāvāt (368)**
 
 For the purpose of constant meditation (the qualities are taught); because there is no other use (for them).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३६८. आध्यानाय प्रयोजनाभावात् ॥ ३–३–१४ ॥**
 </details>
 </details>
 
@@ -919,9 +997,22 @@ For the purpose of constant meditation (the qualities are taught); because there
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As no other purpose can be assigned, the text must be supposed to represent Brahman as having joy for its head, and so on, for the purpose of meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because it is of no other use, this teaching with the help of a figure is given for the purpose of constant meditation. Constant meditation is continuous thinking, which is spoken of as worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त कल्पना का कोई अन्य प्रयोजन नहीं है, केवल आध्यान के लिए ही उक्त कल्पना की गई है। आध्यान अर्थात् अनुचिन्तन, उपासना को कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -948,16 +1039,6 @@ As no other purpose can be assigned, the text must be supposed to represent Brah
 **आध्यानम् अनुचिन्तनम्** इति - **"स्याच् चिन्ता स्मृतिर् आध्यानम्"** इति हि नैघण्टुकाः, उपासनोपयोगि-शास्त्र-जन्य-ज्ञान-सिद्ध्य्-अर्थम् इत्य् अर्थः ।  
 परोक्षार्थस्य बुद्धाव् आरोपणं शिरः-पक्षादि-रूपणाद् एव हि भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because it is of no other use, this teaching with the help of a figure is given for the purpose of constant meditation. Constant meditation is continuous thinking, which is spoken of as worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त कल्पना का कोई अन्य प्रयोजन नहीं है, केवल आध्यान के लिए ही उक्त कल्पना की गई है। आध्यान अर्थात् अनुचिन्तन, उपासना को कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -970,19 +1051,14 @@ Because it is of no other use, this teaching with the help of a figure is given 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order to accomplish the meditation on Brahman which is enjoined in the text 'he who knows (i.e. meditates on) Brahman reaches the Highest,' the text represents the Brahman consisting of bliss as made up of joy, satisfaction, &c., and compares these to the head, the wings, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ब्रह्मविदाप्नोति परम्** (तै.आ.१.१) इत्यत्रोपदिष्टाध्यानरूपवेदनसिद्धये ह्यानन्दमयब्रह्मप्रतिपत्त्यर्थमानन्दमयं ब्रह्म प्रियमोदादिरूपेण विभज्य शिरःपक्षादित्वेन रूपयित्वोपदिश्यते।  
-यथाऽन्नमयः पुरुषः अयं देहः शिरःपक्षादिभिः;  
-**तस्येदमेव शिरः** (तै.आ.१.१) इत्यादिना बुद्धावारोप्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 There is the passage:—"He who knows the Brahman attains the highest" (Taitt. Up. II. 1. 1); for the sake of acquiring the knowledge taught here which consists of constant meditation, the Brahman who consists of bliss has to be known; with that object in view, the Brahman who consists of bliss is divided into the form of joy, pleasure etc., and is taught through the metaphorical representation of head, sides etc. The person who consists of food, which is this body, is made to reach the intellect, through the head and sides etc., as given in the passage beginning with, "This itself is his head" (Ibid. II. 1. 1).
 </details>
@@ -990,6 +1066,14 @@ There is the passage:—"He who knows the Brahman attains the highest" (Taitt. U
 <details><summary>ललित-कृष्णः</summary>
 
 "ब्रह्मवेत्ता परमात्मा को प्राप्त करता है" इस वाक्य में आध्यान रूप वेदन का उपदेश दिया गया है, उसकी सिद्धि के लिए ही, आनंदमय ब्रह्म का विवेचन, प्रियमोद आदि रूपों से विभक्त करके, शिर पंख आदि रूपों से किया गया है। जैसे कि पुरुष पदवाच्य, अन्नमय स्थूल देह को "यही उसका शिर है" इत्यादि से शिर-पक्षादियुक्त विशिष्ट रूप से बुद्धि में आरोपित करने के लिए कल्पना की गई है
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**ब्रह्मविदाप्नोति परम्** (तै.आ.१.१) इत्यत्रोपदिष्टाध्यानरूपवेदनसिद्धये ह्यानन्दमयब्रह्मप्रतिपत्त्यर्थमानन्दमयं ब्रह्म प्रियमोदादिरूपेण विभज्य शिरःपक्षादित्वेन रूपयित्वोपदिश्यते।  
+यथाऽन्नमयः पुरुषः अयं देहः शिरःपक्षादिभिः;  
+**तस्येदमेव शिरः** (तै.आ.१.१) इत्यादिना बुद्धावारोप्यते;
 </details>
 </details>
 
@@ -1001,12 +1085,9 @@ There is the passage:—"He who knows the Brahman attains the highest" (Taitt. U
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-यथा च प्राणमयमनोमयविज्ञानमयाः **तस्य प्राण एव शिरः** (तै.आ.२.३) इत्यादिना प्राणाद्यवयवैर्बुद्धावारोप्यन्ते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, those (entities) consisting of the prāṇa, consisting of the mind and consisting of knowledge, are made to reach the intellect by means of the various parts of the prāṇa etc., as given in the passage beginning with, "Prāṇa is his head" (Ibid. II. 2. 3).
 </details>
@@ -1014,6 +1095,12 @@ Again, those (entities) consisting of the prāṇa, consisting of the mind and c
 <details><summary>ललित-कृष्णः</summary>
 
 तथा प्राणमय, मनोमय, विज्ञानमय इत्यादि को "तस्य प्राण एव शिरः" इत्यादि से प्राण आदि के अवयवों से बुद्धि में आरोपित करने के लिए कल्पना की गई,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा च प्राणमयमनोमयविज्ञानमयाः **तस्य प्राण एव शिरः** (तै.आ.२.३) इत्यादिना प्राणाद्यवयवैर्बुद्धावारोप्यन्ते;
 </details>
 </details>
 
@@ -1026,9 +1113,22 @@ Again, those (entities) consisting of the prāṇa, consisting of the mind and c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self of bliss, which is the inmost of all the Selfs mentioned in the text, is by this means represented to the mind in a definite shape; just as in the preceding sections the Self of food, the Self of breath, and the rest had similarly been represented in definite shapes, consisting of head, wings, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the same manner, even He who is a distinct entity from these, who is their Internal Self and who consists of bliss, is made to reach the intellect for the purpose of constant meditation through the parts such as joy, pleasure etc., which are metaphorically expressed as the head, sides etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वैसे ही अन्नमय आदि से स्वतंत्र, उनके ही अंतरात्मा आनंदमय की, प्रियमोद आदि एकदेशीय विशेषताओं की शिर आदि रूपों में आध्यान करने के लिए कल्पना की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1041,16 +1141,6 @@ The Self of bliss, which is the inmost of all the Selfs mentioned in the text, i
 **प्रिय-मोदादिभिर् एक-देशैर्** इति - अतिशयित-सुखानाम् अपि  
 ब्रह्म-सुखैक-देशत्वेन ब्रह्मणो ऽपरिच्छिन्न-सुखत्वम् उक्तं भवतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the same manner, even He who is a distinct entity from these, who is their Internal Self and who consists of bliss, is made to reach the intellect for the purpose of constant meditation through the parts such as joy, pleasure etc., which are metaphorically expressed as the head, sides etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वैसे ही अन्नमय आदि से स्वतंत्र, उनके ही अंतरात्मा आनंदमय की, प्रियमोद आदि एकदेशीय विशेषताओं की शिर आदि रूपों में आध्यान करने के लिए कल्पना की गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1060,23 +1150,14 @@ In the same manner, even He who is a distinct entity from these, who is their In
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus the qualities of having joy for its head, &c. are merely secondary marks of the Self of bliss, they are not necessarily included in each meditation that involves the idea of that Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवमानन्दमयोपलक्षणत्वात् प्रियशिरस्त्वादीनां न सर्वदा आनन्दमयप्रतीतावनुवर्तन्ते ॥१४॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**न सर्वदेति** - शास्त्रेण प्रतिपत्तौ बुद्ध्य्-आरोहणाय प्रिय-शिरस्त्वादि प्रतिपत्तव्यम्, एवम् अपरिच्छिन्नानन्दे प्रतिपन्ने सत्य्  
-उपास्तौ प्रिय-शिरस्त्वादिकं नानुसन्धेयम् इत्य् अर्थः ॥ 14 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this manner, as the qualities of having joy as the head etc. are (merely) the secondary characteristics of Him who consists of bliss, they do not always continue in the knowledge relating to Him who consists of bliss. (Note 1125)
 
@@ -1089,6 +1170,18 @@ In this manner, as the qualities of having joy as the head etc. are (merely) the
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवमानन्दमयोपलक्षणत्वात् प्रियशिरस्त्वादीनां न सर्वदा आनन्दमयप्रतीतावनुवर्तन्ते ॥१४॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**न सर्वदेति** - शास्त्रेण प्रतिपत्तौ बुद्ध्य्-आरोहणाय प्रिय-शिरस्त्वादि प्रतिपत्तव्यम्, एवम् अपरिच्छिन्नानन्दे प्रतिपन्ने सत्य्  
+उपास्तौ प्रिय-शिरस्त्वादिकं नानुसन्धेयम् इत्य् अर्थः ॥ 14 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **३६९. आत्म-शब्दाच् च ॥ ३–३–१५ ॥**
@@ -1096,9 +1189,19 @@ In this manner, as the qualities of having joy as the head etc. are (merely) the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 15\. And on account of the term 'Self.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 15. Ātmaśabdāchcha (369)**
+
+Because the word, 'Ātman', occurs.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1109,13 +1212,6 @@ In this manner, as the qualities of having joy as the head etc. are (merely) the
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 आत्म-शब्दाच् च ॥ 3-3-15 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 15. Ātmaśabdāchcha (369)**
-
-Because the word, 'Ātman', occurs.
 </details>
 </details>
 
@@ -1130,9 +1226,22 @@ Because the word, 'Ātman', occurs.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That this is so further follows from the fact that in the clause 'different from this is the inner Self consisting of bliss' the term 'Self' is used. For as the Self cannot really possess a head, wings, and tail, its having joy for its head, and so on, can only be meant in a metaphorical sense, for the sake of easier comprehension.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage—"The Self within which consists of bliss is different" (Taitt. Up. II. 5. 1)—He who consists of bliss is pointed out by the word, 'Ātman', and the Ātman which has no parts cannot possibly have a head and sides: therefore, the qualities of having joy as the head etc. are made out to be a mere metaphorical representation for the purpose of easily understanding Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इससे भिन्न अन्तरात्मा आनंदमय है" इत्यादि वाक्य में आत्म का आत्मा शब्द से निर्देश किया गया है, आत्मा में शिर-पंख-पुच्छ आदि संभव नहीं हैं, इसलिए उसके प्रियशिरत्व आदि की कल्पना सुख प्राप्ति के लिए, रूपक मात्र ही प्रतीत होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1155,16 +1264,6 @@ That this is so further follows from the fact that in the clause 'different from
 आत्मनो निरवयवत्व-प्रसिद्धिम् उपजीव्य  
 प्रवृत्तम् इदं सूत्रम् इत्य् अभिप्रायेणाह - **आत्मनश् चेति** ॥ 15 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage—"The Self within which consists of bliss is different" (Taitt. Up. II. 5. 1)—He who consists of bliss is pointed out by the word, 'Ātman', and the Ātman which has no parts cannot possibly have a head and sides: therefore, the qualities of having joy as the head etc. are made out to be a mere metaphorical representation for the purpose of easily understanding Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इससे भिन्न अन्तरात्मा आनंदमय है" इत्यादि वाक्य में आत्म का आत्मा शब्द से निर्देश किया गया है, आत्मा में शिर-पंख-पुच्छ आदि संभव नहीं हैं, इसलिए उसके प्रियशिरत्व आदि की कल्पना सुख प्राप्ति के लिए, रूपक मात्र ही प्रतीत होते हैं।
-</details>
 </details>
 
 ## आत्मशब्दस्य अनात्मसाधारणत्वशङ्का-तत्परिहारौ
@@ -1178,9 +1277,22 @@ In the passage—"The Self within which consists of bliss is different" (Taitt. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, in the preceding sections, the term _Self_ had been applied to what is _not_ of the nature of Self – the text speaking of the Self of breath, the Self of mind, and so on; how then are we able to determine that in the phrase 'the Self of bliss' the term Self denotes a true _Self_?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said as follows. In these passages, "The Self who consists of the prāṇa is different" (Ibid. II. 2. 1) and "The Self who consists of the mind is different" (Ibid. II. 3. 2), the word, 'ātman', has been earlier used to denote objects other than the Ātman (or the Supreme Self), and it is hence asked how in the passage, "Different is the Self within who consists of bliss" (Taitt. Up. II. 5. 1), the word, 'Ātman', is definitely determined to denote the Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शंका) "इससे भिन्न अन्तरस्थ आत्मा प्राणमय है", "इससे भिन्न अन्तरस्थ आत्मा मनोमय है" इत्यादि वाक्यों में आत्मा शब्द का प्रयोग अनात्म—प्राण, मन आदि के लिए भी किया गया है, फिर इन वाक्यों के परवर्ती "इससे भिन्न अन्तरस्थ आत्मा आनंदमय है" इस वाक्य में प्रयुक्त आत्मा शब्द को परमात्मा विषयक ही कैसे निश्चय किया जा सकता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1198,16 +1310,6 @@ But, in the preceding sections, the term _Self_ had been applied to what is _not
 
 अनन्तर-सूत्रस्य शङ्काम् आह - **नन्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said as follows. In these passages, "The Self who consists of the prāṇa is different" (Ibid. II. 2. 1) and "The Self who consists of the mind is different" (Ibid. II. 3. 2), the word, 'ātman', has been earlier used to denote objects other than the Ātman (or the Supreme Self), and it is hence asked how in the passage, "Different is the Self within who consists of bliss" (Taitt. Up. II. 5. 1), the word, 'Ātman', is definitely determined to denote the Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शंका) "इससे भिन्न अन्तरस्थ आत्मा प्राणमय है", "इससे भिन्न अन्तरस्थ आत्मा मनोमय है" इत्यादि वाक्यों में आत्मा शब्द का प्रयोग अनात्म—प्राण, मन आदि के लिए भी किया गया है, फिर इन वाक्यों के परवर्ती "इससे भिन्न अन्तरस्थ आत्मा आनंदमय है" इस वाक्य में प्रयुक्त आत्मा शब्द को परमात्मा विषयक ही कैसे निश्चय किया जा सकता है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1217,17 +1319,14 @@ It may, however, be said as follows. In these passages, "The Self who consists o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This objection he (i.e., the Sūtrakāra) answers thus:
 </details>
@@ -1238,6 +1337,12 @@ This objection he (i.e., the Sūtrakāra) answers thus:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **३७०. आत्म-गृहीतिर् इतरवद् उत्तरात् ॥ ३–३–१६ ॥**
@@ -1245,21 +1350,24 @@ This objection he (i.e., the Sūtrakāra) answers thus:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 16\. There is reference to the Self, as in other places; on account of the subsequent passage.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३७०. आत्मगृहीतिरितरवदुत्तरात् ॥ ३–३–१६ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 16. Ātmagṛihītiritaravaduttarāt (370)**
 
 The denotation of the Self resembles other cases, as is evident from the later passage in the context.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३७०. आत्मगृहीतिरितरवदुत्तरात् ॥ ३–३–१६ ॥**
 </details>
 </details>
 
@@ -1271,9 +1379,22 @@ The denotation of the Self resembles other cases, as is evident from the later p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the clause, 'different from that is the Self of bliss,' the term Self can refer to the highest Self only; 'as in other cases,' i.e. as in other passages--'the Self only was this in the beginning; it thought, let me send forth the worlds,' and similar ones – the term 'Self' denotes the highest Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage, "Different is the Ātman within, who consists of bliss" (Taitt. Up. II. 5. 1), by the word, 'Ātman', only the Supreme Self is denoted; it "resembles other cases". For instance, in other passages such as the following, "The Self, indeed, this was in the beginning one only;......It saw (i.e., thought) 'May I create the world'" (Ait. Up. I. 1. 1), by the word, 'Ātman', the Supreme Self Himself is denoted; it resembles those cases.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इससे भिन्न अन्तरात्मा आनंदमय है" इस वाक्य में प्रयुक्त आत्म शब्द परमात्मवाची ही माना जायगा जैसे कि "सृष्टि से पूर्व एक मात्र आत्मा ही था। उसने इच्छा की कि—लोकों की सृष्टि करूँ" इत्यादि अन्य वाक्यों में आत्मा शब्द परमात्मवाची ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1296,16 +1417,6 @@ In the clause, 'different from that is the Self of bliss,' the term Self can ref
 **इतरवद्** इति - **"आत्मा वा इदम्"** इत्यादिष्व् अपि ।  
 **उत्तरात्** **"स ईक्षत"** इत्यादि-वाक्यात् परमात्मन एव ग्रहणम् इत्य् अर्थः ॥ 16 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage, "Different is the Ātman within, who consists of bliss" (Taitt. Up. II. 5. 1), by the word, 'Ātman', only the Supreme Self is denoted; it "resembles other cases". For instance, in other passages such as the following, "The Self, indeed, this was in the beginning one only;......It saw (i.e., thought) 'May I create the world'" (Ait. Up. I. 1. 1), by the word, 'Ātman', the Supreme Self Himself is denoted; it resembles those cases.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इससे भिन्न अन्तरात्मा आनंदमय है" इस वाक्य में प्रयुक्त आत्म शब्द परमात्मवाची ही माना जायगा जैसे कि "सृष्टि से पूर्व एक मात्र आत्मा ही था। उसने इच्छा की कि—लोकों की सृष्टि करूँ" इत्यादि अन्य वाक्यों में आत्मा शब्द परमात्मवाची ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1327,20 +1438,23 @@ In the passage, "Different is the Ātman within, who consists of bliss" (Taitt. 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 But whereby is this proved?
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why is this so?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुत एतत्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why is this so?
 </details>
 </details>
 
@@ -1352,18 +1466,14 @@ Why is this so?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'By the subsequent passage,' i.e. by the passage, 'he desired, may I be many, may I grow forth,'--which refers to the Self of bliss.
 </details>
 
-<details><summary>मूलम्</summary>
-
-उत्तरात् –
-**सोऽकामयत बहु स्यां प्रजायेय** (तै.आन.६.२) इत्यानन्दमयविषयादुत्तराद्वाक्यात् ॥१६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is evident from the later passage in the context," that is, from the passage: "He desired, 'May I become manifold and be born'" (Taitt. Up. II. 6. 1).
 </details>
@@ -1371,6 +1481,13 @@ Why is this so?
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त आनंदमय विषयक वाक्य के बाद के "उसने कामना की कि अनेक होकर जन्म लूँ" इत्यादि वाक्य से उस बात का स्पष्टीकरण हो जाता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्तरात् –
+**सोऽकामयत बहु स्यां प्रजायेय** (तै.आन.६.२) इत्यानन्दमयविषयादुत्तराद्वाक्यात् ॥१६॥
 </details>
 </details>
 
@@ -1383,9 +1500,19 @@ Why is this so?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17\. If it be said 'on account of connexion'; it may be so, on account of ascertainment.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 17. Anvayāditi chetsyādavadhāraṇāt (371)**
+
+If it be said (that such determination of the denotation of the 'Ātman' is not possible) because of logical connection (with the preceding passage), it is, indeed, possible, because of ascertainment.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1397,13 +1524,6 @@ Why is this so?
 
 अन्वयाद् इति चेत् स्याद् अवधारणात् ॥ 3-3-17 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 17. Anvayāditi chetsyādavadhāraṇāt (371)**
-
-If it be said (that such determination of the denotation of the 'Ātman' is not possible) because of logical connection (with the preceding passage), it is, indeed, possible, because of ascertainment.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1414,9 +1534,22 @@ If it be said (that such determination of the denotation of the 'Ātman' is not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But as in the preceding sections the term Self is seen to be connected with what is not of the nature of the Self, such as the Self of breath, and so on, it is not possible to draw a valid conclusion from the subsequent passage! It is possible, the Sūtra replies, 'on account of ascertainment.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+May it be said that in the earlier passages, the word, 'ātman', is seen to have logical connection with that which consists of the prāṇa and other such things which are different from the Ātman (or the Supreme Self), and that, therefore, it is not possible definitely to determine its meaning through the later passage. If so, it is stated in reply: "It is possible, indeed, on account of ascertainment." Surely, there is that definite determination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि पूर्वोक्त प्राणमय आदि अनात्म शब्दों से संबद्ध आनंदमय को परवर्ती वाक्य से निश्चित नहीं किया जा सकता, सो बात नहीं है, अवधारण से निश्चित किया जा सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1439,16 +1572,6 @@ But as in the preceding sections the term Self is seen to be connected with what
 **पूर्वत्रेत्यादि** - उपक्रमाधिकरण-न्यायेन  
 पूर्वानुगुणम् उत्तरं नेयं, तस्माद् उत्तर-वाक्यात् पूर्वस्यात्म-विषयत्वं न निश्चेयम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-May it be said that in the earlier passages, the word, 'ātman', is seen to have logical connection with that which consists of the prāṇa and other such things which are different from the Ātman (or the Supreme Self), and that, therefore, it is not possible definitely to determine its meaning through the later passage. If so, it is stated in reply: "It is possible, indeed, on account of ascertainment." Surely, there is that definite determination.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि पूर्वोक्त प्राणमय आदि अनात्म शब्दों से संबद्ध आनंदमय को परवर्ती वाक्य से निश्चित नहीं किया जा सकता, सो बात नहीं है, अवधारण से निश्चित किया जा सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1457,6 +1580,14 @@ May it be said that in the earlier passages, the word, 'ātman', is seen to have
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How?
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1467,11 +1598,6 @@ May it be said that in the earlier passages, the word, 'ātman', is seen to have
 
 **कुतः** इति ।  
 उपक्रमस्यापि तथात्वात् न तेनोत्तर-बाध इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How?
 </details>
 </details>
 
@@ -1484,9 +1610,22 @@ How?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the previous clause, 'from that Self there originated the Ether,' settles in the mind the idea of the highest Self, and that idea then is transferred in succession to the (so-called) Self of breath, the Self of mind, and so on, until it finally finds rest in the Self of bliss, beyond which there is no other Self; while at the same time the subsequent clause 'he desired' confirms the idea of the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"On account of ascertainment." Because in the earlier passage, also, namely, "From that Self, indeed, the spatial ether was produced" (Taitt. Up. II. 1. 1), the Supreme Self Himself is ascertained (as the subject) by means of the intellect. At first, the idea of the Self entered into what consists of the prāṇa and is other than what consists of food;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्नमय-प्राणमय आदि अवधारण से पूर्व भी "इस आत्मा से आकाश हुआ" इस आत्मा में परमात्मा ही बुद्धि में सरलतापूर्वक समझा जा सके इसलिए अन्नमय से भिन्न प्राणमय को सर्वप्रथम परमात्मा बुद्धि से प्रस्तुत किया गया;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1514,16 +1653,6 @@ For the previous clause, 'from that Self there originated the Ether,' settles in
 यस्यान्यद् अन्तरं नास्ति ईक्षणादिकं च श्रुतं, तस्मिन् परमात्म-बुद्धिर् आत्म-शब्दश् च प्रतिष्ठितौ;  
 एवं पूर्वत्रापि परमात्म-बुद्धि-विषय एवात्म-शब्द-प्रयोगाद् अयम् अप्य् आत्म-शब्दः परमात्म-विषय एवेति नात्रोपक्रम-बाध इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"On account of ascertainment." Because in the earlier passage, also, namely, "From that Self, indeed, the spatial ether was produced" (Taitt. Up. II. 1. 1), the Supreme Self Himself is ascertained (as the subject) by means of the intellect. At first, the idea of the Self entered into what consists of the prāṇa and is other than what consists of food;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्नमय-प्राणमय आदि अवधारण से पूर्व भी "इस आत्मा से आकाश हुआ" इस आत्मा में परमात्मा ही बुद्धि में सरलतापूर्वक समझा जा सके इसलिए अन्नमय से भिन्न प्राणमय को सर्वप्रथम परमात्मा बुद्धि से प्रस्तुत किया गया;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1533,12 +1662,9 @@ For the previous clause, 'from that Self there originated the Ether,' settles in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदनन्तरं च प्राणमयादनन्तरे मनोमये;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 after that, into what consists of the mind and is other than what consists of the prāṇa;
 </details>
@@ -1546,6 +1672,12 @@ after that, into what consists of the mind and is other than what consists of th
 <details><summary>ललित-कृष्णः</summary>
 
 उसके बाद प्राणमय से भिन्न मनोमय में
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदनन्तरं च प्राणमयादनन्तरे मनोमये;
 </details>
 </details>
 
@@ -1559,9 +1691,24 @@ after that, into what consists of the mind and is other than what consists of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term Self thus connects itself from the beginning with things which are not true Selfs, because the highest Self is as it were viewed in them.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+then into what consists of knowledge; thence the idea of the Supreme Self was taken to the Person consisting of bliss and established, because of there being no internal entity (mentioned subsequently) and owing also to the later passage, beginning with "He desired" (Taitt. Up. II. 6. 1). Hence, even in the beginning, the word, 'Ātman', has logical connection with other things than the Supreme Self through the idea of the Supreme Self entering into them; thus it is all unobjectionable. (Note 1126)
+
+> **Note 1126:** Can the later passage, Taitt. Up. (II. 6. 1), referred to in the previous Sūtra, take away the force of the earlier statements about what is made up of food etc.? First, there is the even earlier passage about the spatial ether being derived from the Ātman. Secondly, even in regard to what consists of food etc., the idea of the Ātman is not absent. Among these entities, each succeeding one is said to be more internal than the preceding one: and this notion of being internal is associated with the Ātman. Ultimately, nothing is stated to be more internal than He who consists of bliss; and there the idea of the Ātman finds its completion. (Ś.P.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा विज्ञानमय और फिर आनंदमय में परमात्म बुद्धि की गई। इसके बाद अन्त में कुछ कथ्य ही नहीं है यही एकमात्र सिद्धान्त है इसलिए "उसने कामना की" इत्यादि वाक्य से आत्म शब्द का परमात्मा अर्थ निश्चित हो जाने पर उपक्रम वाक्य में भी अपरमात्म (अन्नमय आदि) में परमात्म बुद्धि के लिए आत्म शब्द का संबंध दिखलाया गया है इसलिए उक्त मत निर्दोष है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1632,18 +1779,6 @@ The term Self thus connects itself from the beginning with things which are not 
 हिरण्य-गर्भस्य विद्याधिगमादयो लीला इति तु न युक्तं, लीलात्व-कल्पकाभावात्; **"तस्मिन् जज्ञे स्वयं ब्रह्मा"** इति तु वचनं परमात्मनः सर्व-शरीरकत्वान् मुख्यम्, हिरण्य-गर्भस्य क्षेत्रज्ञत्वं चानपोदित-सृज्यत्व-श्रुत्यादिभिः सिद्धम्, मोक्ष-धर्म-प्रभृतिषु चोपबृंहणेषु स्फुटतरम् इति नात्र प्रपञ्च्यते।  
 अतः **"आनन्दादयः"** इत्य् आरभ्य सप्तानां सूत्राणाम् अधिकरण-त्रैध-कल्पनम् अयुक्तम् ॥ 17 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-then into what consists of knowledge; thence the idea of the Supreme Self was taken to the Person consisting of bliss and established, because of there being no internal entity (mentioned subsequently) and owing also to the later passage, beginning with "He desired" (Taitt. Up. II. 6. 1). Hence, even in the beginning, the word, 'Ātman', has logical connection with other things than the Supreme Self through the idea of the Supreme Self entering into them; thus it is all unobjectionable. (Note 1126)
-
-> **Note 1126:** Can the later passage, Taitt. Up. (II. 6. 1), referred to in the previous Sūtra, take away the force of the earlier statements about what is made up of food etc.? First, there is the even earlier passage about the spatial ether being derived from the Ātman. Secondly, even in regard to what consists of food etc., the idea of the Ātman is not absent. Among these entities, each succeeding one is said to be more internal than the preceding one: and this notion of being internal is associated with the Ātman. Ultimately, nothing is stated to be more internal than He who consists of bliss; and there the idea of the Ātman finds its completion. (Ś.P.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा विज्ञानमय और फिर आनंदमय में परमात्म बुद्धि की गई। इसके बाद अन्त में कुछ कथ्य ही नहीं है यही एकमात्र सिद्धान्त है इसलिए "उसने कामना की" इत्यादि वाक्य से आत्म शब्द का परमात्मा अर्थ निश्चित हो जाने पर उपक्रम वाक्य में भी अपरमात्म (अन्नमय आदि) में परमात्म बुद्धि के लिए आत्म शब्द का संबंध दिखलाया गया है इसलिए उक्त मत निर्दोष है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1653,9 +1788,12 @@ then into what consists of knowledge; thence the idea of the Supreme Self was ta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'bliss and the rest.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

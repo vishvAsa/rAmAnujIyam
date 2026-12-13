@@ -27,6 +27,34 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 110. The epics and purānas tell us in the contexts treating of the subsistence and resorption of the world that this is the Supreme Entity.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Likewise in the Ithihasas and Puranas, while describing creation and dissolution, this (alone), Brahman or Narayana), is indicated to be the highest reality (paratattva):- In the Mahabharata occur the following (slokas):- "By whom was all this created, O Brahma (literally grand father,) both the moving and the non-moving? Whom do they go to at the time of dissolution (pralaya)?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Passing on to Itihasas (Epics) and Puranas, in the sections relating to the creation and destruction of the universe, an identical conclusion is reached on the question of the ultimate godhead.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ इतिहास पुराणमुलयंदु प्रतिपादिंपबडु परतत्त्वमु श्रीमन्नारायणुडे 1॥
+
+मू॥ इतिहास पुराणेषुच सृष्टिलयकरणयोः
+
+वेदार्थ संग्रहमु
+339
+</details>
+
 <details><summary>मूलम्</summary>
 
 इतिहासपुराणेषु च सृष्टिस्थितिप्रलयप्रकरणयोर् इदम् एव परतत्त्वम् इत्य् अवगम्यते । 
@@ -77,6 +105,31 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 इत्यादि कहकर 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+For instance the Mahabharata: "Who has created this entire world, animate and inanimate?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Tell me this; "Narayana has the (whole) world as His body;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+These questions are raised in the Mahabharata: ‘Whence is the creation of this world of moving and nonmoving entities?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इदमेन परतत्त्वामिति अवगम्यते। यथा महाभारते - "केनसृष्टमिदं सर्वं. जगत् स्थावरजंगमम्|
+
+प्र्रलयेच कमभ्येति तन्मे ब्रूहि पितामहः ' इतिवृष्टः, 'नारायणो जगन्मूर्ति : अनंतात्मा सनातनः॥' इत्यादिच वदन् ; 'ऋषयः पितरो देवामहाभूतानिधातवः॥ जंगमाजंगमंचेदं जगन्नारायणोद्भवम् ' इतिच।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -134,6 +187,37 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+And to whom shall it return?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He is the inner self (atma) of all; He is eternal".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Whither does it go at dissolution?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+4
+अनुवादमु:- इतिहासमुलयंदुनु सृष्टिनि, प्रळयमुनु निरूपिंचुनट्टि प्रकरणमुलंदु (भागमुलंदु) इदिये [नारायणा त्मकमगु तत्त्वमे] परतत्त्वमनि तॆलियुचुन्नदि. महाभारतमुन निट्लुन्नदि 'ऎव्वनिचे नी स्थावरजंगमात्मकमगु *(*कदलिकलेनि कदलिक कल वस्तुसमुदायरूपमगु) प्रपंचमंतयु सृजिंपबडिनदि? प्रलयकालमुन नॆव्वनिनि पॊंदुचुन्नदि? दानिनि, ओ पितामहा! (ब्रह्मा!) ना कॆरिगिंपुमु' (मोक्ष ध. 171-1) अनि यडुगबडिनवाडै - 'निखिलजगत्तुनु आकारमुगा कल्गिन श्रीमन्नारायणुडे अमेयमगु स्वरूपमुकल्गिन सनातनुडु' मुन्नगुनदि चॆप्पि - 'ऋषुलु, पितृ देवतलु, देवतलु, पृथिव्यादिमहाभूतमुलु, लोकादि धातुवुलु, कदलिक कल्गिन,
+कदलिकलेनि समस्तमगु प्रपंचमु नारायणुनि नुंडिये पुट्टिनदि? आनिय नु (ब्रह्म) (चॆप्पॆनु) (खा.मो. 171-12; आनु.शा.223).
+
+मूः प्राच्योदीच्यदाक्षिणात्य पाश्चात्य सर्वशि पै सर्वधर्म सर्वतत्त्व व्यवस्थायाम् इदिमेव सर्याप्त मित्यविगान परिगृहीतं वैष्णवं च पुराणम् | 'जन्माद्यस्ययतः' इतिजगज्जन्मादिकारणं ब्रह्मेत्यवगम्यते। तत् जन्मादि कारणं किमिति प्रश्नपूर्वकं-'विष्णोःसकाशादुद्भूतम्' इत्यादिना ब्रह्मस्वरूपविशेष प्रतिपादनैकपरतया
+340
+वेदार्थ संग्रहः
+
+प्रवृत्त मिति, सर्वसम्मतम् | तथातत्रैव -
+</details>
+
 <details><summary>मूलम्</summary>
 
 > ऋषयः पितरो देवा  
@@ -181,6 +265,34 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 इस प्रकार सर्वमान्य होकर यह पुराण  
 सर्वशिष्टों के द्वारा समाहत है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Tell us that, Grandfather: "[^262_566] to which Brahmā replies: "Nārāyaṇa, who is embodied by the world, the soul of the infinite, the One everlasting, etc"[^262_567] and also: "rsis, pitrs, gods, the great elements, the minerals: the entire world, animate and inanimate, springs from Nārāyaṇa"[^262_568] Likewise is set forth in the Visnupurana which is accepted without dissension by all instructed persons from the East, North, South and West as adequate in so far as it establishes all the laws and all the categories.
+[^262_566]: 566. MBh. 12, 182, 1.
+[^262_567]: 567. MBh. 12, 182, 12.
+[^262_568]: 568. MBh. 12, 7074 (C).
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"The rishis, the pitris, the gods, the great elements, the tissues of the body (dhatu) – this world consisting of moving and non-moving thingsall had their origin from Narayana". Note:-(1) shows that Brahman is both the material and the instrumental cause, (2) shows His being the instrumental cause, (3) shows His being the material cause, (4) shows His being the instrumental cause, (5) shows His being the material cause, (6) shows His being the instrumental cause.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Instruct me in this matter O Sire (Moksha. 181:1)’. They are answered by the grandfather, Bhisma: Narayana, whose form the universe is, is the infinite self, the eternal one (Moksha. 181:12)’ and ‘The sages, the manes, the gods, the great elements, the minerals, and in short, this whole universe, consisting of moving and non-moving entities originates from Narayana (Anu. 229)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+प्रकृतिर्यामयाख्याताव्यक्ताव्यक्त स्वरूपिणि पुरुषर्चाप्युथा-नेता लियेते परमात्मनि॥ परमाक्ष्मा चस र्वेषाम् आधारः परमेश्वरः॥ विष्णुनामा सवेदेषुवेदास्ते षुचगीयते || इतिः
+
+सर्व वेद.वेदानेषु सर्वैः शब्दः परमकारणतया अयमेव गीयते. अत्यर्थः!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -288,6 +400,33 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^262_569] We learn from the Sutra: "from whom the birth etc, of this proceed,"[^262_570] that Brahman is the cause of the birth etc of the world.
+[^262_569]: 569. tattva-
+[^262_570]: 570. BrS. 1, 1, 2 Now the Visnu- purāṇa, which first raises the question: "What has caused the world to be born etc?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(7) shows both. The Vishnu Purana which is accepted unanimously by all learned men (sishtas) in the east, [[157]] north, south, and west as as being adequate, by itself, to determine the nature of all dharma (duty) and of all reality (tattva) raises the question, "The cause of the origin and the like of the world is understood to be Brahman; What is that cause?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Vishnu-Purana has been unanimously adopted by all the great sages, from the East, West, North and South, as an all-sufficient authority for the ascertainment of all righteous conduct and Reality. On the authority of the aphorism, ‘Whence the origin etc. of this (B.S. 1:1: 2)’, Brahman is understood to be the cause of creation etc. of the universe. Now, the Purana in question, opens with a clear statement of the question as to what constitutes the source of the creation etc. of the universe and proceeds to answer, ‘From Vishnu is all this born (Vi. Pu. 1:1:31)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- तूर्पुनकु, उत्त रमुनकु, दक्षिणमुनकु, पडमरकु चॆंदिन देशमुलंदलि समस्त शिष्टजनुलचेतनु, सर्वधर्म मुलयॊक्कयु, सर्वतत्त्वमुलयॊक्कयु स्वरूपमुनु निर्ण यिंचुटयंदु इदिये चालुननि स्तुतिपुरस्सरमुग स्वीकरिंपबडिनदि - वैष्णवपुराणमु. (पराशर प्रोक्तमु) 'ई जगत्तुनकु संबंधिंचिन जन्म-स्थिति_लयमु लॆव्वनिनुंडि कलुगुचुन्नवो' (ब्र. 1-1-2)' अनु सूत्रमुचे परब्रह्ममे जगत्तु यॊक्क पुट्टुक मुन्नगुवाटिकि कारण मनि तॆलियुचुन्नदि. आ कारणमेदियनि प्रश्निंचि- 'विष्णुवुनुंडि पुट्टिनदि' इत्यादिग परब्रह्ममुयॊक्क विशिष्टस्वरूपमुनु प्रतिपा दिंचुट मात्रमे लक्ष्यमुगा कलिगि ई पुराणमु प्रवर्तिंचुचुन्न दनि अंदरंगीकरिंचिनदे! अट्ले अच्चट -
+
+,‘व्यक्तमु (कंटिकगुपिंचुनट्टिदियु) अव्यक्तमु (अगुसिंपनि दियु) नैन स्वरूपमु कलदगु प्रकृतियु, पुरुषुडुनु अनु नी; इरुवुरुनु परमात्मयंदु लयिंचुचुन्नारु. समस्तमुनणाधार मैन परमेश्वरुडगु ना परमात्म विष्णुवनि पेरुकलिगि वेदमुलं दुनु, वेदान्त मुलयंदुनु कीर्तिंपबडुचुन्नाडु, (वि.पु. 1-1-31) अनि (चॆप्पबडिनदि.)
+</details>
+
 <details><summary>मूलम्</summary>
 
 तज्जन्मादिकारणं किमिति प्रश्नपूर्वकं  
@@ -325,6 +464,34 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 > और पुरुष ये दोनों प्रलयकाल में  
 > परमात्मा में लीन हो जाते है । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+" and then gives the answer: "It has originated from Visnu,"[^262_571] serves only to expound a certain aspect of Brahman's proper form: this is the consensus of all.
+[^262_571]: 571. VP. 1, 1, 31.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+and answers it by saying "(All this) arose from Vishnu".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All agree on the point that such a procedure proves that the work has as its sole purpose the exposition of the specific character of Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+समस्त वेदमुलयंदुनु, उपनिषत्तु लयंदुनु अन्नि शब्द
+
+
+वेदार्थ संग्रहमु
+341
 </details>
 
 <details><summary>मूलम्</summary>
@@ -371,6 +538,31 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 सभी शब्दों के वाच्यार्थ हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This text then reads: "The prakṛti, comprising the evolved and the unevolved, of which I have told you, and the purusa will both dissolve in the Supreme Spirit.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+From such passages as this, it is agreed on all hands that this purana exsits solely for the purpose of pointing out the specific form of Brahman (viz., Vishnu). So also in the concluding section of this treatise it is said:- "(The nature of) Prakriti, both in its manifested state (vyakta) in creation and in its unmanifested state (avyakta) during pralaya, has been explained by me and so also, (the nature of) Puruha (the individual self). Both of them merge in the Supreme Self". (This means that the Supreme Self is the ultimate cause of the world ).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In the same text we have the statement, ‘She, who has been named Prakriti by me, has both a manifest form and unmanifest form. Both she and the Purusha (individual self) dissolve in the Paramatman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मुलचेतनु सरमकारणमुगा (सर्वमूलकारणमुग) आयने (श्री विष्णुवे) स्तुतिंपबडुचुन्नाडनि यर्थमु.
+
+मू॥ यथासर्वासुश्रुतिषु केवल परब्रह्मस्वरूपविशेषपति. पादनायैव प्रवृत्तोनारायणानुवाकः, तथा इदंवैष्ण. वंच पुराणम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 परमात्मा च सर्वेषाम्  
@@ -407,6 +599,32 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This Supreme Spirit, who is the substratum of all and the paramount sovereign, is sung in the Vedas and Vedantas by the name of Visnu": [^262_572] i.e all texts in all the Vedas and Upanisads proclaim that He alone[[P263]] is the supreme cause.
+[^262_572]: 572. VP. 6, 4, 39-40,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"The Supreme Self is the support of all and is the Supreme Ruler (Parameswara).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Paramatman is the supporting ground of all and is the supreme godhead.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'स्को_हमिच्छामि धर्मज्ञः श्रोतुं तत्त्वोयथाजगत् | बभूवभूयश्चयथा महाभागः भविष्यष्यति ॥
+
+यन्मयं च. जगत् ब्रह्मन्यत श्चैतच्चराचरम् | लीनमासीद्यथायत्र, लयमेष्यति यत्रच॥' इति४
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्ववेदवेदान्तेषु सर्वैः शब्दैः परमकारणतयायम् एव गीयत इत्यर्थः । 
@@ -434,6 +652,31 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 यह अर्थ उपक्रम उपसंहार से  
 व्यक्त होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+In the same manner as, among all śrutis, the Nārāyaṇa section serves only to set forth a certain aspect of the Supreme Brahman's proper form, so the Visnupurana only sets forth a certain aspect of Him.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the Vedas and the Vedantas (the Upanishad), it is celebrated in song by the name of Vishnu".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is sung in the Veda, as well as Vedanta, as Vishnu (Vi. Pu. 6:4: 39)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+परंब्रह्म किमितिप्रकम्य -
+
+'विष्णोः सकाशादुद्भूतं जगत्ततैवचस्थितम् । स्थितिसंयमकर्तासौ जगतो ऒस्यजगच्च सः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -550,6 +793,31 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 इस प्रकार शिष्य मैत्रेय जी ने  
 जगत्कारण परब्रह्म के विषय में प्रश्न किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Beginning with the question: "What is the Supreme Brahman?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The meaning is "He alone is celebrated in song in all the Vedas and Vedanta by all words as the ultimate cause.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+In all the Vedas and Upanishads, he is sung as the ultimate cause through all modes of expression.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वरः पराणां परम परमात्मात्मसंस्थितः॥ रूपवर्णादिनिर्देश विशेषणविवर्जितः॥
+
+अपक्षयविनाशाभ्यां परिणामर्धिजन्मभिः॥ वर्जितःशक्यतेवक्तुं यः सदास्मति केवलम्!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -696,6 +964,35 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 अन्दर रहकर,  
 स्थिति को सम्हालते हुए जगद्रूप को धारण किये हुए हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+" in: "I wish to hear from you who know the dharma how the world was and how it will be again, what is the stuff that the world is made of and whence it comes with all its animate and inanimate creatures, how and where it was when it was dissolved and whither it will return to be dissolved,"[^263_573] the Visnu- purāna serves only to establish decisively a certain aspect of the Supreme Brahman's proper form.
+[^263_573]: 573. VP. 1, 1, 4-5.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Just as the Narayana Anuvaka” among all the srutis, interests itself solely in determining the specific form of the Supreme Brahman, so also this Vishnu Purana says:- "From you, O, knower of dharma, I desire to learn whence this world arose, how it arose, whence it will arise again and how it will arise; illustrious sir, tell me by whom it is pervaded [[20]] [[158]] and in whom this world of moving and non-moving things lay merged before and in which it will become absorbed again". Having begun, in this way, to ask, "What is this Supreme Brahman? ", it proceeds to describe the specific nature of this Supreme Brahman:- "From Vishnu possessed of the will (to create), this world took its origin;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even as among all the srutis, the Narayana-anuvaka, has as its sole aim the specific determination of nature of Brahman, Vishnu-Purana is also a work solely devoted to that particular end. It opens with these questions (Vi. Pu. 1:1: 4-5): ‘O Knower of dharma, I desire to hear from you how this world was and how it will be in future. By what is this world filled ? Whence are these moving and non-moving beings? By what is it brought to dissolution and into what does it dissolve? ’ The question in essence is ‘What is Brahman? ’ The answer making a decisive declaration of the nature of Brahman follows.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सर्वत्रासौ समस्तंच वसत्यश्रेति वै यतः॥ ततस्सवासुदेवेति विद्वद्भिः परिपठ्यते॥
+
+तद् ब्रह्म परमंनित्यम्, अजमक्षयमव्ययम्| एकस्वरूपंच सदा हेयाखाच्च निर्मलम् | तदेव सर्वमेवैतत् व्यक्ताव्यक्त स्वरूपवत् 1 तथापुरुषरूपेण कालरू पेणचस्थितम्
+
+342
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -866,6 +1163,32 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 क्योंकि वे कालपरिच्छेदरहित हैं।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This appears from: "The world has originated from Visnu and in Him it subsists.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+in Him alone it stands; He maintains it and controls the world; He is the world.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘The universe originates from Vishnu and exists in him.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ससर्वभूतप्रकृतिं विकारान्, गुणादिदोषांश्चमुने
+
+अतीतसर्वावरणो६खिलात्मा, तेनास्तृतंयद्
+व्यतीतः!
+</details>
+
 <details><summary>मूलम्</summary>
 
 > परः पराणां परमः  
@@ -915,6 +1238,26 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 वे सदा एक रूप से विद्यमान रहते हैं।  
 अतएव वे कालापरिच्छिन्न माने जाते हैं।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+He is the One who sustains and annihilates the world, and He is the world.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is its maintainer and controller. He is the world.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+भुवनान राले
+
+भूतवर्ग ः|
+समस्त कल्याणगुणात्मक्को सौ, स्वशक्तिलेशोद्धृत
 </details>
 
 <details><summary>मूलम्</summary>
@@ -995,6 +1338,30 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 श्री भगवान की देशपरिच्छेदरहितता बतलायी जाती है।  
 इससे श्री भगवान देशापरिच्छिन्न सिद्ध हुये ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^263_574] He is the paramount sovereign, supreme, existing as the Supreme Spirit, without any particularizing attributes like form, colour etc He is free from decay and destruction, from evolution, birth and growth, so that it can only be said of Him that He always is.
+[^263_574]: 574. VP. 1, 1, 31. He is in everything and everything dwells in Him: that is why the wise call Him Vasudeva.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"He is greater than the great; He pervades everywhere; He is self supported; He is without the specifications of genus, quality and the like. He is not subject to decay and death, to modification, to growth and to birth. He is capable of being spoken of only as existing always. "He is everywhere and everything has its abode (vasati) in Him. Therefore, the learned speak of Him as Vasudeva.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is greater than the greatest. He is supreme. He is the Paramatman. He dwells in the selves. He is beyond all characterizations in terms of form, colour, etc. He is beyond decay and cessation, beyond modification, increase and characterizations in terms of forms, colour, etc. He is beyond birth. He can be described only as the ‘Ever-existent’. He dwells in all and all things dwell in him. Therefore the wise name him ‘Vasudeva’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इच्चागृहीताभिमतो रुदेह संसाधिता शेष
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1093,6 +1460,29 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 एक ही अर्थ के वाचक हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+That Brahman is supreme, eternal, unborn, undying, imperish- able, essentially simple, and always perfect as no imperfection is in It.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"He is the Supreme Brahman-eternal, because He is unborn, unchanging, and withont end. He is always of the same nature; He is pure, because there is no blemish or imperfection in Him, as He is free from karma.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is the supreme Brahman, eternal, unborn, imperishable and undecaying.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+जगद्धिलो सौ॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 > तद्ब्रह्म परं नित्यम्  
@@ -1144,6 +1534,29 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+This Brahman takes on completely the form of purusa and that of Time as the proper form of the evolved and the unevolved.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"AH this universe which is of the nature of the manifest and the unmanifest, and which also stands in the form of purusha (the individual self) and of kala (time) is only He.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is always of the self-same form, free from evil, and thus pure.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'तेजोबलै श्वर्यमहावबोधस्ववीर्यशक्त्यादिगुणैकराळिः| परःपराणां सकलानयत्प्र, क्लेशादयस्संतिपरावरेशे॥ सईश्वरोव्यष्टि समष्टिरूपण, व्यक्त स्वरूपो ऒ प्रकट
+</details>
+
 <details><summary>मूलम्</summary>
 
 > तदेव सर्वमेवैतद्  
@@ -1185,6 +1598,31 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 इस प्रकार इस श्लोक से सर्वेश्वर सर्व दोषों से रहित बतलाये गये ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+"[^263_575] "He transcends, O Sage, the matter constituted by all beings and the transformations natural to it and the imperfections inherent in it like its gunas, etc He is the universal Spirit, transcending all obscurations, and He covers all that is between heaven and earth.
+[^263_575]: 575. VP. 1, 2, 10-14.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"He is beyond prakriti (matter) which is the cause of all the elements (bhuta), beyond its evolutes or modifications (like mahat and ahankara) [[159]] and beyond blemishes like the gunas (of prakriti viz., sattvam, rajas and tamas.) He is beyond all obscuration (avarana). He is the soul of all, O Sage, because all parts of the world are pervaded by Him.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is all this and has both this manifested and unmanifested as his form. And also he exists as the individual spirit and time (Vi. Pu. 2:1:1-14). He transcends, O Sage, the character of all material elements, all mutations and all qualities of nature, which are essentially imperfections. He is beyond all obscuration of ignorance. He is the soul of all and by him was spread out whatever is contained in the universe. He is of the nature of all auspicious attributes.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सर्वेश्वरः सर्वदृक् सर्ववेत्ता समस्त शक्तिः
+स्वरूपः।
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1234,6 +1672,29 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 इस प्रकार इस श्लोक से  
 श्री भगवान का दिव्यात्मस्वरूप  
 समस्त कल्याणों का निधि बतलाया गया है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+All beautiful qualities are inherent in his nature and He supports the sum-total of creation with a fraction of his omnipotence.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"The essential nature of His divine self has the quality of all auspiciousness. He supports all sorts and kinds of beings with but) a small fraction of His might.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By a tiny fragment of his power the aggregates of beings are lifted up.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+परमेश्वराख्यः॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1289,6 +1750,29 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 श्रीभगवान सर्वकल्याणगुणसंपन्न बतलाये गये हैं ।  
 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+The vast body He has assumed is in harmony with His pleasure and taken on by his own wish, and in that body He works the fulfilment of what is salutary to the entire Universe.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+At His own will and pleasure, He assumes wonderful forms pleasing to Him;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He assumes by his own desire a multiplicity of bodies. Thus he accomplishes the good of the whole world.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+संज्ञायतेयेन तदस दोषं शुद्धपरंनिर्मलमेकरूपम् | संदृश्यतेवाप्यधिगम्यते वातद् ज्ञानमज्ञानमतोzन्य
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1347,6 +1831,33 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 इस श्लोक से चेतनाचेतन प्रपञ्च  
 श्रीभगवान का शरीर  
 तथा श्री भगवान इस प्रपञ्च का आत्मा कहे गये हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Comprising the beautiful qualities of glory, force, sovereignty, transcendent knowledge, fortitude, might etc, He is chiefer than the chiefest and none of the afflictions etc affect Him the paramount sovereign. The Lord's form encompasses all beings in their singleness and in their totality, unevolved and manifest.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+and (this He does) to promote the wellbeing of the whole world. " "He is the unique abode of qualities like splendour, strength, wisdom, valour and might. He is the greatest of the great; in Him there are no such things as pain, because He is the ruler of the great and the small. "He is Iswara; He is of the nature of Jivas in their individual state state (vyashti) and in their collective, causal state (samashti); so also He is of the nature of the manifested and the unmanifested state (of matter).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is a mass of only excellences like radiance, power, rulership, omniscience, vigour and strength. He is greater than the greatest. Not one of the imperfections like affliction ever approach him. He is the sovereign of the high and low. He is the Lord. He has the sum total of all subtle entities as his form. The gross universe is also his form. He is of the unmanifested form and manifested form.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+दुक्त म्|| इति, परब्रह्म स्वरूपनिर्णयायैवस्त्र वृत्तम् |
+
+अनुवादमु:- ऎट्लुग-समस्त वेदमुलयंदुनु केवलमु पर ब्रह्ममुयॊक्क विशिष्टमगु स्वरूपमुनु प्रतिपादिंचुटके 'नाराय णानुवाकमु' प्रवर्तिंचिनदो, अट्ले ई 'वैष्णववुराणमु' - 'ओ धर्म ज्ञुडा! अट्टिनेनु—'ऎट्ली जगत्तु एर्पडॆनो, मरल एर्पडगलदो, ई जगत्तु ऎव्वनितोनिंडियुन्नदो, ऎव्वनिवलन ई स्थावरजंगमात्मक प्रपंचमु लीनमै युंडॆनो (पैकि अगुपिंपक लोपल यिमिडियुं
+वेदार्थ संग्रहमु
+343
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1428,6 +1939,29 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 अर्थात् श्रीविष्णु भगवान को परब्रह्म एवं परतत्त्व सिद्ध करने के लिये ही प्रवृत्त हुआ है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+He is the universal Lord who espies all and knows all, omnipotent and hence called Paramount Sovereign.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He rules over all; He knows the nature of everything and of every mode of everything".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is the Lord of all. He sees all. He knows all.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+डॆनो) ऎव्वनियंदु लयमुनु पॊंदुनो', ओ महाभागा ओ ऋषि पुंगवा! (इदियंतयु नीनुंडि विनगोरुचुन्नानु.' अनि पर ब्रह्ममननेमियनि प्रारंभिंचि - (वि.पु. 1-1-4/5)
+</details>
+
 <details><summary>मूलम्</summary>
 
 > संज्ञायते येन तदस्तदोषं  
@@ -1464,6 +1998,33 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 उन पुराणों का निर्वाह करना ही उचित है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+That by which this Supreme God, free from imperfections, pure, immaculate and simple, is known or seen or understood, that is true knowledge;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"That knowledge by which this (Brahman) that is free from the taint (dosha) (peouliar to prakriti), that is pure (without the karma which binds the Jiva), that is incapable of being ever tainted (by karma like the released souls), that is supreme and always the same-that knowledge alone is knowledge; the rest is called ajnana (ignorance)".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+He is all-powerful. He is the supreme God. That by which this pure, taintless, transcendent, faultless and undivided and sole reality is cognised, perceived and realized, is the only knowledge.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'ई जगत्तु विष्णुवुनुंडिये पुट्टिनदि. अक्कडने लीनमै उन्नदि. दीनियॊक्क उनिकिनि, नियमुनकुनु आयने कर्त (वी.पु 1-1-31). ई समस्त जगत्तु आयने! श्रेष्ठुलंदरिकंटॆनु परमश्रेष्ठुडुनु, सर्व जीवुलयंदुन्न वाडुनु अयिन (विष्णुवु) रूपमु, रंगु मुन्नगु प्र्राकृतलक्षणमुलचे विरहितुडु. (अप्राकृतमुलु, अप्रमेय मुलुनै न रूपादुल कलवाडनि तात्पर्यमु). क्षीणिंचुट, नशिंचुट, मार्पुचॆंदुट, पॆरुगुट, पुट्टुट, अनु विकारमुलु लेनिवाडै केव लमु ऎल्लप्पुडुनु उंडुवाडु (नित्यसत्त कलवाडु) अनि मात्रमे चॆप्पदगिनवाडु. अंतट आयन उंडुनु, आयनयंदे अंतयु नुंडुनु कमक विद्वांसुलचे वासुदेवुडनि कीर्तिंपबडुचुन्नाडु. अट्टि वासुदेवात्मकमगु परब्रह्ममु नित्यमु, पुट्टुकलेनिदि, नाशन मुलेनिदि, ऎट्टि विकारमुलु लेनिदि (हासादुलु लेनिदि) ऒके विधमगु आका रमुकलदि, निरंतरमु दोषमुलु लेनिदगुटचे निर्मलमैनदि. ई कनुपिंचु समस्तमगु व्यक्ता व्यक्ति स्वरूपमुलुकल जगत्तु आ पर ब्रह्ममे. अट्ले पुरुषुनिगनु, कालमुगनु अदिये उन्नदि. (वि.पु. 1-2-10/14)
+
+आ परब्रह्मभूतुडगु वासुदेवुडु पृथिव्यादि समस्त भूतमु लकु मूलमैन प्रकृतिनि, विकारमुलगु पदार्थमुलनु, गुणमु लनु (सत्त्व-रजस्त मस्सुलनु) दोषमुलनु अतिक्रमिंचिनवाडै, समस्त मुलैन आवरणमुलनु (प्रकृत्यादुलनु) दाटि सर्वमुनकु आत्म यैयुन्नाडु. आ परब्रह्ममुचेतने ई जगत्तु यॊक्क मध्य त्रागमु आवरिंपबडियुन्नदि. निखिलमुलैन कल्याणगुणमुलु कल वाडुनु, तन शक्ति यॊक्क अंशमुचेतने समस्त प्राणिकोटिनि उद्दरिंचि
+344
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 अन्यानि सर्वाणि पुराणान्य् एतदविरोधेन नेयानि ।  
@@ -1477,6 +2038,32 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+all that is different from this knowledge is declared to be ignorance. "[^263_576][[P264]]
+[^263_576]: 576. VP. 6, 5, 83-87.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Iu this way the Vishnu Purana is interested only in determining the specific form of the Supreme [[160]] Brahman.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All other processes of cogitation are mere ignorance (Vi. Pu. 6:5: 83-87)’. Thus the (Vishnu Purana) exhibits itself as meant solely for the declaration of the determinate identity of the supreme Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+आ
+नवाडुनु, स्वसंकल्पमुचेतने परिग्रहिंपबडिन अप्राकृत दिव्य विग्रहमुकलवाडुनु, समस्त जगत्तुनकुनु हितमुनु साधिंचिन वाडुनु, तेजस्सु, बलमु, ऐश्वर्यमु, महाज्ञानमु, वीर्यमु, शक्ति अनु षड्गुणमुल केकराशियैनवाडु. श्रेष्ठुलगु वारंदरिलोनु परमश्रेष्ठुडगु आ परात्परुनियंदु समस्तमुलैन क्लेशमुलॆव्वियु लेवु. (क्लेशमुलनगा योगशास्त्र प्रसिद्धमुलगु अविद्यास्मितकर्मविपा काशयादुलु) अट्टि या परमात्म वासुदेव, संकर्षण, प्रद्युम्न, अनिरुद्धुलनु नाल्गुव्यूहरूपमुलचेतनु, रामकृष्णाद्यवतारमुल चेतनु सृष्टिसमष्टि स्वरूपुडु. परवासुदेवरूपमुचे अव्यक्त स्वरूपुडु, व्यूहरूपमुलचे व्यक्तुडु. स्पष्टमगुस्वरूपमु कल वाडु. आयन अंतटिकि नियामकुडु. समस्तमुनु दर्शिंचुवाडु. समस्त मुनॆरिगिनवाडु. सकलमुलगु शक्तुलु कलवाडु. परमेश्वरु डनु पेरुकलवाडु. इट्टि पूर्वोक्त मुलगु लक्षणमुलु कल पुरुषो त्त मुडु ए ज्ञानमुचे (आगममुल वलन कल्गिन विद्यचे) तॆलियबडुचु न्नाडो, दर्शनमुतो समानमुगनेर्पडिन येभक्ति रूपमगु ज्ञा
+ज्ञान मुचे दर्शिंपबडुचुन्नाडो-अट्टि ज्ञानमे वास्तवमैन ज्ञानमु. दानि कंटॆ वेरैनदि अज्ञानमेननि चॆप्पबडिनदि' (वि.पु. 6-5-83/87).
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1500,6 +2087,30 @@ title = "१५ इतिहास-पुराणतः परत्वम्"
 वे पुराण श्रुतियों से विरोध रखते हैं ।  
 
 इसलिये उन विरुद्ध अर्थों का अनादर ही करना चाहिये जो तामसपुराणों में वर्णित हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 111. All other purāņas which give a diverging version should be so interpreted that they are not in conflict with the above one. Their divergence should be understood by considering the way in which each of them had its origin. If they are totally incompatible, then they are to be neglected because they must have had their origin in another guna than sattva,[^264_577]
+[^264_577]: 577. Supra, § 94.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, other puranas are to be so interpreted as not to conflict with it. That they are interested in other subjects (than Brahman) may be seen even in * the manner in which they begin. That in them which is entirely opposed (to what is in the Vishnu Purana) should be disregarded as due to tamas. Note; —in the manner in which they begin : The Laingapuranam begins by asking for a description of the greatness of the Linga in special, whereas Vishnupuranam seeks to know the Supreme Being and its characteristics and declares that Vishnu is that Supreme Being;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All other Puranas with other aims must be interpreted consistently with this Purana. That they have other aims is discerned in the manner of their commencement. Whatever is found in them, altogether inconsistent with this Purana must be set aside as being of the nature of tamas.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनि परब्रह्ममुयॊक्क विशिष्टमैन स्वरूपमुनु निर्णयिंचु टके विष्णुपुराणमु प्र्रवर्तिंचुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>

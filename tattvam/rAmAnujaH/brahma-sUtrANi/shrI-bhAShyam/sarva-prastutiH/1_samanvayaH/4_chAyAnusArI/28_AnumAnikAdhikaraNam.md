@@ -14,9 +14,22 @@ title = "२८ आनुमानिकाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 FOURTH PĀDA.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Part IV**
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**चतुर्थ पाद**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -31,16 +44,6 @@ FOURTH PĀDA.
 अन्य-योग-व्यवच्छेद-परायां त्रिपाद्याम् अस्पष्ट-स्पष्ट-जीवादि-लिङ्गक-वाक्य-विषयौ द्वितीय-तृतीयौ,  
 स्पष्टतर-जीवादि-प्रतिपादक-वाक्य-विषयः चतुर्थ इति पाद-सङ्गतिर् द्वितीय-पादारम्भे कथिता।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Part IV**
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**चतुर्थ पाद**
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -50,12 +53,9 @@ FOURTH PĀDA.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**आनुमानिकाधिकरणम्॥१॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa I — Ānumānādhikaraṇa**
 </details>
@@ -66,16 +66,22 @@ FOURTH PĀDA.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**आनुमानिकाधिकरणम्॥१॥**
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अधिकरणार्थः – अव्यक्तशब्दार्थः, न साङ्ख्योक्तं प्रधानं, किन्तु शरीरम् एव
+अधिकरणार्थः – अव्यक्तशब्दार्थः, न साङ्ख्योक्तं प्रधानं, किन्तु शरीरम् एव।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अधिकरणार्थः – अव्यक्तशब्दार्थः, न साङ्ख्योक्तं प्रधानं, किन्तु शरीरमेव
+अधिकरणार्थः – अव्यक्तशब्दार्थः, न साङ्ख्योक्तं प्रधानं, किन्तु शरीरमेव।
 </details>
 </details>
 
@@ -84,18 +90,31 @@ FOURTH PĀDA.
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ११०. आनुमानिकमप्येकेषामिति चेन्न
+शरीर-रूपक-विन्यस्त-गृहीतेर् दर्शयति च॥ १–४–१॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1\. If it be said that some (mention) that which rests on Inference; we deny this,
+because (the form) refers to what is contained in the simile of the body; and (this the text) shows.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 1. Ānumānikamapyekeṣāmiti chenna śarīrarūpakavinyastagṛhīterdarśayati cha (110)**
+
+If it be said that according to some the ānumānika (or 'Pradhāna') also (is the cause of the world), it is replied that it is not so; because what is understood (in the context by the word, 'avyakta', is not the pradhāna or material Nature, but it) is that which is made metaphorically to represent the body: and the Scripture declares accordingly.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 ११०. आनुमानिकमप्येकेषामिति चेन्न
+शरीररूपकविन्यस्तगृहीतेर्दर्शयति च ॥ १–४–१ ॥
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -108,31 +127,6 @@ FOURTH PĀDA.
 
 पाद-सङ्गतिः प्राग्-उक्ता तत्तच्छब्दो लिङ्गिपर इति।  
 तृतीयस्यान्त्ये अधिकरणे उक्तं जीव-वैलक्षण्यम् अयुक्तम्; ततः परस्य निषेधादित्यवान्तर-सङ्गतिः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 1. Ānumānikamapyekeṣāmiti chenna śarīrarūpakavinyastagṛhīterdarśayati cha (110)**
-
-If it be said that according to some the ānumānika (or 'Pradhāna') also (is the cause of the world), it is replied that it is not so; because what is understood (in the context by the word, 'avyakta', is not the pradhāna or material Nature, but it) is that which is made metaphorically to represent the body: and the Scripture declares accordingly.
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-शरीर-रूपक-विन्यस्त-गृहीतेर् दर्शयति च॥ १–४–१॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-because (the form) refers to what is contained in the simile of the body; and (this the text) shows.
-</details>
-
-<details><summary>मूलम्</summary>
-
-शरीररूपकविन्यस्तगृहीतेर्दर्शयति च ॥ १–४–१ ॥
 </details>
 </details>
 
@@ -147,9 +141,22 @@ because (the form) refers to what is contained in the simile of the body; and (t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far the Sūtras have given instruction about a Brahman, the enquiry into which serves as a means to obtain what is the highest good of man, viz. final release; which is the cause of the origination, and so on, of the world; which differs in nature from all non-sentient things such as the Pradhāna, and from all intelligent beings whether in the state of bondage or of release; which is free from all shadow of imperfection; which is all knowing, all powerful, has the power of realising all its purposes, comprises within itself all blessed qualities, is the inner Self of all, and possesses unbounded power and might.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has already been stated (in Ved. Sūt. I. 1) that the Brahman who is the cause of the creation etc. of the world, and who has to be enquired into and realised as the means for the attainment of final release, which possesses the characteristic of the highest object of human pursuit, is entirely distinct from the pradhāna and other non-intelligent things, as well as from the intelligent individual selves both in their conditions of cause and of final release; (in I. 2) that He is devoid of even the smallest taint of all that is evil; that He is omniscient, omnipotent, and wills the truth; that He is characterised by all auspicious qualities; and (in I. 3) that He forms the Internal Self of all and possesses unlimited sovereignty.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तृतीय पाद तक, मोक्षसिद्धि के उपाय रूप से जिज्ञास्य, जगत् की सृष्टि आदि के कारण, प्रधान आदि अचेतन तथा बद्धमुक्त-अवस्था वाले चेतन जीवात्मा से विलक्षण, समस्त हीनता से रहित, सर्वज्ञ, सर्वशक्ति, सत्यसंकल्प, समस्त कल्याण गुणात्मक, सर्वान्तर्यामी, सर्वतंत्र स्वतंत्र परम पुरुषार्थ स्वरूप परब्रह्म का विवेचन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -184,16 +191,6 @@ So far the Sūtras have given instruction about a Brahman, the enquiry into whic
 निरङ्कुशैश्वर्यम् इति तृतीय-पादार्थ-सूचनम्,  
 "एतस्य वा अक्षरस्य प्रशासने गार्गि" "ईशानो भूतभव्यस्य" "सर्वस्य वशी सर्वस्येशानः" इत्यादि-वाक्य-जातं हि तद् विषयः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has already been stated (in Ved. Sūt. I. 1) that the Brahman who is the cause of the creation etc. of the world, and who has to be enquired into and realised as the means for the attainment of final release, which possesses the characteristic of the highest object of human pursuit, is entirely distinct from the pradhāna and other non-intelligent things, as well as from the intelligent individual selves both in their conditions of cause and of final release; (in I. 2) that He is devoid of even the smallest taint of all that is evil; that He is omniscient, omnipotent, and wills the truth; that He is characterised by all auspicious qualities; and (in I. 3) that He forms the Internal Self of all and possesses unlimited sovereignty.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तृतीय पाद तक, मोक्षसिद्धि के उपाय रूप से जिज्ञास्य, जगत् की सृष्टि आदि के कारण, प्रधान आदि अचेतन तथा बद्धमुक्त-अवस्था वाले चेतन जीवात्मा से विलक्षण, समस्त हीनता से रहित, सर्वज्ञ, सर्वशक्ति, सत्यसंकल्प, समस्त कल्याण गुणात्मक, सर्वान्तर्यामी, सर्वतंत्र स्वतंत्र परम पुरुषार्थ स्वरूप परब्रह्म का विवेचन किया गया है।
-</details>
 </details>
 
 ## प्रकृतचतुर्थपादार्थसङ्ग्रहः
@@ -205,9 +202,22 @@ It has already been stated (in Ved. Sūt. I. 1) that the Brahman who is the caus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But here a new special objection presents itself. In order to establish the theory maintained by Kapila, viz. of there being a Pradhāna and individual souls which do _not_ have their Self in Brahman, it is pointed out by some that in certain branches of the Veda there are met with certain passages which appear to adumbrate the doctrine of the Pradhāna being the universal cause. The Sūtras now apply themselves to the refutation of this view, in order thereby to confirm the theory of Brahman being the only cause of all.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, the supposition is raised (in I. 4) to the effect that in some of the recensions of the Veda there also occur certain passages, which, in the way of explaining the pradhāna, the puruṣa etc., that have not the Brahman for their self and are so established in the science propounded by Kapila, go in the direction of indicating that the pradhāna may be stated to be the cause of the world; and then this (supposition) is disproved for the purpose of firmly establishing that the Brahman forms the only cause of the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब अनीश्वरवादी कपिल के सांख्यशास्त्र के प्रतिपाद्य प्रधान पुरुष में जो प्रधान तत्त्व है उसका श्रुतियों में कुछ अंशों में छायारूप से प्रतिपादन प्रतीत होता है, अतः वही जगत् का कारण है, ऐसी आशंका करते हुए, ब्रह्मकारणवाद का दृढ़ता से संपादन करते हुए, उक्त आशंका का निराकरण करेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -242,35 +252,43 @@ But here a new special objection presents itself. In order to establish the theo
 अत्रानन्तर-पूर्वाधिकरणे मुक्ताद् अपि वैलक्षण्यम् उक्तम् तदयुक्तम् प्रत्यगात्मनः परस्य निषेधाद् इति शङ्कया  
 अवान्तर-सङ्गतिर् इति च अर्थ-सिद्धम्, बद्ध-मुक्तोभयावस्थाद् विलक्षणम् इति ह्युक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, the supposition is raised (in I. 4) to the effect that in some of the recensions of the Veda there also occur certain passages, which, in the way of explaining the pradhāna, the puruṣa etc., that have not the Brahman for their self and are so established in the science propounded by Kapila, go in the direction of indicating that the pradhāna may be stated to be the cause of the world; and then this (supposition) is disproved for the purpose of firmly establishing that the Brahman forms the only cause of the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब अनीश्वरवादी कपिल के सांख्यशास्त्र के प्रतिपाद्य प्रधान पुरुष में जो प्रधान तत्त्व है उसका श्रुतियों में कुछ अंशों में छायारूप से प्रतिपादन प्रतीत होता है, अतः वही जगत् का कारण है, ऐसी आशंका करते हुए, ब्रह्मकारणवाद का दृढ़ता से संपादन करते हुए, उक्त आशंका का निराकरण करेंगे।
-</details>
 </details>
 
 ## विषयप्रदर्शनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> कठवल्लीष्वाम्नायते – इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश् च परं मनः।
+> कठवल्लीष्वाम्नायते – इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश् च परं मनः।  
+मनसस् तु परा बुद्धिर्बुद्धेरात्मा महान् परः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Kaṭḥa-Upanishad, 'Beyond the senses there are the objects, beyond the objects there is the mind,
+beyond the mind there is the intellect, the great Self is beyond the intellect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Kaṭha-Vallī it is declared as follows:—"The objects of the senses are indeed superior to the senses; and the mind is superior to the objects of the senses;
+and the faculty of intellection is superior to the mind: the great self is superior to the faculty of intellection:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कठवल्ली में प्रसंग आता है कि — "इन्द्रियों से शब्दादि विषय बलवान हैं, विषयों से मन बलवान है,
+मन से बुद्धि बलवती है, बुद्धि से श्रेष्ठ महत् तत्त्व है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-कठवल्लीष्वाम्नायते – इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः।
+कठवल्लीष्वाम्नायते – इन्द्रियेभ्यः परा ह्यर्था अर्थेभ्यश्च परं मनः।  
+मनसस्तु परा बुद्धिर्बुद्धेरात्मा महान्परः।
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
@@ -278,44 +296,6 @@ We read in the Kaṭḥa-Upanishad, 'Beyond the senses there are the objects, be
 विषयमाह- कठ-वल्लीष्विति।  
 तन्त्र-सिद्ध-तत्त्व-क्रम-प्रत्यभिज्ञा-भास-जनकानि वाक्यानि विषयः।  
 तन्त्रसिद्ध-क्रम-तदविपर्यय-प्रतीतिभ्यां संशयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Kaṭha-Vallī it is declared as follows:—"The objects of the senses are indeed superior to the senses; and the mind is superior to the objects of the senses;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कठवल्ली में प्रसंग आता है कि — "इन्द्रियों से शब्दादि विषय बलवान हैं, विषयों से मन बलवान है,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> मनसस् तु परा बुद्धिर्बुद्धेरात्मा महान् परः।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-beyond the mind there is the intellect, the great Self is beyond the intellect.
-</details>
-
-<details><summary>मूलम्</summary>
-
-मनसस्तु परा बुद्धिर्बुद्धेरात्मा महान्परः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and the faculty of intellection is superior to the mind: the great self is superior to the faculty of intellection:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मन से बुद्धि बलवती है, बुद्धि से श्रेष्ठ महत् तत्त्व है,
 </details>
 </details>
 
@@ -326,18 +306,14 @@ and the faculty of intellection is superior to the mind: the great self is super
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Beyond the Great there is the Unevolved, beyond the Unevolved there is the Person. Beyond the Person there is nothing – this is the goal, the highest road' (Ka. Up. I, 3, 11).
 </details>
 
-<details><summary>मूलम्</summary>
-
-महतः परमव्यक्तमव्यक्तात्पुरुषः परः।  
-पुरुषान्न परं किञ्चित्सा काष्ठा सा परा गतिः (कठ.१.३.१०) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the avyakta is superior to (that) great thing (self): the puruṣa is superior to the avyakta: there is nothing superior to the puruṣa; that is the highest limit: that is the final goal." (Kaṭh. Up. III. 10 & 11).
 </details>
@@ -345,6 +321,13 @@ the avyakta is superior to (that) great thing (self): the puruṣa is superior t
 <details><summary>ललित-कृष्णः</summary>
 
 महत् तत्त्व से बलवती अव्यक्त माया है, उस अव्यक्त से श्रेष्ठ पुरुष है, उस पुरुष से श्रेष्ठ कोई नहीं है, वही सब की परम अवधि और परमगति है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+महतः परमव्यक्तमव्यक्तात्पुरुषः परः।  
+पुरुषान्न परं किञ्चित्सा काष्ठा सा परा गतिः (कठ.१.३.१०) इति ।
 </details>
 </details>
 
@@ -357,9 +340,22 @@ the avyakta is superior to (that) great thing (self): the puruṣa is superior t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question here arises whether by the 'Unevolved' be or be not meant the Pradhāna, as established by Kapila's theory, of which Brahman is not the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether or not it is pradhāna, which has not the Brahman for its internal self and is established as such in the science propounded by Kapila, that is here denoted by the word, 'avyakta'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसको पढ़कर संदेह होता है कि कपिल के सांख्य शास्त्र से सम्मत प्रधान को ही अव्यक्त नाम से बतलाया गया है अथवा नहीं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -391,16 +387,6 @@ The question here arises whether by the 'Unevolved' be or be not meant the Pradh
 
 किम् अत्र परत्वं कारण-भावेन? उत वशीकार्यतयेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether or not it is pradhāna, which has not the Brahman for its internal self and is established as such in the science propounded by Kapila, that is here denoted by the word, 'avyakta'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसको पढ़कर संदेह होता है कि कपिल के सांख्य शास्त्र से सम्मत प्रधान को ही अव्यक्त नाम से बतलाया गया है अथवा नहीं,
-</details>
 </details>
 
 ## पूर्वः पक्षः
@@ -408,43 +394,19 @@ Here the doubt arises whether or not it is pradhāna, which has not the Brahman 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-किं युक्तम्?
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 प्रधानम् इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former alternative.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रधानमिति।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-यदा कारण-भावेन तदा रूपितेन्द्रियादि-प्रतिपत्त्य्-अभावेन महत्पुरुष-शब्दयोर् महज्-जीव-तत्त्व-समर्पकतया तान्त्रिक-प्रक्रिया-प्रत्यभिज्ञानाद् अव्यक्त-शब्देनाब्रह्मात्मकं प्रधानमुच्यत इति तस्यैव कारणत्वं प्रतीयत इति पूर्वः पक्षः।
-
-सिद्धान्ते तु यदा वशीकार्यतया परत्वं विवक्षितं तदा पूर्व-रूपितेन्द्रियादि-प्रतिपत्त्या  
-महत्-पुरुष-शब्दयोः जीव-परमात्म-परत्वेन  
-तन्त्र-सिद्ध-प्रक्रिया-प्रत्यभिज्ञानाभावात् अव्यक्त-शब्दो नाब्रह्मात्मक-प्रधान-पर इति न तस्यात्र कारणत्व-प्रतीतिर् इति फल-फलिभावः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is perhaps thought right to hold that it is (that) pradhāna. (Note 609)
 
@@ -457,6 +419,22 @@ It is perhaps thought right to hold that it is (that) pradhāna. (Note 609)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+किं युक्तम्?
+प्रधानमिति।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+यदा कारण-भावेन तदा रूपितेन्द्रियादि-प्रतिपत्त्य्-अभावेन महत्पुरुष-शब्दयोर् महज्-जीव-तत्त्व-समर्पकतया तान्त्रिक-प्रक्रिया-प्रत्यभिज्ञानाद् अव्यक्त-शब्देनाब्रह्मात्मकं प्रधानमुच्यत इति तस्यैव कारणत्वं प्रतीयत इति पूर्वः पक्षः।
+
+सिद्धान्ते तु यदा वशीकार्यतया परत्वं विवक्षितं तदा पूर्व-रूपितेन्द्रियादि-प्रतिपत्त्या  
+महत्-पुरुष-शब्दयोः जीव-परमात्म-परत्वेन  
+तन्त्र-सिद्ध-प्रक्रिया-प्रत्यभिज्ञानाभावात् अव्यक्त-शब्दो नाब्रह्मात्मक-प्रधान-पर इति न तस्यात्र कारणत्व-प्रतीतिर् इति फल-फलिभावः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः? महतः परम् अव्यक्तम् अव्यक्तात् पुरुषः परः (कठ.१.३.११) इति तन्त्र-सिद्ध-तत्त्व-प्रक्रिया-प्रत्यभिज्ञानेन तस्यैव प्रतीतेः;
@@ -464,17 +442,14 @@ It is perhaps thought right to hold that it is (that) pradhāna. (Note 609)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, in the clause 'beyond the Great is the Unevolved, beyond the Unevolved is the Person,' we recognise the arrangement of entities as established by the Sānkhya-system, and hence must take the 'Unevolved' to be the Pradhāna.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुत**😕** महतः परमव्यक्तमव्यक्तात्पुरुषः परः (कठ.१.३.११) इति तन्त्रसिद्धतत्त्वप्रक्रियाप्रत्यभिज्ञानेन तस्यैव प्रतीतेः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? Because in the (above) statement—"The avyakta is superior to (that) great (self); the puruṣa is superior to the avyakta"—it is that same (pradhāna) that is brought out (by the word 'avyakta') for the reason that its position in the system (of Kapila) is recalled (by the above statement),
 </details>
@@ -485,6 +460,12 @@ Why? Because in the (above) statement—"The avyakta is superior to (that) great
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुतः? महतः परमव्यक्तमव्यक्तात्पुरुषः परः (कठ.१.३.११) इति तन्त्रसिद्धतत्त्वप्रक्रियाप्रत्यभिज्ञानेन तस्यैव प्रतीतेः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 पुरुषान्नपरं किञ्चित्सा काष्ठा सा परा गतिः (कठ.१.३.१२) इति पञ्चविंशक-पुरुषातिरिक्त-तत्त्व-निषेधाच्च।
@@ -492,17 +473,14 @@ Why? Because in the (above) statement—"The avyakta is superior to (that) great
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is further confirmed by the additional clause 'beyond the Person there is nothing,' which (in agreement with Sānkhya principles) denies that there is any being beyond the soul, which itself is the twenty-fifth and last of the principles recognised by the Sānkhyas.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पुरुषान्नपरं किञ्चित्सा काष्ठा सा परा गतिः (कठ.१.३.१२) इति पञ्चविंशकपुरुषातिरिक्ततत्त्वनिषेधाच्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and because also in the statement—"There is nothing superior to the puruṣa; that is the highest limit, that is the final goal"—there is the negation of any real principle over and above the puruṣa constituting the twenty-fifth (principle). (Note 610)
 
@@ -515,6 +493,12 @@ and because also in the statement—"There is nothing superior to the puruṣa; 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+पुरुषान्नपरं किञ्चित्सा काष्ठा सा परा गतिः (कठ.१.३.१२) इति पञ्चविंशकपुरुषातिरिक्ततत्त्वनिषेधाच्च।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽव्यक्तं कारणम् इति प्राप्तम्।
@@ -522,12 +506,9 @@ and because also in the statement—"There is nothing superior to the puruṣa; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतोऽव्यक्तं कारणमिति प्राप्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is thus arrived at that the avyakta (i.e., the pradhāna) is the cause of the world.
 </details>
@@ -538,6 +519,12 @@ It is thus arrived at that the avyakta (i.e., the pradhāna) is the cause of the
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतोऽव्यक्तं कारणमिति प्राप्तम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदिदमुक्तम्– आनुमानिकम् अप्य् एकेषाम् इति चेत् – इति।
@@ -545,9 +532,22 @@ It is thus arrived at that the avyakta (i.e., the pradhāna) is the cause of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view is expressed in the former part of the Sūtra,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is this same thing that is mentioned (in the Sūtra) thus:—"If it be said that according to some the ānumānika (or the pradhāna) also (is the cause of the world)" etc. (Ved. Sūt. I. 4. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी आशय से "आनुमानिकमप्येकेषाम्"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -564,16 +564,6 @@ This primā facie view is expressed in the former part of the Sūtra,
 
 शङ्कया अनुत्सूत्रत्वमाह - तदिदमुक्तमिति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is this same thing that is mentioned (in the Sūtra) thus:—"If it be said that according to some the ānumānika (or the pradhāna) also (is the cause of the world)" etc. (Ved. Sūt. I. 4. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी आशय से "आनुमानिकमप्येकेषाम्"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -583,9 +573,22 @@ It is this same thing that is mentioned (in the Sūtra) thus:—"If it be said t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'If it be said that in the śākhās of some that which rests on Inference, i.e. the Pradhāna, is stated as the universal cause.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'According to some', that is, in the recensions of the followers of certain Vedic schools, the ānumānika, that is, the pradhāna, also is declared to be the cause of the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् किसी एक शाखा में आनुमानिक प्रधान को कारण माना गया है। इत्यादि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -596,16 +599,6 @@ It is this same thing that is mentioned (in the Sūtra) thus:—"If it be said t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 शङ्कानुवादिनं सूत्रखण्डं व्याचष्टे - एकेषामित्यादिना।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'According to some', that is, in the recensions of the followers of certain Vedic schools, the ānumānika, that is, the pradhāna, also is declared to be the cause of the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् किसी एक शाखा में आनुमानिक प्रधान को कारण माना गया है। इत्यादि—
 </details>
 </details>
 
@@ -618,9 +611,22 @@ It is this same thing that is mentioned (in the Sūtra) thus:—"If it be said t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The latter part of the Sūtra refutes this view.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, the answer thereto is that it is not (right to say) so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सिद्धान्त — उक्त शंका का उत्तर नकारात्मक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -632,16 +638,6 @@ The latter part of the Sūtra refutes this view.
 
 > सिद्धान्तः अत्रोत्तरम् - नेति। नाव्यक्त-शब्देनाब्रह्मात्मकं ... ... अतः कापिलतन्त्रसिद्धस्य प्रधानस्य प्रसङ्ग एव नास्ति॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, the answer thereto is that it is not (right to say) so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सिद्धान्त — उक्त शंका का उत्तर नकारात्मक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -651,17 +647,14 @@ If it be so held, the answer thereto is that it is not (right to say) so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'Unevolved' does not denote a Pradhāna independent of Brahman;
 </details>
 
-<details><summary>मूलम्</summary>
-
-नाव्यक्तशब्देनाब्रह्मात्मकं प्रधानमिहाभिधीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here the pradhāna, that has not the Brahman for its internal self, is not denoted by the word 'avyakta'.
 </details>
@@ -672,38 +665,42 @@ Here the pradhāna, that has not the Brahman for its internal self, is not denot
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नाव्यक्तशब्देनाब्रह्मात्मकं प्रधानमिहाभिधीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-कुत**😕**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 शरीर-रूपक-विन्यस्त-गृहीतेः – शरीराख्य-रूपक-विन्यस्तस्य अव्यक्त-शब्देन गृहीतेः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 it rather denotes the body represented as a chariot in the simile of the body,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+"Because what is understood (in the context by the word 'avyakta' is not the pradhāna or material Nature, but it) is that which is made metaphorically to represent the body." (Ved. Sūt. I. 4. 1) That is, because that which is metaphorically described as the body is understood by the word 'avyakta' (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि अव्यक्त के लिए शरीर के रूपक का वर्णन मिलता है
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
+कुतः?
 शरीररूपकविन्यस्तगृहीतेः – शरीराख्यरूपकविन्यस्तस्य अव्यक्तशब्देन गृहीतेः।
 </details>
 
@@ -718,16 +715,6 @@ it rather denotes the body represented as a chariot in the simile of the body,
 
 परि हार-खण्डं व्याचष्टे शरीराख्येति शरीरम् एव रूपक-विन्यस्तम्, रूप्यते ऽनेनेति रूपकम्, दृष्टान्तः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because what is understood (in the context by the word 'avyakta' is not the pradhāna or material Nature, but it) is that which is made metaphorically to represent the body." (Ved. Sūt. I. 4. 1) That is, because that which is metaphorically described as the body is understood by the word 'avyakta' (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि अव्यक्त के लिए शरीर के रूपक का वर्णन मिलता है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -737,9 +724,24 @@ it rather denotes the body represented as a chariot in the simile of the body,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. in the passage instituting a comparison between the Self, body, intellect, and so on, on the one side, and the charioteer, chariot, &c. on the other side.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that it is because in connection with the self, the body, the faculty of intellection, the mind, the senses and the objects of the senses, which are all metaphorically described to possess the characteristics of the chariot-rider, the chariot, and other things, the body which is metaphorically described to be the chariot, is denoted by the word 'avyakta'. (Note 611)
+
+> **Note 611:** Rāmānuja carefully follows the Sūtra in taking śarīra as a viśeṣaṇa and rūpaka-vinyasta as the viśeṣya. This helps the Sūtra to refer to all things metaphorically represented in the context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिसमें आत्मा, शरीर, बुद्धि, मन, इन्द्रिय, इन्द्रिय के विषय, रथी और रथ आदि के रूप में कल्पना की गई है, रथ रूप से उल्लेख्य शरीर को ही अव्यक्त शब्द से प्रस्तुत किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -774,35 +776,40 @@ i.e. in the passage instituting a comparison between the Self, body, intellect, 
 > "आत्मान " मित्यादिकं रूपकाभिधायि वाक्यम्, तेषामत्र ग्रहणं वशीकार्यतायां प्रधान्य-ज्ञापनार्थम् स्व-शब्दैर् एव प्रत्यभिज्ञानाद् रथिरथादिभावेन रूपितानाम् अत्र ग्रहणम् इति ज्ञातम्।
 पारिशेष्याद् अव्यक्त-शब्देन शरीर-ग्रहणम् इतीदम् अर्थ-जातमुच्यते।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that it is because in connection with the self, the body, the faculty of intellection, the mind, the senses and the objects of the senses, which are all metaphorically described to possess the characteristics of the chariot-rider, the chariot, and other things, the body which is metaphorically described to be the chariot, is denoted by the word 'avyakta'. (Note 611)
-
-> **Note 611:** Rāmānuja carefully follows the Sūtra in taking śarīra as a viśeṣaṇa and rūpaka-vinyasta as the viśeṣya. This helps the Sūtra to refer to all things metaphorically represented in the context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिसमें आत्मा, शरीर, बुद्धि, मन, इन्द्रिय, इन्द्रिय के विषय, रथी और रथ आदि के रूप में कल्पना की गई है, रथ रूप से उल्लेख्य शरीर को ही अव्यक्त शब्द से प्रस्तुत किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतद् उक्तं भवति – पूर्वत्र हि आत्मानं रथिनं विद्धि शरीरं रथम् एव च।
+एतद् उक्तं भवति – पूर्वत्र हि आत्मानं रथिनं विद्धि शरीरं रथम् एव च।  
+बुद्धिं तु सारथिं विद्धि मनः प्रग्रहम् एव च।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 The details are as follows.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this: (Note 612)—Indeed, at the beginning (of the context here) in the passages beginning with—"Know the (individual) self to be the rider in the chariot and the body itself to be the chariot.
+Know the faculty of intellection also to be the charioteer and the mind itself to be the reins.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह रूपक उक्त प्रकरण के पूर्व का ही है। रूपक इस प्रकार है — "आत्मा को ही रथी, शरीर को रथ,
+बुद्धि को सारथी, और मन को लगाम समझो,
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
-एतदुक्तं भवति – पूर्वत्र हि आत्मानं रथिनं विद्धि शरीरं रथमेव च।
+एतदुक्तं भवति – पूर्वत्र हि आत्मानं रथिनं विद्धि शरीरं रथमेव च।  
+बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च।
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -822,39 +829,6 @@ The details are as follows.
 
 रूपकरूपितानाम् इह ग्रहणं वशीकार्यतायां प्रधान्याप्राधान्य-ज्ञापनार्थमित्याह।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this: (Note 612)—Indeed, at the beginning (of the context here) in the passages beginning with—"Know the (individual) self to be the rider in the chariot and the body itself to be the chariot.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह रूपक उक्त प्रकरण के पूर्व का ही है। रूपक इस प्रकार है — "आत्मा को ही रथी, शरीर को रथ,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> बुद्धिं तु सारथिं विद्धि मनः प्रग्रहम् एव च।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>मूलम्</summary>
-
-बुद्धिं तु सारथिं विद्धि मनः प्रग्रहमेव च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Know the faculty of intellection also to be the charioteer and the mind itself to be the reins.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बुद्धि को सारथी, और मन को लगाम समझो,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -868,9 +842,26 @@ Know the faculty of intellection also to be the charioteer and the mind itself t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text at first – in the section beginning 'Know the Self to be the person driving,' &c., and ending 'he reaches the end of the journey, and that is the highest place of Vishṇu' (I, 3, 3-9) – compares the devotee desirous of reaching the goal of his journey through the saṁsāra, i.e. the abode of Vishṇu, to a man driving in a chariot; and his body, senses, and so on, to the chariot and parts of the chariot; the meaning of the whole comparison being that he only reaches the goal who has the chariot, &c. in his control. It thereupon proceeds to declare which of the different beings enumerated and compared to a chariot, and so on, occupy a superior position to the others in so far, namely, as they are that which requires to be controlled – 'higher than the senses are the objects,' and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The senses are called horses, and the things within their sphere of operation are called their objects."—and ending with—"He reaches the other end of the path, and that is the highest seat of Viṣṇu." (Kaṭh. Up. III. 3–9).—the worshipper who desires to reach the highest seat of Viṣṇu, which is at the other end of the path of saṁsāra, is metaphorically described to be the rider in the chariot and such other things to be the chariot and its accessories; (Note 613) then it is stated that he in whose control the chariot and other things are—he alone reaches the highest seat of Viṣṇu which is at the other end of the path of saṁsāra; and thereafter in the passage beginning with:—"(The objects of the senses are indeed) superior to the senses." (Kaṭh. Up. III. 10)—it is pointed out in connection with the body and the other things mentioned above, which are metaphorically described to be the chariot etc., which things, in the course of their being brought under control, are more important than others (in the same course).
+
+> **Note 612:** The order of importance of the several things mentioned in Kaṭh. Up. III. 10 & 11 is with reference to steps in self-realisation and God-realisation. The presence of the objects of the senses draws the senses to them. Even their absence does not help in self-control, if the mind is attached to them. This attachment can be prevented by the determination of the buddhi. The buddhi is an instrument of the soul, who is the agent. But this agency depends on the soul having a body. And the body can subserve the interests of the soul through God's grace. The moral discipline consists of control of the mind, resolution of the buddhi, strengthening the soul's desire for defeating the senses, controlling the body by eating food which develops the sattvaguṇa and seeking refuge with God.
+
+> **Note 613:** Rathaṅga has been translated as 'accessories of the chariot' to suit the context here. Its ordinary meaning is 'wheel'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन्द्रियों को घोड़ा, विषयों को उनकी विचरण भूमि" इत्यादि से लेकर "वही संसार मार्ग से पार वैष्णव पद को प्राप्त करते हैं" इस अंतिम वाक्य तक, संसार मार्ग से पार वैष्णव पद को प्राप्त करने की इच्छावाले उपासक को रथी रूप से एवं उसके शरीर आदि को रथ और रथांग अश्व आदि रूप से कल्पना करके यह दिखलाया गया है कि जो इन रथ आदि को वश में रखता है, वही संसार मार्ग से पार जाकर वैष्णव पद प्राप्त करता है। रथादि रूप से कल्पित शरीर आदि के मध्य में जिन्हें वशीभूत करने की बात कही गई है, उनमें भी सर्वप्रधान, जिनको वशीभूत करना सर्वाधिक कष्टसाध्य है "इन्द्रियेभ्यः परा" इत्यादि में उन्हीं वृत्तियों का "परा" शब्द से उल्लेख किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -898,20 +889,6 @@ The text at first – in the section beginning 'Know the Self to be the person d
 स तु तत्-पदम् आप्नोति यस्माद् भूयो न जायते " इतीन्द्रियादि-वशीकारावशीकारयोर् अर्थानर्थ-दर्शनात् " यच्छेद् वाङ्मनसी प्राज्ञः " इतीन्द्रियादीनां वशीकार-प्रकार-दर्शनाच्चास्मिन्मन्त्रे वशीकार्यतायां प्राधान्यं  
 पर-शब्देन विवक्षितमित्य् अवगम्यते।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The senses are called horses, and the things within their sphere of operation are called their objects."—and ending with—"He reaches the other end of the path, and that is the highest seat of Viṣṇu." (Kaṭh. Up. III. 3–9).—the worshipper who desires to reach the highest seat of Viṣṇu, which is at the other end of the path of saṁsāra, is metaphorically described to be the rider in the chariot and such other things to be the chariot and its accessories; (Note 613) then it is stated that he in whose control the chariot and other things are—he alone reaches the highest seat of Viṣṇu which is at the other end of the path of saṁsāra; and thereafter in the passage beginning with:—"(The objects of the senses are indeed) superior to the senses." (Kaṭh. Up. III. 10)—it is pointed out in connection with the body and the other things mentioned above, which are metaphorically described to be the chariot etc., which things, in the course of their being brought under control, are more important than others (in the same course).
-
-> **Note 612:** The order of importance of the several things mentioned in Kaṭh. Up. III. 10 & 11 is with reference to steps in self-realisation and God-realisation. The presence of the objects of the senses draws the senses to them. Even their absence does not help in self-control, if the mind is attached to them. This attachment can be prevented by the determination of the buddhi. The buddhi is an instrument of the soul, who is the agent. But this agency depends on the soul having a body. And the body can subserve the interests of the soul through God's grace. The moral discipline consists of control of the mind, resolution of the buddhi, strengthening the soul's desire for defeating the senses, controlling the body by eating food which develops the sattvaguṇa and seeking refuge with God.
-
-> **Note 613:** Rathaṅga has been translated as 'accessories of the chariot' to suit the context here. Its ordinary meaning is 'wheel'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन्द्रियों को घोड़ा, विषयों को उनकी विचरण भूमि" इत्यादि से लेकर "वही संसार मार्ग से पार वैष्णव पद को प्राप्त करते हैं" इस अंतिम वाक्य तक, संसार मार्ग से पार वैष्णव पद को प्राप्त करने की इच्छावाले उपासक को रथी रूप से एवं उसके शरीर आदि को रथ और रथांग अश्व आदि रूप से कल्पना करके यह दिखलाया गया है कि जो इन रथ आदि को वश में रखता है, वही संसार मार्ग से पार जाकर वैष्णव पद प्राप्त करता है। रथादि रूप से कल्पित शरीर आदि के मध्य में जिन्हें वशीभूत करने की बात कही गई है, उनमें भी सर्वप्रधान, जिनको वशीभूत करना सर्वाधिक कष्टसाध्य है "इन्द्रियेभ्यः परा" इत्यादि में उन्हीं वृत्तियों का "परा" शब्द से उल्लेख किया गया है।
-</details>
 </details>
 
 ## वशीकार्येषु प्राधान्यविशदीकरणम्
@@ -924,9 +901,22 @@ The senses are called horses, and the things within their sphere of operation ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Higher than the senses compared to the horses – are the objects – compared to roads, – because even a man who generally controls his senses finds it difficult to master them when they are in contact with their objects;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being so, the perceivable objects metaphorically described as things falling within the sphere of the operation (of the senses) are, in the course of those (senses) having to be under control, more important than the senses, which are metaphorically described to be horses; because even he who has brought his senses under control, cannot easily restrain the senses when the perceivable objects are near.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस वशीकरण कार्य में, अश्वरूप से कल्पित इन्द्रियों की अपेक्षा, गोचर रूप से कल्पित विषयों का समूह प्रधान है। क्योंकि जिन लोगों ने एक मात्र इन्द्रियों को संयमित कर भी लिया, विषयों से विरक्ति नहीं हुई तो प्रायः उनकी इन्द्रियाँ असंयत हो जाती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -945,16 +935,6 @@ Higher than the senses compared to the horses – are the objects – compared t
 अतः स्व-सन्निधा-विन्द्रियणां दुर्निग्रहत्वापादनम् एवार्थानां वशीकार्यत्वे  
 परत्वम्, तद्-वशीकरणं च असन्निधापनं हेयतया ज्ञापनं च।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being so, the perceivable objects metaphorically described as things falling within the sphere of the operation (of the senses) are, in the course of those (senses) having to be under control, more important than the senses, which are metaphorically described to be horses; because even he who has brought his senses under control, cannot easily restrain the senses when the perceivable objects are near.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस वशीकरण कार्य में, अश्वरूप से कल्पित इन्द्रियों की अपेक्षा, गोचर रूप से कल्पित विषयों का समूह प्रधान है। क्योंकि जिन लोगों ने एक मात्र इन्द्रियों को संयमित कर भी लिया, विषयों से विरक्ति नहीं हुई तो प्रायः उनकी इन्द्रियाँ असंयत हो जाती हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -964,9 +944,22 @@ It being so, the perceivable objects metaphorically described as things falling 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 higher than the objects is the mind – compared to the reins – because when the mind inclines towards the objects even the non-proximity of the latter does not make much difference;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+More important than these (perceivable objects) is the mind which is metaphorically described to be the reins; because when the mind is bent upon the objects of sense-perception, even the non-proximity of (those) objects of sense-perception is of no use (in controlling it).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रग्रह (लगाम) रूप से कल्पित मन, उन विषयों से भी प्रधान है, क्योंकि मन के विरत होने पर ही विषयों की न्यूनता होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -980,16 +973,6 @@ higher than the objects is the mind – compared to the reins – because when t
 अकिञ्चित्करत्व-हेतुकं मनसः प्राधान्यम्।  
 तस्य वशीकरणं नाम तस्य मुहुर्-मुहुर्-विषय-दोष-चिन्तनेन तेभ्यो निवर्त्तन-संशीलनम् "अभ्यासेन च कौन्तेय वैराग्येण च गृह्यते " इति ह्युक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-More important than these (perceivable objects) is the mind which is metaphorically described to be the reins; because when the mind is bent upon the objects of sense-perception, even the non-proximity of (those) objects of sense-perception is of no use (in controlling it).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रग्रह (लगाम) रूप से कल्पित मन, उन विषयों से भी प्रधान है, क्योंकि मन के विरत होने पर ही विषयों की न्यूनता होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -999,9 +982,22 @@ More important than these (perceivable objects) is the mind which is metaphorica
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 higher than the mind (manas) is the intellect (buddhi) – compared to the charioteer – because in the absence of decision (which is the characteristic quality of buddhi) the mind also has little power;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The faculty of intellection, which is metaphorically described as the charioteer, is more important than (that) mind also; because in the absence of (the required) resolution even the mind is of no use.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारथी रूप से कल्पित बुद्धि, मन की अपेक्षा और भी प्रधान है, क्योंकि बुद्धि के द्वारा अध्यवसाय न करने पर मन भी कुछ नहीं कर सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1024,70 +1020,40 @@ higher than the mind (manas) is the intellect (buddhi) – compared to the chari
 अतो बुद्धेः परत्वम् तस्याश् च वशीकरणं नाम  
 विषय-दोष-दर्शन-संशीलनेन तद् दृढी-करण-रूपं मनो-निवर्त्तन-पाटवापादनम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The faculty of intellection, which is metaphorically described as the charioteer, is more important than (that) mind also; because in the absence of (the required) resolution even the mind is of no use.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सारथी रूप से कल्पित बुद्धि, मन की अपेक्षा और भी प्रधान है, क्योंकि बुद्धि के द्वारा अध्यवसाय न करने पर मन भी कुछ नहीं कर सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्या अपि रथित्व-रूपित आत्मा कर्तृत्वेन प्राधान्यात् परः;
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-higher than the intellect again is the (individual) Self, for that Self is the agent whom the intellect serves.
-</details>
-
-<details><summary>मूलम्</summary>
-
-तस्या अपि रथित्वरूपित आत्मा कर्तृत्वेन प्राधान्यात्परः;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-आत्मा कर्तृत्वेन प्राधान्यात् पर इति कर्तृत्वेन  
-अध्यवसायस्याश्रयत्वेन।
-
-बुद्धि-शब्दस्यान्तःकरण-परत्व-पक्षे तु उपकरणित्वेनेत्य् अर्थः।
-
-अणोरात्मनः कथं महच्-छब्द-विशेष्यत्वम् इत्य् अत्राह।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The (individual) self described metaphorically as the rider in the chariot is more important than that (faculty of intellection)—also owing to his superiority in his capacity of an agent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-रथी रूप से कल्पित आत्मा, सर्वकर्त्ता होने के कारण उस बुद्धि की अपेक्षा प्रधान है,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 सर्वस्य चास्यात्मेच्छायत्तत्वाद् आत्मैव महान् इति च विशेष्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
+higher than the intellect again is the (individual) Self, for that Self is the agent whom the intellect serves.
 And as all this is subject to the wishes of the Self, the text characterises it as the 'great Self.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The (individual) self described metaphorically as the rider in the chariot is more important than that (faculty of intellection)—also owing to his superiority in his capacity of an agent.
+All these things (mentioned above) are indeed subject to the will of the self himself, and therefore it is that he is characterised as being great.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+रथी रूप से कल्पित आत्मा, सर्वकर्त्ता होने के कारण उस बुद्धि की अपेक्षा प्रधान है,
+क्योंकि उक्त सभी आत्माधीन हैं; इसलिए आत्मा को ही "महान्" ऐसा विशेष नाम वाला कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
+तस्या अपि रथित्वरूपित आत्मा कर्तृत्वेन प्राधान्यात्परः;
 सर्वस्य चास्यात्मेच्छायत्तत्वादात्मैव महानिति च विशेष्यते।
 </details>
 
@@ -1100,22 +1066,19 @@ And as all this is subject to the wishes of the Self, the text characterises it 
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
+आत्मा कर्तृत्वेन प्राधान्यात् पर इति कर्तृत्वेन  
+अध्यवसायस्याश्रयत्वेन।
+
+बुद्धि-शब्दस्यान्तःकरण-परत्व-पक्षे तु उपकरणित्वेनेत्य् अर्थः।
+
+अणोरात्मनः कथं महच्-छब्द-विशेष्यत्वम् इत्य् अत्राह।
+
 सर्वस्य चेति - अस्य सर्वस्येन्द्रियादेर् अध्यवसाय-पर्यन्तस्य।
 
 इन्द्रियाणि जेतव्यानि, सम्यग्-अर्थ-विषयो ऽध्यवसायः सम्पाद्य  
 इत्य्-एवं-रूपेच्छायत्तत्वादित्यर्थः।
 
 अनेनात्मनो वशीकरणं नाम् आत्म-रूप-याथात्म्याध्यवसाय-प्रावण्य-रूपेच्छापादनम् एवेति च फलितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All these things (mentioned above) are indeed subject to the will of the self himself, and therefore it is that he is characterised as being great.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि उक्त सभी आत्माधीन हैं; इसलिए आत्मा को ही "महान्" ऐसा विशेष नाम वाला कहा गया है।
 </details>
 </details>
 
@@ -1126,9 +1089,22 @@ All these things (mentioned above) are indeed subject to the will of the self hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Superior to that Self again is the body, compared to the chariot, for all activity whereby the individual Self strives to bring about what is of advantage to itself depends on the body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The body which is metaphorically described as chariot is more important than that (self) also; because all the activities which serve as the means of realising the ends of life aimed at by the individual self, are dependent upon that (body).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+रथ रूप से कल्पित शरीर, उस आत्मा की अपेक्षा प्रधान है, क्योंकि शरीर ही, जीवात्मा के हर प्रकार के पुरुषार्थ साधन में, प्रवृत्ति प्रयोजक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1149,16 +1125,6 @@ Superior to that Self again is the body, compared to the chariot, for all activi
 जीव-भेदस्याविद्या-कल्पितत्वात् अविद्या-संज्ञम् अव्यक्तं जीवात् परम्, तत्-कार्यत्वाच् छरीरस्य परत्वम् उपचर्यत इति कैश्चिदुक्तम्।  
 तदयुक्तम्; कारण-गत-परत्वस्य कार्ये उपचरणे स्वारस्याभावात् जीव-भेदस्याविद्या-कल्पितत्वाभावाच् च।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The body which is metaphorically described as chariot is more important than that (self) also; because all the activities which serve as the means of realising the ends of life aimed at by the individual self, are dependent upon that (body).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-रथ रूप से कल्पित शरीर, उस आत्मा की अपेक्षा प्रधान है, क्योंकि शरीर ही, जीवात्मा के हर प्रकार के पुरुषार्थ साधन में, प्रवृत्ति प्रयोजक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1169,9 +1135,22 @@ The body which is metaphorically described as chariot is more important than tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And higher finally than the body is the highest Person, the inner Ruler and Self of all, the term and goal of the journey of the individual soul; for the activities of all the beings enumerated depend on the wishes of that highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+More important than even that (body) is the Supreme Person, who forms the Internal Self of all beings, controls them from within, and is the goal of attainment (in relation to the goal of saṁsāra): because all the things mentioned above, up to and inclusive of the individual self, have their activities dependent on His will.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संसार मार्ग से पार सबके अन्तर्यामी, परम पुरुष परमात्मा उसकी अपेक्षा प्रधान हैं, क्योंकि पूर्वोक्त आत्मा पर्यन्त सभी पदार्थ एवं समस्त प्रवृत्तियाँ, उन्हीं की इच्छाशक्ति के अधीन हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1187,16 +1166,6 @@ And higher finally than the body is the highest Person, the inner Ruler and Self
 नास्मिन् वाक्ये वशीकार्यतया परत्वे निर्दिष्टः क्रमो विवक्षितः,  
 किन्तूपकरणितया प्राधान्यम्; अत एव हि "आत्मानं रथिनं विद्धी "ति शरीरात् पूर्व-निर्देशः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-More important than even that (body) is the Supreme Person, who forms the Internal Self of all beings, controls them from within, and is the goal of attainment (in relation to the goal of saṁsāra): because all the things mentioned above, up to and inclusive of the individual self, have their activities dependent on His will.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संसार मार्ग से पार सबके अन्तर्यामी, परम पुरुष परमात्मा उसकी अपेक्षा प्रधान हैं, क्योंकि पूर्वोक्त आत्मा पर्यन्त सभी पदार्थ एवं समस्त प्रवृत्तियाँ, उन्हीं की इच्छाशक्ति के अधीन हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1206,9 +1175,22 @@ More important than even that (body) is the Supreme Person, who forms the Intern
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the universal inner Ruler that Self brings about the meditation of the Devotee also;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He, indeed, it is, who, as the controller (of all beings) from within, is the accomplisher of the act of worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे ही अंतर्यामी रूप से उपासना का भी निर्वाह करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1228,16 +1210,6 @@ As the universal inner Ruler that Self brings about the meditation of the Devote
 
 **स खल्व्** इति – उपासन-निर्वाहकत्वाद् वशीकार्यत्वमित्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He, indeed, it is, who, as the controller (of all beings) from within, is the accomplisher of the act of worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे ही अंतर्यामी रूप से उपासना का भी निर्वाह करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1247,17 +1219,14 @@ He, indeed, it is, who, as the controller (of all beings) from within, is the ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the Sūtra (II, 3, 41) expressly declares that the activity of the individual soul depends on the Supreme Person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परात्तु तच्छ्रुतेः (ब्र.सू.२.३.४०) इति हि जीवात्मनः कर्तृत्वं परमपुरुषायत्तमिति वक्ष्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For, it will be stated later on under the aphorism—"It (viz., the self's character of being the agent) is indeed due to Him who is the Highest (Brahman); because the scripture declares accordingly." (Ved. Sūt. II. 3. 40)—that the individual self's quality of being the agent is dependent upon the Supreme Person.
 </details>
@@ -1265,6 +1234,12 @@ For, it will be stated later on under the aphorism—"It (viz., the self's chara
 <details><summary>ललित-कृष्णः</summary>
 
 "परात्तु तच्छ्रुतेः" इस सूत्र में जीवात्मा का कर्तृत्व परं पुरुष के अधीन है, ऐसा बतलाते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+परात्तु तच्छ्रुतेः (ब्र.सू.२.३.४०) इति हि जीवात्मनः कर्तृत्वं परमपुरुषायत्तमिति वक्ष्यते।
 </details>
 </details>
 
@@ -1276,9 +1251,22 @@ For, it will be stated later on under the aphorism—"It (viz., the self's chara
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Being the means for bringing about the meditation and the goal of meditation, that same Self is the highest object to be attained; hence the text says 'Higher than the Person there is nothing – that is the goal, the highest road.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is He Himself who forms the culmination of the several means which have to be adopted for the purpose of accomplishing the worship that consists in bringing (all the above-mentioned things) under control. This same thing is thus declared: "There is nothing superior to the (Supreme) Puruṣa; that is the highest limit; that is the final goal." (Kaṭh. Up. III. 11).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे परमात्मा ही आत्मवशीकरण और उपासना सिद्धि के उपायों में चरम उपाय एवं परं प्राप्य लक्ष्य हैं या परं पुरुषार्थ रूप हैं, यही बात "पुरुष से श्रेष्ठ कुछ नहीं है, वही परम अवधि और परम गति है" इस श्रुति में कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1307,16 +1295,6 @@ Being the means for bringing about the meditation and the goal of meditation, th
 
 > " यस्मात् परं नापरम् अस्ति " इत्यादि-श्रुत्य्-ऐकार्थ्यावगमात् अथ स्वस्मात् परान्तर-रहितस्य परमात्मत्वम् अर्थ-सिद्धम् इति चाभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is He Himself who forms the culmination of the several means which have to be adopted for the purpose of accomplishing the worship that consists in bringing (all the above-mentioned things) under control. This same thing is thus declared: "There is nothing superior to the (Supreme) Puruṣa; that is the highest limit; that is the final goal." (Kaṭh. Up. III. 11).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे परमात्मा ही आत्मवशीकरण और उपासना सिद्धि के उपायों में चरम उपाय एवं परं प्राप्य लक्ष्य हैं या परं पुरुषार्थ रूप हैं, यही बात "पुरुष से श्रेष्ठ कुछ नहीं है, वही परम अवधि और परम गति है" इस श्रुति में कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1327,9 +1305,22 @@ It is He Himself who forms the culmination of the several means which have to be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogously scripture, in the antaryāmin-Brāhmaṇa, at first declares that the highest Self within witnesses and rules everything, and thereupon negatives the existence of any further ruling principle 'There is no other seer but he,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly in the Antaryāmi-Brāhmaṇa (Bṛih. Up. III. 7), in the passage beginning with "He who dwelling in the self"—(Mādh. Bṛih. Up. III. 7. 22)—and in other similar ones, it is stated that He directly perceives all things and controls them all; then in the passage "There is no seer other than Him." (Bṛih. Up. III. 7. 23)—a controller other than Him is denied to exist.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार अन्तर्यामी ब्राह्मण में "य आत्मनि तिष्ठन्" इत्यादि वाक्य में उस परमात्मा को सबका द्रष्टा और नियामक बतलाकर "नान्योऽतो" इत्यादि में इसके अतिरिक्त किसी अन्य नियामक का निषेध किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1342,16 +1333,6 @@ Analogously scripture, in the antaryāmin-Brāhmaṇa, at first declares that th
 सर्व-नियामकाद् अस्मात् परस्याभावेन  
 उपायकाष्ठात्वोपपादनार्थमन्तर्यामिब्राह्मणमुपादीयते- तथेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly in the Antaryāmi-Brāhmaṇa (Bṛih. Up. III. 7), in the passage beginning with "He who dwelling in the self"—(Mādh. Bṛih. Up. III. 7. 22)—and in other similar ones, it is stated that He directly perceives all things and controls them all; then in the passage "There is no seer other than Him." (Bṛih. Up. III. 7. 23)—a controller other than Him is denied to exist.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार अन्तर्यामी ब्राह्मण में "य आत्मनि तिष्ठन्" इत्यादि वाक्य में उस परमात्मा को सबका द्रष्टा और नियामक बतलाकर "नान्योऽतो" इत्यादि में इसके अतिरिक्त किसी अन्य नियामक का निषेध किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1361,18 +1342,14 @@ Similarly in the Antaryāmi-Brāhmaṇa (Bṛih. Up. III. 7), in the passage beg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly, in the Bhagavad-gītā, 'The abode, the agent, the various senses, the different and manifold functions, and fifth the Divinity (i.e. the highest Person)' (XVIII, 14);
 </details>
 
-<details><summary>मूलम्</summary>
-
-भगवद्गीतासु च अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्।  
-विविधा च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् (भ.गी.१८.१४) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the Bhagavad-gītā also, it is declared thus: "Here (we require) the abode, similarly the agent, the various kinds of instruments and then the various kinds of distinct activities, and the deity (or daivam) as the fifth (among the causes of work)." (B. G. XVIII. 14).
 </details>
@@ -1383,6 +1360,13 @@ In the Bhagavad-gītā also, it is declared thus: "Here (we require) the abode, 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+भगवद्गीतासु च अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्।  
+विविधा च पृथक्चेष्टा दैवं चैवात्र पञ्चमम् (भ.गी.१८.१४) इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 दैवम् अत्र पुरुषोत्तम एव सर्वस्य चाहं हृदि सन्निविष्टो मत्तस् स्मृतिर् ज्ञानम् अपोहनं च (भ.गी.१५.१५) इति वचनात्।
@@ -1390,9 +1374,22 @@ In the Bhagavad-gītā also, it is declared thus: "Here (we require) the abode, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'I dwell within the heart of all; memory and perception, as well as their loss, come from me' (XV, 15).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this passage, the word daivam (or deity) denotes the Supreme Person Himself; because it is thus declared (also in the Bhagavad-gītā): "And I am also seated in the heart of all beings, and from Me proceed memory, knowledge and forgetfulness." (B. G. XV. 15).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसमें दैव का तात्पर्य पुरुषोत्तम ही है ऐसा — "मैं ही सबके हृदय में सन्निविष्ट हूँ, मुझसे ही स्मरण, ज्ञान और अपोहन होते हैं" — इस वचन से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1407,16 +1404,6 @@ and 'I dwell within the heart of all; memory and perception, as well as their lo
 नारायणस् तु पुरुषो विश्वरूपो महा-द्युतिः " नारायणस्य चाङ्गानि  
 सर्वदैवानि चाभवन् " "अन्यानि सर्वदैवानि तस्याङ्गानि महात्मनः " इत्यादि-प्रयोगादित्यभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this passage, the word daivam (or deity) denotes the Supreme Person Himself; because it is thus declared (also in the Bhagavad-gītā): "And I am also seated in the heart of all beings, and from Me proceed memory, knowledge and forgetfulness." (B. G. XV. 15).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसमें दैव का तात्पर्य पुरुषोत्तम ही है ऐसा — "मैं ही सबके हृदय में सन्निविष्ट हूँ, मुझसे ही स्मरण, ज्ञान और अपोहन होते हैं" — इस वचन से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1426,9 +1413,22 @@ In this passage, the word daivam (or deity) denotes the Supreme Person Himself; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if, as in the explanation of the text under discussion, we speak of that highest Self being 'controlled,' we must understand thereby the soul's taking refuge with it;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to win Him is the same as to seek refuge with Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस परमात्मा को वशीकरण करने का उपाय उसकी शरणागति प्राप्त करना ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1443,16 +1443,6 @@ And if, as in the explanation of the text under discussion, we speak of that hig
 न च श्रूयते "यच्छेद्वाङ्मनसी प्राज्ञः" इत्यादावनुपलब्धेर् इत्य् अत्राह - तस्य चेति।  
 > " यच्छेद्वाङ्मनसी " इत्यादौ तस्य वशीकार्यत्व-श्रवणं दर्शयिष्यते।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to win Him is the same as to seek refuge with Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस परमात्मा को वशीकरण करने का उपाय उसकी शरणागति प्राप्त करना ही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1462,17 +1452,14 @@ And to win Him is the same as to seek refuge with Him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 compare the passage Bha. Gī. XVIII, 61-62, 'The Lord dwells in the heart of all creatures, whirling them round as if mounted on a machine; to Him go for refuge.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथाह – ईश्वरस्सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रानयन् सर्वभूतानि यन्त्रारूढानि मायया। तमेव शरणं गच्छ (भ.गी.१८.६१.६२) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To that effect runs the passage: "O Arjuna, the Lord exists in the region of the heart of all beings, and (from there) by means of His wonderful powers He causes the revolutions of all beings that are mounted upon the mechanism (of the body). Seek refuge with Him alone." (B. G. XVIII. 61–62).
 </details>
@@ -1480,6 +1467,12 @@ To that effect runs the passage: "O Arjuna, the Lord exists in the region of the
 <details><summary>ललित-कृष्णः</summary>
 
 जैसा कि — इस गीता वाक्य से ज्ञात होता है — "ईश्वर अपनी माया से, सबके हृदय में विराज कर, सारे जगत् को यंत्रमयी कठपुतली की तरह नचाते रहते हैं, तुम उन्हीं की शरण में जाओ।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथाह – ईश्वरस्सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति। भ्रानयन् सर्वभूतानि यन्त्रारूढानि मायया। तमेव शरणं गच्छ (भ.गी.१८.६१.६२) इति।
 </details>
 </details>
 
@@ -1493,9 +1486,22 @@ To that effect runs the passage: "O Arjuna, the Lord exists in the region of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now all the beings, senses, and so on, which had been mentioned in the simile, are recognised in the passage 'higher than the senses are the objects,' &c., being designated there by their proper names; but there is no mention made of the body which previously had been compared to the chariot; we therefore conclude that it is the body which is denoted by the term 'the Unevolved.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this foregoing manner (the mind and) the senses and other things which are metaphorically described as the rider in the chariot and other things in accordance with the passage beginning with, "Know the (individual) self to be the rider in the chariot." (Kaṭh. Up. III. 3)—are again identified by words directly denotative of themselves in the passage beginning with "The objects of the senses are indeed superior to the senses" (Kaṭh. Up. III. 10); but not the body which is metaphorically described to be the chariot; since in this manner it remains (unidentified), it is ascertained that it is denoted by the word 'avyakta'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "आत्मानं रथिनं विद्धि" इत्यादि से, रथी इत्यादि रूपक में चित्रित इन्द्रियाँ आदि "इन्द्रियेभ्यः परा ह्यर्थाः" इस वाक्य में अपने-अपने नाम से ही बतलाए गए हैं, केवल रथ रूप से कल्पित शरीर को ही प्रकरण के अंत में, 'अव्यक्त' शब्द से बतलाया गया है, ऐसा निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1507,16 +1513,6 @@ Now all the beings, senses, and so on, which had been mentioned in the simile, a
 
 अव्यक्त-शब्दस्य शरीर-परत्वं परिशेषाद् इत्य् आह – **तद् एवम्** इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this foregoing manner (the mind and) the senses and other things which are metaphorically described as the rider in the chariot and other things in accordance with the passage beginning with, "Know the (individual) self to be the rider in the chariot." (Kaṭh. Up. III. 3)—are again identified by words directly denotative of themselves in the passage beginning with "The objects of the senses are indeed superior to the senses" (Kaṭh. Up. III. 10); but not the body which is metaphorically described to be the chariot; since in this manner it remains (unidentified), it is ascertained that it is denoted by the word 'avyakta'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "आत्मानं रथिनं विद्धि" इत्यादि से, रथी इत्यादि रूपक में चित्रित इन्द्रियाँ आदि "इन्द्रियेभ्यः परा ह्यर्थाः" इस वाक्य में अपने-अपने नाम से ही बतलाए गए हैं, केवल रथ रूप से कल्पित शरीर को ही प्रकरण के अंत में, 'अव्यक्त' शब्द से बतलाया गया है, ऐसा निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1526,9 +1522,22 @@ In this foregoing manner (the mind and) the senses and other things which are me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence there is no reason to see here a reference to the Pradhāna as established in the theory of Kapila.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, there is here no room whatsoever for the pradhāna that is established in the system of Kapila.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कपिलतंत्र सिद्ध प्रधान का तो प्रसंग ही नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1550,16 +1559,6 @@ Hence there is no reason to see here a reference to the Pradhāna as established
 तस्य ब्रह्मात्मकत्वाब्रह्मात्मकत्व-विवादो ऽपि क्वचिद् अस्तीति  
 तद्-व्यावृत्त्य्-अर्थं प्रसङ्ग एव नास्तीत्युक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, there is here no room whatsoever for the pradhāna that is established in the system of Kapila.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कपिलतंत्र सिद्ध प्रधान का तो प्रसंग ही नहीं है।
-</details>
 </details>
 
 ## अस्य मन्त्रस्य तन्त्रप्रक्रियापरत्वासाङ्गत्यम्
@@ -1571,9 +1570,22 @@ Therefore, there is here no room whatsoever for the pradhāna that is establishe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor do we recognise, in the text under discussion, the general system of Kapila. The text declares the objects, i.e. sounds and so on, to be superior to the senses;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor is there any recognition here of the method adopted in that system. Because, according to the passage, "The objects of the senses are, indeed, superior to the senses", the objects of the senses, such as sound etc., are spoken of as being more important than the senses.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस प्रसंग में सांख्यतंत्र के विवेचन की प्रणाली भी ज्ञात नहीं होती, "इन्द्रियेभ्यः परा ह्यर्थाः" इस वाक्य में, इन्द्रियों से उनके अर्थ अर्थात् शब्द आदि विषयों को, श्रेष्ठ बतलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1593,16 +1605,6 @@ Nor do we recognise, in the text under discussion, the general system of Kapila.
 
 वशीकार्यतया परत्वमुपपादितम्, कारणत्वेन परत्वस्यानुपपत्तिमाह - न चात्रेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor is there any recognition here of the method adopted in that system. Because, according to the passage, "The objects of the senses are, indeed, superior to the senses", the objects of the senses, such as sound etc., are spoken of as being more important than the senses.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस प्रसंग में सांख्यतंत्र के विवेचन की प्रणाली भी ज्ञात नहीं होती, "इन्द्रियेभ्यः परा ह्यर्थाः" इस वाक्य में, इन्द्रियों से उनके अर्थ अर्थात् शब्द आदि विषयों को, श्रेष्ठ बतलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1612,9 +1614,22 @@ Nor is there any recognition here of the method adopted in that system. Because,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but in Kapila's system the objects are not viewed as the causes of the senses.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, sound and other (objects of sense-perception) do not, according to that system, form the causes of the senses.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सांख्य तंत्र में कहीं भी शब्द आदि को इन्द्रियों का कारण नहीं बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1628,106 +1643,53 @@ but in Kapila's system the objects are not viewed as the causes of the senses.
 
 तद् एव विवृणोति - नहीति अकारणत्वादेवेति- " इन्द्रियेभ्यः परा ह्यर्थाः " इत्यत्र तन्त्र-प्रक्रिया-प्रत्यभिज्ञान-व्युदास-हेतोर् एवेत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, sound and other (objects of sense-perception) do not, according to that system, form the causes of the senses.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांख्य तंत्र में कहीं भी शब्द आदि को इन्द्रियों का कारण नहीं बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अर्थेभ्यश् च परं मनः (कठ.१.३.१०) इत्य् अपि न तत्-तन्त्र-सङ्गतम्, अकारणत्वाद् एव;
+तथा बुद्धेर् आत्मा महान् परः (कठ.१.३.१०) इत्य् अप्य् असङ्गतम्;
+बुद्धि-शब्देन महत्-तत्त्वस्याभिधानाभ्युपगमात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the same reason the statement that the manas is higher than the objects does not agree with Kapila's doctrine.
+Nor is this the case with regard to the clause 'higher than the buddhi is the great one, the Self;'
+for with Kapila the 'great one' (mahat) is the buddhi,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अर्थेभ्यश्च परं मनः (कठ.१.३.१०) इत्यपि न तत्तन्त्रसङ्गतम्, अकारणत्वादेव;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The statement, "And the mind is superior to the objects of the senses," (Kaṭh. Up. III. 10) is not also in agreement with that system for the very reason that it (viz., the mind) is not the cause thereof. (Note 614)
+Similarly, the statement, "The great self is superior to the faculty of intellection" (Kaṭh. Up. III. 10)—is not also appropriate:
+because it is admitted (by them) that the word, 'buddhi' (meaning the faculty of intellection), denotes the 'great principle' (or mahat).
 
 > **Note 614:** Rāmānuja omits here any reference to the statement: "The buddhi is superior to the manas". This is probably because the Sāṅkhyas can argue that buddhi as mahat is the material cause of manas through sāttvika ahaṅkāra. But this argument fails because, in respect of the various other things in the context described as superior and inferior to one another, this relationship of cause and effect cannot be predicated even by the Sāṅkhyas.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
-इसी प्रकार "अर्थेभ्यश्च परं मनः" वाक्य भी सांख्य तंत्र सम्मत नहीं है, इस तंत्र में विषयों का कारण मन नहीं है।
+इसी प्रकार "अर्थेभ्यश्च परं मनः" वाक्य भी सांख्य तंत्र सम्मत नहीं है, इस तंत्र में विषयों का कारण मन नहीं है।  
+"बुद्धेरात्मा महान् परः" वाक्य भी उक्त तंत्र के मत से विपरीत है
+क्योंकि सांख्य में बुद्धि शब्द "महत्" शब्द वाची है,
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तथा बुद्धेर् आत्मा महान् परः (कठ.१.३.१०) इत्य् अप्य् असङ्गतम्;
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-Nor is this the case with regard to the clause 'higher than the buddhi is the great one, the Self;'
 </details>
 
 <details><summary>मूलम्</summary>
 
+अर्थेभ्यश्च परं मनः (कठ.१.३.१०) इत्यपि न तत्तन्त्रसङ्गतम्, अकारणत्वादेव;
 तथा बुद्धेरात्मा महान्परः (कठ.१.३.१०) इत्यप्यसङ्गतम्;
+बुद्धिशब्देन महत्तत्त्वस्याभिधानाभ्युपगमात्।
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अहङ्कार-द्वारा बुद्धेर् मनः-कारणत्व-सम्भवात् "मनसस् तु परा बुद्धिः " इत्य् एतत् क्लिष्ट-गत्या निर्वोढुं शक्यम् इति तद् अनादरेण बुद्धेरात्मेत्यत्र अनुपपत्तिमाह - तथेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, the statement, "The great self is superior to the faculty of intellection" (Kaṭh. Up. III. 10)—is not also appropriate:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"बुद्धेरात्मा महान् परः" वाक्य भी उक्त तंत्र के मत से विपरीत है
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-बुद्धि-शब्देन महत्-तत्त्वस्याभिधानाभ्युपगमात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-for with Kapila the 'great one' (mahat) is the buddhi,
-</details>
-
-<details><summary>मूलम्</summary>
-
-बुद्धिशब्देन महत्तत्त्वस्याभिधानाभ्युपगमात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because it is admitted (by them) that the word, 'buddhi' (meaning the faculty of intellection), denotes the 'great principle' (or mahat).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि सांख्य में बुद्धि शब्द "महत्" शब्द वाची है,
 </details>
 </details>
 
@@ -1738,9 +1700,22 @@ because it is admitted (by them) that the word, 'buddhi' (meaning the faculty of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it would not do to say 'higher than the great one is the great one.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible for the 'great principle' (or mahat) to be superior to the 'great principle' (or mahat) itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+महत् कभी महान् से श्रेष्ठ हो ही नहीं सकता
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1755,16 +1730,6 @@ and it would not do to say 'higher than the great one is the great one.'
 समष्टि-व्यष्टि-विभागेन परत्वोपपत्तिर् इति चेन्न;  
 तत्-कल्पनेन निर्वाहस्यास्वर-सत्वात् इन्द्रियादिषु च अर्थान्तरेषु समष्टि-व्यष्टि-विभाग-दर्शनाद् रूपक-वाक्ये पृथङ्िनर्देशाभावाच्च।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible for the 'great principle' (or mahat) to be superior to the 'great principle' (or mahat) itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-महत् कभी महान् से श्रेष्ठ हो ही नहीं सकता
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1774,9 +1739,24 @@ It is not possible for the 'great principle' (or mahat) to be superior to the 'g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And finally the 'great one,' according to Kapila, cannot be called the 'Self.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to characterise the 'great principle' (or mahat) by the word, ātman (or self) is also not appropriate. (Note 615)
+
+> **Note 615:** The Sāṅkhya argument will take the word ātman to mean a pervader and argue that undifferentiated mahat pervades differentiated mahat.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"महत्" शब्द आत्म शब्द का विशेषण भी नहीं हो सकता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1803,36 +1783,46 @@ And finally the 'great one,' according to Kapila, cannot be called the 'Self.'
 अवृद्धसेवी पुरुषो मूढः  
 मूढादमूढ आदरणीय इत्यादौ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to characterise the 'great principle' (or mahat) by the word, ātman (or self) is also not appropriate. (Note 615)
-
-> **Note 615:** The Sāṅkhya argument will take the word ātman to mean a pervader and argue that undifferentiated mahat pervades differentiated mahat.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"महत्" शब्द आत्म शब्द का विशेषण भी नहीं हो सकता,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतो रूपकविन्यस्तानाम् एव ग्रहणम्। दर्शयति च तद् एव एष सर्वेषु भूतेषु गूढो ऽऽत्मा न प्रकाशते।
+अतो रूपकविन्यस्तानाम् एव ग्रहणम्। दर्शयति च तद् एव एष सर्वेषु भूतेषु गूढो ऽऽत्मा न प्रकाशते।  
+दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्म-दर्शिभिः,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text under discussion thus refers only to those entities which had previously appeared in the simile. The text itself further on proves this, when saying 'That Self is hidden in all beings and does not shine forth,
+but it is seen by subtle seers through their sharp and subtle intellect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, only those things which are metaphorically described (in Kaṭh. Up. III. 3 etc.) are what are understood (in the passage under reference).
+
+"And the scripture declares accordingly." The scripture also declares the same thing in the passage: "The Self is hidden in all beings and does not reveal Himself.
+He is, however, directly perceived by subtle seers by means of their sharp intellect.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उक्त कल्पित रूपक से आत्मा आदि अर्थ मानना ही युक्ति-युक्त है।
+
+उक्त रहस्य को श्रुति में इस प्रकार दिखलाया गया है कि — "यह सबका आत्मरूप परं पुरुष, समस्त प्राणियों में रहता हुआ भी, माया के परदे में छिपा रहने से प्रत्यक्ष नहीं होता,
+केवल सूक्ष्म तत्त्वों को समझने वाले पुरुषों से ही अति सूक्ष्म तीक्ष्ण बुद्धि से देखा जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 अतो रूपकविन्यस्तानामेव ग्रहणम्।  
-दर्शयति च तदेव एष सर्वेषु भूतेषु गूढोत्मा न प्रकाशते।
+दर्शयति च तदेव एष सर्वेषु भूतेषु गूढोत्मा न प्रकाशते।  
+दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः,
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -1851,61 +1841,46 @@ The text under discussion thus refers only to those entities which had previousl
 तद् एव वशीकार्यत्वे परत्वम् एव।
 
 एष इत्यादि श्रुतिः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, only those things which are metaphorically described (in Kaṭh. Up. III. 3 etc.) are what are understood (in the passage under reference).
-
-"And the scripture declares accordingly." The scripture also declares the same thing in the passage: "The Self is hidden in all beings and does not reveal Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उक्त कल्पित रूपक से आत्मा आदि अर्थ मानना ही युक्ति-युक्त है।
-
-उक्त रहस्य को श्रुति में इस प्रकार दिखलाया गया है कि — "यह सबका आत्मरूप परं पुरुष, समस्त प्राणियों में रहता हुआ भी, माया के परदे में छिपा रहने से प्रत्यक्ष नहीं होता,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्म-दर्शिभिः,  
-यच्छेद्वाङ्मनसी प्राज्ञस् तद् यच्छेत् ज्ञान आत्मनि ज्ञानमात्मनि महति नियच्छेत्तद् यच्छेच् छान्त आत्मनि (कठ.१.३.१३) इति अजित-बाह्याभ्यन्तर-करणैर् अस्य परम-पुरुषस्य दुर्दर्शत्वम् अभिधाय हयादि-रूपितानाम् इन्द्रियादीनां वशीकार-प्रकारो ऽयमुच्यते।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-but it is seen by subtle seers through their sharp and subtle intellect. A wise man should keep down speech in the mind, he should keep that within knowledge (which is) within the Self; he should keep knowledge within the great Self, and that he should keep within the quiet Self.' For this passage, after having stated that the highest Self is difficult to see with the inner and outer organs of knowledge, describes the mode in which the sense-organs, and so on, are to be held in control.
-</details>
-
-<details><summary>मूलम्</summary>
-
-दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः, यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेत् ज्ञान आत्मनि ज्ञानमात्मनि महति नियच्छेत्तद्यच्छेच्छान्त आत्मनि (कठ.१.३.१३) इति अजितबाह्याभ्यन्तरकरणैरस्य परमपुरुषस्य दुर्दर्शत्वमभिधाय हयादिरूपितानामिन्द्रियादीनां वशीकारप्रकारोऽयमुच्यते।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
 
 न प्रकाशत इत्य् उक्ते केषामित्य् अपेक्षायां " यस्त्व-विज्ञानवान् भवत्य-युक्तेन मनसा सह।  
 तस्येन्द्रियाण्य्-अवश्यानि दुष्टाश्वा इव सारथेः।  
 यस्त्व-विज्ञानवान् भवत्य-मनस्कस् सदा ऽशुचिः।  
 न स तत्-पदम् आप्नोति संसारञ्चाधिगच्छति" इति प्रकरणिक-वाक्योपजीवनेन न प्रकाशत इत्य् अस्यार्थम् आह- अजित-बाह्येति -
 </details>
+</details>
 
-<details><summary>Ranga-Varadau</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-He is, however, directly perceived by subtle seers by means of their sharp intellect. The wise man should restrain his speech within the mind, he should restrain that (mind) within the faculty of intellection belonging to the (individual) self; he should restrain the faculty of intellection within the great self; he should restrain that (self) within the ever-peaceful (Supreme) Self." (Kaṭh. Up. III. 12 & 13). It is taught here that that Highest Person is incapable of being perceived directly by those who have not conquered their external and internal organs (of action and sense); and accordingly, the manner in which the senses etc., which are metaphorically described as horses etc., may be brought under control is thus stated. (Note 616)
+यच्छेद्वाङ्मनसी प्राज्ञस् तद् यच्छेत् ज्ञान आत्मनि ज्ञानमात्मनि महति नियच्छेत्तद् यच्छेच् छान्त आत्मनि (कठ.१.३.१३) इति अजित-बाह्याभ्यन्तर-करणैर् अस्य परम-पुरुषस्य दुर्दर्शत्वम् अभिधाय हयादि-रूपितानाम् इन्द्रियादीनां वशीकार-प्रकारो ऽयमुच्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+A wise man should keep down speech in the mind, he should keep that within knowledge (which is) within the Self; he should keep knowledge within the great Self, and that he should keep within the quiet Self.' For this passage, after having stated that the highest Self is difficult to see with the inner and outer organs of knowledge, describes the mode in which the sense-organs, and so on, are to be held in control.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The wise man should restrain his speech within the mind, he should restrain that (mind) within the faculty of intellection belonging to the (individual) self; he should restrain the faculty of intellection within the great self; he should restrain that (self) within the ever-peaceful (Supreme) Self." (Kaṭh. Up. III. 12 & 13). It is taught here that that Highest Person is incapable of being perceived directly by those who have not conquered their external and internal organs (of action and sense); and accordingly, the manner in which the senses etc., which are metaphorically described as horses etc., may be brought under control is thus stated. (Note 616)
 
 > **Note 616:** The control of speech (i.e., the senses) in the mind—note that vāṅmanasī does not mean 'speech and mind'—consists of making them indifferent to functioning in a way contrary to what is desired by the mind: that of mind is to make it carry out the resolve of the buddhi to the effect that the experience of the senses is not worthy: that of the buddhi is to make it resolve on self-realisation: and that of the soul is the realisation of its utter dependence on God. (Śrutaprakāśikā).
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
-केवल सूक्ष्म तत्त्वों को समझने वाले पुरुषों से ही अति सूक्ष्म तीक्ष्ण बुद्धि से देखा जाता है। बुद्धिमान साधक को चाहिए कि वाणी आदि को मन में निरुद्ध करके, उस मन को ज्ञान स्वरूप बुद्धि में विलीन करे तथा ज्ञान स्वरूप बुद्धि को आत्मा में विलीन करे तथा उस महान् आत्मा को शांत स्वरूप परमात्मा में विलीन करे।"
+बुद्धिमान साधक को चाहिए कि वाणी आदि को मन में निरुद्ध करके, उस मन को ज्ञान स्वरूप बुद्धि में विलीन करे तथा ज्ञान स्वरूप बुद्धि को आत्मा में विलीन करे तथा उस महान् आत्मा को शांत स्वरूप परमात्मा में विलीन करे।"
 
 उक्त प्रसंग में, जो लोग बाह्य और आभ्यंतर को जय नहीं कर पाते, उनके लिए परमात्म दर्शन बहुत दूर है, ऐसा बतलाते हुए, अश्व आदि रूप से कल्पित इन्द्रियों को वशीभूत करने के विशेष उपाय का निर्देश किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यच्छेद्वाङ्मनसी प्राज्ञस्तद्यच्छेत् ज्ञान आत्मनि ज्ञानमात्मनि महति नियच्छेत्तद्यच्छेच्छान्त आत्मनि (कठ.१.३.१३) इति अजितबाह्याभ्यन्तरकरणैरस्य परमपुरुषस्य दुर्दर्शत्वमभिधाय हयादिरूपितानामिन्द्रियादीनां वशीकारप्रकारोऽयमुच्यते।
 </details>
 </details>
 
@@ -1916,9 +1891,22 @@ He is, however, directly perceived by subtle seers by means of their sharp intel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The wise man should restrain the sense-organs and the organs of activity within the mind;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Yachchhed vāṅmanasī = He (i.e., the wise man) should restrain his speech within the mind. The meaning is that the organs of activity which are headed by the organ of speech, and the organs of sense should all be restrained within the mind.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यच्छेद् वाङ्मनसी" का तात्पर्य है, वागेन्द्रिय को मन में लीन करो अर्थात् वागेन्द्रिय सहित कर्मेन्द्रियों और ज्ञानेन्द्रियों को मन में लीन करो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1933,16 +1921,6 @@ The wise man should restrain the sense-organs and the organs of activity within 
 नन्व् इदम् अयथाक्षरम् एव व्याख्यातम्,न ह्यत्र वाक्छब्दो द्वितीयान्तो  
 मनश्-शब्दश् च सप्तम्य्-अन्तः श्रूयत इत्यत्राह -वाक्छब्द इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Yachchhed vāṅmanasī = He (i.e., the wise man) should restrain his speech within the mind. The meaning is that the organs of activity which are headed by the organ of speech, and the organs of sense should all be restrained within the mind.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यच्छेद् वाङ्मनसी" का तात्पर्य है, वागेन्द्रिय को मन में लीन करो अर्थात् वागेन्द्रिय सहित कर्मेन्द्रियों और ज्ञानेन्द्रियों को मन में लीन करो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1951,6 +1929,19 @@ Yachchhed vāṅmanasī = He (i.e., the wise man) should restrain his speech wit
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the word, vāk, the accusative case-suffix disappears in accordance with the grammatical rule: '(In the Veda) the affix su sometimes takes the place of the case-endings of words, sometimes the case-endings disappear etc.' (Pāṇini, VII. 1. 39).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस वाक्य में "सुपां सुलुक्" इस व्याकरणीय नियम से वाक् शब्द की द्वितीया विभक्ति का लोप हो गया है
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1965,16 +1956,6 @@ Yachchhed vāṅmanasī = He (i.e., the wise man) should restrain his speech wit
 तत्र द्वितीयास्थाने  
 स्वादेशम् आश्रित्य लोपकल्पनाद्वरं द्वितीयाया एव लुगानयनम् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the word, vāk, the accusative case-suffix disappears in accordance with the grammatical rule: '(In the Veda) the affix su sometimes takes the place of the case-endings of words, sometimes the case-endings disappear etc.' (Pāṇini, VII. 1. 39).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस वाक्य में "सुपां सुलुक्" इस व्याकरणीय नियम से वाक् शब्द की द्वितीया विभक्ति का लोप हो गया है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1983,6 +1964,19 @@ In the word, vāk, the accusative case-suffix disappears in accordance with the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the word, manasī, which is in the locative case, the lengthening of the final vowel, i, is in accordance with Vedic usage.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "मनसी" पद में वैदिक व्याकरण के अनुसार सप्तमी विभक्ति में दीर्घ ईकार हो गया है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2010,16 +2004,6 @@ In the word, vāk, the accusative case-suffix disappears in accordance with the 
 अथ तत्रापि छान्दसत्व-बलेन समासान्तो नाद्रीयते, तथा सति  
 यथोक्त-निर्वाहे कः प्रद्वेषः? न च निर्वाह-द्वय-तुल्यता, पूर्वोक्तस्य प्रकरणानुगुण्याद् एकवचनोपपत्तेश् च।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the word, manasī, which is in the locative case, the lengthening of the final vowel, i, is in accordance with Vedic usage.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "मनसी" पद में वैदिक व्याकरण के अनुसार सप्तमी विभक्ति में दीर्घ ईकार हो गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2029,9 +2013,22 @@ In the word, manasī, which is in the locative case, the lengthening of the fina
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 he should restrain that (i.e. the mind) within knowledge, i.e. within the intellect (buddhi),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Tadyachchhet jñāna ātmani = He shall restrain that (mind) within the jñāna in the self; that is, he should restrain that mind within the faculty of intellection of the self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तद्यच्छेद् ज्ञान आत्मनि" का अर्थ है, उस मन को बुद्धि में लीन करो
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2048,16 +2045,6 @@ he should restrain that (i.e. the mind) within knowledge, i.e. within the intell
 वाक् च मनश्चेत्यर्थो ऽभिमतश् चेत् तद् इति पुनः परामर्शश् च न घटते, ते इति द्विवचनान्ततया हि निर्देष्टव्यम्;  
 अत उक्त निर्वाह एवोपपन्नः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Tadyachchhet jñāna ātmani = He shall restrain that (mind) within the jñāna in the self; that is, he should restrain that mind within the faculty of intellection of the self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तद्यच्छेद् ज्ञान आत्मनि" का अर्थ है, उस मन को बुद्धि में लीन करो
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2066,6 +2053,19 @@ Tadyachchhet jñāna ātmani = He shall restrain that (mind) within the jñāna 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here buddhi (or the faculty of intellection already mentioned above) is denoted by the word jñāna.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसमें ज्ञान शब्द से पूर्वोक्त बुद्धि ही लक्षित है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2081,16 +2081,6 @@ Tadyachchhet jñāna ātmani = He shall restrain that (mind) within the jñāna 
 
 ज्ञान-सामान्य-वाचि-शब्दस्य ज्ञानविशेषवाचित्वं मुख्यमिति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here buddhi (or the faculty of intellection already mentioned above) is denoted by the word jñāna.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसमें ज्ञान शब्द से पूर्वोक्त बुद्धि ही लक्षित है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2100,9 +2090,22 @@ Here buddhi (or the faculty of intellection already mentioned above) is denoted 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which abides within the Self;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The locatives, jñāne and ātmani, are distinct and are not grammatically equated. The meaning is that it (viz., the mind) should be restrained in the jñāna (or faculty of intellection), which is existent in the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ज्ञाने आत्मनि" में दो सप्तमी विभक्ति का प्रयोग है, जिसका तात्पर्यार्थ है आत्मा में वर्तमान ज्ञान में लीन करो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2116,16 +2119,6 @@ which abides within the Self;
 आत्म-शब्द-समानाधिकरण-ज्ञान-शब्दस्य बुद्धि-परत्वमयुक्तमित्य् अत्राह - ज्ञान आत्मनीति।  
 ज्ञान शब्दस्य स्वतश् चेतनैकान्तत्वाद् अनन्तर-वाक्य-स्थात्म-शब्दस्यास्य चैकरूपार्थत्वे स्वारस्याच् च सामानाधिकरण्य-मात्र स्वारस्यम् उपेक्ष्यमित्य् अभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The locatives, jñāne and ātmani, are distinct and are not grammatically equated. The meaning is that it (viz., the mind) should be restrained in the jñāna (or faculty of intellection), which is existent in the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ज्ञाने आत्मनि" में दो सप्तमी विभक्ति का प्रयोग है, जिसका तात्पर्यार्थ है आत्मा में वर्तमान ज्ञान में लीन करो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2135,9 +2128,22 @@ The locatives, jñāne and ātmani, are distinct and are not grammatically equat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 he should further restrain the intellect within the great Self, i.e. the active individual Self;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Jñānam ātmani mahati niyachchhet = He shall restrain the faculty of intellection within the great self: that is, the faculty of intellection should be restrained within the great self that forms the agent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ज्ञानं आत्मनि महति यच्छेत्" का तात्पर्य है बुद्धि को महान कर्त्ता आत्मा में लीन करो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2154,16 +2160,6 @@ he should further restrain the intellect within the great Self, i.e. the active 
 तस्या बुद्धेरात्मनि नियमनं नाम स एवोपादेयतया  
 साक्षात्कार्य इत्याद्य्-अर्थ-विषयत्वापादनम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Jñānam ātmani mahati niyachchhet = He shall restrain the faculty of intellection within the great self: that is, the faculty of intellection should be restrained within the great self that forms the agent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ज्ञानं आत्मनि महति यच्छेत्" का तात्पर्य है बुद्धि को महान कर्त्ता आत्मा में लीन करो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2173,9 +2169,22 @@ Jñānam ātmani mahati niyachchhet = He shall restrain the faculty of intellect
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that Self finally he should restrain within the quiet Self, i.e. the highest Brahman, which is the inner ruler of all;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Tadyachchhet śānta ātmani = He shall restrain that within the (ever) peaceful Self. That agent (viz., the individual self) should be restrained within the (ever peaceful and) Supreme Brahman, who controls all things within.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तद् यच्छेद् शांत आत्मनि" का तात्पर्य है — उस कर्त्ता को परब्रह्म सर्वान्तर्यामी परमात्मा में लीन करो।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2214,16 +2223,6 @@ and that Self finally he should restrain within the quiet Self, i.e. the highest
 शान्ते - स्वतः ऊर्मि-षट्क-प्रतिभटे।  
 शान्त आत्मनि महत आत्मनो जीवस्य नियमनं नाम तच्-छेषता-प्रतिपत्तिः, सैव परस्यापि वशीकरणं भवति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Tadyachchhet śānta ātmani = He shall restrain that within the (ever) peaceful Self. That agent (viz., the individual self) should be restrained within the (ever peaceful and) Supreme Brahman, who controls all things within.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तद् यच्छेद् शांत आत्मनि" का तात्पर्य है — उस कर्त्ता को परब्रह्म सर्वान्तर्यामी परमात्मा में लीन करो।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2233,9 +2232,22 @@ Tadyachchhet śānta ātmani = He shall restrain that within the (ever) peaceful
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. he should reach, with his individual Self so qualified, the place of Vishṇu, i.e. Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The neuter gender in regard to the word 'tad' (which has here the word ātman in the masculine for its antecedent) is due to a permissible interchange (of gender in grammar). The meaning is that the rider in the chariot, who is of the description given above, has for his goal the abode of Viṣṇu.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस वाक्य में तत् शब्द का नपुंसकलिंगात्मक प्रयोग, लिंग विपर्यय से हुआ है। ऐसा रथी ही वैष्णव पद प्राप्त कर सकता है, यही प्रकरण का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2268,16 +2280,6 @@ i.e. he should reach, with his individual Self so qualified, the place of Vish�
 प्रत्यभिज्ञानाभावात् रूपकरूपितेषु  
 परिशिष्टं शरीरम् अव्यक्त-शब्देनोच्यत इति स्थितम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The neuter gender in regard to the word 'tad' (which has here the word ātman in the masculine for its antecedent) is due to a permissible interchange (of gender in grammar). The meaning is that the rider in the chariot, who is of the description given above, has for his goal the abode of Viṣṇu.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस वाक्य में तत् शब्द का नपुंसकलिंगात्मक प्रयोग, लिंग विपर्यय से हुआ है। ऐसा रथी ही वैष्णव पद प्राप्त कर सकता है, यही प्रकरण का तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2287,9 +2289,22 @@ The neuter gender in regard to the word 'tad' (which has here the word ātman in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how can the term 'the Unevolved' denote the evolved body?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked how the word 'avyakta' (meaning 'unmanifest') can denote the manifest body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अव्यक्त शब्द से व्यक्त शरीर कैसे माना गया?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2312,16 +2327,6 @@ But how can the term 'the Unevolved' denote the evolved body?
 उपक्रम स्थ-शरीर-शब्दानुगुणमव्यक्तशब्दे नेये तत्राव्यक्तशब्दस्य वृत्तिः  
 कथम् इत्य् अपेक्षायामाहेत्य्-अभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked how the word 'avyakta' (meaning 'unmanifest') can denote the manifest body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अव्यक्त शब्द से व्यक्त शरीर कैसे माना गया?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2331,17 +2336,14 @@ It may be asked how the word 'avyakta' (meaning 'unmanifest') can denote the man
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this question the next Sūtra furnishes a reply.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In answer to this (objection), he (i.e., the Sūtrakāra) says:
 </details>
@@ -2352,6 +2354,12 @@ In answer to this (objection), he (i.e., the Sūtrakāra) says:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राह
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १११. सूक्ष्मं तु तदर्हात्वात्॥ १–४–२॥
@@ -2359,9 +2367,19 @@ In answer to this (objection), he (i.e., the Sūtrakāra) says:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. But the subtle (body), on account of its capability.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Sūkṣmaṁ tu tadarhatvāt (111)**
+
+The subtle (avyakta or the unmanifest elementary matter), however, (is the body), because it (i.e., the body) is fit to be of use.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2390,13 +2408,6 @@ In answer to this (objection), he (i.e., the Sūtrakāra) says:
 
 अवस्थाद्वयानुगतवस्तुलक्षणनिमित्तमाकारमाह- अचिद्वस्तुन इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Sūkṣmaṁ tu tadarhatvāt (111)**
-
-The subtle (avyakta or the unmanifest elementary matter), however, (is the body), because it (i.e., the body) is fit to be of use.
-</details>
 </details>
 
 ## सूत्रार्थः
@@ -2404,61 +2415,41 @@ The subtle (avyakta or the unmanifest elementary matter), however, (is the body)
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 भूत-सूक्ष्मम् अव्याकृतं ह्यवस्था-विशेषमापन्नं शरीरं भवति;
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-The elements in their fine state are what is called the 'Unevolved,' and this entering into a particular condition becomes the body.
-</details>
-
-<details><summary>मूलम्</summary>
-
-भूतसूक्ष्ममव्याकृतं ह्यवस्थाविशेषमापन्नं शरीरं भवति;
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-> **भूत-सूक्ष्मम् अव्याकृतं ह्य् अवस्था-विशेषम् आपन्नं ... ... रथवत् पुरुषार्थ-साधन-प्रवृत्त्य्-अर्हत्वात् ॥ 2॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the undifferentiated and subtle elementary matter, when it assumes a specific condition, becomes the body;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अव्याकृत सूक्ष्म भूत ही अवस्था विशेष योग से शरीर होते हैं।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 तद् अव्याकृतम् इह शरीरावस्थम् अव्यक्त-शब्देनोच्यते।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
+The elements in their fine state are what is called the 'Unevolved,' and this entering into a particular condition becomes the body.
 It is the 'Unevolved' in the particular condition of the body, which in the text under discussion is called the 'Unevolved.'
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
-तदव्याकृतमिह शरीरावस्थमव्यक्तशब्देनोच्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
+Indeed, the undifferentiated and subtle elementary matter, when it assumes a specific condition, becomes the body;
 and this undifferentiated matter is, in the condition of its constituting the body, denoted here (in the context) by the word 'avyakta'.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
+अव्याकृत सूक्ष्म भूत ही अवस्था विशेष योग से शरीर होते हैं।  
 शरीर रूप विशिष्ट अवस्था को प्राप्त इन अव्याकृतों को ही यहाँ अव्याकृत नाम से कहा गया है (अर्थात् अव्यक्त शब्द सूक्ष्मशरीर का वाची है)।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूतसूक्ष्ममव्याकृतं ह्यवस्थाविशेषमापन्नं शरीरं भवति;
+तदव्याकृतमिह शरीरावस्थमव्यक्तशब्देनोच्यते।
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+> **भूत-सूक्ष्मम् अव्याकृतं ह्य् अवस्था-विशेषम् आपन्नं ... ... रथवत् पुरुषार्थ-साधन-प्रवृत्त्य्-अर्हत्वात् ॥ 2॥**
 </details>
 </details>
 
@@ -2469,9 +2460,24 @@ and this undifferentiated matter is, in the condition of its constituting the bo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'On account of its capability,' i.e. because Unevolved non-sentient matter, when assuming certain states and forms, is capable of entering on activities promoting the interest of man.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because it is fit to be of use". That is, because that same non-intelligent and unmanifest matter, having undergone a modification, deserves to be, like the chariot, the means of accomplishing the objects of human pursuit. (Note 617)
+
+> **Note 617:** The argument here is a reply to an implied question: if avyakta in III. 11 means the body by virtue of śarīra in III. 3, why not vice versa? Why not take śarīra in III. 3 to mean avyakta?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विकृतावस्था को प्राप्त अचित् वस्तु ही, रथ की तरह पुरुषार्थ साधन करने वाली है, यही उक्त कथन का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2505,38 +2511,38 @@ and this undifferentiated matter is, in the condition of its constituting the bo
 पुरुषार्थ-साधन-प्रवृत्त्य्-अर्हत्वं हि स्थूल-शरीरस्य, लोकान्तर-प्राप्तिः फलानुभवार्थेति तत्-साधनस्य सूक्ष्म-देहस्य नोपायानुष्ठानार्हता,  
 अतो ऽव्यक्तशब्द-मात्र-स्वारस्याद् अपि उपक्रम स्थ-शरीर-शब्द-स्वारस्याद् उपाय-दशायाम् उपयोग-प्रतीतिस्वारस्याच् च यथोक्त एव सूत्रार्थ इत्येतदभिप्रायेणाह- रथत्व-पुरुषार्थ-साधन-प्रवृत्त्य्-अर्हत्वाद् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because it is fit to be of use". That is, because that same non-intelligent and unmanifest matter, having undergone a modification, deserves to be, like the chariot, the means of accomplishing the objects of human pursuit. (Note 617)
-
-> **Note 617:** The argument here is a reply to an implied question: if avyakta in III. 11 means the body by virtue of śarīra in III. 3, why not vice versa? Why not take śarīra in III. 3 to mean avyakta?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विकृतावस्था को प्राप्त अचित् वस्तु ही, रथ की तरह पुरुषार्थ साधन करने वाली है, यही उक्त कथन का तात्पर्य है।
-</details>
 </details>
 
 ## उत्तरसूत्रावतारिका
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदि भूत-सूक्ष्ममव्याकृतमभ्युपगम्यते, कापिल-तन्त्र-सिद्धोपादाने कः प्रद्वेषः? तत्रापि हि भूत-कारणमेवाव्यक्तमित्युच्यते;  
-तत्राह –
+यदि भूत-सूक्ष्ममव्याकृतमभ्युपगम्यते, कापिल-तन्त्र-सिद्धोपादाने कः प्रद्वेषः?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
-But, an objection is raised, if the 'Unevolved' is taken to be matter in its subtle state, what objection is there to our accepting for the explanation of our text that which is established in the Sānkhya-system? for there also the 'Unevolved' means nothing else but matter in its subtle state. To this the next Sūtra replies –
+But, an objection is raised, if the 'Unevolved' is taken to be matter in its subtle state, what objection is there to our accepting for the explanation of our text that which is established in the Sānkhya-system?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be acknowledged that the subtle elementary matter is the subtle and unmanifest one (or avyakta), then what is the objection to the acceptance of that (avyakta or pradhāna) which is established in the system of Kapila?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अव्याकृत भूतसूक्ष्म को ही यदि अव्यक्त मानते हैं तो सांख्योक्त प्रकृति को ही मानने में क्या आपत्ति है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-यदि भूतसूक्ष्ममव्याकृतमभ्युपगम्यते, कापिलतन्त्रसिद्धोपादाने कः प्रद्वेष**😕** तत्रापि हि भूतकारणमेवाव्यक्तमित्युच्यते; तत्राह –
+यदि भूतसूक्ष्ममव्याकृतमभ्युपगम्यते, कापिलतन्त्रसिद्धोपादाने कः प्रद्वेषः?
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -2552,15 +2558,67 @@ But, an objection is raised, if the 'Unevolved' is taken to be matter in its sub
 
 उत्तरसूत्रशङ्कामाह- यदीति भूतकारणमेवेति- त्वयापि यदभ्युपेतं भूतकारणत्वेन तदेवेति भावः।
 </details>
+</details>
 
-<details><summary>Ranga-Varadau</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-If it be acknowledged that the subtle elementary matter is the subtle and unmanifest one (or avyakta), then what is the objection to the acceptance of that (avyakta or pradhāna) which is established in the system of Kapila? Indeed, in that (system) also, the (ultimate material) cause of all beings is itself called the avyakta. In reply to this, he (viz., the Sūtrakāra) says thus:
+तत्रापि हि भूत-कारणमेवाव्यक्तमित्युच्यते;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+for there also the 'Unevolved' means nothing else but matter in its subtle state.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in that (system) also, the (ultimate material) cause of all beings is itself called the avyakta.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
-अव्याकृत भूतसूक्ष्म को ही यदि अव्यक्त मानते हैं तो सांख्योक्त प्रकृति को ही मानने में क्या आपत्ति है? वहाँ भी तो भूतकारण को ही अव्यक्त कहते हैं। इसका निराकरण करते हैं —
+वहाँ भी तो भूतकारण को ही अव्यक्त कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रापि हि भूतकारणमेवाव्यक्तमित्युच्यते;
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्राह –
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+To this the next Sūtra replies –
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In reply to this, he (viz., the Sūtrakāra) says thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका निराकरण करते हैं —
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्राह –
 </details>
 </details>
 
@@ -2571,9 +2629,19 @@ If it be acknowledged that the subtle elementary matter is the subtle and unmani
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3\. (Matter in its subtle state) subserves an end, on account of its dependence on him (viz. the Supreme Person).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 3. Tadadhīnatvādarthavat (112)**
+
+It (viz., the avyakta here) is useful because it is subject to Him.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2585,13 +2653,6 @@ If it be acknowledged that the subtle elementary matter is the subtle and unmani
 
 तद्-अधीनत्वाद् अर्थवत्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 3. Tadadhīnatvādarthavat (112)**
-
-It (viz., the avyakta here) is useful because it is subject to Him.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2601,17 +2662,14 @@ It (viz., the avyakta here) is useful because it is subject to Him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Matter in its subtle state subserves ends, in so far only as it is dependent on the Supreme Person who is the cause of all.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमकारणभूतपरमपुरुषाधीनत्वात्प्रयोजनवद्भूतसूक्ष्मम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The subtle elementary matter is useful in that it is subject to the Supreme Person, who forms the Supreme Cause (of all things).
 </details>
@@ -2622,21 +2680,45 @@ The subtle elementary matter is useful in that it is subject to the Supreme Pers
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+परमकारणभूतपरमपुरुषाधीनत्वात्प्रयोजनवद्भूतसूक्ष्मम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एतद् उक्तं भवति – न वयमव्यक्तं तत्-परिमाणमविशेषांश्च स्वरूपेण नाभ्युपगच्छामः;
+अपि तु परम-पुरुष-शरीरतया तद्-आत्मकत्व-विरहेण।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We by no means wish to deny unevolved matter and all its effects in themselves,
+but in so far only as they are maintained not to have their Self in the Supreme Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. It is not that we do not altogether admit this avyakta (or undifferentiated matter) as well as its several modifications;
+on the contrary, (we do not admit them) as unassociated with Him as their Self, owing to their constituting the body of the Highest Person.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि हम लोग अव्यक्त और उसके विशेष-विशेष परिणामों को स्वतंत्र रूप से एकाएक ही स्वीकार नहीं कर लेते,
+अपितु परमपुरुष के शरीर तदात्मक होने से ही, उनकी कृति को मानते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 एतदुक्तं भवति – न वयमव्यक्तं तत्परिमाणमविशेषांश्च स्वरूपेण नाभ्युपगच्छामः;
+अपितु परमपुरुषशरीरतया तदात्मकत्वविरहेण।
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -2649,50 +2731,9 @@ We by no means wish to deny unevolved matter and all its effects in themselves,
 **॥ तद् अधीनत्वाद् अर्थवत्॥**  
 न हि प्रयोजनवत्त्वाप्रयोजनवत्त्वे चोदिते, प्रधानाङ्गीकारः प्रधान-वाददूषणञ्च व्याहतम् इति ह्युक्तम्, तत्कथं परिहृतं भवतीत्यत्राह-  
 एतद् उक्तम् इति तद् आत्मकत्व-विरहेणेति - नाभ्युपगच्छाम इत्य् अन्वयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. It is not that we do not altogether admit this avyakta (or undifferentiated matter) as well as its several modifications;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि हम लोग अव्यक्त और उसके विशेष-विशेष परिणामों को स्वतंत्र रूप से एकाएक ही स्वीकार नहीं कर लेते,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अपि तु परम-पुरुष-शरीरतया तद्-आत्मकत्व-विरहेण।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-but in so far only as they are maintained not to have their Self in the Supreme Person.
-</details>
-
-<details><summary>मूलम्</summary>
-
-अपितु परमपुरुषशरीरतया तदात्मकत्वविरहेण।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
 
 तद् अधीन-शब्दस्य प्रवृत्ति-मात्रे  
 तादधीन्य–परत्वशङ्का-व्यावृत्त्यर्थं परम-पुरुष-शरीरतया तदात्मकत्वेनेत्य् उक्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-on the contrary, (we do not admit them) as unassociated with Him as their Self, owing to their constituting the body of the Highest Person.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु परमपुरुष के शरीर तदात्मक होने से ही, उनकी कृति को मानते हैं,
 </details>
 </details>
 
@@ -2703,9 +2744,22 @@ on the contrary, (we do not admit them) as unassociated with Him as their Self, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the fact is that they constitute his body and He thus constitutes their Self; and it is only through this their relation to him that the Pradhāna, and so on, are capable of accomplishing their several ends. Otherwise the different essential natures of them all could never exist, – nor persist, nor act.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Simply because they have Him alone as their (internal) Self, prakṛti (or matter) and other such things accomplish their purposes; otherwise, in relation to them all, there will be no distinctions of nature, continued existence and activity.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तदात्मक होकर ही प्रकृति आदि सभी, अपने प्रयोजनों को पूरा कर पाते हैं। यदि ऐसा न होता तो, उनके स्वरूप, स्थिति और प्रवृत्ति में भेद न होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2732,16 +2786,6 @@ For the fact is that they constitute his body and He thus constitutes their Self
 उक्तम् अर्थम् उपपादयति - अन्यथेति।  
 अन्यथा तद् आत्मकत्व-विरहे।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Simply because they have Him alone as their (internal) Self, prakṛti (or matter) and other such things accomplish their purposes; otherwise, in relation to them all, there will be no distinctions of nature, continued existence and activity.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तदात्मक होकर ही प्रकृति आदि सभी, अपने प्रयोजनों को पूरा कर पाते हैं। यदि ऐसा न होता तो, उनके स्वरूप, स्थिति और प्रवृत्ति में भेद न होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2751,9 +2795,24 @@ Simply because they have Him alone as their (internal) Self, prakṛti (or matte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is just on the ground of this dependence on the Lord not being acknowledged by the Sānkhyas that their system is disproved by us.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because it is not at all so admitted (by the followers of Kapila), the method worked out in (their) system is set at naught. (Note 618)
+
+> **Note 618:** According to the Vedānta, the nature, continued existence and activity of the prakṛti and its evolutes are dependent on the Supreme Person. Kapila believes the prakṛti to be entirely independent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकार की प्रक्रिया सांख्यतंत्र में नहीं है, इसलिए सांख्यतंत्र प्रक्रिया का विरोध किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2774,18 +2833,6 @@ It is just on the ground of this dependence on the Lord not being acknowledged b
 तथा ऽनभ्युपगमाद् एवेति - अब्रह्मात्मक-प्रधानवाद एव दूष्यः, ब्रह्मात्मक-प्रधानं स्वीकृतम् इति  
 न व्याहतिर् इत्य् अभिप्रायेण प्रक्रियानिरसनमित्य् उक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because it is not at all so admitted (by the followers of Kapila), the method worked out in (their) system is set at naught. (Note 618)
-
-> **Note 618:** According to the Vedānta, the nature, continued existence and activity of the prakṛti and its evolutes are dependent on the Supreme Person. Kapila believes the prakṛti to be entirely independent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकार की प्रक्रिया सांख्यतंत्र में नहीं है, इसलिए सांख्यतंत्र प्रक्रिया का विरोध किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2795,9 +2842,22 @@ Because it is not at all so admitted (by the followers of Kapila), the method wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In Scripture and Smr̥ti alike, wherever the origination and destruction of the world are described, or the greatness of the Supreme Person is glorified, the Pradhāna and all its effects, no less than the individual souls, are declared to have their Self in that Supreme Person. Compare, e.g. the text which first says that the earth is merged in water, and further on
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is well known that in the Vedic scriptures and in the Smṛtis—in the sections dealing with the creation and absorption of the world as well as in the section dealing with the greatness of the Supreme Person, prakṛti, its modifications, and the puruṣas (or the individual selves) are all described as having Him for their Self. For instance, there is the passage:—"The element of earth is absorbed into the element of water... The material elements in the subtle condition are absorbed (back) into the bhūtādi:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति स्मृतियों में जगत् की उत्पत्ति, स्थिति और लय के बोधक, परम पुरुष की महिमा के प्रतिपादक, प्रकृति, विकृति और पुरुष तदात्मक वाक्य मिलते हैं जैसे कि — "पृथ्वी जल में लीन हो जाती है" इत्यादि से प्रारंभ कर — "तन्मात्रा, भूतादि अहंकार में लीन हो जाती हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2829,16 +2889,6 @@ In Scripture and Smr̥ti alike, wherever the origination and destruction of the 
 अर्थ-मनो-बुद्ध्यादीनां यथा-कथञ्चित् परत्व-निर्वाहः केन युक्ति-बलेन? प्रकरण-पारिशेष्याभ्यामाद्यसूत्र-विवक्षिताभ्याम् अव्यक्त-शब्दस्य रूपक-विन्यस्त-शरीर-विषयत्व-निश्चय-बलेनेति चेत्;  
 तेनैवायाम् अपि निर्वाह आद्यसूत्रेणैव सिद्ध इत्यनपेक्षित-विधानं स्याद् एव, अतः उक्तार्थ-परम् एवेदं सूत्रम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is well known that in the Vedic scriptures and in the Smṛtis—in the sections dealing with the creation and absorption of the world as well as in the section dealing with the greatness of the Supreme Person, prakṛti, its modifications, and the puruṣas (or the individual selves) are all described as having Him for their Self. For instance, there is the passage:—"The element of earth is absorbed into the element of water... The material elements in the subtle condition are absorbed (back) into the bhūtādi:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति स्मृतियों में जगत् की उत्पत्ति, स्थिति और लय के बोधक, परम पुरुष की महिमा के प्रतिपादक, प्रकृति, विकृति और पुरुष तदात्मक वाक्य मिलते हैं जैसे कि — "पृथ्वी जल में लीन हो जाती है" इत्यादि से प्रारंभ कर — "तन्मात्रा, भूतादि अहंकार में लीन हो जाती हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2848,17 +2898,14 @@ It is well known that in the Vedic scriptures and in the Smṛtis—in the secti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'the elements are merged in the Mahat,
 </details>
 
-<details><summary>मूलम्</summary>
-
-भूतादिर्महति लीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the bhūtādi is absorbed (back) into the mahat;
 </details>
@@ -2869,6 +2916,12 @@ the bhūtādi is absorbed (back) into the mahat;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+भूतादिर्महति लीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > महानव्यक्ते लीयते।
@@ -2876,17 +2929,14 @@ the bhūtādi is absorbed (back) into the mahat;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the Mahat in the Unevolved,
 </details>
 
-<details><summary>मूलम्</summary>
-
-महानव्यक्ते लीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the mahat is absorbed (back) into the avyakta;
 </details>
@@ -2897,6 +2947,12 @@ the mahat is absorbed (back) into the avyakta;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+महानव्यक्ते लीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अव्यक्तम् अक्षरे लीयते।
@@ -2904,17 +2960,14 @@ the mahat is absorbed (back) into the avyakta;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the Unevolved in the Imperishable,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अव्यक्तमक्षरे लीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the avyakta is absorbed (back) into the akṣara;
 </details>
@@ -2925,6 +2978,12 @@ the avyakta is absorbed (back) into the akṣara;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अव्यक्तमक्षरे लीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अक्षरं तमसि लीयते।
@@ -2932,17 +2991,14 @@ the avyakta is absorbed (back) into the akṣara;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the Imperishable in Darkness;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अक्षरं तमसि लीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the akṣara is absorbed (back) into the tamas;
 </details>
@@ -2953,67 +3009,115 @@ the akṣara is absorbed (back) into the tamas;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अक्षरं तमसि लीयते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तमः परे देव एकीभवति (सुबा.२) तथा यस्य पृथिवी शरीरं यस्यापश्शरीरं यस्य तेजश् शरीरं यस्य वायुः शरीरं यस्याकाश्शरीरं यस्याहङ्कारश्शरीरं यस्य बुद्धिश् शरीरं यस्याव्यक्तं शरीरं यस्याक्षरं शरीरं यस्य मृत्युश् शरीरम् एष सर्वभूतान्तरात्मा ऽपहतपाप्मा दिव्यो देव एको नारायणः,  
-(सुबा.७) तथा भूमिरापोऽनलो वायुः खं मनो बुद्धिर् एव च।
+तमः परे देव एकीभवति (सुबा.२)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
-Darkness becomes one with the highest divinity.' And 'He of whom the earth is the body,' &c. up to 'he of whom the Unevolved is the body; of whom the Imperishable is the body; of whom death is the body; he the inner Self of all beings, free from all evil, the divine one, the one God Nārāyaṇa." And Earth, water, fire, air, ether, mind, intellect,
+Darkness becomes one with the highest divinity.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the tamas becomes one with the Supreme Lord." (Sub. Up. II). (Note 619)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तम, परमात्मा में लीन हो जाता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-तमः परे देव एकीभवति (सुबा.२) तथा यस्य पृथिवी शरीरं यस्यापश्शरीरं यस्य तेजश्शरीरं यस्य वायुश्शरीरं यस्याकाश्शरीरं यस्याहङ्कारश्शरीरं यस्य बुद्धिश्शरीरं यस्याव्यक्तं शरीरं यस्याक्षरं शरीरं यस्य मृत्युश्शरीरम् एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः, (सुबा.७) तथा भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।
+तमः परे देव एकीभवति (सुबा.२)
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा यस्य पृथिवी शरीरं यस्यापश्शरीरं यस्य तेजश् शरीरं यस्य वायुः शरीरं यस्याकाश्शरीरं यस्याहङ्कारश्शरीरं यस्य बुद्धिश् शरीरं यस्याव्यक्तं शरीरं यस्याक्षरं शरीरं यस्य मृत्युश् शरीरम् एष सर्वभूतान्तरात्मा ऽपहतपाप्मा दिव्यो देव एको नारायणः,  
+(सुबा.७)
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+And 'He of whom the earth is the body,' &c. up to 'he of whom the Unevolved is the body; of whom the Imperishable is the body; of whom death is the body; he the inner Self of all beings, free from all evil, the divine one, the one God Nārāyaṇa."
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To a similar effect is the passage:—"He whose body is the element of earth... whose body is the element of water... whose body is the element of heat... whose body is the element of air... whose body is the element of ether... whose body is the material principle of egoity... whose body is the intellect... whose body is the avyakta... whose body is the akṣara... whose body is mṛtyu... He is the internal Self of all beings, He is devoid of sins, He is the Divine Lord, the One Nārāyaṇa." (Sub. Up. VII. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा — "पृथ्वी जिसका शरीर है, जल जिसका शरीर है, तेज जिसका शरीर है, वायु जिसका शरीर है, आकाश जिसका शरीर है, अहंकार जिसका शरीर है, बुद्धि जिसका शरीर है, अव्यक्त जिसका शरीर है, अक्षर जिसका शरीर है, मृत्यु जिसका शरीर है, वह सर्वान्तर्यामी निष्पाप दिव्य देव एक नारायण ही है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा यस्य पृथिवी शरीरं यस्यापश्शरीरं यस्य तेजश्शरीरं यस्य वायुश्शरीरं यस्याकाश्शरीरं यस्याहङ्कारश्शरीरं यस्य बुद्धिश्शरीरं यस्याव्यक्तं शरीरं यस्याक्षरं शरीरं यस्य मृत्युश्शरीरम् एष सर्वभूतान्तरात्माऽपहतपाप्मा दिव्यो देव एको नारायणः, (सुबा.७)
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **महिम-वाद-श्रुतिः - यस्य पृथिवी शरीरम् इत्यादिः ॥ 3॥**
 </details>
+</details>
 
-<details><summary>Ranga-Varadau</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-the tamas becomes one with the Supreme Lord." (Sub. Up. II). (Note 619) To a similar effect is the passage:—"He whose body is the element of earth... whose body is the element of water... whose body is the element of heat... whose body is the element of air... whose body is the element of ether... whose body is the material principle of egoity... whose body is the intellect... whose body is the avyakta... whose body is the akṣara... whose body is mṛtyu... He is the internal Self of all beings, He is devoid of sins, He is the Divine Lord, the One Nārāyaṇa." (Sub. Up. VII. 1). The same thing is stated in the following passage:—"This prakṛti of Mine is divided into eight parts in the form of the element of earth, of water, of fire, of air, and of ether, the mind, the buddhi (or mahat)
+तथा भूमिरापोऽनलो वायुः खं मनो बुद्धिर् एव च।  
+अहङ्कार इतीयं मे भिन्ना प्रकृतिर् अष्टधा॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+And Earth, water, fire, air, ether, mind, intellect,
+egoity – thus eightfold is my nature divided.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The same thing is stated in the following passage:—"This prakṛti of Mine is divided into eight parts in the form of the element of earth, of water, of fire, of air, and of ether, the mind, the buddhi (or mahat)
+and the ahaṅkāra (or the material principle of egoity). This is My lower prakṛti.
 
 > **Note 619:** Bhūtādi strictly denotes tāmasa ahaṅkāra, or a division of the material principle of egoity arising from the quality of tamas inherent in the prakṛti. There are two other divisions of ahaṅkāra—rājasa and sāttvika. Bhūtādi here obviously denotes all the three divisions of ahaṅkāra produced from mahat. See V.P. II. 32. 6. For further explanation about the Sub. Up. passages, see Notes 90, 91, 184 and 185 of Vol. I.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
-तम, परमात्मा में लीन हो जाता है।" तथा — "पृथ्वी जिसका शरीर है, जल जिसका शरीर है, तेज जिसका शरीर है, वायु जिसका शरीर है, आकाश जिसका शरीर है, अहंकार जिसका शरीर है, बुद्धि जिसका शरीर है, अव्यक्त जिसका शरीर है, अक्षर जिसका शरीर है, मृत्यु जिसका शरीर है, वह सर्वान्तर्यामी निष्पाप दिव्य देव एक नारायण ही है।" तथा — "भूमि, जल, अग्नि, वायु, आकाश, मन, बुद्धि
+तथा — "भूमि, जल, अग्नि, वायु, आकाश, मन, बुद्धि
+और अहंकार ये मेरी आठ प्रकार की भिन्ना प्रकृति है,
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> अहङ्कार इतीयं मे भिन्ना प्रकृतिर् अष्टधा॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-egoity – thus eightfold is my nature divided.
 </details>
 
 <details><summary>मूलम्</summary>
 
+तथा भूमिरापोऽनलो वायुः खं मनो बुद्धिरेव च ।  
 अहङ्कार इतीयं मे भिन्ना प्रकृतिरष्टधा॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and the ahaṅkāra (or the material principle of egoity). This is My lower prakṛti.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और अहंकार ये मेरी आठ प्रकार की भिन्ना प्रकृति है,
 </details>
 </details>
 
@@ -3024,18 +3128,14 @@ and the ahaṅkāra (or the material principle of egoity). This is My lower prak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Lower is this nature; other than this and higher know that nature of mine which has become the individual soul by which this world is supported.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम्।  
-जीवभूतां महाबाहो ययेदं धार्यते जगत्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Know that to be My higher prakṛti, which is other than this (lower one) and which consists of individual selves. By it, this world is supported, O thou mighty-armed one (Arjuna).
 </details>
@@ -3046,6 +3146,13 @@ Know that to be My higher prakṛti, which is other than this (lower one) and wh
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपरेयमितस्त्वन्यां प्रकृतिं विद्धि मे पराम्।  
+जीवभूतां महाबाहो ययेदं धार्यते जगत्॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > एतद्योनीनि भूतानि सर्वाणीत्युपधारय। अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा॥
@@ -3053,18 +3160,14 @@ Know that to be My higher prakṛti, which is other than this (lower one) and wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Remember that all beings spring from this; I am the origin and the dissolution of the whole Universe.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एतद्योनीनि भूतानि सर्वाणीत्युपधारय।  
-अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Know that all (created) beings have these (two prakṛtis) for their source. I am the source as well as the destruction of the whole world,
 </details>
@@ -3075,89 +3178,113 @@ Know that all (created) beings have these (two prakṛtis) for their source. I a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एतद्योनीनि भूतानि सर्वाणीत्युपधारय।  
+अहं कृत्स्नस्य जगतः प्रभवः प्रलयस्तथा॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय।
+> मत्तः परतरं नान्यत् किञ्चिद् अस्ति धनञ्जय।  
+मयि सर्वम् इदं प्रोतं सूत्रे मणि-गणा इव (भ.गी.७.४,५,६,७) इति,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Higher than I there is none else;
+all this is strung on me as pearls on a thread' (Bha. Gī VII, 4-7).
 </details>
 
-<details><summary>मूलम्</summary>
-
-मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 O Dhanañjaya, there is nothing else higher than Me.
+All this (creation) is strung on Me like a number of gems on a thread." (B.G. VII. 4–6).
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
 मेरे अतिरिक्त कुछ और नहीं है,
+सूत्र में पिरोई मणियों के समान मुझमें ही सारा जगत् ग्रथित है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मत्तः परतरं नान्यत्किञ्चिदस्ति धनञ्जय।  
+मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव (भ.गी.७.४,५,६,७) इति,
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-मयि सर्वम् इदं प्रोतं सूत्रे मणि-गणा इव (भ.गी.७.४,५,६,७) इति,  
-व्यक्तं विष्णुस् तथाऽव्यक्तं पुरुषः काल एव च (वि.पु.१.२.१८) इति,  
-प्रकृतिर्या मयाऽऽख्याता व्यक्ताव्यक्त-स्वरूपिणी।
+> व्यक्तं विष्णुस् तथाऽव्यक्तं पुरुषः काल एव च (वि.पु.१.२.१८) इति,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
-all this is strung on me as pearls on a thread' (Bha. Gī VII, 4-7). And 'the Evolved is Vishṇu, and the Unevolved, he is the Person and time. – The nature (prakr̥ti) declared by me, having the double form of the Evolved and the Unevolved,
+And 'the Evolved is Vishṇu, and the Unevolved, he is the Person and time. –
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
-मयि सर्वमिदं प्रोतं सूत्रे मणिगणा इव (भ.गी.७.४,५,६,७) इति, व्यक्तं विष्णुस्तथाऽव्यक्तं पुरुषः काल एव च (वि.पु.१.२.१८) इति, प्रकृतिर्या मयाऽऽख्याता व्यक्ताव्यक्तस्वरूपिणी।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All this (creation) is strung on Me like a number of gems on a thread." (B.G. VII. 4–6). To the same effect is this passage also, namely,—"Viṣṇu is the manifest (prakṛti), as also the unmanifest; He is the puruṣa (or the individual self), and is Time itself." (V.P. I. 2. 18). And the following passage also says the same thing thus:—"The prakṛti (i.e., material Nature), which has been spoken of by Me as possessing a manifest and unmanifest nature,
+To the same effect is this passage also, namely,—"Viṣṇu is the manifest (prakṛti), as also the unmanifest; He is the puruṣa (or the individual self), and is Time itself." (V.P. I. 2. 18).
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
-सूत्र में पिरोई मणियों के समान मुझमें ही सारा जगत् ग्रथित है।" "व्यक्त (जड), अव्यक्त, चैतन्य विष्णु और पुरुष और काल ये सभी उसी के रूप हैं।" "जिस व्यक्त और अव्यक्त प्रकृति
+"व्यक्त (जड), अव्यक्त, चैतन्य विष्णु और पुरुष और काल ये सभी उसी के रूप हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यक्तं विष्णुस्तथाऽव्यक्तं पुरुषः काल एव च (वि.पु.१.२.१८) इति,
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> पुरुषश्चाप्युभावेतौ लीयेते परमात्मनि।
+> प्रकृतिर्या मयाऽऽख्याता व्यक्ताव्यक्त-स्वरूपिणी।  
+पुरुषश्चाप्युभावेतौ लीयेते परमात्मनि।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
+The nature (prakr̥ti) declared by me, having the double form of the Evolved and the Unevolved,
 and the soul – both these are merged in the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
-पुरुषश्चाप्युभावेतौ लीयेते परमात्मनि।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
+And the following passage also says the same thing thus:—"The prakṛti (i.e., material Nature), which has been spoken of by Me as possessing a manifest and unmanifest nature,
 and the puruṣa (i.e., the self), are, both of them, absorbed (back) into the Highest Self.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
+"जिस व्यक्त और अव्यक्त प्रकृति
 और पुरुष को मैं बतला रहा हूँ वे दोनों ही परमात्मा में लीन हो जाते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृतिर्या मयाऽऽख्याता व्यक्ताव्यक्तस्वरूपिणी।  
+पुरुषश्चाप्युभावेतौ लीयेते परमात्मनि।
 </details>
 </details>
 
@@ -3168,17 +3295,14 @@ and the puruṣa (i.e., the self), are, both of them, absorbed (back) into the H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That Self is the support of all, the Supreme Person who under the name of Vishṇu is glorified in the Vedas and the Vedānta books.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमात्मा च सर्वेषामाधारः परमेश्वरः, विष्णुनामा स वेदेषु वेदान्तेषु च गीयते (वि.पु.६.४.३९,४०) इति च ॥ ३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the Highest Self who is the support of all and the Highest Lord is celebrated under the name of Viṣṇu in the Vedas and in the Vedānta." (V. P. VI. 4. 39 & 40). (Note 620)
 
@@ -3191,6 +3315,12 @@ And the Highest Self who is the support of all and the Highest Lord is celebrate
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+परमात्मा च सर्वेषामाधारः परमेश्वरः, विष्णुनामा स वेदेषु वेदान्तेषु च गीयते (वि.पु.६.४.३९,४०) इति च ॥ ३॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ११३. ज्ञेयत्वावचनाच् च॥ १–४–४॥
@@ -3198,9 +3328,19 @@ And the Highest Self who is the support of all and the Highest Lord is celebrate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4\. And on account of there being no statement of its being an object of knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 4. Jñeyatvāvachanāchcha (114)**
+
+Because also that (viz., the avyakta here) is not stated to possess the character of that which has to be known (for the attainment of final release).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3217,13 +3357,6 @@ And the Highest Self who is the support of all and the Highest Lord is celebrate
 
 **॥ ज्ञेयत्वावचनाच् च॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 4. Jñeyatvāvachanāchcha (114)**
-
-Because also that (viz., the avyakta here) is not stated to possess the character of that which has to be known (for the attainment of final release).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3235,9 +3368,24 @@ Because also that (viz., the avyakta here) is not stated to possess the characte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the text meant the Non-evolved as understood by the Sānkhyas it would refer to it as something to be known; for the Sānkhyas, who hold the theory of Release resulting from the discriminative knowledge of the Evolved, the Non-evolved, and the soul, admit that all these are objects of knowledge. Now our text does not refer to the Un-evolved as an object of knowledge, and it cannot therefore be the Pradhāna assumed by the Sānkhyas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If that (pradhāna or material Nature), which is established in the system (of Kapila), is intended to be meant here, then it would also have been considered desirable to teach that it has to be known (for the attainment of final release); because the followers of (that) system (of Kapila), who uphold the view (Note 621) that final release results from the knowledge of manifested and unmanifested (matter), as also (from the knowledge) of the knower (or the individual self), admit that all (these) have to be known (for the attainment of final release). And this (avyakta) is not mentioned (here) as a thing that has to be known (for the attainment of final release). Therefore that (avyakta) which is established (as the pradhāna by Kapila) is not meant here (in the context).
+
+> **Note 621:** The Sāṅkhya view is that final release results from the distinction between matter and spirit (prakṛti and puruṣa) being fully understood. Matter itself has to be comprehended both as the primordial source and its various modifications. Thus the knowledge of the avyakta (or pradhāna, the primordial undifferentiated source of the material universe), the vyakta (its various modifications like mahat etc.) and jña (the knower or the individual soul) is enjoined. Vide Īśvara-Kṛṣṇa's Sāṅkhya-Kārikās (2) with the commentary of Vāchaspati Miśra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि उपनिषदों में सांख्योक्त प्रधान को जगत् का कारण माना गया होता तो, उसी को ज्ञेय भी कहा गया होता। व्यक्त-अव्यक्त और पुरुष, इन तीनों के विशेष ज्ञान से मोक्ष मानने वाले सांख्यवादी, इन तीनों को ज्ञेय मानते हैं, उपनिषदों में अव्यक्त को ज्ञेय नहीं मानते इसलिए श्रुतियों का प्रतिपाद्य, सांख्योक्त प्रधान नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3257,18 +3405,6 @@ If the text meant the Non-evolved as understood by the Sānkhyas it would refer 
 
 व्यक्ताव्यक्त-ज्ञ-विज्ञानाद् इति साङ्ख्य-ग्रन्थ एव स्व-वाक्ये निवेशितः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If that (pradhāna or material Nature), which is established in the system (of Kapila), is intended to be meant here, then it would also have been considered desirable to teach that it has to be known (for the attainment of final release); because the followers of (that) system (of Kapila), who uphold the view (Note 621) that final release results from the knowledge of manifested and unmanifested (matter), as also (from the knowledge) of the knower (or the individual self), admit that all (these) have to be known (for the attainment of final release). And this (avyakta) is not mentioned (here) as a thing that has to be known (for the attainment of final release). Therefore that (avyakta) which is established (as the pradhāna by Kapila) is not meant here (in the context).
-
-> **Note 621:** The Sāṅkhya view is that final release results from the distinction between matter and spirit (prakṛti and puruṣa) being fully understood. Matter itself has to be comprehended both as the primordial source and its various modifications. Thus the knowledge of the avyakta (or pradhāna, the primordial undifferentiated source of the material universe), the vyakta (its various modifications like mahat etc.) and jña (the knower or the individual soul) is enjoined. Vide Īśvara-Kṛṣṇa's Sāṅkhya-Kārikās (2) with the commentary of Vāchaspati Miśra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि उपनिषदों में सांख्योक्त प्रधान को जगत् का कारण माना गया होता तो, उसी को ज्ञेय भी कहा गया होता। व्यक्त-अव्यक्त और पुरुष, इन तीनों के विशेष ज्ञान से मोक्ष मानने वाले सांख्यवादी, इन तीनों को ज्ञेय मानते हैं, उपनिषदों में अव्यक्त को ज्ञेय नहीं मानते इसलिए श्रुतियों का प्रतिपाद्य, सांख्योक्त प्रधान नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3278,9 +3414,19 @@ If that (pradhāna or material Nature), which is established in the system (of K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 5\. Should it be said that (the text) declares (it); we say, not so; for the intelligent Self (is meant), on account of subject-matter.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 5. Vadatītichenna prājño hi prakaraṇāt (115)**
+
+If it be held that it (viz., the scriptural context) speaks (of the avyakta having to be known for the attainment of final release), it is not right to say so; because, according to the context, it is the Omniscient One (that is referred to therein as such).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3297,67 +3443,55 @@ If that (pradhāna or material Nature), which is established in the system (of K
 
 ॥ वदतीति चेन्न प्राज्ञो हि प्रकरणात्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 5. Vadatītichenna prājño hi prakaraṇāt (115)**
-
-If it be held that it (viz., the scriptural context) speaks (of the avyakta having to be known for the attainment of final release), it is not right to say so; because, according to the context, it is the Omniscient One (that is referred to therein as such).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> अशब्दमस्पर्शमरूपम् अव्ययं तथाऽरसं नित्यमगन्धवच् च यत्।
+> > अशब्दम् अस्पर्शम् अरूपम् अव्ययं  
+तथाऽरसं नित्यम् अगन्धवच् च यत्।  
+अनाद्यनन्तं महतः परं ध्रुवं  
+निचाय्य तं मृत्यु-मुखात् प्रमुच्यते (कठ.१.३.१५) 
+> 
+> इत्य् अव्यक्तस्य ज्ञेयत्वम्  
+अनन्तरम् एव वदतीयं श्रुतिर् 
+
+इति चेत् –
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who has meditated on that which is without sound, without touch, without form, without decay, without taste, eternal, without smell,
+without beginning, without end, beyond the Great, unchangeable; is freed from the jaws of death' (Ka. Up. II, 3,15), this scriptural text, closely following on the text under discussion, represents the 'Unevolved' as the object of knowledge!
 </details>
 
-<details><summary>मूलम्</summary>
-
-अशब्दमस्पर्शमरूपमव्ययं तथाऽरसं नित्यमगन्धवच्च यत्।
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-> **अशब्दमस्पर्शमरूपम् अव्ययम् ... ... पूर्व-प्रकृताज् जीवात्मनः परत्वमेवोच्यते ॥ 5॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may, however, be held that this scriptural passage, namely, "That eternally indestructible one, which is characterised neither by sound nor by touch, nor by form and colour, nor similarly by taste nor by smell;
+which has no beginning and no end; which is higher than the mahat—realising that One, one is freed from the jaws of death." (Kaṭh. Up. III. 15),—states immediately afterwards that the avyakta has to be known (for the attainment of final release). (Note 622)
+
+> **Note 622:** Kaṭh. Up. III. 15 is here understood as referring to the avyakta. Sound, taste, etc., do not belong to primordial, undifferentiated matter, but only to its evolutes like mahat, being the cause of the latter. Other implied pūrvapakṣa arguments are disposed of below.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
 "शब्द-स्पर्श-रूप-रस-गंध रहित,
+अनादि अनंत महत् तत्त्व से भी परवर्ती, उस स्थिर वस्तु की उपासना करने से, मृत्यु से छुटकारा प्राप्त होता है" यह परवर्ती श्रुति तो अव्यक्त को ज्ञेय बतला रही है,
 </details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तं मृत्यु-मुखात् प्रमुच्यते (कठ.१.३.१५) इत्यव्यक्तस्य ज्ञेयत्वम् अनन्तरम् एव वदतीयं श्रुतिर् इति चेत् – तन्न,  
-प्राज्ञः – परमपुरुष एव ह्यत्र श्लोके निचाय्यत्वेन प्रतिपाद्यते विज्ञान-सारथिर्यस्तु मनः प्रग्रहवान्नरः।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-without beginning, without end, beyond the Great, unchangeable; is freed from the jaws of death' (Ka. Up. II, 3,15), this scriptural text, closely following on the text under discussion, represents the 'Unevolved' as the object of knowledge! – Not so, we reply. What that śloka represents as the object of meditation is (not the Unevolved but) the intelligent Self, i.e. the Supreme Person. For it is the latter who forms the general subject-matter, as we infer from two preceding passages, viz. 'He who has knowledge for his charioteer, and who holds the reins of the mind,
 </details>
 
 <details><summary>मूलम्</summary>
 
-अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तं मृत्युमुखात्प्रमुच्यते (कठ.१.३.१५) इत्यव्यक्तस्य ज्ञेयत्वमनन्तरमेव वदतीयं श्रुतिरिति चेत् – तन्न, प्राज्ञः – परमपुरुष एव ह्यत्र श्लोके निचाय्यत्वेन प्रतिपाद्यते विज्ञानसारथिर्यस्तु मनः प्रग्रहवान्नरः।
+अशब्दमस्पर्शमरूपमव्ययं तथाऽरसं नित्यमगन्धवच्च यत्।  
+अनाद्यनन्तं महतः परं ध्रुवं निचाय्य तं मृत्युमुखात्प्रमुच्यते (कठ.१.३.१५) इत्यव्यक्तस्य ज्ञेयत्वमनन्तरमेव वदतीयं श्रुतिरिति चेत् –
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
+
+> **अशब्दमस्पर्शमरूपम् अव्ययम् ... ... पूर्व-प्रकृताज् जीवात्मनः परत्वमेवोच्यते ॥ 5॥**
 
 वदतीति चेन्न प्राज्ञो हि प्रकरणात्।  
 **स्पष्टम् ॥ 5॥**
@@ -3369,100 +3503,93 @@ without beginning, without end, beyond the Great, unchangeable; is freed from th
 अव्यक्त-पर्यवसानस्य न्याय्यत्वान्महतः परत्वोक्तेश्च  
 सामान्येन यत्तच्छब्दनिर्दिष्टम् अपि कारणम् अव्यक्तम् इति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-which has no beginning and no end; which is higher than the mahat—realising that One, one is freed from the jaws of death." (Kaṭh. Up. III. 15),—states immediately afterwards that the avyakta has to be known (for the attainment of final release). (Note 622) But it is replied that it is not so. Indeed, the Omniscient One, who is the Highest Person Himself, is declared in the śloka here to be object of realisation; because it is the Omniscient One Himself who forms the subject-matter of the context here thus:—"But that person who has understanding for his charioteer and the mind (or the internal organ of attention) for the reins,
-
-> **Note 622:** Kaṭh. Up. III. 15 is here understood as referring to the avyakta. Sound, taste, etc., do not belong to primordial, undifferentiated matter, but only to its evolutes like mahat, being the cause of the latter. Other implied pūrvapakṣa arguments are disposed of below.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अनादि अनंत महत् तत्त्व से भी परवर्ती, उस स्थिर वस्तु की उपासना करने से, मृत्यु से छुटकारा प्राप्त होता है" यह परवर्ती श्रुति तो अव्यक्त को ज्ञेय बतला रही है, ऐसी शंका करना भी ठीक नहीं है, प्राज्ञ परं पुरुष परमात्मा को ही इसमें उपास्य कहा गया है। "विज्ञान जिसका सारथी और मन जिसकी लगाम है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सो ऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्, एष सर्वेषु भूतेषु गूढो ऽऽत्मा न प्रकाशते।
+तन्न,  
+प्राज्ञः – परमपुरुष एव ह्यत्र श्लोके निचाय्यत्वेन प्रतिपाद्यते विज्ञान-सारथिर्यस्तु मनः प्रग्रहवान्नरः।  
+सो ऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
-he reaches the end of his journey, the highest place of Vishṇu'; and 'That Self is hidden in all beings and does not shine forth,
+– Not so, we reply. What that śloka represents as the object of meditation is (not the Unevolved but) the intelligent Self, i.e. the Supreme Person. For it is the latter who forms the general subject-matter, as we infer from two preceding passages, viz. 'He who has knowledge for his charioteer, and who holds the reins of the mind,
+he reaches the end of his journey, the highest place of Vishṇu';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it is replied that it is not so. Indeed, the Omniscient One, who is the Highest Person Himself, is declared in the śloka here to be object of realisation; because it is the Omniscient One Himself who forms the subject-matter of the context here thus:—"But that person who has understanding for his charioteer and the mind (or the internal organ of attention) for the reins,
+he reaches the other end of the path, and that is the highest seat of Viṣṇu." (Kaṭh. Up. III. 9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी शंका करना भी ठीक नहीं है, प्राज्ञ परं पुरुष परमात्मा को ही इसमें उपास्य कहा गया है। "विज्ञान जिसका सारथी और मन जिसकी लगाम है,
+वही साधक, संसार मार्ग को पार कर विष्णु के परं पद को प्राप्त करता है" —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्, एष सर्वेषु भूतेषु गूढोत्मा न प्रकाशते।
+तन्न, प्राज्ञः – परमपुरुष एव ह्यत्र श्लोके निचाय्यत्वेन प्रतिपाद्यते विज्ञानसारथिर्यस्तु मनः प्रग्रहवान्नरः।  
+सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्,
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **विज्ञान-सारथिर्** इति – अनेन ज्ञेयस्य प्राज्ञस्य परम-पुरुषासाधारण-विष्णु-शब्देन  
 प्रकृतत्वं दर्शितम् - एष सर्वेष्व् इति।
-
-निचाय्येत्युक्तस्य ज्ञानस्य दृश्यत  
-इति पदेन प्राज्ञ-विषयतया प्रकृतत्वं दर्शितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-he reaches the other end of the path, and that is the highest seat of Viṣṇu." (Kaṭh. Up. III. 9). "The Self is hidden in all beings and does not reveal Himself;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वही साधक, संसार मार्ग को पार कर विष्णु के परं पद को प्राप्त करता है" — "यह सबका आत्म रूप परम पुरुष समस्त प्राणियों में रहता हुआ भी माया के परदे में छिपे रहने के कारण प्रत्यक्ष नहीं होता,
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्म-दर्शिभिः॥ (कठ.१.३.१२)
+एष सर्वेषु भूतेषु गूढो ऽऽत्मा न प्रकाशते।  
+दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्म-दर्शिभिः॥ (कठ.१.३.१२)
+इति प्राज्ञस्यैव प्रकृतत्वात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
+and 'That Self is hidden in all beings and does not shine forth,
 but it is seen by subtle seers through their sharp and subtle intellect.'
 </details>
 
-<details><summary>मूलम्</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
-दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥ (कठ.१.३.१२)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
+"The Self is hidden in all beings and does not reveal Himself;
 He is, however, directly perceived by subtle seers by means of their sharp intellect." (Kaṭh. Up. III. 12).
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
+"यह सबका आत्म रूप परम पुरुष समस्त प्राणियों में रहता हुआ भी माया के परदे में छिपे रहने के कारण प्रत्यक्ष नहीं होता,
 केवल सूक्ष्म तत्त्वों को समझने वाले पुरुषों द्वारा ही अति सूक्ष्म तीक्ष्ण बुद्धि से देखा जाता है।"
+इत्यादि में प्राज्ञ परमात्मा को ही उपास्य रूप से बतलाया गया है।
 </details>
 </details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-इति प्राज्ञस्यैव प्रकृतत्वात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
+एष सर्वेषु भूतेषु गूढोत्मा न प्रकाशते।  
+दृश्यते त्वग्र्यया बुद्ध्या सूक्ष्मया सूक्ष्मदर्शिभिः ॥ (कठ.१.३.१२)
 इति प्राज्ञस्यैव प्रकृतत्वात्।
 </details>
 
-<details><summary>ललित-कृष्णः</summary>
+<details><summary>श्रुत-प्रकाशिका</summary>
 
-इत्यादि में प्राज्ञ परमात्मा को ही उपास्य रूप से बतलाया गया है।
+निचाय्येत्युक्तस्य ज्ञानस्य दृश्यत  
+इति पदेन प्राज्ञ-विषयतया प्रकृतत्वं दर्शितम्।
 </details>
 </details>
 
@@ -3473,9 +3600,22 @@ He is, however, directly perceived by subtle seers by means of their sharp intel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason, also, the clause 'Higher than the person there is nothing' cannot be taken as meant to deny the existence of an entity beyond the 'purusha' in the Sānkhya sense.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this very reason, what is negatived in the statement—"There is nothing superior to the puruṣa," (Kaṭh. Up. III. 11)—is not an entity over and above the twenty-fifth (entity in the system of Sāṅkhya which is the individual self and is called puruṣa).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"पुरुषान्न परं किंचित्" इस वाक्य में भी पंचविंशक पुरुष से अतिरिक्त तत्त्व का निषेध प्रतीत नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3488,16 +3628,6 @@ For this reason, also, the clause 'Higher than the person there is nothing' cann
 अवान्तर-चोद्य-परिहार-परे ऽस्मिन् सूत्रे  
 परम-प्रकृत-पूर्व-पक्ष-युक्ति-निरासश् च अर्थ-सिद्ध इत्याह - अत एवेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this very reason, what is negatived in the statement—"There is nothing superior to the puruṣa," (Kaṭh. Up. III. 11)—is not an entity over and above the twenty-fifth (entity in the system of Sāṅkhya which is the individual self and is called puruṣa).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"पुरुषान्न परं किंचित्" इस वाक्य में भी पंचविंशक पुरुष से अतिरिक्त तत्त्व का निषेध प्रतीत नहीं होता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3508,9 +3638,22 @@ For this very reason, what is negatived in the statement—"There is nothing sup
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the highest Self possesses the qualities of being without sound, &c., we moreover know from other scriptural texts, such as Mu. Up. I, 1, 6 'That which is not to be seen, not to be grasped,' &c. And the qualification 'beyond the Great, unchangeable' is meant to declare that the highest Self is beyond the individual Self which had been called 'the Great' in a previous passage 'beyond the intellect is the Great Self.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the attribute of not being characterised by sound, and other such attributes are well known to belong to the Supreme Person, in accordance with the scriptural passage, "That (being) which is invisible, which cannot be seized". (Muṇḍ. Up. I. 1. 6). Moreover, what is taught in the statement—"It is superior to the mahat (i.e., the great one or the self)" (Kaṭh. Up. III. 10)—is assuredly the superiority in relation to the individual self already dealt with in earlier statement, "The great self is superior to the faculty of intellection." (Kaṭh. Up. III. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस परम पुरुष की अशब्दत्व आदि जो विशेषतायें हैं, वे "अदृश्यमग्राह्यम्" इत्यादि वाक्यों में प्रसिद्ध हैं। "महतः परम्" वाक्य भी, "बुद्धेरात्मा महान् परः" इस पूर्वकथित वाक्य के जीवात्मा से पर तत्त्व, परमात्मा की ओर ही इङ्गित कर रहा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3527,16 +3670,6 @@ That the highest Self possesses the qualities of being without sound, &c., we mo
 महतः परत्वाद् अव्यक्तम् इह विवक्षितमित्यत्राह - महत इति।  
 इन्द्रियादि-परिकरवत्त्व–लक्षण–प्राधान्य-विवक्षातिशयान् महच्छब्देनात्म-निर्देशः॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the attribute of not being characterised by sound, and other such attributes are well known to belong to the Supreme Person, in accordance with the scriptural passage, "That (being) which is invisible, which cannot be seized". (Muṇḍ. Up. I. 1. 6). Moreover, what is taught in the statement—"It is superior to the mahat (i.e., the great one or the self)" (Kaṭh. Up. III. 10)—is assuredly the superiority in relation to the individual self already dealt with in earlier statement, "The great self is superior to the faculty of intellection." (Kaṭh. Up. III. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस परम पुरुष की अशब्दत्व आदि जो विशेषतायें हैं, वे "अदृश्यमग्राह्यम्" इत्यादि वाक्यों में प्रसिद्ध हैं। "महतः परम्" वाक्य भी, "बुद्धेरात्मा महान् परः" इस पूर्वकथित वाक्य के जीवात्मा से पर तत्त्व, परमात्मा की ओर ही इङ्गित कर रहा है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3546,9 +3679,19 @@ And the attribute of not being characterised by sound, and other such attributes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 6\. And of three only there is this mention and question.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 6. Trayāṇāmeva chaivamupanyāsaḥ praśnaścha**
+
+Accordingly, this exposition and question (in the context here) relate only to the three.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3577,13 +3720,6 @@ And the attribute of not being characterised by sound, and other such attributes
 
 अस्मिन्नित्यादि - त्रयाणाम् इति पदम् अग्नि-जीव-परमात्म-परं परैर्व्याख्यातमिति तद्-व्यावृत्त्य्-अर्थम् आह – **उपायेति - एवमुपन्यास** इति व्याख्येयं पदम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 6. Trayāṇāmeva chaivamupanyāsaḥ praśnaścha**
-
-Accordingly, this exposition and question (in the context here) relate only to the three.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3593,9 +3729,24 @@ Accordingly, this exposition and question (in the context here) relate only to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the Upanishad under discussion there is mention made of three things only as objects of knowledge – the three standing to one another in the relation of means, end to be realised by those means, and persons realising, – and questions are asked as to those three only. There is no mention of, nor question referring to, the Unevolved.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in this context here, it is only in relation to these three, namely, the means of attainment, the object of attainment and the attainer, that the exposition is seen; the exposition is seen to relate to what has to be known; the question also is seen to relate to the same but not to the avyakta (i.e., pradhāna) or any other such thing. (Note 623)
+
+> **Note 623:** Rāmānuja's view here may not appear to differ much from Śaṅkara's, according to which Agni (or the fire sacrifice), the jīva and the Brahman are the three under reference. Rāmānuja, however, prefers to analyse the three topics as the attaining jīva, the object of attainment consisting of the Brahman as well as the pure state of the jīva, and the means of attainment, consisting of the upāsanā and the fire-sacrifice as an element in it. This analysis is claimed to be precise, while Śaṅkara's appears to make no reference to the means of attainment, which is very much in evidence in the context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में उपाय (साधना), उपेय (साध्य) और उपेतृ (साधक) इन तीनों का ही उपन्यास अर्थात् तीनों को ही ज्ञेय रूप से बतलाया गया है, और उन्हीं के विषय में प्रश्न प्रस्तुत किया गया है, अव्यक्त आदि का प्रश्न ही नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3617,36 +3768,42 @@ In the Upanishad under discussion there is mention made of three things only as 
 
 ज्ञेयत्वावचनाच् चेति पूर्व-सूत्र-स्थज्ञेयत्वम् एवं-शब्देन परामृश्यत इत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in this context here, it is only in relation to these three, namely, the means of attainment, the object of attainment and the attainer, that the exposition is seen; the exposition is seen to relate to what has to be known; the question also is seen to relate to the same but not to the avyakta (i.e., pradhāna) or any other such thing. (Note 623)
-
-> **Note 623:** Rāmānuja's view here may not appear to differ much from Śaṅkara's, according to which Agni (or the fire sacrifice), the jīva and the Brahman are the three under reference. Rāmānuja, however, prefers to analyse the three topics as the attaining jīva, the object of attainment consisting of the Brahman as well as the pure state of the jīva, and the means of attainment, consisting of the upāsanā and the fire-sacrifice as an element in it. This analysis is claimed to be precise, while Śaṅkara's appears to make no reference to the means of attainment, which is very much in evidence in the context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में उपाय (साधना), उपेय (साध्य) और उपेतृ (साधक) इन तीनों का ही उपन्यास अर्थात् तीनों को ही ज्ञेय रूप से बतलाया गया है, और उन्हीं के विषय में प्रश्न प्रस्तुत किया गया है, अव्यक्त आदि का प्रश्न ही नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा हि नचिकेता मुमुक्षुस् सन्मृत्युप्रदत्ते वर-त्रये प्रथमेन वरेणात्मनः पुरुषार्थ-योग्यतापादिनीम् आत्मनि पितुः सुमनस्कतां प्रतिलभ्य,  
-द्वितीयेन वरेण मोक्षोपायभूतां नाचिकेताग्नि-विद्यां वव्रे – स त्वम् अग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम्।
+द्वितीयेन वरेण मोक्षोपायभूतां नाचिकेताग्नि-विद्यां वव्रे – स त्वम् अग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम्।  
+स्वर्ग-लोका अमृतत्वं भजन्त एतद् द्वितीयेन वृणे वरेण (कठ.१.१.१३) इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Naciketas desirous of Release having been allowed by Death to choose three boons, chooses for his first boon that his father should be well disposed towards him – without which he could not hope for spiritual welfare. For his second boon he chooses the knowledge of the Naciketa-fire, which is a means towards final Release. 'Thou knowest, O Death, the fire-sacrifice which leads to heaven; tell it to me, full of faith.
+Those who live in the heaven-world reach Immortality – this I ask as my second boon.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, Nachiketas, who was desirous of attaining final release, was given three boons by the god of death; as the first among the boons he obtained what conferred on him fitness for the attainment of the objects of human pursuit, namely, the favourable disposition of his father towards (Nachiketas) himself; then as his second boon, he chose that knowledge which relates to the Nāchiketa fire and forms a means of attaining final release, in accordance with the passage: "O god of Death, you who are so (wise) know the fire relating to svarga (or final release which possesses the characteristics of the highest object of human pursuit). Teach that unto me who have faith.
+Those who have gone into the world of svarga (or final release) attain immortality. This I choose as my second boon." (Kaṭh. Up. I. 13).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा वर्णन मिलता है कि मुमुक्षु नचिकेता ने मृत्यु प्रदत्त तीन वरों में सर्व प्रथम पुरुषार्थ योग्यतापादिनी पिता की प्रसन्नता प्राप्त की, दूसरे वर में मोक्ष साधन भूत नाचिकताग्नि विद्या मांगी "हे मृत्यु ! आप स्वर्ग साधन भूत अग्नि विद्या को जानते हैं, मुझ श्रद्धालु को उसका उपदेश करिये,
+स्वर्ग लोकगामी अमृतत्व भोग करते हैं, द्वितीय वर के रूप में मैं उसी की याचना करता हूँ।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-तथा हि नचिकेता मुमुक्षुस्सन्मृत्युप्रदत्ते वरत्रये प्रथमेन वरेणात्मनः पुरुषार्थयोग्यतापादिनीमात्मनि पितुस्सुमनस्कतां प्रतिलभ्य, द्वितीयेन वरेण मोक्षोपायभूतां नाचिकेताग्निविद्यां वव्रे – सत्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम्।
+तथा हि नचिकेता मुमुक्षुस्सन्मृत्युप्रदत्ते वरत्रये प्रथमेन वरेणात्मनः पुरुषार्थयोग्यतापादिनीमात्मनि पितुस्सुमनस्कतां प्रतिलभ्य, द्वितीयेन वरेण मोक्षोपायभूतां नाचिकेताग्निविद्यां वव्रे – सत्वमग्निं स्वर्ग्यमध्येषि मृत्यो प्रब्रूहि तं श्रद्दधानाय मह्यम्।  
+स्वर्गलोका अमृतत्वं भजन्त एतद्द्वितीयेन वृणे वरेण (कठ.१.१.१३) इति।
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -3672,62 +3829,44 @@ Naciketas desirous of Release having been allowed by Death to choose three boons
 तद्येन पुनर् न जायते " इति वाक्येन ब्रह्मात्मक-चेतन-दृष्ट्या वा तादृश-देवताधिष्ठितत्वेन वा ऽनुसन्धान-पूर्वकमग्निं चिन्वानस्यापुनर् भव-हेतु  
 भूत-ब्रह्मोपासन-द्वारा मोक्ष-प्राप्तिर् ह्युक्ता;
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, Nachiketas, who was desirous of attaining final release, was given three boons by the god of death; as the first among the boons he obtained what conferred on him fitness for the attainment of the objects of human pursuit, namely, the favourable disposition of his father towards (Nachiketas) himself; then as his second boon, he chose that knowledge which relates to the Nāchiketa fire and forms a means of attaining final release, in accordance with the passage: "O god of Death, you who are so (wise) know the fire relating to svarga (or final release which possesses the characteristics of the highest object of human pursuit). Teach that unto me who have faith.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा वर्णन मिलता है कि मुमुक्षु नचिकेता ने मृत्यु प्रदत्त तीन वरों में सर्व प्रथम पुरुषार्थ योग्यतापादिनी पिता की प्रसन्नता प्राप्त की, दूसरे वर में मोक्ष साधन भूत नाचिकताग्नि विद्या मांगी "हे मृत्यु ! आप स्वर्ग साधन भूत अग्नि विद्या को जानते हैं, मुझ श्रद्धालु को उसका उपदेश करिये,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-> स्वर्ग-लोका अमृतत्वं भजन्त एतद् द्वितीयेन वृणे वरेण (कठ.१.१.१३) इति।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-Those who live in the heaven-world reach Immortality – this I ask as my second boon.'
-</details>
-
-<details><summary>मूलम्</summary>
-
-स्वर्गलोका अमृतत्वं भजन्त एतद्द्वितीयेन वृणे वरेण (कठ.१.१.१३) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those who have gone into the world of svarga (or final release) attain immortality. This I choose as my second boon." (Kaṭh. Up. I. 13).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वर्ग लोकगामी अमृतत्व भोग करते हैं, द्वितीय वर के रूप में मैं उसी की याचना करता हूँ।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वर्ग-शब्देनात्र परम-पुरुषार्थ-लक्षणो मोक्षो ऽभिधीयते,  
 अमृतत्वं भजन्ते (कठ.१.१.१३) इति तत्र-स्थस्य जनन-मरणाभाव-श्रवणाद् उत्तरत्र क्षयिफल–कर्म-निन्दादर्शनाच् च;
+त्रिणाचिकेतस्त्रिभिर् एत्य सन्धिं त्रिकर्म-कृत्तरति जन्ममृत्यू (कठ.१.१.१७) इति च प्रतिवचनात्।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'heaven-world' here denotes the highest aim of man, i.e. Release, as appears from the declaration that those who live there enjoy freedom from old age and death; from the fact that further on (I, 1, 26) works leading to perishable results are disparaged;
+and from what Yama says in reply to the second demand 'He who thrice performs this Nāciketa-rite overcomes birth and death.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the word, 'svarga', stands for final release, which possesses the characteristics of the highest object of human pursuit; because in the above statement, "(Those who have gone to the world of svarga) attain immortality," he who is in that world is declared not to undergo birth or death; because also later on in the same context (i.e., in Kaṭh. Up. I. 26), the disapprobation of (ceremonial) works yielding transitory results is seen;
+and because again there is this reply given (to Nachiketas), namely, "He who learns the three triṇāchiketa anuvākas, who performs the three (sacrificial) works, who obtains by means of the three fires (beatific) union (with God) and thus transcends birth and death, I desire to learn this taught by you." (Note 624) (Kaṭh. Up. I. 17).
+
+> **Note 624:** A fire-sacrifice taught earlier by Yama is named after Nachiketas to honour his gallant quest after truth (I. 16). Here three anuvākas of the Yajur Veda are referred to as 'triṇāchiketaḥ'. The three 'works' are explained as sacrificial worship, learning the Vedas and giving gifts. The three other traditional duties or functions of the Brahmins—officiating at the sacrifices of others, teaching and receiving gifts—are renounced by this aspirant. He is supposed to effect a sandhi or union with the upāsanā, which ultimately leads him to God.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ स्वर्ग शब्द परम पुरुषार्थ मोक्ष का द्योतक है। "अमृतत्वं भजन्ते" पद स्वर्गीय लोगों के जन्म मरण के अभाव और क्षयशील कर्म की निंदा का द्योतक है।  
+"जो तीन बार नाचिकताग्नि का चयन करता है, वह माता, पिता और आचार्य इन तीनों से संबंधित तीनों कर्मों से कृतकार्य हो चुका, वह जन्म मरण को भी अतिक्रमण कर चुका" इस उत्तर से भी उक्त तथ्य की ही पुष्टि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 स्वर्गशब्देनात्र परमपुरुषार्थलक्षणो मोक्षोऽभिधीयते, अमृतत्वं भजन्ते (कठ.१.१.१३) इति तत्रस्थस्य जननमरणाभावश्रवणादुत्तरत्र क्षयिफलकर्मनिन्दादर्शनाच्च;
+त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू (कठ.१.१.१७) इति च प्रतिवचनात्।
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
@@ -3744,37 +3883,6 @@ The term 'heaven-world' here denotes the highest aim of man, i.e. Release, as ap
 यद् अन्तकैतत् सर्वेन्द्रियाणां जरयन्ति तेजः।  
 अपि सर्वं जीवितम् अल्पम् एव " इति, तथा "जीविष्यामो यावद् ईशिष्यसि त्वं वरस् तु मे वरणीयः  
 स एव " इति तत्र नचिकेतसैव क्षयिफलस्य निन्दितत्वात् क्षयिफल-विमुखेन नचिकेतसा क्षयिफल-साधन-प्रश्नानुपपत्तेर् इत्य् अर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the word, 'svarga', stands for final release, which possesses the characteristics of the highest object of human pursuit; because in the above statement, "(Those who have gone to the world of svarga) attain immortality," he who is in that world is declared not to undergo birth or death; because also later on in the same context (i.e., in Kaṭh. Up. I. 26), the disapprobation of (ceremonial) works yielding transitory results is seen;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ स्वर्ग शब्द परम पुरुषार्थ मोक्ष का द्योतक है। "अमृतत्वं भजन्ते" पद स्वर्गीय लोगों के जन्म मरण के अभाव और क्षयशील कर्म की निंदा का द्योतक है।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-त्रिणाचिकेतस्त्रिभिर् एत्य सन्धिं त्रिकर्म-कृत्तरति जन्ममृत्यू (कठ.१.१.१७) इति च प्रतिवचनात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-and from what Yama says in reply to the second demand 'He who thrice performs this Nāciketa-rite overcomes birth and death.'
-</details>
-
-<details><summary>मूलम्</summary>
-
-त्रिणाचिकेतस्त्रिभिरेत्य सन्धिं त्रिकर्मकृत्तरति जन्ममृत्यू (कठ.१.१.१७) इति च प्रतिवचनात्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
 
 द्वितीय-वर-वरण-प्रतिवचनावगतं हेत्वन्तरम् आह – **त्रिणाचिकेत** इति।  
 त्रिणाचिकेतः "अयं वा वयः पवते " इत्याद्य्-अनुवाक-त्रयाध्यायी।  
@@ -3782,35 +3890,39 @@ and from what Yama says in reply to the second demand 'He who thrice performs th
 त्रिभिर् अग्निभिर् हेतुभिः सन्धिं -परमात्मोपासनेन सम्बन्धम् प्राप्य जन्ममृत्यू तरतीत्यर्थः।  
 > "करोति तद् येन पुनर् नजायते "इत्य् अनेनैकार्थ्यात्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and because again there is this reply given (to Nachiketas), namely, "He who learns the three triṇāchiketa anuvākas, who performs the three (sacrificial) works, who obtains by means of the three fires (beatific) union (with God) and thus transcends birth and death, I desire to learn this taught by you." (Note 624) (Kaṭh. Up. I. 17).
-
-> **Note 624:** A fire-sacrifice taught earlier by Yama is named after Nachiketas to honour his gallant quest after truth (I. 16). Here three anuvākas of the Yajur Veda are referred to as 'triṇāchiketaḥ'. The three 'works' are explained as sacrificial worship, learning the Vedas and giving gifts. The three other traditional duties or functions of the Brahmins—officiating at the sacrifices of others, teaching and receiving gifts—are renounced by this aspirant. He is supposed to effect a sandhi or union with the upāsanā, which ultimately leads him to God.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो तीन बार नाचिकताग्नि का चयन करता है, वह माता, पिता और आचार्य इन तीनों से संबंधित तीनों कर्मों से कृतकार्य हो चुका, वह जन्म मरण को भी अतिक्रमण कर चुका" इस उत्तर से भी उक्त तथ्य की ही पुष्टि होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तृतीयेन वरेण मोक्ष-स्वरूप-प्रश्न-द्वारेणोपेय-स्वरूपम् उपेतृ-स्वरूपम् उपाय-भूत-कर्मानुगृहीतोपासन-स्वरूपं च पृष्टम् – येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायम् अस्तीति चैके।
+तृतीयेन वरेण मोक्ष-स्वरूप-प्रश्न-द्वारेणोपेय-स्वरूपम् उपेतृ-स्वरूपम् उपाय-भूत-कर्मानुगृहीतोपासन-स्वरूपं च पृष्टम् – येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायम् अस्तीति चैके।  
+एतद् विद्याम् अनुशिष्टस् त्वया ऽहं वराणाम् एष वरस्तृतीयः (कठ.१.१.२०) इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 As his third boon he, in the form of a question referring to final release, actually enquires about three things, viz. 'the nature of the end to be reached, i.e. Release; the nature of him who wishes to reach that end; and the nature of the means to reach it, i.e. of meditation assisted by certain works.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following passage, namely, "After a man (finally) departs from this world, there is this doubt; some say that he is, while others say he is not.
+As taught by you, let me know this. Among the boons, this is the third boon." (Kaṭh. Up. I. 20)—after introducing the question in relation to the essential nature of final release, the third boon is asked in reference to the essential nature of the object of attainment, to the essential nature of the attainer, and to the essential nature of the worship which, as helped on by ritualistic works, forms the means of attainment (thereof).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तीसरे वर में मनुष्य के मरणोत्तर अस्तित्व को कोई मानता है, कोई नहीं मानता, आपके उपदेश से इस संशयात्मक रहस्य को जानना चाहता हूँ" इत्यादि में मोक्ष के स्वरूप विषयक प्रश्न द्वारा प्राप्तव्य, प्रापक और उसके उपायरूप कर्म-संपादित उपासना के स्वरूप की जिज्ञासा की गई है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
-तृतीयेन वरेण मोक्षस्वरूपप्रश्नद्वारेणोपेयस्वरूपमुपेतृस्वरूपमुपायभूतकर्मानुगृहीतोपासनस्वरूपं च पृष्टम् – येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके।
+तृतीयेन वरेण मोक्षस्वरूपप्रश्नद्वारेणोपेयस्वरूपमुपेतृस्वरूपमुपायभूतकर्मानुगृहीतोपासनस्वरूपं च पृष्टम् – येयं प्रेते विचिकित्सा मनुष्येऽस्तीत्येके नायमस्तीति चैके।  
+एतद्विद्यामनुशिष्टस्त्वयाऽहं वराणामेष वरस्तृतीयः (कठ.१.१.२०) इति।
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -3829,51 +3941,46 @@ As his third boon he, in the form of a question referring to final release, actu
 अस्मिन् प्रकरणे " नचिकेतो मरणं माऽनुप्राक्षी " रिति मरण-शब्दश्चरमशरीर-वियोग-परः, उक्त-हेतोर् एव "पञ्चविंशति-तत्त्व-ज्ञःपरमात्मा भवेन्मृतः।  
 स मुक्तस् तत्त्व-सन्तानात् परेण समतां व्रजेत् " इति परमात्म-साम्यापन्ने मुक्ते ऽमृतशब्दस्य कपिलासुरि-संवादे प्रयुक्तत्वात्,
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following passage, namely, "After a man (finally) departs from this world, there is this doubt; some say that he is, while others say he is not.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> एतद् विद्याम् अनुशिष्टस् त्वया ऽहं वराणाम् एष वरस्तृतीयः (कठ.१.१.२०) इति।
+एवं मोक्षे पृष्टे तद्-उपदेश-योग्यतां परीक्ष्योपदिदेश – 
+
+> तं दुर्दर्शं गूढम् अनुप्रविष्टं  
+गुहाहितं गह्वरे-ष्ठं पुराणम्॥  
+अध्यात्म-योगाधिगमेन देवं  
+मत्वा धीरो हर्ष-शोकौ जहाति (कठ.१.२.१२) 
+
+इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-एतद्विद्यामनुशिष्टस्त्वयाऽहं वराणामेष वरस्तृतीयः (कठ.१.१.२०) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As taught by you, let me know this. Among the boons, this is the third boon." (Kaṭh. Up. I. 20)—after introducing the question in relation to the essential nature of final release, the third boon is asked in reference to the essential nature of the object of attainment, to the essential nature of the attainer, and to the essential nature of the worship which, as helped on by ritualistic works, forms the means of attainment (thereof).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तीसरे वर में मनुष्य के मरणोत्तर अस्तित्व को कोई मानता है, कोई नहीं मानता, आपके उपदेश से इस संशयात्मक रहस्य को जानना चाहता हूँ" इत्यादि में मोक्ष के स्वरूप विषयक प्रश्न द्वारा प्राप्तव्य, प्रापक और उसके उपायरूप कर्म-संपादित उपासना के स्वरूप की जिज्ञासा की गई है।
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एवं मोक्षे पृष्टे तद्-उपदेश-योग्यतां परीक्ष्योपदिदेश – तं दुर्दर्शं गूढम् अनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम्॥
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 Yama, having tested Naciketas' fitness to receive the desired instruction, thereupon begins to teach him. 'The Ancient who is difficult to be seen, who has entered into the dark, who is hidden in the cave, who dwells in the abyss;
+having known him as God, by means of meditation on his Self, the wise one leaves joy and sorrow behind.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Having been thus questioned on final release, he (i.e., Yama or god of death) examined his fitness to receive the teaching relating thereunto and then taught him thus: "By means of that self-knowledge which is derived from yogic self-concentration, the wise man comes to know that God, who is difficult to be seen and is hidden, who has entered into all beings and is placed within the 'cave' (of the heart), who exists in the inmost recesses (of all beings as the Internal Controller of their souls) and is ancient;
+and then he gives up pleasure and pain." (Kaṭh. Up. II. 12).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मोक्ष विषयक प्रश्न के उपरान्त, नचिकेता की उपदेश ग्राहिका शक्ति की परीक्षा करके यमराज उपदेश देते हैं — "धीर पुरुष दुर्दर्श, गूढ़, सर्वान्तर्यामी, गुहावस्थित, हृदयकन्दरस्थ, पुराण पुरुषोत्तम देव का अध्यात्म बल से दर्शन करके सुख दुःख से छूटते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-एवं मोक्षे पृष्टे तदुपदेशयोग्यतां परीक्ष्योपदिदेश – तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम्॥
+एवं मोक्षे पृष्टे तदुपदेशयोग्यतां परीक्ष्योपदिदेश – तं दुर्दर्शं गूढमनुप्रविष्टं गुहाहितं गह्वरेष्ठं पुराणम्॥  
+अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति (कठ.१.२.१२) इति।
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
@@ -3887,56 +3994,53 @@ Yama, having tested Naciketas' fitness to receive the desired instruction, there
 इत्यादि-वाक्यस्य जीव-मात्र-प्रश्न-परत्वे  
 परमात्म-विषयतया प्रतिवचनवैघट्यं स्याद् इत्य् अभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Having been thus questioned on final release, he (i.e., Yama or god of death) examined his fitness to receive the teaching relating thereunto and then taught him thus: "By means of that self-knowledge which is derived from yogic self-concentration, the wise man comes to know that God, who is difficult to be seen and is hidden, who has entered into all beings and is placed within the 'cave' (of the heart), who exists in the inmost recesses (of all beings as the Internal Controller of their souls) and is ancient;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> अध्यात्म-योगाधिगमेन देवं मत्वा धीरो हर्ष-शोकौ जहाति (कठ.१.२.१२) इति।
+तद् एवं सामान्येनोपदिष्टे  
+नचिकेताः प्रीतः सन्  
+"+++(अध्यात्म-योगाधिगमेन)+++ देवं मत्वा" (कठ.१.२.१२) इत्य् उपास्यतया निर्दिष्टस्य प्राप्य-भूतस्य देवस्य  
+"अध्यात्म-योगाधिगमेन" (कठ.१.२.१२) इति वेदितव्यतया निर्दिष्टस्य प्राप्तुः प्रत्यग्-आत्मनश् च  
+"मत्वा धीरो हर्ष-शोकौ जहाति" (कठ.१.२.१२) इति निर्दिष्टस्य ब्रह्मोपासनस्य च स्वरूप-विशोधनाय पुनः पप्रच्छ – 
+
+> अन्यत्र धर्माद् अन्यत्राधर्मात्  
+अन्यत्रास्मात् कृताकृतात्।  
+अन्यत्र भूताद् भव्याच् च  
+यत् तत् पश्यसि तद् वद (कठ.१.२.१४) 
+
+इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Thibaut</summary>
-
-having known him as God, by means of meditation on his Self, the wise one leaves joy and sorrow behind.'
-</details>
-
-<details><summary>मूलम्</summary>
-
-अध्यात्मयोगाधिगमेन देवं मत्वा धीरो हर्षशोकौ जहाति (कठ.१.२.१२) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and then he gives up pleasure and pain." (Kaṭh. Up. II. 12).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मोक्ष विषयक प्रश्न के उपरान्त, नचिकेता की उपदेश ग्राहिका शक्ति की परीक्षा करके यमराज उपदेश देते हैं — "धीर पुरुष दुर्दर्श, गूढ़, सर्वान्तर्यामी, गुहावस्थित, हृदयकन्दरस्थ, पुराण पुरुषोत्तम देव का अध्यात्म बल से दर्शन करके सुख दुःख से छूटते हैं।"
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-तद् एवं सामान्येनौपदिष्टे नचिकेताः प्रीतः सन् देवं मत्वा (कठ.१.२.१२) इत्य् उपास्यतया निर्दिष्टस्य प्राप्य-भूतस्य देवस्य अध्यात्म-योगाधिगमेन (कठ.१.२.१२) इति वेदितव्यतया निर्दिष्टस्य प्राप्तुः प्रत्यग्-आत्मनश् च मत्वा धीरो हर्ष-शोकौ जहाति (कठ.१.२.१२) इति निर्दिष्टस्य ब्रह्मोपासनस्य च स्वरूप-विशोधनाय पुनः पप्रच्छ – अन्यत्र धर्माद् अन्यत्राधर्मात् अन्यत्रास्मात् कृताकृतात्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 Here the clause 'having known the God,' points to the divine Being that is to be meditated upon; the clause 'by means of meditation on his Self points to the attaining agent, i.e. the individual soul as an object of knowledge; and the clause 'having known him the wise ones leave joy and sorrow behind' points to the meditation through which Brahman is to be reached. Naciketas, pleased with the general instruction received, questions again in order to receive clearer information on those three matters, 'What thou seest as different from dharma and different from adharma, as different from that, from that which is done and not done,
+as different from what is past or future, tell me that';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After he was thus taught in general terms, Nachiketas became pleased; and in order further specially to examine the essential nature of the Lord who has been pointed out in the statement—"(He) comes to know (that) God,"—and forms the object of attainment; the essential nature also of the individual self which is the attainer and which has been pointed out in the statement—"By means of that self-knowledge, which is derived from yogic self-concentration" as that which has to be previously known; and the essential nature of the worship which relates to the Brahman and which has been pointed out in the statement—"The wise man comes to know (that God)... and then gives up pleasure and pain,"—(in order specially to examine these three) he again questioned thus: "That which is other than dharma (or the ordinary means) and adharma (or the ordinary ends),
+that which is other than the present, the past and the future, say if thou seest that." (Kaṭh. Up. II. 14). (Note 625)
+
+> **Note 625:** This verse may also be interpreted thus: "That (meditation on God) which is other than dharma and adharma (i.e., the means respectively for pāpa and puṇya), that which is different from this present, the past and the future (i.e., God in whom is included the individual soul), say if thou seest that." Among the verses of Kaṭh. Up. referred to below, the following may be noticed. The (potentially) omniscient one (i.e., the individual self) is neither born, nor dies. It is not (produced) from something, and it did not become something. It is unborn, immortal, eternal (without having an origin) and ancient. It is not killed when the body is killed. If one thinks to kill, considering one to be killer, and if one, being killed, thinks that one is killed, both these do not know (the truth). He is not the killer, nor is he killed (II. 18, 19). "He is subtler than the most subtle and greater than the greatest. He is the soul of this individual self and placed in the cave (of the heart). One who gives up rituals for the satisfaction of selfish desires, sees Him who makes one great, through the grace of (that) Supporter, and becomes free from grief." (II. 20).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे सामान्य सरल उपदेश से संतुष्ट नचिकेता "देवं मत्वा" पद से उपास्य रूप से निर्दिष्ट प्राप्य परमात्मा — "अध्यात्म योगाधिगमेन" पद से वेदितव्य रूप से निर्दिष्ट जीवात्मा — "धीरो हर्ष शोकौ जहाति" पद से निर्दिष्ट ब्रह्मोपासना और स्वरूपगत भाव को समझकर इस तथ्य को विस्तृत रूप से जानने के लिए प्रश्न करता है — "हे यमराज ! धर्म और अधर्म से भिन्न, कार्य और कारण से पृथक्,
+अतीत और अनागत से पृथक् जो कुछ भी आप जानते हैं उसे बतलाइये।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
-तदेवं सामान्येनोपिदष्टे नचिकेताः प्रीतस्सन् देवं मत्वा (कठ.१.२.१२) इत्युपास्यतया निर्दिष्टस्य प्राप्यभूतस्य देवस्य अध्यात्मयोगाधिगमेन (कठ.१.२.१२) इति वेदितव्यतया निर्दिष्टस्य प्राप्तुः प्रत्यगात्मनश्च मत्वा धीरो हर्षशोकौ जहाति (कठ.१.२.१२) इति निर्दिष्टस्य ब्रह्मोपासनस्य च स्वरूपविशोधनाय पुनः पप्रच्छ – अन्यत्रधर्मादन्यत्राधर्मात् अन्यत्रास्मात्कृताकृतात्।
+तदेवं सामान्येनोपिदष्टे नचिकेताः प्रीतस्सन् देवं मत्वा (कठ.१.२.१२) इत्युपास्यतया निर्दिष्टस्य प्राप्यभूतस्य देवस्य अध्यात्मयोगाधिगमेन (कठ.१.२.१२) इति वेदितव्यतया निर्दिष्टस्य प्राप्तुः प्रत्यगात्मनश्च मत्वा धीरो हर्षशोकौ जहाति (कठ.१.२.१२) इति निर्दिष्टस्य ब्रह्मोपासनस्य च स्वरूपविशोधनाय पुनः पप्रच्छ – अन्यत्रधर्मादन्यत्राधर्मात् अन्यत्रास्मात्कृताकृतात्।  
+अन्यत्र भूताद्भव्याच्च यत्तत्पश्यसि तद्वद (कठ.१.२.१४) इति।
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
@@ -3950,72 +4054,55 @@ Here the clause 'having known the God,' points to the divine Being that is to be
 सर्व-साधारणी, तत् कथम् "अन्यत्र धर्मा "दिति मन्त्रेण परमात्म-मात्र-विषय-प्रश्नः?  
 इति शङ्कायां प्रश्नस्य त्रितय-विषयत्वम् अनुभाषण-व्याजेन दर्शयंस्तद्-अनन्तर-मन्त्रस्यापि त्रितय-विषयत्वम् आह -
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After he was thus taught in general terms, Nachiketas became pleased; and in order further specially to examine the essential nature of the Lord who has been pointed out in the statement—"(He) comes to know (that) God,"—and forms the object of attainment; the essential nature also of the individual self which is the attainer and which has been pointed out in the statement—"By means of that self-knowledge, which is derived from yogic self-concentration" as that which has to be previously known; and the essential nature of the worship which relates to the Brahman and which has been pointed out in the statement—"The wise man comes to know (that God)... and then gives up pleasure and pain,"—(in order specially to examine these three) he again questioned thus: "That which is other than dharma (or the ordinary means) and adharma (or the ordinary ends),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे सामान्य सरल उपदेश से संतुष्ट नचिकेता "देवं मत्वा" पद से उपास्य रूप से निर्दिष्ट प्राप्य परमात्मा — "अध्यात्म योगाधिगमेन" पद से वेदितव्य रूप से निर्दिष्ट जीवात्मा — "धीरो हर्ष शोकौ जहाति" पद से निर्दिष्ट ब्रह्मोपासना और स्वरूपगत भाव को समझकर इस तथ्य को विस्तृत रूप से जानने के लिए प्रश्न करता है — "हे यमराज ! धर्म और अधर्म से भिन्न, कार्य और कारण से पृथक्,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> अन्यत्र भूताद् भव्याच् च यत् तत् पश्यसि तद् वद (कठ.१.२.१४) इति।
+एवं सकलेतरातीतानागत-वर्तमान- -साध्य-साधन-साधक-विलक्षणे त्रये पृष्टे  
+प्रथमं प्रणवं प्रशस्य  
+तद्-वाच्यं प्राप्य-स्वरूपं,  
+तद्-अन्तर्गतं च प्राप्तृ-स्वरूपं,  
+वाचक-रूपं चोपायं  
+पुनर् अपि सामान्येन ख्यापयन्  
+प्रणवं तावद् उपदिदेश – 
+
+> सर्वे वेदा यत्-पदम् आमनन्ति  
+तपांसि सर्वाणि च यद् वदन्ति।  
+यद् इच्छन्तो ब्रह्मचर्यं चरन्ति  
+तत् ते पदं सङ्ग्रहेण ब्रवीम्य्  
+ओमित्य् एतत्  
+(कठ.१.२.१५) 
+
+इति।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>Thibaut</summary>
-
-as different from what is past or future, tell me that';
-</details>
-
-<details><summary>मूलम्</summary>
-
-अन्यत्र भूताद्भव्याच्च यत्तत्पश्यसि तद्वद (कठ.१.२.१४) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that which is other than the present, the past and the future, say if thou seest that." (Kaṭh. Up. II. 14). (Note 625)
-
-> **Note 625:** This verse may also be interpreted thus: "That (meditation on God) which is other than dharma and adharma (i.e., the means respectively for pāpa and puṇya), that which is different from this present, the past and the future (i.e., God in whom is included the individual soul), say if thou seest that." Among the verses of Kaṭh. Up. referred to below, the following may be noticed. The (potentially) omniscient one (i.e., the individual self) is neither born, nor dies. It is not (produced) from something, and it did not become something. It is unborn, immortal, eternal (without having an origin) and ancient. It is not killed when the body is killed. If one thinks to kill, considering one to be killer, and if one, being killed, thinks that one is killed, both these do not know (the truth). He is not the killer, nor is he killed (II. 18, 19). "He is subtler than the most subtle and greater than the greatest. He is the soul of this individual self and placed in the cave (of the heart). One who gives up rituals for the satisfaction of selfish desires, sees Him who makes one great, through the grace of (that) Supporter, and becomes free from grief." (II. 20).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अतीत और अनागत से पृथक् जो कुछ भी आप जानते हैं उसे बतलाइये।"
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
-एवं सकलेतरातीतानागत-वर्तमान-साध्य-साधन-साधक-विलक्षणे त्रये पृष्टे प्रथमं प्रणवं प्रशस्य तद्-वाच्यं प्राप्य-स्वरूपं,  
-तद्-अन्तर्गतं च प्राप्तृस्वरूपं वाचक-रूपं चोपायं पुनर् अपि सामान्येन ख्यापयन् प्रणवं तावद् उपदिदेश – सर्वे वेदा यत्-पदम् आमनन्ति तपांसि सर्वाणि च यद् वदन्ति।  
-यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्य् एतत् (कठ.१.२.१५) इति।  
-एवम् उपदिश्य पुनर् अपि प्रणवं प्रशस्य प्रथमं तावत् प्राप्तुः प्रत्यगात्मनः स्वरूपम् आह – न जायते म्रियते वा विपश्चित् (कठ.१.२.१८) इत्यादिना।  
-प्राप्यस्य परस्य ब्रह्मणो विष्णोस् स्वरूपम् अणोर् अणीयान् (कठ.१.२.२०) इत्यादिना क इत्था वेद यत्र सः (कठ.१.२.२५) इत्य् अन्तेनोपदिशन्मध्ये नायम् आत्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन (कठ.१.२.२३) इत्यादिनोपाय-भूतस्योपासनस्य भक्ति-रूपतामप्याह।  
-ऋतं पिबन्तौ (कठ.१.३.१) इति चोपास्यस्योपासकेन सहावस्थानात् सूपासताम् उक्त्वा आत्मानं रथिनं विद्धि (कठ.१.३.३) इत्यादिना दुर्गं पथः तत् कवयो वदन्ति (कठ.१.३.१४) इत्य् अन्तेनोपासन-प्रकारमुपासीनस्य च वैष्णव-परम-पद-प्राप्तिम् अभिधाय अशब्दमस्पर्शम् (कठ.१.३.१५) इत्यादिनोपसंहृतम्।
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
-a question referring to three things, viz. an object to be effected, a means to effect it, and an effecting agent – each of which is to be different from anything else past, present, or future [^fn_31]. Yama thereupon at first instructs him as to the Praṇava, 'That word which all the Vedas record, which all penances proclaim, desiring which men become religious students; that word I tell thee briefly – it is Om' – an instruction which implies praise of the Praṇava, and in a general way sets forth that which the Praṇava expresses, e.g. the nature of the object to be reached, the nature of the person reaching it, and the means for reaching it, such means here consisting in the word 'Om,' which denotes the object to be reached [^fn_32]. He then continues to glorify the Praṇava (I, 2, 16-17), and thereupon gives special information in the first place about the nature of the attaining subject, i.e. the individual soul, 'The knowing Self is not born, it dies not,' &c. Next he teaches Naciketas as to the true nature of the object to be attained, viz. the highest Brahman or Vishṇu, in the section beginning 'The Self smaller than small,' and ending 'Who then knows where he is?' (I, 2, 20-25). Part of this section, viz. 'That Self cannot be gained by the Veda,' &c., at the same time teaches that the meditation through which Brahman is attained is of the nature of devotion (bhakti). Next the śloka I, 3, 1 'There are the two drinking their reward' shows that, as the object of devout meditation and the devotee abide together, meditation is easily performed. Then the section beginning 'Know the Self to be him who drives in the chariot,' and ending 'the wise say the path is hard' (I, 3, 3-14), teaches the true mode of meditation, and how the devotee reaches the highest abode of Vishṇu; and then there is a final reference to the object to be reached in I, 3, 15, 'That which is without sound, without touch,' &c.
+a question referring to three things, viz. an object to be effected, a means to effect it, and an effecting agent – each of which is to be different from anything else past, present, or future [^fn_31]. Yama thereupon at first instructs him as to the Praṇava, 'That word which all the Vedas record, which all penances proclaim, desiring which men become religious students; that word I tell thee briefly – it is Om' – an instruction which implies praise of the Praṇava, and in a general way sets forth that which the Praṇava expresses, e.g. the nature of the object to be reached, the nature of the person reaching it, and the means for reaching it, such means here consisting in the word 'Om,' which denotes the object to be reached [^fn_32].
 
 [^fn_31]: 362:1 The commentary proposes different ways of finding those three objects of enquiry in the words of Naciketas. According to the first explanation, 'that which is different from dharma' is a means differing from all ordinary means; 'adharma' 'not-dharma' is what is not a means, but the result to be reached: hence 'that which is different from adharma' is a result differing from all ordinary results. 'What is different from that' is an agent different from 'that'; i.e. an ordinary agent, and so on. (Śru. Prakāś. p. 1226.)
 
 [^fn_32]: 362:2 The syllable 'Om,' which denotes Brahman, is a means towards meditation (Brahman being meditated upon under this form), and thus indirectly a means towards reaching Brahman.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, when questioned about these three things which are altogether different from all other ends, from all other means and from all other agents either in the past or in the future or in the present, then (in the way of reply), the syllable Oṁ is first praised and what is denoted by it, the essential nature of the object of enjoyment; and what is included in it, the essential nature of the attainer; and what forms the means of attainment, namely, its own vocal form as a word (Oṁ)—all these were again explained in general terms. Thus it is the syllable Oṁ that is taught in the passage: "That end which all the Vedas declare, which all penances proclaim, and desiring which celibacy is observed, that I shall briefly tell you. It is the syllable Oṁ." (Kaṭh. Up. II. 15).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नचिकेता द्वारा इस प्रकार अतीत अनागत और वर्तमान तथा साध्य, साधक और साधन से विलक्षण तत्त्व की जिज्ञासा करने पर, यमराज ने जिज्ञासा की प्रशंसा करते हुए, उपासना लभ्य प्रणव के वाच्यार्थ प्राप्य स्वरूप, प्राप्ति के उपायरूप ब्रह्मवाचक प्रणवस्वरूप का प्रकाश करने के लिए, प्रणवरहस्य का विवेचन किया — "सारे वेद जिस पद का बार-बार प्रतिपादन करते हैं, संपूर्ण तप जिस पद को दिखलाते हैं, जिसको चाहने वाले ब्रह्मचर्य का पालन करते हैं, वह पद तुम्हें संक्षेप में बतलाता हूँ वह ओम् ही है।"
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
-एवं सकलेतरातीतानागत–वर्तमानसाध्यसाधनसाधकविलक्षणे त्रये पृष्टे प्रथमं प्रणवं प्रशस्य तद्वाच्यं प्राप्यस्वरूपं, तदन्तर्गतं च प्राप्तृस्वरूपं वाचकरूपं चोपायं पुनरपि सामान्येन ख्यापयन्प्रणवं तावदुपदिदेश – सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति। यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत् (कठ.१.२.१५) इति। एवमुपदिश्य पुनरपि प्रणवं प्रशस्य प्रथमं तावत्प्राप्तुः प्रत्यगात्मनस्स्वरूपमाह – न जायते म्रियते वा विपश्चित् (कठ.१.२.१८) इत्यादिना। प्राप्यस्य परस्य ब्रह्मणो विष्णोस्स्वरूपम् अणोरणीयान् (कठ.१.२.२०) इत्यादिना क इत्था वेद यत्र सः (कठ.१.२.२५) इत्यन्तेनोपदिशन्मध्ये नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन (कठ.१.२.२३) इत्यादिनोपायभूतस्योपासनस्य भक्तिरूपतामप्याह। ऋतं पिबन्तौ (कठ.१.३.१) इति चोपास्यस्योपासकेन सहावस्थानात्सूपासतामुक्त्वा आत्मानं रथिनं विद्धि (कठ.१.३.३) इत्यादिना दुर्गं पथस्तत्कवयो वदन्ति (कठ.१.३.१४) इत्यन्तेनोपासनप्रकारमुपासीनस्य च वैष्णवपरमपदप्राप्तिमभिधाय अशब्दमस्पर्शम् (कठ.१.३.१५) इत्यादिनोपसंहृतम्।
+एवं सकलेतरातीतानागत–वर्तमानसाध्यसाधनसाधकविलक्षणे त्रये पृष्टे प्रथमं प्रणवं प्रशस्य तद्वाच्यं प्राप्यस्वरूपं, तदन्तर्गतं च प्राप्तृस्वरूपं वाचकरूपं चोपायं पुनरपि सामान्येन ख्यापयन्प्रणवं तावदुपदिदेश – सर्वे वेदा यत्पदमामनन्ति तपांसि सर्वाणि च यद्वदन्ति। यदिच्छन्तो ब्रह्मचर्यं चरन्ति तत्ते पदं सङ्ग्रहेण ब्रवीम्योमित्येतत् (कठ.१.२.१५) इति।
 </details>
 
 <details><summary>श्रुत-प्रदीपिका</summary>
@@ -4053,7 +4140,7 @@ a question referring to three things, viz. an object to be effected, a means to 
 इत्यनेन काल-परिच्छिन्नार्थ-विलक्षणं वस्तु  
 पृष्टं स्यात्, ततश् च धर्माधर्म-वैलक्षण्य-प्रश्नो विफल एव,  
 धर्माधर्मयोर् अपि कालपरिच्छिन्नवस्त्व्-अन्तर्गतत्वात् अतः इतरोपायोपेयोपेतृ-विलक्षण–त्रय-प्रश्न-परत्वम् उपपन्नम्।  
-प्रणवं प्रशस्येति - "सर्वे वेदा " इत्यादि-पाद-त्रयोक्त–पर-ब्रह्म-प्रतिपादकतया प्रशस्येत्यर्थः।  
+प्रणवं प्रशस्येति - "सर्वे वेदा" इत्य्-आदि-पाद-त्रयोक्त–पर-ब्रह्म-प्रतिपादकतया प्रशस्येत्यर्थः।  
 > "तत्ते पदं सङ्ग्रहेण ब्रवीम्य् ओम् इति " इति प्रणवेन ब्रह्म-प्रतिपादनं ह्युच्यते।
 **प्राप्य-स्वरूपम्** इति – पद-शब्दः पद्यत इति व्युत्पत्त्या प्राप्यवाचीति भावः।  
 तद्-अन्तर्गतम्- प्रणववाच्यान्तर्गतम्, प्रणववाच्य  
@@ -4068,13 +4155,62 @@ a question referring to three things, viz. an object to be effected, a means to 
 तत् कथं त्रितय-ख्यापने तात्पर्यम्? कथं ब्रह्मणो जिज्ञास्यत्वे प्रतिज्ञाते तद् अनुबन्धिनां जिज्ञास्यत्व-सिद्धिः? तद् उपयुक्तत्वाद् उत्तरत्र निरूप्यमाणत्वाच् च अर्थतः प्रतिज्ञातत्व-सिद्धेर् इति चेत्;  
 इहापि ब्रह्म-वेदनोपयोगित्वाद् उत्तरत्र प्रतिपाद्यमानत्वाच् च, उपायोपेत्रोरपि प्रतिपाद्यत्वम्।  
 न केवलम् उपायादि-मात्रात्, किन्तु पद-शब्द-वाच्यान्तर्भावश् च दर्शितः।
+</details>
+</details>
 
-एतद्धयेवाक्षरं ब्रह्मेत्यादि-वाक्याभिप्रायेणाह - पुनर् अपि प्रणवं प्रशस्येति।
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-> "न जायते म्रियते वा विपश्चित् " इत्यादि-मन्त्र-द्वयस्य परमात्म-परत्वानुपपत्तिं मन्वान आह – **प्राप्तुः प्रत्यगात्मन** इति।
-का पुनर् अनुपपत्तिः? उच्यते;  
+एवम् उपदिश्य  
+पुनर् अपि प्रणवं प्रशस्य  
+प्रथमं तावत् प्राप्तुः प्रत्यगात्मनः स्वरूपम् आह –  
+
+> न जायते म्रियते वा विपश्चित् (कठ.१.२.१८) 
+
+इत्यादिना।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+He then continues to glorify the Praṇava (I, 2, 16-17), and thereupon gives special information in the first place about the nature of the attaining subject, i.e. the individual soul, 'The knowing Self is not born, it dies not,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After teaching him thus, and after praising the praṇava (or the mystic syllable Oṁ), again, the essential nature of the individual self who is the attainer, is however given (as a matter of course) in the passage beginning with: "The (potentially) omniscient one (i.e., the individual self) is neither born, nor dies." (Kaṭh. Up. II. 18).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा उपदेश देकर पुनः प्रणव की प्रशंसा करते हुए, सर्व प्रथम साधक जीवात्मा के स्वरूप को "विद्वान् का न जन्म होता है न मरता है" इत्यादि से,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवमुपदिश्य पुनरपि प्रणवं प्रशस्य प्रथमं तावत्प्राप्तुः प्रत्यगात्मनस्स्वरूपमाह – न जायते म्रियते वा विपश्चित् (कठ.१.२.१८) इत्यादिना।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+एतद् ध्य् एवाक्षरं ब्रह्मेत्यादि-वाक्याभिप्रायेणाह - पुनर् अपि प्रणवं प्रशस्येति।
+
+> "न जायते म्रियते वा विपश्चित् " 
+
+इत्यादि-मन्त्र-द्वयस्य परमात्म-परत्वानुपपत्तिं मन्वान आह – **प्राप्तुः प्रत्यगात्मन** इति।  
+
+> का पुनर् अनुपपत्तिः? 
+
+उच्यते;  
 इदं मन्त्र-द्वयं तावद् एक-विषयम्,  
-"न हन्यते हन्यमाने शरीरे " इत्य् एतद् विवरण-रूपत्वात् द्वितीयमन्त्रस्य हन्ता चेद् इति मन्त्रश् च जीव-विषय एव,  
+
+> "न हन्यते हन्यमाने शरीरे " 
+
+इत्य्-एतद्-विवरण-रूपत्वात्  
+द्वितीयमन्त्रस्य "हन्ता चेद्" इति मन्त्रश् च जीव-विषय एव,  
 लोकस्य परमात्मनि हन्तृ-हन्तव्य-भाव-प्रतिपत्त्य्-अभावात् तत्-प्रतिषेधानुपपत्तेः।  
 परमात्मा हि प्रत्यक्षागोचरः,  
 कथं तस्मिन् वध्यतादिप्रतिपत्तिः? "अहमेनं हन्मि अयं मां हन्तुमागच्छती "ति वध्य-घातुक-भावाभिमानो हि जीव-विषय एव देहिनां भवति।  
@@ -4087,78 +4223,121 @@ a question referring to three things, viz. an object to be effected, a means to 
 परमात्मनि वध्य-घातुक-भ्रान्तिः न कस्यचिद् अप्य् अस्ति।  
 अतो ऽनुवाद-निषेधावनुपपन्नौ; न जायत इति मन्त्रश् च तेनैकार्थः,  
 अतो मन्त्र-द्वयम् अपि जीव-विषयम्।
-
-"अणोरणीया "नित्यादेरर्थमाह- प्राप्यस्येति।
-
-> "न जायते म्रियते " इत्यादिना "अणोर् अणीया "नित्यादिना च जीव-परयोः स्वरूपे कथिते " ऋतं पिबन्तौ इति मन्त्रेण तयोः प्रतिपादन-वैयर्थ्य-शङ्कापरिहारायाह - सूपासतामुक्तवेति।
-एतद् वाक्यस्योपादानं पर-कृत-व्याख्यान-निरास-फलकतयेति वक्ष्यामः।  
-**उपसंहृतम्** इति – प्रकृतोपसंहारस्यापेक्षितत्वात् अर्थान्तर-परत्वस्यासङ्गतत्वाच् चेति भावः।
+</details>
 </details>
 
-<details><summary>Ranga-Varadau</summary>
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-Accordingly, when questioned about these three things which are altogether different from all other ends, from all other means and from all other agents either in the past or in the future or in the present, then (in the way of reply), the syllable Oṁ is first praised and what is denoted by it, the essential nature of the object of enjoyment; and what is included in it, the essential nature of the attainer; and what forms the means of attainment, namely, its own vocal form as a word (Oṁ)—all these were again explained in general terms. Thus it is the syllable Oṁ that is taught in the passage: "That end which all the Vedas declare, which all penances proclaim, and desiring which celibacy is observed, that I shall briefly tell you. It is the syllable Oṁ." (Kaṭh. Up. II. 15). After teaching him thus, and after praising the praṇava (or the mystic syllable Oṁ), again, the essential nature of the individual self who is the attainer, is however given (as a matter of course) in the passage beginning with: "The (potentially) omniscient one (i.e., the individual self) is neither born, nor dies." (Kaṭh. Up. II. 18).
+प्राप्यस्य परस्य ब्रह्मणो विष्णोस् स्वरूपम् अणोर् अणीयान् (कठ.१.२.२०) इत्यादिना क इत्था वेद यत्र सः (कठ.१.२.२५) इत्य् अन्तेनोपदिशन्मध्ये नायम् आत्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन (कठ.१.२.२३) इत्यादिनोपाय-भूतस्योपासनस्य भक्ति-रूपतामप्याह।
+</details>
 
-The essential nature of Viṣṇu who is the object of attainment and forms the Highest Brahman is taught in the passage beginning with: "He is smaller than the smallest", and ending with "Who can definitely know how He is?" (Kaṭh. Up. II. 20–25): in the middle, in the passage beginning with "This Self is not reached either by reflection, or by steady meditation, or by largely hearing the scripture" (Kaṭh. Up. II. 23), it is further stated that worship which forms the means of attainment possesses the character of loving devotion. In the passage beginning with: "There are the two that drink in (i.e., enjoy) the reward of works," (Kaṭh. Up. III. 1), it is taught that, owing to the object of worship being mentioned as existing in the same place with the worshipper, worship is easy to perform; then in the passage beginning with "Know the self to be the rider in the chariot," and ending with, "The wise say that the path (to the Self) is hard" (Kaṭh. Up. III. 3–14)—the methods of performing worship are declared, (and it is also declared that) the worshipper attains unto the highest abode of Viṣṇu; and finally, it (viz., the context here) is concluded with the passage: "That One is characterised neither by sound nor by touch." (Kaṭh. Up. III. 15).
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+Next he teaches Naciketas as to the true nature of the object to be attained, viz. the highest Brahman or Vishṇu, in the section beginning 'The Self smaller than small,' and ending 'Who then knows where he is?' (I, 2, 20-25). Part of this section, viz. 'That Self cannot be gained by the Veda,' &c., at the same time teaches that the meditation through which Brahman is attained is of the nature of devotion (bhakti).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The essential nature of Viṣṇu who is the object of attainment and forms the Highest Brahman is taught in the passage beginning with: "He is smaller than the smallest", and ending with "Who can definitely know how He is?" (Kaṭh. Up. II. 20–25): in the middle, in the passage beginning with "This Self is not reached either by reflection, or by steady meditation, or by largely hearing the scripture" (Kaṭh. Up. II. 23), it is further stated that worship which forms the means of attainment possesses the character of loving devotion.
 </details>
 
 <details><summary>ललित-कृष्णः</summary>
 
-नचिकेता द्वारा इस प्रकार अतीत अनागत और वर्तमान तथा साध्य, साधक और साधन से विलक्षण तत्त्व की जिज्ञासा करने पर, यमराज ने जिज्ञासा की प्रशंसा करते हुए, उपासना लभ्य प्रणव के वाच्यार्थ प्राप्य स्वरूप, प्राप्ति के उपायरूप ब्रह्मवाचक प्रणवस्वरूप का प्रकाश करने के लिए, प्रणवरहस्य का विवेचन किया — "सारे वेद जिस पद का बार-बार प्रतिपादन करते हैं, संपूर्ण तप जिस पद को दिखलाते हैं, जिसको चाहने वाले ब्रह्मचर्य का पालन करते हैं, वह पद तुम्हें संक्षेप में बतलाता हूँ वह ओम् ही है।" ऐसा उपदेश देकर पुनः प्रणव की प्रशंसा करते हुए, सर्व प्रथम साधक जीवात्मा के स्वरूप को "विद्वान् का न जन्म होता है न मरता है" इत्यादि से, तथा प्राप्य परब्रह्म विष्णु के स्वरूप को "अणु से भी अणु" इत्यादि से लेकर — "वह ऐसा कहाँ स्थित है इसे कौन जाने" इत्यादि तक बतलाते हुए मध्य में "यह परमात्मा, प्रवचन, मेधा और शास्त्राभ्यास से लभ्य नहीं है" इत्यादि वाक्य से ब्रह्म प्राप्ति की उपाय रूप उपासना की भक्तिरूपता का प्रतिपादन करते हैं। "दोनों ही भोक्ता हैं" इत्यादि वाक्य में उपास्य और उपासक की एकत्र स्थिति दिखलाई गई है, इसलिए उपासना करना सरल है, इस रहस्य की ओर लक्ष्य करते हुए "आत्मा को रथी जानो" इत्यादि से लेकर "ज्ञानी उसे दुर्गम पथ बतलाते हैं" इस अंतिम वाक्य तक उपासना के विशेष प्रकार तथा उपासीन की पर वैष्णव पद की प्राप्ति बतलाकर "वह अशब्द और अस्पर्श है" इत्यादि से प्रसंग का उपसंहार करते हैं।
+तथा प्राप्य परब्रह्म विष्णु के स्वरूप को "अणु से भी अणु" इत्यादि से लेकर — "वह ऐसा कहाँ स्थित है इसे कौन जाने" इत्यादि तक बतलाते हुए मध्य में "यह परमात्मा, प्रवचन, मेधा और शास्त्राभ्यास से लभ्य नहीं है" इत्यादि वाक्य से ब्रह्म प्राप्ति की उपाय रूप उपासना की भक्तिरूपता का प्रतिपादन करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राप्यस्य परस्य ब्रह्मणो विष्णोस्स्वरूपम् अणोरणीयान् (कठ.१.२.२०) इत्यादिना क इत्था वेद यत्र सः (कठ.१.२.२५) इत्यन्तेनोपदिशन्मध्ये नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन (कठ.१.२.२३) इत्यादिनोपायभूतस्योपासनस्य भक्तिरूपतामप्याह।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+"अणोरणीया "नित्यादेरर्थमाह- प्राप्यस्येति।
+</details>
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ऋतं पिबन्तौ (कठ.१.३.१) इति चोपास्यस्योपासकेन सहावस्थानात् सूपासताम् उक्त्वा आत्मानं रथिनं विद्धि (कठ.१.३.३) इत्यादिना दुर्गं पथः तत् कवयो वदन्ति (कठ.१.३.१४) इत्य् अन्तेनोपासन-प्रकारमुपासीनस्य च वैष्णव-परम-पद-प्राप्तिम् अभिधाय अशब्दमस्पर्शम् (कठ.१.३.१५) इत्यादिनोपसंहृतम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>Thibaut</summary>
+
+Next the śloka I, 3, 1 'There are the two drinking their reward' shows that, as the object of devout meditation and the devotee abide together, meditation is easily performed. Then the section beginning 'Know the Self to be him who drives in the chariot,' and ending 'the wise say the path is hard' (I, 3, 3-14), teaches the true mode of meditation, and how the devotee reaches the highest abode of Vishṇu; and then there is a final reference to the object to be reached in I, 3, 15, 'That which is without sound, without touch,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with: "There are the two that drink in (i.e., enjoy) the reward of works," (Kaṭh. Up. III. 1), it is taught that, owing to the object of worship being mentioned as existing in the same place with the worshipper, worship is easy to perform; then in the passage beginning with "Know the self to be the rider in the chariot," and ending with, "The wise say that the path (to the Self) is hard" (Kaṭh. Up. III. 3–14)—the methods of performing worship are declared, (and it is also declared that) the worshipper attains unto the highest abode of Viṣṇu; and finally, it (viz., the context here) is concluded with the passage: "That One is characterised neither by sound nor by touch." (Kaṭh. Up. III. 15).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"दोनों ही भोक्ता हैं" इत्यादि वाक्य में उपास्य और उपासक की एकत्र स्थिति दिखलाई गई है, इसलिए उपासना करना सरल है, इस रहस्य की ओर लक्ष्य करते हुए "आत्मा को रथी जानो" इत्यादि से लेकर "ज्ञानी उसे दुर्गम पथ बतलाते हैं" इस अंतिम वाक्य तक उपासना के विशेष प्रकार तथा उपासीन की पर वैष्णव पद की प्राप्ति बतलाकर "वह अशब्द और अस्पर्श है" इत्यादि से प्रसंग का उपसंहार करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ऋतं पिबन्तौ (कठ.१.३.१) इति चोपास्यस्योपासकेन सहावस्थानात्सूपासतामुक्त्वा आत्मानं रथिनं विद्धि (कठ.१.३.३) इत्यादिना दुर्गं पथस्तत्कवयो वदन्ति (कठ.१.३.१४) इत्यन्तेनोपासनप्रकारमुपासीनस्य च वैष्णवपरमपदप्राप्तिमभिधाय अशब्दमस्पर्शम् (कठ.१.३.१५) इत्यादिनोपसंहृतम्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+> "न जायते म्रियते " इत्यादिना "अणोर् अणीया "नित्यादिना च जीव-परयोः स्वरूपे कथिते " ऋतं पिबन्तौ इति मन्त्रेण तयोः प्रतिपादन-वैयर्थ्य-शङ्कापरिहारायाह - सूपासतामुक्तवेति।
+एतद् वाक्यस्योपादानं पर-कृत-व्याख्यान-निरास-फलकतयेति वक्ष्यामः।  
+**उपसंहृतम्** इति – प्रकृतोपसंहारस्यापेक्षितत्वात् अर्थान्तर-परत्वस्यासङ्गतत्वाच् चेति भावः।
 </details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् त्रयाणाम् एवात्र ज्ञेयत्वेनोपन्यासः प्रश्नश् च;
-</details>
-
-<details><summary>सर्वाष् टीकाः</summary>
-
-<details><summary>Thibaut</summary>
-
-It thus appears that there are references and questions regarding those three matters only;
-</details>
-
-<details><summary>मूलम्</summary>
-
-अतस्त्रयाणामेवात्र ज्ञेयत्वेनोपन्यासः प्रश्नश्च;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-सूत्रार्थं निगमयति - अतस् त्रयाणाम् इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore it is only those three things which are expounded and questioned about as things that have to be known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस विवेचन से ज्ञात होता है कि इसमें उपास्य, उपासक और उपासना की ही उक्त प्रसंग में जिज्ञासा की गई है,
-</details>
-</details>
-
-<details open><summary>विश्वास-प्रस्तुतिः</summary>
-
 तस्मान् नेह तान्त्रिकस्याव्यक्तस्य ग्रहणम्॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
+It thus appears that there are references and questions regarding those three matters only;
 and hence the 'Un-evolved' cannot mean the Pradhāna of the Sānkhyas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore it is only those three things which are expounded and questioned about as things that have to be known.
+Accordingly, what is to be understood (by the term 'avyakta') in the context here is not the pradhāna accepted by the followers of the system (of Kapila).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस विवेचन से ज्ञात होता है कि इसमें उपास्य, उपासक और उपासना की ही उक्त प्रसंग में जिज्ञासा की गई है,
+सांख्योक्त अव्यक्त संबंधी कोई प्रश्न नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
+अतस्त्रयाणामेवात्र ज्ञेयत्वेनोपन्यासः प्रश्नश्च;
 तस्मान्नेह तान्त्रिकस्याव्यक्तस्य ग्रहणम्॥
 </details>
 
 <details><summary>श्रुत-प्रकाशिका</summary>
+
+सूत्रार्थं निगमयति - अतस् त्रयाणाम् इति।
 
 सूत्रार्थं परम-प्रकृतार्थेन घटयति - तस्मान्नेहेति।  
 ननु त्रयाणाम् इति पदम् अग्नि-जीव-परमात्म-परं किं न स्यात्? तेषां हि प्रश्नोपन्यासौ दृश्यन्ते " स त्वमग्निं स्वर्ग्यम् अध्येषि मृत्यो प्रब्रूहि " "येयं प्रेते " "अन्यत्र धर्मात् " इति त्रयाणां क्रमेण प्रश्नः "लोकादिमग्निं तम् उवाच तस्मै या इष्टकाः " "हन्त त इदं प्रवक्ष्यामि गृह्यं ब्रह्म सनातनम्।  
@@ -4234,16 +4413,6 @@ and hence the 'Un-evolved' cannot mean the Pradhāna of the Sānkhyas.
 न ह्युपन्यासाः प्रश्नाश् चेत्य् उक्तम् यतो "येयं प्रेत " इति प्रश्नो ऽर्थत्रय-विषयः,  
 अत एवेह प्रशंसाप्रलोभन-विद्याविद्या-विभाग-कथनादिकमञ्जसोपपद्यते, अतो यथोक्त एव सूत्रार्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, what is to be understood (by the term 'avyakta') in the context here is not the pradhāna accepted by the followers of the system (of Kapila).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांख्योक्त अव्यक्त संबंधी कोई प्रश्न नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4253,9 +4422,19 @@ Accordingly, what is to be understood (by the term 'avyakta') in the context her
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 7\. And as in the case of the 'Great.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 7. Mahadvachcha**
+
+Also, as in the case (of the term) 'mahat' (the term 'avyakta' has to be construed otherwise than in the system of Kapila).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4272,13 +4451,6 @@ Accordingly, what is to be understood (by the term 'avyakta') in the context her
 
 **॥ महद्-वच् च॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 7. Mahadvachcha**
-
-Also, as in the case (of the term) 'mahat' (the term 'avyakta' has to be construed otherwise than in the system of Kapila).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4289,9 +4461,22 @@ Also, as in the case (of the term) 'mahat' (the term 'avyakta' has to be constru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of the passage 'Higher than the intellect is the Great Self,' we conclude from the co-ordination of 'the Great' with the Self that what the text means is not the 'Great' principle of the Sankhyas; analogously we conclude that the 'Unevolved,' which is said to be higher than the Self, cannot be the Pradhāna of Kapila's system.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the statement, "The great self is superior to the buddhi (that is, the faculty of intellection)." (Kaṭh. Up. III. 10), it (viz., the 'mahat' meaning 'great') is in the same grammatical equation with the word ātman (or self); hence it does not mean the 'great' material principle (i.e., the mahat or buddhi) which is established in the system (of Kapila). In the manner in which this is so, in that same manner, owing to the fact of its having to be superior to the self, the term 'avyakta' also does not denote that pradhāna, which is established in the system of Kapila. Such is the settled conclusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — "बुद्धि से महान् आत्मा श्रेष्ठ है" इस वाक्य में आत्मा शब्द के साथ महान् शब्द का अभेद संबंध होने से, महान् शब्द से सांख्योक्त महत् तत्त्व की उपलब्धि नहीं होती, वैसे ही "आत्मा से अव्यक्त श्रेष्ठ है" इस वाक्यगत अव्यक्त से, सांख्योक्त अव्यक्त को नहीं स्वीकार सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4310,16 +4495,6 @@ In the case of the passage 'Higher than the intellect is the Great Self,' we con
 
 तन्त्र-सिद्ध-महत्-तत्त्वाग्रहणे  
 सूत्राभिप्रेतं हेतुम् आह – **आत्म-शब्द-सामानाधिकरण्याद्** इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the statement, "The great self is superior to the buddhi (that is, the faculty of intellection)." (Kaṭh. Up. III. 10), it (viz., the 'mahat' meaning 'great') is in the same grammatical equation with the word ātman (or self); hence it does not mean the 'great' material principle (i.e., the mahat or buddhi) which is established in the system (of Kapila). In the manner in which this is so, in that same manner, owing to the fact of its having to be superior to the self, the term 'avyakta' also does not denote that pradhāna, which is established in the system of Kapila. Such is the settled conclusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — "बुद्धि से महान् आत्मा श्रेष्ठ है" इस वाक्य में आत्मा शब्द के साथ महान् शब्द का अभेद संबंध होने से, महान् शब्द से सांख्योक्त महत् तत्त्व की उपलब्धि नहीं होती, वैसे ही "आत्मा से अव्यक्त श्रेष्ठ है" इस वाक्यगत अव्यक्त से, सांख्योक्त अव्यक्त को नहीं स्वीकार सकते।
 </details>
 </details>
 

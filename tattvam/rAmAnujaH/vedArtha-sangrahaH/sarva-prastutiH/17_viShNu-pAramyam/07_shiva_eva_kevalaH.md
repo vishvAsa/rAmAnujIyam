@@ -89,6 +89,32 @@ title = "०७ शिव एव केवलः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+So our text declares immediately that this Person may be denoted by siva, for: "the great sovereign Person stirs every being into life. ”[^257_517] And in the manner described all the rest-"there was neither being nor non-being, only the siva was there alone" etc-can be deduced.
+[^257_517]: 517. SvetUp. 3, 12.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By the same argument (as is followed above) in the passage marked (4) (Page 142) "There was no sat nor asat.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Denial of the subtlety and bigness of everything else means that, as this entity is all pervading and all-controlling, there is no entity beside it which is either subtle or big. The clause ‘Other than whom there is none that is subtle or big’ denies the possibility of any entity other than the Purusha being great and so, nothing can be higher than Purusha. This consideration rules out the supposition in question of an entity higher than the Purusha.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इदि दीनि यर्थमु. समस्त वेदसमुदायमु नकुनु प्रकृति [मूलमैनदि] प्रणवमनि [ॐकारमनि] चॆप्पबडि नदि. (अट्टि] प्रणवमुनकु "ॐकारमुनकु] प्रकृति [मूलमु] अकारमु. प्रणवमुयॊक्क परिणाममैन वेदमु - तनकु मूलमैन प्र्रणवमुनंदु लीनमैनदि [लयिंचिनदि]. प्रणवमुनकु मूलमैन अकारमुनकु ऎव्वडु ‘परुडो' (यःपरः] [अनगा ] बोधिंपदगिन यर्थमो, अतडे महेश्वरुडु अनि. समस्त शब्दसमुदायमुनकु मूलमैन
+समुदायमुनकु मूल मैन (मूलकारणमैन] नारायणुडॆव्वडुकलडो, अतडे महेश्वरुडु अनियर्थमु.
+रमु'
+</details>
+
 <details><summary>मूलम्</summary>
 
 उक्तेनैव न्यायेन 

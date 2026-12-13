@@ -196,6 +196,34 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 116. There is a school[^267_604] that contends: we must say that the whole body of language, as appearing in the form of injunction, exegesis and for- mula,[^267_605] is a source of knowledge only in so far as language denotes things to do.
+[^267_604]: 604. The school of the Prabhakaras among the Mimamsakas who maintain a num- ber of views diverging from those of the Bhattas, or followers of Kumārila Bhatta, which have become normative. This discussion of fundamental tenets of the Prabhakaras follows generally the same lines as the one at the end of SBh. 1, 1, 1, but is much more detailed and indispensable for a right understanding of the concise SBh. passages.
+[^267_605]: 605. Resp. vidhi, arthavada and mantra.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Some have only karma bhavana, like most of us mortals. Great seers like Sanaka and Sanandana have only Brahma bhavana. Here ends the section proving that Narayans is both the instru» mental and the material cause of the world. Refutation of the view of the Mimamsakas of the Prabhakara School that we understand the meanings of words only when finding them employed in denoting some action or other: Mimamsakas Note Primacy of karma (The Mimamsakas, who have laid down valuable principles of interpretation in regard to the Vedas, attach great importance to the earlier parts of the Veda, the Karma kanda, which prescribes rituals and sacrifices (yajnas) for the attainment of certain worldly objects and of svarga after death. To them, the Upanishads which form the jnana kanda are of little or no importance, as they do not prescribe the performance of rituals and sacrifices and describe only the nature of Brahman, of the individual self, of matter and of their relations to one another. The rituals and sacrifices described in the Karma kanda, if properly performed, would, of themselves according to them, lead to the attainment of the good things of this world or of apavarga as the case may be. Superfluousness of devas It might appear from the Vedic texts that these rituals and sacrifices are intended to please this god or that. But such words have no validity in regard to the knowledge that they impart. It is doubtful, they say, whether gods really exist; even supposing they exist, they are not necessary at all for man's attaining his desires. The performance of karma by itself will give him, either in this life itself or after death, whatever he desires. apUrva It may be objected that as karma, the performance of a rite or a sacrifice, lasts only for a short time and as no trace of it persists after the performance is over, it cannot yield such benefits as svarga which can only come after death, since there is no connecting link between the karma which has perished and the end that is desired. To meet this objection, the Mimamsakas postulate an entity called apurva which arises in the atma as a result of the perfomance of the respective karma and immediately after its performance is duly completed. This apurva or karya (as it is also called), they maintain, persists through life and even after death and secures the attainment of the desired object either in this world or in svarga. There is no need, according to them, to assume that the gods mentioned in the Vedic texts confer these benefits. Non-vidhi is not true knowledge The Vedas consist of three parts, vidhi, mantra, and arthavada. Vidhi is those texts which lay down certain actions, rites or yajnas as fit to be performed and certain prohibitions as to what we should not do. It is only these texts that, according to Mimamsakas, are valid sources of knowledge. Mantras consist of hymns in verse in praise of the gods describing their attributes and asking for their favour. They [[168]] may be in praise also of the karma prescribed in the vidhi-vakyas or texts prescribing rites or karma. The Mimamsakas do not regard these mantras as giving any valid knowledge. What may be inferred from them about gods or their attributes is absolutely of no value as true knowledge. Arthavadas are invariably in prose and extol the karma laid down in the vidhivakya or the god or gods whose praise is sung in the mantras. These, too, have, according to Mimamsa doctrine, no value as sources of true knowledge. Schools There are two schools of thought among Mimamsakas, namely, the school of Prabhakara or Prabhakaras (the followers of Prahbakara) and the school of Kumarila Bhatta or Bhattas, as they are called.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Another view (concerning the correct interpretation of the Vedas) has been upheld by some thinkers. Their main contention is this: The whole body of the Vedas consisting of injunctions, explanations and hymns must be expounded as conveying ideas as to what is to be done . by way of action.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+356
+वेदार्थ संग्रहः
+
+देवमनुष्यादि संख्यापूरण मॊनर्चिनाडनिकूड स्पष्टपरुपबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद् अपि कैश्चिद् उक्तम्  
@@ -348,6 +376,34 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^267_606] As we cannot understand what is the power of signification of lan- guage unless by the purposeful action taken upon it,[^267_607] and as this purposeful action has its origin in a purposive idea of a thing to do, it follows that the Veda can only bear upon things to do,[^267_608] and language can be no source of knowledge about a thing that is completed.
+[^267_606]: 606. karya; I adopt Lacombe's translation (La doctrine, etc.) "chose à faire" which suggests the dynamism of the peremptory injunction (grammatically expressed by the forms of the imperative, potential, etc.) and at the same time implies the exigen- cies of action in profane life as well.
+[^267_607]: 607. The idea is that we, learning our language in childhood, do not know the meaning of sentences and words before we have seen them enacted; cf. JHA, Prabhakara Mimämsä, pp. 235 ff.; see below.
+[^267_608]: 608. The Veda is the source of all language and contains all language.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+vyutpatti - kAryArthavAda How do we learn at first the meaning (vyutpatti) of words? To this question different philosophers have given different answers. The Prabhakaras affirm that the meanings of words are understood only when they are employed in connection with some action to be performed (karyarthavada). When A says 'Bring the cow' and B brings it after hearing the words of A, C who has listened to A's words and observed B's action in bringing the cow, infers that the word 'cow' used by A must mean the animal brought by B. The Prabhakaras are not content with stating that this is one of the ways in which the meanings of words are learnt, but assert that this is the only way in which the meanings of words could be learnt. According to them, sentences or words which do not denote any action to be performed cannot convey any valid knowledge. Now in the Upanishads, there are many sentences which speak, for instance, of Brahman as being eternal, as being consciousness and as being infinite (satyam, jnanam, anantam.) Do these texts convey any meaning that may be considered as a contribution to valid knowledge in our minds? The Mimamsakas say "No, they do not". These passages do not prescribe any action for performance and are of the nature of arthavadas. Hence, no valid meaning can be derived from them. This contention is called 'vyutpatti abhava vada'. If this view were' accepted, it would follow that the study of the Upanishads is absolutely of no use. Refutation of prAbhAkaras #### Overview In this section, Sri Ramanuja refutes the contention of the Prabhakaras that the meanings of words come to be learned at first only from sentences prescribing action. He shows also that the Upanishads, too, contain vidhivakyas prescribing what ought to be done and that, on this account also, what is said in them has validity. Then, he takes the warfare into the enemy's camp and proves by various arguments that there is no justification for the Mimamsaka's assumption of the existence of [[169]] an apurva or karya which confers the benefits, though the karma or ritual has perished. Though the karma is over, it has served its purpose, Sri Ramanuja says, in pleasing Iswara who, at the appropriate time, rewards the man with the objects of his desire). #### Invalidity of kAryArtha-vAda ##### pUrvapaxa There are some (thinkers) (Prabhakaras) who hold that words (in the Vedas) which consist of vidhi, arthavada, and mantra can be said to convey a meaning only when they denote a thing to be done (karya), because we do not find words conveying any meaning when they are used in connection with anything other than an action (to be performed). All speech, action or (vyavahara) is based on the idea of the action to be performed. Therefore, the sigificance of the Vedas is, in their opinion, concerned only with things to be done and they are not valid sources of knowledge in regard to permanent or established entities (parinishpanna vastu) (like Brahman). ##### Relationship with entities Against this view (of the Prabhakaras), it may be said as follows:- Is it a king's command that the determination of the power of words to signify what they mean is arrived at only by speech stimulating activity (of some form or other)? (There is none such).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is impossible to apprehend the meaning of words except in connection with action. Action springs from the consciousness of something to be accomplished. Therefore words have only the idea of something to be accomplished as their meaning. From this it follows that nothing that is an accomplished reality can be revealed by verbal testimony.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+C
+:: कार्यवाक्यार्थवादुल मतमु - तत्अखंडनमु :: मू॥ यदपिकै श्चिदुक म् - सर्वस्यशब्दजातस्य मू॥यदपिकै म् सर्वस्यशब्दजातस्य विध्यर्थवाद. मंत्ररूपस्य कार्याभिधायित्वेनै वस्त्रामाण्यं वर्णनी. यम् | व्यवहारादन्यत्प्र शब्दस्य बोधकत्त्वशक्त्यवधारणा संभवात् व्यवहारस्यच कार्यबुद्धि मूलत्वात् कार्यरूप एप शब्दार्थः| नपरिनिष्फन्नेवस्तुनि शब्द स्प्रमाणम्|
+अनुवादमु:- कॊंदरिचेनिट्लु चॆप्पबडिनदि. एमन "विधि, अर्थवादमु, मंत्रमु अनु रूपमुतोनुन्न समस्त शब्दसमुदाय मुनकुनु, आदि ‘कार्य'रूपमगुनर्थमुनु बोधिंचुटछेतने प्रामाण्य मु चॆप्पदगियुन्नदि. 'व्यवहारमु' कंटॆ वेरैन विषयमुन शब्द मुनकु‘बोधकत्वशक्ति नि' निश्चयिंचुटकुदरदुकनुक, व्यवहारमनुनदि कार्यज्ञानमुने मूलमुगा चेसिकॊनि युन्नदि कनुक, शब्दमुयॊक्क अर्थमु कार्यरूपमेतप्प, सिद्दिंचियुन्न वस्तुवुनु बोधिंचुटलो शब्दमु प्रमाणमुकादु” अनि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 > व्यवहाराद् अन्यत्र शब्दस्य बोधकत्वशक्त्यवधारणासंभवाद् व्यवहारस्य च कार्यबुद्धिमूलत्वात् कार्यरूप एव शब्दार्थः । 
@@ -384,6 +440,34 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 सब वेदान्तियों को उपर्युक्त पूर्वपक्ष का निराकरण करके  
 ब्रह्मविचार का समर्थन करना अनिवार्य हो जाता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^267_609] -To this we reply: what does this high and mighty command mean that we must understand that language is capable of denoting meanings only and exclusively bearing upon practical activities resulting from the[[P268]] speech of an actuating agency?
+[^267_609]: 609. i.e., does no longer require a conation, an action taken upon it, because it is parinispanna "perfectly complete". As Brahman is by definition and of necessity a perfectly complete entity which is in no state of becoming itself by outside action taken upon it, it would follow that the Veda cannot give significant information about Brahman. [^268_610] It is perfectly easy to understand the denotative power of speech as bearing upon established things too!
+[^268_610]: 610. The Prabhakara view that language (Sabda) has an inherent denoting capa- city, ie, the potency of denoting objects by itself, metaphysically, and not by virtue of a human convention, is not denied by Ramanuja; what he calls into question is the assumed necessity that this denotativeness is only restricted to imperative, etc., sentences enjoining things to be done.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is easy to make one understand the signifying power of a word even in regard to established entities.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+We reply as follows: That the meaning of words must be grasped only in the context of sentences including action is not an absolute rule. It is being insisted upon by the opponent as if it were a royal order. As a matter of fact it is very easy to make out that words have power of denoting existing entities.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- इक्कडनुंडि प्रारंभिंचि भगवद्रामानुजुलु मीमांसकुल मतमुनु खंडिंचुटकुपक्रमिंचुचुन्नारु. मीमांसकु लनुवारुनेदमंदलि कर्मकांड प्रधानमैन भागमुयॊक्क तात्प र्यमुनु निरूपिंचुनट्टि पूर्वमीमांसाशास्त्रमुनु आश्रयिंचिनवारु. ई शास्त्रमुनकु जै मिनिऋषिचे निर्मिंपबडि 'षोडशलक्षणि' यनु पेरुगल पदुनारु अध्यायमुलतोकूडिन पूर्वमीमांसाशास्त्रमुग प्रसिद्द मैन सूत्रमुलु मूलमु. दानिपै शबरस्वामि भाष्यमुनु रचिं चॆनु. ई सूत्रमुल समन्वयमुलोनु, कॊन्नि प्रधानमुलैन सिद्धान्तमुललोनुगल भेदमुनु बट्टि ई शास्त्रमुन बॊट्टुलु, प्राभाकरु लनि रॆंडु पक्षमुलवारु कलरु. कुमारिलभट्टुयॊक्क समन्वय
+
+वेदार्थ संग्रहमु
+357
 </details>
 
 <details><summary>मूलम्</summary>
@@ -423,6 +507,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 शब्दशक्ति जानी जा सकती है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Suppose a person A sends a person B to inform Devadatta that the stick is standing in the inner room.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For example, one (A) is sent by another (B) with instructions given by gestures and the like to say to Devadatta, "The stick is in the room. " A, proceeding to execute the orders goes to Devadatta and uses the words, "The stick is in the room.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Suppose a person tells another person by means of gesture that the latter must tell Devadatta that ‘the staff is to be found in the inner apartment’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+शैलिननुसरिंचिनवारु भाट्टुलुकागा, प्रभाकरमिश्रुनि मतमु ना श्र यिंचिनवारु प्राथाकरुलु. वाक्यार्थनिर्णयविषयमुन वीरिकि मत भेदमुकलदु. भाट्टुलनु अभिहितान्वयवादुलनियु, प्राथाकरुलनु अन्विताभिधानवादुलु अनियु व्यवहरिंतुरु. शंकरभगवत्पादुलु ब्रह्ममीमांसकुनु, जैमिनि प्रोक्तमगु धर्ममीमांसकुनु (कर्ममी मांसकुनु) ऎंतमात्रमु संबंधमुलेदनि ई रॆंडुशास्त्रमुलनु वेरुचेसिरि. ब्रह्ममीमांसकु कर्ममीमांस अक्करलेदनि वारि तात्प र्यमु. इक भगवद्रामानुजुलट्लुकाक 'स्वाध्यायोध्येतव्यः' अनि वेदमंतयु अध्ययनमुचेयवलयुननि चॆप्पबडुटचे कर्म प्रतिपादक वेदभागमुनकु कूड, ब्रह्म प्रतिपादकनुगु नुपनिषद्भाग मुतोपाटु अध्ययनमु, अंगमुलतो वाटि अवगाहनमु अवसर मनियु, अंदुकॊरकु ब्रह्ममीमांसकु मुंदु कर्ममीमांसकूड चेयवलयुननियु, कर्ममीमांस चेसिनवाडुमात्रमे कर्ममुल अल्पास्थिरफलत्वमुनु (अनगा कर्ममुलु अल्पमु, अस्थिरमुनैन स्वर्गादि प्रयोजनमुनु, अभ्युदयमुनु मात्रमे कल्गिंचुनवनि) यॆरिगि, वेदाध्ययन समयमुन अध्ययनमुचेयबडिन युपनि षद्वाक्यमुलवलन ब्रह्मज्ञानमु अनन्तस्थिरफलमु निच्चुनदियनि सामान्यमुग तॆलिसिकॊनि ब्रह्मजिज्ञासयंदु प्रवर्तिंचुननि पेर्कॊ निरि. कनुकने - 'वृत्तात् कर्माधिगमादननरं ब्रह्म विविधिषा' 'मुंदु कर्मविचारमुनु चेसिनतरुवात ब्रह्मजिज्ञानचेयवलयुनु’ अनु वृत्ति कारवचनमुनुबट्टियु, 'संहितमेतच्छारीरकं जै. मिनी येन षोडशलक्षणेन इति शास्त्रिकत्वसिद्धिः' 'ई शारीरकशास्त्रमु (वेदान्त शास्त्रमु) जै मिनिप्रोक्तमगु कर्ममीमांसतो (पदुनारु अध्याय मुलु कल धर्ममीमांसतो) कलसि ऒके शास्त्रमगुचुन्नदि' अनु वचन मुनु बट्टियु - कर्ममीमांसा - ब्रह्ममीमांसलु कलिसि मॊत्त मु कर्ममीमांसा-ब्रह्ममीमांसलु मॊत्तमु 20 अध्यायमुल मीमांसाशास्त्रमनि भगवद्रामानुजुल सिद्धान्तमु.
+358
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रवर्तकवाक्यव्यवहार एव शब्दानाम् अर्थबोधकत्वशक्त्यवधारणं कर्तव्यम् इति किम् इयं राजाज्ञा । 
@@ -445,6 +554,30 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 उसके लिये  
 साधन भी विद्यमान हैं।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+A does not tell him by word of mouth but employs a gesture of the hand.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+A fourth person С who stood by and understood the gesture employed by B like a dumb man may not at first know the meaning of the words employed.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Accordingly the second person proceeds to Devadatta and communicates to51 him the message not by gestures but by actual words.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वमु चॆप्पबडिन मीमांसकुललोनि प्रभाकरमिश्रमतानु यायुलैन प्राथाकरमीमांसकुलु लोकव्यवहारमुनुबट्टि क्रियये कार्यमुगा तॆलियुचुन्नदि कनुक व्यवहारदशलो प्रयोगिंचु पद समुदायरूपमगु वाक्यमुनकु - क्रियात्मकमगु कार्यमे अर्थमु, अनगा क्रियारूपमगु कार्यमे वाक्यार्थमु अनि चॆप्पुदुरु. लोक मुन ऒक व्यक्ति – वेरॊकनितो 'गोवुनु तॆम्मु' अनियन्नप्पुडु—ई वाक्यमुयॊक्क अर्थमु तॆलियनि तटस्थुडगु व्यक्ति- रॆंडववाडुचेसिन चेष्टलनुबट्टि, मॊदटिवाडु पल्किन पदमुल यर्थमुनु तॆलिसिकॊनिये, वाडापनिनि चेयुचुन्नाडनि ऊहिंचि, वानि चेष्टलकुनु - मॊदटिवाडु पल्किन माटलकुनु संबंधमुन्नदनि तॆलिसिकॊनुनु. इट्ले 'गुर्र मुनु तॆम्मु' 'गोवुनु तोड्कॊनिपॊम्मु' इत्यादि वाक्यप्रयोगमुल नु, वाटिनिबट्टि रॆंडववाडु चेसिन चेष्टलनु लॆस्सगा गमनिंचि-आयायि वाक्यमुलकुनु, चेस्टारूपमुलगु क्रियलकुनुगल संबंधमुनुगूड तॆलिसिकॊनि, क्रियलतो अन्वयिंचिन आयायि वस्तुवुलनु अनगा गोवु, गुर्रमु मुन्नगुवाटिनिकूड तॆलिसिकॊनुनु. ईविधमुग क्रिय तो अन्वयिंचिन वस्तुबोधकमुलगु पदमुलकु तप्प केवलवस्तुबोधकमु लगु पदमुलकु अनगा कॊंड, चॆट्टु, पुट्ट इत्यादि सिद्धवस्तुवुलनु बोधिंचुपदमुलकु अर्थमुलेदनि चॆप्पुदुरु. दीनिकि कारणमेमनगा शब्दव्यवहारमनुनदि ऎदुटिवारिकि प्रवृत्तिनो, लेक निवृत्तिनो कलिगिं चुट केतप्प तटस्थबुद्धिनि कलिगिंचुटकुकादु. 'इदिकॊंड' अनि अन्नचो दानिनि विन्न वानिकि प्रवृत्ति गानि, निवृत्ति गानि कलुगदु. कनुक इट्टि.. सिद्धवस्तुवुलनु अनगा क्रियासंबंधमुलेनि केवलवस्तुवुलनु बोधिंचु शब्दमुलकु व्यवहारयोग्यत लेदुकनुक, वाटिकि बोधकत्वमुलेदु. लोकसाम्यमुनुबट्टि वैदिकवाक्यमुललोकूड विधिबोधकमुलैन लिज्, लोट्, तव्यप्रत्ययमुलतो कूडिन शब्दमुलुनु वाटिचे बोधिंपबडिन 'कार्यमु'तो अन्वयिंचि वाक्यमुलुगा नेर्पडिन शब्दमुलके बोधकत्व
+:
 </details>
 
 <details><summary>मूलम्</summary>
@@ -486,6 +619,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 उपर्युक्त बात को जानकर  
 देवदत्त के समीप जाकर कहता है कि  
 अमुक कोठरी में दण्ड है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+If B wants to tell that to Devadatta, he will use spoken language to the effect: "The stick is in the inner room. " Now another per- son Ĉ keeps him company; C knows what that original manual gesture sig- nifies, as a dumb man would, but he had no knowledge before of significative language, nevertheless, he knows now what sense the sentence: "The stick is in the inner room," conveys, as he has witnessed how it was used. What is difficult about this? [^268_611] Similarly the father, mother etc, teach a child by degrees how to speak;
+[^268_611]: 611. It is interesting to remark that R. appears not to have been satisfied with this example: in ŚBh. 1, 1, 1, p. 127 he changed it: prakaranäntarenapi sabdarthasamban- dhava dharanam sušakam/kenacit purusena hastacestädini pitä te sukham asta iti devadat- täya jñāpayeti preșitaḥ kascit tajjnäpane pravṛttah pită te sukham asta iti sabdam pra- yunkte / pārsvastho 'nyo vyäpitsur mükavac cestavišeṣajñas tajjñāpane pravṛttam imam jñātvānugatas tajjñāpanāya prayuktam imam sabdam śrutvāyam sabdas tadarthabuddhi- hetur iti niścinoti käryärtha eva vyutpattir iti nibandho nirnibandhanaḥ: indeed, the Prabhakara might consider the example sadhyavikala. Devadatta on obtaining this infor- mation that the stick is in the inner room might quite conceivably act upon it and retrieve the stick and by his action show the dumb person the meaning of the sentence. In other words, the sentence can be construed as an injunction, so that R. has not really made his point. The SBh, example "your father is keeping well" does not admit of any construction as a karya.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[170]] Notwith- standing this, he observes these words employed by A to signify to Devadatta that the stick is in the room and learns that these words convey this meaning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+A fourth person is witnessing the whole proceeding from the first gesture-communication of the first person to the second person and latter’s discharge of his commission. We have to suppose him to be ignorant of the meaning of the words to start with and he has all along watched the proceeding like a dumb person. He understands the significance of the gestures of the first man and hears the words of the second man addressed to Devadatta. He apprehends that the meaning conveyed through the first person’s gestures is the meaning of the words spoken by the second, ‘The staff is to be found in the inner apartment’. What is the difficulty in understanding the existential import of words here ?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+359
 </details>
 
 <details><summary>मूलम्</summary>
@@ -547,6 +705,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 ऐसा निर्बन्ध करना निर्मूल है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+first they point again and again with their finger at various persons and objects while using the words for them: "That is father, that is mother, uncle, a man, an animal, the moon, a snake. " The child observes that when the same words are used afterwards a certain idea about their objects pre- sents itself to him.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Where is the impossibility here? (In "the stick is in the room", there is no activity enjoined). ##### Pointing and identifying So also, deliberately, it may be learnt by the teaching of others. For example, the child is told again and again by parents and others with words accompanied by fingers pointing to the respective objects, "This is father", "This is mother', "This is uncle", "This is a man," "This is a beast", "This is the moon", "This is a serpent".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(The way children learn language is this). The child is trained gradually by the parents and elders by being shown persons and things and by the utterance at the same time of words like ‘This is father’, ‘This is mother’, ‘This is uncle’, ‘This is a man’, ‘This is the moon’ and ‘This is a serpent’. This the elders do gradually and frequently. Afterwards whenever the child hears those words again, its mind recalls the meanings.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुंडुनु. कनुक वेदवाक्यमुलुकूड कार्यार्थमुने बोधिंचुनु. कानि वेदवाक्यमुलचे प्रतिपादिंपबडु 'कार्यमु' क्रियारूपमुकादु. अदि यागादि क्रियलकुनु स्वर्गादिफलमुलकुनु नडुमकल्पिंपबडिन 'अ पूर्वमु' अनुनर्थमु. इदि यागादुलकु संबंधिंचिन उत्तरकालिक मगु सूक्ष्मदशयनि मीमांसकुलु चॆप्पुदुरु. यागादिक्रियलु वॆंटने नशिंचुनविकनुक, अवि स्वर्गादिफलमु सिद्दिंचुवरकु स्थिरमुग नुंडुनविकावु. कनुक यागादिक्रियलु 'अपूर्वमु' लेक 'अदृष्टमु' अनुदानिनि पुट्टिंचि तामु नशिंचुनु. ई अपूर्वमु लेक अदृष्टमु अनुनदिये कार्यमु. दीनिनि पुरस्करिंचुकॊनिये लोकमुन पुरुषुन कु यागादि वै दिकक्रियलपट्ल प्रवृत्ति कल्गुनु कनुक इदिये 'प्रवर्त कमु' (प्रवर्तिंपचेयुनदि) अनिकूड व्यवहरिंपबडुनु. लोकमुन दानादुलु चेयुदुमु. वाटिवलन फलमेदियु वॆंटने कनुपिंपदु. चेसिनकर्ममु अप्पुडे नशिंचिनदि. चेसिनदानिकि फलमुलेनिदे ऎव्वडु आकर्ममुनु चेयडु कदा! कनुक चेसिन आ कर्ममु ऒक अपूर्वमुनु लेदा अदृष्टमुनु पुट्टिंचुननियु, अदिये कालान्तरमुन प्रधान फलमुनु अनगा स्वर्गादिकमुनु कल्गिंचि तानुनु तॊलगिपोवुननियु वारि अभिप्रायमु. कनुक सर्ववाक्यमुलु अपूर्वमनु कार्यरूप मगु अर्थमुने वाक्यार्थमुगा बोधिंचुननियु, विधि प्रत्ययमुलु आ कार्यमुने बोधिंचुननियु प्राभाकरमीमांसकुलु तॆल्पुदुरु. इक वेदान्त वाक्यमुलु सिद्धवस्तुवगु ब्रह्ममुनु बोधिंचुनवे कनुक वाटिकि व्युत्पत्ति (अर्थबोधकत्वमु) लेदनि वारियभिप्रायमु. प्रस्तु तमगु नी कार्यवाक्यार्थ वादमुनु - ई क्रिंदि श्लोकमुलु विशदपरचुचुन्नवि.
+
+लिजादि स्तत्र कार्यंचेत् क्रियामेवावबोधयेत् | सनुन्वयो नियोज्येन तदानीमेव हियते॥ क्रियाहि क्षणिकत्वेन लोकान्नर विभाविनः | स्वर्गादेः साध्यमानस्य असमर्थजननं प्रति॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 मूकवद् धस्तचेष्टाम् इमां जानन् पार्श्वस्थो ऽन्यः प्रागव्युत्पन्नो ऽपि तस्यार्थस्य बोधनायापवरके दण्डः स्थित इत्यस्य शब्दस्य प्रयोगदर्शनाद् अस्यार्थस्यायं शब्दो बोधक इति जानातीति किम् अत्र दुष्करम् । 
@@ -599,6 +782,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 उत्तरकाल में बिना अंगुलिनिर्देश के प्रयुक्त होने वाले  
 उन शब्दों से उन अर्थों को  
 अनायास समझ लेते हैं ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^268_612] So gradually the child concludes that the application[[P269]] of these words to those objects. the finger is based upon a definite power of denotation that is restricted to those objects only, because the words have as yet only been associated with those and no other objects and because the child does not know of any person who fixes their conventional meanings.
+[^268_612]: 612. tair eva sabdais teso arthesu svätmanaś ca buddhyutpattim dṛṣṭvā; the con- struction is succinct but precise; on the basis of our text we can restore a better $Bh. reading: the parallel SBh. 1, 1, 1, p. 127, line 9 should be read with MSS. BC tair eva sabdais teşva artheşu svätmanām buddhyutpattim drstva, instead of svätmana adopted by Abhyankar and translated by Thibaut (? "those words of themselves give rise...") and Lacombe ("ils,[sc. les enfants.] se rendent progressivement compte que tel ou tel mot fait naître de lui-même fen leur esprit] la notion de tel ou tel object"). The correct translation there too is "(the children) observe that these words create in them an impression of those various objects": a buddhyutpatti of themselves, created by the words, about their objects.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Being taught in this way, the child finds a knowledge of their meanings arising within himself from those very words.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It also makes out that things and persons were pointed out and the words were uttered, because the words are naturally the names of those persons and things, especially as there is no other possible relation between those words and things and as no particular convention is known to have been made by any individual to that effect.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+360
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -692,6 +900,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 शब्दशक्ति को समझ लेते हैं । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^269_613] When his parents teach him again and tell him that the meaning of this and that word is so and so, the child learns the meanings of all words and is then able to use the language's entire stock of vocables.
+[^269_613]: 613. samketayitr- In the same way he knows that all words have their proper meanings and that particular combinations of words denote certain kinds of natural associations of simple objects.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+He concludes gradually that the use of these words accompanied with the gesture of the finger is the cause of this knowledge of their signification, since there is no other association (sambandha) and since there is no knowledge of any person who has established any convention (regarding the words and their meanings).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus gradually realizing and again receiving training from elders, it learns the meaning of all words. It itself begins to use language.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+न कार्यत्वेन संबंधमर्हति क्षणभंगतः | तस्मान्नि
+योज्य संबंध समर्थविधिवाचिभिः कार्यं कालान्तरस्थायि क्रियातो भिन्न मुच्यते॥'
+</details>
+
 <details><summary>मूलम्</summary>
 
 तेष्व् अर्थेषु तेषां शब्दानाम्  
@@ -726,6 +959,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 इस प्रकार सभी शब्दों के अर्थों को समझकर  
 वे बालक स्वयं सर्वविध वाक्यों का प्रयोग करने लगते हैं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^269_614] Hence follows that the insistence upon words having meaning only for things to do is baseless,[^269_615] Consequently, from the fact that language can be under- stood to have the power of denoting an object that is established it follows that all the words of the Vedanta do denote Brahman, the cause of the Universe the possessor of all perfections, as defined above.
+[^269_614]: 614. This section corresponds almost verbally to SBh. 1, 1, 1, p. 127, line 3 ff.
+[^269_615]: 615. Same expression $Bh. 1, 1, 1, p. 128: nirbandho nirnibandhanah; nirbandha- ""insistence, obstinacy (in the teeth of contrary evidence)"
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Later the child is told by elders, "This word means such and such a thing" and learns the meanings of all words and himself also employs collections of words (sentences).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is thus that words acquire their determinate denotations, and groups of words come to represent particular relations of facts.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+('नयुद्यमणि'लो मेघनादारिसूरिचे वाक्यार्थदीपमुन नुट्टं किंपबडिन श्लोकमुलु पुट. 46, 47) ईश्लोकमुल भावमिदि--
 </details>
 
 <details><summary>मूलम्</summary>
@@ -776,6 +1034,31 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 इससे पूर्वमीमांसकों के उपर्युक्त निर्बन्ध अप्रामाणिक सिद्ध होते हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 117. But let us suppose that words have meaning only for things to do.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the same way, he learns the signification of all words and, in specific groups of words, the signification of the true connection existing among the different words.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus the regulation that all words acquire meaning in the context of action and imperatives has no foundation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'यजेत स्वर्गकामः' इत्यादि वैदिक वाक्यमुलयंदु ‘यजेत’ (यागमु नॊनर्पवलयुनु) अनुचोटुनगल 'लिज्' मुन्नगु विधि प्रत्ययमुलु लोकमुनंदुवलॆ क्रियने कार्यमुगा बोधिंचिनचो, कार्यमंदु प्रवर्तिंपजेयबडु पुरुषुनकु (नियोज्युनकु आ क्रिय तो संबंधमु अप्पुडे (क्रिय पूर्तियैन वॆंटने) पोवुनु. क्रिय यनुनदि क्षणकालमुंडि नशिंचुनदिकनुक वेरॊक लोकमुन संपादिंप
+
+दगिन स्वर्गादिफलमुनु पुट्टिंप समर्थमुकादु. क्षणकालमुन नशिंचु नदि कनुकने यागादिक्रिय 'कार्यमु'गा संबंधिंपतगदु. कनुक नियोज्युडगु (कार्यमंदु प्रवर्तिंपजेयबडु) पुरुषुनितो संबं धिंचुटकु समर्थमैन विधिनि बोधिंचु लिजादि प्रत्ययमुलचे कालांत रमुन कूड (यागादुलु नशिंचिन तरुवातकूड) प्रधानफलमु लभिंचुनंतवरकु स्थिरमुगा नुंडुनट्टि 'कार्यमु अनगा अपूर्वमु यगादि क्रियकंटॆ वेरुग चॆप्पबडुचुन्नदि' अनि.. इप्पुडु कार्यमे वाक्यार्थमनु वादमुनु, अपूर्वमे फलमुनिच्चुननु वादमुनु भग वद्रामानुजुलु खंडिंचुचुन्नारु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवम् एव सर्वपदानां स्वार्थाभिधायित्वं संघातविशेषाणां च यथावस्थितसंसर्गविशेषवाचित्वं च जानातीति कार्यार्थैव व्युत्तिपत्तिर् इत्यादिनिर्बन्धो निर्बन्धनः । 
@@ -809,6 +1092,34 @@ title = "०१ सिद्ध-वस्तु-परोऽपि शब्द�
 इस प्रकार अपने सिद्धान्त का प्रतिपादन करके श्रीरामानुज स्वामी जी ने  
 मीमांसकों के उपर्युक्त पूर्वपक्ष का निराकरण किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^269_616] Even then the words of the Vedanta would fully denote everything, be it that then everything would be denoted only because it subserves the purpose of a thing to do by being the reward that specifies the qualified subject[^269_617] of the thing to do-viz, meditation-: in the same way as the arthavadas, or exegetical Vedic texts,[^269_618] denote 'heaven'[^269_619]-a particular locality not associated with suffering-or the 'firm foundation'[^269_620] that is the[[P270]] reward of nocturnal sattras, or the relation of means and end that exists between reviling a Brahmin and a fine of one hundred gold pieces.
+[^269_616]: 616. This is argued on the basis of the typically Prabhakara theory of anvītābhi- dhana, according to which a statement derives its significance from the context (of the injunction), as opposed to Kumarila's theory of abhihitanvaya according to which "words themselves can express their separate meanings by the function of abhidha or denota- tion". (COWELL, Sarvadarsanasamgraha, p. 202, note, quoted by Jha). Ramanuja's argument runs: the Vedanta enjoins the knowing of ("knowing" of course in R.'s sense of upasana) Brahman: in the context of this injunction Brahman is the fruit or reward of this karya (brahmavid apnoti param) and is as such significant.
+[^269_617]: 617. adhikarin- "possessing the qualities that authorize one to perform and benefit by ritual, etc., actions.
+[^269_618]: 618. On Prabhakara's views on the function of Arthavada, see JHA, pp. 296 f. where it is stated that "the arthavada, is as much Veda as the vidhi [purely injunctive portions] itself, as it also, like the vidhi, expresses the karyata or performability [i.e., the being a thing to do] of certain acts".
+[^269_619]: 619. Cf. in the injunction svargakāmo jyotiṣṭomena yajeta. (Apś. S. 10, 2, 1).
+[^269_620]: 620. pratistha, reference is to PVBr. 23, 2, 4 prati tisthanti ha vai ya etä rätrīr upayanti/brahmavarcasvino 'nnada bhavanti ya eta rätrir upayanti, quoted by Sabara, bhāṣya ad Purvamimämsä Sūtras 4, 3, 17, which reads ha va, etc., and omits rātrīr,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Hence, since it is clear that the signification of words can be known also in the case of established entities (both in ordinary speech and in the Vedas), it follows that all the Vedic passages do give (us) a knowledge of Brahman who is the cause of all the world, who is the abode of all auspicious qualities and who has (other) such attributes. #### vidhis in vedAnta Further, (let [[171]] us admit for the moment) that the knowledge of the meaning of words arises only in regard to a thing that is to be done (karya); even then, the texts in Vedanta also may (be shown to) give knowledge in as much as they too prescribe a thing to be done. They prescribe meditation (upasana) (of Brahman). In connection with that action to be done, they may very well give (us) knowledge of the person (who meditates) and of the fruit of the action which is an attribute of his, in the same way as the Mimamsakas admit that arthavadas give valid knowledge of certain things even when the vidhivakya does not mention them. For instance, (1) the vidhivakya says, "The person desirous of svarga should perform the Jyotishtoma sacrifice". It does not tell us what svarga is like or the attributes of svarga. An arthavada says "Where there is no heat, no cold, no grief". It is admitted by the Mimansakas that this attribute of svarga is valid knowledge (though it does not occur in the vidhivakya). +++(5)+++ Again (2) there is a vidhivakya which enjoins: > "The night satras (sacrifices due to be performed at night) should be done". It is not stated in the vidhivakya what the reward (or phala) would be. But an arthavada following it says, > "Those who perform these night sacrifices become well-established in life". The Mimamsakas admit that this passage, though only an arthavada, gives us valid knowledge about the fruit resulting from the performance. Furthermore, (3) there is a prohibitary injunction (nishedha) to the following effect: > "Therefore one shall not threaten a Brahmin with assault". It does not state any penalty. Only an arthavada says: > "He who threatens shall be fined a hundred gold coins". This arthavada is admitted by Mimamsakas as affording true knowledge. As in these (three) cases, viz., the attributes of svarga that [[172]] it is a place where there is no trace of grief, the information about the fruit resulting from night sacrifices and the punishment for threatening, arthavada passages in Vedanta do give true knowledge of Brahman, the attainment of which is the fruit of the meditation enjoined in the vidhivakya ("Brahman should be meditated upon") of the attributes of Brahman, of the person who medidates and other such things and all this is being related to the vidhivakya.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further, let us even admit that all words convey ideas of what is to be accomplished. Vedanta texts inculcate action in the form of meditation and actually teach all else in enunciation of what accrues as a result of such meditation to persons on whom the injunction to meditate is imposed as an aid to meditations to be performed. This is so in the case of the injunction to sacrifice, which injunction is coupled with the information concerning heaven as an abode free from sorrow. This is so in the case of the injunction of nightsacrifice, to which is added the positive information about the great status that accrues to the performer of the said sacrifice. The prohibition of threatening a Brahmin is conveyed along with the definite positive information about the means-and-end relationship subsisting between the nonobservance of that prohibition and the imposition of the penalty of a fine of one hundred gold pieces.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ अत्य्रोच्यते - प्रवर्त क वाक्यव्यवहार एवशब्दानासुर्थ बोध -
 </details>
 
 <details><summary>मूलम्</summary>

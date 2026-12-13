@@ -19,9 +19,26 @@ title = "१७ वैश्वानराधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 25\. Vaiśvānara (is the highest Self), on account of the distinctions qualifying the common term.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA VI: VAIŚVĀNARĀDHIKARAṆA**
+
+**Sūtra 25. Vaiśvānaraḥ sādhāraṇaśabdaviśeṣāt (57)**
+
+Vaiśvānara (means the Supreme Self), because that common term has (in the context here) a special qualification.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**६ अधिकरण — वैश्वानरः साधारणशब्दविशेषात् (१।२।२५)**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -40,20 +57,6 @@ title = "१७ वैश्वानराधिकरणम्"
 **वैश्वानरः साधारण-शब्द-विशेषात्** ।  
 उपन्यस्तं रूपं परस्माद् अन्यस्य दृश्यते इति शङ्कया सङ्गतिः ।  
 साधारण-शब्दस्य सूत्र-स्थत्वाच् छक्य-निर्णय उत न इति संशयः कृतः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA VI: VAIŚVĀNARĀDHIKARAṆA**
-
-**Sūtra 25. Vaiśvānaraḥ sādhāraṇaśabdaviśeṣāt (57)**
-
-Vaiśvānara (means the Supreme Self), because that common term has (in the context here) a special qualification.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**६ अधिकरण — वैश्वानरः साधारणशब्दविशेषात् (१।२।२५)**
 </details>
 </details>
 
@@ -74,9 +77,22 @@ Vaiśvānara (means the Supreme Self), because that common term has (in the cont
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Cḥandogas read in their text, 'You know at present that Vaiśvānara Self, tell us that,' &c., and further on, 'But he who meditates on the Vaiśvānara Self as a span long,' &c. (Cḥ. Up. V, 11, 6; 18, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Beginning the context with the passage—"You now worship this Vaiśvānara who is the same as the Self. Teach that same Being to us..." (Chhānd. Up. V. 11. 6)—the Chhāndogas declare therein as follows: "And he who worships this Vaiśvānara, who is such and is measured only by the regions of space (such as heaven), and who is (really) immeasurable..." (Chhānd. Up. V. 18. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छान्दोग्योपनिषद् में—"इस समय तुम इस वैश्वानर आत्मा को जानो, वही हमारे बल हैं" ऐसा उपक्रम करते हुए "जो प्रादेश परिमित स्थान में अवस्थित इस व्यापक आत्मा की, वैश्वानर रूप से उपासना करता है" इत्यादि में वैश्वानर की उपासना का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -92,16 +108,6 @@ The Cḥandogas read in their text, 'You know at present that Vaiśvānara Self,
 
 यद् वा "इण् गतौ" — गत्यर्थो बुध्यर्थाः, अवगच्छसीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Beginning the context with the passage—"You now worship this Vaiśvānara who is the same as the Self. Teach that same Being to us..." (Chhānd. Up. V. 11. 6)—the Chhāndogas declare therein as follows: "And he who worships this Vaiśvānara, who is such and is measured only by the regions of space (such as heaven), and who is (really) immeasurable..." (Chhānd. Up. V. 18. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छान्दोग्योपनिषद् में—"इस समय तुम इस वैश्वानर आत्मा को जानो, वही हमारे बल हैं" ऐसा उपक्रम करते हुए "जो प्रादेश परिमित स्थान में अवस्थित इस व्यापक आत्मा की, वैश्वानर रूप से उपासना करता है" इत्यादि में वैश्वानर की उपासना का उपदेश दिया गया है।
-</details>
 </details>
 
 ## संशयस्वरूपम्
@@ -116,9 +122,24 @@ Beginning the context with the passage—"You now worship this Vaiśvānara who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether that Vaiśvānara Self can be made out to be the highest Self or not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether the Ātman, known as 'Vaiśvānara', may possibly be determined to be the Supreme Self or not. (Note 470)
+
+> **Note 470:** The objection here is to the effect that the true meaning of 'Vaiśvānara' in this context cannot be determined. It may have any one of its four meanings. The Upaniṣad has certainly used the word in some definite sense, but we are unable to determine it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विचार होता है कि, वैश्वानर, जीवात्मा है या परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -172,18 +193,6 @@ The doubt here arises whether that Vaiśvānara Self can be made out to be the h
 अग्नि-शब्दस्याग्नि-मात्र-परत्वे अग्नि-शब्द-सामानाधिकरण्यादीनां ब्रह्म-भाव-विरोधितया  
 आत्म-ब्रह्म-शब्दोपक्रमस्यापि ब्रह्म-भावावगमकत्वाभावेनाशक्य-निर्णय इति पूर्व-पक्षः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether the Ātman, known as 'Vaiśvānara', may possibly be determined to be the Supreme Self or not. (Note 470)
-
-> **Note 470:** The objection here is to the effect that the true meaning of 'Vaiśvānara' in this context cannot be determined. It may have any one of its four meanings. The Upaniṣad has certainly used the word in some definite sense, but we are unable to determine it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विचार होता है कि, वैश्वानर, जीवात्मा है या परमात्मा?
-</details>
 </details>
 
 ## सयुक्तिकः पूर्वपक्षः
@@ -195,9 +204,22 @@ Here the doubt arises whether the Ātman, known as 'Vaiśvānara', may possibly 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the latter alternative.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps held that it is not possible so to determine it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निर्णय कुछ अशक्य-सा है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -211,16 +233,6 @@ The Pūrvapakshin maintains the latter alternative.
 आत्म-ब्रह्म-शब्दोपक्रमस्य ब्रह्म-भावावगमकत्वोपपत्तेर्  
 वैश्वानरः परमात्मेति शक्य-निर्णय इति राद्धान्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps held that it is not possible so to determine it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निर्णय कुछ अशक्य-सा है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,12 +242,9 @@ It is perhaps held that it is not possible so to determine it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why?
 </details>
@@ -243,6 +252,12 @@ Why?
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः?
 </details>
 </details>
 
@@ -260,9 +275,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, the word Vaiśvānara is used in the sacred texts in four different senses. It denotes in the first place the intestinal fire, so in Br̥. Up, V, 9, 'That is the Vaiśvānara fire by which the food that is eaten is cooked, i.e. digested. Its noise is that which one hears when one covers one's ears. When man is on the point of departing this life he does not hear that noise.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the word vaiśvānara is seen to be used in four (different) significations. For example, it is used to denote the digestive heat of the stomach in this passage—"This 'vaiśvānara' fire... is that by which the food that is eaten is digested. That which one hears, when one has the ears closed, is the noise thereof. When one is departing from this life, then one does not hear this noise." (Bṛih. Up. V. 9. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वैश्वानर शब्द का चार अर्थों में प्रयोग देखा जाता है। जाठराग्नि के रूप में जैसे—"यही वैश्वानर अग्नि है, जिससे भुक्त अन्न का परिपाक होता है, इसी से अन्तर्नाद होता है, जिसे कान बन्द कर सुना जा सकता है, प्राणान्त काल में व्यक्ति को यह नाद सुनाई नहीं पड़ता" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -276,16 +304,6 @@ For, he says, the word Vaiśvānara is used in the sacred texts in four differen
 जीव-पर-साधारणात्म-शब्द-सद्-भावे ऽप्य् आत्म-शब्दस्य "वैश्वानरम् आत्मानम्" इति वैश्वानर-शब्द-विशेषितत्वाद्  
 वैश्वानर-शब्दस्य च जीव-मात्रे प्रयोगाभावाद् इह जीव-विषयत्व-शङ्का न सम्भवति;  
 न हि गो-शब्द-विशेषितस्य चतुष्पाच्-छब्दस्याश्वादि-परत्व-शङ्का सम्भवतीत्य् अभिप्रायेण पञ्चस्व् इत्य् अनुक्तिः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the word vaiśvānara is seen to be used in four (different) significations. For example, it is used to denote the digestive heat of the stomach in this passage—"This 'vaiśvānara' fire... is that by which the food that is eaten is digested. That which one hears, when one has the ears closed, is the noise thereof. When one is departing from this life, then one does not hear this noise." (Bṛih. Up. V. 9. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वैश्वानर शब्द का चार अर्थों में प्रयोग देखा जाता है। जाठराग्नि के रूप में जैसे—"यही वैश्वानर अग्नि है, जिससे भुक्त अन्न का परिपाक होता है, इसी से अन्तर्नाद होता है, जिसे कान बन्द कर सुना जा सकता है, प्राणान्त काल में व्यक्ति को यह नाद सुनाई नहीं पड़ता" इत्यादि।
 </details>
 </details>
 
@@ -307,9 +325,22 @@ Because the word vaiśvānara is seen to be used in four (different) significati
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --It next denotes the third of the elements, so in R̥. Saṁh. X, 88, 12, 'For the whole world the gods have made the Agni Vaiśvānara a sign of the days.' --It also denotes a divinity, so R̥. Saṁh. I, 98, 1, 'May we be in the favour of Vaiśvānara, for he is the king of the kings,' &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is used to denote also the third of the (five) great elements in the following passage—"For the sake of the whole world, the gods made the 'vaiśvānara' fire (or the element of light and heat) into the sun, who distinguishes the day (from the night)." (R. V. X. 88. 12). And that (word vaiśvānara) denotes a god in this passage—"May we be in the good graces of Vaiśvānara. Indeed, he is the king who has a halo of glory (all around)." (R. V. I. 98. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तृतीय महाभूत अग्निरूप में जैसे—"देवताओं ने समस्त जगत् के उपकार के लिए वैश्वानर को दिवस का केतु (चिह्न) बनाया है।" इत्यादि। देवता के अर्थ में प्रयुक्त जैसे—"हम लोग जिन वैश्वानर को सुदृष्टि से देखते हैं, वे ही समस्त जगत् के सुख-समृद्धि के सम्पादक हैं।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -335,16 +366,6 @@ Because the word vaiśvānara is seen to be used in four (different) significati
 अभितः श्रीर् यस्य सो ऽभिश्रीः, "श्रियम् इच्छेद् धुताशनात्" इत्य् उक्तत्वात् ।  
 हि कम् इत्य् अव्ययम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is used to denote also the third of the (five) great elements in the following passage—"For the sake of the whole world, the gods made the 'vaiśvānara' fire (or the element of light and heat) into the sun, who distinguishes the day (from the night)." (R. V. X. 88. 12). And that (word vaiśvānara) denotes a god in this passage—"May we be in the good graces of Vaiśvānara. Indeed, he is the king who has a halo of glory (all around)." (R. V. I. 98. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तृतीय महाभूत अग्निरूप में जैसे—"देवताओं ने समस्त जगत् के उपकार के लिए वैश्वानर को दिवस का केतु (चिह्न) बनाया है।" इत्यादि। देवता के अर्थ में प्रयुक्त जैसे—"हम लोग जिन वैश्वानर को सुदृष्टि से देखते हैं, वे ही समस्त जगत् के सुख-समृद्धि के सम्पादक हैं।" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -362,17 +383,14 @@ It is used to denote also the third of the (five) great elements in the followin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And finally it denotes the highest Self, as in the passage, 'He offered it in the Self, in the heart, in Agni Vaiśvānara'; and in Pra. Up. I, 7, 'Thus he rises as Vaiśvānara, assuming all forms, as breath of life, as fire.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमात्मनि च तदात्मन्येव हृदयेऽग्नौ वैश्वानरे प्रास्यत् (तै.अष्ट.३.१२.८) इति, स एष वैश्वानरो विश्वरूपः प्राणोऽग्निरुदयते (प्रश्न.१.७) इति च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is also used to denote the Supreme Self, as in the following passages—"Therefore, he threw himself into the Ātman, the Fire within the heart, named 'Vaiśvānara'." (?) "This same Vaiśvānara, known also as 'Life' and 'Fire' rises, having the whole universe for His body." (Pr. Up. I. 7).
 </details>
@@ -380,6 +398,12 @@ It is also used to denote the Supreme Self, as in the following passages—"Ther
 <details><summary>ललित-कृष्णः</summary>
 
 परमात्मा अर्थ में जैसे—"हृदयस्थ आत्मस्वरूप वैश्वानर अग्नि को उसने प्रक्षिप्त किया" तथा "यही प्राण-स्वरूप वैश्वानर अग्नि अनेक प्रकार से उद्गत होता है।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमात्मनि च तदात्मन्येव हृदयेऽग्नौ वैश्वानरे प्रास्यत् (तै.अष्ट.३.१२.८) इति, स एष वैश्वानरो विश्वरूपः प्राणोऽग्निरुदयते (प्रश्न.१.७) इति च।
 </details>
 </details>
 
@@ -391,9 +415,22 @@ It is also used to denote the Supreme Self, as in the following passages—"Ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --And the characteristic marks mentioned in the introductory clauses of the Cḥandogya-text under discussion admit of interpretations agreeing with every one of these meanings of the word Vaiśvānara.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the characterising attributes, occurring in the opening passages of the context and elsewhere, are (all) capable of being understood in harmony with all these (significations).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाक्य के प्रारम्भ में विशेषार्थ ज्ञापक जो चिह्न रहते हैं, उसी के आधार पर सम्पूर्ण वाक्य का अर्थ किया जा सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -414,16 +451,6 @@ It is also used to denote the Supreme Self, as in the following passages—"Ther
 ब्रह्माग्नि-शब्दौ मिथः प्रतिबन्धकत्वाद् अनिर्धारकौ ।  
 अन्नादन-रूपं फलं च सर्वत्रोपपन्नम् इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the characterising attributes, occurring in the opening passages of the context and elsewhere, are (all) capable of being understood in harmony with all these (significations).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाक्य के प्रारम्भ में विशेषार्थ ज्ञापक जो चिह्न रहते हैं, उसी के आधार पर सम्पूर्ण वाक्य का अर्थ किया जा सकता है।
-</details>
 </details>
 
 ## सिद्धान्तस्वरूपम्
@@ -437,17 +464,14 @@ Moreover, the characterising attributes, occurring in the opening passages of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this primā facie view the Sūtra declares itself. The term 'Vaiśvānara' in the Cḥāndogya-text denotes the highest Self,
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं प्राप्तेऽभिधीयते – वैश्वानरस्साधारणशब्दविशेषात् – वैश्वानरः पर एवात्मा, कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so held, it is stated in reply—"Vaiśvānara (means the Supreme Self), because that common term has (in the context here) a special qualification" (Ved. Sūt. I. 2. 25). Vaiśvānara (means) the Supreme Self. Why?
 </details>
@@ -455,6 +479,12 @@ If it be so held, it is stated in reply—"Vaiśvānara (means the Supreme Self)
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त संशय पर सूत्रकार "वैश्वानरः साधारणशब्दविशेषात्" सूत्र कहते हैं। अर्थात् वैश्वानर परमात्मा ही हैं, क्योंकि—साधारण शब्द की अपेक्षा विशेष शब्द का प्रयोग किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं प्राप्तेऽभिधीयते – वैश्वानरस्साधारणशब्दविशेषात् – वैश्वानरः पर एवात्मा, कुतः?
 </details>
 </details>
 
@@ -467,9 +497,22 @@ If it be so held, it is stated in reply—"Vaiśvānara (means the Supreme Self)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because the 'common' term is there qualified by attributes specially belonging to the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because that common term has (in the context here) a special qualification." That which specially qualifies is 'a special qualification (viśeṣa)'; and (so) the meaning is—because the common term vaiśvānara is specially characterised by the particular attributes belonging to the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिसके द्वारा विशेषित किया जाय उसे विशेष कहते हैं, अर्थात् वैश्वानर शब्द साधारण अर्थ का बोधक होते हुए भी, परमात्मा के असाधारण गुणों वाला होने से, उसी विशेषता का बोधक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -507,16 +550,6 @@ because the 'common' term is there qualified by attributes specially belonging t
 
 **विशेष्यमाणत्वाद्** इति फलितार्थ उक्तः, नाभिधानिकः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because that common term has (in the context here) a special qualification." That which specially qualifies is 'a special qualification (viśeṣa)'; and (so) the meaning is—because the common term vaiśvānara is specially characterised by the particular attributes belonging to the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिसके द्वारा विशेषित किया जाय उसे विशेष कहते हैं, अर्थात् वैश्वानर शब्द साधारण अर्थ का बोधक होते हुए भी, परमात्मा के असाधारण गुणों वाला होने से, उसी विशेषता का बोधक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,9 +568,22 @@ because the 'common' term is there qualified by attributes specially belonging t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the passage tells us how Aupamanyava and four other great Rḥshis, having met and discussed the question as to what was their Self and Brahman, come to the conclusion to go to Uddālaka because he is reputed to know the Vaiśvānara Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly (in the context here), the five well-known sages, Aupamanyava and others, met together and started an enquiry—"Who is our Self, and what is the Brahman?" (Chhānd. Up. V. 11. 1); and then, as stated in the passage—"Indeed, reverend sirs, Uddālaka, son of Aruṇa, now worships this Ātman known as 'Vaiśvānara'; well let us go to him" (Chhānd. Up. V. 11. 2)—they came to know that Uddālaka had the knowledge of the Ātman known as 'Vaiśvānara', and went to him (to learn).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि उल्लेख मिलता है कि—उपमन्यु आदि पाँच ऋषि एकत्र होकर "हमारा आत्मा कौन है, ब्रह्म क्या है?" ऐसा विचार कर रहे थे; कुछ भी निर्णय करने में अपने को असमर्थ पाकर उन्होंने सोचा कि—"आरुणि उद्दालक ही इस समय वैश्वानर आत्मा के विशेषज्ञ हैं, चलें उन्हीं से इस विषय पर ज्ञान प्राप्त करें" अतः वे आरुणि को वैश्वानर का विशेषज्ञ मानकर उनके निकट गए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -557,16 +603,6 @@ For the passage tells us how Aupamanyava and four other great Rḥshis, having m
 "को न आत्मा किं ब्रह्म" इति किं-शब्द-द्वयम् आत्मत्व-ब्रह्मत्वयोर् द्वयोर् अपि ज्ञातव्यत्वाभिप्रायम् ।  
 आत्म-ब्रह्म-शब्द-वाच्य-धर्म्य्-एकत्वानेकत्व-जिज्ञासया वा किं-शब्द-द्वय-प्रयोगः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly (in the context here), the five well-known sages, Aupamanyava and others, met together and started an enquiry—"Who is our Self, and what is the Brahman?" (Chhānd. Up. V. 11. 1); and then, as stated in the passage—"Indeed, reverend sirs, Uddālaka, son of Aruṇa, now worships this Ātman known as 'Vaiśvānara'; well let us go to him" (Chhānd. Up. V. 11. 2)—they came to know that Uddālaka had the knowledge of the Ātman known as 'Vaiśvānara', and went to him (to learn).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि उल्लेख मिलता है कि—उपमन्यु आदि पाँच ऋषि एकत्र होकर "हमारा आत्मा कौन है, ब्रह्म क्या है?" ऐसा विचार कर रहे थे; कुछ भी निर्णय करने में अपने को असमर्थ पाकर उन्होंने सोचा कि—"आरुणि उद्दालक ही इस समय वैश्वानर आत्मा के विशेषज्ञ हैं, चलें उन्हीं से इस विषय पर ज्ञान प्राप्त करें" अतः वे आरुणि को वैश्वानर का विशेषज्ञ मानकर उनके निकट गए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -580,17 +616,14 @@ Accordingly (in the context here), the five well-known sages, Aupamanyava and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Uddālaka, recognising their anxiety to know the Vaiśvānara Self, and deeming himself not to be fully informed on this point, refers them to Aśvapati Kaikeya as thoroughly knowing the Vaiśvānara Self; and they thereupon, together with Uddālaka, approach Aśvapati.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स चोद्दालक एतान्वैश्वानरात्मजिज्ञासूनभिलक्ष्यात्मनश्च तत्राकृत्स्नवेदित्वं मत्वा तान् होवाच अश्वपतिर्वै भगवन्तोऽयं केकयस्सम्प्रतीममात्मानं वैश्वानरमध्येति तं हन्ताभ्यागच्छाम (छा.५-११-४) इति – ते चोद्दालकषष्ठास्तमश्वपतिमभ्याजग्मुः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And that Uddālaka learnt that they were desirous of knowing the Ātman known as 'Vaiśvānara' and felt that he himself did not fully know that (Vaiśvānara); and he thereupon told them—"Indeed, reverend sirs, that celebrated Aśvapati, the king of the Kekayas, now worships the Ātman known as 'Vaiśvānara'. Let us all go to him (to learn)." (Chhānd. Up. V. 11. 4). And they, with Uddālaka as the sixth, went to that Aśvapati.
 </details>
@@ -598,6 +631,12 @@ And that Uddālaka learnt that they were desirous of knowing the Ātman known as
 <details><summary>ललित-कृष्णः</summary>
 
 उद्दालक ने इन वैश्वानर तत्त्व के जिज्ञासुओं को देखकर, अपने को वैश्वानर तत्त्व का पूर्ण विशेषज्ञ न मानते हुए "उनसे कहा—आजकल केकय देश के राजा अश्वपति ही वैश्वानर तत्त्व के विशेषज्ञ हैं, चलिए हम लोग उनके पास चलें" इस प्रकार वे उद्दालक आदि छहों ऋषि अश्वपति के पास पहुँचे।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स चोद्दालक एतान्वैश्वानरात्मजिज्ञासूनभिलक्ष्यात्मनश्च तत्राकृत्स्नवेदित्वं मत्वा तान् होवाच अश्वपतिर्वै भगवन्तोऽयं केकयस्सम्प्रतीममात्मानं वैश्वानरमध्येति तं हन्ताभ्यागच्छाम (छा.५-११-४) इति – ते चोद्दालकषष्ठास्तमश्वपतिमभ्याजग्मुः।
 </details>
 </details>
 
@@ -615,22 +654,14 @@ And that Uddālaka learnt that they were desirous of knowing the Ātman known as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The king duly honours them with presents, and as they appear unwilling to receive them, explains that they may suitably do so, he himself being engaged in the performance of a religious vow; and at the same time instructs them that even men knowing Brahman must avoid what is forbidden and do what is prescribed. When thereupon he adds that he will give them as much wealth as to the priests engaged in his sacrifice,
 </details>
 
-<details><summary>मूलम्</summary>
-
-स च तान्महर्षीन्यथार्हं पृथगभ्यर्च्य न मे स्तेनः (छा.५.११.५) इत्यादिना यक्ष्यमाणो ह वै भगवन्तोऽहमस्मि (छां.५.११.१) इत्यन्तेनाऽत्मनो व्रतस्थतया प्रतिग्रहयोग्यतां ज्ञापयन्नेव ब्रह्मविद्भिरपि प्रतिषिद्धपरिहरणीयतां विहितकर्मकर्तव्यतां च प्रज्ञाप्य यावदेकैकस्मा ऋत्विजे धनं दास्यामि तावद्भगवद्भ्यो दास्यामि वसन्तु भवन्तः (छां.५.११.५) इत्यवोचत्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-विषय-वाक्ये "न मे स्तेन" इत्य्-आदेः प्रयोजनम् आह — **आत्मन** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And he respectfully received each of those great sages in accordance with his worthiness; and then by means of the passage beginning with—"There is no thief in my (kingdom)"—and ending with—"Reverend sirs, I am verily performing a sacrifice" (Chhānd. Up. V. 11. 5)—he drew their attention to the fact that they were entitled to receive gifts (at his hands) inasmuch as he was carrying out a sacrificial ceremony; (he) then made them understand that even those who know the Brahman have to avoid what is forbidden by law and do the deeds prescribed by law. (Note 471) He then said "I shall give as much wealth to each of you as I give to each of my ṛtvij priests. Please therefore stay here, reverend sirs." (Chhānd. Up. V. 11. 5).
 
@@ -643,6 +674,17 @@ And he respectfully received each of those great sages in accordance with his wo
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स च तान्महर्षीन्यथार्हं पृथगभ्यर्च्य न मे स्तेनः (छा.५.११.५) इत्यादिना यक्ष्यमाणो ह वै भगवन्तोऽहमस्मि (छां.५.११.१) इत्यन्तेनाऽत्मनो व्रतस्थतया प्रतिग्रहयोग्यतां ज्ञापयन्नेव ब्रह्मविद्भिरपि प्रतिषिद्धपरिहरणीयतां विहितकर्मकर्तव्यतां च प्रज्ञाप्य यावदेकैकस्मा ऋत्विजे धनं दास्यामि तावद्भगवद्भ्यो दास्यामि वसन्तु भवन्तः (छां.५.११.५) इत्यवोचत्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+विषय-वाक्ये "न मे स्तेन" इत्य्-आदेः प्रयोजनम् आह — **आत्मन** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ते च मुमुक्षवो वैश्वानरम् आत्मानं जिज्ञासमानास् तम् एवात्मानम् अस्माकं ब्रूहीत्य् अवोचन् ।
@@ -650,17 +692,14 @@ And he respectfully received each of those great sages in accordance with his wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 they, desirous of Release and of knowing the Vaiśānara Self, request him to explain that Self to them.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ते च मुमुक्षवो वैश्वानरमात्मानं जिज्ञासमानास्तमेवात्मानमस्माकं ब्रूहीत्यवोचन्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And they, being desirous of attaining final release and being (also) anxious to know the Ātman known as 'Vaiśvānara', said—"Teach us that same Ātman."
 </details>
@@ -668,6 +707,12 @@ And they, being desirous of attaining final release and being (also) anxious to 
 <details><summary>ललित-कृष्णः</summary>
 
 उन ऋषियों ने वैश्वानर आत्मा के जिज्ञासु होकर "हमें तो वैश्वानर आत्मा का ही रहस्य बतलावें" ऐसा कहा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ते च मुमुक्षवो वैश्वानरमात्मानं जिज्ञासमानास्तमेवात्मानमस्माकं ब्रूहीत्यवोचन्।
 </details>
 </details>
 
@@ -680,9 +725,22 @@ And they, being desirous of attaining final release and being (also) anxious to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now it clearly appears that as the R̥shis are said to be desirous of knowing – that Brahman which is the Self of the individual souls ('what is our Self, what is Brahman'), and therefore search for some one to instruct them on that point, the Vaiśvānara Self – to a person acquainted with which they address themselves -- can be the highest Self only. In the earlier clauses the terms used are 'Self and 'Brahman,' in the later 'Self' and 'Vaiśvānara'; from this it appears also that the term 'Vaiśvānara,' which takes the place of 'Brahman,' denotes none other but the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is made out that the Ātman (or Self) known as 'Vaiśvānara' is the Supreme Self—(the Ātman) who, after (their) approaching one who knew the Ātman known as 'Vaiśvānara', was questioned about by such as were anxious to know the Brahman forming the Self of all individual selves, as may be made out from (the subject stated at the commencement of their investigation)—"Who is our Self, and what is the Brahman?" (Chhānd. Up. V. 11. 1). The words, Ātman and Brahman, occur in the commencement of the context here; and then everywhere (in the context) the words, Ātman and Vaiśvānara, are used (in their place); therefore also it is made out that the word, Vaiśvānara, which is specifically used in the place of the word, Brahman, denotes none else than the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार "हमारा आत्मा कौन है, ब्रह्म कौन है?" ऐसे जीवान्तर्यामी ब्रह्म-तत्त्व को जानने के इच्छुक वे लोग उस विषय में विशेषज्ञों को खोजते हुए जहाँ-जहाँ भी गए और वैश्वानर आत्मा के विषय में जिज्ञासा की, वहाँ उन्हें यही बतलाया गया कि, वैश्वानर परमात्मा ही हैं। आत्मा और ब्रह्म शब्द का उपक्रम करते हुए, अन्त में सभी जगह, आत्मा और वैश्वानर शब्द का व्यवहार किया गया, जिससे वे समझ गए कि—ब्रह्म शब्द के स्थान पर प्रयुक्त वैश्वानर शब्द, ब्रह्म का ही बोधक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -698,16 +756,6 @@ Now it clearly appears that as the R̥shis are said to be desirous of knowing �
 फल-निर्देशश् च वैश्वानरस्य परमात्मत्व-साधक-लिङ्गानीत्य् अर्थः ।  
 द्यु-मूर्धत्वादि-विशिष्टता-रूप-धर्मस्यास्मिन् सूत्रे ऽनुक्तिस् तस्यानन्तर-सूत्रोक्तत्वात् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is made out that the Ātman (or Self) known as 'Vaiśvānara' is the Supreme Self—(the Ātman) who, after (their) approaching one who knew the Ātman known as 'Vaiśvānara', was questioned about by such as were anxious to know the Brahman forming the Self of all individual selves, as may be made out from (the subject stated at the commencement of their investigation)—"Who is our Self, and what is the Brahman?" (Chhānd. Up. V. 11. 1). The words, Ātman and Brahman, occur in the commencement of the context here; and then everywhere (in the context) the words, Ātman and Vaiśvānara, are used (in their place); therefore also it is made out that the word, Vaiśvānara, which is specifically used in the place of the word, Brahman, denotes none else than the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार "हमारा आत्मा कौन है, ब्रह्म कौन है?" ऐसे जीवान्तर्यामी ब्रह्म-तत्त्व को जानने के इच्छुक वे लोग उस विषय में विशेषज्ञों को खोजते हुए जहाँ-जहाँ भी गए और वैश्वानर आत्मा के विषय में जिज्ञासा की, वहाँ उन्हें यही बतलाया गया कि, वैश्वानर परमात्मा ही हैं। आत्मा और ब्रह्म शब्द का उपक्रम करते हुए, अन्त में सभी जगह, आत्मा और वैश्वानर शब्द का व्यवहार किया गया, जिससे वे समझ गए कि—ब्रह्म शब्द के स्थान पर प्रयुक्त वैश्वानर शब्द, ब्रह्म का ही बोधक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -722,17 +770,14 @@ Therefore, it is made out that the Ātman (or Self) known as 'Vaiśvānara' is t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The results, moreover, of the knowledge of the Vaiśvānara Self, which are stated in subsequent passages, show that the Vaiśvānara Self is the highest Brahman. 'He eats food in all worlds, in all beings, in all Selfs'; 'as the fibres of the Ishīkā reed when thrown into the fire are burnt, thus all his sins are burned' (V, 18, I; 24, 3).
 </details>
 
-<details><summary>मूलम्</summary>
-
-किञ्च स सर्वेषु लोकेषु सर्वेषु भूतेषु सर्वेष्वात्मस्वन्नमत्ति (छां.५.१८.१) तद्यथेषीकतूलमग्नौ प्रोतं प्रदूयेतैवं हास्य सर्वे पाप्मानः प्रदूयन्ते (छां.५.२४.३) इति च वक्ष्यमाणं वैश्वानरात्मविज्ञानफलं वैश्वानरात्मनं परं ब्रह्मेति ज्ञापयति॥२५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, there is the passage—"He eats the 'food' (i.e., enjoys bliss) in all worlds, in all beings, in all selves" (Chhānd. Up. V. 18. 1), and also the passage—"Therefore just as the fibre in the iṣīkā reed, thrown into the fire, is burnt up, so also all his sins are burnt up" (Chhānd. Up. V. 24. 3). This result, as (it is) mentioned here, of the knowledge of the Ātman known as 'Vaiśvānara', (also) enables us to understand that the Ātman known as 'Vaiśvānara' is the Highest Brahman.
 </details>
@@ -740,6 +785,12 @@ Moreover, there is the passage—"He eats the 'food' (i.e., enjoys bliss) in all
 <details><summary>ललित-कृष्णः</summary>
 
 "वैश्वानर आत्मा का ज्ञाता पुरुष, समस्त लोकों, समस्त भूतों, और समस्त आत्माओं के अन्न को खाता है" तथा—"अग्नि में पतित इषीकतूला (शरतृण का समूह) जैसे भस्म हो जाता है, वैसे ही उनके पाप भी भस्म हो जाते हैं।" इत्यादि, वैश्वानर आत्मविज्ञान के वर्णन के परिणाम से ज्ञात होता है कि, वैश्वानर आत्मा, परब्रह्म हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+किञ्च स सर्वेषु लोकेषु सर्वेषु भूतेषु सर्वेष्वात्मस्वन्नमत्ति (छां.५.१८.१) तद्यथेषीकतूलमग्नौ प्रोतं प्रदूयेतैवं हास्य सर्वे पाप्मानः प्रदूयन्ते (छां.५.२४.३) इति च वक्ष्यमाणं वैश्वानरात्मविज्ञानफलं वैश्वानरात्मनं परं ब्रह्मेति ज्ञापयति॥२५॥
 </details>
 </details>
 
@@ -752,17 +803,14 @@ Moreover, there is the passage—"He eats the 'food' (i.e., enjoys bliss) in all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra supplies a further reason for the same conclusion.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतश्च वैश्वानरः परमात्मा –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Vaiśvānara (mentioned above) is the Supreme Self for the following reason also:
 </details>
@@ -773,6 +821,12 @@ The Vaiśvānara (mentioned above) is the Supreme Self for the following reason 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इतश्च वैश्वानरः परमात्मा –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ५८. स्मर्यमाणम् अनुमानं स्याद् इति ॥ १-२-२६ ॥
@@ -780,9 +834,21 @@ The Vaiśvānara (mentioned above) is the Supreme Self for the following reason 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. That which the text refers to is an inferential mark – thus.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 26. Smaryamāṇamanumānam syāditi (58)**
+
+What is thus recognised (Note 472) (in the context here as constituting the body of Vaiśvānara) gives rise to an inference (that Vaiśvānara means the Supreme Self).
+
+> **Note 472:** Śaṅkara takes smaryamāṇam in the sense of 'mentioned in the Smṛtis.' Rāmānuja renders it as 'remembered' or 'recognised'. Compare Sūtra 31 where smṛti has the meaning of 'continued remembrance constituting worship.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -803,15 +869,6 @@ The Vaiśvānara (mentioned above) is the Supreme Self for the following reason 
 
 ॥ **स्मर्यमाणम् अनुमानं स्याद् इति** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 26. Smaryamāṇamanumānam syāditi (58)**
-
-What is thus recognised (Note 472) (in the context here as constituting the body of Vaiśvānara) gives rise to an inference (that Vaiśvānara means the Supreme Self).
-
-> **Note 472:** Śaṅkara takes smaryamāṇam in the sense of 'mentioned in the Smṛtis.' Rāmānuja renders it as 'remembered' or 'recognised'. Compare Sūtra 31 where smṛti has the meaning of 'continued remembrance constituting worship.'
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -821,9 +878,22 @@ What is thus recognised (Note 472) (in the context here as constituting the body
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text describes the shape of Vaiśvānara, of whom heaven, &c., down to earth constitute the several limbs;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Beginning with the sky and ending with the earth, the (corporeal) form of Vaiśvānara is taught here, there being a reference to each member thereof in detail.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में द्युलोक से लेकर पृथ्वी तक सभी को एक-एक अवयव बतलाते हुए वैश्वानर आत्मा के सम्पूर्ण रूप का वर्णन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -835,16 +905,6 @@ The text describes the shape of Vaiśvānara, of whom heaven, &c., down to earth
 
 स्मर्यमाण-शब्दस्य विशेष्यं दर्शयन् सूत्रं व्याचष्टे — **द्यु-प्रभृती**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Beginning with the sky and ending with the earth, the (corporeal) form of Vaiśvānara is taught here, there being a reference to each member thereof in detail.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में द्युलोक से लेकर पृथ्वी तक सभी को एक-एक अवयव बतलाते हुए वैश्वानर आत्मा के सम्पूर्ण रूप का वर्णन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -854,17 +914,14 @@ Beginning with the sky and ending with the earth, the (corporeal) form of Vaiśv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it is known from Scripture and Smr̥ti that such is the shape of the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तच्च श्रुतिस्मृतिषु परमपुरुषरूपतया प्रसिद्धम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And that form is, in the Śrutis and Smṛtis, well-known to constitute the body of the Highest Person.
 </details>
@@ -872,6 +929,12 @@ And that form is, in the Śrutis and Smṛtis, well-known to constitute the body
 <details><summary>ललित-कृष्णः</summary>
 
 श्रुति और स्मृतियों में परब्रह्म परमात्मा का जैसा रूप, प्रसिद्ध रूप से मिलता है वैसा ही रूप वैश्वानर को भी बतलाया गया,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्च श्रुतिस्मृतिषु परमपुरुषरूपतया प्रसिद्धम्।
 </details>
 </details>
 
@@ -883,9 +946,22 @@ And that form is, in the Śrutis and Smṛtis, well-known to constitute the body
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, therefore, we recognise that shape as referred to in the text, this supplies an inferential mark of Vaiśvānara being the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That same form is here recalled to mind to the effect that that form is indeed the same as this form; that is, what is so recognised helps an inference, or, in other words, forms the basis of a logical inference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिससे ज्ञात होता है कि वैश्वानर, परमात्मा का ही नाम है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -898,16 +974,6 @@ When, therefore, we recognise that shape as referred to in the text, this suppli
 **लिङ्गम् इत्य् अर्थ** इति — अनुमान-शब्दः करणार्थ-ल्युडन्तः,  
 श्रुति-लिङ्ग-वाक्येत्यादि-सूत्र-पठित-लिङ्ग-परश् चेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That same form is here recalled to mind to the effect that that form is indeed the same as this form; that is, what is so recognised helps an inference, or, in other words, forms the basis of a logical inference.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिससे ज्ञात होता है कि वैश्वानर, परमात्मा का ही नाम है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -917,9 +983,24 @@ That same form is here recalled to mind to the effect that that form is indeed t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The 'thus' (iti) in the Sūtra denotes a certain mode,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'thus' (Note 473) denotes the manner (in which the above-said body of Vaiśvānara is here recognised).
+
+> **Note 473:** Iti is sometimes used to indicate a cause or reason. Hence the explanation given here to the effect that the word is used in a different sense here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ "इति" शब्द प्रकारवाची है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -936,18 +1017,6 @@ That same form is here recalled to mind to the effect that that form is indeed t
 
 अनुमान-शब्देन हेतुत्व-सिद्धेर् **इति**-शब्द-वैयर्थ्यम् इत्य् अत्राह — **इति-शब्द** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'thus' (Note 473) denotes the manner (in which the above-said body of Vaiśvānara is here recognised).
-
-> **Note 473:** Iti is sometimes used to indicate a cause or reason. Hence the explanation given here to the effect that the word is used in a different sense here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ "इति" शब्द प्रकारवाची है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -957,9 +1026,22 @@ The word 'thus' (Note 473) denotes the manner (in which the above-said body of V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that is to say, 'a shape of such a kind being recognised in the text enables us to infer that Vaiśvānara is the highest Self.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The body, which is of this nature and is (here) recognised, forms the basis of the logical inference that Vaiśvānara is the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रत्यभिज्ञा का विषय ऐसे रूप वाला वैश्वानर शब्द परमात्मा का ज्ञापक है। श्रुति-स्मृति में ऐसा रूप परमात्मा का ही प्रसिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -970,16 +1052,6 @@ that is to say, 'a shape of such a kind being recognised in the text enables us 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 इति-शब्दार्थेनान्वितं वाक्यार्थम् आह — **इत्थम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The body, which is of this nature and is (here) recognised, forms the basis of the logical inference that Vaiśvānara is the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रत्यभिज्ञा का विषय ऐसे रूप वाला वैश्वानर शब्द परमात्मा का ज्ञापक है। श्रुति-स्मृति में ऐसा रूप परमात्मा का ही प्रसिद्ध है।
 </details>
 </details>
 
@@ -1014,9 +1086,22 @@ The body, which is of this nature and is (here) recognised, forms the basis of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For in Scripture and Smr̥ti alike the highest Person is declared to have such a shape. Cp. e.g. the text of the Átharvaṇas. 'Agni is his head, the sun and moon his eyes, the regions his cars, his speech the Vedas disclosed, the wind his breath, his heart the Universe; from his feet came the earth; he is indeed the inner Self of all things' (Mu. Up. II, I, 4). 'Agni' in this passage denotes the heavenly world, in agreement with the text 'that world indeed is Agni.' And the following Smrr̥ti texts: 'He of whom the wise declare the heavenly world to be the head, the ether the navel, sun and moon the eyes, the regions the ears, the earth the feet; he whose Self is unfathomable is the leader of all beings'; and 'of whom Agni is the mouth, heaven the head, the ether the navel, the earth the feet, the sun the eye, the regions the ear; worship to him, the Self of the Universe!'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in the Śrutis and Smṛtis, that body, which is of this nature, is well-known to belong to the Highest Person. It is declared thus in the Ātharvaṇa—"Agni (or the celestial world of fire) is His head, His two eyes are the moon and the sun, His two ears are the quarters, the Vedas are His uttered speech, all the moving air is His breath, His heart is the whole universe, His two feet are the earth. Indeed, He is the Internal Self of all beings." (Muṇḍ. Up. II. 1. 4). Here agni means the celestial world of fire, because it is mentioned in the scriptures—"That world, indeed, is agni." (Bṛih. Up. VI. 2. 9). The sages also declare thus: "The seers say that His head is heaven, the sky is indeed His navel, His two eyes are the moon and the sun, His two ears are the regions of space; know that the earth is His two feet, and that He is in Himself unthinkable and is the leader of all beings." (?) (They) also (say)—"He whose mouth is the fire, whose head is heaven, whose navel is the sky, whose two feet are the earth, whose eye is the sun, whose ear is the quarters—to Him, who is the Self of the universe, (we) bow." (M. B. XII. 46. 70).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि आथर्वण संहिता में—"इस परमेश्वर का मस्तक अग्नि, नेत्र सूर्य और चन्द्रमा, कान दिशायें, वाणी वेद, प्राण वायु, हृदय विश्व है, इसके दोनों पैरों से पृथ्वी उत्पन्न हुई है, यही समस्त प्राणियों का अन्तरात्मा है।" इस वाक्य में अग्नि का अर्थ द्युलोक है जैसा कि—"यह द्युलोक अग्नि स्वरूप है" इस श्रुति वाक्य से ज्ञात होता है। महामुनि वेदव्यास जी ने भी ऐसे ही रूप का स्मरण किया है—"विद्वत्गण द्युलोक को जिनका मस्तक, आकाश को नाभि, सूर्य-चन्द्र को नेत्र, दिशाओं को कर्ण, एवं पृथ्वी को चरण बतलाते हैं, वे ही अचिन्त्य सर्वान्तर्यामी परमात्मा हैं।" तथा—"अग्नि जिनका मुख, द्युलोक मस्तक, आकाश नाभि, पृथ्वी चरण, सूर्य नेत्र, दिशायें कान हैं, उन लोकात्मा को प्रणाम है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1038,16 +1123,6 @@ For in Scripture and Smr̥ti alike the highest Person is declared to have such a
 "यस्याग्निर् आस्यम्" इत्य् अत्राग्नि-शब्दः  
 प्रसिद्धाग्नि-परः, "द्यौर् मूर्धे"ति पृथग् उक्तेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in the Śrutis and Smṛtis, that body, which is of this nature, is well-known to belong to the Highest Person. It is declared thus in the Ātharvaṇa—"Agni (or the celestial world of fire) is His head, His two eyes are the moon and the sun, His two ears are the quarters, the Vedas are His uttered speech, all the moving air is His breath, His heart is the whole universe, His two feet are the earth. Indeed, He is the Internal Self of all beings." (Muṇḍ. Up. II. 1. 4). Here agni means the celestial world of fire, because it is mentioned in the scriptures—"That world, indeed, is agni." (Bṛih. Up. VI. 2. 9). The sages also declare thus: "The seers say that His head is heaven, the sky is indeed His navel, His two eyes are the moon and the sun, His two ears are the regions of space; know that the earth is His two feet, and that He is in Himself unthinkable and is the leader of all beings." (?) (They) also (say)—"He whose mouth is the fire, whose head is heaven, whose navel is the sky, whose two feet are the earth, whose eye is the sun, whose ear is the quarters—to Him, who is the Self of the universe, (we) bow." (M. B. XII. 46. 70).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि आथर्वण संहिता में—"इस परमेश्वर का मस्तक अग्नि, नेत्र सूर्य और चन्द्रमा, कान दिशायें, वाणी वेद, प्राण वायु, हृदय विश्व है, इसके दोनों पैरों से पृथ्वी उत्पन्न हुई है, यही समस्त प्राणियों का अन्तरात्मा है।" इस वाक्य में अग्नि का अर्थ द्युलोक है जैसा कि—"यह द्युलोक अग्नि स्वरूप है" इस श्रुति वाक्य से ज्ञात होता है। महामुनि वेदव्यास जी ने भी ऐसे ही रूप का स्मरण किया है—"विद्वत्गण द्युलोक को जिनका मस्तक, आकाश को नाभि, सूर्य-चन्द्र को नेत्र, दिशाओं को कर्ण, एवं पृथ्वी को चरण बतलाते हैं, वे ही अचिन्त्य सर्वान्तर्यामी परमात्मा हैं।" तथा—"अग्नि जिनका मुख, द्युलोक मस्तक, आकाश नाभि, पृथ्वी चरण, सूर्य नेत्र, दिशायें कान हैं, उन लोकात्मा को प्रणाम है।" इत्यादि।
-</details>
 </details>
 
 ## द्युप्रभृतीनां वैश्वानरावयत्वरूपणम्
@@ -1066,9 +1141,22 @@ Indeed, in the Śrutis and Smṛtis, that body, which is of this nature, is well
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Now our text declares the heavenly world and so on to constitute the head and the other limbs of Vaiśvānara. For Kaikeya on being asked by the R̥shis to instruct them as to the Vaśvānara Self recognises that they all know something about the Vaiśvānara Self while something they do not know(for thus only we can explain his special questions), and then in order to ascertain what each knows and what not, questions them separately.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here also (i.e., in the context under reference) heaven and such other things are mentioned as forming the head and the other limbs of Vaiśvānara. Accordingly, by those great sages, Aupamanyava and the others, the king of the Kekayas was asked—"You now worship none other than the Ātman known as Vaiśvānara; teach us that same Being" (Chhānd. Up. V. 11. 6): and he became desirous of teaching to them the Ātman known as Vaiśvānara. From the fact that their specific question (relating to Vaiśvānara) would otherwise be inappropriate, he made out that they did know something, but did not also know something (else), about the Ātman known as Vaiśvānara; and then, with the object of learning what part they knew and what they knew not, he put questions to them one after another.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त स्मृति वाक्य में भी द्युलोक आदि को वैश्वानर के अंगों के रूप में वर्णन किया गया है। उन उपमन्यु आदि महर्षियों द्वारा "आप वैश्वानर आत्मा के ज्ञाता हैं, उन्हीं का उपदेश करें" ऐसा पूछने पर केकय राज अश्वपति ने वैश्वानर तत्त्व के उपदेश की इच्छा से, बिना कुछ सामान्य ज्ञान हुए, विशेष तत्त्व का ज्ञान हो नहीं सकता ऐसा विचार कर, ये लोग आत्मतत्त्व को कितना जानते हैं कितना नहीं, इसको जानने के लिए, उन लोगों में से प्रत्येक से अलग-अलग प्रश्न किया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1092,16 +1180,6 @@ Indeed, in the Śrutis and Smṛtis, that body, which is of this nature, is well
 **विशेष-प्रश्नान्यथानुपपत्त्ये**ति — न ह्य् आत्म-ब्रह्मादि-शब्दैः प्रश्नः कृतः, वैश्वानर-शब्देन हि प्रश्नः;  
 अनेन द्यु-प्रभृतीनाम् अपूर्व-नाम-निर्देश-हेतुश् चोक्तो भवति, अज्ञातांशः सर्वो ऽपि ह्य् उपदेष्टव्यः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here also (i.e., in the context under reference) heaven and such other things are mentioned as forming the head and the other limbs of Vaiśvānara. Accordingly, by those great sages, Aupamanyava and the others, the king of the Kekayas was asked—"You now worship none other than the Ātman known as Vaiśvānara; teach us that same Being" (Chhānd. Up. V. 11. 6): and he became desirous of teaching to them the Ātman known as Vaiśvānara. From the fact that their specific question (relating to Vaiśvānara) would otherwise be inappropriate, he made out that they did know something, but did not also know something (else), about the Ātman known as Vaiśvānara; and then, with the object of learning what part they knew and what they knew not, he put questions to them one after another.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त स्मृति वाक्य में भी द्युलोक आदि को वैश्वानर के अंगों के रूप में वर्णन किया गया है। उन उपमन्यु आदि महर्षियों द्वारा "आप वैश्वानर आत्मा के ज्ञाता हैं, उन्हीं का उपदेश करें" ऐसा पूछने पर केकय राज अश्वपति ने वैश्वानर तत्त्व के उपदेश की इच्छा से, बिना कुछ सामान्य ज्ञान हुए, विशेष तत्त्व का ज्ञान हो नहीं सकता ऐसा विचार कर, ये लोग आत्मतत्त्व को कितना जानते हैं कितना नहीं, इसको जानने के लिए, उन लोगों में से प्रत्येक से अलग-अलग प्रश्न किया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1113,17 +1191,14 @@ Here also (i.e., in the context under reference) heaven and such other things ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When thereupon Aupamanyava replies that he meditates on heaven only as the Self, Kaikeya, in order to disabuse him from the notion that heaven is the whole Vaiśvānara Self, teaches him that heaven is the head of Vaiśvānara,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र औपमन्यव कं त्वमात्मानमुपास्से (छां.५.१.६) इति पृष्टे दिवमेव भगवो राजन् (छा.५.१२.१) इति तेन चोक्ते दिवि तस्य पूर्णवैश्वानरात्मबुद्धिं निवर्तयन्वैश्वानरस्य द्यौर्मूधा?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Then, on his asking—"Aupamanyava, who is the Ātman you worship?" (Chhānd. Up. V. 12. 1) he received the answer "Revered king, (I worship) nothing else than heaven." (Chhānd. Up. V. 12. 1). Thereafter, while trying to remove from him his idea that heaven constitutes the whole of the Ātman known as Vaiśvānara, he (i.e., the king Aśvapati) taught him that heaven forms only the head of Vaiśvānara,
 </details>
@@ -1134,6 +1209,12 @@ Then, on his asking—"Aupamanyava, who is the Ātman you worship?" (Chhānd. Up
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्र औपमन्यव कं त्वमात्मानमुपास्से (छां.५.१.६) इति पृष्टे दिवमेव भगवो राजन् (छा.५.१२.१) इति तेन चोक्ते दिवि तस्य पूर्णवैश्वानरात्मबुद्धिं निवर्तयन्वैश्वानरस्य द्यौर्मूधा?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति चोपदिशंस् तस्या वैश्वानरांश-भूताया दिवः "सुतेजा" इति गुण-नामधेयं प्राचिख्यपत् ।
@@ -1141,9 +1222,22 @@ Then, on his asking—"Aupamanyava, who is the Ātman you worship?" (Chhānd. Up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that of heaven which thus is a part only of Vaiśvānara, Sutejas is the special name.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and told him that heaven, which forms a part of Vaiśvānara, has the name sutejaḥ (or the beautifully brilliant one) which is significant of its quality (of beautiful brilliancy).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वैश्वानर के अंशभूत द्युलोक को "सुतेजाः" गुण वाला बतलाया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1160,16 +1254,6 @@ and that of heaven which thus is a part only of Vaiśvānara, Sutejas is the spe
 आपो वेगवत्त्वाद् रयिः, रयो हि वेगः, इकारान्तत्वं छान्दसम् ।  
 रै-रूप-धन-प्राप्ति-हेतुत्वाद् वा रयिः, पृथिवी प्राण्याधारत्वात् प्रतिष्ठेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and told him that heaven, which forms a part of Vaiśvānara, has the name sutejaḥ (or the beautifully brilliant one) which is significant of its quality (of beautiful brilliancy).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वैश्वानर के अंशभूत द्युलोक को "सुतेजाः" गुण वाला बतलाया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1181,22 +1265,14 @@ and told him that heaven, which forms a part of Vaiśvānara, has the name sutej
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly he is thereupon told by the other R̥shis that they meditate only on sun, air, ether, and earth, and informs them in return that the special names of these beings are 'the omniform,' 'he who moves in various ways,' 'the full one,''wealth and 'firm rest,' and that these all are mere members of the Vaiśvānara Self, viz. its eyes, breath, trunk, bladder, and feet.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं सत्ययज्ञादिभः आदित्यवाय्याकाशाप्पृथिवीनामेकैकेनैकैकमुपास्यमानतया कथितानां विश्वरूपः, पृथग्वर्त्मा, बहुलो, रयिः, प्रतिष्ठा, इत्येकैकगुणनामधेयानि वैश्वानरात्मनश्चक्षुःप्राणसन्देहवस्तिपादावयवत्वं चोपदिष्टम्।
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-विश्वस्य रूपकत्वात् प्रकाशकत्वाद् आदित्यो विश्वरूपः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, on Satyayajña and the others mentioning that they severally had, for their objects of worship, the sun, the air, the sky, the water, the earth, one for each, they were one after another taught that these (objects of worship) have the names, viśvarūpa, pṛthagvartman, bahula, rayi, and pratiṣṭhā, which (names) are significant of the attributes (Note 474) (respectively possessed by those objects of worship), and that the sun and the other objects of worship respectively form the eye, the breath, the trunk (sandeha), the bladder and the feet, so as to constitute the limbs of the Ātman known as Vaiśvānara.
 
@@ -1209,12 +1285,36 @@ Similarly, on Satyayajña and the others mentioning that they severally had, for
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं सत्ययज्ञादिभः आदित्यवाय्याकाशाप्पृथिवीनामेकैकेनैकैकमुपास्यमानतया कथितानां विश्वरूपः, पृथग्वर्त्मा, बहुलो, रयिः, प्रतिष्ठा, इत्येकैकगुणनामधेयानि वैश्वानरात्मनश्चक्षुःप्राणसन्देहवस्तिपादावयवत्वं चोपदिष्टम्।
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+विश्वस्य रूपकत्वात् प्रकाशकत्वाद् आदित्यो विश्वरूपः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सन्देहो मध्य-काय उच्यते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word sandeha means the middle part of the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शरीर के मध्यभाग को सन्देह कहते हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1232,16 +1332,6 @@ Similarly, on Satyayajña and the others mentioning that they severally had, for
 **गुण-नामधेयानी**त्य् अनेनान्यद् अपि प्रयोजनं फलितम्, न केवलं नाम-धेयानि, अपि तु गुण-नामधेयानि;  
 तत्-तद्-गुणकत्वं मूर्धादित्वेनोपदिष्टानां द्यु-प्रभृतीनाम् अनुसन्धेयम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word sandeha means the middle part of the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शरीर के मध्यभाग को सन्देह कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1251,9 +1341,22 @@ The word sandeha means the middle part of the body.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The shape thus described in detail can belong to the highest Self only, and hence Vaiśvānara is none other but the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, that form, which is characterised by having the heaven etc., for the head, etc., in the manner stated above, belongs only to the Highest Person. Therefore Vaiśvānara is undoubtedly the Highest Person Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार जो द्युमूर्धादि-विशिष्ट रूप परमात्मा का प्रसिद्ध है उसे ही वैश्वानर का बतलाया गया, इससे स्पष्ट हो जाता है कि वैश्वानर परमात्मा ही हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1288,16 +1391,6 @@ The shape thus described in detail can belong to the highest Self only, and henc
 स्मर्यमाण-शब्दश् च प्रत्यभिज्ञायमानोपस्थापकः,  
 तर्क-पादे "अनुस्मृतेश् चे"त्य् अत्रानुस्मृति-शब्दस्य प्रत्यभिज्ञा-परत्वेन सूत्र-कारैः प्रयुक्तत्वात् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, that form, which is characterised by having the heaven etc., for the head, etc., in the manner stated above, belongs only to the Highest Person. Therefore Vaiśvānara is undoubtedly the Highest Person Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार जो द्युमूर्धादि-विशिष्ट रूप परमात्मा का प्रसिद्ध है उसे ही वैश्वानर का बतलाया गया, इससे स्पष्ट हो जाता है कि वैश्वानर परमात्मा ही हैं।
-</details>
 </details>
 
 ## उत्तरसूत्रावतरणम्
@@ -1309,9 +1402,22 @@ Accordingly, that form, which is characterised by having the heaven etc., for th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra meets a further doubt as to this decision not yet being well established.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, he (i.e., the Sūtrakāra) takes up for consideration the doubt that it may not be possible to establish conclusively (that Vaiśvānara means the Supreme Self), and removes it thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुनः अनिर्णय की आशंका करके परिहार करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1325,16 +1431,6 @@ The next Sūtra meets a further doubt as to this decision not yet being well est
 अर्थ-चतुष्टये प्रयोग-साधारण्याद् अनिर्णयः पूर्वम् उक्तः,  
 इदानीं तु विशेषक-धर्माणां ब्रह्म-शब्दादीनां तत्-तद्-अनुरूप-विशेषकाच् छब्दादेः प्रतिरोधाद् अनिर्णयो विवक्षितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, he (i.e., the Sūtrakāra) takes up for consideration the doubt that it may not be possible to establish conclusively (that Vaiśvānara means the Supreme Self), and removes it thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुनः अनिर्णय की आशंका करके परिहार करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1344,9 +1440,17 @@ Again, he (i.e., the Sūtrakāra) takes up for consideration the doubt that it m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 27\. Should it be said that it is not so, on account of the word, &c., and on account of the abiding within; we say, no;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 27. Śabdādibhyo'ntaḥ pratiṣṭhānāchcha neti chenna**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1363,11 +1467,6 @@ Again, he (i.e., the Sūtrakāra) takes up for consideration the doubt that it m
 
 ॥ **शब्दादिभ्यो ऽन्तः-प्रतिष्ठानाच् च नेति चेन् न तथा दृष्ट्य्-उपदेशाद् असम्भवात् पुरुषम् अपि चैनम् अधीयते** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 27. Śabdādibhyo'ntaḥ pratiṣṭhānāchcha neti chenna**
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1377,21 +1476,24 @@ Again, he (i.e., the Sūtrakāra) takes up for consideration the doubt that it m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 on account of meditation being taught thus, on account of impossibility; and because they read of him as person.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा दृष्ट्युपदेशादसम्भवात्पुरुषमपि चैनमधीयते ॥ १-२-२७ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **tathādṛṣṭyupadeśādasambhavāt puruṣamapi chainamadhīyate (59)**
 
 If it be urged that (Vaiśvānara) is not (the Supreme Self), for the reason, among others, (that there is the use) of the word (agni or 'fire' in grammatical equation therewith), and also for the reason that he (Agni) is firmly seated within the body, it is replied that it cannot be so; because it is the worship of the Supreme Self so qualified that is taught (here), and because (also) it is impossible (for the digestive heat of the stomach to possess the qualities attributed here to Vaiśvānara); moreover, some read of Him in their scriptures as the Person (Puruṣa).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा दृष्ट्युपदेशादसम्भवात्पुरुषमपि चैनमधीयते ॥ १-२-२७ ॥
 </details>
 </details>
 
@@ -1409,9 +1511,24 @@ If it be urged that (Vaiśvānara) is not (the Supreme Self), for the reason, am
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An objection is raised. Vaiśvānara cannot be ascertained to be the highest Self, because, on the account of the text and of the abiding within, we can understand by the Vaiśvānara in our text the intestinal fire also. The text to which we refer occurs in the Vaiśvānara-vidyā of the Vājasaneyins, 'This one is the Agni Vaiśvānara,' where the two words 'Agni' and 'Vaiśvānara' are exhibited in co-ordination.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been already stated to the effect that it is conclusively established that Vaiśvānara is the Supreme Self—that is not right; because the gastric fire also is meant to be referred to here, "for the reason, among others, (that there is the use) of the word (agni in grammatical equation therewith), and also for the reason that he (Agni) is firmly seated within the body." Indeed, that word (so used here) is learnt from the scripture to be agni, inasmuch as it is in grammatical equation with Vaiśvānara in the passage "This same agni (or fire) is Vaiśvānara" (Note 475) occurring in that scriptural context of the Vājins which relates to the worship of Vaiśvānara.
+
+> **Note 475:** Vide Śat. Br. X. 6. 1. 11.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि—वैश्वानर परमात्मा ही है, सो यह समझ में नहीं आता, क्योंकि शब्द आदि तथा आभ्यन्तर स्थित होने से, जाठराग्नि की प्रतीति होती है। वाजसनेय के वैश्वानर के प्रकरण में जैसे—वैश्वानर शब्द के साथ अग्नि शब्द का सामानाधिकरण्य अभेद रूप से कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1435,18 +1552,6 @@ An objection is raised. Vaiśvānara cannot be ascertained to be the highest Sel
 एतत्-प्रकरणस्थम् अग्नि-त्रय-कल्पनं प्राणाहुत्याधारत्वं चादि-शब्दोपात्तम्, सन्निकृष्टत्वात्;  
 एतद्-अभिप्रायेण **वाजिनां वैश्वानर-विद्या-प्रकरणे**, **वाजसनेयिनः समामनन्ती**ति चोक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been already stated to the effect that it is conclusively established that Vaiśvānara is the Supreme Self—that is not right; because the gastric fire also is meant to be referred to here, "for the reason, among others, (that there is the use) of the word (agni in grammatical equation therewith), and also for the reason that he (Agni) is firmly seated within the body." Indeed, that word (so used here) is learnt from the scripture to be agni, inasmuch as it is in grammatical equation with Vaiśvānara in the passage "This same agni (or fire) is Vaiśvānara" (Note 475) occurring in that scriptural context of the Vājins which relates to the worship of Vaiśvānara.
-
-> **Note 475:** Vide Śat. Br. X. 6. 1. 11.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि—वैश्वानर परमात्मा ही है, सो यह समझ में नहीं आता, क्योंकि शब्द आदि तथा आभ्यन्तर स्थित होने से, जाठराग्नि की प्रतीति होती है। वाजसनेय के वैश्वानर के प्रकरण में जैसे—वैश्वानर शब्द के साथ अग्नि शब्द का सामानाधिकरण्य अभेद रूप से कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1460,22 +1565,14 @@ What has been already stated to the effect that it is conclusively established t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in the section under discussion the passage, 'the heart is the Gārhapatya fire, the mind the Anvāhārya-pacana fire, the mouth the Āhavanīya fire' (Cḥ. Up. V, 18, 2), represents the Vaiśvānara in so far as abiding within the heart and so on as constituting the triad of sacred fires.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्मिन्प्रकरणे च हृदयं गार्हापत्यो मनोऽन्वाहार्यपचन आस्यमाहवनीयः (छां.५.१८.२) इति वैश्वानरस्य हृदयादिस्थस्याग्नित्रयकल्पनं क्रियते।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**अस्मिन् प्रकरणे चे**ति — च-शब्देन वाजिनाम् अप्य् अस्तीति सूचितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this context also (which is now under reference), there is the passage—"The heart is the gārhapatya fire, the mind is the anvāhārya fire, and the mouth is the āhavanīya fire" (Note 476) (Chhānd. Up. V. 18. 2); and in it, the Vaiśvānara, existing in the heart, etc., is made to assume the character of the three fires.
 
@@ -1488,6 +1585,17 @@ In this context also (which is now under reference), there is the passage—"The
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अस्मिन्प्रकरणे च हृदयं गार्हापत्यो मनोऽन्वाहार्यपचन आस्यमाहवनीयः (छां.५.१८.२) इति वैश्वानरस्य हृदयादिस्थस्याग्नित्रयकल्पनं क्रियते।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**अस्मिन् प्रकरणे चे**ति — च-शब्देन वाजिनाम् अप्य् अस्तीति सूचितम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > तद् यद् भक्तं प्रथमम् आगच्छेत् तद् धोमीयं स यां प्रथमाम् आहुतिं जुहुयात् तां जुहुयात् प्राणाय स्वाहा (छां.५.१९.१)
@@ -1497,9 +1605,24 @@ In this context also (which is now under reference), there is the passage—"The
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover the text, 'The first food which a man may take is in the place of Soma. And he who offers that first oblation should offer it to Prāṇa' (V, 19, 1), intimates that Vaiśvānara is the abode of the offering to Prāṇa.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then there is the passage beginning thus—"Therefore, that food which is first served, that is to be offered as in a sacrifice. He who offers in sacrifice that first offering, let him sacrifice it by saying prāṇāya svāhā," (Note 477) (Chhānd. Up. V. 19. 1). From this, it is made out that Vaiśvānara forms also the recipient of the offering of food given to the prāṇa (or the principal vital air).
+
+> **Note 477:** This means: "May the food I offer become a sacrificial offering unto the deity presiding over the principal vital air." (Vide Taitt. Ār. VI. 33).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो अन्न पहिले आवे उसका हवन करना चाहिए उस समय वह भोक्ता जो प्रथम आहुति दे उसे 'प्राणाय स्वाहा' कहकर दे" इत्यादि में भी प्राणाहुति के आधार रूप से वैश्वानर की ही प्रतीति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1511,18 +1634,6 @@ Moreover the text, 'The first food which a man may take is in the place of Soma.
 
 **अग्नि-त्रय-कल्पनं क्रियत** इति — अग्नि-त्रय-कल्पनेन होमाधारत्व-मात्रं फलितम्,  
 होमाधारत्व-विशेषम् आह — **तद् यद् भक्तम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then there is the passage beginning thus—"Therefore, that food which is first served, that is to be offered as in a sacrifice. He who offers in sacrifice that first offering, let him sacrifice it by saying prāṇāya svāhā," (Note 477) (Chhānd. Up. V. 19. 1). From this, it is made out that Vaiśvānara forms also the recipient of the offering of food given to the prāṇa (or the principal vital air).
-
-> **Note 477:** This means: "May the food I offer become a sacrificial offering unto the deity presiding over the principal vital air." (Vide Taitt. Ār. VI. 33).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो अन्न पहिले आवे उसका हवन करना चाहिए उस समय वह भोक्ता जो प्रथम आहुति दे उसे 'प्राणाय स्वाहा' कहकर दे" इत्यादि में भी प्राणाहुति के आधार रूप से वैश्वानर की ही प्रतीति होती है।
 </details>
 </details>
 
@@ -1537,9 +1648,22 @@ Then there is the passage beginning thus—"Therefore, that food which is first 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the Vājasaneyins declare that Vaiśvānara abides within man, viz. in the passage 'He who knows this Agni Vaiśvānara shaped like a man abiding within man.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly the Vājasaneyins declare in their scriptures that Vaiśvānara exists within the person, as in this passage—"Indeed, he who knows this fire, Vaiśvānara, in this manner to have the nature of a person and to be placed within the person, etc." (Śat. Br. X. 6. 1. 11).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा वाजसनेय संहिता में इस वैश्वानर आत्मा को जीव-शरीर का अभ्यन्तर्वर्ती भी कहा गया है—"जो पुरुष के देहान्तर्वर्ती पुरुषाकृति वैश्वानर अग्नि को जानते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1552,16 +1676,6 @@ In the same way the Vājasaneyins declare that Vaiśvānara abides within man, v
 अग्नि-शब्द-निर्देश-सहितम् अन्तः-प्रतिष्ठानं विवक्षितम् ।  
 अन्तः-प्रतिष्ठत्व-मात्रं हि परस्यापि सम्भवति —  
 "स यो हैतम् एवम् अग्निं वैश्वानरं पुरुष-विधं पुरुषे ऽन्तः-प्रतिष्ठितं वेद" इति हि श्रूयते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly the Vājasaneyins declare in their scriptures that Vaiśvānara exists within the person, as in this passage—"Indeed, he who knows this fire, Vaiśvānara, in this manner to have the nature of a person and to be placed within the person, etc." (Śat. Br. X. 6. 1. 11).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा वाजसनेय संहिता में इस वैश्वानर आत्मा को जीव-शरीर का अभ्यन्तर्वर्ती भी कहा गया है—"जो पुरुष के देहान्तर्वर्ती पुरुषाकृति वैश्वानर अग्नि को जानते हैं।"
 </details>
 </details>
 
@@ -1576,9 +1690,22 @@ Similarly the Vājasaneyins declare in their scriptures that Vaiśvānara exists
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus Vaiśvānara appears in co-ordination with the word 'Agni,' is represented as the triad of sacred fires, is said to be the abode of the oblation to Breath, and to abide within man, he must be viewed as the intestinal fire, and it is therefore not true that he can be identified with the highest Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, that (Vaiśvānara) is in grammatical equation with the word agni (fire) and has assumed the character of the three fires; he forms the recipient of the offerings of food given to the prāṇa (or the principal vital air), and he is also firmly seated within the body. For all these reasons, 'Vaiśvānara' is also made out to be that (fire) which belongs to the 'stomach'. Therefore, this (Vaiśvānara) cannot absolutely mean the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार अग्नि के साथ अभेद रूप से निर्देश, अग्नित्रय रूप से कल्पना, प्राणाहुति की अधिकरणता तथा शरीराभ्यन्तर स्थिति आदि से वैश्वानर, जाठराग्नि ही प्रतीत होता है, एकमात्र परमात्मा ही वैश्वानर शब्दाभिधेय नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1605,16 +1732,6 @@ As thus Vaiśvānara appears in co-ordination with the word 'Agni,' is represent
 
 इति कृत्स्न-देह-व्याप्तत्वात् तस्य ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, that (Vaiśvānara) is in grammatical equation with the word agni (fire) and has assumed the character of the three fires; he forms the recipient of the offerings of food given to the prāṇa (or the principal vital air), and he is also firmly seated within the body. For all these reasons, 'Vaiśvānara' is also made out to be that (fire) which belongs to the 'stomach'. Therefore, this (Vaiśvānara) cannot absolutely mean the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार अग्नि के साथ अभेद रूप से निर्देश, अग्नित्रय रूप से कल्पना, प्राणाहुति की अधिकरणता तथा शरीराभ्यन्तर स्थिति आदि से वैश्वानर, जाठराग्नि ही प्रतीत होता है, एकमात्र परमात्मा ही वैश्वानर शब्दाभिधेय नहीं है।
-</details>
 </details>
 
 ## अग्न्याख्यदेवतायाः, तृतीयभूतस्य तेजसश्च वैश्वानरशब्दावाच्यत्वम्
@@ -1627,9 +1744,24 @@ Accordingly, that (Vaiśvānara) is in grammatical equation with the word agni (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This objection is set aside by the Sūtra. It is not so 'on account of meditation (on the highest Self) being taught thus,' i.e. as the text means to teach that the highest Brahman which, in the manner described before, has the three worlds for its body should be meditated upon as qualified by the intestinal fire which (like other beings) constitutes Brahman's body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, it is replied that it is not so; "because it is the worship of the Supreme Self so qualified (Note 478) that is taught (here)"; because the Vaiśvānara who has been mentioned above as having the three worlds for His body, and who is the Highest Brahman, is taught (here) for purposes of worship as having the gastric fire for His body and to be thus in association with that (gastric fire).
+
+> **Note 478:** The Sūtra uses the word dṛṣṭi, which usually refers only to pratīka worship. Here however the worship of the Brahman is meant.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त शंका असंगत है, जाठराग्नि का परमात्मा की दृष्टि से ही उपदेश किया गया है, अर्थात् त्रैलोक्य शरीरधारी के रूप से परब्रह्म को वैश्वानर कहा गया है, जाठराग्नि उनका शरीर-स्थानीय है, इसी दृष्टि से, जाठराग्नि-विशिष्ट रूप का उपास्य रूप से उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1654,18 +1786,6 @@ This objection is set aside by the Sūtra. It is not so 'on account of meditatio
 
 हेत्व्-आकाङ्क्षायां सौत्र-खण्डान्तरस्थं हेतु-वाचि-पदम् उपादत्ते — **तथा दृष्ट्य्-उपदेशाद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, it is replied that it is not so; "because it is the worship of the Supreme Self so qualified (Note 478) that is taught (here)"; because the Vaiśvānara who has been mentioned above as having the three worlds for His body, and who is the Highest Brahman, is taught (here) for purposes of worship as having the gastric fire for His body and to be thus in association with that (gastric fire).
-
-> **Note 478:** The Sūtra uses the word dṛṣṭi, which usually refers only to pratīka worship. Here however the worship of the Brahman is meant.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त शंका असंगत है, जाठराग्नि का परमात्मा की दृष्टि से ही उपदेश किया गया है, अर्थात् त्रैलोक्य शरीरधारी के रूप से परब्रह्म को वैश्वानर कहा गया है, जाठराग्नि उनका शरीर-स्थानीय है, इसी दृष्टि से, जाठराग्नि-विशिष्ट रूप का उपास्य रूप से उपदेश दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1675,9 +1795,22 @@ If it be so held, it is replied that it is not so; "because it is the worship of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the word 'Agni' denotes not only the intestinal fire,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In fact, it is not the mere gastric fire that is (here) understood by the use of the word agni and by means of the other reasons (given above);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अग्नि आदि शब्द केवल जाठराग्नि-बोधक ही नहीं हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1697,16 +1830,6 @@ For the word 'Agni' denotes not only the intestinal fire,
 
 **जाठरः प्रतिपाद्यते** — ज्ञाप्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In fact, it is not the mere gastric fire that is (here) understood by the use of the word agni and by means of the other reasons (given above);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अग्नि आदि शब्द केवल जाठराग्नि-बोधक ही नहीं हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1716,9 +1839,22 @@ In fact, it is not the mere gastric fire that is (here) understood by the use of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but also the highest Self in so far as qualified by the intestinal fire.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but, on the contrary, it is the Supreme Self who is associated with the gastric fire (as His body, that is so understood).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु जाठराग्नि-विशिष्ट रूप परमात्मा के भी बोधक हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1744,16 +1880,6 @@ but also the highest Self in so far as qualified by the intestinal fire.
 अग्नि-शब्द-त्रेता-कल्पनादि-लिङ्गान्वितेन वाक्येन परमात्मा अभिधीयत इति वार्थः ।  
 तदा त्रेता-कल्पनादिना अग्नि-द्वारा परमात्मा विशेष्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but, on the contrary, it is the Supreme Self who is associated with the gastric fire (as His body, that is so understood).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु जाठराग्नि-विशिष्ट रूप परमात्मा के भी बोधक हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1764,9 +1890,22 @@ but, on the contrary, it is the Supreme Self who is associated with the gastric 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But how is this to be known? --'On account of impossibility;' i.e. because it is impossible that the mere intestinal fire should have the three worlds for its body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be asked how this is arrived at, it is replied that (it is so arrived at) because it is impossible for the digestive heat of the stomach to have the qualities attributed here to Vaiśvānara.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि, ऐसा कैसे समझें तो केवल जाठराग्नि में, त्रैलोक्य-शरीरत्व सम्भव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1778,16 +1917,6 @@ but, on the contrary, it is the Supreme Self who is associated with the gastric 
 
 **असम्भवाद्** इति पदस्याकाङ्क्षां दर्शयति — **कथम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be asked how this is arrived at, it is replied that (it is so arrived at) because it is impossible for the digestive heat of the stomach to have the qualities attributed here to Vaiśvānara.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि, ऐसा कैसे समझें तो केवल जाठराग्नि में, त्रैलोक्य-शरीरत्व सम्भव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1798,9 +1927,22 @@ If it be asked how this is arrived at, it is replied that (it is so arrived at) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The true state of the case therefore is that the word Agni, which is understood to denote the intestinal fire, when appearing in co-ordination with the term Vaiśvānara represented as having the three worlds for his body, denotes (not the intestinal fire, but) the highest Self as qualified by that fire viewed as forming the body of the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that the mere digestive heat of the stomach cannot possibly have the three worlds for its body, and that in consequence the word, agni (fire), which is (here) made out to denote the digestive heat of the stomach, and is in grammatical equation with the Vaiśvānara known to have the three worlds for His body, denotes the Supreme Self Himself as having (that) gastric fire for His body and as having thus come to be associated therewith.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+त्रैलोक्य-शरीर-विशिष्ट रूप से प्रतिपन्न, वैश्वानर के साथ सामानाधिकरण्य रूप से प्रयुक्त, यदि कोई शब्द जाठराग्नि अर्थ का बोधक हो तो भी, यही समझना चाहिए कि जाठराग्नि परमात्मा का शरीर है और वह परमात्मा का ही बोधक है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1814,16 +1956,6 @@ The true state of the case therefore is that the word Agni, which is understood 
 
 जाठरस्य त्रैलोक्य-शरीरत्वासम्भवो ऽस्तु, ततः किम् अग्नि-शब्दस्य विशिष्ट-परत्व इत्य् अत्राह — **त्रैलोक्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that the mere digestive heat of the stomach cannot possibly have the three worlds for its body, and that in consequence the word, agni (fire), which is (here) made out to denote the digestive heat of the stomach, and is in grammatical equation with the Vaiśvānara known to have the three worlds for His body, denotes the Supreme Self Himself as having (that) gastric fire for His body and as having thus come to be associated therewith.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-त्रैलोक्य-शरीर-विशिष्ट रूप से प्रतिपन्न, वैश्वानर के साथ सामानाधिकरण्य रूप से प्रयुक्त, यदि कोई शब्द जाठराग्नि अर्थ का बोधक हो तो भी, यही समझना चाहिए कि जाठराग्नि परमात्मा का शरीर है और वह परमात्मा का ही बोधक है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1835,23 +1967,14 @@ The meaning is that the mere digestive heat of the stomach cannot possibly have 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus the Lord also says, 'As Vaiśvānara fire I abide in the body of living creatures
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथोक्तं भगवता अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-जाठर-विषयतया प्रसिद्धस्य शब्दस्य  
-तद्-विशिष्टे प्रवृत्तिं स्मृत्या दृढयति — **यथोक्तम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect it has been declared by the Lord thus:—"Becoming the Vaiśvānara (Note 479) I dwell in the bodies of all living beings;
 
@@ -1864,6 +1987,18 @@ To the same effect it has been declared by the Lord thus:—"Becoming the Vaiśv
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथोक्तं भगवता अहं वैश्वानरो भूत्वा प्राणिनां देहमाश्रितः।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+जाठर-विषयतया प्रसिद्धस्य शब्दस्य  
+तद्-विशिष्टे प्रवृत्तिं स्मृत्या दृढयति — **यथोक्तम्** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > प्राणापान-समायुक्तः पचाम्य् अन्नं चतुर्-विधम् (भ.गी.१५.१४)
@@ -1873,17 +2008,14 @@ To the same effect it has been declared by the Lord thus:—"Becoming the Vaiśv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and, being assisted by breath inspired and expired, digest the fourfold food' (Bha Gī. XIV, 15). 'As Vaiśvānara fire' here means 'embodied in the intestinal fire.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम् (भ.गी.१५.१४) इति जाठरानलशरीरो भूत्वेत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and in conjunction with the prāṇa and the apāna, I digest the four (Note 480) kinds of food." (B.G. XV. 14). The meaning is "(I do so) having the gastric fire for (My) body."
 
@@ -1896,6 +2028,12 @@ and in conjunction with the prāṇa and the apāna, I digest the four (Note 480
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्राणापानसमायुक्तः पचाम्यन्नं चतुर्विधम् (भ.गी.१५.१४) इति जाठरानलशरीरो भूत्वेत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् तद्-विशिष्टस्योपासनम् अत्रोपदिश्यते ।
@@ -1903,17 +2041,14 @@ and in conjunction with the prāṇa and the apāna, I digest the four (Note 480
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The Cḥāndogya text under discussion enjoins meditation on the highest Self embodied in the Vaiśvānara fire.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतस्तद्विशिष्टस्योपासनमत्रोपदिश्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Hence it is the worship of that Being who is associated with that (gastric fire as the body) that is taught here.
 </details>
@@ -1921,6 +2056,12 @@ Hence it is the worship of that Being who is associated with that (gastric fire 
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त वाक्य में जाठराग्नि-विशिष्ट ही उपास्य बतलाए गए हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतस्तद्विशिष्टस्योपासनमत्रोपदिश्यते।
 </details>
 </details>
 
@@ -1939,9 +2080,22 @@ Hence it is the worship of that Being who is associated with that (gastric fire 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Moreover the Vājasaneyins read of him, viz. the Vaiśvānara, as man or person, viz. in the passage 'That Agni Vaiśvānara is the person' (Sa. Brā. X, 6, 1, 11).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Moreover, some", that is, the Vājasaneyins, "read of Him in their scriptures as the Person (Puruṣa)" in the passage "He who is that Person is this same Agni known as Vaiśvānara." (Śat. Br. X. 6. 1. 11).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वाजसनेय में इन्हें ही पुरुष रूप बतलाया गया है—"यह वैश्वानर अग्नि ही पुरुष हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1962,16 +2116,6 @@ Hence it is the worship of that Being who is associated with that (gastric fire 
 न केवलम् अग्नित्वं पुरुषे ऽन्तः-प्रतिष्ठितत्वं च, किन्तु पुरुष-शब्द-वाच्यतयाप्य् अधीयत इत्य् अभिप्रायेणाह — **पुरुषम् अपि चे**ति ।  
 पुरुषत्वम् — पुरुष-शब्द-वाच्यत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Moreover, some", that is, the Vājasaneyins, "read of Him in their scriptures as the Person (Puruṣa)" in the passage "He who is that Person is this same Agni known as Vaiśvānara." (Śat. Br. X. 6. 1. 11).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वाजसनेय में इन्हें ही पुरुष रूप बतलाया गया है—"यह वैश्वानर अग्नि ही पुरुष हैं।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1983,9 +2127,22 @@ Hence it is the worship of that Being who is associated with that (gastric fire 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The intestinal fire by itself cannot be called a person; unconditioned personality belongs to the highest Self only. Compare 'the thousand-headed person' (R̥. Saṁh.), and 'the Person is all this' (Śve. Up. III, 15).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the mere gastric fire cannot be the Person (referred to here). Surely, it is possible only to the Supreme Self to be the unconditioned Person, such as is mentioned in the following and other passages:—"The Person (or Puruṣa) has a thousand heads... All this indeed is the Person." (R. V. X. 90. 1 & 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल जाठराग्नि मात्र, पुरुष नहीं हो सकता; एकमात्र परमात्मा को ही पुरुष रूप से स्मरण किया गया है—"सहस्रशीर्षा पुरुषः", "पुरुष एवेदं सर्वम्" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2018,16 +2175,6 @@ The intestinal fire by itself cannot be called a person; unconditioned personali
 अन्तः-प्रतिष्ठानस्य दुर्बलत्वान् निरुपाधिक-पुरुषत्व-श्रवणे सति  
 हेत्व्-अन्तराणाम् अपि दुर्बलत्वाच् च अतो यथोक्ताव् एव शङ्का-परिहारौ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the mere gastric fire cannot be the Person (referred to here). Surely, it is possible only to the Supreme Self to be the unconditioned Person, such as is mentioned in the following and other passages:—"The Person (or Puruṣa) has a thousand heads... All this indeed is the Person." (R. V. X. 90. 1 & 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल जाठराग्नि मात्र, पुरुष नहीं हो सकता; एकमात्र परमात्मा को ही पुरुष रूप से स्मरण किया गया है—"सहस्रशीर्षा पुरुषः", "पुरुष एवेदं सर्वम्" इत्यादि।
-</details>
 </details>
 
 ## अग्न्याख्यदेवतायाः तृतीयभूतस्य तेजसश्च वैश्वानरशब्दावाच्यत्वम्
@@ -2039,9 +2186,19 @@ Indeed, the mere gastric fire cannot be the Person (referred to here). Surely, i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 28\. For the same reasons not the divinity and the element.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 28. Ata eva na devatā bhūtañcha (60)**
+
+For these very reasons, (Vaiśvānara) is not the deity (sun) nor the element (tejas).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2053,13 +2210,6 @@ Indeed, the mere gastric fire cannot be the Person (referred to here). Surely, i
 
 **अत एव न देवता भूतश् च** ॥ 1-2-28 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 28. Ata eva na devatā bhūtañcha (60)**
-
-For these very reasons, (Vaiśvānara) is not the deity (sun) nor the element (tejas).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2069,9 +2219,24 @@ For these very reasons, (Vaiśvānara) is not the deity (sun) nor the element (t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the reasons stated Vaiśvānara can be neither the deity Fire, nor the elemental fire which holds the third place among the gross elements.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the same reasons as have been given above, (Note 481) there is no room to hold that either the deity (known as the sun-god) or even the third of the (five) great elements is Vaiśvānara.
+
+> **Note 481:** These reasons are that Vaiśvānara is described by the words, Ātman, Brahman and Puruṣa, that His worship destroys all sins, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त कारणों से ही, वैश्वानर शब्द, देवता या तृतीय महाभूत अग्नि का भी, वाचक नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2099,18 +2264,6 @@ For the reasons stated Vaiśvānara can be neither the deity Fire, nor the eleme
 **उक्तेभ्य एव हेतुभ्य** इति — आत्म-ब्रह्म-पुरुष-शब्द-निर्देशासङ्कुचित-फलावाप्ति-सर्व-पाप-प्रदाहादयः  
 सर्वे हेतवस् तयोरनुपपन्ना इति परिहार इत्य् अभिप्रायः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the same reasons as have been given above, (Note 481) there is no room to hold that either the deity (known as the sun-god) or even the third of the (five) great elements is Vaiśvānara.
-
-> **Note 481:** These reasons are that Vaiśvānara is described by the words, Ātman, Brahman and Puruṣa, that His worship destroys all sins, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त कारणों से ही, वैश्वानर शब्द, देवता या तृतीय महाभूत अग्नि का भी, वाचक नहीं है।
-</details>
 </details>
 
 ## अग्निशब्दादेः अव्यवधानेन भगवद्वाचकता
@@ -2122,9 +2275,21 @@ For the same reasons as have been given above, (Note 481) there is no room to ho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 29\. Jaimini thinks that there is no objection to (the word 'Agni') directly (denoting the highest Self).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 29. Sākṣādapyavirodham Jaiminiḥ (61)** (Note 482)
+
+Jaimini holds that there is nothing wrong even in (holding) that (the word agni) denotes directly and of itself (the Supreme Self).
+
+> **Note 482:** Śaṅkara under this Sūtra shows how the words, Agni and Vaiśvānara, can by themselves mean the Brahman. Rāmānuja thinks that only the word Agni is referred to here. His point is that both in Sūtras 27 and 29 Vaiśvānara is equated with Agni and through that equation identified with the Supreme Brahman. Thus the etymological interpretation of Vaiśvānara serves only as an example for a similar interpretation of Agni. It also follows from this that the attributes needed for the worship of Vaiśvānara as the Supreme Self have already been laid down in Sūtra 29. Now only the meaning of the word is given.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2143,15 +2308,6 @@ For the same reasons as have been given above, (Note 481) there is no room to ho
 
 अक्षरार्थम् आह — **जैमिनिर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 29. Sākṣādapyavirodham Jaiminiḥ (61)** (Note 482)
-
-Jaimini holds that there is nothing wrong even in (holding) that (the word agni) denotes directly and of itself (the Supreme Self).
-
-> **Note 482:** Śaṅkara under this Sūtra shows how the words, Agni and Vaiśvānara, can by themselves mean the Brahman. Rāmānuja thinks that only the word Agni is referred to here. His point is that both in Sūtras 27 and 29 Vaiśvānara is equated with Agni and through that equation identified with the Supreme Brahman. Thus the etymological interpretation of Vaiśvānara serves only as an example for a similar interpretation of Agni. It also follows from this that the attributes needed for the worship of Vaiśvānara as the Supreme Self have already been laid down in Sūtra 29. Now only the meaning of the word is given.
-</details>
 </details>
 
 ## सङ्गतिप्रदर्शनम्
@@ -2164,9 +2320,22 @@ Jaimini holds that there is nothing wrong even in (holding) that (the word agni)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far it has been maintained that the word 'Agni,' which stands in co-ordination with the term 'Vaiśvānara,' denotes the highest Self in so far as qualified by the intestinal fire constituting its body; and that hence the text under discussion enjoins meditation on the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the word, agni, in grammatical equation with Vaiśvānara, denotes the Supreme Self, inasmuch as He has the gastric fire for His body and is in that way qualified by that (association with the gastric fire as His body); and (also) that, only as so qualified, the Supreme Self is to be worshipped.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अग्नि शब्द का वैश्वानर के साथ, अभेद-भाव निर्दिष्ट होते हुए भी, जाठराग्नि शरीर होने से, तद्विशिष्ट परमात्मा का ही वाचक हो सकता है। वैसे ही परमात्मा के रूप को, उपास्य भी कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2196,16 +2365,6 @@ So far it has been maintained that the word 'Agni,' which stands in co-ordinatio
 न च क्लृप्ताम् एव रूढिम् आश्रित्यापर्यवसानाद् वैश्वानर-शरीरकः परमात्मा ऽभिधेयः,  
 अग्नि-शब्देनैवाग्नि-शरीरके परमात्मन्य् अभिहिते "अग्निर् वैश्वानरः" इत्य् एक-वाक्य-स्थ-वैश्वानर-शब्दस्याग्नि-शरीर-वाचित्वे पुनर्-उक्ति-प्रसङ्गात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the word, agni, in grammatical equation with Vaiśvānara, denotes the Supreme Self, inasmuch as He has the gastric fire for His body and is in that way qualified by that (association with the gastric fire as His body); and (also) that, only as so qualified, the Supreme Self is to be worshipped.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अग्नि शब्द का वैश्वानर के साथ, अभेद-भाव निर्दिष्ट होते हुए भी, जाठराग्नि शरीर होने से, तद्विशिष्ट परमात्मा का ही वाचक हो सकता है। वैसे ही परमात्मा के रूप को, उपास्य भी कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2215,9 +2374,22 @@ It has been stated above that the word, agni, in grammatical equation with Vaiś
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Jaimini, on the other hand, is of opinion that there is no reasonable objection to the term 'Agni,' no less than the term: 'Vaiśvānara,' being taken _directly_ to denote the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the (venerable) teacher, Jaimini, is of opinion that the word agni also denotes, like the word Vaiśvānara, the Supreme Self Himself, directly and of itself, that is, without any intermediate process of reasoning, and that in consequence there is nothing wrong (in that view).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैमिनि आचार्य, वैश्वानर शब्द की तरह, अग्नि शब्द का भी, परमात्मा से साक्षात् सम्बन्ध मानते हैं, और वाचकता में कोई विरोध नहीं समझते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2261,16 +2433,6 @@ Jaimini, on the other hand, is of opinion that there is no reasonable objection 
 
 इति स्थूला दृष्टि-विधिर् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the (venerable) teacher, Jaimini, is of opinion that the word agni also denotes, like the word Vaiśvānara, the Supreme Self Himself, directly and of itself, that is, without any intermediate process of reasoning, and that in consequence there is nothing wrong (in that view).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैमिनि आचार्य, वैश्वानर शब्द की तरह, अग्नि शब्द का भी, परमात्मा से साक्षात् सम्बन्ध मानते हैं, और वाचकता में कोई विरोध नहीं समझते।
-</details>
 </details>
 
 ## शब्दानां परमात्मनि अव्यवहितवृत्तेरुपपादनम्
@@ -2286,9 +2448,24 @@ And the (venerable) teacher, Jaimini, is of opinion that the word agni also deno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That is to say – in the same way as the term 'Vaiśvānara,' although a common term, yet when qualified by attributes especially belonging to the highest Self is known to denote the latter only as possessing the quality of ruling all men; so the word 'Agni' also when appearing in connexion with special attributes belonging to the highest Self denotes that Self only. For any quality on the ground of which 'Agni' may be etymologically explained to denote ordinary fire – as when e.g. we explain 'agni' as he who 'agre nayati' --may also, in its highest non-conditioned degree, be ascribed to the supreme Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:—This general term, Vaiśvānara, also, which is qualified in a particular manner by the association of the special attributes of the Supreme Self, is determined to denote the Supreme Self Himself, inasmuch as He is, among other things, (Note 483) associated with the quality of being the leader of all beings. Similarly, the word agni also (etymologically) denotes the fire, on account of its being associated with certain particular qualities such as the quality of leading (all) to the end of the goal. Those very same qualities, as unconditioned and in their highest excellence, are properly found to belong to the Supreme Self. Therefore, in this context, it (viz., the word agni), being that which is qualified by (certain) particular qualities of the Supreme Self, denotes none other than the Supreme Self.
+
+> **Note 483:** The 'other things' include His being the object of attainment of all. Similarly, in regard to Agni also, the quality of being pre-eminently the object of attainment of all is primarily meant among other qualities not expressly mentioned, but implied by 'such as'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि वैश्वानर शब्द, साधारण और अविशिष्ट होते हुए भी परमात्मा के असाधारण विशिष्ट धर्मों से विशेषित होकर, समस्त जीव समुदाय के नेता परमात्मा का वाचक है; उसी प्रकार "अग्नि" शब्द भी "आगे ले जाने वाला" व्युत्पत्ति के अनुसार नेतृत्व गुण वाला है। परमात्मा का यह स्वाभाविक गुण है; इस प्रकरण में परमात्मा के असाधारण गुणों से विशेषित होने से, वह अग्नि भी परमात्मा-बोधक ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2343,18 +2520,6 @@ That is to say – in the same way as the term 'Vaiśvānara,' although a common
 यथा "न द्वितीये"ति कृत्वा ऽवघातादीनां व्रीहि-शेषत्वं चिन्तितम्  
 तद्वज् जाठर-लिङ्गाभावेन तद्-विशिष्टत्वासम्भवे ऽपि परमात्म-परत्वं सिध्यतीत्य् अन्वारुह्य दर्शितं जैमिनि-मतम्, अतो न विद्या-भेदः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:—This general term, Vaiśvānara, also, which is qualified in a particular manner by the association of the special attributes of the Supreme Self, is determined to denote the Supreme Self Himself, inasmuch as He is, among other things, (Note 483) associated with the quality of being the leader of all beings. Similarly, the word agni also (etymologically) denotes the fire, on account of its being associated with certain particular qualities such as the quality of leading (all) to the end of the goal. Those very same qualities, as unconditioned and in their highest excellence, are properly found to belong to the Supreme Self. Therefore, in this context, it (viz., the word agni), being that which is qualified by (certain) particular qualities of the Supreme Self, denotes none other than the Supreme Self.
-
-> **Note 483:** The 'other things' include His being the object of attainment of all. Similarly, in regard to Agni also, the quality of being pre-eminently the object of attainment of all is primarily meant among other qualities not expressly mentioned, but implied by 'such as'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि वैश्वानर शब्द, साधारण और अविशिष्ट होते हुए भी परमात्मा के असाधारण विशिष्ट धर्मों से विशेषित होकर, समस्त जीव समुदाय के नेता परमात्मा का वाचक है; उसी प्रकार "अग्नि" शब्द भी "आगे ले जाने वाला" व्युत्पत्ति के अनुसार नेतृत्व गुण वाला है। परमात्मा का यह स्वाभाविक गुण है; इस प्रकरण में परमात्मा के असाधारण गुणों से विशेषित होने से, वह अग्नि भी परमात्मा-बोधक ही है।
-</details>
 </details>
 
 ## उत्तरसूत्रोपयोगिनी शङ्का
@@ -2367,9 +2532,22 @@ What is said is this:—This general term, Vaiśvānara, also, which is qualifie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Another difficulty remains. The passage (V, 18, 1) 'yas tv etam evaṁ prādeśamātram abhivimānam,' &c. declares that the non-limited highest Brahman is limited by the measure of the pradeśas, i.e. of the different spaces-heaven, ether, earth, &c. --which had previously been said to constitute the limbs of Vaiśvānara. How is this possible?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked how, as stated in the passage—"(He who worships) this (aforementioned Vaiśvānara), who is such and is measured only by the regions of space and is (yet really) immeasurable" (Chhānd. Up. V. 18. 1)—the Highest Brahman, who is infinite and unlimited, becomes measurable by means of the measure relating to the space which contains all the things between heaven and earth. (In reply) to this, he (i.e., the Sūtrakāra) says:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शंका की जाती है कि—"वह प्रादेश मात्र में ही परिमित नहीं है" इस श्रुति वाक्य में कहे गए अपरिच्छिन्न परब्रह्म की, द्युलोक से पृथ्वी पर्यन्त परिमाण-परिच्छिन्नता कैसे हो सकती है? इसका उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2386,16 +2564,6 @@ Another difficulty remains. The passage (V, 18, 1) 'yas tv etam evaṁ prādeśa
 
 उत्तर-सूत्र-शङ्काम् आह — **यस् त्व् एतम्** इति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked how, as stated in the passage—"(He who worships) this (aforementioned Vaiśvānara), who is such and is measured only by the regions of space and is (yet really) immeasurable" (Chhānd. Up. V. 18. 1)—the Highest Brahman, who is infinite and unlimited, becomes measurable by means of the measure relating to the space which contains all the things between heaven and earth. (In reply) to this, he (i.e., the Sūtrakāra) says:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शंका की जाती है कि—"वह प्रादेश मात्र में ही परिमित नहीं है" इस श्रुति वाक्य में कहे गए अपरिच्छिन्न परब्रह्म की, द्युलोक से पृथ्वी पर्यन्त परिमाण-परिच्छिन्नता कैसे हो सकती है? इसका उत्तर देते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2405,9 +2573,19 @@ It may be asked how, as stated in the passage—"(He who worships) this (aforeme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 30\. On account of definiteness; thus Āśmarathya opines.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 30. Abhivyakterityāśmarathyaḥ (62)**
+
+Āśmarathya holds that it is for the purpose of easy comprehension (that the infinite and unlimited Brahman is looked upon as measured by space).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2420,13 +2598,6 @@ It may be asked how, as stated in the passage—"(He who worships) this (aforeme
 ॥ **अभिव्यक्तेर् इत्याश्मरथ्यः** ॥  
 परिच्छिन्नत्वं महा-भूत-तृतीय-देवतयोर् एव सम्भवतीति शङ्का-परिहारार्थम् इदं सूत्रम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 30. Abhivyakterityāśmarathyaḥ (62)**
-
-Āśmarathya holds that it is for the purpose of easy comprehension (that the infinite and unlimited Brahman is looked upon as measured by space).
-</details>
 </details>
 
 ## परमात्मनः प्रादेशमात्रतावर्णनफलम्
@@ -2438,9 +2609,24 @@ It may be asked how, as stated in the passage—"(He who worships) this (aforeme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Āśmarathya is of opinion that the text represents the highest Self as possessing a definite extent, to the end of rendering the thought of the meditating devotee more definite.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The (venerable) teacher Āśmarathya is of opinion that the Supreme Self is conceived to be measured by space to help easy comprehension on the part of the worshipper. (Note 484)
+
+> **Note 484:** The opinion of Āśmarathya is cited with approval by the Sūtrakāra in reply to a possible objection that the Vaiśvānara stated to be measured by the regions of space may denote not merely the Supreme Self but also the element, fire, or a god. Hence, the objector goes on, there can be no definitive determination of the meaning of Vaiśvānara in the context as the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासकों की अभिव्यक्ति-सामर्थ्य के लिए, परमात्मा का प्रादेश मात्र रूप, शास्त्रों में वर्णन किया गया है; ऐसा आश्मरथ्य आचार्य का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2462,18 +2648,6 @@ The teacher Āśmarathya is of opinion that the text represents the highest Self
 
 उक्तम् अर्थं विवृणोति — **द्यौर् मूर्धे**त्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The (venerable) teacher Āśmarathya is of opinion that the Supreme Self is conceived to be measured by space to help easy comprehension on the part of the worshipper. (Note 484)
-
-> **Note 484:** The opinion of Āśmarathya is cited with approval by the Sūtrakāra in reply to a possible objection that the Vaiśvānara stated to be measured by the regions of space may denote not merely the Supreme Self but also the element, fire, or a god. Hence, the objector goes on, there can be no definitive determination of the meaning of Vaiśvānara in the context as the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासकों की अभिव्यक्ति-सामर्थ्य के लिए, परमात्मा का प्रादेश मात्र रूप, शास्त्रों में वर्णन किया गया है; ऐसा आश्मरथ्य आचार्य का मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2485,9 +2659,22 @@ The (venerable) teacher Āśmarathya is of opinion that the Supreme Self is conc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That is to say – the limitation due to the limited extent of heaven, sun, &c. has the purpose of rendering definite to thought him who pervades (abhi) all this Universe and in reality transcends all measure (vimāna).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The heaven is His head, the sun is His eye, the air is His breath, the sky is His trunk, the waters are His bladder, and the earth is His feet. Thus He is measured by the space which includes all things between heaven and earth. (To become so measured) can, indeed, appertain to Him—who pervades the whole universe and is Himself immeasurable—only to serve the purpose of easy comprehension (on the part of the worshipper).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"द्युलोक सिर, सूर्य नेत्र, वायु प्राण, आकाश मध्य शरीर, जल वस्ति, पृथ्वी चरण" इत्यादि वाक्य में, द्युलोक आदि प्रदेशों से सम्बन्धित प्रदेशगत परिमाण द्वारा, सर्वव्यापी परमात्मा की, जो परिच्छिन्नता बतलाई गई है, वह अभिव्यक्ति-सामर्थ्य के लिए ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2510,16 +2697,6 @@ That is to say – the limitation due to the limited extent of heaven, sun, &c. 
 
 विमान-शब्दं व्याचष्टे — **विगत-मानस्ये**ति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The heaven is His head, the sun is His eye, the air is His breath, the sky is His trunk, the waters are His bladder, and the earth is His feet. Thus He is measured by the space which includes all things between heaven and earth. (To become so measured) can, indeed, appertain to Him—who pervades the whole universe and is Himself immeasurable—only to serve the purpose of easy comprehension (on the part of the worshipper).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"द्युलोक सिर, सूर्य नेत्र, वायु प्राण, आकाश मध्य शरीर, जल वस्ति, पृथ्वी चरण" इत्यादि वाक्य में, द्युलोक आदि प्रदेशों से सम्बन्धित प्रदेशगत परिमाण द्वारा, सर्वव्यापी परमात्मा की, जो परिच्छिन्नता बतलाई गई है, वह अभिव्यक्ति-सामर्थ्य के लिए ही है।
-</details>
 </details>
 
 ## ब्रह्मणः पुरुषविधत्ववर्णनफलम्
@@ -2531,9 +2708,22 @@ The heaven is His head, the sun is His eye, the air is His breath, the sky is Hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --A further difficulty remains. For what purpose is the highest Brahman here represented like a man, having a head and limbs? --This point the next Sūtra elucidates.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked why it is that the Highest Brahman is described to be a person with a head and the other various limbs. If it be so asked, he (i.e., the Sūtrakāra) says (in answer):
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सिर आदि अवयव विशेषों से युक्त पुरुष रूप का विधान परमात्मा के लिए क्यों किया गया है? इस शंका का समाधान करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2554,16 +2744,6 @@ The heaven is His head, the sun is His eye, the air is His breath, the sky is Hi
 अप्राकृत-रूपस्य परमात्मनो न सम्भवति,  
 अपि तु देवताया एव सम्भवतीत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked why it is that the Highest Brahman is described to be a person with a head and the other various limbs. If it be so asked, he (i.e., the Sūtrakāra) says (in answer):
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सिर आदि अवयव विशेषों से युक्त पुरुष रूप का विधान परमात्मा के लिए क्यों किया गया है? इस शंका का समाधान करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2573,21 +2753,24 @@ It may be asked why it is that the Highest Brahman is described to be a person w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 31\. On account of meditation, Bādari thinks.
 </details>
 
-<details><summary>मूलम्</summary>
-
-६३. अनुस्मृतेर्बादरिः ॥ १-२-३१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 31. Anusmṛterbādariḥ (63)**
 
 Bādari holds that it is for the purpose of worshipping (Him that the Brahman is so described).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+६३. अनुस्मृतेर्बादरिः ॥ १-२-३१ ॥
 </details>
 </details>
 
@@ -2598,9 +2781,24 @@ Bādari holds that it is for the purpose of worshipping (Him that the Brahman is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Bādari thinks that the representation in the text of the supreme Self in the form of a man is for the purpose of devout meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The (venerable) teacher, Bādari, is of opinion that it is for the purpose of so worshipping (Him that the Brahman is thus described). (Note 485)
+
+> **Note 485:** Bādari's opinion is here cited with approval to refute a possible argument that the Vaiśvānara who has a prākṛta (or material) body may be a god. The description of Vaiśvānara as a person is not for easy comprehension, but for purposes of meditation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म का पुरुष रूप से वर्णन उपासना के लिए किया गया है, ऐसा बादरि आचार्य का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2627,18 +2825,6 @@ The teacher Bādari thinks that the representation in the text of the supreme Se
 
 कथम् उपासनार्थत्वम् ? बुद्ध्यारोहार्थत्वं किं न स्याद् इत्य् अत्राह — **यस् त्व् एतम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The (venerable) teacher, Bādari, is of opinion that it is for the purpose of so worshipping (Him that the Brahman is thus described). (Note 485)
-
-> **Note 485:** Bādari's opinion is here cited with approval to refute a possible argument that the Vaiśvānara who has a prākṛta (or material) body may be a god. The description of Vaiśvānara as a person is not for easy comprehension, but for purposes of meditation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म का पुरुष रूप से वर्णन उपासना के लिए किया गया है, ऐसा बादरि आचार्य का मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2654,9 +2840,22 @@ The (venerable) teacher, Bādari, is of opinion that it is for the purpose of so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who in this way meditates on that Vaiśvānara Self as "prādeśamātra" and "abhivimāna," he eats food in all worlds, in all beings, in all Selfs.' What this text enjoins is devout meditation for the purpose of reaching Brahman. 'In this way' means 'as having a human form.' And 'the eating' of food in all worlds, &c. means the gaining of intuitional knowledge of Brahman which abides everywhere and is in itself of the nature of supreme bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is this passage—"And he who worships this (aforementioned) Vaiśvānara, who is such and is (yet really) immeasurable, he eats the 'food' (i.e., enjoys bliss) in all worlds, in all beings, in all selves." (Chhānd. Up. V. 18. 1). Evidently a form of worship for the attainment of the Brahman is taught here. 'This Vaiśvānara who is such'—means He who has the form of a person as mentioned before. 'In all worlds, in all beings, in all selves,' 'whatever food,' that is, whatever object of enjoyment exists—that, he (the worshipper) eats: that is, he enjoys that Brahman who exists everywhere and is in Himself the bliss which is unsurpassed in excellence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जो सर्वतोभाव से अपरिमित इस वैश्वानर आत्मा की पुरुषाकार रूप से उपासना करता है, वह व्यक्ति समस्त लोकों में, समस्त भूतों में, समस्त आत्माओं में वर्तमान जो भोग्य अन्न है, उनको भोगता है" इत्यादि में उपासना को ही ब्रह्म-प्राप्ति का उपाय बतलाया गया है। "एतमेवम्" का तात्पर्य है ऐसे पुरुषाकार। सब लोक, समस्त भूत और समस्त आत्माओं के वर्तमान अन्न के भोग का तात्पर्य है कि सर्वत्र अवस्थित निरतिशय असीम आनन्द-स्वरूप ब्रह्म की अनुभूति करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2670,16 +2869,6 @@ The (venerable) teacher, Bādari, is of opinion that it is for the purpose of so
 
 अत्र मुक्ति-फल-वाचि-शब्दः क इत्य् अत्राह — **सर्वेष्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is this passage—"And he who worships this (aforementioned) Vaiśvānara, who is such and is (yet really) immeasurable, he eats the 'food' (i.e., enjoys bliss) in all worlds, in all beings, in all selves." (Chhānd. Up. V. 18. 1). Evidently a form of worship for the attainment of the Brahman is taught here. 'This Vaiśvānara who is such'—means He who has the form of a person as mentioned before. 'In all worlds, in all beings, in all selves,' 'whatever food,' that is, whatever object of enjoyment exists—that, he (the worshipper) eats: that is, he enjoys that Brahman who exists everywhere and is in Himself the bliss which is unsurpassed in excellence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जो सर्वतोभाव से अपरिमित इस वैश्वानर आत्मा की पुरुषाकार रूप से उपासना करता है, वह व्यक्ति समस्त लोकों में, समस्त भूतों में, समस्त आत्माओं में वर्तमान जो भोग्य अन्न है, उनको भोगता है" इत्यादि में उपासना को ही ब्रह्म-प्राप्ति का उपाय बतलाया गया है। "एतमेवम्" का तात्पर्य है ऐसे पुरुषाकार। सब लोक, समस्त भूत और समस्त आत्माओं के वर्तमान अन्न के भोग का तात्पर्य है कि सर्वत्र अवस्थित निरतिशय असीम आनन्द-स्वरूप ब्रह्म की अनुभूति करता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2690,9 +2879,22 @@ There is this passage—"And he who worships this (aforementioned) Vaiśvānara,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The special kind of food, i.e. the special objects of enjoyment which belong to the different Selfs standing under the influence of karman cannot be meant here; for those limited objects have to be shunned by those who desire final release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But that food which is 'eaten' by all those individual selves who are subject to the influence of karma and which is peculiar to each of them—that (kind of 'food') is to be avoided by those who are desirous of attaining final release. Therefore, it is not that which is meant to be referred to (in the context) here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि अर्थ करें कि—कर्माधीन आत्माओं के साधारण भोगों को भोगता है, तो समीचीन न होगा; मुमुक्षुओं के लिए ये भोग त्याज्य हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2703,16 +2905,6 @@ The special kind of food, i.e. the special objects of enjoyment which belong to 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अन्न-शब्दस्य प्रसिद्धान्न-परत्वानुपपत्तिम् आह — **यत् त्व्** इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But that food which is 'eaten' by all those individual selves who are subject to the influence of karma and which is peculiar to each of them—that (kind of 'food') is to be avoided by those who are desirous of attaining final release. Therefore, it is not that which is meant to be referred to (in the context) here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि अर्थ करें कि—कर्माधीन आत्माओं के साधारण भोगों को भोगता है, तो समीचीन न होगा; मुमुक्षुओं के लिए ये भोग त्याज्य हैं।
 </details>
 </details>
 
@@ -2726,9 +2918,22 @@ But that food which is 'eaten' by all those individual selves who are subject to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A further question arises. If Vaiśvānara is the highest Self, how can the text say that the altar is its chest, the grass on the altar its hairs, and so on? (V, 18, 2.) Such a statement has a sense only if we understand by Vaiśvānara the intestinal fire. --This difficulty the next Sūtra elucidates.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If Vaiśvānara is the Supreme Self, it may then be asked why the chest, etc., (of the worshipper) are (respectively) taught to be the altar, etc. On the contrary, such teaching becomes appropriate only when it is taken to refer to the gastric fire. (In answer) to this, he (i.e., the Sūtrakāra) says:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि परमात्मा ही वैश्वानर है, तो उर इत्यादि का वेदी इत्यादि के रूप में उपदेश क्यों किया गया है? वेदी इत्यादि के वर्णन से तो यही ज्ञात होता है कि जाठराग्नि का ही वर्णन है, इस संशय का उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2751,16 +2956,6 @@ A further question arises. If Vaiśvānara is the highest Self, how can the text
 
 **यावता** — प्रत्युतेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If Vaiśvānara is the Supreme Self, it may then be asked why the chest, etc., (of the worshipper) are (respectively) taught to be the altar, etc. On the contrary, such teaching becomes appropriate only when it is taken to refer to the gastric fire. (In answer) to this, he (i.e., the Sūtrakāra) says:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि परमात्मा ही वैश्वानर है, तो उर इत्यादि का वेदी इत्यादि के रूप में उपदेश क्यों किया गया है? वेदी इत्यादि के वर्णन से तो यही ज्ञात होता है कि जाठराग्नि का ही वर्णन है, इस संशय का उत्तर देते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2770,9 +2965,21 @@ If Vaiśvānara is the Supreme Self, it may then be asked why the chest, etc., (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 32\. On account of imaginative identification, thus Jaimini thinks; for thus the text declares.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 32. Sampatteriti Jaiministathā hi darśayati (64)**
+
+Jaimini holds that it is intended to make (the prāṇāhuti (Note 486)) assume the character of the agnihotra sacrifice; for the scripture reveals it to be such.
+
+> **Note 486:** This word means a sacrificial offering made to the five prāṇas, as to which see Vol. I, Note 388.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2792,15 +2999,6 @@ If Vaiśvānara is the Supreme Self, it may then be asked why the chest, etc., (
 
 ॥ **सम्पत्तेर् इति जैमिनिस् तथा हि दर्शयति** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 32. Sampatteriti Jaiministathā hi darśayati (64)**
-
-Jaimini holds that it is intended to make (the prāṇāhuti (Note 486)) assume the character of the agnihotra sacrifice; for the scripture reveals it to be such.
-
-> **Note 486:** This word means a sacrificial offering made to the five prāṇas, as to which see Vol. I, Note 388.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2811,9 +3009,22 @@ Jaimini holds that it is intended to make (the prāṇāhuti (Note 486)) assume 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The teacher Jaimini is of opinion that the altar is stated to be the chest of Vaiśvānara, and so on, in order to effect an imaginative identification of the offering to Prāṇa which is daily performed by the meditating devotees and is the means of pleasing Vaiśvānara, having the heaven and so on for his body, i.e. the highest Self, with the Agnihotra-offering.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The prāṇāhuti ceremonial is a form of worshipping that Vaiśvānara, who is Himself the Supreme Self, who has all things between heaven and earth for His body; and it has to be performed by the worshipper every day. The venerable teacher, Jaimini, holds that it is to make it assume the character of the agnihotra sacrifice that the chest, etc., (of the worshipper) are (respectively) taught to constitute the altar, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्युलोक से पृथ्वी पर्यन्त जिसका शरीर है, उस वैश्वानर परमात्मा की ही, उपासक, नित्य प्राणाहुति रूप से, उपासना करते हैं। उसी प्राणाहुति अग्निहोत्र को साधारण रूप से बतलाने के लिए उर आदि को वेदी आदि रूप से वर्णन किया गया है, ऐसा जैमिनि आचार्य का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2826,16 +3037,6 @@ The teacher Jaimini is of opinion that the altar is stated to be the chest of Va
 कस्य सम्पत्तिः, सा च कीदृशीत्य् अपेक्षायाम् आह — **अस्ये**ति ।  
 सम्पत्तिः — सम्पादनम्, अतस्मिंस् तत्-कल्पनम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The prāṇāhuti ceremonial is a form of worshipping that Vaiśvānara, who is Himself the Supreme Self, who has all things between heaven and earth for His body; and it has to be performed by the worshipper every day. The venerable teacher, Jaimini, holds that it is to make it assume the character of the agnihotra sacrifice that the chest, etc., (of the worshipper) are (respectively) taught to constitute the altar, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्युलोक से पृथ्वी पर्यन्त जिसका शरीर है, उस वैश्वानर परमात्मा की ही, उपासक, नित्य प्राणाहुति रूप से, उपासना करते हैं। उसी प्राणाहुति अग्निहोत्र को साधारण रूप से बतलाने के लिए उर आदि को वेदी आदि रूप से वर्णन किया गया है, ऐसा जैमिनि आचार्य का मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2846,9 +3047,22 @@ The prāṇāhuti ceremonial is a form of worshipping that Vaiśvānara, who is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the fruit due to meditation on the highest Self, as well as the identity of the offering to breath with the Agnihotra, is declared in the following text,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The following scriptural passage—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मोपासना के उचित फल तथा प्राणाहुति रूप अग्निहोत्र सम्पादन के प्रदर्शन करने वाली श्रुति इस प्रकार है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2868,16 +3082,6 @@ For the fruit due to meditation on the highest Self, as well as the identity of 
 **परमात्मोपासनोचितम् एव फलम्** इति —  
 अग्निहोत्र-सम्पत्तेः परमात्म-समाराधनार्थत्वं "तस्य सर्वेषु लोकेषु" इत्याद्य्-उक्त-फल-विशेष एव ज्ञापयतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The following scriptural passage—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मोपासना के उचित फल तथा प्राणाहुति रूप अग्निहोत्र सम्पादन के प्रदर्शन करने वाली श्रुति इस प्रकार है—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2893,9 +3097,22 @@ The following scriptural passage—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who without knowing this offers the Agnihotra – that would be as if removing the live coals he were to pour his libation on dead ashes. But he who offers this Agnihotra with a full knowledge of its purport, he offers it in all worlds, in all beings, in all Selfs. As the fibres of the Ishīkā reed when thrown into the fire are burnt, thus all his sins are burnt.' (V, 24, 1-3.)
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"If, without knowing this, (i.e., that the chest is the altar, etc.) one offers the agnihotra sacrifice, it would be as if a man were to remove the live coals and pour the libation on the dead ashes. He, however, who offers this agnihotra sacrifice with a full knowledge of its true purport—he offers it in all worlds, in all beings, in all selves. Therefore, just as the fibre in the iṣīkā reed, thrown into the fire, is burnt up, so also all his sins are burnt up" (Chhānd. Up. V. 24. 1 to 3)—"reveals it to be such"; that is, it points out a result which is appropriate only in relation to the worship of the Supreme Self, and also (points out thus) that the prāṇāhuti assumes the character of the agnihotra sacrifice.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो इस वैश्वानर विद्या को न जानकर आहुति देता है, उसकी आहुति अंगारा-रहित भस्म में दी गई आहुति के समान है, जो इसके रहस्य को जानकर अग्निहोत्र करता है, उसकी समस्त लोक, समस्त भूत और समस्त आत्माओं में आहुति हो जाती है। जैसे कि—सींक का अगला हिस्सा अग्नि में घुसा देने पर तत्काल जल जाता है वैसे ही, रहस्य को जानकर अग्निहोत्र करने वाले के पाप भस्म हो जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2914,16 +3131,6 @@ The following scriptural passage—
 **सर्वेष्व् आत्मसु हुतं भवती**ति सर्वात्मक-भगवद्-आराधनेन सर्वम् आराधितं भवतीति हुत-प्रकर्षोक्तिः,  
 अस्याग्निहोत्रस्य परमात्माराधनत्व-ज्ञापनार्थं तद्-अङ्गक-परोपासन-फलं दर्शयति — **तद् यथेषीके**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"If, without knowing this, (i.e., that the chest is the altar, etc.) one offers the agnihotra sacrifice, it would be as if a man were to remove the live coals and pour the libation on the dead ashes. He, however, who offers this agnihotra sacrifice with a full knowledge of its true purport—he offers it in all worlds, in all beings, in all selves. Therefore, just as the fibre in the iṣīkā reed, thrown into the fire, is burnt up, so also all his sins are burnt up" (Chhānd. Up. V. 24. 1 to 3)—"reveals it to be such"; that is, it points out a result which is appropriate only in relation to the worship of the Supreme Self, and also (points out thus) that the prāṇāhuti assumes the character of the agnihotra sacrifice.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो इस वैश्वानर विद्या को न जानकर आहुति देता है, उसकी आहुति अंगारा-रहित भस्म में दी गई आहुति के समान है, जो इसके रहस्य को जानकर अग्निहोत्र करता है, उसकी समस्त लोक, समस्त भूत और समस्त आत्माओं में आहुति हो जाती है। जैसे कि—सींक का अगला हिस्सा अग्नि में घुसा देने पर तत्काल जल जाता है वैसे ही, रहस्य को जानकर अग्निहोत्र करने वाले के पाप भस्म हो जाते हैं।
-</details>
 </details>
 
 ## परमात्मनः द्युप्रभृतिशरीरकत्वोपपत्तिः
@@ -2935,9 +3142,19 @@ The following scriptural passage—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 33\. Moreover, they record him in that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 33. Āmananti chainamasmin (65)**
+
+They (i.e., the Chhāndogas) also declare Him (to be) in it.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2955,13 +3172,6 @@ The following scriptural passage—
 परस्यात्मनो द्यु-प्रभृति-शरीरकत्वम् अयुक्तम्, उपासकस्य मूर्धाद्य्-अवयवानाम् एव  
 द्यु-प्रभृतित्वेनोपासन-विधानाद् इति शङ्कायाम् आह — ॥ **आमनन्ति चैनम् अस्मिन्** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 33. Āmananti chainamasmin (65)**
-
-They (i.e., the Chhāndogas) also declare Him (to be) in it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2976,9 +3186,22 @@ They (i.e., the Chhāndogas) also declare Him (to be) in it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They (i.e. the Vājasaneyins) speak of him, viz. Vaiśvānara who has heaven for his head, &c. --i.e. the highest Self – as within that, i.e. the body of the devotee, so as to form the abode of the oblation to Prāṇa; viz. in the text,'Of that Vaiśvānara Self the head is Sutejas,' and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Him", that is, the Highest Person Vaiśvānara, who is characterised as having heaven, etc., for His head, etc. "In it"—that is, in the body of the worshipper. "They also declare Him to be (therein)", to serve as the recipient of the prāṇāhuti, in the passage beginning with—"Indeed, the head itself of this Ātman known as Vaiśvānara mentioned above is Sutejas (or the beautifully brilliant heaven)." (Chhānd. Up. V. 18. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"इस वैश्वानर आत्मा का मस्तक ही सुतेजा (द्युलोक) है" इत्यादि श्रुति में भी, द्युलोक आदि रूप मस्तक आदि विशेषणों से विशेषित उस परमपुरुष वैश्वानर को उपासक के शरीर में, प्राणाहुति के आधार रूप से बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3016,16 +3239,6 @@ They (i.e. the Vājasaneyins) speak of him, viz. Vaiśvānara who has heaven for
 उपासक-शरीरे द्यु-मूर्धताद्य्-अनुसन्धानं परमात्मनो द्यु-मूर्धत्वादेर् न विरोधि, उभयस्यापि विहितत्वात्;  
 अत उपासक-शरीर एव द्यु-मूर्धत्वाद्य्-अवयववत्त्वम् इत्य् अवधारण-कल्पनम् अयुक्तम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Him", that is, the Highest Person Vaiśvānara, who is characterised as having heaven, etc., for His head, etc. "In it"—that is, in the body of the worshipper. "They also declare Him to be (therein)", to serve as the recipient of the prāṇāhuti, in the passage beginning with—"Indeed, the head itself of this Ātman known as Vaiśvānara mentioned above is Sutejas (or the beautifully brilliant heaven)." (Chhānd. Up. V. 18. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"इस वैश्वानर आत्मा का मस्तक ही सुतेजा (द्युलोक) है" इत्यादि श्रुति में भी, द्युलोक आदि रूप मस्तक आदि विशेषणों से विशेषित उस परमपुरुष वैश्वानर को उपासक के शरीर में, प्राणाहुति के आधार रूप से बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3053,9 +3266,32 @@ They (i.e. the Vājasaneyins) speak of him, viz. Vaiśvānara who has heaven for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The context is as follows. The clause 'He who meditates on the Vaiśvānara Self as prādeśamātra,' &c. enjoins meditation on the highest Self having the three worlds for its body, i.e. on Vaiśvānara. The following clause 'he eats food in all worlds' teaches that the attaining of Brahman is the reward of such meditation. And then the text proceeds to teach the Agnihotra offered to Prāṇa, which is something subsidiary to the meditation taught. The text here establishes an identity between the members – fire, sun, &c. --of the Vaiśvānara enjoined as object of meditation (which members are called Sutejas, Viśvarūpa, &c.), and parts – viz. head, eye, breath, trunk, bladder, feet – of the worshipper's body. 'The head is Sutejas' --that means: the head of the devotee is (identical with) heaven, which is the head of the highest Self; and so on up to 'the feet,' i.e. the feet of the devotee are identical with the earth, which constitutes the feet of the highest Self, The devotee having thus reflected on the highest Self, which has the three worlds for its body, as present within his own body, thereupon is told to view his own chest, hair, heart, mind and mouth as identical with the altar, grass and the other things which are required for the Agnihotra; further to identify the oblation to Prāṇa with the Agnihotra, and by means of this Prāṇa-agnihotra to win the favour of Vaiśvānara, i.e. the highest Self. The final – conclusion then remains that Vaiśvānara is none other than the highest Self, the supreme Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning (of the scriptural context) here is this:—In the passage—"And he who worships this (aforementioned) Vaiśvānara who is such and is measured by the regions of space and is (yet really) immeasurable" (Chhānd. Up. V. 18. 1)—the worship of the Vaiśvānara who has the three worlds for His body is enjoined; then in the passage beginning with—"In all worlds" (Chhānd. Up. V. 18. 1), the result (of such worship) is taught to be the attainment of the Brahman; then in the passage beginning with—"Indeed, the head itself of this" (Chhānd. Up. V. 18. 2), that prāṇāhuti is taught which is considered to be equivalent to the agnihotra sacrifice and thus forms an element in the worship of that same (Vaiśvānara).
+
+Further, the fire, the sun, etc., form the limbs of that Vaiśvānara who has been taught already to be the object of worship; and they are respectively known by the names, Sutejas, Viśvarūpa, etc.; and the context (here) identifies them with the body of the worshipper from head to foot. (Note 487) "The head itself (of this meditating self) is (Vaiśvānara's) Sutejas" (Chhānd. Up. V. 18. 2). The meaning is that the head of the worshipper himself is the celestial world forming the head of the Supreme Self. "The eye (of this meditating self) is (Vaiśvānara's) Viśvarūpa" (Chhānd. Up. V. 18. 2). The meaning is that it is the sun. "The breath (of this meditating self) is (Vaiśvānara's) Pṛthagvartman" (Chhānd. Up. V. 18. 2). The meaning is that it is the air. "The trunk (of this meditating self) is (Vaiśvānara's) Bahula" (Chhānd. Up. V. 18. 2). The meaning is that the trunk of the worshipper himself is the sky (or ākāśa) forming the trunk of the Supreme Self. "The bladder itself (of this meditating self) is (Vaiśvānara's) Rayi" (Chhānd. Up. V. 18. 2). The meaning is that his bladder itself constitutes the waters forming a part of His body. "The feet themselves (of this meditating self) are the earth (in reference to Vaiśvānara)" (Chhānd. Up. V. 18. 2). The meaning is that his feet themselves are the earth which forms His feet.
+
+Accordingly, the worshipper worships in his own body the Supreme Self Vaiśvānara, who has the three worlds for His body and is near (at heart); then he looks upon his own chest, hair, heart, mind and mouth, as the altar, the sacred bed of kuśa grass thereon, the gārhapatya fire, the anvāhārya fire and the āhavanīya fire (respectively), which together form the auxiliary aids to the agnihotra sacrifice intended to propitiate the Supreme Self Vaiśvānara, who is the recipient of the prāṇāhuti; and then he regards the prāṇāhuti itself to be an agnihotra sacrifice; and then here (at last) the scriptural passage beginning with "The chest itself is the altar, the hair are the sacred bed of kuśa grass, the heart is the gārhapatya fire" (Chhānd. Up. V. 18. 2)—teaches that he should worship the Supreme Self known as Vaiśvānara by means of such a prāṇāhuti as has in this manner attained the character of the agnihotra sacrifice.
+
+Therefore it is a demonstrated conclusion that Vaiśvānara is none other than the Supreme Self who is the Highest Person.
+
+> **Note 487:** The prāṇāhuti ceremonial is here conceived of as an element in the worship of Vaiśvānara. The worshipper's body is therein regarded as Vaiśvānara's body. Hence Chhānd. Up. (V. 18. 2) has to be construed as follows: "Indeed, the head of this (meditating) self is Vaiśvānara's Sutejas; the eye (of this meditating self) is (Vaiśvānara's) Viśvarūpa; the breath (of this meditating self) is (Vaiśvānara's) Pṛthagvartman; the trunk (of this meditating self) is (Vaiśvānara's) Bahula; the bladder itself (of this meditating self) is Vaiśvānara's Rayi; the feet themselves (of this meditating self) are the earth (in reference to Vaiśvānara); the chest itself (of this meditating self) is the altar, (his) hair are the barhis, his heart is the gārhapatya (fire), (his) mind is the anvāhārya fire, and (his) mouth is the āhavanīya fire."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका तात्पर्य है कि—"जो लोग सर्वव्यापी वैश्वानर आत्मा की प्रादेश मात्र में परिमित उपासना करते हैं" इस श्रुति में त्रैलोक्य-शरीरधारी वैश्वानर परमात्मा की उपासना का उपदेश देकर "सर्वेषु लोकेषु" इत्यादि में ब्रह्म-प्राप्ति रूप, उपासना के फल का उल्लेख करके, "तस्य ह वा एतस्य" इत्यादि में, उपासना के अंगभूत अग्निहोत्र का उपदेश दिया गया है। इसी प्रकार, पहिले जो वैश्वानर का, उपास्य रूप से उपदेश दिया गया है, उसमें भी वैश्वानर के अवयव-स्थानीय, सुतेजा और विश्वरूपादि नामक आदित्य आदि की, उपासक के शरीर में, मस्तक से पैर तक अवयवों के रूप में कल्पना की गई है। "मूर्धैव सुतेजाः" अर्थात् उपासक का सिर ही परमात्मा का मस्तक-स्थानीय द्युलोक है। "चक्षुर्विश्वरूपः" अर्थात् उपासक के नेत्र ही, परमात्मा के नेत्र-स्थानीय आदित्य हैं। "प्राणः पृथग्वर्त्मा" अर्थात् प्राणवायु ही प्राण हैं। "सन्देहो बहुलः" अर्थात् उपासक का मध्य काय ही परमात्मा का मध्य कायस्थ आकाश है। "पृथिव्येव पादौ" अर्थात् उपासक के पैर ही, परमात्मा की पादरूप पृथ्वी हैं।
+
+इस प्रकार उपासक, त्रैलोक्य-शरीर वैश्वानर परमात्मा को अपने ही शरीर में संलग्न मानकर, अनुसन्धान करते हुए, अपने वक्ष, लोम, हृदय, मन आदि को, प्राणाहुति के अधिकरण-स्थानीय वैश्वानर परमात्मा की, वेदि, बर्हि, गार्हपत्य, आहवनीय, अन्वाहार्यपचन आदि की, अग्निहोत्र यज्ञीय उपकरण रूप से तथा प्राणाहुति की अग्निहोत्र रूप से परिकल्पना करके, उक्त प्रकार की प्राणाहुति द्वारा, वैश्वानर परमात्मा की आराधना करे, यही उपदेश "वक्ष ही वेदी, लोम ही बर्हि (कुश), हृदय ही गार्हपत्य है" इत्यादि श्रुति में दिया गया है। इससे सिद्ध होता है कि पुरुषोत्तम परमात्मा ही वैश्वानर हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3096,26 +3332,6 @@ The context is as follows. The clause 'He who meditates on the Vaiśvānara Self
 "अभिव्यक्तेर्" इत्यादि-सूत्र-चतुष्टयार्थ इतरैर् उक्तः,  
 तन्-मते सूत्राणां परिहरणीय-शङ्काया अभावाद् वैयर्थ्यम् एव स्यात्, अतो यथोक्त एवार्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning (of the scriptural context) here is this:—In the passage—"And he who worships this (aforementioned) Vaiśvānara who is such and is measured by the regions of space and is (yet really) immeasurable" (Chhānd. Up. V. 18. 1)—the worship of the Vaiśvānara who has the three worlds for His body is enjoined; then in the passage beginning with—"In all worlds" (Chhānd. Up. V. 18. 1), the result (of such worship) is taught to be the attainment of the Brahman; then in the passage beginning with—"Indeed, the head itself of this" (Chhānd. Up. V. 18. 2), that prāṇāhuti is taught which is considered to be equivalent to the agnihotra sacrifice and thus forms an element in the worship of that same (Vaiśvānara).
-
-Further, the fire, the sun, etc., form the limbs of that Vaiśvānara who has been taught already to be the object of worship; and they are respectively known by the names, Sutejas, Viśvarūpa, etc.; and the context (here) identifies them with the body of the worshipper from head to foot. (Note 487) "The head itself (of this meditating self) is (Vaiśvānara's) Sutejas" (Chhānd. Up. V. 18. 2). The meaning is that the head of the worshipper himself is the celestial world forming the head of the Supreme Self. "The eye (of this meditating self) is (Vaiśvānara's) Viśvarūpa" (Chhānd. Up. V. 18. 2). The meaning is that it is the sun. "The breath (of this meditating self) is (Vaiśvānara's) Pṛthagvartman" (Chhānd. Up. V. 18. 2). The meaning is that it is the air. "The trunk (of this meditating self) is (Vaiśvānara's) Bahula" (Chhānd. Up. V. 18. 2). The meaning is that the trunk of the worshipper himself is the sky (or ākāśa) forming the trunk of the Supreme Self. "The bladder itself (of this meditating self) is (Vaiśvānara's) Rayi" (Chhānd. Up. V. 18. 2). The meaning is that his bladder itself constitutes the waters forming a part of His body. "The feet themselves (of this meditating self) are the earth (in reference to Vaiśvānara)" (Chhānd. Up. V. 18. 2). The meaning is that his feet themselves are the earth which forms His feet.
-
-Accordingly, the worshipper worships in his own body the Supreme Self Vaiśvānara, who has the three worlds for His body and is near (at heart); then he looks upon his own chest, hair, heart, mind and mouth, as the altar, the sacred bed of kuśa grass thereon, the gārhapatya fire, the anvāhārya fire and the āhavanīya fire (respectively), which together form the auxiliary aids to the agnihotra sacrifice intended to propitiate the Supreme Self Vaiśvānara, who is the recipient of the prāṇāhuti; and then he regards the prāṇāhuti itself to be an agnihotra sacrifice; and then here (at last) the scriptural passage beginning with "The chest itself is the altar, the hair are the sacred bed of kuśa grass, the heart is the gārhapatya fire" (Chhānd. Up. V. 18. 2)—teaches that he should worship the Supreme Self known as Vaiśvānara by means of such a prāṇāhuti as has in this manner attained the character of the agnihotra sacrifice.
-
-Therefore it is a demonstrated conclusion that Vaiśvānara is none other than the Supreme Self who is the Highest Person.
-
-> **Note 487:** The prāṇāhuti ceremonial is here conceived of as an element in the worship of Vaiśvānara. The worshipper's body is therein regarded as Vaiśvānara's body. Hence Chhānd. Up. (V. 18. 2) has to be construed as follows: "Indeed, the head of this (meditating) self is Vaiśvānara's Sutejas; the eye (of this meditating self) is (Vaiśvānara's) Viśvarūpa; the breath (of this meditating self) is (Vaiśvānara's) Pṛthagvartman; the trunk (of this meditating self) is (Vaiśvānara's) Bahula; the bladder itself (of this meditating self) is Vaiśvānara's Rayi; the feet themselves (of this meditating self) are the earth (in reference to Vaiśvānara); the chest itself (of this meditating self) is the altar, (his) hair are the barhis, his heart is the gārhapatya (fire), (his) mind is the anvāhārya fire, and (his) mouth is the āhavanīya fire."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसका तात्पर्य है कि—"जो लोग सर्वव्यापी वैश्वानर आत्मा की प्रादेश मात्र में परिमित उपासना करते हैं" इस श्रुति में त्रैलोक्य-शरीरधारी वैश्वानर परमात्मा की उपासना का उपदेश देकर "सर्वेषु लोकेषु" इत्यादि में ब्रह्म-प्राप्ति रूप, उपासना के फल का उल्लेख करके, "तस्य ह वा एतस्य" इत्यादि में, उपासना के अंगभूत अग्निहोत्र का उपदेश दिया गया है। इसी प्रकार, पहिले जो वैश्वानर का, उपास्य रूप से उपदेश दिया गया है, उसमें भी वैश्वानर के अवयव-स्थानीय, सुतेजा और विश्वरूपादि नामक आदित्य आदि की, उपासक के शरीर में, मस्तक से पैर तक अवयवों के रूप में कल्पना की गई है। "मूर्धैव सुतेजाः" अर्थात् उपासक का सिर ही परमात्मा का मस्तक-स्थानीय द्युलोक है। "चक्षुर्विश्वरूपः" अर्थात् उपासक के नेत्र ही, परमात्मा के नेत्र-स्थानीय आदित्य हैं। "प्राणः पृथग्वर्त्मा" अर्थात् प्राणवायु ही प्राण हैं। "सन्देहो बहुलः" अर्थात् उपासक का मध्य काय ही परमात्मा का मध्य कायस्थ आकाश है। "पृथिव्येव पादौ" अर्थात् उपासक के पैर ही, परमात्मा की पादरूप पृथ्वी हैं।
-
-इस प्रकार उपासक, त्रैलोक्य-शरीर वैश्वानर परमात्मा को अपने ही शरीर में संलग्न मानकर, अनुसन्धान करते हुए, अपने वक्ष, लोम, हृदय, मन आदि को, प्राणाहुति के अधिकरण-स्थानीय वैश्वानर परमात्मा की, वेदि, बर्हि, गार्हपत्य, आहवनीय, अन्वाहार्यपचन आदि की, अग्निहोत्र यज्ञीय उपकरण रूप से तथा प्राणाहुति की अग्निहोत्र रूप से परिकल्पना करके, उक्त प्रकार की प्राणाहुति द्वारा, वैश्वानर परमात्मा की आराधना करे, यही उपदेश "वक्ष ही वेदी, लोम ही बर्हि (कुश), हृदय ही गार्हपत्य है" इत्यादि श्रुति में दिया गया है। इससे सिद्ध होता है कि पुरुषोत्तम परमात्मा ही वैश्वानर हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3125,9 +3341,12 @@ Therefore it is a demonstrated conclusion that Vaiśvānara is none other than t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'Vaiśvānara.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3156,13 +3375,16 @@ Therefore it is a demonstrated conclusion that Vaiśvānara is none other than t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-**प्रथमस्याध्यायस्य द्वितीयःपादः॥**
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 ॥ द्वितीय पाद समाप्त ॥
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**प्रथमस्याध्यायस्य द्वितीयःपादः॥**
 </details>
 </details>

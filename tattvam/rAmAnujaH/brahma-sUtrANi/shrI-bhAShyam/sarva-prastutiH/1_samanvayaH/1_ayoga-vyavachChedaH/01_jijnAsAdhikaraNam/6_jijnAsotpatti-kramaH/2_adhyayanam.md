@@ -16,6 +16,8 @@ title = "२ अध्ययनम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is as follows.  
@@ -25,6 +27,17 @@ At first the precept
 
 enjoins the apprehension of that aggregate of syllables which is called 'Veda,'  
 and is here referred to as 'svādhyāya.'  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, by the statement—"The Veda (Svādhyāya) has to be learnt"—[Taitt. Ār. II. 15], the mental reception, by means of oral recitation, of the collection of syllables known as the Veda, which is denoted by the word Svādhyāya, is enjoined in the very beginning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्वप्रथम विद्यार्थी को आदेश होता है "स्वाध्यायोऽध्येतव्यः", तथा अध्ययन से स्वाध्याय शब्द वाच्य वेद नामक अक्षर राशि को ग्रहण करने का विधान बतलाया जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -48,16 +61,6 @@ and is here referred to as 'svādhyāya.'
 तत्र भाट्टाभिमतांश्चतुरोऽर्थान् गुरुकुमारिलानभिमतमेकं च सङ्ग्रहेण प्रतिजानीते - **प्रथमम्** इति ।  
 प्रथमं तावत् ; प्रथमत एव । प्राथम्योक्त्या शास्त्रान्तरेण साधनचतुष्टयसिद्ध्ययोगः फलितः । शास्त्रान्तराधिगमायोग्यदशापेक्षया प्राथम्यम् ; गर्भाष्टमोपनीतस्य ह्यध्ययनम् । अत एव अष्टवर्षम् इत्युक्तकालविशेषोऽप्युपनयनद्वाराध्ययनाङ्गमिति फलितम् । अनेनोपनयनस्याध्ययनाङ्गत्वं, स्वाध्यायविधिवाक्योपादानेनाध्ययनस्य स्वविधिप्रयुक्तत्वम्, अध्ययनेन इति निर्देशेन संस्कारविधित्वम्, एवकारेण नियमविधित्वं च द्योत्यते । अक्षरराशिमात्रस्य स्वाध्यायशब्दवाच्यत्वव्युदासाय वेदाख्य शब्दः । वेदाख्येत्यनेन कृत्स्नाध्ययनस्य विहितत्वमप्यभिप्रेतम् । न हि वेदैकदेशः स्वाध्यायशब्दार्थः । नासावर्थावबोधनपर्यन्तो विधिरित्यभिप्रायेण अक्षरराशिग्रहणमित्युक्तम् । विधेरक्षरग्रहणपर्यन्ततया अधीत्याभिसमावृत्य अधीत्य स्नायात् इत्यत्रार्थज्ञानस्य कर्मशेषत्वाभावेन ज्ञातव्यात्मनोऽवहन्तव्यव्रीह्यादिवत् कर्मशेषत्वाभावेन कर्मसु कर्तुर्जीवादन्यस्मिन्प्रमाणसम्भावनया तद्विलक्षणेश्वरविचाररूपशास्त्रमारम्भणीयम् इति फलितमित्यभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, by the statement—"The Veda (Svādhyāya) has to be learnt"—[Taitt. Ār. II. 15], the mental reception, by means of oral recitation, of the collection of syllables known as the Veda, which is denoted by the word Svādhyāya, is enjoined in the very beginning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सर्वप्रथम विद्यार्थी को आदेश होता है "स्वाध्यायोऽध्येतव्यः", तथा अध्ययन से स्वाध्याय शब्द वाच्य वेद नामक अक्षर राशि को ग्रहण करने का विधान बतलाया जाता है।
-</details>
 </details>
 
 ## नियमाः
@@ -68,9 +71,22 @@ Accordingly, by the statement—"The Veda (Svādhyāya) has to be learnt"—[Tai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Next there arises the desire to know of what nature the 'Learning' enjoined is to be, and how it is to be done. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if it be asked, "Of what nature is that learning through oral recitation and how is it to be gone through?"—we reply as follows:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस अध्ययन का क्या रूप है? वह कैसे किया जाता है? ऐसी आकांक्षा होने पर
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -91,16 +107,6 @@ Next there arises the desire to know of what nature the 'Learning' enjoined is t
 कथम् ?  
 किम्-अङ्गकम् ?
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if it be asked, "Of what nature is that learning through oral recitation and how is it to be gone through?"—we reply as follows:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस अध्ययन का क्या रूप है? वह कैसे किया जाता है? ऐसी आकांक्षा होने पर
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -112,6 +118,8 @@ And if it be asked, "Of what nature is that learning through oral recitation and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here there come in certain injunctions such as
@@ -121,6 +129,17 @@ Here there come in certain injunctions such as
 and
 
 > 'The teacher is to make him recite the Veda';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The requirements (for learning the Vedas) are enjoined by means of this passage, viz., "A Brāhmaṇa of eight years of age should be initiated (as a Vedic student) and be taught (to repeat the Vedas)"—[Śat. Br.?];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आठ वर्ष में ब्राह्मण का उपनयन करके उसे पढ़ाओ",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -359,16 +378,6 @@ and
 अतो यथोक्त एवार्थः ॥ 
 
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The requirements (for learning the Vedas) are enjoined by means of this passage, viz., "A Brāhmaṇa of eight years of age should be initiated (as a Vedic student) and be taught (to repeat the Vedas)"—[Śat. Br.?];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आठ वर्ष में ब्राह्मण का उपनयन करके उसे पढ़ाओ",
-</details>
 </details>
 
 
@@ -386,6 +395,8 @@ The requirements (for learning the Vedas) are enjoined by means of this passage,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and certain rules about special observances and restrictions--  
@@ -394,6 +405,17 @@ such as
 > 'having performed the upākarman on the full moon of Śravaṇa or Praushṭḥapada according to prescription,  
 > he is to study the sacred verses for four months and a half--  
 > which enjoin all the required details.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+as also by means of the teaching about special preparatory and purificatory ceremonies and restrictions (as to time, place, food, etc.) such as are laid down in this passage among others, viz., "Having, according to scriptural injunctions, made preparations to begin (to learn the Vedas) either (on the full moon day) in the month of Śrāvaṇa (i.e., July-August) or (on the full moon day) in the month of Prauṣṭhapada (i.e., August-September), and having become fitted (therefor), a Brāhmaṇa should learn the Vedas for four months and a half." [Manu IV. 95].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"श्रावण या भाद्रपद की पूर्णिमा को यथाविधि उपाकर्म करके साढ़े चार महीने तक स्थिर चित्त से वेद पढ़ना चाहिए।" इत्यादि व्रत और नियम विशेष के उपदेश द्वारा अपेक्षित अध्ययन की विधि का निरूपण किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -415,16 +437,6 @@ such as
 
 एवमङ्गविधिसहितप्रधानविधिना किं प्रतिपन्नमित्यत्राह - एवमिति एवम् ; साङ्गे विधौ निरूपिते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-as also by means of the teaching about special preparatory and purificatory ceremonies and restrictions (as to time, place, food, etc.) such as are laid down in this passage among others, viz., "Having, according to scriptural injunctions, made preparations to begin (to learn the Vedas) either (on the full moon day) in the month of Śrāvaṇa (i.e., July-August) or (on the full moon day) in the month of Prauṣṭhapada (i.e., August-September), and having become fitted (therefor), a Brāhmaṇa should learn the Vedas for four months and a half." [Manu IV. 95].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"श्रावण या भाद्रपद की पूर्णिमा को यथाविधि उपाकर्म करके साढ़े चार महीने तक स्थिर चित्त से वेद पढ़ना चाहिए।" इत्यादि व्रत और नियम विशेष के उपदेश द्वारा अपेक्षित अध्ययन की विधि का निरूपण किया गया है।
-</details>
 </details>
 
 ## स्वरूपम्
@@ -442,9 +454,22 @@ as also by means of the teaching about special preparatory and purificatory cere
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From all these it is understood that the study enjoined has for its result the apprehension of the aggregate of syllables called Veda, on the part of a pupil who has been initiated by a teacher sprung from a good family, leading a virtuous life, and possessing purity of soul; who practises certain special observances and restrictions; and who learns by repeating what is recited by the teacher.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus it is understood that learning the Vedas turns out to be the mental reception of a collection of syllables, and consists in their recitation by the teacher followed by the after-recitation (of the pupil), who is in the habit of observing special preparatory and purificatory ceremonies and restrictions, and who has been initiated by a teacher born of noble lineage, accustomed to pious observances, possessed of spiritual qualities, and also having a thorough knowledge of the Vedas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार कुलीन, सदाचार निष्ठ, आत्म गुण सम्पन्न वेदज्ञ आचार्य द्वारा उपनीत, विशेष व्रत नियम सम्पन्न (बटु) शिक्षा के उद्देश्य से जब अक्षर राशि को गुरुमुख से श्रवण कर स्वयं मुखरित करता है, उसे ही अध्ययन मानते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -481,16 +506,6 @@ From all these it is understood that the study enjoined has for its result the a
 
 "सक्तून्जुहोती "त्यत्र पुरुषस्य सक्तुहोमजन्यादृष्टभाक्त्वात् सक्तुहोमो यथा पुरुषसंस्कारः तद्वदध्ययनस्य पुरुषसंस्कारत्वेऽस्याक्षरराशिग्रहणफलत्वन्नस्यात्, अपूर्वसिध्यर्थतया स्वाध्यायसिध्द्यर्थत्वाभावात् ततश्चाक्षरराशिग्रहणफलत्वाभावेनावृत्यसिद्धः सकृदुच्चारणरूपमेवाध्ययनंस्यादित्याशंक्याह- अध्ययनं चे त्युपनयनाङ्गत्ववत् स्वविधिप्रयुक्तत्ववदिदंचोपपादनीयमिति चार्थः । स्वाध्यायसंस्कारः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus it is understood that learning the Vedas turns out to be the mental reception of a collection of syllables, and consists in their recitation by the teacher followed by the after-recitation (of the pupil), who is in the habit of observing special preparatory and purificatory ceremonies and restrictions, and who has been initiated by a teacher born of noble lineage, accustomed to pious observances, possessed of spiritual qualities, and also having a thorough knowledge of the Vedas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार कुलीन, सदाचार निष्ठ, आत्म गुण सम्पन्न वेदज्ञ आचार्य द्वारा उपनीत, विशेष व्रत नियम सम्पन्न (बटु) शिक्षा के उद्देश्य से जब अक्षर राशि को गुरुमुख से श्रवण कर स्वयं मुखरित करता है, उसे ही अध्ययन मानते हैं।
-</details>
 </details>
 
 
@@ -506,10 +521,23 @@ Thus it is understood that learning the Vedas turns out to be the mental recepti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this study of the Veda is of the nature of a saṁskāra of the text,  
 since the form of the injunction 'the Veda is to be studied' shows that the Veda is the object (of the action of studying). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Learning the Vedas is, moreover, a saṁskāra (i.e., a refinement or an exaltation of excellence) in relation to the Vedas, since it is seen that Svādhyāya forms the object (of such a saṁskāra) in the passage—"The Veda has to be learnt." [Taitt. Ār. II. 15].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"स्वाध्यायोऽध्येतव्यः" इस वाक्य से अध्ययन स्वाध्याय क्रिया का कर्म निश्चित होता है; अध्ययन से स्वाध्यायरूप संस्कार दृढ़ होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -534,16 +562,6 @@ since the form of the injunction 'the Veda is to be studied' shows that the Veda
 
 न तु सक्तुहोमवदपूर्वविषयतया पुरुषसंस्कार इत्यर्थः, कुत इत्यत्राह - स्वाध्याय इति तव्यप्रत्ययात् कर्मत्वागमः स्वाध्यायस्य हि कर्मत्वावगमः, न पुरुषस्यकर्त्तुः क्रिययाप्तुमिष्टतमत्वं हि कर्मत्वम् अतोऽध्ययनं स्वाध्यायसंस्कारो न तु पुरुषस्येत्यर्थः निर्वर्त्यादेरपि साधारणकर्मत्वं कथं संस्कारत्वे हेतुतयोच्यत इत्यत्र निर्वर्त्यविकार्यत्वानुपपत्तिमभिप्रेत्य स्वाध्यायस्येतिपुनः कीर्तनम् । वस्तुसामर्थ्यसचिवकर्मत्वावगमः संस्कार्यत्वे हेतुरितिभावः । फलन्तरेसंभवति प्राप्यत्वमात्रपर्यवसानंचायुक्तं ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Learning the Vedas is, moreover, a saṁskāra (i.e., a refinement or an exaltation of excellence) in relation to the Vedas, since it is seen that Svādhyāya forms the object (of such a saṁskāra) in the passage—"The Veda has to be learnt." [Taitt. Ār. II. 15].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"स्वाध्यायोऽध्येतव्यः" इस वाक्य से अध्ययन स्वाध्याय क्रिया का कर्म निश्चित होता है; अध्ययन से स्वाध्यायरूप संस्कार दृढ़ होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,9 +571,22 @@ Learning the Vedas is, moreover, a saṁskāra (i.e., a refinement or an exaltat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By a saṁskāra is understood an action whereby something is fitted to produce some other effect; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Saṁskāra (i.e., refinement or exaltation of excellence), it is well known, is the means of qualifying (a thing) for the fulfilment of other objects (than those for which it is suited without that saṁskāra).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कार्यान्तर योग्यता संपादन करने वाले को संस्कार कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -576,16 +607,6 @@ By a saṁskāra is understood an action whereby something is fitted to produce 
 
 यद्यपि सत उत्कर्षार्थानं संस्कारइति भूतभाव्युपयोगिसंस्कारानुगतलक्षणं, तथापि स्वाद्यायस्य भूतोपयोगित्वासंभवात् भाव्युपयोगिसंस्कारलक्षणमत्रोक्तं, संस्कारलक्षणानुपपत्त्या "सक्तून् जुहेती "त्यादिषु प्रत्ययस्वारस्यावगतमपि कर्मत्वं भग्नमिति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Saṁskāra (i.e., refinement or exaltation of excellence), it is well known, is the means of qualifying (a thing) for the fulfilment of other objects (than those for which it is suited without that saṁskāra).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कार्यान्तर योग्यता संपादन करने वाले को संस्कार कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -597,9 +618,22 @@ Saṁskāra (i.e., refinement or exaltation of excellence), it is well known, is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that the Veda should be the object of such a saṁskaāra is quite appropriate, since it gives rise to the knowledge of the four chief ends of human action – viz. religious duty, wealth, pleasure, and final release – and of the means to effect them; and since it helps to effect those ends by itself also, viz. by mere mechanical repetition (apart from any knowledge to which it may give rise).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And it is proper for the Vedas to be worthy of saṁskāra (i.e., of getting their excellence exalted), because (when so qualified) they enable us to know (the nature of) duty, wealth, desire and final release, which form the fourfold objects of human pursuit; and (they enable us to know also) the means of accomplishing them. And again (they are worthy of such saṁskāra), because, in the way of a mere silent repetition (of prayers), etc., they form, even as they are verbally, the means of accomplishing those (objects of human pursuit).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अधीत अक्षरराशि प्रतिपाद्य ज्ञानार्जन से धर्मार्थ काम मोक्ष रूप पुरुषार्थ चतुष्टय का संपादन होता है तथा अक्षर राशि के जाप आदि रूप से भी पुरुषार्थ चतुष्टय की सिद्धि होती है, इसलिए स्वाध्याय की संस्कार्य्यता युक्तियुक्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -648,16 +682,6 @@ and that the Veda should be the object of such a saṁskaāra is quite appropria
 
 स्वाध्यायशब्दश्च नार्थज्ञानवाची, अपि तु स्वशाखामात्रवाचीति तत्कर्मत्वं स्वाध्यायस्यैव युक्तं, न त्वर्तज्ञानस्य । अध्ययनस्य प्रयोजनताकाङ्क्षायां दृष्टे संभवत्यदृष्टकल्पनायोगात् । अक्षरग्रहणस्याऽऽसन्नत्वाद्धर्मादिष्वनुगतत्वाच्च तत्स्वीकारो युक्तः । व्यवहितत्त्वादसार्वत्रिकत्त्वाच्च नार्थज्ञानमित्यभिप्रायः । सकृदुच्चारणावधिकत्त्वव्यावृत्त्यर्थमत्ररग्रहणे पर्यवसानमुक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And it is proper for the Vedas to be worthy of saṁskāra (i.e., of getting their excellence exalted), because (when so qualified) they enable us to know (the nature of) duty, wealth, desire and final release, which form the fourfold objects of human pursuit; and (they enable us to know also) the means of accomplishing them. And again (they are worthy of such saṁskāra), because, in the way of a mere silent repetition (of prayers), etc., they form, even as they are verbally, the means of accomplishing those (objects of human pursuit).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अधीत अक्षरराशि प्रतिपाद्य ज्ञानार्जन से धर्मार्थ काम मोक्ष रूप पुरुषार्थ चतुष्टय का संपादन होता है तथा अक्षर राशि के जाप आदि रूप से भी पुरुषार्थ चतुष्टय की सिद्धि होती है, इसलिए स्वाध्याय की संस्कार्य्यता युक्तियुक्त है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -668,9 +692,24 @@ And it is proper for the Vedas to be worthy of saṁskāra (i.e., of getting the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The injunction as to the study of the Veda thus aims only at the apprehension of the aggregate of syllables (constituting the Veda) according to certain rules; it is in this way analogous to the recital of mantras.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus the injunction as to learning the Vedas finally comes to mean a mere mental reception of a collection of syllables, after (reciting) certain mantras and (obeying) certain regulations. (Note 14)
+
+> **Note 14:** A Mantra is interpreted to mean a sacred formula and its thought which protect the thinker thereof from all danger. It is, properly, a hymn or prayer addressed to a deity, and is supposed to possess mystic and supernatural powers.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेद की अध्ययन विधि मन्त्र की तरह अक्षर राशि के ग्रहण मात्र में पर्यवसित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -692,18 +731,6 @@ The injunction as to the study of the Veda thus aims only at the apprehension of
 यथा "अग्नीनादधीते"ति वाक्यमाधानमात्रपरं न तूत्तरक्रतुविनियोगपरं, यथा च कारीर्या वृष्टिकामो यजेत" इतिवाक्यं वृष्टिसिद्धिपर्यन्तकर्मविशेषपरं न तु वृष्टयुपरितनोपयोगपरं, तथेति भावः । एवं शब्दस्वारस्यादर्थज्ञानपर्यन्तत्वं निरसतम् ।
 
 अथाऽर्थानुपपत्तिं परिहरति- त्रिधा चाऽनुपपत्तिशङ्का विधेरक्षरणग्रहणमात्रपरत्वे ग्रहणशेषतया विनियुक्तस्य स्वाध्यायस्यार्थपरत्वे प्रमाणाभावादविवक्षितार्थत्वं स्यात् मीमांसायाः प्रवर्त्तकाभावादनारम्भणीयत्वं स्यात्, अक्षरराशिग्रहणमात्रस्य दुःस्वरूपतया विधेः प्रयोजनपर्यवसानं न स्यादिति । एतच्छङ्कात्रयनिराकरणमुखेनाध्ययनविधेरर्थज्ञानपर्यन्ततां, तन्निमित्तां ब्रह्मविचारानारम्भशङ्कां च व्युदस्यन् वेदाख्यैकप्रबन्धव्याख्यानरूपतया धर्मब्रह्मविचारयोरैकशाख्यमपि दर्शयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus the injunction as to learning the Vedas finally comes to mean a mere mental reception of a collection of syllables, after (reciting) certain mantras and (obeying) certain regulations. (Note 14)
-
-> **Note 14:** A Mantra is interpreted to mean a sacred formula and its thought which protect the thinker thereof from all danger. It is, properly, a hymn or prayer addressed to a deity, and is supposed to possess mystic and supernatural powers.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेद की अध्ययन विधि मन्त्र की तरह अक्षर राशि के ग्रहण मात्र में पर्यवसित है।
 </details>
 </details>
 

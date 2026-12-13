@@ -27,9 +27,19 @@ title = "२४ देवताधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 25\. Also beings above them (i.e. men), Bādarāyaṇa thinks, on account of possibility.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 25. Taduparyapi Bādarāyaṇassambhavāt (90)**
+
+Bādarāyaṇa is of opinion that that (viz., the act of worshipping the Brahman) obtains (among those who are) above (i.e., among the gods and others) also; because such a thing is appropriate.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,13 +53,6 @@ title = "२४ देवताधिकरणम्"
 
 > **परस्य ब्रह्मणोऽङ्गुष्ठप्रमितत्वोपपत्तये ... ... अतः सामर्थ्यार्थित्वयोरभावात् देवादीनामनधिकार** इति॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 25. Taduparyapi Bādarāyaṇassambhavāt (90)**
-
-Bādarāyaṇa is of opinion that that (viz., the act of worshipping the Brahman) obtains (among those who are) above (i.e., among the gods and others) also; because such a thing is appropriate.
-</details>
 </details>
 
 ## विषयसंशययोः प्रदर्शनम्
@@ -62,9 +65,22 @@ Bādarāyaṇa is of opinion that that (viz., the act of worshipping the Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In order to prove that the highest Brahman may be viewed as having the size of a thumb, it has been declared that the scriptural texts enjoining meditation on Brahman are the concern of men.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the purpose of justifying that the Supreme Brahman is limited in magnitude to the size of the thumb, it has been stated above that the śāstra (or science) relating to the worship of the Brahman is fit to be adopted and followed by men.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म के अंगुष्ठमात्र परिमाण के प्रतिपादन का एकमात्र अभिप्राय है कि — मनुष्यमात्र का ही ब्रह्मोपासना का अधिकार है, इसीलिए शास्त्रों में उन्हें ही अधिकारी माना गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -88,16 +104,6 @@ In order to prove that the highest Brahman may be viewed as having the size of a
 मनुष्याधिकारत्वाद् इत्य् अत्र मनुष्य-शब्देन  
 तिर्यङ्मात्रं व्यावर्तितम्, उत देवादिर् अपीति बुभुत्सया सङ्गतिर् इत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the purpose of justifying that the Supreme Brahman is limited in magnitude to the size of the thumb, it has been stated above that the śāstra (or science) relating to the worship of the Brahman is fit to be adopted and followed by men.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म के अंगुष्ठमात्र परिमाण के प्रतिपादन का एकमात्र अभिप्राय है कि — मनुष्यमात्र का ही ब्रह्मोपासना का अधिकार है, इसीलिए शास्त्रों में उन्हें ही अधिकारी माना गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -108,9 +114,22 @@ For the purpose of justifying that the Supreme Brahman is limited in magnitude t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This offers an opportunity for the discussion of the question whether also other classes of individual souls, such as devas, are qualified for knowledge of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Incidentally, in that connection, it is now enquired into whether the gods and others also have or have not the fitness to (study and practise) the science of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रसंग में विचार उपस्थित होता है कि — ब्रह्मविद्या (उपासना) में देवता आदि का भी अधिकार है या नहीं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -121,16 +140,6 @@ This offers an opportunity for the discussion of the question whether also other
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 किं ब्रह्म-विद्यायां देवादीनामधिकारो ऽस्ति, नेति विचारः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Incidentally, in that connection, it is now enquired into whether the gods and others also have or have not the fitness to (study and practise) the science of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रसंग में विचार उपस्थित होता है कि — ब्रह्मविद्या (उपासना) में देवता आदि का भी अधिकार है या नहीं?
 </details>
 </details>
 
@@ -156,6 +165,19 @@ Incidentally, in that connection, it is now enquired into whether the gods and o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What then surely is it proper to hold? That the gods and others have no (such) fitness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कह सकते हैं कि नहीं है,
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 नास्ति देवादीनामधिकार इति।
@@ -173,16 +195,6 @@ Incidentally, in that connection, it is now enquired into whether the gods and o
 
 किं विग्रहादिमत्त्वमनुष्ठेयार्थ-प्रकाशन-स्तुत्योरुभयोगि, नेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What then surely is it proper to hold? That the gods and others have no (such) fitness.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कह सकते हैं कि नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,9 +204,22 @@ What then surely is it proper to hold? That the gods and others have no (such) f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin denies this qualification in the case of gods and other beings, on the ground of absence of capability.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because they have not the requisite capability for it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि देवतादि में सामर्थ्य नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -218,16 +243,6 @@ The Pūrvapakshin denies this qualification in the case of gods and other beings
 
 **सामर्थ्याभावाद्** इति – अर्थित्वाभावस्याप्युपलक्षणम् एतत्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because they have not the requisite capability for it.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि देवतादि में सामर्थ्य नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -237,22 +252,14 @@ Why? Because they have not the requisite capability for it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he says, bodiless beings, such as gods, are incapable of the accomplishment of meditation on Brahman, which requires as its auxiliaries the seven means enumerated above (p. 17).
 </details>
 
-<details><summary>मूलम्</summary>
-
-न ह्यशरीराणां देवादीनां विवेकविमोकादिसाधनसप्तकानुगृहीत–ब्रह्मोपासनोपसंहारसामर्थ्यमस्ति।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-सामर्थ्याभावमुपपादयति - नहीति। उपसंहारः- अनुष्ठानम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In fact, the gods and others who are unembodied do not possess the requisite capability for conducting well that worship of the Brahman which is supported by the seven means (Note 561) known as discrimination, freedom, etc.
 
@@ -265,6 +272,17 @@ In fact, the gods and others who are unembodied do not possess the requisite cap
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न ह्यशरीराणां देवादीनां विवेकविमोकादिसाधनसप्तकानुगृहीत–ब्रह्मोपासनोपसंहारसामर्थ्यमस्ति।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+सामर्थ्याभावमुपपादयति - नहीति। उपसंहारः- अनुष्ठानम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न च देवादीनां स-शरीरत्वे प्रमाणम् उपलभामहे।
@@ -272,9 +290,22 @@ In fact, the gods and others who are unembodied do not possess the requisite cap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This must not be objected to on the ground of the devas, and so on, having bodies; for there is no means of proof establishing such embodiedness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, we find no authoritative means of knowledge to know that the gods and others possess bodies.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उन लोगों के शरीरी होने का कोई प्रमाण भी नहीं मिलता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -285,16 +316,6 @@ This must not be objected to on the ground of the devas, and so on, having bodie
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अशरीरत्वं कथमित्यत्राह - न चेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, we find no authoritative means of knowledge to know that the gods and others possess bodies.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उन लोगों के शरीरी होने का कोई प्रमाण भी नहीं मिलता।
 </details>
 </details>
 
@@ -312,9 +333,28 @@ Moreover, we find no authoritative means of knowledge to know that the gods and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have indeed proved above that the Vedānta-texts may intimate accomplished things, and hence are an authoritative means for the cognition of Brahman; but we do not meet with any Vedānta-text, the purport of which is to teach that the devas, and so on, possess bodies. Nor can this point be established through mantras and arthavāda texts; for these are merely supplementary to the injunctions of actions (sacrificial, and so on), and therefore have a different aim. And the injunctions themselves prove nothing with regard to the devas, except that the latter are that with a view to which those actions are performed. In the same way it also cannot be shown that the gods have any desires or wants (to fulfil or supply which they might enter on meditation of Brahman). For the two reasons above we therefore conclude that the devas, and so on, are not qualified for meditation on Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although, owing to the supposition that the power of words is to denote even such things as are naturally and of themselves understood, the Vedāntic texts possess the character of being the means of knowledge in relation to the Supreme Brahman; (Note 562) nevertheless, there is not found (in Vedāntic scriptures) even a single sentence which is intended to establish that the gods and others possess bodies. The mantras and the arthavādas, (Note 563) on the other hand, relate to other things (than the possession of bodies by gods, etc.), inasmuch as they are auxiliary to the injunctions bearing upon karmas (or religious rites and duties), and do not therefore possess the power of proving that the gods and such others possess bodies. And the injunctions bearing upon karmas (or religious rites and duties) do not establish anything in relation to the gods, except the fact that they are connected with the object aimed at (Note 564) by (those injunctions) themselves. For this very reason, it is not possible for them to possess also the character of the soliciting suppliant. Accordingly, owing to their not having the requisite capability, as well as the character of being the soliciting suppliant (in relation to the science of the Brahman), the gods and others are disqualified (for studying and following the science of the Brahman).
+
+> **Note 562:** See pages 215–229 and 287–292 of Vol. I.
+
+> **Note 563:** See Note 232 of Vol. I.
+
+> **Note 564:** The view of the pūrvapakṣa here is that gods with bodies and powers are not implied by religious rituals. There is no need to introduce such gods to account for sacrifices, when they are not required for dāna or tapas. The Scripture mentions them as connected with rituals, and rituals are needed to achieve the aims of the worshipper. It is no more correct to say that there is a god who is pleased by the sacrifice than that an image is pleased with the worship offered to it. Moreover, since all the fruits of all rituals are conferred by the Brahman according to the Vedāntin, why should he require minor gods also? The pūrvapakṣa here may be regarded as being set up by the Pūrva-Mīmāṁsakas—not Jaimini and his true disciples, but 'atheistic' misinterpreters of his Sūtras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि शब्द द्वारा स्वतः सिद्ध (क्रिया संबंध रहित) वस्तु में व्युत्पादन की संभावना से वेदांत वाक्यों को परब्रह्म के संबंध में प्रमाण माना जा सकता है, फिर भी देवताओं के शरीरी होने के प्रमाण कहीं भी नहीं मिलते। मंत्र और अर्थवाद वाक्य भी, जो कि कर्म विधि के अंगरूप से वर्णित हैं, अन्यार्थ बोधक हैं। देवताओं के शरीर अस्तित्व को प्रमाणित करने में वे भी असमर्थ हैं। कर्मविधि समूहक वाक्य भी, देवताओं के संबंध में, कर्मापेक्षित उद्देश्य के प्रतिपादन के अतिरिक्त कुछ और प्रमाणित नहीं कर पाते। इसलिए उनका अर्थित्व भी संभव नहीं है। सामर्थ्य और अर्थित्व के अभाव होने से, देवादिकों का ब्रह्मविद्या में अनाधिकार सिद्ध होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -367,22 +407,6 @@ We have indeed proved above that the Vedānta-texts may intimate accomplished th
 
 यत एव न विग्रहवत्त्वं देवगतम् अत एवार्थित्वमपि न सम्भवति, दुःखस्य तज्जिहासायाश्च देहसम्बन्धमूलत्वादर्थित्वस्य दुःखजिहासारूपत्वाच्चेत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although, owing to the supposition that the power of words is to denote even such things as are naturally and of themselves understood, the Vedāntic texts possess the character of being the means of knowledge in relation to the Supreme Brahman; (Note 562) nevertheless, there is not found (in Vedāntic scriptures) even a single sentence which is intended to establish that the gods and others possess bodies. The mantras and the arthavādas, (Note 563) on the other hand, relate to other things (than the possession of bodies by gods, etc.), inasmuch as they are auxiliary to the injunctions bearing upon karmas (or religious rites and duties), and do not therefore possess the power of proving that the gods and such others possess bodies. And the injunctions bearing upon karmas (or religious rites and duties) do not establish anything in relation to the gods, except the fact that they are connected with the object aimed at (Note 564) by (those injunctions) themselves. For this very reason, it is not possible for them to possess also the character of the soliciting suppliant. Accordingly, owing to their not having the requisite capability, as well as the character of being the soliciting suppliant (in relation to the science of the Brahman), the gods and others are disqualified (for studying and following the science of the Brahman).
-
-> **Note 562:** See pages 215–229 and 287–292 of Vol. I.
-
-> **Note 563:** See Note 232 of Vol. I.
-
-> **Note 564:** The view of the pūrvapakṣa here is that gods with bodies and powers are not implied by religious rituals. There is no need to introduce such gods to account for sacrifices, when they are not required for dāna or tapas. The Scripture mentions them as connected with rituals, and rituals are needed to achieve the aims of the worshipper. It is no more correct to say that there is a god who is pleased by the sacrifice than that an image is pleased with the worship offered to it. Moreover, since all the fruits of all rituals are conferred by the Brahman according to the Vedāntin, why should he require minor gods also? The pūrvapakṣa here may be regarded as being set up by the Pūrva-Mīmāṁsakas—not Jaimini and his true disciples, but 'atheistic' misinterpreters of his Sūtras.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि शब्द द्वारा स्वतः सिद्ध (क्रिया संबंध रहित) वस्तु में व्युत्पादन की संभावना से वेदांत वाक्यों को परब्रह्म के संबंध में प्रमाण माना जा सकता है, फिर भी देवताओं के शरीरी होने के प्रमाण कहीं भी नहीं मिलते। मंत्र और अर्थवाद वाक्य भी, जो कि कर्म विधि के अंगरूप से वर्णित हैं, अन्यार्थ बोधक हैं। देवताओं के शरीर अस्तित्व को प्रमाणित करने में वे भी असमर्थ हैं। कर्मविधि समूहक वाक्य भी, देवताओं के संबंध में, कर्मापेक्षित उद्देश्य के प्रतिपादन के अतिरिक्त कुछ और प्रमाणित नहीं कर पाते। इसलिए उनका अर्थित्व भी संभव नहीं है। सामर्थ्य और अर्थित्व के अभाव होने से, देवादिकों का ब्रह्मविद्या में अनाधिकार सिद्ध होता है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -396,9 +420,22 @@ Although, owing to the supposition that the power of words is to denote even suc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is contradicted by the Sūtra. Such meditation is possible in the case of higher beings also Bādarāyaṇa thinks; on account of the possibility of want and capacity on their part also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, we state in reply:—"Bādarāyaṇa is of opinion that that (viz., the act of worshipping the Brahman) obtains (among those who are) above also (i.e., among the gods and others); because such a thing is appropriate." (Ved. Sūt. I. 3. 25). "That obtains above also." That, that is, the worship relating to the Brahman, obtains (among those who are) above also; that is, it is possible even for the gods and others. Such is the opinion of the venerable Bādarāyaṇa; because it is possible for them to possess the requisite capability, as well as the character of the soliciting suppliant.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सिद्धान्तरूप से उक्त "तदुपर्यपि" आदि सूत्र प्रस्तुत किया जाता है, अर्थात् ब्रह्मोपासना, देवताओं में भी हो सकती है, ऐसा बादरायण का मत है। देवता आदि में अर्थित्व और सामर्थ्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -418,16 +455,6 @@ This view is contradicted by the Sūtra. Such meditation is possible in the case
 
 **एवं प्राप्त** इति – अक्षरार्थमाह - तदुपर्यपीति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, we state in reply:—"Bādarāyaṇa is of opinion that that (viz., the act of worshipping the Brahman) obtains (among those who are) above also (i.e., among the gods and others); because such a thing is appropriate." (Ved. Sūt. I. 3. 25). "That obtains above also." That, that is, the worship relating to the Brahman, obtains (among those who are) above also; that is, it is possible even for the gods and others. Such is the opinion of the venerable Bādarāyaṇa; because it is possible for them to possess the requisite capability, as well as the character of the soliciting suppliant.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सिद्धान्तरूप से उक्त "तदुपर्यपि" आदि सूत्र प्रस्तुत किया जाता है, अर्थात् ब्रह्मोपासना, देवताओं में भी हो सकती है, ऐसा बादरायण का मत है। देवता आदि में अर्थित्व और सामर्थ्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -438,9 +465,24 @@ If it be so held, we state in reply:—"Bādarāyaṇa is of opinion that that (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Want and wish exist in their case since they also are liable to suffering, springing from the assaults, hard to be endured, of the different kinds of pain, and since they also know that supreme enjoyment is to be found in the highest Brahman, which is untouched by the shadow even of imperfection, and is a mass of auspicious qualities in their highest perfection.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Surely, the character of being the soliciting suppliant results (to the gods and others), inasmuch as they are severely afflicted with the highly insufferable miseries known as ādhyātmika etc., (Note 565) and inasmuch as again, they have, in relation to the Highest Brahman—who is free from even the smallest taint of all that is evil and is possessed of myriads of innumerable and auspicious qualities unsurpassed in excellence—the knowledge that He is the object of enjoyment, etc., unsurpassed in excellence.
+
+> **Note 565:** Vide Note 12, Vol. I.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दुःसह आध्यात्मिकादि दुःखों से तप्त होने से तथा समस्त दोषों से रहित, निरवधि, निरतिशय, असंख्य कल्याणमय गुणों से युक्त परब्रह्म में भी निरतिशय भोग सद्भाव का ज्ञान होने से अर्थित्व,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -457,18 +499,6 @@ Want and wish exist in their case since they also are liable to suffering, sprin
 
 आर्थित्वमुपपादयति - अर्थित्वमिति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Surely, the character of being the soliciting suppliant results (to the gods and others), inasmuch as they are severely afflicted with the highly insufferable miseries known as ādhyātmika etc., (Note 565) and inasmuch as again, they have, in relation to the Highest Brahman—who is free from even the smallest taint of all that is evil and is possessed of myriads of innumerable and auspicious qualities unsurpassed in excellence—the knowledge that He is the object of enjoyment, etc., unsurpassed in excellence.
-
-> **Note 565:** Vide Note 12, Vol. I.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दुःसह आध्यात्मिकादि दुःखों से तप्त होने से तथा समस्त दोषों से रहित, निरवधि, निरतिशय, असंख्य कल्याणमय गुणों से युक्त परब्रह्म में भी निरतिशय भोग सद्भाव का ज्ञान होने से अर्थित्व,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -478,9 +508,22 @@ Surely, the character of being the soliciting suppliant results (to the gods and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Capability', on the other hand, depends on the possession of a body and sense-organs of whatever degree of tenuity;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the requisite capability (for worshipping the Brahman) appropriately results to them in consequence of their possessing bodies, organs of sense, etc., which are highly active and efficient.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और कार्यक्षम उत्कृष्ट देह इन्द्रियादि की विद्यमानता से, उनमें सामर्थ्य भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -491,16 +534,6 @@ Surely, the character of being the soliciting suppliant results (to the gods and
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सामर्थ्यम् उपपादयति - सामर्थ्यमपीति। पटुतरशब्दो मनुष्यादिदेहादपि पटुत्वातिशयपरः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the requisite capability (for worshipping the Brahman) appropriately results to them in consequence of their possessing bodies, organs of sense, etc., which are highly active and efficient.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और कार्यक्षम उत्कृष्ट देह इन्द्रियादि की विद्यमानता से, उनमें सामर्थ्य भी है।
 </details>
 </details>
 
@@ -514,9 +547,24 @@ And the requisite capability (for worshipping the Brahman) appropriately results
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that the devas, from Brahma downward, possess a body and sense-organs, is declared in all the Upanishads, in the chapters treating of creation and the chapters enjoining meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, the fact that (the four-faced) Brahmā (the creator) and other (gods) possess bodies, organs of sense, etc., is declared in all the Upaniṣads (Note 566) in those contexts which relate to the creation of the world as well as in those contexts which relate to the worship of the Brahman.
+
+> **Note 566:** Particularly, the Chhāndogya, the Bṛihadāraṇyaka and some other Upaniṣads.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी उपनिषदों में सृष्टि और उपासना के प्रकरणों में, ब्रह्मा आदि देवताओं की देह इन्द्रिय आदि की सत्ता बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -532,18 +580,6 @@ and that the devas, from Brahma downward, possess a body and sense-organs, is de
 ताश्च द्विविधाः तत्त्व-परा उपासन-पराश् चेति।
 
 उभयीष्वपि तासु देवतानां विग्रहादिमत्त्वमवगम्यत इत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, the fact that (the four-faced) Brahmā (the creator) and other (gods) possess bodies, organs of sense, etc., is declared in all the Upaniṣads (Note 566) in those contexts which relate to the creation of the world as well as in those contexts which relate to the worship of the Brahman.
-
-> **Note 566:** Particularly, the Chhāndogya, the Bṛihadāraṇyaka and some other Upaniṣads.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी उपनिषदों में सृष्टि और उपासना के प्रकरणों में, ब्रह्मा आदि देवताओं की देह इन्द्रिय आदि की सत्ता बतलाई गई है।
 </details>
 </details>
 
@@ -562,9 +598,22 @@ Further, the fact that (the four-faced) Brahmā (the creator) and other (gods) p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the Cḥāndogya, e.g. it is related how the highest Being having resolved on creation, evolved the aggregate of non-sentient matter with its different kinds, and then produced the fourfold multitude of living creatures, each having a material body corresponding to its karman, and a suitable name of its own.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, (in the context relating to creation), beginning with the passages "Existence alone, my dear child, this was in the beginning" (Chhānd. Up. VI. 2. 1); and "It thought, 'May I become manifold and be born'. It created tejas (or the element of fire)" (Chhānd. Up. VI. 2. 3)—it is stated that He (i.e., the Lord) differentiated all the non-intelligent things into the several conditioned existences known as the elements of the fire, water, and earth etc.; that then He willed to the effect—"Entering along with this individual self which is (also) the same as Myself, I evolve the differentiations of name and form" (Chhānd. Up. VI. 3. 2); and that then He created the fourfold division of beings, beginning with (the four-faced) Brahmā and ending with the immovable objects, so that they may possess bodies suited to the respective karmas (or effects of past actions) of those beings, and acquire names in keeping therewith.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"हे सौम्य! सृष्टि के पूर्व यह सारा जगत सद् ही था, उसने संकल्प किया अनेक हो जाऊँ, उसने तेज की सृष्टि की" इत्यादि से प्रारंभ करके — अव्यक्त तेज आदि समस्त अचेतनों की विशेष अवस्थाओं का विवेचन करके "इनमें जीवात्मरूप से प्रविष्ट होकर नामरूप की अभिव्यक्ति करूँगा" ऐसा संकल्प करके उस परमात्मा ने ब्रह्मा से लेकर स्थावर तक चतुर्विध भूतवर्ग के विशेष कर्मानुसार उनके शरीर और नामरूप को विभक्त किया; ऐसा बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -589,16 +638,6 @@ In the Cḥāndogya, e.g. it is related how the highest Being having resolved on
 देवता-विग्रहवत्त्वं सामान्येन सिध्यतीत्यर्थः।  
 > "इन्द्रो वरुणस्सोमो रुद्रः पर्जन्यो यमो मृत्युर् ईशानः" "नारायणाद् ब्रह्मा जायते" इत्यादीनि विशेषोक्तिमन्ति च वाक्यान्य् अभिप्रेतानि।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, (in the context relating to creation), beginning with the passages "Existence alone, my dear child, this was in the beginning" (Chhānd. Up. VI. 2. 1); and "It thought, 'May I become manifold and be born'. It created tejas (or the element of fire)" (Chhānd. Up. VI. 2. 3)—it is stated that He (i.e., the Lord) differentiated all the non-intelligent things into the several conditioned existences known as the elements of the fire, water, and earth etc.; that then He willed to the effect—"Entering along with this individual self which is (also) the same as Myself, I evolve the differentiations of name and form" (Chhānd. Up. VI. 3. 2); and that then He created the fourfold division of beings, beginning with (the four-faced) Brahmā and ending with the immovable objects, so that they may possess bodies suited to the respective karmas (or effects of past actions) of those beings, and acquire names in keeping therewith.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"हे सौम्य! सृष्टि के पूर्व यह सारा जगत सद् ही था, उसने संकल्प किया अनेक हो जाऊँ, उसने तेज की सृष्टि की" इत्यादि से प्रारंभ करके — अव्यक्त तेज आदि समस्त अचेतनों की विशेष अवस्थाओं का विवेचन करके "इनमें जीवात्मरूप से प्रविष्ट होकर नामरूप की अभिव्यक्ति करूँगा" ऐसा संकल्प करके उस परमात्मा ने ब्रह्मा से लेकर स्थावर तक चतुर्विध भूतवर्ग के विशेष कर्मानुसार उनके शरीर और नामरूप को विभक्त किया; ऐसा बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -608,17 +647,14 @@ Accordingly, (in the context relating to creation), beginning with the passages 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly, all the other scriptural accounts of creation declare that there are four classes of creatures – devas, men, animals, and non-moving beings, such as plants –
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं सर्वत्र सृष्टिवाक्येषु देवतिर्यङ्मनुष्यस्थावरात्मना चतुर्विधा सृष्टिराम्नायते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this manner, it is declared in the scripture, in all parts which treat of creation, that created beings belong to four divisions, namely, gods, animals, men and immovable objects.
 </details>
@@ -626,6 +662,12 @@ In this manner, it is declared in the scripture, in all parts which treat of cre
 <details><summary>ललित-कृष्णः</summary>
 
 इसी प्रकार सभी सृष्टि वाक्यों में देवता पशुपक्षी मनुष्य स्थावर आदि चतुर्विध प्राणियों की सृष्टि का वर्णन किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं सर्वत्र सृष्टिवाक्येषु देवतिर्यङ्मनुष्यस्थावरात्मना चतुर्विधा सृष्टिराम्नायते।
 </details>
 </details>
 
@@ -637,9 +679,24 @@ In this manner, it is declared in the scripture, in all parts which treat of cre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the difference of these classes depends on the individual Selfs being joined to various bodies capacitating them to experience the results of their works, each in that one of the fourteen worlds – beginning with the world of Brahmā – which is the suitable place for retribution. For in themselves, apart from bodies, the individual Selfs are not distinguished as men, gods, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(And here) the division of beings into gods and other such beings is dependent upon their being associated with bodies, organs of sense, etc., which are fitted for the enjoyment of results rightly accruing from the particular karmas (of those gods and other beings)—(the karmas) which obtain in the fourteen worlds (Note 567) beginning with the world of (the four-faced god) Brahmā—because the character of being a god etc. does not belong of itself to the individual selves (in their undifferentiated essence).
+
+> **Note 567:** These are the seven worlds above, namely, bhūḥ (the earth), bhuvaḥ, svaḥ, mahaḥ, janaḥ, tapaḥ and satya; and the seven below, namely, atala, vitala, sutala, rasātala, mahātala and pātāla.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वरूपतः किसी आत्मा का देवादिभाव नहीं रहता; देवादिभाव तो केवल ब्रह्मलोक आदि चौदह लोकों के विशेष कर्मानुयायी फलभोग के योग्य देह इन्द्रिय आदि के संबंध निबंधन से ही कल्पित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -658,18 +715,6 @@ and the difference of these classes depends on the individual Selfs being joined
 
 उपासन-दशायां परम-कारण-भूतस्य उपास्यस्य लक्षणत्वेन,  
 प्राप्य-दशायां प्राप्य-विशेषणत्वेन विग्रहादिमत्त्वं सिद्धम् इत्य् अर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(And here) the division of beings into gods and other such beings is dependent upon their being associated with bodies, organs of sense, etc., which are fitted for the enjoyment of results rightly accruing from the particular karmas (of those gods and other beings)—(the karmas) which obtain in the fourteen worlds (Note 567) beginning with the world of (the four-faced god) Brahmā—because the character of being a god etc. does not belong of itself to the individual selves (in their undifferentiated essence).
-
-> **Note 567:** These are the seven worlds above, namely, bhūḥ (the earth), bhuvaḥ, svaḥ, mahaḥ, janaḥ, tapaḥ and satya; and the seven below, namely, atala, vitala, sutala, rasātala, mahātala and pātāla.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वरूपतः किसी आत्मा का देवादिभाव नहीं रहता; देवादिभाव तो केवल ब्रह्मलोक आदि चौदह लोकों के विशेष कर्मानुयायी फलभोग के योग्य देह इन्द्रिय आदि के संबंध निबंधन से ही कल्पित होता है।
 </details>
 </details>
 
@@ -692,9 +737,28 @@ and the difference of these classes depends on the individual Selfs being joined
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the story of the devas and Asuras approaching Prajāpati with fuel in their hands, staying with him as pupils for thirty-two years, &c. (Cḥ. Up. VIII, 7 ff.), clearly shows that the devas possess bodies and sense-organs. Analogously, mantras and arthavādas, which are complementary to injunctions of works, contain unmistakeable references to the corporeal nature of the gods ('Indra holding in his hand the thunderbolt'; 'Indra lifted the thunderbolt', &c.); and as the latter is not contradicted by any other means of proof it must be accepted on the authority stated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, (in the scriptural context which relates to the worship of the Brahman), it is clearly made out that gods and other such (beings) possess bodies, organs of sense etc., as from the following passage beginning with: "Both the gods and the Asuras came to hear that (teaching of Prajāpati): indeed they said... Indra among the gods and Virochana among the Asuras went (to Prajāpati): both of them, not recognising each other (through jealousy), went to Prajāpati (as pupils) with (the customary) fuel in their hands: indeed, they lived as celibate students for thirty-two years and Prajāpati spoke to them." (Chhānd. Up. VIII. 7. 2–3) etc.
+
+From the following and other similar statements which are found in the mantras and the arthavādas also that are auxiliary to the injunctions bearing upon karmas (or religious duties and rites)—"Indra has the vajra (Note 568) in his hand" (Taitt. Br. II. 6. 7. 2); "Therewith Indra took up his weapon, vajra" (Taitt. Saṁ. II. 4. 12. 3)—it is made out that gods (and others like them) possess bodies etc. and this (corporeality), not being opposed to other authoritative sources of knowledge, is itself certainly intended to be authoritatively taught (here).
+
+> **Note 568:** Vajra is the thunderbolt or the weapon of the god Indra, said to have been formed out of the bones of the sage Dadhīchi. In the next quotation, he is said to raise this weapon with the help of the strength given by the third part of Viṣṇu placed on the earth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि वर्णन मिलता है — "देवता और असुर दोनों ने ही, परंपरा से जान लिया उन्होंने कहा — देवों के राजा इन्द्र तथा असुरों के राजा विरोचन, दोनों आपस में स्पर्धा करते हुए, हाथों में समिधायें लेकर, प्रजापति के पास पहुँचे, उन्होंने बत्तीस साल तक ब्रह्मचर्य का पालन किया, तब उनसे प्रजापति ने कहा —" इत्यादि से देवताओं के देह इन्द्रिय आदि की स्पष्ट प्रतीति हो रही है।
+
+कर्मविधि के विशेष अंग मंत्र और अर्थवाद के "वज्रहस्तः पुरन्दरः", "इन्द्र ने वज्र उठाया" इत्यादि वाक्यों से भी देह के अस्तित्व की प्रतीति होती है। यह वर्णन प्रमाणान्तरों के विरुद्ध भी नहीं है, इसलिए प्रामाणिक ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -725,22 +789,6 @@ In the same way the story of the devas and Asuras approaching Prajāpati with fu
 
 > "आदित्यो यूपः" इत्यादि-व्यावृत्त्य्-अर्थम् आह – **प्रमाणान्तराविरुद्धम्** इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, (in the scriptural context which relates to the worship of the Brahman), it is clearly made out that gods and other such (beings) possess bodies, organs of sense etc., as from the following passage beginning with: "Both the gods and the Asuras came to hear that (teaching of Prajāpati): indeed they said... Indra among the gods and Virochana among the Asuras went (to Prajāpati): both of them, not recognising each other (through jealousy), went to Prajāpati (as pupils) with (the customary) fuel in their hands: indeed, they lived as celibate students for thirty-two years and Prajāpati spoke to them." (Chhānd. Up. VIII. 7. 2–3) etc.
-
-From the following and other similar statements which are found in the mantras and the arthavādas also that are auxiliary to the injunctions bearing upon karmas (or religious duties and rites)—"Indra has the vajra (Note 568) in his hand" (Taitt. Br. II. 6. 7. 2); "Therewith Indra took up his weapon, vajra" (Taitt. Saṁ. II. 4. 12. 3)—it is made out that gods (and others like them) possess bodies etc. and this (corporeality), not being opposed to other authoritative sources of knowledge, is itself certainly intended to be authoritatively taught (here).
-
-> **Note 568:** Vajra is the thunderbolt or the weapon of the god Indra, said to have been formed out of the bones of the sage Dadhīchi. In the next quotation, he is said to raise this weapon with the help of the strength given by the third part of Viṣṇu placed on the earth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि वर्णन मिलता है — "देवता और असुर दोनों ने ही, परंपरा से जान लिया उन्होंने कहा — देवों के राजा इन्द्र तथा असुरों के राजा विरोचन, दोनों आपस में स्पर्धा करते हुए, हाथों में समिधायें लेकर, प्रजापति के पास पहुँचे, उन्होंने बत्तीस साल तक ब्रह्मचर्य का पालन किया, तब उनसे प्रजापति ने कहा —" इत्यादि से देवताओं के देह इन्द्रिय आदि की स्पष्ट प्रतीति हो रही है।
-
-कर्मविधि के विशेष अंग मंत्र और अर्थवाद के "वज्रहस्तः पुरन्दरः", "इन्द्र ने वज्र उठाया" इत्यादि वाक्यों से भी देह के अस्तित्व की प्रतीति होती है। यह वर्णन प्रमाणान्तरों के विरुद्ध भी नहीं है, इसलिए प्रामाणिक ही है।
-</details>
 </details>
 
 ## आख्यायिकादीनाम् अन्यपरत्वशङ्का, तत्परिहारश्च
@@ -753,9 +801,22 @@ From the following and other similar statements which are found in the mantras a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that those mantras and arthavādas are really meant to express something else (than those details mentioned above), in so far, namely, as they aim at proclaiming or glorifying the action with which they are connected; for those very details subserve the purpose of glorification, and so on, and without them glorification is not possible.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further it is not possible to say that from (the mantras and the arthavādas) which are concerned with the exposition of what is to be done and eulogy (of the same), there is no intention to teach anything else because that (something else) is helpful to such eulogy etc., and because also without that (something else) eulogy would not be reasonably possible.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मंत्र और अर्थवाद वाक्य, कर्मानुष्ठान और स्तुतिपरक ही हैं — ऐसा नहीं कहा जा सकता, अन्यार्थ भी, स्तुतिवाद के उपयोगी ही होते हैं; उक्त वाक्यों की अर्थान्तर विवक्षा न मानने से, स्तुतिवाद उपपन्न ही नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -774,16 +835,6 @@ Nor can it be said that those mantras and arthavādas are really meant to expres
 अर्हन् बिभर्षीत्यादि-मन्त्रस्य स्तुति-परत्वं ब्राह्मणेनैवावगम्यते "अर्हन् बिभर्षि सायकानि धन्वेत्याह स्तौत्य् एवैनम् एतत्" इति।  
 तेन विना – प्रतीयमानार्थेन विना।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further it is not possible to say that from (the mantras and the arthavādas) which are concerned with the exposition of what is to be done and eulogy (of the same), there is no intention to teach anything else because that (something else) is helpful to such eulogy etc., and because also without that (something else) eulogy would not be reasonably possible.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मंत्र और अर्थवाद वाक्य, कर्मानुष्ठान और स्तुतिपरक ही हैं — ऐसा नहीं कहा जा सकता, अन्यार्थ भी, स्तुतिवाद के उपयोगी ही होते हैं; उक्त वाक्यों की अर्थान्तर विवक्षा न मानने से, स्तुतिवाद उपपन्न ही नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -793,9 +844,22 @@ Further it is not possible to say that from (the mantras and the arthavādas) wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For we praise or glorify a thing by declaring its qualities;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the character of being an eulogy consists in the description of excellence,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गुणकथन को ही तो स्तुति कहते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -807,16 +871,6 @@ For we praise or glorify a thing by declaring its qualities;
 
 तत्र स्तुत्यनुपपत्तिं विवृणोति - गुणकथनेनेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the character of being an eulogy consists in the description of excellence,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-गुणकथन को ही तो स्तुति कहते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -826,9 +880,22 @@ Indeed, the character of being an eulogy consists in the description of excellen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 if such qualities do not exist all glorification lapses.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and in the absence of excellence, (Note 569) the character of the eulogy as eulogy of itself disappears.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि गुणों का ही असद्भाव हो जायेगा तो, स्तुतित्व भी नष्ट हो जायेगा;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -844,16 +911,6 @@ if such qualities do not exist all glorification lapses.
 
 शेषभूतस्य शेषिणं प्रति किञ्चित्कारोऽपेक्षितः, स न सिध्यतीति यावत्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and in the absence of excellence, (Note 569) the character of the eulogy as eulogy of itself disappears.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि गुणों का ही असद्भाव हो जायेगा तो, स्तुतित्व भी नष्ट हो जायेगा;
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -864,9 +921,24 @@ and in the absence of excellence, (Note 569) the character of the eulogy as eulo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It cannot by any means be maintained that anything may be glorified by the proclamation of its qualities, even if such qualities do not really exist. Hence the arthavādas which glorify a certain action, just thereby intimate the real existence of the qualities and details of the action.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, by describing an excellence that is non-existent, there cannot arise a stimulation (for the performance of any work). Therefore, the arthavādas which stimulate (the performance of religious rites and duties) teach without doubt the existence of excellence (in gods etc.).
+
+> **Note 569:** Perhaps we should take this to mean "in the absence of the description of excellence". The next sentence is said to recall a statement in the Dramiḍabhāṣya: "There can be no praise with the help of what is non-existent".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+असद्गुणों के कथन से तो लोगों की प्रवृत्ति उद्दीप्त हो नहीं सकती। कर्म के विषय में रोचक अर्थवाद ही, वर्णनीय गुणों के सद्भाव के द्योतक होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -881,18 +953,6 @@ It cannot by any means be maintained that anything may be glorified by the procl
 
 > "अनेन भासता स्तुतिर् उपपद्यते" इति द्रमिड-भाष्यं स्मार्यते।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, by describing an excellence that is non-existent, there cannot arise a stimulation (for the performance of any work). Therefore, the arthavādas which stimulate (the performance of religious rites and duties) teach without doubt the existence of excellence (in gods etc.).
-
-> **Note 569:** Perhaps we should take this to mean "in the absence of the description of excellence". The next sentence is said to recall a statement in the Dramiḍabhāṣya: "There can be no praise with the help of what is non-existent".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-असद्गुणों के कथन से तो लोगों की प्रवृत्ति उद्दीप्त हो नहीं सकती। कर्म के विषय में रोचक अर्थवाद ही, वर्णनीय गुणों के सद्भाव के द्योतक होते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -904,9 +964,22 @@ Moreover, by describing an excellence that is non-existent, there cannot arise a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The mantras again, which are prescribed in connexion with the actions, serve the purpose of throwing light on the use to be derived from the performance of the actions, and this they accomplish by making statements as to the particular qualities, such as embodiedness and the like, which belong to the devas and other classes of beings. Otherwise Indra, and so on, would not be remembered at the time of performance;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And while the mantras, which are used in various karmas for the purpose of obtaining some benefit or other, give out what is to be done, they confer (such) benefit in relation to those (karmas), at the same time that they declare the special attributes such as the body etc., which are possessed by the gods and others like them. Otherwise, it would not be appropriate (for the mantras) to specify Indra and other (gods).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मंत्र समूह भी, कर्म के विनियुक्त विशेष विशेष विषयों में, कुछ न कुछ उपकार साधन के लिए ही, कर्मानुष्ठेय अर्थ का प्रतिपादन करते हैं। मंत्र समूह देवादिकों के शरीरादि गुणविशेषों का प्रतिपादन करके ही, उपकारी होते हैं; अन्यथा कार्यकाल में इन्द्रादि का स्मरण ही नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -937,16 +1010,6 @@ The mantras again, which are prescribed in connexion with the actions, serve the
 विमता मन्त्रार्थ-वादाः प्रतीयमानार्थे प्रमाणानि, साधक-बाधका-गोचरार्थ-बोधकत्वात् विधि-वाक्यवत्।  
 विमत-शब्देन
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And while the mantras, which are used in various karmas for the purpose of obtaining some benefit or other, give out what is to be done, they confer (such) benefit in relation to those (karmas), at the same time that they declare the special attributes such as the body etc., which are possessed by the gods and others like them. Otherwise, it would not be appropriate (for the mantras) to specify Indra and other (gods).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मंत्र समूह भी, कर्म के विनियुक्त विशेष विशेष विषयों में, कुछ न कुछ उपकार साधन के लिए ही, कर्मानुष्ठेय अर्थ का प्रतिपादन करते हैं। मंत्र समूह देवादिकों के शरीरादि गुणविशेषों का प्रतिपादन करके ही, उपकारी होते हैं; अन्यथा कार्यकाल में इन्द्रादि का स्मरण ही नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -956,17 +1019,14 @@ And while the mantras, which are used in various karmas for the purpose of obtai
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the idea of a divinity presents itself to the mind only in connexion with the special attributes of that divinity.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च निर्विशेषा देवता धियमधिरोहति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, an attributeless deity can hardly be conceived in the mind.
 </details>
@@ -977,6 +1037,12 @@ Moreover, an attributeless deity can hardly be conceived in the mind.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न च निर्विशेषा देवता धियमधिरोहति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत्र प्रमाणान्तराप्राप्तान् गुणान् स्वयम् एव बोधयित्वा तैः कर्म प्ररोचयन्ति;
@@ -984,9 +1050,22 @@ Moreover, an attributeless deity can hardly be conceived in the mind.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of such qualities as are not established by other means of proof, the primary statement is made by the arthavāda or the mantra: the former thereby glorifies the action,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It being so, they (i.e., the mantras and arthavādas) teach such attributes as are not arrived at by other means of knowledge, and then with the help of those (attributes), they (i.e., the arthavādas) stimulate the (performance of) karmas,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य प्रमाणों से अप्राप्त जो गुणवर्णन पाया जाता है, वह स्वयं उद्बोधक या रुचिवर्धक होता है
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1025,16 +1104,6 @@ In the case of such qualities as are not established by other means of proof, th
 बोधयित्वा- विधाय।  
 प्ररोचयन्ति- अर्थ-वादाः प्ररोचयन्ति, मन्त्राः प्रकाशयन्ति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It being so, they (i.e., the mantras and arthavādas) teach such attributes as are not arrived at by other means of knowledge, and then with the help of those (attributes), they (i.e., the arthavādas) stimulate the (performance of) karmas,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य प्रमाणों से अप्राप्त जो गुणवर्णन पाया जाता है, वह स्वयं उद्बोधक या रुचिवर्धक होता है
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1044,17 +1113,14 @@ It being so, they (i.e., the mantras and arthavādas) teach such attributes as a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the latter proclaims it as possessing certain qualities or details; and both these ends are accomplished by making statements as to the gods, &c., possessing certain qualities, such as embodiedness and the like.
 </details>
 
-<details><summary>मूलम्</summary>
-
-गुणविशिष्टं वा प्रकाशयन्ति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and they (the mantras) give out that (karma) which is characterised by (those) attributes.
 </details>
@@ -1065,6 +1131,12 @@ and they (the mantras) give out that (karma) which is characterised by (those) a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+गुणविशिष्टं वा प्रकाशयन्ति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राप्तांश् चानूद्य तैः प्ररोचन-प्रकाशने कुर्वन्ति;
@@ -1072,17 +1144,14 @@ and they (the mantras) give out that (karma) which is characterised by (those) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case, again, of certain qualities being already established by other means of proof, the mantras and arthavādas merely refer to them (as something already known), and in this way perform their function of glorification and elucidation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्राप्तांश्चानूद्य तैः प्ररोचनप्रकाशने कुर्वन्ति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 They (i.e., the mantras and the arthavādas) also re-state all the attributes already arrived at by other means of knowledge, and with their help give out (what is to be done) and offer stimulation (for the doing thereof).
 </details>
@@ -1093,6 +1162,12 @@ They (i.e., the mantras and the arthavādas) also re-state all the attributes al
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्राप्तांश्चानूद्य तैः प्ररोचनप्रकाशने कुर्वन्ति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विरुद्धत्वे तु तद्-वाचिभिश् शब्दैर् अविरुद्धान् गुणान् लक्षयित्वा कुर्वन्ति।
@@ -1100,9 +1175,22 @@ They (i.e., the mantras and the arthavādas) also re-state all the attributes al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And where, thirdly, there is a contradiction between the other means of knowledge and what mantras and arthavādas state (as when, e.g. a text of the latter kind says that 'the sacrificial post is the sun'), the intention of the text is metaphorically to denote, by means of those apparently unmeaning terms, certain other qualities which are not excluded by the other means of knowledge; and in this way the function of glorification and elucidation is again accomplished.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In case of contradiction (between the attributes arrived at by other means of knowledge and what is stated by the mantras and the arthavādas), they (i.e., the mantras and the arthavādas) express figuratively, by means of the words denoting them (i.e., the aforesaid attributes), (other) uncontradicted attributes, and (thereby) carry out (stimulation and exposition).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(प्रमाणान्तरों के साथ) विरुद्धता उपस्थित होने पर गुणवाचक शब्दों से अविरुद्ध गुण समूहों को, लक्षित करके प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1113,16 +1201,6 @@ And where, thirdly, there is a contradiction between the other means of knowledg
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 लक्षयित्वा कुर्वन्तीति - प्ररोचन-प्रकाशेन कुर्वन्तीत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In case of contradiction (between the attributes arrived at by other means of knowledge and what is stated by the mantras and the arthavādas), they (i.e., the mantras and the arthavādas) express figuratively, by means of the words denoting them (i.e., the aforesaid attributes), (other) uncontradicted attributes, and (thereby) carry out (stimulation and exposition).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(प्रमाणान्तरों के साथ) विरुद्धता उपस्थित होने पर गुणवाचक शब्दों से अविरुद्ध गुण समूहों को, लक्षित करके प्रतिपादन किया गया है।
 </details>
 </details>
 
@@ -1135,9 +1213,22 @@ In case of contradiction (between the attributes arrived at by other means of kn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now what the injunction of a sacrificial action demands as its supplement, is a statement as to the power of the divinity to whom the sacrifice is offered;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The commandment to perform a religious ritual is dependent on the power of the divinity (who is propitiated by the rite).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देवताओं का ऐश्वर्य या विभूति भी, कर्म सापेक्ष होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1160,16 +1251,6 @@ Now what the injunction of a sacrificial action demands as its supplement, is a 
 असाधारणस्तु स्तावकत्वानुष्ठेय-प्रकाशकत्वसिध्य्-अर्थं प्रतीयमानार्थे  
 प्रामाण्यमस्तीत्ययमेवार्थः, स च पूर्वम् एवोक्तः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The commandment to perform a religious ritual is dependent on the power of the divinity (who is propitiated by the rite).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देवताओं का ऐश्वर्य या विभूति भी, कर्म सापेक्ष होते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1180,17 +1261,14 @@ The commandment to perform a religious ritual is dependent on the power of the d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the performance which scripture enjoins on men desirous of certain results, is itself of a merely transitory nature, and hence requires some agent capable of bringing about, at some future time, the result desired as, e.g. the heavenly world.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कामिनः कर्तव्यतया कर्म विधीयमानं स्वयं क्षणप्रध्वंसि कालान्तरभाविनः फलस्य स्वर्गादेस्साधकमपेक्षते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The (religious) works that are prescribed (in the Vedas) as having to be performed by a person desirous of attaining certain ends, being themselves destructible moment after moment, presuppose a means, which is capable of accomplishing the attaining of Svarga and other such (desired) results, all of which come into existence at another (subsequent and remote) time.
 </details>
@@ -1198,6 +1276,12 @@ The (religious) works that are prescribed (in the Vedas) as having to be perform
 <details><summary>ललित-कृष्णः</summary>
 
 सकाम साधकों द्वारा, कर्तव्यरूप से विधीयमान कर्म, स्वयं क्षणभंगुर होते हैं, वे कालांतर में स्वर्गादिफल के रूप में, साधक की साधना के अनुसार प्रतिफलित होते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कामिनः कर्तव्यतया कर्म विधीयमानं स्वयं क्षणप्रध्वंसि कालान्तरभाविनः फलस्य स्वर्गादेस्साधकमपेक्षते।
 </details>
 </details>
 
@@ -1214,9 +1298,22 @@ The (religious) works that are prescribed (in the Vedas) as having to be perform
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Vāyu is the swiftest god; he (the sacrificer) approaches Vāyu with his own share; the god then leads him to prosperity' (Taitt. Saṁh. I, 2, 1); 'What he seeks by means of that offering, may he obtain that, may he prosper therein, may the gods favourably grant him that' (Taitt. Br. III, 5, 10, 5); these and similar arthavādas and mantras intimate that the gods when propitiated by certain sacrificial works, give certain rewards and possess the power to do so; and they thus connect themselves with the general context of scripture as supplying an evidently required item of information.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following and other passages to be found in the mantras and the arthavādas also, namely: "Indeed, Vāyu (or the god of wind) is the most quickly moving deity: him, with the portion due to him, does he (i.e., the sacrificer) approach: he (i.e., Vāyu) makes him (i.e., the sacrificer) attain prosperity" (Taitt. Saṁ. II. 1. 1. 1); "What he blesses through this oblation, may that be enjoyed, may that be increased: may the gods therefore be pleased with him (i.e., the sacrificer)" (Taitt. Br. III. 5. 10. 5):—the teaching is given that the gods, propitiated by means of (religious) works, possess the power of granting rewards (for these works) and possess also the needed lordship for it: this, on account of its having to be a presupposition, agreeably falls into line with the purport of the (connected) context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वायु वेगवान् देवता हैं; उपासक अपने भाग्यबल से ही वायु के अभिमुख भाग पाता है, वायु उपासक को ऐश्वर्य प्रदान करते हैं", "यजमान हवि द्वारा जो पाने की इच्छा करता है वह उसे मिले, उसकी वृद्धि हो, देवगण उसे उससे संपन्न करें" इत्यादि मंत्र और अर्थवाद वाक्यों में जो प्रतीयमान, कर्माराधित देवताओं का फलदातृत्व एवं फलदान के उपयुक्त जो ऐश्वर्य संबंध है वह अपेक्षणीय या आवश्यकीय मान कर ही वाक्यार्थ के साथ संबद्ध हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1230,16 +1327,6 @@ The (religious) works that are prescribed (in the Vedas) as having to be perform
 श्रुत-हानम् अश्रुत-कल्पनञ्चानुपपन्नम्, रात्रि-सत्रादिष्विवेति भावः।  
 **वाक्यार्थे समन्वीयत** इति – आर्थ-वादिकार्थानां श्रूयमाणत्वत् तद् विशिष्टे वाक्य-तात्पर्यम् इति निश्चिते सति रक्तः पटो भवतीतिवदुत्थापिताकाङ्क्षत्वेन विधिनैक-वाक्यतयान्वयोऽर्थ-वादानाम् इति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following and other passages to be found in the mantras and the arthavādas also, namely: "Indeed, Vāyu (or the god of wind) is the most quickly moving deity: him, with the portion due to him, does he (i.e., the sacrificer) approach: he (i.e., Vāyu) makes him (i.e., the sacrificer) attain prosperity" (Taitt. Saṁ. II. 1. 1. 1); "What he blesses through this oblation, may that be enjoyed, may that be increased: may the gods therefore be pleased with him (i.e., the sacrificer)" (Taitt. Br. III. 5. 10. 5):—the teaching is given that the gods, propitiated by means of (religious) works, possess the power of granting rewards (for these works) and possess also the needed lordship for it: this, on account of its having to be a presupposition, agreeably falls into line with the purport of the (connected) context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वायु वेगवान् देवता हैं; उपासक अपने भाग्यबल से ही वायु के अभिमुख भाग पाता है, वायु उपासक को ऐश्वर्य प्रदान करते हैं", "यजमान हवि द्वारा जो पाने की इच्छा करता है वह उसे मिले, उसकी वृद्धि हो, देवगण उसे उससे संपन्न करें" इत्यादि मंत्र और अर्थवाद वाक्यों में जो प्रतीयमान, कर्माराधित देवताओं का फलदातृत्व एवं फलदान के उपयुक्त जो ऐश्वर्य संबंध है वह अपेक्षणीय या आवश्यकीय मान कर ही वाक्यार्थ के साथ संबद्ध हो सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1250,9 +1337,22 @@ In the following and other passages to be found in the mantras and the arthavād
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the mere verb 'to sacrifice' (yaj), as denoting worship of the gods, intimates the presence of a deity which is to be propitiated by the action called sacrifice, and thus constitutes the main element of that action.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+From the root, yaj, which means 'to worship the gods', it is made out that the (religious) work known as a sacrifice (or yāga) relates prominently to a deity which is worshipped thereby.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यज्" धातु का अर्थ है देवता की पूजा, देवपूजावाचक "यज्" धातु का कर्मभूत याग भी, आराध्य देवता की प्रधानता की प्रतीति कराता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1269,16 +1369,6 @@ Moreover, the mere verb 'to sacrifice' (yaj), as denoting worship of the gods, i
 विमत-शब्देन जुहुयाद् इत्यादि-व्यावृत्तिः,  
 जुहुयाद् इत्यादिषु विधि-प्रत्ययेषु विधि-प्रत्ययत्व-लिङ्गेन पूर्वोक्त-साध्य-द्वयं समर्थनीयम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-From the root, yaj, which means 'to worship the gods', it is made out that the (religious) work known as a sacrifice (or yāga) relates prominently to a deity which is worshipped thereby.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यज्" धातु का अर्थ है देवता की पूजा, देवपूजावाचक "यज्" धातु का कर्मभूत याग भी, आराध्य देवता की प्रधानता की प्रतीति कराता है।
-</details>
 </details>
 
 ## मीमांसकोक्तस्य अपूर्वस्य अकिञ्चित्करता
@@ -1291,9 +1381,24 @@ From the root, yaj, which means 'to worship the gods', it is made out that the (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A careful consideration of the whole context thus reveals that everything which is wanted for the due accomplishment of the action enjoined is to be learned from the text itself, and that hence we need not have recourse to such entities as the 'unseen principle' (apūrva), assumed to be denoted by, or to be imagined in connexion with, the passages enjoining certain actions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, on a careful consideration of all the scriptural contexts (consisting of the mantras, arthavādas and commandments), all that has to be presupposed by the injunctions (bearing upon karmas or religious works) comes thus to be known through these contexts themselves: hence the apūrva etc., which are not mentally sensed at the time that the knowledge of the meaning (of the scriptural texts) arises, need not be resorted to either as that thing which has to be declared, or as that thing which has to be assumed, in relation to the injunctions bearing upon (religious) works. (Note 570)
+
+> **Note 570:** The apūrva invented by the Mīmāṁsakas (about which, see Note 36 of Vol. I) is neither sanctioned by the Śruti, nor supported by the Smṛiti. The Supreme Lord is the granter of all rewards. In regard to the performers of karmas, He works through the gods propitiated by the sacrifice or dāna or tapas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार संपूर्ण वाक्य की पर्यालोचना करने पर ज्ञात होता है कि — विधिवाक्य से जो-जो अपेक्षित है, श्रुति वाक्य भी उसी की अवगति कराते हैं। शब्द व्युत्पत्ति के नियमानुसार अवगति नहीं हो सकती, अपूर्व या अदृष्ट आदि किसी भी कर्मविधि से वाक्यार्थरूप या कल्पनीय रूप से भी आश्रय नहीं किया जा सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1318,18 +1423,6 @@ A careful consideration of the whole context thus reveals that everything which 
 कल्प्यापूर्व-वादे अपूर्वम् एव कल्प्यम्, वाच्य-पक्षे  
 वाच्यत्वम् अपि कल्प्यम् इत्य् अभिप्रायेण व्युत्पत्ति-समयानवगतमित्य् उक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, on a careful consideration of all the scriptural contexts (consisting of the mantras, arthavādas and commandments), all that has to be presupposed by the injunctions (bearing upon karmas or religious works) comes thus to be known through these contexts themselves: hence the apūrva etc., which are not mentally sensed at the time that the knowledge of the meaning (of the scriptural texts) arises, need not be resorted to either as that thing which has to be declared, or as that thing which has to be assumed, in relation to the injunctions bearing upon (religious) works. (Note 570)
-
-> **Note 570:** The apūrva invented by the Mīmāṁsakas (about which, see Note 36 of Vol. I) is neither sanctioned by the Śruti, nor supported by the Smṛiti. The Supreme Lord is the granter of all rewards. In regard to the performers of karmas, He works through the gods propitiated by the sacrifice or dāna or tapas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार संपूर्ण वाक्य की पर्यालोचना करने पर ज्ञात होता है कि — विधिवाक्य से जो-जो अपेक्षित है, श्रुति वाक्य भी उसी की अवगति कराते हैं। शब्द व्युत्पत्ति के नियमानुसार अवगति नहीं हो सकती, अपूर्व या अदृष्ट आदि किसी भी कर्मविधि से वाक्यार्थरूप या कल्पनीय रूप से भी आश्रय नहीं किया जा सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1340,9 +1433,24 @@ Therefore, on a careful consideration of all the scriptural contexts (consisting
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the dharmaśāstras, itihāsas, and purāṇas also, which are founded on the different brāhmaṇas, mantras and arthavādas, clearly teach that Brahma and the other gods, as well as the Asuras and other superhuman beings, have bodies and sense-organs, constitutions of different kinds, different abodes, enjoyments, and functions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, in the (Smṛitis or) law-books, itihāsas, and purāṇas, which are all based on the brāhmaṇas (or injunctions), mantras and arthavādas, all taken together, (Note 571) it is quite clearly expounded in regard to (the four-faced) Brahmā and others as well as in regard to gods, Asuras, etc., that they all have the body, the organs of sense etc., and have also differences in nature, special seats, enjoyments, actions, and so on.
+
+> **Note 571:** The Śrutaprakāśikā points out that Śruti texts always to be inferred and those claimed to be lost are excluded here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी ब्राह्मण मन्त्रों, अर्थवाद मूलक धर्मशास्त्र, इतिहास, पुराण आदि में ब्रह्मा आदि देवताओं और असुरों के देह इन्द्रिय आदि के प्रभेद, स्वभावभेद, विशेष-विशेष स्थान, भोग और कर्तव्य आदि का सुस्पष्ट प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1390,18 +1498,6 @@ Hence the dharmaśāstras, itihāsas, and purāṇas also, which are founded on 
 अतः स्मृतीनां सङ्कीर्ण-वेद-भाग-मूलत्वम् एव युक्तम्।  
 स्मृति-मूल-भूत–वेद-भाग-सद्-भावे स्मृति-प्रणयन-वैयर्थ्यम् इति चेन्न, तच्-छाखाध्येतृ-पुरुष-विरहित-देशेषु तद् युक्त-देशेष्व् अपि बहु-शाखाध्ययन-धारण तद् अर्थ-निरूपण-निर्णया-समर्थ-पुरुषेषु च सफलत्वात्, अतः स्मृतीनां सङ्कीर्ण-वेद-भाग-मूलत्वं युक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, in the (Smṛitis or) law-books, itihāsas, and purāṇas, which are all based on the brāhmaṇas (or injunctions), mantras and arthavādas, all taken together, (Note 571) it is quite clearly expounded in regard to (the four-faced) Brahmā and others as well as in regard to gods, Asuras, etc., that they all have the body, the organs of sense etc., and have also differences in nature, special seats, enjoyments, actions, and so on.
-
-> **Note 571:** The Śrutaprakāśikā points out that Śruti texts always to be inferred and those claimed to be lost are excluded here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी ब्राह्मण मन्त्रों, अर्थवाद मूलक धर्मशास्त्र, इतिहास, पुराण आदि में ब्रह्मा आदि देवताओं और असुरों के देह इन्द्रिय आदि के प्रभेद, स्वभावभेद, विशेष-विशेष स्थान, भोग और कर्तव्य आदि का सुस्पष्ट प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1411,9 +1507,22 @@ Similarly, in the (Smṛitis or) law-books, itihāsas, and purāṇas, which are
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Owing to their having bodies, the gods therefore are also qualified for meditation on Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the gods also, inasmuch as they possess bodies etc., certainly have the fitness (to adopt and follow the science of the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार विग्रह आदि के अस्तित्व से, ब्रह्मविद्या में देवताओं का भी अधिकार निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1483,16 +1592,6 @@ Owing to their having bodies, the gods therefore are also qualified for meditati
 भगवता यज्ञ-भाग-भाक्त्वं देवानां दत्तम् इति स्पष्टतरम्; अतो देवानां कर्माधिकाराभ्युपगमेन  
 विद्या-मात्राधिकार-वादो ऽनुपपन्नः, अतः साङ्ग-ब्रह्म-विद्योपसंहार-सामर्थ्यं देवानाम् अस्तीति सिद्धं देवानां ब्रह्म-विद्याधिकारित्वम्॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the gods also, inasmuch as they possess bodies etc., certainly have the fitness (to adopt and follow the science of the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार विग्रह आदि के अस्तित्व से, ब्रह्मविद्या में देवताओं का भी अधिकार निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1502,9 +1601,19 @@ Therefore, the gods also, inasmuch as they possess bodies etc., certainly have t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. If it be said that there results a contradiction to work; we deny this, on account of the observation of the assumption of several (bodies).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 26. Virodhaḥ karmaṇīti chennānekapratipatterdarśanāt (91)**
+
+If it be said that it (viz., the corporeality of the gods etc.) gives rise to an inconsistency in relation to (religious) works, it is replied that it is not right to say so: because manifold adoption (of bodies) is seen to be possible (in the case of certain beings).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1523,13 +1632,6 @@ Therefore, the gods also, inasmuch as they possess bodies etc., certainly have t
 विग्रहाभ्युपगमे तद्वद्-आर्थ-वादिके आह्वानागमने चाभ्युपेये  
 तदा युगपद् अनेक-कर्मस्वाह्वाने विरोधः, शरीराधीनत्वाद् आगमनस्येत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 26. Virodhaḥ karmaṇīti chennānekapratipatterdarśanāt (91)**
-
-If it be said that it (viz., the corporeality of the gods etc.) gives rise to an inconsistency in relation to (religious) works, it is replied that it is not right to say so: because manifold adoption (of bodies) is seen to be possible (in the case of certain beings).
-</details>
 </details>
 
 ## चेदन्तार्थस्य विरोधाक्षेपस्य उपपादनम्
@@ -1546,9 +1648,24 @@ If it be said that it (viz., the corporeality of the gods etc.) gives rise to an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An objection here presents itself. If we admit the gods to have bodies, a difficulty arises at the sacrifices, as it is impossible that one and the same corporeal Indra – who is at the same time invited by many sacrificers 'come, O Indra', 'come, O Lord of the red horses,' &c. – should be present at all those places.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be admitted that gods and others possess bodies, etc., there arises "an inconsistency in relation to (religious) works", because it is not proper to hold when, for instance, in the following among other scriptural texts: (Note 572) "O Agni, bring Agni" (Taitt. Br. III. 5. 6); "O thou Indra, come, come with yellow horses" (Taitt. Ār. I. 12. 3)—Indra, who is only one, is simultaneously invoked to attend many sacrifices, he can, when he has a body, attend (all of them).
+
+> **Note 572:** This passage is cited with reference to the invoking of Indra to attend sacrifices, because, in the context, Agni is invoked to bring the gods to the sacrificer, to bring Agni, Soma, Prajāpati, Indra and others. The quoted words are also found in Taitt. Saṁ. II. 5. 9. 4: "'O Agni, bring Agni here, bring Soma here', he says; indeed, he summons the gods in order. 'Bring here the gods, O Agni, and honour them with a fair sacrifice.'"
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(शंका) यदि कहें कि — देवादिकों के देहादि के अस्तित्व स्वीकारने में विद्या में भले ही अधिकार हो जाए पर कर्म में तो विरोध उपस्थित हो जायेगा। शरीरधारी एक इन्द्र, एक समय में विभिन्न स्थानों में होने वाले यज्ञों में "अग्निमग्निमावह", "इन्द्रागच्छ हरिव आगच्छ" इत्यादि मंत्रों से आवाहन करने पर, एक साथ कैसे उपस्थित हो सकेंगे?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1560,18 +1677,6 @@ An objection here presents itself. If we admit the gods to have bodies, a diffic
 
 > देवादीनां विग्रहादिमत्त्वाभ्युपगमे ... ...  
 सौभरि-प्रभृतीनां शक्ति-मतां युगपद्-अनेक-शरीर-प्रतिपत्तिः॥ 26॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be admitted that gods and others possess bodies, etc., there arises "an inconsistency in relation to (religious) works", because it is not proper to hold when, for instance, in the following among other scriptural texts: (Note 572) "O Agni, bring Agni" (Taitt. Br. III. 5. 6); "O thou Indra, come, come with yellow horses" (Taitt. Ār. I. 12. 3)—Indra, who is only one, is simultaneously invoked to attend many sacrifices, he can, when he has a body, attend (all of them).
-
-> **Note 572:** This passage is cited with reference to the invoking of Indra to attend sacrifices, because, in the context, Agni is invoked to bring the gods to the sacrificer, to bring Agni, Soma, Prajāpati, Indra and others. The quoted words are also found in Taitt. Saṁ. II. 5. 9. 4: "'O Agni, bring Agni here, bring Soma here', he says; indeed, he summons the gods in order. 'Bring here the gods, O Agni, and honour them with a fair sacrifice.'"
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(शंका) यदि कहें कि — देवादिकों के देहादि के अस्तित्व स्वीकारने में विद्या में भले ही अधिकार हो जाए पर कर्म में तो विरोध उपस्थित हो जायेगा। शरीरधारी एक इन्द्र, एक समय में विभिन्न स्थानों में होने वाले यज्ञों में "अग्निमग्निमावह", "इन्द्रागच्छ हरिव आगच्छ" इत्यादि मंत्रों से आवाहन करने पर, एक साथ कैसे उपस्थित हो सकेंगे?
 </details>
 </details>
 
@@ -1586,9 +1691,22 @@ If it be admitted that gods and others possess bodies, etc., there arises "an in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that the gods, Agni and so on, really do come to the sacrifices is proved by the following scriptural text: 'To whose sacrifice do the gods go, and to whose not? He who first receives the gods, sacrifices to them on the following day' (Taitt. Saṁh. I, 6, 7, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the scripture declares the attendance of Agni and other gods at various (sacrificial) places, as in the scriptural passage—"Whose sacrifice, indeed, do gods attend, and whose not? Among many sacrificers, he alone who receives them first—he alone worships them as soon as it is tomorrow." (Taitt. Saṁ. I. 6. 7. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"कस्य वा ह देवा यज्ञमागच्छन्ति" इत्यादि से अग्नि आदि की उपस्थिति प्रमाणित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1600,16 +1718,6 @@ And that the gods, Agni and so on, really do come to the sacrifices is proved by
 
 आगमनमात्रे प्रामाणिके सति हि तद्यौगपद्ये विरोध इत्यागमने प्रमाणमाह - दर्शयति चेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the scripture declares the attendance of Agni and other gods at various (sacrificial) places, as in the scriptural passage—"Whose sacrifice, indeed, do gods attend, and whose not? Among many sacrificers, he alone who receives them first—he alone worships them as soon as it is tomorrow." (Taitt. Saṁ. I. 6. 7. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"कस्य वा ह देवा यज्ञमागच्छन्ति" इत्यादि से अग्नि आदि की उपस्थिति प्रमाणित है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1619,12 +1727,9 @@ Moreover, the scripture declares the attendance of Agni and other gods at variou
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतो विग्रहादिमत्त्वे कर्मणि विरोधः प्रसज्यत इति चेत्,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, in case it is held that (gods) possess bodies etc., there arises an inconsistency in relation to (religious) works.
 </details>
@@ -1632,6 +1737,12 @@ Therefore, in case it is held that (gods) possess bodies etc., there arises an i
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि —
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विग्रहादिमत्त्वे कर्मणि विरोधः प्रसज्यत इति चेत्,
 </details>
 </details>
 
@@ -1645,9 +1756,24 @@ Therefore, in case it is held that (gods) possess bodies etc., there arises an i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In refutation of this objection the Sūtra points out that there is seen, i.e. recorded, the assumption of several bodies at the same time, on the part of beings endowed with special powers, such as Saubhari.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, it is replied that it is not right to say so: "because manifold adoption (of bodies) is seen to be possible (in the case of certain beings)" (Ved. Sūt. I. 3. 26). Indeed, simultaneous adoption of manifold bodies is seen in the case of Saubhari and others, endowed with special powers. (Note 573)
+
+> **Note 573:** Saubhari was a sage who, after marrying the fifty daughters of King Māndhātṛi, lived happily with them (V. P. IV. 2). Śaṅkara cites here Bṛih. Up. III. 9, where 3003 gods are reduced to one. Rāmānuja's interpretation of this passage differs. Alternatively, Śaṅkara suggests that a god can receive offerings in many sacrifices at the same time, even as a worthy sage can receive respectful greetings from many simultaneously. Rāmānuja thinks that wherever the Vedic texts specifically say so, the gods personally come to the sacrifices to receive the oblations. (Normally, however, Agni conveys these to them.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) आपका उक्त कथन युक्तियुक्त नहीं है — योग शक्ति संपन्न सौभरि आदि मुनियों का एक समय में ही, अनेक शरीर धारण कर, अनेक कार्य करने का उल्लेख मिलता है। इसलिए इन्द्रादि देवताओं में भी ऐसा संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1722,18 +1848,6 @@ In refutation of this objection the Sūtra points out that there is seen, i.e. r
 > "कतम एको देव" इति पृष्ट्वा "प्राण" इति प्रतिवचन-वाक्ये ऽपि प्राण-शब्दो न प्रसिद्ध-प्राण-परः, अपि तु परमात्म-परः, अतो ऽस्याः श्रुतेर् एकैक-देवताया अनेक-रूपता-प्रतिपादकत्वानुपपत्तिम् अभिप्रेत्य अत्र सैषा श्रुतिर् अनुदाहृता।  
 व्याख्यात्रन्तरैः "अनेक-प्रतिपत्ते"रित्यस्य शब्दस्य युगपद् अनेकार्थोपलम्भ-सामर्थ्य-परत्वेन व्याख्यातत्वे ऽपि "आगच्छन्ती "ति श्रुत्य्-अक्षर-स्वारस्यानुगुणम् अनेक-शरीर-प्राप्ति-परतया व्याख्यातम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, it is replied that it is not right to say so: "because manifold adoption (of bodies) is seen to be possible (in the case of certain beings)" (Ved. Sūt. I. 3. 26). Indeed, simultaneous adoption of manifold bodies is seen in the case of Saubhari and others, endowed with special powers. (Note 573)
-
-> **Note 573:** Saubhari was a sage who, after marrying the fifty daughters of King Māndhātṛi, lived happily with them (V. P. IV. 2). Śaṅkara cites here Bṛih. Up. III. 9, where 3003 gods are reduced to one. Rāmānuja's interpretation of this passage differs. Alternatively, Śaṅkara suggests that a god can receive offerings in many sacrifices at the same time, even as a worthy sage can receive respectful greetings from many simultaneously. Rāmānuja thinks that wherever the Vedic texts specifically say so, the gods personally come to the sacrifices to receive the oblations. (Normally, however, Agni conveys these to them.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) आपका उक्त कथन युक्तियुक्त नहीं है — योग शक्ति संपन्न सौभरि आदि मुनियों का एक समय में ही, अनेक शरीर धारण कर, अनेक कार्य करने का उल्लेख मिलता है। इसलिए इन्द्रादि देवताओं में भी ऐसा संभव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1743,9 +1857,19 @@ If it be so held, it is replied that it is not right to say so: "because manifol
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 27\. If it be said (that a contradiction will result) with regard to words; we say no, since beings originate from them (as appears) from perception and inference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 27. Śabda iti chennātaḥ prabhavāt pratyakṣānumānābhyām (92)**
+
+If it be said that it is in relation to the scripture that that (inconsistency) arises, it is replied that it is not so: because (the gods and) all (other things) are born by means of that (viz., the scripture) as may be made out directly and indirectly.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1756,13 +1880,6 @@ If it be so held, it is replied that it is not right to say so: "because manifol
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 शब्द इति चेन्नातः प्रभवात् प्रत्यक्षानुमानाभ्याम्॥ 1-3-27॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 27. Śabda iti chennātaḥ prabhavāt pratyakṣānumānābhyām (92)**
-
-If it be said that it is in relation to the scripture that that (inconsistency) arises, it is replied that it is not so: because (the gods and) all (other things) are born by means of that (viz., the scripture) as may be made out directly and indirectly.
 </details>
 </details>
 
@@ -1794,17 +1911,14 @@ If it be said that it is in relation to the scripture that that (inconsistency) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Well then let us admit that there is no difficulty as far as sacrifices are concerned, for the reason stated in the preceding Sūtra.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मा भूत्कर्मणि विरोधोऽनेकशरीरप्रतिपपत्तेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (Here) the word 'inconsistency' is to be supplied (from the previous Sūtra). Let it be that there is no inconsistency in relation to religious works from the adoption of many bodies (by any particular god).
 </details>
@@ -1812,6 +1926,12 @@ Well then let us admit that there is no difficulty as far as sacrifices are conc
 <details><summary>ललित-कृष्णः</summary>
 
 (संशय) ठीक है, कर्म में विरोध भले ही न हो
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मा भूत्कर्मणि विरोधोऽनेकशरीरप्रतिपपत्तेः।
 </details>
 </details>
 
@@ -1823,9 +1943,22 @@ Well then let us admit that there is no difficulty as far as sacrifices are conc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But another difficulty presents itself with regard to the words of which the Veda consists. For if Indra and the other gods are corporeal beings, it follows that they are made up of parts and hence non-permanent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But in relation to the Vedic scripture (itself), there arises an inconsistency owing to the reason that that (scripture) imports a meaning which points to objects not always in existence. Indeed, it is unavoidable that Indra and other objects (denoted by the Vedic scripture) are transient in character, inasmuch as they are made up of parts, owing to the reason that they possess bodies.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पर वैदिक शब्दों में तो विरोध होने की संभावना है, क्योंकि जब देवताओं का शरीर मानेंगे तो उनका उपचय, अपचय, विनाश आदि भी मानना ही पड़ेगा। शरीर मानने पर उनके अवयव भी मानेंगे ही, अवयव नित्य होते नहीं, इसलिए इन्द्रादि की अनित्यता भी माननी पड़ेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1844,16 +1977,6 @@ But another difficulty presents itself with regard to the words of which the Ved
 
 **॥ शब्द इति चेन्नातः प्रभवात् प्रत्यक्षानुमानाभ्याम्॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But in relation to the Vedic scripture (itself), there arises an inconsistency owing to the reason that that (scripture) imports a meaning which points to objects not always in existence. Indeed, it is unavoidable that Indra and other objects (denoted by the Vedic scripture) are transient in character, inasmuch as they are made up of parts, owing to the reason that they possess bodies.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पर वैदिक शब्दों में तो विरोध होने की संभावना है, क्योंकि जब देवताओं का शरीर मानेंगे तो उनका उपचय, अपचय, विनाश आदि भी मानना ही पड़ेगा। शरीर मानने पर उनके अवयव भी मानेंगे ही, अवयव नित्य होते नहीं, इसलिए इन्द्रादि की अनित्यता भी माननी पड़ेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1864,9 +1987,24 @@ But in relation to the Vedic scripture (itself), there arises an inconsistency o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This implies either that the Vedic words denoting them – not differing therein from common worldly words such as Devadatta – are totally devoid of meaning during all those periods which precede the origination of the beings called Indra and so on, or follow on their destruction; or else that the Veda itself is non-permanent, non-eternal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, as in the case of 'Devadatta' and other similar words, so also in the case of the Vedic words, 'Indra' and others, before the origin of Indra and other objects and after their destruction, there will be an absence of significance, or at least there will result a transitoriness in time (in relation thereto). (Note 574)
+
+> **Note 574:** The pūrvapakṣa here is that the Vedic scripture will be proved to be non-eternal, if its words refer to Indra and other gods who are subject to birth and death. Before the gods are born, or when they are dead, the words referring to them can have no meaning, or there is no point in pronouncing them.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देवदत्त आदि शब्दों की तरह, वैदिक इन्द्रादि शब्दों को भी अनित्य मानना होगा। इन्द्र की उत्पत्ति के पूर्व और विनाश के बाद, फिर वेदों में वर्णित इन्द्र का अस्तित्व ही क्या रह जायेगा? इन्द्र के अस्तित्व के संशयित हो जाने पर वेदों का अस्तित्व और नित्यता भी संशयित हो जावेगी। इत्यादि —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1910,18 +2048,6 @@ This implies either that the Vedic words denoting them – not differing therein
 यदि प्रधान-काल–परमात्म-शब्दवद् एकैक-व्यक्ति-वाचित्वमिन्द्रादि-शब्दानां स्यात् तदा सङ्केतनैर् अपेक्ष्येण निरपेक्षत्व-लक्षणं प्रामाण्यं स्यात्, अत इन्द्रादीनां प्रधानादीनाम् इव नित्यत्वाभावात्  
 तन्-नाशे ऽर्थशून्यत्वानुच्चार्यमाणत्वयोर् अन्यतर-प्रसङ्गो दुर्वार इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, as in the case of 'Devadatta' and other similar words, so also in the case of the Vedic words, 'Indra' and others, before the origin of Indra and other objects and after their destruction, there will be an absence of significance, or at least there will result a transitoriness in time (in relation thereto). (Note 574)
-
-> **Note 574:** The pūrvapakṣa here is that the Vedic scripture will be proved to be non-eternal, if its words refer to Indra and other gods who are subject to birth and death. Before the gods are born, or when they are dead, the words referring to them can have no meaning, or there is no point in pronouncing them.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देवदत्त आदि शब्दों की तरह, वैदिक इन्द्रादि शब्दों को भी अनित्य मानना होगा। इन्द्र की उत्पत्ति के पूर्व और विनाश के बाद, फिर वेदों में वर्णित इन्द्र का अस्तित्व ही क्या रह जायेगा? इन्द्र के अस्तित्व के संशयित हो जाने पर वेदों का अस्तित्व और नित्यता भी संशयित हो जावेगी। इत्यादि —
-</details>
 </details>
 
 ## विरोधपरिहारः
@@ -1933,9 +2059,22 @@ Therefore, as in the case of 'Devadatta' and other similar words, so also in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This objection is not valid, the Sūtra points out, for the reason that those beings, viz. Indra and so on, again and again originate from the Vedic words.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, to such an objection, it is replied that it is not so: "because the gods and all other things are born by means of that (scripture)" (Ved. Sūt. I. 3. 27)—that is, because Indra and other objects denoted by those very (Vedic) words, 'Indra' and others, are brought into existence again and again. What is said is this.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) उक्त संशय असंगत है; इन्द्र आदि शब्द वेद में नित्य ही हैं, इन्द्र आदि का भले ही पुनः पुनः उद्भव अनुद्भव होता रहे,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1946,16 +2085,6 @@ This objection is not valid, the Sūtra points out, for the reason that those be
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 नातः प्रभवाद् इत्य् एतद् व्याचष्टे - तन्नेत्यादिना।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, to such an objection, it is replied that it is not so: "because the gods and all other things are born by means of that (scripture)" (Ved. Sūt. I. 3. 27)—that is, because Indra and other objects denoted by those very (Vedic) words, 'Indra' and others, are brought into existence again and again. What is said is this.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) उक्त संशय असंगत है; इन्द्र आदि शब्द वेद में नित्य ही हैं, इन्द्र आदि का भले ही पुनः पुनः उद्भव अनुद्भव होता रहे,
 </details>
 </details>
 
@@ -1968,9 +2097,22 @@ If it be so held, to such an objection, it is replied that it is not so: "becaus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To explain. Vedic words, such as Indra and so on, do not, like the word Devadatta and the like, denote, on the basis of convention, one particular individual only:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As a matter of fact, unlike 'Devadatta' and other words of that kind, the Vedic words, 'Indra' and others, are not, in conformity with any convention, used to denote merely a particular individual:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पर इन्द्र आदि शब्द, देवदत्त आदि शब्द की तरह व्यक्ति विशेष के बोधक नहीं हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1992,16 +2134,6 @@ To explain. Vedic words, such as Indra and so on, do not, like the word Devadatt
 दृश्यन्ते तानि तान्येव तथा भावा युगादिषु" इति स्मृतिश् च स्मार्यते।  
 धीस्थस्य शब्दस्य तत्-तद्-आकृति-स्मारकतया हेतुत्वम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As a matter of fact, unlike 'Devadatta' and other words of that kind, the Vedic words, 'Indra' and others, are not, in conformity with any convention, used to denote merely a particular individual:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पर इन्द्र आदि शब्द, देवदत्त आदि शब्द की तरह व्यक्ति विशेष के बोधक नहीं हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2011,17 +2143,14 @@ As a matter of fact, unlike 'Devadatta' and other words of that kind, the Vedic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 they rather denote by their own power particular species of beings, just as the word 'cow' denotes a particular species of animals.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपि तु स्वभावत एव गवादिशब्दवदाकृतिविशेषवाचित्वेन।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 like 'ox' and other such words, they are used (without any convention) naturally to denote a particular genus.
 </details>
@@ -2029,6 +2158,12 @@ like 'ox' and other such words, they are used (without any convention) naturally
 <details><summary>ललित-कृष्णः</summary>
 
 अपितु गो आदि शब्द की तरह आकृति विशेष के वाचक हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अपि तु स्वभावत एव गवादिशब्दवदाकृतिविशेषवाचित्वेन।
 </details>
 </details>
 
@@ -2040,17 +2175,14 @@ like 'ox' and other such words, they are used (without any convention) naturally
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When therefore a special individual of the class called Indra has perished, the creator, apprehending from the Vedic word 'Indra' which is present to his mind the class characteristics of the beings denoted by that word, creates another Indra possessing those very same characteristics;
 </details>
 
-<details><summary>मूलम्</summary>
-
-ततश्चैकस्याम् इन्द्रव्यक्तौ विनष्टायामत एव वैदिकादिन्द्रशब्दान्मनसि विपरिवर्तमानात् अवगततद्वाच्यभूत -इन्द्राद्यर्थाकारो धाता तदाकारमेवापरमिन्द्रं सृजति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And therefore it is that after a particular Indra ceases to be, the Creator creates another Indra of the same kind with the help of those very Vedic words, 'Indra' and others, by revolving which in his mind he comes to know of the generic nature of Indra and of the other objects denoted by those (words):
 </details>
@@ -2061,6 +2193,12 @@ And therefore it is that after a particular Indra ceases to be, the Creator crea
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ततश्चैकस्याम् इन्द्रव्यक्तौ विनष्टायामत एव वैदिकादिन्द्रशब्दान्मनसि विपरिवर्तमानात् अवगततद्वाच्यभूत -इन्द्राद्यर्थाकारो धाता तदाकारमेवापरमिन्द्रं सृजति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा कुलालो घट-शब्दान् मनसि विपरिवर्तमानात् तद्-आकारम् एव घटम् – इति।
@@ -2068,9 +2206,22 @@ And therefore it is that after a particular Indra ceases to be, the Creator crea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 just as the potter fashions a new jar, on the basis of the word 'jar' which is stirring in _his_ mind.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+as for instance, a potter, by constantly revolving the word 'pot' in his mind, (produces) a pot of the same genus (as is denoted by the word 'pot').
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि कुम्हार, घट शब्द संपन्न आकार विशेष का चिन्तन करके विनष्ट घट के समान अन्य घट का निर्माण कर देता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2083,16 +2234,6 @@ just as the potter fashions a new jar, on the basis of the word 'jar' which is s
 तद् एव दृष्टान्तेन विशदयति - यथेति।  
 मनसि विपरिवर्त्तमानत्वम्- आलोच्यमानत्वम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-as for instance, a potter, by constantly revolving the word 'pot' in his mind, (produces) a pot of the same genus (as is denoted by the word 'pot').
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि कुम्हार, घट शब्द संपन्न आकार विशेष का चिन्तन करके विनष्ट घट के समान अन्य घट का निर्माण कर देता है।
-</details>
 </details>
 
 ## एतादृशार्थावगतिनिदानम्
@@ -2104,17 +2245,14 @@ as for instance, a potter, by constantly revolving the word 'pot' in his mind, (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how is this known?
 </details>
 
-<details><summary>मूलम्</summary>
-
-कथमिदमवगम्यते?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be asked how this is made out,
 </details>
@@ -2125,6 +2263,12 @@ If it be asked how this is made out,
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कथमिदमवगम्यते?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **प्रत्यक्षानुमानाभ्यां** – श्रुति-स्मृतिभ्याम् इत्य् अर्थः।
@@ -2132,9 +2276,22 @@ If it be asked how this is made out,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Through perception and inference,' i.e. through Scripture and Smr̥ti.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the reply is: "As made out directly and indirectly" (Ved. Sūt. I. 3. 27). The meaning is that (it is made out) by means of the Śrutis and the Smṛitis.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रत्यक्ष से या अनुमान से? श्रुति या स्मृति से?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2187,16 +2344,6 @@ If it be asked how this is made out,
 यदि क्वचिद् एवम् अपि दृष्टं तद् गत्य्-अभावात् स्यात्, इह च गत्य्-अन्तर-सम्भवादयुक्तम्।  
 कल्पादि-कालीन-सृष्टेः शब्द-पूर्वकत्वं सृष्टित्वाद् अनुमातुं च न शक्यम्, मूक-कर्तृक-घटादिसृष्टौ हेतोर् अनैकान्त्यात्; अतो यथोक्त एवार्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the reply is: "As made out directly and indirectly" (Ved. Sūt. I. 3. 27). The meaning is that (it is made out) by means of the Śrutis and the Smṛitis.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रत्यक्ष से या अनुमान से? श्रुति या स्मृति से?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2209,17 +2356,14 @@ the reply is: "As made out directly and indirectly" (Ved. Sūt. I. 3. 27). The m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture says, e.g. 'By means of the Veda Prajāpati evolved names and forms, the being and the non-being';
 </details>
 
-<details><summary>मूलम्</summary>
-
-श्रुतिस्तावत् वेदेन रूपे व्याकरोत्सतासती प्रजापतिः (तै.अष्ट.२.६.२.७) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the Śruti says: "Prajāpati (or the lord of beings) by means of the Vedic scripture differentiated the two things, namely, the existent (or the intelligent) and the non-existent (or the non-intelligent)." (Taitt. Br. II. 7. 6. 2).
 </details>
@@ -2227,6 +2371,12 @@ Indeed, the Śruti says: "Prajāpati (or the lord of beings) by means of the Ved
 <details><summary>ललित-कृष्णः</summary>
 
 तो भाई श्रुति ही का वचन है "प्रजापति ने वेद से, सत् और असत् इन दो रूपों को प्रकट किया"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रुतिस्तावत् वेदेन रूपे व्याकरोत्सतासती प्रजापतिः (तै.अष्ट.२.६.२.७) इति;
 </details>
 </details>
 
@@ -2241,17 +2391,14 @@ Indeed, the Śruti says: "Prajāpati (or the lord of beings) by means of the Ved
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'Saying "bhūh" (earth) he created the earth; saying "bhuvaḥ" he created the air,' and so on;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा स भूरिति व्याहरत् स भूमिमसृजत स भुव इति व्याहरत् सोऽन्तरिक्षमसृजत (तै.अष्ठ.२.२.४.२२) इत्यादि।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, there are the following and other Vedic passages: "He pronounced the word 'bhūḥ' (meaning the earth), he created the earth: he pronounced the word 'bhuvaḥ' (meaning the mid-heaven), he created the mid-heaven." (Taitt. Br. II. 2. 4. 2).
 </details>
@@ -2259,6 +2406,12 @@ Similarly, there are the following and other Vedic passages: "He pronounced the 
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "उन्होंने भूः शब्द से भूमि की, भुवः शब्द से अंतरिक्ष की, सृष्टि की"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा स भूरिति व्याहरत् स भूमिमसृजत स भुव इति व्याहरत् सोऽन्तरिक्षमसृजत (तै.अष्ठ.२.२.४.२२) इत्यादि।
 </details>
 </details>
 
@@ -2270,17 +2423,14 @@ Similarly, there are the following and other Vedic passages: "He pronounced the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which passages teach that the creator at first bethinks himself of the characteristic make of a thing, in connexion with the word denoting it, and thereupon creates an individual thing characterised by that make.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वाचकशब्दपूर्वकं तत्तदर्थसंस्थानं स्मरन् तत्तत्संस्थानविशष्टं तं तमर्थं सृष्टवानित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The meaning (of this) is that, after the pronunciation of (every) directly significant word, he recalled to his mind the configuration corresponding to the meaning of such particular word, and created the various things as associated with their own respective configurations (of generic attributes).
 </details>
@@ -2288,6 +2438,12 @@ The meaning (of this) is that, after the pronunciation of (every) directly signi
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि से ज्ञात हुआ कि — पदार्थ वाचक शब्दों का स्मरण करते हुए विशेष-विशेष पदार्थों के संस्थान आकृति विशेष का स्मरण करके, उन-उन आकृति विशेषों की सृष्टि की।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वाचकशब्दपूर्वकं तत्तदर्थसंस्थानं स्मरन् तत्तत्संस्थानविशष्टं तं तमर्थं सृष्टवानित्यर्थः।
 </details>
 </details>
 
@@ -2314,17 +2470,14 @@ The meaning (of this) is that, after the pronunciation of (every) directly signi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Smr̥ti makes similar statements; compare, e.g. 'In the beginning there was sent forth by the creator, divine speech – beginningless and endless – in the form of the Veda, and from it there originated all creatures';
 </details>
 
-<details><summary>मूलम्</summary>
-
-आदौ वेदमयी दिव्या यतस्सर्वाः प्रसूतयः (मनु.स्मृ.१.२१) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Smṛiti also says: "The divine language of the Veda, which has neither beginning nor end, and from which are derived all living beings, was first sent forth by the Existent One." (M. B. XII. 238. 93).
 </details>
@@ -2332,6 +2485,12 @@ The Smṛiti also says: "The divine language of the Veda, which has neither begi
 <details><summary>ललित-कृष्णः</summary>
 
 स्मृति में भी इसी प्रकार — "स्वयम्भू ने सर्वप्रथम अनादि निधन वेदमय दिव्य वाक् प्रकाशित किया, जिससे कि सारी सृष्टि होती है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आदौ वेदमयी दिव्या यतस्सर्वाः प्रसूतयः (मनु.स्मृ.१.२१) इति;
 </details>
 </details>
 
@@ -2345,18 +2504,14 @@ The Smṛiti also says: "The divine language of the Veda, which has neither begi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'He, in the beginning, separately created from the words of the Veda the names and works and shapes of all things';
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्वेषां तु स नामानि कर्माणि च पृथक्पृथक् ।  
-वेदशब्देभ्य एवादौ पृथक् संस्थाश्च निर्ममे इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (It) says also: "Indeed, solely with the help of the Vedic words, He created the names and actions of all things separately in each case and also their different forms." (V. P. I. 5. 63).
 </details>
@@ -2367,6 +2522,13 @@ and 'He, in the beginning, separately created from the words of the Veda the nam
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सर्वेषां तु स नामानि कर्माणि च पृथक्पृथक् ।  
+वेदशब्देभ्य एवादौ पृथक् संस्थाश्च निर्ममे इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 संस्थाः – संस्थानानि रूपाणीति यावत्;
@@ -2374,14 +2536,17 @@ and 'He, in the beginning, separately created from the words of the Veda the nam
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Forms mean configurations, which almost amount to shapes.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 संस्थाः – संस्थानानि रूपाणीति यावत्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Forms mean configurations, which almost amount to shapes.
 </details>
 </details>
 
@@ -2408,17 +2573,14 @@ Forms mean configurations, which almost amount to shapes.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'The names and forms of beings, and all the multiplicity of works He in the beginning created from the Veda.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-वेदशब्देन एवादौ देवादीनां चकार सः (वि.पु.१.५.६३) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect is the following passage: "Solely with the help of the Vedic words, He created the names and forms of all beings, such as the gods etc., and explained (to them) their duties." (Manu I. 21).
 </details>
@@ -2429,6 +2591,12 @@ To the same effect is the following passage: "Solely with the help of the Vedic 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+वेदशब्देन एवादौ देवादीनां चकार सः (वि.पु.१.५.६३) इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो देवादीनां विग्रह-वत्त्वे ऽपि वैदिक-शब्दानाम् आनर्थक्यं, वेदस्यादि-मत्त्वं च न प्रसज्यते॥२७॥
@@ -2436,17 +2604,14 @@ To the same effect is the following passage: "Solely with the help of the Vedic 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This proves that from the corporeality of the gods, and so on, it follows neither that the words of the Veda are unmeaning nor that the Veda itself is non-eternal.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो देवादीनां विग्रहवत्त्वेऽपि वैदिकशब्दानामानर्थक्यं, वेदस्यादिमत्त्वं च न प्रसज्यते॥२७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, although the gods and other such beings are admitted to possess bodies, it will not follow therefrom that the Vedic words are meaningless and that the Veda has a beginning in time.
 </details>
@@ -2457,6 +2622,12 @@ Accordingly, although the gods and other such beings are admitted to possess bod
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो देवादीनां विग्रहवत्त्वेऽपि वैदिकशब्दानामानर्थक्यं, वेदस्यादिमत्त्वं च न प्रसज्यते॥२७॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ९३. **अत एव च नित्यत्वम् ॥ १–३–२८ ॥**
@@ -2464,9 +2635,19 @@ Accordingly, although the gods and other such beings are admitted to possess bod
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 28\. And for this very reason eternity (of the Veda).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 28. Ata eva cha nityatvam (93)**
+
+And it is for this very reason that it (the Veda) is eternal.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2487,13 +2668,6 @@ Accordingly, although the gods and other such beings are admitted to possess bod
 
 उक्त-सङ्गतिर् मन्त्र-कृतो वृणीत इत्यादिना अभिप्रेता।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 28. Ata eva cha nityatvam (93)**
-
-And it is for this very reason that it (the Veda) is eternal.
-</details>
 </details>
 
 ## वेदनित्यत्वोपपादनम्
@@ -2506,9 +2680,22 @@ And it is for this very reason that it (the Veda) is eternal.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As words such as Indra and Vasishṭḥa, which denote gods and R̥shis, denote (not individuals only, but) classes, and as the creation of those beings is preceded by their being suggested to the creative mind through those words;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For whatever reasons, words like 'Indra', 'Vasiṣṭha', and others possess the power of denoting a god or a sage (i.e., a corresponding genus of beings), and for whatever reasons, again, the creation of various things is brought about with the help of corresponding words (denoting them) so as to be preceded in time by the remembrance of the meanings of these (words),—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — देवता और ऋषिवाची, इन्द्र वसिष्ठ आदि शब्द आकृति विशेष के बोधक हैं, उनका स्मरण करके ही उनकी सृष्टि की जाती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2528,16 +2715,6 @@ As words such as Indra and Vasishṭḥa, which denote gods and R̥shis, denote 
 इयम् अपीन्द्रादि-शब्दानाम् आकृति-वाचित्वात्तत्तच्छब्देन तत्तदर्थस्मृति-पूर्वक तत् तद् अर्थसृष्टया परिहृतेत्यर्थः।  
 उक्तशङ्का-परिहार-परं सूत्रं ये न व्याचक्षते तेषां मते सूत्र-वैयर्थ्यं स्फुटम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For whatever reasons, words like 'Indra', 'Vasiṣṭha', and others possess the power of denoting a god or a sage (i.e., a corresponding genus of beings), and for whatever reasons, again, the creation of various things is brought about with the help of corresponding words (denoting them) so as to be preceded in time by the remembrance of the meanings of these (words),—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — देवता और ऋषिवाची, इन्द्र वसिष्ठ आदि शब्द आकृति विशेष के बोधक हैं, उनका स्मरण करके ही उनकी सृष्टि की जाती है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2552,17 +2729,14 @@ For whatever reasons, words like 'Indra', 'Vasiṣṭha', and others possess the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for this reason the eternity of the Veda admits of being reconciled with what scripture says about the mantras and kāṇḍas (sections) of the sacred text having 'makers' and about R̥shis seeing the hymns; cp. such passages as 'He chooses the makers of mantras'; 'Reverence to the R̥shis who are the makers of mantras'; 'That is Agni; this is a hymn of Viśvāmitra.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत एव मन्त्रकृतो वृणीते (आप.श्रौ.सू.२.१६.६), नम ऋृषिभ्यो मन्त्रकृद्भ्यः (तै.आर.७.१.१), अयं सो अग्निरिति विश्वामित्रस्य सूक्तं भवति (तै.यजु.कां५.२.३.३) इत्यादिभिर्वसिष्ठादीनां मन्त्रकृत्त्वकाण्डकृत्त्वऋषित्वादौ प्रतीयमानेऽपि वेदस्य नित्यत्वमुपपद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 for the same reasons, it is proper to hold that the Veda is eternal, even though it comes out, by means of the teaching in the following among other Vedic passages—"He begs a boon of the authors of the mantras" (?): "Salutation to the great seers who are the authors of the mantras" (Taitt. Ār. VII. 1); "The hymn (or sūkta) of Viśvāmitra begins with: 'This is that Agni'" (Taitt. Saṁ. V. 2. 4)—that Vasiṣṭha and others possess the character of being the authors of the mantras, the character of being the authors of the kāṇḍas (or sections of the Yajurveda etc.) and also the character of being seers.
 </details>
@@ -2570,6 +2744,12 @@ for the same reasons, it is proper to hold that the Veda is eternal, even though
 <details><summary>ललित-कृष्णः</summary>
 
 वैसे ही "मन्त्रकृतो वृणीते — नमो ऋषिभ्यो मन्त्रकृद्भ्यः — अयं सोऽग्निरिति विश्वामित्रस्य सूक्तं भवति" इत्यादि वेदवाक्यों में वसिष्ठ आदि के मन्त्रकर्ता, काण्डकर्ता, तथा ऋषित्व आदि की प्रतीति होते हुए भी वेदों की नित्यता अक्षुण्ण रहती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत एव मन्त्रकृतो वृणीते (आप.श्रौ.सू.२.१६.६), नम ऋृषिभ्यो मन्त्रकृद्भ्यः (तै.आर.७.१.१), अयं सो अग्निरिति विश्वामित्रस्य सूक्तं भवति (तै.यजु.कां५.२.३.३) इत्यादिभिर्वसिष्ठादीनां मन्त्रकृत्त्वकाण्डकृत्त्वऋषित्वादौ प्रतीयमानेऽपि वेदस्य नित्यत्वमुपपद्यते।
 </details>
 </details>
 
@@ -2584,9 +2764,22 @@ for the same reasons, it is proper to hold that the Veda is eternal, even though
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For by means of these very texts Prajāpati presents to his own mind the characteristics and powers of the different R̥shis who make the different sections, hymns, and mantras, thereupon creates them endowed with those characteristics and powers, and appoints them to remember the very same sections, hymns, &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of these very Vedic words (of the mantras) such as "He begs a boon of the authors of the mantras" (?)—Prajāpati (the creator) finds out after consideration the genus, power, etc., which characterise the very seers who are the authors of the several kāṇḍas, sūktas and mantras, and then creates them as possessing those very powers and as belonging to those very genera: and then assigns to them the work of composing those very mantras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि — "मन्त्रकृतो वृणीते" इत्यादि शब्दों के आधार पर, प्रजापति उन-उन मन्त्रों, सूक्तों और काण्ड कर्ता ऋषियों की रचना कर, उन्हीं को उन मन्त्रादि कार्य संपादन में नियुक्त करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2613,16 +2806,6 @@ For by means of these very texts Prajāpati presents to his own mind the charact
 
 नियुङ्क्ते- मन्त्र-दर्शनानुगुणं तपश्चरतेति नियुङ्क्त इत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of these very Vedic words (of the mantras) such as "He begs a boon of the authors of the mantras" (?)—Prajāpati (the creator) finds out after consideration the genus, power, etc., which characterise the very seers who are the authors of the several kāṇḍas, sūktas and mantras, and then creates them as possessing those very powers and as belonging to those very genera: and then assigns to them the work of composing those very mantras.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि — "मन्त्रकृतो वृणीते" इत्यादि शब्दों के आधार पर, प्रजापति उन-उन मन्त्रों, सूक्तों और काण्ड कर्ता ऋषियों की रचना कर, उन्हीं को उन मन्त्रादि कार्य संपादन में नियुक्त करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2633,9 +2816,22 @@ By means of these very Vedic words (of the mantras) such as "He begs a boon of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Rishis being thus gifted by Prajāpati with the requisite powers, undergo suitable preparatory austerities and finally _see_ the mantras, and so on, proclaimed by the Vasishṭḥas and other R̥shis of former ages of the world, perfect in all their sounds and accents, without having learned them from the recitation of a teacher.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+They, also, being endowed by Prajāpati with their powers, perform tapas suited thereunto, and afterwards, without studying in the least degree those very mantras etc., which are eternally established and which were revealed by every previous Vasiṣṭha and such other (seers),—they (i.e., the newly created seers) thus (newly) see and learn them (i.e., the mantras etc.) without any error relating either to accents or letters.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रजापति से प्राप्त शक्ति द्वारा वे ऋषि भी अपने-अपने कर्तव्यानुकूल तपश्चर्या द्वारा, अनध्ययनपूर्वक, पूर्व-पूर्व वसिष्ठ आदि दृष्ट नित्यसिद्ध मन्त्रराशि का यथातथ्य (जैसे का जैसा ही) स्वर और वर्ण अनुसार अविकल साक्षात्कार कर लेते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2678,16 +2874,6 @@ The Rishis being thus gifted by Prajāpati with the requisite powers, undergo su
 आद्ये कल्पे प्रथमं वेदोच्चारणं यथापूर्व-क्रम-विशेष-विशिष्टम्, वेदोच्चारणत्वात्, इदानीन्तनवद् इत्यादिभिर् अनुमानैर् उपपत्तिभिश् च वेद-नित्यत्वस्याप्रकम्प्यत्वात् तद् अनुरोधाय  
 मन्त्र-कृत्त्वादि-पदान्य् अस्वारस्येन व्याख्यातानि।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-They, also, being endowed by Prajāpati with their powers, perform tapas suited thereunto, and afterwards, without studying in the least degree those very mantras etc., which are eternally established and which were revealed by every previous Vasiṣṭha and such other (seers),—they (i.e., the newly created seers) thus (newly) see and learn them (i.e., the mantras etc.) without any error relating either to accents or letters.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रजापति से प्राप्त शक्ति द्वारा वे ऋषि भी अपने-अपने कर्तव्यानुकूल तपश्चर्या द्वारा, अनध्ययनपूर्वक, पूर्व-पूर्व वसिष्ठ आदि दृष्ट नित्यसिद्ध मन्त्रराशि का यथातथ्य (जैसे का जैसा ही) स्वर और वर्ण अनुसार अविकल साक्षात्कार कर लेते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2697,17 +2883,14 @@ They, also, being endowed by Prajāpati with their powers, perform tapas suited 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is thus no conflict between the eternity of the Veda and the fact that the R̥shis are the _makers_ of its sections, hymns, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतश्च वेदानां नित्यत्वमेषां च मन्त्रकृत्त्वमुपपद्यते॥२८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this reason also, it is proper to hold that the Veda is eternal and that those (seers) are the authors of the mantras. (Note 575)
 
@@ -2717,6 +2900,12 @@ For this reason also, it is proper to hold that the Veda is eternal and that tho
 <details><summary>ललित-कृष्णः</summary>
 
 इस प्रकार वेदों की नित्यता एवं वसिष्ठादिकों की मन्त्रकर्तृता सिद्ध हो जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतश्च वेदानां नित्यत्वमेषां च मन्त्रकृत्त्वमुपपद्यते॥२८॥
 </details>
 </details>
 
@@ -2730,9 +2919,22 @@ For this reason also, it is proper to hold that the Veda is eternal and that tho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A further objection is raised. Let it be admitted that after each pralaya of the kind called 'contingent' (naimittika), Prajāpati may proceed to create new Indras, and so on, in the way of remembering on the basis of the Veda the Indras, and so on, of preceding periods.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may again be held as follows. It may perhaps be proper to maintain that, in so far as the creation of Indra and others, in connection with the naimittika pralaya (or a partial and occasional dissolution of the world) and such other cosmic conditions, is concerned, the creation, by Prajāpati, of gods and such others, is brought about with the help of the remembrance of the various preceding Indras and other such gods, which is due to the words constituting the Veda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शंका — नैमित्तिक प्रलय के समय तो, ब्रह्मा पूर्व सृष्ट्यानुसार वेद वाक्य स्मरण पूर्वक, आकृति विशेष इन्द्र आदि की सृष्टि कर लेते हैं, ऐसा तो मान भी सकते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2755,16 +2957,6 @@ A further objection is raised. Let it be admitted that after each pralaya of the
 प्रपञ्च-प्रवाहानादित्वमाश्रयणीयम् इति  
 चोद्य-परिहारार्थम् इदं सूत्रम् इत्यर्थः।॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may again be held as follows. It may perhaps be proper to maintain that, in so far as the creation of Indra and others, in connection with the naimittika pralaya (or a partial and occasional dissolution of the world) and such other cosmic conditions, is concerned, the creation, by Prajāpati, of gods and such others, is brought about with the help of the remembrance of the various preceding Indras and other such gods, which is due to the words constituting the Veda.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शंका — नैमित्तिक प्रलय के समय तो, ब्रह्मा पूर्व सृष्ट्यानुसार वेद वाक्य स्मरण पूर्वक, आकृति विशेष इन्द्र आदि की सृष्टि कर लेते हैं, ऐसा तो मान भी सकते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2775,17 +2967,14 @@ It may again be held as follows. It may perhaps be proper to maintain that, in s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case, on the other hand, of a pralaya of the kind called elemental (prākr̥tika), in which the creator, Prajāpati himself, and words – which are the effects of the elemental ahankāra – pass away, what possibility is there of Prajāpati undertaking a new creation on the basis of Vedic words,
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्राकृतप्रलये तु स्रष्टुः प्रजापतेर्भूताद्यहङ्कारपरिणामशब्दस्य च विनष्टत्वात्कथं प्रजापतेश्शब्दपूर्विका सृष्टिरुपपद्यते?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 On the other hand, in connection with the final dissolution of the universe, seeing that the creator, Prajāpati, and the words, which are expressive of the modifications of the form of the material principle of egoity which is known as bhūtādi, are both destroyed, how is it possible to say that Prajāpati evolves creation with the help of the words previously learnt,
 </details>
@@ -2796,6 +2985,12 @@ On the other hand, in connection with the final dissolution of the universe, see
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्राकृतप्रलये तु स्रष्टुः प्रजापतेर्भूताद्यहङ्कारपरिणामशब्दस्य च विनष्टत्वात्कथं प्रजापतेश्शब्दपूर्विका सृष्टिरुपपद्यते?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कथन्तरां विनष्टस्य वेदस्य नित्यत्वम्?
@@ -2803,17 +2998,14 @@ On the other hand, in connection with the final dissolution of the universe, see
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and how can we speak of the permanency of a Veda which perishes?
 </details>
 
-<details><summary>मूलम्</summary>
-
-कथन्तरां विनष्टस्य वेदस्य नित्यत्वम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 or how again can the Veda, which is so destroyed, be said to be eternal?
 </details>
@@ -2824,6 +3016,12 @@ or how again can the Veda, which is so destroyed, be said to be eternal?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कथन्तरां विनष्टस्य वेदस्य नित्यत्वम्?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो वेद-नित्यत्व-वादिना देवादीनां विग्रह-वत्त्वाभ्युपगमे ऽपि लोक-व्यवहारस्य प्रवाहानादिताश्रयणीयेति।
@@ -2831,17 +3029,14 @@ or how again can the Veda, which is so destroyed, be said to be eternal?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He who maintains the eternity of the Veda and the corporeality of gods, and so on, is thus really driven to the hypothesis of the course of mundane existence being without a beginning (i.e. not preceded by a pralaya).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो वेदनित्यत्ववादिना देवादीनां विग्रहवत्त्वाभ्युपगमेऽपि लोकव्यवहारस्य प्रवाहानादिताऽऽश्रयणीयेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, he who maintains the eternity of Vedas, even when he admits that gods and other beings are embodied, has necessarily to accept the evolutional activity of the world as beginningless and unbroken like a stream. (Note 576)
 
@@ -2854,6 +3049,12 @@ Therefore, he who maintains the eternity of Vedas, even when he admits that gods
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो वेदनित्यत्ववादिना देवादीनां विग्रहवत्त्वाभ्युपगमेऽपि लोकव्यवहारस्य प्रवाहानादिताऽऽश्रयणीयेति।
+</details>
+</details>
+
 ## उक्तानुपपत्तिपरिहारः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2863,17 +3064,14 @@ Therefore, he who maintains the eternity of Vedas, even when he admits that gods
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this difficulty the next Sūtra disposes.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्रोत्तरं पठति –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this (objection), he (the Sūtrakāra) gives the answer thus:
 </details>
@@ -2884,6 +3082,12 @@ To this (objection), he (the Sūtrakāra) gives the answer thus:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत्रोत्तरं पठति –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ९४. **समान-नाम-रूपत्वाच् चावृत्ताव् अप्य् अविरोधो दर्शनात् स्मृतेश् च ॥ १–३–२९ ॥**
@@ -2891,9 +3095,19 @@ To this (objection), he (the Sūtrakāra) gives the answer thus:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 29\. And on account of the equality of names and forms there is no contradiction, even in the renovation (of the world); as appears from – Sruti and Smr̥ti.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 29. Samānanāmarūpatvāchchāvṛittāvapyavirodho darśanāt smṛiteścha (94)**
+
+Because also there is a continued identity in respect of the names and forms (of things), there is nothing which is inconsistent with a revolution (of creation): because it is so seen revealed in the Śrutis and is also declared in the Smṛitis.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2907,13 +3121,6 @@ To this (objection), he (the Sūtrakāra) gives the answer thus:
 
 > कृत्स्नोपसंहारे जगदुत्पत्त्यावृत्तावपि ... ... अतो देवादीनामपि अर्थित्वसामर्थ्ययोगात् ब्रह्मविद्यायामधिकारोऽस्तीति सिद्धम्॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 29. Samānanāmarūpatvāchchāvṛittāvapyavirodho darśanāt smṛiteścha (94)**
-
-Because also there is a continued identity in respect of the names and forms (of things), there is nothing which is inconsistent with a revolution (of creation): because it is so seen revealed in the Śrutis and is also declared in the Smṛitis.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2924,9 +3131,22 @@ Because also there is a continued identity in respect of the names and forms (of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On account of the sameness of names and forms, as stated before, there is no difficulty in the way of the origination of the world, even in the case of total pralayas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is nothing inconsistent in respect of the accepted eternity of the Veda, even when there is a revolution of universal creation after a final dissolution of the world; simply because there is a continued identity in the names and forms of things as mentioned above.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राकृत प्रलय के बाद पुनः सृष्टि होने पर पूर्वकथित समान नाम और रूप की संभावना में भी कोई विरोध नहीं आता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2961,16 +3181,6 @@ On account of the sameness of names and forms, as stated before, there is no dif
 भगवत्-पुरुषोत्तम-शब्दाभ्यां "सर्व-व्यापी च भगवान् महान्" "प्रभुर् वै पुरुषः" इत्यादि-श्वेताश्वतर-वाक्यं  
 … शक्तिर् अस्ति, न तु तत्कार्यं भोक्तृत्वादिकम् इति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is nothing inconsistent in respect of the accepted eternity of the Veda, even when there is a revolution of universal creation after a final dissolution of the world; simply because there is a continued identity in the names and forms of things as mentioned above.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राकृत प्रलय के बाद पुनः सृष्टि होने पर पूर्वकथित समान नाम और रूप की संभावना में भी कोई विरोध नहीं आता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2987,9 +3197,22 @@ There is nothing inconsistent in respect of the accepted eternity of the Veda, e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For what actually takes place is as follows. When the period of a great pralaya draws towards its close, the divine supreme Person, remembering the constitution of the world previous to the pralaya, and forming the volition 'May I become manifold' separates into its constituent elements the whole mass of enjoying souls and objects of enjoyment which, during the pralaya state, had been merged in him so as to possess a separate existence (not actual but) potential only, and then emits the entire world just as it had been before, from the so-called Mahat down to the Brahman-egg, and Hiraṇyagarbha (Prajāpati). Having thereupon manifested the Vedas in exactly the same order and arrangement they had had before, and having taught them to Hiraṇyagarbha, he entrusts to him the new creation of the different classes of beings, gods, and so on, just as it was before; and at the same time abides himself within the world so created as its inner Self and Ruler.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the Divine Lord, who is the Highest Person, remembers at the conclusion of the process of universal dissolution, the universe in its original configuration: then He resolves to the effect: "May I become manifold" (Chhānd. Up. VI. 2. 3); then He differentiates the totality of enjoyable things and enjoyers, which became completely absorbed in Himself but leaving their characteristic capacities untouched: then He creates as before the brahmāṇḍa (or the egg-shaped universe), beginning with the 'great principle' and ending with Hiraṇyagarbha: then He reveals the Veda which has been existent in a certain order of syllabic succession (known before) and teaches the same to Hiraṇyagarbha: then indeed He assigns to him as before the work of creating the world consisting of gods and other classes of beings: and He Himself stands as the Internal Self of that (Hiraṇyagarbha).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देखिये वेदों में ही ऐसा कहा गया है कि उन भगवान् पुरुषोत्तम ने प्रलयावसान के समय पूर्व कल्पनीय संस्थान विशेष जगत् का स्मरण करके "अनेक होऊँ" ऐसा संकल्प करके, केवल शक्ति रूप से स्वयं में विलीन भोग्य और भोक्तृ समूह को पृथक्-पृथक् करके, महत्तत्त्व से लेकर ब्रह्माण्ड तक सृष्टि करके, हिरण्यगर्भ को उसका उपदेश देकर उन्हें पूर्व कल्पानुसार जैसी की तैसी आकृति वाले देव आदि समस्त जगत् की सृष्टि में नियुक्त करके, स्वयं अन्तर्यामी रूप से सृष्ट जगत् में प्रविष्ट हो गए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3012,16 +3235,6 @@ For what actually takes place is as follows. When the period of a great pralaya 
 सर्वेषां साक्षि-भूतो ऽसौ न ग्राह्यः केनचित् क्वचित्" इति चतुर्-मुख-वचनम् "सृष्टिं ततः करिष्यामि  
 त्वामाविश्य प्रजापते" इति भगवद्-वचनम् "तद् अनुप्रविश्य" इति सामान्य-विषयां श्रुतिञ्च प्रमाणम् अभिप्रेत्याह - तद् अन्तरात्मतयेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the Divine Lord, who is the Highest Person, remembers at the conclusion of the process of universal dissolution, the universe in its original configuration: then He resolves to the effect: "May I become manifold" (Chhānd. Up. VI. 2. 3); then He differentiates the totality of enjoyable things and enjoyers, which became completely absorbed in Himself but leaving their characteristic capacities untouched: then He creates as before the brahmāṇḍa (or the egg-shaped universe), beginning with the 'great principle' and ending with Hiraṇyagarbha: then He reveals the Veda which has been existent in a certain order of syllabic succession (known before) and teaches the same to Hiraṇyagarbha: then indeed He assigns to him as before the work of creating the world consisting of gods and other classes of beings: and He Himself stands as the Internal Self of that (Hiraṇyagarbha).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देखिये वेदों में ही ऐसा कहा गया है कि उन भगवान् पुरुषोत्तम ने प्रलयावसान के समय पूर्व कल्पनीय संस्थान विशेष जगत् का स्मरण करके "अनेक होऊँ" ऐसा संकल्प करके, केवल शक्ति रूप से स्वयं में विलीन भोग्य और भोक्तृ समूह को पृथक्-पृथक् करके, महत्तत्त्व से लेकर ब्रह्माण्ड तक सृष्टि करके, हिरण्यगर्भ को उसका उपदेश देकर उन्हें पूर्व कल्पानुसार जैसी की तैसी आकृति वाले देव आदि समस्त जगत् की सृष्टि में नियुक्त करके, स्वयं अन्तर्यामी रूप से सृष्ट जगत् में प्रविष्ट हो गए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3031,9 +3244,22 @@ Accordingly, the Divine Lord, who is the Highest Person, remembers at the conclu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view of the process removes all difficulties.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, all that has been stated above is quite appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार उक्त संशय का समाधान हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3053,16 +3279,6 @@ This view of the process removes all difficulties.
 
 समान-नाम-रूपत्व तत्-कृत-वेद-नित्यत्व–तत्-सार्थकत्वान्य् उपपन्नानीत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, all that has been stated above is quite appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार उक्त संशय का समाधान हो जाता है।
-</details>
 </details>
 
 ## वेदापौरुषेयत्वनित्यत्वयोः स्वरूपम्
@@ -3075,9 +3291,24 @@ Therefore, all that has been stated above is quite appropriate.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The superhuman origin and the eternity of the Veda really mean that intelligent agents having received in their minds an impression due to previous recitations of the Veda in a fixed order of words, chapters, and so on, remember and again recite it in that very same order of succession.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This indeed is what is meant by (Note 577) the eternity and superhuman character of the Veda, namely, that it is in accordance with the internal mental impress due to the order in which it was pronounced on several previous occasions that that same particular order of syllabic succession is remembered and it is again pronounced in that same order of syllabic succession.
+
+> **Note 577:** Rāmānuja here tells the Mīmāṁsakas: "What you claim about the Vedas being eternal can in reason only amount to this." The eternity of the Vedas cannot be proved by supposing syllables or words to be eternal; for this argument will equally establish the eternity of any human composition: so it can rest only on an eternal order of succession of syllables. But the Mīmāṁsakas cannot think of an order of succession in space and time, on account of their doctrine that sound is eternal and all-pervasive. Rāmānuja's point is that the Vedas, being kept in God's mind eternally and being taught to every Brahmā, are seen to be superhuman (i.e., without any human author or beginning in time) and eternal (i.e., without any end in time).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी से वेदों की अपौरुषेयता और नित्यता भी प्रमाणित हो जाती है। वेदों का जो पूर्व-पूर्व उच्चारण क्रम जन्य संस्कार है, उसी क्रम विशेष का स्मरण करके, सदा उच्चारण करना चाहिए,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3109,18 +3340,6 @@ The superhuman origin and the eternity of the Veda really mean that intelligent 
 यद् वा तेनैव क्रमेण सर्वदोच्चार्यमाणत्वम् अपौरुषेयत्व-नित्यत्वयोस् साधकम् इति  
 हेतु-हेतुमद्भावादभेद-व्यपदेशः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This indeed is what is meant by (Note 577) the eternity and superhuman character of the Veda, namely, that it is in accordance with the internal mental impress due to the order in which it was pronounced on several previous occasions that that same particular order of syllabic succession is remembered and it is again pronounced in that same order of syllabic succession.
-
-> **Note 577:** Rāmānuja here tells the Mīmāṁsakas: "What you claim about the Vedas being eternal can in reason only amount to this." The eternity of the Vedas cannot be proved by supposing syllables or words to be eternal; for this argument will equally establish the eternity of any human composition: so it can rest only on an eternal order of succession of syllables. But the Mīmāṁsakas cannot think of an order of succession in space and time, on account of their doctrine that sound is eternal and all-pervasive. Rāmānuja's point is that the Vedas, being kept in God's mind eternally and being taught to every Brahmā, are seen to be superhuman (i.e., without any human author or beginning in time) and eternal (i.e., without any end in time).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी से वेदों की अपौरुषेयता और नित्यता भी प्रमाणित हो जाती है। वेदों का जो पूर्व-पूर्व उच्चारण क्रम जन्य संस्कार है, उसी क्रम विशेष का स्मरण करके, सदा उच्चारण करना चाहिए,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3130,9 +3349,22 @@ This indeed is what is meant by (Note 577) the eternity and superhuman character
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This holds good both with regard to us men and to the highest Lord of all;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The process (of pronouncing the words of the Veda in an eternally continued order of syllabic succession) is the same in our case as in the case of the Lord of all.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह नियम हम लोगों और सर्वेश्वर दोनों के लिए समान है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3144,16 +3376,6 @@ This holds good both with regard to us men and to the highest Lord of all;
 
 एवम् एव भगवताप्य् उच्चार्यमाणत्वाद् युगपत् सर्वोत्पत्ति-संहारे ऽपि नित्यत्वमुपपन्नमित्य्-अभिप्रायेणाह - तद् अस्मास्व् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The process (of pronouncing the words of the Veda in an eternally continued order of syllabic succession) is the same in our case as in the case of the Lord of all.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह नियम हम लोगों और सर्वेश्वर दोनों के लिए समान है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3164,9 +3386,22 @@ The process (of pronouncing the words of the Veda in an eternally continued orde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 there however is that difference between the two cases that the representations of the Veda which the supreme Person forms in his own mind are spontaneous, not dependent on an impression previously made.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But there is this much peculiarity (in the case of the Lord of all). The Highest Person Himself bears the Veda in mind in proper order entirely without the help of any internal mental impress (due to the previous repetition of the Veda).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सर्वेश्वर में हमसे एक ही विशेषता है कि वह पूर्व संस्कार निरपेक्ष होकर स्वयं ही अनुसंधान या स्मरण करते हैं [जब कि हम लोग पूर्व संस्कारानुसार ही स्मरण करने के लिए बाध्य हैं]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3220,16 +3455,6 @@ there however is that difference between the two cases that the representations 
 सर्वदा पूर्व-पूर्व-क्रम-परामर्श-सापेक्षोच्चारयितृकत्वं  
 तन्-निरपेक्ष-वक्तृकत्वं चेति पौरुषेयापौरुषेय-वैषम्यम् इति न काचिद् अनुपपत्तिर् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But there is this much peculiarity (in the case of the Lord of all). The Highest Person Himself bears the Veda in mind in proper order entirely without the help of any internal mental impress (due to the previous repetition of the Veda).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सर्वेश्वर में हमसे एक ही विशेषता है कि वह पूर्व संस्कार निरपेक्ष होकर स्वयं ही अनुसंधान या स्मरण करते हैं [जब कि हम लोग पूर्व संस्कारानुसार ही स्मरण करने के लिए बाध्य हैं]।
-</details>
 </details>
 
 ## उक्तार्थप्रतिष्ठापिकाः श्रुतिस्मृतयः
@@ -3241,9 +3466,22 @@ But there is this much peculiarity (in the case of the Lord of all). The Highest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To the question whence all this is known, the Sūtra replies 'from Scripture and Smr̥ti.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the question how this is made out to be as stated above, he (the Sūtrakāra) gives the answer: "Because it is so seen revealed in the Śrutis and is also declared in the Smṛitis." (Ved. Sūt. I. 3. 29).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि पूछें कि उक्त बात कैसे जान सके? उस पर सूत्रकार कहते हैं दर्शन और स्मृति से।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3321,16 +3559,6 @@ To the question whence all this is known, the Sūtra replies 'from Scripture and
 तन्-निवृत्तौ अक्ताश् शर्करा इत्यादि-वाक्यस्य  
 सन्देह-लक्षणा-प्रामाण्य-निवृत्तिर् इति परिहारस् तुल्यः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the question how this is made out to be as stated above, he (the Sūtrakāra) gives the answer: "Because it is so seen revealed in the Śrutis and is also declared in the Smṛitis." (Ved. Sūt. I. 3. 29).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि पूछें कि उक्त बात कैसे जान सके? उस पर सूत्रकार कहते हैं दर्शन और स्मृति से।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3343,17 +3571,14 @@ To the question how this is made out to be as stated above, he (the Sūtrakāra)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The scriptural passage is 'He who first creates Brahmā and delivers the Vedas to him' (Śvet. Up. VI, 18).
 </details>
 
-<details><summary>मूलम्</summary>
-
-दर्शनं तावत् यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै (श्वे.६.१८) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What indeed is seen revealed in the Vedic scriptures is this:—"He creates the four-faced Brahmā first: and then communicates the Vedas unto him." (Śvet. Up. VI. 18).
 </details>
@@ -3361,6 +3586,12 @@ What indeed is seen revealed in the Vedic scriptures is this:—"He creates the 
 <details><summary>ललित-कृष्णः</summary>
 
 दर्शन जैसे — "जिन्होंने प्रथम ब्रह्मा की सृष्टि की तथा जिन्होंने सृष्टि के निमित्त उन्हें वेदों की प्रेरणा दी।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दर्शनं तावत् यो ब्रह्माणं विदधाति पूर्वं यो वै वेदांश्च प्रहिणोति तस्मै (श्वे.६.१८) इति।
 </details>
 </details>
 
@@ -3409,18 +3640,14 @@ What indeed is seen revealed in the Vedic scriptures is this:—"He creates the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as to Smr̥ti we have the following statement in Manu, 'This universe existed in the shape of darkness, &c.--He desiring to produce beings of many kinds from his own body, first with a thought created the waters and placed his seed in them. That seed became a golden egg equal to the sun in brilliancy; in that he himself was born as Brahmā, the progenitor of the whole world' (Manu I, 5; 8-9).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदण्डमभवद्धैमं सहस्रांशुसमप्रभम्।  
-तस्मिञ्जज्ञे स्वयं ब्रह्मा सर्वलोकपितामहः (मनु.१.५.८,९) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Smṛiti, attributed to Manu, also says the same thing in the context which begins with: "This (universe) existed in the shape of darkness" (Manu, I. 5); then continues: "He, desiring to produce beings of many kinds from His own body, first with a thought created the waters and placed His seed in them. That (seed) became a golden egg, in brilliancy equal to the sun; in that (egg), He Himself was born as Brahmā the progenitor of the whole world." (Manu, I. 8–9).
 </details>
@@ -3428,6 +3655,13 @@ The Smṛiti, attributed to Manu, also says the same thing in the context which 
 <details><summary>ललित-कृष्णः</summary>
 
 मनु स्मृति में जैसे — "यह जगत् सृष्टि के पूर्व तमोभूत था" इत्यादि से प्रारंभ करके — "उन्होंने विविध प्रजासृष्टि की आकांक्षा करके, सर्वप्रथम अपने शरीर से जल की सृष्टि की, उसी में वीर्य की सृष्टि की, वह वीर्य ही हजारों सूर्यों के समान प्रभा संपन्न हिरण्मय अण्ड के रूप में परिणत हो गया, उस अण्ड में से ही पितामह ब्रह्मा का प्राकट्य हुआ।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदण्डमभवद्धैमं सहस्रांशुसमप्रभम्।  
+तस्मिञ्जज्ञे स्वयं ब्रह्मा सर्वलोकपितामहः (मनु.१.५.८,९) इति।
 </details>
 </details>
 
@@ -3454,17 +3688,14 @@ The Smṛiti, attributed to Manu, also says the same thing in the context which 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To the same effect are the texts of the Paurāṇikas, 'From the navel of the sleeping divinity there sprung up a lotus, and in that lotus there was born Brahma fully knowing all Vedas and Vedāngas. And then Brahmā was told by him (the highest Divinity), 'Do thou create all beings, O Great-minded one';
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्मोत्पन्नस्स तेनोक्तः प्रजास्सृज महामते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect are the following purāṇic passages: "In the navel of the Lord, who was asleep there, a lotus was born; in that lotus, O thou of great fame, was born Brahmā, who is well versed in the Veda and the auxiliary sciences, and he was told by Him, 'O thou of great intelligence, do thou create the beings of the world'." (?)
 </details>
@@ -3472,6 +3703,12 @@ To the same effect are the following purāṇic passages: "In the navel of the L
 <details><summary>ललित-कृष्णः</summary>
 
 पौराणिक स्मृति में भी जैसे — "क्षीर सागर में सुप्त नारायण की नाभि से कमल प्रकट हुआ, उस कमल से वेद वेदांग पारंगत ब्रह्मा प्रकट हुए, उन्हें भगवान् ने आज्ञा दी कि महामति! तुम प्रजा की सृष्टि करो।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्मोत्पन्नस्स तेनोक्तः प्रजास्सृज महामते;
 </details>
 </details>
 
@@ -3485,17 +3722,14 @@ To the same effect are the following purāṇic passages: "In the navel of the L
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the following passage, 'From the highest Nārāyaṇa there was born the Four-faced one.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा परो नारायणो देवस्तस्माज्जातश्चतुर्मुखः इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, there is the passage: "The Highest Lord is Nārāyaṇa, and from Him was the four-faced Brahmā born." (?)
 </details>
@@ -3503,6 +3737,12 @@ Again, there is the passage: "The Highest Lord is Nārāyaṇa, and from Him was
 <details><summary>ललित-कृष्णः</summary>
 
 तथा — "प्रकाशमान नारायण ही श्रेष्ठ हैं, उन्हीं से चतुर्मुख ब्रह्मा प्रकट हुए"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा परो नारायणो देवस्तस्माज्जातश्चतुर्मुखः इति।
 </details>
 </details>
 
@@ -3546,18 +3786,14 @@ Again, there is the passage: "The Highest Lord is Nārāyaṇa, and from Him was
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in the section which begins 'I will tell the original creation,' we read 'Because having created water (nāra) I abide within it, therefore my name shall be Nārāyaṇa. There I lie asleep in every Kalpa, and as I am sleeping there springs from my navel a lotus, and in that lotus there is born the Four-faced one, and I tell him "Do thou, Great-minded one, create all beings."'
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं भूतस्य मे देवि नाभिपद्मे चतुर्मुखः।  
-उत्पन्नस्स मया चोक्तः प्रजास्सृज महामते इति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The same thing is again taught in the passages beginning with "I shall not describe the first creation," (?) and also these passages: "Having created the waters known as Nara, I dwelt within them: therefore is my name Nārāyaṇa. In each period of time known as a kalpa, I sleep therein so that, when I am asleep, a lotus may grow out of My navel. O thou good goddess, in My navel, as I am so situated, the four-faced Brahmā is born, and to him I say: 'Do thou create the beings (of the world)'." (?)
 </details>
@@ -3565,6 +3801,13 @@ The same thing is again taught in the passages beginning with "I shall not descr
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "आदि सृष्टि कहूँ" इत्यादि से प्रारंभ करके — "नार जल की सृष्टि कर मैं उसी में स्थित हो गया, उसी से मेरा नाम नारायण हुआ, प्रतिकल्प में मैं वहाँ बार-बार शयन करता हूँ, सोये हुए मेरी नाभि से कमल उत्पन्न होता है, उस नाभि पद्म से चतुर्मुख ब्रह्मा का जन्म होता है, तब मैं उन्हें आज्ञा देता हूँ कि तुम प्रजा की सृष्टि करो।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं भूतस्य मे देवि नाभिपद्मे चतुर्मुखः।  
+उत्पन्नस्स मया चोक्तः प्रजास्सृज महामते इति॥
 </details>
 </details>
 
@@ -3576,6 +3819,19 @@ The same thing is again taught in the passages beginning with "I shall not descr
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, it is an established conclusion that the gods and other beings like them possess the fitness to adopt and follow the science of the Brahman, inasmuch as they have the character of being a soliciting suppliant and also the capability (needed for that science).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त वर्णनों से सिद्ध होता है कि — देवताओं के अर्थित्व और सामर्थ्यवान् होने से, उन्हें ब्रह्मविद्या में अधिकार प्राप्त है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3594,16 +3850,6 @@ The same thing is again taught in the passages beginning with "I shall not descr
 
 अधिकरणार्थमुपसंहरति - अत इति॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, it is an established conclusion that the gods and other beings like them possess the fitness to adopt and follow the science of the Brahman, inasmuch as they have the character of being a soliciting suppliant and also the capability (needed for that science).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त वर्णनों से सिद्ध होता है कि — देवताओं के अर्थित्व और सामर्थ्यवान् होने से, उन्हें ब्रह्मविद्या में अधिकार प्राप्त है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3613,9 +3859,12 @@ Consequently, it is an established conclusion that the gods and other beings lik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the deities.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

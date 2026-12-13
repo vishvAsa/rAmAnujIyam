@@ -43,6 +43,32 @@ title = "१० ब्रह्मणः सर्व-शब्द-वाच्�
 परमात्मा के वाचक होते हैं ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Therefore these entities can appropriately be terms in sāmānādhikaranya with Him.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+[[108]] Note:-'Tree' means ant only the object usually signified by the word, but also Iswara who is within the tree and to whom the tree is a prakara mode or attribute.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus the co-ordinate propositions are quite appropriate.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+251
+
+चेयनि कर्ममुल फलमुल वारनुभविंचुट' (अकृताभ्यागममु); 'वारुचेसिन कर्ममुलकु फलमु लेकपोवुट' (कृतविप्रणाशमु) अनु दोषमुलु कलुगुननि चॆप्पबडिनदि.
+विवरणमु:- पैनि निर्देशिंपबडिन सूत्रमुल यर्थमिदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवम् एव स्थावरजङ्गमात्मकस्य सर्वस्य वस्तुन ईश्वरशरीरत्वेन तत्प्रकारतयैव स्वरूपसद्भाव इति तत्प्रकारीश्वर एव तत्तच्छब्देनाभिधीयत इति तत्सामानाधिकरण्येन प्रतिपादनं युक्तम् ।  
@@ -75,6 +101,30 @@ title = "१० ब्रह्मणः सर्व-शब्द-वाच्�
 उनमें स्वरूपैक्य के कारण नहीं ।  
 जीव और ब्रह्म में स्वरूपैक्य नहीं होता, किन्तु शरीरात्मभावसम्बन्ध ही है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+All this we have already expounded in detail when we elucidat- ed the śruti on the separation by name-and-form. [^231_293]
+[^231_293]: 293. ChUp, 6, 2, 3, supra § 17.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The word Devadatta means not only the body of Devadatta but the soul of Devadatta of which the body is an attribute.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All this has been already expounded in the course of the interpretation of the passage dealing with the differentiation of names and forms.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+1. नात्मा शृतेः नित्यत्वाच्छताभ्यः (ब्र. सू 2-3-19) आत्मा न – आत्म पुट्टुनदि कादु; (ऎंदुवलनः)
 </details>
 
 <details><summary>मूलम्</summary>

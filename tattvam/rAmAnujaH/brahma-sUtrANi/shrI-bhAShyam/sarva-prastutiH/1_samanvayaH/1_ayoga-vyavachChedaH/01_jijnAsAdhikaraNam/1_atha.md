@@ -9,9 +9,22 @@ title = "१ अथ"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In this Sūtra the word 'then' expresses immediate sequence; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the word 'then' is used in the sense of coming immediately after;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस सूत्र में "अथ" शब्द आनन्तर्य अर्थ का बोधक है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -323,16 +336,6 @@ In this Sūtra the word 'then' expresses immediate sequence;
 आनन्तर्योपपादकैः **अत्र अयं भवती**ति पदैर् एव  
 अस्मिन् सूत्रे अर्थान्तराणां गत्य्-अभाव-स्वीकार्याणाम् अनादरणीयत्वं फलितम् । 
 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the word 'then' is used in the sense of coming immediately after;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस सूत्र में "अथ" शब्द आनन्तर्य अर्थ का बोधक है,
 </details>
 </details>
 

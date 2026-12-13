@@ -23,9 +23,12 @@ title = "०१ प्राणोत्पत्त्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 # FOURTH PĀDA.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,12 +46,9 @@ title = "०१ प्राणोत्पत्त्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**प्राणोत्पत्त्यधिकरणम्॥१॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **PART IV — Adhikaraṇa I: Prāṇotpattyadhikaraṇa**
 </details>
@@ -56,6 +56,12 @@ title = "०१ प्राणोत्पत्त्यधिकरणम्"
 <details><summary>ललित-कृष्णः</summary>
 
 **१. प्राणोत्पत्त्यधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**प्राणोत्पत्त्यधिकरणम्॥१॥**
 </details>
 </details>
 
@@ -71,21 +77,24 @@ title = "०१ प्राणोत्पत्त्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1\. Thus the prāṇas.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२६९. तथा प्राणाः ॥ २–४–१ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 1. Tathā prāṇāḥ (269)**
 
 Similarly, the prāṇas (or the senses are not created).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२६९. तथा प्राणाः ॥ २–४–१ ॥**
 </details>
 </details>
 
@@ -99,9 +108,22 @@ Similarly, the prāṇas (or the senses are not created).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 After having taught that Ether and all the other elements are effects, and hence have originated, the Sūtras had shown that the individual soul, although likewise an effect, does not originate in the sense of undergoing a change of essential nature;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the spatial ether and all other things which are other than the Brahman have origination, owing to their being the produced effects (of the Brahman who is their cause). It being so, the individual self is also a produced effect, but (in regard to it) origination as having the characteristic of a change of its essential nature was contradicted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म से भिन्न समस्त आकाशादि पदार्थों की कार्यरूप से उत्पत्ति बतलाते हुए, जीव को कार्यरूप होते हुए भी, अन्यथाभाव उत्पत्ति का प्रतिपादन किया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -114,16 +136,6 @@ After having taught that Ether and all the other elements are effects, and hence
 ॥ **तथा प्राणाः** ॥ १ ॥  
 पाद-सङ्गतिम् आह – **ब्रह्म-व्यतिरिक्तस्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the spatial ether and all other things which are other than the Brahman have origination, owing to their being the produced effects (of the Brahman who is their cause). It being so, the individual self is also a produced effect, but (in regard to it) origination as having the characteristic of a change of its essential nature was contradicted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म से भिन्न समस्त आकाशादि पदार्थों की कार्यरूप से उत्पत्ति बतलाते हुए, जीव को कार्यरूप होते हुए भी, अन्यथाभाव उत्पत्ति का प्रतिपादन किया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -133,17 +145,14 @@ It has been stated above that the spatial ether and all other things which are o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and had in connexion therewith clearly set forth wherein the essential nature of the soul consists.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्प्रसङ्गेन जीवस्वरूपं शोधितम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Incidentally to this, the essential nature of the individual self was examined in particular.
 </details>
@@ -154,6 +163,12 @@ Incidentally to this, the essential nature of the individual self was examined i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्प्रसङ्गेन जीवस्वरूपं शोधितम् ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 सम्प्रति जीवोपकरणानाम् इन्द्रियाणां प्राणस्य चोत्पत्त्यादि-प्रकारो विशोध्यते ।
@@ -161,9 +176,22 @@ Incidentally to this, the essential nature of the individual self was examined i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They now proceed to elucidate the question as to the origination of the instruments of the individual soul, viz. the organs and the vital breath.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, the manner of the origination etc. of the senses which are the auxiliary instruments of the individual self, and of (the origination etc. of) the prāṇas are taken up for special examination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब जीव की उपकरणरूप इंद्रियों तथा प्राण की उत्पत्ति के प्रकार का विश्लेषण करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -185,16 +213,6 @@ They now proceed to elucidate the question as to the origination of the instrume
 किम् "एतस्माज् जायते" इत्यादि-वाक्यं तेषाम् उत्पत्तिं प्रतिपादयति — नेति;  
 "असद् वा इदम्" इत्यादि-वाक्यं सृष्टेः प्राग् इन्द्रिय-सद्-भावम् अवगमयति — नेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, the manner of the origination etc. of the senses which are the auxiliary instruments of the individual self, and of (the origination etc. of) the prāṇas are taken up for special examination.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब जीव की उपकरणरूप इंद्रियों तथा प्राण की उत्पत्ति के प्रकार का विश्लेषण करते हैं।
-</details>
 </details>
 
 ## विचाराङ्गसंशयस्वरूपम्
@@ -206,17 +224,14 @@ Now, the manner of the origination etc. of the senses which are the auxiliary in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The point here to be decided is whether the organs are effects as the individual soul is an effect,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र किमिन्द्रियाणां कार्यत्वं जीववत्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The question for consideration here is whether that condition of being produced effects which belongs to the senses resembles that of the individual self,
 </details>
@@ -227,6 +242,12 @@ The question for consideration here is whether that condition of being produced 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्र किमिन्द्रियाणां कार्यत्वं जीववत्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत वियद्-आदिवद् इति चिन्त्यते ।
@@ -234,17 +255,14 @@ The question for consideration here is whether that condition of being produced 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or as ether and the other elements are.
 </details>
 
-<details><summary>मूलम्</summary>
-
-उत वियदादिवदिति चिन्त्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 or whether it resembles that of the spatial ether etc.
 </details>
@@ -252,6 +270,12 @@ or whether it resembles that of the spatial ether etc.
 <details><summary>ललित-कृष्णः</summary>
 
 अथवा आकाश आदि की तरह है?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत वियदादिवदिति चिन्त्यते ।
 </details>
 </details>
 
@@ -264,14 +288,17 @@ or whether it resembles that of the spatial ether etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -282,17 +309,14 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the soul is, thus the prāṇas are, the Pūrvapakshin maintains.
 </details>
 
-<details><summary>मूलम्</summary>
-
-जीववदेवेत्याह पूर्वपक्षी तथा प्राणाः – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The upholder of the prima facie view says that it resembles undoubtedly that of the individual self: "Similarly, the prāṇas (or the senses are not created)" (Ved. Sūt. II. 4. 1).
 
@@ -305,6 +329,12 @@ The upholder of the prima facie view says that it resembles undoubtedly that of 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+जीववदेवेत्याह पूर्वपक्षी तथा प्राणाः – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राणाः – इन्द्रियाणि ।
@@ -312,12 +342,9 @@ The upholder of the prima facie view says that it resembles undoubtedly that of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-प्राणाः – इन्द्रियाणि ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'prāṇas', means 'the senses'.
 </details>
@@ -325,6 +352,12 @@ The word, 'prāṇas', means 'the senses'.
 <details><summary>ललित-कृष्णः</summary>
 
 प्राणाः अर्थात् इन्द्रियाँ,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राणाः – इन्द्रियाणि ।
 </details>
 </details>
 
@@ -337,17 +370,14 @@ The word, 'prāṇas', means 'the senses'.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That means – as the soul is not produced, thus the organs also are not produced –
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा जीवो नोत्पद्यते; तथेन्द्रियाण्यपि नोत्पद्यन्ते। कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as the individual self has no origination, similarly the senses also have no origination. Why?
 </details>
@@ -358,6 +388,12 @@ Just as the individual self has no origination, similarly the senses also have n
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथा जीवो नोत्पद्यते; तथेन्द्रियाण्यपि नोत्पद्यन्ते। कुतः?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 श्रुतेः ।
@@ -365,17 +401,14 @@ Just as the individual self has no origination, similarly the senses also have n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the latter point no less than the former is directly stated in Scripture;
 </details>
 
-<details><summary>मूलम्</summary>
-
-श्रुतेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because the scripture says so.
 </details>
@@ -383,6 +416,12 @@ Because the scripture says so.
 <details><summary>ललित-कृष्णः</summary>
 
 श्रुतियों से ही इसका ज्ञान होता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रुतेः।
 </details>
 </details>
 
@@ -395,9 +434,22 @@ Because the scripture says so.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the wording of the Sūtra 'thus the prāṇas' being meant to extend to the case of the prāṇas also, the authority of Scripture to which recourse was had in the case of the soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as the non-origination of the individual self is made out from the scripture, so also the non-origination of the senses is made out from the scripture itself. In this (aphorism), "Similarly the prāṇas (or the senses are not created)" (Ved. Sūt. II. 4. 1), the scriptural authority (for the non-origination of the self) is given an extended application.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि जीव की अनुत्पत्ति श्रुति से ज्ञात होती है, वैसे ही प्राणों की अनुत्पत्ति भी श्रुतियों से ही ज्ञात होती है। "तथा प्राणाः" से, शास्त्रीय प्रमाणों की ओर ही अतिदेश (इशारा) किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -412,16 +464,6 @@ the wording of the Sūtra 'thus the prāṇas' being meant to extend to the case
 श्रुत्य्-अवगतत्वं कथं सूत्रितम् — न हि श्रुतेर् इति सूत्रे पठ्यते,  
 तत् कथम् एवम् उच्यते? इत्य् अत्राह – **तथा प्राणा** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as the non-origination of the individual self is made out from the scripture, so also the non-origination of the senses is made out from the scripture itself. In this (aphorism), "Similarly the prāṇas (or the senses are not created)" (Ved. Sūt. II. 4. 1), the scriptural authority (for the non-origination of the self) is given an extended application.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि जीव की अनुत्पत्ति श्रुति से ज्ञात होती है, वैसे ही प्राणों की अनुत्पत्ति भी श्रुतियों से ही ज्ञात होती है। "तथा प्राणाः" से, शास्त्रीय प्रमाणों की ओर ही अतिदेश (इशारा) किया गया है।
-</details>
 </details>
 
 ## अतिदेशतः सिद्धरूपं श्रुतिप्रमाणम्
@@ -433,9 +475,22 @@ Just as the non-origination of the individual self is made out from the scriptur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But what is the scriptural text you mean?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What then is the scriptural authority here?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस विषय की कौन सी श्रुति है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -447,16 +502,6 @@ Just as the non-origination of the individual self is made out from the scriptur
 
 **प्रमाणम् अपी**ति विवक्षित-श्रुतेर् अस्पष्टत्वाद् आह – **का पुनर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What then is the scriptural authority here?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस विषय की कौन सी श्रुति है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -466,17 +511,14 @@ What then is the scriptural authority here?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Non-being, truly this was in the beginning.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**असद्वा इदमग्र आसीत् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 There are the following passages: "Non-existence, indeed, was this in the beginning;
 </details>
@@ -484,6 +526,12 @@ There are the following passages: "Non-existence, indeed, was this in the beginn
 <details><summary>ललित-कृष्णः</summary>
 
 सो बतलाते हैं कि—"सृष्टि के पूर्व यह जगत् अव्यक्त था,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**असद्वा इदमग्र आसीत् ।
 </details>
 </details>
 
@@ -497,9 +545,22 @@ There are the following passages: "Non-existence, indeed, was this in the beginn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here they say, what was that? Those R̥shis indeed were that Non-being, thus they say. And who were those R̥shis? The prāṇas indeed were those R̥shis.' This is the passage which declares that before the origination of the world the R̥shis existed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+they asked what was it that then existed; the non-existence was those ṛṣis, indeed; they asked who those ṛṣis were; the prāṇas indeed were those ṛṣis" (Śat. Br. VI. 1. 1). The existence of the senses before the creation of the world is declared here in the scripture.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिज्ञासा हुई कि उस समय था क्या? ये सारे ऋषि थे, वे ऋषि कौन हैं? प्राण ही ऋषि हैं।" इस श्रुति में जगत् उत्पत्ति के पूर्व इंद्रियों का अस्तित्व सुना जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -516,16 +577,6 @@ Here they say, what was that? Those R̥shis indeed were that Non-being, thus the
 यदावगमयति तदा प्राण-शब्दस्य परमात्म-परत्वेन "असद् वा इदम्" इत्यादि-वाक्यस्य सृष्टेः प्राग्-इन्द्रिय-सद्-भावानवगमकत्वात्,  
 "एतस्माद्" इति वाक्यस्य तद्-उत्पत्ति-प्रतिपादन-सामर्थ्येन वियद्-आदिवद् इन्द्रियाण्य् उत्पद्यन्त इति सिद्धान्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-they asked what was it that then existed; the non-existence was those ṛṣis, indeed; they asked who those ṛṣis were; the prāṇas indeed were those ṛṣis" (Śat. Br. VI. 1. 1). The existence of the senses before the creation of the world is declared here in the scripture.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिज्ञासा हुई कि उस समय था क्या? ये सारे ऋषि थे, वे ऋषि कौन हैं? प्राण ही ऋषि हैं।" इस श्रुति में जगत् उत्पत्ति के पूर्व इंद्रियों का अस्तित्व सुना जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -535,9 +586,22 @@ they asked what was it that then existed; the non-existence was those ṛṣis, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As 'prāṇāḥ' is in the plural, we conclude that what is meant is the organs and the vital air.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+From the plural number of the word, 'prāṇas', it is definitely determined that it denotes the senses themselves.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राण शब्द के बहुवचन के प्रयोग से, इंद्रियों का अर्थ निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -548,16 +612,6 @@ As 'prāṇāḥ' is in the plural, we conclude that what is meant is the organs
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 "अत एव प्राण" इत्यादिषु प्राण-शब्दः परमात्म-वाचको दृष्ट इत्य् अत्राह – **प्राण-शब्दे बहु-वचनाद्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-From the plural number of the word, 'prāṇas', it is definitely determined that it denotes the senses themselves.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राण शब्द के बहुवचन के प्रयोग से, इंद्रियों का अर्थ निश्चित होता है।
 </details>
 </details>
 
@@ -574,17 +628,14 @@ From the plural number of the word, 'prāṇas', it is definitely determined tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can this text be interpreted to mean only that the prāṇas exist for a very long time (but are not uncreated); as we may interpret the texts declaring Vāyu and the atmosphere (antariksha) to be immortal: 'Vāyu and the atmosphere are immortal'; 'Vāyu is the deity that never sets' (Br̥. Up. II, 3, 3; I, 5, 22). For the clause 'Non-being indeed was this in the beginning' declares that the prāṇas existed even at the time when the entire world was in the pralaya state.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न चेयं श्रुतिः **वायुश्चान्तिरक्षं चैतदमृतम्** (बृ.४.३.३) **सैषाऽनस्तमिता देवता यद्वायुः** (शतपथ.६.१.१) इतिवच्चिरकालावस्थायित्वेन परिणेतुं शक्या, **असद्वा इदमग्र आसीत्** (छां.६.२.१) इति कृत्स्नप्रपञ्चप्रलयवेलायामपि अवस्थितत्वश्रवणात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And it is not possible that this scriptural passage could be transformed (in interpretation) so as to mean existence for a long time, as the following passages have been so transformed:—"The element of air and the element of the spatial ether, that (which consists of these) is eternal" (Bṛih. Up. II. 3. 3) and "This deity mentioned above has not disappeared—this which is, indeed, the element of air" (Bṛih. Up. I. 5. 22). Because in the passage, "Non-existence, indeed, was this in the beginning" (Śat. Br. VI. 1. 1), it is declared that they (i.e., the prāṇas) exist during the dissolution of the whole universe.
 </details>
@@ -595,6 +646,12 @@ And it is not possible that this scriptural passage could be transformed (in int
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न चेयं श्रुतिः **वायुश्चान्तिरक्षं चैतदमृतम्** (बृ.४.३.३) **सैषाऽनस्तमिता देवता यद्वायुः** (शतपथ.६.१.१) इतिवच्चिरकालावस्थायित्वेन परिणेतुं शक्या, **असद्वा इदमग्र आसीत्** (छां.६.२.१) इति कृत्स्नप्रपञ्चप्रलयवेलायामपि अवस्थितत्वश्रवणात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उत्पत्ति-वादिन्यस् तु जीवोत्पत्ति-वादिन्य इव नेतव्या इति ॥
@@ -602,17 +659,14 @@ And it is not possible that this scriptural passage could be transformed (in int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those texts, then, which speak of an origination of the prāṇas must be explained somehow, just as we did with the texts referring to the origination of the individual soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-उत्पत्तिवादिन्यस्तु जीवोत्पत्तिवादिन्य इव नेतव्या इति॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The passages which speak of the origination of the senses have to be interpreted in the same manner in which the passages speaking of the origination of the individual self have been interpreted.
 
@@ -622,6 +676,12 @@ The passages which speak of the origination of the senses have to be interpreted
 <details><summary>ललित-कृष्णः</summary>
 
 प्राणों की उत्पत्ति बतलाने वाली श्रुतियों को, जीवोत्पत्ति बतलाने वाली श्रुतियों के अनुसार ही मानना चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्पत्तिवादिन्यस्तु जीवोत्पत्तिवादिन्य इव नेतव्या इति॥
 </details>
 </details>
 
@@ -635,9 +695,22 @@ The passages which speak of the origination of the senses have to be interpreted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Siddhāntin replies, 'the prāṇas also originate in the same way as ether, and so on.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply as follows. The prāṇas also have origination in the same manner in which the spatial ether etc. have.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त पक्ष के उत्तर में सिद्धान्त उपस्थित करते हैं कि आकाश आदि की तरह प्राणों की भी उत्पत्ति होती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -654,16 +727,6 @@ To this the Siddhāntin replies, 'the prāṇas also originate in the same way a
 अनन्तर-सूत्रस्य बहु-वचन-मात्र-निर्वाह-परत्वेनान्यत् सिद्धान्त-युक्ति-जातम् अर्थ-सिद्धम् इति सूत्र-काराभिप्राय इति  
 तद् अभिप्रेतं सर्वं स्वयम् एवोक्तवान् – **वियद्-आदी**त्यादिना ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply as follows. The prāṇas also have origination in the same manner in which the spatial ether etc. have.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त पक्ष के उत्तर में सिद्धान्त उपस्थित करते हैं कि आकाश आदि की तरह प्राणों की भी उत्पत्ति होती है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -673,19 +736,22 @@ If it be so arrived at, it is stated in reply as follows. The prāṇas also hav
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Why?--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -702,17 +768,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because we have scriptural texts directly stating that before creation everything was one, 'Being only this was in the beginning,' 'The Self only was this in the beginning.' And moreover, the text 'from that there is produced the prāṇa and the mind and all organs' (Mu. Up. II, 3, 1) declares that the organs originated; they therefore cannot have existed before creation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**सदेव सोम्येदमग्र आसीत्** (छा.६.२.१) **आत्मा वा इदमेक एवाग्र आसीत्** (ऐ.१.१.१.१) इत्यादिषु प्राक्सृष्टेरेकत्वावधारणात्, **एतस्माज्जायते प्राणो मनस्सर्वेन्द्रियाणि च** (मु.२.१.३) इतीन्द्रियाणामुत्पत्तिश्रवणाच्च, प्रागवस्थानासम्भवात् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because, from the following among other such passages—"Existence alone, my dear child, this was in the beginning one only" (Chhānd. Up. VI. 2. 1), and "The Self alone, this was in the beginning one only" (Ait. Up. I. 1.)—oneness (of the Brahman) is made out to exist before creation. Because also in the passage, "From Him the principal vital air (prāṇa), the mind and all the senses are born" (Muṇḍ. Up. II. 1. 3), origination is declared to exist in relation to the senses, and therefore it is not possible for them to exist before creation.
 </details>
@@ -720,6 +783,12 @@ Because, from the following among other such passages—"Existence alone, my dea
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा "हे सौम्य! सृष्टि के पूर्व एकमात्र सत् ही था! आत्मा ही एकमात्र था!" इत्यादि सृष्टि के पूर्व एक ही वस्तु की सत्ता के वर्णन से ही, निश्चित होता है। तथा "इसी से प्राण, मन और इंद्रियाँ हुईं" इत्यादि में स्पष्ट रूप से बतलाई गई इन्द्रियों की उत्पत्ति के वर्णन से भी ऐसा ही निश्चित होता है कि—इंद्रियाँ सृष्टि के पूर्व नहीं थीं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**सदेव सोम्येदमग्र आसीत्** (छा.६.२.१) **आत्मा वा इदमेक एवाग्र आसीत्** (ऐ.१.१.१.१) इत्यादिषु प्राक्सृष्टेरेकत्वावधारणात्, **एतस्माज्जायते प्राणो मनस्सर्वेन्द्रियाणि च** (मु.२.१.३) इतीन्द्रियाणामुत्पत्तिश्रवणाच्च, प्रागवस्थानासम्भवात् ॥
 </details>
 </details>
 
@@ -733,17 +802,14 @@ Because, from the following among other such passages—"Existence alone, my dea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is it permissible to ascribe a different meaning to the texts which declare the origination of the sense-organs – as we may do in the case of the texts declaring the origination of the soul. For we have no texts directly denying the origination of the sense-organs, or affirming their eternity, while we _have_ such texts in the case of the individual soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न चात्मोत्पत्तिवादवदिन्द्रियोत्पत्तिवादाः परिणेतुं शक्याः, आत्मवदुत्पत्तिप्रतिषेधश्रुतीनां नित्यत्वश्रुतीनां चादर्शनात् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, it is not possible to transform (by interpretation) the statements (in the scripture) which deal with the origination of the senses, as (it is possible) in the case of the meaning of the statements which deal with the origination of the individual self; because there are not seen scriptural passages which, as in the case of the individual self, deny origination and also scriptural passages which speak of eternity.
 </details>
@@ -751,6 +817,12 @@ Moreover, it is not possible to transform (by interpretation) the statements (in
 <details><summary>ललित-कृष्णः</summary>
 
 जीवोत्पत्ति की प्रतिपादक श्रुतियों की तरह, इंद्रियों की उत्पत्ति प्रतिपादिका श्रुतियों का तात्पर्य हो, ऐसा भी नहीं कह सकते, क्योंकि—आत्मा की तरह इन्द्रियों की उत्पत्ति और नित्यता को बतलाने वाली, एक भी श्रुति नहीं मिलती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चात्मोत्पत्तिवादवदिन्द्रियोत्पत्तिवादाः परिणेतुं शक्याः, आत्मवदुत्पत्तिप्रतिषेधश्रुतीनां नित्यत्वश्रुतीनां चादर्शनात् ॥
 </details>
 </details>
 
@@ -763,17 +835,14 @@ Moreover, it is not possible to transform (by interpretation) the statements (in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the text quoted by the Pūrvapakshin, 'Non-being indeed was this in the beginning,' &c., the word prāṇa can denote the highest Self only;
 </details>
 
-<details><summary>मूलम्</summary>
-
-**असद्वा इदमग्र आसीत्** (शत.६.१.९) इत्यादिवाक्येऽपि प्राणशब्देन परमात्मैव निर्दिश्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Even in the passage beginning with—"Non-existence indeed was this in the beginning" (Śat. Br. VI. 1. 1)—it is the Supreme Self Himself that is denoted by the word 'prāṇa'.
 </details>
@@ -781,6 +850,12 @@ Even in the passage beginning with—"Non-existence indeed was this in the begin
 <details><summary>ललित-कृष्णः</summary>
 
 "असद् वा" इत्यादि उपर्युक्त वाक्य में भी प्राण शब्द से परमात्मा का ही निर्देश किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**असद्वा इदमग्र आसीत्** (शत.६.१.९) इत्यादिवाक्येऽपि प्राणशब्देन परमात्मैव निर्दिश्यते।
 </details>
 </details>
 
@@ -794,17 +869,14 @@ Even in the passage beginning with—"Non-existence indeed was this in the begin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for from texts such as 'All these beings indeed enter into breath alone, and from breath they arise' (Cḥ. Up. I, 11, 5), the word prāṇa is known to be one of the designations of the highest Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**सर्वाणि ह वा इमानि भूतानि प्राणमेवाभिसंविशन्ति प्राणमभ्युज्जिहते** (छा.१.११.५) इति प्राणशब्दस्य परमात्मन्यपि प्रसिद्धेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word 'prāṇa' is well known to denote the Supreme Self, as in the following passage: "All these beings, certainly, enter into the prāṇa (to be absorbed into it); they are evolved out of the prāṇa" (Chhānd. Up. I. 11. 5).
 </details>
@@ -815,6 +887,12 @@ The word 'prāṇa' is well known to denote the Supreme Self, as in the followin
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**सर्वाणि ह वा इमानि भूतानि प्राणमेवाभिसंविशन्ति प्राणमभ्युज्जिहते** (छा.१.११.५) इति प्राणशब्दस्य परमात्मन्यपि प्रसिद्धेः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **प्राणा वाव ऋषयः** (शत.६.१.१) इति ऋषि-शब्दश् च सर्वज्ञे तस्मिन्न् एव युज्यते ।
@@ -822,17 +900,14 @@ The word 'prāṇa' is well known to denote the Supreme Self, as in the followin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as to the clause 'the prāṇas indeed are those R̥shis,' we remark that the term R̥shi may properly be applied to the all-seeing highest Self,
 </details>
 
-<details><summary>मूलम्</summary>
-
-**प्राणा वा व ऋषयः** (शत.६.१.१) इति ऋषिशब्दश्च सर्वज्ञे तस्मिन्नेव युज्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the passage which says: "The prāṇas, indeed, were those ṛṣis" (Śat. Br. VI. 1. 1), the word, 'ṛṣi', is used to denote Him (i.e., the Supreme Self) Himself who is omniscient,
 </details>
@@ -843,6 +918,12 @@ In the passage which says: "The prāṇas, indeed, were those ṛṣis" (Śat. B
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**प्राणा वा व ऋषयः** (शत.६.१.१) इति ऋषिशब्दश्च सर्वज्ञे तस्मिन्नेव युज्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न त्व् अचेतनेष्व् इन्द्रियेषु ॥ १ ॥
@@ -850,17 +931,14 @@ In the passage which says: "The prāṇas, indeed, were those ṛṣis" (Śat. B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but not to the non-intelligent organs.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न त्वचेतनेष्विन्द्रियेषु॥१॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and not the non-intelligent senses.
 </details>
@@ -868,6 +946,12 @@ and not the non-intelligent senses.
 <details><summary>ललित-कृष्णः</summary>
 
 अचेतन इन्द्रिय परक अर्थ करना युक्तिसंगत नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न त्वचेतनेष्विन्द्रियेषु॥१॥
 </details>
 </details>
 
@@ -880,9 +964,22 @@ and not the non-intelligent senses.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But how then is the plural form 'the R̥shis are the prāṇas' to be accounted for? This the next Sūtra explains.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be asked how the scriptural passage containing (the nouns in) the plural number—'ṛṣis' and 'prāṇas'—can appropriately fit in here. If it be so asked, he (i.e. the Sūtrakāra) gives the answer thus:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऋषयः प्राणाः इस बहुवचनान्त श्रुति की संगति कैसे होगी? इस संशय का उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -894,16 +991,6 @@ But how then is the plural form 'the R̥shis are the prāṇas' to be accounted 
 
 अनन्तर-सूत्र-शङ्काम् आह – **ऋषय** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be asked how the scriptural passage containing (the nouns in) the plural number—'ṛṣis' and 'prāṇas'—can appropriately fit in here. If it be so asked, he (i.e. the Sūtrakāra) gives the answer thus:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऋषयः प्राणाः इस बहुवचनान्त श्रुति की संगति कैसे होगी? इस संशय का उत्तर देते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -913,21 +1000,24 @@ It may, however, be asked how the scriptural passage containing (the nouns in) t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. (The scriptural statement of the plural) is secondary, on account of impossibility; and since (the highest Self) is declared before that.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२७०. गौण्यसम्भवात्तत्प्राक्छ्रुतेश्च ॥ २–४–२ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 2. Gauṇyasambhavātprākśruteścha (270)**
 
 It (i.e., the plural number) is used figuratively, because of the impossibility (of its denoting many), as there is indeed a scriptural declaration in regard to Him (i.e., to His existence) before creation.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२७०. गौण्यसम्भवात्तत्प्राक्छ्रुतेश्च ॥ २–४–२ ॥**
 </details>
 </details>
 
@@ -940,9 +1030,22 @@ It (i.e., the plural number) is used figuratively, because of the impossibility 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The plural form exhibited by the text must be taken (not in its literal, but) in a secondary figurative sense, since there is no room there for a plurality of things. For Scripture declares that previous to creation the highest Self only exists.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural passage containing the plural number is used figuratively, because many things cannot possibly exist (before creation). For the very reason that the scriptural text here declares that He, the Supreme Self Himself, is alone existent before creation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के लिए बहुवचन का प्रयोग असंभव है, इसलिए बहुवचन का प्रयोग गौण मानना चाहिए, परमात्मा की सृष्टिपूर्विका स्थिति को बतलाने वाली "सोम्येदमग्र" इत्यादि श्रुति से ही ऐसा निश्चित होता है। वही प्रधान श्रुति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -956,16 +1059,6 @@ The plural form exhibited by the text must be taken (not in its literal, but) in
 बह्व्-अर्थासम्भवम् उपपादयति – **तस्यैवे**ति ।  
 एव-कारेण सूत्र-स्थश् च-शब्दो व्याख्यातः ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural passage containing the plural number is used figuratively, because many things cannot possibly exist (before creation). For the very reason that the scriptural text here declares that He, the Supreme Self Himself, is alone existent before creation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म के लिए बहुवचन का प्रयोग असंभव है, इसलिए बहुवचन का प्रयोग गौण मानना चाहिए, परमात्मा की सृष्टिपूर्विका स्थिति को बतलाने वाली "सोम्येदमग्र" इत्यादि श्रुति से ही ऐसा निश्चित होता है। वही प्रधान श्रुति है।
-</details>
 </details>
 
 ## प्राणशब्दस्य परमात्मपरत्वे उपष्टम्भकम्
@@ -977,21 +1070,24 @@ The scriptural passage containing the plural number is used figuratively, becaus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3\. On account of speech having for its antecedent that.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**२७१. तत्पूर्वकत्वाद्वाचः ॥ २–४–३ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 3. Tatpūrvakatvādvāchaḥ (271)**
 
 Because the sense of speech is preceded by that (i.e., by creation, it does not exist before creation).
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**२७१. तत्पूर्वकत्वाद्वाचः ॥ २–४–३ ॥**
 </details>
 </details>
 
@@ -1002,9 +1098,22 @@ Because the sense of speech is preceded by that (i.e., by creation, it does not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the following reason also the word 'prāṇa,' in the text quoted, can denote Brahman only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the following reason also, the word 'prāṇa' denotes the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी प्राण शब्द परमात्मा वाची है कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1019,16 +1128,6 @@ For the following reason also the word 'prāṇa,' in the text quoted, can denot
 एवम् इन्द्रिय-कार्यं तदा दृश्यते चेद् इन्द्रियाण्य् अपि कल्प्येरन्,  
 न च तद् इत्य् आह – **इतश् चे**त्यादि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the following reason also, the word 'prāṇa' denotes the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी प्राण शब्द परमात्मा वाची है कि—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1038,17 +1137,14 @@ For the following reason also, the word 'prāṇa' denotes the Supreme Self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Speech, i.e. the names which have for their object all things apart from Brahman, presupposes the existence of the entire universe of things – ether, and so on – which is the object of speech.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वाचः – परमात्मव्यतिरिक्तविषयस्य नामधेयस्य वाग्विषयभूतवियदादिसृष्टिपूर्वकत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because the sense of speech, that is, the naming of objects other than the Supreme Self, is preceded by the creation of the spatial ether etc., which are the objects of the sense of speech etc.
 </details>
@@ -1056,6 +1152,12 @@ Because the sense of speech, that is, the naming of objects other than the Supre
 <details><summary>ललित-कृष्णः</summary>
 
 परमात्मा से भिन्न आकाश आदि की सृष्टि के बाद ही, उनका नामकरण हुआ है (इससे यह सिद्ध होता है कि प्राण शब्द का इंद्रिय परक नाम भी बाद में ही पड़ा है)
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वाचः – परमात्मव्यतिरिक्तविषयस्य नामधेयस्य वाग्विषयभूतवियदादिसृष्टिपूर्वकत्वात्।
 </details>
 </details>
 
@@ -1069,9 +1171,24 @@ Because the sense of speech, that is, the naming of objects other than the Supre
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, as according to the text 'this was then non-differentiated; it was thereupon differentiated by names and forms,' then (i.e. before the differentiation of individual things), no things having name and form existed, there existed also no effects of speech and the other organs of action and sensation, and hence it cannot be inferred that those organs themselves existed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the passage—"Indeed, this was then undifferentiated: it has now been differentiated by names and forms" (Bṛih. Up. I. 4. 7)—there are no things possessing names and forms (before creation), and also then there are no effects (like pronunciation etc.) produced by the sense of speech, etc.; hence they (i.e., the senses) do not exist: this is the meaning.
+
+> **Note 1031:** Here the reply is given to a possible argument that the senses should be assumed to exist prior to creation, even as the individual selves are. In the latter case, from the effects of karma, the assumption is reasonably made (See Ved. Sūt. II. 1. 35). But there are no effects of the senses which oblige us to make such an assumption in regard to the senses.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह जगत् सृष्टि के पूर्व अव्यक्त था, वही, नामरूप वाला हुआ" इत्यादि वर्णन से ज्ञात होता है कि सृष्टि के पूर्व नाम रूप वाला कुछ नहीं था, वागादि इंद्रियों के कार्य का भी अभाव था, इसलिए वो नहीं थीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1099,18 +1216,6 @@ But, as according to the text 'this was then non-differentiated; it was thereupo
 बाधक-परिहारस्य त्व् अनुक्तत्वात् तस्यैव सूत्रितत्वं युक्तम् इत्य् उक्तं;  
 तु-शब्दार्थेन च-शब्देन सिद्धान्त-द्योतनम् इत्य् उक्तं दीपे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the passage—"Indeed, this was then undifferentiated: it has now been differentiated by names and forms" (Bṛih. Up. I. 4. 7)—there are no things possessing names and forms (before creation), and also then there are no effects (like pronunciation etc.) produced by the sense of speech, etc.; hence they (i.e., the senses) do not exist: this is the meaning.
-
-> **Note 1031:** Here the reply is given to a possible argument that the senses should be assumed to exist prior to creation, even as the individual selves are. In the latter case, from the effects of karma, the assumption is reasonably made (See Ved. Sūt. II. 1. 35). But there are no effects of the senses which oblige us to make such an assumption in regard to the senses.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह जगत् सृष्टि के पूर्व अव्यक्त था, वही, नामरूप वाला हुआ" इत्यादि वर्णन से ज्ञात होता है कि सृष्टि के पूर्व नाम रूप वाला कुछ नहीं था, वागादि इंद्रियों के कार्य का भी अभाव था, इसलिए वो नहीं थीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,9 +1225,12 @@ According to the passage—"Indeed, this was then undifferentiated: it has now b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'the origination of the prāṇas.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

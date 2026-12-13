@@ -27,6 +27,24 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Likewise: "He that resorts to knowledge performs thereby a great deal of sacrifices;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Tam evam vidvan amrita iha bhavati.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+योऒयं मुमुक्षुः वेदान विहित वेदनरूपानु. ध्यानादिनिष्ठः, तदातस्य तस्मिन्नेव अनुध्याने निरवधि - कातिशयार्द्रीतिः जायते, तदैव तेनलभ्यते परःपुरुष
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 तम् एवं विद्वान् अमृत इह भवति  
@@ -51,6 +69,25 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 अर्थात् 
 
 जो इस परमात्मा को जानते हैं, वे मुक्त हो जाते हैं । 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+when he makes the brahmavidyā his foundation, he will conquer death by avidya.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+135 'Those who meditate on Him become immortal" (Taittiriya Upanishad). ya enam viduh amritas to bhavanti.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इति। यथोक्तं भगवता -
+
+पुरुषस्सपरः पार्थः भक्त्यालभ्यस्त्वनन्यया॥ भक्त्यात्वनन्ययाशक्य अहमेवं विधोर्जुन । ज्ञातुं द्रष्टुंचतत्त्वेन प्रवेष्टुंचि परंतप॥ भक्त्यामामभजानाति यावान् यर्चास्मि तत्त्वतः॥ ततोसूं तत्त्वतो ज्ञात्वाविशते तदनन्तरम्
 </details>
 
 <details><summary>मूलम्</summary>
@@ -78,6 +115,13 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+297
+
+(श्रीगीत 8/22, 11/54, 18/58)
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मविद् आप्नोति परम् । 
@@ -103,6 +147,17 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 जो इस परब्रह्म को जानता है ।  
 
 (५) "ब्रह्म वेद ब्रह्मव भवति" अर्थात् जो ब्रह्म को जानता है, वह ब्रह्म ही हो जाता है अर्थात् परमसाम्य को प्राप्त होता है । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"The person who meditates on Brahman attains the Supreme". Brahmavid apnoti param.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तदनन्तरं मां ततएवभक्ते विशते इत्यर्थ॥ भक्ति रपि निरतिशयप्रियानन्यष्प्रयोजन स्वेतर वै तृष्ण्यावहङ्ञान विशेष एवेति, तद्युक्त एव तेनपरेण आत्मनावरणीयो भवतीति. तेन लभ्यते इतिरुत्यर्थ॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -133,6 +188,12 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 इन वचनों में सामरस्य लाना चाहिये  
 न कि विरोध ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+एवं विधभक्ति रूपज्ञानविशेषस्य उत्पादकः पूर्वो- क्ताहरहरुपचीयमानज्ञानपूर्वक कर्मानुगृहीत भक्ति योगएवः यथोक्त ं भगवता पराशरेण (श्रीविष्णु. 2-8-9)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -177,6 +238,24 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+"[^249_439] In the passage: "He that knows this becomes immortal here and now: no other path is there for him to tread;
+[^249_439]: 439. VP. 6, 6, 12.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"He who meditates on Brahman becomes Brahman (i. e.) (comes to resemble Brahman) (Taittriya Aranyaka). Brahma veda Brahmaiva bhavati.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वर्णाश्रमाचारवता पुरुषेण परः पुमान् 1 विष्णुराराध्यते पंथा नान्यस्तत्तोषकारकः॥
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् एव ध्यानं पुनर् अपि विशिनष्टि 
@@ -212,6 +291,11 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 प्रतीत होता है,  
 वे सब प्रेम-रहित श्रवण मनन और निदिध्यासन हैं।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इति। निखिलजगदुद्धरणाय अवनितले अवतीर्थः परब्रह्म- भूतः पुरुषोत्त मः स्वयमेन एतदुक्त वान्
 </details>
 
 <details><summary>मूलम्</summary>
@@ -282,6 +366,29 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^249_440] those who know Him become immortal,[^249_441] he that knows Brahman attains the Most-High,[^249_442] He who knows the Most-High, who knows Brahman becomes Brah- man himself,[^249_442a] the verb to know is equivalent to "to meditate", for it has the sense of DHYAI-, "to meditate",[^249_443] in the passage nididhyasitavyaḥ, etc[^249_444] What this "meditation" is is specified by another śruti: "This soul can not be grassped by explication, nor by mere knowledge, nor by great erudi- tion: he alone whom God Himself elects can attain Him: He singles his soul out to serve as His body.
+[^249_440]: 440. TaittAr. 3, 1, 13.
+[^249_441]: 441. MahānārUp. 1, 11.
+[^249_442]: 442. TaittUp. 2, 1, 1.
+[^249_442a]: 442a. ? so yo ha vai tat param veda brahma veda brahma bhavati.
+[^249_443]: 443. Cf. ŚBh. 1, 1, 1, pp. 8-19; GBh. 18, 65.
+[^249_444]: 444. nididhyasitavyaḥ in BAUp. 4, 5, 6 ātmā va are drastavyaḥ śrotavyo mantavyo nididhāsitavyo maitreyi/atmani khalv are drste śrute mate vijñāta idam sarvam viditam; cf. ŚBh. 4, 1, 1 ad this śruti: dhyayatina vedanam abhidhiyate/ dhyanam ca cintanam / cintanam ca smṛtisamtatirupam na smrtimätram/upāstir api tadekärthaḥ / ekagracit- tavṛttinairantarye prayogadarśanāt.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In all these sentences, the word vedana (vid=to know) really means 'meditation', because it should have the same meaning as nididhyasitavyah “should be meditated upon". Note:-Advaitins hold that only Jnana or knowledge of unity between the Jiva and Brahman can bring about release from samsara.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+स्वकर्मनिरतस्सिद्धिं यथाविन्दति तच्चृणु | यतः प्रवृत्ति र्भूतानां येन सर्वमिदं ततम् | स्वकर्मणातमभ्यर्च्यसिद्धिं विंदति मानवः॥ इति यथोदितक्रमपरिणत भक्त्येकलभ्यः| एव
+</details>
+
 <details><summary>मूलम्</summary>
 
 एतद् उक्तं भवति 
@@ -323,6 +430,17 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 > हे पार्थ !! वह परमपुरुष परमात्मा  
 > अनन्य भक्ति से ही प्राप्त हो सकते हैं । 
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So they consider that the word vedana in the passages cited above means knowledge and not 'meditation".
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+(श्रीगीत. 18-45/46)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -368,6 +486,17 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 अनन्यभक्ति के द्वारा ही सधती है । 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+The Visishtadvaitin holds that karma and jnana lead to bhakti and that bhakti alone leads directly to meksha.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ई ध्यानमुनु गुरिंचिये विशेषिंचि निरूपिंचु
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञातुं द्रष्टुं च तत्त्वेन  
@@ -386,6 +515,31 @@ title = "०३ भक्तेर् मोक्ष-साधनत्वम�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+[^249_445] That implies that He can only be grasped by[[P250]] meditation that takes the form of bhakti, not merely by knowing, for na medhayā excludes mere knowledge.
+[^249_445]: 445. MundUp. 3, 2, 3 nayam ātmā pravacanena labhyo na medhaya na bahund Brutena/yam evaisa vrnute tena labhyas tasyaisa ātmā vṛnute tanum svām,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The following sruti describes the nature of this meditation :- "This (Supreme) Being cannot be attained by mere reflection (manana) nor by mere meditation (medha) nor by listening to the manifold (Scriptures), Only he whom the Supreme Being chooses-only by him can it be attained. To him alone the Supreme Being reveals His form (svarupa)”-Mundaka♦ upanishad 3 - 2 - 9. * Not by mere vedana or meditation but by constant and continuous meditation which has come to attain the nature of devotion (or bhakti). Mere meditation cannot do it (na medhaya).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The great teacher, Bhagavan Yamunacarya says, ‘He is attainable through the pathway of Bhakti, which is an end in itself and ceaseless and succeeds the double training of the inward parts (Siddhi-traya)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+298
+वेदार्थ संग्रहः
+</details>
 
 <details><summary>मूलम्</summary>
 

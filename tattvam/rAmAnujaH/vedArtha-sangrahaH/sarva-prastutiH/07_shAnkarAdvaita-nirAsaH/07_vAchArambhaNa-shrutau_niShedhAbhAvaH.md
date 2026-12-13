@@ -38,6 +38,29 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 31. Moreover, if the adherent of the doctrine that a non-differen- tiated entity exists contends that in the case of a self-evident entity the differentiations brought about by superimposition are denied by all words, he should tell us which these words are.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Resumption of the arguments against Advaita.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+For these reasons, the twofold character is unity and difference cannot be affirmed of reality.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इंतवरकीयभिप्रायमु चॆप्पबडिनट्लगुचुन्न दि. 'ऐतदात्म्य मिदं सर्वम्' अनुचोट 'इदं सर्वम् ' (इदि यंतयु) इत्यादिग चेतना चेतनात्मकमगु प्रपंचमु निर्देशिंपबडि नदि. 'विषः - आत्मा' (एषः परमात्मये, आत्मा आत्मगा लोनु न्नाडु) अनु वाक्यमुचे ई प्रपंचमुनकु परब्रह्ममे 'आत्म' यनि प्रतिपादिंपबडिनदि. ई विधमुग प्रपंचमुनु निर्देशिंचि ब्रह्मात्मकमनि प्रतिपादिंचुट आत्मशरीर भावमुनु (जीवात्मकु- शरीरमुनकुगल संबंधमुनु) पुरस्करिंचुकॊनियाः लेक स्वरूप तादात्म्यमुनुबट्टिया? अनुनदि विवेचिंपवलसियुन्नदि. स्वरूपतः प्रपंचमुनकु ब्रह्मात्मकत्व मनियन्नचो - 'ब्रह्ममुनकु
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च निर्विशेषवस्त्वादिना स्वयंप्रकाशे वस्तुनि तदुपरागविशेषाः सर्वैः शब्दैर् निरस्यन्त इति वदता के ते शब्दा निषेधका इति वक्तव्यम् । 
@@ -88,6 +111,34 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 
 यह अद्वैतियोँ का कथन है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+— The śruti vācārambhanam vikaro namadheyam mrttikety eva satyam[^205_148] for one.
+[^205_148]: 148. ChUp. 6, 1, 4. This śruti tells us that only the pure entity, which in the given context is implicitly designated as the cause,[^205_149] is real and every- thing else unreal, because transformation and denomination are merely vācārambhana.
+[^205_149]: 149. Viz. sat of ChUp. 6, 2. [^205_150] -This proves nothing.
+[^205_150]: 150. Cf. §. ad Brs. 2, 1, 14 (= R. 2, 1, 15) tadananyatvam arambhaṇašabdādibhyaḥ etc.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+If it is said that this is what the Vedic text says, it cannot be considered as convincing.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): If this be said, we urge that such an explanation is unreasonable.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'त दैक्षत - बहुस्यां प्रजायेय' इत्यादि वाक्यमुलचे आरंभमुन तॆलियबडिन ‘सत्यसंकल्पत्वमु' मुन्नगु गुणमुलु बाधिंपबडवलसि वच्चुनु. (कुदरक पोवलसिवच्चुनु) विशेषमुग - 'अंतःप्रविष्टः शास्त्रा जनानां सर्वात्मा' अनु वेरॊक श्रुतिचे, चिदचिदात्मक प्रपंच मुनकु शरीरात्म भावमुनुबट्टि ब्रह्मात्मकत्वमु तॆलियुचुन्नदि. प्र शासकुडगुटयनुनदे आत्मत्वमु. दीनिनिबट्टिये सर्वचेतनुलकु आत्मगा —‘अंतःप्रविष्टः' लोन प्रशिंचिनाडु, कनुक 'सर्वात्मा' सर्वजनुलकु आत्म. सर्वमु – सर्वात्मकुडगु परमात्मकु शरीरमु अनि विशेष मुग ब्रह्मात्मकत्वमु तॆलियुचुन्नदि. 'य आत्मनि तिष्ठन् आत्मान मंतरोयमयति, सते आत्मा अंतर्याम्यमृतः' 'ए परमात्म आत्मयंदु (जीवात्मयंदु) उन्नवाडै, जीवात्मनु लोनुंडि निय
+
+8
 </details>
 
 <details><summary>मूलम्</summary>
@@ -153,6 +204,31 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+After it has been asserted that when one is known all becomes known, this illustration is adduced for him who thinks it impossible to have knowledge of one through knowledge of another: it shows that when one and the same entity exists as name-and-form by virtue of a differentiation in its condition by transformation, etc which differen- tiation is absolutely real, then that entity, when known, remains the same entity also if it have another configuration different from the first one.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+When it is declared that when One is known, all become known," Svetaketu does not think it possible that, by knowing one thing, another thing could be known. (It is to explain to him how this is possible that the guru answers). If the same substance exists in varied but real (and true) states, owing to specific modifications and the like, when one thing is known, though Chand. * name when it [[67]] it has acquired configurations different from it. it remains the same substance and may therefore be stated to be known as well.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+As the knowledge of the ‘one’ is declared to lead to the knowledge of ‘all’, the pupil questions the possibility of the knowledge of one entity leading to the knowledge of others. In reply it is maintained by the teacher that I f one substance itself takes on, through actual modifications, a plurality of real forms, then the knowing of that one substance leads to the knowledge of its modifications, for though they have forms different from the causal form, there is continuity of substantive essence.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+00
+वेदार्थ संग्रहमु
+103
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकस्मिन् विज्ञाते सर्वं विज्ञातं भवतीति प्रतिज्ञाते ऽन्यज्ञानेनान्यज्ञानासंभवं मन्वानस्यैकम् एव वस्तु विकाराद्यवस्थाविशेषेण पारमार्थिकेनैव नामरूपम् अवस्थितं चेत् तत्रैकस्मिन् विज्ञाते तस्माद् विलक्षणसंस्थानान्तरम् अपि तद् एवेति तत्र दृष्टान्तो ऽयं निदर्शितः । 
@@ -173,6 +249,30 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 जो किसी भी विशेष का निषेध करता हो ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+It is this view for which the above illustration is furnished and no denial of all differ- entiation can be read in it. [^205_151] In vācārambhanam the word vacă means 'on account of vyavahāra or practical purpose" and arambhana is "that which is taken hold of".
+[^205_151]: 151. i.e., from being sukṣma- "subtle", matter is transformed (as a vikara in the causal process of parinama) into being sthüla- "gross", constituting particularized entities.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It is to explain this that the example (of the mud) is employed.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+For explaining this principle, the illustration under discussion is offered. It denies no differentiation as alleged. The text means as follows: “Through Speech” means through practical use commencing with verbal reference. ‘Arambhana’ means association.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मिंचुचुन्नाडो अट्टि अंतर्यामियु, अमृतस्वभावुडुनगु परसू त्मये नीकु 'आत्म' अनु वाक्यमुचे विशेषिंचि प्रपंचमुनकु ब्रह्मा त्मकत्वमु तॆलियुचुन्नदि. इक्कडने'अनेनजीवेन आत्मना इत्यादि वाक्यमुचे ब्रह्मात्मकत्वमु तॆलियुचुन्नदनि पूर्वमे नाडी वितिमि. कावुन समस्तमैन जीवजड प्रपंचमु ब्रह्ममुनकु शरीरमु कनुक—सर्वमु शरीरमुगनु, प्रकारमुगनु कलिगियुन्न पर ब्रह्ममे, समस्त शब्दमुलचेतनु बोधिंपबडुचुन्नदि. ईविधमुग 'तत्त्वमसि' अनुचोटगल “तत्" पदमुचेतनु, “त्वं” पदमुचेतनु सामानाधिकरण्यमुनुबट्टि जीवात्मल शरीरमुगनु, प्रकारमुगनु कल परब्रह्ममे बोधिंपबडुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 नात्र कस्यचिद् विशेषस्य निषेधकः को ऽपि शब्दो दृश्यते । 
@@ -188,6 +288,25 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>Van Buitenen</summary>
+
+The name of clay in the condition of clod is one thing and its practical purpose is another.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In this passage, there is no word at all denying any attribute. * Vacharambhanam:- vacha - by speech or for a purpose, arabhyate is arambhanam.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:... भगवद्रामानुजुली ग्रंथमुचे शांकरमत सम्मतमगु जीवब्रह्ममुल स्वरूपतादात्म्यमुनु निराकरिंचि, शरीर शरीरि भावमूलमगु तदात्म्यमे उपनिषद्वाक्यसिद्धमनि निरूपिंचु चुन्नारु. पूर्वमु विवरिंपबडिन 'ऐतदात्म्यमिदं सर्वम् ' अनु वाक्यमुचेतनु, दीनि तरुवातगल 'सय एषोणिमा | ऐतदात्म्य मिदं सर्वम्. तत्सत्यम्. स आत्मा' (छां. 6-8) इत्यादि वाक्यमुचेतनु सामान्यरूपमुग तॆलियबडुचुन्न चिदचिदात्मक प्रपंचमुनकुगल
+ब्रह्मात्मकत्वमु स्वरूपतादात्म्यमुनु बट्टि चॆप्पवलयुना? लेक शरीरशरीरिभावमुनुबट्टि चॆप्पवलयु ना? अनियाशंकिंचि, 'तत्त्वमसि' अनु उपसंहारवाक्यमु नुबट्टि स्वरूप तादात्म्यमे चॆप्पवलयुननि पूर्वपक्षमुचेसि, अदि सरि कादनि भगवद्रामानुजुलु शरीरशरीरिभावमुनुबट्टिये ब्रह्मात्मकत्व मुनु निरूपिंचुचुन्नारु. 'ऐतदात्म्यमिदं सर्वम्' (इदं सर्वं \= ई पुरोदृश्यमान चेतनाचेतनात्मक प्रपंचमंतयु; ऐतदात्म्यम् \= परमात्मये आत्मगा कलिगियुन्नदि) अनु वाक्यमु नुबट्टियु, 'एषआत्मा' (एवः ई परमात्मये; आत्मा \= आत्म)
+104
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -226,6 +345,32 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^205_152] That same clay in the condition of jug, bowl, etc, has different names and different practical purposes;
+[^205_152]: 152. For R. the effect is another phase (avastha) of the cause; vikära- is esp. the product of the process of parināma viewed under the aspect of its relation to the cause from which it developed.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Mud which exists in the form of a lump has a certain and a certain usefulness. The same mud, exists in the state of pot, dish and the like, has different names and different uses. In spite of this. the substance, mud, is the same in all.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The clay having the form of a lump has a different name and different uses. The same clay having the form of a pot etc., for instance, has different names and different uses.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहः
+
+अनु निर्देशमुनु बट्टियु ब्रह्ममुनकु आत्मत्वमु, प्रपंचमुनकु शरीरत्वमु अर्थतः सिद्धिंचुचुन्नदि. 'य आत्मनि तिष्ठन्' इत्यादि वच नमुनगल ‘यस्यात्मा शरीरम्' अनु माटचे कंठ क्तमुग शरीरात्म भावमु प्रमाणसिद्धमगुचुन्नदि. 'अने न जीवेन आत्मना' अनु वाक्य मुचेगूड निदिये तॆलियबडुचुन्नदनि पूर्वमे विवरिंपबडिनदि. ई विधमुग शरीरात्मभावमुनुबट्टि यवगतमैन ब्रह्मात्मकत्वमे 'तत्त्व मसि' अनु चिवरिवाक्यमुन (उपसंहारवाक्यमुन) गूड तॆलियु चुन्न दनि यंगीकरिंपवलसियुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 पिण्डरूपेणावस्थितायाः मृत्तिकाया नाम वान्यद्व्यवहारश् चान्यः । 
@@ -256,6 +401,29 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 विभिन्न व्यवहार को साधने के लिये  
 मृत्तिका-द्रव्य ही घटत्व और शरावत्व इत्यादि विभिन्न कार्यावस्था को  
 तथा विभिन्न नामों को प्राप्त करता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+nevertheless it is that same clay which in every transformation is 'for various practical purposes taken hold of' by various generic structures and denominations.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By different configurations and different names, mud is touched for different purposes (or uses).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even then the same clay-substance takes different names, different forms and serves different purposes.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -328,6 +496,31 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^205_153] And it is concluded that that is eva satyam "the same remains real".
+[^205_153]: 153. This interpretation is detailed in SBh. 2, 1, 15 as follows: arabhyata alabhyate spreyata ity arambhanam / krtyalyuto bahulam (Panini 3, 3, 13) iti karmani lyut/ vācā vākyapurvakena vyavahāreņa[S (TatpD) ad vyavahärena (Ved.): prayojanataya hetu- tram ityarthaḥ] hetunety arthah/ghatenodakam äharetyādivakpurvako hy udakaharaṇā- divyavahāraḥ/
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Therefore, this alone is the true (meaning).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus the substance, clay, is real all through.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+पूर्वमु सर्वशब्दमुलु परमात्म पर्यन्त समुदायवाचक मुलनि निरूपिंपबडिनदि कावुन प्रस्तुतमुन 'तत्त्वमसि' अनु वाक्य मुन_'तत्त्वम्' अनु एकविभ क्त ्यन्त शब्दमुलचे विशेषण विशेष्यभाव पुरस्सरमुग निर्देशिंपबडिन पदमुलकु रॆंडिटिकिनि परमात्मपर्यन्त समुदाय बोधकत्वमे मुख्यमु (स्वभावसिद्धमु) कनुक 'त्वम्' "नीवु" अनु शब्दमुचे लोकव्यवहारदृष्ट्या निर्देशिंपबडिन श्वेतकेतुवुन कु कूड ब्रह्मात्मकत्वमु शरीर शरीरि भावमूलमेननि सिद्धिंचुचुन्नदि. ई समन्वयमुचे स्वरूप तादात्म्यवादमु निराकरिंपबडिनट्लैनदि. अद्वैतमतानुसारमु 'तत्त्वमसि' (तत् - त्वम् .. असि) अनु वेदान्तवाक्यमुन तत्-त्वम् अनु रॆंडु शब्दमुललो, 'तत्' शब्दमु केवल निर्विशेष चिन्मात्रमगु ब्रह्ममुनु बोधिंचुनदिकागा, 'त्वं' शब्दमु वाचकत्वस्थितिनिबट्टि श्वेतकेतुरूप जीवविशेष मात्रबोधकमनि यँगीकरिंचुटचे - ई रॆंडुशब्दमुलकु एकार्थबोधकत्वमूलकनुगु सामानाधिकरण्यमु कुदरनंदुन "लक्षण”यनु वेरॊक अमुख्य शक्ति चे अर्थनिर्णयमु चेयवलसिवच्चिनदि. अट्लुकाक भगवद्रामा नुज मतमुन सर्वशब्दमुलु भगवत्पर्यन्त वाचकत्वशक्ति कलविये वनि यंगीकरिंपबडुटचे लक्षणाशक्ति संगीकरिंपनक्करलेकये तत्-- त्वम् अनु रॆंडुपदमुलकु एकार्थबोधकत्वमु, तन्मूलमगु सामा
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथापि सर्वत्र मृत्तिकाद्रव्यम् एकम् एव नानासंस्थाननानानामधेयाभ्यां नानाव्यवहारेण चारभ्यत इत्येतद् एव सत्यम् इत्य् अनेनान्यज्ञानेनान्यज्ञानसंभवो निदर्शितः । 
@@ -354,6 +547,29 @@ title = "०७ वाचारम्भण-श्रुतौ निषेध�
 जगत् का निषेध करने वाला  
 एक भी शब्द श्रुति में नहीं है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+Thus[[P206]] the possibility of knowledge of one thing through this knowledge of another thing is illustrated. No entity is being denied reality in this śruti, but the very sense stated above is further enlarged upon.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By this illustration), the possibility of knowing one thing by knowing another is brought out. No attribute or (particularity) of any kind has been rejected or (denied) here. This has already been explained at length.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus the possibility of knowing one thing by knowing another is exemplified. That this passage negates nothing has already been explained.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+105
 </details>
 
 <details><summary>मूलम्</summary>

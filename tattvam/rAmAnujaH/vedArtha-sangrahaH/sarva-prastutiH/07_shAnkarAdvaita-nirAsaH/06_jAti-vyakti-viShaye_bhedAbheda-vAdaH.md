@@ -122,6 +122,31 @@ title = "०६ जाति-व्यक्ति-विषये भेदा�
 इससे भेद ही सिद्ध होता है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+On the strength of this observation it is said that second and subsequent cognitions are determinate.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+NOTE :-Bhaskara and Yadavaprakasa reason as follows:-Experience shows that all objects are perceived both as different and as nondifferent.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The second and latter perceptions are designated determinate, because in them the possession of the same structure as their characteristic by many objects is grasped.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ “तत्त्वमसि" वाक्यविचारमु ॥
+
+मू॥ एतदुकंभवति'ऐतदात्म्यमिदं सर्वम् ' इति, चेतना- चेतनप्रपंचम्_'इदंसर्वम् ' इतिनिर्दिश्य, तन्यस्त्रपं- चस्य एषः आत्मा इतिप्रतिपादितः॥ प्रपंचोद्देशेन ब्रह्मा- त्मकत्वं प्रतिपादितमित्यर्थः॥ तदिदं ब्रह्मात्मकत्वं, किम् आत्मशरीरखा वेन? उत स्वरू पेण इति विवेचनीयम् ! स्वरूपेण इतिचेत्, ब्रह्मणः सत्यसंकल्पत्वादयः "तदैक्षतबहुस्यां प्रजायेय" इत्युपक. मावगताः बाधिताः भवन्ति |
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत एवैकस्य पदार्थस्य भिन्नाभिन्नत्वरूपेण द्व्यात्मकत्वं विरुद्धं प्रत्युक्तम् । 
@@ -143,6 +168,32 @@ title = "०६ जाति-व्यक्ति-विषये भेदा�
 [[७०]]  
 विशेष्य-विशेषण-भावरूपी भेदक आकार प्रथमपिण्ड-ग्रहण में भी भासता है उससे जाति और व्यक्ति में भेद ही सिद्ध होता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+From this appears that the assumption[^204_147] that one and the same padartha has a double essence according to its being at once different and non-different should be rejected as self-contradictory.
+[^204_147]: 147. bhedabheda view, to be refuted in greater detail infra $$ 54ff; they reason thus: one substance may have two "modes of being" (dvyātmakatva); it may be modified and it may be non-modified. The modifying feature has no real being of its own: it cannot exist apart from its substance. So the modified substance, the substance con- joined with its mode, has an essence of its own. Then the substance may be devoid of modes that are extrinsic to it: so it has another essence of pure entity (svarupa). So one substance has two essence, one including and one excluding its mode. The generic struc- ture itself is a padartha different from the entity that has this structure;
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The cow appears different from the horse, but in as much as both are beasts, they are also non-different. Therefore both cows and horses are different and not different. Again between the material cause and the effect (what is made out of it), there is both difference and non-difference. The pot appears different from the mud, but we also say that the pot is mud. The two are equated and this would be possible only if there were no difference. Õ་ NOTE: They argue further —It is not possible to perceive the individua). without, at the same time, perceiving the genus (jati) to which it belongs. The two are always seen together. So, there is [[66]] both difference and non-difference between an individual object (vyakti) and the genus (jati) to which it belongs. Further, the same word denotes both the individual (vyakti) and the genus (jati). When we say "the cow", it refers to the cow with horas, the cow without horns, and the cow with broken horns, while it denotes also the genus 'cow'. So, the individual and the genus are both different and non-different.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+For the same reason, the view maintaining both the difference and the identity of things, and thus positing the (self-contradictory) twofoldness of reality stands rejected as untenable. Structure being the mode of a substance, is different from its Substantive essence.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+शरीरात्मभावेन च तदात्मकत्वं श्रुत्यन्त राद्वि शेषतो 2वगतम् ! "अंतः प्रविष्टः शास्ता जनानां सर्वात्मा" इति. प्रशासितृत्वरूपात्मत्वेन सर्वेषां जनानां—"अंतःप्रविष्टः"; अतः-"सर्वात्मा" सर्वेषां जनानाम् आत्माः सर्वंचास्यशरीरम्--इति विशेषतो ज्ञायते ब्रह्मात्मकत्वम्; "य आत्मनि तिष्ठन् आज्ञानमंतरोयमयति, सरे आज्ञ्यान र्याम्यमृतः"| अत्रापि "अनेन जीवेन आत्मना" इति इदमेप ज्ञायत
+102
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -242,6 +293,29 @@ title = "०६ जाति-व्यक्ति-विषये भेदा�
 
 यह विचार अद्वैत से सम्बन्ध न रखने पर भी प्रसंगसंगति से यहाँ वर्णित हुआ है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+because it is a modification of it, it is incapable of functioning separately[[P205]] and for the same reason it is not separately apprehensible. But all this does not prove that that entity has a double essence.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Ramanuja's answer is that because the same word expresses both the individual and the geous, it does not follow that there is no difference between them. It only shows that the genus or configuration (samsihana) is an attribute inseparable from the individual (vyakti) and not that the attribute is the same as the object possessing the attribute.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Because it is a mode, it does not exist independently of its substantive substratum. Because it is a mode, it is not cognised independently of the substance of which it is the mode.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इति पूर्वमेवोत्तम् | अतः सर्वस्य चिदचिद्वस्तुनो ब्रह्मशरीरकत्वात् सर्वशरीरं सर्वप्रकारं सर्वशभैः ब्रह्मैनाभिधीयतइति; "तत्-त्वम्" इति सामानाधिकर- ण्येन जीवशरीरतया जीवप्रकारं ब्रह्मैवाभिहितम्|
 </details>
 
 <details><summary>मूलम्</summary>

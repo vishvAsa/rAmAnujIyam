@@ -17,9 +17,19 @@ title = "०५ कर्त्रधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 33\. (The soul is) an agent, on account of Scripture (thus) having a purport.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 33. Kartā śāstrārthavattvāt (249)
+
+The agent of actions is (the individual self) because the śāstras have to be purposive.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०५ कर्त्रधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 कर्ता शास्त्रार्थ-वत्त्वात् ॥ 2-3-33 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 33. Kartā śāstrārthavattvāt (249)
-
-The agent of actions is (the individual self) because the śāstras have to be purposive.
 </details>
 </details>
 
@@ -49,9 +52,17 @@ The agent of actions is (the individual self) because the śāstras have to be p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It has been shown that the individual Self is a knowing subject and atomic.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that this individual self is the knower and that it has the size of an atom.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -74,11 +85,6 @@ It has been shown that the individual Self is a knowing subject and atomic.
 अवान्तर-सङ्गतिम् आह - **अयम् आत्मा** इति ।  
 ज्ञातृत्वाद् धि कर्तृत्वम्, अतः कर्तृत्वोपयुक्त-ज्ञातृत्व-निरूपणानन्तरं कर्तृत्व-निरूपणाद् इह सङ्गतिर् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that this individual self is the knower and that it has the size of an atom.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -88,9 +94,12 @@ It has been stated above that this individual self is the knower and that it has
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the question arises whether that Self is an agent
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -107,9 +116,19 @@ Now the question arises whether that Self is an agent
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or, being itself non-active, erroneously ascribes to itself the activity of the non-sentient guṇas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now the question that is taken up for consideration is whether that (self) itself is the agent of actions, or whether, itself being no agent of actions, it transfers to itself through illusion (as claimed by the Sāṅkhyas) that agentship of actions which belongs to the non-intelligent qualities (i.e., the guṇas of the prakṛiti).
+
+What is it that is properly arrived at by reasoning here?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -124,13 +143,6 @@ or, being itself non-active, erroneously ascribes to itself the activity of the 
 कर्तृत्व-निषेधः किम् आत्मनः कर्तृत्वे सम्भवति नेति च —  
 यदा प्रधानस्य कर्तृत्वे शास्त्राणाम् अर्थवत्त्वम्, यदा चात्मनः कर्तृत्वे कर्तृत्व-निषेधश् च न सम्भवति, तदा प्रधानं कर्तृ स्यात्;  
 यदात्मन एव कर्तृत्वे शास्त्राणाम् अर्थवत्त्वं कर्तृत्व-निषेधश् च विषयवान् स्यात्, तदानीम् आत्मैव कर्त्ता स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now the question that is taken up for consideration is whether that (self) itself is the agent of actions, or whether, itself being no agent of actions, it transfers to itself through illusion (as claimed by the Sāṅkhyas) that agentship of actions which belongs to the non-intelligent qualities (i.e., the guṇas of the prakṛiti).
-
-What is it that is properly arrived at by reasoning here?
 </details>
 </details>
 
@@ -156,21 +168,24 @@ What is it that is properly arrived at by reasoning here?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The primā facie answer is that the individual Self is not an agent,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अकर्तैवात्मेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That the individual self is not surely the agent of actions. Why? Because in the Śāstras dealing with the self, it is declared that the self has no agentship of actions and that the guṇas (of the prakṛiti) themselves possess the power of being the agents of actions.
 
 Indeed, it comes out thus. In the passages of the Kaṭha-vallī, as for instance in the following passage beginning with "It (i.e., the individual self) is neither born, nor does it die" (Kaṭh. Up. II. 18)-birth, old age, death and all other attributes of the prakṛiti are denied in relation to the individual self; then the power of being the agent of the action of killing etc. is denied (in relation to it) as in the following passage: "If he who kills thinks that he (himself) is the killer; if he who is killed thinks that he is killed-both of them do not know (the self); he neither kills nor is he killed". (Kaṭh. Up. II. 19). The meaning is this: he who knows the self as the killer does not know the self.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अकर्तैवात्मेति।
 </details>
 </details>
 
@@ -195,19 +210,22 @@ Indeed, it comes out thus. In the passages of the Kaṭha-vallī, as for instanc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since the sacred texts concerned with the Self declare that the Self does not act, while the guṇas do act.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आत्मनो ह्यकर्तृत्वम्, गुणानामेव च कर्तृत्वमध्यात्मशास्त्रेषु श्रूयते।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 यह आत्मा ज्ञात और अणु परिमाण वाला है यह बतला चुके अब क्या वह कर्ता भी है ? अथवा स्वयं अकर्ता होकर अचेतन गुणों के कर्तृत्व की (बुद्धि) से अपने में अध्यास ( आरोपित) कर लेता है? इस पर विचार करते हैं, कह सकते हैं कि आत्मा कर्ता नहीं है, अध्यात्म शास्त्र में आत्मा का अकर्तृत्व और गुणों का कर्तृत्व बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आत्मनो ह्यकर्तृत्वम्, गुणानामेव च कर्तृत्वमध्यात्मशास्त्रेषु श्रूयते।
 </details>
 </details>
 
@@ -223,9 +241,17 @@ since the sacred texts concerned with the Self declare that the Self does not ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus, e.g. in the Kaṭḥavallī, where the text at first denies of the individual Self all the attributes of Prakr̥ti, such as being born, ageing and dying ('he is not born, he does not die'), and then also denies that the Self is the agent in acts such as killing and the like,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि -- कठबल्ली में जीव के जन्ममरण आदि समस्त धर्मो का - "न जायते म्रियते" इत्यादि से निषेध करके, हनन आदि क्रियाओं का भी निषेध करते है - " मारने वाला यह समझे कि मैंने मारा' तथा मरने वाला समझे कि मैं मारा गया, ये दोनों ही तथ्य को नहीं जानते' क्योंकि न वह मारता है, न यह मरता है " अर्थात् जो अपने को मारने वाला समझते हैं वे, वस्तुतः आत्मा को नहीं जानते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -241,11 +267,6 @@ Thus, e.g. in the Kaṭḥavallī, where the text at first denies of the individ
 प्रकृतौ नित्यायां कर्तृत्व-रूप–जीव-धर्मो नाशित्वं च निषिध्यति इति शङ्का-व्युदासायोक्तं **सर्वं प्रकृति-धर्मम्** इति ।  
 कार्त्स्न्येन प्रकृति-धर्म-निषेध-परं प्रकरणम् इति भावः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि -- कठबल्ली में जीव के जन्ममरण आदि समस्त धर्मो का - "न जायते म्रियते" इत्यादि से निषेध करके, हनन आदि क्रियाओं का भी निषेध करते है - " मारने वाला यह समझे कि मैंने मारा' तथा मरने वाला समझे कि मैं मारा गया, ये दोनों ही तथ्य को नहीं जानते' क्योंकि न वह मारता है, न यह मरता है " अर्थात् जो अपने को मारने वाला समझते हैं वे, वस्तुतः आत्मा को नहीं जानते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -259,9 +280,12 @@ Thus, e.g. in the Kaṭḥavallī, where the text at first denies of the individ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'If the slayer thinks that he slays, if the slain thinks that he is slain, they both do not understand; for this one does not slay, nor is that one slain' (I, 2, 19). This means – if one thinks the Self to be the slayer one does not know the Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -294,9 +318,22 @@ Thus, e.g. in the Kaṭḥavallī, where the text at first denies of the individ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the Lord himself teaches that non-agency is the essential nature of the individual soul, and that it is mere delusion on the Self's part to ascribe to itself agency. 'By the attributes (guṇa) of Prakr̥ti, actions are wrought all round.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the same effect it is declared by the Divine Lord Himself that the essential nature of the individual self is not to be the agent of actions, but that its misconception as the agent of actions is (due to) ignorance, as in the following passages: "Everywhere the actions are performed by the guṇas of the prakṛiti; he whose mind is stupefied through egotism thinks that he is the agent of those actions" (B.G. III. 27); and "When the seer sees none other than the guṇas as the agent of actions, (he sees)" (B.G. XIV. 19); and thus also: "With regard to being the agent of actions giving rise to the chain of effects and causes, the prakṛiti (or material Nature) is declared to be the cause; with regard to the enjoyership of pains and pleasures, the puruṣha (or the individual self) is declared to be the cause" (B.G. XIII. 20).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं भगवान भी जीव का अकर्तृत्व तथा कर्तृत्वाभिमान को व्यामोह बतलाते हैं- “ प्राकृतिक गुणो द्वारा क्रियमाण संपूर्ण कमों को अहंकार से विमूढ़ व्यक्ति " मैं करता हूं" ऐसा अभिमान करता है, बुद्धिमान सूक्ष्म दृष्टि वाला, गुणों के अतिरिक्त किसी को कर्ता नहीं मानता। कार्य और कारण के कर्तृत्व का हेतु, प्रकृति कहा गया है तथा सुख दुःख आदि भोक्तृत्व पुरुष का बतलाया गया है। इस प्रकार पुरुष की भोक्ता और प्रकृति की कर्त्तता बतलाई गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -314,16 +351,6 @@ And the Lord himself teaches that non-agency is the essential nature of the indi
 अस्मिन् वाक्ये हनन-क्रियायाम् एव कर्तृत्व-निषेधः प्रतीयते, नान्य-क्रियायाम् इत्य् अत्राह - **तथा च** इति ।  
 उपबृंहण-वाक्ये सर्व-क्रिया-कर्तृत्व-निषेधात् **"हन्ता चेत्"** इत्य् अत्रोक्तं हननम् उपलक्षणार्थम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the same effect it is declared by the Divine Lord Himself that the essential nature of the individual self is not to be the agent of actions, but that its misconception as the agent of actions is (due to) ignorance, as in the following passages: "Everywhere the actions are performed by the guṇas of the prakṛiti; he whose mind is stupefied through egotism thinks that he is the agent of those actions" (B.G. III. 27); and "When the seer sees none other than the guṇas as the agent of actions, (he sees)" (B.G. XIV. 19); and thus also: "With regard to being the agent of actions giving rise to the chain of effects and causes, the prakṛiti (or material Nature) is declared to be the cause; with regard to the enjoyership of pains and pleasures, the puruṣha (or the individual self) is declared to be the cause" (B.G. XIII. 20).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं भगवान भी जीव का अकर्तृत्व तथा कर्तृत्वाभिमान को व्यामोह बतलाते हैं- “ प्राकृतिक गुणो द्वारा क्रियमाण संपूर्ण कमों को अहंकार से विमूढ़ व्यक्ति " मैं करता हूं" ऐसा अभिमान करता है, बुद्धिमान सूक्ष्म दृष्टि वाला, गुणों के अतिरिक्त किसी को कर्ता नहीं मानता। कार्य और कारण के कर्तृत्व का हेतु, प्रकृति कहा गया है तथा सुख दुःख आदि भोक्तृत्व पुरुष का बतलाया गया है। इस प्रकार पुरुष की भोक्ता और प्रकृति की कर्त्तता बतलाई गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -338,9 +365,12 @@ To the same effect it is declared by the Divine Lord Himself that the essential 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He who is deluded by self-conceit thinks 'I am the agent'; 'when the seer beholds no other agent than the guṇas'; 'Prakr̥ti is said to be the cause of all agency of causes and effects,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -360,22 +390,25 @@ He who is deluded by self-conceit thinks 'I am the agent'; 'when the seer behold
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 whilst the soul is the cause of all enjoyment of pleasure and pain' (Bha. Gī. III, 27; XIV, 19; XIII, 20).--The soul, therefore, is an enjoyer only, while all agency belongs to Prakr̥ti –
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, only the state of being the enjoyer belongs to the individual self, while that of being the agent of actions belongs only to the prakṛiti.1007
+
+> **Note 1007:** The objector here is the Sāṅkhya. He takes Kaṭh. Up. (II. 19) as showing that the self cannot be related to any action at all either as the agent or the object. Killing is referred to only by way of illustration. Rāmānuja's reply, given below, is that the intention of the Upaniṣhad is to teach the immortality of the self, and not to deny that it can be an agent. In B.G. (XIII. 20), the Sāṅkhya takes 'karya' (or 'effect') to be the five elements and the five rudimentary elements; the term 'karana' (or 'cause') refers to the mahat, the ahaṅkāra, the manas, the five organs of sense and the five organs of action. The primordial prakṛiti has evolved them and is also responsible for their changes moment by moment; hence it is the cause. (See the Tātparyachandrikā on this verse). Rāmānuja takes 'kārya' to be the body and 'karana' to be the eleven organs of sense and action. The prakṛiti presided over by the puruṣha is the cause of their activity.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 पुरुषस्सुखदुःखानां भोक्तृत्वे हेतुरुच्यते** (भ.गी.१३.२०) इति च।  
 अतः पुरुषस्य भोक्तृत्वमेव, प्रकृतेरेव तु कर्तृत्वम् इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, only the state of being the enjoyer belongs to the individual self, while that of being the agent of actions belongs only to the prakṛiti.1007
-
-> **Note 1007:** The objector here is the Sāṅkhya. He takes Kaṭh. Up. (II. 19) as showing that the self cannot be related to any action at all either as the agent or the object. Killing is referred to only by way of illustration. Rāmānuja's reply, given below, is that the intention of the Upaniṣhad is to teach the immortality of the self, and not to deny that it can be an agent. In B.G. (XIII. 20), the Sāṅkhya takes 'karya' (or 'effect') to be the five elements and the five rudimentary elements; the term 'karana' (or 'cause') refers to the mahat, the ahaṅkāra, the manas, the five organs of sense and the five organs of action. The primordial prakṛiti has evolved them and is also responsible for their changes moment by moment; hence it is the cause. (See the Tātparyachandrikā on this verse). Rāmānuja takes 'kārya' to be the body and 'karana' to be the eleven organs of sense and action. The prakṛiti presided over by the puruṣha is the cause of their activity.
 </details>
 </details>
 
@@ -388,9 +421,17 @@ Therefore, only the state of being the enjoyer belongs to the individual self, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Sūtra replies, 'an agent, on account of Scripture thus having a meaning.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त कथन पर सिद्धान्त रूप से - " कर्ता शास्त्रार्थवत्वात्" सूत्र प्रस्तुत करते हैं। अर्थात् आत्मा ही कर्ता है गुण नहीं है' शास्त्र से ऐसा ही निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -408,11 +449,6 @@ To this the Sūtra replies, 'an agent, on account of Scripture thus having a mea
 **एवं प्राप्ते** इत्यादि ।  
 **शास्त्रार्थ-वत्त्वात्** ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त कथन पर सिद्धान्त रूप से - " कर्ता शास्त्रार्थवत्वात्" सूत्र प्रस्तुत करते हैं। अर्थात् आत्मा ही कर्ता है गुण नहीं है' शास्त्र से ऐसा ही निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -422,19 +458,22 @@ To this the Sūtra replies, 'an agent, on account of Scripture thus having a mea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self only is an agent, not the guṇas,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we give the following reply:- "The agent of actions is (the individual self) because the Śāstras have to be purposive" (Ved. Sūt. II. 3. 33). The individual self itself is the agent of actions, and the guṇas (of the prakṛiti) are not (such agents).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 आत्मैव कर्ता, न गुणाः, कस्मात्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we give the following reply:- "The agent of actions is (the individual self) because the Śāstras have to be purposive" (Ved. Sūt. II. 3. 33). The individual self itself is the agent of actions, and the guṇas (of the prakṛiti) are not (such agents).
 </details>
 </details>
 
@@ -445,9 +484,17 @@ If it be so arrived at, we give the following reply:- "The agent of actions is (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because thus only Scripture has a meaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because the śāstras have to be purposive."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -459,11 +506,6 @@ because thus only Scripture has a meaning.
 
 शास्त्राणाम् अर्थवत्त्वायेत्य् अर्थः, प्रयोजनतया हेतुत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because the śāstras have to be purposive."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -474,6 +516,8 @@ Why? "Because the śāstras have to be purposive."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the scriptural injunctions, such as 'he who desires the heavenly world is to sacrifice,' 'He who desires Release is to meditate on Brahman,' and similar ones, enjoin action on him only who will enjoy the fruit
@@ -481,12 +525,7 @@ For the scriptural injunctions, such as 'he who desires the heavenly world is to
 of the action – whether the heavenly world, or Release, or anything else.
 </details>
 
-<details><summary>मूलम्</summary>
-
-शास्त्राणि हि यजेत स्वर्गकामः मुमुक्षुर्ब्रह्मोपासीत इत्येवमादीनि स्वर्गमोक्षादिफलस्य भोक्तारमेव कर्तृत्वे नियुञ्जते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, there are the following śāstraic passages: "One who is desirous of Svarga (i.e., the celestial world of enjoyment) should perform the sacrifice" (?); and "One who is desirous of salvation should worship the Brahman" (?).
 </details>
@@ -497,6 +536,12 @@ Indeed, there are the following śāstraic passages: "One who is desirous of Sva
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+शास्त्राणि हि यजेत स्वर्गकामः मुमुक्षुर्ब्रह्मोपासीत इत्येवमादीनि स्वर्गमोक्षादिफलस्य भोक्तारमेव कर्तृत्वे नियुञ्जते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्य् अचेतनस्य कर्तृत्वे ऽन्यो नियुज्यते।
@@ -504,19 +549,22 @@ Indeed, there are the following śāstraic passages: "One who is desirous of Sva
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If a non-sentient thing were the agent, the injunction would not be addressed to another being (viz. to an intelligent being – to which it actually is addressed).
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+These and such other passages direct the very enjoyer of the fruits of actions, namely, Svarga and salvation, to be the agent of the actions. Indeed, if the non-intelligent thing (i.e., the prakṛiti) were the agent of actions, that which is other (i.e., the intelligent being) cannot be directed (to be such agent).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न ह्यचेतनस्य कर्तृत्वेऽन्यो नियुज्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-These and such other passages direct the very enjoyer of the fruits of actions, namely, Svarga and salvation, to be the agent of the actions. Indeed, if the non-intelligent thing (i.e., the prakṛiti) were the agent of actions, that which is other (i.e., the intelligent being) cannot be directed (to be such agent).
 </details>
 </details>
 
@@ -527,9 +575,12 @@ These and such other passages direct the very enjoyer of the fruits of actions, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'śāstra' (scriptural injunction) moreover comes from śās, to command,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -556,9 +607,12 @@ The term 'śāstra' (scriptural injunction) moreover comes from śās, to comman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and commanding means impelling to action. But scriptural injunctions impel to action through giving rise to a certain conception (in the mind of the being addressed),
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -574,9 +628,12 @@ and commanding means impelling to action. But scriptural injunctions impel to ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the non-sentient Pradhāna cannot be made to conceive anything.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -593,9 +650,22 @@ and the non-sentient Pradhāna cannot be made to conceive anything.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture therefore has a sense only, if we admit that none but the intelligent enjoyer of the fruit of the action is at the same time the agent. Thus the Pūrva Mimaṁsa declares 'the fruit of the injunction belongs to the agent' (III, 7, 18).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the śāstra is so called because it gives commandments, and commandments impel activity, and the power of the Śāstras to impel activity arises through the production of knowledge, and it is not possible to cause the non-intelligent prakṛiti to obtain knowledge. The purposiveness of the śāstras will be fulfilled, only when the intelligent enjoyer himself (i.e., the individual self) is the agent of actions. To this effect is the following statement made-"The fruit of the śāstra falls to the lot of one who performs actions in obedience to it" (Pūr. Mīm. III. 7. 18).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शासन करने ही से शास्त्र कहलाता है कर्तव्य कर्म में प्रवृत्त रहना ही शासन का प्रयोजन है शास्त्र, बोधजनक वाक्यो से जीवों को सत्कर्म में प्रवृत्त कराते हैं; अचेतन प्रकृति को कर्म प्रवृत्त कराया नहीं जा सकता। शास्त्रों की सार्थकता, चेतन भोक्ता के लिए ही है। ऐसा ही कहा भी गया है - " कार्य कर्ता को ही शास्त्रोक्त क्रिया का फल मिलता है"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -607,16 +677,6 @@ Scripture therefore has a sense only, if we admit that none but the intelligent 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **तद् उक्तम्** इति - कर्म-विचारे इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the śāstra is so called because it gives commandments, and commandments impel activity, and the power of the Śāstras to impel activity arises through the production of knowledge, and it is not possible to cause the non-intelligent prakṛiti to obtain knowledge. The purposiveness of the śāstras will be fulfilled, only when the intelligent enjoyer himself (i.e., the individual self) is the agent of actions. To this effect is the following statement made-"The fruit of the śāstra falls to the lot of one who performs actions in obedience to it" (Pūr. Mīm. III. 7. 18).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शासन करने ही से शास्त्र कहलाता है कर्तव्य कर्म में प्रवृत्त रहना ही शासन का प्रयोजन है शास्त्र, बोधजनक वाक्यो से जीवों को सत्कर्म में प्रवृत्त कराते हैं; अचेतन प्रकृति को कर्म प्रवृत्त कराया नहीं जा सकता। शास्त्रों की सार्थकता, चेतन भोक्ता के लिए ही है। ऐसा ही कहा भी गया है - " कार्य कर्ता को ही शास्त्रोक्त क्रिया का फल मिलता है"
 </details>
 </details>
 
@@ -630,9 +690,17 @@ And the śāstra is so called because it gives commandments, and commandments im
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin had contended that the text 'if the slayer thinks, &c.,' proves the Self not to be the agent in the action of slaying; but what the text really means is only that the Self as being eternal cannot be killed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated that by means of the passage beginning with, "If the killer thinks that he kills......" (Kaṭh. Up. II. 18), it is declared that the individual self is not the agent with regard to the action of killing. This statement is made because the individual self is eternal and is therefore not subject to being killed.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -645,11 +713,6 @@ The Pūrvapakshin had contended that the text 'if the slayer thinks, &c.,' prove
 परोक्त-श्रुति-वाक्यार्थम् आह - **यद् उक्तम्** इति ।  
 आत्मनो हन्तव्यत्वाभावाद् अस्य हन्तृत्वं नास्तीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated that by means of the passage beginning with, "If the killer thinks that he kills......" (Kaṭh. Up. II. 18), it is declared that the individual self is not the agent with regard to the action of killing. This statement is made because the individual self is eternal and is therefore not subject to being killed.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -659,23 +722,14 @@ It has been stated that by means of the passage beginning with, "If the killer t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text, from Smr̥ti, which was alleged as proving that the guṇas only possess active power,
 </details>
 
-<details><summary>मूलम्</summary>
-
-यच्च **प्रकृतेः क्रियमाणानि** (भ.गी.३.२७) इत्यादिना गुणानामेव कर्तृत्वं स्मर्यत इति;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-स्मृति-वचनस्यार्थम् आह - **यच् च** इति ।  
-**प्रकृतेः** इत्यादिना चोद्यानुवादः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And there is the statement made above that the agentship of actions is given in the Smṛiti as belonging to the guṇas (of the prakṛiti) in the passage:
 
@@ -688,6 +742,18 @@ And there is the statement made above that the agentship of actions is given in 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यच्च **प्रकृतेः क्रियमाणानि** (भ.गी.३.२७) इत्यादिना गुणानामेव कर्तृत्वं स्मर्यत इति;
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+स्मृति-वचनस्यार्थम् आह - **यच् च** इति ।  
+**प्रकृतेः** इत्यादिना चोद्यानुवादः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तत् सांसारिक-प्रवृत्तिष्व् अस्य कर्तृता  
@@ -696,9 +762,17 @@ And there is the statement made above that the agentship of actions is given in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 refers to the fact that in all activities lying within the sphere of the saṁsara, the activity of the Self is due not to its own nature but to its contact with the different guṇas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This statement has been made to the effect that the agentship of actions belongs only to the guņas of the prakṛiti through the discrimination of positive and negative facts, because in the activities in the state of saṁsāra, his (i.e., the individual self's) agentship of actions is due to his association with the guṇas (of the prakṛiti), namely, sattva, rajas and tamas, but it is not due to his essential nature.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -710,11 +784,6 @@ refers to the fact that in all activities lying within the sphere of the saṁsa
 
 तस्याभिप्रेतार्थम् आह - **तत्-सांसारिक** इत्यादि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This statement has been made to the effect that the agentship of actions belongs only to the guņas of the prakṛiti through the discrimination of positive and negative facts, because in the activities in the state of saṁsāra, his (i.e., the individual self's) agentship of actions is due to his association with the guṇas (of the prakṛiti), namely, sattva, rajas and tamas, but it is not due to his essential nature.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -724,9 +793,17 @@ This statement has been made to the effect that the agentship of actions belongs
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The activity of the guṇas, therefore, must be viewed not as permanent, but occasional only.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यही उक्त कथन का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -746,11 +823,6 @@ The activity of the guṇas, therefore, must be viewed not as permanent, but occ
 **गुणानाम् एव कर्तृता** इति वचनस्येदं तात्पर्यं — सांसारिक-प्रवृत्तिष्व् अस्य कर्तृत्वम् अन्वय-व्यतिरेक-वशात् सत्त्व-रजस्-तमः-संसर्ग-कृतम् इति ।  
 संसार-दशायां प्रवृत्तिः **सांसारिक-प्रवृत्तिः** ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यही उक्त कथन का तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -765,9 +837,17 @@ The activity of the guṇas, therefore, must be viewed not as permanent, but occ
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same sense Smr̥ti says 'the reason is the connexion of the soul with the guwas, in its births, in good and evil wombs' (Bha. Gī. XIII, 21).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to the same effect it is declared therein alone (i.e., in that very Smṛiti) in the following passage: "In regard to his births in good and bad wombs, the cause is his association with the guṇas of the prakṛiti" (B.G. XIII. 21).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -784,11 +864,6 @@ In the same sense Smr̥ti says 'the reason is the connexion of the soul with the
 
 गुण-सङ्ग-कृतत्वं स्पष्टयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to the same effect it is declared therein alone (i.e., in that very Smṛiti) in the following passage: "In regard to his births in good and bad wombs, the cause is his association with the guṇas of the prakṛiti" (B.G. XIII. 21).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -801,9 +876,12 @@ And to the same effect it is declared therein alone (i.e., in that very Smṛiti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly it is said there (XVIII, 16) that
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -832,9 +910,12 @@ Similarly it is said there (XVIII, 16) that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'he who through an untrained understanding looks upon the isolated Self as an agent, that man of perverted mind does not see';
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -886,9 +967,19 @@ Similarly it is said there (XVIII, 16) that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the meaning being that, since it appears from a previous passage that the activity of the Self depends on five factors (as enumerated in śl. 16), he who views the isolated Self to be an agent has no true insight.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therein alone (i.e., in that very Smṛiti), the agentship of actions in regard to the individual self is admitted, and it is stated as follows: "It being so (i.e., the individual self being the agent under the control of the Supreme Self), he who sees the individual self alone as the agent of actions, he is perverse, owing to his intellect being unrefined" (B.G. XVIII. 16). There is the passage: "For doing work there are required the substratum (i.e., the body), and so also, the agent, the various kinds of auxiliary instruments and the various kinds of activities, and as the fifth (requirement), Providence" (B.G. XVIII, 14). Here the agentship of actions desiderates the five elements beginning with the substratum (i.e., the body) and ending with Providence; it being so, he who perceives the individual self alone as the agent of actions, he does not see; this is the meaning, 1008
+
+> **Note 1008:** Rāmānuja here shows that the texts quoted above do not support the Sāṅkhya. Five causes for every action are listed in B.G. (XVIII. 14), and one of them is the self. (The various kinds of activities mentioned there are explained as those of the five vital airs.) The guṇas are described as agents, because, in the state of saṁsāra, the self acts only as influenced by them. The positive fact is that all actions are impelled by the contact of the self with the guṇas, and the negative fact is that no actions arise from the essential nature of the self. But all this does not mean that the B.G. teaches that the self is not the agent.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -906,13 +997,6 @@ the meaning being that, since it appears from a previous passage that the activi
 
 इत्य् अस्य वचनस्यानन्तरं हि **"तत्रैवं सति"** इत्यादीति वचनम् ॥ 33 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therein alone (i.e., in that very Smṛiti), the agentship of actions in regard to the individual self is admitted, and it is stated as follows: "It being so (i.e., the individual self being the agent under the control of the Supreme Self), he who sees the individual self alone as the agent of actions, he is perverse, owing to his intellect being unrefined" (B.G. XVIII. 16). There is the passage: "For doing work there are required the substratum (i.e., the body), and so also, the agent, the various kinds of auxiliary instruments and the various kinds of activities, and as the fifth (requirement), Providence" (B.G. XVIII, 14). Here the agentship of actions desiderates the five elements beginning with the substratum (i.e., the body) and ending with Providence; it being so, he who perceives the individual self alone as the agent of actions, he does not see; this is the meaning, 1008
-
-> **Note 1008:** Rāmānuja here shows that the texts quoted above do not support the Sāṅkhya. Five causes for every action are listed in B.G. (XVIII. 14), and one of them is the self. (The various kinds of activities mentioned there are explained as those of the five vital airs.) The guṇas are described as agents, because, in the state of saṁsāra, the self acts only as influenced by them. The positive fact is that all actions are impelled by the contact of the self with the guṇas, and the negative fact is that no actions arise from the essential nature of the self. But all this does not mean that the B.G. teaches that the self is not the agent.
-</details>
 </details>
 
 ## आत्मनः कर्तृत्वस्य श्रुत्युपदेशतो लाभः
@@ -924,9 +1008,19 @@ Therein alone (i.e., in that very Smṛiti), the agentship of actions in regard 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 34\. On account of taking and the declaration as to its moving about.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 34. Upādānādvihāropadeśāchcha (250)
+
+(The individual self is the agent of actions) because of (its doing) the act of seizing (as taught), and because also the act of sporting is taught (in relation to it).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -937,13 +1031,6 @@ Therein alone (i.e., in that very Smṛiti), the agentship of actions in regard 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 उपादानाद् विहारोपदेशाच् च ॥ 2-3-34 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 34. Upādānādvihāropadeśāchcha (250)
-
-(The individual self is the agent of actions) because of (its doing) the act of seizing (as taught), and because also the act of sporting is taught (in relation to it).
 </details>
 </details>
 
@@ -959,11 +1046,26 @@ Sūtra 34. Upādānādvihāropadeśāchcha (250)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text beginning 'And as a great king,' &c., declares that 'the Self taking the pranas moves about in its own body,
 
 according to its pleasure' (Br̥. Up. II, 1, 18), i.e. it teaches that the Self is active in taking to itself the prāṇas and moving about in the body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After introducing the subject matter of the context in the passage" He (i.e., the individual self in the dreaming state), just as a great king (seizes enjoyable things in his kingdom and moves about freely in his kingdom) (Bṛih. Up. II. 1. 18)—the following passage is then given: "In this very manner he, after seizing these sense organs, moves in sport in his own body just as he pleases" (Ibid.); here agentship of the action of seizing the sense organs and of sporting with them is taught (in relation to the individual self), 1009
+
+> **Note 1009:** Sūtra 34 is split into two by Śaṅkara, the first being 'Vihāropadeśāt' and the second, 'Upādānāt'. The Bṛih. Up. text quoted by Rāmānuja shows that the self is declared to be the agent in actions other than killing.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" जैसे कि वह महाराज" ऐसा कहकर "यह आत्मा भी उसी प्रकार, समस्त प्राणों (इन्द्रियों) को ग्रहण करके, अपने शरीर में यथेच्छ विहार करता है" इत्यादि में प्राणों के ग्रहण और विचरण में आत्मा की कर्तृता का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -985,18 +1087,6 @@ according to its pleasure' (Br̥. Up. II, 1, 18), i.e. it teaches that the Self 
 **गृहीत्वा** इत्य् उपादानम् उक्तं, **"परिवर्त्तते"** इति विहार उक्तः,  
 इन्द्रिय-प्रेरणे शरीर-प्रेरणे च कर्तृत्वम् उक्तम् इत्य् अर्थः ॥ 34 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After introducing the subject matter of the context in the passage" He (i.e., the individual self in the dreaming state), just as a great king (seizes enjoyable things in his kingdom and moves about freely in his kingdom) (Bṛih. Up. II. 1. 18)—the following passage is then given: "In this very manner he, after seizing these sense organs, moves in sport in his own body just as he pleases" (Ibid.); here agentship of the action of seizing the sense organs and of sporting with them is taught (in relation to the individual self), 1009
-
-> **Note 1009:** Sūtra 34 is split into two by Śaṅkara, the first being 'Vihāropadeśāt' and the second, 'Upādānāt'. The Bṛih. Up. text quoted by Rāmānuja shows that the self is declared to be the agent in actions other than killing.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" जैसे कि वह महाराज" ऐसा कहकर "यह आत्मा भी उसी प्रकार, समस्त प्राणों (इन्द्रियों) को ग्रहण करके, अपने शरीर में यथेच्छ विहार करता है" इत्यादि में प्राणों के ग्रहण और विचरण में आत्मा की कर्तृता का उपदेश दिया गया है।
-</details>
 </details>
 
 ## आत्मनः कर्तृत्वव्यपदेशः लौकिक-वैदिकीषु क्रियासु
@@ -1008,9 +1098,19 @@ After introducing the subject matter of the context in the passage" He (i.e., th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 35\. And on account of the designation (of the Self as the agent) in actions. If not so, there would be change of grammatical expression.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 35. Vyapadeśāchcha kriyāyāṁ na chennirdeśaviparyayaḥ (251)
+
+In relation to actions (the individual self is the agent), because it is so taught; if it were not so, then there would have been a change in the grammatical case (of the word denoting 'knowledge' in the context).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1021,13 +1121,6 @@ After introducing the subject matter of the context in the passage" He (i.e., th
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 व्यपदेशाच् च क्रियायां न चेन् निर्देश-विपर्ययः ॥ 2-3-35 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 35. Vyapadeśāchcha kriyāyāṁ na chennirdeśaviparyayaḥ (251)
-
-In relation to actions (the individual self is the agent), because it is so taught; if it were not so, then there would have been a change in the grammatical case (of the word denoting 'knowledge' in the context).
 </details>
 </details>
 
@@ -1041,9 +1134,22 @@ In relation to actions (the individual self is the agent), because it is so taug
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because in the text 'Knowledge performs the sacrifice, it performs all works' (Taitt. Up. II, 5) the Self is designated as the agent in all worldly and Vedic works, for this reason also the Self must be held to be an agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It (namely, the individual self) is the agent of actions, because its agentship in regard to both worldly and Vedic actions is taught in the following passage :-"The vijñāna performs the sacrifice and it also performs religious works" (Taitt. Up. II. 5. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"विज्ञान यज्ञ और कर्मों का संपादन करता है" इत्यादि में लौकिक वैदिक क्रियाओं में जीवात्मा का कर्तृत्व स्पष्ट बतलाया गया है, इसलिए उसी का कर्तृत्व निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1061,16 +1167,6 @@ Because in the text 'Knowledge performs the sacrifice, it performs all works' (T
 ॥ व्यपदेशाच् च क्रियायां न चेन् निर्देश-विपर्ययः ॥  
 **"यज्ञं तनुते कर्माणि तनुते"** इति लौकिक-वैदिक-क्रिया-कर्तृत्वम् उक्तं ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It (namely, the individual self) is the agent of actions, because its agentship in regard to both worldly and Vedic actions is taught in the following passage :-"The vijñāna performs the sacrifice and it also performs religious works" (Taitt. Up. II. 5. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"विज्ञान यज्ञ और कर्मों का संपादन करता है" इत्यादि में लौकिक वैदिक क्रियाओं में जीवात्मा का कर्तृत्व स्पष्ट बतलाया गया है, इसलिए उसी का कर्तृत्व निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1080,17 +1176,14 @@ It (namely, the individual self) is the agent of actions, because its agentship 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And should it be said that the word 'knowledge' in that text denotes not the Self,
 </details>
 
-<details><summary>मूलम्</summary>
-
-विज्ञानशब्देन नात्मनो व्यपदेशः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may be held that it is not the individual self that is denoted by the word 'vijñāna here, but that it is the internal organ of intellect that is denoted by it.
 </details>
@@ -1098,6 +1191,12 @@ It may be held that it is not the individual self that is denoted by the word 'v
 <details><summary>ललित-कृष्णः</summary>
 
 यदि कहो कि विज्ञान शब्द से आत्मा का व्यपदेश नहीं है अपितु अंतःकरण की अंग रूप बुद्धि का व्यपदेश है। यदि इन्द्रियों का व्यपदेश मान लेगे तो कथन का तात्पर्य ही विपरीत हो जायेगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विज्ञानशब्देन नात्मनो व्यपदेशः;
 </details>
 </details>
 
@@ -1110,9 +1209,22 @@ It may be held that it is not the individual self that is denoted by the word 'v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but the internal organ or buddhi, we point out that in that case there would be a change of grammatical expression, that is to say, as the buddhi is the instrument of action, the text would exhibit the instrumental case instead of the nominative case 'by knowledge, and so on' (vijñānena instead of vijñānam).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If so, there would be a change in the grammatical case of the word 'vijñānā'; because intellect is an auxiliary instrument of knowledge and therefore its denotation would have to be through the instrumental case by 'vijñānena' (i.e., 'by means of the vijñāna”).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि विज्ञान शब्द से बुद्धि अर्थ सापेक्ष होता तो "विज्ञान" के स्थान पर "विज्ञानेन " ऐसा करण विभक्ति का निर्देश किया गया होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1131,16 +1243,6 @@ but the internal organ or buddhi, we point out that in that case there would be 
 
 **विज्ञानेन** इति - तत्राप्य् उपचरितत्वे सति स एव दोष इति भावः ॥ 35 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If so, there would be a change in the grammatical case of the word 'vijñānā'; because intellect is an auxiliary instrument of knowledge and therefore its denotation would have to be through the instrumental case by 'vijñānena' (i.e., 'by means of the vijñāna”).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि विज्ञान शब्द से बुद्धि अर्थ सापेक्ष होता तो "विज्ञान" के स्थान पर "विज्ञानेन " ऐसा करण विभक्ति का निर्देश किया गया होता।
-</details>
 </details>
 
 ## आत्मनः कर्तृत्वानभ्युपगमे दोषप्रदर्शनम्
@@ -1152,9 +1254,19 @@ If so, there would be a change in the grammatical case of the word 'vijñānā';
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 36\. (There would be) absence of definite rule, as in the case of consciousness.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 36. Upalabdhivadaniyamaḥ (252)
+
+There would be no restriction (in regard to being the enjoyer), just as in the case of perception.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1166,13 +1278,6 @@ If so, there would be a change in the grammatical case of the word 'vijñānā';
 
 उपलब्धिवद् अनियमः ॥ 2-3-36 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 36. Upalabdhivadaniyamaḥ (252)
-
-There would be no restriction (in regard to being the enjoyer), just as in the case of perception.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1182,9 +1287,22 @@ There would be no restriction (in regard to being the enjoyer), just as in the c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtra points out a difficulty which arises on the view of the Self not being an agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The errors that would arise, if the individual self were not taken to be the agent of actions, are stated here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मा को कर्ता न मानने से दोष बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1197,16 +1315,6 @@ The Sūtra points out a difficulty which arises on the view of the Self not bein
 आत्मनो ऽकर्तृत्वे दोष उच्यते ।  
 ... ... अन्तः-करणादीनाम् अपि नियमो नोपपद्यते; यद्-आयत्ता व्यवस्था स्यात् ॥ 36 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The errors that would arise, if the individual self were not taken to be the agent of actions, are stated here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मा को कर्ता न मानने से दोष बतलाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1216,17 +1324,14 @@ The errors that would arise, if the individual self were not taken to be the age
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Sūtra 32 has declared that if the Self were all-pervading it would follow that there would be no definite determination with regard to consciousness.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथाऽऽत्मनो विभुत्वे नित्योपलब्ध्यनुपलब्धिप्रसङ्ग इत्यादिनोपलब्धेरनियम उक्तः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as, if the individual self were admitted to be all-pervading, the absence of restriction has been pointed out under the aphorism beginning with-"It will lead to eternal perception or eternal non-perception......"
 </details>
@@ -1234,6 +1339,12 @@ Just as, if the individual self were admitted to be all-pervading, the absence o
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि -- आत्मां की विभुता मानने से "नित्य उपलब्धि और अनुपलब्धि की समस्या उपस्थित होती है" इत्यादि वाक्य से उपलब्धि की अनियमितता कही गई, वैसे ही - आत्मा का अकर्तृत्व और प्रकृति का कर्तृत्व मानने से, सर्व सुलभ प्रकृति के सारे कर्म, सभी के लिए, भोग के साधन हो जावेंगे भोग की विषमता का कोई नियम ही न रह जायेगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथाऽऽत्मनो विभुत्वे नित्योपलब्ध्यनुपलब्धिप्रसङ्ग इत्यादिनोपलब्धेरनियम उक्तः;
 </details>
 </details>
 
@@ -1245,19 +1356,22 @@ Just as, if the individual self were admitted to be all-pervading, the absence o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly, if the Self were not an agent but all activity belonged to Prakr̥ti it would follow that as Prakr̥ti is a common possession of all souls, all actions would result in enjoyment (experience) on the part of all souls,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Ved. Sūt. II. 3. 32) similarly, if the individual self is not the agent of actions and if the prakṛiti were the agent of actions, then, inasmuch as it (i.e., the prakṛiti) is common to all individual selves, all actions would be for the enjoyment of all, or they would not be for the enjoyment of any one individual self.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद्वदात्मनोऽकर्तृत्वे प्रकृतेश्च कर्तृत्वे तस्यास्सर्वपुरुषसाधारणत्वात् सर्वाणि कर्माणि सर्वेषां भोगाय स्युः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Ved. Sūt. II. 3. 32) similarly, if the individual self is not the agent of actions and if the prakṛiti were the agent of actions, then, inasmuch as it (i.e., the prakṛiti) is common to all individual selves, all actions would be for the enjoyment of all, or they would not be for the enjoyment of any one individual self.
 </details>
 </details>
 
@@ -1268,9 +1382,12 @@ Similarly, if the Self were not an agent but all activity belonged to Prakr̥ti 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or else on the part of none;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1286,9 +1403,12 @@ or else on the part of none;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for as each Self is held to be omnipresent, they are all of them in equal proximity to all parts of the Pradhāna.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1304,9 +1424,24 @@ for as each Self is held to be omnipresent, they are all of them in equal proxim
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the same reason it could not be maintained that the distribution of results between the different souls depends on the different internal organs which are joined to the souls;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Through admitting that the ir dividual selves are all-pervading, their places of residence are also admitted as not characterised by any distinction. For this very reason, the restriction also in regard to the internal organs etc. (so that each self has a different organ) does not appropriately come to pass, whereby there may be a fixed arrangement (in regard to the activities of those organs and the enjoyment of results by the selves), 1010
+
+> **Note 1010:** The argument here is similar to that under Sūtra 32. The prakṛiti must be deemed to be the cause both of the enjoyment or the absence of enjoyment of the selves, because there is no other cause. If it is said that the cause is nnot of the prakṛiti which is in contact with all the selves but one of its evolutes, the internal organ, which varies from self to self, the reply is given that all selves should be in contact with all the internal organs.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्माओं को विभु मानने से, आत्माओं का प्रकृति सानिध्य भी, समान हो जायेगा, इस प्रकार अंतः करणों के नियमों की भी कोई विशेषता न रह जायेगी, जिससे कि - कर्म भोग की विलक्षणता घटित होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1325,18 +1460,6 @@ For the same reason it could not be maintained that the distribution of results 
 **उपलब्धिवद् अनियमः** ॥  
 यो यद्-अन्तः-करणो यत् कर्म चक्रे, तद्-अन्तः-करणेनैव तेनानुभाव्यम् इत्य् अत्राह - **अत एव च** इति ॥ 36 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Through admitting that the ir dividual selves are all-pervading, their places of residence are also admitted as not characterised by any distinction. For this very reason, the restriction also in regard to the internal organs etc. (so that each self has a different organ) does not appropriately come to pass, whereby there may be a fixed arrangement (in regard to the activities of those organs and the enjoyment of results by the selves), 1010
-
-> **Note 1010:** The argument here is similar to that under Sūtra 32. The prakṛiti must be deemed to be the cause both of the enjoyment or the absence of enjoyment of the selves, because there is no other cause. If it is said that the cause is nnot of the prakṛiti which is in contact with all the selves but one of its evolutes, the internal organ, which varies from self to self, the reply is given that all selves should be in contact with all the internal organs.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्माओं को विभु मानने से, आत्माओं का प्रकृति सानिध्य भी, समान हो जायेगा, इस प्रकार अंतः करणों के नियमों की भी कोई विशेषता न रह जायेगी, जिससे कि - कर्म भोग की विलक्षणता घटित होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1346,9 +1469,12 @@ Through admitting that the ir dividual selves are all-pervading, their places of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for if the souls are omnipresent, no soul will be exclusively connected with any particular internal organ.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1366,9 +1492,19 @@ for if the souls are omnipresent, no soul will be exclusively connected with any
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 37\. On account of the inversion of power.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 37. Śaktiviparyayāt (253)
+
+Because (in relation to the self) there would be the loss of power (to enjoy).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1380,13 +1516,6 @@ for if the souls are omnipresent, no soul will be exclusively connected with any
 
 शक्ति-विपर्ययात् ॥ 2-3-37 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 37. Śaktiviparyayāt (253)
-
-Because (in relation to the self) there would be the loss of power (to enjoy).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1397,11 +1526,24 @@ Because (in relation to the self) there would be the loss of power (to enjoy).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the internal organ were the agent, then – since it is
 
 impossible that a being other than the agent should be the enjoyer of the fruit of the action – the power of enjoyment also would belong to the internal organ, and would consequently have to be denied of the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the intellect (which is material) were accepted as the agent (of actions), then another agent cannot appropriately be the enjoyer; and therefore the power of being the enjoyer would belong to that (intellect) itself; and consequently, the power of being the enjoyer would be lost to the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बुद्धि का कर्तृत्व मानने से; कर्ता से भोक्तृता को भिन्न नही किया जा सकता, इसलिए भोक्तृता भी, बुद्धि की ही माननी पड़ेगी इस प्रकार आत्मा की भोक्तृत्व शक्ति समाप्त हो जायेगी तथा बुद्धि की भोक्तृता निश्चित होने से, आत्मा के अस्तित्व के प्रमाणों का ही अभाव हो जायेगा।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1413,16 +1555,6 @@ impossible that a being other than the agent should be the enjoyer of the fruit 
 
 बुद्धेः कर्तृत्वे कर्तुर् अन्यस्य भोक्तृत्वानुपपत्तेः ... .... पुरुषो ऽस्ति भोक्तृ-भावात् इति हि तेषाम् अभ्युपगमः ॥ 37 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the intellect (which is material) were accepted as the agent (of actions), then another agent cannot appropriately be the enjoyer; and therefore the power of being the enjoyer would belong to that (intellect) itself; and consequently, the power of being the enjoyer would be lost to the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बुद्धि का कर्तृत्व मानने से; कर्ता से भोक्तृता को भिन्न नही किया जा सकता, इसलिए भोक्तृता भी, बुद्धि की ही माननी पड़ेगी इस प्रकार आत्मा की भोक्तृत्व शक्ति समाप्त हो जायेगी तथा बुद्धि की भोक्तृता निश्चित होने से, आत्मा के अस्तित्व के प्रमाणों का ही अभाव हो जायेगा।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1432,9 +1564,17 @@ If the intellect (which is material) were accepted as the agent (of actions), th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if this were so, there would be no longer any proof for the existence of the Self;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the reason that the power of being the enjoyer belongs as an attainment solely to the intellect, there would be no means of knowledge to prove the true existence of the individual self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1446,11 +1586,6 @@ But if this were so, there would be no longer any proof for the existence of the
 
 **शक्ति-विपर्ययात्** ॥ ततः किम् इत्य् अत्राह - **भोक्तृत्वं च** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the reason that the power of being the enjoyer belongs as an attainment solely to the intellect, there would be no means of knowledge to prove the true existence of the individual self.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1460,9 +1595,22 @@ For the reason that the power of being the enjoyer belongs as an attainment sole
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for they expressly teach that 'the person (i.e. the soul) exists, on account of the fact of enjoyment.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the accepted conclusion of those (who uphold the intellect as the agent of actions) is given thus:-"The puruṣha (or the individual self) exists because there must be an experiencing subject" (S. Kār. 17).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भोक्तृभाव से ही वह पुरुष है" यह वाक्य भी फिर बुद्धि परक ही माना जायेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1479,16 +1627,6 @@ for they expressly teach that 'the person (i.e. the soul) exists, on account of 
 
 कथं प्रमाणाभाव इत्य् अत्राह - **पुरुषो ऽस्ति** इति ॥ 37 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the accepted conclusion of those (who uphold the intellect as the agent of actions) is given thus:-"The puruṣha (or the individual self) exists because there must be an experiencing subject" (S. Kār. 17).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भोक्तृभाव से ही वह पुरुष है" यह वाक्य भी फिर बुद्धि परक ही माना जायेगा।
-</details>
 </details>
 
 ## प्रकृतौ, प्रकृत्यन्यथाख्यातिरूपसमाध्यनुपपत्तिः
@@ -1500,9 +1638,19 @@ Indeed, the accepted conclusion of those (who uphold the intellect as the agent 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 38\. And on account of the absence of samādhi.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 38. Samādhyabhāvāchcha (254)
+
+Because also there can be no concentrated meditation (on the part of the intellect).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1514,13 +1662,6 @@ Indeed, the accepted conclusion of those (who uphold the intellect as the agent 
 
 समाध्य-भावाच् च ॥ 2-3-38 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 38. Samādhyabhāvāchcha (254)
-
-Because also there can be no concentrated meditation (on the part of the intellect).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1530,9 +1671,22 @@ Because also there can be no concentrated meditation (on the part of the intelle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the internal organ were the agent, it would be such even in that final state of meditation, called samādhi, which is the instrument of Release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the intellect were accepted as the agent of actions, then it itself would be the agent even in respect of the action of concentrated meditation which forms the means of attaining salvation. And that concentrated meditation is of this nature: 'I (the meditator) am different from the prakṛiti'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बुद्धि की कता होने से, मोक्ष की साधनिका समाधि क्रिया भी बुद्धि की ही होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1544,16 +1698,6 @@ If the internal organ were the agent, it would be such even in that final state 
 
 बुद्धेः कर्तृत्वे मोक्ष-साधन-भूत-समाधाव् अपि ... .... प्रकृतिः समाधातुम् अलम् । अतो ऽप्य् आत्मैव कर्ता ॥ 38 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the intellect were accepted as the agent of actions, then it itself would be the agent even in respect of the action of concentrated meditation which forms the means of attaining salvation. And that concentrated meditation is of this nature: 'I (the meditator) am different from the prakṛiti'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बुद्धि की कता होने से, मोक्ष की साधनिका समाधि क्रिया भी बुद्धि की ही होगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1564,9 +1708,22 @@ If the intellect were accepted as the agent of actions, then it itself would be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But that state consists therein that the meditating being realises its difference from Prakr̥ti, and this is a conception which Prakr̥ti itself (of which the internal organ is only a modification) cannot form.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The prakṛiti is incapable of concentrating so as to say: 'I am different from the prakṛiti'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समाधि अवस्था क्रिया में "मैं प्रकृति से भिन्न हूं” ऐसी अनुभूति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1585,16 +1742,6 @@ But that state consists therein that the meditating being realises its differenc
 **समाध्य-भावाच् च** ॥  
 अचेतनत्वाद् अपि प्रकृतेः समाधिर् नोपपद्यते, प्रकृतेर् अन्यो ऽस्मीत्य्-एवं-रूपत्वाच् च नोपपद्यत इत्य् अर्थः ॥ * ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The prakṛiti is incapable of concentrating so as to say: 'I am different from the prakṛiti'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समाधि अवस्था क्रिया में "मैं प्रकृति से भिन्न हूं” ऐसी अनुभूति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1604,17 +1751,14 @@ The prakṛiti is incapable of concentrating so as to say: 'I am different from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self alone, therefore, is the agent.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽप्यात्मैव कर्ता॥३८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Hence it is the self who is the agent. 1011
 
@@ -1629,6 +1773,12 @@ It may, however, be said that if the agentship of actions be accepted in relatio
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतोऽप्यात्मैव कर्ता॥३८॥
+</details>
+</details>
+
 ## आत्मनः कर्तृत्वे, तस्मिंस्तस्यानुपरतिशङ्का-तत्परिहारौ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1639,9 +1789,22 @@ It may, however, be said that if the agentship of actions be accepted in relatio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this would imply that the activity of the Self is never at rest! Of this difficulty the next Sūtra disposes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this objection, he (i.e., Sūtrakāra) gives the answer as follows:-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मा का कर्तृत्व स्वीकारने से, आत्मा की कर्तृता कभी समाप्त ही न होगी ? इस शंका का समाधान करते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1653,16 +1816,6 @@ But this would imply that the activity of the Self is never at rest! Of this dif
 
 अनन्तर-सूत्र-शङ्काम् आह - **नन्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this objection, he (i.e., Sūtrakāra) gives the answer as follows:-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मा का कर्तृत्व स्वीकारने से, आत्मा की कर्तृता कभी समाप्त ही न होगी ? इस शंका का समाधान करते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1672,9 +1825,19 @@ To this objection, he (i.e., Sūtrakāra) gives the answer as follows:-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 39\. And as the carpenter, in both ways.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sūtra 39. Yathā cha takṣhobhayathā (255)
+
+There will be both (cessation and non-cessation of being the agent), as is the case with a carpenter (only in case the self is the agent).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1733,13 +1896,6 @@ To this objection, he (i.e., Sūtrakāra) gives the answer as follows:-
 ते चास्य सूत्रस्य कर्तृत्वाकर्तृत्व-वचनानां विषय-व्यवस्थापनार्थत्वम् आहुः ।  
 ततो ऽपि कर्तृत्वानुपरति-प्रसङ्ग-परिहारार्थत्वं युक्तं, तस्य परिहरणीयत्वात्, कर्तृत्व-निषेध-वचनानां विषय-विभागस्याद्य-सूत्रे ऽभिप्रेतत्वात् — अन्यथा "शास्त्र-फलं प्रयोक्तरि" इति सिद्धे कर्तृ-भावे "कर्त्ता शास्त्रार्थ-वत्त्वात्" इति सूत्र-वैयर्थ्य-प्रसङ्गात् — तक्ष-दृष्टान्तेन "प्रकृतेः क्रियमाणानि" इत्यादि-वचनस्य दुष्परिहरतया तत्-परिहारस्याभिप्रायिकत्वस्याभ्युपेयत्वात्, अनुपरति-प्रसङ्ग-परिहार-परत्वे ऽप्य् अस्मिन् सूत्रे विषय-विभागस्यार्थ-सिद्धत्व-वर्णनोपपत्तेश् च ॥ 39 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sūtra 39. Yathā cha takṣhobhayathā (255)
-
-There will be both (cessation and non-cessation of being the agent), as is the case with a carpenter (only in case the self is the agent).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1751,9 +1907,22 @@ There will be both (cessation and non-cessation of being the agent), as is the c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self, although always provided with the instruments of action, such as the organ of speech, and so on, acts when it wishes to do so, and does not act when it does not wish to do so. Just as a carpenter, although having his axe and other implements ready at hand, works or does not work just as he pleases.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although the individual self is furnished with speech and other auxiliary instruments, he does actions (only) when he desires, but whenever he does not desire, he does not then do actions. For instance, a carpenter, although he is possessed of axes and other auxiliary instruments, does actions or does not do actions, just as it suits his desires.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वागादि इंद्रियों वाला जीवात्मा, जब इच्छा होती है, तभी कार्य करता है, जब नहीं होती तब नहीं करता, जैसे कि बढ़ई, वसूला हथौड़े आदि साधनों से अपनी इच्छानुसार ही कार्य करता है और अनिच्छा होने पर नहीं करता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1765,16 +1934,6 @@ The Self, although always provided with the instruments of action, such as the o
 
 वाग्-आदि-करण-संपन्नो ऽप्य् आत्मा ... ... भोग-वाञ्छादि-नियम-कारणाभावात् सर्वदा कर्तृत्वम् एव स्यात् ॥ 39 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although the individual self is furnished with speech and other auxiliary instruments, he does actions (only) when he desires, but whenever he does not desire, he does not then do actions. For instance, a carpenter, although he is possessed of axes and other auxiliary instruments, does actions or does not do actions, just as it suits his desires.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वागादि इंद्रियों वाला जीवात्मा, जब इच्छा होती है, तभी कार्य करता है, जब नहीं होती तब नहीं करता, जैसे कि बढ़ई, वसूला हथौड़े आदि साधनों से अपनी इच्छानुसार ही कार्य करता है और अनिच्छा होने पर नहीं करता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1784,22 +1943,14 @@ Although the individual self is furnished with speech and other auxiliary instru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the internal organ, on the contrary, were essentially active, it would constantly be acting, since as a non-intelligent being it could not be influenced by particular reasons for action, such as the desire for enjoyment.
 </details>
 
-<details><summary>मूलम्</summary>
-
-बुद्धेस्त्वचेतनायाः कर्तृत्वे तस्याः भोगवाञ्छादिनियमकारणाभावात्सर्वदा कर्तृत्वमेव स्यात्॥२९॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**यथा च तक्षोभयथा** । त्वद्-उक्तो दोषस् त्वन्-मते एवेत्याह - **बुद्धेस् तु** इति ॥ 39 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If, however, the intellect, which is material, is taken to be the agent of actions, then, inasmuch as there is no cause that restricts its desire to enjoy etc., there will be agentship of actions to it at all times. 1012
 
@@ -1812,6 +1963,17 @@ If, however, the intellect, which is material, is taken to be the agent of actio
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+बुद्धेस्त्वचेतनायाः कर्तृत्वे तस्याः भोगवाञ्छादिनियमकारणाभावात्सर्वदा कर्तृत्वमेव स्यात्॥२९॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**यथा च तक्षोभयथा** । त्वद्-उक्तो दोषस् त्वन्-मते एवेत्याह - **बुद्धेस् तु** इति ॥ 39 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरकमीमांसाभाष्ये कर्त्रधिकरणम्॥ ५॥**
@@ -1819,9 +1981,12 @@ If, however, the intellect, which is material, is taken to be the agent of actio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the agent.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

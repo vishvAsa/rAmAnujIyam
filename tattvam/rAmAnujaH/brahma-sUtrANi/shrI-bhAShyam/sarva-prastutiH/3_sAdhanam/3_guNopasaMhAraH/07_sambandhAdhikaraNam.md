@@ -19,22 +19,14 @@ title = "०७ सम्बन्धाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 20\. On account of connexion, thus elsewhere also.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३७४. सम्बन्धादेवमन्यत्रापि ॥ ३–३–२० ॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-सम्बन्धाद् एवम् अन्यत्रापि ॥ ३-३-२० ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA VII: SAMBANDHĀDHIKARAṆA**
 
@@ -46,6 +38,17 @@ Through association (with the same object of worship) (there is oneness of the v
 <details><summary>ललित-कृष्णः</summary>
 
 **७. सम्बन्धाधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**३७४. सम्बन्धादेवमन्यत्रापि ॥ ३–३–२० ॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+सम्बन्धाद् एवम् अन्यत्रापि ॥ ३-३-२० ॥
 </details>
 </details>
 
@@ -66,9 +69,22 @@ Through association (with the same object of worship) (there is oneness of the v
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the Br̥had-āraṇyaka (V, 5) it is said that Brahman is to be meditated upon as abiding within the orb of the sun and within the right eye; and then the text mentions two secret names of Brahman--_aham_ and _ahar_.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Bṛihadāraṇyaka, it is declared as follows. The context begins with the statement, "Truth is great" (Bṛih. Up. V. 4. 2), and begins (the further passage) with the statement: "He who is the Truth, He who is that Person in that orb of the sun, and He who is seen in the right eye......" (Ibid. V. 5. 1); it is then stated that in the orb of the sun and in the right eye the Brahman, who is the Truth, is to be worshipped as having the mystic syllables, 'bhūḥ', 'bhuvaḥ' and 'suvar', for His body; then, in the statements, "His secret name is 'Ahar' and it is connected with the gods," and "His secret name is 'Aham', and it is connected with the self" (Ibid. V. 5. 2-3), two upanishads, that is, two secret names, are declared in the scripture as being subordinate to the object of worship.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+बृहदारण्यक में "सत्यं ब्रह्म" इत्यादि उपक्रम करके "जो यह सत्य है वही प्रसिद्ध आदित्य है जो कि आदित्य मंडल और नेत्र में स्थित पुरुष है" इत्यादि में आदित्य मंडल और नेत्रों में, सत्यब्रह्म की व्याहृति को शरीर विशिष्ट रूप से उपास्य बतलाकर—"उसका उपनिषद् में अहः ऐसा अधिदैवत नाम है", "उसका उपनिषद् में अहम् ऐसा अध्यात्म नाम है" इन दो रहस्यमयी उपनिषदों को, उपर्युक्त उपासना के अंगरूप में वर्णन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -85,16 +101,6 @@ In the Br̥had-āraṇyaka (V, 5) it is said that Brahman is to be meditated upo
 एवं-शब्देन सङ्गतिः स्फुटा ।  
 उपनिषत्-शब्द-व्याख्यानं **रहस्य-नामनी** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Bṛihadāraṇyaka, it is declared as follows. The context begins with the statement, "Truth is great" (Bṛih. Up. V. 4. 2), and begins (the further passage) with the statement: "He who is the Truth, He who is that Person in that orb of the sun, and He who is seen in the right eye......" (Ibid. V. 5. 1); it is then stated that in the orb of the sun and in the right eye the Brahman, who is the Truth, is to be worshipped as having the mystic syllables, 'bhūḥ', 'bhuvaḥ' and 'suvar', for His body; then, in the statements, "His secret name is 'Ahar' and it is connected with the gods," and "His secret name is 'Aham', and it is connected with the self" (Ibid. V. 5. 2-3), two upanishads, that is, two secret names, are declared in the scripture as being subordinate to the object of worship.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-बृहदारण्यक में "सत्यं ब्रह्म" इत्यादि उपक्रम करके "जो यह सत्य है वही प्रसिद्ध आदित्य है जो कि आदित्य मंडल और नेत्र में स्थित पुरुष है" इत्यादि में आदित्य मंडल और नेत्रों में, सत्यब्रह्म की व्याहृति को शरीर विशिष्ट रूप से उपास्य बतलाकर—"उसका उपनिषद् में अहः ऐसा अधिदैवत नाम है", "उसका उपनिषद् में अहम् ऐसा अध्यात्म नाम है" इन दो रहस्यमयी उपनिषदों को, उपर्युक्त उपासना के अंगरूप में वर्णन किया गया है।
-</details>
 </details>
 
 ## विचारणीयविषये संशयः
@@ -107,12 +113,9 @@ In the Bṛihadāraṇyaka, it is declared as follows. The context begins with t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-ते किं यथाश्रुतस्थानविशेषनियतत्वेन व्यवस्थिते, उत उभयत्र उभे अनियमेनेति संशये
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here the doubt is raised whether these two names are fixed as restricted to the places with which they are declared to be associated, or whether both of them are not restricted to either of both these places.
 </details>
@@ -120,6 +123,12 @@ Here the doubt is raised whether these two names are fixed as restricted to the 
 <details><summary>ललित-कृष्णः</summary>
 
 इस पर संशय होता है कि उक्त दोनों नामों में जिनका जहाँ उल्लेख है, वहीं वह व्यवहार्य हैं, अथवा उनका कोई नियम नहीं है, दोनों जगह व्यवहार्य होते हैं?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ते किं यथाश्रुतस्थानविशेषनियतत्वेन व्यवस्थिते, उत उभयत्र उभे अनियमेनेति संशये
 </details>
 </details>
 
@@ -132,17 +141,14 @@ Here the doubt is raised whether these two names are fixed as restricted to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the Pūrvapakshin holds that both these names are to be comprehended in each of the two meditations
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत्यस्य, व्याहृतिशरीरस्यैवोपास्यस्य ब्रह्मणो द्वयोः स्थानयोस्सम्बन्धादुपास्यैक्येन रूपाभेदात् संयोगाद्यभेदाच्च विद्यैक्यादनियमेनेति प्राप्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It being so, the Brahman, who is the object of worship and has the mystic syllables for His body, is Himself associated with those two places, and therefore the object of worship is one, and hence there is no distinction of form; and also there is no distinction in regard to association with fruits etc.; hence there is oneness of the vidyās, and accordingly those two names are not restricted; this is so arrived at by reasoning.
 </details>
@@ -153,6 +159,12 @@ It being so, the Brahman, who is the object of worship and has the mystic syllab
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सत्यस्य, व्याहृतिशरीरस्यैवोपास्यस्य ब्रह्मणो द्वयोः स्थानयोस्सम्बन्धादुपास्यैक्येन रूपाभेदात् संयोगाद्यभेदाच्च विद्यैक्यादनियमेनेति प्राप्तम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् इदम् उच्यते – **सम्बन्धाद् एवम् अन्यत्रापी**ति ।
@@ -160,9 +172,22 @@ It being so, the Brahman, who is the object of worship and has the mystic syllab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'On account of connexion,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This very same thing is stated in the aphorism, "Through association (with the same object of worship) (there is oneness of the vidyās in the previous section); the same is the case elsewhere also (i.e., in regard to the Persons within the sun and the eye)" (Ved. Sūt. III. 3. 20).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर "संबन्धादेवमन्यत्रापि" सूत्र, पूर्वपक्ष के रूप में प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -182,16 +207,6 @@ It being so, the Brahman, who is the object of worship and has the mystic syllab
 स्थानस्योपास्यान्तर्-भावे स्थानैक्यम् अप्य् अभेद-हेतुर् इति व्याहृति-शरीरत्व-मात्रेण विद्यैक्यानवगमेन विद्या-भेदान् नाम्नोर् व्यवस्थितत्वम् इति ।  
 पूर्व-पक्षस्यानुत्सूत्रत्वम् आह — **तद् इदम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This very same thing is stated in the aphorism, "Through association (with the same object of worship) (there is oneness of the vidyās in the previous section); the same is the case elsewhere also (i.e., in regard to the Persons within the sun and the eye)" (Ved. Sūt. III. 3. 20).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर "संबन्धादेवमन्यत्रापि" सूत्र, पूर्वपक्ष के रूप में प्रस्तुत करते हैं।
-</details>
 </details>
 
 ## सूत्रवाक्यार्थविवरणम्
@@ -204,9 +219,22 @@ This very same thing is stated in the aphorism, "Through association (with the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. on account of the object of meditation, i.e. Brahman being one only, although connected with different abodes, it is 'thus elsewhere also,' i.e. the same conclusion which had been arrived at in the case of the Śāṇḍilya-vidyās, has to be accepted with regard to Brahman abiding in the sun and in the eye. The meditation is one only, and hence the two secret names apply to Brahman in both its abodes.--This view the next Sūtra negatives.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as He who is associated with the quality of being mind-made and other such qualities is one and is therefore the only object of worship, and so, there being no distinction of form, there is oneness of the vidyās, as also the transfer of qualities; similarly, elsewhere also, the Brahman, who is associated with the sun and the eye and who is the Truth, being one, there is oneness of the vidyās, and there is (mutual) transfer of both in both the places.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि मनोमयत्व आदि गुण विशिष्ट का, एक उपास्य होने से, रूप में अभेद तथा एक विद्या होने से गुणोपसंहार होता है। ऐसे ही भिन्न-भिन्न, नेत्र-आदित्य संबंधी ब्रह्म के एक होने से, एक विद्या निश्चित होती है। विद्या एक होने से दोनों नामों का दोनों जगह उपसंहार होगा, यह भी निश्चित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -223,16 +251,6 @@ i.e. on account of the object of meditation, i.e. Brahman being one only, althou
 
 सूत्रस्य वाक्यार्थम् आह — **यथे**ति ॥ २० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as He who is associated with the quality of being mind-made and other such qualities is one and is therefore the only object of worship, and so, there being no distinction of form, there is oneness of the vidyās, as also the transfer of qualities; similarly, elsewhere also, the Brahman, who is associated with the sun and the eye and who is the Truth, being one, there is oneness of the vidyās, and there is (mutual) transfer of both in both the places.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि मनोमयत्व आदि गुण विशिष्ट का, एक उपास्य होने से, रूप में अभेद तथा एक विद्या होने से गुणोपसंहार होता है। ऐसे ही भिन्न-भिन्न, नेत्र-आदित्य संबंधी ब्रह्म के एक होने से, एक विद्या निश्चित होती है। विद्या एक होने से दोनों नामों का दोनों जगह उपसंहार होगा, यह भी निश्चित है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -244,17 +262,9 @@ Just as He who is associated with the quality of being mind-made and other such 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-एवं प्राप्ते प्रचक्ष्महे –
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-सिद्धान्तः — **एवं प्राप्ते प्रचक्ष्महे** -
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, we reply as follows:—
 </details>
@@ -265,6 +275,17 @@ If it be so arrived at, we reply as follows:—
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं प्राप्ते प्रचक्ष्महे –
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+सिद्धान्तः — **एवं प्राप्ते प्रचक्ष्महे** -
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **३७५. न वा विशेषात् ॥ ३–३–२१ ॥**
@@ -272,9 +293,19 @@ If it be so arrived at, we reply as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 21\. Or not so, on account of difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 21. Na vā viśeshāt (375)**
+
+Indeed it is not so, because there is distinction.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -286,13 +317,6 @@ If it be so arrived at, we reply as follows:—
 
 **न वा विशेषात्** ॥ ३-३-२१ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 21. Na vā viśeshāt (375)**
-
-Indeed it is not so, because there is distinction.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -302,9 +326,22 @@ Indeed it is not so, because there is distinction.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is not so,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This, however, cannot be, namely, that there is the inclusion of those two (names in both the vidyās), owing to the oneness of the vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी बात नहीं है जैसा कि आप अनुमान कर रहे हैं कि—विद्या की एकता के आधार पर गुणोपसंहार होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -315,16 +352,6 @@ This is not so,
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **न वैतद् अस्ति — यद् विद्यैक्यात्** .... ... **उभयत्र हृदयाधारत्वेनोपास्यत्वात् । अतो व्यवस्थिते** ॥ २१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This, however, cannot be, namely, that there is the inclusion of those two (names in both the vidyās), owing to the oneness of the vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी बात नहीं है जैसा कि आप अनुमान कर रहे हैं कि—विद्या की एकता के आधार पर गुणोपसंहार होगा।
 </details>
 </details>
 
@@ -348,14 +375,17 @@ This, however, cannot be, namely, that there is the inclusion of those two (name
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because there is distinction," that is, because there is distinction in the form of the object of worship.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 विशेषात् – उपास्यरूपविशेषात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because there is distinction," that is, because there is distinction in the form of the object of worship.
 </details>
 </details>
 
@@ -366,12 +396,9 @@ Why? "Because there is distinction," that is, because there is distinction in th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-ब्रह्मण एकत्वेऽप्येकत्रादित्यमण्डलस्थतया उपास्यत्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Although the Brahman is one, in the one place He is to be worshipped as seated in the orb of the sun;
 </details>
@@ -382,6 +409,12 @@ Although the Brahman is one, in the one place He is to be worshipped as seated i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ब्रह्मण एकत्वेऽप्येकत्रादित्यमण्डलस्थतया उपास्यत्वम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इतरत्राक्ष्याधारतयोपास्यत्वम् इति स्थान-सम्बन्धित्व-भेदेन रूप-भेदाद् विद्या-भेदः ।
@@ -389,17 +422,14 @@ Although the Brahman is one, in the one place He is to be worshipped as seated i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for as Brahman is to be meditated upon in two different abodes, the meditations are separate.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतरत्राक्ष्याधारतयोपास्यत्वमिति स्थानसम्बन्धित्वभेदेन रूपभेदाद्विद्याभेदः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 in the other place, He is to be worshipped as under the support of the eye: thus, through the distinction of being related to (different) places, there is distinction of form, and hence there is distinction of vidyās.
 </details>
@@ -407,6 +437,12 @@ in the other place, He is to be worshipped as under the support of the eye: thus
 <details><summary>ललित-कृष्णः</summary>
 
 दूसरी जगह नेत्रों में। इस प्रकार स्थान भेद से रूप भेद और विद्याभेद है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतरत्राक्ष्याधारतयोपास्यत्वमिति स्थानसम्बन्धित्वभेदेन रूपभेदाद्विद्याभेदः ।
 </details>
 </details>
 
@@ -418,17 +454,14 @@ in the other place, He is to be worshipped as under the support of the eye: thus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In both the Śāṇḍilya-vidyās, on the other hand, Brahman is to be meditated upon as abiding within the heart.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैवं शाण्डिल्यविद्यायाः उपास्यस्थानं भिद्यते, उभयत्र हृदयाधारत्वेनोपास्यत्वात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The place of the object of worship of the Śāṇḍilya-vidyā does not differ in this way; because in both the places He is the object of worship as under the support of the heart.
 </details>
@@ -439,12 +472,31 @@ The place of the object of worship of the Śāṇḍilya-vidyā does not differ 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नैवं शाण्डिल्यविद्यायाः उपास्यस्थानं भिद्यते, उभयत्र हृदयाधारत्वेनोपास्यत्वात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो व्यवस्थिते इति ॥२१॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, those two (names) are fixed to their respective places.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए जो नाम जहाँ व्यवस्थित हैं, वहीं उसका व्यवहार होगा।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -455,16 +507,6 @@ The place of the object of worship of the Śāṇḍilya-vidyā does not differ 
 
 ॥ **न वा विशेषात्** ॥ २१ ॥  
 **अतो व्यवस्थिते** इति — नाम्नी इत्य् अर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, those two (names) are fixed to their respective places.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए जो नाम जहाँ व्यवस्थित हैं, वहीं उसका व्यवहार होगा।
 </details>
 </details>
 
@@ -477,9 +519,19 @@ Therefore, those two (names) are fixed to their respective places.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 22\. The text also declares this.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 22. Darśayati cha (376)**
+
+The scripture also declares to the same effect.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -490,13 +542,6 @@ Therefore, those two (names) are fixed to their respective places.
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 दर्शयति च ॥ ३-३-२२ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 22. Darśayati cha (376)**
-
-The scripture also declares to the same effect.
 </details>
 </details>
 
@@ -511,9 +556,22 @@ The scripture also declares to the same effect.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the qualities of that which abides within the sun and that which abides in the eye are not to be combined, the text itself moreover shows by specially stating that the characteristics of the one are those of the other.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scripture also declares that there should be no unrestricted use of the qualities appertaining to That which has eye as the support and That which has the sun as the support. Thus, through the passage beginning with, "That is the form of that same Being (in the eye), whichever is the form (in the sun) of this Being" (Chhānd. Up. I. 7. 5), there is the extended application through transfer of form etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह अक्षिपुरुष उसी रूप का है, जो पूर्ववर्त्ती आदित्यपुरुष का रूप था" इत्यादि में रूपादि के अतिदेश द्वारा श्रुति भी नेत्राधार और आदित्याधार में गुणों का अनुपसंहार बतला रही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -525,16 +583,6 @@ That the qualities of that which abides within the sun and that which abides in 
 
 **दर्शयति चाक्ष्याधारादित्याधारयोः** ... **स्वतो ह्य् अप्राप्ताव् अतिदेशेन प्राप्त्य्-अपेक्षा** ॥ २२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scripture also declares that there should be no unrestricted use of the qualities appertaining to That which has eye as the support and That which has the sun as the support. Thus, through the passage beginning with, "That is the form of that same Being (in the eye), whichever is the form (in the sun) of this Being" (Chhānd. Up. I. 7. 5), there is the extended application through transfer of form etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह अक्षिपुरुष उसी रूप का है, जो पूर्ववर्त्ती आदित्यपुरुष का रूप था" इत्यादि में रूपादि के अतिदेश द्वारा श्रुति भी नेत्राधार और आदित्याधार में गुणों का अनुपसंहार बतला रही है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -544,9 +592,24 @@ The scripture also declares that there should be no unrestricted use of the qual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For such a special transfer of qualities is needed only where the qualities are not of themselves established, i.e. where the two things are naturally different.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Where, indeed, it is not of itself arrived at, there (alone) is the need for arriving at it by means of the principle of extended application through transfer. (Note 1130)
+
+> **Note 1130:** Bṛih. Up. (V. 4) is taken to refer to a meditation on the heart. In the next section, we have the worship of the Persons in the sun and the eye. Their secret names, 'Ahar' and 'Aham', are said to mean 'light' and 'the self' respectively. In the parallel context in Chhānd. Up. (I. 6 & 7), transfer of the form of one to the other is enjoined; and this transfer itself is enough to prove that the vidyās are not identical.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जहाँ स्वतः विषयावगति नहीं होती वहाँ अतिदेश अपेक्षित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -567,18 +630,6 @@ For such a special transfer of qualities is needed only where the qualities are 
 तस्माद् अतिदेशो विद्या-भेद-निबन्धनः;  
 तस्माद् गुणानुपसंहार इत्य् अर्थः ॥ २२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Where, indeed, it is not of itself arrived at, there (alone) is the need for arriving at it by means of the principle of extended application through transfer. (Note 1130)
-
-> **Note 1130:** Bṛih. Up. (V. 4) is taken to refer to a meditation on the heart. In the next section, we have the worship of the Persons in the sun and the eye. Their secret names, 'Ahar' and 'Aham', are said to mean 'light' and 'the self' respectively. In the parallel context in Chhānd. Up. (I. 6 & 7), transfer of the form of one to the other is enjoined; and this transfer itself is enough to prove that the vidyās are not identical.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जहाँ स्वतः विषयावगति नहीं होती वहाँ अतिदेश अपेक्षित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -588,9 +639,12 @@ Where, indeed, it is not of itself arrived at, there (alone) is the need for arr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'connexion,'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

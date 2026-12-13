@@ -17,9 +17,21 @@ title = "०२ योगप्रत्युक्त्यधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3. Hereby the Yoga is refuted.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA II — YOGAPRATYUKTYADHIKARAṆA**
+
+**Sūtra 3. Etena yogaḥ pratyuktaḥ. (141)**
+
+By means of this (reasoning), the yoga (system of Hiranyagarbha also) is contradicted.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -49,15 +61,6 @@ title = "०२ योगप्रत्युक्त्यधिकरणम�
 ईश्वराधिष्ठित-प्रधानस्य जगत्-कारणत्वाभावात्  
 ब्रह्म-कारणत्वम् अ-विचाल्यम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA II — YOGAPRATYUKTYADHIKARAṆA**
-
-**Sūtra 3. Etena yogaḥ pratyuktaḥ. (141)**
-
-By means of this (reasoning), the yoga (system of Hiranyagarbha also) is contradicted.
-</details>
 </details>
 
 ## सूत्रार्थविवरणम्
@@ -70,9 +73,22 @@ By means of this (reasoning), the yoga (system of Hiranyagarbha also) is contrad
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By the above refutation of Kapila's Smr̥ti the Yoga-smr̥ti also is refuted.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"By means of this (reasoning)," that is, through the method adopted for rejecting the Smṛiti of Kapila, the Yogasmṛiti (of Hiranyagarbha) also is contradicted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस कपिल स्मृति के निराकरण से योग स्मृति का भी निराकरण हो जाता है, ।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -84,16 +100,6 @@ By the above refutation of Kapila's Smr̥ti the Yoga-smr̥ti also is refuted.
 
 सूत्रस्याक्षरार्थम् आह - **एतेने**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"By means of this (reasoning)," that is, through the method adopted for rejecting the Smṛiti of Kapila, the Yogasmṛiti (of Hiranyagarbha) also is contradicted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस कपिल स्मृति के निराकरण से योग स्मृति का भी निराकरण हो जाता है, ।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -104,18 +110,15 @@ By the above refutation of Kapila's Smr̥ti the Yoga-smr̥ti also is refuted.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But a question arises, What further doubt arises here with regard to the Yoga system,  
 so as to render needful the formal extension to the Yoga of the arguments previously set forth against the Sānkhya?--
 </details>
 
-<details><summary>मूलम्</summary>
-
-का पुनरत्राधिकाशङ्का यन्निराकरणाय न्यायातिदेशः –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What then is the additional doubt here to answer which the argument (used in the previous Adhikaraṇa) is to receive extended application by analogy?
 </details>
@@ -123,6 +126,12 @@ What then is the additional doubt here to answer which the argument (used in the
 <details><summary>ललित-कृष्णः</summary>
 
 प्रश्न होता है कि योग स्मृति में कौन सी ऐसी वेदांत भिन्न विशेषता है, कि जिसके निराकरण की आवश्यकता पड़ गई ?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+का पुनरत्राधिकाशङ्का यन्निराकरणाय न्यायातिदेशः –
 </details>
 </details>
 
@@ -140,12 +149,29 @@ What then is the additional doubt here to answer which the argument (used in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It might appear, we reply, that the Vedānta should be supported by the Yoga-smr̥ti,  
 firstly, because the latter admits the existence of a Lord;  
 secondly, because the Vedānta-texts mention Yoga as a means to bring about final Release;  
 and thirdly, because Hiraṇyagarbha, who proclaimed the Yoga-smr̥ti is qualified for the promulgation of all Vedānta-texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is this that in the Yogasmṛiti (of Hiranyagarbha) a (Supreme) Lord is admitted, and the yoga (of devotion) described in the Vedanta as the means for the attainment of final release is (also) mentioned therein; and the teacher, Hiranyagarbha, is competent to promulgate the whole of the Vedanta.
+
+For these reasons, it is but right by means of his Smṛiti to support and supplement (the Vedanta).724
+
+> **Note 724:** Hiraṇyagarbha is here taken to be Brahmā, the four-faced creator. His authority is questioned on the ground that he too, like any other individual self, is liable to be overcome by rajas and tamas. The meditation taught by him is not of the kind required by the Vedānta. Śaṅkara argues that while part of the teaching of the Yogasmṛiti is acceptable, another part relating to the pradhāna being the cause of the world, has to be rejected.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+योग स्मृति में भी, वेदांत विहित, मोक्ष साधना रूप, ईश्वर प्रणिधान को मान्यता दी गई है, योगवक्ता हिरण्यगर्भ ने, लोक प्रवृत्ति के उद्देश्य से ही संपूर्ण वेदांत तत्त्वों का उपदेश दिया है, इसलिए योग स्मृति के अनुसार, वेदांत वाक्यों की व्याख्या न्याय संगत ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -164,20 +190,6 @@ and thirdly, because Hiraṇyagarbha, who proclaimed the Yoga-smr̥ti is qualifi
 
 वैदिक-तत्त्वाभ्युपगमम् अनुष्ठानाभ्युपगमं चाह -  
 **ईश्वराभ्युपगमात् योगस्य चाभिधानाद्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is this that in the Yogasmṛiti (of Hiranyagarbha) a (Supreme) Lord is admitted, and the yoga (of devotion) described in the Vedanta as the means for the attainment of final release is (also) mentioned therein; and the teacher, Hiranyagarbha, is competent to promulgate the whole of the Vedanta.
-
-For these reasons, it is but right by means of his Smṛiti to support and supplement (the Vedanta).724
-
-> **Note 724:** Hiraṇyagarbha is here taken to be Brahmā, the four-faced creator. His authority is questioned on the ground that he too, like any other individual self, is liable to be overcome by rajas and tamas. The meditation taught by him is not of the kind required by the Vedānta. Śaṅkara argues that while part of the teaching of the Yogasmṛiti is acceptable, another part relating to the pradhāna being the cause of the world, has to be rejected.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-योग स्मृति में भी, वेदांत विहित, मोक्ष साधना रूप, ईश्वर प्रणिधान को मान्यता दी गई है, योगवक्ता हिरण्यगर्भ ने, लोक प्रवृत्ति के उद्देश्य से ही संपूर्ण वेदांत तत्त्वों का उपदेश दिया है, इसलिए योग स्मृति के अनुसार, वेदांत वाक्यों की व्याख्या न्याय संगत ही है।
 </details>
 </details>
 
@@ -207,6 +219,8 @@ For these reasons, it is but right by means of his Smṛiti to support and suppl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But these arguments refute themselves as follows.  
@@ -231,6 +245,21 @@ and hence the Yoga-smr̥ti is founded on error,
 no less than the Purāṇas, promulgated by him,  
 which are founded on rajas and tamas.  
 The Yoga cannot, therefore, be used for the support of the Vedānta.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The answer (to this), however, is as follows. (In that Smṛiti) is the doctrine by which the pradhāna (or material Nature) which does not have the Brahman for its Self, is upheld to be the (material) cause of the world. The (Supreme) Lord is accepted to be merely the instrumental cause. The yoga (mentioned therein), which consists of contemplation and which is capable of being defined solely in relation to the object of contemplation, is not based upon the Veda, inasmuch as the individual self and the Lord, who form the objects of contemplation (therein), are devoid, the one of the character of having the Brahman as the self and the other of the quality of being the material cause of the world and all other auspicious qualities. The teacher, Hiranyagarbha, who is also an individual self, is capable at times of being subdued by the qualities of passion (rajas) and darkness (tamas).
+
+For these reasons, the Yoga-smṛiti also, like those Purāṇas composed by Him which are based upon passion and darkness,725 is based upon error. Consequently, by means of this (Smṛiti), it is improper to support and supplement (the Vedanta).
+
+> **Note 725:** All the puranas are deemed to be the works of Brahma. But they fall into three divisions, according to the guna of prakṛiti-sattva, rajas or tamas -dominant at the time of composition in Brahma. Only those composed under the influence of sattva are held to be authoritative.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय का परिहार करते हैं-योग स्मृति, अब्रह्मात्मक प्रधान कारणवाद का ही अनुमोदन करती है तथा ईश्वर को केवल निमित्त कारण ही मानती हैं। उनके मत में, ध्येय आत्मा और ईश्वर को अब्रह्मात्मक तथा जगत को उपादान कारण संपूर्णगुणात्मक तत्त्वों का निराकरण एवं वेदविरुद्ध तत्त्वों का प्रतिपादन किया गया है। जीव रूप हिरण्यगर्भ भी कभी, रज, तम गुणों से अभिभूत हो जाता है, इसलिए योग स्मृति भी उन्ही के प्रणीत, रजस्तमोमूलक पुराण की तरह भ्रांतिमूलक ही है इसलिए योगस्मृति के आधार पर वेदांत वाक्यों की व्याख्या न्यायोचित नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -469,20 +498,6 @@ The Yoga cannot, therefore, be used for the support of the Vedānta.
 अतो योग-स्मृति-विषयम् अतिदेशाधिकरणम् **एतेने**ति सूत्रितम् इति युक्तम् ॥  
 इति योग-प्रत्युक्त्य्-अधिकरणम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The answer (to this), however, is as follows. (In that Smṛiti) is the doctrine by which the pradhāna (or material Nature) which does not have the Brahman for its Self, is upheld to be the (material) cause of the world. The (Supreme) Lord is accepted to be merely the instrumental cause. The yoga (mentioned therein), which consists of contemplation and which is capable of being defined solely in relation to the object of contemplation, is not based upon the Veda, inasmuch as the individual self and the Lord, who form the objects of contemplation (therein), are devoid, the one of the character of having the Brahman as the self and the other of the quality of being the material cause of the world and all other auspicious qualities. The teacher, Hiranyagarbha, who is also an individual self, is capable at times of being subdued by the qualities of passion (rajas) and darkness (tamas).
-
-For these reasons, the Yoga-smṛiti also, like those Purāṇas composed by Him which are based upon passion and darkness,725 is based upon error. Consequently, by means of this (Smṛiti), it is improper to support and supplement (the Vedanta).
-
-> **Note 725:** All the puranas are deemed to be the works of Brahma. But they fall into three divisions, according to the guna of prakṛiti-sattva, rajas or tamas -dominant at the time of composition in Brahma. Only those composed under the influence of sattva are held to be authoritative.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय का परिहार करते हैं-योग स्मृति, अब्रह्मात्मक प्रधान कारणवाद का ही अनुमोदन करती है तथा ईश्वर को केवल निमित्त कारण ही मानती हैं। उनके मत में, ध्येय आत्मा और ईश्वर को अब्रह्मात्मक तथा जगत को उपादान कारण संपूर्णगुणात्मक तत्त्वों का निराकरण एवं वेदविरुद्ध तत्त्वों का प्रतिपादन किया गया है। जीव रूप हिरण्यगर्भ भी कभी, रज, तम गुणों से अभिभूत हो जाता है, इसलिए योग स्मृति भी उन्ही के प्रणीत, रजस्तमोमूलक पुराण की तरह भ्रांतिमूलक ही है इसलिए योगस्मृति के आधार पर वेदांत वाक्यों की व्याख्या न्यायोचित नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -492,9 +507,12 @@ For these reasons, the Yoga-smṛiti also, like those Purāṇas composed by Him
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here finishes the adhikaraṇa of 'the refutation of the Yoga.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

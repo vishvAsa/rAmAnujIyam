@@ -17,9 +17,19 @@ title = "०६ आप्रयाणाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12\. Up to death; for there also it is seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Āprayāṇāttatrāpi hi dṛiṣṭam (481)**
+
+It (i.e., meditation) should be performed until departure from life, because here also scriptural authority is seen.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०६ आप्रयाणाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 आप्रयाणात् तत्रापि हि दृष्टम् ॥ 4-1-12 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Āprayāṇāttatrāpi hi dṛiṣṭam (481)**
-
-It (i.e., meditation) should be performed until departure from life, because here also scriptural authority is seen.
 </details>
 </details>
 
@@ -50,9 +53,22 @@ It (i.e., meditation) should be performed until departure from life, because her
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question now arises whether the meditation described which is the means of final Release is to be accomplished within one day, or to be continued day after day, until death.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is whether this meditation, which is the means for attaining salvation and which has the characteristics stated above, has to be carried out only for a day, or whether it has to be practised every day until departure from life;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मोक्ष साधक यह उपासना एक दिन ही करना चाहिए या जीवन पर्यन्त करनी चाहिए?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -82,16 +98,6 @@ The question now arises whether the meditation described which is the means of f
 न प्रथम-द्वितीयौ प्रतिबुद्ध-तत्त्वानां वसिष्ठादीनाम् अप्य् उक्ति-प्रत्युक्ति-दर्शनात्, न तृतीयः — आत्मनि ब्राह्मण्याद्यभावे ऽप्य् उपाधेर् अनिवृत्तत्वात्, तद्-अभाव-ज्ञानवतां वसिष्ठ-जनक-भीष्मादीनाम् अनुष्ठान-दर्शनाच् च, न चतुर्थः — अज्ञस्याननुतिष्ठतो ऽप्य् अशास्त्र-वश्यत्व-प्रसङ्गात्, न पञ्चमः — आदि-भरतादीनां प्रत्यवाय-दर्शनात्, विप्र-जन्मनि **"सतां मार्गम् अदूषयन्"** इति वचनाच् च, न षष्ठः — अमुमुक्षुत्व-प्रसङ्गात्, बन्ध-निवृत्तीच्छा हि मुमुक्षा, मुक्तस्य न मुमुक्षेति चेन् न, क्षुदाद्य्-उपशमाय प्रवृत्ति-दर्शनात्;  
 अतो ऽनुवृत्ति-विधि-वश्यत्वाद् आप्रयाणात् पर-विद्या ऽनुवर्तनीया ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is whether this meditation, which is the means for attaining salvation and which has the characteristics stated above, has to be carried out only for a day, or whether it has to be practised every day until departure from life;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मोक्ष साधक यह उपासना एक दिन ही करना चाहिए या जीवन पर्यन्त करनी चाहिए?
-</details>
 </details>
 
 ## युक्त्या पूर्वःपक्षः
@@ -103,9 +109,22 @@ Here the doubt is whether this meditation, which is the means for attaining salv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The view that it is accomplished within one day, as this will satisfy the scriptural injunction,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+in answer to this doubt, it is urged that inasmuch as the purpose of the śāstras is fulfilled through the practice in only one day, it should be completed only by so much.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस संशय पर मत होता है कि एक बार ही शास्त्र के अर्थ के द्वारा समझ कर उपासना कर लेना चाहिए, बार-बार करने की क्या आवश्यकता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -120,16 +139,6 @@ The view that it is accomplished within one day, as this will satisfy the script
 अत एव सिद्धान्ते ऽपि साक्षात्-कार-मात्र-फलकत्वाभ्युपगमेनान्तिम-प्रत्यय-सिद्ध्य्-अर्थम् अनुवर्तनीयतोक्तिर् अपि न युक्ता,  
 किन्तु यथा-शास्त्रम् अनुष्ठान-सिद्धये ऽनुवर्तनीयत्वम् एव वक्तव्यम् ॥ 12 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-in answer to this doubt, it is urged that inasmuch as the purpose of the śāstras is fulfilled through the practice in only one day, it should be completed only by so much.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस संशय पर मत होता है कि एक बार ही शास्त्र के अर्थ के द्वारा समझ कर उपासना कर लेना चाहिए, बार-बार करने की क्या आवश्यकता है?
-</details>
 </details>
 
 ## सिद्धान्तः सूत्रतः
@@ -141,17 +150,14 @@ in answer to this doubt, it is urged that inasmuch as the purpose of the śāstr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 is disposed of by the Sūtra.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्त उच्यते – आप्रयाणात् – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated in reply thus: "Until departure from life" (Ved. Sūt. IV. 1. 12);
 </details>
@@ -162,6 +168,12 @@ If it be so arrived at, it is stated in reply thus: "Until departure from life" 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्त उच्यते – आप्रयाणात् – इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 आमरणाद् अनुवर्तनीयम्;
@@ -169,19 +181,22 @@ If it be so arrived at, it is stated in reply thus: "Until departure from life" 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Meditation is to be continued until death.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+that is, up to the time of death it should be practised.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 आमरणादनुवर्तनीयम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that is, up to the time of death it should be practised.
 </details>
 </details>
 
@@ -192,14 +207,17 @@ that is, up to the time of death it should be practised.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -214,22 +232,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For Scripture declares that meditation has to take place 'there,' i.e. in the whole period from the first effort after meditation up to death, 'Acting thus as long as life lasts he reaches the world of Brahman.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रापि हि दृष्टम् – उपासनोद्योगप्रभृत्याप्रयाणान्मध्ये यः कालः तत्र सर्वत्रापि दृष्टमुपासनं, **स खल्वेवं वर्तयन् यावदायुषं ब्रह्मलोकमभिसम्पद्यते** (छा.८.१५.१) इति॥१२॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-तद् इदम् अपवर्ग-साधनम् उक्त-लक्षणम् .... ... यावद् आयुषं ब्रह्म-लोकम् अभिसम्पद्यते इति ॥ 12 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because here also scriptural authority is seen." Whatsoever period of time there is between the commencement of the task of meditation and the time of departure from life, during the whole of that (interval) also, meditation is seen to be enjoined, as in the passage: "Living, indeed, in this manner throughout life, he obtains the world of the Brahman" (Chhānd. Up. VIII. 15. 1). (Note 1230)
 
@@ -242,6 +252,17 @@ For Scripture declares that meditation has to take place 'there,' i.e. in the wh
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्रापि हि दृष्टम् – उपासनोद्योगप्रभृत्याप्रयाणान्मध्ये यः कालः तत्र सर्वत्रापि दृष्टमुपासनं, **स खल्वेवं वर्तयन् यावदायुषं ब्रह्मलोकमभिसम्पद्यते** (छा.८.१५.१) इति॥१२॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+तद् इदम् अपवर्ग-साधनम् उक्त-लक्षणम् .... ... यावद् आयुषं ब्रह्म-लोकम् अभिसम्पद्यते इति ॥ 12 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरक-मीमांसाभाष्ये आप्रयाणाधिकरणम्॥६॥**
@@ -249,9 +270,12 @@ For Scripture declares that meditation has to take place 'there,' i.e. in the wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'up to death.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -12,12 +12,9 @@ title = "३४ प्रकृत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अधिकरणार्थः – ब्रह्मण एव जगन्निमित्तता, जगदुपादानता च
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa VII — Prakṛtyadhikaraṇa**
 </details>
@@ -25,6 +22,12 @@ title = "३४ प्रकृत्यधिकरणम्"
 <details><summary>ललित-कृष्णः</summary>
 
 **७. प्रकृत्यधिकरण**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अधिकरणार्थः – ब्रह्मण एव जगन्निमित्तता, जगदुपादानता च
 </details>
 </details>
 
@@ -37,9 +40,19 @@ title = "३४ प्रकृत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 23\. (Brahman is) the material cause on account of this not being in conflict with the promissory statements and the illustrative instances.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 23. Prakṛtiścha pratijñādṛṣṭāntānuparodhāt (132)**
+
+(The Brahman is) also the material cause (of the world) because (in the context) there can be no stultification of the proposition and the examples illustrative of it.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -83,13 +96,6 @@ title = "३४ प्रकृत्यधिकरणम्"
 तदा नोपरोधका भवन्ति तदा प्रतिज्ञा-दृष्टान्तयोः स्व-रसतया नेयत्वद्-उपादानत्वम् अपि वेदान्ताः प्रतिपादयन्तीति  
 उपादानम् अपि ब्रह्मैवेति राद्धान्ते फल-फलिभावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 23. Prakṛtiścha pratijñādṛṣṭāntānuparodhāt (132)**
-
-(The Brahman is) also the material cause (of the world) because (in the context) there can be no stultification of the proposition and the examples illustrative of it.
-</details>
 </details>
 
 ## पेटिकासङ्गतिः
@@ -102,9 +108,22 @@ title = "३४ प्रकृत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The claims raised by the atheistic Sānkhya having thus been disposed of, the theistic Sānkhya comes forward as an opponent. It must indeed be admitted, he says, that the Vedānta-texts teach the cause of the world to be an all-knowing Lord; for they attribute to that cause thought and similar characteristics.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The follower of Sāṅkhya who does not admit a Lord (of all things) having been thus refuted, the follower of another school of Sāṅkhya who admits a Lord (of all things) raises the following objections. Indeed, the Vedānta propounds the Omniscient Lord (of all things) as the cause of the world through associating Him with the attributes of seeing (i.e., of thinking) etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार निरीश्वर सांख्य के परास्त हो जाने पर, सेश्वरसांख्य सामने उपस्थित होता है। यद्यपि ईक्षण आदि गुणों के होने से सर्वज्ञ ईश्वर को ही, जगत् के कारण रूप से सारे वेदांत प्रतिपादन करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -128,16 +147,6 @@ The claims raised by the atheistic Sānkhya having thus been disposed of, the th
 
 ईक्षणादीत्यादि-शब्द आनन्दादि-परः
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The follower of Sāṅkhya who does not admit a Lord (of all things) having been thus refuted, the follower of another school of Sāṅkhya who admits a Lord (of all things) raises the following objections. Indeed, the Vedānta propounds the Omniscient Lord (of all things) as the cause of the world through associating Him with the attributes of seeing (i.e., of thinking) etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार निरीश्वर सांख्य के परास्त हो जाने पर, सेश्वरसांख्य सामने उपस्थित होता है। यद्यपि ईक्षण आदि गुणों के होने से सर्वज्ञ ईश्वर को ही, जगत् के कारण रूप से सारे वेदांत प्रतिपादन करते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,9 +156,22 @@ The follower of Sāṅkhya who does not admit a Lord (of all things) having been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But at the same time we learn from those same texts that the material cause of the world is none other than the Pradhāna;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nevertheless, it is made clear that the pradhāna (matter) itself is propounded to be the material cause of the world by the same Vedānta itself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथापि वे ही वेदांत, जगत् का उपादान कारण प्रधान (प्रकृति) है, ऐसा प्रतिपादन करते हुए भी प्रतीत होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -162,16 +184,6 @@ But at the same time we learn from those same texts that the material cause of t
 वेदान्तैर् एव ब्रह्मैक-कारणत्व-परतया त्वद्-अभिमतैर् एवेति भावः।  
 प्रतिज्ञातम् उपपादयति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nevertheless, it is made clear that the pradhāna (matter) itself is propounded to be the material cause of the world by the same Vedānta itself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथापि वे ही वेदांत, जगत् का उपादान कारण प्रधान (प्रकृति) है, ऐसा प्रतिपादन करते हुए भी प्रतीत होते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -182,9 +194,22 @@ Nevertheless, it is made clear that the pradhāna (matter) itself is propounded 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 with an all-knowing, unchanging superintending Lord they connect a Pradhāna, ruled by him, which is non-intelligent and undergoes changes, and the two together only they represent as the cause of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the Vedānta does not teach the Lord of all things, who is omniscient, who is immodifiable, and who presides over all things, as the cause of the world (solely by Himself and) without the help of the pradhāna, which is presided over by Him, is non-intelligent and subject to modification.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदांत वाक्य ईश्वराधिष्ठित परिणामी अचेतन प्रकृति के अतिरिक्त केवल अपरिणामी (निर्विकार) सर्वज्ञ ईश्वर को ही जगत् कारण रूप से प्रतिपादन करते हों, ऐसा नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -199,16 +224,6 @@ with an all-knowing, unchanging superintending Lord they connect a Pradhāna, ru
 ईश्वरस्य चेतनत्वाद् अपरिणामित्वेनाधिष्ठातृत्वेन च प्रधानस्य  
 अचेतनतया परिणामित्वेनाधिष्ठेयत्वेन च वेदान्त-प्रतिपादितत्वं  
 प्रतिज्ञातार्थे हेतुर् इत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the Vedānta does not teach the Lord of all things, who is omniscient, who is immodifiable, and who presides over all things, as the cause of the world (solely by Himself and) without the help of the pradhāna, which is presided over by Him, is non-intelligent and subject to modification.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदांत वाक्य ईश्वराधिष्ठित परिणामी अचेतन प्रकृति के अतिरिक्त केवल अपरिणामी (निर्विकार) सर्वज्ञ ईश्वर को ही जगत् कारण रूप से प्रतिपादन करते हों, ऐसा नहीं है।
 </details>
 </details>
 
@@ -226,9 +241,22 @@ Indeed, the Vedānta does not teach the Lord of all things, who is omniscient, w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is conveyed by the following texts, 'who is without parts, without actions, tranquil, without fault, without taint' (Śvet. Up. VI, 18); 'This great unborn Self, undecaying, undying' (Br̥. Up. IV, 4, 25); 'He knows her who produces all effects, the non-knowing one, the unborn one, wearing eight forms, the firm one. Ruled by him she is spread out, and incited and guided by him
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the following scriptural passages teach that He is immodifying and that the prakṛti presided over by Him is subject to modification:—"He is without parts, without action, tranquil, devoid of blemishes and untainted" (Śvet. Up. VI. 19); "This aforesaid Great Self is indeed devoid of birth, devoid of old age and devoid of death" (Bṛih. Up. IV. 4. 25); "She (prakṛti) is the mother of all modifications, is non-intelligent, is eightfold in nature, has no birth and is indestructible" (Chūlikā Up. 3); "It (prakṛti) is thought of by Him; presided over by Him alone, it is made to expand and then made to evolve;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि — ईश्वर को अपरिणामी तथा ईश्वराधिष्ठित प्रकृति को परिणामी बतलाने वाले निम्न वाक्यों से प्रतीत होता है — "ब्रह्म अखंड, निष्क्रिय, शान्त, निर्दोष और निरंजन है" "यह महान् आत्मा अजर और अमर है" "समस्त विकारों की मूलकारण आठ प्रकार की अचेतन प्रकृति अजन्मा और नित्य है" "वह प्रकृति, परमात्मा से अधिष्ठित होने से ज्ञेय है, परमात्मा ही उसका विस्तार करके उसे जगत् सृष्टि की प्रेरणा देते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -239,16 +267,6 @@ This view is conveyed by the following texts, 'who is without parts, without act
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 हेतु-सिद्धिं दर्शयति - तथा हीति - "निष्कल"मित्यादि वाक्यमीश्वरस्यापरिणामित्वविषयम्। "विकारजननी " मिति प्रकृतेर्विकारित्वाधिष्ठेयत्व-विषयम्
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the following scriptural passages teach that He is immodifying and that the prakṛti presided over by Him is subject to modification:—"He is without parts, without action, tranquil, devoid of blemishes and untainted" (Śvet. Up. VI. 19); "This aforesaid Great Self is indeed devoid of birth, devoid of old age and devoid of death" (Bṛih. Up. IV. 4. 25); "She (prakṛti) is the mother of all modifications, is non-intelligent, is eightfold in nature, has no birth and is indestructible" (Chūlikā Up. 3); "It (prakṛti) is thought of by Him; presided over by Him alone, it is made to expand and then made to evolve;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि — ईश्वर को अपरिणामी तथा ईश्वराधिष्ठित प्रकृति को परिणामी बतलाने वाले निम्न वाक्यों से प्रतीत होता है — "ब्रह्म अखंड, निष्क्रिय, शान्त, निर्दोष और निरंजन है" "यह महान् आत्मा अजर और अमर है" "समस्त विकारों की मूलकारण आठ प्रकार की अचेतन प्रकृति अजन्मा और नित्य है" "वह प्रकृति, परमात्मा से अधिष्ठित होने से ज्ञेय है, परमात्मा ही उसका विस्तार करके उसे जगत् सृष्टि की प्रेरणा देते हैं,
 </details>
 </details>
 
@@ -262,9 +280,22 @@ Accordingly, the following scriptural passages teach that He is immodifying and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 gives birth to the world for the benefit of the souls. A cow she is without beginning and end, a mother producing all beings' (see above, p. 363).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+presided over by Him alone, it gives birth to the world and serves the ends of the puruṣa (i.e., the individual self)" (Chūlikā Up. 4); "The cow (i.e., matter) has no beginning and end, is the mother and source of all beings (i.e., the author of general creation and of secondary creation)" (Chūlikā Up. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह प्रकृति उन्हीं से अधिष्ठित होकर पुरुषार्थ (भोग और अपवर्ग) और जगत् का सृजन करती है, आदि अन्तरहित, भूतभव्यात्मक गोरूपा वह प्रकृति ही सबकी जननी है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -276,16 +307,6 @@ gives birth to the world for the benefit of the souls. A cow she is without begi
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 जनित्री- समष्टि-सृष्टिकरी। भूतभाविनी- व्यष्टि-सृष्टिकरी। प्रधान-प्रतिपादके वाक्ये तद्-विशेषणतयेश्वरस्याधिष्ठातृत्वं दर्शितम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-presided over by Him alone, it gives birth to the world and serves the ends of the puruṣa (i.e., the individual self)" (Chūlikā Up. 4); "The cow (i.e., matter) has no beginning and end, is the mother and source of all beings (i.e., the author of general creation and of secondary creation)" (Chūlikā Up. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह प्रकृति उन्हीं से अधिष्ठित होकर पुरुषार्थ (भोग और अपवर्ग) और जगत् का सृजन करती है, आदि अन्तरहित, भूतभव्यात्मक गोरूपा वह प्रकृति ही सबकी जननी है।" इत्यादि।
 </details>
 </details>
 
@@ -301,9 +322,22 @@ presided over by Him alone, it gives birth to the world and serves the ends of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the Lord creates this world in so far only as guiding Prakr̥ti, the material cause, we learn from the following text, 'From that the Lord of Māya creates all this. Know Māya to be Prakr̥ti and the Lord of Māya the great Lord' (Śvet. Up. IV, 9, 10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, it is declared in the following scriptural passages that the Lord, only by presiding over the prakṛti (matter) which is the material cause, creates the whole universe:—"Out of this (prakṛti) the Possessor of māyā (or prakṛti) creates the universe" (Śvet. Up. IV. 9); "Know then that māyā is prakṛti and that the Possessor of māyā is the Great Lord" (Śvet. Up. IV. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह ईश्वर, उपादान कारणरूपा प्रकृति के अधिष्ठान पूर्वक ही संपूर्ण जगत् का निर्माण करते हैं — "मायाधीश इस प्रकृति से ही जगत् की सृष्टि करते हैं" "माया को प्रकृति तथा मायाधीश को महेश्वर जानो"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -318,16 +352,6 @@ That the Lord creates this world in so far only as guiding Prakr̥ti, the materi
 
 महेश्वर-शब्देन मायिशब्द-निर्दिष्टस्य निमित्त-कारणस्य मायां प्रति प्रेरकत्वं विवक्षितम् इति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, it is declared in the following scriptural passages that the Lord, only by presiding over the prakṛti (matter) which is the material cause, creates the whole universe:—"Out of this (prakṛti) the Possessor of māyā (or prakṛti) creates the universe" (Śvet. Up. IV. 9); "Know then that māyā is prakṛti and that the Possessor of māyā is the Great Lord" (Śvet. Up. IV. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह ईश्वर, उपादान कारणरूपा प्रकृति के अधिष्ठान पूर्वक ही संपूर्ण जगत् का निर्माण करते हैं — "मायाधीश इस प्रकृति से ही जगत् की सृष्टि करते हैं" "माया को प्रकृति तथा मायाधीश को महेश्वर जानो"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -341,9 +365,22 @@ Similarly, it is declared in the following scriptural passages that the Lord, on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And similarly Smr̥ti, 'with me as supervisor Prakr̥ti brings forth the Universe of the movable and the immovable' (Bha. GĪ. IX, 10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Smṛti also says the same thing in the following passage:—"The prakṛti, presided over (and thought over) by Me, gives birth to all movable and immovable things" (B. G. IX. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मेरी अध्यक्षता में प्रकृति, जडचेतन जगत् का प्रसव करती है" इत्यादि श्रुति स्मृति वाक्यों से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -354,16 +391,6 @@ And similarly Smr̥ti, 'with me as supervisor Prakr̥ti brings forth the Univers
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 श्रुतेरुक्तार्थपरत्वं स्मृतिसंवादेन दृढयति - स्मृतिरपीति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Smṛti also says the same thing in the following passage:—"The prakṛti, presided over (and thought over) by Me, gives birth to all movable and immovable things" (B. G. IX. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मेरी अध्यक्षता में प्रकृति, जडचेतन जगत् का प्रसव करती है" इत्यादि श्रुति स्मृति वाक्यों से ज्ञात होता है।
 </details>
 </details>
 
@@ -376,9 +403,22 @@ The Smṛti also says the same thing in the following passage:—"The prakṛti,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although, therefore, the Pradhāna is not expressly stated by Scripture to be the material cause, we must assume that there is such a Pradhāna and that, superintended by the Lord, it constitutes the material cause, because otherwise the texts declaring Brahman to be the cause of the world would not be fully intelligible.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, even though it may be argued that it is not declared in the scripture that the pradhāna is the material cause, the essential nature of the pradhāna and its being the material cause of the world when presided over by the Lord are both established, as the scriptural passages which declare the Brahman to be the cause of the world cannot be otherwise understood.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त उदाहरणों से एकमात्र ब्रह्म की ही जगत् कारणता सिद्ध नहीं होती, अपितु प्रधान की उपादान कारणता का स्पष्ट उल्लेख न होते हुए भी प्रकृति के बिना कार्य हो नहीं सकता इस उल्लेख से, ईश्वराधिष्ठित उस प्रकृति का अस्तित्व और उपादान कारणत्व स्वतः सिद्ध हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -402,16 +442,6 @@ Although, therefore, the Pradhāna is not expressly stated by Scripture to be th
 समस्त-प्रपञ्च-निर्माणानुगुणम् अचेतन-स्वरूपं  
 तस्य चाचेतनत्वाद् एव तद् अधिष्ठितत्वं च सिद्ध्यतीत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, even though it may be argued that it is not declared in the scripture that the pradhāna is the material cause, the essential nature of the pradhāna and its being the material cause of the world when presided over by the Lord are both established, as the scriptural passages which declare the Brahman to be the cause of the world cannot be otherwise understood.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त उदाहरणों से एकमात्र ब्रह्म की ही जगत् कारणता सिद्ध नहीं होती, अपितु प्रधान की उपादान कारणता का स्पष्ट उल्लेख न होते हुए भी प्रकृति के बिना कार्य हो नहीं सकता इस उल्लेख से, ईश्वराधिष्ठित उस प्रकृति का अस्तित्व और उपादान कारणत्व स्वतः सिद्ध हो जाता है।
-</details>
 </details>
 
 ## तत्र वेदान्त्यभिमतनिमित्तोपादानैक्यदूषणम्
@@ -423,9 +453,22 @@ Thus, even though it may be argued that it is not declared in the scripture that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For ordinary experience shows us on all sides that the operative cause and the material cause are quite distinct:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In fact, in the world very great difference is seen to exist in this way between the material and the instrumental cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे ही व्यवहार जगत् में भी उपादान कारण और निमित्त कारण का अन्तर दृष्टिगत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -444,16 +487,6 @@ For ordinary experience shows us on all sides that the operative cause and the m
 
 यद्वा तर्कमपि पृथक् साधनत्वेनाह - एव मेव हीति। पूर्वोक्तश्रुत्यर्थापत्त्युपपादकत्वे हिशब्दः स्वरसः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In fact, in the world very great difference is seen to exist in this way between the material and the instrumental cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे ही व्यवहार जगत् में भी उपादान कारण और निमित्त कारण का अन्तर दृष्टिगत होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -467,9 +500,22 @@ In fact, in the world very great difference is seen to exist in this way between
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we invariably have on the one side clay, gold, and other material substances which form the material causes of pots, ornaments, and so on, and on the other hand, distinct from them, potters, goldsmiths, and so on, who act as operative causes. And we further observe that the production of effects invariably requires several instrumental agencies. The Vedānta-texts therefore cannot possess the strength to convince us, in open defiance of the two invariable rules, that the one Brahman is at the same time the material and the operative cause of the world;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is invariably observed that clay, gold, etc., which are non-intelligent, form the material cause of pots, bangles, etc.; and that potters, goldsmiths etc., who are intelligent, form the instrumental cause thereto. And the production of effects is invariably seen to require many agencies. Thus, by disregarding the invariable rule relating to the difference between the instrumental cause and the material cause and the invariable condition which makes the production of effects dependent upon many agencies, the Vedānta passages cannot possibly establish that the one and the same Brahman is both the material cause and the instrumental cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अचेतन मिट्टी और सुवर्ण, उपादान कारण के रूप में तथा चेतन कुंभकार और सुवर्णकार, निमित्त कारण के रूप में दीखते हैं। सभी कार्यों में, अनेक कारणों की अपेक्षा नित्य दृष्टिगत होती है। निमित्त और उपादान कारणों के नियमित भेद तथा कार्यों की अनेक कारण सापेक्षता का उल्लंघन करके, एकमात्र ब्रह्म को ही, उपादान और निमित्त कारण के रूप में, वेदांत वाक्य प्रतिपादन नहीं कर सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -514,16 +560,6 @@ we invariably have on the one side clay, gold, and other material substances whi
 परिणामित्वापरिणामित्वयोश् चेतनत्वाचेतनत्वयोः प्रेर्यत्व-प्रेरकत्वयोश् च एकस्मिन् व्याहतत्वाच्चायोग्यं निमित्तोपादानैक्यं  
 न वेदान्ताः प्रतिपादयितुं शक्नुवन्तीत्यभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is invariably observed that clay, gold, etc., which are non-intelligent, form the material cause of pots, bangles, etc.; and that potters, goldsmiths etc., who are intelligent, form the instrumental cause thereto. And the production of effects is invariably seen to require many agencies. Thus, by disregarding the invariable rule relating to the difference between the instrumental cause and the material cause and the invariable condition which makes the production of effects dependent upon many agencies, the Vedānta passages cannot possibly establish that the one and the same Brahman is both the material cause and the instrumental cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अचेतन मिट्टी और सुवर्ण, उपादान कारण के रूप में तथा चेतन कुंभकार और सुवर्णकार, निमित्त कारण के रूप में दीखते हैं। सभी कार्यों में, अनेक कारणों की अपेक्षा नित्य दृष्टिगत होती है। निमित्त और उपादान कारणों के नियमित भेद तथा कार्यों की अनेक कारण सापेक्षता का उल्लंघन करके, एकमात्र ब्रह्म को ही, उपादान और निमित्त कारण के रूप में, वेदांत वाक्य प्रतिपादन नहीं कर सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -534,9 +570,24 @@ It is invariably observed that clay, gold, etc., which are non-intelligent, form
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence we maintain that Brahman is only the operative but not the material cause, while the material cause is the Pradhāna guided by Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the Brahman is only the instrumental cause and not the material cause (also). The material cause, however, is the pradhāna (matter) presided over by Him. (Note 702)
+
+> **Note 702:** The theistic Sāṅkhya is now dealt with for the first time. The pradhāna, he says, is the material cause: it is distinct from the Brahman, and does not have the Brahman for its Self. The Brahman is the instrumental cause only. He cites some scriptural texts and calls in support the general sense of the Vedas. Moreover, in the world, the material cause is always different from the instrumental cause. The reply establishes the Brahman to be both the material and the instrumental cause from the examples given in Chhānd. Up. (VI. 1. 4–6). Scriptural texts against the Sāṅkhya are quoted, and the general sense of the Vedas correctly interpreted. The Brahman being unique, the conditions of the world do not apply to Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए यही मानना चाहिए कि ब्रह्म निमित्त कारण मात्र है, उपादान नहीं, उपादान कारण तो ब्रह्म से अधिष्ठित प्रकृति ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -551,18 +602,6 @@ and hence we maintain that Brahman is only the operative but not the material ca
 
 नहि निमित्तं वोपादानं वेति विशिष्य उपादानत्वं निषिध्यते, किन्तूभयात्मकत्वं हि प्रतिषेध्यम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the Brahman is only the instrumental cause and not the material cause (also). The material cause, however, is the pradhāna (matter) presided over by Him. (Note 702)
-
-> **Note 702:** The theistic Sāṅkhya is now dealt with for the first time. The pradhāna, he says, is the material cause: it is distinct from the Brahman, and does not have the Brahman for its Self. The Brahman is the instrumental cause only. He cites some scriptural texts and calls in support the general sense of the Vedas. Moreover, in the world, the material cause is always different from the instrumental cause. The reply establishes the Brahman to be both the material and the instrumental cause from the examples given in Chhānd. Up. (VI. 1. 4–6). Scriptural texts against the Sāṅkhya are quoted, and the general sense of the Vedas correctly interpreted. The Brahman being unique, the conditions of the world do not apply to Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए यही मानना चाहिए कि ब्रह्म निमित्त कारण मात्र है, उपादान नहीं, उपादान कारण तो ब्रह्म से अधिष्ठित प्रकृति ही है।
-</details>
 </details>
 
 ## सिद्धान्तप्रदर्शनम्
@@ -574,9 +613,22 @@ Therefore, the Brahman is only the instrumental cause and not the material cause
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This primā facie view the Sūtra combats.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so held, it is stated in reply: "(The Brahman is) also the material cause (of the world), because (in the context), there can be no stultification of the proposition and of the examples illustrative of it" (Ved. Sūt. I. 4. 23).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत का प्रत्याख्यान करते हुए सूत्रकार सिद्धान्त रूप से "प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात्" सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -590,16 +642,6 @@ This primā facie view the Sūtra combats.
 
 > ... .... विकार-जननीमज्ञाम् अजाम् एकाम् इत्यादिभिर् अभिधीयते इति ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so held, it is stated in reply: "(The Brahman is) also the material cause (of the world), because (in the context), there can be no stultification of the proposition and of the examples illustrative of it" (Ved. Sūt. I. 4. 23).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत का प्रत्याख्यान करते हुए सूत्रकार सिद्धान्त रूप से "प्रकृतिश्च प्रतिज्ञादृष्टान्तानुपरोधात्" सूत्र प्रस्तुत करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -609,9 +651,22 @@ If it be so held, it is stated in reply: "(The Brahman is) also the material cau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Prakr̥ti, i.e. the material cause,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(He is) also the prakṛti, i.e., is also the material cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकृतिश्च अर्थात् वह उपादान भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -628,16 +683,6 @@ Prakr̥ti, i.e. the material cause,
 
 एवं प्राप्त इति - स्वभावमूलप्रकृतिव्यावृत्त्यर्थं प्रकृतिशब्दं व्याचष्टे - उपादानं चेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(He is) also the prakṛti, i.e., is also the material cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकृतिश्च अर्थात् वह उपादान भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -647,9 +692,22 @@ Prakr̥ti, i.e. the material cause,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not only the operative cause, is Brahman only;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that the Brahman is not merely the instrumental cause; the material cause also is the Brahman Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह निमित्त कारणमात्र नहीं है उपादान कारण भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -666,16 +724,6 @@ not only the operative cause, is Brahman only;
 
 सूत्रस्थ चशब्दं विवृण्वन् वाक्यार्थं योजयति - न निमित्तेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that the Brahman is not merely the instrumental cause; the material cause also is the Brahman Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह निमित्त कारणमात्र नहीं है उपादान कारण भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -686,9 +734,22 @@ The meaning is that the Brahman is not merely the instrumental cause; the materi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 this view being in harmony with the promissory declaration and the illustrative instances.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because (in the context in Chhānd. Up. VI) there can be no stultification of the proposition and of the examples illustrative of it. Indeed, the proposition and the examples illustrative of it (as given in the context) do not contradict each other, (as may be seen) thus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रतिज्ञा और दृष्टान्त दोनों, इस विषय में एकमत हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -708,16 +769,6 @@ this view being in harmony with the promissory declaration and the illustrative 
 कथम् इत्यत्राह - एवम् एव हीति।  
 बहु-दृष्टान्तोपादानं तात्पर्य-ज्ञापनार्थम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because (in the context in Chhānd. Up. VI) there can be no stultification of the proposition and of the examples illustrative of it. Indeed, the proposition and the examples illustrative of it (as given in the context) do not contradict each other, (as may be seen) thus.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रतिज्ञा और दृष्टान्त दोनों, इस विषय में एकमत हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -731,17 +782,14 @@ Why? Because (in the context in Chhānd. Up. VI) there can be no stultification 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The promissory declaration is the one referring to the knowledge of all things through the knowledge of one, 'Did you ever ask for that instruction by which that which is not heard becomes heard?' &c. (Cḥ, Up. VI, 1, 3).
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रतिज्ञा तावत् स्तब्धोऽस्युत तमादेशमप्राक्ष्यः येनाश्रतं श्रुतं भवत्यमतं मतमविज्ञातं विज्ञातम् (छां.६.१३) इत्येकविज्ञानेन सर्वविज्ञानविषया।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Surely, the proposition deals with the knowledge of all things through the knowledge of a certain one thing, as stated in the passage: "You are motionless (i.e., stupid). Did you ask for that Controlling Entity (ādeśa) by which what is not heard becomes heard, what is not thought becomes thought and what is unknown becomes known?" (Chhānd. Up. VI. 1. 3);
 </details>
@@ -749,6 +797,12 @@ Surely, the proposition deals with the knowledge of all things through the knowl
 <details><summary>ललित-कृष्णः</summary>
 
 प्रतिज्ञा जैसे — "हे सौम्य ! तुम स्तब्ध हो, क्या तुमने कभी किसी प्राज्ञ से उसे जानने की इच्छा की है? जिसे जानकर अश्रुत श्रुत, अचिन्त्य चिन्त्य, अज्ञात भी ज्ञात हो जाता है" इत्यादि में एक के ज्ञान से समस्तज्ञान की प्रतिज्ञा की गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रतिज्ञा तावत् स्तब्धोऽस्युत तमादेशमप्राक्ष्यः येनाश्रतं श्रुतं भवत्यमतं मतमविज्ञातं विज्ञातम् (छां.६.१३) इत्येकविज्ञानेन सर्वविज्ञानविषया।
 </details>
 </details>
 
@@ -765,17 +819,14 @@ Surely, the proposition deals with the knowledge of all things through the knowl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the illustrative instances are those which set forth the knowledge of the effect as resulting from the knowledge of the cause, 'As by one lump of clay there is made known all that is made of clay; as by one nugget of gold, &c.; as by one instrument for paring the nails,' &c. (Cḥ. Up. VI, 1, 4).
 </details>
 
-<details><summary>मूलम्</summary>
-
-दृष्टान्तश्च यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृण्मयं विज्ञातं स्यात् (छा.६.१.४), यथा सोम्यैकेन लोहमणिना (छा.६.१.६), यथा सौम्यैकेन नखनिकृन्तनेन (छां.६.१.६) इति कारणविज्ञानात्कार्यविज्ञानविषयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the examples illustrative of it deal with knowledge of produced effects as resulting from knowledge of their causes, as in the following passages: "My dear child, just as through (knowing) one lump of clay, all that is made up of clay becomes known" (Ibid. VI. 1. 4); "My dear child, just as through (knowing) a lump of gold (all that is made up of gold becomes known)" (Ibid. VI. 1. 5); "My dear child, just as by (knowing) a lump of iron (all that is made up of iron becomes known)" (Ibid. VI. 1. 6); and "Just as by (knowing) one pair of nail scissors (all the instruments become known)" (Ibid. VI. 1. 6).
 </details>
@@ -783,6 +834,12 @@ and the examples illustrative of it deal with knowledge of produced effects as r
 <details><summary>ललित-कृष्णः</summary>
 
 दृष्टांत जैसे — "हे सौम्य ! जैसे एक मिट्टी के ढेले से, संपूर्ण मिट्टी के पदार्थों का ज्ञान हो जाता है" तथा "एक लोहमणि से" "एक नहनिकृन्तन (नहन्ना) से" इत्यादि में कारण के ज्ञान से कार्य का ज्ञान होता है, ऐसे दृष्टांत दिए गए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दृष्टान्तश्च यथा सोम्यैकेन मृत्पिण्डेन सर्वं मृण्मयं विज्ञातं स्यात् (छा.६.१.४), यथा सोम्यैकेन लोहमणिना (छा.६.१.६), यथा सौम्यैकेन नखनिकृन्तनेन (छां.६.१.६) इति कारणविज्ञानात्कार्यविज्ञानविषयः।
 </details>
 </details>
 
@@ -796,9 +853,22 @@ and the examples illustrative of it deal with knowledge of produced effects as r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If Brahman were merely the operative cause of the world, the knowledge of the entire world would not result from the knowledge of Brahman;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the Brahman were merely the instrumental cause of the world, then through knowing Him the whole world will not become known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि ब्रह्म जगत् का निमित्त कारण मात्र है तो उसके ज्ञान से समस्त जगत् का ज्ञान नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -810,16 +880,6 @@ If Brahman were merely the operative cause of the world, the knowledge of the en
 
 अनुपरोधं विवृणोति - यदीति
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the Brahman were merely the instrumental cause of the world, then through knowing Him the whole world will not become known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि ब्रह्म जगत् का निमित्त कारण मात्र है तो उसके ज्ञान से समस्त जगत् का ज्ञान नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -830,9 +890,22 @@ If the Brahman were merely the instrumental cause of the world, then through kno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not any more than we know the pot when we know the potter. And thus scriptural declaration and illustrative instances would be stultified.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In fact, through knowing the potter etc., pots etc. do not become known. Therefore, there would be contradiction between the proposition and its illustrative examples.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि कुम्हार आदि की जानकारी से घड़े की जानकारी नहीं हो जाती। ऐसा मानने से प्रतिज्ञा और दृष्टांत में बाधा उपस्थित होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -844,16 +917,6 @@ not any more than we know the pot when we know the potter. And thus scriptural d
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उक्तमुपपादयति - न हीति। एवं विपर्यये अनुपपत्तिरुक्ता।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In fact, through knowing the potter etc., pots etc. do not become known. Therefore, there would be contradiction between the proposition and its illustrative examples.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि कुम्हार आदि की जानकारी से घड़े की जानकारी नहीं हो जाती। ऐसा मानने से प्रतिज्ञा और दृष्टांत में बाधा उपस्थित होती है।
 </details>
 </details>
 
@@ -867,9 +930,22 @@ In fact, through knowing the potter etc., pots etc. do not become known. Therefo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if Brahman is the general material cause, then the knowledge of Brahman implies the knowledge of its effect, i.e. the world, in the same way as the knowledge of such special material causes as a lump of clay, a nugget of gold, an instrument for paring the nails, implies the knowledge of all things made of clay, gold or iron – such as pots, bracelets, diadems, hatchets, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the Brahman alone is the material cause of the world, then just as through knowing the material causes like a lump of clay, a lump of gold and a lump of iron, there results the knowledge of their (respective) effects such as pots and dishes, bracelets and crowns, hatchets and axes, similarly, through knowing the Brahman who constitutes the material cause of all the world, the whole universe, which is the produced effect, becomes known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म को उपादान कारण मानने से ही, उसके कार्य रूप समस्त जगत् का ज्ञान हो सकता है, जैसे कि — उपादान कारण रूप मिट्टी, सोना, लोहा आदि की जानकारी से, उनसे निर्मित, घड़ा, मटकी, कंगन, मुकुट, कुठार आदि का ज्ञान हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -880,16 +956,6 @@ But if Brahman is the general material cause, then the knowledge of Brahman impl
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथोक्तार्थोपपत्तिमाह - ब्रह्मण एवेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the Brahman alone is the material cause of the world, then just as through knowing the material causes like a lump of clay, a lump of gold and a lump of iron, there results the knowledge of their (respective) effects such as pots and dishes, bracelets and crowns, hatchets and axes, similarly, through knowing the Brahman who constitutes the material cause of all the world, the whole universe, which is the produced effect, becomes known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म को उपादान कारण मानने से ही, उसके कार्य रूप समस्त जगत् का ज्ञान हो सकता है, जैसे कि — उपादान कारण रूप मिट्टी, सोना, लोहा आदि की जानकारी से, उनसे निर्मित, घड़ा, मटकी, कंगन, मुकुट, कुठार आदि का ज्ञान हो जाता है।
 </details>
 </details>
 
@@ -902,9 +968,22 @@ If the Brahman alone is the material cause of the world, then just as through kn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For an effect is not a substance different from its cause, but the cause itself which has passed into a different state. The initial declaration thus being confirmed by the instances of clay and its products, &c., which stand in the relation of cause and effect, we conclude that Brahman only is the material cause of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The effect is nothing else than the cause itself passing into a different condition, and not a different substance. Thus, by means of the illustrative examples of the clay and its modifications etc., which exist in the form of cause and effect, the proposition (under reference) is proved. Therefore, it is definitely determined that the Brahman is the material cause also (of the world).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अवस्थान्तर की प्राप्ति ही तो कार्य है, वस्तु का बदल जाना कभी कार्य नहीं कहलाता। ऐसे कारण कार्य भाव मानने से मिट्टी और उनके विकार घट आदि की तरह ब्रह्म और उसका कार्यरूप जगत् प्रतिज्ञानुसार निश्चित होता है, इससे यह भी निश्चित है कि ब्रह्म, उपादान कारण भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -933,16 +1012,6 @@ For an effect is not a substance different from its cause, but the cause itself 
 विशेषण-भूत-मृद्-द्रव्य-मात्रस्य कार्य-कारण-भावो लोक-प्रसिद्धत्वाद्दृष्टान्तीकृतः,  
 तत् तद् अवस्थ-द्रव्य-शरीरकस्यैव ब्रह्मणः कार्य-कारण-भावस् तु लोक-प्रसिद्धत्वाभावाद्दार्ष्ठान्तिक इति प्रतिज्ञादृष्टान्तानुपरोधः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The effect is nothing else than the cause itself passing into a different condition, and not a different substance. Thus, by means of the illustrative examples of the clay and its modifications etc., which exist in the form of cause and effect, the proposition (under reference) is proved. Therefore, it is definitely determined that the Brahman is the material cause also (of the world).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अवस्थान्तर की प्राप्ति ही तो कार्य है, वस्तु का बदल जाना कभी कार्य नहीं कहलाता। ऐसे कारण कार्य भाव मानने से मिट्टी और उनके विकार घट आदि की तरह ब्रह्म और उसका कार्यरूप जगत् प्रतिज्ञानुसार निश्चित होता है, इससे यह भी निश्चित है कि ब्रह्म, उपादान कारण भी है।
-</details>
 </details>
 
 ## निमित्तोपादानयोर्भेदस्य श्रौतत्वनिरासः
@@ -962,9 +1031,22 @@ The effect is nothing else than the cause itself passing into a different condit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That Scripture teaches the operative and the material causes to be separate, is not true; it rather teaches the unity of the two. For in the text, 'Have you asked for that ādeśa (above, and generally, understood to mean "instruction"), by which that which is not heard becomes heard?' the word 'ādeśa' has to be taken to mean _ruler_, in agreement with the text, 'by the command – or rule – of that Imperishable sun and moon stand apart' (Br̥. Up. III, 8, 9),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been already stated above to the effect that the distinction in nature between the instrumental cause and the material cause is made out from the scripture itself—this is not right. For what is made out therefrom is the identity between the instrumental and the material cause, as in the following passage:—"Did you ask for that Ādeśa by knowing which all that is not heard becomes heard?" (Chhānd. Up. VI. 1. 3). The word 'ādeśa' means that by which (others) are directed, he by whom commands are given. For it is stated in the Śruti: "Oh Gārgī, under the supreme command (praśāsana) of that Akṣara (the sun and the moon are held apart)" (Bṛih. Up. III. 8. 9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि — निमित्त और उपादान का भेद तो श्रुति से ही प्रतीत होता है, यह कहना भी गलत है; "जिससे अश्रुत भी श्रुत हो जाता है" इत्यादि वाक्य ही निमित्त और उपादान की एकता बतला रहा है। जिसके द्वारा आदिष्ट अर्थात् उत्तमरूप से शासित हो, उसे आदेश कहते हैं, इस आदेश की बात "इस अक्षर के प्रशासन में सूर्य और चंद्र स्थिर हैं" इत्यादि वाक्य में कही गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1001,16 +1083,6 @@ That Scripture teaches the operative and the material causes to be separate, is 
 
 प्रशासितृत्वे ब्रह्मणः सिद्धे हि एवं वर्णनीयमित्य् अत्राह - एतस्य वा इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been already stated above to the effect that the distinction in nature between the instrumental cause and the material cause is made out from the scripture itself—this is not right. For what is made out therefrom is the identity between the instrumental and the material cause, as in the following passage:—"Did you ask for that Ādeśa by knowing which all that is not heard becomes heard?" (Chhānd. Up. VI. 1. 3). The word 'ādeśa' means that by which (others) are directed, he by whom commands are given. For it is stated in the Śruti: "Oh Gārgī, under the supreme command (praśāsana) of that Akṣara (the sun and the moon are held apart)" (Bṛih. Up. III. 8. 9).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि — निमित्त और उपादान का भेद तो श्रुति से ही प्रतीत होता है, यह कहना भी गलत है; "जिससे अश्रुत भी श्रुत हो जाता है" इत्यादि वाक्य ही निमित्त और उपादान की एकता बतला रहा है। जिसके द्वारा आदिष्ट अर्थात् उत्तमरूप से शासित हो, उसे आदेश कहते हैं, इस आदेश की बात "इस अक्षर के प्रशासन में सूर्य और चंद्र स्थिर हैं" इत्यादि वाक्य में कही गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1019,6 +1091,21 @@ What has been already stated above to the effect that the distinction in nature 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The subject (of the predication of commanding) is intended to be denoted (here by the word 'ādeśa') as being the immediate cause most efficient (in the action of commanding). (Note 703)
+
+> **Note 703:** Ādeśa has been taken by Śaṅkara to mean upadeśyam, that which is to be taught. Rāmānuja understands it to be that by which commands are given. The word is formed from the root diś with the preposition ā and the suffix ghañ. This suffix cannot be used in respect of a word formed to mean something standing in a nominative relation to the verbal root. Śaṅkara uses the accusative and Rāmānuja the instrumental case in deriving the meaning. Śaṅkara relies on the suffix; the root, however, is given an unusual meaning; and to refer to the Brahman as something to be taught does not distinguish Him in any way. Rāmānuja relies on the root meaning, which also helps to characterise the Brahman distinctively as the Supreme Commander. But he is obliged to identify the means of commanding with the commanding agent. See Raṅgarāmānuja's commentary on Chhānd. Up. (VI. 1. 1) for an elaborate grammatical discussion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म ही क्रियासिद्धि के प्रधान उपाय हैं, इसलिए वे ही कर्त्ता रूप से विवक्षित हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1045,18 +1132,6 @@ What has been already stated above to the effect that the distinction in nature 
 न हि गवये बुभुत्सिते चतुष्पाद्गवय इत्य् उपदेशो युक्तः,  
 तस्मात् प्रकृत्य्-अर्थस्वारस्यमर्थौचित्यं चाभ्यधिकम् इति वैषम्यम्,
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The subject (of the predication of commanding) is intended to be denoted (here by the word 'ādeśa') as being the immediate cause most efficient (in the action of commanding). (Note 703)
-
-> **Note 703:** Ādeśa has been taken by Śaṅkara to mean upadeśyam, that which is to be taught. Rāmānuja understands it to be that by which commands are given. The word is formed from the root diś with the preposition ā and the suffix ghañ. This suffix cannot be used in respect of a word formed to mean something standing in a nominative relation to the verbal root. Śaṅkara uses the accusative and Rāmānuja the instrumental case in deriving the meaning. Śaṅkara relies on the suffix; the root, however, is given an unusual meaning; and to refer to the Brahman as something to be taught does not distinguish Him in any way. Rāmānuja relies on the root meaning, which also helps to characterise the Brahman distinctively as the Supreme Commander. But he is obliged to identify the means of commanding with the commanding agent. See Raṅgarāmānuja's commentary on Chhānd. Up. (VI. 1. 1) for an elaborate grammatical discussion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म ही क्रियासिद्धि के प्रधान उपाय हैं, इसलिए वे ही कर्त्ता रूप से विवक्षित हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1072,9 +1147,22 @@ The subject (of the predication of commanding) is intended to be denoted (here b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so that the passage means, 'Have you asked for that Ruler by whom, when heard and known, even that which is not heard and known, becomes heard and known?' This clearly shows the unity of the operative (ruling or supervising) cause and the material cause; taken in conjunction with the subsequent declaration of the unity of the cause previous to creation, 'Being only, this was in the beginning, one only,' and the denial of a further operative cause implied in the further qualification 'advitīyam,' i.e. 'without a second.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(So the text about the ādeśa means): Did you ask for (knowledge of) that Ruler by knowing whom what is unheard becomes heard? That is to say, by hearing of Him who is the supreme ruler and the presiding deity, even what is unheard becomes heard. Thus, oneness is definitely made out to exist between the instrumental and the material cause. (This is also made out) because, from the passage, "Existence alone, my dear child, this was in the beginning, one only (without a second)" (Chhānd. Up. VI. 2. 1), oneness (between the instrumental and the material cause) is ascertained to exist before the creation of the world, and because also, from the use of the expression, "without a second", another presiding deity (than the Brahman) is denied to exist in relation to the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस आदेष्टा (शासक) के विषय में कहा गया कि "जिसको जान लेने से अश्रुत भी श्रुत हो जाता है" अर्थात् जो आदेष्टा (प्रकृति का अधिष्ठाता) है, उसके श्रुत हो जाने पर, अन्यान्य अश्रुत विषय भी श्रुत हो जाते हैं। इस कथन से निमित्त और उपादान की एकता प्रमाणित होती है। "हे सौम्य ! सृष्टि के पूर्व यह जगत् सत् स्वरूप ही था" इस श्रुति में एकत्वावधारणता बतलाने वाली अद्वितीयता बतलाई गई है, जिससे किसी अन्य की अधिष्ठातृता का निवारण हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1095,16 +1183,6 @@ so that the passage means, 'Have you asked for that Ruler by whom, when heard an
 प्राक्सृष्टेर् एकत्वावधारणन्तु निमित्तोपादान-भेदेन घटते,  
 अतः एकत्वावधारणं च हेतुः, अधिष्ठात्र्-अन्तर-निवारणं च हेतुर् इत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(So the text about the ādeśa means): Did you ask for (knowledge of) that Ruler by knowing whom what is unheard becomes heard? That is to say, by hearing of Him who is the supreme ruler and the presiding deity, even what is unheard becomes heard. Thus, oneness is definitely made out to exist between the instrumental and the material cause. (This is also made out) because, from the passage, "Existence alone, my dear child, this was in the beginning, one only (without a second)" (Chhānd. Up. VI. 2. 1), oneness (between the instrumental and the material cause) is ascertained to exist before the creation of the world, and because also, from the use of the expression, "without a second", another presiding deity (than the Brahman) is denied to exist in relation to the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस आदेष्टा (शासक) के विषय में कहा गया कि "जिसको जान लेने से अश्रुत भी श्रुत हो जाता है" अर्थात् जो आदेष्टा (प्रकृति का अधिष्ठाता) है, उसके श्रुत हो जाने पर, अन्यान्य अश्रुत विषय भी श्रुत हो जाते हैं। इस कथन से निमित्त और उपादान की एकता प्रमाणित होती है। "हे सौम्य ! सृष्टि के पूर्व यह जगत् सत् स्वरूप ही था" इस श्रुति में एकत्वावधारणता बतलाने वाली अद्वितीयता बतलाई गई है, जिससे किसी अन्य की अधिष्ठातृता का निवारण हो जाता है।
-</details>
 </details>
 
 ## उक्तेऽर्थे मन्त्रिकोपनिषद्विरोधशङ्का-परिहारौ
@@ -1121,9 +1199,22 @@ so that the passage means, 'Have you asked for that Ruler by whom, when heard an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But how then have we to understand texts such as the one quoted above (from the Cūlika-Upanishad) which declare Prakr̥ti to be eternal and the material cause of the world?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be asked how, if it were so (i.e., if the Brahman were also the material cause), it is appropriate for the prakṛti (matter) through being devoid of beginning and end, to possess eternality and also to possess the character of being the material cause of the world, as stated in the following and other similar passages: "She (i.e., matter) is the mother of all modifications" (Chūlikā Up. 3); "The cow (i.e., matter) is without beginning and end" (Chūlikā Up. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रश्न होता है कि एकमात्र ब्रह्म को ही कारण मान लेंगे तो, "विकारों की जननी" "आदि अन्त रहित गौ" इत्यादि वाक्यों में जो प्रकृति की आद्यन्तरहितनित्यता और जगत् उपादानता बतलाई गई है, उसका समाधान कैसे होगा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1139,16 +1230,6 @@ so that the passage means, 'Have you asked for that Ruler by whom, when heard an
 
 प्रकृतेर्ब्रह्मोपादानकत्वमयुक्तम्, तस्यास्तु नित्यत्वश्रवणात्; अतः सैवोपादानम् इति ब्रह्म निमित्तमेवेत्याशयः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be asked how, if it were so (i.e., if the Brahman were also the material cause), it is appropriate for the prakṛti (matter) through being devoid of beginning and end, to possess eternality and also to possess the character of being the material cause of the world, as stated in the following and other similar passages: "She (i.e., matter) is the mother of all modifications" (Chūlikā Up. 3); "The cow (i.e., matter) is without beginning and end" (Chūlikā Up. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रश्न होता है कि एकमात्र ब्रह्म को ही कारण मान लेंगे तो, "विकारों की जननी" "आदि अन्त रहित गौ" इत्यादि वाक्यों में जो प्रकृति की आद्यन्तरहितनित्यता और जगत् उपादानता बतलाई गई है, उसका समाधान कैसे होगा?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1158,9 +1239,22 @@ It may however be asked how, if it were so (i.e., if the Brahman were also the m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Prakr̥ti, we reply, in such passages denotes Brahman in its causal phase when names and forms are not yet distinguished.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is replied to as follows. In that case also, the Brahman, who is undifferentiated by names and forms and who exists in the condition of cause, is Himself denoted by the word 'prakṛti',
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसका उत्तर देते हैं कि उन वाक्यों में भी अव्यक्त नामरूप वाले कारणावस्थ ब्रह्म को ही प्रकृति शब्द से बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1177,16 +1271,6 @@ Prakr̥ti, we reply, in such passages denotes Brahman in its causal phase when n
 
 तदुच्यत इति - प्रकृति-शब्देन प्रकृति-वाचकशब्देनेत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is replied to as follows. In that case also, the Brahman, who is undifferentiated by names and forms and who exists in the condition of cause, is Himself denoted by the word 'prakṛti',
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसका उत्तर देते हैं कि उन वाक्यों में भी अव्यक्त नामरूप वाले कारणावस्थ ब्रह्म को ही प्रकृति शब्द से बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1196,9 +1280,17 @@ It is replied to as follows. In that case also, the Brahman, who is undifferenti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For a principle independent of Brahman does not exist,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because there is no separable entity existing apart from the Brahman.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1209,11 +1301,6 @@ For a principle independent of Brahman does not exist,
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ब्रह्म-व्यतिरिक्तवस्त्व्-अन्तराभावात् - युत-सिद्धवस्त्व्-अन्तराभावादित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because there is no separable entity existing apart from the Brahman.
 </details>
 </details>
 
@@ -1229,9 +1316,22 @@ because there is no separable entity existing apart from the Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as we know from texts such as 'Everything abandons him who views anything as apart from the Self; and 'But where for him the Self has become all, whereby should he see whom?' (Br̥. Up. II, 4, 6; 15).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The following scriptural texts also are to the same effect: "All things abandon (or scorn) him who knows all things as apart from the Self" (Bṛih. Up. II. 4. 6 & IV. 5. 7); "Where, to one, all things become the Self, indeed, then by what (independent organ) should one (independently) see whom?" (Bṛih. Up. IV. 5. 15 & II. 4. 14).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वैसी ही बात अन्य श्रुतियों में भी जैसे — "सब उसका विरोध करते हैं, जो इस जगत् को ब्रह्म से भिन्न मानते हैं" "जब यह सब कुछ आत्मा ही है तो किससे किसको जाना जाय?" इत्यादि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1250,16 +1350,6 @@ as we know from texts such as 'Everything abandons him who views anything as apa
 न द्रष्टृ-दृश्य-निषेध इह प्रतिपाद्यः, "यत्र त्वस्य सर्वमात्मैवाभू"दिति स्व-वाक्यैक-देशेन "सर्वं ह पश्यः पश्यती "त्यादिवाक्यान्तरेण च ब्रह्मात्मकत्वेन सर्वानुभवस्य विहितत्वात्।  
 स्वनिष्ठवस्त्व्-अन्तराभावे श्रुतिर् उक्ता।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The following scriptural texts also are to the same effect: "All things abandon (or scorn) him who knows all things as apart from the Self" (Bṛih. Up. II. 4. 6 & IV. 5. 7); "Where, to one, all things become the Self, indeed, then by what (independent organ) should one (independently) see whom?" (Bṛih. Up. IV. 5. 15 & II. 4. 14).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वैसी ही बात अन्य श्रुतियों में भी जैसे — "सब उसका विरोध करते हैं, जो इस जगत् को ब्रह्म से भिन्न मानते हैं" "जब यह सब कुछ आत्मा ही है तो किससे किसको जाना जाय?" इत्यादि
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1272,9 +1362,22 @@ The following scriptural texts also are to the same effect: "All things abandon 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consider also the texts, 'All this is Brahman' (Cḥ. Up. III, 14, 1); and 'All this has its Self in that' (Cḥ. Up. VI, 8, 7); which declare that the world whether in its causal or its effected condition has Brahman for its Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is also the further reason that the scriptures declare as follows: "All this indeed is the Brahman" (Chhānd. Up. III. 14. 1); "All this has Him for its Self" (Chhānd. Up. VI. 8. 7). Thus, it is made out (from these texts) that the whole world, both in its condition of cause and in its condition of effect, has the Brahman for its Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "यह सब कुछ ब्रह्म ही है" "यह सब ब्रह्मात्मक ही है" इत्यादि से कार्यावस्थ और कारणावस्थ समस्त जगत् को ब्रह्मात्मक बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1291,16 +1394,6 @@ Consider also the texts, 'All this is Brahman' (Cḥ. Up. III, 14, 1); and 'All 
 
 अथ सर्वस्य तद् आत्मकत्वे श्रुतिमाह -सर्वं खल्व् इति।  
 एवं व्यतिरेको ऽन्वयश् चोक्तः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is also the further reason that the scriptures declare as follows: "All this indeed is the Brahman" (Chhānd. Up. III. 14. 1); "All this has Him for its Self" (Chhānd. Up. VI. 8. 7). Thus, it is made out (from these texts) that the whole world, both in its condition of cause and in its condition of effect, has the Brahman for its Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "यह सब कुछ ब्रह्म ही है" "यह सब ब्रह्मात्मक ही है" इत्यादि से कार्यावस्थ और कारणावस्थ समस्त जगत् को ब्रह्मात्मक बतलाया गया है।
 </details>
 </details>
 
@@ -1328,9 +1421,22 @@ There is also the further reason that the scriptures declare as follows: "All th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The relation of the world to Brahman has to be conceived in agreement with scriptural texts such as 'He who moves within the earth,' &c., up to 'He who moves within the Imperishable'; and 'He who dwells within the earth,' &c., up to 'He who dwells within the Self (Br̥. Up. III, 7, 3-23). The highest Brahman, having the whole aggregate of non-sentient and sentient beings for its body, ever is the Self of all. Sometimes, however, names and forms are not evolved, not distinguished in Brahman; at other times they are evolved, distinct.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. It is declared in the scriptural passage, beginning with "He who is moving within the earth, whose body is the earth, whom the earth does not know" and (ending with) "He who is moving within the avyakta, whose body is the avyakta, whom the avyakta does not know... He who is moving within the akṣara, whose body is the akṣara, whom the akṣara does not know" (Sub. Up. VII); (and) in the passage beginning with "He who, dwelling in the earth, is inside the earth, whom the earth does not know, whose body is the earth, (and) who internally rules the earth" and (ending with) "He who, dwelling in the (individual) self, is within the self, whom the self does not know, whose body is the self and who internally rules the self, He is thy Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 3 to 22);—that the Supreme Brahman is always the Self of all things, owing to His having all the intelligent and non-intelligent things as His body; that He is sometimes differentiated by names and forms and sometimes undifferentiated by names and forms;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि — "जो पृथ्वी में संचरण करता है, पृथ्वी ही जिसका शरीर है, जिसे पृथ्वी नहीं जानती" इत्यादि से प्रारंभ करके "जो अव्यक्त में संचरण करता है, अव्यक्त ही जिसका शरीर है, अव्यक्त जिसे नहीं जानता" "जो अक्षर में संचरण करता है, अक्षर ही जिसका शरीर है, अक्षर जिसे नहीं जानता" यहाँ तक तथा — "जो पृथ्वी में स्थित है, उस अन्तर्यामी को पृथिवी नहीं जानती, पृथ्वी ही उसका शरीर है, वह अन्तर्यामी ही पृथ्वी का संयमन करता है" इत्यादि से प्रारंभ करके "जो आत्मा में स्थित है, उस अन्तर्यामी को आत्मा नहीं जानता, आत्मा ही उसका शरीर है, वह अन्तर्यामी ही आत्मा का संयमन करता है वह अन्तर्यामी ही अमृत है" यहाँ तक बतलाया गया कि समस्त जड चेतन शरीरवाला, सर्वदा, सर्वात्मा वह परब्रह्म कभी विभक्त नामरूप वाला और कभी अविभक्त नाम रूपवाला होता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1352,16 +1458,6 @@ The relation of the world to Brahman has to be conceived in agreement with scrip
 
 प्रकृति-पुरुषकालविशिष्टमेव कारणं चेत् कारणावस्था तस्यां चैकत्वं, कार्यावस्था, तस्यां च बहुत्वं, ब्रह्मणः कारणत्वं चिदचितोः कार्यत्वं च कथं घटत इत्याशङ्कयाह - कदाचिद्विभक्तेति। कदाचित् - सिसृक्षोत्तरकालम्, कदाचित् - सञ्जिहीर्षोत्तरकालम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. It is declared in the scriptural passage, beginning with "He who is moving within the earth, whose body is the earth, whom the earth does not know" and (ending with) "He who is moving within the avyakta, whose body is the avyakta, whom the avyakta does not know... He who is moving within the akṣara, whose body is the akṣara, whom the akṣara does not know" (Sub. Up. VII); (and) in the passage beginning with "He who, dwelling in the earth, is inside the earth, whom the earth does not know, whose body is the earth, (and) who internally rules the earth" and (ending with) "He who, dwelling in the (individual) self, is within the self, whom the self does not know, whose body is the self and who internally rules the self, He is thy Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 3 to 22);—that the Supreme Brahman is always the Self of all things, owing to His having all the intelligent and non-intelligent things as His body; that He is sometimes differentiated by names and forms and sometimes undifferentiated by names and forms;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि — "जो पृथ्वी में संचरण करता है, पृथ्वी ही जिसका शरीर है, जिसे पृथ्वी नहीं जानती" इत्यादि से प्रारंभ करके "जो अव्यक्त में संचरण करता है, अव्यक्त ही जिसका शरीर है, अव्यक्त जिसे नहीं जानता" "जो अक्षर में संचरण करता है, अक्षर ही जिसका शरीर है, अक्षर जिसे नहीं जानता" यहाँ तक तथा — "जो पृथ्वी में स्थित है, उस अन्तर्यामी को पृथिवी नहीं जानती, पृथ्वी ही उसका शरीर है, वह अन्तर्यामी ही पृथ्वी का संयमन करता है" इत्यादि से प्रारंभ करके "जो आत्मा में स्थित है, उस अन्तर्यामी को आत्मा नहीं जानता, आत्मा ही उसका शरीर है, वह अन्तर्यामी ही आत्मा का संयमन करता है वह अन्तर्यामी ही अमृत है" यहाँ तक बतलाया गया कि समस्त जड चेतन शरीरवाला, सर्वदा, सर्वात्मा वह परब्रह्म कभी विभक्त नामरूप वाला और कभी अविभक्त नाम रूपवाला होता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1372,17 +1468,14 @@ What is said is this. It is declared in the scriptural passage, beginning with "
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the latter state Brahman is called an effect and manifold; in the former it is called one, without a second, the cause.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यदा विभक्तनामरूपं तदा तदेव बहुत्वेन कार्यत्वेन चोच्यते; यदा चाविभक्तनामरूपं तदैकमद्वितीयं कारणमिति च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 that when He is differentiated by names and forms, then He is Himself said to be manifold and to be in the condition of effect; and that when He is undifferentiated by names and forms, then He is said to be one only without a second, and the cause.
 </details>
@@ -1390,6 +1483,12 @@ that when He is differentiated by names and forms, then He is Himself said to be
 <details><summary>ललित-कृष्णः</summary>
 
 जब वह विभक्त नाम रूप वाला होता है, तब उसे अनेक कार्यों के रूप में वर्णन किया जाता है और जब वह अविभक्त नाम रूपवाला रहता है, तो उसे "एक वही अद्वितीय कारण है" ऐसा कहा जाता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदा विभक्तनामरूपं तदा तदेव बहुत्वेन कार्यत्वेन चोच्यते; यदा चाविभक्तनामरूपं तदैकमद्वितीयं कारणमिति च ।
 </details>
 </details>
 
@@ -1403,9 +1502,22 @@ that when He is differentiated by names and forms, then He is Himself said to be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This causal state of Brahman is meant where the text quoted above speaks of the cow without beginning and end, giving birth to effects, and so on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That condition of cause, which thus belongs to the Supreme Brahman who has always all the intelligent and non-intelligent things as His body, and which is undifferentiated by names and forms, is described in the following and other similar scriptural passages: "The cow (i.e., matter) is without beginning and end" (Chūlikā Up. 5); "It (i.e., matter) is the mother of all the modifications and is ignorant" (Chūlikā Up. 3); and "It (i.e., matter) is unborn, is one" (Śvet. Up. IV. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार सदा जड चेतन शरीर उस परब्रह्म की अविभक्त नामवाली कारणावस्था को "आदि अन्त रहित गौ" "विकारजननी" "एका अजा" इत्यादि नामों से बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1427,16 +1539,6 @@ This causal state of Brahman is meant where the text quoted above speaks of the 
 
 नावस्थानित्यत्व-विवक्षयोच्यते, किन्तु कारणावस्थोपलक्षित-द्रव्य-नित्यत्वमभिधीयत इत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That condition of cause, which thus belongs to the Supreme Brahman who has always all the intelligent and non-intelligent things as His body, and which is undifferentiated by names and forms, is described in the following and other similar scriptural passages: "The cow (i.e., matter) is without beginning and end" (Chūlikā Up. 5); "It (i.e., matter) is the mother of all the modifications and is ignorant" (Chūlikā Up. 3); and "It (i.e., matter) is unborn, is one" (Śvet. Up. IV. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार सदा जड चेतन शरीर उस परब्रह्म की अविभक्त नामवाली कारणावस्था को "आदि अन्त रहित गौ" "विकारजननी" "एका अजा" इत्यादि नामों से बतलाया गया है।
-</details>
 </details>
 
 ## उक्ततात्पर्यस्य सुबालश्रुत्यादिविरोधपरिहारः
@@ -1452,9 +1554,22 @@ That condition of cause, which thus belongs to the Supreme Brahman who has alway
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, the text, 'The great one is merged in the Unevolved, the Unevolved is merged in the Imperishable,' intimates that the Unevolved originates and again passes away;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said from the scriptural passage relating to the dissolution of the world, viz., "The mahat is absorbed into the avyakta, the avyakta into the akṣara" (Sub. Up. II), that the avyakta is made to possess origination and destruction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रश्न यह होता है कि — "महान् अव्यक्त में लीन हो जाता है, अव्यक्त अक्षर में विलीन हो जाता है" इस प्रलय को बतलाने वाली श्रुति से तो उत्पत्ति और प्रलय कार्य अव्यक्त (प्रकृति) का ही प्रतीत होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1476,16 +1591,6 @@ But, the text, 'The great one is merged in the Unevolved, the Unevolved is merge
 -अविभक्त-नाम-रूपप्रधानविशिष्टब्रह्मणः कारणत्वमनुपपन्नम्, अविभक्त-नाम-रूपस्य सूक्ष्मावस्थस्य  
 अव्यक्त-शब्द-वाच्यस्याप्युत्पत्ति-प्रलय-श्रवणादित्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said from the scriptural passage relating to the dissolution of the world, viz., "The mahat is absorbed into the avyakta, the avyakta into the akṣara" (Sub. Up. II), that the avyakta is made to possess origination and destruction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रश्न यह होता है कि — "महान् अव्यक्त में लीन हो जाता है, अव्यक्त अक्षर में विलीन हो जाता है" इस प्रलय को बतलाने वाली श्रुति से तो उत्पत्ति और प्रलय कार्य अव्यक्त (प्रकृति) का ही प्रतीत होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1500,17 +1605,14 @@ It may, however, be said from the scriptural passage relating to the dissolution
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and similarly the Mahābhārata says, 'from that there sprung the Non-evolved comprising the three guṇas; the Non-evolved is merged in the indivisible Person.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा च महाभारते तस्मादव्यक्तमुत्पन्नं त्रिगुणं द्विजसत्तम (म.भा.शा.मोक्ष.८.१३) अव्यक्तं पुरुषे ब्रह्मन्निष्क्रिये सम्प्रलीयते इति। (म.भा.शा.मोक्ष.८.१४)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, it is also stated in the Mahābhārata: "Oh thou best among the twice-born, the avyakta characterised by the three qualities (of sattva, rajas and tamas) was born out of that" (M. B. XII. 342. 32); "Oh Brahmin, the avyakta is fully absorbed into the Puruṣa who is destitute of actions" (M. B. XII. 347. 31). (Note 704)
 
@@ -1523,6 +1625,12 @@ Similarly, it is also stated in the Mahābhārata: "Oh thou best among the twice
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा च महाभारते तस्मादव्यक्तमुत्पन्नं त्रिगुणं द्विजसत्तम (म.भा.शा.मोक्ष.८.१३) अव्यक्तं पुरुषे ब्रह्मन्निष्क्रिये सम्प्रलीयते इति। (म.भा.शा.मोक्ष.८.१४)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नैष दोषः, अचिद्-वस्तु-शरीरस्य ब्रह्मणो ऽव्यक्त-शब्द-वाच्यायास् त्रि-गुणावस्थायाः कार्यत्वात्।
@@ -1530,9 +1638,22 @@ Similarly, it is also stated in the Mahābhārata: "Oh thou best among the twice
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 These texts, we reply, present no real difficulty. For Brahman having non-sentient matter for its body, that state which consists of the three guṇas and is denoted by the term 'Unevolved' is something effected.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is nothing wrong, because what is denoted by the word 'avyakta' and is conditioned by the three qualities (viz., the prakṛti or matter) is a produced effect of the Brahman who has the non-intelligent thing (i.e., matter) for His body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ठीक है इसमें कोई दोष नहीं आता; अचेतनात्मक शरीरवाले ब्रह्म की जो त्रिगुणात्मक अव्यक्त अवस्था है वही तो कार्य रूप में व्यक्त हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1550,16 +1671,6 @@ These texts, we reply, present no real difficulty. For Brahman having non-sentie
 नैष इति - अचिद्वस्तुनो ऽव्यक्तावस्थाया अपि सूक्ष्मावस्था-सम्भवात्  
 तद् अवस्था-चिद्विशिष्टं ब्रह्माव्यक्त-कारणम् इत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is nothing wrong, because what is denoted by the word 'avyakta' and is conditioned by the three qualities (viz., the prakṛti or matter) is a produced effect of the Brahman who has the non-intelligent thing (i.e., matter) for His body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ठीक है इसमें कोई दोष नहीं आता; अचेतनात्मक शरीरवाले ब्रह्म की जो त्रिगुणात्मक अव्यक्त अवस्था है वही तो कार्य रूप में व्यक्त हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1573,9 +1684,24 @@ This is nothing wrong, because what is denoted by the word 'avyakta' and is cond
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the text, 'When there was darkness, neither day nor night,' states that also in a total pralaya non-sentient matter having Brahman for its Self continues to exist in a highly subtle condition. This highly subtle matter stands to Brahman the cause of the world in the relation of a mode (prakāra), and it is Brahman viewed as having such a mode that the text from the Cūl. Upanishad refers to.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The passage, "When there is tamas, then there is neither day nor night..." (Śvet. Up. IV. 18), declares that even at the time of universal dissolution, the non-intelligent thing (i.e., matter) having the Brahman for its Self exists in a very subtle condition. (Note 705) Hence the non-intelligent thing, which forms a mode of the Supreme Brahman who is the cause of the world, and which is very subtle, is undoubtedly eternal. Therefore the Brahman Himself, who has that (non-intelligent thing) as His mode, is dealt with in the passage, "The cow (i.e., matter) is without beginning and end" (Chūlikā Up. 5), and other similar texts.
+
+> **Note 705:** This non-intelligent thing in an extremely subtle condition is known by the name of avibhakta-tamas. See Note 185, Vol. I.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"प्रलयकाल में जब तम ही था, दिन रात कुछ नहीं था" ऐसी आत्यंतिक प्रलय की अवस्था में भी ब्रह्मात्मक अति सूक्ष्म अचेतन वस्तु का अस्तित्व बतलाया गया है। इससे ज्ञात होता है कि — जगत् के कारण परब्रह्म की ही, प्रकार रूप, अति सूक्ष्म अचित् वस्तु नित्य है; उस अवस्था वाले ब्रह्म का ही "गौरनाद्यंतवती" इत्यादि श्रुतियों में उल्लेख किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1596,18 +1722,6 @@ And the text, 'When there was darkness, neither day nor night,' states that also
 
 शब्दवैजात्यमर्थवैजात्यनिबन्धनम्, अर्थवैजात्यञ्च सकलश्रुत्यनुसारेण भवतीति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The passage, "When there is tamas, then there is neither day nor night..." (Śvet. Up. IV. 18), declares that even at the time of universal dissolution, the non-intelligent thing (i.e., matter) having the Brahman for its Self exists in a very subtle condition. (Note 705) Hence the non-intelligent thing, which forms a mode of the Supreme Brahman who is the cause of the world, and which is very subtle, is undoubtedly eternal. Therefore the Brahman Himself, who has that (non-intelligent thing) as His mode, is dealt with in the passage, "The cow (i.e., matter) is without beginning and end" (Chūlikā Up. 5), and other similar texts.
-
-> **Note 705:** This non-intelligent thing in an extremely subtle condition is known by the name of avibhakta-tamas. See Note 185, Vol. I.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"प्रलयकाल में जब तम ही था, दिन रात कुछ नहीं था" ऐसी आत्यंतिक प्रलय की अवस्था में भी ब्रह्मात्मक अति सूक्ष्म अचेतन वस्तु का अस्तित्व बतलाया गया है। इससे ज्ञात होता है कि — जगत् के कारण परब्रह्म की ही, प्रकार रूप, अति सूक्ष्म अचित् वस्तु नित्य है; उस अवस्था वाले ब्रह्म का ही "गौरनाद्यंतवती" इत्यादि श्रुतियों में उल्लेख किया गया है।
-</details>
 </details>
 
 ## मन्त्रिकोपनिषद्वाक्यतात्पर्यम्
@@ -1623,9 +1737,22 @@ The passage, "When there is tamas, then there is neither day nor night..." (Śve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason also the text, 'the Imperishable is merged in darkness, darkness becomes one with the highest God,' declares not that darkness is completely merged and lost in the Divinity but only that it becomes one with it;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And for this very same reason (i.e., because the tamas exists even during pralaya) the tamas is declared to become one (with the Lord) and not to be dissolved (or absorbed) in the following scriptural text: "The akṣara is absorbed into the tamas, the tamas becomes one with the Supreme Lord" (Sub. Up. II.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार — "अक्षर अंधकार में विलीन हो जाता है, अंधकार परम देव से एकीभूत हो जाता है" इत्यादि में, अंधकार का एकीभाव मात्र बतलाया गया है, लय नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1644,16 +1771,6 @@ For this reason also the text, 'the Imperishable is merged in darkness, darkness
 
 "पृथिव्य्-अप्सु लीयत" इत्यादिषु लय-शब्देन पूर्वपूर्वावस्थस्य द्रव्यस्य पूर्व-पूर्वावस्था-प्रहाणेन उत्तरोत्तरावस्थत्वम् अभिहितम्, पृथिव्य् एव ह्य् अम्ब्व्-अवस्थाभूत् पृथिवीत्वं विहाय  
 पृथिव्यम्भोभिरेक-द्रव्यं यथाऽभूत्, एवं तमश्-शब्द-वाच्यम् अपि वस्तु तमस् त्वावस्था-प्रहाणेन परमात्म-द्रव्यं भवति चेत् लय-शब्दः प्रयोक्तव्यः,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And for this very same reason (i.e., because the tamas exists even during pralaya) the tamas is declared to become one (with the Lord) and not to be dissolved (or absorbed) in the following scriptural text: "The akṣara is absorbed into the tamas, the tamas becomes one with the Supreme Lord" (Sub. Up. II.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार — "अक्षर अंधकार में विलीन हो जाता है, अंधकार परम देव से एकीभूत हो जाता है" इत्यादि में, अंधकार का एकीभाव मात्र बतलाया गया है, लय नहीं।
 </details>
 </details>
 
@@ -1693,9 +1810,22 @@ And for this very same reason (i.e., because the tamas exists even during pralay
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 what the text wants to intimate is that state of Brahman in which, having for its mode extremely subtle matter here called 'Darkness,' it abides without evolving names and forms.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the expression, "becoming one", is denoted the existence in a condition undifferentiated by names and forms of the Brahman who has for His mode the non-intelligent thing (i.e., matter) in an extremely subtle state, as denoted by the word 'tamas'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म की विशेष अति सूक्ष्म "तम" नामवाली जो अचित् वस्तु स्थिति है, उस अव्यक्तनामरूपवाली अवस्था को ही "एकीभाव" में दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1725,16 +1855,6 @@ what the text wants to intimate is that state of Brahman in which, having for it
 तथाप्य् अन्यस्यान्यतरान्तर्भावाद् एक-शब्द-प्रयोग-विषयत्वम्, यथावा ऽनेकक्रिमि-कीटादि-जन्तुसंवृतवपुषि पुरुषे  
 एक-शब्द-प्रयोगः तथेत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the expression, "becoming one", is denoted the existence in a condition undifferentiated by names and forms of the Brahman who has for His mode the non-intelligent thing (i.e., matter) in an extremely subtle state, as denoted by the word 'tamas'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म की विशेष अति सूक्ष्म "तम" नामवाली जो अचित् वस्तु स्थिति है, उस अव्यक्तनामरूपवाली अवस्था को ही "एकीभाव" में दिखलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1752,9 +1872,24 @@ By means of the expression, "becoming one", is denoted the existence in a condit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The mantra, 'There was darkness, hidden in darkness,' &c. (R̥. Saṁh. X, 129, 3), sets forth the same view; and so does Manu (I, 5), 'This universe existed in the shape of Darkness, unperceived, destitute of distinctive marks, unattainable by reasoning, unknowable, wholly immersed as it were in deep sleep.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the same effect are the following and other scriptural texts: "There was tamas, intelligence was in the beginning concealed by tamas... By power, it was born out of tamas. It is one." (Ṛ.V. X. 129. 3 & Taitt. Br. II. 8. 9). (Note 706) The following passage attributed to Manu also says the same thing: "This was in the condition of tamas, incapable of direct perception, devoid of characteristics, uninferable and altogether incapable of differentiated knowledge, as if it were in a condition of dreamless sleep" (Manu. I. 5);
+
+> **Note 706:** The passage in Taitt. Br. (II. 8. 9) speaks of creation from out of tamas. In the Ṛig Veda we have the same passage, except for tapasastat in the place of tamasastat. The reference is to the tapas of the Brahman before creation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तम ही था" "सृष्टि के पूर्व समस्त विचित्रतायें, तम आवृत थीं, उसकी महिमा उस तम में ही एकीभूत थी" इत्यादि श्रुति, उक्त तथ्य की ही पुष्टि करती है। मनुस्मृति भी ऐसा ही कहती है — "यह जगत् तमोभूत अलक्ष्य था, अज्ञात अतर्क्य यह सब उसी में सुप्त था" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1803,18 +1938,6 @@ The mantra, 'There was darkness, hidden in darkness,' &c. (R̥. Saṁh. X, 129, 
 
 एवं ब्रह्मण एव सर्व-विध-कारणत्वं प्रामाणिकमित्य् उक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the same effect are the following and other scriptural texts: "There was tamas, intelligence was in the beginning concealed by tamas... By power, it was born out of tamas. It is one." (Ṛ.V. X. 129. 3 & Taitt. Br. II. 8. 9). (Note 706) The following passage attributed to Manu also says the same thing: "This was in the condition of tamas, incapable of direct perception, devoid of characteristics, uninferable and altogether incapable of differentiated knowledge, as if it were in a condition of dreamless sleep" (Manu. I. 5);
-
-> **Note 706:** The passage in Taitt. Br. (II. 8. 9) speaks of creation from out of tamas. In the Ṛig Veda we have the same passage, except for tapasastat in the place of tamasastat. The reference is to the tapas of the Brahman before creation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तम ही था" "सृष्टि के पूर्व समस्त विचित्रतायें, तम आवृत थीं, उसकी महिमा उस तम में ही एकीभूत थी" इत्यादि श्रुति, उक्त तथ्य की ही पुष्टि करती है। मनुस्मृति भी ऐसा ही कहती है — "यह जगत् तमोभूत अलक्ष्य था, अज्ञात अतर्क्य यह सब उसी में सुप्त था" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1824,23 +1947,14 @@ To the same effect are the following and other scriptural texts: "There was tama
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, as to the text, 'from that the Lord of Māya creates everything,' we shall prove later on
 </details>
 
-<details><summary>मूलम्</summary>
-
-अस्मान्मायी सृजते विश्वमेतत् (श्वे.४.९) इत्याद्यनन्तरमेवोपपादयिष्यते;
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-तर्हि पूर्वोक्तश्रुति श्रुत्य्-अर्थापत्ति-निर्वाहः  
-कथम् इत्य् अत्राह अस्मान् मायीति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and in fact immediately after the text, "Out of this, the Possessor of māyā creates the whole of the universe" (Śvet. Up. IV. 9), are declared those texts which deal with the immodifiability (of the Brahman). (Note 707)
 
@@ -1853,6 +1967,18 @@ and in fact immediately after the text, "Out of this, the Possessor of māyā cr
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अस्मान्मायी सृजते विश्वमेतत् (श्वे.४.९) इत्याद्यनन्तरमेवोपपादयिष्यते;
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+तर्हि पूर्वोक्तश्रुति श्रुत्य्-अर्थापत्ति-निर्वाहः  
+कथम् इत्य् अत्राह अस्मान् मायीति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्मणो ऽपरिणामित्व-श्रुतयश् च।
@@ -1860,9 +1986,17 @@ and in fact immediately after the text, "Out of this, the Possessor of māyā cr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the unchangeableness of Brahman, and explain the scriptural texts asserting it.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा ब्रह्म की अपरिणामिता की प्रतिपादिका श्रुतियाँ भी ऐसा ही निर्णय करती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1873,11 +2007,6 @@ the unchangeableness of Brahman, and explain the scriptural texts asserting it.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अपरिणामित्व-श्रुतयश् च उपपादयिष्यन्त इत्य् अन्वयः, श्रुत्य्-अर्थापत्तिः परिहरिष्यत इत्यर्थः।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा ब्रह्म की अपरिणामिता की प्रतिपादिका श्रुतियाँ भी ऐसा ही निर्णय करती हैं।
 </details>
 </details>
 
@@ -1891,9 +2020,22 @@ the unchangeableness of Brahman, and explain the scriptural texts asserting it.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As to the contention raised by the Pūrvapakshin that on the basis of invariable experience it must be held that one and the same principle cannot be both material and operative cause, and that effects cannot be brought about by one agency,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been already objected above that one and the same thing cannot possess the character of the instrumental as well as that of the material cause. Further, an effect is incapable of being produced through only one agency, because it is observed to be so as a general rule in the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि — लोक दृष्ट नियमानुसार, एक ही का निमित्त और उपादान होना संभव नहीं है, तथा एक ही कारण से अनेक कार्यों की उत्पत्ति भी संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1911,16 +2053,6 @@ As to the contention raised by the Pūrvapakshin that on the basis of invariable
 श्रुत्य्-अनुग्राहतया पराभिमतं तर्कमनुभाषते - यत्त्वेकस्येति - पराभिमत-तर्काणां सोपाधिकत्वं वक्तुम्  
 उपाधीनाम् अज्ञत्वादीनां पक्षे ब्रह्मण्य-विद्यमानतां दर्शयति -
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been already objected above that one and the same thing cannot possess the character of the instrumental as well as that of the material cause. Further, an effect is incapable of being produced through only one agency, because it is observed to be so as a general rule in the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि — लोक दृष्ट नियमानुसार, एक ही का निमित्त और उपादान होना संभव नहीं है, तथा एक ही कारण से अनेक कार्यों की उत्पत्ति भी संभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1930,17 +2062,14 @@ It has been already objected above that one and the same thing cannot possess th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that hence the Vedānta-texts can no more establish the view of Brahman being the sole cause than the command 'sprinkle with fire' will convince us that fire may perform the office of water;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽग्निना सिञ्चेदितिवद्वेदान्तवाक्यान्येकस्मादेवोत्पत्तिं प्रतिपादयितुं न प्रभवन्तीति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the Vedānta passages can no more establish the origination (of the world) out of only one being than (we can make sense) out of the (inconsistent) sentence, "One should sprinkle with fire".
 </details>
@@ -1948,6 +2077,12 @@ Therefore, the Vedānta passages can no more establish the origination (of the w
 <details><summary>ललित-कृष्णः</summary>
 
 "अग्नि से सींचूंगा" इत्यादि की तरह, वेदांत वाक्य, एक ही कारण से समस्त की उत्पत्ति का, अनहोना प्रतिपादन नहीं कर सकते [अर्थात् जैसे आग से सींचना असंभव है, वैसे ही ब्रह्म का जडचेतन होना असंभव है]।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽग्निना सिञ्चेदितिवद्वेदान्तवाक्यान्येकस्मादेवोत्पत्तिं प्रतिपादयितुं न प्रभवन्तीति ॥
 </details>
 </details>
 
@@ -1959,9 +2094,22 @@ Therefore, the Vedānta passages can no more establish the origination (of the w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 we simply remark that the highest Brahman which totally differs in nature from all other beings, which is omnipotent and omniscient, can by itself accomplish everything.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this, the following reply is given. Everything can be properly predicated in relation to the Supreme Brahman, who is entirely distinct from all other things, is omnipotent, is omniscient and is one only.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका उत्तर देते हैं — सबसे विलक्षण सर्वशक्ति संपन्न, सर्वज्ञ उस ब्रह्म से सब कुछ होना संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1977,16 +2125,6 @@ we simply remark that the highest Brahman which totally differs in nature from a
 सर्व-वाक्यानामैकाथ्यर्मभ्युपगन्तव्यम्, तथा सति  
 तद् विरुद्धस् तर्कः केवल-तर्क इति तस्य दुर्बलत्वाद् राद्धान्तः स्थिरतर इत्यभिप्रयन्
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this, the following reply is given. Everything can be properly predicated in relation to the Supreme Brahman, who is entirely distinct from all other things, is omnipotent, is omniscient and is one only.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसका उत्तर देते हैं — सबसे विलक्षण सर्वशक्ति संपन्न, सर्वज्ञ उस ब्रह्म से सब कुछ होना संभव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1997,9 +2135,22 @@ To this, the following reply is given. Everything can be properly predicated in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The invariable rule of experience holds good, on the other hand, with regard to clay and similar materials which are destitute of intelligence and hence incapable of guiding and supervising; and with regard to potters and similar agents who do not possess the power of transforming themselves into manifold products, and cannot directly realise their intentions.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to non-intelligent things like clay etc., owing to their possessing no intelligence, there can be no association with the quality of being the presiding agent. Potters etc. who preside over (operations on clay, etc.) have no capability to undergo varied modifications (like material causes), nor have they the power to will the truth. (For these reasons) there is (in such cases) the rule from observation (that there must be more than one cause for an effect).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मिट्टी आदि पदार्थों में ज्ञान के अभाव से स्वतः तो अधिष्ठातृत्व होता नहीं तथा अधिष्ठाता कुम्हार आदि में पदार्थों को बिगाड़ कर दूसरे रूप में गढ़ने के अतिरिक्त, दूसरे तत्त्व में परिवर्तन करने की सत्यसंकल्पता तो होती नहीं इसलिए दृष्ट जगत् में निमित्त और उपादानता भिन्न-भिन्न है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2021,16 +2172,6 @@ The invariable rule of experience holds good, on the other hand, with regard to 
 उपादानस्य मृद्-आदेर् अनिमित्तत्वम् अज्ञत्वात्, निमित्तस्य कुलालादेर् अनुपादानत्वं स्वशरीरेण तथा परिणाम-शक्ति-रहितत्वात्तस्यानेककारक-सापेक्षत्वं चासत्य-सङ्कल्पत्वाद् इति  
 परोक्ततर्काः, अतो मृत्-पिण्ड-कुलालादि-विपरीत-स्वभावस्य ब्रह्मणः सर्वमुपपन्नमित्य् अभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to non-intelligent things like clay etc., owing to their possessing no intelligence, there can be no association with the quality of being the presiding agent. Potters etc. who preside over (operations on clay, etc.) have no capability to undergo varied modifications (like material causes), nor have they the power to will the truth. (For these reasons) there is (in such cases) the rule from observation (that there must be more than one cause for an effect).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मिट्टी आदि पदार्थों में ज्ञान के अभाव से स्वतः तो अधिष्ठातृत्व होता नहीं तथा अधिष्ठाता कुम्हार आदि में पदार्थों को बिगाड़ कर दूसरे रूप में गढ़ने के अतिरिक्त, दूसरे तत्त्व में परिवर्तन करने की सत्यसंकल्पता तो होती नहीं इसलिए दृष्ट जगत् में निमित्त और उपादानता भिन्न-भिन्न है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2040,17 +2181,14 @@ In regard to non-intelligent things like clay etc., owing to their possessing no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The conclusion therefore remains that Brahman alone is the material as well as the operative cause of the Universe.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो ब्रह्मैव जगतो निमित्तमुपादानं च॥२३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Consequently, the Brahman Himself is both the instrumental and the material cause of the world.
 </details>
@@ -2061,6 +2199,12 @@ Consequently, the Brahman Himself is both the instrumental and the material caus
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो ब्रह्मैव जगतो निमित्तमुपादानं च॥२३॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १३३. **अभिध्योपदेशाच् च ॥ १–४–२४ ॥**
@@ -2068,9 +2212,19 @@ Consequently, the Brahman Himself is both the instrumental and the material caus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 24\. And on account of the statement of reflection.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 24. Abhidhyopadeśāchcha (133)**
+
+(The Brahman is both the material and the instrumental cause of the world) because also of the teaching relating to His thinking and willing (to the effect that He will become manifold and be born).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2086,13 +2240,6 @@ Consequently, the Brahman Himself is both the instrumental and the material caus
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **॥ अभिध्योपदेशाच् च ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 24. Abhidhyopadeśāchcha (133)**
-
-(The Brahman is both the material and the instrumental cause of the world) because also of the teaching relating to His thinking and willing (to the effect that He will become manifold and be born).
 </details>
 </details>
 
@@ -2110,9 +2257,22 @@ Consequently, the Brahman Himself is both the instrumental and the material caus
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman must be held to be both causes for that reason also that texts such as 'He desired, may I be many, may I grow forth,' and 'It thought, may I be many, may I grow forth,' declare that the creative Brahman forms the purpose of its own Self multiplying itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the following reason also, the Brahman Himself is both (the material and the instrumental cause of the world): namely, because, in the following passages, "It desired (i.e., thought), 'May I become manifold and be born'" (Taitt. Up. II. 6. 1), and "It saw (i.e., thought), 'May I become manifold and be born'" (Chhānd. Up. VI. 2. 3), the teaching given relates to the Supreme Brahman, who is the creator, thinking and willing to the effect that He will Himself become manifold.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसने कामना की कि मैं बहुत होकर जन्म लूं" "उसने स्वयं को अनेक रूपों में व्यक्त किया" इत्यादि में, स्रष्टा ब्रह्म की, स्वयं को ही अनेक रूपों में, प्रकट होने की संकल्पपूर्विका सृष्टि, बतलाई गई है, इससे भी ब्रह्म की निमित्त उपादान कारणता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2133,16 +2293,6 @@ Brahman must be held to be both causes for that reason also that texts such as '
 इतश् चोभयं ब्रह्मेति - पूर्वसूत्रस्थप्रतिज्ञा-वाक्येनास्य हेतोर् अन्वय इत्य् अर्थः।  
 सङ्कल्पोपदेशादिव्यन्तेन सूत्राक्षरार्थ उक्तः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the following reason also, the Brahman Himself is both (the material and the instrumental cause of the world): namely, because, in the following passages, "It desired (i.e., thought), 'May I become manifold and be born'" (Taitt. Up. II. 6. 1), and "It saw (i.e., thought), 'May I become manifold and be born'" (Chhānd. Up. VI. 2. 3), the teaching given relates to the Supreme Brahman, who is the creator, thinking and willing to the effect that He will Himself become manifold.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसने कामना की कि मैं बहुत होकर जन्म लूं" "उसने स्वयं को अनेक रूपों में व्यक्त किया" इत्यादि में, स्रष्टा ब्रह्म की, स्वयं को ही अनेक रूपों में, प्रकट होने की संकल्पपूर्विका सृष्टि, बतलाई गई है, इससे भी ब्रह्म की निमित्त उपादान कारणता सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2152,9 +2302,22 @@ For the following reason also, the Brahman Himself is both (the material and the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text clearly teaches that creation on Brahman's part is preceded by the purpose 'May I, and no other than I, become manifold in the shape of various non-sentient and sentient beings.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, what is taught here is that creation is preceded by (His) thinking and willing thus: "I will Myself become manifold in the form of the varied intelligent and non-intelligent things, and be born accordingly".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विचित्र जडचेतन रूप से मैं ही स्वयं, अनेक हो जाऊँगा, ऐसी संकल्पपूर्विका सृष्टि का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2172,16 +2335,6 @@ The text clearly teaches that creation on Brahman's part is preceded by the purp
 स्वस्यैव च बहु-भवनाद् उपादानत्वं  
 बहु-भवनस्य सङ्कल्प-सामानाधिकरण्यान् निमित्तत्वम् इति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, what is taught here is that creation is preceded by (His) thinking and willing thus: "I will Myself become manifold in the form of the varied intelligent and non-intelligent things, and be born accordingly".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विचित्र जडचेतन रूप से मैं ही स्वयं, अनेक हो जाऊँगा, ऐसी संकल्पपूर्विका सृष्टि का उपदेश दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2191,9 +2344,19 @@ Indeed, what is taught here is that creation is preceded by (His) thinking and w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 25\. And on account of both being directly declared.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 25. Sākṣāchchobhayāmnānāt (134)**
+
+(The Brahman is both the material and the instrumental cause of the world) also because He is directly revealed in the scriptures to be both.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2210,13 +2373,6 @@ Indeed, what is taught here is that creation is preceded by (His) thinking and w
 
 **॥ साक्षाच्चोभयाम्नानात् ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 25. Sākṣāchchobhayāmnānāt (134)**
-
-(The Brahman is both the material and the instrumental cause of the world) also because He is directly revealed in the scriptures to be both.
-</details>
 </details>
 
 ## श्रुतिकण्ठोक्त्या निमित्तोपादानैक्यम्
@@ -2231,9 +2387,22 @@ Indeed, what is taught here is that creation is preceded by (His) thinking and w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The conclusion arrived at above is based not only on scriptural declaration, illustrative instances and statements of reflection; but in addition Scripture directly states that Brahman alone is the material as well as operative cause of the world. 'What was the wood, what the tree from which they have shaped heaven and earth?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This teaching (viz., that He is both the causes) is definitely determined not only with the help of "the proposition and the examples illustrative of it", and of "the teaching relating to His thinking and willing" (set forth above) and other such things (as may be mentioned later). That the Brahman alone possesses both the character of the instrumental cause and the character of the material cause is directly revealed in the scriptures, as in the following passages: "Which indeed is the wood and which, indeed, is that tree out of which they fashioned Heaven and earth?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल प्रतिज्ञा दृष्टांत और अभिध्या (संकल्प) आदि के (श्रौत) उपदेश से ही उक्त अर्थ निश्चित होता हो, सो बात नहीं है अपितु ब्रह्म की निमित्तोपादानकता स्पष्ट बतलाई गई है — "यह वन क्या है? यह वृक्ष भी क्या है? सत्य संकल्प परमात्मा ने जिसके द्वारा आकाश और पृथ्वी का निर्माण किया वह कौन सी वस्तु है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2255,16 +2424,6 @@ The conclusion arrived at above is based not only on scriptural declaration, ill
 
 क उ स वृक्ष आसीत् - किम् उपादानमित्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This teaching (viz., that He is both the causes) is definitely determined not only with the help of "the proposition and the examples illustrative of it", and of "the teaching relating to His thinking and willing" (set forth above) and other such things (as may be mentioned later). That the Brahman alone possesses both the character of the instrumental cause and the character of the material cause is directly revealed in the scriptures, as in the following passages: "Which indeed is the wood and which, indeed, is that tree out of which they fashioned Heaven and earth?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल प्रतिज्ञा दृष्टांत और अभिध्या (संकल्प) आदि के (श्रौत) उपदेश से ही उक्त अर्थ निश्चित होता हो, सो बात नहीं है अपितु ब्रह्म की निमित्तोपादानकता स्पष्ट बतलाई गई है — "यह वन क्या है? यह वृक्ष भी क्या है? सत्य संकल्प परमात्मा ने जिसके द्वारा आकाश और पृथ्वी का निर्माण किया वह कौन सी वस्तु है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2275,9 +2434,22 @@ This teaching (viz., that He is both the causes) is definitely determined not on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You wise ones, search in your minds, whereon it stood, supporting the worlds.--Brahman was the wood, Brahman the tree from which they shaped heaven and earth;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+O wise men, question your mind as to which things He presided over—He who bears the worlds. The Brahman is the wood, the Brahman is that tree out of which He fashioned the Heaven and earth:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारा जगत् स्थिरतापूर्वक जिसमें स्थित है वह कौन सी शक्ति है? ऐसा मनीषियों द्वारा मनन करने पर उन्हें मन से ही उत्तर मिला कि अरे ! ब्रह्म ही वन है, ब्रह्म ही वृक्ष स्वरूप है, उन्हीं से आकाश और पृथ्वी का निर्माण हुआ,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2300,16 +2472,6 @@ You wise ones, search in your minds, whereon it stood, supporting the worlds.--B
 
 एतद् उक्तं भवति ब्रह्माध्यतिष्ठद्-भुवनानि धारयन्निति भुवनानि धारयन्नीश्वरो ब्रह्म-वाच्य-स्वात्मानमेवाध्यतिष्ठत्, अधिष्ठेयमुपकरणादिकम् अपि ब्रह्मैवेत्य् अर्थ इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-O wise men, question your mind as to which things He presided over—He who bears the worlds. The Brahman is the wood, the Brahman is that tree out of which He fashioned the Heaven and earth:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सारा जगत् स्थिरतापूर्वक जिसमें स्थित है वह कौन सी शक्ति है? ऐसा मनीषियों द्वारा मनन करने पर उन्हें मन से ही उत्तर मिला कि अरे ! ब्रह्म ही वन है, ब्रह्म ही वृक्ष स्वरूप है, उन्हीं से आकाश और पृथ्वी का निर्माण हुआ,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2321,17 +2483,14 @@ O wise men, question your mind as to which things He presided over—He who bear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 you wise ones, I tell you, it stood on Brahman, supporting the worlds.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-मनीषिणो मनसा विब्रवीमि वो ब्रह्माध्यतिष्ठद्भुवनानि धारयन् (तै.ब्रा.२.८.९) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the Brahman who supports the worlds presides over Himself with His mind, I tell you, O you wise men" (Taitt. Br. II. 8. 9). (Note 708)
 
@@ -2344,6 +2503,12 @@ the Brahman who supports the worlds presides over Himself with His mind, I tell 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+मनीषिणो मनसा विब्रवीमि वो ब्रह्माध्यतिष्ठद्भुवनानि धारयन् (तै.ब्रा.२.८.९) इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत्र हि स्रष्टुर् ब्रह्मणः किम् उपादानं कानि चोपकरणानीति लोक-दृष्ट्या पृष्टे  
@@ -2353,9 +2518,22 @@ the Brahman who supports the worlds presides over Himself with His mind, I tell 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here a question is asked, suggested by the ordinary worldly view, as to what was the material and instruments used by Brahman when creating; and the answer – based on the insight that there is nothing unreasonable in ascribing all possible powers to Brahman which differs from all other beings – declares that Brahman itself is the material and the instruments;--whereby the ordinary view is disposed of.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if it is asked (by way of objection to the Brahman being both the causes) from the point of view of ordinary people in this world, what the material is for the Brahman who is the Creator and what His auxiliary implements for creation are, the answer is given in disproof, that inasmuch as it is nothing wrong for the Brahman, who is entirely distinct from all other things, to be in association with omnipotence, the Brahman Himself is both the material cause and the auxiliary implements (of creation).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि में लौकिक व्यवहारानुसार, उपादान और उपकरण (साधन) की जिज्ञासा होने पर सर्व पदार्थ विलक्षण, सर्वशक्तिसंपन्न ब्रह्म को ही अविरुद्ध उपादान और उपकरण के रूप में निर्देश किया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2382,16 +2560,6 @@ Here a question is asked, suggested by the ordinary worldly view, as to what was
 उपादानाधिकरणोपकरणानि ह्यधिष्ठेय कोटि-निविष्टानि, "यदध्यतिष्ठत्" ब्रह्माध्यतिष्ठद्-भुवनानि धारयन्नि"ति हि श्रूयते;  
 अत उभयाम्नानम् इति युक्तम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if it is asked (by way of objection to the Brahman being both the causes) from the point of view of ordinary people in this world, what the material is for the Brahman who is the Creator and what His auxiliary implements for creation are, the answer is given in disproof, that inasmuch as it is nothing wrong for the Brahman, who is entirely distinct from all other things, to be in association with omnipotence, the Brahman Himself is both the material cause and the auxiliary implements (of creation).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि में लौकिक व्यवहारानुसार, उपादान और उपकरण (साधन) की जिज्ञासा होने पर सर्व पदार्थ विलक्षण, सर्वशक्तिसंपन्न ब्रह्म को ही अविरुद्ध उपादान और उपकरण के रूप में निर्देश किया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2401,17 +2569,14 @@ Indeed, if it is asked (by way of objection to the Brahman being both the causes
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra supplies a further reason.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतश्चोभयं ब्रह्म॥२५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this reason also, the Brahman is both (the material and the instrumental cause of the world).
 </details>
@@ -2422,6 +2587,12 @@ For this reason also, the Brahman is both (the material and the instrumental cau
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतश्चोभयं ब्रह्म॥२५॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १३५. **आत्म-कृतेः ॥ १–४–२६ ॥**
@@ -2429,9 +2600,19 @@ For this reason also, the Brahman is both (the material and the instrumental cau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. On account of (the Self) making itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 26. Ātmakṛteḥ (135)**
+
+(The Brahman is both the material and the instrumental cause of the world) because (also) of His making Himself (into the world is taught in the scripture).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2442,13 +2623,6 @@ For this reason also, the Brahman is both (the material and the instrumental cau
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **आत्मकृतेः ॥ 1-4-26 ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 26. Ātmakṛteḥ (135)**
-
-(The Brahman is both the material and the instrumental cause of the world) because (also) of His making Himself (into the world is taught in the scripture).
 </details>
 </details>
 
@@ -2467,9 +2641,22 @@ For this reason also, the Brahman is both (the material and the instrumental cau
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of Brahman which the text had introduced as intent on creation, 'He wished, may I be many' (Taitt. Up. II, 6), a subsequent text says, 'That itself made its Self (II, 7), so that Brahman is represented as the object as well as the agent in the act of creation. It being the Self only which here is made many, we understand that the Self is material cause as well as operative one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to the Brahman, who at the beginning of the context is taught to be desirous of creating (the world), as in the passage, "He desired, 'May I become manifold and be born'" (Taitt. Up. II. 6), it is made out from the (subsequent) passage, "Therefore He Himself made Himself (into many)" (Taitt. Up. II. 7), that He possesses both the quality of being the Creator and the quality of being the object of creation. Therefore, He Himself multiplies Himself into the world. Consequently, it is ascertained (therefrom) that to Him alone belongs both the character of being the material cause and the character of being the instrumental cause (of the world).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उसने कामना की कि अनेक होकर प्रकटूँ" इस श्रुति में सृष्टि के इच्छुक ब्रह्म को "उसने स्वयं को ही बहुत किया" इत्यादि में कार्यरूप से वर्णन किया गया है, इन दोनों वाक्यों से ब्रह्म का कर्मत्व और कर्तृत्व प्रतीत होता है इस स्वयं को ही बहुत कर देने की बात से, उसका ही निमित्त और उपादान होना निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2481,16 +2668,6 @@ Of Brahman which the text had introduced as intent on creation, 'He wished, may 
 
 सो ऽकामयत बहु स्यां प्रजायेय इति ... स्वयमेवात्मानं तथाऽकुरुत इति निमित्तम् उपादानं च ॥ 26 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to the Brahman, who at the beginning of the context is taught to be desirous of creating (the world), as in the passage, "He desired, 'May I become manifold and be born'" (Taitt. Up. II. 6), it is made out from the (subsequent) passage, "Therefore He Himself made Himself (into many)" (Taitt. Up. II. 7), that He possesses both the quality of being the Creator and the quality of being the object of creation. Therefore, He Himself multiplies Himself into the world. Consequently, it is ascertained (therefrom) that to Him alone belongs both the character of being the material cause and the character of being the instrumental cause (of the world).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उसने कामना की कि अनेक होकर प्रकटूँ" इस श्रुति में सृष्टि के इच्छुक ब्रह्म को "उसने स्वयं को ही बहुत किया" इत्यादि में कार्यरूप से वर्णन किया गया है, इन दोनों वाक्यों से ब्रह्म का कर्मत्व और कर्तृत्व प्रतीत होता है इस स्वयं को ही बहुत कर देने की बात से, उसका ही निमित्त और उपादान होना निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2500,9 +2677,22 @@ In regard to the Brahman, who at the beginning of the context is taught to be de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self with names and forms non-evolved is agent (cause), the same Self with names and forms evolved is object (effect). There is thus nothing contrary to reason in one Self being object as well as agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Supreme Self, when undifferentiated by names and forms, is the agent (of the act of creation); He Himself, being differentiated by names and forms, is the effect (or object of the act of creation in the form of the world). Thus there is nothing wrong in His being both the agent and the object of creation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वही अविभक्त नाम रूप आत्मा कर्ता है और वही विभक्त नामरूप कार्य है। इस प्रकार कर्तृत्व और कर्मत्व में कोई विरोध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2524,16 +2714,6 @@ The Self with names and forms non-evolved is agent (cause), the same Self with n
 
 आकार-भेदात् सिद्ध्योरविरोध इत्य् अर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Supreme Self, when undifferentiated by names and forms, is the agent (of the act of creation); He Himself, being differentiated by names and forms, is the effect (or object of the act of creation in the form of the world). Thus there is nothing wrong in His being both the agent and the object of creation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वही अविभक्त नाम रूप आत्मा कर्ता है और वही विभक्त नामरूप कार्य है। इस प्रकार कर्तृत्व और कर्मत्व में कोई विरोध नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2542,6 +2722,19 @@ The Supreme Self, when undifferentiated by names and forms, is the agent (of the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Inasmuch as He Himself made Himself into that (form of the world), He is both the instrumental cause and the material cause (of the world).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो अपने को स्वयं उस रूप में परिणत करता है वही, निमित्त और उपादान है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2556,16 +2749,6 @@ The Supreme Self, when undifferentiated by names and forms, is the agent (of the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 आकार्यैक्यान्निमित्तोपादात्तैक्यमित्याह- स्वयमेवेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Inasmuch as He Himself made Himself into that (form of the world), He is both the instrumental cause and the material cause (of the world).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो अपने को स्वयं उस रूप में परिणत करता है वही, निमित्त और उपादान है।
 </details>
 </details>
 
@@ -2589,9 +2772,22 @@ Inasmuch as He Himself made Himself into that (form of the world), He is both th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A new doubt here presents itself.--'The True, knowledge, infinite is Brahman' (Taitt. Up. II, 1); 'Bliss is Brahman' (Br̥. Up. III, 9, 28); 'Free from sin, free from old age, free from death and grief, free from hunger and thirst' (Cḥ. Up. VIII, 1,5); 'Without parts, without action, tranquil, without fault, without taint' (Śvet. Up. VI, 19); 'This great unborn Self, undecaying, undying' (Br̥. Up. IV, 4, 25)--from all these texts it appears that Brahman is essentially free from even a shadow of all the imperfections which afflict all sentient and non-sentient beings, and has for its only characteristics absolutely supreme bliss and knowledge. How then is it possible that this Brahman should form the purpose of becoming, and actually become, manifold, by appearing in the form of a world comprising various sentient and non-sentient beings – all of which are the abodes of all kinds of imperfections and afflictions? To this question the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Supreme Brahman is devoid of even the slightest trace of the evil that is found to exist in all the intelligent and non-intelligent things, and He is the sole abode of all knowledge and bliss unsurpassed in excellence, according to the following passages of the scriptures: "The Brahman is Existence, Knowledge, Infinity" (Taitt. Up. II. 1. 1); "The Brahman is bliss" (Taitt. Up. III. 6. 1); "He is devoid of sin, free from old age, free from death, free from sorrow, free from hunger and free from thirst" (Chhānd. Up. VIII. 1. 5); "He is without parts, without actions, tranquil, devoid of evil and untainted" (Śvet. Up. VI. 19); "This aforesaid Person is indeed the Great Self, who is free from birth, free from old age and free from death" (Bṛih. Up. IV. 4. 25). Here he (i.e., the Sūtrakāra) raises in regard to Him the doubt as to how, through thinking and willing to become manifold, there can happen to Him the evolution of manifoldness in the form of the wonderfully infinite world which is the abode of all wrong aims of life and is made up of intelligent and non-intelligent things. And he dispels (that doubt) as follows:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म सत्य, ज्ञान और अनंत स्वरूप है" "आनंद ब्रह्म है" "वह निष्पाप, अजर, अमर, शोक, भूख, प्यास रहित है" "वह निष्क्रिय, निरंजन, निर्दोष और शांत स्वभाव है" "वह महान् आत्मा जरामरणरहित है" इत्यादि वाक्यों से प्रतिपादित परब्रह्म जब स्वभाव से ही जडचेतनात्मक समस्त दोषों से रहित है तथा सर्वाधिक ज्ञान और आनंद का धाम है, तो उसका स्वेच्छापूर्वक अनंतविचित्रमय जडचेतन मिश्रित, जगदाकाररूप में परिणत होना कैसे संभव है? इस शंका का निवारण करते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2625,16 +2821,6 @@ A new doubt here presents itself.--'The True, knowledge, infinite is Brahman' (T
 द्वितीयाध्याये बह्वधिकरणेषु समर्थयिष्यमाणं ब्रह्मात्मकत्व-प्रकारम् उपजीव्य  
 श्रुति-श्रुत्य्-अर्थापत्तिपरिहार-परमिदं सूत्रम्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Supreme Brahman is devoid of even the slightest trace of the evil that is found to exist in all the intelligent and non-intelligent things, and He is the sole abode of all knowledge and bliss unsurpassed in excellence, according to the following passages of the scriptures: "The Brahman is Existence, Knowledge, Infinity" (Taitt. Up. II. 1. 1); "The Brahman is bliss" (Taitt. Up. III. 6. 1); "He is devoid of sin, free from old age, free from death, free from sorrow, free from hunger and free from thirst" (Chhānd. Up. VIII. 1. 5); "He is without parts, without actions, tranquil, devoid of evil and untainted" (Śvet. Up. VI. 19); "This aforesaid Person is indeed the Great Self, who is free from birth, free from old age and free from death" (Bṛih. Up. IV. 4. 25). Here he (i.e., the Sūtrakāra) raises in regard to Him the doubt as to how, through thinking and willing to become manifold, there can happen to Him the evolution of manifoldness in the form of the wonderfully infinite world which is the abode of all wrong aims of life and is made up of intelligent and non-intelligent things. And he dispels (that doubt) as follows:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म सत्य, ज्ञान और अनंत स्वरूप है" "आनंद ब्रह्म है" "वह निष्पाप, अजर, अमर, शोक, भूख, प्यास रहित है" "वह निष्क्रिय, निरंजन, निर्दोष और शांत स्वभाव है" "वह महान् आत्मा जरामरणरहित है" इत्यादि वाक्यों से प्रतिपादित परब्रह्म जब स्वभाव से ही जडचेतनात्मक समस्त दोषों से रहित है तथा सर्वाधिक ज्ञान और आनंद का धाम है, तो उसका स्वेच्छापूर्वक अनंतविचित्रमय जडचेतन मिश्रित, जगदाकाररूप में परिणत होना कैसे संभव है? इस शंका का निवारण करते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2644,9 +2830,19 @@ The Supreme Brahman is devoid of even the slightest trace of the evil that is fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 27\. Owing to modification.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 27. Pariṇāmāt (136)**
+
+(The Brahman is both the material and instrumental cause of the world) because of the evolution (relating to Him as taught in the scriptures being peculiar).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2657,13 +2853,6 @@ The Supreme Brahman is devoid of even the slightest trace of the evil that is fo
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 परिणामात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 27. Pariṇāmāt (136)**
-
-(The Brahman is both the material and instrumental cause of the world) because of the evolution (relating to Him as taught in the scriptures being peculiar).
 </details>
 </details>
 
@@ -2676,9 +2865,22 @@ The Supreme Brahman is devoid of even the slightest trace of the evil that is fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This means – owing to the essential nature of modification (pariṇāma).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That is to say, because of His having a peculiarly evolving nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा परिणाम स्वभाव वाला है इसलिए उसका विचित्र जगदाकार रूप से परिणत होना असंभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2697,16 +2899,6 @@ This means – owing to the essential nature of modification (pariṇāma).
 परिणामाद् इत्युक्ते विरोध-हेतुत्वमेवास्य प्रतीयते,  
 न तु विरोध-परिहार-हेतुत्वमित्याशङ्कयाह - परिणाम-स्वाभाव्याद् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That is to say, because of His having a peculiarly evolving nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा परिणाम स्वभाव वाला है इसलिए उसका विचित्र जगदाकार रूप से परिणत होना असंभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2717,9 +2909,24 @@ That is to say, because of His having a peculiarly evolving nature.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The modification taught in our system is not such as to introduce imperfections into the highest Brahman, on the contrary it confers on it limitless glory.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The nature of the evolution which is taught here is such that it does not bring about imperfection in the Supreme Brahman. On the contrary, it undoubtedly assigns to Him unobstructed sovereignty. Such is the idea. (Note 709)
+
+> **Note 709:** The reference to evolution may, on the face of it, seem an objection to the view that the Brahman is the material cause. So Rāmānuja explains that the Sūtra refers to the nature of the Brahman Himself. He at once proceeds to make it clear that this evolution is peculiar to the Brahman and does not indicate any imperfection in Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रसंग में परब्रह्म संबंधी जिस परिणाम का वर्णन है, वह उनके स्वाभाविक परिणाम का है, इसलिए दोषी वह नहीं है, इससे तो उस परमात्मा का स्वाभाविक अप्रतिहत ऐश्वर्य ही प्रकाशित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2741,18 +2948,6 @@ The modification taught in our system is not such as to introduce imperfections 
 "धर्मोक्ते"रित्यादिषु विशेषाभिप्रायेण सामान्य-निर्देशः सौत्र एव दृश्यते,  
 इह प्रतिपन्नाच् छब्दाद् इतिवद् इह प्रतिपन्नात् परिणामादित्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The nature of the evolution which is taught here is such that it does not bring about imperfection in the Supreme Brahman. On the contrary, it undoubtedly assigns to Him unobstructed sovereignty. Such is the idea. (Note 709)
-
-> **Note 709:** The reference to evolution may, on the face of it, seem an objection to the view that the Brahman is the material cause. So Rāmānuja explains that the Sūtra refers to the nature of the Brahman Himself. He at once proceeds to make it clear that this evolution is peculiar to the Brahman and does not indicate any imperfection in Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रसंग में परब्रह्म संबंधी जिस परिणाम का वर्णन है, वह उनके स्वाभाविक परिणाम का है, इसलिए दोषी वह नहीं है, इससे तो उस परमात्मा का स्वाभाविक अप्रतिहत ऐश्वर्य ही प्रकाशित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2762,9 +2957,12 @@ The nature of the evolution which is taught here is such that it does not bring 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For our teaching as to Brahman's modification is as follows.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2797,11 +2995,24 @@ For our teaching as to Brahman's modification is as follows.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman – essentially antagonistic to all evil, of uniform goodness, differing in nature from all beings other than itself, all-knowing, endowed with the power of immediately realising all its purposes, in eternal possession of all it wishes for, supremely blessed – has for its body the entire universe, with all its sentient and non-sentient beings – the universe being for it a plaything as it were – and constitutes the Self of the Universe. Now, when this world which forms Brahman's body has been gradually reabsorbed into Brahman, each constituent element being refunded into its immediate cause, so that in the end there remains only the highly subtle, elementary matter which Scripture calls Darkness; and when this so-called Darkness itself, by assuming a form so extremely subtle that it hardly deserves to be called something separate from Brahman, of which it constitutes the body, has become one with Brahman; then Brahman invested with this ultra-subtle body forms the resolve 'May I again possess a world-body constituted by all sentient and non-sentient beings, distinguished by names and forms just as in the previous aeon,' and modifies (pariṇāmayati) itself by gradually evolving the world-body in the inverse order in which reabsorption had taken place.
 
 All Vedānta-texts teach such modification or change on Brahman's part.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The modification (or evolution here under reference) is indeed taught to be of this character. The Supreme Brahman is the opposite of all that is evil and the sole seat of all auspicious qualities. He is entirely distinct from all other things (than Himself). He is omniscient, and He wills the truth. He has all His desires fulfilled; He is bliss unsurpassed in excellence; owing to His possessing as His body the whole of the totality of intelligent and non-intelligent things, which form the instruments of His play, He is their Self. When the world, which forms His body, becomes reduced at dissolution, through a succession of causes beginning with the tanmātras (rudimentary elements), ahaṅkāra (the principle of egoity) etc., to an extremely subtle, non-intelligent thing that is denoted by the word, 'tamas', and when (this) tamas, on account of its assumption of a very subtle state which cannot be separately pointed out even as His body, has passed into the state of oneness with Himself: then the Brahman, who has such a tamas for His body, thinks and wills to the effect, "May I, as before, have for (My) body the world of intelligent and non-intelligent things differentiated by names and forms". Then, in the reverse order of dissolution (of the principles constituting the world), He modifies His own self so as to have the (created) world for His body. This is the modification taught in all the Vedānta texts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समस्त उपादेय कल्याण गुणों के आकर, अन्यान्य वस्तुओं से विलक्षण, सर्वज्ञ, सत्यसंकल्प, पूर्णकाम, सर्वश्रेष्ठ, असीम आनंदस्वरूप, लीला के उपकरण रूप, अपने शरीर स्थानीय समस्त जडचेतन वस्तुओं के आत्मा परब्रह्म अपने शरीर इस प्रपंच में तन्मात्रा अहंकार आदि क्रम से "तम" शब्द वाच्य अतिसूक्ष्म वस्तु के रूप में एकमात्र शेष होकर, अपने ही शरीर रूप उस तम से पृथक् न कह सकने योग्य सूक्ष्मातिसूक्ष्म उस तम के भी अपने में ही एकता प्राप्त कर लेने पर वही तम शरीरी ब्रह्म "मैं पुनः पूर्वकल्पानुसार नामरूपविभाग संपन्न जडचेतन शरीर वाला होऊँ" ऐसा संकल्प करके, प्रलयक्रमानुसार ही क्रमशः अपने को जगत् शरीर रूप में परिणत करते हैं; ऐसा ही समस्त वेदांत वाक्यों का परिणामोपदेश है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2834,16 +3045,6 @@ All Vedānta-texts teach such modification or change on Brahman's part.
 
 ईदृश-तमश्शरीरकत्वं तु न "तदात्मानं स्वयम् अकुरुते"त्यादिप्रकरणे श्रूयत इत्यत्राह -इति सर्वेषु वेदान्तेष्व् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The modification (or evolution here under reference) is indeed taught to be of this character. The Supreme Brahman is the opposite of all that is evil and the sole seat of all auspicious qualities. He is entirely distinct from all other things (than Himself). He is omniscient, and He wills the truth. He has all His desires fulfilled; He is bliss unsurpassed in excellence; owing to His possessing as His body the whole of the totality of intelligent and non-intelligent things, which form the instruments of His play, He is their Self. When the world, which forms His body, becomes reduced at dissolution, through a succession of causes beginning with the tanmātras (rudimentary elements), ahaṅkāra (the principle of egoity) etc., to an extremely subtle, non-intelligent thing that is denoted by the word, 'tamas', and when (this) tamas, on account of its assumption of a very subtle state which cannot be separately pointed out even as His body, has passed into the state of oneness with Himself: then the Brahman, who has such a tamas for His body, thinks and wills to the effect, "May I, as before, have for (My) body the world of intelligent and non-intelligent things differentiated by names and forms". Then, in the reverse order of dissolution (of the principles constituting the world), He modifies His own self so as to have the (created) world for His body. This is the modification taught in all the Vedānta texts.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समस्त उपादेय कल्याण गुणों के आकर, अन्यान्य वस्तुओं से विलक्षण, सर्वज्ञ, सत्यसंकल्प, पूर्णकाम, सर्वश्रेष्ठ, असीम आनंदस्वरूप, लीला के उपकरण रूप, अपने शरीर स्थानीय समस्त जडचेतन वस्तुओं के आत्मा परब्रह्म अपने शरीर इस प्रपंच में तन्मात्रा अहंकार आदि क्रम से "तम" शब्द वाच्य अतिसूक्ष्म वस्तु के रूप में एकमात्र शेष होकर, अपने ही शरीर रूप उस तम से पृथक् न कह सकने योग्य सूक्ष्मातिसूक्ष्म उस तम के भी अपने में ही एकता प्राप्त कर लेने पर वही तम शरीरी ब्रह्म "मैं पुनः पूर्वकल्पानुसार नामरूपविभाग संपन्न जडचेतन शरीर वाला होऊँ" ऐसा संकल्प करके, प्रलयक्रमानुसार ही क्रमशः अपने को जगत् शरीर रूप में परिणत करते हैं; ऐसा ही समस्त वेदांत वाक्यों का परिणामोपदेश है।
-</details>
 </details>
 
 ## बृहदारण्यकसौबालादिवाक्यार्थविशदीकरणेन उक्तार्थदृढीकारः
@@ -2869,9 +3070,22 @@ The modification (or evolution here under reference) is indeed taught to be of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is, e.g., the text in the Br̥had-Āraṇyaka which declares that the whole world constitutes the body of Brahman and that Brahman is its Self. That text teaches that earth, water, fire, sky, air, heaven, sun, the regions, moon and stars, ether, darkness, light, all beings, breath, speech, eye, ear, mind, skin, knowledge form the body of Brahman which abides within them as their Self and Ruler. Thus in the Kāṇva-text;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That the whole world forms the body of the Brahman and that the Brahman forms its Self is indeed taught in this very manner thus in the Bṛihadāraṇyaka (Upaniṣad): "He who, dwelling in the earth is within earth, whom the earth does not know, whose body is the earth, who internally controls the earth, He is thy Internal Ruler and Immortal Self... (He) whose body is the waters... whose body is the fire... whose body is the mid-heaven... whose body is the air... whose body is the heavens... whose body is the sun... whose body is the directions in space... whose body is the moon and the stars... whose body is the ethereal space... whose body is the tamas... whose body is the light... whose body is all the beings... whose body is the prāṇa (vital air)... whose body is the speech... whose body is the eye... whose body is the ear... whose body is the mind... whose body is the skin... whose body is the understanding" and ending, according to the recension of the Kāṇvas, with: "He whose body is the seed...".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा इसी प्रकार बृहदारण्यकोपनिषद् में संपूर्ण जगत् को ब्रह्म का शरीर तथा ब्रह्म का तादात्म्य बतलाया गया है — "जो पृथिवी में स्थित होकर भी पृथ्वी से भिन्न हैं, पृथ्वी जिन्हें नहीं जानती, पृथिवी ही जिनका शरीर है, जो अंतर्यामी होकर पृथिवी का संयमन करते हैं, वे ही अंतर्यामी अमृत हैं" इत्यादि से प्रारंभ करके क्रमशः जल, अग्नि, अंतरिक्ष, वायु, द्यौ, आदित्य, दिक्, चंद्रतारा, आकाश, तम, तेज, सर्वभूत, प्राण, वाक्, चक्षु, श्रोत्र, मन, त्वक्, विज्ञान, वीर्य इत्यादि सभी को उनका शरीर बतलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2888,16 +3102,6 @@ There is, e.g., the text in the Br̥had-Āraṇyaka which declares that the whol
 
 उक्तार्थे प्रमाणं दर्शयति - तथैवेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That the whole world forms the body of the Brahman and that the Brahman forms its Self is indeed taught in this very manner thus in the Bṛihadāraṇyaka (Upaniṣad): "He who, dwelling in the earth is within earth, whom the earth does not know, whose body is the earth, who internally controls the earth, He is thy Internal Ruler and Immortal Self... (He) whose body is the waters... whose body is the fire... whose body is the mid-heaven... whose body is the air... whose body is the heavens... whose body is the sun... whose body is the directions in space... whose body is the moon and the stars... whose body is the ethereal space... whose body is the tamas... whose body is the light... whose body is all the beings... whose body is the prāṇa (vital air)... whose body is the speech... whose body is the eye... whose body is the ear... whose body is the mind... whose body is the skin... whose body is the understanding" and ending, according to the recension of the Kāṇvas, with: "He whose body is the seed...".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा इसी प्रकार बृहदारण्यकोपनिषद् में संपूर्ण जगत् को ब्रह्म का शरीर तथा ब्रह्म का तादात्म्य बतलाया गया है — "जो पृथिवी में स्थित होकर भी पृथ्वी से भिन्न हैं, पृथ्वी जिन्हें नहीं जानती, पृथिवी ही जिनका शरीर है, जो अंतर्यामी होकर पृथिवी का संयमन करते हैं, वे ही अंतर्यामी अमृत हैं" इत्यादि से प्रारंभ करके क्रमशः जल, अग्नि, अंतरिक्ष, वायु, द्यौ, आदित्य, दिक्, चंद्रतारा, आकाश, तम, तेज, सर्वभूत, प्राण, वाक्, चक्षु, श्रोत्र, मन, त्वक्, विज्ञान, वीर्य इत्यादि सभी को उनका शरीर बतलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2907,9 +3111,22 @@ That the whole world forms the body of the Brahman and that the Brahman forms it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the Mādhyandina-text reads 'the Self' instead of 'knowledge';
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the recension of the Mādhyandinas, however, there is this difference, namely, that in the place of the expression, "(He whose body is the) understanding", there is the passage, "He whose body is the (individual) self":
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त काण्व शाखीय पाठ से माध्यन्दिन शाखा के पाठ में विज्ञान के स्थान पर "आत्मा" ऐसा विशेष पाठ किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2923,16 +3140,6 @@ the Mādhyandina-text reads 'the Self' instead of 'knowledge';
 प्रकृति-पुरुष-कालविशिष्टत्वमप्यत्रान्यत्र च क्वचिद् अनुक्त-तत्त्व-क्रम-सृष्टि-वद् अन्यतो ग्राह्यम् इति च ज्ञापयितुं "यस्यापः शरीर"मित्यादि-सकल-वाक्य-जातोपादानम्, काण्व-पाठे अनुक्तानाम् अपि  
 ब्रह्म-शरीरत्व-ज्ञापनार्थं विज्ञान-शब्दस्यात्म-शब्देन विवरणार्थं चाह - माध्यन्दिने त्विति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the recension of the Mādhyandinas, however, there is this difference, namely, that in the place of the expression, "(He whose body is the) understanding", there is the passage, "He whose body is the (individual) self":
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त काण्व शाखीय पाठ से माध्यन्दिन शाखा के पाठ में विज्ञान के स्थान पर "आत्मा" ऐसा विशेष पाठ किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2942,17 +3149,14 @@ According to the recension of the Mādhyandinas, however, there is this differen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and adds the worlds, sacrifices and vedas.
 </details>
 
-<details><summary>मूलम्</summary>
-
-लोकयज्ञवेदानां परमात्मशरीरत्वमधिकम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and there is this in addition, that the worlds, the sacrifices and the Vedas form the body of the Supreme Self.
 </details>
@@ -2960,6 +3164,12 @@ and there is this in addition, that the worlds, the sacrifices and the Vedas for
 <details><summary>ललित-कृष्णः</summary>
 
 तथा लोक, यज्ञ और वेद को भी परमात्मा का शरीर स्थानीय कहा गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+लोकयज्ञवेदानां परमात्मशरीरत्वमधिकम्।
 </details>
 </details>
 
@@ -2978,9 +3188,22 @@ and there is this in addition, that the worlds, the sacrifices and the Vedas for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The parallel passage in the Subāla-Upanishad adds to the beings enumerated as constituting Brahman's body in the Br̥had-Āraṇyaka, buddhi, ahaṁkāra, the mind (citta), the Un-evolved (avyakta), the Imperishable (akshara), and concludes 'He who moves within death, of whom death is the body, whom death does not know, he is the inner Self of all, free from all evil, divine, the one god Nārāyaṇa.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Subālopaniṣad also, it is first declared that the earth and the other entities form the body of the Supreme Self, and then it is declared that the entities not mentioned in the Vājasaneyaka (i.e., Bṛih. Up.) form His body and the Brahman forms their Self, as in the following passage:—"He whose body is the intellect... whose body is the material principle of egoity... whose body is the mind... whose body is the avyakta... whose body is the akṣara... who moves within the mṛtyu, whose body is the mṛtyu, whom the mṛtyu does not know, He is the Internal Self of all beings, is devoid of sin, is the Divine Lord, the one Nārāyaṇa." (Sub. Up. VII).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सुबालोपनिषद् में भी ऐसे ही पृथिवी आदि तत्त्वों को परमात्मा का शरीर बतलाकर जिन्हें वाजसनेयी बृहदारण्यक में नहीं बतलाया गया उन तत्त्वों को भी शरीर स्थानीय तदात्मक बतलाया गया है — "बुद्धि जिनका शरीर है, अहंकार जिनका शरीर है, चित्त जिनका शरीर है, अव्यक्त जिनका शरीर है, अक्षर जिनका शरीर है, जो कि मृत्यु में संचरण करते हैं मृत्यु उनका शरीर है, मृत्यु उन्हें नहीं जानता ऐसे सर्वान्तर्यामी निष्पाप, दिव्य देव एकमात्र नारायण ही हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2993,16 +3216,6 @@ The parallel passage in the Subāla-Upanishad adds to the beings enumerated as c
 अपहतपाप्मशब्देन अमृत-शब्द-विवरणार्थं  
 कारणावस्थायाम् अपि ब्रह्म-शरीरत्व-ज्ञापनार्थं  
 देवताविशेषस्य कारणत्व-ज्ञापनार्थं चाह -सुबालेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Subālopaniṣad also, it is first declared that the earth and the other entities form the body of the Supreme Self, and then it is declared that the entities not mentioned in the Vājasaneyaka (i.e., Bṛih. Up.) form His body and the Brahman forms their Self, as in the following passage:—"He whose body is the intellect... whose body is the material principle of egoity... whose body is the mind... whose body is the avyakta... whose body is the akṣara... who moves within the mṛtyu, whose body is the mṛtyu, whom the mṛtyu does not know, He is the Internal Self of all beings, is devoid of sin, is the Divine Lord, the one Nārāyaṇa." (Sub. Up. VII).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सुबालोपनिषद् में भी ऐसे ही पृथिवी आदि तत्त्वों को परमात्मा का शरीर बतलाकर जिन्हें वाजसनेयी बृहदारण्यक में नहीं बतलाया गया उन तत्त्वों को भी शरीर स्थानीय तदात्मक बतलाया गया है — "बुद्धि जिनका शरीर है, अहंकार जिनका शरीर है, चित्त जिनका शरीर है, अव्यक्त जिनका शरीर है, अक्षर जिनका शरीर है, जो कि मृत्यु में संचरण करते हैं मृत्यु उनका शरीर है, मृत्यु उन्हें नहीं जानता ऐसे सर्वान्तर्यामी निष्पाप, दिव्य देव एकमात्र नारायण ही हैं।"
 </details>
 </details>
 
@@ -3017,9 +3230,22 @@ In the Subālopaniṣad also, it is first declared that the earth and the other 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'Death' here denotes matter in its extremely subtle form, which in other texts is called Darkness; as we infer from the order of enumeration in another passage in the same Upanishad, 'the Unevolved is merged in the Imperishable, the Imperishable in Darkness.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, by the word, 'mṛtyu', is denoted the extremely subtle thing which is denoted by the word 'tamas'; because in that same Upaniṣad, the order of succession (at dissolution) is thus recognised:—"Avyakta is absorbed into the akṣara, the akṣara is absorbed into the tamas." (Sub. Up. II).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रसंग में "मृत्यु" शब्द से, अतिसूक्ष्म वस्तु "तम" का ही उल्लेख किया गया है, "अव्यक्त अक्षर में विलीन होता है, अक्षर, तम में लीन होता है" इस वाक्य से उक्त तथ्य की पुष्टि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3031,16 +3257,6 @@ The term 'Death' here denotes matter in its extremely subtle form, which in othe
 
 मृत्यु-शब्दस्य देवताविशेषे संसारे च प्रयुक्तत्वात्तयोश्चात्रान्वयानर्हत्त्वादाह - अत्र मृत्यु-शब्देनेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, by the word, 'mṛtyu', is denoted the extremely subtle thing which is denoted by the word 'tamas'; because in that same Upaniṣad, the order of succession (at dissolution) is thus recognised:—"Avyakta is absorbed into the akṣara, the akṣara is absorbed into the tamas." (Sub. Up. II).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रसंग में "मृत्यु" शब्द से, अतिसूक्ष्म वस्तु "तम" का ही उल्लेख किया गया है, "अव्यक्त अक्षर में विलीन होता है, अक्षर, तम में लीन होता है" इस वाक्य से उक्त तथ्य की पुष्टि होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3051,9 +3267,24 @@ Here, by the word, 'mṛtyu', is denoted the extremely subtle thing which is den
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That this Darkness is called 'Death' is due to the fact that it obscures the understanding of all souls and thus is harmful to them.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Inasmuch as it is at the root of the evils arising on account of its veiling the knowledge of all the individual selves, that tamas itself is indeed capable of being denoted by the word 'mṛtyu'. (Note 710)
+
+> **Note 710:** Both the words, 'tamas' and 'mṛtyu', mean 'matter'. The former, which literally signifies 'darkness', appropriately refers to matter: for matter veils knowledge. Mṛtyu usually means 'death': as matter is responsible for the disasters and bondage of saṁsāra, it can be very well called 'mṛtyu'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह "तम" ही, समस्त आत्माओं के ज्ञान का आवरक होकर अनर्थ करने वाला मूल कारण है, इसीलिए "मृत्यु" शब्द से उसका उल्लेख किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3072,18 +3303,6 @@ That this Darkness is called 'Death' is due to the fact that it obscures the und
 
 ज्ञानावरण-रूपत्वात्तमश्-शब्द-वाच्यम्, तद् एव ज्ञानावरण-रूपानर्थ-मूलत्वान् मृत्यु-शब्द-वाच्यम् इत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Inasmuch as it is at the root of the evils arising on account of its veiling the knowledge of all the individual selves, that tamas itself is indeed capable of being denoted by the word 'mṛtyu'. (Note 710)
-
-> **Note 710:** Both the words, 'tamas' and 'mṛtyu', mean 'matter'. The former, which literally signifies 'darkness', appropriately refers to matter: for matter veils knowledge. Mṛtyu usually means 'death': as matter is responsible for the disasters and bondage of saṁsāra, it can be very well called 'mṛtyu'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह "तम" ही, समस्त आत्माओं के ज्ञान का आवरक होकर अनर्थ करने वाला मूल कारण है, इसीलिए "मृत्यु" शब्द से उसका उल्लेख किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3100,9 +3319,22 @@ Inasmuch as it is at the root of the evils arising on account of its veiling the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The full text in the Subāla-Up. declaring the successive absorption of all the beings forming Brahman's body is as follows, 'The earth is merged in water, water in fire, fire in air, air in the ether, the ether in the sense-organs, the sense-organs in the tanmātras, the tanmātras in the gross elements, the gross elements in the great principle, the great principle in the Unevolved, the Unevolved in the Imperishable; the Imperishable is merged in Darkness; Darkness becomes one with the highest Divinity.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Subālopaniṣad itself, it is declared, as in the following passage, that all the entities undergo absorption into Brahman Himself, as they have Him as their Self, on account of their forming the body of the Brahman:—"The element of earth is absorbed into the element of water; the element of water is absorbed into the element of fire: the element of fire is absorbed into the element of air: the element of air is absorbed into the element of ether: the element of ether (is absorbed) into the senses: the senses (are absorbed) into material elements in the subtle condition: the material elements in the subtle condition (are absorbed back) into the bhūtādi: the bhūtādi is absorbed (back) into the mahat (or the 'great' principle): the mahat is absorbed into the avyakta: the avyakta is absorbed into the akṣara: the akṣara is absorbed (back) into the tamas: the tamas becomes one with the Supreme Lord." (Sub. Up. II).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी सुबालोपनिषद् में ही ब्रह्म के शरीर स्थानीय तदात्मक तत्त्वों का, ब्रह्म में ही लय बतलाया गया है — "पृथ्वी, जलों में लीन होती है, जल तेज में लीन होते हैं, तेज, वायु में लीन होता है, वायु आकाश में लीन होता है, आकाश इन्द्रियों में लीन होता है, इन्द्रियाँ तन्मात्राओं में लीन होती हैं, तन्मात्रायें भूतों में लीन होती हैं, भूत महत् में लीन होते हैं, महत् अव्यक्त में लीन होता है, अव्यक्त अक्षर में लीन होता है, अक्षर तम में लीन होता है, तम परमात्मा में एकीभूत हो जाता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3115,16 +3347,6 @@ The full text in the Subāla-Up. declaring the successive absorption of all the 
 "आकाशम् इन्द्रियेषु इन्द्रियाणि तन्-मात्रेषु" इत्य् अत्र लय-शब्दाप्रयोगो लय-स्थानत्वाभावात् तत्र साहित्य-मात्रं विवक्षितम् तन्-मात्रेष्व् इति बहुवचनेन तात्पर्यम्।
 
 "अदितिः पाशान्" इतिवत्, शब्द-तन्मात्र इत्य् अर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Subālopaniṣad itself, it is declared, as in the following passage, that all the entities undergo absorption into Brahman Himself, as they have Him as their Self, on account of their forming the body of the Brahman:—"The element of earth is absorbed into the element of water; the element of water is absorbed into the element of fire: the element of fire is absorbed into the element of air: the element of air is absorbed into the element of ether: the element of ether (is absorbed) into the senses: the senses (are absorbed) into material elements in the subtle condition: the material elements in the subtle condition (are absorbed back) into the bhūtādi: the bhūtādi is absorbed (back) into the mahat (or the 'great' principle): the mahat is absorbed into the avyakta: the avyakta is absorbed into the akṣara: the akṣara is absorbed (back) into the tamas: the tamas becomes one with the Supreme Lord." (Sub. Up. II).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी सुबालोपनिषद् में ही ब्रह्म के शरीर स्थानीय तदात्मक तत्त्वों का, ब्रह्म में ही लय बतलाया गया है — "पृथ्वी, जलों में लीन होती है, जल तेज में लीन होते हैं, तेज, वायु में लीन होता है, वायु आकाश में लीन होता है, आकाश इन्द्रियों में लीन होता है, इन्द्रियाँ तन्मात्राओं में लीन होती हैं, तन्मात्रायें भूतों में लीन होती हैं, भूत महत् में लीन होते हैं, महत् अव्यक्त में लीन होता है, अव्यक्त अक्षर में लीन होता है, अक्षर तम में लीन होता है, तम परमात्मा में एकीभूत हो जाता है।"
 </details>
 </details>
 
@@ -3139,9 +3361,22 @@ In the Subālopaniṣad itself, it is declared, as in the following passage, tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That even in the state of non-separation (to which the texts refer as 'becoming one') non-sentient matter as well as sentient beings, together with the impressions of their former deeds, persists in an extremely subtle form, will be shown under II, 1, 35.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (that is, the Sūtrakāra) says later on under the aphorism: "If it be said there is no karma (or results of works before creation) because of the declaration in the scriptures of the non-distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so; because both (the selves and karma) are beginningless. It (i.e., the non-distinction) is appropriate and it (i.e., the beginninglessness of souls) is also declared in the scriptures" (Ved. Sūt. II. 1. 35)—that, even in the condition of non-differentiation, all the intelligent and non-intelligent things exist in association with the innate impressions of karmas (or effects of works).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकार की अविभक्त दशा में भी समस्त जडचेतन वस्तु, अतिसूक्ष्म रूप से, कर्मों के संस्कारों सहित उपस्थित रहते हैं, ऐसा सूत्रकार "न कर्माविभागादिति चेन्न" इत्यादि सूत्र में कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3167,16 +3402,6 @@ That even in the state of non-separation (to which the texts refer as 'becoming 
 यद् वा लय-दशायां सूक्ष्म-रूपेणाचिद्-वस्त्व्-अवस्थानं दर्शितम्, स-कर्म-वासना-जीव-बहुत्वावस्थानं दर्शयति-  
 अविभागापत्तीति;
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (that is, the Sūtrakāra) says later on under the aphorism: "If it be said there is no karma (or results of works before creation) because of the declaration in the scriptures of the non-distinction (between the individual selves and the Brahman prior to creation), it is replied that it is not right to say so; because both (the selves and karma) are beginningless. It (i.e., the non-distinction) is appropriate and it (i.e., the beginninglessness of souls) is also declared in the scriptures" (Ved. Sūt. II. 1. 35)—that, even in the condition of non-differentiation, all the intelligent and non-intelligent things exist in association with the innate impressions of karmas (or effects of works).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकार की अविभक्त दशा में भी समस्त जडचेतन वस्तु, अतिसूक्ष्म रूप से, कर्मों के संस्कारों सहित उपस्थित रहते हैं, ऐसा सूत्रकार "न कर्माविभागादिति चेन्न" इत्यादि सूत्र में कहते हैं।
-</details>
 </details>
 
 ## उक्तस्य ईदृशार्थस्यैव तैत्तिरीयश्रुतितात्पर्यविषयता
@@ -3191,9 +3416,22 @@ He (that is, the Sūtrakāra) says later on under the aphorism: "If it be said t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have thus a Brahman all-knowing, of the nature of supreme bliss and so on, one and without a second, having for its body all sentient and non-sentient beings abiding in an extremely subtle condition and having become 'one' with the Supreme Self in so far as they cannot be designated as something separate from him; and of this Brahman Scripture records that it forms the resolve of becoming many – in so far, namely, as investing itself with a body consisting of all sentient and non-sentient beings in their gross, manifest state which admits of distinctions of name and form – and thereupon modifies (pariṇāma) itself into the form of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, in relation to the Brahman who has as His body all the intelligent and non-intelligent things, which are in an extremely subtle condition and are one with the Supreme Self owing to their being incapable of being pointed out separately from Himself; who is (thus) one without a second; who is possessed of bliss unsurpassed in excellence; who is omniscient; and who wills the truth—modification, in the form of the world and preceded by thinking and willing to the effect that He will become manifold through having as His body all the intelligent and non-intelligent things in their gross state when they are capable of being differentiated into names and forms, is declared (Note 711) in the following scriptural passages:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार, ब्रह्म से भिन्न न कहने योग्य, परमात्मा में ही एकीभूत अत्यंतसूक्ष्म जडचेतन शरीर अद्वितीय, अत्यानंदमय सर्वज्ञ, सत्य संकल्प परब्रह्म ही नामरूप विभाग करने योग्य स्थूल जडचेतन शरीर वाला होने का संकल्प करता हुआ जगदाकाररूप में परिणत होता है, ऐसा —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3227,16 +3465,6 @@ We have thus a Brahman all-knowing, of the nature of supreme bliss and so on, on
 स्वरूपैक्यानुपपत्तिद्योतनाय प्राकरणिकान् कल्याण-गुणानाह -  
 निरतिशयानन्दाद् इत्यादि-पदैः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, in relation to the Brahman who has as His body all the intelligent and non-intelligent things, which are in an extremely subtle condition and are one with the Supreme Self owing to their being incapable of being pointed out separately from Himself; who is (thus) one without a second; who is possessed of bliss unsurpassed in excellence; who is omniscient; and who wills the truth—modification, in the form of the world and preceded by thinking and willing to the effect that He will become manifold through having as His body all the intelligent and non-intelligent things in their gross state when they are capable of being differentiated into names and forms, is declared (Note 711) in the following scriptural passages:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार, ब्रह्म से भिन्न न कहने योग्य, परमात्मा में ही एकीभूत अत्यंतसूक्ष्म जडचेतन शरीर अद्वितीय, अत्यानंदमय सर्वज्ञ, सत्य संकल्प परब्रह्म ही नामरूप विभाग करने योग्य स्थूल जडचेतन शरीर वाला होने का संकल्प करता हुआ जगदाकाररूप में परिणत होता है, ऐसा —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3247,9 +3475,22 @@ In this manner, in relation to the Brahman who has as His body all the intellige
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is distinctly indicated in the Taittirīya-Upanishad, where Brahman is at first described as 'The True, knowledge, infinite,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Brahman is existence, knowledge, infinity" (Taitt. Up. II. 1. 1);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म सत्य ज्ञान और अनंत है"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3267,16 +3508,6 @@ This is distinctly indicated in the Taittirīya-Upanishad, where Brahman is at f
 
 उक्तकल्याणगुणविषयवाक्यान्यादत्ते - सत्यं ज्ञानमिति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Brahman is existence, knowledge, infinity" (Taitt. Up. II. 1. 1);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म सत्य ज्ञान और अनंत है"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3286,17 +3517,14 @@ This is distinctly indicated in the Taittirīya-Upanishad, where Brahman is at f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as 'the Self of bliss which is different from the Self of Understanding,'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्योन्तर आत्माऽऽनन्दमयः। (तै.उ.आ.५.२)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Different from this, indeed, which consists of knowledge is the other, the internal Self which consists of bliss" (Taitt. Up. II. 5. 1);
 </details>
@@ -3304,6 +3532,12 @@ as 'the Self of bliss which is different from the Self of Understanding,'
 <details><summary>ललित-कृष्णः</summary>
 
 "इस विज्ञानमय से सूक्ष्म अन्य आत्मा आनंदमय है"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्योन्तर आत्माऽऽनन्दमयः। (तै.उ.आ.५.२)
 </details>
 </details>
 
@@ -3321,22 +3555,14 @@ as 'the Self of bliss which is different from the Self of Understanding,'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as 'he who bestows bliss'; and where the text further on says, 'He desired, may I be many, may I grow forth. He brooded over himself, and having thus brooded he sent forth all whatever there is. Having sent forth he entered it. Having entered it he became sat and tyat, defined and undefined, supported and non-supported, knowledge and non-knowledge, real and unreal.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-, एष ह्येवानन्दयाति (तै.उ.आ.७.७), सोऽकामयत बहुस्यां प्रजायेयेति स तपोऽतप्यत स तपस्तप्त्वा इदं सर्वमसृजत यदिदं किञ्च तत्सृष्ट्वा तदेवानुप्राविशत् तदनु प्रविश्य सच्च त्यच्चाभवत् निरुक्तं चानिरुक्तं च निलयनं चानिलयनं च विज्ञानं चाविज्ञानं च सत्यं चानृतं च सत्यमभवत् (तै.आ.६.3) इति ।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-विशिष्टस्य परिणामपरवाक्यान्युपादत्ते - सो ऽकामयतेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He causes bliss indeed" (Taitt. Up. II. 7. 1); and "He desired, 'May I become manifold and be born'; He performed tapas; after performing tapas, He created all this, whatever there is; having created it, He entered into that same thing; having entered into it, He became the sat and the tyat, (Note 712) the defined and the undefined, the possessor of a home and the homeless, the intelligent thing and the non-intelligent thing; while being the unchangeable (individual self or satya) and the changeable (matter), He has (nevertheless) remained true to His own nature" (Taitt. Up. II. 6. 1).
 
@@ -3348,6 +3574,17 @@ as 'he who bestows bliss'; and where the text further on says, 'He desired, may 
 <details><summary>ललित-कृष्णः</summary>
 
 "यही दूसरे को आनंदित करते हैं" उसने कामना की कि — अनेक होकर जन्म लूँ, इसलिए उसने तप किया, उसने तप करके ही इस समस्त जगत् की सृष्टि की, वे दृष्ट अदृष्ट इस सबकी सृष्टि कर उसी में प्रविष्ट हो गए, प्रविष्ट होकर सत् असत्, निरुक्त अनिरुक्त, निलयन अनिलयन, विज्ञान अविज्ञान, सत्य और असत्य हो गए।" इत्यादि श्रुतियों से ज्ञात होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+, एष ह्येवानन्दयाति (तै.उ.आ.७.७), सोऽकामयत बहुस्यां प्रजायेयेति स तपोऽतप्यत स तपस्तप्त्वा इदं सर्वमसृजत यदिदं किञ्च तत्सृष्ट्वा तदेवानुप्राविशत् तदनु प्रविश्य सच्च त्यच्चाभवत् निरुक्तं चानिरुक्तं च निलयनं चानिलयनं च विज्ञानं चाविज्ञानं च सत्यं चानृतं च सत्यमभवत् (तै.आ.६.3) इति ।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+विशिष्टस्य परिणामपरवाक्यान्युपादत्ते - सो ऽकामयतेति।
 </details>
 </details>
 
@@ -3364,9 +3601,24 @@ as 'he who bestows bliss'; and where the text further on says, 'He desired, may 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'brooding' referred to in this text denotes knowing, viz. reflection on the shape and character of the previous world which Brahman is about to reproduce. Compare the text 'whose brooding consists of knowledge' (Mu. Up. I, 1, 9).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, by the word 'tapas' is denoted knowledge which relates to the complete thinking over about that configuration of the world which was created before; because the scripture declares so in the following and other similar passages: "His tapas consists of knowledge" (Muṇḍ. Up. I. 1. 9). (Note 713)
+
+> **Note 713:** See also Note 345, Vol. I.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ तप शब्द से, पूर्व कल्पीय जगत् के स्वरूप का पर्यालोचन ज्ञान ही अभिहित है "ज्ञानमयता ही जिसका तप है" इस श्रुति से यही बात सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3387,18 +3639,6 @@ The 'brooding' referred to in this text denotes knowing, viz. reflection on the 
 
 "तप आलोचने" इत्य् अस्माद् धातोस् तपश्-शब्द-निष्पत्तिर् इति भावः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, by the word 'tapas' is denoted knowledge which relates to the complete thinking over about that configuration of the world which was created before; because the scripture declares so in the following and other similar passages: "His tapas consists of knowledge" (Muṇḍ. Up. I. 1. 9). (Note 713)
-
-> **Note 713:** See also Note 345, Vol. I.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ तप शब्द से, पूर्व कल्पीय जगत् के स्वरूप का पर्यालोचन ज्ञान ही अभिहित है "ज्ञानमयता ही जिसका तप है" इस श्रुति से यही बात सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3408,9 +3648,22 @@ Here, by the word 'tapas' is denoted knowledge which relates to the complete thi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning therefore is that Brahman, having an inward intuition of the characteristics of the former world, creates the new world on the same pattern.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that after completely thinking out that configuration of the world which was created before, now (that is, subsequently) also, He created the world as having that same configuration.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म ने सृष्टि की पूर्वतन जगदाकृति का चिन्तन कर इस समय भी, तदनुरूप सृष्टि की रचना की, यही उक्त कथन का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3425,16 +3678,6 @@ The meaning therefore is that Brahman, having an inward intuition of the charact
 पूर्वं जगदालोचनं किमर्थं? सिसृक्षितं जगद् एव पर्यालोचनीयमित्यत्राह - तत्-संस्थानम् इति।  
 यथापूर्वं सृष्ट्य्-अर्थम् इत्य् अभिप्रायः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that after completely thinking out that configuration of the world which was created before, now (that is, subsequently) also, He created the world as having that same configuration.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म ने सृष्टि की पूर्वतन जगदाकृति का चिन्तन कर इस समय भी, तदनुरूप सृष्टि की रचना की, यही उक्त कथन का तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3446,9 +3689,22 @@ The meaning is that after completely thinking out that configuration of the worl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That Brahman in all kalpas again and again creates the same world is generally known from Śruti and Smr̥ti. Cp. 'As the creator formerly made sun and moon,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this very same manner, indeed, does the Brahman create the world of only one and the same nature in all the periods of time known as kalpas, as declared in the following scriptural passage: "The Creator created the sun and moon as before,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसी प्रकार, यह ब्रह्म, सभी कल्पों में, एक रूप वाले जगत् की सृष्टि करते हैं, ऐसा "विधाता ने पूर्व सृष्टि के अनुसार सूर्य और चंद्र की कल्पना की,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3461,16 +3717,6 @@ That Brahman in all kalpas again and again creates the same world is generally k
 न केवलम् औचित्याद् अयम् अर्थः, लिङ्गाद् अपीत्याह - तथैव हीति।  
 यथा पूर्व-सृष्टि-प्रतिपादनं हि तद् आलोचने लिङ्गं भवति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this very same manner, indeed, does the Brahman create the world of only one and the same nature in all the periods of time known as kalpas, as declared in the following scriptural passage: "The Creator created the sun and moon as before,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसी प्रकार, यह ब्रह्म, सभी कल्पों में, एक रूप वाले जगत् की सृष्टि करते हैं, ऐसा "विधाता ने पूर्व सृष्टि के अनुसार सूर्य और चंद्र की कल्पना की,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3481,17 +3727,14 @@ In this very same manner, indeed, does the Brahman create the world of only one 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and sky and earth, and the atmosphere and the heavenly world,' and 'whatever various signs of the seasons are seen in succession,
 </details>
 
-<details><summary>मूलम्</summary>
-
-दिवं च पृथिवीं चान्तिरक्षमथो सुवः (तै.उ.ना.६.२४) यथर्तुष्वृतुलिङ्गानि नानारूपाणि पर्यये।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 as also heaven and earth and the mid-heaven and Svarga" (M. N. Up. V. 7); as well as in the following passage taken from the Smṛti: "Just as the manifold seasonal characteristics during the seasons appeared in similar conditions
 </details>
@@ -3499,6 +3742,12 @@ as also heaven and earth and the mid-heaven and Svarga" (M. N. Up. V. 7); as wel
 <details><summary>ललित-कृष्णः</summary>
 
 लोक, पृथ्वी, अंतरिक्ष और स्वर्गलोक भी उसी प्रकार बनाया।" "जैसे नियमित रूप से ऋतुएँ
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दिवं च पृथिवीं चान्तिरक्षमथो सुवः (तै.उ.ना.६.२४) यथर्तुष्वृतुलिङ्गानि नानारूपाणि पर्यये।
 </details>
 </details>
 
@@ -3511,17 +3760,14 @@ as also heaven and earth and the mid-heaven and Svarga" (M. N. Up. V. 7); as wel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the same appear again and again in successive yugas and kalpas.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-दृश्यन्ते तानितान्येव तथा भावा युगादिषु (वि.पु.१.५.६५) इति श्रुतिस्मृतिभ्यः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 during the (next) reversion (of the seasons), similarly the various (types of created) beings also (reappear) at the beginning of the periods of time known as yugas" (V. P. I. 5. 65).
 </details>
@@ -3529,6 +3775,12 @@ during the (next) reversion (of the seasons), similarly the various (types of cr
 <details><summary>ललित-कृष्णः</summary>
 
 एक के बाद एक सदा प्रवृत्त होती हैं वैसे ही युगों की नियमित प्रवृत्ति होती है" इत्यादि श्रुति स्मृति प्रमाणों से ज्ञात होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दृश्यन्ते तानितान्येव तथा भावा युगादिषु (वि.पु.१.५.६५) इति श्रुतिस्मृतिभ्यः।
 </details>
 </details>
 
@@ -3550,9 +3802,22 @@ during the (next) reversion (of the seasons), similarly the various (types of cr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The sense of the Taittirīya-text therefore is as follows. The highest Self, which in itself is of the nature of unlimited knowledge and bliss, has for its body all sentient and non-sentient beings – instruments of sport for him as it were – in so subtle a form that they may be called non-existing; and as they are his body he may be said to consist of them (tan-maya). Then desirous of providing himself with an infinity of playthings of all kinds he, by a series of steps beginning with Prakr̥ti and the aggregate of souls and leading down to the elements in their gross state, so modifies himself as to have those elements for his body – when he is said to consist of them – and thus appears in the form of our world containing what the text denotes as sat and tyat, i.e. all intelligent and non-intelligent things, from gods down to plants and stones.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the meaning is this. The Supreme Self, who is of Himself possessed of a nature of unlimited knowledge and bliss, in consequence of His owning as His body all the intelligent and non-intelligent things which form the auxiliary instruments of His mere play and are almost in a state of non-existence owing to their being extremely subtle in nature, consists of all those things (in the state of pralaya). With the object of adopting wonderfully invented toys for His play, He transforms Himself, as having each particular thing as His body, in the order of succession relating to the aggregate creation of the matter and individual souls forming His body, and ending with the great external material elements. And consisting of those things, He again assumed the form of the world, which begins with the gods and ends with immovable things and in which are mixed up the varied intelligent and non-intelligent things that are denoted by the words, 'sat' and 'tyat', respectively.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका तात्पर्य यह है कि — प्रलयकाल में परमात्मा का लीलोपकरण रूप, जडचेतन वस्तुमय शरीर अत्यंत सूक्ष्म होने से "असत्" ज्ञात होता है। अपरिच्छिन्न ज्ञान और आनंद स्वभाव स्वयं परमात्मा पुनः उन्हीं अनंतविचित्रतापूर्ण अपने लीलोपकरणों को प्रकट करने की इच्छा से अपने शरीर स्थानीय प्रकृति पुरुष आदि को, समुदाय क्रम से महाभूत पर्यन्त, विशेष-विशेष शरीरों के आकार में परिणत करके, स्वयं भी तन्मय होकर प्रत्यक्ष और परोक्षात्मक जडचेतन युक्त विचित्र, देवता से स्तम्ब पर्यन्त जगदाकार रूपों में परिणत हो गए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3574,16 +3839,6 @@ The sense of the Taittirīya-text therefore is as follows. The highest Self, whi
 
 "सत्यं ज्ञानम् अन्यो ऽन्तर आत्माऽऽनन्दमयः" इत्य्-आदेर् अर्थम् आह - स्वयम् अपरिच्छिन्नेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the meaning is this. The Supreme Self, who is of Himself possessed of a nature of unlimited knowledge and bliss, in consequence of His owning as His body all the intelligent and non-intelligent things which form the auxiliary instruments of His mere play and are almost in a state of non-existence owing to their being extremely subtle in nature, consists of all those things (in the state of pralaya). With the object of adopting wonderfully invented toys for His play, He transforms Himself, as having each particular thing as His body, in the order of succession relating to the aggregate creation of the matter and individual souls forming His body, and ending with the great external material elements. And consisting of those things, He again assumed the form of the world, which begins with the gods and ends with immovable things and in which are mixed up the varied intelligent and non-intelligent things that are denoted by the words, 'sat' and 'tyat', respectively.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसका तात्पर्य यह है कि — प्रलयकाल में परमात्मा का लीलोपकरण रूप, जडचेतन वस्तुमय शरीर अत्यंत सूक्ष्म होने से "असत्" ज्ञात होता है। अपरिच्छिन्न ज्ञान और आनंद स्वभाव स्वयं परमात्मा पुनः उन्हीं अनंतविचित्रतापूर्ण अपने लीलोपकरणों को प्रकट करने की इच्छा से अपने शरीर स्थानीय प्रकृति पुरुष आदि को, समुदाय क्रम से महाभूत पर्यन्त, विशेष-विशेष शरीरों के आकार में परिणत करके, स्वयं भी तन्मय होकर प्रत्यक्ष और परोक्षात्मक जडचेतन युक्त विचित्र, देवता से स्तम्ब पर्यन्त जगदाकार रूपों में परिणत हो गए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3593,9 +3848,24 @@ Therefore, the meaning is this. The Supreme Self, who is of Himself possessed of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When the text says that the Self having entered into it became sat and tyat, the meaning is that the highest Self, which in its causal state had been the universal Self, abides, in its effected state also, as the Self of the different substances undergoing changes and thus becomes this and that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage, "He entered into that same thing; having entered into it, etc." (Taitt. Up. II. 6. 1), (Note 714) what is stated is that the Supreme Self Himself, who, in the condition of cause, existed as the Self, existed as the Self, in the condition of effect also, of the changing substance which is produced as effected, and thus became each particular (produced) thing.
+
+> **Note 714:** The Śrutaprakāśikā points out that the creation of the world by God and the anupraveśa (or the entering by Him into the created world) must be both deemed to be simultaneous, and that this is the purport of Rāmānuja's explanation here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उन्होंने उन सब में प्रवेश करके" इत्यादि में कहा गया कि — जगत् की कारणावस्था के रूप में स्थित परमात्मा ही कार्य रूप से परिणत वस्तु में आत्मा रूप से स्थित होकर उन्हीं रूपों के हो गए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3623,18 +3893,6 @@ When the text says that the Self having entered into it became sat and tyat, the
 तदानीमिहोक्तमनुप्रवेशस्य सामानाधिकरण्य-हेतुत्वं  
 श्रुत्य्-अन्तर-सिद्धम् अव्यक्ताक्षरतमः प्रभृत्य्-अन्तरात्मत्वं चोपजीव्याह - विक्रियमाण-द्रव्यस्यापीति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage, "He entered into that same thing; having entered into it, etc." (Taitt. Up. II. 6. 1), (Note 714) what is stated is that the Supreme Self Himself, who, in the condition of cause, existed as the Self, existed as the Self, in the condition of effect also, of the changing substance which is produced as effected, and thus became each particular (produced) thing.
-
-> **Note 714:** The Śrutaprakāśikā points out that the creation of the world by God and the anupraveśa (or the entering by Him into the created world) must be both deemed to be simultaneous, and that this is the purport of Rāmānuja's explanation here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उन्होंने उन सब में प्रवेश करके" इत्यादि में कहा गया कि — जगत् की कारणावस्था के रूप में स्थित परमात्मा ही कार्य रूप से परिणत वस्तु में आत्मा रूप से स्थित होकर उन्हीं रूपों के हो गए।
-</details>
 </details>
 
 ## विशिष्टपरिणामे अपुरुषार्थ-तदभावयोराश्रयनिष्कर्षः
@@ -3647,9 +3905,22 @@ In the passage, "He entered into that same thing; having entered into it, etc." 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 While the highest Self thus undergoes a change – in the form of a world comprising the whole aggregate of sentient and non-sentient beings – all imperfection and suffering are limited to the sentient beings constituting part of its body,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to this transformation in the form of the world, which consists of the combination of the Supreme Self, the intelligent (individual soul) and the non-intelligent (matter), all the wrong aims of life appertain undoubtedly unto the intelligent part of the body of the Supreme Self
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा का जडचेतन समष्टि रूप जो परिणाम है, वह परमात्मा के शरीर स्थानीय, चेतन अंशरूप (जीवों) के लिए पुरुषार्थ नहीं है (अपितु निवार्य है)
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3666,16 +3937,6 @@ While the highest Self thus undergoes a change – in the form of a world compri
 
 प्रकृत-विरोधः कथं परिहृत इत्यत्राह - एवम् इति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to this transformation in the form of the world, which consists of the combination of the Supreme Self, the intelligent (individual soul) and the non-intelligent (matter), all the wrong aims of life appertain undoubtedly unto the intelligent part of the body of the Supreme Self
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा का जडचेतन समष्टि रूप जो परिणाम है, वह परमात्मा के शरीर स्थानीय, चेतन अंशरूप (जीवों) के लिए पुरुषार्थ नहीं है (अपितु निवार्य है)
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3685,17 +3946,14 @@ In regard to this transformation in the form of the world, which consists of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and all change is restricted to the non-sentient things which constitute another part.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथाभूताचिदंशगताश्च सर्वे विकाराः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and all the substantial modifications belong to the non-intelligent part similarly circumstanced.
 </details>
@@ -3706,6 +3964,12 @@ and all the substantial modifications belong to the non-intelligent part similar
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथाभूताचिदंशगताश्च सर्वे विकाराः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परमात्मनि कार्यत्वम्;
@@ -3713,9 +3977,17 @@ and all the substantial modifications belong to the non-intelligent part similar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The highest Self is _effected_ in that sense only that
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ये दोनों (चेतनांश जीव और अचेतनांश जगत्) ही परमात्मा के कार्य हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3732,11 +4004,6 @@ The highest Self is _effected_ in that sense only that
 
 तर्हि कथं ब्रह्मणः कार्यत्वमित्यत्राह - परमात्मनीति।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ये दोनों (चेतनांश जीव और अचेतनांश जगत्) ही परमात्मा के कार्य हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3746,17 +4013,14 @@ The highest Self is _effected_ in that sense only that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it is the ruling principle, and hence the Self, of matter and souls in their gross or evolved state;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदवस्थयोस्तयोः नियन्तृत्वेनात्मत्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For the Supreme Self, to be the (produced) effect is to be the Self as the controller of those two parts existing in that condition (of effect).
 </details>
@@ -3764,6 +4028,12 @@ For the Supreme Self, to be the (produced) effect is to be the Self as the contr
 <details><summary>ललित-कृष्णः</summary>
 
 इन दोनों में अंतर्यामी रूप से स्थित होकर नियंत्रण करने वाले परमात्मा के ये आत्मीय भी हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदवस्थयोस्तयोः नियन्तृत्वेनात्मत्वम्;
 </details>
 </details>
 
@@ -3775,9 +4045,22 @@ For the Supreme Self, to be the (produced) effect is to be the Self as the contr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but just on account of being this, viz. their inner Ruler and Self, it is in no way touched by their imperfections and changes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Supreme Self, however, who, owing to His being the controller of those two parts which form His body, constitutes their Self, is not touched by the wrong aims of life associated therewith as well as by the modifications (relating thereto).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा इन दोनों शरीरों के नियंता और अन्तर्यामी होते हुए भी, उनके अपुरुषार्थ और विकारों को स्पर्श नहीं करते,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3789,16 +4072,6 @@ but just on account of being this, viz. their inner Ruler and Self, it is in no 
 
 तत्संसर्गप्रयुक्तदोषः स्यादित्यत्राह - परमात्मा त्विति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Supreme Self, however, who, owing to His being the controller of those two parts which form His body, constitutes their Self, is not touched by the wrong aims of life associated therewith as well as by the modifications (relating thereto).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा इन दोनों शरीरों के नियंता और अन्तर्यामी होते हुए भी, उनके अपुरुषार्थ और विकारों को स्पर्श नहीं करते,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3808,17 +4081,14 @@ The Supreme Self, however, who, owing to His being the controller of those two p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Consisting of unlimited knowledge and bliss he for ever abides in his uniform nature, engaged in the sport of making this world go round.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपरिच्छिन्नज्ञानानन्दमयस्सर्वदैकरूप एव जगत्परिवर्तनलीलयाऽवतिष्ठते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Consisting of unlimited knowledge and bliss, and being always of a uniform nature, He exists in association with the mere sport of revolving the world.
 </details>
@@ -3826,6 +4096,12 @@ Consisting of unlimited knowledge and bliss, and being always of a uniform natur
 <details><summary>ललित-कृष्णः</summary>
 
 वह तो अनिवार्य ज्ञानानंदमय, सदा एक रूप से स्थित रहते हुए, जगत् की परिवर्तन रूप लीला का संपादन करते रहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अपरिच्छिन्नज्ञानानन्दमयस्सर्वदैकरूप एव जगत्परिवर्तनलीलयाऽवतिष्ठते।
 </details>
 </details>
 
@@ -3840,9 +4116,22 @@ Consisting of unlimited knowledge and bliss, and being always of a uniform natur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is the purport of the clause 'it became the real and the unreal':
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The same thing is said in the passage: "While being the unchangeable (individual self or satya) and the changeable (matter),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी लिए कहा गया कि "वह सत्यस्वरूप परमात्मा, सत्य और असत्य रूप हो गए।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3854,16 +4143,6 @@ This is the purport of the clause 'it became the real and the unreal':
 
 उक्तदोषसंस्पृष्टत्वं प्राकरणिकवाक्येन दर्शयति - तद् एतद् आहेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The same thing is said in the passage: "While being the unchangeable (individual self or satya) and the changeable (matter),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी लिए कहा गया कि "वह सत्यस्वरूप परमात्मा, सत्य और असत्य रूप हो गए।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3874,9 +4153,22 @@ The same thing is said in the passage: "While being the unchangeable (individual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 although undergoing a change into the multiplicity of actual sentient and non-sentient things, Brahman at the same time was the Real, i.e. that which is free from all shadow of imperfection, consisting of nothing but pure knowledge and bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He has (nevertheless) remained true to His own nature." (Taitt. Up. II. 6. 1). The meaning is that the Brahman remained unchanged, although He underwent modifications in the form of the varied intelligent and non-intelligent things: being devoid of even a little of all that is evil, and being possessed of unlimited knowledge and bliss, He existed with one and the same nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि विचित्र जडचेतन रूप से विकृत होते हुए भी, ब्रह्म स्वयं सत्य ही हैं, अर्थात् समस्त दोषों से अनस्पृष्ट, अनिवार्य ज्ञानानंदमय वह सदा एक रूप रहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3892,16 +4184,6 @@ although undergoing a change into the multiplicity of actual sentient and non-se
 कार्य-चेतन-परः, उत्तरस् तु विशेष्याकाङ्क्षायामधिक्रियमाणत्वात् ब्रह्मणस् तद् विषय-वाक्योक्तव्यष्टयवस्थचिद्-अचिच्-छरीरकत्वानुवादेन सत्यत्वं विधत्त इत्य् अर्थः।  
 एवम् उपादान-भाव-विरोधिनी श्रुत्य्-अर्थापत्तिः परिहृता, स-द्वारकत्वेन परिणामस्य निर्विकारत्व-श्रुत्य्-अविरोधात्।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He has (nevertheless) remained true to His own nature." (Taitt. Up. II. 6. 1). The meaning is that the Brahman remained unchanged, although He underwent modifications in the form of the varied intelligent and non-intelligent things: being devoid of even a little of all that is evil, and being possessed of unlimited knowledge and bliss, He existed with one and the same nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि विचित्र जडचेतन रूप से विकृत होते हुए भी, ब्रह्म स्वयं सत्य ही हैं, अर्थात् समस्त दोषों से अनस्पृष्ट, अनिवार्य ज्ञानानंदमय वह सदा एक रूप रहते हैं।
-</details>
 </details>
 
 ## सृष्टेः भगवल्लीलात्वम्
@@ -3913,9 +4195,22 @@ He has (nevertheless) remained true to His own nature." (Taitt. Up. II. 6. 1). T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That all beings, sentient and non-sentient, and whether in their non-evolved or evolved states, are mere playthings of Brahman,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+All the intelligent and non-intelligent things, when they assume their subtle state, as when they are in the gross state, form the auxiliary instruments of the mere play of the Supreme Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारी जडचेतन वस्तुएं, चाहे वह सूक्ष्मदशा में हों अथवा स्थूल दशा में हों, परब्रह्म की लीलोपकरण मात्र हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3934,16 +4229,6 @@ That all beings, sentient and non-sentient, and whether in their non-evolved or 
 श्रुत्य्-अर्थापत्तिं वक्ष्यमाणाधिकरणार्थोपजीवनेन परिजिहीर्षन् अवाप्त-समस्त-कामस्यापि लीलया  
 सृष्टि-सम्भवे प्रमाणम् आह - सर्वाणीति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-All the intelligent and non-intelligent things, when they assume their subtle state, as when they are in the gross state, form the auxiliary instruments of the mere play of the Supreme Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सारी जडचेतन वस्तुएं, चाहे वह सूक्ष्मदशा में हों अथवा स्थूल दशा में हों, परब्रह्म की लीलोपकरण मात्र हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3955,17 +4240,14 @@ All the intelligent and non-intelligent things, when they assume their subtle st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and that the creation and reabsorption of the world are only his sport, this has been expressly declared by Dvaipāyana, Parāśara and other R̥shis,'Know that all transitory beings, from the Unevolved down to individual things,
 </details>
 
-<details><summary>मूलम्</summary>
-
-सृष्ट्यादयश्च लीलेति भगवद्द्वैपायनपराशरादिभिरुक्तम्, अव्यक्तादिविशेषान्तं परिणामर्द्धिसंयुतम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Creation etc. are His play. This has been so taught by the venerable Dvaipāyana, Parāśara and others, as in the following and other similar passages:—"One should know that all this, which begins with the avyakta and ends with particularity (i.e., the earth) and is associated with modification and growth,
 </details>
@@ -3976,6 +4258,12 @@ Creation etc. are His play. This has been so taught by the venerable Dvaipāyana
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सृष्ट्यादयश्च लीलेति भगवद्द्वैपायनपराशरादिभिरुक्तम्, अव्यक्तादिविशेषान्तं परिणामर्द्धिसंयुतम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > क्रीडा हरेर् इदं सर्वं क्षरम् इत्य् उपधार्यताम्।
@@ -3983,17 +4271,14 @@ Creation etc. are His play. This has been so taught by the venerable Dvaipāyana
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 are a mere play of Hari';
 </details>
 
-<details><summary>मूलम्</summary>
-
-क्रीडा हरेरिदं सर्वं क्षरमित्युपधार्यताम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 is the mere play of Hari (God) and is destructible." (?);
 </details>
@@ -4001,6 +4286,12 @@ is the mere play of Hari (God) and is destructible." (?);
 <details><summary>ललित-कृष्णः</summary>
 
 हरि की क्रीडा मात्र है, इसे क्षर ही मानना चाहिए,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्रीडा हरेरिदं सर्वं क्षरमित्युपधार्यताम् ।
 </details>
 </details>
 
@@ -4014,17 +4305,14 @@ is the mere play of Hari (God) and is destructible." (?);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'View his action like that of a playful child,' &c.
 </details>
 
-<details><summary>मूलम्</summary>
-
-क्रीडतो बालकस्येव चेष्टां तस्य निशामय (वि.पु.१.८.१८), बालः क्रीडनकैरिव (वायु.पु.उत्तर.खं.३६.९६) इत्यादिभिः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Of Him who is like unto a playing child, listen to the activities" (V. P. I. 2. 18); "He resembles a child by reason of his toys". (Vāyu Pu. Utt. XXXVI. 69).
 </details>
@@ -4032,6 +4320,12 @@ is the mere play of Hari (God) and is destructible." (?);
 <details><summary>ललित-कृष्णः</summary>
 
 "हरि की इस क्रीडा को, बालकों की क्रीडात्मक चेष्टा ही समझना चाहिए" "बालक जैसे खिलौना आदि से खेलता है वैसे ही" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्रीडतो बालकस्येव चेष्टां तस्य निशामय (वि.पु.१.८.१८), बालः क्रीडनकैरिव (वायु.पु.उत्तर.खं.३६.९६) इत्यादिभिः।
 </details>
 </details>
 
@@ -4046,17 +4340,14 @@ is the mere play of Hari (God) and is destructible." (?);
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtrakāra will distinctly enounce the same view in II, 1, 33.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वक्ष्यति च लोकवत्तु लीलाकैवल्यम् (ब्र.सू.२.१.३३) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And he (i.e., the Sūtrakāra) says later on (the same thing) under the aphorism: "Mere play (is all His purpose in the creation etc. of the world), as indeed is the case (in regard to a king etc.) in the world." (Ved. Sūt. II. 1. 33).
 </details>
@@ -4064,6 +4355,12 @@ And he (i.e., the Sūtrakāra) says later on (the same thing) under the aphorism
 <details><summary>ललित-कृष्णः</summary>
 
 "लोकवत्तु लीला कैवल्यम्" इस सूत्र में भगवान बादरायण उक्त बात ही कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वक्ष्यति च लोकवत्तु लीलाकैवल्यम् (ब्र.सू.२.१.३३) इति।
 </details>
 </details>
 
@@ -4083,9 +4380,22 @@ And he (i.e., the Sūtrakāra) says later on (the same thing) under the aphorism
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With a similar view the text 'from that the Lord of Māya sends forth all this; and in that the other is bound by Māyā' (Śvet. Up. IV, 9), refers to Prakr̥ti and soul, which together constitute the body of Brahman, as things different from Brahman, although then, i.e. at the time of a pralaya, they are one with Brahman in so far as their extreme subtlety does not admit of their being conceived as separate; this it does to the end of suggesting that even when Brahman undergoes the change into the shape of this world, all changes exclusively belong to non-sentient matter which is a mode of Brahman, and all imperfections and sufferings to the individual souls which also are modes of Brahman. The text has to be viewed as agreeing in meaning with 'that Self made itself.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the passage, "Out of this the Possessor of māyā creates the whole of this world, wherein the other (i.e., the individual self) is bound down by māyā" (Śvet. Up. IV. 9), although the Brahman undergoes modifications in the form of the world, all the substantial modifications appertain unto the non-intelligent part which forms His mode, and all the wrong aims of life appertain unto the individual self which (also) forms His mode. To make this discrimination, the teaching given relates to the distinction (from the Brahman) of matter and the individual self, which form the body of the Brahman, even when, owing to their having assumed an extremely subtle state, (i.e. prior to creation) they are incapable of being pointed out as such and are one with the Brahman. Because it (i.e., this passage) has to have oneness of meaning with the following and other similar passages: "Therefore, He made Himself (manifold)." (Taitt. Up. II. 7).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मायाधीश इस प्रकृति से इस विश्व की सृष्टि करते हैं, और दूसरा (जीव) माया द्वारा इस सृष्टि में बांधा जाता है" इत्यादि में यह बतलाया गया है कि ब्रह्म के जगदाकार रूप में विकृत होने पर उनका जितना भी विकार है वह तो सारा का सारा उनके शरीर स्थानीय अचेतनांश में प्रतिष्ठित रहता है, तथा जो कुछ अपुरुषार्थ (परिहार्य अनर्थ) है वह परमात्मा के ही शरीर स्थानीय क्षेत्रज्ञ (जीव) में रहता है। इस बात को स्पष्ट करने के लिए ही, ब्रह्म की शरीर भूत अवर्णनीय अतिसूक्ष्म अवस्था वाली वस्तु प्रकृति और पुरुष को ब्रह्मात्मक होते हुए भी, भिन्न बतलाया गया है। ऐसा मानने से ही "उन्होंने स्वयं अपने को जगद् रूप में परिणत किया" इत्यादि वाक्यों का सामंजस्य हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4112,16 +4422,6 @@ With a similar view the text 'from that the Lord of Māya sends forth all this; 
 इदं सूत्रं-पूर्व-सूत्रेणैकी-कृत्य सिद्धस्य कर्त्तुस्साध्यत्वम् अवस्था-भेदादुपपन्नमित्य्-एवं-परमन्यैर् व्याख्यातम्, तदयुक्तम्; पूर्व-पक्ष्य्-उक्त-श्रुति-श्रुत्य्-अर्थापत्ति-परिहारस्योपेक्षितस्याकथनेन  
 अनपेक्षित-विधानायोगात्, एकस्य कार्यत्व-कारणत्वाविरोधो ऽवस्थाभेदेनोपपन्न इति ह्यर्थ-सिद्धम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the passage, "Out of this the Possessor of māyā creates the whole of this world, wherein the other (i.e., the individual self) is bound down by māyā" (Śvet. Up. IV. 9), although the Brahman undergoes modifications in the form of the world, all the substantial modifications appertain unto the non-intelligent part which forms His mode, and all the wrong aims of life appertain unto the individual self which (also) forms His mode. To make this discrimination, the teaching given relates to the distinction (from the Brahman) of matter and the individual self, which form the body of the Brahman, even when, owing to their having assumed an extremely subtle state, (i.e. prior to creation) they are incapable of being pointed out as such and are one with the Brahman. Because it (i.e., this passage) has to have oneness of meaning with the following and other similar passages: "Therefore, He made Himself (manifold)." (Taitt. Up. II. 7).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मायाधीश इस प्रकृति से इस विश्व की सृष्टि करते हैं, और दूसरा (जीव) माया द्वारा इस सृष्टि में बांधा जाता है" इत्यादि में यह बतलाया गया है कि ब्रह्म के जगदाकार रूप में विकृत होने पर उनका जितना भी विकार है वह तो सारा का सारा उनके शरीर स्थानीय अचेतनांश में प्रतिष्ठित रहता है, तथा जो कुछ अपुरुषार्थ (परिहार्य अनर्थ) है वह परमात्मा के ही शरीर स्थानीय क्षेत्रज्ञ (जीव) में रहता है। इस बात को स्पष्ट करने के लिए ही, ब्रह्म की शरीर भूत अवर्णनीय अतिसूक्ष्म अवस्था वाली वस्तु प्रकृति और पुरुष को ब्रह्मात्मक होते हुए भी, भिन्न बतलाया गया है। ऐसा मानने से ही "उन्होंने स्वयं अपने को जगद् रूप में परिणत किया" इत्यादि वाक्यों का सामंजस्य हो सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4133,17 +4433,14 @@ According to the passage, "Out of this the Possessor of māyā creates the whole
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of a similar purport is the account given in Manu, 'He being desirous to send forth from his body beings of many kinds,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा च मानवं वचः – सोऽभिध्याय शरीरात्स्वात्सिसृक्षुर्विविधाः प्रजाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect is the following passage attributed to Manu: "After thinking and willing (that He might become manifold) He became desirous of creating various kinds of creatures;
 </details>
@@ -4151,6 +4448,12 @@ To the same effect is the following passage attributed to Manu: "After thinking 
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा ही मनुजी का भी वचन है — "उन्होंने अपने शरीर से विविध प्रजा की सृष्टि की इच्छा से
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा च मानवं वचः – सोऽभिध्याय शरीरात्स्वात्सिसृक्षुर्विविधाः प्रजाः।
 </details>
 </details>
 
@@ -4163,17 +4466,14 @@ To the same effect is the following passage attributed to Manu: "After thinking 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 first with a thought created the waters and placed his seed in them' (I, 8). It is in this way that room is found for those texts also which proclaim Brahman to be free from all imperfection and all change.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अप एव ससर्जादौ तासु वीर्यमपासृजत् (मनु.१.८) अत एव ब्रह्मणो निर्दोषत्वनिर्विकारत्वश्रुतयश्चोपपन्नाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 He created only waters in the beginning and put His seed therein." (Manu. I. 8.) For this very reason, the scriptural passages which deal with the Brahman being free from evil as well as with His being free from modification, are also appropriate.
 </details>
@@ -4184,6 +4484,12 @@ He created only waters in the beginning and put His seed therein." (Manu. I. 8.)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अप एव ससर्जादौ तासु वीर्यमपासृजत् (मनु.१.८) अत एव ब्रह्मणो निर्दोषत्वनिर्विकारत्वश्रुतयश्चोपपन्नाः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ब्रह्मैव जगतो निमित्तम् उपादानं च॥२७॥
@@ -4191,9 +4497,22 @@ He created only waters in the beginning and put His seed therein." (Manu. I. 8.)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus remains a settled conclusion that Brahman by itself constitutes the material as well as the operative cause of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, the Brahman Himself is the instrumental cause as well as the material cause (of the world).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म ही जगत् के निमित्त और उपादान कारण हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4207,16 +4526,6 @@ It thus remains a settled conclusion that Brahman by itself constitutes the mate
 
 श्रुत्य्-अन्तरोपपत्त्यानुगुण्यं त्वधिकमिति वैषम्यम् ॥ 27 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, the Brahman Himself is the instrumental cause as well as the material cause (of the world).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म ही जगत् के निमित्त और उपादान कारण हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4226,9 +4535,19 @@ Consequently, the Brahman Himself is the instrumental cause as well as the mater
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 28\. And because it is called the womb.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 28. Yoniścha hi gīyate (137)**
+
+(The Brahman is also the material cause) because also He is declared (in the scriptures) to be the source (of the world).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4246,13 +4565,6 @@ Consequently, the Brahman Himself is the instrumental cause as well as the mater
 
 योनिश् च हि गीयते।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 28. Yoniścha hi gīyate (137)**
-
-(The Brahman is also the material cause) because also He is declared (in the scriptures) to be the source (of the world).
-</details>
 </details>
 
 ## उपादानवाचकयोनिव्यपदेशादुपादानत्वोपसंहारः
@@ -4269,9 +4581,22 @@ Consequently, the Brahman Himself is the instrumental cause as well as the mater
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman is the material as well as the operative cause of the world for that reason also that certain texts call it the womb, 'the maker, the Lord, the Person, Brahman, the womb' (Mu. Up. III, 1, 3);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For the following reason also, (Note 715) the Brahman is the instrumental cause as well as the material cause of the world—for the reason, that in the following passages He is declared even to be a yoni (or source of the world): "The Brahman is the creator, lord, puruṣa and yoni." (Muṇḍ. Up. I. 1. 3);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए भी, ब्रह्म जगत् के निमित्त और उपादान कारण हैं कि परमात्मा को सब की योनि बतलाया गया है। "जगत् कर्ता पुरुष, योनि स्वरूप ब्रह्म को"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4289,16 +4614,6 @@ Brahman is the material as well as the operative cause of the world for that rea
 
 अस्य च सूत्रस्य निमित्तोपादानैक्य-साधकत्वम् आह - निमित्तम् उपादानञ्चेति।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For the following reason also, (Note 715) the Brahman is the instrumental cause as well as the material cause of the world—for the reason, that in the following passages He is declared even to be a yoni (or source of the world): "The Brahman is the creator, lord, puruṣa and yoni." (Muṇḍ. Up. I. 1. 3);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए भी, ब्रह्म जगत् के निमित्त और उपादान कारण हैं कि परमात्मा को सब की योनि बतलाया गया है। "जगत् कर्ता पुरुष, योनि स्वरूप ब्रह्म को"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4314,9 +4629,24 @@ For the following reason also, (Note 715) the Brahman is the instrumental cause 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'that which the wise regard as the womb of all beings' (I, 1, 6). And that 'womb' means as much as material cause, appears from the complementary passage 'As a spider sends forth and draws in its threads' (I, 1, 7)--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and "The wise perceive Him to be the yoni of all beings." (Muṇḍ. Up. I. 1. 6). That the word 'yoni' denotes the material cause is made out from the complementary passage: "Just as the spider sends forth and draws in (its web)." (Muṇḍ. Up. I. 1. 7).
+
+> **Note 715:** This Sūtra, also like Sūtras 25 and 26, is concerned with specific scriptural texts declaring the Brahman to be both the material and the instrumental cause. It is placed last probably because the Muṇḍaka texts cited now refer to the subject incidentally (III. 1. 3), or incompletely (I. 1. 6).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उस भूत योनि को साधक लोग दर्शन करते हैं" इत्यादि में उन्हें योनि शब्द से निर्देश किया गया है "जैसे कि मकड़ी सृजन और ग्रहण करती है" इत्यादि वाक्यशेष से उसकी उपादानता भी ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4640,18 +4970,6 @@ For the following reason also, (Note 715) the Brahman is the instrumental cause 
 कथञ्चिद् अपि चिद्-अचितोः शरीर-शरीरिभावानुपपत्तेर्  
 जगद्-उपादानत्वं तन्-मते दुरुपपादम्, अतो भाष्योक्त-प्रकारम् एव  
 परमात्मनो जगद्-उपादानत्वम् इति स्थितम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and "The wise perceive Him to be the yoni of all beings." (Muṇḍ. Up. I. 1. 6). That the word 'yoni' denotes the material cause is made out from the complementary passage: "Just as the spider sends forth and draws in (its web)." (Muṇḍ. Up. I. 1. 7).
-
-> **Note 715:** This Sūtra, also like Sūtras 25 and 26, is concerned with specific scriptural texts declaring the Brahman to be both the material and the instrumental cause. It is placed last probably because the Muṇḍaka texts cited now refer to the subject incidentally (III. 1. 3), or incompletely (I. 1. 6).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उस भूत योनि को साधक लोग दर्शन करते हैं" इत्यादि में उन्हें योनि शब्द से निर्देश किया गया है "जैसे कि मकड़ी सृजन और ग्रहण करती है" इत्यादि वाक्यशेष से उसकी उपादानता भी ज्ञात होती है।
 </details>
 </details>
 

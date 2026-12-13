@@ -17,9 +17,21 @@ title = "०९ कृत्स्नप्रसक्त्यधिकरण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 26\. Or the consequence of the entire (Brahman entering into the effect), and stultification of (Brahman's) being devoid of parts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA IX — KṚITSNAPRASAKTYADHIKARAṆA**
+
+**Sūtra 26. Kṛitsnaprasaktirniravayavatvaśabdakopo vā (164)**
+
+It may be said that it (i.e. the above view) leads either to the whole (indivisible Brahman becoming the divisible world) or to the contradiction of the scriptural texts relating to the indivisibility (of the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -50,15 +62,6 @@ title = "०९ कृत्स्नप्रसक्त्यधिकरण�
 तदर्थं किं सर्व-शक्ति-योगो युज्यते नेति ।  
 यदा न युज्यते तदा निरवयवत्व-श्रुत्य्-अबाधात् कारणत्व-सम्भव इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA IX — KṚITSNAPRASAKTYADHIKARAṆA**
-
-**Sūtra 26. Kṛitsnaprasaktirniravayavatvaśabdakopo vā (164)**
-
-It may be said that it (i.e. the above view) leads either to the whole (indivisible Brahman becoming the divisible world) or to the contradiction of the scriptural texts relating to the indivisibility (of the Brahman).
-</details>
 </details>
 
 ## श्रुतिभिः ब्रह्मणि निरवयवत्वरूपैकत्वप्रतिपादनम्
@@ -75,9 +78,21 @@ It may be said that it (i.e. the above view) leads either to the whole (indivisi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Being only was this in the beginning'; 'This indeed was in the beginning not anything'; 'The Self alone indeed was this in ihe beginning'--these and other texts state that in the beginning Brahman was one only, i.e. without parts – that means: Brahman, in its causal state, was without parts because then all distinction of matter and souls had disappeared.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that in the condition of cause the Brahman was one only (that is), indivisible; this means that in the condition of cause the Brahman was indeed indivisible owing to His being devoid of differentiation into intelligent and non-intelligent things. This is in accordance with the following, among other scriptural passages: Existence alone, my dear child, this was in the beginning (Chhānd. Up. VI. 2. 1); "Indeed, in the beginning, this was really not anything at all" (Taitt. Br. II. 2. 9); "Indeed, the Self, this one only was in the beginning (Ait. Up. I. 1). It has also been stated that this single, (that is) indivisible, (that is) undifferentiated Brahman Himself, after resolving to the effect "May I become manifold" (Chhānd. Up. VI. 2. 2), became differentiated into (the elements of) ether, air etc. and also into the individual selves beginning with Brahma (the creator) and ending with a clump of grass. It being so, it is to be accepted that the whole of that same Supreme Brahman has been used up in the production of effects. 845
+
+Again, it must be said that the intelligent part (of the Brahman) is differentiated into the divisions of the individual self and the unintelligent part is differentiated into the divisions made up of (the elements of) ether etc. In that case, the following scriptural passages and other such statements, all of which relate to the indivisibility of the Brahman, who forms the (supreme) cause, will be contradicted, that is, will be set at naught: "Existence alone, my dear child, this was in the beginning alone and without a second." (Chhānd. Up. VI. 2. 1): "The Brahman (indeed was this in the beginning) one only" (Bṛih. Up. I. 4. 11); "The Self (indeed was this in the beginning) one only' (Bṛih. Up. I. 4. 17).
+
+> **Note 845:** The objector here is the Sāṅkhya and his criticism is first directed to a view very similar to that of Yādavaprakāśa (See Note 193, Vol. I and pp. 389-390 above). The scriptural texts under reference speak of the Sat, the Atman or the Brahman as eka or one in the state prior to creation. The Advaitin understands thereby that nothing else exists besides the Brahman: eka refers to the number 'one'. Rāmānuja takes eka to refer to a subtle state where there are no distinctions of name and form. For the created world is contrasted with that state of the Brahman prior to creation. Here the Sāṅkhya seems to take eka to mean 'not having parts or organs'.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -128,15 +143,6 @@ It may be said that it (i.e. the above view) leads either to the whole (indivisi
 उदाहृत-श्रुत्य्-अर्थ-फलितम् आह - **कारणावस्थायाम्** इति ।  
 निरवयवत्वस्य कारण-वाक्य-प्रतिपन्नत्वात् कारणावस्थायां चिदचिद्-विभागाभाव-सिद्धिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that in the condition of cause the Brahman was one only (that is), indivisible; this means that in the condition of cause the Brahman was indeed indivisible owing to His being devoid of differentiation into intelligent and non-intelligent things. This is in accordance with the following, among other scriptural passages: Existence alone, my dear child, this was in the beginning (Chhānd. Up. VI. 2. 1); "Indeed, in the beginning, this was really not anything at all" (Taitt. Br. II. 2. 9); "Indeed, the Self, this one only was in the beginning (Ait. Up. I. 1). It has also been stated that this single, (that is) indivisible, (that is) undifferentiated Brahman Himself, after resolving to the effect "May I become manifold" (Chhānd. Up. VI. 2. 2), became differentiated into (the elements of) ether, air etc. and also into the individual selves beginning with Brahma (the creator) and ending with a clump of grass. It being so, it is to be accepted that the whole of that same Supreme Brahman has been used up in the production of effects. 845
-
-Again, it must be said that the intelligent part (of the Brahman) is differentiated into the divisions of the individual self and the unintelligent part is differentiated into the divisions made up of (the elements of) ether etc. In that case, the following scriptural passages and other such statements, all of which relate to the indivisibility of the Brahman, who forms the (supreme) cause, will be contradicted, that is, will be set at naught: "Existence alone, my dear child, this was in the beginning alone and without a second." (Chhānd. Up. VI. 2. 1): "The Brahman (indeed was this in the beginning) one only" (Bṛih. Up. I. 4. 11); "The Self (indeed was this in the beginning) one only' (Bṛih. Up. I. 4. 17).
-
-> **Note 845:** The objector here is the Sāṅkhya and his criticism is first directed to a view very similar to that of Yādavaprakāśa (See Note 193, Vol. I and pp. 389-390 above). The scriptural texts under reference speak of the Sat, the Atman or the Brahman as eka or one in the state prior to creation. The Advaitin understands thereby that nothing else exists besides the Brahman: eka refers to the number 'one'. Rāmānuja takes eka to refer to a subtle state where there are no distinctions of name and form. For the created world is contrasted with that state of the Brahman prior to creation. Here the Sāṅkhya seems to take eka to mean 'not having parts or organs'.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -147,9 +153,12 @@ Again, it must be said that the intelligent part (of the Brahman) is differentia
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This one, non-divided, Brahman thereupon having formed the resolution of being many divided itself into the aggregate of material things – ether, air, and so on – and the aggregate of souls from Brahmā down to blades of grass.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -175,9 +184,18 @@ This one, non-divided, Brahman thereupon having formed the resolution of being m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This being so, it must be held that the entire highest Brahman entered into the effected state;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" हे सोम्य ! सृष्टि के प्रथम, यह जगत् सत् स्वरूप ही था" "उस समय यह सब कुछ नहीं था" यह सब सृष्टि के पूर्व आत्मस्वरूप ही था " इत्यादि वाक्यों में, बतलाया गया है कि सृष्टि से पूर्व जडचेतन का विभाग न होने से एकमात्र, निराकार कारणावस्थ ब्रह्म ही था। अविभक्त निराकार एक ब्रह्म ने "बहुत हो जाऊँ “ऐसा संकल्प करके, प्राकाश पृथ्वी आदि विभाग तथा ब्रह्मा से स्तम्वपर्यन्त जीवों में अपने को व्यक्त किया वही पर ब्रह्म, संपूर्ण कार्यरूपों में परिणत हुए, यही मानना चाहिए। यदि यह मानें कि ब्रह्म का चेतनांश जीवों के रूप में तथा अचेतानांश पृथ्वी आकाशादिरूपों में विभक्त हुआ, तब, कारण ब्रह्म की निराकारता के
+प्रतिपादक " हे सौम्य ! यह जगत सृष्टि से पूर्व एक अद्वितीय सत् था " "ब्रह्म निश्चित ही एक है "आत्मा निश्चित ही एक है " इत्यादि वाक्य, विरुद्ध समझे जाएंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -189,12 +207,6 @@ This being so, it must be held that the entire highest Brahman entered into the 
 
 सिद्धान्तिना अनभ्युपगते ऽप्य् आपात-प्रतीते स्वरूपैक्य-पक्षे दूषणम् आह - **एवं सतीति** ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" हे सोम्य ! सृष्टि के प्रथम, यह जगत् सत् स्वरूप ही था" "उस समय यह सब कुछ नहीं था" यह सब सृष्टि के पूर्व आत्मस्वरूप ही था " इत्यादि वाक्यों में, बतलाया गया है कि सृष्टि से पूर्व जडचेतन का विभाग न होने से एकमात्र, निराकार कारणावस्थ ब्रह्म ही था। अविभक्त निराकार एक ब्रह्म ने "बहुत हो जाऊँ “ऐसा संकल्प करके, प्राकाश पृथ्वी आदि विभाग तथा ब्रह्मा से स्तम्वपर्यन्त जीवों में अपने को व्यक्त किया वही पर ब्रह्म, संपूर्ण कार्यरूपों में परिणत हुए, यही मानना चाहिए। यदि यह मानें कि ब्रह्म का चेतनांश जीवों के रूप में तथा अचेतानांश पृथ्वी आकाशादिरूपों में विभक्त हुआ, तब, कारण ब्रह्म की निराकारता के
-प्रतिपादक " हे सौम्य ! यह जगत सृष्टि से पूर्व एक अद्वितीय सत् था " "ब्रह्म निश्चित ही एक है "आत्मा निश्चित ही एक है " इत्यादि वाक्य, विरुद्ध समझे जाएंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -204,9 +216,12 @@ This being so, it must be held that the entire highest Brahman entered into the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that its intelligent part divided itself into the individual souls,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -238,9 +253,24 @@ that its intelligent part divided itself into the individual souls,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and its non-intelligent part into ether, air, and so on. This however stultifies all those often-quoted texts which declare Brahman in its causal state to be devoid of parts. For although the cause is constituted by Brahman in so far as having for its body matter and souls in their subtle state, and the effect by Brahman invested with matter and souls in their gross state; the difficulty stated above cannot be avoided, since also that element in Brahman which is embodied is held to enter into the effect. If, on the other hand, Brahman is without parts, it cannot become many,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt, it is accepted (by the Vedantin) that the Brahman who has the intelligent and non-intelligent things in the subtle condition as His body, is the cause, and the Brahman, who has the intelligent and non-intelligent things in their gross condition as His body is the effect. Even then, it has to be accepted that part of the embodied Brahman also forms the effect. 846 Consequently, the above-mentioned evil (in regard to Him) is unavoidable. It is also inappropriate for Him who is indivisible to become manifold; and it is again inappropriate that there should be a part of the Brahman unused in the production of effects.
+
+> **Note 846:** Here Rāmānuja's view that the relationship of body and self which exists between the world and the Brahman avoids the difficulties inherent in the Brahman becoming the world is criticised. The argument is that a part of the Brahman suffers modifications, and therefore the Brahman is subject to change.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि सूक्ष्म चिदचिद् वस्तु शरीर ब्रह्म कारण तथा स्थूल चिदचिद् वस्तु शरीर ब्रह्म कार्य है, ऐसा मानते हैं, फिर भी शरीरी के अंश की कार्यता स्वीकारने में उक्त दोष उपस्थित हो ही जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -263,18 +293,6 @@ and its non-intelligent part into ether, air, and so on. This however stultifies
 
 **यद्यपीति** - एक-शरीरे शरीर्य्-अंशः परिसमाप्त इति नान्यत्र स्याद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt, it is accepted (by the Vedantin) that the Brahman who has the intelligent and non-intelligent things in the subtle condition as His body, is the cause, and the Brahman, who has the intelligent and non-intelligent things in their gross condition as His body is the effect. Even then, it has to be accepted that part of the embodied Brahman also forms the effect. 846 Consequently, the above-mentioned evil (in regard to Him) is unavoidable. It is also inappropriate for Him who is indivisible to become manifold; and it is again inappropriate that there should be a part of the Brahman unused in the production of effects.
-
-> **Note 846:** Here Rāmānuja's view that the relationship of body and self which exists between the world and the Brahman avoids the difficulties inherent in the Brahman becoming the world is criticised. The argument is that a part of the Brahman suffers modifications, and therefore the Brahman is subject to change.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि सूक्ष्म चिदचिद् वस्तु शरीर ब्रह्म कारण तथा स्थूल चिदचिद् वस्तु शरीर ब्रह्म कार्य है, ऐसा मानते हैं, फिर भी शरीरी के अंश की कार्यता स्वीकारने में उक्त दोष उपस्थित हो ही जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -285,20 +303,23 @@ No doubt, it is accepted (by the Vedantin) that the Brahman who has the intellig
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and it is not possible that there should persist a part not entering into the effected state.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे स्पष्ट है कि निराकार का अनेक होना संभव नहीं है अंश की कार्यरूप में कोई उपयोगिता नहीं है, ऐसे एक अंश की अवस्थिति भी युक्ति संगत प्रतीत नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 कार्यत्वानुपयुक्तांशस्थितिश्च नोपपद्यते।  
 तस्मादसमञ्जसमिवाभाति।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे स्पष्ट है कि निराकार का अनेक होना संभव नहीं है अंश की कार्यरूप में कोई उपयोगिता नहीं है, ऐसे एक अंश की अवस्थिति भी युक्ति संगत प्रतीत नहीं होती।
 </details>
 </details>
 
@@ -309,17 +330,14 @@ and it is not possible that there should persist a part not entering into the ef
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the ground of these unacceptable results we conclude that Brahman cannot be the cause.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो ब्रह्मकारणत्वं नोपपद्यते ॥२६॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, all this seems to be inconsistent. Consequently, it is inappropriate for the Brahman to be the cause.
 </details>
@@ -327,6 +345,12 @@ Therefore, all this seems to be inconsistent. Consequently, it is inappropriate 
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए ब्रह्म कारणवाद सिद्ध नहीं होता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो ब्रह्मकारणत्वं नोपपद्यते ॥२६॥
 </details>
 </details>
 
@@ -339,9 +363,22 @@ Therefore, all this seems to be inconsistent. Consequently, it is inappropriate 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This objection the next Sūtra disposes of.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this objection, the following satisfactory answer is given thus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्याक्षिप्ते समाधते - उक्त आक्षेप का समाधान करते हैं-
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -353,16 +390,6 @@ This objection the next Sūtra disposes of.
 
 इत्याक्षिप्ते समाधत्ते - **श्रुतेस् तु शब्द-मूलत्वात्** ॥ 2-1-27 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this objection, the following satisfactory answer is given thus.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्याक्षिप्ते समाधते - उक्त आक्षेप का समाधान करते हैं-
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -372,21 +399,24 @@ To this objection, the following satisfactory answer is given thus.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 27\. But on account of Scripture; (Brahman's possession of various powers) being founded upon the word.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**१६५. श्रुतेस्तु शब्दमूलत्वात् ॥ २–१–२७ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 27. Srutestu Sabdamilatvāt (165)**
 
 However, the causality of the Brahman (does not lead to either of these conclusions) because of the scripture, as it (ie, His being different from all things else) rests (solely) on scriptural texts.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**१६५. श्रुतेस्तु शब्दमूलत्वात् ॥ २–१–२७ ॥**
 </details>
 </details>
 
@@ -397,9 +427,12 @@ However, the causality of the Brahman (does not lead to either of these conclusi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' sets aside the difficulty raised.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -426,9 +459,12 @@ The 'but' sets aside the difficulty raised.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is no inappropriateness;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -458,9 +494,23 @@ There is no inappropriateness;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'on account of Scripture.' Scripture declares on the one hand that Brahman is not made up of parts, and on the other that from it a multiform creation proceeds. And in matters vouched for by Scripture we must conform our ideas to what Scripture actually says.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'however' (tu), removes the evil mentioned above (in regard to the Brahman). There is no such inconsistency as mentioned above. Why? From the scripture. Surely, the scripture speaks of the indivisibility of the Brahman and also of the varied creation proceeding from Him. The meaning is that, in regard to the matters dealt with in the scripture, they have to be understood as revealed by the scripture.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ " तु" शब्द उक्तदोष के परिहार का बोधक है, आप जिस असमंजसता की शंका कर रहे हैं वह नहीं होगी, क्योंकि श्रुति, ब्रह्म की निराकारता, और विचित्र जगत् सृष्टि, दोनों का ही वर्णन करती हैं, श्रुति प्रतिपाद्य विषय को श्रुति द्वारा ही जाना जा सकता है। यदि कहें
+कि श्रुति “अग्नि से सेचन करो " इत्यादि की तरह अनहोनी बात का प्रतिपादन नहीं कर सकती; तो श्रुतियाँ - शब्द मूलक हैं, अर्थमूलक नहीं इसलिए ऐसा होना संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -474,17 +524,6 @@ There is no inappropriateness;
 **श्रुतेस् तु शब्द-मूलत्वात्** ।  
 **श्रुतेस् तु** इति धर्म-विषयम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'however' (tu), removes the evil mentioned above (in regard to the Brahman). There is no such inconsistency as mentioned above. Why? From the scripture. Surely, the scripture speaks of the indivisibility of the Brahman and also of the varied creation proceeding from Him. The meaning is that, in regard to the matters dealt with in the scripture, they have to be understood as revealed by the scripture.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ " तु" शब्द उक्तदोष के परिहार का बोधक है, आप जिस असमंजसता की शंका कर रहे हैं वह नहीं होगी, क्योंकि श्रुति, ब्रह्म की निराकारता, और विचित्र जगत् सृष्टि, दोनों का ही वर्णन करती हैं, श्रुति प्रतिपाद्य विषय को श्रुति द्वारा ही जाना जा सकता है। यदि कहें
-कि श्रुति “अग्नि से सेचन करो " इत्यादि की तरह अनहोनी बात का प्रतिपादन नहीं कर सकती; तो श्रुतियाँ - शब्द मूलक हैं, अर्थमूलक नहीं इसलिए ऐसा होना संभव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -494,9 +533,17 @@ The word, 'however' (tu), removes the evil mentioned above (in regard to the Bra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But then Scripture might be capable of conveying to us ideas of things altogether self-contradictory; like as if somebody were to tell us 'Water with fire'!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that even the scripture is incapable of conveying any idea which is self-contradictory like "Sprinkle (water) with fire". Therefore, the Sūtrakāra says thus: "as it (i.e. His being different from all things else) rests (solely) on scriptural texts."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -508,11 +555,6 @@ But then Scripture might be capable of conveying to us ideas of things altogethe
 
 खण्डान्तरं शङ्कया अवतारयति - **ननु चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that even the scripture is incapable of conveying any idea which is self-contradictory like "Sprinkle (water) with fire". Therefore, the Sūtrakāra says thus: "as it (i.e. His being different from all things else) rests (solely) on scriptural texts."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -522,9 +564,12 @@ It may, however, be said that even the scripture is incapable of conveying any i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtra therefore adds 'on account of its being founded on the word.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -554,9 +599,24 @@ The Sūtra therefore adds 'on account of its being founded on the word.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the possession, on Brahman's part, of various powers (enabling it to emit the world) rests exclusively on the authority of the word of the Veda and thus differs altogether from other matters (which fall within the sphere of the other means of knowledge also), the admission of such powers is not contrary to reason. Brahman cannot be either proved or disproved by means of generalisations from experience.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As it is proved solely by means of the scripture that this entity (the Brahman) is dissimilar to all other things, therefore it is not contradictory to reason for Him to be in association with wonderful powers. Consequently, the Brahman does not deserve either to be proved or disproved by reasoning that is ordinarily observed. 847
+
+> **Note 847:** The reply to the Sāṅkhya is the Śruti reveals the Brahman to be both the cause and the effect. To a further objection that even the Veda cannot be accepted if it makes unreasonable statements, the answer is given that the criterion for reasonableness based on worldly experience cannot be applied to statements about the Brahman who is known only on the basis of scriptural texts to be different from all things else.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म समस्त पदार्थों से, विजातीय है, यह बात एकमात्र, शब्द प्रमाणगम्य है, इसलिए श्रुतिकथित ब्रह्म का विचित्र शक्ति संबंध होना, कोई विरुद्ध नहीं है। ब्रह्म कभी, सामान्यतोदृष्ट साधनं या दोषाक्षेप का विषय नहीं हो सकता ( अर्थात् ब्रह्म को लौकिकदृष्टांन्तों के आधार पर आक्षिप्त नहीं किया जा सकता )
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -578,18 +638,6 @@ As the possession, on Brahman's part, of various powers (enabling it to emit the
 येन केनचिद् आकारेण यस्य कस्यचित् साहचर्य-मात्र-दर्शनेन  
 तत्-सामान्याद् यत् साधनं दूषणं वा क्रियते न तद् अर्हतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As it is proved solely by means of the scripture that this entity (the Brahman) is dissimilar to all other things, therefore it is not contradictory to reason for Him to be in association with wonderful powers. Consequently, the Brahman does not deserve either to be proved or disproved by reasoning that is ordinarily observed. 847
-
-> **Note 847:** The reply to the Sāṅkhya is the Śruti reveals the Brahman to be both the cause and the effect. To a further objection that even the Veda cannot be accepted if it makes unreasonable statements, the answer is given that the criterion for reasonableness based on worldly experience cannot be applied to statements about the Brahman who is known only on the basis of scriptural texts to be different from all things else.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म समस्त पदार्थों से, विजातीय है, यह बात एकमात्र, शब्द प्रमाणगम्य है, इसलिए श्रुतिकथित ब्रह्म का विचित्र शक्ति संबंध होना, कोई विरुद्ध नहीं है। ब्रह्म कभी, सामान्यतोदृष्ट साधनं या दोषाक्षेप का विषय नहीं हो सकता ( अर्थात् ब्रह्म को लौकिकदृष्टांन्तों के आधार पर आक्षिप्त नहीं किया जा सकता )
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -599,9 +647,19 @@ As it is proved solely by means of the scripture that this entity (the Brahman) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 28\. And thus in the Self; for (there are) manifold (powers).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 28. Atmani chaivam vichitrāscha hi (166)**
+
+Thus, even in regard to the individual self (there is no ascription of the attributes of non-intelligent things), things), because they (i.e. (i.e. the powers possessed by things) are varied and wonderful.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -612,13 +670,6 @@ As it is proved solely by means of the scripture that this entity (the Brahman) 
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **आत्मनि चैवं विचित्राश् च हि** ॥ 2-1-28 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 28. Atmani chaivam vichitrāscha hi (166)**
-
-Thus, even in regard to the individual self (there is no ascription of the attributes of non-intelligent things), things), because they (i.e. (i.e. the powers possessed by things) are varied and wonderful.
 </details>
 </details>
 
@@ -632,17 +683,14 @@ Thus, even in regard to the individual self (there is no ascription of the attri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If attributes belonging to one thing were on that account to be ascribed to other things also, it would follow that attributes observed in non-sentient things, such as jars and the like, belong also to the intelligent eternal Self, which is of an altogether different kind.
 </details>
 
-<details><summary>मूलम्</summary>
-
-किञ्च – एवं वस्त्वन्तरसम्बन्धिनो धर्मस्य वस्त्वन्तरे चारोपणे सति, अचेतने घटादौ दृष्टा धर्मास्तद्विसजातीये चेतने नित्ये आत्मन्यपि प्रसज्यन्ते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, if in this manner an attribute which belongs to one thing is superimposed on another, then the attributes which are seen to belong to non-intelligent things. such as pots etc. will have to taint even the eternal intelligent self which is quite unlike any of those (pots etc.), and he (the Sūtrakāra) says that the non-ascription of such (alien attributes) results from the wonderful variety of the characteristics of non-intelligent things.
 </details>
@@ -654,6 +702,12 @@ Moreover, if in this manner an attribute which belongs to one thing is superimpo
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+किञ्च – एवं वस्त्वन्तरसम्बन्धिनो धर्मस्य वस्त्वन्तरे चारोपणे सति, अचेतने घटादौ दृष्टा धर्मास्तद्विसजातीये चेतने नित्ये आत्मन्यपि प्रसज्यन्ते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-अप्रसक्तिश् च भाव-स्वभाव-वैचित्र्यात् इत्याह – **विचित्राश् च हि** इति;
@@ -661,19 +715,22 @@ Moreover, if in this manner an attribute which belongs to one thing is superimpo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But that such attributes do not extend to the Self is due to the variety of the essential nature of things. This the Sūtra expresses in 'for (there are) manifold (powers).'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदप्रसक्तिश्च भावस्वभाववैचित्र्यात् इत्याह – विचित्राश्च हि इति;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 , वस्तु में स्वभावगत वैलक्षण्य मानने से ऐसा नहीं होगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदप्रसक्तिश्च भावस्वभाववैचित्र्यात् इत्याह – विचित्राश्च हि इति;
 </details>
 </details>
 
@@ -685,17 +742,14 @@ But that such attributes do not extend to the Self is due to the variety of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We perceive that fire, water, and so on, which are of different kind, possess different powers, viz. heat, and so on: there is therefore nothing unreasonable in the view that the highest Brahman which differs in kind from all things observed in ordinary life should possess innumerous powers not perceived in ordinary things.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा अग्निजलादीनामन्योन्यविसजातीयानामौष्ण्यादिशक्तयश्च विसजातीया दृश्यन्ते; तद्वल्लोकदृष्टविसजातीये परे ब्रह्मणि तत्रतत्रादृष्टास्सहस्रशः शक्तयः सन्तीति न किञ्चिदनुपपन्नम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Hence the statement: "they (that is, the powers possessed by things) are wonderful and varied."
 
@@ -705,6 +759,12 @@ For instance, in respect of fire, water etc. which are different from one anothe
 <details><summary>ललित-कृष्णः</summary>
 
 परस्पर विसजातीय अग्नि जल आदि पदर्थों में, उष्णता शीतलता आदि विचित्र शक्तियाँ देखी जाती हैं, ऐसी जगत में दृश्यमान समस्त विचित्रतायें, परब्रह्म में एक साथ अविरुद्ध रूप से स्थित रहती है, जैसा कि भगवान पराशर ने कहा भी है- “निर्गुण अपरिच्छिन्न, शुद्ध विमल स्वभाव परब्रह्म से सृष्टि कैसे संभव है ? 'ऐसी, सामान्यतः शंका करके - " अग्नि में जैसे उष्णता है, वैसे ही वस्तु निष्ठ सृष्टि आदि शक्तियाँ परब्रह्म में स्वभावतः स्थित हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा अग्निजलादीनामन्योन्यविसजातीयानामौष्ण्यादिशक्तयश्च विसजातीया दृश्यन्ते; तद्वल्लोकदृष्टविसजातीये परे ब्रह्मणि तत्रतत्रादृष्टास्सहस्रशः शक्तयः सन्तीति न किञ्चिदनुपपन्नम् ॥
 </details>
 </details>
 
@@ -719,9 +779,12 @@ For instance, in respect of fire, water etc. which are different from one anothe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus Parāśara also – in reply to a question founded on ordinary observation – viz.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -746,19 +809,22 @@ Thus Parāśara also – in reply to a question founded on ordinary observation 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'How can creative energy be attributed to Brahman, devoid of qualities, pure, &c.?'--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the objection arising from ordinary observation has been raised and reviewed by the venerable Parāśara: "How is it possible for the Brahman who is without qualities (such as sattva), who is unknowable, pure and devoid of evil by nature, to be known as the agent in the acts of creation etc. (of the world)?"
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथं सर्गादिकर्तृत्वं ब्रह्मणोऽभ्युपगम्यते ॥** (वि.पु.अं.१.३.१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the objection arising from ordinary observation has been raised and reviewed by the venerable Parāśara: "How is it possible for the Brahman who is without qualities (such as sattva), who is unknowable, pure and devoid of evil by nature, to be known as the agent in the acts of creation etc. (of the world)?"
 </details>
 </details>
 
@@ -771,21 +837,24 @@ Accordingly, the objection arising from ordinary observation has been raised and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 declares 'Numberless powers, lying beyond the sphere of all ordinary thought,
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति सामान्यदृष्ट्या परिचोद्य **शक्तयस्सर्वभावानाम् अचिन्त्यज्ञानगोचराः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (V.P. I. 3. 1); and it is stated (by way of reply): "O thou, the best of ascetics, there are in all things powers which cannot be brought within the sphere of thinkable (or explicable) knowledge, and for that very same reason, those acts of creation etc. constitute the inherent (inexplicable) powers of the Brahman, as heat (constitutes the inherent power) of fire." (V.P. I. 3. 2-3).848
 
 > **Note 848:** See Vol. I, pp. 122-123, for an explanation of the V.P. passage.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति सामान्यदृष्ट्या परिचोद्य **शक्तयस्सर्वभावानाम् अचिन्त्यज्ञानगोचराः।
 </details>
 </details>
 
@@ -796,9 +865,12 @@ declares 'Numberless powers, lying beyond the sphere of all ordinary thought,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 belong to Brahman, and qualify it for creation, and so on;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -814,9 +886,12 @@ belong to Brahman, and qualify it for creation, and so on;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 just as heat belongs to fire.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -834,19 +909,22 @@ just as heat belongs to fire.'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly, Scripture says, 'what was that wood, what was that tree from which they built heaven and earth?' &c. (R̥. Saṁh. X, 81);
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scripture also says: "Which, indeed, is the wood, and which, indeed, is that tree out of which they fashioned the Heaven and earth? O wise men, question your mind as to which things He presided over-He who bears the worlds.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 श्रुतिश्च **किं स्विद्वनं क उ स वृक्ष आसीद्यतो द्यावापृथिवी निष्टतक्षुः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scripture also says: "Which, indeed, is the wood, and which, indeed, is that tree out of which they fashioned the Heaven and earth? O wise men, question your mind as to which things He presided over-He who bears the worlds.
 </details>
 </details>
 
@@ -858,22 +936,25 @@ The scripture also says: "Which, indeed, is the wood, and which, indeed, is that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'Brahman was that wood, Brahman was that tree', and so on.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Brahman is the wood, the Brahman is that tree out of which He fashioned the Heaven and earth the Brahman who supports the worlds presides over Himself with His mind, I tell you, you wise men." (Taitt. Br. II. 8. 9).849
+
+> **Note 849:** See page 285 above and Note 708.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 मनीषिणो मनसा पृच्छतेदुतद्यदध्यतिष्ठद्भुवनानि धारयन्।  
 ब्रह्म वनं ब्रह्म स वृक्ष आसीद्यतो द्यावापृथिवी निष्टतक्षुः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Brahman is the wood, the Brahman is that tree out of which He fashioned the Heaven and earth the Brahman who supports the worlds presides over Himself with His mind, I tell you, you wise men." (Taitt. Br. II. 8. 9).849
-
-> **Note 849:** See page 285 above and Note 708.
 </details>
 </details>
 
@@ -886,9 +967,24 @@ The Brahman is the wood, the Brahman is that tree out of which He fashioned the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Objections founded on ordinary generalisations have no force against Brahman which differs in nature from all other things.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that an objection founded on what is ordinarily observed is untenable in regard to the Supreme Brahman who is entirely distinct from all other things.
+
+For the following reason also:-
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी ही श्रुति भी है- "मैं जिज्ञासा करता हूँ कि जिससे घुलोक और पृथ्वी निसृत हुए, वह बन है अथवा कुछ और? वह वृक्ष है अथवा कुछ और? परमेश्वर जिसमें अधिष्ठान करके जगत का परिचालन करते हैं, वेवन और वृक्ष सभी ब्रह्म हैं, द्यलोक और पृथ्वी उन्ही से प्रादुर्भूत हुए। “इनका तात्पर्य यह है - कि जागतिक सारे पदार्थ विलक्षण हैं, इसलिए उन विलक्षण परब्रह्म में, उनको स्वाभाविक स्थिति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -911,18 +1007,6 @@ Objections founded on ordinary generalisations have no force against Brahman whi
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पुराण-श्रुति-वचनयोर् अर्थम् आह - **सामान्यत** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that an objection founded on what is ordinarily observed is untenable in regard to the Supreme Brahman who is entirely distinct from all other things.
-
-For the following reason also:-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी ही श्रुति भी है- "मैं जिज्ञासा करता हूँ कि जिससे घुलोक और पृथ्वी निसृत हुए, वह बन है अथवा कुछ और? वह वृक्ष है अथवा कुछ और? परमेश्वर जिसमें अधिष्ठान करके जगत का परिचालन करते हैं, वेवन और वृक्ष सभी ब्रह्म हैं, द्यलोक और पृथ्वी उन्ही से प्रादुर्भूत हुए। “इनका तात्पर्य यह है - कि जागतिक सारे पदार्थ विलक्षण हैं, इसलिए उन विलक्षण परब्रह्म में, उनको स्वाभाविक स्थिति है।
 </details>
 </details>
 
@@ -948,9 +1032,19 @@ For the following reason also:-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 29\. And on account of the defects of his view also.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 29. Svapakshadoshachcha (167)**
+
+Because also there are errors in his (i.e. the objector's) own view.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -961,13 +1055,6 @@ For the following reason also:-
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 इतश् च **स्व-पक्ष-दोषाच् च** ॥ 2-1-29 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 29. Svapakshadoshachcha (167)**
-
-Because also there are errors in his (i.e. the objector's) own view.
 </details>
 </details>
 
@@ -980,9 +1067,22 @@ Because also there are errors in his (i.e. the objector's) own view.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On his view, i.e. on the view of him who holds the theory of the Pradhāna or something similar, the imperfections observed in ordinary things would attach themselves to the Pradhāna also, since it does not differ in nature from those things. The legitimate conclusion therefore is that Brahman only which differs in nature from all other things can be held to be the general cause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In his own (i.e. the objector's) view, that is, in the available view according to which the pradhāna etc. form the cause of the world, the pradhāna etc. are not distinct from the things found in the world; hence errors arising from what is observed in the world will taint it. Therefore, it has to be accepted (even by him) that the Brahman, who is distinct from all other things, is Himself the cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो लोग प्रधान आदि को जगत का कारण बतलाते हैं, उनके स्वयं अपने मत में भी, लौकिक पदार्थ विसजातीय न होने के कारण, लोक दृष्ट दोष, प्रधान आदि में लागू होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1003,16 +1103,6 @@ On his view, i.e. on the view of him who holds the theory of the Pradhāna or so
 **स्व-पक्ष-दोषाच् च** ॥  
 दर्शनानुगुणम् अनुमीयमानस्यैव लोक-दृष्ट-प्रसङ्ग इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In his own (i.e. the objector's) view, that is, in the available view according to which the pradhāna etc. form the cause of the world, the pradhāna etc. are not distinct from the things found in the world; hence errors arising from what is observed in the world will taint it. Therefore, it has to be accepted (even by him) that the Brahman, who is distinct from all other things, is Himself the cause.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो लोग प्रधान आदि को जगत का कारण बतलाते हैं, उनके स्वयं अपने मत में भी, लौकिक पदार्थ विसजातीय न होने के कारण, लोक दृष्ट दोष, प्रधान आदि में लागू होते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1022,19 +1112,22 @@ In his own (i.e. the objector's) view, that is, in the available view according 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pradhāna, moreover, is without parts;
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रधानं च निरवयवम्;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 वे लोग प्रधान को निराकार मानते हैं; निराकार प्रधान से, महत आदि विचित्र जगत की सृष्टि कैसे संभव है?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रधानं च निरवयवम्;
 </details>
 </details>
 
@@ -1045,9 +1138,12 @@ The Pradhāna, moreover, is without parts;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 how then is it possible that it should give rise to a manifold world, comprising the 'great principle,' and so on?--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1064,17 +1160,14 @@ how then is it possible that it should give rise to a manifold world, comprising
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But there _are_ parts of the Pradhāna, viz. Goodness, Passion, and Darkness!--This we reply necessitates the following distinction. Does the aggregate of Goodness, Passion, and Darkness constitute the Pradhāna? or is the Pradhāna the effect of those three?
 </details>
 
-<details><summary>मूलम्</summary>
-
-सत्त्वं रजस्तम इति तस्यावयवा विद्यन्त इति चेत् – तत्रेदं विवेचनीयम्, किं सत्त्वरजस्तमसां समूहः प्रधानम्, उत सत्त्वरजस्तमोभिरारब्धं प्रधानम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, the pradhāna is indivisible, and it may be asked how such an indivisible entity can at all create the wonderful world made up of mahat etc. It may be said that the qualities of 'goodness,' 'passion' and 'darkness' (or sattva, rajas and tamas) are as its components. Here it is to be discriminated whether the pradhāna is the collection of goodness, passion and darkness, or whether the pradhāna is produced by goodness, passion and darkness.
 </details>
@@ -1085,6 +1178,12 @@ Moreover, the pradhāna is indivisible, and it may be asked how such an indivisi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सत्त्वं रजस्तम इति तस्यावयवा विद्यन्त इति चेत् – तत्रेदं विवेचनीयम्, किं सत्त्वरजस्तमसां समूहः प्रधानम्, उत सत्त्वरजस्तमोभिरारब्धं प्रधानम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनन्तरे कल्पे प्रधानं कारणम् इति स्वाभ्युपगम-विरोधः।
@@ -1092,9 +1191,17 @@ Moreover, the pradhāna is indivisible, and it may be asked how such an indivisi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The latter alternative is in conflict with your own doctrine according to which the Pradhāna is cause only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the latter alternative, there is the contradiction of the view accepted by you that the pradhāna is the (first) cause.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1106,11 +1213,6 @@ The latter alternative is in conflict with your own doctrine according to which 
 
 **स्वाभ्युपगम-विरोधः** - प्रधानस्य परम-कारणत्वासिद्धेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the latter alternative, there is the contradiction of the view accepted by you that the pradhāna is the (first) cause.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1120,9 +1222,17 @@ In the latter alternative, there is the contradiction of the view accepted by yo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It moreover contradicts the number of tattvas (viz. 24) admitted by you;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is also contradiction of the number (of 24 principles) accepted by you.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1134,11 +1244,6 @@ It moreover contradicts the number of tattvas (viz. 24) admitted by you;
 
 **सङ्ख्या-विरोधश्** चतुर्-विंशति-तत्त्वाधिक्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is also contradiction of the number (of 24 principles) accepted by you.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1148,17 +1253,14 @@ There is also contradiction of the number (of 24 principles) accepted by you.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and as those three guṇas also have no parts one does not see how they can produce an effect.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेषामपि निरवयवानां कार्यारम्भविरोधश्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 There is, again, contradiction of the theory of the production of effects out of those (qualities), which are indivisible.
 </details>
@@ -1166,6 +1268,12 @@ There is, again, contradiction of the theory of the production of effects out of
 <details><summary>ललित-कृष्णः</summary>
 
 यदि इन तीनों गुणों का कार्य प्रधान को मानें तो "प्रधान हो एक मात्र कारण है " ऐसा तुम्हारा कथन कट जाएगा और तुम्हारी अभिमत संख्या में भी विरोध होगा तथा निरवयव उन गुणों से, कार्य वस्तु का संभव भी विरुद्ध बात होगी। यदि तीनों गुणों के समूह को प्रधान मानें तो, निरवयव उनके कारण, किसी अंश का परस्पर संयुक्त होना संभव न होगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेषामपि निरवयवानां कार्यारम्भविरोधश्च।
 </details>
 </details>
 
@@ -1177,23 +1285,14 @@ There is, again, contradiction of the theory of the production of effects out of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the former alternative, the guṇas not being composed of parts must be held to aggregate or join themselves without any reference to difference of space, and from such conjunction the production of gross effects cannot result.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-समूहपक्षे च तेषां निरवयवत्वेन प्रदेशभेदमनपेक्ष्य संयुज्यमानानां न स्थूलद्रव्यारम्भकत्वसिद्धिः।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**प्रदेश-भेदम् अनपेक्ष्य संयुज्यमानानाम्** इति - असंयुक्त-प्रदेश-भेद-रहित-संयोगवताम् इत्य् अर्थः ।  
-लोके हीष्टकादयः पूर्व-पूर्वासंयुक्तैः प्रदेशैः संयुज्यमानाः पृथु-कार्यारम्भका दृष्टा इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And according to the view that it (i.e. the pradhāna) is a collection of the three qualities, those (qualities), being indivisible, are capable of combination irrespective of any distinction of place; and the capability to produce gross substances cannot result to them.850
 
@@ -1208,6 +1307,18 @@ According to the view which holds that the infinitesimal atom is the cause, the 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+समूहपक्षे च तेषां निरवयवत्वेन प्रदेशभेदमनपेक्ष्य संयुज्यमानानां न स्थूलद्रव्यारम्भकत्वसिद्धिः।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**प्रदेश-भेदम् अनपेक्ष्य संयुज्यमानानाम्** इति - असंयुक्त-प्रदेश-भेद-रहित-संयोगवताम् इत्य् अर्थः ।  
+लोके हीष्टकादयः पूर्व-पूर्वासंयुक्तैः प्रदेशैः संयुज्यमानाः पृथु-कार्यारम्भका दृष्टा इत्य् अर्थः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परमाणु-कारण-वादे ऽपि तथैव अणवो निरंशाः निष्प्रदेशाः  
@@ -1216,19 +1327,22 @@ According to the view which holds that the infinitesimal atom is the cause, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same objection applies to the doctrine of atoms being the general cause. For atoms, being without parts and spatial distinction of parts, can join only without any reference to such spatial distinction, and hence do not possess the power of originating effects.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमाणुकारणवादेऽपि तथैव अणवो निरंशाः निष्प्रदेशाः प्रदेशभेदमनपेक्ष्य परस्परं संयुज्यमाना अपि न स्थूलकार्यारम्भाय प्रभवेयुः॥ २९ ॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 परमाणुवाद में भी, वही बातें हैं, क्यों कि अण, चिदंश और निष्प्रदेश (भाग रहित) हैं, इसलिए उनके परस्पर मिल जाने पर भी स्थूल रूप में, उनका कार्यान्वित होना असंभव है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमाणुकारणवादेऽपि तथैव अणवो निरंशाः निष्प्रदेशाः प्रदेशभेदमनपेक्ष्य परस्परं संयुज्यमाना अपि न स्थूलकार्यारम्भाय प्रभवेयुः॥ २९ ॥
 </details>
 </details>
 
@@ -1241,9 +1355,19 @@ The same objection applies to the doctrine of atoms being the general cause. For
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 30\. And (the divinity is) endowed with all powers, because that is seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 30. Sarvopeta cha taddarsanat (168)**
+
+And because also He (i.e. the Supreme Deity) is revealed in the scriptures as associated with all (powers).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1255,13 +1379,6 @@ The same objection applies to the doctrine of atoms being the general cause. For
 
 **सर्वोपेता च तद्-दर्शनात्** ॥ 2-1-30 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 30. Sarvopeta cha taddarsanat (168)**
-
-And because also He (i.e. the Supreme Deity) is revealed in the scriptures as associated with all (powers).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1271,9 +1388,17 @@ And because also He (i.e. the Supreme Deity) is revealed in the scriptures as as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The highest divinity which is different in nature from all other things is endowed with all powers;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Supreme Deity, who is distinct from all other things, is also associated with all powers.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1298,11 +1423,6 @@ The highest divinity which is different in nature from all other things is endow
 धर्मि-वैजात्यं च कल्प्यम् इत्य् उक्तम्;  
 इदानीं धर्मि-वैलक्षण्य-विलक्षण-धर्मयोः कण्ठोक्तिः प्रदर्शितेति भेदः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Supreme Deity, who is distinct from all other things, is also associated with all powers.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1321,9 +1441,24 @@ The Supreme Deity, who is distinct from all other things, is also associated wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for scriptural texts show it to be such, 'His high power is revealed as manifold, as essential, and so his knowledge, force, and action' (Śvet. Up. VI, 8). In the same way another text first declares the highest divinity to differ in nature from everything else, 'Free from sin, from old age, from death and grief, from hunger and thirst',and then goes on to represent it as endowed with all powers, 'realising all its wishes, realising all its intentions',&c.(Cḥ. Up. VIII, 1, 5).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this very same manner, indeed, did the scriptural passages reveal the Supreme Deity: "His supreme power indeed is revealed as varied and natural, and as consisting of knowledge, strength and action." (Śvet. Up. VI. 8).
+
+Again, they first declare that the Supreme Deity is distinct from all other things: "devoid of sin, free from old age, free from death, free from sorrow, free from hunger and free from thirst." (Chhānd. Up. VIII. 1. 5). Then they declare that the Supreme Deity is in association with all powers: that is, He "desires the truth and wills the truth."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्यान्य समस्त पदार्थों से विलक्षण परा देवता सर्वशक्ति सम्पन्ना है, ऐसा ही उस परा के संबंध में श्रुत्रियों का कथन है- “ इसकी परा शक्ति स्वाभाविकी - ज्ञान-बल-क्रिया आदि अनेक नामों की है" तथा " वह निष्पाप, अजर-अमर विशोक भूख प्यास रहित है "परा देवता की ऐसी विलक्षणता बतलाकर "सत्यकाम सत्यसंकल्प " इत्यादि सर्वशक्तियोग का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1342,18 +1477,6 @@ for scriptural texts show it to be such, 'His high power is revealed as manifold
 एवं धर्मि-वैलक्षण्याद् धर्म-वैलक्षण्य-कल्पनाद् अपि  
 सर्व-शक्तित्व-कार्येण सत्य-सङ्कल्पत्वेन विलक्षण-शक्ति-प्रतीतिर् आसन्नेत्य् अभिप्रायेणाह - **सत्य-कामः सत्य-सङ्कल्प** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this very same manner, indeed, did the scriptural passages reveal the Supreme Deity: "His supreme power indeed is revealed as varied and natural, and as consisting of knowledge, strength and action." (Śvet. Up. VI. 8).
-
-Again, they first declare that the Supreme Deity is distinct from all other things: "devoid of sin, free from old age, free from death, free from sorrow, free from hunger and free from thirst." (Chhānd. Up. VIII. 1. 5). Then they declare that the Supreme Deity is in association with all powers: that is, He "desires the truth and wills the truth."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्यान्य समस्त पदार्थों से विलक्षण परा देवता सर्वशक्ति सम्पन्ना है, ऐसा ही उस परा के संबंध में श्रुत्रियों का कथन है- “ इसकी परा शक्ति स्वाभाविकी - ज्ञान-बल-क्रिया आदि अनेक नामों की है" तथा " वह निष्पाप, अजर-अमर विशोक भूख प्यास रहित है "परा देवता की ऐसी विलक्षणता बतलाकर "सत्यकाम सत्यसंकल्प " इत्यादि सर्वशक्तियोग का प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1369,22 +1492,14 @@ Again, they first declare that the Supreme Deity is distinct from all other thin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Compare also 'He, consisting of mind, having praṇa for his body, whose form is light, who realises his wishes,' &c. (Cḥ. Up. III, 14, 2).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा **मनोमयः प्राणशरीरो भारूपस्सत्यसङ्कल्प आकाशात्मा सर्वकर्मा सर्वकामस्सर्वगन्धस्सर्वरसः सर्वमिदमभ्यात्तोऽवाक्यनारदरः** (छा.३.१४.२) इति च॥ ३०॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**मनोमयः** इति मलिन-मनो-ग्राह्य-धर्मि-वैलक्षण्य-सत्य-सङ्कल्पत्व-फलितत्वात् सर्व-शक्ति-योगं प्रतिपादयन्ति इत्य् उक्तम् ॥ 30 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (Chhānd. Up. VIII. 1. 5.) To the same effect also is the following passage: "He is mind-made, has life for His body, light for His form, He wills the truth, is like the ākāśa, is all-action, is all desires, all sweet odours, all tastes, has appropriated all this (set of qualities) and is speechless and unanxious." (Chhānd. Up. III. 14. 2.)851
 
@@ -1397,6 +1512,17 @@ Compare also 'He, consisting of mind, having praṇa for his body, whose form is
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा **मनोमयः प्राणशरीरो भारूपस्सत्यसङ्कल्प आकाशात्मा सर्वकर्मा सर्वकामस्सर्वगन्धस्सर्वरसः सर्वमिदमभ्यात्तोऽवाक्यनारदरः** (छा.३.१४.२) इति च॥ ३०॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**मनोमयः** इति मलिन-मनो-ग्राह्य-धर्मि-वैलक्षण्य-सत्य-सङ्कल्पत्व-फलितत्वात् सर्व-शक्ति-योगं प्रतिपादयन्ति इत्य् उक्तम् ॥ 30 ॥
+</details>
+</details>
+
 ## देहेन्द्रियादिविरहिणोऽपि ब्रह्मणः श्रुतिसिद्धकारणत्वाविरोधः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1406,9 +1532,19 @@ Compare also 'He, consisting of mind, having praṇa for his body, whose form is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 31\. Not, on account of the absence of organs; this has been explained (before).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 31. Vikaraṇatvānneti chett aduktam (169)**
+
+If it be denied (that the Brahman is the cause), owing to his having no organs (and body), this objection has already been answered.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1428,13 +1564,6 @@ Compare also 'He, consisting of mind, having praṇa for his body, whose form is
 **उपसंहार-दर्शनाद्** इति सूत्रे परिकराभावे ऽपि सङ्कल्प-मात्रेण सृष्ट्य्-उपपत्तिर् उक्ता,  
 अत्र तु दण्ड-चक्रादि-परिकर-निरपेक्षस्यापि करण-कलेवरापेक्षा दृष्टेति शङ्का परिह्रियत इति विशेषः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 31. Vikaraṇatvānneti chett aduktam (169)**
-
-If it be denied (that the Brahman is the cause), owing to his having no organs (and body), this objection has already been answered.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1447,9 +1576,22 @@ If it be denied (that the Brahman is the cause), owing to his having no organs (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although the one Brahman is different from all other beings and endowed with all powers, we yet infer from the text 'Of him there is known no effect and no instrument,' that as it is destitute of instruments it cannot produce any effect.--To this objection an answer has already been given in II, 1, 27; 28, 'on account of its being founded on the word,' and 'for there are manifold (powers).'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt, the Brahman is one only, is distinct from all things and is omnipotent. Nevertheless, He is devoid of sense organs, in accordance with the scriptural passage: "He has neither a body, nor the senses". (Śvet. Up. VI. 8.) It may therefore be argued that the production of the effects cannot possibly be due to Him. If it be so held, then in regard to it the reply has already been given under the aphorisms, "However (the causality of the Brahman does not lead to either of these conclusions) as it (i.e. His being different from all things else) rests (solely) on scriptural texts" (Ved. Sūt. II. 1. 27) and "Because they (i.e. the powers possessed by things) are varied and wonderful."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि ब्रह्म, एक अद्वितीय, अन्य पदार्थों से बिलक्षण सर्वशक्तिमान हैं, फिर भी "उनके देह इन्द्रियाँ नहीं हैं" इत्यादि श्रुति से ज्ञात होता है कि वह करण रहित हैं, इसलिए उनसे कार्यों का होना संभव नहीं है। इस कथन का उत्तर "शब्दभूलत्वात् विचित्राश्च हि “इत्यादि के प्रसंग में दे चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1461,16 +1603,6 @@ Although the one Brahman is different from all other beings and endowed with all
 
 **न तस्येति** वाक्ये कार्य-शब्देन शरीरम् उच्यते, करणम्- इन्द्रियम् ।  
 सूत्रे भाष्ये च करण-शब्दः कार्यस्य शरीरस्याप्य् उपलक्षणार्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt, the Brahman is one only, is distinct from all things and is omnipotent. Nevertheless, He is devoid of sense organs, in accordance with the scriptural passage: "He has neither a body, nor the senses". (Śvet. Up. VI. 8.) It may therefore be argued that the production of the effects cannot possibly be due to Him. If it be so held, then in regard to it the reply has already been given under the aphorisms, "However (the causality of the Brahman does not lead to either of these conclusions) as it (i.e. His being different from all things else) rests (solely) on scriptural texts" (Ved. Sūt. II. 1. 27) and "Because they (i.e. the powers possessed by things) are varied and wonderful."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि ब्रह्म, एक अद्वितीय, अन्य पदार्थों से बिलक्षण सर्वशक्तिमान हैं, फिर भी "उनके देह इन्द्रियाँ नहीं हैं" इत्यादि श्रुति से ज्ञात होता है कि वह करण रहित हैं, इसलिए उनसे कार्यों का होना संभव नहीं है। इस कथन का उत्तर "शब्दभूलत्वात् विचित्राश्च हि “इत्यादि के प्रसंग में दे चुके हैं।
 </details>
 </details>
 
@@ -1486,9 +1618,24 @@ No doubt, the Brahman is one only, is distinct from all things and is omnipotent
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That for which the sacred word is the only means of knowledge, and which is different from all other things, is capable of producing those effects also of the instrumental means of which it is destitute. It is in this spirit that Scripture says 'He sees without eyes, he hears without ears, without hands and feet he hastens and grasps' (Śvet. Up. III, 19).--Here terminates the adhikaraṇa of'the consequence of the entire (Brahman).'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Ved. St. II. 1. 28). The meaning is that He is solely proved by the Veda and is distinct from all things else. That is, He is capable of producing each particular effect even in the absence of the particular organ of sense (required therefor). To the same effect also is the following, among other scriptural passages: "He sees without eyes, He hears without ears, without hands and feet He moves swiftly and grasps things" (Śvet. Up. III. 19).852
+
+> **Note 852:** The doubt that the Brahman cannot possibly create without auxiliary instruments and materials for production having been dispelled under Sūtra 24, the question is now raised whether He can proceed to create without having organs of sense.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शब्द क प्रमाणगम्य, सबसे विलक्षण, करणों से रहित भी वह, सब कार्यों को करने में समर्थ हैं। ऐसी श्रुति भी है - " नेत्ररहित देखते हैं, कानरहित सुनते हैं, बिना हाथ पैर के दौड़कर पकड़ते हैं " इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1611,18 +1758,6 @@ That for which the sacred word is the only means of knowledge, and which is diff
 श्रुति-वाक्यं तु **श्रुतेस् त्व्** इत्य् अत्रैव विवक्षितम्; अत इह तद्-अनुपादानम् ।
 
 ॥ इति कृत्स्न-प्रसक्त्य्-अधिकरणम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Ved. St. II. 1. 28). The meaning is that He is solely proved by the Veda and is distinct from all things else. That is, He is capable of producing each particular effect even in the absence of the particular organ of sense (required therefor). To the same effect also is the following, among other scriptural passages: "He sees without eyes, He hears without ears, without hands and feet He moves swiftly and grasps things" (Śvet. Up. III. 19).852
-
-> **Note 852:** The doubt that the Brahman cannot possibly create without auxiliary instruments and materials for production having been dispelled under Sūtra 24, the question is now raised whether He can proceed to create without having organs of sense.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शब्द क प्रमाणगम्य, सबसे विलक्षण, करणों से रहित भी वह, सब कार्यों को करने में समर्थ हैं। ऐसी श्रुति भी है - " नेत्ररहित देखते हैं, कानरहित सुनते हैं, बिना हाथ पैर के दौड़कर पकड़ते हैं " इत्यादि।
 </details>
 </details>
 

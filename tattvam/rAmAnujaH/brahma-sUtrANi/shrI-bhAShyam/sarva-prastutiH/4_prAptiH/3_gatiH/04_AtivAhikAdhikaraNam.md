@@ -17,9 +17,19 @@ title = "०४ आतिवाहिकाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4\. Conductors, this being indicated.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 4. Ātivāhikās talliṅgāt (512)**
+
+They (i.e., light etc.) are those who lead (the man of vidyā to the Brahman) because of their characterisation (given in the context showing them to be such).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०४ आतिवाहिकाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **आतिवाहिकास् तल्-लिङ्गात् ॥ 4-3-4 ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 4. Ātivāhikās talliṅgāt (512)**
-
-They (i.e., light etc.) are those who lead (the man of vidyā to the Brahman) because of their characterisation (given in the context showing them to be such).
 </details>
 </details>
 
@@ -49,6 +52,19 @@ They (i.e., light etc.) are those who lead (the man of vidyā to the Brahman) be
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now that which is taken up for consideration is this: whether light etc. are mere sign-posts on the road to the Brahman, or whether they are places of enjoyment, or whether they are those who lead men of vidyā who desire to attain the Brahman. Indeed, what is it that is properly arrived at by reasoning?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब यह विचारते हैं कि यह अर्चिरादि केवल मार्ग के चिह्नमात्र हैं अथवा भोगभूमियाँ हैं अथवा उपासक को ब्रह्म की ओर ले जाने वाले दूत हैं?
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -70,16 +86,6 @@ They (i.e., light etc.) are those who lead (the man of vidyā to the Brahman) be
 उत गमयितृत्व-लिङ्गानुरोध उचितः?  
 आद्ये मार्ग-चिह्नत्वं, द्वितीये भोग-भूमित्वं, तृतीये त्वातिवाहिकत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now that which is taken up for consideration is this: whether light etc. are mere sign-posts on the road to the Brahman, or whether they are places of enjoyment, or whether they are those who lead men of vidyā who desire to attain the Brahman. Indeed, what is it that is properly arrived at by reasoning?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब यह विचारते हैं कि यह अर्चिरादि केवल मार्ग के चिह्नमात्र हैं अथवा भोगभूमियाँ हैं अथवा उपासक को ब्रह्म की ओर ले जाने वाले दूत हैं?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -89,14 +95,17 @@ Now that which is taken up for consideration is this: whether light etc. are mer
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That they are sign-posts on the road to the Brahman.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 मार्गचिह्नभूता इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That they are sign-posts on the road to the Brahman.
 </details>
 </details>
 
@@ -107,14 +116,17 @@ That they are sign-posts on the road to the Brahman.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -125,14 +137,17 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the teaching given is of that kind.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपदेशस्य तथाविधत्वात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the teaching given is of that kind.
 </details>
 </details>
 
@@ -147,12 +162,9 @@ Because the teaching given is of that kind.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-दृश्यते हि लोके ग्रामादीन् प्रति गन्तॄणामेवंविधो देशिकैरुपदेशः – इतो निष्क्रम्यामुकं वृक्षममुकां नदीममुकं च पर्वतपार्श्वं गत्वाऽमुकं ग्रामं गच्छ इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, as regards those who go to villages etc., the following kind of teaching is given by those who give directions: 'Starting from this place, go to this tree, then to this river, then to this side of the mountain, and then go to that village'.
 </details>
@@ -160,6 +172,12 @@ Indeed, as regards those who go to villages etc., the following kind of teaching
 <details><summary>ललित-कृष्णः</summary>
 
 मार्ग के चिह्न हो सकते हैं, ऐसा देखा जाता है कि गाँव की ओर जाने वाले पथिक को प्रायः बतलाया जाता है कि — "यहाँ से निकल कर अमुक वृक्ष पड़ेगा तब आपको एक नदी दीखेगी उससे पर्वत के किनारे किनारे जाकर वो गाँव पड़ेगा" वैसे ही ब्रह्मलोक की ओर जाने वाले उपासक के लिए ये अर्चिरादि परिचायक चिह्नमात्र ही हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दृश्यते हि लोके ग्रामादीन् प्रति गन्तॄणामेवंविधो देशिकैरुपदेशः – इतो निष्क्रम्यामुकं वृक्षममुकां नदीममुकं च पर्वतपार्श्वं गत्वाऽमुकं ग्रामं गच्छ इति ।
 </details>
 </details>
 
@@ -171,6 +189,19 @@ Indeed, as regards those who go to villages etc., the following kind of teaching
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or they may well be places of enjoyment, because the day etc., which are well known as particular times, cannot appropriately be sign-posts on the road, and there is nothing else which is a sign-post that is denoted by these.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा भोगभूमि भी हो सकती हैं। कालविशेष रूप से प्रसिद्ध दिनमास आदि मार्ग के चिह्न नहीं हो सकते, मार्ग के चिह्नरूप से इनका उल्लेख भी नहीं मिलता,
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अथवा भोगभूमय एतास्स्युः, कालविशेषतया प्रसिद्धानामहरादीनां मार्गचिह्नत्वानुपपत्तेरन्यस्य च मार्गचिह्नभूतस्यैतेषामनभिधायकत्वात् ।
@@ -179,16 +210,6 @@ Indeed, as regards those who go to villages etc., the following kind of teaching
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अथवे**त्यादि – भोग-भूमित्वस्याप्य् अवाचकाः शब्दा
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or they may well be places of enjoyment, because the day etc., which are well known as particular times, cannot appropriately be sign-posts on the road, and there is nothing else which is a sign-post that is denoted by these.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथवा भोगभूमि भी हो सकती हैं। कालविशेष रूप से प्रसिद्ध दिनमास आदि मार्ग के चिह्न नहीं हो सकते, मार्ग के चिह्नरूप से इनका उल्लेख भी नहीं मिलता,
 </details>
 </details>
 
@@ -202,6 +223,19 @@ Or they may well be places of enjoyment, because the day etc., which are well kn
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That they are places of enjoyment is appropriately made out from the following passage, "These are the very worlds—the days and nights, half months, months, seasons, years" (?), where day etc. are spoken of as worlds.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+भोग्य भूमि के रूप में तो इनका वर्णन आता भी है — "ये रात्रि दिन, मास, ऋतुएं और संवत्सर सब लोक हैं" इत्यादि।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -220,16 +254,6 @@ Or they may well be places of enjoyment, because the day etc., which are well kn
 इत्य् अत्राह – **एत एव लोका** इति ।  
 लोका अहरादि-शब्द-वाच्या इत्य् अस्य वाक्यस्यार्थ इति पूर्व-पक्षिणो हृदयम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That they are places of enjoyment is appropriately made out from the following passage, "These are the very worlds—the days and nights, half months, months, seasons, years" (?), where day etc. are spoken of as worlds.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-भोग्य भूमि के रूप में तो इनका वर्णन आता भी है — "ये रात्रि दिन, मास, ऋतुएं और संवत्सर सब लोक हैं" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -242,6 +266,19 @@ That they are places of enjoyment is appropriately made out from the following p
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For this very reason, the Kaushītakins describe the light etc., through the repetition of the word 'world', as in the following passage beginning with: "He comes to the world of Agni" (Kaush. Up. I. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार कौषीतकी में भी "अग्निलोक में पहुँचता है" इत्यादि से अर्चिरादि को लोक रूप से बतलाया गया है। इसलिए ये सब लोक भोग्य भूमि ही हैं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -263,16 +300,6 @@ That they are places of enjoyment is appropriately made out from the following p
 
 इत्य् अपि लोकत्व-साधक-हेतुर् अर्थ-सिद्धः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For this very reason, the Kaushītakins describe the light etc., through the repetition of the word 'world', as in the following passage beginning with: "He comes to the world of Agni" (Kaush. Up. I. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार कौषीतकी में भी "अग्निलोक में पहुँचता है" इत्यादि से अर्चिरादि को लोक रूप से बतलाया गया है। इसलिए ये सब लोक भोग्य भूमि ही हैं।
-</details>
 </details>
 
 ## सिद्धान्तार्थः सूत्रार्थतः
@@ -284,9 +311,22 @@ For this very reason, the Kaushītakins describe the light etc., through the rep
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The decision here is that light, Vāyu, and the rest mentioned in the texts as connected with the soul's progress on the path of the Gods are to be interpreted not as mere marks indicating the road, nor as places of enjoyment for the soul, but as divinities
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we reply as follows: "They (i.e., light etc.) are those who lead" (Ved. Sūt. IV. 3. 4).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "आतिवाहिका" इत्यादि सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,16 +338,6 @@ The decision here is that light, Vāyu, and the rest mentioned in the texts as c
 
 राद्धान्तम् आह – **एवम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we reply as follows: "They (i.e., light etc.) are those who lead" (Ved. Sūt. IV. 3. 4).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "आतिवाहिका" इत्यादि सूत्र प्रस्तुत करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -317,17 +347,14 @@ If it be so arrived at, we reply as follows: "They (i.e., light etc.) are those 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 appointed by the Supreme Person to conduct the soul along the stages of the road;
 </details>
 
-<details><summary>मूलम्</summary>
-
-विदुषामतिवाहे परमपुरुषेण नियुक्ताः आतिवाहिकाः देवताविशेषा एतेऽर्चिरादयः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 These, the light etc., are particular gods who, in regard to leading the men of vidyā (to the Brahman), have been appointed as those who lead them.
 </details>
@@ -338,6 +365,12 @@ These, the light etc., are particular gods who, in regard to leading the men of 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विदुषामतिवाहे परमपुरुषेण नियुक्ताः आतिवाहिकाः देवताविशेषा एतेऽर्चिरादयः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -345,14 +378,17 @@ These, the light etc., are particular gods who, in regard to leading the men of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How?
 </details>
 </details>
 
@@ -364,19 +400,14 @@ How?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for this is indicated
 </details>
 
-<details><summary>मूलम्</summary>
-
-तल्लिङ्गात्-
-अतिवहनलिङ्गात् ।  
-अतिवहनं हि गन्तॄणां गमयितृत्वम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because of their characterisation," that is, of characterisation in leading. Indeed, leading (ativahana) is conducting those who go (on the path of the gods).
 </details>
@@ -384,6 +415,14 @@ for this is indicated
 <details><summary>ललित-कृष्णः</summary>
 
 अतिवहन का चिह्न भी इनमें पाया जाता है। जाने वाले को ले जाने के सामर्थ्य को अतिवहन कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तल्लिङ्गात्-
+अतिवहनलिङ्गात् ।  
+अतिवहनं हि गन्तॄणां गमयितृत्वम् ।
 </details>
 </details>
 
@@ -398,18 +437,14 @@ for this is indicated
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 by what the Cḥandogya. says with regard to the last stage, viz. lightning, 'There is a person not human, he leads them to Brahman.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-गमयितृत्वं च
-**तत्पुरुषोऽमानवः स एनान् ब्रह्म गमयति** (छा.४.१५.५,६) इत्युपसंहारे श्रूयमाणं पूर्वेषामप्यविशेषश्रुतानां स एव सम्बन्ध इति गमयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And this leading, which is declared in the concluding passage, "Its person who is superhuman leads them to the Brahman" (Chhānd. Up. V. 10. 2), makes it known that it is this very relationship that is meant in relation to the earlier (deities) also who are not heard mentioned with any such particular relationship.
 </details>
@@ -417,6 +452,13 @@ And this leading, which is declared in the concluding passage, "Its person who i
 <details><summary>ललित-कृष्णः</summary>
 
 जैसा कि — "वह अमानव पुरुष इन्हें ब्रह्म की ओर पहुँचाता है" इत्यादि उपसंहार के वाक्य से ज्ञात होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+गमयितृत्वं च
+**तत्पुरुषोऽमानवः स एनान् ब्रह्म गमयति** (छा.४.१५.५,६) इत्युपसंहारे श्रूयमाणं पूर्वेषामप्यविशेषश्रुतानां स एव सम्बन्ध इति गमयति ।
 </details>
 </details>
 
@@ -428,9 +470,22 @@ And this leading, which is declared in the concluding passage, "Its person who i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What here is said as to that person not human, viz. that he leads the soul, is to be extended to the other beings also, light and the rest.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the words, 'light' etc., denote the presiding deities who are the selves of light etc., as in the passage, "To him (i.e., Prajāpati) the earth spoke" (Taitt. Saṁ. V. 5. 2. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्चिरादि शब्द, अर्चिरादि के आत्मभूत अभिमानी देवता विशेष के परिचायक हैं। जैसे कि — "उससे पृथ्वी बोली" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -448,16 +503,6 @@ What here is said as to that person not human, viz. that he leads the soul, is t
 तर्ह्य् अहरादि-शब्दाः कथं देवता-वाचिन इत्य् अत्राह – **वदन्ति चे**ति ।  
 "पृथिव्य् अब्रवीत्", "आपो वा अकामयन्त", "अग्निर् वाग् भूत्वा मुखं प्राविशत्", "आदित्यश् चक्षुर् भूत्वा अक्षिणी प्राविशत्" इति-वद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the words, 'light' etc., denote the presiding deities who are the selves of light etc., as in the passage, "To him (i.e., Prajāpati) the earth spoke" (Taitt. Saṁ. V. 5. 2. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्चिरादि शब्द, अर्चिरादि के आत्मभूत अभिमानी देवता विशेष के परिचायक हैं। जैसे कि — "उससे पृथ्वी बोली" इत्यादि।
-</details>
 </details>
 
 ## वरुणादीनां विद्युतः परेषामपि आतिवाहिकत्वेनान्वयौचित्यम्
@@ -470,9 +515,22 @@ And the words, 'light' etc., denote the presiding deities who are the selves of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But if that not human person leads the souls from lightning to Brahman, what then about Varuṇa, Indra, and Prajāpati, who, as was decided above, are in charge of stages beyond lightning? Do they also lead the soul along their stages?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however be said here as follows. If in this manner the scriptural passage, "Its person who is superhuman, he leads them to the Brahman" (Chhānd. Up. V. 10. 2), speaks of the person of lightning himself as leading to the Brahman, how can there be any relationship as leaders in the case of others, namely, Varuṇa etc.? To this objection he (i.e., the Sūtrakāra) gives the answer thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह अमानव पुरुष इन्हें ब्रह्म की ओर पहुँचाता है" में तो केवल, वैद्युत पुरुष को ही ब्रह्म की ओर ले जाने की बात आती है, फिर विद्युत् से भिन्न वरुणादि का आतिवाहिक के रूप से समन्वय कैसे संभव है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -491,16 +549,6 @@ But if that not human person leads the souls from lightning to Brahman, what the
 
 उत्तर-सूत्र-शङ्काम् आह – **यद्य् एवम्** इति ॥ ४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however be said here as follows. If in this manner the scriptural passage, "Its person who is superhuman, he leads them to the Brahman" (Chhānd. Up. V. 10. 2), speaks of the person of lightning himself as leading to the Brahman, how can there be any relationship as leaders in the case of others, namely, Varuṇa etc.? To this objection he (i.e., the Sūtrakāra) gives the answer thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह अमानव पुरुष इन्हें ब्रह्म की ओर पहुँचाता है" में तो केवल, वैद्युत पुरुष को ही ब्रह्म की ओर ले जाने की बात आती है, फिर विद्युत् से भिन्न वरुणादि का आतिवाहिक के रूप से समन्वय कैसे संभव है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -510,21 +558,24 @@ It may however be said here as follows. If in this manner the scriptural passage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 5\. From thence by him only who belongs to lightning, the text stating that.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**५१३. वैद्युतेनैव ततस्तच्छ्रुतेः ॥ ४–३–५ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Sūtra 5. Vaidyutenaiva tatastacchruteḥ (513)**
 
 Afterwards (i.e., after the lightning) it is by the person of lightning alone (that those going to the Brahman are led), because there are scriptural statements to that effect.
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**५१३. वैद्युतेनैव ततस्तच्छ्रुतेः ॥ ४–३–५ ॥**
 </details>
 </details>
 
@@ -535,9 +586,22 @@ Afterwards (i.e., after the lightning) it is by the person of lightning alone (t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The only leader from lightning up to Brahman is the not-human person connected with lightning;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Afterwards", that is, after the lightning, through the person of lightning alone, that is, through the superhuman leader himself, the journey of the man of vidyā continues up to the attainment of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्युत् से ऊपर उस अमानव आतिवाहक वैद्युत पुरुष को, उपासक को, ब्रह्म की ओर ले जाने की बात आती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -557,16 +621,6 @@ The only leader from lightning up to Brahman is the not-human person connected w
 ॥ वैद्युतेनैव ततस् तच्-छ्रुतेः ॥ ५ ॥  
 ततश्-शब्दस्य पश्चाद्-भाव-परत्व-व्यावृत्त्य्-अर्थं व्याचष्टे – **ततो विद्युत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Afterwards", that is, after the lightning, through the person of lightning alone, that is, through the superhuman leader himself, the journey of the man of vidyā continues up to the attainment of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्युत् से ऊपर उस अमानव आतिवाहक वैद्युत पुरुष को, उपासक को, ब्रह्म की ओर ले जाने की बात आती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -576,14 +630,17 @@ The only leader from lightning up to Brahman is the not-human person connected w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -594,17 +651,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for the text states this directly.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तच्छ्रुतेः – **स एनान् ब्रह्म गमयति** (छा.४.१५.५) इति तस्यैव गमयितृत्वश्रुतेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because there are scriptural statements to that effect"; because in the passage, "He (i.e., the superhuman person) leads these to the Brahman" (Chhānd. Up. V. 10. 2), he is himself declared to be the leader.
 </details>
@@ -615,6 +669,12 @@ for the text states this directly.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तच्छ्रुतेः – **स एनान् ब्रह्म गमयति** (छा.४.१५.५) इति तस्यैव गमयितृत्वश्रुतेः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वरुणादयस् तु अनुग्राहका इति तेषाम् अप्य् आतिवाहिकत्वेनान्वयो विद्यत एव ॥ ५ ॥
@@ -622,9 +682,22 @@ for the text states this directly.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Varuṇa, Indra, and Prajāpati take part in the work in so far only as they may assist the person connected with lightning.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But Varuṇa etc. help him, and therefore they also have connection with leadership (in conducting the released souls on the path of the gods).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वरुण इत्यादि तो उसके अनुग्राहक मात्र हैं इसलिए उनका भी आतिवाहिक रूप से अन्वय हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -694,16 +767,6 @@ Varuṇa, Indra, and Prajāpati take part in the work in so far only as they may
 अत एव **तडितो ऽधी**ति सिद्धान्त-सूत्रं, न तु पूर्व-पक्ष-विषयम् ।  
 अत एवातिवाहिका इत्यादि सूत्र-द्वयम् अधिकरणान्तरं भवितुम् अर्हतीति तस्य परोक्त-योजना ऽनुपपन्ना ॥ ५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But Varuṇa etc. help him, and therefore they also have connection with leadership (in conducting the released souls on the path of the gods).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वरुण इत्यादि तो उसके अनुग्राहक मात्र हैं इसलिए उनका भी आतिवाहिक रूप से अन्वय हो सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -713,9 +776,12 @@ But Varuṇa etc. help him, and therefore they also have connection with leaders
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the conductors.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

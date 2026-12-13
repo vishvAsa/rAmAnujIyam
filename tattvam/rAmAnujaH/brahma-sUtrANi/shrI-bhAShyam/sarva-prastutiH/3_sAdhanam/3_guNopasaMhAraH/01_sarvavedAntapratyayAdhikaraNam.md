@@ -10,12 +10,9 @@ title = "०१ सर्ववेदान्तप्रत्ययाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**सर्ववेदान्तप्रत्ययाधिकरणम्॥१॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **PART III — ADHIKARAṆA I: SARVAVEDĀNTAPRATYAYĀDHIKARAṆA**
 </details>
@@ -23,6 +20,12 @@ title = "०१ सर्ववेदान्तप्रत्ययाधि�
 <details><summary>ललित-कृष्णः</summary>
 
 **तृतीय अध्याय — तृतीय पाद — १. सर्ववेदान्तप्रत्ययाधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**सर्ववेदान्तप्रत्ययाधिकरणम्॥१॥**
 </details>
 </details>
 
@@ -38,11 +41,21 @@ title = "०१ सर्ववेदान्तप्रत्ययाधि�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 **THIRD PĀDA.**
 
 1\. What is understood from all the Vedānta-texts (is one), on account of the non-difference of injunction and the rest.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 1. Sarvavedāntapratyayaṁ chodanādyaviśeshāt (355)**
+
+That (meditation) which is known from all the Vedānta texts (is one only), because there is no distinction in regard to the injunction etc. (relating to it in all the Vedānta texts).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -53,13 +66,6 @@ title = "०१ सर्ववेदान्तप्रत्ययाधि�
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **सर्व-वेदान्त-प्रत्ययं चोदनाद्यविशेषात्** ॥ ३-३-१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 1. Sarvavedāntapratyayaṁ chodanādyaviśeshāt (355)**
-
-That (meditation) which is known from all the Vedānta texts (is one only), because there is no distinction in regard to the injunction etc. (relating to it in all the Vedānta texts).
 </details>
 </details>
 
@@ -73,9 +79,22 @@ That (meditation) which is known from all the Vedānta texts (is one only), beca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras have stated whatever has to be stated to the end of rousing the desire of meditation-concluding with the fact that Brahman bestows rewards.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Whatever has to be stated for producing the desire to worship the Brahman has been stated above up to the power of the Brahman as the giver of all fruits.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मोपासना में अभीप्सा बढ़ाने के लिए, ब्रह्म की फलदातृता तक का वर्णन कर दिया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -100,16 +119,6 @@ The Sūtras have stated whatever has to be stated to the end of rousing the desi
 ॥ सर्व-वेदान्त-प्रत्ययं चोदनाद्यविशेषात् ॥ १ ॥  
 पाद-सङ्गत्यर्थम् अनुवदति - **उक्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Whatever has to be stated for producing the desire to worship the Brahman has been stated above up to the power of the Brahman as the giver of all fruits.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मोपासना में अभीप्सा बढ़ाने के लिए, ब्रह्म की फलदातृता तक का वर्णन कर दिया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -120,9 +129,22 @@ Whatever has to be stated for producing the desire to worship the Brahman has be
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Next the question is introduced whether the vidyās (i.e. the different forms of meditation on Brahman which the Vedānta-texts enjoin) are different or non-different, on the decision of which question it will depend whether the qualities attributed to Brahman in those vidyās are to be comprised in one act of meditation or not.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, with the object of determining the difference and identity among the qualities (of the Brahman which are meditated on) in various forms of meditation on the Brahman, the considerable question of the distinction and non-distinction among those forms of worship is started at the very beginning here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब अनेक प्रकार की ब्रह्मोपासना संबंधी, गुण-संबंधी उपसंहार और विकल्प के निर्णय के लिए विद्या के भेदों पर विचार प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -137,16 +159,6 @@ Next the question is introduced whether the vidyās (i.e. the different forms of
 तयोर् निर्णयायेत्य् अर्थः,  
 विद्यानाम् अभेदे उपसंहारः, भेदे विकल्पः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, with the object of determining the difference and identity among the qualities (of the Brahman which are meditated on) in various forms of meditation on the Brahman, the considerable question of the distinction and non-distinction among those forms of worship is started at the very beginning here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब अनेक प्रकार की ब्रह्मोपासना संबंधी, गुण-संबंधी उपसंहार और विकल्प के निर्णय के लिए विद्या के भेदों पर विचार प्रस्तुत करते हैं।
-</details>
 </details>
 
 ## प्रथमाधिकरणकृत्यविचार्यम्
@@ -159,9 +171,22 @@ Now, with the object of determining the difference and identity among the qualit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The first subordinate question arising here is whether one and the same meditation – as e.g. the vidyā of Vaiśvānara – which is met with in the text of several śākhās, constitutes one vidyā or several.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+At first, however, the question that is taken up for consideration is whether the forms of worship which are known as the Vaiśvānara etc., which (in regard to names and fruits) are one only, and which are related in many branches (of the Veda), are one and the same form of meditation, or whether there is a distinct form of worship in each branch.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विभिन्न शाखाओं में वर्णित वैश्वानर आदि विद्यायें, एक ही हैं अथवा भिन्न,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -194,16 +219,6 @@ The first subordinate question arising here is whether one and the same meditati
 विद्याङ्गत्वे शाखान्तर-न्यायावतार-प्रतिबन्धकत्वात् प्रत्यभिज्ञानस्यैक्यानवगमकतया विद्या-भेदः,  
 अध्ययनाङ्गत्वे शिरो-व्रतस्य विद्यासु शाखान्तर-न्यायाप्रतिबन्धकतया प्रत्यभिज्ञानस्यैक्यावगमकत्वाद् विद्यैकत्वम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-At first, however, the question that is taken up for consideration is whether the forms of worship which are known as the Vaiśvānara etc., which (in regard to names and fruits) are one only, and which are related in many branches (of the Veda), are one and the same form of meditation, or whether there is a distinct form of worship in each branch.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विभिन्न शाखाओं में वर्णित वैश्वानर आदि विद्यायें, एक ही हैं अथवा भिन्न,
-</details>
 </details>
 
 ## पूर्वपक्षः सयुक्तिकः
@@ -216,9 +231,24 @@ At first, however, the question that is taken up for consideration is whether th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The vidyās are separate, the Pūrvapakshin maintains; for the fact that the same matter is, without difference, imparted for a second time, and moreover stands under a different heading – both which circumstances necessarily attend the text's being met with in different śākhās – proves the difference of the two meditations.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is properly arrived at by reasoning that the form of meditation is distinct in each branch; because its repetition without distinction as also its occurrence in different contexts, serves to distinguish it; because also these two features cannot be avoided in the case of different branches. (Note 1104)
+
+> **Note 1104:** Scripture is believed to be free from tautology, and if a text is repeated in the same context or elsewhere, it is taken to have a new or additional significance. Hence repetition implies difference.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस संशय पर विचारने से ज्ञात होता है कि विभिन्न प्रकरणों में एक ही विद्या का जो एक-सा ही वर्णन मिलता है, वह निश्चित ही किसी विशेष अभिप्राय से होगा, अतः विद्या में भेद है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -242,18 +272,6 @@ The vidyās are separate, the Pūrvapakshin maintains; for the fact that the sam
 "इडो यजति, बर्हिर् यजति, तनूनपातं यजति" इत्यादिषु हि यजति-शब्दादेः पुनः-श्रवणं भेदकं दृश्यते ।  
 एकस्याम् अपि शाखायाम् अनयोर् भेद-हेतुत्वम् अस्तु, ततः किम् इत्य् अत्राह - **शाखान्तरे चेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is properly arrived at by reasoning that the form of meditation is distinct in each branch; because its repetition without distinction as also its occurrence in different contexts, serves to distinguish it; because also these two features cannot be avoided in the case of different branches. (Note 1104)
-
-> **Note 1104:** Scripture is believed to be free from tautology, and if a text is repeated in the same context or elsewhere, it is taken to have a new or additional significance. Hence repetition implies difference.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस संशय पर विचारने से ज्ञात होता है कि विभिन्न प्रकरणों में एक ही विद्या का जो एक-सा ही वर्णन मिलता है, वह निश्चित ही किसी विशेष अभिप्राय से होगा, अतः विद्या में भेद है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -263,9 +281,12 @@ It is properly arrived at by reasoning that the form of meditation is distinct i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is for this reason only that
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -298,17 +319,14 @@ It is for this reason only that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 a restrictive injunction, such as the one conveyed in the text, 'Let a man tell this science of Brahman to those only who have performed the rite of carrying fire on their head' (Mu. Up. III, 2, 10)--which restricts the impaiting of knowledge to the Ātharvaṇikas, to whom that rite is peculiar – has any sense;
 </details>
 
-<details><summary>मूलम्</summary>
-
-**तेषामेवैतां ब्रह्मविद्यां वदेत शिरोव्रतं विधिवद्यैस्तु चीर्णम्** (मु.३.२.१०) इति शिरोव्रतवतामाथर्वणिकानामेव विद्योपदेशनियम उपपद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this very reason (i.e., the difference of meditations) the rule is appropriate which restricts the teaching of the meditation only to those followers of the Atharva branch who have carried out the Śirovrata ceremony as stated in this passage: "One should teach the meditation on the Brahman only to those by whom the ceremony of Śirovrata (which requires carrying on the head a vessel containing burning charcoal) has been performed according to the śāstras" (Muṇḍ. Up. III. 2. 10).
 </details>
@@ -316,6 +334,12 @@ For this very reason (i.e., the difference of meditations) the rule is appropria
 <details><summary>ललित-कृष्णः</summary>
 
 "उसे ही ब्रह्मविद्या बतलानी चाहिए जो विधिवत् शिरोव्रत का पालन करने वाला हो" इत्यादि में शिरोव्रत करने वाले आथर्वणिकों के लिए ही, विद्योपदेश का नियम बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**तेषामेवैतां ब्रह्मविद्यां वदेत शिरोव्रतं विधिवद्यैस्तु चीर्णम्** (मु.३.२.१०) इति शिरोव्रतवतामाथर्वणिकानामेव विद्योपदेशनियम उपपद्यते।
 </details>
 </details>
 
@@ -327,9 +351,24 @@ For this very reason (i.e., the difference of meditations) the rule is appropria
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for if the vidyās were one, then the rite mentioned, which is a part of the vidyā, would be valid for the members of other śākhās also, and then the restriction enjoined by the text would have no meaning.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if the forms of meditation were one and the same, then the ceremony of śirovrata, which is the preliminary to adopting that form of meditation, has to be adopted by the followers of all the other branches, and in consequence, the restrictive rule (given above) will have been inappropriate. (Note 1105)
+
+> **Note 1105:** This section makes use of the conclusion established in a section of the Pūr. Mīm. (in II. 4.). Since Rāmānuja holds the Pūr. Mīm. and the Vedānta to be one śāstra, he points out an additional doubt justifying this section. This relates to the restrictive rule of the Ātharvaṇikas, confining the teaching of the Brahma-vidyā to those who have performed the śirovrata. The answer is that what is restricted is not the worship of the Brahman, but the study of the Veda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि विद्यायें एक होतीं तो विद्याओं के अंगभूत शिरोव्रत का सभी विद्याओं में, सामान्य रूप से नियम कहा जाता; उक्त वाक्य तो विद्याविशेष के लिए उक्त व्रत के उपदेश का नियम बतलाता है। इससे विद्याओं में भेद है, ऐसा निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -349,18 +388,6 @@ for if the vidyās were one, then the rite mentioned, which is a part of the vid
 ब्रह्म-विद्याङ्गस्य शिरो-व्रतस्य अन्येषाम् अपि शाखिनां प्राप्तिर् अनिष्टा,  
 विद्यैक्ये तद्-अङ्गस्य शिरो-व्रतस्य अन्येषाम् अपि प्राप्तेर् न नियमोपपत्तिस् तस्मान् न विद्यैक्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if the forms of meditation were one and the same, then the ceremony of śirovrata, which is the preliminary to adopting that form of meditation, has to be adopted by the followers of all the other branches, and in consequence, the restrictive rule (given above) will have been inappropriate. (Note 1105)
-
-> **Note 1105:** This section makes use of the conclusion established in a section of the Pūr. Mīm. (in II. 4.). Since Rāmānuja holds the Pūr. Mīm. and the Vedānta to be one śāstra, he points out an additional doubt justifying this section. This relates to the restrictive rule of the Ātharvaṇikas, confining the teaching of the Brahma-vidyā to those who have performed the śirovrata. The answer is that what is restricted is not the worship of the Brahman, but the study of the Veda.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि विद्यायें एक होतीं तो विद्याओं के अंगभूत शिरोव्रत का सभी विद्याओं में, सामान्य रूप से नियम कहा जाता; उक्त वाक्य तो विद्याविशेष के लिए उक्त व्रत के उपदेश का नियम बतलाता है। इससे विद्याओं में भेद है, ऐसा निश्चित होता है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः
@@ -373,9 +400,22 @@ Indeed, if the forms of meditation were one and the same, then the ceremony of �
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is set aside by the Sūtra, 'What is understood from all the Vedānta-texts' is one and the same meditation,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply thus: "That (meditation) which is known from all the Vedānta texts is one only".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त प्रस्तुत करते हैं कि सभी वेदांतों में एक ही उपासना प्रतीत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -392,16 +432,6 @@ This view is set aside by the Sūtra, 'What is understood from all the Vedānta-
 **सर्व-वेदान्त-प्रत्ययं** - सर्वेषु वेदान्तेषु प्रतीयमानम् इत्य् अर्थः,  
 कर्म-काण्ड-सूत्र-स्मारण-परत्वात् तत्रस्थम् एकम् इति पदम् अध्याहृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply thus: "That (meditation) which is known from all the Vedānta texts is one only".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त प्रस्तुत करते हैं कि सभी वेदांतों में एक ही उपासना प्रतीत होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -411,14 +441,17 @@ If it be so arrived at, it is stated in reply thus: "That (meditation) which is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -431,9 +464,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'because there is non-difference of injunction and the rest.' By injunction is meant the injunction of special activities denoted by different verbal roots – such as upāsīta 'he should meditate,' vidyāt 'he should know.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because there is no distinction in regard to the injunction etc. (relating to it in all the branches)". 'Chodanā', surely, is the injunction which is the particular meaning of verbal roots and which is of the kind that is expressed in Vedic sentences by such words as 'upāsīta', 'vidyāt' etc. (each of which means a command to worship).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा प्रेरणादायक आदि वाक्यों के वर्णन से ज्ञात होता है। "उपासना करनी चाहिए", "जानना चाहिए" इत्यादि क्रिया विशेष के बोधक विधि वाक्य ही प्रेरणादायक वाक्य हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -453,16 +499,6 @@ Why?
 ऐक्य-हेतुषु संयोग-निर्देशस्य प्राथम्ये ऽपि चोदनायाः प्राधान्यात् **चोदनाद्यविशेषाद्** इत्य् उक्तम्,  
 कर्म-व्यावृत्तोपासन-वाचि-धात्व्-अभिप्रायेण **धात्वर्थ-विशेषेत्य्** उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because there is no distinction in regard to the injunction etc. (relating to it in all the branches)". 'Chodanā', surely, is the injunction which is the particular meaning of verbal roots and which is of the kind that is expressed in Vedic sentences by such words as 'upāsīta', 'vidyāt' etc. (each of which means a command to worship).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा प्रेरणादायक आदि वाक्यों के वर्णन से ज्ञात होता है। "उपासना करनी चाहिए", "जानना चाहिए" इत्यादि क्रिया विशेष के बोधक विधि वाक्य ही प्रेरणादायक वाक्य हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -476,17 +512,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The and the rest' of the Sūtra is meant to comprise as additional reasons the circumstances mentioned in the Pūrva Mīmāṁsā-sūtras (II, 4, 9).
 </details>
 
-<details><summary>मूलम्</summary>
-
-आदिशब्देन **एकं वा संयोगरूपचोदनाख्याविशेषात्** (पूर्व.मी.२.४.९) इति कर्मकाण्डशाखान्तराधिकरण-सूत्रोक्तास्संयोगरूपाख्या गृह्यन्ते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 By the expression, 'etc.', occurring in the aphorism here, what are denoted are the connection with results, form and name, which are given under the aphorism (in the Pūr. Mīm.) which belongs to the section that relates to different branches (of the Veda) and which runs in this wise:—"(In all the branches) it (i.e., the ceremony known as agnihotra etc.) is one only, because there is no distinction about it as regards connection with the result, its form (characterised by the material offered and the deity invoked), its injunction and its name" (Pūr. Mīm. II. 4. 9).
 </details>
@@ -494,6 +527,12 @@ By the expression, 'etc.', occurring in the aphorism here, what are denoted are 
 <details><summary>ललित-कृष्णः</summary>
 
 आदि शब्द से यहाँ "फल संयोग, रूप, विधि और नाम में कोई भेद नहीं है" इत्यादि कर्मकांडीय शाखान्तराधिकरण सूत्र में उल्लेख्य संयोग, स्वरूप और नाम अभिप्रेत हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आदिशब्देन **एकं वा संयोगरूपचोदनाख्याविशेषात्** (पूर्व.मी.२.४.९) इति कर्मकाण्डशाखान्तराधिकरण-सूत्रोक्तास्संयोगरूपाख्या गृह्यन्ते।
 </details>
 </details>
 
@@ -505,17 +544,14 @@ By the expression, 'etc.', occurring in the aphorism here, what are denoted are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Owing to all these circumstances, non-difference of injunction and the rest, the same vidyā is recognised in other śākhās also.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एषां चोदनादीनामविशेषात् सैवेयं विद्येति शाखान्तरे प्रत्यभिज्ञायते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 As these injunctions etc. are not distinct, the same meditation is recognised in another branch of the Veda. (Note 1106)
 
@@ -528,6 +564,12 @@ As these injunctions etc. are not distinct, the same meditation is recognised in
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एषां चोदनादीनामविशेषात् सैवेयं विद्येति शाखान्तरे प्रत्यभिज्ञायते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा हि – छान्दोग्य-वाजसनेयकयोः **वैश्वानरम् उपास्ते** (छा.५.१८.१) इति चोदना तावद् एक-रूपा;
@@ -535,17 +577,14 @@ As these injunctions etc. are not distinct, the same meditation is recognised in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the Cḥāandogya (V, 12, 2) as well as in the Vājasaneyaka we meet with one and the same injunction (viz. 'He should meditate on Vaiśvānara').
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हि – छान्दोग्यवाजसनेयकयोः **वैश्वानरमुपास्ते** (छा.५.१८.१) इति चोदना तावदेकरूपा;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, the injunction to the effect, "One should worship the Vaiśvānara" in the Chhāndogya and Vājasaneyaka texts surely is one and the same;
 </details>
@@ -553,6 +592,12 @@ Accordingly, the injunction to the effect, "One should worship the Vaiśvānara"
 <details><summary>ललित-कृष्णः</summary>
 
 छांदोग्य और वाजसनेयक में "वैश्वानर की उपासना करो" ऐसी एक ही प्रकार की प्रेरणा की गई है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि – छान्दोग्यवाजसनेयकयोः **वैश्वानरमुपास्ते** (छा.५.१८.१) इति चोदना तावदेकरूपा;
 </details>
 </details>
 
@@ -564,9 +609,22 @@ Accordingly, the injunction to the effect, "One should worship the Vaiśvānara"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The form (character, rūpa) of the meditations also is the same, for the form of a cognition solely depends on its object; and the object is in both cases the same, viz. Vaiśvānara.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the form of meditation which is a synonym of knowledge and whose essential nature is determined solely by the object of worship is not different, because the Vaiśvānara who is the object of worship is identical (in both), and therefore their forms are not distinct;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दोनों में जो वेद्य का स्वरूप निरूपण किया गया है, उससे भी वेद्य तत्त्व की एकता प्रतीत होती है। समानार्थक उपासना में जब वेद्य वैश्वानर एक ही तत्त्व है तो उसकी उपासना भी एक ही रूप की होगी,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -585,16 +643,6 @@ The form (character, rūpa) of the meditations also is the same, for the form of
 एकस्यां शाखायां **विद्याद्** इति, शाखान्तरे **उपासीतेति** विधि-पदे सति तत्राप्य् ऐक्य-सिद्धिर् इत्य् अभिप्रायेण **विधि-पर्यायस्योपासेर्** इत्य् उक्तम्,  
 द्रव्य-देवते कर्मणो रूपं, विद्यायास् तूपास्यैक-निरूपणीयत्वात् तद् एव रूपम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the form of meditation which is a synonym of knowledge and whose essential nature is determined solely by the object of worship is not different, because the Vaiśvānara who is the object of worship is identical (in both), and therefore their forms are not distinct;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दोनों में जो वेद्य का स्वरूप निरूपण किया गया है, उससे भी वेद्य तत्त्व की एकता प्रतीत होती है। समानार्थक उपासना में जब वेद्य वैश्वानर एक ही तत्त्व है तो उसकी उपासना भी एक ही रूप की होगी,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -606,19 +654,14 @@ the form of meditation which is a synonym of knowledge and whose essential natur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The name of the two vidyās also is the same, viz. the knowledge of Vaiśvānara. And both vidyās are declared to have the same result, viz. attaining to Brahman. All these reasons establish the identity of vidyās even in different śākhās.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-आख्या च वैश्वानरविद्येत्यविशिष्टा;  
-फलसंयोगोऽप्युभयत्रापि ब्रह्मप्राप्तिरूपोऽविशिष्टः।  
-अत एभिः प्रत्यभिज्ञानाच्छाखान्तरेऽपि विद्यैक्यम् ॥१॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the name, also, that it is meditation on the Vaiśvānara, is not distinct; and the connection also with the fruit in the form of the attainment of the Brahman is not distinct in both. There is identity of the form of meditation (in different branches), inasmuch as it is recognised as one and the same in a different branch by the above (marks).
 </details>
@@ -626,6 +669,14 @@ the name, also, that it is meditation on the Vaiśvānara, is not distinct; and 
 <details><summary>ललित-कृष्णः</summary>
 
 नाम भी उसका वैश्वानर ही है, फल और संयोग भी, दोनों स्थानों में ब्रह्म प्राप्ति रूप ही बतलाया गया है। इस प्रकार की प्रत्यभिज्ञाओं से, शाखान्तरीय विद्या एक ही प्रतीत होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आख्या च वैश्वानरविद्येत्यविशिष्टा;  
+फलसंयोगोऽप्युभयत्रापि ब्रह्मप्राप्तिरूपोऽविशिष्टः।  
+अत एभिः प्रत्यभिज्ञानाच्छाखान्तरेऽपि विद्यैक्यम् ॥१॥
 </details>
 </details>
 
@@ -639,9 +690,22 @@ the name, also, that it is meditation on the Vaiśvānara, is not distinct; and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra refers to the reasons set forth for his view by the Pūrvapakshin and refutes them.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that owing to its repetition without distinction in different branches, and owing to the different contexts in which it occurs, there is distinction in regard to the matter that is taught in the injunction and that therefore there is no identity of meditation. This objection is reiterated and then refuted thus.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि एक ही प्रकार का दो स्थलों पर पुनः उल्लेख किया गया है, इससे विद्या भेद की प्रतीति होती है, इसलिए विद्या की एकता नहीं है; उसे ही उपस्थित कर परिहार करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -658,16 +722,6 @@ The next Sūtra refers to the reasons set forth for his view by the Pūrvapakshi
 
 अनन्तर-सूत्रम् अवतारयति - **यत् तूक्तम्** इति ॥ १ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that owing to its repetition without distinction in different branches, and owing to the different contexts in which it occurs, there is distinction in regard to the matter that is taught in the injunction and that therefore there is no identity of meditation. This objection is reiterated and then refuted thus.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि एक ही प्रकार का दो स्थलों पर पुनः उल्लेख किया गया है, इससे विद्या भेद की प्रतीति होती है, इसलिए विद्या की एकता नहीं है; उसे ही उपस्थित कर परिहार करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -677,9 +731,19 @@ It has been stated above that owing to its repetition without distinction in dif
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. If it be said (that the vidyās are not one) on account of difference, we deny this, since even in one (vidyā there may be repetition).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Bhedānneti chedekasyāmapi (356)**
+
+If it be said that, owing to distinction (due to repetition), there is no (identity among the forms of meditation), (it is not so); even in regard to one and the same form of meditation (repetition is possible on account of the distinction of persons learning it).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -702,13 +766,6 @@ It has been stated above that owing to its repetition without distinction in dif
 शाखान्तराधिकरण-सिद्धान्त-साधक-हेतुः संक्षिप्तः प्रथम-सूत्रे,  
 पूर्व-पक्ष-शङ्का-परिहारः संक्षिप्तो द्वितीये ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Bhedānneti chedekasyāmapi (356)**
-
-If it be said that, owing to distinction (due to repetition), there is no (identity among the forms of meditation), (it is not so); even in regard to one and the same form of meditation (repetition is possible on account of the distinction of persons learning it).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -719,9 +776,22 @@ If it be said that, owing to distinction (due to repetition), there is no (ident
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If it be said that there is no oneness of vidyā, because the fact of the same matter being stated again without difference, and being met with in a different chapter, proves the object of injunction to be different; we reply that even in one and the same vidyā some matter may be repeated without any change, and under a new heading (in a different chapter); if, namely, there is difference of cognising subjects.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be said that, owing to repetition in all the branches without distinction, and owing also to the different contexts in which it occurs, there is distinction in regard to the matter that is taught in the injunction, and therefore there is no identity of the form of meditation. If it be so held, it is replied thus: Even in the case of one and the same form of meditation, repetition without distinction and the different contexts appropriately fit in.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि एक से पुनरुल्लेख और प्रकरण भेद से विधेय का भेद प्रतीत होता है, इसलिए विद्या एक नहीं है। तो एक ही विद्या में, प्रतिपत्ता के भेद से, पुनरुल्लेख और प्रकरणान्तर का होना असंभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -745,16 +815,6 @@ If it be said that there is no oneness of vidyā, because the fact of the same m
 प्रकरण-भेदो नास्तीति च परिहार्यं,  
 प्रतिपत्तृ-भेदाद् उपपत्तिं व्यतिरेक-पूर्वकम् उपपादयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be said that, owing to repetition in all the branches without distinction, and owing also to the different contexts in which it occurs, there is distinction in regard to the matter that is taught in the injunction, and therefore there is no identity of the form of meditation. If it be so held, it is replied thus: Even in the case of one and the same form of meditation, repetition without distinction and the different contexts appropriately fit in.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि एक से पुनरुल्लेख और प्रकरण भेद से विधेय का भेद प्रतीत होता है, इसलिए विद्या एक नहीं है। तो एक ही विद्या में, प्रतिपत्ता के भेद से, पुनरुल्लेख और प्रकरणान्तर का होना असंभव नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,9 +827,22 @@ It may be said that, owing to repetition in all the branches without distinction
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where the cognising person is one only, repetition of the same matter under a new heading can only be explained as meaning difference of object enjoined, and hence separation of the two vidyās. But where the cognising persons are different (and this of course is eminently so in the case of different śākhās), the double statement of one and the same matter explains itself as subserving the cognition of those different persons, and hence does not imply difference of matter enjoined.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, there is distinction in regard to the thing enjoined, and thence distinction in meditation, wherever repetition and different contexts are found in regard to one and the same learner, because it is impossible to account for it otherwise; but where learners are different, repetition etc. are appropriate for their learning, and hence a different subject-matter for the injunctions is not possible.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जहाँ श्रोता एक होते हुए भी, पुनरुल्लेख और प्रकरण भेद है, वहाँ अन्यथानुपपत्ति होने से विधेय (विद्या) का भेद हो गया है। श्रोता के भेद में तो समझाने के लिए पुनरुल्लेख हो जाना स्वाभाविक ही है। विधेय में भेद होना संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -788,16 +861,6 @@ Where the cognising person is one only, repetition of the same matter under a ne
 **यत्र हीति** - **अन्यथानुपपत्त्येति** ।  
 प्रतिपत्तृ-भेदाभावे अविशेष-पुनश्श्रवण-प्रकरण-भेदयोर् वैयर्थ्य-रूपानुपपत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, there is distinction in regard to the thing enjoined, and thence distinction in meditation, wherever repetition and different contexts are found in regard to one and the same learner, because it is impossible to account for it otherwise; but where learners are different, repetition etc. are appropriate for their learning, and hence a different subject-matter for the injunctions is not possible.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जहाँ श्रोता एक होते हुए भी, पुनरुल्लेख और प्रकरण भेद है, वहाँ अन्यथानुपपत्ति होने से विधेय (विद्या) का भेद हो गया है। श्रोता के भेद में तो समझाने के लिए पुनरुल्लेख हो जाना स्वाभाविक ही है। विधेय में भेद होना संभव नहीं है।
-</details>
 </details>
 
 ## शाखाभेदे ब्रतविशेषविधिकृतविद्याभेद – तत्परिहारौ
@@ -810,9 +873,22 @@ Indeed, there is distinction in regard to the thing enjoined, and thence distinc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra refutes the argument founded on a rite enjoined in the Muṇḍaka.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated that, since a restrictive rule is found about the teaching of the meditation only to those Ātharvaṇikas who have performed the Śirovrata ceremony, distinction is seen in regard to the forms of meditation. To this (objection), he (i.e., the Sūtrakāra) replies thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो यह कहा कि—शिरोव्रत करने वाले आथर्वणिकों के लिए ही विद्योपदेश का नियम किया गया है, इससे विद्या भेद प्रतीत होता है। इस पर कहते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -831,16 +907,6 @@ The next Sūtra refutes the argument founded on a rite enjoined in the Muṇḍa
 
 अनन्तर-सूत्रं शङ्का-मुखेनावतारयति - **यच् चोक्तम्** इति ॥ २ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated that, since a restrictive rule is found about the teaching of the meditation only to those Ātharvaṇikas who have performed the Śirovrata ceremony, distinction is seen in regard to the forms of meditation. To this (objection), he (i.e., the Sūtrakāra) replies thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो यह कहा कि—शिरोव्रत करने वाले आथर्वणिकों के लिए ही विद्योपदेश का नियम किया गया है, इससे विद्या भेद प्रतीत होता है। इस पर कहते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -850,9 +916,19 @@ It has been stated that, since a restrictive rule is found about the teaching of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3\. For (the śirovrata) concerns the mode of the study of the Veda; also on account of (that rite) being a heading in the samācāra; and the restriction is like that of the libations.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 3. Svādhyāyasya tathātve hi Samāchāre'dhikārāchcha savavachcha tanniyamaḥ (357)**
+
+That restrictive rule indeed is in regard to the study of the Veda being so, because there is an extended application (of this rule) in the (work called) Samāchāra; it (i.e., the restrictive rule) is as in the case of the sava oblations.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -869,13 +945,6 @@ It has been stated that, since a restrictive rule is found about the teaching of
 
 ॥ स्वाध्यायस्य तथात्वे हि समाचारे ऽधिकाराच् च सववच् च तन्-नियमः ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 3. Svādhyāyasya tathātve hi Samāchāre'dhikārāchcha savavachcha tanniyamaḥ (357)**
-
-That restrictive rule indeed is in regard to the study of the Veda being so, because there is an extended application (of this rule) in the (work called) Samāchāra; it (i.e., the restrictive rule) is as in the case of the sava oblations.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -886,9 +955,22 @@ That restrictive rule indeed is in regard to the study of the Veda being so, bec
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What the text says as to a restriction connected with the 'vow of the head,' does not intimate a difference of vidyās. For that vow does not form part of the vidyā.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This cannot be, namely, that the perception of the restriction connected with the Śirovrata in regard to teaching shows distinction in regard to the forms of meditation—because the śirovrata is not preliminary to a form of meditation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शिरोव्रत के आधार पर जो विद्या का भेद बतलाते हो वह भी निराधार है, शिरोव्रत की विद्यांगता का कहीं भी उल्लेख नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -909,16 +991,6 @@ What the text says as to a restriction connected with the 'vow of the head,' doe
 शिरो-व्रतस्य विद्याङ्गत्वे सति हि विद्यैक्यात् सर्व-शाखिनां शिरो-व्रत-प्राप्तिः,  
 विद्याङ्गत्वम् एव नास्ति अध्ययनाङ्गत्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This cannot be, namely, that the perception of the restriction connected with the Śirovrata in regard to teaching shows distinction in regard to the forms of meditation—because the śirovrata is not preliminary to a form of meditation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शिरोव्रत के आधार पर जो विद्या का भेद बतलाते हो वह भी निराधार है, शिरोव्रत की विद्यांगता का कहीं भी उल्लेख नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -930,17 +1002,14 @@ This cannot be, namely, that the perception of the restriction connected with th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The restriction refers only to a peculiarity of the _study_ of the Veda on the part of the Ātharvaṇikas, being meant to establish that they should possess that special qualification which the rite produces; but it does not affect the vidyā itself.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वाध्यायस्य तथात्वे हि तन्निमयः स्वाध्यायस्य तथात्वसिद्ध्यर्थं तज्जन्यसंस्कारभाक्त्वसिद्ध्यर्थं हि शिरोव्रतोपदेशनियमः, न विद्यायाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "The restrictive rule indeed is in regard to the study of the Veda being so;" that is, for the sake of the study of the Veda being established to be so. The restriction connected with the śirovrata in regard to teaching is indeed for the purpose of establishing that (on the part of students) there should be the possession of the refinement produced by it (i.e., the ceremony): it (i.e., the restriction) does not apply to the meditation.
 </details>
@@ -951,6 +1020,12 @@ The restriction refers only to a peculiarity of the _study_ of the Veda on the p
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स्वाध्यायस्य तथात्वे हि तन्निमयः स्वाध्यायस्य तथात्वसिद्ध्यर्थं तज्जन्यसंस्कारभाक्त्वसिद्ध्यर्थं हि शिरोव्रतोपदेशनियमः, न विद्यायाः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुत एतत्?
@@ -958,14 +1033,17 @@ The restriction refers only to a peculiarity of the _study_ of the Veda on the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why is this so?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुत एतत्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why is this so?
 </details>
 </details>
 
@@ -976,17 +1054,14 @@ Why is this so?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is proved by the subsequent clause, 'a man who has not performed that rite may not _read_ the text,' which directly connects the rite with the studying of the text.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैतदचीर्णव्रतोऽधीयीत (मु.३.२.११) इति तस्याध्ययनसंयोगात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because, as stated in the passage, "One who has not performed the ceremony (of the Śirovrata) should not study (it)" (Muṇḍ. Up. III. 2. 10), it (i.e., the ceremony) is associated with the study of the Veda.
 </details>
@@ -994,6 +1069,12 @@ Because, as stated in the passage, "One who has not performed the ceremony (of t
 <details><summary>ललित-कृष्णः</summary>
 
 "व्रतानुष्ठान रहित व्यक्ति इसका अध्ययन न करे" इस श्रुति में शिरोव्रत के साथ अध्ययन का संयोग दिखलाया गया है
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैतदचीर्णव्रतोऽधीयीत (मु.३.२.११) इति तस्याध्ययनसंयोगात्;
 </details>
 </details>
 
@@ -1005,9 +1086,24 @@ Because, as stated in the passage, "One who has not performed the ceremony (of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And it is further proved by the fact that in the book of the Ātharvaṇikas, called 'sāmācara, 'that rite is referred to as a rite connected with the Veda (not with the special vidyā set forth in the Muṇḍaka), viz. in the passage, 'this is explained already by the Veda-observance' (which extends the details of the śirovrata, there called veda-vrata, to other observances).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because there is an extended application (of this rule) in the Samāchāra"; because it is extended in the work known as the Samāchāra thus: "This, also, (in addition to the śirovrata) is explained as a ceremony relating to the Veda" (?). (Note 1107)
+
+> **Note 1107:** B. P. points out that in the quotation from the Samāchāra, while Rāmānuja reads 'Vedavratena', Śaṅkara appears to read 'Vedavratatvena'. The former is said to be according to Bodhāyana's Vṛitti. The Samāchāra first deals with the śirovrata as a ceremony connected with the study of the Vedas. Then, taking up another ceremony, it applies to it the principles of interpretation already used in connection with the śirovrata, and states that this latter ceremony has to be explained as a Vedavrata.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा समाचार को बतलाने वाले ग्रन्थों में, समाचार के अधिकार की बात का स्पष्ट उल्लेख है कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1030,18 +1126,6 @@ And it is further proved by the fact that in the book of the Ātharvaṇikas, ca
 तत्र शिरो-व्रतोक्त-क्रमम् अतिदिशद् वाक्यं  
 शिरो-व्रतं वेद-व्रत-शब्देन निर्दिदेश ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because there is an extended application (of this rule) in the Samāchāra"; because it is extended in the work known as the Samāchāra thus: "This, also, (in addition to the śirovrata) is explained as a ceremony relating to the Veda" (?). (Note 1107)
-
-> **Note 1107:** B. P. points out that in the quotation from the Samāchāra, while Rāmānuja reads 'Vedavratena', Śaṅkara appears to read 'Vedavratatvena'. The former is said to be according to Bodhāyana's Vṛitti. The Samāchāra first deals with the śirovrata as a ceremony connected with the study of the Vedas. Then, taking up another ceremony, it applies to it the principles of interpretation already used in connection with the śirovrata, and states that this latter ceremony has to be explained as a Vedavrata.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा समाचार को बतलाने वाले ग्रन्थों में, समाचार के अधिकार की बात का स्पष्ट उल्लेख है कि—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1052,9 +1136,22 @@ And it is further proved by the fact that in the book of the Ātharvaṇikas, ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By the _knowledge of Brahman_ (referred to in the Muṇḍaka-text 'let a man tell this science of Brahman to those only,' &c.), we have therefore to understand knowledge of the Veda in general.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the sentence, "One should teach the Brahma-vidyā only to them" (Muṇḍ. Up. III. 2. 10), the reference is to the study of the Veda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"उन लोगों को ही इस विद्या का उपदेश दो" अर्थात् इस वेदविद्या का उपदेश दो। इससे भी उक्त मत पुष्ट होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1071,16 +1168,6 @@ By the _knowledge of Brahman_ (referred to in the Muṇḍaka-text 'let a man te
 
 शिरो-व्रतम् अध्ययनाङ्गं चेत् "**तेषाम् एवैतां ब्रह्म-विद्यां वदेत्**" इत्य् अस्य को ऽर्थ इत्य् अत्राह - **तेषाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the sentence, "One should teach the Brahma-vidyā only to them" (Muṇḍ. Up. III. 2. 10), the reference is to the study of the Veda.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"उन लोगों को ही इस विद्या का उपदेश दो" अर्थात् इस वेदविद्या का उपदेश दो। इससे भी उक्त मत पुष्ट होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1092,9 +1179,22 @@ In the sentence, "One should teach the Brahma-vidyā only to them" (Muṇḍ. Up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that restriction is 'like that of the libations'--i.e. it is analogous to the restriction under which the sava-libations, beginning with the Saptasūrya-libation, and terminating with the Śataudana-libation, are offered in the one fire which is used by the followers of the Atharvan,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That restrictive rule is, as in the case of the sava sacrifices. For instance, the oblations called 'sava', from the ritual of the seven suns etc. to the śataudana, are connected with the only one fire of the Ātharvaṇikas and are offered in that fire alone,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि आथर्वणिक एकाग्नि संबंधी, सप्त सूर्य आदि शतोदन पर्यन्त सवहोम उसी में संपन्न होते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1114,16 +1214,6 @@ And that restriction is 'like that of the libations'--i.e. it is analogous to th
 अध्ययनाङ्गं शिरो-व्रतं तेषाम् एवेति कथं नियम इत्य् आह - **सववच् चेति** ।  
 कस्यचित् कर्म-विशेषस्य शाखा-विशेषवताम् असाधारणत्वं युक्तम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That restrictive rule is, as in the case of the sava sacrifices. For instance, the oblations called 'sava', from the ritual of the seven suns etc. to the śataudana, are connected with the only one fire of the Ātharvaṇikas and are offered in that fire alone,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि आथर्वणिक एकाग्नि संबंधी, सप्त सूर्य आदि शतोदन पर्यन्त सवहोम उसी में संपन्न होते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1133,9 +1223,24 @@ That restrictive rule is, as in the case of the sava sacrifices. For instance, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and not in the ordinary three fires.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and not in the three fires. (Note 1108)
+
+> **Note 1108:** The seven suns are referred to in the Atharva Saṁhitā (XIII. 3. 10) and the Kāṭhaka Saṁhitā (XXVII, 9). In Taitt. Ār. (I. 7) they are named as Āroga, Bhrāja, Paṭara, Pataṅga, Svarṇara, Jyotishmant and Vibhāsa. For the three fires, see Note 439 in Vol. II. For the sava ritual and the śataudana, see the Glossarial Index.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+त्रेताग्नि संपूर्ण में नहीं होते, वैसे ही इस शिरोव्रत का पालन अथर्ववेदाध्ययन के लिए ही आवश्यक है, संपूर्ण विद्या के लिए नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1150,18 +1255,6 @@ and not in the ordinary three fires.
 सप्त-सूर्योपक्रमाः शतोदन-पर्यन्ता होमा आथर्वणिकानाम् एकस्मिन्न् अग्नावेव क्रियन्ते  
 न त्रेताग्निषु तद्वन् नियम इत्य् अर्थः ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and not in the three fires. (Note 1108)
-
-> **Note 1108:** The seven suns are referred to in the Atharva Saṁhitā (XIII. 3. 10) and the Kāṭhaka Saṁhitā (XXVII, 9). In Taitt. Ār. (I. 7) they are named as Āroga, Bhrāja, Paṭara, Pataṅga, Svarṇara, Jyotishmant and Vibhāsa. For the three fires, see Note 439 in Vol. II. For the sava ritual and the śataudana, see the Glossarial Index.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-त्रेताग्नि संपूर्ण में नहीं होते, वैसे ही इस शिरोव्रत का पालन अथर्ववेदाध्ययन के लिए ही आवश्यक है, संपूर्ण विद्या के लिए नहीं है।
-</details>
 </details>
 
 ## गुणोपसंहारतः विद्यैक्यस्य श्रुतिसिद्धत्वम्
@@ -1173,9 +1266,19 @@ and not in the three fires. (Note 1108)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4\. Scripture also declares this.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 4. Darśayati cha (358)**
+
+It (i.e., the scripture) also shows (all meditations to be one).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1194,13 +1297,6 @@ and not in the three fires. (Note 1108)
 तैत्तिरीयके ऽपेक्षिताकथनाच् छान्दोग्योक्तार्थोपजीवनं सिद्धं,  
 तच् च विद्यानां सर्व-वेदान्त-प्रत्यय-न्याय-विषयत्वं द्योतयतीत्य् अर्थः ॥ ४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 4. Darśayati cha (358)**
-
-It (i.e., the scripture) also shows (all meditations to be one).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1210,9 +1306,22 @@ It (i.e., the scripture) also shows (all meditations to be one).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture also shows that (identical) meditation is what all the Vedānta-texts intimate.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scripture also shows that the (same) meditation is to be known from all the Vedānta texts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं श्रुति भी उपासना की दृष्टि से, विभिन्न वेदांतों में उल्लेख्य विद्या की एकता बतलाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1227,16 +1336,6 @@ Scripture also shows that (identical) meditation is what all the Vedānta-texts 
 **दर्शयति च** ।  
 तैत्तिरीयक-वाक्यस्यापूर्णोपदेशत्वाच् छान्दोग्योपजीवनं विद्यैक्य-द्योतकम् इत्य् अर्थः ॥ ४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scripture also shows that the (same) meditation is to be known from all the Vedānta texts.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं श्रुति भी उपासना की दृष्टि से, विभिन्न वेदांतों में उल्लेख्य विद्या की एकता बतलाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1249,18 +1348,14 @@ The scripture also shows that the (same) meditation is to be known from all the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Cḥāndogya (VIII, 1, 1 ff.) declares that that which is within the small space in the heart is to be enquired into, and then in reply to the question what the thing to be enquired into is, says that it is the highest Self possessing the eight attributes, freedom from all evil and the rest, which is to be meditated upon within the heart.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हि – छान्दोग्ये
-**तस्मिन्यदन्तस्तदन्वेष्टव्यम्** (छा.८.१.१) इत्युक्त्वा किं तदत्र विद्यते यदन्वेष्टव्यम् (छा.८.१.२) इति प्रश्नपूर्वकम् अपहतपाप्मत्वादिगुणाष्टकविशष्टः परमात्मा तस्मिन्नुपास्य इत्युक्तम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, in the following passage from the Chhāndogya, it is stated, "What exists within that (subtle ether), that (i.e., the subtle ether and what is inside it) has to be sought after" (Chhānd. Up. VIII. 1. 1); and then, preceded by the question, "What is that which is there?" (Ibid. VIII. 1. 2), it is declared that the Supreme Self as possessing the eight qualities of being free from sin etc. has to be worshipped within that.
 </details>
@@ -1268,6 +1363,13 @@ Accordingly, in the following passage from the Chhāndogya, it is stated, "What 
 <details><summary>ललित-कृष्णः</summary>
 
 जैसा कि "उसमें जो निहित है वही अन्वेषणीय है" ऐसा कहकर—"इसमें ऐसा क्या है जिसका अन्वेषण किया जाय" ऐसा प्रश्न करते हुए, निर्दोषता आदि आठ गुणों वाले परमात्मा को उपास्य बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हि – छान्दोग्ये
+**तस्मिन्यदन्तस्तदन्वेष्टव्यम्** (छा.८.१.१) इत्युक्त्वा किं तदत्र विद्यते यदन्वेष्टव्यम् (छा.८.१.२) इति प्रश्नपूर्वकम् अपहतपाप्मत्वादिगुणाष्टकविशष्टः परमात्मा तस्मिन्नुपास्य इत्युक्तम्;
 </details>
 </details>
 
@@ -1283,17 +1385,14 @@ Accordingly, in the following passage from the Chhāndogya, it is stated, "What 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And then the Taittiriya-text, referring to this declaration in the Cḥāndogya, says, 'Therein is a small space, free from all grief; what is within that is to be meditated upon' (Mahānār. Up. X, 23), and thus likewise enjoins meditation on the highest Self possessing the eight qualities.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तैत्तिरीयके तु छान्दोग्यस्थं प्रतिनिर्देशमुपजीव्य **तत्रापि दह्रं गगनं विशोकस्तस्मिन्यदन्तस्तदुपासिव्यम्** (तै.नारा.१०.२३) इति गुणाष्टकविशिष्टस्य परमात्मन उपासनमुच्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the Taittirīya passage also, depending upon a reference back to what has been already stated, that is, on what is found in the Chhāndogya, it is thus stated: "There too (in the heart), what is subtle, (like) space (immeasurable) and free from sorrow (and all other imperfections)—(namely, the Brahman)—and what is inside Him, that has to be worshipped" (M. Nār. X. 23). Thus the worship of the Supreme Self as associated with the eight qualities of being free from sin etc. is stated.
 </details>
@@ -1304,6 +1403,12 @@ In the Taittirīya passage also, depending upon a reference back to what has bee
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तैत्तिरीयके तु छान्दोग्यस्थं प्रतिनिर्देशमुपजीव्य **तत्रापि दह्रं गगनं विशोकस्तस्मिन्यदन्तस्तदुपासिव्यम्** (तै.नारा.१०.२३) इति गुणाष्टकविशिष्टस्य परमात्मन उपासनमुच्यते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद् उभयत्र विद्यैकत्वेन गुणोपसंहाराद् एवोपपद्यते ॥ ४ ॥
@@ -1311,17 +1416,14 @@ In the Taittirīya passage also, depending upon a reference back to what has bee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this is possible only if, owing to unity of vidya, the qualities mentioned in the first text are included also in the meditation enjoined in the second text.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदुभयत्र विद्यैकत्वेन गुणोपसंहारादेवोपपद्यते॥४॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This can be appropriate only through the transfer of the collection of qualities (from the one context to the other), on account of the forms of meditation being identical in both (contexts). (Note 1109)
 
@@ -1334,6 +1436,12 @@ This can be appropriate only through the transfer of the collection of qualities
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तदुभयत्र विद्यैकत्वेन गुणोपसंहारादेवोपपद्यते॥४॥
+</details>
+</details>
+
 ## विद्यैक्यस्योपयोगः, गुणोपसंहारः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1343,9 +1451,22 @@ This can be appropriate only through the transfer of the collection of qualities
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Having thus established the unity of meditations, the Sūtras proceed to state the practical effect of such unity.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Having in this manner confirmed the unity of the forms of meditation with the help of the principle established in the section (in Pūr. Mīm.) relating to different branches (of the Veda), he (i.e., the Sūtrakāra) states its application thus:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार विभिन्न शाखाओं के अधिकरणों में उल्लेख्य विद्या की एकता का निर्णय करके उसका प्रयोजन बतलाते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1364,16 +1485,6 @@ Having thus established the unity of meditations, the Sūtras proceed to state t
 
 अनन्तर-सूत्र-सङ्गतिम् आह - **तद् एवम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Having in this manner confirmed the unity of the forms of meditation with the help of the principle established in the section (in Pūr. Mīm.) relating to different branches (of the Veda), he (i.e., the Sūtrakāra) states its application thus:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार विभिन्न शाखाओं के अधिकरणों में उल्लेख्य विद्या की एकता का निर्णय करके उसका प्रयोजन बतलाते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1383,9 +1494,19 @@ Having in this manner confirmed the unity of the forms of meditation with the he
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 5\. (Meditation) thus being equal, there is combination (of guṇas); on account of non-difference of purport in the case of what subserves injunction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 5. Upasaṁhāro'rthābhedādvidhiśeshavatsamāne cha (359)**
+
+Even when it (i.e., the meditation) is the same (in all the Vedānta texts), there has to be the transfer of the constituent elements (of the meditation in one context to another context), because there is oneness of purpose, as is the case with the auxiliaries of an injunction.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1402,13 +1523,6 @@ Having in this manner confirmed the unity of the forms of meditation with the he
 
 ॥ उपसंहारो ऽर्थाभेदाद् विधि-शेषवत् समाने च ॥ ५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 5. Upasaṁhāro'rthābhedādvidhiśeshavatsamāne cha (359)**
-
-Even when it (i.e., the meditation) is the same (in all the Vedānta texts), there has to be the transfer of the constituent elements (of the meditation in one context to another context), because there is oneness of purpose, as is the case with the auxiliaries of an injunction.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1419,9 +1533,22 @@ Even when it (i.e., the meditation) is the same (in all the Vedānta texts), the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meditation in all Vedānta-texts thus being the same, the qualities mentioned in one text are to be combined with those mentioned in another;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, the form of meditation in all the Vedānta texts being the same, the constituent elements (of the meditation) given in one Vedānta context have to be transferred to a different Vedānta context. Why? "Because there is oneness of purpose, as is the case with the auxiliaries of an injunction."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार जब सभी वेदांतों में एक ही उपासना है, तो विभिन्न वेदांतों में कहे गए उपास्य के गुणों का भी उपसंहार करना चाहिए। विधि विशेष की तरह अर्थ का भी, प्रयोजन से अभेद होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1441,16 +1568,6 @@ The meditation in all Vedānta-texts thus being the same, the qualities mentione
 
 **समाने सत्य् उपासने** - एक-संज्ञके एक-फले चोपासने समाने इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, the form of meditation in all the Vedānta texts being the same, the constituent elements (of the meditation) given in one Vedānta context have to be transferred to a different Vedānta context. Why? "Because there is oneness of purpose, as is the case with the auxiliaries of an injunction."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार जब सभी वेदांतों में एक ही उपासना है, तो विभिन्न वेदांतों में कहे गए उपास्य के गुणों का भी उपसंहार करना चाहिए। विधि विशेष की तरह अर्थ का भी, प्रयोजन से अभेद होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1462,9 +1579,22 @@ In this manner, the form of meditation in all the Vedānta texts being the same,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'on account of non-difference of purport in the case of what subserves injunction.' We find that in connexion with certain injunctions of meditation – such as the meditation on Vaiśvānara, or the small ether within the heart – the text of some individual Vedānta-book mentions certain secondary matters (qualities, guṇa) which subserve that meditation; and as these guṇas are connected with the meditation they are to be comprised in it, so that they may accomplish their aim, i.e. of subserving the meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as the elements mentioned in the Vedānta as auxiliary to the injunction about the Vaiśvānara, Dahara, and other (vidyās or modes of meditation), owing to their connection with those vidyās, are adopted in practice with the object of accomplishing their purpose, which is to be of help to them (i.e., the vidyās)—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि—एक वेदांत में श्रुत, वैश्वानरोपासना विधि के अनुरूप गुण, उस विद्या से संबद्ध होने के कारण उसके उपकार रूप प्रयोजन की सिद्धि के लिए, अनुष्ठित होते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1541,16 +1671,6 @@ In this manner, the form of meditation in all the Vedānta texts being the same,
 तलवकार-ताण्डिकस्थ-पुरुष-विद्या-मात्रम् इह नोदाहार्यं सर्व-विद्या-साधारणत्वाभावात् ।  
 प्रदर्शनार्थम् उदाहृतम् इति चेत् — उदाह्रियताम्, संशयाभावात् तु पृथग् विचारो न युक्त इति ॥ ५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as the elements mentioned in the Vedānta as auxiliary to the injunction about the Vaiśvānara, Dahara, and other (vidyās or modes of meditation), owing to their connection with those vidyās, are adopted in practice with the object of accomplishing their purpose, which is to be of help to them (i.e., the vidyās)—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि—एक वेदांत में श्रुत, वैश्वानरोपासना विधि के अनुरूप गुण, उस विद्या से संबद्ध होने के कारण उसके उपकार रूप प्रयोजन की सिद्धि के लिए, अनुष्ठित होते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1560,17 +1680,14 @@ Just as the elements mentioned in the Vedānta as auxiliary to the injunction ab
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the same reason therefore we have to enclose in the meditation guṇas mentioned in other Vedānta-texts; for being also connected with the meditation they subserve it in the same way.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा वेदान्तरोदितोऽपि तद्विद्यासम्बन्धित्वेन तदुपकाराविशेषादुपसंहर्तव्य इत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 so also, even that element which is mentioned in another Vedānta context, owing to its being related to that vidyā (described there), has to be transferred for use (here), because there is no difference in regard to its helpfulness (in the two contexts).
 </details>
@@ -1581,6 +1698,12 @@ so also, even that element which is mentioned in another Vedānta context, owing
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा वेदान्तरोदितोऽपि तद्विद्यासम्बन्धित्वेन तदुपकाराविशेषादुपसंहर्तव्य इत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 च-शब्दो ऽवधारणे ॥ ५ ॥
@@ -1588,12 +1711,9 @@ so also, even that element which is mentioned in another Vedānta context, owing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-चशब्दोऽवधारणे॥५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'cha', (in the Sūtra, rendered as 'even') shows emphasis. (Note 1110)
 
@@ -1606,6 +1726,12 @@ The word, 'cha', (in the Sūtra, rendered as 'even') shows emphasis. (Note 1110)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+चशब्दोऽवधारणे॥५॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरक-मीमांसा-भाष्ये सर्व-वेदान्त-प्रत्ययाधिकरणम् ॥ १ ॥**
@@ -1613,9 +1739,12 @@ The word, 'cha', (in the Sūtra, rendered as 'even') shows emphasis. (Note 1110)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'what is intimated by all Vedānta-texts.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

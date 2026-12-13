@@ -181,6 +181,35 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 114. Of the doubt, voiced in the sutra: "there would be something higher, because of the mention of bridge, measure, relation and difference"[^266_589]
+[^266_589]: 589. BrS. 3, 2, 30.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Sutrakara (Badarayana) himself has refuted the idea of there being a higher principle (tattva) than this Supreme Person who has been explained as the material and instrumental cause of the world in the following sutras:- "From which the origin and the like (of this world) proceed (That is Brahman)" I, 1, 2 and "(Brahman is) also the material cause as it is not opposed to the proposition (sought to be proved) and the illustrations" I-4-,28 M [[164]] and other such (sutras). For in III 2, 30 he raises the purvapaksha or prima facie view. ("There must be) another (reality) higher than this (Supreme Person) on account of such indications as 'bridge', 'measurability', 'connexion' and difference". Then, he refutes the purvapaksha in the following Sutras:- Br. Eutra III. "but on resemblance. " on account of Note:-The Sruti text which is the subject of discussion here means; ~ This Atma (the Supreme Self) is the setu which protects the worlds against getting mixed up with one another (Chandogya Upanishad VIII 4. I). The Purva Pakshin says that the word setu in the text should mean 'bridge' and that, as a bridge always leads to something beyond itself, the atma or Brahman described so far must lead to a higher tattva beyond itself. The Sutrakara's answer is as follows:- On account of resemblance to a selu, Brahman is called here a setu. Setu here means not a bridge, but a dam which prevents what is on one side of it from getting mixed up with what is on the other side. But for Brahman, the properties and limits of things like earth, water, fire and air would get mixed up. So, Brahman is not a bridge leading to something else beyond it, but a dam or controlling authority which keeps all things in the proper places assigned to them. "It is) for the purpose statement about the Br. Sutra III. of contemplation as in the feet. " Note:-The Sruti texts which are the subject of discussion are such passages as "Brahman has four feet" Chandogya Upanishad (V. 18-2) Brahman has sixteen kalah or parts Prasna Upanishad (VI. 1), "His foot is all the beings" Purusha Sukta. These passages would imply measurability or limitedness.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The Sutrakara, first of all, declares that Brahman is the material and efficient cause of the world ]in the aphorisms, ‘That from which the origin etc. of this world proceed (B.S. 1:1: 2)’ and ‘He is the material cause also, in accordance with the opening declaration and the illustrations advanced B. S., 1:4:23)’. He formulates the prima facie view that there is some principle transcending and surpassing the highest Brahman, the supreme Person so defined, in the following aphorism: ‘There is something higher than that; on account of the designation of bridge, measure, connection and difference (B.S. 3:2:30)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥तचेतन्निखिल जगन्निमित्तोपादानभूताल् 'जन्माद्यस्य यतः ' 'प्रकृतिश्च प्रतिज्जादृष्टान्तानुपरोधार्' इत्यादि सूत्रैः प्रतिपादितात् परस्मात् ब्रह्मणः परमपुरु- षात् अन्यस्यकस्यचित् परत्वम् 'परमत स्सेतून्मान संबंध भेदव्यपदेशेभ्यः' (ब. सू. 3-2-30) इत्या- शंक्य, 'सामान्यात्तु' (ब. सू. 3.2-31) 'बुद्ध्यर्थ पादवत् ' (ब. सू. 3.2-32) 'स्थान विशेषात् प्रकाशा- दिवत्' (ब). सू. 3.2.33) 'उपपत्तेश्च' (ऐ. सू. 3.2-34) 'तथान्यप्रति षेधाज्' (ब्र. सू. 3.2-35) 'अनेनसर्वगतत्वम् आयामशब्दादिभ्यः' (ब. सू. 3.2.36)—इति सूत्रकारः स्वयमेव निराकरोति।
+
+अनुवादमु:- समस्त जगत्तुकु निमित्त कारणमु उपादानकार णमुनै नवाडुनु; 'जन्माद्यस्ययतः' (ई जगत्तु यॊक्क जन्मस्थिति भंगमु लेकारणमुवलन कलुगुचुन्नवो) 'प्रकृतिश्च प्रतिज्ञादृष्टा न्तानुपरोधात्' (परब्रह्ममे उपादानकारणमु. प्रतिज्ञकुनु, दृष्टा नमुनकुनु विरोधमुलेदु कनुक) मुन्नगु सूत्रमुलचे प्रतिपा दिंपबडिनवाडुनु, परमपुरुषुडुनैन परमात्मकंटॆ इतरमैन दानिकि देनिको परत्वमुन्नदनि 'परमत स्पेतून्मान संबंधभेदव्य पदेशेभ्यः' (ब्रह्ममुकंटॆ परमैनदिकलदु (एलन) सेतुव्यपदेशमु • उन्मानव्यपदेशमु, संबंधव्यपदेशमु, भेदव्यपदेशमुलुन्नवि कनुक) अनु (3-2-30) सूत्रमुचे- पूर्वपक्षमुना शंकिंचि...ई क्रिंदिसूत्रमुलचे सूत्रकर्तयगु बादरायणुडु स्वयमुग आ शंकनु निवारिंचुचुन्नाडु. इत्यादुलु.
+आ सूत्रमुलेवन - 'सामान्यात्तु '
+352
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 तदेतन्निखिलजगन्निमित्तोपादानभूताज्  
@@ -265,6 +294,29 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+that there would be someone elso who is superior to the Supreme Brahman— who was already declared to be the operative as well as the material cause of this entire Universe in the sūtras: "from whom the birth etc, of this proceed,[^266_590]
+[^266_590]: 590. BrS. 1, 1, 2.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+It might follow from them that the Brahman described so far was finite and that there was a higher tativa that was infinite.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- 'जन्माद्यस्ययतः' (1-1-2) अनु सूत्रमु चेतनु, 'प्रकृतिश्च प्रतिज्ञादृष्टाननुवरोधात्' (1-4-23) अनु सूत्रमुचेतनु परब्रह्ममुपादानकारणमनि चॆप्पबडिनदि. अट्टि पर ब्रह्ममुकंटॆ परमैनदि वेरॊकटिकलदनि 'परमतस्सेतून्मान सं बंधभेदव्यपदेशेभ्यः' अनु सूत्रमुचे पूर्वपक्षमु चेसि - 'सामा न्यात्तु' इत्यादि सूत्रमुलचे बादरायणुडु समाधानिंचियु न्नाडु. पूर्वपक्षसूत्र तात्पर्यमिदि- 'अथय आत्मास सेतुर्वि धृतिः' *(*छां. 8-4-1) इत्यादिग ब्रह्ममु सेतुवनि व्यवहरिंपबडि नदि. सेतुवनगा लोकमुन वेरॊक ऒड्डुनकु चेर्चुनट्टि वंतॆन वंटि साधनमनि यर्थमु. ब्रह्ममुनु सेतुवनि चॆप्पुटचे - ब्रह्ममु कंटॆ पॊंददगिनदि वेरुगकलदनियु दानिनि पॊंदिंचुनदि सरब्रह्म मनियु तॆलियुचुन्नदि. अट्ले 'चतुष्पाद्
+ ्बह्म ' षोडशकलम् (छां. 4–4) अनि ब्रह्ममुनकु उन्मानमु अनगा, परिमिति निर्देशिंप बडिनदि. दीनिवलन परिमितिलेनिदेदो ब्रह्ममुकंटॆ वेरुग कलदनि तॆलियुचुन्नदि. मरियु 'अमृतस्य परंसेतुं दग्गेंधनमिवा नलम्' (श्वे. 6–29) इत्यादिग सेतुवुनकुनु, सेतुवुचे पॊंददगिन दानिकिनिगल प्राप्यप्रापकत्वमनु संबंधमु (पॊँदबडुनदि, पॊं दिंचुनदि अनु संबंधमु) कूड निर्देशिंपबडिनदि. अट्ले 'परात् परंपुरुषमुपै ति' (तै. नारा. 1-5) इत्यादिग परतत्त्वमैन ब्रह्म मुकंटॆ परमुकलदनि तॆलियुचुन्नदि. ई विधमुग - सेतुवुग निर्दे शमु, परिमितिकलदनि निर्देशमु, संबंध निर्देशमु, भेदनिर्देशमुलुंडुट बट्टि ब्रह्ममुकंटॆ वेरैन परतत्त्वमु कलदनि पूर्वपक्षाशयमु • दीनिकि 'सामान्यात्तु' अनि यारंभिंचि-आरु सूत्रमुलचे समा धानमुचॆप्पबडिनदि. वाटि भावमिदि.
+
+1. सामान्यात्तु (3–2-31) सिनोति बध्ना तिस्वस्मिन् सर्वम् चिद चिद्वस्तुजातम्- समस्तमगु जीवजडात्मकमगु वस्तुसमुदायमुनु
+वेदार्थ संग्रहमु
+353
+</details>
+
 <details><summary>मूलम्</summary>
 
 > सामान्यात् तु 
@@ -316,6 +368,24 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+and matter, for that is in harmony with the promise and the instance,"[^266_591]
+[^266_591]: 591. BrS. 1, 4, 23, "matter" in the sense of material cause.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+This contention of the Purva Pakshin is refuted in III - 2-32 as follows :-- Brahman is certainly infinite, but for purposes of meditation, we are taught to think of Him as having feet, parts and the like. Br. Sutra III.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+तनयंदु बंधिंचुनु अनु व्युत्पत्तिनि (निर्वचनमुनु बट्टि सेतु वनगा अंदरिचे नमानमुगा पॊंदबडुनदि. परब्रह्ममुकूड अट्टिदे कनुक, तानु पॊंदबडुनदेतप्प वेरॊक प्राप्यमुनु पॊंदिंचुनदि
+</details>
+
 <details><summary>मूलम्</summary>
 
 > बुद्ध्य्-अर्थः पादवत्  
@@ -364,6 +434,24 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+— the Author of the Sutras himself disposes with "no, because of resemblance,[^266_592]
+[^266_592]: 592. BrS. 3, 2, 31.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Then he himself refutes that view in the following aphorisms: ‘But on account of resemblance (B.S. 3:2: 31)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+कादनि भावमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 > स्थान-विशेषात् प्रकाशादिवत् 
@@ -404,6 +492,24 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 इस प्रकार इस सूत्र से  
 पूर्वपक्ष के तृतीय हेतु का निराकरण हो जाता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+it serves the idea, even as the quarter,[^266_593]
+[^266_593]: 593. BrS. 3, 2, 32.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+(Though infinite, it may be meditated on as finite) owing to particular places as in light and the like.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+2. बुद्ध्यर्थः पादवत् (3-2-32) पादवत् - पादो ऒस्याविश्वा भूतानि (पु.सू.) ‘समस्त प्राणुलु आयनकु पादमु' अनुचोटुन पादमॆट्लु परिमितमुग उपासनार्थमै निर्देशिंपबडिनदो, अट्ले, 'चतु ष्पात् ब्रह्म षोडशकलम्' इत्यादिग परिमितत्त्वमु (उन्मानमु) उपासनार्थमु. (बुद्ध्यर्थः) वस्तुतः परमात्मकु परिमितिलेदु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -451,6 +557,30 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+because of the difference in place as in the case of light etc,[^266_594]
+[^266_594]: 594. BrS. 3, 2, 33.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+185 Note:-Light and ether, (akasa), though pervading everywhere, are spoken of as finite and limited, owing to their connection respectively with such places as windows as in 'the light in the window' and with such objects as pots. So too, though Brahman is infinite and all - pervasive, it may be meditated on as finite owing to its connection with particular places. Br. Sut. III. possibility (in the same the same end and the means).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘It subserves the purpose of thought; as in the case of feet (B.S. 3:2: 32)’, ‘Owing to difference of place as in the case of light and so on (B.S. 3:2: 33)’, ‘And on account of possibility (B.S. 3:2: 34),’ ‘Thus, from the denial of anything else (B.S. 3:2: 35),’ ‘The omnipresence (possessed) by that, (understood) from the declaration of extent (B.S. 3:2: 36). ’
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+3. स्थानविशेषात् प्रकाशादिवत् (3-2-33) प्रकाशादिवत् \= वॆलुगु परिच्छिन्न मुकाकुन्ननु-वातायनमु *(*किटिकी) मुन्नगु प्रदेशमु लचे परिच्छिन्नमुगा तोचिनट्लु, स्थानविशेषात् – वाक् पादादि स्थानविशेष रूपमगु नुपाधिविशेषमुनु पुरस्करिंचुकॊनि उपासनार्थमै ब्रह्म मुनु परिमितमुग अनुसंधान मॊनर्चुट कुदुरुनु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 > तथान्य-प्रतिषेधाद्  
@@ -486,6 +616,22 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+since it is possible,[^266_595]
+[^266_595]: 595. BrS. 3, 2, 34.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+4. उपपत्तेश्च (2-2-34) प्राप्यपापक संबंध व्यपदेशमुनु बट्टि ब्रह्ममुकंटे, परमु, वेरुगनुन्नदनुट कुदरदु. 'नाय मात्मा प्रपचनेन लभ्यः' इत्यादिग प्र्राव्यमैन परब्रह्ममु, स्व प्राप्तिकि ताने प्र्रापकमु (पॊंदिंचुनदि) अगुट *(*उपपत्ते 8) कुदुरु नु कनुक इदि युकमे.
+
+5. तथा अन्यप्रतिषेधात् (3-2-35) 'परात् परं पुरुषम्' इत्यादिग ब्रह्ममुकंटॆ भिन्नमुग परतत्त्वमु निर्देशिंपबडिनदनुट कुदरदु. अन्यप्रतिषेधात् परमात्मकंटॆ वेरुग परतत्त्वमुलेदनि -यस्मात्परं नापरमस्ति किंचित् यस्मान्ना टीयो नज्ययोऒ स्त्री
+354
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 > अनेन सर्वगतत्वमायामशब्दादिभ्यः  
@@ -513,6 +659,29 @@ title = "१७ जगत्-कारण-परत्वे ब्रह्म-
 जगत्कारण परम-पुरुष परमात्मा परब्रह्म श्रीमन्नारायण भगवान् को ही  
 सर्वश्रेष्ठ सिद्ध किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+it is thus, since other views are belied,[^266_596]
+[^266_596]: 596. BrS. 3, 2, 35. therefore his omnipresence, as follows from the mention of extent etc"[^266_597]
+[^266_597]: 597. BrS. 3, 2, 36.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+there As there is no im- thing being both the Note: The text discussed here is "He is the selu leading to immortality”. The Purvapakshin contends that, as there is a connecting intermediary between the goal and the means of reaching the goal, the goal should be different from the means of reaching it. The Sutrakara's answer is this: Brahman may well be both. There is nothing that is improper in this, for the Sruti says “He whom this Atma (the Supreme Self) chooses-by him alone can He be attained; to him alone He reveals his form”. Katopanishad. Br. Sutra: III. "So also owing to (the existence of) others being denied, (there is nothing higher than Brahman). Note:-The texts discussed in this Suira are such passages as "That which is higher than it:” Svalasvatara Upanishad (3-10) explained before (on page 146), "He reaches the Person beyond the highest (Mundaka Upanishad III 2-8.) "He is beyond the highest which is higher than the Akshara". On the strength of these passages, the Purvapakshin saysi “There should be a higher tativa than Brahman. The Sutrakara replies "No. There is nothing higher, for the Sruti itself says (in Svetasvatara Upanishad 3-9) that there is nothing else higher than Brahman. " Br. Sutr. III. (We learn) that everything is pervaded by this (Brahman), from words signifying extent and others. " Note:--The Sutrakara bere says that there are Vedic texts like “By Him is all this (world) filled". Svetasvatara Upanishad (3-9), “Whatever is seen or heard of in the world, all that Narayana pervades, both within and without" Purusha Suktam. "The wise see (Brahman) who is eternal, omnipresent, pervading everything, owing to His 21 [[166]] subtleness and who is the cause of all living beings". ·Mundaka Upanishad I 1-6. (In these Sutras, the author refutes the view that there is anything higher than Brahman such as Brahma.) In Manu's Dharma Sastra also, we find (1) "Then appeared He who controls tamas", (2) “Desirous of creating all kinds of beings", (3) "First He created water and placed His energy in it”, (4) ''From the egg of Brahma (Brahmanda) arose Brahma”.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+कश्चित् ऎव्वनिकंटॆ परमुगानि, अपरमुगानि, सूक्ष्ममुगानि, गॊप्पदिगानि लेदो अनि ब्रह्ममुकंटॆ परमुलेदनि निषेधिंपबडिनदि
+
+कनुक.
+
+\=
 </details>
 
 <details><summary>मूलम्</summary>

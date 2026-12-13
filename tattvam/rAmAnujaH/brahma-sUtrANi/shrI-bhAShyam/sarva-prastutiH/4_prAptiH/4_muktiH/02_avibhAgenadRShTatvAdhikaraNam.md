@@ -18,9 +18,19 @@ title = "०२ अविभागेनदृष्टत्वाधिकर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4\. In non-division; because that is seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 4. Avibhāgena dṛiṣṭatvāt (527)**
+
+Without separation from Him (the released soul enjoys the Brahman), because it is so seen declared in the scriptures.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -45,13 +55,6 @@ title = "०२ अविभागेनदृष्टत्वाधिकर�
 ॥ **अविभागेन दृष्टत्वात्** ॥ ४ ॥  
 अवान्तर-सङ्गतिः स्पष्टा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 4. Avibhāgena dṛiṣṭatvāt (527)**
-
-Without separation from Him (the released soul enjoys the Brahman), because it is so seen declared in the scriptures.
-</details>
 </details>
 
 ## विचारोपयोगी विषयगर्भः संशयः
@@ -66,9 +69,22 @@ Without separation from Him (the released soul enjoys the Brahman), because it i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Is the soul, when it has reached the highest light and freed itself from all bondage, conscious of itself as separate from the highest Self or as non-separate in so far as being a mere 'mode' (prakāra) of that Self?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The doubt here is whether this individual self, who has attained unto the Supreme Light and who is freed from all bondage, enjoys his own self as distinct from the Supreme Self, or as His mode without separation from Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्या यह परमात्म ज्योति संपन्न बंधन विमुक्त जीवात्मा, अपने को परमात्मा से पृथक् अनुभव करता है, अथवा अपने को उसी का प्रकार मानकर अविभक्त समझता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -87,16 +103,6 @@ Is the soul, when it has reached the highest light and freed itself from all bon
 न चेत्, तद्-वचन-विरोधात् पृथग्-भावेनानुभवः;  
 उपपन्नं चेत्, तद्-वचनाविरोधाद् अविभागेनानुभवः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The doubt here is whether this individual self, who has attained unto the Supreme Light and who is freed from all bondage, enjoys his own self as distinct from the Supreme Self, or as His mode without separation from Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्या यह परमात्म ज्योति संपन्न बंधन विमुक्त जीवात्मा, अपने को परमात्मा से पृथक् अनुभव करता है, अथवा अपने को उसी का प्रकार मानकर अविभक्त समझता है?
-</details>
 </details>
 
 ## पूर्वः पक्षः
@@ -109,9 +115,22 @@ The doubt here is whether this individual self, who has attained unto the Suprem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Compare 'He attains all desires together with the all-knowing Brahman' (Taitt. Up. II, 1, 1);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this connection, it may be said that he enjoys (his own self) as distinct (from the Brahman), because from the śruti and the smṛiti it is made out that the released self is associated with the Supreme Being, or has similarity (with Him), or has attributes similar (to His), as in the following and other similar passages:—"He attains, along with the omniscient Brahman, all auspicious qualities" (Taitt. Up. II. 1. 1);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस संशय पर, इस संबंध की श्रुतियाँ सामने आती हैं—"वह ब्रह्म के साथ सभी कामनाओं को प्राप्त करता है"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -129,16 +148,6 @@ Compare 'He attains all desires together with the all-knowing Brahman' (Taitt. U
 साम्य-साधर्म्य-शब्दौ नार्थ-भेद-विवक्षया प्रयुक्तौ, अपि तूदाहृत-श्रुति-स्मृति-वचन-स्थत्वात् प्रयुक्तौ;  
 साम्यस्य पारम्ये सति प्रकार-प्रकारि-भावादि-लक्षण-वैषम्यं बद्धावस्थायाम् एवेति पूर्व-पक्षिणो ऽभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this connection, it may be said that he enjoys (his own self) as distinct (from the Brahman), because from the śruti and the smṛiti it is made out that the released self is associated with the Supreme Being, or has similarity (with Him), or has attributes similar (to His), as in the following and other similar passages:—"He attains, along with the omniscient Brahman, all auspicious qualities" (Taitt. Up. II. 1. 1);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस संशय पर, इस संबंध की श्रुतियाँ सामने आती हैं—"वह ब्रह्म के साथ सभी कामनाओं को प्राप्त करता है"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -151,19 +160,14 @@ In this connection, it may be said that he enjoys (his own self) as distinct (fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'When the seer sees the shining maker, the Lord, the Person who has his source in Brahman; then, possessing perfect knowledge, and shaking off good and evil, free from all passions he reaches the highest equality' (Mu. Up. III, 1, 3);
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **यदा पश्यः पश्यते रुक्म-वर्णं  
-> कर्तारम् ईशं पुरुषं ब्रह्म-योनिम्। तदा विद्वान् पुण्यपापे विधूय  
-> निरञ्जनः परमं साम्यम् उपैति** (मु.३.१.३)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "When the wise seer sees that Person who is bright like gold, and is the creating Lord, and who is the source of the material universe, then that wise man, shaking off merit and demerit and being untainted, attains the highest degree of equality (with Him)" (Muṇḍ. Up. III. 1. 3);
 </details>
@@ -171,6 +175,14 @@ In this connection, it may be said that he enjoys (his own self) as distinct (fr
 <details><summary>ललित-कृष्णः</summary>
 
 अपने कर्त्ता स्वर्णाभ परम पुरुष परमात्मा को देखकर उपासक, पुण्य-पापों को त्याग कर परं निरंजन की समता प्राप्त करता है
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> **यदा पश्यः पश्यते रुक्म-वर्णं  
+> कर्तारम् ईशं पुरुषं ब्रह्म-योनिम्। तदा विद्वान् पुण्यपापे विधूय  
+> निरञ्जनः परमं साम्यम् उपैति** (मु.३.१.३)
 </details>
 </details>
 
@@ -182,18 +194,14 @@ In this connection, it may be said that he enjoys (his own self) as distinct (fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Taking their stand upon this knowledge they, attaining to an equality of attributes with me,
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **इदं ज्ञानम् उपाश्रित्य  
-> मम साधर्म्यम् आगताः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and "Depending upon this knowledge, those who have attained sameness of nature with Myself
 </details>
@@ -201,6 +209,13 @@ and "Depending upon this knowledge, those who have attained sameness of nature w
 <details><summary>ललित-कृष्णः</summary>
 
 "मेरे इस ज्ञान का आश्रय लेकर मेरे साधर्म्य को प्राप्त कर
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> **इदं ज्ञानम् उपाश्रित्य  
+> मम साधर्म्यम् आगताः।
 </details>
 </details>
 
@@ -212,18 +227,14 @@ and "Depending upon this knowledge, those who have attained sameness of nature w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 are neither born at the time of a creation nor are they agitated when a pralaya takes place' (Bha. Gī. XIV, 2).--
 </details>
 
-<details><summary>मूलम्</summary>
-
-सर्गेऽपि नोपजायन्ते  
-प्रलये न व्यथन्ति च** (भ.गी.१४.२)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 are not born at the time of creation and are not hurt at the time of dissolution" (B. G. XIV. 2).
 </details>
@@ -231,6 +242,13 @@ are not born at the time of creation and are not hurt at the time of dissolution
 <details><summary>ललित-कृष्णः</summary>
 
 न सृष्टि में जन्मते हैं न प्रलय में नष्ट होते हैं"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सर्गेऽपि नोपजायन्ते  
+प्रलये न व्यथन्ति च** (भ.गी.१४.२)
 </details>
 </details>
 
@@ -243,9 +261,17 @@ are not born at the time of creation and are not hurt at the time of dissolution
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The former view is the right one. For Scriptural and Smr̥ti texts alike declare that the released soul stands to the highest Self in the relation of fellowship, equality, equality of attributes, and all this implies consciousness of separation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि श्रुति-स्मृतियों से मुक्त जीवात्मा की परमात्मा के साथ समता और साधर्म्यता ज्ञात होती है जिससे पता लगता है कि वह अपने को पृथक अनुभव करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -253,11 +279,6 @@ The former view is the right one. For Scriptural and Smr̥ti texts alike declare
 इत्य्-आदि-श्रुति-स्मृतिभ्यां  
 मुक्तस्य परेण साहित्य-साम्य-साधर्म्यावगमात्  
 पृथग्-भूतम् अनुभवति-
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि श्रुति-स्मृतियों से मुक्त जीवात्मा की परमात्मा के साथ समता और साधर्म्यता ज्ञात होती है जिससे पता लगता है कि वह अपने को पृथक अनुभव करता है।
 </details>
 </details>
 
@@ -271,18 +292,14 @@ The former view is the right one. For Scriptural and Smr̥ti texts alike declare
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this view the Sūtra declares itself 'in non-division.' The released soul is conscious of itself as non-divided from the highest Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्त उच्यते – **अविभागेन** – इति ।  
-परस्माद् ब्रह्मणः स्वात्मानम् अविभागेनानुभवति मुक्तः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated (by way of reply) as follows:—"Without separation..." (Ved. Sūt. IV. 4. 4). The released soul enjoys his own self without separation from the Supreme Brahman.
 </details>
@@ -293,6 +310,13 @@ If it be so arrived at, it is stated (by way of reply) as follows:—"Without se
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्त उच्यते – **अविभागेन** – इति ।  
+परस्माद् ब्रह्मणः स्वात्मानम् अविभागेनानुभवति मुक्तः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -300,14 +324,17 @@ If it be so arrived at, it is stated (by way of reply) as follows:—"Without se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -318,19 +345,15 @@ Why?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 'For this is seen,' i.e. for the soul having reached Brahman and freed itself from the investment of Nescience sees itself in its true nature.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**दृष्टत्वात्** – पर-ब्रह्मोपसम्पत्त्या निवृत्ताविद्या-तिरोधानस्य  
-याथातथ्येन स्वात्मनो दृष्टत्वात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is so seen declared in the scriptures", that is, because it is seen declared in the scriptures that, through attaining the Supreme Brahman, he has the veil of ignorance removed and his own self is then (experienced) as it is in reality.
 </details>
@@ -341,12 +364,27 @@ Why?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**दृष्टत्वात्** – पर-ब्रह्मोपसम्पत्त्या निवृत्ताविद्या-तिरोधानस्य  
+याथातथ्येन स्वात्मनो दृष्टत्वात् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स्वात्मनः स्वरूपं हि
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the essential nature of his own self has been established
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -362,11 +400,6 @@ Why?
 
 **अविभागेने**ति – याथातथ्येन स्वरूपं दृष्टम् अस्तु, ततः किम् इत्य् अत्राह – **स्वात्मनः स्वरूपं ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the essential nature of his own self has been established
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -379,20 +412,14 @@ Indeed, the essential nature of his own self has been established
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is proved by all those texts which exhibit the soul and Brahman in co-ordination--'Thou art that' 'this Self is Brahman'; 'In that all this has its Self; 'All this in truth is Brahman';
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **तत्त्वमसि** (छा.६.८.७)  
-**अयमात्मा ब्रह्म** (बृ.उ.६.४.५)  
-**ऐतदात्म्यमिदं सर्वं** (छां.६.८.७)  
-**सर्वं खल्विदं ब्रह्म** (छा.३-१४-१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 from the declarations of the grammatical equations given in the following and other such passages, "That thou art" (Chhānd. Up. VI. 8. 7), "This self is the Brahman" (Bṛih. Up. IV. 4. 5), "All this has Him for its Self" (Chhānd. Up. VI. 8. 7), and "All this, indeed, is the Brahman" (Ibid. III. 14. 1);
 </details>
@@ -403,6 +430,15 @@ from the declarations of the grammatical equations given in the following and ot
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+> **तत्त्वमसि** (छा.६.८.७)  
+**अयमात्मा ब्रह्म** (बृ.उ.६.४.५)  
+**ऐतदात्म्यमिदं सर्वं** (छां.६.८.७)  
+**सर्वं खल्विदं ब्रह्म** (छा.३-१४-१)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्यादि-सामानाधिकरण्य-निर्देशैः
@@ -410,14 +446,17 @@ from the declarations of the grammatical equations given in the following and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
-
-इत्यादि-सामानाधिकरण्य-निर्देशैः
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि सामानाधिकरण्य निर्देशों से दिखलाई गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्यादि-सामानाधिकरण्य-निर्देशैः
 </details>
 </details>
 
@@ -432,9 +471,22 @@ from the declarations of the grammatical equations given in the following and ot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and by other texts, such as 'He who dwells within the Self, whom the Self does not know, of whom the Self is the body,' &c.;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(and resulting) also from the following and other similar passages: "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, who controls the self from within—He is your Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 22)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"य आत्मनि तिष्ठन्" इत्यादि
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -450,16 +502,6 @@ and by other texts, such as 'He who dwells within the Self, whom the Self does n
 
 स्वरूपैक्य-व्यावृत्त्य्-अर्थम् आह – **य आत्मनी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(and resulting) also from the following and other similar passages: "He who, dwelling in the self, is within the self, whom the self does not know, whose body is the self, who controls the self from within—He is your Internal Ruler and Immortal Self" (Mādh. Bṛih. Up. III. 7. 22)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"य आत्मनि तिष्ठन्" इत्यादि
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,17 +511,14 @@ and by other texts, such as 'He who dwells within the Self, whom the Self does n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and 'He who abides within, the ruler of creatures, he is thy Self;
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **अन्तः प्रविष्टश् शास्ता जनानां सर्वात्मा** (तै.आ.१.३.२१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and "He who has entered within, who is the Ruler of all things that are born and who is the Self of all" (Taitt. Ār. III. 21).
 </details>
@@ -490,6 +529,12 @@ and "He who has entered within, who is the Ruler of all things that are born and
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+> **अन्तः प्रविष्टश् शास्ता जनानां सर्वात्मा** (तै.आ.१.३.२१)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्यादिभिश् च परमात्मात्मकं तच्-छरीरतया तत्-प्रकार-भूतम् इति प्रतिपादितम्;
@@ -497,17 +542,14 @@ and "He who has entered within, who is the Ruler of all things that are born and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this _true nature_ consists herein that the souls have for their inner Self the highest Self while they constitute the body of that Self and hence are _modes_ (prakāra) of it.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्यादिभिश् च परमात्मात्मकं तच्-छरीरतया तत्-प्रकार-भूतम् इति प्रतिपादितम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 as having the Supreme Self as the Self and as being His mode through forming His body;
 </details>
@@ -518,6 +560,12 @@ as having the Supreme Self as the Self and as being His mode through forming His
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इत्यादिभिश् च परमात्मात्मकं तच्-छरीरतया तत्-प्रकार-भूतम् इति प्रतिपादितम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **अवस्थितेर् इति काशकृत्स्नः** (शारी.१.४.२२)
@@ -525,17 +573,14 @@ as having the Supreme Self as the Self and as being His mode through forming His
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as explained by us under Sūtra I, 4, 22.
 </details>
 
-<details><summary>मूलम्</summary>
-
-> **अवस्थितेर् इति काशकृत्स्नः** (शारी.१.४.२२)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 under the aphorism, "Kāśakṛitsna is of opinion (that the words denoting the individual self denote the Supreme Self also) because of the abidance (of the Supreme Self as the Self of the individual self)" (Ved. Sūt. I. 4. 22),
 </details>
@@ -543,6 +588,12 @@ under the aphorism, "Kāśakṛitsna is of opinion (that the words denoting the 
 <details><summary>ललित-कृष्णः</summary>
 
 इसको "अवस्थितेरिति काशकृत्स्नः" सूत्र में निश्चित कर चुके।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> **अवस्थितेर् इति काशकृत्स्नः** (शारी.१.४.२२)
 </details>
 </details>
 
@@ -566,9 +617,22 @@ under the aphorism, "Kāśakṛitsna is of opinion (that the words denoting the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The consciousness of the released soul therefore expresses itself in the following form: 'I am Brahman, without any division.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, without separation (from the Supreme Brahman), he enjoys Him, saying thus: "I am the Brahman".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अतः वह जीवात्मा, अभिन्न रूप से "मैं ब्रह्म हूँ" ऐसा अनुभव करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -579,16 +643,6 @@ The consciousness of the released soul therefore expresses itself in the followi
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अहं ब्रह्मास्मीत्य् एवानुभवती**ति – अहम्-अर्थस्य तत्-पर्यन्तत्वेन तद्-बुद्धि-शब्दयोश् च तत्-पर्यन्तत्वात्तथात्वेनानुभवतीत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, without separation (from the Supreme Brahman), he enjoys Him, saying thus: "I am the Brahman".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अतः वह जीवात्मा, अभिन्न रूप से "मैं ब्रह्म हूँ" ऐसा अनुभव करता है।
 </details>
 </details>
 
@@ -604,9 +658,22 @@ Therefore, without separation (from the Supreme Brahman), he enjoys Him, saying 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where the texts speak of the soul's becoming equal to, or having equal attributes with, Brahman, the meaning is that the nature of the individual soul – which is a mere mode of Brahman – is equal to that of Brahman, i.e. that on putting off its body it becomes equal to Brahman in purity.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the teaching regarding equality and similarity (with the Brahman) is to the effect that the essential nature of the individual self who is himself only a mode of the Brahman is equal to His; hence it establishes that, on giving up the material forms (or bodies) which are known as those of the gods etc., it has that purity which is equal to that of the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीवात्मा के लिए जो समता और साधर्म्य का निर्देश किया गया है, वह ब्रह्म के प्रकारभूत जीवात्मा के स्वरूप का, देवादि रूप को छोड़कर, उसके समान शुद्ध होना सिद्ध करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -615,16 +682,6 @@ Where the texts speak of the soul's becoming equal to, or having equal attribute
 ब्रह्म-प्रकार-भूतस्यैव प्रत्यग्-आत्मनः स्वरूपं  
 तत् समम् इति देवादि-प्राकृत-रूप-प्रहाणेन  
 ब्रह्म-समान-शुद्धिं प्रतिपादयति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the teaching regarding equality and similarity (with the Brahman) is to the effect that the essential nature of the individual self who is himself only a mode of the Brahman is equal to His; hence it establishes that, on giving up the material forms (or bodies) which are known as those of the gods etc., it has that purity which is equal to that of the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीवात्मा के लिए जो समता और साधर्म्य का निर्देश किया गया है, वह ब्रह्म के प्रकारभूत जीवात्मा के स्वरूप का, देवादि रूप को छोड़कर, उसके समान शुद्ध होना सिद्ध करता है।
 </details>
 </details>
 
@@ -636,9 +693,24 @@ Indeed, the teaching regarding equality and similarity (with the Brahman) is to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text declaring that the soul 'attains all its desires together with Brahman' intimates that the soul, together with Brahman of which it is a mode, is conscious of the attributes of Brahman. The different texts are thus in no conflict.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural passage which speaks of (the enjoyment of the individual self in) association (with the Brahman) establishes that the individual self, who is in the above condition, has, together with the Brahman who is the possessor of the (self as His) mode, the enjoyment of His qualities; thus there is nothing contradictory here. (Note 1268)
+
+> **Note 1268:** The teaching regarding the equality and similarity of the released self with the Brahman is to be found in Muṇḍ. Up. (III. 1. 3), B.G. (XIV. 2) etc. The essential nature of the self—which is manifested in final release—is made out from grammatical equations such as Chhānd. Up. (III. 14. 1 and VI. 8. 7). The text which speaks of the released self enjoying His qualities in association with the Brahman is found in Taitt. Up. (II. 1. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव-ब्रह्म के साहचर्य को बतलाने वाली श्रुति तो शुद्ध जीवात्मा का प्रकारी ब्रह्म के साथ उसके गुणानुभवों का प्रतिपादन करती है, इसलिए वह अभिन्नता के विरुद्ध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -658,18 +730,6 @@ The text declaring that the soul 'attains all its desires together with Brahman'
 
 **न कश्चिद् विरोधः** – सह-श्रुतेर् भोग्य-साहित्य-परत्वात् भोग्य-साहित्यस्य ब्रह्म-पर्यन्तत्वे ऽपि सम्भवात् तत्-पर्यन्तत्वेनानुभवे न विरोध इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural passage which speaks of (the enjoyment of the individual self in) association (with the Brahman) establishes that the individual self, who is in the above condition, has, together with the Brahman who is the possessor of the (self as His) mode, the enjoyment of His qualities; thus there is nothing contradictory here. (Note 1268)
-
-> **Note 1268:** The teaching regarding the equality and similarity of the released self with the Brahman is to be found in Muṇḍ. Up. (III. 1. 3), B.G. (XIV. 2) etc. The essential nature of the self—which is manifested in final release—is made out from grammatical equations such as Chhānd. Up. (III. 14. 1 and VI. 8. 7). The text which speaks of the released self enjoying His qualities in association with the Brahman is found in Taitt. Up. (II. 1. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव-ब्रह्म के साहचर्य को बतलाने वाली श्रुति तो शुद्ध जीवात्मा का प्रकारी ब्रह्म के साथ उसके गुणानुभवों का प्रतिपादन करती है, इसलिए वह अभिन्नता के विरुद्ध नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -681,9 +741,22 @@ The scriptural passage which speaks of (the enjoyment of the individual self in)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor, on this view of the soul being non-divided from Brahman in so far as being its mode, is there any difficulty on account of what is said about the soul under Sū. IV, 4, 8; or on account of the doctrines conveyed in II, 1, 22; III, 4, 8.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, through the statement that, owing to (his) being the mode of the Brahman, he is not separate from Him, the following aphorisms, among others, are not contradicted: "Solely through his willing (the truth) (the released self gets what he wants), because of scriptural statements to that effect" (Ved. Sūt. IV. 4. 8) and "(The Brahman) is, however, other (than the individual self) on account of the difference (between them) which is taught (in the scriptures)" (Ibid. II. 1. 22): as also the following and such other aphorisms, "(But) because there is the teaching about some one who is different......" (Ibid. III. 4. 8).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म का प्रकार जीव अभिन्नता प्रतिपादक श्रुतियों में प्रतिपाद्य है, ऐसा "संकल्पादेव तच्छ्रुतेः", "अधिकन्तु भेदनिर्देशात्", "अधिकोपदेशात्" इत्यादि सूत्रों में दिखला चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -750,16 +823,6 @@ Nor, on this view of the soul being non-divided from Brahman in so far as being 
 भोक्तृ-भोग्येश्वराणां विरुद्ध-स्वभावत्वाच् च मुक्तस्य तैरविभागो ऽप्य् अनुपपन्नः ।  
 अतः पूर्व-पक्षाद् विशेष-सिद्धिर् दुरुपपादा ॥ ४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, through the statement that, owing to (his) being the mode of the Brahman, he is not separate from Him, the following aphorisms, among others, are not contradicted: "Solely through his willing (the truth) (the released self gets what he wants), because of scriptural statements to that effect" (Ved. Sūt. IV. 4. 8) and "(The Brahman) is, however, other (than the individual self) on account of the difference (between them) which is taught (in the scriptures)" (Ibid. II. 1. 22): as also the following and such other aphorisms, "(But) because there is the teaching about some one who is different......" (Ibid. III. 4. 8).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म का प्रकार जीव अभिन्नता प्रतिपादक श्रुतियों में प्रतिपाद्य है, ऐसा "संकल्पादेव तच्छ्रुतेः", "अधिकन्तु भेदनिर्देशात्", "अधिकोपदेशात्" इत्यादि सूत्रों में दिखला चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -769,9 +832,12 @@ Indeed, through the statement that, owing to (his) being the mode of the Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'non-division, on account of its being seen.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

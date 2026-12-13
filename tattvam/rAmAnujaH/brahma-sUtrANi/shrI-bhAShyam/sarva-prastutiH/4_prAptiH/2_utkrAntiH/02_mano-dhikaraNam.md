@@ -17,9 +17,26 @@ title = "०२ मनो-धिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3\. That mind in breath, owing to the subsequent clause.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Adhikaraṇa II — Manodhikaraṇa**
+
+**Sūtra 3. Tanmanaḥ prāṇa uttarāt (491)**
+
+That mind (rests) in the prāṇa, because of the subsequent passage.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**२. मनोऽधिकरणः**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,20 +60,6 @@ title = "०२ मनो-धिकरणम्"
 आप्यायन-परत्वे प्राणस्यैव निर्देशात् सम्पत्तिः संयोगः स्यात् ।  
 तच्-छब्दं व्याचष्टे — **सर्वेन्द्रिये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Adhikaraṇa II — Manodhikaraṇa**
-
-**Sūtra 3. Tanmanaḥ prāṇa uttarāt (491)**
-
-That mind (rests) in the prāṇa, because of the subsequent passage.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**२. मनोऽधिकरणः**
-</details>
 </details>
 
 ## सूत्रविवृत्या सिद्धान्तार्थवर्णनम्
@@ -68,9 +71,22 @@ That mind (rests) in the prāṇa, because of the subsequent passage.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That mind, i.e. mind united with all the organs unites itself with breath;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That mind, that is, the mind which is conjoined with all the senses, rests in the prāṇa; that is, it gets conjoined with the prāṇa;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+फिर सभी इन्द्रियों से संसक्त वह मन प्राण में मिल जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -82,16 +98,6 @@ That mind, i.e. mind united with all the organs unites itself with breath;
 
 तत् — सर्वेन्द्रिय-संयुक्तं मनः ... प्राण-शब्देनापां लक्षणा च स्यात् इति ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That mind, that is, the mind which is conjoined with all the senses, rests in the prāṇa; that is, it gets conjoined with the prāṇa;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-फिर सभी इन्द्रियों से संसक्त वह मन प्राण में मिल जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -101,17 +107,14 @@ That mind, that is, the mind which is conjoined with all the senses, rests in th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not merely the function of mind.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न मनोवृत्तिमात्रम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but it is not the mere function of the mind (that so gets into conjunction with the mind).
 </details>
@@ -122,6 +125,12 @@ but it is not the mere function of the mind (that so gets into conjunction with 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न मनोवृत्तिमात्रम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -129,14 +138,17 @@ but it is not the mere function of the mind (that so gets into conjunction with 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -147,17 +159,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This appears from the clause following upon the text quoted above, 'mind (unites itself) with breath.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-उत्तरात् – **मनः प्राणे** (छा.६.८.६) इति वाक्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because of the subsequent passage", namely, "The mind (rests) in the prāṇa" (Chhānd. Up. VI. 8. 6), which says so.
 </details>
@@ -165,6 +174,12 @@ This appears from the clause following upon the text quoted above, 'mind (unites
 <details><summary>ललित-कृष्णः</summary>
 
 "मनः प्राणे" इस उत्तर वाक्य से ज्ञात होता है कि मन ही संसक्त होता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्तरात् – **मनः प्राणे** (छा.६.८.६) इति वाक्यात्।
 </details>
 </details>
 
@@ -177,9 +192,22 @@ This appears from the clause following upon the text quoted above, 'mind (unites
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here, however, a further doubt suggests itself. The text 'Mind is made of earth' declares earth to be the causal substance of mind,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is, however, the additional objection here as follows. From the statement, "Indeed, my dear child, the mind consists of anna (or the element, earth)" (Ibid. VI. 6. 5), it is made out that the mind has anna for its material cause;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर विशेष शंका होती है कि "हे सोम्य! मन अन्नमय है" इस वचन से मन का अन्न प्रकृतित्व ज्ञात होता है;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -190,16 +218,6 @@ Here, however, a further doubt suggests itself. The text 'Mind is made of earth'
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अधिकाशङ्के**त्यादि ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is, however, the additional objection here as follows. From the statement, "Indeed, my dear child, the mind consists of anna (or the element, earth)" (Ibid. VI. 6. 5), it is made out that the mind has anna for its material cause;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर विशेष शंका होती है कि "हे सोम्य! मन अन्नमय है" इस वचन से मन का अन्न प्रकृतित्व ज्ञात होता है;
 </details>
 </details>
 
@@ -212,9 +230,22 @@ There is, however, the additional objection here as follows. From the statement,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the text 'that (viz. water) sent forth earth' declares water to be the causal substance of earth; while the further text 'breath is made of water' shows water to be the causal substance of breath. Considering therefore that in the text 'mind becomes united with breath' the term _breath_ is naturally understood to denote the causal substance of breath, i.e. water, the appropriate sense to be given to the statement that mind is united with water is that mind is completely refunded into its own causal substance – so that the 'being united' would throughout be understood 'as being completely merged.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and from the statement, "They (i.e., the waters) created anna" (Ibid. VI. 2. 4), it is established that anna consists of water; and from the statement, "The prāṇa consists of water" (Ibid. VI. 6. 5), it is made out that the prāṇa has water as its material cause. Therefore, in the statement, "The mind rests in the prāṇa" (Ibid. VI. 8. 6), by the word, 'prāṇa', the water which is the material cause of the prāṇa is pointed out; then through stating the resting of the mind in that (water), the statement relating to (its) association appropriately fits in, in the context, as the absorption of the mind in its own cause thus takes place indirectly.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ता अन्नमसृजन्त" से उनकी अम्मयता सिद्ध होती है। इसी प्रकार "प्राण जलमय है" इस वचन से प्राण का जल प्रकृतित्व ज्ञात होता है। जो मन की प्राण में संलग्नता बतलाई गई, उसमें प्राण शब्द से प्राण प्रकृति रूप जल का निर्देश करके उसमें मन की संलग्नता दिखलाई गई, उससे तो परम्परा से अपने कारण में लय की बात ही संपत्ति द्वारा दिखलाई गई प्रतीत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -233,16 +264,6 @@ and the text 'that (viz. water) sent forth earth' declares water to be the causa
 **परम्परया स्व-कारणे लय** इति —  
 स्व-कारण-पृथिवी-द्वारेणान्नमयस्य मनसः प्राण-शब्द-लक्षितास्व् अप्सु लय इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and from the statement, "They (i.e., the waters) created anna" (Ibid. VI. 2. 4), it is established that anna consists of water; and from the statement, "The prāṇa consists of water" (Ibid. VI. 6. 5), it is made out that the prāṇa has water as its material cause. Therefore, in the statement, "The mind rests in the prāṇa" (Ibid. VI. 8. 6), by the word, 'prāṇa', the water which is the material cause of the prāṇa is pointed out; then through stating the resting of the mind in that (water), the statement relating to (its) association appropriately fits in, in the context, as the absorption of the mind in its own cause thus takes place indirectly.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ता अन्नमसृजन्त" से उनकी अम्मयता सिद्ध होती है। इसी प्रकार "प्राण जलमय है" इस वचन से प्राण का जल प्रकृतित्व ज्ञात होता है। जो मन की प्राण में संलग्नता बतलाई गई, उसमें प्राण शब्द से प्राण प्रकृति रूप जल का निर्देश करके उसमें मन की संलग्नता दिखलाई गई, उससे तो परम्परा से अपने कारण में लय की बात ही संपत्ति द्वारा दिखलाई गई प्रतीत होती है।
-</details>
 </details>
 
 ## अधिकरणतः सिद्धः तत्परिहारः
@@ -254,9 +275,22 @@ and from the statement, "They (i.e., the waters) created anna" (Ibid. VI. 2. 4),
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The reply to this, however, is, that the clauses 'Mind is made of food, breath is made of water,' only mean that mind and breath are nourished and sustained by food and water,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The answer to this objection is given thus: In the statement, "Indeed, my dear child, the mind consists of anna, the prāṇa consists of water" (Ibid. VI. 6. 5), what is stated is that the nourishment of the mind and the prāṇa takes place through anna and water respectively,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समाधान—"हे सौम्य! मन अन्नमय और प्राण जलमय हैं" इत्यादि वाक्य में मन और प्राण का अन्न और जल से संसर्ग बतलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -302,16 +336,6 @@ The reply to this, however, is, that the clauses 'Mind is made of food, breath i
 मनसो ऽहङ्कार-लीनत्वे मुख्य-प्राणात् पृथग् इन्द्रियोत्क्रमणं हि विरुध्यते,  
 तस्माद् विचाराधिकाशङ्के यथा-भाष्यम् एवोपपन्ने ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The answer to this objection is given thus: In the statement, "Indeed, my dear child, the mind consists of anna, the prāṇa consists of water" (Ibid. VI. 6. 5), what is stated is that the nourishment of the mind and the prāṇa takes place through anna and water respectively,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समाधान—"हे सौम्य! मन अन्नमय और प्राण जलमय हैं" इत्यादि वाक्य में मन और प्राण का अन्न और जल से संसर्ग बतलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -322,17 +346,14 @@ The answer to this objection is given thus: In the statement, "Indeed, my dear c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not that food and water are the causal substances of mind and breath. The latter indeed is impossible; for mind consists of ahaṁkāra, and as breath is a modification of ether and other elements,
 </details>
 
-<details><summary>मूलम्</summary>
-
-न तत्प्रकृतित्वम्, आहङ्कारिकत्वान्मनसः, आकाशविकारत्वाच्च प्राणस्य ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and not that they are the material causes of those two (i.e., the mind and the prāṇa); because the mind is a product of the principle of ahaṅkāra, and because also the prāṇa is a modification of the spatial ether.
 </details>
@@ -343,6 +364,12 @@ and not that they are the material causes of those two (i.e., the mind and the p
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न तत्प्रकृतित्वम्, आहङ्कारिकत्वान्मनसः, आकाशविकारत्वाच्च प्राणस्य ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राण-शब्देनापां लक्षणा च स्यात् इति ॥३॥
@@ -350,17 +377,14 @@ and not that they are the material causes of those two (i.e., the mind and the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the word _breath_ may suggest water.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्राणशब्देनापां लक्षणा च स्यात् – इति॥ ३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, (according to the opponents' view), by means of the word, 'prāṇa', 'water' is indicated (only) by way of a secondary significance. (Note 1242)
 
@@ -373,6 +397,12 @@ Moreover, (according to the opponents' view), by means of the word, 'prāṇa', 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्राणशब्देनापां लक्षणा च स्यात् – इति॥ ३॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये मनो ऽधिकरणम् ॥२॥**
@@ -380,9 +410,12 @@ Moreover, (according to the opponents' view), by means of the word, 'prāṇa', 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'mind.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

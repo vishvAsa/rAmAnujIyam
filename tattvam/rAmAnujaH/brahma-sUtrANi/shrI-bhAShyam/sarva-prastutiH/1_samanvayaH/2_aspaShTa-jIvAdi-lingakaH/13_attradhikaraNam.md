@@ -30,9 +30,26 @@ title = "१३ अत्त्रधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the highest Self is not the enjoyer, then in all cases the one perceived as the enjoyer must be the individual soul; with this doubt, the author says—
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA II: ATTRADHIKARAṆA**
+
+If the Supreme Self is no enjoyer, then, in that case, the being who is taught to be the enjoyer must, in all places, be the individual self himself. Under such a supposition, he (the Sūtrakāra, however,) says (thus):—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**२ अधिकरण — अत्ता चराचरग्रहणात् (१।२।९)**
+
+यदि परमात्मा भोक्ता नहीं है तो क्या हर जगह जीवात्मा ही भोक्ता कहा गया है? इस शंका का उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -46,20 +63,6 @@ If the highest Self is not the enjoyer, then in all cases the one perceived as t
 
 अवान्तर-सङ्गतिम् आह - **यदि** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA II: ATTRADHIKARAṆA**
-
-If the Supreme Self is no enjoyer, then, in that case, the being who is taught to be the enjoyer must, in all places, be the individual self himself. Under such a supposition, he (the Sūtrakāra, however,) says (thus):—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**२ अधिकरण — अत्ता चराचरग्रहणात् (१।२।९)**
-
-यदि परमात्मा भोक्ता नहीं है तो क्या हर जगह जीवात्मा ही भोक्ता कहा गया है? इस शंका का उत्तर देते हैं—
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ४१. +++("यस्य ब्रह्म च क्षत्रं च… ओदनः" इत्यत्र ब्रह्म)+++ अत्ता चराचर-ग्रहणात् ॥ १-२-९ ॥
@@ -67,9 +70,19 @@ If the Supreme Self is no enjoyer, then, in that case, the being who is taught t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9. The eater (is the highest Self) on account of there being taken all that is movable and immovable.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Attā charācharagrahaṇāt (41)**
+
+The eater (of the Brāhmaṇa and the Kṣatriya is the Supreme Self), because (the whole of) the movable and immovable (world) is implied (by the expression 'Brāhmaṇa and Kṣatriya').
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -80,13 +93,6 @@ If the Supreme Self is no enjoyer, then, in that case, the being who is taught t
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **अत्ता चराचर-ग्रहणात्** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Attā charācharagrahaṇāt (41)**
-
-The eater (of the Brāhmaṇa and the Kṣatriya is the Supreme Self), because (the whole of) the movable and immovable (world) is implied (by the expression 'Brāhmaṇa and Kṣatriya').
 </details>
 </details>
 
@@ -107,6 +113,8 @@ The eater (of the Brāhmaṇa and the Kṣatriya is the Supreme Self), because (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Kaṭḥavallī (I, 2, 25), 
@@ -115,6 +123,17 @@ We read in the Kaṭḥavallī (I, 2, 25),
 > where he is  
 > to whom the Brahmans and Kshattriyas are but food,  
 > and death itself a condiment?'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Kaṭha-vallī it is declared to the following effect: "He to whom the Brāhmaṇa (i.e., the movable things) and the Kṣatriya (i.e., the immovable things), both constitute the food, and to whom mṛtyu (or Death) happens to be the condiment—who can definitely know how He is?" (Kaṭh. Up. II. 25.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कठोपनिषद् में कहा गया है कि—"धर्मशील ब्राह्मण और धर्मरक्षक क्षत्रिय दोनों जिसके भोज्य बन जाते हैं, सबको मारने वाला काल भी भोज्य का उपसेचन (चटनी) बन जाता है, ऐसे की महिमा को कौन जान सकता है?"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -133,16 +152,6 @@ We read in the Kaṭḥavallī (I, 2, 25),
 
 **कठेत्यादि** - **यत्र स** इति यस्मिन् प्रकारे स्थितः, यत्-प्रकार-विशिष्टः, तं प्रकारं को वेदेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Kaṭha-vallī it is declared to the following effect: "He to whom the Brāhmaṇa (i.e., the movable things) and the Kṣatriya (i.e., the immovable things), both constitute the food, and to whom mṛtyu (or Death) happens to be the condiment—who can definitely know how He is?" (Kaṭh. Up. II. 25.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कठोपनिषद् में कहा गया है कि—"धर्मशील ब्राह्मण और धर्मरक्षक क्षत्रिय दोनों जिसके भोज्य बन जाते हैं, सबको मारने वाला काल भी भोज्य का उपसेचन (चटनी) बन जाता है, ऐसे की महिमा को कौन जान सकता है?"
-</details>
 </details>
 
 ## संशयः
@@ -160,9 +169,24 @@ In the Kaṭha-vallī it is declared to the following effect: "He to whom the Br
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt here arises whether the 'eater', suggested by the words 'food' and 'condiment,' is the individual soul or the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt arises whether the 'eater' suggested by the terms 'food' and 'condiment' is the individual self himself, or is the Supreme Self. (Note 429)
+
+> **Note 429:** Śaṅkara refers to another view that the 'eater' is Agni. Those who argue that the individual self is referred to here take odanaḥ and upasechanam to mean respectively 'an enjoyable object' and 'something which is subordinate'. They look upon the souls embodied in the two sexes as objects of enjoyment to each other. And as the souls are immortal, death is subordinate to them even as the condiment is subordinate to food; indeed death cannot stand in the way of their enjoyment. The Vedāntin interprets the 'eater' here as the 'destroyer', and not as the 'enjoyer'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में भोज्य और उपसेचन का भोक्ता कौन है, जीवात्मा या परमात्मा?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -194,18 +218,6 @@ A doubt here arises whether the 'eater', suggested by the words 'food' and 'cond
 "तं दुर्दर्शम्", "या प्राणेन" इति पर-जीवयोर् दर्शनं किं लक्षणाम् आपादयति, उत न ? इति ।  
 उपक्रमे "येयं प्रेते" इति प्रश्नः किं जीव-विषयः, उत पर-विषयः ? इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt arises whether the 'eater' suggested by the terms 'food' and 'condiment' is the individual self himself, or is the Supreme Self. (Note 429)
-
-> **Note 429:** Śaṅkara refers to another view that the 'eater' is Agni. Those who argue that the individual self is referred to here take odanaḥ and upasechanam to mean respectively 'an enjoyable object' and 'something which is subordinate'. They look upon the souls embodied in the two sexes as objects of enjoyment to each other. And as the souls are immortal, death is subordinate to them even as the condiment is subordinate to food; indeed death cannot stand in the way of their enjoyment. The Vedāntin interprets the 'eater' here as the 'destroyer', and not as the 'enjoyer'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में भोज्य और उपसेचन का भोक्ता कौन है, जीवात्मा या परमात्मा?
-</details>
 </details>
 
 ## जीवः?
@@ -217,9 +229,12 @@ Here the doubt arises whether the 'eater' suggested by the terms 'food' and 'con
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What is the right view?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -233,9 +248,22 @@ What is the right view?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The individual soul, the Pūrvapakshin maintains;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is perhaps thought proper to hold that it is the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कह सकते हैं कि जीवात्मा,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -253,16 +281,6 @@ The individual soul, the Pūrvapakshin maintains;
 "ऋतं पिबन्ताव्" इति वाक्यस्य जीव-परमात्म-परत्वेन ब्रह्म-प्रकरण-विच्छेदाभावाद्  
 इह प्रतिपन्नम् अत्तृत्वं जगद्-उपसंहर्तृत्व-रूपम् एवेत्य् अत्ता परमात्मेति फलितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is perhaps thought proper to hold that it is the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कह सकते हैं कि जीवात्मा,
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः? भोक्तृत्वस्य कर्म-निमित्तत्वात्  
@@ -271,9 +289,22 @@ It is perhaps thought proper to hold that it is the individual self.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for all enjoyment presupposes works, and works belong to the individual soul only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because, to be an enjoyer (of pleasure and pain) is due to the influence of karma, and because also it is appropriate only for the individual self to be under such (an influence).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि कर्म-निमित्तक भोक्तृत्व जीव में ही सम्भव हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -291,16 +322,6 @@ for all enjoyment presupposes works, and works belong to the individual soul onl
 ब्रह्म-क्षत्र-शब्द-वाच्यानां देहिनां स्त्री-पुंसात्मकत्वात् तत्तद्-रूप-जीवानां परस्पर-भोक्तृ-भोग्य-भावः सम्भवति ।  
 जीवानां नित्यत्वाद् एव मृत्यु-वश्यत्वाभावान् मृत्युर् जीवस्य विधेय इत्य् अभिप्रायेण मृत्यूपसेचन-वादो ऽपि सम्भवतीति भावः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because, to be an enjoyer (of pleasure and pain) is due to the influence of karma, and because also it is appropriate only for the individual self to be under such (an influence).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि कर्म-निमित्तक भोक्तृत्व जीव में ही सम्भव हो सकता है।
-</details>
 </details>
 
 ## चराचर-ग्रहणात्
@@ -316,9 +337,22 @@ Because, to be an enjoyer (of pleasure and pain) is due to the influence of karm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this view the Sūtra disposes. The 'eater' can be the highest Self only,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(In answer) to this, it is stated that "the eater (of the Brāhmaṇa and the Kṣatriya) is the Supreme Self, because (the whole of) the movable and immovable (world) is implied (by the expression 'Brāhmaṇa and Kṣatriya')". The 'eater' (here) is the Supreme Self Himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सूत्रकार कहते हैं कि—अत्ता परमात्मा ही हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -330,16 +364,6 @@ Of this view the Sūtra disposes. The 'eater' can be the highest Self only,
 
 राद्धान्तम् आरभते - **अत्रेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(In answer) to this, it is stated that "the eater (of the Brāhmaṇa and the Kṣatriya) is the Supreme Self, because (the whole of) the movable and immovable (world) is implied (by the expression 'Brāhmaṇa and Kṣatriya')". The 'eater' (here) is the Supreme Self Himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सूत्रकार कहते हैं कि—अत्ता परमात्मा ही हैं,
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः ? **चराचरग्रहणात्** –  
@@ -349,9 +373,22 @@ Of this view the Sūtra disposes. The 'eater' can be the highest Self only,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because the taking, i. e. eating, of the whole aggregate of movable and immovable things can be predicated of that Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because (the whole) of the movable and immovable (world) is implied (by the expression 'Brāhmaṇa and Kṣatriya'). Indeed, to be the 'eater' of the whole movable and immovable (world) is possible only to Him.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि इस प्रसंग में चराचर सभी को भोज्य कहा गया है, चराचर जगत् के भोजन करने की क्षमता परमात्मा में ही हो सकती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -362,16 +399,6 @@ because the taking, i. e. eating, of the whole aggregate of movable and immovabl
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **चराचर-ग्रहणाद्** इत्य् एतद् व्याचष्टे - **चराचरस्येति** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because (the whole) of the movable and immovable (world) is implied (by the expression 'Brāhmaṇa and Kṣatriya'). Indeed, to be the 'eater' of the whole movable and immovable (world) is possible only to Him.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि इस प्रसंग में चराचर सभी को भोज्य कहा गया है, चराचर जगत् के भोजन करने की क्षमता परमात्मा में ही हो सकती है।
 </details>
 </details>
 
@@ -384,9 +411,22 @@ Why? Because (the whole) of the movable and immovable (world) is implied (by the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Eating' does not here mean fruition dependent on work, but rather the act of reabsorption of the world on the part of the highest Brahman, i. e. Vishṇu, who is the cause of the origination, subsistence, and final destruction of the universe.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this state of being the enjoyer (possessed by the Supreme Self) is not caused by karma; but on the contrary it means that character of the destroyer which belongs to Viṣṇu, who is the Highest Brahman and is the cause of the creation, preservation and destruction of the world;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ कर्म-निमित्तक भोक्तृत्व की चर्चा नहीं है, अपितु जगत् के जन्म, स्थिति और लय के एकमात्र कारण परब्रह्म विष्णु के संहारक शक्ति-निमित्तक भोक्तृत्व का प्रसंग है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -401,16 +441,6 @@ Why? Because (the whole) of the movable and immovable (world) is implied (by the
 
 कृत्स्न-चराचर-विषयम् अत्तृत्वं जीवस्यानुपपन्नम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this state of being the enjoyer (possessed by the Supreme Self) is not caused by karma; but on the contrary it means that character of the destroyer which belongs to Viṣṇu, who is the Highest Brahman and is the cause of the creation, preservation and destruction of the world;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ कर्म-निमित्तक भोक्तृत्व की चर्चा नहीं है, अपितु जगत् के जन्म, स्थिति और लय के एकमात्र कारण परब्रह्म विष्णु के संहारक शक्ति-निमित्तक भोक्तृत्व का प्रसंग है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > सोऽध्वनः पारम् आप्नोति  
@@ -421,9 +451,22 @@ And this state of being the enjoyer (possessed by the Supreme Self) is not cause
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This appears from the fact that Vishṇu is mentioned in the same section, 'He reaches the end of his journey, and that is the highest place of Vishṇu' (Ka. Up. I, 3, 9).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because, in this very context, it is declared that "he (i.e., the individual self) reaches the other end of the path, and that is the highest seat of Viṣṇu". (Kaṭh. Up. III. 9.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह संसार मार्ग के पार जाकर भगवान् विष्णु के सुप्रसिद्ध परमपद को प्राप्त हो जाता है" इत्यादि वाक्य उक्त तथ्य की ही पुष्टि करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -443,16 +486,6 @@ This appears from the fact that Vishṇu is mentioned in the same section, 'He r
 अत्तृत्वं विष्णु-कर्तृकं चराचर-संहर्तृत्वम् इति कथम् अवगतम् इत्य् अत्र हेतु-द्वयम् आह - **सोऽध्वन** इति ।  
 प्रकरणे परमात्म-वाचि-पद-श्रवणं प्रथमो हेतुः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because, in this very context, it is declared that "he (i.e., the individual self) reaches the other end of the path, and that is the highest seat of Viṣṇu". (Kaṭh. Up. III. 9.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह संसार मार्ग के पार जाकर भगवान् विष्णु के सुप्रसिद्ध परमपद को प्राप्त हो जाता है" इत्यादि वाक्य उक्त तथ्य की ही पुष्टि करते हैं।
-</details>
 </details>
 
 ## उपसेचन-वचनात्
@@ -466,9 +499,22 @@ because, in this very context, it is declared that "he (i.e., the individual sel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover the clause 'to whom death is a condiment' shows that by the Brahmans and Kshattriyas, mentioned in the text, we have to understand the whole universe of moving and non-moving things, viewed as things to be consumed by the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, by the statement—"to whom mṛtyu (or Death) happens to be the condiment," the whole of the movable and immovable world, as suggested by the expression 'Brāhmaṇa and Kṣatriya', is to be understood here as constituting the food that is fit to be eaten.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मृत्युर्यस्योपसेचनम्" तथा "ब्रह्म च क्षत्रं च" इत्यादि वाक्यांश से चराचर सम्पूर्ण जगत् की भोज्यता ज्ञात होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -480,16 +526,6 @@ Moreover the clause 'to whom death is a condiment' shows that by the Brahmans an
 
 द्वितीयं हेतुम् आह - **तथा च मृत्युर्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, by the statement—"to whom mṛtyu (or Death) happens to be the condiment," the whole of the movable and immovable world, as suggested by the expression 'Brāhmaṇa and Kṣatriya', is to be understood here as constituting the food that is fit to be eaten.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मृत्युर्यस्योपसेचनम्" तथा "ब्रह्म च क्षत्रं च" इत्यादि वाक्यांश से चराचर सम्पूर्ण जगत् की भोज्यता ज्ञात होती है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 उपसेचनं हि नाम स्वयम् अद्यमानं सत् अन्यस्यादनहेतुः ।
@@ -497,9 +533,22 @@ Similarly, by the statement—"to whom mṛtyu (or Death) happens to be the cond
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For a condiment is a thing which, while itself being eaten, causes other things to be eaten;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, a condiment is that, which, while it is itself being eaten, helps the eating of other things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वयं स्वतन्त्र भोज्य होने के साथ ही जो अन्य भोज्य पदार्थों का सहायक भोज्य होता है उसे उपसेचन कहते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -524,16 +573,6 @@ For a condiment is a thing which, while itself being eaten, causes other things 
 
 साधारणाकारं विहायावान्तराकारेण गौणार्थो वर्णनीय इति न्यायो ऽत्र व्युत्पादितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, a condiment is that, which, while it is itself being eaten, helps the eating of other things.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वयं स्वतन्त्र भोज्य होने के साथ ही जो अन्य भोज्य पदार्थों का सहायक भोज्य होता है उसे उपसेचन कहते हैं,
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः, उपसेचनत्वेन मृत्योर् अप्य् अद्यमानत्वात्  
@@ -543,9 +582,22 @@ Indeed, a condiment is that, which, while it is itself being eaten, helps the ea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the meaning of the passage, therefore, is that while death itself is consumed, being a condiment as it were, there is at the same time eaten whatever is flavoured or made palatable by death, and that is the entire world of beings in which the Brahmans and Kshattriyas hold the foremost place.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, as forming a condiment, Death also is eaten up; and so it seems clear that what is intended to be mentioned (here) is the eating up of the whole of the movable and immovable world that is flavoured with that (condiment) and is indicated by the expression, 'Brāhmaṇa and Kṣatriya'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपसेचन रूप से जो मृत्यु का वर्णन किया गया है उसका तात्पर्य है कि मृत्युमय ब्राह्मण-क्षत्रिय आदि सारा जगत् उस परमात्मा का भोज्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -560,16 +612,6 @@ the meaning of the passage, therefore, is that while death itself is consumed, b
 
 एवं मृत्यूपसेचनत्व-सामर्थ्यात् ब्रह्म-क्षत्र-शब्दौ कृत्स्न-चराचर-प्रदर्शनार्थाव् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, as forming a condiment, Death also is eaten up; and so it seems clear that what is intended to be mentioned (here) is the eating up of the whole of the movable and immovable world that is flavoured with that (condiment) and is indicated by the expression, 'Brāhmaṇa and Kṣatriya'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपसेचन रूप से जो मृत्यु का वर्णन किया गया है उसका तात्पर्य है कि मृत्युमय ब्राह्मण-क्षत्रिय आदि सारा जगत् उस परमात्मा का भोज्य है।
-</details>
 </details>
 
 ### लयः
@@ -580,9 +622,22 @@ Hence, as forming a condiment, Death also is eaten up; and so it seems clear tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now such eating of course is destruction or reabsorption,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this sort of eating is nothing less than (the world's) destruction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार यहाँ भोजन का अर्थ, संहार के अतिरिक्त, कुछ और नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -594,16 +649,6 @@ Now such eating of course is destruction or reabsorption,
 
 ततो ऽपि किम् इत्य् अत्राह - **ईदृशम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this sort of eating is nothing less than (the world's) destruction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार यहाँ भोजन का अर्थ, संहार के अतिरिक्त, कुछ और नहीं है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मात्, ईदृशं जगद्-उपसंहारित्व-रूपं भोक्तृत्वं  
@@ -612,9 +657,22 @@ And this sort of eating is nothing less than (the world's) destruction.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence such enjoyment – meaning general reabsorption – can belong to the highest Self only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore this kind of being the enjoyer, which is the same as being the destroyer (of the world), belongs only to the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे जगत् की उपसंहारात्मक भोक्तृता परमात्मा की ही निश्चित होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -629,16 +687,6 @@ and hence such enjoyment – meaning general reabsorption – can belong to the 
 कृत्स्न-जगद्-उपसंहर्तृत्व-रूपम् एवेदं भोक्तृत्वम् इति नेदं कर्म-निमित्तम्,  
 अतः परमात्मैवात्तेत्य् अर्थः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore this kind of being the enjoyer, which is the same as being the destroyer (of the world), belongs only to the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे जगत् की उपसंहारात्मक भोक्तृता परमात्मा की ही निश्चित होती है।
-</details>
 </details>
 
 ## प्राकरणिको हेतुः
@@ -650,9 +698,19 @@ Therefore this kind of being the enjoyer, which is the same as being the destroy
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10. And on account of the topic of the whole section.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Prakaraṇāchcha (42)**
+
+Because of the context (here relating to the Brahman) and also (of what has been stated earlier).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -663,13 +721,6 @@ Therefore this kind of being the enjoyer, which is the same as being the destroy
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 प्रकरणाच् च ॥ 1-2-10 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Prakaraṇāchcha (42)**
-
-Because of the context (here relating to the Brahman) and also (of what has been stated earlier).
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -682,9 +733,22 @@ Because of the context (here relating to the Brahman) and also (of what has been
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover the highest Brahman constitutes the topic of the entire section. Cp. 'The wise who knows the Self as great and omnipresent does not grieve' (Ka. Up. I, 2, 22);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the context here relates only to the Highest Brahman. Indeed, it opens the subject-matter thus:—"Knowing Him to be the Self which is great and omnipresent, the wise man does not grieve.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकरण परब्रह्म-सम्बन्धी ही है, जैसा कि—"धीर व्यक्ति इन महान् विभु आत्मा को जानकर शोक नहीं करता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -696,16 +760,6 @@ Moreover the highest Brahman constitutes the topic of the entire section. Cp. 'T
 
 प्रकरणं चेदं परस्यैव ब्रह्मणः ...  
 तत्-प्रसादाद् ऋते तस्य दुरवबोधत्वम् एव पूर्व-प्रस्तुतं प्रत्यभिज्ञायते ॥ 10 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the context here relates only to the Highest Brahman. Indeed, it opens the subject-matter thus:—"Knowing Him to be the Self which is great and omnipresent, the wise man does not grieve.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकरण परब्रह्म-सम्बन्धी ही है, जैसा कि—"धीर व्यक्ति इन महान् विभु आत्मा को जानकर शोक नहीं करता,
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -720,17 +774,14 @@ Moreover, the context here relates only to the Highest Brahman. Indeed, it opens
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'That Self cannot be gained by the Veda, nor by understanding, nor by much learning. He whom the Self chooses, by him the Self can be gained; the Self chooses him as his own' (I, 2, 23).
 </details>
 
-<details><summary>मूलम्</summary>
-
-नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन। यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम् (कठ.१.२.२३) इति हि प्रकृतम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This Self is not reached either by reflection (pravachana, which here means manana) or by steady meditation (medhā or nididhyāsana), or by largely 'hearing' the scriptures. Whomsoever He chooses, by him alone is He reached. To him, this Self reveals His own form." (Kaṭh. Up. II. 22 & 23).
 </details>
@@ -738,6 +789,12 @@ This Self is not reached either by reflection (pravachana, which here means mana
 <details><summary>ललित-कृष्णः</summary>
 
 इन परमात्मा को शास्त्र-ज्ञान, प्रवचन या मेधा से नहीं जाना जा सकता, वे ही जिसे वरण करते हैं, वही उन्हें पा सकता है, वे उसके समक्ष अपना रूप प्रकट कर देते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नायमात्मा प्रवचनेन लभ्यो न मेधया न बहुना श्रुतेन। यमेवैष वृणुते तेन लभ्यस्तस्यैष आत्मा विवृणुते तनूं स्वाम् (कठ.१.२.२३) इति हि प्रकृतम्।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -749,9 +806,22 @@ This Self is not reached either by reflection (pravachana, which here means mana
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Moreover, the clause (forming part of the text under discussion), 'Who knows him (i.e. the being which constitutes the topic of the section) where he is?' clearly shows that we have to recognise here the Self of which it had previously been said that it is hard to know unless it assists us with its grace.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In fact, also by (the interrogation)—"Who can definitely know how He is?" (Kaṭh. Up. II. 25)—we are again reminded only of what was stated before, namely, that without His grace He is not easily knowable.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह कहाँ है उसे कौन जानता है?" इत्यादि वाक्य भी उनकी दुर्बोधता और कृपापेक्षा का ज्ञापन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -793,16 +863,6 @@ Moreover, the clause (forming part of the text under discussion), 'Who knows him
 अत एव हि "क इत्था वेद यत्र सः" इति वचनम्, न पुनः कस् तं वेदेति ;  
 तद् अनेन निरस्तं वेदितव्यम्, प्रश्नानुगुण-प्रतिवचनादर्शनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In fact, also by (the interrogation)—"Who can definitely know how He is?" (Kaṭh. Up. II. 25)—we are again reminded only of what was stated before, namely, that without His grace He is not easily knowable.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह कहाँ है उसे कौन जानता है?" इत्यादि वाक्य भी उनकी दुर्बोधता और कृपापेक्षा का ज्ञापन करते हैं।
-</details>
 </details>
 
 ## आनन्तरिक-ऋत-पान-श्रुत्या जीवत्वशङ्का
@@ -818,11 +878,24 @@ In fact, also by (the interrogation)—"Who can definitely know how He is?" (Ka�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this conclusion a new objection presents itself.--
 
 > Further on in the same Upanishad (I, 3, 1) we meet with the following text:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said again thus:—This person (i.e., the eater above-mentioned), as suggested by the 'food' consisting of the Brāhmaṇa and Kṣatriya, is not the Supreme Self, who is free from all sins;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शंका होती है कि—ब्रह्म-क्षत्र भोज्य रूप से जिस भोक्ता के कहे गए हैं वह निष्पाप परमात्मा नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -861,16 +934,6 @@ To this conclusion a new objection presents itself.--
 ऋत-पानान्वय-वाक्यं तु विच्छिन्नं स्याद् इति शङ्का-परिहारार्थम् **अनन्तरम्** इत्य् उक्तम् ;  
 **महान्तम्** इत्यादि-वाक्यानां व्यवहितत्वाद् विच्छेदो युक्तः, न तु **यस्य ब्रह्म चेत्य्**-आदि-वाक्येनाव्यवहितस्य **ऋतं पिबन्ताव्** इति वाक्यस्येति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said again thus:—This person (i.e., the eater above-mentioned), as suggested by the 'food' consisting of the Brāhmaṇa and Kṣatriya, is not the Supreme Self, who is free from all sins;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शंका होती है कि—ब्रह्म-क्षत्र भोज्य रूप से जिस भोक्ता के कहे गए हैं वह निष्पाप परमात्मा नहीं है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > > ऋतं पिबन्तौ सुकृतस्य लोके  
@@ -883,9 +946,24 @@ It may, however, be said again thus:—This person (i.e., the eater above-mentio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'There are two, drinking their reward in the world of their own works, entered into the cave, dwelling on the highest summit; those who know Brahman call them shade and light, likewise those householders who perform the Triṇāciketa-sacrifice.' Now this text clearly refers to the individual soul which enjoys the reward of its works, together with an associate coupled to it.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because immediately afterwards (in the context) it is only the enjoyer of the fruits of karma, who is associated with a second something, that is mentioned in the passage—"Those who know the Brahman, having worshipped the five fires and performed also the triṇāchiketa rite, (Note 430) declare that there are the two that 'drink in' (i.e., enjoy) the reward of works in the world of good deeds, that have entered into the cave (of the heart), in the transcendentally excellent ether of which they reside, and that are as shadow and sunlight." (Kaṭh. Up. III. 1)
+
+> **Note 430:** According to Śaṅkara, this is thrice kindling the fire called 'Nāchiketa'. Raṅgarāmānuja makes it out to be the recital of three particular sections (or anuvākas) of the Yajur-veda. See also Kullūka on Manu, III. 185.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि—जिस प्रकरण में ओदन-रूप ब्रह्म-क्षत्र का वर्णन है, उसी में आगे "शुभ कर्मों के फलस्वरूप मनुष्य शरीर में, परब्रह्म के उत्तम निवास स्थान बुद्धिरूपी गुहा में छिपे हुए सत्य का पान करने वाले छाया और धूप के समान दो परस्पर भिन्न हैं, ऐसा ब्रह्मवेत्ता ज्ञानी पुरुष कहते हैं, तथा तीन बार नाचिकेत अग्नि का चयन करने वाले पंचाग्नि-सम्पन्न गृहस्थ भी ऐसा ही कहते हैं" इस प्रकार द्वितीय कर्मफल-भोक्ता का वर्णन है;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -897,18 +975,6 @@ It may, however, be said again thus:—This person (i.e., the eater above-mentio
 
 द्वयोः सम-प्राधान्य-शङ्का-परिहारार्थं **सद्वितीयस्येत्य्** उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because immediately afterwards (in the context) it is only the enjoyer of the fruits of karma, who is associated with a second something, that is mentioned in the passage—"Those who know the Brahman, having worshipped the five fires and performed also the triṇāchiketa rite, (Note 430) declare that there are the two that 'drink in' (i.e., enjoy) the reward of works in the world of good deeds, that have entered into the cave (of the heart), in the transcendentally excellent ether of which they reside, and that are as shadow and sunlight." (Kaṭh. Up. III. 1)
-
-> **Note 430:** According to Śaṅkara, this is thrice kindling the fire called 'Nāchiketa'. Raṅgarāmānuja makes it out to be the recital of three particular sections (or anuvākas) of the Yajur-veda. See also Kullūka on Manu, III. 185.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि—जिस प्रकरण में ओदन-रूप ब्रह्म-क्षत्र का वर्णन है, उसी में आगे "शुभ कर्मों के फलस्वरूप मनुष्य शरीर में, परब्रह्म के उत्तम निवास स्थान बुद्धिरूपी गुहा में छिपे हुए सत्य का पान करने वाले छाया और धूप के समान दो परस्पर भिन्न हैं, ऐसा ब्रह्मवेत्ता ज्ञानी पुरुष कहते हैं, तथा तीन बार नाचिकेत अग्नि का चयन करने वाले पंचाग्नि-सम्पन्न गृहस्थ भी ऐसा ही कहते हैं" इस प्रकार द्वितीय कर्मफल-भोक्ता का वर्णन है;
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > द्वितीयः च प्राणः बुद्धिः वा स्यात् ।
@@ -916,17 +982,14 @@ because immediately afterwards (in the context) it is only the enjoyer of the fr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And this associate is either the vital breath, or the organ of knowledge (buddhi).
 </details>
 
-<details><summary>मूलम्</summary>
-
-द्वितीयश्च प्राणो बुद्धिर्वा स्यात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And that second something may be either the prāṇa (i.e., the principal vital air) or the buddhi (i.e., the intellect).
 </details>
@@ -934,6 +997,12 @@ And that second something may be either the prāṇa (i.e., the principal vital 
 <details><summary>ललित-कृष्णः</summary>
 
 द्वितीय प्राण या बुद्धि हो सकते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+द्वितीयश्च प्राणो बुद्धिर्वा स्यात्।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -944,9 +1013,22 @@ And that second something may be either the prāṇa (i.e., the principal vital 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > For the drinking of 'r̥ta' is the enjoyment of the fruit of works, and such enjoyment does not suit the highest Self. The buddhi, or the vital breath, on the other hand, which are instruments of the enjoying embodied soul, may somehow be brought into connexion with the enjoyment of the fruit of works. As the text is thus seen to refer to the embodied soul coupled with some associate, we infer, on the ground of the two texts belonging to one section, that also the 'eater' described in the former text is none other than the individual soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the 'drinking in' of the ṛta is nothing other than the enjoyment of the fruits of karma; and this is not possible and appropriate in relation to the Supreme Self. But the principal vital air and the intellect, which are the instruments of the individual self, who is the enjoyer, are somehow or other (as instruments) capable of being associated with this act of 'drinking in'. Hence it is the individual self himself who is associated with either of them as the second thing that is dealt with (here). Therefore, the context (in which these passages occur) being one and the same, the 'eater' mentioned in the previous passage ought also to be that individual self himself.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऋतपान का अर्थ कर्मफल का भोग ही है, जो कि परमात्मा में सम्भव नहीं है। बुद्धि और प्राण भोक्ता जीव के सहायक उपकरण हैं, प्राण को यदि मुख्य प्राण मानें तो जीव ही द्वितीय स्थानीय होता है और उसे ही भोक्ता कहा गया है। एक ही प्रकरण में जिस प्रसंग की प्रस्तावना की जाती है, उसे ही आगे समर्थन किया जाता है। इसलिए जीव ही भोक्ता हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -986,16 +1068,6 @@ And that second something may be either the prāṇa (i.e., the principal vital 
 
 ततः किम् अत्तुर् जीव-भावस्येत्य् अत्राह - **तद्-एकेति** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the 'drinking in' of the ṛta is nothing other than the enjoyment of the fruits of karma; and this is not possible and appropriate in relation to the Supreme Self. But the principal vital air and the intellect, which are the instruments of the individual self, who is the enjoyer, are somehow or other (as instruments) capable of being associated with this act of 'drinking in'. Hence it is the individual self himself who is associated with either of them as the second thing that is dealt with (here). Therefore, the context (in which these passages occur) being one and the same, the 'eater' mentioned in the previous passage ought also to be that individual self himself.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऋतपान का अर्थ कर्मफल का भोग ही है, जो कि परमात्मा में सम्भव नहीं है। बुद्धि और प्राण भोक्ता जीव के सहायक उपकरण हैं, प्राण को यदि मुख्य प्राण मानें तो जीव ही द्वितीय स्थानीय होता है और उसे ही भोक्ता कहा गया है। एक ही प्रकरण में जिस प्रसंग की प्रस्तावना की जाती है, उसे ही आगे समर्थन किया जाता है। इसलिए जीव ही भोक्ता हो सकता है।
-</details>
 </details>
 
 ### गुहा-प्रवेशतः समाधानम्
@@ -1007,9 +1079,22 @@ Indeed, the 'drinking in' of the ṛta is nothing other than the enjoyment of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this we reply:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To such (a supposition), it is said (in reply):
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस शंका का समाधान करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1021,16 +1106,6 @@ To this we reply:
 
 तत्रोच्यते - गुहां प्रविष्टाव् आत्मानौ हि तद्-दर्शनात् ॥ 1-2-11 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To such (a supposition), it is said (in reply):
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस शंका का समाधान करते हैं—
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > ४३. गुहां प्रविष्टाव् +++(जीव-परम+)+++आत्मानौ हि - +++(प्रकरणेऽस्मिन्)+++
@@ -1039,9 +1114,21 @@ To such (a supposition), it is said (in reply):
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. The 'two entered into the cave' are the two Selfs; on account of this being seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Guhāṁ praviṣṭāvātmānau hi taddarśanāt (43)** (Note 431)
+
+Indeed, the beings that have entered into the cave are the two selves, (viz., the individual self and the Supreme Self); because it is seen (to be so in that context).
+
+> **Note 431:** Śaṅkara and some others begin a new adhikaraṇa here.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1064,15 +1151,6 @@ To such (a supposition), it is said (in reply):
 
 इति परमात्मनो गुहा-प्रवेश-व्यपदेश-प्रसिद्धि-प्राचुर्यात्, बुद्धि-प्राणयोर् अन्यतरस्य तादृश-प्रसिद्ध्य्-अभावाच् चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Guhāṁ praviṣṭāvātmānau hi taddarśanāt (43)** (Note 431)
-
-Indeed, the beings that have entered into the cave are the two selves, (viz., the individual self and the Supreme Self); because it is seen (to be so in that context).
-
-> **Note 431:** Śaṅkara and some others begin a new adhikaraṇa here.
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न प्राण-जीवौ बुद्धि-जीवौ वा  
@@ -1082,9 +1160,22 @@ Indeed, the beings that have entered into the cave are the two selves, (viz., th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The two, entered into the cave and drinking their reward, are neither the embodied soul together with the vital breath, nor the embodied soul together with the buddhi; it is rather the embodied Self and the highest Self which are designated by those terms.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not stated (in the context) that the two, who have 'entered the cave' and are 'drinking in' the fruits of karma, are either the individual self and the principal vital air, or the individual self and the intellect. But, on the contrary, it is unquestionably the individual self and the Supreme Self that are declared to be those (two beings).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त प्रकरण में प्राण-जीव या बुद्धि-जीव की गुहा में बैठने की बात नहीं है अपितु जीव और परमात्मा के प्रवेश की बात है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1104,16 +1195,6 @@ The two, entered into the cave and drinking their reward, are neither the embodi
 
 **जीव-परमात्मानौ हीति** - सूत्रे **हि**-शब्दः सौत्रार्थस्य परम-साध्योपपादकत्व-सूचक इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not stated (in the context) that the two, who have 'entered the cave' and are 'drinking in' the fruits of karma, are either the individual self and the principal vital air, or the individual self and the intellect. But, on the contrary, it is unquestionably the individual self and the Supreme Self that are declared to be those (two beings).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त प्रकरण में प्राण-जीव या बुद्धि-जीव की गुहा में बैठने की बात नहीं है अपितु जीव और परमात्मा के प्रवेश की बात है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः ? तद्-दर्शनात् ।  
@@ -1122,9 +1203,22 @@ It is not stated (in the context) that the two, who have 'entered the cave' and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this is seen, i.e. it is seen that in that section the individual Self and the highest Self only are spoken of as entered into the cave.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because it is seen (to be so in that context)". In the context, it is seen that it is only the individual self and the Supreme Self that are declared to have entered the 'cave'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में जीव और परमात्मा का ही प्रसंग चल रहा है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1143,16 +1237,6 @@ For this is seen, i.e. it is seen that in that section the individual Self and t
 **गुहाहितम्** - हृदय-वर्तिनम् ।  
 **गह्वरेष्ठम्** - आत्मान्तर्यामिणम्, परम-व्योम-निलयं वा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because it is seen (to be so in that context)". In the context, it is seen that it is only the individual self and the Supreme Self that are declared to have entered the 'cave'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में जीव और परमात्मा का ही प्रसंग चल रहा है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 परमात्मनस् तावत् - 
@@ -1168,9 +1252,22 @@ Why? "Because it is seen (to be so in that context)". In the context, it is seen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To the highest Self there refers I, 2, 12, 'The wise who by meditation on his Self recognises the Ancient who is difficult to see, who has entered into the dark, who is hidden in the cave, who dwells in the abyss, as God, he indeed leaves joy and sorrow far behind.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to the Supreme Self, it is in fact (taught) thus:—"By means of that self-knowledge, which is derived from yogic self-concentration, the wise man comes to know that God, who is difficult to be seen and is hidden, who has entered into all beings and is placed within the 'cave' (of the heart), and who exists in the inmost recesses (of all beings as the Internal Controller of their souls) and is ancient; and then he gives up pleasure and pain." (Kaṭh. Up. II. 12).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रसंग के पूर्वभाग में परमात्मा का वर्णन जैसे—"जो योगमाया के पर्दे में छिपा हुआ, सर्वव्यापी, सबकी हृदय-गुहा में स्थित, संसार रूप गहन वन में रहने वाले, सनातन, कठिनता से देखे जाने वाले परमात्मा देव को शुद्ध बुद्धियुक्त साधक, अध्यात्मयोग की प्राप्ति द्वारा समझकर हर्ष-शोक को छोड़ देते हैं।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1181,16 +1278,6 @@ To the highest Self there refers I, 2, 12, 'The wise who by meditation on his Se
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अध्यात्म-योगाधिगमेनेति** परोपासनस्य जीवोपासनम् अङ्गत्वेन विधीयते, जीव-परयोर् उभयोर् अपि प्रकरण-प्रतिपाद्यमानत्वात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to the Supreme Self, it is in fact (taught) thus:—"By means of that self-knowledge, which is derived from yogic self-concentration, the wise man comes to know that God, who is difficult to be seen and is hidden, who has entered into all beings and is placed within the 'cave' (of the heart), and who exists in the inmost recesses (of all beings as the Internal Controller of their souls) and is ancient; and then he gives up pleasure and pain." (Kaṭh. Up. II. 12).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रसंग के पूर्वभाग में परमात्मा का वर्णन जैसे—"जो योगमाया के पर्दे में छिपा हुआ, सर्वव्यापी, सबकी हृदय-गुहा में स्थित, संसार रूप गहन वन में रहने वाले, सनातन, कठिनता से देखे जाने वाले परमात्मा देव को शुद्ध बुद्धियुक्त साधक, अध्यात्मयोग की प्राप्ति द्वारा समझकर हर्ष-शोक को छोड़ देते हैं।"
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1206,9 +1293,22 @@ In regard to the Supreme Self, it is in fact (taught) thus:—"By means of that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And to the individual soul there refers I, 4, 7, 'Who is together with the vital breath, who is Aditi, who is made of the deities, who entering into the cave abides therein, who was born variously through the elements.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In regard to the individual self also (it is) thus (taught in the context):—"That is aditi, which is with the prāṇa (or the principal vital air) and is full of the 'deities' (or the senses), and which, having entered the 'cave', abides therein, and which, in association with the elements, is again born in various ways." (Kaṭh. Up. IV. 7.)
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकरण के उत्तर भाग में जीव का वर्णन जैसे—"जो देवतामयी अदिति प्राणों के सहित उत्पन्न होती है या जो प्राणियों के सहित उत्पन्न होती है, हृदयरूपी गुहा में प्रवेश करके वही रहती है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1226,16 +1326,6 @@ And to the individual soul there refers I, 4, 7, 'Who is together with the vital
 
 **जीवस्यापीति** - गुहा-प्रवेश-व्यपदेशो दृश्यत इत्य् अन्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In regard to the individual self also (it is) thus (taught in the context):—"That is aditi, which is with the prāṇa (or the principal vital air) and is full of the 'deities' (or the senses), and which, having entered the 'cave', abides therein, and which, in association with the elements, is again born in various ways." (Kaṭh. Up. IV. 7.)
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकरण के उत्तर भाग में जीव का वर्णन जैसे—"जो देवतामयी अदिति प्राणों के सहित उत्पन्न होती है या जो प्राणियों के सहित उत्पन्न होती है, हृदयरूपी गुहा में प्रवेश करके वही रहती है।"
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्मफलान्य् अत्तीति "अदितिर्" जीव उच्यते ।+++(4)+++
@@ -1243,9 +1333,22 @@ In regard to the individual self also (it is) thus (taught in the context):—"T
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Aditi here means the individual soul which enjoys (atti) the fruits of its works;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Aditi' means 'that which eats the fruits of karma', and that is the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि में अदिति का तात्पर्य है, कर्मफलों को भोगने वाली; इस व्याख्या के अनुसार अदिति शब्द जीववाची ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1259,16 +1362,6 @@ Aditi here means the individual soul which enjoys (atti) the fruits of its works
 रूढार्थस्य गुहा-प्रवेशासम्भवाद् योग-परिग्रह इति भावः ।  
 कर्म-फल-शब्देन ऋत-शब्दार्थो ऽपि दर्शितो भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Aditi' means 'that which eats the fruits of karma', and that is the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि में अदिति का तात्पर्य है, कर्मफलों को भोगने वाली; इस व्याख्या के अनुसार अदिति शब्द जीववाची ही है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्राणेन सम्भवति – प्राणेन सह वर्तते ।
@@ -1276,17 +1369,14 @@ Aditi here means the individual soul which enjoys (atti) the fruits of its works
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which is associated with the vital breath;
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्राणेन सम्भवति – प्राणेन सह वर्तते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Is with the prāṇa' means 'exists in association with the prāṇa'.
 </details>
@@ -1295,6 +1385,12 @@ which is associated with the vital breath;
 
 "प्राणेन सम्भवति" का तात्पर्य है, प्राण के साथ व्यवहार करना।
 </details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राणेन सम्भवति – प्राणेन सह वर्तते।
+</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 देवतामयी - इन्द्रियाधीन-भोगा ।
@@ -1302,17 +1398,14 @@ which is associated with the vital breath;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which is made of the deities, i.e. whose enjoyment is dependent on the different sense-organs;
 </details>
 
-<details><summary>मूलम्</summary>
-
-देवतामयी- इन्द्रियाधीनभोगा।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'And is full of the deities' means 'has all its enjoyment dependent upon the senses'.
 </details>
@@ -1321,6 +1414,12 @@ which is made of the deities, i.e. whose enjoyment is dependent on the different
 
 "देवतामयी" का तात्पर्य है—इन्द्रियाधीन भोग।
 </details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+देवतामयी- इन्द्रियाधीनभोगा।
+</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 गुहां प्रविश्य तिष्ठन्ती – हृदय-पुण्डरीकोदर-वर्तिनी । +++(5)+++
@@ -1328,17 +1427,14 @@ which is made of the deities, i.e. whose enjoyment is dependent on the different
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which abides in the hollow of the heart;
 </details>
 
-<details><summary>मूलम्</summary>
-
-गुहां प्रविश्य तिष्ठन्ती – हृदयपुण्डरीकोदरवर्तिनी।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Having entered the cave, abides therein' means 'exists within the interior of the lotus of the heart'.
 </details>
@@ -1346,6 +1442,12 @@ which abides in the hollow of the heart;
 <details><summary>ललित-कृष्णः</summary>
 
 "गुहां प्रविश्य तिष्ठन्ती" का अर्थ है हृदयकमल के अन्दर रहने वाली।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+गुहां प्रविश्य तिष्ठन्ती – हृदयपुण्डरीकोदरवर्तिनी।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1357,17 +1459,14 @@ which abides in the hollow of the heart;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and which, being connected with the elementary substances, earth, and so on, is born in various forms – human, divine, &c.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-भूतेभिर्व्यजायत – पृथिव्यादिभिर्भूतैस्सहिता देवादिरूपेण विविधा जायते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'In association with the elements, (he) is born in various ways' means that in association with the gross elements such as the earth, etc., he (i.e., the individual self) is born in various ways in the form of gods, etc.
 </details>
@@ -1375,6 +1474,12 @@ and which, being connected with the elementary substances, earth, and so on, is 
 <details><summary>ललित-कृष्णः</summary>
 
 "भूतेभिर्व्यजायत" का अर्थ है—पृथ्वी आदि भूतों के साथ देवादि अनेक आकृतियों को धारण करने वाली।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूतेभिर्व्यजायत – पृथिव्यादिभिर्भूतैस्सहिता देवादिरूपेण विविधा जायते।
 </details>
 </details>
 
@@ -1388,9 +1493,24 @@ and which, being connected with the elementary substances, earth, and so on, is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the text speaks of the two Selfs as drinking their reward (while actually the individual soul only does so) is to be understood in the same way as the phrase 'there go the umbrella-bearers' (one of whom only carries the umbrella).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This being the case, the teaching that 'the two drink in the ṛta (or the fruits of karma)' has to be understood (figuratively), as in the instance—"Those with the umbrellas are moving on." (Note 432)
+
+> **Note 432:** This illustration is intended to show that a whole collection of men may be pointed out by means of a prominent attribute belonging only to some few of the members thereof. In a collection of men, only some may carry umbrellas; and to a man at a distance that collection of men may be pointed out as a collection of men with umbrellas. Similarly, both the individual self and the Supreme Self forming a group are said to drink in, that is, to enjoy the fruits of karma, although the character of drinking in the fruits of karma belongs only to the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "ऋतं पिबन्तौ" का अर्थ "छत्रिणो गच्छन्ति" की तरह जानना चाहिए [जैसे कि छाता लगाकर जाते हुए झुण्ड को देखकर कहा जाता है कि छाते वाले जा रहे हैं, वस्तुतः छाता एक ही के सर पर होता है पर प्रयोग सभी के लिए होता है, वैसे ही गुहा में जीवात्मा-परमात्मा दोनों हैं, जीवात्मा ही केवल ऋतपान करता है, परन्तु प्रयोग दोनों के लिए किया गया है]
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1402,18 +1522,6 @@ That the text speaks of the two Selfs as drinking their reward (while actually t
 
 प्रकरण-विच्छेदक-लिङ्गासिद्धिम् आह - **एवं च** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This being the case, the teaching that 'the two drink in the ṛta (or the fruits of karma)' has to be understood (figuratively), as in the instance—"Those with the umbrellas are moving on." (Note 432)
-
-> **Note 432:** This illustration is intended to show that a whole collection of men may be pointed out by means of a prominent attribute belonging only to some few of the members thereof. In a collection of men, only some may carry umbrellas; and to a man at a distance that collection of men may be pointed out as a collection of men with umbrellas. Similarly, both the individual self and the Supreme Self forming a group are said to drink in, that is, to enjoy the fruits of karma, although the character of drinking in the fruits of karma belongs only to the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "ऋतं पिबन्तौ" का अर्थ "छत्रिणो गच्छन्ति" की तरह जानना चाहिए [जैसे कि छाता लगाकर जाते हुए झुण्ड को देखकर कहा जाता है कि छाते वाले जा रहे हैं, वस्तुतः छाता एक ही के सर पर होता है पर प्रयोग सभी के लिए होता है, वैसे ही गुहा में जीवात्मा-परमात्मा दोनों हैं, जीवात्मा ही केवल ऋतपान करता है, परन्तु प्रयोग दोनों के लिए किया गया है]
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यद्वा – प्रयोज्य-प्रयोजक-रूपेण पाने  
@@ -1422,9 +1530,24 @@ This being the case, the teaching that 'the two drink in the ṛta (or the fruit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Or else we may account for this on the ground that both are agents with regard to the drinking, in so far as the 'drinking' individual soul is caused to drink by the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Or the agency in the act of drinking in is appropriate in relation to both the individual self and the Supreme Self, as (respectively) constituting the thing that is controlled and the controller thereof (in relation to that act). (Note 433)
+
+> **Note 433:** This explanation of the individual self being caused to drink the fruits of karma by the Supreme Self as the ordainer of karma-phala, seems to be preferred by Rāmānuja.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा प्रयोजक परमात्मा और प्रयोज्य जीवात्मा है, ऐसा मान कर ही दोनों को भोक्ता कहा गया है [अर्थात् परमात्मा की प्रेरणा से ही जीवात्मा भोग करता है, इसलिए दोनों को ही भोक्ता कह दिया गया]।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1450,18 +1573,6 @@ Or else we may account for this on the ground that both are agents with regard t
 एवं निर्वाह-द्वयेनापि प्रकरण-विच्छेदक-लिङ्गत्वेन पराभिमतस्य ऋत-पानान्वयस्य अन्यथा-सिद्धिर् उक्ता भवति ।  
 गत्य्-अभावे यद् अमुख्यम्, तत्र द्वयोः प्रतिपन्नयोः प्रकरणानुगुणस्य ग्राह्यत्वं, स-जातीययोर् एव द्विवचन-निर्देशार्हत्वं चेति न्याय-द्वय-मात्रं शिक्षितम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Or the agency in the act of drinking in is appropriate in relation to both the individual self and the Supreme Self, as (respectively) constituting the thing that is controlled and the controller thereof (in relation to that act). (Note 433)
-
-> **Note 433:** This explanation of the individual self being caused to drink the fruits of karma by the Supreme Self as the ordainer of karma-phala, seems to be preferred by Rāmānuja.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथवा प्रयोजक परमात्मा और प्रयोज्य जीवात्मा है, ऐसा मान कर ही दोनों को भोक्ता कहा गया है [अर्थात् परमात्मा की प्रेरणा से ही जीवात्मा भोग करता है, इसलिए दोनों को ही भोक्ता कह दिया गया]।
-</details>
 </details>
 
 ### प्राप्तृ-प्राप्यत्वे
@@ -1473,9 +1584,19 @@ Or the agency in the act of drinking in is appropriate in relation to both the i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 12. And on account of distinctive qualities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Viśeṣaṇāchcha (44)**
+
+Because also of the characteristic attributes (of both the individual self and the Supreme Self being mentioned in the context).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1491,13 +1612,6 @@ Or the agency in the act of drinking in is appropriate in relation to both the i
 छायातपौ इत्य् अज्ञत्व-सर्वज्ञत्वाभ्यां ताव् एव विशिष्य व्यपदिश्येते ॥ (244-245)  
 **विशेषणाच् च** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Viśeṣaṇāchcha (44)**
-
-Because also of the characteristic attributes (of both the individual self and the Supreme Self being mentioned in the context).
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अस्मिन् प्रकरणे जीव-परमात्मानाव् एव  
@@ -1507,9 +1621,22 @@ Because also of the characteristic attributes (of both the individual self and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Everywhere in that section we meet with statements of distinctive attributes of the two Selfs, the highest Self being represented as the object of meditation and attainment, and the individual Self as the meditating and attaining subject.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the context (under reference), everywhere it is only the individual self and the Supreme Self that are (respectively) stated to be associated with the characteristic of the worshipper and of the object worshipped, of the attainer and of the thing attained.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में जीवात्मा और परमात्मा का उपास्य-उपासक तथा प्राप्य-प्रापक विशिष्ट रूप से सर्वत्र प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1523,16 +1650,6 @@ Everywhere in that section we meet with statements of distinctive attributes of 
 
 तत्तद्-वाक्योदित-विशेषणान्तराणि च प्राप्यत्व-प्राप्तृत्वोपास्यत्वोपासकत्वान्तर्भूतानीत्य् अभिप्रायेण **उपास्यत्वोपासकत्व-प्राप्यत्व-प्राप्तृत्व-विशिष्टाव्** इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the context (under reference), everywhere it is only the individual self and the Supreme Self that are (respectively) stated to be associated with the characteristic of the worshipper and of the object worshipped, of the attainer and of the thing attained.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में जीवात्मा और परमात्मा का उपास्य-उपासक तथा प्राप्य-प्रापक विशिष्ट रूप से सर्वत्र प्रतिपादन किया गया है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा हि –  
@@ -1545,9 +1662,22 @@ In the context (under reference), everywhere it is only the individual self and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The passage 'When he has known and understood that which is born from Brahman, the intelligent, to be divine and venerable, then he obtains everlasting peace' (I, 1, 17) refers to the meditating individual soul which recognises itself as being of the nature of Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage—"After knowing the brahmajajña (or the individual self) to be divine and venerable, and after (also) realising (his true nature), then he attains this everlasting peace" (Kaṭh. Up. I. 17)—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि "ब्रह्मोपासकों से स्तवनीय परमात्मा को जानकर निष्कामभाव से उपासना करने वाला अत्यन्त शान्ति प्राप्त करता है" इस श्रुति से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1559,16 +1689,6 @@ The passage 'When he has known and understood that which is born from Brahman, t
 
 **"ब्रह्म-ज-ज्ञम्"** इत्य् उपासकं वदति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage—"After knowing the brahmajajña (or the individual self) to be divine and venerable, and after (also) realising (his true nature), then he attains this everlasting peace" (Kaṭh. Up. I. 17)—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि "ब्रह्मोपासकों से स्तवनीय परमात्मा को जानकर निष्कामभाव से उपासना करने वाला अत्यन्त शान्ति प्राप्त करता है" इस श्रुति से ज्ञात होता है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्म-ज-ज्ञो – जीवः,  
@@ -1577,17 +1697,14 @@ In the passage—"After knowing the brahmajajña (or the individual self) to be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Born of Brahman and knowing' refers to the individual soul, because it originates from Brahman and is a knowing subject.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्मजज्ञो – जीवः, ब्रह्मणो जातत्वात् ज्ञत्वाच्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the word 'brahmajajña' (lit. the Brahman-born knower) means the individual self, because he is born out of the Brahman and is also intelligent.
 </details>
@@ -1595,6 +1712,12 @@ the word 'brahmajajña' (lit. the Brahman-born knower) means the individual self
 <details><summary>ललित-कृष्णः</summary>
 
 ब्रह्मजज्ञ का अर्थ है जीव, ब्रह्म से उत्पन्न होने अथवा ब्रह्म को जानने से ब्रह्मजज्ञ है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्मजज्ञो – जीवः, ब्रह्मणो जातत्वात् ज्ञत्वाच्च।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1606,17 +1729,14 @@ the word 'brahmajajña' (lit. the Brahman-born knower) means the individual self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Having known that adorable god' means having understood the meditating soul as having Brahman for its Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तं देवमीड्यं विदित्वा जीवात्मानमुपासकं ब्रह्मात्मकत्वेनावगम्येत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here, 'after knowing him to be divine and venerable' means 'after knowing the individual self, who is the worshipper, to possess the Brahman for his self'.
 </details>
@@ -1624,6 +1744,12 @@ Here, 'after knowing him to be divine and venerable' means 'after knowing the in
 <details><summary>ललित-कृष्णः</summary>
 
 स्तवनीय उस देव को जानकर का तात्पर्य है जीवात्मा उपासक भाव से ब्रह्म-स्वरूप को जानकर।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तं देवमीड्यं विदित्वा जीवात्मानमुपासकं ब्रह्मात्मकत्वेनावगम्येत्यर्थः।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1640,9 +1766,24 @@ Here, 'after knowing him to be divine and venerable' means 'after knowing the in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the other hand, I, 3, 2, 'That which is a bridge for sacrificers. the highest imperishable Brahman for those who wish to cross over to the fearless shore, the Nāciketa, may we be able to know that,' refers to the highest Self as the object of meditation;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage—"May we be enabled to worship that Highest Brahman, who is a bank for sacrificers (to pass over), (Note 434) who is indestructible, who is the fearless other shore to those who desire to cross (the ocean of saṁsāra), and who is (capable of being attained through the fire-sacrifice known as) the nāchiketa" (Kaṭh. Up. III. 2)—
+
+> **Note 434:** Raṅgarāmānuja interprets 'bank' as 'support', adding that God supports the sacrificers by giving them the fruits of sacrifices.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा—"जो उपासकों के लिए सेतु के समान (विभिन्न प्रकार के फलदाता) हैं और जो भवसागर से पार होने के इच्छुकों को अभय देने वाले हैं उन नाचिकेत कर्मलभ्य अक्षर ब्रह्म को हम जानने में समर्थ हो सकते हैं।" इस वाक्य में परमात्मा को उपास्य बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1659,18 +1800,6 @@ On the other hand, I, 3, 2, 'That which is a bridge for sacrificers. the highest
 
 **शकेमहि** - उपासितुं प्राप्तुम् इति शेषः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage—"May we be enabled to worship that Highest Brahman, who is a bank for sacrificers (to pass over), (Note 434) who is indestructible, who is the fearless other shore to those who desire to cross (the ocean of saṁsāra), and who is (capable of being attained through the fire-sacrifice known as) the nāchiketa" (Kaṭh. Up. III. 2)—
-
-> **Note 434:** Raṅgarāmānuja interprets 'bank' as 'support', adding that God supports the sacrificers by giving them the fruits of sacrifices.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा—"जो उपासकों के लिए सेतु के समान (विभिन्न प्रकार के फलदाता) हैं और जो भवसागर से पार होने के इच्छुकों को अभय देने वाले हैं उन नाचिकेत कर्मलभ्य अक्षर ब्रह्म को हम जानने में समर्थ हो सकते हैं।" इस वाक्य में परमात्मा को उपास्य बतलाया गया है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाचिकेतम् – नाचिकेतस्य कर्मणः प्राप्यम् इत्य् अर्थः ।
@@ -1678,17 +1807,14 @@ In the passage—"May we be enabled to worship that Highest Brahman, who is a ba
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Nāciketa' here meaning that which is to be reached through the Nāciketa-rite.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नाचिकेतम् – नाचिकेतस्य कर्मणः प्राप्यमित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'nāchiketa' means 'that which is attainable by means of the rite known as the nāchiketa'.
 </details>
@@ -1696,6 +1822,12 @@ In the passage—"May we be enabled to worship that Highest Brahman, who is a ba
 <details><summary>ललित-कृष्णः</summary>
 
 नाचिकेत का तात्पर्य है नाचिकेत कर्म के फलस्वरूप प्राप्त।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाचिकेतम् – नाचिकेतस्य कर्मणः प्राप्यमित्यर्थः।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1707,9 +1839,22 @@ In the passage—"May we be enabled to worship that Highest Brahman, who is a ba
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Again, the passage 'Know the Self to be sitting in the chariot and the body to be the chariot' (I, 3, 3) refers to the meditating individual soul;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage beginning with—"Know the individual self to be the rider in the chariot, and the body itself to be the chariot" (Kaṭh. Up. III. 3)—the individual self, who is the worshipper, is mentioned.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आत्मा को रथी तथा शरीर को रथ जानो" इत्यादि में जीव को उपासक बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1720,16 +1865,6 @@ Again, the passage 'Know the Self to be sitting in the chariot and the body to b
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **आत्मानं रथिनम्** इत्यादि - शरीराद्य्-उपासन-परिकर-सहितो जीव उच्यत इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage beginning with—"Know the individual self to be the rider in the chariot, and the body itself to be the chariot" (Kaṭh. Up. III. 3)—the individual self, who is the worshipper, is mentioned.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आत्मा को रथी तथा शरीर को रथ जानो" इत्यादि में जीव को उपासक बतलाया गया है।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1746,17 +1881,14 @@ In the passage beginning with—"Know the individual self to be the rider in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the verse, I, 3, 9, 'But he who has understanding for his charioteer, and holds the reins of the mind, he reaches the end of his journey, and that is the highest place of Vishṇu.' refers to the embodied and the highest Selfs as that which attains and that which is to be attained.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा विज्ञानसारथिर्यस्तु मनःप्रग्रहवाननरः। सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् (कठ.१.३.९) इति प्राप्यप्राप्तारावभिधीयेते जीवपरमात्मानौ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly in the passage—"But that person who has understanding for his charioteer and the mind (or the internal organ of attention) for the reins, he reaches the other end of the path; and that is the highest seat of Viṣṇu" (Kaṭh. Up. III. 9)—the individual self and the Supreme Self are (respectively) mentioned to be the attainer and the object of attainment.
 </details>
@@ -1765,6 +1897,12 @@ Similarly in the passage—"But that person who has understanding for his chario
 
 तथा—"विज्ञान (बुद्धि) जिसका सारथी, तथा मन जिसकी लगाम है ऐसा मनुष्य विष्णु के परमपद मार्ग को सरलता से प्राप्त कर लेता है।" इत्यादि में जीवात्मा-परमात्मा को प्राप्य-प्रापक रूप से बतलाया गया है।
 </details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा विज्ञानसारथिर्यस्तु मनःप्रग्रहवाननरः। सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम् (कठ.१.३.९) इति प्राप्यप्राप्तारावभिधीयेते जीवपरमात्मानौ।
+</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इहापि "छायातपौ" (कठ.१.३.१) इत्य् अज्ञत्व-सर्वज्ञत्वाभ्यां ताव् एव विशिष्य व्यपदिश्येते ॥
@@ -1772,9 +1910,22 @@ Similarly in the passage—"But that person who has understanding for his chario
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in the text under discussion also (I, 3, 1), the two Selfs are distinctly designated as light and shade, the one being all-knowing, the other devoid of knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(In the passage) also (under discussion) here—(Kaṭh. Up. III. 1)—by means of the expression 'shadow and sunlight' only those two things (viz., the individual self and the Supreme Self) are declared to be (respectively) characterised by the attributes of ignorance and omniscience.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकार "छायातपौ" इत्यादि में अनभिज्ञ जीवात्मा तथा सर्वज्ञ परमात्मा का विशिष्ट उल्लेख है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1794,16 +1945,6 @@ And in the text under discussion also (I, 3, 1), the two Selfs are distinctly de
 **अज्ञत्व-सर्वज्ञत्वाभ्याम्** इत्य् अनेन "ज्ञाज्ञौ द्वौ" इति वाक्यं स्मारितम् ।  
 उदाहृत-वाक्यैकार्थ्याच् छायातप-शब्दयोर् अप्य् अयम् एवार्थः ।  
 **"विशेषणाच् च"** इति सूत्रे छायातपत्व-रूप-विशेषणम् अपि विवक्षितम् इति भावः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(In the passage) also (under discussion) here—(Kaṭh. Up. III. 1)—by means of the expression 'shadow and sunlight' only those two things (viz., the individual self and the Supreme Self) are declared to be (respectively) characterised by the attributes of ignorance and omniscience.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकार "छायातपौ" इत्यादि में अनभिज्ञ जीवात्मा तथा सर्वज्ञ परमात्मा का विशिष्ट उल्लेख है।
 </details>
 </details>
 
@@ -1828,9 +1969,22 @@ And in the text under discussion also (I, 3, 1), the two Selfs are distinctly de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, a new objection is raised, the initial passage, I, 1, 20, 'That doubt which there is when a man is dead – some saying, he is; others, he is not,' clearly asks a question as to the true nature of the individual soul, and we hence conclude that that soul forms the topic of the whole chapter.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said here that the passage—"After a man departs from this world, there is this doubt: some say that he is, while others say that he is not" (Kaṭh. Up. I. 20)—opens with a question regarding the real nature of the individual self, and that in consequence the whole of this context has to be made out to refer to the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संशय होता है कि—"मृत्यु के बाद कुछों के मत में जीव का अस्तित्व रहता है और कुछों के मत में उसका अस्तित्व शरीर के साथ ही समाप्त हो जाता है" इस वाक्य को पढ़ने से ज्ञात होता है कि—"सर्वमिदम्" इत्यादि प्रकरण जीवात्मा का ही विवेचन करता है। जीव-स्वरूप के यथार्थ निरूपण के लिए ही उक्त प्रश्न का उपक्रम किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1852,16 +2006,6 @@ But, a new objection is raised, the initial passage, I, 1, 20, 'That doubt which
 उत्तरत्र "त्रयाणाम् एव चैवम्" इत्यादि-सूत्रेण वक्ष्यमाणत्वे ऽपि चोद्यस्य बुद्धिस्थत्वात् सुग्रहत्वाय तत्-पूर्वकं परिहारम् आह - **अथ स्याद्** इति ।  
 अस्मिन् प्रकरणे जीव-परमात्मनोर् विशेष्यत्वम् अयुक्तम्, उपक्रमस्य जीव-परत्वाद् इत्य् आह - **येयम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said here that the passage—"After a man departs from this world, there is this doubt: some say that he is, while others say that he is not" (Kaṭh. Up. I. 20)—opens with a question regarding the real nature of the individual self, and that in consequence the whole of this context has to be made out to refer to the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संशय होता है कि—"मृत्यु के बाद कुछों के मत में जीव का अस्तित्व रहता है और कुछों के मत में उसका अस्तित्व शरीर के साथ ही समाप्त हो जाता है" इस वाक्य को पढ़ने से ज्ञात होता है कि—"सर्वमिदम्" इत्यादि प्रकरण जीवात्मा का ही विवेचन करता है। जीव-स्वरूप के यथार्थ निरूपण के लिए ही उक्त प्रश्न का उपक्रम किया गया है।
-</details>
 </details>
 
 ### वराभ्यां समाधानम्
@@ -1876,9 +2020,22 @@ It may, however, be said here that the passage—"After a man departs from this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Not so, we reply. That question does not spring from any doubt as to the existence or non-existence of the soul apart from the body; for if this were so the two first boons chosen by Nāciketas would be unsuitable.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it is not right to say so. Indeed, this question here is not due to any doubt regarding the existence or non-existence of the individual soul who is different from the body; for, if it were so, the asking of the two previous boons would be impossible and inappropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(समाधान) बात ऐसी नहीं है—यह जीव के मरणोत्तर अस्तित्व-नास्तित्व विषयक शंका नहीं है, यदि ऐसा मानेंगे तो नचिकेता द्वारा इसके पूर्व के दो वरों की माँग असंगत हो जावेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1889,16 +2046,6 @@ It may, however, be said here that the passage—"After a man departs from this 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परिहरति - **नैतद्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it is not right to say so. Indeed, this question here is not due to any doubt regarding the existence or non-existence of the individual soul who is different from the body; for, if it were so, the asking of the two previous boons would be impossible and inappropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(समाधान) बात ऐसी नहीं है—यह जीव के मरणोत्तर अस्तित्व-नास्तित्व विषयक शंका नहीं है, यदि ऐसा मानेंगे तो नचिकेता द्वारा इसके पूर्व के दो वरों की माँग असंगत हो जावेगी।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -1923,9 +2070,22 @@ But it is not right to say so. Indeed, this question here is not due to any doub
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the story runs as follows: When the sacrifice offered by the father of Nāciketas... Yama on his return... allows him to choose three boons. Nāciketas, thereupon... chooses as his first boon that his father should forgive him. Now it is clear that conduct of this kind would not be possible in the case of one not convinced of the soul having an existence independent of the body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, at the time when the father's sacrifice at which the whole of his wealth was to be given away in gifts was approaching its completion, the son Nachiketas, who was the greatest among the faithful, thought that the sacrifice would lose its merit, in consequence of a deficiency in the gifts that had to be given away, and desired that the father's sacrifice should become perfect even by the giving away of himself. He then asked his father more than once "To whom will you give me away?" (Kaṭh. Up. I. 4); and afterwards entered the abode of the god of death, in obedience to the words of his father, who was angered at the restraint put upon him by the son (to the effect of compelling him to give away even his own son as a gift). The god of death had previously left his house, and so could not be seen (at home); and therefore he (i.e., Nachiketas) waited there (at the door) fasting for three days. (The god of death) was frightened at his (i.e., at Nachiketas's) fasting (thus); and by way of remedying (the undesirable consequences arising to himself out of) that (fasting), offered three boons (to Nachiketas) to choose. Being exceedingly faithful, he chose as the first (of these boons) the kindly reconciliation of his father towards himself. Indeed, all this is impossible and inappropriate in relation to any one, who does not know the individual self to be distinct from the body (wherein it is).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि प्रसंग है कि—पिता के सर्वस्व दक्षिणात्मक यज्ञ के अन्त में जब सब कुछ दक्षिणा में दिया जा चुका उस समय यज्ञ की पूर्ति में कमी समझकर परम आस्तिक कुमार नचिकेता के "मुझे किसे देते हैं" इस प्रश्न को बार-बार करने पर दुराग्रह से रुष्ट पिता के द्वारा मृत्यु को दिये जाने पर वह मृत्यु के घर गया, उस समय यम प्रवास में थे, इसलिए उसने तीन रात्रि का उपवास किया, घर लौटने पर उपवास से भयभीत यमराज द्वारा वरयाचना का आश्वासन प्राप्त कर आस्तिकता के अतिरेक से नचिकेता ने प्रथम वर में अपने पिता की प्रसन्नता माँगी; ऐसा वर देह को ही आत्मा मानने वाला कभी नहीं माँग सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1942,16 +2102,6 @@ For the story runs as follows: When the sacrifice offered by the father of Nāci
 
 वर-द्वयं किम्, तद्-वरणानुपपत्तिः कथम् इत्य् अत्राह - **तथा हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, at the time when the father's sacrifice at which the whole of his wealth was to be given away in gifts was approaching its completion, the son Nachiketas, who was the greatest among the faithful, thought that the sacrifice would lose its merit, in consequence of a deficiency in the gifts that had to be given away, and desired that the father's sacrifice should become perfect even by the giving away of himself. He then asked his father more than once "To whom will you give me away?" (Kaṭh. Up. I. 4); and afterwards entered the abode of the god of death, in obedience to the words of his father, who was angered at the restraint put upon him by the son (to the effect of compelling him to give away even his own son as a gift). The god of death had previously left his house, and so could not be seen (at home); and therefore he (i.e., Nachiketas) waited there (at the door) fasting for three days. (The god of death) was frightened at his (i.e., at Nachiketas's) fasting (thus); and by way of remedying (the undesirable consequences arising to himself out of) that (fasting), offered three boons (to Nachiketas) to choose. Being exceedingly faithful, he chose as the first (of these boons) the kindly reconciliation of his father towards himself. Indeed, all this is impossible and inappropriate in relation to any one, who does not know the individual self to be distinct from the body (wherein it is).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि प्रसंग है कि—पिता के सर्वस्व दक्षिणात्मक यज्ञ के अन्त में जब सब कुछ दक्षिणा में दिया जा चुका उस समय यज्ञ की पूर्ति में कमी समझकर परम आस्तिक कुमार नचिकेता के "मुझे किसे देते हैं" इस प्रश्न को बार-बार करने पर दुराग्रह से रुष्ट पिता के द्वारा मृत्यु को दिये जाने पर वह मृत्यु के घर गया, उस समय यम प्रवास में थे, इसलिए उसने तीन रात्रि का उपवास किया, घर लौटने पर उपवास से भयभीत यमराज द्वारा वरयाचना का आश्वासन प्राप्त कर आस्तिकता के अतिरेक से नचिकेता ने प्रथम वर में अपने पिता की प्रसन्नता माँगी; ऐसा वर देह को ही आत्मा मानने वाला कभी नहीं माँग सकता।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 द्वितीयेन च वरेण  
@@ -1961,9 +2111,22 @@ Accordingly, at the time when the father's sacrifice at which the whole of his w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For his second boon, again, he chooses the knowledge of a sacrificial fire, which has a result to be experienced only by a soul that has departed from the body; and this choice also can clearly be made only by one who knows that the soul is something different from the body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then, as the second boon, he chose that worship of Agni, which forms the means of acquiring such fruits as are enjoyable by the individual self that has risen above the body. This also is not possible in relation to him who has not understood the self to be distinct from the body.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दूसरा वर उसने, देहोत्तीर्ण आत्मा के अनुभव-योग्य फल की साधनिका, अग्नि-विद्या की जानकारी का माँगा; देह को ही आत्मा मानने वाला ऐसा भी नहीं माँग सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1974,16 +2137,6 @@ For his second boon, again, he chooses the knowledge of a sacrificial fire, whic
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 पितृ-प्रसाद-वरणस्य अग्नि-विद्या-वरणस्य च प्रत्येक-निरपेक्ष-हेतुत्व-सूचनार्थम् **एतच् च सर्वं**, **तद् अपीति** द्विरुक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then, as the second boon, he chose that worship of Agni, which forms the means of acquiring such fruits as are enjoyable by the individual self that has risen above the body. This also is not possible in relation to him who has not understood the self to be distinct from the body.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दूसरा वर उसने, देहोत्तीर्ण आत्मा के अनुभव-योग्य फल की साधनिका, अग्नि-विद्या की जानकारी का माँगा; देह को ही आत्मा मानने वाला ऐसा भी नहीं माँग सकता।
 </details>
 </details>
 
@@ -2003,9 +2156,22 @@ Then, as the second boon, he chose that worship of Agni, which forms the means o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, therefore, he chooses for his third boon the clearing up of his doubt as to the existence of the soul after death (as stated in v. 20), it is evident that his question is prompted by the desire to acquire knowledge of the true nature of the highest Self – which knowledge has the form of meditation on the highest Self--, and by means thereof, knowledge of the true nature of final Release which consists in obtaining the highest Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, here, in this the third boon, which is chosen to the effect—"After a man departs from this world, there is this doubt: some say that he is, while others say that he is not—as taught by you, let me know this: among the boons, this is the third boon" (Kaṭh. Up. I. 20)—this question is raised with the desire to know the nature of the Higher Self as well as of the lower self and (the nature) also of the worship of the Supreme Self, so that through this (knowledge), which forms the means (for the attainment of final release), the true nature of mokṣa (or final release), which consists in such an attainment of the Brahman as constitutes the highest object of human pursuit, may well be understood.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"मनुष्य के मरने पर जो दो विभिन्न संशयालु धारणायें हैं कि शरीर के बाद भी जीव का अस्तित्व रहता है तथा शरीर के साथ ही अस्तित्व समाप्त हो जाता है; इसको समझने के लिए मैं तुम्हारे सामने उपस्थित हूँ, मुझे इसकी जानकारी का तीसरा वर दो।" इस तीसरे वर में उसने, परमपुरुषार्थ ब्रह्मप्राप्ति-स्वरूप मोक्ष-प्राप्ति की उपायभूत परमात्मोपासना और परावर-आत्मतत्त्व की जिज्ञासा की है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2035,16 +2201,6 @@ When, therefore, he chooses for his third boon the clearing up of his doubt as t
 अतो मोक्ष-स्वरूप-ज्ञानं तद्-अनुबन्धि-ज्ञानापेक्षम् ।  
 एवं प्रश्नस्य ज्ञातेतर-विषयत्वात् प्रतिवचनानुरूप्याच् च यथोक्त एवार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, here, in this the third boon, which is chosen to the effect—"After a man departs from this world, there is this doubt: some say that he is, while others say that he is not—as taught by you, let me know this: among the boons, this is the third boon" (Kaṭh. Up. I. 20)—this question is raised with the desire to know the nature of the Higher Self as well as of the lower self and (the nature) also of the worship of the Supreme Self, so that through this (knowledge), which forms the means (for the attainment of final release), the true nature of mokṣa (or final release), which consists in such an attainment of the Brahman as constitutes the highest object of human pursuit, may well be understood.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"मनुष्य के मरने पर जो दो विभिन्न संशयालु धारणायें हैं कि शरीर के बाद भी जीव का अस्तित्व रहता है तथा शरीर के साथ ही अस्तित्व समाप्त हो जाता है; इसको समझने के लिए मैं तुम्हारे सामने उपस्थित हूँ, मुझे इसकी जानकारी का तीसरा वर दो।" इस तीसरे वर में उसने, परमपुरुषार्थ ब्रह्मप्राप्ति-स्वरूप मोक्ष-प्राप्ति की उपायभूत परमात्मोपासना और परावर-आत्मतत्त्व की जिज्ञासा की है।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं च "येयं प्रेते" (कठ.१.१.२०) इति  
@@ -2054,17 +2210,14 @@ Therefore, here, in this the third boon, which is chosen to the effect—"After 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The passage, therefore, is not concerned merely with the problem as to the separation of the soul from the body, but rather with the problem of the Self freeing itself from all bondage whatever.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं च येयं प्रेते (कठ.१.१.२०) इति न शरीरवियोगमात्राभिप्रायम्,अपि तु सर्वबन्धविनिर्मोक्षाभिप्रायम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Consequently (the question raised in) "after a man departs, etc.," is not intended to refer merely to the dissociation of the body (from the soul), but is on the contrary intended to refer to (its) complete release from all bondage,
 </details>
@@ -2073,6 +2226,12 @@ Consequently (the question raised in) "after a man departs, etc.," is not intend
 
 "येयं प्रेते" वाक्य वस्तुतः शरीरोपरान्त अर्थ के अभिप्राय से ही नहीं कहा गया है, अपितु उसमें सर्वबन्ध-विनिर्मोक्ष का अभिप्राय निहित है।
 </details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च येयं प्रेते (कठ.१.१.२०) इति न शरीरवियोगमात्राभिप्रायम्,अपि तु सर्वबन्धविनिर्मोक्षाभिप्रायम्।
+</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा - न +++(मोक्षं)+++ प्रेत्य सञ्ज्ञाऽस्ति (बृ.४.४.१२) इति ।
@@ -2080,9 +2239,22 @@ Consequently (the question raised in) "after a man departs, etc.," is not intend
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --the same problem, in fact, with which another scriptural passage also is concerned, viz. 'When he has departed there is no more knowledge' (Br̥. Up. II, 4, 12).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+as in (this other scriptural passage which says)—"After departing (to final liberation), there is no (individually limited) knowledge any more." (Bṛih. Up. II. 4. 12).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि—"न प्रेत्य संज्ञाऽस्ति" अर्थात् उपासक का शरीर पात के बाद कुछ भी शेष नहीं रह जाता, ऐसा एक मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2094,16 +2266,6 @@ Consequently (the question raised in) "after a man departs, etc.," is not intend
 
 प्रेत-पदस्योक्तार्थ-परत्वे श्रुत्य्-अन्तर-संवादं दर्शयति - **यथेति** ।  
 "न प्रेत्य सञ्ज्ञास्ति" इति श्रुतिः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-as in (this other scriptural passage which says)—"After departing (to final liberation), there is no (individually limited) knowledge any more." (Bṛih. Up. II. 4. 12).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि—"न प्रेत्य संज्ञाऽस्ति" अर्थात् उपासक का शरीर पात के बाद कुछ भी शेष नहीं रह जाता, ऐसा एक मत है।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2121,9 +2283,22 @@ as in (this other scriptural passage which says)—"After departing (to final li
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The full purport of Nāciketas' question, therefore, is as follows: When a man qualified for Release has died and thus freed himself from all bondage, there arises a doubt as to his existence or non-existence – a doubt due to the disagreement of philosophers as to the true nature of Release; in order to clear up this doubt I wish to learn from thee the true nature of the state of Release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is the meaning:—When a man, who is eligible to attain mokṣa, becomes completely free from all bondage, there arises that doubt as to (his) being existent or non-existent (a doubt) which relates to his essential nature and is the cause of (much) difference of opinion among philosophical controversialists; for the removal of that (doubt), let me, as taught by you, know, that is, learn, the true character of his essential nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे मुक्त पुरुष के स्वरूप के विषय में, परस्पर अस्तित्व और नास्तित्व का जो मतभेद-जन्य संशय है उसकी निवृत्ति के लिये तुम्हारा उपदेश प्राप्त कर स्वरूपगत यथार्थ तत्त्व जानूँ (यह तीसरा वरदान दो)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2137,16 +2312,6 @@ The full purport of Nāciketas' question, therefore, is as follows: When a man q
 **अस्ति-नास्त्यात्मिका** - अस्ति नास्तीत्य् एवम्-आदि-रूपा ।  
 **विद्याम्** इति पदस्य द्वितीयान्त-कारक-पदत्व-शङ्कां निवर्तयन् व्याचष्टे - **जानीयाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is the meaning:—When a man, who is eligible to attain mokṣa, becomes completely free from all bondage, there arises that doubt as to (his) being existent or non-existent (a doubt) which relates to his essential nature and is the cause of (much) difference of opinion among philosophical controversialists; for the removal of that (doubt), let me, as taught by you, know, that is, learn, the true character of his essential nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे मुक्त पुरुष के स्वरूप के विषय में, परस्पर अस्तित्व और नास्तित्व का जो मतभेद-जन्य संशय है उसकी निवृत्ति के लिये तुम्हारा उपदेश प्राप्त कर स्वरूपगत यथार्थ तत्त्व जानूँ (यह तीसरा वरदान दो)।
-</details>
 </details>
 
 ### मोक्षविषयिण्यो विप्रतिपत्तयः
@@ -2158,9 +2323,22 @@ This is the meaning:—When a man, who is eligible to attain mokṣa, becomes co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Philosophers, indeed, hold many widely differing opinions as to what constitutes Release.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus indeed do they (the philosophers) hold different opinions in many ways (in regard to the nature of final release).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस विषय में अनेक मत प्रस्तुत किये जाते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2172,16 +2350,6 @@ Philosophers, indeed, hold many widely differing opinions as to what constitutes
 
 विप्रतिपत्तिं दर्शयति - **तथा हीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus indeed do they (the philosophers) hold different opinions in many ways (in regard to the nature of final release).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस विषय में अनेक मत प्रस्तुत किये जाते हैं—
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 १. केचिद् वित्ति-मात्रस्य आत्मनः स्वरूपोच्छित्ति-लक्षणं मोक्षम् आचक्षते । 
@@ -2189,17 +2357,14 @@ Thus indeed do they (the philosophers) hold different opinions in many ways (in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1. Some hold that the Self is constituted by consciousness only, and that Release consists in the total destruction of this essential nature of the Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-१. केचिद् वित्ति-मात्रस्य आत्मनः स्वरूपोच्छित्ति-लक्षणं मोक्षम् आचक्षते । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Some (i.e., the Buddhists) say that final release consists in the destruction of the essential nature of the soul, which is constituted purely of consciousness.
 </details>
@@ -2208,6 +2373,12 @@ Some (i.e., the Buddhists) say that final release consists in the destruction of
 
 कोई एकमात्र ज्ञान-स्वरूप आत्मा के स्वरूपोच्छेद को मोक्ष कहते हैं।
 </details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+१. केचिद् वित्ति-मात्रस्य आत्मनः स्वरूपोच्छित्ति-लक्षणं मोक्षम् आचक्षते । 
+</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 २. अन्ये वित्ति-मात्रस्य एव सतो ऽविद्या-ऽस्तमयम् । 
@@ -2215,17 +2386,14 @@ Some (i.e., the Buddhists) say that final release consists in the destruction of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2. Others, while holding the same opinion as to the nature of the Self, define Release as the passing away of Nescience (avidyā).
 </details>
 
-<details><summary>मूलम्</summary>
-
-२. अन्ये वित्ति-मात्रस्य एव सतो ऽविद्या-ऽस्तमयम् । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Others (i.e., the Advaitins, say that it is) the disappearance of avidyā (or ignorance) from an (enduring) entity which consists purely of consciousness.
 </details>
@@ -2234,6 +2402,12 @@ Others (i.e., the Advaitins, say that it is) the disappearance of avidyā (or ig
 
 दूसरे आत्मा को ज्ञान-स्वरूप कहते हुए अविद्या-ध्वंस को मोक्ष कहते हैं।
 </details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+२. अन्ये वित्ति-मात्रस्य एव सतो ऽविद्या-ऽस्तमयम् । 
+</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 3. अपरे – पाषाणकल्पस्याऽत्मनो ज्ञानाद्य्-अशेष-वैशेषिक-गुणोच्छेद-लक्षणं कैवल्यरूपम्। 
@@ -2241,17 +2415,14 @@ Others (i.e., the Advaitins, say that it is) the disappearance of avidyā (or ig
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3. Others hold that the Self is in itself non-sentient, like a stone, but possesses, in the state of bondage, certain distinctive qualities, such as knowledge, and so on. Release then consists in the total removal of all these qualities, the Self remaining in a state of pure isolation (kaivalya).
 </details>
 
-<details><summary>मूलम्</summary>
-
-3. अपरे – पाषाणकल्पस्याऽत्मनो ज्ञानाद्यशेषवैशेषिकगुणोच्छेदलक्षणं कैवल्यरूपम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Others (i.e., the Naiyāyikas) hold that it is the state of (the soul's) complete self-isolation, consisting in the removal of all such (imposed) specific characteristics as knowledge etc., from the soul which is (in itself non-sentient) like a stone.
 </details>
@@ -2259,6 +2430,12 @@ Others (i.e., the Naiyāyikas) hold that it is the state of (the soul's) complet
 <details><summary>ललित-कृष्णः</summary>
 
 एक कहते हैं कि पाषाण के सदृश अन्तःकरण के ज्ञान आदि विशेष गुणों का समुच्छेद ही मोक्ष है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+3. अपरे – पाषाणकल्पस्याऽत्मनो ज्ञानाद्यशेषवैशेषिकगुणोच्छेदलक्षणं कैवल्यरूपम्। 
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2270,17 +2447,14 @@ Others (i.e., the Naiyāyikas) hold that it is the state of (the soul's) complet
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4. Others, again, who acknowledge a highest Self free from all imperfection, maintain that through connexion with limiting adjuncts that Self enters on the condition of an individual soul; Release then means the pure existence of the highest Self, consequent on the passing away of the limiting adjuncts.
 </details>
 
-<details><summary>मूलम्</summary>
-
-४. अपरे तु – अपहतपाप्मानं परमात्मानमभ्युपगच्छन्तः तस्यैवोपाधिसंसर्गनिमित्तजीवभावस्योपाध्यपगमेन तद्भावलक्षणं मोक्षमातिष्ठन्ते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Others (again, i.e., the followers of Bhāskara), who acknowledge (the existence of) a Supreme Self that is devoid of all evil, maintain that final release consists in that same (Self), which has become an individual soul in consequence of its association with limiting conditions, becoming Itself (again) through the disappearance of those limiting conditions.
 </details>
@@ -2288,6 +2462,12 @@ Others (again, i.e., the followers of Bhāskara), who acknowledge (the existence
 <details><summary>ललित-कृष्णः</summary>
 
 कोई परमात्मा को निष्पाप मानकर उनकी उपाधि के संसर्ग से जीवभाव को प्राप्त कराने वाली उपाधियों के नष्ट हो जाने पर ब्रह्मभाव प्राप्ति को मोक्ष कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+४. अपरे तु – अपहतपाप्मानं परमात्मानमभ्युपगच्छन्तः तस्यैवोपाधिसंसर्गनिमित्तजीवभावस्योपाध्यपगमेन तद्भावलक्षणं मोक्षमातिष्ठन्ते।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2308,9 +2488,22 @@ Others (again, i.e., the followers of Bhāskara), who acknowledge (the existence
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 5. Those, however, who understand the Vedānta, teach as follows: There is a highest Brahman which is the sole cause of the entire universe, which is antagonistic to all evil, whose essential nature is infinite knowledge and blessedness, which comprises within itself numberless auspicious qualities of supreme excellence, which is different in nature from all other beings, and which constitutes the inner Self of all. Of this Brahman, the individual souls – whose true nature is unlimited knowledge, and whose only essential attribute is the intuition of the supreme Self – are modes, in so far, namely, as they constitute its body. The true nature of these souls is, however, obscured by Nescience, i.e. the influence of the beginningless chain of works; and by Release then we have to understand that intuition of the highest Self, which is the natural state of the individual souls, and which follows on the destruction of Nescience.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But those, who are well versed in the Vedānta, say that final release is indeed the natural experiential realisation of the Supreme Self by the individual soul on the removal of its ignorance (by that soul) the essential nature of which is concealed in the avidyā (or ignorance) made up of the beginningless karma, (the soul) the sole delight of which consists in the experiential realisation of the Supreme Self, and the essential nature of which is unlimited knowledge accordant (with such realisation), and which is, as constituting His body, a mode of the Supreme Brahman who is the Self of all, is distinct from all (things) other (than Himself), is a mine of numerous auspicious qualities characterised by natural and unbounded excellence, who is altogether of the essential nature of endless bliss and knowledge which are antagonistic to all evil, and who (again) is the only cause of the whole world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिनकी बुद्धि वेदान्त शास्त्र के अनुशीलन से परिपक्व है, वे सम्पूर्ण जगत् के एकमात्र कारण, निर्दोष, आनन्द-स्वरूप, स्वाभाविक अगणित असंख्य कल्याणमय गुणों के आकर, सर्वथा विलक्षण, सर्वान्तर्यामी परब्रह्म के शरीर-स्थानीय, उन्हीं के समान ज्ञान-स्वरूप, परमात्मानुभूति-जन्य आनन्दरस-निमग्न जीव का जो अनादि कर्म रूप अविद्या से वास्तविक स्वरूप छिपा हुआ है, अविद्या के उच्छेद हो जाने पर उसी वास्तविक स्वरूप की पुनः प्राप्ति और आत्मानुभवरस की निमग्नता को ही मोक्ष मानते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2327,16 +2520,6 @@ Others (again, i.e., the followers of Bhāskara), who acknowledge (the existence
 
 कारण-शोधक-गुण-प्रतिपादक-वाक्यार्थ-विशिष्टम् आह - **निखिल-जगद्-एक-कारणस्येत्यादि** ।  
 **अनुकूलापरिच्छिन्न-ज्ञान-स्वरूपस्येति** - स्वरूप-शब्दो धर्म-धर्मिणोः साधारणः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But those, who are well versed in the Vedānta, say that final release is indeed the natural experiential realisation of the Supreme Self by the individual soul on the removal of its ignorance (by that soul) the essential nature of which is concealed in the avidyā (or ignorance) made up of the beginningless karma, (the soul) the sole delight of which consists in the experiential realisation of the Supreme Self, and the essential nature of which is unlimited knowledge accordant (with such realisation), and which is, as constituting His body, a mode of the Supreme Brahman who is the Self of all, is distinct from all (things) other (than Himself), is a mine of numerous auspicious qualities characterised by natural and unbounded excellence, who is altogether of the essential nature of endless bliss and knowledge which are antagonistic to all evil, and who (again) is the only cause of the whole world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिनकी बुद्धि वेदान्त शास्त्र के अनुशीलन से परिपक्व है, वे सम्पूर्ण जगत् के एकमात्र कारण, निर्दोष, आनन्द-स्वरूप, स्वाभाविक अगणित असंख्य कल्याणमय गुणों के आकर, सर्वथा विलक्षण, सर्वान्तर्यामी परब्रह्म के शरीर-स्थानीय, उन्हीं के समान ज्ञान-स्वरूप, परमात्मानुभूति-जन्य आनन्दरस-निमग्न जीव का जो अनादि कर्म रूप अविद्या से वास्तविक स्वरूप छिपा हुआ है, अविद्या के उच्छेद हो जाने पर उसी वास्तविक स्वरूप की पुनः प्राप्ति और आत्मानुभवरस की निमग्नता को ही मोक्ष मानते हैं।
 </details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
@@ -2367,9 +2550,22 @@ But those, who are well versed in the Vedānta, say that final release is indeed
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When Nāciketas desires Yama graciously to teach him the true nature of Release and the means to attain it, Yama at first tests him by dwelling on the difficulty of comprehending Release, and by tempting him with various worldly enjoyments. But having in this way recognised the boy's thorough fitness, he in the end instructs him as to the kind of meditation on the highest Self which constitutes knowledge of the highest Reality, as to the nature of Release – which consists in reaching the abode of the highest Self--, and as to all the required details. This instruction begins, I, 2, 12, 'The Ancient one who is difficult to see,' &c., and extends up to I, 3, 9. 'and that is the highest place of Vishṇu.'--It thus is an established conclusion that the 'eater' is no other than the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There (in the context in the Kaṭhopaniṣad) the god of death (Yama) was asked by Nachiketas (to this effect)—"Let me, through your favour, know the essential nature of final release and the means of attaining it." Then (the god of death) tested him by (first) pointing out (to him) that it was very difficult to understand (those things) and by (next) tempting him with the offer of various kinds of enjoyments. And after thus making out his fitness (to receive the instruction sought by him, Yama) taught him the discerning knowledge regarding the reality of the Higher Self as well as of the lower self, the worship of the Supreme Self, and (the nature of) final release, which (last) consists in reaching His abode, (imparting the instruction) by means of these (scriptural passages) which begin with (Kaṭh. Up. II. 12) "Him, whom it is difficult to see, who is hidden within and has entered into (all things)," and end with "He reaches the other end of the road, and that (other end) is the supreme abode of Viṣṇu." (Kaṭh. Up. III. 9) He thereafter taught him (further) such (other) particular things (like Praṇavāgnividyā etc.) as were desired by him. Thus everything here is quite appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन्हीं विभिन्न मतों में वस्तुतः मोक्ष का स्वरूप क्या है? उसकी प्राप्ति का साधन क्या है? इसको मैं तुम्हारे अनुग्रह से जानना चाहता हूँ, नचिकेता के पूछे जाने पर यम ने पहिले जिज्ञासित विषय की दुर्गमता फिर भोगों का प्रलोभन देकर उसकी पात्रता की परीक्षा की। उसकी योग्यता की भली भाँति परीक्षा लेकर पर (ब्रह्म) और अवर (जीव) आत्मतत्त्व-विज्ञान, परमात्मोपासना तथा परमात्म-पद प्राप्ति का "तं दुर्दर्शं गूढमनुप्रविष्टम्" से प्रारम्भ करके "सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्" तक उपदेश देते हुए मोक्ष-प्राप्ति के विशेष साधनों का उपदेश दिया जिससे कि सब सामंजस्य हो गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2387,16 +2583,6 @@ When Nāciketas desires Yama graciously to teach him the true nature of Release 
 **तत्रेत्यादि** - **परावरात्म-तत्त्व-विज्ञानम्** - ज्ञातव्य-परावरात्म-तत्त्वम्, उपदिश्येत्य् अन्वयः ।  
 **तद्-अपेक्षितांश् च विशेषान्** - प्रणवाग्नि-विद्यादीन् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There (in the context in the Kaṭhopaniṣad) the god of death (Yama) was asked by Nachiketas (to this effect)—"Let me, through your favour, know the essential nature of final release and the means of attaining it." Then (the god of death) tested him by (first) pointing out (to him) that it was very difficult to understand (those things) and by (next) tempting him with the offer of various kinds of enjoyments. And after thus making out his fitness (to receive the instruction sought by him, Yama) taught him the discerning knowledge regarding the reality of the Higher Self as well as of the lower self, the worship of the Supreme Self, and (the nature of) final release, which (last) consists in reaching His abode, (imparting the instruction) by means of these (scriptural passages) which begin with (Kaṭh. Up. II. 12) "Him, whom it is difficult to see, who is hidden within and has entered into (all things)," and end with "He reaches the other end of the road, and that (other end) is the supreme abode of Viṣṇu." (Kaṭh. Up. III. 9) He thereafter taught him (further) such (other) particular things (like Praṇavāgnividyā etc.) as were desired by him. Thus everything here is quite appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन्हीं विभिन्न मतों में वस्तुतः मोक्ष का स्वरूप क्या है? उसकी प्राप्ति का साधन क्या है? इसको मैं तुम्हारे अनुग्रह से जानना चाहता हूँ, नचिकेता के पूछे जाने पर यम ने पहिले जिज्ञासित विषय की दुर्गमता फिर भोगों का प्रलोभन देकर उसकी पात्रता की परीक्षा की। उसकी योग्यता की भली भाँति परीक्षा लेकर पर (ब्रह्म) और अवर (जीव) आत्मतत्त्व-विज्ञान, परमात्मोपासना तथा परमात्म-पद प्राप्ति का "तं दुर्दर्शं गूढमनुप्रविष्टम्" से प्रारम्भ करके "सोऽध्वनः पारमाप्नोति तद्विष्णोः परमं पदम्" तक उपदेश देते हुए मोक्ष-प्राप्ति के विशेष साधनों का उपदेश दिया जिससे कि सब सामंजस्य हो गया।
-</details>
 </details><details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः परमात्मैव अत्ता इति सिद्धम् ॥ १२ ॥
@@ -2404,9 +2590,22 @@ There (in the context in the Kaṭhopaniṣad) the god of death (Yama) was asked
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence it is proved that the 'eater' is the highest Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is therefore conclusively established that the 'eater' is no other than the Supreme Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि उक्त प्रकरण में उपदिष्ट अत्ता परमात्मा ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2464,16 +2663,6 @@ Hence it is proved that the 'eater' is the highest Self.
 अतो भाष्य-सन्दर्शिता सरणिर् एव साधीयसी ॥
 
 ॥ इत्य् अत्त्राधिकरणम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is therefore conclusively established that the 'eater' is no other than the Supreme Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि उक्त प्रकरण में उपदिष्ट अत्ता परमात्मा ही है।
 </details>
 </details>
 

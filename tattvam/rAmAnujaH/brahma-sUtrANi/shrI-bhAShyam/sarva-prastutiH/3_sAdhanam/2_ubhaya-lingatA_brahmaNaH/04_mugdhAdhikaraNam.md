@@ -17,9 +17,19 @@ title = "०४ मुग्धाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. In the swooning person there is half-combination; this being the remaining (hypothesis).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Mugdhe'rdhasampattiḥ pariśeshāt (324)**
+
+In regard to a person in the condition of swoon, it is a half-way state (towards death), because this is made out by exhaustion.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -31,13 +41,6 @@ title = "०४ मुग्धाधिकरणम्"
 
 **मुग्धे ऽर्ध-संपत्तिः परिशेषात् ॥ ३-२-१० ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Mugdhe'rdhasampattiḥ pariśeshāt (324)**
-
-In regard to a person in the condition of swoon, it is a half-way state (towards death), because this is made out by exhaustion.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -47,9 +50,22 @@ In regard to a person in the condition of swoon, it is a half-way state (towards
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With regard to a person lying in a swoon or stunned,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The question that is here taken up for consideration relates to the condition of swoon.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब मूर्छा पर विचार करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -63,16 +79,6 @@ With regard to a person lying in a swoon or stunned,
 **मरणं हि सर्व-प्राण-देह-संबन्धोपरतिः**,  
 **सूक्ष्म-प्राण-देह-संबन्धावस्थितिर् मूर्छा** ॥ १० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The question that is here taken up for consideration relates to the condition of swoon.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब मूर्छा पर विचार करते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -84,9 +90,22 @@ The question that is here taken up for consideration relates to the condition of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the question arises whether that state of swoon is one of the other states, viz. deep sleep and so on, or whether it is a special condition of its own.--The former alternative must be accepted. For the term 'swoon' may be explained as denoting either deep sleep or some other acknowledged state, and there is no authority for assuming an altogether different new state.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The doubt is raised here whether the condition of swoon is one among the conditions of dreamless sleep etc., or whether it is a different condition; here it may be said that it is one condition among them, because the word, 'swoon', is well known to denote rightly only one among those conditions which are called dreamless sleep etc., and because there is no means of knowledge available for assuming it to denote a different condition.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विचार होता है कि यह मूर्छा क्या सुषुप्ति आदि अवस्थाओं का ही कोई प्रकार है अथवा कोई स्वतंत्र अवस्था है? इस पर समझ में तो ऐसा आता है कि— सुषुप्ति आदि किसी एक में ही, इसका अन्तर्भाव हो सकता है, इसकी पृथक कल्पना करने का कोई कारण समझ में नहीं आता, यह उन्हीं में कोई एक अवस्था है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -113,16 +132,6 @@ the question arises whether that state of swoon is one of the other states, viz.
 **प्रसिद्ध्य्-उपपत्तेः** — मूर्छा-शब्द-प्रयोगोपपत्तेर् इत्य् अर्थः ।  
 उपपत्तिश् च ज्ञान-लोपस्याविशेषात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The doubt is raised here whether the condition of swoon is one among the conditions of dreamless sleep etc., or whether it is a different condition; here it may be said that it is one condition among them, because the word, 'swoon', is well known to denote rightly only one among those conditions which are called dreamless sleep etc., and because there is no means of knowledge available for assuming it to denote a different condition.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विचार होता है कि यह मूर्छा क्या सुषुप्ति आदि अवस्थाओं का ही कोई प्रकार है अथवा कोई स्वतंत्र अवस्था है? इस पर समझ में तो ऐसा आता है कि— सुषुप्ति आदि किसी एक में ही, इसका अन्तर्भाव हो सकता है, इसकी पृथक कल्पना करने का कोई कारण समझ में नहीं आता, यह उन्हीं में कोई एक अवस्था है।
-</details>
 </details>
 
 ## सूत्रार्थवर्णनपूर्वकं सिद्धान्तः
@@ -135,18 +144,14 @@ The doubt is raised here whether the condition of swoon is one among the conditi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra sets aside. The condition of a swooning person consists in reaching half, viz. of what leads to death;
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्ते उच्यते – मुग्धेऽर्धसम्पत्तिः इति।  
-मुग्धे पुरुषे या तस्यावस्था, सा मरणायार्धसम्पत्तिः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated in reply as follows: "In regard to a person in the condition of swoon, it is a half-way state (towards death)" (Ved. Sūt. III. 2. 10). That which is the condition of a person in swoon, that (condition) is a half-way state (towards death).
 </details>
@@ -157,6 +162,13 @@ If it be so arrived at, it is stated in reply as follows: "In regard to a person
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्ते उच्यते – मुग्धेऽर्धसम्पत्तिः इति।  
+मुग्धे पुरुषे या तस्यावस्था, सा मरणायार्धसम्पत्तिः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -164,14 +176,17 @@ If it be so arrived at, it is stated in reply as follows: "In regard to a person
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -182,17 +197,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for this is the only hypothesis remaining. A swoon cannot be either dreaming or being awake; for in a swoon there is no consciousness.
 </details>
 
-<details><summary>मूलम्</summary>
-
-परिशेषात् – न तावत्स्वप्नजागरौ, ज्ञानाभावात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because this is made out by means of the argument by exhaustion." Thus, surely it is not the condition of dreams and the condition of waking; because there is no consciousness (i.e., in the condition of swoon);
 </details>
@@ -203,6 +215,12 @@ for this is the only hypothesis remaining. A swoon cannot be either dreaming or 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+परिशेषात् – न तावत्स्वप्नजागरौ, ज्ञानाभावात्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निमित्त-वैरूप्याद् आकार-वैरूप्याच् च न सुषुप्ति-मरणे।
@@ -210,17 +228,14 @@ for this is the only hypothesis remaining. A swoon cannot be either dreaming or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as it is different in character as well as in the occasions giving rise to it from deep sleep and death, it cannot be either of those two states;
 </details>
 
-<details><summary>मूलम्</summary>
-
-निमित्तवैरूप्यादाकारवैरूप्याच्च न सुषुप्तिमरणे।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 it is not the condition of dreamless sleep and the condition of death, because there are differences in the causes (leading to those states) and difference of appearance (through the expression of the face in those states).
 </details>
@@ -231,6 +246,12 @@ it is not the condition of dreamless sleep and the condition of death, because t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+निमित्तवैरूप्यादाकारवैरूप्याच्च न सुषुप्तिमरणे।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 निमित्तं हि मूर्च्छाया अभिघातादिः।
@@ -238,9 +259,22 @@ it is not the condition of dreamless sleep and the condition of death, because t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for there are special circumstances occasioning a swoon, such as a blow on the head.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the causes of swoon are powerful blows etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सांघातिक चोट आदि मूर्च्छा के कारण होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -263,16 +297,6 @@ for there are special circumstances occasioning a swoon, such as a blow on the h
 आदि-शब्देनात्यन्तानिष्ट-श्रवणाद्य्-अभिप्रेतम्,  
 तर्हि मरणान्तर्-गतेति शङ्कायाम् आकार-वैरूप्यं विवृणोति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the causes of swoon are powerful blows etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सांघातिक चोट आदि मूर्च्छा के कारण होते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -282,17 +306,14 @@ Indeed, the causes of swoon are powerful blows etc.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The only possible alternative then is to view a swoon as a state in which there is made a half-way approach to death.
 </details>
 
-<details><summary>मूलम्</summary>
-
-पारिशेष्यान्मरणायार्धसम्पत्तिर्मूर्छा ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Through this alone remaining, the condition of swoon is made out to be a half-way state towards death.
 </details>
@@ -303,6 +324,12 @@ Through this alone remaining, the condition of swoon is made out to be a half-wa
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+पारिशेष्यान्मरणायार्धसम्पत्तिर्मूर्छा ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मरणं हि सर्व-प्राण-देह-सम्बन्धोपरतिः;
@@ -310,9 +337,22 @@ Through this alone remaining, the condition of swoon is made out to be a half-wa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For while death consists in the complete cessation of the soul's connexion with the body or organs of any kind,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in the condition of death, there is complete cessation of all connection (of the self) with the body and with all the vital airs.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मरणावस्था में समस्त प्राणों सहित जीव का संबंध विच्छेद हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -334,16 +374,6 @@ For while death consists in the complete cessation of the soul's connexion with 
 जाग्रदादिष्व् अन्यतमेत्य् एक-विचारान्तर्भावात्, पृथक्-करणे फल-भावाद् द्वेधा विचार उचितः ।  
 विचारस्य परमात्म-पर्यन्तत्वं च विफलं पारिशेष्य-हेतोः परमात्म-पर्यन्तत्वे ऽतत्-पर्यन्तत्वे चाविशेषात् ॥ १० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in the condition of death, there is complete cessation of all connection (of the self) with the body and with all the vital airs.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मरणावस्था में समस्त प्राणों सहित जीव का संबंध विच्छेद हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,17 +383,14 @@ Indeed, in the condition of death, there is complete cessation of all connection
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 a swoon consists in the soul's remaining connected with the subtle body and organs only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सूक्ष्मप्राणदेहसम्बन्धावस्थितिर्मूर्छा॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The condition of swoon is the state (of the self) in contact with the body and with the vital airs in their subtle condition. (Note 1075)
 
@@ -376,6 +403,12 @@ The condition of swoon is the state (of the self) in contact with the body and w
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सूक्ष्मप्राणदेहसम्बन्धावस्थितिर्मूर्छा॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरक-मीमांसा-भाष्ये मुग्धाधिकरणम्॥ ४॥**
@@ -383,9 +416,12 @@ The condition of swoon is the state (of the self) in contact with the body and w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the swooning person.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

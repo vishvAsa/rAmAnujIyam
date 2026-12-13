@@ -19,24 +19,14 @@ title = "०५ कार्याख्यानाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18\. The new (thing is enjoined); on account of the statement of what has to be done.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**३७२. कार्याख्यानादपूर्वम्॥३–३–१८॥**
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-कार्याख्यानादपूर्वम् ॥ 3-3-18 ॥
-
-पूर्व-प्रस्तुत-प्राण-विद्या-शेष-भूतम् ... ... अद्भिः परिदधति इत्य् अद्भिः परिधानम् एवोक्तम् । नाचमनम् ॥ 18 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA V: KĀRYĀKHYĀNĀDHIKARAṆA**
 
@@ -51,6 +41,19 @@ The new thing (i.e., meditation on water as the wearing cloth of the prāṇa) (
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**३७२. कार्याख्यानादपूर्वम्॥३–३–१८॥**
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+कार्याख्यानादपूर्वम् ॥ 3-3-18 ॥
+
+पूर्व-प्रस्तुत-प्राण-विद्या-शेष-भूतम् ... ... अद्भिः परिदधति इत्य् अद्भिः परिधानम् एवोक्तम् । नाचमनम् ॥ 18 ॥
+</details>
+</details>
+
 ## विचारणीयविषयोपस्थापनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -60,9 +63,22 @@ The new thing (i.e., meditation on water as the wearing cloth of the prāṇa) (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtra discusses an additional question connected with the meditation on breath.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The question that is now taken up for consideration is what are the subsidiaries of the prāṇa-vidyā which has already been introduced earlier?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्व प्रस्तुत प्राणविद्या के अंगों पर यहाँ विचार करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -82,16 +98,6 @@ The Sūtra discusses an additional question connected with the meditation on bre
 
 एकान्तरित-पूर्वाधिकरणेनास्य सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The question that is now taken up for consideration is what are the subsidiaries of the prāṇa-vidyā which has already been introduced earlier?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पूर्व प्रस्तुत प्राणविद्या के अंगों पर यहाँ विचार करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -102,17 +108,14 @@ The question that is now taken up for consideration is what are the subsidiaries
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Both texts – the Cḥāndogya as well as the Vājasaneyaka-declare that water constitutes a dress for praṇa, and refer to the rinsing of the mouth with water.
 </details>
 
-<details><summary>मूलम्</summary>
-
-छान्दोग्यवाजसनेयकयोः ज्येष्ठं च श्रेष्ठं च प्राणमुपास्यमुक्त्वा प्राणस्य वासस्त्वेनापोऽभिधीयन्ते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Both in the Chhāndogya and the Vājasaneyaka, the prāṇa, which is the eldest and most praiseworthy, has been declared to be the object of worship; and then water is declared to be the wearing cloth of the prāṇa.
 </details>
@@ -120,6 +123,12 @@ Both in the Chhāndogya and the Vājasaneyaka, the prāṇa, which is the eldest
 <details><summary>ललित-कृष्णः</summary>
 
 छांदोग्य और बृहदारण्यक में ज्येष्ठ श्रेष्ठ प्राण की उपास्यता बतलाकर प्राण के वस्त्र के रूप से, जल का उल्लेख किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+छान्दोग्यवाजसनेयकयोः ज्येष्ठं च श्रेष्ठं च प्राणमुपास्यमुक्त्वा प्राणस्य वासस्त्वेनापोऽभिधीयन्ते;
 </details>
 </details>
 
@@ -131,12 +140,9 @@ Both in the Chhāndogya and the Vājasaneyaka, the prāṇa, which is the eldest
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-छान्दोग्ये तावत् **स होवाच किं मे वासो भविष्यतीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, in the Chhāndogya, the following passage is given:—"Indeed, it (i.e., the principal prāṇa) said: 'What is it that will be my wearing cloth?'
 </details>
@@ -147,6 +153,12 @@ Indeed, in the Chhāndogya, the following passage is given:—"Indeed, it (i.e.,
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+छान्दोग्ये तावत् **स होवाच किं मे वासो भविष्यतीति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **आप इति होचुः ।**
@@ -154,12 +166,9 @@ Indeed, in the Chhāndogya, the following passage is given:—"Indeed, it (i.e.,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-आप इति होचुः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Water', they (i.e., the senses) said.
 </details>
@@ -170,6 +179,12 @@ Indeed, in the Chhāndogya, the following passage is given:—"Indeed, it (i.e.,
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आप इति होचुः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **तस्माद् वा एतद् अशिष्यन्तः पुरस्ताच्चोपरिष्टाच्चाद्भिः परिदधति ।**  
@@ -177,6 +192,19 @@ Indeed, in the Chhāndogya, the following passage is given:—"Indeed, it (i.e.,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, those who take food at this time, before and after taking food, clothe (the principal prāṇa) with water (by sipping water and meditating on it as the cloth of the prāṇa). He (who does this) gets the cloth, he becomes free from nakedness" (Chhānd. Up. V. 2. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए भोजन करने वाले, भोजन के पूर्व और बाद जल द्वारा परिवेष्टन करते हैं, इसी से प्राण वस्त्र धारण करने वाला अनग्न रहता है।"
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -193,16 +221,6 @@ Indeed, in the Chhāndogya, the following passage is given:—"Indeed, it (i.e.,
 
 **"लम्भुको ह वासो भवति"** - वासो लब्धवान् भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, those who take food at this time, before and after taking food, clothe (the principal prāṇa) with water (by sipping water and meditating on it as the cloth of the prāṇa). He (who does this) gets the cloth, he becomes free from nakedness" (Chhānd. Up. V. 2. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए भोजन करने वाले, भोजन के पूर्व और बाद जल द्वारा परिवेष्टन करते हैं, इसी से प्राण वस्त्र धारण करने वाला अनग्न रहता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -213,12 +231,9 @@ Therefore, those who take food at this time, before and after taking food, cloth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-वाजसनेयके **किं मे वासः** (बृ.८.१.१४) इति प्राणेन पृष्टा वागादयः ऊचुः **आपो वास** इति **।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the Vājasaneyaka, when asked by the (principal) prāṇa, "What is my cloth?", speech etc., said: "Water is the cloth."
 </details>
@@ -226,6 +241,12 @@ In the Vājasaneyaka, when asked by the (principal) prāṇa, "What is my cloth?
 <details><summary>ललित-कृष्णः</summary>
 
 बृहदारण्यक में—"मेरा वस्त्र क्या है?" प्राण द्वारा ऐसा पूछने पर वागादि ने कहा—"जल ही वस्त्र है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वाजसनेयके **किं मे वासः** (बृ.८.१.१४) इति प्राणेन पृष्टा वागादयः ऊचुः **आपो वास** इति **।
 </details>
 </details>
 
@@ -237,6 +258,21 @@ In the Vājasaneyaka, when asked by the (principal) prāṇa, "What is my cloth?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Therefore, those who know (it) and are learned in the Veda, formally sip water when about to take food, and sip water, after taking food; in this manner they think that they make that prāṇa free from nakedness. Therefore, one who knows thus should formally sip water when about to eat, and sip water formally after taking food; he makes that aforementioned prāṇa free from nakedness" (Mādh. Bṛih. Up. VI. 1. 14). (Note 1127)
+
+> **Note 1127:** The last sentence quoted, beginning with "Therefore, one...", is found only in the Mādh. Bṛih. Up. The earlier portions are found in the Kāṇva version also.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए शास्त्रमर्मज्ञ भोजन के पूर्व और पश्चात् आचमन करके अपने प्राण को अनग्न करते हैं।"
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -253,18 +289,6 @@ In the Vājasaneyaka, when asked by the (principal) prāṇa, "What is my cloth?
 
 **अनम्** - प्राणम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Therefore, those who know (it) and are learned in the Veda, formally sip water when about to take food, and sip water, after taking food; in this manner they think that they make that prāṇa free from nakedness. Therefore, one who knows thus should formally sip water when about to eat, and sip water formally after taking food; he makes that aforementioned prāṇa free from nakedness" (Mādh. Bṛih. Up. VI. 1. 14). (Note 1127)
-
-> **Note 1127:** The last sentence quoted, beginning with "Therefore, one...", is found only in the Mādh. Bṛih. Up. The earlier portions are found in the Kāṇva version also.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए शास्त्रमर्मज्ञ भोजन के पूर्व और पश्चात् आचमन करके अपने प्राण को अनग्न करते हैं।"
-</details>
 </details>
 
 ## विचारणीयोंशः
@@ -277,9 +301,22 @@ In the Vājasaneyaka, when asked by the (principal) prāṇa, "What is my cloth?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether what the texts mean to enjoin is the rinsing of the mouth, or a meditation on prāṇa as having water for its dress.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here there is this doubt, namely, whether it is the sipping of water or the meditation on the water as being the wearing cloth of the prāṇa that is enjoined.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर संशय होता है कि उक्त प्रसंग में आचमन का विधान किया गया है, अथवा जल का, प्राण के वस्त्र रूप से अनुसंधान किया गया है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -292,16 +329,6 @@ The doubt here arises whether what the texts mean to enjoin is the rinsing of th
 अत्र किं प्राण-विद्याङ्गम् आचमनम् अन्यद् विधीयते? उताचमनीयानाम् अपां प्राण-वासस्त्वानुसन्धानम्?,  
 किं वेदने विधि-प्रत्ययाश्रवणे ऽपि `"किं मे वासः"` `"आपो वासः"` इत्याद्य्-उपक्रमादि-पर्यालोचनया वासो-दृष्टि-परत्वं प्रतीयते? नेति ।  
 न चेत् - आचमनान्तर-विधिः स्यात्, प्रतीयते चेत् - आचमनीयास्व् अप्सु वासो-दृष्टि-विधिः स्यात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here there is this doubt, namely, whether it is the sipping of water or the meditation on the water as being the wearing cloth of the prāṇa that is enjoined.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर संशय होता है कि उक्त प्रसंग में आचमन का विधान किया गया है, अथवा जल का, प्राण के वस्त्र रूप से अनुसंधान किया गया है?
 </details>
 </details>
 
@@ -316,9 +343,22 @@ Here there is this doubt, namely, whether it is the sipping of water or the medi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former view; for, he says, the Vājasaneyaka uses the injunctive form 'he is to rinse,' while there is no injunctive form referring to the meditation; and what the text says in praise of the breath thus not being allowed to remain naked may be taken as a mere glorification of the act of rinsing. And as ordinary rinsing of the mouth, subsequent to eating, is already established by Smr̥ti and custom, we must conclude that the text means to enjoin rinsing of the mouth of a different kind, viz. as auxiliary to the meditation on prāṇa.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here in the statement, "One should formally sip water when about to eat, one should formally sip water after taking food", the suffix relating to an injunction is found; and in the statement, "In this manner, he makes that aforementioned prāṇa free from nakedness," there is no suffix that denotes a Vedic injunction in regard to meditation, and therefore the recital about being free from nakedness properly fits in and has logical connection as intended for glorification; for these reasons, and seeing that sipping water formally, which is preliminary to taking food, is arrived at through the custom given in the Smṛiti, a different sipping of water, which is an element of the prāṇa-vidyā, is enjoined here, on the strength of the suffix denoting an injunction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+“भोजन के पूर्व और बाद में आचमन करना चाहिए” इस वाक्य में आचमन में विधि प्रत्यय के उल्लेख से, तथा “इसे अनग्न करते हैं” इत्यादि में उपासनापरक विधिप्रत्यय न होने से, एवं अनग्नता दिखलाने के लिए स्तुतिवाद की उपपत्ति से, और स्मृतिशास्त्र के भोजनांग रूप आचमन के सदाचार उपदेश से निश्चित होता है कि प्राणविद्या के अंगभूत स्वतंत्र आचमन का ही विधान किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -335,16 +375,6 @@ The Pūrvapakshin maintains the former view; for, he says, the Vājasaneyaka use
 
 **स्तुत्य्-अर्थतयाऽन्वयोपपत्तेश् चेति** - नानुसन्धानार्थतयेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here in the statement, "One should formally sip water when about to eat, one should formally sip water after taking food", the suffix relating to an injunction is found; and in the statement, "In this manner, he makes that aforementioned prāṇa free from nakedness," there is no suffix that denotes a Vedic injunction in regard to meditation, and therefore the recital about being free from nakedness properly fits in and has logical connection as intended for glorification; for these reasons, and seeing that sipping water formally, which is preliminary to taking food, is arrived at through the custom given in the Smṛiti, a different sipping of water, which is an element of the prāṇa-vidyā, is enjoined here, on the strength of the suffix denoting an injunction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-“भोजन के पूर्व और बाद में आचमन करना चाहिए” इस वाक्य में आचमन में विधि प्रत्यय के उल्लेख से, तथा “इसे अनग्न करते हैं” इत्यादि में उपासनापरक विधिप्रत्यय न होने से, एवं अनग्नता दिखलाने के लिए स्तुतिवाद की उपपत्ति से, और स्मृतिशास्त्र के भोजनांग रूप आचमन के सदाचार उपदेश से निश्चित होता है कि प्राणविद्या के अंगभूत स्वतंत्र आचमन का ही विधान किया गया है।
-</details>
 </details>
 
 ## सयुक्तिकः सिद्धान्तः
@@ -359,9 +389,22 @@ Here in the statement, "One should formally sip water when about to eat, one sho
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Sūtra replies that what the text enjoins is the new' thing, i.e. the previously non-established meditation on water as forming the dress of prāṇa. 'On account of the statement of what has to be done,' i.e. on account of the statement of what is not established – for only on the latter condition Scripture has a meaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we state in reply as follows: The meditation, on the waters that are sipped, as the wearing cloth of the prāṇa, is itself enjoined here (in this context), as it is new, that is, has not been arrived at before (through any other means of knowledge). "Because of the statement (which is characteristic of the scripture) of what is not established"; that is, because of the statement about what has not been already arrived at (through other means of knowledge). The meaning is that the scripture has a purpose, in so far as it speaks of what has not been already arrived at through other means of knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर सिद्धान्त कहते हैं कि प्राण के वस्त्ररूप से आचमनीय जल का अनुसंधान ही यहाँ अपूर्व विहित किया गया है। कार्याख्यानात् अर्थात् अप्राप्त के आख्यान से ही शब्द सार्थक होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -385,16 +428,6 @@ To this the Sūtra replies that what the text enjoins is the new' thing, i.e. th
 
 प्राण-वासस्त्वानुसन्धानम् अप्राप्तं विधीयते, अप्राप्ताख्यानाद् इत्य् उक्ते हेतोः साध्याविशिष्टतैव स्याद् इति तन्-निवृत्त्य्-अर्थम् आह - **अप्राप्ताख्याने शब्दस्येति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we state in reply as follows: The meditation, on the waters that are sipped, as the wearing cloth of the prāṇa, is itself enjoined here (in this context), as it is new, that is, has not been arrived at before (through any other means of knowledge). "Because of the statement (which is characteristic of the scripture) of what is not established"; that is, because of the statement about what has not been already arrived at (through other means of knowledge). The meaning is that the scripture has a purpose, in so far as it speaks of what has not been already arrived at through other means of knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर सिद्धान्त कहते हैं कि प्राण के वस्त्ररूप से आचमनीय जल का अनुसंधान ही यहाँ अपूर्व विहित किया गया है। कार्याख्यानात् अर्थात् अप्राप्त के आख्यान से ही शब्द सार्थक होता है।
-</details>
 </details>
 
 ## भोजनाङ्गाचमनस्याप्राप्तत्वतो विधेयत्वाशङ्काया निरासः
@@ -409,9 +442,22 @@ If it be so arrived at, we state in reply as follows: The meditation, on the wat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The beginning as well as the end of the Vājasaneyaka-text clearly refers to a meditation on the water used for rinsing as forming a dress for prāṇa; and as rinsing is already established by Smr̥ti and custom, we naturally infer that what the text enjoins is a meditation on breath as having the water used in rinsing for its dress.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. In these initial and concluding statements of the passage here, namely, "What is my wearing cloth?", "The wearing cloth is water", "He clothes the prāṇa with water," and "He makes the prāṇa free from nakedness", it is made out that the passage declares that water has to be meditated upon as the wearing cloth of the prāṇa, that the formal sipping of water has been already arrived at through the custom given in the Smṛiti, and that, therefore, after reiterating that sipping, what is enjoined is the meditation, upon the water to be sipped, as the wearing cloth of the prāṇa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि—"मेरा वस्त्र क्या है?", "जल वस्त्र है", "जल से परिधान करता है", "इससे ही अनग्न करता है" इत्यादि उपक्रम और उपसंहार के वाक्यों में, जल में प्राण की वस्त्ररूपता की प्रतीति होने से ज्ञात होता है कि स्मृतिशास्त्र और सदाचार से प्राप्त आचमन का अनुवाद करके आचमनीय जल में प्राणवस्त्रता के चिन्तन का विधान करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -449,16 +495,6 @@ The beginning as well as the end of the Vājasaneyaka-text clearly refers to a m
 न हि विध्य्-अन्तरेष्व् आर्थवादिकार्थ-ज्ञानम् एवं-विद् इत्य् उच्यते,  
 यतो ऽस्य वाक्यस्याचमनान्तर-विधि-परत्वम् अयुक्तम्; अत एव वासो-दृष्ट्य्-अनुवादेनाचमनान्तर-विधिर् इति पक्षो ऽप्य् अनुपपन्नः ॥ 18 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. In these initial and concluding statements of the passage here, namely, "What is my wearing cloth?", "The wearing cloth is water", "He clothes the prāṇa with water," and "He makes the prāṇa free from nakedness", it is made out that the passage declares that water has to be meditated upon as the wearing cloth of the prāṇa, that the formal sipping of water has been already arrived at through the custom given in the Smṛiti, and that, therefore, after reiterating that sipping, what is enjoined is the meditation, upon the water to be sipped, as the wearing cloth of the prāṇa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि—"मेरा वस्त्र क्या है?", "जल वस्त्र है", "जल से परिधान करता है", "इससे ही अनग्न करता है" इत्यादि उपक्रम और उपसंहार के वाक्यों में, जल में प्राण की वस्त्ररूपता की प्रतीति होने से ज्ञात होता है कि स्मृतिशास्त्र और सदाचार से प्राप्त आचमन का अनुवाद करके आचमनीय जल में प्राणवस्त्रता के चिन्तन का विधान करता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -469,17 +505,14 @@ What is said is this. In these initial and concluding statements of the passage 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This also explains why the Cḥāndogya-text does not mention the rinsing at all, but merely the clothing of breath with water.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत एव च्छान्दोग्ये, **तस्माद्वा एतदशिष्यन्तः पुरस्ताच्चोपरिष्टाच्चाद्भिः परिदधति** (छा.५.२.२) इत्यद्भिः परिधानमेवोक्तम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For this very reason only, the clothing (of the prāṇa) through water—and not the formal sipping of water—is declared in the passage in the Chhāndogya: "Therefore, those who take food at this time, before and after taking food, clothe (the principal prāṇa) with water" (Chhānd. Up. V. 2. 2),
 </details>
@@ -490,6 +523,12 @@ For this very reason only, the clothing (of the prāṇa) through water—and no
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत एव च्छान्दोग्ये, **तस्माद्वा एतदशिष्यन्तः पुरस्ताच्चोपरिष्टाच्चाद्भिः परिदधति** (छा.५.२.२) इत्यद्भिः परिधानमेवोक्तम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नाचमनम् ॥ १८ ॥
@@ -497,12 +536,9 @@ For this very reason only, the clothing (of the prāṇa) through water—and no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-नाचमनम्॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and not formal sipping. (Note 1128)
 
@@ -515,6 +551,12 @@ and not formal sipping. (Note 1128)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नाचमनम्॥१८॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये कार्याख्यानाधिकरणम् ॥ ५ ॥**
@@ -522,9 +564,12 @@ and not formal sipping. (Note 1128)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the statement of what has to be done."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

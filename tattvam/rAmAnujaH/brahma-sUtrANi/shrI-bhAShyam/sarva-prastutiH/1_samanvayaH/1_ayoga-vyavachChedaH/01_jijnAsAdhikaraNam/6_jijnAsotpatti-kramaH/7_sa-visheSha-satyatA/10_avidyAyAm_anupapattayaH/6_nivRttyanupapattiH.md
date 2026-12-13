@@ -23,9 +23,24 @@ Nescience cannot be terminated by the simple act of cognising Brahman as the uni
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doctrine, again, that Nescience is put an end to by the cognition of Brahman being the Self of all can in no way be upheld; for as bondage is something real it cannot be put an end to by knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again what has been further stated261 (by the Pūrvapakṣhins) to the effect that it is right to hold that the cessation of ignorance (or avidya) takes place solely by means of the knowledge of the oneness of the self and the Brahman, -that is not right; because the bondage (of ignorance) is real and is thus incapable of being removed by knowledge.
+
+> **Note 261:** Vide supra pp. 32 & 33..
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि - "ब्रह्म आत्मा की एकता के ज्ञान से अविद्या की निवृत्ति होती है", यह भी असंगत बात है, क्योंकि-बंधन जब पारमार्थिक है तो उसका छटकारा, ज्ञान द्वारा संभव नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -40,18 +55,6 @@ The doctrine, again, that Nescience is put an end to by the cognition of Brahman
 प्रपञ्चस्य ज्ञान-बाध्यत्वं ज्ञानस्य चैक्य-विषयत्वम् उभयम् अपि पराभिमतम् ।  
 तत्र प्रथमं ज्ञान-बाध्यत्वानुपपत्तिम् आह - **बन्धस्येति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again what has been further stated261 (by the Pūrvapakṣhins) to the effect that it is right to hold that the cessation of ignorance (or avidya) takes place solely by means of the knowledge of the oneness of the self and the Brahman, -that is not right; because the bondage (of ignorance) is real and is thus incapable of being removed by knowledge.
-
-> **Note 261:** Vide supra pp. 32 & 33..
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि - "ब्रह्म आत्मा की एकता के ज्ञान से अविद्या की निवृत्ति होती है", यह भी असंगत बात है, क्योंकि-बंधन जब पारमार्थिक है तो उसका छटकारा, ज्ञान द्वारा संभव नहीं है।
-</details>
 </details>
 
 ---
@@ -64,9 +67,22 @@ Again what has been further stated261 (by the Pūrvapakṣhins) to the effect th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How, we ask, can any one assert that bondage – which consists in the experience of pleasure and pain caused by the connexion of souls with bodies of various kind, a connexion springing from good or evil actions – is something false, unreal?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How is it possible to predicate unreality in relation to this bondage which consists in the (individual self) entering into bodies such as those of gods, &c., owing to its meritorious and unmeritorious karmas and is of the nature of the experience of the pleasures and pains that arise out of that (embodiment)?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पाप पुण्य कर्मों के कारण देवादि शरीरों का प्रवेश, तदनुसार सुखदुःखादि की अनुभूति रूप से होने वाला बंधन मिथ्या है, ऐसा कहना समीचीन नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -90,16 +106,6 @@ How, we ask, can any one assert that bondage – which consists in the experienc
 किञ्च मिथ्यात्वे पाप-करणे ऽपि न प्रायश्चित्तापेक्षा,  
 "मिथ्येति" बुद्धिर् एवालम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How is it possible to predicate unreality in relation to this bondage which consists in the (individual self) entering into bodies such as those of gods, &c., owing to its meritorious and unmeritorious karmas and is of the nature of the experience of the pleasures and pains that arise out of that (embodiment)?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पाप पुण्य कर्मों के कारण देवादि शरीरों का प्रवेश, तदनुसार सुखदुःखादि की अनुभूति रूप से होने वाला बंधन मिथ्या है, ऐसा कहना समीचीन नहीं है।
-</details>
 </details>
 
 ---
@@ -115,9 +121,24 @@ How is it possible to predicate unreality in relation to this bondage which cons
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that the cessation of such bondage is to be obtained only through the grace of the highest Self pleased by the devout meditation of the worshipper, we have already explained.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been already 262 explained that the cessation of the bondage which is of this nature is attainable by that grace of the Highest Person which is consequent on His being pleased with the worship that is offered in the form of loving devotion (by the worshipper).
+
+> **Note 262:** Vide supra pp. 20, 21 & 22.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे बंधन की निवृत्ति तो भगवत् शरणागति रूप भक्ति उपासना से लब्ध परमात्मा की कृपा से ही संभव है, ऐसा पहले भी कह चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -134,17 +155,5 @@ And that the cessation of such bondage is to be obtained only through the grace 
 यथा सत्य-सर्प-दष्ट-विषस्योपासन-प्रीत-गरुड-प्रसादान् निवृत्तिः;  
 न तु "मिथ्ये"ति ज्ञानात् -  
 तथेत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been already 262 explained that the cessation of the bondage which is of this nature is attainable by that grace of the Highest Person which is consequent on His being pleased with the worship that is offered in the form of loving devotion (by the worshipper).
-
-> **Note 262:** Vide supra pp. 20, 21 & 22.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे बंधन की निवृत्ति तो भगवत् शरणागति रूप भक्ति उपासना से लब्ध परमात्मा की कृपा से ही संभव है, ऐसा पहले भी कह चुके हैं।
 </details>
 </details>

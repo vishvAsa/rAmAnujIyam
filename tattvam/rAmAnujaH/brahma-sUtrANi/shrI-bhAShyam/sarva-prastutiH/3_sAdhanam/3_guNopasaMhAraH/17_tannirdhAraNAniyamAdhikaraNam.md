@@ -10,12 +10,9 @@ title = "१७ तन्निर्धारणानियमाधिकर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**श्री शारीरकमीमांसाभाष्ये तन्निर्धारणानियमाधिकरणम्॥१७॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **ADHIKARAṆA XVII: TANNIRDHĀRAṆĀNIYAMĀDHIKARAṆA**
 </details>
@@ -23,6 +20,12 @@ title = "१७ तन्निर्धारणानियमाधिकर�
 <details><summary>ललित-कृष्णः</summary>
 
 **१७. तन्निर्धारणानियमाधिकरणम्**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**श्री शारीरकमीमांसाभाष्ये तन्निर्धारणानियमाधिकरणम्॥१७॥**
 </details>
 </details>
 
@@ -38,9 +41,19 @@ title = "१७ तन्निर्धारणानियमाधिकर�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 41\. There is non-restriction of determination, because this is seen; for there is a separate fruit, viz. non-obstruction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 41. Tannirdhāraṇāniyamastaddṛishṭeḥ pṛithaghyapratibandhaḥ phalam (395)**
+
+That determined thinking is not compulsory because it is so seen to exist; indeed its fruit, which is non-obstruction, is separate.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -52,13 +65,6 @@ title = "१७ तन्निर्धारणानियमाधिकर�
 
 **तन्-निर्धारणानियमस् तद्-दृष्टेः पृथग् घ्य् अप्रतिबन्धः फलम् ॥ ३-३-४१ ॥**  
 **ओम् इत्य् एतद् अक्षरम् उद्गीथम् उपासीत** ... ... **गोदोहनादिवत् कर्मसूद्गीथाद्य्-उपासनानाम् अनियमेनोपसंहारः ॥ ४१ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 41. Tannirdhāraṇāniyamastaddṛishṭeḥ pṛithaghyapratibandhaḥ phalam (395)**
-
-That determined thinking is not compulsory because it is so seen to exist; indeed its fruit, which is non-obstruction, is separate.
 </details>
 </details>
 
@@ -84,9 +90,24 @@ That determined thinking is not compulsory because it is so seen to exist; indee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There are certain meditations connected with elements of sacrificial actions; as e.g. 'Let a man meditate on the syllable Om as udgītha.' These meditations are subordinate elements of the sacrificial acts with which they connect themselves through the udgītha and so on, in the same way as the quality of being made of parṇa wood connects itself with the sacrifice through the ladle (made of parṇa wood), and are to be undertaken on that very account. Moreover the statement referring to these meditations, viz. 'whatever he does with knowledge, with faith, with the Upanishad, that becomes more vigorous,' does not allow the assumption of a special fruit for these meditations (apart from the fruit of the sacrificial performance); while in the case of the ladle being made of parṇa wood the text mentions a special fruit ('he whose ladle is made of parṇa wood does not hear an evil sound'). The meditations in question are therefore necessarily to be connected with the particular sacrificial performances to which they belong.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the passage: "One should meditate on the syllable, 'Om', as the udgītha" (Chhānd. Up. I. 1. 1). This and other such meditations are connected with the auxiliaries of works (i.e., sacrificial rites); their observance as auxiliaries to works is well established through the udgītha etc., which are auxiliaries to works, just as the being made of parṇa wood (is established as an auxiliary to the sacrifice) through the ladle etc.; therefore, those things which are connected with the udgītha also have necessarily to be included in sacrificial rites, because it is not proper to assume a separate fruit as enjoined by what is indicated by the present tense in the passage, "That very thing (i.e., the sacrificial act) which is done along with meditation, associated with faith and with the knowledge of the Brahman, that certainly is possessed of greater power" (Chhānd. Up. I. 1. 10)—just as it is assumed in the case of the fruit which is connected with the ladle being made of parṇa wood and which consists in not hearing any evil statement; (Note 1154) therefore, they (namely, meditations on the udgītha etc.) have necessarily to be included in sacrifices.
+
+> **Note 1154:** The juhū is a kind of sruch or wooden ladle for pouring ghee into the sacrificial fire. In Taitt. Saṁ. (III. 5. 7. 2) it is stated that one whose juhū is made of parṇa (i.e., palāśa) wood, does not hear any unpleasant statement. In Pūr. Mīm. (III. 6. 1-8), it is established that this statement about the parṇa wood is merely eulogistic and that it does not lay down a special result. Thus, the juhū has to be made always of parṇa wood: there is no option left to the sacrificer to use such a ladle only when he desires the special result mentioned above. On the contrary, the special result mentioned in Chhānd. Up. (I. 1. 10) is not eulogistic: therefore, one desirous of it alone need carry out the injunction leading to the fruit.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ॐ इस अक्षर की उद्गीथ रूप से उपासना करनी चाहिए" इत्यादि कर्मांग आश्रित उपासनायें, कर्मांगभूत उद्गीथ आदि के द्वारा (जैसे जुहू के द्वारा पर्णता आदि), कर्मांग के रूप में ही प्रसिद्ध हैं। उद्गीथ उपासना के संबंध में "विद्या के साथ, श्रद्धा और उपनिषद् के साथ जो कर्म किया जाता है वही वीर्यवत्तर होता है" इत्यादि में जो वर्तमान कालिक निर्देश है, उससे पर्णता संबंधी अपापश्लोक-श्रवण की तरह पृथक् फल की कल्पना न होने से इस उपासना का यज्ञकार्य में नियम से उपसंहार करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -152,18 +173,6 @@ There are certain meditations connected with elements of sacrificial actions; as
 अतः फले ऽपि विधि-कटाक्षो ऽस्ति, स तु नात्र विद्यत इत्य् अर्थः;  
 फलस्य वाक्यान्तर-स्थत्वाद् विप्रकर्षो ऽप्य् अभिप्रेतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the passage: "One should meditate on the syllable, 'Om', as the udgītha" (Chhānd. Up. I. 1. 1). This and other such meditations are connected with the auxiliaries of works (i.e., sacrificial rites); their observance as auxiliaries to works is well established through the udgītha etc., which are auxiliaries to works, just as the being made of parṇa wood (is established as an auxiliary to the sacrifice) through the ladle etc.; therefore, those things which are connected with the udgītha also have necessarily to be included in sacrificial rites, because it is not proper to assume a separate fruit as enjoined by what is indicated by the present tense in the passage, "That very thing (i.e., the sacrificial act) which is done along with meditation, associated with faith and with the knowledge of the Brahman, that certainly is possessed of greater power" (Chhānd. Up. I. 1. 10)—just as it is assumed in the case of the fruit which is connected with the ladle being made of parṇa wood and which consists in not hearing any evil statement; (Note 1154) therefore, they (namely, meditations on the udgītha etc.) have necessarily to be included in sacrifices.
-
-> **Note 1154:** The juhū is a kind of sruch or wooden ladle for pouring ghee into the sacrificial fire. In Taitt. Saṁ. (III. 5. 7. 2) it is stated that one whose juhū is made of parṇa (i.e., palāśa) wood, does not hear any unpleasant statement. In Pūr. Mīm. (III. 6. 1-8), it is established that this statement about the parṇa wood is merely eulogistic and that it does not lay down a special result. Thus, the juhū has to be made always of parṇa wood: there is no option left to the sacrificer to use such a ladle only when he desires the special result mentioned above. On the contrary, the special result mentioned in Chhānd. Up. (I. 1. 10) is not eulogistic: therefore, one desirous of it alone need carry out the injunction leading to the fruit.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ॐ इस अक्षर की उद्गीथ रूप से उपासना करनी चाहिए" इत्यादि कर्मांग आश्रित उपासनायें, कर्मांगभूत उद्गीथ आदि के द्वारा (जैसे जुहू के द्वारा पर्णता आदि), कर्मांग के रूप में ही प्रसिद्ध हैं। उद्गीथ उपासना के संबंध में "विद्या के साथ, श्रद्धा और उपनिषद् के साथ जो कर्म किया जाता है वही वीर्यवत्तर होता है" इत्यादि में जो वर्तमान कालिक निर्देश है, उससे पर्णता संबंधी अपापश्लोक-श्रवण की तरह पृथक् फल की कल्पना न होने से इस उपासना का यज्ञकार्य में नियम से उपसंहार करना चाहिए।
-</details>
 </details>
 
 ## सूत्रारार्थतः सिद्धान्तप्रदर्शनम्
@@ -175,9 +184,22 @@ There is the passage: "One should meditate on the syllable, 'Om', as the udgīth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra refutes, 'There is non-restriction with regard to the determinations.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we state in reply as follows: "That determined thinking is not compulsory."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "तन्निर्धारणानियमः" इत्यादि सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -189,16 +211,6 @@ This view the Sūtra refutes, 'There is non-restriction with regard to the deter
 
 **एवं प्राप्त** इति – अर्थ-वादोक्तम् अपि फलं विद्यापेक्षितं स्वीकार्यम् इत्य् अभ्युपगमयितुं **रात्रि-सत्र-न्यायेन** इत्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we state in reply as follows: "That determined thinking is not compulsory."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "तन्निर्धारणानियमः" इत्यादि सूत्र प्रस्तुत करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -208,17 +220,14 @@ If it be so arrived at, we state in reply as follows: "That determined thinking 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By 'determination' we have here to understand the definite settling of the mind in a certain direction, in other words, meditation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-निर्धारणं निश्चयेन मनसोऽवस्थापनम्, ध्यानमित्यर्थः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Determined thinking' is fixing of the mind definitely; it means meditation.
 </details>
@@ -229,6 +238,12 @@ By 'determination' we have here to understand the definite settling of the mind 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+निर्धारणं निश्चयेन मनसोऽवस्थापनम्, ध्यानमित्यर्थः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **तन्-निर्धारणानियमः** – कर्मसूद्गीथाद्य्-उपासनानाम् अनियमः;
@@ -236,17 +251,14 @@ By 'determination' we have here to understand the definite settling of the mind 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meditations on the udgītha and so on are not definitely connected with the sacrificial performances;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तन्निर्धारणानियमः – कर्मसूद्गीथाद्युपासनानामनियमः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'That determined thinking is not compulsory' means that the meditations on the udgītha etc. are not compulsory in sacrifices.
 </details>
@@ -257,6 +269,12 @@ The meditations on the udgītha and so on are not definitely connected with the 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तन्निर्धारणानियमः – कर्मसूद्गीथाद्युपासनानामनियमः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -264,14 +282,17 @@ The meditations on the udgītha and so on are not definitely connected with the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -286,17 +307,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'since that is seen,' i.e. since the texts themselves declare that there is no such necessary connexion; cp. the text, 'therefore both perform the sacrificial work, he who thus knows it (i. e. who possesses the knowledge implied in the meditations on the sacrifice), as well as he who does not know'--which declares that he also who does not know the meditations may perform the work.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तद्दृष्टेः उपलभ्यते ह्युपासनानुष्ठानानियमः – **तेनोभौ कुरुतो यश्चैतदेवं वेद, यश्च न वेद** (छा.१.१.१०) इत्यविदुषोऽप्यनुष्ठानवचनात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is so seen (in the scriptures)". That the carrying out of the meditations on the udgītha etc. is not compulsory is known from the passage:—"With it (i.e., the chanting of the syllable, 'Om'), both have to do (the ritual), he who meditates and he who does not meditate" (Chhānd. Up. I. 1. 10), because there is here the statement about the performance of the ritual even by one who does not meditate.
 </details>
@@ -307,6 +325,12 @@ Why?
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तद्दृष्टेः उपलभ्यते ह्युपासनानुष्ठानानियमः – **तेनोभौ कुरुतो यश्चैतदेवं वेद, यश्च न वेद** (छा.१.१.१०) इत्यविदुषोऽप्यनुष्ठानवचनात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न चाङ्गत्वे सत्य् उपासनस्यानुष्ठानानियम उपपद्यते ।
@@ -314,17 +338,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Were these meditations auxiliary elements of the works, there could be no such absence of necessary connexion (as declared in this text).
 </details>
 
-<details><summary>मूलम्</summary>
-
-न चाङ्गत्वे सत्युपासनस्यानुष्ठानानियम उपपद्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, if it (i.e., meditation) be an auxiliary to a sacrifice, it cannot be appropriate that the meditation is not compulsory.
 </details>
@@ -332,6 +353,12 @@ Moreover, if it (i.e., meditation) be an auxiliary to a sacrifice, it cannot be 
 <details><summary>ललित-कृष्णः</summary>
 
 उपासना यदि कर्मांग होती तो, उसके अनुष्ठान का अनियम संगत न होता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न चाङ्गत्वे सत्युपासनस्यानुष्ठानानियम उपपद्यते ।
 </details>
 </details>
 
@@ -346,23 +373,14 @@ Moreover, if it (i.e., meditation) be an auxiliary to a sacrifice, it cannot be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus being determined that they are not auxiliary elements, a special result must be assigned to the injunction of meditation, and this we find in the greater strength which is imparted to the sacrifice by the meditation, and which is a result different from the result of the sacrifice itself.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवमुपासनस्यानङ्गत्वे निश्चिते सत्युपासनविधेः फलाकाङ्क्षायां रात्रिसत्रन्यायेन वीर्यवत्तरत्वं कर्मफलात्पृथग्भूतं फलमित्यवगम्यते।
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**राद्धान्ते** – आर्थवादिक-फलस्य स्वीकार्यत्वाय रात्रि-सत्र-नय उक्तः ।  
-प्रतिष्ठा ह्य् आर्थवादिकी स्वीक्रियते ॥ ४१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If in this manner the meditation is definitely determined not to be an auxiliary, then the injunction relating to the meditation desiderates a fruit; it being so, according to the maxim of the rātri-satra, (Note 1155) it is made out that the quality of possessing greater power is the fruit, which is undoubtedly distinct from that of the (main) sacrificial ritual.
 
@@ -375,6 +393,18 @@ If in this manner the meditation is definitely determined not to be an auxiliary
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवमुपासनस्यानङ्गत्वे निश्चिते सत्युपासनविधेः फलाकाङ्क्षायां रात्रिसत्रन्यायेन वीर्यवत्तरत्वं कर्मफलात्पृथग्भूतं फलमित्यवगम्यते।
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**राद्धान्ते** – आर्थवादिक-फलस्य स्वीकार्यत्वाय रात्रि-सत्र-नय उक्तः ।  
+प्रतिष्ठा ह्य् आर्थवादिकी स्वीक्रियते ॥ ४१ ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 किम् इदं वीर्य-वत्तरत्वम्?
@@ -382,12 +412,9 @@ If in this manner the meditation is definitely determined not to be an auxiliary
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-किमिदं वीर्यवत्तरत्वम्?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It may be asked what this quality of possessing greater power is.
 </details>
@@ -398,6 +425,12 @@ It may be asked what this quality of possessing greater power is.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+किमिदं वीर्यवत्तरत्वम्?
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कर्म-फलस्यैवाप्रतिबन्धः ।
@@ -405,12 +438,9 @@ It may be asked what this quality of possessing greater power is.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कर्मफलस्यैवाप्रतिबन्धः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is non-obstruction to the fruit itself of the sacrifice.
 </details>
@@ -421,6 +451,12 @@ It is non-obstruction to the fruit itself of the sacrifice.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कर्मफलस्यैवाप्रतिबन्धः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रतिबध्यते हि कर्म-फलं प्रबल-कर्मान्तर-फलेन तावन्तं कालम्;
@@ -428,17 +464,14 @@ It is non-obstruction to the fruit itself of the sacrifice.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The _greater strength_ of the performance consists herein, that its result is not impeded, as it might be impeded, by the result of some other performance of greater force.
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रतिबध्यते हि कर्मफलं प्रबलकर्मान्तरफलेन तावन्तं कालम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the fruit of the sacrifice is obstructed by the fruit of a more powerful ritual, so long as it lasts;
 </details>
@@ -449,6 +482,12 @@ Indeed, the fruit of the sacrifice is obstructed by the fruit of a more powerful
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्रतिबध्यते हि कर्मफलं प्रबलकर्मान्तरफलेन तावन्तं कालम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-अभावो ऽप्रतिबन्धः ।
@@ -456,12 +495,9 @@ Indeed, the fruit of the sacrifice is obstructed by the fruit of a more powerful
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदभावोऽप्रतिबन्धः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the negation of this (obstruction) is non-obstruction.
 </details>
@@ -469,6 +505,12 @@ the negation of this (obstruction) is non-obstruction.
 <details><summary>ललित-कृष्णः</summary>
 
 तदभाव अप्रतिबंध है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदभावोऽप्रतिबन्धः।
 </details>
 </details>
 
@@ -480,18 +522,14 @@ the negation of this (obstruction) is non-obstruction.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This result, viz. absence of obstruction, is something apart from the general result of the action, such as the reaching of the heavenly world, and so on. This the Sūtra means when saying, 'for separate is non-obstruction.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-स ह्यप्रतिबन्धः कर्मफलात्स्वर्गादिलक्षणात्पृथग्भूतमेव फलम् ।  
-तदिदमुच्यते पृथग्घ्यप्रतिबन्धः फलमिति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This non-obstruction certainly is a fruit different from that of the sacrifice which has the characteristic of attaining Svarga etc.; therefore it is stated (in the aphorism here): "Indeed, its fruit, which is non-obstruction, is separate."
 </details>
@@ -502,6 +540,13 @@ This non-obstruction certainly is a fruit different from that of the sacrifice w
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स ह्यप्रतिबन्धः कर्मफलात्स्वर्गादिलक्षणात्पृथग्भूतमेव फलम् ।  
+तदिदमुच्यते पृथग्घ्यप्रतिबन्धः फलमिति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः कर्माङ्गाश्रयाणाम् अपि पृथक्-फलत्वाद् गोदोहनादिवत् कर्मसु उद्गीथाद्य्-उपासनानाम् अनियमेनोपसंहारः ॥४१॥
@@ -509,9 +554,24 @@ This non-obstruction certainly is a fruit different from that of the sacrifice w
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus those meditations also which refer to auxiliary members of sacrifices have their own results, they may or may not be combined with the sacrifices, according to wish. Their case is like that of the godohana vessel which, with the view of obtaining a certain special result, may be used instead of the camasa.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, the meditations on the udgītha, even though dependent upon auxiliaries to sacrificial rites, possess different fruits (from those of the sacrificial rites); and therefore, as is the case with (bringing water for certain sacrifices in) the godohana (or milk-pail), (Note 1156) so also, in the case of the meditations on the udgītha that are related to sacrificial rites there is acceptance without any binding rule.
+
+> **Note 1156:** The godohana is a milk-pail. It is laid down that one desirous of having wealth in the form of cattle should bring water in the godohana (and not in the usual chamasa or big cup) for certain sacrifices. See Pūr. Mīm. (IV. 1. 2). Here the use of the milk-pail is optional: it is intended only for those who desire cattle. Similarly, the meditation on the udgītha is optional and intended for those who wish for more potent results.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए उद्गीथ आदि उपासनायें कर्मांगाश्रित होते हुए भी विशिष्ट फलवाली हैं; अतः "गोदोहनन्याय" के अनुसार संपूर्ण कर्मों में उद्गीथ आदि उपासनाओं का अनियम से उपसंहार करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -532,18 +592,6 @@ As thus those meditations also which refer to auxiliary members of sacrifices ha
 अर्थ-वादत्वं च हेत्व्-अन्तरेणाङ्गत्वे सिद्धे वक्तव्यम्,  
 अतो ऽव्यभिचरित-क्रतु-सम्बन्धि-पदार्थ-सम्बन्ध एव पूर्व-पक्ष-हेतुः ॥ ४१ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, the meditations on the udgītha, even though dependent upon auxiliaries to sacrificial rites, possess different fruits (from those of the sacrificial rites); and therefore, as is the case with (bringing water for certain sacrifices in) the godohana (or milk-pail), (Note 1156) so also, in the case of the meditations on the udgītha that are related to sacrificial rites there is acceptance without any binding rule.
-
-> **Note 1156:** The godohana is a milk-pail. It is laid down that one desirous of having wealth in the form of cattle should bring water in the godohana (and not in the usual chamasa or big cup) for certain sacrifices. See Pūr. Mīm. (IV. 1. 2). Here the use of the milk-pail is optional: it is intended only for those who desire cattle. Similarly, the meditation on the udgītha is optional and intended for those who wish for more potent results.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए उद्गीथ आदि उपासनायें कर्मांगाश्रित होते हुए भी विशिष्ट फलवाली हैं; अतः "गोदोहनन्याय" के अनुसार संपूर्ण कर्मों में उद्गीथ आदि उपासनाओं का अनियम से उपसंहार करना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -553,9 +601,12 @@ Thus, the meditations on the udgītha, even though dependent upon auxiliaries to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'non-restriction of determination.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

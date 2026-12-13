@@ -17,9 +17,19 @@ title = "०३ कर्मानुस्मृतिशब्दविध्�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9\. But the same, on account of work, remembrance, text, and injunction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Sa eva tu karmānusmṛitiśabdavidhibhyaḥ (323)**
+
+But he himself (awakes who is in the condition of dreamless sleep), because it is so made out from his karmas, from (his) recollection of himself (after awaking), from scriptural statements (to that effect) and from the injunctions (relating to final release).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०३ कर्मानुस्मृतिशब्दविध्�
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **स एव तु कर्मानुस्मृति-शब्द-विधिभ्यः ॥ ३-२-९ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Sa eva tu karmānusmṛitiśabdavidhibhyaḥ (323)**
-
-But he himself (awakes who is in the condition of dreamless sleep), because it is so made out from his karmas, from (his) recollection of himself (after awaking), from scriptural statements (to that effect) and from the injunctions (relating to final release).
 </details>
 </details>
 
@@ -51,9 +54,22 @@ But he himself (awakes who is in the condition of dreamless sleep), because it i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Does the same person who had gone to sleep rise again at the time of waking, or a different one?--Since the soul in deep sleep frees itself from all limiting adjuncts, unites itself with Brahman, and thus being in no way different from the released soul, is no longer in any way connected with its previous body, organs, and so on; the person rising from sleep is a different one.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether it is that person himself who is in the condition of dreamless sleep that rises at the time of waking up, or whether it is some other person; the reply given is this: this person in the condition of dreamless sleep is free from all limiting conditions, has attained the Brahman; and not being distinct from any soul which has attained final release, he has no contact with his former body and senses etc.; therefore it is some other person (than the person in the condition of dreamless sleep that rises up on awaking).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्या सोने वाला ही, जागता है, या कोई और जागता है? इस पर विचारने से, समझ में आता है कि सुषुप्त व्यक्ति जब संपूर्ण उपाधियों से रहित ब्रह्म से संसक्त रहता है तो वह मुक्त पुरुष से तो किसी प्रकार कम है नहीं, क्योंकि वह प्राक्तन शरीर इंद्रिय आदि से रहित हो जाता है। इसलिए जागने वाला कोई अन्य ही हो सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -83,16 +99,6 @@ Does the same person who had gone to sleep rise again at the time of waking, or 
 **सकलोपाधि-विनिर्मुक्तस्ये**ति — अत्र **"न कञ्चन पाप्मानं स्पृशति"** इति श्रुतिर् अभिप्रेता,  
 **"सता सोम्य तदा सम्पन्नो भवति"** इति वाक्यम् अभिप्रेत्य **ब्रह्मणि सम्पन्नस्ये**त्य् उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether it is that person himself who is in the condition of dreamless sleep that rises at the time of waking up, or whether it is some other person; the reply given is this: this person in the condition of dreamless sleep is free from all limiting conditions, has attained the Brahman; and not being distinct from any soul which has attained final release, he has no contact with his former body and senses etc.; therefore it is some other person (than the person in the condition of dreamless sleep that rises up on awaking).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्या सोने वाला ही, जागता है, या कोई और जागता है? इस पर विचारने से, समझ में आता है कि सुषुप्त व्यक्ति जब संपूर्ण उपाधियों से रहित ब्रह्म से संसक्त रहता है तो वह मुक्त पुरुष से तो किसी प्रकार कम है नहीं, क्योंकि वह प्राक्तन शरीर इंद्रिय आदि से रहित हो जाता है। इसलिए जागने वाला कोई अन्य ही हो सकता है।
-</details>
 </details>
 
 ## सिद्धान्तार्थः सूत्रतः
@@ -104,17 +110,14 @@ Here the doubt is raised whether it is that person himself who is in the conditi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra sets aside, saying 'but the same.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-उच्यते – स एव तु इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is stated in reply as follows:
 </details>
@@ -125,6 +128,12 @@ If it be so arrived at, it is stated in reply as follows:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+उच्यते – स एव तु इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तु-शब्दः पक्षं व्यावर्तयति;
@@ -132,12 +141,9 @@ If it be so arrived at, it is stated in reply as follows:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तुशब्दः पक्षं व्यावर्तयति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'but', sets aside the above view.
 </details>
@@ -148,6 +154,12 @@ The word, 'but', sets aside the above view.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तुशब्दः पक्षं व्यावर्तयति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 स एवोत्तिष्ठति;
@@ -155,17 +167,20 @@ The word, 'but', sets aside the above view.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-स एवोत्तिष्ठति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is he himself (who is in the condition of dreamless sleep) that rises up (at the time of waking).
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स एवोत्तिष्ठति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -173,14 +188,17 @@ It is he himself (who is in the condition of dreamless sleep) that rises up (at 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -191,12 +209,9 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कर्मानुस्मृतिशब्दविधिभ्यः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is so made out from his karmas, from his recollection of himself (after waking), from scriptural statements (to that effect) and from the injunctions (relating to final release)."
 </details>
@@ -204,6 +219,12 @@ Why?
 <details><summary>ललित-कृष्णः</summary>
 
 कर्म, अनुस्मृति, शब्द और विधि से, उसी के उठने की बात सिद्ध होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्मानुस्मृतिशब्दविधिभ्यः।
 </details>
 </details>
 
@@ -215,17 +236,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For there remains the work, i.e. the good and evil deeds previously done by the sleeper, for which the same person has to undergo retribution before the knowledge of truth arises.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कर्म तावत् – सुषुप्तेन पूर्वकृतं पुण्यपापरूपं तत्त्वज्ञानात्प्राक् तेनैव भोक्तव्यम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Surely, the karmas which consist of merit and demerit have been done earlier (i.e., in his previous births) by the person in the condition of dreamless sleep; they have to be enjoyed by that person himself before the rise of the knowledge of truth in him.
 </details>
@@ -236,6 +254,12 @@ Surely, the karmas which consist of merit and demerit have been done earlier (i.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कर्म तावत् – सुषुप्तेन पूर्वकृतं पुण्यपापरूपं तत्त्वज्ञानात्प्राक् तेनैव भोक्तव्यम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनुस्मृतिर् अपि — य एवाहं सुप्तः, स एव प्रबुद्धो ऽस्मीति।
@@ -243,17 +267,14 @@ Surely, the karmas which consist of merit and demerit have been done earlier (i.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is next remembrance--'I, the waking person, am the same as I who was asleep.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनुस्मृतिरपि य एवाहं सुप्तः, स एव प्रबुद्धोऽस्मीति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 His recollection of himself is in this wise: "That same myself who was in the condition of dreamless sleep, that same myself has risen from dreamless sleep."
 </details>
@@ -261,6 +282,12 @@ His recollection of himself is in this wise: "That same myself who was in the co
 <details><summary>ललित-कृष्णः</summary>
 
 "जो मैं सोया था, वही मैं उठ आया" ऐसी जगने वाले व्यक्ति की पूर्वानुस्मृति होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनुस्मृतिरपि य एवाहं सुप्तः, स एव प्रबुद्धोऽस्मीति।
 </details>
 </details>
 
@@ -275,9 +302,22 @@ His recollection of himself is in this wise: "That same myself who was in the co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture also declares this: 'Whatever these creatures are here, whether a lion, or tiger, or wolf, &c., that they become again' (Cḥ. Up. VI, io, 2).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scriptural statements also show that it is that one and the same person who is both asleep and awake, as in the following passage: "Now the creatures here, of whatever body they are (prior to sleeping), whether as tiger or lion or wolf or boar or insect or firefly or gadfly or mosquito—(after waking) they are of that same form (or body)" (Chhānd. Up. VI. 10. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सोना और जागना एक ही व्यक्ति का होता है, ऐसा श्रुति शब्दों से भी ज्ञात होता है, जैसे कि— "जो जो सोने के पूर्व, व्याघ्र सिंह वृक वाराह कीट-पतंग मच्छर आदि देखे जाते हैं, जागने के बाद उनकी वैसे ही अनुभूति होती है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -289,16 +329,6 @@ Scripture also declares this: 'Whatever these creatures are here, whether a lion
 
 **यद् यद् भवन्ति तथा भवन्ती**ति — पूर्वं ये यथा भवन्ति ते तथा भवन्तीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scriptural statements also show that it is that one and the same person who is both asleep and awake, as in the following passage: "Now the creatures here, of whatever body they are (prior to sleeping), whether as tiger or lion or wolf or boar or insect or firefly or gadfly or mosquito—(after waking) they are of that same form (or body)" (Chhānd. Up. VI. 10. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सोना और जागना एक ही व्यक्ति का होता है, ऐसा श्रुति शब्दों से भी ज्ञात होता है, जैसे कि— "जो जो सोने के पूर्व, व्याघ्र सिंह वृक वाराह कीट-पतंग मच्छर आदि देखे जाते हैं, जागने के बाद उनकी वैसे ही अनुभूति होती है।" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -308,17 +338,14 @@ The scriptural statements also show that it is that one and the same person who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, lastly, the injunctions which enjoin certain acts for the sake of final Release would be purportless if the person merged in deep sleep attained Release.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विधयश्च मोक्षार्थास्सुषुप्तस्य मुक्तत्वेऽनर्थकास्स्युः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And injunctions which are intended for the attainment of final release will be meaningless, if the person in the condition of dreamless sleep is in the condition of final release.
 </details>
@@ -326,6 +353,12 @@ And injunctions which are intended for the attainment of final release will be m
 <details><summary>ललित-कृष्णः</summary>
 
 सुषुप्ति से ही यदि मुक्ति हो जाती तो, मोक्षविधायक शास्त्रों की सार्थकता ही समाप्त हो जाती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विधयश्च मोक्षार्थास्सुषुप्तस्य मुक्तत्वेऽनर्थकास्स्युः।
 </details>
 </details>
 
@@ -342,9 +375,22 @@ And injunctions which are intended for the attainment of final release will be m
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that the sleeping soul is free from all limiting adjuncts and manifests itself in its true nature (so as not to be different from the released soul). For with regard to the sleeping person the text says,'In truth he thus does not know himself that he is I, nor does he know anything that exists. He is gone to utter annihilation. I see no good in this' (Cḥ. Up. VIII, ii, 1);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this person in the condition of dreamless sleep is not free from all limiting conditions and has not his own true form made manifest; because the context relating to the person in the condition of dreams is introduced in the passage, "Then when he sleeps this (dreamless sleep)" (Chhānd. Up. VIII. 11. 2); and it is then stated, "Indeed, he himself, the aforesaid person denoted in this manner, does not know now the self thus: 'I am that same person, nor do I know these beings; I am as it were absorbed in destruction; I do not see here any object of enjoyment'" (Ibid.).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह जीव सुषुप्ति के समय, उपाधियों से रहित आविर्भूत स्वरूप नहीं रहता। "जीव जिस समय सोता है" ऐसी उसकी सुषुप्ति बतलाकर— "उस समय वह जीव 'मैं ऐसा हूँ' ऐसी अनुभूति नहीं कर पाता, दृश्यमान पदार्थों को भी नहीं जानता, विनष्ट पदार्थों को भी नहीं जानता, मेरे लिए भोग्य क्या है, उसे ऐसा भान भी नहीं रहता" इत्यादि में उसकी तात्कालिक परिस्थिति का विवेचन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -364,16 +410,6 @@ Nor can it be said that the sleeping soul is free from all limiting adjuncts and
 अत्र **"विनाशम् एवापीतो भवति"** इति वाक्ये ज्ञान-सङ्कोचो विवक्षितः,  
 एतद्-वचनात् सुषुप्तस्य सर्वोपाधि-विनिर्मोक्षाभावः कथम् इत्य् अत्राह — **मुक्तस्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this person in the condition of dreamless sleep is not free from all limiting conditions and has not his own true form made manifest; because the context relating to the person in the condition of dreams is introduced in the passage, "Then when he sleeps this (dreamless sleep)" (Chhānd. Up. VIII. 11. 2); and it is then stated, "Indeed, he himself, the aforesaid person denoted in this manner, does not know now the self thus: 'I am that same person, nor do I know these beings; I am as it were absorbed in destruction; I do not see here any object of enjoyment'" (Ibid.).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह जीव सुषुप्ति के समय, उपाधियों से रहित आविर्भूत स्वरूप नहीं रहता। "जीव जिस समय सोता है" ऐसी उसकी सुषुप्ति बतलाकर— "उस समय वह जीव 'मैं ऐसा हूँ' ऐसी अनुभूति नहीं कर पाता, दृश्यमान पदार्थों को भी नहीं जानता, विनष्ट पदार्थों को भी नहीं जानता, मेरे लिए भोग्य क्या है, उसे ऐसा भान भी नहीं रहता" इत्यादि में उसकी तात्कालिक परिस्थिति का विवेचन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,22 +425,14 @@ And this person in the condition of dreamless sleep is not free from all limitin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while, on the other hand, the texts, 'Having approached the highest light he manifests himself in his true nature; he moves about there laughing, playing, delighting himself; 'He becomes a Self-ruler; he moves about in all the worlds according to his wish'; 'The seeing one sees everything, and attains everything everywhere' (Cḥ. Up. VIII, 12, 3; VII, 25, 2; 26, 2), declare that the released soul is all-knowing, and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मुक्तस्य च **परं ज्योतिरुसम्पद्य स्वेन रूपेणाभिनिष्पद्यते** (छा.८.३.४) **स तत्र पर्येति जक्षत्क्रीडन्नममाण्णः** (छा.८.१२.३) **स स्वराड्भवति तस्य सर्वेषु लोकेषु कामचारो भवति** (छा.७-२५-२) **सर्वं हि पश्यः पश्यति सर्वमाप्नोति सर्वशः** (छा.७.२६.२) इति सर्वज्ञत्वादि श्रूयते।
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-मुक्तस् तु न तथा इति वैषम्यम् उक्तम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The qualities of omniscience etc. are declared in the scripture in respect of the self in the condition of final release, as in the following passages: "After attaining the Supreme Light he becomes manifest in his own true nature" (Ibid. VIII. 3. 4); "He moves about there (in the Highest Heaven), eating, playing, enjoying" (Ibid. VIII. 12. 3); "He is his own ruler, he is free to move as he likes in all the worlds" (Ibid. VII. 25. 2); and "Indeed, the seer sees all and attains all in all places" (Ibid. VII. 26. 2). (Note 1074)
 
@@ -417,6 +445,17 @@ The qualities of omniscience etc. are declared in the scripture in respect of th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+मुक्तस्य च **परं ज्योतिरुसम्पद्य स्वेन रूपेणाभिनिष्पद्यते** (छा.८.३.४) **स तत्र पर्येति जक्षत्क्रीडन्नममाण्णः** (छा.८.१२.३) **स स्वराड्भवति तस्य सर्वेषु लोकेषु कामचारो भवति** (छा.७-२५-२) **सर्वं हि पश्यः पश्यति सर्वमाप्नोति सर्वशः** (छा.७.२६.२) इति सर्वज्ञत्वादि श्रूयते।
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+मुक्तस् तु न तथा इति वैषम्यम् उक्तम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतस् सुषुप्तस् संसरन्न् एव आयस्त-सर्व-करणो ज्ञान-भोगाद्य्-अशक्तो  
@@ -425,9 +464,22 @@ The qualities of omniscience etc. are declared in the scripture in respect of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What is true about the sleeping person is that he is still comprised within the Saṁsāra, but for the time having put off all instruments of knowledge and action and become incapable of knowledge and enjoyment repairs to the place of utter rest, i.e. the highest Self, and having there refreshed himself, again rises to new enjoyment of action.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently, the person in deep sleep, while still in the condition of saṁsāra itself, has become tired in all his organs and incapable of knowledge and enjoyment etc.; attaining the Supreme Self as the abode of rest, he is refreshed, and rises up for enjoying things again.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे स्पष्ट होता है कि— सुषुप्त व्यक्ति संसारी होते हुए भी, समस्त इन्द्रियों की चेष्टाओं से रहित, विषयों की उपलब्धि और भोग आदि से अशक्त होकर विश्रामस्थल परब्रह्म परमात्मा को प्राप्त कर, आश्वस्त होता है, और पुनः भोग के लिए उठ बैठता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -478,16 +530,6 @@ What is true about the sleeping person is that he is still comprised within the 
 अनुस्मृतेः सिद्धान्त-हेतुतया सूत्रितत्वात्,  
 भूमृत-जातानां प्रत्यभिसन्धानाभावाच् च मरण-विषयत्वानुपपत्तेः ॥ ९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently, the person in deep sleep, while still in the condition of saṁsāra itself, has become tired in all his organs and incapable of knowledge and enjoyment etc.; attaining the Supreme Self as the abode of rest, he is refreshed, and rises up for enjoying things again.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे स्पष्ट होता है कि— सुषुप्त व्यक्ति संसारी होते हुए भी, समस्त इन्द्रियों की चेष्टाओं से रहित, विषयों की उपलब्धि और भोग आदि से अशक्त होकर विश्रामस्थल परब्रह्म परमात्मा को प्राप्त कर, आश्वस्त होता है, और पुनः भोग के लिए उठ बैठता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -497,9 +539,12 @@ Consequently, the person in deep sleep, while still in the condition of saṁsā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'work, remembrance, text, and injunction.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

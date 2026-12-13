@@ -17,9 +17,26 @@ title = "२४ शब्दादिभेदाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 56\. (The meditations are) separate, on account of the difference of words, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA XXIV: ŚABDĀDIBHEDĀDHIKARAṆA**
+
+**Sūtra 56. Nānā śabdādibhedāt (410)**
+
+They are different, because there is distinction regarding the words denoting them etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**२४. शब्दादिभेदाधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,20 +53,6 @@ title = "२४ शब्दादिभेदाधिकरणम्"
 
 ॥ नाना शब्दादि-भेदात् ॥ 56 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA XXIV: ŚABDĀDIBHEDĀDHIKARAṆA**
-
-**Sūtra 56. Nānā śabdādibhedāt (410)**
-
-They are different, because there is distinction regarding the words denoting them etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**२४. शब्दादिभेदाधिकरणम्**
-</details>
 </details>
 
 ## विचारणीयार्थोपस्थापनम्
@@ -63,9 +66,22 @@ They are different, because there is distinction regarding the words denoting th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The instances coming under this head of discussion are all those meditations on Brahman which have for their only result final Release, which consists in attaining to Brahman – such as the meditation on that which is, the meditation on the bhūman, the meditation on the small space within the heart, the Upakośala meditation, the Śāṇḍilya meditation, the meditation on Vaiśvānara, the meditation on the Self of bliss, the meditation on the Imperishable, and others – whether they be recorded in one śākhā only or in several śākhās.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the subject is all the vidyās relating to the Brahman having for their fruit only that salvation which consists in the attainment of the Brahman, such as the sadvidyā, bhūmavidyā, daharavidyā, upakosalavidyā, śāṇḍilyavidyā, vaiśvānaravidyā, ānandamayavidyā and aksharavidyā, some of them belonging to one branch of the Veda and others to different branches;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सद्विद्या, भूमाविद्या, दहरविद्या, उपकोसलविद्या, शांडिल्यविद्या, वैश्वानरविद्या, आनन्दमयविद्या, अक्षरविद्या आदि सभी ब्रह्मविद्याओं का एकमात्र फल ब्रह्मप्राप्ति रूप मोक्ष ही है। ये विद्यायें चाहे एक शाखागत हों या विभिन्न शाखागत हों, इस सूत्र में उदाहरण हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -88,16 +104,6 @@ The instances coming under this head of discussion are all those meditations on 
 पूर्वं विद्या-विशेष-विषय-चिन्ता कृता, इदानीं सर्व-विद्या-विषय-चिन्ता क्रियत इति सङ्गतिः ।  
 **अक्षर-विद्यादिका** इति – आदि-शब्देन न्यासो विवक्षितः, सूत्रे ऽपि शब्दादि-भेद-सद्भावाद् उदाहरणं विषय इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the subject is all the vidyās relating to the Brahman having for their fruit only that salvation which consists in the attainment of the Brahman, such as the sadvidyā, bhūmavidyā, daharavidyā, upakosalavidyā, śāṇḍilyavidyā, vaiśvānaravidyā, ānandamayavidyā and aksharavidyā, some of them belonging to one branch of the Veda and others to different branches;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सद्विद्या, भूमाविद्या, दहरविद्या, उपकोसलविद्या, शांडिल्यविद्या, वैश्वानरविद्या, आनन्दमयविद्या, अक्षरविद्या आदि सभी ब्रह्मविद्याओं का एकमात्र फल ब्रह्मप्राप्ति रूप मोक्ष ही है। ये विद्यायें चाहे एक शाखागत हों या विभिन्न शाखागत हों, इस सूत्र में उदाहरण हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -107,17 +113,14 @@ Here the subject is all the vidyās relating to the Brahman having for their fru
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To a different category belong those meditations which have a special object such as Prāṇa, and a special result.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्याः प्राणाद्येकविषयफलाश्च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 others (different from the Brahmavidyā), each relating to one object like the prāṇa and having one (particular) fruit, are also (the subject).
 </details>
@@ -125,6 +128,12 @@ others (different from the Brahmavidyā), each relating to one object like the p
 <details><summary>ललित-कृष्णः</summary>
 
 एक विषयक और एक फल वाली प्राण आदि विद्यायें भी उदाहरण हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्याः प्राणाद्येकविषयफलाश्च ।
 </details>
 </details>
 
@@ -137,9 +146,22 @@ others (different from the Brahmavidyā), each relating to one object like the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here arises whether the meditations of the former class are all to be considered as identical, or as separate –
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether the vidyās are one or whether the vidyās are distinct.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संशय करते हैं कि ये विद्यायें एक हैं या भिन्न?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -153,16 +175,6 @@ The doubt here arises whether the meditations of the former class are all to be 
 किं सर्वासां ब्रह्म-कर्मकत्व-मुक्ति-फलकत्वाविशेषाद् ऐक्यं न्याय्यम्, किं विद्यानां तत्-तद्-गुण-विशेष-विशिष्टतया श्रुतानां तावता निराकाङ्क्षत्वाद् भेदो न्यायः;  
 प्रथमे विद्यैक्यम्, द्वितीये विद्या-भेदः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether the vidyās are one or whether the vidyās are distinct.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संशय करते हैं कि ये विद्यायें एक हैं या भिन्न?
-</details>
 </details>
 
 ## कर्मकाण्डोक्तन्यायतः पौनरुक्त्यशङ्काया निरासः
@@ -174,6 +186,21 @@ Here the doubt is raised whether the vidyās are one or whether the vidyās are 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here it is only when mutual distinction is established among these (vidyās) that the rule which is taught as regards the one thing to be known from all the Vedānta texts can be applied to a single vidyā like the daharavidyā. (Note 1172)
+
+> **Note 1172:** Under Ved. Sūt. (III. 1. 1-5), it has been shown that any particular vidyā mentioned in more than one Vedāntic context is one only. The pūrvapakṣa there argues that "the form of meditation is distinct in each branch, because its repetition without distinction, as also its occurrence in different contexts, serves to distinguish it" (Vol. III, pp. 278-9). The validity of the reasons for the distinction—repetition without distinction etc.—was assumed there. It is sought to be established here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इनके परस्पर भेद का समर्थन होने पर ही एक दहर विद्या आदि का सर्ववेदान्तप्रत्यय न्याय संगत होता है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -192,18 +219,6 @@ Here the doubt is raised whether the vidyās are one or whether the vidyās are 
 अविशेष-पुनःश्रवणस्य प्रकरण-भेदस्य च विद्या-भेद-हेतुत्वे सिद्धे सति हि विद्या-विशेषाणां भेदाभेद-विचारावतारः;  
 तस्मात् तत्रेदम् अर्थम् उपजीव्य पूर्वं वेदान्त-प्रत्यय-न्यायो ऽवतारितः, तद्-अपेक्षितः परस्पर-भेदो ऽत्र निरूप्यत इत्य् अर्थः ।  
 अविशेष-पुनःश्रवणस्य प्रकरण-भेदस्य च भेद-हेतुत्वे कर्म-काण्ड-सिद्धे ऽपीह तद्-उपपादनम् अविधेय-भूत-वाक्यार्थ-ज्ञान-मात्रोपायत्व-निरासार्थम् इतीदं स्वयम् एव वक्ष्यति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here it is only when mutual distinction is established among these (vidyās) that the rule which is taught as regards the one thing to be known from all the Vedānta texts can be applied to a single vidyā like the daharavidyā. (Note 1172)
-
-> **Note 1172:** Under Ved. Sūt. (III. 1. 1-5), it has been shown that any particular vidyā mentioned in more than one Vedāntic context is one only. The pūrvapakṣa there argues that "the form of meditation is distinct in each branch, because its repetition without distinction, as also its occurrence in different contexts, serves to distinguish it" (Vol. III, pp. 278-9). The validity of the reasons for the distinction—repetition without distinction etc.—was assumed there. It is sought to be established here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इनके परस्पर भेद का समर्थन होने पर ही एक दहर विद्या आदि का सर्ववेदान्तप्रत्यय न्याय संगत होता है।
 </details>
 </details>
 
@@ -234,17 +249,14 @@ Here it is only when mutual distinction is established among these (vidyās) tha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin holds that they are all one;
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्यैक्यमिति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 What is it that is properly arrived at by reasoning? That they are all one and the same vidyā.
 </details>
@@ -255,6 +267,12 @@ What is it that is properly arrived at by reasoning? That they are all one and t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विद्यैक्यमिति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -262,9 +280,12 @@ What is it that is properly arrived at by reasoning? That they are all one and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for, he says,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -279,18 +300,15 @@ for, he says,
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 they all have one and the same object of meditation, viz. Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वेद्यस्य ब्रह्मण एकत्वात्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 How? Because the Brahman who is the object of knowledge in every case is one.
 </details>
@@ -301,6 +319,12 @@ How? Because the Brahman who is the object of knowledge in every case is one.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+वेद्यस्य ब्रह्मण एकत्वात्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वेद्यं हि विद्याया रूपम्;
@@ -308,17 +332,14 @@ How? Because the Brahman who is the object of knowledge in every case is one.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the nature of all cognition depends on the object cognised;
 </details>
 
-<details><summary>मूलम्</summary>
-
-वेद्यं हि विद्याया रूपम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the object of knowledge is the form of the vidyā.
 </details>
@@ -329,6 +350,12 @@ Indeed, the object of knowledge is the form of the vidyā.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+वेद्यं हि विद्याया रूपम्;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो रूपैक्याद् विद्यैक्यम् इति॥
@@ -336,9 +363,22 @@ Indeed, the object of knowledge is the form of the vidyā.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the nature of the meditations thus being one, the meditations themselves are one.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, there is oneness of vidyās owing to the forms being one and the same.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए रूपैक्य होने से विद्यैक्य होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -349,16 +389,6 @@ and the nature of the meditations thus being one, the meditations themselves are
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 रूप-फलैक्ये पूर्व-पक्ष-बीजम् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, there is oneness of vidyās owing to the forms being one and the same.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए रूपैक्य होने से विद्यैक्य होगा।
 </details>
 </details>
 
@@ -371,9 +401,22 @@ Therefore, there is oneness of vidyās owing to the forms being one and the same
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra controverts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply as follows:—"They are different......" (Ved. Sūt. III. 3. 56).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त रूप से "नाना" इत्यादि सूत्र प्रस्तुत करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -385,16 +428,6 @@ This view the Sūtra controverts.
 
 **एवं प्राप्त** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply as follows:—"They are different......" (Ved. Sūt. III. 3. 56).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त रूप से "नाना" इत्यादि सूत्र प्रस्तुत करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -404,17 +437,14 @@ If it be so arrived at, it is stated in reply as follows:—"They are different.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meditations are different,
 </details>
 
-<details><summary>मूलम्</summary>
-
-नानाभूता विद्याः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The vidyās are marked by difference.
 </details>
@@ -425,6 +455,12 @@ The vidyās are marked by difference.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नानाभूता विद्याः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -432,14 +468,17 @@ The vidyās are marked by difference.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -450,17 +489,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 on account of the difference of terms and the rest. The 'and the rest' comprises repetition (abhyāsa), number (saṁkhyā), quality (guṇa), subject-matter (prakriyā), and name (nāmadheya; cp. Pū. Mī. Sū. II, 2, 1 ff.).
 </details>
 
-<details><summary>मूलम्</summary>
-
-शब्दादिभेदात् – आदिशब्देनाभ्याससङ्ख्यागुणप्रक्रियानामधेयानि गृह्यन्ते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because there is distinction as regards the words denoting them etc." By the expression, 'etc.', here (in the Sūtra) are denoted repetition, number, qualities, contexts and names.
 </details>
@@ -471,6 +507,12 @@ on account of the difference of terms and the rest. The 'and the rest' comprises
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+शब्दादिभेदात् – आदिशब्देनाभ्याससङ्ख्यागुणप्रक्रियानामधेयानि गृह्यन्ते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 शब्दान्तरादिभिर् अत्र विधेय-भेद-हेतवः अनुबन्ध-भेदाः दृश्यन्ते ।
@@ -478,9 +520,24 @@ on account of the difference of terms and the rest. The 'and the rest' comprises
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We meet in those meditations with difference of connexion, expressing itself in difference of words, and so on; which causes difference on the part of the meditations enjoined.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here, through different words, the differences among the auxiliaries are seen as the cause of the distinction among the things (i.e., the principal rituals) enjoined. (Note 1173)
+
+> **Note 1173:** In Pūr. Mīm. (II. 2), rituals are differentiated for several reasons. Of these, repetition without distinction has been explained in Note 1104. In II. 2. 1, words such as yāga (sacrifice), homa (making offerings into fire) and dāna (giving gifts) are shown to refer to distinct rituals or acts. Repetition is dealt with under the next aphorism. Then under II. 2. 21, number is taken up. When a number of animals are directed to be sacrificed, the sacrifice of each animal is a distinct ritual. The next aphorism shows that different names indicate different rites. Sacrifices with distinct materials and deities are said to be distinct in II. 3. 12. Differentiation by context is dealt with in II. 3. 24.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शब्दान्तर आदि के कारण, विधेय के भेद के हेतु अनुबंध का भी भेद देखा जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -498,18 +555,6 @@ We meet in those meditations with difference of connexion, expressing itself in 
 
 **विधेयम्** – साङ्गं प्रधानं कर्म, **अनुबन्धाः** – तद्-एक-देश-धात्व्-अर्थादयः, शब्दादयो ऽनुबन्ध-भेद-हेतुत्वेन प्रधान-विधेय-भेद-हेतव इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here, through different words, the differences among the auxiliaries are seen as the cause of the distinction among the things (i.e., the principal rituals) enjoined. (Note 1173)
-
-> **Note 1173:** In Pūr. Mīm. (II. 2), rituals are differentiated for several reasons. Of these, repetition without distinction has been explained in Note 1104. In II. 2. 1, words such as yāga (sacrifice), homa (making offerings into fire) and dāna (giving gifts) are shown to refer to distinct rituals or acts. Repetition is dealt with under the next aphorism. Then under II. 2. 21, number is taken up. When a number of animals are directed to be sacrificed, the sacrifice of each animal is a distinct ritual. The next aphorism shows that different names indicate different rites. Sacrifices with distinct materials and deities are said to be distinct in II. 3. 12. Differentiation by context is dealt with in II. 3. 24.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शब्दान्तर आदि के कारण, विधेय के भेद के हेतु अनुबंध का भी भेद देखा जाता है।
-</details>
 </details>
 
 ## सर्वेषामुपासनानां प्रत्ययैस्वरूपत्वेऽपि विद्यानां भेदोपपत्तिः
@@ -522,9 +567,22 @@ Here, through different words, the differences among the auxiliaries are seen as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The terms enjoining meditation, 'he knows,' 'he is to meditate' (veda; upāsīta), and so on, do indeed all of them denote a certain continuity of cognition, and all these cognitions have for their object Brahman only, but all the same those cognitions differ in so far as they have for their object Brahman, as variously qualified by special characteristics mentioned in the meditation; in one meditation he is spoken of as the sole cause of the world, in another as free from all evil, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt, the expressions, "He knows", "Let him meditate" etc., denote the recurrence of cognitions, and the cognitions relate only to the Brahman; nevertheless, those vidyās which teach the recurrence of cognitions relating to the Brahman as associated with the attributes of being the only cause of the world, of being free from sin etc. that are taught in different contexts, and which are of the form of the recurrence of cognitions in (those vidyās), are distinct from one another.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि "वेद", "उपासीत" आदि शब्द प्रत्ययावृत्ति के ही बोधक हैं तथा प्रत्यय भी ब्रह्म विषयक ही हैं, फिर भी विभिन्न प्रकरणों में कहे गए जगदेककारणता, निष्पापता आदि विशेषणों से विशिष्ट ब्रह्म विषयक, ज्ञानानुशीलन बोधक, ज्ञानवृत्ति स्वरूप विद्यायें भिन्न हो जाती हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -553,16 +611,6 @@ The terms enjoining meditation, 'he knows,' 'he is to meditate' (veda; upāsīta
 पश्चात् तासां विद्यानां भेदाभेद-बुभुत्सायां विलक्षणार्थतया बुद्धिस्था उपासनादि-शब्दाः शब्दान्तर-स्थानीया इति तथोक्तिर् उपचारात्;  
 एवं स्वरूप-भेदश् चोक्तो भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt, the expressions, "He knows", "Let him meditate" etc., denote the recurrence of cognitions, and the cognitions relate only to the Brahman; nevertheless, those vidyās which teach the recurrence of cognitions relating to the Brahman as associated with the attributes of being the only cause of the world, of being free from sin etc. that are taught in different contexts, and which are of the form of the recurrence of cognitions in (those vidyās), are distinct from one another.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि "वेद", "उपासीत" आदि शब्द प्रत्ययावृत्ति के ही बोधक हैं तथा प्रत्यय भी ब्रह्म विषयक ही हैं, फिर भी विभिन्न प्रकरणों में कहे गए जगदेककारणता, निष्पापता आदि विशेषणों से विशिष्ट ब्रह्म विषयक, ज्ञानानुशीलन बोधक, ज्ञानवृत्ति स्वरूप विद्यायें भिन्न हो जाती हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -573,9 +621,22 @@ No doubt, the expressions, "He knows", "Let him meditate" etc., denote the recur
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore arrive at the decision that clauses which describe special forms of meditation having for their result the attainment to Brahman, and are complete in themselves, convey the idea of separate independent meditations, and thus effect separation of the vidyās.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The passages which denote particular meditations that are related to the fruit of the attainment of the Brahman and which desiderate nothing (being self-sufficient in themselves) are definitely determined to denote a distinct vidyā in each context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म प्राप्ति रूप फल के संपादक उपासना विशेष के बोधक वाक्य प्रत्येक प्रकरण में निराकांक्ष रूप से वर्णित हैं, इसलिए प्रति प्रकरण में एक विलक्षण विद्या की प्रतीति कराते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -591,16 +652,6 @@ We therefore arrive at the decision that clauses which describe special forms of
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **ब्रह्मे**ति प्रकरण-भेद उक्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The passages which denote particular meditations that are related to the fruit of the attainment of the Brahman and which desiderate nothing (being self-sufficient in themselves) are definitely determined to denote a distinct vidyā in each context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म प्राप्ति रूप फल के संपादक उपासना विशेष के बोधक वाक्य प्रत्येक प्रकरण में निराकांक्ष रूप से वर्णित हैं, इसलिए प्रति प्रकरण में एक विलक्षण विद्या की प्रतीति कराते हैं।
 </details>
 </details>
 
@@ -618,9 +669,24 @@ The passages which denote particular meditations that are related to the fruit o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This entire question was indeed already decided in the Pūrva Mimāṁsa-sūtras (II, 2, 1), but it is here argued again to the end of dispelling the mistaken notion that the Vedānta-texts aim at knowledge only, and not at the injunction of activities such as meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Although this idea is established in the earlier (Karma-)kāṇḍa under the aphorisms beginning with, "There is distinction among rituals when there are different words denoting them" (Pūr. Mīm. II. 2. 1), and under other aphorisms, the establishment of it here again is intended to set aside the views of shortsighted persons to the effect that the Vedānta passages deal with (mere syntactical) knowledge which is not the subject of any injunction. (Note 1174)
+
+> **Note 1174:** The causes of differentiation, though established in Pūr. Mīm., are again dealt with here in order to show that vidyā is enjoined meditation. The alternative view that knowledge arising from the syntactical meaning of certain scriptural texts leads to liberation has been criticised in Vol. I (pp. 13-15).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि कर्मकाण्ड के "शब्दान्तरे कर्म भेदः" इत्यादि सूत्रों से उक्त विषय सिद्धान्त रूप से निर्णीत हो जाता है, फिर भी वेदांत वाक्यों में अविधेय ज्ञान का विधान मिलता है इस कुदृष्टि के निराकरण के लिए उक्त प्रसंग को पुनः उठाया गया, जिससे इस विषय में जो भ्रामक दृष्टिकोण है वह ठीक हो जाय।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -640,18 +706,6 @@ This entire question was indeed already decided in the Pūrva Mimāṁsa-sūtras
 **अविधेय-ज्ञान-पराणी**ति – अत्र निर्विशेष-विषय-ज्ञान-परत्वम् अपि निरसनीयम् अनुसन्धेयम्;  
 बहुष्व् अधिकरणेषु बहुभिः सूत्रैर् विस्तरेणोक्तार्थस्य सङ्क्षेपेण स्मारणं कुदृष्टि-निरसनं च प्रयोजनम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Although this idea is established in the earlier (Karma-)kāṇḍa under the aphorisms beginning with, "There is distinction among rituals when there are different words denoting them" (Pūr. Mīm. II. 2. 1), and under other aphorisms, the establishment of it here again is intended to set aside the views of shortsighted persons to the effect that the Vedānta passages deal with (mere syntactical) knowledge which is not the subject of any injunction. (Note 1174)
-
-> **Note 1174:** The causes of differentiation, though established in Pūr. Mīm., are again dealt with here in order to show that vidyā is enjoined meditation. The alternative view that knowledge arising from the syntactical meaning of certain scriptural texts leads to liberation has been criticised in Vol. I (pp. 13-15).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि कर्मकाण्ड के "शब्दान्तरे कर्म भेदः" इत्यादि सूत्रों से उक्त विषय सिद्धान्त रूप से निर्णीत हो जाता है, फिर भी वेदांत वाक्यों में अविधेय ज्ञान का विधान मिलता है इस कुदृष्टि के निराकरण के लिए उक्त प्रसंग को पुनः उठाया गया, जिससे इस विषय में जो भ्रामक दृष्टिकोण है वह ठीक हो जाय।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -661,9 +715,22 @@ Although this idea is established in the earlier (Karma-)kāṇḍa under the ap
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meditations, therefore, are separate ones.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is conclusively established that there is distinction among the vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए विद्याभेद ही निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -680,16 +747,6 @@ The meditations, therefore, are separate ones.--
 अत एव सिद्धान्ते साध्यापूर्व-भेदाङ्गीकारेण भेद-समर्थनं चायुक्तम्;  
 तेषां विधेयत्वे ऽपि नैक्य-शङ्का श्रवणादि-स्वरूप-भेदस्य लोक-सिद्धत्वात्, अज्ञात-प्रतीति-श्रुतार्थ-प्रतिष्ठापन-वैशद्य-रूप-कार्य-भेदस्य प्रसिद्धत्वाच् च ॥ 56 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is conclusively established that there is distinction among the vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए विद्याभेद ही निश्चित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -699,9 +756,12 @@ Therefore, it is conclusively established that there is distinction among the vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'difference of words and the rest.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -17,9 +17,17 @@ title = "०७ पशुपत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 36\. (The system) of the Lord (must be disregarded), on account of inappropriateness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**७. पशुपत्यधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,11 +38,6 @@ title = "०७ पशुपत्यधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **पत्युर् असामञ्जस्यात्** ॥ २–२–३५ ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**७. पशुपत्यधिकरणम्**
 </details>
 </details>
 
@@ -47,9 +50,17 @@ title = "०७ पशुपत्यधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So far it has been shown that the doctrines of Kapila, Kaṇāda, Sugata, and the Arhat must be disregarded by men desirous of final beatitude; for those doctrines are all alike untenable and foreign to the Veda.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कपिल, कणाद, सुगत, अर्हत् आदि के मत असंगत और वेदबाह्य होने से मुमुक्षुओं के लिए अनादरणीय हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -71,11 +82,6 @@ So far it has been shown that the doctrines of Kapila, Kaṇāda, Sugata, and th
 सौगतार्हत-मत-निरासानन्तरं  
 तत्-प्रतिक्षेपस् तस्यात्यन्त-वेद-बाह्यत्व-ज्ञापनाय कृतः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कपिल, कणाद, सुगत, अर्हत् आदि के मत असंगत और वेदबाह्य होने से मुमुक्षुओं के लिए अनादरणीय हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -85,19 +91,22 @@ So far it has been shown that the doctrines of Kapila, Kaṇāda, Sugata, and th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras now declare that, for the same reasons, the doctrine of Paśupati also has to be disregarded.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदानीं पशुपतिमतस्य वेदविरोधादसामञ्जस्याच्चानादरणीयता उच्यते।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 अब पशुपति के वेदविरुद्ध असंगत मत की अनादरणीयता बतलाते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदानीं पशुपतिमतस्य वेदविरोधादसामञ्जस्याच्चानादरणीयता उच्यते।
 </details>
 </details>
 
@@ -111,19 +120,22 @@ The Sūtras now declare that, for the same reasons, the doctrine of Paśupati al
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The adherents of this view belong to four different classes – Kāpālas, Kālāmukhas, Pāśupatas, and Śaivas. All of them hold fanciful theories of Reality which are in conflict with the Veda, and invent various means for attaining happiness in this life and the next.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तन्मतानुसारिणश्चतुर्विधाः – कापालाः, कालामुखाः, पाशुपताः, शैवाश्च – इति सर्वे चैते वेदविरुद्धां तत्त्वप्रक्रियाम् ऐहिकामुष्मिकनिश्श्रेयससाधनकल्पनाश्च कल्पयन्ति।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इस मत के अनुयायी चार प्रकार के हैं— कापालिक, कालमुख, पाशुपत और शैव। ये सब वेदविरुद्ध तत्त्व प्रणाली तथा ऐहिक पारलौकिक मोक्ष साधन की कल्पना करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तन्मतानुसारिणश्चतुर्विधाः – कापालाः, कालामुखाः, पाशुपताः, शैवाश्च – इति सर्वे चैते वेदविरुद्धां तत्त्वप्रक्रियाम् ऐहिकामुष्मिकनिश्श्रेयससाधनकल्पनाश्च कल्पयन्ति।
 </details>
 </details>
 
@@ -135,9 +147,17 @@ The adherents of this view belong to four different classes – Kāpālas, Kāl�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They maintain the general material cause and the operative cause to be distinct, and the latter cause to be constituted by Paśupati. They further hold the wearing of the six so-called 'mudrā' badges and the like to be means to accomplish the highest end of man.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निमित्त और उपादान कारणों में भेद तथा पशुपति को निमित्त कारण मानते हैं। तथा मोक्ष का साधन छः मुद्राओं को धारण करना मानते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -160,11 +180,6 @@ They maintain the general material cause and the operative cause to be distinct,
 पशुपति-मतं निषेधः — तदानीम् उपादेयता, यदा तु विरोधस् तदा ऽनुपादेयता ।  
 तत्त्व-विपर्ययम् आह — **निमित्तेति** ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निमित्त और उपादान कारणों में भेद तथा पशुपति को निमित्त कारण मानते हैं। तथा मोक्ष का साधन छः मुद्राओं को धारण करना मानते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -177,20 +192,23 @@ They maintain the general material cause and the operative cause to be distinct,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus the Kāpālas say, 'He who knows the true nature of the six mudrās, who understands the highest mudrā, meditating on himself as in the position called bhagāsana, reaches Nirvāṇa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि कापालिक कहते हैं— "छः मुद्रिकाओं को जानने वाले, परमुद्रा विशारद, अपने को भगासनस्थ रूप में ध्यान करके निर्वाण प्राप्त करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 यथाहुः कापालाः – **मुद्रिकाषट्कतत्त्वज्ञः परमुद्राविशारदः।  
 भगासनस्थमात्मानं ध्यात्वा निर्वाणमृच्छति।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि कापालिक कहते हैं— "छः मुद्रिकाओं को जानने वाले, परमुद्रा विशारद, अपने को भगासनस्थ रूप में ध्यान करके निर्वाण प्राप्त करते हैं,
 </details>
 </details>
 
@@ -202,20 +220,23 @@ Thus the Kāpālas say, 'He who knows the true nature of the six mudrās, who un
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The necklace, the golden ornament, the earring, the head-jewel, ashes, and the sacred thread are called the six mudrās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कंठिका, रुचक, कुंडल और शिखामणि तथा भस्म और यज्ञोपवीत, ये छः मुद्रायें हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 कण्ठिका रुचकं चैव कुण्डलं च शिखामणिः।  
 भस्म यज्ञोपवीतं च मुद्राषट्कं प्रचक्षते ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कंठिका, रुचक, कुंडल और शिखामणि तथा भस्म और यज्ञोपवीत, ये छः मुद्रायें हैं,
 </details>
 </details>
 
@@ -227,19 +248,22 @@ The necklace, the golden ornament, the earring, the head-jewel, ashes, and the s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 He whose body is marked with these is not born here again.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-आभिर्मुद्रितदेहस्तु न भूय इह जायते** (शैवागमः) इत्यादिकम्।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इन छहों से जिसका देह मुद्रित है, वह पुनः जन्म नहीं लेता।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+आभिर्मुद्रितदेहस्तु न भूय इह जायते** (शैवागमः) इत्यादिकम्।
 </details>
 </details>
 
@@ -252,9 +276,17 @@ He whose body is marked with these is not born here again.'--
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly the Kālāmukhas teach that the means for obtaining all desired results in this world as well as the next are constituted by certain practices – such as using a skull as a drinking vessel, smearing oneself with the ashes of a dead body, eating the flesh of such a body, carrying a heavy stick, setting up a liquor-jar and using it as a platform for making offerings to the gods, and the like.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा कालमुख भी कपालपात्र में भोजन, शवभस्म स्नान, उसी का भक्षण, लगुडधारण, मद्यकुंभस्थापन, उसी से देवता का पूजन आदि को ऐहिक-आमुष्मिक फल का साधन कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -265,11 +297,6 @@ Similarly the Kālāmukhas teach that the means for obtaining all desired result
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अनुष्ठान-पर्यायम् आह — **तथेति** ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा कालमुख भी कपालपात्र में भोजन, शवभस्म स्नान, उसी का भक्षण, लगुडधारण, मद्यकुंभस्थापन, उसी से देवता का पूजन आदि को ऐहिक-आमुष्मिक फल का साधन कहते हैं।
 </details>
 </details>
 
@@ -282,20 +309,23 @@ Similarly the Kālāmukhas teach that the means for obtaining all desired result
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'A bracelet made of Rudrāksha-seeds on the arm, matted hair on the head, a skull, smearing oneself with ashes, &c.'--all this is well known from the sacred writings of the Saivas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"हाथ में रुद्राक्ष का कंकण, मस्तक पर एक जटा, नरकपाल ग्रहण और भस्म स्नान" इत्यादि शैवागमों में प्रसिद्ध आचार हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
 
 **रुद्राक्षकङ्कणं हस्ते जटा चैका च मस्तके।  
 कपालं भस्मना स्नानम्** (शैवागमः) इत्यादि च प्रसिद्धं शैवागमेषु।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"हाथ में रुद्राक्ष का कंकण, मस्तक पर एक जटा, नरकपाल ग्रहण और भस्म स्नान" इत्यादि शैवागमों में प्रसिद्ध आचार हैं।
 </details>
 </details>
 
@@ -311,19 +341,22 @@ Similarly the Kālāmukhas teach that the means for obtaining all desired result
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 They also hold that by some special ceremonial performance men of different castes may become Brāhmaṇas and reach the highest āśrama: 'by merely entering on the initiatory ceremony (dīkshā) a man becomes a Brāhmaṇa at once; by undertaking the kāpāla rite a man becomes at once an ascetic.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा केनचित्क्रियाविशेषेण विजातीयानामपि ब्राह्मण्यप्राप्तिमुत्तमाश्रमप्राप्तिं चाहुः – **दीक्षाप्रवेशमात्रेण ब्राह्मणो भवति क्षणात् । कापालं व्रतमास्थाय यतिर्भवति मानवः** (शैवागमः) इति॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 तथा किन्हीं विशेष क्रियाओं से विजातीयों की भी ब्राह्मणत्व प्राप्ति और उत्तम आश्रम प्राप्ति बतलाते हैं— "दीक्षा प्रवेश मात्र से तत्काल ब्राह्मण हो जाता है तथा कापाल व्रत में स्थित होकर मानव यति हो जाता है।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा केनचित्क्रियाविशेषेण विजातीयानामपि ब्राह्मण्यप्राप्तिमुत्तमाश्रमप्राप्तिं चाहुः – **दीक्षाप्रवेशमात्रेण ब्राह्मणो भवति क्षणात् । कापालं व्रतमास्थाय यतिर्भवति मानवः** (शैवागमः) इति॥
 </details>
 </details>
 
@@ -337,9 +370,17 @@ They also hold that by some special ceremonial performance men of different cast
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 With regard to these views the Sūtra says 'of pati, on account of inappropriateness.' A 'not' has here to be supplied from Sūtra 32.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत के निराकरण के लिए "पत्युरसामंजस्यात्" सूत्र प्रस्तुत किया जाता है, "नैकस्मिन्" इत्यादि पूर्व सूत्र से इस सूत्र में भी "न" शब्द का अनुवर्त्तन होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -353,11 +394,6 @@ With regard to these views the Sūtra says 'of pati, on account of inappropriate
 सिद्धान्तः — **तत्रेदम् उच्यते - पत्युर् असामञ्जस्यात्** इति । ... ... वेद-विरुद्ध-तत्त्वोपासनानुष्ठानाभिधानात् पशुपति-मतम् अनादरणीयम् एव ॥ ३५ ॥
 
 **तत्रेदम्** इत्यादि ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत के निराकरण के लिए "पत्युरसामंजस्यात्" सूत्र प्रस्तुत किया जाता है, "नैकस्मिन्" इत्यादि पूर्व सूत्र से इस सूत्र में भी "न" शब्द का अनुवर्त्तन होगा।
 </details>
 </details>
 
@@ -381,19 +417,22 @@ With regard to these views the Sūtra says 'of pati, on account of inappropriate
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The system of Paśupati has to be disregarded
 </details>
 
-<details><summary>मूलम्</summary>
-
-मतं नारदणीयम्;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 पति अर्थात् पशुपति का मत अनादरणीय है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+मतं नारदणीयम्;
 </details>
 </details>
 
@@ -417,19 +456,22 @@ The system of Paśupati has to be disregarded
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because it is inappropriate,
 </details>
 
-<details><summary>मूलम्</summary>
-
-असामञ्जस्यात्।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 क्योंकि वह असंगत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+असामञ्जस्यात्।
 </details>
 </details>
 
@@ -440,19 +482,22 @@ because it is inappropriate,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. because the different views and practices referred to are opposed to one another and in conflict with the Veda.
 </details>
 
-<details><summary>मूलम्</summary>
-
-असामञ्जस्यं च अन्योन्यव्याघातात् वेदविरोधाच्च।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 परस्पर विरुद्धता और वेदविरुद्धता होने से इसका तालमेल नहीं बैठता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+असामञ्जस्यं च अन्योन्यव्याघातात् वेदविरोधाच्च।
 </details>
 </details>
 
@@ -463,9 +508,17 @@ i.e. because the different views and practices referred to are opposed to one an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The different practices enumerated above, the wearing of the six mudrās and so on, are opposed to each other;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छः मुद्राओं का धारण करना, भगासनस्थ होकर ध्यान करना, सुराकुम्भ स्थापन करना, उसी से देवार्चन करना, गूढ़ आचार करना, श्मशान भस्म से स्नान करना तथा प्रणवोच्चारण पूर्वक ध्यान करना इत्यादि विरुद्धतायें हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -485,11 +538,6 @@ The different practices enumerated above, the wearing of the six mudrās and so 
 एक-तन्त्रोक्तार्थस् तन्त्रान्तरेण दूषित इत्य् अन्योन्य-व्याघाताद् उपहतं न केवलं वेद-विरोधाद् इत्य् अर्थः ।  
 मुद्रिका-षट्क-धारणादयो बहुषु तन्त्रेषूक्ताः क्रमेण परिगणिताः, न त्व् एकत्र ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छः मुद्राओं का धारण करना, भगासनस्थ होकर ध्यान करना, सुराकुम्भ स्थापन करना, उसी से देवार्चन करना, गूढ़ आचार करना, श्मशान भस्म से स्नान करना तथा प्रणवोच्चारण पूर्वक ध्यान करना इत्यादि विरुद्धतायें हैं।
-</details>
 </details>
 
 ## वेदविरोधायत्तानौचित्योपपादनम्
@@ -501,19 +549,22 @@ The different practices enumerated above, the wearing of the six mudrās and so 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and moreover the theoretical assumptions of those people, their forms of devotion and their practices, are in conflict with the Veda.
 </details>
 
-<details><summary>मूलम्</summary>
-
-वेदविरुद्धं चेदं तत्त्वपरिकल्पनमुपासनमाचारश्च।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 तत्त्व परिकल्पना, उपासना और आचार में यह मत वेदविरुद्ध है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वेदविरुद्धं चेदं तत्त्वपरिकल्पनमुपासनमाचारश्च।
 </details>
 </details>
 
@@ -531,9 +582,17 @@ and moreover the theoretical assumptions of those people, their forms of devotio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the Veda declares that Nārāyaṇa who is the highest Brahman is alone the operative and the substantial cause of the world, 'Nārāyaṇa is the highest Brahman, Nārāyaṇa is the highest Reality, Nārāyaṇa is the highest light, Nārāyaṇa is the highest Self'; 'That thought, may I be many, may I grow forth' (Cḥ. Up. VI, 2, 3); 'He desired, may I be many, may I grow forth' (Taitt. Up. II, 6, 1), and so on.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदों में परब्रह्म नारायण को ही जगत् का निमित्त और उपादान कारण बतलाया गया है— "नारायण ही परब्रह्म, नारायण ही परं तत्त्व, नारायण ही परं ज्योति और नारायण ही परमात्मा हैं", "उन्होंने ईक्षण किया कि मैं अनेक रूपों में व्यक्त हो जाऊँ", "उन्होंने कामना की कि अनेक होकर जन्म लूँ", "उन्होंने अपनी स्वयं सृष्टि की" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -550,11 +609,6 @@ For the Veda declares that Nārāyaṇa who is the highest Brahman is alone the 
 
 वैदिक-पक्षस्य तद्-वैषम्यम् आह — **वेदाः खल्व्** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदों में परब्रह्म नारायण को ही जगत् का निमित्त और उपादान कारण बतलाया गया है— "नारायण ही परब्रह्म, नारायण ही परं तत्त्व, नारायण ही परं ज्योति और नारायण ही परमात्मा हैं", "उन्होंने ईक्षण किया कि मैं अनेक रूपों में व्यक्त हो जाऊँ", "उन्होंने कामना की कि अनेक होकर जन्म लूँ", "उन्होंने अपनी स्वयं सृष्टि की" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -569,9 +623,17 @@ For the Veda declares that Nārāyaṇa who is the highest Brahman is alone the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the texts declare meditation on the Supreme Person, who is the highest Brahman, to be the only meditation which effects final release; cp. 'I know that great Person of sunlike lustre beyond the darkness. A man who knows him passes over death; there is no other path to go' (Śvet. Up. III, 8).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म परमपुरुष के ज्ञान को ही मोक्ष का साधन, उपासना बतलाया गया है— "अज्ञान से अतीत, आदित्यवर्ण इस महान पुरुष को मैं जानता हूँ, साधक पुरुष इस प्रकार जानकर इस लोक में ही अमर हो जाता है, उनको पाने का इसके अतिरिक्त कोई दूसरा मार्ग नहीं है" इत्यादि रूप से सारे ही वेदांत वाक्य एक ही तत्त्व का प्रतिपादन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -588,11 +650,6 @@ In the same way the texts declare meditation on the Supreme Person, who is the h
 
 **एकतां गताः** — सर्व-शाखा-प्रत्यय-न्यायाद् इति भावः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म परमपुरुष के ज्ञान को ही मोक्ष का साधन, उपासना बतलाया गया है— "अज्ञान से अतीत, आदित्यवर्ण इस महान पुरुष को मैं जानता हूँ, साधक पुरुष इस प्रकार जानकर इस लोक में ही अमर हो जाता है, उनको पाने का इसके अतिरिक्त कोई दूसरा मार्ग नहीं है" इत्यादि रूप से सारे ही वेदांत वाक्य एक ही तत्त्व का प्रतिपादन करते हैं।
-</details>
 </details>
 
 ## श्रुतिभिः मोक्षसाधनभूतोपासनाङ्गोपदेशः
@@ -607,19 +664,22 @@ In the same way the texts declare meditation on the Supreme Person, who is the h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in the same way all texts agree in declaring that the works subserving the knowledge of Brahman are only those sacrificial and other works which the Veda enjoins on men in the different castes and stages of life: 'Him Brāhmaṇas seek to know by the study of the Veda, by sacrifice, by gifts, by penance, by fasting. Wishing for that world only, mendicants wander forth from their homes' (Br̥. Up. XI, 4, 22).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदितिकर्तव्यताभूतं कर्म च वेदविहितवर्णाश्रमसम्बन्धि यज्ञादिकमेव वदन्ति – **तमेतं वेदानुवचनेन ब्राह्मणा विवदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन** (बृ.६.४.२२) इत्यादयः।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 वेदविहित वर्णाश्रमानुगत यज्ञ आदि को ही मोक्षोपाय का अंगीभूत कर्म बतलाया गया है— "ब्राह्मण वेदाध्ययन, वेदोक्त यज्ञ, दान, तप और अनाशक द्वारा उसको जानने की इच्छा करते हैं", "इसी प्रकार संन्यासी आत्मलोक प्राप्त करने की कामना से संन्यास ग्रहण करते हैं" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदितिकर्तव्यताभूतं कर्म च वेदविहितवर्णाश्रमसम्बन्धि यज्ञादिकमेव वदन्ति – **तमेतं वेदानुवचनेन ब्राह्मणा विवदिषन्ति यज्ञेन दानेन तपसाऽनाशकेन** (बृ.६.४.२२) इत्यादयः।
 </details>
 </details>
 
@@ -634,9 +694,17 @@ And in the same way all texts agree in declaring that the works subserving the k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In some texts enjoining devout meditation, and so on, we indeed meet with terms such as Prajāpati, Śiva, Indra, Ākāśa, Prāṇa, &c., but that these all refer to the supreme Reality established by the texts concerning Nārāyaṇa – the aim of which texts it is to set forth the highest Reality in its purity--, we have already proved under I, 1, 30.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपासना विधायक किन्हीं-किन्हीं वाक्यों में कहे गए प्रजापति, शिव, इन्द्र, आकाश और प्राण आदि शब्दों को नारायण ही मानना चाहिए—तैत्तिरीयोपनिषद् के नारायण अनुवाक से ऐसा ही सिद्ध होता है, इसका प्रतिपादन हम "शास्त्रदृष्ट्या तूपदेशो वामदेववत्" सूत्र में कर चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -660,11 +728,6 @@ In some texts enjoining devout meditation, and so on, we indeed meet with terms 
 नारायणानुवाकस्य तु उपासन-विध्याद्य्-अन्य-परत्वाभावाद् उपास्य-विशेष-निर्णयैक-परत्वम् अस्ति,  
 अतस् तद्-अनुगुणार्थत्वं "शम्भुर् आकाशे"त्यादि-वाक्यानाम् अभ्युपगन्तव्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपासना विधायक किन्हीं-किन्हीं वाक्यों में कहे गए प्रजापति, शिव, इन्द्र, आकाश और प्राण आदि शब्दों को नारायण ही मानना चाहिए—तैत्तिरीयोपनिषद् के नारायण अनुवाक से ऐसा ही सिद्ध होता है, इसका प्रतिपादन हम "शास्त्रदृष्ट्या तूपदेशो वामदेववत्" सूत्र में कर चुके हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -682,9 +745,17 @@ In some texts enjoining devout meditation, and so on, we indeed meet with terms 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way we have proved under Sū. I, 1, 2 that in texts treating of the creation of the world, such as 'Being only this was in the beginning,' and the like, the words _Being_, _Brahman_, and so on, denote nobody else but Nārāyaṇa, who is set forth as the universal creator in the account of creation given in the text, 'Alone indeed there was Nārāyaṇa, not Brahmā, not Iśāna – he being alone did not rejoice' (Mahopanishad I).--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा— "सृष्टि के पूर्व एक नारायण ही थे, ब्रह्मा, ईशान आदि कोई न थे" इत्यादि से प्रारंभ करके "वह अकेले रमण नहीं करते" इत्यादि सृष्टि वाक्य में जिन नारायण को स्रष्टा बतलाया गया है, उन्हें ही समान प्रकरण में— "हे सौम्य! सृष्टि के पूर्व यह जगत् सत् ही था" इत्यादि में साधारण सत् शब्द से बतलाया गया है। "जन्माद्यस्य यतः" सूत्र में इसका विवेचन हो चुका है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -709,11 +780,6 @@ In the same way we have proved under Sū. I, 1, 2 that in texts treating of the 
 **जन्माद्यस्य यत** इत्य् अत्र प्रतिपादितम् इति — "यतो वा इमानि" इत्यादि-वाक्ये अस्यार्थस्याभिप्रेतत्वात् सूत्र-कारेणापि तथा ऽभिप्रेतम् इत्य् अर्थः;  
 जन्मादि-सूत्र-भाष्ये **परस्मात् पुंस** इत्य् अन्तेनायम् अर्थः सूचितः ॥ ३५ ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा— "सृष्टि के पूर्व एक नारायण ही थे, ब्रह्मा, ईशान आदि कोई न थे" इत्यादि से प्रारंभ करके "वह अकेले रमण नहीं करते" इत्यादि सृष्टि वाक्य में जिन नारायण को स्रष्टा बतलाया गया है, उन्हें ही समान प्रकरण में— "हे सौम्य! सृष्टि के पूर्व यह जगत् सत् ही था" इत्यादि में साधारण सत् शब्द से बतलाया गया है। "जन्माद्यस्य यतः" सूत्र में इसका विवेचन हो चुका है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -723,19 +789,22 @@ In the same way we have proved under Sū. I, 1, 2 that in texts treating of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the Paśupati theory thus teaches principles, meditations and acts conflicting with the Veda, it must be disregarded.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो वेदविरुद्धतत्त्वोपासनानुष्ठानाभिधानात् पशुपतिमतम् अनादरणीयमेव॥३५॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 वेदविरुद्ध तत्त्व की उपासना का प्रतिपादक पाशुपत सिद्धान्त निश्चय ही अनादरणीय है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो वेदविरुद्धतत्त्वोपासनानुष्ठानाभिधानात् पशुपतिमतम् अनादरणीयमेव॥३५॥
 </details>
 </details>
 
@@ -748,9 +817,12 @@ As the Paśupati theory thus teaches principles, meditations and acts conflictin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 37\. And on account of the impossibility of rulership.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -771,9 +843,17 @@ As the Paśupati theory thus teaches principles, meditations and acts conflictin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those who stand outside the Veda arrive through inference at the conclusion that the Lord is a mere operative cause.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदविरुद्ध पाशुपतों के अनुमान से यदि ईश्वर की ही निमित्तकारण रूप से कल्पना करेंगे,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -790,11 +870,6 @@ Those who stand outside the Veda arrive through inference at the conclusion that
 तेषां वक्ष्यमाणत्व-बुद्ध्या शास्त्र-योन्य्-अधिकरणे कण्ठोक्त्य्-अभावः ।  
 वक्ष्यमाण-दूषणस्य स्वास्पर्शित्वाय आह — **वेद-बाह्यानाम्** इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदविरुद्ध पाशुपतों के अनुमान से यदि ईश्वर की ही निमित्तकारण रूप से कल्पना करेंगे,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -804,19 +879,22 @@ Those who stand outside the Veda arrive through inference at the conclusion that
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This being so, they must prove the Lord's being the ruler (of the material cause) on the basis of observation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा सति दृष्टानुसारेण कुलालादिवदधिष्ठानं कर्तव्यम्;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 तो उन्हें निमित्त कारण रूप से दीखने वाले कुम्हार आदि की तरह ही मानना पड़ेगा।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा सति दृष्टानुसारेण कुलालादिवदधिष्ठानं कर्तव्यम्;
 </details>
 </details>
 
@@ -827,19 +905,22 @@ This being so, they must prove the Lord's being the ruler (of the material cause
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But it is impossible to prove that the Lord is the ruler of the Pradhāna in the same way as the potter e.g. is the ruler of the clay. For the Lord is without a body,
 </details>
 
-<details><summary>मूलम्</summary>
-
-न च कुलालादेर्मृदाद्यधिष्ठानवत्पशुपतेर्निमित्तभूतस्य प्रधानाधिष्ठानमुपपद्यते, अशरीरत्वात्;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 कुम्हार आदि जैसे मिट्टी आदि उपादानों से निर्माण करते हैं वैसे ही पशुपति प्रधान से निर्माण नहीं कर सकते क्योंकि वह अशरीरी हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न च कुलालादेर्मृदाद्यधिष्ठानवत्पशुपतेर्निमित्तभूतस्य प्रधानाधिष्ठानमुपपद्यते, अशरीरत्वात्;
 </details>
 </details>
 
@@ -852,9 +933,17 @@ But it is impossible to prove that the Lord is the ruler of the Pradhāna in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while the power of ruling material causes is observed only in the case of embodied beings such as potters. Nor may you have recourse to the hypothesis of the Lord being embodied; for – as we have shown under I, 1, 3--there arise difficulties whether that body, which as body must consist of parts, be viewed as eternal or as non-eternal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शरीर वाले कुम्हार आदि में ही निर्माण शक्ति देखी जाती है, ईश्वर को शरीर वाला कभी माना नहीं जा सकता, क्योंकि उनका सांगोपांग शरीर मानने से नित्यता और अनित्यता का दोष होगा, जिसे कि "शास्त्रयोनित्वात्" में बतला चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -869,11 +958,6 @@ while the power of ruling material causes is observed only in the case of embodi
 **अधिष्ठानानुपपत्तेश् च** ।  
 वक्ष्यमाण-दूषणस्य स्वास्पर्शित्वायाह — **वेद-बाह्यानाम्** । इति ॥ ३६ ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शरीर वाले कुम्हार आदि में ही निर्माण शक्ति देखी जाती है, ईश्वर को शरीर वाला कभी माना नहीं जा सकता, क्योंकि उनका सांगोपांग शरीर मानने से नित्यता और अनित्यता का दोष होगा, जिसे कि "शास्त्रयोनित्वात्" में बतला चुके हैं।
-</details>
 </details>
 
 ## अशरीरस्यैव चेश्वरस्य प्रधानाधिष्ठातृत्वायोगः
@@ -885,9 +969,12 @@ while the power of ruling material causes is observed only in the case of embodi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 38\. If you say, as in the case of the organs; we deny this, on account of enjoyment and so on.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -911,9 +998,17 @@ while the power of ruling material causes is observed only in the case of embodi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It may possibly be said that, in the same way as the enjoying (individual) soul, although in itself without a body, is seen to rule the sense-organs, the body, and so on, the great Lord also, although without a body, may rule the Pradhāna. But this analogy cannot be allowed 'on account of enjoyment,' and so on. The body's being ruled by the soul is due to the unseen principle in the form of good and evil works, and has for its end the requital of those works. Your analogy would thus imply that the Lord also is under the influence of an unseen principle, and is requited for his good and evil works.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अशरीरी होते हुए भी भोक्ता जीव को जैसे देह और इन्द्रिय आदि में अधिष्ठान करते देखा जाता है वैसे ही महेश्वर भी अशरीरी होते हुए प्रधान से सृष्टि करते हैं—ऐसा नहीं कह सकते, ऐसा मानने से भोग आदि की संभावना होगी। जीव का जो देह इन्द्रिय आदि में अधिष्ठान है वह पुण्य-पाप कर्मों के फल भोगने के लिए है, वैसे ही पशुपति में भी पुण्य-पाप कर्म और उसके फल भोगने की स्थिति होगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -944,11 +1039,6 @@ It may possibly be said that, in the same way as the enjoying (individual) soul,
 
 एवं स्व-पर-निर्वाहकत्वेन परिहारः ॥ ३७ ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अशरीरी होते हुए भी भोक्ता जीव को जैसे देह और इन्द्रिय आदि में अधिष्ठान करते देखा जाता है वैसे ही महेश्वर भी अशरीरी होते हुए प्रधान से सृष्टि करते हैं—ऐसा नहीं कह सकते, ऐसा मानने से भोग आदि की संभावना होगी। जीव का जो देह इन्द्रिय आदि में अधिष्ठान है वह पुण्य-पाप कर्मों के फल भोगने के लिए है, वैसे ही पशुपति में भी पुण्य-पाप कर्म और उसके फल भोगने की स्थिति होगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -958,19 +1048,22 @@ It may possibly be said that, in the same way as the enjoying (individual) soul,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Lord cannot therefore be a ruler.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो नाधिष्ठानसम्भवः ॥३७॥
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए पशुपति का अधिष्ठान नहीं हो सकता।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो नाधिष्ठानसम्भवः ॥३७॥
 </details>
 </details>
 
@@ -983,9 +1076,12 @@ The Lord cannot therefore be a ruler.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 39\. Finiteness or absence of omniscience.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1006,19 +1102,22 @@ The Lord cannot therefore be a ruler.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Or' here has the sense of 'and.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-वा शब्दश्चार्थे;
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 सूत्रस्थ वा शब्द च के अर्थ में प्रयुक्त है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वा शब्दश्चार्थे;
 </details>
 </details>
 
@@ -1031,19 +1130,22 @@ The Lord cannot therefore be a ruler.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the Lord is under the influence of the adr̥shṭa, it follows that, like the individual soul, he is subject to creation, dissolution, and so on, and that he is not omniscient. The Paśupati theory cannot therefore be accepted.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-पशुपतेः पुण्यापुण्यरूपादृष्टवत्त्वे जीववदन्तवत्त्वं सृष्टिसंहाराद्यास्पदत्वम् असर्वज्ञता च स्यादित्यनारदणीयमेवेदं मतम् ।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 पशुपति का यदि पुण्य-अपुण्य रूप अदृष्ट संबंध स्वीकारेंगे तो जीव की तरह उनकी भी अंतवत्ता, सृष्टि-संहार और असर्वज्ञता हो जावेगी, इसलिए यह मत अनादरणीय ही है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पशुपतेः पुण्यापुण्यरूपादृष्टवत्त्वे जीववदन्तवत्त्वं सृष्टिसंहाराद्यास्पदत्वम् असर्वज्ञता च स्यादित्यनारदणीयमेवेदं मतम् ।
 </details>
 </details>
 
@@ -1057,19 +1159,22 @@ If the Lord is under the influence of the adr̥shṭa, it follows that, like the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is true that the Sūtra, 'but in case of conflict (with Scripture) it is not to be regarded' (Pū. Mī. Sū. I, 3, 3), has already established the non-acceptability of all views contrary to the Veda; the present adhikaraṇa, however, raises this question again in order specially to declare that the Paśupati theory is contrary to the Veda.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**विरोधे त्वनपेक्षं स्यात्** (पू.मी.१.१.३) इत्यादिना वेदविरुद्धस्यानारदणीयत्वे सिद्धेऽपि पशुपतिमतस्य वेदविरुद्धताख्यापनार्थं पत्युरसामञ्जस्यात् इति पुनरारम्भः।
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 "वेद विरुद्ध होने से उपेक्षणीय है" इस वाक्य के अनुसार अनादरणीय सिद्ध होने पर भी, इस मत की वेदविरुद्धता बतलाने के लिए "पत्युरसामंजस्यात्" सूत्र से उसी बात को पुनः आरंभ किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**विरोधे त्वनपेक्षं स्यात्** (पू.मी.१.१.३) इत्यादिना वेदविरुद्धस्यानारदणीयत्वे सिद्धेऽपि पशुपतिमतस्य वेदविरुद्धताख्यापनार्थं पत्युरसामञ्जस्यात् इति पुनरारम्भः।
 </details>
 </details>
 
@@ -1082,9 +1187,17 @@ It is true that the Sūtra, 'but in case of conflict (with Scripture) it is not 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Although the Pāśupata and the Śaiva systems exhibit some features which are not altogether contrary to the Veda, yet they are unacceptable because they rest on an assumption contrary to the Veda, viz. of the difference of the general, instrumental and material causes, and imply an erroneous interchange of higher and lower entities.--Here terminates the adhikaraṇa of 'Paśupati.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि पाशुपत और शैवमत की कुछ मान्यतायें वेद से अविरुद्ध भी प्रतीत होती हैं तथापि— वेदविरुद्ध निमित्त और उपादान कारणों की भेद कल्पना, परापर तत्त्व की विपर्यय कल्पना ही जब इस मत के मूल सिद्धान्त हैं तो उसी से सारा मत असंगत हो जाता है, "असामंजस्यात्" से यही बात कही गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1327,11 +1440,6 @@ Although the Pāśupata and the Śaiva systems exhibit some features which are n
 सर्व-मुक्तिम् अनिच्छतां पक्षे त्व् अमुक्तात्म-विषयम् ईशनं सम्भवतीति न तस्य निर्विषयत्व-प्रसङ्गः, सर्व-मोक्षाभावश् चात्मानन्त्याद् उपपद्यत इत्य् उक्तम् ।  
 नन्व् एकोपाधि-गृहीतानां भिन्नानां घटादीनां सङ्ख्येयत्व-दर्शनात् तद्-विपरीतम् आनन्त्यं श्रुतिम् अनपेक्ष्य तर्क-मात्रेण कल्पयितुम् अशक्यम् इति चेत् — न, अनादीनां निमेष-काष्ठा-कला-मुहूर्तोपाधीनाम् असङ्ख्येयत्वस्य सर्वाभ्युपगन्तव्यत्वेन तेष्व् एकोपाधि-गृहीतत्वे सति भिन्नत्वस्य व्यभिचाराद् इति ॥ * ॥  
 ॥ इति पशुपत्य्-अधिकरणम् ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि पाशुपत और शैवमत की कुछ मान्यतायें वेद से अविरुद्ध भी प्रतीत होती हैं तथापि— वेदविरुद्ध निमित्त और उपादान कारणों की भेद कल्पना, परापर तत्त्व की विपर्यय कल्पना ही जब इस मत के मूल सिद्धान्त हैं तो उसी से सारा मत असंगत हो जाता है, "असामंजस्यात्" से यही बात कही गई है।
 </details>
 </details>
 

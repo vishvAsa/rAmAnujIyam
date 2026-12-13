@@ -17,9 +17,19 @@ title = "०६ जगद्व्यापारवर्जाधिकरण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 17. With the exception of world-energy; on account of leading subject-matter and of non-proximity.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 17. Jagadvyāpāravarjaṁ prakaraṇād asannihitatvāchcha (540)**
+
+Except in the matter of the activity relating to (the creation etc. of) the world (the released souls possess all the powers belonging to the Lord), because of (the Lord being) the topic in the contexts (wherein the above activity is referred to) and because also of the remoteness (of the released souls therefrom).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०६ जगद्व्यापारवर्जाधिकरण�
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 जगद्-व्यापार-वर्जं प्रकरणाद् असन्निहितत्वाच् च ॥ 4-4-17 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 17. Jagadvyāpāravarjaṁ prakaraṇād asannihitatvāchcha (540)**
-
-Except in the matter of the activity relating to (the creation etc. of) the world (the released souls possess all the powers belonging to the Lord), because of (the Lord being) the topic in the contexts (wherein the above activity is referred to) and because also of the remoteness (of the released souls therefrom).
 </details>
 </details>
 
@@ -50,9 +53,22 @@ Except in the matter of the activity relating to (the creation etc. of) the worl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The doubt here presents itself whether the power of the released soul is a universal power such as belongs to the Supreme Person, extending to the creation, sustentation, and so on, of the worlds; or is limited to the intuition of the Supreme Person.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The doubt here is whether the power and glory of the released self includes also that lordship of all things which involves the creation of the world etc. and which is peculiar to the Supreme Person, or whether, devoid of those (activities), it relates merely to the experience of the Supreme Person.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्त को क्या जगत की सृष्टि आदि का परमात्मा की तरह सर्वेश्वरत्व का असाधारण सामर्थ्य भी प्राप्त हो जाता है अथवा केवल परमात्मा की तरह आनंदानुभव मात्र ही प्राप्त होता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -104,16 +120,6 @@ The doubt here presents itself whether the power of the released soul is a unive
 यदि *"अनावृत्तिः शब्दा"* दित्य् अधिकरणान्तरं तदाऽनावृत्त्य्-अनुबन्धिनी विचार-परम्परा पृथग् अनुसन्धेया ।  
 तादर्थ्य-सम्भवस् तु सङ्गतिमात्रोपयोगीति द्रष्टव्यः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The doubt here is whether the power and glory of the released self includes also that lordship of all things which involves the creation of the world etc. and which is peculiar to the Supreme Person, or whether, devoid of those (activities), it relates merely to the experience of the Supreme Person.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुक्त को क्या जगत की सृष्टि आदि का परमात्मा की तरह सर्वेश्वरत्व का असाधारण सामर्थ्य भी प्राप्त हो जाता है अथवा केवल परमात्मा की तरह आनंदानुभव मात्र ही प्राप्त होता है?
-</details>
 </details>
 
 ## युक्त्या पूर्वः पक्षः
@@ -125,14 +131,17 @@ The doubt here is whether the power and glory of the released self includes also
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 किं युक्तम् ?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning?
 </details>
 </details>
 
@@ -143,17 +152,14 @@ What is it that is properly arrived at by reasoning?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The Pūrvapakshin maintains the former view.
 </details>
 
-<details><summary>मूलम्</summary>
-
-जगदीश्वरत्वमपीति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That it includes the lordship of the world also.
 </details>
@@ -164,6 +170,12 @@ That it includes the lordship of the world also.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+जगदीश्वरत्वमपीति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -171,14 +183,17 @@ That it includes the lordship of the world also.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -191,17 +206,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For he says Scripture declares that the soul reaches equality with the Supreme Person: 'Free from stain he reaches the highest equality' (Mu. Up. III, 1, 3); and moreover Scripture ascribes to the released soul the power of realising all its thoughts.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**निरञ्जनः परमं साम्यमुपैति** (मु.३.१.३) इति परमपुरुषेण परमसाम्यापत्तिश्रुतेः सत्यसङ्कल्पत्वश्रुतेश्च।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because there is the scriptural passage, "Being untainted, he (i.e., the released self) attains the highest degree of equality (with the Brahman)" (Muṇḍ. Up. III. 1. 3), which speaks of the attainment of the highest degree of equality with the Supreme Person; and because also (in regard to the released self) there is the scriptural passage speaking of willing the truth (i.e., Chhānd. Up. VIII. 7. 1).
 </details>
@@ -209,6 +221,12 @@ Because there is the scriptural passage, "Being untainted, he (i.e., the release
 <details><summary>ललित-कृष्णः</summary>
 
 "परम निरंजन की समता प्राप्त करता है" इत्यादि से ज्ञात होता है कि उसे परम पुरुष की समता प्राप्त हो जाती है, उसकी सत्य संकल्पता बतलाने वाली श्रुति से भी उक्त तथ्य की पुष्टि होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**निरञ्जनः परमं साम्यमुपैति** (मु.३.१.३) इति परमपुरुषेण परमसाम्यापत्तिश्रुतेः सत्यसङ्कल्पत्वश्रुतेश्च।
 </details>
 </details>
 
@@ -221,17 +239,14 @@ Because there is the scriptural passage, "Being untainted, he (i.e., the release
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And these two conditions are not fulfilled unless the soul possess the special powers of the Lord with regard to the government, &c., of the world.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न हि परमसाम्यसत्यसङ्कल्पत्वे सर्वेश्वरासाधारणजगन्नियमनेन विनोपपद्येते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the attribute of having the highest degree of equality and the attribute of willing the truth cannot be appropriately affirmed (of the released self) without that control of the world which is peculiar to the Supreme Person.
 </details>
@@ -242,6 +257,12 @@ Indeed, the attribute of having the highest degree of equality and the attribute
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न हि परमसाम्यसत्यसङ्कल्पत्वे सर्वेश्वरासाधारणजगन्नियमनेन विनोपपद्येते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः सत्य-सङ्कल्पत्व-परम-साम्योपपत्तये समस्त-जगन्-नियमन-रूपम् अपि मुक्तस्यैश्वर्यम् इति ॥
@@ -249,12 +270,9 @@ Indeed, the attribute of having the highest degree of equality and the attribute
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतस्सत्यसङ्कल्पत्वपरमसाम्योपपत्तये समस्तजगन्नियमनरूपमपि मुक्तस्यैश्वर्यमिति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, for fitting in appropriately the attribute of having the highest degree of equality and the attribute of willing the truth, the control of the whole world also is included in the power and glory of the released self.
 </details>
@@ -262,6 +280,12 @@ Therefore, for fitting in appropriately the attribute of having the highest degr
 <details><summary>ललित-कृष्णः</summary>
 
 परम साम्य और सत्य संकल्पत्व के आधार पर समस्त जगन्नियमन रूप ऐश्वर्य भी मुक्तात्मा में विद्यमान है, ऐसा मानना चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतस्सत्यसङ्कल्पत्वपरमसाम्योपपत्तये समस्तजगन्नियमनरूपमपि मुक्तस्यैश्वर्यमिति ॥
 </details>
 </details>
 
@@ -274,9 +298,22 @@ Therefore, for fitting in appropriately the attribute of having the highest degr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --To this the Sūtra replies, 'with the exception of world-energy.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we give the reply to it as follows: "Except in the matter of the activity relating to (the creation etc. of) the world" (Ved. Sūt. IV. 4. 17).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त कहते हैं कि—जागतिक व्यापार से रहित मुक्त का ऐश्वर्य होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -288,16 +325,6 @@ Therefore, for fitting in appropriately the attribute of having the highest degr
 
 पूर्व-पक्षम् उक्त्वा राद्धान्तम् आह — **जगद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we give the reply to it as follows: "Except in the matter of the activity relating to (the creation etc. of) the world" (Ved. Sūt. IV. 4. 17).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त कहते हैं कि—जागतिक व्यापार से रहित मुक्त का ऐश्वर्य होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -307,17 +334,9 @@ If it be so arrived at, we give the reply to it as follows: "Except in the matte
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-जगद्व्यापारः – निखिलचेतनाचेतनस्वरूपस्थितिप्रवृत्तिभेदनियमनम् ।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-सृष्ट्य्-आदेर् अपि नियमन-विशेष-रूपत्वाज् जगद्-व्यापार-शब्दोक्तिः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The activity in relation to the world is control over the distinction of the essential natures, existence and actions of all intelligent and non-intelligent things.
 </details>
@@ -328,6 +347,17 @@ The activity in relation to the world is control over the distinction of the ess
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+जगद्व्यापारः – निखिलचेतनाचेतनस्वरूपस्थितिप्रवृत्तिभेदनियमनम् ।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+सृष्ट्य्-आदेर् अपि नियमन-विशेष-रूपत्वाज् जगद्-व्यापार-शब्दोक्तिः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-वर्जं निरस्त-निखिल-तिरोधानस्य निर्व्याज-ब्रह्मानुभव-रूपं मुक्तस्यैश्वर्यम् ।
@@ -335,9 +365,22 @@ The activity in relation to the world is control over the distinction of the ess
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The released soul, freed from all that hides its true nature, possesses the power of intuitively beholding the pure Brahman, but does not possess the power of ruling and guiding the different forms of motion and rest belonging to animate and inanimate nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Free from it is that power and glory which consists of the unconditioned experience of the Brahman (as He is) and which belongs to the released self, all of whose veils (of ignorance) have been removed.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उससे रहित केवल ब्रह्मानुभव स्वरूप ही मुक्तात्मा का ऐश्वर्य होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -354,16 +397,6 @@ The released soul, freed from all that hides its true nature, possesses the powe
 
 **निर्व्याज-ब्रह्मानुभव-रूपं** — यथाऽवस्थित-ब्रह्मानुभव-रूपम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Free from it is that power and glory which consists of the unconditioned experience of the Brahman (as He is) and which belongs to the released self, all of whose veils (of ignorance) have been removed.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उससे रहित केवल ब्रह्मानुभव स्वरूप ही मुक्तात्मा का ऐश्वर्य होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -373,19 +406,22 @@ Free from it is that power and glory which consists of the unconditioned experie
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --How is this known?--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -418,9 +454,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'From subject-matter.' For it is with special reference to the highest Brahman only that the text mentions ruling and controlling power over the entire world. 'That from whence these beings are born, that through which they live when born, that into which they enter at death, endeavour to know that; that is Brahman' (Taitt. Up. III, 1, 1). If such universal ruling and controlling power belonged to the released soul as well, it would not be used – as the text actually uses it – for defining Brahman; for all definition rests on special individual attributes. Analogously many other texts speak of universal ruling and controlling power with exclusive reference to the Supreme Person--'Being only this was in the beginning, &c.--it thought, may I be many' (Cḥ. Up. VI, 2); 'In the beginning this was Brahman, one only – it created the most excellent Kshattra,' &c. (Br̥. Up. I, 4, 11); 'In the beginning all this was Self, one only – it thought, let me send forth these worlds' (Ait. Ār. II, 4, 1, 1); 'There was Narayaṇa alone, not Brahmā, and so on.' 'He who dwelling within the earth,' &c. (Br̥. Up. III, 7, 3).--This also follows 'from non-proximity'; for in all those places which speak of world-controlling power the context in no way suggests the idea of the released soul,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because of the topic in the contexts." Indeed, the control of the whole universe is declared in the scripture as existing (only) with reference to the Supreme Brahman, as in the following passage: "From whom all these beings are born, by whom, when born, they are all preserved, and to whom they go when they perish—do you desire to know That well; That is the Brahman" (Taitt. Up. III. 1. 1). If this control of the whole world is common to the released souls and to the Brahman, then thereby the characteristic of the Brahman, that He is the lord of the world, cannot be appropriate. Indeed, it is that which is peculiar that has the nature of a defining characteristic. Thus, we have the following and other such passages: "Existence alone, my dear child, this was in the beginning, one only, without a second. It thought, 'May I become manifold and be born'; It created the tejas" (Chhānd. Up. VI. 2. 1); "The Brahman, indeed, this one alone, was in the beginning; being one, He did not feel strong; He created the Kshatriyas of excellent quality so that they might be superior to others—those Kshatriyas among the gods, Indra, Varuṇa, Soma, Rudra, Parjanya, Yama, Mṛityu and Īśāna" (Bṛih. Up. I. 4. 11); "The Self, indeed, this alone was in the beginning; there was nothing else blinking (i.e., active); He thought, 'May I create the worlds'; He created these worlds" (Ait. Up. I. 1); and "Indeed, Nārāyaṇa alone then was, and not Brahmā, nor Īśāna, nor the sky and earth, nor the stars, nor the waters, nor fire, nor the moon, nor the sun: being alone, He did not feel happy; of Him, who was at the height of meditation......one maiden (i.e., buddhi) and ten senses (came out)" (M. Up. I. 1). The control of all the worlds is declared to exist (only) with the Supreme Person, who is the subject-matter introduced in such passages as that beginning with, "He who, dwelling in the earth, is within the earth" and ending with, "He who, dwelling in the self" (Bṛih. Up. III. 7. 3, 22). "And because also of the remoteness (of the released selves therefrom)." In all these (passages) relating to the control of all the world, there is no presence of the released soul,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+समस्त जगत के नियमन की प्रकृति, केवल परब्रह्म की ही बतलाई गई है—"जिससे ये सारे पदार्थ उत्पन्न होते हैं, जिससे स्थित और जिसमें विलीन हैं, उसे ही जानो वही ब्रह्म है" इत्यादि। यदि यह जगत् का नियमन कार्य, मुक्तात्माओं से भी साधारण रूप से साध्य हो जाय तो, यह जगदीश्वरत्व रूप से ब्रह्म के लिए नहीं कहा जा सकता, यह तो परमात्मा का असाधारण लक्षण है। तथा "सदेव सोम्येदमग्र...", "ब्रह्म वा इदमेवाग्र...", "आत्मा वा इदमेक एवाग्र...", "एको ह वै नारायण आसीत्..." इत्यादि एवं "यः पृथिव्यां तिष्ठन्...", "य आत्मनि तिष्ठन्..." इत्यादि में, निखिल जगन्नियमन रूप प्रकृति परमपुरुष की ही बतलाई गई है। यह सारा निखिल जगन्नियमन का प्रसंग मुक्तात्मा के लिए [नहीं] कहा गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -438,16 +487,6 @@ Why?
 
 **कन्या** — मनः, प्रकाशकत्वात्; कन दीप्ताव् इति धातुः ॥ 17 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because of the topic in the contexts." Indeed, the control of the whole universe is declared in the scripture as existing (only) with reference to the Supreme Brahman, as in the following passage: "From whom all these beings are born, by whom, when born, they are all preserved, and to whom they go when they perish—do you desire to know That well; That is the Brahman" (Taitt. Up. III. 1. 1). If this control of the whole world is common to the released souls and to the Brahman, then thereby the characteristic of the Brahman, that He is the lord of the world, cannot be appropriate. Indeed, it is that which is peculiar that has the nature of a defining characteristic. Thus, we have the following and other such passages: "Existence alone, my dear child, this was in the beginning, one only, without a second. It thought, 'May I become manifold and be born'; It created the tejas" (Chhānd. Up. VI. 2. 1); "The Brahman, indeed, this one alone, was in the beginning; being one, He did not feel strong; He created the Kshatriyas of excellent quality so that they might be superior to others—those Kshatriyas among the gods, Indra, Varuṇa, Soma, Rudra, Parjanya, Yama, Mṛityu and Īśāna" (Bṛih. Up. I. 4. 11); "The Self, indeed, this alone was in the beginning; there was nothing else blinking (i.e., active); He thought, 'May I create the worlds'; He created these worlds" (Ait. Up. I. 1); and "Indeed, Nārāyaṇa alone then was, and not Brahmā, nor Īśāna, nor the sky and earth, nor the stars, nor the waters, nor fire, nor the moon, nor the sun: being alone, He did not feel happy; of Him, who was at the height of meditation......one maiden (i.e., buddhi) and ten senses (came out)" (M. Up. I. 1). The control of all the worlds is declared to exist (only) with the Supreme Person, who is the subject-matter introduced in such passages as that beginning with, "He who, dwelling in the earth, is within the earth" and ending with, "He who, dwelling in the self" (Bṛih. Up. III. 7. 3, 22). "And because also of the remoteness (of the released selves therefrom)." In all these (passages) relating to the control of all the world, there is no presence of the released soul,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-समस्त जगत के नियमन की प्रकृति, केवल परब्रह्म की ही बतलाई गई है—"जिससे ये सारे पदार्थ उत्पन्न होते हैं, जिससे स्थित और जिसमें विलीन हैं, उसे ही जानो वही ब्रह्म है" इत्यादि। यदि यह जगत् का नियमन कार्य, मुक्तात्माओं से भी साधारण रूप से साध्य हो जाय तो, यह जगदीश्वरत्व रूप से ब्रह्म के लिए नहीं कहा जा सकता, यह तो परमात्मा का असाधारण लक्षण है। तथा "सदेव सोम्येदमग्र...", "ब्रह्म वा इदमेवाग्र...", "आत्मा वा इदमेक एवाग्र...", "एको ह वै नारायण आसीत्..." इत्यादि एवं "यः पृथिव्यां तिष्ठन्...", "य आत्मनि तिष्ठन्..." इत्यादि में, निखिल जगन्नियमन रूप प्रकृति परमपुरुष की ही बतलाई गई है। यह सारा निखिल जगन्नियमन का प्रसंग मुक्तात्मा के लिए [नहीं] कहा गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -457,17 +496,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence there is no reason to ascribe such power to the latter.
 </details>
 
-<details><summary>मूलम्</summary>
-
-येन जगद्व्यापारस्तस्यापि स्यात् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 so that the activity relating to the world may belong to him also. (Note 1275)
 
@@ -480,6 +516,12 @@ so that the activity relating to the world may belong to him also. (Note 1275)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+येन जगद्व्यापारस्तस्यापि स्यात् ॥
+</details>
+</details>
+
 ## मुक्ते जगद्व्यापारस्य श्रुतत्वशङ्कापरिहारौ
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -489,9 +531,19 @@ so that the activity relating to the world may belong to him also. (Note 1275)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 18. If it be said that this is not so, on account of direct teaching; we reply not so, on account of the texts declaring that which abides within the spheres of those entrusted with special functions.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 18. Pratyakshopadeśāditi chennādhikārikamaṇḍalasthokteḥ (541)**
+
+If it be said there is scriptural teaching with regard to it, it is not so, because of the statement being about those (enjoyments) which are in the spheres of those (deities) who hold offices.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -508,13 +560,6 @@ so that the activity relating to the world may belong to him also. (Note 1275)
 
 ॥ प्रत्यक्षोपदेशान् नेति चेन् नाधिकारिक-मण्डल-स्थोक्तेः ॥ 18 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 18. Pratyakshopadeśāditi chennādhikārikamaṇḍalasthokteḥ (541)**
-
-If it be said there is scriptural teaching with regard to it, it is not so, because of the statement being about those (enjoyments) which are in the spheres of those (deities) who hold offices.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -527,9 +572,22 @@ If it be said there is scriptural teaching with regard to it, it is not so, beca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, an objection is raised, certain texts directly declare that the released soul also possesses 'world-energy.' Compare 'He becomes a self-ruler; he moves in all worlds according to his wishes' (Cḥ. Up. VII, 25, 2); 'He moves through these worlds, enjoying any food he wishes, and assuming any shape he wishes' (Taitt. Up. III, 10, 5).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following passages, by pratyaksha (lit. directly), that is, by the scripture, it is taught that the activity relating to the world belongs to the released self: "He is his own ruler: he is free to move as he likes in all the worlds" (Chhānd. Up. VII. 25. 2) and "He (i.e., the released self) moves about in all these worlds, enjoying whatever things he likes and assuming whatever forms he likes" (Taitt. Up. III. 10. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि—"वह स्वतंत्र हो जाता है, उसकी सभी लोकों में स्वच्छंद गति हो जाती है" इत्यादि में, स्पष्ट रूप से मुक्तात्मा का जगद्-व्यापार दिखलाया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -549,16 +607,6 @@ But, an objection is raised, certain texts directly declare that the released so
 कामान्नित्व-काम-रूपित्व-सर्व-लोक-सञ्चार-श्रवणाज् जगतस् तद्-अधीनत्वं सिद्धम् इति मुक्तस्येश्वरत्वम् अपि स्याद् इति पूर्व-पक्षोत्थानं,  
 **प्रत्यक्षेणे**ति व्याख्येयस्य व्यासेनोपादानं, तद् व्याचष्टे — **श्रुत्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following passages, by pratyaksha (lit. directly), that is, by the scripture, it is taught that the activity relating to the world belongs to the released self: "He is his own ruler: he is free to move as he likes in all the worlds" (Chhānd. Up. VII. 25. 2) and "He (i.e., the released self) moves about in all these worlds, enjoying whatever things he likes and assuming whatever forms he likes" (Taitt. Up. III. 10. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि—"वह स्वतंत्र हो जाता है, उसकी सभी लोकों में स्वच्छंद गति हो जाती है" इत्यादि में, स्पष्ट रूप से मुक्तात्मा का जगद्-व्यापार दिखलाया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -568,17 +616,14 @@ In the following passages, by pratyaksha (lit. directly), that is, by the script
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We cannot therefore accept the restriction laid down in the last Sūtra.--Not so, the latter half of the present Sūtra declares, 'on account of the texts declaring that which abides in the spheres of those entrusted with special functions.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो न जगद्व्यापारवर्जमिति चेत् तन्न, आधिकारिकमण्डलस्थोक्तेः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, it (i.e., the glory and power of the released self) is not free from the activity relating to the world. If it be so held, it is not right to say so. "Because of the statements being about those (enjoyments) which are in the spheres of those (deities) who hold offices."
 </details>
@@ -589,6 +634,12 @@ Therefore, it (i.e., the glory and power of the released self) is not free from 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो न जगद्व्यापारवर्जमिति चेत् तन्न, आधिकारिकमण्डलस्थोक्तेः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **आधिकारिकाः** — अधिकारेषु नियुक्ता हिरण्य-गर्भादयः;
@@ -596,15 +647,18 @@ Therefore, it (i.e., the glory and power of the released self) is not free from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Those who hold offices' are those who are appointed to posts wielding authority, such as Hiraṇyagarbha;
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 आधिकारिकाः
 अधिकारेषु नियुक्ता हिरण्यगर्भादयः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Those who hold offices' are those who are appointed to posts wielding authority, such as Hiraṇyagarbha;
 </details>
 </details>
 
@@ -615,14 +669,17 @@ Therefore, it (i.e., the glory and power of the released self) is not free from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'spheres' are their worlds;
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 मण्डलानि तेषां लोकाः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'spheres' are their worlds;
 </details>
 </details>
 
@@ -633,17 +690,14 @@ Therefore, it (i.e., the glory and power of the released self) is not free from 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning of the texts quoted is that the released soul participates in the enjoyments connected with the spheres of Hiraṇyagarbha and other beings which are entrusted with special functions.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्स्थाः भोगाः मुक्तस्याकर्मवश्यस्य भवन्तीत्ययमर्थः **तस्य सर्वेषु लोकेषु कामचारो भवति** (छा.७.२५.२) इत्यादिनोच्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'those (things) which are in them' are enjoyments; the teaching that these belong to the released self, who is free from subjection to karmas, is taught in such passages as, "He is free to move as he likes in all the worlds" (Chhānd. Up. VII. 25. 2).
 </details>
@@ -654,6 +708,12 @@ The meaning of the texts quoted is that the released soul participates in the en
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्स्थाः भोगाः मुक्तस्याकर्मवश्यस्य भवन्तीत्ययमर्थः **तस्य सर्वेषु लोकेषु कामचारो भवति** (छा.७.२५.२) इत्यादिनोच्यते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अकर्म-प्रतिहत-ज्ञानो मुक्तो विकार-लोकान् ब्रह्म-विभूति-भूतान् अनुभूय यथा-कामं तृप्यतीत्य् अर्थः ।
@@ -661,9 +721,22 @@ The meaning of the texts quoted is that the released soul participates in the en
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The soul whose knowledge is no longer obstructed by Karman freely enjoys all the different worlds in which the power of Brahman manifests itself and thus is fully satisfied.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is this: the released self whose knowledge is not obstructed by karma enjoys the worlds which are produced effects and which are the manifestations of the glories of the Brahman and gets satisfied to the extent of his desires.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् निष्काम भाव का त्याग कर, मुक्तात्मा, ब्रह्म के विभूति स्वरूप विकृत लोकों का यथेच्छ उपभोग कर तृप्त हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -682,16 +755,6 @@ The soul whose knowledge is no longer obstructed by Karman freely enjoys all the
 हेयातीतस्य मुक्तस्य हेयास्पद-विकार-लोक-भोगापेक्षा कथम् इत्य् अत्राह — **अकर्मे**ति ।  
 भगवद्-विभूतित्वेनात्यन्त-भोग्यता स्याद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is this: the released self whose knowledge is not obstructed by karma enjoys the worlds which are produced effects and which are the manifestations of the glories of the Brahman and gets satisfied to the extent of his desires.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् निष्काम भाव का त्याग कर, मुक्तात्मा, ब्रह्म के विभूति स्वरूप विकृत लोकों का यथेच्छ उपभोग कर तृप्त हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -700,6 +763,19 @@ The meaning is this: the released self whose knowledge is not obstructed by karm
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus it is taught by means of this passage that he (i.e., the released soul) enjoys all the enjoyments which exist within the created worlds, that is, which exist in the worlds of those (deities) who hold offices and which are the manifestations of the glories of the Brahman:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उन्हीं विकारान्तरवर्ती आधिकारिक मंडलों के समस्त भोगों का जो कि ब्रह्म के विभूति स्वरूप हैं, अनुभव करता है, यही उक्त वाक्य का कथन है,
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -716,16 +792,6 @@ The meaning is this: the released self whose knowledge is not obstructed by karm
 एवं **कामान्नी**त्यादि-श्रुति-वाक्यं व्याख्यातम्;  
 उक्त-श्रुति-वाक्यार्थ-प्रतिपादकस्य सूत्रस्यार्थं निगमयति — **तद् एवम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus it is taught by means of this passage that he (i.e., the released soul) enjoys all the enjoyments which exist within the created worlds, that is, which exist in the worlds of those (deities) who hold offices and which are the manifestations of the glories of the Brahman:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उन्हीं विकारान्तरवर्ती आधिकारिक मंडलों के समस्त भोगों का जो कि ब्रह्म के विभूति स्वरूप हैं, अनुभव करता है, यही उक्त वाक्य का कथन है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,12 +801,9 @@ Thus it is taught by means of this passage that he (i.e., the released soul) enj
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-न जगद्व्यापारः ॥१८॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but not that he has the activity relating to the world.
 </details>
@@ -748,6 +811,12 @@ but not that he has the activity relating to the world.
 <details><summary>ललित-कृष्णः</summary>
 
 न कि जगद् व्यापार।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न जगद्व्यापारः ॥१८॥
 </details>
 </details>
 
@@ -760,9 +829,22 @@ but not that he has the activity relating to the world.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But if the released soul, no less than the soul implicated in the Saṁsāra, experiences enjoyments belonging to the sphere of change, it follows that the sum of its enjoyments is finite and limited, and that hence the released soul is no better off than the soul in the state of bondage!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may however, be said thus: If, like one subject to saṁsāra, the released soul also enjoys the enjoyments within the created worlds, then, as is the case with a bound soul, the totality of the objects of enjoyment of a released soul also will certainly be finite and will also be insignificant.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि संसारी लोगों की तरह, मुक्त भी विकारान्तरवर्ती भोगों का भोग करता है तो यही मानना चाहिए कि—मुक्तात्मा की सारी भोग्य वस्तुएं, बद्ध की तरह अन्तवान् और अल्प हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -781,16 +863,6 @@ but not that he has the activity relating to the world.
 
 उत्तर-सूत्र-शङ्काम् आह — **यदी**ति ॥ 18 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may however, be said thus: If, like one subject to saṁsāra, the released soul also enjoys the enjoyments within the created worlds, then, as is the case with a bound soul, the totality of the objects of enjoyment of a released soul also will certainly be finite and will also be insignificant.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि संसारी लोगों की तरह, मुक्त भी विकारान्तरवर्ती भोगों का भोग करता है तो यही मानना चाहिए कि—मुक्तात्मा की सारी भोग्य वस्तुएं, बद्ध की तरह अन्तवान् और अल्प हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -800,17 +872,14 @@ It may however, be said thus: If, like one subject to saṁsāra, the released s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Of this doubt the next Sūtra disposes.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, he (i.e., the Sūtrakāra) gives the answer thus:—
 </details>
@@ -821,6 +890,12 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer thus:—
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्राह –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **५४२. विकारावर्ति च तथा हि स्थितिम् आह ॥ ४–४–१९ ॥**
@@ -828,9 +903,19 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer thus:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19. That which is not within change; for thus Scripture declares the abiding (of the soul).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 19. Vikārāvarti cha tathā hi sthitim āha (542)**
+
+It (viz., the Brahman) does not at all exist subject to modification. Accordingly, the scripture speaks of the existence (of the released self in it).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -849,13 +934,6 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer thus:—
 
 मुक्तस्य सविभूतिक-ब्रह्मानुभवितृत्वेन स्थिति-वचनात् सर्वत्र काम-चारादयो भवन्ति, न नियन्तृत्वादिकम् इत्य् अर्थः ॥ 19 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 19. Vikārāvarti cha tathā hi sthitim āha (542)**
-
-It (viz., the Brahman) does not at all exist subject to modification. Accordingly, the scripture speaks of the existence (of the released self in it).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -865,9 +943,22 @@ It (viz., the Brahman) does not at all exist subject to modification. Accordingl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That which is not within change,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'In the sphere of modification', such as birth etc., It does not lie, and so It is 'not subject to modification'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जन्मादि विकार उसमें नहीं होते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -881,16 +972,6 @@ That which is not within change,
 
 अनित्य-भोगत्व-शङ्का परिह्रियते — **विकारावर्ति च तथा हि स्थितिम् आह** — **विकारावर्ति** । विकाराः । स्पष्टम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'In the sphere of modification', such as birth etc., It does not lie, and so It is 'not subject to modification'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जन्मादि विकार उसमें नहीं होते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -900,17 +981,14 @@ That which is not within change,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. the highest Brahman which is free from all change and of an absolutely perfect and blessed nature – this, together with the manifestations of its glory, is what forms the object of consciousness for the released soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-निर्धूतनिखलविकारं निखिलहेयप्रत्यनीक-कल्याणैकतानं, निरतिशयानन्दं, परं ब्रह्म सविभूतिकं, सकलकल्याणगुणमनुभवति मुक्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The released self experiences the Supreme Brahman, who has avoided all modifications, who is hostile to all evil and is the sole abode of all auspicious qualities, who is bliss unsurpassed in excellence, who is possessed of the glory of (His) manifestations, and who has all auspicious qualities.
 </details>
@@ -921,6 +999,12 @@ The released self experiences the Supreme Brahman, who has avoided all modificat
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+निर्धूतनिखलविकारं निखिलहेयप्रत्यनीक-कल्याणैकतानं, निरतिशयानन्दं, परं ब्रह्म सविभूतिकं, सकलकल्याणगुणमनुभवति मुक्तः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तद्-विभूत्य्-अन्तर्गतत्वेन विकार-वर्तिनां लोकानाम् अपि मुक्त-भोग्यत्वम् ।
@@ -928,9 +1012,22 @@ The released self experiences the Supreme Brahman, who has avoided all modificat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The worlds which are subject to change thus form objects for that soul's experience, in so far as they form part of Brahman's manifestation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even the worlds which are produced effects, owing to their being included in His glory, are the objects of enjoyment for the released soul.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उनकी विभूति के अन्तर्गत होने से उन विकारवर्ती लोकों के भोगों का भी भोग करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -941,16 +1038,6 @@ The worlds which are subject to change thus form objects for that soul's experie
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **अनुभवतु, ततः किम्** इत्य् अत्राह — **तद्-विभूति** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even the worlds which are produced effects, owing to their being included in His glory, are the objects of enjoyment for the released soul.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उनकी विभूति के अन्तर्गत होने से उन विकारवर्ती लोकों के भोगों का भी भोग करता है।
 </details>
 </details>
 
@@ -971,9 +1058,22 @@ Even the worlds which are produced effects, owing to their being included in His
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For Scripture declares that the released soul thus abides within, i.e. is conscious of the changeless highest Brahman, 'when he finds freedom from fear and an abode in that which is invisible, incorporeal, undefined, unsupported, then he obtains the fearless' (Taitt. Up. II, 7). And that the world is contained within Brahman as its manifestation is declared in the text, 'In that all the worlds abide, and no one goes beyond' (Ka. Up. II, 5, 8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, the scripture speaks of the released soul's remaining as the enjoyer in the Supreme Brahman, who is not subject to modifications and whose bliss is limitless and unsurpassed in excellence, as in passages like the following:—"Indeed, whenever he obtains fearless support in Him who is invisible, incorporeal, indefinable and homeless, then he becomes fearless" (Taitt. Up. II. 7. 1), and "Bliss indeed is He. Having obtained that very same Bliss, he (i.e., the individual self) becomes blissful" (Ibid.). And the world which is the manifestation of His glory exists there itself, because of the following scriptural passage: "In Him all the worlds are contained: none, indeed, can surpass Him" (Kaṭh. Up. V. 8).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निर्विकार अत्यानंदमय परब्रह्म में मुक्तात्मा की अनुभविता के रूप से स्थिति श्रुति में दिखलाई गई है—"जब यह, इस अदृश्य, अनात्म्य, अनिरुक्त, अनिलयन, अभय में प्रतिष्ठित होता है, तब वह अभय हो जाता है", "वह रस स्वरूप है, उस रस को प्राप्त कर आनंदी होता है" इत्यादि। उसका विभूति स्वरूप जगत वहीं रहता है "तस्मिँल्लोकाश्रिताः सर्वे" इत्यादि में दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -987,16 +1087,6 @@ For Scripture declares that the released soul thus abides within, i.e. is consci
 **तथा हि** इति व्याख्येयम्; तद्-व्याख्यान-मुखेन ब्रह्मानुभवितृत्वे मानं दर्शितम् ।  
 विभूतेस् तद्-अन्तर्भावे मानं दर्शयति — **तस्मिन्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, the scripture speaks of the released soul's remaining as the enjoyer in the Supreme Brahman, who is not subject to modifications and whose bliss is limitless and unsurpassed in excellence, as in passages like the following:—"Indeed, whenever he obtains fearless support in Him who is invisible, incorporeal, indefinable and homeless, then he becomes fearless" (Taitt. Up. II. 7. 1), and "Bliss indeed is He. Having obtained that very same Bliss, he (i.e., the individual self) becomes blissful" (Ibid.). And the world which is the manifestation of His glory exists there itself, because of the following scriptural passage: "In Him all the worlds are contained: none, indeed, can surpass Him" (Kaṭh. Up. V. 8).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निर्विकार अत्यानंदमय परब्रह्म में मुक्तात्मा की अनुभविता के रूप से स्थिति श्रुति में दिखलाई गई है—"जब यह, इस अदृश्य, अनात्म्य, अनिरुक्त, अनिलयन, अभय में प्रतिष्ठित होता है, तब वह अभय हो जाता है", "वह रस स्वरूप है, उस रस को प्राप्त कर आनंदी होता है" इत्यादि। उसका विभूति स्वरूप जगत वहीं रहता है "तस्मिँल्लोकाश्रिताः सर्वे" इत्यादि में दिखलाया गया है।
-</details>
 </details>
 
 ## कामचारश्रुतेः जगद्व्यापारपरत्वाभावः
@@ -1008,9 +1098,22 @@ Accordingly, the scripture speaks of the released soul's remaining as the enjoye
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning of the text stating that the Released freely move in all worlds, and similar texts, therefore is only that the released soul while conscious of Brahman with its manifestations experiences also the enjoyments, lying within the sphere of change, which abide in the world of Hiraṇyagarbha and similar beings;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, in such passages as, "In all the worlds, he is free to move as he likes" (Chhānd. Up. VII. 25. 2), it is stated that he (i.e., the released soul) experiences the Brahman with the manifestations of His glory and enjoys also the enjoyments which are within the produced effects, that is, existent in the worlds of those (deities) who hold offices;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अतः यही मानना चाहिए कि—सविभूतिक ब्रह्मानुभव के लिए विकारान्तरवर्ती आधिकारिक मंडलों के भोगों को भोगता है यही "सर्वेषु लोकेषु कामचारो..." इत्यादि का तात्पर्य है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1022,16 +1125,6 @@ The meaning of the text stating that the Released freely move in all worlds, and
 
 फलितम् आह — **अतः** इति ॥ 19 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, in such passages as, "In all the worlds, he is free to move as he likes" (Chhānd. Up. VII. 25. 2), it is stated that he (i.e., the released soul) experiences the Brahman with the manifestations of His glory and enjoys also the enjoyments which are within the produced effects, that is, existent in the worlds of those (deities) who hold offices;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अतः यही मानना चाहिए कि—सविभूतिक ब्रह्मानुभव के लिए विकारान्तरवर्ती आधिकारिक मंडलों के भोगों को भोगता है यही "सर्वेषु लोकेषु कामचारो..." इत्यादि का तात्पर्य है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1041,17 +1134,14 @@ Therefore, in such passages as, "In all the worlds, he is free to move as he lik
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not that it possesses the world-energies – creative, ruling, and so on – which are the distinctive attribute of the highest Lord.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न मुक्तस्य जगद्व्यापारः॥१९॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but not that the activity relating to the world belongs to the released soul.
 </details>
@@ -1059,6 +1149,12 @@ but not that the activity relating to the world belongs to the released soul.
 <details><summary>ललित-कृष्णः</summary>
 
 मुक्तात्मा के जगद् व्यापार की चर्चा नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न मुक्तस्य जगद्व्यापारः॥१९॥
 </details>
 </details>
 
@@ -1071,9 +1167,19 @@ but not that the activity relating to the world belongs to the released soul.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 20. And thus Perception and Inference show.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 20. Darśayataśchaivaṁ pratyakshānumāne (543)**
+
+And both the śruti and the smṛiti show it (i.e., the activity relating to the world) to be thus (i.e., as stated above).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1090,13 +1196,6 @@ but not that the activity relating to the world belongs to the released soul.
 
 ॥ दर्शयतश् चैवं प्रत्यक्षानुमाने ॥ 20 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 20. Darśayataśchaivaṁ pratyakshānumāne (543)**
-
-And both the śruti and the smṛiti show it (i.e., the activity relating to the world) to be thus (i.e., as stated above).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1105,6 +1204,19 @@ And both the śruti and the smṛiti show it (i.e., the activity relating to the
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that the released individual self, who is subject to control, cannot possibly possess that ruling authority which is peculiar to the Supreme Person who is the controller and which is of the nature of the activity (such as creation etc.) relating to the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नियम्य इस मुक्त जीवात्मा में, नियंता परमपुरुष की असाधारण जगद्व्यापार रूप नियमन आदि विशेषतायें नहीं हो सकतीं।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1116,16 +1228,6 @@ And both the śruti and the smṛiti show it (i.e., the activity relating to the
 अस्य प्रत्यग्-आत्मनो मुक्तस्य ... ... सत्य-सङ्कल्पत्वं परम-पुरुष-साम्यं च जगद्-व्यापार-वर्जम् ॥ 20 ॥
 
 पर-विषयाणि नियन्तृत्वादि-पर-वाक्यान्य् अपि भोग-पराणि स्युः, न चेज् जीव-विषयाण्य् अपि नियन्तृत्वादि-पराणि स्युर् इत्य् अत्राह — **दर्शयतश् चैवं प्रत्यक्षानुमाने** ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that the released individual self, who is subject to control, cannot possibly possess that ruling authority which is peculiar to the Supreme Person who is the controller and which is of the nature of the activity (such as creation etc.) relating to the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नियम्य इस मुक्त जीवात्मा में, नियंता परमपुरुष की असाधारण जगद्व्यापार रूप नियमन आदि विशेषतायें नहीं हो सकतीं।
 </details>
 </details>
 
@@ -1141,9 +1243,22 @@ It has been stated above that the released individual self, who is subject to co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the energies connected with the rule of the entire world are exclusive attributes of the highest Person, Scripture and Smr̥ti alike declare. Compare scriptural texts such as 'From fear of him the wind blows,' &c. (Taitt. Up. II, 8, 1); 'By the command of that Imperishable one sun and moon stand, held apart' (Br̥. Up. III, 9);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Both the śruti and the smṛiti show that the activity which relates to the world and which is of the nature of control of all the worlds is peculiar to the Supreme Person: "Through fear of Him the wind blows; through (that) fear the sun rises; through fear of Him Agni and Indra (do their duties), and Death runs as the fifth" (Taitt. Up. II. 8. 1); "Indeed, under the supreme command of this Akshara, O Gārgi, the sun and the moon stand well supported" (Bṛih. Up. III. 8. 9), and so on;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निखिलजगन्नियमन रूप असाधारण विशेषतायें परमपुरुष परमात्मा की ही बतलाई गई हैं—"इनके भय से ही वायु चलता है, सूर्य उदय होता है, अग्नि, इन्द्र और पांचवां यम दौड़ता है", "हे गार्गि! इस अक्षर के प्रशासन में सूर्य और चंद्र टिके हुए हैं"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1154,16 +1269,6 @@ That the energies connected with the rule of the entire world are exclusive attr
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **भीषाऽस्मात्** इत्यादि — जीव-विषय-वाक्यानाम् इवान्य-निर्वाहो न शक्यत इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Both the śruti and the smṛiti show that the activity which relates to the world and which is of the nature of control of all the worlds is peculiar to the Supreme Person: "Through fear of Him the wind blows; through (that) fear the sun rises; through fear of Him Agni and Indra (do their duties), and Death runs as the fifth" (Taitt. Up. II. 8. 1); "Indeed, under the supreme command of this Akshara, O Gārgi, the sun and the moon stand well supported" (Bṛih. Up. III. 8. 9), and so on;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निखिलजगन्नियमन रूप असाधारण विशेषतायें परमपुरुष परमात्मा की ही बतलाई गई हैं—"इनके भय से ही वायु चलता है, सूर्य उदय होता है, अग्नि, इन्द्र और पांचवां यम दौड़ता है", "हे गार्गि! इस अक्षर के प्रशासन में सूर्य और चंद्र टिके हुए हैं"
 </details>
 </details>
 
@@ -1178,9 +1283,22 @@ Both the śruti and the smṛiti show that the activity which relates to the wor
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He is the lord of all, the king of all beings, the protector of all beings' (Br̥. Up. IV, 4, 22).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+similarly, "He is the Lord of all, He is the master of all beings, He is the protector of all beings. He is the bridge and support of all the worlds so that they may not get into confusion" (Ibid. IV. 4. 22); thus far the śruti.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यही सर्वेश्वर हैं, यही भूताधिपति भूतपाल हैं और यही प्राणियों की मर्यादा को रखने वाले सेतु हैं" इत्यादि श्रुति
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1191,16 +1309,6 @@ Both the śruti and the smṛiti show that the activity which relates to the wor
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **एष सर्वेश्वरः** इत्यादि — असङ्कोचान् मुक्तस्य च नियाम्यत्व-सिद्धिर् इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-similarly, "He is the Lord of all, He is the master of all beings, He is the protector of all beings. He is the bridge and support of all the worlds so that they may not get into confusion" (Ibid. IV. 4. 22); thus far the śruti.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यही सर्वेश्वर हैं, यही भूताधिपति भूतपाल हैं और यही प्राणियों की मर्यादा को रखने वाले सेतु हैं" इत्यादि श्रुति
 </details>
 </details>
 
@@ -1213,17 +1321,14 @@ similarly, "He is the Lord of all, He is the master of all beings, He is the pro
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And Smr̥ti texts such as 'With me as Supervisor, Prakr̥ti brings forth the Universe of the movable and the immovable,
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्मृतिरपि **मयाऽध्यक्षेण प्रकृतिस्सूयते सचराचरम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 And the smṛiti: "The prakṛiti, presided over (and thought over) by Me, gives birth to it (i.e., the world) with animate and inanimate beings.
 </details>
@@ -1231,6 +1336,12 @@ And the smṛiti: "The prakṛiti, presided over (and thought over) by Me, gives
 <details><summary>ललित-कृष्णः</summary>
 
 तथा "मेरी ही अध्यक्षता में यह प्रकृति चर-अचर का प्रसव करती है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मृतिरपि **मयाऽध्यक्षेण प्रकृतिस्सूयते सचराचरम्।
 </details>
 </details>
 
@@ -1247,17 +1358,14 @@ And the smṛiti: "The prakṛiti, presided over (and thought over) by Me, gives
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and for this reason the world ever moves round'; 'Pervading this entire Universe by a portion of mine I do abide' (Bha. Gī. IX, 10; X, 42).
 </details>
 
-<details><summary>मूलम्</summary>
-
-हेतुनाऽनेन कौन्तेय जगद्धि परिवर्तते** (भ.गी.९.१०) इति, **विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्** (भ.गी.१०.४२) इति च ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, for this reason, O son of Kuntī, the world goes on undergoing transformations" (B. G. IX. 10); and "I stand supporting the whole world by a small part (of My power)" (Ibid. X. 42).
 </details>
@@ -1268,6 +1376,12 @@ Indeed, for this reason, O son of Kuntī, the world goes on undergoing transform
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+हेतुनाऽनेन कौन्तेय जगद्धि परिवर्तते** (भ.गी.९.१०) इति, **विष्टभ्याहमिदं कृत्स्नमेकांशेन स्थितो जगत्** (भ.गी.१०.४२) इति च ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा मुक्तस्य सत्य-सङ्कल्पत्वादि-पूर्वकस्याप्यानन्दस्य परम-पुरुष एव हेतुर् इति श्रुति-स्मृती दर्शयतः ।
@@ -1275,9 +1389,22 @@ Indeed, for this reason, O son of Kuntī, the world goes on undergoing transform
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture and Smr̥ti likewise declare that of the bliss which is enjoyed by the released soul the highest Person alone is the cause--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Both the śruti and the smṛiti similarly show that the Supreme Person Himself is the cause of the released soul's bliss also, which is based upon his quality of willing the truth:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस मुक्तात्मा की सत्यसंकल्पता और आनंद के हेतु भी परमात्मा ही हैं, ऐसा श्रुति-स्मृति का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1289,16 +1416,6 @@ Scripture and Smr̥ti likewise declare that of the bliss which is enjoyed by the
 
 मुक्तस्य विशेषतो नियाम्यत्वं दर्शयति — **तथा** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Both the śruti and the smṛiti similarly show that the Supreme Person Himself is the cause of the released soul's bliss also, which is based upon his quality of willing the truth:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस मुक्तात्मा की सत्यसंकल्पता और आनंद के हेतु भी परमात्मा ही हैं, ऐसा श्रुति-स्मृति का मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1309,17 +1426,14 @@ Both the śruti and the smṛiti similarly show that the Supreme Person Himself 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'For he alone causes blessedness' (Taitt. Up. II, 7); 'He who serves me with unswerving devotion,
 </details>
 
-<details><summary>मूलम्</summary>
-
-एष ह्येवानन्दयाति (तै.आन.७-२१) मां च योऽव्यभिचारेण भक्तियोगेन सेवते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He, indeed, causes bliss" (Taitt. Up. II. 7. 1) and "He who worships Me with unswerving bhakti-yoga
 </details>
@@ -1330,6 +1444,12 @@ Both the śruti and the smṛiti similarly show that the Supreme Person Himself 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एष ह्येवानन्दयाति (तै.आन.७-२१) मां च योऽव्यभिचारेण भक्तियोगेन सेवते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **स गुणान् समतीत्यैतान् ब्रह्म-भूयाय कल्पते।**
@@ -1337,17 +1457,14 @@ Both the śruti and the smṛiti similarly show that the Supreme Person Himself 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 surpasses these qualities and is fitted for becoming one with Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स गुणान् समतीत्यैतान् ब्रह्मभूयाय कल्पते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 transcends these guṇas (i.e., sattva, rajas and tamas), becomes fit for the attainment of the brahman (or the self in its pure state).
 </details>
@@ -1355,6 +1472,12 @@ transcends these guṇas (i.e., sattva, rajas and tamas), becomes fit for the at
 <details><summary>ललित-कृष्णः</summary>
 
 वे सांसारिक बंधनों से मुक्त होकर ब्रह्म के समान हो जाते हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स गुणान् समतीत्यैतान् ब्रह्मभूयाय कल्पते।
 </details>
 </details>
 
@@ -1368,9 +1491,22 @@ transcends these guṇas (i.e., sattva, rajas and tamas), becomes fit for the at
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For I am the abode of Brahman, of infinite immortality, of everlasting virtue, and of absolute bliss' (Bha. Gī. XIV, 26-27).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, I am the support of the brahman (i.e., the self) who is immortal and unchanging, of lasting (power and glory to be won from) dharma, and of the bliss (of salvation) of one solely devoted to the Lord" (B. G. XIV. 26–27).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अव्यय अमृत मैं ब्रह्म ही शाश्वत धर्म और सुख का एकमात्र आश्रय हूँ" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1388,16 +1524,6 @@ For I am the abode of Brahman, of infinite immortality, of everlasting virtue, a
 
 **ब्रह्मणो हि प्रतिष्ठाऽहम्** इति — **ब्रह्म** जीवः, **अमृतं** मोक्षः, **शाश्वत-धर्मः** ज्ञानं, **सुखम्** आनन्दः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, I am the support of the brahman (i.e., the self) who is immortal and unchanging, of lasting (power and glory to be won from) dharma, and of the bliss (of salvation) of one solely devoted to the Lord" (B. G. XIV. 26–27).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अव्यय अमृत मैं ब्रह्म ही शाश्वत धर्म और सुख का एकमात्र आश्रय हूँ" इत्यादि।
-</details>
 </details>
 
 ## अन्याधीनत्व-नित्यत्वयोर्विरोधशङ्का-परिहारौ
@@ -1412,9 +1538,22 @@ Indeed, I am the support of the brahman (i.e., the self) who is immortal and unc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The exalted qualities of the soul – freedom from evil and sin and so on – which manifest themselves in the state of Release no doubt belong to the soul's essential nature; but that the soul is of such a nature fundamentally depends on the Supreme Person, and on him also depends the permanency of those qualities; they are permanent in so far as the Lord himself on whom they depend is permanent. It is in the same way that all the things which constitute the means of enjoyment and sport on the part of the Lord are permanent in so far as the Lord himself is permanent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+No doubt the sum of the qualities of the individual self beginning with that of being devoid of sin and ending with that of desiring the truth, which are manifested (in the condition of final release) are such as belong to his essential nature; nevertheless, their condition as such (i.e., as belonging to the self's essential nature) is dependent upon the Supreme Person; and that it (i.e., the essential nature of the self as manifest in the state of final release) continues eternally is dependent upon Him; and inasmuch as the eternal existence of that is eternally willed by Him, it exists eternally: thus there is nothing contradictory here. In this very manner, it is ascertained from the Śāstras that the eternal existence of the auxiliary instrument of enjoyment of the Supreme Person and of the auxiliary instrument of sport, as such, is solely due to the eternal willing of the Supreme Person, who is known from the śāstras.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि निष्पापता से लेकर सत्यसंकल्पता आदि गुण जीवात्मा के स्वाभाविक रूप से आविर्भूत होते हैं, पर वे उन गुणों वाले परमात्मा से ही आयत्त होते हैं, उन गुणों की नित्य स्थिति भी परमात्मा के ही अधीन होती है। परमपुरुष में इनकी नित्यता, नित्य इष्ट होने से नित्यरूप से स्थित रहती है। इसी प्रकार परमपुरुष के भोगोपकरण लीलोपकरणों की नित्यता भी शास्त्रों से ज्ञात होती है तथा परमपुरुष के लिए वह नित्य इष्ट होने से सदा उनमें स्थित रहते हैं ऐसा भी शास्त्र से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1437,16 +1576,6 @@ The exalted qualities of the soul – freedom from evil and sin and so on – wh
 तद् उपपादयति — **परम-पुरुषस्ये**ति ।  
 मुक्त-स्वरूप-तद्-गुण-नित्यत्वं पर-सङ्कल्पायत्तम् इत्य् उक्तम्, अन्यद् अपि नित्यं वस्तु तद्-अधीन-स्थित्य्-आदिकम् इत्याह — **एवम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-No doubt the sum of the qualities of the individual self beginning with that of being devoid of sin and ending with that of desiring the truth, which are manifested (in the condition of final release) are such as belong to his essential nature; nevertheless, their condition as such (i.e., as belonging to the self's essential nature) is dependent upon the Supreme Person; and that it (i.e., the essential nature of the self as manifest in the state of final release) continues eternally is dependent upon Him; and inasmuch as the eternal existence of that is eternally willed by Him, it exists eternally: thus there is nothing contradictory here. In this very manner, it is ascertained from the Śāstras that the eternal existence of the auxiliary instrument of enjoyment of the Supreme Person and of the auxiliary instrument of sport, as such, is solely due to the eternal willing of the Supreme Person, who is known from the śāstras.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि निष्पापता से लेकर सत्यसंकल्पता आदि गुण जीवात्मा के स्वाभाविक रूप से आविर्भूत होते हैं, पर वे उन गुणों वाले परमात्मा से ही आयत्त होते हैं, उन गुणों की नित्य स्थिति भी परमात्मा के ही अधीन होती है। परमपुरुष में इनकी नित्यता, नित्य इष्ट होने से नित्यरूप से स्थित रहती है। इसी प्रकार परमपुरुष के भोगोपकरण लीलोपकरणों की नित्यता भी शास्त्रों से ज्ञात होती है तथा परमपुरुष के लिए वह नित्य इष्ट होने से सदा उनमें स्थित रहते हैं ऐसा भी शास्त्र से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1456,9 +1585,24 @@ No doubt the sum of the qualities of the individual self beginning with that of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It thus appears that the equality to the Lord which the released soul may claim does not extend to the world-ruling energies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence the released soul's quality of willing the truth and his having (the highest degree) of equality with the Supreme Person exclude the activity relating to the world. (Note 1276)
+
+> **Note 1276:** (i) The eternal bliss of the released self is due to the eternal willing of the Lord. He enjoys the created worlds as manifesting the glory of the Lord. The dependence on the Lord does not affect the bliss, because such dependence is in consonance with the essential nature of the self. (ii) B.G. (XIV. 26–27) has been rendered according to Rāmānuja's commentary on the B.G. These verses are there shown as indicating that the Lord is the bestower and support of the different objectives of three types of devotees—those who seek kaivalya, those who seek power and prosperity and those who seek moksha. S. P. suggests an alternative interpretation: the brahman is the individual self, that which is immortal is moksha, sukha is ānanda and the lasting dharma is knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे निश्चित होता है कि—मुक्तात्मा की सत्यसंकल्पता और परमपुरुष की समता, जगद्व्यापार से रहित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1479,18 +1623,6 @@ It thus appears that the equality to the Lord which the released soul may claim 
 तस्माद् आत्मन आविर्भूत-यथावस्थित-स्वरूपस्य शेषत्वम् एव स्वाभाविकं रूपम् अपरोक्षयतः स्व-शेषि-परम-पुरुष-परिचरणम् एव प्रियतमं स्यात्, तद्-विपर्ययेणेशितृत्वम् अत्यन्तानिष्टम् एव;  
 तस्मान् नानन्द-वैकल्यम्, अपि तु तत्-पौष्कल्यम् एव ॥ 20 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence the released soul's quality of willing the truth and his having (the highest degree) of equality with the Supreme Person exclude the activity relating to the world. (Note 1276)
-
-> **Note 1276:** (i) The eternal bliss of the released self is due to the eternal willing of the Lord. He enjoys the created worlds as manifesting the glory of the Lord. The dependence on the Lord does not affect the bliss, because such dependence is in consonance with the essential nature of the self. (ii) B.G. (XIV. 26–27) has been rendered according to Rāmānuja's commentary on the B.G. These verses are there shown as indicating that the Lord is the bestower and support of the different objectives of three types of devotees—those who seek kaivalya, those who seek power and prosperity and those who seek moksha. S. P. suggests an alternative interpretation: the brahman is the individual self, that which is immortal is moksha, sukha is ānanda and the lasting dharma is knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे निश्चित होता है कि—मुक्तात्मा की सत्यसंकल्पता और परमपुरुष की समता, जगद्व्यापार से रहित है।
-</details>
 </details>
 
 ## मुक्तैश्वर्यस्य जगद्व्यापारवर्जत्वे भोगसाम्यश्रुतिः
@@ -1502,9 +1634,19 @@ Hence the released soul's quality of willing the truth and his having (the highe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 21. And on account of the indication of the equality of enjoyment only.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 21. Bhogamātrasāmyaliṅgāchcha (544)**
+
+Because the indicia relate merely to equality of enjoyment (for the released self with the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1521,13 +1663,6 @@ Hence the released soul's quality of willing the truth and his having (the highe
 
 ॥ भोग-मात्र-साम्य-लिङ्गाच् च ॥ 21 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 21. Bhogamātrasāmyaliṅgāchcha (544)**
-
-Because the indicia relate merely to equality of enjoyment (for the released self with the Brahman).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1541,9 +1676,22 @@ Because the indicia relate merely to equality of enjoyment (for the released sel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The previous conclusion is confirmed by the further fact that the text directly teaches the released soul to be equal to Brahman in so far only as enjoying direct insight into the true nature of Brahman. 'He reaches all objects of desire, together with the all-knowing Brahman' (Taitt. Up. II, 1, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the indicia which deal with the equality of the released soul with the Brahman, are in respect merely of the enjoyment which consists of the experience of the Brahman as He is in reality, it (i.e., that equality) is made out to exclude the activity relating to the world, as in the passage here: "He attains, along with the omniscient Brahman, all auspicious qualities" (Taitt. Up. II. 1. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्तात्मा के ब्रह्म के यथार्थ अनुभवरूप भोगमात्र तथा ब्रह्मसाम्य के प्रतिपादन से, जगद् व्यापार वर्जन ज्ञात होता है—"वह समस्त कामनाओं को ब्रह्म के साथ भोगता है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1559,16 +1707,6 @@ The previous conclusion is confirmed by the further fact that the text directly 
 
 इत्यादि-वाक्यान्य् अप्य् अभिप्रेतानि; *"छागो वा मन्त्र-वर्णात्"* इति न्यायात् सामान्येनावगतं साम्यं भोग-साम्ये दृष्टे तादृश-साम्य-विशेषे पर्यवस्यतीति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the indicia which deal with the equality of the released soul with the Brahman, are in respect merely of the enjoyment which consists of the experience of the Brahman as He is in reality, it (i.e., that equality) is made out to exclude the activity relating to the world, as in the passage here: "He attains, along with the omniscient Brahman, all auspicious qualities" (Taitt. Up. II. 1. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुक्तात्मा के ब्रह्म के यथार्थ अनुभवरूप भोगमात्र तथा ब्रह्मसाम्य के प्रतिपादन से, जगद् व्यापार वर्जन ज्ञात होता है—"वह समस्त कामनाओं को ब्रह्म के साथ भोगता है" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1578,9 +1716,24 @@ Because the indicia which deal with the equality of the released soul with the B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The conclusion thus is that we have to shape our ideas as to the powers of the released soul in accordance with what the texts say as to the Lord only possessing the power of ruling and controlling the entire world, and that hence the latter power cannot be attributed to the soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, in regard to the released soul, its equality with the Supreme Person and its quality of willing the truth have to be explained in accordance with the scriptural passages which deal with that control of all the worlds that is peculiar to the Supreme Person; hence the glory and power of the released souls is altogether devoid of the activities relating to the world. (Note 1277)
+
+> **Note 1277:** (i) The general statement of equality between individual self and the Brahman, as in Muṇḍ. Up. (III. 1. 3), is specified and delimited as applying only to enjoyment in passages like Taitt. Up. (II. 1. 1). S. P. cites also Bṛih. Up. (I. 5. 20, 23) in this connection. (ii) The scriptural texts dealing with the control of all the world peculiar to the Supreme Person are such as those quoted under Sūtra 20.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+मुक्तात्मा की परमपुरुष समता, सत्यसंकल्पता और परमपुरुष के असाधारण जगन्नियमन आदि, शास्त्र के अनुसार ही मानना चाहिये। मुक्तात्मा का ऐश्वर्य जगद् व्यापार से रहित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1603,18 +1756,6 @@ Because the indicia which deal with the equality of the released soul with the B
 
 परमात्म-नियाम्यत्वादि-श्रुत्यानुगुण्याच् चायम् अर्थ इति वदन्न् अधिकरणार्थम् उपसंहरति — **अत** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, in regard to the released soul, its equality with the Supreme Person and its quality of willing the truth have to be explained in accordance with the scriptural passages which deal with that control of all the worlds that is peculiar to the Supreme Person; hence the glory and power of the released souls is altogether devoid of the activities relating to the world. (Note 1277)
-
-> **Note 1277:** (i) The general statement of equality between individual self and the Brahman, as in Muṇḍ. Up. (III. 1. 3), is specified and delimited as applying only to enjoyment in passages like Taitt. Up. (II. 1. 1). S. P. cites also Bṛih. Up. (I. 5. 20, 23) in this connection. (ii) The scriptural texts dealing with the control of all the world peculiar to the Supreme Person are such as those quoted under Sūtra 20.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-मुक्तात्मा की परमपुरुष समता, सत्यसंकल्पता और परमपुरुष के असाधारण जगन्नियमन आदि, शास्त्र के अनुसार ही मानना चाहिये। मुक्तात्मा का ऐश्वर्य जगद् व्यापार से रहित है।
-</details>
 </details>
 
 ## मुक्तैश्वर्यस्य परमपुरुषायत्तत्वेऽपि न जीवस्य पुनरावृत्तिशङ्का
@@ -1626,9 +1767,22 @@ Thus, in regard to the released soul, its equality with the Supreme Person and i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But if the powers of the released soul altogether depend on the Lord, it may happen that He, being independent in all his doings, may will the released soul to return into the Saṁsāra.--Of this doubt the next Sūtra disposes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be said that, if the glory and power of the released soul is dependent upon the Supreme Person, then, inasmuch as He is independent, there is the doubt that through His will there is the possibility of the released soul returning (to this world of mortals); to this objection, he (i.e., the Sūtrakāra) gives the answer thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि मुक्त का ऐश्वर्य परमपुरुष के अधीन है तो, सत्य संकल्प होने से मुक्त की पुनरावृत्ति तो संभव है? उत्तर—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1648,16 +1802,6 @@ Thus, in regard to the released soul, its equality with the Supreme Person and i
 अनन्तर-सूत्रं शङ्का-मुखेनावतारयति — **यदी**ति ।  
 अपुनरावृत्ति-श्रुतिः पाक्षिक-विषया, ईश्वर-स्वातन्त्र्यात् कस्यचिद् अनावृत्ति-सम्भवाद् इति च पूर्व-पक्ष्य्-अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be said that, if the glory and power of the released soul is dependent upon the Supreme Person, then, inasmuch as He is independent, there is the doubt that through His will there is the possibility of the released soul returning (to this world of mortals); to this objection, he (i.e., the Sūtrakāra) gives the answer thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि मुक्त का ऐश्वर्य परमपुरुष के अधीन है तो, सत्य संकल्प होने से मुक्त की पुनरावृत्ति तो संभव है? उत्तर—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1667,9 +1811,19 @@ It may be said that, if the glory and power of the released soul is dependent up
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 22. Non-return, according to Scripture; non-return, according to Scripture.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 22. Anāvṛittiśśabdādanāvṛittiśśabdāt (545)**
+
+There is no return because the scriptures say so; there is no return because the scriptures say so.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1686,13 +1840,6 @@ It may be said that, if the glory and power of the released soul is dependent up
 
 ॥ अनावृत्तिः शब्दाद् अनावृत्तिः शब्दात् ॥ 22 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 22. Anāvṛittiśśabdādanāvṛittiśśabdāt (545)**
-
-There is no return because the scriptures say so; there is no return because the scriptures say so.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1708,9 +1855,22 @@ There is no return because the scriptures say so; there is no return because the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We know from Scripture that there is a Supreme Person whose nature is absolute bliss and goodness; who is fundamentally antagonistic to all evil; who is the cause of the origination, sustentation, and dissolution of the world; who differs in nature from all other beings, who is all-knowing, who by his mere thought and will accomplishes all his purposes; who is an ocean of kindness as it were for all who depend on him; who is all-merciful; who is immeasurably raised above all possibility of any one being equal or superior to him; whose name is the *highest Brahman*. And with equal certainty we know from Scripture that this Supreme Lord, when pleased by the faithful worship of his Devotees – which worship consists in daily repeated meditation on Him, assisted by the performance of all the practices prescribed for each caste and āśrama – frees them from the influence of Nescience which consists of karman accumulated in the infinite progress of time and hence hard to overcome; allows them to attain to that supreme bliss which consists in the direct intuition of His own true nature: and after that does not turn them back into the miseries of Saṁsāra. The text distinctly teaching this is 'He who behaves thus all his life through reaches the world of Brahman and does not return' (Cḥ. Up. VIII, 15).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as it is made out from the scriptures that there exists the Supreme Person, who is hostile to all evil and is the home of all auspiciousness, who is the cause of the origin etc. of the world, who is entirely distinct from all other things, who is omniscient, who wills the truth, who is the sole ocean of parental affection for those who resort to Him, who is possessed of the highest mercy, who has dispelled the possibility of there being any superior or equal to Him and whose name is the Supreme Brahman; similarly, it is also made out from the scriptures themselves that, pleased with His worship which consists of meditating on Him and is helped on by the duties of castes and stages of life as practised day by day, He removes that ignorance of the worshippers which consists of the sum of the karmas which have begun (to accumulate) from beginningless time and which are infinite in number and difficult to overcome; then He causes them to attain that bliss which is boundless and unsurpassed in excellence and which consists of experiencing Him as He is in reality; and He does not cause them to return (to this world). And those scriptural passages are such as the following: "Living, indeed, in this manner throughout life, he attains the world of the Brahman, and he does not return, and he does not return" (Chhānd. Up. VIII. 15. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि—समस्त हीनताओं से रहित, कल्याणैकमूर्ति, जगत् जन्मादि के कारण, समस्त वस्तुओं से विलक्षण, सर्वज्ञ, सत्यसंकल्प, शरणागतवत्सल, परमदयालु, न्यूनाधिकता रहित सदा एकरस, परब्रह्म परमपुरुष का अस्तित्व शास्त्र से ज्ञात होता है वैसे ही अहर्निश वर्णाश्रम धर्मानुसार अनुष्ठीयमान, उपासना रूप समाराधन से प्रसन्न वे परमात्मा जीवात्मा के अनादिकाल संचित दुस्तर कर्मरूप अविद्या का निवारण करके उसे अपने यथार्थ आत्म्यानुभव रूप अत्यानंदमयता की प्राप्ति कराते हैं और पुनः संसार में नहीं जाने देते, यह भी शास्त्र से ही ज्ञात होता है। जैसे कि—"आजीवन वह इस प्रकार आचरण करते हुए ब्रह्मलोक की प्राप्ति करता है, पुनः लौटकर नहीं आता, लौटकर नहीं आता" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1732,16 +1892,6 @@ We know from Scripture that there is a Supreme Person whose nature is absolute b
 **यथे**त्यादि — भगवता मुक्तस्यापरित्याज्यत्वोपपादनार्थं मुक्तस्य ब्रह्मानुभव-जिहासानुदय-ज्ञापनार्थं प्रामाणिकत्वे दृष्टान्त-सिद्ध्य्-अर्थं च निखिल-हेय-प्रत्यनीकत्वादि-गुणा उक्ताः;  
 अन्येन निवृत्ति-शङ्का-व्यावृत्त्य्-अर्थं *"**निरस्त-समाभ्यधिक-सम्भावनः**"* इति पदम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as it is made out from the scriptures that there exists the Supreme Person, who is hostile to all evil and is the home of all auspiciousness, who is the cause of the origin etc. of the world, who is entirely distinct from all other things, who is omniscient, who wills the truth, who is the sole ocean of parental affection for those who resort to Him, who is possessed of the highest mercy, who has dispelled the possibility of there being any superior or equal to Him and whose name is the Supreme Brahman; similarly, it is also made out from the scriptures themselves that, pleased with His worship which consists of meditating on Him and is helped on by the duties of castes and stages of life as practised day by day, He removes that ignorance of the worshippers which consists of the sum of the karmas which have begun (to accumulate) from beginningless time and which are infinite in number and difficult to overcome; then He causes them to attain that bliss which is boundless and unsurpassed in excellence and which consists of experiencing Him as He is in reality; and He does not cause them to return (to this world). And those scriptural passages are such as the following: "Living, indeed, in this manner throughout life, he attains the world of the Brahman, and he does not return, and he does not return" (Chhānd. Up. VIII. 15. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि—समस्त हीनताओं से रहित, कल्याणैकमूर्ति, जगत् जन्मादि के कारण, समस्त वस्तुओं से विलक्षण, सर्वज्ञ, सत्यसंकल्प, शरणागतवत्सल, परमदयालु, न्यूनाधिकता रहित सदा एकरस, परब्रह्म परमपुरुष का अस्तित्व शास्त्र से ज्ञात होता है वैसे ही अहर्निश वर्णाश्रम धर्मानुसार अनुष्ठीयमान, उपासना रूप समाराधन से प्रसन्न वे परमात्मा जीवात्मा के अनादिकाल संचित दुस्तर कर्मरूप अविद्या का निवारण करके उसे अपने यथार्थ आत्म्यानुभव रूप अत्यानंदमयता की प्राप्ति कराते हैं और पुनः संसार में नहीं जाने देते, यह भी शास्त्र से ही ज्ञात होता है। जैसे कि—"आजीवन वह इस प्रकार आचरण करते हुए ब्रह्मलोक की प्राप्ति करता है, पुनः लौटकर नहीं आता, लौटकर नहीं आता" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1753,18 +1903,14 @@ Just as it is made out from the scriptures that there exists the Supreme Person,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the Lord himself declares 'Having obtained me great-souled men do not come into rebirth, the fleeting abode of misery;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा च भगवता स्वयमेवोक्तं
-**मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 So, too, it has been declared by the Divine Lord: "After attaining Me, they do not again obtain the unenduring (life of) re-birth which is the abode of misery—
 </details>
@@ -1775,6 +1921,13 @@ So, too, it has been declared by the Divine Lord: "After attaining Me, they do n
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा च भगवता स्वयमेवोक्तं
+**मामुपेत्य पुनर्जन्म दुःखालयमशाश्वतम् ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **नाप्नुवन्ति महात्मानः संसिद्धिं परमां गताः।**
@@ -1782,17 +1935,14 @@ So, too, it has been declared by the Divine Lord: "After attaining Me, they do n
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for they have reached the highest perfection.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नाप्नुवन्ति महात्मानस्संसिद्धिं परमां गताः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 those great souls who have attained (Me as) the supreme consummation.
 </details>
@@ -1800,6 +1950,12 @@ those great souls who have attained (Me as) the supreme consummation.
 <details><summary>ललित-कृष्णः</summary>
 
 परम सिद्धि को प्राप्त कर लेता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाप्नुवन्ति महात्मानस्संसिद्धिं परमां गताः।
 </details>
 </details>
 
@@ -1813,9 +1969,22 @@ those great souls who have attained (Me as) the supreme consummation.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Up to the world of Brahma the worlds return again, O Arjuna; but having attained to me, O son of Kunti, there is no rebirth' (Bha. Gī. VIII, 15-16).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+O Arjuna, all the worlds beginning from the world of Brahmā are such as give rise to re-birth. After attaining Me, however, O son of Kuntī, there is no re-birth" (B.G. VIII. 15–16).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हे अर्जुन! ब्रह्म सहित ये सारे लोक पुनः नष्ट हो जाते हैं पर मुझे प्राप्त करने वालों का पुनर्जन्म नहीं होता" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1835,16 +2004,6 @@ Up to the world of Brahma the worlds return again, O Arjuna; but having attained
 *"स यदि पितृ-लोक-कामः"* इत्याद्य्-उक्त-भगवत्-परिचरणार्थ-विग्रह-व्यावृत्त्य्-अर्थं ***"पुनर्-जन्म दुःखालयम् अशाश्वतम्"*** इति वचनम् उपात्तम्, दुःखालयत्वादि-विशेषणाभावे ऽप्य् एतद्-एकार्थं स्याद् इत्य् अभिप्रायेण ***"पुनर्-जन्म न विद्यते"*** इति वचनम् उदाहृतम् ।  
 अनेनावृत्तिः कर्म-कृता न भवति, ***"इमान् लोकान्"*** इत्य् उक्त-काम-सञ्चाराद् इति च फलितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-O Arjuna, all the worlds beginning from the world of Brahmā are such as give rise to re-birth. After attaining Me, however, O son of Kuntī, there is no re-birth" (B.G. VIII. 15–16).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हे अर्जुन! ब्रह्म सहित ये सारे लोक पुनः नष्ट हो जाते हैं पर मुझे प्राप्त करने वालों का पुनर्जन्म नहीं होता" इत्यादि।
-</details>
 </details>
 
 ## पुनरावृत्तिसम्भवशङ्कानिरासः
@@ -1856,9 +2015,22 @@ O Arjuna, all the worlds beginning from the world of Brahmā are such as give ri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As, moreover, the released soul has freed itself from the bondage of karman, has its powers of knowledge fully developed, and has all its being in the supremely blissful intuition of the highest Brahman, it evidently cannot desire anything else nor enter on any other form of activity, and the idea of its returning into the Saṁsāra therefore is altogether excluded.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to him whose bondage of karma has been cut off, whose knowledge is not contracted, whose innate disposition is solely concerned with the experience of the Supreme Brahman, to whom He is solely dear, and who experiences the Brahman as possessed of bliss unlimited and unsurpassed in excellence—there cannot possibly be any need for anything else, nor for any undertaking on that account; and therefore there can arise no fear of his return (to the world).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्मबन्धनों से मुक्त, विकसित ज्ञान, परंब्रह्मानुभव स्वभाव, एकमात्र परमात्मा से ही प्रेम करने वाले, अत्यधिक आनंद में मग्न, एकमात्र ब्रह्मानुभव में ही रत, जीव की पुनरावृत्ति की शंका की भी नहीं जा सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1876,16 +2048,6 @@ As, moreover, the released soul has freed itself from the bondage of karman, has
 पुनर्-आवृत्ति-हेतुत्वेन सम्भावितानि शिरांस्य् आशङ्क्य परिहरति — **न चे**त्यादिना ।  
 प्रमाणस्यानुग्राहक-तर्क-कृतार्थतां चार्थाद् दर्शयति — स्वेच्छा वा कर्म वा भगवत्-सङ्कल्पो वा त्रयम् एव पुनर्-आवृत्ति-हेतुतया सम्भावितम्; तत्र स्वेच्छा-कर्मभ्याम् आवृत्ति-शङ्कां परिहरति — **न चे**ति, **तद्-अर्थारम्भाद्य्-असम्भवाद्** इति ।  
 कर्म विद्यमानं चेत् सजातीय-कर्मान्तरारम्भ-रुचि-रूपां वासनाम् उपजनय्य तद्-द्वारा कर्मान्तरं कारयति; कर्मणः सवासनस्य विनष्टत्वात् कर्मान्तरासम्भवात् न कर्म पुनर्-आवृत्ति-हेतुः, अनवधिकातिशयानन्द-भगवद्-अनुभवैक-तानस्य नान्यापेक्षेति न स्वयं स्वस्य पुनर्-आवृत्ति-हेतुर् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to him whose bondage of karma has been cut off, whose knowledge is not contracted, whose innate disposition is solely concerned with the experience of the Supreme Brahman, to whom He is solely dear, and who experiences the Brahman as possessed of bliss unlimited and unsurpassed in excellence—there cannot possibly be any need for anything else, nor for any undertaking on that account; and therefore there can arise no fear of his return (to the world).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्मबन्धनों से मुक्त, विकसित ज्ञान, परंब्रह्मानुभव स्वभाव, एकमात्र परमात्मा से ही प्रेम करने वाले, अत्यधिक आनंद में मग्न, एकमात्र ब्रह्मानुभव में ही रत, जीव की पुनरावृत्ति की शंका की भी नहीं जा सकती।
 </details>
 </details>
 
@@ -1907,9 +2069,24 @@ And to him whose bondage of karma has been cut off, whose knowledge is not contr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor indeed need we fear that the Supreme Lord when once having taken to himself the Devotee whom he greatly loves will turn him back into the Saṁsāra. For He himself has said, 'To the wise man I am very dear, and dear he is to me. Noble indeed are all these, but the wise man I regard as my very Self. For he, with soul devoted, seeks me only as his highest goal. At the end of many births the wise man goes to me, thinking all is Vāsudeva. Such great-souled men are rarely met with' (Bha. Gī. VII, 17-19).--The repetition of the words of the Sūtra indicates the conclusion of this body of doctrine. Thus everything is settled to satisfaction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the Supreme Person, who wills the truth, after obtaining the man of wisdom, who is exceedingly dear (to Him), will never cause him to return (to this world)—He who has said thus: "Indeed, I am inexpressibly dear to the man of wisdom and he is dear to Me. All these (four types of devotees) are undoubtedly noble, but it is My belief that the man of wisdom is My own self, because he, with dedicated self, is exclusively devoted to Me as his highest goal. At the end of many births the man of wisdom resorts to Me, thinking that Vāsudeva is everything. Such a great soul it is very difficult to find" (B. G. VII. 17–19). The repetition of the aphorism shows the end of the śāstra. Thus everything is consistent and clear. (Note 1278)
+
+> **Note 1278:** (i) The return of the released self to the world can be due to three reasons and three only: his own desire, karma and the unfettered will of the Lord. It is argued out here that these causes cannot operate in his case. (ii) The concluding sentence of the Śrībhāshya claims that different types of scriptural texts such as those asserting identity between the self, the world and the Brahman, those asserting difference etc. have been harmoniously explained and reconciled, that logical reasoning has upheld Rāmānuja's position and refuted those who differ from him and that the thesis enunciated at the outset has been successfully expounded.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और न अत्यंत प्रिय सत्यसंकल्प परमपुरुष को प्राप्त कर कभी लौट ही सकता है, जैसा कि कहा गया है—"मुझे ज्ञानी भक्त अत्यंत प्रिय है, और मैं उसे प्रिय हूँ, वैसे सारे ही उपासक उदार हैं, पर ज्ञानी उपासक तो मेरी आत्मा ही है। वह सही मार्ग में स्थित महात्मा मेरी ही गति को प्राप्त करता है, अनेकों जन्मों में ज्ञानी भक्त मुझे प्राप्त करते हैं, जो कि सब कुछ वासुदेव है ऐसा मानते हैं, ऐसे महात्मा बड़े सुदुर्लभ हैं।" इत्यादि। सूत्र में जो दो बार शब्द का अभ्यास किया गया है वह परिसमाप्ति का द्योतक है। सारे समाधान हो गए प्रस्तुत।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1991,18 +2168,6 @@ Nor indeed need we fear that the Supreme Lord when once having taken to himself 
 सर्व-शब्देनानुदाहृत-श्रुति-स्मृतीतिहास-पुराण-वचांसि तद्-अनुग्राहक-तर्क-जातं च विवक्षितम्, तेषाम् अनया दिशा सामञ्जस्यं द्रष्टव्यम् ।  
 उक्तार्थ-बाधकत्वेन ये प्रमाण-तर्काः परैः प्रयुक्ताः, तेषां सर्वेषां परिहारो ऽत्रास्त्येव, एतद्-अनन्तर्भूतार्थो नास्ति, तस्माद् उक्त-प्रकारेण बाधक-प्रमाण-तर्क-परिहारश् चानुसन्धेय इत्य् अभिप्रायेण **इति सर्वं समञ्जसम्** इत्य् उक्तम् ॥ 22 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the Supreme Person, who wills the truth, after obtaining the man of wisdom, who is exceedingly dear (to Him), will never cause him to return (to this world)—He who has said thus: "Indeed, I am inexpressibly dear to the man of wisdom and he is dear to Me. All these (four types of devotees) are undoubtedly noble, but it is My belief that the man of wisdom is My own self, because he, with dedicated self, is exclusively devoted to Me as his highest goal. At the end of many births the man of wisdom resorts to Me, thinking that Vāsudeva is everything. Such a great soul it is very difficult to find" (B. G. VII. 17–19). The repetition of the aphorism shows the end of the śāstra. Thus everything is consistent and clear. (Note 1278)
-
-> **Note 1278:** (i) The return of the released self to the world can be due to three reasons and three only: his own desire, karma and the unfettered will of the Lord. It is argued out here that these causes cannot operate in his case. (ii) The concluding sentence of the Śrībhāshya claims that different types of scriptural texts such as those asserting identity between the self, the world and the Brahman, those asserting difference etc. have been harmoniously explained and reconciled, that logical reasoning has upheld Rāmānuja's position and refuted those who differ from him and that the thesis enunciated at the outset has been successfully expounded.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और न अत्यंत प्रिय सत्यसंकल्प परमपुरुष को प्राप्त कर कभी लौट ही सकता है, जैसा कि कहा गया है—"मुझे ज्ञानी भक्त अत्यंत प्रिय है, और मैं उसे प्रिय हूँ, वैसे सारे ही उपासक उदार हैं, पर ज्ञानी उपासक तो मेरी आत्मा ही है। वह सही मार्ग में स्थित महात्मा मेरी ही गति को प्राप्त करता है, अनेकों जन्मों में ज्ञानी भक्त मुझे प्राप्त करते हैं, जो कि सब कुछ वासुदेव है ऐसा मानते हैं, ऐसे महात्मा बड़े सुदुर्लभ हैं।" इत्यादि। सूत्र में जो दो बार शब्द का अभ्यास किया गया है वह परिसमाप्ति का द्योतक है। सारे समाधान हो गए प्रस्तुत।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2012,9 +2177,12 @@ And the Supreme Person, who wills the truth, after obtaining the man of wisdom, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'with the exception of the world-energies.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2052,9 +2220,17 @@ And the Supreme Person, who wills the truth, after obtaining the man of wisdom, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the fourth pāda of the fourth adhyāya of the commentary on the Śārīraka Mīmāṁsā, composed by the reverend teacher Rāmānuja. This completes the fourth adhyāya,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+चतुर्थ अध्याय चतुर्थ पाद समाप्त
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2069,11 +2245,6 @@ Here terminates the fourth pāda of the fourth adhyāya of the commentary on the
 इति श्री-हरित-कुल-तिलक-वाग्विजयि-सूनुना श्री-रङ्गराज-दिव्याज्ञा-लब्ध-वेद-व्यासापर-नामधेयेन श्रीमद्-वरदराजार्य-पाद-सेवा-समधिगत-श्री-भगवद्-रामानुज-विरचित-शारीरक-मीमांसा-भाष्य-हृदयेन श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रदीपिकायां चतुर्थस्याध्यायस्य चतुर्थः पादः ॥  
 **समाप्तश् चाध्यायः । शास्त्रं च समाप्तम् ॥ हरिः ओम् ॥**
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-चतुर्थ अध्याय चतुर्थ पाद समाप्त
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2083,9 +2254,17 @@ Here terminates the fourth pāda of the fourth adhyāya of the commentary on the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the whole work; and the entire body of doctrine is thus brought to a conclusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ग्रन्थ पूर्ण
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2096,10 +2275,5 @@ and the whole work; and the entire body of doctrine is thus brought to a conclus
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 शास्त्रं च परिसमाप्तम् ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ग्रन्थ पूर्ण
 </details>
 </details>

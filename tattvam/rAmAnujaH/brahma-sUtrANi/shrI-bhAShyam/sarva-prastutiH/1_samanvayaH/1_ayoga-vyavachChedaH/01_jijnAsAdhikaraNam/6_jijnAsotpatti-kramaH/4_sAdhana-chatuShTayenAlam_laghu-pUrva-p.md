@@ -14,6 +14,8 @@ title = "४ साधन-चतुष्टयेनालम्? लघु-प
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But – a further objection is urged--
@@ -22,6 +24,19 @@ But – a further objection is urged--
 The enquiry into the nature of duty, however, does not form such a prerequisite,  
 since a consideration of the Vedanta-texts may be undertaken by any one who has read those texts,  
 even if he is not acquainted with works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But it may be said again (by the Pūrvapakṣin, or the objector) as follows:—Whatever the enquiry into the Brahman invariably desiderates, that very thing should be stated to be the antecedent subject of enquiry (here). The enquiry into the Brahman does not desiderate the enquiry into (ritualistic) duty (dharma), because in the case of him who has learnt the Vedānta, although he may have (previously) obtained no knowledge of (ritualistic) works, the enquiry into the meaning of Vedāntic passages is quite possible and appropriate. (Note 15)
+
+> **Note 15:** This objector is the Advaitin who is of opinion that the Karma-kāṇḍa need not be studied as the necessary preliminary to the study of the Jñāna-kāṇḍa or the Vedānta.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद) ब्रह्म जिज्ञासा में जिस नियम की अपेक्षा होती है, उस पूर्ववर्ती कारण के विषय में कुछ कहना है। ब्रह्म जिज्ञासा में धर्म विचार अपेक्षित नहीं है। वेदान्त का ज्ञाता कर्म के विधि-निषेधात्मक नियमों को न जानकर भी वेदान्तवाक्यों के तत्त्वों पर विचार कर सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,18 +58,6 @@ even if he is not acquainted with works.
 यद् वा अधीत-कृत्स्न-वेदस्यापि जन्मान्तर-सुकृत-वशाद् वेदान्त-वाक्य एव बुभुत्सा जायते चेत् तस्य न कर्म-विचारापेक्षेति,  
 तदा "अधीत-वेदान्तस्ये"ति पदम् अयोग-व्यवच्छेद-परं, नान्ययोग-व्यवच्छेद-परं, कृत्स्न-वेदाध्ययनाद् अपेक्षित-वेदान्तभागोऽप्यधीत एवेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But it may be said again (by the Pūrvapakṣin, or the objector) as follows:—Whatever the enquiry into the Brahman invariably desiderates, that very thing should be stated to be the antecedent subject of enquiry (here). The enquiry into the Brahman does not desiderate the enquiry into (ritualistic) duty (dharma), because in the case of him who has learnt the Vedānta, although he may have (previously) obtained no knowledge of (ritualistic) works, the enquiry into the meaning of Vedāntic passages is quite possible and appropriate. (Note 15)
-
-> **Note 15:** This objector is the Advaitin who is of opinion that the Karma-kāṇḍa need not be studied as the necessary preliminary to the study of the Jñāna-kāṇḍa or the Vedānta.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद) ब्रह्म जिज्ञासा में जिस नियम की अपेक्षा होती है, उस पूर्ववर्ती कारण के विषय में कुछ कहना है। ब्रह्म जिज्ञासा में धर्म विचार अपेक्षित नहीं है। वेदान्त का ज्ञाता कर्म के विधि-निषेधात्मक नियमों को न जानकर भी वेदान्तवाक्यों के तत्त्वों पर विचार कर सकता है।
-</details>
 </details>
 
 ## उपासनोपदेशः
@@ -70,9 +73,22 @@ But it may be said again (by the Pūrvapakṣin, or the objector) as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > But in the Vedanta-texts there are enjoined meditations on the Udgītha and the like which;uc matters auxiliary to works; and such meditations are not possible for him who is not acquainted with those works!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this same (Vedānta) are discussed those upāsanās or forms of worship which are based upon the Udgītha (i.e., the sacred syllable Om), etc., and are in themselves a part of (ritualistic) works. If it be held that one who has not obtained the knowledge of works is incapable of performing them (i.e., of going through those forms of worship), then,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि आप कहें कि वेदान्त में तो कर्माङ्गाश्रित उद्गीथ आदि विद्याओं का भी निरूपण है, कर्मकाण्ड के विचार बिना उन पर विचार नहीं हो सकता,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -127,16 +143,6 @@ But it may be said again (by the Pūrvapakṣin, or the objector) as follows:—
 अनधिगते कर्मण्युद्गीथादि-विषयोपासन-चिन्ताया अशक्यत्वात् कर्म-विचारोऽपेक्षित इति चेद् इत्य् अर्थः ।  
 सोपालम्भं परिहरति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this same (Vedānta) are discussed those upāsanās or forms of worship which are based upon the Udgītha (i.e., the sacred syllable Om), etc., and are in themselves a part of (ritualistic) works. If it be held that one who has not obtained the knowledge of works is incapable of performing them (i.e., of going through those forms of worship), then,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि आप कहें कि वेदान्त में तो कर्माङ्गाश्रित उद्गीथ आदि विद्याओं का भी निरूपण है, कर्मकाण्ड के विचार बिना उन पर विचार नहीं हो सकता,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -146,9 +152,22 @@ In this same (Vedānta) are discussed those upāsanās or forms of worship which
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 You who raise this objection clearly are ignorant of what kind of knowledge the Śārīraka Mīmāṁsā is concerned with! 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+whoever thinks so is ignorant of the import of the Science of the Embodied.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तो मेरी समझ में आप शारीरक मीमांसा शास्त्र प्रणाली से अनभिज्ञ हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -167,16 +186,6 @@ You who raise this objection clearly are ignorant of what kind of knowledge the 
 
 **अनभिज्ञ** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-whoever thinks so is ignorant of the import of the Science of the Embodied.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तो मेरी समझ में आप शारीरक मीमांसा शास्त्र प्रणाली से अनभिज्ञ हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -189,9 +198,22 @@ whoever thinks so is ignorant of the import of the Science of the Embodied.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What that śāstra aims at is to destroy completely that wrong knowledge which is the root of all pain, for man, liable to birth, old age, and death, and all the numberless other evils connected with transmigratory existence – evils that spring from the view, due to beginningless Nescience, that there is plurality of existence; and to that end the śāstra endeavours to establish the knowledge of the unity of the Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this science, it is aimed to propound the knowledge of the oneness of the Ātman (i.e., of the Self), for the purpose of destroying that false knowledge, which is the source of all (kinds of) misery to him who is sunk in the ocean of the sorrows which arise out of the saṁsāra (or the circuit of mundane existence), that is made up of birth, old age, death, etc., and have for their cause the perception of the various distinctions which are due to the beginningless avidyā (or ignorance).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस शास्त्र में अनादि अविद्याजन्य भेद दृष्टि के फलस्वरूप होने वाले जन्म जरा मरण आदि सांसारिक दुःख सागर में निमग्न व्यक्ति की दुःखराशि की मूलकारण मिथ्याभ्रान्ति के निवारणार्थ, आत्मैकत्व ज्ञान का प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -236,16 +258,6 @@ What that śāstra aims at is to destroy completely that wrong knowledge which i
 एवं भेद-दर्शनस्याविद्या-कृतत्वाद् ऐक्य-ज्ञानम् एव  
 तन्निवर्त्तकम् इति तत्रेव तात्पर्यं वेदान्त-वाक्यानाम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this science, it is aimed to propound the knowledge of the oneness of the Ātman (i.e., of the Self), for the purpose of destroying that false knowledge, which is the source of all (kinds of) misery to him who is sunk in the ocean of the sorrows which arise out of the saṁsāra (or the circuit of mundane existence), that is made up of birth, old age, death, etc., and have for their cause the perception of the various distinctions which are due to the beginningless avidyā (or ignorance).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस शास्त्र में अनादि अविद्याजन्य भेद दृष्टि के फलस्वरूप होने वाले जन्म जरा मरण आदि सांसारिक दुःख सागर में निमग्न व्यक्ति की दुःखराशि की मूलकारण मिथ्याभ्रान्ति के निवारणार्थ, आत्मैकत्व ज्ञान का प्रतिपादन किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -255,9 +267,22 @@ In this science, it is aimed to propound the knowledge of the oneness of the Āt
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now to this knowledge, the knowledge of works – which is based on the assumption of plurality of existence – is not only useless but even opposed. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How, then, is the knowledge of works, which depends upon distinctions, of any use to such a person? On the contrary it is positively unfavourable (to him).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस विवेक में भेद पर अवलम्बित कर्म ज्ञान की क्या उपयोगिता हो सकती है? यह तो इसमें विरुद्ध कार्य ही करेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -284,16 +309,6 @@ Now to this knowledge, the knowledge of works – which is based on the assumpti
 न केवलम् उपयोगाभावः, प्रतिकूलफलत्वमप्याह - प्रत्युतेति ।  
 द्वैत-वासना-जनकत्वादित्यभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How, then, is the knowledge of works, which depends upon distinctions, of any use to such a person? On the contrary it is positively unfavourable (to him).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस विवेक में भेद पर अवलम्बित कर्म ज्ञान की क्या उपयोगिता हो सकती है? यह तो इसमें विरुद्ध कार्य ही करेगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -305,9 +320,22 @@ How, then, is the knowledge of works, which depends upon distinctions, of any us
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The consideration of the Udgītha and the like, which is supplementary to works only, finds a place in the Vedānta-texts, only because like them it is of the nature of knowledge; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the discussion of the Udgītha, etc., really forms a part of (the study of) works; and yet as it (viz., that discussion) is closely allied to what constitutes knowledge, it is also (incidentally) conducted here (in the Vedānta).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उद्गीथ आदि उपासना कर्माङ्ग होते हुए भी ज्ञान स्वरूप हैं इसीलिए उनका उत्तरमीमांसा में विवेचन किया गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -319,16 +347,6 @@ The consideration of the Udgītha and the like, which is supplementary to works 
 
 उद्गीथादि-धियाम् औपनिषदत्वात्, ब्रह्म-विद्यापेक्षितास्तः ; अतः शारीरके तच्-चिन्तनं साक्षात्-सङ्गतम् इत्यत्राह - **उद्गीथ** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the discussion of the Udgītha, etc., really forms a part of (the study of) works; and yet as it (viz., that discussion) is closely allied to what constitutes knowledge, it is also (incidentally) conducted here (in the Vedānta).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उद्गीथ आदि उपासना कर्माङ्ग होते हुए भी ज्ञान स्वरूप हैं इसीलिए उनका उत्तरमीमांसा में विवेचन किया गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -338,9 +356,22 @@ Moreover, the discussion of the Udgītha, etc., really forms a part of (the stud
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but it has no direct connexion with the true topic of those texts. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it (i.e., the conduct of that discussion here) is not due to any direct relationship (of antecedence and sequence).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्म का उन उपासनाओं से साक्षात् सम्बन्ध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -362,16 +393,6 @@ but it has no direct connexion with the true topic of those texts.
 तुशब्द-द्वयं शङ्काद्वय-व्यावर्त्तकम् ।  
 प्रधान-प्रतिपाद्योपयुक्तस्यैव पूर्व-वृत्तत्वं निगमयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it (i.e., the conduct of that discussion here) is not due to any direct relationship (of antecedence and sequence).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्म का उन उपासनाओं से साक्षात् सम्बन्ध नहीं है।
-</details>
 </details>
 
 ## कर्म-समुच्चित-ज्ञानान् मोक्षः?
@@ -384,9 +405,22 @@ Indeed, it (i.e., the conduct of that discussion here) is not due to any direct 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence some prerequisite must be indicated which has reference to the principal topic of the śāstra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, whatever is desiderated by what forms the principal subject of this science—that very thing has to be mentioned as its antecedent.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्र के प्रधान प्रतिपाद्य विषय से सम्बद्ध विषय को ही उस शास्त्र का पूर्ववर्ती कारण कह सकते हैं, अन्य किसी को नहीं (अतः कर्म ज्ञान ब्रह्मजिज्ञासा में अपेक्षित नहीं है)।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -397,16 +431,6 @@ Hence some prerequisite must be indicated which has reference to the principal t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अत** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, whatever is desiderated by what forms the principal subject of this science—that very thing has to be mentioned as its antecedent.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शास्त्र के प्रधान प्रतिपाद्य विषय से सम्बद्ध विषय को ही उस शास्त्र का पूर्ववर्ती कारण कह सकते हैं, अन्य किसी को नहीं (अतः कर्म ज्ञान ब्रह्मजिज्ञासा में अपेक्षित नहीं है)।
 </details>
 </details>
 
@@ -419,10 +443,23 @@ Hence, whatever is desiderated by what forms the principal subject of this scien
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > --Quite so; and this prerequisite is just the knowledge of works;  
 for scripture declares that final release results from knowledge with works added. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(The Bhāskarīyas may, however, here interpose and say): "True; but the knowledge of works alone is what is desiderated by it, because it is declared that final release (or mokṣa) results from knowledge that is added to works.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(प्रतिवाद) ब्रह्मज्ञान में कर्म ज्ञान ही अपेक्षित पूर्व कारण हो सकता है। कर्मसमुच्चित ज्ञान से ही मुक्ति होती है, ऐसा मोक्ष प्रतिपादक श्रुति वाक्य से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -453,16 +490,6 @@ for scripture declares that final release results from knowledge with works adde
 अत्र भास्करीयाः प्रत्यवतिष्ठन्ते **बाढम्** इति ।  
 बाढम् इत्य् अर्द्धाङ्गीकारे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(The Bhāskarīyas may, however, here interpose and say): "True; but the knowledge of works alone is what is desiderated by it, because it is declared that final release (or mokṣa) results from knowledge that is added to works.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(प्रतिवाद) ब्रह्मज्ञान में कर्म ज्ञान ही अपेक्षित पूर्व कारण हो सकता है। कर्मसमुच्चित ज्ञान से ही मुक्ति होती है, ऐसा मोक्ष प्रतिपादक श्रुति वाक्य से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -477,12 +504,25 @@ for scripture declares that final release results from knowledge with works adde
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > The Sūtra-writer himself says further on  
 > 
 > > 'And there is need of all works,  
 on account of the scriptural statement of sacrifices and the like' (Ve. Sū. III, 4, 26). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (the Sūtra-kāra) also says: 'There is need of all (works), because there are scriptural statements enjoining sacrifices, etc.; just as (the harness is needed) in the case of the horse.' [Ved. Sūt. III. 4. 26].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा सूत्रकार भी "यज्ञादिश्रुतेरश्ववत्" में प्रतिपादन करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -535,16 +575,6 @@ on account of the scriptural statement of sacrifices and the like' (Ve. Sū. III
 अङ्गतया कर्मणो ऽनुष्ठानमपेक्षितमस्तु,  
 तज्-ज्ञानस्य कथं पूर्व-भावित्वम् कर्म-ज्ञानं ब्रह्म-विचार-पाश्चात्यं किं न स्यात् ? इत्य् अत्राह - अपेक्षिते चेति - प्रयाजादिवन् निष्पन्नस्य करणस्य फलोत्पत्ति-दशायाम् अनुग्राहकत्वेनाङ्गतयापेक्षा विवक्षिता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (the Sūtra-kāra) also says: 'There is need of all (works), because there are scriptural statements enjoining sacrifices, etc.; just as (the harness is needed) in the case of the horse.' [Ved. Sūt. III. 4. 26].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा सूत्रकार भी "यज्ञादिश्रुतेरश्ववत्" में प्रतिपादन करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -557,11 +587,24 @@ He (the Sūtra-kāra) also says: 'There is need of all (works), because there ar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And if the required works were not known,  
 one could not determine which works have to be combined with knowledge and which not.  
 Hence the knowledge of works is just the necessary prerequisite.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, when the desiderated works are not (themselves) made out, it is not possible to know the distinction, as to with which (of them) there is to be the cumulative association (of knowledge), and as to with which it is not to be. Hence that (viz., karma) alone is the antecedent (subject of enquiry)."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञानापेक्षित कर्मकाण्ड का विशेष ज्ञान न होने से कौन सा कर्म ज्ञानसमुच्चित हो सकता है, कौन सा नहीं? ऐसा निर्णय करना कठिन है। इसलिए समस्त कर्ममीमांसा को ब्रह्ममीमांसा का पूर्ववर्ती मानना होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -673,16 +716,6 @@ Hence the knowledge of works is just the necessary prerequisite.
 समुच्चय-शब्दस्य प्रधानतयान्वये स्वारस्याद् अङ्गत्व-पर-सूत्रोपादानात्  
 तद् अनन्तरं साध्य-द्वित्वस्य साधन-द्वित्वस्य च निराकरिष्यमाणत्वाच् च मत-द्वयावलम्बनेन चोदितम् इति पूर्वाचार्यैर् निर्वाहः कृतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, when the desiderated works are not (themselves) made out, it is not possible to know the distinction, as to with which (of them) there is to be the cumulative association (of knowledge), and as to with which it is not to be. Hence that (viz., karma) alone is the antecedent (subject of enquiry)."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञानापेक्षित कर्मकाण्ड का विशेष ज्ञान न होने से कौन सा कर्म ज्ञानसमुच्चित हो सकता है, कौन सा नहीं? ऐसा निर्णय करना कठिन है। इसलिए समस्त कर्ममीमांसा को ब्रह्ममीमांसा का पूर्ववर्ती मानना होगा।
-</details>
 </details>
 
 ### अविद्या-निवृत्तेर् मोक्षः
@@ -696,9 +729,22 @@ Moreover, when the desiderated works are not (themselves) made out, it is not po
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Not so, we reply. That which puts an end to Nescience is exclusively the knowledge of Brahman, which is pure intelligence and antagonistic to all plurality. For final release consists just in the cessation of Nescience; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This view (we mention) is not proper, because the cessation of ignorance (or of avidyā) is due solely to the knowledge of the Brahman, who is pure intelligence and hostile to all characterising attributes. In reality, final release is merely the cessation of ignorance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद) उक्त कथन संगत नहीं है, सर्वविध भेदों से रहित शुद्ध चिन्मय ब्रह्मज्ञान से ही अविद्या की निवृत्ति होती है, अविद्या की निवृत्ति ही मोक्ष है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -744,16 +790,6 @@ Moreover, when the desiderated works are not (themselves) made out, it is not po
 
 न हि शुक्ति-शकलं कदाचिद् रजतत्व-सम्बन्धार्हं, नित्यानर्हत्वाद् एव हि शुक्ति-ज्ञानस्य रजतत्वनिवर्त्तकत्वम् - ब्रह्म-विज्ञानाद् एवाविद्या-निवृत्तेर् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This view (we mention) is not proper, because the cessation of ignorance (or of avidyā) is due solely to the knowledge of the Brahman, who is pure intelligence and hostile to all characterising attributes. In reality, final release is merely the cessation of ignorance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद) उक्त कथन संगत नहीं है, सर्वविध भेदों से रहित शुद्ध चिन्मय ब्रह्मज्ञान से ही अविद्या की निवृत्ति होती है, अविद्या की निवृत्ति ही मोक्ष है।
-</details>
 </details>
 
 ### कर्म मोक्ष-विरोधि
@@ -767,9 +803,22 @@ This view (we mention) is not proper, because the cessation of ignorance (or of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 how then can works – to which there attach endless differences connected with caste, āśrama, object to be accomplished, means and mode of accomplishment, &c.--ever supply a means for the cessation of ignorance, which is essentially the cessation of the view that difference exists? 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How can works which are subject to endless distinctions arising from the peculiarities due to the various conditions and stages of life, (arising) from the objects which these have in view and from the means of accomplishing them, as also from the manner of accomplishing them—(how can such works) become the means for the destruction of ignorance, which (destruction) is, by nature, nothing other than the cessation of the perception of all distinctions?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वर्ण और आश्रमगत भेद, साध्य, साधन और इतिकर्तव्यता आदि अनन्त भेद सापेक्ष कर्म समस्त भेद दर्शन निवृत्तिरूप अज्ञान निवृत्ति के साधन कैसे हो सकते हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -794,16 +843,6 @@ how then can works – to which there attach endless differences connected with 
 रज्जुत्व-ज्ञानाद् एव हि सर्पत्व-निवृत्तिः, न तु कर्मणेति भावः ।  
 एवं साधन-द्वित्वं निरस्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How can works which are subject to endless distinctions arising from the peculiarities due to the various conditions and stages of life, (arising) from the objects which these have in view and from the means of accomplishing them, as also from the manner of accomplishing them—(how can such works) become the means for the destruction of ignorance, which (destruction) is, by nature, nothing other than the cessation of the perception of all distinctions?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वर्ण और आश्रमगत भेद, साध्य, साधन और इतिकर्तव्यता आदि अनन्त भेद सापेक्ष कर्म समस्त भेद दर्शन निवृत्तिरूप अज्ञान निवृत्ति के साधन कैसे हो सकते हैं?
-</details>
 </details>
 
 #### श्रुतयः
@@ -816,9 +855,22 @@ How can works which are subject to endless distinctions arising from the peculia
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That works, the results of which are transitory, are contrary to final release, and that such release can be effected through knowledge only, scripture declares in many places; compare all the passages quoted above (p. 7).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Scriptural texts also say that works are an obstruction to final release, inasmuch as their results are of a transitory nature; and (they further say) that knowledge alone forms the means of final release.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुतियाँ भी अनित्य फल वाले कर्मों को मोक्ष विरोधी तथा ज्ञान को ही मोक्ष साधक बतलाती हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -842,16 +894,6 @@ That works, the results of which are transitory, are contrary to final release, 
 साध्य-द्वित्वं व्युदस्यति अविद्या-निवृत्तित्वे हि मोक्ष इति ।  
 ब्रह्मणो नित्य-प्राप्तत्वात् प्रतिबन्ध-निवृत्तिर् एव साध्या न तत्-प्राप्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Scriptural texts also say that works are an obstruction to final release, inasmuch as their results are of a transitory nature; and (they further say) that knowledge alone forms the means of final release.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुतियाँ भी अनित्य फल वाले कर्मों को मोक्ष विरोधी तथा ज्ञान को ही मोक्ष साधक बतलाती हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -861,12 +903,9 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अन्तवदेवास्य तद्भवति (बृ.५.८.१०), 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "To him that (world obtained by works) indeed comes to an end." [Bṛh. Up. III. 8. 10].
 </details>
@@ -874,6 +913,12 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 <details><summary>ललित-कृष्णः</summary>
 
 "अज्ञानी का कर्म निश्चित ही नाशवान् होता है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्तवदेवास्य तद्भवति (बृ.५.८.१०), 
 </details>
 </details>
 
@@ -886,17 +931,9 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तद्यथेह कर्मचितो लोकः क्षीयते। एवमेवामुत्र पुण्यचितो लोकः क्षीयते (छा.८.१.६), 
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**तद् यथा** इति फल-द्वारा विरोधो दर्शितः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Just as the world obtained by works perishes here, so also, there, the world obtained by merit perishes." [Chhānd. Up. VIII. 1. 6].
 </details>
@@ -907,12 +944,36 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तद्यथेह कर्मचितो लोकः क्षीयते। एवमेवामुत्र पुण्यचितो लोकः क्षीयते (छा.८.१.६), 
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**तद् यथा** इति फल-द्वारा विरोधो दर्शितः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्म-विद् आप्नोति परम् (तै.उ.आन.२.१.१), 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who knows the Brahman attains the Highest." [Taitt. Up. II. 1. 1].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मवेत्ता ही पर ब्रह्म को प्राप्त कर सकता है",
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -924,16 +985,6 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 ज्ञानस्योपायत्वं, प्राप्तृप्राप्य-भेद-विरहः,  
 प्रतिबन्ध-निवृत्तेर् एव साध्यत्वम्, उपायान्तर-निषेधश् च ब्रह्म-वित् इत्यादि-वाक्यैः सिध्यति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who knows the Brahman attains the Highest." [Taitt. Up. II. 1. 1].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मवेत्ता ही पर ब्रह्म को प्राप्त कर सकता है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -943,12 +994,9 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-ब्रह्म वेद ब्रह्मैव भवति (मु.३.२.९), 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He who knows the Brahman becomes the Brahman indeed." [Muṇḍ. Up. III. 2. 9].
 </details>
@@ -956,6 +1004,12 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 <details><summary>ललित-कृष्णः</summary>
 
 "ब्रह्म को जानने वाला ब्रह्म ही होता है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्म वेद ब्रह्मैव भवति (मु.३.२.९), 
 </details>
 </details>
 
@@ -967,6 +1021,14 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"After knowing Him alone, one transcends death." [Śvet. Up. III. 8]. To the same effect there are also other texts.
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1036,11 +1098,6 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 तस्या एकत्वाद् अस्फुटार्थत्वाद् अतकोपेतत्वाच् च श्रुत्य्-अन्तर-विरोधेन वर्णनीयत्वात्, एवं ज्ञानस्यैव मोक्षोपायत्वे  
 प्रमाणतया श्रुतय उपपत्तयश् च दर्शिताः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"After knowing Him alone, one transcends death." [Śvet. Up. III. 8]. To the same effect there are also other texts.
-</details>
 </details>
 
 ### विविदिषोत्पत्तिः, चित्तशुद्धिः
@@ -1053,10 +1110,23 @@ Scriptural texts also say that works are an obstruction to final release, inasmu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As to the assertion that knowledge requires sacrifices and other works,  
 we remark that--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Besides, it has been observed that vidyā (or the knowledge of the Brahman) is dependent upon karma, such as sacrifice, etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि "विद्या यज्ञादि कर्म सापेक्ष है" ऐसा कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1096,16 +1166,6 @@ we remark that--
 विविदिषोत्पत्तावुपयोग-प्रकारम् आह - अन्तःकरणेति ।  
 न फलोत्पत्तौ न मोक्षोत्पत्तौ ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Besides, it has been observed that vidyā (or the knowledge of the Brahman) is dependent upon karma, such as sacrifice, etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि "विद्या यज्ञादि कर्म सापेक्ष है" ऐसा कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1117,6 +1177,8 @@ Besides, it has been observed that vidyā (or the knowledge of the Brahman) is d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -1131,6 +1193,17 @@ For the scriptural passage concerned runs as follows
 by the study of the Veda, by sacrifice, by gifts,' &c. (Br̥. Up. IV, 4, 22).
 
 According to this passage, the desire only of knowledge springs up through works; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now, it (viz., karma) is (by nature) hostile to what forms the principal subject (of the Brahma-mīmāṁsā); from this fact, as well as from a careful consideration of the words of the scriptural passages (enjoining karma), it follows that, through previously purifying the internal organ (or the mind), it (viz., karma) is useful in producing the desire to know (the Brahman), but not in producing the fruit (in the form of mokṣa resulting from the knowledge of the Brahman); and it is therefore that the word vividiṣanti (which means they desire to know) is mentioned in the scriptural passage (under reference, viz., Tametaṁ Vedānuvacanena Brāhmaṇā vividiṣanti yajñena dānena tapasanāśakena.) [Bṛh. Up. IV. 4. 22].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति के अक्षरों की पर्यालोचना से स्पष्ट होता है कि अन्तःकरण की निर्मलता द्वारा ब्रह्म जिज्ञासा की उत्पत्ति में ही यज्ञादि कर्म की उपयोगिता है, फलोत्पत्ति में नहीं। यदि इसे फलोत्पत्ति में उपयोगी मानेंगे तो वह ज्ञान वस्तु का विरोधी सिद्ध होगा। "विविदिषन्ति" इस श्रुतिवाक्य से भी उक्त बात की पुष्टि होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1176,16 +1249,6 @@ According to this passage, the desire only of knowledge springs up through works
 
 तत्र शमादिभिः सह समुच्चयेन विकल्पेन चेतिकर्त्तव्यतात्वं प्रथमं व्युदस्यति विविदिषायामित्यादि-वाक्येन ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now, it (viz., karma) is (by nature) hostile to what forms the principal subject (of the Brahma-mīmāṁsā); from this fact, as well as from a careful consideration of the words of the scriptural passages (enjoining karma), it follows that, through previously purifying the internal organ (or the mind), it (viz., karma) is useful in producing the desire to know (the Brahman), but not in producing the fruit (in the form of mokṣa resulting from the knowledge of the Brahman); and it is therefore that the word vividiṣanti (which means they desire to know) is mentioned in the scriptural passage (under reference, viz., Tametaṁ Vedānuvacanena Brāhmaṇā vividiṣanti yajñena dānena tapasanāśakena.) [Bṛh. Up. IV. 4. 22].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति के अक्षरों की पर्यालोचना से स्पष्ट होता है कि अन्तःकरण की निर्मलता द्वारा ब्रह्म जिज्ञासा की उत्पत्ति में ही यज्ञादि कर्म की उपयोगिता है, फलोत्पत्ति में नहीं। यदि इसे फलोत्पत्ति में उपयोगी मानेंगे तो वह ज्ञान वस्तु का विरोधी सिद्ध होगा। "विविदिषन्ति" इस श्रुतिवाक्य से भी उक्त बात की पुष्टि होती है।
-</details>
 </details>
 
 ### शमादीनाम् एवान्तरङ्गोपायता
@@ -1198,9 +1261,22 @@ Now, it (viz., karma) is (by nature) hostile to what forms the principal subject
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while another text teaches that calmness, self-restraint, and so on, are the direct means for the origination of knowledge itself. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The scripture itself declares in the following manner that after the desire to know (the Brahman) has come into existence, tranquillity, etc., constitute the inborn means for the evolution of knowledge:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विविदिषा के होने पर ज्ञानोत्पत्ति में शम दम इत्यादि ही अन्तरङ्ग साधन श्रुति में बतलाये गये हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1229,16 +1305,6 @@ while another text teaches that calmness, self-restraint, and so on, are the dir
 यज्ञादिकर्मणस् तत्-प्रवृत्ति-रूपत्वेन  
 अन्योन्य-विरोधित्वान्न समुच्चय उपपद्यत इत्य् अभिप्रायेण शमादीनामेवेत्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The scripture itself declares in the following manner that after the desire to know (the Brahman) has come into existence, tranquillity, etc., constitute the inborn means for the evolution of knowledge:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विविदिषा के होने पर ज्ञानोत्पत्ति में शम दम इत्यादि ही अन्तरङ्ग साधन श्रुति में बतलाये गये हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1252,10 +1318,23 @@ The scripture itself declares in the following manner that after the desire to k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > Having become tranquil, calm, subdued, satisfied, patient, and collected,  
 he is to see the Self within the Self (Br̥. Up. IV, 4,23).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Tranquilled in mind, with the senses restrained, having given up desires, resigned and patient, and absorbed in abstract meditation, let a man see the Self in the self." [Bṛh. Up. IV. 4. 23].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"शान्त, दान्त, उपरत और तितिक्षु व्यक्ति ही समाहित होकर स्वयं अपने आत्मा को देखता है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1278,16 +1357,6 @@ he is to see the Self within the Self (Br̥. Up. IV, 4,23).
 
 विविदिषायाः पूर्वे हि कर्मोपयोगः, शमादि तु पश्चाद् अप्य् उपयुज्यत इत्य् अभिप्रेत्य "जाताया"मित्य्-उक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Tranquilled in mind, with the senses restrained, having given up desires, resigned and patient, and absorbed in abstract meditation, let a man see the Self in the self." [Bṛh. Up. IV. 4. 23].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"शान्त, दान्त, उपरत और तितिक्षु व्यक्ति ही समाहित होकर स्वयं अपने आत्मा को देखता है।" इत्यादि।
-</details>
 </details>
 
 ## वाक्य-जन्य-ज्ञानाद् अ-विद्या-निवृत्तिः
@@ -1300,9 +1369,22 @@ he is to see the Self within the Self (Br̥. Up. IV, 4,23).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The process thus is as follows. After the mind of a man has been cleaned of all impurities through works performed in many preceding states of existence, without a view to special forms of reward, there arises in him the desire of knowledge, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, after the desire to know (the Brahman) is thus born in one, whose sins have been destroyed by means of works done in hundreds of previous births without attachment to any particular result,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार सैकड़ों जन्मों के निष्काम कर्मों के अनुष्ठान द्वारा कर्मवासना के समाप्त हो जाने पर विविदिषोत्पत्ति होने से—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1349,16 +1431,6 @@ The process thus is as follows. After the mind of a man has been cleaned of all 
 
  इति हि स्मृतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, after the desire to know (the Brahman) is thus born in one, whose sins have been destroyed by means of works done in hundreds of previous births without attachment to any particular result,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार सैकड़ों जन्मों के निष्काम कर्मों के अनुष्ठान द्वारा कर्मवासना के समाप्त हो जाने पर विविदिषोत्पत्ति होने से—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1369,9 +1441,22 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Being only, this was in the beginning, one only without a second' (Cḥ. Up. VI, I, 2); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Existence alone, my dear child, this was in the beginning, one only without a second." [Chhānd. Up. VI. 2. 1].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"हे सौम्य! यह समस्त जगत् एक अद्वितीय सत् ही था",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1388,16 +1473,6 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 एवं विविदिषोत्पत्तौ सत्यां ज्ञानोत्पत्तिकरणमाह- **सद् एवे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Existence alone, my dear child, this was in the beginning, one only without a second." [Chhānd. Up. VI. 2. 1].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"हे सौम्य! यह समस्त जगत् एक अद्वितीय सत् ही था",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1407,9 +1482,22 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Truth, Knowledge, the Infinite, is Brahman' (Taitt. Up. II, 1); 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्म सत्य ज्ञान और अनन्त रूप है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1429,16 +1517,6 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 सद् एवेत्यादि-कारण-वाक्यम् "सत्यं ज्ञान" मिति शोधक-वाक्यम्, सत्य-ज्ञानादि-वाक्य-फलित-व्यावृत्ति-विशदीकरणाय निष्कल मित्यादि वाक्यम् उपात्तम् ।  
 अयम् आत्मा ब्रह्म - इत्य् ऐक्य-वाक्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Brahman is Existence, Knowledge, Infinity." [Taitt. Up. II. 1. 1].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्म सत्य ज्ञान और अनन्त रूप है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1448,17 +1526,14 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Without parts, without actions, calm, without fault, without taint' (Śvet. Up. VI, 19); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-> ??
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He is without parts, He is without actions and tranquil." [Śvet. Up. VI. 19].
 </details>
@@ -1469,6 +1544,12 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+> ??
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > अयम् आत्मा ब्रह्म (बृ.६.४.५) 
@@ -1476,22 +1557,14 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'This Self is Brahman' (Br̥. Up. II, 5, 19); 
 </details>
 
-<details><summary>मूलम्</summary>
-
-> अयमात्मा ब्रह्म (बृ.६.४.५) 
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-ऐक्य-वाक्यम् **अयम् आत्मा** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "This ātman (the self) is the Brahman." [Bṛh. Up. II. 5. 19 & IV. 4. 5]. (Note 16)
 
@@ -1504,6 +1577,17 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+> अयमात्मा ब्रह्म (बृ.६.४.५) 
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+ऐक्य-वाक्यम् **अयम् आत्मा** इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > तत् त्वम् असि (छां.६.८.७) 
@@ -1511,9 +1595,22 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'Thou art that' (_Kh._ Up. VI, 9, 7),  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That thou art." [Chhānd. Up. VI. 8. 7].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तू वही है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1537,16 +1634,6 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 इत्यादि-वाक्यं ज्ञानोत्पत्तौ करणं,न कर्मेत्यर्थः।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That thou art." [Chhānd. Up. VI. 8. 7].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तू वही है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1556,6 +1643,8 @@ Therefore, after the desire to know (the Brahman) is thus born in one, whose sin
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and thereupon--  
@@ -1563,12 +1652,7 @@ through knowledge itself originated by certain scriptural texts (above)--
 Nescience comes to an end. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्यादिवाक्यजन्यज्ञानादविद्या निवर्तते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (one's) avidyā (or ignorance) is removed by means of the knowledge derived from such passages as the above among others.
 </details>
@@ -1576,6 +1660,12 @@ Nescience comes to an end.
 <details><summary>ललित-कृष्णः</summary>
 
 इत्यादि वाक्य जन्य ज्ञान से अविद्या निवृत्त होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्यादिवाक्यजन्यज्ञानादविद्या निवर्तते।
 </details>
 </details>
 
@@ -1588,9 +1678,22 @@ Nescience comes to an end.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising the sense of these Vedic texts. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Hearing' (śravaṇa), 'reflection' (manana) and 'steady meditation' (nididhyāsana) are useful for the purpose of knowing the meaning of (scriptural) sentences.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रवण, मनन और निदिध्यासन वाक्यार्थज्ञान के उपयोगी साधन हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1608,16 +1711,6 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 वाक्य-जन्य-ज्ञानम् अविद्यानिवर्त्तकंचेत् श्रवणादि-पूर्वकध्यान-विधि-वैयर्थ्यम् इत्याशङ्क्याह - **वाक्यार्थे**ति ।  
 चः शङ्का-व्यावर्त्तकः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Hearing' (śravaṇa), 'reflection' (manana) and 'steady meditation' (nididhyāsana) are useful for the purpose of knowing the meaning of (scriptural) sentences.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रवण, मनन और निदिध्यासन वाक्यार्थज्ञान के उपयोगी साधन हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1630,9 +1723,22 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Hearing' (śravaṇa) means the apprehension of the sense of scripture, together with collateral arguments, from a teacher who possesses the true insight, viz. that the Vedānta-texts establish the doctrine of the unity of the Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Hearing' is to receive ideas which are supported by logic—from a preceptor who has perceived the truth that Vedāntic passages declare the knowledge of the oneness of the Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तत्त्वदर्शी आचार्य से "समस्त वेदान्त वाक्य अभेद विद्या के प्रतिपादक हैं" ऐसे युक्तियुक्त वाक्यार्थ ग्रहण को श्रवण कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1656,16 +1762,6 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 
 वाक्य-जन्य-ज्ञानाद् इति ह्युक्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Hearing' is to receive ideas which are supported by logic—from a preceptor who has perceived the truth that Vedāntic passages declare the knowledge of the oneness of the Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तत्त्वदर्शी आचार्य से "समस्त वेदान्त वाक्य अभेद विद्या के प्रतिपादक हैं" ऐसे युक्तियुक्त वाक्यार्थ ग्रहण को श्रवण कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1677,17 +1773,14 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Reflection' (mananam) means the confirmation within oneself of the sense taught by the teacher, by means of arguments showing it alone to be suitable. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवमाचार्योपदिष्टस्य अर्थस्य स्वात्मन्येवमेव युक्तमिति हेतुतः प्रतिष्ठापनं मननम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Reflection' is rationally to fix in one's self that, in a certain particular way alone, the idea thus taught by the teacher is true.
 </details>
@@ -1695,6 +1788,12 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसे आचार्योपदिष्ट तथ्य को युक्तिसंगत मानकर आत्मसात् करने के अभ्यास को मनन कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवमाचार्योपदिष्टस्य अर्थस्य स्वात्मन्येवमेव युक्तमिति हेतुतः प्रतिष्ठापनं मननम्। 
 </details>
 </details>
 
@@ -1706,17 +1805,14 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Meditation' (nididhyāsanam) finally means the constant holding of that sense before one's mind, so as to dispel thereby the antagonistic beginningless imagination of plurality. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-एतद्विरोधि अनादिभेदवासना-निरसनाय अस्यैवार्थस्यानवरतभावना निदिध्यासनम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 'Steady meditation' is the incessant contemplation of this very idea for the purpose of destroying that beginningless innate impression (vāsanā) of distinctions which is hostile to this (knowledge of the oneness of the Self).
 </details>
@@ -1724,6 +1820,12 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 <details><summary>ललित-कृष्णः</summary>
 
 एकत्व ज्ञान की विरोधी अनादि भेद बुद्धि और उसके संस्कारों को दूर करने के लिए आचार्योपदिष्ट तत्त्व की अनवरत भावना को निदिध्यासन कहते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतद्विरोधि अनादिभेदवासना-निरसनाय अस्यैवार्थस्यानवरतभावना निदिध्यासनम्।
 </details>
 </details>
 
@@ -1739,9 +1841,22 @@ Now, 'Hearing,' 'reflection,' and 'meditation,' are helpful towards cognising th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the case of him who through 'hearing,' 'reflection,' and meditation,' has dis-dispelled the entire imagination of plurality, the knowledge of the sense of Vedānta-texts puts an end to Nescience; and what we therefore require is a statement of the indispensable prerequisites of such 'hearing,' 'reflection,' and so on. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The knowledge of the syntactical meaning of scriptural sentences removes the ignorance (or avidyā) of him whose innate impression of distinctions has been removed by 'hearing', etc.; and so whatever is desiderated by that 'hearing' which is of this nature, should be taken to be the necessary antecedent (of the enquiry into the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार श्रवण मनन आदि द्वारा जिसकी समस्त भेदवासना निरस्त हो चुकी है, (तत्त्वमसि आदि) वाक्य जनित ज्ञान उसी की अविद्या की निवृत्ति कर सकता है। इस प्रकार का श्रवण रूप कर्म ही वाक्यार्थ ज्ञान का पूर्ववर्ती अपेक्षित कर्म है, ऐसा कहना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1761,16 +1876,6 @@ In the case of him who through 'hearing,' 'reflection,' and meditation,' has dis
 एवं-रूपस्य बन्ध-निवृत्तौ कर्म-निरपेक्ष-वाक्यार्थ-ज्ञानोपक्रमभूतस्य, न तु प्रासङ्गिकार्थस्य ।  
 अवश्यापेक्षितम्- नियमेनापेक्षितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The knowledge of the syntactical meaning of scriptural sentences removes the ignorance (or avidyā) of him whose innate impression of distinctions has been removed by 'hearing', etc.; and so whatever is desiderated by that 'hearing' which is of this nature, should be taken to be the necessary antecedent (of the enquiry into the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार श्रवण मनन आदि द्वारा जिसकी समस्त भेदवासना निरस्त हो चुकी है, (तत्त्वमसि आदि) वाक्य जनित ज्ञान उसी की अविद्या की निवृत्ति कर सकता है। इस प्रकार का श्रवण रूप कर्म ही वाक्यार्थ ज्ञान का पूर्ववर्ती अपेक्षित कर्म है, ऐसा कहना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1780,10 +1885,23 @@ The knowledge of the syntactical meaning of scriptural sentences removes the ign
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now, those are -  
 discrimination of what is permanent and what is non-permanent; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that (which is so desiderated) is this fourfold means, namely, (1) the discrimination between the eternal and the non-eternal things,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+नित्य अनित्य वस्तु का विवेक,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1800,16 +1918,6 @@ discrimination of what is permanent and what is non-permanent;
 
 अपेक्षितं च किमित्यत आह- **तच् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that (which is so desiderated) is this fourfold means, namely, (1) the discrimination between the eternal and the non-eternal things,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-नित्य अनित्य वस्तु का विवेक,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1819,17 +1927,14 @@ And that (which is so desiderated) is this fourfold means, namely, (1) the discr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the full possession of calmness of mind, self-restraint and similar means; 
 </details>
 
-<details><summary>मूलम्</summary>
-
-शमदमादिसाधनसम्पत्, 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (2) tranquillity of the mind, restraint of the senses, and an abundance of other similar means, (Note 17)
 
@@ -1842,6 +1947,12 @@ the full possession of calmness of mind, self-restraint and similar means;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+शमदमादिसाधनसम्पत्, 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इहामुत्र-फल-भोग-विरागः, 
@@ -1849,17 +1960,14 @@ the full possession of calmness of mind, self-restraint and similar means;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the renunciation of all enjoyment of fruits here below as well as in the next world; 
 </details>
 
-<details><summary>मूलम्</summary>
-
-इहामुत्रफलभोगविरागः, 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (3) the renunciation of the enjoyment of the fruits (of actions) here and hereafter,
 </details>
@@ -1870,6 +1978,12 @@ the renunciation of all enjoyment of fruits here below as well as in the next wo
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इहामुत्रफलभोगविरागः, 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 मुमुक्षुत्वं च  
@@ -1877,17 +1991,14 @@ the renunciation of all enjoyment of fruits here below as well as in the next wo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the desire of final release.
 </details>
 
-<details><summary>मूलम्</summary>
-
-मुमुक्षुत्वं च  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 (4) and the desire for final release;
 </details>
@@ -1898,6 +2009,12 @@ and the desire of final release.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+मुमुक्षुत्वं च  
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इत्य् एतत् साधनचतुष्टयम्। 
@@ -1905,19 +2022,22 @@ and the desire of final release.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 - these four prerequisites.  
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्येतत् साधनचतुष्टयम्। 
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 ये चार साधन हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्येतत् साधनचतुष्टयम्। 
 </details>
 </details>
 
@@ -1930,9 +2050,22 @@ and the desire of final release.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Without these the desire of knowledge cannot arise; and they are therefore known, from the very nature of the matter, to be necessary prerequisites. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because without this (fourfold means) it is impossible for the desire to know (the Brahman) to come into existence. From the very nature of the subject itself, this alone is made out to be the necessary antecedent (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इनके बिना ब्रह्म जिज्ञासा हो नहीं सकती। श्रुतियों के वास्तविक अर्थ से ये चारों ही अपेक्षित पूर्ववृत्त ज्ञात होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1987,16 +2120,6 @@ Without these the desire of knowledge cannot arise; and they are therefore known
 इदं-शब्दो हि साधन-चतुष्टय-पूर्व-वृत्तत्वपरः, एव-कारः कर्मव्युदास-परः, शमाद्य्-अर्थ-स्वभावात् तद-योग-व्यवच्छेदः ।  
 तस्माज्ज्ञान-कर्मणोर् अर्थस्वभावाच्चान्ययोग-व्यवच्छेदः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because without this (fourfold means) it is impossible for the desire to know (the Brahman) to come into existence. From the very nature of the subject itself, this alone is made out to be the necessary antecedent (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इनके बिना ब्रह्म जिज्ञासा हो नहीं सकती। श्रुतियों के वास्तविक अर्थ से ये चारों ही अपेक्षित पूर्ववृत्त ज्ञात होते हैं।
-</details>
 </details>
 
 ## बन्ध-मोक्षयोः कर्मानपेक्षा
@@ -2011,9 +2134,22 @@ because without this (fourfold means) it is impossible for the desire to know (t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To sum up: The root of bondage is the unreal view of plurality which itself has its root in Nescience that conceals the true being of Brahman. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been said is this: That the cause of the bondage (of the soul) is merely the perception of distinctions, which is based on unreality and has its origin in the avidyā (or ignorance) that veils the true nature of the Brahman;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि ब्रह्म के स्वरूप को ढकने वाली अविद्या से प्रसूत असत्य भेद दर्शन ही (जीवों के) बन्धन का कारण है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2046,16 +2182,6 @@ To sum up: The root of bondage is the unreal view of plurality which itself has 
 यद् वा, अपारमार्थिकं भेद-दर्शनम् एव, न सत्य-भूतं किंचिद् अपीति भावः ।  
 तथा सति हि कर्मपेक्षा, बन्धः-जन्म-जरा-मरणादिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been said is this: That the cause of the bondage (of the soul) is merely the perception of distinctions, which is based on unreality and has its origin in the avidyā (or ignorance) that veils the true nature of the Brahman;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि ब्रह्म के स्वरूप को ढकने वाली अविद्या से प्रसूत असत्य भेद दर्शन ही (जीवों के) बन्धन का कारण है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2065,9 +2191,22 @@ What has been said is this: That the cause of the bondage (of the soul) is merel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Bondage itself thus is unreal, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+that the bondage itself is unreal;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह बन्धन भी अवास्तविक है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2088,16 +2227,6 @@ Bondage itself thus is unreal,
 
 बन्धश् चापारमार्थिक इति - अविद्या-मूला-पारमार्थिक-भेद-दर्शन-कार्यत्वाद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that the bondage itself is unreal;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह बन्धन भी अवास्तविक है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2109,9 +2238,22 @@ that the bondage itself is unreal;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and is on that account cut short, together with its root, by mere knowledge. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+that solely by reason of its unreality it is destroyed to the very roots only by means of knowledge;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और वह समूल अवास्तविक होने से ज्ञान से ही उसकी निवृत्ति हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2128,16 +2270,6 @@ and is on that account cut short, together with its root, by mere knowledge.
 ज्ञानेनैव - न कर्मणेत्यर्थः ।  
 न ह्यपरमार्थ-सर्प-निवृत्ते रज्जु-ज्ञानेन विना वैनतेयोपासन-कर्मापेक्षा ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that solely by reason of its unreality it is destroyed to the very roots only by means of knowledge;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और वह समूल अवास्तविक होने से ज्ञान से ही उसकी निवृत्ति हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2148,9 +2280,22 @@ that solely by reason of its unreality it is destroyed to the very roots only by
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such knowledge is originated by texts such as 'That art thou'; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+that the knowledge that (so) destroys (the bondage) is derived out of (scriptural) passages such as "That thou art" [Chhānd. Up. VI. 8. 7], etc.;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तत्त्वमसि आदि वाक्य जन्य ज्ञान ही उक्त बन्धन का निवारक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2180,16 +2325,6 @@ Such knowledge is originated by texts such as 'That art thou';
 तद् एतच् छब्दयोः प्रस्तुत-वाचित्वाविशेषेपि  
 दूर-स्थान्तिकस्थ-विशेषण-विशिष्ट-परामर्शित्वं ह्युचितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that the knowledge that (so) destroys (the bondage) is derived out of (scriptural) passages such as "That thou art" [Chhānd. Up. VI. 8. 7], etc.;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तत्त्वमसि आदि वाक्य जन्य ज्ञान ही उक्त बन्धन का निवारक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2200,9 +2335,22 @@ that the knowledge that (so) destroys (the bondage) is derived out of (scriptura
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and work is of no help either towards its nature, or its origination, or its fruit (i.e. release). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+that works are of no use in causing the origination of such knowledge in its own true nature, or in producing the effect of this knowledge that is so derived out of such passages,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार के वाक्य जन्य ज्ञान में कार्य या कर्म की कोई उपयोगिता नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2217,16 +2365,6 @@ and work is of no help either towards its nature, or its origination, or its fru
 तत्त्वमस्यादि-वाक्य-जन्यत्वाद् अद्वैत-विषयत्वम् इत्य् अर्थः ।  
 कार्ये- मोक्षे ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-that works are of no use in causing the origination of such knowledge in its own true nature, or in producing the effect of this knowledge that is so derived out of such passages,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार के वाक्य जन्य ज्ञान में कार्य या कर्म की कोई उपयोगिता नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2236,9 +2374,22 @@ that works are of no use in causing the origination of such knowledge in its own
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is on the other hand helpful towards the desire of knowledge, 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but that the use of works consists only in (producing) the desire to know (the Brahman);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विविदिषा में ही एक मात्र कर्मों की उपयोगिता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2260,16 +2411,6 @@ It is on the other hand helpful towards the desire of knowledge,
 
 उपयोगः कथम् ? इत्य् अत्राह - स चेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but that the use of works consists only in (producing) the desire to know (the Brahman);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विविदिषा में ही एक मात्र कर्मों की उपयोगिता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2282,9 +2423,22 @@ but that the use of works consists only in (producing) the desire to know (the B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 which arises owing to an increase of the element of goodness (sattva) in the soul, due to the destruction of the elements of passion (rajas) and darkness (tamas) which are the root of all moral evil. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and that it (viz., the use of works) is to be found in causing the increase of sattva (i.e., the quality of goodness)—(an increase) resulting from the destruction of rajas and tamas (or the qualities of passion and darkness respectively) which form the roots of sin;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह विविदिषा, पाप के हेतु रज और तम गुणों की निवृत्ति तथा सत्त्व गुण की अत्यधिक वृद्धि में ही होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2301,16 +2455,6 @@ which arises owing to an increase of the element of goodness (sattva) in the sou
 
 पाप-मूलेत्यादिना अन्तःकरण-नैर्मल्य-द्वारेणेति पूर्वोक्तं विवृतं भवति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and that it (viz., the use of works) is to be found in causing the increase of sattva (i.e., the quality of goodness)—(an increase) resulting from the destruction of rajas and tamas (or the qualities of passion and darkness respectively) which form the roots of sin;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह विविदिषा, पाप के हेतु रज और तम गुणों की निवृत्ति तथा सत्त्व गुण की अत्यधिक वृद्धि में ही होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2321,9 +2465,22 @@ and that it (viz., the use of works) is to be found in causing the increase of s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This use is referred to in the text quoted above, 'Brāhmaṇas wish to know him,' &c.  
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and that, therefore, having in view (only) this use (of works), it is declared (in the scripture): "Brāhmaṇas desire to know, etc." [Bṛh. Up. IV. 4. 22].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसकी इस उपयोगिता के आशय से ही "ब्राह्मणाः विविदिषन्ति" ऐसा निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2347,16 +2504,6 @@ This use is referred to in the text quoted above, 'Brāhmaṇas wish to know him
 
 विविदिषन्तीत्य् उक्तम् इत्य् एतद् उक्तं भवतीत्यन्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and that, therefore, having in view (only) this use (of works), it is declared (in the scripture): "Brāhmaṇas desire to know, etc." [Bṛh. Up. IV. 4. 22].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसकी इस उपयोगिता के आशय से ही "ब्राह्मणाः विविदिषन्ति" ऐसा निर्देश किया गया है।
-</details>
 </details>
 
 ## निगमनम्
@@ -2370,9 +2517,22 @@ and that, therefore, having in view (only) this use (of works), it is declared (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As, therefore, the knowledge of works is of no use towards the knowledge of Brahman, we must acknowledge as the prerequisite of the latter knowledge the four means mentioned above.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, on account of the uselessness of the knowledge of works, the aforesaid fourfold means alone has to be stated to be the necessary antecedent (of the enquiry into the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे सिद्ध होता है कि ब्रह्मज्ञान में कर्मज्ञान की कोई उपयोगिता नहीं है, पूर्वोक्त साधन चतुष्टय ही पूर्ववर्ती उपयोगी साधन हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2414,16 +2574,6 @@ As, therefore, the knowledge of works is of no use towards the knowledge of Brah
 विरोधाद् इति कर्मणामनित्य-फलतया भेद-वासना-जनकतया च विरोधो विवक्षित सामर्थ्यत  
 इति ज्ञानस्य मिथ्यार्थ-निवर्त्तकत्वे कर्म-निरपेक्षत्व-रूपं वस्तु-सामर्थ्यं विवक्षितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, on account of the uselessness of the knowledge of works, the aforesaid fourfold means alone has to be stated to be the necessary antecedent (of the enquiry into the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे सिद्ध होता है कि ब्रह्मज्ञान में कर्मज्ञान की कोई उपयोगिता नहीं है, पूर्वोक्त साधन चतुष्टय ही पूर्ववर्ती उपयोगी साधन हैं।
-</details>
 </details>
 
 <details><summary>विषयः</summary>
@@ -2434,8 +2584,11 @@ Hence, on account of the uselessness of the knowledge of works, the aforesaid fo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 THE SMALL SIDDHĀNTA.
+</details>
 </details>
 </details>

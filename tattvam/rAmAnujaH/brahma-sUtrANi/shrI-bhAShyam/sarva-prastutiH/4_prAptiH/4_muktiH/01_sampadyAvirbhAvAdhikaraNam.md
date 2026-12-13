@@ -10,9 +10,12 @@ title = "०१ सम्पद्याविर्भावाधिकरण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 # FOURTH PĀDA.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -48,9 +51,19 @@ title = "०१ सम्पद्याविर्भावाधिकरण�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1\. (On the soul's) having approached (the highest light) there is manifestation; (as we infer) from the word 'own.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 1. Sampadyāvirbhāvas svena śabdāt (524)**
+
+After attaining (the Brahman), he (i.e., the individual self) becomes manifest (in his own true nature) because of the expression, "in one's own".
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -61,13 +74,6 @@ title = "०१ सम्पद्याविर्भावाधिकरण�
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **सम्पद्याविर्भावः स्वेन शब्दात्** ॥ ४-४-१ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 1. Sampadyāvirbhāvas svena śabdāt (524)**
-
-After attaining (the Brahman), he (i.e., the individual self) becomes manifest (in his own true nature) because of the expression, "in one's own".
 </details>
 </details>
 
@@ -80,6 +86,19 @@ After attaining (the Brahman), he (i.e., the individual self) becomes manifest (
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that, as regards those who worship the Supreme Brahman and those also who worship the individual self as freed from the prakṛiti and as having the Brahman for its Self, there is (the attainment of) a state—through the path beginning with light—whose characteristic is non-return (to this world of mortals).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म के उपासकों और प्रकृति-वियुक्त ब्रह्मात्म-भाव के उपासकों को अर्चिरादि मार्ग से जाने पर पुनः लौटकर नहीं आना पड़ता यह बतलाया गया।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -98,16 +117,6 @@ After attaining (the Brahman), he (i.e., the individual self) becomes manifest (
 ॥ **सम्पद्याविर्भावः स्वेन शब्दात्** ॥ १ ॥  
 पाद-सङ्गतिम् आह – **परं ब्रह्मे**त्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that, as regards those who worship the Supreme Brahman and those also who worship the individual self as freed from the prakṛiti and as having the Brahman for its Self, there is (the attainment of) a state—through the path beginning with light—whose characteristic is non-return (to this world of mortals).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म के उपासकों और प्रकृति-वियुक्त ब्रह्मात्म-भाव के उपासकों को अर्चिरादि मार्ग से जाने पर पुनः लौटकर नहीं आना पड़ता यह बतलाया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -117,17 +126,14 @@ It has been stated above that, as regards those who worship the Supreme Brahman 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūras now proceed to consider the _kind_ of superior existence (aiśvarya) which the released souls enjoy.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-इदानीं मुक्तानामैश्वर्यप्रकारं चिन्तयितुमारभते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Now he (i.e., the Sūtrakāra) begins to take up for consideration what kind of superhuman greatness the released souls have.
 </details>
@@ -135,6 +141,12 @@ Now he (i.e., the Sūtrakāra) begins to take up for consideration what kind of 
 <details><summary>ललित-कृष्णः</summary>
 
 अब मुक्त जीवों के ऐश्वर्य के प्रकार पर विचार प्रारंभ करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदानीं मुक्तानामैश्वर्यप्रकारं चिन्तयितुमारभते ।
 </details>
 </details>
 
@@ -152,9 +164,22 @@ Now he (i.e., the Sūtrakāra) begins to take up for consideration what kind of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text says, 'Thus does that serene being, having risen from the body and having approached the highest light, manifest itself in its own form' (Cḥ. Up. VIII, 12, 3).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The following passage is given in the scriptures: "In this manner only, this individual self, rising up from this body, attains the Supreme Light and appears in his own form" (Chhānd. Up. VIII. 12. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी श्रुति है—"यह जीव इस शरीर से उठकर परंज्योति को प्राप्त कर अपने रूप से आविर्भूत होता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -171,16 +196,6 @@ The text says, 'Thus does that serene being, having risen from the body and havi
 
 **रूपेण** – आकारेण ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The following passage is given in the scriptures: "In this manner only, this individual self, rising up from this body, attains the Supreme Light and appears in his own form" (Chhānd. Up. VIII. 12. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी श्रुति है—"यह जीव इस शरीर से उठकर परंज्योति को प्राप्त कर अपने रूप से आविर्भूत होता है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -192,9 +207,22 @@ The following passage is given in the scriptures: "In this manner only, this ind
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Does this passage mean that the soul having approached the highest light assumes a new body, to be brought about then, as e.g. the body of a deva; or that it only manifests its own natural character?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised, whether by means of this passage it is declared that he who rising up from this body has attained the Supreme Light, has any connection with any body which has to be produced, like that of a god etc., or whether the manifestation of his own inherent and essential nature (is declared thereby).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संशय यह होता है कि क्या इस शरीर से उठकर परंज्योति को प्राप्त जीव को देवादि की तरह साध्य रूप से अपने रूप की प्राप्ति होती है अथवा स्वाभाविक रूप का आविर्भाव होता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -216,16 +244,6 @@ Does this passage mean that the soul having approached the highest light assumes
 यदा नाभिनिष्पत्ति-व्यपदेश-वैयर्थ्यं, यदा च तिरोधान-सम्भवेन स्वतो ऽपरिच्छिन्नानन्दत्वोपपत्तेर् मोक्ष-शास्त्रस्य पुरुषार्थ-पर्यवसानं,  
 तदा स्वाभाविक-स्वरूपाविर्भावः प्रतिपाद्यः स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised, whether by means of this passage it is declared that he who rising up from this body has attained the Supreme Light, has any connection with any body which has to be produced, like that of a god etc., or whether the manifestation of his own inherent and essential nature (is declared thereby).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संशय यह होता है कि क्या इस शरीर से उठकर परंज्योति को प्राप्त जीव को देवादि की तरह साध्य रूप से अपने रूप की प्राप्ति होती है अथवा स्वाभाविक रूप का आविर्भाव होता है?
-</details>
 </details>
 
 ## युक्त्या पूर्वः पक्षः
@@ -237,17 +255,14 @@ Here the doubt is raised, whether by means of this passage it is declared that h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text must be understood in the former sense, the Pūrvapakshin holds.
 </details>
 
-<details><summary>मूलम्</summary>
-
-साध्येन रूपेण सम्बन्ध इति युक्तम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In connection with this doubt, it may be said that what is properly arrived at by reasoning is that he is associated with a form that is produced.
 </details>
@@ -255,6 +270,12 @@ In connection with this doubt, it may be said that what is properly arrived at b
 <details><summary>ललित-कृष्णः</summary>
 
 विचारने पर तो साध्यरूप संबंध ही युक्तियुक्त प्रतीत होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+साध्येन रूपेण सम्बन्ध इति युक्तम्।
 </details>
 </details>
 
@@ -266,17 +287,14 @@ In connection with this doubt, it may be said that what is properly arrived at b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For otherwise the scriptural texts referring to Release would declare what is of no advantage to man. We do not observe that its own nature is of any advantage to the soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अन्यथा ह्यपुरुषार्थावबोधित्वं मोक्षशास्त्रस्य स्यात्, स्वरूपस्य स्वतोऽपुरुषार्थत्वदर्शनात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For, otherwise, the śāstras dealing with final release will indeed be taken to teach an undesirable goal, as one's own nature is not a desirable goal (of attainment).
 </details>
@@ -284,6 +302,12 @@ For, otherwise, the śāstras dealing with final release will indeed be taken to
 <details><summary>ललित-कृष्णः</summary>
 
 यदि ऐसा नहीं मानेंगे तो शास्त्र अपुरुषार्थ का बोधक सिद्ध हो जायेगा। अपने स्वरूप को तो अपुरुषार्थ ही बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा ह्यपुरुषार्थावबोधित्वं मोक्षशास्त्रस्य स्यात्, स्वरूपस्य स्वतोऽपुरुषार्थत्वदर्शनात्।
 </details>
 </details>
 
@@ -295,17 +319,14 @@ For, otherwise, the śāstras dealing with final release will indeed be taken to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the state of dreamless sleep the body and the sense-organs cease to act, and you may say the pure soul then abides by itself, but in what way does this benefit man?
 </details>
 
-<details><summary>मूलम्</summary>
-
-न हि सुषुप्तौ देहेन्द्रियव्यापारेषूपरतेषु केवलस्यात्मस्वरूपस्य पुरुषार्थसम्बन्धो दृश्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 When the functions of the body and the senses are at rest during deep sleep, in regard to the essential nature of the self by itself, no association is, indeed, seen with any desirable object of attainment.
 </details>
@@ -313,6 +334,12 @@ When the functions of the body and the senses are at rest during deep sleep, in 
 <details><summary>ललित-कृष्णः</summary>
 
 सुषुप्तावस्था में जब देह-इन्द्रिय आदि की चेष्टायें लुप्त हो जाती हैं, केवल आत्मस्वरूप की ही स्थिति रहती है, उसे तो कहीं भी पुरुषार्थ नहीं कहा गया है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+न हि सुषुप्तौ देहेन्द्रियव्यापारेषूपरतेषु केवलस्यात्मस्वरूपस्य पुरुषार्थसम्बन्धो दृश्यते;
 </details>
 </details>
 
@@ -326,9 +353,22 @@ When the functions of the body and the senses are at rest during deep sleep, in 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that mere cessation of pain constitutes the well-being of the soul which has approached the highest light, and that in this sense manifestation of its own nature may be called Release;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And to him who has attained the Supreme Light, mere relief from sorrow is not the desirable object of attainment, so that it may be said that final release is only the manifestation of (one's own) essential nature;
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और न दुःख-निवृत्ति मात्र को परंज्योति प्राप्त रूप पुरुषार्थ माना गया है, जिससे कि स्वरूपाविर्भाव को ही मोक्ष माना जा सके।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -350,16 +390,6 @@ Nor can it be said that mere cessation of pain constitutes the well-being of the
 दुःख-निवृत्तिः सुख-प्राप्तिश् चेष्टे दृष्टे, सुख-निवृत्तिर् दुःख-प्राप्तिश् चानिष्टे दृष्टे;  
 तत्र दुःख-निवृत्तेर् इष्टत्वात् सुख-निवृत्तेर् अनिष्टत्वाद् इष्टानिष्ट-मिश्रो मोक्षः संसार-तुल्य इति,  
 तस्मात् पुरुषार्थापुरुषार्थ-मिश्रो न मोक्ष एवेति स्वरूप-भूतस्यैवापरिच्छिन्नस्यानन्दस्य तिरोधान-निवृत्त्या तथात्वं प्रकाशत इति श्रुत्य्-अर्थ इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And to him who has attained the Supreme Light, mere relief from sorrow is not the desirable object of attainment, so that it may be said that final release is only the manifestation of (one's own) essential nature;
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और न दुःख-निवृत्ति मात्र को परंज्योति प्राप्त रूप पुरुषार्थ माना गया है, जिससे कि स्वरूपाविर्भाव को ही मोक्ष माना जा सके।
 </details>
 </details>
 
@@ -385,17 +415,14 @@ And to him who has attained the Supreme Light, mere relief from sorrow is not th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for Scripture clearly teaches that the released soul enjoys an infinity of positive bliss, 'One hundred times the bliss of Prajāpati is one bliss of Brahman and of a sage free from desires'; 'for having tasted a flavour he experiences bliss' (Taitt. Up. II, 7).
 </details>
 
-<details><summary>मूलम्</summary>
-
-श्रोत्रियस्य चाकामहतस्य** (तै.आन.८.४) **रसं ह्येवायं लब्ध्वाऽनन्दी भवति** (तै.आन.७.१) इत्यादिभ्यो मुक्तस्य सुखानन्त्यश्रवणात् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 for it has been declared in the scriptures that there is infinite bliss for the released (self), in such passages as the following: "That is the unit of the bliss of the Brahman, and likewise of the sage who has a sure footing in the Vedas and is free from desires" (Taitt. Up. II. 8. 1) and "Having obtained that very same Bliss (i.e., the Brahman), he (i.e., the individual self) becomes blissful" (Ibid. II. 7. 1).
 </details>
@@ -403,6 +430,12 @@ for it has been declared in the scriptures that there is infinite bliss for the 
 <details><summary>ललित-कृष्णः</summary>
 
 "निष्काम श्रोत्रिय का वह एक ब्रह्मानंद है", "इस रस को प्राप्त कर वह आनंद प्राप्त करता है" इत्यादि से मुक्त जीव के अनंत सुख प्राप्ति की बात ज्ञात होती है, उससे भी स्वरूपाविर्भाव की बात समझ में नहीं आती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रोत्रियस्य चाकामहतस्य** (तै.आन.८.४) **रसं ह्येवायं लब्ध्वाऽनन्दी भवति** (तै.आन.७.१) इत्यादिभ्यो मुक्तस्य सुखानन्त्यश्रवणात् ॥
 </details>
 </details>
 
@@ -418,9 +451,22 @@ for it has been declared in the scriptures that there is infinite bliss for the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that the true nature of the soul is consciousness of the nature of unlimited bliss which, in the Saṁsāra condition, is hidden by Nescience and manifests itself only when the soul reaches Brahman. For, as explained previously, intelligence which is of the nature of light cannot be hidden;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, it is not possible to say that his essential nature is consciousness of the form of unlimited bliss and that it (i.e., this essential nature), having been concealed by ignorance in the state of saṁsāra, becomes manifest to him who has attained the Supreme Light; for there can be no concealment of an essential nature which is knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह भी नहीं कह सकते कि अखंड आनंद-स्वरूप चैतन्य ही इसका स्वरूप है जो कि संसार दशा में अविद्या से तिरोहित रहता है, परंज्योति को प्राप्त कर आविर्भूत हो जाता है; ज्ञान-स्वरूप का तिरोधान नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -432,16 +478,6 @@ Nor can it be said that the true nature of the soul is consciousness of the natu
 
 इत्य् अत्राह – **न चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, it is not possible to say that his essential nature is consciousness of the form of unlimited bliss and that it (i.e., this essential nature), having been concealed by ignorance in the state of saṁsāra, becomes manifest to him who has attained the Supreme Light; for there can be no concealment of an essential nature which is knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह भी नहीं कह सकते कि अखंड आनंद-स्वरूप चैतन्य ही इसका स्वरूप है जो कि संसार दशा में अविद्या से तिरोहित रहता है, परंज्योति को प्राप्त कर आविर्भूत हो जाता है; ज्ञान-स्वरूप का तिरोधान नहीं हो सकता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -452,9 +488,22 @@ Moreover, it is not possible to say that his essential nature is consciousness o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 hiding in that case would be neither more nor less than destruction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has, indeed, been stated earlier (in Vol. I, p. 142) that the concealment of knowledge, which is equivalent to luminousness, is nothing but its destruction.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्ञान प्रकाश का ही दूसरा नाम है, प्रकाश के तिरोधान का तात्पर्य है प्रकाश या ज्ञान का नाश; जो वस्तु अविद्या से नष्ट हो चुकी उसके पुनराविर्भाव का प्रश्न ही नहीं उठता, यह हम पहिले भी कह चुके हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -468,16 +517,6 @@ hiding in that case would be neither more nor less than destruction.
 तद् उपपादयति – **ज्ञान-स्वरूपस्ये**ति ।  
 तिरोधान-तन्-निवृत्त्योः सम्भवे ऽपि पुरुषार्थ-रूपत्वं स्वरूपस्य प्रतिक्षिपति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has, indeed, been stated earlier (in Vol. I, p. 142) that the concealment of knowledge, which is equivalent to luminousness, is nothing but its destruction.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्ञान प्रकाश का ही दूसरा नाम है, प्रकाश के तिरोधान का तात्पर्य है प्रकाश या ज्ञान का नाश; जो वस्तु अविद्या से नष्ट हो चुकी उसके पुनराविर्भाव का प्रश्न ही नहीं उठता, यह हम पहिले भी कह चुके हैं।
-</details>
 </details>
 
 ## स्वरूपस्य पुरुषार्थताप्रतिक्षेपः
@@ -489,9 +528,22 @@ It has, indeed, been stated earlier (in Vol. I, p. 142) that the concealment of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can that which is mere light be of the nature of bliss;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Further, the condition of bliss cannot happen to mere luminousness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकाश मात्र वस्तु में आनंदता संभव भी नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -503,16 +555,6 @@ Nor can that which is mere light be of the nature of bliss;
 
 **न च प्रकाशे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Further, the condition of bliss cannot happen to mere luminousness.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकाश मात्र वस्तु में आनंदता संभव भी नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,17 +565,14 @@ Further, the condition of bliss cannot happen to mere luminousness.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for bliss is pleasure, and to be of the nature of pleasure is to be such as to agree with the Self.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सुखस्वरूपता ह्यानन्दस्वरूपता, सुखस्वरूपत्वं चात्मनोऽनुकूलत्वम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the essential nature of bliss is the essential nature of pleasure, and the essential nature of pleasure is to be agreeable to one's own self.
 </details>
@@ -541,6 +580,12 @@ Indeed, the essential nature of bliss is the essential nature of pleasure, and t
 <details><summary>ललित-कृष्णः</summary>
 
 सुखस्वरूपता ही तो आनंदस्वरूपता है, अपनी अनुकूल अनुभूति को ही सुखरूपता कहा गया है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सुखस्वरूपता ह्यानन्दस्वरूपता, सुखस्वरूपत्वं चात्मनोऽनुकूलत्वम्;
 </details>
 </details>
 
@@ -552,9 +597,22 @@ Indeed, the essential nature of bliss is the essential nature of pleasure, and t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But, if the Self is mere light, where is the being by which light is to be apprehended as agreeable to its own nature? (i.e. where is the knowing subject conscious of bliss?) He, therefore, who holds the Self to be mere light, can in no way prove that it is of the nature of bliss.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As regards one who upholds the doctrine that mere luminousness is the individual self, to whom is the luminousness capable of being known to be agreeable? Thus in the case of one who upholds the doctrine that mere luminousness is the self, that it has the essential nature of bliss is difficult to maintain under any circumstances.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रकाशमात्र को आत्मा मानने वालों के प्रकाश की कैसी अनुकूल अनुभूति होती है? क्या वे बतला सकते हैं? वे लोग कभी भी आनंदस्वरूपता का विवेचन नहीं कर सकते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -568,16 +626,6 @@ But, if the Self is mere light, where is the being by which light is to be appre
 अनुकूलत्वं नाम सप्रतियोगिको धर्म-विशेषः प्रकाशवद् इत्य् अर्थः,  
 अन्यथा ऽनुकूलत्वम् एव न स्याद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As regards one who upholds the doctrine that mere luminousness is the individual self, to whom is the luminousness capable of being known to be agreeable? Thus in the case of one who upholds the doctrine that mere luminousness is the self, that it has the essential nature of bliss is difficult to maintain under any circumstances.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रकाशमात्र को आत्मा मानने वालों के प्रकाश की कैसी अनुकूल अनुभूति होती है? क्या वे बतला सकते हैं? वे लोग कभी भी आनंदस्वरूपता का विवेचन नहीं कर सकते हैं।
-</details>
 </details>
 
 ## स्वरूपनिष्पत्तिमात्रसाध्यतायां वचनानर्थक्यम्
@@ -590,9 +638,22 @@ As regards one who upholds the doctrine that mere luminousness is the individual
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, moreover, that which the soul effects on approaching the highest light is merely to attain to its own true nature, we point out that that nature is something eternally accomplished, and that hence the declaration that 'it manifests (accomplishes) itself in its own nature' would be purportless.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And if the mere attaining of the essential nature is to be accomplished, since the essential nature is eternally manifest in the case of one who has attained (the Light), the statement, "He becomes manifest in his own true nature" (Chhānd. Up. VIII. 12. 3), becomes meaningless.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वरूप तो नित्यनिष्पन्न वस्तु है, उसकी निष्पन्नता को बतलाने वाला वाक्य "स्वेन रूपेणाभिनिष्पद्यते" तो अनर्थक ही हो जावेगा, यदि केवल स्वरूपापत्ति को ही मुक्ति मानेंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -612,16 +673,6 @@ If, moreover, that which the soul effects on approaching the highest light is me
 न केवलं तर्क-विरोधः, श्रुति-विरोधश् चेत्य् आह – **स्वरूपापत्ती**ति ।  
 **अनर्थकं स्यात्** – अभिनिष्पत्ति-शब्दानर्थक्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And if the mere attaining of the essential nature is to be accomplished, since the essential nature is eternally manifest in the case of one who has attained (the Light), the statement, "He becomes manifest in his own true nature" (Chhānd. Up. VIII. 12. 3), becomes meaningless.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वरूप तो नित्यनिष्पन्न वस्तु है, उसकी निष्पन्नता को बतलाने वाला वाक्य "स्वेन रूपेणाभिनिष्पद्यते" तो अनर्थक ही हो जावेगा, यदि केवल स्वरूपापत्ति को ही मुक्ति मानेंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -632,18 +683,14 @@ And if the mere attaining of the essential nature is to be accomplished, since t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We hence conclude that on approaching the highest light the soul connects itself with a new form only then brought about. On this view the term 'accomplishes itself is taken in its direct sense,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽपूर्वेण साध्येन रूपेण सम्पद्यते।  
-एवं च अभिनिष्पद्यते इति वचनं मुख्यार्थमेव भवति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, he is connected with a new form that has to be produced, and in this manner, the expression, "appears", will have its primary significance itself.
 </details>
@@ -654,6 +701,13 @@ Therefore, he is connected with a new form that has to be produced, and in this 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतोऽपूर्वेण साध्येन रूपेण सम्पद्यते।  
+एवं च अभिनिष्पद्यते इति वचनं मुख्यार्थमेव भवति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **स्वेन रूपेण** (छा.८.१२.२) इत्य् अप्य् आनन्दैकान्तेन स्वासाधारणेनाभिनिष्पद्यत इति सङ्गच्छत इति।
@@ -661,9 +715,22 @@ Therefore, he is connected with a new form that has to be produced, and in this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the expression 'in its own shape' also is suitable in so far as the soul accomplishes itself in a nature specially belonging to it and characterised by absolute bliss.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, the expression, "in his own form," in the sense of "in that (form) which is peculiar to oneself and which is bliss absolute", appropriately fits in.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"स्वेन रूपेण" से भी अपने स्वरूप से भिन्न अखंड आनंदमयता का भाव प्रकट होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -685,16 +752,6 @@ and the expression 'in its own shape' also is suitable in so far as the soul acc
 स्वरूपेणाभिनिष्पद्यते – रूप-विशिष्टतया साध्यत इति रूपं साध्यम् इत्य् अर्थः ।  
 **एवं चे**ति – स्व-शब्दाभिनिष्पत्ति-शब्दाव् उभाव् अपि मुख्याव् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, the expression, "in his own form," in the sense of "in that (form) which is peculiar to oneself and which is bliss absolute", appropriately fits in.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"स्वेन रूपेण" से भी अपने स्वरूप से भिन्न अखंड आनंदमयता का भाव प्रकट होता है।
-</details>
 </details>
 
 ## सूत्रतः सिद्धान्तः
@@ -706,9 +763,22 @@ Moreover, the expression, "in his own form," in the sense of "in that (form) whi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra rejects.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we reply thus: "After attaining (the Brahman), he (i.e., the individual self) becomes manifest (in his own true nature), because of the expression, 'in one's own'" (Ved. Sūt. IV. 4. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त बतलाते हैं कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -720,16 +790,6 @@ This view the Sūtra rejects.
 
 राद्धान्तं वक्तुं सूत्रम् उपादत्ते – **सम्पद्ये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we reply thus: "After attaining (the Brahman), he (i.e., the individual self) becomes manifest (in his own true nature), because of the expression, 'in one's own'" (Ved. Sūt. IV. 4. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त बतलाते हैं कि—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -740,9 +800,22 @@ If it be so arrived at, we reply thus: "After attaining (the Brahman), he (i.e.,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That special condition into which the soul passes on having, on the path of the Gods, approached the highest light is a manifestation of its own true nature,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That particular condition which this individual self reaches, after attaining the Supreme Light through that (path) which begins with light—it consists of the manifestation of his own essential nature,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह जीवात्मा अर्चिरादिकों द्वारा परमात्म ज्योति को प्राप्त कर जिस दशा विशेष को प्राप्त करता है वह स्वरूपाविर्भाव रूप ही है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -754,16 +827,6 @@ That special condition into which the soul passes on having, on the path of the 
 
 **यं दशा-विशेषम्** इति – दशा अवस्था, ज्ञान-विकाशस्य काल-विशेषे ऽभावाद् अवस्थात्वं, ज्ञानस्य विकाशार्हत्वात् स्वाभाविकत्वम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That particular condition which this individual self reaches, after attaining the Supreme Light through that (path) which begins with light—it consists of the manifestation of his own essential nature,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह जीवात्मा अर्चिरादिकों द्वारा परमात्म ज्योति को प्राप्त कर जिस दशा विशेष को प्राप्त करता है वह स्वरूपाविर्भाव रूप ही है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -773,17 +836,14 @@ That particular condition which this individual self reaches, after attaining th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not an origination of a new character.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नापूर्वाकारोत्पत्तिरूपः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but it does not consist of the production of a new form.
 </details>
@@ -794,6 +854,12 @@ but it does not consist of the production of a new form.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नापूर्वाकारोत्पत्तिरूपः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -801,19 +867,22 @@ but it does not consist of the production of a new form.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this is proved –
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -825,18 +894,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 by the specification implied in the term 'own,' in the phrase 'in its own nature.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वेन शब्दात्
-**स्वेन रूपेण** (छा.८.१२.१) इति विशेषणोपादानादित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because of the expression, 'in one's own'." That is, because it is mentioned with a specifying attribute in the expression, "in his own true nature" (Chhānd. Up. VIII. 12. 3).
 </details>
@@ -844,6 +909,13 @@ by the specification implied in the term 'own,' in the phrase 'in its own nature
 <details><summary>ललित-कृष्णः</summary>
 
 श्रुति में स्पष्ट रूप से स्व शब्द का प्रयोग किया गया है "स्वेन रूपेण" इत्यादि। विशेषोल्लेख से हमारा मत ही सिद्ध होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वेन शब्दात्
+**स्वेन रूपेण** (छा.८.१२.१) इति विशेषणोपादानादित्यर्थः।
 </details>
 </details>
 
@@ -855,9 +927,24 @@ by the specification implied in the term 'own,' in the phrase 'in its own nature
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the soul assumed a new body, this specification would be without meaning; for, even without that, it would be clear that the new body belongs to the soul.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if an adventitious attribute is accepted, then the attribute expressed by the words, "in his own true nature", will become meaningless, because even in the absence of the attribute (i.e., 'his own'), it is his own true nature that is established (as becoming manifest). (Note 1266)
+
+> **Note 1266:** The pūrvapakṣa is based on the argument that mukti involves a positive access of bliss and that the word 'abhinishpadyate' in the Chhāndogya text can mean only the appearance in a new body to experience the bliss. The term 'svena' (or 'in his own') is taken to refer to a body which is peculiar to each revealed self. The siddhānta accepts the positive access of bliss in the sense that the inherent bliss of the self, overpowered by karma during the state of saṁsāra, becomes manifest in mukti. 'Abhinishpadyate' refers to manifestation, 'svena' gets its primary sense as 'in one's own', and 'rūpa' is 'true nature'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि विशेष अपूर्व रूप प्राप्ति की बात मानेंगे तो, "स्वेन रूपेण" में कहा गया विशेषण अनर्थक हो जायगा, यदि उसे विशेषण न भी मानें तो भी स्वकीय रूपता तो उसकी सिद्ध ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -878,18 +965,6 @@ If the soul assumed a new body, this specification would be without meaning; for
 **"परं ज्योतिर् उपसम्पद्याभिनिष्पद्यते"** इत्य् एतत्-सम्बन्धाद् एव तद्-असाधारणत्वं सिद्धं, न ह्य् अन्यस्य रूपेणान्यो निष्पद्यते;  
 अतस् तत्-सम्बन्धाद् एव तद्-असाधारण्यं सिद्धम् इति स्वेन-पदम् अनर्थकं स्याद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if an adventitious attribute is accepted, then the attribute expressed by the words, "in his own true nature", will become meaningless, because even in the absence of the attribute (i.e., 'his own'), it is his own true nature that is established (as becoming manifest). (Note 1266)
-
-> **Note 1266:** The pūrvapakṣa is based on the argument that mukti involves a positive access of bliss and that the word 'abhinishpadyate' in the Chhāndogya text can mean only the appearance in a new body to experience the bliss. The term 'svena' (or 'in his own') is taken to refer to a body which is peculiar to each revealed self. The siddhānta accepts the positive access of bliss in the sense that the inherent bliss of the self, overpowered by karma during the state of saṁsāra, becomes manifest in mukti. 'Abhinishpadyate' refers to manifestation, 'svena' gets its primary sense as 'in one's own', and 'rūpa' is 'true nature'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि विशेष अपूर्व रूप प्राप्ति की बात मानेंगे तो, "स्वेन रूपेण" में कहा गया विशेषण अनर्थक हो जायगा, यदि उसे विशेषण न भी मानें तो भी स्वकीय रूपता तो उसकी सिद्ध ही है।
-</details>
 </details>
 
 ## पूर्वपक्षोक्तवचनानर्थक्याक्षेपनिरासः
@@ -903,9 +978,22 @@ Indeed, if an adventitious attribute is accepted, then the attribute expressed b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against the assertion that the soul's own true nature is something eternally accomplished, and that hence a declaration of that nature 'accomplishing itself would be unmeaning, the next Sūtra declares itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated above that, inasmuch as the essential nature is eternally manifest, the statement, "He attains (the Supreme Light) and becomes manifest" (Ibid.), becomes meaningless. To this objection, the reply is this:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि स्वरूप तो नित्य प्राप्त वस्तु है इसलिए "संपद्याभिनिष्पद्यते" वचन अनर्थक हो जायगा—उसका उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -923,16 +1011,6 @@ Against the assertion that the soul's own true nature is something eternally acc
 
 उत्तर-सूत्र-शङ्काम् आह – **यत् तूक्तम्** इति ॥ १ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated above that, inasmuch as the essential nature is eternally manifest, the statement, "He attains (the Supreme Light) and becomes manifest" (Ibid.), becomes meaningless. To this objection, the reply is this:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि स्वरूप तो नित्य प्राप्त वस्तु है इसलिए "संपद्याभिनिष्पद्यते" वचन अनर्थक हो जायगा—उसका उत्तर देते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -942,9 +1020,19 @@ It has been stated above that, inasmuch as the essential nature is eternally man
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. The released one; on account of the promise.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Muktaḥ pratijñānāt (525)**
+
+It is the released soul that is dealt with, because of (that being) the topic enunciated (here).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -955,13 +1043,6 @@ It has been stated above that, inasmuch as the essential nature is eternally man
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ॥ **मुक्तः प्रतिज्ञानात्** ॥ २ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Muktaḥ pratijñānāt (525)**
-
-It is the released soul that is dealt with, because of (that being) the topic enunciated (here).
 </details>
 </details>
 
@@ -975,9 +1056,22 @@ It is the released soul that is dealt with, because of (that being) the topic en
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What the text says about the soul accomplishing itself in its own form refers to the released soul which, freed from its connexion with works and what depends thereon, i.e. the body and the rest, abides in its true essential nature.--That essential nature no doubt is something eternally accomplished, but as in the Saṁsāra state it is obscured by Nescience in the form of Karman; the text refers to the cessation of such obscuration as 'accomplishment.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is he who is released from contact with karmas and from the body produced by them and who exists in his own true nature that is dealt with here in the passage, "He becomes manifest in his own true nature" (Chhānd. Up. VIII. 12. 3). Therefore, even though the essential nature is eternally manifest, it is concealed by the ignorance consisting of karma, and the removal of the concealment is called here 'manifestation'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्म संबंधी देह आदि से विमुक्त स्वाभाविक रूप से अवस्थित जीव को ही उक्त प्रसंग में "स्वेन रूपेणाभिनिष्पद्यते" पद से कहा गया है। स्वरूप के नित्य होते हुए भी, कर्मरूपा अविद्या से वह तिरोहित रहता है, उस तिरोधान की निवृत्ति होने को ही यहाँ निष्पत्ति कहा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1002,16 +1096,6 @@ What the text says about the soul accomplishing itself in its own form refers to
 ततः किम् इत्य् अत्राह – **अत** इति ।  
 पूर्वम् असिद्धायास् तिरोधान-निवृत्तेर् वाचकत्वाद् अभिनिष्पत्ति-शब्दो नानर्थक इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is he who is released from contact with karmas and from the body produced by them and who exists in his own true nature that is dealt with here in the passage, "He becomes manifest in his own true nature" (Chhānd. Up. VIII. 12. 3). Therefore, even though the essential nature is eternally manifest, it is concealed by the ignorance consisting of karma, and the removal of the concealment is called here 'manifestation'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्म संबंधी देह आदि से विमुक्त स्वाभाविक रूप से अवस्थित जीव को ही उक्त प्रसंग में "स्वेन रूपेणाभिनिष्पद्यते" पद से कहा गया है। स्वरूप के नित्य होते हुए भी, कर्मरूपा अविद्या से वह तिरोहित रहता है, उस तिरोधान की निवृत्ति होने को ही यहाँ निष्पत्ति कहा गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1021,19 +1105,22 @@ It is he who is released from contact with karmas and from the body produced by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How is this known?--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -1044,9 +1131,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'From the promise,'i.e. from the fact that the text promises to set forth such cessation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because of the topic enunciated (here)". Indeed, it is that (removal) which is enunciated as the topic to be expounded.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा प्रतिपादन की शैली से ही ज्ञात हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1066,16 +1166,6 @@ Why?
 **प्रतिज्ञानाद्** इति हेतुं व्याचष्टे – **सा ही**ति ।  
 सा – तिरोधान-निवृत्तिः, निवृत्त-तिरोधानं स्वरूपं प्रतिज्ञातम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because of the topic enunciated (here)". Indeed, it is that (removal) which is enunciated as the topic to be expounded.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा प्रतिपादन की शैली से ही ज्ञात हो जाता है।
-</details>
 </details>
 
 ## प्रतिज्ञानविशदीकरणम्
@@ -1086,6 +1176,14 @@ Why?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How is this made out?
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1100,11 +1198,6 @@ Why?
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तथा प्रतिज्ञातम् इति कथम् अवगतम् इत्य् आह – **कुत इदम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How is this made out?
 </details>
 </details>
 
@@ -1122,9 +1215,22 @@ How is this made out?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For Prajāpati when saying again and again, 'I will explain that further to you,' does so with a view to throw light on the individual soul – first introduced in the clause 'that Self which is free from sin, &c.' (VIII, 7, 1)--in so far as freed from all connexion with the three empirical conditions of waking, dreaming and dreamless sleep, and released from the body which is due to Karman and the cause of joy and sorrow.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the individual self is introduced as the subject-matter in the passage, "He who is the self" (Chhānd. Up. VIII. 7. 1); and to show him as freed from the three conditions of waking etc., and as freed also from the body produced by the karmas which are caused by love and hatred, it is frequently stated, "This (self), indeed, I shall explain again at great length" (Ibid. VIII. 9. 3; 10. 4; 11. 3); then it is stated, "In this very manner, this same individual self, rising up from this body, attains the Supreme Light and becomes manifest in his own true nature" (Ibid. VIII. 12. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"य आत्मा" से, जागरित आदि तीनों अवस्थाओं से रहित प्रकृत जीवात्मा का निर्देश करके पाप-पुण्य के हेतुभूत कर्मारब्ध शरीर से रहित स्वरूप का प्रतिपादन करने के लिए "इसकी मैं तुझे पुनः व्याख्या करता हूँ" इत्यादि पुनः पुनः व्याख्या करते हुए "इस प्रकार यह जीव इस शरीर से उठकर परंज्योति को प्राप्त कर स्वरूप संपन्न होता है" इत्यादि विवेचन किया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1151,16 +1257,6 @@ For Prajāpati when saying again and again, 'I will explain that further to you,
 श्रोतुर् आशय-परीक्षणार्थं जाग्रदादि-कथनम्, तस्माद् व्याख्यास्यामीत्य् उक्तम्,  
 व्याख्यातव्य-रूपं स्वाभाविकम् एवेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the individual self is introduced as the subject-matter in the passage, "He who is the self" (Chhānd. Up. VIII. 7. 1); and to show him as freed from the three conditions of waking etc., and as freed also from the body produced by the karmas which are caused by love and hatred, it is frequently stated, "This (self), indeed, I shall explain again at great length" (Ibid. VIII. 9. 3; 10. 4; 11. 3); then it is stated, "In this very manner, this same individual self, rising up from this body, attains the Supreme Light and becomes manifest in his own true nature" (Ibid. VIII. 12. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"य आत्मा" से, जागरित आदि तीनों अवस्थाओं से रहित प्रकृत जीवात्मा का निर्देश करके पाप-पुण्य के हेतुभूत कर्मारब्ध शरीर से रहित स्वरूप का प्रतिपादन करने के लिए "इसकी मैं तुझे पुनः व्याख्या करता हूँ" इत्यादि पुनः पुनः व्याख्या करते हुए "इस प्रकार यह जीव इस शरीर से उठकर परंज्योति को प्राप्त कर स्वरूप संपन्न होता है" इत्यादि विवेचन किया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1171,9 +1267,22 @@ Because the individual self is introduced as the subject-matter in the passage, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When, therefore, he concludes 'that serene being, i.e. the soul, having risen from this body and having approached the highest light accomplishes itself in its true form,'we understand that such 'accomplishment' means the final release, i.e. the cessation of all bondage, which is gained by the soul, previously connected with Karman, as soon as it approaches the highest light.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, as regards one who is associated with karma, after he attains the Supreme Light, final release, which consists of the cessation of bondage, is called manifestation in his own true nature.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे ज्ञात हुआ कि कर्म से संबद्ध इस जीवात्मा को जब परंज्योति की प्राप्ति होती है तब वह बंधनिवृत्तिरूपा मुक्ति प्राप्त कर अपने स्वाभाविक निष्पन्न रूप को प्राप्त करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1190,16 +1299,6 @@ When, therefore, he concludes 'that serene being, i.e. the soul, having risen fr
 
 ततः किम् इत्य् अत्राह – **अतः कर्मणे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, as regards one who is associated with karma, after he attains the Supreme Light, final release, which consists of the cessation of bondage, is called manifestation in his own true nature.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे ज्ञात हुआ कि कर्म से संबद्ध इस जीवात्मा को जब परंज्योति की प्राप्ति होती है तब वह बंधनिवृत्तिरूपा मुक्ति प्राप्त कर अपने स्वाभाविक निष्पन्न रूप को प्राप्त करता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1209,6 +1308,21 @@ Thus, as regards one who is associated with karma, after he attains the Supreme 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'manifestation', is seen to denote even the revelation of the (already existent) essential nature of a thing, as in the following and other similar statements: "This meaning is revealed (or established) by reasoning." (Note 1267)
+
+> **Note 1267:** The teaching of Prajāpati is expounded in Vol. II, pp. 134–140, where also it is made clear that the essential nature of the self, as free from the veil of ignorance, is the theme.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्वरूपाविर्भाव के अर्थ में अभिनिष्पन्न शब्द का प्रयोग होता है जैसे कि—"युक्ति से यह अर्थ निष्पन्न हुआ" इत्यादि।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -1227,18 +1341,6 @@ Thus, as regards one who is associated with karma, after he attains the Supreme 
 **निष्पद्यत इत्यादिषु** – आदि-शब्देन **"विचार्य च पुनः पुनः"**, **"इदम् एकं सुनिष्पन्नम्"** इत्यादि-प्रयोगो विवक्षितः;  
 एवम् अयम् अर्थः साध्यत इति सिद्धि-पर्यायत्वेन प्रयुज्यमानो ऽभिनिष्पत्ति-शब्द आविर्भावस्यापि वाचक इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'manifestation', is seen to denote even the revelation of the (already existent) essential nature of a thing, as in the following and other similar statements: "This meaning is revealed (or established) by reasoning." (Note 1267)
-
-> **Note 1267:** The teaching of Prajāpati is expounded in Vol. II, pp. 134–140, where also it is made clear that the essential nature of the self, as free from the veil of ignorance, is the theme.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्वरूपाविर्भाव के अर्थ में अभिनिष्पन्न शब्द का प्रयोग होता है जैसे कि—"युक्ति से यह अर्थ निष्पन्न हुआ" इत्यादि।
-</details>
 </details>
 
 ## स्वरूपाविर्भावस्य मोक्षशास्त्राविषयत्वशङ्कानिरासः
@@ -1253,9 +1355,22 @@ The word, 'manifestation', is seen to denote even the revelation of the (already
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin had said that as in the state of deep sleep the manifestation of the true nature of the soul is seen in no way to benefit man, Scripture, if declaring that Release consists in a manifestation of the true nature of the soul, would clearly teach something likewise not beneficial to man; and that hence the 'accomplishment in its own form' must mean the soul's entering on such a new condition of existence as would be a cause of pleasure, viz. the condition of a deva or the like.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has also been stated above as follows. Inasmuch as the essential nature of the individual self is seen, in the condition of dreamless sleep, to be no desirable goal of attainment, so also in regard to the manifestation of (one's own) essential nature, the śāstra relating to final release has to be taken as teaching what is not a desirable goal of attainment; taking it thus, (it has been argued that) the attainment of another condition which is related to pleasure, like the condition of the gods etc., constitutes manifestation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि सुषुप्तावस्था में भी तो देह इन्द्रियाँ आदि के निश्चेष्ट होने पर स्वरूप स्थिति रहती है उसे तो कोई मुक्ति नहीं कहता तथा स्वरूपाविर्भाव में मोक्ष शास्त्र की अपुरुषार्थता होती है, इसलिए देवादि अवस्था की तरह सुख संबंधी दूसरी अवस्था की प्राप्ति को ही निष्पत्ति मानना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1274,16 +1389,6 @@ The Pūrvapakshin had said that as in the state of deep sleep the manifestation 
 
 उत्तर-सूत्राशङ्काम् आह – **यच् चोक्तम्** इति ॥ २ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has also been stated above as follows. Inasmuch as the essential nature of the individual self is seen, in the condition of dreamless sleep, to be no desirable goal of attainment, so also in regard to the manifestation of (one's own) essential nature, the śāstra relating to final release has to be taken as teaching what is not a desirable goal of attainment; taking it thus, (it has been argued that) the attainment of another condition which is related to pleasure, like the condition of the gods etc., constitutes manifestation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि सुषुप्तावस्था में भी तो देह इन्द्रियाँ आदि के निश्चेष्ट होने पर स्वरूप स्थिति रहती है उसे तो कोई मुक्ति नहीं कहता तथा स्वरूपाविर्भाव में मोक्ष शास्त्र की अपुरुषार्थता होती है, इसलिए देवादि अवस्था की तरह सुख संबंधी दूसरी अवस्था की प्राप्ति को ही निष्पत्ति मानना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1293,17 +1398,14 @@ It has also been stated above as follows. Inasmuch as the essential nature of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्रोत्तरम् –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, the answer is this:
 </details>
@@ -1314,6 +1416,12 @@ To this objection, the answer is this:
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्रोत्तरम् –
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **५२६. आत्मा प्रकरणात् ॥ ४–४–३ ॥**
@@ -1321,9 +1429,19 @@ To this objection, the answer is this:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3\. The Self, on account of subject-matter.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 3. Ātmā prakaraṇāt (526)**
+
+It is the self (in its essential nature) that is dealt with, because the context relates to it.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1335,13 +1453,6 @@ To this objection, the answer is this:
 
 ॥ **आत्मा प्रकरणात्** ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 3. Ātmā prakaraṇāt (526)**
-
-It is the self (in its essential nature) that is dealt with, because the context relates to it.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1352,17 +1463,14 @@ It is the self (in its essential nature) that is dealt with, because the context
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The subject-matter of the whole section shows that by the Self manifesting itself in its own form there is meant the Self as possessing the attributes of freedom from all evil and sin and so on.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वरूपेणैवायमात्मा अपहतपाप्मत्वादिसत्यसङ्कल्पत्वपर्यन्तगुणकः प्रकरणादवगम्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is made out from the context here that this self is in his essential nature possessed of the qualities beginning with that of being free from sin and ending with that of willing the truth (as set out in Chhānd. Up. VIII. 7).
 </details>
@@ -1370,6 +1478,12 @@ It is made out from the context here that this self is in his essential nature p
 <details><summary>ललित-कृष्णः</summary>
 
 मुक्तावस्था में यह आत्मा स्वरूप प्राप्ति ही करता है, निष्पापता से लेकर सत्यसंकल्पत्व तक इसके स्वरूपगत स्वाभाविक गुणों का उल्लेख प्रकरण में मिलता है—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वरूपेणैवायमात्मा अपहतपाप्मत्वादिसत्यसङ्कल्पत्वपर्यन्तगुणकः प्रकरणादवगम्यते;
 </details>
 </details>
 
@@ -1383,17 +1497,14 @@ It is made out from the context here that this self is in his essential nature p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For the teaching of Prajāpati begins as follows: 'the Self which is free from sin, free from old age, from death and grief, from hunger and thirst, whose desires and thoughts spontaneously realise themselves.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-**य आत्माऽपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामस्सत्यसङ्कल्पः** (छा.८.७.१) इति हि प्रजापतिवाक्यप्रक्रमः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The beginning of the passage attributed to Prajāpati runs, indeed, thus: "He who is the self is devoid of sin, is free from old age, free from death, free from sorrow, free from hunger, free from thirst, and desires the truth and wills the truth" (Chhānd. Up. VIII. 7. 1).
 </details>
@@ -1401,6 +1512,12 @@ The beginning of the passage attributed to Prajāpati runs, indeed, thus: "He wh
 <details><summary>ललित-कृष्णः</summary>
 
 "जो निष्पाप, अजर, अमर, विशोक, भूख-प्यास रहित, सत्यकाम और सत्यसंकल्प है" यह प्रजापति वाक्य का प्रसंग है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**य आत्माऽपहतपाप्मा विजरो विमृत्युर्विशोको विजिघत्सोऽपिपासः सत्यकामस्सत्यसङ्कल्पः** (छा.८.७.१) इति हि प्रजापतिवाक्यप्रक्रमः ॥
 </details>
 </details>
 
@@ -1414,9 +1531,22 @@ The beginning of the passage attributed to Prajāpati runs, indeed, thus: "He wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that this Self which forms the subject-matter of the entire section is the individual Self we have shown under I, 3, 19.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, that this context relates to the individual self has been already established under the aphorism: "If it be said that it (i.e., the idea of the daharākāśa being the individual self) results from a subsequent passage, it is not so; for that (individual self mentioned later) is what has its essential nature made manifest" (Ved. Sūt. I. 3. 18).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह प्रकरण जीवात्मा संबंधी है, इसका प्रतिपादन "उत्तराच्चेदाविर्भूतस्वरूपस्तु" में किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1433,16 +1563,6 @@ And that this Self which forms the subject-matter of the entire section is the i
 
 परमात्म-विषयं हीदं वाक्यम् इत्य् अत्राह – **इदं चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, that this context relates to the individual self has been already established under the aphorism: "If it be said that it (i.e., the idea of the daharākāśa being the individual self) results from a subsequent passage, it is not so; for that (individual self mentioned later) is what has its essential nature made manifest" (Ved. Sūt. I. 3. 18).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह प्रकरण जीवात्मा संबंधी है, इसका प्रतिपादन "उत्तराच्चेदाविर्भूतस्वरूपस्तु" में किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,9 +1574,22 @@ Moreover, that this context relates to the individual self has been already esta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The manifestation of the true nature of the soul when reaching the highest light therefore means the manifestation of that Self which has freedom from sin and so on for its essential attributes-that nature being in the Saṁsāra state obscured through Nescience.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, this individual self, who is certainly possessed of an essential nature that is free from sin etc., has, in the condition of saṁsāra, his essential nature veiled by the ignorance which is known as karma; and, after attaining the Supreme Light, he becomes one whose essential nature is made manifest.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+निष्पापता आदि गुणों वाला यह आत्मा, संसार दशा में कर्म नामक अविद्या से तिरोहित हो जाता है परमात्म ज्योति को प्राप्त कर आविर्भूत स्वरूप होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1519,16 +1652,6 @@ The manifestation of the true nature of the soul when reaching the highest light
 अपहत-पाप्मत्वादि-लक्षणं स्वरूपम् इति व्यवस्थापिते सति **"ब्राह्मेण जैमिनिर्"** इत्य् अधिकरणस्यानुत्थान-प्रसङ्गात्;  
 अतो ऽपुरुषार्थाभिनिष्पत्ति-वचन-वैयर्थ्य-शङ्का-परिहार-परत्वम् एव सूत्र-द्वयस्य न्याय्यम् ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, this individual self, who is certainly possessed of an essential nature that is free from sin etc., has, in the condition of saṁsāra, his essential nature veiled by the ignorance which is known as karma; and, after attaining the Supreme Light, he becomes one whose essential nature is made manifest.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-निष्पापता आदि गुणों वाला यह आत्मा, संसार दशा में कर्म नामक अविद्या से तिरोहित हो जाता है परमात्म ज्योति को प्राप्त कर आविर्भूत स्वरूप होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1539,17 +1662,14 @@ Therefore, this individual self, who is certainly possessed of an essential natu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When therefore at the moment of Release those essential qualities assert themselves, the case is one of manifestation of what already exists,
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतः प्रत्यगात्मनोऽपहतपाप्मत्वादयः स्वाभाविका गुणाः परं ज्योतिरुपसम्पन्नस्याविर्भवन्ति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus, the qualities of being free from sin etc. are natural to the individual self, and become manifest when he attains the Supreme Light
 </details>
@@ -1560,6 +1680,12 @@ Thus, the qualities of being free from sin etc. are natural to the individual se
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतः प्रत्यगात्मनोऽपहतपाप्मत्वादयः स्वाभाविका गुणाः परं ज्योतिरुपसम्पन्नस्याविर्भवन्ति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 नोत्पद्यन्ते;
@@ -1567,17 +1693,14 @@ Thus, the qualities of being free from sin etc. are natural to the individual se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 not one of origination.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नोत्पद्यन्ते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but they are not produced.
 </details>
@@ -1585,6 +1708,12 @@ but they are not produced.
 <details><summary>ललित-कृष्णः</summary>
 
 उत्पन्न नहीं होते।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नोत्पद्यन्ते;
 </details>
 </details>
 
@@ -1599,17 +1728,14 @@ but they are not produced.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus the reverend Śaunaka says, 'As the lustre of the gem is not created by the act of polishing,
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथोक्तं भगवता शौनकेनापि **यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect, it has been stated by the revered Śaunaka also thus: "Just as by washing the dirt of gems no brilliance (which is not already there) is produced,
 </details>
@@ -1620,6 +1746,12 @@ To the same effect, it has been stated by the revered Śaunaka also thus: "Just 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथोक्तं भगवता शौनकेनापि **यथा न क्रियते ज्योत्स्ना मलप्रक्षालनान्मणेः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **दोष-प्रहाणान् न ज्ञानम् आत्मनः क्रियते तथा ॥**
@@ -1627,17 +1759,14 @@ To the same effect, it has been stated by the revered Śaunaka also thus: "Just 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so the essential intelligence of the Self is not created by the putting off of imperfections.
 </details>
 
-<details><summary>मूलम्</summary>
-
-दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 similarly, through giving up of evils, no knowledge is produced for the individual self.
 </details>
@@ -1648,6 +1777,12 @@ similarly, through giving up of evils, no knowledge is produced for the individu
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+दोषप्रहाणान्न ज्ञानमात्मनः क्रियते तथा ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **यथोदपान-करणात् क्रियते न जलाम्बरम्।**
@@ -1655,17 +1790,14 @@ similarly, through giving up of evils, no knowledge is produced for the individu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the well is not the cause of the production of rain water, but only serves to manifest water which already exists
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथोदपानकरणात्क्रियते न जलाम्बरम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as by constructing a well (through digging), no spatial ether or water is produced (in the cavity thereof);
 </details>
@@ -1676,6 +1808,12 @@ Just as by constructing a well (through digging), no spatial ether or water is p
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+यथोदपानकरणात्क्रियते न जलाम्बरम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **सद् एव नीयते व्यक्तिम् असतः सम्भवः कुतः।**
@@ -1683,19 +1821,22 @@ Just as by constructing a well (through digging), no spatial ether or water is p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 – for whence should that originate which is not?--
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+only that which is always existent is made to become manifest; how can that which is non-existent have existence?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 सदेव नीयते व्यक्तिमसतस्सम्भवः कुतः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-only that which is always existent is made to become manifest; how can that which is non-existent have existence?
 </details>
 </details>
 
@@ -1709,18 +1850,14 @@ only that which is always existent is made to become manifest; how can that whic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 thus knowledge and the other attributes of the Self are only manifested through the putting off of evil qualities; they are not produced, for they are eternal.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा हेयगुणध्वंसादवबोधादयो गुणाः।  
-प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते** (विष्णधर्मे.१०४-५५,५६,५७) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, through the destruction of evil qualities, the qualities of intelligence etc. are made to shine; they are not produced; indeed, they are eternal to the individual self" (Vishṇudharma, IV. 55–57).
 </details>
@@ -1728,6 +1865,13 @@ Similarly, through the destruction of evil qualities, the qualities of intellige
 <details><summary>ललित-कृष्णः</summary>
 
 वैसे ही, हेय गुणों के नष्ट होने से ज्ञान आदि गुणों का प्रकाश हो जाता है, उत्पन्न नहीं होते, वे तो आत्मा के स्वाभाविक नित्य गुण हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा हेयगुणध्वंसादवबोधादयो गुणाः।  
+प्रकाश्यन्ते न जन्यन्ते नित्या एवात्मनो हि ते** (विष्णधर्मे.१०४-५५,५६,५७) इति ।
 </details>
 </details>
 
@@ -1740,17 +1884,14 @@ Similarly, through the destruction of evil qualities, the qualities of intellige
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Intelligence, therefore, bliss, and the other essential qualities of the soul which were obscured and contracted by Karman, expand and thus manifest themselves when the bondage due to Karman passes away and the soul approaches the highest light. On this view of 'manifestation' there remains no difficulty.--
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो ज्ञानानन्दादिगुणानां कर्मणा आत्मनि सङ्कुचितानां परं ज्योतिरुपसम्पद्य कर्मरूपबन्धक्षये विकासरूपाविर्भावो नानुपपन्न इति सुष्ठूक्तं सम्पद्याविर्भावः – इति॥३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, as regards the qualities of intelligence, bliss etc., which suffer contraction by means of karmas, after the attaining of the Supreme Light, the destruction of the bondage in the form of karmas takes place, and their manifestation in the form of expansion (in the condition of final release) is not inappropriate. Thus it has been well said, "After attaining (the Brahman), he (i.e., the individual self) becomes manifest (in his own true nature)" (Ved. Sūt. IV. 4. 1).
 </details>
@@ -1761,6 +1902,12 @@ Therefore, as regards the qualities of intelligence, bliss etc., which suffer co
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो ज्ञानानन्दादिगुणानां कर्मणा आत्मनि सङ्कुचितानां परं ज्योतिरुपसम्पद्य कर्मरूपबन्धक्षये विकासरूपाविर्भावो नानुपपन्न इति सुष्ठूक्तं सम्पद्याविर्भावः – इति॥३॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्री-शारीरक-मीमांसा-भाष्ये सम्पद्याविर्भावाधिकरणम् ॥ १ ॥**
@@ -1768,9 +1915,12 @@ Therefore, as regards the qualities of intelligence, bliss etc., which suffer co
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'on approaching manifestation.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

@@ -155,6 +155,32 @@ title = "०३ मोक्षोपायः"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 81. In the smrti daivi hy eṣā guṇamayi mama māyā duratyayā/mām eva ye prapadyante māyām etām taranti te[^239_359] it is declared that that release of the above soul from the samsara in the form of its natural conjunction with prakṛti, which is due to karman and consists in various gunas, is im- possible without resorting to the Lord.
+[^239_359]: 359. BhG. 7, 14 "for that divine Magic of Mine, constituted by gunas, is hard to overcome: those alone who resort to Me overcome that Magic": on R.'s interpretation of this stanza see my Rāmānuja etc. p. 25 f.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The Bhagavad Gita says:- "This prakriti or matter which is of the nature of sattyam, rajas and tamas was constituted by me, it is. [[120]] hard to overcome; only those who have sought my protection can pass beyond prakriti".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+All this has been explained before. ‘This Maya of mine, characterised by the qualities of sattva, rajas and tamas, being divine, cannot be crossed. Those who surrender to me only are the ones that cross this Maya (Gita, 7:14);
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+II सद्विद्ययंदुपासिंपबडु ब्रह्ममु सगुणमे || मू॥ "तत्त्वमसि" इति सद्विद्यायाम् उपास्यं ब्रह्मसगुणं, सगुणब्रह्मस्त्राप्ति श्च फलम् - इत्यभियुक्ताः पूर्वा- चार्यैः व्याख्यातम्|
+
+यथोक्त वाक्यकारेण "युक्तं तद्गुणकोपाननात् " इति। व्याख्यातंच दमिडाचार्येण विद्याविकल्पं पदता "यद्यपि सच्चित्तः न निर्भुग्नदैवतं गुणगणं मनसा अनुधावेत् | तथापि अंतर्गुणामेव देवतां भजते इति, तत्य्रापि सगुणैव देवता प्र्राप्यते" इति । सचित्तः\= सद्वि- द्यानिष्ट॥ ननिर्भुग्नदैवतं गुणगणं मनसा अनुधा- वेश्\=अपहतपाप्मत्वादि कल्याणगुणगणं दैवता-
+</details>
+
 <details><summary>मूलम्</summary>
 
 दैवी ह्य् एषा गुणमयी मम माया दुरत्यया । माम् एव ये प्रपद्यन्ते मायाम् एतां तरन्ति ते ॥ इति तस्यात्मनः कर्मकृतविचित्रगुणमयप्रकृतिसंसर्गरूपात् संसारान् मोक्षो भगवत्प्रपत्तिम् अन्तरेण नोपपद्यत इत्युक्तं भवति  

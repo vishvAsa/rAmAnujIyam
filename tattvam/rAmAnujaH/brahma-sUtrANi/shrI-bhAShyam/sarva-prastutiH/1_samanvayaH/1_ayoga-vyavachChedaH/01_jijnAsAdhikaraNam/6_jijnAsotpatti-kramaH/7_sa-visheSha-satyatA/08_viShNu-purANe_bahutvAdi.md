@@ -18,11 +18,21 @@ title = "०८ विष्णु-पुराणे बहुत्वाद�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor do Smr̥ti and Purāṇa teach such a doctrine.
 
 Nor is it true that also according to Smr̥ti and Purāṇas only non-differenced consciousness is real and everything else unreal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been asserted (Note 89) to the effect that, in the Smṛitis and the Purāṇas also, pure intelligence alone, which is devoid of attributes, is taught to be real while all else is unreal, that (again) is incorrect.
+
+> **Note 89:** Vide supra pp. 29 & 30.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,13 +53,6 @@ Nor is it true that also according to Smr̥ti and Purāṇas only non-difference
 परेण स्वोदाहृत-वचन-प्रतिपाद्यतया योऽर्थोऽभिहितः, तद्-विपरीतार्थ-परत्वेन स्पष्टतमानि वचनानि प्रथमं प्रदर्श्यन्ते,  
 पश्चात्तदविरोधेन परोक्त-वचनानाम् अर्थ-प्रतिपादनार्थम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been asserted (Note 89) to the effect that, in the Smṛitis and the Purāṇas also, pure intelligence alone, which is devoid of attributes, is taught to be real while all else is unreal, that (again) is incorrect.
-
-> **Note 89:** Vide supra pp. 29 & 30.
-</details>
 </details>
 
 ## सविशेष-पराणि
@@ -63,9 +66,17 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who knows me as unborn and without a beginning, the supreme Lord of the worlds' (Bha. Gī. X, 3);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Whoever knows Me as the unborn, as the beginningless, as the great Lord of the world" [B. G. X. 3.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -90,11 +101,6 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 चेतनाचेतन-विलक्षणत्वेन जानन्न् अ-सम्मूढ इति कथनात् सर्व-वैलक्षण्यं तात्त्विकमित्युक्तं भवतीत्यभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Whoever knows Me as the unborn, as the beginningless, as the great Lord of the world" [B. G. X. 3.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -110,9 +116,17 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'All beings abide in me, I abide not in them. Nay, the beings abide not in me – behold my lordly power. My Self bringing forth the beings supports them but does not abide in them' (Bha. Gī. IX, 4, 5);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"All beings abide in Me and I do not abide in them. And the beings do not also abide in Me. See My sovereign glory and power. The protector of all beings, I do not abide in beings; My will is the producing cause of all beings." [B. G. IX. 4 & 5.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -152,11 +166,6 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 अर्वाचीनस्येश्वरस्य हि सगुणत्वम् इति शङ्कायां कारणातिरिक्तवस्तु-निषेध-प्रदर्शनार्थं लक्षण-प्रदर्शनार्थं च जगत्-कारणत्वम् आह - **अहम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"All beings abide in Me and I do not abide in them. And the beings do not also abide in Me. See My sovereign glory and power. The protector of all beings, I do not abide in beings; My will is the producing cause of all beings." [B. G. IX. 4 & 5.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -172,9 +181,17 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'I am the origin and the dissolution of the entire world; higher than I there is nothing else: on me all this is strung as pearls on a thread' (Bha. Gī. VII, 6, 7);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"I am the source as well as the destruction of the whole world. O Dhananjaya; there is nothing else higher than Me. All this (creation) is strung on Me like a number of gems on a thread." [B. G. VII. 6 & 7.]. "I stand supporting the whole world by a small part (of my power)." [B. G. X. 42.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -189,11 +206,6 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 प्रभवः प्रलयश् चोक्तः;  
 स्थितिस् तु धारकत्व-कथनेन सिध्यतीति धारकत्वं विशिनष्टि मयीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"I am the source as well as the destruction of the whole world. O Dhananjaya; there is nothing else higher than Me. All this (creation) is strung on Me like a number of gems on a thread." [B. G. VII. 6 & 7.]. "I stand supporting the whole world by a small part (of my power)." [B. G. X. 42.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -205,9 +217,12 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Pervading this entire Universe by a portion (of mine) I abide' (Bha. Gī. X, 42);
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -247,9 +262,17 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'But another, the highest Person, is called the highest Self who, pervading the three worlds supports them, the eternal Lord. Because I transcend the Perishable and am higher than the Imperishable even, I am among the people and in the Veda celebrated as the supreme Person' (Bha. Gī. XV, 17, 18).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Highest Person is another; and He is called the Highest Self who, having entered the three worlds as the Imperishable Lord, supports (them). Because I transcend the destructible and am also superior to the indestructible, therefore am I celebrated in the world and in the Vedas as the Highest Person." [B. G. XV. 17. & 18.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -353,11 +376,6 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 समस्त-कल्याण-गुणात्मक इति कल्याण-गुणवत्त्वमुच्यते चेत्, आत्म-शब्दः स्वभाव-वाची स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Highest Person is another; and He is called the Highest Self who, having entered the three worlds as the Imperishable Lord, supports (them). Because I transcend the destructible and am also superior to the indestructible, therefore am I celebrated in the world and in the Vedas as the Highest Person." [B. G. XV. 17. & 18.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,9 +405,30 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He transcends the fundamental matter of all beings, its modifications, properties and imperfections; he transcends all investing (obscuring) influences, he who is the Self of all. Whatever (room) there is in the interstices of the world is filled by him; all auspicious qualities constitute his nature. The whole creation of beings is taken out of a small part of his power. Assuming at will whatever form he desires he bestows benefits on the whole world effected by him. Glory, strength, dominion, wisdom, energy, power and other attributes are collected in him, Supreme of the supreme in whom no troubles abide, ruler over high and low, lord in collective and distributive form, non-manifest and manifest, universal lord, all-seeing, all-knowing, all-powerful, highest Lord. The knowledge by which that perfect, pure, highest, stainless homogeneous (Brahman) is known or perceived or comprehended – that is knowledge: all else is ignorance' (Vishṇu Purāṇa VI, 5, 82-87).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O sage! He (viz. the Lord) transcends the prakṛiti (Note 90) (which forms the natural and material foundation) of all beings, (transcends) all its modifications (Note 91), all the blemishes (arising out) of its qualities (Note 92). He, who is the Self of all, has passed beyond all veils (Note 93), and by Him is pervaded all that is within the inside of the universe. He is of that nature which is characterised by all the auspicious qualities; He has, by a small part of His own powers, held up the whole creation; He assumes at His will any desirable and worthy form, and He has accomplished the good of the whole world. He is the one collection of splendour, strength, sovereignty, great powers of knowledge, excellent heroism, and other such qualities. He is high among the highest, and in Him, who is the Lord of the higher and the lower, are never found the afflictions and all other such undesirable things. He is the Lord in the individual form and also in the form of the totality; He has an unmanifest nature and also a manifest nature. He is the Lord of all, the Seer of all, the Knower of all. He possesses all powers, and is known as the highest Lord. That, by means of which that Brahman who is devoid of all evil, pure, high, devoid of all blemishes and is of one form, is either seen or attained-that is called knowledge and all else (is called) ignorance." [V. P. VI. 5. 82 to 87.].
+
+> **Note 90:** This is the Avyakta which is that state of primordial nature that immediately precedes the evolution of the various constituent elements of the universe.
+
+> **Note 91:** These 'modifications' are the constituent principles of the universe such as the Mahat or the 'great principle', the Ahankara or the principle of egoity, the organs of perception. the organs of activity, the mind, the gross elements and the subtle elements.
+
+> **Note 92:** These are: (1) Sattva, the quality of goodness; (2) Rajas, the quality of passion; (3) Tamas, the quality of darkness.
+
+> **Note 93:** These 'veils' are: (1) Karma or ignorance, (2) Vasana or innate impressions,' &c.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्मृति और पुराणों में भी निर्विशेष ज्ञान मात्र को ही परमार्थ तथा अन्य को अपारमार्थिक बतलाया गया है, यह कथन भी असत् है (निम्नांकित उदाहरणों से उक्त कथन का निराकरण हो जायेगा ) "जो लोग मुझे अजन्मा और अनादि जानते हैं--- समस्त प्राणी मुझमें अवस्थित हैं, मैं उनमें अवस्थित हूँ--ऐश्वर्य योग से मुझमें स्थित प्राणियों को देखो, जो कि मुझ भूतभावन, भूतरक्षक में विद्यमान है-- मैं ही समस्त जगत की उत्पत्ति और प्रलय का कारण हूँ। मुझसे अधिक कुछ भी श्रेष्ठ नहीं है। जैसे मणियाँ सूत्र में ग्रथित रहती हैं वैसे सारा जगत मुझमें ग्रथित है। मैं एकांश से सारे जगत में व्याप्त हूँ। मैं श्रेष्ठ पुरुष परमात्मा नाम से प्रसिद्ध हूँ -- मैं तीनों लोकों में प्रविष्ट होकर रक्षा करने वाला ईश्वर हूँ--क्षर और अक्षर से अतीत और उत्तम मैं लोक वेद में पुरुषोत्तम नाम वाला हूँ" "सर्वभूत, अव्यक्त प्रकृति, प्राकृतविकारों तथा गुण दोषों से रहित हर प्रकार के आवरणों से रहित समस्त जगत के आत्मा वे ही भुवनगत समस्त वस्तुओं के आवरण के रूप में स्थित हैं - वे समस्त उत्कृष्ट गुणों से परिपूर्ण, अपने अंश से समस्त जगत की सृष्टि करने वाले स्वेच्छा से विराट रूप धारण करके समस्त जगत का कल्याण साधन करते हैं मानस तेज शारीरिक बल अणिमादि ऐश्वर्य : समुन्नत ज्ञान वीर्य एवं शक्ति आदि गुणों के वे ही एक मात्र आश्रय हैं-- बुद्धि मन जीव आदि से परात्पर उन परमेश्वर में क्लेश आदि कोई दोष नहीं हैं-- वे व्यष्टि और समष्टि व्यक्त और अव्यक्त से अवस्थित, सर्वेश्वर, सर्वदर्शी, सर्वज्ञ सर्वशक्ति और परमेश्वर नाम से प्रसिद्ध हैं - जिनके आश्रय से लोक ज्ञान पाता है, वह स्वभावतः निर्दोष, विशुद्ध, महत्, निर्मल और एक रूप हैंवे दीखते हैं या प्रतीतिगम्य हैं (भक्त को दीखते हैं, ज्ञानी को उनकी प्रतीति होती है) ऐसा ज्ञान ही यथार्थ, बाकी सब कुछ अज्ञान है। "सब कारणों के कारण, शुद्ध महाविभूति परब्रह्म के लिए भगवान शब्द का प्रयोग किया जाता है; इसमें भ के दो अर्थ हैं, भर्त्ता (शासक) और भर्त्ता (धारक) ग के अर्थ है, नेता और प्रापक। सम्पूर्ण ऐश्वर्य ( अणिमा, लधिमा, महिमा, प्राप्ति, प्राकाम्य, ईशिता, वशिता और कामावसायिता) वीर्य (शक्ति) यश श्री ( भाग्यसम्पत्), ज्ञान और वैराग्य इन छः को भग कहते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -579,24 +618,6 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 एवम् उक्त-प्रवृत्ति-निमित्त-पौष्कल्यात् सर्वेश्वर एव भगवच्छब्दो मुख्य-वृत्तः, नान्यत्रेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O sage! He (viz. the Lord) transcends the prakṛiti (Note 90) (which forms the natural and material foundation) of all beings, (transcends) all its modifications (Note 91), all the blemishes (arising out) of its qualities (Note 92). He, who is the Self of all, has passed beyond all veils (Note 93), and by Him is pervaded all that is within the inside of the universe. He is of that nature which is characterised by all the auspicious qualities; He has, by a small part of His own powers, held up the whole creation; He assumes at His will any desirable and worthy form, and He has accomplished the good of the whole world. He is the one collection of splendour, strength, sovereignty, great powers of knowledge, excellent heroism, and other such qualities. He is high among the highest, and in Him, who is the Lord of the higher and the lower, are never found the afflictions and all other such undesirable things. He is the Lord in the individual form and also in the form of the totality; He has an unmanifest nature and also a manifest nature. He is the Lord of all, the Seer of all, the Knower of all. He possesses all powers, and is known as the highest Lord. That, by means of which that Brahman who is devoid of all evil, pure, high, devoid of all blemishes and is of one form, is either seen or attained-that is called knowledge and all else (is called) ignorance." [V. P. VI. 5. 82 to 87.].
-
-> **Note 90:** This is the Avyakta which is that state of primordial nature that immediately precedes the evolution of the various constituent elements of the universe.
-
-> **Note 91:** These 'modifications' are the constituent principles of the universe such as the Mahat or the 'great principle', the Ahankara or the principle of egoity, the organs of perception. the organs of activity, the mind, the gross elements and the subtle elements.
-
-> **Note 92:** These are: (1) Sattva, the quality of goodness; (2) Rajas, the quality of passion; (3) Tamas, the quality of darkness.
-
-> **Note 93:** These 'veils' are: (1) Karma or ignorance, (2) Vasana or innate impressions,' &c.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्मृति और पुराणों में भी निर्विशेष ज्ञान मात्र को ही परमार्थ तथा अन्य को अपारमार्थिक बतलाया गया है, यह कथन भी असत् है (निम्नांकित उदाहरणों से उक्त कथन का निराकरण हो जायेगा ) "जो लोग मुझे अजन्मा और अनादि जानते हैं--- समस्त प्राणी मुझमें अवस्थित हैं, मैं उनमें अवस्थित हूँ--ऐश्वर्य योग से मुझमें स्थित प्राणियों को देखो, जो कि मुझ भूतभावन, भूतरक्षक में विद्यमान है-- मैं ही समस्त जगत की उत्पत्ति और प्रलय का कारण हूँ। मुझसे अधिक कुछ भी श्रेष्ठ नहीं है। जैसे मणियाँ सूत्र में ग्रथित रहती हैं वैसे सारा जगत मुझमें ग्रथित है। मैं एकांश से सारे जगत में व्याप्त हूँ। मैं श्रेष्ठ पुरुष परमात्मा नाम से प्रसिद्ध हूँ -- मैं तीनों लोकों में प्रविष्ट होकर रक्षा करने वाला ईश्वर हूँ--क्षर और अक्षर से अतीत और उत्तम मैं लोक वेद में पुरुषोत्तम नाम वाला हूँ" "सर्वभूत, अव्यक्त प्रकृति, प्राकृतविकारों तथा गुण दोषों से रहित हर प्रकार के आवरणों से रहित समस्त जगत के आत्मा वे ही भुवनगत समस्त वस्तुओं के आवरण के रूप में स्थित हैं - वे समस्त उत्कृष्ट गुणों से परिपूर्ण, अपने अंश से समस्त जगत की सृष्टि करने वाले स्वेच्छा से विराट रूप धारण करके समस्त जगत का कल्याण साधन करते हैं मानस तेज शारीरिक बल अणिमादि ऐश्वर्य : समुन्नत ज्ञान वीर्य एवं शक्ति आदि गुणों के वे ही एक मात्र आश्रय हैं-- बुद्धि मन जीव आदि से परात्पर उन परमेश्वर में क्लेश आदि कोई दोष नहीं हैं-- वे व्यष्टि और समष्टि व्यक्त और अव्यक्त से अवस्थित, सर्वेश्वर, सर्वदर्शी, सर्वज्ञ सर्वशक्ति और परमेश्वर नाम से प्रसिद्ध हैं - जिनके आश्रय से लोक ज्ञान पाता है, वह स्वभावतः निर्दोष, विशुद्ध, महत्, निर्मल और एक रूप हैंवे दीखते हैं या प्रतीतिगम्य हैं (भक्त को दीखते हैं, ज्ञानी को उनकी प्रतीति होती है) ऐसा ज्ञान ही यथार्थ, बाकी सब कुछ अज्ञान है। "सब कारणों के कारण, शुद्ध महाविभूति परब्रह्म के लिए भगवान शब्द का प्रयोग किया जाता है; इसमें भ के दो अर्थ हैं, भर्त्ता (शासक) और भर्त्ता (धारक) ग के अर्थ है, नेता और प्रापक। सम्पूर्ण ऐश्वर्य ( अणिमा, लधिमा, महिमा, प्राप्ति, प्राकाम्य, ईशिता, वशिता और कामावसायिता) वीर्य (शक्ति) यश श्री ( भाग्यसम्पत्), ज्ञान और वैराग्य इन छः को भग कहते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -626,9 +647,22 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'To that pure one of mighty power, the highest Brahman to which no term is applicable, the cause of all causes, the name "Bhagavat" is suitable. The letter bha implies both the cherisher and supporter; the letter ga the leader, mover and creator. The two syllables bhaga indicate the six attributes – dominion, strength, glory, splendour, wisdom, dispassion. That in him – the universal Self, the Self of the beings – all beings dwell and that he dwells in all, this is the meaning of the letter va.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O Maitreya! The word Bhagavat (Divine Lord,) is used to denote the Highest Brahman who is pure and is well known as the possessor of great sovereignty, and is the cause of all causes. The syllable bha is associated with two meanings, viz. that He makes all materials ready (for creation), and that He is the upholder. Similarly, the meaning of the syllable ga, O sage, is, that He is the leader (i.e. the preserver), the destroyer, and the creator. Bhaga (which is made up of these two syllables) is an affirmation (in relation to Him) of the (following) six (qualities) in their entirety, namely, sovereignty, heroism, renown, glory, knowledge and dispassion. The meaning of the syllable va is to the effect that all beings abide in Him, who is the Self of all beings and is also the Self of all, and that He (abides) in all beings and is therefore imperishable. Knowledge, power, strength, sovereignty, heroism, splendour-all these are fully expressed by the word Bhagavat; only evil (undesirable) qualities and other such things are not. Such, O Maitreya, is this important word Bhagavat. (It is applied) to Vāsudeva who is the Highest Brahman, and is not applicable to others. Here, this word, denotes, by convention, a thing deserving of worship, and is not used in its secondary sense; elsewhere, indeed, it is used in its secondary sense." [V. P. VI. 5. 72 to 77.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+व का अर्थ है अव्यय और निर्विकार, ऐसेभगवत शब्द वाले वे सर्वभूतों के आत्मा सर्वात्मक है, उन्हीं में सारे भूत स्थित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -713,16 +747,6 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 यद् वा भूत-शब्देन कार्यमुच्यते;  
 तस्यात्मनि, अखिलात्मनि कार्यानन्तर्भूतानां नित्य-मुक्तानाम् आत्मनीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O Maitreya! The word Bhagavat (Divine Lord,) is used to denote the Highest Brahman who is pure and is well known as the possessor of great sovereignty, and is the cause of all causes. The syllable bha is associated with two meanings, viz. that He makes all materials ready (for creation), and that He is the upholder. Similarly, the meaning of the syllable ga, O sage, is, that He is the leader (i.e. the preserver), the destroyer, and the creator. Bhaga (which is made up of these two syllables) is an affirmation (in relation to Him) of the (following) six (qualities) in their entirety, namely, sovereignty, heroism, renown, glory, knowledge and dispassion. The meaning of the syllable va is to the effect that all beings abide in Him, who is the Self of all beings and is also the Self of all, and that He (abides) in all beings and is therefore imperishable. Knowledge, power, strength, sovereignty, heroism, splendour-all these are fully expressed by the word Bhagavat; only evil (undesirable) qualities and other such things are not. Such, O Maitreya, is this important word Bhagavat. (It is applied) to Vāsudeva who is the Highest Brahman, and is not applicable to others. Here, this word, denotes, by convention, a thing deserving of worship, and is not used in its secondary sense; elsewhere, indeed, it is used in its secondary sense." [V. P. VI. 5. 72 to 77.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-व का अर्थ है अव्यय और निर्विकार, ऐसेभगवत शब्द वाले वे सर्वभूतों के आत्मा सर्वात्मक है, उन्हीं में सारे भूत स्थित है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -735,9 +759,17 @@ What has been asserted (Note 89) to the effect that, in the Smṛitis and the Pu
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Wisdom, might, strength, dominion, glory, without any evil qualities, are all denoted by the word bhagavat.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हीन गुणों से रहित, समस्त ज्ञान-शक्ति-बल-ऐश्वर्य वीर्य और तेज ये छः भगवत शब्द वाच्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -749,11 +781,6 @@ Wisdom, might, strength, dominion, glory, without any evil qualities, are all de
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथ समुदाय-शक्ति-विषयम् अर्थम् आह ज्ञान-शक्तीति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हीन गुणों से रहित, समस्त ज्ञान-शक्ति-बल-ऐश्वर्य वीर्य और तेज ये छः भगवत शब्द वाच्य है।
 </details>
 </details>
 
@@ -773,9 +800,17 @@ Wisdom, might, strength, dominion, glory, without any evil qualities, are all de
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This great word bhagavat is the name of Vāsudeva who is the highest Brahman – and of no one else. This word which denotes persons worthy of reverence in general is used in its primary sense with reference to Vāsudeva only; in a derived sense with regard to other persons' (Vi. Pu. VI, 5, 72 ff.);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे अत्युत्तम भगवान वासुदेव से भिन्न और कोई नहीं है। पूज्यार्थ बोधन में परिभाषित यह भगवत् शब्द उसी (वासुदेव) में मुख्यभाव से प्रयुक्त होता है, अन्य जगत गौण रूप से होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -845,11 +880,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 विलक्षण-संनिवेशस्य सकलेतर-विसजातीयस्य कथं चन्तयितुं शक्यत्वमित्य् अत्राह समस्तेति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे अत्युत्तम भगवान वासुदेव से भिन्न और कोई नहीं है। पूज्यार्थ बोधन में परिभाषित यह भगवत् शब्द उसी (वासुदेव) में मुख्यभाव से प्रयुक्त होता है, अन्य जगत गौण रूप से होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -871,9 +901,24 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Where all these powers abide, that is the form of him who is the universal form: that is the great form of Hari. That form produces in its sport forms endowed with all powers, whether of gods or men or animals. For the purpose of benefiting the worlds, not springing from work (karman) is this action of the unfathomable one; all-pervading, irresistible' (Vi. Pu. VI, 7, 69-71);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Wherever, O king, all these powers (Note 94) are established, there is another great Form of the Lord, which is different from His Universal Form. He, out of His own playfulness, causes that (Form of His) which is endowed with all powers, to become actively manifest under the names of gods, animals, and men. That (activity) is (intended) for the good of the worlds and is not produced by means of karma (i.e. the effect of works operating upon Him). The activity of that unknowable (Brahman) is all-pervading and is of an irresistible nature." [V. P. VI. 7. 70 to 72.].
+
+> **Note 94:** These are the three śaktis or powers, viz. the Viṣhṇu-śakti which is the power of Viṣhṇu and is the highest, the Kṣhetrajña-śakti or the power of the individual self, and the third power is that which is denoted by the word avidyā or karma. Vide V. P. VI.7.61 to 70.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पूर्वोक्त छः शक्तियाँ जिनमें प्रतिष्ठित है, वही हरि का, जगद्विलक्षण, अप्राकृत महत् रूप है। वे ही अपनी लीला के प्रभाव से देव, मनुष्य पशु पक्षी आदि की सृष्टि के लिए चेष्टावान होते है। जगत के उपकार के लिए उन अप्रमेय भगवान की जो सृष्टि लीला होती है, वह कर्म निमित्तक नहीं होती अपितु अयत्नभूत व्यापक और अव्याहत होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -912,18 +957,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 अथास्य श्लोकस्य परिशुद्ध-जीवात्म-स्वरूप-विषयत्वं प्रत्यस्तमित-भेदादि-पदानां कतिपय-विषयत्वं च विवक्षुः,  
 तदर्थं परमात्म-विषय-भेद-निषेधादीनां कतिपय-विषयत्वाभिधायीनि वाक्यानि दर्शयिष्यन्, परमात्म-विषय-कतिपय-भेद-निषेध-पर-वचनोदाहरणेन मुक्तात्म-विषये किमायातम् इति शङ्कायां मुक्तस्य परमात्म-साम्य-प्रतिपत्तये मुक्त-गुणान् परमात्मन्यति-दिशन्तं श्लोकं दर्शयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Wherever, O king, all these powers (Note 94) are established, there is another great Form of the Lord, which is different from His Universal Form. He, out of His own playfulness, causes that (Form of His) which is endowed with all powers, to become actively manifest under the names of gods, animals, and men. That (activity) is (intended) for the good of the worlds and is not produced by means of karma (i.e. the effect of works operating upon Him). The activity of that unknowable (Brahman) is all-pervading and is of an irresistible nature." [V. P. VI. 7. 70 to 72.].
-
-> **Note 94:** These are the three śaktis or powers, viz. the Viṣhṇu-śakti which is the power of Viṣhṇu and is the highest, the Kṣhetrajña-śakti or the power of the individual self, and the third power is that which is denoted by the word avidyā or karma. Vide V. P. VI.7.61 to 70.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पूर्वोक्त छः शक्तियाँ जिनमें प्रतिष्ठित है, वही हरि का, जगद्विलक्षण, अप्राकृत महत् रूप है। वे ही अपनी लीला के प्रभाव से देव, मनुष्य पशु पक्षी आदि की सृष्टि के लिए चेष्टावान होते है। जगत के उपकार के लिए उन अप्रमेय भगवान की जो सृष्टि लीला होती है, वह कर्म निमित्तक नहीं होती अपितु अयत्नभूत व्यापक और अव्याहत होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -936,9 +969,22 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Him who is of this kind, stainless, eternal, all-pervading, imperishable, free from all evil, named Vishṇu, the highest abode' (Vi. Pu. I, 22,53);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The highest abode called Viṣhṇu is, in this manner, stainless, eternal, all-pervading, undecaying and free from all evil." [V. P. I. 22. 53.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विष्णु नामक परंपद ही निर्मल, नित्य, व्यापक अक्षर और हीनगुणों से रहित है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1003,16 +1049,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 न हि वस्तुतः-परिच्छिन्नः कुलाल उपादानं भवति;  
 मृत्-पिण्ड-कुलालयोः सामानाधिकरण्यासंभवात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The highest abode called Viṣhṇu is, in this manner, stainless, eternal, all-pervading, undecaying and free from all evil." [V. P. I. 22. 53.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विष्णु नामक परंपद ही निर्मल, नित्य, व्यापक अक्षर और हीनगुणों से रहित है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1045,9 +1081,22 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who is the highest of the high, the Person, the highest Self, founded on himself; who is devoid of all the distinguishing characteristics of colour, caste and the like; who is exempt from birth, change, increase, decay and death; of whom it can only be said that he ever is. He is everywhere and in him everything abides; hence he is called Vāsudeva by those who know. He is Brahman, eternal, supreme, imperishable, undecaying; of one essential nature and ever pure, as free from all defects. This whole world is Brahman, comprising within its nature the Evolved and the Uneveloped; and also existing in the form of the Person and in that of time' (Vi. Pu. I, 2, 10-14);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The Supreme Self is high among those that are high and is the highest; and is firmly established in the self (of all beings) and is devoid of the defining attributes of form, colour, &c. He is free from waste, destruction, modification, growth, and birth and is capable of being spoken of absolutely as that which always is. Because He abides everywhere and all things abide in Him, therefore He is called Vāsudeva by the learned. That Brahman is the highest, is eternal, unborn, indestructible, imperishable and is always of one nature, and is pure through the absence of evil. That alone is all this and is possessed of a manifest and an unmanifest nature. Moreover, It exists in the form of Puruṣha (or Person) as well as in the form of Time." [V. P. I. 2. 10 to 14.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उत्तम ब्रह्मा आदि से अति उत्तम, स्व प्रतिष्ठ, रूप, वर्ण आदि गुणों से रहित परमात्मा, क्षय - नाश - परिणाम - वृद्धि और जन्म से रहित है। वे एकमात्र " अस्ति" शब्द से ही ज्ञेय है। सर्वव्यापक उनमें समस्त वस्तुएं वास करती हैं, इसीलिए विद्वान उन्हें वासुदेव कहते है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1181,16 +1230,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 स चेश्वरानतिरिक्त इति ज्ञापनार्थः परमेश्वर-शब्दः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The Supreme Self is high among those that are high and is the highest; and is firmly established in the self (of all beings) and is devoid of the defining attributes of form, colour, &c. He is free from waste, destruction, modification, growth, and birth and is capable of being spoken of absolutely as that which always is. Because He abides everywhere and all things abide in Him, therefore He is called Vāsudeva by the learned. That Brahman is the highest, is eternal, unborn, indestructible, imperishable and is always of one nature, and is pure through the absence of evil. That alone is all this and is possessed of a manifest and an unmanifest nature. Moreover, It exists in the form of Puruṣha (or Person) as well as in the form of Time." [V. P. I. 2. 10 to 14.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उत्तम ब्रह्मा आदि से अति उत्तम, स्व प्रतिष्ठ, रूप, वर्ण आदि गुणों से रहित परमात्मा, क्षय - नाश - परिणाम - वृद्धि और जन्म से रहित है। वे एकमात्र " अस्ति" शब्द से ही ज्ञेय है। सर्वव्यापक उनमें समस्त वस्तुएं वास करती हैं, इसीलिए विद्वान उन्हें वासुदेव कहते है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1209,9 +1248,17 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The Prakr̥ti about which I told and which is Evolved as well as Uneveloped, and the Person – both these are merged in the highest Self. The highest Self is the support of all, the highest Lord; as Vishṇu he is praised in the Vedas and the Vedānta-texts' (Vi. Pu. VI, 4, 38, 39).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The prakṛiti (i.e. nature) which has been spoken of by me as possessing a manifest and an unmanifest nature, and the puruṣha (i.e. the self), are, both of them, absorbed into the Highest Self. And the Highest Self is the support of all, and is the Highest Lord. He is celebrated under the name of Viṣhṇu in the Vedas and in the Vedānta." [V. P. VI. 4. 39 & 40.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1229,11 +1276,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 अत्र परमात्मा आधारः परमेश्वरः इति पदैः शरीरिलक्षणं स्पष्टम् ।
 
 एवं शास्त्रोपक्रमोपसंहारयोर् अवान्तर-प्रकरणोपक्रमोपसंहारयोश् च हेय-प्रत्यनीक-कल्याण-गुणात् पदं नारायण एव परं ब्रह्मेति प्रतिपाद्यत इति दर्शितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The prakṛiti (i.e. nature) which has been spoken of by me as possessing a manifest and an unmanifest nature, and the puruṣha (i.e. the self), are, both of them, absorbed into the Highest Self. And the Highest Self is the support of all, and is the Highest Lord. He is celebrated under the name of Viṣhṇu in the Vedas and in the Vedānta." [V. P. VI. 4. 39 & 40.].
 </details>
 </details>
 
@@ -1256,9 +1298,22 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Two forms are there of that Brahman, one material, the other immaterial. These two forms, perishable and imperishable, are within all things: the imperishable one is the highest Brahman, the perishable one this whole world. As the light of a fire burning in one place spreads all around, so the energy of the highest Brahman constitutes this entire world' (Vi. Pu. I, 23,53-55).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"That Brahman has two forms, viz. the embodied and the unembodied. These two possess (respectively) a destructible and an indestructible nature, and are found to exist in all beings. The indestructible is that Highest Brahman, the destructible is the whole of this world. The whole of this world is the manifestation of the power of the Supreme Brahman, in that same way in which spreading light is (the manifestation) of the fire located in a particular spot." [V. P. I. 22. 55 to 57.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस परब्रह्म का स्वरूप, नित्य-अजअक्षर - अव्यय-, सदाएक, हीन गुण रहित निर्मल है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1306,16 +1361,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 त्रिपाद्-विभूतेर् अपि लोक-शब्द-वाच्यत्वात् तत्-समानार्थत्वाज्जगच्छब्दस्य;  
 अखिल-शब्दस्य सङ्कोचकाभावाच् च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"That Brahman has two forms, viz. the embodied and the unembodied. These two possess (respectively) a destructible and an indestructible nature, and are found to exist in all beings. The indestructible is that Highest Brahman, the destructible is the whole of this world. The whole of this world is the manifestation of the power of the Supreme Brahman, in that same way in which spreading light is (the manifestation) of the fire located in a particular spot." [V. P. I. 22. 55 to 57.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस परब्रह्म का स्वरूप, नित्य-अजअक्षर - अव्यय-, सदाएक, हीन गुण रहित निर्मल है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1337,9 +1382,17 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The energy of Vishṇu is the highest, that which is called the embodied soul is inferior; and there is another third energy called karman or Nescience, actuated by which the omnipresent energy of the embodied soul perpetually undergoes the afflictions of worldly existence. Obscured by Nescience the energy of the embodied soul is characterised in the different beings by different degrees of perfection' (Vi. Pu. VI, 7, 61-63).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The power of Viṣhṇu is called the higher, that known as the kṣhetrajña (i.e. the individual self), is, similarly, the lower (power). Another named avidyā (ignorance) and karma is said to be the third power, by which, O king, the all-pervading power known as the kṣhetrajña is completely enveloped. The power known as the kshetrajîa acquires, on account of its being covered by that (avidyā or karma), all the ever-recurring miseries belonging to the circuit of mundane existence, and exists in all beings in different degrees, O thou, protector of the earth." [V.P. VI.7. 61 to 63.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1430,11 +1483,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 तत्-तारतम्यञ्च, "पुंसः शक्त्य्-उपलक्षितः", "तच्छक्त्या पशवो ऽधिकाः" इति स्पष्टी-कृतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The power of Viṣhṇu is called the higher, that known as the kṣhetrajña (i.e. the individual self), is, similarly, the lower (power). Another named avidyā (ignorance) and karma is said to be the third power, by which, O king, the all-pervading power known as the kṣhetrajña is completely enveloped. The power known as the kshetrajîa acquires, on account of its being covered by that (avidyā or karma), all the ever-recurring miseries belonging to the circuit of mundane existence, and exists in all beings in different degrees, O thou, protector of the earth." [V.P. VI.7. 61 to 63.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1454,9 +1502,17 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Pradhāna (nature) and Puruṣa (spirit), O highly wise one, are both enveloped by the energy of Viṣṇu, which is the self of all beings, and are characterized by mutual dependence. She (this energy) alone is the cause of their separation and of their connection. Just as the wind supports hundreds of water droplets suspended in water, so does that energy of Viṣṇu support both Pradhāna and Puruṣa' (Vi. Pu. II, 7, 29-31).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O thou, the most intelligent one, the mutually interrelated prakṛiti and puruṣha (i.e. nature and soul) are encompassed by the power of Viṣhṇu which pervades all beings as their Self. That same power (of Viṣhṇu) is the cause of their separation and interrelation.......... Just as, from a mass of water, the wind bears away hundreds of minute drops without itself being moistened (by them), so also is that same power of Viṣhṇu (related) to all that is of the nature of prakṛiti and puruṣha." [V. P. II. 7. 29 to 31.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1517,11 +1573,6 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 तान् बिमर्तीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O thou, the most intelligent one, the mutually interrelated prakṛiti and puruṣha (i.e. nature and soul) are encompassed by the power of Viṣhṇu which pervades all beings as their Self. That same power (of Viṣhṇu) is the cause of their separation and interrelation.......... Just as, from a mass of water, the wind bears away hundreds of minute drops without itself being moistened (by them), so also is that same power of Viṣhṇu (related) to all that is of the nature of prakṛiti and puruṣha." [V. P. II. 7. 29 to 31.].
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1534,9 +1585,12 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Therefore, O best of sages, this entire universe is imperishable and eternal, though it undergoes the distinctions of manifestation, disappearance, birth, and destruction' (Vi. Pu. I, 22, 60).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1563,10 +1617,13 @@ This great word bhagavat is the name of Vāsudeva who is the highest Brahman –
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 These and other texts teach that the highest Brahman is essentially free from all imperfection whatsoever,  
 comprises within itself all auspicious qualities, and finds its pastime in originating, preserving, reabsorbing, pervading, and ruling the universe;  
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1606,9 +1663,21 @@ comprises within itself all auspicious qualities, and finds its pastime in origi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 that the entire complex of intelligent and non-intelligent beings (souls and matter) in all their different estates is real, and constitutes the form, i.e. the body of the highest Brahman, as appears from those passages which co-ordinate it with Brahman by means of terms such as śarīra (body), rūpa (form), tanu (body), aṁsa (part), śakti (power), vibhūti (manifestation of power), and so on;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"O thou, the best of sages, all this world above-mentioned is undecaying, eternal and is subject to the alternations of expansion and contraction, birth and destruction." [V. P. I. 22. 60.]. · By means of these and other such passages, the Highest Brahman is (first of all) declared to be, by nature, free from even the smallest taint of all that is evil, and to possess that nature which is characterised by all the auspicious qualities, and to be engaged, out of free sportiveness, in the creation, preservation, destruction, inter-penetration, control, &c., of the world; and then all the intelligent and non-intelligent existences (in the universe), which exist in all conditions and are undoubtedly real, are stated to be of the same form as the Brahman owing to their constituting His body, because the words śarīra (embodiment), rūpa (form), tanu (body), aṁśa (part), śakti (power), vibhūti (glory), and the like, are used (in the above passages), and because also they are equated with 'That' (viz. the Brahman); and then the intelligent thing (viz. the self), which forms the glory of that (Brahman), is said to exist (freely) in its own essential nature, and also (to exist) in the form of the kṣhetrajña (Note 95) owing to its association with non-intelligent matter; and, (lastly), it is laid down that in the condition of the kṣhetrajña it (viz. the self) is veiled by the avidyā (or ignorance) which is of the nature of meritorious and sinful actions, and that it has, in consequence, no unbroken remembrance of its own natural condition as intelligence (Note 96), but continuously thinks (of itself) as existing in the form. of things which possess a non-intelligent nature.
+
+> **Note 95:** The individual self goes under the name of kṣhetrajña, because, in that condition, it is the knower of the kṣhetra i.e. of the material body, with which it is associated.
+
+> **Note 96:** Vide supra p. 29, where the translation of this passage, in accordance with the interpretation of the Adwailins, is given in full as follows :--- "That in which differences have vanished, which is pure existence, which is beyond the sphere of speech, which is self-knowing---That is the Intelligence, called Brahman by name."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1621,15 +1690,6 @@ that the entire complex of intelligent and non-intelligent beings (souls and mat
 
 द्वे रूपे ब्रह्मणस् तस्येत्यादिनोक्तमर्थम् आह शरीर-रूप-तन्वंशेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"O thou, the best of sages, all this world above-mentioned is undecaying, eternal and is subject to the alternations of expansion and contraction, birth and destruction." [V. P. I. 22. 60.]. · By means of these and other such passages, the Highest Brahman is (first of all) declared to be, by nature, free from even the smallest taint of all that is evil, and to possess that nature which is characterised by all the auspicious qualities, and to be engaged, out of free sportiveness, in the creation, preservation, destruction, inter-penetration, control, &c., of the world; and then all the intelligent and non-intelligent existences (in the universe), which exist in all conditions and are undoubtedly real, are stated to be of the same form as the Brahman owing to their constituting His body, because the words śarīra (embodiment), rūpa (form), tanu (body), aṁśa (part), śakti (power), vibhūti (glory), and the like, are used (in the above passages), and because also they are equated with 'That' (viz. the Brahman); and then the intelligent thing (viz. the self), which forms the glory of that (Brahman), is said to exist (freely) in its own essential nature, and also (to exist) in the form of the kṣhetrajña (Note 95) owing to its association with non-intelligent matter; and, (lastly), it is laid down that in the condition of the kṣhetrajña it (viz. the self) is veiled by the avidyā (or ignorance) which is of the nature of meritorious and sinful actions, and that it has, in consequence, no unbroken remembrance of its own natural condition as intelligence (Note 96), but continuously thinks (of itself) as existing in the form. of things which possess a non-intelligent nature.
-
-> **Note 95:** The individual self goes under the name of kṣhetrajña, because, in that condition, it is the knower of the kṣhetra i.e. of the material body, with which it is associated.
-
-> **Note 96:** Vide supra p. 29, where the translation of this passage, in accordance with the interpretation of the Adwailins, is given in full as follows :--- "That in which differences have vanished, which is pure existence, which is beyond the sphere of speech, which is self-knowing---That is the Intelligence, called Brahman by name."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1640,19 +1700,22 @@ that the entire complex of intelligent and non-intelligent beings (souls and mat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --that the souls which are a manifestation of Brahman's power exist in their own essential nature, and also, through their connexion with matter, in the form of embodied souls (kshetrajña);
 </details>
 
-<details><summary>मूलम्</summary>
-
-तद्विभूतिभूतस्य चिद्वस्तुनस्स्वरूपेण अवस्थितमचिन्मिश्रतया क्षेत्रज्ञरूपेण स्थितिं चोक्त्वा,  
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 वे स्थूल सूक्ष्म स्वरूप, पुरुष रूप और काल में अवस्थान करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्विभूतिभूतस्य चिद्वस्तुनस्स्वरूपेण अवस्थितमचिन्मिश्रतया क्षेत्रज्ञरूपेण स्थितिं चोक्त्वा,  
 </details>
 </details>
 
@@ -1665,10 +1728,18 @@ that the entire complex of intelligent and non-intelligent beings (souls and mat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --and that the embodied souls, being engrossed by Nescience in the form of good and evil works, do not recognise their essential nature, which is knowledge, but view themselves as having the character of material things.
 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"व्यक्त और अव्यक्त रूप जिन पुरुष प्रकृति की बात कही गई, वे दोनों ही परमात्मा में लीन हो जाते हैं। उन ब्रह्म के दो रूप, मूर्त और अमूर्त, क्षर और अक्षर नामसे प्रसिद्ध, प्राणिमात्र में अवस्थित है। वह पर ब्रह्म अक्षर और सारा जगत क्षर है। एक स्थान में स्थित अग्नि की ज्वाला जैसे विस्तृत हो जाती है वैसे ही परब्रह्म की शक्ति भी समस्त जगत के रूप में विस्तृत होती है। विष्णु पराशक्ति हैं तथा क्षेत्रज्ञ अपराशक्ति है, कर्म का प्रवर्तन करने वाली अविद्या शक्ति तृतीय है। क्षेत्रज्ञ शक्ति स्वभाव से सर्वगामिनी होने से अविद्यामय कर्म से वेष्टित होकर निरन्तर संसार के संतापों का भोग करती है। क्षेत्रज्ञ (जीव) शक्ति, अविद्या से आवृत होकर ज्ञान के तारतम्यानुसार सब भूतों में निवास करती है। प्रधान और पुरुष दोनो ही समस्त भूतों की आत्मा के रूप से स्थित, विष्णु शक्ति द्वारा समावृत है। विष्णु शक्ति के प्रभाव से ही दोनों संसार में प्रविष्ट होकर, परस्पर भिन्नभाव से, उसके आश्रय में स्थित रहते हैं। वायु जैसे जल को अपने सम्पर्क से कणों के रूप में बिखेर देता हैं, उसी प्रकार विष्णु शक्ति भी, प्रधान पुरुष और तदात्मक विष्णु शक्ति को भिन्न कर देती है। यह सारा जगत नित्य है, केवल आविर्भाव, तिरोभाव रूप जन्म और नाश वाला होता है। इत्यादि वाक्य परब्रह्म को, स्वभाव से दोष रहित कल्याणमय गुणों वाला, जगत की सृष्टि स्थिति और संहार का कर्त्ता, अन्तर्यामी और नियन्ता बतलाकर - जिस किसी भी स्थिति में स्थित जगत की जड़ चेतन रूप पारमार्थिकता तथा परब्रह्म शरीररूपता को स्पष्ट करने के लिए शरीर रूप-तनु अंश और विभूति शब्दों की तत् शब्द से विशेषण विशेष्यभाव वाली सामानाधिकरण्यता का निरूपण कर उस ब्रह्म की विभूति रूप चित् वस्तु की स्वरूपावस्थिति को अचित् मिश्रित क्षेत्रज्ञ रूप से बतलाकर-क्षेत्रज्ञ अवस्था में पुण्यपापात्मक कर्म रूपा अविद्या से आवेष्टित उसकी स्वाभाविक ज्ञानरूपता और अचित् रूपाकारता के अनुसंधान की बात कही गई है, जिससे परब्रह्म, सविशेष ही प्रतिपादित होता है तथा उसका विभूतिरूप जगत भी पारमार्थिक ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1732,11 +1803,6 @@ that the entire complex of intelligent and non-intelligent beings (souls and mat
 एवं प्रकारम् अमलम् इति वचनेन परमात्मनि मुक्त-स्वभावस्यातिदिष्टत्वेन मुक्तस्य परमात्म-साम्य-प्रतिपत्तेः,  
 परमात्मनश् च "अपक्षय-विनाशभ्याम्", "रूप-वर्णादि-निर्देश" इत्यादि-वचनैः कतिपय-भेद-राहित्यस्य षड्भाव-विकार-राहित्यस्य च स्पष्टत्वात् तद्-आनुगुण्येनानति-विस्तरं श्लोको व्याख्यातः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"व्यक्त और अव्यक्त रूप जिन पुरुष प्रकृति की बात कही गई, वे दोनों ही परमात्मा में लीन हो जाते हैं। उन ब्रह्म के दो रूप, मूर्त और अमूर्त, क्षर और अक्षर नामसे प्रसिद्ध, प्राणिमात्र में अवस्थित है। वह पर ब्रह्म अक्षर और सारा जगत क्षर है। एक स्थान में स्थित अग्नि की ज्वाला जैसे विस्तृत हो जाती है वैसे ही परब्रह्म की शक्ति भी समस्त जगत के रूप में विस्तृत होती है। विष्णु पराशक्ति हैं तथा क्षेत्रज्ञ अपराशक्ति है, कर्म का प्रवर्तन करने वाली अविद्या शक्ति तृतीय है। क्षेत्रज्ञ शक्ति स्वभाव से सर्वगामिनी होने से अविद्यामय कर्म से वेष्टित होकर निरन्तर संसार के संतापों का भोग करती है। क्षेत्रज्ञ (जीव) शक्ति, अविद्या से आवृत होकर ज्ञान के तारतम्यानुसार सब भूतों में निवास करती है। प्रधान और पुरुष दोनो ही समस्त भूतों की आत्मा के रूप से स्थित, विष्णु शक्ति द्वारा समावृत है। विष्णु शक्ति के प्रभाव से ही दोनों संसार में प्रविष्ट होकर, परस्पर भिन्नभाव से, उसके आश्रय में स्थित रहते हैं। वायु जैसे जल को अपने सम्पर्क से कणों के रूप में बिखेर देता हैं, उसी प्रकार विष्णु शक्ति भी, प्रधान पुरुष और तदात्मक विष्णु शक्ति को भिन्न कर देती है। यह सारा जगत नित्य है, केवल आविर्भाव, तिरोभाव रूप जन्म और नाश वाला होता है। इत्यादि वाक्य परब्रह्म को, स्वभाव से दोष रहित कल्याणमय गुणों वाला, जगत की सृष्टि स्थिति और संहार का कर्त्ता, अन्तर्यामी और नियन्ता बतलाकर - जिस किसी भी स्थिति में स्थित जगत की जड़ चेतन रूप पारमार्थिकता तथा परब्रह्म शरीररूपता को स्पष्ट करने के लिए शरीर रूप-तनु अंश और विभूति शब्दों की तत् शब्द से विशेषण विशेष्यभाव वाली सामानाधिकरण्यता का निरूपण कर उस ब्रह्म की विभूति रूप चित् वस्तु की स्वरूपावस्थिति को अचित् मिश्रित क्षेत्रज्ञ रूप से बतलाकर-क्षेत्रज्ञ अवस्था में पुण्यपापात्मक कर्म रूपा अविद्या से आवेष्टित उसकी स्वाभाविक ज्ञानरूपता और अचित् रूपाकारता के अनुसंधान की बात कही गई है, जिससे परब्रह्म, सविशेष ही प्रतिपादित होता है तथा उसका विभूतिरूप जगत भी पारमार्थिक ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1746,19 +1812,22 @@ that the entire complex of intelligent and non-intelligent beings (souls and mat
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The outcome of all this is that we have to cognise Brahman as carrying plurality within itself, and the world, which is the manifestation of his power, as something real.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, it is made out that the Brahman is possessed of attributes, and that the world which is the manifestation of His glory is undoubtedly real also.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 परं ब्रह्म सविशेषम्, तद्विभूतिभूतं जगदपि पारमार्थिकमेवेति ज्ञायते॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, it is made out that the Brahman is possessed of attributes, and that the world which is the manifestation of His glory is undoubtedly real also.
 </details>
 </details>
 
@@ -1785,6 +1854,8 @@ Therefore, it is made out that the Brahman is possessed of attributes, and that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When now the text, in the śloka 'where all difference has vanished' (Vi. Pu. VI, 7, 53), declares that the Self, although connected with the different effects of Prakr̥ti, such as divine, human bodies, and so on, yet is essentially free from all such distinctions, and therefore not the object of the words denoting those different classes of beings, but to be defined as mere knowledge and Being; to be known by the Self and not to be reached by the mind of the practitioner of Yoga (yogayuj); this must in no way be understood as denying the reality of the world.  
@@ -1792,6 +1863,12 @@ When now the text, in the śloka 'where all difference has vanished' (Vi. Pu. VI
 --But how is this known?
 
 --As follows, we reply.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the passage-"That in which differences have vanished"-[V.P. VI. 7.53.], it is declared that the true nature of the self, even when it is united with particular modifications of the prakṛiti, such as gods, men, &c., is inexpressible by words like god, &c., which denote distinctions in relation to it, because it is devoid of intrinsic 'distinctions; and that it is to be defined as wholly consisting of intelligence and existence; and that it is self-knowing, and is invisible (even) to the mind of one who has gone through the practice of yoga (i.e. mental concentration and meditation). Therefore, from this (passage) the negation of the world does not follow.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1812,11 +1889,6 @@ When now the text, in the śloka 'where all difference has vanished' (Vi. Pu. VI
 > पूर्वापरा(पौर्वापर्या?)परामृष्टः शब्दो ऽन्या कुरुते मतिम्
 
 इति तत्-परिहाराय पूर्वापर-परामर्शेनैवार्थो वर्णनीय इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the passage-"That in which differences have vanished"-[V.P. VI. 7.53.], it is declared that the true nature of the self, even when it is united with particular modifications of the prakṛiti, such as gods, men, &c., is inexpressible by words like god, &c., which denote distinctions in relation to it, because it is devoid of intrinsic 'distinctions; and that it is to be defined as wholly consisting of intelligence and existence; and that it is self-knowing, and is invisible (even) to the mind of one who has gone through the practice of yoga (i.e. mental concentration and meditation). Therefore, from this (passage) the negation of the world does not follow.
 </details>
 </details>
 
@@ -1854,6 +1926,8 @@ In the passage-"That in which differences have vanished"-[V.P. VI. 7.53.], it is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The chapter of the Purāṇa in which that śloka occurs at first declares concentration (Yoga) to be the remedy of all the afflictions of the Saṁsāra; thereupon explains the different stages of Yoga up to the so-called pratyāhāra (complete restraining of the senses from receiving external impressions); then, in order to teach the attainment of the 'perfect object' (śubhāśraya) required for dhāraṇā, declares that the highest Brahman, i. e. Vishṇu, possesses two forms, called powers (śakti), viz. a denned one (mūrta) and an undefined one (amūrta); and then teaches that a portion of the 'defined' form, viz. the embodied soul (kshetrajña), which is distinguished by its connexion with matter and involved in Nescience – that is termed 'action,' and constitutes a third power – is not perfect. The chapter further teaches that a portion of the undefined form which is free from Nescience called action, separated from all matter, and possessing the character of pure knowledge, is also not the 'perfect object,' since it is destitute of essential purity; 
@@ -1869,6 +1943,27 @@ and is the cause of the Self, which is of the essence of the highest power, pass
 
 This defined form (which is the 'perfect object') is proved by certain Vedānta-texts, such as 'that great person of sun-like lustre' (Śvet. Up. III, 8). 
 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be asked, how this is arrived at, we reply that it is thus:-In the context (Note 97) (wherein this passage occurs), yoga is stated to be the only remedy to bring about the cessation of the circuit of mundane existence; then the constituent parts of the yoga are mentioned up to pratyāhāra ; (Note 98) and then with the intention of pointing out a good and worthy object for the purpose of accomplishing dharana (Note 99) (or concentration), the two forms of the Highest Brahman i.e. Viṣhṇu, which are denoted by the word power-śakti-are declared to consist of the divisions of the embodied and the unembodied. Then again the division called the embodied, that is the kṣhetrajña, which is associated with non-intelligent matter and is encircled by that ignorance (or avidyā) which is known as karma and forms the third power (of Viṣhṇu), is affirmed to be bad and unworthy (for purposes of meditation) on account of its being connected with the three (Note 100) (undesirable) conceptions: afterwards, the character of being a good and worthy object (to help concentration) is denied (also) in relation to the second division called the unembodied, which is devoid of ignorance, is separate from non-intelligent matter, and is altogether of the form of intelligence, on account of its being an object worthy to be meditated upon only by accomplished yogins, and on account of its being incapable of proving a support to the mind of a beginner in yoga, and also on account of its being devoid of uncaused intrinsic purity: (lastly), the embodied (universal) form (of the Brahman) which is the seat of His three powers, viz. the higher power which is this (above mentioned) unembodied (form of the self), the (other) lower power which is the (self's) embodied form called the kṣhetrajña, and ignorance (or avidyā) which is of the nature of karma and is known as the third power and which forms the cause of leading the self, which is of the nature of the higher power, to assume the condition of the kṣhetrajña-(this embodied form of the Brahman) which is peculiar to the Divine Lord, and is ascertained by means of Vedānta passages like "He is of sunlike lustre." [Śvet. Up. III. 8. & B. G. VIII. 9.]— (Note 101) (this) is declared to be the good and worthy object (for the accomplishment of dhāraṇā).
+
+> **Note 97:** Vide V. P. VI. 7.
+
+> **Note 98:** Pratyāhāra means the withdrawal of the senses from external objects.
+
+> **Note 99:** Dhāraṇā means steady concentration of the mind on a particular object,
+
+> **Note 100:** These conceptions are:-(1) the conception that we become the Brakman Himself; (2) the conception that we merely do the work; (3) the conception that we become the Brahman and do the work.
+
+> **Note 101:** Vide also Taitt. Ar. III. 12. 7.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+हो सकते, क्योंकि उनकी बोध शक्ति स्वतः सिद्ध नहीं होती, अन्य से लब्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1939,26 +2034,6 @@ This defined form (which is the 'perfect object') is proved by certain Vedānta-
 निष्पन्न-योगि-ध्येयतयेति ।  
 न विद्यर्थे कृत्यप्रत्ययः, अपि तु शक्यत्वाभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be asked, how this is arrived at, we reply that it is thus:-In the context (Note 97) (wherein this passage occurs), yoga is stated to be the only remedy to bring about the cessation of the circuit of mundane existence; then the constituent parts of the yoga are mentioned up to pratyāhāra ; (Note 98) and then with the intention of pointing out a good and worthy object for the purpose of accomplishing dharana (Note 99) (or concentration), the two forms of the Highest Brahman i.e. Viṣhṇu, which are denoted by the word power-śakti-are declared to consist of the divisions of the embodied and the unembodied. Then again the division called the embodied, that is the kṣhetrajña, which is associated with non-intelligent matter and is encircled by that ignorance (or avidyā) which is known as karma and forms the third power (of Viṣhṇu), is affirmed to be bad and unworthy (for purposes of meditation) on account of its being connected with the three (Note 100) (undesirable) conceptions: afterwards, the character of being a good and worthy object (to help concentration) is denied (also) in relation to the second division called the unembodied, which is devoid of ignorance, is separate from non-intelligent matter, and is altogether of the form of intelligence, on account of its being an object worthy to be meditated upon only by accomplished yogins, and on account of its being incapable of proving a support to the mind of a beginner in yoga, and also on account of its being devoid of uncaused intrinsic purity: (lastly), the embodied (universal) form (of the Brahman) which is the seat of His three powers, viz. the higher power which is this (above mentioned) unembodied (form of the self), the (other) lower power which is the (self's) embodied form called the kṣhetrajña, and ignorance (or avidyā) which is of the nature of karma and is known as the third power and which forms the cause of leading the self, which is of the nature of the higher power, to assume the condition of the kṣhetrajña-(this embodied form of the Brahman) which is peculiar to the Divine Lord, and is ascertained by means of Vedānta passages like "He is of sunlike lustre." [Śvet. Up. III. 8. & B. G. VIII. 9.]— (Note 101) (this) is declared to be the good and worthy object (for the accomplishment of dhāraṇā).
-
-> **Note 97:** Vide V. P. VI. 7.
-
-> **Note 98:** Pratyāhāra means the withdrawal of the senses from external objects.
-
-> **Note 99:** Dhāraṇā means steady concentration of the mind on a particular object,
-
-> **Note 100:** These conceptions are:-(1) the conception that we become the Brakman Himself; (2) the conception that we merely do the work; (3) the conception that we become the Brahman and do the work.
-
-> **Note 101:** Vide also Taitt. Ar. III. 12. 7.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-हो सकते, क्योंकि उनकी बोध शक्ति स्वतः सिद्ध नहीं होती, अन्य से लब्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1969,19 +2044,22 @@ If it be asked, how this is arrived at, we reply that it is thus:-In the context
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We hence must take the śloka, 'in which all differences vanish,' &c., to mean that the pure Self (the Self in so far as knowledge only) is not capable of constituting the 'perfect object.' 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this context, the passage "That in which differences have vanished &c." [V. P. VI. 7. 53.], is intended to show that the self which has the pure unembodied nature is unfit to be a good and worthy object (for the accomplishment of dhāraṇā).
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अत्र परिशुद्धात्मस्वरूपस्य शुभाश्रयतानर्हतां वक्तुं प्रत्यस्तिमतभेदं यत् इत्युच्यते ।  
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this context, the passage "That in which differences have vanished &c." [V. P. VI. 7. 53.], is intended to show that the self which has the pure unembodied nature is unfit to be a good and worthy object (for the accomplishment of dhāraṇā).
 </details>
 </details>
 
@@ -2005,6 +2083,8 @@ In this context, the passage "That in which differences have vanished &c." [V. P
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogously two other passages declare 
@@ -2012,6 +2092,12 @@ Analogously two other passages declare
 > 'Because this cannot be reflected upon by the beginner in Yoga, the second (form) of Vishṇu is to be meditated upon by Yogins-the highest abode.' 
 
 > 'That in which all these powers have their abode, that is the other great form of Hari, different from the (material) Viśva form.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, it has been stated (in the same work, viz. Viṣhṇu-Purāṇa): "O king! That (unembodied form of the Lord) is not fit to be meditated upon by one who begins the practice of yoga." [V. P. VI. 7. 55]. "The highest home which is the second (unembodied form) of Him who is called Viṣhṇu is fit to be meditated upon by yogins....... Wherever, O king, all these powers are established, there is another great Form of the Lord, which is different from His Universal Form". [V. P. VI. 7. 69 & 70.].
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2025,11 +2111,6 @@ Analogously two other passages declare
 
 योगि-ध्येयं परं पदमित्य् अत्रापि स एवार्थः ।  
 निष्पन्न-योगि-ध्येयतया प्रक्रान्त-योगस्य ध्यातुम् अशक्यत्वं फलितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, it has been stated (in the same work, viz. Viṣhṇu-Purāṇa): "O king! That (unembodied form of the Lord) is not fit to be meditated upon by one who begins the practice of yoga." [V. P. VI. 7. 55]. "The highest home which is the second (unembodied form) of Him who is called Viṣhṇu is fit to be meditated upon by yogins....... Wherever, O king, all these powers are established, there is another great Form of the Lord, which is different from His Universal Form". [V. P. VI. 7. 69 & 70.].
 </details>
 </details>
 
@@ -2047,9 +2128,17 @@ Accordingly, it has been stated (in the same work, viz. Viṣhṇu-Purāṇa): "
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In an analogous manner, Parāśara declares that Brahmā, Caturmukha, Sanaka, and similar mighty beings which dwell within this world, cannot constitute the 'perfect object' because they are involved in Nescience; after that goes on to say that the beings found in the Saṁsāra are in the same condition – for they are essentially devoid of purity since they reach their true nature, only later on, when through Yoga knowledge has arisen in them--; and finally teaches that the essential individual nature of the highest Brahman, i.e. Vishṇu, constitutes the 'perfect object.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the same manner, after stating that the (four-faced) Brahmā, Sanandana, and others who are beings inside the universe, are unfit to be good and worthy objects, (to help concentration) owing to their being covered by means of ignorance (or avidyā), the character of being (such a) good and worthy object is denied by the venerable Śaunaka in relation also to those bound souls in whom knowledge is originated only later on by means of yoga, and who have (thus) realised their true nature, for the reason that they are themselves devoid of uncaused intrinsic purity.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2105,11 +2194,6 @@ In an analogous manner, Parāśara declares that Brahmā, Caturmukha, Sanaka, an
 
 तेषामपि शुभाश्रय-पदस्थ-शुभ-शब्देन व्यवच्छेद्यत्वं स्पष्टयितुम् आह तथेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the same manner, after stating that the (four-faced) Brahmā, Sanandana, and others who are beings inside the universe, are unfit to be good and worthy objects, (to help concentration) owing to their being covered by means of ignorance (or avidyā), the character of being (such a) good and worthy object is denied by the venerable Śaunaka in relation also to those bound souls in whom knowledge is originated only later on by means of yoga, and who have (thus) realised their true nature, for the reason that they are themselves devoid of uncaused intrinsic purity.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2135,9 +2219,19 @@ In the same manner, after stating that the (four-faced) Brahmā, Sanandana, and 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'From Brahmā down to a blade of grass, all living beings that dwell within this world are in the power of the Saṁsāra due to works, and hence no profit can be derived by the devout from making them objects of their meditation. They are all implicated in Nescience, and stand within the sphere of the Saṁsāra; knowledge arises in them only later on, and they are thus of no use in meditation. Their knowledge does not belong to them by essential nature, for it comes to them through something else. Therefore the stainless Brahman which possesses essential knowledge,' &c. &c.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is stated (by Śaunaka) in the following and other passages that the natural and peculiar form of Viṣhṇu, who is the Highest Brahman, can alone be (such a) good and worthy object (for the accomplishment of dhāraṇā) :-"Because all living things from Brahmā to a clump of grass, that are within the world, are within the grasp of the ever changing circuit of mundane existence caused by karma, therefore, they are not helpful in meditation to those that meditate. Indeed, they are all in ignorance (or avidyā) and are subject to the ever-recurring succession of births and deaths. Those also in whom knowledge of truth is born later on are not at all helpful in meditation. Their knowledge of truth is not natural to them, because it is derived from another source. Therefore that pure Brahman is, alone, by nature, full of (such) knowledge." [V. Dh. CIV. 23 to 26] (Note 102).
+
+> **Note 102:** This Viṣhṇu-Dharma forms a portion of the Bhavishyat-Purāṇa and is said to have been taught by Śaunaka.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2165,13 +2259,6 @@ In the same manner, after stating that the (four-faced) Brahmā, Sanandana, and 
 "तेषामप्यन्यतो यतः" इत्य् एवमन्तस्य ग्रन्थस्यार्थः ।  
 पूर्वम् उक्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is stated (by Śaunaka) in the following and other passages that the natural and peculiar form of Viṣhṇu, who is the Highest Brahman, can alone be (such a) good and worthy object (for the accomplishment of dhāraṇā) :-"Because all living things from Brahmā to a clump of grass, that are within the world, are within the grasp of the ever changing circuit of mundane existence caused by karma, therefore, they are not helpful in meditation to those that meditate. Indeed, they are all in ignorance (or avidyā) and are subject to the ever-recurring succession of births and deaths. Those also in whom knowledge of truth is born later on are not at all helpful in meditation. Their knowledge of truth is not natural to them, because it is derived from another source. Therefore that pure Brahman is, alone, by nature, full of (such) knowledge." [V. Dh. CIV. 23 to 26] (Note 102).
-
-> **Note 102:** This Viṣhṇu-Dharma forms a portion of the Bhavishyat-Purāṇa and is said to have been taught by Śaunaka.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2183,6 +2270,14 @@ It is stated (by Śaunaka) in the following and other passages that the natural 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए स्वभावसिद्ध ज्ञानसंपन्न निर्मल ब्रह्म ही एक मात्र ध्येय है।" इत्यादि परब्रह्म विष्णु के स्वरूप को अपने से श्रेष्ठ ध्येय शुभाश्रय बतलाया गया है। इस वाक्य का प्रतिपाक्य भेद अप लाप ( बकबास ) नहीं प्रतीत होता।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 इत्यादिना परस्य ब्रह्मणो विष्णोस्स्वरूपं स्वासाधारणमेव शुभाश्रय इत्युक्तम्। 
@@ -2191,11 +2286,6 @@ It is stated (by Śaunaka) in the following and other passages that the natural 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अथ, तस्मात् तद् अमलं ब्रह्मेत्यादेर् अर्थम् आह परस्येति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए स्वभावसिद्ध ज्ञानसंपन्न निर्मल ब्रह्म ही एक मात्र ध्येय है।" इत्यादि परब्रह्म विष्णु के स्वरूप को अपने से श्रेष्ठ ध्येय शुभाश्रय बतलाया गया है। इस वाक्य का प्रतिपाक्य भेद अप लाप ( बकबास ) नहीं प्रतीत होता।
 </details>
 </details>
 
@@ -2207,9 +2297,17 @@ It is stated (by Śaunaka) in the following and other passages that the natural 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this proves that the passage 'in which all difference vanishes' does not mean to deny the reality of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Consequently in this passage (viz. V. P. VI. 7. 53. "That in which differences have vanished", &c.,) the negation of distinctions is not brought out.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2221,11 +2319,6 @@ All this proves that the passage 'in which all difference vanishes' does not mea
 
 स्वासाधारणम् इत्यस्य पूर्ववद् अर्थः ।  
 प्रत्यस्तमितेत्यादि-श्लोकस्य भेद-निषेध-परत्वाभावं निगमयति अत इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Consequently in this passage (viz. V. P. VI. 7. 53. "That in which differences have vanished", &c.,) the negation of distinctions is not brought out.
 </details>
 </details>
 
@@ -2247,9 +2340,24 @@ Consequently in this passage (viz. V. P. VI. 7. 53. "That in which differences h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor, again, does the passage 'that which has knowledge for its essential nature' (Vi. Pu. 1,2,6) imply that the whole complex of things different from knowledge is false; for it declares only that the appearance of the Self – the essential nature of which is knowledge – as gods, men, and so on, is erroneous. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Also in the passage-"(I bow to Him alone) who in reality is of the nature of intelligence," &c., [V. P. I. 2. 6.] (Note 103), unreality is not established in relation to the whole aggregate of those objects which are distinct from intelligence, because therein only this much is stated, viz. that the false apprehension of the self, which is of the nature of intelligence, in the form of gods, men, and such other objects, is a mere illusion.
+
+> **Note 103:** This passage has been already translated from the stand-point of the Advaitins and is to the following effect:-"(I bow) to Him alone who in reality is of the nature of Intelligence and is absolutely pure (i.e. devoid of all attributes), and who, nevertheless, exists in consequence of (our) illusive vision in the form of material objects." Vide supra p. 29.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ज्ञानस्वरूपं" इस वाक्य में भी, ज्ञान से भिन्न सभी पदार्थो के मिथ्यात्व का प्रतिपादन नहीं किया गया है। ज्ञानमय आत्मा देव, मनुष्य आदि आकारों से अवभासित मात्र ही, है ऐसा समझना भ्रांति है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2264,18 +2372,6 @@ Nor, again, does the passage 'that which has knowledge for its essential nature'
 
 कृत्स्न-मिथ्यात्व-प्रतिपादनाभावमुपपादयति ज्ञानेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Also in the passage-"(I bow to Him alone) who in reality is of the nature of intelligence," &c., [V. P. I. 2. 6.] (Note 103), unreality is not established in relation to the whole aggregate of those objects which are distinct from intelligence, because therein only this much is stated, viz. that the false apprehension of the self, which is of the nature of intelligence, in the form of gods, men, and such other objects, is a mere illusion.
-
-> **Note 103:** This passage has been already translated from the stand-point of the Advaitins and is to the following effect:-"(I bow) to Him alone who in reality is of the nature of Intelligence and is absolutely pure (i.e. devoid of all attributes), and who, nevertheless, exists in consequence of (our) illusive vision in the form of material objects." Vide supra p. 29.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ज्ञानस्वरूपं" इस वाक्य में भी, ज्ञान से भिन्न सभी पदार्थो के मिथ्यात्व का प्रतिपादन नहीं किया गया है। ज्ञानमय आत्मा देव, मनुष्य आदि आकारों से अवभासित मात्र ही, है ऐसा समझना भ्रांति है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2286,9 +2382,22 @@ Also in the passage-"(I bow to Him alone) who in reality is of the nature of int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A declaration that the appearance of mother o' pearl as silver is founded on error surely does not imply that all the silver in the world is unreal!
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, if it be said that the false apprehension of the mother-of-pearl as silver is an illusion, it does not follow that all the collection of silver in the world becomes thereby unreal.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+औरन शुक्ति में होने वाली रजत भ्रांति के कारण जगत की सारी रजत राशि ही मिथ्या है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2301,16 +2410,6 @@ A declaration that the appearance of mother o' pearl as silver is founded on err
 ज्ञान-स्वरूपस्यार्थाकारतयाऽवभासे भ्रमे सति अर्थाकारस्य तथात्वेन नावभासो न भ्रमो भवतीत्यर्थः ।
 
 तम् एव दृष्टान्तेनोपपादयति नहीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, if it be said that the false apprehension of the mother-of-pearl as silver is an illusion, it does not follow that all the collection of silver in the world becomes thereby unreal.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-औरन शुक्ति में होने वाली रजत भ्रांति के कारण जगत की सारी रजत राशि ही मिथ्या है।
 </details>
 </details>
 
@@ -2331,11 +2430,24 @@ Indeed, if it be said that the false apprehension of the mother-of-pearl as silv
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But if, on the ground of an insight into the oneness of Brahman and the world –  
 as expressed in texts where the two appear in co-ordination –  
 a text declares that it is an error to view Brahman, whose essential nature is knowledge, under the form of material things, this after all implies that the whole aggregate of things is false!--By no means, we rejoin. As our śástra distinctly teaches that the highest Brahman, i. e. Vishṇu, is free from all imperfections whatsoever, comprises within himself all auspicious qualities, and reveals his power in mighty manifestations, the view of the world's reality cannot possibly be erroneous. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the appearance of unity between the Brahman and the world due to the fact of their being grammatically equated (in the śāstras); and it may be urged that it is an illusion to apprehend, in consequence, the Brahman whose essential nature is Intelligence, in the form of things (other than Intelligence); and if it be held that when it is so urged, the whole collection of things in the world would acquire the character of falsity, (it is declared in reply that) that (opinion) is wrong; because, that Viṣhṇu who is the Highest Brahman, who is devoid of even the smallest taint of all such evil things as ignorance and the like, who is identified with all the auspicious qualities, and is the owner of great sovereignty, is taught in this śāstra, and it is thus impossible to have any illusory vision in relation to Him. Moreover, it will be presently established, that the declaration of unity (between the Brahman and the world) resulting from the fact of their being equated, does not admit of stultification and is not opposed to reason.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" रजत और ब्रह्म की सामानाधिकरण्य (विशेषण विशेष्य ) भाव परक ऐक्य प्रतीति होने से ब्रह्म के ज्ञानस्वरूप की जडजगदाकारता रूप प्रतीति भी भ्रांति ही है, इसीलिए सारे ही जागतिक पदार्थों का मिथ्यात्व है।" तुम्हारा यह कथन भी मिथ्या है, क्योंकिइस वेदान्त शास्त्र में अज्ञान आदि समस्त दोषों से रहित, कल्याणमय गुणोंवाले पर ब्रह्मविष्णु की महाभूति से प्रतिपन्न सारे जगत को बतलाया गया है, इसलिए उसमें मिथ्यात्व देखना संभव नहीं है (अर्थात् यह जगत महामाहिम विष्णु की शक्ति का विलासमात्र है ऐसे जगत की मिथ्या कैसे कह सकते हो ? ) सामानाधिकरण्य परक ऐक्य प्रतीति की बात भी असंगत है, यदि तुम कहो कि, नहीं अविरुद्ध है; तो हम इसका अभी सयुक्तिक उत्तर देंगे।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2380,16 +2492,6 @@ a text declares that it is an error to view Brahman, whose essential nature is k
 
 तस्माद्विहितो ऽर्थः परमार्थ एवेति न जगन्-मिथ्यात्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the appearance of unity between the Brahman and the world due to the fact of their being grammatically equated (in the śāstras); and it may be urged that it is an illusion to apprehend, in consequence, the Brahman whose essential nature is Intelligence, in the form of things (other than Intelligence); and if it be held that when it is so urged, the whole collection of things in the world would acquire the character of falsity, (it is declared in reply that) that (opinion) is wrong; because, that Viṣhṇu who is the Highest Brahman, who is devoid of even the smallest taint of all such evil things as ignorance and the like, who is identified with all the auspicious qualities, and is the owner of great sovereignty, is taught in this śāstra, and it is thus impossible to have any illusory vision in relation to Him. Moreover, it will be presently established, that the declaration of unity (between the Brahman and the world) resulting from the fact of their being equated, does not admit of stultification and is not opposed to reason.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" रजत और ब्रह्म की सामानाधिकरण्य (विशेषण विशेष्य ) भाव परक ऐक्य प्रतीति होने से ब्रह्म के ज्ञानस्वरूप की जडजगदाकारता रूप प्रतीति भी भ्रांति ही है, इसीलिए सारे ही जागतिक पदार्थों का मिथ्यात्व है।" तुम्हारा यह कथन भी मिथ्या है, क्योंकिइस वेदान्त शास्त्र में अज्ञान आदि समस्त दोषों से रहित, कल्याणमय गुणोंवाले पर ब्रह्मविष्णु की महाभूति से प्रतिपन्न सारे जगत को बतलाया गया है, इसलिए उसमें मिथ्यात्व देखना संभव नहीं है (अर्थात् यह जगत महामाहिम विष्णु की शक्ति का विलासमात्र है ऐसे जगत की मिथ्या कैसे कह सकते हो ? ) सामानाधिकरण्य परक ऐक्य प्रतीति की बात भी असंगत है, यदि तुम कहो कि, नहीं अविरुद्ध है; तो हम इसका अभी सयुक्तिक उत्तर देंगे।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2400,9 +2502,12 @@ There is the appearance of unity between the Brahman and the world due to the fa
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That information as to the oneness of two things by means of co-ordination does not allow of sublation (of either of the two), and is non-contradictory, we shall prove further on. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2438,9 +2543,22 @@ That information as to the oneness of two things by means of co-ordination does 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence also the śloka last referred to does not sublate the reality of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore this passage also [viz. V. P. I. 2. 6.] does not stultify the natural reality of external objects.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पर "ज्ञानस्वरूपं " आदि श्लोक प्रभु के जागतिक रूप का बाधक नहीं सिद्ध होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2476,16 +2594,6 @@ Hence also the śloka last referred to does not sublate the reality of the world
 
 अवसिते सतीत्यनेन ब्रह्म-मीमांसाश्रवणं कृतमित्य् उक्तम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore this passage also [viz. V. P. I. 2. 6.] does not stultify the natural reality of external objects.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पर "ज्ञानस्वरूपं " आदि श्लोक प्रभु के जागतिक रूप का बाधक नहीं सिद्ध होता।
-</details>
 </details>
 
 ## उपबृंहणम्
@@ -2514,9 +2622,24 @@ Therefore this passage also [viz. V. P. I. 2. 6.] does not stultify the natural 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'That from whence these beings are born, by which, when born, they live, into which they enter when they die, endeavour to know that; that is Brahman' (Taitt. Up. III, 1). From this scriptural text we ascertain that Brahman is the cause of the origination, and so on, of the world. After this we learn from a Purāṇa text ('He should make the Veda grow by means of Itihāsa and Purāṇa; the Veda fears that a man of little reading may do it harm') that the Veda should be made to grow by Itihāsa and Purāṇa.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Accordingly, from this scriptural passage, viz. "From whom all these beings are born, in whom, when born, they live, and whom they enter when they perish; do thou desire to know that well; that is the Brahman."-[Taitt. Up. III. 1. 1.], it may be concluded that the cause of the origin, &c., of the world is the Brahman,; but then we learn from the śāstraic commandment,-"The Veda should be amplified and supported by the Itihāsas and the Purāṇas (Note 104), because the Veda is afraid of him who has little learning that he would do it wrong."-[M. Bh. I. 1. 264.], that amplification and confirmation are necessarily to be effected with the help of the Itihāsas and the Purāṇas in relation to what is taught (here in the above scriptural passage).
+
+> **Note 104:** An Itihāsa like the Rāmāyaṇa or the Mahābhārata is a work purporting to deal with ancient history. Purāṇas are works which treat of the five topics, viz. primordial creation or evolution of matter, primordial creation of form-possessing conscious and unconscious bodies, genealogy of the gods &c., periods of time known as the Manvantaras, and the history of the dynasties of kings.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा - " जिससे ये सारे भूत उत्पन्न होते हैं, जिससे जीवित रहते हैं, तथा मृत्यु के समय जिसमें प्रविष्ट होते हैं, उन्हीं को जानो, वही ब्रह्म है" इस श्रुति से जगत के जन्मादि के कारण, परब्रह्म हैं, ऐसा निश्चित हो जाने पर - " इतिहास और पुराणों से वेद का उपबृंहण करना चाहिए अल्पज्ञपुरुष मेरे तत्त्व को क्षत विक्षत कर देगा, इससे वेद सदा भयभीत रहता है" इस वाक्य से ज्ञात होता है कि वेद के अर्थ का इतिहास और पुराण से उपबृंहण करना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2539,18 +2662,6 @@ Therefore this passage also [viz. V. P. I. 2. 6.] does not stultify the natural 
 
 अल्पाच्तरम् इति पुराण-शब्दस्य पूर्वनिपाते प्राप्ते, अभ्यर्हितं पूर्वं प्रयोक्तव्यम् इति पूर्वनिपातितस्येतिहासस्याभ्यर्हितत्व-प्रतीतेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Accordingly, from this scriptural passage, viz. "From whom all these beings are born, in whom, when born, they live, and whom they enter when they perish; do thou desire to know that well; that is the Brahman."-[Taitt. Up. III. 1. 1.], it may be concluded that the cause of the origin, &c., of the world is the Brahman,; but then we learn from the śāstraic commandment,-"The Veda should be amplified and supported by the Itihāsas and the Purāṇas (Note 104), because the Veda is afraid of him who has little learning that he would do it wrong."-[M. Bh. I. 1. 264.], that amplification and confirmation are necessarily to be effected with the help of the Itihāsas and the Purāṇas in relation to what is taught (here in the above scriptural passage).
-
-> **Note 104:** An Itihāsa like the Rāmāyaṇa or the Mahābhārata is a work purporting to deal with ancient history. Purāṇas are works which treat of the five topics, viz. primordial creation or evolution of matter, primordial creation of form-possessing conscious and unconscious bodies, genealogy of the gods &c., periods of time known as the Manvantaras, and the history of the dynasties of kings.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा - " जिससे ये सारे भूत उत्पन्न होते हैं, जिससे जीवित रहते हैं, तथा मृत्यु के समय जिसमें प्रविष्ट होते हैं, उन्हीं को जानो, वही ब्रह्म है" इस श्रुति से जगत के जन्मादि के कारण, परब्रह्म हैं, ऐसा निश्चित हो जाने पर - " इतिहास और पुराणों से वेद का उपबृंहण करना चाहिए अल्पज्ञपुरुष मेरे तत्त्व को क्षत विक्षत कर देगा, इससे वेद सदा भयभीत रहता है" इस वाक्य से ज्ञात होता है कि वेद के अर्थ का इतिहास और पुराण से उपबृंहण करना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2562,9 +2673,22 @@ Accordingly, from this scriptural passage, viz. "From whom all these beings are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By this 'making to grow' we have to understand the elucidation of the sense of the Vedic texts studied by means of other texts, promulgated by men who had mastered the entire Veda and its contents, and by the strength of their devotion had gained full intuition of Vedic truth. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To amplify and support is indeed to elucidate the meanings of the Vedic passages which are known to oneself by means of the sayings of those who know all the Vedas and their meanings, and who have, by the great power of their yoga, directly perceived the things constituting the truth of the Vedas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेद और वेदार्थ से अवगत, योग महिमा से, वेद तत्व को साक्षात्कार करने वाले महापुरुषों के वाक्यों से अपने ज्ञात वेदार्थ को सुस्पष्ट कर लेना ही उपबृंहण है। वेद के एकांश मात्र के अध्ययन से, अनेकानेक वेद शाखाओं से संबद्ध वेद वाक्यों का अर्थ निर्णय करना संभव नहीं है, इसलिए उक्त प्रकार का वेदोपबृंहण आवश्यक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2583,16 +2707,6 @@ By this 'making to grow' we have to understand the elucidation of the sense of t
 यथा वेदेन कर्तव्यतया विहितस्य सन्ध्योपासनादेः शरीर-शुद्धि-प्रकार-दन्तधावन-स्नानादि-विशेषैः सह निष्कर्षः,  
 एवम् उपनिषद्भागेऽप्यर्थनिष्कर्षः सम्पाद्यः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To amplify and support is indeed to elucidate the meanings of the Vedic passages which are known to oneself by means of the sayings of those who know all the Vedas and their meanings, and who have, by the great power of their yoga, directly perceived the things constituting the truth of the Vedas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेद और वेदार्थ से अवगत, योग महिमा से, वेद तत्व को साक्षात्कार करने वाले महापुरुषों के वाक्यों से अपने ज्ञात वेदार्थ को सुस्पष्ट कर लेना ही उपबृंहण है। वेद के एकांश मात्र के अध्ययन से, अनेकानेक वेद शाखाओं से संबद्ध वेद वाक्यों का अर्थ निर्णय करना संभव नहीं है, इसलिए उक्त प्रकार का वेदोपबृंहण आवश्यक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2605,9 +2719,17 @@ To amplify and support is indeed to elucidate the meanings of the Vedic passages
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such 'making to grow' must needs be undertaken, since the purport of the entire Veda with all its Śākhās cannot be fathomed by one who has studied a small part only, and since without knowing that purport we cannot arrive at any certitude.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Amplification and confirmation, indeed, have necessarily to be effected (in connection with the import of Vedic passages), because it is difficult to understand the meanings of all the passages found in all the recensions of the Vedas by knowing only a small part thereof, and it is in consequence impossible to attain certainty without that (amplification and confirmation).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2897,11 +3019,6 @@ Such 'making to grow' must needs be undertaken, since the purport of the entire 
 सामान्य-प्रश्न-पूर्व-प्रतिवचन-रूपत्वेन अनाग्रह-मूलत्वात्, अत एवेदृश-वैलक्षण्य-रहित-कारण-दोष-बाधक-प्रत्ययस्व-व्याहतिमत्-प्रबन्धान्तराणाम् एतद् विरोधे सति दौर्बल्यस्यावर्जनीयत्वाच् च श्रीमद्-वैष्णवम् इदं पुराणं प्रमाणतमम् ।  
 एतत् सर्वं हेतु-जातम् अभिप्रेत्य प्रधान-भूत-युक्तं कण्ठोकत्या प्रदर्शयन् तन्-मुखेन प्रबन्ध-वैलक्षण्यं वदन् प्रश्नम् अवतारयति - **तत्रेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Amplification and confirmation, indeed, have necessarily to be effected (in connection with the import of Vedic passages), because it is difficult to understand the meanings of all the passages found in all the recensions of the Vedas by knowing only a small part thereof, and it is in consequence impossible to attain certainty without that (amplification and confirmation).
-</details>
 </details>
 
 ## जगच् च सः
@@ -2928,9 +3045,22 @@ Amplification and confirmation, indeed, have necessarily to be effected (in conn
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vishṇu Purāṇa relates how Maitreya, wishing to have his knowledge of Vedic matters strengthened by the holy Parāsara, who through the favour of Pulastya and Vasishṭḥa had obtained an insight into the true nature of the highest divinity, began to question Parāśara, 'I am desirous to hear from thee how this world originated, and how it will again originate in future, and of what it consists, and whence proceed animate and inanimate things; how and into what it has been resolved, and into what it will in future be resolved?' &c. (Vi. Pu. I, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here (i.e. in the context wherein the passage-"(I bow to Him alone) who in reality is of the nature of Intelligence"-occurs), Maitreya:desires to get his own knowledge of the teachings of the Vedas amplified and supported at the hands of the reverend Parāśara, who was in possession of that knowledge of the reality of the Highest Divinity which he had obtained from Pulastya and Vasiṣhṭha as a boon bestowed upon him, and questioned (Parāśara) thus :-"Again I wish to hear from you, O thou, the knower of religion and duty, how this world came into existence, and what will become of it again. O thou, glorious one, what does the world consist of? O thou, reverend one, whence (came) all this moveable and immoveable creation; how and where was it hidden, and into what will it be absorbed ?" [V. P. I. 1. 4 & 5.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और वशिष्ठ के प्रदत्त वर के प्रभाव से परमात्मा के पारमा थिक तत्व के ज्ञाता भगवान पराशर से, अपने ज्ञात पदार्थ के उपबृंहण की इच्छा से मैत्रेय ने प्रश्न किया--"हे धर्मज्ञ ! यह जगत जैसे उत्पन्न होता है, भविष्य में जैसा रहता है, चराचरात्मक इस जगत का वह स्वरूप क्या है ? जिससे यह उत्पन्न होता है, जिसमें यह लीन होता है. वह रूप कौन सा है ? इस तत्व को आप से जानना चाहता हूँ।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3040,16 +3170,6 @@ The Vishṇu Purāṇa relates how Maitreya, wishing to have his knowledge of Ve
 वर्णाश्रमधर्मादि-प्रश्नेन तद् आराधन-स्वरूपं पृष्टम्;  
 प्रतिवचने फल-विशेषोक्ति-दर्शनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here (i.e. in the context wherein the passage-"(I bow to Him alone) who in reality is of the nature of Intelligence"-occurs), Maitreya:desires to get his own knowledge of the teachings of the Vedas amplified and supported at the hands of the reverend Parāśara, who was in possession of that knowledge of the reality of the Highest Divinity which he had obtained from Pulastya and Vasiṣhṭha as a boon bestowed upon him, and questioned (Parāśara) thus :-"Again I wish to hear from you, O thou, the knower of religion and duty, how this world came into existence, and what will become of it again. O thou, glorious one, what does the world consist of? O thou, reverend one, whence (came) all this moveable and immoveable creation; how and where was it hidden, and into what will it be absorbed ?" [V. P. I. 1. 4 & 5.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और वशिष्ठ के प्रदत्त वर के प्रभाव से परमात्मा के पारमा थिक तत्व के ज्ञाता भगवान पराशर से, अपने ज्ञात पदार्थ के उपबृंहण की इच्छा से मैत्रेय ने प्रश्न किया--"हे धर्मज्ञ ! यह जगत जैसे उत्पन्न होता है, भविष्य में जैसा रहता है, चराचरात्मक इस जगत का वह स्वरूप क्या है ? जिससे यह उत्पन्न होता है, जिसमें यह लीन होता है. वह रूप कौन सा है ? इस तत्व को आप से जानना चाहता हूँ।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3059,9 +3179,22 @@ Here (i.e. in the context wherein the passage-"(I bow to Him alone) who in reali
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The questions asked refer to the essential nature of Brahman, the different modes of the manifestation of its power, and the different results of propitiating it. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of these and other passages, the particular nature of the Brahman, the characteristics of the different kinds of His glory, the nature of worshipping Him, the particular results (of such worship) are all here questioned about.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ ब्रह्म का विशिष्ट स्वरूप, उनकी विभूति प्रकार भेद, तथा उनके आराधन स्वरूप, और उसके फल-विशेष को पूछा गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3085,16 +3218,6 @@ The questions asked refer to the essential nature of Brahman, the different mode
 
 सृष्टि-स्थिति-लय-कर्म-भूतं जगत् स्थित्य्-अर्थं किमात्मकं भवतीति प्रश्नार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of these and other passages, the particular nature of the Brahman, the characteristics of the different kinds of His glory, the nature of worshipping Him, the particular results (of such worship) are all here questioned about.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ ब्रह्म का विशिष्ट स्वरूप, उनकी विभूति प्रकार भेद, तथा उनके आराधन स्वरूप, और उसके फल-विशेष को पूछा गया है।
-</details>
 </details>
 
 ### यन्मयम्?
@@ -3113,9 +3236,24 @@ By means of these and other passages, the particular nature of the Brahman, the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Among the questions belonging to the first category, the question 'whence proceed animate and inanimate things?' relates to the efficient and the material cause of the world, and hence the clause 'of what the world consists' is to be taken as implying a question as to what constitutes the Self of this world, which is the object of creation, sustentation, and dissolution. The reply to this question is given in the words 'and the world is He.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the question regarding the particular nature of the Brahman, the efficient and material causes (of the world) are enquired about in the query- "Whence (came) all this moveable and immoveable (creation)?"; (therefore), in the query-" What does it consist of"-it is asked of what nature that world is which is the object of creation, preservation, and destruction; and the reply to this is-"And the world is that (Brahman)." [V. P. I. 1. 31.]. This sameness (of the world with the Brahman) is due to the invariable association (of the world with the Brahman) on account of His constituting the Self (thereof) as its internal ruler; but is not due to the oneness in substance between the subject and the predicate (in the proposition "And the world is that Brahman)"; because the equation (between the world and the Brahman) in the passage" And the world is that (Brahman)"-forms the reply to the question "What does it (i.e. the world) consist of?" The affix mayaṭ in yanmayam (i.e. what does it consist of) (Note 105) does not denote modification; otherwise, this separate question would (relate to what has already been asked and thus) be purposeless.
+
+> **Note 105:** That part of the śloka which contains the affix mayaṭ is as follows: -Yanmayaṁ hi jagad brahman yataśchaitach charācharam.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के स्वरूप विषयक प्रश्न में "जिससे यह चराचर उत्पन्न होता है" ऐसी निमित्त और उपादान कारण विषयक जिज्ञासा की गई है, तथा " तन्मयः " पद से सृष्टि, स्थिति और लय के कर्मभूत इस जगत् के स्वरूप की जिज्ञासा की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3126,18 +3264,6 @@ Among the questions belonging to the first category, the question 'whence procee
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ततः किमित्यत्राह तस्य चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the question regarding the particular nature of the Brahman, the efficient and material causes (of the world) are enquired about in the query- "Whence (came) all this moveable and immoveable (creation)?"; (therefore), in the query-" What does it consist of"-it is asked of what nature that world is which is the object of creation, preservation, and destruction; and the reply to this is-"And the world is that (Brahman)." [V. P. I. 1. 31.]. This sameness (of the world with the Brahman) is due to the invariable association (of the world with the Brahman) on account of His constituting the Self (thereof) as its internal ruler; but is not due to the oneness in substance between the subject and the predicate (in the proposition "And the world is that Brahman)"; because the equation (between the world and the Brahman) in the passage" And the world is that (Brahman)"-forms the reply to the question "What does it (i.e. the world) consist of?" The affix mayaṭ in yanmayam (i.e. what does it consist of) (Note 105) does not denote modification; otherwise, this separate question would (relate to what has already been asked and thus) be purposeless.
-
-> **Note 105:** That part of the śloka which contains the affix mayaṭ is as follows: -Yanmayaṁ hi jagad brahman yataśchaitach charācharam.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म के स्वरूप विषयक प्रश्न में "जिससे यह चराचर उत्पन्न होता है" ऐसी निमित्त और उपादान कारण विषयक जिज्ञासा की गई है, तथा " तन्मयः " पद से सृष्टि, स्थिति और लय के कर्मभूत इस जगत् के स्वरूप की जिज्ञासा की गई है।
 </details>
 </details>
 
@@ -3152,9 +3278,12 @@ In the question regarding the particular nature of the Brahman, the efficient an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Now the identity expressed by this clause is founded thereon that he (i.e. Brahman or Vishṇu) pervades the world as its Self in the character of its inward Ruler; and is not founded on unity of substance of the pervading principle and the world pervaded. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3190,9 +3319,12 @@ Now the identity expressed by this clause is founded thereon that he (i.e. Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The phrase 'consists of' (-maya) does not refer to an effect (so that the question asked would be as to the causal substance of which this world is an effect), for a separate question on this point would be needless. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3227,9 +3359,21 @@ The phrase 'consists of' (-maya) does not refer to an effect (so that the questi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor does the – maya express, as it sometimes does-e.g. in the case of praṇa-maya [^fn_15], the own sense of the word to which it is attached; for in that case the form of the reply 'and the world is He' (which implies a distinction between the world and Vishṇu) would be inappropriate; the reply would in that case rather be 'Vishṇu only.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Nor is it used in the sense of importing that very thing itself which is denoted by the word to which it is affixed, as in the case of the word prāṇa-maya (Note 106), because the reply" And the world is that (Brahman)"--would be inappropriate (in such a case). Indeed, in such a case, the reply should have been "(And the world is) Viṣhṇu Himself." (Note 107) Hence that (affix mayaṭ) imports only the abundance (of that thing which is denoted by the word to which it is attached).
+
+> **Note 106:** Here i.e. in the word pranamaya, the affix mayaṭ gives to that word the power of importing that very thing which is denoted by the word prāṇa itself; cf. Prāṇamayam ātmānam upasaṅkramya. Taitt. Up. III. 10. 5.
+
+> **Note 107:** The equation between the Brahman and the world, contained in the answer" And the world is that Brahman"-posits two different entities, and it would become an identity if the affix mayaṭ were to have no significance. When it is possible to make the affix mayaṭ significant, that interpretation in which it loses all significance, as it would do if the above supposition were right, is. not held to be correct according to the accepted rules of interpretation in Vedāntic literature.
+</details>
 </details>
 
 <details><summary>Thibaut - Notes</summary>
@@ -3252,15 +3396,6 @@ Nor does the – maya express, as it sometimes does-e.g. in the case of praṇa-
 श्रुतार्थ-स्वीकारेणाश्रुत-कल्पनं ह्युचितम्;  
 न तु श्रुत-परित्यागः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Nor is it used in the sense of importing that very thing itself which is denoted by the word to which it is affixed, as in the case of the word prāṇa-maya (Note 106), because the reply" And the world is that (Brahman)"--would be inappropriate (in such a case). Indeed, in such a case, the reply should have been "(And the world is) Viṣhṇu Himself." (Note 107) Hence that (affix mayaṭ) imports only the abundance (of that thing which is denoted by the word to which it is attached).
-
-> **Note 106:** Here i.e. in the word pranamaya, the affix mayaṭ gives to that word the power of importing that very thing which is denoted by the word prāṇa itself; cf. Prāṇamayam ātmānam upasaṅkramya. Taitt. Up. III. 10. 5.
-
-> **Note 107:** The equation between the Brahman and the world, contained in the answer" And the world is that Brahman"-posits two different entities, and it would become an identity if the affix mayaṭ were to have no significance. When it is possible to make the affix mayaṭ significant, that interpretation in which it loses all significance, as it would do if the above supposition were right, is. not held to be correct according to the accepted rules of interpretation in Vedāntic literature.
-</details>
 </details>
 
 #### प्राचुर्यार्थे मयट्
@@ -3278,9 +3413,22 @@ Nor is it used in the sense of importing that very thing itself which is denoted
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What 'maya' actually denotes here is abundance, prevailingness, in agreement with Pāṇini, V, 4, 21, and the meaning is that Brahman prevails in the world in so far as the entire world constitutes its body. The co-ordination of the two words 'the world' and 'He' thus rests on that relation between the two, owing to which the world is the body of Brahman, and Brahman the Self of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+(Here) the affix mayaṭ is (used) in accordance with the rule which says "The affix mayaṭ is (to be employed) wherever an abundance of a thing has to be expressed." [Pāṇini. V. 4. 21.]. Certainly, the whole world being the body of that (Brahman) is abundantly full of Him. Therefore it is settled that the equation in the statement-"And the world is that (Brahman)"-made in reply to the question "What does it consist of?"-results from there being, between the world and the Brahman, the same relation as there is between the body and the soul.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जगच्च सः" पद से उक्त जगत् संबंधी प्रश्न का उत्तर दिया गया है। जगत् की जो ब्रह्म से तादात्म्य उक्ति हैं, वह अन्तर्यामी रूप से आत्मा में ब्रह्म की व्याप्ति-परक है। व्याप्य व्यापक वस्तु की एकतापरक नहीं है। " यन्मयं" प्रश्न का उत्तर "जगच्च सः " सामानाधिकरण्य ( विशेषण विशेष्य ) भाव संबंधी है। "यन्मयं" पद में प्रयुक्त मयट् प्रत्यय विकारात्मक नहीं है। यदि ऐसा होता तो पृथक प्रश्न करना ही व्यर्थ होता। और न " प्राणमय" आदि की तरह, मयट् स्वार्थिक ही है। स्वाथिक होता तो " जगच्च सः" उत्तर व्यर्थ हो जाता। स्वार्थिक मयट् में तो " यह जगत् विष्णु ही है" ऐसा उत्तर होता। इसलिए "तत्प्रकृतवचनेमयट् " सूत्र के अनुसार प्राचुर्यार्थक मयट् ही समीचीन प्रतीत होता है। सारा जगत् उसका शरीर है, इसलिए प्राचुर्य्य अर्थ ही संगत है। इस प्रकार " यन्मयं" इस प्रश्न का उत्तर "जगच्च सः " सामानाधिकरण्यपरक है जो कि जगत् और ब्रह्म के शरीरात्मभाव का द्योतक है, ऐसा निश्चित होता है। ऐसा अर्थ न मानकर, शास्त्र को निर्विशेष वस्तु-प्रतिपादन-परक मानेंगे तो, उक्त सारे ही प्रश्नोत्तर असंगत हो जाएंगे तथा उक्त विवरण प्रस्तुत करने वाला सारा शास्त्र असंगत हो जाएगा। ऐसा मानने से यह प्रश्न भी उठ खड़ा होगा कि इस जगत् को जिसे भ्रांतपरिकल्पित मिथ्या कहते हो, उसका अधिष्ठान कौन है ? यदि उसके उत्तर में कहों कि निर्विशेष ज्ञान की वस्तु ही अधिष्ठान है, तो फिर सामानाधिकरण्य द्वारा जगत् और ब्रह्म की एकद्रव्यता, सत्य संकल्प आदि गुणैकतानता, समस्त हेयप्रत्यनीकता आदि का बाध हो जाएगा, तथा ब्रह्म, समस्त अशुभों का आस्पद हो जाएगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3309,16 +3457,6 @@ What 'maya' actually denotes here is abundance, prevailingness, in agreement wit
 
 अतः स्वार्थिकत्व-विकारार्थत्वयोर् अनुपपन्नत्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-(Here) the affix mayaṭ is (used) in accordance with the rule which says "The affix mayaṭ is (to be employed) wherever an abundance of a thing has to be expressed." [Pāṇini. V. 4. 21.]. Certainly, the whole world being the body of that (Brahman) is abundantly full of Him. Therefore it is settled that the equation in the statement-"And the world is that (Brahman)"-made in reply to the question "What does it consist of?"-results from there being, between the world and the Brahman, the same relation as there is between the body and the soul.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जगच्च सः" पद से उक्त जगत् संबंधी प्रश्न का उत्तर दिया गया है। जगत् की जो ब्रह्म से तादात्म्य उक्ति हैं, वह अन्तर्यामी रूप से आत्मा में ब्रह्म की व्याप्ति-परक है। व्याप्य व्यापक वस्तु की एकतापरक नहीं है। " यन्मयं" प्रश्न का उत्तर "जगच्च सः " सामानाधिकरण्य ( विशेषण विशेष्य ) भाव संबंधी है। "यन्मयं" पद में प्रयुक्त मयट् प्रत्यय विकारात्मक नहीं है। यदि ऐसा होता तो पृथक प्रश्न करना ही व्यर्थ होता। और न " प्राणमय" आदि की तरह, मयट् स्वार्थिक ही है। स्वाथिक होता तो " जगच्च सः" उत्तर व्यर्थ हो जाता। स्वार्थिक मयट् में तो " यह जगत् विष्णु ही है" ऐसा उत्तर होता। इसलिए "तत्प्रकृतवचनेमयट् " सूत्र के अनुसार प्राचुर्यार्थक मयट् ही समीचीन प्रतीत होता है। सारा जगत् उसका शरीर है, इसलिए प्राचुर्य्य अर्थ ही संगत है। इस प्रकार " यन्मयं" इस प्रश्न का उत्तर "जगच्च सः " सामानाधिकरण्यपरक है जो कि जगत् और ब्रह्म के शरीरात्मभाव का द्योतक है, ऐसा निश्चित होता है। ऐसा अर्थ न मानकर, शास्त्र को निर्विशेष वस्तु-प्रतिपादन-परक मानेंगे तो, उक्त सारे ही प्रश्नोत्तर असंगत हो जाएंगे तथा उक्त विवरण प्रस्तुत करने वाला सारा शास्त्र असंगत हो जाएगा। ऐसा मानने से यह प्रश्न भी उठ खड़ा होगा कि इस जगत् को जिसे भ्रांतपरिकल्पित मिथ्या कहते हो, उसका अधिष्ठान कौन है ? यदि उसके उत्तर में कहों कि निर्विशेष ज्ञान की वस्तु ही अधिष्ठान है, तो फिर सामानाधिकरण्य द्वारा जगत् और ब्रह्म की एकद्रव्यता, सत्य संकल्प आदि गुणैकतानता, समस्त हेयप्रत्यनीकता आदि का बाध हो जाएगा, तथा ब्रह्म, समस्त अशुभों का आस्पद हो जाएगा।
-</details>
 </details>
 
 ### न निर्विशेषं वस्तु
@@ -3331,9 +3469,17 @@ What 'maya' actually denotes here is abundance, prevailingness, in agreement wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, on the other hand, we maintained that the śāstra aims only at inculcating the doctrine of one substance free from all difference, there would be no sense in all those questions and answers, and no sense in an entire śāstra devoted to the explanation of that one thing. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, all these questions and answers would not be appropriate in the śāstra which is admitted to be devoted to the establishment of that thing which is devoid of all attributes; and the śāstra which is intended to be an explanation of that thing would also be thus inappropriate.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3379,11 +3525,6 @@ If, on the other hand, we maintained that the śāstra aims only at inculcating 
 
 स्वोक्तार्थ-परत्वानभ्युपगमे दूषणम् आह अन्यथेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, all these questions and answers would not be appropriate in the śāstra which is admitted to be devoted to the establishment of that thing which is devoid of all attributes; and the śāstra which is intended to be an explanation of that thing would also be thus inappropriate.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3398,9 +3539,12 @@ Otherwise, all these questions and answers would not be appropriate in the śās
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In that case there would be room for one question only, viz. 'what is the substrate of the erroneous imagination of a world?' and for one answer to this question, viz. 'pure consciousness devoid of all distinction!'--
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3424,9 +3568,17 @@ In that case there would be room for one question only, viz. 'what is the substr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And if the co-ordination expressed in the clause 'and the world is he' was meant to set forth the absolute oneness of the world and Brahman, then it could not be held that Brahman possesses all kinds of auspicious qualities, and is opposed to all evil; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in such a case, to the one question of the form "What is the basis of the illusion of the world ?"-there would be only one answer in this form, viz. "Pure intelligence that is devoid of all attributes." If the equation (contained in the statement-"And the world is that Brahman") denote the unity of substance between the world and the Brahman, then the fact of His being the sole seat of myriads of auspicious qualities such as the quality of willing the truth, &c., as well as the fact of His being the opposite of all that is evil, would be stultified,and the Brahman would also become the seat of all evil.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3449,11 +3601,6 @@ And if the co-ordination expressed in the clause 'and the world is he' was meant
 
 यद् वा उभय-लिङ्गकत्व-हानिर्-विपरीताकार-प्राप्तिश् चेत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in such a case, to the one question of the form "What is the basis of the illusion of the world ?"-there would be only one answer in this form, viz. "Pure intelligence that is devoid of all attributes." If the equation (contained in the statement-"And the world is that Brahman") denote the unity of substance between the world and the Brahman, then the fact of His being the sole seat of myriads of auspicious qualities such as the quality of willing the truth, &c., as well as the fact of His being the opposite of all that is evil, would be stultified,and the Brahman would also become the seat of all evil.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3463,9 +3610,12 @@ Indeed, in such a case, to the one question of the form "What is the basis of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Brahman would rather become the abode of all that is impure. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3483,9 +3633,17 @@ Brahman would rather become the abode of all that is impure.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 All this confirms the conclusion that the co-ordination expressed in that clause is to be understood as directly teaching the relation between a Self and its body.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It will be established later on that the fact of (the Brahman and the world) being equated denotes primarily the same relation (between them) as there is between the soul and the body.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3574,11 +3732,6 @@ All this confirms the conclusion that the co-ordination expressed in that clause
 नित्यं तत्-सम्बन्ध-विरहादविकारः ।  
 अतो विकारवती प्रकृतिरविकार-पदेन व्यावर्त्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It will be established later on that the fact of (the Brahman and the world) being equated denotes primarily the same relation (between them) as there is between the soul and the body.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3602,9 +3755,24 @@ It will be established later on that the fact of (the Brahman and the world) bei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The śloka, 'From Vishṇu the world has sprung: in him he exists: he is the cause of the subsistence and dissolution of this world: and the world is he' (Vi. Pu. I, 1, 35), states succinctly what a subsequent passage – beginning with 'the highest of the high' (Vi. Pu. I, 2, 10)--sets forth in detail. Now there the śloka,'to the unchangeable one' (I, 2, 1), renders homage to the holy Vishṇu, who is the highest Brahman in so far as abiding within his own nature, and then the text proceeds to glorify him in his threefold form as Hiraṇyagarbha, Hari, and Śankara, as Pradhāna, Time, and as the totality of embodied souls in their combined and distributed form.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence, by means of the passages commencing with " (The Supreme Self) is high among those that are high and is the Highest", &c., [V. P. I. 2. 10.], (Parāśara) proceeds to explain in extenso the idea briefly conveyed in the stanza-"The world came into existence from the will of Viṣhṇu, and it is altogether existent therein. He is the cause of the preservation and destruction of this world, and the world is Himself." [V. P. I. 1. 31.]; and with that object in view, he first bows to the Divine Lord Viṣhṇu,who is in His own natural form and is the Highest Brahman, by repeating the stanza commencing with- "(I bow) to the Immutable........." [V. P. I. 2. 1.]; (Note 108) and then again he bows to the same (Viṣhṇu) who is existent in the form of the trinity made up of Brahmā (the creator), of His own incarnation (as Viṣhṇu), and of Śiva, and (is also existent in the form of) prakṛiti (or nature), Time, kṣhetrajña (or the individual self), the aggregate creation and the individual created beings.
+
+> **Note 108:** The whole of this stanza is as follows:-"(I bow) to the Immutable Viṣhṇu who is eternally pure and forms the Highest Self, who has a uniformly homogeneous nature and is the conqueror' or, in other words, the possessor of all."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस जगत् का और परमात्मा का आत्मशरीरभाव है, ऐसा ही, सामानाधिकरण्य से मुख्य तात्पर्य निकलता है, जैसा कि - "यह जगत् विष्णु से ही उत्पन्न होता है, वे ही स्थिति और संयम के कर्त्ता हैं, इस लिए वे ही जगत् स्वरूप हैं।" इस श्लोक में संक्षेपरूप से जो अर्थ है, उसे ही " परंपराणाम्" आदिश्लोक में विस्तृत रूप से कहने के अभिप्राय से, स्वरूपावस्थित परब्रह्मस्वरूप भगवान को "अधिकाराय" इत्यादि श्लोक में प्रणाम करके पुनः हिरण्यगर्भ शंकर, विष्णु, आदि त्रिमूर्तियों, प्रधान (प्रकृति) काल, क्षेत्रश (जीव) आदि समष्टि रूप से अवस्थित उन्हीं को प्रणाम करते है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3625,18 +3793,6 @@ The śloka, 'From Vishṇu the world has sprung: in him he exists: he is the cau
 यथा महोदार इत्य् अत्र महच्छब्द औदार्यं विशिंषन्नेव दातुर् विशेषणम्, तद्वत् ।  
 अतो मुक्तव्या वृत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence, by means of the passages commencing with " (The Supreme Self) is high among those that are high and is the Highest", &c., [V. P. I. 2. 10.], (Parāśara) proceeds to explain in extenso the idea briefly conveyed in the stanza-"The world came into existence from the will of Viṣhṇu, and it is altogether existent therein. He is the cause of the preservation and destruction of this world, and the world is Himself." [V. P. I. 1. 31.]; and with that object in view, he first bows to the Divine Lord Viṣhṇu,who is in His own natural form and is the Highest Brahman, by repeating the stanza commencing with- "(I bow) to the Immutable........." [V. P. I. 2. 1.]; (Note 108) and then again he bows to the same (Viṣhṇu) who is existent in the form of the trinity made up of Brahmā (the creator), of His own incarnation (as Viṣhṇu), and of Śiva, and (is also existent in the form of) prakṛiti (or nature), Time, kṣhetrajña (or the individual self), the aggregate creation and the individual created beings.
-
-> **Note 108:** The whole of this stanza is as follows:-"(I bow) to the Immutable Viṣhṇu who is eternally pure and forms the Highest Self, who has a uniformly homogeneous nature and is the conqueror' or, in other words, the possessor of all."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस जगत् का और परमात्मा का आत्मशरीरभाव है, ऐसा ही, सामानाधिकरण्य से मुख्य तात्पर्य निकलता है, जैसा कि - "यह जगत् विष्णु से ही उत्पन्न होता है, वे ही स्थिति और संयम के कर्त्ता हैं, इस लिए वे ही जगत् स्वरूप हैं।" इस श्लोक में संक्षेपरूप से जो अर्थ है, उसे ही " परंपराणाम्" आदिश्लोक में विस्तृत रूप से कहने के अभिप्राय से, स्वरूपावस्थित परब्रह्मस्वरूप भगवान को "अधिकाराय" इत्यादि श्लोक में प्रणाम करके पुनः हिरण्यगर्भ शंकर, विष्णु, आदि त्रिमूर्तियों, प्रधान (प्रकृति) काल, क्षेत्रश (जीव) आदि समष्टि रूप से अवस्थित उन्हीं को प्रणाम करते है।
-</details>
 </details>
 
 ## विष्णु-पुराणे निर्गुणत्वम्
@@ -3651,9 +3807,22 @@ Hence, by means of the passages commencing with " (The Supreme Self) is high amo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here the śloka, 'Him whose essential nature is knowledge' (I, 2, 6), describes the aspect of the highest Self in so far as abiding in the state of discrete embodied souls; the passage cannot therefore be understood as referring to a substance free from all difference.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In that context, this stanza, which begins with "(I bow to) Him (alone) who is in reality of the nature of intelligence," speaks of the nature of that Highest Self which is in the form of the individual entities known as kshetrajñas. Therefore, here (i.e. in this stanza), the thing which is destitute of attributes is not taught.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+फिर "ज्ञानस्वरूपम्' इस श्लोक में व्यष्टि जीवात्मा के रूप से अवस्थित परमात्मा के स्वभाव का निरूपण किया गया है। इससे यहाँ निर्विशेष वस्तु की प्रतीति नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3809,16 +3978,6 @@ Here the śloka, 'Him whose essential nature is knowledge' (I, 2, 6), describes 
 
 न घटत इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In that context, this stanza, which begins with "(I bow to) Him (alone) who is in reality of the nature of intelligence," speaks of the nature of that Highest Self which is in the form of the individual entities known as kshetrajñas. Therefore, here (i.e. in this stanza), the thing which is destitute of attributes is not taught.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-फिर "ज्ञानस्वरूपम्' इस श्लोक में व्यष्टि जीवात्मा के रूप से अवस्थित परमात्मा के स्वभाव का निरूपण किया गया है। इससे यहाँ निर्विशेष वस्तु की प्रतीति नहीं होती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3844,11 +4003,26 @@ In that context, this stanza, which begins with "(I bow to) Him (alone) who is i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the śāstra aimed at teaching that the erroneous conception of a manifold world has for its substrate a Brahman consisting of non-differenced intelligence, there would be room neither for the objection raised in I, 3, I ('How can we attribute agency creative and otherwise to Brahman which is without qualities, unlimited, pure, stainless?') nor for the refutation of that objection, 
 
 > 'Because the powers of all things are the objects of (true) knowledge excluding all (bad) reasoning, therefore there belong to Brahman also such essential powers as the power of creating, preserving, and so on, the world; just as heat essentially belongs to fire [fn_16].' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If the śāstras relate to the establishment of that illusion which is based upon the Brahman, whose nature is (pure and simple) intelligence devoid of attributes, then the objection-"How is it possible for the Brahman who is without qualities, who is unknowable, pure and devoid of evil by nature, to be the agent in the acts of creation, &c., (Note 109) (of the world)?"-[V. P. I. 3. 1.]-would be inappropriate here; and similarly its invalidation as given in the following passage, would also be (inappropriate) "O thou, the best of ascetics, there are, in all things, powers which cannot be brought within the sphere of thinkable (or explicable) knowledge, and for that very same reason, those acts of creation, &c., constitute the inherent (inexplicable) powers of the Brahman, as heat (constitutes the inherent power) of fire." [V. P. I. 3. 2 & 3]. Indeed, if that be the case (i.e. if the śāstra relate to the establishment of illusion as aforesaid), then the (above mentioned) objection (in regard to the śāstra declaring the thing that is devoid of attributes), and its refutation would (severally) run thus: (i).
+
+> **Note 109:** The et cetera here implies preservation and destruction in relation to the world.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि शास्त्र को निर्विशेष ज्ञानस्वरूप ब्रह्माधिष्ठान प्रतिपादन परक मानते हैं तो -- "निर्गुण, निरवच्छिन्न (असीम ) विशुद्ध और विमल ब्रह्म को सृष्टि संहार कर्ता कैसे स्वीकारा जा सकता है"- ऐसी आपत्ति तथा - जैसे तेजीय वस्तुओं में श्रेष्ठ अग्नि की उष्णता स्वाभाविक होती है, वैसे ही ब्रह्म की सृष्टि संहार आदि अचिन्त्य शक्तियाँ भी बुद्धि अगोचर हैं। ऐसा परिहार संगत न होगा।
+</details>
 </details>
 
 <details><summary>Thibaut - Notes</summary>
@@ -3873,18 +4047,6 @@ If the śāstra aimed at teaching that the erroneous conception of a manifold wo
 
 तर्हि कथं चोद्य-परिहारौ स्याताम् इत्य् अत्राह तथा हि सतीति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If the śāstras relate to the establishment of that illusion which is based upon the Brahman, whose nature is (pure and simple) intelligence devoid of attributes, then the objection-"How is it possible for the Brahman who is without qualities, who is unknowable, pure and devoid of evil by nature, to be the agent in the acts of creation, &c., (Note 109) (of the world)?"-[V. P. I. 3. 1.]-would be inappropriate here; and similarly its invalidation as given in the following passage, would also be (inappropriate) "O thou, the best of ascetics, there are, in all things, powers which cannot be brought within the sphere of thinkable (or explicable) knowledge, and for that very same reason, those acts of creation, &c., constitute the inherent (inexplicable) powers of the Brahman, as heat (constitutes the inherent power) of fire." [V. P. I. 3. 2 & 3]. Indeed, if that be the case (i.e. if the śāstra relate to the establishment of illusion as aforesaid), then the (above mentioned) objection (in regard to the śāstra declaring the thing that is devoid of attributes), and its refutation would (severally) run thus: (i).
-
-> **Note 109:** The et cetera here implies preservation and destruction in relation to the world.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि शास्त्र को निर्विशेष ज्ञानस्वरूप ब्रह्माधिष्ठान प्रतिपादन परक मानते हैं तो -- "निर्गुण, निरवच्छिन्न (असीम ) विशुद्ध और विमल ब्रह्म को सृष्टि संहार कर्ता कैसे स्वीकारा जा सकता है"- ऐसी आपत्ति तथा - जैसे तेजीय वस्तुओं में श्रेष्ठ अग्नि की उष्णता स्वाभाविक होती है, वैसे ही ब्रह्म की सृष्टि संहार आदि अचिन्त्य शक्तियाँ भी बुद्धि अगोचर हैं। ऐसा परिहार संगत न होगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3901,9 +4063,22 @@ If the śāstras relate to the establishment of that illusion which is based upo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In that case the objection would rather be made in the following form: 'How can Brahman, which is without qualities, be the agent in the creation, preservation, and so on, of the world?' and the answer would be, 'Creation by Brahman is not something real, but something erroneously imagined.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How is it that the Brahman which is devoid of qualities becomes the agent in the acts of creation, &c? (ii). The creation proceeding from the Brahman is not real, but is manufactured by illusion.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसी विषम आपत्ति और परिहार की स्थिति में स्वाभाविक प्रश्न होता है कि फिर-निर्गुण ब्रह्म की सर्गादिकर्तृता कैसी है ? ब्रह्म की वास्तविक सृष्टि नहीं है अपितु भ्रांति परिकल्पित है। ऐसी आपत्ति और ऐसा परिहार संगत हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3921,16 +4096,6 @@ In that case the objection would rather be made in the following form: 'How can 
 
 इति परिहारो वक्तव्य इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How is it that the Brahman which is devoid of qualities becomes the agent in the acts of creation, &c? (ii). The creation proceeding from the Brahman is not real, but is manufactured by illusion.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसी विषम आपत्ति और परिहार की स्थिति में स्वाभाविक प्रश्न होता है कि फिर-निर्गुण ब्रह्म की सर्गादिकर्तृता कैसी है ? ब्रह्म की वास्तविक सृष्टि नहीं है अपितु भ्रांति परिकल्पित है। ऐसी आपत्ति और ऐसा परिहार संगत हो जाता है।
-</details>
 </details>
 
 ### निर्गुणतायां शक्तिमत्ता
@@ -3946,9 +4111,17 @@ How is it that the Brahman which is devoid of qualities becomes the agent in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The purport of the objection as it stands in the text is as follows: 'We observe that action creative and otherwise belongs to beings endowed with qualities such as goodness, and so on, not perfect, and subject to the influence of karman; how then can agency creative, and so on, be attributed to Brahman which is devoid of qualities, perfect, not under the influence of karman, and incapable of any connexion with action?' 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उत्पत्ति आदि कार्य, सत्व रज, तम आदि गुण युक्त अपूर्ण कर्मवश्य ( कर्मलब्ध सुख दुःख अधीन ) वस्तु का ही देखा जाता है, फिर सत्वादिगुण रहित, कर्मबंधन-रहित, परिपूर्ण ब्रह्म सर्गादि का कर्त्ता कैसे हो सकता है ?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3983,11 +4156,6 @@ The purport of the objection as it stands in the text is as follows: 'We observe
 अतो विसजातीयधर्मिणो विसजातीय-धर्मवत्त्वं युक्तम्;  
 आग्नित्वे सत्य् अपि वैद्युतार्ग्नेर्जल-निर्वाप्यत्वाभाववत् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उत्पत्ति आदि कार्य, सत्व रज, तम आदि गुण युक्त अपूर्ण कर्मवश्य ( कर्मलब्ध सुख दुःख अधीन ) वस्तु का ही देखा जाता है, फिर सत्वादिगुण रहित, कर्मबंधन-रहित, परिपूर्ण ब्रह्म सर्गादि का कर्त्ता कैसे हो सकता है ?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4001,9 +4169,24 @@ The purport of the objection as it stands in the text is as follows: 'We observe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the reply is, 'There is nothing unreasonable in holding that Brahman as being of the nature described above, and different in kind from all things perceived, should possess manifold powers; just as fire, which is different in kind from water and all other material substances, possesses the quality of heat and other qualities.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But the objection really is to this effect-"The work of creation, &c., is seen in association with those who possess the qualities of sattva, (Note 110) &c., who are imperfect, and are bound by karma; and so, how is it possible for Him who is devoid of the qualities of sattva, &c., who is perfect, who is not bound by karma, and who cannot have any association with karma, (how is it possible for such a Person)—to be the agent in the acts of creation, &c? And the answer to this objection also is really to this effect "The union of all powers in the Brahman, who is distinct from all perceivable things and is altogether of the aforesaid nature, is not incompatible with reason, in the same way in which the association of the power of heat, &c., with fire, &c., which are distinct from water, &c., (is not incompatible with reason).
+
+> **Note 110:** These are: Sattva, goodness, Rajas, passion, and Tamas, darkness.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस शंका का परिहार किया जाता है कि जल आदि पदार्थों से भिन्न अग्नि की जैसे स्वाभाविक उष्णता होती है वैसे ही समस्त जगत् से विलक्षण, निर्गुण आदि स्वभाव संपन्न ब्रह्म का भी सर्वशक्ति संबंध विरुद्ध नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4029,18 +4212,6 @@ And the reply is, 'There is nothing unreasonable in holding that Brahman as bein
 अथ चतुःश्लोकीं व्याचष्टे परमार्थ इति कृत्स्नस्य ब्रह्म-पर्यन्तत्वेन तच्छरीरत्वात् कृत्स्नशीररं ब्रह्मैव परमार्थः;  
 अतत्पर्यन्तो मिथ्येत्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But the objection really is to this effect-"The work of creation, &c., is seen in association with those who possess the qualities of sattva, (Note 110) &c., who are imperfect, and are bound by karma; and so, how is it possible for Him who is devoid of the qualities of sattva, &c., who is perfect, who is not bound by karma, and who cannot have any association with karma, (how is it possible for such a Person)—to be the agent in the acts of creation, &c? And the answer to this objection also is really to this effect "The union of all powers in the Brahman, who is distinct from all perceivable things and is altogether of the aforesaid nature, is not incompatible with reason, in the same way in which the association of the power of heat, &c., with fire, &c., which are distinct from water, &c., (is not incompatible with reason).
-
-> **Note 110:** These are: Sattva, goodness, Rajas, passion, and Tamas, darkness.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस शंका का परिहार किया जाता है कि जल आदि पदार्थों से भिन्न अग्नि की जैसे स्वाभाविक उष्णता होती है वैसे ही समस्त जगत् से विलक्षण, निर्गुण आदि स्वभाव संपन्न ब्रह्म का भी सर्वशक्ति संबंध विरुद्ध नहीं है।
-</details>
 </details>
 
 ## परमार्थस् त्वम् एवैकः
@@ -4057,11 +4228,7 @@ But the objection really is to this effect-"The work of creation, &c., is seen i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>विश्वास-टिप्पनी</summary>
-
-अथवा, "सर्व-धारकत्वात् अर्थेषु परमस् त्वम् ईश्वर" इत्य् अर्थे गृहीते ऽपि,  
-न ह्य् अर्थान्तर-मिथ्यात्वं किमप्य् उक्तम्। 
-</details>
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
@@ -4073,12 +4240,7 @@ do not assert that the whole world is unreal, but only that, as Brahman is the S
 the latter viewed apart from Brahman is not real. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-परमार्थस्त्वमेवैकः (वि.पु.1-4-38) इत्याद्यपि न कृत्स्नस्यापारमार्थ्यं वदति। अपि तु कृत्स्नस्य तदात्मकतया तद्व्यतिरेकेणावस्थितस्यापारमार्थ्यम्। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The statement (Note 111) " Thou alone art the only reality, &c.," [V. P. I. 4. 38.], does not also speak of the unreality of the whole (world), but (speaks only of) the unreality of that thing the existence of which is (held to be) independent of That (viz. the Brahman), the reason being that the whole (world) has that (same Brahman) for its Soul.
 
@@ -4088,6 +4250,18 @@ The statement (Note 111) " Thou alone art the only reality, &c.," [V. P. I. 4. 3
 <details><summary>ललित-कृष्णः</summary>
 
 " एक मात्र आप ही परमार्थ हैं" इत्यादि श्लोक भी समस्त जगत् को असत्य नहीं बतलाता। अपितु समस्त जगत् ब्रह्मात्मक है, इस तादात्म्य भाव को छोड़ने से ही मिथ्या प्रतीति होती है इसी बात का उपपादन करता है।
+</details>
+</details>
+
+<details><summary>विश्वास-टिप्पनी</summary>
+
+अथवा, "सर्व-धारकत्वात् अर्थेषु परमस् त्वम् ईश्वर" इत्य् अर्थे गृहीते ऽपि,  
+न ह्य् अर्थान्तर-मिथ्यात्वं किमप्य् उक्तम्। 
+</details>
+
+<details><summary>मूलम्</summary>
+
+परमार्थस्त्वमेवैकः (वि.पु.1-4-38) इत्याद्यपि न कृत्स्नस्यापारमार्थ्यं वदति। अपि तु कृत्स्नस्य तदात्मकतया तद्व्यतिरेकेणावस्थितस्यापारमार्थ्यम्। 
 </details>
 </details>
 
@@ -4104,12 +4278,27 @@ The statement (Note 111) " Thou alone art the only reality, &c.," [V. P. I. 4. 3
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the text proceeds to confirm, 
 
 > 'thy greatness it is  
 by which all movable and immovable things are pervaded.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (ie. Parāśara) declares again the same thing thus-"That greatness by which all this moveable and immoveable (creation) is pervaded is Thine." [V. P. I. 4. 38.]. (Note 112)
+
+> **Note 112:** This is the second half of the stanza V. P. I. 4. 38.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"हे प्रभु! आप की ही महिमा समस्त चराचर में व्याप्त है"- अर्थात् आप से यह चराचर व्याप्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4123,18 +4312,6 @@ by which all movable and immovable things are pervaded.'
 अनेन जगतः शरीर-लक्षणं दर्शितं भवति ।  
 नियाम्यत्व-धार्यत्व-शेषत्वेष्व् अन्यतमं व्याप्यत्व-सहचरं हि शरीर-लक्षण-द्योतकम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (ie. Parāśara) declares again the same thing thus-"That greatness by which all this moveable and immoveable (creation) is pervaded is Thine." [V. P. I. 4. 38.]. (Note 112)
-
-> **Note 112:** This is the second half of the stanza V. P. I. 4. 38.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"हे प्रभु! आप की ही महिमा समस्त चराचर में व्याप्त है"- अर्थात् आप से यह चराचर व्याप्त है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4147,9 +4324,22 @@ He (ie. Parāśara) declares again the same thing thus-"That greatness by which 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This means – because all things movable and immovable are pervaded by thee, therefore all this world has thee for its Self, and hence 'there is none other than thee' and thus thou being the Self of all art alone real. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because all this moveable and immoveable (creation) is pervaded by Thee, therefore, all this has Thee for its Soul; and so there is nothing other than Thee. Hence, as being the Self of all, Thou alone art the only reality.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसीलिए यह सब कुछ त्वदात्मक है। आपसे अतिरिक्त कुछ भी नहीं है। सर्वात्मक होने से एक आप ही सत्य हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4184,16 +4374,6 @@ This means – because all things movable and immovable are pervaded by thee, th
 
 तस्मात् सर्व-शरीरस्त्वम् एव परमार्थं इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because all this moveable and immoveable (creation) is pervaded by Thee, therefore, all this has Thee for its Soul; and so there is nothing other than Thee. Hence, as being the Self of all, Thou alone art the only reality.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसीलिए यह सब कुछ त्वदात्मक है। आपसे अतिरिक्त कुछ भी नहीं है। सर्वात्मक होने से एक आप ही सत्य हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4204,9 +4384,17 @@ Because all this moveable and immoveable (creation) is pervaded by Thee, therefo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Such being the doctrine intended to be set forth, the text rightly says, 'this all-pervasiveness of thine is thy greatness'; 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी लिए यह कहा गया कि तुम्हारी ही यह महिमा है जिससे सब जगत् व्याप्त है। यदि श्लोक का उक्त तात्पर्य न होता तो उक्त बात ( तवैष सर्वव्याप्ति) के बजाय " तवैषा भ्रांति" (यह तुम्हारी भ्रांति) ही कहा जाता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4224,11 +4412,6 @@ Such being the doctrine intended to be set forth, the text rightly says, 'this a
 
 यद् वा व्याप्तेर् उक्तार्थोपपादकत्वं महिम-समभिव्याहाराद् इत्याह अत इदमुच्यत इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी लिए यह कहा गया कि तुम्हारी ही यह महिमा है जिससे सब जगत् व्याप्त है। यदि श्लोक का उक्त तात्पर्य न होता तो उक्त बात ( तवैष सर्वव्याप्ति) के बजाय " तवैषा भ्रांति" (यह तुम्हारी भ्रांति) ही कहा जाता।
-</details>
 </details>
 
 ### निर्विशेषे ब्रह्मण्य् असङ्गतिः
@@ -4240,9 +4423,17 @@ Such being the doctrine intended to be set forth, the text rightly says, 'this a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 otherwise it would have to say, 'it is thy error.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence (also) it has been stated that what constitutes Thy greatness is Thy omnipenetrativeness.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4254,11 +4445,6 @@ otherwise it would have to say, 'it is thy error.'
 
 तस्य पर-प्रातिकूल्यं दर्शयति अन्यथेति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence (also) it has been stated that what constitutes Thy greatness is Thy omnipenetrativeness.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4269,9 +4455,19 @@ Hence (also) it has been stated that what constitutes Thy greatness is Thy omnip
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Were this latter view intended, words such as 'Lord of the world,' 'thou,' &c., could not, moreover, be taken in their direct sense, and there would arise a contradiction with the subject-matter of the entire chapter, viz. the praise of the Holy one who in the form of a mighty boar had uplifted in play the entire earth.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise it should have been stated that it (viz. Thy omnipenetrativeness) is an illusion; and the expressions (Note 113) 'O, Lord of the Universe', 'Thou,' &c., would then have a figurative (or secondary) significance; and there would be the contradiction of the context wherein the Divine Lord's great boar incarnation is glorified as He is sportively lifting up the earth (from beneath the waters).
+
+> **Note 113:** These expressions are contained in V. P. I. 4. 38, which runs thus in the Sanskrit original:—Paramārthaḥ tvam eva ekaḥ na anyaḥ asti jagataḥ pate | tava eṣhaḥ mahimā yena vyāptam etat charācharam.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4285,13 +4481,6 @@ Were this latter view intended, words such as 'Lord of the world,' 'thou,' &c., 
 
 कृत्स्नोपारमार्थ्य-परत्वे दूषणान्तर-द्वयम् आह - **जगतः पत** इति ।  
 लक्षणा - अधिष्ठान-लक्षणा ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise it should have been stated that it (viz. Thy omnipenetrativeness) is an illusion; and the expressions (Note 113) 'O, Lord of the Universe', 'Thou,' &c., would then have a figurative (or secondary) significance; and there would be the contradiction of the context wherein the Divine Lord's great boar incarnation is glorified as He is sportively lifting up the earth (from beneath the waters).
-
-> **Note 113:** These expressions are contained in V. P. I. 4. 38, which runs thus in the Sanskrit original:—Paramārthaḥ tvam eva ekaḥ na anyaḥ asti jagataḥ pate | tava eṣhaḥ mahimā yena vyāptam etat charācharam.
 </details>
 </details>
 
@@ -4310,9 +4499,24 @@ Otherwise it should have been stated that it (viz. Thy omnipenetrativeness) is a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Because this entire world is thy form in so far as it is pervaded as its Self by thee whose true nature is knowledge; therefore those who do not possess that devotion which enables men to view thee as the Self of all, erroneously view this world as consisting only of gods, men, and other beings; this is the purport of the next śloka, 'this which is seen.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The whole world is, as if by its Soul, pervaded by Thee who art of the nature of intelligence, and constitutes Thy body; therefore those, who do not possess the means of perceiving (the world) as having Thee for its Soul, make out through illusory perception that this (world) is altogether made up of gods, men, and other such things; accordingly, he (i.e. Parāśara) says in this connection-"This which appears, &c." [V. P. I. 4. 39.]. (Note 114)
+
+> **Note 114:** This stanza is understood by the Advaitins as follows:-" This which appears embodied belongs to Thee who art of the nature of Intelligence; and those who are not Yogins (i.e. those who are ignorant) look upon it, on account of (their) illusive perception, as though it formed the world." Vide supra p. 29.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+' जगत्पते त्वम्" इत्यादि पदों का लाक्षणिक अर्थं नहीं किया जा सकता, वैसा करने से, लीला ही लीला में पृथिवी को उठाने वाले भगवान महावराह की स्तुति का सारा प्रकरण ही विरुद्ध सिद्ध होगा। " यदेतद् दृश्यते" का तात्पर्य है कि सारा जगत् ज्ञानात्मक आप से, आत्मभाव रूप से व्याप्त है, अतएव आपका ही मूर्त रूप है, आपके त्वदात्मकभाव की अनुभूति का साधन एकमात्र भक्ति योग है। भक्ति भाव हीन व्यक्ति ही इस जगत् को केवल देवमनुष्यादि रूप वाली देखते हैं। उनका ऐसा ज्ञान भ्रांति मात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4335,18 +4539,6 @@ Because this entire world is thy form in so far as it is pervaded as its Self by
 
 देहातिरिक्तं स्वात्मानम् अप्य् अजानतः परमात्म-पारतन्त्र्या प्रतिपत्तिः किम्पुनर् न्याय-सिद्धेति च दर्शयितुं तृतीय-श्लोकारम्भः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The whole world is, as if by its Soul, pervaded by Thee who art of the nature of intelligence, and constitutes Thy body; therefore those, who do not possess the means of perceiving (the world) as having Thee for its Soul, make out through illusory perception that this (world) is altogether made up of gods, men, and other such things; accordingly, he (i.e. Parāśara) says in this connection-"This which appears, &c." [V. P. I. 4. 39.]. (Note 114)
-
-> **Note 114:** This stanza is understood by the Advaitins as follows:-" This which appears embodied belongs to Thee who art of the nature of Intelligence; and those who are not Yogins (i.e. those who are ignorant) look upon it, on account of (their) illusive perception, as though it formed the world." Vide supra p. 29.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-' जगत्पते त्वम्" इत्यादि पदों का लाक्षणिक अर्थं नहीं किया जा सकता, वैसा करने से, लीला ही लीला में पृथिवी को उठाने वाले भगवान महावराह की स्तुति का सारा प्रकरण ही विरुद्ध सिद्ध होगा। " यदेतद् दृश्यते" का तात्पर्य है कि सारा जगत् ज्ञानात्मक आप से, आत्मभाव रूप से व्याप्त है, अतएव आपका ही मूर्त रूप है, आपके त्वदात्मकभाव की अनुभूति का साधन एकमात्र भक्ति योग है। भक्ति भाव हीन व्यक्ति ही इस जगत् को केवल देवमनुष्यादि रूप वाली देखते हैं। उनका ऐसा ज्ञान भ्रांति मात्र है।
-</details>
 </details>
 
 ## ज्ञान-स्वरूपम् अखिलम्
@@ -4362,9 +4554,26 @@ The whole world is, as if by its Soul, pervaded by Thee who art of the nature of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And it is an error not only to view the world which has its real Self in thee as consisting of gods, men, and so on, but also to consider the Selfs whose true nature is knowledge as being of the nature of material beings such as gods, men, and the like; this is the meaning of the next śloka, 'this world whose true nature is knowledge.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To perceive the world, which, in reality, has Thee for its Soul, as made up of gods, men, and other such things is, no doubt, an illusion in itself; but the perception which apprehends the individual souls, that have the nature of intelligence, as though they were made up of gods, men, and other such material configurations, is also an illusion; accordingly, he (i.e. Parāśara) says in this connection- "All this (world) is of the nature of intelligence, &c." [V. P. I. 4. 40.] (Note 115) Those who, on the other hand, are intelligent and understand the self, the nature of which is intelligence, and whose minds are well purified by the acquisition of what gives rise to the experience that the whole (universe) has the Divine Lord for its Soul,--they perceive that all this world has the characteristics of the body, being (itself) made up of such particular modifications of prakṛiti (or nature) as gods, men, &c., and then look upon it as constituting Thy body, and as having Thee, who art different from the body and hast the essential nature of intelligence, for its Soul: accordingly, he (i.c. Parāśara) says in this connection-"Those who know what is knowledge, &c."-[V. P. I. 4. 41.]. (Note 116)
+
+> **Note 115:** This stanza is interpreted by the Advaitins thus:-"All this world is of the nature of Intelligence. Ignorant men look upon it as though it were made up of material things, and are tossed to and fro in a flood of illusions." Vide supra p. 29.
+
+> **Note 116:** This stanza as interpreted by the Advaitins has been already given as follows:-"Highest Lord! Those who know what is knowledge, and whose minds are pure, look upon the whole world as being made up of Intelligence and as consisting of Yourself." Vide supra p. 29.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल ब्रह्मात्मक जगत् को देव मनुष्य आदि वाला जानना ही भ्रम नहीं है, अपितु देव मनुष्य आदि के ज्ञानात्मक आत्माओं को देव मनुष्य ही के आत्मा के रूप में देखना भी भ्रम है; इस भाव को "यह सब कुछ ज्ञान स्वरूप है" इस श्लोक में दिखलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4383,20 +4592,6 @@ And it is an error not only to view the world which has its real Self in thee as
 देहात्म-भ्रमश् च संसर्ग-कृतः, जलम् उष्णम् इतिवत् ।  
 आत्मासाधारण-धर्म-ज्ञान-स्फुरणे ऽपि तस्यासाधारणत्वाज् ज्ञानात् भ्रमोपपत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To perceive the world, which, in reality, has Thee for its Soul, as made up of gods, men, and other such things is, no doubt, an illusion in itself; but the perception which apprehends the individual souls, that have the nature of intelligence, as though they were made up of gods, men, and other such material configurations, is also an illusion; accordingly, he (i.e. Parāśara) says in this connection- "All this (world) is of the nature of intelligence, &c." [V. P. I. 4. 40.] (Note 115) Those who, on the other hand, are intelligent and understand the self, the nature of which is intelligence, and whose minds are well purified by the acquisition of what gives rise to the experience that the whole (universe) has the Divine Lord for its Soul,--they perceive that all this world has the characteristics of the body, being (itself) made up of such particular modifications of prakṛiti (or nature) as gods, men, &c., and then look upon it as constituting Thy body, and as having Thee, who art different from the body and hast the essential nature of intelligence, for its Soul: accordingly, he (i.c. Parāśara) says in this connection-"Those who know what is knowledge, &c."-[V. P. I. 4. 41.]. (Note 116)
-
-> **Note 115:** This stanza is interpreted by the Advaitins thus:-"All this world is of the nature of Intelligence. Ignorant men look upon it as though it were made up of material things, and are tossed to and fro in a flood of illusions." Vide supra p. 29.
-
-> **Note 116:** This stanza as interpreted by the Advaitins has been already given as follows:-"Highest Lord! Those who know what is knowledge, and whose minds are pure, look upon the whole world as being made up of Intelligence and as consisting of Yourself." Vide supra p. 29.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल ब्रह्मात्मक जगत् को देव मनुष्य आदि वाला जानना ही भ्रम नहीं है, अपितु देव मनुष्य आदि के ज्ञानात्मक आत्माओं को देव मनुष्य ही के आत्मा के रूप में देखना भी भ्रम है; इस भाव को "यह सब कुछ ज्ञान स्वरूप है" इस श्लोक में दिखलाया गया है।
-</details>
 </details>
 
 ## ये तु ज्ञान-विदः
@@ -4412,6 +4607,8 @@ To perceive the world, which, in reality, has Thee for its Soul, as made up of g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those wise men, on the other hand, who have an insight into the essentially intelligent Self, and whose minds are cleared by devotion – the means of apprehending the Holy one as the universal Self--,  
@@ -4420,6 +4617,12 @@ the effects of primeval matter – as thy body –
 a body  
 the Self of which is constituted by knowledge abiding apart from its world-body;  
 this is the meaning of the following śloka: 'But those who possess knowledge,' &c.--
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो लोग सद्बुद्धि, ज्ञानमय आत्मतत्त्व के ज्ञाता तथा जगत् को भगवद्भाव में देखने के लिए भक्ति योग की साधना में संलग्न और शुद्धचित्त हैं, वे प्राकृत परिणाम देव मनुष्य आदि शरीर रूप समस्त जगत् को ज्ञानस्वरूप परमात्मा के शरीर के रूप में ही दर्शन करते हैंऐसा "जो ज्ञानविद् हैं" इत्यादि श्लोक का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4442,11 +4645,6 @@ this is the meaning of the following śloka: 'But those who possess knowledge,' 
 पूर्व-श्लोके अखिलजगच्छब्देन चेतन-रूपं जगत् विवक्षितम्;  
 अस्मिन् श्लोके अखिलजच्छब्देन अचिद्-रूपं जगत् विवक्षितम् ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो लोग सद्बुद्धि, ज्ञानमय आत्मतत्त्व के ज्ञाता तथा जगत् को भगवद्भाव में देखने के लिए भक्ति योग की साधना में संलग्न और शुद्धचित्त हैं, वे प्राकृत परिणाम देव मनुष्य आदि शरीर रूप समस्त जगत् को ज्ञानस्वरूप परमात्मा के शरीर के रूप में ही दर्शन करते हैंऐसा "जो ज्ञानविद् हैं" इत्यादि श्लोक का तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4456,9 +4654,24 @@ this is the meaning of the following śloka: 'But those who possess knowledge,' 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If the different ślokas were not interpreted in this way, they would be mere unmeaning reiterations; their constitutive words could not be taken in their primary sense; and we should come into conflict with the sense of the passages, the subject-matter of the chapter, and the purport of the entire śāstra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Otherwise, among the stanzas, there would be a redundant repetition; the words (therein) would acquire a figurative (or secondary) significance; there would be the contradiction of things (as made out by perception and the other means of knowledge), the contradiction of the context, and also the contradiction of the purport of this śāstraic work. (Note 117)
+
+> **Note 117:** The śāstraic work here mentioned is the Viṣhṇu-Purāṇa of Parāśara from which the above stanzas [I. 4. 38 to 41.] as well as others, are all quoted, as the references given above show.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्लोकों का अर्थ उक्त क्रम से न करने से, पुनरुक्त दोष, अर्थ - विरोध, प्रकरण-विरोध, तथा शास्त्रतात्पर्य - विरोध होगा, साथ ही पदों का लाक्षणिक अर्थ करना पड़ेगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4555,18 +4768,6 @@ If the different ślokas were not interpreted in this way, they would be mere un
 
 इत्यादिषु तथा प्रयोग-दर्शनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Otherwise, among the stanzas, there would be a redundant repetition; the words (therein) would acquire a figurative (or secondary) significance; there would be the contradiction of things (as made out by perception and the other means of knowledge), the contradiction of the context, and also the contradiction of the purport of this śāstraic work. (Note 117)
-
-> **Note 117:** The śāstraic work here mentioned is the Viṣhṇu-Purāṇa of Parāśara from which the above stanzas [I. 4. 38 to 41.] as well as others, are all quoted, as the references given above show.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्लोकों का अर्थ उक्त क्रम से न करने से, पुनरुक्त दोष, अर्थ - विरोध, प्रकरण-विरोध, तथा शास्त्रतात्पर्य - विरोध होगा, साथ ही पदों का लाक्षणिक अर्थ करना पड़ेगा।
-</details>
 </details>
 
 ## सतो ऽप्य् एकमयम्
@@ -4587,9 +4788,24 @@ Otherwise, among the stanzas, there would be a redundant repetition; the words (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The passage, further, 'Of that Self although it exists in one's own and in other bodies, the knowledge is of one kind' (Vi. Pu. II, 14, 31 ff.), refers to that view of duality according to which the different Selfs – although equal in so far as they are all of the essence of knowledge – are constituted into separate beings, gods, men, &c., by their connexion with different portions of matter all of which are modifications of primary matter, and declares that view to be false. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this stanza also, namely,-"Although he is to be found in one's own body and in that of all others, (intelligence) which is one and simple, &c.,"-[V. P. II. 14.31.], (Note 118) what is meant is, that, while all the individual selves are similar in nature for the reason that they solely consist of intelligence, the perception of duality (or difference) in relation to individual selves, as though they (also), owing to their association with certain material masses, which are particular modifications of the prakṛiti and are known as gods, men, &c., had the nature of gods, &c.,-(that perception of difference) is unreal. The duality (or difference) found to exist in relation to masses of matter, and (the duality or difference) found to exist in relation to individual souls are not in fact denied (here).
+
+> **Note 118:** Vide supra p. 29. where the Advaitins are made to quote this stanza as follows:-"Although He is to be found in one's own body and in that of all others, Intelligence which is one and simple indeed constitutes His reality. Dualists see things wrongly."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" वह दूसरे शरीरो में आत्मरूप से व्याप्त होते हुए भी एक है" इस वाक्य का तात्पर्य है कि सभी आत्माओं में ज्ञानैकाकार रूप से वह ब्रह्म समान भाव से व्याप्त है, फिर भी, प्राकृत परिणाम देव मनुष्य आदि विविध विचित्र देहो को जो लोग ब्रह्म से पृथक देखते हैं, वह उनका मिथ्या ज्ञान है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4635,18 +4851,6 @@ The passage, further, 'Of that Self although it exists in one's own and in other
 
 उक्तत्वाद् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this stanza also, namely,-"Although he is to be found in one's own body and in that of all others, (intelligence) which is one and simple, &c.,"-[V. P. II. 14.31.], (Note 118) what is meant is, that, while all the individual selves are similar in nature for the reason that they solely consist of intelligence, the perception of duality (or difference) in relation to individual selves, as though they (also), owing to their association with certain material masses, which are particular modifications of the prakṛiti and are known as gods, men, &c., had the nature of gods, &c.,-(that perception of difference) is unreal. The duality (or difference) found to exist in relation to masses of matter, and (the duality or difference) found to exist in relation to individual souls are not in fact denied (here).
-
-> **Note 118:** Vide supra p. 29. where the Advaitins are made to quote this stanza as follows:-"Although He is to be found in one's own body and in that of all others, Intelligence which is one and simple indeed constitutes His reality. Dualists see things wrongly."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" वह दूसरे शरीरो में आत्मरूप से व्याप्त होते हुए भी एक है" इस वाक्य का तात्पर्य है कि सभी आत्माओं में ज्ञानैकाकार रूप से वह ब्रह्म समान भाव से व्याप्त है, फिर भी, प्राकृत परिणाम देव मनुष्य आदि विविध विचित्र देहो को जो लोग ब्रह्म से पृथक देखते हैं, वह उनका मिथ्या ज्ञान है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4656,19 +4860,22 @@ In this stanza also, namely,-"Although he is to be found in one's own body and i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But this does not imply a denial of the duality which holds good between matter on the one hand and Self on the other: 
 </details>
 
-<details><summary>मूलम्</summary>
-
-पिण्डगतमात्मगतमपि द्वैतं न प्रतिषिध्यते। 
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 यहाँ पिण्डगत और आत्मगत भेद का प्रतिषेध नहीं किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पिण्डगतमात्मगतमपि द्वैतं न प्रतिषिध्यते। 
 </details>
 </details>
 
@@ -4681,9 +4888,19 @@ But this does not imply a denial of the duality which holds good between matter 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 what the passage means is that the Self which dwells in the different material bodies of gods, men, and so on, is of one and the same kind. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is, that the thing called the self, which exists in (association with) the varied and wonderful masses of matter known as gods, men, &c., is all alike; and to that same effect it has been declared by the Lord (Himself) in the following and other similar passages:-"The learned look alike upon a dog and upon an outcast (or a Chāṇḍāla)."-[B. G. V. 18.]; (Note 119)
+
+> **Note 119:** The whole of this stanza is as follows:-" The learned look alike upon a person who has an abundance of knowledge and humility, upon a Brāhmaṇa, a cow, an elephant, a dog, and an outcast."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4694,13 +4911,6 @@ what the passage means is that the Self which dwells in the different material b
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 सममित्यर्थ इत्य् अन्वयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is, that the thing called the self, which exists in (association with) the varied and wonderful masses of matter known as gods, men, &c., is all alike; and to that same effect it has been declared by the Lord (Himself) in the following and other similar passages:-"The learned look alike upon a dog and upon an outcast (or a Chāṇḍāla)."-[B. G. V. 18.]; (Note 119)
-
-> **Note 119:** The whole of this stanza is as follows:-" The learned look alike upon a person who has an abundance of knowledge and humility, upon a Brāhmaṇa, a cow, an elephant, a dog, and an outcast."
 </details>
 </details>
 
@@ -4719,19 +4929,22 @@ The meaning is, that the thing called the self, which exists in (association wit
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So the Holy one himself has said, 'In the dog and the low man eating dog's flesh the wise see the same'; 'Brahman, without any imperfection, is the same' (Bha. Gī. V, 18, 19). 
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Indeed, the brahman (i.e. the individual soul here) is (by nature) devoid of all evil and is alike in all beings."-[B. G. V. 19.].
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथोक्तं भगवता शुनि चैव श्वपाके च पण्डितास्समदर्शिनः (भ.गी.५.१८) निर्दोषं हि समं ब्रह्म (भ.गी.५.१९) इत्यादिषु । 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Indeed, the brahman (i.e. the individual soul here) is (by nature) devoid of all evil and is alike in all beings."-[B. G. V. 19.].
 </details>
 </details>
 
@@ -4746,17 +4959,14 @@ So the Holy one himself has said, 'In the dog and the low man eating dog's flesh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, moreover, the clause 'Of the Self although existing in one's own and in other bodies' directly declares that a thing different from the body is distributed among one's own and other bodies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्यात्मपरदेहेषु सतोऽपि इति देहातिरिक्ते वस्तुनि स्वपरविभागस्योक्तत्वात् ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Accordingly, in the passage,-"Although he is to be found in one's own body and in that of all others, &c.,"-[V. P. II. 14. 31.], the distinction between one's self and that of another is also distinctly mentioned as existing in relation to the thing which is other than the body (viz. the individual soul).
 </details>
@@ -4764,6 +4974,12 @@ Accordingly, in the passage,-"Although he is to be found in one's own body and i
 <details><summary>ललित-कृष्णः</summary>
 
 देव मनुष्य आदि विविध विचित्र शरीरों में वर्त्तमान सभी आत्माए समान है, जैसा कि भगवान कृष्ण ने गीता में कहा भी है " आत्म तत्त्वज्ञ, कुत्ता और चाण्डाल में समदृष्टि रखते है" ब्रह्म निर्दोष और सर्वत्र समान है " इत्यादि। " तस्यात्मपरदेहेषुसतोऽपि " इस वाक्य में देह से अतिरिक्त आत्म वस्तु में स्व पर विभाग दिखलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्यात्मपरदेहेषु सतोऽपि इति देहातिरिक्ते वस्तुनि स्वपरविभागस्योक्तत्वात् ॥
 </details>
 </details>
 
@@ -4780,9 +4996,17 @@ Accordingly, in the passage,-"Although he is to be found in one's own body and i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor does the passage 'If there is some other (para) different (anya) from me,' &c. (Vi. Pu. II, 13, 86) intimate the oneness of the Self; for in that case the two words 'para' and 'anya' would express one meaning only (viz. 'other' in the sense of 'distinct from'). 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यदि कोई दूसरी अन्य वस्तु भी है" इस वाक्य से भी आत्मैक्य प्रतीति नहीं होती 'यदि मुझसे अतिरिक्त कोई अन्य है, " इसकथन में
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4798,11 +5022,6 @@ Nor does the passage 'If there is some other (para) different (anya) from me,' &
 एकस्मिन्नर्थे द्वौ द्वौ शब्दौ प्रयुक्तौ स्थान-त्रये;  
 तेनान्यतर-शब्दस्याकार-परत्वान्नात्मभेद-निषेध इति परिह्रयते ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यदि कोई दूसरी अन्य वस्तु भी है" इस वाक्य से भी आत्मैक्य प्रतीति नहीं होती 'यदि मुझसे अतिरिक्त कोई अन्य है, " इसकथन में
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4813,9 +5032,24 @@ Nor does the passage 'If there is some other (para) different (anya) from me,' &
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The word 'para' there denotes a Self distinct from that of one's own Self, and the word 'anya' is introduced to negative a character different from that of pure intelligence: 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this passage also which begins with" If there were any other like me or any other unlike me"-[V. P. II. 13. 90.], (Note 120) the essential identity of individual souls is not taught, because it is not admissible to use the word para (which means another like me) and the word anya (which means another unlike me) in one and the same sense, as though the statement meant- "If there were any one other than me other than me." There (i.e. in that passage), the word para (which means another) denotes the self which is distinct from one's own self; and in as much as that (self) also is altogether of the nature of intelligence, the word anya (or different) means the negation of any other nature (to the self than that of intelligence).
+
+> **Note 120:** This śloka runs thus in the Sanskrit original:-Yadyanyaḥ asti paraḥ ko'pi mattaḥ pārthivasattama | tadā eṣhaḥ aham ayaṁ chānyaḥ vaktum evam api iṣhyate. Vide supra p. 29. where the Advaitins interpret it as follows:-"O thou, the best of kings, if there were any other like me, or any other unlike (or different from) me, then alone would it be proper to say that such an one is me and such an one is not me,"
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अतिरिक्त" और "अन्य"'' शब्द का एक ही अर्थ में प्रयोग किया गया है, जिससे ज्ञात होता है कि "अतिरिक्त शब्द, अपने से भिन्न आत्मवाची है। "अन्य" शब्द उस आत्मा का ज्ञानाकार रूप होने से, अन्याकारता ( असमानता) का प्रतिषेधक है। कहने का तात्पर्य यह है कि यदि मुझसे भिन्न कोई भी आत्मा मेरे आकार रूप ज्ञानाकार से भिन्न आकार का है तो वहाँ कहा जाएगा कि - " मैं इस आकार का" तथा "यह अन्य प्रकार के आकार का है।" सभी आत्माएं परमात्मा से अनुस्यूत - ज्ञानाकार होने से समान आकार वाली हों, ऐसा भी नहीं है [ज्ञानाकार होते हुए भी भिन्न-भिन्न वासनाओं से अभिभूत होने के कारण आत्माओं में पार्थक्य का व्यवहार होता है ]
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4829,18 +5063,6 @@ The word 'para' there denotes a Self distinct from that of one's own Self, and t
 तत्र द्वयोः शब्दयोः को ऽर्थ इत्यत्राह तत्रेति ।
 
 पर-शब्देन धर्मिणम् अनूद्य तस्य शब्दान्तरोपस्थापिताकारान्तरान्वयो निषिध्यत इत्य् अर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this passage also which begins with" If there were any other like me or any other unlike me"-[V. P. II. 13. 90.], (Note 120) the essential identity of individual souls is not taught, because it is not admissible to use the word para (which means another like me) and the word anya (which means another unlike me) in one and the same sense, as though the statement meant- "If there were any one other than me other than me." There (i.e. in that passage), the word para (which means another) denotes the self which is distinct from one's own self; and in as much as that (self) also is altogether of the nature of intelligence, the word anya (or different) means the negation of any other nature (to the self than that of intelligence).
-
-> **Note 120:** This śloka runs thus in the Sanskrit original:-Yadyanyaḥ asti paraḥ ko'pi mattaḥ pārthivasattama | tadā eṣhaḥ aham ayaṁ chānyaḥ vaktum evam api iṣhyate. Vide supra p. 29. where the Advaitins interpret it as follows:-"O thou, the best of kings, if there were any other like me, or any other unlike (or different from) me, then alone would it be proper to say that such an one is me and such an one is not me,"
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अतिरिक्त" और "अन्य"'' शब्द का एक ही अर्थ में प्रयोग किया गया है, जिससे ज्ञात होता है कि "अतिरिक्त शब्द, अपने से भिन्न आत्मवाची है। "अन्य" शब्द उस आत्मा का ज्ञानाकार रूप होने से, अन्याकारता ( असमानता) का प्रतिषेधक है। कहने का तात्पर्य यह है कि यदि मुझसे भिन्न कोई भी आत्मा मेरे आकार रूप ज्ञानाकार से भिन्न आकार का है तो वहाँ कहा जाएगा कि - " मैं इस आकार का" तथा "यह अन्य प्रकार के आकार का है।" सभी आत्माएं परमात्मा से अनुस्यूत - ज्ञानाकार होने से समान आकार वाली हों, ऐसा भी नहीं है [ज्ञानाकार होते हुए भी भिन्न-भिन्न वासनाओं से अभिभूत होने के कारण आत्माओं में पार्थक्य का व्यवहार होता है ]
 </details>
 </details>
 
@@ -4860,9 +5082,17 @@ In this passage also which begins with" If there were any other like me or any o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the sense of the passage thus is 'If there is some Self distinct from mine, and of a character different from mine which is pure knowledge, then it can be said that I am of such a character and he of a different character'; but this is not the case, because all Selfs are equal in as far as their nature consists of pure knowledge.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this:-"If some individual self other than my own self be of a different nature from intelligence which is my nature, then, it is possible to mention-I am of this nature, he is of a different nature.' But it is not seen to be so, because all (the individual selves) are wholly of the nature of intelligence, and are therefore undoubtedly alike in nature."
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4911,11 +5141,6 @@ the sense of the passage thus is 'If there is some Self distinct from mine, and 
 
 पूर्वोक्ताद् एवेति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this:-"If some individual self other than my own self be of a different nature from intelligence which is my nature, then, it is possible to mention-I am of this nature, he is of a different nature.' But it is not seen to be so, because all (the individual selves) are wholly of the nature of intelligence, and are therefore undoubtedly alike in nature."
-</details>
 </details>
 
 ## वेणु-रन्ध्र-विभेदेन
@@ -4929,9 +5154,24 @@ What is said is this:-"If some individual self other than my own self be of a di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Also the śloka beginning 'Owing to the difference of the holes of the flute' (Vi. Pu. II, 14, 32) only declares that the inequality of the different Selfs is owing not to their essential nature, but to their dwelling in different material bodies; and does not teach the oneness of all Selfs. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this passage also which begins with "It is in consequence of the difference due to the holes in a flute ", [V. P. II. 14.32], (Note 121) what is declared is that the difference of character in relation to the individual selves is not due to their essential nature, but is due to their having entered the (various) masses of matter known as gods, &c.; and it is not (declared herein) that all the selves are one (in essence).
+
+> **Note 121:** This stanza is found on pp. 29 & 30. to the following effect :-" It is, in consequence of the difference due to the holes in a flute, that the distinctions named Ṣhaḍja &c., (corresponding to the pitch of the sound) result to the air, which pervades all without distinction; just so is it the case with the Highest Self."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वेणुरंध्र के भेद से" इस श्लोक में भी आत्माओं का आकार वैषम्य बतलाया गया है, स्वरूप वैषम्य नहीं। देव आदि पिंड विशेष में प्रवेश करने से भिन्नता बतलाई गई है, आत्मैक्य का उल्लेख नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4950,18 +5190,6 @@ Also the śloka beginning 'Owing to the difference of the holes of the flute' (V
 
 तथाऽसौ परमात्मन इत्य् उक्ते षड्जादिशञ्ज्ञा-भेदो मा भूद् इत्यभिप्रायेणाह एवम् आत्मनां देवादि-सञ्ज्ञा-भेद इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this passage also which begins with "It is in consequence of the difference due to the holes in a flute ", [V. P. II. 14.32], (Note 121) what is declared is that the difference of character in relation to the individual selves is not due to their essential nature, but is due to their having entered the (various) masses of matter known as gods, &c.; and it is not (declared herein) that all the selves are one (in essence).
-
-> **Note 121:** This stanza is found on pp. 29 & 30. to the following effect :-" It is, in consequence of the difference due to the holes in a flute, that the distinctions named Ṣhaḍja &c., (corresponding to the pitch of the sound) result to the air, which pervades all without distinction; just so is it the case with the Highest Self."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वेणुरंध्र के भेद से" इस श्लोक में भी आत्माओं का आकार वैषम्य बतलाया गया है, स्वरूप वैषम्य नहीं। देव आदि पिंड विशेष में प्रवेश करने से भिन्नता बतलाई गई है, आत्मैक्य का उल्लेख नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4973,17 +5201,14 @@ In this passage also which begins with "It is in consequence of the difference d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The different portions of air, again, passing through the different holes of the flute – to which the many Selfs are compared – are not said to be one but only to be equal in character; 
 </details>
 
-<details><summary>मूलम्</summary>
-
-दृष्टान्ते चानेकरन्ध्रवर्तिनां वाय्वंशानां न स्वरूपैक्यम्; अपित्वाकारसाम्यमेव। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the illustrative example also, there is no substantial sameness between the particles of air which are associated with the several holes (of the flute), but there is only similarity of nature (between them).
 </details>
@@ -4991,6 +5216,12 @@ In the illustrative example also, there is no substantial sameness between the p
 <details><summary>ललित-कृष्णः</summary>
 
 दृष्टान्त रूप से प्रस्तुत वेणु के अनेक रन्ध्रवर्ती वायु के, अंशो की ध्वनि विषमता बतलाई गई है वायु के स्वरूप की विषमता का कोई प्रश्न ही नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+दृष्टान्ते चानेकरन्ध्रवर्तिनां वाय्वंशानां न स्वरूपैक्यम्; अपित्वाकारसाम्यमेव। 
 </details>
 </details>
 
@@ -5002,22 +5233,14 @@ In the illustrative example also, there is no substantial sameness between the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 they are one in character in so far as all of them are of the nature of air, while the different names of the successive notes of the musical scale are applied to them because they pass out by the different holes of the instrument. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-तेषां वायुत्वेनैकाकाराणां रन्ध्रभेदनिष्क्रमणकृतो हि षड्जादिसञ्ज्ञाभेदः। 
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-भेदष्षड्जादिसञ्ज्ञित इति पाठे सत्य् अपि षड्जादिसञ्ज्ञा-भेद इति व्याख्यातम्, दुरवगमषड्जादिरूप-भेद-प्रतिपविसौकर्यस्य सञ्ज्ञा-भेदाधीनत्वाद् इति भावः(?) दार्ष्टान्तिके ऽपि तथैव ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, those (particles of air) are all of one character, because they possess the same aërial nature; and they have a variety of names such as ṣhaḍja, &c., (Note 122) because they pass out through a variety of holes.
 
@@ -5030,6 +5253,17 @@ Indeed, those (particles of air) are all of one character, because they possess 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तेषां वायुत्वेनैकाकाराणां रन्ध्रभेदनिष्क्रमणकृतो हि षड्जादिसञ्ज्ञाभेदः। 
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+भेदष्षड्जादिसञ्ज्ञित इति पाठे सत्य् अपि षड्जादिसञ्ज्ञा-भेद इति व्याख्यातम्, दुरवगमषड्जादिरूप-भेद-प्रतिपविसौकर्यस्य सञ्ज्ञा-भेदाधीनत्वाद् इति भावः(?) दार्ष्टान्तिके ऽपि तथैव ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवम् आत्मनां देवादि-सञ्ज्ञा-भेदः।  
@@ -5037,17 +5271,14 @@ Indeed, those (particles of air) are all of one character, because they possess 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For an analogous reason the several Selfs are denominated by different names, viz. gods and so on.  
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवम् आत्मनां देवादिसञ्ज्ञाभेदः। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the case of the individual selves, also, the variety of names, such as gods, &c., results in a similar way.
 </details>
@@ -5055,6 +5286,12 @@ In the case of the individual selves, also, the variety of names, such as gods, 
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसे ही देव मनुष्य आदि में प्रविष्ट आत्मा का नामपरक भेद है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवम् आत्मनां देवादिसञ्ज्ञाभेदः। 
 </details>
 </details>
 
@@ -5069,9 +5306,22 @@ In the case of the individual selves, also, the variety of names, such as gods, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those material things also which are parts of the substance fire, or water, or earth, are one in so far only as they consist of one kind of substance; but are not absolutely one; those different portions of air, therefore, which constitute the notes of the scale are likewise not absolutely one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The things which form portions of the elemental substances fire, water, and earth are one in nature with those substances, on account of their being themselves made up of those particular substances; (but really) there can be no essential identity between them (i.e. between the part and the whole). Thus it has necessarily to be accepted that the various particles of air are also distinct from each other in essence, (though similar in nature).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे, तेजस, जलीय, पार्थिव थ्यों के अंश (कण) भिन्न-भिन्न आकार के हैं एक से नहीं हैं, वैसे ही वायवीय अंश भी स्वरूपतः भिन्न हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5109,16 +5359,6 @@ Those material things also which are parts of the substance fire, or water, or e
 
 इति तत्रैव साम्य-दृष्टान्ताभिधानात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The things which form portions of the elemental substances fire, water, and earth are one in nature with those substances, on account of their being themselves made up of those particular substances; (but really) there can be no essential identity between them (i.e. between the part and the whole). Thus it has necessarily to be accepted that the various particles of air are also distinct from each other in essence, (though similar in nature).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे, तेजस, जलीय, पार्थिव थ्यों के अंश (कण) भिन्न-भिन्न आकार के हैं एक से नहीं हैं, वैसे ही वायवीय अंश भी स्वरूपतः भिन्न हैं।
-</details>
 </details>
 
 ## सो ऽहं, स च त्वम्
@@ -5148,9 +5388,24 @@ The things which form portions of the elemental substances fire, water, and eart
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where the Purāṇa further says 'He (or "that") I am and thou art He (or "that"); all this universe that has Self for its true nature is He (or "that"); abandon the error of distinction' (Vi. Pu. II, 16, 23); the word 'that' refers to the intelligent character mentioned previously which is common to all Selfs, and the co-ordination stated in the two clauses therefore intimates that intelligence is the character of the beings denoted 'I' and 'Thou'; 'abandon therefore,' the text goes on to say, '+++(drop)+++ the illusion that the difference of outward form, divine and so on, causes a corresponding difference in the Selfs.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the stanza (Note 123) which begins with-" He is myself and he is yourself" [V. P. II. 16. 23 & 24.], he (i.e. Parāśara) recalls to mind, by means of the word 'he', the aforesaid character of intelligence belonging to all the individual selves; then concludes, from myself, yourself, &c., being. (here) grammatically equated, that intelligence alone constitutes the character of the things denoted by myself, yourself, &c.; and he at last says "Give up that illusion of distinction between individual selves which is based upon the distinction of such material forms as gods, &c.". Otherwise, in relation to that (self) which is to be taught here as being essentially different from the body, it would not be appropriate to point out those differentiations (in the forms of I, thou, &c.,) that are to be found in the statement that I, thou, and all this have the essential nature of the self. And it is not also possible for the words I, thou, &c., to be the accidental indicators (of the nature of the self), because they are grammatically equated with what constitutes the thing that has to be so indicated by means of accidental attributes; that is, (because they are equated) with all this has the essential nature of the self.
+
+> **Note 123:** This stanza runs in the Sanskrit original as follows:-Sah aham sa cha tvam sa cha sarvam etat atmaswarupam tyaja bhedamoham | itiritaḥ tena sa rajavaryah tatyāja bhedam paramarthadrishtik || This stanza has been already translated on p. 30, supra thus:-"He is myself, and He is yourself and all this is the same as the Self. Give up the illusion of distinctions. Thus taught by him, that great king, saw the Highest Reality and gave up distinctions."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" वही मैं वही तुम हो" इत्यादि वाक्य में भी तत ( स ) शब्द द्वारा समस्त आत्माओं की ज्ञानाकारता का निर्देश करके पुनः ज्ञानाकार उस आत्मा के साथ अहं और त्वं पद का अभेद निर्देश करते हुए उपसंहार किया गया है, इसमें देवादि आकार भेद से आत्माओ में हुई भेद भ्रान्ति को छोड़ने का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5184,18 +5439,6 @@ Where the Purāṇa further says 'He (or "that") I am and thou art He (or "that"
 देह-गत-देवत्वाद्याकार-भेद आत्मनि भेद-मोह-हेतुः;  
 तं भेद-मोहं परित्यजेत्य्-अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the stanza (Note 123) which begins with-" He is myself and he is yourself" [V. P. II. 16. 23 & 24.], he (i.e. Parāśara) recalls to mind, by means of the word 'he', the aforesaid character of intelligence belonging to all the individual selves; then concludes, from myself, yourself, &c., being. (here) grammatically equated, that intelligence alone constitutes the character of the things denoted by myself, yourself, &c.; and he at last says "Give up that illusion of distinction between individual selves which is based upon the distinction of such material forms as gods, &c.". Otherwise, in relation to that (self) which is to be taught here as being essentially different from the body, it would not be appropriate to point out those differentiations (in the forms of I, thou, &c.,) that are to be found in the statement that I, thou, and all this have the essential nature of the self. And it is not also possible for the words I, thou, &c., to be the accidental indicators (of the nature of the self), because they are grammatically equated with what constitutes the thing that has to be so indicated by means of accidental attributes; that is, (because they are equated) with all this has the essential nature of the self.
-
-> **Note 123:** This stanza runs in the Sanskrit original as follows:-Sah aham sa cha tvam sa cha sarvam etat atmaswarupam tyaja bhedamoham | itiritaḥ tena sa rajavaryah tatyāja bhedam paramarthadrishtik || This stanza has been already translated on p. 30, supra thus:-"He is myself, and He is yourself and all this is the same as the Self. Give up the illusion of distinctions. Thus taught by him, that great king, saw the Highest Reality and gave up distinctions."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" वही मैं वही तुम हो" इत्यादि वाक्य में भी तत ( स ) शब्द द्वारा समस्त आत्माओं की ज्ञानाकारता का निर्देश करके पुनः ज्ञानाकार उस आत्मा के साथ अहं और त्वं पद का अभेद निर्देश करते हुए उपसंहार किया गया है, इसमें देवादि आकार भेद से आत्माओ में हुई भेद भ्रान्ति को छोड़ने का उपदेश दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5209,9 +5452,17 @@ In the stanza (Note 123) which begins with-" He is myself and he is yourself" [V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If this explanation were not accepted (but absolute non-difference insisted upon) there would be no room for the references to difference which the passages quoted manifestly contain.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देहातिरिक्त आत्मा के उपदेश में "अहं त्वं सब कुछ आत्म स्वरूप है" ऐसा भेद संगत न होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5233,11 +5484,6 @@ If this explanation were not accepted (but absolute non-difference insisted upon
 
 अहंत्वमित्यादि-पदानाम् उपलक्षणत्वाद् उपलक्ष्ये वस्तुनि न भेद इत्य्-आशङ्क्य परिहरति अहम् इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देहातिरिक्त आत्मा के उपदेश में "अहं त्वं सब कुछ आत्म स्वरूप है" ऐसा भेद संगत न होगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5248,6 +5494,14 @@ If this explanation were not accepted (but absolute non-difference insisted upon
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि श्लोक में प्रयुक्त 'अहं त्वं' शब्द केवल उपलक्षण मात्र है, सो जब यह सारा जगत आत्म स्वरूप है, तो जगत और ब्रह्म में सामानाधिकरण्य होने से उपलक्षणता भी संगत नहीं होती।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5294,11 +5548,6 @@ If this explanation were not accepted (but absolute non-difference insisted upon
 
 चतुर्थ-पादं व्याचष्टे सोपीति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि श्लोक में प्रयुक्त 'अहं त्वं' शब्द केवल उपलक्षण मात्र है, सो जब यह सारा जगत आत्म स्वरूप है, तो जगत और ब्रह्म में सामानाधिकरण्य होने से उपलक्षणता भी संगत नहीं होती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5314,17 +5563,14 @@ If this explanation were not accepted (but absolute non-difference insisted upon
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Accordingly the text goes on to say that the king acted on the instruction he had received, 'he abandoned the view of difference, having recognised the Real.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-सोऽपि यथोपदेशमकरोदित्याह तत्याज भेदं परमार्थदृष्टिः इति ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is said that he (viz. the person so taught) acted up to that teaching, and "gave up the idea of distinction after seeing the highest reality." If it be asked, how this conclusion (of ours) is arrived at, (we reply) that it is arrived at because the teaching has reference to the process of discrimination between the body and the soul.
 </details>
@@ -5332,6 +5578,12 @@ It is said that he (viz. the person so taught) acted up to that teaching, and "g
 <details><summary>ललित-कृष्णः</summary>
 
 "वही मैं वही तुम हो" इस उपदेश के अनुसार उसने भी वैसा ही किया "उसने परमार्थ दृष्टि प्राप्त कर द्वंत बुद्धि का परित्याग कर दिया" जो यह दिखलाया गया है, ऐसा निर्णय उसने किस आधार पर किया ?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सोऽपि यथोपदेशमकरोदित्याह तत्याज भेदं परमार्थदृष्टिः इति ॥
 </details>
 </details>
 
@@ -5345,9 +5597,17 @@ It is said that he (viz. the person so taught) acted up to that teaching, and "g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But on what ground do we arrive at this decision (viz. that the passage under discussion is not meant to teach absolute non-duality)?--On the ground, we reply, that the proper topic of the whole section is to teach the distinction of the Self and the body 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+देहात्मविषयक उपदेश के आधार पर जैसे कि "हाथ पैर शिर आदि भेदों वाला शरीर आत्मा से भिन्न है, वैसे ही जगत और ब्रह्म का संबंध है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5363,11 +5623,6 @@ It is said that he (viz. the person so taught) acted up to that teaching, and "g
 
 परिहरति देहात्मेति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-देहात्मविषयक उपदेश के आधार पर जैसे कि "हाथ पैर शिर आदि भेदों वाला शरीर आत्मा से भिन्न है, वैसे ही जगत और ब्रह्म का संबंध है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5382,9 +5637,19 @@ It is said that he (viz. the person so taught) acted up to that teaching, and "g
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 – for this is evident from what is said in an early part of the section, 'as the body of man, characterised by hands, feet, and the like,' &c. (Vi. Pu. II, 13, 85).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that (teaching) begins thus:-"Because the body which is characterised by head, hand, &c., is distinct from the puruṣha (i.e. the self)"-[V. P. II. 13.89.]. (Note 124)
+
+> **Note 124:** The latter half of this śloka is to the following effect :-"Therefore which of these am I to designate by this name of 'I'?"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5395,13 +5660,6 @@ It is said that he (viz. the person so taught) acted up to that teaching, and "g
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तद् अपि कुत इत्य् अत्राह तच् चेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that (teaching) begins thus:-"Because the body which is characterised by head, hand, &c., is distinct from the puruṣha (i.e. the self)"-[V. P. II. 13.89.]. (Note 124)
-
-> **Note 124:** The latter half of this śloka is to the following effect :-"Therefore which of these am I to designate by this name of 'I'?"
 </details>
 </details>
 
@@ -5421,9 +5679,19 @@ And that (teaching) begins thus:-"Because the body which is characterised by hea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'When that knowledge which gives rise to distinction' &c. (Vi. Pu. VI, 7, 94) teaches neither the essential unity of all Selfs nor the oneness of the individual Self and the highest Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The stanza (Note 125) beginning with--"When the knowledge which gives rise to distinctions",-[V. P. VI. 7. 96.] is also not intended to establish the essential oneness in the nature of individual selves. Nor (is it intended to establish the essential oneness) of the individual self and the Supreme Self. The essential oneness of the individual selves is negatived in the manner already stated. There is also no essential identity between the individual self and the Supreme Self, in the same way in which (there is no essential identity) between the body and the individual self.
+
+> **Note 125:** This stanza has been already translated while stating the position of the Advaitins. Vide supra p. 30, where it is given as follows:-"When the knowledge which gives rise to distinctions has undergone complete destruction, (then), who will create the unreal difference between the self and the Brahman?"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5439,13 +5707,6 @@ And that (teaching) begins thus:-"Because the body which is characterised by hea
 
 अथ शास्त्रोपसंहार-गतस्य विभेद-जनक इत्यादि-श्लोकस्यार्थं वक्ष्यन् अथान्तर-परत्वं व्युदस्यति विभेदेत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The stanza (Note 125) beginning with--"When the knowledge which gives rise to distinctions",-[V. P. VI. 7. 96.] is also not intended to establish the essential oneness in the nature of individual selves. Nor (is it intended to establish the essential oneness) of the individual self and the Supreme Self. The essential oneness of the individual selves is negatived in the manner already stated. There is also no essential identity between the individual self and the Supreme Self, in the same way in which (there is no essential identity) between the body and the individual self.
-
-> **Note 125:** This stanza has been already translated while stating the position of the Advaitins. Vide supra p. 30, where it is given as follows:-"When the knowledge which gives rise to distinctions has undergone complete destruction, (then), who will create the unreal difference between the self and the Brahman?"
-</details>
 </details>
 
 ### जीवैक्यं न
@@ -5457,9 +5718,17 @@ The stanza (Note 125) beginning with--"When the knowledge which gives rise to di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For analogous reasons the śloka (essential unity of all Selfs doesn't hold).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"विभेदजनके ज्ञाने" इत्यादि वाक्य भी जीवात्मा-परमात्मा की स्वरूपगत एकता का प्रतिपादक नहीं है। और न जीवात्मा-परमात्मा की स्वरूपगत एकता का उक्त कथनानुसार निषेध ही होता है। जीवात्मा परमात्मा की स्वरूपगत एकता देह और आत्मा की तरह नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5482,11 +5751,6 @@ For analogous reasons the śloka (essential unity of all Selfs doesn't hold).
 
 द्वितीयं पक्षं दूषयति जीवेति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"विभेदजनके ज्ञाने" इत्यादि वाक्य भी जीवात्मा-परमात्मा की स्वरूपगत एकता का प्रतिपादक नहीं है। और न जीवात्मा-परमात्मा की स्वरूपगत एकता का उक्त कथनानुसार निषेध ही होता है। जीवात्मा परमात्मा की स्वरूपगत एकता देह और आत्मा की तरह नहीं हो सकती।
-</details>
 </details>
 
 ### जीव-परैक्यं न
@@ -5500,9 +5764,12 @@ For analogous reasons the śloka (essential unity of all Selfs doesn't hold).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And that the embodied soul and the highest Self should be essentially one, is no more possible than that the body and the Self should be one.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5553,9 +5820,24 @@ And that the embodied soul and the highest Self should be essentially one, is no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In agreement herewith Scripture says, 'Two birds, inseparable friends, cling to the same tree. One of them eats the sweet fruit, the other looks on without eating' (Mu. Up. III, 1, 1). 'There are two drinking their reward in the world of their own works, entered into the cave, dwelling on the highest summit. Those who know Brahman call them shade and light,' &c. (Ka. Up. I, 3, 1).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this effect, indeed, are the following and other Vedāntic passages :-"Two birds, which possess similar attributes and are inseparable friends, cling to the same tree; one of them eats (Note 126) the sweet pippala fruit, while the other shines in splendour without eating at all." [Muṇḍ. Up. III. 1. 1.]; "Those who know the Brahman, and who have worshipped the five fires and also the triṇāchiketa fire, declare that there are the two that enjoy the reward of works in the world of good deeds, that they have entered into the cave (of the heart), in the transcendentally excellent ether of which they reside and are as shadow and sunlight." [Kaṭh. Up. III. 1.];
+
+> **Note 126:** Literally, drink in.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति का भी उक्त मत है- "दो पक्षी एक वृक्ष पर बैठे हैं, जो कि सहचर सखा हैं, उनमें से एक (जीव) परिपक्व ( भोग के उपयुक्त) पिप्पल (कर्म) फल का भोग करता है, और दूसरा (परमात्मा ) भोग नहीं करता केवल देखता ( साक्षी ) मात्र है।" ब्रह्मविद और पंचाग्नि साधक लोग तथा तीन बार नाचिकेताग्नि का चयन करने वालों ने कहा है कि इस लोक (देह) में पुण्य फल भोक्ता छाया और आतप के समान दो स्वरूप ( जीवात्मा और परमात्मा ) बुद्धि रूप उत्तम गुहा में स्थित हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5677,18 +5959,6 @@ In agreement herewith Scripture says, 'Two birds, inseparable friends, cling to 
 ॠतं पिबन्तावित्येतद्वैशद्यायाह अन्तःबप्रविष्ट इति ।  
 इत्य्-आद्या श्रुतिरित्यन्वयः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this effect, indeed, are the following and other Vedāntic passages :-"Two birds, which possess similar attributes and are inseparable friends, cling to the same tree; one of them eats (Note 126) the sweet pippala fruit, while the other shines in splendour without eating at all." [Muṇḍ. Up. III. 1. 1.]; "Those who know the Brahman, and who have worshipped the five fires and also the triṇāchiketa fire, declare that there are the two that enjoy the reward of works in the world of good deeds, that they have entered into the cave (of the heart), in the transcendentally excellent ether of which they reside and are as shadow and sunlight." [Kaṭh. Up. III. 1.];
-
-> **Note 126:** Literally, drink in.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति का भी उक्त मत है- "दो पक्षी एक वृक्ष पर बैठे हैं, जो कि सहचर सखा हैं, उनमें से एक (जीव) परिपक्व ( भोग के उपयुक्त) पिप्पल (कर्म) फल का भोग करता है, और दूसरा (परमात्मा ) भोग नहीं करता केवल देखता ( साक्षी ) मात्र है।" ब्रह्मविद और पंचाग्नि साधक लोग तथा तीन बार नाचिकेताग्नि का चयन करने वालों ने कहा है कि इस लोक (देह) में पुण्य फल भोक्ता छाया और आतप के समान दो स्वरूप ( जीवात्मा और परमात्मा ) बुद्धि रूप उत्तम गुहा में स्थित हैं।
-</details>
 </details>
 
 #### विष्णु-पुराणे हि
@@ -5716,9 +5986,17 @@ To this effect, indeed, are the following and other Vedāntic passages :-"Two bi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in this śāstra also (i.e. the Vishṇu Purāṇa) there are passages of analogous import; cp. the stanzas quoted above, 'He transcends the causal matter, all effects, all imperfections such as the guṇas' &c. 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह सर्वात्मक सभी के अन्तःकरण में स्थित होकर शासन करता है।" इत्यादि। और शास्त्र (विष्णुपुराण) में भी इसी प्रकार का उपदेश है - " वह (परमात्मा) समस्त भूतों के उपादान प्रकृति और उसके विकारों एवं हर प्रकार के गुण दोषों से रहित, सभी प्रकार के ज्ञानावरणों से रहित, समस्त भूतों के आत्मा हैं, भुवन के अन्तराल में जो कुछ भी है वह उन्हीं से व्याप्त है। वे सब प्रकार के मंगलमय गुणों से पूर्ण, श्रेष्ठ से भी श्रेष्ठतर हैं। वे सर्वेश्वर क्लेश आदि दोषों से रहित हैं। भगवान की कर्म नामक एक तीसरी अविद्या शक्ति है, जिससे सर्वगत क्षेत्रज्ञ ( तटस्थ जीव) शक्ति वेष्टित है। " इत्यादि श्लोकों में परस्पर भेद का निर्देश किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5742,11 +6020,6 @@ And in this śāstra also (i.e. the Vishṇu Purāṇa) there are passages of an
 श्रुति-वाक्यस्य हेतुत्वं हि च शब्देनोक्तम् ।
 
 उभये ऽपीत्याद्य्-उपात्त-सूत्र-द्वयस्य विषय-वाक्यं य आत्मनीति ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह सर्वात्मक सभी के अन्तःकरण में स्थित होकर शासन करता है।" इत्यादि। और शास्त्र (विष्णुपुराण) में भी इसी प्रकार का उपदेश है - " वह (परमात्मा) समस्त भूतों के उपादान प्रकृति और उसके विकारों एवं हर प्रकार के गुण दोषों से रहित, सभी प्रकार के ज्ञानावरणों से रहित, समस्त भूतों के आत्मा हैं, भुवन के अन्तराल में जो कुछ भी है वह उन्हीं से व्याप्त है। वे सब प्रकार के मंगलमय गुणों से पूर्ण, श्रेष्ठ से भी श्रेष्ठतर हैं। वे सर्वेश्वर क्लेश आदि दोषों से रहित हैं। भगवान की कर्म नामक एक तीसरी अविद्या शक्ति है, जिससे सर्वगत क्षेत्रज्ञ ( तटस्थ जीव) शक्ति वेष्टित है। " इत्यादि श्लोकों में परस्पर भेद का निर्देश किया गया है।
 </details>
 </details>
 
@@ -5777,24 +6050,14 @@ And in this śāstra also (i.e. the Vishṇu Purāṇa) there are passages of an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras also maintain the same doctrine, cp. I, 1, 17; I, 2, 21; II, 1, 22; and others. They therein follow Scripture, which in several places refers to the highest and the individual soul as standing over against each other, cp. e.g. 'He who dwells in the Self and within the Self, whom the Self does not know, whose body the Self is, who rules the Self from within' (Br̥. Up. III, 7, 22); 'Embraced by the intelligent Self (Br̥. Up. IV, 3, 21); 'Mounted by the intelligent Self (IV, 3, 35).
 </details>
 
-<details><summary>मूलम्</summary>
-
-उभयेऽपि हि भेदेनैनमधीयते (ब्र.सू.१.२.२१), भेदव्यपदेशाच्चान्यः (ब्र.सू.१.२.२२), अधिकं तु भेदनिर्देशात् (ब्र.सू.२.१.२१) इत्यादिसूत्रेषु च य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्याऽत्मा शरीरं य आत्मानमन्तो यमयति (बृ.५.७.२२), प्राज्ञेनात्मना सम्परिष्वक्तः (बृ.६.३.२१), प्राज्ञेनाऽत्मनाऽन्वारूढः (बृ.६.३.३५) इत्यादिभिरुभयोरन्योन्यप्रत्यनीकाकारेण स्वरूपनिर्णयात्।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-अधिकं त्विस्यादि-सूत्रस्य विषय-वाक्यं प्राज्ञेनेति ।
-
-सूत्रेष्वाभिः श्रुतिभिर् एवम् अर्थ-निर्णयादित्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He who has entered within, is the ruler of all things that are born, and is the Self of all." [Taitt. Ar. III. 24.]. In this Śāstraic work (also, viz. the Viṣhṇu-Purāṇa), the distinction (betwen the individual self and the Supreme Self) is declared in the following manner:-"O sage! He (viz. the Lord) transcends the prakṛiti (Note 90) (which forms the natural and material foundation) of all beings, (transcends) all its modifications, and all the blemishes (arising out) of its qualities. He, who is the Self of all, has passed beyond all veils, and by Him is pervaded all that is within the universe. He is of that nature which is characterised by all auspicious qualities.... He is high among the highest, and in Him, who is the Lord of the higher and the lower, the afflictions and all other such undesirable things have no place." [V. P. VI. 5. 83 to 85.]; (Note 127) "Another (power) named avidyā (or ignorance) and karma is said to be the third power by which, O king, the all-pervading power known as the kṣhetrajña is completely enclosed." (Note 128) [V. P. VI. 7. 61 &62.]: and (the same difference is taught) in the following aphorisms also, viz.-"And both of them (i.e. both the recensions of the Brihadaranyaka-Upaniṣhad, viz. the Kāṇva and the Mādhyandina) speak of it (i.e. of the individual self) as being different (from the internal Ruler who is the Highest)." [Ved. Sut. I. 2. 21.]; "And on account of the declaration of difference, (the Supreme Self is) different (from the individual self)." [Ved. Sut. I. 1. 22.]; "(The Brahman is) indeed other than (the individual self), because of the (scriptural) declaration of difference (between them)." [Ved. Sūt. II. 1. 22.]. Moreover, the following and other Vedāntic texts, viz." He who dwelling in the self, is within the self, Whom the self does not know, Whose body is the self and Who internally rules the self. (He is your Self &c)." [Madh. Bṛih. Up. III. 7. 22.]; "He is embraced by the omniscient Self." [Bṛih. Up. IV. 3. 21.]; "He is ridden upon by the omniscient Self." [Bṛih. Up. IV. 3. 35.], determine that the essential nature of the individual self and that of the Supreme Self are both of a mutually exclusive character. (For all these reasons there can be no substantial unity between the individual self and the Supreme Self).
 
@@ -5811,6 +6074,19 @@ The Sūtras also maintain the same doctrine, cp. I, 1, 17; I, 2, 21; II, 1, 22; 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+उभयेऽपि हि भेदेनैनमधीयते (ब्र.सू.१.२.२१), भेदव्यपदेशाच्चान्यः (ब्र.सू.१.२.२२), अधिकं तु भेदनिर्देशात् (ब्र.सू.२.१.२१) इत्यादिसूत्रेषु च य आत्मनि तिष्ठन्नात्मनोऽन्तरो यमात्मा न वेद यस्याऽत्मा शरीरं य आत्मानमन्तो यमयति (बृ.५.७.२२), प्राज्ञेनात्मना सम्परिष्वक्तः (बृ.६.३.२१), प्राज्ञेनाऽत्मनाऽन्वारूढः (बृ.६.३.३५) इत्यादिभिरुभयोरन्योन्यप्रत्यनीकाकारेण स्वरूपनिर्णयात्।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+अधिकं त्विस्यादि-सूत्रस्य विषय-वाक्यं प्राज्ञेनेति ।
+
+सूत्रेष्वाभिः श्रुतिभिर् एवम् अर्थ-निर्णयादित्यर्थः ।
+</details>
+</details>
+
 #### मुक्ताव् अपि
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5821,9 +6097,22 @@ The Sūtras also maintain the same doctrine, cp. I, 1, 17; I, 2, 21; II, 1, 22; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can the individual Self become one with the highest Self by freeing itself from Nescience, with the help of the means of final Release; for that which admits of being the abode of Nescience can never become quite incapable of it. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, in the case also of one who has been released from avidyā by adopting the means (intended therefor), there cannot be essential unity with the Supreme Self, (which is incapable of being the seat of avidyā or ignorance); because that which is capable of being the seat of ignorance can never acquire the character of what is (naturally) unfit to be the seat thereof.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+साधन विशेष के अनुष्ठान द्वारा, अविद्या के क्षय हो जाने के बाद भी जीवात्मा की परमात्मा के साथ एकता सम्भव नहीं है, क्योंकि अविद्याश्रित जीव की अविद्या से बचे रहने की क्षमता नहीं हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5882,16 +6171,6 @@ Nor can the individual Self become one with the highest Self by freeing itself f
 अन्यद्द्रव्यं तद् द्रव्यतां नैतीत्येतन्मिथ्येति यतः, तत ऐक्यं परमार्थ इत्यन्वये इतिशब्द-द्वयाध्याहार-प्रसङ्गः ।  
 स चानध्याहारेण निर्वाहे सति नोपपद्यते ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, in the case also of one who has been released from avidyā by adopting the means (intended therefor), there cannot be essential unity with the Supreme Self, (which is incapable of being the seat of avidyā or ignorance); because that which is capable of being the seat of ignorance can never acquire the character of what is (naturally) unfit to be the seat thereof.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-साधन विशेष के अनुष्ठान द्वारा, अविद्या के क्षय हो जाने के बाद भी जीवात्मा की परमात्मा के साथ एकता सम्भव नहीं है, क्योंकि अविद्याश्रित जीव की अविद्या से बचे रहने की क्षमता नहीं हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5908,9 +6187,22 @@ Moreover, in the case also of one who has been released from avidyā by adopting
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So the Purāṇa says, 'It is false to maintain that the individual Self and the highest Self enter into real union; for one substance cannot pass over into the nature of another substance.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the same effect, it is taught in the following passage :-"If it be held that the identity of the Highest Self with the individual self is the highest truth, it is wrong (to hold so); because any substance which is different from another cannot indeed acquire the character of that other substance." [V. P. II. 14. 27.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि कहते हैं -- "परमात्मा और जीवात्मा की एकता को सत्य कहना, मिथ्या भ्रम है, क्योंकि एक द्रव्य कभी दूसरा द्रव्य नहीं हो सकता।" मुक्तात्मा को भगवान के समान गुण ही प्राप्त होते हैं, ऐसा भगवद्गीता में कहा गया है - " ज्ञान का आश्रय लेकर जो मेरे समान गुणों को प्राप्त करते हैं, वे सृष्टि में जन्म नहीं पाते और प्रलय में दुःखी नहीं होते।" विष्णुपुराण में भी जैसे - " जैसे अग्नि लोहे के विकारों को समाप्त कर देती है, उसी प्रकार, परमात्मा भी अपने ध्यान करने वालों को आकृष्ट कर आत्मभाव प्रदान करते हैं। "
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5945,16 +6237,6 @@ So the Purāṇa says, 'It is false to maintain that the individual Self and the
 
 तत्रैक्य-श्रुतेः प्रतिकूलार्था साम्य-श्रुतिर् दर्शयिष्यत इति मत्वा, व्याख्येयतया प्रकृतस्योपबृंहण-वचनस्य सजातीयं पराभिमतार्थ-प्रतिकूलार्थं स्मृति-वचनं दर्शयति इदम् इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the same effect, it is taught in the following passage :-"If it be held that the identity of the Highest Self with the individual self is the highest truth, it is wrong (to hold so); because any substance which is different from another cannot indeed acquire the character of that other substance." [V. P. II. 14. 27.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि कहते हैं -- "परमात्मा और जीवात्मा की एकता को सत्य कहना, मिथ्या भ्रम है, क्योंकि एक द्रव्य कभी दूसरा द्रव्य नहीं हो सकता।" मुक्तात्मा को भगवान के समान गुण ही प्राप्त होते हैं, ऐसा भगवद्गीता में कहा गया है - " ज्ञान का आश्रय लेकर जो मेरे समान गुणों को प्राप्त करते हैं, वे सृष्टि में जन्म नहीं पाते और प्रलय में दुःखी नहीं होते।" विष्णुपुराण में भी जैसे - " जैसे अग्नि लोहे के विकारों को समाप्त कर देती है, उसी प्रकार, परमात्मा भी अपने ध्यान करने वालों को आकृष्ट कर आत्मभाव प्रदान करते हैं। "
-</details>
 </details>
 
 ### मुक्तौ साधर्म्यम्
@@ -5978,9 +6260,19 @@ To the same effect, it is taught in the following passage :-"If it be held that 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Accordingly the Bhagavad Gītā declares that the released soul attains only the same attributes as the highest Self. 'Abiding by this knowledge, they, attaining to an equality of attributes with me, do neither come forth at the time of creation, nor are troubled at the time of general destruction' (XIV, 2). 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Besides, it is stated in the Bhagavad-Gītā, that a released soul attains only His character, (but not His essential nature):-"Depending upon this knowledge, those who attain sameness (Note 129) of nature with Myself are not born at the time of creation, and are not hurt at the time of dissolution." [B. G. XIV. 2.].
+
+> **Note 129:** The idea is that the released soul possesses the same nature as the Supreme Self, but does not become one in substance with the Supreme Self.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5993,13 +6285,6 @@ Accordingly the Bhagavad Gītā declares that the released soul attains only the
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 मुक्त-परत्ववैशद्यायोपादानं सर्गे ऽपीति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Besides, it is stated in the Bhagavad-Gītā, that a released soul attains only His character, (but not His essential nature):-"Depending upon this knowledge, those who attain sameness (Note 129) of nature with Myself are not born at the time of creation, and are not hurt at the time of dissolution." [B. G. XIV. 2.].
-
-> **Note 129:** The idea is that the released soul possesses the same nature as the Supreme Self, but does not become one in substance with the Supreme Self.
 </details>
 </details>
 
@@ -6019,9 +6304,19 @@ Besides, it is stated in the Bhagavad-Gītā, that a released soul attains only 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly our Purāṇa says, 'That Brahman leads him who meditates on it, and who is capable of change, towards its own being (ātmabhāva), in the same way as the magnet attracts the iron' (Vi. Pu. VI, 7, 30). Here the phrase 'leads him towards his own being' means 'imparts to him a nature like his own' (not 'completely identifies him with itself'); for the attracted body does not become essentially one with the body attracting.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here (i.e. in the Viṣhṇu-Purāṇa) also, there is the following passage to the same effect :-"O sage, that Brahman, by His own power, makes this worshipper, who is deserving of a change of state for the better, acquire His own nature in the same way in which a magnet makes the metal acquire its own magnetic character." [V. P. VI. 7. 30.]. The word atmabhava (in this stanza) (Note 130) means His own nature. Surely, the thing which is attracted does not become identical with that which attracts.
+
+> **Note 130:** The stanza quoted above runs thus:-Ātmabhāvaṁ nayatyenaṁ tad brahma dhyāyinaṁ mune | vikāryam ātmanaḥ śaktyā loham ākarṣhako yathā.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6086,13 +6381,6 @@ Similarly our Purāṇa says, 'That Brahman leads him who meditates on it, and w
 आकषर्क-स्वरूपापत्तिर् आकृष्यमाणस्येति निर्देशः उक्त-सर्वार्थ-साधारणः ।  
 अग्नि-सुवर्ण-दृष्टान्त-विवक्षायाम् आकृष्यमाण-शब्दो विकार्य-परः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here (i.e. in the Viṣhṇu-Purāṇa) also, there is the following passage to the same effect :-"O sage, that Brahman, by His own power, makes this worshipper, who is deserving of a change of state for the better, acquire His own nature in the same way in which a magnet makes the metal acquire its own magnetic character." [V. P. VI. 7. 30.]. The word atmabhava (in this stanza) (Note 130) means His own nature. Surely, the thing which is attracted does not become identical with that which attracts.
-
-> **Note 130:** The stanza quoted above runs thus:-Ātmabhāvaṁ nayatyenaṁ tad brahma dhyāyinaṁ mune | vikāryam ātmanaḥ śaktyā loham ākarṣhako yathā.
-</details>
 </details>
 
 #### सूत्राणि
@@ -6113,19 +6401,22 @@ Here (i.e. in the Viṣhṇu-Purāṇa) also, there is the following passage to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same view will be set forth by the Sūtrakāra in IV, 4, 17; 2l, and I, 3, 2. 
 </details>
 
-<details><summary>मूलम्</summary>
-
-वक्ष्यति च जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च (ब्र.सू.४.४.१७), भोगमात्रसाम्यलिङ्गाच्च (शारी.४.४.२१), मुक्तोपसृप्यव्यपदेशाच्च (शारी.१.३.२) इति। 
-</details>
-
 <details><summary>ललित-कृष्णः</summary>
 
 'आत्मभावम्' का तात्पर्य है, आत्मा का स्वभाव। आकृष्ट होने वाली वस्तु आकर्षक के स्वरूप को प्राप्ति नहीं कर पाती। जैसा कि - सूत्रकार- "जगव्यापारवर्ज, भोगमात्र साम्य मुक्तोपसृप्य०" इत्यादि सूत्रों में उक्त तथ्य का ही प्रतिपादन करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वक्ष्यति च जगद्व्यापारवर्जं प्रकरणादसन्निहितत्वाच्च (ब्र.सू.४.४.१७), भोगमात्रसाम्यलिङ्गाच्च (शारी.४.४.२१), मुक्तोपसृप्यव्यपदेशाच्च (शारी.१.३.२) इति। 
 </details>
 </details>
 
@@ -6140,11 +6431,24 @@ The same view will be set forth by the Sūtrakāra in IV, 4, 17; 2l, and I, 3, 2
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Vr̥tti also says (with reference to Sū. IV, 4, 17) 
 
 > 'with the exception of the business of the world (the individual soul in the state of release) is equal (to the highest Self) through light'; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Says (the same thing the Sūtrakāra) also thus: "Except in the matter of the activity relating to (the creation &c., of) the world, (the released souls possess all the powers belonging to the Lord), because (the Lord Himself forms) the topic of the contexts (wherein the above-mentioned activity is referred to), and because also (the individual souls) are not mentioned (therein)." [Ved. Sut. IV. 4. 17.]; "And on account of the characteristic of equality (between the individual self and the Supreme Self) being solely confined to enjoyment "--[Ved. Sut. IV. 4. 21.]; "And on account of (the Brahman) being taught to be that which is to be approached by the released (souls.)"-[Ved. Sut. I. 3. 2.]. The Vṛitti also (of Bodhāyana) states it thus: "Except in the matter of the activity relating to the creation of the world, (the released soul)is equal to the Highest Light (i.e. to the Brahman)." And the commentator Dramiḍa also says "On account of close association with the Deity, he who is devoid of the body (i.e. the released soul) may become capable of enjoying all desirable objects like the Deity Himself." (To the same effect) are also the following and other scriptural texts :-"Those who depart from here, after having known the Self and also His eternal and auspicious qualities, for them there is free movement in all the worlds." [Chhānd. Up. VIII.1. 6.];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जगत् रचना की क्षमता न होने से जीवात्मा की ज्योति ही परमात्मा के समान होती है" ऐसी वृत्ति भी हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6163,16 +6467,6 @@ The Vr̥tti also says (with reference to Sū. IV, 4, 17)
 
 इति श्रुतेः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Says (the same thing the Sūtrakāra) also thus: "Except in the matter of the activity relating to (the creation &c., of) the world, (the released souls possess all the powers belonging to the Lord), because (the Lord Himself forms) the topic of the contexts (wherein the above-mentioned activity is referred to), and because also (the individual souls) are not mentioned (therein)." [Ved. Sut. IV. 4. 17.]; "And on account of the characteristic of equality (between the individual self and the Supreme Self) being solely confined to enjoyment "--[Ved. Sut. IV. 4. 21.]; "And on account of (the Brahman) being taught to be that which is to be approached by the released (souls.)"-[Ved. Sut. I. 3. 2.]. The Vṛitti also (of Bodhāyana) states it thus: "Except in the matter of the activity relating to the creation of the world, (the released soul)is equal to the Highest Light (i.e. to the Brahman)." And the commentator Dramiḍa also says "On account of close association with the Deity, he who is devoid of the body (i.e. the released soul) may become capable of enjoying all desirable objects like the Deity Himself." (To the same effect) are also the following and other scriptural texts :-"Those who depart from here, after having known the Self and also His eternal and auspicious qualities, for them there is free movement in all the worlds." [Chhānd. Up. VIII.1. 6.];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जगत् रचना की क्षमता न होने से जीवात्मा की ज्योति ही परमात्मा के समान होती है" ऐसी वृत्ति भी हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6188,11 +6482,19 @@ Says (the same thing the Sūtrakāra) also thus: "Except in the matter of the ac
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the author of the Dramiḍabhāshya says, 
 
 > 'Owing to its equality (sāyujya) with the divinity the disembodied soul effects all things, like the divinity.'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्रविड भाष्यकार भी कहते हैं- "भगवत् सायुज्य प्राप्त मुक्तात्मा भी भगवान् के समान सर्वार्थ सिद्धि प्राप्त करते हैं।" श्रुतियां भी उक्त वस्तु की पुष्टि करती हैं जैसे- "जो परमात्मा के ऐसे स्वरूप तथा सत्य कामनाओं को जानकर, इस लोक से प्रयाण करते हैं, उनकी समस्त लोकों में अप्रतिहत गति होती है।" ब्रह्मवेत्ता परमात्मा को प्राप्त करते हैं- " वह परमात्मा के साथ समस्त कामनाओं को भोगता है।" इस आनन्दमय परमात्मा को प्राप्त कर सभी प्रकार के काम्यफलों का भोग करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6214,11 +6516,6 @@ and the author of the Dramiḍabhāshya says,
 एतद् विवरणरूपं वाक्यं दर्शयति सोऽश्नुत इति ।
 
 अनुसञ्चरन्न् इत्य् अनेन भेदो दर्शितः ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्रविड भाष्यकार भी कहते हैं- "भगवत् सायुज्य प्राप्त मुक्तात्मा भी भगवान् के समान सर्वार्थ सिद्धि प्राप्त करते हैं।" श्रुतियां भी उक्त वस्तु की पुष्टि करती हैं जैसे- "जो परमात्मा के ऐसे स्वरूप तथा सत्य कामनाओं को जानकर, इस लोक से प्रयाण करते हैं, उनकी समस्त लोकों में अप्रतिहत गति होती है।" ब्रह्मवेत्ता परमात्मा को प्राप्त करते हैं- " वह परमात्मा के साथ समस्त कामनाओं को भोगता है।" इस आनन्दमय परमात्मा को प्राप्त कर सभी प्रकार के काम्यफलों का भोग करता है।
 </details>
 </details>
 
@@ -6262,9 +6559,22 @@ and the author of the Dramiḍabhāshya says,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The following scriptural texts establish the same view, 'Those who depart from hence, after having known the Self and those true desires, for them there is freedom in all the worlds' (Cḥ. Up. VIII, 1, 6); 'He who knows Brahman reaches the Highest' (Taitt. Up. II, 1); 'He obtains all desires together with the intelligent Brahman' (Taitt. Up. II, 1, 1); 'Having reached the Self which consists of bliss, he wanders about in these worlds having as much food and assuming as many forms as he likes' (Taitt. Up. III, 10, 5); 'There he moves about' (Cḥ. Up. VIII, 12, 3); 'For he is flavour; for only after having perceived a flavour can any one perceive pleasure' (Taitt. Up. II, 7); 'As the flowing rivers go to their setting in the sea, losing name and form; thus he who knows, freed from name and form, goes to the divine Person who is higher than the high' (Mu. Up. III, 2, 8); 'He who knows, shaking off good and evil, reaches the highest oneness, free from stain' (Mu. Up. III, 1, 3).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who knows the Brahman attains the Highest." [Taitt. Up. II. 1. 1.]; "He attains, with the intelligent Brahman, all the auspicious qualities." [Taitt. Up. II. 1. 1.]; "He (i.e. the released self), having reached that Self which consists of bliss and moving about in all these worlds, enjoying whatever things he likes, and assuming whatever form he likes, (sits down singing this sāman.-Ha, viha, viha, vu)." [Taitt. Up. III. 10. 5.]; "He moves about there." [Chhānd. Up. VIII. 12. 3.]; "Bliss indeed is He.. Having obtained this very Bliss, he becomes blissful." [Taitt. Up. II. 7. 1.]; "Just as flowing rivers disappear in the sea losing their name and form, so also the wise man, freed from name and form, reaches that Divine Person who is higher than the highest." [Muṇḍ. Up. III. 2. 8.];
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"परमात्मा रस स्वरूप है, उस रस का आस्वाद कर जीवात्मा आनंदित होता है।" मुक्तपुरुष वहाँ जाता है। "नदियाँ जैसे समुद्र में मिलने पर अपने नाम रूप का परित्याग कर देती है, वैसे ही जीवात्मा भी अपने नाम रूप से छटकर उस परात्पर दिव्य पुरुष को प्राप्त करता है।" ब्रह्मज्ञ पुरुष पुण्य पाप से छट कर निरंजन परमात्मा की समता प्राप्त करता है।" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6442,16 +6752,6 @@ The following scriptural texts establish the same view, 'Those who depart from h
 येनाकारेण साम्यम्, तस्याकारस्य निरवधिकत्वं परम् अशब्दाभिप्रेतम् ।  
 अत इदं वाक्यं पर-ब्रह्म-प्राप्ति-रूपं परम-मोक्षं तत्-साम्यापत्ति-लक्षणम् एव प्रतिपादयति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who knows the Brahman attains the Highest." [Taitt. Up. II. 1. 1.]; "He attains, with the intelligent Brahman, all the auspicious qualities." [Taitt. Up. II. 1. 1.]; "He (i.e. the released self), having reached that Self which consists of bliss and moving about in all these worlds, enjoying whatever things he likes, and assuming whatever form he likes, (sits down singing this sāman.-Ha, viha, viha, vu)." [Taitt. Up. III. 10. 5.]; "He moves about there." [Chhānd. Up. VIII. 12. 3.]; "Bliss indeed is He.. Having obtained this very Bliss, he becomes blissful." [Taitt. Up. II. 7. 1.]; "Just as flowing rivers disappear in the sea losing their name and form, so also the wise man, freed from name and form, reaches that Divine Person who is higher than the highest." [Muṇḍ. Up. III. 2. 8.];
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"परमात्मा रस स्वरूप है, उस रस का आस्वाद कर जीवात्मा आनंदित होता है।" मुक्तपुरुष वहाँ जाता है। "नदियाँ जैसे समुद्र में मिलने पर अपने नाम रूप का परित्याग कर देती है, वैसे ही जीवात्मा भी अपने नाम रूप से छटकर उस परात्पर दिव्य पुरुष को प्राप्त करता है।" ब्रह्मज्ञ पुरुष पुण्य पाप से छट कर निरंजन परमात्मा की समता प्राप्त करता है।" इत्यादि।
-</details>
 </details>
 
 #### फल-साम्यम्
@@ -6464,9 +6764,22 @@ The following scriptural texts establish the same view, 'Those who depart from h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The objects of meditation in all the vidyās which refer to the highest Brahman, are Brahman viewed as having qualities, and the fruit of all those meditations. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Then the wise man, shaking off merit and demerit and being untainted, attains the highest degree of equality (with the Brahman)." [Muṇḍ. Up. III. 1. 3.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सभी ब्रह्मविद्याओं में सगुणब्रह्म को ही उपास्य तथा ब्रह्मसारूप्यता को मोक्ष बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6483,16 +6796,6 @@ The objects of meditation in all the vidyās which refer to the highest Brahman,
 सर्वासु-परेण सगुण-विषयत्वेन निर्गुण-विषयत्वेन चोक्तासु दहर-विद्या-सद्-विद्यादिष्वित्यर्थः ।
 
 "अदृश्यत्वादि-गुणकः" इति पर-विद्या-वाक्य-विषय-सूत्र-स्वारस्यात् तस्याः सगुण-विषयत्वं प्रतीयते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Then the wise man, shaking off merit and demerit and being untainted, attains the highest degree of equality (with the Brahman)." [Muṇḍ. Up. III. 1. 3.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सभी ब्रह्मविद्याओं में सगुणब्रह्म को ही उपास्य तथा ब्रह्मसारूप्यता को मोक्ष बतलाया गया है।
 </details>
 </details>
 
@@ -6511,9 +6814,17 @@ The objects of meditation in all the vidyās which refer to the highest Brahman,
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason the author of the Sūtras declares that there is option among the different vidyās – cp. Ve. Sū. III, 3, 11; III, 3, 59. 
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्याओं की समान प्रणाली का "आनन्ददयः प्रधानस्य" विकल्पोऽविशिष्ट फलत्वात् " सूत्रों में सूत्रकार प्रतिपादन करते हैं। वाक्यकार भी सगुण की उपास्यता तथा विद्याओं की समानता का प्रतिपादन" युक्त तद्गुणकोपासनात्” कह कर करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6530,11 +6841,6 @@ For this reason the author of the Sūtras declares that there is option among th
 **अयम् अर्थः** - परेण निर्गुण-विषयत्वेनाभिमतानां "सत्यं ज्ञानम्", आनन्दो ब्रह्म" इत्यादि-वाक्यानाम् आनन्दादि-गुण-विशिष्ट-विषयत्वं तेषां च गुणानां सर्व-विद्यानुयायित्वं चोक्त्वा,  
 तास्वेकैव विद्या फलायालम् इति विद्या-विकल्पश् चोक्तः ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्याओं की समान प्रणाली का "आनन्ददयः प्रधानस्य" विकल्पोऽविशिष्ट फलत्वात् " सूत्रों में सूत्रकार प्रतिपादन करते हैं। वाक्यकार भी सगुण की उपास्यता तथा विद्याओं की समानता का प्रतिपादन" युक्त तद्गुणकोपासनात्” कह कर करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6549,9 +6855,19 @@ For this reason the author of the Sūtras declares that there is option among th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the Vākyakāra teaches that the qualified Brahman only is the object of meditation, and that there is option of vidyās; where he says '(Brahman) connected (with qualities), since the meditation refers to its qualities.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following and other aphorisms-" Bliss and other qualities (have to be assumed in all the vidyās), (Note 131). because the possessor (of those qualities happens to be the same Brahman in all the vidyās)."-[Ved. Sut. III. 3. 11.]; "Because they (viz. the vidyās) do not differ in their results,there is freedom of choice (in regard to them)."-[Ved. Sūt. III. 3. 57.], it is stated by the Sūtrakāra himself that the qualified Brahman alone is the object of worship in all the vidyās relating to the Supreme Being, that the result (of all such meditations or forms of worship) is of one and the same nature, and that, therefore, there is freedom of choice in regard to the vidyās. By the Vākyakāra (Ṭaṅka) also, in the passage"That (object to be attained) is what is possessed (of qualities), because worship relates to that which possesses qualities"-it is stated that the qualified Brahman alone is worthy of being the object of worship, and that there is freedom of choice in regard to the vidyās (relating to the attainment of the Brahman).
+
+> **Note 131:** The Vidyas are forms of worship. For example, the Sad-vidyā taught to Śvetaketu in Chhānd. Up. VI. is that form of worship in which the Brahman is taught to be worshipped as the self-existent Soul of the universe. Similarly the Pratardanavidyā is a form of worship taught to Pratardana by Indra in Kauṣh. Up. III. The Daharavidya is another form of worship in which the Brahman is taught to be worshipped as residing within the small etherial space of the heart. Chhānd. Up. VIII. Adhik. I. Sat. 1.]
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6585,13 +6901,6 @@ In the same way the Vākyakāra teaches that the qualified Brahman only is the o
 
 साम्य-प्रतिपत्त्य्-अर्थं निरञ्जन इति वाक्यम् उपात्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following and other aphorisms-" Bliss and other qualities (have to be assumed in all the vidyās), (Note 131). because the possessor (of those qualities happens to be the same Brahman in all the vidyās)."-[Ved. Sut. III. 3. 11.]; "Because they (viz. the vidyās) do not differ in their results,there is freedom of choice (in regard to them)."-[Ved. Sūt. III. 3. 57.], it is stated by the Sūtrakāra himself that the qualified Brahman alone is the object of worship in all the vidyās relating to the Supreme Being, that the result (of all such meditations or forms of worship) is of one and the same nature, and that, therefore, there is freedom of choice in regard to the vidyās. By the Vākyakāra (Ṭaṅka) also, in the passage"That (object to be attained) is what is possessed (of qualities), because worship relates to that which possesses qualities"-it is stated that the qualified Brahman alone is worthy of being the object of worship, and that there is freedom of choice in regard to the vidyās (relating to the attainment of the Brahman).
-
-> **Note 131:** The Vidyas are forms of worship. For example, the Sad-vidyā taught to Śvetaketu in Chhānd. Up. VI. is that form of worship in which the Brahman is taught to be worshipped as the self-existent Soul of the universe. Similarly the Pratardanavidyā is a form of worship taught to Pratardana by Indra in Kauṣh. Up. III. The Daharavidya is another form of worship in which the Brahman is taught to be worshipped as residing within the small etherial space of the heart. Chhānd. Up. VIII. Adhik. I. Sat. 1.]
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6605,17 +6914,14 @@ In the following and other aphorisms-" Bliss and other qualities (have to be ass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The same view is expressed by the Bhāshyakāra in the passage beginning 'Although he who bases himself on the knowledge of Being.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-भाष्यकृता व्याख्यातं च यद्यपि सच्चित्तः इत्यादिना।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This is also similarly explained by the commentator (Dramiḍāchārya) in the passage beginning with (Note 132) "Even when one is bent upon meditating on (the Brahman as) pure existence."
 
@@ -6625,6 +6931,12 @@ This is also similarly explained by the commentator (Dramiḍāchārya) in the p
 <details><summary>ललित-कृष्णः</summary>
 
 "यद्यपि सच्चितः" इत्यादि में भाष्यकार भी उक्त तथ्य की ही पुष्टि करते हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+भाष्यकृता व्याख्यातं च यद्यपि सच्चित्तः इत्यादिना।
 </details>
 </details>
 
@@ -6653,11 +6965,24 @@ This is also similarly explained by the commentator (Dramiḍāchārya) in the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Texts such as 'He knows Brahman, he becomes Brahman' (Mu. Up. III, 2, 9) have the same purport, for they must be taken in connexion with the other texts (referring to the fate of him who knows) such as 'Freed from name and form he goes to the divine Person who is higher than the high'; 'Free from stain he reaches the highest oneness' (Mu. Up. III, 2, 8; III, 1,3); 'Having approached the highest light he manifests himself in his own shape' (Kh. Up. VIII, 3, 4). 
 
 Of him who has freed himself from his ordinary name and form, and all the distinctions founded thereon, and has assumed the uniform character of intelligence, it may be said that he is of the character of Brahman.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This passage "He who knows the Brahman becomes the Brahman indeed."-[Muṇḍ. Up. III. 2. 9.], has to import the same thing as the following and other passages: "Freed from name and form, he reaches the Divine Person who is higher than the highest."--[Muṇḍ. Up. III. 2. 8.]; "Being untainted, he attains the highest degree of equality (with the Brahman)."-[Muṇḍ. Up. III. 1. 3.]; "Having reached the Highest Light (i.e. the Brahman) he (i.e. the released soul) manifests himself in his own true form."-[Chhānd. Up. VIII. 3. 4.]; therefore, here also, one, who is freed from the name and form that belong to prakṛiti (or nature) and who is destitute of the distinctions resulting from that (name and that form), is said to possess the same character as the Brahman, for the reason that he also is (then) solely of the nature of intelligence.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मवेत्ता ब्रह्म ही होता है", नामरूप से विमुक्त परात्पर दिव्य पुरुष
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6682,16 +7007,6 @@ Of him who has freed himself from his ordinary name and form, and all the distin
 
 लाक्षणिक-गङ्गा-पदवन्नात्यन्तामुख्य इत्य् अर्थः ।  
 न हि मुक्तस्यापरिच्छिन्न-ज्ञानानन्दत्वेऽपि जगत्-कारणत्वानुगुण-गुण-बृहत्त्वं स्व-रूप-बृहत्त्वं चा(वाऽ)स्ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This passage "He who knows the Brahman becomes the Brahman indeed."-[Muṇḍ. Up. III. 2. 9.], has to import the same thing as the following and other passages: "Freed from name and form, he reaches the Divine Person who is higher than the highest."--[Muṇḍ. Up. III. 2. 8.]; "Being untainted, he attains the highest degree of equality (with the Brahman)."-[Muṇḍ. Up. III. 1. 3.]; "Having reached the Highest Light (i.e. the Brahman) he (i.e. the released soul) manifests himself in his own true form."-[Chhānd. Up. VIII. 3. 4.]; therefore, here also, one, who is freed from the name and form that belong to prakṛiti (or nature) and who is destitute of the distinctions resulting from that (name and that form), is said to possess the same character as the Brahman, for the reason that he also is (then) solely of the nature of intelligence.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मवेत्ता ब्रह्म ही होता है", नामरूप से विमुक्त परात्पर दिव्य पुरुष
 </details>
 </details>
 
@@ -6743,23 +7058,14 @@ This passage "He who knows the Brahman becomes the Brahman indeed."-[Muṇḍ. U
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Our Purāṇa also propounds the same view. The śloka (VI, 7, 91), 'Knowledge is the means to obtain what is to be obtained, viz. the highest Brahman: the Self is to be obtained, freed from all kinds of imagination,' states that that Self which through meditation on Brahman, is freed from all imagination so as to be like Brahman, is the object to be attained. (The three forms of imagination to be got rid of are so-called karma-bhāvanā, brahma-bhāvanā and a combination of the two. See Vi. Pu. VI, 7.) 
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत्रापि विज्ञानं प्रापकं प्राप्ये परे ब्रह्मणि पार्थिव। प्रापणीयस्तथैवाऽत्मा प्रक्षीणाशेषभावनः॥ (वि.पु.६.७.९३) इति
-परब्रह्मध्यानादात्मा परब्रह्मवत् प्रक्षीणाशेषभावनः – कर्मभावनाब्रह्माभावनोभयभावनेति भावनात्रयरहितः प्रापणीय इत्यभिधाय, 
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-प्रक्षीणाशेष-भावन-शब्दं व्याचष्टे कर्म-भावनेति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, when one thing possesses the same nature as another, then the expression that this thing is the same as that other has a real and natural significance, (Note 133) as, in the instance, "This (thing) here is an ox." Here also (i.e. in the Viṣhṇu- Purāṇa) in the passage-" O king, that which leads (us) to the object of (our) attainment (viz. the Brahman) is knowledge. Similarly, what has to be led (unto the Brahman) is the individual self in whom all the bhāvanās (Note 134) are extinguished." [V. P. VI. 7. 93.], it is (first) declared that, by meditating on the Highest Brahman, the individual self, who is, like the Highest Brahman, freed from all the bhavanās, that is, from the three (Note 135) bhāvanas, namely, karmabhāvanā, brahma-bhāvanā and ubhaya-bhāvanā, becomes worthy to be led (unto the Brahman); then in the passage "O, thou, the twice-born one, the kṣhetrajña (or the individual self) is the owner of the means (for obtaining final release), and knowledge is the means which is thus at his disposal. After accomplishing the end, namely, final release, it (i.e. that knowledge) will cease to operate as a means, having fully performed its functions."-[V. P. VI. 7. 94.], it is stated that the means, which is in the form of the meditation of the Highest Brahman, ceases to operate as a means, after having fully performed its function in the way of causing, to the individual self, the attainment of its own nature which is free from all the bhāvanās; and then it is said that, in consequence, meditation should be practised till the accomplishment of the end in view; and then at last the essential nature of the released self is thus described in the following passage (Note 136): "Having then attained the state which corresponds to the nature of that (Brahman), he (viz. the released self) becomes 'non-different' from the Highest Self, and distinctions (in relation to him) are the products of his ignorance." [V. P. VI.7. 95.]. (Here) the word tadbhava means the bhava of the Brahman, that is, His nature; (but it does) not (import) substantial unity (between the individual self and the Supreme Self); because, if it did, the second word bhava, in the expression tadbhavabhavamäpannah, would be of no use, and because also there would then arise the contradiction of the teaching given before. Whatever constitutes the condition wherein the Brahman is completely free from all the bhāvanas, the attainment of that is the attainment of the state corresponding to the nature of that (Brahman).
 
@@ -6778,6 +7084,18 @@ Moreover, when one thing possesses the same nature as another, then the expressi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत्रापि विज्ञानं प्रापकं प्राप्ये परे ब्रह्मणि पार्थिव। प्रापणीयस्तथैवाऽत्मा प्रक्षीणाशेषभावनः॥ (वि.पु.६.७.९३) इति
+परब्रह्मध्यानादात्मा परब्रह्मवत् प्रक्षीणाशेषभावनः – कर्मभावनाब्रह्माभावनोभयभावनेति भावनात्रयरहितः प्रापणीय इत्यभिधाय, 
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+प्रक्षीणाशेष-भावन-शब्दं व्याचष्टे कर्म-भावनेति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > क्षेत्रज्ञः करणी, ज्ञानं  
@@ -6792,9 +7110,12 @@ Moreover, when one thing possesses the same nature as another, then the expressi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text then goes on, 'The embodied Self is the user of the instrument, knowledge is its instrument; having accomplished Release – whereby his object is attained – he may leave off.' This means that the Devotee is to practise meditation on the highest Brahman until it has accomplished its end, viz. the attainment of the Self free from all imagination.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6836,9 +7157,17 @@ The text then goes on, 'The embodied Self is the user of the instrument, knowled
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The text continues, 'Having attained the being of its being, then he is non-different from the highest Self; his difference is founded on Nescience only.' This śloka describes the state of the released soul.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When one has (thus) attained that state, then one becomes 'non-different' from the Supreme Self, that is, one becomes free from difference.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6863,11 +7192,6 @@ The text then goes on, 'The embodied Self is the user of the instrument, knowled
 
 यद् वा भाष्य-स्थः तद् भाव-शब्दो ऽपि बहु-व्रीहि-शिष्टः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When one has (thus) attained that state, then one becomes 'non-different' from the Supreme Self, that is, one becomes free from difference.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6880,9 +7204,12 @@ When one has (thus) attained that state, then one becomes 'non-different' from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Its being' is the being, viz. the character or nature, of Brahman; but this does not mean absolute oneness of nature; because in this latter case the second 'being' would be out of place and the śloka would contradict what had been said before. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6910,6 +7237,14 @@ When one has (thus) attained that state, then one becomes 'non-different' from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म की जैसी समस्त भावना रहित स्थिति रहती है वैसे ही मोक्षावस्था में जीवात्मा की भी हो जाती है, यही तद्भावभावापत्ति का तात्पर्य है।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 यद्ब्रह्मणः प्रक्षीणाशेषभावनत्वं तदापत्तिः तद्भावभावापत्तिः।
@@ -6925,11 +7260,6 @@ When one has (thus) attained that state, then one becomes 'non-different' from t
 
 स्वभाव-शब्द-वाच्यञ्च पूर्व-श्लोकोक्तं प्रक्षीणाशेष-भावनत्वमित्याह यद् इति ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म की जैसी समस्त भावना रहित स्थिति रहती है वैसे ही मोक्षावस्था में जीवात्मा की भी हो जाती है, यही तद्भावभावापत्ति का तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6942,10 +7272,23 @@ When one has (thus) attained that state, then one becomes 'non-different' from t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The meaning is: when the soul has attained the nature of Brahman, i.e. when it has freed itself from all false imagination, then it is non-different from the highest Self.   
 This non-difference is due to the soul, as well as the highest Self, having the essential nature of uniform intelligence. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This (individual self), by reason of its possessing the nature of intelligence, is itself of the same character as the Supreme Self, and hence its difference from Him consists in its having the form of gods and other (material embodiments).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीवात्मा उस स्थिति को प्राप्त कर ही परमात्मा के साथ अभिन्न हो पाता है, अर्थात् भेद भाव रहित हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6956,16 +7299,6 @@ This non-difference is due to the soul, as well as the highest Self, having the 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तच्छब्दसामर्थ्यात् यद् वृत्तमाक्षिष्य व्याचष्टे यदैवम् इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This (individual self), by reason of its possessing the nature of intelligence, is itself of the same character as the Supreme Self, and hence its difference from Him consists in its having the form of gods and other (material embodiments).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीवात्मा उस स्थिति को प्राप्त कर ही परमात्मा के साथ अभिन्न हो पाता है, अर्थात् भेद भाव रहित हो जाता है।
 </details>
 </details>
 
@@ -6978,6 +7311,8 @@ This (individual self), by reason of its possessing the nature of intelligence, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The difference of the soul –  
@@ -6988,12 +7323,7 @@ but rests on the basis of Nescience in the form of work:
 
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदन्वयोऽस्य कर्मरूपाज्ञानमूलः। न स्वरूपकृतः 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The association of this (individual self) with such (an embodiment) results from the ignorance which is of the nature of karma, but is not due to its own essential nature.
 </details>
@@ -7001,6 +7331,12 @@ The association of this (individual self) with such (an embodiment) results from
 <details><summary>ललित-कृष्णः</summary>
 
 मुक्तपुरुष एक मात्र ज्ञानमय आकार प्राप्त कर ही परमात्मा के आकार का होता है, फिर भी देव मनुष्यादि रूप से उसका भेद रहता है उसकी वह भेदावस्था कर्ममय अज्ञान जन्य होती है, स्वरूपतः नहीं होती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदन्वयोऽस्य कर्मरूपाज्ञानमूलः। न स्वरूपकृतः 
 </details>
 </details>
 
@@ -7015,9 +7351,22 @@ The association of this (individual self) with such (an embodiment) results from
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 when through meditation on Brahman this basis is destroyed, the difference due to it comes to an end, and the soul no longer differs from the highest Self. 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+When karma, which has the nature of ignorance and forms the root of all distinctions in the form of gods, &c., is destroyed by means of the meditation of the Highest Brahman, then that distinction of gods, &c., ceases to be, owing to the cessation of the cause thereof; and accordingly, he (i.e. the released soul) does not differ (from the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिस समय परब्रह्म के ध्यान से, कारण के अभाव में अभेदरूपता की प्राप्ति होती है, भेद-कारक अज्ञानरूपी कर्म विनष्ट हो जाता है, उस समय से, कार्यरूप देव आदि भेद भी लुप्त हो जाते हैं। वही स्थिति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7047,16 +7396,6 @@ when through meditation on Brahman this basis is destroyed, the difference due t
 
 ततः किं भेद-राहित्यस्येति शङ्कायां भेदश् च तस्याज्ञान-कृतो भवेद् इत्य् अनेनार्थ-सिद्धम् अभिप्रेतं कारणाभावं विशदयन् कार्याभावम् उपपादयति स त्विति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-When karma, which has the nature of ignorance and forms the root of all distinctions in the form of gods, &c., is destroyed by means of the meditation of the Highest Brahman, then that distinction of gods, &c., ceases to be, owing to the cessation of the cause thereof; and accordingly, he (i.e. the released soul) does not differ (from the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिस समय परब्रह्म के ध्यान से, कारण के अभाव में अभेदरूपता की प्राप्ति होती है, भेद-कारक अज्ञानरूपी कर्म विनष्ट हो जाता है, उस समय से, कार्यरूप देव आदि भेद भी लुप्त हो जाते हैं। वही स्थिति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7074,9 +7413,22 @@ When karma, which has the nature of ignorance and forms the root of all distinct
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 So another text says, 'The difference of things of one nature is due to the investing agency of outward works; when the difference of gods, men, &c., is destroyed, it has no longer any investing power' (Vi. Pu. II, 14, 33).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is thus stated in this passage:- "But the distinction of one individual self (from other similar selves) which are all of the same nature results from the external covering of karma. When the distinction of gods, &c., (in relation to them) altogether ceases to exist, the covering ceases to exist, and indeed he alone remains." [V. P. II. 14. 33.].
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि कहते हैं- "आत्मा स्वरूपतः एक है, केवल वाह्य देहादिकृत कर्ममय आवरण से आवृत्त होने से उसका भेद होता है, देवादि भेदों के नष्ट हो जाने पर आभ्यन्तर आवरण भी नष्ट हो जाता है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7118,16 +7470,6 @@ So another text says, 'The difference of things of one nature is due to the inve
 
 एतद् एव भदेश् च तस्याज्ञान-कृतो भवेदित्युक्तमेवार्थम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is thus stated in this passage:- "But the distinction of one individual self (from other similar selves) which are all of the same nature results from the external covering of karma. When the distinction of gods, &c., (in relation to them) altogether ceases to exist, the covering ceases to exist, and indeed he alone remains." [V. P. II. 14. 33.].
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि कहते हैं- "आत्मा स्वरूपतः एक है, केवल वाह्य देहादिकृत कर्ममय आवरण से आवृत्त होने से उसका भेद होता है, देवादि भेदों के नष्ट हो जाने पर आभ्यन्तर आवरण भी नष्ट हो जाता है।"
-</details>
 </details>
 
 ### निगमनम्
@@ -7146,9 +7488,17 @@ It is thus stated in this passage:- "But the distinction of one individual self 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text then adds a further explanation, 'when the knowledge which gives rise to manifold difference is completely destroyed, who then will produce difference that has no real existence?'
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त तथ्य का ही विवेचन करते हुए कहते हैं - "विभेद जनक अज्ञान के एक दम नष्ट हो जाने पर, आत्मा ब्रह्म के असत् भेद को कौन कर सकेगा। "विभेद का तात्पर्य है देव पशु मनुष्य स्थावरादि विविध भेद।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7160,11 +7510,6 @@ The text then adds a further explanation, 'when the knowledge which gives rise t
 
 "विभेद-जनक" इत्यादि-श्लोकेन "अनावृत्तिः शब्दात्" इत्यधिकरणार्थ उच्यते;  
 परस्माद्व्रह्मण आत्मनो देवादि-भेदस्य प्रनष्टस्य पुनरावृत्तिं कः करिष्यतीत्युच्यते ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त तथ्य का ही विवेचन करते हुए कहते हैं - "विभेद जनक अज्ञान के एक दम नष्ट हो जाने पर, आत्मा ब्रह्म के असत् भेद को कौन कर सकेगा। "विभेद का तात्पर्य है देव पशु मनुष्य स्थावरादि विविध भेद।
 </details>
 </details>
 
@@ -7182,9 +7527,24 @@ The text then adds a further explanation, 'when the knowledge which gives rise t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The manifold difference is the distinction of gods, men, animals, and inanimate things: compare the saying of Śaunaka:'this fourfold distinction is founded on false knowledge.' 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The same thing is explained elsewhere thus:-"When knowledge which produces distinctions has undergone complete destruction, (then) who will create the unreal difference between the self and the Brahman?" [V. P. VI. 7. 96.]. (Note 137) (Here) the word vibheda means various kinds of distinctions, such as those which are found in the (varied) forms of gods, animals, men and immoveable things. This same thing is stated by Śaunaka also thus: "This fourfold distinction also is dependent upon false knowledge." [V. Dh. C. 20.].
+
+> **Note 137:** This stanza is as follows in the original :-Vibhedajanake jñāne nāśam ātyantikam gate | ātmano brahmaṇo bhedam asantam kaḥ kariṣhyati || Vide supra p. 30.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि शौनक ने भी कहा है- “स्थावर आदि चार प्रकार के भेद, मिथ्या ज्ञान से होते है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7207,18 +7567,6 @@ The manifold difference is the distinction of gods, men, animals, and inanimate 
 
 इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The same thing is explained elsewhere thus:-"When knowledge which produces distinctions has undergone complete destruction, (then) who will create the unreal difference between the self and the Brahman?" [V. P. VI. 7. 96.]. (Note 137) (Here) the word vibheda means various kinds of distinctions, such as those which are found in the (varied) forms of gods, animals, men and immoveable things. This same thing is stated by Śaunaka also thus: "This fourfold distinction also is dependent upon false knowledge." [V. Dh. C. 20.].
-
-> **Note 137:** This stanza is as follows in the original :-Vibhedajanake jñāne nāśam ātyantikam gate | ātmano brahmaṇo bhedam asantam kaḥ kariṣhyati || Vide supra p. 30.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि शौनक ने भी कहा है- “स्थावर आदि चार प्रकार के भेद, मिथ्या ज्ञान से होते है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7232,9 +7580,22 @@ The same thing is explained elsewhere thus:-"When knowledge which produces disti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Self has knowledge for its essential nature; when Nescience called work – which is the cause of the manifold distinctions of gods, men, &c.--has been completely destroyed through meditation on the highest Brahman, who then will bring about the distinction of gods, &c., from the highest Self – a distinction which in the absence of a cause cannot truly exist.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is this:-Ignorance, otherwise called karma, forms, in regard to the individual self which is of the nature of intelligence, the cause of the various kinds of distinctions, such as gods, &c.; and when it is totally destroyed by means of the meditation of the Highest Brahman, then who is there that will perceive, between the individual self and the Highest Brahman, the distinction that consists in having the forms of gods, &c., which owing to the non-existence of the cause thereof, has itself become non-existent ?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+" अर्थात् ज्ञान रूप आत्मा में देवादि रूप विविध भेदों के कारणरूपी कर्म नामक अज्ञान के, परब्रह्म की ध्यान रूपी उपासना से एकदम नष्ट होने पर, कारण के अभाव में परमात्मा और जीवात्मा के देवादि रूप भेद को करने वाला कौन शेष रह जाता है। यहीं पर कहा भी गया है- "कर्म नामक अविद्या भेद रूपा है "।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7268,16 +7629,6 @@ The Self has knowledge for its essential nature; when Nescience called work – 
 
 **हेत्व्-अभावात्** - कर्म-रूपहेत्वभावादित्यर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is this:-Ignorance, otherwise called karma, forms, in regard to the individual self which is of the nature of intelligence, the cause of the various kinds of distinctions, such as gods, &c.; and when it is totally destroyed by means of the meditation of the Highest Brahman, then who is there that will perceive, between the individual self and the Highest Brahman, the distinction that consists in having the forms of gods, &c., which owing to the non-existence of the cause thereof, has itself become non-existent ?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-" अर्थात् ज्ञान रूप आत्मा में देवादि रूप विविध भेदों के कारणरूपी कर्म नामक अज्ञान के, परब्रह्म की ध्यान रूपी उपासना से एकदम नष्ट होने पर, कारण के अभाव में परमात्मा और जीवात्मा के देवादि रूप भेद को करने वाला कौन शेष रह जाता है। यहीं पर कहा भी गया है- "कर्म नामक अविद्या भेद रूपा है "।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -7287,9 +7638,19 @@ The meaning is this:-Ignorance, otherwise called karma, forms, in regard to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --That Nescience is called karman(work)is stated in the same chapter of the Purāṇa (st. 61--avidyā karmasa_mgñ_a).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this very work itself (i.e. in the Viṣhṇu-Purāṇa) it has indeed been stated that "Another (power) named avidyā and karma (forms the third power of the Brahman)." [V. P. VI. 7. 61.]. (Note 138)
+
+> **Note 138:** Vide supra p. 128.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -7318,12 +7679,5 @@ The meaning is this:-Ignorance, otherwise called karma, forms, in regard to the 
 
 करिष्यतीति पदम् अप्य् अस्वरसम्;  
 अध्यास-वाचित्वाभावात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this very work itself (i.e. in the Viṣhṇu-Purāṇa) it has indeed been stated that "Another (power) named avidyā and karma (forms the third power of the Brahman)." [V. P. VI. 7. 61.]. (Note 138)
-
-> **Note 138:** Vide supra p. 128.
 </details>
 </details>

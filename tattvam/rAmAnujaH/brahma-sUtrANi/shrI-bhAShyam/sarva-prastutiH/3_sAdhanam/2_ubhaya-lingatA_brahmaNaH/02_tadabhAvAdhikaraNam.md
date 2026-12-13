@@ -17,9 +17,19 @@ title = "०२ तदभावाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 7\. The absence of that takes place in the nāḍīs and in the Self, according to scriptural statement.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 7. Tadabhāvo nāḍīshu tachchhruterātmani cha (321)**
+
+(Dreamless sleep which is) the absence of that (i.e., of dreams) takes place in the veins, because it is so declared in the scripture, (takes place) in the Supreme Self, and also in the pericardium.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,13 +40,6 @@ title = "०२ तदभावाधिकरणम्"
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **तद्-अभावो नाडीषु तच्-छ्रुतेर् आत्मनि च ॥ ३-२-७ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 7. Tadabhāvo nāḍīshu tachchhruterātmani cha (321)**
-
-(Dreamless sleep which is) the absence of that (i.e., of dreams) takes place in the veins, because it is so declared in the scripture, (takes place) in the Supreme Self, and also in the pericardium.
 </details>
 </details>
 
@@ -53,9 +56,22 @@ title = "०२ तदभावाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Next the state of deep dreamless sleep is enquired into. Scripture says, 'When a man is asleep, reposing and at perfect rest, so that he sees no dream, then he lies asleep in those nāḍīs' (Cḥ. Up. VIII, 6, 3);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Now the place where dreamless sleep takes place is taken up for examination. It is revealed in the scriptures as follows: "Now when he sleeps this (sleep), has his senses drawn in, is calm, and does not know dreams, then he has entered into these veins" (Chhānd. Up. VIII. 6. 3).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब सुषुप्ति अवस्था पर विचार करते हैं। ऐसी श्रुति है कि— "ये जीव, जिस समय इन्द्रिय संबंध से रहित होकर एवं पूर्ण प्रसन्नता प्राप्त कर, किसी प्रकार का स्वप्न नहीं देखता तब इन नाडियों में सोता है"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -78,16 +94,6 @@ Next the state of deep dreamless sleep is enquired into. Scripture says, 'When a
 **इदानीम्** इत्यादिना सङ्गतिर् उक्ता भवति,  
 नाडी-पुरीतद्-ब्रह्माणि जीवस्य सुषुप्तौ विकल्पेन स्थानानि? उत समुच्चयेन? ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Now the place where dreamless sleep takes place is taken up for examination. It is revealed in the scriptures as follows: "Now when he sleeps this (sleep), has his senses drawn in, is calm, and does not know dreams, then he has entered into these veins" (Chhānd. Up. VIII. 6. 3).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब सुषुप्ति अवस्था पर विचार करते हैं। ऐसी श्रुति है कि— "ये जीव, जिस समय इन्द्रिय संबंध से रहित होकर एवं पूर्ण प्रसन्नता प्राप्त कर, किसी प्रकार का स्वप्न नहीं देखता तब इन नाडियों में सोता है"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -106,9 +112,24 @@ Now the place where dreamless sleep takes place is taken up for examination. It 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'When he is in profound sleep and is conscious of nothing, there are seventy-two thousand veins called hita which from the heart spread through the pericardium. Through them he moves forth and rests in the pericardium' (Br̥. Up. II, 1, 19). 'When a man sleeps here, he becomes united with the True' (Cḥ. Up. VI, 8, 1). These texts declare the veins, the pericardium, and Brahman to be the place of deep sleep;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again: "Then (after dreaming), when he gets into the condition of dreamless sleep, he does not know anything; then veins known as hitas, which are 72,000 in number, spread out from the heart to the pericardium; moving out through them, he sleeps in the pericardium" (Bṛih. Up. II. 1. 19). Similarly: "When this person is in the condition of dreamless sleep, then, indeed, my dear child, he becomes united with the Sat" (Chhānd. Up. VI. 8. 1). (Note 1072) In this manner, the veins, the pericardium and the Brahman are declared in the scripture to be the seat of dreamless sleep.
+
+> **Note 1072:** (i) The opening words of Chhānd. Up. (VIII. 6. 1) as quoted in the Śrībhāshya in many editions are: "atha yatraitat....". The Upanishad text reads: "tad yatraitat...". The B.P. however adopts the latter reading in the quotation. (ii) The terms, 'nāḍī' and 'purītat', have been rendered as 'vein' and 'pericardium'. Raṅgarāmānuja in the commentary on Bṛih. Up. (II. 4. 19) locates the purītat within the heart. The S.P. however says that the self during sleep comes out of the heart and sleeps in the purītat, which may in this view be identified with the pericardium.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जब वह सोता है तब उस समय वह किसी के विषय में कुछ नहीं जानता, बहत्तर हजार हिता नाडियाँ जो कि हृदय के पुरीतत स्थान से निकलती हैं, उन्हीं के द्वारा चलकर वह पुरीतत में जाकर विश्राम करता है", "पुरुष जिस समय सोया समझा जाता है, उस समय वह सद्ब्रह्म से संसक्त रहता है" इत्यादि वाक्यों में नाडियाँ, पुरीतत और ब्रह्म को सुषुप्ति स्थान बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -126,18 +147,6 @@ Now the place where dreamless sleep takes place is taken up for examination. It 
 कार्य-भेदावगमकत्वे तु प्रासाद-खट्वा-पर्यङ्कानाम् इव कार्य-भेदात् समुच्चयः स्यात्,  
 ततश् च परमात्मनः सुषुप्तौ जीव-विश्रम-स्थानत्व-रूप–गुण-नियम-सिद्धिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again: "Then (after dreaming), when he gets into the condition of dreamless sleep, he does not know anything; then veins known as hitas, which are 72,000 in number, spread out from the heart to the pericardium; moving out through them, he sleeps in the pericardium" (Bṛih. Up. II. 1. 19). Similarly: "When this person is in the condition of dreamless sleep, then, indeed, my dear child, he becomes united with the Sat" (Chhānd. Up. VI. 8. 1). (Note 1072) In this manner, the veins, the pericardium and the Brahman are declared in the scripture to be the seat of dreamless sleep.
-
-> **Note 1072:** (i) The opening words of Chhānd. Up. (VIII. 6. 1) as quoted in the Śrībhāshya in many editions are: "atha yatraitat....". The Upanishad text reads: "tad yatraitat...". The B.P. however adopts the latter reading in the quotation. (ii) The terms, 'nāḍī' and 'purītat', have been rendered as 'vein' and 'pericardium'. Raṅgarāmānuja in the commentary on Bṛih. Up. (II. 4. 19) locates the purītat within the heart. The S.P. however says that the self during sleep comes out of the heart and sleeps in the purītat, which may in this view be identified with the pericardium.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जब वह सोता है तब उस समय वह किसी के विषय में कुछ नहीं जानता, बहत्तर हजार हिता नाडियाँ जो कि हृदय के पुरीतत स्थान से निकलती हैं, उन्हीं के द्वारा चलकर वह पुरीतत में जाकर विश्राम करता है", "पुरुष जिस समय सोया समझा जाता है, उस समय वह सद्ब्रह्म से संसक्त रहता है" इत्यादि वाक्यों में नाडियाँ, पुरीतत और ब्रह्म को सुषुप्ति स्थान बतलाया गया है।
-</details>
 </details>
 
 ## संशयः पूर्वपक्षश्च
@@ -150,9 +159,22 @@ Again: "Then (after dreaming), when he gets into the condition of dreamless slee
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and hence there is a doubt whether each of them in turns, or all of them together, are that place. There is an option between them, since they are not in mutual dependence, and since the sleeping soul cannot at the same time be in several places!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the doubt is raised whether these are alternative or to be taken together; in regard to this doubt it is replied that they are all alternative, because it is made out that all the three are independent of one another; because also it is impossible for him (i.e., the individual self whose size is atomic) to exist simultaneously in more than one place.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब संशय होता है कि तीनों ही सुषुप्ति स्थल हैं अथवा इनमें से कोई एक है? विचार करने पर ऐसा समझ में आता है कि एक ही समय में अनेक स्थानों में रहना तो संभव है नहीं, तीनों एक दूसरे से सापेक्ष भी नहीं प्रतीत होते, इसलिए इनमें से किसी एक ही में स्थिति हो सकती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -170,16 +192,6 @@ and hence there is a doubt whether each of them in turns, or all of them togethe
 
 **युगपद् अनेक-स्थान-वृत्त्य्-असम्भवाद्** इति — अणुत्वाद् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the doubt is raised whether these are alternative or to be taken together; in regard to this doubt it is replied that they are all alternative, because it is made out that all the three are independent of one another; because also it is impossible for him (i.e., the individual self whose size is atomic) to exist simultaneously in more than one place.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब संशय होता है कि तीनों ही सुषुप्ति स्थल हैं अथवा इनमें से कोई एक है? विचार करने पर ऐसा समझ में आता है कि एक ही समय में अनेक स्थानों में रहना तो संभव है नहीं, तीनों एक दूसरे से सापेक्ष भी नहीं प्रतीत होते, इसलिए इनमें से किसी एक ही में स्थिति हो सकती है।
-</details>
 </details>
 
 ## सिद्धान्तप्रदर्शनं सूत्रतः
@@ -191,9 +203,22 @@ Here the doubt is raised whether these are alternative or to be taken together; 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the Sūtra replies –
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is stated in reply as follows: "The absence of that......".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर सिद्धान्त कहते हैं कि—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -209,16 +234,6 @@ To this the Sūtra replies –
 इति श्रुत्य्-अनुसारात् **तद्-अभाव** इति व्यपदेशः,  
 सूत्र-स्थ-च-शब्दात् पुरीतद् विवक्षितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is stated in reply as follows: "The absence of that......".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर सिद्धान्त कहते हैं कि—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -230,17 +245,14 @@ If it be so arrived at, it is stated in reply as follows: "The absence of that..
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the absence of dreams, i.e. deep sleep takes place in the veins, in the pericardium, and in the highest Self together;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदभावः – स्वप्नाभावः सुषुप्तिः नाडीषु पुरीतत्यात्मनि च भवति, एषां स्थानानां समुच्चय इत्यर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The absence of that, namely, the absence of dreams, namely, dreamless sleep, takes place in the veins, pericardium and the Brahman; the meaning is that these places are to be taken together.
 </details>
@@ -251,6 +263,12 @@ The absence of that, namely, the absence of dreams, namely, dreamless sleep, tak
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तदभावः – स्वप्नाभावः सुषुप्तिः नाडीषु पुरीतत्यात्मनि च भवति, एषां स्थानानां समुच्चय इत्यर्थः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -258,14 +276,17 @@ The absence of that, namely, the absence of dreams, namely, dreamless sleep, tak
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -276,17 +297,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since these three are declared by Scripture.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तच्छ्रुतेः त्रयाणां स्थानत्वश्रुतेः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Because it is so declared in the scripture;" that is to say, all the three are declared in the scriptures to be the seat (of dreamless sleep).
 </details>
@@ -294,6 +312,12 @@ since these three are declared by Scripture.
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसी श्रुति की विज्ञप्ति है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच्छ्रुतेः त्रयाणां स्थानत्वश्रुतेः ।
 </details>
 </details>
 
@@ -305,9 +329,24 @@ since these three are declared by Scripture.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When different alternatives may be combined, on the ground of there being different effects in each case, it is improper to assume an option which implies sublation of some of the alternatives.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, when through a distinction of functions it is possible (for them) to be taken together, it is contrary to reason to accept them as alternatives which involve the rejection of some (in each case). (Note 1073)
+
+> **Note 1073:** Whenever two scriptural injunctions are treated as alternatives, many difficulties arise. When one text is taken as applicable, the other text is rejected as laying down the means to a desired end, its injunction is not followed in practice, and the apūrva to be created by it and the fruit to be obtained by it are rejected. Hence in the Pūrva Mīmāṁsā, such treatment of scriptural injunctions is disfavoured. Here similar defects are pointed out in taking texts as alternatives.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कार्य में भेद होने से ही समुच्चय नहीं होता, एककार्यता होने से ही समुच्चय संभव है, किसी एक की कल्पना करना उचित नहीं है। ऐसा करने से पाक्षिक बाध होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -326,18 +365,6 @@ When different alternatives may be combined, on the ground of there being differ
 प्रथमं फल-साधनता-प्रतिपत्ति-बाधः, अनुष्ठान-बाधः, अपूर्वोत्पत्ति-बाधः, फल-बाधश् चेत्य् एकैक-शिरसि चत्वारो दोषाः,  
 अत्र तु यथा-सम्भवं बाधः, न चतुर्-विधो ऽपीत्य् एतद् अभिप्रेत्य **पाक्षिक-बाध-गर्भ-विकल्प** इति सामान्य-निर्देशः कृतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, when through a distinction of functions it is possible (for them) to be taken together, it is contrary to reason to accept them as alternatives which involve the rejection of some (in each case). (Note 1073)
-
-> **Note 1073:** Whenever two scriptural injunctions are treated as alternatives, many difficulties arise. When one text is taken as applicable, the other text is rejected as laying down the means to a desired end, its injunction is not followed in practice, and the apūrva to be created by it and the fruit to be obtained by it are rejected. Hence in the Pūrva Mīmāṁsā, such treatment of scriptural injunctions is disfavoured. Here similar defects are pointed out in taking texts as alternatives.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कार्य में भेद होने से ही समुच्चय नहीं होता, एककार्यता होने से ही समुच्चय संभव है, किसी एक की कल्पना करना उचित नहीं है। ऐसा करने से पाक्षिक बाध होगा।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -347,9 +374,22 @@ Moreover, when through a distinction of functions it is possible (for them) to b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And in the present case such combination is possible,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is distinction of functions among the veins, pericardium and the Brahman, as in the case of the palace, cot and bed (i.e., the bed being upon a cot in a palace);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इन तीनों में महल, खाट, गोद का सा भेद है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -368,16 +408,6 @@ And in the present case such combination is possible,
 कार्य-भेदः कथम् इत्य् अत्राह — **सम्भवति चे**ति ।  
 सुषुप्तौ नाड्या हृदयान् निष्क्रम्य पुरीतति शयनं **प्रत्यवसृप्ये**ति श्रुतेः ॥ ७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is distinction of functions among the veins, pericardium and the Brahman, as in the case of the palace, cot and bed (i.e., the bed being upon a cot in a palace);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इन तीनों में महल, खाट, गोद का सा भेद है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -387,17 +417,14 @@ There is distinction of functions among the veins, pericardium and the Brahman, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the veins and the pericardium holding the position of a mansion, as it were, and a couch within the mansion,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र नाडीपुरीततौ प्रासादखट्वास्थानीयौ;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 of these, the veins and the pericardium take the place of the palace and the cot;
 </details>
@@ -408,6 +435,12 @@ of these, the veins and the pericardium take the place of the palace and the cot
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तत्र नाडीपुरीततौ प्रासादखट्वास्थानीयौ;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्म तु पर्यङ्क-स्थानीयम्।
@@ -415,17 +448,14 @@ of these, the veins and the pericardium take the place of the palace and the cot
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 while Brahman is the pillow, as it were.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्म तु पर्यङ्कस्थानीयम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but the Brahman takes the place of the bed;
 </details>
@@ -436,6 +466,12 @@ but the Brahman takes the place of the bed;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ब्रह्म तु पर्यङ्कस्थानीयम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ब्रह्मैव साक्षात् सुषुप्ति-स्थानम्॥७॥
@@ -443,17 +479,14 @@ but the Brahman takes the place of the bed;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus Brahman alone is the immediate resting-place of the sleeping soul.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो ब्रह्मैव साक्षात्सुषुप्तिस्थानम्॥७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 therefore, the Brahman Himself is directly the seat of dreamless sleep.
 </details>
@@ -461,6 +494,12 @@ therefore, the Brahman Himself is directly the seat of dreamless sleep.
 <details><summary>ललित-कृष्णः</summary>
 
 ब्रह्म ही साक्षात् सुषुप्ति स्थान है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो ब्रह्मैव साक्षात्सुषुप्तिस्थानम्॥७॥
 </details>
 </details>
 
@@ -473,9 +512,19 @@ therefore, the Brahman Himself is directly the seat of dreamless sleep.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 8\. Hence the awaking from that.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 8. Ataḥ prabodho'smāt (322)**
+
+For that very reason, waking is from Him.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -486,13 +535,6 @@ therefore, the Brahman Himself is directly the seat of dreamless sleep.
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **अतः प्रबोधो ऽस्मात् ॥ ३-२-८ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 8. Ataḥ prabodho'smāt (322)**
-
-For that very reason, waking is from Him.
 </details>
 </details>
 
@@ -507,9 +549,22 @@ For that very reason, waking is from Him.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Since Brahman alone directly is the place of deep sleep, Scripture is able to declare that the souls awake from that, i.e. Brahman; compare 'Having come back from the True they do not know that they come from the True' (Cḥ. Up. VI, io, 2), and other texts.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the Brahman Himself is the place of dreamless sleep, therefore, the declaration made in the scriptures that the waking up of the individual selves is from Him, that is, from the Brahman, can appropriately fit in, as in the following and other such passages:—"Returning from the Sat, they do not know, 'We return from the Sat'" (Chhānd. Up. VI. 10. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि— ब्रह्म को ही साक्षात् सुषुप्ति स्थान कहा गया है वैसे, ब्रह्म से ही, जीवों के जागरण की बात भी कही गई है। "सत् ब्रह्म के निकट से लौटने पर, जीव नहीं समझ पाता कि मैं सत् के पास से आ रहा हूँ" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -559,16 +614,6 @@ Since Brahman alone directly is the place of deep sleep, Scripture is able to de
 **"प्राज्ञेनात्मना सम्परिष्वक्तः"** इति श्रुति-विरोधाच् च,  
 अन्यत् सर्वं तुल्यम् ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the Brahman Himself is the place of dreamless sleep, therefore, the declaration made in the scriptures that the waking up of the individual selves is from Him, that is, from the Brahman, can appropriately fit in, as in the following and other such passages:—"Returning from the Sat, they do not know, 'We return from the Sat'" (Chhānd. Up. VI. 10. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि— ब्रह्म को ही साक्षात् सुषुप्ति स्थान कहा गया है वैसे, ब्रह्म से ही, जीवों के जागरण की बात भी कही गई है। "सत् ब्रह्म के निकट से लौटने पर, जीव नहीं समझ पाता कि मैं सत् के पास से आ रहा हूँ" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -578,9 +623,12 @@ Because the Brahman Himself is the place of dreamless sleep, therefore, the decl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'the absence of that.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

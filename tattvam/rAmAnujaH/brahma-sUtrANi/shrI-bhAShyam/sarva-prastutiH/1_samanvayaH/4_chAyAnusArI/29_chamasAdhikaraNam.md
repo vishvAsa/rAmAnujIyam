@@ -12,12 +12,9 @@ title = "२९ चमसाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अधिकरणार्थः – प्रकृत्यादीनां ब्रह्मात्मकता
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 **Adhikaraṇa II — Chamasādhikaraṇa**
 </details>
@@ -25,6 +22,12 @@ title = "२९ चमसाधिकरणम्"
 <details><summary>ललित-कृष्णः</summary>
 
 **२. चमसाधिकरण**
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अधिकरणार्थः – प्रकृत्यादीनां ब्रह्मात्मकता
 </details>
 </details>
 
@@ -37,9 +40,19 @@ title = "२९ चमसाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 8\. On account of there being no special characteristic; as in the case of the cup.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 8. Chamasavadaviśeṣāt (117)**
+
+(The word, 'ajā', cannot mean pradhāna in the context here) because there is no special characterisation in (the context so as to make it signify the pradhāna), as there is in the case of the word, 'chamasa' (or 'cup').
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -59,13 +72,6 @@ title = "२९ चमसाधिकरणम्"
 पूर्वं कारण-शब्दस्य कार्य-शरीर-परत्वम् उक्तम् ।  
 इह तु कार्य-वाचि-शब्दाश्रवणात् कारणं प्रधानम् एवोच्यत इति शङ्कया सङ्गतिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 8. Chamasavadaviśeṣāt (117)**
-
-(The word, 'ajā', cannot mean pradhāna in the context here) because there is no special characterisation in (the context so as to make it signify the pradhāna), as there is in the case of the word, 'chamasa' (or 'cup').
-</details>
 </details>
 
 ## प्रकृताधिकरणप्रयोजनकृत्यम्
@@ -79,9 +85,22 @@ title = "२९ चमसाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the discussion of the following passages also we aim only at refuting the system of the Sankhyas; not at disproving the existence and nature of Prakr̥ti, the 'great' principle, the ahaṁāra, and so on, viewed as dependent on Brahman. For that they exist in this latter relation is proved by Scripture as well as Smr̥ti.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here also the method adopted in the system (of Kapila) is disproved, but not the essential nature of prakṛti (or matter), of mahat (or the 'great' principle), of ahaṅkāra (or the material principle of egoity) etc., as having the Brahman for their (internal) Self; because Śrutis and Smṛtis declare them as having the Brahman for their Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रसंग में भी सांख्य तंत्र प्रक्रिया का खंडन किया गया है, ब्रह्मात्मक प्रकृति, महत्तत्त्व, अहंकार आदि का निराकरण नहीं है। श्रुति स्मृति में ब्रह्मात्मक प्रकृति आदि का प्रतिपादन ही मिलता है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -108,16 +127,6 @@ In the discussion of the following passages also we aim only at refuting the sys
 प्रथमं प्रधानस्य प्रामाणिकतया तन्-निरासे श्रुत्य्-अन्तरास्वारस्य-ज्ञापनाय  
 प्रधान-विषयं वाक्य-जातम् उदाहर्तुम् आह — **अत्रापीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here also the method adopted in the system (of Kapila) is disproved, but not the essential nature of prakṛti (or matter), of mahat (or the 'great' principle), of ahaṅkāra (or the material principle of egoity) etc., as having the Brahman for their (internal) Self; because Śrutis and Smṛtis declare them as having the Brahman for their Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रसंग में भी सांख्य तंत्र प्रक्रिया का खंडन किया गया है, ब्रह्मात्मक प्रकृति, महत्तत्त्व, अहंकार आदि का निराकरण नहीं है। श्रुति स्मृति में ब्रह्मात्मक प्रकृति आदि का प्रतिपादन ही मिलता है,
-</details>
 </details>
 
 ## मन्त्रिकोपनिषत्सिद्धं प्रकृत्यादिस्वरूपम्
@@ -132,9 +141,22 @@ Here also the method adopted in the system (of Kapila) is disproved, but not the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A text of the followers of the Atharvan runs as follows: 'Her who produces all effects, the non-knowing one, the unborn one, wearing eight forms, the firm one – she is known (by the Lord) and ruled by him, she is spread out and incited
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is declared in the scriptures as follows: "That (prakṛti) which is the mother of all modifications, which is non-intelligent, which is eightfold in nature, which is ajā (or unborn) and indestructible,—that is thought of by Him: and presided over by Him, it is made to expand and is then made to evolve:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि आथर्वणिक श्रुति में — "समस्त कार्यों की कारण, आठ रूपों वाली, अचेतन, नित्यरूपा अजा प्रसिद्ध है, परमेश्वर उसमें अधिष्ठान पूर्वक उसे स्थूलादि रूपों में परिणत करते हैं, कार्योत्पादन में प्रेरित करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -159,16 +181,6 @@ A text of the followers of the Atharvan runs as follows: 'Her who produces all e
 **तन्यते** — विस्तार्यते, स्थूलत्वावस्थं क्रियते, समष्टि-भूत-रूपेण क्रियते,  
 **प्रेर्यते** — व्यष्टि-सृष्ट्यर्थं प्रेर्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is declared in the scriptures as follows: "That (prakṛti) which is the mother of all modifications, which is non-intelligent, which is eightfold in nature, which is ajā (or unborn) and indestructible,—that is thought of by Him: and presided over by Him, it is made to expand and is then made to evolve:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि आथर्वणिक श्रुति में — "समस्त कार्यों की कारण, आठ रूपों वाली, अचेतन, नित्यरूपा अजा प्रसिद्ध है, परमेश्वर उसमें अधिष्ठान पूर्वक उसे स्थूलादि रूपों में परिणत करते हैं, कार्योत्पादन में प्रेरित करते हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -178,9 +190,22 @@ It is declared in the scriptures as follows: "That (prakṛti) which is the moth
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and ruled by him, gives birth to the world for the benefit of the souls.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+presided over by Him alone, it produces and serves the ends of the puruṣa (or the individual self).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह अजा ही परमेश्वर द्वारा परिचालित होकर जगत् का प्रसव करती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -192,16 +217,6 @@ and ruled by him, gives birth to the world for the benefit of the souls.
 
 **पुरुषार्थम्** — पुरुषाणाम् अर्थनीयं भोग्य-भोगोपकरण-भोग-स्थान-रूपं जगत् सूयते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-presided over by Him alone, it produces and serves the ends of the puruṣa (or the individual self).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह अजा ही परमेश्वर द्वारा परिचालित होकर जगत् का प्रसव करती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -211,9 +226,22 @@ presided over by Him alone, it produces and serves the ends of the puruṣa (or 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A cow she is without beginning and end, a mother producing all beings;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is the cow without a beginning and an end, it is the mother and source of all beings:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अतीत और अनागत स्वरूपा,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -226,16 +254,6 @@ A cow she is without beginning and end, a mother producing all beings;
 **गौर्** इत्यादि ।  
 **जनित्री भूत-भाविनीति** समष्टि-व्यष्टि-सृष्टिर् उच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is the cow without a beginning and an end, it is the mother and source of all beings:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अतीत और अनागत स्वरूपा,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -245,9 +263,22 @@ It is the cow without a beginning and an end, it is the mother and source of all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 white, black, and red, milking all wishes for the Lord.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+it is white, black and red (at the same time): it is the Lord's milch-cow of all desires:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्वेत कृष्ण और रक्तवर्णा, जगज्जननी, आद्यंतरहित वह अजा ही परमेश्वर की सर्वकाम प्रसविनी गौ है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -262,16 +293,6 @@ white, black, and red, milking all wishes for the Lord.
 **विभोः** — ईश्वरस्य,  
 **सर्व-काम-दुघा** — लीला-रस-दोग्ध्रीम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-it is white, black and red (at the same time): it is the Lord's milch-cow of all desires:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्वेत कृष्ण और रक्तवर्णा, जगज्जननी, आद्यंतरहित वह अजा ही परमेश्वर की सर्वकाम प्रसविनी गौ है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -281,9 +302,22 @@ it is white, black and red (at the same time): it is the Lord's milch-cow of all
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Many babes unknown drink her. the impartial one;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+ignorant children drink of her who is characterised by an impartial disposition (in yielding them milk according to their karma);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अज्ञानी बाल प्रकृति जीव, सर्वत्र समभाववाली इस गौ का भोग करता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -296,16 +330,6 @@ Many babes unknown drink her. the impartial one;
 **अविषमां** — भोक्तृ-कर्मानुगुण-परिणामत्वाद् अपक्षपातिनीम् ।  
 **अविज्ञाताः** — स्वात्मभिर् देहेभ्यो विविच्यापरिज्ञाताः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-ignorant children drink of her who is characterised by an impartial disposition (in yielding them milk according to their karma);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अज्ञानी बाल प्रकृति जीव, सर्वत्र समभाववाली इस गौ का भोग करता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -316,9 +340,22 @@ ignorant children drink of her who is characterised by an impartial disposition 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but one God only, following his own will, drinks her submitting to him. By his own thought and work the mighty God strongly enjoys her,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+but the Lord alone drinks of her according to His free-will, holding her under subjection. That great and divine Lord, through His thought and act (of creation), forcibly enjoys her
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस जगत् में एकमात्र वह परमात्मा ही, अपनी वशवर्त्तिनी इस अजा का स्वच्छंद रूप से भोग करते हैं। ध्यान और क्रिया द्वारा
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -333,16 +370,6 @@ but one God only, following his own will, drinks her submitting to him. By his o
 कर्म-वश्य-बहु-भोक्तृ-व्यावृत्त्य्-अर्थम् **एकः स्वच्छन्द** इत्य् उक्तम् ।  
 **ध्यान-क्रियाभ्याम्** — सङ्कल्प-सर्गादि-व्यापाराभ्याम्, ऐक्षत असृजतेति द्वयम् अपि ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-but the Lord alone drinks of her according to His free-will, holding her under subjection. That great and divine Lord, through His thought and act (of creation), forcibly enjoys her
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस जगत् में एकमात्र वह परमात्मा ही, अपनी वशवर्त्तिनी इस अजा का स्वच्छंद रूप से भोग करते हैं। ध्यान और क्रिया द्वारा
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -355,9 +382,22 @@ but the Lord alone drinks of her according to His free-will, holding her under s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 who is common to all, the milkgiver, who is pressed by the sacrifices. The Non-evolved when being counted by twenty-four is called the Evolved.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+who is the milch-cow belonging to all in common and who is made to yield milk (for enjoyment) by those who perform sacrifices." (Chūlikā Up. 3–7): "The avyakta (or the non-manifest), which is counted as the twenty-fourth (among the ultimate entities of the universe) is spoken of as the vyakta (or the manifest, when evolved)." (Chūlikā Up. 14).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पीड़िता और सर्व भोग्या, दूधवाली याज्ञिकों द्वारा सरलता से प्राप्त इस गौ का, विभु भगवान बलपूर्वक भोग करते हैं, चौबीस प्रकार की यह अव्यक्त, व्यक्त होती है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -370,16 +410,6 @@ who is common to all, the milkgiver, who is pressed by the sacrifices. The Non-e
 हि मातरं क्षीर-क्षरणार्थं पीडयित्वा भुञ्जते,  
 तद्वत् कर्म-वश्यैर् आत्मभिर् भोक्तव्य-फलानुरूपं परिणाम्यमानाम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-who is the milch-cow belonging to all in common and who is made to yield milk (for enjoyment) by those who perform sacrifices." (Chūlikā Up. 3–7): "The avyakta (or the non-manifest), which is counted as the twenty-fourth (among the ultimate entities of the universe) is spoken of as the vyakta (or the manifest, when evolved)." (Chūlikā Up. 14).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पीड़िता और सर्व भोग्या, दूधवाली याज्ञिकों द्वारा सरलता से प्राप्त इस गौ का, विभु भगवान बलपूर्वक भोग करते हैं, चौबीस प्रकार की यह अव्यक्त, व्यक्त होती है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -389,9 +419,22 @@ who is the milch-cow belonging to all in common and who is made to yield milk (f
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This passage evidently describes the nature of Prakr̥ti, and so on,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The essential nature of the prakṛti and of the other principles is mentioned here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि में प्रकृति का स्वरूप वर्णन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -404,16 +447,6 @@ This passage evidently describes the nature of Prakr̥ti, and so on,
 **अत्रेति** — प्रकृत्यादीनां प्रकृति-पुरुष-महद्-आदीनां स्वरूपम् अभिहितम् ।  
 एषु वाक्येषु ईश्वर-प्रतिपादनं प्रधानादीनाम् ईश्वर-तादधीन्य-विशिष्टत्व-परम् इति भावः ।  
 एवं ब्रह्मात्मक-प्रधान-पर-वाक्यान्य् उक्तानि ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The essential nature of the prakṛti and of the other principles is mentioned here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि में प्रकृति का स्वरूप वर्णन किया गया है।
 </details>
 </details>
 
@@ -429,11 +462,24 @@ The essential nature of the prakṛti and of the other principles is mentioned h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the same Upanishad also teaches the Supreme Person who constitutes the Self of Prakr̥ti, and so on. 'Him they call the twenty-sixth or also the twenty-seventh; as the Person devoid of all qualities of the Sānkhyas he is known by the followers of the Atharvan [^fn_33].'
 
 [^fn_33]: 364:1 These quotations are from the Culikā-Upanishad (transl. by Deussen, Seventy Upanishads, p. 638 ff.) The translation as given above follows the readings adopted by Rāmānuja and explained in the – Sruta-Prakāśikā.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That Supreme Person whom the above-mentioned prakṛti and the other (ultimate entities) have for their (internal) Self, is also (therein) declared thus: "Some say that He is the twenty-sixth principle: others that He is the twenty-seventh principle: the followers of Atharvaśiras know the Puruṣa (or Person) as capable of being grasped by the intellect and devoid of (evil) qualities." (Chūlikā Up. 14).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ये सब जिससे आत्मीय संबंध रखती हैं उस परमपुरुष का भी जैसे — "कुछ लोग जिसे छब्बीस तत्त्वों वाला, कोई सत्ताइस तत्त्वों वाला बतलाते हैं, अथर्व शिरा उपनिषद् में इस संख्यावाले को निर्गुण बतलाया गया है।" इत्यादि प्रतिपादन किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -454,16 +500,6 @@ and the same Upanishad also teaches the Supreme Person who constitutes the Self 
 पञ्चविंशकेष्व् एव लब्धैश्वर्यः कश्चिद् उक्तः पञ्चविंशक-स्तुत्यर्थम् इत्य् अन्यथा-सिद्धिर् ईश्वर-प्रतिपादनस्य वक्तुम् अशक्या,  
 सङ्ख्यातः पृथङ्-निर्देशाद् इत्य् अभिप्रायः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That Supreme Person whom the above-mentioned prakṛti and the other (ultimate entities) have for their (internal) Self, is also (therein) declared thus: "Some say that He is the twenty-sixth principle: others that He is the twenty-seventh principle: the followers of Atharvaśiras know the Puruṣa (or Person) as capable of being grasped by the intellect and devoid of (evil) qualities." (Chūlikā Up. 14).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ये सब जिससे आत्मीय संबंध रखती हैं उस परमपुरुष का भी जैसे — "कुछ लोग जिसे छब्बीस तत्त्वों वाला, कोई सत्ताइस तत्त्वों वाला बतलाते हैं, अथर्व शिरा उपनिषद् में इस संख्यावाले को निर्गुण बतलाया गया है।" इत्यादि प्रतिपादन किया गया है।
-</details>
 </details>
 
 ## गर्भोपनिषदि श्वेताश्वतरे च प्रकृतिपुरुषेश्वरस्वरूपम्
@@ -479,9 +515,24 @@ That Supreme Person whom the above-mentioned prakṛti and the other (ultimate e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Other followers of the Atharvan read in their text that there are sixteen originating principles (prakr̥ti) and eight effected things (vikāra; Garbha Up. 3).--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, there are other Ātharvaṇikas who read in their scriptures thus: "The original states of prakṛti (or matter) are eight, while the modifications thereof are sixteen." (Garbha Up. III. 7). (Note 626)
+
+> **Note 626:** Rāmānuja here seeks to show that the Sāṅkhya position lacks support both from the text under consideration and from other scriptural passages. First, the Chūlikā Upaniṣad, otherwise known as the Mantrikopaniṣad, and the Garbha Upaniṣad are quoted. The Chūlikā passage (3–7) describes creation by elaborate figures of speech. Prakṛti is eightfold, because it evolves into mahat, ahaṅkāra and the five elements. Compare B. G. VII. 4. After this stage in creation (which is samaṣṭi or general), individual souls are given suitable bodies (when creation becomes vyaṣṭi or particular). The three colours of the cow, white, black and red, refer to sattva, tamas and rajas respectively. The impartial disposition of the cow is due to her yielding milk according to the karma of each soul. The ritual of sacrifice yields results in the form of milk. Chūl. Up. 14 may mean that the vyakta, which is the effect, is identical with the cause, the avyakta. Another reading of the Upaniṣad, avyaktaṁ vyaktam eva cha, suggests that both the vyakta and the avyakta are to be known. For the 24 principles, see Note 169 of Vol. I. The 25th principle is the puruṣa or the individual soul. Some take kāla or time to be the 26th and the Brahman to be the 27th. Others, who include time in the first 24, take the Brahman to be the 26th. For the 8 original states and 16 modifications of prakṛti, see Note 170 of Vol. I.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+दूसरी आथर्वणिक उपनिषद् में जैसे — "आठ प्रकार की प्रकृति और सोलह प्रकार के प्रकृति के विकार हैं।" इत्यादि —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -500,18 +551,6 @@ That Supreme Person whom the above-mentioned prakṛti and the other (ultimate e
 प्रकृतेः प्रामाणिकत्व-मात्र-दर्शनार्थम् उक्तम् — **अष्टौ प्रकृतय** इति ।  
 अत्रापि वाक्यान्तरैकार्थ्यात् ब्रह्मात्मकत्वं सिद्धम् इति भावः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, there are other Ātharvaṇikas who read in their scriptures thus: "The original states of prakṛti (or matter) are eight, while the modifications thereof are sixteen." (Garbha Up. III. 7). (Note 626)
-
-> **Note 626:** Rāmānuja here seeks to show that the Sāṅkhya position lacks support both from the text under consideration and from other scriptural passages. First, the Chūlikā Upaniṣad, otherwise known as the Mantrikopaniṣad, and the Garbha Upaniṣad are quoted. The Chūlikā passage (3–7) describes creation by elaborate figures of speech. Prakṛti is eightfold, because it evolves into mahat, ahaṅkāra and the five elements. Compare B. G. VII. 4. After this stage in creation (which is samaṣṭi or general), individual souls are given suitable bodies (when creation becomes vyaṣṭi or particular). The three colours of the cow, white, black and red, refer to sattva, tamas and rajas respectively. The impartial disposition of the cow is due to her yielding milk according to the karma of each soul. The ritual of sacrifice yields results in the form of milk. Chūl. Up. 14 may mean that the vyakta, which is the effect, is identical with the cause, the avyakta. Another reading of the Upaniṣad, avyaktaṁ vyaktam eva cha, suggests that both the vyakta and the avyakta are to be known. For the 24 principles, see Note 169 of Vol. I. The 25th principle is the puruṣa or the individual soul. Some take kāla or time to be the 26th and the Brahman to be the 27th. Others, who include time in the first 24, take the Brahman to be the 26th. For the 8 original states and 16 modifications of prakṛti, see Note 170 of Vol. I.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-दूसरी आथर्वणिक उपनिषद् में जैसे — "आठ प्रकार की प्रकृति और सोलह प्रकार के प्रकृति के विकार हैं।" इत्यादि —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -523,17 +562,14 @@ Again, there are other Ātharvaṇikas who read in their scriptures thus: "The o
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Śvetāśvataras again set forth the nature of Prakr̥ti, the soul and the Lord as follows. 'The Lord supports all this together, the Perishable and the Imperishable, the Evolved and the Unevolved;
 </details>
 
-<details><summary>मूलम्</summary>
-
-श्वेताश्वतराश्चैवं प्रकृतिपुरुषेश्वरस्वरूपमामनन्ति संयुक्तमेतत्क्षरमक्षरं च व्यक्ताव्यक्तं भरते विश्वमीशः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The Śvetāśvataras also declare the essential nature of the prakṛti, of the individual self and of the Lord to be as follows: "The Lord supports the whole of this world, which is both manifest and unmanifest, and is composite, being made up of the destructible (prakṛti) and the indestructible entity (i.e., the individual self):
 </details>
@@ -541,6 +577,12 @@ The Śvetāśvataras also declare the essential nature of the prakṛti, of the 
 <details><summary>ललित-कृष्णः</summary>
 
 श्वेताश्वतरोपनिषद् में भी प्रकृतिपुरुष का रूप इस प्रकार कहा गया है — "विनाशशील जडवर्ग और अविनाशी जीवात्मा, इन दोनों के संयुक्त रूप व्यक्त और अव्यक्त इस विश्व का, परमेश्वर ही धारण पोषण करते हैं,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्वेताश्वतराश्चैवं प्रकृतिपुरुषेश्वरस्वरूपमामनन्ति संयुक्तमेतत्क्षरमक्षरं च व्यक्ताव्यक्तं भरते विश्वमीशः।
 </details>
 </details>
 
@@ -552,17 +594,14 @@ The Śvetāśvataras also declare the essential nature of the prakṛti, of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the other one is in bondage, since he is an enjoyer; but having known the God he is free from all fetters. There are two unborn ones, the one knowing and a Lord, the other without knowledge and lordly power; there is the one unborn female on whom the enjoyment of all enjoyers depends;
 </details>
 
-<details><summary>मूलम्</summary>
-
-अनीशश्चात्मा बध्यते भोक्तृभावात्, ज्ञात्वा देवं मुच्यते सर्वपापैः (श्वे.१.८), ज्ञाज्ञौ द्वावजावीशनीशावजा ह्येका भोक्तृभोगार्थयुक्ता।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and the individual self, which is not master of itself, gets into bondage, owing to its condition of being the enjoyer, and after knowing the Lord, is released from all sins." (Śvet. Up. I. 8). "The two unborn, the intelligent and the ignorant, (are) the Lord and the non-lord: one ajā (unborn) is indeed intended for the enjoyment of the enjoyer (or the individual self):
 </details>
@@ -570,6 +609,12 @@ and the individual self, which is not master of itself, gets into bondage, owing
 <details><summary>ललित-कृष्णः</summary>
 
 जीवात्मा इस जगत् के विषयों का भोक्ता होने से प्रकृति के अधीन होकर इसमें बँध जाता है, परमपुरुष परमात्मा को जानकर ही हर प्रकार के बंधनों से मुक्त होता है। सर्वज्ञ और अज्ञानी, समर्थ और असमर्थ ये दो अजन्मा हैं, भोगने वाले जीव के लिए उपयुक्त सामग्री वाली अनादि प्रकृति एक तीसरी शक्ति है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनीशश्चात्मा बध्यते भोक्तृभावात्, ज्ञात्वा देवं मुच्यते सर्वपापैः (श्वे.१.८), ज्ञाज्ञौ द्वावजावीशनीशावजा ह्येका भोक्तृभोगार्थयुक्ता।
 </details>
 </details>
 
@@ -581,9 +626,22 @@ and the individual self, which is not master of itself, gets into bondage, owing
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and there is the infinite Self appearing in all shapes, but itself inactive. When a man finds out these three, that is Brahman. The Perishable is the Pradhāna, the Immortal and Imperishable is Hara; the one God rules the Perishable and the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the Infinite Self has a universal form and is surely not an agent: when one realises all these three, then that is the (attainment of the) Brahman." (Śvet. Up. I. 9): "The destructible is the prakṛti: the immortal and the indestructible is the hara (i.e., the individual self): and the Lord alone rules over the destructible (prakṛti) and the individual self:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परमात्मा अनंत रूपों वाला होते हुए भी, कर्त्तापन के अभिमान से रहित है। जीवात्मा जब जीव, माया और ईश्वर इन तीनों के वास्तविक स्वरूप को जान लेता है तो ब्रह्म को प्राप्त हो जाता है। प्रकृति विनाशशील है, पर उसको भोगने वाला जीवात्मा अमृतस्वरूप अविनाशी है। इस विनाशशील और अमृत दोनों को परमात्मा अपने वश में रखता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -594,16 +652,6 @@ and there is the infinite Self appearing in all shapes, but itself inactive. Whe
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एतत् त्रयं यदा विन्दते, तदा ब्रह्म भवति मुक्तो भवतीत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the Infinite Self has a universal form and is surely not an agent: when one realises all these three, then that is the (attainment of the) Brahman." (Śvet. Up. I. 9): "The destructible is the prakṛti: the immortal and the indestructible is the hara (i.e., the individual self): and the Lord alone rules over the destructible (prakṛti) and the individual self:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परमात्मा अनंत रूपों वाला होते हुए भी, कर्त्तापन के अभिमान से रहित है। जीवात्मा जब जीव, माया और ईश्वर इन तीनों के वास्तविक स्वरूप को जान लेता है तो ब्रह्म को प्राप्त हो जाता है। प्रकृति विनाशशील है, पर उसको भोगने वाला जीवात्मा अमृतस्वरूप अविनाशी है। इस विनाशशील और अमृत दोनों को परमात्मा अपने वश में रखता है।
 </details>
 </details>
 
@@ -616,9 +664,22 @@ the Infinite Self has a universal form and is surely not an agent: when one real
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From meditation on him, from union with him, from becoming one with him there is in the end cessation of all Māya' (Śvet. Up. I, 8-10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+through repeated meditation of Him, through the practice of yoga and through the direct realisation of Him as He is (in union with the real entities), ignorance is completely removed at the end." (Śvet. Up. I. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस परमेश्वर का निरन्तर ध्यान करने से, मन को उसमें लगाये रहने से तथा तन्मय हो जाने से अंततोगत्वा, समस्त माया की निवृत्ति हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -637,16 +698,6 @@ From meditation on him, from union with him, from becoming one with him there is
 **योजनं** — योगः,  
 **तत्त्व-भावः** — तत्त्वाविर्भावः साक्षात्कारः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-through repeated meditation of Him, through the practice of yoga and through the direct realisation of Him as He is (in union with the real entities), ignorance is completely removed at the end." (Śvet. Up. I. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस परमेश्वर का निरन्तर ध्यान करने से, मन को उसमें लगाये रहने से तथा तन्मय हो जाने से अंततोगत्वा, समस्त माया की निवृत्ति हो जाती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -663,9 +714,22 @@ through repeated meditation of Him, through the practice of yoga and through the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And 'The sacred verses, the offerings, the sacrifices, the vows, the past, the future, and all that the Vcdas declare – from that the Ruler of Māya creates all this; and in this the other one is bound up through Māya. Know then Prakr̥ti to be Māya and the great Lord the ruler of Māya; with his members this whole world is filled' (Śvet. Up. V, 9-10).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Similarly, it is said thus: "The Vedas, sacrifices, religious ceremonies, preparatory and purificatory rites, things in the past, things in the future, and all such things as the Vedas mention—out of (all) this, He who is the owner of the māyā (i.e., the Lord) creates this world, wherein another being (i.e., the individual self) is bound down by māyā." (Śvet. Up. IV. 9): "Know then that prakṛti is māyā, and the great Lord, the Māyin, (i.e., the possessor of māyā); indeed, the whole of this world is filled with what constitutes His limbs." (Śvet. Up. IV. 10).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+छंद-यज्ञ-व्रत आदि तथा जिसका भी भूत-भविष्य-वर्तमान रूप से वेद वर्णन करते हैं ऐसे संपूर्ण जगत् को, मायाधीश परमेश्वर भूत समुदाय से रचता है, मायाधीन जीवात्मा इस प्रपंच में बँधा हुआ है। माया प्रकृति तथा मायापति महेश्वर को जानना चाहिए, उसी के अंगरूप कारण और कार्य से यह सारा जगत् व्याप्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -676,16 +740,6 @@ And 'The sacred verses, the offerings, the sacrifices, the vows, the past, the f
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अवयव-भूतैर्** अंश-भूतैः शरीर-भूतैर् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Similarly, it is said thus: "The Vedas, sacrifices, religious ceremonies, preparatory and purificatory rites, things in the past, things in the future, and all such things as the Vedas mention—out of (all) this, He who is the owner of the māyā (i.e., the Lord) creates this world, wherein another being (i.e., the individual self) is bound down by māyā." (Śvet. Up. IV. 9): "Know then that prakṛti is māyā, and the great Lord, the Māyin, (i.e., the possessor of māyā); indeed, the whole of this world is filled with what constitutes His limbs." (Śvet. Up. IV. 10).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-छंद-यज्ञ-व्रत आदि तथा जिसका भी भूत-भविष्य-वर्तमान रूप से वेद वर्णन करते हैं ऐसे संपूर्ण जगत् को, मायाधीश परमेश्वर भूत समुदाय से रचता है, मायाधीन जीवात्मा इस प्रपंच में बँधा हुआ है। माया प्रकृति तथा मायापति महेश्वर को जानना चाहिए, उसी के अंगरूप कारण और कार्य से यह सारा जगत् व्याप्त है।
 </details>
 </details>
 
@@ -700,17 +754,14 @@ Similarly, it is said thus: "The Vedas, sacrifices, religious ceremonies, prepar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And, further on, 'The master of Pradhāna and the soul, the lord of the guṇas, the cause of the bondage, existence, and release of worldly existence' (VI, 16).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथोत्तरत्रापि प्रधानक्षेत्रज्ञपतिर्गुणेशस्संसारमोक्षस्थितिबन्धहेतुः (श्वे.६.१६) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Later on again, there is given the following passage also to the same effect: "He is the Lord of the prakṛti (Nature) and of the individual soul, and is the regulator of the qualities (of sattva, rajas and tamas). He is the cause of saṁsāra, of final release, of existence and of bondage." (Śvet. Up. VI. 16). (Note 627)
 
@@ -720,6 +771,12 @@ Later on again, there is given the following passage also to the same effect: "H
 <details><summary>ललित-कृष्णः</summary>
 
 प्रकृति और जीवात्मा का स्वामी, समस्त गुणों का शासक, जन्म मृत्यु संसार में बांधने वाला, स्थिति रखने वाला, और उससे मुक्त करने वाला परमात्मा है।" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथोत्तरत्रापि प्रधानक्षेत्रज्ञपतिर्गुणेशस्संसारमोक्षस्थितिबन्धहेतुः (श्वे.६.१६) इति।
 </details>
 </details>
 
@@ -734,9 +791,22 @@ Later on again, there is given the following passage also to the same effect: "H
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus likewise in Smr̥ti, 'Do thou know both Nature and the soul to be without beginning,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Smṛti also (declares the same thing) thus: "And know that the prakṛti and the puruṣa are both beginningless
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+स्मृति में भी इसी प्रकार जैसे — "प्रकृति-पुरुष दोनों को ही अनादि जानो,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -748,16 +818,6 @@ Thus likewise in Smr̥ti, 'Do thou know both Nature and the soul to be without b
 
 स्मृतिं दर्शयति — **स्मृतिर् अपीति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Smṛti also (declares the same thing) thus: "And know that the prakṛti and the puruṣa are both beginningless
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-स्मृति में भी इसी प्रकार जैसे — "प्रकृति-पुरुष दोनों को ही अनादि जानो,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -767,17 +827,14 @@ The Smṛti also (declares the same thing) thus: "And know that the prakṛti an
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and know all effects and qualities to have sprung from Nature.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विकरांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 and also know that (unwholesome) emotions and (wholesome) qualities are born out of the prakṛti.
 </details>
@@ -788,6 +845,12 @@ and also know that (unwholesome) emotions and (wholesome) qualities are born out
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विकरांश्च गुणांश्चैव विद्धि प्रकृतिसम्भवान्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > कार्य-कारण-कर्तृत्वे हेतुः प्रकृतिर् उच्यते ।
@@ -795,17 +858,14 @@ and also know that (unwholesome) emotions and (wholesome) qualities are born out
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nature is declared to be the cause of the activity of causes and effects,
 </details>
 
-<details><summary>मूलम्</summary>
-
-कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The prakṛti is said to be responsible for giving rise to the idea of agency in relation to the (body which is an) effect and to (the senses which are) the cause (of activity),
 </details>
@@ -813,6 +873,12 @@ The prakṛti is said to be responsible for giving rise to the idea of agency in
 <details><summary>ललित-कृष्णः</summary>
 
 कार्य कारण में प्रकृति कारण कहलाती है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कार्यकारणकर्तृत्वे हेतुः प्रकृतिरुच्यते।
 </details>
 </details>
 
@@ -824,18 +890,14 @@ The prakṛti is said to be responsible for giving rise to the idea of agency in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 whilst the soul is the cause of there being enjoyment of pleasure and pain. For the soul abiding in Nature experiences the qualities derived from Nature,
 </details>
 
-<details><summary>मूलम्</summary>
-
-पुरुषस्सुखदुःखानां भोक्तृत्वे हेतुरुच्यते।  
-पुरुषः प्रकृतिस्थोऽपि भुङ्क्ते प्रकृतिजान् गुणान्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 while the puruṣa is said to be responsible for giving rise to the idea of the enjoyer in relation to pleasure and pain. The puruṣa, when in association with the prakṛti, does indeed experience (pleasure and pain which are) the results of the qualities born of the prakṛti (such as sattva or goodness etc.):
 </details>
@@ -843,6 +905,13 @@ while the puruṣa is said to be responsible for giving rise to the idea of the 
 <details><summary>ललित-कृष्णः</summary>
 
 सुखदुःख भोगने में पुरुष कारण कहलाता है। पुरुष, प्रकृति में स्थित हुआ ही, प्राकृतिक गुणों को भोगता है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषस्सुखदुःखानां भोक्तृत्वे हेतुरुच्यते।  
+पुरुषः प्रकृतिस्थोऽपि भुङ्क्ते प्रकृतिजान् गुणान्।
 </details>
 </details>
 
@@ -854,17 +923,14 @@ while the puruṣa is said to be responsible for giving rise to the idea of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the reason being its connexion with the qualities, in its births in good and evil wombs' (Bha. Gī. XIII, 19-21). And 'Goodness, Passion, and Darkness – these are the qualities which, issuing from nature,
 </details>
 
-<details><summary>मूलम्</summary>
-
-कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु (भ.गी.१३.१९.२०,२१), सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the cause of his births out of good and bad wombs is his attachment to (pleasures which arise out of) the qualities (of sattva etc.)" (B. G. XIII. 19–21): "The essential qualities known as goodness, passion and darkness are produced out of the prakṛti (i.e., known by their effects in the evolution of prakṛti):
 </details>
@@ -875,6 +941,12 @@ the cause of his births out of good and bad wombs is his attachment to (pleasure
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कारणं गुणसङ्गोऽस्य सदसद्योनिजन्मसु (भ.गी.१३.१९.२०,२१), सत्त्वं रजस्तम इति गुणाः प्रकृतिसम्भवाः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > निबध्नन्ति महा-बाहो देहे देहिनम् अव्ययम् (भ.गी.१४.५) ।
@@ -882,17 +954,14 @@ the cause of his births out of good and bad wombs is his attachment to (pleasure
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 bind in the body the embodied soul, the undecaying one' (XIV, 5).
 </details>
 
-<details><summary>मूलम्</summary>
-
-निबध्नन्ति महाबाहो देहे देहिनमव्ययम् (भ.गी.१४.५)।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 they bind down to the body the embodied and undecaying (individual soul), O you the strong-armed one!" (B. G. XIV. 5).
 </details>
@@ -900,6 +969,12 @@ they bind down to the body the embodied and undecaying (individual soul), O you 
 <details><summary>ललित-कृष्णः</summary>
 
 अव्यय आत्मा को देह में बांधते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+निबध्नन्ति महाबाहो देहे देहिनमव्ययम् (भ.गी.१४.५)।
 </details>
 </details>
 
@@ -913,18 +988,14 @@ they bind down to the body the embodied and undecaying (individual soul), O you 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And 'All beings at the end of a kalpa return into my Nature, and again, at the beginning of a kalpa, do I send them forth.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम्।  
-कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To the same effect are the following passages: "All created beings, O son of Kuntī, enter into My prakṛti at the end of each kalpa, (Note 628) and at the beginning of each kalpa, I again send them forth.
 
@@ -937,6 +1008,13 @@ To the same effect are the following passages: "All created beings, O son of Kun
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथा सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम्।  
+कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम्॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > प्रकृतिं स्वाम् अवष्टभ्य विसृजामि पुनः पुनः ।
@@ -944,17 +1022,14 @@ To the same effect are the following passages: "All created beings, O son of Kun
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Presiding over my own nature again and again do I send forth
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Transforming My own prakṛti, I send forth again and again
 </details>
@@ -962,6 +1037,12 @@ Transforming My own prakṛti, I send forth again and again
 <details><summary>ललित-कृष्णः</summary>
 
 प्रकृति के वशीभूत विवश समस्त भूत समुदाय को मैं अपनी प्रकृति का अवलंबन कर, अनेक प्रकार से बार-बार सृजन करता हूँ।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः।
 </details>
 </details>
 
@@ -973,17 +1054,14 @@ Transforming My own prakṛti, I send forth again and again
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 this vast body of beings which has no freedom of its own, being subject to Nature.--With me as ruler Nature brings forth all moving and non-moving things,
 </details>
 
-<details><summary>मूलम्</summary>
-
-भूतग्राममिमं कृत्स्नमवशं प्रकतेर्वशात् (भ.गी.९.७.८) मयाऽध्यक्षेण प्रकृतिस्सूयते सचराचरम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the whole of this collection of beings, which is itself not free, inasmuch as it is under the influence of prakṛti." (B. G. IX. 7 & 8): "Presided over by Me, prakṛti gives birth to all this movable and immovable creation.
 </details>
@@ -991,6 +1069,12 @@ the whole of this collection of beings, which is itself not free, inasmuch as it
 <details><summary>ललित-कृष्णः</summary>
 
 मुझ अध्यक्ष द्वारा प्रेरित, प्रकृति, समस्त चराचर जगत् को उत्पन्न करती है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+भूतग्राममिमं कृत्स्नमवशं प्रकतेर्वशात् (भ.गी.९.७.८) मयाऽध्यक्षेण प्रकृतिस्सूयते सचराचरम्।
 </details>
 </details>
 
@@ -1003,17 +1087,14 @@ the whole of this collection of beings, which is itself not free, inasmuch as it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and for this reason the world does ever go round' (Bha. Gī. IX, 7, 8, 10).
 </details>
 
-<details><summary>मूलम्</summary>
-
-हेतुनाऽनेन कौन्तेय जगद्धि परिवर्तते (भ.गी.९.१०) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, for this reason, it is, O son of Kuntī, that the world goes on undergoing transformation." (B. G. IX. 10). (Note 629)
 
@@ -1026,6 +1107,12 @@ Indeed, for this reason, it is, O son of Kuntī, that the world goes on undergoi
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+हेतुनाऽनेन कौन्तेय जगद्धि परिवर्तते (भ.गी.९.१०) इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्माद् अब्रह्मात्मकत्वेन कापिल-तन्त्र-सिद्धाः प्रकृत्यादयो निरस्यन्ते ।
@@ -1033,9 +1120,22 @@ Indeed, for this reason, it is, O son of Kuntī, that the world goes on undergoi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What we therefore refuse to accept are a Prakr̥ti, and so on, of the kind assumed by Kapila, i.e. not having their Self in Brahman.--We now proceed to explain the Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, the prakṛti and the other (principles), which are all in the system of Kapila held not to have the Brahman for their Self, are (as such) disproved.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इत्यादि उदाहरणों से अब्रह्मात्मक सांख्य तंत्र सिद्ध प्रकृति आदि का स्वतः खंडन हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1055,16 +1155,6 @@ What we therefore refuse to accept are a Prakr̥ti, and so on, of the kind assum
 ततः किम् इत्य् अत्राह — **तस्माद्** इति ।  
 **प्रकृत्यादय** इत्यादि-शब्देन महद्-आदिर् अभिप्रेतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, the prakṛti and the other (principles), which are all in the system of Kapila held not to have the Brahman for their Self, are (as such) disproved.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इत्यादि उदाहरणों से अब्रह्मात्मक सांख्य तंत्र सिद्ध प्रकृति आदि का स्वतः खंडन हो जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1076,9 +1166,22 @@ Thus, the prakṛti and the other (principles), which are all in the system of K
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We read in the Śvetāśvatara-Upanishad 'There is one ajā, red, white, and black, producing manifold offspring of the same nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Śvetāśvatara Upaniṣad, it is revealed thus: "There is one unborn female being (ajā) which is red, white and black, and which produces numerous offspring of the same kind as herself:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्वेताश्वतरोपनिषद् में प्रसंग आता है कि — "अपने ही समान भूत समुदायों को रचने वाली रक्त, श्वेत और कृष्ण वर्णा एक अजा को,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1103,16 +1206,6 @@ We read in the Śvetāśvatara-Upanishad 'There is one ajā, red, white, and bla
 यदा विरुध्येते, तदा तैत्तिरीयक-मन्त्र-सिद्धाया अजाया ज्योतिरुपक्रमात्वाभावेन तद्-ऐकार्थ्याद् **अजां सृजमानाम्** इति पदयोः स्वातन्त्र्येण स्रष्टृत्वावगमकत्वात् श्वेताश्वतर-मन्त्र-स्थाजा-शब्दो ब्रह्मात्मकत्व-शून्य-प्रकृति-परः ।  
 यदा न विरुध्येते, तदा तैत्तिरीयक-मन्त्र-सिद्धाया अजाया ज्योतिरुपक्रमात्वेन तद्-ऐकार्थ्यात् **अजां सृजमानाम्** इति पदयोः स्वतन्त्र-स्रष्टृत्वावगमकत्वाभावात् श्वेताश्वतर-मन्त्र-स्थो ऽजा-शब्दो ऽपि ब्रह्मात्मक-प्रधान-पर इति — **अजाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Śvetāśvatara Upaniṣad, it is revealed thus: "There is one unborn female being (ajā) which is red, white and black, and which produces numerous offspring of the same kind as herself:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्वेताश्वतरोपनिषद् में प्रसंग आता है कि — "अपने ही समान भूत समुदायों को रचने वाली रक्त, श्वेत और कृष्ण वर्णा एक अजा को,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1124,17 +1217,14 @@ In the Śvetāśvatara Upaniṣad, it is revealed thus: "There is one unborn fem
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 One aja loves her and lies by her; another leaves her after having enjoyed her.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः (श्वे.४.५) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 there is another being (aja) who loves her and is close to her: there is still another male being (aja) who, after having enjoyed her, gives her up." (Śvet. Up. IV. 5).
 </details>
@@ -1142,6 +1232,12 @@ there is another being (aja) who loves her and is close to her: there is still a
 <details><summary>ललित-कृष्णः</summary>
 
 निश्चय ही एक अज आसक्त होकर भोगता है, दूसरा अज इस भोगी हुई प्रजा को त्याग देता है।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः (श्वे.४.५) इति।
 </details>
 </details>
 
@@ -1156,17 +1252,14 @@ there is another being (aja) who loves her and is close to her: there is still a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A doubt arises here whether this mantra declares a mere Prakr̥ti as assumed in Kapila's system, or a Prakr̥ti having its Self in Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्र सन्देहः – किमस्मिन्मन्त्रे केवला तन्त्रसिद्धा प्रकृतिरभिधीयते, उत ब्रह्मात्मिका – इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Here the doubt arises whether what is mentioned in this mantra is merely the prakṛti that is established in the system of Kapila, or whether (it is the prakṛti) that has the Brahman for its Self.
 </details>
@@ -1174,6 +1267,12 @@ Here the doubt arises whether what is mentioned in this mantra is merely the pra
 <details><summary>ललित-कृष्णः</summary>
 
 इस पर संदेह होता है कि इस मंत्र में सांख्योक्त केवला (स्वतः सिद्धा) प्रकृति का वर्णन है अथवा ब्रह्मात्मिका प्रकृति का?
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र सन्देहः – किमस्मिन्मन्त्रे केवला तन्त्रसिद्धा प्रकृतिरभिधीयते, उत ब्रह्मात्मिका – इति।
 </details>
 </details>
 
@@ -1199,17 +1298,14 @@ Here the doubt arises whether what is mentioned in this mantra is merely the pra
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains the former alternative.
 </details>
 
-<details><summary>मूलम्</summary>
-
-केवलेति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is perhaps thought right to hold that it is the pure and simple one (i.e., the prakṛti of the system of Kapila).
 </details>
@@ -1217,6 +1313,12 @@ It is perhaps thought right to hold that it is the pure and simple one (i.e., th
 <details><summary>ललित-कृष्णः</summary>
 
 कह सकते हैं कि केवला का,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+केवलेति।
 </details>
 </details>
 
@@ -1229,9 +1331,24 @@ It is perhaps thought right to hold that it is the pure and simple one (i.e., th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For, he points out, the text refers to the non-originatedness of Prakr̥ti, calling her ajā, i.e. unborn, and further says that she by herself independently produces manifold offspring resembling herself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? Because in the (above) statement—"There is one unborn female being (ajām ekām)"—this prakṛti is spoken of as not being a produced effect, and because also, in the statement—"which produces numerous offspring of the same kind as herself"—that (prakṛti) is spoken of as independently creating many offspring similar to herself. (Note 630)
+
+> **Note 630:** There are two arguments here: (i) whatever is unborn cannot be a produced effect, and hence the prakṛti cannot be the effect of the Brahman; (ii) the śānach suffix in sṛjamānā indicates, according to Pāṇini's grammar, an independent agent. Śaṅkara's pūrvapakṣa is that the prakṛti evolving into tejas, water and pṛthvī is not meant here, but only the primordial prakṛti. The gloss called Bhāmatī on his commentary sets out the position in a way which brings it near Rāmānuja's: is the independent prakṛti meant here, or that which is the māyā energy of the Lord and is the cause of the evolution into tejas etc.?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि — "अजामेकाम्" पद में प्रकृति की अकार्यता बतलाई गई है तथा "बह्वीः प्रजाः सृजमानां सरूपाः" इस वाक्यांश में, अपने ही समान प्रजा का स्वतंत्र रूप से सर्जन कहा गया है, जिससे ज्ञात होता है कि सांख्य तंत्र सिद्ध केवला का ही वर्णन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1251,18 +1368,6 @@ For, he points out, the text refers to the non-originatedness of Prakr̥ti, call
 ब्रह्मात्मकत्व-पक्षे अजात्वं न सम्भवति, तत्-कार्यत्वाभ्युपगमाद् इत्य् अर्थः ।  
 **स्वातन्त्र्येणेति** — **सृजमानाम्** इति कर्त्तरि शानच्, स्वतन्त्रः कर्त्ता, अतो न ब्रह्म-परतन्त्रत्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? Because in the (above) statement—"There is one unborn female being (ajām ekām)"—this prakṛti is spoken of as not being a produced effect, and because also, in the statement—"which produces numerous offspring of the same kind as herself"—that (prakṛti) is spoken of as independently creating many offspring similar to herself. (Note 630)
-
-> **Note 630:** There are two arguments here: (i) whatever is unborn cannot be a produced effect, and hence the prakṛti cannot be the effect of the Brahman; (ii) the śānach suffix in sṛjamānā indicates, according to Pāṇini's grammar, an independent agent. Śaṅkara's pūrvapakṣa is that the prakṛti evolving into tejas, water and pṛthvī is not meant here, but only the primordial prakṛti. The gloss called Bhāmatī on his commentary sets out the position in a way which brings it near Rāmānuja's: is the independent prakṛti meant here, or that which is the māyā energy of the Lord and is the cause of the evolution into tejas etc.?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-क्योंकि — "अजामेकाम्" पद में प्रकृति की अकार्यता बतलाई गई है तथा "बह्वीः प्रजाः सृजमानां सरूपाः" इस वाक्यांश में, अपने ही समान प्रजा का स्वतंत्र रूप से सर्जन कहा गया है, जिससे ज्ञात होता है कि सांख्य तंत्र सिद्ध केवला का ही वर्णन है।
-</details>
 </details>
 
 ## सिद्धान्तारम्भः, तत्र अब्रह्मात्मकाजाग्राहकाभावः
@@ -1276,9 +1381,22 @@ Why? Because in the (above) statement—"There is one unborn female being (ajām
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view is rejected by the Sūtra, on the ground that there is no intimation of a special circumstance determining the acceptance of the Prakr̥ti as assumed by the Sānkhyas, i.e. independent of Brahman; for that she is ajā, i. e. not born, is not a sufficiently special characteristic.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, it is thus stated in reply: "(The word 'ajā' cannot mean the pradhāna in the context here) because there is no special characterisation (in the context so as to make it signify the pradhāna) as there is in the case of the word 'chamasa'." (Ved. Sūt. I. 4. 8). That is, because the word 'ajā' means that which is not born, and hence, the attribute of mere 'unbornness' is denoted by it, and there is not found any peculiar characterisation (in the case of that word 'ajā') so as to enable us to understand thereby that it is that 'ajā' (or pradhāna) which is established in the system (of Kapila) as not having the Brahman for its Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त संशय पर "चमसवदविशेषात्" सूत्र प्रस्तुत करते हैं, जिसका तात्पर्य है कि इस प्रसंग में सांख्योक्त प्रकृति का वर्णन नहीं है, जो जन्म न ले उसे अजा कहते हैं, ऐसी सामान्य अजा का ही प्रतिपादन किया गया है। इससे सांख्योक्त अब्रह्मात्मक अजाविशेष की प्रतीति नहीं होती,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1305,16 +1423,6 @@ This view is rejected by the Sūtra, on the ground that there is no intimation o
 अवयव-शक्त्या ऽजात्व-मात्र-प्रतिपादनेन विशेषाप्रतीतेश् चमसवद् भवति,  
 वाक्यान्तरम् अन्तरेण विशेषतो निर्णेतुम् अशक्या भवतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, it is thus stated in reply: "(The word 'ajā' cannot mean the pradhāna in the context here) because there is no special characterisation (in the context so as to make it signify the pradhāna) as there is in the case of the word 'chamasa'." (Ved. Sūt. I. 4. 8). That is, because the word 'ajā' means that which is not born, and hence, the attribute of mere 'unbornness' is denoted by it, and there is not found any peculiar characterisation (in the case of that word 'ajā') so as to enable us to understand thereby that it is that 'ajā' (or pradhāna) which is established in the system (of Kapila) as not having the Brahman for its Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त संशय पर "चमसवदविशेषात्" सूत्र प्रस्तुत करते हैं, जिसका तात्पर्य है कि इस प्रसंग में सांख्योक्त प्रकृति का वर्णन नहीं है, जो जन्म न ले उसे अजा कहते हैं, ऐसी सामान्य अजा का ही प्रतिपादन किया गया है। इससे सांख्योक्त अब्रह्मात्मक अजाविशेष की प्रतीति नहीं होती,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1340,9 +1448,24 @@ If it be so arrived at, it is thus stated in reply: "(The word 'ajā' cannot mea
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The case is analogous to that of the 'cup.' In the mantra 'There is a cup having its mouth below and its bottom above' (Br̥. Up. II, 2, 3), the word camasa conveys to us only the idea of some implement used in eating, but we are unable to see what special kind of camasa is meant; for in the case of words the meaning of which is ascertained on the ground of their derivation (as 'camasa' from 'kam,' to eat or drink), the special sense of the word in any place cannot be ascertained without the help of considerations of general possibility, general subject-matter, and so on. Now in the case of the cup we are able to ascertain that the cup meant is the head, because there is a complementary passage 'What is called the cup with its mouth below and its bottom above is the head'; but if we look out for a similar help to determine the special meaning of ajā, we find nothing to convince us that the aja, i. e. the 'unborn' principle, is the Prakr̥ti of the Sānkhyas. Nor is there anything in the text to convey the idea of that ajā having the power of independent creation; for the clause 'giving birth to manifold offspring' declares only that she creates, not that she creates unaided. The mantra does not therefore tell us about an 'unborn' principle independent of Brahman.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As there is in the case of the word 'chamasa'." For example, in the mantra, which begins with the statement—"The chamasa has its mouth turned downwards and its bottom upwards" (Bṛih. Up. II. 2. 3), what is made out by the word 'chamasa' (etymologically) is that the chamasa is something which possesses the character of an instrument fit to be used in eating food, and hence, by this much alone, no particular kind of chamasa is meant to be pointed out; because words which are etymologically significant cannot have the power of definitely denoting any specific meaning without the help of the topics (capable of being indicated), contexts and such other things (relating to interpretation like particularising attributes). In the above case, by means of the complementary passage beginning with "That is this head: it is this chamasa indeed which has its mouth turned downwards and its bottom upwards," (Bṛih. Up. II. 2. 3), the conclusion is positively arrived at that the head is conceived to be the chamasa here. Similarly, here also in the case under discussion the meaning of the word 'ajā' has to be determined solely through the aid of the topics (capable of being indicated), the context and other such things (relating to interpretation). And no (related) topic (capable of being indicated), or context, or any other such thing is seen to exist, so as to be the means of making us understand here that ajā (or pradhāna), which is established in the system of Kapila. Further, it (viz., Kapila's ajā) is not made out here to possess the power of being the creating agent independently and of itself; because it is merely the power of being the creating agent that it is understood to possess, in accordance with the expression here, namely, "which produces numerous offspring." Therefore, by means of the mantra under reference here, what is pointed out is not the 'ajā' (or pradhāna) which has not the Brahman for its Self. (Note 631)
+
+> **Note 631:** In Bṛih. Up. II. 2. 3, the skull is referred to metaphorically as an inverted cup. The inversion differentiates it from cups in general. In Śvet. Up. IV. 5, the prakṛti is referred to merely as unborn. There is nothing to indicate how it is to be distinguished from the other unborn entities mentioned there and whether or not it is independent. The agent of an action in grammar is not necessarily free, independent or sovereign. Hence sṛjamānā cannot prove the Sāṅkhya thesis.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — "अर्वाग्बिलश्चमस" इत्यादि मंत्र में चमस शब्द भक्षण के साधनत्व मात्र का ही बोधक है, चमसविशेष की प्रतीति नहीं कराता। यौगिक शब्दों का अर्थ, प्रकरण आदि के बिना, अर्थ विशेष का बोधक नहीं होता। जैसे कि — "यथेदं तच्छिरः" इत्यादि वाक्य के शेषांश से चमस शब्द, शिर अर्थ की प्रतीति कराता है, उसी प्रकार उक्त प्रसंग में भी, प्रकरण आदि से ही अजा शब्द का अर्थ निर्णय करना होगा। प्रकरण आदि में कहीं भी सांख्योक्त अजा की अर्थ प्रतीति नहीं होती, और न उसकी स्वतंत्र रूप से सृष्टि करने की ही प्रतीति होती है। "बह्वीः प्रजाः सृजमानां" में तो केवल सृष्टिमात्र की ही चर्चा है। इससे निर्णय होता है कि इस मंत्र में सांख्योक्त अब्रह्मात्मिका अजा अभिधेय नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1382,18 +1505,6 @@ The case is analogous to that of the 'cup.' In the mantra 'There is a cup having
 अपर-प्रेर्यत्व-लक्षण-स्वातन्त्र्य-प्रतीत्य्-अभ्युपगमे ऽपि तादृश-स्वातन्त्र्य-लक्षणं कर्तृत्वं किं प्रकृत्याश्रयम् ? उताजा-शब्द-वाच्य-प्रकृति-शरीरक-ब्रह्माश्रयम् ? इति विषये प्रकृति-मात्राश्रयम् इति निश्चायकाभावश् च **मात्र**-शब्दाभिप्रेतः ।  
 यदि ब्रह्मात्मकत्वं प्रामाणिकं स्यात्, तदानीम् इह प्रतीयमानं स्वातन्त्र्य-लक्षण-कर्तृत्वं हि तद्-गततया ब्रह्मात्मकत्वाविरोधि स्यात् ॥ 8 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As there is in the case of the word 'chamasa'." For example, in the mantra, which begins with the statement—"The chamasa has its mouth turned downwards and its bottom upwards" (Bṛih. Up. II. 2. 3), what is made out by the word 'chamasa' (etymologically) is that the chamasa is something which possesses the character of an instrument fit to be used in eating food, and hence, by this much alone, no particular kind of chamasa is meant to be pointed out; because words which are etymologically significant cannot have the power of definitely denoting any specific meaning without the help of the topics (capable of being indicated), contexts and such other things (relating to interpretation like particularising attributes). In the above case, by means of the complementary passage beginning with "That is this head: it is this chamasa indeed which has its mouth turned downwards and its bottom upwards," (Bṛih. Up. II. 2. 3), the conclusion is positively arrived at that the head is conceived to be the chamasa here. Similarly, here also in the case under discussion the meaning of the word 'ajā' has to be determined solely through the aid of the topics (capable of being indicated), the context and other such things (relating to interpretation). And no (related) topic (capable of being indicated), or context, or any other such thing is seen to exist, so as to be the means of making us understand here that ajā (or pradhāna), which is established in the system of Kapila. Further, it (viz., Kapila's ajā) is not made out here to possess the power of being the creating agent independently and of itself; because it is merely the power of being the creating agent that it is understood to possess, in accordance with the expression here, namely, "which produces numerous offspring." Therefore, by means of the mantra under reference here, what is pointed out is not the 'ajā' (or pradhāna) which has not the Brahman for its Self. (Note 631)
-
-> **Note 631:** In Bṛih. Up. II. 2. 3, the skull is referred to metaphorically as an inverted cup. The inversion differentiates it from cups in general. In Śvet. Up. IV. 5, the prakṛti is referred to merely as unborn. There is nothing to indicate how it is to be distinguished from the other unborn entities mentioned there and whether or not it is independent. The agent of an action in grammar is not necessarily free, independent or sovereign. Hence sṛjamānā cannot prove the Sāṅkhya thesis.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — "अर्वाग्बिलश्चमस" इत्यादि मंत्र में चमस शब्द भक्षण के साधनत्व मात्र का ही बोधक है, चमसविशेष की प्रतीति नहीं कराता। यौगिक शब्दों का अर्थ, प्रकरण आदि के बिना, अर्थ विशेष का बोधक नहीं होता। जैसे कि — "यथेदं तच्छिरः" इत्यादि वाक्य के शेषांश से चमस शब्द, शिर अर्थ की प्रतीति कराता है, उसी प्रकार उक्त प्रसंग में भी, प्रकरण आदि से ही अजा शब्द का अर्थ निर्णय करना होगा। प्रकरण आदि में कहीं भी सांख्योक्त अजा की अर्थ प्रतीति नहीं होती, और न उसकी स्वतंत्र रूप से सृष्टि करने की ही प्रतीति होती है। "बह्वीः प्रजाः सृजमानां" में तो केवल सृष्टिमात्र की ही चर्चा है। इससे निर्णय होता है कि इस मंत्र में सांख्योक्त अब्रह्मात्मिका अजा अभिधेय नहीं है।
-</details>
 </details>
 
 ## ब्रह्मात्मकाजाग्राहकप्रमाणानि
@@ -1405,9 +1516,22 @@ The case is analogous to that of the 'cup.' In the mantra 'There is a cup having
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There moreover is a special reason for understanding by the ajā something that depends on Brahman. This the following Sūtra states.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+He (i.e., the Sūtrakāra) says in the following manner that there are special reasons for understanding in the context only that ajā (prakṛti) which has the Brahman for its Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण में ब्रह्मात्मक अजा ही मानी जायगी इसका विशेष कारण प्रस्तुत करते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1426,16 +1550,6 @@ There moreover is a special reason for understanding by the ajā something that 
 
 उत्तर-सूत्रम् अवतारयति — **ब्रह्मात्मकेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-He (i.e., the Sūtrakāra) says in the following manner that there are special reasons for understanding in the context only that ajā (prakṛti) which has the Brahman for its Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण में ब्रह्मात्मक अजा ही मानी जायगी इसका विशेष कारण प्रस्तुत करते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1445,9 +1559,19 @@ He (i.e., the Sūtrakāra) says in the following manner that there are special r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9\. But she begins with light; for thus some read in their text.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Jyotirupakramā tu tathāhyadhīyata eke (118)**
+
+Indeed it (viz., the ajā) has the Light for its source, because some declare it in their scriptures accordingly.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1459,13 +1583,6 @@ He (i.e., the Sūtrakāra) says in the following manner that there are special r
 
 **ज्योतिरुपक्रमा तु तथा ह्य् अधीयत एके** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Jyotirupakramā tu tathāhyadhīyata eke (118)**
-
-Indeed it (viz., the ajā) has the Light for its source, because some declare it in their scriptures accordingly.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1475,9 +1592,24 @@ Indeed it (viz., the ajā) has the Light for its source, because some declare it
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'but' has assertory force.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'indeed' (tu) imports emphasis. (Note 632)
+
+> **Note 632:** The word tu is a disjunctive particle, generally meaning 'but', 'on the contrary' etc. Here it suggests that the statement that the ajā has Light for its source is based on authority, unlike the statement that this ajā is independent. Moreover, the negative conclusion of the previous Sūtra is reinforced by a positive one here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ तु शब्द निश्चयात्मक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1495,18 +1627,6 @@ The 'but' has assertory force.
 **ज्योतिरुपक्रमा तु तथा ह्य् अधीयत एके** ।  
 **तु**-शब्दस्य पक्ष-व्यावर्तकत्व-शङ्का-व्युदासाय व्याचष्टे — **तु-शब्द** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'indeed' (tu) imports emphasis. (Note 632)
-
-> **Note 632:** The word tu is a disjunctive particle, generally meaning 'but', 'on the contrary' etc. Here it suggests that the statement that the ajā has Light for its source is based on authority, unlike the statement that this ajā is independent. Moreover, the negative conclusion of the previous Sūtra is reinforced by a positive one here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ तु शब्द निश्चयात्मक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1516,12 +1636,9 @@ The word 'indeed' (tu) imports emphasis. (Note 632)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-ज्योतिरुपक्रमैवैषाऽजा;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This ajā has indeed the Light for its source.
 </details>
@@ -1532,6 +1649,12 @@ This ajā has indeed the Light for its source.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ज्योतिरुपक्रमैवैषाऽजा;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ज्योतिः – ब्रह्म;
@@ -1539,9 +1662,12 @@ This ajā has indeed the Light for its source.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Light' in the Sūtra means Brahman,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1565,9 +1691,22 @@ This ajā has indeed the Light for its source.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 in accordance with the meaning of the term as known from texts such as 'On him the gods meditate, the light of lights' (Br̥. Up. X, 4, 16); 'That light which shines beyond heaven' (Cḥ. Up. III, 13, 7).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The Light (mentioned here) is the Brahman, because that word is well-known (to denote Him) in the following among other passages:—"The gods (worship) Him who is the Light of lights." (Bṛih. Up. IV. 4. 16); "Now that Light which shines beyond this Highest Heaven..." (Chhānd. Up. III. 13. 7).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"देवता ज्योतियों की ज्योति की उपासना करते हैं, वह ज्योति द्युलोक के ऊपर चमक रही है" इत्यादि श्रुतियों में ज्योति ब्रह्म की प्रसिद्धि है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1579,16 +1718,6 @@ in accordance with the meaning of the term as known from texts such as 'On him t
 
 तद् एव दर्शयति — **तं देवा** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The Light (mentioned here) is the Brahman, because that word is well-known (to denote Him) in the following among other passages:—"The gods (worship) Him who is the Light of lights." (Bṛih. Up. IV. 4. 16); "Now that Light which shines beyond this Highest Heaven..." (Chhānd. Up. III. 13. 7).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"देवता ज्योतियों की ज्योति की उपासना करते हैं, वह ज्योति द्युलोक के ऊपर चमक रही है" इत्यादि श्रुतियों में ज्योति ब्रह्म की प्रसिद्धि है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1598,17 +1727,14 @@ The Light (mentioned here) is the Brahman, because that word is well-known (to d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'She begins with light' thus means 'she has Brahman for her cause.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-ज्योतिरुपक्रमा ब्रह्मकारणिकेत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "It has the Light for its source". The meaning is that it (viz., the ajā or prakṛti) has the Brahman for its cause.
 </details>
@@ -1616,6 +1742,12 @@ The Light (mentioned here) is the Brahman, because that word is well-known (to d
 <details><summary>ललित-कृष्णः</summary>
 
 ज्योतिरुपक्रमा का अर्थ है ब्रह्मकारणिका, अर्थात् ज्योति ब्रह्म ही जिसका कारण है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ज्योतिरुपक्रमा ब्रह्मकारणिकेत्यर्थः।
 </details>
 </details>
 
@@ -1635,9 +1767,22 @@ The Light (mentioned here) is the Brahman, because that word is well-known (to d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'For thus some read in their text,' i.e. because the members of one Śākhā, viz the Taittiriyas read in their text that this 'ajā' has Brahman for her cause. The Mahānārāyaṇa-Upanishad (of the Taittirīyas) at first refers to Brahman abiding in the hollow of the heart as the object of meditation. 'Smaller than the small, greater than the great, the Self placed in the hollow of this creature'; next declares that all the worlds and Brahma and the other gods originated from that Self; and then says that there sprung from it also this ajā which is the cause of all
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because some declare it in their scriptures accordingly." The word 'because' (hi) denotes a reason; the reason here being that some, namely, the followers of a recension of the (Yajur) Veda, the Taittirīyas, declare it in their scriptures that this ajā (or prakṛti) has the Brahman for its cause. Thus, in the passage "The Self who is smaller than the smallest atom and greater than the greatest is ever present in the 'cave' (of the heart) of this created being." (M. Nār. VIII. 3)—the Brahman, as an object of worship, is declared to dwell ever in the 'cave' of the heart; then in the passage beginning with—"Out of Him proceed the seven prāṇas" (M. Nār. VIII. 4),—it is stated that all the worlds, as well as the four-faced Brahmā and others, have their origin in Him: then in the passage—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तैत्तिरीयोपनिषद् की एक शाखा में इसे ब्रह्मकारणिका बतलाया गया है — "इस जीवात्मा की अन्तर्गुहा में, अणु से अणु और महान् से महान् रूप वाला वह परमात्मा विराजमान है" इस वाक्य में, हृदय की गुहा में उपास्य रूप से सन्निहित ब्रह्म का वर्णन करके "सात प्राण उससे उत्पन्न होते हैं" इत्यादि में सभी लोकों और ब्रह्मा आदि की उत्पत्ति उसी से बतलाकर सबकी कारणीभूत अजा है उसी से सब उत्पन्न हुए हैं, ऐसा
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1649,16 +1794,6 @@ The Light (mentioned here) is the Brahman, because that word is well-known (to d
 
 ब्रह्म-कारण-परतां प्रकरणे दर्शयति — **अणोर् अणीयान्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because some declare it in their scriptures accordingly." The word 'because' (hi) denotes a reason; the reason here being that some, namely, the followers of a recension of the (Yajur) Veda, the Taittirīyas, declare it in their scriptures that this ajā (or prakṛti) has the Brahman for its cause. Thus, in the passage "The Self who is smaller than the smallest atom and greater than the greatest is ever present in the 'cave' (of the heart) of this created being." (M. Nār. VIII. 3)—the Brahman, as an object of worship, is declared to dwell ever in the 'cave' of the heart; then in the passage beginning with—"Out of Him proceed the seven prāṇas" (M. Nār. VIII. 4),—it is stated that all the worlds, as well as the four-faced Brahmā and others, have their origin in Him: then in the passage—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तैत्तिरीयोपनिषद् की एक शाखा में इसे ब्रह्मकारणिका बतलाया गया है — "इस जीवात्मा की अन्तर्गुहा में, अणु से अणु और महान् से महान् रूप वाला वह परमात्मा विराजमान है" इस वाक्य में, हृदय की गुहा में उपास्य रूप से सन्निहित ब्रह्म का वर्णन करके "सात प्राण उससे उत्पन्न होते हैं" इत्यादि में सभी लोकों और ब्रह्मा आदि की उत्पत्ति उसी से बतलाकर सबकी कारणीभूत अजा है उसी से सब उत्पन्न हुए हैं, ऐसा
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1668,19 +1803,22 @@ The Light (mentioned here) is the Brahman, because that word is well-known (to d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The one ajā (goat), red, white and black, which gives birth to numerous offspring of the same shape,
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"There is one unborn female being (ajā) which is red, white and black, and which produces numerous offspring of the same kind as herself:
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 अजामेकां लोहितशुक्लकृष्णां बह्वीं प्रजां जनयन्तीं सरूपाम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"There is one unborn female being (ajā) which is red, white and black, and which produces numerous offspring of the same kind as herself:
 </details>
 </details>
 
@@ -1693,17 +1831,14 @@ The Light (mentioned here) is the Brahman, because that word is well-known (to d
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 one aja (he-goat) loves and lies by her; another one forsakes her after having enjoyed her.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः (तै.नारा.१२) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 there is another male being (aja), who, after having enjoyed her, gives her up" (M. Nār. IX. 2),—what is mentioned is that ajā (or prakṛti), which, forming the source of all things, is itself born out of Him.
 </details>
@@ -1711,6 +1846,12 @@ there is another male being (aja), who, after having enjoyed her, gives her up" 
 <details><summary>ललित-कृष्णः</summary>
 
 "अजामेकाम्" इत्यादि में बतलाया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अजो ह्येको जुषमाणोऽनुशेते जहात्येनां भुक्तभोगामजोऽन्यः (तै.नारा.१२) इति।
 </details>
 </details>
 
@@ -1724,9 +1865,24 @@ there is another male being (aja), who, after having enjoyed her, gives her up" 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The subject-matter of the entire section evidently is to give instruction as to the whole aggregate of things other than Brahman originating from Brahman and thus having its Self in it; hence we conclude that also the ajā which gives birth to manifold creatures like her, and is enjoyed by the soul controlled by karman, while she is abandoned by the soul possessing true knowledge is, no less than vital airs, seas, mountains, &c., a creature of Brahman, and hence has its Self in Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is this: that inasmuch as the whole totality of things other than Him are born out of Him, they are (here) being taught to have Him for their Self; and it is in this context that it (viz., the ajā) is mentioned: hence it has to be understood that that ajā also, which produces many similar offspring, which is enjoyed by the individual self that is under the influence of karma (or the results of works), and which is given up by the other individual self of wisdom (that is, the freed soul), is, like the prāṇas, oceans, mountains, and other things, born out of the Brahman and has (like them) the Brahman for its Self. (Note 633)
+
+> **Note 633:** In M. Nār. Up. the same mantra as Śvet. Up. (IV. 5) is found with a slight variation—'bahvīḥ prajā janayantīṁ sarūpām' instead of 'bahvīḥ prajāḥ sṛjamānāṁ sarūpāḥ'. Rāmānuja's point is that in M. Nār. Up. the mantra is found in the context of the creation of the world by the Supreme Brahman. First, His nature is described: He is greater than the greatest and subtler than the subtlest. Then the seven prāṇas (or the five senses together with manas and buddhi) are said to be born out of Him. Similarly, the seven fires, the fuel and other ingredients of sacrifice, the seven tongues of flame, the seven worlds, the seas, mountains, rivers, and plants are all born out of Him. He remains as internal soul. He is the four-faced Brahmā among the gods, the first among poets, the hawk among birds of prey. After saying all this, the M. Nār. Up. refers to the ajā of three colours. Then it goes on to speak of the Brahman being the fierce sun of summer, the wind in the sky, the priest on the sacrificial altar, the guest in the home etc. Thus the context in the M. Nār. Up. makes it clear that the ajā is born of the Brahman and has Him for its soul.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म के अतिरिक्त, उत्पन्न होने वाले सारे पदार्थ ब्रह्मात्मक हैं, ऐसे उपदेश के प्रसंग में, अनेक प्रजाओं की सृष्टि करने वाली, कर्माधीन जीवात्मा से भोग्या, अन्य ज्ञानी जीव से परित्यक्ता, ब्रह्मोत्पन्ना, इस अजा को भी, प्राण, समुद्र, पर्वत आदि की तरह, ब्रह्मात्मक मानना होगा। यही उक्त प्रकरण का तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1761,18 +1917,6 @@ The subject-matter of the entire section evidently is to give instruction as to 
 मुक्तात्म-कीर्तनम् एतद्-विशेषणत्वेन, न तु सृष्टि-प्रकरण-विच्छेदात्, यथा बद्धात्म-कीर्तनम् इत्य् अभिप्रेत्याह — **कर्म-वश्येनात्मना भुज्यमाना, अन्येन विदुषा ऽऽत्मना त्यज्यमाना चेति** ।  
 एवं तन्त्र-सिद्धाजात्व-विरोधि ज्योतिरुपक्रमात्वं शाखान्तरे दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is this: that inasmuch as the whole totality of things other than Him are born out of Him, they are (here) being taught to have Him for their Self; and it is in this context that it (viz., the ajā) is mentioned: hence it has to be understood that that ajā also, which produces many similar offspring, which is enjoyed by the individual self that is under the influence of karma (or the results of works), and which is given up by the other individual self of wisdom (that is, the freed soul), is, like the prāṇas, oceans, mountains, and other things, born out of the Brahman and has (like them) the Brahman for its Self. (Note 633)
-
-> **Note 633:** In M. Nār. Up. the same mantra as Śvet. Up. (IV. 5) is found with a slight variation—'bahvīḥ prajā janayantīṁ sarūpām' instead of 'bahvīḥ prajāḥ sṛjamānāṁ sarūpāḥ'. Rāmānuja's point is that in M. Nār. Up. the mantra is found in the context of the creation of the world by the Supreme Brahman. First, His nature is described: He is greater than the greatest and subtler than the subtlest. Then the seven prāṇas (or the five senses together with manas and buddhi) are said to be born out of Him. Similarly, the seven fires, the fuel and other ingredients of sacrifice, the seven tongues of flame, the seven worlds, the seas, mountains, rivers, and plants are all born out of Him. He remains as internal soul. He is the four-faced Brahmā among the gods, the first among poets, the hawk among birds of prey. After saying all this, the M. Nār. Up. refers to the ajā of three colours. Then it goes on to speak of the Brahman being the fierce sun of summer, the wind in the sky, the priest on the sacrificial altar, the guest in the home etc. Thus the context in the M. Nār. Up. makes it clear that the ajā is born of the Brahman and has Him for its soul.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म के अतिरिक्त, उत्पन्न होने वाले सारे पदार्थ ब्रह्मात्मक हैं, ऐसे उपदेश के प्रसंग में, अनेक प्रजाओं की सृष्टि करने वाली, कर्माधीन जीवात्मा से भोग्या, अन्य ज्ञानी जीव से परित्यक्ता, ब्रह्मोत्पन्ना, इस अजा को भी, प्राण, समुद्र, पर्वत आदि की तरह, ब्रह्मात्मक मानना होगा। यही उक्त प्रकरण का तात्पर्य है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1782,17 +1926,14 @@ The meaning is this: that inasmuch as the whole totality of things other than Hi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We then apply to the interpretation of the Śvetāśvatara-text the meaning of the analogous Mahānārayaṇa-text, as determined by the complementary passages, and thus arrive at the conclusion that the ajā in the former text also is a being having its Self in Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो वाक्यशेषाच्चमसविशेषवच्छाखान्तरीयात् एतत्सरूपात्प्रत्यभिज्ञायमानार्थाद्वाक्यान्नियमिताऽजा ब्रह्मात्मिकेति निश्चीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, just as a specific kind of chamasa (or cup) is made out (to be the meaning of the word 'chamasa') from the complementary passage (above mentioned), (so also) the word 'ajā', which is controlled in meaning by a sentence of the same character, given in another recension of the Veda and tending to have (this) meaning naturally brought to mind—is definitely determined to denote that which has the Brahman for its Self.
 </details>
@@ -1800,6 +1941,12 @@ Therefore, just as a specific kind of chamasa (or cup) is made out (to be the me
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि वाक्यांश से चमस शब्द की विशेष अर्थ प्रतीति होती है, वैसे ही उक्त शाखान्तरीय वाक्य से भी अजा शब्द की विशेष अर्थ प्रतीति होती है, इसलिए यह अजा ब्रह्मात्मिका है, ऐसा निश्चित होता है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो वाक्यशेषाच्चमसविशेषवच्छाखान्तरीयात् एतत्सरूपात्प्रत्यभिज्ञायमानार्थाद्वाक्यान्नियमिताऽजा ब्रह्मात्मिकेति निश्चीयते।
 </details>
 </details>
 
@@ -1827,9 +1974,24 @@ Therefore, just as a specific kind of chamasa (or cup) is made out (to be the me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That this is so, moreover, appears from the Śvetāśvatara itself. For in the early part of that Upanishad, we have after the introductory question, 'Is Brahman the cause?' the passage 'The sages devoted to meditation and concentration have seen the person whose Self is the divinity, hidden in its own qualities' (I, 1, 3); which evidently refers to the ajā. as being of the nature of a power of the highest Brahman. And as further on also (viz. in the passages 'From that the Māyin creates all this, and in this the other is bound up through Māya'; 'Know then Prakr̥ti to be Māyā and the Great Lord the ruler of Māyā'; and 'he who rules every place of birth,' V, 9-11) the very same being is referred to, there remains not even a shadow of proof for the assertion that the mantra under discussion refers to an independent Prakr̥ti as assumed by the Sānkhyas.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the beginning of the context under reference here also, there occurs the passage, "Is the Brahman the cause?... They (the seers) who have adopted the practice of contemplation, have seen the Lord's own power (i.e., the prakṛti), which is hidden by means of its own qualities (of sattva, rajas and tamas)" (Śvet. Up. I. 1–3); here the ajā is made out to be a power of the Supreme Brahman Himself; later on (in the same context), in the passages—"Out of this, He who is the owner of the māyā (i.e., the Lord) creates this world wherein another being (viz., the individual self) is bound down by māyā." (Śvet. Up. IV. 9); "Know then that the prakṛti is māyā and the great Lord, the Māyin (i.e., the possessor of the māyā)" (Śvet. Up. IV. 10); "He who presides over every cause (of the world)" (Śvet. Up. IV. 11) (Note 634);—(in these passages) the same ajā (or prakṛti) itself is dealt with. For these reasons, in the mantra under reference here, there is not the least reference to the idea of any independent prakṛti as established in the system (of Kapila).
+
+> **Note 634:** The primordial prakṛti and its various evolutes like mahat etc. which are the 'causes' of the world that we see around, are referred to here. Some editions of the Śrībhāṣya quote the passage as 'yo yonir yonim'. This is probably a misquotation. If it were right, we should translate: "He who is the source (presides over) the source etc."
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकरण के उपक्रम में "इस जगत् का मुख्य कारण ब्रह्म कौन है?" इत्यादि से प्रारंभ करके "उन्होंने ध्यान योग में स्थित होकर, अपने गुणों से आवृत आत्म शक्ति का साक्षात् किया" इस वाक्य तक जो वर्णन किया गया है उससे अजा परब्रह्म की शक्ति रूपा है, ऐसा परिज्ञान होता है। इसके बाद के वाक्य से भी यही निश्चित होता है, जैसे — "प्रकृति को माया तथा महेश्वर को मायाधीश जानो, उसी के अंगभूत कारण समुदाय से यह संपूर्ण जगत् व्याप्त है।" इन सब से ब्रह्मात्मिका अजा की ही प्रतीति हो रही है। सांख्य तंत्रोक्त, स्वतंत्र स्वभावा अजा की तो इस मंत्र में लेशमात्र भी चर्चा नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1850,18 +2012,6 @@ That this is so, moreover, appears from the Śvetāśvatara itself. For in the e
 **तस्या एव** — ब्रह्मात्मिकाया एव ।  
 **स्वतन्त्र-प्रकृति-प्रतिपत्ति-गन्ध** इति — न केवलं शाखान्तरैकार्थ्यात्, स्व-प्रकरणाच् च ब्रह्मात्मकत्वावगमाद् इति भावः ॥ 9 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the beginning of the context under reference here also, there occurs the passage, "Is the Brahman the cause?... They (the seers) who have adopted the practice of contemplation, have seen the Lord's own power (i.e., the prakṛti), which is hidden by means of its own qualities (of sattva, rajas and tamas)" (Śvet. Up. I. 1–3); here the ajā is made out to be a power of the Supreme Brahman Himself; later on (in the same context), in the passages—"Out of this, He who is the owner of the māyā (i.e., the Lord) creates this world wherein another being (viz., the individual self) is bound down by māyā." (Śvet. Up. IV. 9); "Know then that the prakṛti is māyā and the great Lord, the Māyin (i.e., the possessor of the māyā)" (Śvet. Up. IV. 10); "He who presides over every cause (of the world)" (Śvet. Up. IV. 11) (Note 634);—(in these passages) the same ajā (or prakṛti) itself is dealt with. For these reasons, in the mantra under reference here, there is not the least reference to the idea of any independent prakṛti as established in the system (of Kapila).
-
-> **Note 634:** The primordial prakṛti and its various evolutes like mahat etc. which are the 'causes' of the world that we see around, are referred to here. Some editions of the Śrībhāṣya quote the passage as 'yo yonir yonim'. This is probably a misquotation. If it were right, we should translate: "He who is the source (presides over) the source etc."
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकरण के उपक्रम में "इस जगत् का मुख्य कारण ब्रह्म कौन है?" इत्यादि से प्रारंभ करके "उन्होंने ध्यान योग में स्थित होकर, अपने गुणों से आवृत आत्म शक्ति का साक्षात् किया" इस वाक्य तक जो वर्णन किया गया है उससे अजा परब्रह्म की शक्ति रूपा है, ऐसा परिज्ञान होता है। इसके बाद के वाक्य से भी यही निश्चित होता है, जैसे — "प्रकृति को माया तथा महेश्वर को मायाधीश जानो, उसी के अंगभूत कारण समुदाय से यह संपूर्ण जगत् व्याप्त है।" इन सब से ब्रह्मात्मिका अजा की ही प्रतीति हो रही है। सांख्य तंत्रोक्त, स्वतंत्र स्वभावा अजा की तो इस मंत्र में लेशमात्र भी चर्चा नहीं है।
-</details>
 </details>
 
 ## अजात्व – ज्योतिरुपक्रमात्वयोः विप्रतिषेधशङ्का – निरासौ
@@ -1873,9 +2023,22 @@ In the beginning of the context under reference here also, there occurs the pass
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But a further objection is raised, if the Prakr̥ti denoted by ajā begins with, i.e. is caused by Brahman, how can it be called ajā, i.e. the non-produced one; or, if it is non-produced, how can it be originated by Brahman? To this the next Sūtra replies.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be asked, how then under these circumstances this prakṛti, which has the Light for its source and possesses the red, white and black colours, can be said to be unborn (or ajā), or how that which is unborn (or ajā) can have the Light for its source. In answer to this, he (i.e., the Sūtrakāra) says thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ज्योतिरुपक्रमा, रक्त, श्वेत, कृष्ण वर्णा इस प्रकृति का अजा होना कैसे संभव है? यदि अजा है तो वह ज्योतिरुपक्रमा कैसे है? इस शंका की निवृत्ति करते हैं —
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1897,16 +2060,6 @@ But a further objection is raised, if the Prakr̥ti denoted by ajā begins with,
 तदानीं ज्योतिरुपक्रमात्वाङ्गीकारे अजात्वानुपपत्तिः,  
 अजात्वे ज्योतिरुपक्रमात्वानुपपत्तिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be asked, how then under these circumstances this prakṛti, which has the Light for its source and possesses the red, white and black colours, can be said to be unborn (or ajā), or how that which is unborn (or ajā) can have the Light for its source. In answer to this, he (i.e., the Sūtrakāra) says thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ज्योतिरुपक्रमा, रक्त, श्वेत, कृष्ण वर्णा इस प्रकृति का अजा होना कैसे संभव है? यदि अजा है तो वह ज्योतिरुपक्रमा कैसे है? इस शंका की निवृत्ति करते हैं —
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1916,9 +2069,19 @@ It may, however, be asked, how then under these circumstances this prakṛti, wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. And on account of the teaching of formation (i.e. creation) there is no contradiction; as in the case of the honey.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Kalpanopadeśāchcha madhvādivadavirodhaḥ (119)**
+
+Because, however, the teaching (here) relates to the production (of the world), there is nothing contradictory (in it); as in regard to (the teaching relating to the worship of the sun-god under the symbol of) honey and other such things.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1935,13 +2098,6 @@ It may, however, be asked, how then under these circumstances this prakṛti, wh
 
 **कल्पनोपदेशाच् च मध्वादिवद् अविरोधः** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Kalpanopadeśāchcha madhvādivadavirodhaḥ (119)**
-
-Because, however, the teaching (here) relates to the production (of the world), there is nothing contradictory (in it); as in regard to (the teaching relating to the worship of the sun-god under the symbol of) honey and other such things.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1951,9 +2107,22 @@ Because, however, the teaching (here) relates to the production (of the world), 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'and' expresses disposal of a doubt that had arisen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word 'however' ('cha') here is intended to remove the doubt raised.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्रस्थ च शब्द की गई शंका की निवृत्ति के लिए प्रयोग किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1972,16 +2141,6 @@ The 'and' expresses disposal of a doubt that had arisen.
 
 **प्रसक्तेति** — **चस्** त्व्-अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word 'however' ('cha') here is intended to remove the doubt raised.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्रस्थ च शब्द की गई शंका की निवृत्ति के लिए प्रयोग किया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1991,9 +2150,22 @@ The word 'however' ('cha') here is intended to remove the doubt raised.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is no contradiction between the Prakr̥ti being ajā and originating from light.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is nothing contradictory for this prakṛti to be unborn (or ajā) and at the same time to have the Light for its source.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकृति के अजात्व और ज्योतिरुपक्रमात्व में कोई विरोध नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2005,16 +2177,6 @@ There is no contradiction between the Prakr̥ti being ajā and originating from 
 
 अविरोध-शब्दार्थम् आह — **अस्या** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is nothing contradictory for this prakṛti to be unborn (or ajā) and at the same time to have the Light for its source.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकृति के अजात्व और ज्योतिरुपक्रमात्व में कोई विरोध नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2024,17 +2186,14 @@ It is nothing contradictory for this prakṛti to be unborn (or ajā) and at the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On account of instruction being given about the formation (kalpana),
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुत**😕** कल्पनोपदेशात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Why? "Because the teaching (here) relates to the production (of the world)."
 </details>
@@ -2045,6 +2204,12 @@ Why? "Because the teaching (here) relates to the production (of the world)."
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुत**😕** कल्पनोपदेशात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कल्पनं – कॢप्तिः सृष्टिः;
@@ -2052,9 +2217,22 @@ Why? "Because the teaching (here) relates to the production (of the world)."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. creation of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Production' is 'making', that is, 'creation'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कॢप्ति का अर्थ होता है सृष्टि,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2066,16 +2244,6 @@ i.e. creation of the world.
 
 अतस्मिंस् तद्-भावारोपण-परत्व-व्युदासाय कल्पन-शब्दस्य सृष्टि-वाचित्वं धातोः सृष्टि-वाचित्वेन दर्शयति — **कल्पनं कॢप्तिर्** इति ।  
 कॢप्ति-शब्दं विशदयति — **सृष्टिर्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Production' is 'making', that is, 'creation'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कॢप्ति का अर्थ होता है सृष्टि,
 </details>
 </details>
 
@@ -2096,9 +2264,24 @@ i.e. creation of the world.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This interpretation of 'kalpana' is in agreement with the use of the verb klip in the text, 'as formerly the creator made (akalpayat) sun and moon.' In our text the śloka 'from that the Lord of Māyā creates all this' gives instruction about the creation of the world.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning is that the teaching relates to the creation of the world. For instance, the word 'production' (kalpana) is used in the sense of creation (Note 635) in the passage: "The creator (i.e., the four-faced Brahmā) created (akalpayat) the sun and moon as before." (M. Nār. V. 7). Here also (i.e., in the context under reference), the creation of the world is taught in the passage: "Out of this, He who is the owner of the māyā (i.e., the Lord) creates this world." (Śvet. Up. IV. 9);
+
+> **Note 635:** Kalpanā is taken by Śaṅkara to mean an imaginary mental conception, regarding something as something else. He goes on to argue that the ajā is the prakṛti in the image of a she-goat. Rāmānuja interprets kalpana as creation on the authority of Vedic usage. The author of the Sūtras was steeped in the Vedas so that he spontaneously used words in their Vedic sense, explains the Śrutaprakāśikā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए कल्पना के उपदेश का तात्पर्य है सृष्टि का उपदेश। जैसे कि — "विधाता ने वैसे ही सूर्य और चंद्र की कल्पना की" इस वाक्य में कल्पना शब्द सृष्टि वाची है। इसमें भी "यह मायावी भूत समुदाय से जगत् की सृष्टि करता है" ऐसा जगत् सृष्टि का उपदेश दिया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2118,18 +2301,6 @@ This interpretation of 'kalpana' is in agreement with the use of the verb klip i
 "प्राकल्पयद् यो भुवनानि सप्ते"त्यादि-स्मृति-प्रयोगश् च प्रसिद्धः ।  
 अतो ज्योतिः-कल्पन-शब्दौ वैदिक-शब्द-निर्देशानुसारिणौ, तथा निर्देशश् च मुनि-समाधिः "सम्प्रसादाद् अध्य्-उपदेशात्", "समानो ज्योतिषे"त्यादिषु दर्शनात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning is that the teaching relates to the creation of the world. For instance, the word 'production' (kalpana) is used in the sense of creation (Note 635) in the passage: "The creator (i.e., the four-faced Brahmā) created (akalpayat) the sun and moon as before." (M. Nār. V. 7). Here also (i.e., in the context under reference), the creation of the world is taught in the passage: "Out of this, He who is the owner of the māyā (i.e., the Lord) creates this world." (Śvet. Up. IV. 9);
-
-> **Note 635:** Kalpanā is taken by Śaṅkara to mean an imaginary mental conception, regarding something as something else. He goes on to argue that the ajā is the prakṛti in the image of a she-goat. Rāmānuja interprets kalpana as creation on the authority of Vedic usage. The author of the Sūtras was steeped in the Vedas so that he spontaneously used words in their Vedic sense, explains the Śrutaprakāśikā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए कल्पना के उपदेश का तात्पर्य है सृष्टि का उपदेश। जैसे कि — "विधाता ने वैसे ही सूर्य और चंद्र की कल्पना की" इस वाक्य में कल्पना शब्द सृष्टि वाची है। इसमें भी "यह मायावी भूत समुदाय से जगत् की सृष्टि करता है" ऐसा जगत् सृष्टि का उपदेश दिया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2139,17 +2310,14 @@ The meaning is that the teaching relates to the creation of the world. For insta
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From that, i.e. from matter in its subtle causal state when it is not yet divided, the Lord of all creates the entire Universe.
 </details>
 
-<details><summary>मूलम्</summary>
-
-स्वेनाविभक्तादस्मात्सूक्ष्मावस्थात्कारणान्मायी सर्वेश्वरस्सर्वं जगत्सृजतीत्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 the meaning is that the Lord of all who is the owner of the māyā, creates the whole world out of this cause (i.e., the prakṛti) in its subtle condition, wherein it is inseparable from Himself.
 </details>
@@ -2160,6 +2328,12 @@ the meaning is that the Lord of all who is the owner of the māyā, creates the 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+स्वेनाविभक्तादस्मात्सूक्ष्मावस्थात्कारणान्मायी सर्वेश्वरस्सर्वं जगत्सृजतीत्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अनेन कल्पनोपदेशेनास्याः प्रकृतेः कार्य-कारण-रूपेण अवस्था-द्वयान्वयो ऽवगम्यते ।
@@ -2167,9 +2341,22 @@ the meaning is that the Lord of all who is the owner of the māyā, creates the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this statement about creation we understand that Prakr̥ti exists in a twofold state according as it is either cause or effect.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The existence of this prakṛti in both the condition of effect and the condition of cause is understood from this teaching here relating to creation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस कल्पनोपदेश से इस प्रकृति की कार्यकारण रूप दोनों अवस्थाओं की प्रतीति होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2181,16 +2368,6 @@ From this statement about creation we understand that Prakr̥ti exists in a twof
 
 अजात्व-ज्योतिर्-उपक्रमात्वयोर् अविरोध-सिद्धिं दर्शयति — **अनेनेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The existence of this prakṛti in both the condition of effect and the condition of cause is understood from this teaching here relating to creation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस कल्पनोपदेश से इस प्रकृति की कार्यकारण रूप दोनों अवस्थाओं की प्रतीति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2200,9 +2377,24 @@ The existence of this prakṛti in both the condition of effect and the conditio
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 During a pralaya it unites itself with Brahman and abides in its subtle state, without any distinction of names and forms; it then is called the 'Unevolved,' and by other similar names.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, at the time of universal absorption, it (viz., the prakṛti) enters into the state of the Brahman (in the condition of cause) (Note 636) and, without the differentiation of name and form, exists in a subtle condition.
+
+> **Note 636:** The prakṛti cannot become the Brahman. But in pralaya, it becomes one with the Brahman so as to be indistinguishable from Him. Compare Sub. Up. (II): "The tamas becomes one with the Lord." In other words, the Brahman who has the prakṛti for His body, attains the causal state during pralaya.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यह प्रकृति प्रलयावस्था में, अविभक्त नाम रूप वाली होकर सूक्ष्म रूप से ब्रह्म में लीन होकर स्थित रहती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2218,18 +2410,6 @@ During a pralaya it unites itself with Brahman and abides in its subtle state, w
 सत्यम्; नात्र केवल-प्रकृतेर् ब्रह्मतापत्तिर् विवक्षिता, किन्तु प्रकृति-शरीरक-ब्रह्मणः कारणावस्था-प्राप्तिः,  
 भाष्ये प्रकृत्य्-उपस्थापकं **सेति** पदं हि ब्रह्म-पर्यन्तं कारणावस्थं ब्रह्मैव प्रकृति-शब्देनाभिधीयते, ब्रह्म-व्यतिरिक्त-वस्त्व्-अन्तराभावाद् इति प्रकृत्य्-अधिकरणे वक्ष्यमाणत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, at the time of universal absorption, it (viz., the prakṛti) enters into the state of the Brahman (in the condition of cause) (Note 636) and, without the differentiation of name and form, exists in a subtle condition.
-
-> **Note 636:** The prakṛti cannot become the Brahman. But in pralaya, it becomes one with the Brahman so as to be indistinguishable from Him. Compare Sub. Up. (II): "The tamas becomes one with the Lord." In other words, the Brahman who has the prakṛti for His body, attains the causal state during pralaya.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यह प्रकृति प्रलयावस्था में, अविभक्त नाम रूप वाली होकर सूक्ष्म रूप से ब्रह्म में लीन होकर स्थित रहती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2240,17 +2420,14 @@ Indeed, at the time of universal absorption, it (viz., the prakṛti) enters int
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 At the time of creation, on the other hand, there reveal themselves in Prakr̥ti Goodness and the other guṇas, it divides itself according to names and forms, and then is called the 'Evolved,' and so on, and, transforming itself into fire, water, and earth, it appears as red, white, and black.
 </details>
 
-<details><summary>मूलम्</summary>
-
-सृष्टिवेलायां तूद्भूतसत्त्वादिगुणा विभक्तनामरूपाऽव्यक्तादिशब्दवाच्या तेजोबन्नादिरूपेण च परिणता लोहितशुक्लकृष्णाकारा चावतिष्ठते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 At the time of universal creation, however, it has its qualities of sattva or goodness etc., made manifest, possesses the differentiations of names and forms, is capable of being denoted by the word 'vyakta' (or 'manifest') and other similar words, and having become modified into the elements known as tejas (or the element of light and heat), water and earth, it exists as red, white and black in colour:
 </details>
@@ -2261,6 +2438,12 @@ At the time of universal creation, however, it has its qualities of sattva or go
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+सृष्टिवेलायां तूद्भूतसत्त्वादिगुणा विभक्तनामरूपाऽव्यक्तादिशब्दवाच्या तेजोबन्नादिरूपेण च परिणता लोहितशुक्लकृष्णाकारा चावतिष्ठते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतः कारणावस्था ऽजा, कार्यावस्था ज्योतिरुपक्रमेति न विरोधः ।
@@ -2268,9 +2451,22 @@ At the time of universal creation, however, it has its qualities of sattva or go
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In its causal condition it is ajā, i.e. unborn, in its effected condition it is 'caused by light, i.e. Brahman'; hence there is no contradiction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+thus its causal condition is the ajā (or unborn one), and its condition as effect has Light for its source; therefore, there is nothing contradictory (here).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार कारण अवस्था वाली अजा और ज्योतिरुपक्रमा अजा में कोई विरोध प्रतीत नहीं होता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2281,16 +2477,6 @@ In its causal condition it is ajā, i.e. unborn, in its effected condition it is
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **कार्यावस्था ज्योतिरुपक्रमेति** — कार्यावस्थाजा-शरीरकं ब्रह्म कार्यम्, कारणावस्थाजा-शरीरकं ब्रह्म कारणम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-thus its causal condition is the ajā (or unborn one), and its condition as effect has Light for its source; therefore, there is nothing contradictory (here).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार कारण अवस्था वाली अजा और ज्योतिरुपक्रमा अजा में कोई विरोध प्रतीत नहीं होता।
 </details>
 </details>
 
@@ -2306,9 +2492,22 @@ thus its causal condition is the ajā (or unborn one), and its condition as effe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The case is analogous to that of the 'honey.' The sun in his causal state is one only, but in his effected state the Lord makes him into honey in so far namely as he then, for the purpose of enjoyment on the part of the Vasus and other gods, is the abode of nectar brought about by sacrificial works to be learned from the R̥k and the other Vedas; and further makes him to rise and to set. And between these two conditions there is no contradiction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As in regard to (the teaching relating to the worship of the sun-god under the symbol of) honey and other things." For instance, the sun-god, who, in the condition of cause is altogether one with the Lord, is made into honey in the condition of effect in order to be enjoyed by the Vasus and the other gods, for the reason that he is the abode of the nectar, which is produced by means of the religious works mentioned in the Ṛig Veda, the Yajur Veda, the Sāma-Veda and the Atharva-Veda; moreover, he is made to rise and set (in the same condition of effect); and yet, in relation to him, there is no contradiction in his having been made into honey and made to rise and set.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — कारणावस्था में स्थित एक ही आदित्य की कार्यावस्था अर्थात् उदीयमान अवस्था की ऋग्यजु, साम और अथर्व वेद में, कर्म-फलावाप्ति के लिए, वसु आदि देवताओं की भोग्यता संपादन के लिए मधु रूप से की गई कल्पना में कोई विरुद्धता नहीं है, वैसे ही अजा के भी कार्यकारण रूप में कोई विरुद्धता नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2329,16 +2528,6 @@ The case is analogous to that of the 'honey.' The sun in his causal state is one
 तथा अजात्व-ज्योतिरुपक्रमात्वे अवस्था-भेदेन प्रकृत्य्-आख्यके धर्मिण्य् अविरुद्धे इत्य् अर्थः ।  
 **एकस्य** — ईश्वरेणैकस्याविभक्त-नाम-रूपस्य इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As in regard to (the teaching relating to the worship of the sun-god under the symbol of) honey and other things." For instance, the sun-god, who, in the condition of cause is altogether one with the Lord, is made into honey in the condition of effect in order to be enjoyed by the Vasus and the other gods, for the reason that he is the abode of the nectar, which is produced by means of the religious works mentioned in the Ṛig Veda, the Yajur Veda, the Sāma-Veda and the Atharva-Veda; moreover, he is made to rise and set (in the same condition of effect); and yet, in relation to him, there is no contradiction in his having been made into honey and made to rise and set.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — कारणावस्था में स्थित एक ही आदित्य की कार्यावस्था अर्थात् उदीयमान अवस्था की ऋग्यजु, साम और अथर्व वेद में, कर्म-फलावाप्ति के लिए, वसु आदि देवताओं की भोग्यता संपादन के लिए मधु रूप से की गई कल्पना में कोई विरुद्धता नहीं है, वैसे ही अजा के भी कार्यकारण रूप में कोई विरुद्धता नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2356,17 +2545,14 @@ The case is analogous to that of the 'honey.' The sun in his causal state is one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This is declared in the Madhuvidyā (_Kh._ Up. III), from 'The sun is indeed the honey of the Devas,' down to 'when from thence he has risen upwards he neither rises nor sets; being one he stands in the centre'
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदुक्तं मधुविद्यायाम् असौ वा आदित्यो देवमधु (छां.३.१.१) इत्यारभ्य अथ तत ऊर्ध्वम् उदेत्य नैवोदेता नास्तमेतैकल एव मध्ये स्थाता (छा.३.११.१) इत्यन्तेन।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This has been taught in the madhu-vidyā (Note 637) in the passages which begin with "This sun-god is indeed the honey of the gods" (Chhānd. Up. III. 1. 1) and ending with "Then, having risen above that (condition of effect), he (i.e., the sun-god) does not rise, does not set, is ekala altogether and remains in a neutral condition." (Chhānd. Up. III. 11. 1).
 
@@ -2379,6 +2565,12 @@ This has been taught in the madhu-vidyā (Note 637) in the passages which begin 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तदुक्तं मधुविद्यायाम् असौ वा आदित्यो देवमधु (छां.३.१.१) इत्यारभ्य अथ तत ऊर्ध्वम् उदेत्य नैवोदेता नास्तमेतैकल एव मध्ये स्थाता (छा.३.११.१) इत्यन्तेन।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एकलः – एक-स्वभावः ।
@@ -2386,17 +2578,14 @@ This has been taught in the madhu-vidyā (Note 637) in the passages which begin 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --'one' here means 'of one nature.'--
 </details>
 
-<details><summary>मूलम्</summary>
-
-एकलः एकस्वभावः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word 'ekala' means that he has a uniform nature.
 </details>
@@ -2407,6 +2596,12 @@ The word 'ekala' means that he has a uniform nature.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एकलः एकस्वभावः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अतो ऽनेन मन्त्रेण ब्रह्मात्मिका ऽजैवाभिधीयते, न कापिल-तन्त्र-सिद्धेति सिद्धम् ॥
@@ -2414,17 +2609,14 @@ The word 'ekala' means that he has a uniform nature.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The conclusion therefore is that the Śvetāsvatara mantra under discussion refers to Prakr̥ti as having her Self in Brahman, not to the Prakr̥ti assumed by the Sānkhyas.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतोऽनेन मन्त्रेण ब्रह्मात्मिकाऽजैवाभिधीयते, न कापिलतन्त्रसिद्धेति सिद्धम्॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, by means of the mantra under reference here, that ajā (or prakṛti) alone is denoted which has the Brahman for its Self; but that (ajā or pradhāna) which is postulated in the system of Kapila is not denoted thereby: this is the demonstrated conclusion (here).
 </details>
@@ -2432,6 +2624,12 @@ Therefore, by means of the mantra under reference here, that ajā (or prakṛti)
 <details><summary>ललित-कृष्णः</summary>
 
 इस मंत्र से ब्रह्मात्मिका अजा की ही प्रतीति होती है, कापिल तंत्रसिद्ध प्रकृति की नहीं, यह निश्चित मत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोऽनेन मन्त्रेण ब्रह्मात्मिकाऽजैवाभिधीयते, न कापिलतन्त्रसिद्धेति सिद्धम्॥
 </details>
 </details>
 
@@ -2444,9 +2642,22 @@ Therefore, by means of the mantra under reference here, that ajā (or prakṛti)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Others, however, are of opinion that the one ajā of which the mantra speaks has for its characteristics light, water, and earth.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are, however, others (i.e., the Advaitins) who say that, in the mantra under reference here, the ajā that is mentioned is a single entity characterised as consisting of the elements of tejas, water and earth.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अन्य संप्रदाय वाले कहते हैं कि इस मंत्र में तेज, जल, पृथ्वी रूपा एक अजा का वर्णन है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2458,16 +2669,6 @@ Others, however, are of opinion that the one ajā of which the mantra speaks has
 
 **ज्योतिरुपक्रमेत्यादि**-सूत्र-द्वयस्य परोक्तम् अर्थं निराचिकीर्षुः तत्र प्रथमस्य सूत्रस्यार्थं दूषयति — **अन्ये त्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are, however, others (i.e., the Advaitins) who say that, in the mantra under reference here, the ajā that is mentioned is a single entity characterised as consisting of the elements of tejas, water and earth.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अन्य संप्रदाय वाले कहते हैं कि इस मंत्र में तेज, जल, पृथ्वी रूपा एक अजा का वर्णन है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2478,9 +2679,22 @@ There are, however, others (i.e., the Advaitins) who say that, in the mantra und
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To them we address the following questions. Do you mean that by what the text speaks of as an ajā, consisting of fire, water, and earth, we have to understand those three elements only; or Brahman in the form of those three elements;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+They have to be questioned whether the elements of tejas, water and earth merely constitute that only entity of the ajā which is characteristically made up of the elements of tejas, water and earth; or whether it is the Brahman Himself (as effect and) in the form of the elements of tejas, water and earth (that is that ajā);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसा कहने वालों से प्रश्न है कि तेज, जल, पृथ्वी रूप ही तेज-जल-पृथिव्यात्मिका एक अजा है? अथवा तेज-जल-पृथ्वी रूप ब्रह्म ही अजा है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2501,16 +2715,6 @@ To them we address the following questions. Do you mean that by what the text sp
 अजात्वैकत्व-सिद्ध्य्-अर्थं ब्रह्म-कारण-वादानुगुण्यार्थं च ब्रह्मानुबन्धित्वेन मध्यमं शिरो दर्शितम् ।  
 **तेजोऽबन्न-रूपम्** — तेजोऽबन्नावस्थं ब्रह्म किम् एक-च्छागत्वेन कल्प्यत इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-They have to be questioned whether the elements of tejas, water and earth merely constitute that only entity of the ajā which is characteristically made up of the elements of tejas, water and earth; or whether it is the Brahman Himself (as effect and) in the form of the elements of tejas, water and earth (that is that ajā);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसा कहने वालों से प्रश्न है कि तेज, जल, पृथ्वी रूप ही तेज-जल-पृथिव्यात्मिका एक अजा है? अथवा तेज-जल-पृथ्वी रूप ब्रह्म ही अजा है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2520,23 +2724,14 @@ They have to be questioned whether the elements of tejas, water and earth merely
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or some power or principle which is the cause of the three elements?
 </details>
 
-<details><summary>मूलम्</summary>
-
-किं वा तेजोबन्नकारणभूता काचित् – इति।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**तेजोऽबन्न-कारण-भूता काचिद्** इति ।  
-तेजोऽबन्न-वाचि-शब्देन लक्षिता तत्-कारण-भूता काचिद् एका ऽजात्वेन किं रूप्यत इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 or whether it is something else (i.e., the primordial prakṛti) which is the cause of the elements of tejas, water and earth (that is the same ajā). (Note 638)
 
@@ -2549,6 +2744,18 @@ or whether it is something else (i.e., the primordial prakṛti) which is the ca
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+किं वा तेजोबन्नकारणभूता काचित् – इति।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**तेजोऽबन्न-कारण-भूता काचिद्** इति ।  
+तेजोऽबन्न-वाचि-शब्देन लक्षिता तत्-कारण-भूता काचिद् एका ऽजात्वेन किं रूप्यत इत्य् अर्थः ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 प्रथमे कल्पे तेजोऽबन्नानाम् अनेकत्वात् **अजाम् एकाम्** इति विरुध्यते ।  
@@ -2557,9 +2764,24 @@ or whether it is something else (i.e., the primordial prakṛti) which is the ca
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The first alternative is in conflict with the circumstance that, while fire, water, and earth are several things, the text explicitly refers to _one_ Ajā. Nor may it be urged that fire, water, and earth, although several, become one, by being made tripartite (Cḥ. Up. VI, 3, 3);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the first alternative, the scriptural statement, "There is one ajā" (Śvet. Up. IV. 5) will be contradicted, owing to the elements of tejas, water and earth being more than one in number. And it should not be urged here that, although the elements of tejas, water and earth are more than one in number, they nevertheless possess the character of being together one, in consequence of the (well-known) process of tripartition: (Note 639)
+
+> **Note 639:** See Note 166 of Vol. I.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रथम प्रकार तो संभव नहीं है क्योंकि तेज-जल-पृथ्वी आदि तो अनेक हैं और अजा एक है, यह विरुद्धता कैसे संभव होगी। आप यह नहीं कह सकते कि — तेज-जल-पृथ्वी अनेक होते हुए भी त्रिवृत् प्रक्रिया से एक ही माने जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2572,18 +2794,6 @@ The first alternative is in conflict with the circumstance that, while fire, wat
 
 प्रथमं शिरो दूषयति — **प्रथमेति** ।  
 एकत्व-विरोध-परिहारम् आशङ्क्याह — **न च वाच्यम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the first alternative, the scriptural statement, "There is one ajā" (Śvet. Up. IV. 5) will be contradicted, owing to the elements of tejas, water and earth being more than one in number. And it should not be urged here that, although the elements of tejas, water and earth are more than one in number, they nevertheless possess the character of being together one, in consequence of the (well-known) process of tripartition: (Note 639)
-
-> **Note 639:** See Note 166 of Vol. I.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रथम प्रकार तो संभव नहीं है क्योंकि तेज-जल-पृथ्वी आदि तो अनेक हैं और अजा एक है, यह विरुद्धता कैसे संभव होगी। आप यह नहीं कह सकते कि — तेज-जल-पृथ्वी अनेक होते हुए भी त्रिवृत् प्रक्रिया से एक ही माने जाते हैं।
 </details>
 </details>
 
@@ -2599,9 +2809,24 @@ In the first alternative, the scriptural statement, "There is one ajā" (Śvet. 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for this making them tripartite, does not take away their being several; the text clearly showing that each several element becomes tripartite, 'Let me make each of these three divine beings tripartite.'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+for, even in this process of tripartition their manifoldness does not disappear; and because also in the scriptural statements, "These are the three deities" (Note 640) (Chhānd. Up. VI. 2. 2 & 3 etc.), and "I make each one of them tripartite" (Chhānd. Up. VI. 2. 3), the process of tripartition is taught in relation to every one of these.
+
+> **Note 640:** See Note 248 of Vol. I.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उनके त्र्यात्मक होते हुए भी उनकी अनेकता भंग नहीं होती, जैसा कि "इन तीन देवताओं को एक-एक के तीन-तीन करूँगा" इत्यादि से ज्ञात होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2621,18 +2846,6 @@ for this making them tripartite, does not take away their being several; the tex
 बहुत्वानपगमम् उपपादयति — **इमा** इति ।  
 न समुदायैकत्वम् अपि तु समुदाय-त्रयम् एवेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-for, even in this process of tripartition their manifoldness does not disappear; and because also in the scriptural statements, "These are the three deities" (Note 640) (Chhānd. Up. VI. 2. 2 & 3 etc.), and "I make each one of them tripartite" (Chhānd. Up. VI. 2. 3), the process of tripartition is taught in relation to every one of these.
-
-> **Note 640:** See Note 248 of Vol. I.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उनके त्र्यात्मक होते हुए भी उनकी अनेकता भंग नहीं होती, जैसा कि "इन तीन देवताओं को एक-एक के तीन-तीन करूँगा" इत्यादि से ज्ञात होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2642,9 +2855,22 @@ for, even in this process of tripartition their manifoldness does not disappear;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The second alternative again divides itself into two alternatives. Is the one ajā Brahman in so far as having passed over into fire, water, and earth;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The second alternative itself admits two alternatives, namely, whether the one entity, ajā, is the Brahman Himself who has undergone the modifications known as the elements of tejas, water and earth,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्वितीय प्रकार भी वैकल्पिक है, अर्थात् यह अजा, तेज-जल-पृथ्वी रूप से विकृत ब्रह्म है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2662,16 +2888,6 @@ The second alternative again divides itself into two alternatives. Is the one aj
 द्वितीयं शिरो विकल्पयति — **किम्** इति ।  
 तेजोऽबन्न-रूपा ब्रह्मणो विकाराः किम् अजा-शब्देनोच्यन्ते ?
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The second alternative itself admits two alternatives, namely, whether the one entity, ajā, is the Brahman Himself who has undergone the modifications known as the elements of tejas, water and earth,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्वितीय प्रकार भी वैकल्पिक है, अर्थात् यह अजा, तेज-जल-पृथ्वी रूप से विकृत ब्रह्म है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2681,9 +2897,22 @@ The second alternative itself admits two alternatives, namely, whether the one e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 or Brahman in so far as abiding within itself and not passing over into effects?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+or whether it is the immodifiable (Brahman) existing in His true nature (that is the same ajā).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अथवा स्वरूपावस्थ अविकृत ब्रह्म है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2701,16 +2930,6 @@ or Brahman in so far as abiding within itself and not passing over into effects?
 उत स्वरूपम् ? इति विकल्प-ग्रन्थार्थः ।  
 तेजोऽबन्नादि-सर्वात्मकस्य ब्रह्मणः किं नोपपद्यत इत्य् अत्राह — **स्वरूपेणेति** ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-or whether it is the immodifiable (Brahman) existing in His true nature (that is the same ajā).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अथवा स्वरूपावस्थ अविकृत ब्रह्म है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2721,9 +2940,22 @@ or whether it is the immodifiable (Brahman) existing in His true nature (that is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The former alternative is excluded by the consideration that it does not remove plurality (which cannot be reconciled with the _one_ ajā). The second alternative is contradicted by the text calling that ajā red, white, and black;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The first alternative is disproved, merely because manifoldness does not disappear. In the case of the second alternative also, there is contradiction of the scriptural statement, "There is one ajā which is red, white and black." (Śvet. Up. IV. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उसका विकृत रूप तो हो नहीं सकता, क्योंकि विकृत रूप अनेक होता है, और अजा एक है। अविकृत रूप भी "लोहित शुक्ल कृष्णा" इस विकृत वर्णन से विरुद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2743,16 +2975,6 @@ The former alternative is excluded by the consideration that it does not remove 
 मध्यमे शिरसि द्वितीय-कल्पं दूषयति — **द्वितीये ऽपि** ।  
 ब्रह्म-स्वरूपस्य लोहित-शुक्ल-कृष्णत्वाभावाच् छ्रुत्य्-अस्वारस्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The first alternative is disproved, merely because manifoldness does not disappear. In the case of the second alternative also, there is contradiction of the scriptural statement, "There is one ajā which is red, white and black." (Śvet. Up. IV. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उसका विकृत रूप तो हो नहीं सकता, क्योंकि विकृत रूप अनेक होता है, और अजा एक है। अविकृत रूप भी "लोहित शुक्ल कृष्णा" इस विकृत वर्णन से विरुद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2762,9 +2984,24 @@ The first alternative is disproved, merely because manifoldness does not disappe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and moreover Brahman viewed as abiding within itself cannot be characterised by fire, water, and earth.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is impossible even to say that the Brahman, as He exists in His true nature, is characterised by the elements of tejas, water and earth as attributes. (Note 641)
+
+> **Note 641:** This explanation accounts for the ajā being ekā, but it cannot explain how this 'unborn one' can be red, black and white. Moreover, it also contradicts the interpretation of the previous Sūtra by the Advaitins. There 'jyotirupakrama' was taken as 'the group of things (i.e., the elements) starting with light', or in other words, the elements of light, water and earth. The 'unborn one' cannot mean the three elements there, and the Brahman here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए तेज-जल-पृथ्वी आदि रूप वाली स्वरूपावस्थिति है ऐसा तो कह नहीं सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2787,18 +3024,6 @@ and moreover Brahman viewed as abiding within itself cannot be characterised by 
 अद्वारकत्वे लोहित-शुक्ल-कृष्णत्व-विरोधः, "अरसम् अलोहितम्" इति श्रुतेः ।  
 स-द्वारकत्वे ऽस्मत्-पक्ष एव परिगृहीतः स्याद् इति विकल्प-परिहारयोः स्पष्टत्वान् न तत्-कण्ठोक्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is impossible even to say that the Brahman, as He exists in His true nature, is characterised by the elements of tejas, water and earth as attributes. (Note 641)
-
-> **Note 641:** This explanation accounts for the ajā being ekā, but it cannot explain how this 'unborn one' can be red, black and white. Moreover, it also contradicts the interpretation of the previous Sūtra by the Advaitins. There 'jyotirupakrama' was taken as 'the group of things (i.e., the elements) starting with light', or in other words, the elements of light, water and earth. The 'unborn one' cannot mean the three elements there, and the Brahman here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए तेज-जल-पृथ्वी आदि रूप वाली स्वरूपावस्थिति है ऐसा तो कह नहीं सकते।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2808,9 +3033,22 @@ It is impossible even to say that the Brahman, as He exists in His true nature, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the third alternative it has to be assumed that the text denotes by the term 'ajā' the three elements, and that on this basis there is imagined a causal condition of these elements;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Under the third alternative also, it has to be accepted that, by the word 'ajā', the elements of tejas, water and earth are first pointed out, and then through those elements their causal condition has to be inferred.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तृतीय प्रकार में भी, अजा शब्द से तेज-जल-पृथिवी आदि निर्दिष्ट उसकी कारणावस्था ही माननी पड़ेगी।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2830,16 +3068,6 @@ On the third alternative it has to be assumed that the text denotes by the term 
 तत्र दूषणम् उच्यते — **अजा-शब्देनेति** ।  
 तेजोऽबन्नानाम् अवाचकस्याजा-शब्दस्य तेजोऽबन्न-परत्वम् आरोप्य तेन तत्-कारणस्य लक्षणयोपस्थापनाद् अपि मुख्य-वृत्त्या कारण-प्रतिपादन-परत्वाश्रयणं युक्तम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Under the third alternative also, it has to be accepted that, by the word 'ajā', the elements of tejas, water and earth are first pointed out, and then through those elements their causal condition has to be inferred.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तृतीय प्रकार में भी, अजा शब्द से तेज-जल-पृथिवी आदि निर्दिष्ट उसकी कारणावस्था ही माननी पड़ेगी।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2849,17 +3077,14 @@ Under the third alternative also, it has to be accepted that, by the word 'ajā'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but better than this assumption it evidently is to accept the term 'ajā' as directly denoting the causal state of those three elements as known from scripture.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ततो वरमजाशब्देन तेजोबन्नकारणावस्थायाः श्रुतिसिद्धाया एवाभिधानम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is better to say that the word 'ajā' denotes only that (prakṛti) which is declared in the scriptures as forming the causal state of the elements of tejas, water and earth.
 </details>
@@ -2867,6 +3092,12 @@ It is better to say that the word 'ajā' denotes only that (prakṛti) which is 
 <details><summary>ललित-कृष्णः</summary>
 
 यदि ऐसा ही मानना है तो, श्रुतिसिद्ध कारणावस्था के निर्देश को मानना ही श्रेष्ठ है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततो वरमजाशब्देन तेजोबन्नकारणावस्थायाः श्रुतिसिद्धाया एवाभिधानम्।
 </details>
 </details>
 
@@ -2880,9 +3111,24 @@ It is better to say that the word 'ajā' denotes only that (prakṛti) which is 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can we admit the contention that the term 'ajā' is meant to teach that Prakr̥ti should metaphorically be viewed as a she-goat; for such a view would be altogether purposeless.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Again, it is held (by the same Advaitins) that what is taught by the word 'ajā' is that that prakṛti is presented in the image of a she-goat. This also is inappropriate, because such (an image) is useless. (Note 642)
+
+> **Note 642:** The contention here is that an expression has to be understood figuratively only when its conventional or etymological meanings are inappropriate. The figurative interpretation should make for special propriety and help in understanding connected words. These conditions are satisfied in the case of the self being regarded as the rider in the chariot and the sun being regarded as honey. But they are not satisfied here.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि यह कहें कि — अजा शब्द का अर्थ बकरी है, ऐसा कहना भी असंगत है, ऐसे अर्थ में अजा शब्द के प्रयोग का कोई प्रयोजन समझ में नहीं आता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2907,18 +3153,6 @@ Nor can we admit the contention that the term 'ajā' is meant to teach that Prak
 तत्र मुख्यार्थानुपपत्त्य्-अभावः प्रदर्शितः, अजात्व-ज्योतिर्-उपक्रमात्वयोर् अवस्था-भेदेन अविरोधस्योक्तत्वात् ।  
 अतो ऽर्थौचित्य-लाभ-रूप-प्रयोजनाभाव-रूपं दूषणम् आह — **निष्प्रयोजनत्वाद्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Again, it is held (by the same Advaitins) that what is taught by the word 'ajā' is that that prakṛti is presented in the image of a she-goat. This also is inappropriate, because such (an image) is useless. (Note 642)
-
-> **Note 642:** The contention here is that an expression has to be understood figuratively only when its conventional or etymological meanings are inappropriate. The figurative interpretation should make for special propriety and help in understanding connected words. These conditions are satisfied in the case of the self being regarded as the rider in the chariot and the sun being regarded as honey. But they are not satisfied here.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि यह कहें कि — अजा शब्द का अर्थ बकरी है, ऐसा कहना भी असंगत है, ऐसे अर्थ में अजा शब्द के प्रयोग का कोई प्रयोजन समझ में नहीं आता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2940,9 +3174,24 @@ Again, it is held (by the same Advaitins) that what is taught by the word 'ajā'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Where – in the passage 'Know the Self to be him who drives in the chariot'--the body, and so on, are compared to a chariot, and so on, the object is to set forth the means of attaining Brahman; where the sun is compared to honey, the object is to illustrate the enjoyment of the Vasus and other gods; but what similar object could possibly be attained by directing us to view Prakr̥ti as a goat? Such a metaphorical view would in fact be not merely useless; it would be downright irrational. Prakr̥ti is a non-intelligent principle, the causal substance of the entire material Universe, and constituting the means for the experience of pleasure and pain, and for the final release, of all intelligent souls which are connected with it from all eternity. Now it would be simply contrary to good sense, metaphorically to transfer to Prakr̥ti such as described the nature of a she-goat – which is a sentient being that gives birth to very few creatures only, enters only occasionally into connexion with others, is of small use only, is not the cause of herself being abandoned by others, and is capable of abandoning those connected with her.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For instance, in such scriptural statements as "Know the self to be the rider in the chariot (and the body to be the chariot)" (Kaṭh. Up. III. 3), figurative representations of the chariot, etc., in relation to the body, etc., are made with the object of showing that they possess the characteristic of being the means for reaching the Brahman. For instance, again, the sun-god is presented in the image of honey for the purpose of showing that he is (as such) capable of being enjoyed by the Vasus and the other (gods). To conceive of this prakṛti as a she-goat is of no such use anywhere; not only is it of no use whatever, but it is hostile also (to what is said in the context about it). It (viz., the prakṛti) is the cause of the whole world; to all the intelligent souls themselves, which are tied down to it from beginningless time, it forms the means of experiencing all pleasures and pains and also of attaining final release; and it is non-intelligent: accordingly, it is certainly wrong to suppose the prakṛti (which is of this nature) to be like it (i.e., a she-goat) merely for the purpose of showing it to have the nature of a she-goat, which is capable of giving birth to only a few offspring, which, for a time, is accidentally associated with a single intelligent individual soul, which is the means of obtaining some very small benefit of some particular kind (like milk), and which, being capable of giving up those with which it, itself incapable of serving as the means for being given up, is associated, is an intelligent soul. (Note 643)
+
+> **Note 643:** Rāmānuja here institutes a contrast between the prakṛti and the goat, to show that the latter cannot be used in a metaphor to represent the former. The prakṛti produces all the things and creatures in the world: the goat has only a few young ones. The former helps all the souls to experience all pleasures and pains: the benefits from the latter consist of a little milk etc. The former is unintelligent: it cannot give up the intelligent souls with which it is associated: nor can it prompt them to give it up. The goat is an intelligent creature and if it is meant here, it has to be regarded as something capable of being given up by others. Moreover, the goat as an intelligent creature can give up its associates, if it wants to do so.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि — "आत्मा को रथी जानो" इत्यादि वाक्य में, ब्रह्म प्राप्ति की उपायता दिखलाने के लिए, शरीरादि की रथादि रूपकों में कल्पना की गई, वैसे ही इस अजा का बकरी अर्थ करने में क्या उपयोग है? अजा शब्द का बकरी अर्थ करने में केवल प्रयोजन का ही अभाव नहीं है अपितु विरोध भी पड़ता है। संपूर्ण जगत् की कारण रूपा प्रकृति, अचेतन होती हुई भी, अनादिकाल से अपने में संबद्ध विशिष्ट चेतनों के समस्त सुख दुखों के भोग की तथा अपवर्ग की साधनिका भी है। उसको अत्यल्प संतान समुत्पादनार्थ चेतन विशेष के साथ अभिनव संगम संबंध से केवल दुग्ध प्रदान रूप प्रयोजन के लिए बकरी रूप से कल्पित करना, उसके स्वरूप के विरुद्ध ही होगा।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2958,18 +3207,6 @@ Where – in the passage 'Know the Self to be him who drives in the chariot'--th
 **अचेतनाया** इत्य् अनेन स्व-सम्बन्धि-परित्यागासामर्थ्यं सिद्धम् इति तत्-प्रत्यनीकाकारम् आह — **स्व-सम्बन्धीति** ।  
 परिमित-कार्य-करत्वाद् इत्य् अत्र विरोध उक्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For instance, in such scriptural statements as "Know the self to be the rider in the chariot (and the body to be the chariot)" (Kaṭh. Up. III. 3), figurative representations of the chariot, etc., in relation to the body, etc., are made with the object of showing that they possess the characteristic of being the means for reaching the Brahman. For instance, again, the sun-god is presented in the image of honey for the purpose of showing that he is (as such) capable of being enjoyed by the Vasus and the other (gods). To conceive of this prakṛti as a she-goat is of no such use anywhere; not only is it of no use whatever, but it is hostile also (to what is said in the context about it). It (viz., the prakṛti) is the cause of the whole world; to all the intelligent souls themselves, which are tied down to it from beginningless time, it forms the means of experiencing all pleasures and pains and also of attaining final release; and it is non-intelligent: accordingly, it is certainly wrong to suppose the prakṛti (which is of this nature) to be like it (i.e., a she-goat) merely for the purpose of showing it to have the nature of a she-goat, which is capable of giving birth to only a few offspring, which, for a time, is accidentally associated with a single intelligent individual soul, which is the means of obtaining some very small benefit of some particular kind (like milk), and which, being capable of giving up those with which it, itself incapable of serving as the means for being given up, is associated, is an intelligent soul. (Note 643)
-
-> **Note 643:** Rāmānuja here institutes a contrast between the prakṛti and the goat, to show that the latter cannot be used in a metaphor to represent the former. The prakṛti produces all the things and creatures in the world: the goat has only a few young ones. The former helps all the souls to experience all pleasures and pains: the benefits from the latter consist of a little milk etc. The former is unintelligent: it cannot give up the intelligent souls with which it is associated: nor can it prompt them to give it up. The goat is an intelligent creature and if it is meant here, it has to be regarded as something capable of being given up by others. Moreover, the goat as an intelligent creature can give up its associates, if it wants to do so.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि — "आत्मा को रथी जानो" इत्यादि वाक्य में, ब्रह्म प्राप्ति की उपायता दिखलाने के लिए, शरीरादि की रथादि रूपकों में कल्पना की गई, वैसे ही इस अजा का बकरी अर्थ करने में क्या उपयोग है? अजा शब्द का बकरी अर्थ करने में केवल प्रयोजन का ही अभाव नहीं है अपितु विरोध भी पड़ता है। संपूर्ण जगत् की कारण रूपा प्रकृति, अचेतन होती हुई भी, अनादिकाल से अपने में संबद्ध विशिष्ट चेतनों के समस्त सुख दुखों के भोग की तथा अपवर्ग की साधनिका भी है। उसको अत्यल्प संतान समुत्पादनार्थ चेतन विशेष के साथ अभिनव संगम संबंध से केवल दुग्ध प्रदान रूप प्रयोजन के लिए बकरी रूप से कल्पित करना, उसके स्वरूप के विरुद्ध ही होगा।
-</details>
 </details>
 
 ## एकमन्त्रगतयोः द्वयोरजपदयोः अर्थवैरूप्यविरोधः
@@ -2981,9 +3218,22 @@ For instance, in such scriptural statements as "Know the self to be the rider in
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor does it recommend itself to take the word ajā. (understood to mean 'she-goat') in a sense different from that in which we understand the term 'aja' which occurs twice in the same mantra.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And moreover, it is not good to assume a variety of meanings in relation to the word aja in the expressions, "There is one ajā", "There is one aja", and "There is (still) another aja" (Śvet. Up. IV. 5).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"अजामेकाम्, अजो ह्येकः, अजोऽन्यः" इन पदों में प्रयुक्त अजा शब्द जो कि क्रमशः प्रकृति, बद्धजीव और मुक्त जीव के लिए कहा गया है, यहाँ बकरी अर्थ करना अशोभनीय भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2995,16 +3245,6 @@ Nor does it recommend itself to take the word ajā. (understood to mean 'she-goa
 
 दूषणान्तरम् आह — **अजाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And moreover, it is not good to assume a variety of meanings in relation to the word aja in the expressions, "There is one ajā", "There is one aja", and "There is (still) another aja" (Śvet. Up. IV. 5).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"अजामेकाम्, अजो ह्येकः, अजोऽन्यः" इन पदों में प्रयुक्त अजा शब्द जो कि क्रमशः प्रकृति, बद्धजीव और मुक्त जीव के लिए कहा गया है, यहाँ बकरी अर्थ करना अशोभनीय भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3015,9 +3255,24 @@ And moreover, it is not good to assume a variety of meanings in relation to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let then all three terms be taken in the same metaphorical sense (aja meaning he-goat).--It would be altogether senseless, we reply, to compare the soul which absolutely dissociates itself from Prakr̥ti ('Another aja leaves her after having enjoyed her') to a he-goat which is able to enter again into connexion with what he has abandoned, or with anything else.--Here terminates the adhikaraṇa of 'the cup.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be said that in all these cases the characteristics of the goat will have to be assumed, then, it would be exceedingly unreasonable to suppose it (viz., the prakṛti) to be such a goat as is capable of coming into association again with that wise man who, as implied in the statement—"There is still another male being, aja, who, after having enjoyed her (the ajā) gives her up." (Śvet. Up. IV. 5),—has finally and altogether given up the prakṛti with him (the wise man) or with someone else. (Note 644)
+
+> **Note 644:** Are all three unborn ones, one female and the other two males, to be regarded as goats? If so, how can a she-goat be finally given up, as the prakṛti is given up by the freed soul?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहो कि हम तीनों ही अर्थों में बकरी अर्थ करेंगे तो "दूसरा अज इस भुक्तभोगा अजा का त्याग करता है" इस वाक्य में संपूर्ण रूप से प्रकृति को त्याग करने वाले जिस ज्ञानी पुरुष अज का वर्णन किया गया है, उसकी बकरी रूप से कल्पना करना तो उस मुक्त पुरुष को पुनः माया संबंधी बकरी रूप से बाँधना है, जो कि अत्यंत विरुद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3057,18 +3312,6 @@ Let then all three terms be taken in the same metaphorical sense (aja meaning he
 यद्यपि **ज्योतिरुपक्रमा**-शब्देन तेजः-प्रमुखत्वं **कल्पन**-शब्देनातस्मिंस् तद्-भावारोपणं च परोक्तं सूत्राक्षरानुगुणम् इव प्रतीयते,  
 तथाप्य् अनुपपत्ति-पराहतम्, अस्मद्-उक्तार्थस् तु वैदिक-निर्देश-समाधिना स्वरस उपपन्नश् चेति भिदा ।  
 **चमसवद् अविशेषाद्** इति सूत्रं परस्यास्वरसं चमस-शब्दस्य यौगिकत्वाद् रूढार्थ-परत्वाभावाच् च ॥ 10 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be said that in all these cases the characteristics of the goat will have to be assumed, then, it would be exceedingly unreasonable to suppose it (viz., the prakṛti) to be such a goat as is capable of coming into association again with that wise man who, as implied in the statement—"There is still another male being, aja, who, after having enjoyed her (the ajā) gives her up." (Śvet. Up. IV. 5),—has finally and altogether given up the prakṛti with him (the wise man) or with someone else. (Note 644)
-
-> **Note 644:** Are all three unborn ones, one female and the other two males, to be regarded as goats? If so, how can a she-goat be finally given up, as the prakṛti is given up by the freed soul?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहो कि हम तीनों ही अर्थों में बकरी अर्थ करेंगे तो "दूसरा अज इस भुक्तभोगा अजा का त्याग करता है" इस वाक्य में संपूर्ण रूप से प्रकृति को त्याग करने वाले जिस ज्ञानी पुरुष अज का वर्णन किया गया है, उसकी बकरी रूप से कल्पना करना तो उस मुक्त पुरुष को पुनः माया संबंधी बकरी रूप से बाँधना है, जो कि अत्यंत विरुद्ध है।
 </details>
 </details>
 

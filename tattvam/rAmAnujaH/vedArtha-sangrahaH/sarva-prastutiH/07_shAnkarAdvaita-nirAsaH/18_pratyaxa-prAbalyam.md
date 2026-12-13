@@ -16,6 +16,41 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 अद्वै अद्वैतियोँ ने माना है कि शास्त्र बाधक है, और प्रत्यक्ष बाध्य है । इस अर्थ का खण्डन करते हुये श्रीरामानुज स्वामी जी ने यह प्रश्न किया है कि प्रत्यक्ष प्रमाण से प्रपञ्च सत्य दिखाई देता है । इस प्रपञ्च का मिथ्यात्व किस प्रमाण से सिद्ध होता है ? 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 52. Moreover[^220_233] which pramāna proves that the phenomenal world as apprehended by perception is false?
+[^220_233]: 233. Cf. ŚBh. 1, 1, 1.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Furthermore, on what authority (pramana) do you establish the unreality of the world given in sense perception (pratyalsha) The Advaitin may say, "Perception arises from a defect or fault (dosha).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+By what means of knowledge is it established that the world revealed by perception is unreal?
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+विशेषमु.
+-
+
+सर्वशून्यवादियगु बौद्धुनकु, ब्रह्ममुकंटॆ भिन्नमैन वस्तुवु मिथ्ययनि वादिंचु मायावादिकिनि तम पक्षमुनु साधिंचु प्रमाणमु वास्तवमनि (सत्यमनि) यंगीकरिंपनि कारणमुन, विद्वांसुलचे वादमुन नधिकारमु लेदनिये प्रतिपादिंपबडिनदि.
+
+‘अधिकारोऒनुपायत्वात् नवादे शून्यवादिनः' अनि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- मायावादुलचेत, शून्यवादुलैन बौद्दुल वलॆने शास्त्र प्रामाण्यमंगीकरिंपबडलेदु कनुक, वारिकि वेदान वाक्य विचार णात्मकमगु वादमुनंदु अधिकारमु लेदनि ई क्रिंदि कुमारिलभट
+वेदार्थ संग्रहमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 अपि च प्रत्यक्षदृष्टस्य प्रपञ्चस्य मिथ्यात्वं केन प्रमाणेन साध्यते? 
@@ -75,6 +110,35 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+-As perception can by other means be proved to derive from a defi- ciency, the non-deficient scripture, being not so proved by other means, sub- lates perception.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+So, what sense perception brings before us can be explained away otherwise (as due to faults or imperfections), whereas Scripture or Sastra, which is faultless and which could not be explained away otherwise, should be considered as superseding perception", If he says so, (we ask), "By what fault (doshr) does perception reveal to us (the world so full of) endless differences? If you say in reply, perception is tainted by the false notion of differences which has persisted from beginningless time", we reply, "The same fault is seen also in scripture (which, too, [[92]] How, recognises differences).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+If it is contended that perception is tainted by a defective origin and that its deliverances can be accounted for without admitting their truth, while the sacred scripture is flawless in origin and its deliverances cannot be accounted for except by the admission of their truth and therefore scriptural knowledge can sublate perception, it is necessary for the completion of the argument to specify the exact defect that falsifies perceptual experience which presents to us the world of measureless multiplicity.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वचनमु नॊडुवुचुन्नदि.
+
+सर्वदा सदुपायानां वादमार्गः प्रवर्त ते अधिकारोऒनुपायत्वात् नवादेशून्यवादि नः ||
+217
+
+सदा \= ऎल्लप्पुडु, सदुपायानां \= उत्तममुलैन प्रमाण मुलु साधनमुलुगा कलवारिके, वादमार्गःप्रवर्तते \= वादविधानमु वर्तिंचुचुंडुनु. शून्यवादि नः - वेदपाठमाण्यमु नंगीकरिंपक
+\= स्वबुद्धिचे सर्वमु शून्यमनि वादिंचु बौद्दुनकु, असुपायत्वात् \= प्र्रमाणसिद्दिलेदु कनुक, वादे - प्रामाणिकुलतो वादिंचुटयंदु, न अधिकारः - अधिकारमु (योग्यत) लेदु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 प्रत्यक्षस्य दोषमूलत्वेनान्यथासिद्धिसंभवान् निर्दोषं शास्त्रम् अनन्यथासिद्धं प्रत्यक्षस्य बाधकम् इति चेत् -  
@@ -111,6 +175,34 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Then I ask: what deficiency can give rise to a perception that has infinite diversity for its object?
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+then, do you establish the superiority of Scripture over perception (as a source of knowledge) and state that it is contradicted by the teaching of Scripture?
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+You describe the defect as the beginningless pluralistic predilection.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+निरंतरमु उत्त ममुलैन वेदादि प्रमाणमुल नंगीकरिंचिन वारिके वादमु कुदुरुनु कानि, प्रमाणमु नंगीकरिंपनि वारिकि कादु. शून्यवादुलवलॆने मायावादुलु कूड शास्त्रमु व्यावहारिक सत्यमे तप्प, पारमार्थिक सत्यमु कादनि चॆप्पुदुरु कनुक वारिकि वादाधिकार मुलेदनि तात्पर्यमु.
+
+मू॥ अपिच प्रत्यक्षदृष्टस्य प्रपंचस्य मिथ्यात्वं केन
+
+प्र्रमाणेन साध्यतेः "प्रत्यक्षस्य दोषमूलत्वेन अन्य- थासिद्धिसंभवात्, निर्दोषं शास्त्रमनन्यथासिद्धं प्रत्यक्षस्य बाधकम्"_इतिचेत् — केनदोषेण जातं प्रत्यक्षमनन्त भेद विषयमितिवक व्यम् | "अनादि भेदवासनाख्यदोषजातं प्रत्यक्षम्"——इतिचेत्, हस्त, तर्लि अनेनैवदो षेणजातं शास्त्रमपिति, एकदोषमूलत्वात् शास्त्र प्रत्यक्षयोः बाध्यबाधक भावसिद्धि? |
+न
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनादिभेदवासनाख्यदोषजातं प्रत्यक्षम् इति चेत् -  
@@ -135,6 +227,37 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 आकाश और वायु इत्यादि पंचमहाभूत तथा इनसे बने हुये एवं शब्दस्पर्शादिगुणयुक्त मनुष्य आदि पदार्थ - जो मनुष्यत्व और मृगत्व इत्यादि सन्निवेशों में रहते हैं   
 प्रत्यक्ष प्रमाण के विषय हैं ।  
 प्रत्यक्ष प्रमाण इन पदार्थों का ग्रहण करता है ।  
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+-Perception is produced by a deficiency arising from beginningless vāsanās[^220_234] of diversity etc[[P221]] But then the sastra is produced by that same deficiency, so percep- tion and sastra cannot stand in the relation of thing sublated and thing sub- lating since they derive from the same deficiency.
+[^220_234]: 234. Residues of mental impressions, creating a mentality and habits.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+As a matter of fact, perception and Scripture have different provinces and cannot therefore conflict with each other.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+But alas ! the sacred scripture also, on your hypothesis, suffers from the same defect. Since the radical defect is common, it is impossible that one of the two, scripture and perception, can bring about the sublation of the other.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+आकाशवाय्वादिभूत--तदारब्धशब्दस्पर्शादिय क्त - मनुष्यत्वादि संस्थान संस्थित पदार्थ ही प्रत्यक्षम्| शास्त्रंतु प्रत्यक्षाद्यपरिच्छेद्य- सर्वान रात्मत्वाद्यनन्त - विशेषविशिष्टब्रह्मस्वरूप तदुपासनाद्याराधन प्रकार -
+
+218
+वेदार्थ संग्रहः
+
+तताप्ति पूर्वक तत्प्रसादलभ्यफलविशेष-तदनिष्टकरण मूलनिग्रहवि शेषविषयम् इति शास्त्र प्रत्यक्षयोः न
+
+विरोध ः ॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -169,6 +292,40 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 इस विवेचन से स्पष्ट हो जाता है कि शास्त्र और प्रत्यक्ष का विषय भिन्न २ है ।  
 इनमें कोई विरोध नहीं ऐसी स्थिति में इनमें बाध्यबाधकभाव हो नहीं सकता । 
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+§ 53. Perception apprehends the padarthas which have definite gene- ric structures, e.g of a human being, connected with the elements ether, wind etc and with the sense-objects sound, touch etc deriving from these elements. The śastra, on the other hand, is concerned with the proper form of Brahman as modified by endless differentiating features, like his being the immanent soul in all creatures and his being real, with the various methods of worshipping Him, upasana etc, and with the specific fruits that are obtained by His Grace which follows attainment of him, and with the specific eradication of the fundamental causes giving rise to things dis- pleasing Him,-in a word, objects beyond the scope of perception.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Perception is concerned with apprehending elements like akasa' (ether) and air (vayu) and things having varied configurations like those of men endowed with senses such as those of hearing and touch. Scripture or sastra, on the other hand, treats of what cannot be apprehended by perception, viz., the nature of Brahman, His being the innermost soul of all, His being the Reality and His being endowed with countless attributes, the ways of worshipping and meditating on Brahman, and the various benefits accruing from His grace, such as attaining Him, and likewise also, the punishments that will be incurred by doing things displeasing to Him. Him. (As they concern themselves with entirely different matters, there connot be any conflict between sense perception and Sastra).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Our own method of adjusting the claims of these sources of knowledge is free from these inconsistencies. Perception is the apprehension of elements like ether and air and their products possessing properties like touch and sound and existing in forms like that of men, animals and other objects. The theme of scriptures comprehends principles not determinable by perception. They are the nature of Brahman, characterized by infinite attributes, like omniscience, the pervasive immanence in all as their ultimate self and absolute reality, the various modes of worship of Brahman like devout meditation, the attainment of Brahman and the attainment of the summum bonum, following that meditation and issuing out of the grace of Brahman and the particular methods of suppressing and eliminating the root of all evil, which consists in going contrary to Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनादिनिधनाविच्छिन्न पाठसंप्रदायताद्यनेकगुण- विशिष्टस्य शास्त्रस्य बलीयस्त्वं वदता प्रत्यक्षसारमार्थ्य - मभ्युपगंतव्यम्_इति अलमनेनश्रुति शतविततिवात वेग - पराहतकुदृष्टिदुष्टयुक्ति जालतूलनिरसनेन इत्युपर
+म्यते।
+
+-
+अनुवादमु:– मरियु, प्रत्यक्षमुगा कनुपिंचुचुन्न प्रपं चमु मिथ्ययनि ए प्रमाणमुचे साधिंपबडुचुन्नदि? "प्रत्यक्ष ज्ञान मु दोषमूलमु कनुक दीनिकि 'अन्यथासिद्धि' उंडवच्चुनु. (देनि यंदुगल कारणत्वमुनु पुरस्करिंचु कॊनकये कार्यमु पुट्टुनो अदि अन्यथासिद्धमु. लेदा —एदि कारणमु काकपोयिननु कार्यमु पुट्टुनो अदि अन्यथासिद्धमु. अनगा 'कारणमु कानिदि' अनि यभिप्रायमु) कानि शास्त्रमु ऎट्टि दोषमु लेनिदि कनुक 'अन्यथासिद्धमु कादु (अनगा यथार्थज्ञानमुनु कलिगिंचुटकु कारणमेयगुनु). कावुन शास्त्रमे.. प्रत्यक्षमुनकु बाधकमगुनु” अन्नचो अनन्तमुलैन भेदमुले प्रत्यक्षमु ए दोषमुचे कल्गिनदो चॆप्प वलयुनु. 'अनादियैन भेदसंस्कार रूपमगु दोषमुवलनने ई प्रत्यक्षमु कलुगुचुन्नदि' अन्न चो - अय्यो! इदे दोषमुचे (अनादि भेदवासना रूपमगु दोषमुचे नेर्पडिनदे शास्त्रमुकूड, कनुक ऒके दोषमुनु पुरस्करिंचुकॊनि येर्पडिन प्रत्यक्षमु-- शास्त्रमु अनु रॆंडिटिलो ऒकटि मरियॊकदानिकि बाधकमु (बाधिंचु नदि) काजालदु.
+विषयमुगागल
+
+आकाशमु, वायुवु मुन्नगु भूतमुलचेतनु, वाटिवलन कल्गिन शब्दमु, स्पर्श मुन्नगु गुणमुलतोकूडिन मनुष्यत्वमु
+वेदार्थ संग्रहमु
+219
+
+मॊदलगु अवयव सन्नि वेशमुलु (आकारमुलु) कल पदार्थमुलनु ग्रहिंचुनदे प्रत्यक्षप्रमाणमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -219,6 +376,33 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Hence follows that there can be no contradiction between sastra and perception. Anyone who maintains the superior authority of sastra qualified by numerous qualities, such as being the established doctrine transmitted by beginningless and endless uninterrupted studies etc, must necessarily recognize the reality of perception.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+You too, admit that Scripture which is a superior authority has no beginning and no end and has the merit of a continuous tradition (regarding the text). You should necessarily admit also the reality of what is given to us by sense perception (pratyaksha).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The thinkers who hold that the scripture is superior to other means of knowledge, on the ground of innumerable excellences like its enjoying unbroken continuity of tradition, without beginning and end are obliged, logically, to admit the veracity of perception. The theory under discussion is inherently weak, being a vicious view proceeding from unsound logic.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इक शास्त्रमु — प्रत्यक्षप्रमाणमुचे तॆलियरानिवगु 'सर्वां तर्यामित्वमु' (अन्निटिकिनि लोनुंडि नियमिंचुवाडैयुंडुट) मुन्नगु असन्तमुलैन गुणमुलतो कूडिन परब्रह्ममुयॊक्क स्व रूपमु, आ परब्रह्ममुयॊक्क उपासनमु मॊदलगु आराधना विधानमु, मोक्षप्राप्ति पूर्वकमुग ना परब्रह्ममुयॊक्क अनु ग्रहमुचे कल्गॆडु विविधमु लैन फलमुलु, आ परब्रह्ममुनकु अनिष्ट मैन (प्रीतिनि कल्गिंपनि) पापादुल नॊनर्चुटवलन कलिगॆडि 'निग्रहण मु' (शिक्षिंपबडुट) मॊदलगु विशेषमुलु—इवियन्नियु विषय मुगा कलिगियुन्नदि. (ब्रह्मस्वरूप तदुपासनादि अलौकिक विष यमुलन्नियु शास्त्रमुचे मात्रमे तॆलियदगिन तप्प प्रत्यक्षमुचे कादनि यभिप्रायमु)
+
+(ईविधमुग प्रत्यक्षमुनकु विषयमु वेरु शास्त्रमुनकु विष यमु वेरु) कनुक शास्त्रमु — प्रत्यक्षमु अनु नी रॆंडु प्रमाणमु लकुनु परस्पर विरोधमॆंतमात्रमु लेदु.
+
+आद्य न्त मुलेनि ऎडतॆगनि (ऎट्टि मार्पुलेक ऒके विधमुग निरंत रमु सागुचुन्न) पाठ संप्रदायमु कलिगियुंडुट मॊदलगु अनेक विशेषमुलतो कूडिन शास्त्रमु बलवत्त रमनि यंगीकरिंचिनवानि चे, प्रत्यक्षप्रमाणमुयॊक्क यथार्थत (वास्तवत्वमु-सत्यत्व मु) तप्पक अंगीकरिंपवलसियेयुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 अनादिनिधनाविच्छिन्नपाठसंप्रदायताद्यनेकगुणविशिष्टस्य शास्त्रस्य बलीयस्त्वं वदता प्रत्यक्षपारमार्थ्यम् अवश्यम् अभ्युपगन्तव्यम्
@@ -243,6 +427,34 @@ title = "१८ प्रत्यक्ष-प्राबल्यम्"
 
 वेदशास्त्रविस्ताररूप वायुवेग के सामने ये कुदृष्टियों द्वारा वर्णित दुष्ट युक्तिजालरूप तूल टिक नहीं सकता, उसको विस्तार से निराकरण करने की क्या आवश्यकता है । अब तक जो समालोचना की गई है, यही पर्याप्त है । इस प्रकार कहकर श्रीरामानुज स्वामी जी ने अद्वैत सिद्धान्त की समालोचना का उपसंहार किया है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+But enough of refuting this web of false doctrines and faulty reason- ing that is swept away like reed by the forceful wind of hundreds of śrutis in succession. We have done with it!
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Enough of this refutation of flimsy fleecelike arguments brought forward by perverse minds. which are thrown and swept away by the strong gale of hundreds of passages in the Srutis.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is further assailed by hundreds of Vedic declarations. As its critical examination conducted so far is quite ample, we conclude its refutation.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+इंक नी विचारमु चालुनु. शताधिकवेदवचन बृंदरूपमगु वायुवुयॊक्क वेगमुचे दूरमुग चॆदरगॊट्टबडिन, कुदृष्टुलैन वारि दुष्टयुक्तुल समुदायमगु दूदिनि –(मरल) निरसिंचुट
+
+एलयनि विरमिंचुचुंटिमि.
+220
+वेदार्थ संग्रहः
+विवरणमु:- इंतटितो भगवत्पादशंकरुलवादमु खंडिंप बडिनदि. पूर्वग्रंथमु चे शास्त्रमु — प्रत्यक्षमु अनु रॆंडु प्रमा णमुले ननियु, शास्त्रमुनु मात्रमे प्रमाणमनि परिग्रहिंचि, प्रत्यक्ष प्रमाणमु सु तिरस्करिंचिनचो शास्त्रमु बलवत्त रमनि निरू पिंचुट साध्यमु कादनियु, शास्त्रमुनकुकूड प्रत्यक्ष प्रमाणमुचे परिपुष्टिकलदनियु भगवद्रामानुजुल यभिप्रायमु स्पष्टपरुपबडि नदि. प्रत्यक्षप्रमाणमुचे शब्दमुयॊक्क स्वरूपमु ग्रहिंपबड वलयुनु. आ शब्दमुलु एयर्थमुनु बोधिंचुचुन्नवि अनु 'व्युत्प त्ति नि' (निर्वचन प्र्रक्रियनु), 'ई शब्दमुन यर्थमुन तात्पर्य मुन्नदि' अनु तात्पर्यलिंगमुल ग्रहिंपवलयुनु. (तात्पर्य लिंगमु लनगानेमो 116, 117 पुटललो चूडनगुनु) अनगा वेद वाक्यरूपमगु शास्त्रमुनकु प्रामाण्यमु सिद्धिंपवलयुनन्नचो आ वाक्यमुल यर्थमु तॆलियवलयुनु. वाक्यमुलु श्रवणेंद्रियमु चे विनबडवलयुनु. ई विधमुग इंद्रियरूपमगु प्रत्यक्षप्रमाण मुयॊक्क आवश्यकत तप्पनिसरिगा नुन्नदि. कनुक प्रत्यक्षप्रमाण मु यथार्थमनियु, दीनिचे पोषिंपबडिन शास्त्रमुकूड यथार्थमै पारमार्थिकमगु प्रमाणमनियु अंगीकरिंचि तीरवलयुनु. अट्लँगीक रिंचिनचो प्रपंचमु प्रत्यक्षप्रमाणमुचे सिद्धिंचुचुन्नदि कनुक प्रत्यक्षा विरुद्धमुगने [प्रत्यक्ष प्रमाणमुनकु विरोधमु लेकुंडगने ] वेदा न्त वाक्यरूपमगु शास्त्रमुकूड प्रपंच सत्यत्वमुने निरूपिंचु चुन्न "दनि अभिप्रायमु.
 </details>
 
 <details><summary>मूलम्</summary>

@@ -17,9 +17,26 @@ title = "०३ अध्यक्षाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 4\. That (is united) with the ruler, on account of the going to it, and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Adhikaraṇa III — Adhyakshādhikaraṇa**
+
+**Sūtra 4. So'dhyakshe tadupagamādibhyaḥ (492)**
+
+It (i.e., the prāṇa) (rests) in the lord (of the senses) (i.e., with the individual self), because it (i.e., the prāṇa) goes near it and does such other things (at the time of death).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**३. अध्यक्षाधिकरणः**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -43,20 +60,6 @@ title = "०३ अध्यक्षाधिकरणम्"
 हीयते चेद् वाक्यस्य केवल-तेजः-सम्पत्ति-परत्वान् न जीवे सम्पत्तिः;  
 न हीयते चेज् जीव-सम्पत्ति-पूर्वक-तेजः-सम्पत्ति-परत्वाद् वाक्यस्य प्राणस्य जीवे सम्पत्तिः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Adhikaraṇa III — Adhyakshādhikaraṇa**
-
-**Sūtra 4. So'dhyakshe tadupagamādibhyaḥ (492)**
-
-It (i.e., the prāṇa) (rests) in the lord (of the senses) (i.e., with the individual self), because it (i.e., the prāṇa) goes near it and does such other things (at the time of death).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**३. अध्यक्षाधिकरणः**
-</details>
 </details>
 
 ## सयुक्तिकः पूर्वः पक्षः
@@ -69,17 +72,14 @@ It (i.e., the prāṇa) (rests) in the lord (of the senses) (i.e., with the indi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As from the statements that speech becomes united with mind and mind with breath it follows that speech and mind are united with mind and breath only; so we conclude from the subsequent clause 'breath with fire' that breath becomes united with fire only.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यथा वाङ्मनसि सम्पद्यते **मनः प्राणे** (छा.६.८.६) इति वचनानुरोधेन मनः प्राणयोरेव वाङ्मनसयोस्सम्पत्तिः; तथा **प्राणस्तेजसि** (छा.६.६.६) इति वचनात्तेजस्येव प्राणस्सम्पद्यते –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Just as, according to the statement, "Speech rests in the mind, the mind in the prāṇa" (Chhānd. Up. VI. 8. 6), only in the mind and the prāṇa there is resting of speech and the mind respectively; similarly, according to the statement, "The prāṇa (rests) in the tejas" (Ibid.), the prāṇa rests only in the tejas.
 </details>
@@ -87,6 +87,12 @@ Just as, according to the statement, "Speech rests in the mind, the mind in the 
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि "वाङ्मनसि" इत्यादि से ज्ञात होता है कि मन और प्राण में वाणी और मन की संलग्नता है, वैसे ही "प्राणस्तेजसि" इत्यादि से ज्ञात होता है कि प्राण की तेज से संलग्नता होती होगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा वाङ्मनसि सम्पद्यते **मनः प्राणे** (छा.६.८.६) इति वचनानुरोधेन मनः प्राणयोरेव वाङ्मनसयोस्सम्पत्तिः; तथा **प्राणस्तेजसि** (छा.६.६.६) इति वचनात्तेजस्येव प्राणस्सम्पद्यते –
 </details>
 </details>
 
@@ -100,18 +106,14 @@ Just as, according to the statement, "Speech rests in the mind, the mind in the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this primā facie view the Sūtra declares 'that breath becomes united with the ruler of the organs, i.e. the individual soul,
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति प्राप्त उच्यते – **सोऽध्यक्षे** – इति।  
-सः – प्राणः, अध्यक्षे – करणाधिपे जीवे सम्पद्यते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, it is replied as follows: "It (rests) in the lord (of the senses)" (Ved. Sūt. IV. 2. 4). It, the prāṇa, rests in the lord, that is, in the individual self who is the lord of the senses.
 </details>
@@ -122,6 +124,13 @@ If it be so arrived at, it is replied as follows: "It (rests) in the lord (of th
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति प्राप्त उच्यते – **सोऽध्यक्षे** – इति।  
+सः – प्राणः, अध्यक्षे – करणाधिपे जीवे सम्पद्यते।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -129,14 +138,17 @@ If it be so arrived at, it is replied as follows: "It (rests) in the lord (of th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -151,9 +163,22 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 on account of the going to it, and so on.' That breath goes to the individual soul, the following text declares, 'At the time of death all the prāṇas go to the Self of a man about to expire ' (Br̥. Up. IV, 3, 38),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Because it (i.e., the prāṇa) goes near it and does such other things." That the prāṇa, indeed, goes near the individual self (at the time of death) is stated in the following scriptural passage: "In this very manner, at the time of death, all the prāṇas go to the individual self" (Bṛih. Up. IV. 3. 38).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्राण का जीवोपगम बतलाया भी गया है—जब जीव को ऊर्ध्व श्वास चलने लगती है तो सारे प्राण इस आत्मा के अभिमुख होकर इसके साथ जाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -164,16 +189,6 @@ on account of the going to it, and so on.' That breath goes to the individual so
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **यथे**त्यादि — उपगमः संबन्धः, तेजः-शब्देन भूत-सूक्ष्मांशका विवक्षिताः, आदि-शब्द-विवक्षितार्थम् आह — **तथे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Because it (i.e., the prāṇa) goes near it and does such other things." That the prāṇa, indeed, goes near the individual self (at the time of death) is stated in the following scriptural passage: "In this very manner, at the time of death, all the prāṇas go to the individual self" (Bṛih. Up. IV. 3. 38).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्राण का जीवोपगम बतलाया भी गया है—जब जीव को ऊर्ध्व श्वास चलने लगती है तो सारे प्राण इस आत्मा के अभिमुख होकर इसके साथ जाते हैं।
 </details>
 </details>
 
@@ -188,17 +203,14 @@ on account of the going to it, and so on.' That breath goes to the individual so
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly Scripture mentions the departure of prāṇa together with the soul, 'after him thus departing the prawa departs';
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा जीवेन सह प्राणस्योत्क्रान्तिः श्रूयते **तमुत्क्रामन्तं प्राणोऽनूत्क्रामति** (बृह.६.४.२) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Again, the departure from the body of the prāṇa along with the individual self is declared in the following scriptural passage: "The prāṇa (or the principal vital air) departs from the body following that departing (self)" (Ibid. IV. 4. 2).
 </details>
@@ -206,6 +218,12 @@ Again, the departure from the body of the prāṇa along with the individual sel
 <details><summary>ललित-कृष्णः</summary>
 
 तथा प्राण के साथ जीव की उत्क्रान्ति का भी वर्णन मिलता है—"उसके उत्क्रमण करने पर प्राण भी उत्क्रमण करते हैं।"
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा जीवेन सह प्राणस्योत्क्रान्तिः श्रूयते **तमुत्क्रामन्तं प्राणोऽनूत्क्रामति** (बृह.६.४.२) इति;
 </details>
 </details>
 
@@ -220,17 +238,14 @@ Again, the departure from the body of the prāṇa along with the individual sel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and again its staying together with the soul, 'What is that by whose departure I shall depart, and by whose staying I shall stay?' (Pr. Up. VI, 3).
 </details>
 
-<details><summary>मूलम्</summary>
-
-प्रतिष्ठा च जीवेन सह श्रूयते **कस्मिन्नुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामि** (प्र.६.३) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Its existence in a place along with the individual self is again declared in the following scriptural passage: "After the departure of whom (from this body) shall I (the self) depart? By the stay of whom shall I remain?" (Pr. Up. VI. 3).
 </details>
@@ -241,6 +256,12 @@ Its existence in a place along with the individual self is again declared in the
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+प्रतिष्ठा च जीवेन सह श्रूयते **कस्मिन्नुत्क्रान्त उत्क्रान्तो भविष्यामि कस्मिन्वा प्रतिष्ठिते प्रतिष्ठास्यामि** (प्र.६.३) इति।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 एवं जीवेन संयुज्य तेन सह तेजः-सम्पत्तिर् इह **प्राणस् तेजसि** (छा.६.८.६) इत्य् उच्यते;
@@ -248,18 +269,14 @@ Its existence in a place along with the individual self is again declared in the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We therefore conclude that the text 'breath with fire' means that breath joined with the individual soul becomes united with fire.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं जीवेन संयुज्य तेन सह तेजस्सम्पत्तिरिह
-**प्राणस्तेजसि** (छा.६.८.६) इत्युच्यते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In this manner, after conjunction with the individual self, along with that (self), its (i.e., of the prāṇa) association with the tejas is here stated in the passage, "The prāṇa (rests) in the tejas" (Chhānd. Up. VI. 8. 6).
 </details>
@@ -270,6 +287,13 @@ In this manner, after conjunction with the individual self, along with that (sel
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं जीवेन संयुज्य तेन सह तेजस्सम्पत्तिरिह
+**प्राणस्तेजसि** (छा.६.८.६) इत्युच्यते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यथा यमुनायाः गङ्गया संयुज्य सागर-गमने ऽपि **यमुना सागरं गच्छति** इति वचो न विरुध्यते, तद्वत् ॥४॥
@@ -277,9 +301,24 @@ In this manner, after conjunction with the individual self, along with that (sel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Analogously we may say in ordinary life that the Yamuna is flowing towards the sea, while in reality it is the Yamuna joined with the Gangā which flows on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+For instance, even when the river, Yamunā, after uniting with the river, Gaṅgā, moves towards the sea, the expression, 'Yamunā moves towards the sea,' involves no contradiction: similar is the case here. (Note 1243)
+
+> **Note 1243:** (i) The other things mentioned in the Sūtra are the departure from the body and co-existence in a particular place. (ii) Corresponding to the Gaṅgā-Yamunā example, Śaṅkara has under the next aphorism the illustration of a man proceeding from Srughna to Pāṭaliputra and passing Mathurā on the way.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि यमुना गंगा से संलग्न होकर सागर में जाती है, पर यह "यमुना सागर में जा रही है" यह कथन भी असंगत नहीं; वैसे ही प्राण जा रहे हैं, यह बात भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -305,18 +344,6 @@ Analogously we may say in ordinary life that the Yamuna is flowing towards the s
 सहावस्थानस्य श्रुतिं **"स विज्ञानो भवती"**त्य् उदाहरन्ति — विज्ञायते ऽनेनेति व्युत्पत्त्या विज्ञानानीन्द्रियाणि, सेन्द्रिय इत्य् अर्थः ।  
 तस्याविशदार्थत्वात् प्रतिष्ठा-विषय-श्रुत्य्-अन्तरम् उदाहृतं भाष्ये ॥ ४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-For instance, even when the river, Yamunā, after uniting with the river, Gaṅgā, moves towards the sea, the expression, 'Yamunā moves towards the sea,' involves no contradiction: similar is the case here. (Note 1243)
-
-> **Note 1243:** (i) The other things mentioned in the Sūtra are the departure from the body and co-existence in a particular place. (ii) Corresponding to the Gaṅgā-Yamunā example, Śaṅkara has under the next aphorism the illustration of a man proceeding from Srughna to Pāṭaliputra and passing Mathurā on the way.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि यमुना गंगा से संलग्न होकर सागर में जाती है, पर यह "यमुना सागर में जा रही है" यह कथन भी असंगत नहीं; वैसे ही प्राण जा रहे हैं, यह बात भी है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -326,9 +353,12 @@ For instance, even when the river, Yamunā, after uniting with the river, Gaṅg
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the ruler.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

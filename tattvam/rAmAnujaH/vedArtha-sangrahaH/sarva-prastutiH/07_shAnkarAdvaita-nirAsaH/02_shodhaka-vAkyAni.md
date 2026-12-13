@@ -42,6 +42,44 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 23. The so-called purifying śrutis[^198_123] elucidate also a Supreme Brahman that is perfect and a treasury of all beautiful qualities.
+[^198_123]: 123. Here R.'s explanation of the sodhakavikyas is taken up after the provisional suggestions of §§ 11-12. Even when they tell that Brahman is the opposite of everything they do not prove that Brahman is a non-differentiated entity: [^198_124] for if He is the opposite of differentiated entities differentiation is necessarily implied.
+[^198_124]: 124. Against the advaitin's contention that these apophatic śrutis assert an unquali- fied absolute by denying its qualifiedness by the various qualities negated, R. poses his view that the several negations of imperfect qualities imply as many affirmations of per- fect qualities.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Ramanuja presumes that the reader knows the Sruti and the meaning given to the passage by Advaitins and proceeds to criticise their interpretation. Advaitins say that these three words, "Truth, consciousness and infiniteness" should not be interpreted as three different qualities relating to Brahman. Their reason is that if there are three different adjectives or attributes to a substantive, they would mean three different objects possessing these respective qualities. They cite, as an example, the phrase "the cow with broken horns, without horns and with horns intact".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The propositions determinative of the nature of Brahman, determine it as being devoid of imperfections and as full of auspicious attributes.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+भगवानुनि
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- शोधकवाक्यमुलनगा भगवानुडु जगत्कारणमनि अंगीकरिंचिनप्पुडु शंकिंपबडु दोषमुलनन्निंटिनि निराकरिंचु श्रुति वाक्यमुलु. “सत्यंज्ञानमनन्तंब्रह्म" इत्यादि श्रुतिवाक्यमुलु असत्यत्वादिदोषमुलकु विरुद्धमैनब्रह्ममुनु प्रतिपादिंचुचु, अट्टि दोषमुलु निराकरिंचुचुन्नवि. कनुकनिट्टिवे शोधकवाक्यमुलु. “कार णत्वशंकितदोषव्युदासकं वाक्यम्" अनि निर्वचनमु. यंदॆट्टिदोषमुलुलेवनि निष्कर्षिंचुवाक्यमुलु शोधकवाक्यमुलनि तात्पर्यमु. प्रत्यनीकशब्दमुनकु "तदत्यन्ताभाववत्” “अदियॆंत मात्रमु लेनिदि" अनियु, प्रतिपक्षमु, विरुद्धमु, इत्याद्यर्थमुलु. प्रस्तुतमुन शोधकवाक्यमुलु आयायि हेयगुणमुलॆंतमात्रमु लेनि परब्रह्मस्वरूपमुनु प्रतिपादिंचुचुन्नवनि तात्पर्यमु. ई विधमुग शोधकवाक्यमुलवलन नायायि दोषप्रत्यनीकाकारमुलु गल सविशेषब्रह्ममे बोधिंपबडुचुन्नदिकानि, निर्विशेषब्रह्ममुकादनि पर्यवसिंचुचुन्नदि.
+
+मू॥ ननु ज्ञानमात्रंब्रह्येति प्रतिपादिते निर्विशेषज्ञान.. मात्रं बहेति निश्चयते. नैवम्; स्वरूपनिरूपण
+वेदार्थ संग्रहमु
+119
+
+9
+धर्मशब्दाहि धर्ममुखेन स्वरूपमनि प्रतिपादयन्ति गवादिशब्दवत्. तथा आह सूत्रकारः - "तद्गुणसार - त्वात्तु तद्व्यपदेशः प्राज्ञवत्"; "यावदात्मभावि. त्वाच्च नदोषः"इति. ज्ञानेन धर्मेण स्वरूपमपि निरूपितं,नतुज्ञानमात्रं ब्रह्मेति. कथमिदमुव- गम्यत इतिचेत् "यस्सर्वज्ञ स्सर्ववित्" इति ज्ञातृत्व श्रुतेः; "परास्यशक्ति र्विविधैवश्रूयते स्वाभाविकी ज्ञान बलक्ट्रियाच", "विज्ञातारमरे केन विजानीयात्" इति श्रुतिशतसमधिगतमिदम्.
+ज्ञानस्य धर्ममात्रत्वात् धर्ममातस्यैकस्य वस्तुत्वप्रतिपादनानुपपत्तेश्च. अतः सत्यज्ञानादि पदानि स्वार्थभूत ज्ञानादि विशिष्ट मेव ब्रह्म प्रतिपादयन्ति .
+</details>
+
 <details><summary>मूलम्</summary>
 
 शोधकवाक्यान्य् अपि निरवद्यं सर्वकल्याणगुणाकरं परं ब्रह्म बोधयन्ति । 
@@ -278,6 +316,33 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 24. But, it is objected, if it is stated that Brahman is nothing but knowledge,[^198_125] then we can be positive that Brahman is pure and non- differentiated knowledge.
+[^198_125]: 125. This is the jñana of TaittUp. 2, 1 satyam jñānam anantam brahma.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+These three attributes would imply three different cows and not a single cow.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Even if they are interpreted as determining Brahman through the negation of all else, that very negation must be based on positive grounds in the nature of Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+णेन
+'तत्-त्वम्' इतिद्वयोरपि पदयोः स्वार्थहा निर्वि शेषवस्तुस्वरूपोपस्थापनपरत्वे मुख्यार्थ.
+
+परित्यागश्च.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सर्वप्रत्यनीकाकारताबोधने ऽपि तत्तत्प्रत्यनीकाकारतायां भेदस्यावर्जनीयत्वान् न निर्विशेषवस्तुसिद्धिः ।
@@ -341,6 +406,32 @@ title = "०२ शोधक-वाक्यानि"
 यही आर्थगुणनिषेध है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+So also, if truth, consciousness and infiniteness are taken as three positive attributes of Brahman, the unity of Brahman would be impossible.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+As these positive grounds of negation characterize Brahman, it is impossible to uphold that Brahman is without differentiating characteristics.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- मरि ज्ञानमात्रमे ब्रह्ममनि प्रतिपादिंचबडि नप्पुडु, ऎट्टि विशेषमुलेनि ज्ञानमात्रमे ब्रह्ममनि निश्चयिंपबडु ननुट कुदरदु. स्वरूपमुनु निर्णयिंचुनट्टि धर्ममुलु, आयायि धर्ममुलद्वारा स्वरूपमुनुकूड प्रतिपादिंचुनु. गोवु मुन्नगु शब्दमुलवलॆ. दीनिने सूत्रकारुडु - 'तद्गुणसारत्वातु तद्व्यपदेशः प्राज्ञवत्';
+‘यावदात्मभावित्वाच्चनदोषः' इत्यादिग • चॆप्पि
+1
+
+युन्नाडु. ज्ञानरूपमगु धर्ममुचे स्वरूपमुगूड निरूपिंप बडिनट्लैनदि. अंतियेगानि, ज्ञानमुमात्रमे (ऎट्टि विशेषमुलेनिदि) ब्रह्ममु अनिकादु. मरि यी विषयमॆट्लु तॆलियुचुन्नदनियन्न चो— ‘यस्सर्वज्ञ स्सर्ववित्' मुन्नगु ज्ञातृत्वमुनु प्रतिपादिंचु
+120
+वेदार्थ संग्रहः
+
+श्रुतिचेतने. 'परास्यशक्ति र्विविधै वशूयते स्वाभाविकीज्ञानबलक्रियाच' 'विज्ञातारमरे केनविजानीयात्' मुन्नगु शताधिकमुलगु श्रुतिवचन मुलचेनिदि तॆलियबडिनदि. ज्ञानमनुनदि धर्ममुमात्रमे कनुक, ऒक्क केवल धर्ममुनु वस्तुवुगा प्रतिपादिंचुटकुदरदुकदा! कनुक सत्यमु, ज्ञानमु मुन्नगु पदमुलु तमयर्थमैन ज्ञानादिधर्ममु लनु, वाटितो कूडिन ब्रह्ममुने बोधिंचुचुन्नवि. तत्--त्वम् अनु
+वाटितोकूडिन रॆंडु पदमुलुनु, तम यर्थमुलनुविडचि केवल निर्विशेषवस्तुवु
+</details>
+
 <details><summary>मूलम्</summary>
 
 ननु च ज्ञानमात्रं ब्रह्मेति प्रतिपादिते निर्विशेषज्ञानमात्रं ब्रह्मेति निश्चीयते । नैवं । 
@@ -402,6 +493,23 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Certainly not, for words which denote properties that describe the proper form of an entity may also refer to the proper form of that entity itself by means of that attribute, just like the names cow etc do.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+यॊक्क स्वरूपमुनु प्रतिपादिंचुनन्नचो मुख्यार्थमुनु (तप्पक बोधिंपवलसियुन्न वाच्यार्थमुनु) विडचुटयनु दोषमेर्पडुनु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- “सत्यं ज्ञानमनस्तंब्रह्म” इत्यादि वाक्यमु ललो ज्ञानमात्रस्वरूपमु परब्रह्ममनि तॆलियबडुचुन्नंदुन स्वरूपभूतमगु ज्ञानमु निर्विशेषमेननि यद्वैतवादमु. भगवद्रामानुजुल समाधानमिदि.
+दीनिकि
+</details>
+
 <details><summary>मूलम्</summary>
 
 स्वरूपनिरूपणधर्मशब्दा हि धर्ममुखेन स्वरूपम् अपि प्रतिपादयन्ति - गवादिशब्दवत् ।  
@@ -433,6 +541,33 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+[^198_126] For this reason the Author of the Sutras declares: tadguṇasāratvāt tad-[[P199]] vyapadeśaḥ prajñavat,[^199_127] yavadatmabhävitvāc ca na dosan.
+[^198_126]: 126. In other words: the co-ordination janam brahma in satyam jñānam anantarı brahma is of the same category as those of satyam brahma and anantam brahma. Jñana here is a distinguishing attribute (višesana-) of brahman: so jñānam brahma means "Br. is distinguished by the attribute jñana" and not "Br. is jñana". Jñana is a property (dharma-) that describes the proper form (svarupanirüpanadharma- "an essential pro- perty"), so it may stand for that proper form itself.-Ramanuja's dṛṣṭanta gavādisabdavat requires some elucidation. Cow is a class name and hence the word gauḥ describes à property common to all the individuals of the bovine genus; a broken-horned individual is a cow, but the relation is unilateral, not reciprocal: not every cow is broken-horned; similarly, not all knowledge is Brahman, for individual atmans are also knowledge. This same dṛṣṭanta is developed $Bh. 2, 3, 30: tatha ca khandadayo yāvatsvarūpabhāvigotvā- didharmasabdena gaur iti vyapadisyamänä drsyante / svarupanadharmatvad ity arthah "So we know from experience that individual cows, broken-horned individuals etc., are designated "cow" as a word denoting the property of bovinity which covers their proper form completely: that is to say, because it is a property describing the proper form."
+[^199_127]: 127. BrS. 2, 3, "because that is (the atman's) defining property, the (atman) is designated by that property (namely) as having knowledge."
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Ramanuja's answer to this objection is as follows: It is only if the three attributes are opposed to one another, as in the example cited by the Advaitins, that the substantive will have to be three entities. But, if there is no mutual incompatibility among the attributes, the unity would not be affected.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘But’, it maybe said, ‘as it is laid down that Brahman is pure knowledge, we must admit that it is undifferentiated knowledge’. We reply that such a conclusion does not follow.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ज्ञानमु द्विविधमु. धर्मिभूतज्ञानमु, धर्मभूतज्ञानमु अनि. पैनि पेर्कॊनबडिन वेदान्त वाक्यमुललोनि ज्ञानशब्दमु धर्मस्वरूप मुनु बोधिंचि तद्वारमुनने, धर्मियगु परमात्मनु प्रतिपादिंचु चुन्नदि. दीनिवलन ज्ञानमु धर्ममुगागल ब्रह्ममु ज्ञानस्वरूप मनि पर्यवसितार्थमु. अद्वैतुलु-ज्ञानशब्दमु केवल ब्रह्मस्वरूप मात्रप्रतिपादकमनि यंदुरु. ई विधमुग वारि मतमुन ज्ञान स्वरूपमगु ब्रह्ममुन धर्ममेमियुलेदु, कावुन निर्विशेषज्ञान मात्रमे ब्रह्ममनि तॆलियुचुन्नदनि वारि यभिप्रायमु.
+
+भगवद्रामानुजुलु - ई निर्विशेषज्ञानमात्रं ब्रह्म वादमुनु निर्विशेषज्ञानमात्य्रब्रह्मवादमुनु निराकरिंचुटकु...ज्ञानादिधर्मिबोधकशब्दमुलु धर्ममुनु बोधिंचुट द्वार मुनने धर्मिनि बोधिंचुचुन्नवनु सूत्रकारुनि अभिप्रायमुनु चूपिंचुचुन्नारु. बह्म सूत्रकारुडु - "तद्गुणसारत्वात्तु तद्व्य
+</details>
+
 <details><summary>मूलम्</summary>
 
 तद् आह सूत्रकारः तद्गुणसारत्वात् तद्व्यपदेशः प्राज्ञवत् । यावद् आत्मभावितत्वाच् च न दोष इति । 
@@ -455,6 +590,33 @@ title = "०२ शोधक-वाक्यानि"
 ब्रह्म ज्ञानरूपी धर्म का आश्रय है  
 केवल ज्ञानमात्र नहीं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^199_128] Brahman's proper form is designated by knowledge as its defining attribute, but it is not mere knowledge itself.
+[^199_128]: 128. BrS. 2, 3, 30 (this use of the term jñāna as a designation) is not objection- able, also because (jñāna) is entirely co-existent with the atman" Some MSS. and the Pt. ed. interpolate a gloss which is identical with R.'s gloss on this sūtra in Vedantadipa--Acc. to S., the reference to the later sutra serves to avoid the objection of lakṣaṇā: jätigunayor vyaktiguniparyantatvasya loke pratyaksasiddhatvät tad- vāciśabdānām tatparyantatvam āśritam,
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For example, if it is said "The young, dark-complexioned, redeyed Devadatta”, the single Devadatta may have all the three attributes, as they do not contradict one another, The Advaitins might raise the following objection:- Well, when it is declared that Brahman is [[58]] mere knowledge (or consciousness), the conclusion is inevitable that it has no attributes or particularities like knowledge. (It cannot therefore be stated that Brahman who is knowledge possesses knowledge as a quality. How can knowledge, which is Brahman, be said to possess knowledge as an attribute?). * (This objection does not hold good). Words denoting attributes and which distinguish an object signify also the object through the attributes (as is seen in words like 'cow'. So, the author of the Sutras says: "Since it possesses that quality as its essence (viz. knowledge), it (the Atman) is called by that name as in the case of the Prajna." Since Brahman who is referred to as 'Prajna.' (the wise one), Brahman, the wise, He who knows all and sees all, the one who knows all is alone called "Truth, knowledge and infiniteness", because He has knowledge as His essential quality. The Sutrakara says also, "This is not improper as (the quality in question) lasts as long as the self exists", By the attribute 'knowledge', Brahman's nature is also indicated.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Terms signifying attributes definitive of the substantiative nature of an entity denote the substantive nature also through the connotation of such definitive attributes. This is so in the analogous cases of terms like ‘cow’. The author of the Sutras (2:3:29-30) holds, ‘As it is the essential attribute, the substance itself is designated thus, as in the case of the omniscient one’, and ‘There is no flaw in this procedure, as the attribute is co terminus with the substance’. Through the attribute of knowledge, the substantive nature is also determined and mere knowledge is not Brahman.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+वेदार्थ संग्रहमु
+121
+
+पदेशः-प्राज्ञ वत्”—अनु सूत्रमुचेतनु, “यावदात्मभावित्वाच्चन दोषः" — अनु सूत्रमुचेतनु पैयभिप्रायमुने व्यक्तपरचु चुन्नाडु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -495,6 +657,13 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई सूत्रमुलयर्थमिदि.
+
+“योविज्ञाने तिष्ठन्” “विज्ञानंयज्ञंतनु ते" “ज्ञानस्वरूपम त्यन्त निर्मलम्" इत्यादि वाक्यमुलंदु ज्ञानशब्दमुचे, ज्ञानमे आत्म यनि निर्देशिंपबडुचुन्नदनु पूर्वपक्षमुनु निराकरिंचुटकै -“तद्गुण सारत्वात्तु तद्व्यपदेशः" (ब. सू. 2-3-28) अनु सूत्रमु निर्देशिंप बडिनदि. तद्गुणसारत्वात् \= विज्ञानमनुगुणमुसारमुगा (प्रधान मुगा) कलवाडगुटचे, तद्व्यपदेशः - आत्मकु विज्ञानमनिस्यवहारमु; प्राज्ञवत् \= प्राज्ञुनकुवलॆ, अनि दृष्टा निर्देशमु. ऎट्लुग प्राज्ञुनकु (परमात्मकु) आनंदमु सारभूतगुणमु कावुन, आनंदशब्दमु चे व्यपदेशमु (निर्देशमु-व्यवहारमु) कलदो, अट्ले आत्मकु विज्ञानमे सारभूतगुणमु कावुन विज्ञानशब्दमुचे व्यपदेशमुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 कथमिदमवगम्यत इति चेद् 
@@ -524,6 +693,17 @@ title = "०२ शोधक-वाक्यानि"
 ब्रह्म का ज्ञातृत्व अविद्यासिद्ध है स्वाभाविक नहीं—  
 भी खण्डित हो जाता है । 
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+"यावदात्मभावित्वाच्च नदोषः, तद्दर्शनात्" (ब्र.सू.2.3-30)
+
+यावदात्मभावित्वाच्च - विज्ञानमनुनदि आत्मस्वरूपमुंडु नंतवरकु उंडॆडि धर्ममुकनुक; नदोषः \= आत्मनु विज्ञानशब्दमुचे व्यवदेशिंचुट दोषमुकादु; तद्दर्शनात् \= अट्लुगने अदि कन्पट्टु चुन्न दिकनुक. इच्चट 'यावदात्मभावित्व'मनगा धर्मिस्वरूप मॆंतकालमुंडुनो अंतकालमुंडुट'यनि यर्थमु. खंडगोवु (तॆगिन कॊम्मुलुगल यावु) मुन्नगुनवि, आ धर्मिस्वरूपमुंडु नंतवरकु 'उंडॆडि ‘गोत्वमु' मुन्नगु धर्ममुलनु बोधिंचु गवादि शब्दमुलचेतने निर्देशिंपबडुट कन्पट्टुचुन्नदि. अट्ले विज्ञानमुनु धर्ममु धर्मियैन 'आत्म यॊक्क स्वरूपमुंडुनंतवरकु उं डुनदेकनुक, ई धर्मवाचकशब्दमुचेतने धर्मियगु आत्मनु बोधिंचुट .
+122
+वेदार्थ संग्रहः
+
+दोषमुकादनि सूत्र तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -556,6 +736,18 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई रॆंडु सूत्रमुलुनु स्वरूपनिरूपकमुलैन धर्मशब्द मुलु-धर्ममुतोपाटु, आ धर्ममुतो कूडिन धर्मिनि कूड बोधिंचुननु विषयमुनु प्रमाणिंचुचुन्नवि.
+
+इक्कडनॊक शंक कलुगवच्चुनु. सुखमु, दुःखमु, इच्छ मुन्न गुवानिवलॆ ज्ञानमुकूड धर्ममैयुन्नचो अदि प्रकाशिंचितीर वलयुनुकदाः एदि प्रकाशिंचुटलेदो अदि ज्ञानमु काजालदु. ऒकवेळ यी ज्ञानमु.—आत्मस्वरूपमुंडुनंत वरकुंडुनदि (यावदात्म भावि) अयिनचो ऎल्ल वेळल प्रकाशिंचुचुनेयुंडवलयुनुकदा! अनि.
+
+दीनिकिदि समाधानमु. आत्मयंदनादिसिद्धमैन गुणमॊक्कटि कलदु. आ गुणमु विषयग्रहण वेळयंदे प्रकाशिंचुनु. परिणाम दशयंदे अदि विषयमुल ग्रहिंचुट. आ. अना दिसिद्धमैन गुणमु यॊक्क परिणाममे प्रत्यक्षानुमानादुलु, ज्ञानमु, इच्छ, कृति, सुखमु, दुःखमु मुन्नगुनवि. ऎट्लुग प्रकृति, परिणासुदशयंदे व्यक्त मै, इतर वेळलयंदु अव्यक्त मैयुंडुनो, अट्ले इदियुनु. अन्नि विधमु लैन परिणाममुलकु मूलमैन ज्ञानपरिणाममुतो कूडिन दगुटचेतनु, ज्ञानपरिणाममु प्रचुरमुगा कलदगुटचेतनु ई अनादिसिद्धमगु गुणमुनके ज्ञानमनि व्यपदेशमु. कार्यवाचकमैन पदमुचेतने कारणमुनकु व्यपदेशमेर्पडिनदनु कारणमुचे - अन्नी वेळल आ ज्ञानगुणमुनकु सर्वविषयकत्वमु (समस्तमु विषयमुग कलिगियुंडुट) ऎल्लप्पुडु प्रकाशिंचुचुंडुट अनुनवि नियतमुलु कावु. मरि, गुणमैन ज्ञानमुनकु परिणाममॆट्लनि शंकिंपनक्करलेदु. ऎट्लुगा ज्योत्स्न ' (वॆन्नॆल) द्रव्यमे अयिनप्पटिकिनि, चंद्रुनि आश्र यिंचि धर्ममुगानुंडुटचे गुणमनु व्यपदेशमु कुदुरुचुन्नदो, अट्ले ज्ञानमुकूड परिणामयोग्यमैन द्रव्यमे अनि अंगीकरिंचि
+.
+वेदार्थ संग्रहमु
+123
+</details>
+
 <details><summary>मूलम्</summary>
 
 विज्ञातारमरे केन विजानीयादित्यादिश्रुतिशतसमधिगतमिदम्।  
@@ -582,6 +774,13 @@ title = "०२ शोधक-वाक्यानि"
 ब्रह्म को ज्ञानाश्रय ही मानना चाहिये ।  
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ननू, अदि धर्मियैन आत्मनु आश्रयिंचियुंडि धर्ममैयुन्नदि कनुक दानिनि गुणमनि व्यपदेशिंचुट दोषमुकादु. तार्किकुलु चॆप्पि नट्ले गुणव्यपदेशमु चेयवलयुननु नियममेमियुलेदु. कनुक ज्ञानमु (धर्ममु)नु बोधिंचु विज्ञानादि शब्दमुलु (धर्मियगु) आत्मनु कूड बोधिंचुटलो ए विप्रतिपत्ति युलेदु. (पै विषयमुनु श्रीभाष्यार्थ दर्पणव्याख्यलो पु. 582, 583 चूडनगुनु.)
+
+ई विधमुग ज्ञानशब्दमु केवलस्वरूपप्रतिपादकमनि अंगीक रिंपनक्करलेदनि तेलुचुन्नदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 ज्ञानस्य धर्ममात्रत्वाद्धर्ममात्रस्यैकस्य वस्तुत्वप्रतिपादनानुपपत्तेश्च ।  
@@ -606,6 +805,37 @@ title = "०२ शोधक-वाक्यानि"
 प्रतिपादन करते हैं  
 निर्विशेष ब्रह्म का नहीं ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+But how do we know this? From the śruti which asserts that He is a knower-e.g yaḥ sarvajñaḥ sarvavit,[^199_129] and this can be gathered from hundreds of śrutis, cf parasya saktir vividhaiva śrüyate svabhäviki jñanabalakriya ca,[^199_130] vijñā- tāram are kena vijānīyād[^199_131] etc-;
+[^199_129]: 129. MundUp. 1, 1, 1 "who is omniscient, all-knowing."
+[^199_130]: 130. SvetUp. 6, 8 "His paramount power, so is revealed, is manifold, and natural to Him are knowledge, strength and activity."
+[^199_131]: 131. BAUp. 2, 4, 14.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Brahman is mere knowledge of knowing). If it is asked, the answer is that it is learnt from hundreds of Vedic texts like the following:- "He who knows all and sees whatever is in all" and such others as indicato Brahman as the knower, "His might is declared to be supreme and varied and His knowledge, strength and action are natural to him;
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+‘How is this construed? It may be asked. It is so construed because there is the passage, ‘He who is all-knower and all cognisor (Mun. 2:2:7)’ making out that Brahman is a knower. There are hundreds of passages holding this position like the following: — “Transcendent and manifold power of his is sung in the scripture and also his inherent knowledge, strength and activity (Sve. 4:4:17)’ and ‘By what means can you know the knower? (Brh. Ar. 4:4:14)’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मरि, परमात्मयंदु ज्ञानधर्ममुन्नदनुटकु प्रमाणमेमि? अन्नचो—‘यः सर्वज्ञः सर्ववित्' इत्यादुलु. ई वाक्यमुचे पर मात्मकु ‘ज्ञातृत्वम'नु धर्ममु कलदनि तॆलियुचुन्नदि. अट्ले - 'परास्यशक्तिः' इत्यादि श्वेताश्वतर वाक्यमुकूड ज्ञानमु परमात्म धर्ममनि तॆलियजेयुचुन्नदि. (चू. पु. 72) अट्ले 'विज्ञातारमरे 'केन विजानीयात्' (अरे \= ओयी, विज्ञातारम् \= अन्निटिनि तॆलिसिकॊनु 'वानिनि, केस — ए प्रमाणमुचे, विजानीयात् - तॆलिसिकॊनवलयुनु ) अनु वाक्यमुकूड परमात्मकु 'विज्ञातृत्वमु' (तॆलिसिकॊनुवाडै युंडुट) अनु धर्ममु कलदनि बोधिंचुचुन्नदि.
+
+ई विधमुग 'सत्यंज्ञानमनन्त ंब्रह्म' अनु वाक्यमुनगल सत्यज्ञानादिशब्दमुलु सत्यज्ञानादिधर्मविशिष्टुडगु परमात्मनु बोधिंचु चुन्नवि. इट्ले तत्-त्वम् पदमुलुकूड स्वार्थमैन सर्वज्ञत्व-जगत् कारणत्वादि विशिष्टमगु ब्रह्ममुनु, जीवादि प्रकार विशिष्ट ब्रह्ममुनु बोधिंचुचुन्न वै, स्वार्थमुनु विडचुटलेदनिये चॆप्पवलयुनु. अट्लु काक स्वार्थमुनु विडचि केवल निर्विशेषवस्तु स्वरूपमुने बोधिंचुचुन्न वनि यंगीकरिंचिनचो - स्वार्थपरित्यागरूपमगु दोषमु वसक्त मगु ननि भगवद्रामानुज ग्रंथ तात्पर्यमु.
+
+124
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -683,6 +913,13 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+II तत्त्वमसि यनुचोटुन लक्षण लेदनुट || मू॥ "ननु ऐक्यतात्पर्य निश्चयात्, नलक्षणा दोषः, "सो
+
+यं देवदत्त ः" इतिवत् | यथा 'सोडियम्' इत्यत, 'स' इति शब्दान, देशान्ति रकालान्त रसंबंधि पुरुषः प्रती यते, 'अयम्' इतिच सन्निहितदेश वर्तमानकालसं - बंधी, तयोस्सामानाधिकरण्येन ऐक्यं प्रतीयते! तत्र एकस्ययुगपत् विरुद्ध देशकालसंबंधितया प्रतीतिः न- घटत इति, द्वयोरपि पदयोः स्वरूपमातो पस्थापन परत्वं स्वरूपस्यचैक्यं प्रतिपाद्यते " इतिचेत् -
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत् त्वम् इति द्वयोर् अपि पदयोः स्वार्थप्रहाणेन निर्विशेषवस्तुस्वरूपोपस्थापनपरत्वे मुख्यार्थपरित्यागश् च ।
@@ -714,6 +951,18 @@ title = "०२ शोधक-वाक्यानि"
 "सोऽयं देवदत्तः" यह वाक्य दृष्टान्त 
 माना जा सकता है ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नै त देवम्.
+'सोऒयं. देवदत्त'' इत्यतापि लक्षणागंधो नविद्यते, विरोधाभावात्. एकस्यभूतवर्त मानक्रियाद्वयसंबंधो नविरुद्धः. देशान्त रस्थितिः भूताः सन्निहित देशस्थितिःवर्तते; अतः भूतवर्त मान- स्क्रीयाद्वयसंबंधितया ऐक्यप्रतिपादनमविरुद्धम्| देशद्वयविरोधश्च कालभेदेन परिहृतः लक्षणायामपि। नद्वयोरपि पदयोः लक्षणाश्रयणम्; एकेशैवलषीतेन विरोध परिहारात्, लक्षणा भाव एव उक्तः देशान्तर
+1 संबंधितया भूतस्यैव अन्यदेश संबंधितया वर्त - मानत्वा विरोधात्.
+
+एवमता 2 पि जगत् कारण भूतस्यैव ब्रह्मणः जीवान र्यामितया जीवात्मत्वमविरुद्धमिति प्रतिपादितम्. यथाभूतयो रेवहि द्वयोः ऐक्यं सामानाधिकर- ण्येन प्रतीयतेँ तत्परित्यागेन स्वरूपमातैक्यं न सामानाधिकरण्यस्यार्थ॥ "भिन्न प्रवृत्ति निमित्तानां शब्दा नाम् एकस्मिन्नरे वृत्ति ः सामानाधिकरण्यम्" इति हि तद्विदः| तथाभूतयोरेव ऐक्यमुपपादितमस्माभिः.
+वेदार्थ संग्रहमु
+125
+अनुवादमु:- "मरि, तत्-त्वम् अनु रॆंडु पदमुलकुनु ऒकेयर्धमुन तात्पर्यमुन्नदनि (लक्षणद्वारा) निर्णयिंचुटवलन 'लक्षण' दोषमु कादुकदाः 'सोयं देवदत्तः' 'वाडे यी देव दत्तुडु' अनुचोटुनगूड- इट्ले कदा! ऎट्लुग- 'वाडे-वीडु' अनुचोटुन गल 'वाडु' (सः) अनु तच्चब्दमुचेत-वेरॊक देशमु, वेरॊककालमुतो संबंधमुगल व्यक्ति तॆलियबडुचुन्नाडु. 'वीडु' (अयम्) अनु शब्द मुचे दग्गरगानुन्न प्रदेशमुनकु, वर्तमान जरुगुचुन्न) कालमु नकु संबंधिंचिन व्यक्ति तॆलियबडुचुन्नाडु. 'वानिकि' 'वीनिकि' (सः _वाडु_आयम्-वीडु अनि एकविभक्त्यंच शब्दमुलचे सामानाधि करण्यमुनुबट्टि ऐक्यमु (इद्दरू ऒक्कटे अनुनदि) तॆलियुचुन्नदि. ऒके व्यक्तिकि, ऒक्कमारुग, भिन्न देशकालमुलतो संबंधमु कुदरदु कनुक आ रॆंडु पदमुलकु (आयायि. देशकालमुल विडचि) केवल स्वरूपमात्रबोधकत्वमु, आ स्वरूपमुनकु ऐक्यमु, तॆलियजेय बडुचुन्नदि.”——अनियन्नचो निदि यिट्लुकादु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -750,6 +999,19 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+‘सोऒयं देवदत्त ः' (वाडेयी देवदत्तुडु) अनुचोटु नगूड
+यी लक्षण_लेशमात्रमैननुलेदु. अक्कड नारॆंडु शब्दमुल यर्थमुलकु ऎट्टि विरोधमुलेदुकदा! ऒके वस्तुवुनकु भूत-वर्त मान कालमुलकु: चॆंदिन क्रियलतो संबंधमुंडुट विरुद्धमुकादु. एलन वेरॊक प्रदेशमुननुंडुट भूतकालमुनकु चॆंदिनदि. दग्गरगानुंडुट वर्त मानकालमुनकु चॆंदिनदि. अंदुवलन भूत-वर्तमानकालमु लकु संबंधिंचिन क्रियलतोकूडिनवाटिकि ऐक्यमुचॆप्पुट विरुद्धमॆंत मात्रमुकादु. ई रॆंडु प्रदेशमुलकुगल वैरुद्ध्यमु कालभेदमुचे परिहरिंपबडिनदिकदा! ऒकवेळ, लक्षणाशक्ति नाश्रयिंचिननु, रॆंडु पदमुलकु लक्षण चॆप्परादु. ऒक शब्दमुनकु “लक्षण” चॆप्पिनंतने विरोधमु तीरुनुकदा!
+
+वास्तवमुनकु लक्षणलेदनिये चॆप्पबडिनदि. वेरॊक देशमुतो
+126
+
+वा
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>मूलम्</summary>
 
 यथा सो ऽयम् इत्य्-अत्र स इति शब्देन देशान्तरकालान्तरसंबन्धी पुरुषः प्रतीयत अयम् इति च संनिहितदेशवर्तमानकालसंबन्धी, तयोः सामानाधिकरण्येनैक्यं प्रतीयते । 
@@ -781,6 +1043,38 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+from the fact that knowledge is a pro- perty and not a substance, and from the fact that it cannot be logically established that a mere property is a substance. Hence follows that words like truth, knowledge and the like declare that Brahman is differentiated by, for instance, knowledge in the proper sense of the word.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+"By 3 what means It does not mean that (without the attribute "How is this learnt?' [[2]] [[1]] can one know the knower?". Since knowledge is * Brahma Sutras: 2-3-29, + Brahma Sutras: 2-3-30. 1 Mundaka Upanishad: 1-1-9. 2 Svetasvatara Upanishad: 6-8. $ Brihadaranyaka Upanishad: 4-4-14. [[59]] only an attribute, it cannot be proved to be also a thing. Therefore the words truth, knowledge and infiniteness denote only Brahman who is qualified by attributes like knowledge signified by these words. Note:-Prajna (or Brahman) is called ananda or bliss because bliss is an essential attribute of His, The meaning of Samanadhikaranyam or co-ordination as in Tat Tvam Asi (That Thou Art.) Nota-So far Ramanuja has been arguing that the Srutis give plenty of evidence for a Brahman with attributes, a Brahman that knows and not a Brahman without any attributes, a Brahman that is mere consciousness which is conscious of nothing.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Further, knowledge is only an attribute and an attribute merely by itself cannot constitute an entity. Therefore, the terms like, ‘Real, Knowledge’ denote Brahman as characterized by the attributes they connote. 16
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+संबंधमु भूतकालिकमुकागा, अन्यदेश-संबंधमु वर्तमानकालि कमुकनुक विरोधमुलेदुकदा! अट्ले 'तत्त्वमसि' अनुचोटुनकूड (लक्षण अक्करलेदु) जगत्कारणमैन परब्रह्ममे, जीवुल कंतर्यामिकनुक, जीवुलकु आत्मयैयुंडुट - विरुद्दमुकादनि प्रतिपादिंचि युंटिमि. (कनुक) उन्न वाटिकियुन्नट्ले (कॊंत यर्थमुनु विडचुट कॊंत परि ग्रहिंचुट अनुनदि लेक - यथातथमुगने रॆंडु शब्दमुलकु (तत्- त्वम् अनुवाटिकि) सामानाधिकरण्यमुनुबट्टि ऐक्यमु तॆलियुचुन्नदि. ई यर्थमुनु विडचि, स्वरूपमंदु मात्रमे ऐक्यमु - सामानाधि करण्यमुचे सिद्धिंचुनर्थमुकादु. सामानाधिकरण्यमु अनगा भिन्नमु लैन प्रवृत्ति निमित्त मुलु (व्यवहार कारणमुलु) कल शब्दमुलकु ऒके यर्थमुन बोधकत्वमुंडुटये. अट्टि शब्दमुलके स्वार्थमुनु त्यजिं पनि शब्दमुलके) ऐक्यमु माचे कुदर्पबडिनदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- ई ग्रंथमुचे भगवद्रामानुजुलु ‘तत्त्वमसि' अनुचोट अद्वैतुलंगीकरिंचिन 'लक्षण' अक्करलेदनि निराकरिंचु चुन्नारु. 'सोयं देवदत्तः' 'वाडे यी देवदत्तुडु' अनुनदि "तत्त्वमसि' अनु वेदान वाक्यमुनकु दृष्टान्तमुगा लक्षणयॊक्क आवश्यकतनु निरूपिंचुटकै निर्देशिंपबडिनदि. 'सोडियं देवदत्त' 'वाडे यी देवदत्तुडु' अनुचोटुन अर्थमुलकुगल वैरुध्यमुनु कुदुर्चुटकै कॊंत यंशमुनु विडचि कॊंत परिग्रहिंचि लक्षण यंगीकरिंचिनट्ले -‘त त्त्वमसि' अनुचोटुन कूड लक्षणनु अंगीकरिंप वलयुननि पूर्वपक्षमु. 'सोयं देवदत्त ः' अनुचोटुन अर्थमुल कॆंत मात्रमु वै रुध्यमु लेनंदुन लक्षण अक्करलेनट्ले, 'तत्त्व- मसि' अनुचोटुन कूड ठत्-त्वम् पदमुलचे बोधिंपबडिन यर्थमु लकु वैरुध्यमुलेदुकनुक लक्षण अक्करलेदनि भगवद्रामानुज समाधानग्रंथ तात्पर्यमु.
+
+ई प्रघट्टकमुनकिदि यभिप्रायमु.
+वेदार्थ संग्रहमु
+127
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्रैकस्य युगपद्विरुद्धदेशकालसंबन्धितया प्रतीतिर् न घटत इति द्वयोर् पदयोः स्वरूपमात्रोपस्थापनपरत्वं स्वरूपस्य चैक्यं प्रतिपद्यत इति चेन् नैतद् एवम् । 
@@ -804,6 +1098,22 @@ title = "०२ शोधक-वाक्यानि"
 परन्तु वहाँ कोई विरोध उपस्थित होता नहीं ।  
 ऐसी स्थिति में वहाँ लक्षणा मानने की आवश्यकता ही नहीं ।  
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+भगवत्पादमतमुननुसरिंचि 'तत्वमसि'यनु वेदान वाक्य मुनगल सामानाधिकरण्यमुनु कुदुर्चुटकै लक्षण - नंगीकरिंचुट अवसरमनि चॆप्पबडिनदि. दीनिकि दृष्टानमुगा 'सोडियं देवदत्तः' अनु लौकिकवाक्यमु चूपबडिनदि. वेदान सारमुन सदानंदुडिट्लि समन्वयरीतिनि विशदपरचियुन्नाडु.
+
+‘तस्माद्यथा सोऒयं देवदत्तः इतिवाक्यं-तदर्णोवा, तत्वालै तत्कालविशिष्टदेवदत्त लक्षणस्यवाक्यार्थस्य अंशे विरोधात्, विरुद्ध तत्कालै तत्काल विशिष्टांशं परित्यज्य, अविरुद्धं देवदत्तांशमात्रं लक्षयति, तथा तत्त्वमसीति वाक्यं, तदरोवा, परोक्षत्वापरोक्षत्वादि विशिष्ट चैत न्यैकत्वलक्षणस्य वाक्यार्थस्य अंशे विरोधात्, विरुद्धपरोक्ष- त्वापरोक्षत्वविशिष्टांशं परित्यज्य, अविरुद्धमखंडचै तन्यमात्रं लक्ष यति.” “सोऒयं देवदत्तः'-वाडे यी देवदत्तुडु अनि लोकमुन व्यवहरिंचुटकलदु. इच्चट 'वाडु' अनु पदमुचे पूर्वमॆप्पुडो ऎक्कडो चूडबडिन देवदत्तुडु चॆप्पबडुचुन्नाडु.
+'ई' अनु शब्द मुचे ई देशमुन, ई कालमुन ऎदुट कनुपिंचुचुन्न देवदत्तुडु चॆप्पबडुचुन्नाडु. देशकाल भेदमुलु गल ऒके देवदत्तुडु ई रॆंडु शब्दमुलचे (वाडे-ई अनुवाटिचे चॆप्पबडुचुन्नाडु. “वाडे-यी" अनु रॆंडु शब्दमुलुनु ऒके विभक्तिचे समानाधिकरणमुग निर्देशिंपबडु टचे ई देवदत्तु लिरुवुरु ऒक्कडेननु अर्थमु स्फुरिंचुचुन्नदि. कानि देशकालभेदमु स्पष्टमुगनुंडुटचे वीरिरुवुरु ऒक्कडगुट कुदरदु कदा! कनुक आयायि देवदत्तुलकु विशेषणमुलुगानुन्न तत्तद्देश कालादुलनु विडचिपॆट्टि रॆंडु शब्दमुलु अक्षणाशक्ति द्वारा 'केवल देवदत्तु डनु नर्थमुनु मात्रमे बोधिंचुटचे बाध निवारिंपबडिनट्लैनदि. ई विधमुग शब्दमुनकुगल कॊंत यर्थमुनु विडचि कॊंत यर्थमुनु मात्रमे लक्षणद्वारा परिग्रहिंचुटचे ई लक्षण- भागलक्षण-लेक जहद जहल्लक्षण अनि व्यवहरिंपबडुचुन्नदि. ई प्रक्रियने “तत्त्वमसि"
+128
+वेदार्थ संग्रहः
+
+अनु वेदान्त वाक्यमुनकूड अन्वयिंचि भागलक्षण संगीकरिंचि नप्पुडु-तत्-अनु पदमुचे सहजमुगा बोधिंपबडवलसिन सर्व ज्ञ त्व-परोक्षत्वादि विशिष्टब्रह्ममु अनु नर्थमुननु; त्वं पदमुचे बोधिंपबडवलसिन किंचिज्ञत्व-अपरोक्षत्वादि विशिष्टब्रह्ममनु अर्थमु ननु-विशेषणांशमुलनु (परोक्षत्वमु - अपरोक्षत्वमु मुन्नगु अंश मुलनु) विडचि, केवल "ब्रह्मम”नु नर्थमुमात्रमे भागलक्षण नाश्र यिंचि चॆप्पवलसियुन्नदि. अट्लुकानिचो-तत्-त्वं पदार्थमुल सामानाधिकरण्यमुवलन स्फुरिंचुचुन्न ऐक्यमु कुदरकपोवलसि वच्चुनु.' अनि पै वाक्यमुल तात्पर्यमु. इक्कड नी क्रिंदि विष यमु गमनिंपदगियुन्नदि. .“तत्त्वमसि" यनुचोटुन लक्षण नंगी करिंपवलयुननि भगवत्पादुलु स्वयमुग सूत्रभाष्यादुललो नॆच्चटनैन चॆप्पिरा? लेक तदनुयायुले यिट्लंगीकरिंचिरा? अनि विवेचिंचिनप्पुडु ई क्रिंदि विषयमु तॆलियुचुन्नदि.
+
+सूत्रभाष्यमुनगानि, छांदोग्यसद्विद्यावकरण भाष्यमुन गानि भगवत्पादुलु लक्षणानंगमुनु चेसिनट्लु कन्पट्टदु. “तत्त्व मसि" अनु वाक्यमुलोनि तत्त्वं पदमुल यर्थमुनु निर्णयिंचुचु भगवत्पादुलु आवृत्त्यधिकरणमुलोनि "लिंगाच्च" (ब. सू. 4-1-2) अनु सूत्रभाष्यमुन नी क्रिंदि विधमुगा पेर्कॊनिरि. “अपिच तत्त्व मसीत्ये तद्वाक्यं त्वंपदार्थस्य तत्पदार्थभावमाचष्टे। तत्पदेनच प्रकृतं 'सद्ब्रह्म ईक्षितृ, जगतो जन्मादिकारणम्, अभिधीयते। "सत्यं ज्ञानमनन्तं ब्रह्म"........ इत्यादि शास्त्र प्रसिद्धम् ।........ एष व्यावृत्त सर्वसंसारधर्मकः अनुभवात्मकः ब्रह्म संज्ञकः तत्पदार्था, वेदान्ताभियुक्तानां प्रसिद्धः। तथा त्वंपदार्थोपि प्रत्य गात्मा, शोता, देहादारभ्य प्रत्यगात्मतया संभाव्यमानः चैतन्य पर्यन्त त्वेन अवधारितः!” (मरियु 'तत्त्वमसि' अनुनीवाक्यमु 'त्वं' शब्दबोध्यमगुनर्थमुनकु 'तत्' शब्दबोध्यमगु नर्थमुतो तादात्म
+वेदार्थ संग्रहमु
+129
 </details>
 
 <details><summary>मूलम्</summary>
@@ -833,6 +1143,13 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मुनु बोधिंचुचुन्नदि. 'तत्' पदमुचे प्रस्तुतमै सच्छब्दमुचे बोधिंपबडुनट्टिदियु, जगत्तु यॊक्क जन्मादुलकु कारणमैनट्टिदियु, द्रष्टृत्वमुकलदियुनगु ब्रह्ममु चॆप्पबडुचुन्नदि. सांसारिक धर्ममुल व्यावृत्ति (निषेधमु) कलदियु, अनुभव स्वभावमु नैन तत्पदार्थमगु ब्रह्ममु, वेदान्त वाक्यमुल लॆप्पगनॆरिगिनवारिकि प्रसिद्धमे. अट्ले त्वंपदमुनकर्थमै श्रोतयु, देहमु मॊदलु चैतन्य पर्यंतमु प्रत्यगात्मगा भाविंपबडु जीवात्मयु तॆलिय बडिनाडु.) ई वाक्यमुललो 'अभिधीयते” “चॆप्पबडुचुन्नदि” इत्या दिग वाच्यनृत्ति (अभिध) चेतने तत्त्वम् पदमुलायायि अर्थमुल बोधिंचुचुन्न वनिये अवगतमगुचुन्नदि. कानि “भाष्यरत्नप्रभा” “न्यायनिर्णय”कारुलुमात्रमु “तत्त्वं पदलक्ष्यार्थस्य दुर्बोध त्वात्” (त त्त्वं पदमुल लक्ष्यार्थमु तॆलियरानिदगुटवलन) अनियु; “तत्पदार्थंवाच्यं लक्ष्यंच सप्रमाणमुक्त्वा त्वं पदार्थमपि विभज्य दर्शयति” (“तत्”पदार्थमैन वाच्यमुनु, लक्ष्यमुनु सप्रमाणमुगा पेर्कॊनि “त्वं” पदार्थमुनुगूड विभजिंचि चूपुचुन्नाडु) अनियु; लक्षणाशक्तिनि गुरिंचि प्रस्ताविंचिनारु. भगवत्पादुल छांदोग्य सद्विद्या प्रकरण भाष्यमुनगूड लक्षणा प्रस्तावन कन्पट्टदु. कानि भगवत्पादुलु स्वविरचितमैन “विवेकचूडामणि”यनु श्लोकात्मक ग्रंथमुन “तत्त्वमसि" यनु. महावाक्यमुन “जहदजहल्ल क्षण" कलदनि ई क्रिंदिश्लोकमुललो पेर्कॊनिनारु. इदिये भागलक्षण,
+
+"ततस्तु तौ लक्षणयासुलक्ष्या तयोरखंडैकरसत्व सिद्धये!
+</details>
+
 <details><summary>मूलम्</summary>
 
 एकस्य भूतवर्तमानक्रियाद्वयसंबंधो न विरुद्धः ।  
@@ -858,6 +1175,17 @@ title = "०२ शोधक-वाक्यानि"
 तथापि विभिन्नकाल में  
 दोनों देशों से सम्बन्ध हो सकता है । 
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नालं जहत्यान तथा जहत्या किंतू भयार्थात्मिक यैन भाव्यम् |
+
+9
+130
+वेदार्थ संग्रहः
+
+“कनुक परब्रह्ममु-जीवात्म अनु रॆंडर्थमुलुनु "लक्षण" यनु शक्ति द्वारमुनने लॆस्सग लक्षिंपदगियुन्नवि. ई रॆंडिटिकि सर्वात्मना तादात्म्यमु सिद्धिंपवलॆनन्न जहल्लक्षण चेगानि, अजह ल्लक्षणचेकानि कुदरदु. कनुक उभयात्मकमैन जहदजहल्लक्षणवेतने तॆलियदगियुंडुनु.”
 </details>
 
 <details><summary>मूलम्</summary>
@@ -905,6 +1233,27 @@ title = "०२ शोधक-वाक्यानि"
 इस प्रकार मुख्यार्थ संगत हो जाता है ।  
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+When we disregard the proper sense of the two words tat and team and we make them out to be proof that the proper form of an entity is non-differentiated, we sacrifice their primary meanings. [^199_132]
+[^199_132]: 132. This paragraph seems to be directed against $.'s interpretation ad TaittUp. 1; for a detailed discussion; see Intr. chapter IV.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+The opposition betwen the past and the present is removed by the difference in the time.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+“सदेवदत्तो ऒयमितीह पैकता विरुद्ध धर्मांशमपास्य कथ्यते। तथातथा तत्त्वमसीतिवाक्ये विरुद्ध धर्मावुभयत्र हित्वाः संलक्ष्य चिन्मात्रतया चिदात्मनोः अखंडभावः परिचीयते बुधै ः | एवं महावाक्य शतेन कथ्यते
+ब्रह्मात्मनो रैक्य मखंडभावः!!”
+
+“सःदेवदत्त ः अयम्” (आ देवदत्तुडितडे अनुचोट विरुद्धमु
+</details>
+
 <details><summary>मूलम्</summary>
 
 अतो भूतवर्तमानक्रियाद्वयसंबन्धितयैक्यप्रतिपादनम् अविरुद्धम् ।  
@@ -935,6 +1284,33 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 25. But when it is a positively established fact that two different words bear upon one identical object, then it is sound to assume lakṣaṇā, as for example in the sentence so 'yam Devadattaḥ. In so'yam the word sa refers to a person in connection with a different place and a different time, while the word ayam refers to a person connected with a near-by place or the present time. The co-ordination of both words denotes identity. But it is impossible to refer to one and the same person as if he were simultaneously connected with incompatible places or durations. So we contend that the two words are only meant to establish mere proper form and that this proper form is one in itself. This is not true. [^199_133] In the given illustration so'yam Devadattaḥ there is not even a semblance of lakṣaṇā because there is no contradiction[[P200]] at all.
+[^199_133]: 133. Same argument in SBh. 1, 1, 1, p. 21; for a detailed discussion see Intr. IV. -R. denies the applicability of the drstanta so 'yam Devadattaḥ which, acc. to the advaitin (following the Naiyayikas), is an identity judgment and predicates no attribute to the subject. The Devadatta of 'here and now' cannot be wholly identical with the Devadatta of "then and there" because then and there he had other attributes than here and now. So the identification: this particular D. = that particular D. is contradictory. Here we have to drop from the word "this" (ayam) the notion of proximateness, from "that" (sa) that of remoteness and retain their simple demonstrative value.-R.'s interpretation can be summarized: "this D. was that D.", so that all differences between "this" and "that" (here and now / there and then) are accounted for by the difference in time.. In ŚBh. 1, 1, 1, p. 110 R. resumes this question: tattvamasyadivakyeṣu sāmānādhi- karanyam na nirvisesavastvaikyaparam etc. so 'yam devadatta ity atrapi na lakṣana/ .. desabhedavirodhaś ca kalabhedena parihṛtah/
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Even if indirect signification is admitted to exist, the opposition is removed by the indirect signification being taken of one only (of the two words).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+(Reply): This account of the situation is wrong. There is not even the slightest recourse to secondary meaning in the case of the proposition, ‘This is he, that Devadatta’. This is due to the fact that there is no contradiction in the primary meaning.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई देशमु- ई काल
+लैन आदेशमु...आकालमुलतो कूडियुंडुट, मुलतो कूडियुंडुट अनु अंशमुलविडचि अविरुद्धमैन अंशमे ऎट्लु चॆप्पबडुचुन्नदो, अट्ले “तत्त्वमसि" अनुचोट विरुद्ध धर्ममुल रॆंडुचोटुल (तत्-त्वम् अनुचोटुल) विडचि सद्रूपमगु ब्रह्ममु -जीवात्म अनु रॆंडिटिनि केवलचिन्मात्रमुग लक्षणचे प्रतिपादिंचि विद्वांसुलु ऐक्यमुने तॆलिसिकॊनुचुन्नारु. इट्ले वंदलादि महा वाक्यमुलंदु ब्रह्ममु-जीवात्म अनु रॆंडिटिकिनि अखंडमगु नैक्य भावमे तॆलियनगुनु.” अनि.
+
+ई लक्षणा प्रक्रियने सुरेश्वराचार्युलु “नैष्कर्म्यसिद्धि”लोनु, विद्यारण्युलु "वेदान्त पंचदशि”लोनु निरूपिंचियुन्नारु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 लक्षणायाम् अपि न द्वयोर् अपि पदयोर् लक्षणासमाश्रयणम् -  
@@ -958,6 +1334,33 @@ title = "०२ शोधक-वाक्यानि"
 वर्तमानकाल में सन्निहित-देश से सम्बन्ध रखने में  
 कोई विरोध उपस्थित नहीं होता ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+It is not at all contradictory that one and the same person is involved in two different actions, one past and one present: in the past he was in a remote place, at present he is in a near-by place. So the declaration of the identity of a person involved in two actions, past and present, contains no contradiction, for the contradiction in his presence in two different places is solved by the difference in time. Even if we assume lakṣana, we can never apply it to both terms of a judgment, for a contradiction in terms is already solved by one term with lakṣaṇā. Here, as we have said there is no lakṣand at all, for there is no contradiction when a person who in the past was connected with one place is at present connected with another place.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+But, we maintain that there is no indirect signification at all (in it), since what was connected with one place in the past may, without any contradiction, be connected with a different place at present.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The same individual can, without any contradiction, be associated with actions in the past and the present. Presence at a different place is an event of the past. Presence in the immediate vicinity is an event of the present. Therefore there is no contradiction involved in positing the identity of the individual associated with activities of the past and present. The association with two different locations in space is free from contradiction on account of the difference in the time of such association. Even if the secondary meaning is adopted, both the terms should not be understood in that implied manner, because adoption of secondary meaning for one of the terms would resolve the contradiction. And we have urged that there is no secondary meaning whatever in the instance under discussion. The absence of the secondary meaning follows from the fact that no contradiction is involved in the association of an entity with a different point in space at a past instant and its association with another point at the present instant.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+भगवद्रामानुजुली लक्षणावादमु नंगीकरिंप रै रि. ' शब्दमुलकु
+
+
+वेदार्थ संग्रहमु
+131
 </details>
 
 <details><summary>मूलम्</summary>
@@ -998,6 +1401,35 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+§ 26. Similarly in our passage it is declared that there is nothing contradictory in that the Supreme Brahman, who is the cause of the world, is also the soul of the individual soul inasmuch as he is its inner Ruler.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+In the same manner, here also, it has been pointed out that there is no contradiction (or inconsistency) in the Supreme Brahman, who is the cause of the world, being also the soul of the Jiva or the individual self as his inner ruler.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Thus even here, in the case of the aphorism, ‘That thou art’, Brahman the cause of the universe, being the self of the jiva, as its inner ruler, involves no contradiction whatever.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+गल यर्थमु साधारणमुगने कुदुरुचुंडगा लक्षणयक्करलेदनि वारि तात्पर्यमु. आक्षणनु कुदुर्चुटकै भगवत्पादुलु, तदनुयायुलु चूपिन —“सोडियं देवदत्त ः" (अतडे यी देवदत्तुडु) अनुचोट कूड लक्षणकॆंतमात्रमु अवकाशमु लेदनियु, तत्साम्यमुचे “तत्त्वमसि" अनुचोटकूड लक्षण लेशमात्रमैनलेदनियु 'पेर्कॊनिनारु. तत्-पदमुचे बोधिंपबडिन जगत्कारणत्वादि विशिष्टब्रह्ममु, त्वं- पदमुचे बोधिंपबडिन यंतर्यामित्व - सशरीर जीवप्रकार त्वादि धर्म मुलतो कूडिन ब्रह्ममु ऒक्कटेननि सहजमगु शब्दश क्ति चेतने (अभिध) चेतने तॆलियुचुंडगा, लक्षणाशक्ति अक्करलेदनि वारियभिप्रायमु. शब्दमुचे तॊलुत बोधिंपबडिन यर्थमुलकु वैरुद्ध्यमु कलिगिनप्पुडु कदा लक्षणावश्यकतः वैरुद्ध्यमु लेनप्पुडु, तत्-त्वम् पदमुलचे बोधिंपबडिन वाच्यार्थमुलु (मुख्यार्थमुलु) कुदुरुचुन्नप्पुडु लक्षणनेल यंगीकरिंपवलॆनु? अट्लंगीकरिंचुट दोषमेयगुननि तात्प. र्यमु.
+
+मरियु ऒकवेळ लक्षण संगीकरिंपवलसिवच्चिनचो ऒक्क पदमु नके लक्षणनंगीकरिंचि वैरुद्ध्यमु परिहरिंप वीलगुचुंडगा रॆंडु पदमुलकु (तत्-त्वम् अनु रॆंडिंटिकि) 'लक्षण नाश्रयिंचुट व्यर्थमे यगुनु. सोऒयं देवदत्त ः (वाडे यी देवदत्तुडु) अनुचोट वास्त नमुनकॆट्टि वैरुद्ध्यमु लेदु. - ऎदुरुगा देवदत्तु डगुपिंचि नप्पुडु, ' वीडॆव्वडनु शंकनु वारिंचुटकै, पूर्वमु वेरॊक प्रदेश मुन नगुपिंचिनवाडे इप्पुडु - इक्कड नुन्नाडनि पूर्वस्मरणमु द्वारा आ देवदत्तुडु-वीडु ऒक्कडेननि प्रत्यभिज्ञ (गुर्तिंपु) कलुग जेयबडुचुन्नदि. ऒक्कडे रॆंडु प्रदेशमुलंदॆट्लुंडुनन्न चो-काल भेदमुचेननि समाधानमु, ऒके व्यक्ति कालभेदमुचे भिन्न प्रदेशमु लंदुंडुटयु, वर्तमानकालमुन चूचिनप्पुडु पूर्वमु वेरॊक तावुन चूचिनवाडे वीडनि गुर्तिंचुटयु सहजमेकदा! कनुक इच्चट
+132
+वेदार्थ संग्रहः
+
+लक्षणकिसुमंतयैननु तावुलेदु. इट्ले - 'तत्त्वमसि' अनुचोटकूडननि पर्यवसितार्थमु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवम् अत्रापि जगत्कारणभूतस्यैव परस्य ब्रह्मणो जीवान्तर्यामितया जीवात्मत्वम् अविरुद्धम् इति प्रतिपादितम् । 
@@ -1023,6 +1455,32 @@ title = "०२ शोधक-वाक्यानि"
 पदार्थस्वरूपमात्र का ऐक्य अभेद  
 वाक्य से कहा नहीं जा सकता । 
 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+By grammatical co-ordination is understood only the identity of two things with their respective attributes as they are, and not bare identity which is arrived at by ignoring them (viz. the attributes).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+It is Such unification of the import of terms in their natural significance that is brought out in co-ordinate predication (samanadhikaranya).
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+मरियु ई संदर्भमुन सामानाधिकरण्यस्वरूपमुनु निष्क र्षिंचुचु-ए शब्दमुलचे ने यर्थमुलु सहजमगु आभिधाशक्ति चे बोधिंप बडिनवो, आ यर्थमुलकु यथातथमुगने ऐक्यमु सामानाधिकरण्य मुचे स्फुरिंचुनुकानि, कॊंत यर्थमुनु विडुवगा मिगिलिन स्वरूप मुनकु मात्रमे ऐक्यमु सामानाधिकरण्यमुचे सिद्दिंचुनर्थमनियन रादनि पेर्कॊनिनारु. इदि दीनि तात्पर्यमु.
+
+भिन्नमुलैन प्रवृत्ति निमित्तमुलु (व्यवहार कारणमुलु) कल शब्दमुलु एकार्थमुनु बोधिंचुट सामानाधिकरण्यमनि चॆप्पबडि नदि. 'नल्ल निगोपु' अनुचोट 'नल्लनि ' अनु शब्दमु नल्लदनमनु गुण मुनु, गो शब्दमु गोत्वजातिनि प्रवृत्तिनिमित्तमुलुगा जेसिकॊनि ऒके यावुनु बोधिंचुचुन्नवि. इच्चट ए यर्थमुविडुवबडलेदु. मरियु ए विशेषणमुलवलन रॆंडु शब्दमुलकु प्रवृत्ति निमित्त भेदमेर्पडु चुन्नदो आ विशेषणमुलनु परित्यजिंचुट कुदरदुकदा! तत्-त्वम् अनु पदमुलु वेरु वेरु विशेषणमुलुकल ऒके ब्रह्ममुनु बोधिंचु चुन्नवि. ई भिन्न विशेषणमुलबट्टिये वीटिकि सामानाधिकरण्यमनु लक्षणमु अन्वयिंचुचुन्नदि. अट्लुकाक विशेषणांशमुल विडचिनचो प्र्रवृत्ति निमित्त भेदमुलेदु कनुक ई रॆंडु पदमुलु पर्यायमुलै सहायोगयोग्यतनु कोलुपोवुनु. कनुक भिन्न विशेषण विशिष्टमगु ऒकेयर्थमु भिन्न शब्दमुलचे बोधिंपबडिनप्पुडे आ रॆंडर्थमुलकु ऐक्यमु सामानाधिकरण्यमुनकर्थमुगा पर्यवसिंचुननि तात्पर्यमु. कनुक ए यर्थमुलनु विडुवकये सामानाधिकरण्यमु कुदर्पबड
+ति
+
+वलयुनु.
+
+कावुन जहदजहल्लक्षण यंगीकरिंचिनप्पुडु कॊंत यर्थमु
+वेदार्थ संग्रहमु
+133
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1081,6 +1539,31 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Just as the identity of two beings is conceived with the aid of sāmānādhi- karanya (when we leave out those 'beings' there is identity of mere proper form, but that is not the meaning of sāmānādhikaranya; for, according to the experts, sāmānādhikaranya is the application to one object of several words in different functions) we have accordingly declared that both beings are identical.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Those who know the meaning of grammatical co-ordination declare that it exists, when words expressive of different meanings apply to the same object. It is this kind of identity that is proved by us. [[61]] Note:-When we say "the Emperor Asoka", there is grammatical coordination or apposition between the words 'Emperor' and * Asoka".
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The reference to the identity of the pure substratum, through the rejection of the natural significance of the co-ordinate terms, is not the meaning of co-ordinate predication.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विडुवबडुचुन्नदिकनुक, तत्-त्वं पदमुलकु वास्त वमगु सामानाधि करण्यमु कुदुरुटलेदनि यभिप्रायमु.
+
+मू॥ उपक्रम विरोध्युपसंहारवाक्य तात्पर्य निश्चयश्च न घटते। उपक्त्रमे हि "तदैक्षतबहुस्यां प्रजायेय" इत्यादिना सत्यसंकल्पत्वं जगदेक कारणत्वमप्युक्तम्, तद्विरोधिच अविद्याश्रयत्वादि ब्रह्मण||
+</details>
+
 <details><summary>मूलम्</summary>
 
 तत्परित्यागेन स्वरूपमात्रैक्यं न सामानाधिकरण्यार्थः भिन्नप्रवृत्तिनिमित्तानां शब्दानाम् एकस्मिन्न् अर्थे वृत्तिः सामानाधिकरण्यम् इति हि तद्विदः । 
@@ -1123,6 +1606,30 @@ title = "०२ शोधक-वाक्यानि"
 वैयाकरणों के द्वारा वर्णित लक्षण भी नहीं घटता है ।  
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+The two words have different meanings, "the one who was an Emperor" and the one whose name was Asoka.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The experts on such matters define it thus: ‘The signification of an identical entity by several terms which are applied to that entity on different grounds is co-ordinate predication’.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- उपक्रममुन (प्रघट्टकारंभमुन) ने यर्थमु चॆप्पबडिनदो दानिकि विरुद्धमुगा उपसंहारवाक्यमु (चिट्ट चिवरि वाक्यमु) यॊक्क अर्थमुनु निर्णयिंचुट कुदरदु. उपक्रम मुन (छांदोग्य सद्विद्याप्रकरणारंभमुन) 'तदैक्षत बहुस्यां प्रजायेय' (अनेक विधमुलुगा पुट्टुदुनु गाकयनि सच्छब्दवाच्य मगु परब्रह्ममु संकल्पिंचिनदि.) इत्यादिग, परब्रह्ममुनकु सत्यसंकल्पत्वमु (अप्रतिहतमैन संकल्पमु कलिगियुंडुट); जगदेककारणत्वमु (जगत्तुनकु तानॊक्कडे कारणमैयुंडुट) चॆप्प बडिनदि. दानिकि विरुद्धमुगा उपसंहारमुन ब्रह्ममुनकु अविद्या श्रयत्वमु (अज्ञानमुन काश्रयमैयुंडुट) मुन्न गुनवि कल्पिं चुट युक्त मुकादु.
+
+विवरणमु:- एदेनि प्रकरणमुनकु आरंभमुन ने विषयमु प्रतिज्ञ चेयबडिनदो, आ प्रकरणपु चिवरकूड अदे विषयमु पराम_ र्शिंपबडवलयुनुगानि तद्विरुद्धमुकादु. अट्लैनचो आ ग्रंथमुनकु (प्रकरणमुनकु) तात्पर्यभेदमेर्पडि प्रामाण्यमु लुप्तमुकावलसि वच्चुनु. लोकमुनगूड ऎव्वडु मुंदाडिन माटकु विरुद्दमुकाकुं डग चिवर माटाडुनो, वानि माटलकु यथार्थत, विश्वसनीयत, प्रामाण्यमु कल्गुनु. लौकिक वाक्यमुलस्थितिये यिट्टिदैनप्पुडु सर्व प्र्रमाणमूर्धन्यमगु श्रुतिवचनमुलकु परस्पर विरुद्धार्धमुनु कल्पिं
+134
+वेदार्थ संग्रहः
+
+चुट युक्त मुकादुकदा! कनुके छांदोग्यसद्विद्यावकरणमुयॊक्क आरंभमुन — “तदैक्षत बहुस्यां प्रजायेय' इत्यादिग पर ब्रह्ममु सत्यकामत्वमु, सत्यसंकल्पत्वमु जगत् कारणत्वादि धर्ममुलतो कूडिनदिगा चॆप्पबडिनदि. अदे परब्रह्ममुनु 'तत्त्व मसी' अनु उपसंहारवाक्यमुनगल 'त्वम् ' पदमुचे अविद्या श्रयत्व - कंचिज्ञ त्वादुलु कलदिगा चॆप्पिनचो उपत्रमोपसंहार वाक्यमुल तात्पर्यमुलु भिन्नमुलुकावलसिवच्चुनु. कनुक - तत्त्वं पदमुलयर्थमुनु अद्वैतुलु चॆप्पिनट्लु चॆप्परादनि भगवद्रामानुज ग्रंथतात्पर्यमु.
+Cha
+</details>
+
 <details><summary>मूलम्</summary>
 
 तथाभूतयोर् ऐक्यम् उपपादितम् अस्माभिः । 
@@ -1151,6 +1658,31 @@ title = "०२ शोधक-वाक्यानि"
 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+But we may not decide on a meaning of a summarizing state- ment that is contrary to the sense of the preceding section which it is to summarize.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+These two attributes meet in the same individual, when there is grammatical co-ordination (samanadhikaranya).
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Our explanation of this instance entirely fulfils that principle.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+ई विधमुग निंतवरकु तत्वमसियनु वेदान्त वाक्यमुनकु भगवत्पादमतानुसारमु लक्षण नाश्रयिंचि कॊंत यर्थमुनु विडचि परिशिष्टा र्थमंदु तात्पर्यमुनु निर्णयिंचिनंदुन शास्त्रकार मर्याद ननुसरिंचि नालुगु दोषमुलु प्रसक्त मुलगुचुन्नवि.
+
+1. प्रकृतपरामर्शियैन तच्छब्दमुचे तॆलियबडिन गुणमु लकु बाध.
+</details>
+
 <details><summary>मूलम्</summary>
 
 उपक्रमविरोध्युपसंहारपदेन वाक्यतात्पर्यनिश्चयश् च न घटते । 
@@ -1175,6 +1707,25 @@ title = "०२ शोधक-वाक्यानि"
 जिसका अर्थ यह है कि उस सद्द्ब्रह्म ने यह संकल्प किया  
 कि मैं बहुत हो जाऊँ,  
 तदर्थ विविधरूपों में उत्पन्न होऊँ । 
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+Further, it is not proper to determine the purport of the sentence occurring at the end (of the context) in a manner different from (or opposed to) what is said at the beginning.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+The identical import of terms taken in their natural signification is brought out by us.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+2. पदद्वयलक्षण (रॆंडु पदमुलकु लक्षण संगीकरिंपवलसि वच्चुट)
+
+3. सामानाधिकरण्यमु कुदरकपोवुट.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1215,6 +1766,32 @@ title = "०२ शोधक-वाक्यानि"
 उस प्रारम्भस्थ वाक्य से विरोध रखता है  
 जो ब्रह्म को सत्यसंकल्प एवं सर्वज्ञ सिद्ध करता है ।  
 
+</details>
+
+<details><summary>Van Buitenen</summary>
+
+[^200_134] For in the preceding paragraphs, the śrutis tad aikṣata bahu[[P201]] syām etc, it was asserted that Brahman is the sole universal cause and that he has all his desires materialized: contradictory to this would be to declare that Brahman is the substratum of nescience etc
+[^200_134]: 134. The "canons of exegesis" of Mimämsä are summed up in the sloka upakramo- pasamhäräv abhyaso 'purvata phalam/arthavadopapatti ca lingam tatparyaniścaye// "initial and concluding statements, repetition, novel element of teaching, reward, des- cription and argumentation are the characteristics by which the right interpretation is determined." Most important are upakrama and upasamhāra: the latter may never be in conflict with the former in order to establish the ekavakyata of a context. The upa- krama of ChUp. 6 is tad aiksata bahu syam (6, 2, 3, developing 6, 2, 1 sadeva somyedam), the upasamhara tat tvam asi. If this sämänädhikaranya is taken in the advaitin's sense it would mean that Brahman is identical with the embodied soul (jiva) in its essence; which would make Br. liable to the jiva's characteristic nescience etc.
+
+</details>
+
+<details><summary>rAjagopAla</summary>
+
+For, at the beginning by (the text), "It willed to become many", and other texts, Brahman's will being ever realised and (His) being the sole cause of the world are declared. And opposed to this is (the doctrine) that Brahman is the seat of Avidya (or nescience or ignorance). Note:-Advaitios hold the view that Brahman is pure consciousness without any difference or particularity or attribute and that it sees the manifold world appearing illusorily over itself owing to its contact with avidya.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Moreover, it is incorrect to construe the concluding proposition in a way that would stultify the initial declaration. The initial declaration is, ‘It thought “Let me be many” (Chan. 6:2:3)’ etc. It affirms that Brahman’s will is unfailingly realized and that it is the sole cause of the world. The opposite view will make Brahman the locus of nescience etc., and such imperfections as liability to nescience would flagrantly contradict the initial assertion of perfections.
+
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+4. उपक्रमवाक्यविरोधमु.
+
+कनुक इदि युक्त मुकादनि पर्यवसितार्थमु,
 </details>
 
 <details><summary>मूलम्</summary>

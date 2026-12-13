@@ -17,9 +17,17 @@ title = "०८ उत्पत्त्यसम्भवाधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 40\. On account of the impossibility of origination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+**८. उत्पत्त्यसम्भवाधिकरणम्**
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -30,11 +38,6 @@ title = "०८ उत्पत्त्यसम्भवाधिकरणम�
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **उत्पत्त्य्-असंभवात्** ॥ 2-2-39 ॥
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-**८. उत्पत्त्यसम्भवाधिकरणम्**
 </details>
 </details>
 
@@ -48,11 +51,19 @@ title = "०८ उत्पत्त्यसम्भवाधिकरणम�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras now proceed to refute a further doubt, viz.
 
 that the Pañcarātra tantra – which sets forth the means of attaining supreme beatitude, as declared by the Lord (Bhagavat)--may also be destitute of authority, in so far, namely, as belonging to the same class as the tantras of Kapila and others. The above Sūtra raises the doubt.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कपिल आदि तन्त्रों की समानता होने से, स्वयं भगवान द्वारा उपदिष्ट मोक्ष साधन बोधक पंचरात्र तंत्र की भी अप्रामाणिकता की आशंका करके निराकरण करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -86,11 +97,6 @@ that the Pañcarātra tantra – which sets forth the means of attaining supreme
 जीवादि-शब्दानां सङ्कर्षणादि-शब्द-विशेषणत्वे जीवोत्पत्त्यादेर् अविवक्षितत्वेन  
 क्वचिद् अपि श्रुति-विरोधो नास्तीति कार्त्स्न्येन प्रमाणत्वात् कार्त्स्न्येन निःश्रेयसार्थिभिर् उपादेयत्वं सिध्यते ।
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कपिल आदि तन्त्रों की समानता होने से, स्वयं भगवान द्वारा उपदिष्ट मोक्ष साधन बोधक पंचरात्र तंत्र की भी अप्रामाणिकता की आशंका करके निराकरण करते हैं—
-</details>
 </details>
 
 ## प्रकृताधिकरणारम्भोपयोगिनी आशङ्का
@@ -115,9 +121,17 @@ that the Pañcarātra tantra – which sets forth the means of attaining supreme
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The theory of the Bhāgavatas is that from Vāsudeva, who is the highest Brahman and the highest cause, there originates the individual soul called Sankarshaṇa; from Sankarshaṇa the internal organ called Pradyumna; and from Pradyumna the principle of egoity called Aniruddha. Now this theory implies the origination of the individual soul, and this is contrary to Scripture. For scriptural texts declare the soul to be without a beginning – cp. 'the intelligent one is not born and does not die' (Ka. Up. II, 18), and other texts.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"परमकारण परब्रह्म स्वरूप वासुदेव से संकर्षण नामक जीव उत्पन्न हुआ, संकर्षण से प्रद्युम्न नामक मन हुआ, उससे अनिरुद्ध नामक अहंकार होता है।" ऐसी भागवतों की प्रक्रिया है। इस पर आशंका करते हैं कि इसमें जो जीव की उत्पत्ति बतलाई गई है वह वेदविरुद्ध है, वेदों में तो जीव को अनादि बतलाया गया है— "विपश्चित् न उत्पन्न होता है न मरता है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -135,11 +149,6 @@ The theory of the Bhāgavatas is that from Vāsudeva, who is the highest Brahman
 कथम् आशङ्क्यत इत्य् अत्राह - **तत्रैवम्** इति ।  
 परम-कारणाद् इत्यादिः पञ्चरात्र-ग्रन्थः ॥ 39 ॥
 </details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"परमकारण परब्रह्म स्वरूप वासुदेव से संकर्षण नामक जीव उत्पन्न हुआ, संकर्षण से प्रद्युम्न नामक मन हुआ, उससे अनिरुद्ध नामक अहंकार होता है।" ऐसी भागवतों की प्रक्रिया है। इस पर आशंका करते हैं कि इसमें जो जीव की उत्पत्ति बतलाई गई है वह वेदविरुद्ध है, वेदों में तो जीव को अनादि बतलाया गया है— "विपश्चित् न उत्पन्न होता है न मरता है" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -149,9 +158,19 @@ The theory of the Bhāgavatas is that from Vāsudeva, who is the highest Brahman
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 41\. And there is not (origination) of the instrument from the agent.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 40. Na cha kartuḥ karaṇam (214)**
+
+And out of the agent (i.e., the jīva) the instrument (namely, the mind) cannot be produced.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -162,13 +181,6 @@ The theory of the Bhāgavatas is that from Vāsudeva, who is the highest Brahman
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 **न च कर्तुः करणम्** ॥ 2-2-40 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 40. Na cha kartuḥ karaṇam (214)**
-
-And out of the agent (i.e., the jīva) the instrument (namely, the mind) cannot be produced.
 </details>
 </details>
 
@@ -186,9 +198,24 @@ And out of the agent (i.e., the jīva) the instrument (namely, the mind) cannot 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'The internal organ called Pradyumna originates from Sankarshaṇa,' i. e. the internal organ originates from the individual soul which is the agent. But this is inadmissible, since the text 'from him there is produced breath, mind, and all sense-organs' (Mu. Up. II, 1, 3) declares that the mind also springs from none else but the highest Brahman. As the Bhāgavata doctrine thus teaches things opposed to Scripture, its authoritativeness cannot be admitted.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of the agent who is the jīva, the instrument which is the mind, cannot be produced as stated (above under II. 2. 39): "Out of Saṅkarṣaṇa is born the mind called Pradyumna". Because from the scriptural passage, "From Him is born the prāṇa, the mind and all the sensory organs" (Muṇḍ. Up. II. 1. 3), (it can be made out that) the origin of the mind is from the Supreme Brahman. Thus, inasmuch as it (i.e., this system) deals with things opposed to the Veda, the authoritativeness of this system is also negatived.
+
+> **Note 963:** It may also be implied here that the birth of the ahaṅkāra from the manas, according to the Pāñcharātra, is again opposed to the Vedic teaching, where the manas is produced from the sāttvika variety of the ahaṅkāra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"संकर्षण से प्रद्युम्न नामक मन होता है"—कर्त्ता जीव से इन्द्रिय रूप मन की जो उत्पत्ति बतलाई गई है वह भी संभव नहीं है। "इससे ही प्राण, मन आदि इन्द्रियां उत्पन्न होती हैं" इत्यादि श्रुति में परब्रह्म से ही मन की उत्पत्ति बतलाई गई है। इसलिए श्रुति विरुद्ध प्रतिपादन करने वाले इस तंत्र की भी प्रामाणिकता अमान्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -211,18 +238,6 @@ And out of the agent (i.e., the jīva) the instrument (namely, the mind) cannot 
 **न च कर्त्तुः करणम्** ॥  
 कर्त्ता - जीवः ॥ 40 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of the agent who is the jīva, the instrument which is the mind, cannot be produced as stated (above under II. 2. 39): "Out of Saṅkarṣaṇa is born the mind called Pradyumna". Because from the scriptural passage, "From Him is born the prāṇa, the mind and all the sensory organs" (Muṇḍ. Up. II. 1. 3), (it can be made out that) the origin of the mind is from the Supreme Brahman. Thus, inasmuch as it (i.e., this system) deals with things opposed to the Veda, the authoritativeness of this system is also negatived.
-
-> **Note 963:** It may also be implied here that the birth of the ahaṅkāra from the manas, according to the Pāñcharātra, is again opposed to the Vedic teaching, where the manas is produced from the sāttvika variety of the ahaṅkāra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"संकर्षण से प्रद्युम्न नामक मन होता है"—कर्त्ता जीव से इन्द्रिय रूप मन की जो उत्पत्ति बतलाई गई है वह भी संभव नहीं है। "इससे ही प्राण, मन आदि इन्द्रियां उत्पन्न होती हैं" इत्यादि श्रुति में परब्रह्म से ही मन की उत्पत्ति बतलाई गई है। इसलिए श्रुति विरुद्ध प्रतिपादन करने वाले इस तंत्र की भी प्रामाणिकता अमान्य है।
-</details>
 </details>
 
 ## जीवोत्पत्तिवादादितात्पर्यव्यक्तीकरणेन सिद्धान्तः
@@ -234,17 +249,14 @@ Out of the agent who is the jīva, the instrument which is the mind, cannot be p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against these objections the next Sūtra declares itself.
 </details>
 
-<details><summary>मूलम्</summary>
-
-एवं प्राप्ते प्रचक्ष्महे
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so arrived at, we give the following reply.
 
@@ -257,6 +269,12 @@ If it be so arrived at, we give the following reply.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+एवं प्राप्ते प्रचक्ष्महे
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **२१५. विज्ञानादि-भावे वा तद्-अप्रतिषेधः ॥ २–२–४१ ॥**
@@ -264,9 +282,19 @@ If it be so arrived at, we give the following reply.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 42\. Or, if they are of the nature of that which is knowledge and so on, there is no contradiction to that (i.e. the Bhāgavata doctrine).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 41. Vijñānādibhāve vā tadapratiṣedhaḥ (215)**
+
+However, it (i.e., the authoritativeness of the Pāñcharātra) is not negatived, because they (Saṅkarṣaṇa etc.) are all of the same nature as what is intelligent and the source (i.e., the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -281,13 +309,6 @@ If it be so arrived at, we give the following reply.
 वाशब्दात् पक्षो विपरिवर्तते ।  
 ... ... यथा आकाश-प्राणादि-शब्दैः ब्रह्मणो ऽभिधानम् ॥ 41 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 41. Vijñānādibhāve vā tadapratiṣedhaḥ (215)**
-
-However, it (i.e., the authoritativeness of the Pāñcharātra) is not negatived, because they (Saṅkarṣaṇa etc.) are all of the same nature as what is intelligent and the source (i.e., the Brahman).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -300,11 +321,26 @@ However, it (i.e., the authoritativeness of the Pāñcharātra) is not negatived
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The 'or' sets aside the view previously maintained. By 'that which is knowledge and so on' [^fn_39] we have to understand the highest Brahman. If Sankarshaṇa, Pradyumna, and Aniruddha are of the nature of the highest Brahman, then truly there can be no objection to a body of doctrine which sets forth this relation.
 
 [^fn_39]: 524:1 Or 'by that which is knowledge and cause.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By means of the word 'vā' ('however'), the view (above indicated) turns round (i.e., is rejected). Whatever is intelligent and is also the source (of being), that is the Supreme Brahman who is indeed the intelligence and the source. If Saṅkarṣaṇa, Pradyumna and Aniruddha indeed have (like Vāsudeva) the same characteristics as the Brahman, then the system which is devoted to teaching about them cannot be denied authoritativeness.
+
+> **Note 965:** 'Ādi', here rendered as 'source', is in the neuter gender. B.P. points out that it is to be taken as the nominative singular of 'ādin' (i.e., 'the eater'). The Destroyer is also the Source. The description of the Brahman here as vijñānādi is based on Pāñcharātra sources according to Ś.P.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सूत्र में वा शब्द पूर्वपक्ष की आपत्ति का निवारक है। विज्ञानादि का तात्पर्य है, सबका कारणीभूत परब्रह्म। संकर्षण, प्रद्युम्न और अनिरुद्ध भी परब्रह्म के ही स्वरूप हैं, उनके प्रतिपादक शास्त्र की प्रामाणिकता प्रतिषिद्ध नहीं हो सकती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -337,18 +373,6 @@ The 'or' sets aside the view previously maintained. By 'that which is knowledge 
 "सत्यं ज्ञानम् अनन्तं ब्रह्म", "तस्माद् वा एतस्माद् आत्मन आकाशः सम्भूतः", "यतो वा इमानि भूतानि जायन्ते" इति ज्ञान-स्वरूपस्य ब्रह्मणः परम-कारणत्व-प्रतिपादक-वेदान्तैककण्ठ्य-द्योतनार्थं च **विज्ञानं चादि चे**ति व्याख्यातम्,  
 **सङ्कर्षणे**त्यादिना सूत्रस्य वाक्यार्थ उक्तः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By means of the word 'vā' ('however'), the view (above indicated) turns round (i.e., is rejected). Whatever is intelligent and is also the source (of being), that is the Supreme Brahman who is indeed the intelligence and the source. If Saṅkarṣaṇa, Pradyumna and Aniruddha indeed have (like Vāsudeva) the same characteristics as the Brahman, then the system which is devoted to teaching about them cannot be denied authoritativeness.
-
-> **Note 965:** 'Ādi', here rendered as 'source', is in the neuter gender. B.P. points out that it is to be taken as the nominative singular of 'ādin' (i.e., 'the eater'). The Destroyer is also the Source. The description of the Brahman here as vijñānādi is based on Pāñcharātra sources according to Ś.P.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सूत्र में वा शब्द पूर्वपक्ष की आपत्ति का निवारक है। विज्ञानादि का तात्पर्य है, सबका कारणीभूत परब्रह्म। संकर्षण, प्रद्युम्न और अनिरुद्ध भी परब्रह्म के ही स्वरूप हैं, उनके प्रतिपादक शास्त्र की प्रामाणिकता प्रतिषिद्ध नहीं हो सकती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -360,9 +384,22 @@ By means of the word 'vā' ('however'), the view (above indicated) turns round (
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The criticism that the Bhāgavatas teach an inadmissible origination of the individual soul, is made by people who do not understand that system. What it teaches is that the highest Brahman, there called Vāsudeva, from kindness to those devoted to it, voluntarily abides in a fourfold form, so as to render itself accessible to its devotees.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said is this. This is the objection raised by those who are ignorant of the position of the Bhāgavatas (i.e., the followers of the Pāñcharātra)—that the origination of the jīvas, which is opposed to the Vedas, is upheld by them. Their position is that He who is known as Vāsudeva, who is the Supreme Brahman Himself and who loves His devotees, exists out of His own will in four forms in order to be the object of the devotion of His devotees.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि— भागवत संप्रदाय की तत्त्व चिंतन प्रणाली को न जानने वाले ही ऐसा कहते हैं कि जीव की उत्पत्ति शास्त्र विरुद्ध है। भागवतों का मत है कि— वासुदेव नामक परब्रह्म ही शरणागत वत्सल रूप से अपने भक्तों को आश्रय प्रदान करने के लिए स्वेच्छा से चार रूप धारण करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -381,16 +418,6 @@ The criticism that the Bhāgavatas teach an inadmissible origination of the indi
 
 के पुनः सङ्कर्षणादयः, तेषां पर-ब्रह्म-भावः कथं, तथा ब्रह्मणः उत्पत्तिर् वा कथं, शास्त्र-प्रामाण्यं वा कथम् इत्य् अत्राह - **एतद् उक्तं भवती**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said is this. This is the objection raised by those who are ignorant of the position of the Bhāgavatas (i.e., the followers of the Pāñcharātra)—that the origination of the jīvas, which is opposed to the Vedas, is upheld by them. Their position is that He who is known as Vāsudeva, who is the Supreme Brahman Himself and who loves His devotees, exists out of His own will in four forms in order to be the object of the devotion of His devotees.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि— भागवत संप्रदाय की तत्त्व चिंतन प्रणाली को न जानने वाले ही ऐसा कहते हैं कि जीव की उत्पत्ति शास्त्र विरुद्ध है। भागवतों का मत है कि— वासुदेव नामक परब्रह्म ही शरणागत वत्सल रूप से अपने भक्तों को आश्रय प्रदान करने के लिए स्वेच्छा से चार रूप धारण करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -406,9 +433,24 @@ What is said is this. This is the objection raised by those who are ignorant of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Thus it is said in the Paushkara-saṁhitā, 'That which enjoins that Brahmaṇas have to worship, under its proper names, the fourfold nature of the Self; that is the authoritative doctrine.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the same effect, it is given in the Pauṣkara Saṁhitā, commencing with the following passage: "Wherever indeed the fourfold Self is, as a matter of duty, worshipped by the Brāhmaṇas, under His names in the proper order, as an object of devotion, that is the āgama (or the scripture)."
+
+> **Note 966:** Here we have as it were a definition of the word, 'āgama', under which name the scripture of this system is known.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि पौष्कर संहिता में वे कहते हैं— "जहाँ परंपरागत अपने-अपने नामों से ब्राह्मण लोग कर्त्तव्य बुद्धि से चतुर्व्यूह की उपासना करते हैं वही आगम है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -429,18 +471,6 @@ Thus it is said in the Paushkara-saṁhitā, 'That which enjoins that Brahmaṇa
 क्रमागतैर् उपास्य-वस्तु-प्रतिपादनाच् छास्त्रस्यागमत्वम् इति श्लोकार्थः  
 "चातुरात्म्यम् उपास्यते" इत्य् अनेन सङ्कर्षणादि-चातुर्विध्यं समाश्रयणीयत्वायेति दर्शितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the same effect, it is given in the Pauṣkara Saṁhitā, commencing with the following passage: "Wherever indeed the fourfold Self is, as a matter of duty, worshipped by the Brāhmaṇas, under His names in the proper order, as an object of devotion, that is the āgama (or the scripture)."
-
-> **Note 966:** Here we have as it were a definition of the word, 'āgama', under which name the scripture of this system is known.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि पौष्कर संहिता में वे कहते हैं— "जहाँ परंपरागत अपने-अपने नामों से ब्राह्मण लोग कर्त्तव्य बुद्धि से चतुर्व्यूह की उपासना करते हैं वही आगम है" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -456,9 +486,24 @@ To the same effect, it is given in the Pauṣkara Saṁhitā, commencing with th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That this worship of that which is of a fourfold nature means worship of the highest Brahman, called Vāsudeva, is declared in the Sātvata-saṁhitā, 'This is the supreme śāstra, the great Brahmopanishad, which imparts true discrimination to Brahmawas worshipping the real Brahman under the name of Vāsudeva.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That this worship of the fourfold Self is also (the same as) the worship of the Supreme Brahman under the name of Vāsudeva is declared in the Sāttvata Saṁhitā thus: "To those Brāhmaṇas indeed who worship (God) under the names of Sat, Brahman, and Vāsudeva, this is the supreme śāstra which produces discrimination, the great Upaniṣad dealing with the Brahman."
+
+> **Note 967:** Ś.P. points out that the context in the Pauṣkara Saṁhitā refers to Saṅkarṣaṇa, Pradyumna and Aniruddha.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वह चतुर्व्यूह उपासना वासुदेव नामक परब्रह्म की ही है, ऐसा सात्वत संहिता में कहा गया है— "वासुदेव नामक सद्ब्रह्म के उपासक ब्राह्मणों को विवेक प्रदान करने वाला यही एकमात्र महान् ब्रह्मोपनिषद् है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -483,18 +528,6 @@ That this worship of that which is of a fourfold nature means worship of the hig
 न केवलं चातुरात्म्योपासनम् एव प्रतिपाद्यते विभवार्चनादिकम् अपि प्रतिपाद्यत इति शङ्कायाम्  
 अयोग-व्यवच्छेद-ज्ञापनार्थं चातुरात्म्य-विवरणार्थं चाह -
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That this worship of the fourfold Self is also (the same as) the worship of the Supreme Brahman under the name of Vāsudeva is declared in the Sāttvata Saṁhitā thus: "To those Brāhmaṇas indeed who worship (God) under the names of Sat, Brahman, and Vāsudeva, this is the supreme śāstra which produces discrimination, the great Upaniṣad dealing with the Brahman."
-
-> **Note 967:** Ś.P. points out that the context in the Pauṣkara Saṁhitā refers to Saṅkarṣaṇa, Pradyumna and Aniruddha.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वह चतुर्व्यूह उपासना वासुदेव नामक परब्रह्म की ही है, ऐसा सात्वत संहिता में कहा गया है— "वासुदेव नामक सद्ब्रह्म के उपासक ब्राह्मणों को विवेक प्रदान करने वाला यही एकमात्र महान् ब्रह्मोपनिषद् है।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -509,9 +542,22 @@ That this worship of the fourfold Self is also (the same as) the worship of the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That highest Brahman, called Vāsudeva, having for its body the complete aggregate of the six qualities, divides itself in so far as it is either the 'Subtle' (sūkshma), or 'division' (vyūha), or 'manifestation' (vibhava), and is attained in its fulness by the devotees who, according to their qualifications, do worship to it by means of works guided by knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is this very Supreme Brahman known as Vāsudeva who is the embodiment of six qualities in their perfection, and being differentiated into the divisions of the supremely subtle (para), the aggregated (vyūha), and the great and the mighty (vibhava), is well reached by devotees, when He is worshipped by them according to their qualities with religious works based on knowledge.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संपूर्ण छः गुणों वाले, सूक्ष्म व्यूह और विभव रूप से विभिन्न उन वासुदेव नामक परब्रह्म को भक्तगण अपने-अपने अधिकारानुसार ज्ञानयुक्त कर्म द्वारा अर्चना करके अच्छी तरह प्राप्त होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -522,16 +568,6 @@ That highest Brahman, called Vāsudeva, having for its body the complete aggrega
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **तद् धी**ति - सूक्ष्मं परम् इत्य् एकार्थं पद-द्वयम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is this very Supreme Brahman known as Vāsudeva who is the embodiment of six qualities in their perfection, and being differentiated into the divisions of the supremely subtle (para), the aggregated (vyūha), and the great and the mighty (vibhava), is well reached by devotees, when He is worshipped by them according to their qualities with religious works based on knowledge.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संपूर्ण छः गुणों वाले, सूक्ष्म व्यूह और विभव रूप से विभिन्न उन वासुदेव नामक परब्रह्म को भक्तगण अपने-अपने अधिकारानुसार ज्ञानयुक्त कर्म द्वारा अर्चना करके अच्छी तरह प्राप्त होते हैं।
 </details>
 </details>
 
@@ -545,17 +581,14 @@ It is this very Supreme Brahman known as Vāsudeva who is the embodiment of six 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'From the worship of the vibhava-aspect one attains to the vyūha, and from the worship of the vyūha one attains to the "Subtile" called Vāsudeva, i.e. the highest Brahman'--such is their doctrine.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विभवार्चनाद् व्यूहं प्राप्य व्यूहार्चनात् परं ब्रह्म वासुदेवाख्यं सूक्ष्मं प्राप्यत इति वदन्ति। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 It is also declared by them (i.e., their śāstras) that the vyūha is attained by worshipping the vibhava and then the subtle Supreme Brahman known as Vāsudeva is attained by worship of the vyūha.
 </details>
@@ -566,6 +599,12 @@ It is also declared by them (i.e., their śāstras) that the vyūha is attained 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+विभवार्चनाद् व्यूहं प्राप्य व्यूहार्चनात् परं ब्रह्म वासुदेवाख्यं सूक्ष्मं प्राप्यत इति वदन्ति। 
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विभवो हि नाम रामकृष्णादि-प्रादुर्भावगणः। 
@@ -573,9 +612,22 @@ It is also declared by them (i.e., their śāstras) that the vyūha is attained 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By the 'vibhava' we have to understand the aggregate of beings, such as Rama, Kr̥shna, &c., in whom the highest Being becomes manifest;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The vibhava is indeed well known to be the class of manifestations in the forms of Rāma, Kṛṣṇa etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+राम कृष्ण आदि अवतार ही विभव हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -592,16 +644,6 @@ By the 'vibhava' we have to understand the aggregate of beings, such as Rama, Kr
 
 विभवादयः के इत्य् अत्राह - **विभवो ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The vibhava is indeed well known to be the class of manifestations in the forms of Rāma, Kṛṣṇa etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-राम कृष्ण आदि अवतार ही विभव हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -611,9 +653,22 @@ The vibhava is indeed well known to be the class of manifestations in the forms 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 by the 'vyūha' the fourfold arrangement or division of the highest Reality, as Vāsudeva, Sankarshaṇa, Pradyumna, and Aniruddha;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The vyūha consists of Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha, and is thus a fourfold aggregate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वासुदेव, संकर्षण, प्रद्युम्न और अनिरुद्ध चतुर्व्यूह हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -630,16 +685,6 @@ by the 'vyūha' the fourfold arrangement or division of the highest Reality, as 
 
 **चतुर्-व्यूहः** - चतुर्-विभागः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The vyūha consists of Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha, and is thus a fourfold aggregate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वासुदेव, संकर्षण, प्रद्युम्न और अनिरुद्ध चतुर्व्यूह हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -649,17 +694,14 @@ The vyūha consists of Vāsudeva, Saṅkarṣaṇa, Pradyumna and Aniruddha, and
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 by the 'Subtle' the highest Brahman itself, in so far as it has for its body the mere aggregate of the six qualities – as which it is called 'Vāsudeva.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-सूक्ष्मं तु केवलषाड्गुण्यविग्रहं वासुदेवाख्यं परं ब्रह्म। 
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The subtle is the Supreme Brahman who is in the form solely of the six qualities and is known as Vāsudeva.
 </details>
@@ -667,6 +709,12 @@ The subtle is the Supreme Brahman who is in the form solely of the six qualities
 <details><summary>ललित-कृष्णः</summary>
 
 सूक्ष्म तो केवल छः गुण संपन्न वासुदेव नामक परब्रह्म ही हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+सूक्ष्मं तु केवलषाड्गुण्यविग्रहं वासुदेवाख्यं परं ब्रह्म। 
 </details>
 </details>
 
@@ -683,9 +731,22 @@ The subtle is the Supreme Brahman who is in the form solely of the six qualities
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Compare on this point the Paushkara, 'That body of doctrine through which, by means of works based on knowledge, one fully attains to the imperishable highest Brahman, called Vāsudeva,' and so on,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As it is said in the Pauṣkara (Saṁhitā) in the following and other passages: "For the reason that this Supreme Brahman who is imperishable and is known by the name of Vāsudeva, is well attained from this śāstra by means of rituals based on knowledge......".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि— पौष्कर संहिता में कहा गया है— "वासुदेव नामक अव्यय परब्रह्म की प्राप्ति जिस शास्त्रोपदिष्ट ज्ञानपूर्वक कर्म से होती है" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -710,16 +771,6 @@ Compare on this point the Paushkara, 'That body of doctrine through which, by me
 **यस्माद्** इत्यादि-वचनं परस्य ब्रह्मणो वासुदेवाख्यस्य प्राप्यत्वं दर्शितम्,  
 आदि-शब्दोपात्तेषु तत्-प्रकरण-स्थ-वचनेषु व्यूह-विभवार्चन-तत्-फलादि द्रष्टव्यम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As it is said in the Pauṣkara (Saṁhitā) in the following and other passages: "For the reason that this Supreme Brahman who is imperishable and is known by the name of Vāsudeva, is well attained from this śāstra by means of rituals based on knowledge......".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि— पौष्कर संहिता में कहा गया है— "वासुदेव नामक अव्यय परब्रह्म की प्राप्ति जिस शास्त्रोपदिष्ट ज्ञानपूर्वक कर्म से होती है" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -734,9 +785,22 @@ As it is said in the Pauṣkara (Saṁhitā) in the following and other passages
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Sankarshaṇa, Pradyumna, and Aniruddha are thus mere bodily forms which the highest Brahman voluntarily assumes. Scripture already declares, 'Not born he is born in many ways,' and it is this birth – consisting in the voluntary assumption of bodily form, due to tenderness towards its devotees – which the Bhāgavata system teaches; hence there lies no valid objection to the authoritativeness of that system.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, because Saṅkarṣaṇa and others are of the nature of forms taken at will by the Supreme Brahman, and because it is declared that (the Supreme Brahman) has births of the form of the assumption of bodies at will arising out of motherly love for devotees as established in the scriptures from the text, "The Unborn One is born in many ways" (Taitt. Ār. III. 13. 1), there can be no contradiction of the authoritativeness of the śāstra which states this (above-mentioned teaching).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+संकर्षण आदि भी परब्रह्म के स्वेच्छा विग्रह हैं— "जो जन्मरहित होते हुए भी अनेक रूपों में आविर्भूत होते हैं" ऐसा श्रुति प्रसिद्ध मत है, शरणागत वात्सल्य से स्वेच्छा विग्रहों के रूप में उनका प्राकट्य बतलाया गया है, जिससे कि उनके प्रतिपादक शास्त्र की प्रामाणिकता अकाट्य सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -755,16 +819,6 @@ Sankarshaṇa, Pradyumna, and Aniruddha are thus mere bodily forms which the hig
 
 न केवलं श्रुति-विरोधाभावः तद्-आनुगुण्यम् एवास्तीति दर्शयितुम् "**अजायमान**" इत्यादि-वाक्यम् उपात्तम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, because Saṅkarṣaṇa and others are of the nature of forms taken at will by the Supreme Brahman, and because it is declared that (the Supreme Brahman) has births of the form of the assumption of bodies at will arising out of motherly love for devotees as established in the scriptures from the text, "The Unborn One is born in many ways" (Taitt. Ār. III. 13. 1), there can be no contradiction of the authoritativeness of the śāstra which states this (above-mentioned teaching).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-संकर्षण आदि भी परब्रह्म के स्वेच्छा विग्रह हैं— "जो जन्मरहित होते हुए भी अनेक रूपों में आविर्भूत होते हैं" ऐसा श्रुति प्रसिद्ध मत है, शरणागत वात्सल्य से स्वेच्छा विग्रहों के रूप में उनका प्राकट्य बतलाया गया है, जिससे कि उनके प्रतिपादक शास्त्र की प्रामाणिकता अकाट्य सिद्ध होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -776,9 +830,22 @@ Therefore, because Saṅkarṣaṇa and others are of the nature of forms taken 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as Sankarshaṇa. Pradyumna, and Aniruddha are the beings ruling over the individual souls, internal organs and organs of egoity, there can be no objection to their being themselves denoted by those latter terms, viz. individual soul, and so on. The case is analogous to that of Brahman being designated, in some texts, by terms such as ether, breath, and the like.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the individual self, the manas and the ahaṅkāra are presided over by Saṅkarṣaṇa, Pradyumna and Aniruddha (respectively), there is no opposition (to the Vedas) in they themselves (i.e., Saṅkarṣaṇa, Pradyumna and Aniruddha) being denoted by the words, 'the individual self' etc.; this is similar to denoting the Brahman by the words, 'ākāśa', 'prāṇa' etc.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव, मन, अहंकार के अधिष्ठाता संकर्षण, प्रद्युम्न और अनिरुद्ध हैं, उन्हें ही जीव आदि शब्दों से बतलाया गया है, जैसा कि— आकाश, प्राण आदि शब्दों से परब्रह्म का उल्लेख किया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -795,16 +862,6 @@ And as Sankarshaṇa. Pradyumna, and Aniruddha are the beings ruling over the in
 
 जीवादि-सामानाधिकरण्य-निर्वाहम् आह - **तत्रे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the individual self, the manas and the ahaṅkāra are presided over by Saṅkarṣaṇa, Pradyumna and Aniruddha (respectively), there is no opposition (to the Vedas) in they themselves (i.e., Saṅkarṣaṇa, Pradyumna and Aniruddha) being denoted by the words, 'the individual self' etc.; this is similar to denoting the Brahman by the words, 'ākāśa', 'prāṇa' etc.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव, मन, अहंकार के अधिष्ठाता संकर्षण, प्रद्युम्न और अनिरुद्ध हैं, उन्हें ही जीव आदि शब्दों से बतलाया गया है, जैसा कि— आकाश, प्राण आदि शब्दों से परब्रह्म का उल्लेख किया गया है।
-</details>
 </details>
 
 ## जीवोत्पत्तिवादस्य उक्ततात्पर्यनिर्णये एतत्तन्त्रोक्तस्य जीवोत्पत्तिनिषेधवादस्य उपष्टम्भकता
@@ -816,9 +873,19 @@ Because the individual self, the manas and the ahaṅkāra are presided over by 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 43\. And on account of contradiction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 42. Vipratiṣedhāch cha (216)**
+
+Because also of the negation (of the origination of the jīva in the Pāñcharātra itself, its authoritativeness is beyond question).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -851,13 +918,6 @@ Because the individual self, the manas and the ahaṅkāra are presided over by 
 यद् वा विप्रतिषेदो व्याघातः,  
 जीवोत्पत्ति-प्रतिषेध-प्रतिपादक-शास्त्रेण जीवोत्पत्ति-वचनस्य व्याघातम् अभिप्रेत्य व्याघात-हेतु-भूत-जीवोत्पत्ति-निषेधम् आह - **विप्रतिषिद्धा ही**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 42. Vipratiṣedhāch cha (216)**
-
-Because also of the negation (of the origination of the jīva in the Pāñcharātra itself, its authoritativeness is beyond question).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -877,9 +937,24 @@ Because also of the negation (of the origination of the jīva in the Pāñcharā
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The origination of the jīva is, moreover, distinctly controverted in the books of the Bhāgavatas also. Thus in the Parama-saṁhitā 'The nature of Prakr̥ti consists therein that she is non-sentient, for the sake of another, eternal, ever-changing, comprising within herself the three guṇas. and constituting the sphere of action and experience for all agents. With her the soul (purusha) is connected in the way of inseparable association; that soul is known to be truly without beginning and without end.' And as all Saṁhitas make similar statements as to the eternity of the soul, the Pañcarātra doctrine manifestly controverts the view of the essential nature of the jiva being something that originates.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, even in that system (i.e., the Pāñcharātra), the origination of the jīva is negatived. As stated in the Parama Saṁhitā: "The nature of the prakṛti is said to be that it is without consciousness, that it is meant for another (i.e., the jīva), and is eternal and ever changing, that it has (or is made up of) the three qualities (i.e., sattva, rajas and tamas), and that it is the field for (the experiences of) those having the bondage of karma. Between it and the puruṣa (i.e., the individual self), the relation is by pervasion. He (i.e., the puruṣa) is determined in real truth to be beginningless and endless." Because there are to be found in all the Saṁhitās (of the Pāñcharātra) statements in this manner about the jīva being eternal, the origination of the essential nature of the soul is certainly negatived in the Pāñcharātra.
+
+> **Note 968:** Sūtra 41 upholds the authority of the Pāñcharātra. To understand it in any other way is a strained interpretation. Sūtra 42 refutes the pūrvapakṣa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव की उत्पत्ति तो पंचरात्रतंत्र में भी अस्वीकार की गई है जैसा कि परम संहिता में— "अचेतन, परार्थ (पुरुष की भोग साधिका), नित्य और निरंतर विकारशील, त्रिगुणात्मिका प्रकृति ही कर्मियों की भूमि है, तथा प्रकृति के साथ पुरुष का व्याप्ति रूप संबंध अनादि और अनंत निश्चित है।" ऐसा ही सभी संहिताओं में जीव के नित्यत्व बोधक वाक्यों से जीव की स्वरूपोत्पत्ति पंचरात्रतंत्र में प्रतिषिद्ध है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -896,18 +971,6 @@ The origination of the jīva is, moreover, distinctly controverted in the books 
 
 **सर्वास्व् अपि संहितास्व्** इति - अनेन विप्रतिषेध-शब्दे विशब्दार्थो विवक्षितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, even in that system (i.e., the Pāñcharātra), the origination of the jīva is negatived. As stated in the Parama Saṁhitā: "The nature of the prakṛti is said to be that it is without consciousness, that it is meant for another (i.e., the jīva), and is eternal and ever changing, that it has (or is made up of) the three qualities (i.e., sattva, rajas and tamas), and that it is the field for (the experiences of) those having the bondage of karma. Between it and the puruṣa (i.e., the individual self), the relation is by pervasion. He (i.e., the puruṣa) is determined in real truth to be beginningless and endless." Because there are to be found in all the Saṁhitās (of the Pāñcharātra) statements in this manner about the jīva being eternal, the origination of the essential nature of the soul is certainly negatived in the Pāñcharātra.
-
-> **Note 968:** Sūtra 41 upholds the authority of the Pāñcharātra. To understand it in any other way is a strained interpretation. Sūtra 42 refutes the pūrvapakṣa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव की उत्पत्ति तो पंचरात्रतंत्र में भी अस्वीकार की गई है जैसा कि परम संहिता में— "अचेतन, परार्थ (पुरुष की भोग साधिका), नित्य और निरंतर विकारशील, त्रिगुणात्मिका प्रकृति ही कर्मियों की भूमि है, तथा प्रकृति के साथ पुरुष का व्याप्ति रूप संबंध अनादि और अनंत निश्चित है।" ऐसा ही सभी संहिताओं में जीव के नित्यत्व बोधक वाक्यों से जीव की स्वरूपोत्पत्ति पंचरात्रतंत्र में प्रतिषिद्ध है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -919,9 +982,22 @@ Indeed, even in that system (i.e., the Pāñcharātra), the origination of the j
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 How it is possible that in the Veda as well as in common life the soul is spoken of as being born, dying, &c., will be explained under Sū. II, 3, 17. The conclusion, therefore, is that the Bhāgavata system also denies the origination of the soul, and that hence the objections raised on this ground against its authoritativeness are without any force.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How there happens to be discussion about birth, death etc., of the soul in the Veda and in the world will be explained under the aphorism, "The soul is not (produced), because of (the declaration in) the scriptures......" (Ved. Sūt. II. 3. 18). Hence the doubt that there is lack of authoritativeness (for the Pāñcharātra) on account of the theory of the origination of the jīva is thrown to a great distance, because the origination of the jīva is negatived there too.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जीव के जन्म और मरण आदि का व्यवहार जैसा लोक और वेद में किया जाता है उसे "नात्मा श्रुतेः" में दिखलाया जायेगा। जीव की उत्पत्ति तो पंचरात्रतंत्र में भी प्रतिषिद्ध है इसलिए जीवोत्पत्तिवाद निमित्तक अप्रामाण्य की शंका निराकृत हो जाती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -949,16 +1025,6 @@ How it is possible that in the Veda as well as in common life the soul is spoken
 अतो ऽप्रामाण्यं पूर्व-पक्षी-कार्यं न सिद्धान्ती-कर्त्तव्यम्,  
 तस्मात् परैर् उक्तं सूत्रानभिमताप्रामाण्य-हेतुं दूषयितुम् अनुददति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How there happens to be discussion about birth, death etc., of the soul in the Veda and in the world will be explained under the aphorism, "The soul is not (produced), because of (the declaration in) the scriptures......" (Ved. Sūt. II. 3. 18). Hence the doubt that there is lack of authoritativeness (for the Pāñcharātra) on account of the theory of the origination of the jīva is thrown to a great distance, because the origination of the jīva is negatived there too.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जीव के जन्म और मरण आदि का व्यवहार जैसा लोक और वेद में किया जाता है उसे "नात्मा श्रुतेः" में दिखलाया जायेगा। जीव की उत्पत्ति तो पंचरात्रतंत्र में भी प्रतिषिद्ध है इसलिए जीवोत्पत्तिवाद निमित्तक अप्रामाण्य की शंका निराकृत हो जाती है।
-</details>
 </details>
 
 ## शाण्डिल्यस्य वेदेषु निष्ठाया अलाभोक्तेस्तात्पर्यचिन्ता
@@ -975,9 +1041,22 @@ How there happens to be discussion about birth, death etc., of the soul in the V
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Another objection is raised by some. Sāṇḍilya, they argue, is said to have promulgated the Pañcarātra doctrine because he did not find a sure basis for the highest welfare of man in the Veda and its auxiliary disciplines, and this implies that the Pañcarātra is opposed to the Veda.--his objection, we reply, springs from nothing else but the mere unreasoning faith of men who do not possess the faintest knowledge of the teachings of the Veda, and have never considered the hosts of arguments which confirm that teaching.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And that loud proclamation of some persons that this system is opposed to the Veda because it is made out from the following text, "Śāṇḍilya, having obtained no satisfaction in all the Vedas with their subsidiary branches of knowledge, studied the Pāñcharātra scripture", that no sure basis for the highest object of human pursuit was obtained in the Vedas with their subsidiary branches of knowledge—that (loud proclamation) has issued forth merely from the faith of those who have never smelt the sentences of the Vedas and never considered the host of their elaborations and principles of interpretation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किसी का जो यह कथन है कि— "शांडिल्य ऋषि ने अङ्गों सहित वेदों में पुरुषार्थ निष्ठा न देखकर पांचरात्र शास्त्र का अध्ययन किया"—इस वाक्य से वेद वेदांग में पुरुषार्थ निष्ठा की अनुपलब्धि कही गई है, इसलिए यह तन्त्र वेद विरुद्ध है। उन कहने वालों ने वस्तुतः वेदों को सूंघा तक नहीं और न वे वेदानुकूल युक्तियों से ही परिचित हैं, उनमें केवल श्रद्धामात्र ही है, जिसके आधार पर वे ऐसा अनर्गल प्रलाप करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -993,16 +1072,6 @@ Another objection is raised by some. Sāṇḍilya, they argue, is said to have 
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **यश् चैष** इति - **सो ऽपी**त्यादिना, **निष्ठाम् अलभमान** इत्य् अस्य परोक्तार्थाभ्युपगमेन परिहार उक्तः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And that loud proclamation of some persons that this system is opposed to the Veda because it is made out from the following text, "Śāṇḍilya, having obtained no satisfaction in all the Vedas with their subsidiary branches of knowledge, studied the Pāñcharātra scripture", that no sure basis for the highest object of human pursuit was obtained in the Vedas with their subsidiary branches of knowledge—that (loud proclamation) has issued forth merely from the faith of those who have never smelt the sentences of the Vedas and never considered the host of their elaborations and principles of interpretation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किसी का जो यह कथन है कि— "शांडिल्य ऋषि ने अङ्गों सहित वेदों में पुरुषार्थ निष्ठा न देखकर पांचरात्र शास्त्र का अध्ययन किया"—इस वाक्य से वेद वेदांग में पुरुषार्थ निष्ठा की अनुपलब्धि कही गई है, इसलिए यह तन्त्र वेद विरुद्ध है। उन कहने वालों ने वस्तुतः वेदों को सूंघा तक नहीं और न वे वेदानुकूल युक्तियों से ही परिचित हैं, उनमें केवल श्रद्धामात्र ही है, जिसके आधार पर वे ऐसा अनर्गल प्रलाप करते हैं।
 </details>
 </details>
 
@@ -1028,9 +1097,22 @@ And that loud proclamation of some persons that this system is opposed to the Ve
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 When the Veda says, 'Morning after morning those speak untruth who make the Agnihotra offering before sunrise,' it is understood that the censure there passed on the offering before sunrise is really meant to glorify the offering after sunrise. We meet with a similar case in the 'bhūma-vidyā' (Cḥ. Up. VII, 2). There at the beginning Nārada says, 'I know the R̥g-veda, the Yajur-veda, the Sāma-veda, the Ātharvaṇa as the fourth, the Itihāsa-purāṇa as the fifth,' and so on, enumerating all the various branches of knowledge, and finally summing up 'with all this I know the mantras only, I do not know the Self.' Now this declaration of the knowledge of the Self not being attainable through any branch of knowledge except the knowledge of the Bhūman evidently has no other purpose but to glorify this latter knowledge, which is about to be expounded. Or else Nārada's words refer to the fact that from the Veda and its auxiliary disciplines he had not obtained the knowledge of the highest Reality. Analogous to this is the case of Sāṇḍilya's alleged objection to the Veda.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been stated that the criticism of the fire sacrifice before sunrise in the statement, "Those who make the agnihotra sacrifice before sunrise, they utter lies morning after morning" (Ait. Br. V. 31. 6), is intended for the praise of the fire sacrifice after sunrise. In the context of the Bhūmavidyā (Chhānd. Up. VII.), in the passage which begins with, "Reverend sir, I have studied the Ṛgveda, the Yajurveda, the Sāmaveda, the Ātharvaṇa as the fourth, and fifthly the itihāsas and purāṇas" (Chhānd. Up. VII. 1. 2), enumerates all the sources of knowledge and ends with "I, being such a person, reverend sir, am only a knower of Vedic texts and not the knower of the Ātman" (Chhānd. Up. VII. 1. 3), it is stated by Nārada that there was no gaining of the knowledge of the Ātman in all the branches of knowledge other than the Bhūmavidyā: this is intended to praise the Bhūmavidyā to be expounded thereafter. Or else this argument of Nārada is with reference to his failure to attain that Supreme Reality, which is taught in the Vedas with their subsidiary branches of study. It is made out by the mention later on of the Reality, the Supreme Brahman who is called Vāsudeva and is to be known from the Vedānta, that similar is the case with Śāṇḍilya.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेद की युक्ति का एक उदाहरण जैसे— "जो सूर्योदय के पूर्व हवन करते हैं, वे नित्य प्रातः काल झूठ बोलते हैं" ऐसी सूर्योदय पूर्व के हवन की निन्दा का तात्पर्य सूर्योदय के बाद के हवन की प्रशंसा ही है। तथा भूमाविद्या के प्रकरण में नारद ने कहा कि— "भगवन्! मैंने ऋग्, यजु, साम, अथर्व चारों वेद पढ़े तथा पांचवें इतिहास पुराण का भी अध्ययन किया" इत्यादि से सभी विद्याओं का उल्लेख करके "हे भगवन्! मैं मन्त्र वेत्ता तो हूँ किन्तु आत्म वेत्ता नहीं हूँ" इत्यादि में, भूमाविद्या के अतिरिक्त समस्त विद्याओं में आत्म ज्ञान प्राप्ति का अभाव बतलाया गया, वह एक मात्र भूमाविद्या की प्रशंसा के लिए ही है। अथवा अङ्गों सहित वेदों में जो परतत्त्व निहित है, उसको न पा सकने के कारण नारद ने ऐसा कहा, उसी प्रकार शांडिल्य संबंधी कथन भी है—उक्त शांडिल्य सम्बन्धी कथन के ठीक बाद ही वेदांत वेद्य वासुदेव नामक परब्रह्म तत्त्व का उल्लेख है, उससे यही बात सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1051,16 +1133,6 @@ When the Veda says, 'Morning after morning those speak untruth who make the Agni
 अथ अन्यथार्थं वक्ष्यंस् तम् अर्थं दृष्टान्ते शिक्षयति ।  
 **अथवे**ति - तम् एव दार्ष्टान्तिके ऽप्य् आह - **एवम्** इति ।  
 कथम् इदम् अवगम्यत इत्य् अत्राह - **पश्चाद् वेदान्त-वेद्ये**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been stated that the criticism of the fire sacrifice before sunrise in the statement, "Those who make the agnihotra sacrifice before sunrise, they utter lies morning after morning" (Ait. Br. V. 31. 6), is intended for the praise of the fire sacrifice after sunrise. In the context of the Bhūmavidyā (Chhānd. Up. VII.), in the passage which begins with, "Reverend sir, I have studied the Ṛgveda, the Yajurveda, the Sāmaveda, the Ātharvaṇa as the fourth, and fifthly the itihāsas and purāṇas" (Chhānd. Up. VII. 1. 2), enumerates all the sources of knowledge and ends with "I, being such a person, reverend sir, am only a knower of Vedic texts and not the knower of the Ātman" (Chhānd. Up. VII. 1. 3), it is stated by Nārada that there was no gaining of the knowledge of the Ātman in all the branches of knowledge other than the Bhūmavidyā: this is intended to praise the Bhūmavidyā to be expounded thereafter. Or else this argument of Nārada is with reference to his failure to attain that Supreme Reality, which is taught in the Vedas with their subsidiary branches of study. It is made out by the mention later on of the Reality, the Supreme Brahman who is called Vāsudeva and is to be known from the Vedānta, that similar is the case with Śāṇḍilya.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेद की युक्ति का एक उदाहरण जैसे— "जो सूर्योदय के पूर्व हवन करते हैं, वे नित्य प्रातः काल झूठ बोलते हैं" ऐसी सूर्योदय पूर्व के हवन की निन्दा का तात्पर्य सूर्योदय के बाद के हवन की प्रशंसा ही है। तथा भूमाविद्या के प्रकरण में नारद ने कहा कि— "भगवन्! मैंने ऋग्, यजु, साम, अथर्व चारों वेद पढ़े तथा पांचवें इतिहास पुराण का भी अध्ययन किया" इत्यादि से सभी विद्याओं का उल्लेख करके "हे भगवन्! मैं मन्त्र वेत्ता तो हूँ किन्तु आत्म वेत्ता नहीं हूँ" इत्यादि में, भूमाविद्या के अतिरिक्त समस्त विद्याओं में आत्म ज्ञान प्राप्ति का अभाव बतलाया गया, वह एक मात्र भूमाविद्या की प्रशंसा के लिए ही है। अथवा अङ्गों सहित वेदों में जो परतत्त्व निहित है, उसको न पा सकने के कारण नारद ने ऐसा कहा, उसी प्रकार शांडिल्य संबंधी कथन भी है—उक्त शांडिल्य सम्बन्धी कथन के ठीक बाद ही वेदांत वेद्य वासुदेव नामक परब्रह्म तत्त्व का उल्लेख है, उससे यही बात सिद्ध होती है।
 </details>
 </details>
 
@@ -1085,9 +1157,22 @@ It has been stated that the criticism of the fire sacrifice before sunrise in th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the Bhāgavata doctrine is meant to facilitate the understanding of the sense of the Veda which by itself is difficult of comprehension, is declared in the Paramasaṁhita,'I have read the Vedas at length, together with all the various auxiliary branches of knowledge. But in all these I cannot see a clear indication, raised above all doubt, of the way to blessedness, whereby I might reach perfection'; and 'The wise Lord Hari, animated by kindness for those devoted to him, extracted the essential meaning of all the Vedānta-texts and condensed it in an easy form.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is stated in the Parama Saṁhitā that the Pāñcharātra scripture is begun for easy understanding of the meaning of the Vedas, on account of its being difficult to understand: "Sir, the Vedas with their subsidiary branches of study and with the auxiliaries of these latter and with elaborations have been studied. The auxiliaries, with logical arguments, have been heard by me (from a teacher). And in all these, I do not see anywhere as free from doubt any path to perfection by which success will be attained". And also: "In the manner in which the auspicious Lord Hari, who is full of knowledge, seized the essence from the Vedāntas and out of compassion for the devotees summarized them so as to make them easy...".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऐसे ही वेदार्थ की दुर्ज्ञेयता के कारण सुगम बोध के लिए पांचरात्र शास्त्र के प्रारंभ में परम संहिता में कहा गया कि— "भगवन्! अङ्गों सहित वेदों का अध्ययन किया, तथा वाक्ययुक्ति विशिष्ट वेदांगों का भी श्रवण किया, किन्तु उनमें असंशयित ऐसा श्रेयोमार्ग नहीं पाया, जिससे कि सिद्धि हो सके", "भगवान हरि ने स्वयं वेदों का सारतत्त्व संग्रह करके, भक्तों पर कृपावश, सहज ज्ञान प्राप्ति के लिए संक्षिप्त किया"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1136,16 +1221,6 @@ That the Bhāgavata doctrine is meant to facilitate the understanding of the sen
 > स्कन्ध-भूता ऋग्-आद्यास् ते शाखा-भूतास् तथा मुने ॥
 इत्यादि द्रष्टव्यम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is stated in the Parama Saṁhitā that the Pāñcharātra scripture is begun for easy understanding of the meaning of the Vedas, on account of its being difficult to understand: "Sir, the Vedas with their subsidiary branches of study and with the auxiliaries of these latter and with elaborations have been studied. The auxiliaries, with logical arguments, have been heard by me (from a teacher). And in all these, I do not see anywhere as free from doubt any path to perfection by which success will be attained". And also: "In the manner in which the auspicious Lord Hari, who is full of knowledge, seized the essence from the Vedāntas and out of compassion for the devotees summarized them so as to make them easy...".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऐसे ही वेदार्थ की दुर्ज्ञेयता के कारण सुगम बोध के लिए पांचरात्र शास्त्र के प्रारंभ में परम संहिता में कहा गया कि— "भगवन्! अङ्गों सहित वेदों का अध्ययन किया, तथा वाक्ययुक्ति विशिष्ट वेदांगों का भी श्रवण किया, किन्तु उनमें असंशयित ऐसा श्रेयोमार्ग नहीं पाया, जिससे कि सिद्धि हो सके", "भगवान हरि ने स्वयं वेदों का सारतत्त्व संग्रह करके, भक्तों पर कृपावश, सहज ज्ञान प्राप्ति के लिए संक्षिप्त किया"।
-</details>
 </details>
 
 ## पाञ्चरात्रतन्त्रप्रणयने भगवतस्तात्पर्यम्
@@ -1164,9 +1239,24 @@ It is stated in the Parama Saṁhitā that the Pāñcharātra scripture is begun
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The incontrovertible fact then is as follows. The Lord who is known from the Vedānta-texts, i.e. Vāsudeva, called there the highest Brahman – who is antagonistic to all evil, whose nature is of uniform excellence, who is an ocean, as it were, of unlimited exalted qualities, such as infinite intelligence, bliss, and so on, all whose purposes come true – perceiving that those devoted to him, according as they are differently placed in the four castes and the four stages of life, are intent on the different ends of life, viz. religious observances, wealth, pleasure, and final release; and recognising that the Vedas – which teach the truth about his own nature, his glorious manifestations, the means of rendering him propitious and the fruits of such endeavour – are difficult to fathom by all beings other than himself, whether gods or men, since those Vedas are divided into R̥k, Yajus, Sāman, and Atharvan; and being animated by infinite pity, tenderness, and magnanimity; with a view to enable his devotees to grasp the true meaning of the Vedas, himself composed the Pañcarātra-śāstra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore He (i.e., the well known) auspicious Lord, Vāsudeva, who is to be known solely from the Vedas, who has the name of the Supreme Brahman, who is the opposite of all that is evil and the sole seat of auspiciousness, who is infinite, who is an ocean of immeasurable generous qualities like knowledge and bliss, and who wills the truth, (He) observed the devotees arranged according to the system of the four castes and the four stages of life and desiring the objectives of human pursuit known as virtue, wealth, enjoyment and final release; being the shoreless ocean of mercy, condescension and motherly affection, He understood that the Vedas, which teach the truth regarding His nature, His glory and His worship and its fruits, which are divided into the Ṛk, the Yajus, the Sāman and the Atharvan divisions, which contain innumerable branches, and which are in the form of commandments, panegyrics and hymns—are difficult to understand by all other than Himself, be they gods or men; He himself (therefore) created the Pāñcharātra scripture which teaches the truth about their (i.e., the Vedas') teachings. Thus it (i.e., the Pāñcharātra) is faultless.
+
+> **Note 969:** Rāmānuja has in mind a possible argument that the Pāñcharātra, even if composed by the Supreme Lord, may be meant to deceive and delude, like the Buddhist teachings. The answer is that the Lord's intention now is to save His devotees by presenting them with the teachings of the Veda in an easily intelligible form, and not to punish the opponents of the Veda. His qualities are auspicious; and the Veda, the only source of knowledge about Him, declares Him to be free of all evil.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सारांश यह है कि अपार करुणा, वात्सल्य और सौशील्य के महासागर, वेदैकवेद्य, हीनतारहित, कल्याणैकतान, अनंत ज्ञान आनंद आदि अपरिमित उदार गुणों के सागर, सत्यसंकल्प परब्रह्म वासुदेव ने चारों वर्णों और आश्रमों की व्यवस्था के अनुरूप अपने भक्तों को धर्म, अर्थ, काम, मोक्ष पुरुषार्थ प्राप्ति के लिए उत्सुक देखकर अपने स्वरूप, विभूति, आराधना और आराधना के फल के प्रतिपादक, ऋग्, यजु, साम, अथर्व आदि रूपों में विभक्त असंख्य शाखावाले, विधि, अर्थवाद और मंत्र वाले वेदों को अपने से भिन्न समस्त देव, मनुष्य आदि के लिए दुर्विज्ञेय समझकर सुबोध पंचरात्र शास्त्र का स्वयं ही निर्माण किया। इसलिए यह शास्त्र अनवद्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1237,18 +1327,6 @@ The incontrovertible fact then is as follows. The Lord who is known from the Ved
 दुष्कृद्-विनाशार्थ-प्रवृत्त-श्रुति-विरुद्धार्थ-प्रतिपादक-प्रमाण-भूत-प्रबन्धान्तर-निन्दित-बुद्धागमादि-साम्य-बुद्धिः श्री-पञ्चरात्र-शास्त्र-समीपं नासादयतीत्य् अर्थः,  
 एवं परोक्ताप्रामाण्य-हेतुर् निराकृतः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore He (i.e., the well known) auspicious Lord, Vāsudeva, who is to be known solely from the Vedas, who has the name of the Supreme Brahman, who is the opposite of all that is evil and the sole seat of auspiciousness, who is infinite, who is an ocean of immeasurable generous qualities like knowledge and bliss, and who wills the truth, (He) observed the devotees arranged according to the system of the four castes and the four stages of life and desiring the objectives of human pursuit known as virtue, wealth, enjoyment and final release; being the shoreless ocean of mercy, condescension and motherly affection, He understood that the Vedas, which teach the truth regarding His nature, His glory and His worship and its fruits, which are divided into the Ṛk, the Yajus, the Sāman and the Atharvan divisions, which contain innumerable branches, and which are in the form of commandments, panegyrics and hymns—are difficult to understand by all other than Himself, be they gods or men; He himself (therefore) created the Pāñcharātra scripture which teaches the truth about their (i.e., the Vedas') teachings. Thus it (i.e., the Pāñcharātra) is faultless.
-
-> **Note 969:** Rāmānuja has in mind a possible argument that the Pāñcharātra, even if composed by the Supreme Lord, may be meant to deceive and delude, like the Buddhist teachings. The answer is that the Lord's intention now is to save His devotees by presenting them with the teachings of the Veda in an easily intelligible form, and not to punish the opponents of the Veda. His qualities are auspicious; and the Veda, the only source of knowledge about Him, declares Him to be free of all evil.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सारांश यह है कि अपार करुणा, वात्सल्य और सौशील्य के महासागर, वेदैकवेद्य, हीनतारहित, कल्याणैकतान, अनंत ज्ञान आनंद आदि अपरिमित उदार गुणों के सागर, सत्यसंकल्प परब्रह्म वासुदेव ने चारों वर्णों और आश्रमों की व्यवस्था के अनुरूप अपने भक्तों को धर्म, अर्थ, काम, मोक्ष पुरुषार्थ प्राप्ति के लिए उत्सुक देखकर अपने स्वरूप, विभूति, आराधना और आराधना के फल के प्रतिपादक, ऋग्, यजु, साम, अथर्व आदि रूपों में विभक्त असंख्य शाखावाले, विधि, अर्थवाद और मंत्र वाले वेदों को अपने से भिन्न समस्त देव, मनुष्य आदि के लिए दुर्विज्ञेय समझकर सुबोध पंचरात्र शास्त्र का स्वयं ही निर्माण किया। इसलिए यह शास्त्र अनवद्य है।
-</details>
 </details>
 
 ## परकीये व्याख्याने सूत्राक्षराननुगुणता – तद्विरोधश्च
@@ -1263,9 +1341,22 @@ Therefore He (i.e., the well known) auspicious Lord, Vāsudeva, who is to be kno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The author of the Sūtras (Vyāsa)--who first composed the Sūtras, the purport of which it is to set forth the arguments establishing the Vedānta doctrine, and then the Bhārata-saṁhitā (i.e. the Mahābhārata) in a hundred thousand ślokas in order to support thereby the teaching of the Veda – himself says in the chapter called Mokshadharma, which treats of knowledge,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It has been explained by others (like Śaṅkara) that these four aphorisms relate to the denial of the authoritativeness of a part (of the Pāñcharātra doctrine) opposed (to the Vedas); that (explanation) is not in conformity with the words of the aphorism, and is also opposed to the opinion of the author of the Sūtras (i.e., Vyāsa). After writing the aphorisms dealing with the principles of the Vedānta, it has been stated by the author of the Sūtras in the section relating to knowledge in the Mokṣadharma (a portion of the Śāntiparvan of the Mahābhārata expounding the conduct leading to final release), while composing the compilation of the Bhārata consisting of a hundred thousand (verses) for the sake of elaborating the Veda:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जिन्होंने उक्त चारों सूत्रों की, विरुद्धांश प्रामाण्य निषेध परक व्याख्या की है, वह सूत्रार्थ और सूत्रकार के अभिप्राय के विरुद्ध है। सूत्रकार ने वेदांत व्याख्या के नियम के प्रकाशक ब्रह्मसूत्रों की रचना करके, वेदों की वास्तविक विवेचना करने वाली महाभारत की एक लाख श्लोकों की संहिता बनाई, उसी के मोक्षधर्म के ज्ञान कांड में—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1297,16 +1388,6 @@ The author of the Sūtras (Vyāsa)--who first composed the Sūtras, the purport 
 **वेदान्त-न्यायाभिधायीनी**ति - **वेदोपबृंहणाय चे**ति ।  
 अधीत-शाखार्थस्य संशय-विपर्ययादि-निरासको न्यायः,  
 अनधीत-शाखार्थैक-कण्ठ्येनाधीत-शाखार्थ-ज्ञानम् उपबृंहणम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It has been explained by others (like Śaṅkara) that these four aphorisms relate to the denial of the authoritativeness of a part (of the Pāñcharātra doctrine) opposed (to the Vedas); that (explanation) is not in conformity with the words of the aphorism, and is also opposed to the opinion of the author of the Sūtras (i.e., Vyāsa). After writing the aphorisms dealing with the principles of the Vedānta, it has been stated by the author of the Sūtras in the section relating to knowledge in the Mokṣadharma (a portion of the Śāntiparvan of the Mahābhārata expounding the conduct leading to final release), while composing the compilation of the Bhārata consisting of a hundred thousand (verses) for the sake of elaborating the Veda:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जिन्होंने उक्त चारों सूत्रों की, विरुद्धांश प्रामाण्य निषेध परक व्याख्या की है, वह सूत्रार्थ और सूत्रकार के अभिप्राय के विरुद्ध है। सूत्रकार ने वेदांत व्याख्या के नियम के प्रकाशक ब्रह्मसूत्रों की रचना करके, वेदों की वास्तविक विवेचना करने वाली महाभारत की एक लाख श्लोकों की संहिता बनाई, उसी के मोक्षधर्म के ज्ञान कांड में—
 </details>
 </details>
 
@@ -1340,9 +1421,24 @@ It has been explained by others (like Śaṅkara) that these four aphorisms rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'If a householder, or a Brahmacārin, or a hermit, or a mendicant wishes to achieve success, what deity should he worship?' and so on; explains then at great length the Pañcarātra system, and then says, 'From the lengthy Bhārata story, comprising one hundred thousand ślokas, this body of doctrine has been extracted, with the churning-staff of mind, as butter is churned from curds – as butter from milk, as the Brahmaṇa from men, as the Āraṇyaka from the Vedas, as Amr̥ta from medicinal herbs.--This great Upanishad, consistent with the four Vedas, in harmony with Sānkhya and Yoga, was called by him by the name of Pañcarātra. This is excellent, this is Brahman, this is supremely beneficial. Fully agreeing with the R̥k, the Yajus, the Sāman, and the Atharvān-giras, this doctrine will be truly authoritative.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"The householder, the student, one leading a retired life in the forest and the mendicant (ascetic)—if he (i.e., any of these) desires to attain perfection, which deity should he worship?" (M. B. XII. 342. 1.) Beginning thus, he (the Sūtrakāra) expounds the scheme of the Pāñcharātra system by means of a long section, and declares thus: "This has been extracted from the long story of the Bhārata, running to a hundred thousand (stanzas), by using the mind as a churn, even as ghee is extracted from curds, as butter from curds, as the Brāhmaṇa from bipeds, as the Āraṇyaka from the Vedas, as nectar from medicinal herbs" (M. B. XII. 353. 11–12); "This is a great Upaniṣad. It is connected with the four Vedas along with the settled doctrines of the Sāṅkhya and the Yoga. It is called the Pāñcharātra" (M. B. XII. 348. 62); "This is prosperity, this is the sacred text, this is the highest good." (M. B. XII. 343. 33); "It is consistent with the Ṛgveda, the Yajurveda and the Sāmaveda as well as with the hymns of the Atharvaveda" (M. B. XII. 343. 41); and "It will become an authority, indeed this is the law" (M. B. XII. 343. 45).
+
+> **Note 970:** The question is asked of Bhīṣma by Yudhiṣṭhira. In answer thereto, Bhīṣma tells many legends and stories embodying traditional teachings. This is followed by similar instruction from Vaiśampāyana to Janamejaya. At the centre of them all is the Sāttvata or Pāñcharātra system, which is commended in various ways. The quotations from the M.B. reveal variations in readings.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"गृहस्थ, ब्रह्मचारी, वानप्रस्थी और संन्यासी, जो भी सिद्धि प्राप्ति की इच्छा करते हैं वे किस देवता का अर्चन करें?" इत्यादि से प्रारंभ करके बड़े सुव्यवस्थित ढंग से पंचरात्र शास्त्र का प्रतिपादन इस प्रकार किया है— "दही से निकले घी की तरह, दही से निकले नवनीत की तरह, द्विपदों में श्रेष्ठ ब्राह्मण की तरह, वेदों में आरण्यक की तरह, औषधियों से निकले अमृत की तरह, अपनी बुद्धि रूपी मथानी की सहायता से एक लाख श्लोक वाले आख्यायिका प्रधान महाभारतरूपी दही से यह पांचरात्र शास्त्र निकाला है। चारों वेदों के सार से युक्त यह महोपनिषद्, सांख्य योग के सिद्धान्त सहित "पंचरात्र" शब्द से वर्णित है। यही श्रेय, यही ब्रह्म, यही सर्वश्रेष्ठ हित तथा यही ऋग्, यजु, साम और अथर्व वेद से सेवित तत्त्व का प्रामाणिक अनुशासन करने वाला है।"
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1363,18 +1459,6 @@ It has been explained by others (like Śaṅkara) that these four aphorisms rela
 **इदं ब्रह्म** - एतद्-उक्तम् एव परम-प्राप्यं ब्रह्म,  
 **इदम् अनुत्तमं हितम्** - अपवर्ग-साधनम् इत्य् अर्थः ।  
 **अथर्वाङ्गिरसैः** - अथर्वणा अङ्गिरसा च दृष्टैर् अथर्व-वेद-प्रदेशैः ऋग्-आदि-शब्दैस् तत्-तद्-अर्थो ऽभिप्रेतः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"The householder, the student, one leading a retired life in the forest and the mendicant (ascetic)—if he (i.e., any of these) desires to attain perfection, which deity should he worship?" (M. B. XII. 342. 1.) Beginning thus, he (the Sūtrakāra) expounds the scheme of the Pāñcharātra system by means of a long section, and declares thus: "This has been extracted from the long story of the Bhārata, running to a hundred thousand (stanzas), by using the mind as a churn, even as ghee is extracted from curds, as butter from curds, as the Brāhmaṇa from bipeds, as the Āraṇyaka from the Vedas, as nectar from medicinal herbs" (M. B. XII. 353. 11–12); "This is a great Upaniṣad. It is connected with the four Vedas along with the settled doctrines of the Sāṅkhya and the Yoga. It is called the Pāñcharātra" (M. B. XII. 348. 62); "This is prosperity, this is the sacred text, this is the highest good." (M. B. XII. 343. 33); "It is consistent with the Ṛgveda, the Yajurveda and the Sāmaveda as well as with the hymns of the Atharvaveda" (M. B. XII. 343. 41); and "It will become an authority, indeed this is the law" (M. B. XII. 343. 45).
-
-> **Note 970:** The question is asked of Bhīṣma by Yudhiṣṭhira. In answer thereto, Bhīṣma tells many legends and stories embodying traditional teachings. This is followed by similar instruction from Vaiśampāyana to Janamejaya. At the centre of them all is the Sāttvata or Pāñcharātra system, which is commended in various ways. The quotations from the M.B. reveal variations in readings.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"गृहस्थ, ब्रह्मचारी, वानप्रस्थी और संन्यासी, जो भी सिद्धि प्राप्ति की इच्छा करते हैं वे किस देवता का अर्चन करें?" इत्यादि से प्रारंभ करके बड़े सुव्यवस्थित ढंग से पंचरात्र शास्त्र का प्रतिपादन इस प्रकार किया है— "दही से निकले घी की तरह, दही से निकले नवनीत की तरह, द्विपदों में श्रेष्ठ ब्राह्मण की तरह, वेदों में आरण्यक की तरह, औषधियों से निकले अमृत की तरह, अपनी बुद्धि रूपी मथानी की सहायता से एक लाख श्लोक वाले आख्यायिका प्रधान महाभारतरूपी दही से यह पांचरात्र शास्त्र निकाला है। चारों वेदों के सार से युक्त यह महोपनिषद्, सांख्य योग के सिद्धान्त सहित "पंचरात्र" शब्द से वर्णित है। यही श्रेय, यही ब्रह्म, यही सर्वश्रेष्ठ हित तथा यही ऋग्, यजु, साम और अथर्व वेद से सेवित तत्त्व का प्रामाणिक अनुशासन करने वाला है।"
 </details>
 </details>
 
@@ -1400,9 +1484,22 @@ It has been explained by others (like Śaṅkara) that these four aphorisms rela
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The terms Sānkhya and Yoga here denote the concentrated application of knowledge and of works. As has been said, 'By the application of knowledge on the part of the Sānkhya, and of works on the part of the Yogins.' And in the Bhīshmaparvan we read, 'By Brahmaṇas, Kshattriyas, Vaiśyas and Śūdras, Mādhava is to be honoured, served and worshipped – he who was proclaimed by Sankarshaṇa in agreement with the Sātvata law.'--How then could these utterances of Bādarāyaṇa, the foremost among all those who understand the teaching of the Veda, be reconciled with the view that in the Sūtras he maintains the non-authoritativeness of the Sātvata doctrine, the purport of which is to teach the worship of, and meditation on, Vāsudeva, who is none other than the highest Brahman known from the Vedānta-texts?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+By the terms, 'Sāṅkhya' and 'Yoga', jñānayoga and karmayoga are meant, as stated in "the jñānayoga of the Sāṅkhyas and the karmayoga of the Yogins" (B. G. III. 3). In the Bhīṣma parvan also (it is stated): "Mādhava (i.e., the Lord), who has been sung by Saṅkarṣaṇa, is to be worshipped, served and honoured according to the rules of the Sāttvatas by Brahmins, Kṣatriyas, Vaiśyas and Śūdras well known through their qualities" (M. B. VI. 66. 39–40). How can Bādarāyaṇa, who speaks this, and is the foremost among the knowers of the Veda, speak against the authoritativeness of the Sāttvata (i.e., the Pāñcharātra) system, which is devoted to an exposition of meditation, worship and such other things in regard to Vāsudeva, who is the Supreme Brahman to be known from the Vedānta?
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यहाँ सांख्य और योग शब्द से ज्ञान और कर्म योग समझना चाहिए—जैसा कि— "ज्ञान योग से सांख्य तथा कर्म योग से योग, तात्पर्य है" इस वाक्य से निश्चित होता है। भीष्मपर्व में भी इसी प्रकार कहा गया कि— "ब्राह्मण, क्षत्रिय, वैश्य और शूद्रों के लिए, संकर्षण द्वारा गीत माधव ही सात्वत विधि के अनुसार अर्च्य, सेव्य और पूज्य कहे गए हैं।" वेदज्ञों के अग्रगण्य भगवान बादरायण ही ऐसा कहें और स्वयं वे ही वेदांत वेद्य परब्रह्मस्वरूप भगवान वासुदेव की उपासना-अर्चना के प्रतिपादन में तत्पर सात्वत शास्त्र को अप्रामाणिक बतलावें, ऐसा कैसे संभव है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1414,16 +1511,6 @@ The terms Sānkhya and Yoga here denote the concentrated application of knowledg
 
 साङ्ख्य-योग-शब्दौ व्याचष्टे ।  
 **साङ्ख्ये**ति - कर्म-ज्ञान-योगोपेतम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-By the terms, 'Sāṅkhya' and 'Yoga', jñānayoga and karmayoga are meant, as stated in "the jñānayoga of the Sāṅkhyas and the karmayoga of the Yogins" (B. G. III. 3). In the Bhīṣma parvan also (it is stated): "Mādhava (i.e., the Lord), who has been sung by Saṅkarṣaṇa, is to be worshipped, served and honoured according to the rules of the Sāttvatas by Brahmins, Kṣatriyas, Vaiśyas and Śūdras well known through their qualities" (M. B. VI. 66. 39–40). How can Bādarāyaṇa, who speaks this, and is the foremost among the knowers of the Veda, speak against the authoritativeness of the Sāttvata (i.e., the Pāñcharātra) system, which is devoted to an exposition of meditation, worship and such other things in regard to Vāsudeva, who is the Supreme Brahman to be known from the Vedānta?
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यहाँ सांख्य और योग शब्द से ज्ञान और कर्म योग समझना चाहिए—जैसा कि— "ज्ञान योग से सांख्य तथा कर्म योग से योग, तात्पर्य है" इस वाक्य से निश्चित होता है। भीष्मपर्व में भी इसी प्रकार कहा गया कि— "ब्राह्मण, क्षत्रिय, वैश्य और शूद्रों के लिए, संकर्षण द्वारा गीत माधव ही सात्वत विधि के अनुसार अर्च्य, सेव्य और पूज्य कहे गए हैं।" वेदज्ञों के अग्रगण्य भगवान बादरायण ही ऐसा कहें और स्वयं वे ही वेदांत वेद्य परब्रह्मस्वरूप भगवान वासुदेव की उपासना-अर्चना के प्रतिपादन में तत्पर सात्वत शास्त्र को अप्रामाणिक बतलावें, ऐसा कैसे संभव है?
 </details>
 </details>
 
@@ -1445,9 +1532,22 @@ By the terms, 'Sāṅkhya' and 'Yoga', jñānayoga and karmayoga are meant, as s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 But other passages in the Mahābhārata, such as 'There is the Sānkhya, the Yoga, the Pañcarātra, the Vedas, and the Paśupata doctrine; do all these rest on one and the same basis, or on different ones?' and so on, declare that the Sānkhya and other doctrines also are worthy of regard, while yet in the Śārīraka Sūtras those very same doctrines are formally refuted. Why, therefore, should not the same hold good in the case of the Bhāgavata doctrine?--Not so, we reply. In the Mahābhārata also Bādarayaṇa applies to the Sānkhya and other doctrines the same style of reasoning as in the Sūtras.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+But in passages like "The Sāṅkhya, the Yoga, the Pāñcharātra, the Vedas, the Pāśupata also...... do these teach the same thing, O sage, or do they teach differently?" (M. B. XII. 359. 1–2), it is stated that the Sāṅkhya and others deserve to be accepted. But in the Science of the Embodied (i.e., the Vedānta-Sūtras) the Sāṅkhya and others are condemned. It may be said that therefore this system also is equivalent to them. It is replied, "No". There, too, this principle stated in the Science of the Embodied is applied.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कहते हैं कि— "सांख्य, योग, पंचरात्र, वेद, पाशुपत—ये सब क्या एक ही निष्ठ हैं अथवा पृथङ्निष्ठ हैं?" इत्यादि वाक्यों में सांख्य आदि का तो आदर किया गया है, और शारीरक ब्रह्मसूत्र में इन सांख्य आदि का प्रतिषेध किया गया है, इसलिए यह पांचरात्र तंत्र भी उसी के तुल्य है। नहीं ऐसा कहना ठीक नहीं, शारीरक सूत्रों की युक्तियों की तरह वहाँ भी युक्तिपूर्ण प्रस्तावना की गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1468,16 +1568,6 @@ But other passages in the Mahābhārata, such as 'There is the Sānkhya, the Yog
 **यतस् तत्रापी**ति ।  
 साङ्ख्यादीनां वेदाविरुद्धांशे प्रामाण्यम्, कृत्स्नाविरुद्धस्य श्री-पञ्चरात्रस्य कार्त्स्न्येन प्रामाण्यम् इति न्यायम् अवतारयतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-But in passages like "The Sāṅkhya, the Yoga, the Pāñcharātra, the Vedas, the Pāśupata also...... do these teach the same thing, O sage, or do they teach differently?" (M. B. XII. 359. 1–2), it is stated that the Sāṅkhya and others deserve to be accepted. But in the Science of the Embodied (i.e., the Vedānta-Sūtras) the Sāṅkhya and others are condemned. It may be said that therefore this system also is equivalent to them. It is replied, "No". There, too, this principle stated in the Science of the Embodied is applied.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कहते हैं कि— "सांख्य, योग, पंचरात्र, वेद, पाशुपत—ये सब क्या एक ही निष्ठ हैं अथवा पृथङ्निष्ठ हैं?" इत्यादि वाक्यों में सांख्य आदि का तो आदर किया गया है, और शारीरक ब्रह्मसूत्र में इन सांख्य आदि का प्रतिषेध किया गया है, इसलिए यह पांचरात्र तंत्र भी उसी के तुल्य है। नहीं ऐसा कहना ठीक नहीं, शारीरक सूत्रों की युक्तियों की तरह वहाँ भी युक्तिपूर्ण प्रस्तावना की गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1491,9 +1581,24 @@ But in passages like "The Sāṅkhya, the Yoga, the Pāñcharātra, the Vedas, t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The question, asked in the passage quoted, means 'Do the Sānkhya, the Yoga, the Paśupata, and the Pañcarātra set forth one and the same reality, or different ones? If the former, what is that reality? If the latter, they convey contradictory doctrines, and, as reality is not something which may be optionally assumed to be either such or such, one of those doctrines only can be acknowledged as authoritative, and the question then arises which is to be so acknowledged?'--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The meaning of the question, "Do these teach the same thing, or do they teach differently?" is this. Are the Sāṅkhya, the Yoga, the Pāśupata, the Veda and the Pāñcharātra devoted to the exposition of one and the same reality, or do they relate to the exposition of different entities? If they are devoted to the exposition of one reality, what is that single reality? When they are devoted to the exposition of different entities, then, because of their being devoted to the exposition of principles conflicting with one another, and because it is impossible for any ambiguity to arise in regard to the reality, only one authority deserves acceptance. What is that one (authority)?
+
+> **Note 971:** The truth is only one in spite of the varied views of the different systems. Different views are tenable only in regard to ritual or worship, but not in regard to the Ultimate Reality. So, the Veda being the sole authority for knowledge about this Reality, whatever is uncontradicted by the Veda is acceptable in every system. No principle or teaching of the Pāñcharātra is contradicted by the Veda, and so it is wholly accepted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"किमेतान्येकनिष्ठानि पृथङ्निष्ठानि वा" इत्यादि प्रश्न का तात्पर्य है कि सांख्य, योग, पाशुपत, वेद, पांचरात्र आदि शास्त्र क्या एक ही तत्त्व का प्रतिपादन करते हैं अथवा भिन्न-भिन्न तत्त्वों का? यदि एक का ही प्रतिपादन करते हैं तो वह एक तत्त्व क्या है? यदि भिन्न-भिन्न का प्रतिपादन करते हैं तो परस्पर विरुद्ध होने से उनमें प्रमाण रूप से किसी एक को ही स्वीकारा जा सकता है, सो वह एक कौन सा है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1513,18 +1618,6 @@ The question, asked in the passage quoted, means 'Do the Sānkhya, the Yoga, the
 **किम् एतानी**ति - एक-तत्त्व-प्रतिपादन-परत्वे प्रमेय-विशेष-बुभुत्सा, पृथक्-तत्त्व-प्रतिपादन-परत्वे प्रमाण-विशेष-बुभुत्सा ।  
 "अतिरात्रं षोडशिनं गृह्णाति", "उदिते जुहोति, अनुदिते जुहोति", "व्रीहिभिर् यजेत, यवैर् यजेत" इत्यादिष्व् अधिकारि-भेदेन काल-भेदेन फल-भेदेन विकल्पः सम्भवत्य् अनुष्ठाने,  
 सिद्ध-वस्तुनि तु विकल्पायोग्यत्वम् आहेति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The meaning of the question, "Do these teach the same thing, or do they teach differently?" is this. Are the Sāṅkhya, the Yoga, the Pāśupata, the Veda and the Pāñcharātra devoted to the exposition of one and the same reality, or do they relate to the exposition of different entities? If they are devoted to the exposition of one reality, what is that single reality? When they are devoted to the exposition of different entities, then, because of their being devoted to the exposition of principles conflicting with one another, and because it is impossible for any ambiguity to arise in regard to the reality, only one authority deserves acceptance. What is that one (authority)?
-
-> **Note 971:** The truth is only one in spite of the varied views of the different systems. Different views are tenable only in regard to ritual or worship, but not in regard to the Ultimate Reality. So, the Veda being the sole authority for knowledge about this Reality, whatever is uncontradicted by the Veda is acceptable in every system. No principle or teaching of the Pāñcharātra is contradicted by the Veda, and so it is wholly accepted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"किमेतान्येकनिष्ठानि पृथङ्निष्ठानि वा" इत्यादि प्रश्न का तात्पर्य है कि सांख्य, योग, पाशुपत, वेद, पांचरात्र आदि शास्त्र क्या एक ही तत्त्व का प्रतिपादन करते हैं अथवा भिन्न-भिन्न तत्त्वों का? यदि एक का ही प्रतिपादन करते हैं तो वह एक तत्त्व क्या है? यदि भिन्न-भिन्न का प्रतिपादन करते हैं तो परस्पर विरुद्ध होने से उनमें प्रमाण रूप से किसी एक को ही स्वीकारा जा सकता है, सो वह एक कौन सा है?
 </details>
 </details>
 
@@ -1548,9 +1641,24 @@ The meaning of the question, "Do these teach the same thing, or do they teach di
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The answer to the question is given in the passage beginning, 'Know, O royal Sage, all those different views. The promulgator of the Sānkhya is Kapila,' &c. Here the human origin of the Sānkhya, Yoga, and Pāśupata is established on the ground of their having been produced by Kapila, Hiraṇyagarbha, and Paśupati. Next the clause 'Aparāntatamas is said to be the teacher of the Vedas' intimates the non-human character of the Vedas; and finally the clause 'Of the whole Pañcarātra, Nārāyaṇa himself is the promulgator' declares that Nārāyaṇa himself revealed the Pañcarātra doctrine.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Giving a reply to this, he begins, "O, royal sage, learn these systems of knowledge, these many creeds. The teacher of the Sāṅkhya is Kapila" (M. B. XII. 359. 64–5). He then shows that the Sāṅkhya, the Yoga, and the Pāśupata are due to individual authors, because of their having been taught by Kapila, Hiraṇyagarbha and Paśupati. He declares the Vedas to have been composed by no embodied self: "He, the teacher of the Veda, is called Avāntaratapas" (M. B. XII. 359. 66); and then he declares that Nārāyaṇa Himself is the teacher of the Pāñcharātra thus: "Nārāyaṇa Himself is the teacher of the whole of the Pāñcharātra" (M. B. XII. 359. 68).
+
+> **Note 972:** In M. B. (XII. 359), Nārāyaṇa's word is said to have incarnated as Apāntaratamas—there is a slight variation in this name—who arranged the Vedas and later reincarnated as Vyāsa.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रश्न का उत्तर देते हुए— "हे राजर्षि! ये विभिन्न मतानुयायियों के ज्ञान जानो, उनमें सांख्य के वक्ता कपिल हैं" इत्यादि से प्रारंभ करके— सांख्य, योग और पाशुपत मतों की कपिल, हिरण्यगर्भ और पशुपति प्रणीत पौरुषेयता का प्रतिपादन करके— "वे अवांतरतपा नामक वेदाचार्य कहलाते हैं" इत्यादि से वेदों की अपौरुषेयता दिखलाकर "संपूर्ण पांचरात्र के वक्ता स्वयं नारायण हैं" इत्यादि से स्वयं नारायण को ही पंचरात्र तंत्र का वक्ता बतलाया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1577,18 +1685,6 @@ The answer to the question is given in the passage beginning, 'Know, O royal Sag
 इत्य् एतानि वचनानि आरभ्य-शब्दोपात्तानि,  
 "पञ्चरात्रस्य कृत्स्नस्य वक्ता नारायणः स्वयम्" इति वक्तव्य-वक्तृ-विशेषण-द्वयं श्रूयते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Giving a reply to this, he begins, "O, royal sage, learn these systems of knowledge, these many creeds. The teacher of the Sāṅkhya is Kapila" (M. B. XII. 359. 64–5). He then shows that the Sāṅkhya, the Yoga, and the Pāśupata are due to individual authors, because of their having been taught by Kapila, Hiraṇyagarbha and Paśupati. He declares the Vedas to have been composed by no embodied self: "He, the teacher of the Veda, is called Avāntaratapas" (M. B. XII. 359. 66); and then he declares that Nārāyaṇa Himself is the teacher of the Pāñcharātra thus: "Nārāyaṇa Himself is the teacher of the whole of the Pāñcharātra" (M. B. XII. 359. 68).
-
-> **Note 972:** In M. B. (XII. 359), Nārāyaṇa's word is said to have incarnated as Apāntaratamas—there is a slight variation in this name—who arranged the Vedas and later reincarnated as Vyāsa.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रश्न का उत्तर देते हुए— "हे राजर्षि! ये विभिन्न मतानुयायियों के ज्ञान जानो, उनमें सांख्य के वक्ता कपिल हैं" इत्यादि से प्रारंभ करके— सांख्य, योग और पाशुपत मतों की कपिल, हिरण्यगर्भ और पशुपति प्रणीत पौरुषेयता का प्रतिपादन करके— "वे अवांतरतपा नामक वेदाचार्य कहलाते हैं" इत्यादि से वेदों की अपौरुषेयता दिखलाकर "संपूर्ण पांचरात्र के वक्ता स्वयं नारायण हैं" इत्यादि से स्वयं नारायण को ही पंचरात्र तंत्र का वक्ता बतलाया।
-</details>
 </details>
 
 ## वक्ता नारायणस्स्वयम् इत्यस्याशयाविष्कारः
@@ -1604,9 +1700,22 @@ Giving a reply to this, he begins, "O, royal sage, learn these systems of knowle
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The connected purport of these different clauses is as follows. As the systems of human origin set forth doctrines mutually contradictory, and, moreover, teach what is in conflict with the matter known from the Veda – which, on account of its non-human character, is raised above all suspicion of error and other imperfections – they cannot be accepted as authoritative with regard to anything not depending on human action and choice. Now the matter to be known from the Veda is Nārāyaṇa, who is none other than the highest Brahman. It hence follows that the entities set forth in those different systems – the pradhāna, the soul (purusha), Paśupati, and so on – have to be viewed as real only in so far as Nārāyaṇa, i.e. the highest Brahman, as known from the Vedānta-texts, constitutes their Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This is the intention of him (i.e., the Sūtrakāra) who says thus. It is difficult to concede authority, in respect of reality as it is, to systems of individual origin, on account of their arguments about principles conflicting with one another and on account of their stand against the reality which is to be known only from the Vedas, which are free from the slightest trace of all imperfections like carelessness etc., on account of their superhuman origin; Nārāyaṇa, who is the Supreme Brahman, is to be known from the Veda; hence the reality of every principle taught in the various systems, such as the pradhāna, the puruṣa and Paśupati, is based on their having for their self Nārāyaṇa, who is the Supreme Brahman to be known from the Vedas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इतना कहने का आशय यह है कि— पौरुषेय तंत्रों के परस्पर विरुद्ध वस्तु वादी होने के कारण तथा अपौरुषेय होने से प्रमादादि समस्त दोषों से रहित वेदवेद्य वस्तु के विरुद्ध प्रतिपादन से, वस्तु की यथार्थता में इनको प्रमाण रूप से स्वीकारना कठिन है। वेदवेद्य तत्त्व परब्रह्म नारायण ही हैं, इसलिए उन-उन तन्त्रोक्त प्रधान, पुरुष, पशुपति आदि तत्त्वों को वेदांत वेद्य परब्रह्मस्वरूप नारायणात्मक रूप से ही स्वीकारना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1622,16 +1731,6 @@ The connected purport of these different clauses is as follows. As the systems o
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एभिः फलितम् आह - **एवं वदत** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This is the intention of him (i.e., the Sūtrakāra) who says thus. It is difficult to concede authority, in respect of reality as it is, to systems of individual origin, on account of their arguments about principles conflicting with one another and on account of their stand against the reality which is to be known only from the Vedas, which are free from the slightest trace of all imperfections like carelessness etc., on account of their superhuman origin; Nārāyaṇa, who is the Supreme Brahman, is to be known from the Veda; hence the reality of every principle taught in the various systems, such as the pradhāna, the puruṣa and Paśupati, is based on their having for their self Nārāyaṇa, who is the Supreme Brahman to be known from the Vedas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इतना कहने का आशय यह है कि— पौरुषेय तंत्रों के परस्पर विरुद्ध वस्तु वादी होने के कारण तथा अपौरुषेय होने से प्रमादादि समस्त दोषों से रहित वेदवेद्य वस्तु के विरुद्ध प्रतिपादन से, वस्तु की यथार्थता में इनको प्रमाण रूप से स्वीकारना कठिन है। वेदवेद्य तत्त्व परब्रह्म नारायण ही हैं, इसलिए उन-उन तन्त्रोक्त प्रधान, पुरुष, पशुपति आदि तत्त्वों को वेदांत वेद्य परब्रह्मस्वरूप नारायणात्मक रूप से ही स्वीकारना चाहिए।
 </details>
 </details>
 
@@ -1656,9 +1755,22 @@ This is the intention of him (i.e., the Sūtrakāra) who says thus. It is diffic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This the text directly declares in the passage, 'In all those doctrines it is seen, in accordance with tradition and reasoning, that the lord Narayawa is the only basis.' This means--'To him who considers the entities set forth in those systems with the help of argumentation, it is evident that Nārāyaṇa alone is the basis of all those entities.' In other words, as the entities set forth in those systems are not Brahman, any one who remembers the teaching of texts such as 'all this indeed is Brahman,' 'Nārāyaṇa is all,' which declare Brahman to be the Self of all, comes to the conclusion that Nārāyaṇa alone is the basis of those entities.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence (he) says this also: "In all these systems, O best of kings, according to the scripture and according to the reasoning adopted, the Lord, Nārāyaṇa, is seen to be the firm basis" (M. B. XII. 359. 68–9). The meaning of "according to the scripture and according to the reasoning adopted" is that to one who examines carefully the reality expounded by every scripture according to the method of reasoning adopted therein, Nārāyaṇa is seen to be the firm basis of all such realities; and that to one who believes that everything has the Brahman for its Self on the basis of such (Vedic) statements as, "All this indeed is the Brahman" (Chhānd. Up. III. 14. 1), and "Nārāyaṇa is all", Nārāyaṇa alone will appear as the firm basis of all the entities that are mentioned by the various systems without reference to the Brahman being their Self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त आशय को स्पष्टतः कहा भी है— "समस्त ज्ञान शास्त्र में, शास्त्र और युक्ति के अनुसार ज्ञात होता है कि प्रभु नारायण ही निष्ठा (परम आश्रय) हैं।" इसमें "यथागमं यथान्यायम्" का तात्पर्य है कि— न्यायानुमोदित, तत्तदागमोक्त वस्तु का परामर्श करने पर ज्ञात होता है कि नारायण ही सब वस्तुओं की निष्ठा हैं; "यह सब ब्रह्मस्वरूप है", "सारा जगत् नारायण स्वरूप है" इत्यादि से सबकी ब्रह्मात्मकता का अनुसंधान करने वाले को नारायण ही सबकी निष्ठा प्रतीत होते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1675,16 +1787,6 @@ This the text directly declares in the passage, 'In all those doctrines it is se
 
 न्यायानुगृहीत-वस्तु-परामर्श-स्वरूपम् आह - **अब्रह्मात्मकतये**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence (he) says this also: "In all these systems, O best of kings, according to the scripture and according to the reasoning adopted, the Lord, Nārāyaṇa, is seen to be the firm basis" (M. B. XII. 359. 68–9). The meaning of "according to the scripture and according to the reasoning adopted" is that to one who examines carefully the reality expounded by every scripture according to the method of reasoning adopted therein, Nārāyaṇa is seen to be the firm basis of all such realities; and that to one who believes that everything has the Brahman for its Self on the basis of such (Vedic) statements as, "All this indeed is the Brahman" (Chhānd. Up. III. 14. 1), and "Nārāyaṇa is all", Nārāyaṇa alone will appear as the firm basis of all the entities that are mentioned by the various systems without reference to the Brahman being their Self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त आशय को स्पष्टतः कहा भी है— "समस्त ज्ञान शास्त्र में, शास्त्र और युक्ति के अनुसार ज्ञात होता है कि प्रभु नारायण ही निष्ठा (परम आश्रय) हैं।" इसमें "यथागमं यथान्यायम्" का तात्पर्य है कि— न्यायानुमोदित, तत्तदागमोक्त वस्तु का परामर्श करने पर ज्ञात होता है कि नारायण ही सब वस्तुओं की निष्ठा हैं; "यह सब ब्रह्मस्वरूप है", "सारा जगत् नारायण स्वरूप है" इत्यादि से सबकी ब्रह्मात्मकता का अनुसंधान करने वाले को नारायण ही सबकी निष्ठा प्रतीत होते हैं।
-</details>
 </details>
 
 ## उक्तार्थस्य वचनान्तरेण विशदीकरणम्
@@ -1698,9 +1800,22 @@ Hence (he) says this also: "In all these systems, O best of kings, according to 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As thus it is settled that the highest Brahman, as known from the Vedānta-texts, or Nārāyaṇa, himself is the promulgator of the entire Pañcarātra, and that this system teaches the nature of Nārāyaṇa and the proper way of worshipping him, none can disestablish the view that in the Pañcarātra all the other doctrines are comprised.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, when Nārāyaṇa, who is to be known from the Vedānta and is the Supreme Brahman, is Himself the author of the entire Pāñcharātra, none can find in it (i.e., this system) any similarity with other systems, because it teaches His nature and His worship and is His system.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदांत वेद्य परब्रह्मस्वरूप नारायण ही स्वयं संपूर्ण पंचरात्र के वक्ता हैं, यह तन्त्र उनके स्वरूप और उनकी उपासना का विधायक है, अन्य तन्त्र इसकी समानता नहीं कर सकते।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1711,16 +1826,6 @@ As thus it is settled that the highest Brahman, as known from the Vedānta-texts
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 ततः किम् इत्य् अत्राह - **अतो वेदान्त** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, when Nārāyaṇa, who is to be known from the Vedānta and is the Supreme Brahman, is Himself the author of the entire Pāñcharātra, none can find in it (i.e., this system) any similarity with other systems, because it teaches His nature and His worship and is His system.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदांत वेद्य परब्रह्मस्वरूप नारायण ही स्वयं संपूर्ण पंचरात्र के वक्ता हैं, यह तन्त्र उनके स्वरूप और उनकी उपासना का विधायक है, अन्य तन्त्र इसकी समानता नहीं कर सकते।
 </details>
 </details>
 
@@ -1740,9 +1845,22 @@ Therefore, when Nārāyaṇa, who is to be known from the Vedānta and is the Su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason the Mahābhārata says, 'Thus the Sānkhya-yoga and the Veda and the Āraṇyaka, being members of one another, are called the Pañcarātra,' i.e. the Sānkhya, the Yoga, the Vedas, and the Āraṇyakas, which are members of one another because they are one in so far as aiming at setting forth one Truth, together are called the Pañcarātra.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence there alone it is said: "The Sāṅkhya-Yoga and the Vedāraṇyaka are members of one another: together they are said to become one in the Pāñcharātra" (M. B. XII. 358. 81). The Sāṅkhya and the Yoga are the Sāṅkhya-Yoga; and the Vedas and the Āraṇyakas are the Vedāraṇyaka. These are members of one another; having become one by being devoted to the exposition of the same truth, they are said to be unified as the Pāñcharātra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उस महाभारत में वहीं कहा गया कि— "सांख्य योग, वेद-आरण्यक सब परस्पर अंगांगीभाव से एक होकर पंचरात्र कहे जाते हैं।" सांख्य और योग तथा वेद और आरण्यक, एक ही तत्त्व के प्रतिपादक होने से एकीभूत हैं, ये सब मिलकर एक पंचरात्र कहलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1766,16 +1884,6 @@ For this reason the Mahābhārata says, 'Thus the Sānkhya-yoga and the Veda and
 यद् वा **एकी-भूतानी**त्य् अनेनाङ्गाङ्गि-भाव-फलितार्थ उक्तः,  
 **एकं पञ्चरात्रम्** इति एक-पद-व्याख्यानम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence there alone it is said: "The Sāṅkhya-Yoga and the Vedāraṇyaka are members of one another: together they are said to become one in the Pāñcharātra" (M. B. XII. 358. 81). The Sāṅkhya and the Yoga are the Sāṅkhya-Yoga; and the Vedas and the Āraṇyakas are the Vedāraṇyaka. These are members of one another; having become one by being devoted to the exposition of the same truth, they are said to be unified as the Pāñcharātra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उस महाभारत में वहीं कहा गया कि— "सांख्य योग, वेद-आरण्यक सब परस्पर अंगांगीभाव से एक होकर पंचरात्र कहे जाते हैं।" सांख्य और योग तथा वेद और आरण्यक, एक ही तत्त्व के प्रतिपादक होने से एकीभूत हैं, ये सब मिलकर एक पंचरात्र कहलाते हैं।
-</details>
 </details>
 
 ## सर्वस्य पाञ्चरात्रस्य एकत्वोक्तिविशदीकारः
@@ -1790,9 +1898,22 @@ Hence there alone it is said: "The Sāṅkhya-Yoga and the Vedāraṇyaka are me
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sānkhya explains the twenty-five principles, the Yoga teaches certain practices and means of mental concentration, and the Āraṇyakas teach that all the subordinate principles have their true Self in Brahman, that the mental concentration enjoined in the Yoga is a mode of meditation on Brahman, and that the rites and works which are set forth in the Veda are means to win the favour of Brahman – thus giving instruction as to Brahman's nature. Now all these elements, in their inward connexion, are clearly set forth in the Pañcarātra by the highest Brahman, i.e. Nārāyaṇa, himself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is said amounts to this. The Āraṇyakas (or the Upaniṣads) accept the twenty-five principles enunciated by the Sāṅkhya, the (path of) meditation and mental concentration (i.e., yoga) consisting of (eight stages such as) self-control, religious observances etc. mentioned by the Yoga system, and the kinds of rites mentioned by the Veda; they then go on to expound the nature of the Brahman, declaring that the principles (of the Sāṅkhya) have the Brahman for their Self, that the Yoga is the mode of worship of the Brahman, and that the rites (mentioned by the Vedas) are of the form of His worship. All this indeed has been made clear by Nārāyaṇa, the Supreme Brahman Himself, in the system of Pāñcharātra.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कथन यह है कि सांख्योक्त पच्चीस तत्त्व, योगोक्त यमनियमाद्यात्मक योग और वेदोदित कर्मों को स्वीकार कर तत्त्वों का ब्रह्मात्मकत्व, योग का ब्रह्मोपासन प्रकारत्व और कर्मों की ब्रह्माराधनरूपता बतलाते हुए आरण्यक ब्रह्मस्वरूप का प्रतिपादन करते हैं। इसी बात को परब्रह्म नारायण ने स्वयं पंचरात्र तंत्र में विशद रूप से बतलाया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1811,16 +1932,6 @@ The Sānkhya explains the twenty-five principles, the Yoga teaches certain pract
 अत्र किम् अङ्गि, तस्य किम् अपेक्षितं प्रतिपादयन्त्य् अङ्गानि भवन्ति,  
 तेषु कस्मिन्न् अंशे ऽपेक्षा, तत् सर्वं पञ्चरात्रम् एकम् एव कथम् आसीद् इत्य् अत्राह - **एतद् उक्तं भवती**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is said amounts to this. The Āraṇyakas (or the Upaniṣads) accept the twenty-five principles enunciated by the Sāṅkhya, the (path of) meditation and mental concentration (i.e., yoga) consisting of (eight stages such as) self-control, religious observances etc. mentioned by the Yoga system, and the kinds of rites mentioned by the Veda; they then go on to expound the nature of the Brahman, declaring that the principles (of the Sāṅkhya) have the Brahman for their Self, that the Yoga is the mode of worship of the Brahman, and that the rites (mentioned by the Vedas) are of the form of His worship. All this indeed has been made clear by Nārāyaṇa, the Supreme Brahman Himself, in the system of Pāñcharātra.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कथन यह है कि सांख्योक्त पच्चीस तत्त्व, योगोक्त यमनियमाद्यात्मक योग और वेदोदित कर्मों को स्वीकार कर तत्त्वों का ब्रह्मात्मकत्व, योग का ब्रह्मोपासन प्रकारत्व और कर्मों की ब्रह्माराधनरूपता बतलाते हुए आरण्यक ब्रह्मस्वरूप का प्रतिपादन करते हैं। इसी बात को परब्रह्म नारायण ने स्वयं पंचरात्र तंत्र में विशद रूप से बतलाया है।
-</details>
 </details>
 
 ## शारीरके तन्त्रान्तरनिराकरणस्याशयः
@@ -1834,9 +1945,22 @@ What is said amounts to this. The Āraṇyakas (or the Upaniṣads) accept the t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Śārīraka Śāstra (i.e. the Vedānta) does not disprove the principles assumed by the Sānkhyas, but merely the view of their not having Brahman for their Self; and similarly in its criticism on the Yoga and Pāśupata systems, it merely refutes the view of the Lord being a mere instrumental cause, the erroneous assumptions as to the relative position of higher and lower entities, and certain practices not warranted by the Veda; but it does not reject the Yoga itself, nor again the lord Pāśupati.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the Science of the Embodied, what is negatived is the principles of the Sāṅkhya not having the Brahman for their Self, and not the nature of these (principles). In the Yoga and the Pāśupata (systems), the Lord being merely the instrumental cause of the world, the postulation of superior and inferior entities as the opposites of what they are and conduct prohibited by the Vedas have been rejected, and not the nature of the Yoga, nor the nature of Paśupati.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शारीरक शास्त्र में सांख्योक्त तत्त्वों की अब्रह्मात्मकता मात्र का निराकरण किया गया है, उसके स्वरूप का नहीं। योग और पाशुपत मत की केवल ईश्वरनिमित्तकारणता, परावर तत्त्व की विपरीत कल्पना, वेदबहिष्कृत आचार प्रणाली का ही निराकरण किया गया है, योग या पशुपति के स्वरूप का नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1852,16 +1976,6 @@ The Śārīraka Śāstra (i.e. the Vedānta) does not disprove the principles as
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 तर्हि शारीरके तन्-निराकरणं कथम् इत्य् अत्राह - **शारीरके चे**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the Science of the Embodied, what is negatived is the principles of the Sāṅkhya not having the Brahman for their Self, and not the nature of these (principles). In the Yoga and the Pāśupata (systems), the Lord being merely the instrumental cause of the world, the postulation of superior and inferior entities as the opposites of what they are and conduct prohibited by the Vedas have been rejected, and not the nature of the Yoga, nor the nature of Paśupati.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शारीरक शास्त्र में सांख्योक्त तत्त्वों की अब्रह्मात्मकता मात्र का निराकरण किया गया है, उसके स्वरूप का नहीं। योग और पाशुपत मत की केवल ईश्वरनिमित्तकारणता, परावर तत्त्व की विपरीत कल्पना, वेदबहिष्कृत आचार प्रणाली का ही निराकरण किया गया है, योग या पशुपति के स्वरूप का नहीं।
 </details>
 </details>
 
@@ -1880,9 +1994,22 @@ In the Science of the Embodied, what is negatived is the principles of the Sā�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence Smr̥ti says,' The Sānkhya, the Yoga, the Pañcarātra, the Vedas, and the Pśupata doctrine – all these having their proof in the Self may not be destroyed by arguments.' The essential points in all these doctrines are to be adopted, not to be rejected absolutely as the teaching of Jina. or Sugata is to be rejected. For, as said in the Smr̥ti text quoted above, in all those doctrines it is seen, according to tradition and reasoning, that the lord Nārāyaṇa is the only basis.'--Here terminates the adhikaraṇa of 'the impossibility of origination.'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Hence it has been stated: "The Sāṅkhya, the Yoga, the Pāñcharātra, the Veda and similarly the Pāśupata are based on the Ātman and cannot be destroyed by logical arguments". Accordingly, what has been stated by each of them in regard to the nature of each entity is acceptable to that extent. It is not stated that everything (in these systems) is to be repudiated, as is the case with the philosophies expounded by Jina and Buddha. This is so because the above-quoted text has oneness of meaning with: "The Lord, Nārāyaṇa, is (seen to be) the firm basis, according to the scripture and according to the reasoning adopted" (M. B. XII. 359. 68).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"सांख्य, योग, पंचरात्र, वेद, पाशुपत ये सब आत्मप्रमाणक शास्त्र हैं, तर्क द्वारा इनका खंडन नहीं करना चाहिए" इत्यादि वाक्य भी उन शास्त्रों के तत्तत् स्वरूपमात्र को स्वीकारता है, जैन और बौद्ध की तरह संपूर्ण को त्याज्य नहीं मानता। "यथागमं यथान्यायं निष्ठा नारायणः प्रभुः" इत्यादि वाक्य से इन सबका एकार्थत्व परिलक्षित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2386,16 +2513,6 @@ Hence Smr̥ti says,' The Sānkhya, the Yoga, the Pañcarātra, the Vedas, and th
 यतः पञ्चरात्रस्य वेद-वेदान्त-तद्-अविरुद्ध-प्रबन्धान्तरार्थ-प्रतिपादकतया कार्त्स्न्येन प्रमाणत्वम्,  
 अत एव, "पञ्चरात्रे ऽपि विरुद्धांशस् त्याज्यः" इति सिद्धान्तो ऽप्य् अनुपपन्नः ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Hence it has been stated: "The Sāṅkhya, the Yoga, the Pāñcharātra, the Veda and similarly the Pāśupata are based on the Ātman and cannot be destroyed by logical arguments". Accordingly, what has been stated by each of them in regard to the nature of each entity is acceptable to that extent. It is not stated that everything (in these systems) is to be repudiated, as is the case with the philosophies expounded by Jina and Buddha. This is so because the above-quoted text has oneness of meaning with: "The Lord, Nārāyaṇa, is (seen to be) the firm basis, according to the scripture and according to the reasoning adopted" (M. B. XII. 359. 68).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"सांख्य, योग, पंचरात्र, वेद, पाशुपत ये सब आत्मप्रमाणक शास्त्र हैं, तर्क द्वारा इनका खंडन नहीं करना चाहिए" इत्यादि वाक्य भी उन शास्त्रों के तत्तत् स्वरूपमात्र को स्वीकारता है, जैन और बौद्ध की तरह संपूर्ण को त्याज्य नहीं मानता। "यथागमं यथान्यायं निष्ठा नारायणः प्रभुः" इत्यादि वाक्य से इन सबका एकार्थत्व परिलक्षित होता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2425,6 +2542,14 @@ Hence it has been stated: "The Sāṅkhya, the Yoga, the Pāñcharātra, the Ved
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>ललित-कृष्णः</summary>
+
+द्वितीय अध्याय का द्वितीय पाद समाप्त।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 **इति श्रीभगवद्रामानुजविरचिते शारीरकमीमांसाभाष्ये द्वितीयस्याध्यायस्य द्वितीयःपादः॥२॥**
@@ -2446,10 +2571,5 @@ Hence it has been stated: "The Sāṅkhya, the Yoga, the Pāñcharātra, the Ved
 श्री-सुदर्शन-सूरिणा विलिखितायां श्रुत-प्रकाशिकायां द्वितीयस्याध्यायस्य द्वितीयः पादः ॥
 
 श्रीमते वात्स्य-वरदार्य-महादेशिकाय नमः समुदित-सूत्र-संख्या 216 समुदिताधिकरण-संख्या 43
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-द्वितीय अध्याय का द्वितीय पाद समाप्त।
 </details>
 </details>

@@ -17,9 +17,21 @@ title = "०३ पारिप्लवार्थाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 23\. Should it be said that (the stories told in the Upanishads) are for the purpose of the Pāriplava; not so, since (certain stories) are specified.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**ADHIKARAṆA III — PĀRIPLAVĀRTHĀDHIKARAṆA**
+
+**Sūtra 23. Pāriplavārthā iti chenna viśeshitatvāt (441)**
+
+If it be said that they (i.e., the Vedānta stories) are for story-telling in the Aśvamedha sacrifice, it is not so, because they are particularised.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -36,15 +48,6 @@ title = "०३ पारिप्लवार्थाधिकरणम्"
 
 ॥ **पारिप्लवार्था इति चेन् न विशेषितत्वात् ॥ 23** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**ADHIKARAṆA III — PĀRIPLAVĀRTHĀDHIKARAṆA**
-
-**Sūtra 23. Pāriplavārthā iti chenna viśeshitatvāt (441)**
-
-If it be said that they (i.e., the Vedānta stories) are for story-telling in the Aśvamedha sacrifice, it is not so, because they are particularised.
-</details>
 </details>
 
 ## विचारणीयो विषयः ससंशयः
@@ -60,9 +63,22 @@ If it be said that they (i.e., the Vedānta stories) are for story-telling in th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We meet in the Vedānta-texts with certain stories such as 'Pratardana the son of Divodāsa came to the beloved abode of Indra,' &c., and similar ones. The question here arises whether the stories are merely meant to be recited at the Aśvamedha sacrifice or to convey knowledge of a special kind.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There are stories given in the Vedānta thus: "Now, Pratardana, the son of Divodāsa, went to the favourite abode of Indra" (Kaush. Up. III. 1); and "Indeed, there was Śvetaketu, the son of the son of Aruṇa" (Chhānd. Up. VI. 1. 1). Here the doubt is whether these are used merely for story-telling in the Aśvamedha sacrifice, or whether they are used to expound (and establish) particular vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"दिवोदास का पुत्र प्रतर्दन इन्द्र के प्रिय भवन में गया", "श्वेतकेतु आरुणेय था" इत्यादि वेदांतों के आख्यान, क्या पारिप्लव प्रयोग हैं अथवा विद्या विशेष के प्रतिपादक हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -102,16 +118,6 @@ We meet in the Vedānta-texts with certain stories such as 'Pratardana the son o
 **विद्या-विध्यर्था** इति — विद्या-विधेः स्तावकतया शेष-भूता इत्य् अर्थः ।  
 प्रकरणोपात्त-मात्रानभ्युपगमे आख्यानानन्त्यात् अशक्यत्वं च स्यात् ॥ 23 ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There are stories given in the Vedānta thus: "Now, Pratardana, the son of Divodāsa, went to the favourite abode of Indra" (Kaush. Up. III. 1); and "Indeed, there was Śvetaketu, the son of the son of Aruṇa" (Chhānd. Up. VI. 1. 1). Here the doubt is whether these are used merely for story-telling in the Aśvamedha sacrifice, or whether they are used to expound (and establish) particular vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"दिवोदास का पुत्र प्रतर्दन इन्द्र के प्रिय भवन में गया", "श्वेतकेतु आरुणेय था" इत्यादि वेदांतों के आख्यान, क्या पारिप्लव प्रयोग हैं अथवा विद्या विशेष के प्रतिपादक हैं?
-</details>
 </details>
 
 ## पूर्वपक्षः
@@ -123,17 +129,14 @@ There are stories given in the Vedānta thus: "Now, Pratardana, the son of Divod
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Pūrvapakshin maintains that as the text 'they tell the stories' declares the special connexion of those stories with the so-called pāriplava performance, they cannot be assumed to be mainly concerned with knowledge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**आख्यानानि शंसन्ति** (?) इत्याख्यानानां पारिप्लवे विनियोगान्न विद्याप्रधानत्वं न्याय्यमिति चेत्
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Since by means of the statement, "They tell stories" (Āśv. Śr. S. X. 6), their use in story-telling in the Aśvamedha sacrifice is made out, it is contrary to reason to say that they have vidyās for their principal purpose.
 </details>
@@ -141,6 +144,12 @@ Since by means of the statement, "They tell stories" (Āśv. Śr. S. X. 6), thei
 <details><summary>ललित-कृष्णः</summary>
 
 इस विचार पर "आख्यायिकाओं का पाठ करो" इस विधि वाक्य के अनुसार तो, पारिप्लव प्रयोग ही प्रतीत होता है, विद्याविशेष मानना उचित नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**आख्यानानि शंसन्ति** (?) इत्याख्यानानां पारिप्लवे विनियोगान्न विद्याप्रधानत्वं न्याय्यमिति चेत्
 </details>
 </details>
 
@@ -153,17 +162,14 @@ Since by means of the statement, "They tell stories" (Āśv. Śr. S. X. 6), thei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This view the Sūtra negatives, on the ground that not all stories of that kind are specially connected with the pāriplava.
 </details>
 
-<details><summary>मूलम्</summary>
-
-न सर्वाण्याख्यानानि पारिप्लवप्रयोगे विनियोगमर्हान्ति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 If it be so held, it is replied it is not right to say so; all the stories do not deserve to be used only for story-telling in the Aśvamedha sacrifice.
 </details>
@@ -174,6 +180,12 @@ If it be so held, it is replied it is not right to say so; all the stories do no
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+न सर्वाण्याख्यानानि पारिप्लवप्रयोगे विनियोगमर्हान्ति;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुतः?
@@ -181,14 +193,17 @@ If it be so held, it is replied it is not right to say so; all the stories do no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why?
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why?
 </details>
 </details>
 
@@ -199,17 +214,14 @@ Why?
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The texts rather single out special stories only as suitable for that performance;
 </details>
 
-<details><summary>मूलम्</summary>
-
-विशेषितत्वाद्विनियोगस्य।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because they are particularised in respect of their use.
 </details>
@@ -217,6 +229,12 @@ Because they are particularised in respect of their use.
 <details><summary>ललित-कृष्णः</summary>
 
 प्रयोग के लिए विशेष आख्यानों का ही उल्लेख मिलता है—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विशेषितत्वाद्विनियोगस्य।
 </details>
 </details>
 
@@ -229,18 +247,14 @@ Because they are particularised in respect of their use.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 on the general injunction quoted above there follows an injunction defining _which_ stories are to be told, 'King Manu, the son of Vivasvat,' &c.
 </details>
 
-<details><summary>मूलम्</summary>
-
-आख्यानानि शंसन्ति इत्युक्त्वा तत्रैव
-मनुर्वैवस्वतो राजा इत्यादिना मन्वादीनामाख्यानानि विशेष्यन्ते, अतस्तेषामेव तत्र विनियोग इति गम्यते ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Having stated—"They tell stories" (Ibid.)—in the same context by means of such passages as, "King Manu, the son of Vivasvat" (Ibid. X. 7), the stories of Manu and others are particularised. Therefore, it is understood that stories only of Manu etc. are to be used in that context.
 </details>
@@ -251,6 +265,13 @@ Having stated—"They tell stories" (Ibid.)—in the same context by means of su
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+आख्यानानि शंसन्ति इत्युक्त्वा तत्रैव
+मनुर्वैवस्वतो राजा इत्यादिना मन्वादीनामाख्यानानि विशेष्यन्ते, अतस्तेषामेव तत्र विनियोग इति गम्यते ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तस्मान् न सर्वा वेदान्तेष्व् आख्यान-श्रुतयः पारिप्लव-प्रयोगार्थाः;
@@ -258,17 +279,14 @@ Having stated—"They tell stories" (Ibid.)—in the same context by means of su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The stories told in the Vedānta-texts do not therefore form parts of the pāriplava performance,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्मान्न सर्वा वेदान्तेष्वाख्यानश्रुतयः पारिप्लवप्रयोगार्थाः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, in all the Vedānta the scriptural passages giving stories are not used for story-telling in the Aśvamedha sacrifice,
 </details>
@@ -279,6 +297,12 @@ Therefore, in all the Vedānta the scriptural passages giving stories are not us
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तस्मान्न सर्वा वेदान्तेष्वाख्यानश्रुतयः पारिप्लवप्रयोगार्थाः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अपि तु विद्या-विध्यर्थाः ॥२३॥
@@ -286,17 +310,14 @@ Therefore, in all the Vedānta the scriptural passages giving stories are not us
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but are connected with injunctions of meditations.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपि तु विद्याविध्यर्थाः ॥२३॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but are used for establishing injunctions in regard to vidyās.
 </details>
@@ -304,6 +325,12 @@ but are used for establishing injunctions in regard to vidyās.
 <details><summary>ललित-कृष्णः</summary>
 
 अपितु विद्यार्थक भी हैं।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अपि तु विद्याविध्यर्थाः ॥२३॥
 </details>
 </details>
 
@@ -316,9 +343,19 @@ but are used for establishing injunctions in regard to vidyās.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 24\. This follows also from the textual connexion (of those stories with injunctions).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 24. Tathā chaikavākyatopabandhāt (442)**
+
+Because, also, in a similar manner (to stories linked to injunctions about karmas), they are connected together in the same context (with injunctions relating to vidyās).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -335,13 +372,6 @@ but are used for establishing injunctions in regard to vidyās.
 
 ॥ **तथा चैक-वाक्योपबन्धात् ॥ 24** ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 24. Tathā chaikavākyatopabandhāt (442)**
-
-Because, also, in a similar manner (to stories linked to injunctions about karmas), they are connected together in the same context (with injunctions relating to vidyās).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -353,9 +383,22 @@ Because, also, in a similar manner (to stories linked to injunctions about karma
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That those stories subserve injunctions of meditation is proved thereby also that they are exhibited in textual connexion with injunctions such as 'the Self is to be seen,' and so on.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because also the Vedānta stories are in the same context logically connected with such injunctions as, "The Self, indeed, has to be seen" (Bṛih. Up. IV. 5. 6), those (stories) are made out as subserving injunctions relating to vidyās—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आत्मा को देखना चाहिए" इत्यादि विधिपरक वाक्यों की एक वाक्यता से ज्ञात होता है कि उनसे संबद्ध आख्यायिकायें विद्या विधि की परिपोषक हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -372,16 +415,6 @@ That those stories subserve injunctions of meditation is proved thereby also tha
 
 इति पारिप्लवार्थाधिकरणम् - 3
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because also the Vedānta stories are in the same context logically connected with such injunctions as, "The Self, indeed, has to be seen" (Bṛih. Up. IV. 5. 6), those (stories) are made out as subserving injunctions relating to vidyās—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आत्मा को देखना चाहिए" इत्यादि विधिपरक वाक्यों की एक वाक्यता से ज्ञात होता है कि उनसे संबद्ध आख्यायिकायें विद्या विधि की परिपोषक हैं,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -391,23 +424,14 @@ Because also the Vedānta stories are in the same context logically connected wi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Their position therefore is analogous to that of other stories told in the texts, which somehow subserve injunctions of works, and are not merely meant for purposes of recitation.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**यथा सोऽरोदीत्** (यजु.१-५-१) इत्येवमादेः कर्मविध्यर्थत्वम्; न पारिप्लवार्थत्वम्॥२४॥
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**उपबन्धः** — अन्वयः ।  
-**यथेति** — हिरण्य-दक्षिण्यत्व-वाक्येनैक-वाक्यतयोपबन्धात्, **सो ऽरोदीद्** इत्य् एवम्-आदेः कर्म-विध्य्-अर्थत्वम् इत्य् अर्थः ॥ 24 ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 just as, "He (Agni) wept" (Taitt. Saṁ. I. 5. 1. 1), and other such (stories) are intended to subserve injunctions relating to ritualistic works, and not intended for story-telling in the Aśvamedha sacrifice. (Note 1202)
 
@@ -420,6 +444,18 @@ just as, "He (Agni) wept" (Taitt. Saṁ. I. 5. 1. 1), and other such (stories) a
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**यथा सोऽरोदीत्** (यजु.१-५-१) इत्येवमादेः कर्मविध्यर्थत्वम्; न पारिप्लवार्थत्वम्॥२४॥
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**उपबन्धः** — अन्वयः ।  
+**यथेति** — हिरण्य-दक्षिण्यत्व-वाक्येनैक-वाक्यतयोपबन्धात्, **सो ऽरोदीद्** इत्य् एवम्-आदेः कर्म-विध्य्-अर्थत्वम् इत्य् अर्थः ॥ 24 ॥
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **इति श्रीशारीरक-मीमांसा-भाष्ये पारिप्लवार्थाधिकरणम् ॥३॥**
@@ -427,9 +463,12 @@ just as, "He (Agni) wept" (Taitt. Saṁ. I. 5. 1. 1), and other such (stories) a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Here terminates the adhikaraṇa of 'the pāriplava.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

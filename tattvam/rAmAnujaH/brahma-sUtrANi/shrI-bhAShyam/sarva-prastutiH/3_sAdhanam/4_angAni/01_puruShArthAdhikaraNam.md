@@ -20,9 +20,19 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 1. The benefit to man results from thence, on account of scriptural statement; thus Bādarāyaṇa thinks.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 1. Purushārtho'taśśabdāditi Bādarāyaṇaḥ (419)**
+
+Bādarāyaṇa is of opinion that the (highest) object of human pursuit results from that (i.e., vidyā or meditation), because of scriptural statements (to that effect).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -39,13 +49,6 @@ title = "०१ पुरुषार्थाधिकरणम्"
 
 **॥ पुरुषार्थो ऽतः शब्दाद् इति बादरायणः ॥ १ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 1. Purushārtho'taśśabdāditi Bādarāyaṇaḥ (419)**
-
-Bādarāyaṇa is of opinion that the (highest) object of human pursuit results from that (i.e., vidyā or meditation), because of scriptural statements (to that effect).
-</details>
 </details>
 
 ## सङ्गतिः
@@ -57,9 +60,22 @@ Bādarāyaṇa is of opinion that the (highest) object of human pursuit results 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We have concluded the investigation into the oneness or diverseness of meditations – the result of which is to indicate in which cases the special points mentioned in several meditations have to be combined, and in which not.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The consideration of the oneness or manifoldness of the vidyās as related to the results produced by including or not including the qualities (of the Brahman from one another) has been already taken up.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उपास्य गुणों का उपसंहार कैसे किया जा सकता है कैसे नहीं, इसके निरूपण के लिए तृतीय पाद में विद्या की एकता और भिन्नता के विषय में विचार किया गया।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -85,16 +101,6 @@ We have concluded the investigation into the oneness or diverseness of meditatio
 तत्र विद्याया अङ्गित्वे सति हि तद्-अङ्ग-चिन्तनं कार्यम्;  
 तस्माद् अङ्ग-चिन्तनोपयोगित्वेन विद्याया अङ्गित्वं प्रथमाधिकरणे निरूप्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The consideration of the oneness or manifoldness of the vidyās as related to the results produced by including or not including the qualities (of the Brahman from one another) has been already taken up.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उपास्य गुणों का उपसंहार कैसे किया जा सकता है कैसे नहीं, इसके निरूपण के लिए तृतीय पाद में विद्या की एकता और भिन्नता के विषय में विचार किया गया।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -105,9 +111,22 @@ The consideration of the oneness or manifoldness of the vidyās as related to th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A further point now to be investigated is whether that advantage to the meditating devotee, which is held to accrue to him from the meditation, results from the meditation directly, or from works of which the meditations are subordinate members.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The question that is now taken up for consideration is whether the (highest) object of human pursuit results from the vidyās or whether it results from the karmas whose accessories the vidyās are.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अब विचार किया जाता है कि विद्या से पुरुषार्थ (मोक्ष) होता है अथवा विद्यांग कर्म से होता है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -132,16 +151,6 @@ A further point now to be investigated is whether that advantage to the meditati
 आत्म-विद्या-फल-श्रुतेर् अर्थ-वादत्वाभावेन पृथक्-फल-साधनतया पुरुषार्थत्वाद्  
 विद्यातः पुरुषार्थ-सिद्धिः स्यात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The question that is now taken up for consideration is whether the (highest) object of human pursuit results from the vidyās or whether it results from the karmas whose accessories the vidyās are.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अब विचार किया जाता है कि विद्या से पुरुषार्थ (मोक्ष) होता है अथवा विद्यांग कर्म से होता है?
-</details>
 </details>
 
 ## विद्यातः पुरुषार्थः
@@ -154,9 +163,22 @@ The question that is now taken up for consideration is whether the (highest) obj
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --The Reverend Bādarāyaṇa holds the former view. The benefit to man results from thence, i.e. from the meditation,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is properly arrived at by reasoning? "From that": the venerable teacher Bādarāyaṇa is of opinion that it results from the vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या से पुरुषार्थ होता है—ऐसा भगवान बादरायण का मत, शास्त्र के आधार पर है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -169,16 +191,6 @@ The question that is now taken up for consideration is whether the (highest) obj
 इदं च सिद्धान्तोपक्रमम् ।  
 विद्यायाः पूर्व-पादे प्रस्तुत्वाद् **अतश्**-शब्देन सोक्ता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What is it that is properly arrived at by reasoning? "From that": the venerable teacher Bādarāyaṇa is of opinion that it results from the vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या से पुरुषार्थ होता है—ऐसा भगवान बादरायण का मत, शास्त्र के आधार पर है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -187,20 +199,23 @@ What is it that is properly arrived at by reasoning? "From that": the venerable 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
 
 <details><summary>Thibaut</summary>
 
 because Scripture declares this to be so.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because of scriptural statements."
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः? शब्दात् –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because of scriptural statements."
 </details>
 </details>
 
@@ -211,12 +226,9 @@ Why? "Because of scriptural statements."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-दृश्यते ह्यौपिनषदश्शब्दो विद्यातः पुरुषार्थं ब्रुवन्
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the following and other similar passages in the Upanishads are seen to teach that the (highest) object of human pursuit results from vidyās:—
 </details>
@@ -227,6 +239,12 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+दृश्यते ह्यौपिनषदश्शब्दो विद्यातः पुरुषार्थं ब्रुवन्
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **ब्रह्मविदाप्नोति परम्** (तै.आ.१.अनु)
@@ -234,9 +252,22 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'He who knows Brahman reaches the Highest' (Taitt. Up. II, 1, 1);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He who knows the Brahman attains the Highest" (Taitt. Up. II. 1. 1),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मविद् ही परमतत्त्व प्राप्त करते हैं",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -248,16 +279,6 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 
 **"ब्रह्मविद् आप्नोति"** इति वाक्ये विद्यया प्राप्यावाप्तिर् उक्ता ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He who knows the Brahman attains the Highest" (Taitt. Up. II. 1. 1),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मविद् ही परमतत्त्व प्राप्त करते हैं",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -267,9 +288,22 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'I know that great Person of sun-like lustre beyond the darkness. A man who knows him truly passes over death; there is no other path to go' (Śvet. Up. III, 8);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"I know this Person of sunlike lustre who is beyond darkness. He who thus knows Him becomes immortal here; there is no other path for the attainment of final release" (Taitt. Ār. III. 12. 7), and
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"तम (अज्ञान) से अतीत आदित्यवर्ण (ज्योतिर्वर्ण) इस महान् पुरुष को मैं जानता हूँ, उसे जो जानता है वह इस लोक में अमृत हो जाता है, मुक्ति लाभ का और कोई उपाय नहीं है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -281,16 +315,6 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 
 **"वेदाहम्"** इत्य्-अत्र विद्याया ब्रह्म-प्राप्ति-हेतुत्वं प्रतिबन्ध-निवृत्ति-द्वारकम् इत्य् अर्थः ।  
 तत्र ब्रह्मणो विग्रहादि-विशिष्टत्वम् उपायान्तर-निषेधश् च सिद्धः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"I know this Person of sunlike lustre who is beyond darkness. He who thus knows Him becomes immortal here; there is no other path for the attainment of final release" (Taitt. Ār. III. 12. 7), and
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"तम (अज्ञान) से अतीत आदित्यवर्ण (ज्योतिर्वर्ण) इस महान् पुरुष को मैं जानता हूँ, उसे जो जानता है वह इस लोक में अमृत हो जाता है, मुक्ति लाभ का और कोई उपाय नहीं है",
 </details>
 </details>
 
@@ -307,10 +331,23 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'As the flowing rivers disappear in the sea, losing their name and their form,  
 > thus a man who possesses knowledge, freed from name and form, goes to the divine Person who is greater than the great' (Mu. Up. III, 2, 8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Just as flowing rivers disappear in the sea, losing their names and forms (and becoming one as it were with the sea), similarly, a wise man, freed from name and form, attains the Divine Person who is higher than the highest" (Muṇḍ. Up. III. 2. 8).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"बहती हुई नदियाँ जैसे नामरूप को छोड़कर समुद्र में विलीन हो जाती हैं, वैसे ही विद्वान् पुरुष भी, नामरूप को छोड़कर परात्पर दिव्य पुरुष को प्राप्त हो जाते हैं" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -321,16 +358,6 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 उभयम् अप्य् अभिहितं **"यथा नद्यः"** इति वाक्ये ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Just as flowing rivers disappear in the sea, losing their names and forms (and becoming one as it were with the sea), similarly, a wise man, freed from name and form, attains the Divine Person who is higher than the highest" (Muṇḍ. Up. III. 2. 8).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"बहती हुई नदियाँ जैसे नामरूप को छोड़कर समुद्र में विलीन हो जाती हैं, वैसे ही विद्वान् पुरुष भी, नामरूप को छोड़कर परात्पर दिव्य पुरुष को प्राप्त हो जाते हैं" इत्यादि।
 </details>
 </details>
 
@@ -345,9 +372,22 @@ Indeed, the following and other similar passages in the Upanishads are seen to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Against this view the Pūrvapakshin raises an objection.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Here the pūrvapakshin (who puts forward the prima facie view) raises the following objections:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस पर पूर्वपक्ष वाले उपस्थित होते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -364,16 +404,6 @@ Against this view the Pūrvapakshin raises an objection.
 
 द्वितीय-सूत्र-प्रभृति पूर्व-पक्ष-विषयम्, तद् आह – **अत्रे**ति ॥ १ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Here the pūrvapakshin (who puts forward the prima facie view) raises the following objections:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस पर पूर्वपक्ष वाले उपस्थित होते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -386,9 +416,19 @@ Here the pūrvapakshin (who puts forward the prima facie view) raises the follow
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 2\. On account of (the Self) standing in a complementary relation, they are arthavādas, as in other cases; thus Jaimini opines.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 2. Śeshatvāt purushārthavādo yathānyeshviti Jaiminiḥ (420)**
+
+Because it (i.e., vidyā) is subordinate (to the karmas), the theory of (its being the means for attaining) the (highest) object of human pursuit is (eulogistic) as with other things; so Jaimini opines.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -406,13 +446,6 @@ Here the pūrvapakshin (who puts forward the prima facie view) raises the follow
 
 **॥ शेषत्वात् पुरुषार्थ-वादो यथा ऽन्येष्व् इति जैमिनिः ॥ २ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 2. Śeshatvāt purushārthavādo yathānyeshviti Jaiminiḥ (420)**
-
-Because it (i.e., vidyā) is subordinate (to the karmas), the theory of (its being the means for attaining) the (highest) object of human pursuit is (eulogistic) as with other things; so Jaimini opines.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -422,9 +455,22 @@ Because it (i.e., vidyā) is subordinate (to the karmas), the theory of (its bei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 What has been said as to Scripture intimating that a beneficial result is realised through the meditations by themselves is untenable.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It cannot be so, that the attainment of the (highest) object of human pursuit results from vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+शास्त्रों में जो विद्या से पुरुषार्थ प्राप्ति की बात कही गई है, वह जैसा आप समझ रहे हैं वैसी नहीं है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -442,16 +488,6 @@ What has been said as to Scripture intimating that a beneficial result is realis
 
 व्याचष्टे – **नैतद्** इत्यादिना ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It cannot be so, that the attainment of the (highest) object of human pursuit results from vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-शास्त्रों में जो विद्या से पुरुषार्थ प्राप्ति की बात कही गई है, वह जैसा आप समझ रहे हैं वैसी नहीं है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -467,9 +503,22 @@ It cannot be so, that the attainment of the (highest) object of human pursuit re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For texts such as 'he who knows Brahman reaches the Highest' do not teach that the highest aim of man is attained through knowledge; their purport rather is to inculcate knowledge of Truth on the part of a Self which is the agent in works prescribed.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, this scriptural passage, "He who knows the Brahman attains the Highest" (Taitt. Up. II. 1. 1), does not make out that through knowledge (or vidyā) the attainment of the (highest) object of human pursuit results; because it deals with the establishment of the knowledge relating to the truth about the self who is the agent of karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मविदाप्नोति परम्" इत्यादि वचन ब्रह्म-उपासना से पुरुषार्थ प्राप्ति नहीं बतलाते, अपितु कर्म-कर्त्ता द्वारा किए गए आत्मा के यथार्थ स्वरूप ज्ञान से पुरुषार्थ प्राप्ति बतलाते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -495,16 +544,6 @@ For texts such as 'he who knows Brahman reaches the Highest' do not teach that t
 कर्म-शेष-भूतत्वं च कर्मसु कर्तृ-भूतस्यात्मनः,  
 स चात्मा जीव एवेति तत्-स्वरूप-प्रतिपादन-परं वेदान्त-वाक्य-जातम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, this scriptural passage, "He who knows the Brahman attains the Highest" (Taitt. Up. II. 1. 1), does not make out that through knowledge (or vidyā) the attainment of the (highest) object of human pursuit results; because it deals with the establishment of the knowledge relating to the truth about the self who is the agent of karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मविदाप्नोति परम्" इत्यादि वचन ब्रह्म-उपासना से पुरुषार्थ प्राप्ति नहीं बतलाते, अपितु कर्म-कर्त्ता द्वारा किए गए आत्मा के यथार्थ स्वरूप ज्ञान से पुरुषार्थ प्राप्ति बतलाते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -518,9 +557,22 @@ Indeed, this scriptural passage, "He who knows the Brahman attains the Highest" 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Knowledge, therefore, stands in a complementary relation to sacrificial works, in so far as it imparts to the acting Self a certain mystic purification; and the texts which declare special results of knowledge, therefore, must be taken as mere arthavādas. 'As in the case of other things; so Jaimini thinks,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, through refining the agent, the vidyā is subordinate to the ritual; and so the scriptural declaration regarding the fruit (of the vidyā) is merely eulogistic. "As with other things" like substances etc.; "so the teacher Jaimini opines".
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कर्त्ता के संस्कार के द्वारा जब विद्या, यज्ञांग रूप है तब विद्या-साध्य मोक्ष प्राप्ति की प्रशंसा केवल अर्थवाद मात्र है, जैसे कि अन्य शास्त्रीय फल-श्रुतियाँ अर्थवाद हैं। ऐसा जैमिनि आचार्य का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -541,16 +593,6 @@ Knowledge, therefore, stands in a complementary relation to sacrificial works, i
 तस्माद् यथाव्यभिचरित-क्रतु-सम्बन्धि-जुहू-द्वारा क्रतु-शेष-भूत-पर्णमयत्वस्यापाप-श्लोक-श्रवणम् अर्थ-वादः,  
 तद्वद् अव्यभिचरित-क्रतु-सम्बन्धि-कर्तृ-द्वारा विद्यायाः क्रतु-शेष-भूतायाः फल-श्रुतिर् अर्थ-वाद इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, through refining the agent, the vidyā is subordinate to the ritual; and so the scriptural declaration regarding the fruit (of the vidyā) is merely eulogistic. "As with other things" like substances etc.; "so the teacher Jaimini opines".
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कर्त्ता के संस्कार के द्वारा जब विद्या, यज्ञांग रूप है तब विद्या-साध्य मोक्ष प्राप्ति की प्रशंसा केवल अर्थवाद मात्र है, जैसे कि अन्य शास्त्रीय फल-श्रुतियाँ अर्थवाद हैं। ऐसा जैमिनि आचार्य का मत है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -566,9 +608,24 @@ Thus, through refining the agent, the vidyā is subordinate to the ritual; and s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 i.e. as Jaimini holds that in the case of substances, qualities, and so on, the scriptural declaration of results is of the nature of arthavāda.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This has been stated in the aphorism: "The declaration of fruits in regard to substances, refining rituals and actions is (mere) eulogy, because they subserve the purposes of another" (Pūr. Mīm. IV. 3. 1). (Note 1183)
+
+> **Note 1183:** (i) The Mīmāṁsaka view can be made clear from an analogy. The rice to be used in sacrificial ritual is purified by the sprinkling of water on it. Similarly, the individual self who is the agent of the sacrifice is purified by vidyā. The self is subordinate to the principal, i.e., the ritual. Another analogy is implied. The being made of parṇa wood is connected with all sacrifices through the ladle, and the special fruit of not hearing any unpleasant statement is taken as mere eulogy. Similarly, the vidyā is connected with all sacrifices through the agent, and the fruits mentioned for it should be taken as eulogy. (ii) Some editions of the Śrībhāshya read Pūr. Mīm. (IV. 3. 1) with guṇa between 'dravya' and 'saṁskāra'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे कहते हैं कि—"यज्ञीय द्रव्य, गुण और संस्कार रूप कर्मों के विषय में जो फल-श्रुति है, वह परार्थ होने से अर्थवाद मात्र है"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -580,18 +637,6 @@ i.e. as Jaimini holds that in the case of substances, qualities, and so on, the 
 
 प्रकरणान्तराधीताया विद्यायाः क्रतु-शेषत्वम् अपि पर्णत्ववद् उपपन्नम्;  
 आदि-शब्द-विवरणार्थम् आह – **तद् उक्तम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This has been stated in the aphorism: "The declaration of fruits in regard to substances, refining rituals and actions is (mere) eulogy, because they subserve the purposes of another" (Pūr. Mīm. IV. 3. 1). (Note 1183)
-
-> **Note 1183:** (i) The Mīmāṁsaka view can be made clear from an analogy. The rice to be used in sacrificial ritual is purified by the sprinkling of water on it. Similarly, the individual self who is the agent of the sacrifice is purified by vidyā. The self is subordinate to the principal, i.e., the ritual. Another analogy is implied. The being made of parṇa wood is connected with all sacrifices through the ladle, and the special fruit of not hearing any unpleasant statement is taken as mere eulogy. Similarly, the vidyā is connected with all sacrifices through the agent, and the fruits mentioned for it should be taken as eulogy. (ii) Some editions of the Śrībhāshya read Pūr. Mīm. (IV. 3. 1) with guṇa between 'dravya' and 'saṁskāra'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे कहते हैं कि—"यज्ञीय द्रव्य, गुण और संस्कार रूप कर्मों के विषय में जो फल-श्रुति है, वह परार्थ होने से अर्थवाद मात्र है"।
 </details>
 </details>
 
@@ -607,12 +652,25 @@ This has been stated in the aphorism: "The declaration of fruits in regard to su
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > -- But it has been shown before that  
 > the Vedānta-texts represent as the object to be attained, by those desirous of Release,  
 > on the basis of the knowledge imparted by them,  
 > something different from the individual Self engaged in action;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be asked whether it has not been already established that He who is other than the agent of actions is taught as the object of knowledge in the Vedānta, owing to His being the object of attainment to those who are desirous of salvation—(established to be so) in the following among other aphorisms:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद) वेदांत शास्त्र, कर्त्ता जीव से पृथक् पदार्थ को ही, मुमुक्षुओं के लिए पुरुषार्थ बतलाते हैं, ऐसा
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -628,16 +686,6 @@ This has been stated in the aphorism: "The declaration of fruits in regard to su
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 चोदयति – **नन्व्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be asked whether it has not been already established that He who is other than the agent of actions is taught as the object of knowledge in the Vedānta, owing to His being the object of attainment to those who are desirous of salvation—(established to be so) in the following among other aphorisms:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद) वेदांत शास्त्र, कर्त्ता जीव से पृथक् पदार्थ को ही, मुमुक्षुओं के लिए पुरुषार्थ बतलाते हैं, ऐसा
 </details>
 </details>
 
@@ -700,17 +748,14 @@ It may, however, be asked whether it has not been already established that He wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > cp. on this point Sū. I, 1, 15; I, 3, 5; I, 2, 3; I, 3, 18. And Sū. II, 1, 22 and others have refuted the view that Brahman is to be considered as non-different from the personal soul,
 </details>
 
-<details><summary>मूलम्</summary>
-
-इत्येवमादिभिस्सूत्रैः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He who is other (than the Brahman) is not (that Being denoted by the words of the mantra), because (in such a case) there would be inappropriateness", "Because also there is (in the context) the declaration of difference (between the individual self and the Brahman)", "The individual self, however, is not meant (to be declared herein), because it is inappropriate (to apply these attributes to him)", and "If it be said that, owing to a reference to another, it is he (that other, namely, the individual self, that is the daharākāśa), it is not so, because of the inappropriateness" (Ved. Sūt. I. 1. 17; 18; I. 2. 3 and I. 3. 17).
 </details>
@@ -718,6 +763,12 @@ It may, however, be asked whether it has not been already established that He wh
 <details><summary>ललित-कृष्णः</summary>
 
 'नेतरोऽनुपपत्तेः', 'भेदव्यपदेशाच्च', 'अनुपपत्तेस्तु न शारीरः', 'इतरपरामर्शात्' इत्यादि सूत्रों में विवेचन हो चुका है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इत्येवमादिभिस्सूत्रैः;
 </details>
 </details>
 
@@ -733,17 +784,14 @@ It may, however, be asked whether it has not been already established that He wh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 because in texts such as 'thou art that' it is exhibited in co-ordination with the latter.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तदेव ब्रह्म तत्त्वमस्यादिसामानाधिकरण्येन जीवादनतिरिक्तमित्येतदपि **अधिकं तु भेदनिर्देशात्** (ब्र.सू.२.१.२२) इत्येवमादिभिर्निरस्तम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This view also, that that same Brahman is (seen to be) not other than the individual self, through the grammatical equation, "That thou art" (Chhānd. Up. VI. 8. 7), and such other statements, has been set aside under the following among other aphorisms: "(The Brahman) is, however, other than the individual self, on account of the difference (between them) which is taught (in the scriptures)" (Ibid. II. 1. 22).
 </details>
@@ -751,6 +799,12 @@ This view also, that that same Brahman is (seen to be) not other than the indivi
 <details><summary>ललित-कृष्णः</summary>
 
 इसके बाद अभेद-सूचक "तत्त्वमसि" इत्यादि महावाक्य के अनुसार, ब्रह्म से जीव की अनतिरिक्तता या जीवस्वरूपता की संभावना का भी "अधिकन्तु भेदनिर्देशात्" आदि सूत्रों में निराकरण हो चुका है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदेव ब्रह्म तत्त्वमस्यादिसामानाधिकरण्येन जीवादनतिरिक्तमित्येतदपि **अधिकं तु भेदनिर्देशात्** (ब्र.सू.२.१.२२) इत्येवमादिभिर्निरस्तम्;
 </details>
 </details>
 
@@ -767,9 +821,22 @@ This view also, that that same Brahman is (seen to be) not other than the indivi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > And other Sūtras have proved that Brahman must, on the basis of numerous scriptural texts, be recognised as the inner Self of all things material and immaterial.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the declarations of the grammatical equation in "All this has Him for its Self" (Chhānd. Up. VI. 8. 7) and "All this, indeed, is the Brahman" (Ibid. III. 14. 1) are common to both intelligent and non-intelligent things; and are based on the Brahman remaining as the Self of each particular thing, as made out from passages like "He who dwelling within the earth......He who dwelling within the self (is your Internal Ruler and Immortal Self)" (Bṛih. Up. III. 7. 3; 22);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तथा "यह सब ब्रह्मात्म्य है", "सब कुछ ब्रह्म है" इत्यादि से जड़-चेतन की ब्रह्मता एवं "जो पृथ्वी में स्थित है", "जो आत्मा में स्थित है" इत्यादि से उन उन आकारों में आत्मरूप से अभेद-बोधक स्थिति
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -788,16 +855,6 @@ This view also, that that same Brahman is (seen to be) not other than the indivi
 अचेतनेनेव चेतनेनापि स्वरूपैक्यानुपपत्ति-द्योतनार्थम्  
 **"ऐतदात्म्यम् इदं सर्वं"**, **"सर्वं खल्व् इदं ब्रह्म"** इति वाक्य-द्वयोपादानम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the declarations of the grammatical equation in "All this has Him for its Self" (Chhānd. Up. VI. 8. 7) and "All this, indeed, is the Brahman" (Ibid. III. 14. 1) are common to both intelligent and non-intelligent things; and are based on the Brahman remaining as the Self of each particular thing, as made out from passages like "He who dwelling within the earth......He who dwelling within the self (is your Internal Ruler and Immortal Self)" (Bṛih. Up. III. 7. 3; 22);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तथा "यह सब ब्रह्मात्म्य है", "सब कुछ ब्रह्म है" इत्यादि से जड़-चेतन की ब्रह्मता एवं "जो पृथ्वी में स्थित है", "जो आत्मा में स्थित है" इत्यादि से उन उन आकारों में आत्मरूप से अभेद-बोधक स्थिति
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -811,12 +868,9 @@ And the declarations of the grammatical equation in "All this has Him for its Se
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-इति **अवस्थितेरिति काशकृत्स्नः** (ब्र.सू.६.४.२२) इत्यादिभिरुपपादितम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 this has been demonstrated under the aphorism, "Kāśakṛitsna is of opinion (that the words denoting the individual self denote the Supreme Self also), because of the abidance (of the Supreme Self as the Self of the individual self)" (Ved. Sūt. I. 4. 22).
 </details>
@@ -824,6 +878,12 @@ this has been demonstrated under the aphorism, "Kāśakṛitsna is of opinion (t
 <details><summary>ललित-कृष्णः</summary>
 
 सामानाधिकरण्य के निर्देश के रूप में "अवस्थितेरिति काशकृत्स्नः" इत्यादि सूत्र में बतलाई गई।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति **अवस्थितेरिति काशकृत्स्नः** (ब्र.सू.६.४.२२) इत्यादिभिरुपपादितम्;
 </details>
 </details>
 
@@ -835,9 +895,22 @@ this has been demonstrated under the aphorism, "Kāśakṛitsna is of opinion (t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > How then can it be said that the Vedānta-texts merely mean to give instruction as to the true nature of the active individual soul, and that hence all meditation is merely subservient to sacrificial works?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore it is asked (by us) how the Vedānta passages can deal with the truth about the self who is the agent of actions; and how thereby it can be established that vidyās are accessory to karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+तब यहाँ—कर्मानुष्ठान के कर्त्ता जीव के यथार्थ स्वरूप के उपदेश में वेदांत वाक्यों का तात्पर्य बतलाते हुए, विद्या की कर्मांगता का कैसे प्रतिपादन करते हो?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -848,16 +921,6 @@ this has been demonstrated under the aphorism, "Kāśakṛitsna is of opinion (t
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 एवं जीव-विलक्षणस्य प्रतिपाद्यमानत्वेन जीव-प्रत्यभिज्ञाभावात् तद्-द्वारा विद्यायाः कर्माङ्गत्वम् अनुपपन्नम् इत्य् अर्थः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore it is asked (by us) how the Vedānta passages can deal with the truth about the self who is the agent of actions; and how thereby it can be established that vidyās are accessory to karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-तब यहाँ—कर्मानुष्ठान के कर्त्ता जीव के यथार्थ स्वरूप के उपदेश में वेदांत वाक्यों का तात्पर्य बतलाते हुए, विद्या की कर्मांगता का कैसे प्रतिपादन करते हो?
 </details>
 </details>
 
@@ -874,11 +937,24 @@ Therefore it is asked (by us) how the Vedānta passages can deal with the truth 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 On the strength of numerous inferential marks, the Pūrvapakshin replies, which prove that in the Vedānta-texts all knowledge (~~meditation~~) is really viewed as subordinate to meditation (~~knowledge~~),  
 and of the declarations of co-ordination of Brahman and the individual soul (which must be taken to imply that the two are essentially of the same nature),  
 we cannot help forming the conclusion that the real purport of the Vedānta-texts is to tell us of the true nature of the individual soul in so far as different from its body.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To this, the reply is thus given. It is only in the Vedāntic passages that there are indicatory marks which show the primacy of karma in relation to vidyā: there are also declarations of grammatical equations which are developed from those indicatory marks; through these (indicatory marks and grammatical equations) the Vedāntic passages are made out as dealing with the truth about the essential nature of the individual self which is other than the body; this has to be accepted out of force. Such is the opinion of the pūrvapakshin.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसका उत्तर पूर्वपक्ष वाले देते हैं कि वेदांत वाक्यों में ही विद्या की कर्म-प्रधानता को बतलाने वाले लिंग (चिन्ह) हैं, जिनसे विद्या की अपेक्षा कर्म की प्रधानता सूचित होती है, तथा सामानाधिकरण्य के निर्देश से अनिच्छा होते हुए भी स्वीकारना पड़ता है कि देहातिरिक्त जीवात्मा के यथार्थ स्वरूप का वर्णन करना ही वेदांत वाक्यों का मुख्य तात्पर्य है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -897,16 +973,6 @@ we cannot help forming the conclusion that the real purport of the Vedānta-text
 परिहरति – **उच्यत** इति ।  
 **वेदान्तवाक्येष्व् एवे**ति – त्वया जीव-विलक्षण-परत्वेनोक्तेष्व् एवेति भावः ।  
 लिङ्गानुग्रहात् सामानाधिकरण्यम् अपि स्वरूपैक्य-परम् इत्य् आह – **तदुपबृंहिते**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To this, the reply is thus given. It is only in the Vedāntic passages that there are indicatory marks which show the primacy of karma in relation to vidyā: there are also declarations of grammatical equations which are developed from those indicatory marks; through these (indicatory marks and grammatical equations) the Vedāntic passages are made out as dealing with the truth about the essential nature of the individual self which is other than the body; this has to be accepted out of force. Such is the opinion of the pūrvapakshin.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसका उत्तर पूर्वपक्ष वाले देते हैं कि वेदांत वाक्यों में ही विद्या की कर्म-प्रधानता को बतलाने वाले लिंग (चिन्ह) हैं, जिनसे विद्या की अपेक्षा कर्म की प्रधानता सूचित होती है, तथा सामानाधिकरण्य के निर्देश से अनिच्छा होते हुए भी स्वीकारना पड़ता है कि देहातिरिक्त जीवात्मा के यथार्थ स्वरूप का वर्णन करना ही वेदांत वाक्यों का मुख्य तात्पर्य है।
 </details>
 </details>
 
@@ -936,12 +1002,25 @@ To this, the reply is thus given. It is only in the Vedāntic passages that ther
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But, again it is objected, 
 
 > the agent is connected no less with ordinary worldly works than with works enjoined by the Veda,  
 > and hence is not invariably connected with sacrifices (i.e. works of the latter type); it cannot, therefore, be maintained that meditations on the part of the agent necessarily connect themselves with sacrifices in so far as they effect a purification of the sacrificer's mind!--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that it is not possible to maintain that through the refining of the agent of actions the vidyās have entrance into rituals, because the agent is common to both worldly and Vedic actions, and hence he has no invariable connection with rituals.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(वाद) यज्ञादि कर्त्ता जैसे वेदोक्त क्रिया का निर्वाह करता है वैसे ही व्यावहारिक क्रिया का भी निर्वाह करता है; यज्ञ के ही साथ उसका अव्यभिचारी संबंध नहीं रहता। इसलिए यह नहीं कह सकते कि कर्त्ता की संस्कार रूप विद्या, यज्ञांग है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -961,16 +1040,6 @@ To this, the reply is thus given. It is only in the Vedāntic passages that ther
 कर्ता च लौकिक-वैदिक-कर्म-साधारणः;  
 अतः कर्तुर् अव्यभिचरित-क्रतु-सम्बन्धित्वाभावात् जुहूवत् प्रत्यभिज्ञा नास्तीति न तद्-द्वारा क्रत्वङ्गत्वम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that it is not possible to maintain that through the refining of the agent of actions the vidyās have entrance into rituals, because the agent is common to both worldly and Vedic actions, and hence he has no invariable connection with rituals.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(वाद) यज्ञादि कर्त्ता जैसे वेदोक्त क्रिया का निर्वाह करता है वैसे ही व्यावहारिक क्रिया का भी निर्वाह करता है; यज्ञ के ही साथ उसका अव्यभिचारी संबंध नहीं रहता। इसलिए यह नहीं कह सकते कि कर्त्ता की संस्कार रूप विद्या, यज्ञांग है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -985,9 +1054,22 @@ It may, however, be said that it is not possible to maintain that through the re
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is a difference, the Pūrvapakshin rejoins. Worldly works can proceed also if the agent is non-different from the body; while an agent is qualified for sacred works only in so far as he is different from the body, and of an eternal non-changing nature. Meditations, therefore, properly connect themselves with sacrifices, in so far as they teach that the agent really is of that latter nature.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not so, because for the agent worldly actions can be appropriately accomplished even while he is (regarded as) being non-distinct from the body, and because the essential nature of the self, which is eternal and other than the body, is useful only in respect of rituals; therefore, through establishing its essential nature, the entrance (of vidyā) into rituals is not contradicted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+(विवाद) उक्त आपत्ति भ्रामक है; जीवात्मा देह वाला होकर ही, लौकिक क्रिया का कर्त्ता हो सकता है किंतु आत्मा में जब तक नित्य बुद्धि नहीं होगी तब तक उसकी पारलौकिक फल-साधक वेदोक्त क्रिया में प्रवृत्ति नहीं हो सकती। यज्ञादि क्रियाओं में देह से भिन्न नित्य आत्मा के अस्तित्व पर विश्वास होना आवश्यक है। इस प्रकार के विवेचन से, यज्ञान्तर्भाव माना जा सकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1004,16 +1086,6 @@ There is a difference, the Pūrvapakshin rejoins. Worldly works can proceed also
 
 परिहरति – **नैवम्** इति ॥ २ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not so, because for the agent worldly actions can be appropriately accomplished even while he is (regarded as) being non-distinct from the body, and because the essential nature of the self, which is eternal and other than the body, is useful only in respect of rituals; therefore, through establishing its essential nature, the entrance (of vidyā) into rituals is not contradicted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-(विवाद) उक्त आपत्ति भ्रामक है; जीवात्मा देह वाला होकर ही, लौकिक क्रिया का कर्त्ता हो सकता है किंतु आत्मा में जब तक नित्य बुद्धि नहीं होगी तब तक उसकी पारलौकिक फल-साधक वेदोक्त क्रिया में प्रवृत्ति नहीं हो सकती। यज्ञादि क्रियाओं में देह से भिन्न नित्य आत्मा के अस्तित्व पर विश्वास होना आवश्यक है। इस प्रकार के विवेचन से, यज्ञान्तर्भाव माना जा सकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1023,17 +1095,14 @@ It is not so, because for the agent worldly actions can be appropriately accompl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 We thus adhere to the conclusion that meditations are constituents of sacrificial actions, and hence are of no advantage by themselves.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो विद्यायाः क्रतुशेषत्वान्नातः पुरुषार्थः॥२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus the vidyās are subordinate to sacrifices; hence through these (vidyās) the (highest) object of human pursuit cannot be won.
 </details>
@@ -1041,6 +1110,12 @@ Thus the vidyās are subordinate to sacrifices; hence through these (vidyās) th
 <details><summary>ललित-कृष्णः</summary>
 
 इससे यह निश्चित होता है कि यज्ञांग होते हुए भी विद्या से पुरुषार्थ सिद्धि नहीं हो सकती।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विद्यायाः क्रतुशेषत्वान्नातः पुरुषार्थः॥२॥
 </details>
 </details>
 
@@ -1055,10 +1130,23 @@ Thus the vidyās are subordinate to sacrifices; hence through these (vidyās) th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --But what then are those inferential marks  
 which, as you say, fully prove that the Vedānta-texts aim at setting forth the nature of the individual soul?--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be asked what those indicatory marks are, which amplify and support the grammatical equation through which it is decided that the Vedānta passages deal with the individual self.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वे लिंग कौन से हैं, जिनसे वेदांत वाक्यों की जीवस्वरूप-परकता अवधारित होती है?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1078,16 +1166,6 @@ which, as you say, fully prove that the Vedānta-texts aim at setting forth the 
 
 अनन्तर-सूत्रम् अवतारयति – **कानी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be asked what those indicatory marks are, which amplify and support the grammatical equation through which it is decided that the Vedānta passages deal with the individual self.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वे लिंग कौन से हैं, जिनसे वेदांत वाक्यों की जीवस्वरूप-परकता अवधारित होती है?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1097,17 +1175,14 @@ It may, however, be asked what those indicatory marks are, which amplify and sup
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 To this the next Sūtra replies.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तत्राह –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this question, he (the Sūtrakāra) gives the following answer:
 </details>
@@ -1115,6 +1190,12 @@ To this question, he (the Sūtrakāra) gives the following answer:
 <details><summary>ललित-कृष्णः</summary>
 
 उसी का उत्तर देते हैं—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्राह –
 </details>
 </details>
 
@@ -1127,9 +1208,19 @@ To this question, he (the Sūtrakāra) gives the following answer:
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 3. On account of (such) conduct being seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 3. Āchāradarśanāt (421)**
+
+Because conduct (to that effect) is seen.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1146,13 +1237,6 @@ To this question, he (the Sūtrakāra) gives the following answer:
 
 **॥ आचार-दर्शनात् ॥ ३ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 3. Āchāradarśanāt (421)**
-
-Because conduct (to that effect) is seen.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1162,9 +1246,22 @@ Because conduct (to that effect) is seen.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 It is seen, viz in Scripture, that those who knew Brahman busied themselves chiefly with sacrifices.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the case of those who know the Brahman, their conduct is seen chiefly in their karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म वेत्ताओं के आचार में, कर्म की ही प्रधानता देखी जाती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1176,16 +1273,6 @@ It is seen, viz in Scripture, that those who knew Brahman busied themselves chie
 
 ब्रह्म-विदां प्राधान्येन कर्मस्व् एव ...  
 कर्माङ्गत्वम् एवेति न विद्यातः पुरुषार्थः ॥ ३ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the case of those who know the Brahman, their conduct is seen chiefly in their karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म वेत्ताओं के आचार में, कर्म की ही प्रधानता देखी जाती है,
 </details>
 </details>
 
@@ -1202,17 +1289,14 @@ In the case of those who know the Brahman, their conduct is seen chiefly in thei
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 -- Aśvapati Kaikeya had a deep knowledge of the Self; but when three R̥shis had come to him to receive instruction regarding the Self, he told them 'I am about, to perform a sacrifice, Sirs' (Cḥ. Up. V, II).
 </details>
 
-<details><summary>मूलम्</summary>
-
-अश्वपतिः केकयः किल आत्मवित्तमः तद्विज्ञानाय उपगतांस्तानृषीन् प्रत्याह – **यक्ष्यमाणो ह वै भगवन्तोऽहमस्मि** (छा.५.११.५) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, Aśvapati, King of the Kekayas and the best of those who knew the Self, told the sages who approached him for gaining the knowledge of that (Self) thus: "Reverend sirs, I am verily performing a sacrifice" (Chhānd. Up. V. 11. 5).
 </details>
@@ -1223,6 +1307,12 @@ Indeed, Aśvapati, King of the Kekayas and the best of those who knew the Self, 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अश्वपतिः केकयः किल आत्मवित्तमः तद्विज्ञानाय उपगतांस्तानृषीन् प्रत्याह – **यक्ष्यमाणो ह वै भगवन्तोऽहमस्मि** (छा.५.११.५) इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तथा जनकादयो ब्रह्म-विद्-अग्रेसराः कर्मनिष्ठाः स्मृतिषु दृश्यन्ते,
@@ -1230,17 +1320,14 @@ Indeed, Aśvapati, King of the Kekayas and the best of those who knew the Self, 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Similarly we learn from Smr̥ti that Janaka and other princes deeply versed in the knowledge of Brahman applied themselves to sacrificial works,
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथा जनकादयो ब्रह्मविदग्रेसराः कर्मनिष्ठाः स्मृतिषु दृश्यन्ते,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, in the Smṛiti, Janaka and others, who are foremost among those who are possessed of the knowledge of the Brahman, are seen to be devoted to karmas, as in the following passages:
 </details>
@@ -1248,6 +1335,12 @@ Similarly, in the Smṛiti, Janaka and others, who are foremost among those who 
 <details><summary>ललित-कृष्णः</summary>
 
 इसी प्रकार ब्रह्म वेत्ताओं में अग्रगण्य जनक आदि को भी स्मृतियों में कर्मनिष्ठ बतलाया गया है—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथा जनकादयो ब्रह्मविदग्रेसराः कर्मनिष्ठाः स्मृतिषु दृश्यन्ते,
 </details>
 </details>
 
@@ -1259,17 +1352,14 @@ Similarly, in the Smṛiti, Janaka and others, who are foremost among those who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'By works only Janaka and others attained to perfection';
 </details>
 
-<details><summary>मूलम्</summary>
-
-**कर्मणैव हि संसिद्धिमास्थिता जनकादयः** (भ.गी.३.२०)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Indeed, through karma alone Janaka and others attained perfection" (B.G. III. 20); and
 </details>
@@ -1277,6 +1367,12 @@ Similarly, in the Smṛiti, Janaka and others, who are foremost among those who 
 <details><summary>ललित-कृष्णः</summary>
 
 "जनक आदि ने कर्म से संसिद्धि प्राप्त की",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**कर्मणैव हि संसिद्धिमास्थिता जनकादयः** (भ.गी.३.२०)
 </details>
 </details>
 
@@ -1291,17 +1387,14 @@ Similarly, in the Smṛiti, Janaka and others, who are foremost among those who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'He also, well founded in knowledge, offered many sacrifices.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-**इयाज सोऽपि सुबहून् यज्ञान् ज्ञानव्यपाश्रयः** (वि.पु.६.६.१२) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He (Keśidhvaja) also performed very many sacrifices, while relying on knowledge (of the Brahman)" (V. P. VI. 6. 12).
 </details>
@@ -1309,6 +1402,12 @@ Similarly, in the Smṛiti, Janaka and others, who are foremost among those who 
 <details><summary>ललित-कृष्णः</summary>
 
 "ज्ञाननिष्ठ होते हुए भी उन्होंने अनेक यज्ञ किए" इत्यादि।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**इयाज सोऽपि सुबहून् यज्ञान् ज्ञानव्यपाश्रयः** (वि.पु.६.६.१२) इति ।
 </details>
 </details>
 
@@ -1322,9 +1421,24 @@ Similarly, in the Smṛiti, Janaka and others, who are foremost among those who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And this fact – that those who know Brahman apply themselves to works chiefly – shows that knowledge (or meditation) has no independent value, but serves to set forth the true nature of the active Self, and thus is subordinate to work.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, those who know the Brahman are seen to attach primary importance to karmas; therefore, vidyās, owing to their being of the nature of the knowledge of the essential nature of the agent of actions, are undoubtedly accessories to karmas. Consequently, through vidyās the object of human pursuit cannot be accomplished. (Note 1184)
+
+> **Note 1184:** The argument here is that works are primary because they are performed and that meditations etc. are subsidiary to the performance. Rāmānuja interprets the texts differently. Rituals performed without the desire for fruit are subordinate to the vidyā leading to final release. Aśvapati must be deemed to have performed the sacrifice in this spirit. Janaka and others are regarded as having attained success in self-realization through karma-yoga. This is true also of King Keśidhvaja of the Janaka dynasty.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म वेत्ताओं में भी कर्म की स्वरूपानुभूति रूप विद्या कर्मांग ही है, विद्या से पुरुषार्थ असंभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1344,18 +1458,6 @@ And this fact – that those who know Brahman apply themselves to works chiefly 
 तस्मात् कर्मणो विद्यायाश् च प्रसङ्गे कर्मणो ऽनुष्ठानं तस्य प्राधान्येनैवोपपद्यते,  
 अतो विद्या कर्माङ्गम् इत्य् अर्थः ॥ ३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, those who know the Brahman are seen to attach primary importance to karmas; therefore, vidyās, owing to their being of the nature of the knowledge of the essential nature of the agent of actions, are undoubtedly accessories to karmas. Consequently, through vidyās the object of human pursuit cannot be accomplished. (Note 1184)
-
-> **Note 1184:** The argument here is that works are primary because they are performed and that meditations etc. are subsidiary to the performance. Rāmānuja interprets the texts differently. Rituals performed without the desire for fruit are subordinate to the vidyā leading to final release. Aśvapati must be deemed to have performed the sacrifice in this spirit. Janaka and others are regarded as having attained success in self-realization through karma-yoga. This is true also of King Keśidhvaja of the Janaka dynasty.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म वेत्ताओं में भी कर्म की स्वरूपानुभूति रूप विद्या कर्मांग ही है, विद्या से पुरुषार्थ असंभव है।
-</details>
 </details>
 
 #### कर्म-प्राधान्ये श्रुतिः
@@ -1368,9 +1470,22 @@ Thus, those who know the Brahman are seen to attach primary importance to karmas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 An even more direct proof is set forth in the next Sūtra.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be said, "All this refers (merely) to indicatory marks. Let the proof be given". To this, he (i.e., the Sūtrakāra) answers thus:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो विद्या की कर्मांगता बतलावे वही लिंग है, अब उसके उपयुक्त प्रमाण प्रस्तुत करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1391,16 +1506,6 @@ An even more direct proof is set forth in the next Sūtra.
 **प्राप्तिः** – प्रमाणतः सिद्धिः; अनुग्राहकम् उक्तम्, अनुग्राह्यम् अभिधीयताम् इत्य् अर्थः ।  
 आगम-प्रमाणस्य श्रुति-लिङ्गादयो ऽनुग्राहकाः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be said, "All this refers (merely) to indicatory marks. Let the proof be given". To this, he (i.e., the Sūtrakāra) answers thus:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो विद्या की कर्मांगता बतलावे वही लिंग है, अब उसके उपयुक्त प्रमाण प्रस्तुत करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1410,9 +1515,19 @@ It may be said, "All this refers (merely) to indicatory marks. Let the proof be 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 4. On account of direct scriptural statement.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 4. Tachchhruteḥ (422)**
+
+That (i.e., vidyā being accessory to karma) is established from the scripture.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1431,13 +1546,6 @@ It may be said, "All this refers (merely) to indicatory marks. Let the proof be 
 **॥ तच्छ्रुतेः ॥ ४ ॥**  
 **विद्यये**ति तृतीया-श्रुत्या ऽङ्गत्वं गम्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 4. Tachchhruteḥ (422)**
-
-That (i.e., vidyā being accessory to karma) is established from the scripture.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1447,9 +1555,22 @@ That (i.e., vidyā being accessory to karma) is established from the scripture.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture itself directly declares knowledge to be subordinate to works,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, the scripture itself speaks of the vidyās being the accessories of karmas, as in the passage:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+श्रुति में ही विद्या की कर्मांगता दिखलाई गई है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1461,16 +1582,6 @@ Scripture itself directly declares knowledge to be subordinate to works,
 
 श्रुतिर् एव हि विद्यायाः कर्माङ्गत्वम् आह ...  
 विद्यया करोति इति विद्या-मात्र-विषया हीयं श्रुतिः ॥ ४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, the scripture itself speaks of the vidyās being the accessories of karmas, as in the passage:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-श्रुति में ही विद्या की कर्मांगता दिखलाई गई है—
 </details>
 </details>
 
@@ -1486,17 +1597,14 @@ Indeed, the scripture itself speaks of the vidyās being the accessories of karm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'whatever he does with knowledge, with faith, with the Upanishad, that is more vigorous'.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवति** (छा.१.१.१०) इति।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "That very thing (i.e., the sacrificial act) which is done along with meditation......that certainly is possessed of greater power" (Chhānd. Up. I. 1. 10).
 </details>
@@ -1504,6 +1612,12 @@ Indeed, the scripture itself speaks of the vidyās being the accessories of karm
 <details><summary>ललित-कृष्णः</summary>
 
 "विद्या, श्रद्धा और ज्ञान के सहयोग से जो कर्म किया जाता है वही प्रबलतम होता है"।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**यदेव विद्यया करोति श्रद्धयोपनिषदा तदेव वीर्यवत्तरं भवति** (छा.१.१.१०) इति।
 </details>
 </details>
 
@@ -1515,9 +1629,22 @@ Indeed, the scripture itself speaks of the vidyās being the accessories of karm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor can it be said that this text refers, on the ground of leading subject-matter (prakaraṇa), to the Udgītha only; for direct scriptural statement (śuti) is stronger than subject-matter,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It is not possible to establish this, through the context, as relating merely to the udgītha, because the self-sufficient scriptural text is more powerful as a means of knowledge than the context.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उद्गीथ प्रकरण में पठित होने से यह श्रुति केवल उद्गीथ से ही संबद्ध है, ऐसा नहीं कह सकते, प्रकरण से श्रुति अधिक बलवती होती है;
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1528,16 +1655,6 @@ Nor can it be said that this text refers, on the ground of leading subject-matte
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **नेयम्** इत्यादि ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It is not possible to establish this, through the context, as relating merely to the udgītha, because the self-sufficient scriptural text is more powerful as a means of knowledge than the context.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उद्गीथ प्रकरण में पठित होने से यह श्रुति केवल उद्गीथ से ही संबद्ध है, ऐसा नहीं कह सकते, प्रकरण से श्रुति अधिक बलवती होती है;
 </details>
 </details>
 
@@ -1550,9 +1667,22 @@ It is not possible to establish this, through the context, as relating merely to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the words 'whatever he does with knowledge' clearly refer to knowledge in general.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, this scriptural passage beginning with, "That very thing which is done along with meditation" (Ibid.), relates to mere vidyās.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यदेव विद्यया करोति" श्रुति विद्यामात्र की विषय है, केवल उद्गीथ की ही नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1563,16 +1693,6 @@ and the words 'whatever he does with knowledge' clearly refer to knowledge in ge
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 ततः किम् इत्य् अत्राह – **यदेवे**ति ॥ ४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, this scriptural passage beginning with, "That very thing which is done along with meditation" (Ibid.), relates to mere vidyās.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यदेव विद्यया करोति" श्रुति विद्यामात्र की विषय है, केवल उद्गीथ की ही नहीं।
 </details>
 </details>
 
@@ -1585,9 +1705,19 @@ Indeed, this scriptural passage beginning with, "That very thing which is done a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 5\. On account of the taking hold together.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 5. Samanvārambhaṇāt (423)**
+
+Because there is connection.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1605,13 +1735,6 @@ Indeed, this scriptural passage beginning with, "That very thing which is done a
 **॥ समन्वारम्भणात् ॥ ५ ॥**  
 अन्वारम्भणम् – स्पर्शः, तेन सम्बन्धो विवक्षितः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 5. Samanvārambhaṇāt (423)**
-
-Because there is connection.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1623,9 +1746,22 @@ Because there is connection.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text 'then both knowledge and work take hold of him' (Br̥. Up. IV, 4, 2) shows that knowledge and work go together,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Both the vidyā and karma (carried out by him) follow him (who dies)" (Bṛih. Up. IV. 4. 2). Here the association of both vidyā and karma together is seen.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"विद्या और कर्म व्यक्ति का अनुगमन करते हैं" इत्यादि श्रुति में विद्या और कर्म का साहचर्य दीखता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1638,16 +1774,6 @@ The text 'then both knowledge and work take hold of him' (Br̥. Up. IV, 4, 2) sh
 तं विद्या-कर्मणी समन्वारभेते ...  
 न्यायेन विद्यायाः कर्माङ्गत्वे सत्य् एव भवति ॥ ५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Both the vidyā and karma (carried out by him) follow him (who dies)" (Bṛih. Up. IV. 4. 2). Here the association of both vidyā and karma together is seen.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"विद्या और कर्म व्यक्ति का अनुगमन करते हैं" इत्यादि श्रुति में विद्या और कर्म का साहचर्य दीखता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1658,9 +1784,22 @@ The text 'then both knowledge and work take hold of him' (Br̥. Up. IV, 4, 2) sh
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and this going together is possible only if, in the manner stated, knowledge is subordinate to work.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And this existence together (or co-existence), according to the arguments given above (such as that the self is subordinate to works etc.), happens only when the vidyās form the accessories to karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस साहचर्य के वर्णन से भी विद्या की कर्मांगता सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1680,16 +1819,6 @@ and this going together is possible only if, in the manner stated, knowledge is 
 साहित्यं कर्मणो विद्याङ्गत्वे ऽप्य् उपपद्यत इत्य् अत्राह – **उक्तेन न्यायेने**ति ।  
 कर्तुर् आत्मनः कर्म-शेषत्वम् आचार-दर्शनम् इत्यादिकं न्याय-शब्देन विवक्षितम् ॥ ५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And this existence together (or co-existence), according to the arguments given above (such as that the self is subordinate to works etc.), happens only when the vidyās form the accessories to karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस साहचर्य के वर्णन से भी विद्या की कर्मांगता सिद्ध होती है।
-</details>
 </details>
 
 #### विद्यावतः कर्म-विधिः
@@ -1701,9 +1830,19 @@ And this existence together (or co-existence), according to the arguments given 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 6\. On account of injunction for such a one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 6. Tadvato vidhānāt (424)**
+
+Because the injunction is as regards him who is possessed of that (i.e., vidyā).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1720,13 +1859,6 @@ And this existence together (or co-existence), according to the arguments given 
 
 **॥ तद्वतो विधानात् ॥ ६ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 6. Tadvato vidhānāt (424)**
-
-Because the injunction is as regards him who is possessed of that (i.e., vidyā).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1737,17 +1869,14 @@ Because the injunction is as regards him who is possessed of that (i.e., vidyā)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That knowledge is subordinate to works follows therefrom also that works are enjoined on him only who possesses knowledge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्यावतः कर्मविधानाद्विद्या कर्माङ्गमित्यवगम्यते –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because karmas are prescribed for him who is possessed of vidyās, the vidyā is made out to be accessory to karma.
 </details>
@@ -1755,6 +1884,12 @@ Because karmas are prescribed for him who is possessed of vidyās, the vidyā is
 <details><summary>ललित-कृष्णः</summary>
 
 विद्या संपन्न व्यक्ति के लिए कर्म का विधान बतलाया गया है—जिससे विद्या की कर्मांगता सिद्ध होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विद्यावतः कर्मविधानाद्विद्या कर्माङ्गमित्यवगम्यते –
 </details>
 </details>
 
@@ -1769,9 +1904,22 @@ Because karmas are prescribed for him who is possessed of vidyās, the vidyā is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For texts such as 'He who has learnt the Veda from a family of teachers,' &c. (Cḥ. Up. VIII, 15),
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In the following passage, "Learning the Veda from the family of the teacher according to the dictates of the preceptor, carrying out all works, setting up a family and in a pure place......" (Chhānd. Up. VIII. 15. 1),
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"आचार्य कुल से विधिपूर्वक वेद पढ़कर—गुरु संबंधी कर्त्तव्य कर्मों को समाप्त कर पवित्र कुटुम्ब में प्रवेश करता है" इत्यादि में
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1783,16 +1931,6 @@ For texts such as 'He who has learnt the Veda from a family of teachers,' &c. (C
 
 **अतिशेषेण** – निःशेषम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In the following passage, "Learning the Veda from the family of the teacher according to the dictates of the preceptor, carrying out all works, setting up a family and in a pure place......" (Chhānd. Up. VIII. 15. 1),
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"आचार्य कुल से विधिपूर्वक वेद पढ़कर—गुरु संबंधी कर्त्तव्य कर्मों को समाप्त कर पवित्र कुटुम्ब में प्रवेश करता है" इत्यादि में
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1803,9 +1941,22 @@ In the following passage, "Learning the Veda from the family of the teacher acco
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 enjoin works on him only who has mastered the sacred texts so as fully to understand their meaning--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the statement, "Learning the Veda," which prescribes rituals to one who has learnt the Veda, prescribes rituals only to him who has learnt the Veda upto knowing the meaning thereof.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वेदमधीत्य" पद से वेदाध्ययन करने वाले के भी, कर्म का विधान वेदार्थावगति तक बतलाया गया है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1823,16 +1974,6 @@ enjoin works on him only who has mastered the sacred texts so as fully to unders
 
 अध्ययनवतः कर्माणि विदधीत, ततः किं ज्ञानस्य कर्माङ्गत्व इत्य् अत्राह – **अर्थावबोध-पर्यन्ताध्ययनवत एवे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the statement, "Learning the Veda," which prescribes rituals to one who has learnt the Veda, prescribes rituals only to him who has learnt the Veda upto knowing the meaning thereof.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वेदमधीत्य" पद से वेदाध्ययन करने वाले के भी, कर्म का विधान वेदार्थावगति तक बतलाया गया है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1842,9 +1983,22 @@ the statement, "Learning the Veda," which prescribes rituals to one who has lear
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for this is the sense of the term 'learning' (adhyayana).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it has been established (by the followers of Kumārila and Prabhākara) that learning the Veda extends upto knowing its meaning.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थावबोध तक ही अध्ययन कहा गया है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1866,16 +2020,6 @@ for this is the sense of the term 'learning' (adhyayana).
 **"स्नात्वा जुहुयाद्"** इत्य् उक्ते हि होमः स्नानाङ्गकः स्यात्, तथेदम् अपीति भावः ।  
 न हि क्रतु-ज्ञानस्य तद्-अनुष्ठानम् अङ्गम्, अपि त्व् अनुष्ठानस्यानुष्ठेय-ज्ञानम् अङ्गं स्यात्, तद्वद् इहापि ॥ ६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it has been established (by the followers of Kumārila and Prabhākara) that learning the Veda extends upto knowing its meaning.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थावबोध तक ही अध्ययन कहा गया है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1886,24 +2030,15 @@ Indeed, it has been established (by the followers of Kumārila and Prabhākara) 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Hence the knowledge of Brahman also is enjoined with a view to works only:  
 it has no independent result of its own.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अतो ब्रह्मविद्यापि कर्मसु विनियुक्तेति न पृथक्फलायावकल्पते ॥६॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-विद्यावतः कर्म-विधानात् विद्या ...  
-कर्मसु विनियुक्तेति न पृथक्-फलायावकल्पते ॥ ६ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the vidyā relating to the Brahman also has its application in the performance of karmas, and therefore it cannot make for any separate fruit. (Note 1185)
 
@@ -1916,6 +2051,18 @@ Therefore, the vidyā relating to the Brahman also has its application in the pe
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो ब्रह्मविद्यापि कर्मसु विनियुक्तेति न पृथक्फलायावकल्पते ॥६॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+विद्यावतः कर्म-विधानात् विद्या ...  
+कर्मसु विनियुक्तेति न पृथक्-फलायावकल्पते ॥ ६ ॥
+</details>
+</details>
+
 #### यावज्जीवं कर्म
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1925,9 +2072,19 @@ Therefore, the vidyā relating to the Brahman also has its application in the pe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 7\. On account of definite rule.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 7. Niyamāt (425)**
+
+Because there is the restrictive rule.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1944,13 +2101,6 @@ Therefore, the vidyā relating to the Brahman also has its application in the pe
 
 **॥ नियमात् ॥ ७ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 7. Niyamāt (425)**
-
-Because there is the restrictive rule.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -1960,17 +2110,14 @@ Because there is the restrictive rule.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Another argument for our conclusion is that
 </details>
 
-<details><summary>मूलम्</summary>
-
-इतश्च न विद्यातः पुरुषार्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 For the following reason also, out of vidyās, the object of human pursuit cannot be attained.
 </details>
@@ -1978,6 +2125,12 @@ For the following reason also, out of vidyās, the object of human pursuit canno
 <details><summary>ललित-कृष्णः</summary>
 
 इसलिए भी विद्या से पुरुषार्थ संभव नहीं है कि—
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतश्च न विद्यातः पुरुषार्थः।
 </details>
 </details>
 
@@ -1990,17 +2143,14 @@ For the following reason also, out of vidyās, the object of human pursuit canno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the text 'Doing works here let a man desire to live a hundred years,' &c. (Is. Up. II),
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः (ईश.२) इत्यात्मविदः,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 According to the passage, "Doing works here alone, one should desire to live for a hundred years" (Īś. Up. 2),
 </details>
@@ -2008,6 +2158,12 @@ According to the passage, "Doing works here alone, one should desire to live for
 <details><summary>ललित-कृष्णः</summary>
 
 "कर्मों को करते हुए ही सौ वर्ष जीने की आकांक्षा करते हैं" इत्यादि श्रुति
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुर्वन्नेवेह कर्माणि जिजीविषेच्छतं समाः (ईश.२) इत्यात्मविदः,
 </details>
 </details>
 
@@ -2021,9 +2177,22 @@ According to the passage, "Doing works here alone, one should desire to live for
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 expressly enjoins lifelong works on him who knows the Self.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the whole life of a person who knows the Self is as a rule applied in doing works and, therefore, it is made out that karma alone has fruit
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+आत्मज्ञ पुरुष की आयुपर्यन्त नियमपूर्वक कर्मानुष्ठान में नियुक्ति बतलाती है। जिससे कर्म से ही फलावाप्ति की प्रतीति होती है, विद्या से नहीं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2041,16 +2210,6 @@ expressly enjoins lifelong works on him who knows the Self.
 
 कृत्स्नस्यायुषः क्रतु-शेषत्वान् मध्ये प्राप्तम् अन्यत् सर्वं तच्-छेष-भूतम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the whole life of a person who knows the Self is as a rule applied in doing works and, therefore, it is made out that karma alone has fruit
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-आत्मज्ञ पुरुष की आयुपर्यन्त नियमपूर्वक कर्मानुष्ठान में नियुक्ति बतलाती है। जिससे कर्म से ही फलावाप्ति की प्रतीति होती है, विद्या से नहीं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2060,9 +2219,22 @@ the whole life of a person who knows the Self is as a rule applied in doing work
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The general conclusion, therefore, is that knowledge (meditation) is merely auxiliary to works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+while vidyā is an accessory to karma.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या तो कर्मांग मात्र है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2080,16 +2252,6 @@ The general conclusion, therefore, is that knowledge (meditation) is merely auxi
 
 इमानि पूर्व-पक्ष-सूत्राणि ॥ ७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-while vidyā is an accessory to karma.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या तो कर्मांग मात्र है।
-</details>
 </details>
 
 ## ब्रह्मोपदेशो विद्यासु
@@ -2101,9 +2263,22 @@ while vidyā is an accessory to karma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Of this view the next Sūtra finally disposes.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If it be so arrived at, we reply as follows:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त मत पर सिद्धान्त प्रस्तुत करते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2122,16 +2297,6 @@ Of this view the next Sūtra finally disposes.
 
 उत्तर-सूत्रम् अवतारयति – **एवं प्राप्त** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If it be so arrived at, we reply as follows:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त मत पर सिद्धान्त प्रस्तुत करते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2141,9 +2306,19 @@ If it be so arrived at, we reply as follows:—
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 8\. But on account of the teaching of the different one, Badarāyaṇa's (view is valid); as this is seen.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 8. Adhikopadeśāttu Bādarāyaṇasyaivaṁ taddarśanāt (426)**
+
+But because there is the teaching about some one who is different (from the self who is the agent of works) (the object of human pursuit is attained from vidyā); (this is the opinion) of Bādarāyaṇa, as it is so seen given in the scriptures.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2160,13 +2335,6 @@ If it be so arrived at, we reply as follows:—
 
 **॥ अधिकोपदेशात् तु बादरायणस्यैवं तद्-दर्शनात् ॥ ८ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 8. Adhikopadeśāttu Bādarāyaṇasyaivaṁ taddarśanāt (426)**
-
-But because there is the teaching about some one who is different (from the self who is the agent of works) (the object of human pursuit is attained from vidyā); (this is the opinion) of Bādarāyaṇa, as it is so seen given in the scriptures.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2176,12 +2344,9 @@ But because there is the teaching about some one who is different (from the self
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तुशब्दात्पक्षो व्यावृत्तः;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 By the word, 'but,' the above view is set aside.
 </details>
@@ -2192,6 +2357,12 @@ By the word, 'but,' the above view is set aside.
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तुशब्दात्पक्षो व्यावृत्तः;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्यात एव पुरुषार्थः;
@@ -2199,9 +2370,22 @@ By the word, 'but,' the above view is set aside.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Knowledge by itself benefits man;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Out of vidyā only is attained the object of human pursuit.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या से ही पुरुषार्थ सिद्धि होती है, अधिकता के उपदेश से ऐसा ही निश्चित होता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2213,16 +2397,6 @@ Knowledge by itself benefits man;
 
 तु-शब्दात् पक्षो व्यावृत्तः ...  
 श्रूयमाणं फलम् इति विद्यातः पुरुषार्थ इति सुष्ठूक्तम् ॥ ८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Out of vidyā only is attained the object of human pursuit.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या से ही पुरुषार्थ सिद्धि होती है, अधिकता के उपदेश से ऐसा ही निश्चित होता है।
 </details>
 </details>
 
@@ -2237,6 +2411,8 @@ Out of vidyā only is attained the object of human pursuit.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Knowledge by itself benefits man; since Scripture teaches that the object of knowledge is the highest Brahman which, as it is of an absolutely faultless and perfect nature, is other than the active individual soul.
@@ -2244,13 +2420,7 @@ Knowledge by itself benefits man; since Scripture teaches that the object of kno
 Badarāyaṇa, therefore, holds that knowledge has an independent fruit of its own.
 </details>
 
-<details><summary>मूलम्</summary>
-
-कुतः? अधिकोपदेशात् –  
-कर्मसु कर्तुर्जीवात् हेयप्रत्यनीकानवधिकातिशयासङ्ख्येयकल्याणगुणाकरत्वेनाधिकस्य अर्थान्तरभूतस्य परस्य ब्रह्मणो वेद्यतयोपदेशात् भगवतो बादरायणस्य विद्यातः फलम् इत्येवमेव मतम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 How? "Because there is the teaching about some one who is different." Because the Supreme Brahman—who, owing to His being hostile to all that is evil and to His being the inexhaustible mine of innumerable auspicious qualities unsurpassed in excellence, is different from, that is, a distinct entity other than, the individual self who is the agent of karmas,—is taught to be the object of knowledge; hence the opinion of the venerable Bādarāyaṇa is that out of vidyā only there is fruit.
 </details>
@@ -2258,6 +2428,13 @@ How? "Because there is the teaching about some one who is different." Because th
 <details><summary>ललित-कृष्णः</summary>
 
 कर्मानुष्ठान के कर्त्ता जीवात्मा से अधिक, स्वतंत्र—उत्तम, सीमा और संख्या से रहित, अति कल्याणमय गुणों के आकर परब्रह्म को ही वेद्य कहा गया है, जिससे ज्ञात होता है कि उनकी प्राप्ति उपासना से ही होती है, ऐसा भगवान बादरायण का मत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+कुतः? अधिकोपदेशात् –  
+कर्मसु कर्तुर्जीवात् हेयप्रत्यनीकानवधिकातिशयासङ्ख्येयकल्याणगुणाकरत्वेनाधिकस्य अर्थान्तरभूतस्य परस्य ब्रह्मणो वेद्यतयोपदेशात् भगवतो बादरायणस्य विद्यातः फलम् इत्येवमेव मतम् ।
 </details>
 </details>
 
@@ -2269,9 +2446,22 @@ How? "Because there is the teaching about some one who is different." Because th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Let the inferential marks (referred to by the Pūrvapakshin) be; the direct teaching of the texts certainly refers to a being different from the Self that acts;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Let alone the indicatory signs. But surely the teaching as the object of knowledge relates only to Him who is different from the individual self who is the agent of actions.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या की कर्मांगता बतलाने वाले लिंगों की बात छोड़िये, वेद्यरूप से जिसका उल्लेख है, वह जीवात्मा से अधिक ही है—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2288,16 +2478,6 @@ Let the inferential marks (referred to by the Pūrvapakshin) be; the direct teac
 
 कथं विद्यातः फलम्, विद्यायाः कर्माङ्गत्वे लिङ्गानि दर्शितानि हीत्य् अत्राह – **लिङ्गानि तिष्ठन्त्व्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Let alone the indicatory signs. But surely the teaching as the object of knowledge relates only to Him who is different from the individual self who is the agent of actions.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या की कर्मांगता बतलाने वाले लिंगों की बात छोड़िये, वेद्यरूप से जिसका उल्लेख है, वह जीवात्मा से अधिक ही है—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2306,6 +2486,14 @@ Let alone the indicatory signs. But surely the teaching as the object of knowled
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+How? "Because it is so seen given in the scriptures."
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2323,11 +2511,6 @@ Let alone the indicatory signs. But surely the teaching as the object of knowled
 उपासन-वाक्योपयोगित्वात् स्वरूप-पर-वाक्यानां वेदनोपदेश-वाक्येष्व् इत्य् उक्तम्;  
 स्वरूप-पर-वाक्योक्त-गुणानाम् उपासनापेक्षितत्वाद् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-How? "Because it is so seen given in the scriptures."
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2344,9 +2527,22 @@ How? "Because it is so seen given in the scriptures."
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for we clearly see that their object is the highest creative Brahman with all its perfections and exalted qualities, which cannot possibly be attributed to the individual Self whether in the state of Release or of bondage:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because it is seen in the passages relating to the teaching of meditation about Him who is the Supreme Brahman, who is the mine of innumerable qualities that cannot be possibly thought of as existing in the individual self in both its conditions of purity and impurity, who is the object of knowledge, who is devoid of even the slightest trace of all that is evil, to whom the creation, preservation and destruction of the world out of His own free will is mere play, who is omniscient, who is omnipotent, whose bliss cannot be measured by mind and speech, who is the lord of the individual self, who is the Ruler of all,—in such passages as the following:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसा कि—बद्ध-मुक्त जीवात्मा में असंभव, हीनता से रहित, संकल्प मात्र से सृष्टि-स्थिति-संहारात्मक लीलामय, सर्वज्ञता, सर्वशक्ति-संपन्नता, अवाङ्मनस-गोचरता, असीम आनन्दरूपता, सर्वशासकता, जीवाधिपत्य आदि वेद्य परब्रह्म की बतलाई गई विशेषताओं से निश्चित होता है:
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2358,16 +2554,6 @@ for we clearly see that their object is the highest creative Brahman with all it
 
 शुद्धाशुद्धोभयावस्थ-जीवस्यासम्भावनीयानन्त-कल्याण-गुणा उच्यन्ते – **परस्य ब्रह्मण** इत्य् अन्तेन ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because it is seen in the passages relating to the teaching of meditation about Him who is the Supreme Brahman, who is the mine of innumerable qualities that cannot be possibly thought of as existing in the individual self in both its conditions of purity and impurity, who is the object of knowledge, who is devoid of even the slightest trace of all that is evil, to whom the creation, preservation and destruction of the world out of His own free will is mere play, who is omniscient, who is omnipotent, whose bliss cannot be measured by mind and speech, who is the lord of the individual self, who is the Ruler of all,—in such passages as the following:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसा कि—बद्ध-मुक्त जीवात्मा में असंभव, हीनता से रहित, संकल्प मात्र से सृष्टि-स्थिति-संहारात्मक लीलामय, सर्वज्ञता, सर्वशक्ति-संपन्नता, अवाङ्मनस-गोचरता, असीम आनन्दरूपता, सर्वशासकता, जीवाधिपत्य आदि वेद्य परब्रह्म की बतलाई गई विशेषताओं से निश्चित होता है:
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2378,9 +2564,22 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Free from evil, free from old age,' &c. &c.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"He is devoid of sin, free from old age, free from death, free from sorrow, free from hunger, and free from thirst; He desires the truth and wills the truth" (Chhānd. Up. VIII. 1. 5);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"वह निष्पाप, जरा-मृत्यु-शोक-भूख-प्यास रहित, सत्यकाम, सत्यसंकल्प है",
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2392,16 +2591,6 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 उक्त-गुण-विशिष्टत्वे प्रमाणम् आह – **अपहतपाप्मे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"He is devoid of sin, free from old age, free from death, free from sorrow, free from hunger, and free from thirst; He desires the truth and wills the truth" (Chhānd. Up. VIII. 1. 5);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"वह निष्पाप, जरा-मृत्यु-शोक-भूख-प्यास रहित, सत्यकाम, सत्यसंकल्प है",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2411,12 +2600,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**तदैक्षत बहु स्यां प्रजायेयेति तत्तेजोऽसृजत** (छा.६.२.३)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "It saw (i.e., thought), 'May I become manifold and be born'. It created tejas" (Ibid. VI. 2. 3);
 </details>
@@ -2427,6 +2613,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**तदैक्षत बहु स्यां प्रजायेयेति तत्तेजोऽसृजत** (छा.६.२.३)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **यस्सर्वज्ञस्सर्ववित्** (मुण्ड.१.१.९)
@@ -2434,12 +2626,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**यस्सर्वज्ञस्सर्ववित्** (मुण्ड.१.१.९)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He who knows all and understands all" (Muṇḍ. Up. I. 1. 9);
 </details>
@@ -2447,6 +2636,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "जो सर्वज्ञ और सर्वविद् है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**यस्सर्वज्ञस्सर्ववित्** (मुण्ड.१.१.९)
 </details>
 </details>
 
@@ -2458,12 +2653,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च** (श्वे.६.८)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "His supreme power is revealed, indeed, as varied, natural and consisting of knowledge, strength and action" (Śvet. Up. VI. 8);
 </details>
@@ -2474,6 +2666,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**पराऽस्य शक्तिर्विविधैव श्रूयते स्वाभाविकी ज्ञानबलक्रिया च** (श्वे.६.८)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 > **स एको ब्रह्मण आनन्दः** (तै.आन.८.४)
@@ -2481,12 +2679,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**स एको ब्रह्मण आनन्दः** (तै.आन.८.४)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "That is the unit of the bliss of the Brahman" (Taitt. Up. II. 8. 4);
 </details>
@@ -2494,6 +2689,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "वह एक ब्रह्म का आनंद है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**स एको ब्रह्मण आनन्दः** (तै.आन.८.४)
 </details>
 </details>
 
@@ -2509,12 +2710,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**यतो वाचो निवर्तन्ते अप्राप्य मनसा सह आनन्दं ब्रह्मणो विद्वान् न बिभेति कुतश्चनेति** (तै.आन.४.१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Without being able to attain which speech returns with the mind—he who knows the Brahman as possessed of such bliss, need not fear anything" (Ibid. II. 9. 1);
 </details>
@@ -2522,6 +2720,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "जहाँ से वाणी मन सहित होकर लौट आती है ऐसे आनंद ब्रह्म को जानकर साधक किसी से नहीं डरता",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**यतो वाचो निवर्तन्ते अप्राप्य मनसा सह आनन्दं ब्रह्मणो विद्वान् न बिभेति कुतश्चनेति** (तै.आन.४.१)
 </details>
 </details>
 
@@ -2536,12 +2740,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**एष सर्वेश्वर एष भूताधिपतिरेष भूतपाल एष सेतुर्विधरणः** (बृ.६.४.२२)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He is the Lord of all, He is the master of all beings, He is the protector of all beings, He is the bridge and the support" (Bṛih. Up. IV. 4. 22);
 </details>
@@ -2549,6 +2750,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "वही सर्वेश्वर, भूताधिपति, भूतपाल, सबका विधारक सेतु है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**एष सर्वेश्वर एष भूताधिपतिरेष भूतपाल एष सेतुर्विधरणः** (बृ.६.४.२२)
 </details>
 </details>
 
@@ -2560,12 +2767,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**स कारणं करणाधिपाधिपो, नचास्य कश्चिज्जनिता नचाधिपः** (श्वे.६-९)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "He is the cause, the Lord of the lord of senses (i.e., of the individual self), He has no progenitor and no superior" (Śvet. Up. VI. 9);
 </details>
@@ -2573,6 +2777,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "वह कारणों का भी कारण, स्वामियों का भी स्वामी है, उसका कोई जनक या स्वामी नहीं है",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**स कारणं करणाधिपाधिपो, नचास्य कश्चिज्जनिता नचाधिपः** (श्वे.६-९)
 </details>
 </details>
 
@@ -2584,12 +2794,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः** (बृ.५.७.९)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Indeed, O Gārgī, under the supreme command of this Akshara, the sun and the moon stand well supported; under the supreme command, O Gārgī, of this Akshara, heaven and earth stand well supported" (Bṛih. Up. III. 8. 9); and
 </details>
@@ -2597,6 +2804,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "हे गार्गि! इस अक्षर के प्रशासन में सूर्य और चन्द्र स्थित हैं",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**एतस्य वा अक्षरस्य प्रशासने गार्गि सूर्याचन्द्रमसौ विधृतौ तिष्ठतः** (बृ.५.७.९)
 </details>
 </details>
 
@@ -2613,12 +2826,9 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**भीषास्माद्वातः पवते । भीषोदेति सूर्यः। भीषास्मादग्निश्चेन्द्रश्च। मृत्युर्धावति पञ्चमः** (तै.आ.८.१) इत्यादिषु।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Through fear of Him the wind blows, through fear of Him the sun rises, through fear of Him the fire and Indra (do their work) and Death runs as the fifth" (Taitt. Up. II. 8. 1).
 </details>
@@ -2626,6 +2836,12 @@ Because it is seen in the passages relating to the teaching of meditation about 
 <details><summary>ललित-कृष्णः</summary>
 
 "इसी के भय से वायु चलता है, सूर्य, अग्नि, इन्द्र और पाँचवाँ मृत्यु दौड़ता है" इत्यादि से।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**भीषास्माद्वातः पवते । भीषोदेति सूर्यः। भीषास्मादग्निश्चेन्द्रश्च। मृत्युर्धावति पञ्चमः** (तै.आ.८.१) इत्यादिषु।
 </details>
 </details>
 
@@ -2639,17 +2855,14 @@ Because it is seen in the passages relating to the teaching of meditation about 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In all those texts there is not the slightest trace of any reference to the wretched individual soul, as insignificant and weak as a tiny glow-worm, implicated in Nescience and all the other evils of finite existence.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तस्माद्वेदनोपदेशशब्देषु कर्तुः प्रत्यगात्मनः खद्योतकल्पस्य अविद्यादिदेहसम्बन्धयोग्यस्य गन्धोऽपि नास्तीति
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore it is very well said that in the passages which teach the knowledge of the Brahman, there is not the slightest trace of the individual self who is the agent of actions, who is like a firefly, and who is capable of association with ignorance and all other evil qualities.
 </details>
@@ -2657,6 +2870,12 @@ Therefore it is very well said that in the passages which teach the knowledge of
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त उपासनोपदेशक वाक्यों में कर्ता के स्वरूप जीवात्मा का, जो कि परमात्मा के समक्ष खद्योत के तुल्य है और अविद्या आदि दोषों वाला है, कहीं नाम भी नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माद्वेदनोपदेशशब्देषु कर्तुः प्रत्यगात्मनः खद्योतकल्पस्य अविद्यादिदेहसम्बन्धयोग्यस्य गन्धोऽपि नास्तीति
 </details>
 </details>
 
@@ -2670,9 +2889,24 @@ Therefore it is very well said that in the passages which teach the knowledge of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And the fruit of that knowledge of the highest Person the texts expressly declare, in many places, to be immortality – which consists in attaining to Him. The view of knowledge by itself benefitting man therefore is well founded.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the vidyā which relates to the Supreme Brahman has for its fruit immortality, which consists in attaining Him and which is declared in several particular passages. Thus, out of vidyā, the object of human pursuit is accomplished. (Note 1186)
+
+> **Note 1186:** Vidyā can become accessory to karma only if the scriptural texts enjoining meditation refer to the individual self and to nothing else. Since these texts actually call for meditation on the Brahman who is different from the self, the argument fails.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परब्रह्म विषयक विद्या से, जो अनेक स्थानों में ब्रह्म प्राप्ति की बात कही गई है, वही विद्या का फल है, इसलिए विद्या से ही पुरुषार्थ की प्राप्ति होती है, यही मानना युक्तिसंगत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2691,18 +2925,6 @@ And the fruit of that knowledge of the highest Person the texts expressly declar
 वेदनोपदेश-वाक्येषु जीव-विलक्षणस्य प्रतिपाद्यमानत्वेन जीव-प्रत्यभिज्ञानाभावान् न तद्-द्वारा विद्यायाः कर्माङ्गत्वम् इति श्रूयमाणं फलम् अपि नार्थ-वाद-रूपम्;  
 तस्माद् विद्यायाः पृथक्-फल-साधनत्वेन न क्रत्व्-अर्थत्वम्, किं तु पुरुषार्थत्वम् एवेत्य् अर्थः ॥ ८ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the vidyā which relates to the Supreme Brahman has for its fruit immortality, which consists in attaining Him and which is declared in several particular passages. Thus, out of vidyā, the object of human pursuit is accomplished. (Note 1186)
-
-> **Note 1186:** Vidyā can become accessory to karma only if the scriptural texts enjoining meditation refer to the individual self and to nothing else. Since these texts actually call for meditation on the Brahman who is different from the self, the argument fails.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परब्रह्म विषयक विद्या से, जो अनेक स्थानों में ब्रह्म प्राप्ति की बात कही गई है, वही विद्या का फल है, इसलिए विद्या से ही पुरुषार्थ की प्राप्ति होती है, यही मानना युक्तिसंगत है।
-</details>
 </details>
 
 ## पूर्वपक्षोक्त-लिङ्गानि
@@ -2714,9 +2936,22 @@ Therefore, the vidyā which relates to the Supreme Brahman has for its fruit imm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The Sūtras proceed to dispose of the so-called inferential marks.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The indicatory marks (above adduced) are set aside.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+लिंगों का भी निराकरण करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2733,16 +2968,6 @@ The Sūtras proceed to dispose of the so-called inferential marks.
 
 उत्तर-सूत्राणां कृत्यम् आह – **लिङ्गान्य् अपी**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The indicatory marks (above adduced) are set aside.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-लिंगों का भी निराकरण करते हैं।
-</details>
 </details>
 
 ### ब्रह्म-विद्भिः कर्म-त्यागः
@@ -2754,9 +2979,19 @@ The indicatory marks (above adduced) are set aside.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 9\. But the declarations are equal.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 9. Tulyaṁ tu darśanam (427)**
+
+But scriptural declaration is equally available (in regard to vidyā not being subordinate to karma).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2773,13 +3008,6 @@ The indicatory marks (above adduced) are set aside.
 
 **॥ तुल्यं तु दर्शनम् ॥ ९ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 9. Tulyaṁ tu darśanam (427)**
-
-But scriptural declaration is equally available (in regard to vidyā not being subordinate to karma).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2794,9 +3022,22 @@ But scriptural declaration is equally available (in regard to vidyā not being s
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The argument that knowledge must be held subordinate to work because we learn from Scripture that those who know Brahman perform sacrificial works, will not hold good;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that, because those who know the Brahman are seen to perform works, vidyā is accessory to karma—that is not right,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि ब्रह्मवेत्ताओं में कर्मानुष्ठान देखा जाता है, इसलिए विद्या कर्मांग है, यह बात भी असंगत है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2809,16 +3050,6 @@ The argument that knowledge must be held subordinate to work because we learn fr
 यद् उक्तं ब्रह्म-विदां कर्मानुष्ठान-दर्शनात् ...  
 विद्यायाः कर्माङ्गत्वे कर्म-त्यागः कथम् अपि नोपपद्यते ॥ ९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that, because those who know the Brahman are seen to perform works, vidyā is accessory to karma—that is not right,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि ब्रह्मवेत्ताओं में कर्मानुष्ठान देखा जाता है, इसलिए विद्या कर्मांग है, यह बात भी असंगत है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2827,6 +3058,19 @@ What has been stated above to the effect that, because those who know the Brahma
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+because, even in regard to vidyā not being an accessory to karma, "scriptural declaration is equally available";
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या की अनंगता में भी तुल्य आचार देखा जाता है,
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2838,16 +3082,6 @@ What has been stated above to the effect that, because those who know the Brahma
 **तुल्यं तु दर्शनम् ।**  
 अननुष्ठाने ऽपि दर्शनं तुल्यम् इति शब्दार्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-because, even in regard to vidyā not being an accessory to karma, "scriptural declaration is equally available";
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या की अनंगता में भी तुल्य आचार देखा जाता है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2856,6 +3090,19 @@ because, even in regard to vidyā not being an accessory to karma, "scriptural d
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+the meaning is that the rule that those who know the Brahman perform works is not invariable, because their not performing the works is also declared in the scripture.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अर्थात् ब्रह्मवेत्ताओं का जो कर्मानुष्ठान देखा जाता है वह ऐकान्तिक नहीं है, उनमें कर्मानुष्ठान का अभाव भी पाया जाता है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -2872,16 +3119,6 @@ because, even in regard to vidyā not being an accessory to karma, "scriptural d
 
 **अनैकान्तिक**-शब्देनानियतत्वम् उच्यते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-the meaning is that the rule that those who know the Brahman perform works is not invariable, because their not performing the works is also declared in the scripture.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अर्थात् ब्रह्मवेत्ताओं का जो कर्मानुष्ठान देखा जाता है वह ऐकान्तिक नहीं है, उनमें कर्मानुष्ठान का अभाव भी पाया जाता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2896,9 +3133,22 @@ the meaning is that the rule that those who know the Brahman perform works is no
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since, on the other hand, we also see that men knowing Brahman abandoned all work; cp. texts such as 'The R̥shis descended from Kavasha said: For what purpose should we study the Veda? for what purpose should we sacrifice?'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, in the case of those who know the Brahman, their giving up works is declared in the following and other such passages:—"The seers, Kāvasheyas (or the sons of Kavasha), said: 'For what purpose (i.e., for no purpose) do we study the Veda, for what purpose do we perform sacrifices?'" (Ait. Ār. III. 2. 6).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+कावषेय ऋषि कहते हैं कि—"किसके लिए अध्ययन करें और किसके लिए यज्ञ करें" इत्यादि से—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2910,16 +3160,6 @@ since, on the other hand, we also see that men knowing Brahman abandoned all wor
 
 **किमर्थाः** – किं-प्रयोजनाः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, in the case of those who know the Brahman, their giving up works is declared in the following and other such passages:—"The seers, Kāvasheyas (or the sons of Kavasha), said: 'For what purpose (i.e., for no purpose) do we study the Veda, for what purpose do we perform sacrifices?'" (Ait. Ār. III. 2. 6).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-कावषेय ऋषि कहते हैं कि—"किसके लिए अध्ययन करें और किसके लिए यज्ञ करें" इत्यादि से—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2929,9 +3169,22 @@ Indeed, in the case of those who know the Brahman, their giving up works is decl
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As it thus appears that those who know Brahman give up works, knowledge cannot be a mere auxiliary to works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus those who know the Brahman are declared to renounce works, and therefore vidyās are not accessory to karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्मवेत्ताओं का कर्म के प्रति उपेक्षा भाव निश्चित होने से विद्या कर्मांग नहीं है यह भी निश्चित हो जाता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2942,16 +3195,6 @@ As it thus appears that those who know Brahman give up works, knowledge cannot b
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 अङ्गित्वे ह्य् अननुष्ठानं नोपपद्यत इति भावः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus those who know the Brahman are declared to renounce works, and therefore vidyās are not accessory to karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्मवेत्ताओं का कर्म के प्रति उपेक्षा भाव निश्चित होने से विद्या कर्मांग नहीं है यह भी निश्चित हो जाता है।
 </details>
 </details>
 
@@ -2964,9 +3207,22 @@ Thus those who know the Brahman are declared to renounce works, and therefore vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > --But how can it be accounted for that those who know Brahman both do and do not perform works?
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may be asked how this can be appropriate, the performance as well as the non-performance of karmas on the part of those who know the Brahman.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+प्रश्न होता है कि ब्रह्मवेत्ताओं में कर्मानुष्ठान और कर्मत्याग दोनों कैसे संभव हैं?
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2978,16 +3234,6 @@ Thus those who know the Brahman are declared to renounce works, and therefore vi
 
 अनुष्ठानाननुष्ठाने व्याहते इत्य् अभिप्रायेणाह – **कथम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may be asked how this can be appropriate, the performance as well as the non-performance of karmas on the part of those who know the Brahman.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-प्रश्न होता है कि ब्रह्मवेत्ताओं में कर्मानुष्ठान और कर्मत्याग दोनों कैसे संभव हैं?
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -2998,9 +3244,22 @@ It may be asked how this can be appropriate, the performance as well as the non-
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Works may be performed in so far as sacrifices and the like, if performed by one not having any special wish, stand in subordinate relation to the knowledge of Brahman; hence there is no objection to texts enjoining works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Sacrifices and other works which are performed without attachment to fruits are accessory to the vidyās relating to the Brahman and, therefore, the performance of such works (on the part of those who know the Brahman) is quite appropriately declared.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+सो फलाकांक्षा-रहित यज्ञादि कर्म ब्रह्मविद्या के ही अंग हैं, इसलिए ब्रह्मवेत्ता कर्मानुष्ठान में प्रवृत्त होते देखे जाते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3011,16 +3270,6 @@ It may be asked how this can be appropriate, the performance as well as the non-
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 परिहरति – **फलाभिसन्धी**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Sacrifices and other works which are performed without attachment to fruits are accessory to the vidyās relating to the Brahman and, therefore, the performance of such works (on the part of those who know the Brahman) is quite appropriately declared.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-सो फलाकांक्षा-रहित यज्ञादि कर्म ब्रह्मविद्या के ही अंग हैं, इसलिए ब्रह्मवेत्ता कर्मानुष्ठान में प्रवृत्त होते देखे जाते हैं,
 </details>
 </details>
 
@@ -3035,12 +3284,9 @@ Sacrifices and other works which are performed without attachment to fruits are 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-वक्ष्यति च **सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्** (शारी.३.४.२६) इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 He (i.e., the Sūtrakāra) deals with this later on under the aphorism: "There is need also of all (works), because there are scriptural statements enjoining sacrifices etc., just as (there is need of the harness) in the case of the horse" (Ved. Sūt. III. 4. 26).
 </details>
@@ -3048,6 +3294,12 @@ He (i.e., the Sūtrakāra) deals with this later on under the aphorism: "There i
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा ही "सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्" सूत्र में सूत्रकार ने सिद्ध किया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+वक्ष्यति च **सर्वापेक्षा च यज्ञादिश्रुतेरश्ववत्** (शारी.३.४.२६) इति ।
 </details>
 </details>
 
@@ -3061,17 +3313,14 @@ He (i.e., the Sūtrakāra) deals with this later on under the aphorism: "There i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And as, on the other hand, sacrifices and such-like works when aiming at results of their own are opposed to the knowledge of Brahman which has Release for its only result, there is all the less objection to texts which suggest the non-performance of works.
 </details>
 
-<details><summary>मूलम्</summary>
-
-फलार्थस्य तस्यैव यज्ञादेः कर्मणो मोक्षैकफलब्रह्म-विद्याविरोधित्वात् तस्याननुष्ठानदर्शनमुपपन्नतरम्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because those very sacrifices and other works, which are performed with the object of attaining (their) fruits, are hostile to that knowledge of the Brahman whose fruit consists solely in salvation, the declaration of their non-performance becomes very highly appropriate.
 </details>
@@ -3082,6 +3331,12 @@ Because those very sacrifices and other works, which are performed with the obje
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+फलार्थस्य तस्यैव यज्ञादेः कर्मणो मोक्षैकफलब्रह्म-विद्याविरोधित्वात् तस्याननुष्ठानदर्शनमुपपन्नतरम्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 विद्यायाः कर्माङ्गत्वे कर्मत्यागः कथमपि नोपपद्यते ॥ ९॥
@@ -3089,9 +3344,24 @@ Because those very sacrifices and other works, which are performed with the obje
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 If, on the other hand, knowledge were subordinate to works, works could on no account be dispensed with.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If vidyās are accessory to karmas, the giving up of works will not appropriately result in any manner whatsoever. (Note 1187)
+
+> **Note 1187:** In a discussion some sons of Kavasha take the view that the recitation of the Veda and the performance of works are not necessary for those pursuing Brahma-vidyā. This cannot be explained in any way by the pūrvapakshin. For, in his view, all texts describing the fruit of Brahma-vidyā are of the nature of arthavāda. Thus, to him there is no real fruit like moksha, for realising which works can be performed.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि विद्या को कर्मांग मानें तो कर्म का त्याग नहीं हो सकता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3110,18 +3380,6 @@ If, on the other hand, knowledge were subordinate to works, works could on no ac
 भवत्-पक्ष एवेयं व्याहतिर् इत्य् आह – **विद्याया** इति ।  
 ब्रह्म-विद्या-फलानाम् अर्थ-वादत्वेन मोक्षाख्य-फलानभ्युपगमान् मोक्षैक-फलं कर्मानुष्ठेयं त्रिवर्ग-फलं त्व् अननुष्ठेयम् इति विभागानुपपत्त्या व्याहतिस् तवैवेत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If vidyās are accessory to karmas, the giving up of works will not appropriately result in any manner whatsoever. (Note 1187)
-
-> **Note 1187:** In a discussion some sons of Kavasha take the view that the recitation of the Veda and the performance of works are not necessary for those pursuing Brahma-vidyā. This cannot be explained in any way by the pūrvapakshin. For, in his view, all texts describing the fruit of Brahma-vidyā are of the nature of arthavāda. Thus, to him there is no real fruit like moksha, for realising which works can be performed.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि विद्या को कर्मांग मानें तो कर्म का त्याग नहीं हो सकता।
-</details>
 </details>
 
 ## कर्माङ्ग-विद्या ऽसार्वत्रिकी
@@ -3133,9 +3391,22 @@ If vidyās are accessory to karmas, the giving up of works will not appropriatel
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Against the assertion that Scripture directly declares knowledge to be subordinate to works the next Sūtra declares itself.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+To the objection that from the scripture itself vidyā is made out to be accessory to karma, he (i.e., the Sūtrakāra) gives the answer thus:
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि श्रुति से ही विद्या की कर्मांगता ज्ञात होती है, उसका उत्तर देते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3152,16 +3423,6 @@ If vidyās are accessory to karmas, the giving up of works will not appropriatel
 
 अनन्तर-सूत्र-शङ्काम् आह – **यद् उक्तम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-To the objection that from the scripture itself vidyā is made out to be accessory to karma, he (i.e., the Sūtrakāra) gives the answer thus:
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि श्रुति से ही विद्या की कर्मांगता ज्ञात होती है, उसका उत्तर देते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3171,9 +3432,19 @@ To the objection that from the scripture itself vidyā is made out to be accesso
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 10\. (It is) non-comprehensive.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 10. Asārvatrikī (428)**
+
+It (i.e., that scriptural text) is not universal in its application.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3190,13 +3461,6 @@ To the objection that from the scripture itself vidyā is made out to be accesso
 
 **॥ असार्वत्रिकी ॥ १० ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 10. Asārvatrikī (428)**
-
-It (i.e., that scriptural text) is not universal in its application.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3206,9 +3470,22 @@ It (i.e., that scriptural text) is not universal in its application.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The scriptural declaration does not refer to all meditations,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+That scriptural text (i.e., Chhānd. Up. I. 1. 10) does not relate to all the vidyās,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+उक्त श्रुति सभी विद्याओं से संबंधित नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3220,16 +3497,6 @@ The scriptural declaration does not refer to all meditations,
 
 न सर्व-विद्या-विषयेयं श्रुतिः ...  
 यच्-छब्देन निर्दिश्य तस्य हि वीर्य-वत्तरत्वम् उच्यते ॥ १० ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-That scriptural text (i.e., Chhānd. Up. I. 1. 10) does not relate to all the vidyās,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-उक्त श्रुति सभी विद्याओं से संबंधित नहीं है,
 </details>
 </details>
 
@@ -3248,18 +3515,14 @@ That scriptural text (i.e., Chhānd. Up. I. 1. 10) does not relate to all the vi
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but only to the meditation on the Udgītha. In the clause 'what he does with knowledge,' the 'what' is in itself indefinite, and therefore must be defined as connecting itself with the Udgītha mentioned in the previous clause, 'Let him meditate on the Udgītha.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपि तूद्गीथविद्याविषयैव
-**यदेव विद्यया करोति** (छा.१.१.१०) इति यच्छब्दस्यानिर्धारितविशेषस्य **उद्गीथमुपासीत** (छा.१.१.१) इति प्रस्तुतोद्गीथविशेषनिष्ठत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 but it relates only to the Udgītha-vidyā, because in the passage, "That very thing (i.e., the sacrificial act) which is done along with meditation" (Chhānd. Up. I. 1. 10), the expression, "That very thing", which refers to an undetermined particular thing, denotes (here) the particular udgītha which is introduced as the subject-matter at the beginning of the passage, "One should meditate upon the udgītha" (Ibid. I. 1. 1).
 </details>
@@ -3270,6 +3533,13 @@ but it relates only to the Udgītha-vidyā, because in the passage, "That very t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपि तूद्गीथविद्याविषयैव
+**यदेव विद्यया करोति** (छा.१.१.१०) इति यच्छब्दस्यानिर्धारितविशेषस्य **उद्गीथमुपासीत** (छा.१.१.१) इति प्रस्तुतोद्गीथविशेषनिष्ठत्वात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न हि "यत् करोति, तद् विद्ययेति" सम्बध्यते; +++(5)+++
@@ -3277,9 +3547,22 @@ but it relates only to the Udgītha-vidyā, because in the passage, "That very t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The sentence cannot be construed to mean 'whatever he does is to be done with knowledge,'
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, it should not be construed (or logically connected) thus—that which one does, that is (done) along with meditation.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यत् करोति" का अर्थ "वह विद्या के साथ करता है" ऐसा नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3301,16 +3584,6 @@ The sentence cannot be construed to mean 'whatever he does is to be done with kn
 तथा सति यच्-छब्दानूदितस्य विद्यया क्रियमाणस्य प्रापक-प्रमाणाकाङ्क्षायां प्रकरण-सन्निहितोद्गीथ-विद्या **"यद् एव विद्यया"** इति विद्या-शब्दं सङ्कोचयति;  
 अतो ऽनुवाद-रूपत्वात् प्रमाणान्तर-सापेक्षत्वेन स्वतो ऽर्थ-निश्चय-सामर्थ्याभावाद् **विद्यये**ति पदम् एक-पद-सामर्थ्य-रूपा श्रुतिर् न भवतीत्य् अर्थः ॥ १० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, it should not be construed (or logically connected) thus—that which one does, that is (done) along with meditation.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यत् करोति" का अर्थ "वह विद्या के साथ करता है" ऐसा नहीं है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3324,9 +3597,22 @@ Indeed, it should not be construed (or logically connected) thus—that which on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 but means 'that which he does with knowledge becomes more vigorous,' and _that which is_ done with knowledge that is the Udgītha.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What, indeed, is done along with meditation is pointed out by the expression, 'that thing', and its being more powerful is then stated in the assertion—that very thing which is done along with meditation, that alone becomes more powerful.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+अपितु "विद्या के साथ जो करता है वही प्रबलतम होता है" इतना अर्थ है; विद्या के साथ किये जाने वाले कर्म की ही यत् शब्द से निर्दिष्ट वीर्यवत्तरता कही गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3340,16 +3626,6 @@ but means 'that which he does with knowledge becomes more vigorous,' and _that w
 **"यद् विद्यया करोति तद् वीर्यवत्तरम्"** इत्य् अन्वये सति विद्यया कार्यम् अनुवदतो वचसः प्रापकापेक्षायां,  
 तत्-प्रापकं प्रकरणं विद्या-शब्दं सङ्कोचयति ।  
 अतः अनुवादतया ऽन्य-सापेक्षस्य **विद्यये**ति पदस्य स्वतो निश्चयासामर्थ्याद् एक-पद-सामर्थ्य-रूपा श्रुतिर् नेत्य् अर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What, indeed, is done along with meditation is pointed out by the expression, 'that thing', and its being more powerful is then stated in the assertion—that very thing which is done along with meditation, that alone becomes more powerful.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-अपितु "विद्या के साथ जो करता है वही प्रबलतम होता है" इतना अर्थ है; विद्या के साथ किये जाने वाले कर्म की ही यत् शब्द से निर्दिष्ट वीर्यवत्तरता कही गई है।
 </details>
 </details>
 
@@ -3369,9 +3645,22 @@ What, indeed, is done along with meditation is pointed out by the expression, 't
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The next Sūtra refutes the argument set forth in Sūtra 5.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has also been stated to the effect that, in the passage, "Both vidyā and karma (carried out by him) follow him who dies" (Bṛih. Up. IV. 4. 2), vidyā and karma are mentioned together, and that, therefore, vidyā is accessory to karma—to this objection, he (i.e., the Sūtrakāra) gives the answer thus:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो यह कहा कि—"तं विद्याकर्मणी समन्वारभेते" वाक्य में विद्या और कर्म का साहचर्य दिखलाया गया है, इसलिए विद्या कर्मांग है। इसका निराकरण कहते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3388,16 +3677,6 @@ The next Sūtra refutes the argument set forth in Sūtra 5.
 
 अनन्तर-सूत्रस्य शङ्काम् आह – **यच् चेदम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has also been stated to the effect that, in the passage, "Both vidyā and karma (carried out by him) follow him who dies" (Bṛih. Up. IV. 4. 2), vidyā and karma are mentioned together, and that, therefore, vidyā is accessory to karma—to this objection, he (i.e., the Sūtrakāra) gives the answer thus:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो यह कहा कि—"तं विद्याकर्मणी समन्वारभेते" वाक्य में विद्या और कर्म का साहचर्य दिखलाया गया है, इसलिए विद्या कर्मांग है। इसका निराकरण कहते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3407,9 +3686,19 @@ What has also been stated to the effect that, in the passage, "Both vidyā and k
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 11\. There is distribution, as in the case of the hundred.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 11. Vibhāgaśśatavat (429)**
+
+There is apportionment as in the case of a hundred (coins).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3426,13 +3715,6 @@ What has also been stated to the effect that, in the passage, "Both vidyā and k
 
 **॥ विभागः शतवत् ॥ ११ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 11. Vibhāgaśśatavat (429)**
-
-There is apportionment as in the case of a hundred (coins).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3447,9 +3729,24 @@ There is apportionment as in the case of a hundred (coins).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As knowledge and work have different results, the text 'of him knowledge and work lay hold' must be understood in a distributive sense, i.e. as meaning that knowledge lays hold of him to the end of bringing about its own particular result, and that so likewise does work.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+According to the reasoning adopted in the passage, "Both vidyā and karma (carried out by him) follow him (who dies)" (Ibid.), both vidyā and karma having distinct fruits, vidyā follows (him) to yield its own fruit, and karma follows (him) to yield its own fruit. Thus is the apportionment to be observed. (Note 1188)
+
+> **Note 1188:** The vidyā and karmas mentioned in the Bṛih. Up. text have worldly fruits. So they accompany the soul after death, each to give its respective fruit. Even if they should be taken as Brahma-vidyā and karmas accessory thereto, the vidyā accompanies the soul to bring about final release after the prārabdha is exhausted, and the karmas to produce the vidyā in later births.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"विद्या और कर्म उसका अनुगमन करते हैं" इत्यादि से उपरोक्त नियमानुसार विद्या और कर्म का भिन्न फल समझना चाहिए। विद्या अपने फल प्रदान के लिए अनुगमन करती है और कर्म अपने फल प्रदान के लिए, ऐसा विभाग है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3468,18 +3765,6 @@ As knowledge and work have different results, the text 'of him knowledge and wor
 समन्वारम्भण-श्रुतिः सांसारिक-फल-विद्या-कर्म-विषया –  
 विद्या स्व-फल-प्रदानायान्वेति, कर्म च स्व-फल-प्रदानाय इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-According to the reasoning adopted in the passage, "Both vidyā and karma (carried out by him) follow him (who dies)" (Ibid.), both vidyā and karma having distinct fruits, vidyā follows (him) to yield its own fruit, and karma follows (him) to yield its own fruit. Thus is the apportionment to be observed. (Note 1188)
-
-> **Note 1188:** The vidyā and karmas mentioned in the Bṛih. Up. text have worldly fruits. So they accompany the soul after death, each to give its respective fruit. Even if they should be taken as Brahma-vidyā and karmas accessory thereto, the vidyā accompanies the soul to bring about final release after the prārabdha is exhausted, and the karmas to produce the vidyā in later births.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"विद्या और कर्म उसका अनुगमन करते हैं" इत्यादि से उपरोक्त नियमानुसार विद्या और कर्म का भिन्न फल समझना चाहिए। विद्या अपने फल प्रदान के लिए अनुगमन करती है और कर्म अपने फल प्रदान के लिए, ऐसा विभाग है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3493,9 +3778,22 @@ According to the reasoning adopted in the passage, "Both vidyā and karma (carri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'As in the case of a hundred,' i.e. as it is understood that, when a man selling a field and a gem is said to receive two hundred gold pieces, one hundred are given for the field and one hundred for the gem.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"As in the case of a hundred (coins)." For instance, when it is said that a couple of hundred (coins) falls to the seller of land and gems, the apportionment is made out that a hundred goes for land and a hundred for gems. Similar is the case here also.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि खेत और रत्न के लिए दो सौ मुद्रा ले जाने वाला एक सौ से रत्न और एक सौ से क्षेत्र खरीदता है; वैसी ही उक्त व्यवस्था भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3517,16 +3815,6 @@ According to the reasoning adopted in the passage, "Both vidyā and karma (carri
 विद्या **"नेहाभिक्रम-नाशे ऽस्ती"**ति न्यायात् प्रारब्धावसाने मुक्ति-दानायान्वेति;  
 कर्म जन्मान्तरे ऽपि विद्योत्पादनायान्वेतीत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"As in the case of a hundred (coins)." For instance, when it is said that a couple of hundred (coins) falls to the seller of land and gems, the apportionment is made out that a hundred goes for land and a hundred for gems. Similar is the case here also.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि खेत और रत्न के लिए दो सौ मुद्रा ले जाने वाला एक सौ से रत्न और एक सौ से क्षेत्र खरीदता है; वैसी ही उक्त व्यवस्था भी है।
-</details>
 </details>
 
 ## अविद्यावतोऽपि कर्म-विधिः
@@ -3539,9 +3827,19 @@ According to the reasoning adopted in the passage, "Both vidyā and karma (carri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 12\. Of him who has merely read the Veda.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 12. Adhyayanamātravataḥ (430)**
+
+In respect of him who learns the Veda only (the performance of karmas is prescribed).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3558,13 +3856,6 @@ According to the reasoning adopted in the passage, "Both vidyā and karma (carri
 
 **॥ अध्ययन-मात्रवतः ॥ १२ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 12. Adhyayanamātravataḥ (430)**
-
-In respect of him who learns the Veda only (the performance of karmas is prescribed).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3579,9 +3870,22 @@ In respect of him who learns the Veda only (the performance of karmas is prescri
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the argument that knowledge is only auxiliary to work because works are enjoined on him who possesses knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that because karmas are prescribed for one who is possessed of vidyā, therefore vidyās are accessories to karmas—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि विद्वान के लिए भी कर्म का विधान मिलता है, इसलिए विद्या कर्मांग है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3594,16 +3898,6 @@ In the argument that knowledge is only auxiliary to work because works are enjoi
 यद् उक्तं – विद्यावतः कर्म-विधानात् ...  
 पुरुषार्थ-साधन-भूता विद्येति न तस्याः कर्म-संबन्ध-गन्धो विद्यते ॥ १२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that because karmas are prescribed for one who is possessed of vidyā, therefore vidyās are accessories to karmas—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि विद्वान के लिए भी कर्म का विधान मिलता है, इसलिए विद्या कर्मांग है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3614,6 +3908,8 @@ What has been stated above to the effect that because karmas are prescribed for 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is there any force (in the above) -  
@@ -3621,12 +3917,7 @@ Nor is there any force (in the above) -
 For the text which refers to the man 'who has read the Veda' enjoins works on him who has merely _read_ the texts,
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैतद्युक्तम्, **वेदमधीत्य** (छा.८.१५.१) इत्यध्ययनमात्रवतो विधानात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 it is not right to say so, because in the passage, "After learning the Veda" (Chhānd. Up. VIII. 15. 1), karmas are prescribed for him who has learnt the Veda merely,
 </details>
@@ -3634,6 +3925,12 @@ it is not right to say so, because in the passage, "After learning the Veda" (Ch
 <details><summary>ललित-कृष्णः</summary>
 
 यह भी असंगत बात है, "वेदमधीत्य" में केवल अध्ययन वाले व्यक्ति के लिए ही कर्म का विधान किया गया है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नैतद्युक्तम्, **वेदमधीत्य** (छा.८.१५.१) इत्यध्ययनमात्रवतो विधानात् ।
 </details>
 </details>
 
@@ -3647,9 +3944,22 @@ it is not right to say so, because in the passage, "After learning the Veda" (Ch
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and _reading_ there means nothing more than the apprehension of the aggregate of syllables called Veda, without any insight into their meaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+and the injunction relating to learning the Veda does not proceed to enjoin knowledge of the meaning of the Veda; and because, like 'ādhāna' (which means kindling the fire and does not refer to the sacrifice in the kindled fire), 'learning the Veda' terminates in merely apprehending the collection of Vedic syllables (and does not refer to the meaning of the Veda).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल विधिपूर्वक अध्ययन ही तो अर्थबोध करा नहीं सकता। अक्षर राशि के अभ्यास को ही वेदाध्ययन कहते हैं, अर्थात् वेदाध्ययन से केवल गुरु के निकट रहकर वैदिक अक्षर की प्राप्ति की बात ही सामने आती है, अर्थज्ञान भी हो जाता हो ऐसी बात निश्चित नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3669,16 +3979,6 @@ and _reading_ there means nothing more than the apprehension of the aggregate of
 अग्नि-शब्दस्य तावन्-मात्रे प्रसिद्धि-स्वारस्यात्, तथा ऽत्रापीत्य् अर्थः ।  
 एवं शब्द-स्वारस्यम् उपपादितम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-and the injunction relating to learning the Veda does not proceed to enjoin knowledge of the meaning of the Veda; and because, like 'ādhāna' (which means kindling the fire and does not refer to the sacrifice in the kindled fire), 'learning the Veda' terminates in merely apprehending the collection of Vedic syllables (and does not refer to the meaning of the Veda).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल विधिपूर्वक अध्ययन ही तो अर्थबोध करा नहीं सकता। अक्षर राशि के अभ्यास को ही वेदाध्ययन कहते हैं, अर्थात् वेदाध्ययन से केवल गुरु के निकट रहकर वैदिक अक्षर की प्राप्ति की बात ही सामने आती है, अर्थज्ञान भी हो जाता हो ऐसी बात निश्चित नहीं होती।
-</details>
 </details>
 
 ### अर्थग्रहणं रागतः प्राप्तम्
@@ -3692,12 +3992,25 @@ and the injunction relating to learning the Veda does not proceed to enjoin know
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 A man who has thus mastered the words of the Veda  
 apprehends therefrom that  
 it makes statements as to works having certain results,  
 and then on his own account applies himself to the enquiry into the meaning of those declarations;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because the Veda, which is learnt to be recited, is seen to give rise to the knowledge of works yielding results, a person proceeds of his own accord to inquiry into its meaning, which results in determining them (i.e., those fruits of works).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वेदाध्ययन से कर्म और उसके फल के निर्देश की जानकारी मात्र होती है, कर्म और कर्मफल के निर्णय के लिए तो वेदार्थ के विचार की आवश्यकता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3732,16 +4045,6 @@ and then on his own account applies himself to the enquiry into the meaning of t
 आनन्तर्ये ऽपि स्वोपयोग्य्-अर्थ-ज्ञानस्यावसर-प्रद एव विधिः, यथा क्रतु-विधिर् अर्थार्जनादेः ।  
 न केवलं स्मृति-सिद्धा समावृत्तिः, श्रुति-सिद्धा च – **"अधीत्याभिसमावृत्य"** इति हि श्रूयते; अतो नाध्ययन-विधिर् बाधते ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because the Veda, which is learnt to be recited, is seen to give rise to the knowledge of works yielding results, a person proceeds of his own accord to inquiry into its meaning, which results in determining them (i.e., those fruits of works).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वेदाध्ययन से कर्म और उसके फल के निर्देश की जानकारी मात्र होती है, कर्म और कर्मफल के निर्णय के लिए तो वेदार्थ के विचार की आवश्यकता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3752,17 +4055,14 @@ Because the Veda, which is learnt to be recited, is seen to give rise to the kno
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 he who is desirous of work applies himself to the knowledge of works; he who is desirous of Release applies himself to the knowledge of Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ततः कर्मार्थी कर्मज्ञाने प्रवर्तते, मोक्षार्थी च ब्रह्मज्ञान
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Then, he who is desirous of performing works proceeds to acquire the knowledge of works, while he who is desirous of attaining salvation proceeds to acquire the knowledge of the Brahman;
 </details>
@@ -3773,12 +4073,31 @@ Then, he who is desirous of performing works proceeds to acquire the knowledge o
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+ततः कर्मार्थी कर्मज्ञाने प्रवर्तते, मोक्षार्थी च ब्रह्मज्ञान
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति न विद्या कर्माङ्गम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+thus vidyā is not an accessory to karma.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इससे स्पष्ट है कि—विद्या कर्मांग नहीं है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -3803,16 +4122,6 @@ Then, he who is desirous of performing works proceeds to acquire the knowledge o
 इति निषेधाच् च शूद्रादेर् नोपदिशन्ति ।  
 अतो ऽध्ययन-विधेर् अर्थ-ज्ञान-पर्यन्तत्वाभावाद् अध्ययनवतः कर्म-विधाने ऽप्य् अर्थ-ज्ञानस्य कर्म-विधि-शेषत्वाभावान् न विद्या कर्माङ्गम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-thus vidyā is not an accessory to karma.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इससे स्पष्ट है कि—विद्या कर्मांग नहीं है।
-</details>
 </details>
 
 ### अर्थग्रहणविधौ
@@ -3826,10 +4135,23 @@ thus vidyā is not an accessory to karma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 And even if the injunction of _reading_ were understood as prompting to the understanding of the text also, all the same, knowledge would not be a subsidiary to works.  
 For _knowledge_, in the sense of the Upanishads, is something different from mere cognition of sense.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Even if the injunction itself relating to the study of the Veda causes one to proceed to acquire the knowledge of the meaning of the Veda, still vidyā is not accessory to karma, as vidyā is a different thing from the knowledge of the meaning (of the Veda).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यद्यपि अध्ययन की विधि ही अर्थज्ञान की ओर प्रवृत्त करती है, फिर भी विद्या कर्म का अंग नहीं है, क्योंकि—अर्थज्ञान और विद्या नितान्त भिन्न वस्तुएँ हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3848,16 +4170,6 @@ For _knowledge_, in the sense of the Upanishads, is something different from mer
 अर्थ-ज्ञान-पर्यन्तत्वं विधेर् अभ्युपगम्य परिहरति – **यद्य् अपी**ति ।  
 **अर्थ-ज्ञानार्थान्तरत्वाद्** – अध्ययन-शब्द-वाच्य-व्यतिरिक्तत्वाद् विद्याया इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Even if the injunction itself relating to the study of the Veda causes one to proceed to acquire the knowledge of the meaning of the Veda, still vidyā is not accessory to karma, as vidyā is a different thing from the knowledge of the meaning (of the Veda).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यद्यपि अध्ययन की विधि ही अर्थज्ञान की ओर प्रवृत्त करती है, फिर भी विद्या कर्म का अंग नहीं है, क्योंकि—अर्थज्ञान और विद्या नितान्त भिन्न वस्तुएँ हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3868,9 +4180,22 @@ Even if the injunction itself relating to the study of the Veda causes one to pr
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way as the performance of such works as the Jyotishṭoma sacrifice is something different from the cognition of the true nature of those works;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Just as from the knowledge of the essential nature of the Jyotishṭoma and other rituals, the performance of that ritual which forms the means of attaining its fruit is a distinct thing,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि—ज्योतिष्टोम आदि यज्ञ के स्वरूप के ज्ञान से, फल का साधक कर्मानुष्ठान नितान्त भिन्न है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3889,16 +4214,6 @@ In the same way as the performance of such works as the Jyotishṭoma sacrifice 
 न ह्य् अर्थ-ज्ञानस्य ज्योतिष्टोमादि-कर्म शेष-भूतं, विपरीतं हि तत्;  
 एवं शास्त्र-जन्य-ज्ञानम् उपासनाख्याया विद्यायाः शेष-भूतम् इत्य् अर्थः ॥ १२ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Just as from the knowledge of the essential nature of the Jyotishṭoma and other rituals, the performance of that ritual which forms the means of attaining its fruit is a distinct thing,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जैसे कि—ज्योतिष्टोम आदि यज्ञ के स्वरूप के ज्ञान से, फल का साधक कर्मानुष्ठान नितान्त भिन्न है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3909,17 +4224,14 @@ Just as from the knowledge of the essential nature of the Jyotishṭoma and othe
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so that vidyā, which effects the highest purpose of man, i. e. devout meditation (dhyāna, upāsanā), is something different from the mere cognition of the true nature of Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथाऽर्थज्ञानरूपात् ब्रह्मस्वरूपविज्ञानात् अर्थान्तरमेव ध्यानोपासनादिशब्दवाच्या पुरुषार्थसाधनभूता विद्या
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 so also, from that knowledge of the essential nature of the Brahman, which is of the form of the knowledge of the meaning (of Vedāntic texts), vidyā, which is denoted by the words, dhyāna, upāsanā etc., and which is the means of attaining the object of human pursuit, is distinct;
 </details>
@@ -3930,6 +4242,12 @@ so also, from that knowledge of the essential nature of the Brahman, which is of
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तथाऽर्थज्ञानरूपात् ब्रह्मस्वरूपविज्ञानात् अर्थान्तरमेव ध्यानोपासनादिशब्दवाच्या पुरुषार्थसाधनभूता विद्या
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति न तस्याः कर्म-सम्बन्ध-गन्धो विद्यते ॥१२॥
@@ -3937,17 +4255,14 @@ so also, from that knowledge of the essential nature of the Brahman, which is of
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Knowledge of that kind has not the most remote connexion even with works.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति न तस्याः कर्मसम्बन्धगन्धो विद्यते ॥१२॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 thus there is not even the least trace of that (vidyā) being connected with karmas. (Note 1189)
 
@@ -3960,6 +4275,12 @@ thus there is not even the least trace of that (vidyā) being connected with kar
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति न तस्याः कर्मसम्बन्धगन्धो विद्यते ॥१२॥
+</details>
+</details>
+
 ## यावज्जीवं कर्म विद्याङ्गभूतम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -3969,9 +4290,19 @@ thus there is not even the least trace of that (vidyā) being connected with kar
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 13\. Not so, on account of non-specification.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 13. Nāviśeshāt (431)**
+
+It (i.e., restricting the works enjoined on the knower of the Brahman to independent works) is not right, because there is no restriction (in the rule).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3988,13 +4319,6 @@ thus there is not even the least trace of that (vidyā) being connected with kar
 
 **॥ नाविशेषात् ॥ १३ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 13. Nāviśeshāt (431)**
-
-It (i.e., restricting the works enjoined on the knower of the Brahman to independent works) is not right, because there is no restriction (in the rule).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4006,9 +4330,22 @@ It (i.e., restricting the works enjoined on the knower of the Brahman to indepen
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 That the text 'Doing works here,' &c., is meant to divert him who knows the Self from knowledge and restrict him to works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What has been stated above to the effect that the passage, "Doing works only here" (Īśa. Up. 2), separates him who knows the self from the attainment of knowledge and binds him to the performance of works as long as life lasts—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो यह कहा कि—"कर्मों को करते हुए ही" यह श्रुति आत्मवेत्ता के लिए ज्ञान से पृथक् कर्मानुष्ठान का यावज्जीवन पालन करने का उपदेश देती है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4021,16 +4358,6 @@ That the text 'Doing works here,' &c., is meant to divert him who knows the Self
 यच् चोक्तं **कुर्वन्न् एवेह कर्माणि** ...  
 विदुषस् त्व् आप्रयाणाद् उपासनस्यानुवर्तमानत्वात् ॥ १३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-What has been stated above to the effect that the passage, "Doing works only here" (Īśa. Up. 2), separates him who knows the self from the attainment of knowledge and binds him to the performance of works as long as life lasts—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो यह कहा कि—"कर्मों को करते हुए ही" यह श्रुति आत्मवेत्ता के लिए ज्ञान से पृथक् कर्मानुष्ठान का यावज्जीवन पालन करने का उपदेश देती है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4040,17 +4367,14 @@ What has been stated above to the effect that the passage, "Doing works only her
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor is this true -
 </details>
 
-<details><summary>मूलम्</summary>
-
-तन्नोपपद्यते; अविशेषात् –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 this, it is not appropriate to say, "because there is no restriction".
 </details>
@@ -4058,6 +4382,12 @@ this, it is not appropriate to say, "because there is no restriction".
 <details><summary>ललित-कृष्णः</summary>
 
 यह बात भी असंगत है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तन्नोपपद्यते; अविशेषात् –
 </details>
 </details>
 
@@ -4070,6 +4400,8 @@ this, it is not appropriate to say, "because there is no restriction".
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For there is no special reason  
@@ -4077,12 +4409,7 @@ to hold that that text refers to works as independent means of a desirable resul
 it may as well be understood to refer to works merely subordinate to knowledge.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नह्ययं नियमः फलसाधनभूतस्वतन्त्रकर्मविषय इति विशेषहेतुरस्ति, विद्याङ्गभूतकर्मविषयतयाऽप्युपपत्तेः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, there is no particular reason to say that this binding rule relates to any independent karma which is the means of attaining fruits, because it is appropriate also as relating to the karma which is an accessory to vidyā.
 </details>
@@ -4090,6 +4417,12 @@ Indeed, there is no particular reason to say that this binding rule relates to a
 <details><summary>ललित-कृष्णः</summary>
 
 उक्त श्रुति में ऐसा कोई विशेष नियम नहीं बतलाया गया है, जैसा आप समझ रहे हैं। कर्म को विद्या का अंग मानने पर भी उक्त बात बन सकती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+नह्ययं नियमः फलसाधनभूतस्वतन्त्रकर्मविषय इति विशेषहेतुरस्ति, विद्याङ्गभूतकर्मविषयतयाऽप्युपपत्तेः।
 </details>
 </details>
 
@@ -4105,9 +4438,24 @@ Indeed, there is no particular reason to say that this binding rule relates to a
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As he who knows the Self has to practise meditation as long as he lives, he may also have to practise, for the same period, works that are helpful to meditation.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The passage, "Indeed, through karma alone, Janaka and others attained perfection" (B. G. III. 20), is (also similarly appropriate), because in the case of the wise man himself upāsanā (as also the karma which forms a part of it) continues, until he departs from this life. (Note 1190)
+
+> **Note 1190:** Both the Īś. Up. text and the quotation from B. G. are taken to refer to karmas which are auxiliary to Brahma-vidyā. See also Rāmānuja's commentary on B. G. (III. 20), where the value of performing karma-yoga with the conviction that the individual self is the body of the Lord is emphasised.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"जनकादि ने कर्म करते हुए सिद्धि प्राप्त की" इस वाक्य से तो मरणपर्यन्त उपासनानुवर्ती कर्म की बात सिद्ध होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4126,18 +4474,6 @@ As he who knows the Self has to practise meditation as long as he lives, he may 
 पूर्व-पक्षिणोक्तस्य **कर्मणैवे**त्यादि-वचनस्यापि विद्याङ्ग-भूत-कर्म-विषयत्वम् अभिप्रेत्याह – **कर्मणैव ही**ति ।  
 तस्य यावज्-जीवम् अनुवृत्तिर् अङ्गिन उपासनस्यानुवर्तमानत्वाद् उपपन्नेत्याह – **विदुषस् त्व्** इति ॥ १३ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The passage, "Indeed, through karma alone, Janaka and others attained perfection" (B. G. III. 20), is (also similarly appropriate), because in the case of the wise man himself upāsanā (as also the karma which forms a part of it) continues, until he departs from this life. (Note 1190)
-
-> **Note 1190:** Both the Īś. Up. text and the quotation from B. G. are taken to refer to karmas which are auxiliary to Brahma-vidyā. See also Rāmānuja's commentary on B. G. (III. 20), where the value of performing karma-yoga with the conviction that the individual self is the body of the Lord is emphasised.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"जनकादि ने कर्म करते हुए सिद्धि प्राप्त की" इस वाक्य से तो मरणपर्यन्त उपासनानुवर्ती कर्म की बात सिद्ध होती है।
-</details>
 </details>
 
 ### विद्या-स्तुतये कर्मानुमतिः
@@ -4150,9 +4486,22 @@ The passage, "Indeed, through karma alone, Janaka and others attained perfection
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Having thus refuted the objection on the ground of the reason of the matter, the Sūtrakāra proceeds to give his own interpretation of the text.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Having in this manner answered the objection through the nature of the thing (i.e., vidyā) under reference here, he (i.e., the Sūtrakāra) gives the meaning of the passage, "Doing works here" (Īśa. Up. 2), in the following aphorism.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार उक्त वाक्य का विवेचन करके आपत्ति का समाधान किया गया, अब "कुर्वन्नेवेह कर्माणि" वाक्य का अर्थ बतलाते हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4171,16 +4520,6 @@ Having thus refuted the objection on the ground of the reason of the matter, the
 उत्तर-सूत्र-सङ्गतिम् आह – **एवम्** इति ।  
 **अर्थ-स्वाभाव्यम्** – विद्याया अर्थ-ज्ञानाद् अर्थान्तरत्वं कर्मेतिकर्तव्यताकत्वं च ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Having in this manner answered the objection through the nature of the thing (i.e., vidyā) under reference here, he (i.e., the Sūtrakāra) gives the meaning of the passage, "Doing works here" (Īśa. Up. 2), in the following aphorism.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार उक्त वाक्य का विवेचन करके आपत्ति का समाधान किया गया, अब "कुर्वन्नेवेह कर्माणि" वाक्य का अर्थ बतलाते हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4190,9 +4529,19 @@ Having in this manner answered the objection through the nature of the thing (i.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 14\. Or the permission is for the purpose of glorification.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 14. Stutaye'numatirvā (432)**
+
+It (i.e., the permission given) is indeed for glorification.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4209,13 +4558,6 @@ Having in this manner answered the objection through the nature of the thing (i.
 
 **॥ स्तुतये ऽनुमतिर् वा ॥ १४ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 14. Stutaye'numatirvā (432)**
-
-It (i.e., the permission given) is indeed for glorification.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4225,9 +4567,22 @@ It (i.e., the permission given) is indeed for glorification.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The or has assertive force.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'indeed' (or 'vā'), denotes determination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वा शब्द अवधारण अर्थ में प्रयुक्त है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4239,16 +4594,6 @@ The or has assertive force.
 
 वा-शब्दो ऽवधारणार्थः ...  
 न कर्म लिप्यते नरे इति । अतो न कर्माङ्गं विद्या ॥ १४ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'indeed' (or 'vā'), denotes determination.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वा शब्द अवधारण अर्थ में प्रयुक्त है।
 </details>
 </details>
 
@@ -4262,9 +4607,22 @@ The word, 'indeed' (or 'vā'), denotes determination.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The introductory words of the Upanishad, 'Hidden in the Lord is all this,' show knowledge to be the subject-matter; hence the permission of works can aim only at the glorification of knowledge.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+As the passage, "Through the Lord is all this pervaded" (Īśā. Up. 1), occurs in the context relating to vidyā, that permission given for the performance of karmas at all times has in view the glorification of vidyā.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"यह सब कुछ ईश्वर से व्याप्त है।" इत्यादि विद्या के प्रकरण से विद्या की प्रशंसा के व्याज से, सदा कर्मानुष्ठान की अनुमति दी गई है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4283,16 +4641,6 @@ The introductory words of the Upanishad, 'Hidden in the Lord is all this,' show 
 **"ईशा वास्यम्"** इति ईट्-शब्दस् तृतीयान्तः – **ईशा**, तेन वास्यम् ।  
 यद् वा ईशेन आवास्यम्, ईश्वर-परतन्त्रम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-As the passage, "Through the Lord is all this pervaded" (Īśā. Up. 1), occurs in the context relating to vidyā, that permission given for the performance of karmas at all times has in view the glorification of vidyā.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"यह सब कुछ ईश्वर से व्याप्त है।" इत्यादि विद्या के प्रकरण से विद्या की प्रशंसा के व्याज से, सदा कर्मानुष्ठान की अनुमति दी गई है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4305,17 +4653,14 @@ As the passage, "Through the Lord is all this pervaded" (Īśā. Up. 1), occurs 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The sense of the text therefore is – owing to the power of knowledge a man although constantly performing works is not stained by them.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विद्यामाहात्म्यात्सर्वदा कर्म कुर्वन्नपि न लिप्यते कर्मभिरिति हि विद्या स्तुता भवति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, through the greatness of vidyā, although one does karmas at all times, one is not tainted by (the effects of) works; thus vidyā is glorified.
 </details>
@@ -4323,6 +4668,12 @@ Indeed, through the greatness of vidyā, although one does karmas at all times, 
 <details><summary>ललित-कृष्णः</summary>
 
 विद्या के माहात्म्य से सदा कर्म करते हुए भी कर्मों से लिप्त नहीं होता, ऐसी विद्या की स्तुति की गई है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विद्यामाहात्म्यात्सर्वदा कर्म कुर्वन्नपि न लिप्यते कर्मभिरिति हि विद्या स्तुता भवति ।
 </details>
 </details>
 
@@ -4337,6 +4688,19 @@ Indeed, through the greatness of vidyā, although one does karmas at all times, 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The supplementary passage also shows the same thing in the same manner thus: "In regard to you (the rule is only) in this manner; there is nothing other than this. Works do not taint (the disinterested) man" (Ibid. 2).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसी प्रकरण के अंतिम वाक्य से उक्त बात स्पष्ट हो जाती है—"तुम मनुष्य होकर भी यदि इस प्रकार विद्या में स्थित रहोगे तो कोई भी कर्म तुम्हें लिप्त न कर सकेंगे।"
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4354,16 +4718,6 @@ Indeed, through the greatness of vidyā, although one does karmas at all times, 
 **नरे** – न रमत इति नरः, निस्सङ्गः; तस्मिन् ।  
 **इतो ऽन्यथा नास्ति** – नरे त्वयि न कर्म लिप्यत इतीतो ऽन्यथा नास्ति, इदम् एव तत्त्वं न स्तुति-मात्रम् इत्य् अर्थः ॥ १४ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The supplementary passage also shows the same thing in the same manner thus: "In regard to you (the rule is only) in this manner; there is nothing other than this. Works do not taint (the disinterested) man" (Ibid. 2).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसी प्रकरण के अंतिम वाक्य से उक्त बात स्पष्ट हो जाती है—"तुम मनुष्य होकर भी यदि इस प्रकार विद्या में स्थित रहोगे तो कोई भी कर्म तुम्हें लिप्त न कर सकेंगे।"
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4373,12 +4727,9 @@ The supplementary passage also shows the same thing in the same manner thus: "In
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतो न कर्माङ्गं विद्या ॥ १४॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, vidyā is not accessory to karma.
 </details>
@@ -4386,6 +4737,12 @@ Therefore, vidyā is not accessory to karma.
 <details><summary>ललित-कृष्णः</summary>
 
 इससे स्पष्ट है कि—विद्या कर्म का अंग नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो न कर्माङ्गं विद्या ॥ १४॥
 </details>
 </details>
 
@@ -4398,9 +4755,19 @@ Therefore, vidyā is not accessory to karma.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 15\. Some also, by proceeding according to their liking.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 15. Kāmakāreṇa chaike (433)**
+
+According to desire (the life of the householder can be renounced)—some (think thus) also.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4416,13 +4783,6 @@ Therefore, vidyā is not accessory to karma.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **॥ काम-कारेण चैके ॥ १५ ॥**
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 15. Kāmakāreṇa chaike (433)**
-
-According to desire (the life of the householder can be renounced)—some (think thus) also.
 </details>
 </details>
 
@@ -4441,6 +4801,8 @@ According to desire (the life of the householder can be renounced)—some (think
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In some śākhās, moreover, we read that  
@@ -4450,6 +4812,17 @@ give up the state of a householder,
 
 > 'What shall we do with offspring,  
 we who have this Self and this world?' (Br̥. Up. V, 4, 22.)
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Moreover, some schools are of opinion that the householder's life may be renounced, according to desire, by one who is devoted to the vidyā relating to the Brahman, as stated in the passage: "What shall we do with children, we to whom this world (to be attained with the help of children) is this Self?" (Bṛih. Up. IV. 4. 22).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+किसी एक वेद की शाखा में ब्रह्मविद्यापरायण व्यक्ति के लिए गृहस्थ कर्मों के त्याग का भी उपदेश दिया गया है— "मैं संतान से क्या प्राप्त करूँगा, इससे मेरे अभीष्ट लोक की प्राप्ति नहीं हो सकती"।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4471,16 +4844,6 @@ we who have this Self and this world?' (Br̥. Up. V, 4, 22.)
 
 गार्हस्थ्य-त्यागम् अधीयत इत्य् अध्याहारः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Moreover, some schools are of opinion that the householder's life may be renounced, according to desire, by one who is devoted to the vidyā relating to the Brahman, as stated in the passage: "What shall we do with children, we to whom this world (to be attained with the help of children) is this Self?" (Bṛih. Up. IV. 4. 22).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-किसी एक वेद की शाखा में ब्रह्मविद्यापरायण व्यक्ति के लिए गृहस्थ कर्मों के त्याग का भी उपदेश दिया गया है— "मैं संतान से क्या प्राप्त करूँगा, इससे मेरे अभीष्ट लोक की प्राप्ति नहीं हो सकती"।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4492,18 +4855,15 @@ Moreover, some schools are of opinion that the householder's life may be renounc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This text also proves knowledge not to be subsidiary to works;  
 for if it were so subsidiary, it would not be possible for him who knows Brahman to give up householdership (with all the works obligatory on that state) according to his liking.
 </details>
 
-<details><summary>मूलम्</summary>
-
-विदुषो विरक्तस्य कामकारेण गार्हास्थ्यकर्मत्यागं ब्रुवदिदं वचनं ब्रह्मविद्यायाः कर्मानङ्गत्वं दर्शयति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This passage which says that a wise man, who is dispassionate, may renounce, according to desire, the householder's life, shows that the vidyā relating to the Brahman is not accessory to karmas.
 </details>
@@ -4511,6 +4871,12 @@ This passage which says that a wise man, who is dispassionate, may renounce, acc
 <details><summary>ललित-कृष्णः</summary>
 
 यह श्रुति विरक्त विद्वान के गार्हस्थ्य त्याग को बतलाकर यह सिद्ध करती है कि—ब्रह्मविद्या कर्म का अंग नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विदुषो विरक्तस्य कामकारेण गार्हास्थ्यकर्मत्यागं ब्रुवदिदं वचनं ब्रह्मविद्यायाः कर्मानङ्गत्वं दर्शयति ।
 </details>
 </details>
 
@@ -4522,6 +4888,19 @@ This passage which says that a wise man, who is dispassionate, may renounce, acc
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+If vidyā is accessory to karmas like sacrifices, then in the case of one who is devoted to vidyā, the voluntary renunciation of the householder's life cannot possibly happen.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+विद्या यदि यज्ञादि कर्म का अंग होती तो विद्यापरायण व्यक्ति के लिए गार्हस्थ्य कर्मों के त्याग की बात न कही गई होती।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4538,16 +4917,6 @@ This passage which says that a wise man, who is dispassionate, may renounce, acc
 **यज्ञादी**ति ।  
 न ह्य् अङ्गमवलम्ब्याङ्गिनस् त्याग उपपद्यते, तस्मात् त्याज्यस्य कर्मणो ऽङ्गित्वं नास्तीत्य् अर्थः ॥ १५ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-If vidyā is accessory to karmas like sacrifices, then in the case of one who is devoted to vidyā, the voluntary renunciation of the householder's life cannot possibly happen.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-विद्या यदि यज्ञादि कर्म का अंग होती तो विद्यापरायण व्यक्ति के लिए गार्हस्थ्य कर्मों के त्याग की बात न कही गई होती।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4557,12 +4926,9 @@ If vidyā is accessory to karmas like sacrifices, then in the case of one who is
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतो न विद्या कर्माङ्गम् ॥ १५॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, vidyā is not accessory to karma. (Note 1191)
 
@@ -4575,6 +4941,12 @@ Therefore, vidyā is not accessory to karma. (Note 1191)
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अतो न विद्या कर्माङ्गम् ॥ १५॥
+</details>
+</details>
+
 ## कर्मोपमर्दः
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4584,9 +4956,19 @@ Therefore, vidyā is not accessory to karma. (Note 1191)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 16\. And destruction.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 16. Upamardaṁ cha (434)**
+
+There is also destruction (of karmas by the vidyā relating to the Brahman).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4603,13 +4985,6 @@ Therefore, vidyā is not accessory to karma. (Note 1191)
 
 **॥ उपमर्दं च ॥ १६ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 16. Upamardaṁ cha (434)**
-
-There is also destruction (of karmas by the vidyā relating to the Brahman).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4621,9 +4996,22 @@ There is also destruction (of karmas by the vidyā relating to the Brahman).
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There is moreover a Vedānta-text which declares the knowledge of Brahman to destroy work-good and evil- which is the root of all the afflictions of transmigratory existence:
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In every Vedānta text also, it is read that through the vidyā relating to the Brahman destruction of karmas, which consist of sin and merit and which are at the root of all the miseries of saṁsāra, takes place; as for instance in the following passage,
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+पुण्य और पाप रूप समस्त सांसारिक दुःखों के मूल कर्म का विद्या से नाश हो जाता है, ऐसा प्रत्येक वेदांत वाक्य का मत है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4635,16 +5023,6 @@ There is moreover a Vedānta-text which declares the knowledge of Brahman to des
 
 पुण्यापुण्य-रूपस्य समस्त ...  
 तद् विद्यायाः कर्माङ्गत्वे न सङ्गच्छते ॥ १६ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In every Vedānta text also, it is read that through the vidyā relating to the Brahman destruction of karmas, which consist of sin and merit and which are at the root of all the miseries of saṁsāra, takes place; as for instance in the following passage,
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-पुण्य और पाप रूप समस्त सांसारिक दुःखों के मूल कर्म का विद्या से नाश हो जाता है, ऐसा प्रत्येक वेदांत वाक्य का मत है।
 </details>
 </details>
 
@@ -4661,6 +5039,8 @@ In every Vedānta text also, it is read that through the vidyā relating to the 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 'The knot of the heart is broken,  
@@ -4668,6 +5048,17 @@ all doubts are solved,
 all his works perish  
 when He has been beheld who is high and low'  
 (Mu. Up. II, 2, 8).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"When He who is (the soul of) the highest and the lowest is seen, the knot of the heart is broken, doubts are all shattered and his karmas are destroyed" (Muṇḍ. Up. II. 2. 9).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"परावर ब्रह्म दृष्टि हो जाने पर हृदयस्थ अविद्या ग्रंथि छिन्न हो जाती है, सारे संशय नष्ट हो जाते हैं और कर्म राशियाँ क्षीण हो जाती हैं" इत्यादि।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4679,16 +5070,6 @@ when He has been beheld who is high and low'
 
 **तस्मिन् दृष्टे परावर इत्यादिकम्** इति – अर्थ-प्रधान-निर्देशः, इत्याद्य्-उक्तार्थ-रूपम् उपमर्दम् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"When He who is (the soul of) the highest and the lowest is seen, the knot of the heart is broken, doubts are all shattered and his karmas are destroyed" (Muṇḍ. Up. II. 2. 9).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"परावर ब्रह्म दृष्टि हो जाने पर हृदयस्थ अविद्या ग्रंथि छिन्न हो जाती है, सारे संशय नष्ट हो जाते हैं और कर्म राशियाँ क्षीण हो जाती हैं" इत्यादि।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4698,9 +5079,24 @@ when He has been beheld who is high and low'
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 This also contradicts the view of knowledge being subordinate to works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This will not take place, if vidyā is accessory to karmas. (Note 1192)
+
+> **Note 1192:** The term, 'karma', stands for the effects of actions as well as for rituals and actions. The Muṇḍ. Up. text refers to the effects of all actions, good and bad, perishing when the Lord is 'seen'. Vidyā leads to such vision; and as such, it is hostile to the effects of actions, as well as to the actions causing them. Among such actions are the rituals known as karmas. Hence vidyā cannot be accessory to karma.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसलिए विद्या की कर्मांगता संगत नहीं होती।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4719,18 +5115,6 @@ This also contradicts the view of knowledge being subordinate to works.
 **तद् विद्याया** इति – न ह्य् अङ्गेनाङ्गिन उपमर्द उपपद्यते,  
 तस्माद् उपमर्दिका विद्योपमर्दनीयस्य कर्मणो नाङ्गम् इत्य् अर्थः ॥ १६ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This will not take place, if vidyā is accessory to karmas. (Note 1192)
-
-> **Note 1192:** The term, 'karma', stands for the effects of actions as well as for rituals and actions. The Muṇḍ. Up. text refers to the effects of all actions, good and bad, perishing when the Lord is 'seen'. Vidyā leads to such vision; and as such, it is hostile to the effects of actions, as well as to the actions causing them. Among such actions are the rituals known as karmas. Hence vidyā cannot be accessory to karma.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसलिए विद्या की कर्मांगता संगत नहीं होती।
-</details>
 </details>
 
 ## ऊर्ध्वरेतस्सु ब्रह्मविद्या
@@ -4742,9 +5126,19 @@ This will not take place, if vidyā is accessory to karmas. (Note 1192)
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 17\. And of him who is chaste; for in Scripture (this is declared).
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 17. Ūrdhvaretassu cha śabde hi (435)**
+
+Indeed, (this is so declared) in the scriptures also in regard to celibates.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4761,13 +5155,6 @@ This will not take place, if vidyā is accessory to karmas. (Note 1192)
 
 **॥ ऊर्ध्वरेतस्सु च शब्दे हि ॥ १७ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 17. Ūrdhvaretassu cha śabde hi (435)**
-
-Indeed, (this is so declared) in the scriptures also in regard to celibates.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4780,9 +5167,22 @@ Indeed, (this is so declared) in the scriptures also in regard to celibates.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The knowledge of Brahman belongs to those who have to observe chastity, and men living in that state have not to perform the Agnihotra, the Darśapūrṇamāsa, and similar works.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because in regard to celibates in their stages of life, the vidyā relating to the Brahman is seen to exist, and because also among them there are no religious rites like agnihotra, the new moon and full moon sacrifices, etc., vidyā is not accessory to karmas.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऊर्ध्वरेतस—ब्रह्मचर्य, वानप्रस्थ, संन्यास आदि आश्रमों में भी ब्रह्मविद्या का चिन्तन विहित है, उनमें अग्निहोत्र दर्शपूर्णमास आदि कर्मों का अनुष्ठान तो हो ही नहीं सकता, इससे भी स्पष्ट है कि—विद्या कर्म का अंग नहीं है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4794,16 +5194,6 @@ The knowledge of Brahman belongs to those who have to observe chastity, and men 
 
 ऊर्ध्वरेतस्स्व् आश्रमेषु ब्रह्म-विद्या ...  
 यावज्-जीव-श्रुतिस् त्व् अविरक्त-विषया ॥ १७ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because in regard to celibates in their stages of life, the vidyā relating to the Brahman is seen to exist, and because also among them there are no religious rites like agnihotra, the new moon and full moon sacrifices, etc., vidyā is not accessory to karmas.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऊर्ध्वरेतस—ब्रह्मचर्य, वानप्रस्थ, संन्यास आदि आश्रमों में भी ब्रह्मविद्या का चिन्तन विहित है, उनमें अग्निहोत्र दर्शपूर्णमास आदि कर्मों का अनुष्ठान तो हो ही नहीं सकता, इससे भी स्पष्ट है कि—विद्या कर्म का अंग नहीं है,
 </details>
 </details>
 
@@ -4818,9 +5208,22 @@ Because in regard to celibates in their stages of life, the vidyā relating to t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For this reason also knowledge cannot be subsidiary to works.--But, it may be objected, there is no such condition of life; for texts such as 'he is to perform the Agnihotra as long as he lives,' declare men to be obliged to perform sacrifices and the like up to the end of their lives, and Smr̥ti texts contradicting Scripture have no authority.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It may, however, be said that there are assuredly no (religiously sanctioned) stages of life for celibates, because in scriptural passages like "One should perform agnihotra as long as life lasts" (?) it is stated that there is qualification to perform agnihotra, new moon and full moon sacrifices and other karmas, as long as life lasts, and because also the Smṛiti passages which (refer to such stages of life and) are hostile to scripture are not authoritative.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+यदि कहें कि ऊर्ध्वरेतस आश्रम होते ही नहीं, क्योंकि—"जीवन पर्यन्त अग्निहोत्र यज्ञ करता है" इत्यादि से अग्निहोत्र आदि की जीवन पर्यन्त कर्त्तव्यता निश्चित होती है इसलिए जो स्मृति वाक्य ऊर्ध्वरेतस आश्रमों का विधान बतलाते हैं वे श्रुति विरुद्ध होने से अप्रामाणिक हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -4838,16 +5241,6 @@ For this reason also knowledge cannot be subsidiary to works.--But, it may be ob
 
 स्मृतिष्व् आश्रमाः प्रतीयन्त इत्य् अत्राह – **श्रुति-विरुद्धानाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It may, however, be said that there are assuredly no (religiously sanctioned) stages of life for celibates, because in scriptural passages like "One should perform agnihotra as long as life lasts" (?) it is stated that there is qualification to perform agnihotra, new moon and full moon sacrifices and other karmas, as long as life lasts, and because also the Smṛiti passages which (refer to such stages of life and) are hostile to scripture are not authoritative.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-यदि कहें कि ऊर्ध्वरेतस आश्रम होते ही नहीं, क्योंकि—"जीवन पर्यन्त अग्निहोत्र यज्ञ करता है" इत्यादि से अग्निहोत्र आदि की जीवन पर्यन्त कर्त्तव्यता निश्चित होती है इसलिए जो स्मृति वाक्य ऊर्ध्वरेतस आश्रमों का विधान बतलाते हैं वे श्रुति विरुद्ध होने से अप्रामाणिक हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4857,17 +5250,14 @@ It may, however, be said that there are assuredly no (religiously sanctioned) st
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --To meet this the Sūtra adds 'for in Scripture.'
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत आह – शब्दे हि – इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 To this objection, he (i.e., the Sūtrakāra) gives the answer: "Indeed, (this is so declared) in the scriptures".
 </details>
@@ -4878,6 +5268,12 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer: "Indeed, (this i
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत आह – शब्दे हि – इति ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 वैदिक एव हि शब्दे ते दृश्यन्ते
@@ -4885,17 +5281,14 @@ To this objection, he (i.e., the Sūtrakāra) gives the answer: "Indeed, (this i
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The three stages of life are recognised in Scripture only;
 </details>
 
-<details><summary>मूलम्</summary>
-
-वैदिक एव हि शब्दे ते दृश्यन्ते
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the Vedic texts themselves these things are seen, as in the following passages:
 </details>
@@ -4906,12 +5299,31 @@ In the Vedic texts themselves these things are seen, as in the following passage
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+वैदिक एव हि शब्दे ते दृश्यन्ते
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 **त्रयो धर्म-स्कन्धाः** (छा.२.२३.१)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+"Three (stages of life) are the bases of dharma" (Chhānd. Up. II. 23. 1);
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"धर्म की तीन शाखायें हैं",
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -4927,16 +5339,6 @@ In the Vedic texts themselves these things are seen, as in the following passage
 
 **धर्म-स्कन्धा** धर्माश्रया आश्रमाः ॥ १७ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-"Three (stages of life) are the bases of dharma" (Chhānd. Up. II. 23. 1);
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"धर्म की तीन शाखायें हैं",
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -4946,6 +5348,8 @@ In the Vedic texts themselves these things are seen, as in the following passage
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 cp. texts such as  
@@ -4953,12 +5357,7 @@ cp. texts such as
 > 'Those who in the forest practise penance and faith' (Cḥ. Up. V, 10, 1);
 </details>
 
-<details><summary>मूलम्</summary>
-
-> ये चेमेऽरण्ये श्रद्धा तप इत्युपासते (छा.५.१०.१)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Those who in the forest worship Tapas (or the Brahman) with faith" (Ibid. V. 10. 1); and
 </details>
@@ -4966,6 +5365,12 @@ cp. texts such as
 <details><summary>ललित-कृष्णः</summary>
 
 "जो जंगल में श्रद्धापूर्वक उपासना करते हैं",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+> ये चेमेऽरण्ये श्रद्धा तप इत्युपासते (छा.५.१०.१)
 </details>
 </details>
 
@@ -4978,17 +5383,14 @@ cp. texts such as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Wishing for that world only mendicants wander forth from their homes' (Br̥. Up. IV, 4, 22).
 </details>
 
-<details><summary>मूलम्</summary>
-
-**एतमेव प्रव्राजिनो लोकिमिच्छन्तः प्रव्रजन्ति** (बृह.६.४.२२) इत्यादौ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "Wishing for this Brahman alone, ascetics renounce the world" (Bṛih. Up. IV. 4. 22).
 </details>
@@ -4999,6 +5401,12 @@ cp. texts such as
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**एतमेव प्रव्राजिनो लोकिमिच्छन्तः प्रव्रजन्ति** (बृह.६.४.२२) इत्यादौ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 यावज्-जीव-श्रुतिस् त्व् अ-विरक्त-विषया ॥१७॥
@@ -5006,17 +5414,14 @@ cp. texts such as
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text as to the lifelong obligatoriness of the Agnihotra is valid for those only who do not retire from worldly life.
 </details>
 
-<details><summary>मूलम्</summary>
-
-यावज्जीवश्रुतिस्त्वविरक्तविषया ॥१७॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The scriptural passage relating to the performance of works as long as life lasts relates to him who is not free from attachment. (Note 1193)
 
@@ -5026,6 +5431,12 @@ The scriptural passage relating to the performance of works as long as life last
 <details><summary>ललित-कृष्णः</summary>
 
 जीवन पर्यन्त कर्म का उपदेश देने वाली श्रुति गृहस्थों के लिए है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+यावज्जीवश्रुतिस्त्वविरक्तविषया ॥१७॥
 </details>
 </details>
 
@@ -5041,9 +5452,19 @@ The scriptural passage relating to the performance of works as long as life last
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 18\. A reference (only) Jaimini (holds them to be), on account of absence of injunction; for (Scripture) forbids.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 18. Parāmarśaṁ Jaiminirachodanāchchāpavdati hi (436)**
+
+Jaimini is of opinion that there is (only) reference (to other stages of life than that of the householder), because there is no injunction (about them); indeed, the scripture excludes (them).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5060,13 +5481,6 @@ The scriptural passage relating to the performance of works as long as life last
 
 **॥ परामर्शं जैमिनिर् अचोदनाच् चापवदति हि ॥ १८ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 18. Parāmarśaṁ Jaiminirachodanāchchāpavdati hi (436)**
-
-Jaimini is of opinion that there is (only) reference (to other stages of life than that of the householder), because there is no injunction (about them); indeed, the scripture excludes (them).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5082,9 +5496,22 @@ Jaimini is of opinion that there is (only) reference (to other stages of life th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The argument for the three stages of life, founded on their mention in Vedic texts,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This view, that in Vedic texts like "Three (stages of life) are the bases of dharma" (Chhānd. Up. II. 23. 1) the celibates are seen to possess (religiously sanctioned) stages of life, and that, therefore, those (stages of life) do undoubtedly exist—this is not appropriate.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"त्रयो धर्मस्कन्धाः" इत्यादि वैदिक शब्दों में ऊर्ध्वरेतस आश्रमों का उल्लेख मिलता है, इसलिए उन आश्रमों का अस्तित्व है, ऐसा कहना भ्रामक है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5096,16 +5523,6 @@ The argument for the three stages of life, founded on their mention in Vedic tex
 
 यद् इदं त्रयो धर्म-स्कन्धाः ...  
 आश्रमा न सन्तीति जैमिनिर् आचार्यो मन्यते ॥ १८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This view, that in Vedic texts like "Three (stages of life) are the bases of dharma" (Chhānd. Up. II. 23. 1) the celibates are seen to possess (religiously sanctioned) stages of life, and that, therefore, those (stages of life) do undoubtedly exist—this is not appropriate.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"त्रयो धर्मस्कन्धाः" इत्यादि वैदिक शब्दों में ऊर्ध्वरेतस आश्रमों का उल्लेख मिलता है, इसलिए उन आश्रमों का अस्तित्व है, ऐसा कहना भ्रामक है।
 </details>
 </details>
 
@@ -5119,17 +5536,14 @@ This view, that in Vedic texts like "Three (stages of life) are the bases of dha
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 has no force, since all those references are only of the nature of anuvāda.
 </details>
 
-<details><summary>मूलम्</summary>
-
-नैतदुपपद्यते; यतः **त्रयो धर्मस्कन्धाः** (छा.२.२३.१) इत्यादिषु वाक्येषु तेषामाश्रमाणां परामर्शमात्रं क्रियते – अनुवादमात्रमित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Because, in passages like "Three are the bases of dharma" (Ibid.), mere reference is made to those (stages of life); the meaning is that this is a mere reference to something said elsewhere.
 </details>
@@ -5140,6 +5554,12 @@ Because, in passages like "Three are the bases of dharma" (Ibid.), mere referenc
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+नैतदुपपद्यते; यतः **त्रयो धर्मस्कन्धाः** (छा.२.२३.१) इत्यादिषु वाक्येषु तेषामाश्रमाणां परामर्शमात्रं क्रियते – अनुवादमात्रमित्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 कुत एतत्? अचोदनात् – अविधानादित्यर्थः।
@@ -5147,12 +5567,9 @@ Because, in passages like "Three are the bases of dharma" (Ibid.), mere referenc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-कुत एतत्? अचोदनात् – अविधानादित्यर्थः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 How is this? "Because there is no injunction"; the meaning is that there is no commandment in that behalf.
 </details>
@@ -5163,6 +5580,12 @@ How is this? "Because there is no injunction"; the meaning is that there is no c
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+कुत एतत्? अचोदनात् – अविधानादित्यर्थः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 न ह्य् अत्र विधिशब्दः श्रूयते;
@@ -5170,19 +5593,22 @@ How is this? "Because there is no injunction"; the meaning is that there is no c
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 For none of those texts contain injunctive forms.
 </details>
 
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, no word indicating an injunction is here declared.
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 न ह्यत्र विधिशब्दः श्रूयते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, no word indicating an injunction is here declared.
 </details>
 </details>
 
@@ -5196,17 +5622,14 @@ Indeed, no word indicating an injunction is here declared.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The text 'There are three branches of sacred observance,' &c. (Cḥ. Up. II, 23, 1), is meant to glorify the previous meditation on Brahman under the form of the pranava,
 </details>
 
-<details><summary>मूलम्</summary>
-
-**त्रयो धर्मस्कन्धाः** (छां.२.२३.१) इत्यादिना हि प्रकृतं प्रणवेन ब्रह्मोपासनं स्तूयते,
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 That meditation on the Brahman with the help of the syllable, 'Om', which is (to be) introduced as the subject-matter, is praised in the passage commencing with "Three are the bases of dharma" (Ibid.),
 </details>
@@ -5214,6 +5637,12 @@ That meditation on the Brahman with the help of the syllable, 'Om', which is (to
 <details><summary>ललित-कृष्णः</summary>
 
 "त्रयो धर्मस्कन्धाः" में तो त्रैमात्रिक प्रणवब्रह्म की उपासना की स्तुति की गई है,
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**त्रयो धर्मस्कन्धाः** (छां.२.२३.१) इत्यादिना हि प्रकृतं प्रणवेन ब्रह्मोपासनं स्तूयते,
 </details>
 </details>
 
@@ -5225,17 +5654,14 @@ That meditation on the Brahman with the help of the syllable, 'Om', which is (to
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 as appears from the concluding clause 'he who is firmly grounded in Brahman obtains immortality';
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ब्रह्मसंस्थोऽमृतत्वमेति** (छां.२.२३.१) इत्युपसंहारात् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 because the context is wound up with the passage, "He who is devoted to the Brahman attains immortality" (Ibid.).
 </details>
@@ -5243,6 +5669,12 @@ because the context is wound up with the passage, "He who is devoted to the Brah
 <details><summary>ललित-कृष्णः</summary>
 
 "ब्रह्मसंस्थ व्यक्ति अमृतत्व प्राप्त करता है" इस प्रसंग के उपसंहार परक वाक्य से यही बात ज्ञात होती है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**ब्रह्मसंस्थोऽमृतत्वमेति** (छां.२.२३.१) इत्युपसंहारात् ।
 </details>
 </details>
 
@@ -5254,9 +5686,22 @@ because the context is wound up with the passage, "He who is devoted to the Brah
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 it therefore cannot mean to enjoin the three conditions of life as valid states.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the mere repetitive reference to those stages of life that is given here is for another purpose (i.e., for glorifying the upāsanā of the Brahman).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस वाक्य से आश्रमपरक अर्थ निकालना तो अनुवाद मात्र ही है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5267,16 +5712,6 @@ it therefore cannot mean to enjoin the three conditions of life as valid states.
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 **अन्यार्थं** – ब्रह्मोपासन-स्तुत्य्-अर्थम् ॥ १८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the mere repetitive reference to those stages of life that is given here is for another purpose (i.e., for glorifying the upāsanā of the Brahman).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस वाक्य से आश्रमपरक अर्थ निकालना तो अनुवाद मात्र ही है।
 </details>
 </details>
 
@@ -5290,17 +5725,14 @@ Therefore, the mere repetitive reference to those stages of life that is given h
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 In the same way the text 'And those who in the forest practise penance and faith' refers to the statements previously made as to the path of the gods, and cannot therefore be meant to make an original declaration as to another condition of life.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**ये चेमेऽरण्ये श्रद्धा तप इत्युपासते** (छा.५.१०.१) इति च देवयानविधिपरत्वात्तत्रापि नाश्रमान्तरविधिसम्भवः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 As regards the passage, "And those who in the forest worship Tapas (or the Brahman) with faith" (Ibid. V. 10. 1), here also, as it denotes the injunction relating to the path of the gods, there is no possibility of any other injunction being given.
 </details>
@@ -5308,6 +5740,12 @@ As regards the passage, "And those who in the forest worship Tapas (or the Brahm
 <details><summary>ललित-कृष्णः</summary>
 
 "जो श्रद्धा और तप से वन में उपासना करता है" यह वाक्य भी देवयान विधि परक है, इसमें भी आश्रमविधि का उल्लेख नहीं है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**ये चेमेऽरण्ये श्रद्धा तप इत्युपासते** (छा.५.१०.१) इति च देवयानविधिपरत्वात्तत्रापि नाश्रमान्तरविधिसम्भवः ।
 </details>
 </details>
 
@@ -5324,17 +5762,14 @@ As regards the passage, "And those who in the forest worship Tapas (or the Brahm
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Scripture moreover expressly forbids that other condition, 'a murderer of men is he who removes the fire,' &c.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अपि चापवदति हि श्रुतिराश्रमान्तरं **वीरहा वा एष देवानां योऽग्निमुद्वासयते** (यजु.१.कां.५.२) इत्यादिका ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Moreover, the scripture also excludes, indeed, other stages of life, as in the passage beginning with—"Indeed, he is the killer of the hero among the gods (i.e., Agni)—(he) who removes the (sacrificial) fire" (Taitt. Saṁ. I. 5. 2. 5).
 </details>
@@ -5345,6 +5780,12 @@ Moreover, the scripture also excludes, indeed, other stages of life, as in the p
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अपि चापवदति हि श्रुतिराश्रमान्तरं **वीरहा वा एष देवानां योऽग्निमुद्वासयते** (यजु.१.कां.५.२) इत्यादिका ।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 अत ऊर्ध्वरेतस आश्रमा न सन्तीति जैमिनिराचार्यो मन्यते ॥१८॥
@@ -5352,23 +5793,14 @@ Moreover, the scripture also excludes, indeed, other stages of life, as in the p
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 There are therefore no conditions of life in which men are bound to observe chastity. This is the opinion of the teacher Jaimini.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अत ऊर्ध्वरेतस आश्रमा न सन्तीति जैमिनिराचार्यो मन्यते ॥१८॥
-</details>
-
-<details><summary>श्रुत-प्रदीपिका</summary>
-
-**परामर्शं जैमिनिर् अचोदनाच् चापवदति हि ।**  
-स्फुटम् ॥ १८ ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Thus the teacher, Jaimini, is of opinion that celibates have no religiously sanctioned stages of life. (Note 1194)
 
@@ -5381,6 +5813,18 @@ Thus the teacher, Jaimini, is of opinion that celibates have no religiously sanc
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+अत ऊर्ध्वरेतस आश्रमा न सन्तीति जैमिनिराचार्यो मन्यते ॥१८॥
+</details>
+
+<details><summary>श्रुत-प्रदीपिका</summary>
+
+**परामर्शं जैमिनिर् अचोदनाच् चापवदति हि ।**  
+स्फुटम् ॥ १८ ॥
+</details>
+</details>
+
 #### अनुष्ठेयत्वं बादरायणमते
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5390,9 +5834,19 @@ Thus the teacher, Jaimini, is of opinion that celibates have no religiously sanc
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 19. It is to be accomplished, Bādarayaṇa holds, on account of scriptural statement of equality.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 19. Anushṭheyaṁ Bādarāyaṇassāmyaśruteḥ (437)**
+
+They (i.e., the other stages of life) have to be practised; (so says) Bādarāyaṇa, because of equality (of all the stages of life) as stated in the scripture.
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5409,13 +5863,6 @@ Thus the teacher, Jaimini, is of opinion that celibates have no religiously sanc
 
 **॥ अनुष्ठेयं बादरायणः साम्य-श्रुतेः ॥ १९ ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 19. Anushṭheyaṁ Bādarāyaṇassāmyaśruteḥ (437)**
-
-They (i.e., the other stages of life) have to be practised; (so says) Bādarāyaṇa, because of equality (of all the stages of life) as stated in the scripture.
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5425,9 +5872,22 @@ They (i.e., the other stages of life) have to be practised; (so says) Bādarāya
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Bādarāyaṇa is of opinion that, in the same way as the condition of householdership, those other conditions of life also are obligatory;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The reverend teacher, Bādarāyaṇa, is of opinion that like (the duties of) the householder's stage of life, other stages of life have also to be followed in practice.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गृहस्थ की तरह अन्य आश्रम भी अनुष्ठेय हैं, ऐसी भगवान बादरायण की मान्यता है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5440,16 +5900,6 @@ Bādarāyaṇa is of opinion that, in the same way as the condition of household
 गृहस्थाश्रमवद् आश्रमान्तरम् अप्य् अनुष्ठेयं ...  
 देवयान-विधानस्य तत्रापि तत्-प्राप्तिर् अङ्गीकरणीया ॥ १९ ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The reverend teacher, Bādarāyaṇa, is of opinion that like (the duties of) the householder's stage of life, other stages of life have also to be followed in practice.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-गृहस्थ की तरह अन्य आश्रम भी अनुष्ठेय हैं, ऐसी भगवान बादरायण की मान्यता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5460,15 +5910,18 @@ The reverend teacher, Bādarāyaṇa, is of opinion that like (the duties of) th
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Why? "Because of the equality (of all religiously sanctioned stages of life) as stated in the scripture."
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 कुतः?  
 **साम्यश्रुतेः** –
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Why? "Because of the equality (of all religiously sanctioned stages of life) as stated in the scripture."
 </details>
 </details>
 
@@ -5479,6 +5932,19 @@ Why? "Because of the equality (of all religiously sanctioned stages of life) as 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Indeed, those stages of life also are declared to possess equality with the householder's life, which is approved as fit for acceptance.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+गृहस्थाश्रम की तरह उनकी भी उपादेयता का वर्णन मिलता है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -5491,16 +5957,6 @@ Why? "Because of the equality (of all religiously sanctioned stages of life) as 
 आश्रम-शब्दो धर्म-परः;  
 स्तुत्य्-अर्थतया ऽनुवाद-साम्यं प्रमाणान्तर-प्राप्ति-साम्यं चोभयं सूत्राभिप्रेतम् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Indeed, those stages of life also are declared to possess equality with the householder's life, which is approved as fit for acceptance.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-गृहस्थाश्रम की तरह उनकी भी उपादेयता का वर्णन मिलता है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5512,18 +5968,15 @@ Indeed, those stages of life also are declared to possess equality with the hous
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 since in the section beginning 'there are three branches of sacred duty' all the three conditions of life are equally referred to,  
 with a view to glorifying him who is firmly grounded in Brahman.
 </details>
 
-<details><summary>मूलम्</summary>
-
-**त्रयो धर्मस्कन्धाः** (छां.२.२३.१) इत्यारभ्य ब्रह्मसंस्थस्तुत्यर्थतया सङ्कीर्तनं गृहस्थाश्रमस्येतरेषां च समानम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The utterance by way of praise of him who is devoted to the Brahman by means of the passage beginning with—"Three are the bases of dharma" (Chhānd. Up. II. 23. 1), is common to the householder's stage of life and the other stages of life.
 </details>
@@ -5531,6 +5984,12 @@ The utterance by way of praise of him who is devoted to the Brahman by means of 
 <details><summary>ललित-कृष्णः</summary>
 
 "त्रयो धर्मस्कन्धाः" से प्रारंभ करके जो ब्रह्मसंस्थ की प्रशंसा की गई है, वह गृहस्थ और उन आश्रमों में समान रूप से लागू होती है (अर्थात् ब्रह्मसंस्थ व्यक्ति चाहे गृहस्थ हो या उन आश्रमों का हो वह अमृतत्व प्राप्त करेगा)।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+**त्रयो धर्मस्कन्धाः** (छां.२.२३.१) इत्यारभ्य ब्रह्मसंस्थस्तुत्यर्थतया सङ्कीर्तनं गृहस्थाश्रमस्येतरेषां च समानम्;
 </details>
 </details>
 
@@ -5549,6 +6008,8 @@ The utterance by way of praise of him who is devoted to the Brahman by means of 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The reference there made to the condition of the householder  
@@ -5557,12 +6018,7 @@ and the same reasoning then holds good
 with regard to the other conditions mentioned.
 </details>
 
-<details><summary>मूलम्</summary>
-
-अथ गृहस्थाश्रमस्यानुवादः प्राप्तौ सत्याम् एव सम्भवतीति तस्य प्राप्तिरवश्याभ्युपेत्येति मतम्; तदितरेषामपि समानमन्यत्राभिनिवेशात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The argument is that the reference to the householder's stage of life as to something known elsewhere is possible only when that stage of life has been arrived at as obligatory and therefore its establishment has to be necessarily admitted; this (argument) is equal in regard to the other stages of life also, except for fervour (which may apply it to one stage of life only).
 </details>
@@ -5570,6 +6026,12 @@ The argument is that the reference to the householder's stage of life as to some
 <details><summary>ललित-कृष्णः</summary>
 
 यदि कहें कि—गृहस्थाश्रम की प्रशंसा भी अनुवाद मात्र ही है, सो इसका कोई प्रमाण नहीं मिलता, इसलिए उसे तो अनुवाद मान नहीं सकते। [अर्थात् गृहस्थाश्रम में तो उपासना, ब्रह्मसंस्थता और अमृतत्व प्राप्ति वैध है ही,] गृहस्थाश्रम के समान अन्य आश्रमों में भी मानना न्याय संगत है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ गृहस्थाश्रमस्यानुवादः प्राप्तौ सत्याम् एव सम्भवतीति तस्य प्राप्तिरवश्याभ्युपेत्येति मतम्; तदितरेषामपि समानमन्यत्राभिनिवेशात्।
 </details>
 </details>
 
@@ -5591,12 +6053,25 @@ The argument is that the reference to the householder's stage of life as to some
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Nor must it be said that the special duties mentioned at the beginning of the section--  
 sacrifice, study, charity, austerity, Brahmacarya--  
 all of them belong to the state of the householder  
 (in which case the text would contain no reference to the other conditions of life);
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+It should not be argued that it is proper to hold that the duties of the householder's stage of life only are denoted by all the words, 'sacrifice', 'giving gifts', 'austerities' and 'celibacy', since both celibacy and austerities are possible only to the householder.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+केवल गृहस्थाश्रम ही वैदिक है तथा "यज्ञ, अध्ययन, दान, तप और ब्रह्मचर्य" इत्यादि साधन केवल गृहस्थाश्रम के लिए ही विधेय हैं, ऐसा नहीं कहा जा सकता। ब्रह्मचर्य और तप गृहस्थ के लिए भी विधेय हैं यह बात ठीक है किंतु
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5613,16 +6088,6 @@ all of them belong to the state of the householder
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 आश्रमान्तर-कीर्तने सति हि साम्यं वक्तव्यम्, तद् एव नास्ति, गार्हस्थ्य-धर्माणाम् एव कीर्तनाद् इत्य् आशङ्कते – **न च गार्हस्थ्ये**ति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-It should not be argued that it is proper to hold that the duties of the householder's stage of life only are denoted by all the words, 'sacrifice', 'giving gifts', 'austerities' and 'celibacy', since both celibacy and austerities are possible only to the householder.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-केवल गृहस्थाश्रम ही वैदिक है तथा "यज्ञ, अध्ययन, दान, तप और ब्रह्मचर्य" इत्यादि साधन केवल गृहस्थाश्रम के लिए ही विधेय हैं, ऐसा नहीं कहा जा सकता। ब्रह्मचर्य और तप गृहस्थ के लिए भी विधेय हैं यह बात ठीक है किंतु
 </details>
 </details>
 
@@ -5641,9 +6106,22 @@ It should not be argued that it is proper to hold that the duties of the househo
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 for on that supposition the definite reference to a threefold division of duties, 'Sacrifice, &c. are the first, austerity the second, Brahmacarya the third,' would be unmeaning.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Because in the passage, "Three are the bases of dharma" (Ibid.), they (i.e., the bases of dharma or the stages of life) are summed up as three, and it is inappropriate to have a statement dividing them as 'the first', 'the second' and 'the third'.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"त्रयो धर्मस्कन्धाः" वाक्य में जो तीन का उल्लेख किया गया है वह उक्त साधनों में प्रारंभिक—प्रथम, द्वितीय, तृतीय के विभाग का बोधक है,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5655,16 +6133,6 @@ for on that supposition the definite reference to a threefold division of duties
 
 परिहरति – **त्रय** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Because in the passage, "Three are the bases of dharma" (Ibid.), they (i.e., the bases of dharma or the stages of life) are summed up as three, and it is inappropriate to have a statement dividing them as 'the first', 'the second' and 'the third'.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"त्रयो धर्मस्कन्धाः" वाक्य में जो तीन का उल्लेख किया गया है वह उक्त साधनों में प्रारंभिक—प्रथम, द्वितीय, तृतीय के विभाग का बोधक है,
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5674,9 +6142,22 @@ Because in the passage, "Three are the bases of dharma" (Ibid.), they (i.e., the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The proper explanation is to take the words ' sacrifice, study, and charity' as descriptive of the condition of the householder;
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Therefore, the householder's stage of life is described by the words, "sacrifice, recitation of the Veda and giving gifts" (Ibid.).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इसके अनुसार प्रारंभिक तीन साधन—यज्ञ, अध्ययन और दान, गृहस्थ आश्रम के अनुष्ठेय विशेष साधन हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5693,16 +6174,6 @@ The proper explanation is to take the words ' sacrifice, study, and charity' as 
 
 व्याख्यानान्तर-व्यावृत्त्य्-अर्थं च व्याचष्टे – **अतो यज्ञ** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Therefore, the householder's stage of life is described by the words, "sacrifice, recitation of the Veda and giving gifts" (Ibid.).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इसके अनुसार प्रारंभिक तीन साधन—यज्ञ, अध्ययन और दान, गृहस्थ आश्रम के अनुष्ठेय विशेष साधन हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5712,12 +6183,9 @@ Therefore, the householder's stage of life is described by the words, "sacrifice
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अध्ययनशब्दो वेदाभ्यासपरः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 The word, 'adhyayana', relates to the repetition of the Veda.
 </details>
@@ -5725,6 +6193,12 @@ The word, 'adhyayana', relates to the repetition of the Veda.
 <details><summary>ललित-कृष्णः</summary>
 
 अध्ययन का तात्पर्य वेदाध्ययन से है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अध्ययनशब्दो वेदाभ्यासपरः।
 </details>
 </details>
 
@@ -5736,17 +6210,14 @@ The word, 'adhyayana', relates to the repetition of the Veda.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 the word 'austerity' as descriptive of the duties of the Vaikhānasa and the wandering mendicant, who both practise mortification;
 </details>
 
-<details><summary>मूलम्</summary>
-
-तपश्शब्देन वैखानसपारिव्राज्ययोर्ग्रहणम्, उभयोः तपः प्रधानत्वात्।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 By the word, 'austerities', are denoted vānaprasthas (or anchorites) and ascetics, because for both of them the important thing is tapas (or austerities).
 </details>
@@ -5757,6 +6228,12 @@ By the word, 'austerities', are denoted vānaprasthas (or anchorites) and asceti
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तपश्शब्देन वैखानसपारिव्राज्ययोर्ग्रहणम्, उभयोः तपः प्रधानत्वात्।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तपश्शब्दो हि कायक्लेशे रूढः, स च द्वयोरपि समानः।
@@ -5764,12 +6241,9 @@ By the word, 'austerities', are denoted vānaprasthas (or anchorites) and asceti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तपश्शब्दो हि कायक्लेशे रूढः, स च द्वयोरपि समानः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Indeed, the word 'tapas' is conventionally used to denote the mortification of the body, and it is equal in regard to both (anchorites and ascetics).
 </details>
@@ -5780,6 +6254,12 @@ Indeed, the word 'tapas' is conventionally used to denote the mortification of t
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+तपश्शब्दो हि कायक्लेशे रूढः, स च द्वयोरपि समानः।
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 ब्रह्म-चारि-धर्म एव ब्रह्म-चर्य-शब्देनाभिधीयते।
@@ -5787,17 +6267,14 @@ Indeed, the word 'tapas' is conventionally used to denote the mortification of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and the word 'Brahmacarya' as referring to the duties of the Brahmacarin.
 </details>
 
-<details><summary>मूलम्</summary>
-
-ब्रह्मचारिधर्म एव ब्रह्मचर्यशब्देनाभिधीयते।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 By the word 'celibacy' is denoted the duty of the student.
 </details>
@@ -5805,6 +6282,12 @@ By the word 'celibacy' is denoted the duty of the student.
 <details><summary>ललित-कृष्णः</summary>
 
 ब्रह्मचर्य शब्द, ब्रह्मचारी की साधना का बोधक है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+ब्रह्मचारिधर्म एव ब्रह्मचर्यशब्देनाभिधीयते।
 </details>
 </details>
 
@@ -5818,9 +6301,22 @@ By the word 'celibacy' is denoted the duty of the student.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The term 'Brahmasaṁstha' finally, in the concluding clause, refers to all the three conditions of life, as men belonging to all those conditions may be founded on Brahman.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'brahma-saṁstha', which is given later in the passage, "One who is brahma-saṁstha attains immortality" (Chhānd. Up. II. 23. 1), is used in its etymological significance (of one who abides completely in the Brahman); and it is common to all stages of life, because complete abidance in the Brahman is possible for all stages of life.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मसंस्थ व्यक्ति अमृतत्व प्राप्त करता है" इस अंतिम वाक्य में प्रयुक्त ब्रह्मसंस्थ शब्द यौगिक है, जो कि सभी आश्रमों के लिए समान रूप से प्रयोग किया गया है। इसलिए सभी आश्रम में ब्रह्मसंस्थता संभव है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5841,16 +6337,6 @@ The term 'Brahmasaṁstha' finally, in the concluding clause, refers to all the 
 अनेन **"क्लृप्तावयव-शक्त्यैवे"**त्य्-आद्य्-उक्त-नयाद् ब्रह्म-संस्थ-शब्दस्य चतुर्थाश्रम-परत्वानुपपत्तिर् उक्ता;  
 उक्तार्थानुपपत्त्या ऽपि न तथा ऽर्थो वर्णनीय इत्य् आह – **सर्वेषाम्** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'brahma-saṁstha', which is given later in the passage, "One who is brahma-saṁstha attains immortality" (Chhānd. Up. II. 23. 1), is used in its etymological significance (of one who abides completely in the Brahman); and it is common to all stages of life, because complete abidance in the Brahman is possible for all stages of life.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मसंस्थ व्यक्ति अमृतत्व प्राप्त करता है" इस अंतिम वाक्य में प्रयुक्त ब्रह्मसंस्थ शब्द यौगिक है, जो कि सभी आश्रमों के लिए समान रूप से प्रयोग किया गया है। इसलिए सभी आश्रम में ब्रह्मसंस्थता संभव है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -5861,6 +6347,19 @@ The word, 'brahma-saṁstha', which is given later in the passage, "One who is b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+'Saṁsthā' in the Brahman, that is, complete abidance (in Him) (or devotion unto Him) is the quality of being a brahma-saṁstha; and that can undoubtedly happen to all.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ब्रह्म विषयक संस्था अर्थात् सम्यक् स्थिति को ब्रह्मसंस्थता कहते हैं।
+</details>
+</details>
+
 <details><summary>मूलम्</summary>
 
 ब्रह्मणि संस्था – संस्थितिः ब्रह्मसंस्थत्वम्; तच्च सर्वेषां सम्भवत्येव।
@@ -5869,16 +6368,6 @@ The word, 'brahma-saṁstha', which is given later in the passage, "One who is b
 <details><summary>श्रुत-प्रदीपिका</summary>
 
 अर्थानुपपत्त्या अपि तद्-अयोगम् आह – **तच् च सर्वेषाम्** इति ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-'Saṁsthā' in the Brahman, that is, complete abidance (in Him) (or devotion unto Him) is the quality of being a brahma-saṁstha; and that can undoubtedly happen to all.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ब्रह्म विषयक संस्था अर्थात् सम्यक् स्थिति को ब्रह्मसंस्थता कहते हैं।
 </details>
 </details>
 
@@ -5890,10 +6379,25 @@ The word, 'brahma-saṁstha', which is given later in the passage, "One who is b
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 Those, the text means to say, who are destitute of this foundation on Brahman and only perform the special duties of their condition of life, obtain the worlds of the blessed;  
 while he only who at the same time founds himself on Brahman attains to immortality.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Those who are devoid of devotion unto the Brahman, and merely perform their duties according to the stages of life, attain auspicious worlds; among these (persons in different stages of life), he alone who is devoted to the Brahman becomes the enjoyer of immortality. (Note 1195)
+
+> **Note 1195:** Śaṅkara takes brahma-saṁstha to refer to the state of the ascetic, the word 'tapas' earlier in the text standing only for the anchorite. Contrast with the interpretation given in the previous Note.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो ब्रह्म संस्थता से विहीन केवल आश्रम धर्म का पालन करने वाले हैं, वे सब स्वर्गादि लोकों को प्राप्त करते हैं, उन्हीं में जो लोग ब्रह्मसंस्थ होते हैं वे अमृतत्त्व प्राप्त करते हैं,
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -5910,18 +6414,6 @@ while he only who at the same time founds himself on Brahman attains to immortal
 
 तस्याम् एव श्रुतौ **"पुण्य-लोक-भाजः"** इत्य् उक्तम्, तद् व्याचष्टे – **ब्रह्म-निष्ठा-विकला** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Those who are devoid of devotion unto the Brahman, and merely perform their duties according to the stages of life, attain auspicious worlds; among these (persons in different stages of life), he alone who is devoted to the Brahman becomes the enjoyer of immortality. (Note 1195)
-
-> **Note 1195:** Śaṅkara takes brahma-saṁstha to refer to the state of the ascetic, the word 'tapas' earlier in the text standing only for the anchorite. Contrast with the interpretation given in the previous Note.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो ब्रह्म संस्थता से विहीन केवल आश्रम धर्म का पालन करने वाले हैं, वे सब स्वर्गादि लोकों को प्राप्त करते हैं, उन्हीं में जो लोग ब्रह्मसंस्थ होते हैं वे अमृतत्त्व प्राप्त करते हैं,
-</details>
 </details>
 
 ##### विष्णु-पुराणम्
@@ -5936,13 +6428,9 @@ Those who are devoid of devotion unto the Brahman, and merely perform their duti
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदेतद्विस्पष्टमुक्तं भगवता पराशरेण
-**प्राजापत्यं ब्राह्मणानाम्** (वि.पु.१.६.३४) इत्यारभ्य **ब्राह्मं सन्न्यासिनां स्मृतम्** (वि.पु.१.६.३७) इत्यन्तेन वर्णानामाश्रमाणां च केवलानां ब्रह्मलोकप्राप्त्यन्तं फलमभिधाय
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This has been very clearly explained by the venerable Parāśara in the context which begins with—"The world of the Prajāpatis (like Bhṛigu) is for the Brahmins" (V. P. I. 6. 34)—and ends with: "The world of Brahmā is for the ascetics" (Ibid. 37). After mentioning the fruit which extends up to the attainment of the world of Brahmā for (those performing the duties of) castes and stages of life, pure and simple,
 </details>
@@ -5950,6 +6438,13 @@ This has been very clearly explained by the venerable Parāśara in the context 
 <details><summary>ललित-कृष्णः</summary>
 
 ऐसा भगवान पराशर ने स्पष्ट कहा है—"ब्राह्मणों को प्राजापत्य लोक मिलता है" से "संन्यासियों को ब्रह्म लोक मिलता है" इस वाक्य तक सभी वर्ण और आश्रमों की वर्णाश्रमानुसार पारलौकिक गति बतलाकर
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदेतद्विस्पष्टमुक्तं भगवता पराशरेण
+**प्राजापत्यं ब्राह्मणानाम्** (वि.पु.१.६.३४) इत्यारभ्य **ब्राह्मं सन्न्यासिनां स्मृतम्** (वि.पु.१.६.३७) इत्यन्तेन वर्णानामाश्रमाणां च केवलानां ब्रह्मलोकप्राप्त्यन्तं फलमभिधाय
 </details>
 </details>
 
@@ -5964,12 +6459,9 @@ This has been very clearly explained by the venerable Parāśara in the context 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-**एकान्तिनस्सदा ब्रह्मध्यायिनो योगिनो हि ये। तेषां तत्परमं स्थानं यद्वै पश्यन्ति सूरयः** (वि.पु.१.६.३९)
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 it is stated by him in the passage "Those yogins who are single-minded, and who always meditate on the Brahman, for them is that supreme abode which the eternally free souls realise" (Ibid. 39)—
 </details>
@@ -5980,6 +6472,12 @@ it is stated by him in the passage "Those yogins who are single-minded, and who 
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+**एकान्तिनस्सदा ब्रह्मध्यायिनो योगिनो हि ये। तेषां तत्परमं स्थानं यद्वै पश्यन्ति सूरयः** (वि.पु.१.६.३९)
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 इति तेष्वेव ब्रह्मनिष्ठानां ब्रह्मप्राप्तिम् अभिदधता।
@@ -5987,17 +6485,9 @@ it is stated by him in the passage "Those yogins who are single-minded, and who 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-इति तेष्वेव ब्रह्मनिष्ठानां ब्रह्मप्राप्तिमभिदधता।
-</details>
-
-<details><summary>श्रुत-प्रकाशिका</summary>
-
-**तद् एतद्** इत्यादि – अभिदधता पराशरेणेत्य् अन्वयः ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 that among them those who are devoted to the Brahman attain the Brahman. (Note 1196)
 
@@ -6010,6 +6500,17 @@ that among them those who are devoted to the Brahman attain the Brahman. (Note 1
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+इति तेष्वेव ब्रह्मनिष्ठानां ब्रह्मप्राप्तिमभिदधता।
+</details>
+
+<details><summary>श्रुत-प्रकाशिका</summary>
+
+**तद् एतद्** इत्यादि – अभिदधता पराशरेणेत्य् अन्वयः ।
+</details>
+</details>
+
 ##### निगमनम्
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6019,12 +6520,9 @@ that among them those who are devoted to the Brahman attain the Brahman. (Note 1
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-अतो गृहस्थाश्रमतुल्याः ऊर्ध्वरेतस आश्रमा अपि दृश्यन्त इति तेऽप्यनुष्ठेयाः।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Therefore, the stages of life of celibates are (seen to be) equal to that of the householder, and hence they have also to be adopted.
 </details>
@@ -6032,6 +6530,12 @@ Therefore, the stages of life of celibates are (seen to be) equal to that of the
 <details><summary>ललित-कृष्णः</summary>
 
 इससे ज्ञात होता है कि—गृहस्थ की ही तरह ऊर्ध्वरेतस आश्रम भी हैं, उनका भी पालन करना चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो गृहस्थाश्रमतुल्याः ऊर्ध्वरेतस आश्रमा अपि दृश्यन्त इति तेऽप्यनुष्ठेयाः।
 </details>
 </details>
 
@@ -6046,9 +6550,22 @@ Therefore, the stages of life of celibates are (seen to be) equal to that of the
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --In the text 'and those who in the forest,' &c. the mention made of the forest shows that the statement as to the path of the gods has for its presupposition the fact that that stage of life which is especially connected with the forest is one generally recognised.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Then there is the passage also, "Those who in the forest worship Tapas (or the Brahman) with faith" (Chhānd. Up. V. 10. 1). Because the injunction (there) relating to the path of the gods is in need of the adoption of the stages of life, of which austerities, which are indicated by the word 'forest', are the most prominent element, there also the establishment of those (stages of life) has to be accepted.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ये चेमेऽरण्ये" इत्यादि वाक्य में "अरण्ये" पद से वानप्रस्थ और संन्यास आश्रम का निर्देश किया गया है। देवयान के विधान में यह वाक्य अनूदित होते हुए भी इसकी तद्विषयक विधि भी स्वीकारनी चाहिए, अनुवाद की सिद्धि में प्रमाणान्तर की अपेक्षा होती है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6060,16 +6577,6 @@ Therefore, the stages of life of celibates are (seen to be) equal to that of the
 
 **"ये चेमे ऽरण्ये"** इत्यादि-वाक्यस्य देव-यान-विधि-परत्वाद् आश्रम-विधि-परत्वाभाव उक्तः पूर्व-पक्षिणा, तत् परिहरति –  
 **ये चेमे ऽरण्य** इति । देव-यान-विधानार्थं कृतो ऽप्य् अनुवादो वानप्रस्थ-पारिव्राज्ययोः प्रमाणान्तर-प्राप्ति-सापेक्ष इति तत्रापि विधिर् अस्त्य् एवेत्य् अर्थः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Then there is the passage also, "Those who in the forest worship Tapas (or the Brahman) with faith" (Chhānd. Up. V. 10. 1). Because the injunction (there) relating to the path of the gods is in need of the adoption of the stages of life, of which austerities, which are indicated by the word 'forest', are the most prominent element, there also the establishment of those (stages of life) has to be accepted.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ये चेमेऽरण्ये" इत्यादि वाक्य में "अरण्ये" पद से वानप्रस्थ और संन्यास आश्रम का निर्देश किया गया है। देवयान के विधान में यह वाक्य अनूदित होते हुए भी इसकी तद्विषयक विधि भी स्वीकारनी चाहिए, अनुवाद की सिद्धि में प्रमाणान्तर की अपेक्षा होती है।
 </details>
 </details>
 
@@ -6085,9 +6592,22 @@ Then there is the passage also, "Those who in the forest worship Tapas (or the B
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --So far it has been shown that the other stages of life are no less obligatory than that of the householder, whether we take the text under discussion as containing merely a reference to those stages (as established by independent means of proof) or as directly enjoining them. The next Sūtra is meant to show that the latter view is after all the right one.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+After pointing out that in the case of the view of reference and also in the case of the view of injunction, these stages of life also have necessarily to be adopted equally with the householder's life, he (i.e., the Sūtrakāra) seeks to show that this is certainly an injunction about all the stages of life and not a reference (to them); so he says as follows:—
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+परामर्श और विधान के आधार पर गृहस्थाश्रम की तरह अन्य आश्रमों की अनुष्ठेयता बतलाकर, अब बतला रहे हैं कि सभी आश्रम वैध हैं अनुवाद मात्र नहीं हैं—
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6104,16 +6624,6 @@ Then there is the passage also, "Those who in the forest worship Tapas (or the B
 
 उत्तर-सूत्र-शङ्काम् आह – **परामर्श-पक्ष** इति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-After pointing out that in the case of the view of reference and also in the case of the view of injunction, these stages of life also have necessarily to be adopted equally with the householder's life, he (i.e., the Sūtrakāra) seeks to show that this is certainly an injunction about all the stages of life and not a reference (to them); so he says as follows:—
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-परामर्श और विधान के आधार पर गृहस्थाश्रम की तरह अन्य आश्रमों की अनुष्ठेयता बतलाकर, अब बतला रहे हैं कि सभी आश्रम वैध हैं अनुवाद मात्र नहीं हैं—
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6123,9 +6633,19 @@ After pointing out that in the case of the view of reference and also in the cas
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 > 20\. Or an injunction, as in the case of the carrying.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+**Sūtra 20. Vidhirvā dhāraṇavat (438)**
+
+It is certainly an injunction, as is the case with bearing (figsticks above the ladle in certain rituals).
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6142,13 +6662,6 @@ After pointing out that in the case of the view of reference and also in the cas
 
 **॥ विधिर् वा धारणवत् ॥ २० ॥**
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-**Sūtra 20. Vidhirvā dhāraṇavat (438)**
-
-It is certainly an injunction, as is the case with bearing (figsticks above the ladle in certain rituals).
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6157,6 +6670,19 @@ It is certainly an injunction, as is the case with bearing (figsticks above the 
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+The word, 'certainly' (or 'vā'), is used in the sense of determination.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+वा शब्द अवधारणार्थक है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6168,16 +6694,6 @@ It is certainly an injunction, as is the case with bearing (figsticks above the 
 वा-शब्दो ऽवधारणार्थः ...  
 अत ऊर्ध्वरेतस्सु च ब्रह्म-विद्या-विधानाद् विद्यातः पुरुषार्थ इति सिद्धम् ॥ २० ॥
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-The word, 'certainly' (or 'vā'), is used in the sense of determination.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-वा शब्द अवधारणार्थक है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6187,12 +6703,9 @@ The word, 'certainly' (or 'vā'), is used in the sense of determination.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-विधिरेवायमाश्रमाणाम्;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 This is certainly an injunction relating to the stages of life.
 </details>
@@ -6200,6 +6713,12 @@ This is certainly an injunction relating to the stages of life.
 <details><summary>ललित-कृष्णः</summary>
 
 शास्त्र में सभी आश्रमों की विधि का उल्लेख है।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+विधिरेवायमाश्रमाणाम्;
 </details>
 </details>
 
@@ -6217,6 +6736,8 @@ This is certainly an injunction relating to the stages of life.
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 As the second part of the text  
@@ -6230,12 +6751,7 @@ yet must be interpreted as an injunction,
 since the carrying of firewood above is not established by any other injunction;
 </details>
 
-<details><summary>मूलम्</summary>
-
-धारणवत् – यथा दिष्टाग्निहोत्रे, अधस्तात्समिधं धारयन्ननुद्रवेदुपरि हि देवेभ्यो धारयति इत्यत्रानुवादसरूपादपि वाक्यादुपरि धारणस्याप्राप्तत्वाद्विधिराश्रीयते;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 "As is the case with bearing (figsticks above the ladle in certain rituals)". In connection with the funereal agnihotra, the following passage is given: "Bearing the figsticks below (the ladle), he runs behind, indeed; for the gods, indeed, he bears them above" (?). That passage is similar in character to a repetitive reference, yet as the bearing above (the ladle) has not been already arrived at, it must be accepted to be an injunction.
 </details>
@@ -6246,6 +6762,12 @@ since the carrying of firewood above is not established by any other injunction;
 </details>
 </details>
 
+<details><summary>मूलम्</summary>
+
+धारणवत् – यथा दिष्टाग्निहोत्रे, अधस्तात्समिधं धारयन्ननुद्रवेदुपरि हि देवेभ्यो धारयति इत्यत्रानुवादसरूपादपि वाक्यादुपरि धारणस्याप्राप्तत्वाद्विधिराश्रीयते;
+</details>
+</details>
+
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
 तदुक्तं शेषलक्षणे **विधिस्तु धारणोऽपूर्वत्वात्** (पू.मी.सू.३.४.१५) इति;
@@ -6253,12 +6775,9 @@ since the carrying of firewood above is not established by any other injunction;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
-<details><summary>मूलम्</summary>
+<details><summary>अनुवादाः</summary>
 
-तदुक्तं शेषलक्षणे **विधिस्तु धारणोऽपूर्वत्वात्** (पू.मी.सू.३.४.१५) इति;
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In the section (of the Pūr. Mīm.) on the characteristics of auxiliaries, this is stated: "There is, indeed, an injunction in relation to bearing (the figsticks above the ladle), because it (i.e., the bearing) is not arrived at in any other way" (Pūr. Mīm. III. 4. 15).
 </details>
@@ -6266,6 +6785,12 @@ In the section (of the Pūr. Mīm.) on the characteristics of auxiliaries, this 
 <details><summary>ललित-कृष्णः</summary>
 
 जैसे कि—पूर्वमीमांसा के शेष लक्षण में कहा भी गया है—"धारण क्रिया जब कहीं प्राप्त न हो तो धारणा में विधि की कल्पना करनी चाहिए",
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदुक्तं शेषलक्षणे **विधिस्तु धारणोऽपूर्वत्वात्** (पू.मी.सू.३.४.१५) इति;
 </details>
 </details>
 
@@ -6277,17 +6802,14 @@ In the section (of the Pūr. Mīm.) on the characteristics of auxiliaries, this 
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 so the text under discussion also must be taken as an injunction of the different stages of life (which are not formally enjoined elsewhere).
 </details>
 
-<details><summary>मूलम्</summary>
-
-तथाऽत्राप्यप्राप्तत्वाद्विधिरेवाश्रयणीयः ॥
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 Similarly, here also an injunction has certainly to be accepted, because it (i.e., the adoption of other stages of life) is not arrived at in any other way. (Note 1197)
 
@@ -6297,6 +6819,12 @@ Similarly, here also an injunction has certainly to be accepted, because it (i.e
 <details><summary>ललित-कृष्णः</summary>
 
 वैसे ही ऊर्ध्वरेतस आश्रमों का स्पष्ट उल्लेख न मिलने से अनुवाद से ही विधि की कल्पना करनी होगी।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाऽत्राप्यप्राप्तत्वाद्विधिरेवाश्रयणीयः ॥
 </details>
 </details>
 
@@ -6314,9 +6842,22 @@ Similarly, here also an injunction has certainly to be accepted, because it (i.e
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 'Having completed his studentship he is to become a householder,' &c.,
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+There is the following passage of the Jābālas: "After completing the life of the student, one should become a householder; from the house (i.e., the householder's life), one should become a forest-dweller (or vānaprastha), and then become an ascetic; or if otherwise, one should become an ascetic from the stage of the student itself, or from the house, or from the forest; on the very day on which one becomes free from attachment, on that very day one should become an ascetic" (Jābāla. Up. 4).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+"ब्रह्मचर्य समाप्त कर गृही होवे, गृही होकर वनी होवे, वनी होकर प्रव्रज्या ग्रहण करे, अथवा सामर्थ्य होने पर ब्रह्मचर्य से ही प्रव्रज्या ग्रहण करे, जहाँ भी वैराग्य का संचार हो वहीं से संन्यासी हो जावे" इस जाबालोपनिषद् में तो आश्रमों की विधि का स्पष्ट उल्लेख भी है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6327,16 +6868,6 @@ Similarly, here also an injunction has certainly to be accepted, because it (i.e
 <details><summary>श्रुत-प्रकाशिका</summary>
 
 इयम् अस्मिन् सूत्रे कृत्वा चिन्तेत्याह – **ब्रह्म-चर्यं समाप्ये**त्यादिना ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
-
-There is the following passage of the Jābālas: "After completing the life of the student, one should become a householder; from the house (i.e., the householder's life), one should become a forest-dweller (or vānaprastha), and then become an ascetic; or if otherwise, one should become an ascetic from the stage of the student itself, or from the house, or from the forest; on the very day on which one becomes free from attachment, on that very day one should become an ascetic" (Jābāla. Up. 4).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-"ब्रह्मचर्य समाप्त कर गृही होवे, गृही होकर वनी होवे, वनी होकर प्रव्रज्या ग्रहण करे, अथवा सामर्थ्य होने पर ब्रह्मचर्य से ही प्रव्रज्या ग्रहण करे, जहाँ भी वैराग्य का संचार हो वहीं से संन्यासी हो जावे" इस जाबालोपनिषद् में तो आश्रमों की विधि का स्पष्ट उल्लेख भी है।
 </details>
 </details>
 
@@ -6350,6 +6881,8 @@ There is the following passage of the Jābālas: "After completing the life of t
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 No account being taken of the text of the Jābālas,  
@@ -6358,12 +6891,7 @@ although primarily concerned with other topics,
 must at the same time be viewed as proving the validity of the several conditions of life.
 </details>
 
-<details><summary>मूलम्</summary>
-
-इति जाबालानामाश्रमविधिमसन्तमिव कृत्वा, एतेष्वन्यपरेष्वपि वाक्येष्वाश्रमप्राप्तिरवश्याश्रयणीया इत्युपपादितम् ।
-</details>
-
-<details><summary>Ranga-Varadau</summary>
+<details><summary>रङ्ग-वरदौ (En)</summary>
 
 In these sentences which relate primarily to other things, taking the injunction about the stages of life to be non-existent as it were, it is shown that the establishment of the stages of life has necessarily to be accepted.
 </details>
@@ -6371,6 +6899,12 @@ In these sentences which relate primarily to other things, taking the injunction
 <details><summary>ललित-कृष्णः</summary>
 
 अन्य वाक्यों में भी जहाँ आश्रमों का वर्णन मिलता है, उसमें भी आश्रमों की अवश्य आश्रयता का उपपादन ही समझना चाहिए।
+</details>
+</details>
+
+<details><summary>मूलम्</summary>
+
+इति जाबालानामाश्रमविधिमसन्तमिव कृत्वा, एतेष्वन्यपरेष्वपि वाक्येष्वाश्रमप्राप्तिरवश्याश्रयणीया इत्युपपादितम् ।
 </details>
 </details>
 
@@ -6384,9 +6918,24 @@ In these sentences which relate primarily to other things, taking the injunction
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 From this it follows that the text enjoining the performance of the Agnihotra up to the end of life, and similar texts, are not universally binding, but concern those only who do not retire from worldly life.--
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+In this manner, through enjoining other stages of life, the scriptural passage relating to debts, the scriptural passage relating to (the performance of works) as long as life lasts and the excluding passage have to be understood as dealing with one who is not free from attachment. (Note 1198)
+
+> **Note 1198:** The texts referred to respectively: "The Brāhmin, being born, is born with three debts—of sacrifice to the gods, of celibate study (of the Veda) to the ṛishis, and of children to the manes. He indeed gets free of debts when he has become a sacrificer, a celibate student (of the Veda) and the begetter of a son" (Taitt. Saṁ. VI. 3. 10. 5); "One should perform agnihotra as long as life lasts" (?); and "Indeed, he is the killer of the hero among the gods (i.e., Agni)—he who removes the (sacrificial) fire" (Taitt. Saṁ. I. 5. 2. 1).
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+इस प्रकार आश्रमों के सद्भाव के प्रमाणित हो जाने पर ऋण श्रुति, यावज्जीव श्रुति, अपवाद श्रुति आदि गृहस्थ विषयक ही हैं, ऐसा समझना चाहिए।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6414,18 +6963,6 @@ From this it follows that the text enjoining the performance of the Agnihotra up
 
 इत्य्-आदिका ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-In this manner, through enjoining other stages of life, the scriptural passage relating to debts, the scriptural passage relating to (the performance of works) as long as life lasts and the excluding passage have to be understood as dealing with one who is not free from attachment. (Note 1198)
-
-> **Note 1198:** The texts referred to respectively: "The Brāhmin, being born, is born with three debts—of sacrifice to the gods, of celibate study (of the Veda) to the ṛishis, and of children to the manes. He indeed gets free of debts when he has become a sacrificer, a celibate student (of the Veda) and the begetter of a son" (Taitt. Saṁ. VI. 3. 10. 5); "One should perform agnihotra as long as life lasts" (?); and "Indeed, he is the killer of the hero among the gods (i.e., Agni)—he who removes the (sacrificial) fire" (Taitt. Saṁ. I. 5. 2. 1).
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-इस प्रकार आश्रमों के सद्भाव के प्रमाणित हो जाने पर ऋण श्रुति, यावज्जीव श्रुति, अपवाद श्रुति आदि गृहस्थ विषयक ही हैं, ऐसा समझना चाहिए।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6437,9 +6974,22 @@ In this manner, through enjoining other stages of life, the scriptural passage r
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The final conclusion therefore is that as the knowledge of Brahman is enjoined on those who lead a life of austerity (which does not require the performance of sacrifices and the like), it is not subordinate to works, but is in itself beneficial to man.
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+And the other scriptural passages and Smṛiti passages, which prescribe those works for the knowers of the Brahman that have to be performed until departure from this life, deal with the dharmas pertaining to each particular stage of life.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+और जो श्रुति और स्मृति वाक्य ब्रह्मवेत्ताओं के संबंध में आमरणकाल तक कर्त्तव्यता का विधान करते हैं, वह उन आश्रमों के धर्म के अनुसार विधान करते हैं।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -6458,16 +7008,6 @@ The final conclusion therefore is that as the knowledge of Brahman is enjoined o
 आश्रम-विशेष-धर्मानुवृत्ति-पराः श्रुतयो ऽपि तत्-तद्-आश्रमाणां तत्-तद्-धर्मानुवृत्ति-पराः,  
 न त्व् आश्रमान्तर-धर्माणां ब्रह्म-विद्याङ्गत्व-विरोधिन्य इत्य् आह – **अन्याश् चे**ति ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-And the other scriptural passages and Smṛiti passages, which prescribe those works for the knowers of the Brahman that have to be performed until departure from this life, deal with the dharmas pertaining to each particular stage of life.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-और जो श्रुति और स्मृति वाक्य ब्रह्मवेत्ताओं के संबंध में आमरणकाल तक कर्त्तव्यता का विधान करते हैं, वह उन आश्रमों के धर्म के अनुसार विधान करते हैं।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6477,6 +7017,19 @@ And the other scriptural passages and Smṛiti passages, which prescribe those w
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+Thus, even in regard to celibates, there is the injunction relating to the vidyā of the Brahman; hence, it is established that out of vidyā, the object of human pursuit is accomplished.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+ऊर्ध्वरेतस आश्रमों में भी जो ब्रह्मविद्या का विधान किया गया है, उससे सिद्ध होता है कि—विद्या से पुरुषार्थ की प्राप्ति होती है।
+</details>
+</details>
 
 <details><summary>मूलम्</summary>
 
@@ -6495,16 +7048,6 @@ And the other scriptural passages and Smṛiti passages, which prescribe those w
 अधिकरणार्थम् उपसंहरति – **अत** इति ।  
 ऊर्ध्वरेतसां ब्रह्म-विद्या-विधानेन विद्याया गृहस्थाश्रम-धर्मं प्रत्य् अङ्गत्वाभावेन पृथक्-फल-साधनत्वाद् विद्यातः पुरुषार्थ-सिद्धिर् इत्य् अर्थः ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-Thus, even in regard to celibates, there is the injunction relating to the vidyā of the Brahman; hence, it is established that out of vidyā, the object of human pursuit is accomplished.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-ऊर्ध्वरेतस आश्रमों में भी जो ब्रह्मविद्या का विधान किया गया है, उससे सिद्ध होता है कि—विद्या से पुरुषार्थ की प्राप्ति होती है।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -6514,9 +7057,12 @@ Thus, even in regard to celibates, there is the injunction relating to the vidy�
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 --Here terminates the adhikaraṇa of 'benefit to man.'
+</details>
 </details>
 
 <details><summary>मूलम्</summary>

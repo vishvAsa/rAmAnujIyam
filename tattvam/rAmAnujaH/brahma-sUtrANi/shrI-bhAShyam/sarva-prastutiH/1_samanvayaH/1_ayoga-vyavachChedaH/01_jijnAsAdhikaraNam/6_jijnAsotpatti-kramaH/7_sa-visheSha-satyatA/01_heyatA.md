@@ -9,9 +9,22 @@ title = "०१ हेयता"
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 By men who are destitute of those particular qualities which cause individuals to be chosen by the Supreme Person revealed in the Upanishads; 
+</details>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+This opinion of persons who are devoid of those special qualities which make one worthy of the choice of the Highest Person who is taught in the Upaniṣhads-of those (persons) whose understanding is, in its entirety, tainted with the innate impression of beginninglessly ancient sins, and who are ignorant of the essential nature of words and sentences and their correct meanings, and (are ignorant) also of such sound logical processes as enable (us) to proceed rightly (in our reasonings), and as are (at the same time) based upon perception and all other (well known) criteria of truth,- (this opinion of such persons) is founded upon that kind of unsubstantial and variedly fallacious reasoning which is not applicable to any other similar case as an alternative; and it therefore deserves to be disregarded by all those who are conversant with that knowledge of truth, which is based upon perception and all other such criteria of truth as are supported by logic.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+महासिद्धान्त ( शांकरमत निरसन) उपनिषद प्रतिपाद्य परम पुरुष की प्राप्ति हेतु उनके गुण ही है' अनादि पाप वासना से दूषित' खोखली बुद्धि वाले लोग ही उन्हे निर्गुण मानकर शास्त्र वचनों की साररहित, कुतर्क पूर्ण काल्पनिक व्याख्या करते हैं; उन्हे शास्त्र के प्रकृत पद, वाक्य, वाक्यार्थ तात्पर्य, प्रत्यक्ष आदि प्रमाण और तज्जन्य ज्ञान के रूप और उनकी इतिकर्तव्यता आदि का यथार्थ ज्ञान नहीं रहता।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -95,16 +108,6 @@ By men who are destitute of those particular qualities which cause individuals t
 अनेनार्थात् स्व-पक्षे निवर्त्यं चोक्तं भवति;  
 कर्मण एव मोक्ष-प्रतिबन्धकत्वात् ।
 </details>
-
-<details><summary>Ranga-Varadau</summary>
-
-This opinion of persons who are devoid of those special qualities which make one worthy of the choice of the Highest Person who is taught in the Upaniṣhads-of those (persons) whose understanding is, in its entirety, tainted with the innate impression of beginninglessly ancient sins, and who are ignorant of the essential nature of words and sentences and their correct meanings, and (are ignorant) also of such sound logical processes as enable (us) to proceed rightly (in our reasonings), and as are (at the same time) based upon perception and all other (well known) criteria of truth,- (this opinion of such persons) is founded upon that kind of unsubstantial and variedly fallacious reasoning which is not applicable to any other similar case as an alternative; and it therefore deserves to be disregarded by all those who are conversant with that knowledge of truth, which is based upon perception and all other such criteria of truth as are supported by logic.
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-महासिद्धान्त ( शांकरमत निरसन) उपनिषद प्रतिपाद्य परम पुरुष की प्राप्ति हेतु उनके गुण ही है' अनादि पाप वासना से दूषित' खोखली बुद्धि वाले लोग ही उन्हे निर्गुण मानकर शास्त्र वचनों की साररहित, कुतर्क पूर्ण काल्पनिक व्याख्या करते हैं; उन्हे शास्त्र के प्रकृत पद, वाक्य, वाक्यार्थ तात्पर्य, प्रत्यक्ष आदि प्रमाण और तज्जन्य ज्ञान के रूप और उनकी इतिकर्तव्यता आदि का यथार्थ ज्ञान नहीं रहता।
-</details>
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
@@ -114,9 +117,12 @@ This opinion of persons who are devoid of those special qualities which make one
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 whose intellects are darkened by the impression of beginningless evil; 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -138,12 +144,15 @@ whose intellects are darkened by the impression of beginningless evil;
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 and who thus have no insight into  
 the nature of words and sentences,  
 into the real purport conveyed by them,  
 and into the procedure of sound argumentation, with all its methods depending on perception and the other instruments of right knowledge -  
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -191,10 +200,13 @@ and into the procedure of sound argumentation, with all its methods depending on
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 devised (by such),  
 this entire theory rests on a fictitious foundation of altogether hollow and vicious arguments, incapable of being stated in definite logical alternatives. 
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -229,9 +241,17 @@ this entire theory rests on a fictitious foundation of altogether hollow and vic
 
 <details><summary>सर्वाष् टीकाः</summary>
 
+<details><summary>अनुवादाः</summary>
+
 <details><summary>Thibaut</summary>
 
 The theory therefore must needs be rejected by all those who, through texts, perception and the other means of knowledge – assisted by sound reasoning – have an insight into the true nature of things.
+</details>
+
+<details><summary>ललित-कृष्णः</summary>
+
+जो लोग न्यायानुसार समस्त वाक्य और प्रत्यक्ष आदि प्रमाणों से लब्ध ज्ञान के यथार्थ मर्म को जानते है, उनकी दृष्टि मेंं उनका मत अनादरणीय है।
+</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -263,10 +283,5 @@ The theory therefore must needs be rejected by all those who, through texts, per
 सर्वम् उक्तम्; प्रबलतया ऽभिमत-प्रमाण-पुरस्कारो ह्युचितः ।  
 सिद्धान्तिना तु प्रत्यक्ष-विरोधे शास्त्र-प्राबल्यानभ्युपगमात् प्रत्यक्षादेर् निर्विशेष-विषयत्व-व्युदसन-पूर्वकं तदविरोधेन  
 वेदान्त-वाक्यानि स्व-रसतो व्याख्यास्यन्ते ।
-</details>
-
-<details><summary>ललित-कृष्णः</summary>
-
-जो लोग न्यायानुसार समस्त वाक्य और प्रत्यक्ष आदि प्रमाणों से लब्ध ज्ञान के यथार्थ मर्म को जानते है, उनकी दृष्टि मेंं उनका मत अनादरणीय है।
 </details>
 </details>
