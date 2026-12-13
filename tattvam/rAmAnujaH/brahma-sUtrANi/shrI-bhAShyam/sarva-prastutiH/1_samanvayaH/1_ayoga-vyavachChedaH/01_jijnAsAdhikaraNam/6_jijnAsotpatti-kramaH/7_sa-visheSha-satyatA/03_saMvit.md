@@ -1970,10 +1970,6 @@ But it is not an absolute rule that something of which we were conscious must be
 how then can the absence of remembrance prove the absence of previous consciousness?
 </details>
 
-<details><summary>ललित-कृष्णः</summary>
-
-( उत्तर ) निद्रा आदि अवस्थाओं में देह आदि से असबद्ध होने के कारण सारे संस्कार तिरोहित हो जाते हैं, उससे भी विस्मृति होती है इससे भी अनुभव का अभाव सिद्ध होता है। केवल स्मरणाभाव के नियम से ही अनुभव का अभाव ज्ञात होता हो, ऐसी बात नहीं है अपितु "मुझे इतनी देर कुछ भी ज्ञात नहीं रहा" ऐसे सोकर उठे हुए व्यक्ति के कथन से भी अनुभव का अभाव सिद्ध होता है।
-</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2000,7 +1996,7 @@ Unless, we reply, there be some cause of overpowering strength which quite oblit
 
 <details><summary>ललित-कृष्णः</summary>
 
-यह भी नहीं कह सकते कि - निद्रा आदि अवस्थाओं में अनुभव तो होता है, पर विषय निर्धारण के अभाव और अहंकार के विगम ( प्रतीति न होने ) से विस्मृति हो जाती है।
+( उत्तर ) निद्रा आदि अवस्थाओं में देह आदि से असबद्ध होने के कारण सारे संस्कार तिरोहित हो जाते हैं, उससे भी विस्मृति होती है इससे भी अनुभव का अभाव सिद्ध होता है।
 </details>
 </details>
 
@@ -2047,6 +2043,10 @@ Unless, we reply, there be some cause of overpowering strength which quite oblit
 <details><summary>Thibaut</summary>
 
 And, moreover, in the present case the absence of consciousness does not only follow from absence of remembrance; it is also proved by the thought presenting itself to the person risen from sleep, 'For so long a time I was not conscious of anything.'
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+केवल स्मरणाभाव के नियम से ही अनुभव का अभाव ज्ञात होता हो, ऐसी बात नहीं है अपितु "मुझे इतनी देर कुछ भी ज्ञात नहीं रहा" ऐसे सोकर उठे हुए व्यक्ति के कथन से भी अनुभव का अभाव सिद्ध होता है।
 </details>
 </details>
 
@@ -2097,7 +2097,7 @@ Further, it should not be stated that during sleep, (Note 47) conditions of into
 
 <details><summary>ललित-कृष्णः</summary>
 
-अन्य वस्तु की अनुभूति का अभाव और अन्य वस्तु का विनाश कभी अन्य अनुभूत पदार्थ के विस्मरण का हेतु नहीं हो सकता।
+यह भी नहीं कह सकते कि - निद्रा आदि अवस्थाओं में अनुभव तो होता है, पर विषय निर्धारण के अभाव और अहंकार के विगम ( प्रतीति न होने ) से विस्मृति हो जाती है। अन्य वस्तु की अनुभूति का अभाव और अन्य वस्तु का विनाश कभी अन्य अनुभूत पदार्थ के विस्मरण का हेतु नहीं हो सकता।
 </details>
 </details>
 

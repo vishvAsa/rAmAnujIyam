@@ -34,21 +34,21 @@ title = "१४ मुख्य-वृत्त्या कारणत्व�
 
 <details><summary>rAjagopAla</summary>
 
-In the same way, in the Supreme Self who has the individual self as His prakara or mode, it is only the Jiva, the attributive part, that is subject to the ills of samsara (apurushartha), the Prakarin (amsa) is the controller, spotless and full of all auspicious. qualities and His will is omnipotent.
+(If it is accepted that Iswara who has prakriti and Jiva as His modes is the cause of the world and that Iswara who has them as His attributes stands as the world), then it would follow that Iswara with chit and achit as His attributes is the cause and that He is, at the same time, the effect (namely the world) which has the former as the material cause. (The Sutra which declares) that the effect is none other than the cause could then become easily understood and all the Vedic texts would find reconciliation.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-Thus it is the supreme Lord, that exists in the causal state and again it is he, that exists in the state of the effect, as the world, of which the material cause is the supreme Lord himself.
+Thus it is the supreme Lord, that exists in the causal state and again it is he, that exists in the state of the effect, as the world, of which the material cause is the supreme Lord himself. In this manner the identity between cause and effect is to be comprehended and thus all utterances of the sacred scriptures are rendered free of contradiction.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-चुन्नाडु.
+255
 
-दीनिने श्रुतिवचन समुदायमिट्लु चॆप्पुचुन्नदि. 'समस्त वेद मुलुनु ए परमात्मयनु प्राप्यमुनु चॆप्पुचुन्नवो' 'अन्नि वेद मुलुनु ए परमात्मयनु अर्थमंदु एकमगुचुन्नवो' अनि. परमात्म ऒक्कडे बोधिंपदगिनवाडु कनुक, वेदवचनमुलन्नियु ऒक्क परमात्मने बोधिंचुचुन्न वनि यर्थमु. 'ऒक परमात्मये अन्निटियंदुनु अनेक विधमुलुगा प्रवेशिंचियुन्नाडु” 'तमतो पाटुगने कलसियुन्न परमात्मनु इंद्रियमुलु तॆलियजाल कुन्नवि' मुन्नगुनवि. देवशब्दमुनकु इंद्रियमुलनि यर्थमु. देवतलु-मनुष्युलु मुन्नगु देहमुललो अंतर्यामियै आत्मगा प्रवेशिंचियुन्न परमात्मनु, आ देहमुलने अंटिपॆट्टुकॊनियुन्न इंद्रियमुलु मनस्सुतोसह, एवियु परमात्मनु तॆलियजाल कुन्न वनि यर्थमु.
+कलिगिन परमात्मयंदु प्रकारमुगानमरिन प्रकृतिकिचॆंदिन अंश मंदु (भागमुन] विकारमुकलदु परमात्मांशमंदु विकारमु लेदु. इट्ले जीवुनिप्रकारमुगा कलिगियुन्न परमात्मयंदु जीवांश मुन [प्रकारांशमुन] सुखदुःखादि दोषमुलुन्नवि. परमात्मां. शमु [प्रकार्यंशमु] सर्वनियामकमु, ऎट्टि दोषमुलु लेनिदि, सम स्त कल्याणगुणमुलतो कूडिनदि, सत्यसंकल्पमुनै युन्नदि. ई विधमुग कारणावस्थतोकूडिनवाडु परमात्मयेननियु, अट्टि पर मात्मनु उपादान कारणमुगा कलिगियुन्न जगत्तु अनगा कार्यावस्थ कूड आ परमात्मयेननियु, ई कारणमुग, कार्यमु जगत्तुगा नुन्न ब्रह्ममु] कारणमु [मूलमैन ब्रह्ममु] ई रॆंडुनु अभिन्नमुलु (ऒक्कटे] अनियु ई विधमुग श्रुतिवचनमुलकु वेटिकि विरोधमु लेदनियु पर्यवसिंचुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -77,14 +77,28 @@ Thus it is the supreme Lord, that exists in the causal state and again it is he,
 
 </details>
 
+<details><summary>rAjagopAla</summary>
+
+Thus, Brahman in the causal state has prakriti and purusha as His body and they are then in such a subtle (sukshma) conditon that they cannot be distinguished by names and forms.
+
+</details>
+
+<details><summary>rAghavAchAr</summary>
+
+Brahman is in the causal state, when its body consists of the individual selves and physical nature, in their subtle condition not distinguishable by differentiations of name and form. The passage of the world to this phase of existence is what is termed ‘dissolution’.
+
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मू॥ तथाचपौराणिकानिवचांसि। 'नताःस्म सर्ववचसांप्रतिष्ठा
+त देवं नामरूपविभागानर्ल सूक्ष्म दशापन्न -- प्रकृतिपुरुषशरीरं ब्रह्म कारणावस्थम् | जगतः तदा. पत्ति रेवस्त्रलयः॥नामरूपविभागविभक्त स्थूलचि चिद्वस्तु. शरीरंब्रह्मकार्यावस्थम्| ब्रह्मणः तथाविध स्थूलभाव- एवसृष्टि : इत्युच्यते। यथोक्तं भगवता पराशरं...... "प्रधानपुंसोरजयोः कारणं कार्यभूतयोः॥
 
-यत्प्रशाश्वती'-वाच्येहि वचसःप्रतिष्ठा। कार्याणांकार- णं पूर्वं वचसांवाच्यमुत्तमम्'; 'वेदैश्चसर्वैर- हमेव वेद्यः' इत्यादीनि- सर्वाणिहि-वचां...सशरीरात्म विशिष्टमस्त र्यामिणमेव आचक्षते 'तिसोदेवता अनेनजी वेन आत्मना अनुष्त्रविश्य नामरूपेव्याकरवाणि इतिहिश्रुतिः|
-अनुवादमु:- इट्ले पुराणवचनमुलुकूड - 'सर्वनाक्कुलकु ए परमात्मयंदु शाश्वतमगु प्रतिष्ठकलदो [स्थानमुकलदो अट्टि परमात्मकु नमस्करिंतुमु.'—अर्थमंदे शब्दमुनकु स्थानमुंडुनु. 'कार्यमुलन्निटिकि मुंदुंडु कारणमु, शब्दमुलु कुत्कृष्टमैन यर्थमु” ‘वेदमुलन्निंटिचे नेने तॆलियदगियुन्नानु'- मुन्नगु वचनमुलन्नियु शरीरमुतो कूडिन जीवात्मयंदु अंतर्यामिग
+अनुवादमु:- ईविधमुग प्रकृतिकूड परमात्मकु शरीरमु कनुक, 'प्रकृति' अनु शब्दमुकूड प्रकृतिनि प्रकारमुगा कलिगि, दानि यंदु आत्मगानुन्न परमात्मने बोधिंचुचुन्नदि. पुरुषशब्दमुकूड, पुरुषुडु [जीवुडु] प्रकारमुगा कलिगि पुरुषुनिलोनुन्न परमात्मने बोधि०चुचुन्नदि. कनुक वीटि परिणाममुवलन नेर्पडिन वस्तुवुलकु कूड परमात्मये ‘आत्म' इदिये 'व्यक्तमु, अव्यक्तमु, पुरुषुडु, कालमु अंतयु विष्णुवे.' 'ओ महर्षी! आ परमात्मये सुखदुःख विकारमुल कल्गिंचुवाडुनु, स्वयमुग पॊंदुवाडुनु अयि उन्नाडु.' (वि. पु. 1-2-18/30] अनि चॆप्पुचुन्नाडु. (पराशरुडु ]. कनुक 'प्रकृतिनि' प्रकारमुगा [तननुंडि विडदीयरानि यंशमुगा ]
 वेदार्थ संग्रहमु
-259
+
+कनुक ई विधमुग नाममु पेरु ] रूपमु मुन्नगु विभागमु नकु योग्यमुकानि सूक्ष्मदशतो कूडिन प्रकृतिनि पुरुषुनि शरीरमुगा जेसिकॊन्न ब्रह्ममु कारणावस्थतो कूडिनदि. जगत्तु अट्लु सूक्ष्मदशनु पॊंदुटे ‘प्रळय' मनबडुनु. नाम रूप विभागमुचे वेरु वेरुग स्थूलमुगनुन्न जीव-जडात्मकवस्तु जातमु शरीरमुगा कलिगिन पर ब्रह्ममु कार्यावस्थतो कूडियुन्नदि. परब्रह्ममुन किट्टि स्थूलस्थिति येर्पडुटये 'सृष्टि'यनि चॆप्पबडुचुन्नदि. इदिये भगवानुडगु पराशरुनिचे निट्लु चॆप्पबडिनदि. 'पुट्टुवुलेनि प्रकृति पुरुषुलु कार्यमै नप्पुडु परमात्म कारणमु' अनि.
+
+मू॥ तथाचपौराणिकानिवचांसि। 'नताःस्म सर्ववचसांप्रतिष्ठा
 </details>
 
 <details><summary>मूलम्</summary>
@@ -116,19 +130,14 @@ So there is no difference between cause and effect,[^234_319] and consequently n
 
 <details><summary>rAjagopAla</summary>
 
-(If it is accepted that Iswara who has prakriti and Jiva as His modes is the cause of the world and that Iswara who has them as His attributes stands as the world), then it would follow that Iswara with chit and achit as His attributes is the cause and that He is, at the same time, the effect (namely the world) which has the former as the material cause.
+Brahman is also in the state of the effect (karya) with chit and achit in their gross (sthula) condition as His body, when they have become distinguished by names and forms (i. e. after creation or srishti).
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-In this manner the identity between cause and effect is to be comprehended and thus all utterances of the sacred scriptures are rendered free of contradiction.
+Brahman, having as its body, the individual selves and nature, in their gross manifested condition distinguished by differentiations of names and forms is in the state of the effect.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-नुन्न परमात्मने बोधिंचुचुन्नवि. 'पृथिवि-जलमु-तेजस्सु अनु मूडु देवतलनु ई जीवात्मद्वारमुन प्रवेशिंचि नामरूपमुल विस्तरिंपजेतुनु' अनिकदा श्रुतिवचनमु (छांदोग्योपनिषद्वचनमु. ] मू॥ तथॊचमान वंपचः_ 'पशानीतारं सर्वेषामणीयांस मणीयसाम्। रुक्माभं स्वप्नधीगम्यं विद्यात्तुपुरुषं- परम्' अंतःस्त्रविश्यअंतर्यामितया सर्वेषां वरा- सीतारं नियंतारम्, अणीयांसः आत्मानः कृत्सन्य अचेतनस्य व्यापकतया सूक्ष्मभूताः॥ तेषामपिन्याप- कत्वात् तेथ्योऒपि सूक्ष्मतर इत्यर्थ॥ रुक्माळः\=आदि- त्यवर्णः। स्वप्नधीगम्यः \= स्वप्नकल्पबुद्धि प्राप्य || विशद तमप्रत्यक्षतापन्नानु ध्यानैकलध्य इत्यर्थं 'एनमेके वदन्त्यग्निं, मरुतो न्ये प्रजापतिम् | इंद्रमेके. परेप्र्राणम्, अपरे ब्रह्म शाश्वतम्॥' इति। एके\= वेदाः इत्यर्थः। उक्त रीत्या परस्यैवब्रह्मणः सर्वस्यप्रशासि. तृत्वेन सर्वास्त रात्मतया प्रविश्य अःस्थितत्वाल् अग्न्यादयो_पिशद्धाः शाश्वतब्रह्मशब्दवत्, तस्यैव- वाचका भवन्ति इत्यर्थ॥ तथाच स्मृत्यन्त रम् 'येय जनि पितॄन् देवान् ब्राह्मणान् सहुताशनान्। सर्व- भूतान रात्तानं विष्णुमेवयजन्ति ते॥ इति। पितृ देव ब्राह्मण-हुताशनादि शब्दाः तन्मुखेन तदन रात्मभू तस्य विष्णोरेव वाचकाः इत्युक्तं भवति|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -153,14 +162,14 @@ In this manner the identity between cause and effect is to be comprehended and t
 
 <details><summary>rAjagopAla</summary>
 
-(The Sutra which declares) that the effect is none other than the cause could then become easily understood and all the Vedic texts would find reconciliation.
+The attainment of this gross condition by Brahman is called the creation of the world.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>rAghavAchAr</summary>
 
-अनुवादमु:- इट्ले मनुवचनमुकूड 'समस्त प्रपंचमुनु नियमिंचुनाडुनु, अणुवुलकंटॆ सूक्ष्ममैनवाडुनु, बंगारुरंगु गल देहकांति कलवाडुनु, स्वप्नमुतो समानमैन बुद्धिचे पॊंद दगिनवाडुनु, अयिन परमपुरुषुनि यॆरुगवलयुनु.' (मनु. 12 122) लोन प्रवेशिंचि अंतर्यामिगा नुंडि समस्त चेतनाचेतनकोटिनि
-260
+The assumption of this manifestation and grossness of aspect is described as ‘creation’.
+
 </details>
 
 <details><summary>मूलम्</summary>
@@ -217,27 +226,21 @@ In this manner the identity between cause and effect is to be comprehended and t
 <details><summary>Van Buitenen</summary>
 
 Thus Brahman has the mode of being of cause when his body is constituted by prakṛti and purusa in their subtle phase[^234_320] (i.e the phase in which they are not yet subject to division by name-and-form: in this phase the Universe is in the state of resorption), and Brahman has the mode of being of effect when his body is constituted by the sum-total of spiritual and non-spiritual enti- ties in their gross phase (ie. in which composite prakṛti and purușa are divided by name-and-form into isolated entities: this passage of Brahman into his gross phase is the creation of the Universe).
-[^234_320]: 320. Note that prakṛti and purusa are especially used to denote matter and spirit at the pre-manifest stage as undifferentiated "principles". This undifferentiated subtlety does not, on the one hand, reduce matter to a primordial chaos, nor on the other hand affect the fundamental individuality of the atmans mutually: they preserve their in- dividuality as monads (anu-) while in 'gross creation' they are not so much individualized as particularized, or empiricized, by the bodies with which they are identified.
+[^234_320]: 320. Note that prakṛti and purusa are especially used to denote matter and spirit at the pre-manifest stage as undifferentiated "principles". This undifferentiated subtlety does not, on the one hand, reduce matter to a primordial chaos, nor on the other hand affect the fundamental individuality of the atmans mutually: they preserve their in- dividuality as monads (anu-) while in 'gross creation' they are not so much individualized as particularized, or empiricized, by the bodies with which they are identified. So the venerable Parāśara declares: He is the cause of the unborn prakṛti and purusa which are effects. [^234_321]
+[^234_321]: 321. VP. 1, 9, 37.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-Thus, Brahman in the causal state has prakriti and purusha as His body and they are then in such a subtle (sukshma) conditon that they cannot be distinguished by names and forms. Brahman is also in the state of the effect (karya) with chit and achit in their gross (sthula) condition as His body, when they have become distinguished by names and forms (i. e. after creation or srishti). The attainment of this gross condition by Brahman is called the creation of the world.
+So Bhagavan Parasara says:- * "Matter (pradhana or prakriti) and purusha (individual self) are both beginningless. They are the cause of the effect which consists of pradhana and purusha".
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-Brahman is in the causal state, when its body consists of the individual selves and physical nature, in their subtle condition not distinguishable by differentiations of name and form. The passage of the world to this phase of existence is what is termed ‘dissolution’. Brahman, having as its body, the individual selves and nature, in their gross manifested condition distinguished by differentiations of names and forms is in the state of the effect.
+So says Bhagavan Parashara: ‘He is the cause of the effects, the unoriginated pradhana and Purusha (Vi. Pu. 1:9:37),.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-देहकांति कलवाडु.
-\=
-नियमिंचुवाडुनु, समस्त मगु जडवस्तुवुनंदु प्रवेशिंचि व्यापिंचि युंडुटचे सूक्ष्ममुलैन ए यात्मतत्त्वमुलु कलवो वाटिलो कूड प्रवेशिंचि व्यापिंचुवाडगुटचे वाटिकंटॆ गूड मिक्किलि सूक्ष्म स्वरू पमु कलवाडुनु अनि यर्थमु. रुक्माभः \= सूर्युनिवंटि स्वर्णमय स्वप्नधीगम्यः \= स्वप्नमुतो समानमैन बुद्धिचे पॊंददगिनवाडु. स्वच्छमैन प्रत्यक्षमुगा नेर्पडिन ध्यान मुचे मात्रमे पॊंददगिनवाडनि यर्थमु. 'ई परमात्मनु कॊन्नि (वचनमुलु) अग्नियनुचुन्नवि. मरिकॊन्नि वायुवु, कॊन्नि चतु र्मुखब्रह्म, मरिकॊन्नि इंद्रुडु, मरिकॊन्नि प्राणमु, इतरमुलु शाश्वतब्रह्ममु अनि पेर्कॊनुचुन्नवि.' (मनु. 12-123) ‘कॊन्नि' (एके) अनगा वेदमुलु. ई चॆप्पबडिन विधमुगा, परब्रह्ममे अंतट प्रशासकुनिगा, अंतर्यामिगा प्रवेशिंचि उन्नदिकनुक, 'अग्नि' मुन्नगु शब्दमुलुकूड - 'शाश्वतब्रह्म' शब्दमुवलॆने परब्रह्ममुने बोधिंचुचुन्न वनि यर्थमु. इट्ले वेरॊक स्मृतिकूड कलदु. 'ऎव्वरु पितृदेवतल नाराधिंतुरो, ऎव्वरु ब्राह्मणुलनु, अग्नुलतोपाटुग नाराधिंतुरो वारु, सर्वभूतमुल यंदंतरात्मगानुन्न विष्णुवुने आराधिंचुचुन्नारु' अनि. पितृशब्दमु-देव-ब्राह्मण-हुताशन शब्द
 </details>
 
 <details><summary>मूलम्</summary>
@@ -325,23 +328,6 @@ Brahman is in the causal state, when its body consists of the individual selves 
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-So Bhagavan Parasara says:- * "Matter (pradhana or prakriti) and purusha (individual self) are both beginningless.
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-The assumption of this manifestation and grossness of aspect is described as ‘creation’.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मुलुनु आयायि शब्दमुलचे बोधिंपबडु सामान्यार्थमुलतोपाटु वाटियंदु अंतर्यामिगानुन्न परमात्मयगु श्रीमन्नारायणुने बोधिंचुनवियनि चॆप्पबडिनट्ल गुचुन्नदि.
-</details>
-
 <details><summary>मूलम्</summary>
 
 तस्माद् ईश्वरप्रकारभूतसर्वावस्थप्रकृतिपुरुषवाचिनः शब्दास् तत्प्रकारविशिष्टतयावस्थिते परमात्मनि मुख्यतया वर्तन्ते जीवात्मवाचिदेवमनुष्यशब्दवत् । 
@@ -373,28 +359,14 @@ The assumption of this manifestation and grossness of aspect is described as ‘
 
 </details>
 
-<details><summary>Van Buitenen</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-So the venerable Parāśara declares: He is the cause of the unborn prakṛti and purusa which are effects. [^234_321]
-[^234_321]: 321. VP. 1, 9, 37.
+! यथादेव मनुष्यादिशब्दाः देवमनुष्यादिप्रकृतिपरिणा- मविशेषाणां जीनात्मस्त्रकारतयैव पदार्थत्वात्, प्रका-
+256
+वेदार्थ संग्रहः
 
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-They are the cause of the effect which consists of pradhana and purusha".
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-So says Bhagavan Parashara: ‘He is the cause of the effects, the unoriginated pradhana and Purusha (Vi. Pu. 1:9:37),.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-विवरणमु:- इंतवरकु समस्त चिदचिदात्मक प्रपंचमुनु शरीरमुग, प्रकारमुग (विडदीयरानि यंशमुग) कल्गिनवाडु 'प्र्रकारि' श्रीमन्नारायणुडेननि श्रुति, स्मृति पुराण वचनमुलु प्रति पादिंचुचुन्नवि कनुक- अन्नि शब्दमुलचेतनु आ परमात्मये बोधिंप बडुचुन्नाडनि स्पष्टपरुपबडिनदि. 25, 96, 97 पुटललोनि मूलमु, विवरणमु, ई विषयमुनु विशदपरचुचुन्नदि.
+अनुवादमु.:_ कावुन, परमात्मकु 'प्रकारमु'गा नमरि युंडि अनेकावस्थलतो कूडियुन्न प्रकृति-पुरुषुडु [जीवुडु] अनु नी रॆंडिंटिनि बोधिंचु शब्दमुलु, वीटिनि प्रकारमुलुगा कलिगियुन्न परमात्मनु बोधिंचुटलो सहजमुगने मुख्यमुगने प्रवर्तिंचु चुन्नवि. जीवात्मनु बोधिंचु देवत, मनुष्युडु इत्यादि शब्दमु लॆट्लो इवियुनट्ले. ऎट्लनगा- देवत मनुष्युडु मुन्नगु देहमुलु प्रकृतियॊक्क परिणाममुलु कनुक, जीवुनकु प्रकारमु लै युन्नवि. कनुक देवमनुष्यादि शब्दमुलुकूड ई देहमुलनु प्रकारमुलुगा कलिगियुन्न जीवात्मने बोधिंचुचुन्नवि. कनुक, समस्तमैन चिद चिदात्मक पदार्थमु परमात्मकु शरीरमुगा नुंडि आयनकु 'प्रका रमु'. [विडदीयरानि यंशमु. ] कावुन अट्टि पदार्थमुलनु बोधिंचु
+न शब्दमुलन्नियु परमात्मने मुख्यमुगा बोधिंचुचुन्नवि. [ई विषयमुन पुटलु 15, 96, 97 चूडवलयुनु. ]
 </details>
 
 <details><summary>मूलम्</summary>
@@ -443,6 +415,8 @@ Therefore, terms denotative of primordial nature and individual selves, in all t
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+रिणि जीवात्मनि मुख्यतयावर्तंते। तस्मात् सर्वस्यचिदं चिद्वस्तुनः परमात्मशरीरतया तत्प्रकारत्वात् पर- मात्मनि मुख्यतयावर्तंते सर्वे तद्वाचकाः शब्दाः॥
 
 वेदार्थ संग्रहमु
 </details>

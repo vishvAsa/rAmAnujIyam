@@ -29,22 +29,6 @@ title = "१५ अविद्या-निवृत्तिर् अवि�
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-[श्रीगीत 15-16]
-
-81
-"कालं स पचते तत्प्रनकालस्त त पै प्रभुः| एते पै निरयास्तातः स्थानस्य परमात्मनः॥
-वेदार्थ संग्रहमु
-195
-
-अव्यक्तादिविशेषान्तं परिणामर्थि संयुतम् | क्रीडा हरेरिदं सर्वं क्षर इत्यवधार्यताम् || "
-
-[भार, मोक्षधर्म. 25-9]
-
-"कृष्ण एवहिलोकाना मुत्पत्ति रपिचाप्ययः॥ कृष्णस्यहिकृते भूतमिदं विश्वं चराचरम् || " इति |
-</details>
-
 <details><summary>मूलम्</summary>
 
 अपि च केन वाविद्यानिवृत्तिः सा कीदृशीति विवेचनीयम् ।  
@@ -108,13 +92,12 @@ This has to be examined. The knowledge of unity (that all is Brahman) and (that 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-[भा. सभा. 38–23)
-
-कृष्णस्य हिकृते इति। कृष्णस्य शेषभूतमित्यर्थः|
-
-अनुवादमु:- भगवानुडगु कृष्णद्वैपायनुडु .—महाभारत मुन निट्लु चॆप्पिनाडु.
-
-'अजुडुनु (पुट्टुक लेनिवाडुनु, विकारास्पदमैन अचेतनमगु जडप्रपंचमुकंटॆनु, दानियंदुन्न चेतनुडुगु जीवुनिकंटॆनु भिन्नु डुनु); अनादियु (आदि कलिगिन मुक्तुलैन जीवुलकंटॆ भिन्नु डुनु) सर्वलोकमुलकु महेश्वरुडुनु अयिन नन्नु, ऎव्वडु मोहमुलेनिवाडै तॆलिसिकॊनुनो, वाडु सर्वपापमुलनुंडि विमुक्तु डगुनु' *(*श्रीगीत-10-3)
+अनुवादमु:- मरियु, 'अविद्य' तॊलगुट देनिचेतनो चॆप्पवलसि युन्नदि. मरियु, आयविद्यानिवृत्ति ' [अविद्य तॊलगुट अनुनदि] ऎट्टिदि?
+दि? अनि विवेचिंपदगियुन्नदि. “जीवब्रह्मैक्यज्ञानमुवलनने अविद्य तॊलगिपोवुनु. आयविद्य' तॊलगुट अविद्यानिवृत्ति 'अनिर्वच नीयमु कंटॆ विरुद्दमैन स्वरूपमुकलदि" अनियंदुरा? अट्लन्नचो —[अनिर्वचनीयमनगा इट्टिदनि निर्वचिंचि चॆप्पुटकु वीलुकानिदि.- अनिर्वचनीयमुकंटॆ विरुद्धमैनदि 'निर्वचनीयमु' [अनगा इट्टिदनि विवरिंपदगिनदि] अगुनु. आ 'निर्वचनीयमगु' 'अविद्यानिवृत्ति '
+-
+'
+208
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -150,30 +133,10 @@ This has to be examined. The knowledge of unity (that all is Brahman) and (that 
 इससे अतिरिक्त रूप तो है ही नहीं । 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-If you hold that this cessation of avidya (nivritti) is something other than Brahman, there would be two entities that are real viz. Brahman and cessation of avidya.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 The ‘definable’ must be either existent or nonexistent or both. There is no fourth alternative.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-'क्षरुडुनु-अक्षरुडुनु अनि इद्दरु पुरुषुलु लोकमुन प्रसिद्धुलु. चतुर्मुखब्रह्ममॊदलु स्तंबमु (दुब्बु) वरकुगल नशिंचु स्वभा वमुगल जडप्रकृतितोकूडिन सर्वभूतमुलुनु क्षरशब्दमुचे चॆप्प अक्षरुडनगा जडमैन प्रकृतितो संबंधमु लेवि विकाररहि
-बडुनु.
-
-तुडगु मु क्त जीवुडु.'
-
-'ई क्षराक्षर पुरुषुलकंटॆ (बद्ध-मु क्त जीवुलकंटॆ) भिन्नुडुनु, सर्वोत्तमुडुनु अयिन ए पुरुषुडु कलडो आतडे परमात्मयनि चॆप्पबडुचुन्नाडु. ई पुरुषोत्त मुडगु परमात्मये लोकत्रय मुनु (जडप्रकृति--बद्ध जीवुलु, मुक्तजीवुलु अनु मूडिटिनि) अंत
-196
-वेदार्थ संग्रहः
-
-र्यामिगा प्रवेशिंचि, भरिंचुचु, नाशसंबंधमॆंत मात्रमु लेनि वाडुनु, सर्वनियामकुडुनु अयि उन्नाडु'. (श्रीगीत 15-17)
 </details>
 
 <details><summary>मूलम्</summary>
@@ -218,17 +181,13 @@ The ‘definable’ must be either existent or nonexistent or both. There is no 
 
 <details><summary>rAjagopAla</summary>
 
-This would be, against the doctrine of unity and would be possible.
+If you hold that this cessation of avidya (nivritti) is something other than Brahman, there would be two entities that are real viz. Brahman and cessation of avidya. This would be, against the doctrine of unity and would be possible.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-(इंतवरकु चित्-अचित् अनु रॆंडिटिकंटॆनु वेरैन परमात्म- वाटिलो प्रवेशिंचियुंडि भरिंचुचु, स्वामियैयुन्नाडनि चॆप्पबडि नदि.)
-
-‘आ भगवानुडु कालमुनु परिणमिंपजेयुचुन्नाडु. कानि आ कालमु आयनकु अधीनमैयुंडि आयननु स्पृशिंपजालदु. नायना! ईलोकमुलन्नियु परमात्मयॊक्क परमपदस्थानमुनु बट्टि (पोल्चि) चूचिनप्पुडु दुःखभाजनमुलगु नरकमुले यगु चुन्नवि.' (नित्यमगु सुखमुतोकूडि, कालपरिणाममुलकु लॊंगनिदि- परमपदमु लेदा श्रीवैकुंठमनि भावमु) (महाभारतमु-मोक्ष धर्ममु--25-9)
-
-‘अव्यक्तमु मॊदलु (मूलप्रकृति मॊदलु) सृष्टिलोनि प्रति विशेषवस्तुवु वरकुनुगल 'समस्तमु' परिणाममु चॆंदुट, वृद्धि चॆंदुट अनु विकारमुलकुलोनै उन्नदि. इदियंतयु श्रीमन्नारा यणुनि क्रीडापरिकरमु (आटवस्तुवु), क्षरमु (नाशनशीलमु) अनि तॆलियदगियुन्नदि. (मोक्षधर्ममु 25–10)
+[अविद्यतालगुट अनुनदि] सत् [उन्नदि]; लेदा 'असत् [लेनिदि)]; लेदा 'सत्-अनत्' (उन्नदि लेनिदि] अनु रॆंडुरूपमुलु कलदि; काप लसियुंडुनु. सत्. असत्-सदसत्] अनु नीमूडिटिकंटॆ वेरॊक पक्षमुलेदुकदा? ब्रह्ममुकंटॆ वेरुग ई 'अविद्यानिवृत्ति' अनुदानि नंगीकरिंचिनचो [इदियु अविद्यारूपमेकनुक] मरल अविद्य तॊल गकपोवलसिवच्चुनुकदा!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -281,14 +240,14 @@ If this ‘definable’ termination of nescience is admitted to be other than Br
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-'भगवानुडगु कृष्णुडे समस्त लोकमुल पुट्टुककु, लयमुनकु कारणमु. कृष्णुनिकॊरके ई समस्त चराचर प्रपंचमु एर्पडिनदि.' (भार. सभा, 38-23)
-
-इक्कड “कृष्णस्यकृते” ‘कृष्णुनिकॊरकु' अनियनुटचे कृष्णुनकु (परमात्मकु) 'शेषमु' (आयनकु परतंत्रमै आयनके अतिशय मुनु तॆच्चुनदि) अनियर्थमु.
-
 मू॥ भगवता पराशरेणा प्युक्तम् -
 वेदार्थ संग्रहमु
 
-"शुद्धे महाविभूत्याख्ये पठेब्रह्मणि शब्द्यते मैत्रेयः भगवच्छब्दः सर्वकारण कारणे॥ ज्ञानशक्ति बलैश्वर्य वीर्यतेजांस्यशेषतः॥ भगवच्छब्दवाच्यानि विना हेयैर्गुणादिखि |
+मू॥ अपिच केनवा अविद्यानिवृत्तिः? साच कीदृशीः इति विवेच. नीयम्, "ऐक्यज्ञानं निवर्तकं, निवृत्तिश्च अनिर्वचनीय प्रत्यनीकाकारा" - इतिचेत्, अनिर्वचनीय प्रत्यनीकं निर्वचनीयम्, तच्च सद्वाः असद्वाः द्विरूपं वा? कोट्यंतरं नविद्यते। ब्रह्मव्यतिरेकेण एतदभ्युपगमे. पुनरप्यविद्या ननिवृत्तास्मात्: ब्रह्मैव चेन्नि वृत्ति. तत् प्र्रागप्यविशिष्टमिति वेदान्तज्ञानात् पूर्वमेव निवृत्ति ः स्यात् | ऐक्यज्ञानं निवर्तकं. तदभावात् संसार इति भवद्दर्शनं विहन्यते।
+
+अविद्यानिवृत्ति रूपमु.
+[अनगा ब्रह्ममे
+"इट्लुकादु — ब्रह्ममे ब्रह्ममुकंटे अविद्यानिवृत्ति यनुनदि वेरुगलेदु. अविद्यानिवृत्ति " अनियंदुरा? अट्लन्नचो - ब्रह्ममु पूर्वमु न्न देकदा! अट्टियॆड ब्रह्ममु-जीवात्म ऒक्कटेननु ज्ञानमुकलुगु टकुपूर्वमे [ब्रह्ममुन्नदिकनुक अविद्यानिवृत्ति यु उन्नट्ले कनुक] अविद्य एल तॊलगिपोलेदु: अट्लैनचो 'ब्रह्मत्मैकत्वविज्ञानमु अविद्यनु पोगॊट्टुननियु, अदिलेनंदुवलन ऐक्यज्ञानमु लेनंदु वलन) संसार मेर्पडिनदि' अनु मीसिद्धान्तमु पाडै पोवुनुकदा!
 </details>
 
 <details><summary>मूलम्</summary>
@@ -334,16 +293,6 @@ If, on the other hand, you hold that the cessation of avidya is itself Brahman, 
 
 If Brahman itself is this elimination of nescience, the former being eternally real, this elimination must also be held to have existed eternally.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-एवमेष महाशज्जो मैत्रेयभगवानिति। परसुब्रह्मभूतस्य वासुदेवस्य नान्यगः॥ तत्र पूज्य पदार्णोक्ति परिभाषा समन्वितःः शब्दाऒयं नोपचारेण त्वन
-ह्युपचारतः॥
-
-एवं प्रकारममलं नित्यंव्यापकमक्षयं समस्त हेयरहितं विष्ण्वाख्यं परमंपदम्||
-
-कलामुहूर्तादिमयश्चकालो
 </details>
 
 <details><summary>मूलम्</summary>
@@ -410,12 +359,7 @@ Thus the elimination of nescience remains an accomplished fact prior to the rise
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-नयद्विभूतेः परिणाम हेतुः|
-
-क्रीडतो बालक स्येव चेष्टां तस्य निरामयः इत्यादि।
-197
-
-अनुवादमु:- भगवानुडगु पराशरुनिचेगूड निट्लुचॆप्पबडिनदि. 'ओ मैत्रेयुडा सर्वकारणमुलकु कारणमैनवाडुनु, विशुद्दमगु ‘महाविभूति’यनि पिलुवदगिन परब्रह्मस्वरूपुडगु श्रीमन्नाराय णुनियंदे 'भगवान् 'अनुशब्दमु व्यवहरिंपबडुचुन्नदि.'
+मू॥ किंच निवर्तक ज्ञानस्यापि अविद्यारूपत्वात्, तन्निवर्त-
 </details>
 
 <details><summary>मूलम्</summary>
@@ -487,15 +431,16 @@ And again, the knowledge effecting the elimination of nescience is also, on your
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-'ज्ञानमु, शक्ति, बलयु, ऐश्वर्यमु, वीर्यमु, तेजस्सु, अनु-ई यारुगुणमुलुनु- निंद्यमुलगु गुणमुलनु विडचि भगव च्छब्दमुचे पेर्कॊनदगियुन्नवि. '
+नं "केनेति वक्त व्यम्: "निवर कज्ञानं- स्वेतर समस्त भेदं निवर्त्य, क्षणिकत्वा देव स्वयमेव विनश्यतिः दावानल- विषनाशन विषान रवत्" इतिचेत्, न निवर्तक- ज्ञानस्य ब्रह्मव्यतिरिक्त त्वेन, तत् स्वरूप - तदुत्पत्ति - विनाशा- नां मिथ्यारूपत्वात्, तद्विनाशरूपा -- अविद्यातिष्ठत्ये- वेति, तद्विनाशदर्शनस्य निवर्तकं वक्तव्यमेव। दावा - ग्न्यादीनामपि पूर्वावस्थाविरोधि परिणामपरंपरा अवर्ण नियैव।
 
-‘ईविधमुग, ओ मैत्रेयुडाः भगवानुडनु नी महाशब्दमु परब्रह्मस्वरूपुडगु 'वासुदेवु' नियंदुतप्प वेरॊकनियंदु प्रव र्तिंचुनदि कादु' (वेरॊकरिनि बोधिंचुनदिकादनि यभिप्रायमु)
-198
-वेदार्थ संग्रहः
+रूपमे' कनुक, ई आविद्य तॊलगुट देनिचेतनो: चॆप्पवलयुनु. “निनत्त कज्ञानमु" (अविद्यनु पोगॊट्टु ब्रह्मात्मैकत्वज्ञानमु) तन कंटॆ, वेरुगनुन्न समस्त भेदमुनु पोगॊट्टि, तानु क्षणिकमु कनुक (क्षणकालमु मात्रमे उंडुनदि कनुक) स्वयमुगने नशिंचु चुन्नदि. 'ऎट्लन, दावाग्नि (अडविनिप्पु); विषदोषमुनु निवारिंचु टकु मंदुगा पुच्चुकुन्न वेरॊक विषमु; तम पनिनि मुगिंचिन तरु वात ऎट्लुग तमंत तामु नशिंचिनवो, अज्ञ अविद्यनु निवर्तिंप जेयु ज्ञानमुकूड अविद्यनु पोगॊट्टि तानुनु नशिंचुनु” अनि यंदुरा? इदि सरिकादु. निवर्त कज्ञानमु ब्रह्ममुकंटे वेरैनदि
+- कनुक निवर्त कज्ञानमुयॊक्क स्वरूपमु, अदि पुट्टुट, नशिंचुट अनुनविकूड मिथ्ययेकदा! अट्टियॆड - अविद्यानाशनरूपमगु अविद्य मिगिलियेयुंडुनु. कनुक अविद्यानाशनरूपमगु अविद्यनु दर्शिं चुटनु निवारिंचुनदेदो चॆप्पवलसियुंडुनु.
+73
+</details>
 
-'वासुदेवुनियंदुमात्रमे.. 'पूजिंपदगिनवाडु' अनुव्युत्पत्ति (निर्वचनमु)कल भगवच्छब्दमु मुख्यमुग प्रयोगिंपबडुचुन्नदि. इतरत्र (पेरुव्यक्तुलयंदु) औपचारिकमुग (कॊन्नि धर्ममुल नारोपिंचुटद्वारा) भगवच्छब्दमु व्यवहरिंपबडुचुन्नदि.' [भग वच्छब्दमुयॊक्क निर्वचनमुनु, 31, 32व पेजीललो चूडुडु ]
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-‘इट्टि निर्मलमुनु, नित्यमुनु कालपरिच्छेदमु लेनिदियुनु ] अंतट व्यापिंचियुन्नदियुनु, नाशरहितमुनु, समस्त हेय गुणमुलु [निंदिंपदगु गुणमुलु] लेनिदियु अगुनदि विष्णुवनि पिलुवबडु परम पदमु.”
+विवरणमु:- पूर्व संदर्भमु, प्रस्तुत संदर्भमु, ई रॆंडिटिचेतनु पूर्वमु सूचिंपबडिन सप्त विधमुलगु अनुसवत्तुललो (दोषमुललो) निवर्तकानुपपत्ति, निवृत्त्यनुपपत्ति अनु रॆंडु दोष मुलु चूपबडिनवि. अविद्यनु तॊलगिंचुनदेदो कुदरदनुट 'निवर्त कानुपपत्ति'. अविद्य तॊलगुट अनुनदि कुदरदनि निरूपिंचुट 'निवृ त्त्यनुपसत्ति':
 </details>
 
 <details><summary>मूलम्</summary>
@@ -554,7 +499,7 @@ And again, the knowledge effecting the elimination of nescience is also, on your
 
 <details><summary>rAjagopAla</summary>
 
-He might state in reply, "This knowledge which causes the cessation of avidya removes all differences other than itself and then perishes of itself, since all knowledge is momentary. As illustrative examples, the Advaitins might cite the forestfire and the poison which destroys the effects of poison". But this cannot be (a proper reply). Since this knowledge which causes cessation of avidya is other than Brahman, its being, origin and destruction are illusory (according to Advaitio doctrine). If its destruction is illusory, the avidya which causes the cessation of the previous avidya still stands and a remedy for this illusion of destruction which is the same as an existing avidya will have to be thought of. In the case In the case of the 11 [[86]] forest-fire and the like, their destruction must necessarily mean a succession of new states different from those that respectively precede them. Note:-Advaitins hold that Brahman is itself knowledge (salyam, inanam, anantam). But this knowledge, which is Brahman, could not be maintained as capable of remɔving avidya. For since Brahman always exists, the cessation of avidya would be eternal and there could be no avidya at all and consequently no appearance of the world. So they have to state that the knowledge obtained from the sources of knowledge like Vedanta could alone lead to the cessation of avidya. But since this knowledge is other than Brahman, it is illusory and caused by avidya. The knowledge which is Brahman, Advaitins say, is of a different kind from the knowledge obtained by perception, inference, verbal testimouy and the like. Note:-The forest-fire and the poison which destroys poison :- Advaitins illustrate the point thus ; The forest-fire consumes every inflammable thing in the forest and when there is nothing more to burn, perishes of itself. So also this knowledge of unity removes all illusory appearances and then perishes of itself.
+He might state in reply, "This knowledge which causes the cessation of avidya removes all differences other than itself and then perishes of itself, since all knowledge is momentary. As illustrative examples, the Advaitins might cite the forestfire and the poison which destroys the effects of poison". But this cannot be (a proper reply). Since this knowledge which causes cessation of avidya is other than Brahman, its being, origin and destruction are illusory (according to Advaitio doctrine). If its destruction is illusory, the avidya which causes the cessation of the previous avidya still stands and a remedy for this illusion of destruction which is the same as an existing avidya will have to be thought of. In the case In the case of the 11 [[86]] forest-fire and the like, their destruction must necessarily mean a succession of new states different from those that respectively precede them. Note:-Advaitins hold that Brahman is itself knowledge (salyam, inanam, anantam). But this knowledge, which is Brahman, could not be maintained as capable of remɔving avidya. For since Brahman always exists, the cessation of avidya would be eternal and there could be no avidya at all and consequently no appearance of the world. So they have to state that the knowledge obtained from the sources of knowledge like Vedanta could alone lead to the cessation of avidya. But since this knowledge is other than Brahman, it is illusory and caused by avidya. The knowledge which is Brahman, Advaitins say, is of a different kind from the knowledge obtained by perception, inference, verbal testimouy and the like. Note:-The forest-fire and the poison which destroys poison :- Advaitins illustrate the point thus ; The forest-fire consumes every inflammable thing in the forest and when there is nothing more to burn, perishes of itself. So also this knowledge of unity removes all illusory appearances and then perishes of itself. The poison administered by the physician to counteract the effects of poison in the body destroys the poison and then ceases of itself and does not affect the body, 1.
 
 </details>
 
@@ -566,11 +511,23 @@ He might state in reply, "This knowledge which causes the cessation of avidya re
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-‘कळ-मुहूर्तमु-मुन्नगु स्वरूपमुलु कल कालमु, ए भगवानुनि महाविभूतिकि परिणाममुनु कलिगिंपलेदो, अट्टि परिणाम शीलमगु [मार्पुचॆंदुनट्टि स्वभावमुकल] कालमु आडुकॊनु बालु नकुवलॆ आ भगवानुनकॊक चेष्टानूत्रमेननि यॆरुगुमु.' [विष्णु.पु. ] मू॥ मनुनाऒपि—"प्रशासितारं सर्वेषामणीयांस मणीय- साम्" इत्याद्युक्त म् याज्ञवल्क्येनापि "क्षेत्रज्ञ स्ये- श्वरज्ञाना द्विशुद्धिः परमामता" इत्यादि। आपस्तंबे नाऒपि — "पूःप्र्राणिनस्वर्वगुहाशयस्य। " इतिः सर्वे प्र्राणिनः, गुहाशयस्य परमात्मनः पूः\=ःपुरं\= शरीर
+अनुवादमु:- मरियु, अविद्यनु तॊलगिंचुनट्टि 'निवर्तक ज्ञानमु', (ब्रह्ममु- आत्म ऒक्कटेननु ऐक्यज्ञानमु) कूड 'अविद्या
+पेदार्थ संगृहमु
+209
+</details>
 
-मित्यर्थः॥ प्र्राणिन इति जीवात्मकभूतसंघाताः॥
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- मनुवुचेगूड-
+अविद्यनु निवर्तिंपजेयुनदेदि? अदि ब्रह्ममुकंटॆ भिन्नमाः
+
+14
+210
+वेदार्थ संग्रहः
+
+अभिन्न माः भिन्नमन्नचो सदूपमा? असद्रूपमाः सदसदुभया त्मकमा! 'अविद्यानिवृत्ति' अनुनदि ज्ञानरूपमै ब्रह्ममुकंटॆ वेरै नदनि यन्नचो इदिकूड अविद्यये यगुनु कनुक दीनि 'निवृत्ति ' ऎट्टिदि? इत्यादि शंकलनु उत्थापनमॊनर्चुटद्वारा पैनि पेर्कॊनिन रॆंडु दोषमुलु अनगा अविद्यानिवर्तकमु कुदरदु, अविद्यानिवृत्ति
+
+Rad
+मू॥ अपिच चिन्मात्र ब्रहव्यतिरिक्त कृत्स्ननि षेधविषयज्ञानस्य कोयं ज्ञाता?
 </details>
 
 <details><summary>मूलम्</summary>
@@ -613,12 +570,6 @@ A forest fire etc too have of necessity a series of successive developments that
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-The poison administered by the physician to counteract the effects of poison in the body destroys the poison and then ceases of itself and does not affect the body, 1.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 In the case of forest-fire etc., what disappears continues to exist in states other than the previous one and this continuance in and through a chain of states obtains necessarily.
@@ -627,15 +578,12 @@ In the case of forest-fire etc., what disappears continues to exist in states ot
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-'समस्तमैन जीव-जडात्मक प्रपंचमुनकुनु, नियामकुडैन वाडुनु, अणुवुलकंटॆगूड अणुवैनवाडुनु, अयिन परमात्मनु,... इत्यादिग चॆप्पबडिनदि.
+इक दावाग्नि मुन्नगु स्थलमुलंदुकूड मुंदुगल अवस्थ कंटॆ विरुद्धमैन वेरॊक यवस्थ कलुगुचुन्नदि कनुक, इट्टि परिणाम सुलयॊक्क परंपर (वरुस) तॊलगिंप वीलुकानिदेकदा!
+</details>
 
-याज्ञवल्क्युनिचे —'ई जीवुनकु परमात्मयॊक्क ज्ञानमुचेतने सर्वोत्कृष्टमगु परिशुद्दि एर्पडुचुन्नदि' अनि चॆप्पबडिनदि.
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-14
-वेदार्थ संग्रहमु
-199
-
-आप स्तंबुनिचे कूड _ 'आपरमात्मकु ई जीवविशिष्टमगु भूत समुदायमुलु पुरमु.'
+कुदरदु अनुनवि निरूपिंपबडिनवि.
 </details>
 
 <details><summary>मूलम्</summary>

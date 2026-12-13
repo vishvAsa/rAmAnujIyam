@@ -37,8 +37,9 @@ title = "०१ \"सद् एव सोम्य\" - कारण-वाक्
 
 <details><summary>Van Buitenen</summary>
 
-§ 11. -But, it may be objected, at the very beginning this śruti as- serts, by stating that knowledge of all can be had through knowledge of one,[^189_65] that only the cause has reality.
-[^189_65]: 65. ie... adeśam.. yena.. avijñātam vijñātam ChUp. 6, 1, 3.
+§ 11. -But, it may be objected, at the very beginning this śruti as- serts, by stating that knowledge of all can be had through knowledge of one,[^189_65] that only the cause has reality. By adducing the instance of the clay[^189_66] it shows that the One, being the cause, is real whereas all transformations have no reality.
+[^189_65]:65. ie... adeśam.. yena.. avijñātam vijñātam ChUp. 6, 1, 3.
+[^189_66]:66. ie. yāthā somyaikena mrtpindena etc. ChUp. 6, 1, 5.
 
 </details>
 
@@ -69,21 +70,50 @@ This is the Advaitic interpretation of the text and is brought in to justify the
 
 <details><summary>rAghavAchAr</summary>
 
-The following defence may be put forward by the purva-paksin: In the section under consideration, in the commencement itself, the sole reality of the cause is propounded through the declaration of that one knowledge from which all knowledge is said to follow.
+The following defence may be put forward by the purva-paksin: In the section under consideration, in the commencement itself, the sole reality of the cause is propounded through the declaration of that one knowledge from which all knowledge is said to follow. It is further shown that the cause alone is real and that all its modifications are unreal, through the illustrations of clay and its products.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-:: सद्विद्याप्रकरणतात्पर्यमु ::
-
-उत
-मू॥ अयमर्थ॥ श्वेतकेतुं प्रत्याह- "सज्ञोसि,
-तमा देशमपाक्ष्यः?" इति; "परि पूर्ण इवलक्ष्य ने, ताना-
-80
+मू॥ अथस्यात् - "उपक्रमे ऒपि एक विज्ञानेन सर्वविज्ञानमुलेन कारणस्यैव सत्यतां प्रतिज्ञाय तस्यकारण भूतस्यैव सत्यतां—विकारभूतस्यच असत्यतांमृद्दृष्टानेन दर्श- यित्वा, सत्यभूतस्यैव ब्रह्मणः "नदेवस्यो म्येदमग्र आसीत्, एरमेवाद्वितीयम्" इति सजातीयविजातीय-
+74
 वेदार्थ संग्रहः
 
-चार्यान् प्रति तमप्या देशं वृष्टवानसि " इति. आदिश्यते अनेनेत्या देशः. आदेशः प्रशासनम्. "एतस्यवा अक्षरस्यप्रशासने गार्गि: सूर्याचंद्रमसौ विधृता तिष्ठतः" इत्यादिखिः ऐकार्थ्यात्, तथाच-मानवं वचः-- "प्रसासितारं सर्वेषा मित्यादि. अल्ट्रापि 'एकमेव' इति जगदुपादानतां प्रतिपाद्य, अद्वितीयपदेश अधि- ष्ठात्रन्त रनिवारणात्, अस्यैव अधिष्टातृत्वमपि प्रति पाद्यते. अतः तंत्य्रशासितारं जगदुपादानभूतम्-- अपिपृष्टवानसि? "येन श्रुतेन मतेन विज्ञालेन अश्रु तम्, अमतम्, अविज्ञातं, श्रुतं. मतं, विज्ञातं भवति" इत्युक्तं स्यात्. निखिलजगदुदयविभवविलयादि.- कारणभूतं-सर्वज्ञ त्व-सत्यकामत्व-सत्यसंकल्पत्वा द्यपरिमितो दारगुणसागरं-किं ब्रह्मत्वयाश्रुतम्? इतिहार्दभावः.
+निखिल भेदनिरसनेन निर्विशेषतैव प्रतिपादिता. एतच्चोधकानि प्रकरणांतर वाक्यान्यपि "सत्यंज्ञानमनन्तं ब्रह्म" "निषळं" "निष्क्रियं" "निर्गुणं" "निरंजनं" "विज्ञानम्' "आनंदम्"—इत्यादीनि सर्वविशेषस्त्रत्यनीकै काकारतां बोधयन्ति. नच एकाकारबोधने ऒपि पदानां पर्यायता, एकत्वेऒपिवस्तुनः सर्वप्रत्यनीकाकारत्वोपस्थापनेन सर्व- पदानामर्थवत्वात्" इति.
+
+अनुवादमु:- इँकनिट्लन्नचो (ऎट्लन) “आरंभमुन ऒकटि तॆलिसिनचो अन्नियु तॆलियुननिचॆप्पुटचे, कारणमॊक्कटे सत्यमनि प्रतिज्ञ चेसिमृत्ति कादृष्टान्तमुखमुन _कारणमैनवस्तुवे सत्यमु, दानिवलन कल्गिन विकारमगु वस्तुजातमंतयु असत्यमु, अनि प्रद र्शिंचि; (कारणरूपमुग) सत्यमैनब्रह्ममुनके 'सदेवसोम्य' इत्यादिवचनमुलचे सजातीयमुलु, विजातीयमुलुनैन समस्त भेद मुलनु निराकरिंचुटद्वारा_निर्विशेषत्वमु ( ऎट्टिविशेषमुलुलेनि दनुट) प्रतिपादिंवबडिनदि.
+
+:: सद्विद्याप्रकरणतात्पर्यमु ::
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+आरुणिश्वेत कितुसंवादरूपमगु 'सद्विद्या'प्रकरणमुनकु भगवत्पाद शंकरुलुनु, भगवद्रामानुजुलुनु स्वाभिमतमुलगु समन्वय मुल प्रतिपादिंचिरि. ई प्रकरणमु निर्विशेषब्रह्मवादमुनु, ब्रह्म मात्र सत्यत्व-जगन्मिथ्यात्वमुलनु प्रतिपादिंचुनदनि भगवत्पाद शंकरमतमु. सगुणमगु ब्रह्ममुनकुनु आ ब्रह्ममु कारण मुगाकलिगि एर्पडिन प्रपंचमुनकुनु रॆंडिटिकिनि सत्यत्वमुने बोधिंचुनदि ई प्रकरणमनि भगवद्रामानुजमतमु,
+
+शंकरभगवत्पादुलु आरंभणाधिकरणमुलोनि “तदनन्यत्वमा रंभणशब्दादिभ्यः" अनु सूत्रभाष्यमुन (शां. भा. 2-1-14) औपनि षदमैन मृद्दृष्टानमुनु ई क्रिंदि विधमुगा समन्वयिंचियु न्नारु. "यथा सोम्यैकेनमृत्पिंडेन सर्वं मृण्मयं विज्ञातं स्यात्, वाचारंभणं, विकारो, नामधेयं मृत्ति केत्येवसत्यम्'- इति. एतदुक्तंभपति. एकेन मृत्पिंडेन परमार्थतो मृदात्मना विज्ञातेन, सर्वं मृण्मयं घटशरावोदंचनादिकं मृदात्मकत्वा ऒविशेषात् विज्ञातं भवेत्, यतोवाचारंभणं, विकारो, नामधेयं - वाचै व. केवलमस्ती ति आरभ्यते, विकारोघटः, शरावः, उदंचनं चेति. नवस्तुवृत्तैन विकारोनामकश्चिदस्ति. नामधेयमात्रं ह्येतदनृ तं, मृत्ति केत्येव सत्यमिति एषब्रह्मणोदृष्टान्त आम्ना तः। तत्र श्रुतादिवाचारंभणशब्दात् दार्जांतिके ब्रह्मव्यतिरेकेण कार्यजातस्य अभाव इति गम्यते." (ब्र. शां. भा. 2-1-14)
+ऒपि
+
+ई ग्रंथतात्पर्यमिदि. “यधासोम्यैकेन मृत्पिंडेन इत्याद्युपनिषद्वचनमुचे नीयभिप्रायमु चॆप्पबडुचुन्नदि. ऒक्क मृत्पिंडमु (मट्टिमुद्द) वास्तवमुग तॆलियबडिनंतमात्रमुनने, मृद्विकारमु लैन (मट्टितोचेयबडिन) घटमु (कुंड), शरावमु (चट्टि), उदंचमु (मूकुडु) मुन्नगु वस्तुजातमु मृद्रूपमे कनुक, (मृत्तु कंटॆ वेरुकादु कनुक) तॆलियबडुनु. ऎंदुवलननगा
+
+76
+वेदार्थ संग्रहः
+
+घटाशरावादिवस्तुजातमंतयु वाक्कुचेमात्रमे केवलमुन्नदनि आ रंभिंपबडुचुन्नदि. (व्यवहरिंपबडुचुन्नदि). कनुक 'नाचारंभ ण'मे. (वाग्व्यवहारमात्रसिद्धमे). मरियुनिदिविकारमु. वास्त वमुनकु विकारमनगा नेमियुलेदु. इदियंतयु नामधेयमु
+
+मात्रमे. कनुक असत्यमे. मृत्तिकयनुनदि (कारणद्रव्यमु) मात्रमे सत्यमु अनि यिदि ब्रह्ममुनकु दृष्णानमुग (उदाहर णमुग) चॆप्पबडिनदि. (अनगा असत्यमैन यी घट्टाशरावाधिविकार जातमुनकु मूलमैन मृत्तिकमात्रमे सत्यमैनट्लु--ब्रह्मविकार मैन ई समस्त जगत्तुनकु, कारणमैन ब्रह्ममॊक्कटे सत्यमु, विकारमैन जगत्तु मिथ्य (असत्यमु). कनुकने 'वाचारंभणं' अनु दृष्टांतमुन (उदाहरणमुन) गल पदमुचेतने (इदि वाग्व्यव हारमुमात्रमे. सत्यमुकादु, अनि) ब्रह्ममुकंटॆ वेरुग कन्पट्टु चुन्न समस्त प्रपंचमु ब्रह्मविकारमुकनुक असत्यमेननि दारान्ति
+
+(दृष्टान्तमुचे) निरूपिंपदलचिन प्रस्तुतविषयमु. जगत्प्रह्ममुल विषयमु बार्दान्तिकमु——मृत्शरावादि विषयमु दृष्टानमनि
+
+यॆरुगवलयुनु.
+
+ई पूर्वो क्त समन्वयमुनुबट्टि ब्रह्ममात्रसत्यत्वमु - जग न्मिथ्यात्वमु भगवत्पाद सम्मतमनि स्पष्टमगुचुन्नदि. भगवद्रामानुजुलु - 'कारणस्यैवसत्यतां प्रतिज्ञाय — कारणभूत स्यैवसत्यतां विकारभूतस्य च असत्यतां मृद्धृष्णानेन दर्श यित्वा' अनु माटलचे निर्देशिंचिनारु.
+
+कारणरूपमुग सत्यमैन आ परब्रह्ममुनके छांदोग्य वचन मुचे निर्विशेषत्वमु (ऎट्टि विशेषमुलु लेकपोवुट) सिद्धिंचुचुन्न दनि शांकरमतमु. 'सदेवसोम्येदमग्र आसीत् - एकमेवाद्वितीयम्'
+वेदार्थ संग्रहमु
+*77*
+
+अनु वचनमुनुबट्टि ब्रह्ममुनकु निर्विशेषत्वमु सिद्धिंचुचुन्नदनि तात्पर्यमु. छांदोग्यभाष्यमुन भगवत्पादुलु- 'सदेव सदित्य सितामात्य्रं वस्तु, सूक्ष्मं निर्विशेषं सर्वगतम्, एकं निरंजनं निरनयवं विज्ञानं यदवगम्यते.... इदं जगन्ना मरूपक्रियाव- द्विकृतं यत् तत् सदेवासीत्...., अगे \= जगतःप्रा गुत्पत्तेः,.... .... सद्व्यतिरेकेण-सतः सहकारिकारणं वस्त्वंतरं पापं प्रतिषि- ध्यते अद्वितीयमिति' (बृ. भा. 6-21) इत्यादिग 'सत्' शब्दमु चे अस्तित्वमात्रमैन सूक्ष्मवस्तुवु, ऎट्टि विशेषमुलु लेनिदि (निर्विशेषं), ऒक्कटे, ऎट्टि अवयवमुलु लेनिदि, विज्ञानस्वरूपमगु ब्रह्ममु बोधिंपबडुचुन्नदनियु, दीनिकंटॆ वेरुग सहकारि कारणमु लेदनु टकु अद्वितीयशब्दमु वेयबडिनदनियु, ई नामरूपविकारमुतो कूडिन जगत्तु, सृष्टिकि पूर्वमु ऎट्टि विकारमुलु लेकये सद्रूपमुग नुन्नदनियु, 'पेर्कॊनिनारु. दीनिनिबट्टि ब्रह्ममु निर्विशेषमेननि वारियभिप्रायमु स्पष्टमगुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -121,13 +151,6 @@ The following defence may be put forward by the purva-paksin: In the section und
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-By adducing the instance of the clay[^189_66] it shows that the One, being the cause, is real whereas all transformations have no reality.
-[^189_66]: 66. ie. yāthā somyaikena mrtpindena etc. ChUp. 6, 1, 5.
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
 Other texts in different contexts which clarify this passage teach Brahman's being without any difference, particularity or attribute. They are:- 
@@ -144,19 +167,20 @@ and the like.
 
 </details>
 
-<details><summary>rAghavAchAr</summary>
-
-It is further shown that the cause alone is real and that all its modifications are unreal, through the illustrations of clay and its products.
-
-</details>
-
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-\=
-अनुवादमु:- इदि दीनियर्थमु. कुमारुडगु श्वेतकेतुवु नुद्देशिंचि तंड्रि यिट्लनॆनु. 'स्तब्धिऒसि उततमादेशमपाक्ष्यः?' ‘परिपूर्णुनिवलॆ कन्पट्टुचुन्नावु. आ यादेशमुनुगुरिंचि याचार्युल प्रश्निंचितिवा? अनि. आदिश्यते अनेन - वीनिचेत आदेशिंपबडुचुन्नदि कनुक, आदेशः — प्रशासनम् अनगा प्रशासनमुनु (प्रशासकत्वमु कलवानिनि गुरिंचि) अनि यर्थमु. 'वीतस्यवा अक्षरस्य प्रशासने गार्गि: सूर्याचंद्रमसौ विधृता तिष्ठतः' 'ओ गार्गि: अक्षरमगु नी पर ब्रह्ममुयॊक्क शासनमुनंदे सूर्यचंद्रुलिरुवुरुनु नियमिंप बडुचुन्नारु' अनुवाक्यमुतो एकार्थत्वमुन्नदि कावुन आवाक्यमु चे बोधिंपबडिन यर्थमुने बोधिंचुचुन्नदि कावुन) 'आदेश' शब्दमु नकु प्रशासनुडु अनगा शासिंचुवाडु अनिये अर्थमु. कनुकने मनु वचनमु — ‘प्रशासितारं सर्वेषाम्' 'अन्निटिकिनि शासकुडु (नियाम
+इट्टि (निर्विशेषमगु परब्रह्ममुनु शोधिंचुनट्टिवगु इतर प्रकरणमुलंदुगल वाक्यमुलुकूड समस्त विशेषमुलकु विरुद्ध मैन आकारमुकलिगिनदे परब्रह्ममनि बोधिंचुचुन्नवि. आ वाक्य मुलु—“निष्कलं’ 'निष्क्रियं' 'निर्गुणं' 'निरंजनम्' 'विज्ञानम्' 'आनंदम्' मुन्नगुनवि. ऎट्टिविशेषमुलुलेनि ऒकेविधमगुनाकारमु गल वस्तुवुनु बोधिंचिनंतमात्रमुन पदमुलकु पर्यायत्वमु लेदु. ई पदमुलचे बोधिंपबडिन वस्तुवु ऒक्कटे अयिनप्पटिकिनि, सर्वविधविशेषमुलकु विरुद्धमैन आकारमुलने प्रतिपादिंचुचुन्नवि कनुक, पदमुलन्निटिकिनि अर्थवत्त्वमुन्नदिकदा!" अनि.
+</details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
+विवरणमु:- ई वाक्यमुलु भगवत्पादुल 'निर्गुण ब्रह्मवाद मु'नु पूर्वपक्षमुग प्रतिपादिंचुचुन्नवि. छांदोग्योपनिषत्तुलोनि
 वेदार्थ संग्रहमु
+75
+
+कमुनकूड निरूपिंपबडिनदि" अनि. दार्जान्तिकमनगा उदाहरणमुचे
+
+ई यभिप्रायमुने ई निर्गुणवादमुने इतर प्रकरणमु ललोगल शब्दमुलुकूड बोधिंचुचुन्न वनि वारियभिप्रायमु. 'सत्यं ज्ञानमनन्तं ब्रह्म' (सत्यस्वरूपमु, ज्ञानस्वरूपमु, अपरि च्छिन्न स्वरूपमुनै नदि ब्रह्ममु); निष्कलम् (ऎट्टि अंशमुलु लेनिदि); निर्गुणम् (ऎट्टि गुणमुलु लेनिदि); निष्क्रियं (ऎट्टि क्रियलु लेनिदि); 'निरंजनम्' (ऎट्टि आरोपितधर्ममुलु लेनिदि); विज्ञानम् (ज्ञानमु मात्रमे स्वरूपमुगा कलदि); आनंदम् (निरतिशय सुखमे स्वरूपमुगा कलदि) मुन्नगु श्रुतिवचनमुलन्नियु, आ परब्रह्ममु-सर्व विशेषमुलकु प्रत्यनीकमगु (विरुद्धमैन) अनगा ऎट्टि विशेषमुलुलेनि आकारमु (स्वरूपमु) कलदनि बोधिंचुचुन्नवि. अनगा नी श्रुतुलन्नियु, निर्गुणब्रह्म प्रतिपादकमुलेननि भगव त्पादमतमु मरि, ई शब्दमुलन्नियु ऎट्टि विशेषमुलु लेनि ऒक्क
 </details>
 
 <details><summary>मूलम्</summary>
@@ -210,12 +234,12 @@ It is then asserted of that Brahman, the real, that it is undifferentiated, as i
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-कुडु) अयिनवानिनि' अनि कलदु.
-81
+78
+वेदार्थ संग्रहः
 
-प्रस्तुतमुन 'एकमेवाद्वितीयम्' अनु चोट कूड 'एकमेव' (ऒक्कटे) अनुमाटलचे परमात्म - निखिलप्रपंचमुनकु उपादान कारणमु (मूलकारणमु) अनि प्रतिपादिंचि, 'अद्वितीयम्' अनु पदमुचे ई प्रपंचमुनकु परमात्मकंटॆ वेरॊक अधिष्ठानमु (आधा रमु–प्रेरकमु) लेदनि निवारिंचुचु, ई परमात्मये अधिष्ठानमनि प्रतिपादिंपबडिनदि. कनुक, अट्टि जगत् प्रशासकुडु (नियामकुडु) जगत्तुकु उपादानकारणमु अयिन परमात्मनु गुरिंचि प्रश्निंचिति वा? ‘येन-पतेन, मतेन, विज्ञातेन - अश्रुतम्, अमतम्, अवि ज्ञातं—व्रतं मतं विज्ञातं भवति' 'ए निखिल जगदुपादानमैन परमात्म विनबडि, मननमु चेयबडि तॆलियबडिनप्पुडु, (इक्कड *‘*विज्ञातं' अनुपदमुनकु 'निदिध्यासनम’नि यर्थमु. अट्ले इतरत्र) 'आ परमात्मये अधिष्ठानमुगागलिगि नियमिंपबडु ई अखिलजगत्तु
+ब्रह्ममुने बोधिंचुनन्नचो, घटमु- कलशमु मुन्नगु शब्दमुलकु वलॆ पर्यायपदत्व मेर्पडि सहप्रयोगमु (कलिपि प्रयोगिंचुट) कुदरकपोवलसिवच्चुनुकदा अन्नचो अट्लुकादु - ई पदमुलु ऒके अर्थ मुनु बोधिंचिननु_आयायि विशेषमुलकंटॆ विलक्षणमैन ब्रह्ममुने बोधिंचुचुन्नवि कनुक दोषमुलेदु. अनगा 'सत्यशब्दमु' असत्य प्र्रत्यनीकमैन ब्रह्ममुनु, अट्ले ज्ञानशब्दमु-अज्ञान प्रत्यनीकमगु ब्रह्ममुनु इट्ले इतर शब्दमुलुकूड तत्तत् प्रत्यनीकाकारमगु ब्रह्म मुनु बोधिंचुचुन्नवि. प्रत्यनीकमनगा विरुद्धमनि यर्थमु. ई विधमुग नी पदमुलकु पर्यायत्वमु लेदनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -285,8 +309,8 @@ It is then asserted of that Brahman, the real, that it is undifferentiated, as i
 
 <details><summary>Van Buitenen</summary>
 
-§ 12. -My reply to this is: No! If everything is false, then it cannot be reasonably held that all can be known when the One is known, for the simple reason that there is no "all" to know. [^190_73] Or else it would follow that truth and falsity are identical.
-[^190_73]: 73. The assertion (pratijña, term from BrS. 1, 4, 23) that there is someone or some- thing (for R. the personal adeśa-) yena (sc. vijñatena) avijñātam vijnātam presupposes the reality of that which is vijñātam, i.e. the effected Universe (by analogy of the example yathaikena mṛtpindena sarvam mṛnmayam vijñātam syāt). This very text poses the satkāryavāda (cf. 6, 2, 2 katham asataḥ saj jayeta) so that here the identity is urged of the first cause and the effected Universe. If the advaitin holds that the Universe is 'false (mithya) as against brahman 'true' (satyam) there are two alternatives 1. there is no assertion at all but mere tautology: if the one is known the one is known; 2. if that is not accepted this means that the false is equated, with the true. On the other hand, the assertion that we can know all by knowing the One is only tenable in case that "all" has reality of its own by having the One for its soul.
+§ 12. -My reply to this is: No! If everything is false, then it cannot be reasonably held that all can be known when the One is known, for the simple reason that there is no "all" to know. [^190_73]
+[^190_73]:73. The assertion (pratijña, term from BrS. 1, 4, 23) that there is someone or some- thing (for R. the personal adeśa-) yena (sc. vijñatena) avijñātam vijnātam presupposes the reality of that which is vijñātam, i.e. the effected Universe (by analogy of the example yathaikena mṛtpindena sarvam mṛnmayam vijñātam syāt). This very text poses the satkāryavāda (cf. 6, 2, 2 katham asataḥ saj jayeta) so that here the identity is urged of the first cause and the effected Universe. If the advaitin holds that the Universe is 'false (mithya) as against brahman 'true' (satyam) there are two alternatives 1. there is no assertion at all but mere tautology: if the one is known the one is known; 2. if that is not accepted this means that the false is equated, with the true. On the other hand, the assertion that we can know all by knowing the One is only tenable in case that "all" has reality of its own by having the One for its soul.
 
 </details>
 
@@ -297,13 +321,20 @@ This is not a proper answer. According to this view (Advaita), since everything 
 
 <details><summary>rAghavAchAr</summary>
 
-We reply that this interpretation is inadmissible. The knowledge of the one cannot lead to the knowledge of all, on this interpretation, as all the entities to be known, being unreal, simply do not exist or the identity of the real and the unreal will follow by implication. On the contrary, if all the entities are real only by virtue of being included in the one (or being embodiments of the one) the knowledge of the ‘one’ will lead to the knowledge of all.
+We reply that this interpretation is inadmissible. The knowledge of the one cannot lead to the knowledge of all, on this interpretation, as all the entities to be known, being unreal, simply do not exist or the identity of the real and the unreal will follow by implication.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-श्रुतमु, मतमु, विज्ञातमु अगुचुन्नदो' अनिचॆप्पबडिनट्लै नदि.
+-
+मू॥ नैतदेवम्, एकविज्ञानेन सर्व विज्ञानप्रतिज्ञानं सर्वस्य मिथ्यात्वे – सर्वस्यज्ञातव्यस्याभावात् न सेत्स्यति. सत्य मिथ्यात्वयो रेकतास्त्रसक्तिर्वाः अपिच एकविज्ञानेन सर्व विज्ञानप्रतिज्ञा सर्वस्यतदात्मकत्वेनैव सत्यत्वे सिद्ध्यति.
+अनुवादमु:- इदि यिट्लुकादु. ऒकटि तॆलियबडुटचे सर्वमु तॆलियबडुननि प्रतिज्ञ चेयुट (मी मतमुन) कुदरदु. एलन, सर्वमु मिथ्यये अयिनप्पुडु तॆलियदगिनदेदियु लेदुकदा! मरियु, ऒकटि सत्यमु-मरियॊकटि मिथ्ययनियन्नचो सत्यमु - मिथ्यात्वमु ई रॆंडिटिकि एकत्वमे प्रसक्त मगुनु (सत्यमैन वस्तुवु मिथ्याभूतमगु वस्तुवु ऒक्कटे कावलसिवच्चुनु.) मरियु, ऒकटि तॆलिसिनचो – सर्वमु तॆलियुननुमाट - सर्वमुतदात्मकमेकनुक- सत्यमनियंगीकरिंचिनप्पुडे सिद्धिंचुनु. (मृत्पिंडमुवलॆ घटशरा वादुलुनु सत्यमन्नप्पुडे ऒकटितॆलिसिनप्पुडु- सर्वमु तॆलियु ननुट कुदुरुनु).
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+नाश्रयिंचि, कारणमुमात्रमे (मृत्पिंडमु-ब्रह्ममु) सत्य मनियु कार्यमु (घटशरावादुलु - प्रपंचमु) असत्यमनियंगी करिंचिनचो " सद्विद्यारंभमुन 'एकेन विज्ञातेन सर्वं विज्ञातंभवति' 'ऒकटि तॆलिसिनंतने सर्वमु तॆलियुनु' अनगा कारणमु तॆलिसिनचो तद्विकारमगु कार्यजातमंतयु तॆलियुननु प्रतिज्ञ कुदरक पोवलसिवच्चुनु. 'एकम्' 'सर्वम्' अनु रॆंडु पदमुलचे ग्रहिंप बडिन यर्थमुलकु परस्पर संबंधमुन्नदि कनुक- 'एकम्' अनु पदमुचे सत्यमैनवस्तुवु परामर्शिंपबडिनप्पुडु, 'सर्वम्' अनु पदमुचेगूड सत्यमैनवस्तुवे परामर्शिंपबडवलयुनु. अप्पुडु मात्रमे—ऒक सत्यवस्तुवुनुंडिपुट्टि - तद्विकारमुलैन इतरसत्य वस्तुवुलन्नियु तॆलियुननुट कुदुरुनु. अनगा कारणमैनसुवर्णमु (बंगारमु) सत्यमनि तॆलियबडिनप्पुडु, दानिनुंडि पुट्टिन इतर मुलैन कुंडलादि सत्यवस्तुवुलु तॆलियुननुट कुदुरुनु. अट्लुकाक कारणमु (मृत्सुवर्णादिकमु) सत्यमु_दानिवलन पुट्टिन कार्यजातमु (घटादुलु, कटककुंडलादुलु) असत्यमु अन्नचो-सत्यमुवलन नसत्यमु तॆलियुननुमाट ऎट्लु कुदुरुनुः मीदुमिक्किलि, विकारजात मगु घटशरावादुलु, कटककुंडलादुलु मिथ्ययनि तॆलिसिनप्पुडु- वाटिकि कारणमैन मृद्धव्यमु, सुवर्णमु कूड मिथ्ययेननि तॆलि युनु. अट्ले ब्रह्मकार्यमैन जगत्तु मिथ्ययनि तॆलिसिनप्पुडु--कारण मगु ब्रह्ममुकूड मिथ्ययेननि पर्यवसिंपवलसिवच्चुनु. ई विध मुगा 'एकविज्ञानेन सर्वविज्ञानम्' अनु प्रतिज्ञकुनु-दृष्टान्त समन्व यमुनकुनु पॊंतनलेकुंड पोवुननि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -337,25 +368,13 @@ We reply that this interpretation is inadmissible. The knowledge of the one cann
 
 <details><summary>Van Buitenen</summary>
 
-§ 13. The true meaning of our śruti is this: "He said to Svetaketu: 'Stabdho 'sy uta tam adeśam aprākṣyaḥ","[^190_74] that is 'you seem to be an ac- complished scholar;
-[^190_74]: 74. ChUp. 6, 1, 3.
+Or else it would follow that truth and falsity are identical.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
 it will have to be admitted either that Brahman and the world (its effect) are both real or that they are both unreal. 
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-To discuss the whole section — the question that Uddalaka puts to Shvetaketu is this: ‘You are arrogant.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-ई विधमुग 'समस्त प्रपंचमुयॊक्क पुट्टुककु, स्थितिकि, लयमुनकुकारणमै, सर्वज्ञत्वमु - सत्यकामत्वमु - सत्यसंकल्प त्वमु-मुन्नगु अपारमुलुनु (असंख्याकमुलुनु) उदारमुलु नै नगुणमुलकु स्थानमैन आ परमात्मकूड नीचे विनबडिनदा। (अट्टि परमात्मनुगुरिंचिविंटिवा अनि हृदयगतमगु अभिप्रायमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -402,12 +421,6 @@ To discuss the whole section — the question that Uddalaka puts to Shvetaketu i
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-now, have you questioned your teachers about the ādeśa?
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
 [[46]]  
@@ -421,17 +434,8 @@ The substantive being the same in both cases, when the One is known, the others 
 
 <details><summary>rAghavAchAr</summary>
 
-Did you inquire into that law? (Chan. 6:1:3)’. The question means, ‘You dissemble perfection. Did you seek to learn from those teachers concerning that law also?
+On the contrary, if all the entities are real only by virtue of being included in the one (or being embodiments of the one) the knowledge of the ‘one’ will lead to the knowledge of all.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-विवरणमु:- पूर्वमु छांदोग्य "सद्विद्या” प्रकरणमुनं दलि वाक्यमुलकु भगवत्पादुलु निर्गुणब्रह्मवादवरमुगनु, ब्रह्म सत्यत्व-जगन्मिध्यात्व प्रतिपादनपरमुगनु समन्वयिंचिन रीतिनि प्रदर्शिंचियुंटिनि. इक्कड भगवद्रामानुज समन्वयमुनु परि
-
-6
-82
-वेदार्ल संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -485,7 +489,8 @@ Did you inquire into that law? (Chan. 6:1:3)’. The question means, ‘You diss
 
 <details><summary>Van Buitenen</summary>
 
-' ādeśa- means "he who exercizes ādeśa";
+§ 13. The true meaning of our śruti is this: "He said to Svetaketu: 'Stabdho 'sy uta tam adeśam aprākṣyaḥ","[^190_74] that is 'you seem to be an ac- complished scholar;
+[^190_74]: 74. ChUp. 6, 1, 3. now, have you questioned your teachers about the ādeśa?
 
 </details>
 
@@ -496,11 +501,15 @@ This is the meaning (of the Sruti):- The father said to Svetaketu, "You are puff
 
 <details><summary>rAghavAchAr</summary>
 
-The term ‘law’ signifies here him by whom the law is ordained. Law literally means ‘command’.
+To discuss the whole section — the question that Uddalaka puts to Shvetaketu is this: ‘You are arrogant. Did you inquire into that law? (Chan. 6:1:3)’. The question means, ‘You dissemble perfection. Did you seek to learn from those teachers concerning that law also?
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- भगवत्पाद शंकर सम्मतमगु समन्वयमु
+वेदार्थ संग्रहमु
+79
 
 शीलिंपवलयुनु.
 </details>
@@ -529,9 +538,7 @@ The term ‘law’ signifies here him by whom the law is ordained. Law literally
 
 <details><summary>Van Buitenen</summary>
 
-this adeśa is synonymous with prasāsana- "command"; [^190_75] in agreement with the śruti it is by the com- mand[^190_76] of that imperishable being, O Gārgi, that the sun and the moon stand apart;
-[^190_75]: 75. adisyate 'nenetyādeśaḥ/adeśaḥ prasasanam: adesa in the sense of adestr- with internal object ädesa- prasāsana- "command"; cf. SBh. 1, 4, 23, p. 385 in the same con- nexion adisyate prasisyate 'nenetyādeśaḥ sadhakatamatvena karta vivaksitaḥ/ tama- destaram aprakṣyaḥ etc.
-[^190_76]: 76. etasya va akṣarasya prasāsane etc. BAUp. 3, 8, 9.
+' ādeśa- means "he who exercizes ādeśa";
 
 </details>
 
@@ -540,15 +547,10 @@ this adeśa is synonymous with prasāsana- "command"; [^190_75] in agreement wit
 Adesa is one by whom everything is ruled. 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>rAghavAchAr</summary>
 
-छांदोग्य सद्विद्याकरणसारमिदि.
+The term ‘law’ signifies here him by whom the law is ordained.
 
-BUR
-अरुण पुत्रुडगु नुद्दालकुनि कुमारुडु श्वेतकेतुवनुवाडु, पित्रादेशमुचे ब्रह्मचर्यमुनु वहिंचि, उपाध्याय सन्निधिनि पं ड्रैंडव वत्सरमु नुंडि इरुवदिनालुगु वर्षमुलवरकु समस्त वेद मुलनु सांगमुग नध्ययनमुचेसि, पौढमतियै, तानु सर्वांग वेदविदुडननु अभिमानमुतो परिपूर्णुनिवलॆ तंड्रि चॆंतकु तिरिगि वच्चॆनु. अतनितो तंड्रि यिट्ल नॆनु “श्वेतकेतु! सोम्युडा! (सोम रसपानमुन कर्हुडैनवाडा! लेक.. प्रियदर्शनुडा!) महामतिवै सांगवेदाध्ययन संपन्नुडननि भाविंचुचुन्न वाडवै परिपूर्णुनि वलॆ कन्पट्टुचुन्नावु! देनिनि गुरिंचि विन्नचो - सर्वमु विनबडिनट्ल गुनो, देनिनि मननमु चेसिनचो सर्वमु मननमॊनर्चिनट्लगुनो, देनिनि तॆलिसिकॊन्नचो अंतयु तॆलिसिनट्लगुनो, अट्टि 'आदेशमु'नु गुरिंचि प्रश्निंचितिवा?” अनि. तन कुमारुडु ब्रह्मज्ञानरहितुडनि यॆरिगियु_'परमात्मये जग्गदुपादान कारणमु, निमित्त कारणमु अनि यॆरिगिनवाडु मात्रमे पूर्णुडनियु_अदि तॆलियनिवाडु अपरि पूर्णुडे’ननियु-पुत्रुनकु तॆलियजेयगोरि, परिपूर्णुडननि यभिमान पडुचुन्न कुमारुनि यज्ञानमुनु पोद्रोलि, अतनिकि ब्रह्मजिज्ञासनु कलिगिंचुटकै - तंड्रि युद्धालकुडु इट्लु प्रश्निंचिनाडु. 'उततमा देशमपाक्ष्यः' अनि. इच्चटगल 'आदेश' शब्दमुनकु शंकरभगवत्पा दुलु छांदोग्यभाष्यमुन “आदिश्यत इत्यादेशः, केवल शास्त्राचार्यो पदेश गम्यम् इत्येतद्येनवा परंब्रह्मादिश्यते स आदेशः" इत्यादिगा 'उपदेशगम्यमु' लेक 'उपदेशरूपमगु वाक्यमु' अनु अर्थमुनु बोधिंचुचुन्नदनि तॆलिपियुन्नारु. कानि भगवदारामानुजुलु 'आदि- श्यते अनेन इत्यादेशः' ‘ऎव्वनिचे आदेशिंपबडुचुन्नदो आ परमात्म ये आदेशमनि पेर्कॊनिनारु'. आदेशः - प्रशासनम् \= प्रशासन मॊन
--
-वेदार्थ संग्रहमु
-83
 </details>
 
 <details><summary>मूलम्</summary>
@@ -572,10 +574,8 @@ BUR
 
 <details><summary>Van Buitenen</summary>
 
-[^190_76] similarly in Manu's expression: sarvesām prasāsitāram[^190_77] "the Commander of all".
-[^190_76]: 76. etasya va akṣarasya prasāsane etc. BAUp. 3, 8, 9.
-[^190_77]: 77. Manu 12, 122. In the context under discussion it is propounded, by the use of the words ekam eva,[^190_78] that He is also the material cause.
-[^190_78]: 78. In sadeva somyedam agra asid ekam evādvitiyam, acc. to R. (infra § 33) to be construed idam prapañcam agre sad asit "the Universe was at the beginning real"; consequently ekam eva states that there is only one material cause and advitiyam that there was no second, that is efficient or operative, cause; cf. ŚBh. 2, 1, 15 p. 441 in the same connexion sarvasaktitvenādhisthätrantaräsahatayädvitiyam ca.
+this adeśa is synonymous with prasāsana- "command"; [^190_75]
+[^190_75]:75. adisyate 'nenetyādeśaḥ/adeśaḥ prasasanam: adesa in the sense of adestr- with internal object ädesa- prasāsana- "command"; cf. SBh. 1, 4, 23, p. 385 in the same con- nexion adisyate prasisyate 'nenetyādeśaḥ sadhakatamatvena karta vivaksitaḥ/ tama- destaram aprakṣyaḥ etc.
 
 </details>
 
@@ -586,7 +586,7 @@ Adesa means Prasasanam (rule or government as in the text);
 
 <details><summary>rAghavAchAr</summary>
 
-In that case the conception here would cohere with the passage, ‘Owing to the command of the Imperishable, the sun and the moon stand apart sustained (Brh. Ar. 5:8:9)’.
+Law literally means ‘command’.
 
 </details>
 
@@ -619,8 +619,8 @@ In that case the conception here would cohere with the passage, ‘Owing to the 
 
 <details><summary>Van Buitenen</summary>
 
-And since the word advitiyam denies that there was another operator[^190_79] as well, it is thereby declared that that sole One is also the operative cause.
-[^190_79]: 79. On adhisthäty cf. my remarks Intr. L....VEDARTHASAMGRAHA
+in agreement with the śruti it is by the com- mand[^190_76] of that imperishable being, O Gārgi, that the sun and the moon stand apart;
+[^190_76]:76. etasya va akṣarasya prasāsane etc. BAUp. 3, 8, 9.
 
 </details>
 
@@ -633,8 +633,16 @@ Br. Up. 5, 8, 9.
 
 <details><summary>rAghavAchAr</summary>
 
-So runs the words of Manu (12: 122) also when be says, ‘The one who commands all’ etc. Even this section itself propounds first the idea that Brahman is the material cause of the universe by the phrase ‘one only’ and then excludes another efficient cause by the expression ‘without a second’.
+In that case the conception here would cohere with the passage, ‘Owing to the command of the Imperishable, the sun and the moon stand apart sustained (Brh. Ar. 5:8:9)’.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+\=
+अनुवादमु:- इदि दीनियर्थमु. कुमारुडगु श्वेतकेतुवु नुद्देशिंचि तंड्रि यिट्लनॆनु. 'स्तब्धिऒसि उततमादेशमपाक्ष्यः?' ‘परिपूर्णुनिवलॆ कन्पट्टुचुन्नावु. आ यादेशमुनुगुरिंचि याचार्युल प्रश्निंचितिवा? अनि. आदिश्यते अनेन - वीनिचेत आदेशिंपबडुचुन्नदि कनुक, आदेशः — प्रशासनम् अनगा प्रशासनमुनु (प्रशासकत्वमु कलवानिनि गुरिंचि) अनि यर्थमु. 'वीतस्यवा अक्षरस्य प्रशासने गार्गि: सूर्याचंद्रमसौ विधृता तिष्ठतः' 'ओ गार्गि: अक्षरमगु नी पर ब्रह्ममुयॊक्क शासनमुनंदे सूर्यचंद्रुलिरुवुरुनु नियमिंप बडुचुन्नारु' अनुवाक्यमुतो एकार्थत्वमुन्नदि कावुन आवाक्यमु चे बोधिंपबडिन यर्थमुने बोधिंचुचुन्नदि कावुन) 'आदेश' शब्दमु नकु प्रशासनुडु अनगा शासिंचुवाडु अनिये अर्थमु. कनुकने मनु वचनमु — ‘प्रशासितारं सर्वेषाम्' 'अन्निटिकिनि शासकुडु (नियाम
+
+वेदार्थ संग्रहमु
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -668,6 +676,10 @@ So runs the words of Manu (12: 122) also when be says, ‘The one who commands a
 
 <details><summary>Van Buitenen</summary>
 
+[^190_76] similarly in Manu's expression: sarvesām prasāsitāram[^190_77] "the Commander of all".
+[^190_76]: 76. etasya va akṣarasya prasāsane etc. BAUp. 3, 8, 9.
+[^190_77]: 77. Manu 12, 122. In the context under discussion it is propounded, by the use of the words ekam eva,[^190_78] that He is also the material cause.
+[^190_78]: 78. In sadeva somyedam agra asid ekam evādvitiyam, acc. to R. (infra § 33) to be construed idam prapañcam agre sad asit "the Universe was at the beginning real"; consequently ekam eva states that there is only one material cause and advitiyam that there was no second, that is efficient or operative, cause; cf. ŚBh. 2, 1, 15 p. 441 in the same connexion sarvasaktitvenādhisthätrantaräsahatayädvitiyam ca.
 Therefore the sentence runs like this: "Have you asked about that Commander, who is also the material cause of the world, by whom, when heard-of, known and realized, the unheard of is heard-of, the unknown is[[P191]] known and the unrealized is realized?
 
 </details>
@@ -680,7 +692,7 @@ Manu uses the the same sense: +"Prasasitaram sarvesham: the ruler over all". Her
 
 <details><summary>rAghavAchAr</summary>
 
-Therefore the whole question may be interpreted thus: Have you enquired into that principle which is the commanding spirit as well as the material cause of the world, by hearing of which, by thinking of which and by understanding which, everything that was not heard of before, not thought of before and not understood before, comes to be heard of, thought of and understood ?
+So runs the words of Manu (12: 122) also when be says, ‘The one who commands all’ etc. Therefore the whole question may be interpreted thus: Have you enquired into that principle which is the commanding spirit as well as the material cause of the world, by hearing of which, by thinking of which and by understanding which, everything that was not heard of before, not thought of before and not understood before, comes to be heard of, thought of and understood ?
 
 </details>
 
@@ -713,32 +725,34 @@ Therefore the whole question may be interpreted thus: Have you enquired into tha
 
 <details><summary>Van Buitenen</summary>
 
-" The meaning which the father has in mind is this: "Have you heard of Brahman, who is the cause of the origination, subsistence and resorption etc of the entire Universe and who is an ocean of noble qualities without end such as omniscience and the power of having all his desires materialized and his every will realized?
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-The cause itself is called the effect when it assumes varied and peculiar configurations (samsthana).
+And since the word advitiyam denies that there was another operator[^190_79] as well, it is thereby declared that that sole One is also the operative cause.
+[^190_79]: 79. On adhisthäty cf. my remarks Intr. L....VEDARTHASAMGRAHA
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-The inner idea is this: Have you learnt about Brahman which is the primeval cause of the processes like creation, maintenance and destruction of the entire universe and which is the ocean of limitless perfections like omniscience and realized desires and will that gets realized ?
+Even this section itself propounds first the idea that Brahman is the material cause of the universe by the phrase ‘one only’ and then excludes another efficient cause by the expression ‘without a second’.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मू॥तस्यनिखिलकारणतया कारणमेव नानासंस्थान वीशेषसंस्थि तं कार्यमित्युच्यतइति, कारणभूतसूक्ष्म चिदचिद्वस्तु शरीरकब्रह्म विज्ञानेनकार्यभूतमखिलं जगत्' विज्ञातं भवतीति. हृदिनिधाय - 'येन अश्रुतंश्रुतंभवति - अमठंमतम्, अविज्ञातं विज्ञातं' स्यात्ति पुत्रं प्रतिपृष्टवान् पीठा. तदेतत्-सकलस्यवस्तुजातस्य एक- कारणत्वं—पितृहृदि निहितमजानन् पुत्रः, परस्पर विलक्षणेषु_वस्तुषु-अन्यस्यज्ञानेन तदन्यज्ञानस्य अघकट-
+उत
+मू॥ अयमर्थ॥ श्वेतकेतुं प्रत्याह- "सज्ञोसि,
+तमा देशमपाक्ष्यः?" इति; "परि पूर्ण इवलक्ष्य ने, ताना-
+80
+वेदार्थ संग्रहः
 
-मानतां बुद्ध्वा
-परिचोदयति —
-तनु भगवःसआदेश'
-इति. परिचोदितः पुनः - तदेव, हृदिनिहितं-ज्ञानानं-- दामलत्वैक—स्वरूपम्, अपरिच्छेद्यमाहात्म्यं, सत्य संकल्पत्वमिळैः अनवधिकातिशयासंख्येय कल्याणगुण गणैः जुष्टम्, अविकारस्वरूपं परंब्रह्मैव.. नाम रूपविभागानर्ध सूक्ष्म चिदचिद्वस्तु शरीरं, स्वलीलायै -- स्वसंकल्पेन, अनन्त विचित्रस्थिरत्प्रसरूपजगत् संस्थानं स्वांशेनावस्थितमिति, तज्ज्ञानेन आन्यस्य निखिलन्य ज्ञात
-वेदार्थ संग्रहमु
-85
+कुडु) अयिनवानिनि' अनि कलदु.
+81
+
+प्रस्तुतमुन 'एकमेवाद्वितीयम्' अनु चोट कूड 'एकमेव' (ऒक्कटे) अनुमाटलचे परमात्म - निखिलप्रपंचमुनकु उपादान कारणमु (मूलकारणमु) अनि प्रतिपादिंचि, 'अद्वितीयम्' अनु पदमुचे ई प्रपंचमुनकु परमात्मकंटॆ वेरॊक अधिष्ठानमु (आधा रमु–प्रेरकमु) लेदनि निवारिंचुचु, ई परमात्मये अधिष्ठानमनि प्रतिपादिंपबडिनदि. कनुक, अट्टि जगत् प्रशासकुडु (नियामकुडु) जगत्तुकु उपादानकारणमु अयिन परमात्मनु गुरिंचि प्रश्निंचिति वा? ‘येन-पतेन, मतेन, विज्ञातेन - अश्रुतम्, अमतम्, अवि ज्ञातं—व्रतं मतं विज्ञातं भवति' 'ए निखिल जगदुपादानमैन परमात्म विनबडि, मननमु चेयबडि तॆलियबडिनप्पुडु, (इक्कड *‘*विज्ञातं' अनुपदमुनकु 'निदिध्यासनम’नि यर्थमु. अट्ले इतरत्र) 'आ परमात्मये अधिष्ठानमुगागलिगि नियमिंपबडु ई अखिलजगत्तु
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+छांदोग्य सद्विद्याकरणसारमिदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -769,28 +783,9 @@ The inner idea is this: Have you learnt about Brahman which is the primeval caus
 
 </details>
 
-<details><summary>Van Buitenen</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-” The father bears tacitly in mind the knowledge that the entire Universe, as it is an effect, is known by the knowledge of Brahman Himself whose body is constituted by spiritual and non-spiritual entities in subtle state in which they are cause, just because He is the universal cause it being said that the cause is the effect in all its variety of configurations;
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-Therefore, since Brahman is the cause of all, by knowing Brahman, the cause, which has, for its body, sentient and non-sentient things in their subtle state, the whole world, which is the effect, becomes known.
-
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-The father keeping in his mind the thought that cause itself assuming manifold configurations comes to be known as the effect and that Brahman being the sole cause of all, the knowledge of Brahman in its causal aspect possessing as its body the sentient and non-sentient entities in their subtle unmanifest condition, includes the knowledge of the universe in the state of the effect, asks the son about that ‘Whereby the unheard of becomes heard of, the unthought of becomes thought of, and the misunderstood becomes understood? (Chan. 6:1:3)’.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
--
-तांबुवन्, लोकदृष्टं कार्यकारणयोरनन्यत्वं दर्श यितुं पृष्टवन माह - "यथासोम्यैकेन मृत्पिंडेन सर्वं मृण्मयं विज्ञातंस्यात्-वाचारंभणं, विकारो नामधेयं, मृत्ति केत्येनसत्यम्" इति.
+श्रुतमु, मतमु, विज्ञातमु अगुचुन्नदो' अनिचॆप्पबडिनट्लै नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -826,8 +821,7 @@ The father keeping in his mind the thought that cause itself assuming manifold c
 
 <details><summary>Van Buitenen</summary>
 
-[^191_80] and remaining silent about this knowledge he asks his son: - by whom the unheard-of is heard-of, the unknown is known and the unrealized is realized.
-[^191_80]: 80. In R.'s Samkhyan cosmogony the phenomenal world of matter and spirit evolves out of causal substances in which the physical and spiritual orders are contained in a subtle state, the ätmans as purusa, yet still mutually distinguishable, not merged in a primeval spirit, and in matter as prakṛti, an amorphous mass not yet individualized by names-and-forms.
+" The meaning which the father has in mind is this: "Have you heard of Brahman, who is the cause of the origination, subsistence and resorption etc of the entire Universe and who is an ocean of noble qualities without end such as omniscience and the power of having all his desires materialized and his every will realized?
 
 </details>
 
@@ -837,14 +831,32 @@ Having this (truth) in mind, the father said to his son, "Did you ask about That
 
 </details>
 
+<details><summary>rAghavAchAr</summary>
+
+The inner idea is this: Have you learnt about Brahman which is the primeval cause of the processes like creation, maintenance and destruction of the entire universe and which is the ocean of limitless perfections like omniscience and realized desires and will that gets realized ?
+
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-एवमेव, मृद्धव्यं, स्वैकदेशन नानाव्यवहारा स्पदत्वाय घटशरावादि नानासंस्थानावस्थारूप विका- रापन्नं नानानाम धेयमपि मृत्ति कासंस्थानविशेषत्वात् मृद्दव्यमे वेतमवस्थितं नवस्त्वंतरम् इति ; यथा मृत्पिंडविज्ञानेन तत्संस्थानवि शेषघटशरावादिरूपं सर्वं विज्ञात मेवभवतीत्यर्थः.
+चार्यान् प्रति तमप्या देशं वृष्टवानसि " इति. आदिश्यते अनेनेत्या देशः. आदेशः प्रशासनम्. "एतस्यवा अक्षरस्यप्रशासने गार्गि: सूर्याचंद्रमसौ विधृता तिष्ठतः" इत्यादिखिः ऐकार्थ्यात्, तथाच-मानवं वचः-- "प्रसासितारं सर्वेषा मित्यादि. अल्ट्रापि 'एकमेव' इति जगदुपादानतां प्रतिपाद्य, अद्वितीयपदेश अधि- ष्ठात्रन्त रनिवारणात्, अस्यैव अधिष्टातृत्वमपि प्रति पाद्यते. अतः तंत्य्रशासितारं जगदुपादानभूतम्-- अपिपृष्टवानसि? "येन श्रुतेन मतेन विज्ञालेन अश्रु तम्, अमतम्, अविज्ञातं, श्रुतं. मतं, विज्ञातं भवति" इत्युक्तं स्यात्. निखिलजगदुदयविभवविलयादि.- कारणभूतं-सर्वज्ञ त्व-सत्यकामत्व-सत्यसंकल्पत्वा द्यपरिमितो दारगुणसागरं-किं ब्रह्मत्वयाश्रुतम्? इतिहार्दभावः.
 
-अनुवादमु:- “अट्टि परमात्मये समस्त कारणमु कावुन, कारणमे अनेकाकारविशेषमुलतोकूडि कार्यमनि व्यवहरिंपबडुचुन्नदि. कनुक-कारणमैनट्टिदियु, सूक्ष्ममुलगु चित्- अचित्तुले *(*जीव -जड प्रपंचमुले) शरीरमुगा कलिगिनट्टिदियुनगु परब्रह्ममु-तॆलिय बडिनप्पुडु दानिवलन पुट्टिन निखिलजगत्तु तॆलियबडुनु". अनि यी यभिप्रायमुनु हृदयमंदुंचुकॊनि 'येवाळ्लु तंश्रुतंभवति, अमतंमतम्, अविज्ञातं विज्ञातम्' 'देनिनि विन्नंतने पूर्वमु विनि युंडनि समस्तमु विनबडुनो, मननमुचेयबडनिदिकूड मननमु चेयबडुनो, तॆलियनिदिकूड तॆलियबडुनो दानिनि गुरिंचि विंटिवा?' अनि तंड्रि पुत्रुनि प्रश्निंचिनाडु. ई विधमुग समस्त वस्तुसमुदा यमुनकु ऒक्कटे कारणमनि तंड्रियॊक्क हृदयमुनगल अभि प्र्रायमुनु तॆलिसिकॊनजालक ऒकदानिकंटे नॊक्कटि परस्परभिन्नमु लुगा कन्पट्टुचुन्न वस्तुवुललो, ऒकटि तॆलिसिनंतमात्रमुन वेरॊकटि तॆलियुननुट असमंजसमु कावुन कुदरदनि भाविंचि पुत्रुडिट्लु प्रश्निंचुचुन्नाडु. 'तंड्रि अट्टि प्रशासनमॆट्लुंडुनु?' अनि.
-F
-> 86
-वेदार्थ संग्रहः
+ई विधमुग 'समस्त प्रपंचमुयॊक्क पुट्टुककु, स्थितिकि, लयमुनकुकारणमै, सर्वज्ञत्वमु - सत्यकामत्वमु - सत्यसंकल्प त्वमु-मुन्नगु अपारमुलुनु (असंख्याकमुलुनु) उदारमुलु नै नगुणमुलकु स्थानमैन आ परमात्मकूड नीचे विनबडिनदा। (अट्टि परमात्मनुगुरिंचिविंटिवा अनि हृदयगतमगु अभिप्रायमु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- पूर्वमु छांदोग्य "सद्विद्या” प्रकरणमुनं दलि वाक्यमुलकु भगवत्पादुलु निर्गुणब्रह्मवादवरमुगनु, ब्रह्म सत्यत्व-जगन्मिध्यात्व प्रतिपादनपरमुगनु समन्वयिंचिन रीतिनि प्रदर्शिंचियुंटिनि. इक्कड भगवद्रामानुज समन्वयमुनु परि
+
+6
+82
+वेदार्ल संग्रहः
+
+BUR
+अरुण पुत्रुडगु नुद्दालकुनि कुमारुडु श्वेतकेतुवनुवाडु, पित्रादेशमुचे ब्रह्मचर्यमुनु वहिंचि, उपाध्याय सन्निधिनि पं ड्रैंडव वत्सरमु नुंडि इरुवदिनालुगु वर्षमुलवरकु समस्त वेद मुलनु सांगमुग नध्ययनमुचेसि, पौढमतियै, तानु सर्वांग वेदविदुडननु अभिमानमुतो परिपूर्णुनिवलॆ तंड्रि चॆंतकु तिरिगि वच्चॆनु. अतनितो तंड्रि यिट्ल नॆनु “श्वेतकेतु! सोम्युडा! (सोम रसपानमुन कर्हुडैनवाडा! लेक.. प्रियदर्शनुडा!) महामतिवै सांगवेदाध्ययन संपन्नुडननि भाविंचुचुन्न वाडवै परिपूर्णुनि वलॆ कन्पट्टुचुन्नावु! देनिनि गुरिंचि विन्नचो - सर्वमु विनबडिनट्ल गुनो, देनिनि मननमु चेसिनचो सर्वमु मननमॊनर्चिनट्लगुनो, देनिनि तॆलिसिकॊन्नचो अंतयु तॆलिसिनट्लगुनो, अट्टि 'आदेशमु'नु गुरिंचि प्रश्निंचितिवा?” अनि. तन कुमारुडु ब्रह्मज्ञानरहितुडनि यॆरिगियु_'परमात्मये जग्गदुपादान कारणमु, निमित्त कारणमु अनि यॆरिगिनवाडु मात्रमे पूर्णुडनियु_अदि तॆलियनिवाडु अपरि पूर्णुडे’ननियु-पुत्रुनकु तॆलियजेयगोरि, परिपूर्णुडननि यभिमान पडुचुन्न कुमारुनि यज्ञानमुनु पोद्रोलि, अतनिकि ब्रह्मजिज्ञासनु कलिगिंचुटकै - तंड्रि युद्धालकुडु इट्लु प्रश्निंचिनाडु. 'उततमा देशमपाक्ष्यः' अनि. इच्चटगल 'आदेश' शब्दमुनकु शंकरभगवत्पा दुलु छांदोग्यभाष्यमुन “आदिश्यत इत्यादेशः, केवल शास्त्राचार्यो पदेश गम्यम् इत्येतद्येनवा परंब्रह्मादिश्यते स आदेशः" इत्यादिगा 'उपदेशगम्यमु' लेक 'उपदेशरूपमगु वाक्यमु' अनु अर्थमुनु बोधिंचुचुन्नदनि तॆलिपियुन्नारु. कानि भगवदारामानुजुलु 'आदि- श्यते अनेन इत्यादेशः' ‘ऎव्वनिचे आदेशिंपबडुचुन्नदो आ परमात्म ये आदेशमनि पेर्कॊनिनारु'. आदेशः - प्रशासनम् \= प्रशासन मॊन
+-
+वेदार्थ संग्रहमु
+83
 </details>
 
 <details><summary>मूलम्</summary>
@@ -886,23 +898,31 @@ F
 
 <details><summary>Van Buitenen</summary>
 
-The son does not know the particular knowledge his father has in mind, viz the knowledge that the One is the cause of all entities. Still he understands that when two entities are different the knowledge of one pro- duces no knowledge of the other.
+” The father bears tacitly in mind the knowledge that the entire Universe, as it is an effect, is known by the knowledge of Brahman Himself whose body is constituted by spiritual and non-spiritual entities in subtle state in which they are cause, just because He is the universal cause it being said that the cause is the effect in all its variety of configurations; [^191_80] and remaining silent about this knowledge he asks his son: - by whom the unheard-of is heard-of, the unknown is known and the unrealized is realized.
+[^191_80]: 80. In R.'s Samkhyan cosmogony the phenomenal world of matter and spirit evolves out of causal substances in which the physical and spiritual orders are contained in a subtle state, the ätmans as purusa, yet still mutually distinguishable, not merged in a primeval spirit, and in matter as prakṛti, an amorphous mass not yet individualized by names-and-forms. The son does not know the particular knowledge his father has in mind, viz the knowledge that the One is the cause of all entities. Still he understands that when two entities are different the knowledge of one pro- duces no knowledge of the other.
 
 </details>
 
 <details><summary>rAjagopAla</summary>
 
-The son does not understand what is in the father's mind, namely, that all these things have the same one cause. He thinks that when two things are different from each other, it is not possible to know one of them by knowing the other.
+The cause itself is called the effect when it assumes varied and peculiar configurations (samsthana). Therefore, since Brahman is the cause of all, by knowing Brahman, the cause, which has, for its body, sentient and non-sentient things in their subtle state, the whole world, which is the effect, becomes known. The son does not understand what is in the father's mind, namely, that all these things have the same one cause. He thinks that when two things are different from each other, it is not possible to know one of them by knowing the other.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-The son not intuiting the idea at the back of his father’s mind that all that exists proceeds from a single cause thinks that among different existences, the knowledge of one existence cannot lead to the knowledge of another existence.
+The father keeping in his mind the thought that cause itself assuming manifold configurations comes to be known as the effect and that Brahman being the sole cause of all, the knowledge of Brahman in its causal aspect possessing as its body the sentient and non-sentient entities in their subtle unmanifest condition, includes the knowledge of the universe in the state of the effect, asks the son about that ‘Whereby the unheard of becomes heard of, the unthought of becomes thought of, and the misunderstood becomes understood? (Chan. 6:1:3)’. The son not intuiting the idea at the back of his father’s mind that all that exists proceeds from a single cause thinks that among different existences, the knowledge of one existence cannot lead to the knowledge of another existence.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥तस्यनिखिलकारणतया कारणमेव नानासंस्थान वीशेषसंस्थि तं कार्यमित्युच्यतइति, कारणभूतसूक्ष्म चिदचिद्वस्तु शरीरकब्रह्म विज्ञानेनकार्यभूतमखिलं जगत्' विज्ञातं भवतीति. हृदिनिधाय - 'येन अश्रुतंश्रुतंभवति - अमठंमतम्, अविज्ञातं विज्ञातं' स्यात्ति पुत्रं प्रतिपृष्टवान् पीठा. तदेतत्-सकलस्यवस्तुजातस्य एक- कारणत्वं—पितृहृदि निहितमजानन् पुत्रः, परस्पर विलक्षणेषु_वस्तुषु-अन्यस्यज्ञानेन तदन्यज्ञानस्य अघकट-
+
+अनुवादमु:- “अट्टि परमात्मये समस्त कारणमु कावुन, कारणमे अनेकाकारविशेषमुलतोकूडि कार्यमनि व्यवहरिंपबडुचुन्नदि. कनुक-कारणमैनट्टिदियु, सूक्ष्ममुलगु चित्- अचित्तुले *(*जीव -जड प्रपंचमुले) शरीरमुगा कलिगिनट्टिदियुनगु परब्रह्ममु-तॆलिय बडिनप्पुडु दानिवलन पुट्टिन निखिलजगत्तु तॆलियबडुनु". अनि यी यभिप्रायमुनु हृदयमंदुंचुकॊनि 'येवाळ्लु तंश्रुतंभवति, अमतंमतम्, अविज्ञातं विज्ञातम्' 'देनिनि विन्नंतने पूर्वमु विनि युंडनि समस्तमु विनबडुनो, मननमुचेयबडनिदिकूड मननमु चेयबडुनो, तॆलियनिदिकूड तॆलियबडुनो दानिनि गुरिंचि विंटिवा?' अनि तंड्रि पुत्रुनि प्रश्निंचिनाडु. ई विधमुग समस्त वस्तुसमुदा यमुनकु ऒक्कटे कारणमनि तंड्रियॊक्क हृदयमुनगल अभि प्र्रायमुनु तॆलिसिकॊनजालक ऒकदानिकंटे नॊक्कटि परस्परभिन्नमु लुगा कन्पट्टुचुन्न वस्तुवुललो, ऒकटि तॆलिसिनंतमात्रमुन वेरॊकटि तॆलियुननुट असमंजसमु कावुन कुदरदनि भाविंचि पुत्रुडिट्लु प्रश्निंचुचुन्नाडु. 'तंड्रि अट्टि प्रशासनमॆट्लुंडुनु?' अनि.
+F
+> 86
+वेदार्थ संग्रहः
 
 इट्लु कुमारुनिचे नडुगबडिनवाडै तंड्रि तन हृदयमुननुन्न अभिप्रायमुनु - अनगा "ज्ञानमु, आनंदमु, अमलत्वमुलु मात्रमे स्वरूपमुगा कल्गिनट्टियु, इंतनि कॊलुवरानि माहात्म्यमु कलिगिनट्टियु, सत्यसंकल्पत्वमुतोपाटु कलसि अपार वैभवमुतो कूडिन-लॆक्किंपनलविकानि कल्याणगुणमुलतो कूडिनट्टियु, ऎट्टि विकार मुलुलेनि स्वरूपमुकल परमात्मये नाममु (पेरु), रूपमु (आकृति) मुन्नगु विभागमुलुलेनि सूक्ष्ममुलैन चिदचित्तुले (जीव- जड प्र्रपंचमुले) शरीरमुगा कलिगियुंडि, तन लीलकॊरकु (क्रीडार्थ मै) तानु स्वयमुग संकल्पिंचि, अनंतमैन वैचित्र्यमुकलिगि - स्थिरमु-त्प्रसरूपमु (जंगममु - कदलुनट्टिदियु) नयिन जगत्तुगा तन यंशमुचेतने उन्नाडनियु; अट्टि कारणमैन परमात्मनु तॆलियगने तदितरमगु कार्यमंतयु (परमात्मवलस पुट्टिन जग मंतयु) तॆलियबडुननियु” चॆप्पुचु..लोकमुन कन्पिंचुचुन्न कार्यकारणदृष्टान्तभावमुखमुन, कार्यकारणमुलु रॆंडुनु-ऒक्कटे तत्त्वमनि निरूपिंचुटकै - 'यथासोम्यैकेन मृत्पिंडेन सर्वं मृण्मयं विज्ञातंस्यात्, वाचारंभणं विकारो, नामधेयं मृ- त्ति केत्येवसत्यम्' ‘प्रिय दर्शनुडा! ऎट्लुग ऒक्क मट्टिमुद्द तॆलिय गने दानितो नेर्पडिन समस्त मृण्मयवस्तुजातमु तॆलियबडुनो, वाग्व्यवहारमु, घटळरावाद्याकारविकारमु, पेरुलु इवियंतयु- मृद्धव्यमेतप्प वेरुकादु. कनुक सत्यमे' अनि पेर्कॊनिनाडु. ऒक्क मट्टिमुद्दये तनलोनि कॊंतभागमुचे विविध व्यवहारमुल कुदुर्चुटकै कुंड, चट्टि मुन्नगु अनेक - आकारविशेषरूपमुलगु विकारमुनु (मार्पुनु) पॊंदि अनेक पेरुलतो व्यवहरिंपबडु चुन्ननु, वास्तवमुनकु मट्टिवलन नेर्पडिन आकारमे कनुक मट्टि मुद्दयेतप्प— वेरॊक वस्तुवुकादनियु, ए विधमुग मट्टिमुद्द तॆलिसि
 
@@ -1054,6 +1074,16 @@ Questioned thus the father proceeds to demonstrate the preliminary principle of 
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मानतां बुद्ध्वा
+परिचोदयति —
+तनु भगवःसआदेश'
+इति. परिचोदितः पुनः - तदेव, हृदिनिहितं-ज्ञानानं-- दामलत्वैक—स्वरूपम्, अपरिच्छेद्यमाहात्म्यं, सत्य संकल्पत्वमिळैः अनवधिकातिशयासंख्येय कल्याणगुण गणैः जुष्टम्, अविकारस्वरूपं परंब्रह्मैव.. नाम रूपविभागानर्ध सूक्ष्म चिदचिद्वस्तु शरीरं, स्वलीलायै -- स्वसंकल्पेन, अनन्त विचित्रस्थिरत्प्रसरूपजगत् संस्थानं स्वांशेनावस्थितमिति, तज्ज्ञानेन आन्यस्य निखिलन्य ज्ञात
+वेदार्थ संग्रहमु
+85
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
 विवरणमु:- पै वाक्यमुललो तंड्रि कॊडुकुल संवादमुनु बट्टि, तंड्रि यडिगिन प्रश्नमुनकुगल तात्पर्यमुनु तॆलियजालनि पुत्रुनकु, तन यभिप्रायमुनु मृदृष्टान्तमुद्वारा तंड्रि यॆरुक परचिनाडनि स्पष्टमगुचुन्नदि. कारणद्रव्यमे कार्यरूपमगु अवस्थां तरमुनु ( वेरॊकयवस्थनु) पॊंदिनदिकनुक- कारणकार्यमुलकु अनन्य त्वमु (एकत्वमु) कलदु कनुक- कारणमु तॆलिसिनप्पुडु कार्यमु तॆलिसिनट्लगुननु प्र्रारंभ प्रतिज्ञ (ऒकटि तॆलिसिनचो अन्नियु तॆलिसि नट्लगुननुनदि) ब्रह्मसत्यत्व-जगन्मिथ्यात्ववादुल पक्षमुन कुदर दनियु-ब्रह्ममुनकुवलॆने-तत्कार्यमैन (दानिनुंडिपुट्टिन) जगत्तु कूड सत्यमेननि यंगीकरिंचिन 'उभयसत्यत्ववादुल मतमु’न मात्रमे कुदुरुननियु सूचिंपबडिनदि.
@@ -1118,6 +1148,12 @@ As a preliminary step in exposition, he demonstrates the identity of cause and e
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+तांबुवन्, लोकदृष्टं कार्यकारणयोरनन्यत्वं दर्श यितुं पृष्टवन माह - "यथासोम्यैकेन मृत्पिंडेन सर्वं मृण्मयं विज्ञातंस्यात्-वाचारंभणं, विकारो नामधेयं, मृत्ति केत्येनसत्यम्" इति.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
 नंगीकरिंचिनवारि मतमुन प्रसक्तमुलैन दोषमुलॆव्वियु इच्चट प्र्रसक्त मुलुकावनि कूड विशदपरुपबडिनट्लैनदि. "अविकारस्वरूपं ब्रह्मैव–नामरूप विभागानर्ह सूक्ष्म चिदचिदवस्तुशरीरं-स्वलीलायै स्वसंकल्पेन-अनन्त विचित्रस्थिरसरूप जगत् संस्थानं - स्वांशेना वस्थितम्" अनु वाक्यमुचे विकाररहितुडैन परमात्मये..
@@ -1154,10 +1190,22 @@ As a preliminary step in exposition, he demonstrates the identity of cause and e
 शराव इत्यादि मृत्तिका से भिन्न द्रव्य नहीं हैं । मृत्तिका द्रव्य ही घट और शराव इत्यादि बन जाता है । 
 </details>
 
+<details><summary>Van Buitenen</summary>
+
+Yet, although it may assume diverse denominations, it is an established fact that it remains the same substance clay and does not become another substance for it remains differentiated by the structural peculiarities[^192_86] of clay.
+[^192_86]: 86. samsthäna- "generic structure of an entity by which it can be classified under a group with a class-name"; cf. SBh. 1, 1, 1, p. 32 tavataiva gotvädijätivyavaharopapatter atirekavāde 'pi samsthanasya sampratipannatvac ca samsthanam eva jätiḥ samsthanam nāma svāsādhāraṇarupam iti yathavastusamsthanam anusamdheyam. See LACOMBE, ASV, 97-98; SINHA, Indian Psychology: Perception, p. 49 f.
+
+</details>
+
 <details><summary>rAjagopAla</summary>
 
 changes and modifications occur only in His body as a result of His will.
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+एवमेव, मृद्धव्यं, स्वैकदेशन नानाव्यवहारा स्पदत्वाय घटशरावादि नानासंस्थानावस्थारूप विका- रापन्नं नानानाम धेयमपि मृत्ति कासंस्थानविशेषत्वात् मृद्दव्यमे वेतमवस्थितं नवस्त्वंतरम् इति ; यथा मृत्पिंडविज्ञानेन तत्संस्थानवि शेषघटशरावादिरूपं सर्वं विज्ञात मेवभवतीत्यर्थः.
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -1187,13 +1235,6 @@ changes and modifications occur only in His body as a result of His will.
 <details><summary>नीलमेघः</summary>
 
 इसलिये एक मृत्पिण्ड को जानने से घट और शराव इत्यादि जाने जाते हैं । इस प्रकार दृष्टान्त कहकर पिताजी ने समझाया ।  
-</details>
-
-<details><summary>Van Buitenen</summary>
-
-Yet, although it may assume diverse denominations, it is an established fact that it remains the same substance clay and does not become another substance for it remains differentiated by the structural peculiarities[^192_86] of clay.
-[^192_86]: 86. samsthäna- "generic structure of an entity by which it can be classified under a group with a class-name"; cf. SBh. 1, 1, 1, p. 32 tavataiva gotvädijätivyavaharopapatter atirekavāde 'pi samsthanasya sampratipannatvac ca samsthanam eva jätiḥ samsthanam nāma svāsādhāraṇarupam iti yathavastusamsthanam anusamdheyam. See LACOMBE, ASV, 97-98; SINHA, Indian Psychology: Perception, p. 49 f.
-
 </details>
 
 <details><summary>rAjagopAla</summary>
@@ -1343,11 +1384,6 @@ In this passage, "this" refers to the world. "At first" means "before creation".
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-तदेतत् सच्छब्दवाच्यं परं ब्रह्म सर्वज्ञं, सर्वशक्ति, सत्यसंकल्पम्, अवाप्त समस्त काममपि लीलार्थं विचित्रानन्तचिदचिन्नि श्री जगदूपेण अहमेव "बहुस्यां"-तदर्थं "प्रजायेय" - इति स्वयमेवसं- कल्प्य, स्वांकैकदेशादेव वियदादिभूतानि सृष्ट्वा, पुनरपि नैव सच्छद्दाखिहिता परादेवता एवम् ऐक्षत, "हन्ताहमिमास्ति स्ट्रो देवताः अनेन जी वेनात्मना...नु प्र्रविश्य नामरूपे व्याकरवाणि" इति. "अनेन जीवेना-
-</details>
-
 <details><summary>मूलम्</summary>
 
 अत्रेदम् इति जगन् निर्दिष्टम् ।  
@@ -1396,6 +1432,10 @@ From this explanation itself, it is clear that sat is the material cause (upadan
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+1. संज्ञामूर्ति क्लुप्तिस्तु त्रिवृत कुर्वत उपदेशात्
+
+(LEJ. 555°. 2-4-17)
 
 वेदार्थ संग्रहमु
 91
@@ -1456,6 +1496,19 @@ The word alvitiya (without a second) explains how Brahman alone is the instrumen
 त्मना" इति जीवस्यब्रह्मात्मकत्वं प्रतिपाद्य, ब्रह्मा त्मकजीवानुस्त्र वेशा देवकृत्स्नन्य अचिद्वस्तुनः पदार्थ- त्वम्, एवंभूत स्यैव अचिद्वसुनो नामरूपखाक् त्वम् इतिच दर्शयति.
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+3. ऒकटि तॆलिसिनचो सर्वमु तॆलियुननुट ऎट्लनि संदेहिंचिन पुत्रुनकु मृद्धृष्टान्तमुचे - 'यथाएकेन मृत्पिंडेन सर्वं मृण्म यं विज्ञातंस्यात्' अनु वाक्यमुखमुन कारणकार्यमुलकु अनन्य त्वमुनु प्रतिपादिंचुटद्वारा प्रतिज्ञ समाधानिंपबडिनदि.
+
+B. ‘असद्वाइदमग्र आसीत्' अनु वचनमुचे स्थूलमुग नाम रूपविभक्त मैयुन्न यी जगत्तुकु - सृष्टिकि पूर्वमंदु 'असत्त्व मु (नामरूपविभागा नर्हत) कलदनि चॆप्पबडिनदि.
+
+7. 'एकमेव' अनु श्रुतिचे ब्रह्ममु जग्गदुपादानमनियु. 'अद्वितीयम्' अनु श्रुतिचे निमित्त कारणमु कूड ब्रह्ममेननियु प्रतिपादिंपबडिनदि.
+
+10. ई विधमुग समस्त प्रपंचमु 'सत्' अनि पिलुवबडु पर मात्मने आधारमुगा जेसीकॊनि....परमात्मयंदे उन्नदनियु कनुक सन्मूलमु, सदायतनमु, सत्प्रतिष्ठितमुननि_ "सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः, सत्प्रतिष्ठाः" अनु वचन मुचे प्रतिपादिंपबडिनदि.
+
+प्रस्तुतमु —ई मुंदुचूपबडिन सद्विद्याप्रकरणोपसंहार वाक्यमुल तात्पर्यमुनु अग्रिमग्रंथमुचे भगवद्रामानुजुलु निरूपिंचुचुन्नारु.
+</details>
+
 <details><summary>मूलम्</summary>
 
 सदापन्नस्य जगतस् तदानीम् अविभक्तनामरूपतां प्रतिपाद्य तत्प्रतिपादनेनैव सतो जगदुपादानत्वं प्रतिपादितम् इति स्वव्यतिरिक्तनिमित्तकारणम् अद्वितीयपदेन प्रतिषिद्धम् ।
@@ -1509,6 +1562,11 @@ NOTE :-In the case of the pot, mud is called the material cause and the potter t
 -
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+2. जगदुपादानमैन परमात्म तॆलिसिनप्पुडु तत्कार्यमैन समस्तमु तॆलियुननि प्रतिज्ञ - 'येना श्रुतंश्रुतंभवति, अमतं मतम् अविज्ञातं विज्ञातं' अनु वाक्यमुचे निर्देशिंपबडिनदि.
+</details>
+
 <details><summary>मूलम्</summary>
 
 तम् आदेशम् प्राक्ष्यो येनाश्रुतं श्रुतं भवतीत्यादाव् एव प्रशास्तितैव जगदुपादानम् इति हृदि निहितम् इदानीम् अभिव्यक्तम् । 
@@ -1545,6 +1603,13 @@ Then the father instructing that the omniscient and omnipotent Brahman is the ca
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 दनियु तॆलियवलयुनु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+8. इट्लु जगदुपादाननिमित्तमैन ब्रह्ममे स्वयमुग संक ल्पिंचि नानाविध प्रपंचमुगनै नदनि.. 'तदैक्षत बहुस्यां प्रजा येय' अनु प्रतिचे प्रतिपादिंपबडिनदि. अवाप्त समस्त कामुडगु परमात्मकिदि लीलामात्रमनि सूचिंपबडिनदि.
+94
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1661,11 +1726,18 @@ Then the father instructing that the omniscient and omnipotent Brahman is the ca
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
+तदेतत् सच्छब्दवाच्यं परं ब्रह्म सर्वज्ञं, सर्वशक्ति, सत्यसंकल्पम्, अवाप्त समस्त काममपि लीलार्थं विचित्रानन्तचिदचिन्नि श्री जगदूपेण अहमेव "बहुस्यां"-तदर्थं "प्रजायेय" - इति स्वयमेवसं- कल्प्य, स्वांकैकदेशादेव वियदादिभूतानि सृष्ट्वा, पुनरपि नैव सच्छद्दाखिहिता परादेवता एवम् ऐक्षत, "हन्ताहमिमास्ति स्ट्रो देवताः अनेन जी वेनात्मना...नु प्र्रविश्य नामरूपे व्याकरवाणि" इति. "अनेन जीवेना-
+
 दीनिने विशेषमुग निरूपिंचुचुन्नाडु. 'त दैक्षतबहुस्यां प्रजायेय इति' अनि. तनंततानुग—जगत्तु नकुपादानकारणमैन (मूलकारणमैन) भगवानुडे - जगन्निमित्त मुकूडनै - विविधविचित्र
 
 -
 92
 वेदार्थ संग्रहः
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+4. ई वाक्यमुचेतने कारणमैन ब्रह्ममुवलॆने कार्यमगु जग त्तुनु सत्यमेननि जगत्सत्यमु निरूपिंपबडिनदि. "
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1699,6 +1771,16 @@ Though He has all the objects that may be desired, (He willed so) for (His) spor
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 प्रपंचमुग कावलॆननि संकल्पिंचिनाडनि - 'तदैक्षत ' इत्यादिग चॆप्प बडिनदि. ' इच्चट 'सत्' अनि पिलुवबडु परब्रह्ममे स्वयमुग - सर्वज्ञमु, सर्वशक्ति संपन्नमु, पॊंदबडिन समस्त काममुलुकल दय्युनु, तन क्रीडार्थमै-विचित्रमु_अपारमुनैन यी जीवजड संमिश्रितमगु जगत्तुगा 'नेने अनेक विधमुलुगा (बहुस्यां]-पुट्टु दुनुगाक (प्रजायेय)' अनि (इति) संकल्पिंचि तनयॊक्क अं शांशमुचे (अंशमुयॊक्क भागमुचे) आकाशमु मुन्नगु भूतमु लनु सृजिंचि, 'सत्' अनि पिलुवबडु परब्रह्मात्मकदेवतये यी विध मुग संकल्पिंचिनदि (ऐक्षत). "हन्त! अहमिमास्ति सोदेवताः अनेन जी वेन आत्मना अनुस्त्रविश्यनामरूपेव्याकरवाणि” “आहा! नेनु- ई मूडु देवतलनु (पृथिव्यक्तेजस्सुलनु) ई जीवात्मद्वारा स्वय मुग प्रवेशिंचि, नामरूपमुलनु विस्तरिंपजेतुनु" अनि. इच्चट 'अनेन जीवेन आत्मना' (ई जीवात्मद्वारमुग) अनियनुटचे जीवुडु ब्रह्मात्मकुडु (ब्रह्ममे आत्मगा कलवाडु) अनि प्रतिपादिंचि, ब्रह्मा त्मकुडैन जीवुनितो कूडिनदगुटचेतने यी समस्त जडवस्तुवुनकु पदा र्थत्वमु कलुगुचुन्न दनियु, इट्टि ब्रह्मात्मकुडैन जीवुनितो कूडिन जडवस्तुवुन के नामरूपमुल पॊंदु योग्यत कलदनियु प्रदर्शिंस्थ बडुचुन्नदि.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+5. ई कनुपिंचुचुन्न जगत्तु सृष्टिकि पूर्वमु सदात्मक्षै पर मात्मकु सूक्ष्मरूपमुन शरीरमैयुन्नदनियु आ दशलो नाम रूपविभागमुलेदनियु
+'सदेवसोम्येदमग्र आसीत्' अनु वचन
+
+9. ई परब्रह्ममु तेजस्सु, अप् (जलमु), अन्नमु (पृथिवि) अनु मूडु तत्त्वमुल सृजिंचि...जीवुनितोपाटु तानु आत्मगा प्रवेशिंचि नामरूपविभागमुलकल्गिंचिनदनि "सेयंदेव तैक्षत हस्ताहमिमास्ति सोदेवता अनेन जीवेनात्मनानु प्रविश्य नाम रूपेन्याकरवाणि" अनु वाक्यमुचे प्रतिपादिंपबडिनदि. ई विधमुग जडप्रपंचमंतयु, जीवसद्भावमुचेतनु, आ जीवुनियंदु अंत र्यामिगा प्रवेशिंचियुन्न परमात्मचेतनु पदार्थत्वमुनु, व्यव हारमुनु पॊंदुचुन्नदनि प्रतिपादिंपबडिनदि. तेजो बन्नमुल त्रिवृत करणमुलचे समस्त प्रपंचसृष्टि निरूपिंपबडिनदि,
+
+2. मांसादिभौमं यथाशब्दमितरयोश्च (ब्र. सू. 2418) अनु सूत्रमुल श्रीभाष्यमुनंदुनु इतरत्र विस्तृतमुग विचारिंचियुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1843,6 +1925,10 @@ Though He has all the objects that may be desired, (He willed so) for (His) spor
 1. 'उततमादेशमपाक्ष्यः' अनु वाक्यमुचे निखिलज गदुपा दानकारणमैन परमात्मयॊक्क प्रशासनमुनु गुरिंचिन प्रश्न प्रति
 वेदार्थ संग्रहमु
 93
+
+“अनेसजीवेन" इत्यादि श्रुतुलनु भगवद्रामानुजुलु संज्ञा
+वेदार्थ संग्रहमु
+95
 </details>
 
 <details><summary>मूलम्</summary>
@@ -1906,6 +1992,11 @@ Again the same Supreme Deity denoted by the word Sat willed (as follows):- "Lo!
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
+11 ई विधमुग समस्तमु ब्रह्मात्मकमनियु_श्वेतकेतु रूपुडगु जीवुडुकूड ब्रह्मात्मकुडे (ब्रह्ममु आत्मगा कलवाडु) अनि शरीरशरीरिभावमूलमगु अनन्यत्वमुनु (तादात्म्यमुनु) प्रतिपा दिंचि_आरंभमुन चेसिन “एकविज्ञानेन सर्वविज्ञानं" अनु प्रतिज्ञकु उपपत्ति चूपुटकै —“ऐतदात्म्यमिदं सर्वं” “तत्सत्यं” “तत्त्व-
+- मसिश्वेतकेतो!” अनु श्रुतुलतो सद्विद्याप्रकरणसमन्वयमु परि समापन मॊनर्पबडिनदि.
+
+मूर्ति क्लुप्त्यधिकरणमुन --
+
 पादिंपबडिनदि.
 </details>
 
@@ -1940,9 +2031,43 @@ I will enter into these three deities with my body, viz., the individual self an
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+मू॥ एठदुक्तंभवति -- जीवात्मा तु ब्रह्मणः शरीरतया प्रकारत्वात् ब्रह्मात्मकः "यस्यात्मा शरीरम्" इति श्रुत्यस्त रात्, एवं भूतस्य जीवस्यशरीरतया प्रकार भूतानि देवमनुष्यादिसंस्थानानि वस्तूनि इति ब्रह्मात्म - कानि तानि सर्वाणि; अतः-देवो, मनुष्यः यक्षो, राक्षसः पशुः, मृगः, पक्षि, वृक्षः, लता, काष्टं, शिला, तृणं, घटः, पटः, इत्यादयस्सर्वे प्रकृतिप्रत्यययोगेन अभिदायकतया प्र्रसिद्धाः शब्दाः लोके तत्त द्वाच्यतया प्रतीयमान तत्तत् संस्थानवस्तुमुखेन, तदभिमानिजीव- तदन्तर्यामि परमात्मपर्यन्त संघातस्यैव वाचकाः
+
+इृति!
+
+अनुवादमु:- इदि चॆप्पबडिनट्ल गुचुन्नदि "जीवात्म पर ब्रह्ममुनकु शरीरमैयुंडि प्रकारभूतुडु (वेरुगनुंडजालनि विशे षणमु), कनुक ब्रह्मात्मकुडनि यॆरुगवलयुनु. यस्यात्माशरी- रम्' (ऎव्वनिकि जीवात्मशरीरमैयुन्नाडो अनु वेरॊक श्रुतिचेनिदि सिद्धमु. ब्रह्ममुनकु शरीरमुगा नुंडिन यी जीवात्मकु - देवतलु, मनुष्युलु मुन्नगु आकारविशेषमुलुकल वस्तुवुलु शरीरमुगा प्रका रमुलै (अपृथत्सिद्धविशेषणमुलै) युन्नवि. कनुक निवियन्नियु (देवमनुष्याद्याकारमुलुकल वस्तुवुलन्नि यु) ब्रह्मात्मकमुले.
+96
+वेदार्थ संग्रहः
+
+D
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-2. जगदुपादानमैन परमात्म तॆलिसिनप्पुडु तत्कार्यमैन समस्तमु तॆलियुननि प्रतिज्ञ - 'येना श्रुतंश्रुतंभवति, अमतं मतम् अविज्ञातं विज्ञातं' अनु वाक्यमुचे निर्देशिंपबडिनदि.
+विवरणमु: - समस्त वस्तुजातमु जीवुलकु शरीरमनियु, आ जीवुलु परमात्मकु शरीरमुलनियु, कनुक लोकमुन वस्तुबोधकमु लैन शब्दमुलन्नियु परमात्मबोधकमुलेननियु भगवद्रामानुजुली प्रस्तुत ग्रंथमुचे निरूपिंचुचुन्नारु. समस जीवराशियु, पदार्थजातमु ब्रह्मात्मकमे. 'ब्रह्मात्मकमु' अनु शब्दमुनकु ब्रह्म मुतो स्वरूप तादात्म्यमुनु पॊंदिनदनि यर्थमुकादु. ब्रह्ममु आत्मगा कलदि. 'ब्रह्मआत्मायस्यतत्' अनि व्युत्पत्ति. जीवुल यं दन्त र्यामिगा ब्रह्ममुन्नदि. कनुक जीवुलु ब्रह्मात्मकुलु (ब्रह्ममु आत्मगा कलवारु) ई विधमुगा ब्रह्ममुनकुनु जीवुलकुनुगल संबं धमु स्वरूपतादात्म्यमु कादु. शरीर शरीरिभावमु. शरीरमुनकुनु आत्मकुनु गल संबंधमे. यस्यात्मा शरीरम्' (यस्य \= एपर मात्मकु, आत्माजीवात्म, शरीरम् \= देहमैयुन्नाडो) अनु सुबा लोपनिषद्वचनमिच्चट प्रमाणमु. मूलमुन- 'जीवात्मतुब्रह्मणः शरीरतया प्रकारत्वात् ब्रह्मात्मकः "एवंभूतस्यजीवस्य शरीर तया प्रकारभूतानि देवमनुष्यादि संस्थानानि वस्तूनि इति ब्रह्मात्म. . कानि तानिसर्वाणि" अनु वाक्यमुलु पै यर्धमुने बोधिंचुचुन्नवि. इच्चट “प्रकार”शब्दमु प्रयोगिंपबडिनदि. प्रकारमनगा ""अपृथक्
+वेदार्थ संग्रहमु
+97
+
+सिद्ध विशेषणमु' अनि यर्थमु. ए वस्तुवुलु देनिनाश्रयिंचियुंडि, देनिकंटॆ वेरुग सिद्धिंपवो अवि प्रकारमुलु. जीवात्मलेनिदे शरीरमु नकु 'पृथक्सिद्धि' (पेरुगा स्वतंत्रमैन उनिकि) लेदु. कनुक आत्मकु शरीरमु प्रकारमु. इट्टि प्रकारमुतो कूडि पदिशनुक 'आत्म' प्रकारि. इट्ले जीवुनितोकूडिन जडप्रपंचमंतयु - अंतर्यामिगा लोसल पर मात्मतोकूडियुंडनिचो पृथकि सिद्धि लेनिदेकनुक, परमात्मकु प्रका रमु. परमात्म ई जीवुलकु, जडप्रपंचमुनकु प्रकारि. ई शरीर शरीरिभावमुनु, प्रकारप्रकारिभावमुनु मुंदुमुंदु विशेषिंचि भगवद्रामानुजुलु निरूपिंतुरु.
+
+मरि, यिट्लु लोकमुन प्रसिद्धिलेदुकदा! घटशब्दमु कुंडयनु वस्तुवुनु बोधिंचुट अंदरकु तॆलियुनुगानि, दानिलोनुन्न जीवुनि, वानिलोनुंडि नियमिंचुचुन्न अंतर्यामियगु परमात्मनु बोधिं चुचुन्न दनि अनुभवमुलेदुकदा? अन्नचो नै षस्थाणोर पराधःयदेन मंधोनपश्यति अनि सूक्ति रातिनि चूडजालकपोवुट ग्रुड्डिवानिदोषमे
+98
+वेदार्थ संग्रहः
+
+कानि, रायि तप्पुकादु. अट्ले शब्दमुनकुगल ई परमात्मपर्यंत बोधकत्त्वशक्तिनि ग्रहिंपकुंडुट व्यक्ति दोषमेकानि, शब्दगतमगु दोषमुकादु. कनुक प्रतिशब्दमु लौकिकमुकानि वैदिकमुकानि परमात्म वरकुगल 'जडवस्तु-जीव परमात्म' समुदायमुनु सहजमुगने बोधिंचुचुंडुननि भगवद्रामानुजमतमु.
+
+तया तिरोहितत्वाच्च शक्तिः क्षेत्रज्ञ संज्ञिता ! सर्वभूतेषु भूपालतारतम्येनवर्त ते॥
+
+(आ अविद्यात्मककर्ममुचे कप्पबडिनदगुटचे सर्वभूतमुलं दुनु क्षेत्रज्ञ शक्ति *(*जीवशक्ति) हॆच्चुतग्गुलतोनुन्नदि) (वि.पु. 6-7-66)
+
+ई क्रममुन क्षेत्रज्ञशक्ति – प्राणरहितमुलैन रायि, कट्टॆ. मुन्नगुवस्तुवुलनुंडि हिरण्यगर्भुनिवरकु तारतन्युमुतोनुन्नदि. कनुक सृष्टिलोनि प्रतिवस्तुवु जीवुनितोनु, अंतर्यामियगु परमात्म तोनु कूडियुन्नदिकनुक ब्रह्मात्ममेननि यी क्रिंदि श्लोकमु स्पष्ट परचुचुन्नदि. (वि.फु. 6-7-68)
+
+'एतान्यशेषरूपाणि तस्यरूपाणि पार्थिव
+
+-
+मुंदुमुंदु भगवद्रामानुजुलु विष्णुशक्ति - क्षेत्रज्ञशक्ति - अविद्यात्मककर्मशक्तुलगुरिंचि मूलमुन निरूपिंतुरु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2011,9 +2136,29 @@ The Sruti explains, by the "individual self which is my body", that the individu
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ल
+(ब्रह्ममु आत्मगा कलवे.) कावुन देवत, मनुष्युडु, यक्षुडु, राक्षसुडु, पशुवु, मृगमु, पक्षि, वृक्षमु, लत, चॆक्क, रायि, गड्डि, कुंड, वस्त्रमु मुन्नगु - प्रकृति प्रत्ययसंबंधमुचे अर्थमुनु बोधिंचुनविगा प्रसिद्धमुलैन शब्दमुलन्नियु, लोकमुन नायायिशब्दमुल कर्दमुलुगा तॆलियुचुन्न, आयायि आकृतुलुकल वस्तुवुल बोधिंचुटद्वारा....आया वस्तुवुलंदु प्रवेशिंचियुन्न जीवुलनु *(*जीवात्मलनु), आ जीवात्मललो 'अंतर्यामि'गानुंडि निय मिंचुचुन्न परमात्मनु ई समुदायमुने (जडवस्तुवु- अंदलि जीवात्म अंदलि परमात्म अनु समुदायमुने) बोधिंचुचुन्नवि.
+L
+
+> > > > > > > > > > 21
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-3. ऒकटि तॆलिसिनचो सर्वमु तॆलियुननुट ऎट्लनि संदेहिंचिन पुत्रुनकु मृद्धृष्टान्तमुचे - 'यथाएकेन मृत्पिंडेन सर्वं मृण्म यं विज्ञातंस्यात्' अनु वाक्यमुखमुन कारणकार्यमुलकु अनन्य त्वमुनु प्रतिपादिंचुटद्वारा प्रतिज्ञ समाधानिंपबडिनदि.
+ई विधमुग देवत, मनुष्युडु, यक्षुडु, राक्षसुडु, पशुवु, मृगमु, पक्षि, वृक्षमु, लत, काषमु (कट्टॆ), शिल (रायि), गड्डि, कुंड, गुड्ड मुन्न गुवस्तुवुलन्नियु ब्रह्ममुनकु शरीरमुलै प्रका रमुग अमरियुन्न विकनुक ब्रह्मात्मकमुले. कनुक वीटिनि बोधिंचु शब्धमुलन्नि यु, लोकमुन व्याकरणशास्त्रमर्यादननुसरिंचि आयायि प्रकृतिप्रत्ययमुलतो कूडि, आयायि वस्तुवुलनु बोधिंचुचुन्न वैननु, आयायि वस्तुवुलु बोधिंचुटद्वारा अंतर्यामिगानुन्न परमात्मनु बोधिंचुचुन्नवि. ई विधमुग प्रतिशब्दमु लोकप्रसिद्ध मगु वस्तुवुनु, दानिलोनि जीवात्मनु, ई रॆंडिटिलोनुन्न अंतर्यामि यगु परमात्मनु बोधिंचुचुन्नवि.
+
+मरि काष्ठलोष्ठादुलयंदु जीवसत्त्वमु प्रत्यक्षादिगोचरमु कादुकदा! अट्टियॆड जीवरहितमुलुगा कन्पट्टुचुन्न जडवस्तुवुलु परमात्म पर्यंतबोधकमु लॆट्लगुचुन्नवि? अन्नचो ई क्रिंदि विष्णु पुराणश्लोकमुलु प्रतिवस्तुवुनंदुनु जीवतत्त्वमु तारतम्यमुचे नुन्नदनि स्पष्टपरचुचुन्नवि.
+
+अप्राणवत्सु स्वल्पासा, स्थावरेषु ततो ऒधिका|
+सरीसृपेषु तेभ्योऒपि ह्यतिशक्त्यापतत्ति मु॥ (वि.पु. 6-7-67) (प्राणरहितमुलगु वस्तुवुलंदु तक्कुवगनु, वाटिकंटे चॆट्लु मुन्न गुवाटियंदु अधिकमुगनु क्षेत्रज्ञशक्ति कलदु.)
+
+यतस्त च्छक्ति योगेन युक्ता निनभसायथा ॥
+वेदार्थ संग्रहमु
+99
+
+ई सृष्टिलोनि प्रतिवस्तुवु आकाशसंबंधमु कलिगियुन्नट्लुगने विष्णुश क्ति तोकूडियुन्नदि कनुक - परमात्मरूपमे अगुचुन्नदि. कनुक प्रतिपदमु_लोकप्रसिद्धमगु तत्तदाकृतितो कूडिन वस्तुवुतो पाटु, दानिलो जीवात्म, परमात्मलवरकुगल समुदायमुने बोधिंचु चुन्नदनि स्पष्टमगुचुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2070,9 +2215,18 @@ it further shows that all non-sentient things (achit) become entitics only owing
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+सन्नी मित्त ता- सदाधारता- सन्नियाम्यता--सच्छेषतादि सर्वंच-"सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदाय तनाः, सत्प्रतिष्ठाः" इत्यादिना विस्तरेणस्त्रतिपाद्य, कार्यकारणभावादिमुखेन - "ऐतदात्म्यमिदं सर्वं, तत्सत्यम्" इतिकृत्स्नस्यजगतः ब्रह्मात्मकत्वमेव "सत्यम्" इति प्रतिपाद्य, कृत्स्नन्यजगतः स एव आत्मा, कृत्स्नंचजगत् तस्य शरीरम्, तस्मात्-"त्वं" शब्दवाच्यमपि जीवस्त्रकारं ब्रह्मैव - इति सर्वस्य ब्रह्मात्मकत्वं प्रतिज्ञातं, "तत्त्वमसि" इति जीवविशेषे उपसंहृतम्.
+
+अनुवादमु:- ई विधमुग निखिलमगु जीवजडात्मक प्रपंच मुनकु ‘सत्' अनु शब्दमुचे बोधिंपबडु परमात्मये उपादान कारणमनियु, आपरमात्मये निमित्त कारणमु-आधारमु-नियाम कमु. समस्त प्रपंचमु आ सच्छब्दवाच्यमैन परमात्मचे निय मिंपदगिनदि —अनियु आ परमात्मकेशेषमनियु, इदियंतयु 'सन्मूलाः सोम्य!' इत्यादि श्रुतिवचनमुलचे विस्तारमुग निरूपिंचि, "ऐतदात्म्यमिदं सर्वम्" "सच्छब्दमुचे बोधिंपबडु परमात्मये”
+100
+वेदार्थ संग्रहः
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-4. ई वाक्यमुचेतने कारणमैन ब्रह्ममुवलॆने कार्यमगु जग त्तुनु सत्यमेननि जगत्सत्यमु निरूपिंपबडिनदि. "
+'सन्मूलाः' अनु वचनमुचे समस्त प्रजलु परमात्मनु कारण मुगा कलिगियुंडि, परमात्मनाश्रयिंचि, परमात्मचे नियमिंप बडुचु, सत्पदार्थमगु परमात्मने याधारमुगा कलिगियुन्नार नियु, अंदुवलनने समस्त प्रपंचमु परब्रह्मात्मकमु अनि 'ऐतदात्म्यमिदं सर्वम् ' (इदं सर्वं \= ई समस्तमु, ऐतदा_ त्म्यम् \= परमात्मये आत्मगा कलदि) अनु वचनमुचे प्रतिपादिंचि, 'तत्त्वमसि' अनुचोट ‘त्वम्' (नीवु) अनु पदमुचे निर्देशिंपबडिन जीवविशेषमैन श्वेतकेतुवुकूड 'तत्' (आ परब्रह्ममेननि सद्विद्या प्रकरणमु मुगिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2106,8 +2260,14 @@ In creation, the substantive part or (visishya) amsa or svarupa of Brahman creat
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-5. ई कनुपिंचुचुन्न जगत्तु सृष्टिकि पूर्वमु सदात्मक्षै पर मात्मकु सूक्ष्मरूपमुन शरीरमैयुन्नदनियु आ दशलो नाम रूपविभागमुलेदनियु
-'सदेवसोम्येदमग्र आसीत्' अनु वचन
+विवरणमु:- सद्विद्याप्रकरणमंदलि 'तत्त्वमसि' अनु उप संहाररूपमगु महावाक्यमुकूड मुख्यमुग परब्रह्मप्रतिपादक मेननि निरूपिंचुटकुमुंदु 'सन्मूलाः सोम्यः ' इत्यादिवचनमु, “ऐतदात्म्यमिदं सर्वम्, तत्सत्यम्' 'तत्त्वमसि श्वेतकेतो!' अनु मूडु वाक्यमुलकु एकवाक्यत (एकतात्पर्यबोधकत्वमु) कलदनि प्रतिपादिंपबडुचुन्नदि.
+
+इक्कड 'तत्सत्यम्' (अदि सत्यमु) अनुटचे ब्रह्मात्मकमैन समस्त प्रपंचमुनकु सत्यत्वमे उदोषिंपबडिनदि तप्प - जगन्मिथ्या त्वमॆंतमात्रमु प्रसक्तमुकालेदनि स्पष्टमुग तॆलियुचुन्नदि.
+
+ई विधमुग सद्विद्याप्रकरणमंतयु ब्रह्ममुनु उपा दाननिमित्त कारणमुलुगा कलिगि, ब्रह्मात्मकमैन ई समस्त जगत्तु सत्य मनिमात्रमे प्रमाणिंचुचुन्न दि तप्प मायावादुलु व्याख्यानिंचु नट्लु इच्चट जगन्मिथ्यात्वमु लेशमात्रमैन व्यक्तमगुटलेदनि निरू पिंपबडिनदि.
+
+||
+||
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2150,6 +2310,11 @@ Then again this Supreme Deity, denoted by the name sat,[^193_90] aikṣata hant�
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+'आत्म'गा कलदि ई समस्त प्रपंचमु" "तत्सत्यम्” 'इदि सत्यमु' इत्यादिग कार्यकारणभावनि रूपणपुरस्सरमुग (परमात्मकारणमु, जगत्तु कार्यमु अनि ई संबंधमुनु निरूपिंचुटद्वारा) समस्त जगत्तु ब्रह्मात्मकमु कावुन सत्यमेननि प्रतिपादिंचि, निखिलजगत्तु न कापरमात्मये आत्मयनियु; समस्त जगत्तु आ परमात्मकु शरीरम नियु; कावुन 'तत्वमसि' अनुचोटगल 'त्वम्' (नीवु) अनुपदमुचे बोधिंपदगिनदिकूड जीवुडु शरीरमुगाकल परब्रह्ममेननियु; ई विधमुग सर्वमु ब्रह्मात्मकमेननि प्रतिज्ञ चेसिन विषयमु - 'तत्त्व- मसि' (तत् \= आ परब्रह्ममु आत्मगा कलवाडवु, त्वं\= नीवु, असि \= अयि उन्नावु ) . 'निवापरब्रह्मात्मकुडवु' अनि जीवविशेषमैन श्वेत केतुवुनंदु पर्यवसिंपजेयबडिनदि.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
 मुचे चॆप्पबडिनदि.
@@ -2187,9 +2352,20 @@ What changes or undergoes modifications is the body or the attributive part of B
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+॥ “तत्त्वमसि" वाक्यविचारमु ॥
+
+मू॥ एतदुकंभवति'ऐतदात्म्यमिदं सर्वम् ' इति, चेतना- चेतनप्रपंचम्_'इदंसर्वम् ' इतिनिर्दिश्य, तन्यस्त्रपं- चस्य एषः आत्मा इतिप्रतिपादितः॥ प्रपंचोद्देशेन ब्रह्मा- त्मकत्वं प्रतिपादितमित्यर्थः॥ तदिदं ब्रह्मात्मकत्वं, किम् आत्मशरीरखा वेन? उत स्वरू पेण इति विवेचनीयम् ! स्वरूपेण इतिचेत्, ब्रह्मणः सत्यसंकल्पत्वादयः "तदैक्षतबहुस्यां प्रजायेय" इत्युपक. मावगताः बाधिताः भवन्ति |
+
+अनुवादमु:- इंतवरकीयभिप्रायमु चॆप्पबडिनट्लगुचुन्न दि. 'ऐतदात्म्य मिदं सर्वम्' अनुचोट 'इदं सर्वम् ' (इदि यंतयु) इत्यादिग चेतना चेतनात्मकमगु प्रपंचमु निर्देशिंपबडि नदि. 'विषः - आत्मा' (एषः परमात्मये, आत्मा आत्मगा लोनु न्नाडु) अनु वाक्यमुचे ई प्रपंचमुनकु परब्रह्ममे 'आत्म' यनि प्रतिपादिंपबडिनदि. ई विधमुग प्रपंचमुनु निर्देशिंचि ब्रह्मात्मकमनि प्रतिपादिंचुट आत्मशरीर भावमुनु (जीवात्मकु- शरीरमुनकुगल संबंधमुनु) पुरस्करिंचुकॊनियाः लेक स्वरूप तादात्म्यमुनुबट्टिया? अनुनदि विवेचिंपवलसियुन्नदि. स्वरूपतः प्रपंचमुनकु ब्रह्मात्मकत्व मनियन्नचो - 'ब्रह्ममुनकु
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-B. ‘असद्वाइदमग्र आसीत्' अनु वचनमुचे स्थूलमुग नाम रूपविभक्त मैयुन्न यी जगत्तुकु - सृष्टिकि पूर्वमंदु 'असत्त्व मु (नामरूपविभागा नर्हत) कलदनि चॆप्पबडिनदि.
+विवरणमु:... भगवद्रामानुजुली ग्रंथमुचे शांकरमत सम्मतमगु जीवब्रह्ममुल स्वरूपतादात्म्यमुनु निराकरिंचि, शरीर शरीरि भावमूलमगु तदात्म्यमे उपनिषद्वाक्यसिद्धमनि निरूपिंचु चुन्नारु. पूर्वमु विवरिंपबडिन 'ऐतदात्म्यमिदं सर्वम् ' अनु वाक्यमुचेतनु, दीनि तरुवातगल 'सय एषोणिमा | ऐतदात्म्य मिदं सर्वम्. तत्सत्यम्. स आत्मा' (छां. 6-8) इत्यादि वाक्यमुचेतनु सामान्यरूपमुग तॆलियबडुचुन्न चिदचिदात्मक प्रपंचमुनकुगल
+ब्रह्मात्मकत्वमु स्वरूपतादात्म्यमुनु बट्टि चॆप्पवलयुना? लेक शरीरशरीरिभावमुनुबट्टि चॆप्पवलयु ना? अनियाशंकिंचि, 'तत्त्वमसि' अनु उपसंहारवाक्यमु नुबट्टि स्वरूप तादात्म्यमे चॆप्पवलयुननि पूर्वपक्षमुचेसि, अदि सरि कादनि भगवद्रामानुजुलु शरीरशरीरिभावमुनुबट्टिये ब्रह्मात्मकत्व मुनु निरूपिंचुचुन्नारु. 'ऐतदात्म्यमिदं सर्वम्' (इदं सर्वं \= ई पुरोदृश्यमान चेतनाचेतनात्मक प्रपंचमंतयु; ऐतदात्म्यम् \= परमात्मये आत्मगा कलिगियुन्नदि) अनु वाक्यमु नुबट्टियु, 'एषआत्मा' (एवः ई परमात्मये; आत्मा \= आत्म)
+104
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2236,15 +2412,6 @@ The matter stands this way: —The individual self constitutes a mode of Brahman
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-7. 'एकमेव' अनु श्रुतिचे ब्रह्ममु जग्गदुपादानमनियु. 'अद्वितीयम्' अनु श्रुतिचे निमित्त कारणमु कूड ब्रह्ममेननियु प्रतिपादिंपबडिनदि.
-
-8. इट्लु जगदुपादाननिमित्तमैन ब्रह्ममे स्वयमुग संक ल्पिंचि नानाविध प्रपंचमुगनै नदनि.. 'तदैक्षत बहुस्यां प्रजा येय' अनु प्रतिचे प्रतिपादिंपबडिनदि. अवाप्त समस्त कामुडगु परमात्मकिदि लीलामात्रमनि सूचिंपबडिनदि.
-94
-वेदार्थ संग्रहः
-</details>
-
 <details><summary>मूलम्</summary>
 
 तद् इदं ब्रह्मात्मकत्वं किम् आत्मशरीरभावेनोत स्वरूपेणेति विवेचनीयम् । 
@@ -2288,11 +2455,6 @@ The matter stands this way: —The individual self constitutes a mode of Brahman
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-9. ई परब्रह्ममु तेजस्सु, अप् (जलमु), अन्नमु (पृथिवि) अनु मूडु तत्त्वमुल सृजिंचि...जीवुनितोपाटु तानु आत्मगा प्रवेशिंचि नामरूपविभागमुलकल्गिंचिनदनि "सेयंदेव तैक्षत हस्ताहमिमास्ति सोदेवता अनेन जीवेनात्मनानु प्रविश्य नाम रूपेन्याकरवाणि" अनु वाक्यमुचे प्रतिपादिंपबडिनदि. ई विधमुग जडप्रपंचमंतयु, जीवसद्भावमुचेतनु, आ जीवुनियंदु अंत र्यामिगा प्रवेशिंचियुन्न परमात्मचेतनु पदार्थत्वमुनु, व्यव हारमुनु पॊंदुचुन्नदनि प्रतिपादिंपबडिनदि. तेजो बन्नमुल त्रिवृत करणमुलचे समस्त प्रपंचसृष्टि निरूपिंपबडिनदि,
-</details>
-
 <details><summary>मूलम्</summary>
 
 स्वरूपेण चेद् ब्रह्मणः सत्यसङ्कल्पादयः तद् ऐक्षत बहु स्यं प्रजायेयेत्य् उपक्रमावगता बाधिता भवन्ति । 
@@ -2310,11 +2472,6 @@ The matter stands this way: —The individual self constitutes a mode of Brahman
 <details><summary>नीलमेघः</summary>
 
 शरीरात्मभाव के अनुसार ही इस प्रपञ्च को ब्रह्मात्मक मानना चाहिये । उपर्युक्त अर्थ दूसरी श्रुति के द्वारा विशेषरूप से विदित होता है । 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-10. ई विधमुग समस्त प्रपंचमु 'सत्' अनि पिलुवबडु पर मात्मने आधारमुगा जेसीकॊनि....परमात्मयंदे उन्नदनियु कनुक सन्मूलमु, सदायतनमु, सत्प्रतिष्ठितमुननि_ "सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदायतनाः, सत्प्रतिष्ठाः" अनु वचन मुचे प्रतिपादिंपबडिनदि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2346,10 +2503,11 @@ The matter stands this way: —The individual self constitutes a mode of Brahman
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-11 ई विधमुग समस्तमु ब्रह्मात्मकमनियु_श्वेतकेतु रूपुडगु जीवुडुकूड ब्रह्मात्मकुडे (ब्रह्ममु आत्मगा कलवाडु) अनि शरीरशरीरिभावमूलमगु अनन्यत्वमुनु (तादात्म्यमुनु) प्रतिपा दिंचि_आरंभमुन चेसिन “एकविज्ञानेन सर्वविज्ञानं" अनु प्रतिज्ञकु उपपत्ति चूपुटकै —“ऐतदात्म्यमिदं सर्वं” “तत्सत्यं” “तत्त्व-
-- मसिश्वेतकेतो!” अनु श्रुतुलतो सद्विद्याप्रकरणसमन्वयमु परि समापन मॊनर्पबडिनदि.
+शरीरात्मभावेन च तदात्मकत्वं श्रुत्यन्त राद्वि शेषतो 2वगतम् ! "अंतः प्रविष्टः शास्ता जनानां सर्वात्मा" इति. प्रशासितृत्वरूपात्मत्वेन सर्वेषां जनानां—"अंतःप्रविष्टः"; अतः-"सर्वात्मा" सर्वेषां जनानाम् आत्माः सर्वंचास्यशरीरम्--इति विशेषतो ज्ञायते ब्रह्मात्मकत्वम्; "य आत्मनि तिष्ठन् आज्ञानमंतरोयमयति, सरे आज्ञ्यान र्याम्यमृतः"| अत्रापि "अनेन जीवेन आत्मना" इति इदमेप ज्ञायत
+102
+वेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2378,13 +2536,11 @@ The matter stands this way: —The individual self constitutes a mode of Brahman
 दूसरा श्रुतिवाक्य है जो यह बतलाता है कि जीवात्मा परमात्मा का शरीर है, परमात्मा जीवात्मा का आत्मा है । वह वाक्य यह है कि "य आत्मनि तिष्ठन् प्र त्मनोऽ तरो यमात्मा न वेद यस्यात्मा शरीरं य आत्मानमन्तरो यमयति स त आत्माऽन्तर्याम्यमृतः” । अर्थात् जो परमात्मा जीवात्मा में रहता है, जीवात्मा के अन्दर अवस्थित है, जिसे जीवात्मा जानता नहीं, जोवात्मा जिसका शरीर है, जो अन्दर रहकर जीवात्मा का नियमन करता है, वह अमृत परमात्मा तुम्हारा अन्तर्यामी आत्मा है । 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-प्रस्तुतमु —ई मुंदुचूपबडिन सद्विद्याप्रकरणोपसंहार वाक्यमुल तात्पर्यमुनु अग्रिमग्रंथमुचे भगवद्रामानुजुलु निरूपिंचुचुन्नारु.
+'त दैक्षत - बहुस्यां प्रजायेय' इत्यादि वाक्यमुलचे आरंभमुन तॆलियबडिन ‘सत्यसंकल्पत्वमु' मुन्नगु गुणमुलु बाधिंपबडवलसि वच्चुनु. (कुदरक पोवलसिवच्चुनु) विशेषमुग - 'अंतःप्रविष्टः शास्त्रा जनानां सर्वात्मा' अनु वेरॊक श्रुतिचे, चिदचिदात्मक प्रपंच मुनकु शरीरात्म भावमुनुबट्टि ब्रह्मात्मकत्वमु तॆलियुचुन्नदि. प्र शासकुडगुटयनुनदे आत्मत्वमु. दीनिनिबट्टिये सर्वचेतनुलकु आत्मगा —‘अंतःप्रविष्टः' लोन प्रशिंचिनाडु, कनुक 'सर्वात्मा' सर्वजनुलकु आत्म. सर्वमु – सर्वात्मकुडगु परमात्मकु शरीरमु अनि विशेष मुग ब्रह्मात्मकत्वमु तॆलियुचुन्नदि. 'य आत्मनि तिष्ठन् आत्मान मंतरोयमयति, सते आत्मा अंतर्याम्यमृतः' 'ए परमात्म आत्मयंदु (जीवात्मयंदु) उन्नवाडै, जीवात्मनु लोनुंडि निय
 
-“अनेसजीवेन" इत्यादि श्रुतुलनु भगवद्रामानुजुलु संज्ञा
-वेदार्थ संग्रहमु
-95
+8
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2418,11 +2574,6 @@ The matter stands this way: —The individual self constitutes a mode of Brahman
 शरीरात्म-भाव-सम्बन्ध होने के कारण ही  
 प्रपञ्च को ब्रह्मात्मक मानना चाहिये ।  
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-मूर्ति क्लुप्त्यधिकरणमुन --
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2471,11 +2622,9 @@ Therefore all these forms have Brahman as their ultimate self.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-1. संज्ञामूर्ति क्लुप्तिस्तु त्रिवृत कुर्वत उपदेशात्
-
-(LEJ. 555°. 2-4-17)
+इति पूर्वमेवोत्तम् | अतः सर्वस्य चिदचिद्वस्तुनो ब्रह्मशरीरकत्वात् सर्वशरीरं सर्वप्रकारं सर्वशभैः ब्रह्मैनाभिधीयतइति; "तत्-त्वम्" इति सामानाधिकर- ण्येन जीवशरीरतया जीवप्रकारं ब्रह्मैवाभिहितम्|
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2536,11 +2685,6 @@ Therefore all these forms have Brahman as their ultimate self.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-2. मांसादिभौमं यथाशब्दमितरयोश्च (ब्र. सू. 2418) अनु सूत्रमुल श्रीभाष्यमुनंदुनु इतरत्र विस्तृतमुग विचारिंचियुन्नारु.
-</details>
-
 <details><summary>मूलम्</summary>
 
 एवम् अभिहिते सत्य् अयम् अर्थो ज्ञायते त्वम् इति यः पूर्वं देहस्याधिष्ठातृतया प्रतीतः स परमात्मशरीरतया परमात्मप्रकारभूतः परमात्मपर्यन्तः । 
@@ -2569,19 +2713,6 @@ Therefore all these forms have Brahman as their ultimate self.
 तथा जिस प्रकार गोत्व आदि जाति के वाचक  
 गो आदि शब्द गोत्वादिजातियुक्त व्यक्ति को बतलाते हैं ।  
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-मू॥ एठदुक्तंभवति -- जीवात्मा तु ब्रह्मणः शरीरतया प्रकारत्वात् ब्रह्मात्मकः "यस्यात्मा शरीरम्" इति श्रुत्यस्त रात्, एवं भूतस्य जीवस्यशरीरतया प्रकार भूतानि देवमनुष्यादिसंस्थानानि वस्तूनि इति ब्रह्मात्म - कानि तानि सर्वाणि; अतः-देवो, मनुष्यः यक्षो, राक्षसः पशुः, मृगः, पक्षि, वृक्षः, लता, काष्टं, शिला, तृणं, घटः, पटः, इत्यादयस्सर्वे प्रकृतिप्रत्यययोगेन अभिदायकतया प्र्रसिद्धाः शब्दाः लोके तत्त द्वाच्यतया प्रतीयमान तत्तत् संस्थानवस्तुमुखेन, तदभिमानिजीव- तदन्तर्यामि परमात्मपर्यन्त संघातस्यैव वाचकाः
-
-इृति!
-
-अनुवादमु:- इदि चॆप्पबडिनट्ल गुचुन्नदि "जीवात्म पर ब्रह्ममुनकु शरीरमैयुंडि प्रकारभूतुडु (वेरुगनुंडजालनि विशे षणमु), कनुक ब्रह्मात्मकुडनि यॆरुगवलयुनु. यस्यात्माशरी- रम्' (ऎव्वनिकि जीवात्मशरीरमैयुन्नाडो अनु वेरॊक श्रुतिचेनिदि सिद्धमु. ब्रह्ममुनकु शरीरमुगा नुंडिन यी जीवात्मकु - देवतलु, मनुष्युलु मुन्नगु आकारविशेषमुलुकल वस्तुवुलु शरीरमुगा प्रका रमुलै (अपृथत्सिद्धविशेषणमुलै) युन्नवि. कनुक निवियन्नियु (देवमनुष्याद्याकारमुलुकल वस्तुवुलन्नि यु) ब्रह्मात्मकमुले.
-96
-वेदार्थ संग्रहः
-
-D
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2633,18 +2764,21 @@ Therefore all terms like gods, men, yaksa, demon, beast, bird, tree, creeper, wo
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-ल
-(ब्रह्ममु आत्मगा कलवे.) कावुन देवत, मनुष्युडु, यक्षुडु, राक्षसुडु, पशुवु, मृगमु, पक्षि, वृक्षमु, लत, चॆक्क, रायि, गड्डि, कुंड, वस्त्रमु मुन्नगु - प्रकृति प्रत्ययसंबंधमुचे अर्थमुनु बोधिंचुनविगा प्रसिद्धमुलैन शब्दमुलन्नियु, लोकमुन नायायिशब्दमुल कर्दमुलुगा तॆलियुचुन्न, आयायि आकृतुलुकल वस्तुवुल बोधिंचुटद्वारा....आया वस्तुवुलंदु प्रवेशिंचियुन्न जीवुलनु *(*जीवात्मलनु), आ जीवात्मललो 'अंतर्यामि'गानुंडि निय मिंचुचुन्न परमात्मनु ई समुदायमुने (जडवस्तुवु- अंदलि जीवात्म अंदलि परमात्म अनु समुदायमुने) बोधिंचुचुन्नवि.
-L
-
-> > > > > > > > > > 21
+मिंचुचुन्नाडो अट्टि अंतर्यामियु, अमृतस्वभावुडुनगु परसू त्मये नीकु 'आत्म' अनु वाक्यमुचे विशेषिंचि प्रपंचमुनकु ब्रह्मा त्मकत्वमु तॆलियुचुन्नदि. इक्कडने'अनेनजीवेन आत्मना इत्यादि वाक्यमुचे ब्रह्मात्मकत्वमु तॆलियुचुन्नदनि पूर्वमे नाडी वितिमि. कावुन समस्तमैन जीवजड प्रपंचमु ब्रह्ममुनकु शरीरमु कनुक—सर्वमु शरीरमुगनु, प्रकारमुगनु कलिगियुन्न पर ब्रह्ममे, समस्त शब्दमुलचेतनु बोधिंपबडुचुन्नदि. ईविधमुग 'तत्त्वमसि' अनुचोटगल “तत्" पदमुचेतनु, “त्वं” पदमुचेतनु सामानाधिकरण्यमुनुबट्टि जीवात्मल शरीरमुगनु, प्रकारमुगनु कल परब्रह्ममे बोधिंपबडुचुन्नदि.
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-विवरणमु: - समस्त वस्तुजातमु जीवुलकु शरीरमनियु, आ जीवुलु परमात्मकु शरीरमुलनियु, कनुक लोकमुन वस्तुबोधकमु लैन शब्दमुलन्नियु परमात्मबोधकमुलेननियु भगवद्रामानुजुली प्रस्तुत ग्रंथमुचे निरूपिंचुचुन्नारु. समस जीवराशियु, पदार्थजातमु ब्रह्मात्मकमे. 'ब्रह्मात्मकमु' अनु शब्दमुनकु ब्रह्म मुतो स्वरूप तादात्म्यमुनु पॊंदिनदनि यर्थमुकादु. ब्रह्ममु आत्मगा कलदि. 'ब्रह्मआत्मायस्यतत्' अनि व्युत्पत्ति. जीवुल यं दन्त र्यामिगा ब्रह्ममुन्नदि. कनुक जीवुलु ब्रह्मात्मकुलु (ब्रह्ममु आत्मगा कलवारु) ई विधमुगा ब्रह्ममुनकुनु जीवुलकुनुगल संबं धमु स्वरूपतादात्म्यमु कादु. शरीर शरीरिभावमु. शरीरमुनकुनु आत्मकुनु गल संबंधमे. यस्यात्मा शरीरम्' (यस्य \= एपर मात्मकु, आत्माजीवात्म, शरीरम् \= देहमैयुन्नाडो) अनु सुबा लोपनिषद्वचनमिच्चट प्रमाणमु. मूलमुन- 'जीवात्मतुब्रह्मणः शरीरतया प्रकारत्वात् ब्रह्मात्मकः "एवंभूतस्यजीवस्य शरीर तया प्रकारभूतानि देवमनुष्यादि संस्थानानि वस्तूनि इति ब्रह्मात्म. . कानि तानिसर्वाणि" अनु वाक्यमुलु पै यर्धमुने बोधिंचुचुन्नवि. इच्चट “प्रकार”शब्दमु प्रयोगिंपबडिनदि. प्रकारमनगा ""अपृथक्
+वेदार्थ संग्रहः
+
+अनु निर्देशमुनु बट्टियु ब्रह्ममुनकु आत्मत्वमु, प्रपंचमुनकु शरीरत्वमु अर्थतः सिद्धिंचुचुन्नदि. 'य आत्मनि तिष्ठन्' इत्यादि वच नमुनगल ‘यस्यात्मा शरीरम्' अनु माटचे कंठ क्तमुग शरीरात्म भावमु प्रमाणसिद्धमगुचुन्नदि. 'अने न जीवेन आत्मना' अनु वाक्य मुचेगूड निदिये तॆलियबडुचुन्नदनि पूर्वमे विवरिंपबडिनदि. ई विधमुग शरीरात्मभावमुनुबट्टि यवगतमैन ब्रह्मात्मकत्वमे 'तत्त्व मसि' अनु चिवरिवाक्यमुन (उपसंहारवाक्यमुन) गूड तॆलियु चुन्न दनि यंगीकरिंपवलसियुन्नदि.
+
+पूर्वमु सर्वशब्दमुलु परमात्म पर्यन्त समुदायवाचक मुलनि निरूपिंपबडिनदि कावुन प्रस्तुतमुन 'तत्त्वमसि' अनु वाक्य मुन_'तत्त्वम्' अनु एकविभ क्त ्यन्त शब्दमुलचे विशेषण विशेष्यभाव पुरस्सरमुग निर्देशिंपबडिन पदमुलकु रॆंडिटिकिनि परमात्मपर्यन्त समुदाय बोधकत्वमे मुख्यमु (स्वभावसिद्धमु) कनुक 'त्वम्' "नीवु" अनु शब्दमुचे लोकव्यवहारदृष्ट्या निर्देशिंपबडिन श्वेतकेतुवुन कु कूड ब्रह्मात्मकत्वमु शरीर शरीरि भावमूलमेननि सिद्धिंचुचुन्नदि. ई समन्वयमुचे स्वरूप तादात्म्यवादमु निराकरिंपबडिनट्लैनदि. अद्वैतमतानुसारमु 'तत्त्वमसि' (तत् - त्वम् .. असि) अनु वेदान्तवाक्यमुन तत्-त्वम् अनु रॆंडु शब्दमुललो, 'तत्' शब्दमु केवल निर्विशेष चिन्मात्रमगु ब्रह्ममुनु बोधिंचुनदिकागा, 'त्वं' शब्दमु वाचकत्वस्थितिनिबट्टि श्वेतकेतुरूप जीवविशेष मात्रबोधकमनि यँगीकरिंचुटचे - ई रॆंडुशब्दमुलकु एकार्थबोधकत्वमूलकनुगु सामानाधिकरण्यमु कुदरनंदुन "लक्षण”यनु वेरॊक अमुख्य शक्ति चे अर्थनिर्णयमु चेयवलसिवच्चिनदि. अट्लुकाक भगवद्रामा नुज मतमुन सर्वशब्दमुलु भगवत्पर्यन्त वाचकत्वशक्ति कलविये वनि यंगीकरिंपबडुटचे लक्षणाशक्ति संगीकरिंपनक्करलेकये तत्-- त्वम् अनु रॆंडुपदमुलकु एकार्थबोधकत्वमु, तन्मूलमगु सामा
 वेदार्थ संग्रहमु
-97
+
+नाधिकरण्यमु (एकविभक्त्यन्त शब्दनिर्देशमु) मुख्यमुगने कुदुरुननि निरूपिंपबडुचुन्नदि. ई विषयमिंकनु विस्तृत विचारपुरस्सर मुग निरूपिंपबडगलदु. लक्षणनु गुरिंचिकूड यथासंदर्भमुग
+
+मुंदु विवरिंपबडगलदु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2664,11 +2798,6 @@ L
 <details><summary>नीलमेघः</summary>
 
 इनमें तत् पद जगत्कारण सकलकल्याणगुणनिधि निर्दोष एवं निर्विकार ब्रह्म का वाचक है । 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-सिद्ध विशेषणमु' अनि यर्थमु. ए वस्तुवुलु देनिनाश्रयिंचियुंडि, देनिकंटॆ वेरुग सिद्धिंपवो अवि प्रकारमुलु. जीवात्मलेनिदे शरीरमु नकु 'पृथक्सिद्धि' (पेरुगा स्वतंत्रमैन उनिकि) लेदु. कनुक आत्मकु शरीरमु प्रकारमु. इट्टि प्रकारमुतो कूडि पदिशनुक 'आत्म' प्रकारि. इट्ले जीवुनितोकूडिन जडप्रपंचमंतयु - अंतर्यामिगा लोसल पर मात्मतोकूडियुंडनिचो पृथकि सिद्धि लेनिदेकनुक, परमात्मकु प्रका रमु. परमात्म ई जीवुलकु, जडप्रपंचमुनकु प्रकारि. ई शरीर शरीरिभावमुनु, प्रकारप्रकारिभावमुनु मुंदुमुंदु विशेषिंचि भगवद्रामानुजुलु निरूपिंतुरु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2693,13 +2822,14 @@ L
 अन्तर्यामी बने हुये उसी ब्रह्म का वाचक है ।  
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-ई विधमुग देवत, मनुष्युडु, यक्षुडु, राक्षसुडु, पशुवु, मृगमु, पक्षि, वृक्षमु, लत, काषमु (कट्टॆ), शिल (रायि), गड्डि, कुंड, गुड्ड मुन्न गुवस्तुवुलन्नियु ब्रह्ममुनकु शरीरमुलै प्रका रमुग अमरियुन्न विकनुक ब्रह्मात्मकमुले. कनुक वीटिनि बोधिंचु शब्धमुलन्नि यु, लोकमुन व्याकरणशास्त्रमर्यादननुसरिंचि आयायि प्रकृतिप्रत्ययमुलतो कूडि, आयायि वस्तुवुलनु बोधिंचुचुन्न वैननु, आयायि वस्तुवुलु बोधिंचुटद्वारा अंतर्यामिगानुन्न परमात्मनु बोधिंचुचुन्नवि. ई विधमुग प्रतिशब्दमु लोकप्रसिद्ध मगु वस्तुवुनु, दानिलोनि जीवात्मनु, ई रॆंडिटिलोनुन्न अंतर्यामि यगु परमात्मनु बोधिंचुचुन्नवि.
+"त्वम्" इति यः पूर्वं देहस्य अधिष्टातृतया प्रतीतः, सः परमात्म शरीरकया परमात्मस्त्रकारभूतः परमात्म पर्यन्त : अतः "त्वम्" इति शब्दः तत्प्रकार विशिष्टं तदन्त र्यामिण - मेव आचष्टे इतिः "अनेन जीवेन आत्मना अनुप्रविश्य नामरू पेव्याकरवाणि " इति बहातकतयैव जीपस्यशरी- रिणः स्वनामभाक्त्वात्, "ठत्" "त्वम् " इति समानाधि करण प्रवृत्त योः द्वयोरपिपदयोः ब्र ह्मैववाच्यम्.
 
-मरि, यिट्लु लोकमुन प्रसिद्धिलेदुकदा! घटशब्दमु कुंडयनु वस्तुवुनु बोधिंचुट अंदरकु तॆलियुनुगानि, दानिलोनुन्न जीवुनि, वानिलोनुंडि नियमिंचुचुन्न अंतर्यामियगु परमात्मनु बोधिं चुचुन्न दनि अनुभवमुलेदुकदा? अन्नचो नै षस्थाणोर पराधःयदेन मंधोनपश्यति अनि सूक्ति रातिनि चूडजालकपोवुट ग्रुड्डिवानिदोषमे
-98
-वेदार्थ संग्रहः
+तत्प्र "तत्" पदं जगत्कारणभूतं सर्वकल्याणगुणा करं निरवद्यं निर्विकारमाचषे, "त्वम्" इति च, तदेव ब्रह्म, जीवान्तर्यामिरूपं सशरीर जी वस्त्रकार विशिष्ट माचषे.
+
+अनुवादमु:- इट्लु चॆप्पबडगा ई क्रिंदियर्थमु तॆलियु चुन्नदि. 'स्वम्' अनु शब्दमुचे देहमुनंदधिष्ठातगा (देहमुलो नुन्न) ए जीवुडु चॆप्पबडिनाडो आ जीवुडु परमात्मकु शरीरमै युन्नाडुकावुन परमात्मकु प्रकारमु *(*वेरुचेयरानि विशेषणमु) अयि युन्नाडु. कावुन परमात्मये पर्यंतमुगा (पर्यवसान मुगा-परमप्राप्यमुगा) कलिगियुन्नाडु. कनुक 'त्वम् ' अनु शब्दमु जीवुनि प्रकारमुगा कलिगि जीवुनियंदंतर्यामिगानुन्न परमा
+106
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2748,9 +2878,20 @@ Thus, the section of the Upanishad under consideration develops in details the t
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+तदेवं प्रवृत्ति निमित्त भेदेन एकस्मिन् बह ण्येव "तत्- त्वम्" इति द्वयोः पदयोः वृत्तिरुक्ता.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-कानि, रायि तप्पुकादु. अट्ले शब्दमुनकुगल ई परमात्मपर्यंत बोधकत्त्वशक्तिनि ग्रहिंपकुंडुट व्यक्ति दोषमेकानि, शब्दगतमगु दोषमुकादु. कनुक प्रतिशब्दमु लौकिकमुकानि वैदिकमुकानि परमात्म वरकुगल 'जडवस्तु-जीव परमात्म' समुदायमुनु सहजमुगने बोधिंचुचुंडुननि भगवद्रामानुजमतमु.
+इच्चट तत्-त्वम् पदमुलु रॆंडुनु ऒके यर्थमुनु बोधिंचु चुन्नवि कनुक सामानाधिकरण्यमु मुख्यमुगने कुदुरुननि भगव द्रामानुज मतमु. मरि-ऒके यर्थमुकल रॆंडु शब्दमुलनु वॆंट वॆंटने ऒके वाक्यमुन कलिपि प्रयोगिंचिनचो पुनरुक्ति दोषमु कल्गुनु गदाः अनियन्नचो प्रवृत्ति निमित्त भेदमुचे रॆंडु पदमुलॊकि यर्ल
+वेदार्थ संग्रहमु
+
+दीनिने भगवद्रामानु
+
+जुलु-‘तदेवं वृत्ति निमित्त भेदीन एकस्मिन् ह्मण्येव तत्-त्वम् इतिद्वयोःसदयोर्वृत्ति रुक्ता' अनु वाक्यमुचे चॆप्पियुन्नारु.
+ति
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2808,9 +2949,26 @@ The crux of the matter is this: ‘All this is ensouled by this’. By the term,
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+ब्रह्मणो निरवद्यत्वं निर्विकारत्वं सर्वकल्याणगुणाक- रत्वं जगत्कारणत्वंच अबाधितम्.
+
+वेदार्थ संग्रहः
+
+त्मने बोधिंचुचुन्नदि. “अनेनजीवेन आत्मना अनुप्रविश्यनामरूपे व्याकरवाणि" “ई जीवुनिद्वारा लोपल प्रवेशिंचि नामरूपमुल कल्पिं तुनुगाक_" अनुवाक्यमुचे शरीरधारियगुजीवुडु - ब्रह्ममुनात्मगा कलिगिनवाडगुटचेतने, तानु नामव्यवहारमुनु पॊंदुचुन्नाडु. (ईविधमुग) 'तत्' ‘त्वम्' अनि सामानाधिकरण्यमु (एकविभ क्त्य न शब्दमुल निर्देशमु)चे व्यवहरिंपबडुचुन्न रॆंडुशब्दमुलकु पर ब्रह्ममे वाच्यार्थमु (मुख्यार्थमु). ई रॆंडुशब्दमुललो 'तत् अनुनदि निखिलजगत्तुकु कारणमैनट्टिदियु, समस्त कल्याणगुणमुलकु आस्पदमैनट्टिदियु, ऎट्टिदोषमुलु, विकारमुलु लेनिदियुनगु पर ब्रह्ममुनु बोधिंचुचुन्नदि. 'त्वम् ' अनु पदमुजीवुनियंदु अंतर्यामिगानुंडि, शरीरविशिष्टुडैन जीवुडे प्रकारमुगा कलिगिन आ परब्रह्ममुने बोधिंचुचुन्नदि. ई विधमुगा प्रवृत्ति निमित्तमुल (व्यवहारकारणमुल) भेदमुनुबट्टि, ऒक्क परब्रह्ममनु अर्थमुंदे 'तत्'-'त्वम्' अनु रॆंडुपदमुलु बोधकमुलुगा प्रवर्तिंचुचु न्नवि. (इट्लु चॆप्पबडिननु) परब्रह्ममुनकुगल निरवद्यत्वमु (ऎट्टिदोषमुलुलेकुंडुट); निर्विकारत्वमु (ऎट्टि विकारमुलकास्पदमु काकुंडुट); समस्त कल्याणगुणमुलकु स्थानमैयुंडुट, जगत्कारण मैयुंडुट अनु धर्ममुलकु ऎट्टि बाधयु लेदु.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-मरि काष्ठलोष्ठादुलयंदु जीवसत्त्वमु प्रत्यक्षादिगोचरमु कादुकदा! अट्टियॆड जीवरहितमुलुगा कन्पट्टुचुन्न जडवस्तुवुलु परमात्म पर्यंतबोधकमु लॆट्लगुचुन्नवि? अन्नचो ई क्रिंदि विष्णु पुराणश्लोकमुलु प्रतिवस्तुवुनंदुनु जीवतत्त्वमु तारतम्यमुचे नुन्नदनि स्पष्टपरचुचुन्नवि.
+विवरणमु:- ई वाक्यमुलचे भगवद्रामानुजुलु 'तत्-त्वम्- असि' अनु छांदोग्यवाक्यमुनगल तत्त्वम् अनु रॆंडु पदमुलकु, ऒक्क परब्रह्ममे वाच्यार्थमनि चॆप्पुचुन्नारु.
+
+'सानूनाधिकरण्यंच विशेषण विशेष्यता ।
+
+एदेनियॊक शब्दमॊक यर्थमुनु बोधिंपवलयुनन्नचो ऒक व्यवहारकारणमुंडवलयुनु. अट्लु व्यवहरिंचुटकु एदेनि निमित्त मुंडवलयुननि तात्पर्यमु. ई निमित्त मुने 'प्रवृत्ति निमित्त मु' अंदुरु. प्रवृत्ति यनगा ऒकशब्दमु ऒकयर्थमंदु व्यवह रिंपबडुट. दीनिकिगल निमित्तमु लेक कारणमु 'प्रवृत्ति निमित्त मु’- उदाहरणमुनकु 'गोवु' अनुशब्दमु गोत्त्वजातिनि (गंगडोलु मुन्नगु अवयवमुलतो कूडियुंडुटनु) प्रवृत्ति निमित्तमुगा जेसिकॊनि गोव्यक्तिनि (आ पदार्थमुनु) बोधिंचुचुन्न दनि मीमांसकुलु, वैयाकरणुलु चॆप्पुदुरु. ई गोत्त्वजाति अन्नि गोवुलयंदु समा नमुगानुन्नदि कनुक गोशब्दमु-जातिनि निमित्त मुगा जेसिकॊनि आयायि गोवुलनु बोधिंचुचुन्नदि. इट्ले कॊन्नि शब्दमुलु गुणमुनु, कॊन्नि शब्दमुलु क्रियनु, मरिकॊन्नि संज्ञनु प्रवृत्ति निमित्तमुगा जेसिकॊनि आयायि अर्थमुल बोधिंचुचुन्न वनि वैयाकरणुलु चॆप्पुदुरु, 'नल्लनिदि' अनु शब्दमु “नलुपु” अनु गुणमुनु, 'पाचकुडु' अनु शब्दमु पचनमु (वंडुट) अनु क्रियनु, रामुडु, कृष्णुडु मुन्नगु शब्दमुलु आयायि संज्ञलनु (पेर्लनु) निमित्तमुलुगा जेसिकॊनि आयायि. वस्तुवुलनु बोधिंचुचुन्नवनि वारि यभिप्रायमु. 'नल्ल नि-गोवु' अनुचोट 'नल्लनि अनु शब्दमु गुणमुनु, गोवु अनु शब्दमु गोत्त्वजातिनि प्रवृत्ति निमित्तमुगा चेसिकॊनि ऒके गोव्यक्तिनि बोधिंचुचुन्नवि. : . इट्ले तत्-त्वम् अनु रॆंडु पदमुलु ऒके ब्रह्म मुनु बोधिंचिननु प्रवृत्ति निमित्तमुलु वेरु वेरुगनुन्नवि कनुक दोषमुलेदु विलन- 'तत्' शब्दमु जगत्कारणत्वमु, सकलकल्याण
+110
+पदार्थ संग्रहः
+
+गुणाकरत्वमु, निरवद्यत्वमु, निर्विकारत्वमु इत्यादि धर्ममु लनु निमित्त मुगा जेसिकॊनि ब्रह्ममुनु बोधिंचुचुन्नदि. 'त्वम् ' शब्दमु सशरीरजीवप्रकारत्वमु (शरीरमुतोगूडिन जीवुडु प्रकारमुगा कलिगियुंडुट) अंतर्यामित्वमु मुन्नगु धर्ममुलतोगूडिन ब्रह्ममुनु बोधिंचुचुन्नदि. ई विधमुग प्रवृत्ति निमित्तमुल भेदमुचे ऒकेयर्धमुनु बोधिंचुटवलन पर्यायत्वमुलेदु. इट्लु मुख्यमुगने [लक्षण अक्करलेकये] इट्टियर्थमु प्रतिपादिंपबड वच्चुनु कनुक लक्षणावादमु स्वाभिमतमुकादनि भगवद्रामानुजुलु सूचिंचुचुन्नारु. ई लक्षणावादमुनु मुंदु विशेषमुग निराक
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2950,7 +3108,7 @@ The meaning implied in such a manner of speaking is this: He the individual self
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-तया तिरोहितत्वाच्च शक्तिः क्षेत्रज्ञ संज्ञिता ! सर्वभूतेषु भूपालतारतम्येनवर्त ते॥
+लक्ष्यलक्षण संबंधः पदार्थवत्यगात्मनाम् ' अनि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -2991,7 +3149,7 @@ The term ‘That’ refers to Brahman, the cause of the world, the abode of all 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-(आ अविद्यात्मककर्ममुचे कप्पबडिनदगुटचे सर्वभूतमुलं दुनु क्षेत्रज्ञ शक्ति *(*जीवशक्ति) हॆच्चुतग्गुलतोनुन्नदि) (वि.पु. 6-7-66)
+मुनु बोधिंचुट कुदुरुननि यॆरुगवलॆनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3045,10 +3203,18 @@ Men, unacquainted with Vedanta, do not see that all things and all individual se
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- वेदान्त वाक्यमुलु विनियुंडनि (सामान्य) जनुलु, “सर्वपदार्थमुलु, सर्वजीवात्मलु ब्रह्मात्मकमुलु"
+- (ब्रह्ममे आत्मगा कलवि) अनि चूडजालकुन्नारु. अन्नि शब्दमुलकु केवलमु (लोकव्यवहारमात्र प्रसिद्धमुलगु) आयायि अर्थमुलंदु अनगा वाच्यार्धमुललो ऒक भागमंदुमात्रमे शक्तिनि (बोधकत्व मुनु) ग्रहिंचि, अंतमात्रमे वाच्यार्थमनि भाविंचुचुन्नारु. इप्पुडु वेदान्त वाक्यमुलनु विनि, परब्रह्ममुचे निर्मिंपबडिनदगुट चेतनु, ब्रह्ममुने अंतर्यामिगा कलिगियुन्न दगुटचेतनु, सम स्तमु ब्रह्मात्मकमेननियु; अन्नि शब्दमुलु-आयायिवदार्थमुलु
+112
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-अप्राणवत्सु स्वल्पासा, स्थावरेषु ततो ऒधिका|
-सरीसृपेषु तेभ्योऒपि ह्यतिशक्त्यापतत्ति मु॥ (वि.पु. 6-7-67) (प्राणरहितमुलगु वस्तुवुलंदु तक्कुवगनु, वाटिकंटे चॆट्लु मुन्न गुवाटियंदु अधिकमुगनु क्षेत्रज्ञशक्ति कलदु.)
+मूज अश्रुत वेदान्ताः पुरुषाः "सर्वेपदार्थाः सर्वे जीवात्म- नश्च ब्रष्तोत्तकाः" इति न पश्यन्ति. सर्वशब्दानां च केव लेषु तत्तत्पदार्थेषु वाच्यैकदेशेघ वाच्यपर्यवसानं मन्यस्ते इदानीं वेदान्त वाक्यश्रवणेन ब्रह्मकार्य तया तदन्त र्यामितयाच सर्वस्य ब्रह्मात्मकत्वं सर्व शब्दानांतत्त त्प्रकार संस्थित ब्रह्म वाचित्वंच जनन्ति.
+
+ई विधमुग 'तत्' ‘त्वम्' अनु पदमुलकुगूड परमात्म पर्यन्ता बोधकत्वमु सहजमुगने युन्नदनियु, इच्चट लक्षण कल्पिंपनक्करलेदनियु भगवद्रामानुज ग्रंथतात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3109,7 +3275,11 @@ But, it is objected, would that not mean that the original meaning[^196_113] of 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-ई क्रममुन क्षेत्रज्ञशक्ति – प्राणरहितमुलैन रायि, कट्टॆ. मुन्नगुवस्तुवुलनुंडि हिरण्यगर्भुनिवरकु तारतन्युमुतोनुन्नदि. कनुक सृष्टिलोनि प्रतिवस्तुवु जीवुनितोनु, अंतर्यामियगु परमात्म तोनु कूडियुन्नदिकनुक ब्रह्मात्ममेननि यी क्रिंदि श्लोकमु स्पष्ट परचुचुन्नदि. (वि.फु. 6-7-68)
+आ
+ए शब्दमु सहजमुग ऎट्टि बाधयुलेक एयर्थमुनुबोधिंचुनो आ यर्थमे वाच्यार्थमु. शास्त्रीयपरिभाषलो ई वाच्यार्थमुने मुख्या र्थमु, संकेतिकार्थमु, अभिधेयार्थमु अनि अंदुरु. घटमु अनगा कुंड अनुनर्थमु शब्दमु विन्न वॆंटने सहजमुग स्फुरिंचुनदिकसुक वाच्यार्थमु. इट्टियर्थमुनु शब्दमु बोधिंपवलयुनन्न दानियंदॊक
+वेदार्थ संग्रहमु
+
+“तत्त्वमसी’ अनुचोट मुख्यशक्ति चेतने अर्थमु कुदुरुननि भगव
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3183,15 +3353,6 @@ All terms are denotative of the highest Self, which is qualified by inanimate na
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-'एतान्यशेषरूपाणि तस्यरूपाणि पार्थिव
-
-यतस्त च्छक्ति योगेन युक्ता निनभसायथा ॥
-वेदार्थ संग्रहमु
-99
-</details>
-
 <details><summary>मूलम्</summary>
 
 नैवं - सर्वे शब्दा अचिज्जीवविशिष्टस्य परमात्मनो वाचका इत्य् उक्तम् - नामरूपे व्याकरवाणीत्य् अत्र ।  
@@ -3262,7 +3423,23 @@ In this matter ordinary people, while putting language to use, imagine that the 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-ई सृष्टिलोनि प्रतिवस्तुवु आकाशसंबंधमु कलिगियुन्नट्लुगने विष्णुश क्ति तोकूडियुन्नदि कनुक - परमात्मरूपमे अगुचुन्नदि. कनुक प्रतिपदमु_लोकप्रसिद्धमगु तत्तदाकृतितो कूडिन वस्तुवुतो पाटु, दानिलो जीवात्म, परमात्मलवरकुगल समुदायमुने बोधिंचु चुन्नदनि स्पष्टमगुचुन्नदि.
+107
+
+सहजश क्ति युंडवलयुनु कनुक, आ शक्तिये अभिध, वाचकत्वमु, मुख्यशक्ति, बोधकत्वमु, वाच्यवाचकभावमु मुन्नगु शब्दमुलचे शास्त्रकारुलचे व्यवहरिंपबडुचुन्नदि.
+
+ई शक्ति चे बोधिंपबडिनयर्थमु कुदरनप्पुडु, कुदुरुनट्टि वेरॊक यर्थमुनु बोधिंचुटकै 'लक्षण' अनु रॆंडवशक्ति निकूड शास्त्रकारुलं गीकरिंचिनारु. ई क्रिंदि वाक्यप्रयोगमुललोनि भेदमुनु परिशीलिंचि नचो अभिधा--लक्षणाशक्तुल स्वभावभेदमु स्पष्टमगुनु. “गंगलो स्नानमु चेयुचुन्नाडु” अनुचोट 'गंगलो' अनुपदमुनकु 'गंगा प्रवाहमुन' अनि सहजमुग स्फुरिंचुनर्थमु. इक्कड ई यर्थमु बागुगने कुदुरुचुन्नदिकनुक आयायिशब्दमुलु तम सहज शक्तियगु “अभिधद्वारमुवने अर्थमुलनु बोधिंचुचुन्नवि. कनुक इच्चट शब्दमुलचे बोधिंपबडिन यर्थमुलु वाच्यार्थमुलु लेक मुख्या र्थमुलु अनि व्यवहरिंपबडुनु. “गंगलो गॊल्लपल्लियुन्नदि" अनि वेरॊक प्रयोगमुन्नदि. इच्चटकूड 'गंगलो' अनु पदमुनकु 'गंगा प्रवाहमुन' अनु मुख्यर्थमु मुंदु स्फुरिंचुचुन्नदि. कानि प्रवाहमुन गॊल्ल पल्लि युंडुट कुदरदुकदा! कनुक वाच्यार्थ
+
+मुनकु (सहजमुग स्फुरिंचुनर्थमुनकु) बाध (कुदुरुबाटु लेकुं डुट) कलदु. *कनुक* इक्कड ‘गंगलो' अनु पदमुनकु 'प्रवाह मुन' अनुनर्थमुनु विडिचि 'गंग ऒड्डुन' अनि वेरॊकयर्थमुनु चॆप्पिकॊन्नप्पुडु, वाक्यमुयॊक्क अर्थमु कुदुरुनु.
+इट्टि. रॆंडव यर्थमुनु बोधिंचुटकु पदमुलकु सहजशक्ति पनिकिरादु कनुक वेरॊक शक्ति नि अंगीकरिंपवलसियुन्नदि. इट्टि रॆंडवशक्तिये "लक्षण" लेक
+क्तिनि अमुख्यशक्ति, उपचारमु इत्यादि पारिभाषिक पदमुलचे शास्त्रकारुलु व्यवहरिंचुचुन्नारु.
+
+द्रामानुजमतमुकागा, इच्चट तत्-त्वम् अनु रॆंडुपदमुलकु लक्षणाशक्ति नंगीकरिंचि यर्थमुचॆप्पवलयुननि यद्वैतवादुलु चॆप्पु दुरु. 'तत्त्वमसि'यनु वाक्यमु मूडुविधमुलैन संबंधमुलनु बट्टि अखंडमैन यर्थमु बोधिंचुचुन्नदनि वारियभिप्रायमु. ई संबंधत्रयमेदियनगा- पदमुलकु सामानाधिकरण्यमु, पदार्थमु लकु-विशेषणविशेष्यभावमु, पदार्थ- प्रत्यगात्मलकु लक्ष्यलक्षकभावमु. ई विषयमे सुरेश्वराचार्युलु नैष्कर्म्यसिद्धिलोनि यी क्रिंदि श्लोकमु स्पष्टपरचुचुन्नदि.
+
+वन्वेवं गवादिशब्दानां. तत्तत्पदार्थवाचितया व्युत्पत्ति र्बाधिता स्यात् नैवं; सर्वेशद्दाः अचिज्जीव विशिष्टपरमात्मनो वाचका इत्युक्तं - "नामरूपे व्याकर वाणि" इत्यत. ततो लौकिकास्तु पुरुषाः शब्दं व्यवह- रस्र ः, शब्दवाच्ये प्रधानांशन्य परमात्मनः प्रत्यक्षा- द्यपरिच्छेद्यत्वात्, वाच्यैकदेशभूते वाच्यसमाप्तिं मन्यस्ते. वेदास्त्र श्रवणेन हि व्युत्पत्ति ः पूर्यते.
+
+इंतियेगाक —— वेदान्त वाक्यमुलनु विनुटकु पूर्वमु जनुलकुगल लौकिक व्युत्पत्ति परिपूर्णमु कादनियु, वेदान्त वाक्यमुल विन्न तरुवातमात्रमे वारि व्युत्पत्ति (शब्दार्थज्ञानमु) परिपूर्णमगु ननियु चॆप्पिनारु. एलन लोकमुन नायायिशब्दमुलकायायि अर्थमुलनु जनुलु लोकव्यवहारमुनुबट्टि ग्रहिंचिननु वारु ग्रहिंचिनयर्थमु_संपूर्णवाच्यार्थमुलो ऒकभागमेतप्प पूर्णमु कादु. अन्नि शब्दमुलु परब्रह्मपर्यन्तमु बोधिंचुचुन्नवि. अनगा 'पर्वत' शब्दमु पैकगुपिंचु पदार्थमु, दानिलोगल जीवुनितोपाटु लोनुंडि नियमिंचुचुन्न अंतर्यामियगु परमात्मवरकु बोधिं चुनु. अनगा नायायि शब्दमुलु जडवस्तुवुनु, दानिलोनि जीवुनि, जीवुनियंदुगल परमात्मनु बोधिंचिनप्पुडे परिपूर्णार्थबोधकमुलगु चुन्नवि. कानि परमात्म लौकिकमुलगु प्रत्यक्षादि प्रमाणमुलचे तॆलियराडु कावुन, प्रधानमगु परमात्मांशमुनु विडचि - बाह्य मुग कनुपिंचु लौकिकव्यवहारगोचरमगु नर्थमुनु - अनगा ऒक अंश मुनु मात्रमे तॆलिसिकॊनि सामान्यजनुलु व्यवहरिंचुचुन्नारु. ई
+114
+पेदार्थ संग्रहः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3313,12 +3490,6 @@ The study of Vedanta completes the understanding of the significance of terms (a
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
--
-मुंदुमुंदु भगवद्रामानुजुलु विष्णुशक्ति - क्षेत्रज्ञशक्ति - अविद्यात्मककर्मशक्तुलगुरिंचि मूलमुन निरूपिंतुरु.
-</details>
-
 <details><summary>मूलम्</summary>
 
 वेदान्तश्रवणेन च व्युत्पत्तिः पूर्यते । 
@@ -3359,6 +3530,12 @@ Thus all Vedic terms denote their respective referents in such a way that the de
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 मू॥ एवम्, समस्त स्य चिदचिदात्मक प्रपंचस्य सदुपादानता.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+एवमेव वैदिकाः शब्दाः सर्वे परमात्म पर्यन्तान् स्वार्थान् बोधयन्ति वैदिकाएव सर्वे शब्दाः, आदौ
+.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3420,11 +3597,16 @@ The highest Brahman brought forth the various beings of the world as before and 
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-सन्नी मित्त ता- सदाधारता- सन्नियाम्यता--सच्छेषतादि सर्वंच-"सन्मूलाः सोम्येमाः सर्वाः प्रजाः सदाय तनाः, सत्प्रतिष्ठाः" इत्यादिना विस्तरेणस्त्रतिपाद्य, कार्यकारणभावादिमुखेन - "ऐतदात्म्यमिदं सर्वं, तत्सत्यम्" इतिकृत्स्नस्यजगतः ब्रह्मात्मकत्वमेव "सत्यम्" इति प्रतिपाद्य, कृत्स्नन्यजगतः स एव आत्मा, कृत्स्नंचजगत् तस्य शरीरम्, तस्मात्-"त्वं" शब्दवाच्यमपि जीवस्त्रकारं ब्रह्मैव - इति सर्वस्य ब्रह्मात्मकत्वं प्रतिज्ञातं, "तत्त्वमसि" इति जीवविशेषे उपसंहृतम्.
+मरियट्ल न्न चो—(लोकमुन) गोवु मुन्नगु ' शब्दमुलकु आयायिपदार्थमुलनु बोधिंचुटयंदु शास्त्रकारुलचे कल्पिंपबडिन 'शक्ति' (बोधकत्वमु) बाधिंपबडवलसिवच्चुनुकदा? अन्न चो - अट्लु कादु. अन्नि शब्दमुलु जडजगत्तुतोनु, जीवुलतोनु, कूडिन परमात्मने बोधिंचुचुन्न वनि पूर्वमु “नामरूपेव्याकरवाणि" अनुवाक्यमु विवरिंचु संदर्भमुन चॆप्पियुन्नामु. ई विषयमुन _लौकिक प्रज्ञगलजनुलु आयायिशब्दमुनु व्यवहरिंचुचुन्न वारै - शब्दमु यॊक्क वाच्यार्थमुनंदलि प्रधानांशमगु परब्रह्ममु- प्रत्यक्षमु मुन्नगु प्रमाणमुलचे तॆलियदगिनदिकानंदुन, वाच्यार्थमु यॊक्क, एकदेशमंदु (ऒकथागमंदु) वाच्यार्थपर्यवसानमुनु . भाविंचुचुन्नारु. (एकदेशमुने संपूर्णवाच्यार्थमुगा भाविंचु चुन्नारु.) अट्टिवारिकि वेदान्त वाक्यश्रवणमुवलनमात्रमे वारि व्युत्पत्ति (अर्थज्ञानमु) पूरिंपबडुचुन्नदि. इट्ले वेदमुलंदुगल वै थिकमु लैन (इंद्रादि) शब्दमुलुकूड परमात्मवरकुगल स्वार्थमु लने बोधिंचुचुन्नवि. वेदमुलंदुगल वैदिकशब्दमुलने तॊलुत वॆलिकि दीसि, आ परब्रह्ममे वॆनुकटिवलॆने समस्त पदार्थमुलु सृजिंचि, पर मात्मपर्यन्त मुलगु अयर्थमुलंदे आ शब्दमुलनु वॆनुकटिवलॆने पेरु लुगा प्रयोगिंचॆनु. दीनिने मनुविट्लु चॆप्पिनाडु. “सर्वेषांतु सनामानि........” “अन्निटिकिनि विभिन्नमुलगु नाममुलनु, कर्ममु लनु, विभिन्नमुलगु रूपमुलनु तॊलुत वेदशब्दमुलनुंडिये निर्मिंचॆनु”..
+</details>
 
-अनुवादमु:- ई विधमुग निखिलमगु जीवजडात्मक प्रपंच मुनकु ‘सत्' अनु शब्दमुचे बोधिंपबडु परमात्मये उपादान कारणमनियु, आपरमात्मये निमित्त कारणमु-आधारमु-नियाम कमु. समस्त प्रपंचमु आ सच्छब्दवाच्यमैन परमात्मचे निय मिंपदगिनदि —अनियु आ परमात्मकेशेषमनियु, इदियंतयु 'सन्मूलाः सोम्य!' इत्यादि श्रुतिवचनमुलचे विस्तारमुग निरूपिंचि, "ऐतदात्म्यमिदं सर्वम्" "सच्छब्दमुचे बोधिंपबडु परमात्मये”
-100
-वेदार्थ संग्रहः
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+711
+
+वेदादेव उद्धृत्य उद्धृत्य, परेणैव बहणा सर्वपदा. र्थान् पूर्ववत् सृष्ट्वा, शेषु परमात्मपर्यस्तेषु पूर्व वत् नामतया प्रयुक्ता!
+
+सामान्यजनुलु वेदान्त वाक्यमुलु विन्न तरुवात अन्नि वस्तुवुलु (जडमुलु - जीवुलु मुन्नगुनवियन्नियु) परमात्मतो कूडिन पै परमात्मकु प्रकारमुलुगा वेरुचेयरानि वै युन्न वनि - 'अनेन जीवेन आत्मना अनुप्रविश्यनामरूपे व्याकरवाणि' इत्यादि वेदान्त वाक्यमु लवलन तॆलिसिकॊनि - अन्नि शब्दमुलकु परमात्मये 'पर्यन्तमु' (चिव रिकि बोधिंपदगिनदि) अनि तॆलिसिकॊनुचुन्नारु. अप्पुडु मात्रमे (अन्नि शब्दमुलु परमात्मपर्यन्त बोथकमुलनि तॆलिसिकॊन्नप्पुडु मात्रमे) वारि यर्थज्ञानमु परिपूर्णमगुनु. ई लौकिक शब्दमुलकु गल व्यवस्थये वेदमुलंदलि शब्दमुलकुगूड ननि यॆरुगवलयुनु, एलन — वै दिकशब्दमुलनुंडिये पूर्वसृष्टि स्मरणपूर्वकमुगा-- ब्रह्म - लौकिकवस्तुवुलनु, वाटि नामरूपकर्ममुलनु वेरु वेरुगा कल्पिंचिनाडनि मनुवु, पराशरुडु मुन्नगुवारु पल्किन माटलेकाक, श्रुतिगूड निर्धारिंचुचुन्नदि. मूलोद्धृतमुलगु श्लोकमुल यर्थ
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3484,7 +3666,25 @@ Manu says, ‘In the beginning He created the names of all actions and the diffe
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-'आत्म'गा कलदि ई समस्त प्रपंचमु" "तत्सत्यम्” 'इदि सत्यमु' इत्यादिग कार्यकारणभावनि रूपणपुरस्सरमुग (परमात्मकारणमु, जगत्तु कार्यमु अनि ई संबंधमुनु निरूपिंचुटद्वारा) समस्त जगत्तु ब्रह्मात्मकमु कावुन सत्यमेननि प्रतिपादिंचि, निखिलजगत्तु न कापरमात्मये आत्मयनियु; समस्त जगत्तु आ परमात्मकु शरीरम नियु; कावुन 'तत्वमसि' अनुचोटगल 'त्वम्' (नीवु) अनुपदमुचे बोधिंपदगिनदिकूड जीवुडु शरीरमुगाकल परब्रह्ममेननियु; ई विधमुग सर्वमु ब्रह्मात्मकमेननि प्रतिज्ञ चेसिन विषयमु - 'तत्त्व- मसि' (तत् \= आ परब्रह्ममु आत्मगा कलवाडवु, त्वं\= नीवु, असि \= अयि उन्नावु ) . 'निवापरब्रह्मात्मकुडवु' अनि जीवविशेषमैन श्वेत केतुवुनंदु पर्यवसिंपजेयबडिनदि.
+वेदार्थ संग्रहः
+
+प्रकारमुलुगा (अपृथक्सिद्धविशेषणमुलुगा) गल ब्रह्ममुने बोधिं चुचुन्न वनियु तॆलिसिकॊनुचुन्नारु.
+
+संस्थाः – अनगा संस्थानमुलु अनगा रूपमुलनि भावमु.
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+'सर्वेषांतु सनामानि कर्हाणिच पृथक् पृथक् : वेद शब्देभ्य एवादौ पृथक संस्थाश्च निर्ममे || '
+
+संस्थाः\=संस्थानानि. रूपाणिति यावत् श्री
+
+मिदि-
+\=
+1. सः \= आ परमात्म; सर्वेषां \= समस्त वस्तुवुलकु; पृथक् पृथक् \= वेरुवेरुग; नामानि पेर्लनु; कर्माणिच \= कर्ममुलनु
+
+\= (क्रियलनु); पृथक् संस्थाश्च वेरुवेरुरूपमुलनुगूड; वेद शब्देभ्यएव - वेदशब्दमुलनुंडिये; निर्ममे \= निर्मिंचॆनु.
+\=
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3526,9 +3726,24 @@ Manu says, ‘In the beginning He created the names of all actions and the diffe
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+भगवानुडगु पराशरमहर्षिकूड (विष्णुपुराणमुन) इट्लु
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-विवरणमु:- सद्विद्याप्रकरणमंदलि 'तत्त्वमसि' अनु उप संहाररूपमगु महावाक्यमुकूड मुख्यमुग परब्रह्मप्रतिपादक मेननि निरूपिंचुटकुमुंदु 'सन्मूलाः सोम्यः ' इत्यादिवचनमु, “ऐतदात्म्यमिदं सर्वम्, तत्सत्यम्' 'तत्त्वमसि श्वेतकेतो!' अनु मूडु वाक्यमुलकु एकवाक्यत (एकतात्पर्यबोधकत्वमु) कलदनि प्रतिपादिंपबडुचुन्नदि.
+आहच भगवान् पराशर्म
+(1–21) इति;
+
+'नाम रूपंच भूतानां कृत्यानांचप्रपंचनम् |
+
+वेदशब्देभ्य एवादौ देवादीनां चकारसः॥ '
+
+(वि. पु. 7-5-63)
+
+2. भूतानां \= प्राणुलकुनु, देवादीनांच \= देवतलुमुन्नगु वारिकिनि; नामरूपं \= पेर्लनु, रूपमुलनु; कृत्यानां \= कर्म मुलयॊक्क; प्रपंचनं - विस्तारमुनु (विभागमुनु) वेदशब्देभ्य एव \= वेदमुलंदलिशब्दमुल नुंडिये; सः \= आ परमात्म; चकार \= कल्पिंचॆनु.
+\=
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3590,9 +3805,28 @@ Bhagavan Parashara says, ‘In the beginning he set forth names, forms and dutie
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+चॆप्पॆनु. (नामरूपंचभूतानां) “प्राणुल यॊक्क नामरूपमु लनु, वाटिवाटि कर्ममुलनु (क्रियलनु) वेदशब्दमुलनुंडिये वेरु वेरुग कल्पिंचॆनु. देवादुलकुकूड इट्ले कल्पिंचॆनु. ई विषय मुने 'वेदमु_‘सूर्याचंद्रमसौ धाता यथापूर्वमकल्पयत्' 'सूर्यचंद्रुलनु ब्रह्म पूर्वमुवलॆने कल्पिंचॆनु' अनि चॆप्पु चुन्नदि. सूर्यादुलनु वॆनुकटिवलॆने कल्पिंचि, नामरूपमुलनु कूड वॆनुकटिवलॆने कल्पिंचॆननि भावमु.
+विवरणमु:- ई ग्रंथमुचे भगवद्रामानुजुलु लौकिक शब्दमु लकुनु, वैदिकशब्दमुलकुनु परब्रह्ममे चिवरिकि वाच्यार्थमनि चॆप्पु चुन्नारु.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-'सन्मूलाः' अनु वचनमुचे समस्त प्रजलु परमात्मनु कारण मुगा कलिगियुंडि, परमात्मनाश्रयिंचि, परमात्मचे नियमिंप बडुचु, सत्पदार्थमगु परमात्मने याधारमुगा कलिगियुन्नार नियु, अंदुवलनने समस्त प्रपंचमु परब्रह्मात्मकमु अनि 'ऐतदात्म्यमिदं सर्वम् ' (इदं सर्वं \= ई समस्तमु, ऐतदा_ त्म्यम् \= परमात्मये आत्मगा कलदि) अनु वचनमुचे प्रतिपादिंचि, 'तत्त्वमसि' अनुचोट ‘त्वम्' (नीवु) अनु पदमुचे निर्देशिंपबडिन जीवविशेषमैन श्वेतकेतुवुकूड 'तत्' (आ परब्रह्ममेननि सद्विद्या प्रकरणमु मुगिंपबडिनदि.
+श्रुतिश्च - 'सूर्याचंद्रमसौ धाता यथापूर्वम्
+
+अकल्पयत्' इति.
+सूर्योदीन् पूर्ववत् परिकल्प्य
+
+नासूनिचपूर्ववत्' चकार इत्यर्थ
+
+पूर्वम् \= पूर्वपूर्वकल्पमुलंदुन्नट्लुगने; अकल्पयत् \= सृजिं - चॆनु.
+
+त
+
+3. धाता - हिरण्यगर्भुनियंतर्यामियगु परमात्म; सूर्या चंद्रमसौ — सूर्युडु, चंद्रुडु अनु ग्रहमुलनु; यथा
+वेदार्थ संग्रहमु
+115
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3688,7 +3922,7 @@ Thus the identity between the world and Brahman is explained. On this ground tha
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-इक्कड 'तत्सत्यम्' (अदि सत्यमु) अनुटचे ब्रह्मात्मकमैन समस्त प्रपंचमुनकु सत्यत्वमे उदोषिंपबडिनदि तप्प - जगन्मिथ्या त्वमॆंतमात्रमु प्रसक्तमुकालेदनि स्पष्टमुग तॆलियुचुन्नदि.
+अद्वैतमतमु ननुसरिंचि - तत्-त्वम् ' अनु रॆंडु पदमुल लोनु 'तत्' अनु पदमु सर्वज्ञत्वादुलतो कूडिन चैतन्यमुनु बोधिंचुचुन्नदि. 'त्वम् ' अनु पदमु अंतःकरणादि विशिष्टमुनु बोधिंचुचुन्नदि. ई रॆंडुनु ऒक्कटेननुट कुदरदु कनुक सर्वज्ञ त्वादि धर्ममुल विडचि केवल चैतन्यरूपार्थमे 'लक्षणाशक्ति' द्वार मुन चॆप्पबडुचुन्नदि. अनगा निच्चटि तत्-त्वम् पदमुलु तमतम यर्थमुललोनि कॊंत भागमुनु विडचि कॊंत यर्थमुने लक्षणद्वारा बोधिंचुचुन्नवि. कनुक दीनिनि भागलक्षण लेक जहदजहल्लक्षणयनि वारु व्यवहरिंचिरि, ई विषयमु मुंदुमुंदु मरिकॊंत विव
 </details>
 
 <details><summary>मूलम्</summary>
@@ -3744,12 +3978,46 @@ Since all entities are real only as the effects of Brahman and as ensouled by Br
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- ईविधमुग जगत्तु - ब्रह्ममु अनु ई रॆंडिटि किनि अभेदमु (एकत्वमु) निरूपिंपबडिनदि. दीनिवलन 'ऒकटि' तॆलि युटचे 'अन्नि यु' तॆलियबडुननुट कुदर्पबडुचुन्नदि. सम स्त मु_.परब्रह्ममुनकु कार्यमु (ब्रह्ममुनुंडि पुट्टिनदि) कनुक परब्रह्मात्मकमगुटचेतने सत्यमगुचुन्नदि. वेरुगकादु. ई अभि प्रायमे ‘तत्-सत्यम्' (अदि-सत्यमु) अनुवचनमुचे चॆप्पबडि नदि. उपनिषद्दृष्टानमुन समस्तमगु मृद्विकारमु--मृत्तु वलन एर्पडिनदगुटचेतने 'सत्यमु' अनुनदिकूड सिद्धिंचुचुन्नदि.
+ए
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-ई विधमुग सद्विद्याप्रकरणमंतयु ब्रह्ममुनु उपा दाननिमित्त कारणमुलुगा कलिगि, ब्रह्मात्मकमैन ई समस्त जगत्तु सत्य मनिमात्रमे प्रमाणिंचुचुन्न दि तप्प मायावादुलु व्याख्यानिंचु नट्लु इच्चट जगन्मिथ्यात्वमु लेशमात्रमैन व्यक्तमगुटलेदनि निरू पिंपबडिनदि.
+मू॥ एवम् – जगद्य्रह्मणोरनन्यत्वं प्र्रापंचितम्. तेन एकेन ज्ञानेन सर्वस्यज्ञातता उपपादिता भवति. सर्वस्य ब्रह्मकार्यताप्र्रातिपादनेन तदात्मकतयैन सत्यत्वं नान्य थेति..."तत्सत्यम्" इत्युक्तम्. यथा दृष्टार्ते सर्वस्य मृद्विकारस्य मृदात्मनैव सत्यत्वम्.
 
-||
-||
+विवरणमु:- छांदोग्यप्रघट्टकमुन नीयबडिन मृदृष्टान मुनु समन्वयिंचि जगत्सत्यत्वमुनु निरूपिंचुटद्वारा जगन्मि थ्यात्ववादमुनु भगवद्रामानुजुलु निराकरिंचुचुन्नारु. समस्त जगत्तु पूर्वमु पेर्कॊनबडिनट्लु ब्रह्ममुनकु प्रकारमै *(*वेरुग सिद्धिंपनी विशेषणमै) ब्रह्मात्मकमैयुन्न दिकनुक ईविधमुग शरीर शरीरि भावमूलमगु नभेदमु, जगत्तुनकु - ब्रह्ममुनकु सिद्दिंचु चुन्नदनि विस्तारमुग निरूपिंपबडिनदि. 'तत्त्वमसि' अनुचोटुनगल
+116
+
+वेदार्थ संग्रहः
+
+तत्त्वम् पदमुलु कूड कारणत्व विशिष्ट ब्रह्ममुनु —— कार्यविशिष्ट ब्रह्ममुनु बोधिंचुचुन्नवि कावुन, रॆंडुनु ऒके अर्थमुनु बोधिंचु नवगुटचे मुख्यमुगने सामानाधिकरण्यमु कुदुरुचुन्नदि. ईविध मुग कारणमु...कार्यमु (जगत्तु) ऒके ब्रह्ममु कनुक, कारणमु तॆलिसिनचो कार्यमु तॆलियुटलो ऎट्टि अनुपपत्ति लेदु कावुन 'एक विज्ञा नेन' (ऒकटि तॆलियुटचे) 'सर्वविज्ञानम्' (अन्नियु तॆलियुट) कूड कुदुरुचुन्नदि. इट्ले कारणमैन ब्रह्ममु सत्यमैनट्लुग, कार्यमु कूड (चिदचिदात्मक प्रपंचमुकूड) आ ब्रह्ममे कनुक सत्यमे ननियु, मृद्दृष्टान्तमुकूड कारणं- कार्यमुलकु अनन्यत्वमु (अभे दमु)नु - मृत्तु वलॆ-मृत्तुनुंडिपुट्टिन घटशरावादि कार्यजातमु कूड सत्यमे अयिनट्लु कारणमगु ब्रह्ममुवलॆ तत्कार्यमैन जगत्तु कूड सत्यमेननि निष्कर्षिंचुचुन्नदनियु स्पष्टपरुपबडिनदि.
+
+इच्चट नी विशेषमु तॆलियवलयुनु
+
+विवरिंपबडिन छांदोग्य सद्विद्याकरणमु चे 'विशिष्टाद्वैतमे' षड्विधतात्पर्यलिंग पुरस्सरमुग निरूपिंपबडु चुन्नदनि यॆरुगवलयुनु. एदेवियॊक प्रघट्टकमुनकु तात्पर्य मेमियनि निर्णयिंचुटकु षड्विधमुलगु लिंगमुलु (विशेषनिरूपकलक्ष णमुलु) उंडवलयुननि शास्त्रकार मर्याद. अवि. 1. उपक्रमोप संहारमुलु 2. अभ्यासमु 3. अपूर्वता 4. फलमु 5. अर्थवादमु
+
+प्रस्तुत सद्विद्याप्रकरणमुन नीलक्षणमुलु ई क्रिंदि विधमुग समन्वयिंचुचुन्नवि.
+
+1. ‘सदेवसोम्यः' इत्यादि वाक्यमु, भगवानुडु अभिन्न निमि त्तोपादान कारणमनियु, दीनिकुपयोगिंचु सर्वज्ञत्वमु, सर्वशक्ति मत्त्वमु मुन्नगु गुणमुलुन्नवनि तॆलुपुचुन्न दिकावुन, सविशेष
+> > > > > > > > > > > > "
+
+ब्रह्मपरमेननि उपक्रममु तॆलियजेयुचुन्नदि. उपसंहारमुन (चिट्टचिवर)गल 'तत्त्वमसि' अनु महावाक्यमु, तत् - त्वम् पदमु
+
+- लु समानाधिकरणमुलै विशिष्टब्रह्ममुनु बोधिंचुनवियै एकार्थक मुलु कनुक, विशिष्टाद्वैत बोधकमु. सूक्ष्म चिदचिद्विशिष्टमगु कारण ब्रह्ममु.—स्थूल चिदचिद्विशिष्टमगु कारणब्रह्ममु ऒक्कटेननि बोधिंचुचुन्नदि.
+
+2. ई विशिष्टाद्वैतबोधकमगु 'तत्त्वमसि' अनु महावाक्यमु पलुसारुलु चॆप्पबडिनदि कनुक अभ्यासमु *(*आवृत्ति) कलदु. अभ्यास मनगा ऒके विषयमुनु पलुमारुलु चॆप्पुट.
+
+3. चिदचिदात्मक
+प्रपंचमु परब्रह्ममुनकु प्रकारमु (अपृथक् सिद्धविशेषणमु) अनि प्रमाणांतर प्रतिपन्नमुकानि विषय मु चॆप्पबडुटचे अपूर्वतकलदु.
+
+4. इदि यॆरिगिनवारिकि 'तस्यतदेवचिरम्' इत्यादिग मोक्ष फलमु चॆप्पबडुटचे फलमु कलदु.
+
+5. ई विषयमंतयु पितापुत्रुल संवादमुग नुपनिषत्तुलो चॆप्पबडिनदिकावुन अर्थवादमुन्नदि. प्रशंस लेक निंदनु बोधिंचु वाक्यमु अर्थवादमु)
+
+6. ई विषयमुनने ब्रह्ममुतो पाटु ब्रह्ममु कारणमु गा कलिगि, ब्रह्ममुनकु कार्यमैन जगत्तुनु सत्यमेननि मृद्दृष्टा न्त मुचे नुपन्यसिंपबडिनदि कनुक 'उपपत्ति' (युक्ति) कूडकलदु. ईविधमुग षड्विध तात्पर्य लिंगमुलबट्टि भगवद्रामानुजाभिमत मगु 'विशिष्टाद्वैतमे' सद्विद्याप्रकरणतात्पर्यसिद्धमनि पर्यवसिंचु चुन्नदि.
 </details>
 
 <details><summary>मूलम्</summary>

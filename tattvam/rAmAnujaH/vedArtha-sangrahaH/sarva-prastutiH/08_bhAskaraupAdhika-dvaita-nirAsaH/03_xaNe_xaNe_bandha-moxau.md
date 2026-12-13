@@ -93,30 +93,10 @@ title = "०३ क्षणे क्षणे बन्ध-मोक्षौ"
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-[^222_240] Similarly it would follow that since Brahman cannot be cut off, He would remain connected with the adjuncts in his entirety.
-[^222_240]: 240. In other words: the finite character of the space enclosed in a jug cannot be separated from the main space: the main space contains the finitized extent so that, in its entirety, the main space is restricted: it can never transcend this extent. -But the particular place in space connected with the jug differs from all other places in space.
-
-</details>
-
 <details><summary>rAjagopAla</summary>
 
 We reply: "Ether is a single (non-composite) thing and becomes connected with the pot and the like by means of a part or region in it.
 
-</details>
-
-<details><summary>rAghavAchAr</summary>
-
-Similarly Brahman being invisible, the limiting conditions must condition Brahman itself.
-
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-वेदार्थ संग्रहः
-
-नुन्न -जीवुलयंदलि दोषमुलॆव्वियु, उपाधिसंबंधमॆंतमात्रमु लेनि परब्रह्ममंदु तगुलुकॊनवु.'-अनियन्न चो— इदि कुदरदु. ऎट्टि अवयवमुलु लेनि दै मुक्कलुगा परिमितत्वमुनु (अंशमुलनु) कल्पिंचुटकु वीलुकानि, आकाशमुनकु घटमु मुन्नगु वस्तुवुलचे भागमुल कल्पिंचुट कुदरदुकदा! कनुक, अट्टि आकाशमुतोडने घटमु मुन्नगु वस्तुवुलु दग्गरगा चेरियुन्नवनि चॆप्पवलसियुन्नदि, कनुक परब्रह्ममुकूड (आकाशमु वलॆने) उपाधुलचे विभजिंचुट कवकाशमुलेनिदिकनुक, ब्रह्ममुनके (देहादि) उपाधुलयॊक्क सं सर्गमु एर्पडवलसियुंडुनु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -250,16 +230,6 @@ So, when the pot is moved (from one place to another), it is some other region (
 
 If you maintain that the part of space conditioned by the jar is distinct from other parts of space, a fresh difficulty crops up. The universal space is one and the jar is not fixed to any one part of it. If the jar is moved, it conditions different parts of space at successive moments without any fixities of conjunction to or separation from any part of space. On the same principle, the limiting machinery, the cause of bondage, when in motion must come in conjunction with different parts of Brahman without any fixity of association. These parts are ex-hypothesi mutually distinct. The upshot of this is the implication that the limiting condition is actually in conjunction with Brahman invariably, not with any particular part thereof and that every moment, when the limiting physical machinery of the body is in motion, there must be spontaneous release and bondage respectively for the part of Brahman from which the machinery moves and the part of Brahman to which it moves.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-विवरणमु:- इक्कड घटादि वस्तु प्रदेशमुलचे परिच्छिन्नमु लैन (परिमितत्वमुनु पॊंदिन) आकाशमुल वंटिवारु जीवुलुकागा, उपाधुल संबंधमॆंतमात्रमु लेनि 'महाकाशमु' वंटिदि पर ब्रह्ममु. परिच्छिन्न प्रदेशमुलंदलि आकाशमुलंदुगल गुणदोष मुलु महाकाशमुनकु अंटनट्ले, ब्रह्ममंदु देहाद्युपाधुल सं बंधमुचे नेर्पडिन विभिन्न जीवुलंदुगल दोषगुणमुलु, उपाधि सं बंधमुलेनि ब्रह्ममंदु अंटवनि पूर्वपक्षतात्पर्यमु. ई घटा काश दृष्टान्त समन्वयमुनु शांकरमत विवेचन संदर्भमुन 'अवच्छेद’वादमुनु विवरिंचुनप्पुडु चूपिंचुट जरिगिनदि. 50, 51 पुटलु चूडनगुनु.
-
-मू॥ "घटसंयुक्ताकाशस्त्रदेशः
-अन्यस्मादाकाशस्त्रदेशाद् भिद्यते"--इतिचेत्, आकाशस्य एक न्यैवस्त्र देश भेदेन घटादि संयोगात्, घटादौगच्छति, तस्यचप्रदेशस्य अनियम इति, तद्वद्-ब्रह्मण्ये वस्त्र देश भेदानियमेन उपाधि संसर्गात्. उपाधौगच्चति संयुक्त वियुक्त ब्रह्मप्रदेश भेवाच्च ब्रह्मण्येवउपाधि संसर्गः क्षणेक्षणेबरीधो मोक्षर्च भवति इति सनः परिहसन्ति |
-वेदार्थ संग्रहमु
-223
 </details>
 
 <details><summary>मूलम्</summary>

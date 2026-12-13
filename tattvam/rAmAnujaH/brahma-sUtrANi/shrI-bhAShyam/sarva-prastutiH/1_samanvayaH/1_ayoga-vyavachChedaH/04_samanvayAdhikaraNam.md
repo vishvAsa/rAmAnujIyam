@@ -1259,7 +1259,7 @@ Or (does he hold) that both of them are to be found in one thing which is capabl
 
 <details><summary>ललित-कृष्णः</summary>
 
-अथवा दोनों प्रकार के आकारों में भेदाभेद तात्पर्य है ? पहिली बात - " व्यक्तिगत भेद और जातिगत अभेद में एक ही वस्तु की द्वयात्मकता नहीं है ( जाति और व्यक्ति एक पदार्थ नहीं हैं) यदि जाति और व्यक्ति को एक ही वस्तु मानते हो तो" आकारभेद से अविरोध वाली बात का श्राग्रह छोड़ना होगा, क्योंकि एक ही पदार्थ में वैलक्षण्य और अवलक्षण्य, दोनों नितांत विरुद्धतायें हो नहीं सकतीं ऐसा पहिले भी कह चुके हैं।
+अथवा दोनों प्रकार के आकारों में भेदाभेद तात्पर्य है ?
 </details>
 </details>
 
@@ -1300,7 +1300,7 @@ In the first alternative, distinction belongs to the individual and non-distinct
 
 <details><summary>ललित-कृष्णः</summary>
 
-दूसरी बात में परस्पर विजातीय दो आकार, उपलब्धि के विषय नहीं हो सकते।
+पहिली बात - " व्यक्तिगत भेद और जातिगत अभेद में एक ही वस्तु की द्वयात्मकता नहीं है ( जाति और व्यक्ति एक पदार्थ नहीं हैं)
 </details>
 </details>
 
@@ -1339,7 +1339,7 @@ And should you say that the genus and individual together constitute one thing o
 
 <details><summary>ललित-कृष्णः</summary>
 
-जाति और व्यक्ति की आश्रयभूत तीसरी वस्तु का अस्तित्व मानने से भी, अभेद का प्रतिपादन नहीं होता, क्योंकि -- जव वे दोनों ही परस्पर विलक्षण है तो, तीसरी की विलक्षणता भी स्वाभाविक है। दोनों आकारों से विशिष्ट तीसरी वस्तु में आकार भेद से द्वैताद्वैत भाव मानने से संशय होता है कि अपने से विलक्षण, अपने आश्रय को, वे दोनों आकार, अपने विरुद्ध दोनों धर्मों में, समाविष्ट कैसे कर सकेंगे ?
+यदि जाति और व्यक्ति को एक ही वस्तु मानते हो तो" आकारभेद से अविरोध वाली बात का श्राग्रह छोड़ना होगा,
 </details>
 </details>
 
@@ -1373,6 +1373,10 @@ We have moreover remarked already that difference in characteristics and its opp
 <details><summary>रङ्ग-वरदौ (En)</summary>
 
 It has been already stated that it is contrary to reason for one and the same thing to have its own peculiar characteristics and (also) their opposites.
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+क्योंकि एक ही पदार्थ में वैलक्षण्य और अवलक्षण्य, दोनों नितांत विरुद्धतायें हो नहीं सकतीं ऐसा पहिले भी कह चुके हैं।
 </details>
 </details>
 
@@ -1412,6 +1416,10 @@ On the second alternative we have two aspects of different kind and an unknown t
 <details><summary>रङ्ग-वरदौ (En)</summary>
 
 And, in the second alternative, there are two forms which are mutually contradictory, and the thing with which they are associated is unknown. Hence, even if a third form (other than the jati or genus, and the vyakti or the individual) be admitted, there would be only the proving of the mutual distinction between (all) the three forms, but no (proving of the) absence of distinction (between them).
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+दूसरी बात में परस्पर विजातीय दो आकार, उपलब्धि के विषय नहीं हो सकते। जाति और व्यक्ति की आश्रयभूत तीसरी वस्तु का अस्तित्व मानने से भी, अभेद का प्रतिपादन नहीं होता, क्योंकि -- जव वे दोनों ही परस्पर विलक्षण है तो, तीसरी की विलक्षणता भी स्वाभाविक है।
 </details>
 </details>
 
@@ -1459,7 +1467,7 @@ If it be said that that non-contradiction (between distinction and non-distincti
 
 <details><summary>ललित-कृष्णः</summary>
 
-तीनों वस्तुओं को अविलक्षण मानकर भी, ऐसा कैसे संभव हो सकेगा ? दोनों आकार और उसके आकार की विलक्षणता मानने के लिए, किसी चौथी वस्तु के अस्तित्व की कल्पना करनी पड़ेगी जिससे अनवस्था होगी।
+दोनों आकारों से विशिष्ट तीसरी वस्तु में आकार भेद से द्वैताद्वैत भाव मानने से संशय होता है कि अपने से विलक्षण, अपने आश्रय को, वे दोनों आकार, अपने विरुद्ध दोनों धर्मों में, समाविष्ट कैसे कर सकेंगे ?
 </details>
 </details>
 
@@ -1496,6 +1504,10 @@ If it be said that that non-contradiction (between distinction and non-distincti
 <details><summary>Thibaut</summary>
 
 And much less even are they able to do so if they are viewed as non-different from the thing which is their substrate.
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+तीनों वस्तुओं को अविलक्षण मानकर भी, ऐसा कैसे संभव हो सकेगा ? दोनों आकार और उसके आकार की विलक्षणता मानने के लिए, किसी चौथी वस्तु के अस्तित्व की कल्पना करनी पड़ेगी जिससे अनवस्था होगी।
 </details>
 </details>
 
@@ -3380,7 +3392,7 @@ But that (other kind of) passage, which relates to activity and cessation from a
 
 <details><summary>ललित-कृष्णः</summary>
 
-ऐसा अद्भुत ब्रह्म कैसे प्राप्त हो सकता है?
+ऐसा अद्भुत ब्रह्म कैसे प्राप्त हो सकता है? ऐसी आकांक्षा होने पर- "ब्रह्मवेत्ता परंतत्व को प्राप्त करता है "आत्मा की ही दृष्टव्य रूप से उपासना करनी चाहिए" इत्यादि वाक्य में "वेदन" आदि शब्द बोध्य उपासना ही, प्राप्तब्य ब्रह्म के उपाय रूप से विहित है।
 </details>
 </details>
 
@@ -3416,6 +3428,10 @@ The case is like that of a man who has been told 'There is a treasure hidden in 
 <details><summary>रङ्ग-वरदौ (En)</summary>
 
 This (utility of the teaching given by Vedanta) is analogous to the case of a person who, on hearing the statement that there is hidden treasure in his house, comes to know of the existence of (such a) hidden treasure, (thereby) becomes pleased, and then tries to get at it.
+</details>
+<details><summary>ललित-कृष्णः</summary>
+
+जैसे कि कोई व्यक्ति-' अपने घर में धनगड़ा है" इस बात को जानकर प्रसन्नता से उसे निकालने के लिए प्रयत्नशील होता है।
 </details>
 </details>
 
@@ -3473,8 +3489,7 @@ It is also analogous to this other case:-A young prince, while engaged in play w
 
 <details><summary>ललित-कृष्णः</summary>
 
-ऐसी आकांक्षा होने पर- "ब्रह्मवेत्ता परंतत्व को प्राप्त करता है "आत्मा की ही दृष्टव्य रूप से उपासना करनी चाहिए" इत्यादि वाक्य में "वेदन" आदि शब्द बोध्य उपासना ही, प्राप्तब्य ब्रह्म के उपाय रूप से विहित है।
-जैसे कि कोई व्यक्ति-' अपने घर में धनगड़ा है" इस बात को जानकर प्रसन्नता से उसे निकालने के लिए प्रयत्नशील होता है।
+तथा जैसे - कोई राजकुमार बालकों के साथ खेलता हुआ राजमहल से निकल कर खो जाता है, राजा उसे जानता है, पर वह अबोध होने के कारण पिता को नहीं जानता, वह कदाचित् किसी श्रेष्ठ विद्वान ब्राह्मण द्वारा पोषित और वेदशास्त्र का पारंगत होकर जब वयस्क होता है, तब किसी व्यक्ति द्वारा "सर्वलोकाधिपति, गाभीर्यं औदार्य वात्सल्य-सौशील्य-शौर्य- वीर्य - पराक्रम आदि गुणों संपन्न तुम्हारे पिता खोये हुए तुम्हें देखने के लिए महल में आकुल हैं" ऐसा सुनते ही "तो मैं जीवित पिता का पुत्र हूं, मेरे पिता वैभव संपन्न है" हर्ष विभोर हो जाता है
 </details>
 </details>
 
@@ -3513,7 +3528,7 @@ The king also, on hearing that his own son is alive, is healthy, is beautiful to
 
 <details><summary>ललित-कृष्णः</summary>
 
-तथा जैसे - कोई राजकुमार बालकों के साथ खेलता हुआ राजमहल से निकल कर खो जाता है, राजा उसे जानता है, पर वह अबोध होने के कारण पिता को नहीं जानता, वह कदाचित् किसी श्रेष्ठ विद्वान ब्राह्मण द्वारा पोषित और वेदशास्त्र का पारंगत होकर जब वयस्क होता है, तब किसी व्यक्ति द्वारा "सर्वलोकाधिपति, गाभीर्यं औदार्य वात्सल्य-सौशील्य-शौर्य- वीर्य - पराक्रम आदि गुणों संपन्न तुम्हारे पिता खोये हुए तुम्हें देखने के लिए महल में आकुल हैं" ऐसा सुनते ही "तो मैं जीवित पिता का पुत्र हूं, मेरे पिता वैभव संपन्न है" हर्ष विभोर हो जाता है तथा वह राजा अपने पुत्र को निरोग, अतिसुन्दर- सर्वगुण संपन्न सुनकर कृतार्थ हो जाता है, उसे बुलवाने की चेष्टा करता है; प्रयास के बाद वे दोनों एक दूसरे से मिल जाते हैं [ ब्रह्म प्राप्ति संबंधी उपदेश भी इसी प्रकार है]
+तथा वह राजा अपने पुत्र को निरोग, अतिसुन्दर- सर्वगुण संपन्न सुनकर कृतार्थ हो जाता है, उसे बुलवाने की चेष्टा करता है; प्रयास के बाद वे दोनों एक दूसरे से मिल जाते हैं [ ब्रह्म प्राप्ति संबंधी उपदेश भी इसी प्रकार है]
 </details>
 </details>
 

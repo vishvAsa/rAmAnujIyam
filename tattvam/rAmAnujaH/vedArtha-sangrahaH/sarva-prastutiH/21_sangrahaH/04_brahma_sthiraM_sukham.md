@@ -46,6 +46,11 @@ This has been so stated in the sacred text, ‘He is rasa; attaining this rasa, 
 मू॥ तदेवं परस्य ब्रह्मणः अनवधिकातिशया संख्येय
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+
+विवरणमु:- लोकमुन सुखदुःखमुलकुगानि तटस्थबुद्धिकिगानि विषयमुले (आयायि वस्तुवुले) निमित्तमुलु. कनुक ए विषय मुनु पुरस्करिंचुकॊनि सुखमु लेदा दुःखमु पुट्टुचुन्नदनि भाविंतु मो अट्टि विषयमुलयॊक्क ज्ञानमे सुखमु लेदा दुःखमु तप्प — आयायि विषयज्ञानमुलकंटॆ वेरैन सुखदुःखमुलनुनवि एवियु लेवनि तात्पर्यमु. दीनिनिबट्टि सुखदुःखमुलु ज्ञानरूपमुलेननियु, सुखरूपमगु प्रीतिकूड ज्ञानमेननियु स्पष्टमगुचुन्नदि. मू॥एवं विधसुखरूपज्ञानन्य विशेषकत्वं ब्रह्मव्यतिरिक्त स्य वस्तुनः सातिशयम् अस्थिरंच, ब्रह्म णश्च अनवधिकाति - शयं स्थिरंच इति - 'आनंदोब्रह्म' इत्युच्यते। विषया यत्तत्वात् ज्ञानस्य सुखरूपतया ब्रह्मै वसुखम् |
+</details>
+
 <details><summary>मूलम्</summary>
 
 एवंविधसुखस्वरूप-ज्ञानस्य विशेषकत्वं ब्रह्मव्यतिरिक्तस्य वस्तुनः सातिशयमस्थिरं (सातिशयत्वमस्थिरत्वं) च ब्रह्मणस्त्वनवधिकातिशयं स्थिरं चेति ।
@@ -85,12 +90,6 @@ It may be asked here by way of objection, "What has been said would mean that ab
 
 (Objection): ‘It is maintained that absolute subordination is the highest joy for the soul. This is opposed to the understanding of the whole world. All sentient beings have independence as the highest object of desire. Dependence is extremely painful. Smrti also says, ‘All dependence on others is painful. All self-dependence is happiness (Ma. 4: 160)’ and again, ‘Service is a dog’s life. Therefore one should give it up (Ma. 4: 6)’.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-कल्याणगुणाकरस्य निरवद्यस्य अनन महाविभूते अन वधिकातिशय सौशील्य वात्सल्य सौंदर्य जलधेः सर्वशेषि. त्वात् ! आत्मनः शेषत्वात् प्रतिसंबंन्धितया अनुसं- धीयमानम्
-अनपधिकातिशयप्रीति विषयंसत् परं ब्रह्मैव एनमात्मानं प्र्रापयति इतिः
 </details>
 
 <details><summary>मूलम्</summary>
@@ -133,13 +132,6 @@ And this is characterised by entire dependence on the Supreme Self. The Smriti s
 
 In reality the nature of the self is that it is different from the body, that it is of the nature of consciousness and that in its essence it is subsidiary to the Supreme. When the individual forms a true conception of himself, he pursues ends that accord with that conception. That the nature of the self is consciousness is stated by the Smriti text, ‘The self is full of knowledge and is pure (Vi. Pu. 6:8:22)’. The Shruti texts like ‘He is the Lord of the universe (M.B.)’, propound that the individual self’s nature is to be subservient to the supreme Self. Therefore it is to be understood that, as the conception of oneself as lion or tiger is due to the misapprehension of the self arising from karma, even so is the conception oneself as self-dependent.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
-
-अनुवादमु:- ई विधमुग अपॊरमगु अतिशयमुतो *(*गॊप्प तनमुतो कूडिन लॆक्किंपनलविकानि कल्याणगुणमुलकु स्थानमैन वाडुनु, ऎट्टि दॊसगुलु लेनिवाडुनु, अनंतमगु महाविभूति कल वाडुनु, अंतुलेनि गॊप्पतनमुकल सौशील्यमु (गॊप्पवारिकि चिन्न
-वेदार्ध संग्रृहमु
-445
 </details>
 
 <details><summary>मूलम्</summary>
@@ -188,9 +180,9 @@ Therefore, the value of everything, other than the supreme Person, is due only t
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-वारिपट्ल गल सन्निहित प्रवृत्ति) नात्सल्यमु (पॆद्दलकु पिन्नलपट्ल गल पी99) सौंदर्यमु मुन्नगु गुणमुलकु समुद्रमुवलॆ स्थान मैनवाडुनु, अयिन आ परमात्मये समस्तमुनकु 'स्वामि' (शेषि) कनुक, जीवुडु शेषुडु (दासुडु) कनुकनु, आ परमात्मकु चॆंदिन वाडननु संबंधज्ञान पुरस्सरमुग ध्यानिंपबडिनदै, अपरिमित मगु प्रेमकु (परितुष्टिकि) आस्पदमैन परब्रह्ममे अतनि नुद्देशिंचि (जीवुनुद्देशिंचि) तनकु ताने पॊंदिंचुकॊनुनु अनि.
+तदिदमाह..‘रसोवैसः, रसंह्येवायं लब्ध्वा आनंदीढवति' इति. ब्रह्मैव सुखमिति ब्रह्मलद्ध्वासुखी भवतीत्यर्थः॥ परमपुरुषः स्वेनैव स्वयम् अनवधिकाति-
 </details>
 
 <details><summary>मूलम्</summary>
@@ -252,9 +244,14 @@ After thus determining the variability and relativity of the nature of empirical
 
 </details>
 
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+अनुवादमु:- इट्टि सुखस्वरूपमगु ज्ञानमुनकु ब्रह्ममु कंटॆ वेरैन वस्तुवुवलन कलुगु विशेषमु परिमितमु, तक्कुवकालमु मात्रमे उंडुनदि. ब्रह्ममुवलन कलुगु विशेषमु निरवधिकमै स्थिरमैनदि (कनुकने) 'आनंदमे ब्रह्मम'नि चॆप्पबडुचुन्नदि. सुख रूपमगु ज्ञानमनुनदि विषयमुन कधीनपडियुन्नदि कनुक, (ज्ञान मुनकु विषयमैन) ब्रह्ममे सुखमु. (उपनिषत्तु) दीनिने इट्लु चॆप्पुचुन्नदि-‘रसमे आ परमात्म, रसमुने पॊंदि *(*जीवुडु) आनं दिंचुचुन्नाडु.' (तै..) अनि, ब्रह्ममे सुखमनियु, ब्रह्ममुनु पॊंदि आनंदिंचुचुन्नाडनि यर्थमु. पुरुषोत्त मुडगु श्रीमन्ना रायणुडु तनचेत ताने अपारमगु नतिशयमुतोकूडि सुखमैनवा डै इतरमुनकुकूड सुखमगुचुन्नाडु. सुखस्वरूपमु समानमे कदा! ब्रह्ममु ऎव्वनि ज्ञानमुनकु विषयमगुनो आतडे सुखमु कलवाडगुननि यर्थमु.
+</details>
+
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
 
-विवरणमु:- इक्कड भगवंतुनकु नेनु शेषुडनु (दासुडनु) अनु अनुसंधानमे जीवुनकु प्रीतिकरमनि चॆप्पबडिनदि.
+शयसुखस्सन् परस्यापि सुखं भवति, सुखरूपत्वाविशे.... षात्, ब्रह्मयस्यज्ञानविषयोभवति सनुखीधवति इत्यर्थंगा
 </details>
 
 <details><summary>मूलम्</summary>

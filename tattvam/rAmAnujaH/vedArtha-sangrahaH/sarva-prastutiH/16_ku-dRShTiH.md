@@ -58,7 +58,7 @@ title = "१६ कुदृष्ट्य्-अनादरणीयता"
 
 <details><summary>rAjagopAla</summary>
 
-This means: He can be attained only by devotion which has gradually developed in strength, in accordance with what has been said before. This is the path indicated in all the srutis whose meaning has been made clear by ancient commentaries on the Veda and the Vedanta and approved, without exception, by holy persons such as Bhagavan Bodhayama, Tanka, Dramida, Guhadeva, Kapardi and Bharuchi. V. The validity of sources of knowledge (Pramana) and the arguments to prove that Narayana is the ultimate cause. By this (exposition of right doctrine), Charvakas, Buddhists, the followers of Kanada and Goutama, Jains, and the followers of Kapila and Patanjali, who are all unbelievers in the Veda, have been refuted, along with those who hold heterodox views, while believing in the authority of the Veda. Even among those who believe in the authority of the Veda, those whose vision is blind to a knowledge of the true nature of things are considered by Manu as on the same footing as those who do not acknowledge the authority of the Veda. "Those smritis which do not acknowledge the authority of the Veda and those again that are heterodox in their vision (kudrishti)-all these are of no avail after death;
+This is the path indicated in all the srutis whose meaning has been made clear by ancient commentaries on the Veda and the Vedanta and approved, without exception, by holy persons such as Bhagavan Bodhayama, Tanka, Dramida, Guhadeva, Kapardi and Bharuchi. V. The validity of sources of knowledge (Pramana) and the arguments to prove that Narayana is the ultimate cause. By this (exposition of right doctrine), Charvakas, Buddhists, the followers of Kanada and Goutama, Jains, and the followers of Kapila and Patanjali, who are all unbelievers in the Veda, have been refuted, along with those who hold heterodox views, while believing in the authority of the Veda. Even among those who believe in the authority of the Veda, those whose vision is blind to a knowledge of the true nature of things are considered by Manu as on the same footing as those who do not acknowledge the authority of the Veda. "Those smritis which do not acknowledge the authority of the Veda and those again that are heterodox in their vision (kudrishti)-all these are of no avail after death;
 
 </details>
 
@@ -176,6 +176,11 @@ The philosophical approach developed herein is one that has been presented by th
 
 विवरणमु:- चारु \= अंदमैन (इंपैन वाक् \= वाक्कु कल वाडु चार्वाकुडु. नास्तिकदर्शनमुनकु मूलकर्त. शाक्युडनगा बुद्धुडु. वीरिरुवुरुनु वेदप्रामाण्यमुनु पूर्तिगा निराकरिंचिनवारु कनुक 'वेदबाह्युलु'. गौतमुडु-अक्षपादुडु_कपिलुडु_पतंजलि अनुवारु क्रममुग न्याय वैशेषिक-सांख्य-योगदर्शनमुलकु प्रवर्तकुलु. वीरु वेदप्रामाण्यमु नंगीकरिंचिननु - वेदमुलु पौरु षेयमुलनि अंगीकरिंचिनवारु कनुकनु वेदविरुद्धमगु तर्कमु नाश्रयिंचिनवारु कनुकनु, वेदबाह्युलु. जिनमुनि जैनमत व्यव स्थापकुडु. वेदप्रामाण्यमु नंगीकरिंपमि वेदबाह्युडु. 'इक- वेद मुल प्रामाण्यमुनु, वाटि अपौरुषेयत्वमुनु अंगीकरिंचिन वारय्युमु वेदवाक्यतात्पर्यमुनु स्वकपोल कल्पनमुलचे तल
 er
+
+वेदार्थ संृहमु
+301
+
+क्रिंदुलु चेसिनवारु कनुक भगवत्पादशंकर - भास्कर-यादवादुलु कूड निराकरिंपबडिनारनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -228,14 +233,6 @@ er
 
 This is the meaning:- Only those whose essential nature is true sattvam untainted by any trace of rajas and tamas - only they interpret the right spirit of the Veda and have an understanding of the real significance of the Veda. So also has it been said in the Matsya Purana:- "Some kalpas (cosmic periods equal to a day of Brahma) are mixed, some are sattvika, some again are rajasa, while others are tamasa.
 
-</details>
-
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
-
-वेदार्थ संृहमु
-301
-
-क्रिंदुलु चेसिनवारु कनुक भगवत्पादशंकर - भास्कर-यादवादुलु कूड निराकरिंपबडिनारनि तात्पर्यमु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -452,8 +449,6 @@ So has it been said by Bhagavan:- Neither among the beings on the earth, nor aga
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
 शेष्वेवयोगसंसिद्धाः गमिष्यन्ति परांगतिम् ॥
-
-संकीर्णेषु सरस्वत्याः, पितॄणाम्..." इत्यादि ॥
 </details>
 
 <details><summary>मूलम्</summary>
@@ -523,6 +518,8 @@ The Sruti says :- "He who first created Brahma and He who conveyed the Vedas to 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+संकीर्णेषु सरस्वत्याः, पितॄणाम्..." इत्यादि ॥
 
 अनुवादमु:- वेदमुल नाश्रयिंचिनवारैनप्पटिकिनि यथार्थ मैन वस्तुवुनु विपरीतमुग दर्शिंचुवारु वेदबाह्युलतो वेद प्रामाण्यमु नंगीकरिंपनिवारितो"] समानमनि मनुवुचेतने चॆप्पबडिनदि. 'वेदप्रामाण्यमुनकु दूरमैन ए स्मृतुलु [धर्म शास्त्रमुलु कलवो, ए तत्त्वविपरीत दर्शनमुलु कलवो, अनियन्नियु निष्प्रयोजनमुलै तमोगुणमुनु मात्रमे पॆंचुनवियनि भाविंप बडुचुन्नवि.' [मनु. 12-967 अनि. रजस्सु तमस्सु अनु रॆंडु गुणमुलतोडनु ऎंतमात्रमु स्पृशिंपबडनि उत्तममैन सत्त्व गुणमे ऎव्वरिकि सहजगुणमैयुंडुनो वारिके वेदप्रीतियु, वेदार्थमु यॊक्क यथार्थज्ञानमु कलुगुननि यर्थमु. इदिये मत्स्यपुराण मुन_'संकीर्णमुलु, सात्त्विकमुलु, राजसमुलु, तामसमुलु' अनि चॆप्पबडिनदि. कॊन्नि ब्रह्मकल्पमुलु संकीर्णमुलुनु (स त्त्वरज स्त मस्सु मूडिटितो समानमुग कूडिनवि], कॊन्नि सत्त्वगुण प्रधान मुलु, कॊन्नि रजोगुणमधिकमुगा कलवि, कॊन्नि. तमोगुण प्रधानमु लु अनि [नाल्गुविधमुलुग] कल्पविभागमुनुचॆप्पि; सत्त्वमु, रजस्सु, तमस्सु अननीगुणमुलतो निंडिन वस्तुवुल माहात्म्यमुयॊक्क वर्णन मुकूड आयायि कल्पमुलंदु चॆप्पबडिन पुराणमुललो सत्त्वादि गुणमुलतोकूडिन ब्रह्मचे [चतुर्मुखुनिचे चेयबडुचुन्नदनिकूड चॆप्पबडिनदि.
 
@@ -652,9 +649,6 @@ So, he, too, is a kshetrajna (individual self).
 केषुचिदहस्सु सत्त्वमुद्रिकम्, केषुचि रजः, चित्तमः॥ यथोक्तं भगवता (श्रीगीत. 18-40) नतदस्ति पृथिव्यांवा, दिवि देवेषुवापुनः॥
 2
 
-सत्त्वं प्रकृति जै र्मुक्तं यदेभिःस्यात्ति भिर्गुणे॥ इति | "योब्रह्मणं विदधातिपूर्वं यो वै वेदांश्च प्रहि णोति तस्मै" (श्वेता.6-35) इतिश्रुते ब्रह्मणो2पी सृज्यत्वेन शास्त्रवश्यत्वेनच क्षेत्रज्ञ त्वं गम्यते। सत्त्व- प्रॊयेषु अहस्सु तदितरेषुच यानि पुराणानि ब्रह्मणा प्रोक्तानि, तेषां परस्पर विरोधेनति, सात्त्विकाहः प्रोक्तं पुराणमेव यथार्थं, तद्विरोधि अन्यत् अयथार्थमिति पुराणनिर्णयायैव इदं सत्त्वनिषेन ब्रह्मणा अभि .. हितमिति विज्ञायते इतिः सत्त्वादीनां कार्यंच भगवतैव उत्त म्—
-1
-
 सत्त्वात् संजायतेज्ञानं, रजसोलोभएवचः प्र्रमाद मोहौतमसःभवतो 2.ज्ञान मेवच || प्रवृत्तिंच निवृत्तिंच कार्याकार्ये भयाभये।
 304
 वेदार्थ संग्रहः
@@ -716,12 +710,6 @@ So, he, too, is a kshetrajna (individual self).
 
 </details>
 
-<details><summary>rAjagopAla</summary>
-
-If there is a conflict (of statements) between the puranas dictated by him on the days which were sattvic and those which were dictated by him on other days, only that purana which was dictated on the sattvic days is authoritative; those which conflict with it are not.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
 In the epochs of rajas the greater greatness of Brahma is praised (Matsya. LIII, 68);
@@ -730,7 +718,8 @@ In the epochs of rajas the greater greatness of Brahma is praised (Matsya. LIII,
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-बंधंमोक्षंचया वेत्ति बुद्धिस्सा पार्थ: सात्त्विकि॥ ययाधर्ममधर्मंच कार्यंचाकार्यमेवच | अयथावत् प्रजानाति बुद्धिस्सा पार्थः राजसी॥ अधर्मं धर्ममिति या मन्यते तमसावृताः सर्वार्थान् विपरीतांश्च बुद्धिस्सा पार्थः तामसी ॥ इतिः
+सत्त्वं प्रकृति जै र्मुक्तं यदेभिःस्यात्ति भिर्गुणे॥ इति | "योब्रह्मणं विदधातिपूर्वं यो वै वेदांश्च प्रहि णोति तस्मै" (श्वेता.6-35) इतिश्रुते ब्रह्मणो2पी सृज्यत्वेन शास्त्रवश्यत्वेनच क्षेत्रज्ञ त्वं गम्यते। सत्त्व- प्रॊयेषु अहस्सु तदितरेषुच यानि पुराणानि ब्रह्मणा प्रोक्तानि, तेषां परस्पर विरोधेनति, सात्त्विकाहः प्रोक्तं पुराणमेव यथार्थं, तद्विरोधि अन्यत् अयथार्थमिति पुराणनिर्णयायैव इदं सत्त्वनिषेन ब्रह्मणा अभि .. हितमिति विज्ञायते इतिः सत्त्वादीनां कार्यंच भगवतैव उत्त म्—
+1
 
 सर्वान् पुराणार्थान् ब्रह्मणस्सकाशात् अधिगम्यैव सर्वाणि पुराणानि पुराणकाराश्चकु 1
 </details>
@@ -774,12 +763,10 @@ In the epochs of rajas the greater greatness of Brahma is praised (Matsya. LIII,
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+<details><summary>rAjagopAla</summary>
 
-यथोक्त म्—
+If there is a conflict (of statements) between the puranas dictated by him on the days which were sattvic and those which were dictated by him on other days, only that purana which was dictated on the sattvic days is authoritative; those which conflict with it are not. The superior validity of a particular purana has to be determined after considering whether or not it was dictated by Brahma on his sattvic days.
 
-कथयामि यथापूर्वं दक्षाद्यैः मुनिसत्तमैः॥ पृष्टःप्रोवाच भगवान् अब्जयोनिः पितामहः|
-इति
 </details>
 
 <details><summary>मूलम्</summary>
@@ -814,12 +801,6 @@ In the epochs of rajas the greater greatness of Brahma is praised (Matsya. LIII,
 अर्थात् सत्त्वगुण से यथार्थज्ञान होता है ।  
 रजोगुण से लोभ उत्पन्न होता है ।  
 तमोगुण से अनवधान विपरीतज्ञान एवं ज्ञान का अभाव उत्पन्न होता है । 
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-The superior validity of a particular purana has to be determined after considering whether or not it was dictated by Brahma on his sattvic days.
 
 </details>
 
@@ -934,6 +915,8 @@ The effects (karya) of sattvam and the other qualities are stated as follows by 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+बंधंमोक्षंचया वेत्ति बुद्धिस्सा पार्थ: सात्त्विकि॥ ययाधर्ममधर्मंच कार्यंचाकार्यमेवच | अयथावत् प्रजानाति बुद्धिस्सा पार्थः राजसी॥ अधर्मं धर्ममिति या मन्यते तमसावृताः सर्वार्थान् विपरीतांश्च बुद्धिस्सा पार्थः तामसी ॥ इतिः
 
 'सत्त्वगुणमुवलन ज्ञानमु [यथार्थमगु तत्त्वज्ञानमु] कलुगुनु. रजोगुणमुवलन लोभमु स्वर्गादुलयंदु कोरिक] कल्गुनु. तमोगुणमुवलन प्रमादमु अनवधानमुचे असत्कर्म मुलंदु प्रवृत्ति ] - मोहमु [विपरीतज्ञानमु] अज्ञानमु [ज्ञान मु लेकपोवुट] अनुनवि कलुगुचुन्नवि'. श्रीगीत. 14–17)
 
@@ -1108,6 +1091,14 @@ And when it, completely obscured, mistakes adharma for dharma, and has reverse k
 
 ‘Then in the epochs of sattva the still greater greatness of Hari is praised. Those who reach realization in them attain the highest goal (Matsya. LIII, 67); ’ ‘In the mixed epochs the greatness of Sarasvati and manes is praised (Matsya. LIII, 69). ’
 
+</details>
+
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+यथोक्त म्—
+
+कथयामि यथापूर्वं दक्षाद्यैः मुनिसत्तमैः॥ पृष्टःप्रोवाच भगवान् अब्जयोनिः पितामहः|
+इति
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>

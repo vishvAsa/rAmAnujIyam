@@ -297,7 +297,7 @@ title = "०१ सारः"
 
 <details><summary>rAjagopAla</summary>
 
-This is what it comes to mean. In regard to this matter, this is the essence of all the Sastras: "The individual souls (jiratmas) have pure knowledge as their attribute; this knowledge is, in its (essential) nature, without any contraction or limits (that is, it can reach any place and function at any time). (But) owing to avidya which is of the nature of karma, it has undergone contraction in accordance with their respective karma. (As a consequence), they enter into the bodies of created beings from Brahma downwards to the (smallest) grass and obtain an extent of knowledge which is in accordance with their respective bodies.
+This is what it comes to mean. In regard to this matter, this is the essence of all the Sastras: "The individual souls (jiratmas) have pure knowledge as their attribute; this knowledge is, in its (essential) nature, without any contraction or limits (that is, it can reach any place and function at any time). (But) owing to avidya which is of the nature of karma, it has undergone contraction in accordance with their respective karma. (As a consequence), they enter into the bodies of created beings from Brahma downwards to the (smallest) grass and obtain an extent of knowledge which is in accordance with their respective bodies. They identify themselves with their respective bodies and perform actions suited to them and, in virtue of these actions, are caught up in the stream of samsara, which consists in the experience of pleasures and pains adapted to their nature.
 
 </details>
 
@@ -314,6 +314,21 @@ The heart of the whole Shastra is this: The individual selves are essentially of
 मू॥ अतेदं सर्व शास्त्रृहृदयम् |
 1
 261
+
+जीवात्मानः स्वयमसंकुचितापरिच्चिन्न निर्मलज्ञान स्वरूपाः सन्त ः, कर्मरूपाविद्यावेष्टिताः तत्तत् कर्मानु- रूप ज्ञानसंकोचमासन्नाः ब्रह्मादिस्तंबपर्यन्त विविध विचित्र देहेषु प्रविष्टाः तत्त देहोचित लब्धज्ञानप्र्रासराः, तत्त देहात्माभिमानिनः, तदुचितकर्माणि कुर्वाणाः, तद. नुगुण सुखदुःखोपभोगरूपसंसारप्रवाहं प्रतिपद्य - स्ते। एतेषां संसारमोचनं भगवत्प्रपत्ति मंत रेण नोससद्यतेइति, तदर्थं प्रथममेषां देवादिभेदरहित- ज्ञानैकाकारतया सर्वेषांसाम्यंप्रतिपाद्य, तस्यापि स्वरूपस्य भगवच्छेषतै कस्वरू पैकरसतया भगवदा. त्मकतामपिष्त्रतिपाद्य, भगवत्स्वरूपं च हेयप्रत्य- नीककल्याणैकतानतया सकलेतरविसजातीयम्, अनवधि- कातिशयासंख्येय कल्याणगुणगणाशयं, स्वसंकल्प- प्रवृत्त समस्त चिदचिद्वस्तुजाततया सर्वस्य आत्म-. भूतं प्रतिपाद्य, तदुपासनं सांगं, तत्प्रापकं- प्रतिपादयन्ति शास्त्राणिति।
+
+अनुवादमु:- समस्त शास्त्रमुल यॊक्क हृदयमु (प्रधा नाभिप्रायमु) इदि.
+
+'जीवात्मलु स्वयमुग (सहजमुग) ऎट्टि कुदिंपुनुगानि, परिमितिनिगानि पॊंदनि निर्मलमैन ज्ञानमे स्वरूप मुग कलवारय्युनु, कर्ममनॆडियविद्यचे चुट्टबडिनवारै, आयायि कर्ममुलकु तगिन विधमुग ज्ञानमु यॊक्क (तमयंदु गुणमुगा गल ज्ञानमुयॊक्क) कुदिंपुनु पॊंदुचुन्नारु.
+
+अंदुवलनने ब्रह्म मॊदलु-दुब्बु वरकु अनेक विधमुलैन विचित्रमुलगु देह
+
+262
+वेदार्थ संग्रहः
+
+मुलयंदु प्रवेशिंचुचुन्नारु.
+
+इट्लु प्रवेशिंचि आयायि शरीरमु लकु तगिन ज्ञानप्रसारमु कलवारै, आयायि देहमुलयंदु 'ई देहमे आत्म' अनु तादात्म्यबुद्धिनि पॊंदि दानिकि तगिन देहमुन कनुगुणमुलैन) कर्ममुलने चेयुचु, तदनुगुणमगु सुखमु, दुःखमु मुन्नगु भोगानुभवरूपमगु संसारचक्रमुन बडु चुन्नारु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -363,19 +378,19 @@ As it is im- possible for them to release themselves from this samsara without r
 
 <details><summary>rAjagopAla</summary>
 
-They identify themselves with their respective bodies and perform actions suited to them and, in virtue of these actions, are caught up in the stream of samsara, which consists in the experience of pleasures and pains adapted to their nature.
+Their release from samsara is impossible except by devout self-surrender (prapatti) to the Lord.
 
 </details>
 
 <details><summary>rAghavAchAr</summary>
 
-For these individual selves, so lost in samsara, there is no way of emancipation, other than surrender to the supreme Lord. For the purpose of inculcating that sole way of emancipation, the first truth to be taught by the Shastra is that the individual selves are not intrinsically divided into several kinds, like gods, men, etc., and that they are fundamentally alike and are equal in having knowledge as their essential nature, The essential nature of the individual self is such that it is wholly subservient and instrumental to God and therefore God is its inner self.
+For these individual selves, so lost in samsara, there is no way of emancipation, other than surrender to the supreme Lord.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-जीवात्मानः स्वयमसंकुचितापरिच्चिन्न निर्मलज्ञान स्वरूपाः सन्त ः, कर्मरूपाविद्यावेष्टिताः तत्तत् कर्मानु- रूप ज्ञानसंकोचमासन्नाः ब्रह्मादिस्तंबपर्यन्त विविध विचित्र देहेषु प्रविष्टाः तत्त देहोचित लब्धज्ञानप्र्रासराः, तत्त देहात्माभिमानिनः, तदुचितकर्माणि कुर्वाणाः, तद. नुगुण सुखदुःखोपभोगरूपसंसारप्रवाहं प्रतिपद्य - स्ते। एतेषां संसारमोचनं भगवत्प्रपत्ति मंत रेण नोससद्यतेइति, तदर्थं प्रथममेषां देवादिभेदरहित- ज्ञानैकाकारतया सर्वेषांसाम्यंप्रतिपाद्य, तस्यापि स्वरूपस्य भगवच्छेषतै कस्वरू पैकरसतया भगवदा. त्मकतामपिष्त्रतिपाद्य, भगवत्स्वरूपं च हेयप्रत्य- नीककल्याणैकतानतया सकलेतरविसजातीयम्, अनवधि- कातिशयासंख्येय कल्याणगुणगणाशयं, स्वसंकल्प- प्रवृत्त समस्त चिदचिद्वस्तुजाततया सर्वस्य आत्म-. भूतं प्रतिपाद्य, तदुपासनं सांगं, तत्प्रापकं- प्रतिपादयन्ति शास्त्राणिति।
+इट्टि ई जीवुलकु संसारमुनुंडि विमुक्ति यनुनदि भग वंतुनियॊक्क 'प्रपत्ति' (शरणागति) लेनिदे कुदरदु.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -386,7 +401,7 @@ For these individual selves, so lost in samsara, there is no way of emancipation
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-… इति तद-र्थः प्रथमम् एषां देवादि-भेद-रहित-ज्ञानैकाकारतया सर्वेषां साम्यं प्रतिपाद्य,  
+… इति तद्-अर्थः प्रथमम् एषां देवादि-भेद-रहित-ज्ञानैकाकारतया सर्वेषां साम्यं प्रतिपाद्य,  
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
@@ -454,31 +469,15 @@ For these individual selves, so lost in samsara, there is no way of emancipation
 
 </details>
 
-<details><summary>Van Buitenen</summary>
-
-Then the śästras declare that that proper form of the soul is itself ensouled by the Venerable Lord, because it is the soul's sole proper form and essence[^238_349] to be accessory to its principal.
-[^238_349]: 349. *ekarasa; rasa- is here taken in the double meaning of "essence" and "ecstasy", corresponding to *ekasvarupa/-svabhava (e.g. GBh. 18. 54) and "ekarati (GBh. Intr. asesaseṣataikarati-): serving God as His seşa by the loving representation of bhakti is as such a source of extreme joy, as R. repeatedly declares. This stated, they propound subsequently the proper form of the Lord: He is cate- gorically different from everything else as He is in absolute opposition to imperfection and solely comprises perfection;
-
-</details>
-
-<details><summary>rAjagopAla</summary>
-
-Their release from samsara is impossible except by devout self-surrender (prapatti) to the Lord.
-
-</details>
-
 <details><summary>rAghavAchAr</summary>
 
-The nature of the supreme Being is unique, on account of his absolute perfection and absolute antithesis to everything that is evil.
+For the purpose of inculcating that sole way of emancipation, the first truth to be taught by the Shastra is that the individual selves are not intrinsically divided into several kinds, like gods, men, etc., and that they are fundamentally alike and are equal in having knowledge as their essential nature,
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-अनुवादमु:- समस्त शास्त्रमुल यॊक्क हृदयमु (प्रधा नाभिप्रायमु) इदि. 'जीवात्मलु स्वयमुग (सहजमुग) ऎट्टि कुदिंपुनुगानि, परिमितिनिगानि पॊंदनि निर्मलमैन ज्ञानमे स्वरूप मुग कलवारय्युनु, कर्ममनॆडियविद्यचे चुट्टबडिनवारै, आयायि कर्ममुलकु तगिन विधमुग ज्ञानमु यॊक्क (तमयंदु गुणमुगा गल ज्ञानमुयॊक्क) कुदिंपुनु पॊंदुचुन्नारु. अंदुवलनने ब्रह्म मॊदलु-दुब्बु वरकु अनेक विधमुलैन विचित्रमुलगु देह
-
-262
-वेदार्थ संग्रहः
+कनुक दीनि कॊरकु मॊट्टमॊदट देवादि देहभेदमु लॆंतमात्रमुलेनि केवलज्ञानमे स्वरूपमुगा कल्गिन वारगुटचे जीवुलंदरु समानुले अनि शास्त्रमुलु प्रतिपादिंचुचुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -532,7 +531,8 @@ The nature of the supreme Being is unique, on account of his absolute perfection
 
 <details><summary>Van Buitenen</summary>
 
-He is the abode of innumerable numbers of beautiful qualities, boundless and absolute;
+Then the śästras declare that that proper form of the soul is itself ensouled by the Venerable Lord, because it is the soul's sole proper form and essence[^238_349] to be accessory to its principal.
+[^238_349]: 349. *ekarasa; rasa- is here taken in the double meaning of "essence" and "ecstasy", corresponding to *ekasvarupa/-svabhava (e.g. GBh. 18. 54) and "ekarati (GBh. Intr. asesaseṣataikarati-): serving God as His seşa by the loving representation of bhakti is as such a source of extreme joy, as R. repeatedly declares.
 
 </details>
 
@@ -544,13 +544,13 @@ For this purpose, the Sastrus teach that all souls (atmanah) are of the nature m
 
 <details><summary>rAghavAchAr</summary>
 
-God is the ocean of countless, infinitely excellent attributes.
+The essential nature of the individual self is such that it is wholly subservient and instrumental to God and therefore God is its inner self.
 
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-मुलयंदु प्रवेशिंचुचुन्नारु. इट्लु प्रवेशिंचि आयायि शरीरमु लकु तगिन ज्ञानप्रसारमु कलवारै, आयायि देहमुलयंदु 'ई देहमे आत्म' अनु तादात्म्यबुद्धिनि पॊंदि दानिकि तगिन देहमुन कनुगुणमुलैन) कर्ममुलने चेयुचु, तदनुगुणमगु सुखमु, दुःखमु मुन्नगु भोगानुभवरूपमगु संसारचक्रमुन बडु चुन्नारु. इट्टि ई जीवुलकु संसारमुनुंडि विमुक्ति यनुनदि भग वंतुनियॊक्क 'प्रपत्ति' (शरणागति) लेनिदे कुदरदु. कनुक दीनि कॊरकु मॊट्टमॊदट देवादि देहभेदमु लॆंतमात्रमुलेनि केवलज्ञानमे स्वरूपमुगा कल्गिन वारगुटचे जीवुलंदरु समानुले अनि शास्त्रमुलु प्रतिपादिंचुचुन्नवि. पिम्मट इट्टि जीवस्वरूपमुकूड भगवंतुनकु शेषमै (दासत्वमुनु पॊंदि) युंडुटे स्वाभाविकमनियु, आ विध मुग परमात्मये 'आत्म'गा कलिगियुन्नदनि प्रतिपादिंचुचुन्नवि. इक भगवंतुनि स्वरूपमु निंद्यमुलैन दोषमुलकु विरुद्धमैन शुभमे (कल्याणमे) संपूर्णमुग कलिगियुन्नदनियु, इंदुवलनने तनकंटॆ वेरैन चिदचिदात्मक वस्तुजातमुकंटॆ विलक्षणमैनदि, अंतु लेनि अतिशयमु (गॊप्पतनमु) तो कूडिन लॆक्किंपनलविकानि कल्याण गुणमुलयॊक्क समूहमुलकु आश्रयमैनदि, तन संकल्पमु (इच्छ) चेतने प्रवर्तिंचुचुन्न निखिलमगु जीव-जडवस्तुसमुदाय मुकलिगि सर्वमुनकु 'आत्म'गा लोन प्रवेशिंचियुन्नदि- अनि प्रति पादिंचुचुन्नवि. इट्टि परमात्मनु पॊंदिंचुनदि श्रवणकीर्तनाद्य नेकांगमुलतो कूडिन भगवदुपासनमनि (कूड) प्रतिपादिंचु चुन्नवि.
+पिम्मट इट्टि जीवस्वरूपमुकूड भगवंतुनकु शेषमै (दासत्वमुनु पॊंदि) युंडुटे स्वाभाविकमनियु, आ विध मुग परमात्मये 'आत्म'गा कलिगियुन्नदनि प्रतिपादिंचुचुन्नवि.
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
@@ -608,7 +608,7 @@ God is the ocean of countless, infinitely excellent attributes.
 
 <details><summary>Van Buitenen</summary>
 
-He is the soul im- manent in everything, because each and every spiritual and non-spiritual entity is brought into existence by His will.
+This stated, they propound subsequently the proper form of the Lord: He is cate- gorically different from everything else as He is in absolute opposition to imperfection and solely comprises perfection; He is the abode of innumerable numbers of beautiful qualities, boundless and absolute; He is the soul im- manent in everything, because each and every spiritual and non-spiritual entity is brought into existence by His will.
 
 </details>
 
@@ -620,16 +620,13 @@ They teach, further, that the essential nature (svarupa) of the Lord is differen
 
 <details><summary>rAghavAchAr</summary>
 
-The Shastras further assert that all sentient and non-sentient entities are sustained and operated by the supreme Being.
+The nature of the supreme Being is unique, on account of his absolute perfection and absolute antithesis to everything that is evil. God is the ocean of countless, infinitely excellent attributes. The Shastras further assert that all sentient and non-sentient entities are sustained and operated by the supreme Being. Therefore, the Supreme is the ultimate self of all.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
-18
--
-मू॥ यथोक्तं — 'निर्वाणमयएवायमात्माज्ञानमय्कोमलः1 दुःखाज्ञानमलाधर्माः प्राकृतास्तेनचात्मनः॥' प्रकृति संसर्गकृतकर्ममूलत्वात् न आत्मस्वरूपस्त्रयुक्ताः धर्माः इत्यर्थः॥ प्र्राष्त्राप्राप्त विवेकेन 'प्रकृते देवधर्मा.' इत्युक्त म् |
-81
+इक भगवंतुनि स्वरूपमु निंद्यमुलैन दोषमुलकु विरुद्धमैन शुभमे (कल्याणमे) संपूर्णमुग कलिगियुन्नदनियु, इंदुवलनने तनकंटॆ वेरैन चिदचिदात्मक वस्तुजातमुकंटॆ विलक्षणमैनदि, अंतु लेनि अतिशयमु (गॊप्पतनमु) तो कूडिन लॆक्किंपनलविकानि कल्याण गुणमुलयॊक्क समूहमुलकु आश्रयमैनदि, तन संकल्पमु (इच्छ) चेतने प्रवर्तिंचुचुन्न निखिलमगु जीव-जडवस्तुसमुदाय मुकलिगि सर्वमुनकु 'आत्म'गा लोन प्रवेशिंचियुन्नदि- अनि प्रति पादिंचुचुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>
@@ -682,14 +679,13 @@ They teach (finally) that the means of attaining Him is devotion (bhakti) to Him
 
 <details><summary>rAghavAchAr</summary>
 
-Therefore, the Supreme is the ultimate self of all. They teach meditation along with its accessory conditions as the means for attaining him.
+They teach meditation along with its accessory conditions as the means for attaining him.
 
 </details>
 
-<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - विवरणम् (यान्त्रिक-पाठः)</summary>
+<details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
 
--
-'विद्याविनयसंपन्ने ब्राह्मणेगविहस्तिनि। कुनि- चैवश्वपाकेच पंडितास्समदर्शिनः॥' इति देव- तिर्यण्- मनुष्य--स्थावर-रूपप्रकृतिसंसृष्टस्य आत्मनः स्वरूप विवेचनीबुद्धिः येषांतेपंडिताः, तत्तत् प्रकृतिवि शेष वियुक्तात्मयाथात्म्यज्ञानवस्तः, तत्य्र *तत* अत्यन्त विष - माकारे वर्त मानम् आज्ञानं समानाकारं पश्यन्ति इति 'समदर्शिन' इत्युक्त म् |
+इट्टि परमात्मनु पॊंदिंचुनदि श्रवणकीर्तनाद्य नेकांगमुलतो कूडिन भगवदुपासनमनि (कूड) प्रतिपादिंचु चुन्नवि.
 </details>
 
 <details><summary>मूलम्</summary>

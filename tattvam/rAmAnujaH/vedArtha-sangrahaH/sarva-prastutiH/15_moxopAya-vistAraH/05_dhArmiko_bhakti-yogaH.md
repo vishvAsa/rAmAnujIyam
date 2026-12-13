@@ -32,7 +32,7 @@ Bhakti is a kind of knowledge that is so excellent, precious and exclusive that 
 
 <details><summary>rAjagopAla</summary>
 
-Bhakti or devotion is only a special form of knowledge which is characterised by unsurpassed love, in which there is no expectation and which of any reward other than itself generates a dislike for all other things. The Śruti (cited above) means that only he who has this kind of devotion is capable of being chosen by the Lord (for His Grace) and of attaining the Lord.
+Bhakti or devotion is only a special form of knowledge which is characterised by unsurpassed love, in which there is no expectation and which of any reward other than itself generates a dislike for all other things. The Śruti (cited above) means that only he who has this kind of devotion is capable of being chosen by the Lord (for His Grace) and of attaining the Lord. [[137]] This kind of supreme devotion (para bhakti) which is a special form of knowledge arises only from bhakti yoga which, in its turn, results from karma yoga, the performance of rites and duties in absolute detachment in the spirit of service to the Lord, preceded by knowledge (Jnana) of the essential nature of the soul that increases day to day.
 
 </details>
 
@@ -43,6 +43,9 @@ In all these and similar cases the term ‘Knowledge’ (vedana) signifies medit
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+-
+एवं विधभक्ति रूपज्ञानविशेषस्य उत्पादकः पूर्वो- क्ताहरहरुपचीयमानज्ञानपूर्वक कर्मानुगृहीत भक्ति योगएवः यथोक्त ं भगवता पराशरेण (श्रीविष्णु. 2-8-9)
 
 299
 
@@ -100,7 +103,7 @@ In all these and similar cases the term ‘Knowledge’ (vedana) signifies medit
 
 <details><summary>rAjagopAla</summary>
 
-[[137]] This kind of supreme devotion (para bhakti) which is a special form of knowledge arises only from bhakti yoga which, in its turn, results from karma yoga, the performance of rites and duties in absolute detachment in the spirit of service to the Lord, preceded by knowledge (Jnana) of the essential nature of the soul that increases day to day. So says Bhagavan Parasara:- "The Supreme Person is worshipped by the man who performs the duties and rites of his varna and his asrama. There is no other way of pleasing Him". Vishnupurana: 3-8-6.
+So says Bhagavan Parasara:- "The Supreme Person is worshipped by the man who performs the duties and rites of his varna and his asrama. There is no other way of pleasing Him". Vishnupurana: 3-8-6.
 
 </details>
 
@@ -111,6 +114,8 @@ That meditation is further defined by the text, ‘This atman is not attained by
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+वर्णाश्रमाचारवता पुरुषेण परः पुमान् 1 विष्णुराराध्यते पंथा नान्यस्तत्तोषकारकः॥
 
 इट्टि ‘परभ क्ति ' स्वरूपमगु ज्ञानमुनु पुट्टिंचुनदि.—पूर्वमु चॆप्पबडिनदियु, प्रतिदिनमु वृद्धिचॆंदुचुन्न ज्ञानपूर्वकमगु कर्मानुष्ठानमुवलन अनुग्रहिंपबडिन भक्तियोगमे. इदिये भग वंतुडगु पराशरुनिचे निट्लु चॆप्पबडिनदि. 'वर्णाश्रमाचार संपन्नु डगु जनुनिचे परमपुरुषुडगु विष्णुवाराधिंपबडुनु. श्रीमन्नारा यणुनिकि प्रीतिनि कल्गिंचु वेरॊकमार्गमेदियु लेदु. [भगवद्भक्ति कंटॆ वेरुमार्गमुलॆव्वियु विष्णुप्रीतिकरमुलु कावु' अनि. [विष्णु. पु. 2-8-9) समस्त जगत्तुनु उद्दरिंचुटकै पुडमिपै यवतरिंचिन पर ब्रह्ममगु पुरुषोत्तमुडु [वासुदेवुडु] स्वयमुगने दीनिनि चॆप्पि नाडु. ‘तनकु स्वभावसिद्धमैन कर्ममंदु अभिनिवेशमु कलवाडै मानवुडॆट्लु सिद्धिनिपॊंदुनो दानिनि विनुमु' 'ए परमात्मवलन समस्त भूतमुल प्रवृत्ति येर्पडुचुन्नदो, ऎव्वनिचे नी समस्त मु व्यापिंपबडिनदो— अट्टि परमात्मनु, तनकु स्वभावसिद्धमैन कर्ममु नाचरिंचुटचेतने, आराधिंचि मानवुडु सिद्धिनिपॊंदुनु.' अनि. [श्रीगीत. 18.45/46] ई चॆप्पबडिन क्रममुलो परिणतिचॆंदिन भक्ति चे मात्रमे "नरमात्म] पॊंदबडुचुन्नाडु.
 </details>
@@ -195,7 +200,7 @@ That meditation is further defined by the text, ‘This atman is not attained by
 
 <details><summary>rAjagopAla</summary>
 
-Purushottama, who is the Supreme Person that incarnated in this world for the redemption of the whole world, has stated this Himself:- "Listen to me. I will tell you how the man who is earnestly engaged in the performance of his duties attains salvation (siddhi). Having worshipped me, who is the cause of all action and by whom all this (world) is pervaded, by the (proper) performance of his duties and rites, man attains salvation (siddhi). " Bhagavad Gita (18-46).
+Purushottama, who is the Supreme Person that incarnated in this world for the redemption of the whole world, has stated this Himself:- "Listen to me. I will tell you how the man who is earnestly engaged in the performance of his duties attains salvation (siddhi). Having worshipped me, who is the cause of all action and by whom all this (world) is pervaded, by the (proper) performance of his duties and rites, man attains salvation (siddhi). " Bhagavad Gita (18-46). This means: He can be attained only by devotion which has gradually developed in strength, in accordance with what has been said before.
 
 </details>
 
@@ -206,6 +211,8 @@ This determination of the character of meditation lays down that only meditation
 </details>
 
 <details><summary>समुद्राल-वेङ्कट-रङ्गरामानुजाचार्यः - अनुवादः (यान्त्रिक-पाठः)</summary>
+
+स्वकर्मनिरतस्सिद्धिं यथाविन्दति तच्चृणु | यतः प्रवृत्ति र्भूतानां येन सर्वमिदं ततम् | स्वकर्मणातमभ्यर्च्यसिद्धिं विंदति मानवः॥ इति यथोदितक्रमपरिणत भक्त्येकलभ्यः| एव
 
 1
 </details>

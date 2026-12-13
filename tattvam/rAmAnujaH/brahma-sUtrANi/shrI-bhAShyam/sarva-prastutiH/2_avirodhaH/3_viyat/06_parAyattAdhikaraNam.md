@@ -86,10 +86,6 @@ The question here is whether this power of being the agent of actions which belo
 or does it depend on the highest Self?
 </details>
 
-<details><summary>रङ्ग-वरदौ (En)</summary>
-
-What is it that is arrived at by reasoning?
-</details>
 </details>
 
 <details><summary>मूलम्</summary>
@@ -114,6 +110,11 @@ What is it that is arrived at by reasoning?
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>अनुवादाः</summary>
+
+<details><summary>रङ्ग-वरदौ (En)</summary>
+
+What is it that is arrived at by reasoning?
+</details>
 
 <details><summary>ललित-कृष्णः</summary>
 
